@@ -1,0 +1,26 @@
+2026-12-12T00:46:54Z start (12720 MB available): bash -c python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/pilot/s1x cplc /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/cplmod.py couplings; grep VmHWM /proc/$$/status
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/wpd.py", line 1149, in <module>
+    elif a.cmd == 'addq': cmd_addq(a)
+                          ~~~~~~~~^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/wpd.py", line 777, in cmd_addq
+    r = fn_(D.bg(Z['elem'][0]), Z['box'], Z['elem'], jets)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/cplmod.py", line 164, in couplings
+    return _func(bg, boxes, elems, jets, ('M',))
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/cplmod.py", line 150, in _func
+    L, ids, par = locate(run, boxes, elems)
+                  ~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/cplmod.py", line 60, in locate
+    d = _levels(run)
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/cplmod.py", line 54, in _levels
+    d[L] = dict(box=Z['box'], elem=Z['elem'], parent=Z['parent'], plev=Z['plev'], chunk=Z['chunk'], key=key)
+                                                                       ~^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 243, in __getitem__
+    raise KeyError(f"{key} is not a file in the archive") from None
+KeyError: 'plev is not a file in the archive'
+VmHWM:	    1932 kB
+2026-12-12T00:46:56Z end rc=0
+2026-12-12T00:47:34Z start (12352 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/pilot/s1x cplc /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpl/code/cplmod.py couplings
+extra cplc: 3 chunks written, 83.8 CPU-s
+[vm] VmHWM 639480 kB, CPU 83.9 s
+2026-12-12T00:49:40Z end rc=0

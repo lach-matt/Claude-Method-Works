@@ -1,0 +1,20 @@
+{
+ "level": 0,
+ "leaves": 8,
+ "hot": 0,
+ "tol": "thr",
+ "cases": {
+  "1A": {
+   "k3_upper": 3830.4704617520306,
+   "hot": 0,
+   "cells": 4
+  },
+  "1S": {
+   "k3_upper": 1743.3083597350449,
+   "hot": 0,
+   "cells": 8
+  }
+ },
+ "time": "2026-12-12T23:02:56Z",
+ "complete": true
+}

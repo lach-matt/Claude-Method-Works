@@ -1,0 +1,2 @@
+z = 0: s roots [l*(l + 1), l**2 + 3*l + 2]  iota_(l+1), iota_(l+2) = [sqrt(4*l**2 + 4*l + 1)/2 + 1/2, sqrt(4*l**2 + 12*l + 9)/2 + 1/2]
+PASS: at z = 0, 2 - iota_(sl,l+2) = -l and 1 + iota_(sl,l+1) = l + 2 (l = 2..39); 2 - iota_(sl,l+1) = 1 - l and 1 + iota_(sl,l+2) = l + 3 meet bounds only

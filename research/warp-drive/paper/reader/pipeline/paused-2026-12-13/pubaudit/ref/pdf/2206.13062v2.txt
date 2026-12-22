@@ -1,0 +1,2487 @@
+                                                   High-frequency solutions to the constraint equations
+                                                                                          Arthur Touati ∗
+
+
+                                                                                               Abstract
+                                                  We construct high-frequency initial data for the Einstein vacuum equations in dimension 3+1 by
+                                              solving the constraint equations on R3 . Our family of solutions (ḡλ , Kλ )λ∈(0,1] is defined through
+                                              a high-frequency expansion similar to the geometric optics approach and converges in a particular
+                                              sense to the data of a null dust. In order to solve the constraint equations, we use their conformal
+                                              formulation and the main challenge of our proof is to adapt this method to the high-frequency context.
+arXiv:2206.13062v2 [gr-qc] 1 Apr 2023
+
+
+
+
+                                              In particular, the parameters of the conformal formulation are oscillating. The main application of
+                                              this article is our companion article [Tou22] where we construct high-frequency gravitational waves
+                                              in generalised wave gauge.
+
+
+                                        Contents
+                                        1 Introduction                                                                                                 2
+                                          1.1 Backreaction for the constraint equations . . . . . . . . . . . . . . . . . . . . . . . . . . .          2
+                                          1.2 The conformal method . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         3
+                                          1.3 Preliminaries . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      4
+                                               1.3.1 Geometric notations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         4
+                                               1.3.2 Function spaces and asymptotically Euclidean manifold . . . . . . . . . . . . . . .               5
+                                               1.3.3 Elliptic estimates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      6
+                                               1.3.4 High-frequency notations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          6
+                                          1.4 Acknowledgment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         7
+
+                                        2 Statement of the results                                                                                     7
+                                          2.1 The background . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         7
+                                          2.2 Solving the constraint equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         8
+                                          2.3 Application to high-frequency vacuum spacetimes . . . . . . . . . . . . . . . . . . . . . . .            9
+
+                                        3 Strategy of proof                                                                                            10
+                                          3.1 High-frequency expansion of the parameters . . . . . . . . . . . . . . . . . . . . . . . . . .           10
+                                          3.2 High-frequency expansion of the solutions . . . . . . . . . . . . . . . . . . . . . . . . . . .          10
+                                          3.3 The TT-tensor . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        11
+                                          3.4 Outline of the proof . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       11
+
+                                        4 High-frequency conformal class                                                                               12
+                                          4.1 Definitions and first computations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         12
+                                          4.2 Expansion of differential operators . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        16
+                                              4.2.1 The Laplace-Beltrami operator . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            16
+                                              4.2.2 The divergence operator . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          17
+                                              4.2.3 The conformal Killing operator . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           18
+                                              4.2.4 The conformal Laplacian . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            19
+                                          ∗ Institut des Hautes Etudes Scientifiques, Bures-sur-Yvette, France (touati@ihes.fr)
+
+
+
+
+                                                                                                    1
+5 Approximate solution to the constraint equations                                                             20
+  5.1 The approximate Hamiltonian constraint . . . . . . . . . . . . . . . . . . . . . . . . . . . .           20
+      5.1.1 The λ0 Hamiltonian level . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           20
+      5.1.2 The λ1 Hamiltonian level . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           22
+  5.2 The approximate momentum constraint . . . . . . . . . . . . . . . . . . . . . . . . . . . .              22
+  5.3 An almost TT-tensor . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        23
+  5.4 An exact TT-tensor . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         26
+      5.4.1 Definition of σ (2) and f . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      26
+      5.4.2 Solving for Y . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        28
+
+6 Exact solution to the constraint equations                                                                   29
+  6.1 System for the remainders . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        30
+                                 f) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+      6.1.1 Definition of W (3) (W                                                                             30
+                            f
+      6.1.2 The system for W and ϕ  e . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          30
+  6.2 Fixed point argument . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         32
+
+7 Proof of the main theorem                                                                              34
+  7.1 The metric ḡλ and proof of (2.12) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+  7.2 The tensor Kλ and proof of (2.13) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+
+
+1     Introduction
+In this article, we construct high-frequency initial data for the Einstein vacuum equations
+
+                                                    Rµν (g) = 0,                                            (1.1)
+
+where Rµν (g) is the Ricci tensor of g, a Lorentzian metric on the manifold [0, 1] × R3 . Initial data for
+(1.1) on Σ0 = {t = 0} are given by a Riemannian metric ḡ and a symmetric 2-tensor K. In the spacetime
+([0, 1] × R3 , g) that (Σ0 , ḡ, K) gives birth to, ḡ will be the restriction of g to Σ0 and K will be the second
+fundamental form of Σ0 , that is K = − 12 LT g where T is the unit normal to Σ0 for g. A necessary
+condition for (ḡ, K) to be the set of initial data to a solution of (1.1) is that (ḡ, K) solves the following
+vacuum constraint equations:
+
+                                          R(ḡ) + (trḡ K)2 − |K|2ḡ = 0,                                   (1.2)
+                                                 −divḡ K + dtrḡ K = 0,                                    (1.3)
+
+where R(ḡ) denotes the scalar curvature of ḡ. Equation (1.2) is the Hamiltonian constraint, and equation
+(1.3) is the momentum constraint. Together, they form a coupled system of non-linear elliptic partial dif-
+ferential equations and we refer to Chapter 7 of [CB09] for a complete presentation of their mathematical
+study.
+
+1.1    Backreaction for the constraint equations
+We construct a family (ḡλ , Kλ )λ∈(0,1] of solutions to (1.2)-(1.3) which oscillate at frequency λ−1 . The
+mean feature of this family is its high-frequency limit, i.e its behaviour when λ tends to 0. It converges
+in the following weak sense
+
+                                          ḡλ → ḡ0 ,    uniformly in L∞ ,
+                                        ∇ḡλ ⇀ ∇ḡ0 ,      weakly in L2loc ,                                (1.4)
+                                         Kλ ⇀ K0 ,        weakly in L2loc ,
+
+to a fixed solution (ḡ0 , K0 ) of the null dust maximal constraint equations:
+
+                                       R(ḡ0 ) − |K0 |2ḡ0 = 2|∇u0 |2ḡ0 F02 ,                              (1.5)
+                                             −divḡ0 K0 = |∇u0 |ḡ0 F02 du0 ,                               (1.6)
+                                                 trḡ0 K0 = 0,                                              (1.7)
+
+
+                                                           2
+where u0 and F0 are scalar functions defined on R3 . Therefore, this article provides the first example of
+backreaction for the constraint equations: a sequence of solutions to the vacuum equations describes, in
+the high-frequency limit, a matter model.
+
+   This phenomenon is at the heart of Burnett’s conjecture in general relativity. In [Bur89], he conjec-
+                                                                             1
+tured that if a sequence (gλ )λ of solutions to (1.1) converges weakly in Hloc   to a metric g0 , then g0 solves
+the massless Einstein-Vlasov system
+                                                        Z
+                                            Rαβ (g0 ) =            f (x, p)pα pβ dµg0 ,                    (1.8)
+                                                           g0−1 (p,p)=0
+                                               ρ
+                         pα ∂α f − pα pβ Γ(g0 )αβ ∂pρ f = 0,                                              (1.9)
+
+for a density f defined on the tangent bundle and where dµg0 is the measure on the tangent bundle. The
+second equation is the Vlasov equation for the density of massless particles f . In his article, Burnett
+also asked the reverse question : given g0 a solution to (1.8)-(1.9), can one construct a sequence (gλ )λ
+of solutions to (1.1) converging weakly in H 1 to g0 ? The present article provides a positive answer
+to this question at the level of the spacelike data for (1.1) and for a discrete version of the massless
+Einstein-Vlasov system, namely the Einstein-null dust system
+
+                                                      Rαβ (g0 ) = F02 ∂α u0 ∂β u0 ,                      (1.10)
+                                                g0−1 (du0 , du0 ) = 0,                                   (1.11)
+                                2g0ρσ ∂ρ u0 ∂σ F0 + (g0 u0 )F0 = 0.                                     (1.12)
+
+The equations (1.5)-(1.7) are the constraint equations that spacelike data for the system (1.10)-(1.12)
+need to solve, in the particular case where the initial hypersurface is maximal. This explains why we
+refered to the system (1.5)-(1.7) as the null dust maximal constraint equations. Note that we slightly
+abuse notations: in this article the scalar functions F0 and u0 will be defined on Σ0 only, while in
+(1.10)-(1.12) they are defined on a whole spacetime.
+
+    The two aspects of Burnett’s conjecture, the direct one and the indirect one, have been studied in
+several works and different settings. Assuming U(1) symmetry, Huneau and Luk address the direct con-
+jecture by means of microlocal defect measure in [HL19] (see also [GdC21]). Under the same symmetry,
+they construct high-frequency vacuum spacetimes converging to N null dusts in [HL18]. The first result
+without symmetry assumptions was obtained by Luk and Rodnianski in [LR20], where they address
+both sides of Burnett’s conjecture in double null gauge. This choice of gauge restricts the class of kinetic
+spacetimes they consider to 2 null dusts.
+
+   In a companion paper [Tou22], the author constructs high-frequency vacuum spacetimes in generalised
+wave gauge, paving the way to a proof of Burnett’s conjecture in this gauge. This motivates the need for
+the high-frequency initial data solving (1.2)-(1.3) provided by this article. The link between this article
+and [Tou22] and its mathematical implications will be further discussed in Section 2.3, after we state the
+main result in Section 2.2.
+
+    Finally, note that Burnett’s conjecture and the backreaction it describes for the Einstein vacuum
+equations falls into the widest category of non-linear effects induced by homogenization, that is through
+the interaction of multiple scales. This type of effects can be encountered in the study of virtually
+all non-linear equations coming from physics. Examples are porous media, hydrodynamics, quantum
+mechanics etc. We refer to [Tar09] for a rich presentation of the field of homogenization.
+
+1.2    The conformal method
+The constraint equations (1.2)-(1.3) are underdetermined, and in order to solve them we use the conformal
+method. Introduced by Lichnerowicz in [Lic44], this method is based on a conformal formulation of the
+data (ḡ, K) and it identifies free parameters. In particular, this method transforms (1.2)-(1.3) into a
+determined system of equations composed of a vectorial equation and a scalar equation. The idea giving
+
+
+                                                         3
+its name to the method is to prescribe the conformal class of ḡ, i.e to fix a Riemannian metric γ on R3
+and to solve for the scalar function ϕ such that
+                                                   ḡ = ϕ4 γ.                                           (1.13)
+We say that a tensor is a TT-tensor if it is traceless divergence free and symmetric and one can show
+that the space of TT-tensor depends only on the conformal class of the metric. Therefore, the next step
+in the conformal method is to decompose the symmetric 2-tensor K in connection with its trace and
+divergence features. More precisely we fix a scalar function τ and a TT-tensor σ for the metric γ and
+solve for the vector field W such that
+                                                                1
+                                       K = ϕ−2 (σ + Lγ W ) + ϕ4 γτ                                   (1.14)
+                                                                3
+where Lγ W is defined in (4.30). The exponents appearing in (1.13) and (1.14) are linked to the dimension
+of the manifold, here 3, see Chapter 6 of [CB09] for their general expression. Once the parameters γ, τ and
+σ are chosen, the constraint equations (1.2)-(1.3) rewrite as the following coupled system of non-linear
+elliptic equations for (ϕ, W ):
+                                                 2                   2
+                                8∆γ ϕ = R(γ)ϕ + τ 2 ϕ5 − |σ + Lγ W |γ ϕ−7 ,                        (1.15)
+                                                 3
+                                        2
+                            divγ Lγ W = ϕ6 dτ.                                                     (1.16)
+                                        3
+A wealth of literature has been produced over the years on the construction of solutions to (1.15)-(1.16)
+on various Riemannian manifolds. Note that if the mean curvature τ is constant (CMC setting), then
+(1.15) and (1.16) decouple and the construction of solutions is simplified. The results on (1.15)-(1.16)
+can thus be categorized into CMC, near CMC (where dτ    τ is small) or far from CMC results, where no
+assumption is made on τ . On compact manifolds, CMC results are obtained in [Ise95]. Near CMC
+results on asymptotically Euclidean manifolds are obtained in [CBIY00], where the authors also treat
+the constraint equations with matter. For far from CMC results, we refer the reader to [Max09] and
+[DIMM14], where the case of compact manifolds and asymptotically Euclidean manifolds are respectively
+treated.
+
+    Our main challenge is to adapt the conformal method to the high-frequency context, i.e choose the
+parameters so that the resulting solution (ḡλ , Kλ ) displays the behaviour (1.4). Not only will the solutions
+(ϕ, W ) be defined by high-frequency ansatz, but also the parameters γ, τ and σ. In particular, we will
+construct an oscillating TT-tensor, i.e solve divγ σ = 0 and trγ σ = 0, with γ itself oscillating.
+
+1.3     Preliminaries
+We fix here our notations and present the analytic setting of this article.
+
+1.3.1   Geometric notations
+Throughout this article, the notation Σ0 refers to the manifold R3 . On Σ0 we consider the usual Euclidean
+coordinates x = (x1 , x2 , x3 ), and we denote by e the standard Euclidean metric, i.e
+                                                2        2       2
+                                        e = dx1 + dx2 + dx3 .
+Latin indices are used for the Euclidean coordinates and therefore runs from 1 to 3. In this article,
+repeated indices are always summed over. A second frame adapted to the background structure will be
+defined in Section 2.1.
+
+   If f is a scalar function, we define its gradient by ∇f = (∂1 f, ∂2 f, ∂3 f ). If h is a Riemannian metric
+on Σ0 we define
+                                             |∇f |2h = hij ∂i f ∂j f.
+In the particular case of the Euclidean metric we simply write |∇f |2 . Moreover if T and S are two
+symmetric 2-tensors on Σ0 , we define |T · S|h = hij hkℓ Tik Sjℓ and |T |2h = |T · T |h . The trace of T with
+respect to h is defined by trh T = hij Tij .
+
+                                                        4
+1.3.2   Function spaces and asymptotically Euclidean manifold
+                                    1           p
+If x ∈ R3 we set hxi := (1 + |x|2 ) 2 with |x| = (x1 )2 + (x2 )2 + (x3 )2 . We define the following weighted
+Sobolev spaces on R3 .
+Definition 1.1 (Weighted Sobolev spaces). For 1 ≤ p < +∞, δ ∈ R and k ∈ N we define the space
+Wδk,p as the completion of Cc∞ for the norm
+                                                    X
+                                     kukW k,p =               hxiδ+|α| ∇α u          ,
+                                          δ                                     Lp
+                                                  0≤|α|≤k
+
+where the Lp norm is defined with the Euclidean volume element. We extend this definition to tensors
+of any type by summing over all components in the Euclidean coordinates. Some special cases are Hδk :=
+Wδk,2 and Lpδ := Wδ0,p .
+   We also define the following L∞ -based spaces:
+Definition 1.2. For k ∈ N and δ ∈ R we define Cδk as the completion of Cc∞ for the norm
+                                                  X
+                                     kukC k =               hxiδ+|α| ∇α u            ,
+                                           δ                                L∞
+                                                0≤|α|≤k
+
+
+   In the following proposition we recall some useful facts about these spaces (see [CB09] for the proofs).
+Proposition 1.1. Let s, s′ , s1 , s2 , m ∈ N, δ, δ ′ , δ1 , δ2 , β ∈ R and 1 ≤ p < +∞.
+  1. If s ≤ min(s1 , s2 ), s < s1 + s2 − 3p and δ < δ1 + δ2 + p3 we have the continuous embedding
+
+                                                Wδs11 ,p × Wδs22 ,p ⊂ Wδs,p .
+
+  2. If m < s − 3p and β ≤ δ + p3 we have the continuous embedding
+
+                                                       Wδs,p ⊂ Cβm .
+
+    The background metric and the solution of the constraint equations we will produce are asymptotically
+Euclidean, meaning that they converge in some sense to the Euclidean metric at infinity. We give the
+definition of [CBIY00].
+Definition 1.3 (Asymptotically Euclidean initial data). Let ḡ be a metric on R3 and K a symmetric
+2-tensor on R3 . If k > 52 and δ > − 23 , we say that the pair (ḡ, K) is Hδk asymptotically flat if
+                                                                     k−1
+                                        ḡ − e ∈ Hδk    and     K ∈ Hδ+1 .
+
+    Note that the restrictions on k and δ in the previous definition ensure that ḡ is C 1 and ḡ − e tends
+                                                        1
+to 0 at infinity, since Proposition 1.1 implies Hδk ֒−
+                                                     → Cδ+ 3.
+                                                                 2
+
+
+Remark 1.1. While the assumptions in Definition 1.3 are adapted to the inversion of elliptic operators,
+the decay assumption δ > − 32 is too weak to be able to define the ADM mass of ḡ. Introduced in [ADM08],
+the ADM mass of an asymptotically Euclidean manifold is defined by
+                                                 Z      X
+                                       1
+                          M (ḡ) =          lim             (∂i ḡij − ∂j ḡii ) νj dµ,
+                                     16π R→+∞ ∂BR i,j
+
+where ν is the outgoing normal to the spheres ∂BR and dµ the measure on these spheres. Since the
+volume of the spheres ∂BR grows like R2 , we need to ask for δ ≥ − 21 in Definition 1.3 in order to be able
+to define M (ḡ) in general. See also Remark 2.1.
+
+
+
+
+                                                          5
+1.3.3   Elliptic estimates
+Solving the constraint equations with the conformal method requires to invert the elliptic operators ∆γ
+and divγ Lγ , for γ a Riemannian metric. The first one is the Laplace-Beltrami operator acting on scalar
+functions and the second one is the conformal Laplacian acting on vector field, see Section 4.2 for their
+exact definition. The metric γ will be defined in Section 4.1 but we can already say that it will be close
+to a background metric ḡ0 , itself close to the Euclidean metric e on R3 . We will benefit from this fact
+and invert ∆ = ∆e and dive Le rather than ∆γ and divγ Lγ , which have oscillating coefficients. The
+following proposition gives the desired inversion properties. The proof of its first part can be found in
+[McO79] while the second part is proved in [CBIY00].
+Proposition 1.2. If − 23 < δ < − 21 then ∆ : Hδ2 −→ L2δ+2 and dive Le : Hδ2 −→ L2δ+2 are isomorphisms.
+
+1.3.4   High-frequency notations
+In this article we consider high-frequency quantities, i.e tensors of all types including scalar functions,
+metrics, 1-forms etc. A quantity is said to be high-frequency if it admits an expansion in powers of the
+small parameter λ with coefficients of the form
+                                                  u 
+                                                     0
+                                                T        f                                           (1.17)
+                                                    λ
+where f depends only on x ∈ Σ0 and T is an oscillating function, i.e an element of
+
+                        {θ ∈ R 7−→ sin(kθ) | k ∈ N} ∪ {θ ∈ R 7−→ cos(kθ) | k ∈ N} .                       (1.18)
+
+When considering a high-frequency quantity such as a tensor S, we denote by S (i) the coefficients of λi
+in the expansion defining S, which thus expands formally as
+                                                X
+                                           S=      λi S (i) .
+                                                       i∈Z
+
+Note
+P that    S (i) is a tensor of the same type as S. Moreover, if j ∈ Z we define S (≥j) by S (≥j) =
+       k−j (k)
+  k≥j λ   S . This allows us to clearly troncate high-frequency expansions at a fixed order as in
+                                               X
+                                         S=           λk S (k) + λj S (≥j) .
+                                              k≤j−1
+
+To emphasize
+               the fact that a high-frequency coefficient S (i) of a tensor S is oscillating we will often write
+  (i) u0
+S     λ    instead of just S (i) .
+
+   In order to describe concisely the oscillating behaviour of a high-frequency coefficient S (i) of a tensor
+S, we write for A a finite subset of (1.18)
+                                                   osc
+                                                       X
+                                             S (i) ∼      T(θ)
+                                                          T∈A
+
+                          (i)
+if there exists tensors (ST )T∈A of the same type as S (i) such that
+                                                 X  u0  (i)
+                                         S (i) =   T         ST .
+                                                         λ
+                                                   T∈A
+
+This notation allows us to compute the oscillating behaviour of non-linear quantities without caring
+                                                 (i)                 osc
+too much about the non-oscillating coefficients ST . Note that S (i) ∼ 1 simply means that S (i) is
+                                        u0
+non-oscillating, i.e does not depend on λ .
+                                                                                          u0
+   In terms of derivation, we use the symbol θ for    the derivation with respect to the λ variable. For
+                                                  u0
+example, if f is a scalar function and if g = T λ f then
+                                                       u 
+                                                          0
+                                             ∂θ g = T′       f.
+                                                         λ
+
+                                                         6
+1.4    Acknowledgment
+The author would like to thank Caterina Vâlcu for all the helpful discussions.
+
+
+2     Statement of the results
+In this section, we give the assumptions on the background, state our main result and discuss its main
+application.
+
+2.1    The background
+The background metric and 2-tensor (ḡ0 , K0 ) solve (1.5)-(1.7) with F0 and u0 two scalar functions defined
+on R3 . The full background solution is then (ḡ0 , K0 , F0 , u0 ) and we make some assumptions on it.
+    • Assumptions on (ḡ0 , K0 ). Even though (ḡ0 , K0 ) satisfies non-vacuum constraint equations, the
+      sources are compactly supported (see (2.2) below) and we assume that (ḡ0 , K0 ) corresponds to
+      asymptotically Euclidean and highly regular initial data. By this we mean that there exists δ > − 32 ,
+      a large integer N ≥ 10 and ε > 0 such that
+
+                                             kḡ0 − ekH N +1 + kK0 kH N ≤ ε.                                       (2.1)
+                                                        δ               δ+1
+
+
+
+      We denote by D̄ the covariant derivative associated to ḡ0 .
+    • Assumptions on F0 . The density F0 is supported in a ball of size R > 0 in R3 , i.e
+                                                  
+                               supp(F0 ) ⊂ BR := x ∈ R3 |x| ≤ R .                                                  (2.2)
+
+      It also enjoys some regularity:
+
+                                                        kF0 kH N ≤ ε                                               (2.3)
+
+      where ε is defined above.
+    • Assumptions on u0 . There exists a constant non-zero vector field z = (z1 , z2 , z3 ) such that
+
+                                                    k∇u0 − zkH N ≤ ε                                               (2.4)
+                                                                  δ+1
+
+
+      where ∇u0 = (∂1 u0 , ∂2 u0 , ∂3 u0 ) is the euclidean gradient of u0 . By taking ε small enough in (2.4)
+      we can assume that |∇u0 | is uniformly bounded from below, which implies that u0 has no critical
+      points. Moreover, the level hypersurfaces of u0 defined by
+                                                     
+                                              P0,u = x ∈ R3 u0 (x) = u
+
+      foliates R3 and have the topology of planes thanks to (2.4). This allows us to define a particular
+      frame at each point of R3 . We define the vector field
+
+                                                          ḡ ij ∂i u0 ∂j
+                                                    N0 = − 0             .
+                                                            |∇u0 |ḡ0
+
+      It satisfies ḡ0 (N0 , N0 ) = 1 and is orthogonal to the hypersurface P0,u . We consider at each point
+      x ∈ R3 an orthonormal basis (e1 , e2 ) of Tx P0,u for the metric ḡ0 . The frame (N0 , e1 , e2 ) will play a
+      crucial role in our construction. While we reserve the usual latin indices for the coordinates system
+      (x1 , x2 , x3 ), i.e i, j ∈ {1, 2, 3}, the bold latin indices are used for the frame (e1 , e2 ), i.e i, j ∈ {1, 2}.
+In this article, we don’t prove that a background solution (ḡ0 , K0 , F0 , u0 ) solving (1.5)-(1.7) and satisfying
+the above assumptions exists. We refer to [CBIY00] for the details of how one can solve the constraint
+equations with sources in the asymptotically Euclidean setting.
+
+
+
+
+                                                            7
+2.2     Solving the constraint equations
+The following theorem is the main result of this article.
+Theorem 2.1. Let (ḡ0 , K0 , F0 , u0 ) be the solution of the maximal constraint equations coupled with a
+null dust described in Section 2.1, and let ε > 0 be the smallness threshold. There exists ε0 = ε0 (δ, R) > 0
+such that if 0 < ε ≤ ε0 , there exists for all λ ∈ (0, 1] a solution (ḡλ , Kλ ) solution of the vacuum constraint
+equations (1.2)-(1.3) on R3 of the form
+                                 u                                                     
+                                   0                      u0                   2u0
+               ḡλ = ḡ0 + λ cos       F̄ (1) + λ2 sin        F̄ (2,1) + cos          F̄ (2,2) + λ2 h̄λ ,    (2.5)
+                                  λ                       λ                      λ
+                       (0)       (1)           (≥2)
+              Kλ = Kλ + λKλ + λ2 Kλ                   ,                                                         (2.6)
+
+with
+                                             1   u 
+                                   (0)               0
+                                  Kλ = K0 + sin          |∇u0 |ḡ0 F̄ (1) ,                                     (2.7)
+                                             2      λ                 
+                                           u                   2u0
+                                   (1)       0    (1,1)
+                                  Kλ = cos      K       + sin              K (1,2) .                            (2.8)
+                                            λ                      λ
+Moreover:
+  (i) the tensors F̄ (1) , F̄ (2,1) and F̄ (2,2) are supported in {|x| ≤ R} and there exists Ccons = Ccons (δ, R) >
+      0 such that
+
+                                 F̄ (1)        + F̄ (2,1)                + F̄ (2,2)            ≤ Ccons ε,
+                                          HN                H N −1                    H N −1
+
+
+ (ii) the tensor F̄ (1) is ḡ0 -traceless, tangential to P0,u and satisfies
+                                                                   2
+                                                          F̄ (1)         = 8F02 ,                               (2.9)
+                                                                   ḡ0
+
+
+(iii) K (1,1) and K (1,2) are given by
+                            1       (1)     1  kℓ                             
+                                                                                  (1)
+                  K (1,1) =   N0 F̄ij +          ḡ0 (K0 )(iℓ − N0ℓ Γ(ḡ0 )kℓ(i F̄j)k                          (2.10)
+                            2               2
+                                                                                                   
+                                   1              kℓ              kℓ                   1 kℓ             (1)
+                            +                 K0 ∂k u0 ∂ℓ u0 + ḡ0 ∂k u0 ∂ℓ |∇u0 |ḡ0 − ḡ0 ∂k ∂ℓ u0 F̄ij
+                              2|∇u0 |ḡ0                                               2
+                              1
+                            − |∇u0 |ḡ0 F̄ (2,1) ,
+                              2
+                  K (1,2) = |∇u0 |ḡ0 F̄ (2,2) ,                                                               (2.11)
+
+                              (≥2)
+ (iv) the tensors h̄λ and Kλ         belong to the spaces Hδ5 and Hδ+1
+                                                                   4
+                                                                       respectively and satisfy
+
+                                               max λr ∇r+1 h̄λ L2                   ≤ Ccons ε,                 (2.12)
+                                           r∈J0,4K                          δ+r+1
+
+                                                               (≥2)
+                                           max λr ∇r Kλ                             ≤ Ccons ε.                 (2.13)
+                                          r∈J0,4K                         L2δ+r+1
+
+
+    Note that in Theorem 2.1, the only free data are the background quantities (ḡ0 , K0 , F0 , u0 ). The
+tensors F̄ (1) , F̄ (2,1) and F̄ (2,2) are obtained in the proof and are determined by (ḡ0 , K0 , F0 , u0 ). The only
+freedom lies in the choice of the polarization of F̄ (1) , see the definition of ω (1) in Section 4.1.
+Remark 2.1. Note that if the background metric ḡ0 satisfies a stronger decay assumption, one can define
+its ADM mass (see Remark 1.1). In this case, it is also possible to show the convergence of the ADM
+mass of ḡλ towards the ADM mass of the background when λ tends to 0. Indeed, the high-frequency
+perturbations in (2.5) are compactly supported and only have an impact at infinity through the remainder
+h̄λ , for which we can show enough control in terms of decay and when λ tends to 0.
+
+                                                               8
+2.3    Application to high-frequency vacuum spacetimes
+Even though Theorem 2.1 is formulated in a purely elliptic way, its main purpose is to provide spacelike
+initial data for the high-frequency solutions to (1.1) constructed in [Tou22] in generalised wave gauge.
+More precisely, in this article we construct a family of Lorentzian metric (gλ )λ∈(0,1] of the form
+                                                u             u         
+                                                  0               0
+                               gλ = g0 + λg (1)      + λ2 g (2)      + O λ2                         (2.14)
+                                                 λ               λ
+where the g (i) are periodic and smooth functions of their argument uλ0 and where (g0 , F0 , u0 ) is a given
+solution of the Einstein-null dust system (1.10)-(1.12) with initial data on Σ0 given by (ḡ0 , K0 , F0 , u0 )
+described in Section 2.1. In this section, let us discuss how it affects the construction of Theorem 2.1.
+
+    Since ḡλ is the induced metric of gλ on Σ0 , the oscillating behaviours of g (1) and g (2) in [Tou22]
+explains the high-frequency expansion of ḡλ in (2.5). In particular, we have g (1) = cos uλ0 F (1) with
+F (1) ↾ Σ0 = F̄ (1) . The fact that F̄ (1) is ḡ0 -traceless and tangential
+                                                                           to P0,u translates as an initial
+polarization condition for F (1) equivalent to Rµν (gλ ) = O λ0 .
+Remark 2.2. These conditions correspond exactly to the definition of the TT gauge in the linearized
+gravity setting for a plane wave propagating in the N0 direction. Note that N0 is not a constant vector
+field, therefore strictly speaking a plane wave can’t propagate in the N0 direction. However, as (2.1) and
+(2.4) show, N0 is close to the z direction and the analogy with the TT gauge of linearized gravity is thus
+valid.
+    In [Tou22], these polarization conditions are propagated by the transport equation that F (1) must
+satisfy in the spacetime so that Rµν (gλ ) = O λ1 , namely
+
+                                         −2DL0 F (1) + (g0 u0 )F (1) = 0,                               (2.15)
+
+where D is the covariant derivative associated to g0 and L0 = −g0µν ∂µ u0 ∂ν is the spacetime gradient of
+u0 . Moreover, in [Tou22] we assume without loss of generality that ∂t is the unit normal to Σ0 for g0 and
+that u0 solves the eikonal equation (see (1.11)), which thus give ∂t u0 = |∇u0 |ḡ0 and L0 = |∇u0 |ḡ0 (∂t +N0 )
+on Σ0 . This also implies that on Σ0 we have
+                                           u                         u 
+                               (1)              0              (1)         0        (1)
+                         ∂t λgij = − sin           |∇u0 |ḡ0 Fij + λ cos      ∂t Fij                      (2.16)
+                                               λ                          λ
+           (1)
+where ∂t Fij on Σ0 is directly given by the first order transport equation (2.15). Note in particular that
+thanks to our previous geometric assumption on ∂t and u0 on Σ0 and thanks to the wave gauge condition
+                                                                                    (1)
+that g0 is also assumed to satisfy in the spacetime, we can completely rewrite ∂t Fij ↾ Σ0 given by (2.15)
+in terms of ḡ0 , K0 and F̄ (1) . For instance, we can show that
+                    1                                                              1
+                   − g0 u0 ↾ Σ0 = (K0 )kℓ ∂k u0 ∂ℓ u0 + ḡ0kℓ ∂k u0 ∂ℓ |∇u0 |ḡ0 − ḡ0kℓ ∂k ∂ℓ u0 .
+                    2                                                              2
+A similar treatment can be applied to all the terms in (2.15). Now, on the one hand, Kλ must be the
+second fundamental form − 12 LTλ gλ of Σ0 , where Tλ is the unit normal to Σ0 for gλ . On the other hand,
+                                                                                            (0)       (1)
+we choose data in [Tou22] such that Tλ = ∂t + O λ2 . Therefore, the oscillating parts of Kλ and Kλ
+must be consistent with (2.16), which explains expressions (2.7) and (2.10).
+Remark 2.3. This entanglement between the construction of the data and the evolution equations in the
+spacetime is characteristic of the present high-frequency setting. Indeed, the spacelike constraint equations
+give two initial data, roughly g ↾ Σ0 and ∂t g ↾ Σ0 , while the oscillating terms in the spacetime ansatz
+satisfy first order transport equations which only require g ↾ Σ0 and prescribe, in part, ∂t g ↾ Σ0 .
+   Finally, note that the use of Sobolev spaces instead of Hölder spaces in Theorem 2.1 also comes from
+the application to [Tou22], since Sobolev spaces are more suited to non-linear wave equations. Similarly,
+the constraint N ≥ 10 allows us to perform a bootstrap argument for the remainder in [Tou22] using
+only L2 − L∞ estimates.
+
+
+                                                          9
+3     Strategy of proof
+In this section, we present the strategy of the proof of Theorem 2.1, which consists mainly in an adaptation
+of the conformal method to the high-frequency setting.
+Remark 3.1. From now on and until Section 7 we drop the index λ in the solution (ḡλ , Kλ ) obtained
+in Theorem 2.1 and simply write (ḡ, K).
+
+3.1    High-frequency expansion of the parameters
+We start by giving and motivating the expansions of the parameters of the conformal method, i.e the
+metric γ, the scalar function τ and the TT-tensor σ.
+
+    Since the metric ḡ obtained in Theorem 2.1 will ultimately inherit its properties from the metric γ
+defining the conformal class, γ needs needs to fulfill two requirements: it needs to oscillate and to be
+close to ḡ0 . Therefore, we define γ by
+                                                      u             u 
+                                                        0               0
+                                     γ = ḡ0 + λγ (1)      + λ2 γ (2)      ,                           (3.1)
+                                                       λ               λ
+                                             
+where we recall that the notation γ (i) uλ0 is used to emphasize the fact that γ (i) is a linear combination
+of terms of the form (1.17). See Section 4.1 for the exact definition of γ (1) and γ (2) .
+
+   Similarly, we want K to be close to K0 (in a weak sense since it is at the level of one derivative of
+the metric, see (1.4)) and K0 is assumed to be ḡ0 -traceless. We thus define τ to be of order λ1 , i.e
+                                                       u 
+                                                          0
+                                           τ = λτ (1)         .                                         (3.2)
+                                                         λ
+The fact that the high-frequency perturbations don’t contribute to the mean curvature at the λ0 order
+will be justified in the proof,                                in Theorem 2.1: the contribution at λ0 order
+                              but this(1)can already be seen(1)
+                   1      u0
+to K is given by 2 sin λ |∇u0 |ḡ0 F̄      (see (2.7)), and F̄   is ḡ0 -traceless.
+
+    The definition of the TT-tensor σ requires a special construction linked to expressions (2.10)-(2.11).
+Since it involves also the expansion of the solution ϕ given in the next section, we postpone the discussion
+of this special construction to Section 3.3. However, we can already give its high-frequency expansion:
+                                      u           u             u        
+                                        0              0                0
+                            σ = σ (0)      + λσ (1)       + λ2 σ (2)        +σe .                      (3.3)
+                                       λ              λ                λ
+Here, σ
+      e is a non-oscillating remainder whose role is to solve the equations defining the class of TT-tensors,
+that is divγ σ = 0 and trγ σ = 0, with γ defined by (3.1).
+
+3.2    High-frequency expansion of the solutions
+The solutions (ϕ, W ) need to solve equations (1.15)-(1.16), where the parameters defined above appear
+as coefficients. To understand the expansions for (ϕ, W ), let us look at the effect of the expansions
+(3.1)-(3.2)-(3.3) on the equations (1.15)-(1.16).
+
+    A standard feature of high-frequency quantities is that they lose one power of λ per derivative. In
+(1.15), derivatives of the metric γ only appear in its scalar curvature R(γ) and we can derive from (3.1)
+that
+                                        |∇u0 |2ḡ0 2  (1)           (1)
+                                                                                
+                               R(γ) =             ∂θ γN0 N0 − trḡ0 γij + O λ0 .                        (3.4)
+                                          λ
+                                                                 
+Therefore, if γ (1) is well-chosen, the RHS of (1.15) is O λ0 . This implies that the first oscillating term
+in ϕ must be at order λ2 , since ∆γ is a second order elliptic operator. More precisely we choose
+                                                    u                  u 
+                                                        0                    0
+                                 ϕ = 1 + λ2 ϕ(2)           +ϕe + λ3 ϕ(3)        ,                       (3.5)
+                                                       λ                    λ
+
+                                                     10
+where ϕe is a non-oscillating remainder. The constant coefficient in (3.5) ensures that ḡλ = ḡ0 + O (λ).
+Even though ϕ(3) appears after the remainder ϕ e in the ansatz for ϕ, it appears before ϕ
+                                                                                        e in the hierarchy
+obtained from (1.15), again since ∆γ is a second order elliptic operator.
+                                                    
+  Similarly, (3.2) and (3.5) imply that ϕ6 dτ = O λ0 and the ellipticity of divγ Lγ allows us to choose
+W of the following form
+                                            u                 
+                              W = λ2 W (2)
+                                               0   f + λ3 W (3) u0 ,
+                                                  +W                                               (3.6)
+                                              λ                    λ
+      f is a non-oscillating remainder.
+where W
+
+     As is standard when considering high-frequency expansions, we obtain a hierarchy of equations. Very
+schematically, one can say that ϕ(2) and ϕ(3) (resp. W (2) and W (3) ) will solve the orders λ0 and λ1 of
+(1.15) (resp. (1.16)), while the non-oscillating remainder ϕ        f ) will solve the orders higher than
+                                                           e (resp. W
+λ2 .
+
+    Even though the operators ∆γ and divγ Lγ are both second order elliptic operators, they depend
+differently on γ. Indeed, the coefficients of ∆γ depend on γ and ∇γ only, while the coefficients of divγ Lγ
+also depend on ∇2 γ. From (3.1), we thus see that divγ Lγ loses inherently one power of λ. The analysis of
+the last equations in the hierarchy will therefore differ from the hamiltonian to the momentum constraint.
+
+3.3    The TT-tensor
+In this section, we give more details on the definition of σ, and in particular the first two
+                                                                                            terms in its
+high-frequency expansion (3.3), i.e σ (0) and σ (1) . Thanks to (3.5) we have ϕ = 1 + O λ2 which implies
+that
+
+                                    K (0) = σ (0) + (Lγ W )(0) ,                                         (3.7)
+                                                                1
+                                    K (1) = σ (1) + (Lγ W )(1) + ḡ0 τ (1) ,                             (3.8)
+                                                                3
+where we used (1.14), (3.1) and (3.2). As explained in Section 2.3, the expressions of K (0) and K (1) are
+actually prescribed the application of Theorem 2.1 to the definition of initial data for (1.1). Therefore,
+(2.7)-(2.11) are used to define K (0) and K (1) , while σ (0) and σ (1) are defined a posteriori such that
+(3.7)-(3.8) hold. We are then left with the task of showing that σ (0) + λσ (1) defines an approximate
+TT-tensor and of constructing an exact one, with the help of σ (2) and the remainder σ     e introduced in
+(3.3). The full construction of σ is the content of Sections 5.3 and 5.4.
+
+    This procedure goes against the standard conformal method, where one starts by defining the param-
+eters, then solve for the (ϕ, W ), and finally obtain (ḡ, K) via (1.13)-(1.14). This is another characteristic
+feature of the high-frequency setting, which originates in the redundancy described in Remark 2.3.
+
+3.4    Outline of the proof
+We give here the outline of the rest of this article, which proves Theorem 2.1.
+   • In Section 4 we define the metric γ and compute useful high-frequency expansions such as its scalar
+     curvature R(γ) or differential operators depending on γ and appearing in the constraint equations.
+   • In Section 5 we define ϕ(2) , ϕ(3) and W (2) such that they solve the first orders of the constraint
+     equations and by doing so we also define the parameter τ . This section is concluded by the
+     construction of the TT-tensor σ.
+   • In Section 6 we fully solve the constraint equations with a fixed point argument for the remainders
+     e and W
+     ϕ      f (we also define W (3) in the process).
+
+   • In Section 7 we conclude the proof of Theorem 2.1 by proving (2.12) and (2.13).
+
+
+                                                      11
+4     High-frequency conformal class
+In this section we define the metric γ on Σ0 , that is the prefered member of the conformal class in which
+we look for ḡ according to (1.13).
+
+4.1     Definitions and first computations
+We choose
+
+                                              γ = ḡ0 + λγ (1) + λ2 γ (2) ,                                        (4.1)
+
+where
+                                                              u 
+                                                                   0
+                                              γ (1) = cos      F0 ω (1) ,                                          (4.2)
+                                                            λ
+                                                          u 
+                                                            0
+                                              γ (2) = sin      ω (2) .                                             (4.3)
+                                                           λ
+The two symmetric 2-forms ω (1) and ω (2) are directly defined in the frame (N0 , e1 , e2 ).
+    • Definition of ω (1) . The coefficients of ω (1) in the frame (N0 , e1 , e2 ) are constants and satisfy
+                                                                          (1)
+                                                                        ωN0 i = 0,                                 (4.4)
+                                                           (1)     (1)
+                                                          ω11 + ω22 = 0,                                           (4.5)
+                                                       2        2
+                                                    (1)        (1)
+                                                   ω11 + ω12           = 4.                                        (4.6)
+
+
+    • Definition of ω (2) . The 2-form ω (2) depends on ω (1) in the following way: all the coefficients of
+                                                                    (2)       (2)
+      ω (2) in the frame (N0 , e1 , e2 ) are set to be zero except ωN0 1 and ωN0 2 which are defined by
+
+                  (2)       1                                         1           (1)                         
+                ωN0 j =         2   (divḡ0 |∇u0 |ḡ0 F0 ω (1) )j −           F0 ωij DN0 N0i − ḡ0ik (K0 )N0 k .   (4.7)
+                          |∇u0 |ḡ0                                 |∇u0 |ḡ0
+
+      This expression will be justified in the proof of Lemma 5.3, where we construct the TT-tensor of
+      the conformal method.
+
+Remark 4.1. The properties (4.4) and (4.5) and the symmetry of ω (1) imply that the tensor γ (1) is a
+linear combination of the tensors
+
+                                  e1 ⊗ e1 − e2 ⊗ e2       and          e1 ⊗ e2 + e2 ⊗ e1 .
+
+This is the equivalent of the 2 degrees of freedom (or polarization) of the TT gauge in the linearized gravity
+setting where g0 is replaced by the Minkowskian metric, see Remark 2.2. The choice of the polarization
+                              (1)        (1)
+of ω (1) , i.e the choice of ω11 and ω12 under the constraint (4.6), is the only freedom we have in the
+                             (1)   (2,1)
+definition of the tensors F̄ , F̄        and F̄ (2,2) .
+    We define
+
+                                                    F̄ (1) = F0 ω (1) .                                            (4.8)
+
+The following lemma summarizes the important properties of F̄ (1) .
+
+Lemma 4.1. The symmetric 2-tensor F̄ (1) is supported in BR , ḡ0 -traceless and P0,u -tangential. More-
+over, (2.9) holds and
+
+                                                     F̄ (1)            . ε,                                        (4.9)
+                                                              HN
+
+with a constant depending only on δ and R.
+
+
+                                                              12
+Proof. The support property is implied by the support property of F0 . The property (4.4) implies that
+F̄ (1) is P0,u -tangential, which together with (4.5) implies that F̄ (1) is ḡ0 -traceless since
+                                                           (1)         (1)      (1)
+                                          trḡ0 F̄ (1) = F̄N0 N0 + F̄11 + F̄22 .
+
+Moreover, (4.6) and (4.8) imply (2.9). The estimation (4.9) comes from (2.3) and (2.4), the latter allowing
+                                                                                  (1)
+us to estimate the coefficients of ω (1) in the usual Euclidean coordinates, i.e ωij .
+  The following lemma gives the expansion of the scalar curvature of γ. This will be used to solve the
+Hamitonian constraint (1.15).
+Lemma 4.2. We have
+
+                                          R(γ) = R(0) + λR(1) + λ2 R(≥2) ,
+
+with
+                                                                        
+                                                                     2u0
+                           R(0) = R(ḡ0 ) − |∇u0 |2ḡ0 F02 − 7 cos         |∇u0 |2ḡ0 F02                (4.10)
+                                                                      λ
+                                         u                                             
+                                            0               (1)               1
+                                  + sin       |∇u0 |ḡ0 F̄ℓj −ḡ0ij ∂i N0ℓ + N0 ḡ0ℓj ,
+                                           λ                                  2
+
+and
+
+                                     R(1) + R(≥2) . γ −2 ∂ 2 γ + γ −3 (∂γ)2 .                            (4.11)
+
+Moreover
+                                               osc
+                                        R(1) ∼ cos(θ) + sin(2θ) + cos(3θ).                               (4.12)
+
+Proof. We recall the definition of the scalar curvature
+                                                                                            
+                     R(γ) = γ ij ∂k Γ(γ)kij − ∂i Γ(γ)kjk + Γ(γ)kkℓ Γ(γ)ℓij − Γ(γ)kiℓ Γ(γ)ℓjk .
+
+We start by giving an estimation up to second order in λ of the inverse of γ:
+                                      u 
+                                        0
+                 γ ij = ḡ0ij − λ cos      (F̄ (1) )ij                                                   (4.13)
+                                      λ
+                                      u                               u            
+                                        0                      (1)        0                   
+                        + λ2 cos2          ḡ0ik (F̄ (1) )jℓ F̄kℓ − sin      (ω (2) )ij + O λ3 ,
+                                       λ                                 λ
+where on the RHS all the inverses are taken with respect to the background metric ḡ0 . We now expand
+the Christoffel symbols of γ, we obtain
+                                                                                   
+                            Γ(γ)kij = Γ(ḡ0 )kij + (Γ̃(0) )kij + λ(Γ(1) )kij + O λ2 ,           (4.14)
+
+with
+                                         1   u                                         
+                                                0                      (1)            (1)
+                         (Γ̃(0) )kij = − sin         ḡ0kℓ ∂(i u0 F̄ℓj) − ∂ℓ u0 F̄ij ,                   (4.15)
+                                         2     λ
+                                       1   u                                        
+                            (1) k             0                     (2)            (2)
+                         (Γ )ij = cos             ḡ0kℓ ∂(i u0 ωℓj) − ∂ℓ u0 ωij                          (4.16)
+                                       2     λ
+                                                    
+                                         1     2u0                                        u 
+                                                                              (1)            0
+                                       + sin             (F̄ (1) )kℓ ∂(i u0 F̄ℓj) + cos        Q̄kij ,
+                                         4      λ                                           λ
+
+where we defined
+                               1 kℓ       (1)         (1)
+                                                            1                                    
+                     Q̄kij =     ḡ0 ∂(i F̄ℓj) − ∂ℓ F̄ij − (F̄ (1) )kℓ ∂(i (ḡ0 )ℓj) − ∂ℓ (ḡ0 )ij .
+                               2                             2
+
+
+
+                                                              13
+             (1)
+By using F̄N0 i = 0 and trḡ0 F̄ (1) = 0, we can compute useful contractions of Q̄kij . We first look at Q̄kjk
+which vanishes thanks to trḡ0 F̄ (1) = 0:
+                                1  kℓ       (1)
+                                                                          1
+                      Q̄kjk =       ḡ0 ∂j F̄ℓk − (F̄ (1) )kℓ ∂j (ḡ0 )ℓk = ∂j trḡ0 F̄ (1) = 0.       (4.17)
+                                2                                          2
+                        (1)
+Using in addition F̄N0 i = 0 we have:
+                                                                            
+                                                             (1) 1       (1)
+                    ḡ0ij (N0 )k Q̄kij = ḡ0ij N0ℓ      ∂i F̄ℓj − ∂ℓ F̄ij
+                                                                 2
+                                                      (1)      1                       (1)        1 (1)
+                                         = ḡ0ij ∂i F̄N0 j − N0 trḡ0 F̄ (1) − ḡ0ij F̄ℓj ∂i N0ℓ + F̄ℓj N0 ḡ0ℓj
+                                                              2                                 2
+                                               (1)        ij       1        ℓj
+                                         = F̄ℓj −ḡ0 ∂i N0ℓ + N0 ḡ0 .                                                                   (4.18)
+                                                                   2
+
+   Since the scalar curvature contains first derivatives of the Christoffel symbols, R(γ) contains a priori
+a λ−1 contribution from ∂θ Γ̃(0) , but thanks to the properties of F̄ (1) we can see that it vanishes. Indeed
+we have
+                                                                                     
+                             R(−1) = ḡ0ij ∂k u0 ∂θ (Γ̃(0) )kij − ∂i u0 ∂θ (Γ̃(0) )kjk ,
+
+       (1)
+and F̄N0 i = 0 and trḡ0 F̄ (1) = 0 imply that
+
+                                               ḡ0ij (Γ̃(0) )kij = 0     and (Γ̃(0) )kjk = 0.                                            (4.19)
+
+Let us now look at the λ0 terms in R(γ). Using again (4.19) we obtain:
+                                                                       
+       R(0) − R(ḡ0 ) = ḡ0ij ∂k u0 ∂θ (Γ(1) )kij − ∂i u0 ∂θ (Γ(1) )kjk
+                              + ḡ0ij ∂k (Γ̃(0) )kij − 2ḡ0ij (Γ̃(0) )kiℓ Γ(ḡ0 )ℓjk
+                                       u                                                           
+                                           0
+                              − cos            (F̄ (1) )ij ∂k u0 ∂θ (Γ̃(0) )kij − ∂i u0 ∂θ (Γ̃(0) )kjk − ḡ0ij (Γ̃(0) )kiℓ (Γ̃(0) )ℓjk
+                                   λ                                                
+                        = ḡ0ij ∂k u0 ∂θ (Γ(1) )kij − ∂i u0 ∂θ (Γ(1) )kjk
+                              + ḡ0ij ∂k (Γ̃(0) )kij − 2ḡ0ij (Γ̃(0) )kiℓ Γ(ḡ0 )ℓjk
+                                       u 
+                                           0
+                              − cos            (F̄ (1) )ij ∂k u0 ∂θ (Γ̃(0) )kij − ḡ0ij (Γ̃(0) )kiℓ (Γ̃(0) )ℓjk ,
+                                          λ
+where we used (F̄ (1) )ij ∂i u0 = 0. We set
+                                                                             
+                          I := ḡ0ij ∂k u0 ∂θ (Γ(1) )kij − ∂i u0 ∂θ (Γ(1) )kjk ,
+                          II := ḡ0ij ∂k (Γ̃(0) )kij − 2ḡ0ij (Γ̃(0) )kiℓ Γ(ḡ0 )ℓjk ,
+                                          u 
+                                             0
+                         III := − cos              (F̄ (1) )ij ∂k u0 ∂θ (Γ̃(0) )kij − ḡ0ij (Γ̃(0) )kiℓ (Γ̃(0) )ℓjk ,
+                                            λ
+and compute further each of these terms. The term I contains all the contributions from Γ(1) and (4.16)
+implies
+                   u                                1             
+                                                                 2u0                         2
+                       0                  (2)     (2)
+           I = sin          |∇u0 |2ḡ0 ω11 + ω22 − cos                    |∇u0 |2ḡ0 F̄ (1)
+                      λ                                   2       λ                          ḡ0
+                      u                                  
+                          0      ij           k         k
+                − sin          ḡ0 ∂k u0 Q̄ij − ∂i u0 Q̄jk
+                        λ                            u                                           
+                           2u0            2     2         0              (1)        ij     ℓ     1 ℓj
+              = −4 cos              |∇u0 |ḡ0 F0 + sin       |∇u0 |ḡ0 F̄ℓj −ḡ0 ∂i N0 + N0 ḡ0 ,
+                             λ                           λ                                       2
+
+where we used that the diagonal coefficients of ω (2) in the frame (N0 , e1 , e2 ) vanish in addition to (4.17)-
+(4.18) and (2.9). The term II contains all the linear terms in Γ̃(0) . Note that in the notation ∂k (Γ̃(0) )kij
+
+                                                                        14
+                                                                             u0
+                                                                                  
+the derivative does not hit the oscillating part of Γ̃(0) (i.e sin           λ        in (4.15)). Using (4.19) we obtain
+ḡ0ij ∂k (Γ̃(0) )kij = −(Γ̃(0) )kij ∂k ḡ0ij and
+                                                                               
+                                  II = −(Γ̃(0) )kiℓ ∂k ḡ0iℓ + 2ḡ0ij Γ(ḡ0 )ℓjk = 0,
+
+where we used (Γ̃(0) )kiℓ = (Γ̃(0) )kℓi . The term III contains quadratic terms in Γ̃(0) . Using (4.15) and (2.9)
+we obtain
+                                    u 
+                                         0
+                  III = − cos               (F̄ (1) )ij ∂k u0 ∂θ (Γ̃(0) )kij − ḡ0ij (Γ̃(0) )kiℓ (Γ̃(0) )ℓjk
+                                        λ
+                              1          u                        2       1       u                         2
+                                            0                                            0
+                          = − cos2              |∇u0 |2ḡ0 F̄ (1) + sin2                      |∇u0 |2ḡ0 F̄ (1)
+                              2            λ                        ḡ      4           λ                       ḡ0
+                                                                0
+                                                           2u 0
+                          = −|∇u0 |2ḡ0 F02 − 3 cos                |∇u0 |2ḡ0 F02 .
+                                                            λ
+
+We conclude the proof of (4.10) by adding I and III.
+
+   The proof of (4.12) comes from the schematic formula
+
+                                          R(γ) = γ −2 ∂ 2 γ + γ −3 (∂γ)2 ,
+
+which gives schematically
+                                      2 
+        (1)      −1 (2) −1 (0)   −1 (1)
+      R = (γ ) (γ ) + (γ )                   (∂ 2 γ)(−1) + (γ −1 )(1) (γ −1 )(0) (∂ 2 γ)(0)                       (4.20)
+                          2                                        2          3
+               + (γ −1 )(0) (∂ 2 γ)(1) + (γ −1 )(1) (γ −1 )(0) (∂γ)(0) + (γ −1 )(0) (∂γ)(1) (γ −1 )(0) ,
+
+where we recall that our high-frequency notations introduced in Section 1.3.4 give for instance
+                                             u                     u 
+                                               0                       0
+                            (∂ 2 γ)(1) = cos      ∂ 2 F̄ (1) + 2 cos      ∂ω (2) ,
+                                              λ                       λ
+and
+                                                               u 
+                                                                  0
+                                          (γ −1 )(1) = − cos           F̄ (1) .
+                                                                 λ
+Using (4.1) and (4.13) we obtain
+                                                  osc
+                                       (γ −1 )(0) ∼ 1,
+                                                  osc
+                                       (γ −1 )(1) ∼ cos(θ),
+                                                  osc
+                                       (γ −1 )(2) ∼ 1 + sin(θ) + cos(2θ),
+
+and
+                                                                      osc
+                                              (∂γ)(0) , (∂ 2 γ)(0) ∼ 1 + sin(θ),
+                                                                      osc
+                                 (∂γ)(1) , (∂ 2 γ)(−1) , (∂ 2 γ)(1) ∼ cos(θ).
+
+Using these oscillating behaviours we can prove by a direct computation that R(1) defined by (4.20)
+satisfies (4.12). This concludes the proof of the lemma.
+Remark 4.2. Note that we denote by γ −k any product of k coefficients of the inverse metric γ −1 . This
+also applies to the background inverse metric ḡ0−1 .
+
+
+
+
+                                                          15
+4.2     Expansion of differential operators
+The equations (1.15) and (1.16) involve differential operators depending on the metric γ. When they
+are applied to high-frequency quantities, we need to take into account the expansion (4.1) affecting
+the coefficients of the operators as well as the expansion of the quantities themselves. In this section
+we compute such expansions for all the operators involved, that is the Laplace-Beltrami operator, the
+divergence operator, the conformal Killing operator and the conformal Laplacian.
+
+   In terms of notation, if Pγ is a differential operator acting on tensors of any type and whose coefficients
+depends on γ, we can formally obtain an expansion of Pγ (T ) of the form
+                                                      X
+                                            Pγ (T ) =    λk Pγ[k] (T ).
+                                                                k
+
+where the previous sum has finite support. The bracket notation [k] thus plays the same role for
+differential operators as the parenthesis notation (i) introduced in Section 1.3.4 for tensors.
+
+    Moreover we can mix the two cases, i.e apply differential operators Pγ depending on γ to oscillating
+tensors T uλ0 . The expansion of Pγ (T ) then depends on the order of T 7−→ Pγ (T ) and also γ 7−→ Pγ (T ).
+By the order of γ 7−→ Pγ (T ), we simply mean the top derivative of γ appearing in the coefficients of
+Pγ . Since both oscillating and non-oscillating terms appear in the expansions for the parameters and
+the unknowns of the conformal method (see Section 3.1), we make a difference between the expansions
+for Pγ (T ) when T is non-oscillating and when T is oscillating. Usual capital letters are used in the first
+case and bold capital letters in the second case, i.e
+                                X                         u  X
+                                                               0
+                      Pγ (T ) =     λk Pγ[k] (T ) and Pγ T          =     λk P[k]
+                                                                              γ (T ),
+                                                              λ
+                                       k                                                 k
+
+where the support of the two previous finite sums are a priori different, depending on T and Pγ . This
+explains the difference between Lemmas 4.6 and 4.7 below.
+
+4.2.1   The Laplace-Beltrami operator
+The only differential operator in the hamiltonian constraint (1.15) is the Laplace-Beltrami operator
+associated to γ. If h is a generic Riemannian metric on Σ0 , we define its Laplace-Beltrami operator by
+                                                                      
+                                     ∆h f = hij ∂i ∂j f − Γ(h)kij ∂k f ,
+                                                                          3
+for f a scalar function. Note
+                             that ∆e is the
+                                            usual Laplacian operator on R and is denoted by ∆ in this
+                        0                0
+article. Since γ = O λ and ∂γ = O λ , if f does not admit a high-frequency expansion then
+                                                          
+                                             ∆γ f = O λ0 .
+
+If f admit a high-frequency expansion we have the following lemma.
+                        
+Lemma 4.3. For f uλ0 an oscillating scalar function we have
+                                u    1             1
+                                   0
+                            ∆γ f       = 2 H[−2] (f ) + H[−1] (f ) + H[≥0] (f ),
+                                  λ     λ              λ
+with
+
+                      H[−2] (f ) = |∇u0 |2ḡ0 ∂θ2 f,                                                          (4.21)
+                      H   [−1]                                  ˜ ḡ0 u0 )∂θ f − ḡ ij Γ(ḡ0 )k ∂k u0 ∂θ f,
+                                 (f ) = 2ḡ0ij ∂i u0 ∂j ∂θ f + (∆                                             (4.22)
+                                                                                   0          ij
+
+and
+
+                                           H[≥0] (f ) . γ −1 ∂ 2 f + γ −2 ∂γ∂f .                              (4.23)
+
+
+
+                                                                16
+Proof. We start with the definition of the Laplace-Beltrami operator :
+                          u                   u                     u 
+                               0                     0                         0
+                     ∆γ ϕ           = γ ij ∂i ∂j ϕ       − γ ij Γ(γ)kij ∂k ϕ       .
+                              λ                     λ                         λ
+                                                             (1)
+Using the expansion of the inverse of γ and F̄N0 i = 0 we have
+                       u         1               1  ij                                          
+                          0                                                      ˜ γ u0 )∂θ ϕ + O λ0
+           γ ij ∂i ∂j ϕ         = 2 |∇u0 |2γ ∂θ2 ϕ +     2γ ∂i u0 ∂j ∂θ ϕ + (∆
+                         λ         λ                 λ
+                                     1      2 2       1  ij                                           
+                                                                                  ˜ ḡ0 u0 )∂θ ϕ + O λ0 ,
+                                = 2 |∇u0 |ḡ0 ∂θ ϕ +      2ḡ0 ∂i u0 ∂j ∂θ ϕ + (∆
+                                   λ                  λ
+       ˜        ij
+where ∆h = h ∂i ∂j . Moreover from the decomposition of the Christoffel symbols (4.14) and (4.19) we
+obtain
+                                           u  1
+                                               0
+                          γ ij Γ(γ)kij ∂k ϕ         = ḡ0ij Γ(ḡ0 )kij ∂k u0 ∂θ ϕ + O (λ) .
+                                              λ        λ
+The estimate (4.23) simply comes from the definition of ∆γ .
+
+4.2.2    The divergence operator
+The divergence operator appears in the momentum constraint (1.16) but also in the definition of the
+parameter σ, which in particular needs to be a divergence free tensor for the metric γ. Recall that if
+h is a Riemannian metric on Σ0 and if D(h) denotes the covariant derivative associated, then divh A =
+      (h)                            (h)
+hkℓ Dk Aℓ and (divh B)i = hkℓ Dk Bℓi for A a 1-tensor and B a 2-tensor. The divergence operator only
+depends on first derivatives of γ which are O λ0 so we only need an expansion when the tensor on
+which it acts is itself oscillating.
+                              
+Lemma 4.4. For Aij uλ0 an oscillating symmetric 2-tensor we have
+                                      u     1 [−1]
+                                          0              [0]       [≥1]
+                               divγ A        = dℓ (A) + dℓ (A) + λdℓ (A),
+                                         λ ℓ  λ
+with
+                                            [−1]
+                                        dℓ         (A) = −|∇u0 |ḡ0 ∂θ AN0 ℓ ,                                           (4.24)
+                                             [0]
+                                            dℓ (A) = divḡ0 Aℓ − (ḡ0 )ij (Γ̃(0) )aiℓ Aaj ,                              (4.25)
+and
+                                               [≥1]
+                                             dℓ       (A) . γ −1 ∂A + γ −2 ∂γA .                                         (4.26)
+
+Moreover
+                                                   osc
+                                    d[0] (A) ∼ (1 + sin(θ))A,                                                            (4.27)
+                                      [1]          osc
+                                    d (A) ∼ sin(θ)∂θ A + (cos(θ) + sin(2θ))A.                                            (4.28)
+Proof. We start by using the expansion of the Christoffel’s symbols from (4.14):
+                  u       1                                                                    
+             (γ)     0
+           Di A           = ∂i u0 ∂θ Ajℓ + D̄i Ajℓ − (Γ̃(0) )ai(j Aaℓ) − λ(Γ(1) )ai(j Aaℓ) + O λ2 .
+                    λ jℓ    λ
+We now use the expansion of the inverse of γ:
+         u                 u 
+           0           (γ)      0
+  divγ A       = γ ij Di A
+          λ ℓ                  λ jℓ
+                    1                                                                u 
+                                                                                         0
+               = − |∇u0 |ḡ0 ∂θ AN0 ℓ + divḡ0 Aℓ − ḡ0ij (Γ̃(0) )ai(j Aaℓ) − cos             (F̄ (1) )ij ∂i u0 ∂θ Ajℓ   (4.29)
+                    λh       u                                            u         λ
+                               0                       (1)                        0
+                 + λ cos2         ḡ0ik (F̄ (1) )ja F̄ka ∂i u0 ∂θ Ajℓ − sin          (ω (2) )ij ∂i u0 ∂θ Ajℓ
+                              λ       u                                      λ                                i
+                                          0
+                              − cos            (F̄ (1) )ij D̄i Ajℓ − (Γ̃(0) )ai(j Aaℓ) − ḡ0ij (Γ(1) )ai(j Aaℓ)
+                                        λ
+                         2
+                 +O λ .
+
+
+                                                                   17
+                                         (1)
+This concludes the proof, using F̄N0 i = 0 and ḡ0ij (Γ̃(0) )aij = 0. The estimate (4.26) just comes from
+the definition of the divergence. The oscillating behaviours (4.27) and (4.28) can be directly read on
+(4.29).
+
+4.2.3     The conformal Killing operator
+In order to compute Lγ W in the ansatz for K (1.14), we need to expand the conformal Killing operator
+defined by
+                                               (h)     2
+                                   (Lh A)ij = D(i Aj) − (divh A)hij ,                          (4.30)
+                                                       3
+where A is a 1-tensor. Note that Lh A is a symmetric 2-tensor traceless with respect to h. As for the
+divergence operator, Lγ only depends on first derivatives of γ so only an expansion of Lγ W with W
+oscillating is necessary.
+                           
+Lemma 4.5. Let W uλ0 be an oscillating 1-form. We have
+                               u        1 [−1]
+                                  0                       [0]         [≥1]
+                          Lγ W           = Kij (W ) + Kij (W ) + λKij (W ),
+                                 λ    ij    λ
+where
+         [−1]                     2
+        Kij (W ) = ∂(i u0 ∂θ Wj) + |∇u0 |ḡ0 (ḡ0 )ij ∂θ WN0 ,                                               (4.31)
+                                  3
+                                                2      u                            2
+           [0]                                             0                (1)
+         Kij (W ) = D̄(i Wj) − 2Wk (Γ̃(0) )kij + cos           |∇u0 |ḡ0 F̄ij ∂θ WN0 − divḡ0 W (ḡ0 )ij ,   (4.32)
+                                                3         λ                           3
+and
+                                               [≥1]
+                                         Kij (W ) . |∂W | + γ −1 ∂γW .                                       (4.33)
+
+The following hold:
+                                    trḡ0 K[−1] (W ) = 0,                                                    (4.34)
+                                                            u 
+                                               [0]               0                [−1]
+                                      trḡ0 K (W ) = cos             trF̄ (1) K          (W ).               (4.35)
+                                                                 λ
+The following oscillating behaviour holds
+                                                     osc
+                                    K[0] (W ) ∼ (1 + sin(θ))W + cos(θ)∂θ W.                                  (4.36)
+                                                                                                 u0
+                                                                                                    
+Proof. We start with the covariant derivative of the oscillating 1-form W (·)                    λ :
+             u       1                    u                                                        
+       (γ)       0                               0
+     Di     W         = ∂i u0 ∂θ Wj + D̄i Wj        − Wk (Γ̃(0) )kij + λ(Γ(1) )kij + λ2 (Γ(2) )kij + · · · ,
+                λ   j    λ                      λ
+which also gives us the divergence
+                         u                   u 
+                               0           (γ)         0
+                   divγ W          = γ ij Di    W
+                              λ                       λ     j
+                                     1                              u 
+                                                                        0
+                                   = (ḡ0 )kℓ ∂k u0 ∂θ Wℓ − cos           (F̄ (1) )kℓ ∂k u0 ∂θ Wℓ
+                                     λ                                 λ
+                                     + divḡ0 W − (ḡ0 )kℓ (Γ̃(0) )akℓ Wa + O (λ) .
+We conclude the proof of (4.31)-(4.32) with
+                         u                  u     2      u 
+                               0          (γ)      0                0
+                    Lγ W              = D(i W            − divγ W       γij ,
+                              λ    ij             λ   j)  3        λ
+        (1)
+and F̄N0 i = 0 and (ḡ0 )ij (Γ̃(0) )aij = 0. The trace identities (4.34)-(4.35) and the oscillating behaviour
+(4.36) follows directly from (4.31)-(4.32).
+Remark 4.3. In the previous lemma we used the notation trF̄ (1) K[−1] (W ) to denote
+                                                     [−1]               (1)   [−1]
+                                    (F̄ (1) )ij Kij (W ) = ḡ0ik ḡ0jℓ F̄kℓ Kij (W ),
+
+even though F̄ (1) is not a Lorentzian metric.
+
+                                                            18
+4.2.4    The conformal Laplacian
+The conformal Laplacian associated to a Riemannian metric h is the operator divh Lh acting on 1-tensor.
+It is the only operator considered in this article depending on ∂ 2 γ, i.e second derivatives of the metric
+γ. Indeed Lγ contains the Christoffel symbols of γ through       the covariant derivative, and they are
+differenciated once by the divergence. Since ∂ 2 γ = O λ−1 , this a major difference with the Laplace-
+Beltrami operator or the divergence operator from the point of view of expanding quantities in powers
+of λ. Indeed, this implies that even if the 1-form β is not oscillating, the quantity divγ Lγ β still loses
+one power of λ. If β is oscillating, then divγ Lγ β loses two powers of λ since the conformal Laplacian is
+a second order operator. This explains the two following lemmas.
+Lemma 4.6. Let β be a 1-form. We have
+                                                               1 [−1]
+                                             divγ Lγ β =         M    (β) + M [≥0] (β),
+                                                               λ
+with
+                                                                           u 
+                                             [−1]                            0          (1)
+                                         Mℓ         (β) = |∇u0 |2ḡ0 cos          ḡ0ij F̄iℓ βj ,                   (4.37)
+                                                                            λ
+and
+                      M [≥0] (β) − dive Le β . γ −1 − e−1 |∂ 2 β| + γ −2 ∂γ 1 + γ −1 γ |∂β|                         (4.38)
+
+                                                           + γ −3 (∂γ)2 + γ −2 (∂ 2 γ)(≥0) 1 + γ −1 γ |β|.
+
+Proof. Let ḡ be any Riemannian metric on R3 , we have
+                                                                                                       
+                             ij               2                     ij      k      2        ij       k
+                                                                                                         
+           divḡ Lḡ βℓ = ḡ     ∂i ∂(j βℓ) − ∂ℓ ∂i βj + βk −2ḡ ∂i Γ(ḡ)jℓ + ∂ℓ ḡ Γ(ḡ)ij                         (4.39)
+                                              3                                    3
+                                                                 
+                                                    2                  2                                        
+                          − ḡ ij 2Γ(ḡ)kjℓ ∂i βk + divḡ β∂i ḡjℓ +     −∂i βj ∂ℓ ḡ ij + ḡ ij Γ(ḡ)kij ∂ℓ βk
+                                                    3                  3
+                            − ḡ ij Γ(ḡ)ki(j Lḡ βkℓ) .
+
+In the case of the high-frequency metric γ, the only terms loosing λ1 , i.e contributing to M [−1] (β), are
+the γ −2 ∂ 2 γβ. More precisely, it concerns terms involving ∂ Γ̃(0) , and since ḡ0ij (Γ̃(0) )kij = 0, the only
+contribution is
+                                                                              u 
+                      [−1]                                                      0           (1)
+                    Mℓ (β) = −2βk ḡ ij ∂i u0 ∂θ (Γ̃(0) )kjℓ = |∇u0 |2ḡ0 cos      ḡ0ij F̄iℓ βj ,
+                                                                               λ
+                                   (1)
+where we used (4.15) and F̄N0 i = 0. From (4.39) we also get
+                                                                      
+                                                              2
+                                 dive Le βℓ = eij ∂i ∂(j βℓ) − ∂ℓ ∂i βj ,
+                                                              3
+which concludes the proof of (4.38).
+    The estimation (4.38) will allow us to invert the operator M [≥0] , since we know how to invert dive Le
+(see Proposition 1.2) and since we gain a smallness constant ε in front of ∂ 2 β thanks to (2.1) and (4.13).
+We now state the final lemma of this section, which will allow us to construct high-frequency solutions
+of the momentum constraint. The proof is left to the reader since it follows from Lemmas 4.4 and 4.5.
+                          
+Lemma 4.7. Let W uλ0 be an oscillating 1-form. We have
+                              u          1 [−2]         1 [−1]
+                                    0                                          [≥0]
+                    divγ Lγ W            = 2 Mℓ (W ) + Mℓ (W ) + Mℓ (W ),
+                                   λ   ℓ    λ               λ
+with
+                                                              
+                                     [−2]               [−1]
+                                 Mℓ                K[−1] (W ) ,
+                                            (W ) = dℓ                                                               (4.40)
+                                                                         
+                                  [−1]      [−1]                [0]
+                                 Mℓ (W ) = dℓ      K[0] (W ) + dℓ K[−1] (W ) .                                      (4.41)
+
+
+                                                                    19
+The following oscillating behaviour holds
+
+                         M[−1] (W ) ∼ cos(θ)W + cos(θ)∂θ2 W + (1 + sin(θ))∂θ W.                     (4.42)
+
+    From (4.24), (4.31) and (4.40) we obtain
+                                                                              
+                              [−2]                               1
+                             Mℓ (W ) = |∇u0 |2ḡ0          2              2
+                                                          ∂θ Wℓ + (N0 )ℓ ∂θ WN0 .                   (4.43)
+                                                                 3
+In order to solve the momentum constraint, we need to invert this operator. This is done in the following
+simple lemma.
+Lemma 4.8. If α and β are 1-forms such that
+                                                 1
+                                             αℓ + (N0 )ℓ αN0 = βℓ ,                                 (4.44)
+                                                 3
+then
+                                                      1
+                                             αℓ = βℓ − (N0 )ℓ βN0 .
+                                                      4
+Proof. We contract (4.44) with the vector field N0 to obtain
+                                                      4
+                                                        αN = βN0 .
+                                                      3 0
+Inserting this into (4.44) concludes the proof.
+
+
+5       Approximate solution to the constraint equations
+In this section, we construct an approximate solution to the constraint equations (1.15) and (1.16) by
+solving the λ0 and λ1 Hamiltonian levels and the λ0 momentum level. In the process we will define the
+parameter τ and in Sections 5.3 and 5.4 we construct the parameter σ.
+
+5.1     The approximate Hamiltonian constraint
+We solve the first two levels of the Hamiltonian constraint by choosing ϕ(2) and ϕ(3) . At those levels,
+                                                                            (≤1)
+(1.15) decouples from (1.16) since we replace (σ + Lγ W )(≤1) by K − 13 τ γ       , where K (≤1) and τ (≤1)
+will be defined along the way.
+
+5.1.1    The λ0 Hamiltonian level
+We want ϕ(2) to solve the λ0 Hamiltonian level. Using the expansion of the Laplace-Beltrami operator
+∆γ (see Lemma 4.3), this is equivalent to the following equation:
+
+                                                         2  (0) 2
+                                                                                           2
+                                                                             1
+                        8|∇u0 |2ḡ0 ∂θ2 ϕ(2) = R(0) +       τ       − K (0) − τ (0) ḡ0 .             (5.1)
+                                                         3                   3         ḡ0
+
+where K (0) is defined by
+                                                       1     u 
+                                                               0
+                                   K (0) = K0 +          sin      |∇u0 |ḡ0 F̄ (1) ,                  (5.2)
+                                                       2      λ
+following the discussion of Section 3.3. As the parameter τ is the trace with respect to γ of K, we have
+
+                                τ (0) = trḡ0 K (0)
+                                                       1     u 
+                                                               0
+                                     = trḡ0 K0 +        sin      |∇u0 |ḡ0 trḡ0 F̄ (1)
+                                                       2      λ
+                                     = 0,                                                             (5.3)
+
+
+                                                           20
+where we used (1.7) and Lemma 4.1. Therefore, (5.1) rewrites
+                                                                                                 2
+                                                      8|∇u0 |2ḡ0 ∂θ2 ϕ(2) = R(0) − K (0)              .                   (5.4)
+                                                                                                 ḡ0
+
+The LHS of (5.4) being a derivative with respect to θ, we need the RHS to be purely oscillating. Since
+this shows how the creation of non-oscillating terms is absorbed by the background constraint equations,
+we state this in a separate lemma.
+Lemma 5.1. We have
+                                         u                                                           
+                          2                                                    1                      2u0
+        (0)         (0)                    0                (1)       ij             ℓj   ℓj
+    R         − K               = sin           |∇u0 |ḡ0 F̄ℓj              ℓ
+                                                                   −ḡ0 ∂i N0 + N0 ḡ0 − K0 − 6 cos         |∇u0 |2ḡ0 F02 .
+                          ḡ0             λ                                    2                       λ
+                                                  2
+Proof. Let us first expand K (0) ḡ0 using (5.2) and (2.9):
+                                                                              u 
+               2                                     2u0
+           (0)            2           2    2                                      0
+        K          = |K0 |ḡ0 + |∇u0 |ḡ0 F0 − cos         |∇u0 |2ḡ0 F02 + sin      |∇u0 |ḡ0 F̄ (1) · K0 .
+               ḡ0                                    λ                          λ                        ḡ0
+
+We use now (4.10) to compute the full RHS of (5.4):
+                                   2
+              R(0) − K (0)               = R(ḡ0 ) − |K0 |2ḡ0 − 2|∇u0 |2ḡ0 F02
+                                   ḡ0
+                                                  u                                                          
+                                                     0                    (1)         1
+                                           + sin        |∇u0 |ḡ0 F̄ℓj −ḡ0ij ∂i N0ℓ + N0 ḡ0ℓj − F̄ (1) · K0
+                                                    λ                                 2                       ḡ0
+                                                          
+                                                      2u0
+                                           − 6 cos             |∇u0 |2ḡ0 F02 .
+                                                       λ
+Using the background Hamiltonian constraint (1.5) to cancel the non-oscillating term, we are left with
+                                 u                                                    
+            (0)    (0)
+                       2
+                                    0               (1)       ij ℓ 1    ℓj      (1)
+           R − K           = sin       |∇u0 |ḡ0 F̄ℓj −ḡ0 ∂i N0 + N0 ḡ0 − F̄ · K0
+                       ḡ0         λ                               2                   ḡ0
+                                          
+                                       2u0
+                             − 6 cos         |∇u0 |2ḡ0 F02 ,
+                                        λ
+which concludes the proof.
+   This lemma allows us to solve (5.4) by simply setting
+                                 u                                            
+            (2)      1             0    (1)   ij       1    ℓj   ℓj    3       2u0
+           ϕ =               sin                   ℓ
+                                      F̄ℓj ḡ0 ∂i N0 − N0 ḡ0 + K0 +     cos         F02 .                                 (5.5)
+                  8|∇u0 |ḡ0      λ                    2              16        λ
+
+Now that ϕ(2) is defined, we can set
+                                                        
+                                                        (1)                            
+                                                      F̄ℓj             1
+                                   F̄ (2,1) =            ḡ0ij ∂i N0ℓ − N0 ḡ0ℓj + K0ℓj ḡ0 + ω (2) ,                      (5.6)
+                                             2|∇u0 |ḡ0                2
+                                             3
+                                   F̄ (2,2) = F02 ḡ0 .                                                                    (5.7)
+                                             4
+These definitions are consistent with (1.13) and the following lemma summarizes the properties of F̄ (2,1)
+and F̄ (2,2) :
+Lemma 5.2. The symmetric 2-tensors F̄ (2,1) and F̄ (2,2) are supported in BR and the following holds
+
+                                                       F̄ (2,1)            + F̄ (2,2)            . ε,                      (5.8)
+                                                                  H N −1                H N −1
+
+with a constant depending only on δ and R.
+Proof. The support property follows from the support properties of F0 , F̄ (1) and ω (2) . The estimate
+(5.8) follows from the definitions (5.6) and (5.7) and the estimates (2.1), (2.3) and (4.9) (recall also (4.7)
+for the definition of ω (2) ).
+
+                                                                             21
+5.1.2    The λ1 Hamiltonian level
+We now turn to the λ1 Hamiltonian level, which is solved thanks to ϕ(3) . More precisely, since τ = O (λ)
+we need ϕ(3) to satisfy
+                                                    
+                8|∇u0 |2ḡ0 ∂θ2 ϕ(3) = −8H[−1] ϕ(2) + R(1)                                          (5.9)
+                                                                                 
+                                                        1                        u0        2
+                                       − K (0) · K (1) − τ (1) ḡ0       + cos        K (0) (1) ,
+                                                        3            ḡ0         λ         F̄
+
+                                                            
+where R(1) is defined in Lemma 4.2 and H[−1] ϕ(2) in Lemma 4.3. In the RHS of (5.9), it remains to
+define K (1) and τ (1) . Following the discussion of Section 3.3, we define
+
+              1     u                                                   
+      (1)                0            (1)                                      (1)
+    Kij = − cos               − N0 F̄ij + −ḡ0kℓ (K0 )(iℓ + N0ℓ Γ(g0 )kℓ(i F̄j)k                                (5.10)
+              2         λ
+                                                                                                                
+                                      1               kℓ                 kℓ                  1 kℓ             (1)
+                               +                −(K0 ) ∂k u0 ∂ℓ u0 − ḡ0 ∂k u0 ∂ℓ |∇u0 |ḡ0 + ḡ0 ∂k ∂ℓ u0 F̄ij
+                                  |∇u0 |ḡ0                                                  2
+                                                                   
+              1                  u0       (2,1)          2u0      (2,2)
+            − |∇u0 |ḡ0 cos            F̄ij − 2 sin            F̄ij       .
+              2                  λ                        λ
+
+Since τ is the trace with respect to γ of K we set
+                                             u 
+                                               0
+                               τ (1) = − cos       F̄ (1) · K0 + trḡ0 K (1) ,                                    (5.11)
+                                              λ               ḡ0
+
+where we used the expansion of the inverse of γ given by (4.13). This actually fully defines the parameter
+τ , i.e
+
+                                                         τ = λτ (1) .                                             (5.12)
+
+
+    As above, we need to show that the RHS of (5.9) is purely oscillating in order to find ϕ(3) solution
+of this equation. From (5.2), (5.10) and (5.11) we obtain
+                                osc                                           osc
+                         K (0) ∼ 1 + sin(θ)        and K (1) , τ (1) ∼ cos(θ) + sin(2θ),
+
+which together with (4.12), (4.22) and (5.5) gives
+                                                   osc
+                                 RHS of (5.9) ∼ cos(θ) + sin(2θ) + cos(3θ).
+
+This shows that we can solve (5.9) by setting
+                                      u                                                       
+                                        0                       2u0                          3u0
+                        ϕ(3) = cos           ϕ(3,1) + sin                 ϕ(3,2) + cos                 ϕ(3,3) ,   (5.13)
+                                       λ                         λ                            λ
+
+for some ϕ(3,i) supported in BR and satisfying
+                                         X
+                                                         ϕ(3,i)             . ε.                                  (5.14)
+                                                                  H N −3
+                                               i=1,2,3
+
+The estimate (5.14) follows from (4.11) and (4.7). Since the ansatz constructed in this article is an order
+2 ansatz, the term ϕ(3) will be ultimately hidden in the remainder h̄λ (see (2.5) in Theorem 2.1) and
+thus we don’t need a precise expression of ϕ(3,i) .
+
+5.2     The approximate momentum constraint
+In this section we solve the first level of the momentum constraint. Since τ = λτ (1) we have dτ =
+ 1         (1)
+λ du0 ∂θ τ     + λdτ (1) where the derivatives in dτ (1) don’t hit the oscillating parts of τ (1) . Therefore the
+first momentum level corresponds to the λ0 level of (1.16), solved by W (2) .
+
+                                                             22
+Remark 5.1. This is where the assumption trḡ0 K0 = 0 simplifies our construction. If trḡ0 K0 6= 0 then
+τ needs to include a non-oscillating λ0 term in τ (0) . This would require a non-oscillating term in W at
+the λ0 order to absorb it
+
+                                                 W = w(0) + O (λ) ,
+
+where we use a lowercase letter to emphasize that w(0) is non-oscillating. However, as explained in
+Section 4.2.4, this term would produce a λ−1 term in divγ Lγ W (precisely M [−1] (w(0) ), see Lemma 4.6)
+and thus would require an oscillating term W (1) in W to absorb it. We make the assumption trḡ0 K0 = 0
+precisely to avoid these technicalities.
+   More precisely, W (2) needs to solve
+
+                                           [−2]                   2
+                                        Mℓ        (W (2) ) =        ∂ℓ u0 ∂θ τ (1) .                    (5.15)
+                                                                  3
+where we used the expansion obtained in Lemma 4.7. Thanks to Lemma 4.8 this equation rewrites as
+
+                                           (2)              1
+                                     ∂θ2 Wℓ      =−                 (N0 )ℓ ∂θ τ (1) .                   (5.16)
+                                                         2|∇u0 |ḡ0
+
+Since the RHS of this equation is a ∂θ derivative it is purely oscillating and we can integrate twice to
+obtain W (2) . Using (5.11) this also gives
+                                                   osc
+                                          W (2) ∼ sin(θ) + cos(2θ).                                     (5.17)
+
+
+    Note that as opposed to the Hamiltonian constraint, we don’t solve the λ1 momentum level here.
+Indeed, as Lemma 4.6 shows, the operator divγ Lγ loses one λ power even when applied to a non-
+                       f (the remainder in (3.6)). Therefore the λ1 momentum level also involves W
+oscillating field like W                                                                           f and
+                      (3)                                                                    (3)
+the equation for W        is coupled with the remainder in the ansatz (3.6), as opposed to ϕ which is not
+coupled to ϕ e (the remainder in (3.5)), since ∆γ ϕe = O λ0 .
+
+5.3    An almost TT-tensor
+In this section we define the first terms in the expansion of the parameter σ of the conformal method,
+i.e σ (0) and σ (1) . As explained in Section 3.3, the definition of the first orders of σ follows simply from
+our constraint
+                                                                   (≤1)
+                                                 (≤1)           1
+                                      (σ + Lγ W )     = K − τγ             .                             (5.18)
+                                                                3
+                                                    
+Since W is given by W = λ2 W (2) + W     f + O λ3 (with W (2) defined by (5.16) and W       f non-oscillating),
+we use Lemma 4.5 to compute (Lγ W )(≤1) and (5.18) forces us to define
+
+
+                                   σ (0) = K (0) ,                                                      (5.19)
+                                                  1
+                                   σ (1) = K (1) − τ (1) ḡ0 − K[−1] (W (2) ),                          (5.20)
+                                                  3
+where K (0) , K (1) and τ (1) are given by (5.2), (5.10) and (5.11) respectively and K[−1] (W (2) ) is defined
+in Lemma 4.5.
+
+   In this section, we prove that σ (0) + λσ (1) is almost a TT-tensor, that is
+                                                                        
+                    trγ σ (0) + λσ (1) = O λ2        and divγ σ (0) + λσ (1) = O (λ) .                  (5.21)
+
+
+
+
+                                                             23
+Using the expansion of γ ij given by (4.13) we have
+                                                    u                                    
+                                                         0
+            trγ σ (0) + λσ (1) = trḡ0 σ (0) + λ − cos      trF̄ (1) σ (0) + trḡ0 σ (1) + O λ2 .
+                                                        λ
+Using now the expansion of the divergence operator divγ obtained in Lemma 4.4 we have
+                                   1
+                divγ σ (0) + λσ (1) = d[−1] (σ (0) ) + d[0] (σ (0) ) + d[−1] (σ (1) ) + O (λ) .
+                                      λ
+The following lemma, which shows that σ (0) + λσ (1) is almost a TT-tensor, is crucial since it validates a
+posteriori our whole approximate construction.
+Lemma 5.3. We have
+                                                                                     trḡ0 σ (0) = 0,                (5.22)
+                                                 u 
+                                                       0                 (0)                 (1)
+                                         − cos              trF̄ (1) σ         + trḡ0 σ            = 0,             (5.23)
+                                                    λ
+and
+                                                                   d[−1] (σ (0) ) = 0,                               (5.24)
+                                                 [0]       (0)         [−1]          (1)
+                                               d (σ              )+d           (σ          ) = 0.                    (5.25)
+
+Proof. We start with the trace identities. Since σ (0) = K (0) , (5.22) follows from (1.7) and trḡ0 F̄ (1) = 0.
+Moreover, from (5.19) and (5.20) we have
+                    u                                          u 
+                       0                                           0
+              − cos       trF̄ (1) σ (0) + trḡ0 σ (1) = − cos         trF̄ (1) K (0) + trḡ0 K (1) − τ (1)
+                      λ                                           λ
+                                                         − trḡ0 K[−1] (W (2) )
+                                                                 u 
+                                                                   0
+                                                       = − cos         trF̄ (1) K (0) + trḡ0 K (1) − τ (1)
+                                                                  λ
+                                                       = 0,
+where we use (4.34) and (5.11). This proves (5.23).
+
+    We now look at the divergence identities. From (5.19), (5.2) and (4.24) we obtain
+                                             1             u 
+                               [−1]                          0    (1)
+                              dℓ (σ (0) ) = |∇u0 |2ḡ0 cos      F̄N0 ℓ = 0,
+                                             2              λ
+which proves (5.24). We now compute the two parts of (5.25). Using (4.25) and (5.19) we obtain
+                       [0]                    (0)                              (0)
+                     dℓ (σ (0) ) = divḡ0 Kℓ     − ḡ0ij (Γ̃(0) )aiℓ Kaj
+                                                      1       u                               
+                                                                   0
+                                 = (divḡ0 K0 )ℓ + sin                   divḡ0 |∇u0 |ḡ0 F̄ (1)
+                                                      2           λ                                ℓ
+                                                                   1      u 
+                                       ij                                    0                ij              (1)
+                                   − ḡ0 (Γ̃(0) )aiℓ (K0 )aj − sin                |∇u0 |ḡ0 ḡ0 (Γ̃(0) )aiℓ F̄aj .
+                                                                   2        λ
+We use (4.15) and (2.9) to rewrite the second line in the previous expression and obtain
+                                            1     u                           
+                [0]                                  0
+               dℓ (σ (0) ) = (divḡ0 K0 )ℓ + sin         divḡ0 |∇u0 |ḡ0 F̄ (1)
+                                            2       λ                              ℓ
+                               1      u                                   
+                                          0         (1)                 2 u0
+                             + sin          ∂ℓ u0 F̄ · K0 + 2 sin                    |∇u0 |ḡ0 ∂ℓ u0 F02 .
+                               2         λ                 ḡ0                λ
+Using the background momentum constraint (1.6), we see that the non-oscillating terms cancel each
+other and we are left with
+                               1      u                                                  
+                    [0]                 0
+                  dℓ (σ (0) ) = sin           divḡ0 |∇u0 |ḡ0 F̄ (1) + ∂ℓ u0 F̄ (1) · K0       (5.26)
+                               2       λ                               ℓ                  ḡ0
+                                          
+                                       2u0
+                               − cos         |∇u0 |ḡ0 ∂ℓ u0 F02 .
+                                        λ
+
+
+                                                                   24
+                         [−1]
+We now look at dℓ               (σ (1) ). Using (4.24) and (5.20) we obtain
+                                 [−1]                               (1)   1                  [−2]
+                                dℓ        (σ (1) ) = −|∇u0 |ḡ0 ∂θ KN0 ℓ − ∂ℓ u0 ∂θ τ (1) − Mℓ (W (2) )
+                                                                         3           
+                                                                      (1)
+                                                   = ∂θ −|∇u0 |ḡ0 KN0 ℓ − ∂ℓ u0 τ (1) ,
+
+where we use the equation satisfied by W (2) (see (5.15)). We use (5.10), (5.6) and (5.7) to obtain
+                                 u F̄kℓ 
+                                        (1)                              
+                 (1)                   0
+            KN0 ℓ = − cos                      DN0 N0k − ḡ0kj (K0 )N0 j
+                               λ       2
+                                              (1)                                                 !
+                                            F̄jk     ik      j   1     jk  jk      1           (2)
+                                         +         ḡ0 ∂i N0 − N0 ḡ0 + K0 (N0 )ℓ + |∇u0 |ḡ0 ωN0 ℓ
+                                              4                  2                 2
+                                    
+                          3      2u0
+                         + sin         |∇u0 |ḡ0 F02 (N0 )ℓ .
+                          4       λ
+
+Using (5.11) and trḡ0 ω (2) = 0 we also obtain
+                             u                                        
+             (1)     3          0   (1)   ij      1     jk   jk   1    2u0
+           τ = − cos                            k
+                                  F̄kj ḡ0 ∂i N0 − N0 ḡ0 + K0 + sin         |∇u0 |ḡ0 F02 .                         (5.27)
+                     4         λ                  2               4     λ
+This gives
+
+                        (1)
+     −|∇u0 |ḡ0 KN0 ℓ − ∂ℓ u0 τ (1)
+                                 u                     F̄kℓ 
+                                                           (1)                             
+                                     0
+                = |∇u0 |ḡ0 cos                                  DN0 N0k − ḡ0kj (K0 )N0 j
+                                    λ                      2
+                                                               (1)                                                 !
+                                                             F̄jk     ik    j     1    jk    jk     1           (2)
+                                                           −        ḡ0 ∂i N0 − N0 ḡ0 + K0 (N0 )ℓ + |∇u0 |ḡ0 ωN0 ℓ
+                                                               2                  2                 2
+                                               
+                              1           2u0
+                        +       sin                 |∇u0 |ḡ0 F02 ∂ℓ u0 .
+                              2            λ
+                                                       [0]
+Adding this to the expression of dℓ (σ (0) ) given by (5.26) we notice that the terms oscillating like 2θ
+cancel (see Remark 5.2 below) and we obtain
+                  [0]                [−1]
+                 dℓ (σ (0) ) + dℓ (σ (1) )
+                           u  1                             |∇u0 |ḡ0 (1)                          
+                               0
+                    = sin            divḡ0 |∇u0 |ḡ0 F̄ (1) −            F̄kℓ DN0 N0k − ḡ0kj (K0 )N0 j
+                              λ   2                           ℓ      2
+                                                                                                            
+                                             1          2    (2)   1        (1)         1        (1)
+                                           − |∇u0 |ḡ0 ωN0 ℓ − ∂ℓ u0 F̄kj ḡ0ij ∂i N0k + ∂ℓ u0 F̄kj N0 ḡ0kj .
+                                             2                     2                    4
+           (1)                                                                                                (2)
+Using F̄N0 i = 0 we can compute the divergence of |∇u0 |ḡ0 F̄ (1) and using in addition that ωN0 N0 = 0 we
+obtain
+                                                              [0]           [−1]
+                                                             dN0 (σ (0) ) + dN0 (σ (1) ) = 0.
+
+The tangential components of d[0] (σ (0) ) + d[−1] (σ (1) ) are given by
+     [0]                [−1]
+   dj (σ (0) ) + dj (σ (1) )
+             u  1                               |∇u0 |ḡ0 (1)                       1               
+                 0                         (1)                          k     kj                  2    (2)
+      = sin            divḡ0 |∇u0 |ḡ0 F̄         −          F̄kj DN0 N0 − ḡ0 (K0 )N0 j − |∇u0 |ḡ0 ωN0 j .
+                λ   2                            j     2                                   2
+
+This previous expression vanishes thanks to the choice of ω (2) made in (4.7). This concludes the proof
+of (5.25).
+
+
+
+                                                                            25
+                                                                        [0]            [−1]
+Remark 5.2. The cancellation of the cos 2uλ0 terms coming from dℓ (σ (0) ) and dℓ (σ (1) ) in their
+sum seems to be linked to the weak polarized null condition satisfied by the semi-linear terms in the
+Einstein equations, which involved products of derivatives of the metric (see Section 3.1.3 in [Tou22] for
+the definition of this condition). Indeed, these terms correspond to terms of the form ΓK, ΓΓ or KK
+with Γ the Christoffel symbols and K the second fundamental form, i.e terms of the form ∂g∂g.
+
+5.4     An exact TT-tensor
+In the next section, we are going to solve completely the constraint equations, i.e solve for the remainders
+in the high-frequency ansatz (3.5)-(3.6). We will thus need the full expression of the parameters of the
+conformal method. While γ and τ are already fully defined, σ is only partially known yet and is only an
+almost TT-tensor, as it was shown in the previous section. In this section we finish the construction of
+σ. We choose the following ansatz
+                                                                   λ3
+                               σ = σ (0) + λσ (1) + λ2 σ (2) + Lγ Y + fγ.                             (5.28)
+                                                                       3
+In this expression, σ (0) and σ (1) are given by (5.19) and (5.20) and σ (2) , Y and f are yet to be defined
+such that
+                                         trγ σ = 0 and divγ σ = 0.                                    (5.29)
+Let us explain the ansatz (5.28). Since we need to satisfy the compatibility with the spacetime ansatz
+(5.18), we can’t modifiy the order λ0 and λ1 of σ. Thus, a non-oscillating remainder can only appear
+at the order λ2 . However, such a remainder would not be able to solve the λ1 level of divγ σ = 0 (recall
+(5.21)). Therefore we need to add an oscillating field at the order λ2 , i.e σ (2) . This field will also be
+able to solve the λ2 level of trγ σ = 0. Finally the remainder is chosen of the form Lγ Y + λ3 fγ, where the
+vector field Y ensures divγ σ = 0 and the scalar function f ensures trγ σ = 0.
+
+   We now derive the equations for σ (2) , Y and f, which illustrates the above discussion. Thanks to
+Lemma 5.3 the equations (5.29) rewrite as
+                                                                      
+                         λ2 trγ (≥2) σ (0) + trγ (≥1) σ (1) + trγ σ (2) + λ3 f = 0,
+
+and
+                                                                       
+          λ d[1] (σ (0) ) + d[0] (σ (1) ) + d[−1] (σ (2) ) + M [−1] (Y )
+                                                                                                 
+                                                                                               λ
+                           +λ2 d[≥2] (σ (0) ) + d[≥1] (σ (1) ) + d[≥0] (σ (2) ) + M [≥0] (Y ) + df = 0,
+                                                                                               3
+where df
+       also includes derivatives of the oscillating parts of f, which implies in particular that df =
+O λ−1 . In order to solve these two equations, we want σ (2) , Y and f to satisfy the following coupled
+system (recall the expression of d[−1] given by (4.24)):
+                             trḡ0 σ (2) = −trγ (2) σ (0) − trγ (1) σ (1) ,                                   (5.30)
+                                                          (2)                  (1)                  (0)
+                                        f = −trγ (≥1) σ         − trγ (≥2) σ         − trγ (≥3) σ         ,   (5.31)
+                                  (2)            [−1]                [1]               [0]
+                    −|∇u0 |ḡ0 ∂θ σN0 ℓ = −Mℓ           (Y ) − dℓ (σ (0) ) − dℓ (σ (1) ),                     (5.32)
+                                                                                 λ
+                           M [≥0] (Y ) = −d[≥2] (σ (0) ) − d[≥1] (σ (1) ) − d[≥0] (σ (2) ) −
+                                                                                   df.            (5.33)
+                                                                                 3
+Equations (5.30) and (5.31) ensure trγ σ = 0 while (5.32) and (5.33) ensure divγ σ = 0. The rest of this
+section is devoted to the resolution of the system (5.30)-(5.31)-(5.32)-(5.33). It presents a triangular
+structure, despite the term M [−1] (Y ) in (5.32).
+
+5.4.1   Definition of σ (2) and f
+We start by solving the non-differential equations of the previous system, that is (5.30)-(5.31)-(5.32).
+The first step is to show that the RHS of (5.32) is purely oscillating, which is a necessary condition since
+the LHS is a ∂θ derivative. Thanks to (4.37), the first term in the RHS is oscillating, and the next lemma
+deals with the last two.
+
+                                                                26
+Lemma 5.4. The following oscillating behaviour holds
+                                                               osc
+                                 d[1] (σ (0) ) + d[0] (σ (1) ) ∼ cos(θ) + sin(2θ) + cos(3θ).
+
+Proof. From (4.27) we have
+                                                              osc
+                                                  d[0] (σ (1) ) ∼ (1 + sin(θ))σ (1) ,
+and from (5.20) we have
+                                              osc
+                                         σ (1) ∼ K (1) + cos(θ) + τ (1) + K[−1] (W (2) )
+                                              osc
+                                              ∼ cos(θ) + sin(2θ) + ∂θ W (2) ,
+
+where we used (5.10) and (5.11). Now using (5.17) we conclude that
+                                                             osc
+                                                  d[0] (σ (1) ) ∼ cos(θ) + sin(2θ).
+
+Now, from (4.28) we have
+                                                   osc
+                                  d[1] (σ (0) ) ∼ sin(θ)∂θ σ (0) + (cos(θ) + sin(2θ))σ (0) ,
+
+and from (5.19) and (5.2) we have
+                                                              osc
+                                                         σ (0) ∼ 1 + sin(θ).
+
+This concludes the proof of the lemma.
+   We have shown that the RHS of (5.32) is purely oscillating, which allows us to formally integrate this
+                                                              (1)                           [−1]
+equation in θ and obtain σ (2) . More precisely, thanks to F̄iN0 = 0, (4.37) implies that MN0 (Y ) = 0.
+                                  (2)
+Therefore, (5.32) gives us σN0 N0 as a function of lower order terms in the construction, i.e σ (0) and σ (1) .
+                            (2)             (2)                           (2)
+Then, (5.30) gives us σ11 and σ22 as a function of σN0 N0 , σ (0) and σ (1) . All together, the diagonal
+components of σ (2) in the frame (N0 , e1 , e2 ) are functions of σ (0) and σ (1) satisfying
+         (2)        (2)            (2)
+       σN0 N0 + σ11 + σ22 . d[1] (σ (0) ) + d[0] (σ (1) ) + (γ −1 )(2) σ (0) + (γ −1 )(1) σ (1) ,          (5.34)
+
+with a high-frequency behaviour, meaning that we lose one power of λ for each derivatives.
+                                                                                (2)   (2)
+Remark 5.3. Note that we don’t impose conditions on σ11 and σ22 separately but only on their sum.
+   The other components of σ (2) in the frame (N0 , e1 , e2 ) as well as the scalar function f depends on
+                                                                                            (2)
+the vector field Y , which is yet to be defined. The equation (5.32) allows us to define σN0 i as a linear
+function of Y and of σ (0) and σ (1) . More precisely we obtain
+                           (2)                    (2)
+                          σN0 1 (Y ) + σN0 2 (Y ) . F̄ (1) Y + d[1] (σ (0) ) + d[0] (σ (1) ) ,             (5.35)
+
+with a high-frequency behaviour. Since this component doesn’t appear in the equations σ (2) needs to
+               (2)
+solve, we set σ12 = 0.
+
+   The scalar function f is actually already defined by (5.31), but as σ (2) is a function of Y , so is f.
+Therefore, thanks to (5.34) and (5.35) f satisfies
+
+                 |f(Y )| . (γ −1 )(≥1) σ (2) + (γ −1 )(≥2) σ (1) + (γ −1 )(≥3) σ (0)
+
+                          . (γ −1 )(≥1) F̄ (1) Y + (γ −1 )(≥1) d[1] (σ (0) ) + (γ −1 )(≥1) d[0] (σ (1) )
+
+                            + (γ −1 )(≥1) (γ −1 )(2) σ (0) + (γ −1 )(≥1) (γ −1 )(1) σ (1)
+
+                            + (γ −1 )(≥2) σ (1) + (γ −1 )(≥3) σ (0) ,                                      (5.36)
+
+with a high-frequency behaviour.
+
+                                                                     27
+5.4.2   Solving for Y
+To conclude the construction of σ, it remains to solve (5.33). As explained after Lemma 4.6, this is
+done by actually ”replacing” the operator M [≥0] by dive Le together with a fixed point argument. More
+precisely, we define a map Ψ
+
+                                                      Ψ : B −→ B
+
+such that Ψ(Y ) is the solution of
+
+                         dive Le Ψ(Y ) = dive Le Y − M [≥0] (Y ) − d[≥2] (σ (0) )                                                        (5.37)
+                                                                                λ
+                                         − d[≥1] (σ (1) ) − d[≥0] (σ (2) (Y )) − df(Y ),
+                                                                                3
+and where
+                                             n                               o
+                                          B = Z ∈ Hδ2           kZkH 2 ≤ C1 ε .                                                          (5.38)
+                                                                        δ
+
+
+with C1 > 0 to be chosen later. Note that any fixed point of Ψ is a solution of (5.33). In order to prove
+the existence of a fixed point, we need to show that Ψ is well-defined and is a contraction.
+Proposition 5.1. If C1 is large enough and ε is small enough, then the map Ψ is well-defined and is a
+contraction.
+Proof. Let Y ∈ B. We bound the RHS of (5.37) in L2δ+2 :
+
+     kRHS of (5.37)kL2        . dive Le Y − M [≥0] (Y )                 + d[≥0] (σ (2) (Y ))                   + λ kd[f(Y )]kL2
+                        δ+2                                     L2δ+2                                  L2δ+2                           δ+2
+
+
+
+                                  + d[≥2] (σ (0) ) + d[≥1] (σ (1) )
+                                                                        L2
+                              =: A + B + C + D,
+
+where we omitted the weights for the last term since it is compactly supported. For A, (4.38) gives
+
+            A . (γ −1 − e−1 )∂ 2 Y       L2δ+2
+                                                 + k∂γ∂Y kL2         + (∂γ)2 Y            L2δ+2
+                                                                                                  + (∂ 2 γ)(≥0) Y                  ,
+                                                               δ+2                                                         L2δ+2
+
+where we also used the fact that the coefficients of γ are bounded. We bound all the metric terms in L∞
+using the background regularity (2.1) and (4.9). More precisely, we have
+
+                   γ −1 − e−1 L∞ . kḡ0 − ekL∞ + λ F̄ (1)                        + λ2 ω (2)              ,                               (5.39)
+                                                                            L∞                      L∞
+
+                          k∂γkL∞ . k∂ḡ0 kL∞ + F̄ (1) ∞                                                                                  (5.40)
+                                                      L
+                                                                                     
+                                             (1)
+                                   + λ ∂ F̄       ∞
+                                                     + ω (2)                              + λ2 ∂ω (2)             ,
+                                                          L                      L∞                          L∞
+
+                    (∂ 2 γ)(≥0)         . ∂ 2 ḡ0 L∞ + ∂ F̄ (1)    + ω (2)                                                               (5.41)
+                                   L∞                           L∞           ∞
+                                                                         L
+                                                   2 (1)           (2)
+                                         + λ ∂ F̄            + ∂ω          + λ2 ∂ 2 ω (2)                              .
+                                                           L∞                     L∞                              L∞
+
+Using (2.1), (4.9), (4.7) and kY kH 2 ≤ C1 ε, the estimates (5.39)-(5.40)-(5.41) then imply that A . C1 ε2 .
+                                   δ
+   The term D depends only on previous terms of the construction so (4.26) simply gives D . ε. The
+maps Y 7−→ σ (2) (Y ) and Y 7−→ f(Y ) are affine with coefficients as D (see (5.34), (5.35) and (5.36))
+so a combination of the two previous arguments gives B + C . C1 ε2 + ε. Note that for C we need to
+compensate the loss in power of λ when differenciating the oscillating parts of f with the λ in front.
+
+    We have proved that A + B + C + D . C1 ε2 + ε. In particular, this allows us to use the second part
+of Proposition 1.2 to prove that there exists a unique Ψ(Y ) ∈ Hδ2 solving (5.37). Moreover we have
+
+                                                 kΨ(Y )kH 2 . C1 ε2 + ε.
+                                                           δ
+
+
+
+
+                                                               28
+Therefore, taking C1 large compared to the numerical constant appearing in these estimates and ε small
+compared to 1 proves that Ψ is well-defined and maps B to itself.
+
+   To prove that Ψ is a contraction, we consider Ya and Yb two elements of B. By substracting the
+equations satisfied by Ψ(Ya ) and Ψ(Yb ) we obtain the equation for their difference
+                                                          
+             dive Le (Ψ(Ya ) − Ψ(Yb )) = dive Le − M [≥0] (Ya − Yb )                              (5.42)
+                                                                         λ
+                                        − d[≥0] σ (2) (Ya ) − σ (2) (Yb ) − d (f(Ya ) − f(Yb )) .
+                                                                           3
+Using again the fact that Y 7−→ σ (2) (Y ) and Y 7−→ f(Y ) are affine and using (4.38) for dive Le − M [≥0] ,
+we can prove that
+
+                                   kRHS of (5.42)kL2           . ε kYa − Yb kH 2 .
+                                                      δ+2                      δ
+
+
+Therefore, taking ε small enough ensures that Ψ is a contraction.
+    Thanks to this proposition, the Banach fixed point theorem implies the existence of Y ∈ B solving
+(5.33), and therefore (σ (2) (Y ), f(Y ), Y ) solves (5.30)-(5.31)-(5.32)-(5.33).
+
+   We can also prove that Y enjoys higher regularity. Indeed we can bound the RHS of (5.37) in higher
+order Sobolev spaces and use elliptic estimates for dive Le as in the previous proposition. The worse
+term in (5.37) is given by ∇σ (1) which is bounded in H N −2 (see (5.20), (5.10) and (5.8)) and in terms of
+decay the worse term is ∇σ (0) (see (5.19), (5.2) and (2.1)). Therefore we obtain a solution Y of (5.33)
+such that Y ∈ HδN and
+                                                                  ε
+                                               kY kH k+2 .          ,                                 (5.43)
+                                                      δ          λk
+for k ∈ J0, N − 2K, where the loss of λ powers is due to the high-frequency character of each term in
+(5.37). We summarize what we know on the parameter σ in the following corollary.
+                                                                                           N −1
+Corollary 5.1. The tensor σ defined by (5.28) is a TT-tensor for the metric γ, belongs to Hδ+1  and
+satisfies
+
+                             max       λk+2 kσkH k+2 +         max      λk ∇k σ L∞ . ε.               (5.44)
+                          k∈J0,N −3K            δ+1       k∈J0,N −3K
+
+
+Proof. The oscillating terms σ (0) and σ (1) lose one λ power for each derivatives and we can estimate the
+actual tensors by estimating (5.19)-(5.20) directly in weighted Sobolev spaces or in L∞ using Sobolev
+embeddings of Proposition 1.1. Moreover, we can neglect σ (2) (Y ) and f(Y ) and focus on Lγ Y in (5.28)
+which rewrites broadly as a ∇Y term since we can put the γ and ∂γ term in L∞ . Therefore, the estimate
+(5.44) follows directly from (5.43) and Sobolev embeddings.
+
+
+6    Exact solution to the constraint equations
+We are now ready to solve the constraint equations (1.15) and (1.16). The parameters of these equations
+are γ, τ and σ. The metric γ and the scalar function τ are fully known thanks to Section 4.1 and (5.11).
+The TT-tensor σ has been defined in Sections 5.4 and 5.3. Recall that the solutions of (1.15)-(1.16) are
+of the form
+                                           u                    
+                             W = λ2 W (2)
+                                                0   f + λ3 W (3) u0 ,
+                                                   +W
+                                              λ                 λ 
+                                       2    (2) u0             3 (3) u0
+                              ϕ=1+λ ϕ                +ϕ e +λ ϕ            ,
+                                                  λ                   λ
+where ϕ(2) , ϕ(3) and W (2) are defined in Sections 5.1.1, 5.1.2 and 5.2 respectively. Therefore, it remains
+to construct ϕ,
+              e Wf and W (3) .
+
+
+                                                          29
+6.1     System for the remainders
+The construction of Sections 5.1.1, 5.1.2 and 5.2 ensures that the constraint equations (1.15) and (1.16)
+are partly solved. More precisely, it remains to solve the λ≥2 levels of (1.15) and the λ≥1 levels of (1.16).
+In this section, we compute the exact equations this gives for ϕ,e Wf and W (3) .
+
+6.1.1                        f)
+        Definition of W (3) (W
+The purpose of the oscillating vector field W (3) is to solve the λ1 momentum level. However, since the
+conformal Laplacian divγ Lγ loses one power of λ even when applied to a non-oscillating field such as
+f (see Lemma 4.6), the latter is a source term in the equation for W (3) . This explains why W (3) is
+W
+considered as part of the remainders, when ϕ(3) is not.
+
+  We define W (3) as a function of W f . The λ1 momentum level writes
+                            [−2]            [−1] f         [−1]             2
+                         Mℓ (W (3) ) + Mℓ (W         ) + Mℓ (W (2) ) = ∂ℓ τ (1) .                       (6.1)
+                                                                            3
+Thanks to (4.43) and (4.37) this is equivalent to
+                                          u                                                 
+        2   (3)   1       2   (3)            0    ij (1) f        1         2     (1) [−1] (2)
+      ∂θ Wℓ + (N0 )ℓ ∂θ WN0 = − cos             ḡ0 F̄iℓ Wj +                 ∂ℓ τ − Mℓ (W ) .
+                  3                         λ                   |∇u0 |2ḡ0 3
+Lemma 4.8 then gives
+                               u 
+               (3)               0         (1) f
+          ∂θ2 Wℓ     = − cos       ḡ ij F̄ W   j                                                       (6.2)
+                              λ  0 iℓ                                             
+                          1         2       (1)   [−1] (2) 1     2     (1) [−1] (2)
+                      +                ∂ℓ τ − Mℓ (W ) − (N0 )ℓ     N0 τ − MN0 (W ) .
+                        |∇u0 |2ḡ0 3                       4     3
+Let us check that the RHS of this equation is purely oscillating. Since τ (1) is purely oscillating (see
+                                [−1]
+(5.27)), we only need to check Mℓ (W (2) ). For this we use first (4.42) and then (5.17), this gives
+                                      osc
+                      M[−1] (W (2) ) ∼ cos(θ)W (2) + cos(θ)∂θ2 W (2) + (1 + sin(θ))∂θ W (2)
+                                      osc
+                                      ∼ cos(θ) + sin(2θ) + cos(3θ).
+The RHS of (6.2) is thus purely oscillating and we can integrate it twice with respect to θ. We obtain
+                                              u 
+                               (3) f            0           (1) f     (3,rest)
+                             Wℓ (W    ) = cos      ḡ0ij F̄iℓ W  j + Wℓ        ,                   (6.3)
+                                               λ
+where W (3,rest) satisfies
+                                       W (3,rest) . ∂τ (1) + M[−1] (W (2) ) ,                           (6.4)
+
+with a high-frequency behaviour.
+
+6.1.2                  f and ϕ
+        The system for W     e
+In this section, we will expand in the most concise way the non-linearities involved in the equations for
+e and W
+ϕ      f . We start with the equation for W
+                                          f , which, if we drop the vectorial notation, writes
+
+                  M [≥0] (W                     f )) − M[≥0] (W (2) ) + 2 (ϕ6 ∂τ )(≥2) ,
+                          f ) = −M[≥−1] (W (3) (W                                                       (6.5)
+                                                                        3
+The following lemma expands the non-linearity in (6.5).
+Lemma 6.1. We have
+                                                             X   6
+                                      2 6
+                                        (ϕ ∂ℓ τ )(≥2) = a0 +   λ2(k−1) ak ϕ
+                                                                          ek ,                          (6.6)
+                                      3
+                                                                k=1
+
+where for k ∈ J0, 6K, ak is supported in BR and
+                                              max        λi ∇i ak L∞ . ε.                               (6.7)
+                                            i∈J0,N −5K
+
+
+                                                           30
+                                               
+Proof. Recall that τ = λτ (1) implies ∂τ = O λ0 , thus we only need to expand
+                                                                 6
+                                           1 + λ2 ϕ(2) + ϕ
+                                                         e + λ3 ϕ(3) ,
+
+and only keep the terms of order λ2 or more, which only excludes the term 1. The coefficient a0 in (6.6)
+                             e doesn’t appear, it is thus a polynomial in ϕ(2) and ϕ(3) with no constant
+contains all the terms where ϕ
+term and multiplied by ∂τ . Therefore, a0 shares the same support property as ϕ(2) and ϕ(3) and the
+estimate (6.7) follows from (5.5), (5.14) and (5.11). If k ∈ J0, 6K, the same reasoning applies but ak is
+now a polynomial in ϕ(2) and ϕ(3) with a constant term. But as this polynomial is still multiplied by
+∂τ , the support property and the estimate still hold.
+   The equation for ϕ
+                    e writes
+                                 3
+                                 X                                                    
+                    8∆γ ϕ
+                        e = −8         H[≥2−i] (ϕ(i) ) + R(≥2) + R(γ) ϕ(2) + ϕ
+                                                                             e + λϕ(3)              (6.8)
+                                 i=2
+                             2                                (≥2)
+                                                         2
+                            + (τ 2 ϕ5 )(≥2) − |σ + Lγ W |γ ϕ−7       .
+                             3
+The next two lemmas expand the non-linearities in (6.8).
+Lemma 6.2. We have
+                                                         X        5
+                                       2 2 5 (≥2)
+                                         (τ ϕ )   = b0 +   λ2k bk ϕ
+                                                                  ek ,
+                                       3
+                                                                 k=1
+
+where for k ∈ J0, 5K, bk is supported in BR and
+
+                                             max        λi ∇i bk L∞ . ε.                            (6.9)
+                                           i∈J0,N −5K
+
+   The proof of Lemma 6.2 is left to the reader since it is very similar to the one of Lemma 6.1. We
+now expand the non-linearities with a negative power of ϕ.
+                                                                                    −1
+Lemma 6.3. There exists a universal constant Cemb > 0 such that if kϕk    e H 2 < Cemb  and if ε is small
+                                                                             σ
+enough, then we have
+                                                                                             
+                           (≥2)               (≥2)                       X
+          |σ + Lγ W |2γ ϕ−7      = |σ + Lγ W |2γ       + |σ + Lγ W |2γ c0 +               ek  ,
+                                                                                ck λ2(k−1) ϕ
+                                                                               k≥1
+
+where the ck satisfy:
+   • c0 is supported in BR and we have
+
+                                                 max       λi ∇i c0 L∞ . ε,                        (6.10)
+                                              i∈J0,N −5K
+
+
+   • if k ≥ 1, we have
+
+                                                max        λi ∇i ck L∞ . 1.                        (6.11)
+                                              i∈J0,N −5K
+
+
+Proof. The constant Cemb is the one appearing in the embedding Hδ2 ֒−
+                                                                    → L∞ (see Proposition 1.1), i.e
+
+                                             kukL∞ ≤ Cemb kukH 2 ,
+                                                                       δ
+
+                                                            −1
+for all u ∈ Hδ2 . Now if ε is small enough and if kϕk
+                                                   e H 2 < Cemb , we have
+                                                             δ
+
+
+
+                                             ϕ(2) + ϕ
+                                                    e + λϕ(3)          ≤ 1.
+                                                                  L∞
+
+
+
+                                                           31
+                                                       −7
+This allows us to expand ϕ−7 = 1 + λ2 ϕ(2) + ϕ
+                                             e + λϕ(3)      . Indeed there exists a sequence (ck )k∈N
+such that
+                                                                  
+                                                 X
+                              ϕ−7 = 1 + λ2 c0 +    ck λ2(k−1) ϕek 
+                                                               k≥1
+
+
+where c0 is a polynomial in ϕ(2) and ϕ(3) with no constant term and ck for k ≥ 1 is a polynomial in ϕ(2)
+and ϕ(3) with a constant term bounded but not compactly supported. This justifies the estimates (6.10)
+and (6.11). Therefore, we have
+                                                                                            
+                          (≥2)                (≥2)                     X
+                      2 −7                     2                    2
+           |σ + Lγ W |γ ϕ        = |σ + Lγ W |γ        + |σ + Lγ W |γ c0 +                ek  ,
+                                                                               ck λ2(k−1) ϕ
+                                                                                     k≥1
+
+which concludes the proof.
+     Putting Lemmas 6.1, 6.2 and 6.3 together, we obtain the final form of the system solved by ϕ
+                                                                                                e and
+f:
+W
+                                                    6
+                                                    X
+                   f ) = −M[≥−1] (W (3) (W
+           M [≥0] (W                     f )) +           λ2(k−1) ak ϕ
+                                                                     ek + Rmom ,                    (6.12)
+                                                    k=1
+                                  5
+                                  X
+               8∆γ ϕ
+                   e = R(γ)ϕ
+                           e+           λ2k bk ϕ
+                                               ek                                                   (6.13)
+                                  k=1
+                                                                                
+                                      (≥2)                     X
+                                     2                    2 
+                        − |σ + Lγ W |γ       − |σ + Lγ W |γ c0 +              ek  + RHam ,
+                                                                   ck λ2(k−1) ϕ
+                                                                            k≥1
+
+where we define the following remainders
+
+                   Rmom = −M[≥0](W (2) ) + a0 ,                                                     (6.14)
+                                3
+                                X                                               
+                   RHam = −8          H[≥2−i] (ϕ(i) ) + R(≥2) + R(γ) ϕ(2) + λϕ(3) + b0 .            (6.15)
+                                i=2
+
+
+6.2     Fixed point argument
+In this section, we solve (6.12) and (6.13) by a fixed point argument. As in Section 5.4.2, the idea is to
+replace the operators depending on γ by their Euclidean equivalent and use the smallness of γ − e. We
+introduce the map Φ
+
+                                      Φ : B × B −→ B × B
+                                                                 
+                                          (ϕ,
+                                           e Wf ) 7−→ Φ1 (ϕ),   f) ,
+                                                          e Φ2 (W
+
+such that Φ1 (ϕ)        f ) are solutions of the coupled system
+              e and Φ2 (W
+
+                     f ) = dive Le (W
+         dive Le Φ2 (W              f ) − M [≥0] (W
+                                                  f)                                                (6.16)
+                                                     6
+                                                     X
+                                           f )) +
+                          − M[≥−1] (W (3) (W                λ2(k−1) ak ϕ
+                                                                       ek + Rmom ,
+                                                     k=1
+                                                          5
+                                                          X
+              8∆Φ1 (ϕ)
+                    e = 8∆ϕ
+                          e − 8∆γ ϕ
+                                  e + R(γ)ϕ
+                                          e+                    λ2k bk ϕ
+                                                                       ek                           (6.17)
+                                                          k=1
+                                                                                  
+                                        (≥2)                     X
+                                       2                    2 
+                          − |σ + Lγ W |γ       − |σ + Lγ W |γ c0 +              ek  + RHam ,
+                                                                     ck λ2(k−1) ϕ
+                                                                             k≥1
+
+
+
+                                                          32
+and where B is defined in (5.38). Note that a fixed point of Φ solves (6.12) and (6.13). In order to apply
+the Banach fixed point theorem and prove the existence of a fixed point, we prove in the next proposition
+that Φ is well-defined and is a contraction.
+Proposition 6.1. If C1 is large enough and ε is small enough, then Φ is well-defined and is a contraction.
+Proof. Let (ϕ,
+            e Wf ) ∈ B × B. We start by estimating the L2 norm of the RHS of (6.16):
+                                                        δ+2
+
+           kRHS of (6.16)kL2                     f ) − M [≥0] (W
+                                      . dive Le (W             f)                                              f ))
+                                                                                              + M[≥−1] (W (3) (W
+                                δ+2                                                   L2δ+2                                   L2δ+2
+                                               6
+                                               X
+                                           +         λ2(k−1) ak ϕ
+                                                                ek              + kRmom kL2
+                                               k=1                         L2
+                                      =: A + B + C + D,
+where we omitted the weights for the last two terms since they are compactly supported. As in the proof
+of Proposition 5.1, we obtain A . C1 ε2 . For B, we note that the operator M[≥−1] is linear and has
+                                                                  f ), recall Lemma 4.7. Moreover, thanks
+bounded coefficients and involves up to two derivatives of W (3) (W
+                f ) is compactly supported so we obtain B . W (3) (W
+to (6.3) W (3) (W                                                       f)      . Using (4.9) and (6.4) this
+                                                                                                         H2
+implies B . C1 ε2 + ε.
+    For C, we simply estimate ϕe in L∞ using the embedding Hδ2 ֒−
+                                                                → L∞ (see Proposition 1.1) and together
+                                   2
+with (6.7) this gives C . C(C1 )ε , where C(C1 ) denotes a numerical constant depending on C1 . Using
+(6.14), (5.16) and (6.7) again we also obtain D . ε. This discussion proves that
+                                        kRHS of (6.16)kL2                  . C(C1 )ε2 + ε.                                            (6.18)
+                                                                     δ+2
+
+
+   We now estimate the RHS of (6.17):
+             kRHS of (6.17)kL2
+                                  δ+2
+
+                                                                           5
+                                                                           X
+               . k∆ϕ
+                   e − ∆γ ϕk
+                          e L2              + kR(γ)ϕk
+                                                   e L2              +           λ2k bk ϕ
+                                                                                        ek             + kRHam kL2
+                                      δ+2                      δ+2                                                 δ+2
+                                                                           k=1                    L2
+                                                                                                                    
+                                          (≥2)                                                  X
+                                       2                                          2
+                  +       |σ + Lγ W |γ                     + |σ + Lγ W |γ c0 +                                    ek 
+                                                                                                        ck λ2(k−1) ϕ
+                                                   L2δ+2                                          k≥1
+                                                                                                                          L2δ+2
+
+               =: A + B + C + D + E + F,
+where we omitted the weights for the third and sixth terms since they are compactly supported. For A
+we use the expansion defining γ, similarly as in (4.38):
+                              A . (γ −1 − e−1 )∂ 2 ϕ
+                                                   e L2                    + k∂γ∂ ϕk
+                                                                                  e L2              . C1 ε2 ,
+                                                                     δ+2                      δ+2
+
+
+where we bound the metric coefficients and their derivatives in L∞ using (5.39) and (5.40). The terms
+B and C only contains ϕ e with zero derivatives, which we simply bound in L∞ using Hδ2 ֒−  → L∞ . We
+                                                         2
+then use Lemma 4.2 and (6.9) to obtain B + C . C(C1 )ε . Similar arguments lead to D . ε.
+    We now estimate E and F . It involves the TT-tensor σ but thanks to the estimate (5.44) we can put
+                                                                                   f ). Since the term
+it in L∞ and thus focus on Lγ W . For the same reason, we neglect W (2) and W (3) (W
+                                              X
+                                        c0 +     ck λ2(k−1) ϕ
+                                                            ek ,
+                                                           k≥1
+
+                                                              → L∞ for the powers of ϕ),
+can be bounded in L∞ by C(C1 )ε (using (6.10)-(6.11) and Hδ2 ֒−                       e in order
+                                                 f
+to estimate E and F it is enough to estimate (Lγ W )2               f
+                                                         . Since Lγ W contains derivatives of γ we
+                                                       L2δ+2
+                                    1      1       2
+can’t directly use the product law Hδ+1 × Hδ+1 ֒−
+                                                → Lδ+2 of Proposition 1.1 without losing one λ power.
+Instead we expand
+                      f )2
+                  (Lγ W                    f )2
+                                      . (∂ W                            f )2
+                                                               + (∂γ)2 (W                              f∂W
+                                                                                                  + ∂γ W f                .
+                              L2δ+2                    L2δ+2                              L2δ+2                   L2δ+2
+
+
+
+                                                                     33
+                                           1      1
+For the first term we use the product law Hδ+1 × Hδ+1   → L2δ+2 of Proposition 1.1. For the second
+                                                       ֒−
+and third terms, we bound ∂γ in L (recall (5.40)) and use the product laws Hδ2 × Hδ2 ֒−
+                                   ∞
+                                                                                      → L2δ+2 and
+H 2 × H 1 ֒− → L2 . We obtain (Lγ W f )2     . C(C1 )ε2 and
+    δ    δ+1     δ+2
+                                              L2δ+2
+
+
+                                          E + F . C(C1 )ε2 + ε.
+
+This discussion proves that
+
+                                   kRHS of (6.17)kL2          . C(C1 )ε2 + ε.                         (6.19)
+                                                        δ+2
+
+                                                                                                       
+Using the first part of Proposition 1.2, (6.18) and (6.19) prove that there exists a unique Φ1 (ϕ),   f) ∈
+                                                                                                e Φ2 (W
+Hδ2 × Hδ2 solving (6.16)-(6.17) and satisfying
+
+                                kΦ1 (ϕ)k         f)
+                                     e H 2 + Φ2 (W                  . C(C1 )ε2 + ε.
+                                          δ                   Hδ2
+
+Therefore, if we take C
+                      1 larger than the
+                                      numerical constant appearing in these estimates and ε small
+compared to C1 , then Φ1 (ϕ),     f ) ∈ B × B. This shows that Φ is well-defined.
+                            e Φ2 (W
+
+    In order to show that Φ is a contraction we consider the equations satisfied by the differences Φ1 (ϕ
+                                                                                                        ea )−
+Φ1 (ϕ             f          f
+     eb ) and Φ2 (Wa ) − Φ2 (Wb ), where (ϕ    f
+                                          ea , Wa ) and (ϕ    f
+                                                         eb , Wb ) are two elements of B × B. Together with
+non-linear inequalities of the form
+
+                                xk − y k .        sup     {|x|p , |y|q } × |x − y|,
+                                              0≤p,q≤k−1
+
+we can mimick the previous arguments leading to (6.18) and (6.19) and prove that by taking C1 larger
+and ε smaller if necessary the map Φ is a contraction. We omit the details.
+    The Banach fixed point theorem then implies that there exists (ϕ,
+                                                                   e Wf ) ∈ B × B solving (6.12) and
+(6.13). We can also prove that ϕ     f
+                               e and W enjoy higher regularity, as we did for Y in Section 5.4.2. We
+obtain ϕ, f ∈ H N −3 with
+        e W     δ
+
+                                                  f                        ε
+                                       kϕk
+                                        e H k+2 + W                   .      ,                        (6.20)
+                                              δ               Hδk+2       λk
+
+for k ∈ J0, N − 5K. This concludes the construction of high-frequency solutions to (1.15)-(1.16).
+
+
+7       Proof of the main theorem
+In this section we conclude the proof of Theorem 2.1. The solution of the constraint equations (ḡλ , Kλ )
+we constructed through the conformal method is given by
+
+                                      ḡλ = ϕ4 γ,                                                       (7.1)
+                                                           1
+                                     Kλ = ϕ−2 (σ + Lγ W ) + ϕ4 γτ,                                      (7.2)
+                                                           3
+where γ, τ , σ, W and ϕ are the parameters and unknowns of the conformal method and are defined in
+the previous sections. Let us check that the two previous expressions match the expressions of Theorem
+2.1 and the estimates therein.
+
+7.1     The metric ḡλ and proof of (2.12)
+We start with the induced metric. Thanks to (3.5) and (7.1) we first have
+                                                              
+                                     ḡλ = ḡ0 + λγ (1) + O λ2 ,
+
+
+                                                        34
+which matches (2.5) using (4.2) and (4.8). If we now look at the order λ2 or higher in ϕ4 γ, we see that
+it is composed of oscillating terms and terms satisfying better estimates:
+                  (≥2)                                                                
+             ϕ4 γ       = 4ϕ(2) ḡ0 + 4ϕḡ
+                                       e 0 + γ (2) + λ 4ϕ(3) ḡ0 + 4 ϕe + ϕ(2) γ (1) + O λ2 ,      (7.3)
+                 
+where the O λ2 is a polynomial in terms of ϕ(2) , ϕ,
+                                                   e ϕ(3) , ḡ0 , γ (1) and γ (2) . Using (5.5), (4.3) and
+(5.6)-(5.7) we see that
+                                        u                          
+                         (2)     (2)        0     (2,1)          2u0
+                        ϕ ḡ0 + γ = sin        F̄       + cos           F̄ (2,2) .
+                                           λ                      λ
+
+Therefore, by setting
+                                                   (≥2)
+                                      h̄λ = ϕ4 γ           − 4ϕ(2) ḡ0 − 4γ (2) ,
+
+we prove that ḡλ is indeed given by the expression (2.5). We now prove estimate (2.12). Thanks to (7.3)
+we have
+                                                                         
+                                 e 0 + λ 4ϕ(3) ḡ0 + 4 ϕ
+                          h̄λ = 4ϕḡ                    e + ϕ(2) γ (1) + O λ2 .                    (7.4)
+
+The regularity of each term in h̄λ (recall (6.20)) and the decay of ϕ e and ḡ0 at infinity imply easily
+that the amount of derivatives together with the weights in (2.12) are allowed. The only part of (2.12)
+that remains to be checked is the λ behaviour. From this perspective, ϕ(3) , ϕ(2) and γ (1) are the worse
+terms since they lose one λ power for each derivative. As they are already multiplied by λ in (7.4), this
+concludes the justification of (2.12).
+
+7.2    The tensor Kλ and proof of (2.13)
+                                                                                                
+For the tensor Kλ , we first prove that (7.2) matches the expression (2.6). Since ϕ = 1 + O λ2 , we have
+ϕ−2 = 1 + O λ2 and ϕ4 = 1 + O λ2 . Therefore from (7.2) we obtain
+                                                                              
+                            (0)           (0)       (1)         (1)  1     (1)
+                                                                                       
+                    Kλ = σ + (Lγ W ) + λ σ + (Lγ W ) + ḡ0 τ                     + O λ2 .
+                                                                     3
+
+We now use the ansatz for W (see (3.6)) and the expansion of Lemma 4.5 to obtain (Lγ W )(0) = 0 and
+(Lγ W )(1) = K[−1] (W (2) ). This gives
+                                                                         
+                                                                1                 
+                         Kλ = σ (0) + λ σ (1) + K[−1] (W (2) ) + ḡ0 τ (1) + O λ2
+                                                                3
+                                  (1)     (1)      2
+                                                     
+                              = Kλ + λKλ + O λ ,
+
+where we used the definition of σ (0) and σ (1) , see (5.19) and (5.20). Therefore, the solution Kλ matches
+                                        (≥2)
+the expression (2.6). The remainder Kλ        satisfies
+                    (≥2)                                                                   f
+                                                                                 f )) + Lγ W
+                  Kλ       = σ (2) (Y ) + Lγ Y + K[≥0] (W (2) ) + K[≥−1] (W (3) (W                    (7.5)
+                                                  1                  
+                             −2 ϕ   e + ϕ(2) σ (0) + γ (1) τ (1) + O λ3 .
+                                                    3
+The estimate (2.13) then follows from estimating directly all the oscillating terms in (7.5) and using
+                                f or ϕ.
+(5.43) and (6.20) for Lγ Y , Lγ W    e This concludes the proof of Theorem 2.1.
+
+
+References
+[ADM08]    Richard L. Arnowitt, Stanley Deser, and Charles W. Misner. The Dynamics of general
+           relativity. Gen. Rel. Grav., 40:1997–2027, 2008.
+
+
+                                                           35
+[Bur89]   Gregory A. Burnett. The high-frequency limit in general relativity. J. Math. Phys., 30(1):90–
+          96, 1989.
+[CB09]    Yvonne Choquet-Bruhat. General relativity and the Einstein equations. Oxford Mathematical
+          Monographs. Oxford University Press, Oxford, 2009.
+[CBIY00] Yvonne Choquet-Bruhat, James Isenberg, and James W. York, Jr. Einstein constraints on
+         asymptotically Euclidean manifolds. Phys. Rev. D (3), 61(8):084034, 20, 2000.
+[DIMM14] James Dilts, Jim Isenberg, Rafe Mazzeo, and Caleb Meier. Non-CMC solutions of the Einstein
+         constraint equations on asymptotically Euclidean manifolds. Classical Quantum Gravity,
+         31(6):10, 2014. Id/No 065001.
+[GdC21]   André Guerra and Rita Teixeira da Costa. Oscillations in wave map systems and homoge-
+          nization of the einstein equations in symmetry. arXiv:2107.00942, 2021.
+[HL18]    Cécile Huneau and Jonathan Luk. High-frequency backreaction for the Einstein equations
+          under polarized U(1)-symmetry. Duke Math. J., 167(18):3315–3402, 2018.
+[HL19]    Cécile Huneau and Jonathan Luk. Trilinear compensated compactness and Burnett’s conjec-
+          ture in general relativity. arXiv:1907.10743, 2019.
+[Ise95]   James Isenberg. Constant mean curvature solutions of the Einstein constraint equations on
+          closed manifolds. Classical Quantum Gravity, 12(9):2249–2274, 1995.
+[Lic44]   Andre Lichnerowicz. L’intégration des équations de la gravitation relativiste et le problème
+          des n corps. J. Math. Pures Appl. (9), 23:37–63, 1944.
+[LR20]    Jonathan Luk and Igor Rodnianski. High-frequency limits and null dust shell solutions in
+          general relativity. arXiv:2009.08968, 2020.
+[Max09]   David Maxwell. A class of solutions of the vacuum Einstein constraint equations with freely
+          specified mean curvature. Math. Res. Lett., 16(4):627–645, 2009.
+[McO79]   Robert C. McOwen. The behavior of the Laplacian on weighted Sobolev spaces. Comm. Pure
+          Appl. Math., 32(6):783–795, 1979.
+[Tar09]   Luc Tartar. The general theory of homogenization, volume 7 of Lecture Notes of the Unione
+          Matematica Italiana. Springer-Verlag, Berlin; UMI, Bologna, 2009.
+[Tou22]   Arthur Touati. High-frequency solutions to the Einstein vacuum equations: local existence
+          in generalised wave gauge. arXiv:2206.12318, 2022.
+
+
+
+
+                                                  36
+

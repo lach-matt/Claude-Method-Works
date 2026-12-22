@@ -1,0 +1,16 @@
+2026-12-12T11:55:21Z start (11273 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/scripts/contctl.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/contctl/contctl.json
+A ok True | own control caught True | w1 (centre value) killed True 10 of 10 quantities | w2 (half width) killed True 10 of 10
+B ok True | own control caught True | w1 (centre value) killed True 5 of 5 quantities | w2 (half width) killed True 2 of 5
+cpu 41.4
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/letters.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfp.py
+[vm] VmHWM 320928 kB, CPU 41.6 s
+2026-12-12T11:58:31Z end rc=0

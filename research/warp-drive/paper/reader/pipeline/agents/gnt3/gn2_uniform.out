@@ -1,0 +1,12 @@
+(a) leaf-wise estimate on the shell between two common leaves
+  w=0.2      ratio ||d sigma||/||d H|| = 0.10000   boundary leaves moved by 0.0e+00   perturbed leaves stay in D: True   sup|d sigma|/eps = 0.2166
+  w=0.05     ratio ||d sigma||/||d H|| = 0.09999   boundary leaves moved by 0.0e+00   perturbed leaves stay in D: True   sup|d sigma|/eps = 0.2166
+  w=0.0125   ratio ||d sigma||/||d H|| = 0.09999   boundary leaves moved by 0.0e+00   perturbed leaves stay in D: True   sup|d sigma|/eps = 0.2166
+  w=0.003125 ratio ||d sigma||/||d H|| = 0.09999   boundary leaves moved by 0.0e+00   perturbed leaves stay in D: True   sup|d sigma|/eps = 0.2166
+(b) least H^1(R^4) extension of f=1 from the shell {5 <= |x| <= 5+w}, over ||f||_{H^1(shell)}
+  w=1.0     ratio =     1.777    ratio*sqrt(w) = 1.7768
+  w=0.1     ratio =     4.630    ratio*sqrt(w) = 1.4640
+  w=0.01    ratio =    14.294    ratio*sqrt(w) = 1.4294
+  w=0.001   ratio =    45.089    ratio*sqrt(w) = 1.4259
+  w=0.0001  ratio =   142.550    ratio*sqrt(w) = 1.4255
+EXIT 0

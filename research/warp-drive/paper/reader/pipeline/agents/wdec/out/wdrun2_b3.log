@@ -1,0 +1,47 @@
+10:04:54 start avail 10651: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/var_b3.json
+=== variant defn: {}
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_base.pkl (24921 cover cells)
+built and switched: 24921 cover cells, cpu 0s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1369938890830.4402, "entry_Pi1L2": 1370098322338.9656}
+query level 1: {"level": 1, "cells": 624, "infinite": 0, "entry_txtPi1L2": 989441099846.1925, "entry_Pi1L2": 989556249571.6301}
+query level 2: {"level": 2, "cells": 736, "infinite": 0, "entry_txtPi1L2": 896442695274.0564, "entry_Pi1L2": 896547021979.5543}
+query level 3: {"level": 3, "cells": 848, "infinite": 0, "entry_txtPi1L2": 848199420542.1501, "entry_Pi1L2": 848298132765.0474}
+nodes: log10 W 11.683421 at node [23, 24, 14] over 12150 inside nodes; {"CSf3": 0.002761176983528565, "CSh3_g1": 0.003474157631475879, "C1L2": 0.0030818900392919992, "C1G_Pi1L2": 0.0051055534078682805, "krec_Pi1L2": 0.005364154844491391}; cpu 4s
+DONE defn log10W 11.928498 (record 11.297089, +0.6314; WP-F +0.0000) levels 4 cpu 7s (query 3s) wall 32s VmHWM 420 MB; at_W {"CSf3": 0.0030449115714230486, "CSh3_g1": 0.0038311570884927873, "C1L2": 0.0032680969674242885, "C1G_Pi1L2": 0.005282604926933734, "krec_Pi1L2": 0.005500175245170676, "entry_txtPi1L2": 0.005564523918286591}
+=== variant z0c2: {"SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov2", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06", "ZETA1": "zeta1_ev_lJ.npz"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_zeta0_t1e-06_yf1e-06.pkl (26170 cover cells)
+O2 cov2 (covered by sources): 11022 of 26170 cover cells inside a source cell (9817 sources); on them frak z' median -0.283 dec, r_sharp median -1.157 dec below the table; 43s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0689
+CANDS fine: 2374 candidate forms (PORT-B 169)
+SEL0 pi1: 55 forms selected on If3/Ih3 among 2374; 337s
+SEL1 own: 63 first-order forms selected among 2374 (zeroth order keeps 55); 627s
+built and switched: 26170 cover cells, cpu 205s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1160628150736.5623, "entry_Pi1L2": 1160763222963.6138}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 829114216226.9458, "entry_Pi1L2": 829210707341.3433}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 703225461058.6115, "entry_Pi1L2": 703307301421.5944}
+query level 3: {"level": 3, "cells": 1160, "infinite": 0, "entry_txtPi1L2": 681823559953.3854, "entry_Pi1L2": 681902909594.044}
+query level 4: {"level": 4, "cells": 1340, "infinite": 0, "entry_txtPi1L2": 669752880318.3878, "entry_Pi1L2": 669830825190.7926}
+query level 5: {"level": 5, "cells": 1476, "infinite": 0, "entry_txtPi1L2": 668178365447.714, "entry_Pi1L2": 668256127080.3535}
+query level 6: {"level": 6, "cells": 1656, "infinite": 0, "entry_txtPi1L2": 667536305843.1649, "entry_Pi1L2": 667613992753.8353}
+nodes: log10 W 11.629254 at node [23, 24, 12] over 12150 inside nodes; {"CSf3": 0.001078272066331552, "CSh3_g1": 0.0014284848476085704, "C1L2": 0.0027304019239576312, "C1G_Pi1L2": 0.004507201143560662, "krec_Pi1L2": 0.004735160448276079}; cpu 4s
+  refine_ent 0: 26170 cells, 2 hot pieces, 1 hot cells, best piece bound exp(4.2352); 16s
+RUSAGE /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdrun2.py cpu 226.4 s wall 713.6 s maxrss 667 MB
+Traceback (most recent call last):
+  File "<string>", line 5, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdrun2.py", line 111, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdrun2.py", line 84, in main
+    E.refine_ent(lambda a_, b_: wt.sup_arr(a_, b_), int(k_), float(sw.get('RTOL', 0.02)), int(sw.get('MAXC', 60000)), log)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdproved.py", line 333, in refine_ent
+    keep = ~hot
+    
+KeyError: 'W3f'
+10:16:49 end rc 1

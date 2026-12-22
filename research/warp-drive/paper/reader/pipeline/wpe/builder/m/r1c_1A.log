@@ -1,0 +1,2 @@
+1A depth 1 cells 3233 rows 87232 | R2 on these cells: max lam 0.997079, 0 fail | Phi_end c: 10.25501 10.78790  R1t: 9.27412 9.41296 ratio_o [0.9777, 1.1844] ratio_i [0.9735, 1.6027] cpu {'cells': 0.5, 'rays': 28.8, 'lp': 2.0, 'test': 4.1, 'total': 35.4}
+1A depth 2 cells 12743 rows 337661 | R2 on these cells: max lam 0.996512, 0 fail | Phi_end c: 9.84435 10.05878  R1t: 9.27412 9.41296 ratio_o [0.9975, 1.2983] ratio_i [0.936, 1.417] cpu {'cells': 1.5, 'rays': 114.5, 'lp': 14.6, 'test': 17.1, 'total': 147.8}

@@ -1,0 +1,14 @@
+12-11 06:19:44 margins 2A rc 0 cpu_s 14.5 wall 79 VmHWM_MB 333 maxrss_children_MB 333
+12-11 06:22:27 margins 1S rc 0 cpu_s 28.9 wall 164 VmHWM_MB 564 maxrss_children_MB 563
+12-11 06:25:13 margins 2S rc 0 cpu_s 29.4 wall 166 VmHWM_MB 564 maxrss_children_MB 564
+12-11 06:25:23 build_r1 2A rc 0 cpu_s 1.4 wall 9 VmHWM_MB 139 maxrss_children_MB 139
+12-11 06:25:37 build_r1 1S rc 0 cpu_s 2.6 wall 14 VmHWM_MB 183 maxrss_children_MB 183
+12-11 06:25:52 build_r1 2S rc 0 cpu_s 2.5 wall 14 VmHWM_MB 183 maxrss_children_MB 183
+12-11 06:25:56 ucheck 2A 1S 2S rc 0 cpu_s 0.6 wall 4 VmHWM_MB 120 maxrss_children_MB 120
+12-11 06:31:02 cdecomp-light 2A rc 0 cpu_s 54.9 wall 306 VmHWM_MB 261 maxrss_children_MB 261
+12-11 06:42:39 cdecomp-light 1S rc 0 cpu_s 120.1 wall 697 VmHWM_MB 436 maxrss_children_MB 436
+12-11 06:52:25 cdecomp-light 2S rc 0 cpu_s 99.7 wall 585 VmHWM_MB 437 maxrss_children_MB 437
+12-11 06:56:49 validate 2A v1,v2,base,pt rc 0 cpu_s 46.2 wall 265 VmHWM_MB 181 maxrss_children_MB 181
+12-11 07:04:40 validate 1S v1,v2,base,pt rc 0 cpu_s 79.0 wall 470 VmHWM_MB 327 maxrss_children_MB 327
+12-11 07:12:46 validate 2S v1,v2,base,pt rc 0 cpu_s 81.7 wall 485 VmHWM_MB 327 maxrss_children_MB 327
+12-11 07:16:49 validate 1A pt rc 0 cpu_s 36.3 wall 244 VmHWM_MB 134 maxrss_children_MB 134

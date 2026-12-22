@@ -1,0 +1,28 @@
+### 4.7 W in another normalisation (F6)
+
+The evaluator multiplies W by qm_ = max(q₂, q₃), YQ's factor for the row's 𝔶-scale (levelM_dz.py 808–813, 830–835,
+2557), and S_F by the same factor (2542). Its LSUP (2265) is formed before the loop over the 𝔶-scale s_ (2539). WPF's
+interim report reproduces LSUP's node maximum exactly and leaves qm_ out of its W (WPF.md 61, 134–135, 552). On every
+rule row the records carry s_ = 1, where log₁₀ qm_ is −1.389 in (1, D_A), −1.520 in (2, D*), −1.639 in (1, D*) and
+−1.270 in (2, D_A) (record field 26, read).
+
+`wnorm.py` reruns H on the records' rows (c_r = 1) with W divided by qm_ and S_F, S_M as recorded, and, for (1, D_A),
+with W raised by WPF's measured excess of the text's W over the node maximum (+0.0499 decades, WPF.md 62–64 and 556) in the
+evaluator's normalisation. Each variant is run at the rows' own splits and again with every row swept over the fifteen
+splits; the two agree in every case. Computed, every input FLOAT. The evaluator's per-θ optimum over s_b, ϑ₂, r and 𝔵
+is not redone, so a pin here is the best of the records' rows, not a re-optimised pin.
+
+| case | ε̄ set by at the rule row; log₁₀(ε_cl/ε_*) (field 12) | pins ϱ_t / f as recorded (rule row) | with W/qm_ (rule row) | change of f's pin |
+|---|---|---|---|---|
+| (1, D_A) | closing; −0.011 | −20.47 / −20.62 (θ 0.6875) | −21.61 / −21.96 (θ 0.625) | −1.34 |
+| (2, D*) | ε_*; +1.000 | −24.70 / −24.70 (θ 0.875); printed row −24.66 / −24.70 | −26.22 / −26.22 (θ 0.875); admissible rule −26.18 / −26.22 (θ 0.8125) | −1.52 |
+| (1, D*) | ε_*; +0.716 | −27.53 / −27.70 (θ 0.75) | −29.17 / −29.34 (θ 0.75) | −1.64 |
+| (2, D_A) | closing; −0.009 | −19.41 / −19.53 (θ 0.75) | −20.31 / −20.78 (θ 0.6875) | −1.25 |
+
+With W raised by 10^0.0499 in (1, D_A), the rule row moves to θ = 0.625 and the pins become −20.27 / −20.63, against
+−20.47 / −20.62.
+
+So ε_* binds in D*, and in D_A the closing binds by 0.009 to 0.011 decades only. A change of W's normalisation by
+qm_ moves every f pin by 1.25 to 1.64 decades, many times the gaps ϱ − f the appendix prints (0.039 to 0.169 decades, P-APPC2 1364–1365). Which
+normalisation the text's W at index ℵ has is for WP-F to settle against the text: the 𝔶-weights enter the entry
+through C_S^f and C_S^h (eq:tl5-hff-cs, 87:7916–7920). H needs W, S_F and S_M in the same one. I did not settle it.

@@ -1,0 +1,2 @@
+# P/.gitignore ignores build/ directories; these are copies of agents' build/ directories and are kept.
+!build/

@@ -1,0 +1,17 @@
+23:47:22 started 1 6 -2.0 main  
+23:47:42 started 2 6 -2.0 main  
+23:51:02 started 1 6 -1.1 main  
+23:51:22 started 2 6 -1.1 main  
+23:57:12 started 1 4 -2.0 main  
+23:57:32 started 2 4 -2.0 main  
+00:00:08 started 1 4 -1.1 main  
+00:00:28 started 2 4 -1.1 main  
+00:05:48 started 1 6 -2.0 chk  
+00:06:08 started 2 6 -2.0 chk  
+00:09:43 started 1 6 -1.1 chk  
+00:10:03 started 2 6 -1.1 chk  
+00:17:08 started 1 4 -2.0 chk  
+00:17:28 started 2 4 -2.0 chk  
+00:20:48 started 1 4 -1.1 chk  
+00:21:08 started 2 4 -1.1 chk  
+00:27:32 jobsA.txt done

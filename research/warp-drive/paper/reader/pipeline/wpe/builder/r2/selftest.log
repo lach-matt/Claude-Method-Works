@@ -1,0 +1,19 @@
+certificate >= lambda_max (400 random Metzler 20x20)           PASS min rel 0.0e+00
+certificate == lambda_max at the Perron vector (rel 1e-8)      PASS max rel 1.7e-09
+lambda 1.00100: PSD=False -> certificate False, Cholesky False PASS cert 1.0010000, min eig of U -2.01e-04
+lambda 1.00001: PSD=False -> certificate False, Cholesky False PASS cert 1.0000100, min eig of U -2.01e-06
+lambda 0.99900: PSD=True -> certificate True, Cholesky True    PASS cert 0.9990000, min eig of U 2.01e-04
+lambda 0.99999: PSD=True -> certificate True, Cholesky True    PASS cert 0.9999900, min eig of U 2.01e-06
+2x2: U = [[1,-2],[-2,1]] (not PSD) fails both                  PASS 
+2x2: U = [[2,-2],[-2,2]] (PSD, singular, margin 0): lam = 1 to rounding, not certified PASS lam 1.0000000000000007; outward rounding cannot certify a margin of 0, as it should not (Cholesky: False)
+recursion N = 2 = the hand formula (rounded up, rel 1e-14)     PASS max rel 2.2e-15, min diff 1.5e-323
+C^Xi_(00k) = 0 and C^Xi_(jj) = j M_(0,k) at j = 1, 2           PASS 
+synthetic N=0: admissible, every cell passes (cert and Cholesky) PASS max lam 0.7405
+synthetic N=0: planted rate drop at u = -6.0 caught there only PASS 12 cells fail, u0 in [-7.0, -6.0]
+synthetic N=0: planted bulk entry at (u, v) = (-4.0, 1.5) caught there only PASS 4 cells fail
+synthetic N=1: admissible, every cell passes (cert and Cholesky) PASS max lam 0.7671
+synthetic N=1: planted rate drop at u = -6.0 caught there only PASS 12 cells fail, u0 in [-7.0, -6.0]
+synthetic N=1: planted bulk entry at (u, v) = (-4.0, 1.5) caught there only PASS 4 cells fail
+synthetic N=1: planted coupling M_(0,+) x 3000 at one node caught there only PASS 4 cells fail
+a negative off-diagonal upper bound of B is refused            PASS 
+selftest: 0 failure(s)

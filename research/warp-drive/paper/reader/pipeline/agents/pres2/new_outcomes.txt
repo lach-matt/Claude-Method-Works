@@ -1,0 +1,18 @@
+The targets of a case are ϱ_t and f. ϱ_t is one tenth of the bound that its closing needs of the number ϱ of
+[[lem:tl5-hf-linfty]] at level four ([[lem:tl5-hf4-linfty]]), which bounds the unweighted Lie derivatives of order at
+most 3 of 2R̂ic; and f is the number for which 2f 𝒮₀[𝒢] is one tenth of the bound that its closing needs of 𝒮[s₄[2R̂ic]],
+with 𝒢 as in [[sec:appc-norm]]. B^Ξ_ij is the largest of the numbers μ^(|α|/2) B^(ab)_(ij,α) of element (i, j), over ab
+and |α| ≤ 4, with the μ of the case, and B^ϱ_ij is the largest of its certificates [[eq:appc-certificate]] of order at
+most 3; the allocated targets f_ij and ϱ_ij are [[eq:appc-target]]. So each certificate is held against a number of its
+own element.
+
+    case        ϱ_t          f            elements   B^ϱ_ij against ϱ_ij; B^Ξ_ij against f_ij
+    (1, D_A)    10^(−21.67)  10^(−21.75)  2 × 2      ⟨to be entered⟩ [[pending:computational-appc-1a]]
+    (2, D*)     10^(−25.34)  10^(−25.63)  2 × 2      ⟨to be entered⟩ [[pending:computational-appc-2d]]
+    (1, D*)     10^(−28.39)  10^(−28.81)  3 × 2      ⟨to be entered⟩ [[pending:computational-appc-1d]]
+
+The targets are those of the closing conditions of [[thm:tl5-hfpsi4]] at level four with the constants evaluated for the
+three cases [[pending:computational-appc-targets]]; for the case (2, D_A) they are ϱ_t = 10^(−20.46) and f = 10^(−20.57).
+The values of f in the table were formed with 7^(j′/2) √15 ρ⁻¹ in place of the numbers 𝒢^Φ_(j′) of
+[[lem:tl5-hfphi-residual]] (b), and are re-formed with these; the numbers 𝒢^ϱ_ij are entered with the certificates
+[[pending:computational-appc-targets]].

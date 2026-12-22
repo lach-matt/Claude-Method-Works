@@ -1,0 +1,13 @@
+{
+"W": 4926889489375.929,
+"chosen_by": "wscan.py p70: W = sup mu^-2 e^(phi/2) entry_txtPi1L2 minimised over s_u = 2^k, k = -6..12",
+"form": "const",
+"log10W": 12.692572821115485,
+"note": "provisional: chosen on 70 of p1A L00 chunks; the production pass rescans on the complete store and freezes its own file before any constant is evaluated",
+"provider_code_md5": "1eed17529ea52e89d727bd8305c99c3a",
+"s1": 0.00011636501258745998,
+"scan": "out/wscan_p70.jsonl",
+"store": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf1/store/p1A_b",
+"store_digest": "58ae48a0959506fff3b7f2a3c633e9aed5201de31608619de59379956d1b116e",
+"value": 0.125
+}

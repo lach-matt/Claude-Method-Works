@@ -1,0 +1,23 @@
+2026-12-12T00:48:25Z start: 1 workers; 0 stale claims released
+  worker 0: pid 3702 (session leader; its chunks run in its process group)
+2026-12-12T00:48:25Z w0 worker start (pid 3702, nice 19, min free 4000 MB, chunk timeout 600 s)
+chunk L01/00001: RSS 174 MB > 100 MB: abandoned, nothing written
+2026-12-12T00:48:26Z w0 chunk L1/1 over the memory limit: retry with batch 2
+chunk L01/00001: RSS 174 MB > 100 MB: abandoned, nothing written
+2026-12-12T00:48:28Z w0 chunk L1/1 over the memory limit: retry with batch 1
+chunk L01/00001: RSS 175 MB > 100 MB: abandoned, nothing written
+2026-12-12T00:48:29Z w0 chunk L1/1 over the memory limit: retry with batch 1
+2026-12-12T00:48:29Z w0 chunk L1/1 given up after 3 tries (rc=3): its claim is kept; see the log, then remove /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchp
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/runs/s1m/claims:
+L01
+
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/runs/s1m/claims/L01:
+c00001
+
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/runs/s1m/claims/L01/c00001:
+pid
+worker
+c00000.npz
+c00000.npz.sha256
+stopped worker w0 (process group 3702 and its chunk)
+left in session: 0

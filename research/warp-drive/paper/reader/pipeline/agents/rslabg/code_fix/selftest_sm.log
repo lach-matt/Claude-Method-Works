@@ -1,0 +1,6 @@
+PASS S_M constant brackets: upper bound  slack 7.550e-15
+PASS S_M options: o-circle wins the tie  256 of 256 slabs
+PASS S_M options: least upper bound chosen (u = 1, form 2)  [(1.0, 2)]
+t_SM_options on code_fix: passed in 1178.8 s
+RUSAGE cpu 233.6 s wall 1178.9 s maxrss 115 MB
+rc 0

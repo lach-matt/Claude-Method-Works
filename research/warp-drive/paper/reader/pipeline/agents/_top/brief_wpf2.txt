@@ -1,0 +1,84 @@
+You are WP-F2, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". Appendix C's closing lemma needs η₀ ≤ η₀^♯ on each case's approximant, with
+η₀^♯ = min(𝔰₁/2, r_ℵ/(2c_𝔯^η), 𝔰₁/(4s_η0)) (eq:appc-budgets). The row constant s_η0 = L_η/4 is the coefficient of η₀ in
+𝔰_*^ℵ[𝔜]: sup_p ν^(−2) C_((∞,0),ν)(p), over 4 (87:6314–6315). No program produces it. A builder, WP-F1, built s_u and
+s_ρ and reproduced the evaluator's stub s_η0 = 3.328·10⁸ (FLOAT), and its reader, R-WP-F1, showed (review §6) that the
+gap is a missing producer, not a missing definition: C_(0,0), C_(0,0)^h and C_(1,0)(ν) are the constants on the initial
+sphere family S_a on N₀, and nothing on the store or in PORT-B builds them (PORT-B's C_S^(f,Ω) and C_S^(h,Ω) are face
+constants). Without an upper bound on s_η0, η₀^♯ has no lower bound: at the model 𝔰₁ the third term binds only if s_η0
+exceeds 1.37·10¹³, but at the maxlev 𝔰₁ (about 5,040 times smaller) it binds once s_η0 exceeds 2.71·10⁹, 8.2 times the
+stub, and s_ρ grew 8.7 times from its stub to the store. Your task is to build that producer for (1, D_A): a PROVED upper
+bound on s_η0 from the store, as a module that runs as one step of the provider pass.
+
+WHAT EXISTS (read these first):
+- notes/reviews/R-WP-F1.md (in full: §4 on s_ρ and the gap, §6 on s_η0, the run procedure) and notes/reports/WP-F1.md
+  (the fixed copy, corrections marked [R-WP-F1]). R-WP-F1's fixed code is S/rwpf1/code_fix/ (cinf.py 890ad5f7, ksharp.py
+  77d14aa3, sufix.py, sufix_run.py, wscan.py, test_hooks.py): start from it, not from S/wpf1/code/. Its store copies are
+  S/rwpf1/store/ and S/wpf1/store/ (p1A_0225: 67 complete level-0 chunks; p1Acopy46).
+- notes/reports/WPH.md (H's inputs: the table at line 148, the budget at line 174, s_η0 = exp(les)/4 and the evaluator
+  S/comb27/levelM_dz.py at line 2248, where les = log(4 ν⁻² max CSN[1])), notes/reports/S-DATA.md §1.3 and §1.6 (η₀ and
+  η₀^♯), notes/reviews/R-S-DATA.md.
+- The provider: WP-PROV2's patched provider S/wpprov2/prov_p1A2 (code.md5 md5 50e9f35fe28499eefe4fb4110c11c690; its
+  reader R-WP-PROV2 is running, so its code may still change), with drun.sh and job.sh; the frozen provider S/prov_p1A
+  (code.md5 1eed1752). notes/reports/WP-PROV2.md and notes/reports/WP-PROV.md say where modules plug in.
+- The text by grep and line range, never whole: chapters/87-ten-l5.md (md5 102eaeba528380ac7603eeddbef2c08b):
+  C_(0,0)² := 86π²C_(S,0)², C_(S,0)(p)² := 6C_(S³)²𝔭₂𝔴(p)⁴ sup_(S_a)𝔳⁴ (87:4344–4349); C_(1,0)² :=
+  516π²C_(S³)²𝔭₃𝔴⁶ sup_(S_a)𝔳⁶(1 + 6Λ)² (87:4505–4506); C_(0,0)^h from the terms on S_a with weights 𝔶^h (87:7954–7972);
+  the p-form, where 6C_(E,r)² becomes C_(E,r)(𝔶)²𝔗² (87:6887–6888); C_((∞,0),ν) and its assembly (87:6243, 6314–6315,
+  7962–7972); and wherever C_(S³), 𝔭₂, 𝔭₃, 𝔴, 𝔳, Λ, 𝔶^h, ν = μ^θ and S_a are defined. proofs/P-APPC2.md (md5 a0e95774):
+  eq:appc-budgets and lem:appc-closing.
+- WP-DN0 (S/wpdn0/, running) is building the data checks on N₀: the seed coefficients in interval arithmetic and the
+  sources by D3″. Read its NOTES.md for what it already evaluates on N₀; do not duplicate it, and do not run its programs.
+
+THE TASK.
+1. State exactly, from the text, every quantity s_η0 depends on, with line numbers: C_((∞,0),ν)(p) in terms of C_(0,0),
+   C_(0,0)^h and C_(1,0)(ν); the sets over which each sup runs (which p, which points of S_a, which ν); and every
+   constant (C_(S³), 𝔭₂, 𝔭₃, Λ, the weights 𝔶^h) with its value or its own definition. Say where the text leaves a
+   choice, and do not make one: report it.
+2. Build the producer in ball arithmetic with outward rounding (python-flint arb, as PORT-B and cinf do): enclosures of
+   sup 𝔴⁴ and sup 𝔴⁶, sup_(S_a) 𝔳⁴ and sup_(S_a) 𝔳⁶(1 + 6Λ)², C_(0,0)^h with its weights, then C_((∞,0),ν), then
+   sup_p ν^(−2) C_((∞,0),ν)(p) and s_η0, over a cover of the sets in step 1 that is proved to cover them. Use the
+   provider's cell evaluations where they exist; label every value PROVED, PROVED given X (naming X), or FLOAT, and never
+   flatten a label. If 𝔰₁ or any other FLOAT enters, say how far it can move the result.
+3. Selftests with negative controls that must fail: a dropped factor (𝔭₂ or 𝔭₃), sup 𝔳⁴ replaced by its value at one
+   node, a weight 𝔶^h halved, a cover with one cell removed, a wrong store digest, and outward rounding switched off. Make
+   the selftest exit non-zero on any failure. Bind every output to its inputs by md5 or sha256 (the store digest, s1, the
+   code, the su_choice file where it enters).
+4. Run it on a store copy (S/rwpf1/store/ or S/wpf1/store/p1A_0225; p1A's level 0 is now complete, so if you need all 96
+   level-0 chunks, copy chunks 67–95 and their .sha256 from S/wpdp/runs/p1A/ with cp only, check each against its
+   .sha256, and do nothing else there). Report s_η0 with its label beside the stub 3.328·10⁸, and η₀^♯'s third term
+   beside its 𝔯 term (2.126·10⁻¹⁸, FLOAT) at the model 𝔰₁ = 1.16365·10⁻⁴ and at the maxlev 𝔰₁, and say whether the
+   third term binds.
+5. Write the production step: the commands that run your producer on the complete store at DONE.json, as one step after
+   F1-c in R-WP-F1's run procedure (under WP-PROV2's drun.sh or job.sh, output under $O, refusing an existing output),
+   with its checks and its undo, and how H takes s_η0 from its output in place of the case file's stub. Measure its cost
+   in CPU-s and memory.
+
+DELIVER a report at S/reader/reports/WP-F2.md (the quantities from the text with lines, the producer and why each
+enclosure holds, the cover and its proof, the selftests with their controls, the value on the store copy with its label,
+η₀^♯'s terms, the production step, cost, what is PROVED and what is not, what is left open), the code under S/wpf2/code/
+with a code.md5, outputs under S/wpf2/out/ bound to their inputs, and notes in S/wpf2/NOTES.md as you go (the container
+can restart without warning; the notes must let a fresh instance resume).
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpf2/ only; write the report to S/reader/reports/.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh or any program of the run against S/wpdp/runs/p1A, never take or
+  release a claim there, never touch a STOP file, never write anything under S/wpdp/; the cp of step 4 is the only
+  access allowed. Never touch S/bsolv/s1C_r. S/prodprep/ is read only.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub. Never run git fetch.
+- Every other agent's directory is read only (S/wpf1/, S/rwpf1/, S/wpprov2/, S/prov_p1A/, S/wph/, S/wpdn0/, S/wpdp/ and
+  the rest): copy what you need into S/wpf2/. Never signal a process you did not start: never touch the reference rerun
+  (PID 14955), p1A's workers (worker.sh PIDs 11211 and 11213 and their children), or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj; ulimit -v 2500000;",
+  nice 19, OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, started only
+  if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout under 100 minutes, one
+  background waiter per job, about one CPU-hour in all. All four cores are busy and other agents run jobs too, so yours
+  run slowly; give costs in CPU-seconds. Keep your files under 300 MB (free disk is about 8 GB).
+- Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with: what was built (files and md5s); each selftest with its controls; s_η0
+on the store copy with its label and η₀^♯'s terms; the production step in brief; the cost; what is left open; the
+report's path and md5. If a write to S/reader/reports/ is refused, put the whole report in your hand-back text.

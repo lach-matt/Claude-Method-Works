@@ -1,0 +1,28 @@
+GN4-3 scratch check (sympy 1.14.0), metric of eq:loc-double-null, jets f = f0 + eps u f1 + eta u^2 f2/2, u = 0.
+
+jets.py: monomials in (eps, eta) after restriction to u = 0
+uv    [(0, 0), (1, 0)]
+uth   [(0, 0), (1, 0)]
+thth  [(0, 0), (1, 0)]
+p1p1  [(0, 0), (1, 0)]
+p2p2  [(0, 0), (1, 0)]
+vv    [(0, 0)]                      (constraint: no transverse jet; cf. lem:loc-cone-equations)
+vth   [(0, 0)]                      (constraint: no transverse jet)
+uu    [(0, 0), (0, 1), (1, 0), (2, 0)]   (transverse Raychaudhuri: not used on C_out)
+
+jets2.py: coefficients of d_v J1 (J1 = (Om1, gam1, b1, A1, B1))
+uv    [-2/Om0, -1/(2 gam0), 0, -1, -1]
+uth   [0, -b0/(2 Om0^2), -gam0/(4 Om0^2), 0, 0]   (+ d_th of Om1, A1, B1)
+thth  [0, 1/(2 Om0^2), 0, 0, 0]
+p1p1  [0, 0, 0, e^{2A0}/Om0^2, 0]
+p2p2  [0, 0, 0, 0, e^{2B0}/Om0^2]
+no d_v^2 J1 anywhere; rank 5; det = -gam0 e^{2A0} e^{2B0} / (4 Om0^9)  (vanishes like sin^2 th at axis 2: regular variables needed there)
+
+jets3.py: first jets present
+uv    Om, gam, A, B      (no b1)
+thth  gam, A, B
+p1p1  gam, A, B
+p2p2  gam, A, B
+uth   Om, gam, b, A, B   (b1 appears only here)
+=> triangular: (gam1, A1, B1) closed 3x3 linear ODE along generators; then Om1 (uv); then b1 (uth, with d_th of known jets).
+Off the axes only. Dust-free because T_uv = T_uth = T_thth = T_pp = 0 for the adapted families.

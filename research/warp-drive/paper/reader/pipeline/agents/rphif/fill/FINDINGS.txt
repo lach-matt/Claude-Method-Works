@@ -1,0 +1,48 @@
+No finding of grade M. Every changed path gives an upper bound (§§2–4), the old settings reproduce the adopted copy bit
+for bit (§1), and the report's figures reproduce, apart from the slips below.
+
+- **m1** (lines 442–444 and 448–449; `phic.py` 1722–1737). The selftest's new block would pass any fault in the Ball
+  words that kept the thin cells between the float and ×1.2 / ×1.3 of it: its control `drop_q5` acts in stage 2 and is
+  decided at k1, where every word is still a TMK, and fast/full, the one figure that would see such a fault, is printed
+  and not asserted. Fix: assert |fast/full − 1| ≤ 10⁻³ and add a control inside the Ball path; done in
+  `S/rphif/code_fix/phic.py` ({{M1RES}}).
+- **m2** (lines 316–318). "The per-cell results are bitwise equal whatever the batch" is not so: stage 2's chunk of J
+  rows depends on the batch, and `s2batch` None against 1 on b2's three tiles differs by one unit in the last place at 4
+  of 24 values; the evidence quoted compares two runs in which stage 2 saw one cell. Each value is still a bound. Fix:
+  "a bound whatever the batch, equal to the last place".
+- **n1** (line 378). "31.8 + 31.86 n (all nine case-μ batches, n = 1, 3, 15)": the nine batches have n = 3 and 15; with
+  the one-cell batch there are ten and the fit is 30.75 + 31.94 n, the one §4 uses. Fix: name the ten-batch fit.
+- **n2** (line 369). The CPU table's header says all rows ran with stage2r and ADY; its first row ran under all old
+  settings (stage2t, no ADY). Fix: say so in the header.
+- **n3** (lines 55, 412). The 15-cell batches at μ = 1 cost 112.7–129.2 CPU-s over the three sites and three forms (u1
+  127.9 / 129.2 / 116.3, u2 128.8 / 127.9 / 128.4, b2 128.4 / 120.8 / 112.7), not 127.9–128.8; line 55 quotes u2 only.
+  Fix: give all three.
+- **n4** (lines 22–23, 87). "`min` / `r4` ≤ 1 on every cell" and "never worse at 54 pairs" fail by rounding on the thin
+  cells, where the two forms agree to 2.5 × 10⁻¹⁴ and `min` is the larger by up to that much. Fix: "never worse beyond
+  rounding (2.5 × 10⁻¹⁴ on the thin cells)".
+- **n5** (line 117). "`r4` on d00 and d04 and `min` on the 13 other cells": the `min` batch holds 13 cells including d00
+  and d04 (the eight d0 tiles and the five wide cells). Fix as stated.
+- **n6** (line 413). "Today's ordinary site … fits 19.1 + 3.06": the three batches come from two sites (A(0,0)'s two and
+  A(0,1)'s `r4` batch). Fix as stated.
+- **n7** (lines 108, 110). "§3.4" should be §3.3 (stage 2's summation order is §3.3).
+- **n8** (line 270). "95 of stage 1's 123 s": 123 s is the coefficient pass (`adfs`); stage 1 took 477 s.
+- **n9** (lines 30, 146). "Halving t costs 4–12 %" means doubling the t half-width (halving the number of cells in t);
+  line 30's "t at 2⁻⁴ halves either" reads better as doubling the t half-width to 2⁻⁴. Fix the wording.
+- **n10** (`phic.py` 179–185). Under `min`, R's reciprocal is outside the `try`, so a batch where R⁻¹ fails and R⁴ does
+  not raises where `r4` would succeed. Never met. Fixed in `code_fix/phic.py`.
+- **n11** (lines 259, 342). §3.2(iv) gives the stacked pass's midpoint differences but not its radii, which differ both
+  ways (an exact zero becomes 10⁻³⁰⁰ where a factor is zero in some columns only). And `tstack_k3.log` gives the
+  smallest Ball-to-TMK ratio as 1 − 1.1 × 10⁻¹³, where line 342 says "never below ×(1 − 10⁻¹³)". Neither affects
+  soundness.
+- **n12** (line 239). The constants named "±1, ½, 2" include a ½ that does not occur on the path (q, −q, −k₂, 2.0, 0.0
+  do). Harmless.
+- **n13** (lines 451–452). The list of what the selftest leaves out omits most of the new code: the Ball words at the
+  case μ, `s2batch`, `PHIC_STACKQ=0` with `deep`, `deep` other than 2, `min`'s mixed pick and fallbacks, every new path
+  on chart B. Fix: list them and where each is covered instead (§7).
+- **n14** (line 319). The case for `s2batch = 1` (stage 2 at 39–43 CPU-s per cell in a three-cell batch against 29–34
+  one at a time, k = 4) compares runs from different jobs at different loads; at μ = 1, k ≤ 3 the two settings cost the
+  same. The recommendation is harmless either way, since the values agree to the last place. Fix: say how it was
+  measured.
+- **n15** (lines 411–414). The μ = 1 range's two ends are presented as special sites (2026-12-06) against an ordinary
+  site (today); they are one cost at two loads: u2's batch of 15 rerun today costs 63.6 CPU-s against 128.4, on the
+  ordinary-site fit (65.0). Fix: say the ×2 is the load, and that 37–39 is today's figure.

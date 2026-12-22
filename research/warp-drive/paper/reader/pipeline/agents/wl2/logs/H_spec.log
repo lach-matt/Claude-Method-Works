@@ -1,0 +1,13 @@
+23:28:15 start H_spec avail 12078: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/mkspec.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/spec_final.json
+present pin (XSC x .2), ev rates         levelV_s1_4_-2.0_vq_dDK_XSC.json 1|-|0.6875|1 W 11.402181 (ad_wpf, covq)
+present pin (B0 x .2), ev rates          levelV_s1_4_-2.0_vq_dDK_WB0x.json 1|-|0.6875|1|0.2 W 11.402181 (ad_wpf, covq)
+present pin (x .2), c2p rates            levelV_s1_4_-2.0_vq_dDK_WR1x.json 1|-|0.6875|1|0.2 W 11.578594 (ad_wpf_c2p, covq)
+rule row (RC7cr th .75 x .17), ev        levelV_s1_4_-2.0_vq_dDK_RC7cr.json 1|-|0.75|1 W 11.402907 (ad_rc7cr, covq)
+rule row (RW1: th .75 x .2), c2p         levelV_s1_4_-2.0_vq_dDK_RW1.json 1|-|0.75|1 W 11.581451 (ad_rw1_c2p, covq)
+WPE leaf (x .25), ev rates               levelV_s1_4_-2.0_vq_dDK_WB0x.json 1|-|0.6875|1|0.25 W 11.405019 (ad_wpe, covq)
+WPE leaf (R1c2p x .25), c2p              levelV_s1_4_-2.0_vq_dDK_R1c2p.json 1|-|0.6875|1 W 11.581431 (ad_wpe_c2p, covq)
+V0 rule row = present pin leaf (x .2), V0 levelV_s1_4_-2.0_vq_dDK_WV0.json 1|-|0.6875|1 W 11.293680 (ad_wpf_V0, covq)
+WPE leaf (x .25), V0                     levelV_s1_4_-2.0_vq_dDK_WV0.json 1|-|0.6875|1|0.25 W 11.296518 (ad_wpe_V0, covq)
+V0x rule row = present pin leaf (x .2), V0x levelV_s1_4_-2.0_vq_dDK_WV0x.json 1|-|0.6875|1 W 11.334442 (ad_wpf_V0x, covq)
+WPE leaf (x .25), V0x                    levelV_s1_4_-2.0_vq_dDK_WV0x.json 1|-|0.6875|1|0.25 W 11.337279 (ad_wpe_V0x, covq)
+TIME cpu_user 0.0 cpu_sys 0.0 wall 0 maxrss_MB 14 rc 0

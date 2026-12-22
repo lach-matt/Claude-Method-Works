@@ -1,0 +1,80 @@
+[
+ {
+  "id": "RR44m1",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "with ∂_t w ∈ C(J_+; L²). It lies in",
+  "new": "with ∂_t w ∈ C(J_+; L²)\nand w(t) ∈ H¹ for every t. It lies in"
+ },
+ {
+  "id": "RR44m2",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "and 0 ≤ a ≤ s − 1. At every t ∈ J, ∂_t^a",
+  "new": "and 0 ≤ a ≤ s. At every t ∈ J (at almost\nevery t if a = s), ∂_t^a"
+ },
+ {
+  "id": "RR44m2",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "s > d/2 and s − a ≥ 1, with the bound C 𝔐^l.",
+  "new": "s > d/2 and s − a ≥ 0, with the bound C 𝔐^l."
+ },
+ {
+  "id": "RR44m3",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "f_z + R = A^μ(u) ∂_μ z on [τ1 − m,\nτ1], so, as in (a), ‖∂_t^i f_z(τ1)‖_(H^(s−1−i)) ≤ C (X(τ1) + ‖R‖_(H^s([−m,T0]))) for i ≤ s − 1, by [[eq:class-trace]]\nfor R. Then",
+  "new": "f_z = A^μ(u) ∂_μ z on [τ1 − m,\nτ1], so, as in (a), ‖∂_t^i f_z(τ1)‖_(H^(s−1−i)) ≤ C X(τ1) for i ≤ s − 1.\nThen"
+ },
+ {
+  "id": "RR44m4",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "with B replaced by (2 + |Π|) B, gives u^(n+1)",
+  "new": "with B replaced by (2 + (1 + m) |Π|) B\n(as T ≤ T* ≤ m), gives u^(n+1)"
+ },
+ {
+  "id": "RR44n1",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "its j-th derivative is l^(−j) (∂_t^j u)(b − (t − b)/l)",
+  "new": "its j-th derivative is (−1/l)^j (∂_t^j u)(b − (t − b)/l)"
+ },
+ {
+  "id": "RR44n2",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "≤ C_E ⟦u⟧_(σ,[a,b]), C_E := Σ_l |c_l|",
+  "new": "≤ C_X ⟦u⟧_(σ,[a,b]), C_X := Σ_l |c_l|"
+ },
+ {
+  "id": "RR44n2",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "‖E_b u‖_(H^σ([b,b+m])) ≤ C_E′",
+  "new": "‖E_b u‖_(H^σ([b,b+m])) ≤ C_X′"
+ },
+ {
+  "id": "RR44n2",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "‖E_b u‖_(L²([b,b+m]×R^d)) ≤ C_E′ ‖u‖_(L²([b−m,b]×R^d)), C_E′ := Σ_l |c_l| l^(1/2).",
+  "new": "‖E_b u‖_(L²([b,b+m]×R^d)) ≤ C_X′ ‖u‖_(L²([b−m,b]×R^d)), C_X′ := Σ_l |c_l| l^(1/2)."
+ },
+ {
+  "id": "RR44n2",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "⟦u^0 − u_*⟧_s ≤ C_E η ρ\n≤ ρ/2 for η ≤ 1/(2C_E)",
+  "new": "⟦u^0 − u_*⟧_s ≤ C_X η ρ\n≤ ρ/2 for η ≤ 1/(2C_X)"
+ },
+ {
+  "id": "RR44n2",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "with C_𝒞 in place\nof C_E, and the split step",
+  "new": "with C_𝒞 in place\nof C_X, and the split step"
+ },
+ {
+  "id": "RR44n3",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "u = (u_0, u′) ∈ R^(m_0) × R^(m−m_0), let",
+  "new": "u = (u_0, u′) with u_0 ∈ R^(m_0), let"
+ },
+ {
+  "id": "RR44n4",
+  "file": "research/warp-drive/paper/reader/chapters/81-class-system.md",
+  "old": "‖∂^i U − ∂^i ů‖_(L^∞) ≤ C 𝒩_k for the first-order variables U = (w, ∂w, δp_A, δΘ_A, δq_A)",
+  "new": "‖∂^i V‖_(L^∞) ≤ C 𝒩_k for the first-order differences V := (w, ∂w, δp_A, δΘ_A, δq_A)"
+ }
+]

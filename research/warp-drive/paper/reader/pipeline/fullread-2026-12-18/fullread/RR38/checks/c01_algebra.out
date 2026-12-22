@@ -1,0 +1,87 @@
+OK   l.37-38 radial equation and V_l
+OK   l.47 I_l = (kappa+3/2)/r_h
+OK   l.159 dV/dr - lower = f (g_r + 4g/r)
+OK   
+OK      g_r + 4g/r = 2a/r^3 >= 0
+OK      -2g/r - g_r = (9/2)/r^5 >= 0
+OK   l.247 r^3 dV/dr
+OK   l.303 eta_y
+OK   l.304 eta(1/16), eta(25/36)
+OK   l.305 32*1375^2 > 7776^2
+OK   l.305 max eta
+OK   l.386 eq:pb-weight-general
+OK   l.383 q' = -2(1-y)y^2 h
+OK   l.384 q''
+OK   l.398 P_(a,b)
+OK   l.413 eta_y^2+eta eta_yy
+OK   l.403 P_l
+OK   l.405 P_1 = p/2
+OK   l.407 p certificate
+OK   l.420 discriminant 1296-1740
+OK   l.460 Pbar(1/2)
+OK   l.461 A>=25/1944
+OK   l.461 Z(3), Z(2)
+OK   l.462 eta(17/10)
+OK   l.462 Z(17/10)>0.012624
+OK   l.464 Pbar(89/289)
+OK   l.464 A>0.09213
+OK   l.464 Z(8/5)
+OK   l.470-472 Pbar values
+OK   l.470-471 |dPbar/dy|
+OK   l.472 15.69
+OK   l.470 >5.2
+OK   l.471 >1.9
+OK   l.472 >0.53
+OK   l.473 Pbar(7/8)
+OK   l.446 (53/8)(49/324)<1.002
+OK   l.457 1-e0
+OK   l.455 product expansion
+OK   l.452 eta lower poly
+OK   l.430 vertex and endpoint
+OK   l.458 d>=94/7
+OK   l.521 h
+OK   l.521 (2-3y)h+...
+OK   l.522 P_(3/4,9/4) in y
+OK   l.523 -2gV
+OK   l.523 -2gV factored
+OK   l.512 sum = (3/8)Q4
+OK   l.512 W=(3/8) eta Q4 directly
+OK   l.513 Q4 SOS form
+OK   l.535 Taylor at 1/5
+OK   l.537 discriminant
+OK   l.538 Q4''
+OK   l.549 Q4(1/16)
+OK   l.515 W(4)
+OK   l.530 derivative of eta(2-y)
+OK   l.551 derivative of eta(2+3y)
+OK   l.518 max q
+OK   l.527 phi'-q
+OK   l.528 m'
+OK   l.617 eq:pb-weight-poly Theta-terms
+OK   l.679 q' for Theta_T
+OK   l.1115 Pi for row T1
+OK   l.1128 Pi for row T3
+OK   l.1148 Q_S at p=5
+OK   l.1125 phi'=12 eta/(1+2y)^2
+OK   l.1136 quartic
+OK   l.1121 35y^2-55y+18
+OK   l.1139 2y^2+7y-3
+OK   l.1248 Xi_z
+OK   l.1248 Xi_zz
+OK   l.1254 eta^2 = Xi/32
+OK   l.1246 eq:band-weight-z
+OK   l.1297 G = 2 s^-7/2 ((a/nu)x^2 s^3 + R_nu)
+OK   l.1292 Phi'''
+OK   l.1303 eq:band-r-expanded
+OK   l.1320 e_0..e_5
+OK   l.1334 beta1(1/2)
+OK   l.1335 beta2 min > 0.6387
+OK   l.1336-1337 gamma0, discriminant
+OK   l.1343 beta3
+OK   l.1356 coefficient sums
+OK   l.1379 k'(u)
+OK   l.1387 (log h)''
+OK   l.1368 h_nu(7/8) numerator
+OK   l.1393 dlog phi'/dy
+OK   l.1424 -25/12+3/4
+done

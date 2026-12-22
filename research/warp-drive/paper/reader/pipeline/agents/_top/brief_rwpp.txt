@@ -1,0 +1,67 @@
+You are R-WPP, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, WPP, has built the products P1-P4 and the
+coefficients M4 (𝔞_o, 𝔞_i and the four 𝔟's) of the proved evaluation at index ℵ, in Ball arithmetic, behind SLAB-G's
+provider interface, and reports that with the evaluator's own inputs all 119 quantities contain the evaluator's value
+at every node in all four cases, with three differences attributed to the evaluator's choices. Your job is to find out
+whether WPP computes the text's quantities, whether its enclosures are enclosures, and whether the reported figures and
+attributions are true. Nothing it says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD ba0b85d2. Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpp/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/WPP.md (md5 c8f71f41; rewrapped by the coordinator from S/reader/reports/WPP.v1.md, md5
+  9aff1a3b, content identical). WPP's task: S/brief_common2.txt and S/brief_wpp.txt.
+- The code: S/wpp/ (wpp.py, wpp_tests.py, wpp_validate.py, wpp_e2e.py, lib/, out/, ev/, NOTES.md); §7 lists every md5.
+- SLAB-G, whose interface and machinery WPP uses: notes/reports/SLAB-G.md and its review notes/reviews/R-SLAB-G.md
+  (the adopted code is R-SLAB-G's fixed copy in S/rslabg/code_fix/; WPP says it uses that fixed integrals.py from
+  S/wpp/lib/ - check that the copy is byte-identical). PORT-B, whose aleph.py WPP imports unchanged:
+  notes/reports/PORT-B.md, notes/reviews/R-PORT-B.md, S/portb/.
+- The evaluator and records: S/comb27/levelM_dz.py (md5 38c26247), its levelV_*_XSC.json records, notes/reports/COMB27.md.
+- The text: chapters/87-ten-l5.md (md5 134adfed): every line §1 cites, the proof of thm:tl5-hfaleph4 (the P3
+  coefficient triples), and the definitions of 𝔨_B, 𝔮_(jj′), 𝔤₁ = 1 + 2𝔰_♭, 𝔵^ψ and 𝔵^ψ_q.
+- The plan: notes/reports/SCOPE-R.md (§5 rows P and M). The other packages' confirmed reports: notes/reports/WPF.md,
+  WPH.md.
+
+CHECK:
+1. Transcription (§1): each quantity of P1-P4 and M4 symbol by symbol against the text, in its ℵ form; then that wpp.py
+   computes exactly that. Judge WPP's three readings that are not quotations: 𝔨_B in 𝔎′ and 𝔎^ℵ as max(𝔷, 𝔤₁);
+   𝔮_(jj′) formed as its upper bound 𝔮^Ξ; the P3 items as the coefficient triples in the proof of thm:tl5-hfaleph4.
+   For each, say whether the text supports it or whether the text needs a sentence (and which), since the evaluator
+   reads them the same way and validation cannot test them. Check the claim that nothing else of M1-M4 is missing.
+2. Arithmetic (§2.1): outward rounding throughout; counts exact for exact letters; 𝔠^Mq₁ and 𝔠^Mq₂ exact; labels kept
+   (FLOAT in, FLOAT out, nothing FLOAT labelled PROVED).
+3. Selftests: rerun "python3 wpp.py selftest" in a copy (about 22 CPU-s); confirm each negative control fails for the right reason;
+   say what is not covered.
+4. Validation: rerun the validation for (1, D_A) and one D* case from WPP's saved evaluator dumps (do not rerun the
+   evaluator unless you must; it costs about 220 CPU-s and 1.85 GB in D*); confirm 119 of 119 contained and the worst
+   differences. Check the three differences: (a) G1X = 1.02 against the text's 𝔤₁ (sign and size of mode T, the factor
+   0.981); (b) 𝔵^ψ over the whole run against the chosen point (mode R); (c) 𝔵^ψ_q, only bounded (check the bound).
+5. The end-to-end S_F runs (§5.3): rerun one (the cheapest, about 210 CPU-s) and check WPP's explanation of why S_F
+   moves both ways against the stub (interpolation of 𝔞_o against forming it from interpolated inputs; a looser
+   per-cell bound refining 1.6 to 3.2 times more). Say whether the explanation is right, and whether either effect
+   could make a proved S_F lower than the text's quantity (it must not).
+6. Costs (§5): the fits and the projections to K = 200 and K = 800.
+
+DELIVER a review at S/reader/reviews/R-WPP.md. Findings graded M (a quantity other than the text's, an enclosure that is
+not one, a false figure, a FLOAT labelled PROVED), m (a gap or mislabel that changes no bound) or n (wording); each with
+file and line, what is wrong, and the fix. A fixed copy at S/rwpp/WPP.fixed.md if needed; code changes in a copy under
+S/rwpp/code_fix/ with the affected test rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with
+what would settle it.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents.
+- S/wpp/, S/slabg/, S/rslabg/, S/portb/, S/comb27/, S/wdec/, S/bsolv/, S/prodprep/ and every other agent's directory
+  are read only; copy what you need into S/rwpp/. Never signal a process you did not start; PIDs 650, 673 and 716 must
+  never be touched.
+- Every job: begin with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`, nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if `free -m` shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. Costs in CPU-seconds.
+- Keep notes in S/rwpp/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the review's path
+and md5, and the fixed copy's if any. If a write to S/reader/reviews/ is refused, write the review under S/rwpp/.

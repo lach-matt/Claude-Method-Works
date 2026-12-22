@@ -1,0 +1,13 @@
+start Sun Dec 13 02:30:02 UTC 2026 avail 10108MB: python3 dev_n1.py --seed 1 --x 0.3 --N 24 --h 0.1 --amp 0 --vend 1.5
+seed 1 x 0.3 steps cpu 0.8 s rows 101
+R ['10.7430186096', '0', '0', '0', '0']
+Ru ['-1.00134891256', '0e-75', '0e-74']
+rho ['-1.00134891256', '0e-75', '0e-75']
+Wu ['0.000195423323861', '0e-76', '0e-75']
+bu ['0e-77', '0e-76']
+E3 ['0e-76', '0e-76', '0e-76', '0e-76']
+E1 ['0e-77', '0', '0', '0', '0']
+rform ['0e-77', '0', '0', '0', '0']
+rusage: exit 0 cpu_user 1.8 s cpu_sys 0.0 s maxrss 74 MB wall 13.9 s
+exit 0
+end Sun Dec 13 02:30:16 UTC 2026 wall 14 s

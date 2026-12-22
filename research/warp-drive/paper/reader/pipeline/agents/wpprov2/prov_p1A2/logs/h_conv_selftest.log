@@ -1,0 +1,17 @@
+# Sun Dec 13 01:34:19 UTC 2026 h_conv.py 78dcf05e
+ok   W and S_F from the output files: row W = 10^12 (up 2 ulps), S_F = 10^15, the consumers block names both sha256s
+ok   a typed W with --store is refused [with --store, W and S_F reach H from F's and G's output file]
+ok   a typed dSF with --store is refused [with --store, W and S_F reach H from F's and G's output file]
+ok   a bare output (no digests) with --store is refused [F: with --store the consumer is named by drun's digests file]
+ok   rc 1 is refused [F: the run recorded rc 1, not 0]
+ok   a run whose store moved is refused [F: the store moved during the run (d7302b0e8802a8fb -> eeeee]
+ok   a run that read another store state is refused [F read store eeeeeeeeeeeeeeee, not the store read here (d730]
+ok   an output changed after its run (sha256 mismatch) is refused [F: the output /tmp/claude-0/-home-user-Claude-Method-Works/3]
+ok   --s1 other than the s1 F used is refused [F was formed with s1 8586222425339459/73786976294838206464, ]
+ok   no --s1 with consumer outputs is refused [F's and G's outputs name the s1 they used: --s1 (s1^Xi) is r]
+ok   G formed at another s1 is refused [G was formed with s1 1/10000, not --s1 8586222425339459/7378]
+ok   a G step at a K it did not run is refused [G output has no step at K = 200]
+ok   with --F-base the case W moves by F - F_base = 0.5 decades (ratio 3.162278)
+ok   without a store a bare output is read and hashed (stub form)
+14 checks, 0 failed
+CPURUN rc 0 cpu_user 0.2 cpu_sys 0.0 wall 1.6 maxrss_MB 48

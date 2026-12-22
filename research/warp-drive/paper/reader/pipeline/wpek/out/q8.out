@@ -1,0 +1,12 @@
+12-11 16:38:49 t_wpd rc 0 cpu_s 6.0 wall 22 VmHWM_MB 239 maxrss_children_MB 239
+12-11 16:38:52 mkphic_2A rc 0 cpu_s 0.3 wall 2 VmHWM_MB 48 maxrss_children_MB 48
+12-11 16:51:40 cand_1S rc 0 cpu_s 131.1 wall 424 VmHWM_MB 762 maxrss_children_MB 762
+12-11 16:53:33 an7_1S rc 0 cpu_s 36.9 wall 113 VmHWM_MB 443 maxrss_children_MB 442
+12-11 16:58:33 cov_1S rc 0 cpu_s 89.7 wall 300 VmHWM_MB 185 maxrss_children_MB 184
+12-11 17:07:05 r2_1S_V0 rc 0 cpu_s 157.7 wall 512 VmHWM_MB 171 maxrss_children_MB 171
+12-11 17:12:25 r2_1S_V0u rc 0 cpu_s 98.9 wall 320 VmHWM_MB 233 maxrss_children_MB 233
+12-11 17:16:08 r2_1S_V0x rc 0 cpu_s 68.9 wall 223 VmHWM_MB 171 maxrss_children_MB 171
+12-11 17:19:20 r2_1S_R1pt rc 0 cpu_s 56.0 wall 192 VmHWM_MB 202 maxrss_children_MB 202
+12-11 17:19:23 mkphi_1S rc 0 cpu_s 0.4 wall 2 VmHWM_MB 58 maxrss_children_MB 66
+12-11 17:19:25 mkphix_1S rc 0 cpu_s 0.4 wall 2 VmHWM_MB 66 maxrss_children_MB 66
+12-11 17:42:47 wpd_1S_V0x rc 0 cpu_s 60.7 wall 179 VmHWM_MB 173 maxrss_children_MB 172

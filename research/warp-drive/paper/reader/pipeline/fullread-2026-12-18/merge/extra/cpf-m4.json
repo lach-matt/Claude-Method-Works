@@ -1,0 +1,9 @@
+[
+ {
+  "id": "CPF-m4-drop",
+  "file": "03-theorems.md",
+  "old": "The construction fixes some constants explicitly: the order of the energy is k = 6, the approximant used has N = K + 3\nstages, λ ≤ λ_Ω := min(1, δ0)/10 with δ0 = q0 − a as in [[sec:domain]] (written λ1 in [[eq:lambda-one]], and not the\nthreshold λ1 of [[thm:settling]]; a condition the construction imposes, not a bound below which the theorem holds: that\nis λ0), and the data are solved in H^s(S³) with s > 3/2 + 6, by a contraction at the index s − 2 ([[ch:data]]). λ0\nand C are not evaluated; [[prop:lambda0]] bounds λ0 above at a numerical point. Every constant of the approximant's own\nestimates is independent of λ, because its profiles are ([[thm:approximant]]). The waves are high-frequency on all of\nD_T once λ < l5/10: on D_T, x_K = l5² √𝒦 ≤ 1, so the curvature length 𝒦^(−1/4) is at least l5, and λ 𝒦^(1/4) ≤\nλ/l5 < 1/10.",
+  "new": "The construction fixes some constants explicitly: the order of the energy is k = 6, the approximant used has N = K + 3\nstages, λ ≤ λ_Ω := min(1, δ0)/10 ([[eq:lambda-one]]) with δ0 = q0 − a as in [[sec:domain]] (a condition the construction\nimposes, not a bound below which the theorem holds: that is λ0), and the data are solved in H^s(S³) with s > 3/2 + 6, by\na contraction at the index s − 2 ([[ch:data]]). λ0 and C are not evaluated; [[prop:lambda0]] bounds λ0 above at a\nnumerical point. Every constant of the approximant's own estimates is independent of λ, because its profiles are\n([[thm:approximant]]). The waves are high-frequency on all of D_T once λ < l5/10: on D_T, x_K = l5² √𝒦 ≤ 1, so the\ncurvature length 𝒦^(−1/4) is at least l5, and λ 𝒦^(1/4) ≤ λ/l5 < 1/10.",
+  "note": "C-PUB-FRONT section 4: take RR01-n1, drop m4's lambda1 parenthetical, keep its pointer; paragraph refilled"
+ }
+]

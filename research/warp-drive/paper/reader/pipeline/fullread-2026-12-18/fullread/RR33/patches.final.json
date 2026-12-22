@@ -1,0 +1,26 @@
+[
+ {
+  "id": "RR33-m1",
+  "file": "47-s28-gluing.md",
+  "old": "the momentum −𝔔_(e_l)/16π, as −2(K − (tr K)δ) is −2 times the momentum density, and similarly for the others.",
+  "new": "the momentum 𝔔_(e_l)/16π, as ρ and J, with K as in [[eq:v-0-2]], are 16π times the energy and momentum\ndensities, and similarly for the others."
+ },
+ {
+  "id": "RR33-m1",
+  "file": "47-s28-gluing.md",
+  "old": "So a₁₁ = −6π²m; in ADM units the momentum per unit rapidity is the energy.",
+  "new": "So a₁₁ = −6π²m; in ADM units the momentum is −w times the energy to first order,\nthe black hole moving with velocity −(tanh|w|)w/|w|."
+ },
+ {
+  "id": "RR33-m1",
+  "file": "47-s28-gluing.md",
+  "old": "c_J = −4π²m; in ADM units the angular momentum is (πm/4)A_ab, two thirds of the mass per unit spin.",
+  "new": "c_J = −4π²m; in ADM units the angular momentum 𝔔_(e_ab)/16π is −(πm/4)A_ab, two thirds of the mass per unit\nspin in size."
+ },
+ {
+  "id": "RR33-m1",
+  "file": "47-s28-gluing.md",
+  "old": "per unit rapidity equal to the energy, angular momentum πm/4 per unit spin, centre of mass shifted by the translation.",
+  "new": "−w times the energy, angular momentum πm/4 per unit spin in size, centre of mass at −c, to first order in (A, w, c)."
+ }
+]

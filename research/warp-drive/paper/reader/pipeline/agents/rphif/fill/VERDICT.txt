@@ -1,0 +1,11 @@
+**CONFIRMED WITH THE FIXED COPY.** Every changed path still gives an upper bound: the Ball words by the lemma of §3.2,
+which holds relative to the engine's model (the adopted copy's trust base); the row restriction by the lemma of §3.3;
+the ρ⁻¹ minimum because each cell keeps one of two whole enclosures, chosen after both are made; `PHIC_ADY` because the
+value it stops recomputing is never read; and `s2batch` because stage 2 is cellwise. Under all old settings PHI-F's code
+is the adopted copy bit for bit: the selftest line for line, and every word and cell of three batches on both charts.
+The figures I checked reproduce: the ρ⁻¹ tables and the t-cliff ×6.8 → ×1.12 (from PHI-F's outputs and by rerunning u2
+and b2), the fast/full loosening 0.30 % / 1.31 % with k0 and k1 bitwise equal (b2 rerun bitwise), the cell counts at
+every width, the fit 30.8 + 31.94 n and the 293 / 288 CPU-hours. The recommendations follow. What needs fixing is the
+report's wording in two places of substance (m1, m2) and fifteen small ones (n1–n15), all made in
+`S/rphif/PHI-F.fixed.md`, and the selftest's new block, which should carry the assertion and the control in
+`S/rphif/code_fix/phic.py` (m1). None of them changes a bound, a value or a recommendation.

@@ -1,0 +1,30 @@
+2026-12-06T01:09:25Z segment 0 checks: hand-off rc=0, convergence rc=1, element file rc=0 (details in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/check_00)
+2026-12-06T01:09:25Z the convergence criterion failed (see /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/check_00/segcheck.out): not pushed; the next segment must wait for a decision
+2026-12-06T03:12:37Z segment 0 checks: hand-off rc=0, convergence rc=1, element file rc=0 (details in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/check_00)
+2026-12-06T03:12:37Z the convergence criterion failed (see /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/check_00/segcheck.out); accepted by the decision recorded in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/check_00/ACCEPTED.md
+2026-12-06T03:12:55Z segment 0 hand-off pushed to ccr-af9edcf6-checkpoint (b953186)
+2026-12-06T03:17:02Z element file of segment 0 pushed
+2026-12-11T11:07:29Z segment 1 checks: hand-off rc=0, convergence rc=0, element file rc=0 (details in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/check_01)
+2026-12-11T11:07:40Z segment 1 hand-off pushed to ccr-af9edcf6-checkpoint (90f0656)
+2026-12-11T11:08:59Z element file of segment 1 pushed
+2026-12-11T11:09:07Z segment 1: cell files removed (kept cells (0,0), (0,1) of segment 0 for the spot values);  4.3G free
+2026-12-11T18:03:48Z segment 2 checks: hand-off rc=0, convergence rc=0, element file rc=0 (details in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/check_02)
+2026-12-11T18:03:55Z segment 2 hand-off pushed to ccr-af9edcf6-checkpoint (ce86f26)
+2026-12-11T18:04:12Z element file of segment 2 pushed
+2026-12-11T18:04:12Z segment 2: cell files removed (kept cells (0,0), (0,1) of segment 0 for the spot values);  6.3G free
+2026-12-11T18:04:13Z segment 2: element file moved to ccr-af9edcf6-checkpoint (local copies removed;  6.6G free)
+2026-12-11T21:20:49Z segment 3 checks: hand-off rc=0, convergence rc=0, element file rc=0 (details in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/check_03)
+2026-12-11T21:20:56Z segment 3 hand-off pushed to ccr-af9edcf6-checkpoint (530925a)
+2026-12-11T21:21:07Z element file of segment 3 pushed
+2026-12-11T21:21:07Z segment 3: cell files removed (kept cells (0,0), (0,1) of segment 0 for the spot values);  6.2G free
+2026-12-11T21:21:08Z segment 3: element file moved to ccr-af9edcf6-checkpoint (local copies removed;  6.4G free)
+2026-12-11T22:53:42Z segment 4 checks: hand-off rc=0, convergence rc=0, element file rc=0 (details in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/check_04)
+2026-12-11T22:53:50Z segment 4 hand-off pushed to ccr-af9edcf6-checkpoint (b1e9d6b)
+2026-12-11T22:53:58Z element file of segment 4 pushed
+2026-12-11T22:53:58Z segment 4: cell files removed (kept cells (0,0), (0,1) of segment 0 for the spot values);  6.0G free
+2026-12-11T22:53:58Z segment 4: element file moved to ccr-af9edcf6-checkpoint (local copies removed;  6.2G free)
+2026-12-12T00:28:33Z segment 5 checks: hand-off rc=0, convergence rc=0, element file rc=0 (details in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/check_05)
+2026-12-12T00:28:40Z segment 5 hand-off pushed to ccr-af9edcf6-checkpoint (b13fe4b)
+2026-12-12T00:28:56Z element file of segment 5 pushed
+2026-12-12T00:28:56Z segment 5: cell files removed (kept cells (0,0), (0,1) of segment 0 for the spot values);  5.6G free
+2026-12-12T00:28:57Z segment 5: element file moved to ccr-af9edcf6-checkpoint (local copies removed;  5.9G free)

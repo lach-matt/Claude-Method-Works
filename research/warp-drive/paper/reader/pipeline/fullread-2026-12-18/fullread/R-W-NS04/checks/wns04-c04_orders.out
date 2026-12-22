@@ -1,0 +1,22 @@
+PASS A1 order(q_eps) = 2s - m + delta
+PASS A2 order(q_eps*l) = order(T_eps) = 2s + delta
+PASS A3 Op(ups)*A maps H^(s-1+delta) to H^((m-1)/2): (s - 1 + delta) - order = (m-1)/2
+PASS A4 Op(q_eps l) - T_eps has order 2s - 1 + delta (one below 2s + delta)
+PASS B1 absorbed for delta <= 1/2 (delta0 in (0, 1/4])
+PASS B2 control: delta = 1 with delta0 = 1/4 is not absorbed
+PASS B3 control: q one order higher needs ||v||_(s+delta), not <= s - 1/2 + delta0
+PASS B4 Step 1: Op(ups)* has order -1 + delta <= 0 for delta <= 1
+PASS C1 new symbol orders in [-2 sigma_* - m - 1, 2 sigma_* + m + 1] at every parameter
+PASS C2 new Sobolev order s_j - 1 + delta in [-sigma_* - N - m - 2, K'] at every parameter
+PASS C3 all inside the box of lem:fwd-box: symbols [-71, 71], Sobolev [-51, 38]
+   at (2, s+1, 13): q_eps orders (-70, 22) + delta; T_eps orders (-68, 24) + delta; Sobolev s_j - 1 + delta in (-35, 11) + delta
+PASS C4 at the largest site q_eps in [-70, 22] + delta and T_eps in [-68, 24] + delta
+PASS C5 control: sigma_* = 36 puts 2s_j + delta below -71
+PASS C6 the tacit condition N >= -m - 1 holds at every parameter
+PASS C7 control: at N = -4, m = 2 the order s_j - 1 + delta falls below -sigma_* - N - m - 2
+PASS D1 M(100) = 20,100
+PASS D2 D_0 = M(100) + 4 = 20,104 with (D5) at 2
+PASS D3 a conservative count of 3 for (D5) leaves D_0 = 20,104
+PASS D4 d = 20,180
+PASS D5 control: an increment of 5 would give D_0 = 20,105 and d = 20,181
+20 PASS, 0 FAIL

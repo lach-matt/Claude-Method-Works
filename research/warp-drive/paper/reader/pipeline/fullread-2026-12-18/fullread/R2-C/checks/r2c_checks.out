@@ -1,0 +1,11 @@
+ok   K - K'' = 0 for x > 0
+ok   jump of K' at 0 is -1 (2 K'(0+) = -1)
+ok   K(0) = 1/2
+ok   ||e^{-|x|}||_H1^2 = 2 = |u(0)|^2/K(0)
+ok   u - e^{-|x|} vanishes at 0
+ok   <L phi, v> = phi'(0) + phi(0) = 1 for phi = e^{-x^2}
+ok   L* v = 0 in the interior: (-phi'' + phi) e^{-t} is an exact derivative
+ok   rho_tf rho_zf = s (alternative choice)
+ok   rho_zf / (rhat/(1+rhat)) bounded above and below on (0, oo)
+ok   (rho_zf/rho_tf)/(ztf weight) unbounded as s -> 0 at rhat = 1
+ALL OK

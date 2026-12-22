@@ -1,0 +1,13 @@
+{
+ "schema": "WPPROV-DIGEST/1",
+ "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpprov/dmg/emptysha",
+ "digest": "23ec90f5c8cd2091851563783a35b8409a00c9fa5f230aca2a4b45ea9c5cb5e9",
+ "n_files": 43,
+ "incomplete": [
+  {
+   "path": "store/L00/c00003.npz",
+   "sha256": "36f0d1a8509012c9ab361a045499d582b88e3a5a264f0f8cb8a01362c33a1aad",
+   "recorded": null
+  }
+ ]
+}

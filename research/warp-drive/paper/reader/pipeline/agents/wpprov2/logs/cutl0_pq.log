@@ -1,0 +1,5 @@
+start 2026-12-12T23:00:15Z avail 11493MB: python3 tools/cutl0.py eng pilot/pq 200
+cells [200] boxes [[[-0.18028342723846436, 0.1791090965270996], [0.4735177755355835, 0.6840202808380127], [-1.0, -0.875]]] elems [[2, 1]]
+level 0 rewritten: 1 cells, 1 chunks
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.0 wall 1.6 maxrss_MB 52
+end 2026-12-12T23:00:17Z rc 0

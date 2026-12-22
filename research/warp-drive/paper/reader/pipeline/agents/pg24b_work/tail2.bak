@@ -1,0 +1,44 @@
+## 7. Checks (on the scratch copy)
+
+The scratch copy is the current `chapters/`, `crosswalk/`, `assemble.py` and `lint.py`, in
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pg24b/. T1–T43 were
+applied to chapter 33, with T41 in its variant for the current text, and the 16 crosswalk rows of section 9 were added.
+
+Before the texts were applied:
+
+    $ python3 lint.py --chapters
+    chapters: 62 file(s), 4609 label(s) defined, 0 hit(s)
+    $ python3 assemble.py --check
+    labels 4609, computations cited 0, problems 0
+
+After:
+
+    $ python3 lint.py --chapters
+    chapters: 62 file(s), 4625 label(s) defined, 0 hit(s)
+    $ python3 assemble.py --check
+    labels 4625, computations cited 0, problems 0
+
+Further checks:
+
+- **Resolved lines.** No line of chapter 33 in the assembled PAPER.md exceeds 121 characters. The conservative test,
+  with every new label resolved as "Proposition 49.999", also finds no line over 121.
+- **Crosswalk.** 197 rows for 197 labels, in chapter order; the old rows keep their order.
+- **Typography.** No backslash in chapter 33. No wrapped line starts with "+ ", "- ", "* ", "> ", "#", "=" or "|"
+  (lint).
+- **Old texts.** Each of the 43 old texts occurs exactly once in the current chapter, and no two overlap. The variant A
+  old text of T41 occurs exactly once in the new text of P-G1 C33-11.
+
+## 8. Overlap with P-G1
+
+proofs/P-G1.md exists. Its chapter-33 old texts were compared with those of this file in the current chapter.
+
+- **C33-11 and T41 overlap.** C33-11 replaces the whole "For Q: …" paragraph, including the sentence that T41 replaces.
+  T41 is therefore given in two variants. Use T41 on the current text, or variant A, given below T41, after C33-11 has
+  been merged. Variant A's old text is the last sentence of C33-11's new text.
+- **C33-20 and T34.** C33-20 inserts a paragraph before the sentence "This gives [Hin26a, (B.39)], …", which T34
+  replaces. If both are merged, insert C33-20's paragraph before T34's new text.
+- **Adjacent but not overlapping.**
+  - C33-10 is line 1505; T5 is line 1504.
+  - C33-12 is the end of line 1533; T7 ends on the same line before it ("… on supp ψ′."). T7 keeps that line ending, so
+    C33-12 still finds its old text.
+- **No other overlap.** C33-1 to C33-9 and C33-13 to C33-19 share no characters with T1–T43.

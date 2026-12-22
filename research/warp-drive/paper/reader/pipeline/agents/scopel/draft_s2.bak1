@@ -1,0 +1,38 @@
+## 2. Price (computed, except where marked deduced)
+
+Every run is at the writer's optimal μ for its case, on the writer's full grids, with the base K and J (SK_YP=1 SK_YT=1
+SK_X1=2 SK_JNT=1 SK_THC=1 at level four, SK_JNT=1 at level six), and the rule re-optimises the rest. Gains are against
+that base: _KPK at L4 D_A (−20.1442 / −19.0710), _LKJ at L4 D\*, _KJ1 at L6 (−26.4992 s1 D_A, −35.6698 s1 D\*,
+−30.9507 s2 D\*) and _ZC's log (−24.3864, no J) at L6 s2 D_A.
+
+### 2.1 Level four, D_A: the closing and S_F
+
+| variant | s1 D_A | gain | s2 D_A | gain | after it (s1; s2) |
+|---|---|---|---|---|---|
+| K (base) | −20.1442 | | −19.0710 | | 𝔰_\* binds, closing 0.012 away; closing binds, 𝔰_\* 0.022 away |
+| S_F × 0.5 (_LF5) | −20.0182 | +0.1260 | −18.8789 | +0.1921 | closing binds, 𝔰_\* 0.092 away, x 0.25; closing binds, 0.043, x 0.20 |
+| **S_F → 0 (_LF0), the ceiling of every S_F lever** | −19.7676 | **+0.3766** | −18.5185 | **+0.5525** | 𝔰_\* binds, closing 0.056 away, x 0.40; closing binds (S_M alone), 𝔰_\* 0.020 away, x 0.55 |
+| 𝔨_rec → 0 (_LK0), the ceiling of every recovery construction | −20.0756 | +0.0686 | −18.9023 | +0.1687 | closing binds, 𝔰_\* 0.057 away; closing binds, 0.019 |
+| S3: the n rule, w = 0.76 / 0.64 (_LNW) | {{LNW1}} | | {{LNW2}} | | |
+| S3′: the same, without domination (_LNF) | {{LNF1}} | | {{LNF2}} | | |
+| Lemma A (_LLA) | {{LLA1A}} | | {{LLA2A}} | | |
+| record: K, no S_M (SCOPE-K) | −20.0410 | +0.1032 | −18.9849 | +0.0861 | |
+| record: K, no closing (SCOPE-K) | −19.7490 | +0.3952 | −18.3462 | +0.7248 | |
+
+S_F is +0.377 / +0.553 of the +0.395 / +0.725 the closing holds after K; S_M alone, once S_F is gone, costs 0.018 at s1.
+
+**The S_F levers between the computed points (deduced).** The figure is interpolated piecewise linearly in Δ log₁₀(S_F
++ S_M) through K, _LF5 and _LF0 (the response is 0.69 / 0.89 per decade near K and 0.77 / 0.80 between _LF5 and _LF0),
+with S_F's share 0.690 / 0.786 at K's optimum and each lever's fall of S_F as measured at that optimum (P13):
+
+| lever | S_F falls (s1 / s2) | price s1 | price s2 | grade |
+|---|---|---|---|---|
+| S4′: 𝔰_P by the kind of Φ₁ (𝔨_rec only for Φ₁ = D̂²Ψ) | at most 0.153 / 0.229 | at most +0.068 | at most +0.150 | ceiling (all Φ₁ of order ≤ 1) |
+| S2: 𝔨_B by the kind of Φ₂ (𝔷 only for Φ₂ = Ψ_C) | at most 0.459 / 0.576 | at most +0.184 | at most +0.317 | ceiling (no Φ₂ = Ψ_C) |
+| S2 and S4′ (one count) | at most 0.612 / 0.805 | at most +0.231 | at most +0.395 | ceiling, falls added |
+| S1: products over the words for every monomial | about 0.8–1.2 / 0.8–1.4 | +0.28 to +0.33 | +0.39 to +0.51 | deduced: if the other monomials gain 0.15–0.03, the type-D ones having gained 0.030 |
+| all of S_F | | +0.377 | +0.553 | computed (_LF0) |
+
+S4′ is worth at L4 D_A what the recovery entry is worth there (+0.068 against _LK0's +0.069 at s1, +0.150 against +0.169
+at s2): at level four D_A the recovery entry costs mostly through S_F, and S4′ takes it out of S_F without a new
+construction of the recovery.

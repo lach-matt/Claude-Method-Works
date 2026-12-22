@@ -1,0 +1,73 @@
+@@F1a lines 40-41
+[[thm:vi-c-2-1]], with ℰ_0 of [[eq:vii-0-1]] or of [[eq:half-class]]. Uniformly for |S| + |S⁰| ≤ σ_0, and for n
+as stated:
+@@F1b lines 85-88
+(iii) *The number of steps.* ℓ^♭_0 = 3/2 + ½(1 − e_Υ)γ_Υ lies in (3/2, 13/8), as 0 < e_Υ < 1 and γ_Υ < ¼. In both
+classes Re π₁ℰ₀ ⊂ ½ℤ, while ℓ^♭_0 + 1 ∈ (5/2, 21/8) and ℓ^♭_0 + 2 ∈ (7/2, 29/8) are not in ½ℤ, and ℓ₀ ∉ Re π₁ℰ₀; so
+Step 1 never lowers α₀. Its first step gives α₁ = ℓ^♭_0 + 1 < 3, its second α₁ = min(ℓ^♭_0 + 2, ℓ₀) < 4, and, if
+ℓ^♭_0 + 2 < ℓ₀, a third gives α₁ = ℓ₀ < 4, as ℓ^♭_0 + 3 > 4 > ℓ₀. ℰ_0 of [[eq:vii-0-1]] has the
+@@F1c line 174
+as in [[thm:vi-c-2-1]], let d be the loss with which [[thm:iii-k-3-2]]
+@@F2a line 50
+(iii) (the expansion at I₀, n ≥ 1) Step 1 has at most three steps, L_0 ≤ 23, and L_0 ≤ 28 for ℰ_0^½; the triple
+@@F2b line 56
+(iv) (the expansion at ℐ⁺, n ≥ 3) J ≤ 4(ℓ_I − ℓ^♭_I) + 1, and the triple in H^(n+2J,(ℰ_0,ℓ_0),(−,ℓ^♭_I))_b(𝒟⁺)
+controls it in ℬ^n;
+@@F2c line 62
+(vi) (the derivatives in (S, S⁰)) for n ≥ 4, h_(S,S⁰) in 𝒜^(n+7) and ∂(h⁰, h¹) in 𝒜^(n+4)_Σ control ∂h_(S,S⁰) in 𝒜^n;
+@@F2d line 92
+*One step.* Let a step go from α₀ to α₁ with p factors, and let j ≥ 1. The step obtains Rh from the linear estimate
+@@F2e lines 121-122
+(iv) The bound for J is part of Step 2 of the proof of [[thm:iii-c1-3-1]]. In one repetition the right side f̃ of
+[[eq:iii-c1-3-5]] at an order j ≥ 3 reads h at the order j + 2 ([[lem:iii-c-2-1]] asks the order of a product above
+5/2): R̃_b ∈ ρ₀²ρ_I²C^∞Diff²_b, and the second term is a
+@@F2f line 164
+with C uniform for h small in 𝒜^10 and for |S| + |S⁰| small; for n ≥ 4 the orders 8 and 10 are at most n + 4 and n + 7.
+@@F2g line 178
+(a) [[prop:iii-k-1-2]] holds with d_0 := 309, and its part (3) holds with k′_k := 282 + L_P for every k ≥ 1, and at
+k = 0 with k′_0 := 283 + L_P.
+@@F2h line 217
+*k′_k.* Fix k ≥ 1, and put m := k + 2 and n := m + L_P; then m ≥ 3, as (iv) asks, and n ≥ 10, as L_P ≥ L_0 ≥ 7. By
+@@F2i lines 236-237
+‖(γ̃, k̃)‖_(k+k′_k) ≤ s, which is finite for s ≤ s_k and tends to 0 with s. At k = 0 the left side of (3) at the order 2
+is at most that at the order 3, so (3) holds with k′_0 := 1 + k′_1 = 283 + L_P. For k ≥ 1, where the proofs use (3)
+(at the orders j + 3 of [[eq:s27-theta]] and k + 3 of [[lem:iii-k-2-2]] (d)), k′_k is constant, so non-decreasing.
+@@F2j placement 4 new
+uses it). We take k′_k non-decreasing in k ≥ 1, the orders at which (3) is used; in the classes of [[eq:vii-0-1]] and
+[[eq:half-class]] a constant serves there ([[prop:uc-data-order]]).
+@@F3 line 14
+of [[eq:half-class]]. Put L_F := 132 = 153 − 21: the data of [[thm:iv3-2-2]] and of [[thm:iv2-3-1]] at the order 153 + k
+@@F4a placement 2 new lines 2-3
+[[thm:iii-k-4-3]] is 22d + 291 + L_P and the order of the approximant of [[thm:settling]] is K = d_1 + 14, L_P ≤ 43
+being an explicit number of derivatives; at the computational point K is at most an integer below 3.45745 × 10⁵¹
+@@F4b placement 3 new lines 2-3
+the orders that [[prop:uc-data-order]] counts, d_1 = 22d + 291 + L_P and K = 22d + 305 + L_P, where L_P ≤ 43 is an
+explicit number of derivatives. d is not evaluated on the set where [[thm:settling]] is proved; at the
+@@F4c placement 8 new lines 2-3
+of the approximant of [[thm:settling]] is K = d_1 + 14 = 22d + 305 + L_P, with L_P ≤ 43 an explicit number of
+derivatives, so that at that point K is at most an integer below 3.45745 × 10⁵¹ ([[prop:uc-data-order]]). The
+@@F5 placement 5 new
+d_1 := max(d_0, N_NM + k″), with d_0 of [[prop:iii-k-1-2]] ([[prop:uc-data-order]] evaluates d_0 and k′_k in the classes
+of [[eq:vii-0-1]] and [[eq:half-class]], which gives there d_1 = 22d + 291 + L_P, L_P ≤ 48 an explicit number of
+derivatives). By [[lem:iii-k-2-2]] (d),
+@@F6 lines 302-304
+**Remark {#rem:uc-data-order-limits}** (What the count gives and what it does not.) [[prop:uc-data-order]] makes d_1
+and K explicit in d, with the additive terms 291 + L_P and 305 + L_P, L_P ≤ 48, and makes the threshold K* of
+@@N1 line 75
+tends to 0 with ‖(γ̃, k̃)‖_(n+1), the index sets being closed under sums and positive multiples (row d1 of
+[[sec:vi-c-1]]). The weight and
+@@N2 line 147
+α^z u_z(Y) = c_0 + ρ₀c_1 + ρ₀²c_2(ρ₀, y), where c_0 = α(0, ·)^z u_z(Y(0, ·)), c_1 contains first derivatives of u_z,
+@@N3 lines 309-310
+whose constants C(q) of [[eq:near-lines]] are not evaluated, and the thresholds λ1, δ and λ_2 are not evaluated
+([[rem:ec-not-evaluated]] and the paragraph after [[thm:own-data]]).
+@@N6 line 101
+from the jet of h on Σ^IVP of order at most p + 1 (its b-derivatives of total order at most p + 1). The equation is
+@@N7 line 235
+this control at η := 1 halved, and ω_k(s) the supremum of the left side of (3) over the parameters and the data with
+@@N8 line 212
+order its norm on 𝒪_𝒟 is at most a constant times the sum of its norms on the three parts, which (ii) bounds:
+@@N9 line 263
+    E(k, i) := 3 + i + (s_R max(0, 2a + 2 − k)/2 + (M + i)θ_k)/(1 − θ_k),     4 ≤ k ≤ 8,  0 ≤ i ≤ k1 + 1,
+@@N9b following text
+with θ_k = (k − 4)/5 as in [[lem:own-e-flux]]. They increase with i, and M + k1 + 1 = 3k1 + 18; so

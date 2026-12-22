@@ -1,0 +1,16 @@
+PASS H1 V ell_inf = 1
+PASS H2 c solves dR/ds = -ell_inf(p) / R(s), R(0) = R
+PASS H3 ell_inf(c(s)) = (1 - s) ell_inf(p)
+PASS H4 the end point c(1) lies in Char (radius 1)
+PASS H5 f_- = F(c(1)) = -cos^2 th <= 0
+PASS H6 d/ds F(c(s)) = -ell_inf(p) (VF)(c(s))
+PASS H7 F = f_- + gt ell_inf exactly, gt = int_0^1 (VF)(c(s)) ds
+PASS H8 gt is smooth across Char: a polynomial in R, sin th, cos th
+PASS H9 direct quadrature in s agrees with gt at a sample point (30 digits)
+PASS H10 F <= 0 on Char: F = -cos^2 th at R = 1
+PASS H11 F > 0 at th = pi/2, R = 1 + e, arbitrarily near Char: the first form fails
+PASS N1 control: the wrong direction ends off Char, ell_inf = 2 ell_inf(p) != 0
+PASS N2 control: and there F > 0, so the f_- it gives is not <= 0
+PASS N3 control: F/ell_inf alone is unbounded near Char where F < 0 (the cut-off psi_ell is needed)
+PASS N4 control: dropping f_- breaks the split
+15 PASS, 0 FAIL

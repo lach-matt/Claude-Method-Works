@@ -1,0 +1,9 @@
+1477e3e67e2d9cec31da0fd2adf4995b  fix/wpd_fix.py
+0c6611543f0c21d074de7da7cb1ca4f0  wpd3/wpd.py
+dfb8bd63bc82750a91ee786b263dc202  fix/worker_fix.sh
+0d51f5e838de81a95b31021bc2004606  wpd3/run/worker.sh
+94abdf47881d19a9e0abbd5fcc132f86  wpd3/l4/letters6.py
+5ddaf2fa9aef5f14f74062d3a3324c2d  fix/wpd_run_fix.sh
+5ddaf2fa9aef5f14f74062d3a3324c2d  wpd3/run/wpd_run.sh
+4d87687f729992ca9bd8d5d77f5dff65  patch/wpd.py.diff
+f61c375eba593a4817f01edf86ab1af4  patch/worker.sh.diff

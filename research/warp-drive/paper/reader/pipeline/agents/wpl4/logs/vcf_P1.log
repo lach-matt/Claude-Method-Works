@@ -1,0 +1,27 @@
+2026-12-12T03:11:29Z start (13098 MB available): python3 vcf.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/vcf_P1.json P1
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/vcf.py", line 128, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/vcf.py", line 64, in main
+    case = PB.Case(os.path.join(RB, 'tB2', 'case.txt'), os.path.join(RB, 'tB2.cfg'), '1A', digests=os.path.join(RB, 'tB2', 'digests.txt'),
+                   npz=os.path.join(run_tmp, 'case_cache.npz'), store=os.path.join(run_tmp, 'blocks'))
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/wpd2/code/prodbg.py", line 315, in __init__
+    self.cfg = parse_cfg(cfg) if isinstance(cfg, str) else cfg
+               ~~~~~~~~~^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/wpd2/code/prodbg.py", line 178, in parse_cfg
+    for line in open(fn):
+                ~~~~^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/wpd/ref/tB2.cfg'
+2026-12-12T03:11:30Z end rc=1
+2026-12-12T03:27:47Z start (13210 MB available): python3 vcf.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/meas/vcf_P1.json P1
+x -0.25: 187.4 CPU-s, Gw [0.008029803984951966, 0.052555302681643025, 0.1416149946219116, 0.3654490641674717, 0.9736806157006715]
+x -0.1875: 190.1 CPU-s, Gw [0.00806899952063641, 0.05319156736225911, 0.14468325486638264, 0.3758956266178296, 1.0062177967723092]
+x -0.125: 186.2 CPU-s, Gw [0.00809688035193786, 0.053642363290821955, 0.14687733924850044, 0.38398338484207917, 1.0311706169422723]
+  k 0 (v5): Gmax 0.00809688 / 0.00809688 = 1.0000   Gw 0.00809688 / 0.00809688 = 1.0000   contains
+  k 1 (v5): Gmax 0.0458741 / 0.0445072 = 1.0307   Gw 0.0536424 / 0.0502819 = 1.0668   contains
+  k 2 (v5): Gmax 0.0928002 / 0.0881719 = 1.0525   Gw 0.146877 / 0.132015 = 1.1126   contains
+  k 3 (v5): Gmax 0.189753 / 0.174777 = 1.0857   Gw 0.383983 / 0.323618 = 1.1865   contains
+  k 4 (v4): Gmax 0.383731 / 0.36542 = 1.0501   Gw 1.03117 / 0.859682 = 1.1995   contains
+TEST (c) at the case mu: PASS cpu 563.8 vmhwm 1099
+2026-12-12T03:39:26Z end rc=0

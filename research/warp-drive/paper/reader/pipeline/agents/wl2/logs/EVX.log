@@ -1,0 +1,2 @@
+16:15:48 start EVX avail 11610: sh /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/run1.sh 1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 WB0x WL2_XROWS=1
+TIME cpu_user 117.5 cpu_sys 2.7 wall 379 maxrss_MB 1056 rc 0

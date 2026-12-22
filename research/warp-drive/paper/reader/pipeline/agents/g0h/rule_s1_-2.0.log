@@ -1,0 +1,15 @@
+[s1] geometry, extras, growth 30 s
+[s1] cached rates: 172
+[s1] u* -2.00 E faces 9 s: kappa {'point_seed_max': 1.161, 'point_seed_med': 1.008, 'face_seed_max': 1.648, 'face_seed_med': 1.131, 'face_opt_CS_max': 1.628, 'face_opt_CS_med': 1.13, 'face_opt_pure_max': 1.635, 'face_opt_pure_med': 1.132, 'face4_max': 1.628, 'face4_med': 1.246, 'edges': 0, 'merged_w4v4_max': 6.043, 'E_w4v4_max': 0.281, 'merged_w4v4_med': 5.118, 'E_w4v4_med': 0.025, 'CS_ratio': -3.625, 'C00_ratio': -4.067}
+[s1] u* -2.00: cap per unit vartheta: Sigma_1 1.034e-02 Sigma_2 1.966e-03; c_* kappa/2 1.89e-03; 8 pairs
+[s1] u* -2.00 N 4: E constants 8 s
+[s1] u* -2.00 N 4 mu 0.0001: rays + 8 LPs 6 s
+[s1] u* -2.00 N 4 mu 0.0001: rule best so far min(f, rho) -32.59 (f -32.56 rho -32.59 by 0) th 0.375 t1 0.001 t2 0.003 r 0.01 sb 0.0001 mu 0.0001 split 0.01
+[s1] u* -2.00 N 4 mu 3e-05: rays + 8 LPs 6 s
+[s1] u* -2.00 N 4 mu 3e-05: rule best so far min(f, rho) -31.42 (f -31.32 rho -31.42 by 0) th 0.375 t1 0.001 t2 0.003 r 0.01 sb 0.0001 mu 3e-05 split 0.01
+[s1] u* -2.00 N 4 mu 1e-05: rays + 8 LPs 6 s
+[s1] u* -2.00 N 4 mu 1e-05: rule best so far min(f, rho) -31.34 (f -31.16 rho -31.34 by 0) th 0.375 t1 0.001901 t2 0.01 r 0.01 sb 0.0001 mu 1e-05 split 0.01
+[s1] u* -2.00 N 4 mu 3e-06: rays + 8 LPs 6 s
+[s1] u* -2.00 N 4 mu 3e-06: rule best so far min(f, rho) -31.34 (f -31.16 rho -31.34 by 0) th 0.375 t1 0.001901 t2 0.01 r 0.01 sb 0.0001 mu 1e-05 split 0.01
+[s1] u* -2.00 N 4 mu 1e-06: rays + 8 LPs 6 s
+[s1] u* -2.00 N 4 mu 1e-06: rule best so far min(f, rho) -31.34 (f -31.16 rho -31.34 by 0) th 0.375 t1 0.001901 t2 0.01 r 0.01 sb 0.0001 mu 1e-05 split 0.01

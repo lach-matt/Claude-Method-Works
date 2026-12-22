@@ -1,0 +1,9 @@
+start Sun Dec 13 06:00:44 UTC 2026 avail 9779MB: python3 ../../tests/symcheck.py ../out/ricci_sym.pkl
+E1 / (R'' - rhs) factor: -3/R(v, x)
+E1 - factor*(R''-rhs) = 0
+E3 / (regular form) factor: 1/(16*R(v, x)**3)
+E3 - factor*(regular form), general R(v,x), m(v,x), n(v,x), W(v): 0
+same with m = h(x)mu(v), n = h(x)nu(v): 0
+rusage: exit 0 cpu_user 2.1 s cpu_sys 0.1 s maxrss 68 MB wall 19.2 s
+exit 0
+end Sun Dec 13 06:01:04 UTC 2026 wall 20 s

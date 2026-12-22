@@ -1,0 +1,8 @@
+Cartesian vs spherical form, max residual zero: True
+norm^2 of lambda W = (8*F**2*sin(vartheta)**4 + F*G*cos(4*vartheta) - F*G + 8*G**2*cos(vartheta)**4)/(3*r**3)
+trace: 0
+<q1^2+q1q2+q2^2> = A**2*env**2*h**2*(sin(vartheta)**4 + cos(vartheta)**4)/6
+mu' = [2*A**2*env**2/9]
+flux-mean difference (exact): 0
+flux-mean, quadrature vs formula at a sample point: 0.0923186404432945628188888913137 0.0923186404432945628188888913138
+ALL OK

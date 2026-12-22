@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RR29-n1",
+  "file": "42-s23-augmentation.md",
+  "old": "η_E)− > w_+ ([[sec:iii-i14-1]]); and those of S_rem, b_rem, of ι⁺-order (α + 3)−. The terms quadratic in h_rem are as in\n[[lem:iii-i14-2-3]]. ∎",
+  "new": "η_E)− > w_+ ([[sec:iii-i14-1]]); and those of S_rem, b_rem, of ι⁺-order (α + 1)− (the proof of\n[[lem:iii-i14-2-2]] (a)), which L maps to the weight (α + 3)− > w_+. The terms quadratic in h_rem are as in\n[[lem:iii-i14-2-3]]. ∎"
+ },
+ {
+  "id": "RR29-n2",
+  "file": "42-s23-augmentation.md",
+  "old": "value excluded in [[prop:iii-g4-5-1]]: each is affine in ε with nonzero slope, so it crosses each of the finitely many\nthresholds at most once. [[prop:iii-g4-5-1]] solves [[eq:iii-g4-5-3]] by Mellin inversion on Re λ = α_τ − 2 − j, and",
+  "new": "value excluded in [[prop:iii-g4-5-1]]: each is affine in ε with nonzero slope, except the switch, the minimum of such\na function and a constant; so each is monotone in ε and crosses each of the finitely many thresholds at most once.\n[[prop:iii-g4-5-1]] solves [[eq:iii-g4-5-3]] by Mellin inversion on Re λ = α_τ − 2 − j, and"
+ }
+]

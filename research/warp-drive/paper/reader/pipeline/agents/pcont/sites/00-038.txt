@@ -1,0 +1,3 @@
+curves of g_λ cross the boundary in a layer whose width tends to zero with λ; and at the physical wavelength 10 l5 there
+is no separation of scales, existence holding where the solution is the seed, on a strip beyond it, and, in the wave
+gauge relative to an explicit background, on an explicit region crossed by the incoming wave.

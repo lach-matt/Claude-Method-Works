@@ -1,0 +1,72 @@
+### Comparison and the factors for the evaluation
+
+Not chapter text. thm:tl5-hfomega4 acts at N = 4 on thm:tl5-hfpi4 (route (𝔰)); thm:tl5-hfomega acts at N ≥ 6 on
+thm:tl5-hfpi (either route of eq:tl5-hff-routes, either option of def:tl5-hft-constants). Both keep every choice of
+sec:tl5-hfpi (υ, 𝔲₀, 𝔲₁, the two families of forms per face, 𝔫, ϑ₁, ϑ₂ and 𝔰₁) and add a finite set Θ_Ω ⊂ (0, 1); at
+N = 4 they add a finite set U_Ω of positive continuous functions and a choice of options, one option per face parameter t
+on Borel sets. The change is a sharper bound of fixed terms: in the zeroth-order step of the families and of the word h,
+the parts |Ψ_(JB)|² handed to the shorter words (a third way, chosen at each point beside the two of lem:tl5-hfa-zero in
+the form of lem:tl5-hfj-face (b)); and at level four the four factors of the products with no factor at a point, each
+bounded against the energy of the face, with the column of the second derivative in μ^(3/2) Y₁ and the derivative along
+∂_γ alone in μ^(3/2) Y₂.
+
+**Containment.** With the same choices, each new theorem contains the one it extends, and through it every earlier
+theorem at its levels in the range where that one contains it; at N = 4 this holds for an admissible choice of options
+(lem:tl5-hfomega-mixed), the choice of ∘ at every t among them. Exactly where:
+- C_S^(f,Ω) ≤ C_S^(f,j) and C_S^(h,Ω) ≤ C_S^(h,j), these in their forms with 𝔨_γ (lem:tl5-hfomega-zero): the integrands
+  are the minima of the two old entries and the new one, so the comparison is pointwise, with equality for Θ_Ω empty.
+  C_S^(f,j) and C_S^(h,j) enter the constants with index Π (def:tl5-hfpi-constants, 87:10914–10926, on
+  lem:tl5-hfj-face (b), 87:9161–9162, and lem:tl5-hfa-zero, eq:tl5-hfa-cs, 87:8913–8917) only at the sites of
+  def:tl5-hff-constants (87:7924–7930): C_P⁰ = max(𝔤₁ C_S^(h,·), C_S^(f,·)) at the sites of lem:tl5-hfc-h and in 𝔎 and
+  𝔎₀, C_S^h in 𝔨_rec^p, and C_S^h for b = 0 and C_S^f for b ≥ 1 in 𝔐_p^(m), each with a nonnegative coefficient and
+  through maxima, minima, sums, products, integrals and suprema; C_S^j at the one word (C_S^a of eq:tl5-hfa-cs in its
+  forms) and the parts with η₀, C_(0,0)^h among them, keep their texts;
+- at N = 4, 𝔛^Ω_(1,t) ≤ 𝔛^u_(1,t) [𝔨₂]_t^(1/2), 𝔛^Ω_(2,t) ≤ 𝔛^u_(2,t) [𝔨₂]_t^(1/2) and 𝔜^Ω_(2,t) ≤ 𝔜_(2,t) [𝔨₂]_t^(1/2)
+  for every t, as 𝔨₂′ ≤ 𝔨₂^j ≤ 𝔨₂ and the supremum of a sum is at most the sum of the suprema (lem:tl5-hfomega-mixed
+  (b)); for an admissible choice also 𝔜^Ω_(1,t) ≤ 𝔜^l_(1,t) [𝔨₂]_t^(1/2) and 𝔜′^Ω_(1,t) ≤ 𝔜′^l_(1,t), so S_M^Ω ≤ S_M^Π
+  and 𝔯_M^Ω ≤ 𝔯_M^Π, the integrands compared term by term against eq:tl5-hfu-constants (87:7153–7156) with
+  eq:tl5-hfe-constants (87:7581–7588) in their forms with index Π; ε_M^Ω := ε_M^Π;
+- every constant with index Π is nondecreasing in the zeroth-order constants, and 𝔯^Π in 𝔯_M^Π (the last claims of
+  thm:tl5-hfpi4 and thm:tl5-hfpi and of the theorems they extend); Y_Ω ≤ Y_Π, the smaller root being nondecreasing in A
+  and B; 𝔰_*^Ω ≤ 𝔰_*^Π.
+
+The reduction is by inequality, with equality when Θ_Ω and U_Ω are empty, ∘ is chosen at every t, and the old factors
+𝔛^u_(1,t) [𝔨₂]_t^(1/2) and 𝔛^u_(2,t) [𝔨₂]_t^(1/2) are taken for 𝔛^Ω_(1,t) and 𝔛^Ω_(2,t), which lem:tl5-hfomega-mixed (a)
+allows as upper bounds (the last claims of thm:tl5-hfomega4 and thm:tl5-hfomega); the closing conditions of
+sec:tl5-hfpi stay valid beside the new ones, as no earlier theorem is changed, and the hypotheses of thm:tl5-hfpi4
+(N = 4) and thm:tl5-hfpi (N ≥ 6) imply those of thm:tl5-hfomega4, for an admissible choice, and of thm:tl5-hfomega.
+Both levels are kept, with the routes, the options, the υ ranges and the free 𝔰₁ of sec:tl5-hfpi.
+
+**The obstruction claim, checked.** Every new constant is a pointwise minimum with the old one, except one:
+- Z1 (C_S^(f,Ω), C_S^(h,Ω)), 𝔛^Ω_(1,t), 𝔛^Ω_(2,t) and 𝔜^Ω_(2,t) are at most the old ones at every point or face, for
+  every choice of Θ_Ω and U_Ω (𝔜^Ω_(2,t) carries the old 𝔜_(2,t) [𝔨₂]_t^(1/2) as an entry of its minimum);
+- 𝔜₁ is not of this kind. An option fixes 𝔜_(o,t) and 𝔜′_(o,t) together, from one weight 𝔲 and one pair, and 𝔜′_(o,t),
+  the part with ϱ, enters 𝔯_M and through it 𝔯, η, A and B. A weight below 𝔲_M can lower 𝔜_(o,t) under 𝔜^l_(1,t)
+  [𝔨₂]_t^(1/2) and raise 𝔜′_(o,t) over 𝔜′^l_(1,t), so the option with the smaller 𝔜 does not give a smaller 𝔯_M, and
+  a minimum taken over 𝔜 alone (the scope's "each a min with the old constant") does not give containment.
+The draft therefore makes the choice of options a datum of the theorem and states containment for admissible choices
+(𝔜 and 𝔜′ both at most those of ∘), which include ∘ at every t. The theorem itself holds for every choice, as the bound
+of μ^(3/2) Y₁ holds option by option (lem:tl5-hfomega-mixed (a)). This is not a mathematical obstruction: no earlier
+text is edited, and the earlier theorems are contained as stated. The evaluator was given a switch for it (§3).
+
+**The index Ω.** Section letters taken are none, 4, g, s, t, q, v, w, x, y, z, p, u, d, e, c, f, k, n, r, a, j, ψ, Θ,
+Ξ and Π (P-GRD24's note); χ is reserved; l, h, ♯, ♭ and ♮ are taken as constant indices, and b, i, m and o are not free.
+Ω, the letter suggested, is taken. In chapter 87 the plain Ω occurs on 50 lines and never on a constant: Ω² := e^(2W) in
+the residual's frame (87:791–932, 1087–1089, 1446, 4042–4089), a proof-local Ω at 87:1725–1737, and the Casimir operator
+Ω := −Σ_(a<b) ℒ_(K_ab)² of 87:5969–7039. No 𝔛^Ω, 𝔜^Ω, S_M^Ω, 𝔯_M^Ω, C_S^(f,Ω), C_S^(h,Ω), 𝔩_D^Ω, 𝔩_J^Ω, 𝔩_D^(Ω,∂),
+𝔩_J^(Ω,∂), η_Ω, A_Ω, B_Ω, Y_Ω, S_F^Ω, 𝔯^Ω, ε^Ω, 𝔰_*^Ω, Θ_Ω, U_Ω, λ̄_M, d_K, 𝔨_(γ∥), λ_θ, z_θ, 𝔨_(1,θ), 𝔨_(f,θ),
+𝔨_(h,θ), 𝒟_γ(𝔙), P_𝔙, ε_Σ, 𝔜_(o,t) or 𝔜′_(o,t) occurs in chapter 87 at HEAD 3cd5e417, and no label has the prefix
+tl5-hfomega (checked by grep). The labels are ASCII, prefix tl5-hfomega. Near-clashes a reader may flag: the index Ω
+beside Ω̂, which the section's formulas carry (P₀, 𝔨_∥, D̂_TΨ = √c Ω̂ (w₊ + w₋)), and beside the Casimir operator Ω;
+the pair (c₀, c₁) beside the constant c of the frame and the proof-local c₀ of 87:1688, 2336 and 2861; z_θ beside z of
+P₀ = 2Ω̂² (z̲ + κ′ z); λ_θ and the arguments β, λ of 𝔨_(γ∥) beside the wavelength λ of the seeds; α, β of
+lem:tl5-hfomega-zero beside (α, β, β′) of lem:tl5-hfj-face (a), with the same roles (the coefficients of |Ψ|² and of
+|D̂_(∂_γ)Ψ|²); P_𝔙 and the proof-local P (as in the proof of lem:tl5-hftheta-rec, 87:9762) beside the metric functions P
+and Q of λ̄_M; 𝒟_γ(𝔙) beside 𝒟_γ(𝔚) of lem:tl5-hfpi-words, the same functional on another family; the option ∘.
+
+**Both constraints.** Level four: C_S^(f,Ω) and C_S^(h,Ω) enter C_P⁰, 𝔨_rec and C_P^v, and through them the entries of
+𝔰_* and 𝔎, 𝔎^D and S_F (the closing); S_M^Ω enters the closing (B_Ω) beside S_F^Ω; 𝔯_M^Ω enters 𝔯^Ω, so η_Ω, A_Ω and B_Ω.
+Levels N ≥ 6: C_S^(f,Ω) and C_S^(h,Ω) enter C_P⁰, the 𝔨_rec(B) and 𝔐^(m), so C_(∞,μ)^(m), C_P^♮ and 𝔰_*, and 𝔎, 𝔎^D
+and S_F; there are no products. Unchanged: the first-order constants with index Π, C_S^j at the one word, the parts with
+η₀, the part with ϱ of μ² X₂ (𝔛′^u_(2,t)), ε_M, 𝔜″^u_(1,t) and 𝔜″^u_(2,t), the coefficients 𝔠^Mq₁ and 𝔠^Mq₂, w_t, the
+recovery at p, the counts, the thresholds and 𝔰₁, the forms and the rates.

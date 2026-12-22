@@ -1,0 +1,60 @@
+2026-12-12T13:36:06Z start (11195 MB available): python3 run/vm.py code/axval.py enc 1 cpl val/wcells_s1.json val/enc_s1_cpl.json
+[vm] VmHWM 209404 kB, CPU 71.1 s
+2026-12-12T13:42:12Z end rc=0
+2026-12-12T13:42:12Z start (11088 MB available): python3 run/vm.py code/axval.py enc 1 cpf val/wcells_s1.json val/enc_s1_cpf.json
+[vm] VmHWM 875068 kB, CPU 458.5 s
+2026-12-12T14:19:54Z end rc=0
+2026-12-12T14:19:54Z start (12237 MB available): python3 run/vm.py code/axval.py enc 2 cpl val/wcells_s2.json val/enc_s2_cpl.json
+[vm] VmHWM 177916 kB, CPU 19.0 s
+2026-12-12T14:20:21Z end rc=0
+2026-12-12T14:20:21Z start (12226 MB available): python3 run/vm.py code/axval.py enc 2 cpf val/wcells_s2.json val/enc_s2_cpf.json
+[vm] VmHWM 542296 kB, CPU 98.6 s
+2026-12-12T14:22:57Z end rc=0
+2026-12-12T14:22:57Z runval enc done
+2026-12-12T15:10:55Z start (12363 MB available): python3 run/vm.py code/axval.py pts 1 val/wcells_s1.json val/enc_s1_cpl.json val/enc_s1_cpf.json val/pts_s1.jsonl 8
+W1A_L0 0 contained worst 1.197647 cpu 35.0
+W1A_L0 1 contained worst 1.163104 cpu 31.6
+W1A_L1 0 contained worst 1.077236 cpu 0.0
+W1A_L1 1 contained worst 1.133140 cpu 32.2
+W1A_L2 0 contained worst 1.015574 cpu 0.0
+W1A_L2 1 contained worst 1.018492 cpu 31.6
+W1A_L3 0 contained worst 1.013003 cpu 0.0
+W1A_L3 1 contained worst 1.022909 cpu 29.9
+W1A_L4 0 contained worst 1.008844 cpu 0.0
+W1A_L4 1 contained worst 1.001241 cpu 29.2
+W1A_L5 0 contained worst 1.004021 cpu 0.0
+W1A_L5 1 contained worst 1.005569 cpu 28.7
+v12_L0 0 contained worst 31.290980 cpu 28.1
+v12_L0 1 contained worst 14.879828 cpu 30.1
+v12_L1 0 contained worst 4.052289 cpu 0.0
+v12_L1 1 contained worst 2.611156 cpu 30.4
+v12_L2 0 contained worst 2.073223 cpu 0.0
+v12_L2 1 contained worst 1.416287 cpu 29.7
+v12_L3 0 contained worst 1.055285 cpu 0.0
+v12_L3 1 contained worst 1.042690 cpu 30.0
+v12_L4 0 contained worst 1.021680 cpu 0.0
+v12_L4 1 contained worst 1.005308 cpu 32.9
+v12_L5 0 contained worst 1.010694 cpu 0.0
+v12_L5 1 contained worst 1.021933 cpu 31.4
+x-0.9375_L0 0 contained worst 2.000566 cpu 31.5
+x-0.6875_L0 0 contained worst 1.249313 cpu 31.5
+x-0.4375_L0 0 contained worst 1.240288 cpu 32.6
+x+0.9375_L0 0 contained worst 1.542275 cpu 35.4
+axis-1_L3 0 contained worst 1.045895 cpu 33.5
+axis+1_L3 0 contained worst 1.022420 cpu 31.2
+W1S_L0 0 contained worst 1.360203 cpu 29.2
+W1S_L3 0 contained worst 1.014605 cpu 0.0
+WL2wpf_L0 0 contained worst 1.207685 cpu 28.0
+WL2wpf_L3 0 contained worst 1.026845 cpu 0.0
+WL2rc7_L0 0 contained worst 1.331131 cpu 27.4
+WL2rc7_L3 0 contained worst 1.026244 cpu 0.0
+[vm] VmHWM 501924 kB, CPU 711.3 s
+2026-12-12T15:26:53Z end rc=0
+2026-12-12T15:26:53Z start (12434 MB available): python3 run/vm.py code/axval.py pts 2 val/wcells_s2.json val/enc_s2_cpl.json val/enc_s2_cpf.json val/pts_s2.jsonl 8
+W2A_L0 0 contained worst 1.578495 cpu 29.3
+W2A_L3 0 contained worst 1.015555 cpu 0.0
+W2S_L0 0 contained worst 1.476843 cpu 28.6
+W2S_L3 0 contained worst 1.019542 cpu 0.0
+[vm] VmHWM 266836 kB, CPU 58.0 s
+2026-12-12T15:28:16Z end rc=0
+2026-12-12T15:28:16Z runval pts done

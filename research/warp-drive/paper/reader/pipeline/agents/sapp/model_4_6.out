@@ -1,0 +1,16 @@
+rates_4_6_-1.1.json meas cons alloc=0 f=1e-15: entries   1482828 digits    11167834 (7.5 per entry) max degrees [48, 44, 139]  pages(79x121)    1443
+rates_4_6_-1.1.json meas cons alloc=0 f=1e-20: entries   2605256 digits    23530422 (9.0 per entry) max degrees [58, 52, 167]  pages(79x121)    2957
+rates_4_6_-1.1.json meas cons alloc=0 f=1e-25: entries   4133232 digits    43365977 (10.5 per entry) max degrees [68, 60, 194]  pages(79x121)    5341
+rates_4_6_-1.1.json meas cons alloc=0 f=1e-30: entries   6115539 digits    72910073 (11.9 per entry) max degrees [78, 68, 221]  pages(79x121)    8845
+rates_4_6_-1.1.json meas cons alloc=1 f=1e-15: entries    892444 digits     5805816 (6.5 per entry) max degrees [39, 34, 99]  pages(79x121)     770
+rates_4_6_-1.1.json meas cons alloc=1 f=1e-20: entries   1742307 digits    13948793 (8.0 per entry) max degrees [50, 43, 125]  pages(79x121)    1785
+rates_4_6_-1.1.json meas cons alloc=1 f=1e-25: entries   2962240 digits    28061487 (9.5 per entry) max degrees [60, 51, 153]  pages(79x121)    3502
+rates_4_6_-1.1.json meas cons alloc=1 f=1e-30: entries   4599159 digits    50179404 (10.9 per entry) max degrees [71, 59, 180]  pages(79x121)    6150
+rates_4_6_-1.1.json meas rms  alloc=0 f=1e-15: entries   1362092 digits     9980185 (7.3 per entry) max degrees [46, 42, 136]  pages(79x121)    1296
+rates_4_6_-1.1.json meas rms  alloc=0 f=1e-20: entries   2415804 digits    21291233 (8.8 per entry) max degrees [57, 51, 163]  pages(79x121)    2685
+rates_4_6_-1.1.json meas rms  alloc=0 f=1e-25: entries   3858866 digits    39590612 (10.3 per entry) max degrees [67, 59, 190]  pages(79x121)    4890
+rates_4_6_-1.1.json meas rms  alloc=0 f=1e-30: entries   5739261 digits    67015716 (11.7 per entry) max degrees [77, 67, 216]  pages(79x121)    8149
+rates_4_6_-1.1.json meas rms  alloc=1 f=1e-15: entries    811173 digits     5122292 (6.3 per entry) max degrees [38, 33, 96]  pages(79x121)     683
+rates_4_6_-1.1.json meas rms  alloc=1 f=1e-20: entries   1605996 digits    12527859 (7.8 per entry) max degrees [48, 41, 121]  pages(79x121)    1609
+rates_4_6_-1.1.json meas rms  alloc=1 f=1e-25: entries   2752678 digits    25467252 (9.3 per entry) max degrees [59, 50, 149]  pages(79x121)    3189
+rates_4_6_-1.1.json meas rms  alloc=1 f=1e-30: entries   4300802 digits    45914309 (10.7 per entry) max degrees [69, 58, 176]  pages(79x121)    5642

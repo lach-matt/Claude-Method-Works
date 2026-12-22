@@ -1,0 +1,9 @@
+j=0: sum c_l 3^(lj) = 1.0 (expected 1);  sum c_l (-3^l)^j = 1.0 (expected 1);  sum |c_l| 3^(l(j-1/2)) = 1.036429079
+j=1: sum c_l 3^(lj) = -1.0 (expected -1);  sum c_l (-3^l)^j = 1.0 (expected 1);  sum |c_l| 3^(l(j-1/2)) = 7.562554491
+j=2: sum c_l 3^(lj) = 1.0 (expected 1);  sum c_l (-3^l)^j = 1.0 (expected 1);  sum |c_l| 3^(l(j-1/2)) = 1752.7651
+j=3: sum c_l 3^(lj) = -1.0 (expected -1);  sum c_l (-3^l)^j = 1.0 (expected 1);  sum |c_l| 3^(l(j-1/2)) = 2.153928333e+10
+j=4: sum c_l 3^(lj) = 1.0 (expected 1);  sum c_l (-3^l)^j = 1.0 (expected 1);  sum |c_l| 3^(l(j-1/2)) = 3.997180302e+31
+j=5: sum c_l 3^(lj) = -1.0 (expected -1);  sum c_l (-3^l)^j = 1.0 (expected 1);  sum |c_l| 3^(l(j-1/2)) = 2.554589996e+95
+j=6: sum c_l 3^(lj) = 1.0 (expected 1);  sum c_l (-3^l)^j = 1.0 (expected 1);  sum |c_l| 3^(l(j-1/2)) = 6.668430244e+286
+closed form: (3^j - 1)/2 has the parity of j for j = 0..20
+EXIT 0 (49 s)

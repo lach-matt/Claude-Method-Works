@@ -1,0 +1,7 @@
+[Hin26a, Lemma 5.14] is stated for an arbitrary time-oriented Lorentzian vector space, and [Hin26a, Corollary 5.15] on
+ℝ^(1+n) for every n and on n-dimensional manifolds of bounded geometry ([Hin26a, pp. 58–60]). Both are used as stated,
+with n = 4. Near X_0 the bounded geometry is that of the τ-level sets, with preferred charts products of charts on 𝕊³
+with dyadic intervals in r. Near Σ^♯ it is that of the r-level sets, with charts on 𝕊³ times unit intervals in t. The
+data required to lie in a compact subset of C^∞(I × B_3) are g, B, a 3b-connection, ℓ and φ; they do so by
+[[lem:iv5-0-2]] (a), (c), (d), uniformly for b ∈ U. The hypothesis on ℓ, positive definite on future causal covectors,
+is [[lem:iv5-0-4]] ([Hin26a, Lemma 3.5]).

@@ -1,0 +1,2 @@
+selftest_final_new 3000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py --selftest
+selftest_final_old 3000 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/envrun.py PHIC_IRHO=r4 PHIC_DEEP=off PHIC_ADY=0 PHIC_STACKQ=0 PHIC_S2ROWS=0 -- /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py --selftest

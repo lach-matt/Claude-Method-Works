@@ -1,0 +1,14 @@
+[
+  {
+    "id": "RR41-n1",
+    "file": "chapters/71-explicit-constants.md",
+    "old": "as no point lies in [3, 3 + ε_+);",
+    "new": "as no point lies in (3, 3 + ε_+);"
+  },
+  {
+    "id": "RR41-n2",
+    "file": "chapters/71-explicit-constants.md",
+    "old": "*Proof.* (b) The translations, boosts and their towers are odd, the rotations, ω̇_b, the time translation and its tower,",
+    "new": "*Proof.* Below, N(A, ·) and Aω̇ refer to the operator A of [[lem:is-typed]], ad_A to the matrix A of b = (m, A),\nand m in (b) to a leading order. (b) The translations, boosts and their towers are odd, the rotations, ω̇_b, the\ntime translation and its tower,"
+  }
+]

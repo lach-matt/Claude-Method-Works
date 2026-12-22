@@ -1,0 +1,11 @@
+[s1] geometry, extras, growth 48 s
+[s1] cached rates: 172
+[s1] u* -1.10 E faces 40 s: kappa {'point_seed_max': 1.591, 'point_seed_med': 1.023, 'face_seed_max': 2.166, 'face_seed_med': 1.198, 'face_opt_CS_max': 2.237, 'face_opt_CS_med': 1.191, 'face_opt_pure_max': 2.29, 'face_opt_pure_med': 1.194, 'face4_max': 2.05, 'face4_med': 1.646, 'edges': 0, 'merged_w4v4_max': 6.043, 'E_w4v4_max': 0.866, 'merged_w4v4_med': 4.515, 'E_w4v4_med': 0.055, 'CS_ratio': -3.46, 'C00_ratio': -4.067}
+[s1] u* -1.10 N 4: E constants 36 s (edges 0); log10 max C1g M 13.30 E 8.64, CS M 4.55 E 1.09, kappa_face(C1) max 2.29 med 1.19
+[s1] u* -1.10 N 4 mu 0.001 (cache): log F2 122.67 | Ea: Mw 83.3 f -89.3 rho -93.0 eta -83.1 s1 2e-10 [closing -0.2] | Eb: Mw 83.3 f -89.3 rho -95.3 eta -83.1 s1 5e-07 [closing -3.6] | G0b-type 67.9 f -73.6
+[s1] u* -1.10 N 4 mu 0.0003 (cache): log F2 66.15 | Ea: Mw 55.6 f -61.5 rho -64.2 eta -55.6 s1 2e-10 [closing -0.1] | Eb: Mw 55.6 f -61.5 rho -67.4 eta -55.6 s1 5e-07 [closing -3.4] | G0b-type 40.7 f -46.3
+[s1] u* -1.10 N 4 mu 0.0001 (cache): log F2 41.98 | Ea: Mw 43.9 f -50.1 rho -51.8 eta -44.2 s1 2e-10 [s_* +0.1] | Eb: Mw 43.9 f -49.9 rho -55.8 eta -44.2 s1 5e-07 [closing -3.2] | G0b-type 29.5 f -35.1
+[s1] u* -1.10 N 4 mu 3e-05 (cache): log F2 28.70 | Ea: Mw 37.8 f -44.2 rho -45.3 eta -38.3 s1 2e-10 [s_* +0.5] | Eb: Mw 37.8 f -43.8 rho -49.9 eta -38.3 s1 5e-07 [closing -2.9] | G0b-type 23.7 f -29.4
+[s1] u* -1.10 N 4 mu 1e-05 (cache): log F2 22.55 | Ea: Mw 35.2 f -42.0 rho -42.8 eta -35.9 s1 2e-10 [s_* +0.8] | Eb: Mw 35.2 f -41.2 rho -47.5 eta -35.9 s1 5e-07 [closing -2.6] | G0b-type 21.5 f -27.1
+[s1] u* -1.10 N 4 mu 3e-06 (cache): log F2 19.14 | Ea: Mw 34.1 f -41.2 rho -42.1 eta -35.0 s1 2e-10 [s_* +1.2] | Eb: Mw 34.1 f -40.0 rho -46.6 eta -35.0 s1 5e-07 [closing -2.2] | G0b-type 20.6 f -26.3
+[s1] u* -1.10 N 4 mu 1e-06 (cache): log F2 17.61 | Ea: Mw 33.9 f -41.4 rho -42.2 eta -34.9 s1 2e-10 [s_* +1.5] | Eb: Mw 33.9 f -39.8 rho -46.6 eta -34.9 s1 5e-07 [closing -1.8] | G0b-type 20.6 f -26.2

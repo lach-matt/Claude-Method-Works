@@ -1,0 +1,74 @@
+You are WP-I, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". Your task is S5: the certificates of Appendix C (eq:appc-certificate,
+with lem:appc-analytic and the element sets of def:appc-layouts) on the production of case (1, D_A), built and tested now
+so that the full run can start the moment two cores free (the reference rerun s1C_r is expected to end on 2026-12-14,
+roughly 19:00–21:00 UTC).
+
+Why now: the scoping report SCOPE-W, confirmed by its reader (notes/reports/SCOPE-W.md, the fixed copy, and
+notes/reviews/R-SCOPE-W.md), established that the certificates do not depend on the targets (PROVED, from
+eq:appc-certificate), so S5 can run before the re-pin rather than after it, and that S5's measured margin at element
+(2,1) decides the re-pin row on PREFLIGHT's front and how far F and G need refining. The reader adds (m6) that S5's N, ρ
+and tail tolerance are sized against a target, so a rerun is possible; design for that.
+
+WHAT EXISTS:
+- The production of (1, D_A) is complete: the assembled case S/prodprep/run_s1A/out/ (case.txt, 135.9 MB, sha256
+  51bac7e8…, and digests.txt; check both before use; read only). Its element files are on the never-merged branch
+  ccr-af9edcf6-checkpoint (95 MB parts), not on disk. Do not fetch that branch (the disk cannot take it); read small text
+  files from it only with "git -C /home/user/Claude-Method-Works show origin/ccr-af9edcf6-checkpoint:PATH" if the ref is
+  present, and say if you need more.
+- B-SOLV certified the reference: notes/reports/B-SOLV.md (§5, §12, the program list near line 301: approx.py, tables.py,
+  post.py, rates.py, jetcheck.py, cert2.py, cert3.py, overlap2.py, overlapK.py, certsum.py) and S/bsolv/ with its
+  HANDOFF.md. N-APP1 (notes/reports/N-APP1.md) states the procedures. PHI-G's adapter reads the production's element
+  data (notes/reports/PHI-G.md, notes/reviews/R-PHI-G.md). PROD-PREP (notes/reports/PROD-PREP.md) has the production's
+  scripts and a parametrised cert.py; PORT-B (notes/reports/PORT-B.md) has Ball-arithmetic ports.
+- The text: proofs/P-APPC2.md (Appendix C; grep for eq:appc-certificate, lem:appc-analytic, def:appc-layouts,
+  eq:appc-target, sec:appc-rule, the pending markers that close with S5) and chapters/87-ten-l5.md by grep. Do not read
+  either whole.
+- WPH (notes/reports/WPH.md §2.6 and §6) and SCOPE-R (notes/reports/SCOPE-R.md, row I) say what S5 hands to H.
+
+THE TASK.
+1. Specify S5 exactly from the text: for each element (i, j) of case (1, D_A) and each certified quantity of
+   eq:appc-certificate (own parts and overlaps, the B's held against f_ij and ϱ_ij), what is computed, on which set, in
+   what arithmetic, with which parameters (N, ρ, tail tolerance) and how they are chosen, and what is written out. Say
+   which of Appendix C's pending markers S5 closes.
+2. Build the program by adapting B-SOLV's certification code to the production's case.txt (layout B, M = 184, p = 52):
+   reuse what B-SOLV's reader confirmed rather than rewriting it; every change justified against the text. Outputs must
+   be bound to case.txt by its digest, so that a certificate cannot be held against another case. Include a selftest
+   with negative controls (a corrupted coefficient, a wrong case digest, a wrong element) that must fail.
+3. Test it on a small piece (one element's own part, or one overlap) and measure CPU-s, peak memory and disk; from that,
+   the cost and memory of the full run on two cores, and how to split it so that no job exceeds the memory the machine
+   can give once s1C_r ends (s1C_r holds about 2.3 GB now; B-SOLV's post-processing of the reference peaked near
+   11.6 GB, which this machine cannot give beside p1A: find out why and design around it).
+4. Write the run procedure the coordinator will use: exact commands, the order, where outputs go (a new directory
+   S/wpi/run/ prepared but not started), how a failed or interrupted job resumes, and the check that every element and
+   overlap is covered once. Do not start the full run.
+
+DELIVER a report at S/reader/reports/WP-I.md (what S5 is, from the text; the program and its md5s; the selftest; the
+test measurement; the full run's cost, memory and split; the run procedure; what is left open), the code under
+S/wpi/code/ with a code.md5, and notes in S/wpi/NOTES.md as you go (the container can restart without warning; the notes
+must let a fresh instance resume).
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpi/ only; write the report to S/reader/reports/.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub. Never run git fetch.
+- p1A (the jets pass) is live: NEVER run wpd.py, worker.sh, wpd_run.sh or any program of it against S/wpdp/runs/p1A, and
+  never write under S/wpdp/. Never touch S/bsolv/s1C_r. S/prodprep/run_s1A/out/ is read only (p1A reads it).
+- Every other agent's directory is read only (S/wpdp/, S/bsolv/, S/prodprep/, S/prov_p1A/, S/wpprov2/, S/scopep/,
+  S/scopew/, S/rscopew/, S/sdata/ and the rest); copy what you need into S/wpi/. Never signal a process you did not
+  start: never touch the reference rerun (PID 14955, solver_qd_fix), p1A's workers (worker.sh PIDs 11211 and 11213 and
+  their children), or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM; stop a job yourself before it passes 2.5 GB), started only if "free -m" shows more than 4,000 MB available,
+  background commands with an explicit timeout under 100 minutes. All four cores are busy, so your jobs run slowly: keep
+  tests small, about three CPU-hours in all. Costs in CPU-seconds. Free disk is about 8.9 GB and the long runs need it:
+  keep your files under 500 MB.
+- Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with: what S5 computes (one paragraph); the program's files and md5s; the
+selftest's result; the test measurement; the full run's cost, peak memory and split; the run procedure in brief; which
+pending markers S5 closes; what is left open; the report's path and md5. If a write to S/reader/reports/ is refused, put
+the whole report in your hand-back text.

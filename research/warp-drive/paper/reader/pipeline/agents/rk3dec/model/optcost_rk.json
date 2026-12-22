@@ -1,0 +1,2145 @@
+{
+ "units": {
+  "letters": 20.5,
+  "cpl": 12.7,
+  "cpf2": 45.5,
+  "cpf_mmax3": 155.4,
+  "ax": 0.002,
+  "workers": 2,
+  "disk_per_cell_B": 15000.0
+ },
+ "rows": [
+  {
+   "T": 2500,
+   "c": 4,
+   "r0": 1.3,
+   "thr": {
+    "cells": 95096,
+    "cpu_h": 2079,
+    "wall_days": 75.3,
+    "disk_GB": 1.43,
+    "letters_days": 11.3,
+    "addq_days": 64.1
+   },
+   "thr_complete": false,
+   "thr_max": 27926.760124411197,
+   "opts": {
+    "4.0": {
+     "cells": 14080,
+     "cpu_h": 308,
+     "wall_days": 11.2,
+     "disk_GB": 0.21,
+     "letters_days": 1.7,
+     "addq_days": 9.5
+    },
+    "2.0": {
+     "cells": 104616,
+     "cpu_h": 2287,
+     "wall_days": 82.9,
+     "disk_GB": 1.57,
+     "letters_days": 12.4,
+     "addq_days": 70.5
+    },
+    "1.0": {
+     "cells": 253208,
+     "cpu_h": 5536,
+     "wall_days": 200.6,
+     "disk_GB": 3.8,
+     "letters_days": 30.0,
+     "addq_days": 170.6
+    },
+    "0.8": null,
+    "0.25": null,
+    "0.08": null
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 14080,
+     "cpu_h": 738,
+     "wall_days": 29.1,
+     "disk_GB": 0.21,
+     "letters_days": 1.7,
+     "addq_days": 27.4
+    },
+    "2.0": {
+     "cells": 104616,
+     "cpu_h": 5481,
+     "wall_days": 216.0,
+     "disk_GB": 1.57,
+     "letters_days": 12.4,
+     "addq_days": 203.5
+    },
+    "1.0": {
+     "cells": 253208,
+     "cpu_h": 13265,
+     "wall_days": 522.7,
+     "disk_GB": 3.8,
+     "letters_days": 30.0,
+     "addq_days": 492.6
+    },
+    "0.8": null,
+    "0.25": null,
+    "0.08": null
+   }
+  },
+  {
+   "T": 2500,
+   "c": 4,
+   "r0": 2.0,
+   "thr": {
+    "cells": 95096,
+    "cpu_h": 2079,
+    "wall_days": 75.3,
+    "disk_GB": 1.43,
+    "letters_days": 11.3,
+    "addq_days": 64.1
+   },
+   "thr_complete": false,
+   "thr_max": 27926.760124411197,
+   "opts": {
+    "4.0": {
+     "cells": 14080,
+     "cpu_h": 308,
+     "wall_days": 11.2,
+     "disk_GB": 0.21,
+     "letters_days": 1.7,
+     "addq_days": 9.5
+    },
+    "2.0": {
+     "cells": 104616,
+     "cpu_h": 2287,
+     "wall_days": 82.9,
+     "disk_GB": 1.57,
+     "letters_days": 12.4,
+     "addq_days": 70.5
+    },
+    "1.0": {
+     "cells": 253208,
+     "cpu_h": 5536,
+     "wall_days": 200.6,
+     "disk_GB": 3.8,
+     "letters_days": 30.0,
+     "addq_days": 170.6
+    },
+    "0.8": null,
+    "0.25": null,
+    "0.08": null
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 14080,
+     "cpu_h": 738,
+     "wall_days": 29.1,
+     "disk_GB": 0.21,
+     "letters_days": 1.7,
+     "addq_days": 27.4
+    },
+    "2.0": {
+     "cells": 104616,
+     "cpu_h": 5481,
+     "wall_days": 216.0,
+     "disk_GB": 1.57,
+     "letters_days": 12.4,
+     "addq_days": 203.5
+    },
+    "1.0": {
+     "cells": 253208,
+     "cpu_h": 13265,
+     "wall_days": 522.7,
+     "disk_GB": 3.8,
+     "letters_days": 30.0,
+     "addq_days": 492.6
+    },
+    "0.8": null,
+    "0.25": null,
+    "0.08": null
+   }
+  },
+  {
+   "T": 2500,
+   "c": 8,
+   "r0": 1.3,
+   "thr": {
+    "cells": 22960,
+    "cpu_h": 502,
+    "wall_days": 18.2,
+    "disk_GB": 0.34,
+    "letters_days": 2.7,
+    "addq_days": 15.5
+   },
+   "thr_complete": true,
+   "thr_max": 21302.52961460485,
+   "opts": {
+    "4.0": {
+     "cells": 2176,
+     "cpu_h": 48,
+     "wall_days": 1.7,
+     "disk_GB": 0.03,
+     "letters_days": 0.3,
+     "addq_days": 1.5
+    },
+    "2.0": {
+     "cells": 15736,
+     "cpu_h": 344,
+     "wall_days": 12.5,
+     "disk_GB": 0.24,
+     "letters_days": 1.9,
+     "addq_days": 10.6
+    },
+    "1.0": {
+     "cells": 34896,
+     "cpu_h": 763,
+     "wall_days": 27.6,
+     "disk_GB": 0.52,
+     "letters_days": 4.1,
+     "addq_days": 23.5
+    },
+    "0.8": {
+     "cells": 42168,
+     "cpu_h": 922,
+     "wall_days": 33.4,
+     "disk_GB": 0.63,
+     "letters_days": 5.0,
+     "addq_days": 28.4
+    },
+    "0.25": {
+     "cells": 82664,
+     "cpu_h": 1807,
+     "wall_days": 65.5,
+     "disk_GB": 1.24,
+     "letters_days": 9.8,
+     "addq_days": 55.7
+    },
+    "0.08": {
+     "cells": 113832,
+     "cpu_h": 2489,
+     "wall_days": 90.2,
+     "disk_GB": 1.71,
+     "letters_days": 13.5,
+     "addq_days": 76.7
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 2176,
+     "cpu_h": 114,
+     "wall_days": 4.5,
+     "disk_GB": 0.03,
+     "letters_days": 0.3,
+     "addq_days": 4.2
+    },
+    "2.0": {
+     "cells": 15736,
+     "cpu_h": 824,
+     "wall_days": 32.5,
+     "disk_GB": 0.24,
+     "letters_days": 1.9,
+     "addq_days": 30.6
+    },
+    "1.0": {
+     "cells": 34896,
+     "cpu_h": 1828,
+     "wall_days": 72.0,
+     "disk_GB": 0.52,
+     "letters_days": 4.1,
+     "addq_days": 67.9
+    },
+    "0.8": {
+     "cells": 42168,
+     "cpu_h": 2209,
+     "wall_days": 87.0,
+     "disk_GB": 0.63,
+     "letters_days": 5.0,
+     "addq_days": 82.0
+    },
+    "0.25": {
+     "cells": 82664,
+     "cpu_h": 4331,
+     "wall_days": 170.6,
+     "disk_GB": 1.24,
+     "letters_days": 9.8,
+     "addq_days": 160.8
+    },
+    "0.08": {
+     "cells": 113832,
+     "cpu_h": 5964,
+     "wall_days": 235.0,
+     "disk_GB": 1.71,
+     "letters_days": 13.5,
+     "addq_days": 221.5
+    }
+   }
+  },
+  {
+   "T": 2500,
+   "c": 8,
+   "r0": 2.0,
+   "thr": {
+    "cells": 22960,
+    "cpu_h": 502,
+    "wall_days": 18.2,
+    "disk_GB": 0.34,
+    "letters_days": 2.7,
+    "addq_days": 15.5
+   },
+   "thr_complete": true,
+   "thr_max": 21302.52961460485,
+   "opts": {
+    "4.0": {
+     "cells": 2176,
+     "cpu_h": 48,
+     "wall_days": 1.7,
+     "disk_GB": 0.03,
+     "letters_days": 0.3,
+     "addq_days": 1.5
+    },
+    "2.0": {
+     "cells": 15736,
+     "cpu_h": 344,
+     "wall_days": 12.5,
+     "disk_GB": 0.24,
+     "letters_days": 1.9,
+     "addq_days": 10.6
+    },
+    "1.0": {
+     "cells": 34896,
+     "cpu_h": 763,
+     "wall_days": 27.6,
+     "disk_GB": 0.52,
+     "letters_days": 4.1,
+     "addq_days": 23.5
+    },
+    "0.8": {
+     "cells": 42168,
+     "cpu_h": 922,
+     "wall_days": 33.4,
+     "disk_GB": 0.63,
+     "letters_days": 5.0,
+     "addq_days": 28.4
+    },
+    "0.25": {
+     "cells": 82664,
+     "cpu_h": 1807,
+     "wall_days": 65.5,
+     "disk_GB": 1.24,
+     "letters_days": 9.8,
+     "addq_days": 55.7
+    },
+    "0.08": {
+     "cells": 113712,
+     "cpu_h": 2486,
+     "wall_days": 90.1,
+     "disk_GB": 1.71,
+     "letters_days": 13.5,
+     "addq_days": 76.6
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 2176,
+     "cpu_h": 114,
+     "wall_days": 4.5,
+     "disk_GB": 0.03,
+     "letters_days": 0.3,
+     "addq_days": 4.2
+    },
+    "2.0": {
+     "cells": 15736,
+     "cpu_h": 824,
+     "wall_days": 32.5,
+     "disk_GB": 0.24,
+     "letters_days": 1.9,
+     "addq_days": 30.6
+    },
+    "1.0": {
+     "cells": 34896,
+     "cpu_h": 1828,
+     "wall_days": 72.0,
+     "disk_GB": 0.52,
+     "letters_days": 4.1,
+     "addq_days": 67.9
+    },
+    "0.8": {
+     "cells": 42168,
+     "cpu_h": 2209,
+     "wall_days": 87.0,
+     "disk_GB": 0.63,
+     "letters_days": 5.0,
+     "addq_days": 82.0
+    },
+    "0.25": {
+     "cells": 82664,
+     "cpu_h": 4331,
+     "wall_days": 170.6,
+     "disk_GB": 1.24,
+     "letters_days": 9.8,
+     "addq_days": 160.8
+    },
+    "0.08": {
+     "cells": 113712,
+     "cpu_h": 5957,
+     "wall_days": 234.7,
+     "disk_GB": 1.71,
+     "letters_days": 13.5,
+     "addq_days": 221.2
+    }
+   }
+  },
+  {
+   "T": 2500,
+   "c": 16,
+   "r0": 1.3,
+   "thr": {
+    "cells": 10384,
+    "cpu_h": 227,
+    "wall_days": 8.2,
+    "disk_GB": 0.16,
+    "letters_days": 1.2,
+    "addq_days": 7.0
+   },
+   "thr_complete": true,
+   "thr_max": 21174.207427783982,
+   "opts": {
+    "4.0": {
+     "cells": 864,
+     "cpu_h": 19,
+     "wall_days": 0.7,
+     "disk_GB": 0.01,
+     "letters_days": 0.1,
+     "addq_days": 0.6
+    },
+    "2.0": {
+     "cells": 5816,
+     "cpu_h": 127,
+     "wall_days": 4.6,
+     "disk_GB": 0.09,
+     "letters_days": 0.7,
+     "addq_days": 3.9
+    },
+    "1.0": {
+     "cells": 12288,
+     "cpu_h": 269,
+     "wall_days": 9.7,
+     "disk_GB": 0.18,
+     "letters_days": 1.5,
+     "addq_days": 8.3
+    },
+    "0.8": {
+     "cells": 14344,
+     "cpu_h": 314,
+     "wall_days": 11.4,
+     "disk_GB": 0.22,
+     "letters_days": 1.7,
+     "addq_days": 9.7
+    },
+    "0.25": {
+     "cells": 25992,
+     "cpu_h": 568,
+     "wall_days": 20.6,
+     "disk_GB": 0.39,
+     "letters_days": 3.1,
+     "addq_days": 17.5
+    },
+    "0.08": {
+     "cells": 33888,
+     "cpu_h": 741,
+     "wall_days": 26.8,
+     "disk_GB": 0.51,
+     "letters_days": 4.0,
+     "addq_days": 22.8
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 864,
+     "cpu_h": 45,
+     "wall_days": 1.8,
+     "disk_GB": 0.01,
+     "letters_days": 0.1,
+     "addq_days": 1.7
+    },
+    "2.0": {
+     "cells": 5816,
+     "cpu_h": 305,
+     "wall_days": 12.0,
+     "disk_GB": 0.09,
+     "letters_days": 0.7,
+     "addq_days": 11.3
+    },
+    "1.0": {
+     "cells": 12288,
+     "cpu_h": 644,
+     "wall_days": 25.4,
+     "disk_GB": 0.18,
+     "letters_days": 1.5,
+     "addq_days": 23.9
+    },
+    "0.8": {
+     "cells": 14344,
+     "cpu_h": 751,
+     "wall_days": 29.6,
+     "disk_GB": 0.22,
+     "letters_days": 1.7,
+     "addq_days": 27.9
+    },
+    "0.25": {
+     "cells": 25992,
+     "cpu_h": 1362,
+     "wall_days": 53.7,
+     "disk_GB": 0.39,
+     "letters_days": 3.1,
+     "addq_days": 50.6
+    },
+    "0.08": {
+     "cells": 33888,
+     "cpu_h": 1775,
+     "wall_days": 70.0,
+     "disk_GB": 0.51,
+     "letters_days": 4.0,
+     "addq_days": 65.9
+    }
+   }
+  },
+  {
+   "T": 2500,
+   "c": 16,
+   "r0": 2.0,
+   "thr": {
+    "cells": 10384,
+    "cpu_h": 227,
+    "wall_days": 8.2,
+    "disk_GB": 0.16,
+    "letters_days": 1.2,
+    "addq_days": 7.0
+   },
+   "thr_complete": true,
+   "thr_max": 21174.207427783982,
+   "opts": {
+    "4.0": {
+     "cells": 864,
+     "cpu_h": 19,
+     "wall_days": 0.7,
+     "disk_GB": 0.01,
+     "letters_days": 0.1,
+     "addq_days": 0.6
+    },
+    "2.0": {
+     "cells": 5816,
+     "cpu_h": 127,
+     "wall_days": 4.6,
+     "disk_GB": 0.09,
+     "letters_days": 0.7,
+     "addq_days": 3.9
+    },
+    "1.0": {
+     "cells": 12288,
+     "cpu_h": 269,
+     "wall_days": 9.7,
+     "disk_GB": 0.18,
+     "letters_days": 1.5,
+     "addq_days": 8.3
+    },
+    "0.8": {
+     "cells": 14344,
+     "cpu_h": 314,
+     "wall_days": 11.4,
+     "disk_GB": 0.22,
+     "letters_days": 1.7,
+     "addq_days": 9.7
+    },
+    "0.25": {
+     "cells": 25992,
+     "cpu_h": 568,
+     "wall_days": 20.6,
+     "disk_GB": 0.39,
+     "letters_days": 3.1,
+     "addq_days": 17.5
+    },
+    "0.08": {
+     "cells": 33888,
+     "cpu_h": 741,
+     "wall_days": 26.8,
+     "disk_GB": 0.51,
+     "letters_days": 4.0,
+     "addq_days": 22.8
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 864,
+     "cpu_h": 45,
+     "wall_days": 1.8,
+     "disk_GB": 0.01,
+     "letters_days": 0.1,
+     "addq_days": 1.7
+    },
+    "2.0": {
+     "cells": 5816,
+     "cpu_h": 305,
+     "wall_days": 12.0,
+     "disk_GB": 0.09,
+     "letters_days": 0.7,
+     "addq_days": 11.3
+    },
+    "1.0": {
+     "cells": 12288,
+     "cpu_h": 644,
+     "wall_days": 25.4,
+     "disk_GB": 0.18,
+     "letters_days": 1.5,
+     "addq_days": 23.9
+    },
+    "0.8": {
+     "cells": 14344,
+     "cpu_h": 751,
+     "wall_days": 29.6,
+     "disk_GB": 0.22,
+     "letters_days": 1.7,
+     "addq_days": 27.9
+    },
+    "0.25": {
+     "cells": 25992,
+     "cpu_h": 1362,
+     "wall_days": 53.7,
+     "disk_GB": 0.39,
+     "letters_days": 3.1,
+     "addq_days": 50.6
+    },
+    "0.08": {
+     "cells": 33888,
+     "cpu_h": 1775,
+     "wall_days": 70.0,
+     "disk_GB": 0.51,
+     "letters_days": 4.0,
+     "addq_days": 65.9
+    }
+   }
+  },
+  {
+   "T": 2500,
+   "c": 32,
+   "r0": 1.3,
+   "thr": {
+    "cells": 6984,
+    "cpu_h": 153,
+    "wall_days": 5.5,
+    "disk_GB": 0.1,
+    "letters_days": 0.8,
+    "addq_days": 4.7
+   },
+   "thr_complete": true,
+   "thr_max": 21329.9551648905,
+   "opts": {
+    "4.0": {
+     "cells": 288,
+     "cpu_h": 6,
+     "wall_days": 0.2,
+     "disk_GB": 0.0,
+     "letters_days": 0.0,
+     "addq_days": 0.2
+    },
+    "2.0": {
+     "cells": 2176,
+     "cpu_h": 48,
+     "wall_days": 1.7,
+     "disk_GB": 0.03,
+     "letters_days": 0.3,
+     "addq_days": 1.5
+    },
+    "1.0": {
+     "cells": 4648,
+     "cpu_h": 102,
+     "wall_days": 3.7,
+     "disk_GB": 0.07,
+     "letters_days": 0.6,
+     "addq_days": 3.1
+    },
+    "0.8": {
+     "cells": 5584,
+     "cpu_h": 122,
+     "wall_days": 4.4,
+     "disk_GB": 0.08,
+     "letters_days": 0.7,
+     "addq_days": 3.8
+    },
+    "0.25": {
+     "cells": 11288,
+     "cpu_h": 247,
+     "wall_days": 8.9,
+     "disk_GB": 0.17,
+     "letters_days": 1.3,
+     "addq_days": 7.6
+    },
+    "0.08": {
+     "cells": 15688,
+     "cpu_h": 343,
+     "wall_days": 12.4,
+     "disk_GB": 0.24,
+     "letters_days": 1.9,
+     "addq_days": 10.6
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 288,
+     "cpu_h": 15,
+     "wall_days": 0.6,
+     "disk_GB": 0.0,
+     "letters_days": 0.0,
+     "addq_days": 0.6
+    },
+    "2.0": {
+     "cells": 2176,
+     "cpu_h": 114,
+     "wall_days": 4.5,
+     "disk_GB": 0.03,
+     "letters_days": 0.3,
+     "addq_days": 4.2
+    },
+    "1.0": {
+     "cells": 4648,
+     "cpu_h": 244,
+     "wall_days": 9.6,
+     "disk_GB": 0.07,
+     "letters_days": 0.6,
+     "addq_days": 9.0
+    },
+    "0.8": {
+     "cells": 5584,
+     "cpu_h": 293,
+     "wall_days": 11.5,
+     "disk_GB": 0.08,
+     "letters_days": 0.7,
+     "addq_days": 10.9
+    },
+    "0.25": {
+     "cells": 11288,
+     "cpu_h": 591,
+     "wall_days": 23.3,
+     "disk_GB": 0.17,
+     "letters_days": 1.3,
+     "addq_days": 22.0
+    },
+    "0.08": {
+     "cells": 15688,
+     "cpu_h": 822,
+     "wall_days": 32.4,
+     "disk_GB": 0.24,
+     "letters_days": 1.9,
+     "addq_days": 30.5
+    }
+   }
+  },
+  {
+   "T": 2500,
+   "c": 32,
+   "r0": 2.0,
+   "thr": {
+    "cells": 6984,
+    "cpu_h": 153,
+    "wall_days": 5.5,
+    "disk_GB": 0.1,
+    "letters_days": 0.8,
+    "addq_days": 4.7
+   },
+   "thr_complete": true,
+   "thr_max": 21329.9551648905,
+   "opts": {
+    "4.0": {
+     "cells": 288,
+     "cpu_h": 6,
+     "wall_days": 0.2,
+     "disk_GB": 0.0,
+     "letters_days": 0.0,
+     "addq_days": 0.2
+    },
+    "2.0": {
+     "cells": 2176,
+     "cpu_h": 48,
+     "wall_days": 1.7,
+     "disk_GB": 0.03,
+     "letters_days": 0.3,
+     "addq_days": 1.5
+    },
+    "1.0": {
+     "cells": 4648,
+     "cpu_h": 102,
+     "wall_days": 3.7,
+     "disk_GB": 0.07,
+     "letters_days": 0.6,
+     "addq_days": 3.1
+    },
+    "0.8": {
+     "cells": 5584,
+     "cpu_h": 122,
+     "wall_days": 4.4,
+     "disk_GB": 0.08,
+     "letters_days": 0.7,
+     "addq_days": 3.8
+    },
+    "0.25": {
+     "cells": 11288,
+     "cpu_h": 247,
+     "wall_days": 8.9,
+     "disk_GB": 0.17,
+     "letters_days": 1.3,
+     "addq_days": 7.6
+    },
+    "0.08": {
+     "cells": 15688,
+     "cpu_h": 343,
+     "wall_days": 12.4,
+     "disk_GB": 0.24,
+     "letters_days": 1.9,
+     "addq_days": 10.6
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 288,
+     "cpu_h": 15,
+     "wall_days": 0.6,
+     "disk_GB": 0.0,
+     "letters_days": 0.0,
+     "addq_days": 0.6
+    },
+    "2.0": {
+     "cells": 2176,
+     "cpu_h": 114,
+     "wall_days": 4.5,
+     "disk_GB": 0.03,
+     "letters_days": 0.3,
+     "addq_days": 4.2
+    },
+    "1.0": {
+     "cells": 4648,
+     "cpu_h": 244,
+     "wall_days": 9.6,
+     "disk_GB": 0.07,
+     "letters_days": 0.6,
+     "addq_days": 9.0
+    },
+    "0.8": {
+     "cells": 5584,
+     "cpu_h": 293,
+     "wall_days": 11.5,
+     "disk_GB": 0.08,
+     "letters_days": 0.7,
+     "addq_days": 10.9
+    },
+    "0.25": {
+     "cells": 11288,
+     "cpu_h": 591,
+     "wall_days": 23.3,
+     "disk_GB": 0.17,
+     "letters_days": 1.3,
+     "addq_days": 22.0
+    },
+    "0.08": {
+     "cells": 15688,
+     "cpu_h": 822,
+     "wall_days": 32.4,
+     "disk_GB": 0.24,
+     "letters_days": 1.9,
+     "addq_days": 30.5
+    }
+   }
+  },
+  {
+   "T": 2500,
+   "c": 64,
+   "r0": 1.3,
+   "thr": {
+    "cells": 5552,
+    "cpu_h": 121,
+    "wall_days": 4.4,
+    "disk_GB": 0.08,
+    "letters_days": 0.7,
+    "addq_days": 3.7
+   },
+   "thr_complete": true,
+   "thr_max": 21239.805025912236,
+   "opts": {
+    "4.0": {
+     "cells": 216,
+     "cpu_h": 5,
+     "wall_days": 0.2,
+     "disk_GB": 0.0,
+     "letters_days": 0.0,
+     "addq_days": 0.1
+    },
+    "2.0": {
+     "cells": 1544,
+     "cpu_h": 34,
+     "wall_days": 1.2,
+     "disk_GB": 0.02,
+     "letters_days": 0.2,
+     "addq_days": 1.0
+    },
+    "1.0": {
+     "cells": 2824,
+     "cpu_h": 62,
+     "wall_days": 2.2,
+     "disk_GB": 0.04,
+     "letters_days": 0.3,
+     "addq_days": 1.9
+    },
+    "0.8": {
+     "cells": 3304,
+     "cpu_h": 72,
+     "wall_days": 2.6,
+     "disk_GB": 0.05,
+     "letters_days": 0.4,
+     "addq_days": 2.2
+    },
+    "0.25": {
+     "cells": 5952,
+     "cpu_h": 130,
+     "wall_days": 4.7,
+     "disk_GB": 0.09,
+     "letters_days": 0.7,
+     "addq_days": 4.0
+    },
+    "0.08": {
+     "cells": 8200,
+     "cpu_h": 179,
+     "wall_days": 6.5,
+     "disk_GB": 0.12,
+     "letters_days": 1.0,
+     "addq_days": 5.5
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 216,
+     "cpu_h": 11,
+     "wall_days": 0.4,
+     "disk_GB": 0.0,
+     "letters_days": 0.0,
+     "addq_days": 0.4
+    },
+    "2.0": {
+     "cells": 1544,
+     "cpu_h": 81,
+     "wall_days": 3.2,
+     "disk_GB": 0.02,
+     "letters_days": 0.2,
+     "addq_days": 3.0
+    },
+    "1.0": {
+     "cells": 2824,
+     "cpu_h": 148,
+     "wall_days": 5.8,
+     "disk_GB": 0.04,
+     "letters_days": 0.3,
+     "addq_days": 5.5
+    },
+    "0.8": {
+     "cells": 3304,
+     "cpu_h": 173,
+     "wall_days": 6.8,
+     "disk_GB": 0.05,
+     "letters_days": 0.4,
+     "addq_days": 6.4
+    },
+    "0.25": {
+     "cells": 5952,
+     "cpu_h": 312,
+     "wall_days": 12.3,
+     "disk_GB": 0.09,
+     "letters_days": 0.7,
+     "addq_days": 11.6
+    },
+    "0.08": {
+     "cells": 8200,
+     "cpu_h": 430,
+     "wall_days": 16.9,
+     "disk_GB": 0.12,
+     "letters_days": 1.0,
+     "addq_days": 16.0
+    }
+   }
+  },
+  {
+   "T": 2500,
+   "c": 64,
+   "r0": 2.0,
+   "thr": {
+    "cells": 5552,
+    "cpu_h": 121,
+    "wall_days": 4.4,
+    "disk_GB": 0.08,
+    "letters_days": 0.7,
+    "addq_days": 3.7
+   },
+   "thr_complete": true,
+   "thr_max": 21239.805025912236,
+   "opts": {
+    "4.0": {
+     "cells": 216,
+     "cpu_h": 5,
+     "wall_days": 0.2,
+     "disk_GB": 0.0,
+     "letters_days": 0.0,
+     "addq_days": 0.1
+    },
+    "2.0": {
+     "cells": 1544,
+     "cpu_h": 34,
+     "wall_days": 1.2,
+     "disk_GB": 0.02,
+     "letters_days": 0.2,
+     "addq_days": 1.0
+    },
+    "1.0": {
+     "cells": 2824,
+     "cpu_h": 62,
+     "wall_days": 2.2,
+     "disk_GB": 0.04,
+     "letters_days": 0.3,
+     "addq_days": 1.9
+    },
+    "0.8": {
+     "cells": 3304,
+     "cpu_h": 72,
+     "wall_days": 2.6,
+     "disk_GB": 0.05,
+     "letters_days": 0.4,
+     "addq_days": 2.2
+    },
+    "0.25": {
+     "cells": 5952,
+     "cpu_h": 130,
+     "wall_days": 4.7,
+     "disk_GB": 0.09,
+     "letters_days": 0.7,
+     "addq_days": 4.0
+    },
+    "0.08": {
+     "cells": 8200,
+     "cpu_h": 179,
+     "wall_days": 6.5,
+     "disk_GB": 0.12,
+     "letters_days": 1.0,
+     "addq_days": 5.5
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 216,
+     "cpu_h": 11,
+     "wall_days": 0.4,
+     "disk_GB": 0.0,
+     "letters_days": 0.0,
+     "addq_days": 0.4
+    },
+    "2.0": {
+     "cells": 1544,
+     "cpu_h": 81,
+     "wall_days": 3.2,
+     "disk_GB": 0.02,
+     "letters_days": 0.2,
+     "addq_days": 3.0
+    },
+    "1.0": {
+     "cells": 2824,
+     "cpu_h": 148,
+     "wall_days": 5.8,
+     "disk_GB": 0.04,
+     "letters_days": 0.3,
+     "addq_days": 5.5
+    },
+    "0.8": {
+     "cells": 3304,
+     "cpu_h": 173,
+     "wall_days": 6.8,
+     "disk_GB": 0.05,
+     "letters_days": 0.4,
+     "addq_days": 6.4
+    },
+    "0.25": {
+     "cells": 5952,
+     "cpu_h": 312,
+     "wall_days": 12.3,
+     "disk_GB": 0.09,
+     "letters_days": 0.7,
+     "addq_days": 11.6
+    },
+    "0.08": {
+     "cells": 8200,
+     "cpu_h": 430,
+     "wall_days": 16.9,
+     "disk_GB": 0.12,
+     "letters_days": 1.0,
+     "addq_days": 16.0
+    }
+   }
+  },
+  {
+   "T": 3100,
+   "c": 4,
+   "r0": 1.3,
+   "thr": {
+    "cells": 98480,
+    "cpu_h": 2153,
+    "wall_days": 78.0,
+    "disk_GB": 1.48,
+    "letters_days": 11.7,
+    "addq_days": 66.3
+   },
+   "thr_complete": false,
+   "thr_max": 28526.174186911197,
+   "opts": {
+    "4.0": {
+     "cells": 14544,
+     "cpu_h": 318,
+     "wall_days": 11.5,
+     "disk_GB": 0.22,
+     "letters_days": 1.7,
+     "addq_days": 9.8
+    },
+    "2.0": {
+     "cells": 115544,
+     "cpu_h": 2526,
+     "wall_days": 91.5,
+     "disk_GB": 1.73,
+     "letters_days": 13.7,
+     "addq_days": 77.8
+    },
+    "1.0": {
+     "cells": 294640,
+     "cpu_h": 6441,
+     "wall_days": 233.4,
+     "disk_GB": 4.42,
+     "letters_days": 35.0,
+     "addq_days": 198.5
+    },
+    "0.8": null,
+    "0.25": null,
+    "0.08": null
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 14544,
+     "cpu_h": 762,
+     "wall_days": 30.0,
+     "disk_GB": 0.22,
+     "letters_days": 1.7,
+     "addq_days": 28.3
+    },
+    "2.0": {
+     "cells": 115544,
+     "cpu_h": 6053,
+     "wall_days": 238.5,
+     "disk_GB": 1.73,
+     "letters_days": 13.7,
+     "addq_days": 224.8
+    },
+    "1.0": {
+     "cells": 294640,
+     "cpu_h": 15436,
+     "wall_days": 608.2,
+     "disk_GB": 4.42,
+     "letters_days": 35.0,
+     "addq_days": 573.3
+    },
+    "0.8": null,
+    "0.25": null,
+    "0.08": null
+   }
+  },
+  {
+   "T": 3100,
+   "c": 4,
+   "r0": 2.0,
+   "thr": {
+    "cells": 98480,
+    "cpu_h": 2153,
+    "wall_days": 78.0,
+    "disk_GB": 1.48,
+    "letters_days": 11.7,
+    "addq_days": 66.3
+   },
+   "thr_complete": false,
+   "thr_max": 28526.174186911197,
+   "opts": {
+    "4.0": {
+     "cells": 14544,
+     "cpu_h": 318,
+     "wall_days": 11.5,
+     "disk_GB": 0.22,
+     "letters_days": 1.7,
+     "addq_days": 9.8
+    },
+    "2.0": {
+     "cells": 115544,
+     "cpu_h": 2526,
+     "wall_days": 91.5,
+     "disk_GB": 1.73,
+     "letters_days": 13.7,
+     "addq_days": 77.8
+    },
+    "1.0": {
+     "cells": 294640,
+     "cpu_h": 6441,
+     "wall_days": 233.4,
+     "disk_GB": 4.42,
+     "letters_days": 35.0,
+     "addq_days": 198.5
+    },
+    "0.8": null,
+    "0.25": null,
+    "0.08": null
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 14544,
+     "cpu_h": 762,
+     "wall_days": 30.0,
+     "disk_GB": 0.22,
+     "letters_days": 1.7,
+     "addq_days": 28.3
+    },
+    "2.0": {
+     "cells": 115544,
+     "cpu_h": 6053,
+     "wall_days": 238.5,
+     "disk_GB": 1.73,
+     "letters_days": 13.7,
+     "addq_days": 224.8
+    },
+    "1.0": {
+     "cells": 294640,
+     "cpu_h": 15436,
+     "wall_days": 608.2,
+     "disk_GB": 4.42,
+     "letters_days": 35.0,
+     "addq_days": 573.3
+    },
+    "0.8": null,
+    "0.25": null,
+    "0.08": null
+   }
+  },
+  {
+   "T": 3100,
+   "c": 8,
+   "r0": 1.3,
+   "thr": {
+    "cells": 23448,
+    "cpu_h": 513,
+    "wall_days": 18.6,
+    "disk_GB": 0.35,
+    "letters_days": 2.8,
+    "addq_days": 15.8
+   },
+   "thr_complete": true,
+   "thr_max": 21310.936448978002,
+   "opts": {
+    "4.0": {
+     "cells": 2336,
+     "cpu_h": 51,
+     "wall_days": 1.9,
+     "disk_GB": 0.04,
+     "letters_days": 0.3,
+     "addq_days": 1.6
+    },
+    "2.0": {
+     "cells": 17368,
+     "cpu_h": 380,
+     "wall_days": 13.8,
+     "disk_GB": 0.26,
+     "letters_days": 2.1,
+     "addq_days": 11.7
+    },
+    "1.0": {
+     "cells": 40000,
+     "cpu_h": 874,
+     "wall_days": 31.7,
+     "disk_GB": 0.6,
+     "letters_days": 4.7,
+     "addq_days": 26.9
+    },
+    "0.8": {
+     "cells": 49152,
+     "cpu_h": 1075,
+     "wall_days": 38.9,
+     "disk_GB": 0.74,
+     "letters_days": 5.8,
+     "addq_days": 33.1
+    },
+    "0.25": {
+     "cells": 109016,
+     "cpu_h": 2383,
+     "wall_days": 86.4,
+     "disk_GB": 1.64,
+     "letters_days": 12.9,
+     "addq_days": 73.4
+    },
+    "0.08": {
+     "cells": 168888,
+     "cpu_h": 3692,
+     "wall_days": 133.8,
+     "disk_GB": 2.53,
+     "letters_days": 20.0,
+     "addq_days": 113.8
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 2336,
+     "cpu_h": 122,
+     "wall_days": 4.8,
+     "disk_GB": 0.04,
+     "letters_days": 0.3,
+     "addq_days": 4.5
+    },
+    "2.0": {
+     "cells": 17368,
+     "cpu_h": 910,
+     "wall_days": 35.9,
+     "disk_GB": 0.26,
+     "letters_days": 2.1,
+     "addq_days": 33.8
+    },
+    "1.0": {
+     "cells": 40000,
+     "cpu_h": 2096,
+     "wall_days": 82.6,
+     "disk_GB": 0.6,
+     "letters_days": 4.7,
+     "addq_days": 77.8
+    },
+    "0.8": {
+     "cells": 49152,
+     "cpu_h": 2575,
+     "wall_days": 101.5,
+     "disk_GB": 0.74,
+     "letters_days": 5.8,
+     "addq_days": 95.6
+    },
+    "0.25": {
+     "cells": 109016,
+     "cpu_h": 5711,
+     "wall_days": 225.0,
+     "disk_GB": 1.64,
+     "letters_days": 12.9,
+     "addq_days": 212.1
+    },
+    "0.08": {
+     "cells": 168888,
+     "cpu_h": 8848,
+     "wall_days": 348.6,
+     "disk_GB": 2.53,
+     "letters_days": 20.0,
+     "addq_days": 328.6
+    }
+   }
+  },
+  {
+   "T": 3100,
+   "c": 8,
+   "r0": 2.0,
+   "thr": {
+    "cells": 23448,
+    "cpu_h": 513,
+    "wall_days": 18.6,
+    "disk_GB": 0.35,
+    "letters_days": 2.8,
+    "addq_days": 15.8
+   },
+   "thr_complete": true,
+   "thr_max": 21310.936448978002,
+   "opts": {
+    "4.0": {
+     "cells": 2336,
+     "cpu_h": 51,
+     "wall_days": 1.9,
+     "disk_GB": 0.04,
+     "letters_days": 0.3,
+     "addq_days": 1.6
+    },
+    "2.0": {
+     "cells": 17368,
+     "cpu_h": 380,
+     "wall_days": 13.8,
+     "disk_GB": 0.26,
+     "letters_days": 2.1,
+     "addq_days": 11.7
+    },
+    "1.0": {
+     "cells": 40000,
+     "cpu_h": 874,
+     "wall_days": 31.7,
+     "disk_GB": 0.6,
+     "letters_days": 4.7,
+     "addq_days": 26.9
+    },
+    "0.8": {
+     "cells": 49152,
+     "cpu_h": 1075,
+     "wall_days": 38.9,
+     "disk_GB": 0.74,
+     "letters_days": 5.8,
+     "addq_days": 33.1
+    },
+    "0.25": {
+     "cells": 109016,
+     "cpu_h": 2383,
+     "wall_days": 86.4,
+     "disk_GB": 1.64,
+     "letters_days": 12.9,
+     "addq_days": 73.4
+    },
+    "0.08": {
+     "cells": 168768,
+     "cpu_h": 3690,
+     "wall_days": 133.7,
+     "disk_GB": 2.53,
+     "letters_days": 20.0,
+     "addq_days": 113.7
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 2336,
+     "cpu_h": 122,
+     "wall_days": 4.8,
+     "disk_GB": 0.04,
+     "letters_days": 0.3,
+     "addq_days": 4.5
+    },
+    "2.0": {
+     "cells": 17368,
+     "cpu_h": 910,
+     "wall_days": 35.9,
+     "disk_GB": 0.26,
+     "letters_days": 2.1,
+     "addq_days": 33.8
+    },
+    "1.0": {
+     "cells": 40000,
+     "cpu_h": 2096,
+     "wall_days": 82.6,
+     "disk_GB": 0.6,
+     "letters_days": 4.7,
+     "addq_days": 77.8
+    },
+    "0.8": {
+     "cells": 49152,
+     "cpu_h": 2575,
+     "wall_days": 101.5,
+     "disk_GB": 0.74,
+     "letters_days": 5.8,
+     "addq_days": 95.6
+    },
+    "0.25": {
+     "cells": 109016,
+     "cpu_h": 5711,
+     "wall_days": 225.0,
+     "disk_GB": 1.64,
+     "letters_days": 12.9,
+     "addq_days": 212.1
+    },
+    "0.08": {
+     "cells": 168768,
+     "cpu_h": 8842,
+     "wall_days": 348.4,
+     "disk_GB": 2.53,
+     "letters_days": 20.0,
+     "addq_days": 328.4
+    }
+   }
+  },
+  {
+   "T": 3100,
+   "c": 16,
+   "r0": 1.3,
+   "thr": {
+    "cells": 10568,
+    "cpu_h": 231,
+    "wall_days": 8.4,
+    "disk_GB": 0.16,
+    "letters_days": 1.3,
+    "addq_days": 7.1
+   },
+   "thr_complete": true,
+   "thr_max": 21292.85598231327,
+   "opts": {
+    "4.0": {
+     "cells": 920,
+     "cpu_h": 20,
+     "wall_days": 0.7,
+     "disk_GB": 0.01,
+     "letters_days": 0.1,
+     "addq_days": 0.6
+    },
+    "2.0": {
+     "cells": 6360,
+     "cpu_h": 139,
+     "wall_days": 5.0,
+     "disk_GB": 0.1,
+     "letters_days": 0.8,
+     "addq_days": 4.3
+    },
+    "1.0": {
+     "cells": 13736,
+     "cpu_h": 300,
+     "wall_days": 10.9,
+     "disk_GB": 0.21,
+     "letters_days": 1.6,
+     "addq_days": 9.3
+    },
+    "0.8": {
+     "cells": 16488,
+     "cpu_h": 360,
+     "wall_days": 13.1,
+     "disk_GB": 0.25,
+     "letters_days": 2.0,
+     "addq_days": 11.1
+    },
+    "0.25": {
+     "cells": 31960,
+     "cpu_h": 699,
+     "wall_days": 25.3,
+     "disk_GB": 0.48,
+     "letters_days": 3.8,
+     "addq_days": 21.5
+    },
+    "0.08": {
+     "cells": 45792,
+     "cpu_h": 1001,
+     "wall_days": 36.3,
+     "disk_GB": 0.69,
+     "letters_days": 5.4,
+     "addq_days": 30.8
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 920,
+     "cpu_h": 48,
+     "wall_days": 1.9,
+     "disk_GB": 0.01,
+     "letters_days": 0.1,
+     "addq_days": 1.8
+    },
+    "2.0": {
+     "cells": 6360,
+     "cpu_h": 333,
+     "wall_days": 13.1,
+     "disk_GB": 0.1,
+     "letters_days": 0.8,
+     "addq_days": 12.4
+    },
+    "1.0": {
+     "cells": 13736,
+     "cpu_h": 720,
+     "wall_days": 28.4,
+     "disk_GB": 0.21,
+     "letters_days": 1.6,
+     "addq_days": 26.7
+    },
+    "0.8": {
+     "cells": 16488,
+     "cpu_h": 864,
+     "wall_days": 34.0,
+     "disk_GB": 0.25,
+     "letters_days": 2.0,
+     "addq_days": 32.1
+    },
+    "0.25": {
+     "cells": 31960,
+     "cpu_h": 1674,
+     "wall_days": 66.0,
+     "disk_GB": 0.48,
+     "letters_days": 3.8,
+     "addq_days": 62.2
+    },
+    "0.08": {
+     "cells": 45792,
+     "cpu_h": 2399,
+     "wall_days": 94.5,
+     "disk_GB": 0.69,
+     "letters_days": 5.4,
+     "addq_days": 89.1
+    }
+   }
+  },
+  {
+   "T": 3100,
+   "c": 16,
+   "r0": 2.0,
+   "thr": {
+    "cells": 10568,
+    "cpu_h": 231,
+    "wall_days": 8.4,
+    "disk_GB": 0.16,
+    "letters_days": 1.3,
+    "addq_days": 7.1
+   },
+   "thr_complete": true,
+   "thr_max": 21292.85598231327,
+   "opts": {
+    "4.0": {
+     "cells": 920,
+     "cpu_h": 20,
+     "wall_days": 0.7,
+     "disk_GB": 0.01,
+     "letters_days": 0.1,
+     "addq_days": 0.6
+    },
+    "2.0": {
+     "cells": 6360,
+     "cpu_h": 139,
+     "wall_days": 5.0,
+     "disk_GB": 0.1,
+     "letters_days": 0.8,
+     "addq_days": 4.3
+    },
+    "1.0": {
+     "cells": 13736,
+     "cpu_h": 300,
+     "wall_days": 10.9,
+     "disk_GB": 0.21,
+     "letters_days": 1.6,
+     "addq_days": 9.3
+    },
+    "0.8": {
+     "cells": 16488,
+     "cpu_h": 360,
+     "wall_days": 13.1,
+     "disk_GB": 0.25,
+     "letters_days": 2.0,
+     "addq_days": 11.1
+    },
+    "0.25": {
+     "cells": 31960,
+     "cpu_h": 699,
+     "wall_days": 25.3,
+     "disk_GB": 0.48,
+     "letters_days": 3.8,
+     "addq_days": 21.5
+    },
+    "0.08": {
+     "cells": 45792,
+     "cpu_h": 1001,
+     "wall_days": 36.3,
+     "disk_GB": 0.69,
+     "letters_days": 5.4,
+     "addq_days": 30.8
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 920,
+     "cpu_h": 48,
+     "wall_days": 1.9,
+     "disk_GB": 0.01,
+     "letters_days": 0.1,
+     "addq_days": 1.8
+    },
+    "2.0": {
+     "cells": 6360,
+     "cpu_h": 333,
+     "wall_days": 13.1,
+     "disk_GB": 0.1,
+     "letters_days": 0.8,
+     "addq_days": 12.4
+    },
+    "1.0": {
+     "cells": 13736,
+     "cpu_h": 720,
+     "wall_days": 28.4,
+     "disk_GB": 0.21,
+     "letters_days": 1.6,
+     "addq_days": 26.7
+    },
+    "0.8": {
+     "cells": 16488,
+     "cpu_h": 864,
+     "wall_days": 34.0,
+     "disk_GB": 0.25,
+     "letters_days": 2.0,
+     "addq_days": 32.1
+    },
+    "0.25": {
+     "cells": 31960,
+     "cpu_h": 1674,
+     "wall_days": 66.0,
+     "disk_GB": 0.48,
+     "letters_days": 3.8,
+     "addq_days": 62.2
+    },
+    "0.08": {
+     "cells": 45792,
+     "cpu_h": 2399,
+     "wall_days": 94.5,
+     "disk_GB": 0.69,
+     "letters_days": 5.4,
+     "addq_days": 89.1
+    }
+   }
+  },
+  {
+   "T": 3100,
+   "c": 32,
+   "r0": 1.3,
+   "thr": {
+    "cells": 7064,
+    "cpu_h": 154,
+    "wall_days": 5.6,
+    "disk_GB": 0.11,
+    "letters_days": 0.8,
+    "addq_days": 4.8
+   },
+   "thr_complete": true,
+   "thr_max": 21243.01994038216,
+   "opts": {
+    "4.0": {
+     "cells": 352,
+     "cpu_h": 8,
+     "wall_days": 0.3,
+     "disk_GB": 0.01,
+     "letters_days": 0.0,
+     "addq_days": 0.2
+    },
+    "2.0": {
+     "cells": 2328,
+     "cpu_h": 51,
+     "wall_days": 1.8,
+     "disk_GB": 0.03,
+     "letters_days": 0.3,
+     "addq_days": 1.6
+    },
+    "1.0": {
+     "cells": 5232,
+     "cpu_h": 114,
+     "wall_days": 4.1,
+     "disk_GB": 0.08,
+     "letters_days": 0.6,
+     "addq_days": 3.5
+    },
+    "0.8": {
+     "cells": 6416,
+     "cpu_h": 140,
+     "wall_days": 5.1,
+     "disk_GB": 0.1,
+     "letters_days": 0.8,
+     "addq_days": 4.3
+    },
+    "0.25": {
+     "cells": 14336,
+     "cpu_h": 313,
+     "wall_days": 11.4,
+     "disk_GB": 0.22,
+     "letters_days": 1.7,
+     "addq_days": 9.7
+    },
+    "0.08": {
+     "cells": 21448,
+     "cpu_h": 469,
+     "wall_days": 17.0,
+     "disk_GB": 0.32,
+     "letters_days": 2.5,
+     "addq_days": 14.4
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 352,
+     "cpu_h": 18,
+     "wall_days": 0.7,
+     "disk_GB": 0.01,
+     "letters_days": 0.0,
+     "addq_days": 0.7
+    },
+    "2.0": {
+     "cells": 2328,
+     "cpu_h": 122,
+     "wall_days": 4.8,
+     "disk_GB": 0.03,
+     "letters_days": 0.3,
+     "addq_days": 4.5
+    },
+    "1.0": {
+     "cells": 5232,
+     "cpu_h": 274,
+     "wall_days": 10.8,
+     "disk_GB": 0.08,
+     "letters_days": 0.6,
+     "addq_days": 10.2
+    },
+    "0.8": {
+     "cells": 6416,
+     "cpu_h": 336,
+     "wall_days": 13.2,
+     "disk_GB": 0.1,
+     "letters_days": 0.8,
+     "addq_days": 12.5
+    },
+    "0.25": {
+     "cells": 14336,
+     "cpu_h": 751,
+     "wall_days": 29.6,
+     "disk_GB": 0.22,
+     "letters_days": 1.7,
+     "addq_days": 27.9
+    },
+    "0.08": {
+     "cells": 21448,
+     "cpu_h": 1124,
+     "wall_days": 44.3,
+     "disk_GB": 0.32,
+     "letters_days": 2.5,
+     "addq_days": 41.7
+    }
+   }
+  },
+  {
+   "T": 3100,
+   "c": 32,
+   "r0": 2.0,
+   "thr": {
+    "cells": 7064,
+    "cpu_h": 154,
+    "wall_days": 5.6,
+    "disk_GB": 0.11,
+    "letters_days": 0.8,
+    "addq_days": 4.8
+   },
+   "thr_complete": true,
+   "thr_max": 21243.01994038216,
+   "opts": {
+    "4.0": {
+     "cells": 352,
+     "cpu_h": 8,
+     "wall_days": 0.3,
+     "disk_GB": 0.01,
+     "letters_days": 0.0,
+     "addq_days": 0.2
+    },
+    "2.0": {
+     "cells": 2328,
+     "cpu_h": 51,
+     "wall_days": 1.8,
+     "disk_GB": 0.03,
+     "letters_days": 0.3,
+     "addq_days": 1.6
+    },
+    "1.0": {
+     "cells": 5232,
+     "cpu_h": 114,
+     "wall_days": 4.1,
+     "disk_GB": 0.08,
+     "letters_days": 0.6,
+     "addq_days": 3.5
+    },
+    "0.8": {
+     "cells": 6416,
+     "cpu_h": 140,
+     "wall_days": 5.1,
+     "disk_GB": 0.1,
+     "letters_days": 0.8,
+     "addq_days": 4.3
+    },
+    "0.25": {
+     "cells": 14336,
+     "cpu_h": 313,
+     "wall_days": 11.4,
+     "disk_GB": 0.22,
+     "letters_days": 1.7,
+     "addq_days": 9.7
+    },
+    "0.08": {
+     "cells": 21448,
+     "cpu_h": 469,
+     "wall_days": 17.0,
+     "disk_GB": 0.32,
+     "letters_days": 2.5,
+     "addq_days": 14.4
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 352,
+     "cpu_h": 18,
+     "wall_days": 0.7,
+     "disk_GB": 0.01,
+     "letters_days": 0.0,
+     "addq_days": 0.7
+    },
+    "2.0": {
+     "cells": 2328,
+     "cpu_h": 122,
+     "wall_days": 4.8,
+     "disk_GB": 0.03,
+     "letters_days": 0.3,
+     "addq_days": 4.5
+    },
+    "1.0": {
+     "cells": 5232,
+     "cpu_h": 274,
+     "wall_days": 10.8,
+     "disk_GB": 0.08,
+     "letters_days": 0.6,
+     "addq_days": 10.2
+    },
+    "0.8": {
+     "cells": 6416,
+     "cpu_h": 336,
+     "wall_days": 13.2,
+     "disk_GB": 0.1,
+     "letters_days": 0.8,
+     "addq_days": 12.5
+    },
+    "0.25": {
+     "cells": 14336,
+     "cpu_h": 751,
+     "wall_days": 29.6,
+     "disk_GB": 0.22,
+     "letters_days": 1.7,
+     "addq_days": 27.9
+    },
+    "0.08": {
+     "cells": 21448,
+     "cpu_h": 1124,
+     "wall_days": 44.3,
+     "disk_GB": 0.32,
+     "letters_days": 2.5,
+     "addq_days": 41.7
+    }
+   }
+  },
+  {
+   "T": 3100,
+   "c": 64,
+   "r0": 1.3,
+   "thr": {
+    "cells": 5584,
+    "cpu_h": 122,
+    "wall_days": 4.4,
+    "disk_GB": 0.08,
+    "letters_days": 0.7,
+    "addq_days": 3.8
+   },
+   "thr_complete": true,
+   "thr_max": 21298.351719061957,
+   "opts": {
+    "4.0": {
+     "cells": 280,
+     "cpu_h": 6,
+     "wall_days": 0.2,
+     "disk_GB": 0.0,
+     "letters_days": 0.0,
+     "addq_days": 0.2
+    },
+    "2.0": {
+     "cells": 1640,
+     "cpu_h": 36,
+     "wall_days": 1.3,
+     "disk_GB": 0.02,
+     "letters_days": 0.2,
+     "addq_days": 1.1
+    },
+    "1.0": {
+     "cells": 3152,
+     "cpu_h": 69,
+     "wall_days": 2.5,
+     "disk_GB": 0.05,
+     "letters_days": 0.4,
+     "addq_days": 2.1
+    },
+    "0.8": {
+     "cells": 3624,
+     "cpu_h": 79,
+     "wall_days": 2.9,
+     "disk_GB": 0.05,
+     "letters_days": 0.4,
+     "addq_days": 2.4
+    },
+    "0.25": {
+     "cells": 7128,
+     "cpu_h": 156,
+     "wall_days": 5.6,
+     "disk_GB": 0.11,
+     "letters_days": 0.8,
+     "addq_days": 4.8
+    },
+    "0.08": {
+     "cells": 10448,
+     "cpu_h": 228,
+     "wall_days": 8.3,
+     "disk_GB": 0.16,
+     "letters_days": 1.2,
+     "addq_days": 7.0
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 280,
+     "cpu_h": 15,
+     "wall_days": 0.6,
+     "disk_GB": 0.0,
+     "letters_days": 0.0,
+     "addq_days": 0.5
+    },
+    "2.0": {
+     "cells": 1640,
+     "cpu_h": 86,
+     "wall_days": 3.4,
+     "disk_GB": 0.02,
+     "letters_days": 0.2,
+     "addq_days": 3.2
+    },
+    "1.0": {
+     "cells": 3152,
+     "cpu_h": 165,
+     "wall_days": 6.5,
+     "disk_GB": 0.05,
+     "letters_days": 0.4,
+     "addq_days": 6.1
+    },
+    "0.8": {
+     "cells": 3624,
+     "cpu_h": 190,
+     "wall_days": 7.5,
+     "disk_GB": 0.05,
+     "letters_days": 0.4,
+     "addq_days": 7.1
+    },
+    "0.25": {
+     "cells": 7128,
+     "cpu_h": 373,
+     "wall_days": 14.7,
+     "disk_GB": 0.11,
+     "letters_days": 0.8,
+     "addq_days": 13.9
+    },
+    "0.08": {
+     "cells": 10448,
+     "cpu_h": 547,
+     "wall_days": 21.6,
+     "disk_GB": 0.16,
+     "letters_days": 1.2,
+     "addq_days": 20.3
+    }
+   }
+  },
+  {
+   "T": 3100,
+   "c": 64,
+   "r0": 2.0,
+   "thr": {
+    "cells": 5584,
+    "cpu_h": 122,
+    "wall_days": 4.4,
+    "disk_GB": 0.08,
+    "letters_days": 0.7,
+    "addq_days": 3.8
+   },
+   "thr_complete": true,
+   "thr_max": 21298.351719061957,
+   "opts": {
+    "4.0": {
+     "cells": 280,
+     "cpu_h": 6,
+     "wall_days": 0.2,
+     "disk_GB": 0.0,
+     "letters_days": 0.0,
+     "addq_days": 0.2
+    },
+    "2.0": {
+     "cells": 1640,
+     "cpu_h": 36,
+     "wall_days": 1.3,
+     "disk_GB": 0.02,
+     "letters_days": 0.2,
+     "addq_days": 1.1
+    },
+    "1.0": {
+     "cells": 3152,
+     "cpu_h": 69,
+     "wall_days": 2.5,
+     "disk_GB": 0.05,
+     "letters_days": 0.4,
+     "addq_days": 2.1
+    },
+    "0.8": {
+     "cells": 3624,
+     "cpu_h": 79,
+     "wall_days": 2.9,
+     "disk_GB": 0.05,
+     "letters_days": 0.4,
+     "addq_days": 2.4
+    },
+    "0.25": {
+     "cells": 7128,
+     "cpu_h": 156,
+     "wall_days": 5.6,
+     "disk_GB": 0.11,
+     "letters_days": 0.8,
+     "addq_days": 4.8
+    },
+    "0.08": {
+     "cells": 10448,
+     "cpu_h": 228,
+     "wall_days": 8.3,
+     "disk_GB": 0.16,
+     "letters_days": 1.2,
+     "addq_days": 7.0
+    }
+   },
+   "opts_mmax3": {
+    "4.0": {
+     "cells": 280,
+     "cpu_h": 15,
+     "wall_days": 0.6,
+     "disk_GB": 0.0,
+     "letters_days": 0.0,
+     "addq_days": 0.5
+    },
+    "2.0": {
+     "cells": 1640,
+     "cpu_h": 86,
+     "wall_days": 3.4,
+     "disk_GB": 0.02,
+     "letters_days": 0.2,
+     "addq_days": 3.2
+    },
+    "1.0": {
+     "cells": 3152,
+     "cpu_h": 165,
+     "wall_days": 6.5,
+     "disk_GB": 0.05,
+     "letters_days": 0.4,
+     "addq_days": 6.1
+    },
+    "0.8": {
+     "cells": 3624,
+     "cpu_h": 190,
+     "wall_days": 7.5,
+     "disk_GB": 0.05,
+     "letters_days": 0.4,
+     "addq_days": 7.1
+    },
+    "0.25": {
+     "cells": 7128,
+     "cpu_h": 373,
+     "wall_days": 14.7,
+     "disk_GB": 0.11,
+     "letters_days": 0.8,
+     "addq_days": 13.9
+    },
+    "0.08": {
+     "cells": 10448,
+     "cpu_h": 547,
+     "wall_days": 21.6,
+     "disk_GB": 0.16,
+     "letters_days": 1.2,
+     "addq_days": 20.3
+    }
+   }
+  }
+ ]
+}

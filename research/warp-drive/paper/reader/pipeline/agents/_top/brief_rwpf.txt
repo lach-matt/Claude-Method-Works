@@ -1,0 +1,66 @@
+You are R-WPF, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, WPF, has built the first-order constants
+F3-F9 and G6 at index ℵ in the text's forms, the recovery, and W (the coefficient of 𝔜 in 𝔰_*^ℵ[𝔜]) by branch and
+bound, on stub letters, and reports that every leaf reproduces the evaluator to 5·10⁻¹⁵ in all four cases, that the
+text's W differs from the record by +0.0499, +0.0670, −0.0602 and +0.0036 decades (each split into three measured
+terms), and that PORT-B's proved letter-free parts raise W by +0.58, +0.80, +0.70 and +0.86 decades over the stub. Your
+job is to find out whether WPF's code computes the text's quantities, whether its bounds are bounds, and whether the
+reported figures are true. Nothing it says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 54ce786a. Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpf/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/WPF.md (md5 8117a7a4; rewrapped by the coordinator from S/reader/reports/WPF.v1.md, md5
+  f46b9eb2, content identical). Its earlier versions: S/reader/reports/WPF.interim1.md and WPF.interim2.md. WPF's task:
+  S/brief_common2.txt and S/brief_wpf.txt.
+- The code: S/wpf/ (wpf.py, provider.py, wprov.py, phi.py, bnbw.py, wpfrun.py, wpfnodes.py, prov4.py, mk4.py,
+  validate.py, selftest.py, out/, ev/, NOTES.md); §7 of the report lists every md5.
+- PORT-B, whose proved parts WPF uses: notes/reports/PORT-B.md, its review notes/reviews/R-PORT-B.md, code S/portb/.
+- The evaluator and records: S/comb27/levelM_dz.py (md5 38c26247), its levelV_*_XSC.json records, notes/reports/COMB27.md.
+- The text: chapters/87-ten-l5.md (md5 134adfed): every line the report's §1 cites (the definitions of F3-F9 and G6 at
+  index ℵ, the entry, 𝔨_rec, W at about 7808, and 11884-11901 for the hand-over list).
+- The plan: notes/reports/SCOPE-R.md (§5 rows F). The aggregate that reads W: notes/reports/WPH.md (§4.7).
+
+CHECK:
+1. Transcription (§1): each of F3-F9 and G6 symbol by symbol against the text, in the ℵ form the closing uses; the
+   entry factor (1 − 𝔵^ψ_q)⁻¹ against PORT-B's 𝔵^Π_q; then that wpf.py computes exactly that, with outward rounding.
+2. The provider interface (§2.2): that a stub and a proved provider enter the same formulas, that the stub map check
+   means what it says, and that nothing FLOAT can be labelled PROVED.
+3. Branch and bound (§2.3): that bnbw's upper end is a bound on the sup over D^κ and its lower end a value attained,
+   so the quoted slack is a true gap; and the D_A band u ∈ (−2.0228, −2] that the evaluator's grid does not reach.
+4. Validation: rerun validate.py and bnbw for (1, D_A) and for one D* case from WPF's dumps (do not rerun the evaluator
+   dumps unless you must; they cost about 230 CPU-s and 1.9 GB in D*); confirm the leaves to 5·10⁻¹⁵, 𝔨_rec and W's
+   node maximum exact against the record, and the three-term split of text − record in both cases (in D* two large
+   terms cancel: the text's weight +0.78 and +0.36 above the evaluator's, and the record's maximum at nodes outside
+   D^κ, −0.87 and −0.44; check that the second really is outside D^κ and that the text's W is over D^κ only). Check
+   the qm_ normalisation against levelM_dz.py 805-835 and 2541-2557 and ceq.py.
+5. The proved-parts runs (§§4.1a-4.4a): rerun one D_A case's wpfrun (about 230 CPU-s, 0.6 GB) and confirm its W;
+   check that the proved W is an upper bound over the query leaves, that the query's non-convergence in D* is stated
+   right, and that every label (PROVED, FLOAT, stub) on the way is honest. Do not decompose the rise by choice: another
+   agent, W-DEC, is doing that.
+6. The selftests: rerun selftest.py for one case; confirm the ten mutants are caught for the right reason; say what is
+   not covered.
+7. The hand-over list (§2.5) against 11884-11901, and the costs (§5).
+
+DELIVER a review at S/reader/reviews/R-WPF.md. Findings graded M (a quantity other than the text's, a bound that is not
+one, a false figure, a FLOAT labelled PROVED), m (a gap or mislabel that changes no bound) or n (wording); each with
+file and line, what is wrong, and the fix. A fixed copy at S/rwpf/WPF.fixed.md if needed; code changes in a copy under
+S/rwpf/code_fix/ with the affected test rerun. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with
+what would settle it.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents.
+- S/wpf/, S/portb/, S/comb27/, S/wdec/, S/bsolv/, S/prodprep/ and every other agent's directory are read only; copy
+  what you need into S/rwpf/. Never signal a process you did not start; PIDs 650, 673 and 716 must never be touched.
+- Every job: begin with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`, nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if `free -m` shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. Costs in CPU-seconds.
+- Keep notes in S/rwpf/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the review's path
+and md5, and the fixed copy's if any. If a write to S/reader/reviews/ is refused, write the review under S/rwpf/.

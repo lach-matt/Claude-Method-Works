@@ -1,0 +1,32 @@
+*1. "s_C large" credited to (C1) (41:123–124, 42:559).* True. [[sec:iii-i10-1]] says "The condition ℓ_I < 3/2 + s_C of
+[[thm:iii-g2-4-2]] is no restriction, s_C being large by (C1) of [[ch:s15]]", and the setting of [[ch:s23]] says
+"[[eq:iii-g3-1-2]] holds, s_C being large by (C1)". (C1) is a statement about the indicial roots of □^C_b, and no proof
+in the chapters derives s_C > 100 from it; by [[lem:iii-f1-2-2]] it gives at vector type 1 only −1 − 2γ_Cv_C < −C_0, that
+is γ_Cv_C > 49.5, so s_C = (1 − e_C)γ_Cv_C > 49.49 at v_C = ½. The inequality s_C > 100 is the explicit condition of
+[[sec:iii-f-1]] (row c4, now part of (AP0)); this is also why (AP0) asks s_C > 100 and (C1) separately. Items 16 and 18
+cite it.
+
+*2. 𝖹₂ and 𝖹₃ in row c2.* True. Row c2 removes from 𝖧 the sets 𝖹₂ and 𝖹₃ of [[prop:np-10-52]] (ii)–(iii), and
+[[sec:s14-simple]] defines them at z := 4e_Υγ_Υ² = 4·10⁻⁶, "(e_Υ, γ_Υ) = (1/100, 1/100) ... the constants of the gauge
+modification"; but step (1) of [[thm:vi-c-2-1]] chose h ∈ 𝖧 before the gauge of step (2), which was any gauge below the
+thresholds. For a gauge with z ≠ 4·10⁻⁶ the two sets were a countable excision that gave nothing: the simplicity and the
+constant ε_ind at the chosen gauge came from [[prop:iii-f1-2-3]] (e) and (f). Under the definition 𝖧 enters only through
+[[prop:vi-c-adm-exist]], as one way to produce admissible points; and P-T49 (thm:t49-uniform) shows 𝖹₂ = ∅.
+
+*3. [[sec:iii-k-0]] (46:92) names [[prop:iii-d1-4-1]] and [[prop:iii-f1-3-3]] but not [[lem:iii-d-7-1]].* True, and
+consistent with the audit: [[lem:iii-d-7-1]] (now its part (b)) enters only the proof of [[prop:iii-d1-4-1]]. Item 19
+rewrites that paragraph.
+
+*4. A further point found while tracing the roots (not repaired; outside the lead).* [[lem:iii-i11-2-1]] (41:575–590)
+builds E′ from "the indicial roots of L̂_b(0) ([[prop:iii-f1-2-3]]) with real part in (q − 2, q′ − 2)" and says "Below
+the real part 3 the only such root is 2 (of type s0: the mass)", listing in its proof the roots 2, 3, 1 + λ^Υ, 4, 5 and
+l + 2. The list omits the roots ι^C_(·,+) − 1 that come from □^C, which have real part > 1 and can lie below 3:
+[[lem:ec-lb-ind]] gives, for every h ≤ 10⁻⁶, the root ι₂(h) − 1 ∈ (1, 1 + 40h/13) of L̂_b(0) at scalar type 2, and at
+h = 10⁻⁶ [[lem:s14-scalar-zero]] and [[prop:s14-damping-distance]] put further roots of C and of P_l in (2, 3), that is
+entries ι − 1 in (1, 2). Unless their coefficients are shown to vanish, E′ contains them, and the lemma's last sentence
+("in u-exponents at level j these are Λ-valued") and its uses in [[ch:s22]] need to account for them. This does not
+involve simplicity and is reported for the coordinator.
+
+*5. A small point in the setting of [[sec:iii-d2-1]].* "Fix γ_(Υ,H) ∈ (0, ϵ_0] and then ... e_Υ ∈ (0, ϵ_1] and
+0 < |γ_Υ| < ϵ_1 as in [[prop:iii-d1-4-1]], so that z ∈ (0, ½]" needs 4ϵ_1³ ≤ ½, which [[prop:iii-d1-4-1]] does not state.
+At an admissible point (AP0) gives z ∈ (0, ¼), so nothing depends on it.

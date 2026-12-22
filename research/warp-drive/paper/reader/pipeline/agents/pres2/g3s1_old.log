@@ -1,0 +1,9 @@
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/gres3.py:396: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4')]), flush=True)
+[s1] chunk 0 (t 0, u -10.0000, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 25 s, a 2 s, phases 198 s, assembly 2 s; 7 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [-0.194, nan, -0.457, -0.81, -0.81]
+[s1] chunk 1 (t 0, u -10.0000, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 26 s, a 2 s, phases 234 s, assembly 2 s; 7 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [-0.317, nan, -0.581, -0.93, -0.93]
+[s1] chunk 2 (t 1, u -9.2796, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 27 s, a 5 s, phases 181 s, assembly 1 s; 7 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [-0.067, nan, -0.33, -0.683, -0.683]
+[s1] chunk 3 (t 1, u -9.2796, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 23 s, a 4 s, phases 196 s, assembly 2 s; 7 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [-0.2, nan, -0.464, -0.813, -0.813]
+[s1] chunk 4 (t 2, u -7.4863, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 25 s, a 1 s, phases 272 s, assembly 3 s; 7 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [0.296, nan, 0.033, -0.32, -0.32]
+[s1] chunk 5 (t 2, u -7.4863, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 45 s, a 3 s, phases 292 s, assembly 3 s; 7 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [0.134, nan, -0.13, -0.478, -0.478]
+[s1] chunk 6 (t 3, u -5.4062, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 48 s, a 5 s, phases 319 s, assembly 2 s; 7 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [0.842, nan, 0.579, 0.226, 0.226]

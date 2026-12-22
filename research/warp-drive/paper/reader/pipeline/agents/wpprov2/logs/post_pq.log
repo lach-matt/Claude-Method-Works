@@ -1,0 +1,71 @@
+2026-12-12T23:01:27Z phase all0 on /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/pilot/pq (wpd 042da6c7)
+2026-12-12T23:01:27Z worker start
+2026-12-12T23:21:11Z worker exit rc 0; next says: DONE
+extra cpl: 1 chunks written, 27.3 CPU-s
+CPURUN rc 0 cpu_user 27.5 cpu_sys 0.2 wall 122.5 maxrss_MB 153
+2026-12-12T23:23:14Z cpl pass 1 rc 0
+extra cpl: 0 chunks written, 0.0 CPU-s
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.0 wall 1.7 maxrss_MB 62
+2026-12-12T23:23:16Z cpl pass 2 rc 0
+cplcheck pq cpl: 1 chunks, 1 cells, 0 problems
+2026-12-12T23:23:17Z cplcheck rc 0
+enabled in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/pilot/pq: l4 {'levels': [0], 'batch': 32, 'N': 6, 'words': 'only4', 'mock': False, 'letters6_md5': '82e9bb8c5ded60f7282f8f649915e53c', 'when': 'done'}, cf None
+2026-12-12T23:23:18Z enable --l4 0 rc 0
+2026-12-12T23:23:18Z worker start
+2026-12-13T00:44:57Z phase cpf2 on /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/pilot/pq (wpd 042da6c7)
+extra cpf2: 1 chunks written, 40.1 CPU-s
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/letters.py
+[vm] prodbg    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/prodbg.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/cpfp.py
+[vm] VmHWM 341628 kB, CPU 40.4 s
+CPURUN rc 0 cpu_user 36.5 cpu_sys 4.0 wall 192.9 maxrss_MB 334
+2026-12-13T00:48:10Z cpf2 pass 1 rc 0
+extra cpf2: 0 chunks written, 0.0 CPU-s
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/eng/letters.py
+[vm] prodbg    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/prodbg.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/cpfmod2gf_p1A/code/cpfp.py
+[vm] VmHWM 58416 kB, CPU 0.3 s
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.0 wall 0.9 maxrss_MB 57
+2026-12-13T00:48:12Z cpf2 pass 2 rc 0
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/pilot/pq", "name": "cpf2", "chunks": 1, "cells": 1, "leaves": 1, "interior": 0, "inf_values_interior": 0, "values": 24, "isotony": 0, "split_sub_boxes": {"1": 1}, "wpd": ["042da6c7cdcf7400e995ce37e05b01c0"], "gf_md5": ["1e5294a6cd539fb42718318bf71e1f88"], "problems": [], "nprob": 0, "cpu_per_cell": [40.125039534, 40.125039534, 40.125039534]}
+2026-12-13T00:48:13Z cpfcheck2 rc 0
+2026-12-13T00:48:13Z phase cpf2 end rc 0
+2026-12-13T00:48:13Z phase ax on /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/pilot/pq (wpd 042da6c7)
+extra ax: 1 chunks written, 0.0 CPU-s
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.0 wall 1.0 maxrss_MB 59
+2026-12-13T00:48:14Z ax pass 1 rc 0
+extra ax: 0 chunks written, 0.0 CPU-s
+CPURUN rc 0 cpu_user 0.2 cpu_sys 0.0 wall 1.0 maxrss_MB 57
+2026-12-13T00:48:15Z ax pass 2 rc 0
+axcheck /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/pilot/pq ax: 1 chunks, 1 cells, 0 problems
+2026-12-13T00:48:16Z axcheck_fix rc 0
+axcheck /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/pilot/pq ax: 1 chunks, 1 cells, 0 problems
+2026-12-13T00:48:16Z axcheck rc 0
+2026-12-13T00:48:16Z phase ax end rc 0
+2026-12-13T00:48:16Z phase checks on /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/pilot/pq (wpd 042da6c7)
+level 0: 1 cells, 1 chunks, 1 complete and consistent
+Lambda_4 records (levels computed: [0]): 1 complete and consistent, 0 pending
+case 1A: over 1 leaf cells meeting D^kappa: K3 <= 4048.17 (L 3791.25, threshold 21332.03), k3^psi <= 5.50314, k3^psi(nu) <= 81.4631
+verify: 0 problems
+2026-12-13T00:48:17Z verify rc 0
+L00: 1 of 1 chunks, 1 of 1 cells, 262.7 CPU-s/cell; still owed at this level 0.0 core-hours
+   Lambda_4: 1 of 1 chunks (computed), 1157.8 CPU-s/cell where computed
+   1A: 1 cells may meet D^kappa, 0 hot under rule 'thr' (0.0 %), largest k3 upper 4048.17
+DONE.json present (rule 'thr'): no hot leaf is left
+2026-12-13T00:48:18Z phase checks end rc 0

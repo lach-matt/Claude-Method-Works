@@ -1,0 +1,107 @@
+entries: 95  distinct keys: 95
+keys defined twice: 0 
+bibliography lines > 121 chars: none
+citation occurrences resolved: 3021  in 2742 lines
+unresolved key-like tokens: 0
+entries never cited in a chapter: 2 ['IEEE19', 'NIST15']
+keys used only inside 98-references.md: []
+suspicious brackets (defined key not in leading position, or in code): 0
+
+per-key use counts (chapters only):
+  Hin26    1112  01-introduction.md 03-theorems.md 29-s10-nash-moser.md 30-s11-myers-perry.md 31-s12-mp-dynamics.md 32-s13-gauge-potential.md 33-s14-constraint-damping.md 34-s15-linearised.md 35-s16-iota-plus.md 36-s17-null-infinity.md 37-s18-augmented.md 38-s19-forward-cone.md 38a-s25a-base-points.md 39-s20-boost.md 40-s21-parameters.md 41-s22-kerr-face.md 42-s23-augmentation.md 43-s24-tame.md 44-s25-base-points.md 45-s26-exterior.md 46-s27-nonlinear.md 61-after-shell.md
+  Hin26c    888  01-introduction.md 20-s01-spectral-bounded.md 21-s02-spectral-high.md 22-s03-spectral-low.md 23-s04-compactified.md 24-s05-dynamics.md 25-s06-regularity.md 26-s07-energy.md 27-s08-iota-normal.md 28-s09-forward.md 29-s10-nash-moser.md 31-s12-mp-dynamics.md 32-s13-gauge-potential.md 33-s14-constraint-damping.md 34-s15-linearised.md 35-s16-iota-plus.md 37-s18-augmented.md 38-s19-forward-cone.md 45-s26-exterior.md
+  Hin26a    156  01-introduction.md 33-s14-constraint-damping.md
+  Hin26d    122  23-s04-compactified.md 27-s08-iota-normal.md 29-s10-nash-moser.md 30-s11-myers-perry.md 33-s14-constraint-damping.md 37-s18-augmented.md 71-explicit-constants.md 95-standard-results.md
+  CD03      100  01-introduction.md 07-data.md 45-s26-exterior.md 47-s28-gluing.md 61-after-shell.md 83-localised-data.md 95-standard-results.md
+  Hin23a     99  01-introduction.md 36-s17-null-infinity.md 45-s26-exterior.md
+  KI03       43  34-s15-linearised.md 48-s29-linear-stability.md 64-rw-gauge.md 95-standard-results.md
+  Mel94      42  20-s01-spectral-bounded.md 21-s02-spectral-high.md 22-s03-spectral-low.md 23-s04-compactified.md 95-standard-results.md
+  HKW18      39  48-s29-linear-stability.md 64-rw-gauge.md 90-scope.md 95-standard-results.md
+  DS23       27  06-uniform-existence.md 07-data.md 46-s27-nonlinear.md 81-class-system.md 87-ten-l5.md 95-standard-results.md
+  DLMF       25  22-s03-spectral-low.md 27-s08-iota-normal.md 32-s13-gauge-potential.md 63-own-data.md 95-standard-results.md
+  BGP        23  27-s08-iota-normal.md 48-s29-linear-stability.md 95-standard-results.md
+  Sbi15      22  62-interior.md 63-own-data.md 95-standard-results.md
+  Hin23e     21  27-s08-iota-normal.md 95-standard-results.md
+  HL18       18  01-introduction.md 02-setting.md 61-after-shell.md 81-class-system.md
+  Rac16      15  07-data.md 83-localised-data.md 95-standard-results.md
+  HL25       13  81-class-system.md 82-vlasov.md
+  Hin17      13  21-s02-spectral-high.md 24-s05-dynamics.md 32-s13-gauge-potential.md 34-s15-linearised.md 38-s19-forward-cone.md 95-standard-results.md
+  CCTW16     12  83-localised-data.md 95-standard-results.md
+  TTS09      12  03-theorems.md 10-bondi.md
+  BW15       11  95-standard-results.md
+  ER08       10  30-s11-myers-perry.md 31-s12-mp-dynamics.md 32-s13-gauge-potential.md 95-standard-results.md
+  Usu26      10  27-s08-iota-normal.md 95-standard-results.md
+  AHW24       9  32-s13-gauge-potential.md 34-s15-linearised.md 37-s18-augmented.md
+  BH17        8  06-uniform-existence.md 09-past-construction.md 81-class-system.md 95-standard-results.md
+  Hin23c      7  24-s05-dynamics.md
+  MP86        7  03-theorems.md 30-s11-myers-perry.md 31-s12-mp-dynamics.md 32-s13-gauge-potential.md 95-standard-results.md
+  Tou23a      7  01-introduction.md 02-setting.md 05-inequalities.md 06-uniform-existence.md 61-after-shell.md
+  AO14        6  06-uniform-existence.md 07-data.md 95-standard-results.md
+  LY22        6  06-uniform-existence.md 83-localised-data.md 95-standard-results.md
+  Tre19       6  87-ten-l5.md 95-standard-results.md
+  CTG23       5  83-localised-data.md 87-ten-l5.md 95-standard-results.md
+  Hin21       5  24-s05-dynamics.md 25-s06-regularity.md
+  Hin25a      5  20-s01-spectral-bounded.md 21-s02-spectral-high.md 35-s16-iota-plus.md
+  LR20        5  01-introduction.md 61-after-shell.md 83-localised-data.md
+  CBCM10      4  02-setting.md 87-ten-l5.md 95-standard-results.md
+  Hol08       4  61-after-shell.md
+  IT20        4  81-class-system.md
+  MM87        4  27-s08-iota-normal.md 95-standard-results.md
+  Poi02       4  83-localised-data.md
+  RS1         4  22-s03-spectral-low.md 35-s16-iota-plus.md 95-standard-results.md
+  Shu92       4  30-s11-myers-perry.md 95-standard-results.md
+  Tou23b      4  01-introduction.md 07-data.md
+  CYDL03      3  64-rw-gauge.md
+  DS41        3  95-standard-results.md
+  GO13        3  07-data.md 95-standard-results.md
+  HV20        3  45-s26-exterior.md
+  Mel93       3  95-standard-results.md
+  SR89        3  29-s10-nash-moser.md 45-s26-exterior.md
+  SY21        3  06-uniform-existence.md 95-standard-results.md
+  See64       3  29-s10-nash-moser.md 95-standard-results.md
+  ABK20       2  35-s16-iota-plus.md 95-standard-results.md
+  AG22        2  07-data.md 95-standard-results.md
+  CP12        2  87-ten-l5.md 95-standard-results.md
+  HL19        2  82-vlasov.md
+  HL21        2  03-theorems.md 10-bondi.md
+  HPS77       2  24-s05-dynamics.md
+  HV15        2  35-s16-iota-plus.md
+  Hin23d      2  27-s08-iota-normal.md
+  Hin24b      2  34-s15-linearised.md
+  Hö90        2  95-standard-results.md
+  Isa68b      2  01-introduction.md 02-setting.md
+  Ren90       2  83-localised-data.md 87-ten-l5.md
+  Tou24       2  80-two-dusts.md 82-vlasov.md
+  Vas18       2  23-s04-compactified.md
+  AB26        1  87-ten-l5.md
+  BVW15       1  35-s16-iota-plus.md
+  Bur89       1  01-introduction.md
+  CLY03b      1  64-rw-gauge.md
+  COM81       1  45-s26-exterior.md
+  DR08        1  64-rw-gauge.md
+  DZ19        1  21-s02-spectral-high.md
+  Dya16       1  21-s02-spectral-high.md
+  HHV21       1  01-introduction.md
+  HL24        1  01-introduction.md
+  HV16        1  21-s02-spectral-high.md
+  HV18b       1  45-s26-exterior.md
+  HV24        1  45-s26-exterior.md
+  Hig87       1  30-s11-myers-perry.md
+  Hin23b      1  34-s15-linearised.md
+  Hin24a      1  29-s10-nash-moser.md
+  Hun19       1  65-harmonic-structure.md
+  IK03        1  61-after-shell.md
+  Isa68a      1  02-setting.md
+  KP88        1  95-standard-results.md
+  Kat75       1  81-class-system.md
+  Lau03       1  95-standard-results.md
+  Maz91       1  95-standard-results.md
+  Mel96       1  30-s11-myers-perry.md
+  Tay11a      1  29-s10-nash-moser.md
+  VZ00        1  21-s02-spectral-high.md
+  Vas13       1  35-s16-iota-plus.md
+  dHUV15      1  23-s04-compactified.md
+  IEEE19      0  
+  NIST15      0  
+
+citations with a locator: 2580  distinct (key, locator): 1880

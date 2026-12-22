@@ -1,0 +1,2 @@
+levelJ_dz2.py|_ZSC_GR|SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1grid,ztgrid,dz2,zfrmax|1 4 -1.1 1e-06|1450
+levelJ_dz2.py|_ZSC_GR|SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375 DZ_PATCH=dz1grid,ztgrid,dz2,zfrmax|2 4 -1.1 3e-06|1450

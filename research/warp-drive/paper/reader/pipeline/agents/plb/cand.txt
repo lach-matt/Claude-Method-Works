@@ -1,0 +1,32 @@
+# F1 intro lines 4-6
+which [[thm:settling]] is proved ([[rem:ec-point-outside]]). This section proves a lower bound for d_acc, and so for
+d_NM and N_NM, and an upper bound for δ, at every point of that set, as explicit functions of the gauge parameter
+z = 4e_Υγ_Υ² and of h = γ_C⁻¹, γ_C being the damping parameter. The proof of [[prop:ec-rounds]] uses the point only through upper bounds
+# F2 block 6 lines 371-372
+of the gauge and damping parameters, and it tends to infinity as z tends to 0 or γ_C to infinity, so that no upper
+bound for d holds on all of that set ([[rem:ec-lb-unbounded]]). Among the inputs
+# F3 block 4 lines 346-348
+bound rises to 3R > 1.2497 × 10²⁴ ([[cor:uc-two-offsets]]). At every point of the set on which [[thm:settling]] is
+proved, d_acc ≥ 3R > 3(1 − 2·10⁻⁵) max(g(z)⁻², (13γ_C/40)²), where z = 4e_Υγ_Υ² is taken at that point and g is the
+function of [[eq:ec-lb-g]], an explicit function of the gauge and damping parameters ([[thm:ec-lb-proved]]). The bound
+(iii) is explicit in the numbers of steps, which
+# F4 block 3 lines 319-320
+[[eq:iv4-0-1]], whose supremum h_* = min(10⁻⁶, h_0, h_tf) is at most 10⁻⁶ whatever the values of h_0 and h_tf, and
+which does not contain h_*, as 𝖧 ⊂ (0, h_*); so h = 10⁻⁶ is not in 𝖧 ([[rem:s14-eps-ind-scope]]). Whether the gauge
+half of the point lies in the proved set is not decided: the parameters γ_Υ and e_Υ are required in [[thm:vi-c-2-1]] to
+# F5 delta clash line 10
+proof uses. Throughout, (v_C, e_C) = (1/2, 1/102400) as in [[eq:iv4-0-1]], and e := e_C; and δ̂, δ̄ denote the bounds
+of [[lem:ec-lb-rounds]] and [[thm:ec-lb-proved]], not the numbers of [[prop:ec-rounds]] and [[def:ec-point]].
+# F6 ch33
+every constant, and this paper does not determine ε_ind(h) for h ∈ 𝖧 beyond 0 < ε_ind(h) ≤ δ_50 and the bound
+ε_ind(h) < 40h/13 of [[lem:ec-lb-ind]], which is the smaller for h ≤ 6.309·10⁻⁹. [[cor:s14-eps-ind-point]] shows that
+the upper bound δ_50 is attained at the end h = 10⁻⁶ of the interval on which ε_ind is
+# F7 majorant line 92-93
+last from f₂ = 2 + 10e + O(h). For 0 ≤ ξ ≤ 40/13 and 0 < e < 10⁻⁵, each p_j is bounded by the sum of the moduli of its
+terms, each coefficient taken at its largest modulus for 0 ≤ e ≤ 10⁻⁵ and each power of ξ at ξ = 40/13:
+# F8 line 236-237
+which (C4) gives ([[prop:iii-f1-2-3]] (f)); not (G) beyond ε_K < ε_Υ, nor (G⁺), (Ex1)–(Ex4) or (A_J); and not the data
+classes (rows d1–d2), the parameter set ℬ_* (rows b1–b4) or the smallness of row n1. So the bound
+# F9 line 240-241
+conditions listed. At the computational point it gives d_acc > 3(1 − 2·10⁻⁵)g(4·10⁻⁶)⁻² > 1.4032·10²⁰, which implies
+the bound 1.403 × 10²⁰ of [[thm:loss-d]] (ii).

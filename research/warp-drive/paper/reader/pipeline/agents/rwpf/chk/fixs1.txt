@@ -1,0 +1,3 @@
+and the rerun at (1, D*) with the case's 𝔰_♭ (`S/rwpf/code_fix`, six levels, 1,000 nodes) returns the same W to every
+digit in all six readings, while C_P⁰ rises by 6.07·10⁻⁴ decades in every query cell, so the C_P⁰ row of §4.3a's node
+table moves by +0.0006 and the entry's median by +0.0004 (§5).

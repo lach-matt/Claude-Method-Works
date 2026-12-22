@@ -1,0 +1,100 @@
+You are WP-GF, a diagnostician and builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya
+Black Holes as High-Frequency Limits of Vacuum Spacetimes". The jets pass p1A (the K₃ cover of case (1, D_A) on the
+production background, with couplings and the four 𝒢^Φ elements at μ = 1) has been running since 04:41 UTC on
+2026-12-12 with two workers. Three of its four 𝒢^Φ elements have failed and been given up, and one level-0 chunk has
+failed cells. Your job is to find why, build a proved fix, and hand the coordinator an exact plan to complete p1A with
+it, ready for a reader.
+
+What is known (read the logs yourself; do not take this as complete):
+- 𝒢^Φ element (1, 1) finished at 08:54 UTC: 1,296 cells, G^ρ ≤ 10.5557, 15,005 CPU-s.
+- Element (1, 2) failed at 09:11 UTC on its 9th batch of 162 (8 cells a batch), element (2, 1) at 11:34 on its 63rd,
+  element (2, 2) at 12:03 on its 5th; each was retried from its checkpoint five times, failed the same way each time, and
+  was given up with its claim kept (worker.sh's GPHI branch). The error, in every case: phic.Side → che.Chart.__init__ →
+  `iR2 = Rsq.recip()` → bjet.recip → tmk.recip: `AssertionError: TMK recip: range contains 0`, preceded by
+  `RuntimeWarning: overflow encountered in exp` at tmk.py:436 (`fmax = rup(np.exp(hi) / math.factorial(K + 1), 10)`).
+- Level-0 chunk L00/c00032 wrote 8 failed cells of 32 (57.67 CPU-s per cell against about 20 elsewhere). wpd.py's
+  letters_cells halves a failing list and gives a failing single cell +inf, which makes it hot so that its children are
+  computed. The per-cell messages did not reach the worker logs.
+- Consequence: cmd_next answers DONE only when DONE.json exists AND every 𝒢^Φ element is complete, so with three
+  elements given up and their claims kept the workers would never exit after the letters finish (they would answer WAIT
+  forever), and `wpd.py verify` would count three missing elements. The agreed order after DONE.json (the coupling addq,
+  WP-L4's install, the ℱ addq; notes/reviews/R-WP-L4.md §9, notes/reviews/R-WP-Z.md, notes/reviews/R-WP-CPF.md §2)
+  starts "when both workers exit at DONE.json", so this blocks all of it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 14dbd620. Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpgf/ only.
+
+WHAT YOU READ:
+- The code the workers run, read only: S/wpdp/wpd.py (1477e3e6; cmd_gphi, cmd_next, cmd_work, letters_cells, verify),
+  S/wpdp/run/worker.sh and wpd_run.sh, S/wpdp/code/prodbg.py (gphi_element_prod), S/wpdp/code/phic.py (gphi_cells,
+  Side), S/wpdp/code/eng/che.py (Chart), eng/bjet.py, eng/tmk.py, eng/letters.py and the rest as needed.
+- The reports and reviews behind that code: notes/reports/PHI-C.md, PHI-G.md, PHI-F.md with notes/reviews/R-PHI-C.md,
+  R-PHI-G.md, R-PHI-F.md, R-PHI-F-addendum.md; notes/reports/WP-D.md and notes/reviews/R-WP-D.md; notes/reports/SLAB-G.md
+  as needed. Whatever those say about where the chart is valid, which cells 𝒢^Φ covers, and what the element grid is.
+- The run, read only: S/wpdp/runs/p1A/ — workers/w0.log and w1.log, launcher.log, chunks.log, config.json, the
+  checkpoints gphi/el_*.json, store/L00/c00032.npz (find the 8 failed cells: their letters are +inf), levels/L00.npz,
+  case_cache.npz. You may list these and read them from your own scripts (np.load, json.load), but NEVER run wpd.py,
+  worker.sh, wpd_run.sh or any other program of the run against S/wpdp/runs/p1A, never take or release a claim there,
+  and never write anything under S/wpdp/. To exercise the code, copy what you need into S/wpgf/ (a copy of the code
+  tree, a pilot store made by the code's own init on your copy, or the failing cells loaded by your own script) and work
+  there.
+- WP-L4's fixed patch (S/rwpl4/code_fix/wpd.py.diff, giving wpd.py c0bb1c5a) is to be installed on p1A after DONE.json:
+  your fix must be compatible with it, or say exactly how the two combine.
+
+DO:
+1. Diagnose each failure: for each given-up element, the failing batch and the single cell(s) inside it that fail
+   (halve the batch in your own process); the values at the failure (the TMK range of R², where the exp overflow comes
+   from, which input's range blows up); and whether the true R² on that cell is bounded away from zero (FLOAT sampling
+   at many points, plus an interval argument) — that is, whether this is overestimation by the Taylor-model arithmetic
+   at that cell size, or a genuine zero or singularity of the chart on the cell. Where the failing cells sit in (t, σ, x)
+   and in (u, v), and what they have in common.
+2. The same for the 8 failed letter cells of c00032: which cells, the error, the same question, and whether their
+   level-1 children (and grandchildren, if needed) succeed. If they fail at every level down to level 5, say so: p1A
+   would then write DONE.json at maxlev with hot leaves.
+3. Build the fix that the diagnosis supports, every bound still proved: for example, for 𝒢^Φ the same halving the
+   letters have and, for a failing single cell, a split of that cell into sub-cells that cover it with outward-rounded
+   endpoints, G^ρ over the cell the largest over its sub-cells, down to a stated depth, with the element written only if
+   every cell is enclosed (no +inf may stand for a 𝒢^Φ cell unless you show what that does downstream); or a change in
+   the Taylor-model arithmetic itself (range splitting in exp or recip). Prove in your report that the fix is valid at
+   every point of every cell. The fix must not change any value where nothing failed: show that on a sample of element
+   (1, 1)'s batches and of finished L00 chunks, the fixed code reproduces the stored values exactly.
+4. Test: the failing batches of (1, 2), (2, 1) and (2, 2) under the fix, and the failed cells of c00032, in your copy,
+   with the store's own checks; a selftest with a negative control for every claim (the cover of a split cell, the
+   largest-over-sub-cells rule, no change where nothing failed, the refusal of an incomplete element). Cost per failing
+   cell, and the estimated cost to complete the three elements from their checkpoints.
+5. The plan for p1A, for the coordinator to carry out (you carry out none of it): where the fixed code lives (a separate
+   tree; the workers start a new Python process for every chunk and import S/wpdp/code each time, so S/wpdp/ must not be
+   edited while they run); how to complete each element from its checkpoint into the run's store/gphi/ with the fixed
+   code without disturbing the workers, and when (beside the workers now, or once the letters reach DONE.json and the
+   workers wait); what to do with the three kept claims so that no worker retries an element with the old code; what
+   `wpd.py verify` and the status script will then say (does anything bind a code md5?); how the workers then exit; and
+   how this fits the order after DONE.json (the coupling addq, WP-L4's install and resume, the ℱ addq). Exact command
+   lines, each with its check.
+
+HAND OVER a report at S/reader/reports/WP-GF.md in the scratchpad (not in the repository; if that write is refused,
+put the whole report in your hand-back text): the diagnosis with numbers, the fix with its proof, the tests, the costs,
+the plan for p1A with command lines, and what is left. Label every figure PROVED (with the inputs it is proved about),
+computed, FLOAT or estimated.
+
+RULES.
+- Edit no repository file and commit nothing: everything you write goes under S/wpgf/, and the report to
+  S/reader/reports/WP-GF.md. Do not write into the repository's notes/. Never write in the repository root. Do not read
+  method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub.
+- Every other agent's directory is read only (S/wpdp/ above all, S/wpd/, S/wpcpf/, S/wpcpf2/, S/rwpcpf2/, S/cpfmod_p1A/,
+  S/cplmod_p1A/, S/wpz/, S/rwpz/, S/wpl4/, S/rwpl4/, S/wpax/, S/phic/ or wherever PHI-C, PHI-G and PHI-F worked, S/bsolv/
+  and the rest). Never signal a process you did not start: never touch the reference rerun (PID 14955, solver_qd_fix),
+  the jets pass's workers (worker.sh PIDs 15694 and 15696 and their children), or the jobs of WP-AX and WP-CPF2, two
+  builders running beside you.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. The machine is loaded, so your jobs run slowly: keep them small (single cells, single batches).
+  Costs in CPU-seconds. Free disk is about 5 GB and the long runs need it: keep your files under 300 MB.
+- Keep notes in S/wpgf/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with a short summary: the cause of each failure (overestimation or a true
+zero), the fix and how it is proved, the tests, the cost to complete the three elements, whether c00032's cells recover
+at finer levels, the plan for p1A in brief, what is left, and the report's path and md5.

@@ -1,0 +1,4 @@
+chapters/71-explicit-constants.md:3239  [wrapped line starts with a Markdown marker]  |L| ≥ r|P′(c)| − |P(c)| > Mr²/2. By Rouché's theorem P and L have the same number of roots in the open disc, c
+chapters/71-explicit-constants.md:3241  [wrapped line starts with a Markdown marker]  |w| ≤ |Re w| + |Im w| and |w| ≥ max(|Re w|, |Im w|). ∎
+chapters/96-tables.md:1567  [wrapped line starts with a Markdown marker]  |ι − (a + ib)| < 10⁻²¹, and its real part in (a − 10⁻²¹, a + 10⁻²¹). The columns p, q and m hold for it and fo
+chapters: 62 file(s), 4675 label(s) defined, 3 hit(s)

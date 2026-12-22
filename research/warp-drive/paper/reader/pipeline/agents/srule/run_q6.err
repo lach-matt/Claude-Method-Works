@@ -1,0 +1,2 @@
+cell: nA 17 nB 25 NX 81 nodes 34425, fx limbs 6 (B = 320 bits)
+reference solve_cell: 114.2 s, outer 8, inner sweeps 198, last 3.28e-63

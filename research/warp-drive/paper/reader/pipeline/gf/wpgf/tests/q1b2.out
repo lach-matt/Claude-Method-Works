@@ -1,0 +1,44 @@
+== selftest 15:11:57
+ok   A source identity of cell_jets_gf (minus # GF lines) with prodbg.cell_jets 67 lines
+ok   neg: A a one-token mutation of the original is detected                
+ok   A prodbg is the pinned copy                                            
+FAIL B phi_const: 1 on s >= 1, 0 on s <= 0, nan across [0, 1]               [nan, 1.0, 0.0, nan, nan, nan, nan]
+ok   B phi_jet returns an exact constant (rad 0) exactly where phi_const is not nan, of that value [False, True, True, False, False, False, False]
+ok   neg: B a hull straddling 1 by 1e-12 is not called constant             
+ok   C chi_1 = 1 - Phi_1 is zero where Phi_1 == 1, not where Phi_1 == 0 or unknown (n = 2) 
+ok   C chi_2 = Phi_1 is zero where Phi_1 == 0 (n = 2)                       
+ok   C chi_2 = Phi_1 - Phi_2 (n = 3): zero where both are the same constant 
+ok   C no strip (n = 1): never zero                                         
+ok   neg: C nan == nan is never taken as equal constants                    
+ok   D split8: 8 sub-boxes inside the cell, meeting at one float per axis, every sampled point covered 
+ok   neg: D a split with a one-ulp gap is detected                          
+FAIL D split8 of a one-ulp interval still covers it                         
+ok   E merge_max: each word and Gw, Gmax are the largest over sub-cells     
+ok   E a NaN sub-cell bound makes the cell +inf                             
+ok   neg: E a min-over-sub-cells merge is below a sub-cell bound            
+ok   F identity where nothing fails (bit for bit)                           
+ok   F a refused cell is split once and bounded by the largest over its 8 sub-cells [8, 4, 2, 1, 1, 1]
+ok   F the split bound is at least each sub-cell bound (never below)        
+ok   neg: F a cell refused at every depth raises Refused (no bound returned) 
+ok   neg: F depth 0: a refused cell is refused, not split                   
+ok   neg: F a NaN bound is not taken as finite (the stand-in always NaNs: refused) 
+ok   neg: G an element with 5 of 162 batches is refused                     
+ok   G the same element completed is writable                               
+ok   neg: G a missing batch the engine refuses: gphi_element_prod raises, nothing to write 
+ok   neg: G a non-finite element is refused                                 
+ok   I seeded = the original batches with no residue cell, copied unchanged seeded [0], superseded {'1': 0.3273508068228534, '2': 0.30814633787912554, '3': 0.288782866321795, '4': 0.27086957183327226, '5': 0.25552825960987713, '6': 0.29807641739885393, '7': 674.3340070818844}
+ok   neg: I a residue batch is never seeded                                 
+ok   I mode 'keep': every finished original batch except the redo list, copied unchanged seeded [0, 1, 2, 3, 4, 5, 6]
+ok   neg: J a second writer while the first lives is refused                
+ok   J a lock left by a dead process is taken over                          
+ok   H no residue weight, (1,1) batch 0: fixed jets == original jets, bit for bit 
+ok   H no residue weight, (1,1) batch 80: fixed jets == original jets, bit for bit 
+ok   H no residue weight, (1,2) batch 0 (v-strip): fixed jets == original jets, bit for bit 
+ok   H on a residue cell ((1,2) cell 128) the centre coefficients agree bit for bit 
+ok   H on that cell every radius of the fixed jets is <= the original's     
+ok   neg: H on that cell the fixed jets differ from the original (radii)    
+ok   H on that cell the largest field radius shrinks                        original 5.18e+03, fixed 3.26e-05
+selftest_gf: 39 checks, 2 failed, 44.7 CPU-s
+== end 15:13:28
+
+[run.sh] rc 0 cpu 44.8 s wall 91 s maxrss 255 MB

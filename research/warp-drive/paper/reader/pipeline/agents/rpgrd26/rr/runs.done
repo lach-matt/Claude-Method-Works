@@ -1,0 +1,6 @@
+17:32:28 started 2 6 -2.0 q_dDK 3e-05 _LU (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 SK_ULO=0.11181) levelK df5cb01d
+17:32:28 pid 15107 2 6 -2.0 q_dDK_LU
+17:35:59 end 2 6 -2.0 q_dDK_LU rc 1 peakRSS_MB 1052
+17:36:29 started 2 6 -2.0 q_dDK 3e-05 _LU (SH_ROT=1 SH_CSTAR=0.375 SK_JNT=1 SK_ULO=0.11181) levelK df5cb01d ceq 4e52c6af
+17:36:29 pid 15905 2 6 -2.0 q_dDK_LU
+17:50:22 end 2 6 -2.0 q_dDK_LU rc 0 peakRSS_MB 1052

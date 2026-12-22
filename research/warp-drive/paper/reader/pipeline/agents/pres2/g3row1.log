@@ -1,0 +1,4 @@
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/gres3.py:399: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4')]), flush=True)
+[s1] chunk 0 (t 0, u -2.0000, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 45 s, a 6 s, phases 388 s, assembly 4 s; 7 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [2.498, nan, 2.236, 1.886, 1.886]
+[s1] chunk 1 (t 0, u -2.0000, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 52 s, a 6 s, phases 344 s, assembly 3 s; 7 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [2.129, nan, 1.858, 1.529, 1.529]

@@ -1,0 +1,49 @@
+start 2026-12-13T04:47:26Z avail 9807MB cwd /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/code: python3 cinf.py store /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/out/in/wscan_p70_auto_cells.npz /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/out/cinf_p70_auto_repro
+{
+ "s_rho": 29179994230.798504,
+ "s_rho_log": 24.096749182330218,
+ "s_rho_over_stub": 7.101240732992542,
+ "n_cells": 1740,
+ "finite": 1740,
+ "T_nu": 6.078222484422963,
+ "k2z": 9.197631540248933,
+ "x_z": 0.2,
+ "s1": 0.00011636501258745998,
+ "C1rho_max": 257.76731738960865,
+ "k1_range": [
+  1.842786512442078,
+  6.393609853489467
+ ],
+ "lead_k1_term": 1.0,
+ "s_rho_at": {
+  "box": [
+   [
+    -0.09969055652618408,
+    -0.08443105220794678
+   ],
+   [
+    0.1875,
+    0.21875
+   ],
+   [
+    -0.0625,
+    -0.03125
+   ]
+  ],
+  "C1rho": 152.32945991835834,
+  "k1": 6.297236874005308,
+  "Kr": 1.5587437697919686,
+  "CrL2": 0.0013482822323206381,
+  "I": 60787.25041565838
+ },
+ "labels": {
+  "s1": "FLOAT: the dump's k_s1",
+  "x^z": "FLOAT: the evaluator's design x (k_xl)",
+  "fx": "FLOAT: 1/(1 - x^psi_q), the dump x_fx (as F)",
+  "q1": "FLOAT: max over the dump nodes (w_q1); the store holds no q1 (87:4486)",
+  "R^3": "FLOAT: max over the dump nodes (w_R)^3; PORT-B keeps no upper end of R",
+  "zp, r_sharp": "the provider table (supbb proved bounds), from the cells file"
+ }
+}
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.1 wall 1.8 maxrss_MB 112
+end 2026-12-13T04:47:28Z rc 0

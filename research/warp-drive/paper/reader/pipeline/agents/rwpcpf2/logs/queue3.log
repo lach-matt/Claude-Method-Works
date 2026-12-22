@@ -1,0 +1,31 @@
+2026-12-12T11:46:30Z start (11757 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/wpdp4/wpd.py enable /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xe --l4 0
+enabled in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xe: l4 {'levels': [0], 'batch': 32, 'N': 6, 'words': 'only4', 'mock': False, 'letters6_md5': '82e9bb8c5ded60f7282f8f649915e53c', 'when': 'done'}, cf None
+2026-12-12T11:46:31Z end rc=0
+2026-12-12T11:46:31Z enable rc=0
+True True ['cpl', 'cplb', 'cplc']
+2026-12-12T11:46:31Z start (11729 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/wpdp4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xe cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+extra cpf: 3 chunks written, 33.9 CPU-s
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/letters.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfp.py
+[vm] VmHWM 397948 kB, CPU 34.1 s
+2026-12-12T11:48:07Z end rc=0
+2026-12-12T11:48:07Z addq after enable rc=0
+after addq: l4 kept True wpl4 kept True ['cpf', 'cpl', 'cplb', 'cplc']
+v1 against patched wpd.py with l4 enabled: 51 arrays compared, 0 differ
+2026-12-12T11:48:07Z start (12139 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/tB2
+level 0: 720 cells, 360 chunks, 1 complete and consistent
+gphi element (2,1): not written
+360 chunk files or gphi elements not written: the summary below is over what is written
+case 1A: over 2 leaf cells meeting D^kappa: K3 <= 4048.17 (L 3791.25, threshold 21332.03), k3^psi <= 5.50314, k3^psi(nu) <= 81.4631  [run not finished: partial]
+verify: 0 problems
+2026-12-12T11:48:09Z end rc=0
+2026-12-12T11:48:09Z verify tB2 rc=0
+2026-12-12T11:48:09Z queue3 done

@@ -1,0 +1,16 @@
+eq:iv5-2-a	G-SWEEP fix P-G24b	commutants of [Hin26a, §5.2.2–5.2.5], common form	a = w^-1 phi_1...phi_m chi_0(X|zeta|); cut-off conventions with smooth (+-chi chi')^(1/2), existence by an explicit formula
+lem:iv5-2-symbols	G-SWEEP fix P-G24b	[Hin26a] (5.39)-(5.43), (5.54), (5.57), (5.60), (B.38): the symbol decompositions	Leibniz identity for aH_(-l+j)a -+ Sa^2 of a product commutant; replaces "the b_0, b_R, e and f of [Hin26a]"
+eq:iv5-2-leibniz	G-SWEEP fix P-G24b	[Hin26a] (5.39)-(5.43)	the identity and the definition of f
+eq:iv5-2-iter	G-SWEEP fix P-G24b	[Hin26a] (5.47)-(5.48)	the estimate before the h^(1/2) iteration; text T41 (variant for the current text; a variant after P-G1 C33-11 is given)
+eq:iv5-2-adj	G-SWEEP fix P-G24b	[Hin26a] (5.49)-(5.50)	the adjoint pairing for L_h*, used in prop:iv5-2-1 (2), prop:iv5-5-2 (2), prop:iv5-5-3 (2)
+lem:iv5-6-transport	G-SWEEP fix P-G24b	[Hin26a] (5.77), the fundamental theorem of calculus for L_h, as an identity	A = -1/2 l<nabla> + N; integrated identity for 2B(Aw, w) with boundary terms; |N|, |S| = O(r^-2)
+eq:iv5-6-transport	G-SWEEP fix P-G24b	[Hin26a] (5.77)	the integrated transport identity
+lem:iv5-6-core	G-SWEEP fix P-G24b	[Hin26a] (5.70)-(5.78), the energy argument of Proposition 5.16	energy estimate for h^2 box + 2hA + hY from eq:iv5-6-energy and eq:iv5-6-transport, with good and bad boundary pieces; explicit lambda_*, C_*
+eq:iv5-6-core	G-SWEEP fix P-G24b	[Hin26a] (5.74), (5.76), (5.78)	the conclusion of lem:iv5-6-core
+eq:iv5-6-core-1	G-SWEEP fix P-G24b	[Hin26a] (5.74)-(5.76)	the energy step
+eq:iv5-6-core-2	G-SWEEP fix P-G24b	[Hin26a] (5.77)-(5.78)	the transport step
+eq:iv6-1-3	G-SWEEP fix P-G24b	[Hin26a] (B.28)	the dual estimate, displayed
+eq:iv6-1-4	G-SWEEP fix P-G24b	[Hin26a] (B.19)-(B.20), p. 89	the estimate with error term in H^(-M,(-M,-M)), by the boundary-face pieces of ch. 20 and the proof of thm:i-c-4-3
+eq:iv6-2-e1	G-SWEEP fix P-G24b	[Hin26a] (B.34)	energy estimate near X_0 on M, forward
+eq:iv6-2-e2	G-SWEEP fix P-G24b	[Hin26a] (B.35)	energy estimate near X_0 on M, adjoint
+eq:iv6-2-ap	G-SWEEP fix P-G24b	[Hin26a] (B.41)	the a priori estimate of thm:iv6-2-1 at Sobolev order 1

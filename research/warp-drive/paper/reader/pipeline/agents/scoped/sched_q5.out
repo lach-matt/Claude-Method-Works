@@ -1,0 +1,7 @@
+09:37:18 started 2 4 -2.0 D 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+09:45:02 started 2 6 -2.0 p_k3DK 0.0001,3e-05,1e-05 G0V_NWD=0.5 G0V_SUF=_w5
+09:53:24 started 1 6 -1.1 p_k3DK 3e-06,1e-06,3e-07 G0V_NWD=0.5 G0V_SUF=_w5
+10:09:26 started 2 4 -1.1 D 3e-05,1e-05,3e-06,1e-06 G0V_NWD=0.5 G0V_SUF=_w5
+10:26:33 started 1 6 -2.0 K 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+10:34:32 started 1 4 -2.0 H 3e-05,1e-05,3e-06 G0V_NWD=0.5 G0V_SUF=_w5
+10:42:12 q5.txt done

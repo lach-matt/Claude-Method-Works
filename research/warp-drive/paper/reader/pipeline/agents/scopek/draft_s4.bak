@@ -1,0 +1,30 @@
+## 4. Obstructions and caveats
+
+- **The grid.** Every face supremum in the records is a maximum over the evaluator's nodes, as in every round. SK_YT's
+  test and P10's lower bound use the same nodes and the same exact functions (|∂_γ|², (∂_γ^1)², 𝔳₀⁶ R⁻³), so they
+  certify on the grid exactly as the writer's records do, no more.
+- **One μ.** Every gain is at the writer's optimal μ for its case; with μ free it can only be larger.
+- **P changes a definition the review leaned on.** R-P-GRD25 m1 restricts the carry-over of lem:tl5-hfxi-theta (d) at
+  level four to an admissible choice. With "admissible in products" the restriction reads the same, since 𝔛^Ω_(1,t)
+  carries none of 𝔰₁, 𝔵^z, 𝔵^ψ, so its forms with Ξ are itself; but the sentence at 87:11407–11408 must be rewritten with
+  the products, and the reviewer will want the comparison of (d) through the constants with index Π re-read with it.
+- **P's 𝔜 half is certified by a measurement, not by the text.** P10 shows the condition 𝔜_(o_t,t) ≤ 𝔜_(∘,t) holds in the
+  text's forms with 0.048 decade to spare at the writer's optimum and 0.371 at K's (s1; [[P10s2b]]). A writer who adopts
+  P should carry P10 (or its stronger form with the dropped terms restored) as a check of each run; a run in which the
+  margin turned negative would be admissible only in the evaluator's forms, as round 25's were.
+- **X rests on a clause read from a proof.** The split |Ψ|² = 𝔨₀^j P₀, |D̂Ψ|² ≤ 𝔨₂′ P₁, P₀ + P₁ ≤ e_o + κ′ e_i is in the
+  proof of lem:tl5-hfj-face (a) (87:9172–9174), not its statement; it must be promoted to the statement. The second fact,
+  that the remainders R′_(J,B) of μ² X₁ are zeroth order, is stated at 87:7171–7173 (lem:tl5-hfu-mixed) for the same remainders. The words of
+  𝒟_g and 𝒵_g must be checked to lie in ε_g's set with their weights, each word counted once; I checked the lengths
+  (JB of length 2 to 4, σB of 2 to 3, ε_g over |C| ≤ 4) but not the weights 𝔬_C line by line.
+- **SK_YT reads 𝔲_M back from the old 𝔜′.** The program does not store 𝔲_M; P5 recovers it per face from the old part with
+  ϱ. It comes out on the evaluator's own grid of weights to 10⁻¹² (§2.6), but a writer should pass 𝔲_M explicitly.
+- **J is exact, so it is the last of 𝔨_dir.** It is attained by a frame on every node; any further fall of C₁'s transport
+  term needs a different form of the transport, not a sharper constant.
+- **U touches fourteen statements** (§3), all of them a range or a citation of it. Containment is not at issue (the
+  theorems hold for every υ in the range and the rule chooses), but the edit is wide for a gain at one case.
+- **The C_S levers are dead at both levels.** Θ measured 0.0000, D [[D1c]]; the per-class way can only lower C_S, which
+  enters no lead entry by more than 2 × 10⁻⁴ (𝔨_rec) or through an elasticity of about 0.004 (𝔐^(2), R-P-GRD25 n2).
+- **The deduced figures** (§2.5) read the supremum point and are upper figures for the fall of their entry.
+- **Appendix C.** Every gain above changes the level-four figures that Appendix C pins. I did not work on Appendix C;
+  A-APPC3 is re-pinning it, and a round 26 that adopts P or X would hand it new targets.

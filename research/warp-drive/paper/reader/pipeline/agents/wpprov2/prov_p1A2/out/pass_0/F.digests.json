@@ -1,0 +1,20 @@
+{
+ "before": {
+  "schema": "WPPROV-DIGEST/1",
+  "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/p1Acopy",
+  "digest": "d37aefc588d0a01992fb0be1db99af5d72ba398e3b840e62e1647de1c78c996e",
+  "n_files": 32,
+  "incomplete": []
+ },
+ "after": {
+  "schema": "WPPROV-DIGEST/1",
+  "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/p1Acopy",
+  "digest": "d37aefc588d0a01992fb0be1db99af5d72ba398e3b840e62e1647de1c78c996e",
+  "n_files": 32,
+  "incomplete": []
+ },
+ "output": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/out/pass_0/F/wpfrun_s1_A.json",
+ "rc": 0,
+ "output_sha256": "973cad75b7ce4b638b014d90be8bffc94452e9559f2669d5b5bd1c01c578ef40",
+ "moved": false
+}

@@ -1,0 +1,1174 @@
+                                                                                                                                        1
+
+
+
+                                       A master equation for gravitational perturbations of maximally
+                                                symmetric black holes in higher dimensions
+
+                                                          Hideo Kodama1,∗) and Akihiro Ishibashi2,∗∗)
+                                                   1 Yukawa Institute for Theoretical Physics, Kyoto University
+
+                                                                        Kyoto 606-8502, Japan
+arXiv:hep-th/0305147v3 30 Sep 2003
+
+
+
+
+                                          2 D.A.M.T.P., Centre for Mathematical Sciences, University of Cambridge
+
+                                                    Wilberforce Road, Cambridge CB3 0WA, United Kingdom
+
+                                            We show that in four or more spacetime dimensions, the Einstein equations for gravita-
+                                        tional perturbations of maximally symmetric vacuum black holes can be reduced to a single
+                                        second-order wave equation in a two-dimensional static spacetime, irrespective of the mode
+                                        of perturbations. Our starting point is the gauge-invariant formalism for perturbations in
+                                        an arbitrary number of dimensions developed by the present authors, and the variable for
+                                        the final second-order master equation is given by a simple combination of gauge-invariant
+                                        variables in this formalism. Our formulation applies to the case of non-vanishing as well as
+                                        vanishing cosmological constant Λ. The sign of the sectional curvature K of each spatial
+                                        section of equipotential surfaces is also kept general. In the four-dimensional Schwarzschild
+                                        background with Λ = 0 and K = 1, the master equation for a scalar perturbation is identical
+                                        to the Zerilli equation for the polar mode and the master equation for a vector perturba-
+                                        tion is identical to the Regge-Wheeler equation for the axial mode. Furthermore, in the
+                                        four-dimensional Schwarzschild-anti-de Sitter background with Λ < 0 and K = 0, 1, our
+                                        equation coincides with those recently derived by Cardoso and Lemos. As a simple appli-
+                                        cation, we prove the perturbative stability and uniqueness of four-dimensional non-extremal
+                                        spherically symmetric black holes for any Λ. We also point out that there exists no simple
+                                        relation between scalar-type and vector-type perturbations in higher dimensions, unlike in
+                                        four dimension. Although in the present paper we treat only the case in which the hori-
+                                        zon geometry is maximally symmetric, the final master equations are valid even when the
+                                        horizon geometry is described by a generic Einstein manifold, if we employ an appropriate
+                                        reinterpretation of the curvature K and the eigenvalues for harmonic tensors.
+
+
+                                                                          §1.   Introduction
+
+                                          Perturbative analyses of four-dimensional black hole spacetimes have provided
+                                     useful tools for the investigation of astrophysical problems, such as gravitational wave
+                                     emission from gravitational collapse and black holes,1), 2), 3) as well as for the investi-
+                                     gation of more fundamental problems, such as the stability and uniqueness of black
+                                     holes.1), 4), 5), 6) In these analyses, a key role is played by the fact that the Einstein
+                                     equations for perturbations can be reduced to a second-order ordinary differential
+                                     equation (ODE) of the self-adjoint type through harmonic expansion. Such a master
+                                     equation in the Schwarzschild background was first derived by Regge and Wheeler
+                                     for the axial mode,7), 8) and subsequently by Zerilli for the polar mode.9), 10) Later,
+                                     the formulation was further extended to the Kerr background by Teukolsky.11), 12)
+                                     Recently, it was also extended to the Schwarzschild-de Sitter and Schwarzschild-
+
+                                        ∗)
+                                             E-mail: kodama@yukawa.kyoto-u.ac.jp
+                                       ∗∗)
+                                             E-mail: A.Ishibashi@damtp.cam.ac.uk
+
+                                                                                              typeset using P T P TEX.cls hVer.0.89i
+2
+
+anti-de Sitter backgrounds by Cardoso and Lemos13), 14) and utilised to determine
+the frequencies and the behaviour of quasi-normal modes.15), 16), 17), 18), 19)
+    Judging from this experience in the four-dimensional case, it is expected that an
+extension of the formalism to higher dimensions would be quite useful for the inves-
+tigation of fundamental problems as well as phenomenological problems in higher-
+dimensional gravity theories, which are currently subjects of intensive research. In
+particular, such an extension will provide an exact basic equation for the quasi-
+normal mode analysis of higher-dimensional black holes20), 21), 17) motivated by the
+AdS/CFT issue.22)
+    Such extensions already exist in some limited cases. For example, the present
+authors developed a gauge-invariant formalism for perturbations in spacetimes of
+arbitrary dimension greater than three in a previous paper23) (which is referred to
+as KIS2000 in the present paper) by extending the formulation presented in Refs.
+24) and 25). There, assuming that the background spacetime of dimension n + m
+possesses a spatial isometry group Gn that is isomorphic to the isometry group
+of an n-dimensional space Kn with constant sectional curvature K, we expanded
+perturbation variables in terms of harmonic tensors on Kn and expressed the per-
+turbed Einstein equations as a set of equations for gauge-invariant variables in the
+m-dimensional orbit space constructed from the expansion coefficients. In this for-
+malism, the gauge-invariant variables are grouped into three types, the tensor type,
+vector type, and scalar type, according to the type of harmonic tensors used to
+expand the perturbation variables. Each of these types of variables obeys an in-
+dependent closed set of equations. In particular, we showed that in the case that
+m = 2 and the background spacetime satisfies the vacuum Einstein equations, the
+perturbed Einstein equations for both a vector perturbation and a tensor perturba-
+tion reduce to a single second-order wave equation—which is called a master equation
+in the present paper—in the two-dimensional orbit spacetime spanned by the time
+and radial coordinates.∗) This result is independent of the sign of K and holds for
+both vanishing and non-vanishing cosmological constant Λ.
+    For a four-dimensional Schwarzschild black hole background, a vector perturba-
+tion corresponds to the axial (odd) mode, and the master variable and the master
+equation presented in KIS2000 correspond directly to the Regge-Wheeler variable
+and the Regge-Wheeler equation, respectively. Hence, we already have an extension
+to higher dimensions of the Regge-Wheeler formalism for the axial mode. However,
+such an extension for a scalar perturbation, i.e., an extension to higher dimensions of
+the Zerilli formalism for the polar (even) mode in four dimensions, has not yet been
+obtained, although simple master equations have been derived for a scalar perturba-
+tion in constant curvature spacetimes using various methods.26), 27), 23), 28), 29), 30), 31), 32), 33)
+    The main purpose of the present paper is to construct such an extension of the
+Zerilli formalism to spacetimes of arbitrary dimension greater than three. To be
+precise, we show that under the assumption of the Gn symmetry of the background
+    ∗)
+      The master equations for these types of perturbations were first derived by Mukohyama in
+Ref. 29) for the case of a maximally symmetric background. In KIS2000, it was shown that the
+same equations hold without the assumption of maximal symmetry if the background possesses Gn
+symmetry.
+                                                                                       3
+
+spacetime, the gauge-invariant vacuum Einstein equations given in KIS2000 for a
+scalar perturbation in a system of greater than three dimensions can be reduced to
+a single second-order wave equation in the two-dimensional orbit space for a master
+variable Φ consisting of a simple combination of the gauge-invariant variables. This
+equation is identical to the Zerilli equation for the polar mode in the four-dimensional
+Schwarzschild background. By the generalised Birkhoff theorem, the symmetry as-
+sumption requires the background spacetime to be static, and its metric is uniquely
+determined by the normalized curvature K of symmetry orbits, the cosmological
+constant Λ, and a parameter M representing the black hole mass, provided that the
+spacetime is not of the Nariai type,34) which is assumed in the present paper. In
+order to allow for the widest possible application of the present formulation, these
+parameters are kept arbitrary. For example, the formulation describes a scalar per-
+turbation of a higher-dimensional Schwarzschild black hole for K = 1 and Λ = 0,
+while it describes a scalar perturbation of a Schwarzschild-anti-de Sitter spacetime
+for Λ < 0 and M 6= 0. We also show that in the special case M = 0, the master
+equation derived in the present paper is essentially equivalent to the master equation
+derived by Mukohyama in Ref. 29) . Further, for completeness, we show explicitly
+that vector and tensor perturbations obey master equations whose structures are
+the same as in the case of a scalar perturbation, and we give the corresponding
+effective potentials for these equations. We also point out that the simple relation
+between the polar mode and the axial mode, which was first obtained by Chan-
+drasekhar and Detweiler1) for a four-dimensional Schwarzschild black hole and then
+extended to the four-dimensional asymptotically anti-de Sitter case by Cardoso and
+Lemos,13), 14) does not hold in higher dimensions.
+     The present paper is organized as follows. In the next section, we show that the
+gauge-invariant perturbation equations for a scalar perturbation given in KIS2000
+are equivalent to a set of first-order ODEs with a linear constraint for three gauge-
+invariant variables, after carrying out the Fourier transform with respect to the time
+coordinate. Then, in §3, this set of equations is reduced to a single master equation
+of the Zerilli type in the case of a non-vanishing frequency. We further show that this
+master equation can be converted into a wave equation for a master field Φ in the
+two-dimensional orbit space by the inverse Fourier transformation and that all gauge-
+invariant variables can be represented as combinations of this field and its derivatives.
+A subtle point regarding static perturbations in this derivation is treated in §4. In
+§5, we rewrite the master equations for tensor and vector perturbations given in
+KIS2000 in the same form as that for a scalar perturbation. Section 6 is devoted to
+discussion. There, using the master equations for four dimensions, the perturbative
+stability and uniqueness of the Schwarzschild-de Sitter and Schwarzschild-anti de-
+Sitter black holes in four dimensions is proved. We also discuss the relation between
+the scalar and vector master variables and the extension of the formulation to the
+case in which the horizon geometry is described by a generic Einstein metric. Because
+the calculations required to derive the master equations are quite lengthy, most of
+them were done by symbolic computation with Maple.
+4
+
+                                §2.    Basic equations
+
+     In this section, we show that the gauge-invariant equations for scalar pertur-
+bations given in KIS2000 reduce to a set of first-order differential equations with a
+linear constraint for three gauge-invariant variables in a maximally symmetric black
+hole background.
+2.1. Perturbation equations
+    The general form of the metric of a Gn -symmetric background spacetime con-
+sidered in the present paper is given by
+
+                           ds2 = gab (y)dy a dy b + r 2 (y)dσn2 ,               (2.1)
+
+where gab is the Lorentzian metric of the two-dimensional orbit spacetime, and dσn2 =
+γij (z)dz i dz j is the metric of the n-dimensional Gn -invariant base space Kn with
+normalized constant sectional curvature K = 0, ±1. Hence, the dimension of the
+whole spacetime is n + 2, and the spherically symmetric case corresponds to K = 1.
+     Scalar perturbations of this spacetime can be expanded in terms of the harmonic
+functions S on Kn , which satisfy the equation
+                                       ˆ n + k2 )S = 0,
+                                      (△                                        (2.2)
+
+where △ˆ n is the Laplace-Beltrami operator on Kn , and k2 is its eigenvalue. For
+K = 1, k2 takes discrete values,
+
+                          k2 = l(l + n − 1), l = 0, 1, 2, · · · ,               (2.3)
+
+while for K ≤ 0, k2 can take any non-negative real value. Each harmonic mode of
+the metric perturbation δgM N can be written
+
+              δgab = fab S, δgai = rfa Si , δgij = 2r 2 (HL γij S + HT Sij ),   (2.4)
+
+where
+                                      1
+                               Si = − D̂i S,                                    (2.5)
+                                      k
+                                     1            1
+                               Sij = 2 D̂i D̂j S + γij S,                       (2.6)
+                                     k            n
+and D̂i is the covariant derivative with respect to the metric γij on Kn . Here and
+hereafter we omit the indices k labelling the eigenvalues of the harmonics and the
+summation over them.
+     Note that the modes with k = 0 and k2 = nK require special treatment. First,
+for the k = 0 mode, S is a constant, and Si and Sij are not defined. This mode corre-
+sponds to a perturbation that possesses the spatial symmetry Gn of the background
+spacetime. Because the only perturbation with the spatial symmetry Gn satisfying
+the Einstein equations consists simply of a change of the background metric in the
+form of a shift of the mass parameter of the black hole, as a consequence of the
+                                                                                     5
+
+Birkhoff theorem, we do not have to consider this case. Next, k2 = nK occurs only
+for K = 1, and this corresponds to l = 1. For such modes, Sij vanishes, and the vari-
+able HT is not defined. We show below that these modes have no physical degrees
+of freedom.
+     For modes with k2 (k2 − nK) 6= 0, the following combinations provide a basis for
+gauge-invariant variables for metric perturbations of the scalar type:23)
+
+                            F = HL + n1 HT + 1r D a rXa ,                       (2.7a)
+                            Fab = fab + Da Xb + Db Xa .                         (2.7b)
+
+Here, Da represents the covariant derivative with respect to the metric gab in the
+two-dimensional orbit space, and Xa is given by
+                                  r       r       
+                             Xa =     fa + Da HT .                            (2.8)
+                                  k        k
+    Because the Einstein tensors GM N have the same structure as the metric per-
+turbation (2.4) under the harmonic expansion, the vacuum Einstein equations for a
+scalar perturbation are given by the following set of equations:
+
+   Ẽab ≡ r n−2 Eab = 0, Ẽa ≡ r n−2 Ea = 0, ẼL ≡ r n−2 EL = 0, ẼT ≡ r n−2 ET = 0.
+                                                                                  (2.9)
+The explicit expressions of Eab , Ea , EL and ET in terms of the gauge-invariant vari-
+ables (2.7) can be obtained by specializing the general formula given by (63)–(66) in
+KIS2000 to the case in which the orbit space is two-dimensional (m = 2). As these
+expressions are long, we give them in Appendix A.
+    The equations in (2.9) are not independent, due to the Bianchi identities, which
+are written
+                   1                    k       n − 1 k2 − nK
+                       Da (r 3 a
+                               Ẽ   ) −   ẼL +                ẼT = 0,        (2.10a)
+                   r3                   r         n       kr
+                   1                    k        Da r
+                     2
+                       Db (r 2 Ẽab ) + Ẽa − n       ẼL = 0.                 (2.10b)
+                   r                    r         r
+Since we are only considering modes with k2 > 0, it follows from these equations
+that EL = 0 and Db (r 2 Ẽab ) = 0 are automatically satisfied if Ea = ET = 0 holds.
+From (A.1b) and (A.1d), the latter equations are equivalent to the following set of
+equations:
+
+                                 F̃aa = −2(n − 2)F̃ ,                           (2.11)
+                                 Db (F̃ab − 2F̃ δab ) = 0,                      (2.12)
+
+where
+                             F̃ab = r n−2 Fab , F̃ = r n−2 F.                   (2.13)
+     Note here that the equation ET = 0 is not obtained for the mode l = 1 in
+the spherically symmetric case, because in that case Sij vanishes. However, we can
+assume that this equation holds in this case too, by regarding it as a gauge condition,
+as is shown in Appendix B.
+6
+
+2.2. Fourier transformation
+    Because solutions to the vacuum Einstein equations with the spatial symmetry
+Gn are always static as asserted by the Birkhoff theorem, our background metric can
+take the form
+                                             dr 2
+                          ds2 = −f (r)dt2 +        + r 2 dσn2 ,              (2.14)
+                                             f (r)
+with
+                                            2M
+                                   f (r) = K −    − λr 2 ,                      (2.15)
+                                           r n−1
+provided that the spacetime is not of the Nariai type, which is assumed in the present
+paper. Here, λ is related to the cosmological constant Λ by
+                                                 2Λ
+                                         λ=             .                                    (2.16)
+                                               n(n + 1)
+
+When the metric (2.14) with (2.15) describes a black hole spacetime, the Gn -invariance
+of the spacetime implies the maximal symmetry of the spatial section of the event
+horizon. For this reason, we refer to the black hole described by the metric (2.14)
+as a maximally symmetric black hole.∗) . For K = 1, λ = 0, (2.14) is the stan-
+dard higher-dimensional Schwarzschild metric—also referred to as the Tangherlini
+metric37) —with mass given in terms of the parameter M by40)
+                                             nM An
+                                                   ,                                         (2.17)
+                                              8πG
+where An = 2π (n+1)/2 /Γ [(n + 1)/2] is the area of a unit n-sphere and G denotes the
+n + 2-dimensional Newton constant.
+    Because the non-vanishing connection coefficients for this metric are given by
+                                      f′          ff′         f′
+                             Γtrt =      , Γttr =        r
+                                                      , Γrr =− ,                             (2.18)
+                                      2f           2          2f
+
+the equations Db (r 2 Ẽab ) = 0 can be written
+
+                        r 2 ∂t Ẽtt + ∂r (r 2 Ẽtr ) = 0,                                  (2.19a)
+                                                       r2f ′ r r2f ′ t
+                        r 2 ∂t Ẽrt + ∂r (r 2 Ẽrr ) +      Ẽ −    Ẽ = 0,                (2.19b)
+                                                        2f r     2f t
+
+in the (t, r) coordinates. From the latter equation, we find that Ett = 0 holds if
+the equations Db (r 2 Ẽab ) = Ẽtr = Ẽrr = 0 are satisfied. Hence, taking account of the
+argument involving the Bianchi identities in the previous subsection, we only have
+to consider the equations (2.11), (2.12), Etr = 0 and Err = 0.
+    ∗)
+       It is known that, in higher dimensions, the metric (2.14) with (2.15) can describe many
+different black hole solutions to the vacuum Einstein equations, with the simple replacement of dσn2
+by the metric for any Einstein manifold.35), 36) Among such solutions, the Gn -symmetric metric is
+the maximally symmetric solution. Our formulation also holds in the case that dσn2 is given by a
+generic Einstein metric, as mentioned in §6.
+                                                                                    7
+
+     Next, we reduce these equations to first-order ODEs for three variables. First,
+let us introduce the variables X, Y and Z by
+                       X = F̃tt − 2F̃ , Y = F̃rr − 2F̃ , Z = F̃tr .             (2.20)
+Then, from (2.11), all basic gauge-invariant variables can be expressed in terms of
+these three variables as
+                   (n − 1)X − Y           −X + (n − 1)Y          Z
+             Ftt =                , Frr =               , Ftr = n−2 ,         (2.21a)
+                       nr n−2                  nr n−2          r
+                    X +Y
+             F =−           .                                                 (2.21b)
+                    2nr n−2
+Inserting these expressions into (2.12), we obtain
+                     (2r/k)Ẽt ≡ −∂t X − ∂r Z = 0,                            (2.22a)
+                                 f′             f′     1
+                     (2r/k)Ẽr ≡    X − ∂r Y −     Y + 2 ∂t Z.                (2.22b)
+                                 2f            2f     f
+    Unlike Ẽa , the expressions of Ẽba in terms of X, Y and Z, which are given
+in Appendix A, are rather complicated. In order to put them into simpler forms,
+we utilize the Fourier transformation with respect to the time coordinate t. Then,
+writing the Fourier component proportional to e−iωt as
+                           X → X,      Y → Y,      Z → iω Z̃,                   (2.23)
+we find that the Einstein equations are reduced to the following equations for ω 6= 0:
+
+                                              2
+                                                     ω2
+                           ′                          
+                n−2          f     2           k
+         ′
+       X =            X+        −      Y +         − 2 Z̃,                    (2.24a)
+                   r         f     r          f r2   f
+                f′             ω2
+       Y′ =        (X − Y ) + 2 Z̃,                                           (2.24b)
+                2f             f
+       Z̃ ′ = X,                                                              (2.24c)
+       
+                            M
+                                                              2
+                                                            (n − 1)M
+                                                                         
+         ω 2 r 2 + Kλr 2 + n−1 n(n − 1)K − n(n + 1)λr 2 −                   X
+                           r                                    r n−1
+                                                             (n + 1)2 M 2
+                                                                         
+                  2 2   2         2                2   4nKM
+           + ω r − k f + nK − (n − 1)Kλr − n−1 +                            Y
+                                                        r       r 2(n−1)
+                                             
+              1                     (n − 1)M
+           − nω 2 r 2 + λr 2 −                   k2 Z̃ = 0.                   (2.24d)
+              r                        r n−1
+
+Here, the last equation corresponds to −2r 2 f Ẽrr = 0.
+     Now, we comment on the l = 1 mode. As explained in Appendix B, the above
+basic equations also hold for this mode, if we regard ET = 0 as a gauge condition.
+However, the number of the residual gauge degrees of freedom that remain after
+this partial gauge fixing is the same as that of the degrees of freedom of the general
+solution to (2.24). This implies that there exist no physical degrees of freedom for
+l = 1. For this reason, we assume that l ≥ 2 from this point.
+8
+
+                               §3.   Master equation
+
+     Because the constraint (2.24d) is linear, we can always reduce the system of first-
+order ODEs (2.24) to a second-order ODE for any linear combination of X, Y and Z.
+However, the corresponding 2nd-order ODE in general has coefficients that depend
+on the frequency ω in an intricate way and therefore it is not useful. In particular,
+in order to allow for its use in the stability analysis of black holes, it is desirable
+that the master equation has the form AΦ = ω 2 Φ, where A is a self-adjoint second-
+order ordinary differential operator independent of ω, as does the Zerilli equation
+for the four-dimensional Schwarzschild black hole. Starting from the expression of
+the master variable for the Zerilli equation in terms of our gauge-invariant variables,
+after some trial and error, we have found that the following form of Φ is the best:
+                                     nZ̃ − r(X + Y )
+                                Φ :=                 .                             (3.1)
+                                         r n/2−1 H
+Here, H is a function of r defined by
+                                         1
+                              H(r) = m + n(n + 1)x;                                (3.2)
+                                         2
+                              m = k2 − nK,                                         (3.3)
+                                  2M
+                              x = n−1 .                                            (3.4)
+                                  r
+In terms of Φ, (2.24) is reduced to
+                                         
+                                d      dΦ
+                            −f       f      + VS Φ = ω 2 Φ.                        (3.5)
+                               dr      dr
+Here, the effective potential VS is given by
+                                             f (r)Q(r)
+                                  VS (r) =              ,                          (3.6)
+                                              16r 2 H 2
+with
+Q(r) = − n3 (n + 2)(n + 1)2 x2 − 12n2 (n + 1)(n − 2)mx + 4(n − 2)(n − 4)m2 y
+                                                                         
+
+       +n4 (n + 1)2 x3 + n(n + 1) 4(2n2 − 3n + 4)m + n(n − 2)(n − 4)(n + 1)K x2
+                                                                            
+
+       −12n [(n − 4)m + n(n + 1)(n − 2)K] mx + 16m3 + 4Kn(n + 2)m2 ,        (3.7)
+where
+                                       y = λr 2 .                                  (3.8)
+It is easy to see that this equation is identical to the Zerilli equation9) for n = 2,
+K = 1 and λ = 0 and identical to the equation for even modes derived by Cardoso
+and Lemos13), 14) for n = 2, K = 0, 1 and λ < 0.
+     The original fundamental variables X, Y and Z are expressed in terms of the
+master variable Φ as
+                                2 2                          
+                                  ω r      PX          QX
+                   X=r   n/2−2
+                                       −          Φ+      r∂r Φ ,                (3.9a)
+                                   f      16H 2        4H
+                                                                                        9
+                                2 2                         
+                                    ω r      PY        QY
+                   Y =r  n/2−2
+                               −         +          Φ+    r∂r Φ ,                  (3.9b)
+                                      f     16H 2      4H
+                                                
+                                   PZ
+                   Z = iωr n/2−1      Φ − f r∂r Φ .                                (3.9c)
+                                   4H
+Here, the coefficients PX , QX , PY , QY , and PZ are functions of r expressed in terms
+of x = 2M/r n−1 and y = λr 2 as
+    PX (r) = 4(n − 1)[n2 (n + 1)x − 2(n − 2)m]my
+             +n3 (n + 1)3 x3 + 2n(n + 1)[2(n2 + n + 2)m − n(n − 2)(n + 1)K]x2
+             −4n[(n − 11)m + n(n + 1)(n − 3)K]mx + 16m3 + 8Km2 n2 ,       (3.10a)
+    QX (r) = 4(n − 1)my + n(n + 1)2 x2 + 2[(3n − 1)m − n(n + 1)K]x
+               −4Knm,                                                     (3.10b)
+                4        2 2     2                                2
+    PY (r) = [2n (n + 1) x − 4n (n + 1)(n − 3)mx + (−8n + 16)m ]y
+             +n3 (n − 1)(n + 1)2 x3 + 2n(n2 − 1)[4m − n(n − 2)(n + 1)K]x2
+             +4n(n − 1)[3m + n(n + 1)K]mx,                                (3.10c)
+                2                                    2
+    QY (r) = 2[n (n + 1)x + 2m]y + n(n − 1)(n + 1)x
+             −2(n − 1)[m + n(n + 1)K]x,                                   (3.10d)
+                 2                                    2
+    PZ (r) = [−n (n + 1)x + 2(n − 2)m]y + n(n + 1)x
+             +[2(2n − 1)m + n(n + 1)(n − 2)K]x − 2Knm.                    (3.10e)
+     Although we have utilized the Fourier transformation with respect to the time
+coordinate to derive the master equation (3.5), we can apply the inverse Fourier
+transform to it and thereby obtain the master equation in the form of a wave equation
+for a master field Φ(t, r) in the two-dimensional orbit space with the coordinates (t, r).
+This master wave equation is obtained simply replacing ω by i∂t in (3.5). This yields
+                                                VS
+                                    2Φ −            Φ = 0,                          (3.11)
+                                                 f
+where 2 is the d’Alembertian operator in the two-dimensional orbit space with the
+metric gab dy a dy b . Furthermore, because the right-hand sides of (3.9) are polynomials
+in ω, these expressions for the original gauge-invariant variables in terms of the
+master variable can be transformed into expressions for X(t, r), Y (t, r) and Z(t, r)
+in terms of Φ(t, r) through the same replacement:
+                                    2                                 
+                                       r 2           PX        QX
+                       X=r   n/2−2
+                                     − ∂t Φ −             Φ+      r∂r Φ ,         (3.12a)
+                                        f           16H 2      4H
+                                    2                               
+                             n/2−2 r               PY        QY
+                       Y =r               2
+                                        ∂ Φ−           Φ+       r∂r Φ ,           (3.12b)
+                                     f t         16H 2       4H
+                                                            
+                                       PZ
+                       Z=r   n/2−1
+                                     −      ∂t Φ + f r∂r ∂t Φ .                    (3.12c)
+                                       4H
+If we introduce the variable Ω̃ defined by
+                                     Ω̃ = r n/2 HΦ,                                (3.13)
+10
+
+these expressions can be put into the covariant form∗)
+                            1 h                                     i
+                   F̃ =          (2H    − nrf ′
+                                                )Ω̃ + 2nrDr  · D Ω̃   ,                 (3.14a)
+                         4nr 2 H                                     
+                                           1               1
+                   F̃ab + (n − 2)F̃ gab =        Da Db Ω̃ − 2Ω̃gab .                    (3.14b)
+                                           H               2
+
+    We found by symbolic computations that when these expressions are inserted
+into Ẽa , ẼL , ẼT and Ẽab , the latter take forms consisting of linear combinations of
+the master wave equation (3.11) and its derivatives. This suggests that the set of
+equations (3.11) and (3.12) is equivalent to the Einstein equations even if the Fourier
+transforms of the gauge-invariant variables with respect to the time coordinate do not
+exist. In fact, we can confirm this by the following argument. First, by inspecting the
+procedure leading to the master equation, we find that if we take ∂t X(t, r), ∂t Y (t, r)
+and Z(t, r) as basic variables and define Φ(t, r) by
+
+                                       nZ(t, r) + ∂t X(t, r) + ∂t Y (t, r)
+                      ∂t Φ(t, r) = −                                       ,              (3.15)
+                                                  r n/2−1 H
+we can obtain the time derivative of the master wave equation,
+                                            
+                                         VS
+                               ∂t 2Φ −      Φ = 0,                                        (3.16)
+                                          f
+
+from an algebraic combination of Ẽa , Ẽtr , Ẽrr and their derivatives. The expressions
+for ∂t X, ∂t Y and Z in terms of ∂t Φ corresponding to (3.12) can be also obtained
+with the same method. This implies that if the perturbed Einstein equations had
+a solution that could not be expressed in terms of the master wave equation (3.11)
+with (3.12), it must be static. This is consistent with the fact that original definition
+of Φ in terms of the Fourier transform, (3.1), becomes singular for ω = 0. However,
+as we show in the next section, static solutions are also solutions to (3.11) with
+(3.12). Therefore, these equations are equivalent to the original perturbed Einstein
+equations.
+    Finally, we note that in the special case M = 0, the master variable Φ considered
+in the present paper is related to the master variable Φ(S) in Ref. 29) and Ω in
+KIS2000 for scalar perturbations in a constant-curvature background spacetime as
+
+                                       Φ(S) = Ω = r n/2 Φ,                                (3.17)
+
+as is shown in Appendix C.
+
+                               §4.     Static perturbations
+
+    As noted in the previous section, the master variable Φ defined by (3.1) is ill-
+defined for ω = 0, and the derivation of the master equation for a scalar perturbation
+      We would like to thank an anonymous referee for recommending us to look for these covariant
+     ∗)
+
+expressions.
+                                                                                    11
+
+given in the previous section does not apply to static perturbations. In this section,
+we show that in spite of this, the master wave equation (3.11) also describes static
+scalar perturbations.
+    For static perturbations, from (2.22a), (2.22a), (A.2a) and (A.2b), we find that
+the equations Ea = 0, Etr = 0 and Err = 0 can be written
+
+         Et : Z ′ = 0,                                                          (4.1a)
+                    f′
+         Er : Y ′ +     (Y − X) = 0,                                            (4.1b)
+                    2f
+              k2
+         Etr : 2 Z = 0,                                                          (4.1c)
+              r                                                       
+           r     f′ ′      n−1              2(n + 1)λ (n + 2)f ′ f ′′
+         Er : − X +              (f − K) +             +           +     X
+                 2           r2                  n           2r      n
+                                                        2(n2 − 1)λ
+                    ′               
+                     f     nf     ′     n−1        f
+                 −       +       Y −         K   +    +
+                      2     r            r2        r2        n
+                   (3n − 2)f  ′   n − 1 ′′ k   2 
+                 +              +       f − 2 Y = 0.                            (4.1d)
+                        2r          n        r
+Hence, Z vanishes and the basic equations are given by the following set of first-order
+ODEs for X and Y :
+                                       4(n + 1)λ 2f ′ (f ′ )2 2f ′′
+                                                                      
+          ′ ′      2(n − 1)
+         fX =               (f − K) +             +     −        +        X
+                      r2                   n         r      2f      n
+                  2(f − K) 4(n2 − 1)         2(n − 1) ′ (f ′ )2
+                
+              −         2
+                             +          λ+           f −
+                      r           n              r          2f
+                                   2
+                                             
+                   2(n − 1) ′′ 2(k − nK)
+                +           f −                Y,                                (4.2a)
+                      n              r2
+               f′
+         Y′ =     (X − Y ),                                                      (4.2b)
+               2f
+         Z = 0.                                                                  (4.2c)
+
+Because this set consists of first-order ODEs for the two variables X and Y , it is
+always possible to reduce it to a single second-order ODE for any linear combination
+of X and Y . Hence, if we adopt a combination that is consistent with (3.12) in the
+static case, it is expected that we can obtain a master equation that coincides with
+(3.11) without the time derivative term. In fact, there is a unique such choice, given
+by
+                                   QY (r)X(r) − QX (r)Y (r)
+                           Φ(r) :=                            .                  (4.3)
+                                      2k2 r n/2−1 f ′ (r)H(r)
+For this choice, if we express X and Y in terms of Φ and ∂r Φ with the help of (4.2),
+we find that they are represented by (3.12a) and (3.12b) with ∂t Φ = 0. Further,
+insertion of these expressions into (4.2) gives (3.11) without the time derivative
+term. Thus, it is found that the same master equation holds for both non-static and
+static perturbations.
+12
+
+     Although it is preferable for the investigation of general cases (such as the stabil-
+ity analysis of black holes) that every perturbation be described by a single master
+equation, the potential in the master equation (3.11) is rather complicated and is not
+always useful for analysis of static perturbations. Because the behaviour of static
+perturbations is important with regard to the issue of black hole uniqueness, it would
+be useful if we could obtain a master equation with a simpler potential.
+     Now, we show that such a master equation is indeed obtained if we adopt Y as
+the master variable. First, (4.2) leads to the following second-order ODE for Y :
+
+                                   Y ′′ + αY ′ + βY = 0,                            (4.4)
+
+where
+
+              r 2 f f ′α= (n − 1)(n + 2)Kx + 2nKλr 2 + (n − 1)(n − 4)x2
+                            −(n2 + 11n − 10)xλr 2 − 2(n − 4)λ2 r 4 ,               (4.5a)
+               r 2 f β = −k2 + nK + (n − 2)(K − f ).                               (4.5b)
+
+In order to rewrite this equation in a formally self-adjoint form, we introduce the
+new variable Ỹ defined by
+
+                          Ỹ := SY ;                                                (4.6)
+                                                                 f 1/2
+                                           Z          
+                                                α
+                          S = f −1/2 exp          dr       =                 .      (4.7)
+                                                2              r n/2−1 f ′
+Then, the above equation for Y is transformed into
+                                          !
+                               d      dỸ
+                            −f      f       + Ṽ Ỹ = 0,                            (4.8)
+                               dr     dr
+
+where
+                   f 2       Q̃
+         Ṽ (r)=     2
+                       k + 2          ;                                             (4.9)
+                   r      4r (rf ′ )2
+         Q̃(r)= −(2n − 1)(n − 1)2 x4
+                +2(n − 1)[n(n − 1)K + (5n2 + 23n + 6)y]x3
+                +[n(n − 2)(n − 1)2 K 2 − 2(n − 1)(n + 3)(n2 + 10n + 6)Ky
+                  +(n4 + 28n3 + 61n2 − 66n − 28)y 2 ]x2
+                +[4(n − 1)(3n2 + 10n + 4)K 2 − 8(3n3 + 7n2 − 5n − 6)Ky
+                  +4(3n3 + 7n2 − 12n − 4)y 2 ]yx
+                +4n(n − 2)K 2 y 2 − 8(n2 − 2n − 2)Ky 3 + 4n(n − 2)y 4 .            (4.10)
+
+The dependence on k2 of this effective potential is simpler than that of V . Further-
+more, although it is still rather complicated for λ 6= 0, it becomes quite simple for
+λ = 0:
+                        4k2 (1 − x) + n(n − 2) + 2nx − (2n − 1)x2
+                 Ṽ =                                             .            (4.11)
+                                           4r 2
+                                                                                  13
+
+                         §5.    Vector and tensor perturbations
+
+    It was shown in KIS2000 that vector and tensor perturbations in the background
+spacetimes considered in the present paper are described by master equations of
+the wave equation type in the two-dimensional orbit space. In this section, for
+completeness, we show that these equations can also be written in the form of (3.11).
+5.1. Tensor perturbations
+   Perturbations of the tensor type can be expanded in terms of the tensor-type
+harmonic tensors Tij satisfying
+
+                                       ˆ n + k2 )Tij = 0,
+                                      (△                                      (5.1a)
+                                              T
+                                      Ti i = 0,    D̂j Tj i = 0.              (5.1b)
+
+The eigenvalues kT2 are all positive. They form a continuous set for K ≤ 0 and a
+discrete set,
+                       kT2 = l(l + n − 1) − 2, l = 1, 2, · · · ,            (5.2)
+
+for K = 1.
+    Each harmonic component of the metric perturbation is expressed by (2.4), with
+fab = fa = HL = 0 and Sij replaced by Tij . HT is gauge-invariant by itself, and in
+vacuum, it satisfies the following wave equation in the two-dimensional orbit space:
+
+                                     n           k2 + 2K
+                           2HT +       Dr · DHT − T 2    HT = 0.                (5.3)
+                                     r              r
+If we introduce the master variable Φ by
+
+                                           Φ = r n/2 HT ,                       (5.4)
+
+this equation can be rewritten in the same form as (3.11):
+
+                                                  VT
+                                         2Φ −        Φ = 0,                     (5.5)
+                                                   f
+
+with the effective potential
+
+                                                           n2 M
+                                                               
+                       f           n(n − 2)    n(n + 2) 2
+                           2
+              VT (r) = 2 kT + 2K +          K−         λr + n−1 .               (5.6)
+                      r               4           4        2r
+
+This potential is identical to that derived by Gibbons and Hartnoll38) for the more
+general case in which dσn2 in (2.14) is given by an Einstein metric, if we use the
+relation λL = kT2 + 2nK that is valid for maximally symmetric black holes, where
+λL is the eigenvalue of the Lichnerowicz operator.∗)
+   ∗)
+        The authors thank Sean Hartnoll for discussion of this point39)
+14
+
+5.2. Vector perturbations
+   Perturbations of the vector type can be expanded in terms of the vector-type
+harmonic tensors Vi satisfying
+                                    ˆ n + k2 )Vi = 0,
+                                   (△                                              (5.7a)
+                                           V
+                                        j
+                                   D̂j V = 0.                                      (5.7b)
+
+As in the case of the tensor-type harmonics, the eigenvalues kV2 are all positive,
+forming a continuous set for K ≤ 0 and a discrete set for K = 1. However, this
+discrete spectrum is shifted by unity with respect to that in the tensor case:
+
+                         kV2 = l(l + n − 1) − 1,    l = 1, 2, · · · .               (5.8)
+
+    The expression for the metric perturbation is now given by (2.4) with Si replaced
+by Vi and Sij by
+                                      1
+                            Vij = −     (D̂i Vj + D̂j Vi ),                      (5.9)
+                                    2kV
+and the non-vanishing harmonic coefficients are fa and HT . For k2 > (n − 1)K,
+                                               r
+                                  Fa = fa +      Da HT                             (5.10)
+                                              kV
+is gauge invariant and represents a natural basic variable. In our vacuum background,
+F a is expressed in terms of a field Ω(t, r) in the two-dimensional orbit space satisfying
+the wave equation
+
+                               n          k2 − (n − 1)K
+                        2Ω −     Dr · DΩ − V            Ω=0                        (5.11)
+                               r                r2
+as
+                                   r n−1 F a = ǫab Db Ω,                           (5.12)
+where ǫab is the Levi-Civita tensor of the two-dimensional orbit space.
+   If we introduce the master variable Φ by
+
+                                      Φ = r −n/2 Ω,                                (5.13)
+
+(5.11) takes the form
+                                           VV
+                                    2Φ −      Φ = 0,                               (5.14)
+                                            f
+with
+                                        n(n − 2) 2 3n2 M
+                                                        
+                 f          n(n − 2)K
+                     2
+        VV (r) = 2 kV + K +           −         λr − n−1 .                         (5.15)
+                r               4          4        2r
+
+This equation is identical to the Regge-Wheeler equation for n = 2, K = 1 and
+λ = 0 and identical to the equation for odd modes derived by Cardoso and Lemos
+for n = 2, K = 0, 1 and λ < 0.13), 14)
+                                                                                        15
+
+    For kV2 = (n−1)K, i.e., K = 1 and l = 1, Vij vanishes, and the perturbation vari-
+able HT loses meaning. In this case, the following becomes a basic gauge-invariant
+variable:
+                            (1)
+                          Fab = rDa (fb /r) − rDb (fa /r).                    (5.16)
+                                                                                (1)
+In our vacuum background, from the Einstein equations, it follows that Fab is ex-
+pressed as
+                                       (1) Lǫab
+                                     Fab = n+1 ,                               (5.17)
+                                           r
+where L is an arbitrary constant. This simply represents a rotational perturbation of
+the black hole, and in the spherically symmetric case, L corresponds to the angular-
+momentum parameter in the Myers-Perry solution.40)
+
+                                   §6.   Discussion
+
+    In this paper, we have derived master equations of the wave equation type that
+describe gravitational perturbations of maximally symmetric black hole spacetimes in
+higher dimensions. For scalar-type and vector-type perturbations, respectively, they
+represent extensions of the Zerilli equation for polar perturbations and of the Regge-
+Wheeler equation for axial perturbations of the four-dimensional Schwarzschild black
+hole to higher dimensions as well as to the case of a non-vanishing cosmological con-
+stant and to quasi-black hole spacetimes in which constant-time sections of equipo-
+tential surfaces have non-positive sectional curvatures. Hence, these master equa-
+tions are expected to be useful in a wide variety of higher-dimensional gravity prob-
+lems.
+    Our formulation also gives extensions of the Zerilli and the Regge-Wheeler for-
+malisms to the four-dimensional Schwarzschild-de Sitter and Schwarzschild-anti-
+de Sitter backgrounds, which coincide with those given by Cardoso and Lemos
+recently.13) Here, we show that we can prove the stability of four-dimensional
+Schwarzschild-de Sitter and Schwarzschild-anti-de Sitter black holes using our for-
+mulation. For a spherically symmetric spacetime of four dimensions, i.e., for n = 2
+and K = 1, Q in (3.7) becomes
+
+                  Q = 288x2 f (r) + 432x3 + (288 + 144l22 + 720l2 )x2
+                      +(l2 + 1)2 (l2 + 4)2 [48x + 16(l2 + 3)(l2 + 2)],                (6.1)
+
+where l2 = l − 2. Hence, the effective potential VS in (3.5) is positive definite. This
+suggests that ω 2 in (3.5) is always positive and that the black hole is stable with
+respect to scalar perturbations. In fact, this is actually the case for a non-extremal
+Schwarzschild-de Sitter black hole, if we consider the region bounded by Rthe black
+hole horizon and the cosmological horizon, because the range of r∗ = dr/f is
+(−∞, +∞), and Φ becomes convex for ω 2 ≤ 0 (changing the sign of Φ if necessary).
+    This simple argument does not hold for the Schwarzschild-anti-de Sitter black
+hole, as r∗ has a finite limit for r → ∞ in this case. This is closely related to the fact
+that the differential operator on the left-hand side of (3.5) does not have a unique
+16
+
+self-adjoint extension in the L2 -space with respect to the inner product
+                                          Z
+                            (Φ1 , Φ2 )L2 = dr∗ Φ∗1 (r)Φ2 (r).                      (6.2)
+
+In this case, we must impose a boundary condition at r = ∞ to make the problem
+well-posed. The most natural choice is to require that Φ vanish at r = ∞, if we are
+concerned with the local stability of the black hole. Under this boundary condition,
+we can apply the same reasoning as for the Schwarzschild-de Sitter black hole, and
+we thereby find that the Schwarzschild-anti-de Sitter black hole is stable.
+    We can also undertake a similar analysis for vector perturbations of these four-
+dimensional black holes, although the situation in this case is slightly subtle. Here,
+the effective potential becomes
+                                                           
+                                f     6M
+                          VV = 2 −         + 6 + l2 (l2 + 5) .                   (6.3)
+                               r        r
+For Λ ≥ 0, this is positive definite for l ≥ 2 outside the horizon from 1 − 2M/r =
+f + λr 2 > 0. Hence, the argument given above again applies. In contrast, for Λ < 0,
+VV becomes negative near the horizon for large |λ|, and the above argument does
+not apply. Nevertheless, we can prove using the somewhat sophisticated argument
+given in Ref. 41) that there exists no unstable mode in this case as well.
+     From the above considerations, we have established the perturbative stability
+of spherically symmetric black holes in four dimensions, irrespective of the sign
+of the cosmological constant. The above argument also proves the uniqueness of
+these black holes in a perturbative sense, because there should exist a regular static
+solution to the perturbation equation with l ≥ 1 if there exists a continuous family of
+regular static black hole solutions with the same mass that contains the spherically
+symmetric solutions.
+     In spacetimes of dimension greater than four, the stability of spherically sym-
+metric black holes has not yet been investigated, even in the asymptotically flat case.
+It seems that our formulation would be useful in the investigation of this problem.
+For example, using our formulation, we can prove the stability of higher-dimensional
+Schwarzschild black holes, as will be shown in a separate paper.41) This is not as
+trivial as in the four-dimensional case discussed above, because the effective poten-
+tials in the master equations are not positive definite in general for vector and scalar
+perturbations. Nevertheless, it can be shown that the differential operators on the
+left-hand sides of (3.5) and (5.14) have unique positive self-adjoint extensions. A
+similar technique might be used to analyse the asymptotically de Sitter and anti-de
+Sitter cases in higher dimensions as well, although the behaviour of the potential in
+these cases is much more complicated. This problem is now under investigation.
+     Next, we comment on the relation between the master variable for a scalar
+perturbation and that for a vector perturbation, which we here denote ΦS and ΦV ,
+respectively. In the four-dimensional Schwarzschild background with Λ = 0 and
+K = 1, Chandrasekhar and Detweiler found that they are related by the simple
+relation
+                                  ΦS = pΦV + qΦ′V ,                                (6.4)
+                                                                                       17
+
+where p and q are appropriate functions of r that are independent of the frequency
+ω if and only if the corresponding effective potentials are expressed in terms of a
+single function F of r independent of ω as
+                                             dF
+                              VS , VV = ±f      + F 2 + cF,                         (6.5)
+                                             dr
+with some constant c. This relation with c = k2 (k2 − 2K)/(3M ) holds for any
+values of λ and K in four dimensions, as pointed out by Cardoso and Lemos.13), 14)
+However, we have found that there does not exist a function F satisfying (6.5),
+and hence, there is no simple relation of the form (6.4) between the two types of
+perturbations in higher dimensions. This result may be closely related to the fact
+that a tensor-type perturbation appears as a new mode in higher dimensions, and it
+implies that the spectral analysis of gravitational perturbations may not reduce to
+that for a vector-type perturbation with a simpler effective potential, unlike in four
+dimensions.
+    Finally, we comment on an extension of our formulation. As mentioned in §2,
+the background metric (2.14) with (2.15) satisfies the Einstein equations even if the
+metric dσn2 for Kn is replaced by an arbitrary Einstein metric satisfying
+
+                                  R̂ij = (n − 1)Kγij .                              (6.6)
+
+In this case, the Weyl curvature Ĉ i jkl of Kn no longer vanishes, and it provides a non-
+trivial background tensor distinct from γij . However, because the Weyl curvature is
+trace-free and of second order with respect to the spatial derivative, it can couple
+only to a tensor perturbation in the linear theory. Hence, the same perturbation
+equations hold in this generalized case for scalar and vector perturbations. As a
+consequence, the master equations for these types of perturbations derived in this
+paper are also valid in the case that Kn is Einstein, if we replace the eigenvalues kS2
+and kV2 by the corresponding ones for the Laplacian in the Einstein space. Further,
+for tensor perturbations, Ĉ i jkl appears in the perturbation equation only through
+the combination called the Lichnerowicz operator,
+                    ˆ L h)ij = −△
+                   (△           ˆ n hij − 2R̂ikjl hkl + 2(n − 1)Khij ,              (6.7)
+
+where hij is a perturbation of the metric δgij of Kn , as shown by Gibbons and
+Hartnoll.38) Hence, if we expand the tensor perturbation in terms of the eigentensors
+                ˆ L instead of △
+with respect to △              ˆ n and replace the eigenvalue λL of △
+                                                                    ˆ L by k2 + 2nK,
+                                                                            T
+we obtain the same equation for tensor perturbations, as mentioned in §5.1. More
+detailed explanation of this extension will be given in a separate paper.
+
+                                 Acknowledgements
+
+    The authors wish to thank Hideaki Kudoh and Takahiro Tanaka for valuable
+comments, and Gary Gibbons, Stefan Hollands and Bob Wald for conversations. The
+authors also wish to thank Sean Hartnoll for useful discussions, especially concerning
+the extension of the formulation to the case in which the event horizon is described
+18
+
+by a generic Einstein manifold. AI is a JSPS fellow, and HK is supported by the
+JSPS grant No. 15540267.
+
+                                    Appendix A
+                        The expressions of Eab , Ea , EL and ET
+
+     We have the following:
+                                                Dcr
+ 2Eab = −Fab + Da Dc Fbc + Db Dc Fac + n           (−Dc Fab + Da Fcb + Db Fca )
+             2                                 r
+              k               4
+          +     2
+                  + 2R(2) − Λ Fab − Da Db Fcc
+              r               n
+                                                      
+                            1              1
+          −2n Da Db F + Da rDb F + Db rDa F
+                             r             r
+                                                                               
+                     cd    2n c d              2n c d        n(n − 1) c d
+          − Dc Dd F +          D rD Fcd +          D D r+               D rD r Fcd
+                            r                   r               r2
+                           2n(n + 1)                        k2 − nK
+               −2nF −                Dr · DF + 2(n − 1)        2
+                                                                       F
+                                r        2               r
+                        n                 k       1
+               −Fcc − Dr · DFcc +           2
+                                               + R(2) Fcc gab ,                       (A.1a)
+                         r                 r      2
+                                             
+ 2r           1                         1 b
+     Ea = − n−2 Db (r n−2 Fab ) + rDa     Fb + 2(n − 1)Da F,                          (A.1b)
+ k          r                           r
+                        2(n − 1) a b               n−1                                  
+ 2EL = −Da Db F ab −                D rD Fab −            (n − 2)D  a
+                                                                      rD b
+                                                                           r + 2rD a b
+                                                                                    D  r   Fab
+                              r                     r2
+                                            n − 1 k2 1 (2)
+                                                             
+                    n−1
+          +Fcc +         Dr · DFcc + −                + 2R     Fcc
+                      r                        n r2
+                            2n(n − 1)               2(n − 1)(n − 2)(k2 − nK)
+          +2(n − 1)F +                Dr · DF −                                  F, (A.1c)
+                                  r                             nr 2
+2r 2
+     ET = −2(n − 2)F − Faa .                                                          (A.1d)
+k2
+Here, Λ is the cosmological constant and R(2) is the scalar curvature of the two-
+dimensional metric gab .
+    For the metric (2.14), the quantities Ẽba are expressed in terms of the variables
+X, Y and Z defined in (2.20) as
+               2
+                              nf ′
+                                                 
+           r    k       ′′
+       2Ẽt = 2 − f −              − 2(n + 1)λ Z
+                r              r
+                                        
+                                2f    f′
+              +f ∂t ∂r Y +         −       ∂t Y
+                                 r    2
+                                              f′
+                                                
+                                (n − 2)f
+              +f ∂t ∂r X −                +        ∂t X,                       (A.2a)
+                                    r         2
+              1            f′
+       2Ẽrr = ∂t2 X − ∂r X
+              f            2
+                                                                                      19
+                                                                    
+                       n−1              2(n + 1)     (n + 2)f ′ f ′′
+                   +       (f − K) +             λ+            +       X
+                        r2                 n            2r       n
+                              ′        
+                     1         f     nf
+                   + ∂t2 Y −      +       ∂r Y
+                     f         2      r
+                                2(n2 − 1)      3n − 2 ′ n − 1 ′′ k2 − nK
+                                                                           
+                       K −f
+                   +         −            λ−          f −       f +           Y
+                        r2          n            2r         n            r2
+                     2n
+                   + ∂t Z,                                                      (A.2b)
+                     rf
+                                         
+                           n−4         f′
+        2Ẽtt = −f ∂r2 X +        f−        ∂r X
+                              r        2
+                                             2(n2 − 1)     n − 2 ′ n − 1 ′′ k2
+                                                                                
+                   n−1        (2n − 3)f
+               −         K−               +            λ+        f +        f − 2 X
+                     r2            r2            n          2r           n     r
+                           ′        
+                           f     4f
+               −f ∂r2 Y −     +        ∂r Y
+                           2       r
+                                                                      
+                   n−1        n−3         2(n + 1)     (n − 2)f ′ f ′′
+               −         K−          f−            λ+            −       Y.        (A.2c)
+                     r2         r2           n            2r        n
+            2Λ
+Here, λ = n(n+1) . For completeness, we also give the corresponding expression for
+ẼL :
+                    1 2       f′
+           ẼL =      ∂t X + ∂r X
+                   2f         4
+                       (n − 1)(n − 2)(f − K) (6n − 4 − n2 )f ′ f ′′
+                                                                   
+                   +                            +             +       X
+                                 2nr 2            4nr           2n
+                               ′        
+                     f 2         3f    f
+                   − ∂r Y −          +     ∂r Y
+                     2            4    r
+                       (n − 1)(n − 2)(f − K) (−n2 + 2n − 4)f ′ (n − 1)f ′′
+                                                                          
+                   +                            +               −            Y
+                                 2nr 2             4nr                2n
+                                 
+                         1    f′           1
+                   +       − 2 ∂t Z + ∂t ∂r Z.                                     (A.3)
+                        rf   2f            f
+
+                                       Appendix B
+                      The l = 1 mode in the spherically symmetric case
+
+     For the mode with l = 1 in the spherically symmetric case, the perturbation
+variable HT and, correspondingly, the component ET of the Einstein equations do
+not exist, since Sij = 0. However, by introducing the variables Fab and F using (2.7)
+with HT = 0, we can recover the equation ET = 0 as a gauge condition. To see
+this, first note that Fab and F are no longer gauge invariant, and from the equations
+(48)–(52) in KIS2000, they transform under the gauge transformation
+
+                                   δ̄y a = T a S, δ̄z i = LSi ,                    (B.1)
+20
+
+as
+                             2r
+                   δ̄Fab = −    (rDa Db L + Da rDb L + Db rDa L) ,               (B.2a)
+                             k
+                                          (n − 2)k2
+                                                    
+                           r
+                   δ̄F = −     Dr · DL +            L .                          (B.2b)
+                           k                 nr
+In particular, ET transforms as
+                        1        1                  (n − 2)k2
+                          δ̄ET = n Da (r n D a L) +           L.                  (B.3)
+                        k       r                      nr 2
+From this, it follows that we can always make ET vanish by choosing an appropriate
+gauge. This requirement does not fix the gauge completely, and there remain resid-
+ual gauge degrees of freedom parametrized by two arbitrary functions of the space
+coordinate r in the two-dimensional orbit spacetime (t, r).
+
+                                   Appendix C
+               The relation to the master variable in the case M = 0
+
+    The master variable Φ(S) in Ref. 29) and Ω (= Φ(S) ) in KIS2000 for scalar
+perturbations are related to the gauge-invariant variables by
+                         1
+                 F̃ =      (2 + 2λ)Ω,                                            (C.1a)
+                        2n                                 
+                                              1             2
+                 F̃ab = Da Db Ω −       1−            2+ 1−    λ Ωgab ,          (C.1b)
+                                              n             n
+and they satisfy the wave equation
+                                         2               
+                     n                   k − nK
+                 2Ω − Dr · DΩ −                 + (n − 2)λ Ω = 0.                 (C.2)
+                     r                      r2
+     Z is expressed in terms of Ω as
+                                                                        
+                                                                 ∂t Ω
+                                    r
+                            Z = D Dt Ω = f        3/2
+                                                        ∂r       √           .    (C.3)
+                                                                    f
+Also, for M = 0, (3.12c) becomes
+                                                                 !
+                                                  r n/2 ∂t Φ
+                               Z = f 3/2 ∂r          √               .            (C.4)
+                                                        f
+
+Hence, we have
+                                Ω = r n/2 Φ + C(t) f .                            (C.5)
+                                                  p
+
+Because                                n/2              .
+    √ it is easily checked that Ω = r Φ satisfies (C 2), this relation implies that
+C(t) f also satisfies this equation. This condition is expressed as
+                                                   
+                                                mK
+                             C̈ = (m + K)λ − 2 C.                             (C.6)
+                                                 r
+                                                                                              21
+
+From this, it follows that K = 0 if C 6≡ 0. However, for K = 0, the expression for X
+in terms of Ω,
+                                    1
+                             X = − Dt Dt Ω − (2 + λ)Ω,                         (C.7)
+                                    f
+is identical to (3.12a) only when
+                                        1
+                                  C̈ = − n(n − 1)λ2 r 2 C.                                (C.8)
+                                        2
+Because λ 6= 0 for K = 0, this implies that C ≡ 0. Hence, Ω is related to Φ by
+(3.17).
+
+                                         References
+     1) S. Chandrasekhar, The Mathematical Theory of Black Holes, Clarendon Press, Oxford
+        (1983).
+     2) K. Thorne, in S. Hawking and W. Israel eds., 300 Years of Gravitation, 330–458, Cambridge
+        Univ. Press (1987).
+     3) Y. Mino, M. Sasaki, M. Shibata, H. Tagoshi, and T. Tanaka, Prog. Theor. Phys. Suppl.
+        128, 1–121 (1997).
+     4) R. Price, Phys. Rev. D5, 2419 (1972).
+     5) R.M. Wald, J. Math. Phys. 20, 1056 (1979); 21, 218 (1980).
+     6) R.M. Wald, gr-qc/9710068 (1997).
+     7) T. Regge, and J. Wheeler, Phys. Rev. 108, 1063 (1957).
+     8) C. Vishveshwara, Phys. Rev. D1, 2870 (1970).
+     9) F. Zerilli, Phys. Rev. Lett. 24, 737 (1970).
+    10) F. Zerilli, Phys. Rev. D 2, 2141 (1970).
+    11) S. Teukolsky, Phys. Rev. Lett. 29, 1114 (1972).
+    12) S. Teukolsky, Astrophys. J. 185, 635 (1973).
+    13) V. Cardoso and J. Lemos, Phys. Rev. D 64, 084017 (2001).
+    14) V. Cardoso and J. Lemos, Class. Quantum Grav.18, 5257 (2001).
+    15) V. Cardoso and J. Lemos, gr-qc/0301078 (2003).
+    16) V. Cardoso, R. Konoplya, and J. Lemos, gr-qc/0305037 (2003).
+    17) R. Konoplya, gr-qc/0303052 (2003).
+    18) A. Maassen van den Brink, gr-qc/0304092 (2003).
+    19) V. Suneeta, gr-qc/0303114 (2003).
+    20) G. Horowitz, and V. Hubeny, Phys. Rev. D62, 024027 (2000).
+    21) C. Molina, gr-qc/0304053 (2003).
+    22) J. Maldacena, Adv. Theor. Math. Phys.2, 231 (1998).
+    23) H. Kodama, A. Ishibashi, and O. Seto, Phys. Rev. D62, 064022 (2000).
+    24) J.M. Bardeen, Phys. Rev. D22, 1882 (1980).
+    25) H. Kodama and M. Sasaki, Prog. Theor. Phys. Suppl. 78, 1 (1984).
+    26) R. Randall and R. Sundrum, Phys. Rev. Lett. 83, 3370 (1999).
+    27) R. Randall and R. Sundrum, Phys. Rev. Lett.83, 4690 (1999).
+    28) J. Garriga and T. Tanaka, Phys. Rev. Lett. 84, 2778 (1999).
+    29) S. Mukohyama, Phys. Rev. D.62, 084015 (2000).
+    30) R. Maartens, Phys. Rev. D62 084023, (2000)
+    31) D. Langlois, Phys. Rev. D62, 126012 (2000).
+    32) K. Koyama and J. Soda, Phys. Rev. D62, 123502 (2000).
+    33) C. van de Bruck, M. Dorca, R.H. Brandenberger, and A. Lukas, Phys.Rev.D62, 123515
+        (2000).
+    34) H. Nariai, Sci. Rep. Tohoku Univ., Ser. 1 34, 160 (1950); Ser. 1 35, 62 (1961); recently
+        reproduced in Gen. Relativ. Gravit. 31, 934 (1999).
+    35) D. Birmingham, Class. Quant. Grav. 16, 1197 (1999).
+    36) G.W. Gibbons, S.A. Hartnoll, and C.N. Pope, Phys. Rev. D 67, 084024 (2003).
+    37) F.R. Tangherlini, Nuovo Cimento 27, 636 (1963).
+    38) G.W. Gibbons and S.A. Hartnoll, Phys. Rev. D 66, 064024 (2002).
+22
+
+     39) S.A. Hartnoll, private communication.
+     40) R. Myers and M. Perry, Ann. Phys.172, 304 (1986).
+     41) A. Ishibashi and H. Kodama, Stability of higher-dimensional Schwarzschild black holes,
+         hep-th/0305185.
+

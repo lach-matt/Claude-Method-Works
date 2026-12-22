@@ -1,0 +1,220 @@
+notes/reports/G0g.md:8:a08ce8c0 diff: proof wording only. The constant carried in C_((∞,0),ν)^(0) is C_(1,0)^♮(ν), as evaluated, and the
+notes/reports/G0g.md:211:16λ̂₀² = 80) that the chapter does not state. The figures given for this lever are therefore upper bounds for a target
+notes/reports/G0h.md:292:16λ̂₀² = 80) that the chapter does not state. The figures given for this lever are therefore upper bounds for a target
+notes/reports/G0j.md:12:  - The last change, in the wording of the ϱ part, changes no factor here: the old C_(1,ϱ) is still used.
+notes/reports/I-RULE.md:31:## Places where the text leaves a choice
+notes/reports/I-RULE.md:36:  one sentence would make it explicit); the value half of each binary64 pair is recomputed from the rounded jets (clear,
+notes/reports/P-APPC2.md:18:- the certification sections unchanged except wording; outcome targets from G0h (divided by 10), outcomes pending;
+notes/reports/P-APPC2.md:32:precision); plain Picard kept as a remark. About 1 page more than plain Picard.
+notes/reports/P-APPC2.md:40:Pending markers: lem-tl5-cip-axis, lem-tl5-f3-residual, lem-tl5-l7-rates (carried); appc-evolution-identity (a remark
+notes/reports/P-CLD.md:168:  - nit 2: Placement 7's wording.
+notes/reports/P-D0.md:165:- m1: new T14 (thm:is-d0 title: "with the memberships as stated") and T15 (one sentence appended to (c), pointing to
+notes/reports/P-HF34.md:77:2. rem:tl5-hf-level: append one sentence pointing to sec:tl5-hf4 (old/new pair quoted from HEAD).
+notes/reports/P-XT.md:99:what is proved, restores v* ≥ 9/4 and v* ≥ 2, sufficiency wording (m2); lem:tl5-xt-gauge (a) justifies (1/2)|trχ| =
+notes/reports/S-RULE.md:558:- **the precision ramp** (§2.3): ×1/1.5, one sentence of text;
+notes/reports/S-RULE.md:596:| overflow in fixed-width integers | the model has no bound. A fixed-width implementation needs a generous integer part: the pilot used 64 bits and nothing overflowed, and the entries of D₂ alone reach ≈ M⁴/15 ≈ 10⁹ at M =
+notes/reviews/C-P-GRD3.md:86:**Wording:**
+notes/reviews/C-P-GRD4.md:115:- The text's "a ≤ 2" is the chapter's own wording at 87:5579, where the same inequality μ^((1+a)/2) Λ_a ≤ Λ₂^μ is used.
+notes/reviews/R-P-APPC2.md:29:minor findings and several nits. One minor finding matters beyond wording: under layout B, the hypothesis of
+notes/reviews/R-P-APPC2.md:184:  diffed the kept sections against proofs/P-APPC.md: only the wording changed, together with the outcomes table.
+notes/reviews/R-P-APPC2.md:213:the last nodes of the first two ξ-boxes, −7.447 and −5.943, lie below it. The wording is tightened anyway (n-6).
+notes/reviews/R-P-APPC2.md:289:then j". The intended orders are increasing, but the digests are fixed data of the paper, so the text should say so.
+notes/reviews/R-P-APPC2.md:369:belongs to another segment"), but it should say so. By contrast, element values are resampled only when M differs.
+notes/reviews/R-P-CLD.md:354:   is circular in wording, and the old clause "sup |σ_A| bounded on 𝔅" that served the product with the bounded factors
+notes/reviews/R-P-CLD.md:526:- Item 7: correct (nit 2 on wording).
+notes/reviews/R-P-D0.md:51:  - The first-order derivation is right: □₀ω₁ = −(η₁ + □₁ω₀), s0 part. Two nits, n2 and n3, concern its wording.
+notes/reviews/R-P-D0.md:97:  - The file neither changes the statement nor adds a remark at it.
+notes/reviews/R-P-GRD.md:23:could recompute is right (below). What is open is wording and two definitional gaps:
+notes/reviews/R-P-GRD.md:25:- m1: lem:tl5-hfg-products does not state the hypothesis 𝔰 ≤ 𝔰₀^⋆ on Q(a, b) that its proof uses.
+notes/reviews/R-P-GRD.md:277:  readable, but a clause helps. Replacement R7.
+notes/reviews/R-P-GRD3.md:179:The Comparison marks the word count and 𝔠^M₁ as not done, which is right. Two wording points:
+notes/reviews/R-P-GRD3.md:198:**Why the result is still right.** The 't Hooft decomposition proves it in one sentence, and I verified it exactly: brackets [J₁^±, J₂^±] = −J₃^± and [J⁺, J⁻] = 0, and Σ K_ab² = 2Σ(J⁺² + J⁻²).
+notes/reviews/R-P-GRD4.md:70:- The Comparison's wording ("cannot act on them … weights a constant whose b > 0 monomials are not in 𝔑^M at all") is accurate.
+notes/reviews/R-P-GRD4.md:263:- **n4 (line 99).** "The rest of that proof holds as written" uses the bound of ‖M_g‖_Σ (top level) under 𝔰 ≤ 𝔰₀^q. That bound holds by lem:tl5-hfq-theta (through lem:tl5-hft-products), and the sentence should say s
+notes/reviews/R-P-HF.md:82:are impossible. rem:tl5-hf-level should say that its counts belong to the method; that is minor m6.
+notes/reviews/R-P-HF.md:206:  that lemma does not state it, and its proof gives the field only as ∂_t in other coordinates. Replacement m2 proves
+notes/reviews/R-P-HF.md:224:    "C²-distance". The crosswalk row lem:tl5-hf-conversions (line 1255) says "C^(1,1)" too; it should say "C^2".
+notes/reviews/R-P-HF.md:1028:   This is question 1 (a) of this review, stated as a remark.
+notes/reviews/R-P-HF.md:1055:should say N. Exact text:
+notes/reviews/R-P-HF34.md:19:(below). The three minors are wording: a proof that reuses Step 1 without the paragraph Step 1 rests on (m1), a remark
+notes/reviews/R-P-HF34.md:288:observation that level-3 energies give no pointwise bound of |D̂²h|. "Excluded" is stronger than a remark carries.
+notes/reviews/R-P-TRF.md:188:  - The wording is n1.
+notes/reviews/R-P-XT.md:332:  such a hypothesis is therefore a remark for writers only, and it is consistent with the chapter: it names the data
+notes/reviews/R2-P-TR.md:247:  bound for N̄(h) would be easy (y_ι > 1 − 3x/2 for ι_B with x ≤ 1/2), but the paper does not state it.
+notes/reviews/R2-P-TR.md:556:  first reading's accepted wording.
+notes/reports/G0l.md:286:16λ̂₀² = 80) that the chapter does not state. The figures given for this lever are therefore upper bounds for a target
+notes/reports/G0m.md:286:16λ̂₀² = 80) that the chapter does not state. The figures given for this lever are therefore upper bounds for a target
+notes/reports/G0n.md:130:  about ten times sharper, which the chapter does not state.
+notes/reports/G0r.md:55:confirmed text (proofs/P-GRD16.md at 810ef3a6, md5 03dc1572) differs from the draft in wording only (four passages), with
+notes/reports/G0s.md:58:in three passages of the chapter text, all wording:
+notes/reports/G0t.md:74:- Not taken, as the text leaves them: the products (𝔨_A, λ_t, M_g through K1M), 𝔩(𝔙_Γ) and 𝔩(𝔙₂) in S_M at level 4,
+notes/reviews/C-P-GRD12.md:174:- In the Remark, "the largest eigenvalue of the sum over π of the kernels, with the weights" would make the order explicit without the following clause. The present wording is fixed by "so that sum is 𝔖_j(𝔶)", so a change 
+notes/reviews/R-P-GRD11.md:169:  of 16λ̂₀² = 80. The chapter does not state such a bound. The writer's account is right.
+notes/reviews/R-P-GRD11.md:179:  and below that the lever needs a bound of the form 2𝔮̂ that the chapter does not state."
+notes/reviews/R-P-GRD12.md:12:- **The minor (m1)** is a sentence that occurs twice, in the section's opening paragraph and in its Remark. Read as
+notes/reviews/R-P-GRD16.md:337:- **Why.** In one sentence B is a tensor of rank three and a frame index.
+notes/reviews/R-P-GRD16.md:402:- lem:tl5-hfk-fam is correct. The face estimate admits the four fields with frozen coefficients, and lem:tl5-hf-fields
+notes/reviews/R-P-GRD17.md:27:  - m2: one sentence states the containment the wrong way round.
+notes/reviews/R-P-GRD17.md:248:- One sentence differs from the definition: "The quantity 𝔰_g^(m) is the largest of the low quantities" (P:168). That
+notes/reviews/R-P-GRD17.md:426:- **Why.** G0r does not state this. It follows from G0r's f ∝ 𝔰₁^v/sup(…) and 𝔰₁^v = 1/(4k₃) in D_A (§G0r.1).
+notes/reviews/R-P-GRD18.md:26:  - m1: one sentence of the Remark can be read as a claim that K_rec^r is the exact norm;
+notes/reviews/R-P-GRD18.md:130:- One sentence of the Remark, "the least factor is K_rec^r" (P:340), can be read as the operator norm (m1).
+notes/reviews/R-P-GRD18.md:308:Two wordings differ from the proofs:
+notes/reviews/R-P-GRD18.md:418:  - None of the new symbols occurs in 87 (grep). The nearest are ε_r at 87:3592–3593 (a remark on residuals, another
+notes/reviews/R-P-GRD18.md:450:- **Why it is minor.** It is one wording in a Remark, the definition is two lines above, and nothing uses it. But the
+notes/reviews/R-P-GRD18.md:498:- **Why.** The second sentence of (a) holds for every υ > 0, but follows a sentence about υ = 1. υ₀ is introduced only
+notes/reviews/R-P-GRD19.md:37:- **The minor finding.** m1: one sentence of the Remark states the comparison with the old first-order constants
+notes/reviews/R-P-GRD19.md:224:  - Nothing in the text needs 𝔲₁ ≥ 1.
+notes/reviews/R-P-GRD19.md:267:Two wordings differ from the proofs:
+notes/reviews/R-P-GRD19.md:398:- **Why it is minor.** It is one sentence of a Remark, and the next sentences and the proofs have the right comparison.
+notes/reviews/R-P-GRD20.md:333:- Two optima lie at the ends of their grids, which the text does not say (n7):
+notes/reviews/R-P-GRD20.md:409:  discloses it. Baseline and new runs share it, so each gain is like for like. The fix is wording, and the evaluator can
+notes/reviews/R-P-GRD20.md:441:- **Why.** In that one sentence "the families" are first the families of words (eq:tl5-hfp-family) and then the
+notes/reviews/R-A-APPC2.md:46:- **The one-ninth wording would move five ends**, as the writer found: v 2.1231 → 2.1230 and 1.8769 → 1.8770;
+notes/reviews/R-A-APPC2.md:197:Left as they are, by the brief's own wording: "now finishing" (it will go stale) and the plain "sec:tl5-hfpsi".
+notes/reviews/R-A-APPC2.md:217:- The box construction re-checked under the new wording gives the same 22 ends.
+notes/reports/APPC-PEND.md:113:proved); the alternative of the note is taken: the remark is reduced to its last two sentences, with a clause from text
+notes/reports/APPC-PEND.md:125:Private check (not for the text; exact rational arithmetic, the printed sequence parsed from P-APPC2, the five equations
+notes/reports/APPC-PEND.md:325:- Private, not for the text: (b) of lem:tl5-hf-residual checked numerically at 5 random points (largest error
+notes/reports/P-GRD23.md:6:6: one section with three lemmas, a definition, two theorems and a remark. Line numbers are at HEAD 56924576 (rebased by
+notes/reports/P-GRD24.md:6:definition, two theorems and a remark, built on round 23's thm:tl5-hftheta4 and thm:tl5-hftheta, with 𝔰₁ free as there.
+notes/reports/P-RIG0.md:93:  μ^(|β|/2) B^(ab)_(ij,β)); the coordinator may want that sentence made explicit there.
+notes/reports/P-RIG0.md:97:  part of the brief's point 6 and not drafted; a sentence could be added to the theorems' setting if wanted.
+notes/reports/P-RIG0.md:105:need a sentence to extend (P-GRD23's draft takes 𝔰₁ freely under conditions containing sup k₃, replaceable by an upper
+notes/reports/P-XITH.md:24:- It adds one sentence to rem:tl5-hfxi-what.
+notes/reports/S-RIG.md:128:   inequalities (lem:tl5-hfy-abs, 87:6368–6371: "𝔰 ≤ 𝔰₁^v ≤ 𝔰₀/2 keeps … k₃ 𝔰 ≤ 1/2"), so a sentence stating that every
+notes/reports/SCOPE-D.md:64:  with a third energy), a definition, two theorems and a remark. No earlier text is edited, and containment follows from
+notes/reports/SCOPE-D.md:289:edited. Five lemmas, a definition, two theorems and a remark (deduced):
+notes/reviews/R-APPCPEND.md:288:- After E2 that citation points to a remark that repeats the gloss and gives its purpose. That is harmless, and I propose
+notes/reviews/R-APPCPEND.md:290:- n6. The new remark says "through (c)" with no definition named. In a remark after a whole subsection (C:688–691), the
+notes/reviews/R-APPCPEND.md:372:| n9 | P2 | "(item 3)" points to a sentence item 3 lacks | P4 |
+notes/reviews/R-P-GRD23.md:221:  - The only appearance of 𝔰_♭/2 is rem:tl5-hfw-what (87:6468), a remark before hfy.
+notes/reviews/R-P-GRD23.md:378:- **Fix (applied).** A sentence at P:449. P:474–475 now name +0.022 and log₁₀ S_F = 13.55 against 13.57 (records).
+notes/reviews/R-P-GRD24.md:84:bound of lem:tl5-hfe-face (b), or a remark about these. None uses 𝔨₁ in another way, so (c) and the theorems' "every
+notes/reviews/R-P-RIG0.md:54:  - Measurability does not block an evaluation, but a sentence on upper integrals is advisable (§10).
+notes/reviews/R-P-RIG0.md:387:   - What should be done: a sentence in the setting of thm:tl5-hfpsi4 and thm:tl5-hfpsi, or in sec:tl5-hfxi, saying
+notes/reviews/R-P-RIG0.md:487:  - The rows are regenerated with the lines of their labels, and the row of lem:tl5-hfxi-choices takes m2's wording.
+notes/reviews/R-P-RIG0.md:526:  - Measurability is best settled by a sentence that the constants' integrals over t are upper integrals.
+notes/reports/A-APPC3.md:298:- **A1. Appendix text, the paragraph under the table (new lines 1247–1250).** One sentence is inserted after the (2, D_A)
+notes/reports/P-GRD25.md:4:five lemmas, a definition, two theorems and a remark. It is built on round 24's thm:tl5-hfpi4 and thm:tl5-hfpi, with 𝔰₁
+notes/reports/P-GRD26.md:13:The section has four lemmas, a definition, two theorems and a remark. It is built on round 25's thm:tl5-hfomega4 and
+notes/reports/RIG-LIE.md:263:every cell in both domains. κ = κ′ = 0.01 is the program's choice (the chapter leaves κ free in (0, 1/4]; RIG-AUD1 N5),
+notes/reports/RIG-S3-A2.md:152:K_rec^r (the chapter leaves υ free; item 5 takes υ₀, the 𝔷^υ terms carrying μ^½ and μ). Over D* (seed 2): K_rec^r ≤
+notes/reports/SCOPE-K.md:293:  𝔲 falls to 87–237 at s1 and 62–143 at s2, §2.1). Drafting: the definition rewritten and one sentence of the proof of
+notes/reports/SCOPE-K.md:500:**X, the zeroth-order remainders of 𝔛₁, level four [SK_X1 = 2].** One clause, one bound, one sentence, one definition:
+notes/reports/SCOPE-K.md:592:- **X rests on a clause read from a proof.** The split |Ψ|² = 𝔨₀^j P₀, |D̂Ψ|² ≤ 𝔨₂′ P₁, P₀ + P₁ ≤ e_o + κ′ e_i is in the
+notes/reports/SCOPE-K.md:667:   a proof (lem:tl5-hfj-face (a)), one bound added to lem:tl5-hfomega-fam (c), one sentence of the proof of
+notes/reports/SCOPE-L.md:430:    𝔠^(β)_n) 𝔓′ + 𝔠^(β)_n 𝔓) and 𝔠^(D,7)_n 𝔰_P′, 𝔠^(β)_n the first sum with its −1; one sentence in the proof of
+notes/reports/SCOPE-L.md:517:     apart. One definition (𝔰_P′, 𝔓′), one split in eq:tl5-hfd-words and a sentence in each of two proofs. It reaches
+notes/reviews/R-A-APPC3.md:75:- one minor finding is in the appendix text's wording of the (2, D*) alternative, which can be read as allowing the
+notes/reviews/R-A-APPC3.md:166:The appendix does not state the tie rule (n-2).
+notes/reviews/R-A-APPC3.md:299:## m-4 — the (2, D*) alternative should not let the pairs be mixed, and the outcome should say which pair (1247–1250)
+notes/reviews/R-P-GRD25.md:33:- **The Comparison.** Every figure was reproduced from the records, two roundings and one sentence apart (n2). The
+notes/reviews/R-P-GRD25.md:35:  give for the text's 𝔜′ ≤ old is loose, and "admissible" there means admissible in the evaluator's forms (n3).
+notes/reviews/R-P-GRD25.md:454:**n2 (nit), P:636–645, Comparison §3: two roundings and one sentence.**
+notes/reviews/R-P-GRD26.md:360:  10^0.256, so round 25's admissibility would refuse these choices and the products admit them, the evaluator testing
+notes/reviews/R-P-GRD26.md:363:  and the face-by-face test is what admits the options.
+notes/reviews/R-P-GRD26.md:392:  - the index Λ beside the background coefficients Λ_a (the proof's wording keeps them apart);
+notes/reports/P-GRD27.md:14:The section has two lemmas, a definition, two theorems and a remark. It is built on round 26's thm:tl5-hflambda4 and
+notes/reports/P-SLABTXT.md:33:- lem:tl5-hft-face itself is unchanged. The proof of lem:tl5-hfxi-choices gets one sentence citing the new paragraph.
+notes/reports/P-SLABTXT.md:198:Upper integrals are cleaner for the text as a whole:
+notes/reports/P-SLABTXT.md:264:- When the proved evaluation's text is written, it should say that 𝔲_M and the options are fixed per τ₁-slab. Options
+notes/reports/PHI-G.md:461:  - The chapter leaves κ free in (0, 1/4].
+notes/reports/PORT-B.md:439:**This bound is my derivation; the text does not state it.** It uses three steps:
+notes/reports/SCOPE-R.md:518:  (bound/10, rounded down). Or, if the author wants the certificates started before WP-H, re-pin provisionally from
+notes/reports/SLAB-G.md:177:  of lem:tl5-hft-face (5992–5993), which the text leaves free from one t to the next; a wild choice makes
+notes/reports/SLAB-G.md:179:  by a constant upper bound per slab, which bounds every choice, measurable or not; the text needs one clause (§6,
+notes/reports/SLAB-G.md:185:  directly by one sentence in the text (§6, item 5) [R-SLAB-G].
+notes/reports/SLAB-G.md:338:  separately (the evaluator's split form, ϱR_ϱ + η₀R₀) and for the text's sup of the combination at the record's
+notes/reports/SLAB-G.md:894:   for continuity. **A shorter route the text could take:** 𝔲_M is used only through lem:tl5-hfe-face on the faces
+notes/reports/SLAB-G.md:896:   under suprema over such faces; on each τ₁ is constant. A sentence at the end of lem:tl5-hfxi-choices (10260) would
+notes/reports/SLAB-G.md:897:   admit the per-slab value directly: "For N = 4 the weight 𝔲_M may also be any positive function of τ₁ alone that is
+notes/reports/SLAB-G.md:900:6. **Measurability of the brackets in t** (§1.4) [R-SLAB-G]: the one freedom the text leaves is the numbers α, β, ρ of
+notes/reports/SLAB-G.md:902:   choice; the text's own integral needs a clause there, for instance: "with numbers α, β, ρ fixed for each face
+notes/reports/WPF.md:1388:   the reader's edition wants the stub route's numbers to stand for the text's, lem:tl5-hfxi-choices would need a
+notes/reviews/R-P-SLABTXT.md:13:  Λ^R_k and λ_k are taken into account (M1). The text leaves these bounds as free as α, β and ρ.
+notes/reviews/R-P-SLABTXT.md:187:**What is wrong.** The text does not say that the intervals cover the values of τ₁. A positive function of τ₁ that is
+notes/reviews/R-PHI-C.md:53:**n** (wording, or a robustness nit):
+notes/reviews/R-PHI-C.md:275:  A(0,0)). F3's 2⁻⁵ rule, and §4's halving of the level-0 cells in t, may not be needed; that wants a check at u* and on
+notes/reviews/R-PHI-G.md:50:§7's recipe at it. m4–m6 are gaps in the report that I closed by measurement; n1–n10 are wording. With the fixed module
+notes/reviews/R-PHI-G.md:57:change a bound; n wording. Report lines are the original's (`S/reader/reports/PHI-G.md`, 06200aa7); code lines are
+notes/reviews/R-PORT-B.md:44:| 3. ℵ2, counts by kind and 𝔎^ℵ | **confirmed**; two wording slips in the controls table (n1, n2) |
+notes/reviews/R-PORT-B.md:47:| 6. Seed 1's order-2 table | **confirmed**: every cell's bound holds, the table covers D*, and `done = False` only means the budget ran out; the report should say so (m5) |
+notes/reviews/R-PORT-B.md:163:  2.9824 → 2.8863, and the table prints 2.9826 → 2.8865. Each column is right for its own source; the caption should say
+notes/reviews/R-PORT-B.md:331:The wording is corrected in n6.
+notes/reviews/R-PREFLIGHT.md:99:- **n**: wording.
+notes/reviews/R-PREFLIGHT.md:108:**What is wrong.** `pf_sf` (pf7 353–368) departs from the text's faces in two ways:
+notes/reviews/R-PREFLIGHT.md:439:- *So the same-floor row is admissible under the text's own practice.* Two conditions:
+notes/reviews/R-SLAB-G.md:55:m (a gap or mislabel that does not change a bound) and n (wording). Report line numbers are those of
+notes/reviews/R-SLAB-G.md:62:| m1 | report 806–814 (§6 item 5), 164–168 | The 𝔲_M limit argument has one wrong word and two omissions. "𝔱_(3,1) decreasing" does not give "at most the larger of its values at the two neighbouring 𝔲_M's" for the ∘
+notes/reviews/R-SLAB-G.md:63:| m2 | report 159–163, 818–819 | "Observation (not a defect found)" understates it. The brackets' measurability in t is a real, narrow gap in the text: the numbers α, β, ρ of lem:tl5-hft-face (5992–5993) that set 𝔳₀, 
+notes/reviews/R-SLAB-G.md:70:| n2 | integrals.py 283–290; report 24–27 | The option of a slab is the one of least 𝔜^Λ_(1,t), not of least contribution to the closing, in which the same option also enters 𝔯_M through 𝔜′. Valid (every choice is),
+notes/reviews/R-SLAB-G.md:71:| n3 | report 218–229 (§2.3) | The margins of `exp_half_up`, `exp_neg_up`, `wint` and `wint_neg` (4u, 8u) assume libm's exp and expm1 faithful to about an ulp and, for `wint`, x = a_max h/2 below about 4. Both hold here (x < 0.1
+notes/reviews/R-SLAB-G.md:147:- It should say that the continuous 𝔲_M is taken as a function of τ₁ alone (a ramp in τ₁ on each window), so that it is
+notes/reviews/R-SLAB-G.md:154:**A shorter route the text could take.** 𝔲_M enters only through lem:tl5-hfe-face (7460–7470) at the step for Y₁
+notes/reviews/R2-P-SLABTXT.md:303:- The three wordings are identical.
+notes/reviews/R2-P-SLABTXT.md:325:  - The paragraph's "its supremum a_o(t) over Σ₁(t, v*)" repeats the base's wording.
+notes/reports/W-DEC.md:188:over the cell), and is the evaluator's choice admissible under the text at all. Chapter 87 at md5 134adfed.
+notes/reports/W-DEC.md:243:**Verdict.** Every choice the evaluator makes is admissible under the text. Where the record's W sits below the proved
+notes/reports/W-L2.md:92:*What the text admits.* lem:tl5-hfj-face (b) (ch. 87, 9189–9262) lets the steps of first order use their own family of
+notes/reports/WP-D.md:71:- F1: a provisional run proves nothing for the text. The text's constants are those of each case's production ĝ, and
+notes/reports/WP-D.md:85:- A provisional run is proved about the provisional table and is FLOAT for the text.
+notes/reports/WP-D.md:386:   are FLOAT for the text.
+notes/reports/WP-D.md:461:4. **Production ĝ for 1S, 2A and 2S.** Without them, only a provisional run (FLOAT for the text) is possible for those
+notes/reports/WPE-K.md:34:Nothing in this report proves admissibility for the text's 𝔅_N. That needs WP-D's enclosures, which do not exist yet.
+notes/reports/WPE.md:133:∂φ ≥ 0 holds at every node of D^κ in all four cases (computed by R-WPE). So for prop:tl5-hf-linear the text admits the
+notes/reports/WPE.md:137:What would settle the question is a sentence of the author's extending rem:tl5-hf-weight to hypothesis (b), with the
+notes/reports/WPE.md:809:6. **Questions for the text, none blocking:**
+notes/reports/WPH.md:70:   - F3: P-APPC2 does not state the budget split on which its targets depend.
+notes/reports/WPH.md:71:   - F4: SCOPE-R's M5 wording.
+notes/reports/WPH.md:72:   - F5: a remark on strictness.
+notes/reports/WPH.md:743:[11.346979, 11.347022] for the text's W on stub letters (+0.0499), and 11.928498 with PORT-B's proved letter-free parts
+notes/reports/WPH.md:780:| F1 | The evaluator's 𝔰₁ does not satisfy the 𝔵 condition of eq:tl5-hfxi-x (87:9969–9970), (5/8)𝔰₁K₃/(1 − 𝔰₁) ≤ 𝔵^z, exactly, on rows it records: at c_r = 1, θ = 0.875 and 1 in (1, D_A); 0.5, 0.6875, 0.75
+notes/reports/WPH.md:782:| F3 | P-APPC2 1231–1234 defines the targets as "one tenth of the bound that its closing needs", but the bound depends on how the closing's budget is split, and the appendix does not state the split: what sp divides, the 1/10 margin 
+notes/reports/WPH.md:783:| F4 | SCOPE-R row M5 (194) says δ_w's budget runs "through the split sp". In the chain δ^Ξ = ε̄ in full, not a share of it, and sp splits ε̄ between f and ϱ only (§1.3). | wording | SCOPE-R |
+notes/reports/WPH.md:784:| F5 | The chain gives 𝔰_*^ℵ ≤ 𝔰₁ at the bounds, with equality possible if every budget is tight at once; the theorem needs strict inequality (87:11991). At the targets it is strict with room (𝔰_*/𝔰₁ ≤ 0.517 (0.73
+notes/reports/WPP.md:36:   - Three points are readings, not quotations (§1.2): 𝔨_B in 𝔎′ and 𝔎^ℵ is max(𝔷, 𝔤₁); 𝔮_(jj′) is formed as its
+notes/reports/WPP.md:49:     - (b) 𝔵^ψ as the maximum over the run's (𝔰_♭, θ), a value the text admits [R-WPP]:
+notes/reports/WPP.md:152:  in `KKp_` and `KDn_`). This is a reading, not a quotation. max(𝔷, 2) would be larger. [R-WPP] In the four cases the
+notes/reports/WPP.md:160:  s_N[𝔤] (10088); a clause at its end would make the substitution a quotation: "and so is every constant formed with
+notes/reports/WPP.md:518:- [R-WPP] The text admits it: lem:tl5-hfxi-thresholds (a) (9969–9973) lets 𝔵^ψ be any number in [0, 1) at or above the
+notes/reports/WPP.md:538:  least x times the ratio at the choice. The bound above is a bound of the size. The text admits x·R22Q as well
+notes/reviews/R-PHI-F.md:35:report's wording in two places of substance (m1, m2) and fifteen small ones (n1–n15), all made in
+notes/reviews/R-PHI-F.md:70:  line 30's "t at 2⁻⁴ halves either" reads better as doubling the t half-width to 2⁻⁴. Fix the wording.
+notes/reviews/R-W-DEC.md:35:| m3 | m | S/wdec/wdproved.py 76–77, 90; W-DEC.md 270, 328 | `o2_cover` (`cov2`) accepts a box as covered when the sources' volume falls short of it by up to 10⁻⁹ relative (`abs(sum − qv) ≤ 1e-9 qv`), while its docstring s
+notes/reviews/R-WPE-K.md:26:but one sentence (m3).
+notes/reviews/R-WPE-K.md:34:budget rests on a sign fact the report does not state, which holds (m7). The rest are labels and wording.
+notes/reviews/R-WPE-K.md:36:As the report itself says, nothing here proves admissibility for the text's 𝔅_N: every number is FLOAT until WP-D's
+notes/reviews/R-WPE-K.md:44:m (a gap or mislabel that changes no bound), n (wording). Line numbers are of WPE-K.md (md5 6c584e14) unless a file is
+notes/reviews/R-WPE-K.md:73:**Fix:** "ϑ₁ 0.005613, ϑ₂ 0.03" etc., and one sentence on what the case line fixes (fixed copy).
+notes/reviews/R-WPE-K.md:124:**m7. The uniform 0.199 % widening needs a fact the report does not state.** Lines 97–98 and 709–712. From "(1 +
+notes/reviews/R-WPE-K.md:342:four inputs. The argument needs a sign fact it does not state, which holds (m7, measured).
+notes/reviews/R-WPE.md:24:gives (m2), and the text has a remark that offers the evaluator's own reading for prop:tl5-hf-linear, which §1 does not
+notes/reviews/R-WPE.md:30:m (a gap or mislabel that changes no bound), n (wording). Line numbers are of WPE.md (md5 628e72d0) unless a file is
+notes/reviews/R-WPE.md:68:stub, everywhere between them (m2). So for prop:tl5-hf-linear the text itself admits the evaluator's reading. What it
+notes/reviews/R-WPE.md:118:τ-reading's clamp at u* adds (0.0228 a_o(u_N))", and add a sentence after line 525 that the D_A deltas include it.
+notes/reviews/R-WPE.md:198:(m3). PREFLIGHT and S-RIG already treat the strip as an extrapolation; WPE should say its B0 baselines are short of it.
+notes/reviews/R-WPE.md:231:on pairs is right in substance and stronger than needed (n3); the text does not state it, and it is needed in the
+notes/reviews/R-WPF.md:22:sits on one of them) and seven points of wording or precision. The fixed copy `S/rwpf/WPF.fixed.md` (md5 6e59de2a)
+notes/reviews/R-WPF.md:77:text's value when the forms are constant along the curves (9165, 9231); the report does not say so. Fix: one sentence
+notes/reviews/R-WPH.md:34:about what the selftests cover; eight n findings correct wording, line numbers, md5s and the cost and memory figures.
+notes/reviews/R-WPH.md:103:  place" wording and the attribution of the differences are finding m2. With the comparison done exactly
+notes/reviews/R-WPH.md:205:  The tolerance at levelM_dz.py 2513 admits the grid point on 15 of the 18 failing rows; on 3 the float xa equals it.
+notes/reviews/R-WPH.md:247:  row per distinct pin of f, not "a few rows". **Fix:** the figures and the wording (fixed copy).
+notes/reviews/R-WPP.md:19:two of them want one sentence each in the text. Neither effect named in §5.3 can put a proved S_F below the text's.
+notes/reviews/R-WPP.md:55:so x·R22Q is a value the text admits. Fix: (c) states the sign; §6 item 4 says the record would give the size (fixed
+notes/reviews/R-WPP.md:64:everywhere. The text needs a sentence in def:tl5-hfaleph-constants after 11967: "In 𝔎′ and 𝔎^ℵ, 𝔨_B is max(𝔷, 𝔤₁), as
+notes/reviews/R-WPP.md:85:s_N[𝔤] (10088) and, in passing, in rem:tl5-hfxi-what (10512–10513). A clause at the end of (a) would make the
+notes/reviews/R-WPP.md:88:**n2 ((b) is also admitted by the text).** Report lines 46, 478–483. lem:tl5-hfxi-thresholds (a) (9969–9973) lets 𝔵^ψ be
+notes/reviews/R-WPP.md:89:any number in [0, 1) at or above the right side of eq:tl5-hfxi-x, so x·R22 is a value the text admits; it is above the
+notes/reviews/R-WPP.md:90:smallest such value at the choice, which is what mode R puts in its place. "Attributed to the evaluator" should say so.
+notes/reviews/R-WPP.md:93:**n3 (selftest wording against the assertions).** Report lines 280–282. T3 and T5 assert containment or a relative
+notes/reviews/R-WPP.md:151:  The text needs the sentence of m2. With 𝔷 ≥ 2.83 at every node of the four dumps, the two forms give the same value.
+notes/reviews/R-WPP.md:216:its points, and the text admits it (n2).
+notes/reviews/R-W-L2.md:16:the floor test give theirs. Levers (a) and (d) are constructions the text admits and are proved where the report says;
+notes/reviews/R-W-L2.md:236:estimate. One sentence is wrong in its reason: the constant continuation is a choice of rates, not "the text's φ" (n1).
+notes/reviews/R-WP-CPF2.md:178:time the module relies on the proof, and `edges` asserts the two ends (cpfsplit.py l.55). Fix the wording.
+notes/reviews/R-WP-L4.md:187:- **Fix:** the wording, in the fixed copy and in the fixed docstring. Every value is a bound whatever s2batch is, and the
+notes/reviews/R-WP-Z.md:38:| m2 | m | WP-Z §7 item 9 (lines 519–520) | Attributes "the weights are WPE's" to WP-CPL's report and calls it a sentence for WP-CPL's reader. The sentence is R-WP-CPL's (R-WP-CPL.md 143; STATUS 301–302); WP-CPL's report carries
+notes/reviews/R-WP-Z.md:45:| n4 | n | WP-Z §4 lines 231–232 | "reproduce final3's L0 bit for bit …, so G0 optimised exactly the weights the ruling asks for": the reproduction shows final3 evaluated its objective on the seed weights (plumbing). That its se
+notes/reviews/R-WP-Z.md:139:it is FLOAT. That is all WP-Z needs (n4 on wording). Not rerun (49.8 CPU-s); selftest C8 repeats it for seed 1 and

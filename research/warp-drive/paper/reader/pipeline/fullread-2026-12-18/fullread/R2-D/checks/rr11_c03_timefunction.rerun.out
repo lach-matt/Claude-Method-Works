@@ -1,0 +1,8 @@
+htilde_F = -L*kappa*x**2*xihat - 2*L*kappa*xihat + 2*L*kappa - epsilon*etahat1**2*t
+htilde_F - [2 kappa L (1 - xihat) - kappa L x^2 xihat - eps t etahat1^2] = 0
+kappa=1: htilde_F = -2  vs claimed lower bound kappa*L/2 = 1/4: FAILS
+kappa=10: htilde_F = -20  vs claimed lower bound kappa*L/2 = 5/2: FAILS
+kappa=1000: htilde_F = -2000  vs claimed lower bound kappa*L/2 = 250: FAILS
+on |xihat|<=1/2, |etahat|<=1/2: htilde_F >= kappa L - kappa L x^2/2 - eps t/4  (min over the box)
+coefficient of etahat1^2 in h_F: -t*(epsilon*x**(2*L) - 1) (positive for eps x^(2L) < 1)
+EXIT 0 (1 s)

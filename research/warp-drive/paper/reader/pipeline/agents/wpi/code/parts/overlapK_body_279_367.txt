@@ -1,0 +1,89 @@
+        emax = max(abs(float(vr[0]) - 0.5), abs(float(vr[1]) - 0.5))
+        E4 = [24 / math.factorial(4 - k) * emax ** (4 - k) if k <= 4 else 0.0 for k in range(K + 3)]
+        def wb(a, b):        # |d_xi^a d_v^b (chi psi)| for the strip kind
+            cu = PHI[a] / (2 * dxi) ** a if kind in ('xi', 'corner') else (1.0 if a == 0 else 0.0)
+            cv = PHI[b] / (2 * dv) ** b if kind in ('v', 'corner') else (1.0 if b == 0 else 0.0)
+            return cu * cv
+        def leib_e4(Bp, wfun):
+            out = np.zeros(miB.n)
+            for k, (b1, b2, b3) in enumerate(miB.L):
+                s = 0.0
+                for a1 in range(b1 + 1):
+                    for c2 in range(b2 + 1):
+                        for d2 in range(b2 - c2 + 1):
+                            r2 = b2 - c2 - d2
+                            m = math.comb(b1, a1) * math.factorial(b2) // (math.factorial(c2) * math.factorial(d2) * math.factorial(r2))
+                            s += m * E4[c2] * wfun(a1, d2) * Bp[miB.ix[(b1 - a1, r2, b3)]]
+                out[k] = s * U
+            return out
+        BQ = {F: leib_e4(BG[F], lambda a, b: 1.0 if a == 0 and b == 0 else 0.0) for F in FN}
+        BdF = {F: sum(leib_e4(B, wb) for B in BD[F]) for F in FN}
+        # seed bounds on a subdivision of the strip
+        nsx, nsv = nsub
+        sR = {}; sW = {}; sO = {}; Rmin = 1e300; Omin = 1e300; Omax = 0.0; p1b = None; p2b = None
+        for q1 in range(nsx):
+            x0 = float(xr[0]) + float(xr[1] - xr[0]) * q1 / nsx; x1 = float(xr[0]) + float(xr[1] - xr[0]) * (q1 + 1) / nsx
+            xb = arb((x0 + x1) / 2, (x1 - x0) / 2 * U)
+            pa, pb = series_p(xb, K + 3)
+            p1b = pa if p1b is None else [max(a, b) for a, b in zip(p1b, pa)]; p2b = pb if p2b is None else [max(a, b) for a, b in zip(p2b, pb)]
+            for q2 in range(nsv):
+                v0 = float(vr[0]) + float(vr[1] - vr[0]) * q2 / nsv; v1 = float(vr[0]) + float(vr[1] - vr[0]) * (q2 + 1) / nsv
+                vb = arb((v0 + v1) / 2, (v1 - v0) / 2 * U)
+                bnd, rmin, omin, omax = seed_bounds(xb, vb, K + 3)
+                for key, val in bnd['R'].items(): sR[key] = max(sR.get(key, 0.0), val)
+                for key, val in bnd['W'].items(): sW[key] = max(sW.get(key, 0.0), val)
+                for key, val in bnd['O'].items(): sO[key] = max(sO.get(key, 0.0), val)
+                Rmin = min(Rmin, rmin); Omin = min(Omin, omin); Omax = max(Omax, omax)
+        # field derivative bounds (orders <= K + 2) on the hull of F_e + theta dF
+        BF = {}
+        for F in FN:
+            b = BQ[F] + BdF[F]
+            if F in ('R', 'W'):
+                sd = sR if F == 'R' else sW
+                b = b + np.array([sd.get((bb[0], bb[1]), 0.0) if bb[2] == 0 else 0.0 for bb in miB.L])
+            BF[F] = b * U
+        # the 2-jet inputs as DMs with gradients
+        qidx = {(F, d): n for n, (F, d) in enumerate((F, d) for F in FN for d in JD)}
+        DM.NQ = len(qidx)
+        def jet(F, d):
+            dd = JD[d]
+            arr = np.array([BF[F][miB.ix[tuple(a + b for a, b in zip(bb, dd))]] for bb in mi.L])
+            g = np.zeros((DM.NQ, mi.n)); g[qidx[(F, d)], 0] = 1.0
+            return DM(arr, 0.0, g)
+        Jx = {F: {d: jet(F, d) for d in JD} for F in FN}
+        Rlo = Rmin - BQ['R'][0] - BdF['R'][0]
+        Jx['R'][''].lo = Rlo
+        P1 = DM(np.array([p1b[bb[0]] if bb[1] == 0 and bb[2] == 0 else 0.0 for bb in mi.L]))
+        P2 = DM(np.array([p2b[bb[0]] if bb[1] == 0 and bb[2] == 0 else 0.0 for bb in mi.L]))
+        J = {}
+        for F in FN:
+            jx = Jx[F]
+            J[F] = {'': jx[''], 'u': P1 * jx['u'], 'v': jx['v'], 'x': jx['x'], 'uu': P1 * P1 * jx['uu'] + P2 * jx['u'],
+                    'uv': P1 * jx['uv'], 'vv': jx['vv'], 'ux': P1 * jx['ux'], 'vx': jx['vx'], 'xx': jx['xx']}
+        X = DM(np.array([1.0 if bb == (0, 0, 0) else (1.0 if bb == (0, 0, 1) else 0.0) for bb in mi.L]))
+        Sx = (DM.const(2) * J['m'][''] + DM.const(2) * J['n']['']) / 3
+        ES = dmexp(Sx)
+        Om = DM(np.array([sO.get((bb[0], bb[1]), 0.0) if bb[2] == 0 else 0.0 for bb in mi.L]), Omin)
+        PW = DM(np.array([(BQ['W'] + BdF['W'])[miB.ix[bb]] for bb in mi.L]), 0.0, None)
+        gW = np.zeros((DM.NQ, mi.n)); gW[qidx[('W', '')], 0] = 1.0; PW.g = gW
+        OM2 = Om * dmexp(DM.const(2) * PW)
+        OM2.lo = Omin * math.exp(-2 * PW.d[0]) / U
+        f = regular_components(X, J, ES, OM2, one=DM.const(1))
+        Rr = J['R']['']
+        rho = (Rr * Rr) * (Rr * Rr) / math.sqrt(72)
+        # Lambda_alpha = sum_q sum_{beta <= alpha} C(alpha, beta) g[q, beta] sup|d^(alpha - beta) dJ_q|
+        dJ = np.zeros((DM.NQ, mi.n))
+        for (F, d), q in qidx.items():
+            dd = JD[d]
+            dJ[q] = [BdF[F][miB.ix[tuple(a + b for a, b in zip(bb, dd))]] for bb in mi.L]
+        lam = {}
+        for ab, e in f.items():
+            E = rho * e
+            G = E.g if E.g is not None else np.zeros((DM.NQ, mi.n))
+            tot = np.zeros(mi.n)
+            for q in range(DM.NQ): tot += mi.conv(G[q], dJ[q])
+            lam[ab] = tot
+        mx_, hx_ = L['xi'][i]; mv_, hv_ = L['v'][j]
+        conv = np.array([float(hx_) ** bb[0] * float(hv_) ** bb[1] for bb in mi.L])      # to (t, sigma, x)
+        lam_tsx = {ab: (v * conv).tolist() for ab, v in lam.items()}
+        byord = {k: max(max(lam_tsx[ab][mi.ix[bb]] for bb in mi.L if sum(bb) == k) for ab in lam_tsx) for k in range(K + 1)}

@@ -1,0 +1,29 @@
+case (2, S) mu 3e-06: s1 (leaf) 5.01231e-05 (evaluator HMAX 0.000173554, PORT-B stand-in 5.20661e-05), x^psi 0.00105461, x^psi_q 0.0198805; h = 2e-4 >= s1
+chart-cell stub at 200 node boxes reproduces the node values: True
+C_(E,0)(y)^2 in [7.957733407543e-05, 7.957759444628e-05], C_(E,0)(y^h)^2 in [1.308547328817e-04, 1.308549978069e-04] (y0 = 1.111111e+11, y1 = 3.333333e+05, y0h = 3.333333e+08); 0s
+cover: 16024 cells, jets + tier2 + terms 50s; If max 0.2176, Ih max 0.2176; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 2.05/3.56/7.03
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 9s; 21 forms selected
+  refine 0: 16024 cells, 2 hot pieces, 1 hot cells, best piece bound exp(9.0769); 1s
+  refine 1: 16027 cells, 2 hot pieces, 3 hot cells, best piece bound exp(9.0546); 2s
+  refine 2: 16038 cells, 2 hot pieces, 5 hot cells, best piece bound exp(9.0178); 3s
+  refine 3: 16055 cells, 2 hot pieces, 6 hot cells, best piece bound exp(8.9973); 5s
+  refine 4: 16077 cells, 2 hot pieces, 15 hot cells, best piece bound exp(8.9773); 6s
+  refine 5: 16136 cells, 2 hot pieces, 44 hot cells, best piece bound exp(8.9575); 8s
+  refine 6: 16306 cells, 2 hot pieces, 117 hot cells, best piece bound exp(8.9452); 10s
+  refine 7: 16901 cells, 2 hot pieces, 427 hot cells, best piece bound exp(8.9408); 14s
+  refine 8: 19288 cells, 2 hot pieces, 2286 hot cells, best piece bound exp(8.9388); 24s
+  refine 9: 33288 cells, 2 hot pieces, 15043 hot cells, best piece bound exp(8.9375); 75s
+  refined face tables: 33288 cover cells, 76s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 33288 cover cells, s_u = 0.5, 136s; status FLOAT
+EntryAleph built: 33288 cover cells, 277s wall
+ported tables: 21 forms, s_u 0.5 (k_dir) / 0.5 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 33288 cover cells; 8s
+query level 0: {"level": 0, "cells": 512, "infinite": 512, "entry_txtPi1L2": Infinity, "entry_txtPi1L": Infinity, "entry_Pi1L2": Infinity, "entry_Pi1L": Infinity, "entry_txtold": Infinity, "entry_old": Infinity}
+query level 1: {"level": 1, "cells": 4096, "infinite": 0, "entry_txtPi1L2": 3110123081946065.5, "entry_txtPi1L": 3146819657445204.5, "entry_Pi1L2": 3110278978855787.5, "entry_Pi1L": 3146977393794257.0, "entry_txtold": 3170506840116439.0, "entry_old": 3170665763800680.0}
+query level 2: {"level": 2, "cells": 4144, "infinite": 0, "entry_txtPi1L2": 2739900381508498.5, "entry_txtPi1L": 2772224047748662.0, "entry_Pi1L2": 2740037720768446.5, "entry_Pi1L": 2772363007253065.5, "entry_txtold": 2793083042744647.0, "entry_old": 2793223047819522.5}
+query level 3: {"level": 3, "cells": 4192, "infinite": 0, "entry_txtPi1L2": 2640740890268375.5, "entry_txtPi1L": 2671887866874340.5, "entry_Pi1L2": 2640873259095371.5, "entry_Pi1L": 2672021796963470.5, "entry_txtold": 2691983088210471.5, "entry_old": 2692118025585430.0}
+query level 4: {"level": 4, "cells": 4240, "infinite": 0, "entry_txtPi1L2": 2533920472284602.0, "entry_txtPi1L": 2563816280746910.5, "entry_Pi1L2": 2534047486669789.5, "entry_Pi1L": 2563944793678628.0, "entry_txtold": 2583124625586552.0, "entry_old": 2583254106361410.5}
+query level 5: {"level": 5, "cells": 4288, "infinite": 0, "entry_txtPi1L2": 2332774135972239.5, "entry_txtPi1L": 2360289049090640.5, "entry_Pi1L2": 2332891067768601.0, "entry_Pi1L": 2360407360089629.5, "entry_txtold": 2378032156421456.0, "entry_old": 2378151356805054.0}
+query level 6: {"level": 6, "cells": 4356, "infinite": 0, "entry_txtPi1L2": 2204064483918502.0, "entry_txtPi1L": 2230068033188304.5, "entry_Pi1L2": 2204174964061190.0, "entry_Pi1L": 2230179816775540.2, "entry_txtold": 2246873911326287.5, "entry_old": 2246986537318919.5}
+cell over evaluator nodes: {"krec_Pi1L2/x_krec": {"cells": 3402, "min": 0.081608594439811, "med": 0.14603432414478268, "max": 0.35513406947513104, "below_1": 3402}, "C1L2/x_C1": {"cells": 3402, "min": 0.07901903926895626, "med": 0.14040546042738655, "max": 0.35119391655298665, "below_1": 3402}, "CP0_txt/x_CP0v": {"cells": 3402, "min": 0.10446893191321675, "med": 0.1557486903972216, "max": 0.2927474219914341, "below_1": 3402}, "entry_txtPi1L2/x_CP": {"cells": 3402, "min": 0.08160859443981103, "med": 0.14819192305330126, "max": 0.35513406947513126, "below_1": 3402}}
+W sup: {"entry_txtPi1L2": 15.343224296441228, "entry_txtPi1L": 15.348318112369942, "entry_Pi1L2": 15.343246065184466, "entry_Pi1L": 15.348339881113182, "entry_txtold": 15.351578701635116, "entry_old": 15.351600470378354}
+DONE (2, S) cpu 243s wall 311s VmHWM 623 MB

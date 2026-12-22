@@ -1,0 +1,20 @@
+*(iii) The adjoint.* By [[thm:i-c-4-3]] (3) the annihilator of the range of
+N_tf((2L_b)^(·), 1) : 𝒳(β) → 𝒴(β) is ker_(𝒳*) N_tf(1)^(*h); by (ii) the operator is injective, so it suffices that its
+index is 0. Consider the family P̂_τ, τ ∈ [0, 1], at θ = 0 with the common orders. P̂_1 = (2L_b)^(·) and P̂_0 = □^(·) on
+S²T*. 𝒳 does not depend on τ, and τ ↦ N_tf(P̂_τ, 1) is continuous in the norm of bounded maps 𝒳 → 𝒴 (the differences are
+as in Step 6). Let I_τ be the indicial family of P̂_τ(0), apply [[lem:iii-f1-2-4]] with X := 2 and 𝒯 = [0, 1], and for β″
+not the real part of a root of I_τ, |β″ − β| < 1, put
+
+    G(τ) := ind_τ(β″) − Σ_π (n_π(τ, β″) − dim W_π),
+
+n_π(τ, β″) the number of roots of I_τ on W_π with real part < β″, with multiplicity. The sum is finite: for d(π) ≥ d_0
+no root on W_π has |Re ι| ≤ 2 for any τ, so by continuity n_π(τ, β″) is its value at τ = 0, where the roots on W_π are
+those of □̄, dim W_π of them ≤ 0 and dim W_π of them ≥ 2 ([[lem:iii-a1-2-3]]: −d and d + 2), so the term is 0. G does
+not depend on β″: by [[lem:iii-f1-3-1]] (through intermediate weights, finitely many roots lying between),
+ind_τ(β_2) − ind_τ(β_1) is the number of roots with real part in (β_1, β_2), which is the change of the sum. G is
+locally constant: near τ_0 choose β″ that no root of the finitely many components meeting the strip has as real part
+for τ near τ_0 (the roots move continuously); then ind_τ(β″) is locally constant (a norm-continuous family of Fredholm
+operators on fixed spaces) and so is the sum. So G(1) = G(0). At τ = 0 and β″ = β, ind = 0 (□^(0) is invertible,
+[[prop:i-c-5-3]] and [[cor:i-c-5-2]] (a)) and the sum is 0 (the roots of □̄ split evenly about (0, 2)). At τ = 1 and
+β″ = β the sum is 0 by [[prop:iii-f1-2-3]] (b) on every W_π (no root has real part in (0, 1], so n_π(1, β) counts the
+roots with real part ≤ 0, dim W_π of them). Hence ind_1(β) = 0. ∎

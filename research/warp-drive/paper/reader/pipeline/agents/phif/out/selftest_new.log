@@ -1,0 +1,30 @@
+gram: deviation 0.00e+00 (want <= 1e-10); mutant drop_epszb 7.68e-01 (want > 1e-3)
+enclosure at FIX_NODE (method tm, nb 4):
+  k 0: Gmax 0.236199 / float 0.236198 = 1.0000   Gw 0.236199 / float 0.236198 = 1.0000
+  k 1: Gmax 1.39855 / float 1.35575 = 1.0316   Gw 1.70528 / float 1.60389 = 1.0632
+  k 2: Gmax 3.49481 / float 3.28825 = 1.0628   Gw 7.50849 / float 6.85687 = 1.0950
+  k 3: Gmax 13.4331 / float 12.376 = 1.0854   Gw 36.1737 / float 31.0786 = 1.1639
+  contains the floats: True; within x1.2 / x1.3: True
+negative control (mutant drop_q5, must be rejected):
+  k 0: Gmax 0.236199 / float 0.236198 = 1.0000   Gw 0.236199 / float 0.236198 = 1.0000
+  k 1: Gmax 1.21492 / float 1.35575 = 0.8961   Gw 1.49703 / float 1.60389 = 0.9334
+  k 2: Gmax 3.06509 / float 3.28825 = 0.9321   Gw 6.71961 / float 6.85687 = 0.9800
+  k 3: Gmax 11.7497 / float 12.376 = 0.9494   Gw 32.6324 / float 31.0786 = 1.0500
+  rejected: True
+phase domain [0, pi/4]^2 + Klein images vs the whole torus (nb 1, k <= 2):
+  largest relative difference: words 4.09e-16, root over the words 7.44e-16 (want <= 1e-12); 54 word-cell values are 0 in both
+PHI-F: words of length >= 2 in Ball arithmetic (deep = 2, forced at mu = 1), at FIX_NODE:
+  k 0: Gmax 0.236199 / float 0.236198 = 1.0000   Gw 0.236199 / float 0.236198 = 1.0000
+  k 1: Gmax 1.39855 / float 1.35575 = 1.0316   Gw 1.70528 / float 1.60389 = 1.0632
+  k 2: Gmax 3.49481 / float 3.28825 = 1.0628   Gw 7.50849 / float 6.85687 = 1.0950
+  k 3: Gmax 13.4331 / float 12.376 = 1.0854   Gw 36.1738 / float 31.0786 = 1.1639
+  contains the floats: True; within x1.2 / x1.3: True; fast / full Gmax 1.000000 1.000000 1.000000 1.000001, Gw 1.000000 1.000000 1.000001 1.000004
+  negative control (drop_q5, deep = 2, must be rejected):
+  k 0: Gmax 0.236199 / float 0.236198 = 1.0000   Gw 0.236199 / float 0.236198 = 1.0000
+  k 1: Gmax 1.21492 / float 1.35575 = 0.8961   Gw 1.49703 / float 1.60389 = 0.9334
+  k 2: Gmax 3.06509 / float 3.28825 = 0.9321   Gw 6.71962 / float 6.85687 = 0.9800
+  k 3: Gmax 11.7497 / float 12.376 = 0.9494   Gw 32.6326 / float 31.0786 = 1.0500
+  rejected: True
+SELFTEST PASS (870 s)
+RUSAGE cpu 171.5 s wall 871.2 s maxrss 641 MB
+EXIT 0 after 872 s

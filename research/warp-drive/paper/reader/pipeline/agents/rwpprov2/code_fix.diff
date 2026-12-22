@@ -1,0 +1,797 @@
+# cons/wpf/wpfrun.py  was 903f8356c5afaf8c388aacef948c2df7  now dd45c6a6421474435c3ce9c68acfc6df
+--- /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/cons/wpf/wpfrun.py	2026-12-12 23:26:55.067353874 +0000
++++ cons/wpf/wpfrun.py	2026-12-13 06:56:48.165806282 +0000
+@@ -219,9 +219,13 @@
+         return tuple(rdn(v, 64) for v in e1), tuple(rdn(v, 64) for v in e7)
+ 
+     def _bo_lo(self, I, el):
+-        """PORT-B's lower b_o (for Sigma^Pi membership) with varpi' per cover cell (PORT-B read a scalar stand-in)"""
++        """PORT-B's lower b_o (for Sigma^Pi membership) with varpi' per cover cell (PORT-B read a scalar stand-in).
++        R-WP-PROV2 (R-WP-F1 m1, the coordinator's decision): varpi' = 6 rho_1'^2 + 36 rho_2'^2 >= 0 (wpf.varpip,
++        87:6523), so its lower end is clamped at 0.  On store-served cells the store's 0 arrives rounded outward as
++        -1.5e-323 and sqrt(2 varpi'_lo) was NaN, so Sigma^Pi failed closed there.  np.maximum keeps a NaN (fails closed)
++        and is the identity wherever the lower end is >= 0, as it is on every stub cell."""
+         lD, lJ, _, _ = el
+-        vp = self.prov['varpi'].lo(I['_bx'])
++        vp = np.maximum(self.prov['varpi'].lo(I['_bx']), 0.0)
+         k2j = np.maximum(I['k0_lo'], I['k2p'][1])
+         return rdn(I['dgam_lo'] ** 2 * (lD * np.sqrt(I['k2p'][1]) + (lJ + np.sqrt(2 * vp)) * np.sqrt(k2j)) ** 2, 16)
+ 
+# cons/wph/h_conv.py  was 78dcf05e5c140ae7fa79063c765e0629  now 103eecff895adafb8bef0cbc19ea3bc4
+--- /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/cons/wph/h_conv.py	2026-12-12 23:28:57.478468873 +0000
++++ cons/wph/h_conv.py	2026-12-13 06:25:02.451382530 +0000
+@@ -18,6 +18,16 @@
+ --s1 is then required and must equal it exactly.  Everything read goes into the case file's 'consumers' block (paths,
+ sha256s, values, s1), which hbind.py checks.  With --store, --W/--SF/--dW/--dSF are refused.
+ 
++R-WP-PROV2 fix (code_fix): with --store, (1) --F-base/--G-base are refused: the stub-relative form puts the case's hand
++value, moved by the difference to an unbound file, into the row, so the row's W or S_F would not be F's or G's; (2) a
++provider refusal of any served value (a row's K3, an element's G_rho, the store itself) is a refusal of the conversion
++and no case file is written: a store-read case file carries only served values (a C_f record refusal is kept as a
++note, C_f is not served); (3) the case file's 'provider' block records the arguments (the hand case's path and sha256,
++scase, expect, s1, keys, G's K, phi-stub), so hbind.py can redo the conversion and compare; (5) a case that already
++carries a 'consumers' or 'provider' block is refused: h_conv converts the hand case, never a converted one, because it
++replaces the consumers block (a consumers.rowc entry from rowc.py hconv would be dropped while its rows stayed; R-WP-G1
++M2).  G's row constants enter after h_conv (rowc.py hconv) and hbind.py binds them with --rowc.
++
+ usage: h_conv.py CASE.json OUT.json [--store RUN --scase 1A [--expect tB2]] [--s1 EXACT]
+        [--F DIGESTS|OUTPUT [--F-key K] [--F-base OUTPUT]] [--G DIGESTS|OUTPUT [--G-key K] [--G-K K] [--G-base OUTPUT]]
+        [--W log10W | --dW dec] [--W-label L] [--SF log10SF | --dSF dec] [--SF-label L]     (stub only)
+@@ -102,7 +112,7 @@
+         v, s1 = _value(name, o, key, K)
+     except (KeyError, TypeError) as e:
+         raise ConvRefused('%s: the output has no %s (%s)' % (name, key, e))
+-    rec.update(log10=v, s1=s1, K=K)
++    rec.update(log10=v, s1=s1, K=K, status=o.get('status'))
+     if base:
+         b = json.load(open(base))
+         vb, s1b = _value(name, b, key, K)
+@@ -115,8 +125,8 @@
+     ap = argparse.ArgumentParser()
+     ap.add_argument('case'); ap.add_argument('out')
+     ap.add_argument('--store'); ap.add_argument('--scase', default='1A'); ap.add_argument('--expect', default='')
+-    ap.add_argument('--W'); ap.add_argument('--W-label', default='FLOAT')
+-    ap.add_argument('--SF'); ap.add_argument('--SF-label', default='FLOAT')
++    ap.add_argument('--W'); ap.add_argument('--W-label')      # default FLOAT; with --store read from the output (fix 4)
++    ap.add_argument('--SF'); ap.add_argument('--SF-label')
+     ap.add_argument('--dW'); ap.add_argument('--dSF')        # stub only: decades by which the store moved F's W, G's S_F
+     ap.add_argument('--F'); ap.add_argument('--F-key', default='entry_txtPi1L2'); ap.add_argument('--F-base')
+     ap.add_argument('--G'); ap.add_argument('--G-key', default='wpp.SF_o'); ap.add_argument('--G-K'); ap.add_argument('--G-base')
+@@ -126,9 +136,16 @@
+     a = ap.parse_args(argv)
+     if a.store and any(x is not None for x in (a.W, a.SF, a.dW, a.dSF)):
+         raise ConvRefused('with --store, W and S_F reach H from F\'s and G\'s output files (--F, --G), never typed')
++    if a.store and (a.F_base or a.G_base):              # R-WP-PROV2 fix (1)
++        raise ConvRefused('with --store, W and S_F are F\'s and G\'s own outputs: --F-base/--G-base (the case\'s hand value '
++                          'moved by the difference to an unbound file) are refused')
+     if (a.F and (a.W or a.dW)) or (a.G and (a.SF or a.dSF)):
+         raise ConvRefused('a value from an output file and a typed value for the same quantity')
+     C = json.load(open(a.case))
++    if 'consumers' in C or 'provider' in C:                 # R-WP-PROV2 fix (5), R-WP-G1 M2
++        raise ConvRefused('the case already carries a %s block: h_conv converts the hand case, never a converted one (it '
++                          'replaces the consumers block, so an entry such as consumers.rowc would be dropped while the rows '
++                          'it set stayed)' % ' and '.join(k for k in ('consumers', 'provider') if k in C))
+     rep = dict(case=a.case, rows=[], elements=[], refusals=[])
+     St = None
+     sd0 = None
+@@ -150,6 +167,14 @@
+             if 'base' in r and (r['base']['s1'] is None or Fr(str(r['base']['s1'])) != Fr(str(a.s1))):
+                 raise ConvRefused('%s\'s base output was formed with s1 %s, not --s1 %s' % (nm, r['base']['s1'], a.s1))
+         C['consumers'] = cons
++    # R-WP-PROV2 fix (4): with --store the label is the output's own: the first word of F's 'status' (FLOAT on every run
++    # so far), FLOAT for G, whose output records none.  A typed label that differs is refused, never carried
++    for nm, q in (('F', 'W_label'), ('G', 'SF_label')):
++        own = ((cons.get(nm) or {}).get('status') or 'FLOAT').split()[0] if a.store and nm in cons else None
++        if own is not None and getattr(a, q) not in (None, own):
++            raise ConvRefused('with --store the %s label is the output\'s own (%s), not --%s %s'
++                              % ('W' if nm == 'F' else 'S_F', own, q.replace('_', '-'), getattr(a, q)))
++        setattr(a, q, own or getattr(a, q) or 'FLOAT')
+     if a.store:
+         try:
+             St = SP.Store(a.store, a.scase, expect=(SP.PILOT_EXPECT[a.expect] if a.expect else None))
+@@ -211,7 +236,14 @@
+             rep['refusals'].append('store moved during the read: %s -> %s' % (rep['store_digest'], rep['store_digest_after']['digest']))
+             json.dump(rep, open(a.out.replace('.json', '') + '.prov.json', 'w'), indent=1, default=str)
+             print('REFUSED store-moved'); sys.exit(3)
+-        C['provider'] = dict(store=os.path.abspath(a.store), store_digest=rep['store_digest'])
++        hard = [r for r in rep['refusals'] if not r.startswith('C_f element')]      # R-WP-PROV2 fix (2)
++        if hard:
++            json.dump(rep, open(a.out.replace('.json', '') + '.prov.json', 'w'), indent=1, default=str)
++            raise ConvRefused('the provider refused %d value(s), first: %s. A store-read case file carries only served values; '
++                              'none is written' % (len(hard), hard[0]))
++        C['provider'] = dict(store=os.path.abspath(a.store), store_digest=rep['store_digest'],     # fix (3): the arguments
++                             args=dict(case=dict(path=os.path.abspath(a.case), sha256=_sha(a.case)), scase=a.scase,
++                                       expect=a.expect, s1=a.s1, F_key=a.F_key, G_key=a.G_key, G_K=a.G_K, phi_stub=a.phi_stub))
+     rep['consumers'] = cons
+     json.dump(C, open(a.out, 'w'), indent=1)
+     json.dump(rep, open(a.out.replace('.json', '') + '.prov.json', 'w'), indent=1, default=str)
+@@ -229,6 +261,38 @@
+         print('REFUSED %s' % e); sys.exit(3)
+ 
+ 
++class served_fixture:
++    """R-WP-PROV2: a test fixture, never used outside a selftest.  The tB2b pilot holds element (2, 1) only and no gphi
++    record, so the provider refuses every row's K3 (D^kappa is not inside its elements) and every G_rho; the fixed
++    h_conv then writes no case file.  Inside this context the provider (in this process only) serves K3 at a row's theta
++    as 0.999 times the hand case's K3 at that theta (CASE), and a synthetic G_rho per element, so the binding logic can
++    be tested on served values that keep H admissible (the pilot's own k3 over cells 200 and 201, 4,058.8 at 11/16, is
++    above the case's 2,749.6, and at the case's s1 every row then fails a hypothesis).  Nothing here is a value of any
++    store."""
++    def __init__(self, case):
++        self.k3 = {Fr(str(r['theta'])): float(r['K3']) * 0.999 for r in json.load(open(case))['rows']}
++
++    def __enter__(self):
++        import storeprov as SP
++        self.SP = SP; self.old = (SP.Store.all_leaves_in_Dk, SP.Store.element_record, SP.Store.k3_sup)
++        k3 = self.k3
++
++        def leaves(St):
++            return []
++
++        def k3_sup(St, mu, theta, sb, kept=None):
++            v = k3[Fr(theta)]
++            return dict(k3=v, psi=v, psinu=v, leaves=0, fixture=True)
++
++        def record(St, kind, e):
++            return dict(Grho=10.0 + e[0] + 0.5 * e[1]), dict(fixture=True, kind=kind)
++        SP.Store.all_leaves_in_Dk = leaves; SP.Store.element_record = record; SP.Store.k3_sup = k3_sup
++        return self
++
++    def __exit__(self, *x):
++        self.SP.Store.all_leaves_in_Dk, self.SP.Store.element_record, self.SP.Store.k3_sup = self.old
++
++
+ def selftest():
+     """negative controls for the consumer reading (R-WP-PROV m3), on fixtures and a copy of the tB2b pilot store"""
+     import tempfile, shutil, io, contextlib
+@@ -264,9 +328,15 @@
+         fd, gd = dig('F', fo), dig('G', go)
+         out = os.path.join(d, 'conv.json')
+         base = [case, out, '--store', run, '--expect', 'tB2', '--s1', s1x]
++        # R-WP-PROV2: without the fixture the pilot's refusals stop the conversion and no case file is written
++        refuses('[R] the provider refuses the pilot\'s K3 rows and G_rho: no case file is written', base + ['--F', fd, '--G', gd])
++        ok('[R] ... and nothing was written', not os.path.exists(out))
++        FX = served_fixture(case); FX.__enter__()
+         with contextlib.redirect_stdout(io.StringIO()):
+             convert(base + ['--F', fd, '--G', gd])
+         C = json.load(open(out))
++        ok('[R] with served values (fixture): every row\'s K3 PROVED from the store, G_rho per element, the arguments recorded',
++           all(r['K3']['label'] == 'PROVED' for r in C['rows']) and C.get('elements') and C['provider']['args']['s1'] == s1x)
+         ok('W and S_F from the output files: row W = 10^12 (up 2 ulps), S_F = 10^15, the consumers block names both sha256s',
+            Fr(C['rows'][0]['W']['value']) >= 10 ** 12 and Fr(C['rows'][0]['S_F']['value']) >= 10 ** 15
+            and C['consumers']['F']['output_sha256'] == _sha(fo) and C['consumers']['G']['digests_sha256'] == _sha(gd))
+@@ -285,10 +355,19 @@
+         go3 = os.path.join(d, 'G3.json'); json.dump(dict(steps=[dict(K=50, wpp=dict(SF_o=15.0))], s1_used=dict(s1='1/10000')), open(go3, 'w'))
+         refuses('G formed at another s1 is refused', base + ['--G', dig('G3', go3)])
+         refuses('a G step at a K it did not run is refused', base + ['--G', gd, '--G-K', '200'])
+-        # the stub-relative form: base output hashed, the case value moved by the difference
++        # the stub-relative form: base output hashed, the case value moved by the difference (stub only, R-WP-PROV2)
+         fb = os.path.join(d, 'Fbase.json'); json.dump(dict(log10W=dict(entry_txtPi1L2=11.5), s1_exact=s1x), open(fb, 'w'))
++        refuses('[R] --F-base with --store is refused', base + ['--F', fd, '--F-base', fb])
++        refuses('[R] --W-label PROVED with --store is refused (F\'s output says FLOAT)', base + ['--F', fd, '--G', gd, '--W-label', 'PROVED'])
++        refuses('[R] --G-base with --store is refused', base + ['--G', gd, '--G-base', go])
++        cr_ = json.load(open(case)); cr_['consumers'] = dict(rowc=dict(path='rowc.json', sha256='0' * 64, rows=[]))
++        case_r = os.path.join(d, 'case_with_rowc.json'); json.dump(cr_, open(case_r, 'w'))
++        refuses('[R] a case that already carries a consumers block (rowc.py hconv before h_conv) is refused',
++                [case_r, out + '.r', '--store', run, '--expect', 'tB2', '--s1', s1x, '--F', fd, '--G', gd])
++        ok('[R] ... and nothing was written', not os.path.exists(out + '.r'))
++        FX.__exit__()
+         with contextlib.redirect_stdout(io.StringIO()):
+-            convert(base + ['--F', fd, '--F-base', fb])
++            convert([case, out, '--s1', s1x, '--F', fo, '--F-base', fb])
+         C = json.load(open(out)); w0 = json.load(open(case))['rows'][0]['W']
+         r = Fr(C['rows'][0]['W']['value']) / Fr(str(w0))
+         ok('with --F-base the case W moves by F - F_base = 0.5 decades (ratio %.6f)' % float(r), abs(float(r) / 10 ** 0.5 - 1) < 1e-12
+# cons/wph/hbind.py  was f15ced58401112cd3013a1231969802e  now 78a31760dd5582e5398d17a9c3727a31
+--- /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/cons/wph/hbind.py	2026-12-12 23:31:05.336801881 +0000
++++ cons/wph/hbind.py	2026-12-13 07:09:46.331376156 +0000
+@@ -25,9 +25,23 @@
+ of the set without its file paths (store run directory, case, output and digests paths), so the same content bound from
+ another directory gives the same id; every sha256 stays in it.
+ 
++R-WP-PROV2 fix (code_fix): with --store, bind (1) refuses a consumer read through --F-base/--G-base (the row would hold
++the case's hand value moved by the difference to an unbound file, not the consumer's figure), and (2) redoes the
++conversion: h_conv.convert from the hand case the case file records (its sha256 checked), this store, the --input
++digests and the recorded s1, keys and K, into a scratch directory beside CONV, and requires the result to equal CONV
++in every field but file paths (rows: K3, s1, W, S_F and their labels; elements: G_rho; consumers; provider).  So a row
++edited after h_conv, a K3 or G_rho the store did not serve, or a case file written without the provider's arguments is
++refused, and BOUND means every store-derived value of H's input was read from that store and those outputs.
++(3) G's row constants (R-WP-G1 M2): `rowc.py hconv` sets R_rho and R_0 into the rows at G's theta after h_conv and
++records consumers.rowc.  A case file that carries consumers.rowc is refused unless --rowc names that rowc.json; then its
++sha256 must be the one the case file records, it must have read the set's store digest and s1, the G output it read
++must still hash to its record and name the same store (before = after, not moved) and s1, the rows at its theta must
++hold its R_rho and R_0, and the case file may differ from h_conv's redone output only there and in consumers.rowc.
++The set records it under 'rowc'.  rowc is bound only to a store.
++
+ Exit codes: 0 bound / all hold; 1 a value exceeds its target; 3 refused.
+ usage: hbind.py bind CONV.json HOUT.json --out SET.json [--store RUN] [--input NAME=DIGESTS.json ...]
+-                     [--s1-used NAME=EXACT ...] [--h H.py]
++                     [--s1-used NAME=EXACT ...] [--rowc ROWC.json] [--h H.py]
+        hbind.py check SET.json CERT.json [--store RUN]
+        hbind.py selftest"""
+ import sys, os, json, hashlib, importlib.util, shutil, tempfile
+@@ -81,7 +95,113 @@
+     return m
+ 
+ 
+-def bind(conv, hout, store=None, inputs=(), hpath=H_PATH, s1_used=()):
++def _reconv(conv, C, store, ins, rowc_theta=None):
++    """R-WP-PROV2 fix (2): the conversion redone from the recorded arguments; returns the first differing field or None"""
++    import tempfile, io, contextlib
++    sys.path.insert(0, HERE)
++    import h_conv
++    pv = C.get('provider') or {}
++    a = pv.get('args')
++    if not a:
++        raise Refused('the case file records no h_conv arguments (written by an h_conv before R-WP-PROV2\'s fix): convert again')
++    cp = a['case']['path']
++    if not os.path.exists(cp) or _sha(cp) != a['case']['sha256']:
++        raise Refused('the hand case %s is gone or no longer hashes to the recorded %s' % (cp, a['case']['sha256'][:16]))
++    d = tempfile.mkdtemp(prefix='hbind_reconv_', dir=os.path.dirname(os.path.abspath(conv)))
++    try:
++        out = os.path.join(d, 'reconv.json')
++        argv = [cp, out, '--store', store, '--scase', a['scase'], '--phi-stub', a['phi_stub']]
++        argv += (['--expect', a['expect']] if a['expect'] else []) + (['--s1', a['s1']] if a['s1'] is not None else [])
++        ins = dict(ins)
++        if 'F' in ins:
++            argv += ['--F', ins['F'], '--F-key', a['F_key']]
++        if 'G' in ins:
++            argv += ['--G', ins['G'], '--G-key', a['G_key']] + (['--G-K', a['G_K']] if a['G_K'] is not None else [])
++        try:
++            with contextlib.redirect_stdout(io.StringIO()):
++                h_conv.convert(argv)
++        except h_conv.ConvRefused as e:
++            raise Refused('the conversion, redone from the recorded arguments, is refused: %s' % e)
++        except SystemExit as e:
++            raise Refused('the conversion, redone from the recorded arguments, exited %s' % e.code)
++        C2 = json.load(open(out))
++    finally:
++        shutil.rmtree(d, ignore_errors=True)
++
++    def norm(x):
++        y = json.loads(json.dumps(x)); y.get('provider', {}).pop('store', None)
++        return _nopaths(y)
++    Cx = json.loads(json.dumps(C))
++    if rowc_theta is not None:          # (3): rowc.py hconv's change, already checked against rowc.json, is set aside
++        Cx.get('consumers', {}).pop('rowc', None)
++        for r1, r2 in zip(Cx['rows'], C2['rows']):
++            if abs(float(r1['theta']) - float(rowc_theta)) <= 1e-12:
++                for q in ('R_rho', 'R_0'):
++                    if q in r2:
++                        r1[q] = r2[q]
++                    else:
++                        r1.pop(q, None)
++    A, B = norm(Cx), norm(C2)
++    for k in sorted(set(A) | set(B)):
++        if A.get(k) != B.get(k):
++            if isinstance(A.get(k), list) and isinstance(B.get(k), list) and len(A[k]) == len(B[k]):
++                i = [j for j in range(len(A[k])) if A[k][j] != B[k][j]][0]
++                return '%s[%d] (%s)' % (k, i, A[k][i].get('id') if isinstance(A[k][i], dict) else '')
++            return k
++    return None
++
++
++ROWC_SCHEMA = 'WPG1-ROWC/1'
++
++
++def _rowc(C, rowc, sd, s1):
++    """R-WP-PROV2 fix (3), R-WP-G1 M2: G's row constants, set into the case file by rowc.py hconv, bound as a third
++    input.  Returns the set's record; raises Refused on the first failure."""
++    cr = (C.get('consumers') or {}).get('rowc')
++    if cr is None:
++        raise Refused('--rowc names %s, but the case file carries no consumers.rowc (rowc.py hconv was not applied)' % rowc)
++    Rr = json.load(open(rowc))
++    if Rr.get('schema') != ROWC_SCHEMA:
++        raise Refused('%s is not a %s file' % (rowc, ROWC_SCHEMA))
++    if _sha(rowc) != cr.get('sha256'):
++        raise Refused('the case file carries rowc %s, not %s' % (str(cr.get('sha256'))[:16], _sha(rowc)[:16]))
++    if Rr.get('store_digest') != sd['digest']:
++        raise Refused('rowc read store %s, not the set\'s store %s' % (str(Rr.get('store_digest'))[:16], sd['digest'][:16]))
++    s1r = (Rr.get('s1') or {}).get('s1')
++    if s1r is None or Fr(str(s1r)) != Fr(str(s1)):
++        raise Refused('rowc was formed with s1 %s, not the set\'s s1 %s' % (s1r, s1))
++    g = Rr.get('G') or {}
++    gp = g.get('given')
++    if not gp or not os.path.exists(gp) or _sha(gp) != g.get('given_sha256'):
++        raise Refused('the G output rowc read (%s) is missing or no longer hashes to its record' % gp)
++    o = json.load(open(gp))
++    sb, sa = (o.get('store_before') or {}).get('digest'), (o.get('store_after') or {}).get('digest')
++    if sb != sd['digest'] or sa != sd['digest'] or o.get('store_moved') is not False:
++        raise Refused('the G output rowc read names store %s .. %s (moved %s), not the set\'s %s'
++                      % (str(sb)[:16], str(sa)[:16], o.get('store_moved'), sd['digest'][:16]))
++    gs1 = (o.get('s1_used') or {}).get('s1')
++    if gs1 is None or Fr(str(gs1)) != Fr(str(s1)):
++        raise Refused('the G output rowc read used s1 %s, not the set\'s s1 %s' % (gs1, s1))
++    if g.get('digests'):
++        d = json.load(open(g['digests']))
++        if (_sha(g['digests']) != g.get('digests_sha256') or d.get('rc') != 0 or d.get('moved')
++                or d['before']['digest'] != sd['digest'] or d['after']['digest'] != sd['digest']
++                or os.path.abspath(d.get('output') or '') != os.path.abspath(gp) or d.get('output_sha256') != g['given_sha256']):
++            raise Refused('the digests file of the G output rowc read does not bind it to the set\'s store')
++    rows = [r for r in C['rows'] if abs(float(r['theta']) - float(Rr['theta'])) <= 1e-12]
++    if not rows:
++        raise Refused('no row of the case file is at rowc\'s theta %s' % Rr['theta'])
++    for r in rows:
++        for q in ('R_rho', 'R_0'):
++            if r.get(q) != dict(value=Rr['rows'][q]['hi'], label=Rr['rows'][q]['label']):
++                raise Refused('row %s: %s is %s, not rowc\'s' % (r.get('id'), q, r.get(q)))
++    return dict(path=os.path.abspath(rowc), sha256=_sha(rowc), store_digest=Rr['store_digest'], s1=str(Fr(str(s1r))),
++                theta=Rr['theta'], G=dict(output=gp, output_sha256=g['given_sha256'], digests_sha256=g.get('digests_sha256')),
++                R_rho=dict(hi=Rr['rows']['R_rho']['hi'], label=Rr['rows']['R_rho']['label']),
++                R_0=dict(hi=Rr['rows']['R_0']['hi'], label=Rr['rows']['R_0']['label']))
++
++
++def bind(conv, hout, store=None, inputs=(), hpath=H_PATH, s1_used=(), rowc=None):
+     C = json.load(open(conv)); HO = json.load(open(hout))
+     H = _load_h(hpath)
+     rep = H.report(H.load_case(json.load(open(conv))), H.run_case(H.load_case(json.load(open(conv)))))
+@@ -106,6 +226,8 @@
+     else:
+         if pv is not None:
+             raise Refused('the case file was read from a store: bind it with --store')
++        if 'rowc' in cons or rowc is not None:      # R-WP-PROV2 fix (3)
++            raise Refused('G\'s row constants (consumers.rowc) are bound only to a store: bind with --store and --rowc')
+         sd = None                                   # a stub run: bound to no store
+     ins = []
+     for name, fn in inputs:
+@@ -147,6 +269,20 @@
+         if store is not None and (rec is None or Fr(str(rec)) != Fr(st['s1'])):
+             raise Refused('%s\'s output records s1 %s, not the set\'s s1 %s' % (name, rec, st['s1']))
+     st['s1_used'] = [dict(name=n, s1=str(Fr(str(v)))) for n, v in s1_used]
++    if store is not None:                                       # R-WP-PROV2 fix
++        based = [nm for nm, cr in cons.items() if 'base' in cr]
++        if based:
++            raise Refused('%s read through a base output: with a store the row must hold the consumer\'s own figure' % ', '.join(based))
++        if 'rowc' in cons and rowc is None:                     # fix (3), R-WP-G1 M2
++            raise Refused('the case file carries G\'s row constants (consumers.rowc, set by rowc.py hconv): name that rowc.json '
++                          'with --rowc, or R_rho and R_0 reach H bound to no store digest and no s1')
++        if rowc is not None:
++            st['rowc'] = _rowc(C, rowc, sd, st['s1'])
++        why = _reconv(conv, C, store, inputs, st['rowc']['theta'] if rowc is not None else None)
++        if why:
++            raise Refused('the case file is not what h_conv writes from its recorded hand case, this store and these runs: '
++                          '%s differs' % why)
++        st['reconv'] = 'equal: h_conv redone from the recorded arguments on this store and these runs'
+     st['set_id'] = set_id_of(st)
+     return st
+ 
+@@ -187,12 +323,14 @@
+             hp = argv[argv.index('--h') + 1] if '--h' in argv else H_PATH
+             ins = [tuple(argv[i + 1].split('=', 1)) for i, x in enumerate(argv) if x == '--input']
+             su = [tuple(argv[i + 1].split('=', 1)) for i, x in enumerate(argv) if x == '--s1-used']
+-            st = bind(conv, hout, store, ins, hp, su)
++            rc_ = argv[argv.index('--rowc') + 1] if '--rowc' in argv else None
++            st = bind(conv, hout, store, ins, hp, su, rc_)
+             open(out, 'w').write(json.dumps(st, indent=1) + '\n')
+             print('BOUND set %s: store %s, s1 %s, row %s, rho_t 10^(%s), f 10^(%s), eta0# %s, eps# %s'
+                   % (st['set_id'][:16], st['store']['digest'][:16] if st['store'] else 'none (stub)', st['s1'],
+                      st['picked_row'], st['targets']['pin_rho_t'], st['targets']['pin_f'],
+-                     st['targets']['eta0_sharp'], st['targets']['eps_sharp']))
++                     st['targets']['eta0_sharp'], st['targets']['eps_sharp'])
++                  + (', rowc %s' % st['rowc']['sha256'][:16] if st.get('rowc') else ''))
+             return 0
+         if argv[1] == 'check':
+             st = json.load(open(argv[2])); cert = json.load(open(argv[3]))
+@@ -275,6 +413,7 @@
+             ho = out.replace('.json', '_h.json')
+             open(ho, 'w').write(json.dumps(H.report(H.load_case(json.load(open(out))), H.run_case(H.load_case(json.load(open(out))))), indent=1) + '\n')
+             return ho
++        FX = h_conv.served_fixture(case); FX.__enter__()             # R-WP-PROV2: served values (test fixture only)
+         conv = os.path.join(d, 'conv.json'); hout2 = conv_of(conv, ['--F', fd, '--G', gd])
+         ok('h_conv with a store writes the provider and consumers blocks',
+            'provider' in json.load(open(conv)) and set(json.load(open(conv))['consumers']) == {'F', 'G'})
+@@ -325,6 +464,95 @@
+         hout5 = os.path.join(d, 'conv5_h.json')
+         open(hout5, 'w').write(json.dumps(H.report(H.load_case(cp), H.run_case(H.load_case(cp))), indent=1) + '\n')
+         refuses('a case whose policy delta is not eps_bar is refused (eps_sharp would not be eps_bar)', lambda: bind(conv5, hout5, run, INS, s1_used=S1U))
++        # R-WP-PROV2: the rows are what h_conv writes from this store and these runs, or the bind is refused
++        def edited(nm, f):
++            cx = json.load(open(conv)); f(cx); p_ = os.path.join(d, nm + '.json'); json.dump(cx, open(p_, 'w'), indent=1)
++            h_ = p_.replace('.json', '_h.json')
++            open(h_, 'w').write(json.dumps(H.report(H.load_case(json.load(open(p_))), H.run_case(H.load_case(json.load(open(p_))))), indent=1) + '\n')
++            return p_, h_
++        def setw(cx):
++            for r_ in cx['rows']:
++                r_['W'] = dict(value='1000', label='FLOAT')
++        refuses('[R] rows\' W edited after h_conv (consumers block intact) is refused', lambda: bind(*edited('ed_w', setw), run, INS, s1_used=S1U))
++        def setk(cx):
++            cx['rows'][2]['K3'] = dict(value='2749.647', label='PROVED')
++        refuses('[R] a row\'s K3 edited after h_conv is refused', lambda: bind(*edited('ed_k', setk), run, INS, s1_used=S1U))
++        def setg(cx):
++            cx['elements'][0]['G_rho'] = dict(value='1', label='PROVED')
++        refuses('[R] an element\'s G_rho edited after h_conv is refused', lambda: bind(*edited('ed_g', setg), run, INS, s1_used=S1U))
++        def setb(cx):
++            fb_ = os.path.join(d, 'Fb_any.json'); json.dump(dict(log10W=dict(entry_txtPi1L2=9.0), s1_exact=s1x), open(fb_, 'w'))
++            cx['consumers']['F']['base'] = dict(output=fb_, output_sha256=hashlib.sha256(open(fb_, 'rb').read()).hexdigest(), log10=9.0, s1=s1x)
++            cx['consumers']['F']['moved_by_dec'] = 2.9
++        refuses('[R] a consumer read through a base output is refused', lambda: bind(*edited('ed_b', setb), run, INS, s1_used=S1U))
++        def seta(cx):
++            cx['provider'].pop('args')
++        refuses('[R] a case file without the provider\'s arguments is refused', lambda: bind(*edited('ed_a', seta), run, INS, s1_used=S1U))
++        # R-WP-PROV2 fix (3), R-WP-G1 M2: G's row constants set by rowc.py hconv after h_conv, bound as a third input.
++        # rowc_set below writes what rowc.py hconv (R-WP-G1's d73256cb) writes; the G output is a minimal stand-in.
++        g1 = os.path.join(d, 'G1.json')
++
++        def g1_out(fn, sd_=dg['digest'], moved=False, s1_=s1x):
++            json.dump(dict(store_before=dict(digest=sd_), store_after=dict(digest=sd_), store_moved=moved, s1_used=dict(s1=s1_),
++                           r_w=dict(phi=dict(R=1.8e17, label='FLOAT'))), open(fn, 'w'))
++            return fn
++        g1_out(g1)
++
++        def mk_rowc(nm, sd_=dg['digest'], s1_=s1x, g_=g1, R0='7425963226041665536'):
++            p_ = os.path.join(d, nm + '.json')
++            json.dump(dict(schema=ROWC_SCHEMA, G=dict(given=g_, given_sha256=_sha(g_)), s1=dict(s1=s1_), store_digest=sd_,
++                           theta='0.6875', rows=dict(R_rho=dict(hi='90915464972367167488', label='FLOAT'),
++                                                     R_0=dict(hi=R0, label='FLOAT'))), open(p_, 'w'), indent=1)
++            return p_
++
++        def rowc_set(nm, rowc_p, after=None):
++            cx = json.load(open(conv)); Rr = json.load(open(rowc_p)); rep_ = []
++            for r_ in cx['rows']:
++                if abs(float(r_['theta']) - float(Rr['theta'])) > 1e-12:
++                    rep_.append(dict(theta=r_['theta'], set=[])); continue
++                for q in ('R_rho', 'R_0'):
++                    r_[q] = dict(value=Rr['rows'][q]['hi'], label=Rr['rows'][q]['label'])
++                rep_.append(dict(theta=r_['theta'], set=['R_rho', 'R_0']))
++            cx.setdefault('consumers', {})['rowc'] = dict(path=os.path.abspath(rowc_p), sha256=_sha(rowc_p), rows=rep_)
++            if after:
++                after(cx)
++            p_ = os.path.join(d, nm + '.json'); json.dump(cx, open(p_, 'w'), indent=1)
++            h_ = p_.replace('.json', '_h.json')
++            open(h_, 'w').write(json.dumps(H.report(H.load_case(json.load(open(p_))), H.run_case(H.load_case(json.load(open(p_))))), indent=1) + '\n')
++            return p_, h_
++        rc0 = mk_rowc('rowc'); cg, hg = rowc_set('conv_g', rc0)
++        stg = bind(cg, hg, run, INS, s1_used=S1U, rowc=rc0)
++        hgo = json.load(open(hg)); th_ = [r_ for r_ in json.load(open(cg))['rows'] if abs(float(r_['theta']) - 0.6875) < 1e-12][0]
++        ok('[R] G\'s rows bound with --rowc: rowc\'s sha256, store digest, s1 and R_rho, R_0 in the set; the row at 11/16 holds them',
++           stg['rowc']['sha256'] == _sha(rc0) and stg['rowc']['store_digest'] == dg['digest'] and Fr(stg['rowc']['s1']) == Fr(s1x)
++           and stg['rowc']['R_0']['hi'] == '7425963226041665536' and th_['R_0']['value'] == '7425963226041665536'
++           and stg['set_id'] != st2['set_id'])
++        refuses('[R] G\'s rows in the case file with no --rowc are refused (an unbound rowc)', lambda: bind(cg, hg, run, INS, s1_used=S1U))
++        refuses('[R] --rowc on a case file that carries no consumers.rowc is refused', lambda: bind(conv, hout2, run, INS, s1_used=S1U, rowc=rc0))
++        rc_b = mk_rowc('rowc_b', sd_='f' * 64); cb_, hb_ = rowc_set('conv_gb', rc_b)
++        refuses('[R] a rowc read on another store is refused', lambda: bind(cb_, hb_, run, INS, s1_used=S1U, rowc=rc_b))
++        rc_s = mk_rowc('rowc_s', s1_='1/10000'); cs_, hs_ = rowc_set('conv_gs', rc_s)
++        refuses('[R] a rowc formed at another s1 is refused', lambda: bind(cs_, hs_, run, INS, s1_used=S1U, rowc=rc_s))
++        rc_o = mk_rowc('rowc_o', R0='1')
++        refuses('[R] a rowc.json other than the one the case file records is refused', lambda: bind(cg, hg, run, INS, s1_used=S1U, rowc=rc_o))
++        g1m = g1_out(os.path.join(d, 'G1m.json'), moved=True); rc_m = mk_rowc('rowc_m', g_=g1m); cm_, hm_ = rowc_set('conv_gm', rc_m)
++        refuses('[R] a rowc whose G run saw the store move is refused', lambda: bind(cm_, hm_, run, INS, s1_used=S1U, rowc=rc_m))
++        sav1 = open(g1).read(); g1_out(g1, s1_='1/3')
++        refuses('[R] a rowc whose G output changed after it was read is refused', lambda: bind(cg, hg, run, INS, s1_used=S1U, rowc=rc0))
++        open(g1, 'w').write(sav1)
++
++        def r0_more(cx):
++            for r_ in cx['rows']:
++                if abs(float(r_['theta']) - 0.6875) < 1e-12:
++                    r_['R_0'] = dict(value='1', label='FLOAT')
++        ce_, he_ = rowc_set('conv_ge', rc0, r0_more)
++        refuses('[R] a row at rowc\'s theta holding other than rowc\'s R_0 is refused', lambda: bind(ce_, he_, run, INS, s1_used=S1U, rowc=rc0))
++
++        def other_row(cx):
++            cx['rows'][0]['R_rho'] = dict(value='1', label='FLOAT')
++        co_, ho_ = rowc_set('conv_go', rc0, other_row)
++        refuses('[R] R_rho changed at a row rowc does not set is refused', lambda: bind(co_, ho_, run, INS, s1_used=S1U, rowc=rc0))
++        ok('[R] ... and the honest rowc case still binds after those (G output restored)', bind(cg, hg, run, INS, s1_used=S1U, rowc=rc0)['set_id'] == stg['set_id'])
+         # n4: the same content bound from another directory gives the same set_id; a changed sha256 does not
+         d2 = os.path.join(d, 'elsewhere'); os.makedirs(d2)
+         run2 = os.path.join(d2, 'storecopy'); shutil.copytree(run, run2)
+@@ -376,6 +604,10 @@
+         p = subprocess.run([sys.executable, os.path.join(PROV, 'rundigest.py'), run, '--out', os.path.join(d, 'dg.json')], capture_output=True, text=True)
+         ok('n2: rundigest.py exits 0 on the run with the empty .sha256', p.returncode == 0)
+     finally:
++        try:
++            FX.__exit__()
++        except NameError:
++            pass
+         shutil.rmtree(d)
+     print('%d checks, %d failed' % (n[0], n[1]))
+     return 1 if n[1] else 0
+# drun.sh  was 8343db353a779605d763b3dcf576344d  now 0cbb06e38d8300180180387f67bd34bd
+--- /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/drun.sh	2026-12-12 23:31:37.852202883 +0000
++++ drun.sh	2026-12-13 05:58:19.415360629 +0000
+@@ -11,10 +11,13 @@
+ export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+ P=${WPPROV_HOME:-/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2}
+ RUN=$1; NAME=$2; OUTF=$3; LOG=$4; T=$5; shift 5
+-case "$NAME" in
+-  pass_[0-9]*/[A-Za-z0-9_-]*) ;;
+-  *) echo "drun: NAME must be pass_K/NAME (a pass's own directory), not $NAME"; exit 8;;
+-esac
++# R-WP-PROV2: the whole NAME and LOG are matched, so '..' and '/' cannot take a write outside out/pass_K/ or logs/
++if ! [[ "$NAME" =~ ^pass_[0-9]+/[A-Za-z0-9_-]+$ ]]; then
++  echo "drun: NAME must be pass_K/NAME (a pass's own directory), not $NAME"; exit 8
++fi
++if ! [[ "$LOG" =~ ^[A-Za-z0-9_][A-Za-z0-9_.-]*$ ]]; then
++  echo "drun: LOGNAME must be a plain file name under logs/, not $LOG"; exit 8
++fi
+ D=$P/out/$(dirname $NAME); B=$P/out/$NAME
+ for f in $B.digests.json $B.before.json $B.after.json $P/logs/$LOG "$OUTF"; do
+   if [ -e "$f" ]; then echo "drun: refused, $f exists (no pass overwrites another; move it aside or start pass K+1)"; exit 8; fi
+# prov/precheck.py  was 30dee784ca80bb669c5782de06b5a68e  now a2215b82197e20a285cb9b90f03398f9
+--- /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/prov/precheck.py	2026-12-12 23:46:33.547339981 +0000
++++ prov/precheck.py	2026-12-13 06:15:10.735349905 +0000
+@@ -9,7 +9,12 @@
+   stop      no STOP file (reported, not refused: the owner's)
+   levels    the levels present (levels/Lnn.npz with a matching .sha256) and DONE's level is the last of them
+   installs  the registered extras (config 'extras') include --need NAMES (default cpl,cpf2,ax) and L4 is enabled
+-            ('l4' in config) unless --no-l4
++            ('l4' in config) unless --no-l4.  Registered, not complete: cmd_addq registers an extra before it walks the
++            levels, so the provider's check (step 1) is what shows every sidecar is there
++  procs     R-WP-PROV2: no process names RUN in its command line (a worker.sh, a wpd.py next/work/refine/addq/retol,
++            a wpd_run.sh): read from /proc, nothing signalled.  An addq takes no claim, so the claims test cannot see one
++Two moments use it (R-WP-PROV2): K3-DEC section 7 step 1, before any install, as  precheck.py RUN --need '' --no-l4;
++and after the post-passes, before the provider's step 1, with the defaults.
+ Exit 0 READY, 1 NOT READY (each reason printed), 2 usage.
+ usage: precheck.py RUN [--need cpl,cpf2,ax] [--no-l4] [--json OUT]  |  precheck.py selftest"""
+ import sys, os, json, glob, hashlib
+@@ -30,6 +35,24 @@
+     return out
+ 
+ 
++def run_procs(run):
++    """processes (other than this one and its parents) one of whose arguments is RUN, its realpath, or a path under it"""
++    out, me = [], os.getpid()
++    skip = {me, os.getppid()}
++    names = {os.path.abspath(run).rstrip('/'), os.path.realpath(run).rstrip('/')}
++    for cf in glob.glob('/proc/[0-9]*/cmdline'):
++        pid = int(cf.split('/')[2])
++        if pid in skip:
++            continue
++        try:
++            args = [a.decode('utf-8', 'replace') for a in open(cf, 'rb').read().split(b'\0') if a]
++        except OSError:
++            continue
++        if any(a.rstrip('/') in names or any(a.startswith(n + '/') for n in names) for a in args):
++            out.append('%d %s' % (pid, ' '.join(os.path.basename(a) if i < 2 else a for i, a in enumerate(args))[:160]))
++    return out
++
++
+ def precheck(run, need=('cpl', 'cpf2', 'ax'), l4=True):
+     run = os.path.abspath(run)
+     why, info = [], {}
+@@ -46,7 +69,9 @@
+         info['done'] = done
+         if done.get('complete') is not True:
+             why.append('DONE.json says complete: %s (hot %s at level %s): the run stopped at maxlev short of the tolerance; '
+-                       'the owner runs wpd.py retol RUN thr --maxlev N and the workers go on' % (done.get('complete'), done.get('hot'), done.get('level')))
++                       'before the post-passes (K3-DEC section 7 steps 1 and 4) the owner runs wpd.py retol RUN thr '
++                       '--maxlev N and the workers go on; once an addq has begun nothing is retolled: stop and ask the owner'
++                       % (done.get('complete'), done.get('hot'), done.get('level')))
+         if done.get('hot') != 0:
+             why.append('DONE.json says hot: %s' % done.get('hot'))
+     lg = os.path.join(run, 'refine.log')
+@@ -73,6 +98,10 @@
+     if hc:
+         why.append('claims held (a worker at work): %s' % ', '.join(hc[:8]))
+     info['stop_file'] = os.path.exists(os.path.join(run, 'STOP'))
++    pr = run_procs(run)
++    info['procs'] = pr
++    if pr:
++        why.append('a process names this run (a worker, an addq or another wpd command at work): %s' % '; '.join(pr[:4]))
+     levs = []
+     for p in sorted(glob.glob(os.path.join(run, 'levels', 'L[0-9][0-9].npz'))):
+         rec = open(p + '.sha256').read().split() if os.path.exists(p + '.sha256') else []
+@@ -149,6 +178,16 @@
+         r = run('nol4ok', nol4, l4=False); chk('L4 off accepted with --no-l4', r[0])
+         r = run('stop', lambda d: open(os.path.join(d, 'STOP'), 'w').close()); chk('STOP reported, not refused', r[0] and r[2]['stop_file'])
+         r = run('lev1', lev=1); chk('a complete level-1 run is READY', r[0])
++        r = run('noneed', noext, need=(), l4=False); chk('K3-DEC step 1 form (--need \'\' --no-l4): no install asked', r[0])
++        import subprocess, time
++        d = make(os.path.join(base, 'proc'))
++        sp = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(30)', d])       # stands in for an addq
++        try:
++            time.sleep(0.3)
++            r = precheck(d); chk('a process naming the run refused (an addq takes no claim)', not r[0] and any('names this run' in w for w in r[1]))
++        finally:
++            sp.kill(); sp.wait()
++        r = precheck(d); chk('the same run READY once the process has gone', r[0])
+     finally:
+         shutil.rmtree(base, ignore_errors=True)
+     print('precheck selftest: %d/%d' % (sum(ok_all), len(ok_all)))
+# prov/refine_named.py  was ef85a4dbe5f19114d3e12e5f5b17cae1  now bf64bf391c0de3c205dc896a4f131f4a
+--- /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/prov/refine_named.py	2026-12-13 01:06:17.955318483 +0000
++++ prov/refine_named.py	2026-12-13 07:10:55.087318987 +0000
+@@ -179,6 +179,8 @@
+     for nm, e in cfg.get('extras', {}).items():
+         out.append('#   addq %s with its registered module (md5 %s), repeated to "extra %s: 0 chunks written", then its check'
+                    % (nm, e.get('md5', e.get('module_md5', '?')), nm))
++        if nm == 'ax':                  # R-WP-PROV2 n4: ax refuses at import without these
++            out.append('#     (ax with WPAX_RUN=%s WPAX_NAME=ax WPAX_CPF=cpf2 in its environment)' % run)
+     out.append('#   then the provider\'s tiling check and census (prov/storeprov.py check RUN [--expect NAME]), then precheck.py RUN and a new run digest (rundigest.py)')
+     return out
+ 
+@@ -230,13 +232,22 @@
+     if a.dry_run:
+         rep['dry_run'] = True
+         print(json.dumps(rep, indent=1)); return 0
+-    # write: claim our own lock, write the plan through wpd, then set DONE.json aside (R6), then log
++    # write: claim our own lock, log 'begin' (R-WP-PROV2), write the plan through wpd, then set DONE.json aside (R6),
++    # then log.  A failure before DONE.json is set aside removes the plan this call wrote (DONE.json still stands, so
++    # nothing else can have used it); a kill there leaves the 'begin' record, which --undo resolves.
+     lock = os.path.join(run, 'claims', 'refine_named')
+     os.makedirs(os.path.dirname(lock), exist_ok=True)
+     os.mkdir(lock)
++    fn = os.path.join(run, 'levels', W.lname(new) + '.npz')
++    aside = None
+     try:
++        log_rec(run, dict(action='begin', level=new, time=time.strftime('%FT%TZ', time.gmtime()), wpd=wmd5, program=me))
+         n, nc = W.write_level(run, new, kids[keep], he[par][keep], hp[par][keep], hq[par][keep], cfg, D, plev=hl[par][keep])
+-        fn = os.path.join(run, 'levels', W.lname(new) + '.npz')
++        tf = os.environ.get('RN_TEST_FAIL') if os.environ.get('RN_TMP') and run.startswith(os.environ['RN_TMP'] + '/') else None
++        if tf == 'kill':                                                     # selftest P11 only: a kill here
++            os._exit(9)
++        if tf == 'raise':                                                    # selftest P11 only: a failure here
++            raise Refused('test: a failure between write_level and setting DONE.json aside')
+         if not complete(fn) or same_plan(dict(np.load(fn)), arr):
+             raise Refused('the plan wpd wrote differs from the one computed: %s' % fn)
+         stamp = time.strftime('%Y%m%dT%H%M%SZ', time.gmtime())
+@@ -247,6 +258,13 @@
+                    done_aside=os.path.basename(aside), done_was=dict(level=old.get('level'), complete=old.get('complete'),
+                                                                      hot=old.get('hot'), time=old.get('time')))
+         log_rec(run, rep)
++    except BaseException as ex:
++        if aside is None and os.path.exists(os.path.join(run, 'DONE.json')):
++            for f in (fn + '.sha256', fn):
++                if os.path.exists(f):
++                    os.remove(f)
++            log_rec(run, dict(action='aborted', level=new, time=time.strftime('%FT%TZ', time.gmtime()), why=str(ex)[:300]))
++        raise
+     finally:
+         os.rmdir(lock)
+     print(json.dumps(rep, indent=1))
+@@ -257,7 +275,7 @@
+ def undo(W, run, lev, wmd5, me):
+     """before any chunk of LEV exists: remove the plan and put DONE.json back (the only undo there is)"""
+     levs = W.levels_present(run)
+-    if not levs or lev != max(levs):
++    if not levs or lev not in (max(levs), max(levs) + 1):                  # max + 1: a plan a kill left incomplete
+         raise Refused('undo: L%02d is not the last level' % lev)
+     if held_claims(run):
+         raise Refused('undo: claims held (a worker has taken a chunk)')
+@@ -265,7 +283,27 @@
+         raise Refused('undo: L%02d already has chunks; there is no removal of a computed level' % lev)
+     recs = [json.loads(x) for x in open(os.path.join(run, 'refine_named.log'))] if os.path.exists(
+         os.path.join(run, 'refine_named.log')) else []
+-    last = [r for r in recs if r.get('action') in ('refine-named', 'undo')]
++    last = [r for r in recs if r.get('action') in ('refine-named', 'undo', 'begin', 'aborted')]
++    if last and last[-1].get('action') == 'begin' and last[-1].get('level') == lev:
++        # R-WP-PROV2: a refine-named killed between its 'begin' and setting DONE.json aside.  DONE.json still stands, so
++        # wpd's next hands out no letters job and no L4 job of LEV (no chunk of LEV exists; workers print WAIT); the
++        # plan, if written, is removed, and the empty lock directory the killed call left with it.
++        if not os.path.exists(os.path.join(run, 'DONE.json')):
++            raise Refused('undo: a begin record for L%02d but no DONE.json: not the state a killed refine-named leaves' % lev)
++        fn = os.path.join(run, 'levels', W.lname(lev) + '.npz')
++        for f in (fn + '.sha256', fn):
++            if os.path.exists(f):
++                os.remove(f)
++        lock = os.path.join(run, 'claims', 'refine_named')
++        if os.path.isdir(lock) and not os.listdir(lock):
++            os.rmdir(lock)
++        log_rec(run, dict(action='undo', level=lev, time=time.strftime('%FT%TZ', time.gmtime()), wpd=wmd5, program=me,
++                          restored='nothing to restore: DONE.json was never set aside (a killed refine-named)'))
++        print('undo: L%02d removed (a killed refine-named); DONE.json stood throughout' % lev)
++        return 0
++    if lev != max(levs):
++        raise Refused('undo: L%02d is not the last level' % lev)
++    last = [r for r in last if r.get('action') in ('refine-named', 'undo')]
+     if not last or last[-1].get('action') != 'refine-named' or last[-1].get('level') != lev:
+         raise Refused('undo: the last refine-named record is not for L%02d' % lev)
+     if os.path.exists(os.path.join(run, 'DONE.json')):
+@@ -385,9 +423,12 @@
+         shutil.rmtree(os.path.join(run, 'claims', 'L01', 'c00000'))
+         # undo before any chunk: allowed, and restores exactly
+         snap = {f: sha256f(os.path.join(run, f)) for f in ('config.json',)}
++        snap['DONE.json'] = sha256f(os.path.join(run, rec.get('done_aside', '-'))) if rec.get('done_aside') else None
+         p = rn(run, '--undo', '1')
+-        check('P5 undo before any chunk: plan removed, DONE.json back', p.returncode == 0 and not os.path.exists(
+-            os.path.join(run, 'levels', 'L01.npz')) and os.path.exists(os.path.join(run, 'DONE.json')), p.stdout[-200:])
++        check('P5 undo before any chunk: plan removed, DONE.json back byte for byte, config.json unchanged',
++              p.returncode == 0 and not os.path.exists(os.path.join(run, 'levels', 'L01.npz')) and
++              os.path.exists(os.path.join(run, 'DONE.json')) and snap['DONE.json'] is not None and
++              all(sha256f(os.path.join(run, f)) == h for f, h in snap.items()), p.stdout[-200:])
+         p = rn(run, '--from-plan', os.path.join(pdir, 'L01.npz'))
+         check('P6 again after the undo', p.returncode == 0, p.stdout[-200:])
+         p = rn(run, '--leaf', '0,3')
+@@ -402,6 +443,30 @@
+         check('N11 a refined cell named again: refused (R1)', refused(p, 'not a leaf'), p.stdout[-200:])
+         St2 = SP.Store(run, '1A', expect=exp)
+         check('P8 the provider\'s tiling check accepts the refined store', St2.n_leaves == 8 - 2 + 16, 'leaves %d' % St2.n_leaves)
++        # P11 (R-WP-PROV2): a failure, and a kill, between wpd.write_level and setting DONE.json aside, on a copy
++        runk = os.path.join(base, 'mkill'); shutil.copytree(run, runk)
++        cidk = int(np.load(os.path.join(runk, 'store', 'L01', 'c00000.npz'))['id'][0])
++        dsha = sha256f(os.path.join(runk, 'DONE.json'))
++        envk = dict(env, RN_TEST_FAIL='raise')
++        p = subprocess.run([sys.executable, me, wdir, runk, '--leaf', '1,%d' % cidk], capture_output=True, text=True, env=envk)
++        lg = [json.loads(x) for x in open(os.path.join(runk, 'refine_named.log'))]
++        check('P11a a failure after write_level: refused, the plan removed, DONE.json untouched, an aborted record',
++              refused(p, 'test: a failure') and not glob.glob(os.path.join(runk, 'levels', 'L02.npz*')) and
++              sha256f(os.path.join(runk, 'DONE.json')) == dsha and lg[-1].get('action') == 'aborted', p.stdout[-200:])
++        envk = dict(env, RN_TEST_FAIL='kill')
++        p = subprocess.run([sys.executable, me, wdir, runk, '--leaf', '1,%d' % cidk], capture_output=True, text=True, env=envk)
++        nx = sh(wpd, 'next', runk, '1').stdout.split()
++        check('P11b a kill after write_level: the plan stands beside DONE.json, wpd next hands out nothing (WAIT or DONE)',
++              p.returncode == 9 and complete(os.path.join(runk, 'levels', 'L02.npz')) and nx[:1] in (['WAIT'], ['DONE']),
++              'rc %d next %s' % (p.returncode, ' '.join(nx)))
++        p = rn(runk, '--leaf', '1,%d' % cidk)
++        check('P11c after the kill a new refine-named is refused', p.returncode != 0, p.stdout[-200:])
++        p = rn(runk, '--undo', '2')
++        check('P11d --undo after the kill: plan and lock removed, DONE.json untouched; then refine-named runs again',
++              p.returncode == 0 and not glob.glob(os.path.join(runk, 'levels', 'L02.npz*')) and
++              not os.path.exists(os.path.join(runk, 'claims', 'refine_named')) and
++              sha256f(os.path.join(runk, 'DONE.json')) == dsha and rn(runk, '--leaf', '1,%d' % cidk).returncode == 0,
++              p.stdout[-200:])
+         # P9: a parent whose stored letter is +inf (n3): accepted; the child's pq carries +inf
+         L1z = os.path.join(run, 'store', 'L01', 'c00000.npz')
+         Z = dict(np.load(L1z)); Z['L2'] = Z['L2'].copy(); Z['L2'][0] = np.inf
+# prov/s1file.py  was 3bb6742b8bad8e38a4253a0b0f49868d  now 2aa7769a659e7b8aeb001fce3497bccb
+--- /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/prov/s1file.py	2026-12-12 23:25:29.050456484 +0000
++++ prov/s1file.py	2026-12-13 06:02:53.127347714 +0000
+@@ -115,6 +115,15 @@
+                run_digest=_sha_bytes(_canon(run).encode()), rounding='binary64-down')
+     if k3_source:
+         src['K3_source'] = dict(path=os.path.abspath(k3_source), sha256=_sha_bytes(open(k3_source, 'rb').read()))
++        # R-WP-PROV2: the K3 typed into h.py s1 must be at least the K3 the provider served (storeprov.py k3's 'k3'.'k3');
++        # a smaller one gives an s1 the served K3 does not admit.  Recorded, so load_dict can check it again
++        try:
++            kj = json.load(open(k3_source)); ks = kj['k3']['k3'] if isinstance(kj.get('k3'), dict) else kj['k3']
++        except (OSError, ValueError, KeyError, TypeError) as e:
++            raise S1Refused('--k3-source %s is not storeprov.py k3 output: %s' % (k3_source, e))
++        if Fr(str(argv[1])) < Fr(repr(float(ks))):
++            raise S1Refused('the K3 given to h.py s1 (%s) is below the served K3 %r of %s' % (argv[1], float(ks), k3_source))
++        src['K3_source']['k3'] = repr(float(ks))
+     d = dict(schema=SCHEMA, case=[int(case[0]), str(case[1])], source=src, **_value_fields(f))
+     if store_digest:
+         d['store'] = dict(digest=store_digest)
+@@ -163,6 +172,9 @@
+                 raise S1Refused('h.s1_choice on the recorded arguments does not give %s' % src['h_exact'])
+             if not h_conditions(H, q, src['argv']):
+                 raise S1Refused('s1 fails a condition of s1_choice')
++        ks = (src.get('K3_source') or {}).get('k3')
++        if ks is not None and Fr(str(src['argv'][1])) < Fr(ks):          # R-WP-PROV2
++            raise S1Refused('the H run\'s K3 %s is below the served K3 %s it records' % (src['argv'][1], ks))
+     elif src.get('kind') == 'evaluator-dump':
+         pass
+     else:
+@@ -180,6 +192,8 @@
+     if not rec or rec[0] != _sha_bytes(b):
+         raise S1Refused('%s does not match its .sha256' % path)
+     d = json.loads(b)
++    if 'id' not in d:                                          # R-WP-PROV2: a refusal, not a KeyError below
++        raise S1Refused('%s carries no id' % path)
+     q = load_dict(d, hpath=hpath)
+     if case is not None and [int(case[0]), str(case[1])] != d['case']:
+         raise S1Refused('the file is for case %s, not %s' % (d['case'], list(case)))
+@@ -265,6 +279,19 @@
+         refuses('arguments that do not give the recorded H run are refused', lambda: load_dict(x))
+         s_ = x['source']; s_['run_digest'] = _sha_bytes(_canon(dict(h_md5=s_['h_md5'], argv=s_['argv'], stdout=s_['stdout'])).encode())
+         refuses('the same with the run digest recomputed is refused (h.s1_choice rerun on the arguments)', lambda: load_dict(x))
++        # R-WP-PROV2: the K3 typed into h.py s1 against the served K3 of --k3-source
++        k3f = os.path.join(d, 'k3.json'); json.dump(dict(k3=dict(k3=2749.6474763450733, psi=0, psinu=0)), open(k3f, 'w'))
++        refuses('[R] make-h with a K3 below the served K3 of --k3-source is refused',
++                lambda: make_h(os.path.join(d, 'hk.json'), (1, 'A'), ['0.2', '2749', '0.0003', '0.001875', '0.00022499683598199398', '6'], k3_source=k3f))
++        dk = make_h(os.path.join(d, 'hk.json'), (1, 'A'), ['0.2', '2750', '0.0003', '0.001875', '0.00022499683598199398', '6'], k3_source=k3f)
++        ok('[R] make-h with a K3 at or above the served K3: written, the served K3 recorded',
++           dk['source']['K3_source']['k3'] == repr(2749.6474763450733))
++        x = json.loads(json.dumps(dk)); x['source']['K3_source']['k3'] = '2750.5'; x.pop('id')
++        refuses('[R] a record whose H run used a K3 below its recorded served K3 is refused', lambda: load_dict(x))
++        fz = os.path.join(d, 'noid.json'); x = json.loads(json.dumps(dk)); x.pop('id')
++        bz = (json.dumps(x, indent=1, sort_keys=True) + '\n').encode(); open(fz, 'wb').write(bz)
++        open(fz + '.sha256', 'w').write('%s  noid.json\n' % _sha_bytes(bz))
++        refuses('[R] a file with no id (fresh .sha256) is refused, not a KeyError', lambda: load(fz, (1, 'A')))
+         # the consumer helper
+         os.environ.pop('WPPROV_S1', None)
+         f, info = for_consumer('T', (1, 'A'), 0.00011636501258745998, hmax=7.5e-4, log=lambda s: None)
+# prov/selftest.py  was b39773dc23f355aea7c37bf5d28f4b41  now af29456b0fe41d5d8372896ca3359552
+--- /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/prov/selftest.py	2026-12-12 23:35:04.215348632 +0000
++++ prov/selftest.py	2026-12-13 05:58:19.417030657 +0000
+@@ -480,7 +480,8 @@
+             served[c] = 'REFUSED ' + str(r)
+     v1 = [c for c in served if served[c] == 'v1-residue-free']; gf = [c for c in served if served[c] == 'gf']
+     chk('engine: p1A copy, %d chunks: c00000-c00023 served as v1 residue-free (wpd.py 1477e3e6), c00024-c00044 as wpd.py '
+-        '15288c29 with gffix' % nch, v1 == list(range(24)) and gf == list(range(24, nch)) and nch == 45,
++        '15288c29 with gffix (R-WP-PROV2: at least the 45 of the copy WP-PROV2 took; the live store grows)' % nch,
++        v1 == list(range(24)) and gf == list(range(24, nch)) and nch >= 45,
+         'v1 %s, gf %s, other %s' % (len(v1), len(gf), {c: v for c, v in served.items() if c not in v1 + gf}))
+     g, gm = St.element_record('gphi', (1, 1))
+     chk('engine: the gphi record of element (1, 1) (v1, no gf block) is served: its G^Phi cover has no residue cell',

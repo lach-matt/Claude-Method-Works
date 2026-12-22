@@ -1,0 +1,30 @@
+OK   l.1115 T1 Bernstein min on [0,1/4] = 0.641276 >= 0.641
+OK   l.1115 T1 Bernstein min on [1/4,1/2] = 0.292969 >= 0.292
+OK   l.1115 T1 Bernstein min on [1/2,3/4] = 0.193359 >= 0.193
+OK   l.1115 T1 Bernstein min on [3/4,1] = 0.101562 >= 0.101
+OK   l.1131 T3 Bernstein min on [0,1/2] = 228.682 >= 228
+OK   l.1131 T3 Bernstein min on [1/2,3/4] = 27838.900 >= 27800
+OK   l.1131 T3 Bernstein min on [3/4,1] = 34909.963 >= 34900
+OK   l.1116-1118 T1 piece r 4-16/5: eta_min=0.01465 (0.01464), G lower=3.11996 (3.119), product 0.04566 >= 0.0456
+OK   l.1116-1118 T1 piece r 16/5-13/5: eta_min=0.02754 (0.02753), G lower=1.85786 (1.857), product 0.05112 >= 0.0511
+OK   l.1116-1118 T1 piece r 13/5-11/5: eta_min=0.04848 (0.04847), G lower=0.98378 (0.9837), product 0.04768 >= 0.0476
+OK   l.1116-1118 T1 piece r 11/5-2: eta_min=0.07451 (0.07451), G lower=0.64128 (0.6412), product 0.04778 >= 0.0477
+OK   l.1116-1118 T1 piece r 2-19/10: eta_min=0.09375 (0.09375), G lower=0.52292 (0.5229), product 0.04902 >= 0.049
+OK   l.1116-1118 T1 piece r 19/10-17/10: eta_min=0.10541 (0.1054), G lower=0.43210 (0.432), product 0.04553 >= 0.0455
+OK   l.1116-1118 T1 piece r 17/10-13/10: eta_min=0.13311 (0.1331), G lower=0.43739 (0.4373), product 0.05820 >= 0.0582
+OK   l.1116-1118 T1 piece r 13/10-6/5: eta_min=0.17683 (0.1768), G lower=0.31018 (0.3101), product 0.05483 >= 0.0548
+OK   l.1131-1134 T3 piece r 4-33/10: eta_min=0.01465 (0.01464), G lower=3.01482 (3.014), product 0.04412 >= 0.0441
+OK   l.1131-1134 T3 piece r 33/10-29/10: eta_min=0.02527 (0.02527), G lower=1.74258 (1.742), product 0.04402 >= 0.044
+OK   l.1131-1134 T3 piece r 29/10-27/10: eta_min=0.03613 (0.03612), G lower=1.24315 (1.243), product 0.04490 >= 0.0448
+OK   l.1131-1134 T3 piece r 27/10-13/5: eta_min=0.04384 (0.04383), G lower=1.04872 (1.048), product 0.04593 >= 0.0459
+OK   l.1131-1134 T3 piece r 13/5-5/2: eta_min=0.04848 (0.04847), G lower=0.90034 (0.9003), product 0.04364 >= 0.0436
+OK   l.1131-1134 T3 piece r 5/2-12/5: eta_min=0.05376 (0.05376), G lower=0.79305 (0.793), product 0.04263 >= 0.0426
+OK   l.1131-1134 T3 piece r 12/5-23/10: eta_min=0.05978 (0.05977), G lower=0.70240 (0.7024), product 0.04198 >= 0.0419
+OK   l.1131-1134 T3 piece r 23/10-11/5: eta_min=0.06665 (0.06665), G lower=0.66014 (0.6601), product 0.04400 >= 0.0439
+OK   l.1131-1134 T3 piece r 11/5-2: eta_min=0.07451 (0.07451), G lower=0.55446 (0.5544), product 0.04131 >= 0.0413
+OK   l.1131-1134 T3 piece r 2-17/10: eta_min=0.09375 (0.09375), G lower=0.49850 (0.4985), product 0.04673 >= 0.0467
+OK   l.1131-1134 T3 piece r 17/10-13/10: eta_min=0.13311 (0.1331), G lower=0.34752 (0.3475), product 0.04625 >= 0.0462
+OK   l.1131-1134 T3 piece r 13/10-6/5: eta_min=0.17683 (0.1768), G lower=0.36219 (0.3621), product 0.06402 >= 0.064
+OK   T3: D increasing in y on [0, 1]
+OK   pieces cover I
+done

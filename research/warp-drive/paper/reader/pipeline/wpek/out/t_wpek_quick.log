@@ -1,0 +1,50 @@
+outer polygon contains the boundary of K: x y >= 1         PASS  22 vertices
+outer polygon contains the boundary of K: x + y >= 1       PASS  4 vertices
+outer polygon contains the boundary of K: x >= 1, y >= 1   PASS  2 vertices
+outer polygon contains the boundary of K: x^2 y >= 1       PASS  22 vertices
+negative control: the inner polygon is not outer (x y >= 1) PASS  
+outer polygon of a K containing the origin is empty        PASS  
+int_weights against a dense trapezoid (rel err < 1e-8)     PASS  1.949e-10
+int_weights against a dense trapezoid (rel err < 1e-8)     PASS  1.196e-09
+int_weights against a dense trapezoid (rel err < 1e-8)     PASS  1.397e-10
+int_weights against a dense trapezoid (rel err < 1e-8)     PASS  4.482e-09
+int_weights against a dense trapezoid (rel err < 1e-8)     PASS  1.399e-09
+negative control: int_weights with a shifted end differs   PASS  
+set_kappa() reproduces the default (1/100, 1/100)          PASS  
+set_kappa(1/20, 1/8) moves tau1, tau2 and the diagonal coefficient PASS  
+negative control: after the reset tau2 is the default one  PASS  
+vertices lie on grid or knot lines, inside D^kappa, all tau2-knot crossings PASS  3213 points, 0 missed
+negative control: random points are not on those lines     PASS  
+cand R1 reproduces WPE r1/phi_1A_t (rates)                 PASS  max rel diff 0.00e+00
+cand R1 node lambda = 0.998783 (WPE M3)                    PASS  0.9987829
+chord rows with eps = 0: a_i concave on its knots          PASS  min -1.87e-14
+negative control: without them R1 has strict local minima in a_i PASS  6
+margin 1.01 at the nodes: node lambda <= 1/1.01            PASS  0.9888940
+22 of 22 PASS, cpu 2.1 s, VmHWM 238 MB
+outer polygon contains the boundary of K: x y >= 1         PASS  22 vertices
+outer polygon contains the boundary of K: x + y >= 1       PASS  4 vertices
+outer polygon contains the boundary of K: x >= 1, y >= 1   PASS  2 vertices
+outer polygon contains the boundary of K: x^2 y >= 1       PASS  22 vertices
+negative control: the inner polygon is not outer (x y >= 1) PASS  
+outer polygon of a K containing the origin is empty        PASS  
+tangent cuts: no admissible pair violates a cut            PASS  0 violations
+tangent cuts: tight at the ray points                      PASS  max rel 1.4e-15
+negative control: the cuts alone admit some inadmissible pairs (a relaxation) PASS  92 pairs
+negative control: ray points moved inward violate their own cuts PASS  
+int_weights against a dense trapezoid (rel err < 1e-8)     PASS  1.949e-10
+int_weights against a dense trapezoid (rel err < 1e-8)     PASS  1.196e-09
+int_weights against a dense trapezoid (rel err < 1e-8)     PASS  1.397e-10
+int_weights against a dense trapezoid (rel err < 1e-8)     PASS  4.482e-09
+int_weights against a dense trapezoid (rel err < 1e-8)     PASS  1.399e-09
+negative control: int_weights with a shifted end differs   PASS  
+set_kappa() reproduces the default (1/100, 1/100)          PASS  
+set_kappa(1/20, 1/8) moves tau1, tau2 and the diagonal coefficient PASS  
+negative control: after the reset tau2 is the default one  PASS  
+vertices lie on grid or knot lines, inside D^kappa, all tau2-knot crossings PASS  3213 points, 0 missed
+negative control: random points are not on those lines     PASS  
+cand R1 reproduces WPE r1/phi_1A_t (rates)                 PASS  max rel diff 0.00e+00
+cand R1 node lambda = 0.998783 (WPE M3)                    PASS  0.9987829
+chord rows with eps = 0: a_i concave on its knots          PASS  min -1.87e-14
+negative control: without them R1 has strict local minima in a_i PASS  6
+margin 1.01 at the nodes: node lambda <= 1/1.01            PASS  0.9888940
+26 of 26 PASS, cpu 2.2 s, VmHWM 238 MB

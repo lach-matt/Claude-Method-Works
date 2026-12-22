@@ -1,0 +1,16 @@
+s1A 2_2 N=4 mu=1e-05 f=1e-32.2 Lphi=9.3: entries 1.56e+06 digits 1.74e+07 (11.1/entry) maxdeg [63, 88, 121] pages 2397
+s1A 2_2 N=4 mu=1e-05 f=1e-32.2 f_rho=1e-33.5 Lphi=9.3: entries 2.8e+06 digits 3.77e+07 (13.5/entry) maxdeg [76, 107, 146] pages 5100
+s2A 2_2 N=4 mu=0.0001 f=1e-31.2 Lphi=8.8: entries 1.59e+06 digits 1.75e+07 (11.1/entry) maxdeg [65, 107, 116] pages 2424
+s2A 2_2 N=4 mu=0.0001 f=1e-31.2 f_rho=1e-32.3 Lphi=8.8: entries 2.71e+06 digits 3.56e+07 (13.2/entry) maxdeg [77, 126, 141] pages 4827
+s1D 3_2 N=4 mu=3e-06 f=1e-41.2 Lphi=19.1: entries 6.09e+06 digits 8e+07 (13.1/entry) maxdeg [95, 147, 217] pages 10843
+s1D 3_2 N=4 mu=3e-06 f=1e-41.2 f_rho=1e-42.1 Lphi=19.1: entries 1.11e+07 digits 1.78e+08 (16.0/entry) maxdeg [112, 188, 282] pages 23663
+s2D 2_2 N=4 mu=1e-05 f=1e-38.7 Lphi=13.9: entries 3.94e+06 digits 5.09e+07 (12.9/entry) maxdeg [126, 125, 141] pages 6910
+s2D 2_2 N=4 mu=1e-05 f=1e-38.7 f_rho=1e-39.6 Lphi=13.9: entries 6.7e+06 digits 1.03e+08 (15.3/entry) maxdeg [148, 152, 166] pages 13726
+s1A 2_2 N=6 mu=1e-05 f=1e-43.4 Lphi=11.0: entries 3.14e+06 digits 4.4e+07 (14.0/entry) maxdeg [80, 112, 153] pages 5922
+s1A 2_2 N=6 mu=1e-05 f=1e-43.4 f_rho=1e-45.3 Lphi=11.0: entries 6.61e+06 digits 1.18e+08 (17.9/entry) maxdeg [102, 144, 195] pages 15582
+s2A 2_2 N=6 mu=0.0001 f=1e-42.5 Lphi=10.9: entries 3.45e+06 digits 4.92e+07 (14.3/entry) maxdeg [84, 141, 150] pages 6618
+s2A 2_2 N=6 mu=0.0001 f=1e-42.5 f_rho=1e-44.7 Lphi=10.9: entries 6.7e+06 digits 1.19e+08 (17.7/entry) maxdeg [104, 172, 192] pages 15651
+s1D 3_2 N=6 mu=3e-06 f=1e-55.7 Lphi=23.5: entries 1.29e+07 digits 2.16e+08 (16.8/entry) maxdeg [121, 189, 284] pages 28683
+s1D 3_2 N=6 mu=3e-06 f=1e-55.7 f_rho=1e-57.5 Lphi=23.5: entries 2.61e+07 digits 5.51e+08 (21.1/entry) maxdeg [149, 245, 369] pages 71774
+s2D 2_2 N=6 mu=1e-05 f=1e-52.1 Lphi=15.8: entries 8.27e+06 digits 1.36e+08 (16.4/entry) maxdeg [160, 162, 179] pages 18048
+s2D 2_2 N=6 mu=1e-05 f=1e-52.1 f_rho=1e-55.3 Lphi=15.8: entries 1.63e+07 digits 3.35e+08 (20.6/entry) maxdeg [199, 211, 224] pages 43774

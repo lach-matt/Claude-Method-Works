@@ -1,0 +1,3 @@
+2026-12-11T22:49:38Z start (11926 MB available): python3 wpd.py work pilot/tB2 0 100
+2026-12-11T22:57:31Z L00/c00100 cells 2 cpu 187.7 s (93.83 s/cell) wall 472 s VmHWM 153 MB failed 0 sha ddbf8c2d1b5208f3
+2026-12-11T22:57:31Z end rc=0

@@ -1,0 +1,14 @@
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (plain) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/code_fix/run/wpd_run.sh
+pushed to ccr-test-ckpt (92c5cbf)
+moved: local parts removed after the check
+rc=0
+== after
+clone objects: 3056 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/plain.code_fix/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+- wpd_t1.tar  740bcf2f643a307cf4d08c872a266f4e10c01c7bd77c8c5f6fbffd7ffd973155  moved 2026-12-12T00:57:43Z (branch ccr-test-ckpt at 92c5cbf holds 92c5cbf, 5 files checked by blob id)
+origin head: 92c5cbf WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|3865fd2 B|7b751d7 A|
+parts in origin head: 3
+big.bin in clone's own objects: no
+127M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/plain.code_fix

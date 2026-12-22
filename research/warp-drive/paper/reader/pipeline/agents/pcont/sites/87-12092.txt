@@ -1,0 +1,3 @@
+N ≥ 6, the proof of (g) hold as stated there. The hypotheses of [[thm:tl5-hfaleph4]] hold for the three backgrounds of
+[[app:approximant]], with the data and the choices of their cases ([[thm:tl5-beyond]]); as for [[thm:tl5-hf]] and
+[[thm:tl5-hf4]], those of [[thm:tl5-hfaleph]] are established in this paper for no background at 10 l5.

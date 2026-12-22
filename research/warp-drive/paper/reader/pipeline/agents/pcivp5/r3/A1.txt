@@ -1,0 +1,71 @@
+### Block A1. Addition to the section on the planar shear at an axis (chapter 81)
+
+The text of this block goes into [[sec:class-planar-shear]] after [[lem:class-leaf-reference]]; the Placement section
+gives the position. It bounds the square of the planar shear of a family of states in space-time, on the slices of a
+time function, in every Sobolev norm, linearly in the highest norm, for families that are close to a smooth one only in
+C^5. It rests on the definitions before [[lem:class-leaf-states]] and on the proof of [[lem:class-leaf-differences]].
+
+**Lemma {#lem:class-leaf-tame}** (Tame bounds for the square of the planar shear in space-time.) Let t be a time function
+and x a G-equivariant chart of its slices on a neighbourhood of I × 𝒰̄_(r_*)(p), where I is a compact interval of length
+between 1 and L_I, p is a point of axis 2 with ρ1(p) > 0, r_* ∈ (0, ρ1(p)/4] and 𝒰_δ(p) is the set defined before
+[[lem:class-planar-shear]] in the chart x, the slices {t = const} being spacelike for the metrics considered; on each
+slice the definitions before [[lem:class-leaf-states]] apply, with r_* and 𝒰 := 𝒰_(r_*)(p). A *family of states* on I
+× 𝒰_(r_*)(p) is a G-invariant (g, p_A, Θ_A, q_A) on it whose restriction to each slice is a state, the first derivatives
+of g being those of g in the chart (t, x); we write W := (g, ∂g, p_A, Θ_A) for it, with all first derivatives ∂g in (t,
+x). Let W̊ be a smooth family with bounds (M, c) on every slice, for family A. There are δ_1 > 0 and r > 0 such that for
+every δ ∈ (0, δ_1] and every integer n ≥ 0 there is C_n with the following property. For every family of states W on I ×
+𝒰_(r_*)(p) with ‖W − W̊‖_(C^5) ≤ r there and W − W̊ ∈ H^n(𝒱_4), 𝒱_j := I × 𝒰_(jδ)(p), σ_A[W]², computed on each slice, is
+defined on 𝒱_1, and
+
+    ‖σ_A[W]² − σ_A[W̊]²‖_(H^n(𝒱_1)) ≤ C_n ‖W − W̊‖_(H^n(𝒱_4)),                                          {#eq:class-leaf-tame}
+
+H^n(𝒪) being the space of functions on 𝒪 with all derivatives in (t, x) of order at most n in L²(𝒪). δ_1 and r depend
+only on M, c, ρ1(p), r_*, L_I, the chart and the C^6 norms of W̊; C_n depends also on n, δ and the C^(n+6) norms of W̊,
+and, for n ≥ 10, on an upper bound for ‖W − W̊‖_(H^(n−1)(𝒱_4)).
+
+*Proof.* For r small the C¹ norms of the components of each W(t) differ from those of W̊(t) by at most C r, and so do
+the quantities bounded below in the definition of bounds; so every W(t) and every W̊(t) is a state with bounds (2M, c/2)
+on its slice. Let r_1 and C_0, …, C_4 be the numbers of [[lem:class-leaf-states]] and its proof for (2M, c/2), and δ_1 :=
+min(r_1/4, 1/(9C_0), δ_1′), δ_1′ the number fixed in Step 5 of the proof of [[lem:class-leaf-differences]] for these
+bounds and ů := W̊; all are uniform in t. Let 0 < δ ≤ δ_1. We run Steps 1–7 of the proof of [[lem:class-leaf-differences]]
+(a) for the family W(t), t ∈ I, with U := W and ů := W̊, with every norm taken on I × Q̂, I × Q̂_n and I × Q_ρ, that is
+integrated over t ∈ I as well, in place of the norms at a fixed time, the derivatives D and T including ∂_t. The
+following changes make each step valid; every other line applies verbatim, as each operator bound and each elliptic
+estimate there acts on one disc of fixed (t, z0) and is integrated afterwards.
+
+(i) *Step 1.* Smooth families suffice. Extend g − g̊, p_A − p̊_A and Θ_A − Θ̊_A from I × 𝒰_(r_*)(p) by Stein's operator
+([[thm:std-sy-extension]]), mollify, average over G and restrict, and let W_ν be the family of the resulting metric and
+fields, its ∂g being the derivatives of its metric. Stein's operator is bounded on W^(6,∞) and on H^n, so ‖W_ν −
+W̊‖_(C^5) ≤ C_S r for a constant C_S, and W_ν → W in H^n(𝒱_4) and uniformly. On each slice, [[lem:class-leaf-states]] (c),
+with D the slice, gives σ_A[W_ν] → σ_A[W] in L², with |σ_A| ≤ C; so σ_A[W_ν]² → σ_A[W]² in L²(𝒱_1), and a limit in L² of
+a sequence bounded in H^n lies in H^n with the same bound. So it suffices to treat smooth families with ‖W − W̊‖_(C^5) ≤
+C_S r, which we do, r being decreased.
+
+(ii) *Step 4.* Differentiating [[eq:class-leaf-s]] up to four times in r, z0 and t, each derivative of s_X solves a
+linear equation whose map has norm at most 1/2, as in Step 7 of the proof of [[lem:class-leaf-states]], with an
+inhomogeneous term holding derivatives of order at most four of W_X and derivatives of s_X and h_X of lower order. So
+the derivatives of order at most four of s_X, h_X, ∂_y h_X, 𝔰_X, W_X ∘ Λ_X and of order at most five of g_X ∘ Λ_X are
+bounded on I × Q̂ by C, and those of η, ∂_y η, δs, δ𝔰, ω ∘ Λ_U and of order at most five of ω_g ∘ Λ_U by C r, which we
+take at most 1; here the bound ‖W − W̊‖_(C^5) ≤ r replaces [[eq:class-leaf-sup]] and the smallness of 𝒩_k.
+
+(iii) *Rule (P).* A factor that carries a ≤ 4 derivatives is bounded pointwise by (ii). Otherwise a ≥ 5 and, as a ≤
+n/2, n ≥ 10; the factor is then bounded pointwise by Sobolev's embedding H³ ⊂ L^∞ on the bounded Lipschitz domains I ×
+Q̂, I × Q̂_n and I × Q_(4δ) of ℝ⁴ ([[thm:std-bh-embedding]], 3 · 2 > 4) by its norm of order a + 3 ≤ n − 2, bounded
+before in the induction, or by ‖W − W̊‖_(H^(n−1)(𝒱_4)) for a derivative of ω or ω_g. So the L² norm of a product of (P)
+is at most C, and for n ≥ 10 at most C_n with the dependence stated, times the L² norm of its factor of highest order.
+
+(iv) *[[eq:class-leaf-compose]].* It holds on I × Q̂, with Ω_n := ‖ω‖_n + ‖ω_g‖_(n+1) taken on I × Q_(4δ), so that
+Ω_n ≤ C ‖W − W̊‖_(H^n(𝒱_4)), the first derivatives of g being components of W, and with sup |Dω| ≤ r in place of C
+𝒩_k(U) in its last term.
+
+(v) *Steps 5 and 6.* The operator bounds of Step 5 hold on each disc of fixed (t, z0), and integrating over (t, z0) ∈ I
+× (z(p) − 3δ, z(p) + 3δ) gives them on I × Q̂; T includes ∂_t. Step 6 (ii) is applied on each disc of fixed (t, z0) and
+integrated likewise. In Steps 5 and 6, 𝒩_k(U) and 𝒩_m(U) are replaced by ‖W − W̊‖_(H^n(𝒱_4)) at the order n of the
+induction, and the absorption in Step 6 (iii) uses the factor sup |Dω| ≤ r, small for r small. By induction on n,
+[[eq:class-leaf-transverse]] and [[eq:class-leaf-elliptic]] hold on I × Q̂ and I × Q̂_n with the right side C_n ‖W −
+W̊‖_(H^n(𝒱_4)).
+
+(vi) *Steps 2 and 7.* Step 7 then gives ‖σ_A[W]² ∘ Λ_W − σ_A[W̊]² ∘ Λ_(W̊)‖_n ≤ C_n ‖W − W̊‖_(H^n(𝒱_4)) on I × Q̂_n and,
+by (Q) for Λ_W⁻¹, the bound on I × Q_δ; the comparison of the norms of Step 2, at each t with constants not depending on
+t, the factors x_i/ρ1 not depending on t, gives [[eq:class-leaf-tame]]. ∎
+

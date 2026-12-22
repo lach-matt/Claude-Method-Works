@@ -1,0 +1,76 @@
+You are WP-Z, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". Chapter 87's energy identity uses two weights. def:tl5-hf-current
+(chapters/87-ten-l5.md, about line 3752) reads "Let z and z̲ be smooth positive functions of (u, v)", and the formula for
+div 𝒵 in rem:tl5-hf-blocks (about line 3868) is exact for such weights; it has no b̂∂_x z̲ term. The evaluation's weights
+are not functions of (u, v): they are
+    z = exp(−e_i log R − l_v v + l_v/2 + k_i),   z̲ = exp(−e_o log R − l_u u − 10 l_u + k_o),
+with the approximant's R, which depends on x (notes/reviews/R-WP-CPL.md, finding M4: in one entry of the bulk matrix 𝔅
+the x-term is −7.4e-6 relative for case 1A, −6.0e-3 for 1S, 5e-11 for 2A and −2.8e-8 for 2S, at V0x's tightest-cell
+centres). The author has ruled (2026-12-12): the text stands, and the evaluation's weights become functions of (u, v).
+Your job is to carry that ruling through every computation that uses the weights, re-establish the rates, and measure
+what changes.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD c9f10a22. Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpz/ only.
+- The text is not changed, and no note about the change is added anywhere in the paper.
+
+WHAT YOU READ:
+- The text: def:tl5-hf-current and the energy identity (about 3745-3830), def:tl5-hf-blocks (about 3837) and
+  rem:tl5-hf-blocks (the div 𝒵 formula, about 3868), lem:tl5-hf-allocation (3891), def:tl5-hf-rates and
+  lem:tl5-hfxi-rates (10237), and lem:tl5-seed (about 512), whose radius R(u, v) solves F(R) = e^(v − 2u)(u + 1)/(u − 1)
+  with F(R) = e^(2R)(R − 1)/(R + 1). That seed radius is a function of (u, v) the text itself defines, and is the first
+  candidate to replace the approximant's R in the weights. Consider other functions of (u, v) only if it fails (for
+  example the approximant's R at a fixed x, or its minimum or maximum over x), and say why you chose what you chose.
+- notes/reviews/R-WP-CPL.md (M4 above all) and notes/reports/WP-CPL.md (§2 P6, §8 finding 2); notes/reports/G0b.md (the
+  zeroth-order weights: six parameters per case, fixed at an LP's values, around its lines 162 and 261);
+  notes/reports/WPE.md with notes/reviews/R-WPE.md; notes/reports/WPE-K.md with notes/reviews/R-WPE-K.md; and what
+  notes/reports/WPF.md, WPP.md, WPH.md, W-DEC.md and W-L2.md say about the weights, Ē_o and Ē_i.
+- The code that builds or reads the weights. Find every site by searching S's code trees for the formula (log R with
+  e_i or e_o, the parameter files final3_s1.json and final3_s2.json, Eo and Ei). At least: S/g0/ (lemmaF.py, final3.py,
+  sources.py with seed()), S/wpe/ (ev/levelM_wpe.py, m/, r1/, r2/) and R-WPE's fixed code S/rwpe/code_fix/, S/wpek/ and
+  R-WPE-K's fixed code S/rwpek/code/ (wk.py), WP-CPL's fixed code S/cplrun/code/ (cpl.py about 558-569, bfloat.py,
+  ref/final3_s*.json), and the evaluator copies of WPF, WPP, WPH, W-DEC and W-L2 (S/wpf, S/wpp, S/wph, S/wdec, S/wl2,
+  with S/rwl2/code_fix). All of these are read only; copy what you change into S/wpz/.
+
+BUILD:
+1. An inventory: every site that builds or reads z, z̲ (or Ē_o, Ē_i, div 𝒵, or the six parameters), with what each
+   computes and which report's figures depend on it.
+2. Weights that are functions of (u, v) only, built in jet arithmetic for the floats and in Ball arithmetic for
+   WP-CPL's enclosures. Check at points that the code's covariant div 𝒵 equals the remark's formula to rounding (it
+   must, for (u, v) weights), with a negative control: the old x-dependent weights must fail that check by the sizes
+   R-WP-CPL measured.
+3. The six parameters per case: first test the existing values (final3_s1.json, final3_s2.json) with the new weights;
+   if the rates are no longer admissible, or are clearly worse, re-run the LP that produced them, with the same
+   objective and constraints, and report the new values. Do this in all four cases (1A, 2A, 1S, 2S).
+4. The effect, case by case (FLOAT unless stated): WPE's node margins and its R1, R1m and R1c rates, WPE-K's κ and κ′,
+   the bulk matrix 𝔅 and Ē_o, Ē_i, and W and the pins as WPF, WPP, WPH and W-L2 compute them. Give old and new side by
+   side, and say whether any conclusion of those reports changes.
+5. Fixed copies of every module that builds the weights, WP-CPL's cpl.py and bfloat.py among them, with their md5s;
+   WP-CPL's selftest (and R-WP-CPL's checks) passing on the fixed cpl.py, and 𝔅's enclosures still containing bfloat's
+   values at the test cells.
+6. A selftest with negative controls for every claim above.
+
+HAND OVER a report at S/reader/reports/WP-Z.md (if that write is refused, put the whole report in your hand-back
+text): the inventory, the choice of weights and why, the div 𝒵 check, the parameters, the effect tables, the fixed
+files with md5s, what each downstream package must rerun, and what is left. Label every figure PROVED (with the inputs
+it is proved about), computed, FLOAT or estimated.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents.
+- Every other agent's directory is read only. Never signal a process you did not start. The reference run
+  (solver_qd_fix under S/bsolv/s1C_r), the hand-over script S/wpdp/switch.sh, every process of the jets pass (wpd_run.sh,
+  worker.sh, wpd.py under S/wpdp), and any job running from S/wpl4 must never be touched. Never run anything against
+  S/wpdp/runs/p1A.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. Costs in CPU-seconds. Free disk is about 5.3 GB and the long runs need it: keep your files under
+  400 MB.
+- Keep notes in S/wpz/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with a short summary: the weights chosen, whether the parameters changed,
+the effect on the rates, W and the pins in each case, what must be rerun, and the report's path and md5.

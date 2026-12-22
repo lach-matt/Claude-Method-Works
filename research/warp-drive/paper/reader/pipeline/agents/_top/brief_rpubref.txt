@@ -1,0 +1,72 @@
+R-PUB-REF — adversarial second reading of the references audit
+
+WHAT YOU ARE CHECKING
+Paper: "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes", reader's edition.
+Sources: P/chapters/, where P = /home/user/Claude-Method-Works/research/warp-drive/paper/reader/. The references are
+P/chapters/98-references.md (95 entries). S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+
+An auditor (PUB-REF) checked every entry against an index, every citation key mechanically, and 34 pinpoint
+citations against the cited source text. Its files:
+- the report: S/pubaudit/PUB-REF.md (md5 f3b2872d);
+- the fixed copy: S/pubaudit/ref/98-references.fixed.md (md5 9d853b69), five lines changed:
+  - HL19 gains volume 57 and pages 385–472;
+  - CTG23's title becomes "dimension";
+  - Hin21, Hin24a and HV24 gain v1;
+- its scripts and lookup records, beside the fixed copy in S/pubaudit/ref/.
+
+It reports 93 VERIFIED, 2 MISMATCH, 0 M, 3 m and 13 n. Two items were left open:
+- IEEE19 and NIST15 are cited nowhere in the chapters. They were cited only by an appendix that was closed as open
+  work and never merged.
+- At 36-s17-null-infinity.md:1748, [Hin23a, Proposition 3.17] is given for the operator L. The auditor says it should
+  read "Proposition 3.17 and Definition 3.27".
+
+The editor's decision on IEEE19 and NIST15: remove both entries, because a bibliography lists only what the text
+cites. Confirm that they are uncited before you act on it, and report if anything contradicts it.
+
+DO
+1. Re-check independently, at the primary source, every changed line and both MISMATCH entries:
+   - HL19's volume, issue and pages;
+   - CTG23's title, in the latest arXiv version;
+   - that v1 is the latest version of Hin21, Hin24a and HV24;
+   - whether any entry the auditor VERIFIED carries a wrong year, volume, page range, DOI or arXiv id. Check at
+     least 20 entries of your own choosing, weighted toward journal entries with DOIs.
+   Routes: the reference-lookup tools may be refused by the proxy (OpenAlex, arXiv and doi.org were). Crossref,
+   DataCite, zbMATH and the arXiv listing pages through the Firecrawl, TinyFish or Parallel fetch tools worked for the
+   auditor; the public arXiv storage bucket served PDFs. Send only bibliographic queries: titles, authors, DOIs and
+   arXiv ids. Never send anything that names the author or this repository.
+2. Re-check at least 12 pinpoint locators the auditor did NOT open, weighted toward the works cited most, Hintz in
+   particular. Check the 36-s17:1748 item yourself.
+3. Go through the 13 n items in PUB-REF.md. Decide which should be applied, and apply only those that correct a fact
+   or a rendering; leave pure style.
+4. Confirm by search of P/PAPER.md and P/chapters/ that IEEE19 and NIST15 have no citation outside their own entry
+   lines. Then write the final copy, S/pubaudit/ref-r/98-references.md:
+   - the auditor's fixes you confirm, your own fixes, and IEEE19 and NIST15 removed;
+   - lines at most 120 characters;
+   - the file's existing format kept exactly.
+   For any chapter text change, such as the Hin23a locator, write S/pubaudit/ref-r/patches.json as a list of
+   {id, file, old, new}. Each old must occur exactly once in its file, and new lines must be at most 120 characters.
+5. Check that the paper still assembles. Run P/assemble.py --check from a temporary copy of P/ with your files in
+   place, never on P itself; never run plain assemble.py. Run P/lint.py --chapters on that copy too.
+6. Write your review to S/pubaudit/R-PUB-REF.md. Head it with the verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY,
+   or NOT CONFIRMED. Then give per-item verdicts, your own findings graded M, m or n, and the routes and records you
+   used.
+
+LIMITS
+- Do not read P/notes/, P/proofs/, P/STATUS.md, P/OPEN-WORK.md or P/pipeline/. The one exception: a search of P/proofs/
+  for the two keys, IEEE19 and NIST15, is allowed.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Write only under S/pubaudit/ref-r/ and S/pubaudit/R-PUB-REF.md. Never write in the repository; never commit, push
+  or fetch.
+- Spawn no subagents. Never use the Workflow tool.
+- If a write is refused, do not try another route: put the full text in your final message.
+- Prefix every job with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj; ulimit -v 2500000;".
+  Run jobs at nice 19, with single-thread BLAS and PYTHONDONTWRITEBYTECODE=1.
+- Run "date -u" before writing a time. Refer to the author as they/them.
+- Budget: about 2 hours.
+
+HAND BACK
+At most 250 words:
+- the verdict;
+- the items you changed, one line each;
+- your new findings by grade;
+- the paths and md5s of the review, the final references copy and the patches.

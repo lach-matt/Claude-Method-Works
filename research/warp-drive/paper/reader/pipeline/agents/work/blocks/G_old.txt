@@ -1,0 +1,4 @@
+(−1, 1)_τ × [0, ∞]_r × 𝕊³. Here r²η⁻¹(dτ, dτ) = −(1 − τ²), and b-norms on {t/r ∈ I} are edge-b norms. The proof of
+[[prop:iv5-6-1]] ([Hin26a, Lemma 5.14 and Corollary 5.15], stated in every dimension, with charts on 𝕊³ and the
+level-set density r⁴|dr d𝑔̸|) gives [Hin26a, (B.34) and (B.35)] at T := ½, with ρ_sf = (1 + r)⁻¹ and
+ρ_cf = r(1 + r)⁻¹ there.

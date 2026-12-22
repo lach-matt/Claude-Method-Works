@@ -1,0 +1,82 @@
+reports/WPF.md:45:     RIG-S3-A2 and PORT-B put (1 − 𝔵^Π_q)⁻¹ there, which is valid and larger but is not the text's factor.
+reports/WPF.md:81:     - the record's nodes outside D^κ: −0.109, 0, −0.866, −0.441 (the evaluator's; valid for the record, not the text's
+reports/WPF.md:154:𝔵^ψ_q) but it is not the text's factor; `wpfrun.py` carries both (§4).
+reports/WPF.md:189:and is what the text's own bound (11901) does. `alpha_aleph_M` is the (a) bound with aC[i] = iℳ^ℵ. `family_aleph`
+reports/WPF.md:988:  its supremum runs over grid nodes outside D^κ, which is valid (larger) for the record and is not the text's set.
+reports/WPF.md:1198:  not the text's set). The sup sits at the vertex (u, v) = (−1.12134, 2.63393), where τ₁ = u + κ′(v − ½) = −1.1000 = u*.
+reports/WPF.md:1388:   the reader's edition wants the stub route's numbers to stand for the text's, lem:tl5-hfxi-choices would need a
+reports/WPF.md:1416:    inside, at (2, D*) 0.44 decades. That is valid for the record (larger), but it is not the text's set, and it nearly
+reports/WPF.md:1417:    cancels the text's own φ(τ₁, τ₂) excess (+0.78 and +0.36 decades at τ₁ = u*). The near-equality of the text's W and
+reviews/R-WPF.md:28:**M1 (𝔤₁ is not the text's in three of the four cases).** `S/wpf/wpfrun.py` line 274 and `S/wpf/wpfnodes.py` line 27
+reviews/R-WPF.md:41:run's quantity at (1, D*) is not the text's and the report states a false figure; no bound reported for W is affected.
+reviews/R-WPF.md:107:2u) from it. So the proved run's 𝔤₁ is 1.0006 everywhere: larger than the text's at the two seed-2 cases (valid), and
+reviews/R-WPF.md:108:**smaller than the text's 1.002 at (1, D*)**, where the 𝔤₁C_S^(h,Ω) branch of C_P⁰ is then not an upper bound of the
+reports/WPE-K.md:34:Nothing in this report proves admissibility for the text's 𝔅_N. That needs WP-D's enclosures, which do not exist yet.
+reports/WPE-K.md:768:   WP-D's enclosures there would need a further margin (0.03 to 0.08 decades per 1 %, by §7's margin costs).
+reviews/R-WPE-K.md:34:budget rests on a sign fact the report does not state, which holds (m7). The rest are labels and wording.
+reviews/R-WPE-K.md:36:As the report itself says, nothing here proves admissibility for the text's 𝔅_N: every number is FLOAT until WP-D's
+reviews/R-WPE-K.md:43:Graded M (a quantity other than the text's, a test not proving what it claims, a false figure, FLOAT labelled PROVED),
+reviews/R-WPE-K.md:124:**m7. The uniform 0.199 % widening needs a fact the report does not state.** Lines 97–98 and 709–712. From "(1 +
+reviews/R-WPE-K.md:233:- *Lemma 1* is right, and is the text's own remark (87:3888–3892).
+reviews/R-WPE-K.md:342:four inputs. The argument needs a sign fact it does not state, which holds (m7, measured).
+reports/SLAB-G.md:177:  of lem:tl5-hft-face (5992–5993), which the text leaves free from one t to the next; a wild choice makes
+reports/SLAB-G.md:179:  by a constant upper bound per slab, which bounds every choice, measurable or not; the text needs one clause (§6,
+reports/SLAB-G.md:338:  separately (the evaluator's split form, ϱR_ϱ + η₀R₀) and for the text's sup of the combination at the record's
+reports/SLAB-G.md:667:0.18 on S_M. There they are conservative, and a run of the text's own integrals can expect up to that much back.
+reports/SLAB-G.md:896:   under suprema over such faces; on each τ₁ is constant. A sentence at the end of lem:tl5-hfxi-choices (10260) would
+reports/SLAB-G.md:900:6. **Measurability of the brackets in t** (§1.4) [R-SLAB-G]: the one freedom the text leaves is the numbers α, β, ρ of
+reports/SLAB-G.md:902:   choice; the text's own integral needs a clause there, for instance: "with numbers α, β, ρ fixed for each face
+reviews/R-SLAB-G.md:45:   3: +0.009 and −0.0007 at (1, D_A), −0.019 and −0.012 at (1, D*)), and with e^(−φ), the text's own 𝒮, they lie 0.84 to
+reviews/R-SLAB-G.md:62:| m1 | report 806–814 (§6 item 5), 164–168 | The 𝔲_M limit argument has one wrong word and two omissions. "𝔱_(3,1) decreasing" does not give "at most the larger of its values at the two neighbouring 𝔲_M's" for the ∘ brack
+reviews/R-SLAB-G.md:147:- It should say that the continuous 𝔲_M is taken as a function of τ₁ alone (a ramp in τ₁ on each window), so that it is
+reviews/R-SLAB-G.md:375:trapezoid omits), or the factor 1.10 to 1.14 on f is kept in hand. ϱ_t is safe in the text's own 𝒮: with e^(−φ), ε's ϱ
+reviews/R-SLAB-G.md:452:  −0.016 and −0.029 at K = 200 and 800: slack, then below the record. In the text's own form (the supremum of the sum)
+reviews/R-SLAB-G.md:460:  by K = 200); r/2 is the evaluator's allotment, not the text's condition, and the ϱ side leaves far more unused.
+reviews/R-SLAB-G.md:469:  about 0.01, and at (1, D*) the record overstates them. With e^(−φ), the text's own 𝒮, the bounds lie 0.84 to 1.14
+reports/W-DEC.md:246:φ(u, v), not the text's φ(τ₁, τ₂) (+0.090 at nodes). (iii) works the other way: its maximum node is outside D^κ, which
+reports/W-DEC.md:259:| the weight | the text's φ(τ₁, τ₂) | φ(u, v) is not the text's weight: the record is 0.090 too low at the nodes (WPF's finding, §4.1) |
+reviews/R-W-DEC.md:116:maximum node outside D^κ are WPF's findings, not choices. No choice the text does not admit was found, by W-DEC or by
+reports/W-L2.md:92:*What the text admits.* lem:tl5-hfj-face (b) (ch. 87, 9189–9262) lets the steps of first order use their own family of
+reviews/R-W-L2.md:16:the floor test give theirs. Levers (a) and (d) are constructions the text admits and are proved where the report says;
+reviews/R-W-L2.md:125:bound says nothing about that (m1). The lead of 𝔨_rec over 𝔤₁C_S^h at the W cell is log₁₀(0.0016435245/0.0012789485) =
+reports/WP-D.md:71:- F1: a provisional run proves nothing for the text. The text's constants are those of each case's production ĝ, and
+reports/WP-D.md:85:- A provisional run is proved about the provisional table and is FLOAT for the text.
+reports/WP-D.md:386:   are FLOAT for the text.
+reports/WP-D.md:461:4. **Production ĝ for 1S, 2A and 2S.** Without them, only a provisional run (FLOAT for the text) is possible for those
+reports/WP-CPL.md:549:   carries b̂∂_x z̲. The text does not: def:tl5-hf-current (87:3752–3753) takes z and z̲ to be smooth positive functions
+reports/WP-Z.md:55:2. **The weights chosen are the text's own: z and z̲ on the seed radius R_s(u, v)** (§2). They are what G0's LP optimised
+reports/WP-Z.md:141:| WP-L4's two job kinds (`notes/reports/WP-L4.md`, committed after the brief) | Λ_4, Λ^R_4 (jets of ĝ) and 𝒢^Φ_(k) | none: its report says nothing it builds reads z, z̲ (the z_(q,α) inside 𝒢^Φ are 𝒢^Φ's own) |
+reviews/R-WP-Z.md:38:| m2 | m | WP-Z §7 item 9 (lines 519–520) | Attributes "the weights are WPE's" to WP-CPL's report and calls it a sentence for WP-CPL's reader. The sentence is R-WP-CPL's (R-WP-CPL.md 143; STATUS 301–302); WP-CPL's report carries the r
+reviews/R-WP-Z.md:54:from the weights), lem:tl5-hfxi-choices (10296). Nothing in the text requires the weights on the approximant's R or
+reports/WP-CPF.md:35:- the text's own recursion, which agrees with the point route to 6e-14;
+reports/WP-CPF.md:270:- `cpf.Ops` follows the text's own recursion, 𝔭_(WK) = 𝔏_W 𝔭_K with 𝒦[π^Z] = 𝔏_Z L̂ (TMK);
+reports/WP-CPF.md:485:bounds the true excess from above and says nothing finer. The large maxima at 2^-6 come from the axis cells at 1S
+reports/WP-AX.md:21:- ℳ^ℵ ≤ ℳ_0 (P-AX5), 7^(1/2) tighter than the text's ℳ^ℵ ≤ ℳ′₀;
+reports/WP-AX.md:181:ℳ^ℵ ≤ ℳ_0 ≤ `M_0`. This is 7^(1/2) tighter than the text's ℳ^ℵ ≤ ℳ′_0 used through P-AX2. WPF then forms
+reviews/R-WP-AX.md:335:- P-AX5. The one-letter words are the m = 0 family, so ℳ^ℵ ≤ ℳ_0 holds, and it is √7 tighter than the text's ℳ^ℵ ≤ ℳ′₀.
+reports/WP-L4.md:548:   them, so finer levels later would need a new config field or a new run.
+reports/PHI-C.md:32:  - **F2:** at μ = 1, gres with p over a few x-nodes reports less than the text's definition gives. [R-PHI-C] The ×5.8
+reports/PHI-C.md:382:  - The text's own number near u* is about 4.7–5.1 × 10³ (the thin cell gives 5,081 at x = −0.25). Refining the cells at
+reviews/R-PHI-C.md:48:| m3 | Summary, line 16; §6 item 10, line 285 | "At μ = 1, gres reports up to ×5.8 less than the text's definition gives" is stated as a property of gres. The ×5.8 is gres with p over the validation cell's three adjacent x-nodes. On P
+reviews/R-PHI-C.md:306:  and element covers at t half-width 2⁻⁴ would need about half of the 30,528 cells; both want the check F3 names.
+reports/PHI-G.md:461:  - The chapter leaves κ free in (0, 1/4].
+reports/PHI-F.md:471:  says nothing about the Ball words; and fast / full, the figure that would see a fault in them, is printed but not
+reports/PREFLIGHT.md:255:| tau | the slabs taken in the text's τ: the outer face's column at v_j sits at τ = u + κ(v_j − ½) and ends at its own boundary of D^κ; the inner face's at τ = v + κ(u_i + 10); the u-on integrals take each slab's maximum over 
+reviews/R-PREFLIGHT.md:65:- **M1: the τ-slab faces are not the text's.**
+reviews/R-PREFLIGHT.md:97:- **M**: could mislead the re-pin or the production; not the text's; or a label claiming more than was done.
+reviews/R-PREFLIGHT.md:103:### M1: the τ-slab faces are not the text's, and in D_A they move f the wrong way
+reviews/R-PREFLIGHT.md:111:- It weights with the evaluator's φ(u, v), not the text's φ = Φ_o(τ₁) + Φ_i(τ₂) (SCOPE-R §4(d); SLAB-G (iii)).
+reviews/R-PREFLIGHT.md:270:**The faces on τ-slabs, with the strip. Not the text's faces (M1).** `pf_sf` (pf7 353–368) and its helpers
+reviews/R-PREFLIGHT.md:279:- **The weight is the evaluator's φ(u, v) = Φ_o(u) + Φ_i(v) at the nodes**, not the text's φ = Φ_o(τ₁) + Φ_i(τ₂) on the
+reviews/R-PREFLIGHT.md:439:- *So the same-floor row is admissible under the text's own practice.* Two conditions:
+reviews/R-PREFLIGHT.md:710:  artefact of M1, not the text's S_F, and are read as the text's.
+reports/PORT-B.md:439:**This bound is my derivation; the text does not state it.** It uses three steps:
+reviews/R-PORT-B.md:47:| 6. Seed 1's order-2 table | **confirmed**: every cell's bound holds, the table covers D*, and `done = False` only means the budget ran out; the report should say so (m5) |
+reviews/R-PORT-B.md:131:- *Assessment.* All three steps are correct, and step 2 is an equality. The proof is in section 2.5. The text does not
+reviews/R-PORT-B.md:163:  2.9824 → 2.8863, and the table prints 2.9826 → 2.8865. Each column is right for its own source; the caption should say
+reports/A-APPC3.md:178:> on the faces of its grid only; the appendix text does not say so. The coordinator decides whether the targets of a
+reviews/R-A-APPC3.md:166:The appendix does not state the tie rule (n-2).
+reviews/R-A-APPC3.md:299:## m-4 — the (2, D*) alternative should not let the pairs be mixed, and the outcome should say which pair (1247–1250)
+reports/RIG-LIE.md:263:every cell in both domains. κ = κ′ = 0.01 is the program's choice (the chapter leaves κ free in (0, 1/4]; RIG-AUD1 N5),
+reports/RIG-S2.md:67:  allow every replacement used here. The one domain discrepancy, c_* at u = −2.0228, is the program's, not the text's.
+reports/RIG-S3-A2.md:152:K_rec^r (the chapter leaves υ free; item 5 takes υ₀, the 𝔷^υ terms carrying μ^½ and μ). Over D* (seed 2): K_rec^r ≤

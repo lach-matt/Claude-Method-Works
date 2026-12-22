@@ -1,0 +1,18 @@
+S4N -> S4U {'U2': 5, 'U3': 5} (1 s)
+MDV4N -> MDV4U {'U2': 1, 'U3': 1} (1 s)
+DV4N -> DV4U {'U2': 1, 'U3': 1} (1 s)
+LAPN -> LAPU {'U2': 3, 'U3': 3} (1 s)
+RIEMPN -> RIEMPU {'U2': 0, 'U3': 0} (1 s)
+CVUN -> CVUU {'U2': 0, 'U3': 0} (1 s)
+NABLA2U direction 2 (4 s)
+NABLA2U direction 3 (5 s)
+NABLA2U direction 4 (5 s)
+NABLA2U against gen_n0 NABLA2 on the inputs uu, uv, vv, ux, vx: 27 pairs, 0 mismatches
+NABLA2U: 121 entries, all polynomial in x (16 s)
+wrote gen_u.py (16 s)
+['VmHWM:\t   69572 kB']
+
+real	0m18.791s
+user	0m2.879s
+sys	0m0.050s
+exit 0

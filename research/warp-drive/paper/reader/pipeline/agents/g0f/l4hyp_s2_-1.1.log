@@ -1,0 +1,11 @@
+[s2] geometry, extras, growth 50 s
+[s2] cached rates: 172
+[s2] u* -1.10 E faces 19 s: kappa {'point_seed_max': 1.204, 'point_seed_med': 1.006, 'face_seed_max': 1.864, 'face_seed_med': 1.175, 'face_opt_CS_max': 1.922, 'face_opt_CS_med': 1.175, 'face_opt_pure_max': 1.922, 'face_opt_pure_med': 1.178, 'face4_max': 1.805, 'face4_med': 1.606, 'edges': 0, 'merged_w4v4_max': 6.044, 'E_w4v4_max': 0.329, 'merged_w4v4_med': 4.459, 'E_w4v4_med': 0.021, 'CS_ratio': -3.495, 'C00_ratio': -4.067}
+[s2] u* -1.10 N 4: E constants 16 s (edges 0); log10 max C1g M 12.51 E 7.94, CS M 4.33 E 0.83, kappa_face(C1) max 1.83 med 1.17
+[s2] u* -1.10 N 4 mu 0.001 (cache): log F2 47.95 | Ea: Mw 47.4 f -53.3 rho -57.9 eta -47.4 s1 1e-11 [closing -0.7] | Eb: Mw 47.4 f -53.3 rho -59.7 eta -47.4 s1 2e-07 [closing -5.0] | G0b-type 30.9 f -36.5
+[s2] u* -1.10 N 4 mu 0.0003 (cache): log F2 28.23 | Ea: Mw 38.0 f -43.9 rho -47.5 eta -38.1 s1 1e-11 [closing -0.4] | Eb: Mw 38.0 f -43.9 rho -49.8 eta -38.1 s1 5e-07 [closing -5.1] | G0b-type 22.0 f -27.6
+[s2] u* -1.10 N 4 mu 0.0001 (cache): log F2 20.04 | Ea: Mw 34.3 f -40.2 rho -42.8 eta -34.6 s1 1e-11 [closing -0.1] | Eb: Mw 34.3 f -40.2 rho -46.0 eta -34.6 s1 5e-07 [closing -4.8] | G0b-type 18.8 f -24.4
+[s2] u* -1.10 N 4 mu 3e-05 (cache): log F2 15.77 | Ea: Mw 32.6 f -38.8 rho -40.4 eta -33.1 s1 1e-11 [s_* +0.4] | Eb: Mw 32.6 f -38.5 rho -44.4 eta -33.1 s1 5e-07 [closing -4.3] | G0b-type 17.5 f -23.1
+[s2] u* -1.10 N 4 mu 1e-05 (cache): log F2 13.87 | Ea: Mw 32.0 f -38.7 rho -39.6 eta -32.8 s1 1e-11 [s_* +0.7] | Eb: Mw 32.0 f -38.0 rho -44.0 eta -32.8 s1 5e-07 [closing -3.9] | G0b-type 17.3 f -22.9
+[s2] u* -1.10 N 4 mu 3e-06 (cache): log F2 12.83 | Ea: Mw 32.1 f -39.1 rho -39.8 eta -33.0 s1 1e-11 [s_* +1.1] | Eb: Mw 32.1 f -38.0 rho -44.3 eta -33.0 s1 5e-07 [closing -3.5] | G0b-type 17.6 f -23.2
+[s2] u* -1.10 N 4 mu 1e-06 (cache): log F2 12.34 | Ea: Mw 32.3 f -39.8 rho -40.4 eta -33.4 s1 1e-11 [s_* +1.5] | Eb: Mw 32.3 f -38.2 rho -44.8 eta -33.4 s1 5e-07 [closing -3.1] | G0b-type 18.1 f -23.7

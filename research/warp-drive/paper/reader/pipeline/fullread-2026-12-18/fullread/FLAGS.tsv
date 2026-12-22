@@ -1,0 +1,4 @@
+RR38	70-resolvent-bounds.md:1555 takes nu-prime in (0,1), relying on the Ch 12 step RR05-m2 breaks for nu-prime > sqrt3/2; R2-F is testing it. Named in RR38 prompt (launched).
+RR46	R2-B notes 82:1438 needs "for lambda small enough" (patch in R2-B combined.final.json); RR46 should look at it. Named in RR46 prompt (launched).
+F-RR17-34	R2-L	34-s15:876-882 cor:iii-f2-1-2 proves theta_H<theta_L+delta but concludes for s>1/2+theta_L; ungraded; settled m, R2-L/xunit-34.json
+F-R2O-46	Ch 38 46:287 vs 45:121-126	R2-O (low confidence): 46:287 lowers c, but R0 depends on c; check whether lowering c after fixing R0 is circular	CLOSED: m, XOPEN-1..4 confirmed by R-XOPEN1, in run.sh

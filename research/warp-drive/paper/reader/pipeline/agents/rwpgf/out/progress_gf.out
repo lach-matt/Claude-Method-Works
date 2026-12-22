@@ -1,0 +1,5 @@
+[job] start 2026-12-12T18:17:32Z avail 12912 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/tree_gf/wpd.py progress /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/srun2
+L00: 44 of 96 chunks, 1336 of 2880 cells, 31.5 CPU-s/cell; still owed at this level 13.5 core-hours
+   1A: 1336 cells may meet D^kappa, 312 hot under rule 'thr' (23.4 %), largest k3 upper inf
+
+[job] end 2026-12-12T18:17:32Z rc 0 cpu 0.2 s wall 0 s VmHWM(maxrss) 38 MB

@@ -1,0 +1,12 @@
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (ignore) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/code_fix/run/wpd_run.sh
+jets/t1/wpd_t1.tar.part00 is not in the index (ignored on the branch?): nothing committed, local parts kept
+rc=1
+== after
+clone objects: 72 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/ignore.code_fix/session/.git/objects
+worktree files: ./.gitignore ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.part00 ./jets/t1/wpd_t1.tar.part01 ./jets/t1/wpd_t1.tar.part02 ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.part00 wpd_t1.tar.part01 wpd_t1.tar.part02 wpd_t1.tar.sha256 
+origin head: cc62bf7 B|5c64cfa A|
+parts in origin head: 0
+big.bin in clone's own objects: no
+126M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/ignore.code_fix

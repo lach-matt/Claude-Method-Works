@@ -1,0 +1,5 @@
+[job] start 2026-12-12T17:55:13Z avail 12758 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/scripts/cf_small.py 1 2 128 orig
+element (1,2) cell 128 box [[-0.9999668598175049, -0.7894635200500488], [0.6999492645263672, 0.8999180793762207], [-1.0, -0.875]]; case mu 1e-5 -> 1e-05; mode orig
+  REFUSED after 96.1 CPU-s: TMK recip: range contains 0 at ['phic_fast.py:160', 'che.py:174', 'bjet.py:169', 'tmk.py:419']
+
+[job] end 2026-12-12T17:56:50Z rc 0 cpu 96.3 s wall 97 s VmHWM(maxrss) 436 MB

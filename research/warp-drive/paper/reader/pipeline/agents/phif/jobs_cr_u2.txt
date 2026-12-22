@@ -1,0 +1,1 @@
+t1_u2_case_r 5600 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/t1w.py u2 case 4 r4,rinv4 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/out/t1_u2_case_r.json thin,vc,t4 auto 1

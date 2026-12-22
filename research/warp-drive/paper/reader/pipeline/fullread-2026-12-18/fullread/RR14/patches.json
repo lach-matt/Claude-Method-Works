@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RR14-m1",
+  "file": "29-s10-nash-moser.md",
+  "old": "defined on M′ ∩ {t_* ≥ 1/2} by [[lem:ii-e-1-2]] (iv), and t := −1 on M′ ∩ {t_* < 1/2}. As t^♭ ≤ t_* ([[lem:ii-c-3-2]]\n(b)), t < −c_1 on {t_* < 7/8}, so every function ψ(t) of (T3) is constant there, and t is smooth wherever (T1) asks. The",
+  "new": "defined on M′ ∩ {t_* ≥ 1/2} by [[lem:ii-e-1-2]] (iv), and t := −1 on M′ ∩ {t_* < 1/2}. On M′ ∩ {t_* ≥ 1/2},\nC′ t_* ≤ t^♭ ≤ t_*: the proof of [[lem:ii-c-3-2]] (b) applies there, as r′_0 ≤ C t_*/2 for the constant C ≥ 4(r′_0 + 1)\nof [[lem:ii-e-1-2]] (iv). So t < −c_1 on {t_* < 7/8}, every function ψ(t) of (T3) is constant there, and t is smooth\nwherever (T1) asks. The"
+ },
+ {
+  "id": "RR14-n1",
+  "file": "29-s10-nash-moser.md",
+  "old": "Assume (H1)–(H8) of [[sec:i-a-1-3]], [[sec:i-b-1-2]] and [[sec:i-b-1-5]], and let C_0 be as in [[thm:i-b-1-3]] (3). Let\nβ_scf < 3/2 + S̄, ε ∈ (0, 1), η > 0, δ_1, δ_2 ∈ ℝ, and δ := δ_Γ(−η) ([[eq:i-b-1-4]]). There is ℓ ∈ ℕ₀ such that for\nall k ∈ ℕ₀, P̂⁻¹ : f̂ ↦ (σ ↦ P̂(σ)⁻¹ f̂(σ)) is bounded",
+  "new": "Assume (H1)–(H8) of [[sec:i-a-1-3]], [[sec:i-b-1-2]] and [[sec:i-b-1-5]], and let C_0 ≥ 1 be as in [[thm:i-b-1-3]] (3)\n(enlarged if necessary, which preserves invertibility). Let β_scf < 3/2 + S̄, ε ∈ (0, 1), η > 0, δ_1, δ_2 ∈ ℝ, and\nδ := δ_Γ(−η) ([[eq:i-b-1-4]]). There is ℓ ∈ ℕ₀ such that for all k ∈ ℕ₀, P̂⁻¹ : f̂ ↦ (σ ↦ P̂(σ)⁻¹ f̂(σ)) is bounded"
+ }
+]

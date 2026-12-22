@@ -1,0 +1,30 @@
+PASS chart interior I0   : patched list exact
+      chart interior I0   : printed list exact
+PASS chart interior I0   : printed list is right here
+PASS chart I0 cap Scri   : patched list exact
+      chart I0 cap Scri   : printed list WRONG (a coordinate it calls fixed moves)
+PASS chart I0 cap Scri   : printed list is wrong here (negative control)
+PASS chart interior Scri : patched list exact
+      chart interior Scri : printed list exact
+PASS chart interior Scri : printed list is right here
+PASS chart Scri cap iota : patched list exact
+      chart Scri cap iota : printed list WRONG (a coordinate it calls fixed moves)
+PASS chart Scri cap iota : printed list is wrong here (negative control)
+PASS chart interior iota : patched list exact
+      chart interior iota : printed list WRONG (a coordinate it calls fixed moves)
+PASS chart interior iota : printed list is wrong here (negative control)
+PASS chart iota cap K    : patched list exact
+      chart iota cap K    : printed list exact
+PASS chart iota cap K    : printed list is right here
+PASS chart interior K    : patched list exact
+      chart interior K    : printed list exact
+PASS chart interior K    : printed list is right here
+PASS rho_+ = 1/|x| is fixed in the two charts where it is 1/|x|
+PASS rho_+ -> rho_+(1 - rho_+ T)^-1 would be wrong for rho_+ = 1/|x|
+PASS rho = rho0 rhoI near I0 cap Scri
+PASS rho = rhoI rho_+ near Scri cap iota+
+PASS 1/t0 = rho_+ rho_K near iota+ cap K+
+PASS Step 3: (x d_x - y d_y)(psi u) = psi L u - y psi' u
+PASS Step 3: the printed + sign is wrong (negative control)
+PASS Step 3: L(int_y^1 f(xy/s, s) ds/s) = f for a test polynomial f
+DONE, failures: 0

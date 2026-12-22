@@ -1,0 +1,89 @@
+You are R-S-DATA, the independent reader of a scoping report and a draft of lemmas for the reader's edition of the
+mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The paper must be
+self-contained, with every proof in full and every constant explicit; nothing may be claimed that is not proved.
+
+Background. The scoping report SCOPE-W and its reader R-SCOPE-W (notes/reports/SCOPE-W.md, the fixed copy, item C10;
+notes/reviews/R-SCOPE-W.md, findings M3 and M4) found that the certification of each approximant ĝ of Appendix C carries
+obligations on the characteristic data that no work package held: the data checks η₀ ≤ η₀^♯ and δ_w ≤ ε^♯ on N₀ and N₁,
+and the wave-gauge conditions (X) and (T) of thm:tl5-wg-data for each ĝ. The analyst S-DATA was asked to turn them into
+exactly specified, provable and costed work (its brief: S/brief_sdata.txt). Its report is S/reader/reports/S-DATA.md
+(422 lines, md5 981e1cf5a78ad22dd02b8b8470dde6ce), its draft lemmas D1–D9 are S/sdata/LEMMAS.md (339 lines, md5
+14992fde6e99eb1132a69aa355e2a876), and its notes and one float check are in S/sdata/ (NOTES.md, seedgrowth.py).
+Rewrapped copies with the same text are in the repository as notes/reports/S-DATA.md and notes/reports/S-DATA-LEMMAS.md.
+
+Its headline claims, all to be checked:
+- A new finding, against R-SCOPE-W M3 and the brief: h = G^♯ − ĝ vanishes on N₀⁺ only to order 2, not 3 (order 3 is
+  true of the double-null development g′ − ĝ), by lem:tl5-xt-order (c) with m = 3, cor:tl5-xt-data and
+  rem:tl5-xt-background; its third transverse derivative is −(dv ⊗ g′(J₄, ·) + sym), with J₄ driven by the order-4 error
+  of G (draft lemma D1); so at level four 𝔰 = 0 on N₀ and η₀ is built from h's derivatives of orders 3 and 4 there.
+- η₀ carries no μ weight at any level; δ_w carries μ^|I|.
+- Route R: since G^♯ solves the reduced equation to all orders on N, on N₀ the quantities Π = ℒ_T³h and Φ₄ obey a
+  diagonal linear transport in chart components with closed-form factors and source 2R̂ic, so N₀ needs only interval
+  quadrature (no development hierarchy, no wave map, no Gronwall); on N₁ the transverse jets Ξ_k obey a triangular
+  linear transport bounded by a defect Gronwall with |𝔇_V(A, A)| ≤ 4|ω(V)||A|²; the gauge term in ξ′ enters
+  G^♯⁻¹ = g_N⁻¹ − (e^(−2W)/2)(ξ′ ⊗ e₄ + e₄ ⊗ ξ′).
+- (X) and (T): on N₀⁺ by thm:tl5-xt (a); on N₁ by thm:tl5-xt (c), reduced to 2ε₀ + 20.9 ε₁ < 1/100 with K̄₁ ≤ 0.11, K̄₁
+  to be evaluated for Appendix C's ĝ since lem:tl5-xt-k1's 0.1038 is proved only when ĝ = g_N on N₁.
+- Thresholds (FLOAT): η₀^♯ = 2.126e-18 for (1, D_A), set by a 𝔯 term whose coefficients R₀, r_M0, L_η are not built;
+  ε^♯ 1.36e-16 at the stub set and 1.88e-17 at the p1A set; demand estimated ε₀, |ξ′| ≲ 1e-20 and ε₁ ≲ 1e-21.
+- Costs: about 6–30 CPU-h per case, 20–90 for all three; what can be built now (B1, B2, B4, B7, B9) and what waits.
+- Markers for Appendix C, including a new kind [[pending:proof-appc-data]], and a rewording of Placement 3a.
+- Nine further obligations (its §6), among them that R̂ic is needed to order 4 on N₀ while lem:tl5-hfxi-residual (d) is
+  stated only to order 3, and that lem:tl5-hfxi-data (b) over-bounds on N₀.
+
+WHAT TO CHECK, at least:
+1. The order-2 contact: read lem:tl5-xt-order, cor:tl5-xt-data, rem:tl5-xt-background, lem:tl5-xt-seed-jets,
+   lem:appc-approximant and the definitions of G^♯, g′ and h in chapter 87 and Appendix C, and decide which is right,
+   the report or R-SCOPE-W M3, and what follows for η₀ and δ_w.
+2. Every draft lemma D1–D9, line by line, as a referee would for a paper that must be self-contained: hypotheses,
+   every step, every constant, the seed's Christoffel symbols (Ω̂ against W), the commutator bookkeeping, the order-4
+   form of lem:tl5-hfxi-residual (d), the quasilinear structure used in D7 (LEMMAS §11 lists these as the points it
+   wants checked), the closed-form transport factors, the defect inequality, and the reduction of thm:tl5-xt (c) to
+   2ε₀ + 20.9 ε₁ < 1/100. Where a step can be checked by exact or interval computation, do it (z3, sympy or mpmath are
+   available or installable with pip; keep it small).
+3. The μ-weight answer, against lem:tl5-hf-linfty, lem:tl5-hf4-mixed (87:4931), 87:4629, 5000, 4993–4994, 5439 and 6934.
+4. The thresholds and demands, against WPH (notes/reports/WPH.md, lines 135–136 and §2.6) and WP-PROV's run, and the
+   claim that η₀^♯ is set by a term whose coefficients are not built.
+5. The costs and the split between "now" and "after K₃", and whether the tier-1 reading of edge jets from p1A's cell
+   certificates (marginal for (1, D_A): sup ≲ 8e-21 against ϱ_t = 3.4e-21) is sound, or tier 2 is needed.
+6. The markers and the Placement 3a rewording, against Appendix C's marker vocabulary (proofs/P-APPC2.md and the
+   merge conventions in notes/reports/APPC-PEND.md and notes/reviews/R-APPCPEND.md).
+7. The nine further obligations: real, already met, or misread; and whether any is a gap in the paper's text as merged
+   (if so, say exactly which statement fails and what would repair it).
+8. Statements of fact about files, lines, md5s and counts.
+
+WHAT YOU READ (repository paths relative to /home/user/Claude-Method-Works/research/warp-drive/paper/reader/): the
+report, the lemmas, the notes; SCOPE-W.md and R-SCOPE-W.md; WPH.md and R-WPH.md; WP-PROV.md and R-WP-PROV.md; B-SOLV.md;
+APPC-PEND.md and R-APPCPEND.md; chapters/87-ten-l5.md and proofs/P-APPC2.md by grep and by ranges, never whole. Scratch
+records read only: S/sdata/, S/bsolv/ (B-SOLV's jets and notes; never S/bsolv/s1C_r), S/wpi/ if WP-I has written there.
+
+DELIVER a review at S/reader/reviews/R-S-DATA.md. Findings graded M (a step that does not hold, a lemma whose statement is
+false or unproved as written, a false figure, a missed obligation, a constant that is wrong, a FLOAT labelled proved), m
+(a gap or mislabel that changes no bound) or n (wording); each with file and line, what is wrong, and the fix. Fixed
+copies at S/rsdata/S-DATA.fixed.md and S/rsdata/LEMMAS.fixed.md if needed, each change marked [R-S-DATA]. Verdict for
+each of the two documents: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with what would settle it. Then the
+builders' tasks in order, each with what its reader must check, and which lemmas are ready to go into the paper.
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/rsdata/ only; write the review only to S/reader/reviews/.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub. Never run git fetch.
+- p1A (the jets pass) is live: NEVER run wpd.py, worker.sh, wpd_run.sh or any program of it against S/wpdp/runs/p1A, and
+  never write under S/wpdp/. Never touch S/bsolv/s1C_r. Every other agent's directory is read only (S/sdata/, S/wpi/,
+  S/wpdp/, S/bsolv/, S/scopep/, S/rscopep/, S/wpprov2/ and the rest); copy what you need into S/rsdata/. Never signal a
+  process you did not start: never touch the reference rerun (PID 14955, solver_qd_fix), p1A's workers (worker.sh PIDs
+  11211 and 11213 and their children), or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes, about two CPU-hours in all. Other agents run jobs too: check free memory before each job. Keep your
+  files under 200 MB.
+- Keep notes in S/rsdata/NOTES.md as you go; the container can restart without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict on each document; the findings by grade, one line each;
+the answer on the order-2 contact; which lemmas are ready for the paper and which need work; the builders' tasks in
+order; any gap found in the paper's merged text; the review's path and md5, and the fixed copies' if any. If a write to
+S/reader/reviews/ is refused, put the whole review in your hand-back text instead.

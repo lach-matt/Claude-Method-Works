@@ -1,0 +1,16 @@
+lam=  0.01 T=    0.1  |s^-1(phi1 g)|/bracket= 0.0131528  printed lam*g/bracket=0.00998697  patched lam*g/|T+i|/bracket=0.00993741  |rho_g|=  0.00633  kappa^(-1/2)=0.316
+lam=  0.01 T=      1  |s^-1(phi1 g)|/bracket=  0.010944  printed lam*g/bracket= 0.0143988  patched lam*g/|T+i|/bracket= 0.0101815  |rho_g|=    0.111  kappa^(-1/2)=0.1
+lam=  0.01 T=     10  |s^-1(phi1 g)|/bracket= 0.0103074  printed lam*g/bracket=  0.106526  patched lam*g/|T+i|/bracket= 0.0105997  |rho_g|=   0.0575  kappa^(-1/2)=0.0316
+lam=  0.01 T=    100  |s^-1(phi1 g)|/bracket=  0.010099  printed lam*g/bracket=   1.01985  patched lam*g/|T+i|/bracket=  0.010198  |rho_g|=   0.0194  kappa^(-1/2)=0.01
+lam=  0.01 T=   1000  |s^-1(phi1 g)|/bracket= 0.0100315  printed lam*g/bracket=   10.0631  patched lam*g/|T+i|/bracket=  0.010063  |rho_g|=  0.00627  kappa^(-1/2)=0.00316
+lam=  0.01 T=  10000  |s^-1(phi1 g)|/bracket=   0.01001  printed lam*g/bracket=     100.2  patched lam*g/|T+i|/bracket=   0.01002  |rho_g|=  0.00199  kappa^(-1/2)=0.001
+lam= 0.001 T=    0.1  |s^-1(phi1 g)|/bracket= 0.0010999  printed lam*g/bracket=0.00100301  patched lam*g/|T+i|/bracket=0.000998036  |rho_g|=    0.002  kappa^(-1/2)=0.1
+lam= 0.001 T=      1  |s^-1(phi1 g)|/bracket=0.00103109  printed lam*g/bracket=0.00141601  patched lam*g/|T+i|/bracket=0.00100127  |rho_g|=   0.0331  kappa^(-1/2)=0.0316
+lam= 0.001 T=     10  |s^-1(phi1 g)|/bracket= 0.0010099  printed lam*g/bracket= 0.0102435  patched lam*g/|T+i|/bracket=0.00101926  |rho_g|=   0.0193  kappa^(-1/2)=0.01
+lam= 0.001 T=    100  |s^-1(phi1 g)|/bracket=0.00100315  printed lam*g/bracket=  0.100635  patched lam*g/|T+i|/bracket= 0.0010063  |rho_g|=  0.00626  kappa^(-1/2)=0.00316
+lam= 0.001 T=   1000  |s^-1(phi1 g)|/bracket=  0.001001  printed lam*g/bracket=     1.002  patched lam*g/|T+i|/bracket=  0.001002  |rho_g|=  0.00199  kappa^(-1/2)=0.001
+lam= 0.001 T=  10000  |s^-1(phi1 g)|/bracket=0.00100032  printed lam*g/bracket=   10.0063  patched lam*g/|T+i|/bracket=0.00100063  |rho_g|= 0.000632  kappa^(-1/2)=0.000316
+
+real	0m9.545s
+user	0m5.181s
+sys	0m0.019s

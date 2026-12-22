@@ -1,0 +1,116 @@
+#### The system with memory {#sec:loc-t5-system}
+
+*The closure radius.* By compactness, as in the paragraph *The system* of [[sec:loc-axis-reduced]], there are M, c > 0,
+δ′ ∈ (0, δ_*/4], ρ′ > 0 and C_L ≥ 1 such that, near every point p ∈ 𝒰_2 of an axis, in every slice of τ0, of τ and of
+every t_A meeting 𝒰_2, every state within ρ′ of Ů in C^5 in the chart of that time has bounds (M, c), [[lem:class-leaf-arc]]
+holds for it with r_1 ≥ 4δ′ and its leaves satisfy |h′(r)| ≤ C_L r, and [[lem:class-leaf-tame]] holds in the charts (t_A,
+y) and (τ0, y), with W̊ := Ů, intervals I of length between 1 and L_I := s* − τ_init + 3m_* + 3, δ ≥ δ′ and r ≥ ρ′. Fix
+δ_♮ ∈ (0, δ′] with δ_♮ ≤ r_L of [[lem:loc-t5-times]] (c) for this C_L, and let ψ_♮ := ψ_♮0(ρ1) + ψ_♮0(ρ2), ψ_♮0 ∈
+C^∞(ℝ) equal to 1 on [0, δ_♮/4] and to 0 on [δ_♮/2, ∞); it is smooth and G-invariant on 𝒰_3, the sets {ρ1 ≤ δ_♮/2} and
+{ρ2 ≤ δ_♮/2} being disjoint there. Let 𝒰^♭ := {(u, v) : u, v > −δ_c, τ_init ≤ τ ≤ s*, u + κv ≤ l_u + δ_1/2, v + κu ≤ l_v +
+δ_1/2}. For δ_* small it lies in the interior of 𝒰_1, its boundary consists of pieces of {τ = τ_init}, of {τ = s*} and of
+the far cuts, spacelike with 𝒰^♭ to their past as in (2) of [[sec:loc-axis-reduced]], and F ∩ 𝒰^♭ = 𝒯 := F ∩ {τ ≤ s*}
+⊂ 𝔗(s*), which contains Q1 by [[lem:loc-t5-times]] (d), as τ ≥ τ0 ≥ τ_c > τ_init on F. We take ξ_A supported at positive
+distance from the far cuts, as we may, 𝒯̊_A lying in [0, l_u) × [0, l_v) and the supports of the data in {u ≤ u_1 +
+ℓ_A} ∪ {v ≤ v_1 + ℓ_A}.
+
+*The system.* For G-invariant states U = (g, p_A, Θ_A, q_A), A ∈ {in, out, 3, …, N_f}, let 𝒜^♮(U) = 0 be (Aug1), (Aug2)
+and (Aug4) of [[sec:class-augmented]], with the reduced Ricci tensor and the gauge vector relative to Ĝ, together with,
+in place of (Aug3),
+
+    P_A(Θ_A) = (1 − ψ_♮) S_A + ψ_♮ S_A^ax,
+
+with S_A of (Aug3) and S_A^ax of [[eq:loc-axis-closure]], its sum running over all families, and σ_A[U](x) the planar
+shear at x of the A-leaf of U through x in the slice {t_A = t_A(x)}, computed in the chart (t_A, y) as in
+[[sec:loc-axis-leaves]]; for a further family A all four rows of A are multiplied by ξ_A and completed as before
+[[lem:loc-t5-jets]], with P̄_A := χ′ P̊_A + (1 − χ′) ∂_τ, χ′ a G-invariant function equal to 1 on 𝒰_2 and supported in 𝒩.
+Let 𝔄_χ and F̃ := (1 − θ 1_F) 𝔄_χ(Û) be defined by [[eq:loc-cone-modified]] in the chart (τ, y), with 𝒜^♮ in place of 𝒜
+in the first-order form of Step 9 of the proof of [[thm:class-stability-off-axes]], its local terms evaluated at 𝐔̊ +
+ϒ(𝐔 − 𝐔̊) and its terms in σ_A at 𝐔, and with P̄_A as here for the further families in A^μ_♭. The proofs of (a)–(c) of
+[[lem:loc-axis-system]] apply: in the variables Z := 𝐔 − 𝐔̊ the system has the form [[eq:class-kato-system]], A^μ_χ(x,
+Z) ∂_μZ = F(Z), with A^μ_χ symmetric and A^0_χ ≥ c_1 I, as ∂_τ is future timelike for g_e ([[lem:loc-t5-times]] (a))
+and every transport field of the rows, among them ξ_A P_A + (1 − ξ_A) P̄_A, has a positive τ-component; F(Z) is Φ(·, Z)
+of the proof of [[lem:loc-axis-system]] (a), with the rows of the further families and the terms in σ_A included; where χ
+= 1 and |Z| ≤ r_0, 𝔄_χ(𝐔) = 𝒜^♮(𝐔); and g_τ = ∂_τ g, g_a = ∂_a g hold for all τ if they hold at one. The value of F(Z) at
+a point x depends on Z at x and, through σ_A, on Z on the arcs used at x, which lie in {τ(x) − m_* ≤ τ ≤ τ(x)}
+([[lem:loc-t5-times]], the remark after it). We apply [[thm:class-kato-memory]] with the time t := τ − τ_init, T0 := s*
+− τ_init, s := k, u_* := 0, the memory m := 2m_* + 2 and a radius ρ ≤ ρ′/C_5, where C_5 is such that ‖Z‖_(C^5) ≤ C_5
+⟦Z⟧_(k,J) for Z ∈ 𝒳^k(J) on intervals J of length at least 1, by [[lem:sobolev]] on the slices, as k − 5 > 2.
+
+**Lemma {#lem:loc-t5-forcing}** (The forcing term.) F satisfies (M0), (M1), (M2), (M1′) and, for every σ > k, (M1_σ) of
+[[thm:class-kato-memory]]; the constants depend on the quantities named in the setting.
+
+*Proof.* Let Z be a path in 𝒫_t̄, and for t̄′ ≤ t̄ let Z_e := E_(t̄′) Z be its extension beyond t̄′ by the operator of
+[[sec:class-kato]] with N := σ + 1, σ ≥ k the order considered, and with the length m_* + 1; ‖Z_e‖_(C^5) ≤ C_E C_5 ρ.
+*(M0).* For x with τ(x) ≤ t̄′ the arcs used at x lie in {τ ≤ τ(x)}, where Z_e = Z; so F(Z) = F(Z_e) on {τ ≤ t̄′}, and the
+value of F(Z) at a time t depends on Z on [t − m_*, t] only. *The local part.* It is a smooth function Φ_loc(x, Z) with
+every derivative bounded on bounded sets of Z, and Φ_loc(x, Z) − Φ_loc(x, 0) = Ψ(x, Z) Z with Ψ smooth. By
+[[lem:class-composition]] (b) and (c) in the five variables (τ, y), after Stein's extension from the slab
+([[thm:std-sy-extension]]), its H^σ norm on [t1, t2] is at most C_σ ‖Z‖_(H^σ([t1,t2])), and its L² norm on [t1, t2] at
+most C ‖Z‖_(L²([t1,t2])). *The terms in σ_A.* They are −½ χ ψ_♮ σ_A[𝐔]² in the rows of the closure, times ξ_A for a
+further family, in the first-order form; χ ψ_♮ ξ_A is smooth with bounded derivatives. Fix t1 < t2 ≤ t̄ with t1 ≥ −m,
+let Z_e := E_(t2) Z, and cover the axes in 𝒰_2 by finitely many sets 𝒰_(δ′)(p). At a point x near p with τ(x) ∈ [t1, t2]
+and ρ_i(x) < δ_♮/2, t_A(x) ∈ [τ(x) − m_*, τ(x)] ⊂ I := [t1 − m_* − 1, t2]; so [[lem:class-leaf-tame]] in the chart (t_A,
+y), with W := 𝐔̊ + Z_e and W̊ := 𝐔̊, bounds σ_A[𝐔] − σ_A[𝐔̊] in H^σ near x by C_σ ‖Z_e‖_(H^σ) on I × 𝒰_(4δ′)(p) ⊂ {t1 −
+m_* − 1 ≤ τ ≤ t2 + m_*}, the change of chart (τ, y) ↦ (t_A, y) having bounded derivatives of every order with its
+inverse. By the bound of E_(t2) the right side is at most C_σ ‖Z‖_(H^σ([t1−m,t2])). As σ_A[𝐔]² − σ_A[𝐔̊]² = (σ_A[𝐔] −
+σ_A[𝐔̊])² + 2σ_A[𝐔̊] (σ_A[𝐔] − σ_A[𝐔̊]), with σ_A[𝐔̊] smooth and |σ_A[𝐔] − σ_A[𝐔̊]| ≤ C sup |Z_e| ≤ C ρ by
+[[eq:class-leaf-arc]], [[cor:std-moser-product]] (1) after extension bounds the H^σ norm on [t1, t2] of the terms in σ_A,
+minus their values at Z = 0, by C_σ ‖Z‖_(H^σ([t1−m,t2])). *(M1′) and (M1_σ).* So ‖F(Z) − F(0)‖_(H^σ([t1,t2])) ≤ C_σ
+‖Z‖_(H^σ([t1−m,t2])), which is (M1′) at σ = k; F(0) = −R is smooth with compact support in x
+([[lem:loc-t5-residual]]), so ‖F(0)‖_(H^σ([t1,t2])) ≤ C_σ, which with the above gives (M1_σ). *(M1).* With σ = k,
+‖F(0)‖_(H^k([t1,t2])) ≤ C (t2 − t1)^(1/2) and ‖Z‖_(H^k([t1−m,t2])) ≤ (t2 − t1 + m)^(1/2) ρ. *(M2).* The local terms are
+Lipschitz in Z pointwise, uniformly for |Z| ≤ C ρ. For two paths, [[lem:class-leaf-arc]] (c) on each slice {t_A = t′},
+with D the whole slice, gives ‖σ_A[𝐔_e] − σ_A[𝐔′_e]‖_(L²(𝒰_(δ′/2)(p)∩{t_A=t′})) ≤ C ‖𝐔_e − 𝐔′_e‖_(L²(𝒰_(δ′)(p)∩{t_A=t′}));
+with sup |σ_A| bounded, squaring, integrating over t′ ∈ I by Fubini's theorem in the chart (t_A, y), and ‖E_(t2) f‖_(L²
+on [t2,t2+m_*+1]) ≤ C_E ‖f‖_(L² on [t2−m_*−1,t2]), this gives (M2). ∎
+
+**Lemma {#lem:loc-t5-residual}** (The residual.) (a) 𝔄_χ(Û) = F̃ on P, and F̃ is smooth and supported in supp χ.
+(b) R := 𝔄_χ(Ů) − F̃ is smooth, supported in supp χ, zero on {τ0 ≤ τ_0′}, and sup_τ ‖R(τ)‖_(H^k) ≤ C ε.
+
+*Proof.* (a) On P, θ 1_F = 0. F̃ = 𝔄_χ(Û) − θ 1_F 𝔄_χ(Û), and θ 1_F 𝔄_χ(Û) is smooth if 𝒜^♮(Û), which equals 𝔄_χ(Û) on
+supp θ ⊂ {χ = 1}, |𝐔̂ − 𝐔̊| ≤ r_0 for ε small, vanishes to infinite order on N ∩ 𝒰^♭. Its local rows do, by
+[[lem:loc-axis-system]] (d) and the paragraph after [[lem:loc-t5-jets]]: where ξ_A ≠ 0 near N, ζ_A = 1, and the rows of
+family A vanish to infinite order there, (Aug1) holding the further stress; where ξ_A < 1 the completion vanishes for Û
+identically. For an adapted family σ_A[Û] is that of [[lem:loc-axis-system]] (d), the spheres of the slices of τ0 being
+its leaves, and its closure row is −E(P̂_A, P̂_A) by the proof there, with any partition ψ_♮ and with the further stress
+in T̂. Let A be a further family, carried near axis i, and x near N with ψ_♮ ξ_A(x) ≠ 0; let d(x) be its distance from N.
+x lies near the edge that A crosses at axis i, at a point where (b) of [[lem:loc-t5-times]] holds, since ξ_A vanishes
+near the tangency sets; the slice {t_A = t_A(x)} meets that edge near x in an A-section S. Let W be the state (Ĝ, p̂_A,
+θ_A) on the slice, θ_A(y) the expansion θ_S of [[lem:loc-axis-leaf]] (ii) for the level set of û_A through y in the
+slice. By [[lem:loc-axis-leaf]] (ii) the level sets of û_A near the axis are W's A-leaves; S is one of them. Since
+∇²û_A(P̂_A, ·) = ½ d(Ĝ⁻¹(dû_A, dû_A)), the difference Θ̂_A − θ_A = □_Ĝ(−û_A) − θ_A is a smooth function of (Ĝ, ∂Ĝ, dû_A,
+∇²û_A) vanishing where Ĝ⁻¹(dû_A, dû_A) and its differential vanish, hence O(d^N) for every N near N ∩ {ζ_A = 1}. The
+level set through x lies within C d(x) of S, hence of N, and so does its arc; [[lem:class-leaf-arc]] (b) with V := W and
+U := Û gives |σ_A[Û](x) − σ(û_A)(x)| ≤ C_N d(x)^N, σ(û_A) := σ_A[W] the planar shear of the level sets of û_A. For û_A
+the identities of [[prop:class-structure]] (b) and (c), with [[eq:class-x]], hold up to smooth functions vanishing
+where Ĝ⁻¹(dû_A, dû_A) and its differential vanish, so the closure row of A at Û with σ(û_A) in place of σ_A is
+−E(P̂_A, P̂_A) up to O(d^N), and the row at Û is O(d^N) for every N. It is smooth on a two-sided neighbourhood of N, Û
+being smooth and its leaves depending smoothly on the point and on t_A ([[lem:class-leaf-tame]], step (1) of its proof),
+and a smooth function that is O(d^N) for every N vanishes to infinite order on N, by Taylor's formula across N.
+(b) R = (𝔄_χ(Ů) − 𝔄_χ(Û)) + θ 1_F 𝔄_χ(Û). On {τ0 ≤ τ_0′}, Û = Ů, the arcs used there lying in {τ ≤ τ(x)} ⊂ {τ0 ≤
+τ_0′}, and θ 1_F = 0; so R = 0 there. The local part of the first term is bounded in C^k by C ‖Û − Ů‖_(C^(k+1)) ≤ C ε;
+its terms in σ_A are bounded in H^k by C ε by [[lem:class-leaf-tame]] with W := Û, W̊ := Ů, on the compact support. On F
+∩ supp θ, 𝔄_χ(Û) = (𝔄_χ(Û) − 𝔄_χ(Ů)) + 𝔄_χ(Ů), where 𝔄_χ(Ů) is the residual of (Aug1) for the reference Ĝ in place of
+g_e, at most C ε in C^k, Ů solving the background's system on F with the true planar shears of its level sets in every
+slicing ([[lem:class-leaf-differences]], last statement) and with zero densities of the further families. As 𝔄_χ(Û)
+vanishes to infinite order on N, θ 1_F 𝔄_χ(Û) has H^k norm at most that of θ 𝔄_χ(Û) on F, at most C ε. ∎
+
+**Lemma {#lem:loc-t5-existence}** (Existence and smoothness.) For ε small the system has a smooth G-invariant solution 𝐔
+on [τ_init, s*] × ℝ⁴ with 𝐔 = 𝐔̊ on {τ ≤ τ_init}, g_τ = ∂_τ g, g_a = ∂_a g and ⟦𝐔 − 𝐔̊⟧_(k,[τ_init−2m,s*]) ≤ C ε; so the
+derivatives of order at most k − 3 of 𝐔 − 𝐔̊ are at most C ε. For every further family A, the integral curves of P_A in
+F ∩ 𝒰^♭ from 𝒦_A′ lie in {ξ_A = 1}.
+
+*Proof.* The history Z := 0 on [τ_init − 2m, τ_init] is a solution there, F(0) = −R vanishing on {τ ≤ τ_init} ⊂ {τ0 ≤
+τ_0′}. [[thm:class-kato-memory]] (b), with (M0)–(M2) and (M1′) by [[lem:loc-t5-forcing]] and δ := ‖R‖_(H^k([τ_init−m,
+s*])) ≤ C ε by [[lem:loc-t5-residual]], gives a solution on [τ_init, s*] with ⟦Z⟧_k ≤ C ε; by (c) of that theorem, with
+(M1_σ) and R = 0 on [τ_init − m, τ_init], Z lies in H^σ([τ_init − 2m, s*] × ℝ⁴) for every σ, so it is smooth by the
+Sobolev inequality in the five variables. The rows of (c) of [[lem:loc-cone-system]] hold at τ_init, where 𝐔 = 𝐔̊. The
+system is invariant under G, the times t_A and τ and the cut-offs being invariant, and the image of the solution under an
+element of G is a solution with the same history; by the uniqueness of [[thm:class-kato-memory]] (a) it is the solution.
+The pointwise bounds follow by [[lem:sobolev]] on the slices. With them P_A is within C ε of P̊_A in C⁰, so for ε small
+the integral curves from 𝒦_A′ stay in the neighbourhood of 𝒯̊_A on which ξ_A = 1, by continuous dependence on the field,
+and they avoid 𝒲 by [[lem:loc-t5-tubes]]. ∎
+
+Below U denotes this solution, (g, p_A, Θ_A, q_A) its components and P_A := g⁻¹p_A.
+

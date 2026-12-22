@@ -1,0 +1,21 @@
+Parseval, sesquilinear, constant (2pi)^-1, no reflection: True
+bilinear pairing: equal with sigma -> -sigma: True
+bilinear pairing: not equal without the reflection: True
+F(phi*phi0) = F(phi) F(phi0): True
+n1: t_* d_t_* = (1 - rho_K) t d_t near K+ (t>0): True
+n1: V - t d_t = -r d_t = -rho_K t d_t near K+ (t>0): True
+n1: t_* d_t_* = (1 + rho_K) t d_t near K- (t<0): True
+n1: V - t d_t = -r d_t = +rho_K t d_t near K- (t<0): True
+n1: (1 - rho_K) t d_t is wrong near K- (differs by 2 rho_K t d_t): True
+n2: rho_tf rho_zf = varsigma: True
+n2: rho_scf rho_tf = rho = <x>^-1: True
+n2: rho_zf = rhat/(1+rhat): True
+n2: rho_tf^l rho_zf^q = varsigma^l rho_zf^(q-l): True
+n2 (old reason): rho_tf/varsigma = (1+rhat)/rhat -> oo as rhat -> 0: True
+n2 (old reason): (rho_zf/rho_tf)/(ztf weight) = 1/(rho+varsigma), unbounded: True
+M1: (u, K)_{H^1} = u(0) = 1: True
+M1: ||K||^2 = 1/2: True
+M1: distance^2 = |u(0)|^2/||K||^2 = 2: True
+model: E'' - a^2 E = 0 (so E is H^1_a-orthogonal to the kernel of restriction): True
+model: ||E||^2 on (-oo,0) = a |c0|^2 (c0 real here): True
+ALL OK

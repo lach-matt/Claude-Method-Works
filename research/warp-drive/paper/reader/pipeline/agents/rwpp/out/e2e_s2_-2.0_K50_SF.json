@@ -1,0 +1,49 @@
+{"K": 50, "ref": {"SF_o": 13.499562260420376, "SF_i": 13.747965892044576, "nref": [890, 583], "cells": 4516, "cpu": 1.0937890270000001, "label": "FLOAT"}, "wpp": {"SF_o": 13.49503969384531, "SF_i": 13.7462710757049, "nref": [1694, 1020], "cells": 7889, "cpu": 219.901019237, "label": "FLOAT", "stats": {"builds": 1828, "built_cells": 7889, "calls": 8442, "hits": 6614}}, "diff_dec": {"SF_o": -0.004522566575065667, "SF_i": -0.0016948163396754978}}
+{
+ "case": "(2, D_A)",
+ "wppdump": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpp/ev/wppdump_s2_-2.0_mu3e-05_sb0.0001_x0.25.npz",
+ "sgdump": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpp/sg/sgdump_s2_-2.0_mu3e-05_t0.00187086_0.01_sb0.0001_th0.75_x0.25_s1.npz",
+ "mode": "E",
+ "grid": [
+  24,
+  37,
+  15
+ ],
+ "steps": [
+  {
+   "K": 50,
+   "ref": {
+    "SF_o": 13.499562260420376,
+    "SF_i": 13.747965892044576,
+    "nref": [
+     890,
+     583
+    ],
+    "cells": 4516,
+    "cpu": 1.0937890270000001,
+    "label": "FLOAT"
+   },
+   "wpp": {
+    "SF_o": 13.49503969384531,
+    "SF_i": 13.7462710757049,
+    "nref": [
+     1694,
+     1020
+    ],
+    "cells": 7889,
+    "cpu": 219.901019237,
+    "label": "FLOAT",
+    "stats": {
+     "builds": 1828,
+     "built_cells": 7889,
+     "calls": 8442,
+     "hits": 6614
+    }
+   },
+   "diff_dec": {
+    "SF_o": -0.004522566575065667,
+    "SF_i": -0.0016948163396754978
+   }
+  }
+ ]
+}

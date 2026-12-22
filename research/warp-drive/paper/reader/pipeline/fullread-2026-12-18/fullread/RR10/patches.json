@@ -1,0 +1,8 @@
+[
+ {
+  "id": "RR10n1",
+  "file": "25-s06-regularity.md",
+  "old": "the number of steps that [[lem:ii-a1-4-2]] takes for τ = 1 with κ ≤ ¼.",
+  "new": "the least integer above 4τ for τ = 1, the number of steps\n[[lem:ii-a1-4-2]] takes, with step τ/J_0 = ⅕ < ¼ (not the regulariser exponent κ := 2 of (c))."
+ }
+]

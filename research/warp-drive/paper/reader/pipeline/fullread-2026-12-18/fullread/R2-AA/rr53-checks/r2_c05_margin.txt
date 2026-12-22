@@ -1,0 +1,15 @@
+=== c05_margin start Fri Dec 18 08:03:45 UTC 2026
+m0 = p - 1 + mu'/(2 sqrt(mu0) p^(3/2)): True
+eq:l-24-dm0: True
+eq:l-24-m0 (kappa m0 = a1 + a2): True
+eq:l-24-split: True
+b2 = (3 mu'/(4 mu0 kappa p^2)) a2: True
+mu'/(mu0(p+1)) - b1 = mu'/(2 mu0 p): True
+mu'/(2 mu0 p) = (p^(1/2)/(sqrt(mu0) kappa)) a2: True
+bounds of b1, b2, p^2 and eq:l-24-margin-bounds at 2000 random admissible points: True
+ALL OK
+
+real	0m39.751s
+user	0m17.808s
+sys	0m0.092s
+=== exit 0 end Fri Dec 18 08:04:24 UTC 2026

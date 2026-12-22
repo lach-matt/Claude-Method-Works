@@ -1,0 +1,29 @@
+start Sun Dec 13 07:31:38 UTC 2026
+=== a_nocap
+0
+AssertionError: ('series cap', 10, 13)
+exit 1
+=== b_nocap_noassert
+33
+FAIL   seed_xi_series: 13 coefficients returned for K = 12 (series cap) got 10
+FAIL   seed_xi_series: R Taylor polynomial at tau=0.01 against R_s(u(xi+tau)) diff 6.73e-27
+FAIL   series-cap control: the K = 16 polynomial beats K = 12 by six orders or more (equal if the series were capped) K=16 diff 6.73e-27
+SELFTEST FAIL
+exit 1
+=== c_cp_sign
+33
+FAIL   Killing equation (uv): c' + c lam + 2 d_vW_s = 0 (F1) 
+FAIL   DT block is a boost (zero diagonal, symmetric off-diagonal) k = [-0.007200047353 +/- 4.87e-14], ||DT|| = [0.04423708439 +/- 8.59e-14]
+FAIL   generated chart DT matches DT_matrix inputs (u,u),(v,v) 
+SELFTEST FAIL
+exit 1
+=== d_T0_double
+36
+SELFTEST PASS
+exit 0
+
+real	2m47.944s
+user	0m23.684s
+sys	0m0.194s
+exit 0
+end Sun Dec 13 07:34:26 UTC 2026

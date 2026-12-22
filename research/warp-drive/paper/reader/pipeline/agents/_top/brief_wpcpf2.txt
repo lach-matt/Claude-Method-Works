@@ -1,0 +1,105 @@
+You are WP-CPF2, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". WP-CPF built per-cell enclosures of the sixteen upper ends ℱ_(m,ϰ),
+m = 0..3, as an `addq` module (cpfmod.py 58dc59e4) for the jets pass's store, and its independent reader R-WP-CPF
+confirmed it with a fixed copy (CONFIRMED WITH THE FIXED COPY). That module is frozen for the long run p1A as
+S/cpfmod_p1A and stays the fallback. Three things stand between it and a proved W at reasonable cost, and your job is a
+revised module that settles them, ready for a reader:
+
+(A) Cost. At m ≤ 3 on the production background it costs 155.4 CPU-s per cell (m = 0 alone 3.46, m ≤ 2 23.3), and
+    p1A's pass is about 155.4 × N CPU-s, N the cells over all levels: level 0 alone is about 124 CPU-h, and the finished
+    store more. The report says the cost is per-operation Python overhead, not floating-point work (K = 1 took 105.8
+    CPU-s against 172.9 at K = 3 for the same cells). This is the largest lever: find where the m ≤ 3 time goes and cut
+    it (vectorise across words, cells, phases; share work between words with common prefixes; cache what does not
+    depend on the word), with every bound still proved.
+(B) The split (R-WP-CPF M1). Near v = ½ the budget binds ℱ_(0,0), and at the store's own leaf shapes it is not met:
+    on a maxlev-5 leaf (half-widths about 2^-7.43, 2^-8.27, 2^-9 in t, σ, x) two σ-halvings are needed; on a leaf coarser
+    than level 5 in t, splitting σ does nothing and t must be split too (to about 2^-7.4). Build the in-module split of
+    WP-CPF §9 item 7 in σ and t: sub-boxes that cover the leaf with outward-rounded endpoints, the leaf's upper end the
+    largest sub-box upper end, the setting carried in the sidecars, a resume under another setting refused, the same
+    controls (containment over sub-boxes, isotony with the parent). Decide by measurement on the production background
+    where it applies (the strip near v = ½, and whatever else the budget binds) and to what depth, rather than by a
+    figure measured at one x.
+(C) Coarse levels (R-WP-CPF m9). Level 0 is always computed at MMAX, and its m ≥ 1 values are 5 to 112 times the
+    sampled maximum. Before building anything, settle with numbers whether they are ever used: what WPE reads at a leaf,
+    whether WPE may take the smaller of ℱ and the coupling bound per cell (R-WP-CPF n4: U over the coupling bound is
+    0.115–0.80 where measured) and so whether a level-0 leaf with +∞ at m ≥ 1 still serves, and what an interior cell's
+    value buys a child by the meet. Then build what the numbers support (a COARSE level below which m ≥ 1 is written as
+    +∞, a leaves-only mode, or nothing), with cpfcheck taught to accept it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 14dbd620. Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpcpf2/ only.
+
+WHAT YOU READ (before you write code):
+- notes/reports/WP-CPF.md (the fixed copy, md5 83324cd3) in full and notes/reviews/R-WP-CPF.md (md5 7cdcd6fa) in full:
+  every finding, above all M1, m3–m9, n1–n11, and §2 (the order on p1A and the command lines). The frozen module tree
+  S/cpfmod_p1A/code (README.txt there), read only; WP-CPF's own tree S/wpcpf/ and the reader's S/rwpcpf2/ (scripts
+  aniso.py, anisof.py, contctl.py, route, logs), read only.
+- The consumer: notes/reports/WPE.md (§5.3, §6, the list at about l.685) and notes/reviews/R-WPE.md; notes/reports/WPE-K.md
+  and notes/reviews/R-WPE-K.md. The couplings beside ℱ: notes/reports/WP-CPL.md, notes/reviews/R-WP-CPL.md,
+  notes/reviews/R-WP-CPL-correction.md, notes/reports/WP-Z.md and notes/reviews/R-WP-Z.md (the coupling module for p1A is
+  frozen as S/cplmod_p1A, cplmod 2d86d7dd).
+- A model for (A): notes/reports/PHI-F.md (the 𝒢^Φ speed-up, which cut a comparable cost by vectorising) and its
+  review in notes/reviews/.
+- The jets pass: notes/reports/WP-D.md (§3.1–3.5, the addq interface) and notes/reviews/R-WP-D.md; code S/wpdp/ (wpd.py
+  1477e3e6), read only, and WP-L4's fixed patch (S/rwpl4/code_fix/wpd.py.diff, giving wpd.py c0bb1c5a), which will be
+  installed on p1A before the ℱ pass: your module must run under both.
+- The text: chapters/87-ten-l5.md (md5 134adfed), the definitions WP-CPF cites for ℱ_(m,ϰ), ℱ^D_m, ℱ^Y_m and the
+  projections 𝔭_K.
+- WP-AX, a builder enclosing ℳ′, ℋ′, ℱ′, 𝒜^Ξ, ℳ^ℵ, a_C^ℵ and 𝔯₀, is running now in S/wpax/ and reuses WP-CPF's
+  machinery (the vertex bound, the point route). Read nothing there you need; but write your speed-up and your split as
+  functions another module can call, and say in the report how WP-AX's modules would take them.
+
+BUILD, in this order of priority:
+1. (A) A profile of one m ≤ 3 cell on the production background (through prodbg, as WP-CPF's q12 did), then a faster
+   enclosure. Prove in the report that every changed bound is still valid at every point of the cell, every radius and
+   every rounding included; where you change the arithmetic, say what replaces what. Check the new module against the
+   frozen one on the same pilot cells: the new upper ends must contain the independent float, and say cell by cell
+   whether they are equal to, tighter than, or looser than the old ones and by how much.
+2. (B) The split, with its measurements on the production background near v = ½ at the store's leaf shapes and across
+   x (at least x = −0.75, −0.5, −0.047 and the ends, R-WP-CPL's M2 lesson), at σ = −1 itself if the cell grid reaches
+   it (WP-CPF §9 item 2), and the m ≥ 1 precision there (§9 item 4). Cost per split leaf.
+3. (C) The numbers on coarse and interior values, then what they support.
+4. The reader's small findings where they touch the module: n8 (the stale docstring; a new md5 is coming anyway), n9
+   (_settings_check on every sidecar, not the first; the engine check including wpd.py's key), m5 (the run-time
+   refusals and the memory guard after config.json registers the extra: say whether the module can refuse earlier or
+   whether only wpd.py can, and do not edit wpd.py), m6 (the s1x fixture's KeyError 'nchunk').
+5. A new NAME and module md5, the PIN, binding, memguard and refusals as before, and a selftest with a negative control
+   for every claim of containment, isotony, binding, refusal, and the split's cover of the leaf; the reader's two new
+   controls (gram2, vertex2 in S/cpfmod_p1A/code/cpfself.py) kept.
+6. Tests on copies of the pilot stores WP-CPF used (S/wpcpf/pilot/s1, s2, tB2 and tB2b with production ĝ, s1x; their
+   origins are in S/wpcpf/NOTES.md), made in S/wpcpf2/, under both wpd.py versions: the store's verify and cpfcheck.
+7. Costs per cell (CPU-s, memory) at m = 0, m ≤ 2, m ≤ 3, with and without the split, and p1A's pass estimated from its
+   level counts as they stand (read S/wpdp/runs/p1A/levels/ and the status line only; see RULES).
+8. The order on p1A: R-WP-CPF §2 places the ℱ addq after WP-L4's workers exit. Say whether your module changes that, and
+   give the exact command lines for it.
+
+HAND OVER a report at S/reader/reports/WP-CPF2.md in the scratchpad (not in the repository; if that write is refused,
+put the whole report in your hand-back text): the profile and what was cut, the proofs, the split and its measurements,
+the coarse-level answer, the module with md5s and run instructions, the costs, the selftest, and what is left. Label
+every figure PROVED (with the inputs it is proved about), computed, FLOAT or estimated.
+
+RULES.
+- Edit no repository file and commit nothing: everything you write goes under S/wpcpf2/, and the report to
+  S/reader/reports/WP-CPF2.md. Do not write the report, or anything else, into the repository's notes/ (WP-CPF did,
+  against its brief). Never write in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never
+  use the Workflow tool; spawn no subagents. Never push to GitHub.
+- Every other agent's directory is read only (S/wpdp/, S/wpd/, S/wpcpf/, S/rwpcpf2/, S/cpfmod_p1A/, S/cplmod_p1A/,
+  S/wpcpl/, S/rwpcpl/, S/cplrun/, S/wpz/, S/rwpz/, S/wpl4/, S/rwpl4/, S/wpax/, S/wpf/, S/wl2/, S/bsolv/ and the rest).
+  Never signal a process you did not start. In particular never touch the reference rerun (PID 14955, solver_qd_fix),
+  the jets pass's workers under S/wpdp/runs/p1A (worker.sh PIDs 15694 and 15696 and their children), or WP-AX's jobs.
+  S/wpdp/runs/p1A is the live long run: you may list and read its files, but NEVER run any program against it (not
+  wpd.py, not verify, not addq, not status scripts that write) and never write into S/wpdp/.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. The machine is loaded (the reference and the jets pass take most of it; WP-AX runs beside you), so
+  your jobs run slowly: keep them small. Costs in CPU-seconds. Free disk is about 5 GB and the long runs need it: keep
+  your files under 300 MB.
+- Keep notes in S/wpcpf2/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with a short summary: the speed-up and how it is proved, the split and
+whether the budget is met with it at the store's leaf shapes, the coarse-level answer and what was built, the costs,
+the module and its md5s, where the addq goes on p1A, what is left, and the report's path and md5.

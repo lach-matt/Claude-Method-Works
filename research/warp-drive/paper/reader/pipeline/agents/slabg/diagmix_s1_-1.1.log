@@ -1,0 +1,8 @@
+K   50 mix 0.00: Sigma1 +0.0162  Sigma2 +0.0244  (7.7 s, refinements (2622, 691))
+K   50 mix 0.20: Sigma1 +0.0206  Sigma2 +0.0210  (5.6 s, refinements (1862, 632))
+K   50 mix 0.50: Sigma1 +0.0288  Sigma2 +0.0219  (5.4 s, refinements (1260, 676))
+K   50 mix 1.00: Sigma1 +0.2406  Sigma2 +0.0327  (3.7 s, refinements (785, 519))
+K  200 mix 0.00: Sigma1 +0.0053  Sigma2 +0.0073  (27.7 s, refinements (14869, 2663))
+K  200 mix 0.20: Sigma1 +0.0058  Sigma2 +0.0063  (28.1 s, refinements (12354, 2575))
+K  200 mix 0.50: Sigma1 +0.0079  Sigma2 +0.0063  (21.6 s, refinements (8462, 2507))
+K  200 mix 1.00: Sigma1 +0.1894  Sigma2 +0.0090  (10.2 s, refinements (3564, 1861))

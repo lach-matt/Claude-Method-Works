@@ -1,0 +1,8 @@
+[
+ {
+  "id": "RR45-r2-1",
+  "file": "83-localised-data.md",
+  "old": "reaches an axis inside F would need its expansion defect to be estimated on a region that contains a whole\nneighbourhood of the axis on which its cut-off ζ_A equals 1, as in Step 10 of the proof of [[thm:class-stability]],\nwhile ζ_A must vanish near the points where the cones meet the axes. Neither case is treated here, nor are further",
+  "new": "reaches an axis inside F would need its expansion defect to be estimated on a region on which its cut-off ζ_A equals 1\nand which contains, with each of its points near the axis, the arc of the leaf through that point from the axis, as in\nStep 10 of the proof of [[thm:class-stability]], while ζ_A must vanish near the points where the cones meet the axes.\nNeither case is treated here, nor are further"
+ }
+]

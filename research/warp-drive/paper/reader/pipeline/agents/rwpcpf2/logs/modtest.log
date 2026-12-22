@@ -1,0 +1,153 @@
+2026-12-12T11:26:16Z modtest start, module 58dc59e4080d7b688c0b69b41508a13d, wpd.py 1477e3e6
+2026-12-12T11:26:16Z start (11822 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1 cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+cpfmod: set WPCPF_RUN to the store and WPCPF_NAME to the addq NAME (child-parent intersection)
+[vm] VmHWM 34780 kB, CPU 0.1 s
+2026-12-12T11:26:18Z end rc=1
+2026-12-12T11:26:18Z REFUSE [no env] rc=1 tree unchanged=yes
+2026-12-12T11:26:18Z start (11758 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1 cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+cpfmod: WPCPF_NAME=cpfx but addq is adding cpf
+[vm] VmHWM 34756 kB, CPU 0.1 s
+2026-12-12T11:26:19Z end rc=1
+2026-12-12T11:26:19Z REFUSE [NAME mismatch] rc=1 tree unchanged=yes
+2026-12-12T11:26:20Z start (11751 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1 cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+cpfmod: WPCPF_RUN=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1x but addq is adding to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1
+[vm] VmHWM 34832 kB, CPU 0.1 s
+2026-12-12T11:26:20Z end rc=1
+2026-12-12T11:26:20Z REFUSE [RUN mismatch] rc=1 tree unchanged=yes
+2026-12-12T11:26:20Z start (11761 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1 cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+cpfmod: WPCPF_MMAX must be 0..3, WPCPF_FINE 0..WPCPF_MMAX, WPCPF_BATCH >= 1
+[vm] VmHWM 34756 kB, CPU 0.1 s
+2026-12-12T11:26:21Z end rc=1
+2026-12-12T11:26:21Z REFUSE [MMAX 4] rc=1 tree unchanged=yes
+2026-12-12T11:26:21Z start (11771 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1 cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+cpfmod: WPCPF_MMAX must be 0..3, WPCPF_FINE 0..WPCPF_MMAX, WPCPF_BATCH >= 1
+[vm] VmHWM 34716 kB, CPU 0.1 s
+2026-12-12T11:26:22Z end rc=1
+2026-12-12T11:26:22Z REFUSE [FINE > MMAX] rc=1 tree unchanged=yes
+2026-12-12T11:26:23Z start (11762 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1 cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+cpfmod: WPCPF_MMAX must be 0..3, WPCPF_FINE 0..WPCPF_MMAX, WPCPF_BATCH >= 1
+[vm] VmHWM 34796 kB, CPU 0.1 s
+2026-12-12T11:26:23Z end rc=1
+2026-12-12T11:26:24Z REFUSE [BATCH 0] rc=1 tree unchanged=yes
+2026-12-12T11:26:24Z start (11787 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1 cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py G
+cpfmod: the function is F, not G
+[vm] VmHWM 34844 kB, CPU 0.1 s
+2026-12-12T11:26:25Z end rc=1
+2026-12-12T11:26:25Z REFUSE [function G] rc=1 tree unchanged=yes
+2026-12-12T11:26:25Z start (11767 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1 cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+cpfmod: eng/tmk.py here has md5 2e5430af5691b58f4daf3991910caea9, the store records 00000000000000000000000000000000
+[vm] VmHWM 34860 kB, CPU 0.1 s
+2026-12-12T11:26:25Z end rc=1
+2026-12-12T11:26:26Z REFUSE [engine record differs] rc=1 tree unchanged=yes
+2026-12-12T11:26:26Z s1xk: memguard cap 100 MB
+2026-12-12T11:26:26Z start (11780 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xk cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+memguard: VmRSS above 100 MB, exiting
+2026-12-12T11:26:32Z end rc=86
+2026-12-12T11:26:32Z memguard run rc=86
+2026-12-12T11:26:33Z s1xk after memguard: 0 cpf sidecars, tmp files: 0, extras: ['cpf', 'cpl', 'cplb', 'cplc']
+2026-12-12T11:26:33Z start (11753 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xk cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+extra cpf: 3 chunks written, 37.5 CPU-s
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/letters.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfp.py
+[vm] VmHWM 396136 kB, CPU 37.7 s
+2026-12-12T11:29:28Z end rc=0
+2026-12-12T11:29:28Z resume rc=0
+2026-12-12T11:29:28Z start (11788 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xk cpf 58dc59e4080d7b688c0b69b41508a13d 0 0
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xk", "name": "cpf", "chunks": 3, "cells": 16, "values": 96, "isotony": 48, "problems": [], "nprob": 0, "cpu_per_cell": [1.8831815773749998, 2.6968047595, 2.2829140568124995]}
+2026-12-12T11:29:29Z end rc=0
+2026-12-12T11:29:29Z cpfcheck s1xk rc=0
+2026-12-12T11:29:29Z start (11791 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xk cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+cpfmod: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xk/store/L00/c00494.cpf.npz was written with WPCPF_MMAX=0 WPCPF_FINE=0; this run has 1, 1
+[vm] VmHWM 35308 kB, CPU 0.2 s
+2026-12-12T11:29:30Z end rc=1
+2026-12-12T11:29:30Z REFUSE [settings mismatch (MMAX 1 over MMAX 0 sidecars)] rc=1 tree unchanged=yes
+2026-12-12T11:29:31Z start (11802 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xt cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+cpfmod: parent sidecar /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xt/store/L00/c00234.cpf.npz is not bound to this module and chunk (background)
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/letters.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfp.py
+[vm] VmHWM 369332 kB, CPU 17.2 s
+2026-12-12T11:30:49Z end rc=1
+2026-12-12T11:30:49Z tampered parent: rc=1, L01 sidecars written: 0, config.json unchanged=yes
+2026-12-12T11:30:49Z start (11557 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xk
+level 0: 4096 cells, 1024 chunks, 2 complete and consistent
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py", line 1197, in <module>
+    elif a.cmd == 'verify': sys.exit(1 if cmd_verify(a) else 0)
+                                          ~~~~~~~~~~^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py", line 897, in cmd_verify
+    nch = int(P['nchunk']); okc = 0
+              ~^^^^^^^^^^
+KeyError: 'nchunk'
+2026-12-12T11:30:52Z end rc=1
+2026-12-12T11:30:52Z verify s1xk rc=1
+2026-12-12T11:30:52Z patched wpd.py c0bb1c5a
+2026-12-12T11:30:52Z start (11570 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/wpdp4/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xp cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+extra cpf: 3 chunks written, 36.8 CPU-s
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/letters.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfp.py
+[vm] VmHWM 391304 kB, CPU 37.0 s
+2026-12-12T11:33:24Z end rc=0
+2026-12-12T11:33:24Z patched-wpd addq rc=0
+2026-12-12T11:33:24Z start (11968 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xp cpf 58dc59e4080d7b688c0b69b41508a13d 0 0
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xp", "name": "cpf", "chunks": 3, "cells": 16, "values": 96, "isotony": 48, "problems": [], "nprob": 0, "cpu_per_cell": [1.7147238806250003, 2.781878129, 2.2280672155625]}
+2026-12-12T11:33:25Z end rc=0
+2026-12-12T11:33:25Z cpfcheck s1xp rc=0
+v1 against patched wpd.py: 51 arrays compared, 0 differ
+2026-12-12T11:33:26Z start (11907 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/wpdp4/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/s1xp
+level 0: 4096 cells, 1024 chunks, 2 complete and consistent
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/wpdp4/wpd.py", line 2013, in <module>
+    elif a.cmd == 'verify': sys.exit(1 if cmd_verify(a) else 0)
+                                          ~~~~~~~~~~^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/wpdp4/wpd.py", line 1352, in cmd_verify
+    nch = int(P['nchunk']); okc = 0
+              ~^^^^^^^^^^
+KeyError: 'nchunk'
+2026-12-12T11:33:28Z end rc=1
+2026-12-12T11:33:28Z patched verify s1xp rc=1
+2026-12-12T11:33:28Z start (11848 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/wpdlike/wpd.py addq /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/tB2 cpf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfmod.py F
+extra cpf: 1 chunks written, 8.6 CPU-s
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/letters.py
+[vm] prodbg    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/prodbg.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfp.py
+[vm] VmHWM 124316 kB, CPU 8.9 s
+2026-12-12T11:34:07Z end rc=0
+2026-12-12T11:34:07Z tB2 addq rc=0
+2026-12-12T11:34:07Z start (11780 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfcheck.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/tB2 cpf 58dc59e4080d7b688c0b69b41508a13d 0 0
+{"run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/pilot/tB2", "name": "cpf", "chunks": 1, "cells": 2, "values": 12, "isotony": 0, "problems": [], "nprob": 0, "cpu_per_cell": [4.241660353, 4.241660353, 4.241660353]}
+2026-12-12T11:34:08Z end rc=0
+2026-12-12T11:34:08Z cpfcheck tB2 rc=0
+2026-12-12T11:34:08Z originals untouched since 03:09: 0 newer files
+2026-12-12T11:34:08Z modtest done

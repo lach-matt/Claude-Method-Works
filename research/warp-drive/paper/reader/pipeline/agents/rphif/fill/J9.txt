@@ -1,0 +1,6 @@
+`counts2.py` (`out/J9_counts.log`) calls `element_grid`, `element_cells` and `side_of` at the eight widths for every
+element of both seeds: every element of a layout has the same grid (nt, ns, nx/2) — at d0 (9, 9, 8), (12, 9, 8),
+(17, 9, 8) for A, S1, S2, the report's 9×9×16 and so on — and the totals are the report's at every width: 30,528 /
+16,128 / 16,960 / 15,264 / 8,480 / 8,960 / 8,064 / 4,480, with seed 1 = 4 A + 6 S1 and seed 2 = 4 A + 4 S2. The batch
+counts (⌈cells / n⌉ per element and chart side, as `gphi_element` forms them) are 2,544 at 12 and 2,056 at 15 for d0
+and 1,344 / 1,084 for t4, the figures `cost.txt` uses.

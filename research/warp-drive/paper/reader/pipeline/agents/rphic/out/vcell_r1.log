@@ -1,0 +1,8 @@
+== v1_S121_0 cell [[0.9375, 1.0], [0.14241665601730347, 0.20491665601730347], [-0.25, -0.1875]] u [-1.1151010716126162, -1.1] v [2.213624984025955, 2.307374984025955]
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rphic/code/fl/gres5.py:433: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4', 'v5')]), flush=True)
+gres5 cell 0: 202 s
+  gres 202 s, nodes in element 9
+  phic mu 1 nb 4: 74 s [9.649752634353932, 76.8092019954253, 480.21519290295896, 7490.838317858424] [9.649752634353932, 99.33407248051637, 954.263947768275, 16894.166533378964]
+RUSAGE cpu 39.5 s wall 276.1 s maxrss 771 MB
+EXIT 0 after 277 s

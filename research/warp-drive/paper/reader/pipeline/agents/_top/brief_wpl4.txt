@@ -1,0 +1,62 @@
+You are WP-L4, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". Package D, the jets pass (notes/reports/WP-D.md), stores per-cell outward
+upper ends of the letters Λ_1..3, Λ^R_0..3, H′_0..2 and the per-element 𝒢^ρ over an adaptive cover. Two things it
+does not build are yours (its F3 and §8 items 2 and 3):
+(a) the letters Λ_4 and Λ^R_4 that package P reads (notes/reports/WPP.md: Lk4, LR4), which need words of order six,
+    while letters.py stops at the letters of order-five jets;
+(b) 𝒞_f = 2𝒮₀[𝒢^Φ_(j′)(μ)] (chapter 87 about 10509; row C1 of P-APPC2), the same 𝒢^Φ code at the case μ, one more
+    gphi kind.
+The long run of the jets pass on (1, D_A) may start within a few hours of now (after an independent reader confirms
+WP-D's code and production's assembly is done). So the first question is a decision with numbers: should Λ_4 and
+Λ^R_4 enter the long run's chunks (a version-2 store, so the letters engine runs once per cell), or be added later
+through `addq` (and at what extra cost per cell)? Answer it early, in S/wpl4/DECISION.md, as soon as you have measured
+enough to decide, and keep going.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 817ed4e0. Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpl4/ only.
+
+WHAT YOU READ:
+- notes/reports/WP-D.md (all; §2, §3, §5 above all) and its code S/wpd/ (read only; another agent is reviewing it):
+  wpd.py (md5 4549e84f), code/eng/letters.py (acf54306), bjet, tmk, ball, cells3, k3b, prodbg.py, phic.py.
+- notes/reports/RIG-LIE2.md (the letters engine, its words, the cost per jet order: 2.09 CPU-s per cell at K = 1
+  against 16.7 at K = 3) and S/rig4l2/.
+- notes/reports/WPP.md and its review in notes/reviews/: where Lk4 and LR4 enter, and how much precision they need.
+- notes/reports/PHI-C.md, PHI-G.md, PHI-F.md and their reviews: 𝒢^Φ, its widths, gphi_element_prod; P-APPC2's row C1
+  (chapters/ Appendix C, sec:appc-norm, eq:appc-target) and chapter 87 about 10500-10550.
+- The text: chapters/87-ten-l5.md (md5 134adfed): def:tl5-hfg-graded (about 5204) for Λ_k and Λ^R_k.
+
+BUILD:
+1. Λ_4, Λ^R_4: extend the letters to order-six words, in a copy (never edit S/wpd/); outward upper ends over a cell,
+   child ∩ parent as for the other letters. Validate: containment of float values at points inside test cells (build
+   the float independently), widths against point values, negative controls. Measure CPU-s and memory per cell at
+   N = 6 (and what N = 6 does to the cost of the existing letters, if they share the engine).
+2. The decision of the first paragraph, with numbers, in S/wpl4/DECISION.md; then whichever route you recommend,
+   built: a patch against wpd.py v1 (diff, with the new md5) and the selftest extended, or an addq module.
+3. 𝒞_f: one more gphi kind at the case μ (config field and job kind), validated against PHI-C's or PHI-G's floats,
+   with its cost per cell; as a patch against wpd.py v1.
+4. A selftest with negative controls for every new claim; rerun WP-D's selftest on the patched copy (all 26 must still
+   pass).
+
+HAND OVER a report at S/reader/reports/WP-L4.md (if that write is refused, put the whole report in your hand-back
+text): the decision and its numbers, the construction and why each end is outward, validation, costs, the patch with
+md5s, run instructions, and what is left. Label every figure PROVED (with the inputs it is proved about), computed,
+FLOAT or estimated.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents.
+- S/wpd/ and every other agent's directory are read only; copy what you need into S/wpl4/. Never signal a process you
+  did not start; PIDs 650 and 716, and every process of the production run, must never be touched. Other agents are
+  running jobs; do not touch them.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. Costs in CPU-seconds. Free disk is about 6 GB and the long runs need it: keep your files under
+  300 MB.
+- Keep notes in S/wpl4/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with a short summary: the decision, what is built, costs, what is left,
+and the report's path and md5.

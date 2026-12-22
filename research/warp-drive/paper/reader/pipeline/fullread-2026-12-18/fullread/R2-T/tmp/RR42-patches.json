@@ -1,0 +1,14 @@
+[
+ {
+  "id": "RR42-m1",
+  "file": "71-explicit-constants.md",
+  "old": "ι_B > min(2 + x/2, 2 + x − 1/100) ≥ 2 + 7687h",
+  "new": "ι_B > max(2 + x/2, 2 + x − 1/100) ≥ 2 + 7687h"
+ },
+ {
+  "id": "RR42-n1",
+  "file": "71-explicit-constants.md",
+  "old": "class of [[eq:vii-0-1]] and L_P ≤ 44 in the class ℰ_0^½. With D_NM of [[thm:uc-integer]],",
+  "new": "class of [[eq:vii-0-1]] and L_P ≤ 44 in the class ℰ_0^½. In the first class, with D_NM of [[thm:uc-integer]],"
+ }
+]

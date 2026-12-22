@@ -1,0 +1,100 @@
+14:29:22 start tcmp_u2_mu1_k3_real
+14:33:09 done tcmp_u2_mu1_k3_real: RUSAGE cpu 44.4 s wall 226.0 s maxrss 732 MB EXIT 0 after 227 s 
+14:33:09 start tcmp_u2_case_k4_real
+14:43:34 done tcmp_u2_case_k4_real: RUSAGE cpu 127.3 s wall 624.8 s maxrss 1142 MB EXIT 0 after 625 s 
+14:43:34 start selftest_new
+14:58:07 done selftest_new: RUSAGE cpu 171.5 s wall 871.2 s maxrss 641 MB EXIT 0 after 872 s 
+14:58:07 start selftest_old
+15:10:11 done selftest_old: RUSAGE cpu 147.8 s wall 723.8 s maxrss 876 MB EXIT 0 after 724 s 
+15:10:31 start tcmp2_nc3
+15:50:32 done tcmp2_nc3: {"real": "0", "cpu": 130.20553117699995, "X": 27.380334051999967, "prep": 64.2026235129996, "boxes": 32.40500357799999} EXIT 124 after 2400 s 
+15:50:32 start t1_u1_mu1
+16:17:23 done t1_u1_mu1: RUSAGE cpu 373.7 s wall 1610.0 s maxrss 1558 MB EXIT 0 after 1611 s 
+16:17:40 start old_u2vc_case
+16:40:52 done old_u2vc_case: RUSAGE cpu 283.5 s wall 1391.2 s maxrss 1134 MB EXIT 0 after 1392 s 
+16:40:52 start t1_u2_mu1
+17:12:38 done t1_u2_mu1: RUSAGE cpu 385.4 s wall 1905.5 s maxrss 1537 MB EXIT 0 after 1906 s 
+17:12:56 start t1_b2_mu1
+17:40:40 done t1_b2_mu1: RUSAGE cpu 362.2 s wall 1663.9 s maxrss 1550 MB EXIT 0 after 1664 s 
+17:41:00 start t1_u2_case_r
+17:45:55 done t1_u2_case_r: TypeError: unsupported operand type(s) for +: 'float' and 'str' EXIT 1 after 295 s 
+17:46:55 start t1_u2_case_r
+18:06:43 done t1_u2_case_r: RUSAGE cpu 274.1 s wall 1187.2 s maxrss 1005 MB EXIT 0 after 1188 s 
+18:06:56 start t1_u2_case_min
+18:47:52 done t1_u2_case_min: RUSAGE cpu 508.7 s wall 2454.4 s maxrss 1060 MB EXIT 0 after 2456 s 
+18:47:52 start t1_u1_case_r
+19:10:26 done t1_u1_case_r: RUSAGE cpu 259.0 s wall 1353.5 s maxrss 1016 MB EXIT 0 after 1354 s 
+19:10:34 start t1_u1_case_min
+19:34:50 done t1_u1_case_min: RUSAGE cpu 472.8 s wall 1455.7 s maxrss 1060 MB EXIT 0 after 1456 s 
+19:34:50 start t1_b2_case_r
+19:42:48 done t1_b2_case_r: RUSAGE cpu 231.9 s wall 477.2 s maxrss 1013 MB EXIT 0 after 478 s 
+19:42:59 start t1_b2_case_min
+20:25:20 done t1_b2_case_min: RUSAGE cpu 548.3 s wall 2540.1 s maxrss 1089 MB EXIT 0 after 2541 s 
+20:25:20 start fast_b2vc_full
+20:45:08 done fast_b2vc_full: RUSAGE cpu 217.1 s wall 1186.9 s maxrss 941 MB EXIT 0 after 1188 s 
+20:45:08 start fast_b2vc_fast
+20:50:18 done fast_b2vc_fast: RUSAGE cpu 58.8 s wall 308.6 s maxrss 974 MB EXIT 0 after 309 s 
+20:50:28 start selftest_final_new
+21:04:03 done selftest_final_new: RUSAGE cpu 150.8 s wall 814.5 s maxrss 630 MB EXIT 0 after 815 s 
+21:04:03 start selftest_final_old
+2026-12-11 05:43:23 RESUME (machine restarted; queue resumed)
+05:43:31 start selftest_final_old
+05:49:54 done selftest_final_old: RUSAGE cpu 70.7 s wall 382.3 s maxrss 897 MB EXIT 0 after 383 s 
+05:49:54 start selftest_final_new
+05:57:51 done selftest_final_new: RUSAGE cpu 85.9 s wall 476.7 s maxrss 622 MB EXIT 0 after 477 s 
+05:57:51 start t1_e1_A_0_0_0
+06:05:09 done t1_e1_A_0_0_0: RUSAGE cpu 84.2 s wall 437.9 s maxrss 1344 MB EXIT 0 after 438 s 
+06:05:09 start t1_e1_A_0_1_1
+06:12:46 done t1_e1_A_0_1_1: RUSAGE cpu 82.9 s wall 456.2 s maxrss 1316 MB EXIT 0 after 457 s 
+06:12:46 start t1_e1_A_1_0_2
+06:20:27 done t1_e1_A_1_0_2: RUSAGE cpu 82.1 s wall 460.5 s maxrss 1345 MB EXIT 0 after 461 s 
+06:20:27 start t1_e1_A_1_1_3
+06:28:05 done t1_e1_A_1_1_3: RUSAGE cpu 82.5 s wall 457.9 s maxrss 1326 MB EXIT 0 after 458 s 
+06:28:05 start t1_e1_S1_0_0_0
+06:35:27 done t1_e1_S1_0_0_0: RUSAGE cpu 79.8 s wall 441.8 s maxrss 1356 MB EXIT 0 after 442 s 
+06:35:28 q2: stop-after reached before t1_e1_S1_0_1_1
+2026-12-11 06:35:37 RESTART q2 on jobs_resume2.txt (c_e first, then the rest of jobs_e, then full_t4), stop-after 4000 s
+06:35:37 start c_e1_A_1_0_2
+06:48:01 done c_e1_A_1_0_2: RUSAGE cpu 129.6 s wall 742.9 s maxrss 984 MB EXIT 0 after 744 s 
+06:48:01 start c_e2_S2_0_1_3
+07:01:51 done c_e2_S2_0_1_3: RUSAGE cpu 142.4 s wall 829.9 s maxrss 1024 MB EXIT 0 after 830 s 
+07:01:51 start c_e1_S1_1_1_3
+07:17:14 done c_e1_S1_1_1_3: RUSAGE cpu 155.9 s wall 921.9 s maxrss 1005 MB EXIT 0 after 923 s 
+07:17:14 start c_e2_A_1_1_1
+07:31:34 done c_e2_A_1_1_1: RUSAGE cpu 148.9 s wall 859.7 s maxrss 1013 MB EXIT 0 after 860 s 
+07:31:34 start t1_e1_S1_0_1_1
+07:39:21 done t1_e1_S1_0_1_1: RUSAGE cpu 84.1 s wall 466.2 s maxrss 1334 MB EXIT 0 after 467 s 
+07:39:21 start t1_e1_S1_1_0_2
+07:47:14 done t1_e1_S1_1_0_2: RUSAGE cpu 81.7 s wall 472.0 s maxrss 1352 MB EXIT 0 after 473 s 
+07:47:14 q2: stop-after reached before t1_e1_S1_1_1_3
+2026-12-11 07:47:36 RESTART q2 on jobs_resume2.txt, stop-after 4500 s
+07:47:36 start t1_e1_S1_1_1_3
+07:54:53 done t1_e1_S1_1_1_3: RUSAGE cpu 81.4 s wall 437.0 s maxrss 1321 MB EXIT 0 after 437 s 
+07:54:53 start t1_e1_S1_2_0_0
+08:02:19 done t1_e1_S1_2_0_0: RUSAGE cpu 79.2 s wall 444.3 s maxrss 1337 MB EXIT 0 after 446 s 
+08:02:19 start t1_e1_S1_2_1_1
+08:09:22 done t1_e1_S1_2_1_1: RUSAGE cpu 76.9 s wall 422.3 s maxrss 1343 MB EXIT 0 after 423 s 
+08:09:22 start t1_e2_A_0_0_2
+08:17:00 done t1_e2_A_0_0_2: RUSAGE cpu 82.4 s wall 457.5 s maxrss 1321 MB EXIT 0 after 458 s 
+08:17:00 start t1_e2_A_0_1_3
+08:24:04 done t1_e2_A_0_1_3: RUSAGE cpu 80.7 s wall 423.5 s maxrss 1346 MB EXIT 0 after 424 s 
+08:24:04 start t1_e2_A_1_0_0
+08:31:10 done t1_e2_A_1_0_0: RUSAGE cpu 79.7 s wall 425.8 s maxrss 1323 MB EXIT 0 after 426 s 
+08:31:10 start t1_e2_A_1_1_1
+08:38:41 done t1_e2_A_1_1_1: RUSAGE cpu 83.7 s wall 449.8 s maxrss 1354 MB EXIT 0 after 451 s 
+08:38:41 start t1_e2_S2_0_0_2
+08:46:27 done t1_e2_S2_0_0_2: RUSAGE cpu 85.4 s wall 466.1 s maxrss 1341 MB EXIT 0 after 466 s 
+08:46:27 start t1_e2_S2_0_1_3
+08:54:38 done t1_e2_S2_0_1_3: RUSAGE cpu 87.2 s wall 489.8 s maxrss 1363 MB EXIT 0 after 491 s 
+08:54:38 start t1_e2_S2_1_0_0
+09:02:40 done t1_e2_S2_1_0_0: RUSAGE cpu 86.4 s wall 481.5 s maxrss 1321 MB EXIT 0 after 482 s 
+09:02:40 q2: stop-after reached before t1_e2_S2_1_1_1
+2026-12-11 09:02:55 RESTART q2 on jobs_resume2.txt, stop-after 4500 s
+09:02:55 start t1_e2_S2_1_1_1
+09:11:05 done t1_e2_S2_1_1_1: RUSAGE cpu 88.1 s wall 488.9 s maxrss 1328 MB EXIT 0 after 490 s 
+09:11:05 start full_t4_u2
+09:21:14 done full_t4_u2: RUSAGE cpu 122.6 s wall 609.0 s maxrss 954 MB EXIT 0 after 609 s 
+09:21:14 start full_t4_b2
+09:29:16 done full_t4_b2: RUSAGE cpu 117.5 s wall 481.4 s maxrss 951 MB EXIT 0 after 482 s 
+09:29:16 start full_t4_u1
+09:38:34 done full_t4_u1: RUSAGE cpu 126.7 s wall 558.0 s maxrss 953 MB EXIT 0 after 558 s 

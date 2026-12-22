@@ -1,0 +1,11 @@
+17:39:32 start H_rec2 avail 10301: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/jointH.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/spec_rec2.json /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/h/out_rec2.json
+WB0x x0.25 row (ev rates), record W own_split W 11.281870 (record 11.281870, +0.0000) | th0.6875: pins (-20.59, -20.62) f -19.6107 rho -19.5857 by closing/0 eps_cl/eps_* -0.1164 adm True F1 1 | (2,1) margin 1.144, after 0.27 0.874
+WB0x x0.25 row (ev rates), record W swept     W 11.281870 (record 11.281870, +0.0000) | th0.6875|sp=0.99: pins (-20.59, -20.62) f -19.6107 rho -19.5857 by closing/0 eps_cl/eps_* -0.1164 adm True F1 15 | (2,1) margin 1.144, after 0.27 0.874
+WB0x x0.25 row (ev rates), record W record: f -19.61069 rho -19.58569 pin_rho_t -20.59 field12 -0.1164
+WR1x x0.2 row (c2p rates), record W own_split W 11.504961 (record 11.504961, +0.0000) | th0.6875: pins (-20.67, -20.82) f -19.8142 rho -19.6643 by s_*/0 eps_cl/eps_* +0.0098 adm True F1 0 | (2,1) margin 1.064, after 0.27 0.794
+WR1x x0.2 row (c2p rates), record W swept     W 11.504961 (record 11.504961, +0.0000) | th0.6875|sp=0.99: pins (-20.67, -20.82) f -19.8142 rho -19.6643 by s_*/0 eps_cl/eps_* +0.0098 adm True F1 0 | (2,1) margin 1.064, after 0.27 0.794
+WR1x x0.2 row (c2p rates), record W record: f -19.81424 rho -19.66431 pin_rho_t -20.67 field12 +0.0098
+WB0x x0.2 row (= B0 rule row), record W own_split W 11.279002 (record 11.279002, +0.0000) | th0.6875: pins (-20.47, -20.62) f -19.6102 rho -19.4603 by closing/0 eps_cl/eps_* -0.0219 adm True F1 0 | (2,1) margin 1.264, after 0.27 0.994
+WB0x x0.2 row (= B0 rule row), record W swept     W 11.279002 (record 11.279002, +0.0000) | th0.6875|sp=0.99: pins (-20.47, -20.62) f -19.6102 rho -19.4603 by closing/0 eps_cl/eps_* -0.0219 adm True F1 0 | (2,1) margin 1.264, after 0.27 0.994
+WB0x x0.2 row (= B0 rule row), record W record: f -19.61018 rho -19.46025 pin_rho_t -20.47 field12 -0.0219
+TIME cpu_user 0.2 cpu_sys 0.0 wall 1 maxrss_MB 15 rc 0

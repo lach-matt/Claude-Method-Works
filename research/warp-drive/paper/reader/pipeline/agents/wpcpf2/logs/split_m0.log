@@ -1,0 +1,40 @@
+2026-12-12T13:35:01Z start (11016 MB available): python3 vm.py scripts/splitmeas.py pilot/tB2b res/split_m0.json 0 -0.999,-0.749,-0.499,-0.048,0.999 1,1;2,1;4,1;8,1;8,2 0.7442 5 9
+x -0.9990 (1,1) cpu 4.0  F_0_p 8641.552%  F_0_m 0.422%  F_0_par 4.597%  F_0_0 0.237%  FD_0 2.125%
+x -0.9990 (2,1) cpu 6.8  F_0_p 8600.528%  F_0_m 0.332%  F_0_par 5.680%  F_0_0 0.217%  FD_0 4.191%
+x -0.9990 (4,1) cpu 10.0  F_0_p 8585.227%  F_0_m 0.309%  F_0_par 9.939%  F_0_0 0.241%  FD_0 6.563%
+x -0.9990 (8,1) cpu 13.4  F_0_p 8576.922%  F_0_m 0.303%  F_0_par 11.122%  F_0_0 0.262%  FD_0 2.243%
+x -0.9990 (8,2) cpu 26.5  F_0_p 8398.177%  F_0_m 0.286%  F_0_par 10.900%  F_0_0 0.266%  FD_0 2.141%
+x -0.7490 (1,1) cpu 3.9  F_0_p 126.254%  F_0_m 0.033%  F_0_par 4.240%  F_0_0 0.157%  FD_0 1.346%
+x -0.7490 (2,1) cpu 6.7  F_0_p 82.207%  F_0_m 0.016%  F_0_par 1.101%  F_0_0 0.055%  FD_0 0.354%
+x -0.7490 (4,1) cpu 10.9  F_0_p 51.113%  F_0_m 0.013%  F_0_par 0.296%  F_0_0 0.023%  FD_0 0.103%
+x -0.7490 (8,1) cpu 13.8  F_0_p 43.909%  F_0_m 0.012%  F_0_par 0.086%  F_0_0 0.012%  FD_0 0.038%
+x -0.7490 (8,2) cpu 28.0  F_0_p 1.696%  F_0_m 0.002%  F_0_par 0.080%  F_0_0 0.011%  FD_0 0.025%
+x -0.4990 (1,1) cpu 4.1  F_0_p 170.464%  F_0_m 0.042%  F_0_par 5.078%  F_0_0 0.452%  FD_0 1.773%
+x -0.4990 (2,1) cpu 6.4  F_0_p 83.709%  F_0_m 0.018%  F_0_par 1.342%  F_0_0 0.142%  FD_0 0.479%
+x -0.4990 (4,1) cpu 9.0  F_0_p 74.231%  F_0_m 0.014%  F_0_par 0.370%  F_0_0 0.053%  FD_0 0.141%
+x -0.4990 (8,1) cpu 13.8  F_0_p 66.150%  F_0_m 0.013%  F_0_par 0.112%  F_0_0 0.023%  FD_0 0.052%
+x -0.4990 (8,2) cpu 26.6  F_0_p 4.906%  F_0_m 0.001%  F_0_par 0.104%  F_0_0 0.024%  FD_0 0.038%
+x -0.0480 (1,1) cpu 3.7  F_0_p 187.363%  F_0_m 0.094%  F_0_par 4.992%  F_0_0 1.033%  FD_0 1.756%
+x -0.0480 (2,1) cpu 6.4  F_0_p 82.789%  F_0_m 0.020%  F_0_par 1.246%  F_0_0 0.265%  FD_0 0.437%
+x -0.0480 (4,1) cpu 9.3  F_0_p 68.624%  F_0_m 0.012%  F_0_par 0.332%  F_0_0 0.072%  FD_0 0.124%
+x -0.0480 (8,1) cpu 13.2  F_0_p 43.155%  F_0_m 0.011%  F_0_par 0.104%  F_0_0 0.022%  FD_0 0.048%
+x -0.0480 (8,2) cpu 26.0  F_0_p 7.197%  F_0_m 0.001%  F_0_par 0.091%  F_0_0 0.023%  FD_0 0.034%
+x 0.9990 (1,1) cpu 4.2  F_0_p 4764.289%  F_0_m 0.391%  F_0_par 4.322%  F_0_0 0.719%  FD_0 1.785%
+x 0.9990 (2,1) cpu 6.7  F_0_p 4754.214%  F_0_m 0.176%  F_0_par 1.861%  F_0_0 0.244%  FD_0 1.295%
+x 0.9990 (4,1) cpu 10.3  F_0_p 4750.296%  F_0_m 0.148%  F_0_par 4.889%  F_0_0 0.144%  FD_0 3.974%
+x 0.9990 (8,1) cpu 13.2  F_0_p 4747.000%  F_0_m 0.143%  F_0_par 6.015%  F_0_0 0.135%  FD_0 1.515%
+x 0.9990 (8,2) cpu 29.3  F_0_p 4648.072%  F_0_m 0.134%  F_0_par 5.900%  F_0_0 0.141%  FD_0 1.457%
+done
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/eng/letters.py
+[vm] prodbg    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/prodbg.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfp.py
+[vm] VmHWM 283368 kB, CPU 390.2 s
+2026-12-12T14:09:30Z end rc=0

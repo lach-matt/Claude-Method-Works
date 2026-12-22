@@ -1,0 +1,15 @@
+[[lem:appc-regular]]). With the weight φ of the weighted norm, formed as in [[prop:tl5-hf-linear]] from its admissible
+rates a_o, a_i ([[def:tl5-hf-norm]]; at level four those of [[def:tl5-hf4-constants]] and (b) of [[thm:tl5-hfpsi4]]), the
+targets of element (i, j) are
+
+    f_ij := f e^(φ_ij/2),   ϱ_ij := ϱ_t/(2𝒢^ϱ_ij),                                                   {#eq:appc-target}
+
+where f and ϱ_t are the targets of the case ([[sec:appc-outcomes]]), φ_ij is the minimum of φ over the points of U_ij in
+the tilted domain of [[def:tl5-wg-domains]], on which φ is defined and the weighted norm is taken, and 𝒢^ϱ_ij is the
+largest of the numbers 𝒢^Φ_J(V), |J| ≤ 3, of [[lem:tl5-hfphi-residual]], formed with 1 in place of μ on the interior V of
+U_ij with the element's chart t, σ of [[eq:appc-element]]; an element with no point of U_ij in the tilted domain needs no
+targets. The interior of U_ij, with this chart and the number B^Ξ_ij of [[sec:appc-outcomes]], is a set V_ℓ as in (c) of
+[[lem:tl5-hfxi-residual]], whose number φ_ℓ is φ_ij as U_ij is a closed box, and the closures of these sets, the U_ij,
+cover the region. So B^Ξ_ij ≤ f_ij for every element gives 𝒮[s₄[2R̂ic]] ≤ 2f 𝒮₀[𝒢] by (b) of [[lem:tl5-hfphi-residual]],
+with 𝒢 formed there on these sets with the μ of the case; and B^ϱ_ij ≤ ϱ_ij for every element gives ϱ ≤ ϱ_t at every
+point of the tilted domain, by (c) there.

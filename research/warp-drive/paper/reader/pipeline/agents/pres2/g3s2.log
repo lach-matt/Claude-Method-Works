@@ -1,0 +1,20 @@
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/gres3.py:401: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4')]), flush=True)
+[s2] chunk 0 (t 0, u -10.0000, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 65 s, a 7 s, phases 395 s, assembly 1 s; 4 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [-0.194, nan, -0.457, -0.81, -0.81]
+[s2] chunk 1 (t 0, u -10.0000, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 48 s, a 7 s, phases 362 s, assembly 4 s; 4 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [-0.33, nan, -0.594, -0.947, -0.947]
+[s2] chunk 2 (t 1, u -9.2796, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 59 s, a 7 s, phases 437 s, assembly 4 s; 4 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [-0.067, nan, -0.33, -0.683, -0.683]
+[s2] chunk 3 (t 1, u -9.2796, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 56 s, a 8 s, phases 430 s, assembly 3 s; 4 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [-0.213, nan, -0.477, -0.83, -0.83]
+[s2] chunk 4 (t 2, u -7.4863, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 55 s, a 8 s, phases 358 s, assembly 2 s; 4 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [0.296, nan, 0.033, -0.32, -0.32]
+[s2] chunk 5 (t 2, u -7.4863, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 54 s, a 7 s, phases 335 s, assembly 2 s; 4 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [0.119, nan, -0.145, -0.497, -0.497]
+[s2] chunk 6 (t 3, u -5.4062, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 31 s, a 3 s, phases 255 s, assembly 2 s; 4 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [0.842, nan, 0.579, 0.226, 0.226]
+[s2] chunk 7 (t 3, u -5.4062, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 31 s, a 3 s, phases 257 s, assembly 2 s; 4 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [0.61, nan, 0.346, -0.005, -0.005]
+[s2] chunk 8 (t 4, u -3.6710, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 31 s, a 3 s, phases 265 s, assembly 2 s; 4 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [1.486, nan, 1.223, 0.871, 0.871]
+[s2] chunk 9 (t 4, u -3.6710, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 33 s, a 3 s, phases 234 s, assembly 2 s; 4 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [1.176, nan, 0.913, 0.564, 0.564]
+[s2] chunk 10 (t 5, u -2.4995, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 31 s, a 2 s, phases 262 s, assembly 1 s; 4 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [2.123, nan, 1.861, 1.509, 1.509]
+[s2] chunk 11 (t 5, u -2.4995, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 29 s, a 3 s, phases 292 s, assembly 2 s; 4 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [1.726, nan, 1.464, 1.119, 1.119]
+[s2] chunk 12 (t 6, u -1.8137, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 28 s, a 2 s, phases 235 s, assembly 1 s; 2 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [2.667, nan, 2.406, 2.056, 2.056]
+[s2] chunk 13 (t 6, u -1.8137, s [np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]): W 29 s, a 3 s, phases 253 s, assembly 1 s; 2 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [2.199, nan, 1.935, 1.594, 1.594]
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/pres2/gres3.py:401: RuntimeWarning: All-NaN slice encountered
+  [round(float(np.log10(np.nanmax(g1[v + '_Gmax'][:4]))), 3) for v in ('v0', 'v1', 'v2', 'v3', 'v4')]), flush=True)
+[s2] chunk 14 (t 7, u -1.4466, s [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]): W 30 s, a 3 s, phases 232 s, assembly 1 s; 2 assemblies; log10 max_(|J|<=3) G_J(1), g chart, v0..v4: [3.08, nan, 2.822, 2.476, 2.476]
+Killed

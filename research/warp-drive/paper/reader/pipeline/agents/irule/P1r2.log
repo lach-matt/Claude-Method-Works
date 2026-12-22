@@ -1,0 +1,6 @@
+grid (p_xi 16, p_v 24, M 80) built in 0.2 s
+data on N1: 1 rows in 0.3 s
+  resumed the batch from its checkpoint after outer step 4
+  cell (0,0) max|r| per outer step: 8.11e-04 1.37e-11 9.03e-25 2.25e-36 2.55e-49 1.64e-62 1.89e-75 8.10e-85 3.90e-85
+seg 0 diag 0 cells 1: setup 0.7 s, total 19.4 s wall, 25.5 s cpu; per node: 717 us cpu for (N_o, N_i) = (9, 25) [2 threads]
+  so far: c_P = 103.0 us cpu per node per evaluation of P (320-bit), c_I = 1.51 us cpu per node per inner sweep (binary64)

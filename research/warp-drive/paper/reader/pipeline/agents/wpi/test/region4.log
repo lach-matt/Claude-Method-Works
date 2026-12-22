@@ -1,0 +1,5 @@
+  region 4 (v) field R: 457 s {'cpu_s': 58.6, 'VmHWM_MB': 314.6, 'VmRSS_MB': 172.3}
+  region 4 (v) field m: 497 s {'cpu_s': 116.1, 'VmHWM_MB': 334.6, 'VmRSS_MB': 173.0}
+  region 4 (v) field n: 491 s {'cpu_s': 174.7, 'VmHWM_MB': 337.1, 'VmRSS_MB': 175.1}
+  region 4 (v) field W: 463 s {'cpu_s': 231.4, 'VmHWM_MB': 358.5, 'VmRSS_MB': 176.5}
+  region 4 (v) field s: 409 s {'cpu_s': 289.6, 'VmHWM_MB': 358.8, 'VmRSS_MB': 176.9}

@@ -1,0 +1,27 @@
+15:43:37 started 1 6 -2.0 k3  
+15:43:57 started 2 6 -2.0 k3  
+15:47:47 started 1 6 -1.1 k3  
+15:48:07 started 2 6 -1.1 k3  
+15:56:13 started 1 6 -2.0 s1m  
+15:56:33 started 2 6 -2.0 s1m  
+16:00:23 started 1 6 -1.1 s1m  
+16:00:43 started 2 6 -1.1 s1m  
+16:09:04 started 1 6 -2.0 c1e  
+16:09:24 started 2 6 -2.0 c1e  
+16:13:29 started 1 6 -1.1 c1e  
+16:13:49 started 2 6 -1.1 c1e  
+16:21:55 started 1 6 -2.0 k3sb  
+16:22:45 started 2 6 -2.0 k3sb  
+skipped 1 6 -1.1 k3sb
+16:26:35 started 1 6 -1.1 k3sb  
+skipped 2 6 -1.1 k3sb
+16:26:55 started 2 6 -1.1 k3sb  
+skipped 1 6 -2.0 c1kc1e
+16:27:15 started 1 6 -2.0 c1kc1e  
+skipped 2 6 -2.0 c1kc1e
+16:27:35 started 2 6 -2.0 c1kc1e  
+skipped 1 6 -1.1 c1kc1e
+16:27:55 started 1 6 -1.1 c1kc1e  
+skipped 2 6 -1.1 c1kc1e
+16:28:15 started 2 6 -1.1 c1kc1e  
+16:28:35 jobsC.txt done

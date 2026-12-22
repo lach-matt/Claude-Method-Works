@@ -1,0 +1,30 @@
+== 1 A tau 1e-4 18 g1
+T_CP0S 1.0 G1X 1.02 g1_text 1.0006; evaluator x_CP0v vs T max(G1X CSh, CSf): max rel 0.00e+00
+C_P^0 text / evaluator: min 0.980980 max 0.980980
+T_CP0S 1.0 G1X 1.02 g1_text 1.0006; evaluator x_CP0v vs T max(G1X CSh, CSf): max rel 0.00e+00
+C_P^0 text / evaluator: min 0.980980 max 0.980980
+{"log10L": 12.736247808713697, "log10U": 12.736290600770074, "slack": 9.853720558283818e-05, "stop": "tol", "cells": 1097, "lower_node": ["vertex", -2.0279915612047135, 3.299156120471342], "case": [1, "A"], "mode": "tau", "what": "g1", "g1_text": 1.0006}
+cpu 1.6 s, VmHWM 196868 kB
+== 1 A tau 1e-4 18 g1h
+T_CP0S 1.0 G1X 1.02 g1_text 1.0006; evaluator x_CP0v vs T max(G1X CSh, CSf): max rel 0.00e+00
+C_P^0 text / evaluator: min 0.980980 max 0.980980
+h: HMAX 0.0007499894532733134 -> leaf s1 0.00011636501258745998
+T_CP0S 1.0 G1X 1.02 g1_text 1.0006; evaluator x_CP0v vs T max(G1X CSh, CSf): max rel 0.00e+00
+C_P^0 text / evaluator: min 0.980980 max 0.980980
+{"log10L": 12.736247807089647, "log10U": 12.73629059914526, "slack": 9.853720382402287e-05, "stop": "tol", "cells": 1097, "lower_node": ["vertex", -2.0279915612047135, 3.299156120471342], "case": [1, "A"], "mode": "tau", "what": "g1h", "g1_text": 1.0006}
+cpu 1.5 s, VmHWM 196864 kB
+== 1 S tau 1e-4 18 g1
+T_CP0S 1.0 G1X 1.02 g1_text 1.002; evaluator x_CP0v vs T max(G1X CSh, CSf): max rel 0.00e+00
+C_P^0 text / evaluator: min 0.982353 max 0.982353
+T_CP0S 1.0 G1X 1.02 g1_text 1.002; evaluator x_CP0v vs T max(G1X CSh, CSf): max rel 0.00e+00
+C_P^0 text / evaluator: min 0.982353 max 0.982353
+{"log10L": 19.568240539219573, "log10U": 19.568276006589922, "slack": 8.166997306990886e-05, "stop": "tol", "cells": 1561, "lower_node": ["vertex", -1.1291126817079944, 3.411268170799432], "case": [1, "S"], "mode": "tau", "what": "g1", "g1_text": 1.002}
+cpu 3.3 s, VmHWM 424460 kB
+== 1 S tau 1e-4 18 g1h
+T_CP0S 1.0 G1X 1.02 g1_text 1.002; evaluator x_CP0v vs T max(G1X CSh, CSf): max rel 0.00e+00
+C_P^0 text / evaluator: min 0.982353 max 0.982353
+h: HMAX 0.0001735535883185363 -> leaf s1 0.0001735535883185363
+T_CP0S 1.0 G1X 1.02 g1_text 1.002; evaluator x_CP0v vs T max(G1X CSh, CSf): max rel 0.00e+00
+C_P^0 text / evaluator: min 0.982353 max 0.982353
+{"log10L": 19.568240539219573, "log10U": 19.568276006589922, "slack": 8.166997306990886e-05, "stop": "tol", "cells": 1561, "lower_node": ["vertex", -1.1291126817079944, 3.411268170799432], "case": [1, "S"], "mode": "tau", "what": "g1h", "g1_text": 1.002}
+cpu 3.2 s, VmHWM 424368 kB

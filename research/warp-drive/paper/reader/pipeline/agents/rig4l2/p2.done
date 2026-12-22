@@ -1,0 +1,7 @@
+12:16:13 mvtruth rc 0
+12:28:08 test_split K3 rc 0
+13:44:34 fullsplit K3 iso2 rc 0
+13:50:00 test_mv K3 rc 0
+13:59:41 test_split K1 rc 0
+15:10:49 fullsplit K1 iso4 rc 0
+15:18:38 test_split K4 rc 0

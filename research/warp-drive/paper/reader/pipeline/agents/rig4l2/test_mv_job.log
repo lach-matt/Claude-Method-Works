@@ -1,0 +1,10 @@
+cell 0 side B ('R', 0, ())     N6 o0 up 1025.57  N5 o0 up 1025.57 (same: False)  pts max 3.84386  MV 5443.73  contain TMK True MV True  G*r ['3.99e+03', '505', '949']
+cell 0 side B ('P', 1, ())     N6 o0 up 1.71892  N5 o0 up 1.71892 (same: False)  pts max 0.355317  MV 4.04749  contain TMK True MV True  G*r ['1.85', '0.54', '1.47']
+cell 0 side B ('H', 0, ())     N6 o0 up 0.685561  N5 o0 up 0.685561 (same: False)  pts max 0.152035  MV 1.2592  contain TMK True MV True  G*r ['0.995', '0.0796', '0.0655']
+cell 0 side B ('G2', 1, (0,))  N6 o0 up 1.98761e+07  N5 o0 up 1.98761e+07 (same: False)  pts max 540.731  MV 1.63762e+08  contain TMK True MV True  G*r ['1.09e+08', '1.6e+07', '3.9e+07']
+cell 1 side A ('R', 0, ())     N6 o0 up 314.113  N5 o0 up 314.113 (same: False)  pts max 23.1774  MV 1095.44  contain TMK True MV True  G*r ['905', '147', '25']
+cell 1 side A ('P', 1, ())     N6 o0 up 0.00347544  N5 o0 up 0.00347544 (same: False)  pts max 1.5302e-06  MV 0.0102918  contain TMK True MV True  G*r ['0.00836', '0.000967', '0.000964']
+cell 1 side A ('H', 0, ())     N6 o0 up 0.120055  N5 o0 up 0.120055 (same: False)  pts max 0.000486784  MV 0.190494  contain TMK True MV True  G*r ['0.148', '0.0429', '5.24e-05']
+cell 1 side A ('G2', 1, (0,))  N6 o0 up 208770  N5 o0 up 208770 (same: False)  pts max 207.826  MV 1.27831e+06  contain TMK True MV True  G*r ['1.06e+06', '1.5e+05', '6.97e+04']
+time 215.3 s
+JOBEND rc=0 wall=216s maxrss=249MB

@@ -1,0 +1,87 @@
+chapters/97-approximant.md:810  [pending: an open issue the coordinator must resolve]  The parameters of the three cases are below [[pending:computational-appc-parameters]]. In every case B = 320, 
+chapters/97-approximant.md:835  [pending: an open issue the coordinator must resolve]  and every argument of a logarithm or a square root has the sign required [[pending:computational-appc-paramete
+chapters/97-approximant.md:1241  [pending: an open issue the coordinator must resolve]  which these constants are made, and they are entered with the targets [[pending:computational-appc-targets]]. 
+chapters/97-approximant.md:1259  [pending: an open issue the coordinator must resolve]  (1, D_A)    10^(−20.47)  10^(−20.62)  2 × 2      ⟨to be entered⟩ [[pending:computational-appc-1a]]
+chapters/97-approximant.md:1260  [pending: an open issue the coordinator must resolve]  (2, D*)     10^(−24.66)  10^(−24.70)  2 × 2      ⟨to be entered⟩ [[pending:computational-appc-2d]]
+chapters/97-approximant.md:1261  [pending: an open issue the coordinator must resolve]  (1, D*)     10^(−27.53)  10^(−27.70)  3 × 2      ⟨to be entered⟩ [[pending:computational-appc-1d]]
+chapters/97-approximant.md:1264  [pending: an open issue the coordinator must resolve]  evaluated for the three cases [[pending:computational-appc-targets]], formed with Θ_Ω = {0.3, 0.5, 0.7, 0.8, 0
+chapters/97-approximant.md:1280  [pending: an open issue the coordinator must resolve]  the free functions of [[lem:tl5-hfxi-choices]], are entered with the targets [[pending:computational-appc-targ
+chapters/97-approximant.md:1284  [pending: an open issue the coordinator must resolve]  [[pending:computational-appc-targets]].
+chapters/97-approximant.md:1320  [pending: an open issue the coordinator must resolve]  each set of a finite covering of D^κ, and the rates are entered with the targets [[pending:computational-appc-
+chapters/97-approximant.md:1343  [pending: an open issue the coordinator must resolve]  **Per case.** For each of the cases (1, D_A), (2, D*) and (1, D*) [[pending:computational-appc-spot]]:
+chapters/97-approximant.md:0  [reference to undefined label]  sec:tl5-beyond
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-seeds
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-chart
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-jets
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-seed
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-metric
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-seed-radius
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-seed-lapse
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-seed
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-cip-fields
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-problem
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-seed
+chapters/97-approximant.md:0  [reference to undefined label]  eq:cone-data
+chapters/97-approximant.md:0  [reference to undefined label]  eq:cone-raychaudhuri
+chapters/97-approximant.md:0  [reference to undefined label]  sec:tl5-formula
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-derivatives
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-derivatives
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-derivatives
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-components
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-components
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-derivatives
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-frame-derivatives
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-ricci3
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-components
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-jets
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-cheb-derivative
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-chebyshev
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-seed-radius
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-seed
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-seed
+chapters/97-approximant.md:0  [reference to undefined label]  lem:cone-ellipse
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-cheb-derivative
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-chain
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-rounding
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-rounding
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-chebyshev
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-cheb-derivative
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-chain
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-chain
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hf-residual
+chapters/97-approximant.md:0  [reference to undefined label]  prop:tl5-hf-linear
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-hf-norm
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-hf4-constants
+chapters/97-approximant.md:0  [reference to undefined label]  thm:tl5-hfaleph4
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-wg-domains
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hfphi-residual
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hfxi-residual
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hfphi-residual
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-hfaleph-constants
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-hf4-constants
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hf-linfty
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hf4-linfty
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-hf-source
+chapters/97-approximant.md:0  [reference to undefined label]  thm:tl5-hfaleph4
+chapters/97-approximant.md:0  [reference to undefined label]  thm:tl5-hfaleph4
+chapters/97-approximant.md:0  [reference to undefined label]  thm:tl5-hfaleph4
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hfomega-mixed
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hflambda-mixed
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hfomega-transport
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hfomega-mixed
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hfxi-choices
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hft-face
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-wg-domains
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-hfq-constants
+chapters/97-approximant.md:0  [reference to undefined label]  thm:tl5-hfaleph4
+chapters/97-approximant.md:0  [reference to undefined label]  def:tl5-hfs-bounds
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hfxi-thresholds
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hfxi-choices
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hfphi-residual
+chapters/97-approximant.md:0  [reference to undefined label]  thm:tl5-hfaleph4
+chapters/97-approximant.md:0  [reference to undefined label]  thm:tl5-hfaleph4
+chapters/97-approximant.md:0  [reference to undefined label]  eq:tl5-hfaleph-closing4
+chapters/97-approximant.md:0  [reference to undefined label]  thm:tl5-hfaleph4
+chapters/97-approximant.md:0  [reference to undefined label]  lem:tl5-hfxi-rates
+chapters/97-approximant.md:0  [reference to undefined label]  eq:cone-v
+chapters: 1 file(s), 93 label(s) defined, 86 hit(s)

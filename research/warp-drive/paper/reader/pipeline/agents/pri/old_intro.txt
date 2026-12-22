@@ -1,0 +1,2 @@
+three steps, as in [Hin26a, Appendix B, pp. 85–98]: the Fredholm property and index 0 ([[sec:iv6-1]]), by radial
+estimates and Melrose's relative index theorem, sector by sector on 𝕊³; solvability on edge-b spaces

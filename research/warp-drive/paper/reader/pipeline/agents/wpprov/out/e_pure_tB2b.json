@@ -1,0 +1,9 @@
+{
+ "case": "1A",
+ "depth": 1,
+ "prov": "store",
+ "pure": true,
+ "refused": "gap",
+ "msg": "gap: part of the box (xi -9.104979868664035..-9.104979868664035, v 0.5..0.5057079528623816) lies in no element of the store",
+ "cpu_s": 0.851004514
+}

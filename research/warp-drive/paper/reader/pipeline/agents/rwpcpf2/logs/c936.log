@@ -1,0 +1,15 @@
+2026-12-12T11:34:11Z start (11846 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/scripts/c936.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/c936/c936.json
+(-0.0625, -0.3125, -0.9375)              F_0_0   13.8823  F_1_0    50.8773  FD_1   18.9090
+(-0.125, -0.375, -0.9999847412109375)    F_0_0   11.1708  F_1_0    47.5475  FD_1   16.2407
+(-0.125, -0.375, -0.875)                 F_0_0   11.0872  F_1_0    47.2690  FD_1   15.9630
+(-0.125, -0.25, -0.9999847412109375)     F_0_0   12.2717  F_1_0    46.9702  FD_1   16.5406
+(-0.125, -0.25, -0.875)                  F_0_0   12.0854  F_1_0    47.7208  FD_1   16.1899
+(0.0, -0.375, -0.9999847412109375)       F_0_0   14.2553  F_1_0    60.3144  FD_1   20.0896
+(0.0, -0.375, -0.875)                    F_0_0   14.0388  F_1_0    59.2417  FD_1   19.5564
+(0.0, -0.25, -0.9999847412109375)        F_0_0   15.3449  F_1_0    60.0887  FD_1   20.2038
+(0.0, -0.25, -0.875)                     F_0_0   14.9237  F_1_0    60.8196  FD_1   19.5430
+max over the 9 points: F_0_0 15.3449, F_1_0 60.8196
+m <= 2 at (0.0, -0.25, -0.875) {'F_2_p': 6.6757, 'F_2_m': 45.2471, 'F_2_par': 52.9299, 'F_2_0': 395.635, 'FD_2': 78.7074} cpu 32.5
+cpu 70.1
+[vm] VmHWM 273160 kB, CPU 70.2 s
+2026-12-12T11:37:48Z end rc=0

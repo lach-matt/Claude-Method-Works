@@ -1,0 +1,6 @@
+[job] start 2026-12-12T18:17:32Z avail 12905 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/tree_gf/gf/gphi_gf.py status /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/srun2 2 1
+original checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/srun2/gphi/el_2_1.json: 62 batches, 496 of 1296 cells, max G 15755.6, CPU-s 7995
+WP-GF checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/srun2/gphi/el_2_1.gf.json: 61 batches, 488 of 1296 cells, max G 62.3321, CPU-s 7779
+batches with a residue weight: 144 of 162; engine md5s match config.json; store record complete: False
+
+[job] end 2026-12-12T18:17:33Z rc 0 cpu 0.5 s wall 1 s VmHWM(maxrss) 52 MB

@@ -1,0 +1,71 @@
+1. Scoped first (notes/reports/SCOPE-H.md, §1, §3 and §6 recommendations 1 and 2, as one section at both levels; sites
+   in chapter 87 at HEAD 3cd5e417). The draft follows SCOPE-H §3's plan (one lemma and a corollary for Z1, three lemmas
+   for the S_M levers, a definition and the theorems with a new index), with these differences.
+   - The containment of 𝔜₁ (above, the obstruction claim). SCOPE-H §3 has every candidate take "the smaller of the new
+     bound and the one it replaces", and keeps the part with ϱ "in its old form at the new weight". For 𝔜₁ the two
+     parts of an option go together: the draft states the theorem for every choice of options and the containment for
+     admissible ones, and the evaluator was given SH_YCON (§3) to run the admissible choice beside the free one.
+   - Z1 is one lemma, lem:tl5-hfomega-rot, with SCOPE-H's corollary of lem:tl5-hfpi-dir as its part (c). SCOPE-H's
+     λ_top(β, λ) = T/2 + (T²/4 − βλ 𝔨̃_γ 𝔨_∥)^(1/2), T = β 𝔨_γ + λ 𝔨_∥, is 𝔨_(γ∥)(β, λ) of eq:tl5-hfomega-kgp, as T² −
+     4βλ 𝔨̃_γ 𝔨_∥ = (β 𝔨_γ − λ 𝔨_∥)² + 4βλ (𝔨_γ − 𝔨̃_γ) 𝔨_∥; the form with the square of a difference shows it real and
+     equal to the larger diagonal entry when b̂ = 0. Its proof is the 2 × 2 Gram matrix of the two columns β^(1/2) v and
+     (λ 𝔨_∥)^(1/2) e₃, with determinant βλ 𝔨_∥ 𝔨̃_γ.
+   - The leaf eigenvalue. SCOPE-H §3 item 1 reads Σ_(a<b) K_ab ⊗ K_ab = γ₀⁻¹ for the largest eigenvalue of M; the draft
+     writes K_ab = Σ_j ĝ(K_ab, f_j) f_j in the orthonormal frame of the leaf, so that Σ_(a<b) |D̂_(K_ab)Ψ|² is the
+     quadratic form of M_jl = Σ_(a<b) ĝ(K_ab, f_j) ĝ(K_ab, f_l) in the D̂_(f_j)Ψ, whose eigenvalues the proof of
+     lem:tl5-hf-fields (a) gives as R² e^(−2(P+Q)), R² e^(2P) and R² e^(2Q).
+   - T. SCOPE-H's constant 1 + c/κ′ of |D̂_TΨ|² is proved through D̂_TΨ = √c Ω̂ (w₊ + w₋) (the frame of
+     lem:tl5-hf-densities, T = ê₄ + c ê₃), which uses only the parts of P₁ with w₊ and w₋; that is why the leaf part
+     λ̄_M |∇̸Ψ|², on the third part of P₁, enters by a maximum, max(λ̄_M 𝔨_∥, 1 + c/κ′), and not by a sum.
+   - d_K² := Σ_(a<b) |D̂K_ab|² pointwise in the text, with |D̂T|² for T apart; SCOPE-H's d² ≤ 6 max_Z |D̂Z|² is the
+     evaluator's global bound (DZ1, SH_DDF = 1), which bounds the text's from above.
+   - The weights of the classes. The text has α = 𝔲₀^a + 4ℓ_γ, 𝔲₀^a = 𝔲₀ + 4|D̂∂_γ| (lem:tl5-hfa-zero in the form of
+     lem:tl5-hfj-face (b)), and β = 𝔲₀⁻¹; SCOPE-H's α with L₀ is the evaluator's form of the same. The class of h has
+     the weight 𝔶₀^h μ² (SCOPE-H's t) on its own parts, on both the P₁ and the P₀ side.
+   - The way is chosen at each point for all the classes at once ("for all the pairs at once" in the proof), as in
+     lem:tl5-hff-zero, with a Borel choice; this is SCOPE-H's form, each integrand being one minimum over the ways of
+     the largest coefficient of the classes.
+   - The transport at level four. SCOPE-H §3 item 1 takes lem:tl5-hfpi-transport, whose second form carries 4ℓ_γ (6ℓ_γ
+     for r = 3) from the forms of lem:tl5-hfj-forms. The products live in the setting of lem:tl5-hfu-face, whose forms
+     (lem:tl5-hft-face (c)) have constant coefficients, so ℒ_(∂_γ) h₀ = 0 and lem:tl5-hfomega-transport has no ℓ_γ:
+     the pairs are (𝔲 + 2r² 𝔲⁻¹ |D̂∂_γ|², 2𝔲⁻¹) and (𝔲 + 2r |D̂∂_γ|, 𝔲⁻¹). The evaluator's ℓ_γ = P21LG = 0 (SCOPE-H §4),
+     so its forms are the text's here. The lemma keeps the two coefficients under the integral, which SCOPE-H §1.2 item 3
+     asks for ("the face supremum is of the product").
+   - The column of 𝔙₂ (SCOPE-H §3 item 3, "the count") is lem:tl5-hfomega-fam (b): lem:tl5-hfpi-words' proof for a
+     family 𝔙 of lem:tl5-hfu-fam, the weights 𝔬_C and w_C, with n^(1/2) for the nonlinear part and 𝔞_𝔄(𝔙) for the
+     couplings, and the parts with ϱ adding up to w_C P exactly. For 𝔙₂ the sum of the 𝔬_C² w_C² is 49 (μ/ν)³, which
+     gives the 7 (μ/ν)^(3/2) of 𝔜′_(o,t). Its hypothesis |H| ≤ 𝔰₁ pointwise comes from 𝔰 ≤ 𝔰₁ on Q(t, b), which the
+     proof of thm:tl5-hfpi4 has from its Step 1 on the faces Σ₁(t, b′), b′ ≤ s.
+   - The part with ϱ of 𝔜₁ is written out: 𝔜′_(o,t) = 7 (μ/ν)^(3/2) [𝔳₀⁶ R⁻³ c₁ (∂_γ^1)²]_t^(1/2) ς_t, the column's
+     part with ϱ being ∂_γ^1 P_𝔙 (SCOPE-H: "deduced, not written out").
+   - Route B in 𝔛₁: SCOPE-H takes the remainders R′_(J,B) against 𝔨_μ = 𝔨₂^j, as the draft does; they are contracted
+     with the Ψ_(σB) alone, so 𝔨₀^j would serve there (item 4).
+   - 𝔜₂ (SCOPE-H §3 item 1) is written as a minimum of the old factor and the new ones, over U_Ω and the two pairs with
+     r = 2, the coefficient max(c₀ 𝔨₀^j, c₁ 𝔨_γ) from lem:tl5-hfj-face (a) with 𝔨_γ in place of 𝔨₁.
+   - SCOPE-H's weights 𝔲₀ "per face by G0u's rule re-formed on the new integrand" are not part of the text: 𝔲₀ is a datum
+     of the theorem, as in sec:tl5-hfpi, and the evaluator's rule chooses it.
+2. What is drafted.
+   - lem:tl5-hfomega-rot: λ̄_M the largest eigenvalue of M; (a) the rotations' derivatives through the leaf gradient, and
+     their Lie derivatives with a parameter θ; (b) all seven fields of Γ against P₁ and P₀; (c) the joint constant
+     𝔨_(γ∥) of β |D̂_(∂_γ)Ψ|² + λ |∇̸Ψ|², between the larger diagonal entry and the trace, the larger when b̂ = 0.
+   - lem:tl5-hfomega-zero: the third way in the zeroth-order step of the families and of h, the three classes of words
+     (|J| = 2; J′B with |J′| ≤ 1, which receive from the six words K_ab W; B′, which receive from at most one Z ∈ Γ per
+     field), the way and θ chosen at each point; C_S^(f,Ω) ≤ C_S^(f,j), C_S^(h,Ω) ≤ C_S^(h,j), with equality for Θ_Ω
+     empty.
+   - lem:tl5-hfomega-transport: the transport of lem:tl5-hfe-face (c) for rank r with D̂_(∂_γ) and the coefficients
+     under the integral; the first pair at most that lemma's form.
+   - lem:tl5-hfomega-fam: route B in the second derivatives over a weighted family (𝔩_D^Ω with 𝒟_g, 𝔩_J^Ω with 𝒥_g), the
+     column over the family with the third energy 𝒟_γ(𝔙), and the three energies against ε_g with 𝔨₂′, 𝔨₂^j and 𝔨_dir.
+   - lem:tl5-hfomega-mixed: the four products against the energy of the face, the options, admissibility, S_M^Ω and
+     𝔯_M^Ω; (b) the comparisons with the constants with index Π.
+   - def:tl5-hfomega-constants, thm:tl5-hfomega4 (N = 4, route (𝔰)) and thm:tl5-hfomega (N ≥ 6, either route and
+     option), on round 24's thm:tl5-hfpi4 and thm:tl5-hfpi with 𝔰₁ free as there.
+   - rem:tl5-hfomega-what, with how lem:tl5-hfxi-theta carries over to thm:tl5-hfomega4 and thm:tl5-hfomega: with index
+     Ω in place of index Π, Θ_Ω, U_Ω and the choice fixed; the zeroth-order constants with index Ω do not involve 𝔰₁, 𝔵^z,
+     𝔵^ψ or 𝔵^ψ_q; in the products these enter through 𝔩_D^Ω, 𝔩_J^Ω, 𝔩_D^(Ω,∂), 𝔩_J^(Ω,∂) and ς_t in the forms in which
+     they enter 𝔩(𝔙), 𝔩_D^Π(𝔚) and 𝔩_J^Π(𝔚), nondecreasing in 𝔰₁, and through minima of such numbers; 𝔵^Π formed with
+     𝔵^(ψ,Ξ) in (a), the proof of lem:tl5-hfomega-fam closing with 𝔵^(ψ,Ξ), 𝔵^(z,Ξ) and X^(Θ,Ξ); and (c) with s_Π
+     replaced as in rem:tl5-hfpi-what.
+   - Not drafted, as the commission directs: recommendation 3 (SH_EX1, the exact count of E₁'s column, already in the
+     text) is an evaluator matter and is not used in the runs below; recommendation 4 (the joint 𝔨_dir) is to be
+     measured at the points of D̄ before it is drafted, and is neither drafted nor measured here (item 4).

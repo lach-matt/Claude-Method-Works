@@ -1,0 +1,8 @@
+Kretschmann diff 0
+Vaidya Ricci vv: 3*Derivative(mu(v), v)/(2*r**3)  others zero: True
+Vaidya Kretschmann 2*(r**4*sin(vartheta)**6 - 3*r**4*sin(vartheta)**4 + 3*r**4*sin(vartheta)**2 + r**4*cos(vartheta)**6 - r**4 - 2*r**2*mu(v)*sin(vartheta)**6 + 6*r**2*mu(v)*sin(vartheta)**4 - 6*r**2*mu(v)*sin(vartheta)**2 - 2*r**2*mu(v)*cos(vartheta)**6 + 2*r**2*mu(v) + 36*mu(v)**2*cos(vartheta)**6)/(r**8*cos(vartheta)**6)
+Vaidya Kretschmann minus 72 mu^2/r^8: 0
+g0(n+,n-) = -1  Theta = 9*(-r**2 + mu(v))/r**4  M = mu(v)
+theta+ normalised: 0
+boundary margin diff: 0
+ALL OK

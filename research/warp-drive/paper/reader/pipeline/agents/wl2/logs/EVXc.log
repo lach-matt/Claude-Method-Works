@@ -1,0 +1,2 @@
+16:22:07 start EVXc avail 11510: sh /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/run1.sh 1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 WR1x WL2_XROWS=1 WPE_PHI=/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/r1/phi_1A_c2p.npz WPE_PHIMODE=tau
+TIME cpu_user 112.7 cpu_sys 2.5 wall 371 maxrss_MB 1056 rc 0

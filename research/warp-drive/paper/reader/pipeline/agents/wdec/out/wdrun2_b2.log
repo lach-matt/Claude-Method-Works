@@ -1,0 +1,66 @@
+09:33:50 start avail 10710: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdrun2.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/var_b2.json
+=== variant z0: {"QTOP": 32, "QMAX": 14, "QTOL": 0.002, "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+C_(E,0)(y)^2 in [1.452883874713e-04, 1.452886536785e-04], C_(E,0)(y^h)^2 in [2.562870488606e-04, 2.562873249265e-04] (y0 = 1.000000e+10, y1 = 1.000000e+05, y0h = 1.000000e+04); 0s
+cover: 16384 cells, jets + tier2 + terms 169s; If max 0.1391, Ih max 0.1256; branch B (f) on 100.0% of cells; u0 (upper) min/median/max 2.78/5.87/14.1
+face tables: 169 candidate forms x (f, h), 256 slabs x 128 thresholds, 25s; 12 forms selected
+  refine 0: 16384 cells, 2 hot pieces, 4 hot cells, best piece bound exp(4.6202); 0s
+  refine 1: 16412 cells, 2 hot pieces, 6 hot cells, best piece bound exp(4.5868); 2s
+  refine 2: 16454 cells, 2 hot pieces, 15 hot cells, best piece bound exp(4.5655); 4s
+  refine 3: 16545 cells, 2 hot pieces, 50 hot cells, best piece bound exp(4.5437); 7s
+  refine 4: 16875 cells, 2 hot pieces, 234 hot cells, best piece bound exp(4.5300); 11s
+  refine 5: 18443 cells, 2 hot pieces, 1139 hot cells, best piece bound exp(4.5228); 34s
+  refine 6: 26170 cells, 2 hot pieces, 6022 hot cells, best piece bound exp(4.5208); 118s
+  refined face tables: 26170 cover cells, 119s
+Pi face tables (C_1^Pi n = 1 and Gamma at u0): 26170 cover cells, s_u = 2, 290s; status FLOAT
+ported tables: 12 forms, s_u 2 (k_dir) / 2 (k_dir^Lambda in the u1 rule), Sigma^Pi proved on 100.0% (k_dir) / 100.0% (k_dir^Lambda) of 26170 cover cells; 12s
+build cached in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_zeta0_t1e-06_yf1e-06.pkl
+built (new build zeta0_t1e-06_yf1e-06) and switched: 26170 cover cells, cpu 156s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1403297588139.0132, "entry_Pi1L2": 1403460901884.5273}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 1001738932177.6893, "entry_Pi1L2": 1001855513107.0831}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 863405181053.6918, "entry_Pi1L2": 863505662901.0249}
+query level 3: {"level": 3, "cells": 1164, "infinite": 0, "entry_txtPi1L2": 800149492102.2325, "entry_Pi1L2": 800242612343.891}
+query level 4: {"level": 4, "cells": 1350, "infinite": 0, "entry_txtPi1L2": 782644487834.2837, "entry_Pi1L2": 782735570868.8407}
+query level 5: {"level": 5, "cells": 1520, "infinite": 0, "entry_txtPi1L2": 773383296175.5421, "entry_Pi1L2": 773473301405.9963}
+query level 6: {"level": 6, "cells": 1684, "infinite": 0, "entry_txtPi1L2": 766233818022.1827, "entry_Pi1L2": 766322991206.7007}
+query level 7: {"level": 7, "cells": 1846, "infinite": 0, "entry_txtPi1L2": 762311860382.9335, "entry_Pi1L2": 762400577135.6887}
+query level 8: {"level": 8, "cells": 1998, "infinite": 0, "entry_txtPi1L2": 759215748758.1342, "entry_Pi1L2": 759304105189.8925}
+query level 9: {"level": 9, "cells": 2166, "infinite": 0, "entry_txtPi1L2": 756862944315.806, "entry_Pi1L2": 756951026931.5831}
+query level 10: {"level": 10, "cells": 2308, "infinite": 0, "entry_txtPi1L2": 755434113518.2123, "entry_Pi1L2": 755522029848.726}
+query level 11: {"level": 11, "cells": 2476, "infinite": 0, "entry_txtPi1L2": 754596086890.9896, "entry_Pi1L2": 754683905693.1753}
+DONE z0 log10W 11.877715 (record 11.297089, +0.5806; WP-F -0.0508) levels 12 cpu 161s (query 5s) wall 637s VmHWM 629 MB; at_W {"CSf3": 0.0011822836156493918, "CSh3_g1": 0.0015719880989291887, "C1L2": 0.002906366838291491, "C1G_Pi1L2": 0.004676026943545841, "krec_Pi1L2": 0.004868931642935264, "entry_txtPi1L2": 0.004925895153505236}
+=== variant z0all: {"SEL1": "own", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06", "ZETA1": "zeta1_ev_lJ.npz"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_zeta0_t1e-06_yf1e-06.pkl (26170 cover cells)
+O2 cov: 10722 of 26170 cover cells inside a source cell (9817 sources); on them frak z' median -0.283 dec, r_sharp median -1.158 dec below the table; 9s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0689
+CANDS fine: 2374 candidate forms (PORT-B 169)
+SEL1 own: 59 first-order forms selected among 2374 (zeroth order keeps 12); 436s
+built and switched: 26170 cover cells, cpu 101s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1161918452267.813, "entry_Pi1L2": 1162053674658.2922}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 839016149895.7999, "entry_Pi1L2": 839113793382.9293}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 731865038321.6232, "entry_Pi1L2": 731950211717.2233}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 698038524432.1532, "entry_Pi1L2": 698119761146.9468}
+query level 4: {"level": 4, "cells": 1290, "infinite": 0, "entry_txtPi1L2": 688651665963.3357, "entry_Pi1L2": 688731810249.1049}
+query level 5: {"level": 5, "cells": 1388, "infinite": 0, "entry_txtPi1L2": 686435577773.5137, "entry_Pi1L2": 686515464154.1416}
+query level 6: {"level": 6, "cells": 1588, "infinite": 0, "entry_txtPi1L2": 685775491763.5098, "entry_Pi1L2": 685855301324.2816}
+DONE z0all log10W 11.836182 (record 11.297089, +0.5391; WP-F -0.0923) levels 7 cpu 103s (query 2s) wall 457s VmHWM 629 MB; at_W {"CSf3": 0.0011816181673314637, "CSh3_g1": 0.001571103305447837, "C1L2": 0.002625538841716373, "C1G_Pi1L2": 0.004246165338458307, "krec_Pi1L2": 0.004420478640739157, "entry_txtPi1L2": 0.004472195526545399}
+=== variant z0allp: {"SEL1": "own", "SEL0": "pi1", "QTOP": 32, "QMAX": 14, "QTOL": 0.002, "O2": "cov", "CANDS": "fine", "ZETA0": "zeta0_t1e-06.npz", "YF": "1e-06", "ZETA1": "zeta1_ev_lJ.npz"}
+zeroth-order choices: u0 = zeta0 x rule C (zeta0 t=1e-06), y0^h = 1e-06 mu^-2
+build restored from /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/build_s1_A_zeta0_t1e-06_yf1e-06.pkl (26170 cover cells)
+O2 cov: 10722 of 26170 cover cells inside a source cell (9817 sources); on them frak z' median -0.283 dec, r_sharp median -1.158 dec below the table; 12s
+ZETA1 zeta1 ev_lJ: u1 = zeta1 x PORT-B rule; zeta1 on the cover cells in [0.4532, 0.8963], median spread zhi/zlo 1.0689
+CANDS fine: 2374 candidate forms (PORT-B 169)
+SEL0 pi1: 55 forms selected on If3/Ih3 among 2374; 354s
+SEL1 own: 59 first-order forms selected among 2374 (zeroth order keeps 55); 696s
+built and switched: 26170 cover cells, cpu 194s
+query level 0: {"level": 0, "cells": 512, "infinite": 0, "entry_txtPi1L2": 1161876986838.89, "entry_Pi1L2": 1162012204403.6821}
+query level 1: {"level": 1, "cells": 736, "infinite": 0, "entry_txtPi1L2": 838998821899.1436, "entry_Pi1L2": 839096463369.6658}
+query level 2: {"level": 2, "cells": 960, "infinite": 0, "entry_txtPi1L2": 731849220729.7582, "entry_Pi1L2": 731934392284.5298}
+query level 3: {"level": 3, "cells": 1148, "infinite": 0, "entry_txtPi1L2": 698027929884.5977, "entry_Pi1L2": 698109165366.4131}
+query level 4: {"level": 4, "cells": 1290, "infinite": 0, "entry_txtPi1L2": 688641901414.8599, "entry_Pi1L2": 688722044564.245}
+query level 5: {"level": 5, "cells": 1388, "infinite": 0, "entry_txtPi1L2": 686425074559.9851, "entry_Pi1L2": 686504959718.2642}
+query level 6: {"level": 6, "cells": 1588, "infinite": 0, "entry_txtPi1L2": 685765386564.2299, "entry_Pi1L2": 685845194948.9733}
+DONE z0allp log10W 11.836176 (record 11.297089, +0.5391; WP-F -0.0923) levels 7 cpu 196s (query 2s) wall 713s VmHWM 629 MB; at_W {"CSf3": 0.0010313685071147395, "CSh3_g1": 0.0013663474467315584, "C1L2": 0.002625538841716373, "C1G_Pi1L2": 0.004246165338458307, "krec_Pi1L2": 0.004420413503069302, "entry_txtPi1L2": 0.004472129626804803}
+RUSAGE /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdrun2.py cpu 461.3 s wall 1811.6 s maxrss 629 MB
+10:04:03 end rc 0

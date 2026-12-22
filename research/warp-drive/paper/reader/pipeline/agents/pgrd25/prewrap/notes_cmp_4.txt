@@ -1,0 +1,18 @@
+4. Found on the way, not drafted (what would be needed).
+   - The remainders of 𝔛₁. In the proof of lem:tl5-hfomega-mixed (a), the remainders R′_(J,B) of μ² X₁ are contracted
+     with the Ψ_(σB) alone (their bound is ϖ₁^(1/2) 𝒥_g as in lem:tl5-hfu-mixed), so their part could carry 𝔨₀^j in place
+     of 𝔨₂^j once that bound is split into values and first derivatives; rem:tl5-hfomega-what says so. Not priced.
+   - A pointwise d_K². The text has d_K² = Σ_(a<b) |D̂K_ab|² at each point; the evaluator takes the global 6 max |D̂Z|²
+     (DZ1). The z_θ terms then are domain constants; a pointwise d_K² would lower them further (SCOPE-H §4). Not priced.
+   - Ways per class. The text chooses one way and one θ at a point for all the classes, as lem:tl5-hff-zero does. A
+     choice per class would need the classes to be bounded apart and then joined, which the proof does not do; it can
+     only lower the integrand, and is not priced.
+   - The text's admissibility of 𝔜₁ is not certified by the runs (§3, the admissible choice): the evaluator's forms of the
+     new and the old 𝔜₁ both bound the text's from above, so a face on which the evaluator keeps the new option may in the
+     text have 𝔜_(o,t) > 𝔜^l_(1,t) [𝔨₂]_t^(1/2). The theorem and the figures are unaffected (every choice is allowed, and
+     the evaluator's 𝔜 bounds the text's for the option it takes); only the containment statement for that particular
+     choice is not shown. An evaluator that forms the text's two 𝔜₁ at each face would settle it.
+   - The joint 𝔨_dir (SCOPE-H §6 recommendation 4) acts on the recovery's constants (𝔨_rec and the entry 𝔐^(2), both
+     formed with 𝔨_dir) and on the column of 𝔜₁ through 𝔨_dir^(1/2). It needs the frame coefficients c^ab_j and the
+     joint eigenvalue at each point of D̄; not measured, not drafted.
+   - What binds after this section is in §3.

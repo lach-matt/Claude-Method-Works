@@ -1,0 +1,44 @@
+2026-12-12T11:35:39Z start (11938 MB available): python3 run/vm.py code/cmpax.py 1 A 2 1 1 8 2 12 cmp/cmpax.jsonl
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpax/run/vm.py", line 9, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "code/cmpax.py", line 48, in <module>
+    row = dict(case=[seed, dom], tag=tag, node=[i, j, k], u=float(uu[i]), v=float(vv[j]), pt=pt, stub=stub,
+               stubM=float(st.M()[n]), cpu=time.process_time() - c0, **{k_: r[k_] for k_ in r if k_ != 'point'})
+TypeError: dict() got multiple values for keyword argument 'cpu'
+[vm] VmHWM 374992 kB, CPU 37.0 s
+2026-12-12T11:37:55Z end rc=1
+2026-12-12T11:37:55Z start (12163 MB available): python3 run/vm.py code/cmpax.py 2 A 2 1 1 9 2 12 cmp/cmpax.jsonl
+2026-12-12T11:38:24Z start (11814 MB available): python3 run/vm.py code/cmpax.py 1 A 2 1 1 8 2 12 cmp/cmpax.jsonl
+W (-0.03341497700767426, 0.9063077870366497, 0.8660254037844387) cpu 37.1
+W (-0.03341497700767426, 0.9063077870366497, 0.5877852522924731) cpu 35.2
+v12 (-0.03341497700767426, -1.0, -0.587785252292473) cpu 33.3
+rand (-0.944669091607919, 1.0, -0.8660254037844387) cpu 37.2
+[vm] VmHWM 447036 kB, CPU 144.2 s
+2026-12-12T11:46:52Z end rc=0
+2026-12-12T11:46:52Z start (12376 MB available): python3 run/vm.py code/cmpax.py 2 A 2 1 1 9 2 12 cmp/cmpax.jsonl
+W (-0.03341497700767426, 0.8191520442889916, 2.83276944882399e-16) cpu 34.8
+W (-0.03341497700767426, 0.8191520442889916, -0.20791169081775934) cpu 35.3
+v12 (-0.03341497700767426, -1.0, 0.9510565162951535) cpu 33.5
+rand (-0.03341497700767426, -0.6427876096865394, -0.9510565162951535) cpu 33.9
+[vm] VmHWM 447176 kB, CPU 138.7 s
+2026-12-12T11:56:30Z end rc=0
+2026-12-12T11:56:30Z start (11458 MB available): python3 run/vm.py code/cmpax.py 1 S 2 1 1 8 2 12 cmp/cmpax.jsonl
+W (0.892518835859881, 0.9659258262890683, 0.7431448254773942) cpu 37.8
+W (0.892518835859881, 0.9659258262890683, 0.5877852522924731) cpu 37.1
+v12 (0.892518835859881, -1.0, -0.587785252292473) cpu 35.3
+rand (-0.7416521056479575, 1.0, -0.8660254037844387) cpu 37.3
+[vm] VmHWM 578940 kB, CPU 149.6 s
+2026-12-12T12:04:42Z end rc=0
+2026-12-12T12:04:42Z start (12336 MB available): python3 run/vm.py code/cmpax.py 2 S 2 1 1 9 2 12 cmp/cmpax.jsonl
+W (0.8244415603417599, 0.9396926207859083, -0.587785252292473) cpu 39.9
+W (0.8244415603417599, 0.9396926207859083, -0.20791169081775934) cpu 32.6
+v12 (0.8244415603417599, -1.0, 0.9510565162951535) cpu 36.2
+rand (0.997766878623153, -0.6427876096865394, -0.9510565162951535) cpu 36.0
+[vm] VmHWM 579104 kB, CPU 147.0 s
+2026-12-12T12:09:58Z end rc=0
+2026-12-12T12:09:58Z runcmp done

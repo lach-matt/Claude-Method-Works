@@ -1,0 +1,78 @@
+{
+ "input": {
+  "b6": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/b6_pilot.json",
+  "b6_md5": "453efdbf734a4e4b90f58c819b4c2e84",
+  "meta": {
+   "case": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/bsolv/s2A_dd/tab_30_z.pkl",
+   "layout": "pilot",
+   "dev_files": [
+    "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/dev_s2_n9/x00.pkl",
+    "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/dev_s2_n9/x01.pkl",
+    "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/dev_s2_n9/x02.pkl",
+    "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/dev_s2_n9/x03.pkl",
+    "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/dev_s2_n9/x04.pkl",
+    "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/dev_s2_n9/x05.pkl",
+    "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/dev_s2_n9/x06.pkl",
+    "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/dev_s2_n9/x07.pkl",
+    "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn1/out/dev_s2_n9/x08.pkl"
+   ],
+   "t0": "[-0.8998120010391787458004142546001456040868 +/- 3.80e-41]",
+   "nv": 301,
+   "nx": 9,
+   "dev_md5": [
+    "b54dabe7a75f8121e4551cd2d3aebedc",
+    "fd446d335c64ce5ff7fa63fa6d0c8046",
+    "a4b7391fe899efc3bab816ebe1dd627f",
+    "52ea12c945b3a6a0df201c5b9ceb7c9a",
+    "222c943ea97d33f6d351748e8c976c70",
+    "d942ddf4ec639e6be584c011b79ed84b",
+    "88c668b01406f94db38c176fa330e8ca",
+    "1e1c83c22b6ee5ae1f92ca673660102e",
+    "e9b1b43bf3a6d0d16bea5d0fcb87bbab"
+   ],
+   "case_md5": "8b1fa491b49e873acbad1f6ab17f2f5a",
+   "code_md5": "4b32b991fdfe9205961f49dc4e35ab6f"
+  }
+ },
+ "eps0": "3.84565e-26",
+ "eps1": "1.44248e-24",
+ "K1bar": "0.073148292",
+ "K1_definition_check": "0.073148292",
+ "hyp_eps0_le_quarter": true,
+ "hyp_K1_le_0.11": true,
+ "(9.1)_lhs": "2.70020e-23",
+ "(9.1)_margin": "0.0100000",
+ "(9.1)_holds": true,
+ "(9.1)_ratio_kappa_over_lhs": "3.703e+20",
+ "simplified_2eps0+20.9eps1": "3.02248e-23",
+ "cover_rel_steps": {
+  "eps0": "0.574",
+  "eps1": "0.479",
+  "K1f": "0"
+ },
+ "(9.1)_lhs_with_cover_estimate": "5.28693e-23",
+ "(9.1)_holds_with_cover": true,
+ "Y1_computed": "4.97309e-25",
+ "Y1_bound_lem_gauge_c": "2.42581e-24",
+ "Y1_computed_le_bound": true,
+ "xi1_bound": "9.06319e-24",
+ "xi_prime_computed_max": "2.05238e-26",
+ "xi_computed_le_bound": true,
+ "dinv_computed_max": "3.84565e-26",
+ "dinv_le_2eps0": true,
+ "T_lhs_direct_computed": "7.94487e-26",
+ "xi1_definition_with_computed_Y1": "1.85802e-24",
+ "T_lhs_thm_c_route": "1.81989e-23",
+ "T_lhs_computed_xi1": "3.75361e-24",
+ "X_condition_xi1_lt_sqrt2_minOm": true,
+ "minOm_computed": "0.7072772247",
+ "eta_H_bound_(c)_route": "1.82774e-23",
+ "eta_H_with_computed_Y1": "3.87053e-24",
+ "Xi1_proxy_|Dhat_e3(g-ghat)|": "3.31007e-25",
+ "u+_obligation": "u+ in (u*, -1) = (-2, -1): nonempty, PROVED (u* < -1)",
+ "constants": {
+  "e+^2": "[0.5013830717 +/- 1.30e-12]",
+  "e-^2": "[0.5002410725 +/- 1.49e-11]",
+  "c(-10)": "[0.495000 +/- 3e-11]"
+ }
+}

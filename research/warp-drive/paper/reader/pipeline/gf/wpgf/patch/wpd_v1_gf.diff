@@ -1,0 +1,79 @@
+--- orig/wpd.py	2026-12-12 00:51:03.459187613 +0000
++++ patch/wpd_v1_gf.py	2026-12-12 14:55:33.398623391 +0000
+@@ -35,6 +35,33 @@
+ MEMLIM = float(os.environ.get('WPD_MEMLIM_MB', '2400'))
+ TIMING = []          # per letters call: cells, CPU-s, wall-s of the jets and of the whole call
+ 
++# WP-GF: production's g-hat with the partition-of-unity weights taken exactly zero where they are identically zero on a
++# cell (gf/gffix.py), and G^Phi elements completed by gf/gphi_gf.py.  Both pinned here by md5, so this file's md5 (each
++# chunk's wpd_md5) names them; each record carries gf_md5.  Report: reader/reports/WP-GF.md.
++GF_DIR = os.path.join(HERE, 'gf')
++GF_MD5 = {'gffix.py': '1e5294a6cd539fb42718318bf71e1f88', 'gphi_gf.py': 'f8d9d1b1f73b39639048a750c8b3df4a'}
++GF_STATE = {}
++
++
++def gf_load(name):
++    fn = os.path.join(GF_DIR, name)
++    got = md5f(fn)                   # a production job never runs without the fix: a missing file is an error
++    if got != GF_MD5[name]:
++        raise SystemExit('gf/%s has md5 %s; wpd.py pins %s' % (name, got, GF_MD5[name]))
++    if GF_DIR not in sys.path:
++        sys.path.insert(0, GF_DIR)
++    return __import__(name[:-3])
++
++
++def gf_install(cfg):
++    """the fixed cell_jets in this process (production runs; not mock); returns gffix's md5 for the record"""
++    if cfg.get('mock') or cfg.get('mode') != 'prod':
++        return None
++    GF = gf_load('gffix.py')
++    GF.install('all')
++    GF_STATE['md5'] = GF_MD5['gffix.py']
++    return GF_STATE['md5']
++
+ 
+ # ----------------------------------------------------------------------------------------------- small utilities
+ def sha256(fn):
+@@ -281,6 +308,8 @@
+     if complete(out):
+         print('gphi element (%d,%d) already complete' % (i, j)); return
+     watchdog(MEMLIM, 'gphi (%d,%d)' % (i, j))
++    if cfg.get('mode') == 'prod' and not cfg.get('mock'):         # WP-GF
++        gf_install(cfg); gf_load('gphi_gf.py').run_element(run, i, j); return
+     D = Prod(cfg); case = D.load(); PB = D.PB
+     if D.digest() != cfg['background']:
+         raise SystemExit('background digest differs from the run\'s')
+@@ -478,6 +507,7 @@
+     if not cfg.get('mock'):
+         import tmk as TK
+         TK.set_order(cfg['K'])
++    gf_install(cfg)                                     # WP-GF
+     D = domain(cfg)
+     P = load_level(run, lev)
+     sel = np.nonzero(P['chunk'] == ch)[0]
+@@ -549,7 +579,7 @@
+                 words=cfg['words'], level=lev, chunk=ch, ncells=len(sel), batch=B, failed=nfail, cpu_s=cpu,
+                 wall_s=time.time() - w0, vmhwm_mb=vmhwm(), host=os.uname().nodename, pid=os.getpid(),
+                 written=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), msgs=msgs, timing=TIMING, jets_files=jets_files,
+-                wpd_md5=eng_now.get('wpd.py'))
++                wpd_md5=eng_now.get('wpd.py'), gf_md5=GF_STATE.get('md5'))
+     arr['meta'] = np.array(json.dumps(meta))
+     os.makedirs(os.path.dirname(out), exist_ok=True)
+     atomic_savez(out, **arr)
+@@ -771,6 +801,7 @@
+     ex[a.name] = dict(module=os.path.abspath(a.module), func=a.func, md5=md5)
+     atomic_write_bytes(os.path.join(run, 'config.json'), json.dumps(cfg, indent=1).encode())
+     D = domain(cfg); n = 0; c0 = time.process_time()
++    gf_install(cfg)                                     # WP-GF
+     for lev in levels_present(run):
+         for f in sorted(glob.glob(os.path.join(run, 'store', lname(lev), 'c?????.npz'))):
+             if not complete(f):
+@@ -790,7 +821,7 @@
+             arr = {k: np.asarray(v, float) for k, v in r.items()}
+             assert all(v.shape == (len(Z['id']),) for v in arr.values()), 'FUNC must return (n,) arrays'
+             arr['id'] = Z['id']
+-            arr['meta'] = np.array(json.dumps(dict(version=VERSION, name=a.name, module_md5=md5, background=cfg['background'],
++            arr['meta'] = np.array(json.dumps(dict(version=VERSION, name=a.name, module_md5=md5, gf_md5=GF_STATE.get('md5'), background=cfg['background'],
+                                                    chunk_sha256=open(f + '.sha256').read().split()[0])))
+             atomic_savez(out, **arr); n += 1
+     print('extra %s: %d chunks written, %.1f CPU-s' % (a.name, n, time.process_time() - c0))

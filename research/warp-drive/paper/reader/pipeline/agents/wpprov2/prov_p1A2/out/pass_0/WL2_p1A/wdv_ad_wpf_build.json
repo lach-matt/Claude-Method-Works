@@ -1,0 +1,29 @@
+{
+ "tag": "ad_wpf",
+ "build_cache": {
+  "path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/prov_p1A2/out/pass_0/WL2_p1A/build_s1_A_zeta0_t1e-06_yf1e-06_cvbase__prov_746d0fac99b42842.pkl",
+  "sha256": "592f937d404053be4af8fb73bf66e703630cea358ba2cbb93e54b5731b84e6fa",
+  "key": "746d0fac99b428422970cc68ccaa80cdb57c1b803679bda52ead43eb2773d69a",
+  "of": {
+   "store_digest": "d37aefc588d0a01992fb0be1db99af5d72ba398e3b840e62e1647de1c78c996e",
+   "store_incomplete": 0,
+   "case": "1A",
+   "pure": false,
+   "expect": "",
+   "s1_id": "1a1d68d1ff6cb29cdedf3f41cee483e217b8211f74e41b41446047163794322b",
+   "s1": "8586222425339459/73786976294838206464",
+   "btag": "zeta0_t1e-06_yf1e-06_cvbase",
+   "code": {
+    "wpfrun.py": "8639462ecec773eccdce30c00faa5074",
+    "wdproved.py": "fb5871377e19faa0dca7f1379431885d",
+    "wdrun2.py": "818db39ddc1bdd8709019393a262a071",
+    "storeprov.py": "3fa407903b7e16d4c2aa5f4a57b0c172",
+    "adapters.py": "9f31d490b1a325e67bbc910c555028ae"
+   }
+  },
+  "built_here": true
+ },
+ "cpu_s": 176.0589085,
+ "wall_s": 1256.0960156917572,
+ "VmHWM_MB": 804.9296875
+}

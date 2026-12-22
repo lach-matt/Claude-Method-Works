@@ -1,0 +1,16 @@
+Ric_ux on N0: 227 terms; 0 contain a first v-jet of R,P,Q,W (or its tangential derivative); second v-jets: []
+   shift jets present: ['b_uv', 'b_v']
+   coeff of b_uv : R(u, v, x)**2*exp(-2*P(u, v, x))*exp(-2*Q(u, v, x))*exp(-2*W(u, v, x))/(16*(x - 1)*(x + 1))
+   coeff of b_v : -(2*R(u, v, x)*Derivative(P(u, v, x), u) + 2*R(u, v, x)*Derivative(Q(u, v, x), u) + 2*R(u, v, x)*Derivative(W(u, v, x), u) - 5*Derivative(R(u, v, x), u))*R(u, v, x)*exp(-2*P(u, v, x))*exp(-2*Q(u, v, x))*exp(-2*W(u, v, x))/(16*(x - 1)*(x + 1))
+Ric_uv on N0: 262 terms; 137 contain a first v-jet of R,P,Q,W (or its tangential derivative); second v-jets: []
+   shift jets present: ['b_v', 'b_vx']
+Ric_vx on N0: 183 terms; 182 contain a first v-jet of R,P,Q,W (or its tangential derivative); second v-jets: []
+   shift jets present: ['b_v', 'b_vv']
+   coeff of b_v : (2*R(u, v, x)*Derivative(P(u, v, x), v) + 2*R(u, v, x)*Derivative(Q(u, v, x), v) + 2*R(u, v, x)*Derivative(W(u, v, x), v) - 5*Derivative(R(u, v, x), v))*R(u, v, x)*exp(-2*P(u, v, x))*exp(-2*Q(u, v, x))*exp(-2*W(u, v, x))/(16*(x - 1)*(x + 1))
+   coeff of b_vv : -R(u, v, x)**2*exp(-2*P(u, v, x))*exp(-2*Q(u, v, x))*exp(-2*W(u, v, x))/(16*(x - 1)*(x + 1))
+Ric_11 on N0: 281 terms; 112 contain a first v-jet of R,P,Q,W (or its tangential derivative); second v-jets: []
+   shift jets present: ['b_v']
+Ric_22 on N0: 281 terms; 112 contain a first v-jet of R,P,Q,W (or its tangential derivative); second v-jets: []
+   shift jets present: ['b_v']
+Ric_xx on N0: 431 terms; 207 contain a first v-jet of R,P,Q,W (or its tangential derivative); second v-jets: []
+   shift jets present: ['b_v', 'b_vx']

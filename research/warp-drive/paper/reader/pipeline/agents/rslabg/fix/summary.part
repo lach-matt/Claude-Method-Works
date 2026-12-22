@@ -1,0 +1,24 @@
+## Summary
+
+1. **Transcription** (§1): every integral and factor of the report's §1 agrees with the text symbol by symbol and with
+   integrals.py; the chain s → ℵ is right, with the ε line shortened (n1).
+2. **The options** (§2): a per-slab choice is admissible for thm:tl5-hfaleph4 as stated, and the slab's option (and
+   𝔲_M) is the one used in both 𝔜^Λ_(1,t) and 𝔜′_(o_t,t). Confirmed.
+3. **𝔲_M and measurability** (§3): the text does require 𝔲_M continuous; the report's limit argument reaches the
+   right conclusion but needs one word changed and two steps added (m1). The brackets' measurability in t is a real,
+   narrow gap in the text, not a non-finding (m2). A draft sentence for each is given.
+4. **The machinery** (§4) is sound: exact incidence, every stopping rule of the branch and bound returns an upper
+   bound, the factored weight is the slab's supremum of the bracket times ∫ e^(φ/2) and bounds the text's ∫ sup, the
+   slab edges and the extension column are right. Three sites round to nearest inside a bound (**M2**, fixed in
+   S/rslabg/code_fix/ and tested); at line depth ≥ 1 the S-norm's rows overlap on the evaluator's grid, which inflates
+   the bound instead of tightening it (m7, fixed and tested); `r_M` and `S_norm` carry no label (m3); the 15-node leaf
+   reading is a float reading the report calls a covering (m4).
+5. **Selftests** (§5): re-run whole, 51 PASS, 0 FAIL, every printed figure identical to SLAB-G's logs; each negative
+   control is rejected for the right reason beside its twin. 𝔯_w, 𝔯_M, ε_M and S_M's second part have no test (m5).
+6. **S_F and S_M** (§6): re-run at (1, D_A), K = 50, from a dump I made myself; @@SUM6@@ **In D_A, where the closing
+   binds, the record's leaves understate the text's integrals of the same stub, so the printed D_A targets of P-APPC2 are
+   about @@SUMFR@@ of the need, not one tenth. They still close. This is a finding against the evaluator and the targets
+   (M1), to be carried into the proved run; the report drew the D* consequence but not this one (m6).**
+7. **𝔯, ε and ε_M** (§7), validated as the brief asks at (1, D_A) and (1, D*): @@SUM7@@
+8. **Costs and slack** (§8): the figures agree with the per-case tables, and the recommendation (equal-mass slabs, K =
+   800 for S_F and 200 for S_M) is sound; the provider's cost, not the machinery's, will set the proved run's time (n6).

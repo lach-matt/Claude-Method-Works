@@ -1,0 +1,10 @@
+2026-12-11T23:17:02Z start (11775 MB available): python3 wpd.py work pilot/s1 0 494
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/wpd.py", line 1114, in <module>
+    p.add_argument('--elements', default=''); p.add_argument('--ht', type=float, default=2.0 ** -4)
+                          ^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/wpd.py", line 503, in cmd_work
+    prejets=True, wall_parts=dict(tm)))
+    
+KeyError: 'plev'
+2026-12-11T23:28:26Z end rc=1

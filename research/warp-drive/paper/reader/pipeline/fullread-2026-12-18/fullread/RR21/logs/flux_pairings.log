@@ -1,0 +1,12 @@
+PASS eq s15-p0p1: the six formulas for P_0 w, P_1 w (generic stationary w)
+PASS (a), (b), (c): <P_0 w, Gk> and <P_1 w, Gk> in the stated divergence forms
+PASS sphere moments: area 2 pi^2 R^3, second moments (pi^2/2) R^5 delta_ij
+PASS representatives: KS - static = delta*(-2 r^-1 dt); P_0 u = 0 (mass, rotation); boost pair h, hb as printed with P_0 h = 0 = P_1 h + P_0 hb
+PASS fluxes: R_1(mass, s0) = 3 pi^2 mdot, R_1(mass, s1) = 0; R_1(rotation, v1) = 2 pi^2 m <Adot,A'>_F; R_2(centre, s0) = 0, R_2(centre, s1) = (3 pi^2/2) m q.c, integrand as printed
+PASS (4): block triangular determinant 3 pi^2 ((3 pi^2/2) m)^4 (2 pi^2 m)^6
+PASS prop np-10-34-iv (a): L_R h_A = h_[A,B]
+PASS prop np-10-34-iv (b), antisymmetry in (c), and the bracket step of lem iii-f4-4-1 (2)
+PASS prop np-10-34-iv (c): brackets, rank 4 at E_12, images of ad_E12 and ad_E13 span so(4)
+PASS prop np-10-34-iv (d): <a^, b^>_F = a.b and the triple product
+PASS rem s15-window: for alpha in (1, 2] only l = 2 enters, with no companions
+PASS 4+1 values are 8 pi Mdot, 8 pi Jdot and 4 pi M (q.c) with M = 3 pi m/8, J = pi m a/4

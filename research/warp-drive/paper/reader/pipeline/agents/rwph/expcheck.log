@@ -1,0 +1,21 @@
+exp  x=-50.0                  contains True  rel width 6.064e-92  (2^-PREC = 4.682e-97)
+exp  x=-0.3333333333333333    contains True  rel width 4.926e-94  (2^-PREC = 4.682e-97)
+exp  x=1e-30                  contains True  rel width 4.682e-97  (2^-PREC = 4.682e-97)
+exp  x=0.7                    contains True  rel width 9.365e-94  (2^-PREC = 4.682e-97)
+exp  x=13.5                   contains True  rel width 1.647e-92  (2^-PREC = 4.682e-97)
+exp  x=46.2                   contains True  rel width 6.262e-92  (2^-PREC = 4.682e-97)
+exp  x=-9.094947017729282e-13 contains True  rel width 9.363e-97  (2^-PREC = 4.682e-97)
+exp  x=123.456789             contains True  rel width 1.205e-91  (2^-PREC = 4.682e-97)
+exp  x=0.0009765625           contains True  rel width 4.677e-97  (2^-PREC = 4.682e-97)
+exp  x=0.0009775161743164062  contains True  rel width 1.403e-96  (2^-PREC = 4.682e-97)
+10^(-2062/100) contains True  rel width 6.612e-97
+10^(-2047/100) contains True  rel width 9.362e-97
+10^(   -1/100) contains True  rel width 4.791e-97
+10^(    1/100) contains True  rel width 1.787e-99
+10^(   99/100) contains True  rel width 1.871e-100
+10^(  101/100) contains True  rel width 1.787e-100
+10^( 2470/100) contains True  rel width 3.649e-124
+10^( -150/100) contains True  rel width 9.253e-97
+10^(   37/100) contains True  rel width 7.801e-100
+violations: 0
+[cpu] rc 0 user 0.10 sys 0.00 cpu 0.10 s; maxrss 17 MB; VmHWM polled 16 MB; wall 1.0 s

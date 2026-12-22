@@ -1,0 +1,20 @@
+[s1] geometry, extras, growth 29 s
+[s1] cached rates: 172
+[s1] u* -1.10 E faces 20 s: kappa {'point_seed_max': 1.591, 'point_seed_med': 1.023, 'face_seed_max': 2.166, 'face_seed_med': 1.198, 'face_opt_CS_max': 2.237, 'face_opt_CS_med': 1.191, 'face_opt_pure_max': 2.29, 'face_opt_pure_med': 1.194, 'face4_max': 2.05, 'face4_med': 1.646, 'edges': 0, 'merged_w4v4_max': 6.043, 'E_w4v4_max': 0.866, 'merged_w4v4_med': 4.515, 'E_w4v4_med': 0.055, 'CS_ratio': -3.46, 'C00_ratio': -4.067}
+[s1] u* -1.10: cap per unit vartheta: Sigma_1 1.034e-02 Sigma_2 4.529e-04; c_* kappa/2 4.34e-04; 12 pairs
+[s1] u* -1.10 N 6: C1^z/C1^x at x 0.05: -0.25 -0.25 -0.25 -0.25 -0.25 -0.23 -0.22; share_k 1.00 1.00 0.99 0.98 0.98 0.98 0.98; ell 73.13 33.61 8.50 8.21 8.03 7.94 7.88; k1z 28.230 16.154 5.806 5.591 5.458 5.390 5.348
+[s1] u* -1.10 N 6: E constants 22 s
+[s1] u* -1.10 N 6 mu 0.0003: rays + LPs 26 s
+[s1] u* -1.10 N 6 mu 0.0003: rule best so far -87.31 (f -86.90 rho -87.31) th 1 t2 0.001 sb 1e-08 mu 0.0003 split 0.1 x 0.00406
+[s1] u* -1.10 N 6 mu 0.0001: rays + LPs 24 s
+[s1] u* -1.10 N 6 mu 0.0001: rule best so far -64.92 (f -64.82 rho -64.92) th 1 t2 0.001 sb 1e-08 mu 0.0001 split 0.1 x 0.000842
+[s1] u* -1.10 N 6 mu 3e-05: rays + LPs 24 s
+[s1] u* -1.10 N 6 mu 3e-05: rule best so far -54.36 (f -53.38 rho -54.36) th 1 t2 0.001 sb 1e-06 mu 3e-05 split 0.01 x 0.0221
+[s1] u* -1.10 N 6 mu 1e-05: rays + LPs 25 s
+[s1] u* -1.10 N 6 mu 1e-05: rule best so far -50.40 (f -50.34 rho -50.40) th 1 t2 0.001 sb 1e-06 mu 1e-05 split 0.001 x 0.0104
+[s1] u* -1.10 N 6 mu 3e-06: rays + LPs 25 s
+[s1] u* -1.10 N 6 mu 3e-06: rule best so far -49.11 (f -48.88 rho -49.11) th 1 t2 0.001 sb 1e-06 mu 3e-06 split 0.001 x 0.00611
+[s1] u* -1.10 N 6 mu 1e-06: rays + LPs 24 s
+[s1] u* -1.10 N 6 mu 1e-06: rule best so far -49.11 (f -48.88 rho -49.11) th 1 t2 0.001 sb 1e-06 mu 3e-06 split 0.001 x 0.00611
+[s1] u* -1.10 N 6 mu 3e-07: rays + LPs 25 s
+[s1] u* -1.10 N 6 mu 3e-07: rule best so far -49.11 (f -48.88 rho -49.11) th 1 t2 0.001 sb 1e-06 mu 3e-06 split 0.001 x 0.00611

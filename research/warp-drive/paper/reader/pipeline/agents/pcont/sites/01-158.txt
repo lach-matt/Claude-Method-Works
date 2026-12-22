@@ -1,0 +1,5 @@
+high-frequency theorem, whose expansion parameter is the wavelength over the curvature length, does not apply at a
+prescribed wavelength of 10 l5; there existence holds where the solution is the seed and on a strip beyond it whose
+width is not estimated ([[thm:ten-l5]]), and, at either seed, on the region {−10 ≤ u ≤ −11/10, 1/2 ≤ v ≤ 7/2} less two
+slivers of width at most 3/100 in u and 9/100 in v, in the wave gauge relative to an explicit background
+([[thm:tl5-beyond]]). [[ch:scope]] collects these statements.

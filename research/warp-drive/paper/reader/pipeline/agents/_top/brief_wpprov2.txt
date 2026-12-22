@@ -1,0 +1,89 @@
+You are WP-PROV2, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". The proved evaluation of the targets of chapter 87 and Appendix C has four
+consumers, each confirmed by its reader: E (WPE, the rate test), F (WPF and W-L2, W), G (WPP with SLAB-G, S_F) and H
+(WPH, the closing chain and the re-pin). WP-PROV built the provider between the jets pass's store (p1A, S/wpdp/runs/p1A,
+live) and the four consumers, and its reader R-WP-PROV confirmed it with a fixed copy and fixed code; the coordinator
+froze the fixed provider as S/prov_p1A (README.txt, code.md5; selftests 69 and 23 checks, 0 failed, rerun there). The
+reader's run plan (notes/reviews/R-WP-PROV.md §3) still has gaps that do not depend on how the refinement will be done.
+Your job is to close them, in a new copy, so that the plan can run as written once p1A and its post-passes are complete.
+A separate analyst, SCOPE-P, is working out how E, F and G get tight enough inputs (the refinement route); do not do that
+work, and do not wait for it.
+
+DO, in this order (each item names the finding of R-WP-PROV it closes):
+1. Copy S/prov_p1A to S/wpprov2/prov_p1A2 and work there; never edit S/prov_p1A.
+2. Step 2c (m4, m5): F, W-L2's final W and G must run at one exact 𝔰₁^Ξ read from a file, not from the evaluator's dump
+   (wpfrun line 109 reads k_s1 from the evaluator dump; G needs a SLAB-G dump at 𝔰₁^Ξ). Build the mechanism: the file
+   format (exact rational or its decimal string with the digest of the H run it belongs to), how each consumer reads it,
+   and that each prints the 𝔰₁ it used exactly. With 𝔰₁^Ξ equal to the value each consumer now takes, each must reproduce
+   its adopted figures bit for bit; with another 𝔰₁^Ξ, show the figures move and are labelled. Fix the plan's output
+   paths (step 6's OUTPUT does not exist; step 5 hashes the account file, not W's file).
+3. m3: in hbind and h_conv, make --input and --s1-used required; take W and S_F into H from F's and G's output files,
+   hashed and bound, never typed by hand; bind eps_sharp to ε̄ only under the policy where they are equal, and refuse
+   otherwise. Selftest with a negative control for each.
+4. m6 and m2's follow-through: the plan checks DONE.json's complete flag and refine.log's last line before step 1; drun
+   never overwrites an earlier pass's digests (each pass in its own out/pass_k/); every step has an undo written down.
+5. m9: the provider does not check the engine. Chunks c00000–c00023 of p1A were written by wpd.py 1477e3e6 (before WP-GF's
+   fix) and kept because they hold no residue cell (notes/reports/WP-GF.md and notes/reviews/R-WP-GF.md say which chunks
+   were superseded and why the rest stand); later chunks by 15288c29. Bind the engine: read what each chunk records of the
+   engine that wrote it (or, if it records nothing, say so and use the superseded-chunk ledger RUN/superseded_gf/
+   superseded.tsv and chunks.log), accept 1477e3e6 only for chunks the WP-GF analysis shows to be sound, and refuse
+   otherwise. Show it on the p1A copy and on a damaged copy.
+6. m11: run W-L2's final W through the provider once, on the p1A copy in hybrid mode (FLOAT where the stub serves), and
+   report it beside F's W.
+7. n2, n3, n4: rundigest on an empty .sha256 (check the fix holds); the planner naming a parent whose stored letter is
+   infinite; set_id independent of file paths.
+8. A read-only contraction tool for when p1A writes level 1: given a store directory (a copy) with levels ≥ 1, report for
+   each quantity (Λ₁, Λ₂, Λ₃, Λ^R_k, the cpl and cpf2 quantities when present) the ratio of each child's stored upper end
+   to its parent's and to the point value at the child's centre (computed by the engine's own float path), with
+   quantiles. Test it on a store that has a level 1: build one in a scratch copy of a pilot (see item 9) or use any
+   existing pilot store with level 1 if one exists (look in the reports).
+9. refine-named (m7, m8): the planner's selection must reach the live store through wpd's own write_level, by a separate
+   program that imports wpd (a change inside wpd.py would change the md5 the L4 install pins, 042da6c7). Write it so that
+   it keeps rules R1–R6 of WP-PROV §7.5 as R-WP-PROV corrected them (DONE.json is set aside because `next` stops the
+   workers; the record wpd writes for the named level must not be overwritten by restoring the old DONE.json). Test it
+   end to end only in a scratch copy of a small pilot store (not of p1A): refine one or two named leaves, let wpd's own
+   workers compute the children in that copy, run the post-passes the planner's R5 requires with the frozen modules
+   (S/cplmod_p1A, S/cpfmod2gf_p1A, S/axmod_p1A, and the L4 records of wpd.py 042da6c7 as R-WP-L4 and R-WP-GF describe),
+   and load the result with the provider's tiling check. One refined leaf costs about 630 CPU-s; at nice 19 on a busy
+   machine that may take hours of wall time, so start it once and do the other items meanwhile. If the end-to-end test
+   cannot be done within this task's limits, build and selftest the program and say exactly what remains.
+
+WHAT YOU READ (repository paths relative to /home/user/Claude-Method-Works/research/warp-drive/paper/reader/):
+- notes/reviews/R-WP-PROV.md (all of it, above all §1's findings and §3's plan) and notes/reports/WP-PROV.md (the fixed
+  copy), S/prov_p1A/README.txt, S/rwpprov/NOTES.md and the reader's tests under S/rwpprov/tests/.
+- The consumers' adopted code and their reports and reviews as WP-PROV and R-WP-PROV cite them (WPF, W-L2, WPP, SLAB-G,
+  WPH, WPE; S/wpf, S/rwpf, S/wl2, S/rwl2, S/wpp, S/rwpp, S/slabg, S/rslabg, S/wph, S/rwph and so on).
+- The store and its code, read only: notes/reports/WP-D.md, WP-GF.md, WP-L4.md, WP-AX.md, WP-CPF2.md, WP-Z.md and
+  reviews; S/wpdp/wpd.py (15288c29), S/wpdp/code/, S/wpdp/gf/, S/wpdp/run/; S/wpgf/patch/ and S/rwpgf/code_fix/ for the
+  042da6c7 version.
+
+DELIVER a report at S/reader/reports/WP-PROV2.md: each item, what was built, its tests and negative controls, every figure
+labelled (PROVED with its inputs, computed, FLOAT, estimated); the updated run plan as a full table (preconditions,
+command, check, writes, undo); files with md5s (a code.md5 for prov_p1A2); and what is left. Keep notes in
+S/wpprov2/NOTES.md as you go.
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpprov2/ only.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh, refine-named or any program of the run against
+  S/wpdp/runs/p1A, never take or release a claim there, never touch its STOP file, and never write anything under
+  S/wpdp/. You may list p1A's files and copy complete chunks (an .npz whose sha256 equals its .sha256), its config,
+  levels, ledgers and gphi records into S/wpprov2/.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub.
+- Every other agent's directory is read only (S/prov_p1A/, S/wpprov/, S/rwpprov/, S/scopep/, S/wpdp/, S/cplmod_p1A/,
+  S/cpfmod2gf_p1A/, S/axmod_p1A/, S/wpgf/, S/rwpgf/ and the rest); copy what you need into S/wpprov2/. Never signal a
+  process you did not start: never touch the reference rerun (PID 14955, solver_qd_fix), p1A's workers (worker.sh PIDs
+  11211 and 11213 and their children) or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. All four cores are busy, so a nice-19 job gets little CPU: keep jobs small. Costs in CPU-seconds.
+  Free disk is about 4.6 GB and the long runs need it: keep your files under 300 MB.
+- Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with: what each item built and its tests; the updated run plan in brief; the
+engine binding and what it found about chunks 0–23; W-L2's final W through the provider; the contraction tool and
+whether it was tested on a real level 1; refine-named's state; what is left; the report's path and md5 and prov_p1A2's
+code.md5's md5.

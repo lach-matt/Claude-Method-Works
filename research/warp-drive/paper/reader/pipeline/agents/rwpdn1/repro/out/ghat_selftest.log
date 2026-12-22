@@ -1,0 +1,18 @@
+start Sun Dec 13 06:01:51 UTC 2026 avail 9562MB: python3 ghat.py --selftest
+block 1 1 R: sums agree, sha256 agrees
+block 1 1 W: sums agree, sha256 agrees
+block 1 1 m: sums agree, sha256 agrees
+block 1 1 n: sums agree, sha256 agrees
+block 1 1 s: sums agree, sha256 agrees
+block 1 2 R: sums agree, sha256 agrees
+block 1 2 W: sums agree, sha256 agrees
+block 1 2 m: sums agree, sha256 agrees
+block 1 2 n: sums agree, sha256 agrees
+block 1 2 s: sums agree, sha256 agrees
+negative control (one integer + 1): S1 detects it
+spot xi0 / 2^320 = [-9.104979868664035218566465 +/- 2.92e-25] ; -arsinh 4500 = [-9.104979868664035218566465 +/- 2.92e-25]
+t0 = (xi0 - m1)/h1 = [-0.9999668347018702118063669006416689308261 +/- 2.94e-42]
+selftest PASS in 19.3 s
+rusage: exit 0 cpu_user 2.3 s cpu_sys 0.3 s maxrss 204 MB wall 20.5 s
+exit 0
+end Sun Dec 13 06:02:12 UTC 2026 wall 21 s

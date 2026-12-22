@@ -1,0 +1,11 @@
+chapters/01-introduction.md:0  [reference to undefined label]  prop:reduction
+chapters/01-introduction.md:0  [reference to undefined label]  prop:reduction
+chapters/01-introduction.md:0  [reference to undefined label]  prop:reduction
+chapters/01-introduction.md:0  [reference to undefined label]  eq:commutator
+chapters/01-introduction.md:0  [reference to undefined label]  prop:reduction
+chapters/01-introduction.md:0  [reference to undefined label]  eq:commutator
+chapters/01-introduction.md:0  [reference to undefined label]  prop:vaidya
+chapters/01-introduction.md:0  [reference to undefined label]  thm:ec-lb-proved
+chapters/01-introduction.md:0  [reference to undefined label]  cor:is-lower
+chapters/01-introduction.md:0  [reference to undefined label]  thm:uc-integer
+chapters: 1 file(s), 9 label(s) defined, 10 hit(s)

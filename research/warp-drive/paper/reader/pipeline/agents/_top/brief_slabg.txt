@@ -1,0 +1,58 @@
+You are SLAB-G, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". Your job is the machinery of work package G of the scoping report SCOPE-R, built now with stub letters so that it is ready when the proved letters arrive. That machinery is the face integrals S_F, S_M, 𝔯, ε and ε_M on τ-slabs, with the choice of options fixed per slab, in Ball arithmetic per cell.
+
+- **Working directory:** /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD ce58471f. Use absolute paths.
+- **Scratchpad:** /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written S/ below. Work in S/slabg/.
+
+**Read first.**
+- notes/reports/SCOPE-R.md:
+  - §2.1, rows Π4, Λ3 and Λ4;
+  - §4 (a), (b) and (d): the proposals to cover D^κ with per-cell enclosures, to take the face integrals as sums over τ-slabs (∫ sup_(Σ₁(t)) F dt ≤ Σ_k |I_k| · max over the cells meeting slab k of the cell's bound), and to fix the options piecewise constant on the slabs' t-intervals by the least upper bound, ∘ winning ties;
+  - §5 row G.
+- notes/reports/PORT-B.md, as adopted after its reader (notes/reviews/R-PORT-B.md), and its code in S/portb/ (read only). These are the letter-free pieces you build on: the third way, ϰ₀ per cell, the transport pairs per 𝔲, the counts by kind and 𝔎^ℵ. Note R-PORT-B's labelling rule: a value formed through float stubs is labelled FLOAT, however proved its other parts.
+- The rigorous layer: RIG-S1.md (φ in τ, the rates, the tilt), RIG-S3.md, RIG-S3-A.md and RIG-S3-A2.md (S/rig5w/: face.py, phi.py, the order-1 and order-2 tables).
+- The evaluator these must agree with when fed the same inputs: S/comb27/levelM_dz.py (notes/reports/COMB27.md). Read only.
+- chapters/87-ten-l5.md:
+  - S_F at 4604ff;
+  - ϰ₀ at 4613;
+  - lem:tl5-hfomega-mixed (11221) and lem:tl5-hflambda-mixed (11512), with the factors eq:tl5-hflambda-factors (11519);
+  - sec:tl5-hfaleph (11716–12022) and thm:tl5-hfaleph4 (11929);
+  - wherever S_M, 𝔯, ε and ε_M are defined at level four. Find them by label.
+- PREFLIGHT, a float pre-flight running beside you, measures what options per τ-slab cost in floating point (its item 5). If S/reader/reports/PREFLIGHT.md exists when you need it, read it; do not wait for it.
+
+**Build.**
+1. **Transcribe the definitions.** Write each integral and each option factor (𝔛^Ω_(2,t), 𝔜_(o,t), 𝔜′_(o,t), 𝔜^Ω_(2,t), 𝔛^Λ_(1,t), 𝔜^Λ_(o,t)) as the text defines it, with the line, at level four. Say what is a letter, a coupling, a rate or a letter-free quantity. Note what lem:tl5-hfomega-mixed requires of the choice (each option on a Borel set) and what lem:tl5-hflambda-mixed adds.
+2. **The slab machinery.**
+   - Slabs I_k in τ₁ and J_l in τ₂.
+   - Exact cell–slab incidence, since τ is linear in (u, v).
+   - Per-slab maxima of per-cell upper bounds, by branch and bound where a cell straddles.
+   - The options fixed per slab by the least upper bound, ∘ winning ties.
+   - The sums S_F, S_M, 𝔯, ε, ε_M as outward-rounded upper bounds.
+
+   Every letter, coupling and rate enters through a provider interface. Supply FLOAT stubs from the evaluator's values, labelled so, and accept a Ball provider later without change.
+3. **Selftests:** on a case with a known closed form, with a negative control (for instance a wrong slab incidence or a sign) the code must reject.
+4. **Validation against the evaluator.** Feed the evaluator's own inputs and compare leaf by leaf, as COMB27 did for its module check, in each of the four cases (1, D_A), (2, D_A), (1, D*), (2, D*). The slab sums must lie at or above the evaluator's u-slice values where the text's τ-integral is the larger. Report every difference, its size, and which side it errs on.
+5. **Cost.** Time per case, and the slab count and cell count that keep the slack small, with the slack measured.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- **Computation.** Four cores, about 3.3 of them held by a production run and a reference solve that must not be slowed; other builders run beside you.
+  - Prefix every job with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`.
+  - Run each job at nice 19 with OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, under 2.5 GB, one at a time.
+  - Start a job only if `free -m` shows more than 4,000 MB available.
+  - Give every background command an explicit timeout under 100 minutes.
+  - Set PYTHONDONTWRITEBYTECODE=1.
+- Never touch S/bsolv/, S/prodprep/ or any running process. S/rig*, S/comb27/, S/scoper/, S/portb/, S/rportb/, S/pflt/ and S/phic/ are read only; copy what you need into S/slabg/.
+- Keep notes in S/slabg/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them.
+
+**Hand back** with a report at S/reader/reports/SLAB-G.md and its md5, summarising:
+- the transcription;
+- the machinery and its interfaces;
+- the selftests;
+- the validation case by case;
+- the costs and the slack;
+- what is left for the proved letters.
+
+If you run short of time, finish the transcription, S_F and S_M with their validation before 𝔯, ε and ε_M.

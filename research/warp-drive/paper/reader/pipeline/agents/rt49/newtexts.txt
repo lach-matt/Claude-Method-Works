@@ -1,0 +1,5 @@
+modification ([[sec:iii-d2-1]]). So the computational point is a point at which the formulas of the proof can be
+evaluated, not one at which the hypotheses of [[thm:settling]] are shown to hold. Its damping and gauge parameters
+avoid the countable exclusions: h = 10⁻⁶ ∉ 𝖹, and the set 𝖹_exc of [[prop:iii-f1-2-3]] (e) is empty at h = 10⁻⁶
+([[thm:t49-point]]). Every number of this chapter that depends on the point is stated at it. For h ∈ 𝖧 the theorems
+use only 0 < ε_ind(h) ≤ δ_50 ([[prop:np-10-52]] (iii)),

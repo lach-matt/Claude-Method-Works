@@ -1,0 +1,264 @@
+Sun Dec 13 05:52:13 UTC 2026
+PASS P1 layouts of the four rows: rule of def:appc-layouts, = B-SOLV 4 rows
+  majorant sums R: 0 s
+  majorant sums m: 0 s
+  majorant sums n: 1 s
+  majorant sums W: 1 s
+  majorant sums s: 1 s
+element (2,1): M = 6.357e+10 at rho = (2.3, 2.0, 1.4) (r_s = 1.617, q_R = 2.597e-01)
+  t-nodes 0..1 of 17: 2 s ({'cpu_s': 4.0, 'VmHWM_MB': 69.4, 'VmRSS_MB': 67.5})
+  t-nodes 2..3 of 17: 1 s ({'cpu_s': 4.2, 'VmHWM_MB': 69.4, 'VmRSS_MB': 67.5})
+  t-nodes 4..5 of 17: 1 s ({'cpu_s': 4.4, 'VmHWM_MB': 69.4, 'VmRSS_MB': 67.5})
+  t-nodes 6..7 of 17: 1 s ({'cpu_s': 4.6, 'VmHWM_MB': 69.4, 'VmRSS_MB': 67.5})
+  t-nodes 8..9 of 17: 2 s ({'cpu_s': 4.8, 'VmHWM_MB': 69.4, 'VmRSS_MB': 67.5})
+  t-nodes 10..11 of 17: 1 s ({'cpu_s': 5.0, 'VmHWM_MB': 69.4, 'VmRSS_MB': 67.5})
+  t-nodes 12..13 of 17: 2 s ({'cpu_s': 5.2, 'VmHWM_MB': 69.4, 'VmRSS_MB': 67.5})
+  t-nodes 14..15 of 17: 2 s ({'cpu_s': 5.4, 'VmHWM_MB': 69.4, 'VmRSS_MB': 67.5})
+  t-nodes 16..16 of 17: 1 s ({'cpu_s': 5.5, 'VmHWM_MB': 69.4, 'VmRSS_MB': 67.5})
+  |alpha| = 0: own bound 2.118e+10 (interpolant 6.326e-02, tail 2.118e+10, radius share 8.3e-15)
+  |alpha| = 1: own bound 9.929e+12 (interpolant 2.066e+00, tail 9.929e+12, radius share 8.1e-13)
+  |alpha| = 2: own bound 1.705e+15 (interpolant 5.795e+01, tail 1.705e+15, radius share 4.8e-11)
+  |alpha| = 3: own bound 2.000e+17 (interpolant 1.228e+03, tail 2.000e+17, radius share 2.0e-09)
+  |alpha| = 4: own bound 2.018e+19 (interpolant 2.004e+04, tail 2.018e+19, radius share 6.5e-08)
+PASS P2 own part = cert3.certify M rel 1.1e-14, bounds rel <= 1.9e-06, never below by more than 0.0e+00
+  majorant sums R: 0 s
+  majorant sums m: 1 s
+  majorant sums n: 1 s
+  majorant sums W: 1 s
+  majorant sums s: 1 s
+element (1,1): M = 2.696e+07 at rho = (2.3, 2.0, 1.4) (r_s = 3.179, q_R = 1.093e-01)
+  t-nodes 0..1 of 17: 1 s ({'cpu_s': 9.3, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 2..3 of 17: 2 s ({'cpu_s': 9.5, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 4..5 of 17: 1 s ({'cpu_s': 9.6, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 6..7 of 17: 2 s ({'cpu_s': 9.9, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 8..9 of 17: 1 s ({'cpu_s': 10.0, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 10..11 of 17: 2 s ({'cpu_s': 10.2, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 12..13 of 17: 1 s ({'cpu_s': 10.4, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 14..15 of 17: 2 s ({'cpu_s': 10.6, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 16..16 of 17: 1 s ({'cpu_s': 10.7, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  |alpha| = 0: own bound 8.984e+06 (interpolant 1.354e-01, tail 8.984e+06, radius share 1.7e-14)
+  |alpha| = 1: own bound 4.211e+09 (interpolant 4.402e+00, tail 4.211e+09, radius share 1.6e-12)
+  |alpha| = 2: own bound 7.232e+11 (interpolant 1.229e+02, tail 7.232e+11, radius share 9.0e-11)
+  |alpha| = 3: own bound 8.485e+13 (interpolant 2.602e+03, tail 8.485e+13, radius share 3.5e-09)
+  |alpha| = 4: own bound 8.561e+15 (interpolant 4.234e+04, tail 8.561e+15, radius share 1.1e-07)
+  majorant sums R: 0 s
+  majorant sums m: 0 s
+  majorant sums n: 1 s
+  majorant sums W: 1 s
+  majorant sums s: 1 s
+element (1,2): M = 6.468e+08 at rho = (2.3, 2.0, 1.4) (r_s = 3.914, q_R = 2.425e-01)
+  t-nodes 0..1 of 17: 2 s ({'cpu_s': 14.6, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 2..3 of 17: 2 s ({'cpu_s': 14.8, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 4..5 of 17: 2 s ({'cpu_s': 15.0, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 6..7 of 17: 1 s ({'cpu_s': 15.1, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 8..9 of 17: 2 s ({'cpu_s': 15.3, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 10..11 of 17: 2 s ({'cpu_s': 15.5, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 12..13 of 17: 2 s ({'cpu_s': 15.7, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 14..15 of 17: 2 s ({'cpu_s': 15.9, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 16..16 of 17: 1 s ({'cpu_s': 16.0, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  |alpha| = 0: own bound 2.155e+08 (interpolant 3.570e-01, tail 2.155e+08, radius share 5.1e-14)
+  |alpha| = 1: own bound 1.010e+11 (interpolant 1.240e+01, tail 1.010e+11, radius share 4.7e-12)
+  |alpha| = 2: own bound 1.735e+13 (interpolant 3.328e+02, tail 1.735e+13, radius share 2.6e-10)
+  |alpha| = 3: own bound 2.036e+15 (interpolant 6.451e+03, tail 2.036e+15, radius share 1.0e-08)
+  |alpha| = 4: own bound 2.054e+17 (interpolant 9.428e+04, tail 2.054e+17, radius share 3.6e-07)
+  majorant sums R: 0 s
+  majorant sums m: 1 s
+  majorant sums n: 1 s
+  majorant sums W: 1 s
+  majorant sums s: 1 s
+element (2,2): M = 6.841e+14 at rho = (2.3, 2.0, 1.4) (r_s = 2.322, q_R = 5.812e-01)
+  t-nodes 0..1 of 17: 2 s ({'cpu_s': 17.1, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 2..3 of 17: 2 s ({'cpu_s': 17.3, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 4..5 of 17: 1 s ({'cpu_s': 17.5, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 6..7 of 17: 1 s ({'cpu_s': 17.7, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 8..9 of 17: 2 s ({'cpu_s': 17.9, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 10..11 of 17: 2 s ({'cpu_s': 18.1, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 12..13 of 17: 2 s ({'cpu_s': 18.2, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 14..15 of 17: 1 s ({'cpu_s': 18.4, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  t-nodes 16..16 of 17: 0 s ({'cpu_s': 18.5, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.1})
+  |alpha| = 0: own bound 2.280e+14 (interpolant 2.152e-01, tail 2.280e+14, radius share 3.3e-14)
+  |alpha| = 1: own bound 1.069e+17 (interpolant 7.394e+00, tail 1.069e+17, radius share 3.2e-12)
+  |alpha| = 2: own bound 1.835e+19 (interpolant 1.990e+02, tail 1.835e+19, radius share 1.9e-10)
+  |alpha| = 3: own bound 2.153e+21 (interpolant 3.857e+03, tail 2.153e+21, radius share 7.9e-09)
+  |alpha| = 4: own bound 2.172e+23 (interpolant 5.623e+04, tail 2.172e+23, radius share 2.7e-07)
+s1AB element (1,1) strip xi xi [-8.0650, -7.9550] v [0.5000, 1.9625]: max|dF| 1.30e-09; Lambda by order (t, sigma, x): 0: 9.37e-04 1: 4.03e-02 2: 1.76e+00 3: 1.96e+02 4: 6.26e+04 (R >= 4.07, 2 s)
+s1AB element (1,1) strip v xi [-9.1050, -8.0650] v [1.9625, 2.0375]: max|dF| 1.41e-06; Lambda by order (t, sigma, x): 0: 1.93e+01 1: 1.90e+03 2: 3.46e+05 3: 1.17e+08 4: 9.40e+10 (R >= 5.06, 2 s)
+s1AB element (1,1) strip corner xi [-8.0650, -7.9550] v [1.9625, 2.0375]: max|dF| 3.24e-06; Lambda by order (t, sigma, x): 0: 2.34e+00 1: 2.30e+02 2: 4.20e+04 3: 1.41e+07 4: 1.14e+10 (R >= 4.77, 4 s)
+s1AB element (1,2) strip xi xi [-8.0650, -7.9550] v [2.0375, 3.5001]: max|dF| 1.03e-07; Lambda by order (t, sigma, x): 0: 3.45e-01 1: 1.62e+01 2: 9.51e+02 3: 9.14e+04 4: 2.09e+07 (R >= 4.72, 2 s)
+s1AB element (1,2) strip v xi [-9.1050, -8.0650] v [1.9625, 2.0375]: max|dF| 1.41e-06; Lambda by order (t, sigma, x): 0: 1.93e+01 1: 2.00e+03 2: 3.84e+05 3: 1.36e+08 4: 1.15e+11 (R >= 5.06, 2 s)
+s1AB element (1,2) strip corner xi [-8.0650, -7.9550] v [1.9625, 2.0375]: max|dF| 3.24e-06; Lambda by order (t, sigma, x): 0: 2.34e+00 1: 2.43e+02 2: 4.65e+04 3: 1.65e+07 4: 1.40e+10 (R >= 4.77, 5 s)
+s1AB element (2,1) strip xi xi [-8.0650, -7.9550] v [0.5000, 1.9625]: max|dF| 1.30e-09; Lambda by order (t, sigma, x): 0: 9.37e-04 1: 4.28e-02 2: 1.98e+00 3: 2.34e+02 4: 7.93e+04 (R >= 4.07, 2 s)
+s1AB element (2,1) strip v xi [-7.9550, -6.9077] v [1.9625, 2.0375]: max|dF| 5.52e-06; Lambda by order (t, sigma, x): 0: 1.05e+01 1: 1.02e+03 2: 1.85e+05 3: 6.22e+07 4: 4.99e+10 (R >= 2.76, 2 s)
+s1AB element (2,1) strip corner xi [-8.0650, -7.9550] v [1.9625, 2.0375]: max|dF| 3.24e-06; Lambda by order (t, sigma, x): 0: 2.34e+00 1: 2.30e+02 2: 4.20e+04 3: 1.41e+07 4: 1.14e+10 (R >= 4.77, 4 s)
+s1AB element (2,2) strip xi xi [-8.0650, -7.9550] v [2.0375, 3.5001]: max|dF| 1.03e-07; Lambda by order (t, sigma, x): 0: 3.45e-01 1: 1.72e+01 2: 1.07e+03 3: 1.09e+05 4: 2.65e+07 (R >= 4.72, 1 s)
+s1AB element (2,2) strip v xi [-7.9550, -6.9077] v [1.9625, 2.0375]: max|dF| 5.52e-06; Lambda by order (t, sigma, x): 0: 1.05e+01 1: 1.08e+03 2: 2.05e+05 3: 7.25e+07 4: 6.12e+10 (R >= 2.76, 2 s)
+s1AB element (2,2) strip corner xi [-8.0650, -7.9550] v [1.9625, 2.0375]: max|dF| 3.24e-06; Lambda by order (t, sigma, x): 0: 2.34e+00 1: 2.43e+02 2: 4.65e+04 3: 1.65e+07 4: 1.40e+10 (R >= 4.77, 4 s)
+PASS P3 overlaps = overlapK.overlapK Lambda rel <= 2.4e-15
+S5 certificates, case db8f4ed963c248eea7e3738388f2fe4e9f34f9eb964e3197abbea2485c43efe1 (digests.txt cbe6c17c81954185c4003ea36d0b876bca6cac7548fe0a9f1ca323c3ee6a46f6), row 1DA, p = 52, (N_t, N_s) = (10, 10), M [12]; mu = 1e-05 (row 1DA (text)); rho_t = 10^-20.47 (row 1DA (text)), f = 10^-20.62 (row 1DA (text))
+element (1,1): box t -1..179/200, sigma -1..179/200; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 2.70e+7; r_s 3.1794, q_R 1.093e-01; H covered by 53130 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 8.99e+6 = own 8.99e+6 (interpolant 1.36e-1, tail 8.99e+6) + overlap 1.94e+1
+   |alpha| = 1: B 4.22e+9 = own 4.22e+9 (interpolant 4.41e+0, tail 4.22e+9) + overlap 1.90e+3
+   |alpha| = 2: B 7.24e+11 = own 7.24e+11 (interpolant 1.23e+2, tail 7.24e+11) + overlap 3.47e+5
+   |alpha| = 3: B 8.49e+13 = own 8.49e+13 (interpolant 2.61e+3, tail 8.49e+13) + overlap 1.17e+8
+   |alpha| = 4: B 8.57e+15 = own 8.57e+15 (interpolant 4.24e+4, tail 8.57e+15) + overlap 9.40e+10
+   B^rho = 8.49e+13, B^Xi = 1.34e+7
+   against f = 10^-20.62 (f_ij >= f): margin at least -27.74 decades
+element (1,2): box t -1..179/200, sigma -9/10..9/10; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 6.47e+8; r_s 3.9141, q_R 2.425e-01; H covered by 53130 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 2.16e+8 = own 2.16e+8 (interpolant 3.57e-1, tail 2.16e+8) + overlap 1.94e+1
+   |alpha| = 1: B 1.02e+11 = own 1.02e+11 (interpolant 1.25e+1, tail 1.02e+11) + overlap 2.01e+3
+   |alpha| = 2: B 1.74e+13 = own 1.74e+13 (interpolant 3.33e+2, tail 1.74e+13) + overlap 3.84e+5
+   |alpha| = 3: B 2.04e+15 = own 2.04e+15 (interpolant 6.46e+3, tail 2.04e+15) + overlap 1.37e+8
+   |alpha| = 4: B 2.06e+17 = own 2.06e+17 (interpolant 9.43e+4, tail 2.06e+17) + overlap 1.16e+11
+   B^rho = 2.04e+15, B^Xi = 3.20e+8
+   against f = 10^-20.62 (f_ij >= f): margin at least -29.12 decades
+element (2,1): box t -9/10..449/500, sigma -1..179/200; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 6.36e+10; r_s 1.6166, q_R 2.597e-01; H covered by 10350 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 2.12e+10 = own 2.12e+10 (interpolant 6.33e-2, tail 2.12e+10) + overlap 1.05e+1
+   |alpha| = 1: B 9.93e+12 = own 9.93e+12 (interpolant 2.07e+0, tail 9.93e+12) + overlap 1.03e+3
+   |alpha| = 2: B 1.71e+15 = own 1.71e+15 (interpolant 5.80e+1, tail 1.71e+15) + overlap 1.86e+5
+   |alpha| = 3: B 2.01e+17 = own 2.01e+17 (interpolant 1.23e+3, tail 2.01e+17) + overlap 6.22e+7
+   |alpha| = 4: B 2.02e+19 = own 2.02e+19 (interpolant 2.01e+4, tail 2.02e+19) + overlap 4.99e+10
+   B^rho = 2.01e+17, B^Xi = 3.14e+10
+   against f = 10^-20.62 (f_ij >= f): margin at least -31.12 decades
+element (2,2): box t -9/10..449/500, sigma -9/10..9/10; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 6.85e+14; r_s 2.3217, q_R 5.812e-01; H covered by 10350 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 2.28e+14 = own 2.28e+14 (interpolant 2.16e-1, tail 2.28e+14) + overlap 1.05e+1
+   |alpha| = 1: B 1.07e+17 = own 1.07e+17 (interpolant 7.40e+0, tail 1.07e+17) + overlap 1.08e+3
+   |alpha| = 2: B 1.84e+19 = own 1.84e+19 (interpolant 1.99e+2, tail 1.84e+19) + overlap 2.06e+5
+   |alpha| = 3: B 2.16e+21 = own 2.16e+21 (interpolant 3.86e+3, tail 2.16e+21) + overlap 7.26e+7
+   |alpha| = 4: B 2.18e+23 = own 2.18e+23 (interpolant 5.63e+4, tail 2.18e+23) + overlap 6.13e+10
+   B^rho = 2.16e+21, B^Xi = 3.38e+14
+   against f = 10^-20.62 (f_ij >= f): margin at least -35.15 decades
+PASS P4 pipeline and coverage 
+PASS P9 outputs bound to row and p; mu and targets from the row 14 output files
+PARTIAL (elements 21 only; not the certificate set) S5 certificates, case db8f4ed963c248eea7e3738388f2fe4e9f34f9eb964e3197abbea2485c43efe1 (digests.txt cbe6c17c81954185c4003ea36d0b876bca6cac7548fe0a9f1ca323c3ee6a46f6), row 1DA, p = 52, (N_t, N_s) = (10, 10), M [12]; mu = 1e-05 (row 1DA (text)); rho_t = 10^-20.47 (row 1DA (text)), f = 10^-20.62 (row 1DA (text))
+element (2,1): box t -9/10..449/500, sigma -1..179/200; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 6.36e+10; r_s 1.6166, q_R 2.597e-01; H covered by 10350 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 2.12e+10 = own 2.12e+10 (interpolant 6.33e-2, tail 2.12e+10) + overlap 1.05e+1
+   |alpha| = 1: B 9.93e+12 = own 9.93e+12 (interpolant 2.07e+0, tail 9.93e+12) + overlap 1.03e+3
+   |alpha| = 2: B 1.71e+15 = own 1.71e+15 (interpolant 5.80e+1, tail 1.71e+15) + overlap 1.86e+5
+   |alpha| = 3: B 2.01e+17 = own 2.01e+17 (interpolant 1.23e+3, tail 2.01e+17) + overlap 6.22e+7
+   |alpha| = 4: B 2.02e+19 = own 2.02e+19 (interpolant 2.01e+4, tail 2.02e+19) + overlap 4.99e+10
+   B^rho = 2.01e+17, B^Xi = 3.14e+10
+   against f = 10^-20.62 (f_ij >= f): margin at least -31.12 decades
+PASS P4b partial reading of (2,1) = its part of the full set 
+PASS N3e partial reading of element (3,1) refused: element 31 is not an element of the layout of row 1DA
+S5 certificates, case db8f4ed963c248eea7e3738388f2fe4e9f34f9eb964e3197abbea2485c43efe1 (digests.txt cbe6c17c81954185c4003ea36d0b876bca6cac7548fe0a9f1ca323c3ee6a46f6), row 1DA, p = 52, (N_t, N_s) = (10, 10), M [12]; mu = 1e-05 (row 1DA (text)); rho_t = 10^-20.47 (argument), f = 10^-20.62 (row 1DA (text))
+element (1,1): box t -1..179/200, sigma -1..179/200; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 2.70e+7; r_s 3.1794, q_R 1.093e-01; H covered by 53130 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 8.99e+6 = own 8.99e+6 (interpolant 1.36e-1, tail 8.99e+6) + overlap 1.94e+1
+   |alpha| = 1: B 4.22e+9 = own 4.22e+9 (interpolant 4.41e+0, tail 4.22e+9) + overlap 1.90e+3
+   |alpha| = 2: B 7.24e+11 = own 7.24e+11 (interpolant 1.23e+2, tail 7.24e+11) + overlap 3.47e+5
+   |alpha| = 3: B 8.49e+13 = own 8.49e+13 (interpolant 2.61e+3, tail 8.49e+13) + overlap 1.17e+8
+   |alpha| = 4: B 8.57e+15 = own 8.57e+15 (interpolant 4.24e+4, tail 8.57e+15) + overlap 9.40e+10
+   B^rho = 8.49e+13, B^Xi = 1.34e+7
+   rho_ij = 10^-21.795 (2G^rho = 10^1.3245, p1A el_1_1.npz sha cb1c89a1b597b891): margin -35.72 decades
+   against f = 10^-20.62 (f_ij >= f): margin at least -27.74 decades
+element (1,2): box t -1..179/200, sigma -9/10..9/10; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 6.47e+8; r_s 3.9141, q_R 2.425e-01; H covered by 53130 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 2.16e+8 = own 2.16e+8 (interpolant 3.57e-1, tail 2.16e+8) + overlap 1.94e+1
+   |alpha| = 1: B 1.02e+11 = own 1.02e+11 (interpolant 1.25e+1, tail 1.02e+11) + overlap 2.01e+3
+   |alpha| = 2: B 1.74e+13 = own 1.74e+13 (interpolant 3.33e+2, tail 1.74e+13) + overlap 3.84e+5
+   |alpha| = 3: B 2.04e+15 = own 2.04e+15 (interpolant 6.46e+3, tail 2.04e+15) + overlap 1.37e+8
+   |alpha| = 4: B 2.06e+17 = own 2.06e+17 (interpolant 9.43e+4, tail 2.06e+17) + overlap 1.16e+11
+   B^rho = 2.04e+15, B^Xi = 3.20e+8
+   rho_ij = 10^-21.519 (2G^rho = 10^1.0486, p1A el_1_2.npz sha feb6c6dc6cf9dbf9): margin -36.83 decades
+   against f = 10^-20.62 (f_ij >= f): margin at least -29.12 decades
+element (2,1): box t -9/10..449/500, sigma -1..179/200; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 6.36e+10; r_s 1.6166, q_R 2.597e-01; H covered by 10350 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 2.12e+10 = own 2.12e+10 (interpolant 6.33e-2, tail 2.12e+10) + overlap 1.05e+1
+   |alpha| = 1: B 9.93e+12 = own 9.93e+12 (interpolant 2.07e+0, tail 9.93e+12) + overlap 1.03e+3
+   |alpha| = 2: B 1.71e+15 = own 1.71e+15 (interpolant 5.80e+1, tail 1.71e+15) + overlap 1.86e+5
+   |alpha| = 3: B 2.01e+17 = own 2.01e+17 (interpolant 1.23e+3, tail 2.01e+17) + overlap 6.22e+7
+   |alpha| = 4: B 2.02e+19 = own 2.02e+19 (interpolant 2.01e+4, tail 2.02e+19) + overlap 4.99e+10
+   B^rho = 2.01e+17, B^Xi = 3.14e+10
+   rho_ij = 10^-22.772 (2G^rho = 10^2.3024, p1A el_2_1.npz sha eafd58870a00965d): margin -40.07 decades
+   against f = 10^-20.62 (f_ij >= f): margin at least -31.12 decades
+element (2,2): box t -9/10..449/500, sigma -9/10..9/10; rho [2.3, 2.0, 1.4]; N [16, 16, 18] (5491 nodes); M 6.85e+14; r_s 2.3217, q_R 5.812e-01; H covered by 10350 balls of side 0.08; covering of E_rho1: 484 squares
+   |alpha| = 0: B 2.28e+14 = own 2.28e+14 (interpolant 2.16e-1, tail 2.28e+14) + overlap 1.05e+1
+   |alpha| = 1: B 1.07e+17 = own 1.07e+17 (interpolant 7.40e+0, tail 1.07e+17) + overlap 1.08e+3
+   |alpha| = 2: B 1.84e+19 = own 1.84e+19 (interpolant 1.99e+2, tail 1.84e+19) + overlap 2.06e+5
+   |alpha| = 3: B 2.16e+21 = own 2.16e+21 (interpolant 3.86e+3, tail 2.16e+21) + overlap 7.26e+7
+   |alpha| = 4: B 2.18e+23 = own 2.18e+23 (interpolant 5.63e+4, tail 2.18e+23) + overlap 6.13e+10
+   B^rho = 2.16e+21, B^Xi = 3.38e+14
+   against f = 10^-20.62 (f_ij >= f): margin at least -35.15 decades
+PASS P7 2G^rho read from p1A's records 
+PASS N5a 2G^rho of (2,1) given twice refused: 2 G^rho of ['21'] given both by --twoG and by p1A's records
+PASS N5b p1A record altered refused: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpi/test/selftest/gphi_bad/el_2_1.npz: sha256 e70287fc2e
+  majorant sums R: 0 s
+  majorant sums m: 1 s
+  majorant sums n: 1 s
+  majorant sums W: 1 s
+  majorant sums s: 2 s
+element (2,1): M = 6.357e+10 at rho = (2.3, 2.0, 1.4) (r_s = 1.617, q_R = 2.597e-01)
+  t-nodes 0..1 of 17: 2 s ({'cpu_s': 25.7, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.5})
+  t-nodes 2..3 of 17: 2 s ({'cpu_s': 26.0, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.5})
+  t-nodes 4..5 of 17: 2 s ({'cpu_s': 26.2, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.5})
+element (2,1): stopped with t-nodes still to do (resume with the same command)
+element (2,1): M = 6.357e+10 at rho = (2.3, 2.0, 1.4) (r_s = 1.617, q_R = 2.597e-01)
+  t-nodes 6..7 of 17: 2 s ({'cpu_s': 26.5, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.5})
+  t-nodes 8..9 of 17: 2 s ({'cpu_s': 26.7, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.5})
+  t-nodes 10..11 of 17: 1 s ({'cpu_s': 26.8, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.5})
+  t-nodes 12..13 of 17: 1 s ({'cpu_s': 27.0, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.5})
+  t-nodes 14..15 of 17: 2 s ({'cpu_s': 27.2, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.5})
+  t-nodes 16..16 of 17: 1 s ({'cpu_s': 27.3, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.5})
+  |alpha| = 0: own bound 2.118e+10 (interpolant 6.326e-02, tail 2.118e+10, radius share 8.3e-15)
+  |alpha| = 1: own bound 9.929e+12 (interpolant 2.066e+00, tail 9.929e+12, radius share 8.1e-13)
+  |alpha| = 2: own bound 1.705e+15 (interpolant 5.795e+01, tail 1.705e+15, radius share 4.8e-11)
+  |alpha| = 3: own bound 2.000e+17 (interpolant 1.228e+03, tail 2.000e+17, radius share 2.0e-09)
+  |alpha| = 4: own bound 2.018e+19 (interpolant 2.004e+04, tail 2.018e+19, radius share 6.5e-08)
+PASS P5 interrupted (and killed mid-write) then resumed run = uninterrupted 3 chunk files before the resume
+PASS N4e a t-node covered twice in the chunk files refused: t-nodes not covered exactly once: missing [], repeated [np.int64(3), np.int64(4)]
+element (2,1): M = 6.357e+10 at rho = (2.3, 2.0, 1.4) (r_s = 1.617, q_R = 2.597e-01)
+PASS N4b resume with another N refused: resume refused: N differs from the interrupted run ([16, 16, 18] vs [18, 16, 18])
+PASS N4d partial reading of (2,1) with its overlap file missing refused: element (2,1): own or overlap output missing
+  majorant sums R: 0 s
+  majorant sums m: 0 s
+  majorant sums n: 1 s
+  majorant sums W: 1 s
+  majorant sums s: 1 s
+rho (2.0, 2.0, 1.4): M = 6.308e+09, r_s = 1.767, q_R = 2.291e-01; N = [176, 176, 376] (11.81M nodes), worst tail_3 2.29e-29
+rho (2.3, 2.0, 1.4): M = 6.357e+10, r_s = 1.617, q_R = 2.597e-01; N = [148, 180, 382] (10.33M nodes), worst tail_3 2.98e-29
+element (2,1): M = 6.357e+10 at rho = (2.3, 2.0, 1.4) (r_s = 1.617, q_R = 2.597e-01)
+  t-nodes 0..1 of 17: 2 s ({'cpu_s': 50.4, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.7})
+  t-nodes 2..3 of 17: 3 s ({'cpu_s': 50.7, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.7})
+  t-nodes 4..5 of 17: 2 s ({'cpu_s': 50.9, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.7})
+  t-nodes 6..7 of 17: 2 s ({'cpu_s': 51.1, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.7})
+  t-nodes 8..9 of 17: 2 s ({'cpu_s': 51.3, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.7})
+  t-nodes 10..11 of 17: 2 s ({'cpu_s': 51.6, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.7})
+  t-nodes 12..13 of 17: 2 s ({'cpu_s': 51.8, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.7})
+  t-nodes 14..15 of 17: 1 s ({'cpu_s': 52.0, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.7})
+  t-nodes 16..16 of 17: 1 s ({'cpu_s': 52.1, 'VmHWM_MB': 69.4, 'VmRSS_MB': 68.7})
+  |alpha| = 0: own bound 2.118e+10 (interpolant 6.326e-02, tail 2.118e+10, radius share 8.3e-15)
+  |alpha| = 1: own bound 9.929e+12 (interpolant 2.066e+00, tail 9.929e+12, radius share 8.1e-13)
+  |alpha| = 2: own bound 1.705e+15 (interpolant 5.795e+01, tail 1.705e+15, radius share 4.8e-11)
+  |alpha| = 3: own bound 2.000e+17 (interpolant 1.228e+03, tail 2.000e+17, radius share 2.0e-09)
+  |alpha| = 4: own bound 2.018e+19 (interpolant 2.004e+04, tail 2.018e+19, radius share 6.5e-08)
+PASS P6 run on a scan's sums (rho best) = run forming them best rho (2.3, 2.0, 1.4)
+  majorant sums R: from the cache
+  majorant sums m: from the cache
+  majorant sums n: 0 s
+  majorant sums W: 0 s
+  majorant sums s: 1 s
+rho (2.0, 2.0, 1.4): M = 6.308e+09, r_s = 1.767, q_R = 2.291e-01; N = [176, 176, 376] (11.81M nodes), worst tail_3 2.29e-29
+rho (2.3, 2.0, 1.4): M = 6.357e+10, r_s = 1.617, q_R = 2.597e-01; N = [148, 180, 382] (10.33M nodes), worst tail_3 2.98e-29
+PASS P8 scan resumed from its per-field cache = uninterrupted scan cached fields ['R', 'm']
+PASS N2c scan file bound to another case refused: output bound to case 000000000000 / digests cbe6c17c8195, not to db8f4ed963c2 / cbe6c17c8195
+PASS N1a corrupted coefficient: case digest refused: case.txt sha256 b43bda1ac79d2c4d043b8bd985b0ab25c70e8e9d91b29dc863d07f5ad314692d differs from digests.txt case line db8f4ed963c248eea7e3738388f2fe4e9f
+PASS N1b corrupted coefficient: block digest refused: block (2, 1, 'm'): sha256 90b179e3a278c53d3e400c98295925d43c941ab4981eefdfb59bf8e4c12af680 differs from digests.txt fbe6eea2b3368545586f332cd29d5f1458
+PASS N1c coefficient altered in memory: sums refused: block (2, 1, 'm') (in memory): S1 = -94548252470550023288371405035221650811685231107334 differs from digests.txt -945482524705500232883714050352216508
+PASS N1d coefficient altered in the matrix used: sums refused: block (2, 1, 'm'): the matrix in memory differs from digests.txt (nonzero 1573, S1 -94548252470550023288371405035221650811685231107342)
+PASS N2a wrong expected case digest refused: case.txt sha256 db8f4ed963c248eea7e3738388f2fe4e9f34f9eb964e3197abbea2485c43efe1 is not the expected case 51bac7e8da23544268f2415448d5a0ff34828dcd1bb3
+PASS N2b output bound to another case refused: output bound to case 51bac7e8da23 / digests cbe6c17c8195, not to db8f4ed963c2 / cbe6c17c8195
+PASS N3a block read at another element's place refused: block (1, 1, 'R'): sha256 dfcdad076022bee402b25c5adb3e33a6f3f34078d4ce1ec1df19f5e201cae58b differs from digests.txt 4770e13e1a4d1ad72921c47e2975ea4b5e
+PASS N3b own file of (1,2) in place of (1,1) refused: own file of element (1,1) names element [1, 2]
+PASS N3c same, element field edited refused: own file of (1,1) was formed from blocks ['1 2 R', '1 2 W', '1 2 m', '1 2 n', '1 2 s']
+PASS N3d element (3,1) refused: element (3,1) is not an element of the layout of row 1DA
+PASS N4a strip missing refused: overlap file of (2,1): strips [(['-1613/200', '-1591/200'], ['1/2', '157/80'], 'xi', ['11']), (['-1591/200', '-863461/125000'], ['157/80', '163/80'], 
+PASS N4c strip repeated refused: overlap file of (2,1): strips [(['-1613/200', '-1591/200'], ['1/2', '157/80'], 'xi', ['11']), (['-1591/200', '-863461/125000'], ['157/80', '163/80'], 
+PASS N6a run.json p = 53 for blocks at p = 52 refused: block (1, 1, 'R') carries p = 52, not the run's p = 53
+PASS N6b run.json with other degrees refused: block (1, 1, 'R') carries (N_t, N_s) = (10, 10), not the run's (10, 11)
+PASS N6c run.json with no p refused: run.json must name a case row (one of ['1DA', '1Ds', '2DA', '2Ds']) and an integer p: both are run parameters
+PASS N6d outputs of row 1DA read under row 2DA refused: output bound to the run {'row': '1DA', 'p': 52, 'NtNs': [10, 10], 'M': [12]}, not to this run {'row': '2DA', 'p': 52, 'NtNs': [10, 10], 'M': [12]} (ro
+PASS N6e output bound to p = 53 refused: output bound to the run {'row': '1DA', 'p': 53, 'NtNs': [10, 10], 'M': [12]}, not to this run {'row': '1DA', 'p': 52, 'NtNs': [10, 10], 'M': [12]} (ro
+selftest: 34 of 34 passed in 601 s; {'cpu_s': 74.6, 'VmHWM_MB': 70.1, 'VmRSS_MB': 70.1}
+
+real	10m3.455s
+user	1m14.342s
+sys	0m0.326s
+exit 0
+Sun Dec 13 06:02:16 UTC 2026

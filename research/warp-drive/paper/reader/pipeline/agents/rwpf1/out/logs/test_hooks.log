@@ -1,0 +1,15 @@
+{
+ "installed": true,
+ "restored": true,
+ "foreign_refused": true,
+ "cm_restored": true,
+ "subclass_refused": true,
+ "first_foreign_refused": true,
+ "run_rc": 0,
+ "run_took_choice": true,
+ "bad_sha_refused": true,
+ "wdrun2_refused": true,
+ "write_existing_refused": true,
+ "write_devnull_refused": true,
+ "pass": true
+}

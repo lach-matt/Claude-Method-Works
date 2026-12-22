@@ -1,0 +1,10 @@
+2026-12-12T08:07:57Z start (11433 MB available): python3 run/vm.py mine/sideb.py
+1A [-0.3005160093307495, 0.23199999332427979, 0.5] seed: bad [], divZ [1.263050e-01, 1.264331e-01] holds rem True (1.263691e-01) | approx: bad [], divZ holds rem True, holds cov True (xterm -4.554e-06)
+1S [0.7442479729652405, 0.41756701469421387, 0.5] seed: bad [], divZ [1.054148e+00, 1.055423e+00] holds rem True (1.054785e+00) | approx: bad [], divZ holds rem False, holds cov True (xterm -8.032e-03)
+2A [-0.8196449875831604, -0.24800002574920654, 0.5] seed: bad [], divZ [4.681194e-02, 4.687424e-02] holds rem True (4.684309e-02) | approx: bad [], divZ holds rem True, holds cov True (xterm -1.570e-11)
+2S [-0.6617149710655212, 0.6209999918937683, 0.5] seed: bad [], divZ [8.306847e-02, 8.315348e-02] holds rem True (8.311097e-02) | approx: bad [], divZ holds rem True, holds cov True (xterm -7.941e-10)
+1S [0.7442479729652405, 0.41756701469421387, 0.9950000047683716] seed: bad [], divZ [1.020733e+00, 1.022069e+00] holds rem True (1.021401e+00) | approx: bad [], divZ holds rem True, holds cov True (xterm -1.236e-04)
+2S [-0.6617149710655212, 0.6209999918937683, 0.9950000047683716] seed: bad [], divZ [8.317709e-02, 8.326265e-02] holds rem True (8.321987e-02) | approx: bad [], divZ holds rem True, holds cov True (xterm 1.314e-12)
+SIDE B ALL HOLD (seed): True
+[vm] VmHWM 263928 kB, CPU 41.8 s
+2026-12-12T08:11:34Z end rc=0

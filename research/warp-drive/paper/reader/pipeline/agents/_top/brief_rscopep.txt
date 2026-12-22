@@ -1,0 +1,88 @@
+You are R-SCOPE-P, the independent reader of a scoping report on the reader's edition of the mathematics paper
+"Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The analyst SCOPE-P was asked for
+the cheapest route that proves the inputs of E (the rate test, λ ≤ 1 cell by cell), F (W) and G (S_F) tight enough for
+case (1, D_A) to certify, with an honest cost and calendar on this machine (four cores, at most 96 CPU-h a day), and
+to say plainly if no route is affordable. It also answered the author's question whether the other packages or known
+identities could supply what E needs (its §5, the coordinator's seven candidates). Its brief is
+S/brief_scopep.txt; its report is S/reader/reports/SCOPE-P.md (872 lines, md5 dabcc99f8586623e8c686d44377eaf63; a
+rewrapped copy with the same text is in the repository as research/warp-drive/paper/reader/notes/reports/SCOPE-P.md);
+its notes and runs are in S/scopep/ (NOTES.md). Your job is to check it before the author decides how to spend weeks of
+compute on it: every claim labelled PROVED against the text, every figure against its source or by rerunning it, every
+route for whether it proves what it claims and costs what it says, and what it missed. Read it adversarially.
+
+Context: the author's standing decisions are in notes/DECISIONS.md (targets proved, not sampled; (1, D_A) first, "if we
+cannot certify (1, D_A), we cannot move forward"). A second scoping report, SCOPE-W, re-evaluated the rest of the
+outstanding work and was confirmed by its reader with a fixed copy (notes/reports/SCOPE-W.md, notes/reviews/
+R-SCOPE-W.md); its corrected plan runs S5 before the re-pin and chooses (1, D_A)'s re-pin row on PREFLIGHT's front from
+S5's margin, and its reader found (M1, M2) that the losses in S_F and W pass into the targets through a sum and depend on
+K₃ and 𝔰₁. Check that SCOPE-P's single budget (§7.1) and its plan are consistent with that, or say where they conflict.
+
+WHAT TO CHECK, at least:
+1. The main finding: that at level 0 the K₃-hot seam rows (the σ-row of leaves on each side of the (1,1)/(1,2) seam) set
+   𝔰₁, carry all of G's rise and, through WPF's one global scale s_u, all of F's rise; and that if they stay hot at
+   level 5 no route certifies and the smallest change is a K₃ bound or another blend in the strip (WP-GF). Check
+   against the p1A copy (S/scopep/ holds chunks c00000–c00045), WP-GF's report and review (the blend residue that made
+   cells fail), RIG-LIE2's K₃ lower bounds and R-WP-PROV M3.
+2. E (§1, §2): the demand measurements (0.44 % at the worst cell; the inputs deciding λ, B_0_3, E_o,0, E_i,3; the
+   alone-budgets), the claim that the m ≥ 1 couplings and ℋ_m may be off by factors 2 to 2,000, and route (b): the
+   vertex bound in cpl ("P-F7b carried over": is P-F7b a proved lemma, do its hypotheses hold for the couplings, and is
+   a bound by vertex values an enclosure here?), the fine and coarse tiers, the uniform rate margin s = 1.05–1.10 with
+   its cost into φ (0.040 decades per 1 %, entering the targets through e^(φ/2)), and the cost 250–2,500 CPU-h (central
+   900). Check that the rate margin is "a choice of admissible rates, proved by R2 on the enclosures" against WPE,
+   WPE-K and chapter 87's rate test, and the ranking of the seven candidates in §5.
+3. F (§3): W = 12.471568 on the 46-chunk copy against the stub's 11.928498 (rerun its hook if cheap), the correction of
+   its ranking (W per cell = μ⁻² e^(φ/2) times the entry), the leaves it names, and above all the continuous scale
+   s_u(p): that lem:tl5-hfpi-c1 takes 𝔲₁ to be any positive continuous function on D̄, that every other place 𝔲₁ enters
+   (G, H, W-L2, the closing chain, any constant computed with a constant 𝔲₁) stays valid with a function, and what s_u(p)
+   costs elsewhere. "W returns to about the stub's value" is estimated: say what would measure it cheaply.
+4. G (§4): the concentration figures at the stub and on the hybrid, the claim that every lead cell sits on hot seam
+   leaves and that slabs on no hot leaf move by at most 3.5 %, and the table of m1 (G's 15 per-cell inputs and CP0,
+   CP00): what each is, what encloses it, and the 𝔣₀, 𝔣₁, 𝔣₂^o, 𝔣₂^i it says are not built (87:5825–5826, 6394–6399).
+5. The measurement plan for p1A's level 1 (§6: M1 to M5) and its decision rules: are they correct, cheap and safe
+   (nothing may run against S/wpdp/runs/p1A; reading its files and copying complete chunks is allowed)?
+6. The recommendation (§7): the single budget, the builders' tasks in order with what each reader must check, the
+   totals (260–2,600 CPU-h, central about 915) and the calendar (central about 30 Dec), against R-WP-PROV §5, WP-CPL,
+   WP-CPF2, WP-AX, WP-L4 and the other cost records.
+7. §8 "no proposed text changes": check each of its four reasons.
+8. Statements of fact about files, md5s, counts and times.
+
+WHAT YOU READ (repository paths relative to /home/user/Claude-Method-Works/research/warp-drive/paper/reader/): the report,
+its brief and its notes; notes/reports/WP-PROV.md and notes/reviews/R-WP-PROV.md; WPE.md, WPE-K.md, WP-CPL.md, WP-CPF.md,
+WP-CPF2.md, WPF.md, W-DEC.md, W-L2.md, WP-AX.md, WPP.md, SLAB-G.md, WP-L4.md, WPH.md, WP-D.md, WP-GF.md, PORT-B.md,
+RIG-LIE2.md, SCOPE-W.md and their reviews in notes/reviews/; chapters/87-ten-l5.md and proofs/P-APPC2.md by grep and by
+ranges, never whole. Code and data read only: S/wpdp/ (wpd.py 15288c29, code/, gf/), S/prov_p1A/, S/scopep/, and the
+consumers' adopted code where the reports say it is.
+
+DELIVER a review at S/reader/reviews/R-SCOPE-P.md. Findings graded M (a claim labelled PROVED that is not, a false figure,
+a route that does not prove what it claims or costs materially more, a FLOAT or estimate labelled proved, a missed
+dependency that changes the plan, a hazard to the live run), m (a gap or mislabel that changes no decision) or n
+(wording); each with the report's line, what is wrong, and the fix. A fixed copy of the report at
+S/rscopep/SCOPE-P.fixed.md if needed, with each change marked [R-SCOPE-P]. Verdict: CONFIRMED, CONFIRMED WITH THE FIXED
+COPY, or NOT CONFIRMED with what would settle it. Then the route, cost and calendar you would put to the author for each
+of E, F and G, after your corrections, and the builders' tasks in order.
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/rscopep/ only; write the review only to S/reader/reviews/.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub. Never run git fetch.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh or any program of the run against S/wpdp/runs/p1A, never take or
+  release a claim there, never touch its STOP file, and never write anything under S/wpdp/. You may list p1A's files and
+  copy complete chunks (an .npz whose sha256 equals its .sha256) into S/rscopep/. Never touch S/bsolv/s1C_r.
+- Every other agent's directory is read only (S/wpdp/, S/scopep/, S/prov_p1A/, S/wpprov/, S/wpprov2/, S/wpi/, S/sdata/,
+  S/scopew/, S/rscopew/ and the rest); copy what you need into S/rscopep/. Never signal a process you did not start:
+  never touch the reference rerun (PID 14955, solver_qd_fix), p1A's workers (worker.sh PIDs 11211 and 11213 and their
+  children), or another agent's jobs.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes, about two CPU-hours in all. Other agents are running jobs too: check free memory before each job.
+  Keep your files under 300 MB.
+- Keep notes in S/rscopep/NOTES.md as you go; the container can restart without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time. Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; for each of E, F and
+G the corrected route, cost range and calendar; the builders' tasks in order; whether any text change is needed and
+proved; how SCOPE-P's plan fits SCOPE-W's corrected plan; the review's path and md5, and the fixed copy's if any. If a
+write to S/reader/reviews/ is refused, put the whole review in your hand-back text instead.

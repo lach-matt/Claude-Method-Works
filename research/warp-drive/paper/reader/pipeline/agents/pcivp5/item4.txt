@@ -1,0 +1,14 @@
+[[thm:loc-cone-development]] develops these cone data when they are near the background's and their band avoids the
+axes, with or without dust: on the neighbourhood G_* of the two cones there is a class solution in the gauge
+[[eq:loc-double-null]] that induces them, equal to the background outside the domain of influence of the band and unique
+in the gauge off the axes. Every small perturbation of the shell on 𝒞_out ∩ {3 < v < 4.5} or of the packet on 𝒞_in ∩
+{5.7 < u < 7.2}, and every small density added in the band, supported away from the axes, is of this kind, with v_1 =
+4.5 and u_1 = 7.2 ([[lem:loc-cone-strips]] (c)). For vacuum data of any size, before the shell (v_1 < 3) and on 𝒞_in
+before the packet (u_1 < 5.7), a development near the two cones exists by [CTG23, Theorem 1.1]
+([[thm:std-ctg-neighbourhood]]); that theorem gives neither uniqueness in the gauge nor localisation. For cone data that
+carry dust and are not small, no development on the whole rectangle is asserted. Further dust families are admitted at
+the points where a cone meets an axis when they cross that cone there and carry no density near the corner circles of
+the axes ([[thm:loc-t5]]); for a family that carries density where it is tangent to a cone along an axis generator,
+a development is asserted only on regions that avoid that axis near the points concerned ([[prop:loc-t5-cut]],
+[[rem:loc-t5-scope]]). Densities that are only bounded, or are measures, are not covered. No result of the other
+chapters uses these developments.

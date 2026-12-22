@@ -1,0 +1,20 @@
+[s2] geometry, extras, growth 53 s
+[s2] cached rates: 172
+[s2] u* -2.00 E faces 19 s: kappa {'point_seed_max': 1.069, 'point_seed_med': 1.002, 'face_seed_max': 1.591, 'face_seed_med': 1.122, 'face_opt_CS_max': 1.591, 'face_opt_CS_med': 1.122, 'face_opt_pure_max': 1.591, 'face_opt_pure_med': 1.124, 'face4_max': 1.591, 'face4_med': 1.244, 'edges': 0, 'merged_w4v4_max': 6.044, 'E_w4v4_max': 0.116, 'merged_w4v4_med': 5.117, 'E_w4v4_med': 0.016, 'CS_ratio': -3.697, 'C00_ratio': -4.067}
+[s2] u* -2.00: cap per unit vartheta: Sigma_1 1.034e-02 Sigma_2 1.966e-03; c_* kappa/2 1.89e-03; 22 pairs
+[s2] u* -2.00 N 4: C1^z/C1^x at x 0.05: -1.16 -1.17 -1.17 -1.16 -1.15 -1.15 -1.14; share_k 0.97 0.96 0.94 0.93 0.93 0.93 0.93; ell 5.78 4.80 3.94 3.85 3.78 3.75 3.73; k1z 3.752 3.052 2.419 2.345 2.300 2.277 2.262
+[s2] u* -2.00 N 4: E constants 21 s
+[s2] u* -2.00 N 4 mu 0.0003: rays + LPs 12 s
+[s2] u* -2.00 N 4 mu 0.0003: rule best so far -25.80 (f -25.80 rho -25.61) th 0.8125 t2 0.0005 sb 0.0001 mu 0.0003 split 0.9 x 0.0137
+[s2] u* -2.00 N 4 mu 0.0001: rays + LPs 13 s
+[s2] u* -2.00 N 4 mu 0.0001: rule best so far -25.12 (f -25.12 rho -25.10) th 0.8125 t2 0.001 sb 0.0001 mu 0.0001 split 0.9 x 0.0128
+[s2] u* -2.00 N 4 mu 3e-05: rays + LPs 13 s
+[s2] u* -2.00 N 4 mu 3e-05: rule best so far -25.12 (f -25.12 rho -25.10) th 0.8125 t2 0.001 sb 0.0001 mu 0.0001 split 0.9 x 0.0128
+[s2] u* -2.00 N 4 mu 1e-05: rays + LPs 13 s
+[s2] u* -2.00 N 4 mu 1e-05: rule best so far -25.12 (f -25.12 rho -25.10) th 0.8125 t2 0.001 sb 0.0001 mu 0.0001 split 0.9 x 0.0128
+[s2] u* -2.00 N 4 mu 3e-06: rays + LPs 13 s
+[s2] u* -2.00 N 4 mu 3e-06: rule best so far -25.12 (f -25.12 rho -25.10) th 0.8125 t2 0.001 sb 0.0001 mu 0.0001 split 0.9 x 0.0128
+[s2] u* -2.00 N 4 mu 1e-06: rays + LPs 13 s
+[s2] u* -2.00 N 4 mu 1e-06: rule best so far -25.12 (f -25.12 rho -25.10) th 0.8125 t2 0.001 sb 0.0001 mu 0.0001 split 0.9 x 0.0128
+[s2] u* -2.00 N 4 mu 3e-07: rays + LPs 13 s
+[s2] u* -2.00 N 4 mu 3e-07: rule best so far -25.12 (f -25.12 rho -25.10) th 0.8125 t2 0.001 sb 0.0001 mu 0.0001 split 0.9 x 0.0128

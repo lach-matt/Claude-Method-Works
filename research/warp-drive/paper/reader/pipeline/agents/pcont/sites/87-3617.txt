@@ -1,0 +1,32 @@
+**Remark {#rem:tl5-beyond}** (What is claimed beyond the strip.) [[lem:tl5-continuation]] concerns smooth data, for
+which the local theory holds in the double-null gauge ([[thm:tl5-cip]]) and in the wave gauge ([[thm:tl5-wg]]). The data
+of [[def:tl5-problem]] are not smooth: env is C³ and not C⁴ at v = 1/2 and v = 7/2 ([[rem:envelope-regularity]]), and so
+are the fields P and Q on N there. But for u* < u₀ the problem splits into the seed and two stages with smooth data,
+whose solutions glue in class C³ ([[cor:tl5-cip-staged]]); so the regularity of the data is no obstruction: (F1) of
+[[thm:tl5-cip]] gives the strip of [[thm:ten-l5]] (b), and the lemma applies stage by stage. For a given region it needs
+the hypotheses of one of the existence theorems of this chapter for a background there, which give (H1), (H2) and (H4)
+and reduce (H3) to inequalities between suprema and integrals of explicit functions of the background, of its residual
+and of the data on N. The estimate (H1) is one on all of D^κ_s, axes included. An estimate for the linearised problem on
+a truncated domain of dependence that avoids the axes would not give (H1): no such domain contains a region of the form
+D^κ_s, since D^κ_s contains the axes. The residual bounds of [[sec:tl5-residuals]] hold at points and on boxes of the
+region Π of [[eq:tl5-region]], which is not of the form D^κ_s, and are not bounds of the quantities ε_w and ϱ of
+[[def:tl5-hf-constants]] over a region D^κ_s. Those of [[app:approximant]] hold on boxes that cover the regions of its
+cases, axes included, and bound the corresponding quantities of [[thm:tl5-hfaleph4]] over D^κ ([[lem:appc-closing]]);
+this is what [[thm:tl5-beyond]] uses. Its proof gives more than it states: the solution of its part (b) lies within an
+explicit distance of the explicit metric ĝ, |g − ĝ|_k̂ < κ_m/2 and 𝔰 ≤ (31/40) 𝔰₁ on D^κ(D).
+
+Beyond the strip of [[thm:ten-l5]] (b), existence is claimed on the regions of [[thm:tl5-beyond]] and on no others: not
+at points with u > −11/10, nor in the two slivers along u = u* and v = 7/2 that the tilts remove, nor beyond v = 7/2, on
+the second stage. The metric of [[thm:tl5-beyond]] is in the wave gauge relative to ĝ. Putting it into the gauge of
+[[sec:cone-constraint]] would need the hypotheses of [[thm:tl5-dn]] for ĝ, which are not established; so it is not
+claimed to be a solution of [[def:tl5-problem]], nor to agree after a change of coordinates with the solution of
+[[thm:ten-l5]] (b) where both are defined, nor to join the seed across v = 1/2 in a common chart. The two metrics that
+the theorem gives on D^κ(D_A) at the first seed, from (1, D_A) and from (1, D*), are in the wave gauges of different
+backgrounds and are not claimed to be isometric. The hypotheses verified are those of [[thm:tl5-hfaleph4]] at level
+four, whose constants are at most those of the theorems it sharpens, so that their hypotheses imply its and not
+conversely; the hypotheses of [[thm:tl5-hf]], at a level N ≥ 6, and those of [[thm:tl5-hf4]] are established in this
+paper for no background at 10 l5. Finally, the metric is a vacuum spacetime for the problem at the prescribed
+wavelength, with the seed on N₀ and the incoming waves of [[eq:cone-data]] at λ = 10 l5 on N₁. It is not asserted to be
+a member of the family of [[thm:main]], whose envelopes are smooth ([[rem:envelope-regularity]]); at 10 l5 there is no
+separation of scales ([[thm:ten-l5]] (a)); and no estimate of its distance to a Vaidya metric, and none uniform in λ, is
+asserted.

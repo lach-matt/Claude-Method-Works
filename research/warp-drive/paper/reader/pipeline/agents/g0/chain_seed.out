@@ -1,0 +1,18 @@
+seed u* = -1.10: A = 5.495 B = 4.608 log10 F0^2 = 4.69; M1 = 2.32e+06, Mw = 1.93e+03 (S = 11.9, S_F = 342)
+  greedy chain theta = 1.00: Mc = 7.75e+05, 2 pieces; cuts u = -10.000 -1.129 -1.100
+     [-10.000,  -1.129]: A_k = 4.869 B_k = 4.111 log10 F_k^2 = 4.20
+     [ -1.129,  -1.100]: A_k = 1.552 B_k = 3.292 log10 F_k^2 = 2.40
+  greedy chain theta = 0.50: Mc = 1.41e+06, 2 pieces; cuts u = -10.000 -1.137 -1.100
+     [-10.000,  -1.137]: A_k = 4.699 B_k = 4.009 log10 F_k^2 = 4.08
+     [ -1.137,  -1.100]: A_k = 1.753 B_k = 3.412 log10 F_k^2 = 2.54
+  greedy chain theta = 0.25: Mc = 2.34e+06, 2 pieces; cuts u = -10.000 -1.137 -1.100
+     [-10.000,  -1.137]: A_k = 4.699 B_k = 4.009 log10 F_k^2 = 4.08
+     [ -1.137,  -1.100]: A_k = 1.753 B_k = 3.412 log10 F_k^2 = 2.54
+  dyadic 1/2, 2 pieces: Mc = 1.43e+06; per-piece need / first piece's: 1 5.5
+  dyadic 1/2, 3 pieces: Mc = 7.81e+06; per-piece need / first piece's: 1 7.8 63
+  dyadic 1/2, 4 pieces: Mc = 7.86e+07; per-piece need / first piece's: 1 5.5 78 8.1e+02
+  dyadic 1/2, 4 pieces: Mc = 1.1e+08; per-piece need / first piece's: 1 5.4 74 1.4e+03
+  golden 1/phi, 2 pieces: Mc = 1.6e+06; per-piece need / first piece's: 1 7.9
+  golden 1/phi, 3 pieces: Mc = 1.21e+07; per-piece need / first piece's: 1 7.6 1.6e+02
+  golden 1/phi, 4 pieces: Mc = 1.09e+08; per-piece need / first piece's: 1 7.4 1.4e+02 2.2e+03
+  golden 1/phi, 5 pieces: Mc = 1.01e+09; per-piece need / first piece's: 1 7.2 1.2e+02 3e+03 3.1e+04

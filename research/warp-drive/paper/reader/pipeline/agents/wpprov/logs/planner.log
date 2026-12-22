@@ -1,0 +1,18 @@
+start 2026-12-12T21:01:08Z avail 11543MB: python3 planner.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/p1Acopy /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/plan_dry --box=-9.9,-9.8,1.0,1.05,-1,-0.8 --leaf 0,5
+{
+ "named": 5,
+ "children": 40,
+ "dropped_outside": 0,
+ "chunks": 2,
+ "cost_cpu_s_all_addq": 7500.0,
+ "cost_cpu_s_cpf2": 3150.0,
+ "disk_kb": 120.0,
+ "level": 1,
+ "leaves_before": 2880,
+ "leaves_after": 2915,
+ "holes_kept": 0,
+ "holes_dropped_outside": 0,
+ "plan_accepted": true
+}
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.0 wall 0.8 maxrss_MB 53
+end 2026-12-12T21:01:09Z rc 0

@@ -1,0 +1,19 @@
+2026-12-12T11:37:48Z start (12008 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/addq/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/aniso.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/aniso/leaf.json 1 -0.3005160093307495,-0.984375,-0.5 7,8,9;7,9,9;7,10,9;8,10,9;7,11,9
+F_0_p    (7,8,9) 94.737%/98.046% [Gram 164.384%]  (7,9,9) 130.720%/45.390% [Gram 202.353%]  (7,10,9) 155.783%/22.903% [Gram 231.525%]  (8,10,9) 8.563%/21.295% [Gram 19.768%]  (7,11,9) 170.435%/12.568% [Gram 249.363%]
+F_0_m    (7,8,9) 0.322%/60.050% [Gram 0.322%]  (7,9,9) 0.358%/29.323% [Gram 0.358%]  (7,10,9) 0.392%/15.191% [Gram 0.392%]  (8,10,9) 0.025%/14.202% [Gram 0.025%]  (7,11,9) 0.413%/8.432% [Gram 0.413%]
+F_0_par  (7,8,9) 1.424%/60.384% [Gram 40.306%]  (7,9,9) 0.697%/29.405% [Gram 27.923%]  (7,10,9) 0.513%/15.181% [Gram 17.895%]  (8,10,9) 0.148%/14.193% [Gram 16.134%]  (7,11,9) 0.529%/8.384% [Gram 11.227%]
+F_0_0    (7,8,9) 0.279%/29.264% [Gram 4.928%]  (7,9,9) 0.125%/15.481% [Gram 3.067%]  (7,10,9) 0.095%/8.667% [Gram 1.919%]  (8,10,9) 0.027%/7.672% [Gram 1.645%]  (7,11,9) 0.095%/5.279% [Gram 1.269%]
+FD_0     (7,8,9) 0.945%/60.275% [Gram 24.265%]  (7,9,9) 0.695%/29.380% [Gram 15.116%]  (7,10,9) 0.757%/15.190% [Gram 8.110%]  (8,10,9) 0.091%/14.201% [Gram 5.793%]  (7,11,9) 0.945%/8.408% [Gram 4.401%]
+cpu tmk 12.6 float 23.8
+[vm] ball      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/ball.py
+[vm] tmk       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/tmk.py
+[vm] bjet      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/bjet.py
+[vm] cells     /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells.py
+[vm] cells3    /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/cells3.py
+[vm] che       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/che.py
+[vm] letters   /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/eng/letters.py
+[vm] cpl       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpl.py
+[vm] cpf       /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpf.py
+[vm] cpfp      /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpf2/w/code/cpfp.py
+[vm] VmHWM 319500 kB, CPU 36.5 s
+2026-12-12T11:39:53Z end rc=0

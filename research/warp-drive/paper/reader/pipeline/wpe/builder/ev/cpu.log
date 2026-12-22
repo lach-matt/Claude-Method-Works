@@ -1,0 +1,17 @@
+1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 B0 rc 0 cpu_s 188.7 (user 175.3 sys 13.4) wall 996 maxrss_MB 1056
+2 -2.0 3e-05 0.75 0.01 1e-4 0.99 B0 rc 0 cpu_s 172.9 (user 161.7 sys 11.2) wall 954 maxrss_MB 1056
+1 -1.1 1e-06 0.75 0.1 1e-3 0.95 B0 rc 0 cpu_s 208.2 (user 204.6 sys 3.7) wall 991 maxrss_MB 1845
+2 -1.1 3e-06 0.875 0.03 1e-4 0.9 B0 rc 0 cpu_s 206.3 (user 202.3 sys 4.1) wall 1134 maxrss_MB 1846
+1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 R1t rc 0 cpu_s 105.1 (user 103.0 sys 2.2) wall 566 maxrss_MB 1056
+2 -2.0 3e-05 0.75 0.01 1e-4 0.99 R1t rc 0 cpu_s 107.8 (user 105.5 sys 2.3) wall 587 maxrss_MB 1056
+1 -1.1 1e-06 0.75 0.1 1e-3 0.95 R1t rc 0 cpu_s 211.2 (user 207.5 sys 3.8) wall 1174 maxrss_MB 1846
+2 -1.1 3e-06 0.875 0.03 1e-4 0.9 R1t rc 0 cpu_s 216.4 (user 212.6 sys 3.8) wall 1133 maxrss_MB 1846
+1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 R1c2 rc 0 cpu_s 106.6 (user 104.4 sys 2.2) wall 323 maxrss_MB 1056
+1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 R1c2p rc 0 cpu_s 109.3 (user 107.2 sys 2.1) wall 343 maxrss_MB 1056
+2 -2.0 3e-05 0.75 0.01 1e-4 0.99 R1c2p rc 0 cpu_s 108.8 (user 106.7 sys 2.2) wall 333 maxrss_MB 1056
+1 -1.1 1e-06 0.75 0.1 1e-3 0.95 R1c2p rc 0 cpu_s 217.1 (user 212.3 sys 4.8) wall 393 maxrss_MB 1846
+2 -1.1 3e-06 0.875 0.03 1e-4 0.9 R1c2p rc 0 cpu_s 214.9 (user 210.5 sys 4.4) wall 657 maxrss_MB 1846
+1 -2.0 1e-05 0.6875 0.03 3e-4 0.99 R1c2px rc 0 cpu_s 107.6 (user 105.4 sys 2.2) wall 263 maxrss_MB 1056
+2 -2.0 3e-05 0.75 0.01 1e-4 0.99 R1c2px rc 0 cpu_s 117.7 (user 115.2 sys 2.5) wall 384 maxrss_MB 1056
+1 -1.1 1e-06 0.75 0.1 1e-3 0.95 R1c2px rc 0 cpu_s 229.0 (user 224.8 sys 4.2) wall 688 maxrss_MB 1846
+2 -1.1 3e-06 0.875 0.03 1e-4 0.9 R1c2px rc 0 cpu_s 217.7 (user 213.5 sys 4.2) wall 678 maxrss_MB 1846

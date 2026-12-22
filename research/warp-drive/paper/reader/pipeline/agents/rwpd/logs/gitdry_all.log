@@ -1,0 +1,196 @@
+== plain w
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (plain) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/w/run/wpd_run.sh
+pushed to ccr-test-ckpt (4a700ef)
+moved: local parts removed after the check
+rc=0
+== after
+clone objects: 42124 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/plain.w/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+- wpd_t1.tar  1d7f8e0c0f625cc11a1073a14fcd6548644491bd6cab7f8eac0578f628551c5c  moved 2026-12-12T00:53:46Z (branch ccr-test-ckpt at 4a700ef)
+origin head: 4a700ef WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|86702d9 B|5ffb6be A|
+parts in origin head: 3
+big.bin in clone's own objects: packed
+165M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/plain.w
+== plain code_fix
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (plain) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/code_fix/run/wpd_run.sh
+pushed to ccr-test-ckpt (770473a)
+moved: local parts removed after the check
+rc=0
+== after
+clone objects: 3056 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/plain.code_fix/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+- wpd_t1.tar  e00191a5767a6189e97e4cb88fbdbd8d8375cf98266bfde9fed21d9b9b0dc5bd  moved 2026-12-12T00:53:56Z (branch ccr-test-ckpt at 770473a holds 770473a, 5 files checked by blob id)
+origin head: 770473a WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|b7ff018 B|d6480cb A|
+parts in origin head: 3
+big.bin in clone's own objects: no
+127M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/plain.code_fix
+== race_push w
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (race_push) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/w/run/wpd_run.sh
+[shim] production pushed before our push
+To file:///tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_push.w/origin.git
+ ! [rejected]        HEAD -> ccr-test-ckpt (fetch first)
+error: failed to push some refs to 'file:///tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_push.w/origin.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+pushed to ccr-test-ckpt (c345a44)
+moved: local parts removed after the check
+rc=0
+== after
+clone objects: 42160 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_push.w/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.sha256 ./prod.txt 
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+- wpd_t1.tar  40d90853462fe499c4a04c32fb34033a9020ff57e4cb69cb7e910f1787a27e66  moved 2026-12-12T00:54:10Z (branch ccr-test-ckpt at c345a44)
+origin head: c345a44 WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|a9a3ad5 P|25ee283 B|
+parts in origin head: 3
+big.bin in clone's own objects: packed
+165M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_push.w
+== race_push code_fix
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (race_push) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/code_fix/run/wpd_run.sh
+[shim] production pushed before our push
+To file:///tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_push.code_fix/origin.git
+ ! [rejected]        HEAD -> ccr-test-ckpt (non-fast-forward)
+error: failed to push some refs to 'file:///tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_push.code_fix/origin.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+pushed to ccr-test-ckpt (0d13f3d)
+moved: local parts removed after the check
+rc=0
+== after
+clone objects: 3092 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_push.code_fix/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.sha256 ./prod.txt 
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+- wpd_t1.tar  c7962e8fffe660b186e5dcf829b5e45a295bf65a4cf9d1f414e6afb9c74916b2  moved 2026-12-12T00:54:22Z (branch ccr-test-ckpt at 0d13f3d holds 0d13f3d, 5 files checked by blob id)
+origin head: 0d13f3d WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|d484cb2 P|7b6c22f B|
+parts in origin head: 3
+big.bin in clone's own objects: no
+127M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_push.code_fix
+== race_lsr w
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (race_lsr) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/w/run/wpd_run.sh
+pushed to ccr-test-ckpt (4eaef84)
+moved: local parts removed after the check
+rc=0
+== after
+clone objects: 42124 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.w/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+- wpd_t1.tar  d7623b4b60b62a88536a2fd1e6710185308d7362ecca39675c061e2878a1bdfa  moved 2026-12-12T00:54:35Z (branch ccr-test-ckpt at 4eaef84)
+origin head: 4eaef84 WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|c4707b1 B|2ba64b9 A|
+parts in origin head: 3
+big.bin in clone's own objects: packed
+== rerun
+cp: cannot stat '/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.w/t1/pack/wpd_t1.tar.part*': No such file or directory
+On branch ccr-test-ckpt
+Your branch is ahead of 'origin/ccr-test-ckpt' by 1 commit.
+  (use "git push" to publish your local commits)
+
+You are in a sparse checkout with 73% of tracked files present.
+
+nothing to commit, working tree clean
+nothing to commit?
+pushed to ccr-test-ckpt (4eaef84)
+moved: local parts removed after the check
+rc=0
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+parts in origin head: 3
+165M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.w
+== race_lsr code_fix
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (race_lsr) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/code_fix/run/wpd_run.sh
+pushed to ccr-test-ckpt (c0134e3)
+moved: local parts removed after the check
+rc=0
+== after
+clone objects: 3056 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.code_fix/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+- wpd_t1.tar  093d5ef8febb6e5e3265fad9df6725e1985b2545a67f8906025f2301fcc47c30  moved 2026-12-12T00:54:46Z (branch ccr-test-ckpt at c0134e3 holds c0134e3, 5 files checked by blob id)
+origin head: c0134e3 WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|0c5c7ad B|80cc159 A|
+parts in origin head: 3
+big.bin in clone's own objects: no
+== rerun
+no parts in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.code_fix/t1/pack: already moved? (see /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.code_fix/t1/MOVED.md)
+rc=1
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+parts in origin head: 3
+127M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_lsr.code_fix
+== signfail w
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (signfail) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/w/run/wpd_run.sh
+error: 
+fatal: failed to write commit object
+nothing to commit?
+error: cannot rebase: Your index contains uncommitted changes.
+error: Please commit or stash them.
+error: cannot rebase: Your index contains uncommitted changes.
+error: Please commit or stash them.
+error: cannot rebase: Your index contains uncommitted changes.
+error: Please commit or stash them.
+error: cannot rebase: Your index contains uncommitted changes.
+error: Please commit or stash them.
+error: cannot rebase: Your index contains uncommitted changes.
+error: Please commit or stash them.
+push failed five times: the commit is in /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/signfail.w/t1/ckpt_clone; push it by hand
+rc=1
+== after
+clone objects: 42116 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/signfail.w/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.part00 ./jets/t1/wpd_t1.tar.part01 ./jets/t1/wpd_t1.tar.part02 ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.part00 wpd_t1.tar.part01 wpd_t1.tar.part02 wpd_t1.tar.sha256 
+origin head: 80e82ce B|3c224dd A|
+parts in origin head: 0
+big.bin in clone's own objects: packed
+167M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/signfail.w
+== signfail code_fix
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (signfail) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/code_fix/run/wpd_run.sh
+error: 
+fatal: failed to write commit object
+commit failed: nothing pushed, local parts kept
+rc=1
+== after
+clone objects: 3048 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/signfail.code_fix/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.part00 ./jets/t1/wpd_t1.tar.part01 ./jets/t1/wpd_t1.tar.part02 ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.part00 wpd_t1.tar.part01 wpd_t1.tar.part02 wpd_t1.tar.sha256 
+origin head: 74ee0fd B|9fc4a1e A|
+parts in origin head: 0
+big.bin in clone's own objects: no
+129M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/signfail.code_fix
+== ignore w
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (ignore) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/w/run/wpd_run.sh
+pushed to ccr-test-ckpt (ccb6cb5)
+fatal: Unable to mark file jets/t1/wpd_t1.tar.part00
+rc=128
+== after
+clone objects: 39172 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/ignore.w/session/.git/objects
+worktree files: ./.gitignore ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.part00 ./jets/t1/wpd_t1.tar.part01 ./jets/t1/wpd_t1.tar.part02 ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.part00 wpd_t1.tar.part01 wpd_t1.tar.part02 wpd_t1.tar.sha256 
+origin head: ccb6cb5 WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|10dd67c B|a31baef A|
+parts in origin head: 0
+big.bin in clone's own objects: packed
+165M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/ignore.w
+== ignore code_fix
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (ignore) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/code_fix/run/wpd_run.sh
+pushed to ccr-test-ckpt (7d82f0c)
+NOT moved (remote 7d82f0c, local 7d82f0c, parts b801aaa69b6e, recorded b801aaa69b6e); local copies kept
+rc=0
+== after
+clone objects: 104 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/ignore.code_fix/session/.git/objects
+worktree files: ./.gitignore ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.part00 ./jets/t1/wpd_t1.tar.part01 ./jets/t1/wpd_t1.tar.part02 ./jets/t1/wpd_t1.tar.sha256 
+local parts left: parts.sha256 wpd_t1.tar.part00 wpd_t1.tar.part01 wpd_t1.tar.part02 wpd_t1.tar.sha256 
+origin head: 7d82f0c WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|ccb810c B|40f3d0d A|
+parts in origin head: 0
+big.bin in clone's own objects: no
+127M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/ignore.code_fix

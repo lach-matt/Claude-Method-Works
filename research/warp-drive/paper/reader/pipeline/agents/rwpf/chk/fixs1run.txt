@@ -1,0 +1,10 @@
+W = 18.624868610516156 in log10 (text factor, L2), and the five other readings, equal WPF's six-level run to the last
+digit; the query levels (512 → 4,096 → 4,149 → 4,201 → 4,257 → 4,307 → 4,365 cells, levels 0 and 1 unbounded) and the
+cell of W are identical, and the output records `g1_text` = 1.002. Only the 𝔤₁ branch moves: 18 keys of the output
+differ from WPF's, every one derived from C_P⁰, by at most 6.07·10⁻⁴ decades (C_P⁰ in all 4,365 query cells, the entry
+in the 1,813 where C_P⁰ leads it). At W, 𝔤₁C_S^h = 0.004161 (was 0.004155) against 𝔨_rec 0.007782; lead fractions
+0.4153 and 0.5847 (were 0.4151 and 0.5849); node-stage C_P⁰ +0.3018 / +0.4906 / +0.7882 (were +0.3012 / +0.4900 /
++0.7876) and the entry's median +0.4205 (was +0.4201). Cost 120.8 CPU-s (671.6 s wall, 591 MB). The corrected figures
+are in the fixed copy at the end of §4.3a. At the seed-2 cases the run's 𝔤₁ is above the text's, so their figures are
+valid and larger; there the C_P⁰ rows are 1.74·10⁻⁴ decades high, computed and not rerun, and W does not move
+(`chk/g1chk.py`).

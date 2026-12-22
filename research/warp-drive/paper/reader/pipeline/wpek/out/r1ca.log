@@ -1,0 +1,5 @@
+1A r 0 leaves   3233 rows   87232 | Phi 10.2550 + 10.7879 = 21.0429 | R2 max lam 0.997079 fail 0 | dual cells 60 | depths [36, 3197] | cpu 36 VmHWM 261
+1A r 1 leaves   3410 rows   91863 | Phi 10.2065 + 10.7685 = 20.9749 | R2 max lam 0.998108 fail 0 | dual cells 60 | depths [36, 3138, 236] | cpu 46 VmHWM 287
+1A r 2 leaves   3585 rows   96455 | Phi 10.0857 + 10.8036 = 20.8894 | R2 max lam 0.997038 fail 0 | dual cells 61 | depths [36, 3079, 470] | cpu 56 VmHWM 292
+1A r 3 leaves   3765 rows  101193 | Phi 10.0460 + 10.7515 = 20.7975 | R2 max lam 0.999202 fail 0 | dual cells 60 | depths [36, 3019, 710] | cpu 66 VmHWM 303
+1A r 4 leaves   3942 rows  105861 | Phi 10.0564 + 10.6748 = 20.7312 | R2 max lam 0.996441 fail 0 | dual cells 60 | depths [36, 2961, 941, 4] | cpu 77 VmHWM 311

@@ -1,0 +1,4 @@
+one coarse box 0.01 s ((-7.702612989650195, 4.947222701205785), (-5.472249399050263e+20, 22.925990800179147))
+vectorised float64 evaluation of R, m, n at the 13320 program nodes: 9.48 s
+R: rigorous inf in [2.192655158, 2.194850008] (tol 0.001); grid 2.217012184; log10 grid/rig_lo 0.00480; boxes 15168, 276 s, 18.2 ms/box, open 0
+lambda_M: rigorous inf in [4.806117593, 4.82571459] (tol 0.001); grid 4.915143025; log10 grid/rig_lo 0.00974; boxes 15342, 269 s, 17.5 ms/box, open 2110

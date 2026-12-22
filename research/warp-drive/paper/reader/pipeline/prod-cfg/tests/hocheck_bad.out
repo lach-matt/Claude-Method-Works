@@ -1,0 +1,6 @@
+file sha256 825529ddaf63074fdc572320ad61e9a4343c7c13ecc2be1b350f1cdd92e5cc63: matches .sha256
+header: case 1d280788290fb734919526229db07e1898c907ee7a92201c0637954d2054fc20 seg 1 col 3 nr 3 pv 4 M 6 digest 7cd3ef244c3ec07e75f9b74e26847114b3b8f45686ef4cbf26562519dc4268e7
+integers: 420 parsed, 0 trailing bytes
+canonical string sha256 8575836af82375e692378324f69f5900bb0b18f7782296122d5b971333601f43: MISMATCH
+A CHECK FAILED
+damaged copy: exit 1

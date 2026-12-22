@@ -1,0 +1,39 @@
+[
+ {
+  "tag": "defrc",
+  "sw": {
+   "LEAF": "rc7cr"
+  }
+ },
+ {
+  "tag": "z0cbn1",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "COVER": "o2cov_s1_A_base.npz",
+   "O2": "cov",
+   "SEL1": "own",
+   "SEL0": "pi1",
+   "CANDS": "fine",
+   "ZETA0": "zeta0_t1e-06.npz",
+   "YF": "1e-06"
+  },
+  "nodes": true,
+  "points": true,
+  "ref_steps": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "final_covq": true
+ }
+]

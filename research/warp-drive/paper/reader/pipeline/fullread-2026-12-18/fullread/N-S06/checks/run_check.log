@@ -1,0 +1,47 @@
+== 1. apply to a copy of the base
+APPLIED	N-S06-9	25-s06-regularity.md
+APPLIED	N-S06-10	25-s06-regularity.md
+APPLIED	N-S06-11	28-s09-forward.md
+# 11 patches, 0 conflicts, 0 rule hits
+apply rc=0
+== 2. through apply_all.py after every list of run.sh
+applied lines: 457
+no CONFLICT lines
+APPLIED	N-S06-1	25-s06-regularity.md APPLIED	N-S06-2	25-s06-regularity.md APPLIED	N-S06-3	25-s06-regularity.md APPLIED	N-S06-4	25-s06-regularity.md APPLIED	N-S06-5	25-s06-regularity.md APPLIED	N-S06-6	25-s06-regularity.md APPLIED	N-S06-7	25-s06-regularity.md APPLIED	N-S06-8	25-s06-regularity.md APPLIED	N-S06-9	25-s06-regularity.md APPLIED	N-S06-10	25-s06-regularity.md APPLIED	N-S06-11	28-s09-forward.md 
+# 79 lists, 457 applied, 0 conflicts, 2 skipped ids; new lines >120: []
+merged == work: identical
+diff lines: 202
+== 3. assemble.py --check and lint.py --chapters
+tree assemble rc=0
+labels 5511, computations cited 0, problems 0
+tree lint rc=0
+chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)
+tree-base assemble rc=0
+labels 5511, computations cited 0, problems 0
+tree-base lint rc=0
+chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)
+== 4. negative controls
+NC1 re-apply: rc=11, 11 conflicts of 11
+NC2 injected: 1
+NC2 lint rc=1 : chapters: 62 file(s), 5511 label(s) defined, 1 hit(s)
+NC2 assemble rc=1 : labels 5511, computations cited 0, problems 1
+NC3 rule check: rc=4 (expect 4): RULE	2	START	- a wrapped line starting with a dash, RULE	3	START	3. a wrapped line starting with a number and a full stop, RULE	4	CODE	and a line naming lint.py in the text. RULE	5	LONG 121	xxxxxxxxxx
+== 5. residue and arithmetic
+residue 't_(\*,−) := ½': 0
+residue 't_(\*,−) ≤ ½': 0
+residue '⅜': 0
+residue 't_(\*,−) − ½': 0
+residue 't_(\*,−) − ¼': 0
+residue '{t_\*^♭ ≥ ½}': 0
+residue '{t_\*^♭ ≤ ½}': 0
+residue 'λ ∈ (0, ⅛]': 0
+now in Ch16: 'ω_0' on 19 lines (base: 0)
+now in Ch16: 'η_0' on 19 lines (base: 5)
+now in Ch16: 'P^ext' on 11 lines (base: 1)
+general: 13464 sampled points; use: 192 sampled points; failures: 0
+control text as printed: t = 1/2, w = 1    commutant reaches t^flat = 1/16; fails for every eta <= 1/2: True
+control unscaled: t = 1, w = 1             commutant reaches t^flat = 9/16; fails for every eta <= 1/2: True
+control inside Omega: t = 2, w = 1         B covers R over Omega_*: False; e_- set in {t^flat < 1}: False (e_- at [49/32, 103/64])
+positive claims hold: True; negative controls fail as they must: True
+repository reader tree untouched: 0 changed paths
+== overall: PASS

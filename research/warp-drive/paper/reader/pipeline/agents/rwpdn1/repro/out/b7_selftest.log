@@ -1,0 +1,18 @@
+start Sun Dec 13 06:04:26 UTC 2026 avail 9108MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpdn1/repro/code/b7.py --selftest
+ricci lambdified in 7.7 s
+PASS seed: |d_u^k Ric| < 1e-60, k <= 4, all components (max 1.50e-62)
+PASS (control detected) control: W_s + 1e-3 du^2 gives |Ric jets| < 1e-60 (got 0.00260)
+PASS seed series: d_u R_s = B1 dRu, d_u W_s = B1 dWu, W_s = B1 W (overlap, rad < 1e-60)
+PASS seed series: R_s(-10 +- 1e-4, v) = B1 Rs to 1e-25 (got 4.94e-37)
+PASS (control detected) control: B1 at v + 1e-10 agrees with the series to 1e-60
+PASS seed: d_v R_s, d_v^2 R_s against B1 central differences (1e-30, 1e-15)
+PASS t0 from the series = ghat.t0_first (overlap)
+PASS g-hat jets (b7) = b6.hat_fields values and first derivatives at (1.7, 0.3) 
+(1, D_A) residual jets at (v, x) = (1.7, 0.3), k-hat norms of d_u^k Ric / k!: 1.41e-45, 2.36e-43, 1.33e-41, 3.91e-40, 7.07e-39
+PASS residual jets finite
+PASS (control detected) control: an integer of block (1, R) + 10^6 leaves the residual jets unchanged
+selftest cpu 11.9 s
+SELFTEST PASS
+rusage: exit 0 cpu_user 11.7 s cpu_sys 0.5 s maxrss 538 MB wall 100.0 s
+exit 0
+end Sun Dec 13 06:06:06 UTC 2026 wall 100 s

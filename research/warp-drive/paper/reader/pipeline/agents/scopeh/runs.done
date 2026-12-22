@@ -1,0 +1,63 @@
+22:32:27 started dump 1 6 -2.0 q_dDK 1e-05
+22:42:31 end 1 6 -2.0 q_dDK_dump rc 0
+22:49:51 started 1 4 -2.0 q_dDK 1e-05 ZS (SH_ROT SH_SM SH_SMR SH_YCOL)
+22:52:58 end 1 4 -2.0 q_dDK_ZS rc 143
+22:52:59 killed my own 6962 (1 4 -2.0 ZS) to add the old-S_M record; rerun
+22:53:26 started 1 4 -2.0 q_dDK 1e-05 ZS (SH_ROT SH_SM SH_SMR SH_YCOL) levelJ 18dc4571
+23:05:48 end 1 4 -2.0 q_dDK_ZS rc 1
+23:05:49 started 1 6 -2.0 q_dDK 1e-05 Z (SH_ROT) levelJ 18dc4571
+23:20:34 end 1 6 -2.0 q_dDK_Z rc 0
+23:20:34 started 2 6 -2.0 q_dDK 3e-05 Z (SH_ROT) levelJ 18dc4571
+23:21:56 end 2 6 -2.0 q_dDK_Z rc 143
+23:22:32 started 1 6 -2.0 q_dDK 1e-05 Z (SH_ROT) levelJ f433a344 runJ sb+nw0.5
+23:36:57 end 1 6 -2.0 q_dDK_Z rc 0
+23:36:57 started 2 6 -2.0 q_dDK 3e-05 Z (SH_ROT) levelJ f433a344 runJ sb+nw0.5
+23:49:36 end 2 6 -2.0 q_dDK_Z rc 0
+23:49:36 started 1 6 -1.1 q_dDK 1e-06 Z (SH_ROT) levelJ f433a344 runJ sb+nw0.5
+00:11:56 end 1 6 -1.1 q_dDK_Z rc 0
+00:11:56 started 2 6 -1.1 q_dDK 3e-06 Z (SH_ROT) levelJ f433a344 runJ sb+nw0.5
+00:12:25 killed my own chainS4a (20876, still waiting, no job started) so the L4 queue starts fresh within its 98-min limit
+00:36:14 end 2 6 -1.1 q_dDK_Z rc 0
+00:36:14 chainZ6 done
+00:36:33 started 1 4 -2.0 q_dDK 1e-05 _ZS (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1) levelJ f433a344 runJ sb+nw0.5
+00:49:24 end 1 4 -2.0 q_dDK_ZS rc 0
+00:49:24 started 2 4 -2.0 q_dDK 3e-05 _ZS (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1) levelJ f433a344 runJ sb+nw0.5
+01:00:05 end 2 4 -2.0 q_dDK_ZS rc 0
+01:00:05 chainQ _ZS done
+01:00:11 started 1 4 -1.1 q_dDK 1e-06 _ZS (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1) levelJ f433a344 runJ sb+nw0.5
+01:11:28 end 1 4 -1.1 q_dDK_ZS rc 0
+01:11:28 started 2 4 -1.1 q_dDK 3e-06 _ZS (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1) levelJ f433a344 runJ sb+nw0.5
+01:24:12 end 2 4 -1.1 q_dDK_ZS rc 0
+01:24:12 chainQ _ZS done
+01:24:31 started 1 4 -2.0 q_dDK 1e-05 _S (SH_SM=1 SH_SMR=1 SH_YCOL=1) levelJ f433a344 runJ sb+nw0.5
+01:27:53 killed my own chainR2 (sh 8985, still waiting, no job started) to keep each chain under 100 min; relaunched with 3 jobs, L6 ZE s2 D* queued later
+01:32:06 end 1 4 -2.0 q_dDK_S rc 0
+01:32:06 started 1 4 -2.0 q_dDK 1e-05 _ZSE (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_EX1=1 SD_LEAD=0.75) levelJ f433a344 runJ sb+nw0.5
+01:43:47 end 1 4 -2.0 q_dDK_ZSE rc 0
+01:43:47 chainR done
+01:44:01 started 1 4 -2.0 q_dDK 1e-05 _Z (SH_ROT=1) levelJ f433a344 runJ sb+nw0.5
+01:58:18 end 1 4 -2.0 q_dDK_Z rc 0
+01:58:18 started 1 4 -2.0 q_dDK 1e-05 _ZR (SH_ROT=1 SH_SM=1 SH_SMR=1) levelJ f433a344 runJ sb+nw0.5
+02:10:44 end 1 4 -2.0 q_dDK_ZR rc 0
+02:10:44 started 1 6 -2.0 q_dDK 1e-05 _ZE (SH_ROT=1 SH_EX1=1 SD_LEAD=0.75) levelJ f433a344 runJ sb+nw0.5
+02:18:15 killed my own chain3 (sh 12613, still waiting, no job started) to put the RIG-S2 c_* reruns first; levelJ rebuilt 54f24f8c (SH_CSTAR)
+02:18:19 end 1 6 -2.0 q_dDK_ZE rc 0
+02:18:19 chainR done
+02:18:34 started 1 4 -2.0 q_dDK 1e-05 _C (SH_CSTAR=0.375) levelJ 54f24f8c runJ sb+nw0.5
+02:27:34 end 1 4 -2.0 q_dDK_C rc 0
+02:27:34 started 2 4 -2.0 q_dDK 3e-05 _C (SH_CSTAR=0.375) levelJ 54f24f8c runJ sb+nw0.5
+02:35:43 end 2 4 -2.0 q_dDK_C rc 0
+02:35:43 started 1 6 -2.0 q_dDK 1e-05 _C (SH_CSTAR=0.375) levelJ 54f24f8c runJ sb+nw0.5
+02:44:50 end 1 6 -2.0 q_dDK_C rc 0
+02:44:50 started 1 6 -2.0 q_dDK 1e-05 _ZC (SH_ROT=1 SH_CSTAR=0.375) levelJ 54f24f8c runJ sb+nw0.5
+02:56:09 end 1 6 -2.0 q_dDK_ZC rc 0
+02:56:09 chainR done
+02:56:23 started 1 4 -2.0 q_dDK 1e-05 _ZSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375) levelJ 54f24f8c runJ sb+nw0.5
+03:06:55 end 1 4 -2.0 q_dDK_ZSC rc 0
+03:06:55 started 1 4 -1.1 q_dDK 1e-06 _S (SH_SM=1 SH_SMR=1 SH_YCOL=1) levelJ 54f24f8c runJ sb+nw0.5
+03:23:35 end 1 4 -1.1 q_dDK_S rc 0
+03:23:35 started 1 4 -1.1 q_dDK 1e-06 _Z (SH_ROT=1) levelJ 54f24f8c runJ sb+nw0.5
+03:42:41 end 1 4 -1.1 q_dDK_Z rc 0
+03:42:41 started 1 4 -1.1 q_dDK 1e-06 _ZSE (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_EX1=1 SD_LEAD=0.75) levelJ 54f24f8c runJ sb+nw0.5
+03:55:52 end 1 4 -1.1 q_dDK_ZSE rc 0
+03:55:52 chainR done

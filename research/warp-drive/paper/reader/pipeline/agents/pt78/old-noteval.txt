@@ -1,0 +1,3 @@
+positive by the proof of [[thm:settling]]. Explicit values stop first upstream of every constant: the proof fixes the
+gauge and damping parameters only below thresholds whose existence it proves ([[thm:vi-c-2-1]]), and the cut-offs and
+orders of its function spaces only up to admissibility, so explicit constants need those choices made with numbers, which

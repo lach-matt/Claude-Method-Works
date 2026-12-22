@@ -1,0 +1,6 @@
+one coarse box 0.02 s ((-7.702612989650195, 17.597058392061765), (-5.472249399050263e+20, 158703451102653.94))
+vectorised float64 evaluation of R, m, n at the 13320 program nodes: 9.20 s
+dense float grid 97x145x61 (axes in, u* in): inf R 2.192951404, inf lambda_M 4.809035861 (383.8 s)
+seed 1 u* -2 (last grid u -2.0228): grid inf R 2.217012184, inf lambda_M 4.915143025
+R: rigorous inf in [2.177929326, 2.325987301] (tol 0.001); grid 2.217012184; log10 grid/rig_lo 0.00772; boxes 1684, 38 s, 22.4 ms/box, open 384
+lambda_M: rigorous inf in [1.335108334, 7.594448831] (tol 0.001); grid 4.915143025; log10 grid/rig_lo 0.56602; boxes 2260, 44 s, 19.3 ms/box, open 1124

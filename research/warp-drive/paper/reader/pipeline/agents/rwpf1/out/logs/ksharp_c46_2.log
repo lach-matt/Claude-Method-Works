@@ -1,0 +1,24 @@
+{
+ "cells": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/out/in/wscan_c46_2_cells.npz",
+ "cells_md5": "a6706a6f962ac4f23b9d41543c07d417",
+ "n": 848,
+ "h": "2e-4",
+ "provider_code_md5": "1eed17529ea52e89d727bd8305c99c3a",
+ "lf3_md5": "9382593566e3e42376ceb6617dfa45e5",
+ "cells3_md5": "efc7b11c460d82196c18c87707a5fb81",
+ "finite": 848,
+ "Krecr_over_cells": [
+  0.9999999999999996,
+  0.9999999999999999,
+  0.9999999999999999
+ ],
+ "Ksharp_over_Krecr": [
+  1.4739415460343375,
+  1.5308072082781332,
+  1.5744171423380746
+ ],
+ "Ksharp_ge_Krecr": true,
+ "cpu_s": 0.439167257,
+ "status": "PROVED (lf3 enclosures, u = 1, h = 2e-4)"
+}
+CPURUN rc 0 cpu_user 0.5 cpu_sys 0.1 wall 4.7 maxrss_MB 61

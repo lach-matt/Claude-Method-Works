@@ -1,0 +1,5 @@
+level 0: 4 cells, 1 chunks, 1 complete and consistent
+level 1: 8 cells, 2 chunks, 2 complete and consistent
+case 1A: over 11 leaf cells meeting D^kappa: K3 <= 5496.35 (L 3791.25, threshold 21332.03), k3^psi <= 5.94235, k3^psi(nu) <= 111.878
+case 1S: over 11 leaf cells meeting D^kappa: K3 <= 2126.41 (L 6944.90, threshold 9217.45), k3^psi <= 1.54344, k3^psi(nu) <= 13.0791
+verify: 0 problems

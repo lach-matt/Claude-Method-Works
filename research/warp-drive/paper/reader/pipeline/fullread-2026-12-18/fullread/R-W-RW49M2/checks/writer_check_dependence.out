@@ -1,0 +1,46 @@
+Part 1: under RR49-r2-2 the constant C of the extended data depends on the depth of 𝒦_A in 𝒦_A′
+    t = 1/4      data size <= eps: True  ℓ = t/2 admitted, ℓ = t refused: True  max S' = 15/8: True  C^1 size / eps > 1.695e-06
+    t = 1/8      data size <= eps: True  ℓ = t/2 admitted, ℓ = t refused: True  max S' = 15/8: True  C^1 size / eps > 3.391e-06
+    t = 1/16     data size <= eps: True  ℓ = t/2 admitted, ℓ = t refused: True  max S' = 15/8: True  C^1 size / eps > 6.782e-06
+    t = 1/32     data size <= eps: True  ℓ = t/2 admitted, ℓ = t refused: True  max S' = 15/8: True  C^1 size / eps > 1.356e-05
+    t = 1/64     data size <= eps: True  ℓ = t/2 admitted, ℓ = t refused: True  max S' = 15/8: True  C^1 size / eps > 2.713e-05
+    t = 1/128    data size <= eps: True  ℓ = t/2 admitted, ℓ = t refused: True  max S' = 15/8: True  C^1 size / eps > 5.425e-05
+    t = 1/256    data size <= eps: True  ℓ = t/2 admitted, ℓ = t refused: True  max S' = 15/8: True  C^1 size / eps > 0.0001085
+    t = 1/512    data size <= eps: True  ℓ = t/2 admitted, ℓ = t refused: True  max S' = 15/8: True  C^1 size / eps > 0.000217
+    t = 1/1024   data size <= eps: True  ℓ = t/2 admitted, ℓ = t refused: True  max S' = 15/8: True  C^1 size / eps > 0.000434
+    t = 1/1099511627776  data size <= eps: True  ℓ = t/2 admitted, ℓ = t refused: True  max S' = 15/8: True  C^1 size / eps > 4.66e+05
+  PASS  every datum has C^m size at most eps (m = 4)
+  PASS  the interior clause admits ℓ = t/2 and refuses ℓ = t, for every t (control)
+  PASS  max |S'| = 15/8 exactly (and no grid point exceeds it)
+  PASS  the lower bound for C is (15/8)(a/eps)/t: it doubles as t halves and exceeds 1000 at t = 2^-40 (C is not bounded in terms of 𝒦′ alone)
+  PASS  route 2, δ_𝒦 = 1/8: ℓ = min(δ_1, δ_𝒦/2) = 1/16 is admitted at all 257 admissible angles, with max|β'| = 30 fixed by δ_𝒦
+  PASS  route 2, δ_𝒦 = 1/8: the extension keeps distance >= δ_𝒦/2 from N ∖ 𝒦′ (exact distance)
+  PASS  route 2 control, box of height δ_𝒦 = 1/8: ℓ = δ_𝒦/2 admitted, ℓ = δ_𝒦 refused
+  PASS  route 2, δ_𝒦 = 1/64: ℓ = min(δ_1, δ_𝒦/2) = 1/128 is admitted at all 481 admissible angles, with max|β'| = 240 fixed by δ_𝒦
+  PASS  route 2, δ_𝒦 = 1/64: the extension keeps distance >= δ_𝒦/2 from N ∖ 𝒦′ (exact distance)
+  PASS  route 2 control, box of height δ_𝒦 = 1/64: ℓ = δ_𝒦/2 admitted, ℓ = δ_𝒦 refused
+Part 2 (F2): the uniqueness argument needs (ε + ε_2) small against the depth d
+  PASS  d = 1/2: κ = d/(4T) works
+  PASS  d = 1/2: κ = d/(2T) fails (control)
+  PASS  d = 1/20: κ = d/(4T) works
+  PASS  d = 1/20: κ = d/(2T) fails (control)
+  PASS  d = 1/200: κ = d/(4T) works
+  PASS  d = 1/200: κ = d/(2T) fails (control)
+Part 3 (F3): the weight κ̄_A needs 𝒦_A^♯ to contain a neighbourhood of 𝒦_A′
+  PASS  old 𝒦^♯: the point 1 lies in 𝒦″ and not in the interior of 𝒦^♯, so no κ̄ exists
+  PASS  new 𝒦^♯ = [-1 - η_2, 1 + η_2]: κ̄ = 1 on 𝒦″
+  PASS  new: κ̄ vanishes outside [-1 - 2η_2/3, 1 + 2η_2/3], inside the interior of 𝒦^♯
+  PASS  new: κ̄ takes values in [0, 1] and is continuous with its first two derivatives at the break points
+Part 4 (n): the union of the two half-spaces is vacuous on N; the intersection is meant
+  PASS  every point of N (u = 0 or v = 0) lies in the union
+  PASS  the intersection lies in [0, l_u) × [0, l_v) for ℓ < δ_1
+  PASS  control: (0, v_1 + 2δ_1) is in the union and not in the intersection
+Part 5: the exact distance of Part 1 against a brute-force minimum over a rational grid of the complement
+    point ('3/4', '1/3'): exact 7/24, grid minimum 29/96  agree
+    point ('1', '1/8'): exact 1/16, grid minimum 5/64  agree
+    point ('1', '1/2'): exact 1/4, grid minimum 17/64  agree
+    point ('17/16', '1/5'): exact 11/160, grid minimum 1/12  agree
+    point ('1', '7/8'): exact 1/16, grid minimum 5/64  agree
+  PASS  the exact distance is never above the grid minimum and within the grid step of it
+  PASS  at v = v_1 the distance is θ/2 for θ <= 1/2 (the depth along the generator is θ): the margin is metric, not the depth
+25 of 25 checks pass

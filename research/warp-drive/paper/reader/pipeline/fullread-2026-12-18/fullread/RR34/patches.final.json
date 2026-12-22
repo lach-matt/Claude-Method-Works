@@ -1,0 +1,44 @@
+[
+ {
+  "id": "RR34m1",
+  "file": "61-after-shell.md",
+  "old": "(z1, z2) ↦ ((z1, −z̄2), (z2, z̄1)), the columns of the matrix.",
+  "new": "(z1, z2) ↦ ((z1, −z̄2), (z2, z̄1)), the rows of the matrix."
+ },
+ {
+  "id": "RR34m2",
+  "file": "61-after-shell.md",
+  "old": "Fix r_χ ≥ max(R₃, 4R_i) and χ_c ∈ C^∞(ℝ) with χ_c(r) = 0 for r ≤ r_χ\nand χ_c(r) = 1 for r ≥ 2r_χ.",
+  "new": "Fix r_χ ≥ max(R₃, 4R_i, 1) and χ_c ∈ C^∞(ℝ) with χ_c(r) = 0 for\nr ≤ r_χ and χ_c(r) = 1 for r ≥ 2r_χ."
+ },
+ {
+  "id": "RR34m2",
+  "file": "61-after-shell.md",
+  "old": "For κ the weight is ℓ0 + 1 and the order a + 1, with the same integral. On {r ≤ 2r_χ},",
+  "new": "As r_χ ≥ 1, the right side is at most C² Ξ² π²/(a − ℓ0).\nFor κ the weight is ℓ0 + 1 and the order a + 1, with the same integral. On {r ≤ 2r_χ},"
+ },
+ {
+  "id": "RR34n1",
+  "file": "61-after-shell.md",
+  "old": "(c) If T > r_q(μ_end) − a,",
+  "new": "(c) If T > r_q(v_end) − a,"
+ },
+ {
+  "id": "RR34n1",
+  "file": "61-after-shell.md",
+  "old": "(c) Write V = v_end + T and r_q(μ) := (√72 μ l5²)^(1/4). As μ(V) = μ_end,\nτ_end = max_(v ≤ V)(v − r_q(v)) ≥ V − r_q(μ_end) = v_end + T − r_q(μ_end) > v_end − a,",
+  "new": "(c) Write V = v_end + T. As μ = μ_end on v ≥ v_end, r_q(V) = r_q(v_end) = (√72 μ_end l5²)^(1/4), and\nτ_end = max_(v ≤ V)(v − r_q(v)) ≥ V − r_q(V) = v_end + T − r_q(v_end) > v_end − a,"
+ },
+ {
+  "id": "RR34-r2-1",
+  "file": "60-settling-proof.md",
+  "old": "There are C_J and λ_1 > 0, depending on Ω′ and J, such that for 0 < λ ≤ λ_1, on",
+  "new": "There are C_J and λ_J > 0, depending on Ω′ and J, such that for 0 < λ ≤ λ_J, on"
+ },
+ {
+  "id": "RR34-r2-1",
+  "file": "60-settling-proof.md",
+  "old": "there are M and λ_1 > 0\nsuch that 𝒩_K(τ) ≤ Mλ^K on [τ0, τ′_end] for 0 < λ ≤ λ_1,",
+  "new": "there are M and λ_J > 0\nsuch that 𝒩_K(τ) ≤ Mλ^K on [τ0, τ′_end] for 0 < λ ≤ λ_J,"
+ }
+]

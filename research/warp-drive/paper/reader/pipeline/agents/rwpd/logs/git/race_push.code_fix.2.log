@@ -1,0 +1,22 @@
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+== move (race_push) with /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/code_fix/run/wpd_run.sh
+[shim] production pushed before our push
+To file:///tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_push.code_fix/origin.git
+ ! [rejected]        HEAD -> ccr-test-ckpt (non-fast-forward)
+error: failed to push some refs to 'file:///tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_push.code_fix/origin.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+pushed to ccr-test-ckpt (d33cd80)
+moved: local parts removed after the check
+rc=0
+== after
+clone objects: 3096 KB; alternates: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_push.code_fix/session/.git/objects
+worktree files: ./jets/t1/README.md ./jets/t1/config.json ./jets/t1/parts.sha256 ./jets/t1/verify.out ./jets/t1/wpd_t1.tar.sha256 ./prod.txt 
+local parts left: parts.sha256 wpd_t1.tar.sha256 
+- wpd_t1.tar  bedd0b3cf17f1b207993fad6b291e953d71132a34d2e3a551a00703a73c441dc  moved 2026-12-12T00:57:55Z (branch ccr-test-ckpt at d33cd80 holds d33cd80, 5 files checked by blob id)
+origin head: d33cd80 WP-D jets pass t1: per-cell letter enclosures in 95 MB parts|ddaa14f P|56cfaf4 B|
+parts in origin head: 3
+big.bin in clone's own objects: no
+127M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpd/git/race_push.code_fix

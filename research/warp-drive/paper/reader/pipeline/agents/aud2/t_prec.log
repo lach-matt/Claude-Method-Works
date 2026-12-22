@@ -1,0 +1,3 @@
+after import cells: prec 300
+after one rnew constant (ArRig.SQ(3)): prec 200
+remat entries differing between 300 and 200 bits: 0 of 9360; balls overlap everywhere: True

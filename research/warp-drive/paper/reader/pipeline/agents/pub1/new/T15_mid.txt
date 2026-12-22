@@ -1,0 +1,9 @@
+
+*Used in* [[lem:is-z3]], [[lem:is-gap-z]], [[thm:is-gap]], [[prop:is-count]] and [[cor:is-flat]].
+
+#### The non-real roots {#sec:tab-is-complex}
+
+*Object.* For each row, the root of P_l of positive imaginary part and real part in (2, 3); it lies in the disc of
+centre a + ib and radius 10⁻²¹, and its real part in (a − 10⁻²¹, a + 10⁻²¹). The columns p, q and m hold for it and for
+its conjugate. The column b increases with l, each entry exceeding the one before by more than 2·10⁻²¹.
+

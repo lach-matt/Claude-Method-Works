@@ -1,0 +1,5 @@
+12-11 09:22:33 nodecheck 1A 1S rc 0 cpu_s 0.3 wall 2 VmHWM_MB 66 maxrss_children_MB 82
+12-11 09:22:35 ucheck 1A rc 0 cpu_s 0.3 wall 2 VmHWM_MB 65 maxrss_children_MB 68
+12-11 09:25:15 r1c 2A depth 1 rc 0 cpu_s 37.5 wall 160 VmHWM_MB 260 maxrss_children_MB 260
+12-11 09:30:48 r1c 1S depth 1 rc 0 cpu_s 78.6 wall 332 VmHWM_MB 421 maxrss_children_MB 421
+12-11 09:35:54 r1c 2S depth 1 rc 0 cpu_s 73.5 wall 306 VmHWM_MB 395 maxrss_children_MB 394

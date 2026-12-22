@@ -1,0 +1,12 @@
+[job] start 2026-12-12T17:22:11Z avail 12868 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/scripts/census.py
+L00 element (1, 1): 720 cells, residue cells 0 (gffix 0), agree True, genuine-dropped 0
+L00 element (1, 2): 720 cells, residue cells 640 (gffix 640), agree True, genuine-dropped 0
+L00 element (2, 1): 720 cells, residue cells 576 (gffix 576), agree True, genuine-dropped 0
+L00 element (2, 2): 720 cells, residue cells 704 (gffix 704), agree True, genuine-dropped 0
+G cover (1,1) grid (9, 9, 8): 1296 cells, residue cells 0, batches with residue 0 of 162, residue-free batches 162 of them; agree True genuine-dropped 0
+G cover (1,2) grid (9, 9, 8): 1296 cells, residue cells 1152, batches with residue 144 of 162, residue-free batches [0, 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99, 108, 117, 126, 135, 144, 153]; agree True genuine-dropped 0
+G cover (2,1) grid (9, 9, 8): 1296 cells, residue cells 1152, batches with residue 144 of 162, residue-free batches [0, 1, 2, 3, 4, 5, 6, 7, 8, 81, 82, 83, 84, 85, 86, 87, 88, 89]; agree True genuine-dropped 0
+G cover (2,2) grid (9, 9, 8): 1296 cells, residue cells 1280, batches with residue 160 of 162, residue-free batches [0, 81]; agree True genuine-dropped 0
+census: 0.9 CPU-s
+
+[job] end 2026-12-12T17:22:13Z rc 0 cpu 1.0 s wall 1 s VmHWM(maxrss) 51 MB

@@ -1,0 +1,64 @@
+You are WPE-K, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". Your question decides part of whether case (1, D_A) can be certified, so
+measure carefully and say plainly what you find.
+
+THE PROBLEM. Package E of the proved evaluation chooses the rates of def:tl5-hf-rates (chapters/87-ten-l5.md, md5
+134adfed, about lines 3878-3892) for (𝔅_N, E_o^N, E_i^N). WPE (notes/reports/WPE.md, adopted from its reader's fixed
+copy; review notes/reviews/R-WPE.md) found, in float on the stub inputs:
+- its node program R1 (rates as piecewise-linear functions of τ, solved by a linear program at the nodes) passes at
+  the nodes with almost no slack but fails between them in every case (sup λ 1.049, 1.093, 1.146, 1.176);
+- the reader corrected the cause: R1 puts its knots at the v-nodes but constrains the rates at
+  τ₂ = v_j + κ(u_i + 10), so knots that enter only through interpolation weights are pushed down and a_i becomes a
+  sawtooth; the evaluator's rates in its own reading pass between the nodes on the stub;
+- WPE's remedy R1c fits the rates on the cells of the cover and passes every cell, but costs φ (+6 to 8 % at depth 2)
+  and at (1, D_A) moves ϱ by −0.320 decades and f by −0.195 through the evaluator.
+At (1, D_A) that cost is now what decides the margin: with W-DEC's lowest proved W (notes/reports/W-DEC.md, under
+review), element (2,1)'s margin at the rule row's leaf is 0.49 decades, 0.22 after R-PHI-C's allowance, and below zero
+if WPE's depth-2 rate cost applies in full (FLOAT, evaluator's rates, not measured jointly).
+
+YOUR TASK, in order (work in S/wpek/; S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad).
+1. Read WPE.md (all of it), R-WPE.md, WPE's code S/wpe/ (r1/, m/, r2/, ev/, lib/, NOTES.md) with R-WPE's fix
+   S/rwpe/code_fix/ratetest.py (use the fixed per-cell test throughout), and in chapter 87 def:tl5-hf-rates, the
+   remark after it, rem:tl5-hf-weight (about 3970-3975), def:tl5-wg-domains (κ, κ′ ∈ (0, 1/4]) and wherever φ enters
+   the targets.
+2. A better rate program. Build rates whose admissibility holds between the nodes, not only at them, at less φ cost
+   than R1c. Candidates (try what is admissible; others welcome): knots placed where the program constrains (at the
+   τ-values the constraints read), or constraints imposed at the knots as well; a requirement shown convex (or
+   otherwise controlled) between two constraint points so that the chord suffices, proved in your report; a smoothness
+   or monotonicity condition on a_i that removes the sawtooth. Measure each in float on the stub: λ_max at the nodes,
+   sup λ between the nodes under the four data models R-WPE used (multilinear, log-multilinear, cubic in v, cubic in
+   both), and φ's cost against R1, R1m and R1c at depths 1 and 2.
+3. κ and κ′. The text leaves κ, κ′ ∈ (0, 1/4] free and the evaluator takes 1/100. Measure how the rate test's slack and
+   φ move with κ and κ′, and whether another admissible value helps. If a change of κ would touch other quantities of
+   the closing (any that the evaluator computes with κ), name them and stop at measuring the rates; do not change the
+   other packages.
+4. Through the evaluator, with WPE's patched copy (S/wpe/ev/levelM_wpe.py, run as WPE ran it): for the best candidate
+   in each case, Δf and Δϱ against B0 and against R1c depth 2, and the cost of a 1 % rate margin. Start with (1, D_A),
+   then (2, D_A), then the D* cases if time allows.
+5. The per-cell proof: show that the best candidate passes R-WPE's fixed per-cell test (R2) on the stub's cells at
+   depths 1 and 2 in every case run, and say what WP-D's enclosures must satisfy for it to pass on the proved inputs.
+Keep every new construction behind a switch whose old setting reproduces WPE's figures, give selftests with negative
+controls, and prove any bound you rely on in the report.
+
+Write the report to S/reader/reports/WPE-K.md (summary first, then sections, then "What is left", then files with
+md5s), and keep S/wpek/NOTES.md as you go.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents.
+- S/wpe/, S/rwpe/, S/wdec/, S/rwdec/, S/comb27/, S/slabg/, S/rslabg/, S/portb/, S/bsolv/, S/prodprep/ and every other
+  agent's directory are read only; copy what you need into S/wpek/. Never signal a process you did not start; PIDs
+  650, 673 and 716, and every process of the production run, must never be touched.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM on a pilot; WPE once reached 4.25 GB with an unblocked LP), started only if "free -m" shows more than 4,000 MB
+  available, background commands with an explicit timeout under 100 minutes. Four cores, shared with two long runs and
+  another agent: costs in CPU-seconds.
+- Disk is short (about 3.7 GB free, and the long runs need it): keep your files under 300 MB; delete your own
+  intermediate files when done with them, never anyone else's; do not copy the evaluator's 20 MB dumps, read them in
+  place.
+- Nothing is a result unless proved or rigorously enclosed; floats are labelled FLOAT. State what you checked and how.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when done or genuinely blocked, with: a five-line summary; per case, the best candidate's λ_max at the
+nodes, sup λ between them, φ cost, Δf and Δϱ; the κ finding; costs; the report's path and md5.

@@ -1,0 +1,33 @@
+-- list (expect chunks [25, 26]: 24's hot cells carry no residue)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun2 level 0: 2 written chunks qualify: [25, 26]
+  c00025 cells 32 residue 32 failed 0 hot-residue 8 hot-other 0 cpu 669 s
+  c00026 cells 32 residue 24 failed 8 hot-residue 8 hot-other 8 cpu 1785 s
+  cells 64, original CPU-s 2454
+-- neg: a live worker of this run (a process whose command line is worker.sh R2 0)
+tests/supersede_test.sh: line 13: warning: command substitution: ignored null byte in input
+   fake worker's command line: bash-csleep 6 ; trueworker.sh/tmp/claude- /-home-user-Claude-Method-Works/366 2a96-aefb-52fa-89f4-29a4ab 38dc7/scratchpad/wpgf/srun2 
+refused: worker pid 18517 alive; stop the workers first (touch RUN/STOP and wait, or wpd_run.sh stop)
+-- neg: a wpd.py work process on this run
+refused: wpd.py work pid 18529 alive; stop the workers first (touch RUN/STOP and wait, or wpd_run.sh stop)
+-- neg: chunk 25 claimed
+refused: chunks [25] are claimed
+-- move
+moved 2 chunks to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun2/superseded_gf/L00 (ledger /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun2/superseded_gf/superseded.tsv); they are pending again
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun2/store/L00:
+c00024.npz
+c00024.npz.sha256
+
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun2/superseded_gf/L00:
+c00025.npz
+c00025.npz.sha256
+c00026.npz
+c00026.npz.sha256
+level	chunk	sha256	cells	residue	failed	hot_residue	hot_other	cpu_s
+0	25	e907fe800f4f4993d6980814cf2e687fbe71dfc4046470d29089197dace07165	32	32	0	8	0	669.0
+0	26	03ad24ccd6344ab4229a03c75da95347619efc7ca6e484edaf634195f458da40	32	24	8	8	8	1785.1
+e907fe800f4f4993d6980814cf2e687fbe71dfc4046470d29089197dace07165	03ad24ccd6344ab4229a03c75da95347619efc7ca6e484edaf634195f458da40
+e907fe800f4f4993d6980814cf2e687fbe71dfc4046470d29089197dace07165	03ad24ccd6344ab4229a03c75da95347619efc7ca6e484edaf634195f458da40
+-- list again (expect none)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun2 level 0: 0 written chunks qualify: []
+
+[run.sh] rc 0 cpu 2.4 s wall 3 s maxrss 51 MB

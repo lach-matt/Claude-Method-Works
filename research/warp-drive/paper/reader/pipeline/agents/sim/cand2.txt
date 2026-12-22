@@ -1,0 +1,58 @@
+[[lem:iii-k-2-3]], with which that proof obtains [[eq:iii-j2-4-1]], and let d_* be the largest of the orders of the
+smallness conditions named in the proof of [[lem:iii-j2-2-3]], for the fixed seminorms of [[lem:uc-small-orders]] (d)
+in (b) and for those of [[rem:uc-small-reading]] in (c). Then:
+(b) for the fixed seminorms of [[lem:uc-small-orders]] (d), d_NM ≤ D_♭ + D_* + 1,038,326,399,999,940 =
+26,192,562,436,216,086,593,489,752,012,524,648,819,225,884,778,644, so d_NM < 2.6193·10⁴⁹, and N_NM = 21d_NM + 6 ≤
+550,043,811,160,537,818,463,284,792,263,017,625,203,743,580,351,530 < 5.5005·10⁵⁰;
+(c) for those of [[rem:uc-small-reading]], d_NM ≤ D_♭ + D′_* + 1,038,326,399,999,940 =
+52,385,124,872,431,314,948,189,146,848,603,890,726,471,509,831,693 < 5.2386·10⁴⁹, and N_NM < 1.10009·10⁵¹;
+*(e)* The orders of (a)–(c) are at most 2R_base + 16 = 2,871,940,942,598,941,194,134, which is less than T_12. Those of
+(d) are at most ρ + 14 < T_12 + 14. A read at a reference point (0, p⃗_b) with b ≠ b₀ occurs only at a level, where
+ρ ≤ C_lev − 11 + I_lev: Step 4′ is a step of [[thm:iii-i14-3-1]], at b₀, and at a rotating b [[prop:iii-i15-2-5]] has no
+Step 4′, its rotation coordinates being the A_b read at the levels. So ρ + R_base + 16 ≤ C_lev + I_lev + R_base + 5 <
+T_12 + 14, as X_12 = 51,246,486,662,857,739,996,772 exceeds R_base. The conventions "h small" of [[sec:iii-i7-1]] and
+[[sec:iii-i8-1]] and "q small" of [[sec:iii-i14-1]] fix one order for all their uses, the largest of the orders that
+those uses ask, each of which is a condition of (a)–(d). So every order is at most D_*, and so is their largest, d_*. The
+order m of the proof of [[lem:iii-k-2-3]] is the largest regularity ρ of the seminorms in which the proof of
+[[lem:iii-j2-2-3]] asks R_j → 0, and those conditions have the orders ρ + 14 by (d); so m + 14 ≤ d_*. The integer:
+the logarithmic orders that the level steps produce, which this paper bounds only by k̄(λ) ([[rem:cs-sharpness]]). The
+bound for d_NM rests besides on the orders of the smallness conditions, which [[lem:uc-small-orders]] bounds for the
+fixed seminorms of its (d) and [[rem:uc-small-reading]] for the larger ones that [[sec:iii-i8-1]] describes
+([[prop:uc-d-small]]).
+of [[lem:uc-phi-loss]]); and at ℐ⁺ through [[cor:iii-i-4-2]] for Φ(U) ([[thm:iii-j-2-4]]), which asks the order 3 of
+h + h_rem(q) + h_tot(p⃗), and through [[cor:iii-c-5-3]] for Ψ(U) ([[lem:iii-k-2-2]] (c)), read at its order 5.
+A *base* is [[prop:iii-i8-4-1]], with its forward solution, at a level α′ ∈ (2, 3) that it reaches from its α_0 by one
+level step without transition face round, for a background of K⁺-order at least a♭_K: the base of Step 1 of the proof of
+[[thm:iii-i14-3-1]] at α_1, that of the proof of [[thm:iii-i11-4-1]] at the α′ of [[def:cs-choices]] (f), and that of
+the proof of [[lem:iii-i11-3-3]], whose admissible α′ we take in (2, 2 + ε_g − 2ε), as that proof allows. By
+[[lem:cs-iterations]] (b), with the count of Step 1 in the proof of [[lem:cs-rest]], a base with all its rounds, steps and
+windows charged is charged at most R_base along every chain.
+‖w − w′‖_j ≤ C_j‖β − β′‖_(j+5), with C_j depending on a bound for ‖q′‖_(𝒬^(j+5)), as h_(b,rem)(q) is linear in q and
+smooth in b and h_tot(p⃗) is smooth in p⃗, and
+(A_β − A_β′)u, at a rotating b also through (L_(b₀) − L_b)u, whose coefficients are O(|b − b₀|), and is needed at the
+order ρ + 2, ρ the regularity of the seminorm. By the induction in the proof of
+‖h‖ + |p⃗| of the direct bounds is such a bound, |p⃗| ≤ ‖β‖_0, its component |b − b₀| being also made small by the
+choice of ℬ_*; R_q and Δ_q are bounded by C‖q‖ in this way ([[lem:iii-i14-2-3]], [[lem:iii-i14-2-4]]), q being a
+the index sets. At the computational point [[thm:uc-integer]] evaluates every number of steps and every such count, and
+[[lem:uc-small-orders]] and [[prop:uc-d-small]] the orders at which the proof of [[thm:iii-k-3-2]] asks U small: d_acc
+and d_NM are at most an integer below 1.57157 × 10⁵⁰, and N_NM at most one below 3.30029 × 10⁵¹.
+through the charge max(2, d_BG). For d_NM, and so for N_NM, the losses of [[lem:iii-k-2-2]] and [[prop:iii-j2-4-3]] are
+at most 62N_Λ + 10 < 1.04·10¹⁵ ([[lem:uc-phi-loss]], [[lem:uc-lambda]]), that of [[lem:iii-k-2-3]] satisfies
+[[eq:ec-upper]] in the form of [[lem:uc-dr]], [[lem:uc-small-orders]] bounds the orders at which these results ask U
+small, and [[prop:uc-d-small]] bounds d_NM ([[thm:uc-integer]]). Given ε_K, the explicit part
+[[thm:ii-g-2-1]] is applied in the proof of [[thm:iii-k-3-2]] with N_NM = 21d_NM + 6, where d_NM is the largest of
+the d's of [[lem:iii-k-2-2]], [[lem:iii-k-2-3]] and [[prop:iii-j2-4-3]], as [[prop:uc-d-small]] fixes them. Each of these
+is at least the loss of the estimate of its result, that of [[lem:iii-k-2-3]], a construction, accounted by
+[[def:ec-accounted-loss]] and the other two as their proofs fix them, and at least the orders at which its proof asks U
+small; for [[lem:iii-k-2-3]] these include the order d′_0 ≥ d_* + D + d_Φ of its proof, with d_* of [[lem:iii-j2-2-3]],
+D the d of [[thm:iii-j2-4-1]] and d_Φ the loss of U ↦ Φ(U). As (iii) of [[thm:ii-g-2-1]] asks [[eq:ii-g-2-4]] of the
+right inverse of [[lem:iii-k-2-3]], whose loss is that of [[eq:iii-j2-4-2]], d_NM ≥ d_acc ([[thm:loss-d]]).
+[[def:ec-accounted-loss]], and d_NM the loss with which the proof of [[thm:iii-k-3-2]] applies the Nash–Moser theorem
+[[thm:ii-g-2-1]]: the largest of the d's of [[lem:iii-k-2-2]], [[lem:iii-k-2-3]] and [[prop:iii-j2-4-3]] that
+[[prop:uc-d-small]] fixes, each at least the loss of its estimate, that of [[lem:iii-k-2-3]] accounted by
+[[def:ec-accounted-loss]], and the orders at which its proof asks U small. Then [[thm:iii-j2-4-1]] and [[thm:iii-j2-4-2]]
+hold with d = d_acc, [[thm:ii-g-2-1]] is applied at the regularity N_NM = 21d_NM + 6, d_NM ≥ d_acc, and:
+products ([[def:uc-choice]], [[def:cs-choices]]), d_acc and d_NM, the latter the d of [[thm:iii-k-3-2]], which is at
+least the orders at which its lemmas ask U small ([[prop:uc-d-small]]), are at most an integer below 1.57157 × 10⁵⁰,
+and N_NM at most one below 3.30029 × 10⁵¹ ([[thm:uc-integer]]). That parameter point lies outside the set on which
+[[thm:settling]]

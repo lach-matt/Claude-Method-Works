@@ -1,0 +1,4 @@
+(a) leaf-wise estimate on the shell between two common leaves
+  w=0.2      ratio ||d sigma||/||d H|| = 0.10000   boundary leaves moved by 0.0e+00   perturbed leaves stay in D: True   sup|d sigma|/eps = 0.2166
+  w=0.05     ratio ||d sigma||/||d H|| = 0.09999   boundary leaves moved by 0.0e+00   perturbed leaves stay in D: True   sup|d sigma|/eps = 0.2166
+  w=0.0125   ratio ||d sigma||/||d H|| = 0.09999   boundary leaves moved by 0.0e+00   perturbed leaves stay in D: True   sup|d sigma|/eps = 0.2166

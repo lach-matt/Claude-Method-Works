@@ -1,0 +1,1 @@
+s1A element (1,2): N = (106, 106, 64), rho = (1.3, 1.3, 1.6), M = 2.742e+05; sup_box max_ab |f_ab| <= 3.817e-02; times {'fields': 45.4, 'residual_nodes': 118.2, 'transform': 28.6, 'polyellipse': 20.4, 'bounds': 154.2}

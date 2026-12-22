@@ -1,0 +1,17 @@
+You are WPP, the builder of the products of level four: SCOPE-R §1.1 rows P1–P4 (and the parts of work package G that SLAB-G did not build), in Ball arithmetic with letters and k₁'s through the provider interface. Your directory is S/wpp/.
+
+READ FIRST: notes/reports/SCOPE-R.md §1.1 rows P1–P4, M1–M4, A1, §2.1 (rows ℵ2 and what round 27 changed), §3, §5 row G; notes/reports/PORT-B.md (item ℵ2: the counts by kind in Ball, S/portb/aleph.py, selftested by the evaluator's add-up assertion); notes/reports/SLAB-G.md (§1 lists exactly which factors and integrals it already forms: S_F, S_M, 𝔯, ε, ε_M on τ-slabs with options per slab, and §6 what it leaves for the proved letters) with R-SLAB-G's fixes (S/rslabg/code_fix/); S/rig4l2/k3b.py (𝔠^♮ in Ball); the evaluator S/comb27/levelM_dz.py (its cg, cg2 and P27 blocks) and COMB27's records; notes/reports/COMB27.md.
+
+BUILD outward enclosures of:
+- P1 the counts 𝔠^♮, 𝔠^D, 𝔠^(D,7), 𝔮_(jj′), 𝔤_N (eq:tl5-hfs-cn; lem:tl5-hfd-words) — exact where they are integers or rationals;
+- P2 the counts by kind (eq:tl5-hfaleph-counts): reuse PORT-B's, do not rebuild;
+- P3 𝔨_A = 2k₁^μ + 2, 𝔨_B, 𝔰_P⁰, 𝔰_P′, 𝔓, 𝔓′ (lem:tl5-hfaleph-kinds and its sources), with the k₁'s and letters from the provider (WPF builds the k₁'s in parallel in S/wpf/; agree with its names by reading its NOTES.md if it exists, otherwise define yours and say so);
+- P4 𝔎^ℵ, C_P′, 𝔎′, 𝔎, 𝔎^D_ϱ, 𝔎^D₀, 𝔑^M and C_P^v (eq:tl5-hfaleph-kd and the chain to def:tl5-hfaleph-constants);
+- any factor of M1–M4 that SLAB-G takes from its provider rather than forming (𝔛^Λ_(1,t), 𝔛^Ω_(2,t) and the 𝔜's): check SLAB-G §1 and integrals.py, and build only what is missing, as provider-compatible point functions.
+Transcribe each from the CURRENT chapter symbol by symbol with line numbers, following the "unchanged" lists and the what-remarks through Ω, Λ and ℵ to the forms thm:tl5-hfaleph4 uses.
+
+VALIDATE in all four cases at COMB27's choice against the evaluator (its cg, cg2, P27 blocks and the product suprema), quantity by quantity, signed and sized, every difference attributed to the text or to the evaluator.
+
+SELFTESTS with negative controls; COSTS per case for the proved run.
+
+Report name: WPP.

@@ -1,0 +1,4 @@
+2026-12-11T23:16:50Z start (11760 MB available): python3 wpd.py validate pilot/s2
+2A cell [[-0.125, 0.0], [-0.25, -0.125], [0.875, 1.0]] level 0: containment PASS (k3 upper 17245.38 >= L 8614.12: True); widths: k3 upper / k3 at p (upp) = 1.9699; letters upper / upp: {'L1': 1.474, 'L2': 2.745, 'L3': 2.272, 'LR0': 3.324, 'LR1': 1.425, 'LR2': 2.468, 'LR3': 2.129, 'H0': 1.314, 'H1': 2.549, 'H2': 1.964}; negative control (low x 0.999): k3 8601.84 < L: True
+validate: 1 cells checked, 0 problems
+2026-12-11T23:16:51Z end rc=0

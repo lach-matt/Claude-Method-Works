@@ -1,0 +1,17 @@
+(1) edge values and transverse jets (orders 0-4) of q reproduced exactly at both scales, both generators
+(2) scale delta_e = 4: of 32258 grid values, 7178 nonzero, all in B_new (corner box included)
+(3) NEGATIVE CONTROL, corner box left out: 2117 grid points of F with q_hat != 0 outside B_old and outside the tube, 1127 of them with q_hat < 0
+    e.g. q_hat(3, 1) = 1: (0, 1) and (3, 0) are not in K, and |v - u| = 2 > 3/4
+(4) q_hat o gamma = 1 identically for t in (1/2, 2): the transition of xi on [3/4, 1] adds nothing
+    NEGATIVE CONTROL: q(8, 6) = -1, and q = -1 on gamma beyond (8, 6): a negative density in F off the tube
+(5) with the corner box in B_A, xi = 1 along gamma([0, 6]); beyond it q_hat = 0, so q = q(2, 0) = 0 on gamma
+(6) NEGATIVE CONTROL: at the scale delta_e = 4 the segment {0} x [0, 8] of B_A cap N_o leaves the crossing set at v = 1: no xi equal to 1 near B_A has its support on N in the crossing sets
+    eta_A = 1/4: the segments of length 2 eta_A = 1/2 from K' cap S_c lie in the crossing sets
+    scale eta_A: 101 nonzero grid values of q_hat, all in B_new(eta_A)
+    NEGATIVE CONTROL: q_hat(-1/7, -1/7) = 1 != 0, a point of the corner box not in B_old(eta_A)
+    scale eta_A: q_hat = 0 along gamma, so the row is homogeneous there and q = 0 along gamma
+ALL OK
+
+real	0m34.005s
+user	0m33.283s
+sys	0m0.101s

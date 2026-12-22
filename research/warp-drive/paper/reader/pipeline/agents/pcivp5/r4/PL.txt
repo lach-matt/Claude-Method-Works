@@ -1,0 +1,86 @@
+### Placement
+
+Each item names the place, the old text and the new text. Old and new texts are given as lines of the chapter sources at
+the current head, each preceded by a line ending "Old:" or "New:"; every old text occurs there exactly once, as whole
+lines, and line numbers serve only to find the place. Block A1 cites [[lem:class-leaf-states]], the definitions before
+it, and Steps 1–7 of the proof of [[lem:class-leaf-differences]], all in [[sec:class-planar-shear]] at the current head.
+
+*1. Block A1, [[ch:class-system]].* The text of Block A1 from the statement of [[lem:class-leaf-tame]] through the end
+of its proof (without the heading "Block A1" and its first paragraph) is inserted in [[sec:class-planar-shear]]
+immediately before the heading "### Cauchy stability with the dusts at the axes {#sec:class-axes-stability}" (line
+1909), that is after [[lem:class-leaf-reference]] and its proof, with one blank line before and after. It defines
+lem:class-leaf-tame and eq:class-leaf-tame.
+
+*2. Block A2, [[ch:class-system]].* The text of Block A2 from its paragraph beginning "Kato's iteration also solves"
+(without the heading "Block A2" and its first paragraph) through the end of [[rem:class-kato-memory]] is inserted in
+[[sec:class-kato]] after [[rem:class-kato-model]], whose last line is "proof uses these observations." (line 876), and
+before the heading "### Cauchy stability off the axes {#sec:class-off-axes}" (line 878), with one blank line before and
+after. It defines eq:class-trace, lem:class-mixed-product, lem:class-kato-history, thm:class-kato-memory and
+rem:class-kato-memory.
+
+*3. Block B, [[ch:localised-data]].* The section of Block B, from its heading "### Further dust families at the axes
+{#sec:loc-t5}" through the end of [[rem:loc-t5-scope]] (without the line "### Block B. …" and its paragraph), is
+inserted immediately after the last line of [[sec:loc-axis]], which ends [[rem:loc-axis-scope]] with the line "are only
+bounded, or measures, are not covered ([[rem:loc-cone-scope]] (iii))." (line 3256), and before the heading "###
+Developments of data of any size through the axes {#sec:civp-axes}" (line 3258), with one blank line before and one
+after. It rests on [[sec:loc-axis]] only and is cited by no other section except through items 4 and 5. Its heading is
+of the level of [[sec:loc-axis]] and its five subsections of the level below. It defines sec:loc-t5,
+sec:loc-t5-families, def:loc-t5-family, lem:loc-t5-dichotomy, lem:loc-t5-tubes, lem:loc-t5-jets, sec:loc-t5-times,
+eq:loc-t5-times, lem:loc-t5-times, lem:loc-t5-faces, sec:loc-t5-system, lem:loc-t5-forcing, lem:loc-t5-residual,
+lem:loc-t5-existence, sec:loc-t5-dependence, lem:loc-t5-energy, lem:loc-t5-past, lem:loc-t5-constraints,
+sec:loc-t5-theorem, prop:loc-t5-grazing, lem:loc-t5-uniqueness, thm:loc-t5, prop:loc-t5-cut and rem:loc-t5-scope, none
+of which is defined elsewhere. The notion of class solution it uses with further families is defined in
+[[thm:loc-t5]] from that of [[def:loc-axis-data]]; the broader notion of [[sec:civp-axes]] is not needed.
+
+*4. [[ch:localised-data]], the paragraph after [[prop:loc-cones]], line 738.* Only this line, the last line before the
+sentence beginning "No development is asserted", is replaced, so that the item composes with placements that rewrite
+that sentence on the lines after it. Old:
+
+[[rem:civp-axes-scope]]). No development is asserted for data of finite regularity or for densities that are not smooth,
+
+New:
+
+[[rem:civp-axes-scope]]). Near the background's, further null dusts, of phases that are not functions of u or of v, may
+be added to the cone data through the axes, any number of them, when at the points where a cone meets an axis each
+carries density only where it crosses that cone and none near the circles in which the corner sphere meets the axes; the
+development on the whole rectangle is then smooth, with an estimate, and unique in the gauge among nearby solutions
+([[thm:loc-t5]]). A family that carries density where it is tangent to a cone along an axis generator is not
+treated, the construction not applying there ([[prop:loc-t5-grazing]]); such data are developed on regions that avoid
+that axis near those points ([[prop:loc-t5-cut]]). No development is asserted for data of finite regularity or for
+densities that are not smooth,
+
+*5. [[ch:localised-data]], [[rem:loc-axis-scope]] (ii), lines 3254–3255.* The remark records that further families are
+not treated in [[sec:loc-axis]]; a pointer to [[sec:loc-t5]] is added. Old:
+
+while ζ_A must vanish near the points where the cones meet the axes. Neither case is treated here, nor are further
+families whose densities avoid the axes. (iii) *Regularity.* The data are smooth and small in C^(m_1); densities that
+
+New:
+
+while ζ_A must vanish near the points where the cones meet the axes. Neither case is treated here, nor are further
+families whose densities avoid the axes; [[sec:loc-t5]] treats them, with a closure time for each further family and
+an evolution time bent near the axes, when each carries density only where it crosses a cone and none near the circles
+in which the corner sphere meets the axes ([[thm:loc-t5]]), and shows that this construction does not apply to a
+family with density where it is tangent to a cone at an axis, except possibly in a case it does not analyse
+([[prop:loc-t5-grazing]]). (iii) *Regularity.* The data are smooth and small in C^(m_1); densities that
+
+*6. [[ch:class-system]], [[rem:class-scope]], its last two lines (lines 2215–2216).* Old:
+
+polarisation of the waves for a non-radial family, and the limits that carry massless Vlasov matter are taken up in
+[[ch:vlasov]].
+
+New:
+
+polarisation of the waves for a non-radial family, and the limits that carry massless Vlasov matter are taken up in
+[[ch:vlasov]]. For the characteristic problem the same alternative at an axis, a gradient that is a multiple of dv
+or of du, decides whether a further family crosses a cone along its axis generator or is tangent to it
+([[lem:loc-t5-dichotomy]]).
+
+*7. Unchanged.* [[ch:theorems]], the opening of [[ch:localised-data]] and [[ch:scope]] speak of the characteristic
+problem with the two adapted families only, and stay true; the sentence of [[ch:scope]] on further families with
+densities vanishing near the axes (line 183) concerns the Cauchy problem of [[thm:class-stability]] and is unchanged. No
+statement of this file depends on the null-shells section or on the Tier 4 section.
+
+*8. Appendix A and the references.* No new entry. The proofs use [[thm:std-sy-extension]], [[thm:std-gn-moser]],
+[[cor:std-moser-product]], [[thm:std-bh-embedding]] and [[thm:std-bh17-embedding]], already stated in
+[[app:standard-results]], and the proof of [[lem:class-leaf-differences]], which uses no other.

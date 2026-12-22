@@ -1,0 +1,2 @@
+strict inequality if |h| < κ_m/2. A solution obtained on D^κ in this way is put into the double-null gauge by
+[[thm:tl5-dn]] when the hypotheses of that theorem hold.

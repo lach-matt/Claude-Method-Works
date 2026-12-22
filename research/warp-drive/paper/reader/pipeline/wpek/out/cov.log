@@ -1,0 +1,9 @@
+1A cand_1A_VL4~kc.npz x1.01 target 1.000000: leaves 15541 (cells made 20465), max lam 1.151452, 9 above target | depths [36, 1697, 4077, 6918, 2609, 204] | Phi 9.1699 + 9.6211 = 18.7910 | cpu 29.7 VmHWM 122
+1A cand_1A_VL4~kc.npz x1.01 target 1.000000: leaves 15555 (cells made 20493), max lam 1.000000, 0 above target | depths [27, 1710, 4087, 6918, 2609, 204] | Phi 9.1699 + 9.6211 = 18.7910 | cpu 31.3 VmHWM 122
+1A cand_1A_VL4~kc.npz x1.005 target 1.000000: leaves 19650 (cells made 25958), max lam 1.000000, 0 above target | depths [26, 1602, 3838, 9150, 4426, 608] | Phi 9.1245 + 9.5735 = 18.6980 | cpu 38.9 VmHWM 127
+1A cand_1A_VL4~kc.npz x1.02 target 1.000000: leaves 10746 (cells made 14071), max lam 0.999990, 0 above target | depths [30, 1968, 3831, 4309, 608] | Phi 9.2607 + 9.7164 = 18.9770 | cpu 22.3 VmHWM 116
+1A cand_1A_VL4~kc.npz x1 target 1.000000: leaves 26713 (cells made 35386), max lam 1.000000, 0 above target | depths [25, 1514, 3171, 12131, 8604, 964, 304] | Phi 9.0791 + 9.5258 = 18.6049 | cpu 54.4 VmHWM 136
+1A cand_1A_VL4~kc.npz x1.002 target 1.000000: leaves 23411 (cells made 30977), max lam 1.000000, 0 above target | depths [25, 1553, 3393, 11235, 6332, 829, 44] | Phi 9.0972 + 9.5449 = 18.6421 | cpu 47.4 VmHWM 131
+2A cand_2A_VL4~kc.npz x1 target 1.000000: leaves 23324 (cells made 30864), max lam 0.999998, 0 above target | depths [25, 1606, 3297, 10449, 7927, 20] | Phi 7.2823 + 8.1362 = 15.4185 | cpu 43.4 VmHWM 131
+1S cand_1S_V~kc.npz x1 target 1.000000: leaves 50239 (cells made 66545), max lam 1.000000, 0 above target | depths [31, 3488, 4086, 13763, 20428, 3343, 2179, 1534, 935, 452] | Phi 19.7762 + 16.8355 = 36.6118 | cpu 89.6 VmHWM 184
+2S cand_2S_V~kc.npz x1 target 1.000000: leaves 46437 (cells made 61476), max lam 0.999999, 0 above target | depths [28, 3310, 4997, 13697, 17005, 7400] | Phi 13.3119 + 13.2270 = 26.5389 | cpu 79.3 VmHWM 177

@@ -1,0 +1,22 @@
+start Sun Dec 13 06:02:14 UTC 2026 avail 9585MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpdn1/repro/code/dev_selftest.py
+PASS amp = 0, seed limit vs B1: max |R - seed| over 21 rows = 1.02e-64 < 1e-55
+PASS amp = 0, seed limit vs B1: max |Ru - seed| over 21 rows = 1.83e-67 < 1e-55
+PASS amp = 0, seed limit vs B1: max |Wu - seed| over 21 rows = 2.71e-68 < 1e-55
+PASS amp = 0, seed limit vs B1: max |rho - seed| over 21 rows = 1.83e-67 < 1e-55
+PASS amp = 0, seed limit vs B1: max |bu - seed| over 21 rows = 7.34e-78 < 1e-55
+PASS amp = 0, seed limit vs B1: max |E3 - seed| over 21 rows = 4.93e-77 < 1e-55
+PASS amp = 0, seed limit vs B1: max |E1 - seed| over 21 rows = 1.23e-77 < 1e-55
+PASS amp = 0, seed limit vs B1: max |rform - seed| over 21 rows = 5.34e-78 < 1e-55
+PASS (control detected) control (b): B1 at v + 1e-10 agrees with the development (R) to 1e-55
+PASS amp = 1 (seed 1, x = 0.3, v <= 1.5): max |rho-Ru| over rows and x-jet orders = 3.50e-65 < 1e-60
+PASS amp = 1 (seed 1, x = 0.3, v <= 1.5): max |E3| over rows and x-jet orders = 2.21e-75 < 1e-60
+PASS amp = 1 (seed 1, x = 0.3, v <= 1.5): max |E1| over rows and x-jet orders = 3.56e-76 < 1e-60
+PASS amp = 1 (seed 1, x = 0.3, v <= 1.5): max |rform| over rows and x-jet orders = 1.26e-76 < 1e-60
+PASS (control detected) control (c): rho = R_u with g1_u scaled by 1 + 1e-30 (to 1e-60)
+PASS E3 on the stored step inputs = 0 (max coeff 2.97e-75 < 1e-60)
+PASS (control detected) control (a): E3 with beta scaled by 1 + 1e-30 vanishes to 1e-60 (got 1.50e-31)
+cpu 14.5 s
+SELFTEST PASS
+rusage: exit 0 cpu_user 16.5 s cpu_sys 0.1 s maxrss 75 MB wall 131.8 s
+exit 0
+end Sun Dec 13 06:04:26 UTC 2026 wall 132 s

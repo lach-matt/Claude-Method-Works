@@ -1,0 +1,29 @@
+R^(-1) (linear, order 1/lam), traceless waves:
+  all zero: True
+
+Bilinear (mixed) lambda^0 part of Ric^H, generic diagonal waves:
+   u v : -(ap0*bp0 + ap1*bp1 + ap2*bp2)/4
+   y1 y1 : -(2*ap0*bp0 - ap0*bp1 - ap0*bp2 - ap1*bp0 - ap2*bp0)/(4*s)
+   y2 y2 : (ap0*bp1 + ap1*bp0 - 2*ap1*bp1 + ap1*bp2 + ap2*bp1)/(4*s)
+   y3 y3 : (ap0*bp2 + ap1*bp2 + ap2*bp0 + ap2*bp1 - 2*ap2*bp2)/(4*s)
+
+Control, Isaacson mean of the vv component: computed -al0**2/8 - al1**2/8 - al2**2/8 - alt0**2/8 - alt1**2/8 - alt2**2/8  expected -al0**2/8 - al1**2/8 - al2**2/8 - alt0**2/8 - alt1**2/8 - alt2**2/8  equal: True
+Control, other components of the in-in mean all zero: True
+Cross-check eq:two-dust-trace-mixed (q = 0), traceless waves: trace of mixed part minus g0^(uv) F1F2 <W_in,W_out> = 0
+
+Mixed part of R^(0) for the waves of eq:waves (both families), with q = 0:
+   u v : -A1*A2*(-c2**2*sin(theta1 + theta2) + 2*c2**2*cos(theta1 - theta2) + c2*sin(theta1 + theta2) - 4*c2*cos(theta1)*cos(theta2) + 2*cos(theta1)*cos(theta2))/12
+   y1 y1 : -A1*A2*(2*c2**2*sin(theta1 + pi/4)*sin(theta2 + pi/4) - sqrt(2)*c2*sin(theta1 + pi/4)*cos(theta2) - sqrt(2)*c2*sin(theta2 + pi/4)*cos(theta1) + cos(theta1)*cos(theta2))/(9*s)
+   y2 y2 : -A1*A2*(-2*c2*sin(theta1) + c2*cos(theta1) - cos(theta1))*(-2*c2*sin(theta2) + c2*cos(theta2) - cos(theta2))/(9*s)
+   y3 y3 : -A1*A2*(-c2*sin(theta1) + 2*c2*cos(theta1) - 2*cos(theta1))*(-c2*sin(theta2) + 2*c2*cos(theta2) - 2*cos(theta2))/(9*s)
+   value at a sample point u v -0.073232906
+   value at a sample point y1 y1 -0.017656345
+   value at a sample point y2 y2 -0.087038616
+   value at a sample point y3 y3 -0.18823666
+RESULT: mixed part nonzero: True
+
+Torus-polarised pair, mixed part of R^(0) with q = 0:
+   u v : -2*eta*xi*sin(theta1)*sin(theta2)
+   y2 y2 : -4*eta*xi*sin(theta1)*sin(theta2)/s
+   y3 y3 : -4*eta*xi*sin(theta1)*sin(theta2)/s
+expected from the exact torus metric (D = 0 there, its lam^2 term torus-only): uv component -2 xi eta sin th1 sin th2 (s = 1)

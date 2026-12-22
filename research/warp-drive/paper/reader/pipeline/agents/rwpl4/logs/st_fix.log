@@ -1,0 +1,69 @@
+start 2026-12-12T07:42:18Z avail 11356 MB: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpl4/code_fix/wpdp/wpd.py selftest
+  PASS record roundtrip and checksum
+  PASS negative control: a flipped byte fails the checksum
+  PASS negative control: a file without its .sha256 is not complete
+  PASS children tile the parent on the 2^-24 grid
+  PASS R-WP-D: children are the product of contiguous halves of the parent
+  PASS R-WP-D: negative control: a duplicated cell (volume kept equal or not) fails the product test
+  PASS an odd grid width still bisects on the grid
+  PASS negative control: a one-grid-step cell refuses to bisect
+  PASS seed 1: level 0 tiles [-1.000000, 1.000000] x [-1, 1]^2 on the grid, no cell straddles x = 0
+  PASS R-WP-D: seed 1: level 0 is the product of contiguous chains over [t0, t1] x [-1, 1]^2
+  PASS R-WP-D: 1A: every one of 1910 points in D^kappa lies in a may cell; the upper-right-corner mutant misses 292
+  PASS R-WP-D: 1S: every one of 3801 points in D^kappa lies in a may cell; the upper-right-corner mutant misses 238
+  PASS seed 1: D^kappa(D_A) cells are D^kappa(D*) cells (2048 of 4096; 4096)
+  PASS seed 2: level 0 tiles [-1.000000, 1.000000] x [-1, 1]^2 on the grid, no cell straddles x = 0
+  PASS R-WP-D: seed 2: level 0 is the product of contiguous chains over [t0, t1] x [-1, 1]^2
+  PASS R-WP-D: 2A: every one of 1877 points in D^kappa lies in a may cell; the upper-right-corner mutant misses 277
+  PASS R-WP-D: 2S: every one of 3795 points in D^kappa lies in a may cell; the upper-right-corner mutant misses 254
+  PASS seed 2: D^kappa(D_A) cells are D^kappa(D*) cells (2048 of 4096; 4096)
+  PASS the cell at RIG-LIE2's point of L for 1A surely meets D^kappa
+  PASS the cell at RIG-LIE2's point of L for 1S surely meets D^kappa
+  PASS negative control: a cell at t = 0.99 misses D^kappa(D_A)
+  PASS k3 from the record equals k3b.k3 bitwise
+  PASS spot check (R-WP-D label): raising Lambda^R_1 by half lowers k3 at none of six points; monotonicity is k3b's construction
+  PASS sensitivity (R-WP-D label, not a control of monotonicity): halving H'_0 lowers k3 somewhere
+  PASS children intersected with the parent pass verify (4 raw values above the parent clipped)
+  PASS negative control: children NOT intersected with the parent fail verify (2 chunks)
+  PASS negative control: a damaged chunk fails verify
+  PASS k3at at the case constants reproduces k3b on the leaves (1585.85)
+  PASS addq: a further per-cell quantity written beside every chunk passes verify
+  PASS negative control: an extra no longer bound to its (rewritten) chunk fails verify
+  PASS validate: stored letters contain a point's lower letters
+  PASS negative control: lower letters above the stored upper ends fail validate
+  PASS refine takes the hot leaves of level 1, the only level with leaves here (R-WP-D label): 64 children, all of level-1 parents
+  PASS negative control: under the threshold rule the same leaves are not hot (DONE, no level 2)
+  PASS letters6: the word tree of the order-six targets is suffix-closed (157 R words |w| = 4, 157 words |w| = 3)
+  PASS letters6 only4: the words normed are every column of the two new real-word matrices on both chart sides (195 and 195 labels); negative control: the words of full length alone miss 38 and 38 of them (K12, K34 shorten words)
+  PASS letters6: the matrix form of the real-word bound of P (|B| = 3) is >= the term-by-term sum and within 1e-11
+  PASS negative control: dropping the largest term of the maximal real word lowers the P bound
+  PASS letters6: the matrix form of the real-word bound of R (|B| = 4) is >= the term-by-term sum and within 1e-11
+  PASS negative control: dropping the largest term of the maximal real word lowers the R bound
+  PASS enable: Lambda_4 switched on in a written run (levels [0]); negative control: a level list without 0 is refused
+  PASS negative control: enabling Lambda_4 twice is refused
+  PASS next: with the letters not DONE and no letters job claimable, when = 'done' (enable's default) gives 'WAIT'; negative control: when = 'idle' gives 'L4 0 0'
+  PASS next: with the letters DONE it gives "L4 0 0" first, and WAITs (not "L4 1 c") while level 1's parents have no record ('L4 0 0', 'WAIT')
+  PASS l4: level 0 computed, level 1 takes its parent's values (child cap parent with +inf raw ends), L4 = max(L3, L4x) (['L4 1 0', 'L4 1 1'])
+  PASS verify: every Lambda_4 record complete, bound and consistent (['Lambda_4 records (levels computed: [0]): 3 complete and consistent, 0 pending; MOCK values'])
+  PASS next: DONE once the letters, G^rho and every Lambda_4 record are written
+  PASS negative control: one Lambda_4 record missing -> not DONE, that chunk is handed out again ('L4 1 1')
+  PASS negative controls: a record not intersected with its parent, one with L4 below max(L3, L4x), and one whose letters chunk was rewritten each fail verify
+  PASS negative control: records taken from the parents where the run says "computed" fail verify (they pass under levels [0])
+  PASS R-WP-L4: with DONE.json present a pending Lambda_4 record is a problem for verify (1); negative controls: without DONE.json it is not (0), and with every record written verify passes (0)
+  PASS R-WP-L4: enable records letters6.py's md5 (82e9bb8c5ded60f7282f8f649915e53c) and verify holds each computed record to it; negative control: a record naming another md5 fails
+  PASS mu_up: the binary64 mu is at or above the decimal (1e-6 -> next float up, 1e-5 unchanged); negative control: binary64 1e-6 is below 10^-6
+  PASS cf: three one-batch slices resume one checkpoint and write one record at mu_up(1e-6), kmax 4 (['CF 2 1', 'CF 2 1', 'CF 2 1'])
+  PASS next: DONE once the C_f record is written
+  PASS the CF gate: when 'done' (and a record without the field) only once the letters are DONE; negative control: 'idle' also before ([False, True, True, True])
+  PASS negative controls: a C_f record at binary64 1e-6 (below the case mu) and one with kmax 3 each fail (mu 1e-06 is not at or above the case mu 1e-6; kmax 3, the run wants 4)
+  PASS R-WP-L4: a C_f record at mu 1e-7 in a 1S run whose cf mu was overridden to 1e-7 fails check_cf (mu 1.0000000000000001e-07 is below the case mu 1e-6 of k3b.CASES), and enable refuses that override; negative control: a record at 1e-5, above the case mu (a bound, looser), passes
+  PASS cf: a G^Phi that phic returns as NaN is recorded as +inf (Gw_2 = inf, finite = False) and the record passes check_cf; negative control: a record carrying a NaN fails it (a NaN in GJ, Gw or Gmax (each value must be an upper end or +inf))
+  PASS enable --cf-phic fast records the fast phic and its md5 (1871c3b74fdd4bd7de196cbdbe73f8f2); the default records none
+  PASS enable: --cf-batch 0 (the default) gives 12 cells per batch with the fast phic and 2 with the adopted one ([12, 2]); an explicit batch is kept (2)
+  PASS the fast phic installs as "phic" before prodbg in a fresh process and prodbg serves it (installed True True True)
+  PASS negative controls: a wrong md5 and a second installation are refused (md5-refused True; second-refused True)
+  PASS enable --cf-phic fast records s2batch 1 (PHI-F's case-mu setting) and gphi_cells as prodbg calls it then runs stage 2 in sub-batches of 1 unless told otherwise (True 1 5); negative control: installed without it, gphi_cells is phic's own (False - -)
+  PASS negative control: a C_f record written under the adopted phic fails check_cf in a run naming the fast one (written with the adopted phic, the run names the fast one); it passes in its own run
+selftest: 65 of 65 passed, 7.7 CPU-s
+[run.py] rc 0 cpu 8.6 s (user 8.5 sys 0.1) maxrss 79 MB wall 48 s
+rc 0 end 2026-12-12T07:43:07Z

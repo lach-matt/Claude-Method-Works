@@ -1,0 +1,5 @@
+general: 13464 sampled points; use: 192 sampled points; failures: 0
+control text as printed: t = 1/2, w = 1    commutant reaches t^flat = 1/16; fails for every eta <= 1/2: True
+control unscaled: t = 1, w = 1             commutant reaches t^flat = 9/16; fails for every eta <= 1/2: True
+control inside Omega: t = 2, w = 1         B covers R over Omega_*: False; e_- set in {t^flat < 1}: False (e_- at [49/32, 103/64])
+positive claims hold: True; negative controls fail as they must: True

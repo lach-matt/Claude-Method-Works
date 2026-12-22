@@ -1,0 +1,95 @@
+=== c04_numbers start Fri Dec 18 08:03:43 UTC 2026
+thm:edge-past
+  OK  arcsin(1/4) < 0.253
+  OK  (3/4) cos 0.253 > 0.72
+lem:edge-a: eq:edge-a from eq:edge-envelope, and the disc constants
+  OK  R_0 formula at x = 1/7
+  OK  R_0 formula at x = 1/2
+  OK  R_0 formula at x = 5/3
+  OK  R_0 formula at x = 29/10
+  OK  log env formula eq:edge-log (difference constant in x)
+  OK  (3 - r)^2 >= 8.94, (3 - r)^3 >= 26.7 at r = 1/100
+  OK  0.75/8.94 <= 0.0839 and 4.45/0.9999 * 0.01 <= 0.0446
+  OK  ê_0(1/100)/r^2 < 1/7 (value 0.12776)
+  OK  ê_0'(1/100)/r <= 0.303 (value 0.29994)
+  OK  4.5/26.7 <= 0.1686 and 4.45*3/0.9999^2 <= 13.4
+  OK  Taylor coefficients of 1/w - cot w are 2 zeta(2n)/pi^(2n)
+lem:edge-disc
+  OK  max_n (n+1)(n+14)/(216(n+2)^4) <= 15/(216*27)
+  OK  15/(216*27) < 1/388
+  OK  max_n (n+1)/(12(n+2)^2) <= 1/36
+  OK  1/36 + 1/388 < 0.031 < 3/32
+  OK  4/3 + 8/27 = 44/27 <= 2
+prop:edge-envelope and cor:edge-envelope
+  OK  12 rho + rho^2/7 <= 0.056 < 3/32 at n = 1
+  OK  3/4 - 3/32 = 21/32 = 7a/8 (a = 3/4)
+  OK  12 + rho/2 <= 13
+  OK  B_k x <= (n+14)/(36(n+2)) <= 15/108 < 1/7 for all n
+  OK  2kx <= 2(n+1)/(96(n+2)^2) <= 1/144
+  OK  1/144 + 1/6048 < 1/140
+  OK  1 - 1/(140 * 3/4) >= 99/100
+  OK  12/864 + 1/144 + 3/(7*864) < 0.0214
+  OK  1/144 + 3/(7*864) < 0.0075
+  OK  3/4 - 1/140 >= 0.74 and 1 - 1/140 >= 0.99
+  OK  0.0214/0.74 <= 1/30 and 0.0075/0.99 <= 1/30
+  OK  sqrt(0.74) >= 0.86, (61/30)/0.86 < 12/5
+  OK  sqrt(0.99) >= 0.99, (61/30)/0.99 < 21/10
+  OK  3/4 + 12/200 = 81/100
+  OK  2x^2/7 <= 0.002x for x <= 1/200
+  OK  11.998(3/4+12x) - 18(3/2+11.998x) = -18.0015 - 71.988x
+  OK  h(1/200) = 1.55999/0.729 = 2.13990... > 2.13951 (value 2.1399040)
+  OK  h(0) = 4/sqrt(3)
+  OK  sqrt(3)/(60 J) < 1/2 for J >= 1;  J (12/5)(2/sqrt 3)/(96 J^2) = sqrt(3)/(60 J)
+rem:edge-envelope-limits
+  OK  4/sqrt 3 = 2.309...
+  OK  12/5 exceeds 4/sqrt 3 by 3.9 % (3.923 %)
+  OK  21/10 exceeds 2 by 5 %
+  OK  2.13951 is 7.4 % below 4/sqrt 3 (7.356 %)
+  OK  rem:edge-sin4: 4!(pi/3)^4 = 8 pi^4/27
+cor:l-24-envelopes
+  OK  (a) (2/9)(4/25) = 8/225, (3/4)(8/225) = 2/75
+  OK  (a) 2/75 * L <= 1/10 iff L <= 15/4;  8/225 * L <= 1e-3 iff L <= 9/320
+  OK  (b) kappa(1) = 4 pi/sqrt 3 + 9/16 > 7, 16 pi^2 > 147
+  OK  (b) (3/4)(1 - 1/4) = 9/16 and (3/4)(1 + 1/2) = 9/8, (3/4)^6 = 729/4096
+  OK  (b) 2/(9*7) = 2/63, (3/4)(2/63) = 1/42, thresholds 21/5 and 63/2000
+prop:l-24-transition, rem:l-24-sharp, cor:l-24-period
+  OK  1.001^2 = 1.002001
+  OK  1.99925 - 1.002001 R at R = 1.1 = 0.8970489
+  OK  1.99925 - 1.002001 R at R = 1.06 = 0.93712894
+  OK  1.99925 - 1.002001 R at R = 1.005 = 0.992238995
+  OK  (1 + 1e-3/8)/1e3 <= 1.001e-3;  0.999^2 >= 0.998
+  OK  2.001001 - 0.998 * 1.1 = 0.903201
+  OK  2.001001 - 0.998 * 1.075 = 0.928151 < 0.93
+  OK  0.903201 - 0.89 < 0.014
+  OK  2 + 1.000125/2 <= 3
+  OK  e^(1/26) < 26/25
+  OK  0.89 * 2 * 25/26 >= 1.71
+prop:edge-dips: lambda_h
+  OK  lambda_h(1/10) = 10^(-35.79...)  (E = 35.7964)
+  OK     y_h is the root of 0.4y^2 - 2 sqrt(3+delta) y - 1
+  OK  lambda_h(1/2) = 10^(-40.14...)  (E = 40.1429)
+  OK     y_h is the root of 0.4y^2 - 2 sqrt(3+delta) y - 1
+  OK  N - 8.4 - delta >= 0.1 at N = 9, delta = 1/2
+prop:edge-lambda-25
+  OK  44! = 2658271574788448768043625811014615890319638528000000000
+  OK  log10 44! >= 54.4245
+  OK  44 log10 88 >= 85.5572
+  OK  7744/(175 ln 10) <= 19.2182
+  OK  1 - (87/88)^2 = 175/7744
+  OK  54.4245 + 85.5572 - 19.2182 = 120.7635
+  OK  log10 2 >= 0.301029 and 133 * 0.301029 >= 40.0368
+  OK  40.0368 + 120.7635 >= 160.79
+  OK  2.838846^2 < 8.059047 < 3.5 * 2.302585 and ln 10 >= 2.302585
+  OK  44 * 0.301029 * 2.838846 >= 37.601
+  OK  37.601^2 + 2*160.79 >= 1735.415
+  OK  41.6583^2 <= 1735.414
+  OK  79.2593^2 >= 6282.03
+  OK  E_H lower bound evaluated directly: 6282.208 >= 6282.03
+  OK  d/ddelta of sqrt(3+d)/(2d) = (d - 2(3+d))/(4 d^2 sqrt(3+d))
+
+ALL OK
+
+real	0m1.557s
+user	0m0.697s
+sys	0m0.040s
+=== exit 0 end Fri Dec 18 08:03:45 UTC 2026

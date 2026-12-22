@@ -1,0 +1,101 @@
+For three explicit backgrounds the hypotheses of the level-four existence theorem [[thm:tl5-hfaleph4]] hold, and it
+gives, through [[lem:tl5-continuation]], a vacuum metric on the first stage for u ≤ −11/10, less two thin slivers cut
+off by the tilts. The backgrounds are the approximants of [[app:approximant]], one for each of the cases (1, D_A),
+(2, D*) and (1, D*) named there by the seed of [[def:tl5-seeds]] and by one of the regions D_A = [−10, −2] × [1/2, 7/2]
+and D* = [−10, −11/10] × [1/2, 7/2] in (u, v) of [[eq:appc-regions]]. For D one of these regions let u* be its upper end
+in u, so that u* = −2 or u* = −11/10, put v* := 7/2 and κ = κ′ := 1/100, so that κ_m = 1/100, let
+N₀ := [−10, u*] × {1/2} × S³ and N₁ := {−10} × [1/2, 7/2] × S³, and let D^κ(D) be the tilted domain D^κ of
+[[def:tl5-wg-domains]], the set of points of [−10, u*] × [1/2, 7/2] × S³ with τ₁ := u + (v − 1/2)/100 ≤ u* and
+τ₂ := v + (u + 10)/100 ≤ 7/2, and D^κ_s(D) := D^κ(D) ∩ {τ₂ ≤ s}. The tilts satisfy the two conditions of that
+definition, as 3/100 < u* + 10 and (u* + 10)/100 < 3 = v* − 1/2; so N₀ ∪ N₁ ⊂ D^κ(D), and D^κ(D) is D × S³ less two
+slivers, of width at most 3/100 in u along u = u* and at most 9/100 in v along v = 7/2. As τ₁ ≤ −2 implies τ₁ ≤ −11/10
+and D_A ⊂ D*, D^κ(D_A) ⊂ D^κ(D*).
+
+**Theorem {#thm:tl5-beyond}** (Existence beyond the strip, on the first stage.) Let (σ, D) be one of the cases (1, D_A),
+(2, D*) and (1, D*), and u*, N₀, N₁ and D^κ(D) as above.
+
+(a) There is a smooth G-invariant Lorentzian metric g on D^κ(D) with Ric(g) = 0 that induces the data of the first stage
+at the seed σ ([[cor:tl5-cip-staged]] (a), with v* = 7/2): the seed's on N₀, and on N₁ those of [[def:tl5-problem]], the
+incoming waves of [[eq:cone-data]] at λ = 10 l5. That is, (a)–(c) of [[def:tl5-cip-development]] hold for g on N₀ ∪ N₁
+with ι the inclusion; in particular N₀ and N₁ are null for g, which induces on them the metrics of the data.
+
+(b) Let ĝ be the approximant of the case ([[def:appc-approximant]]), u⁺ ∈ (u*, −1), g_N the data of the first stage with
+u⁺ in place of u* ([[cor:tl5-wg-data-first-stage]]), and G^♯ the data in the wave gauge for g_N of [[thm:tl5-wg-data]].
+The reduced problem formed with ĝ and G^♯ ([[def:tl5-wg-solution]]) has a solution on D^κ(D), and for every
+s ∈ (1/2, 7/2] every solution on D^κ_s(D) is the restriction of it. That solution is a metric g as in (a), and it is in
+the wave gauge relative to ĝ, Υ(g) = 0.
+
+(c) At each seed, the restriction to D^κ(D_A) of the solution of (b) for D* is a metric as in (a) for D_A. It is the
+solution on D^κ(D_A) of the reduced problem formed as in (b) with u* = −2, with the approximant of the case at D* and
+with u⁺ ∈ (−11/10, −1), and every solution of that problem on a D^κ_s(D_A) is its restriction.
+
+*Proof.* Fix the case, and ĝ, u⁺, g_N and G^♯ as in (b); write D^κ for D^κ(D) and D^κ_s for D^κ_s(D). The sets N⁺, N₀⁺
+and 𝒪̂ and the quantities η₀, δ_w, ϱ and the others are those of the results cited.
+
+*Step 1 (ĝ is a background on a set containing D̄ and N⁺).* The fields of ĝ, formed with the parameters of the case
+([[sec:appc-parameters]]) [[pending:computational-appc-parameters]], are defined and smooth on {u < −1}
+([[def:appc-approximant]]). Let 𝒪 be the set of (u, v) with u < −1, that is ξ < 0 in the chart of [[app:approximant]],
+at which R > 0 for every x ∈ [−1, 1]; it is open, as R is continuous and [−1, 1] is compact. It contains D. Indeed, an
+element (i, j) of the case needs a certificate when its use interval U_ij has a point in D^κ ([[sec:appc-norm]]), and
+every element does: at the corner of U_ij of least ξ and least v, u = −10 for the first elements in ξ and
+u = −1 + sinh(c_(i−1) − d)/500 for the others, which is less than −4.18 in the case (1, D_A) and less than −1.48 in the
+cases (2, D*) and (1, D*), and v ≤ 2 − 3/80 ([[def:appc-layouts]]); so τ₁ < −4.16 < −2 in the first case and
+τ₁ < −1.46 < −11/10 in the other two, and τ₂ < 2.05 < 7/2, there. The certificate of each element is given by
+[[prop:appc-element-bound]] under the hypotheses of [[lem:appc-analytic]], which hold with the numbers r_s and q_R of
+[[sec:appc-spot]] [[pending:computational-appc-1a]] [[pending:computational-appc-2d]] [[pending:computational-appc-1d]]
+[[pending:computational-appc-spot]]; so the field R of F_ij, R_s + (v − 1/2)⁴ G^R_ij, is at least r_s − q_R > 0 on the
+box 𝔅 of [[sec:appc-box]], which contains U_ij, for every x ∈ [−1, 1]. At a point of D, R = Σ χ_i ψ_j (R_s + (v − 1/2)⁴
+G^R_ij) by [[eq:appc-seedform]] and Σ χ_i ψ_j = 1, and by [[lem:appc-pou]] (b) the weights χ_i ψ_j are nonnegative and
+vanish unless the point lies in U_ij; so R > 0 there. On N₀⁺, v = 1/2 and so R = R_s by [[eq:appc-seedform]], and
+R_s > 0 at (u, 1/2) for every u ≤ −1 ([[lem:tl5-seed]] (a)); so [−10, u⁺] × {1/2} ⊂ 𝒪, as u⁺ < −1. Hence 𝒪̂ := 𝒪 × S³ is
+a G-invariant open set that contains D̄ and N⁺, and by [[lem:appc-approximant]] (a), applied with this 𝒪, ĝ is a smooth
+Lorentzian metric of the class on 𝒪̂ in double-null form, invariant under the T² action and the two reflections, that is
+under G: a background ([[def:tl5-wg-background]]) with u* < −1 and N⁺ ⊂ 𝒪̂.
+
+*Step 2 (G^♯ is data in the wave gauge).* As u* < u⁺ < −1 < u₀ ([[lem:tl5-seed]] (a)) and v* = 7/2,
+[[cor:tl5-wg-data-first-stage]] applies: g_N is smooth data in the gauge on N⁺ satisfying the constraints, and G^♯ is
+data in the wave gauge for g_N if (X) and (T) of [[thm:tl5-wg-data]] hold. By [[lem:appc-approximant]] (b) the five
+fields of ĝ agree at every point of N₀⁺ with the seed's, with their partial derivatives of order at most 3 in v and of
+all orders in u and x; so the components of ĝ have there the seed's values and first partial derivatives, and
+[[thm:tl5-xt]] (a) gives (X) and (T) on N₀⁺. On N₁, with ε₀ and ε₁ as in [[lem:tl5-xt-gauge]] (c) and a number K̄₁ ≥ K₁,
+the case satisfies 2ε₀ + 4.996 · 3 · e^(3K̄₁) ε₁ < 1/100 [[pending:computational-appc-gauge-1a]]
+[[pending:computational-appc-gauge-2d]] [[pending:computational-appc-gauge-1d]]. This is [[eq:tl5-xt-condition-general]]
+at v* = 7/2 and κ_m = 1/100, and it gives ε₀ < 1/200 ≤ 1/4; so [[thm:tl5-xt]] (c) gives (X) and (T), and G^♯ is data in
+the wave gauge for g_N. Hence [[thm:tl5-wg]] applies to ĝ, κ, κ′, g_N and G^♯, and so does [[lem:tl5-continuation]],
+whose hypotheses on these objects are those of [[thm:tl5-wg]].
+
+*Step 3 (the hypotheses of [[thm:tl5-hfaleph4]]).* Take N = 4 and the setting of that theorem with the data and the
+choice of options of the case ([[sec:appc-outcomes]]): the μ of the case, Θ_Ω, U_Ω and the choice of options stated
+there, and the exponent θ, ϑ₁, ϑ₂, 𝔰₁, 𝔰_♭, 𝔵^(z,Ξ), the rates a_o, a_i, the free functions of [[lem:tl5-hfxi-choices]],
+the numbers of [[eq:appc-split]], r_ℵ and s_ℵ, which are entered with the targets
+[[pending:computational-appc-targets]]. By [[lem:appc-closing]], (a) and (c) of [[thm:tl5-hfaleph4]] hold if ϱ ≤ ϱ^♯/10,
+𝒮[s₄[2R̂ic]] ≤ s_ℵ ε^♯/10, δ_w ≤ ε^♯ and η₀ ≤ η₀^♯. The first two hold because every certificate of the case lies below
+its allocated target [[pending:computational-appc-1a]] [[pending:computational-appc-2d]]
+[[pending:computational-appc-1d]]: by [[sec:appc-norm]] this gives ϱ ≤ ϱ_t and 𝒮[s₄[2R̂ic]] ≤ 2f 𝒮₀[𝒢], and ϱ_t ≤ ϱ^♯/10
+and 2f 𝒮₀[𝒢] ≤ s_ℵ ε^♯/10 by the definition of the targets ([[sec:appc-outcomes]]). The last two are [[lem:appc-data]]
+[[pending:lem-appc-data]], with the enclosures of η₀ and δ_w of the case [[pending:computational-appc-data-1a]]
+[[pending:computational-appc-data-2d]] [[pending:computational-appc-data-1d]], η₀ and δ_w being formed with the G^♯ of
+Step 2. Hypothesis (b), that (1 − ϑ₁) a_o and (1 − ϑ₂) a_i are admissible for (𝔅_N, E_o^N, E_i^N), follows by (a) of
+[[lem:tl5-hfxi-rates]], as in its (c), from the positive semidefiniteness of the matrices 𝔘_ℓ formed there with these
+rates on the sets of a finite covering of D^κ [[pending:computational-appc-targets]].
+
+*Step 4 (the solution).* By [[thm:tl5-hfaleph4]] the reduced problem has a solution g on D^κ, with Y_σ(g) ≤ Y_ℵ for
+every σ ∈ [1/2, 7/2], and the other conclusions of [[thm:tl5-hf4]] hold with 𝔰_*^ℵ in place of 𝔰_*: g is a G-invariant
+vacuum metric in the wave gauge, with |g − ĝ|_k̂ < κ_m/2 and 𝔰 ≤ 𝔰_*^ℵ ≤ (31/40) 𝔰₁ on D^κ ([[lem:appc-closing]]).
+Through the proofs that it repeats, back to those of [[thm:tl5-hfc]] and [[thm:tl5-hf4]], the solution is given by
+[[lem:tl5-hfc-cont]], the form of [[lem:tl5-continuation]] with a threshold below 2A, applied with y_σ the weighted norm
+Y_σ of [[def:tl5-hf-norm]]: (H1), (H2) and (H4) are given by the a priori estimate at level four and the persistence of
+its bounds, and (H3) by the closing condition [[eq:tl5-hfaleph-closing4]] and Y_(1/2) = 0. By (F4_W) of [[thm:tl5-wg]],
+g has on N₀ ∪ N₁ = N⁺ ∩ D^κ the partial derivatives of all orders of G^♯ and satisfies (a)–(c) of
+[[def:tl5-cip-development]] there with ι the inclusion, for the data g_N, which are the seed's on N₀ and those of
+[[def:tl5-problem]] on N₁. So g is a metric as in (a), and (b) holds, since by (F2_W) every solution on a D^κ_s
+coincides there with g.
+
+*Step 5 (the region D_A).* Let D = D*, and keep ĝ, u⁺ ∈ (−11/10, −1), g_N and G^♯. With u* = −2 the same tilts satisfy
+the conditions of [[def:tl5-wg-domains]], ĝ is a background, as 𝒪̂ contains D̄ for D* and so for D_A, and u⁺ lies in
+(−2, −1). G^♯ is formed from ĝ and from g_N on N⁺ alone ([[thm:tl5-wg-data]]), and N⁺ and g_N do not depend on u*; and
+(W1)–(W4) of [[def:tl5-wg-data]] are conditions at the points of N⁺ and of N₀ ∪ N₁, which for u* = −2 is part of N₀ ∪ N₁
+for u* = −11/10. So G^♯ is data in the wave gauge for g_N with u* = −2 as well, and [[thm:tl5-wg]] applies in that
+setting. The restriction of g to D^κ(D_A) ⊂ D^κ(D*) is smooth and tilted, satisfies Ric^W = 0, and equals G^♯ at the
+points of N₀ ∪ N₁ for u* = −2: it is a solution of the reduced problem on D^κ(D_A). By (F4_W) it is a metric as in (a)
+for D_A, and by (F2_W) every solution on a D^κ_s(D_A) is its restriction. ∎

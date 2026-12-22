@@ -1,0 +1,34 @@
+15:31:38 chainA launched
+15:31:38 started 1 6 -2.0 q_d sbw
+15:46:42 end 1 6 -2.0 q_d_w5s rc 0
+15:46:42 started 1 6 -2.0 q_dDK sbw
+16:02:15 end 1 6 -2.0 q_dDK_w5s rc 0
+16:02:15 started 2 6 -2.0 q_dDK sbw
+16:02:25 killed chainA 2793 after 2 6 -2.0 q_dDK started (level-4 D_A moved to later chains)
+16:07:31 chainB launched
+16:21:40 end 2 6 -2.0 q_dDK_w5s rc 0
+16:21:47 started 1 6 -1.1 q_dDK sbw
+16:52:49 killed chainB 7464 during 1 6 -1.1 q_dDK (100-min limit; 2 6 -1.1 moved to chainC)
+16:52:58 chainC launched
+17:09:34 end 1 6 -1.1 q_dDK_w5s rc 0
+17:09:44 started 2 6 -1.1 q_dDK sbw
+17:23:44 chainD launched
+17:57:01 end 2 6 -1.1 q_dDK_w5s rc 0
+17:57:01 chain done: 2 6 -1.1 q_dDK 1e-05,3e-06,1e-06
+17:57:02 started 1 4 -2.0 q_dDK sbw
+17:57:29 chainE1 launched
+18:22:08 end 1 4 -2.0 q_dDK_w5s rc 0
+18:22:08 started 2 4 -2.0 q_dDK sbw
+18:49:14 end 2 4 -2.0 q_dDK_w5s rc 0
+18:49:14 chain done: 2 4 -2.0 q_dDK 0.0001,3e-05,1e-05
+18:49:18 started 1 4 -1.1 q_dDK sbw
+18:49:31 chainE2 launched
+19:38:56 chainE1 killed at its time limit with the job (1 4 -1.1 q_dDK at its last mu); chainE2 (27856) killed by PID; rerun
+19:39:07 chainF1 launched
+19:39:07 started 1 4 -1.1 q_dDK sbw
+20:28:34 end 1 4 -1.1 q_dDK_w5s rc 0
+20:28:34 chain done: 1 4 -1.1 q_dDK 3e-06,1e-06,3e-07
+20:29:01 chainF2 launched
+20:29:01 started 2 4 -1.1 q_dDK sbw
+21:23:33 end 2 4 -1.1 q_dDK_w5s rc 0
+21:23:33 chain done: 2 4 -1.1 q_dDK 3e-05,1e-05,3e-06,1e-06

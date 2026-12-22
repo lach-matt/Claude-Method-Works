@@ -1,0 +1,2 @@
+START config p1.cfg, M = 80, pxi = 16, pv = 24, threads 1
+stopcells reached

@@ -1,0 +1,11 @@
+outer  0: max|B + I(G) - G| = 5.662e-04 (relative 6.735e-02); sigma 11, last inner change 1.79e-12 (scaled)
+outer  1: max|B + I(G) - G| = 2.620e-10 (relative 3.117e-08); sigma 32, last inner change 1.73e-09 (scaled)
+outer  2: max|B + I(G) - G| = 6.565e-19 (relative 7.810e-17); sigma 61, last inner change 1.22e-02 (scaled)
+outer  3: max|B + I(G) - G| = 2.960e-21 (relative 3.521e-19); sigma 69, last inner change 1.14e-04 (scaled)
+outer  4: max|B + I(G) - G| = 2.957e-26 (relative 3.518e-24); sigma 85, last inner change 7.23e-06 (scaled)
+outer  5: max|B + I(G) - G| = 6.651e-33 (relative 7.912e-31); sigma 107, last inner change 2.67e-05 (scaled)
+outer  6: max|B + I(G) - G| = 5.431e-38 (relative 6.460e-36); sigma 124, last inner change 7.33e-06 (scaled)
+outer  7: max|B + I(G) - G| = 2.161e-43 (relative 2.571e-41); sigma 142, last inner change 1.69e-05 (scaled)
+outer  8: max|B + I(G) - G| = 8.677e-49 (relative 1.032e-46)
+time: 9 high maps 53.2 s (5.91 s each); 64 low tangent sweeps 53.7 s (0.84 s each); total 106.9 s
+against the qd cell: max|G - G_qd| = 7.377e-49 (relative 8.776e-47)

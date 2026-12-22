@@ -1,0 +1,15 @@
+start Sun Dec 13 07:21:25 UTC 2026 avail 9127MB: python3 t_rem.py
+node0 rs rad [2.763573942777779869591661514235080036228809085227989624442207937640357104116e-76 +/- 4.38e-152]
+node0 0 cpu 0.8 it 3 max|cN| 1.714e+06 h^N|cN| 5.661e-47 rad R 4.60e-62 y0 1.68e-57 Wu 1.59e-57 bu 1.53e-57
+node0 1 cpu 0.8 it 3 max|cN| 2.458e+06 h^N|cN| 8.120e-47 rad R 1.59e-61 y0 4.10e-57 Wu 3.87e-57 bu 5.87e-57
+node0 2 cpu 0.8 it 3 max|cN| 3.042e+06 h^N|cN| 1.005e-46 rad R 3.52e-61 y0 7.10e-57 Wu 6.65e-57 bu 1.38e-56
+node0 total cpu 2.3
+box0 [1e+0 +/- 0.310] + [+/- 0.0982]j
+box0 rs rad [2.763573942777779869591661514235080036228809085227989624442207937640357104116e-76 +/- 4.38e-152]
+box0 0 cpu 0.3 it 2 max|cN| 2.624e+01 h^N|cN| 8.518e-31 rad R 1.55e-14 y0 1.64e-01 Wu 4.04e-02 bu 7.85e-03
+box0 1 cpu 0.4 it 2 max|cN| 3.651e+01 h^N|cN| 1.185e-30 rad R 3.41e-12 y0 2.39e-01 Wu 8.10e-02 bu 3.16e-02
+box0 2 cpu 0.4 it 2 max|cN| 4.272e+01 h^N|cN| 1.387e-30 rad R 8.15e-11 y0 3.16e-01 Wu 1.22e-01 bu 7.15e-02
+box0 total cpu 1.1
+rusage: exit 0 cpu_user 6.5 s cpu_sys 0.1 s maxrss 76 MB wall 48.5 s
+exit 0
+end Sun Dec 13 07:22:14 UTC 2026 wall 49 s

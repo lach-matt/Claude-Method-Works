@@ -1,0 +1,7 @@
+(1) model A: max_y |d_u phi| on u = 0 at v = 0, 1, 2, 3: 2.4000, 4.3813, 4.4635, 2.7011
+(1) model B: max_y |d_u phi| on u = 0 at v = 0, 0.5, 1, 1.5: 2.4000, 3.4293, 5.9978, 24.0000; blows up at v* = 1.6680 (exact 4/(C*1.2) = 1.6667)
+(2) model A, h = 0.02: width W(v) at v = 0, 1, 2, 3: 1.000, 0.940, 0.820, 0.820; min over the face 0.820; interior blow-up present: True
+(2) model A, h = 0.01: width W(v) at v = 0, 1, 2, 3: 1.000, 0.930, 0.830, 0.830; min over the face 0.830; interior blow-up present: True
+(2) model B, h = 0.02: W(v) at v = 0.5, 1.0, 1.4, 1.6, 1.65: 1.000, 1.000, 1.000, 1.000, 1.000; W = 0 from v = 1.7
+(2) model B, h = 0.01: W(v) at v = 0.5, 1.0, 1.4, 1.6, 1.65: 1.000, 1.000, 1.000, 1.000, 1.000; W = 0 from v = 1.68
+(2) model B, h = 0.005: W(v) at v = 0.5, 1.0, 1.4, 1.6, 1.65: 1.000, 1.000, 1.000, 1.000, 1.000; W = 0 from v = 1.675

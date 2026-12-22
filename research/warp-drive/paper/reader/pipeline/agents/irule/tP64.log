@@ -1,0 +1,3 @@
+grid (p_xi 16, p_v 24, M 80) built in 0.1 s
+N1 data: 1 rows in 0.2 s
+seg 0 diag 0 cells 1: setup 0.7 s, total 217.1 s wall, 214.5 s cpu, sweeps 64; per node and evaluation: 96.7 us wall, 95.5 us cpu (1 threads)

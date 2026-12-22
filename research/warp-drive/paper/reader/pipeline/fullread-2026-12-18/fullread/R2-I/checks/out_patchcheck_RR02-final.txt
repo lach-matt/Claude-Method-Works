@@ -1,0 +1,43 @@
+RR02-m1      07-data.md                 occ_orig=1 occ_at_apply=1 labels=0 unresolved=[] guard=[]  OK
+RR02-m1      07-data.md                 occ_orig=1 occ_at_apply=1 labels=0 unresolved=[] guard=[]  OK
+RR02-r2-1    07-data.md                 occ_orig=1 occ_at_apply=1 labels=0 unresolved=[] guard=[]  OK
+RR02-m2      09-past-construction.md    occ_orig=1 occ_at_apply=1 labels=1 unresolved=[] guard=[]  OK
+RR02-m3      09-past-construction.md    occ_orig=1 occ_at_apply=1 labels=3 unresolved=[] guard=[]  OK
+RR02-n1      07-data.md                 occ_orig=1 occ_at_apply=1 labels=0 unresolved=[] guard=[]  OK
+RR02-n1      07-data.md                 occ_orig=1 occ_at_apply=1 labels=0 unresolved=[] guard=[]  OK
+RR02-n1      07-data.md                 occ_orig=1 occ_at_apply=1 labels=0 unresolved=[] guard=[]  OK
+RR02-n1      07-data.md                 occ_orig=1 occ_at_apply=1 labels=0 unresolved=[] guard=[]  OK
+RR02-n2      09-past-construction.md    occ_orig=1 occ_at_apply=1 labels=0 unresolved=[] guard=[]  OK
+RR02-r2-2    08-horizon-mass.md         occ_orig=1 occ_at_apply=1 labels=3 unresolved=[] guard=[]  OK
+RR02-r2-3    09-past-construction.md    occ_orig=1 occ_at_apply=1 labels=0 unresolved=[] guard=[]  OK
+07-data.md: 8 changed line(s), longest 120, over 120: []
+    | By the Gauss and Codazzi equations, (J, ρ) equals 2 Ein(n, ·), Ein := Gt(Ric): ρ is its n-component and J its tangential
+    |     2 Ein(n, ·) = 2 Gt(E)(n, ·) + Z♭,                                                        {#eq:data-constraint-gauge}
+    | D(g_app) = λ^(N−1) [D^(N−1)] + O(λ^N) with bounded profiles, and 2 Ein(g_app)(n, ·) = 2 Gt(E)(n, ·) + 2 Gt(S(D))(n, ·)
+    | order-m mean of 2 Ein(g_app)(n, ·) on Σ is ∂_n ⟨D^(m)⟩, the order-m mean of [[eq:data-constraint-gauge]], the E-part
+    | symmetric, with zero data at r = a. For an integer s > 3/2 + 2 there is a unique solution, and
+    | ‖∂_r α‖_(L² H^s). The bound is tame: at an integer index s″ > s, with ‖U‖_(s″; [a, r]) the left side at index s″ on
+    | [a, r] and m_(s″)(r) the norms at index s″ of the coefficients at r (those of M_(s″), without the supremum),
+    | quadratic and evaluated at U_i. Fix an integer s_1 > 3/2 + 4 and s := s_1 + 2. At U = 0 the coefficients are those of
+09-past-construction.md: 8 changed line(s), longest 117, over 120: []
+    | on A_P(τ) tends to zero as τ → −∞, and φ_m, χ and ĝ_(m+1) are the transport solutions, of (b) of [[lem:stage-system]]
+    | for φ_m and of [[lem:decay-calculus]] (d) for χ and ĝ_(m+1), that vanish there. They vanish for v ≤ v_start,
+    | are T² × Z2 × Z2-invariant, satisfy S g = g ([[lem:quarter-turn]]),
+    | with kernels of size O(1): f ≤ C (sup t e + 1) and p ≤ 2C (A_e + A_f + 1) t⁻¹, so A_f := C′ A_e and A_p := C″(A_e +
+    | [[eq:stage-estimates]] without forcing keeps p of size C t^(−1/2) t_n^(−1/2), z, fed by p, and e, fed by z, of size
+    | C (t_n⁻¹ + t_n^(−1/2) t⁻¹), and f, transported with γ = −3/2 and fed by e, of size C (t/t_n + t_n^(−1/2)); so the
+    | difference tends to zero on every
+    | forcing terms λ^(K′) t^(−3/2) together contribute at most one eighth of the bound of each line: 𝒩_P(τ_λ) ≤
+08-horizon-mass.md: 3 changed line(s), longest 115, over 120: []
+    | has at most one zero on each column, and exactly one, close to √μ, on each column that crosses √μ by a fixed margin
+    | ([[prop:one-zero]]), and the Hawking mass of every round sphere is μ(v) up to O(λ²) outside the shell
+    | ([[prop:mean-mass]]). Items 6 and 7 of [[thm:main]] are the last two.
+assemble.py --check: unpatched exit 0, last line: labels 5511, computations cited 0, problems 0
+assemble.py --check: patched   exit 0, last line: labels 5511, computations cited 0, problems 0
+    lines only in patched run: []
+    lines only in unpatched run: []
+lint.py --chapters: unpatched exit 0, last line: chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)
+lint.py --chapters: patched   exit 0, last line: chapters: 62 file(s), 5511 label(s) defined, 0 hit(s)
+    lines only in patched run: []
+    lines only in unpatched run: []
+RR02-final: 12 patch(es), ALL OK

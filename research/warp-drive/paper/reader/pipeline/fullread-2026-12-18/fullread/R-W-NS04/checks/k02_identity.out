@@ -1,0 +1,12 @@
+PASS I1 identity at m = 1
+PASS N1a control at m = 1: the opposite sign fails
+PASS N1b control at m = 1: rho^(-1) in place of rho^(-2) fails
+PASS I2 identity at m = 2
+PASS N2a control at m = 2: the opposite sign fails
+PASS N2b control at m = 2: rho^(-1) in place of rho^(-2) fails
+PASS I3 identity at m = 3
+PASS N3a control at m = 3: the opposite sign fails
+PASS N3b control at m = 3: rho^(-1) in place of rho^(-2) fails
+PASS C1 the test point is characteristic
+PASS C2 at a characteristic point the coefficients of H are those of rho^(-1) H_(ell_inf)
+11 PASS, 0 FAIL

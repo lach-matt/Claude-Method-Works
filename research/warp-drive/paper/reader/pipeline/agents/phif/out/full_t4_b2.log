@@ -1,0 +1,4 @@
+b2 mu 3e-06 mode r4: 1 cells, 117 CPU-s 481 s
+  t4     Gmax 0.112359 0.743301 1.36848 2.63865 5.00869 | Gw 0.112359 1.19155 4.25203 15.3984 56.9343
+RUSAGE cpu 117.5 s wall 481.4 s maxrss 951 MB
+EXIT 0 after 482 s

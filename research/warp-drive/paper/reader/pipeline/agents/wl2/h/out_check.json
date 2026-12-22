@@ -1,0 +1,382 @@
+[
+ {
+  "name": "XSC rule row, record W",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/rec/levelV_s1_4_-2.0_vq_dDK_XSC.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.29708947026811,
+  "log10W": 11.29708947026811,
+  "delta_W": 0.0,
+  "record_f": -19.617500178077393,
+  "record_rho": -19.46779985327647,
+  "record_pin_rho_t": -20.47,
+  "record_field12": -0.011129294724122375,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.47,
+   "pin_f": -20.62,
+   "f": -19.617500178077393,
+   "rho": -19.46779985327647,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.0111292947241175,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.0022001467235277516
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.0024998219226084473
+    }
+   },
+   "margin21": 1.2638187539523749,
+   "margin21_allow": 0.9938187539523748
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.47,
+   "pin_f": -20.62,
+   "f": -19.617500178077393,
+   "rho": -19.46779985327647,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.0111292947241175,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.0022001467235277516
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.0024998219226084473
+    }
+   },
+   "margin21": 1.2638187539523749,
+   "margin21_allow": 0.9938187539523748
+  }
+ },
+ {
+  "name": "XSC rule row, W x10^0.6314",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/rec/levelV_s1_4_-2.0_vq_dDK_XSC.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.29708947026811,
+  "log10W": 11.92848947026811,
+  "delta_W": 0.6313999999999993,
+  "record_f": -19.617500178077393,
+  "record_rho": -19.46779985327647,
+  "record_pin_rho_t": -20.47,
+  "record_field12": -0.011129294724122375,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -21.09,
+   "pin_f": -21.24,
+   "f": -20.23777088335327,
+   "rho": -20.08807055855235,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.62027070527588,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.6180705585523505
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.6177708833532698
+    }
+   },
+   "margin21": 0.6438187539523739,
+   "margin21_allow": 0.37381875395237385
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -21.09,
+   "pin_f": -21.24,
+   "f": -20.23777088335327,
+   "rho": -20.08807055855235,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.62027070527588,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.6180705585523505
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.6177708833532698
+    }
+   },
+   "margin21": 0.6438187539523739,
+   "margin21_allow": 0.37381875395237385
+  }
+ },
+ {
+  "name": "RC7cr rule row, record W",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rpflt/run/levelV_s1_4_-2.0_vq_dDK_RC7cr.json",
+  "row": "1|-|0.75|1",
+  "record_log10W": 11.293769252927154,
+  "log10W": 11.293769252927154,
+  "delta_W": 0.0,
+  "record_f": -20.19322838674184,
+  "record_rho": -19.941205466291372,
+  "record_pin_rho_t": -20.95,
+  "record_field12": -0.0023175600442308375,
+  "theta": 0.75,
+  "x": 0.17,
+  "s1": 9.690654421936087e-05,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.75",
+   "pin_rho_t": -20.95,
+   "pin_f": -21.2,
+   "f": -20.193228386741843,
+   "rho": -19.941205466291372,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.0023175600442293387,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.7838187539523744,
+   "margin21_allow": 0.5138187539523744
+  },
+  "swept": {
+   "picked": "th0.75|sp=0.99",
+   "pin_rho_t": -20.95,
+   "pin_f": -21.2,
+   "f": -20.193228386741843,
+   "rho": -19.941205466291372,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.0023175600442293387,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.7838187539523744,
+   "margin21_allow": 0.5138187539523744
+  }
+ },
+ {
+  "name": "R1c2p rule row, record W",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/ev/levelV_s1_4_-2.0_vq_dDK_R1c2p.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.507809771009622,
+  "log10W": 11.507809771009622,
+  "delta_W": 0.0,
+  "record_f": -19.804951780499245,
+  "record_rho": -19.779949445714568,
+  "record_pin_rho_t": -20.78,
+  "record_field12": -0.08475797542557655,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.78,
+   "pin_f": -20.81,
+   "f": -19.80495178049925,
+   "rho": -19.779949445714568,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.08475797542445918,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 0.9538187539523726,
+   "margin21_allow": 0.6838187539523726
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.78,
+   "pin_f": -20.81,
+   "f": -19.80495178049925,
+   "rho": -19.779949445714568,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.08475797542445918,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 0.9538187539523726,
+   "margin21_allow": 0.6838187539523726
+  }
+ },
+ {
+  "name": "B0 rule row, record W",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/ev/levelV_s1_4_-2.0_vq_dDK_B0.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.27900232977022,
+  "log10W": 11.27900232977022,
+  "delta_W": 0.0,
+  "record_f": -19.610180152779996,
+  "record_rho": -19.460251715373733,
+  "record_pin_rho_t": -20.47,
+  "record_field12": -0.021896409924615043,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.47,
+   "pin_f": -20.62,
+   "f": -19.610180152779996,
+   "rho": -19.460251715373733,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.021896409924611504,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 1.2638187539523749,
+   "margin21_allow": 0.9938187539523748
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.47,
+   "pin_f": -20.62,
+   "f": -19.610180152779996,
+   "rho": -19.460251715373733,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.021896409924611504,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 1.2638187539523749,
+   "margin21_allow": 0.9938187539523748
+  }
+ }
+]

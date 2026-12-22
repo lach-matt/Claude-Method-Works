@@ -1,0 +1,2 @@
+(a) 1.85753·10¹⁴ < N_Λ ≤ 909,507,124,095,312 < 9.09508·10¹⁴, and the part Λ_ℬ of [[prop:is-lambda]] has more than
+1.62066·10¹³ and fewer than 1.67472·10¹³ elements of real part below 3 + ε_+;

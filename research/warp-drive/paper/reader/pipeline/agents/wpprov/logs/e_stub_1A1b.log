@@ -1,0 +1,5 @@
+start 2026-12-12T19:44:03Z avail 12240MB: python3 e_run.py 1A 1 --prov stub --out /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov/out/e_stub_1A1.json
+fix 1A depth 1: 3233 cells, max lam 0.9970788149732, 0 fail, cpu 7.6 s
+{"case": "1A", "depth": 1, "prov": "stub", "pure": false, "cells": 3233, "max_lam": 0.9970788149732455, "fail": 0, "line": "fix 1A depth 1: 3233 cells, max lam 0.9970788149732, 0 fail, cpu 7.6 s", "label": "FLOAT", "cpu_s": 7.607794152, "VmHWM_MB": 113}
+CPURUN rc 0 cpu_user 7.4 cpu_sys 0.3 wall 21.2 maxrss_MB 113
+end 2026-12-12T19:44:24Z rc 0

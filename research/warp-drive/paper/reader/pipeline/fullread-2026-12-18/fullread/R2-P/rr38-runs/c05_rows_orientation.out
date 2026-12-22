@@ -1,0 +1,13 @@
+OK   row A: grid min_I W = 0.07308 (printed w_I >= 0.0728); W>0 on (0,1) grid: True
+OK   row A': grid min_I W = 0.07607 (printed w_I >= 0.0756); W>0 on (0,1) grid: True
+OK   row B: grid min_I W = 0.21244 (printed w_I >= 0.211); W>0 on (0,1) grid: True
+OK   row B': grid min_I W = 0.22672 (printed w_I >= 0.224); W>0 on (0,1) grid: True
+OK   row E: grid min_I W = 0.14126 (printed w_I >= 0.139); W>0 on (0,1) grid: True
+OK   row C: grid min_I W = 0.32867 (printed w_I >= 0.325); W>0 on (0,1) grid: True
+OK   row C3: grid min_I W = 0.35583 (printed w_I >= 0.352); W>0 on (0,1) grid: True
+OK   row C4: grid min_I W = 0.56557 (printed w_I >= 0.559); W>0 on (0,1) grid: True
+OK   row C5: grid min_I W = 0.81142 (printed w_I >= 0.8); W>0 on (0,1) grid: True
+OK   row C6: grid min_I W = 0.82398 (printed w_I >= 0.815); W>0 on (0,1) grid: True
+OK   row S3: grid min_I W = 0.30557 (printed w_I >= 0.302); W>0 on (0,1) grid: True
+OK   row S4 (l=4..40): grid min_I W = 0.52105 (printed w_I >= 0.515); W>0 on (0,1) grid: True
+OK   row T2: grid min_I W = 0.19564 (printed w_I >= 0.19); W>0 on (0,1) grid: True

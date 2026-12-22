@@ -1,0 +1,29 @@
+[
+ {
+  "tag": "defn",
+  "sw": {},
+  "nodes": true
+ },
+ {
+  "tag": "z0c2",
+  "sw": {
+   "QTOP": 32,
+   "QLEV": 3,
+   "QTOL": 0.002,
+   "QMAX": 14,
+   "O2": "cov2",
+   "ZETA1": "zeta1_ev_lJ.npz",
+   "SEL1": "own",
+   "SEL0": "pi1",
+   "CANDS": "fine",
+   "ZETA0": "zeta0_t1e-06.npz",
+   "YF": "1e-06"
+  },
+  "nodes": true,
+  "ref_steps": [
+   1,
+   1,
+   1
+  ]
+ }
+]

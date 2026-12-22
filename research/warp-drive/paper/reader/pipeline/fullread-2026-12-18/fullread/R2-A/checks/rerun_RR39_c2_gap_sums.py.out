@@ -1,0 +1,50 @@
+frak0 = [1.3333327407412674891e-6 +/- 2.67e-26]  text (1.3333327e-6, 1.3333334e-6)
+delta2 = [2.6666653392596642238e-7 +/- 4.85e-27]  text (2.666655e-7, 2.666678e-7)
+delta'1 = [6.0000007799990628003e-7 +/- 6.52e-28]  text (5.999975e-7, 6.000025e-7)
+frak1 = [3.3333304629648508222e-7 +/- 5.15e-28]  text (3.333330462964e-7, 3.333330462967e-7)
+A2 = [4.0000040000000000000e-6 +/- 3e-30] w2 = [1.0000007499996250000e-6 +/- 4.69e-26]  text (1.00000074999956e-6, 1.00000074999963e-6)
+B2 = [3.9999970000014999998e-6 +/- 1.26e-26]  text (3.99999700000147e-6, 3.99999700000177e-6)
+A2^2/64 = [2.5000e-13 +/- 5.01e-19]  < 2.6e-13
+ceiling not decided 2 0 2 0
+ceiling not decided 2 1 3 0
+ceiling not decided 3 0 3 0
+0 ('2', '0', 2, 0)
+0 ('2', '1', 3, 0)
+0 ('3', '0', 3, 0)
+[5.01913624490e-8 +/- 1.40e-20] ('lam', '0', 3, 4470304)
+[1.38888594136e-7 +/- 1.14e-19] ('2', '0', 3, 3000003)
+[1.77969302239e-7 +/- 1.62e-19] ('lam', '1+delta2', 3, 1470301)
+[1.77969800016e-7 +/- 2.94e-19] ('lam', "1+delta'1", 3, 1470300)
+[2.44635814609e-7 +/- 3.58e-19] ('lam', '0', 2, 1470302)
+ratio least/delta50 = 0
+1.4901 y/frak1 = [4470303.84942578 +/- 3.00e-9]  ceil 4470304  last col [5.019136245e-8 +/- 1.02e-18]
+1 y/frak1 = [3000002.58333386 +/- 1.21e-9]  ceil 3000003  last col [1.388885941e-7 +/- 3.62e-17]
+0.4901 y/frak1 = [1470301.26609192 +/- 4.20e-9]  ceil 1470302  last col [2.446358146e-7 +/- 9.36e-18]
+0.4901-frak0 y/frak1 = [1470297.26609026 +/- 2.48e-9]  ceil 1470298  last col [2.446363702e-7 +/- 3.54e-17]
+0.4901-delta2 y/frak1 = [1470300.46609163 +/- 3.53e-9]  ceil 1470301  last col [1.779693022e-7 +/- 3.89e-17]
+0.4901-delta'1 y/frak1 = [1470299.46609014 +/- 1.96e-10]  ceil 1470300  last col [1.779698000e-7 +/- 1.63e-17]
+order agrees with the text: True
+d2(9)  c ok=True lo ok=True (slack 0.41 e-17) hi ok=True (slack 0.47 e-17) exact inside=True gap=98.383075 text 98.3830
+d2(8)  c ok=True lo ok=True (slack 0.31 e-17) hi ok=True (slack 0.13 e-17) exact inside=True gap=120.914856 text 120.9148
+d2(7)  c ok=True lo ok=True (slack 0.30 e-17) hi ok=True (slack 0.33 e-17) exact inside=True gap=2.923951 text 2.9239
+d1(8)  c ok=True lo ok=True (slack 0.56 e-17) hi ok=True (slack 0.66 e-17) exact inside=True gap=149.090323 text 149.0903
+d2(6)  c ok=True lo ok=True (slack 0.95 e-17) hi ok=True (slack 0.19 e-17) exact inside=True gap=4.848056 text 4.8480
+d1(7)  c ok=True lo ok=True (slack 0.27 e-17) hi ok=True (slack 0.76 e-17) exact inside=True gap=191.621628 text 191.6216
+d2(5)  c ok=True lo ok=True (slack 0.77 e-17) hi ok=True (slack 0.48 e-17) exact inside=True gap=8.657954 text 8.6579
+d1(6)  c ok=True lo ok=True (slack 0.30 e-17) hi ok=True (slack 0.14 e-17) exact inside=True gap=253.967575 text 253.9675
+d2(4)  c ok=True lo ok=True (slack 0.38 e-17) hi ok=True (slack 0.22 e-17) exact inside=True gap=17.093932 text 17.0939
+d1(5)  c ok=True lo ok=True (slack 0.07 e-17) hi ok=True (slack 0.18 e-17) exact inside=True gap=347.984290 text 347.9842
+d2(3)  c ok=True lo ok=True (slack 0.08 e-17) hi ok=True (slack 0.43 e-17) exact inside=True gap=38.960895 text 38.9608
+d1(4)  c ok=True lo ok=True (slack 0.66 e-17) hi ok=True (slack 0.45 e-17) exact inside=True gap=484.846574 text 484.8465
+d2(2)  c ok=True lo ok=True (slack 0.00 e-17) hi ok=True (slack 0.33 e-17) exact inside=True gap=111.110837 text 111.1108
+d1(3)  c ok=True lo ok=True (slack 0.29 e-17) hi ok=True (slack 0.67 e-17) exact inside=True gap=555.550926 text 555.5509
+d2(1)  c ok=True lo ok=True (slack 0.59 e-17) hi ok=True (slack 0.67 e-17) exact inside=True gap=476.189854 text 476.1898
+d1(2)  c ok=True lo ok=True (slack 0.61 e-17) hi ok=True (slack 0.95 e-17) exact inside=True gap=2190.473318 text 2190.4733
+d1(1)  c ok=True lo ok=True (slack 0.00 e-17) hi ok=True (slack 0.00 e-17) exact inside=True gap=7333.325000 text 7333.3250
+frak0  c ok=True lo ok=True (slack 0.00 e-17) hi ok=True (slack 0.00 e-17) exact inside=True
+d1(1): theta-upper gives 6.000002  printed 6.0000020000 (looser, safe)
+dM: lower 2.9239506 e-10; upper 2.9242707 e-10
+exact d1(8)-d2(7) = [2.92425806017829e-10 +/- 1.53e-25]
+z/13680 = 2.9239766081871345e-10
+half of 2.92428e-10 = 1.46214e-10  half of 2.9239e-10 = 1.46195e-10
+exit 0

@@ -1,0 +1,13 @@
+<dP d_t P>             -kappa**2*H(t)**2*sin(2*t)/2             ok
+<dQ1 d_t Q1>           kappa**2*H(t)**2*sin(2*t)                ok
+<dQ2 d_t Q2>           kappa**2*H(t)**2*sin(2*t)                ok
+<P dQ1>                3*kappa**2*(cos(4*t) - 1)*H(t)**2/16     ok
+<P dQ2>                3*kappa**2*(1 - cos(4*t))*H(t)**2/16     ok
+r^3 X_t                6*kappa**2*H(t)**2*sin(2*t)              ok
+(div omd)_t            0                                        ok
+(div omd)_x1           0                                        ok
+(div omd)_x2           0                                        ok
+r^3 V_t                5*kappa**2*H(t)**2*sin(2*t)              ok
+r^3 <R1>_vt            -4*kappa**2*H(t)**2*sin(2*t)             ok
+control: no gauge      -3*kappa**2*H(t)**2*sin(2*t)/2           MISMATCH, stated -8*kappa**2*H(t)**2*sin(t)*cos(t)
+PASS (the control line is expected to MISMATCH)

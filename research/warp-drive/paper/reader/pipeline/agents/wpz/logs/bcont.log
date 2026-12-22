@@ -1,0 +1,16 @@
+2026-12-12T03:54:07Z start (12732 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py bcont.py
+1A k= 8 new holds True, old holds True | B_3_3 enc new 0.19954018 old 0.200057259 (rel -2.585e-03) | Eo_3 0.0342909/0.0343581 (-1.954e-03) Ei_3 0.473971/0.474228 (-5.422e-04) | B_0_0 0.0162915/0.0162915 | new vs old floats missed 1/6 (1.6+0.8 s)
+1A k=10 new holds True, old holds True | B_3_3 enc new 0.197316231 old 0.197839688 (rel -2.646e-03) | Eo_3 0.0346204/0.0346878 (-1.944e-03) Ei_3 0.475554/0.475811 (-5.394e-04) | B_0_0 0.015881/0.015881 | new vs old floats missed 1/6 (0.9+0.9 s)
+1A k=12 new holds True, old holds True | B_3_3 enc new 0.196765667 old 0.197290672 (rel -2.661e-03) | Eo_3 0.0347023/0.0347698 (-1.942e-03) Ei_3 0.475948/0.476205 (-5.388e-04) | B_0_0 0.0157811/0.0157811 | new vs old floats missed 3/6 (1.0+0.8 s)
+1S k= 8 new holds True, old holds True | B_3_3 enc new 5.23599521 old 5.50611055 (rel -4.906e-02) | Eo_3 0.459205/0.480479 (-4.428e-02) Ei_3 2.20708/2.2276 (-9.211e-03) | B_0_0 0.687125/0.687125 | new vs old floats missed 2/6 (1.0+0.8 s)
+1S k=10 new holds True, old holds True | B_3_3 enc new 5.1555582 old 5.42170786 (rel -4.909e-02) | Eo_3 0.463818/0.485187 (-4.404e-02) Ei_3 2.22313/2.24403 (-9.315e-03) | B_0_0 0.674645/0.674645 | new vs old floats missed 3/6 (0.8+0.9 s)
+1S k=12 new holds True, old holds True | B_3_3 enc new 5.13572479 old 5.40090032 (rel -4.910e-02) | Eo_3 0.464964/0.486355 (-4.398e-02) Ei_3 2.22711/2.24811 (-9.340e-03) | B_0_0 0.671573/0.671573 | new vs old floats missed 3/6 (0.8+0.8 s)
+2A k= 8 new holds True, old holds True | B_3_3 enc new 0.0478699057 old 0.0478796503 (rel -2.035e-04) | Eo_3 0.00745075/0.00745093 (-2.430e-05) Ei_3 0.275392/0.275394 (-6.739e-06) | B_0_0 0.00265378/0.00265378 | new vs old floats missed 0/6 (1.4+0.8 s)
+2A k=10 new holds True, old holds True | B_3_3 enc new 0.0474863157 old 0.0474959375 (rel -2.026e-04) | Eo_3 0.00753532/0.0075355 (-2.410e-05) Ei_3 0.276339/0.276341 (-6.682e-06) | B_0_0 0.00260113/0.00260113 | new vs old floats missed 0/6 (0.8+0.8 s)
+2A k=12 new holds True, old holds True | B_3_3 enc new 0.0473910057 old 0.0474005969 (rel -2.023e-04) | Eo_3 0.00755631/0.00755649 (-2.405e-05) Ei_3 0.276576/0.276577 (-6.669e-06) | B_0_0 0.00258817/0.00258817 | new vs old floats missed 1/6 (0.8+0.9 s)
+2S k= 8 new holds True, old holds True | B_3_3 enc new 0.0896107227 old 0.0897207055 (rel -1.226e-03) | Eo_3 0.00809176/0.00810139 (-1.188e-03) Ei_3 0.408468/0.40857 (-2.484e-04) | B_0_0 0.00356227/0.00356227 | new vs old floats missed 1/6 (1.1+1.0 s)
+2S k=10 new holds True, old holds True | B_3_3 enc new 0.088972579 old 0.0890806836 (rel -1.214e-03) | Eo_3 0.00817801/0.00818783 (-1.199e-03) Ei_3 0.409472/0.409574 (-2.506e-04) | B_0_0 0.00350908/0.00350908 | new vs old floats missed 1/6 (1.2+1.5 s)
+2S k=12 new holds True, old holds True | B_3_3 enc new 0.0888138997 old 0.0889215398 (rel -1.211e-03) | Eo_3 0.00819944/0.0082093 (-1.202e-03) Ei_3 0.409722/0.409825 (-2.512e-04) | B_0_0 0.00349592/0.00349592 | new vs old floats missed 2/6 (1.1+1.1 s)
+ALL CONTAINMENT True | NEGATIVE CONTROL (1S: new enclosures miss the old floats) True
+[vm] VmHWM 187456 kB, CPU 55.0 s
+2026-12-12T03:55:32Z end rc=0

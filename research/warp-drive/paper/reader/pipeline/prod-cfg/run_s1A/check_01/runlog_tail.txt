@@ -1,0 +1,3 @@
+  so far: c_P = 118.0 us cpu per node per evaluation of P (320-bit), c_I = 1.44 us cpu per node per inner sweep (binary64)
+hand-off of segment 1: digest 525936504cae546cf1a09b61c6b32078ba96434a3f19c0fb07859c66abeed7db (canonical string 84949680 bytes; stored 35741661 bytes)
+segment 1 done: 92 cells in 19596.6 s; element file 519265727 bytes

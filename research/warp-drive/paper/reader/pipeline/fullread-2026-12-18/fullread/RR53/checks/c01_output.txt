@@ -1,0 +1,13 @@
+inverse ok: True
+shift: True  lapse^2: 1/(m + 1)
+k_tr - text: 0
+k_tt - text: 0
+y_vv - text: 0
+y_vr - text: 0
+y_rr: 0
+horizon combination - a s/4: 0
+Zvr transport: 0
+edge-transport: 0
+null c: [1, (m - 1)/(m + 1)]  -F/(2-F): (m - 1)/(m + 1)
+Gamma_R - text: 0
+(u,r) metric: dv = du + 2dr/F ->  -F

@@ -1,0 +1,2 @@
+*Proof.* c is past timelike on {r ≥ ½r_♯} ([[sec:iv5-0]]), so [[lem:iv4-1-1]] and [[lem:iv4-1-causal]] apply on each
+fibre over Ω°. As (2ih)⁻¹(L_h − L_h*) = A + A* with

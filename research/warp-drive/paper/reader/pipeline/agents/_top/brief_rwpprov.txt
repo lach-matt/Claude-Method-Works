@@ -1,0 +1,146 @@
+You are R-WP-PROV, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". The paper's chapter 87 and its Appendix C close the
+continuation argument only if certain constants are proved, not sampled. The proved evaluation is built in pieces, each
+confirmed by its own reader: E (WPE, the rate test), F (WPF, W; W-L2, the final W), G (WPP with SLAB-G, S_F) and H (WPH,
+the aggregate, the closing chain and the re-pin). Each still runs on FLOAT stubs for its per-cell inputs. The jets pass
+p1A (S/wpdp/runs/p1A, case (1, D_A), live, two workers under wpd.py 15288c29 with gf/) is computing those inputs with
+proofs: a store of per-cell outward enclosures over an adaptive cover, to which post-passes will add the couplings (cpl),
+ℱ (cpf2), WPF's ℵ inputs (ax), Λ₄/Λ^R_4 and 𝒞_f (L4/CF). A builder, WP-PROV, was asked to build the provider between
+the store and E, F, G and H, prove it serves only sound enclosures, run the chain end to end on pilot data, answer whether
+p1A's cover is tight enough, and write the run plan. Its main claims:
+- inventory: every input E, F, G and H read from the store is read at leaves only and, once p1A and its four install
+  steps are complete, PROVED about the production background, except 𝒞_f (records proved, SLAB-G's 𝒮₀ step not built);
+  outside the store the rates, six row constants (r_Mρ, r_M0, C_ρε, c_εM, s_ρ, s_η0), the 𝒮₀ step and WP-I's B3 keep
+  every final figure FLOAT; element (2,1)'s gphi record replaces P-RES2's 2.187 and R-PHI-C's 0.27; F reads ϖ′'s lower
+  end, which the store does not produce and which falls to 0, and that does not change W (computed);
+- the provider, S/wpprov/prov/storeprov.py: leaves only; refuses on a config or case digest mismatch, a failed checksum,
+  a module outside the accepted set (cpl 2d86d7dd; cpf2 c097ac5a or cpf 58dc59e4; ax f99b6236; L4/CF 042da6c7), a sidecar
+  bound to other bytes, a missing leaf, chunk or quantity, a hole of the cover, an interior-flagged record at a leaf;
+  labels every value and never upgrades FLOAT; boxes closed. Its proof (report §3): the consumer's box mapped outward in
+  200-bit arb; the plans checked to tile each element exactly; a cell dropped only when proved outside D^κ "at its
+  lower-left corner", a kept hole refusing; the value the max (min) over kept leaves; adapters pass [0, U] or [L, ∞];
+  selftest 61 checks, 0 failed, each with a negative control;
+- connections (adapters.SlabStore for E, adapters.ChartLetters for F and W-L2, WPPProvider for G, h_conv.py for H), each
+  switched by WPPROV_STORE; unset, each consumer reproduces its adopted figures bit for bit (E's max λ 0.9970788149732;
+  F's W 11.928497971430534 with 41 arrays identical; G's S_F and statistics; H's pins −20.47 / −20.62);
+- end to end (hybrid: store where it serves, stub elsewhere, FLOAT) on the tB2b pilot and on a copy of p1A's chunks
+  c00000–c00028: traced values unchanged (E 228, G 60, F 120); refusals on damaged copies (checksum 1,176 asks, md5 792,
+  interior 256, missing leaf, gap +294; E in pure mode refuses at its first cell); the hybrid's own partition effect moves
+  E's λ by 0.95 % and G's S_F by +0.007 / +0.008 decades;
+- resolution (§7): at level 0 E fails (λ 4.45–4.95 against ≤ 1 at the pilot's three cells, decided by the couplings, and
+  E's precision lives at levels 6 to 8, below p1A's maxlev 5 and on cells K₃ does not select); F's W rises 0.393 decades
+  on element (1,1)'s level-0 Λ₁, Λ₂ (more than W-L2's smallest margin 0.2138), from ϖ′'s upper end; G's S_F rises 1.127
+  decades (outer); K₃ over element (1,1)'s level 0 is at least 1.386·10⁷ against the case's 2,749.6; p1A refines while a
+  leaf's K₃ exceeds 21,332.03, so its final K₃ may be up to that and 𝔰₁ about 7.8 times smaller; H's pins fall to
+  (−21.33, −21.48); ℳ^ℵ, 𝒜^Ξ and Λ₄ suffice at level 0; the planner (prov/planner.py) refines named leaves only by
+  wpd's own bisection and chunking (rules R1–R6), priced at about 1,500 CPU-s per refined leaf per level with every
+  addq and 630 with cpf2; the number of levels needed is unknown; on the live run it needs a new wpd.py subcommand
+  refine-named, not written;
+- H fed with ends (§8): WPH §2.1's monotonicity is false for ϱ_t (76 instances, at most 1.4·10⁻¹⁰ decades, computed);
+  feeding H upper ends is sound by lem:appc-closing provided one set of coefficients is used (the reader R-T-87's note);
+  enforced by rundigest.py and drun.sh (store digest before and after each read), h_conv.py (refuses if the store moved;
+  --s1 one exact value) and hbind.py (binds an H output set to one store digest and one 𝔰₁^Ξ; refuses mixed runs, another
+  𝔰₁, a missing value; selftest 23 checks, 0 failed);
+- run plan (§9) and costs (§10), and thirteen items left (§11).
+Your job is to find out whether these claims are true, whether the provider's proof holds, and whether the run plan is
+safe and complete. Nothing WP-PROV says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz.
+  Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpprov/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/WP-PROV.md (md5 3084ac02; the builder's report rewrapped by the coordinator, content
+  identical to S/reader/reports/WP-PROV.md 337d70e0). WP-PROV's brief: S/brief_wpprov.txt. Everything it wrote: S/wpprov/
+  (NOTES.md; prov/ with storeprov.py, adapters.py, planner.py, rundigest.py, k3part.py, selftest.py; cons/; drun.sh,
+  grun.sh, eref.sh, job.sh; out/, logs/, test/, pilot/, p1Acopy/, plan_dry/, vendor/, report/).
+- The coordinator's note on H (sent to WP-PROV): notes/reviews/R-T-87.md, section "Item 15", and lem:appc-closing,
+  eq:appc-split and eq:appc-budgets in proofs/P-APPC2.md (find them with grep; do not read the file whole).
+- What each consumer needs and how it was confirmed: notes/reports/WPF.md, WPE.md, WPE-K.md, WPP.md, SLAB-G.md, WPH.md,
+  W-DEC.md, W-L2.md and their notes/reviews/R-*.md; the consumers' adopted code where the reports and reviews say it is
+  (S/wpf, S/rwpf, S/wpe, S/rwpe, S/wpek, S/wpp, S/rwpp, S/slabg, S/rslabg, S/wph, S/rwph, S/wl2, S/rwl2 and so on).
+- What the store holds and how it was proved: notes/reports/WP-D.md, WP-CPL.md, WP-Z.md, WP-CPF.md, WP-CPF2.md,
+  WP-AX.md, WP-L4.md, WP-GF.md, their reviews and notes/reviews/R-WP-AX-addendum.md. The store's code, read only:
+  S/wpdp/wpd.py (15288c29), S/wpdp/code/, S/wpdp/gf/, and the frozen modules S/cplmod_p1A/, S/cpfmod2gf_p1A/,
+  S/cpfmod_p1A/, S/axmod_p1A/ (axmod.py f99b6236), and WP-L4's fixed patch as notes/reviews/R-WP-L4.md and R-WP-GF.md
+  describe it (wpd.py 042da6c7, S/wpgf/patch/ or S/rwpgf/code_fix/).
+- The text, where a quantity's definition matters: chapters/87-ten-l5.md (D^κ, the domains, 𝔰₁ and the x condition,
+  K₃) and proofs/P-APPC2.md; find labels with grep and read only the parts you need.
+- The live run, read only: S/wpdp/runs/p1A/ (config.json, levels/, store/, workers/*.log, gphi/). You may list it and
+  copy complete chunks (an .npz whose sha256 equals its .sha256), its config, levels and gphi records into S/rwpprov/ to
+  read them there; nothing else.
+
+CHECK:
+1. The inventory, §1: for each consumer, from the consumer's own code, that every per-cell or per-element input it reads
+   is in the inventory, with the right store quantity, key, level and direction (upper or lower end), read at leaves
+   only, and the right status once p1A is complete. A store quantity served in the wrong direction, or an input missing
+   from the inventory, is an M finding. Check the ϖ′ claim (lower end 0; W unchanged, computed) by rerunning it if under
+   about 1,500 CPU-s, and the replacement of 2.187 and 0.27 by element (2,1)'s gphi record (is the record's quantity
+   the one P-RES2 and R-PHI-C bounded, at the same μ, and an upper end?).
+2. The provider's proof, §2–§3, the heart of it. Read storeprov.py in full. (a) The outward map of a consumer box into
+   store coordinates in 200-bit arb: every coordinate change, and that it is outward. (b) The tiling check: that it
+   proves the plans tile each element exactly (no overlap that matters, no hole), at every level, after refinement.
+   (c) The drop rule: a cell dropped only when proved outside D^κ "at its lower-left corner". Check from the text's
+   definition of D^κ (and of the domains each case uses) that a cell whose lower-left corner is outside lies wholly
+   outside; if D^κ is not monotone in that sense, or the corner test is not outward, that is an M finding. (d) The value
+   as max (min) over every kept leaf whose closed box meets the consumer's box: boundaries, faces and corners; what
+   happens when a leaf's stored value is +∞ or NaN. (e) Leaves only: how a leaf is told from an interior record, and that
+   an interior record is never read. (f) Each binding check (digest, sha256, module md5, sidecar-to-chunk binding) and
+   that it runs before every read, not once per process if the store can change underneath. (g) The status labels: no
+   path upgrades FLOAT. (h) The adapters' [0, U] and [L, ∞]: that each consumer uses the end it is given in the
+   direction its own proof needs.
+3. The connections, §4: that WPPROV_STORE unset leaves each consumer's adopted code path unchanged (rerun a sample of the
+   bit-for-bit claims, each under about 1,500 CPU-s); that set, every value a consumer reads goes through the provider and
+   none is read from a stub without the FLOAT label.
+4. The refusals, §5.3: rerun at least three of the five damaged-copy runs in your own copies; add one damage WP-PROV did
+   not try (for example a chunk replaced by an older valid chunk with its own matching .sha256, a sidecar written by an
+   accepted module but bound to another chunk, or a level file edited to leave an overlap).
+5. The selftests: storeprov's 61 checks and hbind's 23; that each claim has a negative control that fails when the code
+   is broken (break one or two yourself in a copy).
+6. The resolution answer, §7: check E's λ 4.45–4.95 and what decides it; F's +0.393 decades and that it comes from ϖ′'s
+   upper end; G's +1.127; K₃ ≥ 1.386·10⁷ over element (1,1)'s level 0 and the 21,332.03 threshold (from config.json and
+   wpd.py); the claim that 𝔰₁ would be about 7.8 times smaller, from the x condition in the text; the pins' fall to
+   (−21.33, −21.48). Then the planner: rules R1–R6 against wpd.py's own refine, write_level and the provider's checks;
+   the dry run; its refusals; the cost per leaf; what refine-named must do in wpd.py and whether anything in the store's
+   rules forbids it. Say what a realistic refinement loop for E, F and G would cost, with the uncertainty, and what one
+   measurement would most narrow it.
+7. H fed with ends, §8: the 76 non-monotone instances; rundigest.py, drun.sh, h_conv.py and hbind.py read in full; that
+   every value of one target set comes from one store digest and one 𝔰₁^Ξ, and that each refusal fires (rerun hbind's
+   demo). Check against R-T-87's item 15 that nothing in the plan holds a certificate against another run's targets.
+8. The run plan, §9, step by step as the coordinator will run it after p1A's post-passes (coupling addq, WP-L4's install
+   and records, the ℱ addq with cpf2, the ax addq): preconditions, exact commands, what to check after each step, what
+   writes where (nothing may ever write under S/wpdp/runs/p1A except the run's own programs), and how each step is
+   undone if it goes wrong. Say what is missing for the certification of (1, D_A) to be a matter of running it.
+9. The costs, §10, and the report's statements of fact about files, md5s and counts, checked against the files.
+
+DELIVER a review at S/reader/reviews/R-WP-PROV.md. Findings graded M (a bound or enclosure that does not hold, a test
+that does not prove what it claims, a false figure, a hazard to the store or to other processes, a step of the plan that
+could lose or corrupt data, a FLOAT labelled proved), m (a gap or mislabel that changes no bound) or n (wording); each
+with file and line, what is wrong, and the fix. A fixed copy of the report at S/rwpprov/WP-PROV.fixed.md if needed; code
+changes in a copy under S/rwpprov/code_fix/ with md5s, and the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH
+THE FIXED COPY (and fixed code), or NOT CONFIRMED with what would settle it. Give the run plan the coordinator should
+use, step by step, and your estimate of the refinement loop's cost.
+
+RULES.
+- Edit no repository file and commit nothing; write your review only to S/reader/reviews/ in the scratchpad. Never write
+  in the repository root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no
+  subagents. Never push to GitHub.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh or any other program against S/wpdp/runs/p1A, never take or
+  release a claim there, never touch its STOP file, and never write anything under S/wpdp/.
+- S/wpprov/ and every other agent's directory are read only (S/wpdp/, S/cplmod_p1A/, S/cpfmod_p1A/, S/cpfmod2gf_p1A/,
+  S/axmod_p1A/, S/wpgf/, S/rwpgf/, S/rwpax/, S/wpf/, S/wpe/ and the rest); copy what you need into S/rwpprov/. Never
+  signal a process you did not start: never touch the reference rerun (PID 14955, solver_qd_fix) or p1A's workers
+  (worker.sh PIDs 11211 and 11213 and their children).
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. All four cores are busy with the reference and p1A, so your jobs run slowly: keep them small.
+  Costs in CPU-seconds. Free disk is about 4.7 GB and p1A needs it: keep your files under 300 MB.
+- Keep notes in S/rwpprov/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the run plan step by
+step; your estimate of the refinement loop's cost and the measurement that would narrow it; the review's path and md5,
+and the fixed copy's and fixed code's if any. If a write to S/reader/reviews/ is refused, put the whole review in your
+hand-back text instead.

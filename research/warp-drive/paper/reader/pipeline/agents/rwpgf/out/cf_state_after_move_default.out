@@ -1,0 +1,2 @@
+store: npz 32, sha256 32, bare npz []
+ledger rows 12 (chunks [25, 26, 28, 30, 32, 33, 34, 35, 37, 38, 40, 42]), copies matching their row 12, bad 0; superseded npz 12, sha256 12

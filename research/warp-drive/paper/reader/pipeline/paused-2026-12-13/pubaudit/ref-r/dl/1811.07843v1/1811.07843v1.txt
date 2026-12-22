@@ -1,0 +1,2808 @@
+                                               NORMALLY HYPERBOLIC TRAPPING ON ASYMPTOTICALLY
+                                                           STATIONARY SPACETIMES
+
+                                                                                      PETER HINTZ
+arXiv:1811.07843v1 [math.AP] 19 Nov 2018
+
+
+
+
+                                                  Abstract. We prove microlocal estimates at the trapped set of asymptotically Kerr
+                                                  spacetimes: these are spacetimes whose metrics decay inverse polynomially in time to a
+                                                  stationary subextremal Kerr metric. This combines two independent results. The first
+                                                  one is purely dynamical: we show that the stable and unstable manifolds of a decaying
+                                                  perturbation of a time-translation-invariant dynamical system with normally hyperbolic
+                                                  trapping are smooth and decay to their stationary counterparts. The second, independent,
+                                                  result provides microlocal estimates for operators whose null-bicharacteristic flow has a
+                                                  normally hyperbolic invariant manifold, under suitable non-degeneracy conditions on the
+                                                  stable and unstable manifolds; this includes operators on closed manifolds, as well as
+                                                  operators on spacetimes for which the invariant manifold lies at future infinity.
+
+
+
+
+                                                                                   1. Introduction
+
+                                              This paper has two independent parts: in the first (§2), we study perturbations of dy-
+                                           namical systems which exhibit normally hyperbolic trapping ‘at infinity’, and in the second
+                                           (§3) we prove microlocal estimates for solutions of pseudodifferential equations whose null-
+                                           bicharacteristic flow has this dynamical structure. The application tying the two together—
+                                           the main motivation for the present paper—concerns the study of waves on perturbations
+                                           of Kerr black holes (§4).
+                                              We first describe the dynamical result. Let X denote a closed manifold, and let V̄ ∈ V(X )
+                                           be a smooth vector field which is tangent to a submanifold Γ, which we call the trapped set;
+                                           suppose the V̄ -flow is r-normally hyperbolic at Γ for every r, see §2.4. By classical theorems
+                                           of Fenichel [Fen71] and Hirsch–Pugh–Shub [HPS77], there exist smooth stable/unstable
+                                           manifolds Γ̄s/u near Γ to which V̄ is tangent. Extending this to a dynamical system on the
+                                           ‘spacetime’
+                                                                                                   ∂
+                                                                           M = Rt × X , V0 =         + V̄ ,
+                                                                                                  ∂t
+                                           V0 is tangent to the spacetime trapped set Γ0 = Rt × Γ̄, which has unstable/stable manifolds
+                                             u/s
+                                           Γ0 = Rt × Γ̄u/s .
+                                              We consider perturbations of this dynamical system which decay as t → ∞: denoting by
+                                           Cb∞ (M) the space of functions which are bounded together with all their derivatives along
+                                           ∂t and vector fields on X , we consider
+                                                            V = V0 + Ve ,       Ve ∈ ρCb∞ (M; T X ), ρ(t) = hti−α , α > 0.                    (1.1)
+
+                                             Date: November 20, 2018.
+                                             2010 Mathematics Subject Classification. Primary 37D05, 58J47, Secondary 58J40, 83C57, 35L05.
+                                                                                             1
+2                                              PETER HINTZ
+
+
+Thus, Ve is a ‘spatial’ vector field whose components (in local coordinate systems on X )
+decay to zero at the rate ρ(t). Our first result concerns the existence and regularity of the
+perturbed stable and unstable manifolds:
+Theorem 1.1. There exist a stable manifold Γs ⊂ M and an unstable manifold Γu ⊂ M
+                                                             s/u
+to which V is tangent, and so that Γs/u is ρCb∞ -close to Γ0 . More precisely, there exist
+open neighborhoods U s/u of Γ inside of Γ̄s/u such that for T large, Γs/u ∩ t−1 ((T, ∞)) is the
+graph over (T, ∞) × U s/u of a function in ρCb∞ ((T, ∞) × U s/u ; N U s/u ).
+
+  See Theorem 2.6 for the full statement. Our proof of Theorem 1.1 is an application of
+Hadamard’s idea, called ‘graph transform’ in [HPS77], for the construction of stable and
+unstable manifolds, namely the repeated application of the time (−1) flow of V to Γs0 , which
+converges to Γs . (We can closely follow the outstanding presentation of [HPS77].) For Γu ,
+one instead starts with a piece of a V -invariant manifold over t−1 ((T, T +2)) and repeatedly
+applies the time 1 flow.1 In fact, we will deduce Theorem 1.1 from an analogous statement
+about diffeomorphisms on X which are normally hyperbolic at Γ, see Theorem 2.2.
+   Since t → ∞ along integral curves of V0 , trapping only really occurs at ‘t = ∞’. One
+can make this precise by introducing a partial compactification of M in which one adds
+a boundary {τe = 0} ∼       = X , τe = e−t . Indeed, ∂t = −τe ∂τe , hence Γ̄ ⊂ X ∼      = τe−1 (0)
+                                                                   u        ∼   −1
+is a V0 -invariant set at infinity, with unstable manifold Γ̄ ⊂ X = τe (0) and stable
+manifold (the closure of) Γs0 . From this perspective, the perturbations considered here
+have size 1/| log(τe )|α , i.e. are very far from differentiable. Such singular perturbations can
+be analyzed because the simple nature of the flow of V0 and V in the t-variable; see also
+Remark 2.4. Figure 1.1 illustrates Theorem 1.1 from this point of view.
+
+                                          X
+                                                       Γ̄s
+                                               Γ                Γ̄u   “t = ∞”
+                                                                           t
+
+                                  M                        Γs
+
+
+                                         Γs0
+
+         Figure 1.1. Illustration of Theorem 1.1 from a compactified perspective,
+         with the (canonical) stable manifold Γs shown.
+
+   Our second, independent, result describes the propagation of microlocal Sobolev regu-
+larity for solutions of non-elliptic pseudodifferential operators P ∈ Ψm whose null-bichar-
+acteristic flow, i.e. the flow of the Hamilton field Hp of its principal symbol p within the
+characteristic set p−1 (0), has a normally hyperbolic invariant manifold Γ ⊂ p−1 (0). We
+first describe this in a simple setting. Let X be a closed manifold and suppose
+                                 P ∈ Ψm (X),       P − P ∗ ∈ Ψm−2 (X),
+    1Thus, Γs is a ‘canonical’ object, i.e. independent of choices, whereas Γu is ‘non-canonical’, as it does
+depend on the choice of some initial V -invariant piece.
+                   TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                3
+
+
+is a classical ps.d.o. with principal symbol p = σ(P ) and characteristic set Σ = p−1 (0) ∩
+(T ∗ X \ o); suppose there exists a conic, normally hyperbolic submanifold Γ ⊂ Σ for the
+Hp -flow, of codimension 2 and with conic stable/unstable manifolds Γs/u ⊂ Σ (defined in
+a small neighborhood of Γ) of codimension 1. Assume that the Poisson bracket of defining
+functions of Γs/u inside of Σ, extended to functions on T ∗ X, does not vanish at Γ, and
+assume that in a neighborhood of Γ there exists an order function (non-vanishing and
+homogeneous of degree 1 in the fibers of T ∗ X \ o) that commutes with Hp . Then:
+Theorem 1.2. Let v ∈ D0 (X), P v = f , and s ∈ R. Suppose WFs+1 (v) ∩ (Γs \ Γ) = ∅ and
+WFs−m+2 (f ) ∩ Γ = ∅. Then WFs (v) ∩ Γ = ∅. The same conclusion remains valid when
+instead WFs+1 (v) ∩ (Γu \ Γ) = ∅.
+
+   (See Example 3.5 for an explicit operator P to which this theorem applies.) One can
+also allow P to be a principally scalar operator acting on sections of a vector bundle,
+and one can furthermore allow for a non-trivial skew-adjoint part 2i        1
+                                                                              (P − P ∗ ) ∈ Ψm−1
+as long as its principal symbol has a suitable positive upper bound; see Remark 3.6 for
+details. Thus, microlocal regularity can be propagated into the trapped set, where we can
+control v with two derivatives less relative to elliptic estimates. Recall here that a point
+(x0 , ξ0 ) ∈ T ∗ Rn , ξ0 6= 0, does not lie in WFs (u) for a distribution u ∈ D 0 (Rn ) iff there
+exist cutoff functions φ ∈ Cc∞ (Rn ), ψ ∈ C ∞ (Sn−1 ) with φ(x0 ) 6= 0, ψ(ξ0 /|ξ0 |) 6= 0, such that
+hξis ψ(ξ/|ξ|)φu(ξ)    ∈ L2 (Rnξ ), where fb(ξ) = e−ixξ f (x)dx denotes the Fourier transform.
+                                                R
+              c
+   We really prove quantitative estimates for Sobolev norms of the microlocalization of v
+to a small neighborhood of Γ: if B0 , B1 , G ∈ Ψ0 (X) are such that the elliptic set Ell(B0 )
+of B0 contains Γ, furthermore WF0 (B0 ) ⊂ Ell(G), and all backwards null-bicharacteristics
+from WF0 (B0 ) either tend to Γ or enter Ell(B1 ) in finite time, all while remaining in Ell(G),
+then                                                                         
+                  kB0 vkH s ≤ C kGP vkH s−m+2 + kB1 vkH s+1 + kvkH −N .                    (1.2)
+See Figure 1.2.
+                                    Γu
+
+                                                          B1
+                                                  B0
+                                                    Γ
+                                         B1
+
+
+                               Γs
+        Figure 1.2. Illustration of Theorem 1.2: shown are the elliptic sets of B1
+        (where we require a priori H s+1 control of u) and B0 (where we conclude
+        H s regularity of u).
+
+  For v ∈ C ∞ (X), such an estimate can be proved by a simple adaptation of the elegant
+semiclassical argument of Dyatlov [Dya16], which proceeds by assuming that a constant
+C for which this estimate holds does not exist, and reaching a contradiction using defect
+measures [Gér91, LP93, Tar90] and their concentration/Lipschitz properties along Γu . In
+order to conclude regularity of v at Γ as in Theorem 1.2 however, we proceed directly
+4                                          PETER HINTZ
+
+
+using positive commutator estimates (together with a standard regularization argument);
+the argument is described in §3.2 and sketched after Theorem 1.3 below. (We remark that
+the proof takes place entirely in the standard pseudodifferential calculus on X, i.e. it is
+                                                       m .) An added benefit, important for
+only utilizes quantizations of symbols in the class S1,0
+applications to nonlinear problems, is the (in principle) quantitative control of the constant
+C on Sobolev norms of the coefficients of P . See Remarks 3.4 and 3.11.
+   For us, the main interest lies in analogues of Theorem 1.2 when the trapped set is ‘at
+infinity’ as explained after Theorem 1.1. We refer the reader to §3.2 for the general mi-
+crolocal result; here, we merely describe the special case of asymptotically Kerr spacetimes.
+Recall that a (stationary) Kerr spacetime is a manifold
+                         M ◦ = Rt × X,       X = (r+ , ∞)r × S2 ⊂ R3x ,
+equipped with a certain Lorentzian metric g0 of signature (+, −, −, −) which is stationary:
+L∂t g0 = 0. (The metric, given in (4.1), depends on two real parameters m, a, the black hole
+mass and angular momentum; we only consider the subextremal case 0 ≤ |a| < m.) Here,
+r+ > 0 is the radius of the event horizon of the black hole. Let G0 (ζ) = |ζ|2g−1 , ζ ∈ T ∗ M ◦ ,
+                                                                               0
+and denote the future component of the characteristic set, i.e. the collection of future light
+cones, by
+                     Σ0 = {ζ ∈ T ∗ M ◦ \ o : G0 (ζ) = 0, g0−1 (ζ, dt) > 0}.
+The lifted (future) null-geodesic flow of g0 is the flow of the Hamilton vector field HG0
+on Σ0 . Since all notions of interest here are conic in the fibers of T ∗ M ◦ , let us pass to
+the cosphere bundle S ∗ M ◦ = (T ∗ M ◦ \ o)/R+ , where R+ acts by dilations on the fibers;
+the rescaled vector field HG0 |ζ := (g0−1 (ζ, dt))−1 HG0 |ζ , which is homogeneous of degree 0
+in the fibers, descends to a vector field on Σ0 , identified with a subset of S ∗ M ◦ . The
+feature of interest of the HG0 -flow here is the existence of a smooth, conic, flow-invariant
+trapped set Γ0 = Rt × Γ ⊂ Σ0 : null-geodesics in Γ0 never escape to r = r+ or r = ∞ and
+instead, when projected to X, remain in a compact subset of X. The HG0 -flow in Σ0 is
+r-normally hyperbolic for every r at Γ0 , as described in §§2.4 and 4. This was first observed
+by Wunsch and Zworski [WZ11] for slowly rotating Kerr black holes, and proved in the full
+subextremal range by Dyatlov [Dya15a]; see also [Vas13] for the Kerr–de Sitter case. The
+unstable/stable manifolds
+                                     u/s
+                                    Γ0     = Rt × Γ̄u/s ⊂ Σ0 ,
+consisting of those covectors ζ ∈ Σ0 for which the backward/forward integral curve with
+initial condition ζ tends to Γ0 , are smooth conic codimension 1 submanifolds.
+   We consider metric perturbations g = g0 + ge of g0 which are asymptotically (as t → ∞)
+stationary: analogously to (1.1), we assume
+                                             ge ∈ ρCb∞ ,
+i.e. all components of ge in (t, x)-coordinates are ρ(t) = hti−α times functions in Cb∞ (M ◦ ).
+The rescaled Hamilton vector field HG of G(ζ) = |ζ|2g−1 on the perturbed future part Σ
+of the characteristic set G−1 (0) ⊂ S ∗ M ◦ fits (after a coordinate change in S ∗ M ◦ and
+an additional rescaling) into the framework of Theorem 1.1, providing us with perturbed
+                                                                    s/u
+stable/unstable manifolds Γs/u which are ρCb∞ -perturbations of Γ0 .
+   We then study the propagation of weighted (in t) uniform (as t → ∞) microlocal Sobolev
+regularity of solutions of wave equations on (M, g). Working in t ≥ 1, we say that (x0 , ζ0 ),
+                   TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                5
+
+
+with ζ0 = σ0 dt + ξ0 ∈ R dt ⊕ Tx∗0 X non-zero, does not lie in WFs,r      cu (v) for a distribution
+v ∈ t−r H −N (R4t,x ) if there exists a cutoff χ = χ(t), identically 1 for sufficiently large t, and
+cutoffs φ ∈ Cc∞ (X) (non-zero at x0 ) and ψ ∈ C ∞ (S3 ) (non-zero at ζ0 /|ζ0 |, defined using the
+Euclidean norm on R4 ∼     = R dt ⊕ Tx∗0 X) such that
+                        hζis ψ(ζ/|ζ|)F(tr χφv)(ζ) ∈ L2 (R4ζ ), ζ = (σ, ξ),
+where F(f )(σ, ξ) = e−i(σt+ξx) f (t, x)dt dx is the spacetime Fourier transform. Thus,
+                        R
+WFs,r                                                                                s
+     cu (v) captures those positions and spacetime frequencies where weighted (by hζi ) am-
+plitudes of high frequency components (in conic directions in the momentum variable) of
+tr v fail to be square integrable in spacetime.
+Theorem 1.3. Let v ∈ t−r H −N (R4 ), g v = f . Suppose that WFs+1 (v) ∩ Γs = ∅ and
+  s+1,r
+WFcu    (v) ∩ (Γ̄s \ Γ) = ∅; suppose further that WFs,r                     s,r
+                                                    cu (f ) ∩ Γ = ∅. Then WFcu (v) ∩ Γ = ∅.
+
+   The proof of this theorem depends crucially on the aforementioned breakthrough work
+[WZ11], as it strongly uses the dynamical (normally hyperbolic) nature of the trapping; in
+contrast, the special algebraic structure of the trapped set of Kerr, namely the complete
+integrability of the null-geodesic flow which allows for separation of variables, is irrelevant
+(except insofar it is useful for actually proving the normal hyperbolicity), and in fact by
+itself seems to be insufficient for proving this theorem, as exact control of the perturbed
+(and in general certainly not completely integrable) dynamics of g is strongly used in the
+proof.
+   Theorem 1.3 is closely related to the estimates in [WZ11, Dya15b, Dya16] for semiclassical
+operators; we discuss this further below. There is an analogous statement for propagation
+from the unstable manifold into Γ, as well as extensions to principally scalar, non-self-
+adjoint (with suitable upper bound on the subprincipal symbol) operators between vector
+bundles. Thus, uniform microlocal regularity propagates from a punctured neighborhood of
+Γ within Γs into Γ, with derivative losses as in Theorem 1.2. This theorem can be phrased
+more naturally on a compactification of M to a manifold with boundary
+                                    [0, ∞)τ × X ,    τ := t−1 ,                               (1.3)
+in which case WFs,r
+                cu (v) is the (complete) cusp wave front set of v; we explain these notions
+in §3.2.1, following [MM99, Vas]. The trapped set Γ then lies over τ = 0, while the stable
+manifold is the closure Γs t Γ̄s of Γs , where one views Γ̄s ⊂ {τ = 0}. As in the closed
+manifold setting, we prove Theorem 1.3 by means of a positive commutator argument
+(now employing the cusp pseudodifferential algebra) inspired by [Dya16]; this provides
+quantitative microlocal bounds in weighted Sobolev spaces analogous to (1.2).
+   A key ingredient of the proof is that the microlocalization Φu v of v (i.e. microlocalizing
+in a weak manner away from Γu ), where Φu quantizes a defining function of Γu , satisfies
+a pseudodifferential equation which effectively has a damping term at Γ; for this step it
+is crucial that Γu be exactly invariant by the HG -flow (rather than merely asymptotically
+so, as is the case for Γu0 ); this is discussed after equation (3.28). Using a quantitative
+version of real principal type propagation based on a careful construction of commutants
+and Gårding’s inequality, this equation implies that the squared t−r H s mass of v is evenly
+spread out along Γ̄u . On the other hand, quantitative propagation for g v = f and the
+unstable nature of the HG -flow on Γ̄u imply that the squared mass on Γ̄u , but with distance
+from Γ between δ and 1, can be bounded by log(δ −1 ) times the squared mass δ-close to Γ,
+6                                            PETER HINTZ
+
+
+which is ∼ δ (plus contributions from u away from Γ̄u , and from f ). Since δ log(δ −1 )  1
+for small δ > 0, this provides the desired bound of v near Γ.
+   Previously, spacetime bounds at normally hyperbolic trapping were obtained by the
+author in joint work with Vasy [HV14]; these took place on exponentially weighted (grow-
+ing) function spaces, or on unweighted but mildly degenerate (at Γ) function spaces when
+studying symmetric operators. Here, we obtain estimates for non-symmetric operators on
+polynomially weighted (possibly decaying), or even mildly exponentially decaying function
+spaces, though with additional loss of regularity; see Remarks 3.10 and 4.7. The more del-
+icate estimates we prove here were not needed in the analysis of quasilinear waves on (and
+the nonlinear stability of) Kerr–de Sitter spacetimes [HV16, HV18b], since the exponential
+decay of metric perturbations there implied that estimates on exponentially growing func-
+tion spaces together with an exact analysis of the stationary (exact Kerr–de Sitter) model
+were sufficient to prove exponential decay to a finite sum of resonant states (mode solu-
+tions); in particular, one could in principle have used separation of variable techniques at
+the trapped set in those works, akin to [Dya11b, Dya12], though this would have distracted
+from the conceptual, namely dynamical, reason for having (high energy) estimates at the
+trapped set.
+   Most prior results on microlocal estimates at normally hyperbolic trapping take place
+in the semiclassical setting, which is closely related, via the Fourier transform in time,
+to estimates for stationary (time-translation-invariant) problems. This is the context of
+[WZ11, Dya16, DZ13] as well as the fine analysis of resonances associated with normally
+hyperbolically trapped sets by Dyatlov [Dya15b]; see Gérard–Sjöstrand [GS87] and Chris-
+tianson [Chr07] for the case of isolated hyperbolic orbits. Nonnenmacher–Zworski [NZ13]
+study estimates at trapped sets when the stable and unstable normal bundles have low
+regularity. We also mention the work by Bony–Burq–Ramond [BBR10] who prove that a
+loss of semiclassical control (powers of h−1 ), which heuristically corresponds to a loss of
+control in the Sobolev regularity sense in (1.2),2 does occur in the presence of trapping; see
+also Ralston [Ral69]. We refer the reader to the excellent review articles [Zwo17, Wun12]
+as well as [DZ18, §6.3] for further references in these directions.
+   The study of waves on Schwarzschild and Kerr spacetimes has a long history, start-
+ing with [Wal79, KW87]; Tataru [Tat13] and Dafermos–Rodnianski–Shlapentokh-Rothman
+[DRSR16] proved sharp polynomial decay for scalar waves on all subextremal Kerr space-
+times, see also [BS06, FKSY06, TT11, DSS11, DSS12, Toh12, Luk13, AB15a, AB15b] and
+the recent [DHR16, DHR17] for the linear stability of the Schwarzschild solution and re-
+lated problems for slowly rotating Kerr. Aretakis [Are12] obtained results on extremal
+Kerr spacetimes. Resonance expansions for scalar waves on Kerr–de Sitter spacetimes were
+proved by Dyatlov [Dya11b, Dya11a, Dya12] and Vasy [Vas13], following Bony–Häfner
+[BH08] and building on the work of Sá Barreto–Zworski [SBZ97]; see also [MSBV14].
+Many of these results rely on delicate separation of variables techniques at the trapped
+set; the work [WZ11] was the first to utilize the (stable under perturbations!) dynami-
+cal nature of the flow directly. For tensor-valued waves in the presence of trapping, see
+[Hin17, HV18a, HV18b, Hin18].
+    The plan of the paper is as follows.
+
+
+    2We encourage the reader to compare [HV16, Theorem 4.7] with the estimate (1.2).
+                    TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                      7
+
+
+      • In §2, we prove the dynamical results on perturbations of dynamical systems with
+        normally hyperbolic invariant sets, in particular proving Theorem 1.1.
+      • In §3, we establish the microlocal propagation results, Theorem 1.2 and the pseu-
+        dodifferential generalization of Theorem 1.3.
+      • In §4, we combine the first two parts, thus obtaining a description of trapping
+        on asymptotically Kerr spacetimes, and the accompanying microlocal estimates of
+        Theorem 1.3.
+We stress that §2 and §3 are independent and can be read in any order.
+
+Acknowledgments. This project grew out of an ongoing collaboration with András Vasy,
+who sketched the proof of the estimate (1.2); I am very grateful to him for many useful
+discussions. I would also like to thank Semyon Dyatlov, Long Jin, and Maciej Zworski
+for helpful conversations and suggestions. This research was conducted during the time I
+served as a Clay Research Fellow, and I would like to thank the Clay Mathematics Institute
+for its support.
+
+                              2. Stable and unstable manifolds
+
+   In this first, dynamical, part of the paper, we closely follow the arguments and notation
+of [HPS77].
+
+2.1. Function spaces and Lipschitz jets. Denote by
+                                            0 < ρ ∈ C ∞ (R)
+a weight which is monotonically decreasing with limt→∞ ρ(t) = 0, and so that
+                                       |ρ(k) | ≤ Ck ρ ∀ k ∈ N0 .                                      (2.1)
+For example, one can take ρ(t) = hti−α or e−αt with α > 0 fixed. (These are natural choices
+for asymptotically Kerr, resp. Kerr–de Sitter spaces.) Let X denote a closed manifold3 and
+put
+                                      M = Rt × X .
+              0
+Denoting by Cb (M) the space of bounded continuous functions, we define
+              Cbr (M) := {u ∈ Cb0 (M) : V1 . . . Vk u ∈ Cb0 (M) ∀ 1 ≤ k ≤ r,
+                                                                                                      (2.2)
+                                                      Vi ∈ V(X ) ∪ {∂t }, i = 1, . . . , k},
+and Cb∞ (M) :=            r
+                  T
+                    r∈N Cb (M). The weighted analogues are
+                   ρCbr (M) := {u : M → R : u/ρ ∈ Cbr (M)},           r ∈ N0 ∪ {∞}.
+Note that by (2.1), differentiation along ∂t or V ∈ V(X ) gives continuous maps ρCbr → ρCbr−1
+for all r ≥ 1. For open sets U ⊂ M, we denote the space of restrictions to U by
+                                   ρCbr (U) = {u|U : u ∈ ρCbr (M)}.
+If E → X is a vector bundle and
+                                             πX : M → X                                               (2.3)
+  3All our arguments below will be local near the closed positive codimensional submanifold Γ; the structure
+of X away from Γ will be irrelevant.
+8                                              PETER HINTZ
+
+
+denotes the projection, we similarly define C ∞ (M; πX  ∗ E) and ρC ∞ (M; π ∗ E) using local
+                                                                              X
+trivializations of E or, equivalently, using a connection to differentiate sections of E along
+vector fields on X .
+    We recall from [HPS77, §3] the useful notion of Lipschitz jets:
+Definition 2.1. Let (X, dX ) and (Y, dY ) denote two metric spaces, and fix a point x ∈ X.
+     (1) We say that the continuous maps g1 , g2 : X → Y , defined near x, are tangent at x
+         iff g1 (x) = g2 (x) and
+                                                       dY (g1 (x0 ), g2 (x0 ))
+                           dx (g1 , g2 ) := lim sup                            = 0.
+                                              x0 →x        dX (x, x0 )
+     (2) The Lipschitz jet of a continuous function g : X → Y at x, denoted Jx g, is the
+         equivalence class of g modulo tangency at x, i.e. the set of all continuous maps
+         defined near x which are tangent to g at x.
+     (3) The set of Lipschitz jets of maps carrying x into y is denoted
+                J(X, x; Y, y) = {Jx g : g is a continuous map X → Y, g(x) = y}.
+     (4) For j1 , j2 ∈ J(X, x; Y, y), we define d(j1 , j2 ) := dx (g1 , g2 ), where gi is a representa-
+         tive of ji ; this is independent of the choices of representatives.
+     (5) Denoting by y the constant map X → Y , x0 7→ y, we define by
+                                     Lx g := d(Jx g, Jx y) ∈ [0, ∞]
+         the Lipschitz constant of g at x.
+     (6) We define the space of bounded Lipschitz jets by
+
+                      J b (X, x; Y, y) := {j ∈ J(X, x; Y, y) : d(j, Jx y) < ∞}.
+         If X, Y are differentiable manifolds, we set
+          J d (X, x; Y, y) := {j ∈ J b (X, x; Y, y) : j has a differentiable representative}.
+
+  If X, Y are Banach spaces, we recall from [HPS77, Theorem (3.3)] that J b (X, 0; Y, 0),
+equipped with the norm |j| := d(j, 0), is a Banach space, and J d (X, 0; Y, 0) is a closed
+subspace.
+    We record that if a ∈ ρCb1 (R × Rn ), then there exists C > 0 such that
+                   |a(t, x) − a(t0 , x0 )| ≤ C ρ+ (t, t0 )|t − t0 | + ρ− (t, t0 )|x − x0 | ,
+                                                                                          
+                                                                                                 (2.4)
+                   ρ+ (t, t0 ) := max{ρ(t), ρ(t0 )},      ρ− (t, t0 ) := min{ρ(t), ρ(t0 )};
+in fact, we can take C = sup(t,x) (L(t,x) (a)/ρ(t)).
+
+2.2. An invariant section theorem. As an illustration of the relevant techniques, and
+as a technical tool for later, we prove existence and higher regularity of invariant sections
+for fiber contractions; this is a version of [HPS77, Theorem 3.5].
+Theorem 2.2. Let r ∈ N. Let X be a closed Riemannian manifold, and let X1 be an open
+subset. Let f¯: X1 → X be a smooth map which is a diffeomorphism onto its image, and
+                   TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                9
+
+
+suppose f¯ overflows X1 : f¯(X1 ) ⊃ X1 . Let moreover Ē → X be a vector bundle equipped
+with a fiber metric, and let `¯: Ē|X1 → Ē be a fiber bundle map4 covering f¯. Let
+                    αx := kDf¯(x) f¯−1 k,     kx := sup kDe (`|Ēx )k,       x ∈ X1 ,
+                                                    e∈Ēx
+
+denote the base contraction and fiber expansion, respectively, and suppose that
+                                       sup kx , sup kx αxr < 1.                               (2.5)
+                                       x∈X1       x∈X1
+                                          ¯
+Let σ̄ : X1 → Ē|X1 denote the unique `-invariant               ¯
+                                                  section, i.e. `(σ̄(X1 ))∩ Ē|X1 = σ̄(X1 ), which
+             r 5
+is of class C .
+   Let M = Rt × X and M1 = Rt × X1 , and put f0 (t, x) = (t − 1, f¯(x)) for (t, x) ∈ M1 .
+With E0 := πX  ∗ Ē denoting the pullback bundle, π : M → X being the projection, extend `¯
+                                                   X
+                                     ¯ e)) which covers f0 . The section σ0 (t, x) = (t, σ̄(x)) is
+to the map `0 : (t, x, e) 7→ (t − 1, `(x,
+a stationary and invariant section for `0 .
+   Let next f : M1 → M and ` : E0 |M1 → E0 be ρCbr -perturbations of f0 and `0 , defined for
+t > t0 with t0 ∈ R fixed, with ` covering f . That is, fix a finite cover of X 1 by coordinate
+                                                                                 ˘ x, e)) in local
+systems, and fix trivializations of Ē over these; write `(t, x, e) = (f (t, x), `(t,
+                  ˘
+coordinates, with `(t, x, e) valued in the fibers of E0 , likewise for `0 ; then
+                            f (t, x) − f0 (t, x) = fe(t, x),    fe(t, x) ∈ ρCbr ,
+                        ˘ x, e) − `˘0 (t, x, e) = `(t,
+                        `(t,                      e x, e),      e x, e) ∈ ρC r .
+                                                                `(t,        b
+
+Furthermore, assume πT fe(t, x) = 0 where πT : R × X → R projects onto the first factor.
+   Then there exists an `-invariant section σ` : M1 → E0 , defined for t > t0 , that is,
+`(σ` (M1 ∩ {t > t0 + 1})) ∩ E0 |M1 = σ` (M1 ∩ {t > t0 }), such that
+                                       σ` − σ0 ∈ ρCbr (M1 ; E0 ).
+This section is unique among sections σ` with σ` − σ0 ∈ ρCb0 .
+
+  For a linear transformation A between two normed vector spaces, we put
+                                        m(A) := inf kAxk.
+                                                    kxk=1
+
+Proof of Theorem 2.2. We shall follow [HPS77, §3] closely; the strategy is to show that the
+perturbation fe does not destroy the contraction properties of the stationary model f0 . By
+replacing Ē with a vector bundle Ē ⊕ Ē 0 for suitable Ē 0 → X , we may assume that Ē is trivial
+with typical fiber denoted E; we extend `¯ by mapping (x, e ⊕ e0 ) 7→ `(x, ¯ e) ⊕ 0, similarly for
+`0 , `; note that an invariant section is necessarily valued in E ⊕ 0. It suffices to construct
+σ as a section over
+                               M1 () := {(t, x) ∈ M1 : t > −1 }
+for any small  > 0, as σ in t > t0 can be reconstructed from this by repeated application
+of `. At first, we will seek the invariant section in the space
+              Σ0 () := {sections σ : M1 () → E0 : |σ(t, x) − σ0 (t, x)| ≤ CΣ ρ(t)},
+  4That is, we do not require it to be fiber-linear.
+  5This is the content of the first part of [HPS77, Theorem 3.5].
+10                                              PETER HINTZ
+
+
+where CΣ will be specified later, see (2.9). We then wish to consider the map `] on Σ0 (),
+defined by
+                            `] σ(t, x) = `σf −1 (t, x), (t, x) ∈ M1 ();
+this is a ‘graph transform’ of σ: the graph of `] σ is the image of the graph of σ under `.
+We first need to check that f −1 is well-defined and maps M1 () into itself.
+   Step 1: control of f −1 . First, we show (using fe ∈ ρC 1 ) that f |M () is injective for small
+                                                                     b               1
+ > 0. Indeed, f (t, x) = f (t0 , x0 ) requires t0 = t; but then, in geodesic coordinates centered
+at x ∈ X1 and f¯(x), working in a geodesic ball around x with small radius 0 (which we
+will take small, independently of ), and letting µx := m(Dx f¯) = αf−1    ¯−1 (x) > 0,
+
+                 |f (t, x) − f (t, x0 )| ≥ |f0 (t, x) − f0 (t, x0 )| + |fe(t, x) − fe(t, x0 )|
+                                                                      |x − x0 |,
+                                                                    
+                                         ≥ µx − o(1) − Cρ(t)e                        0 → 0,
+where Ce is the Lipschitz constant of ρ−1 fe. This implies injectivity of f restricted to small
+geodesic balls in X provided t is sufficiently large; the injectivity of f¯ on the compact set
+X1 then implies the injectivity of f on M1 () for  > 0 small.
+  Given t large and y ∈ X1 , we can then solve f (t + 1, x) = (t, y) with x ∈ X1 . Indeed,
+working in local coordinates, the map
+                               x 7→ f¯−1 y − πX fe(t + 1, x) ,
+                                                            
+                                                                                     (2.6)
+for x in an 0 -neighborhood of f¯−1 (y), is well-defined for large t (thus small fe) by the
+overflow assumption on f¯, and is a contraction, again since fe and its Lipschitz constant
+decay as t → ∞. From this construction, we infer that the inverse map
+                      g : M1 () → M1 (),          g(t, y) = f −1 (t, y) = (t + 1, x),
+satisfies Lipschitz bounds
+                 |πX g(t, y) − πX g(t, y 0 )| ≤ (αf¯−1 (y) + o(1) + Cρ(t))|y
+                                                                    e        − y0|
+                                                                                                               (2.7)
+                                               ≤ (αf¯−1 (y) + o(1))|y − y 0 |,            → 0,
+when |y − y 0 | <  and t > −1 . Writing g0 (t, y) = f0−1 (t, y) = (t + 1, f¯−1 (y)), we also note
+that
+                                  |g(t, y) − g0 (t, y)| ≤ Cρ(t)
+                                                          e                                    (2.8)
+using the description of πX g(t, y) as the fixed point of (2.6).
+  Step 2: existence and uniqueness in ρCb0 . This uses the r = 1 assumptions. Denote by
+πE : E0 → E denote the projection onto the fiber, and write sections of E0 as
+                                  σ(t, x) = (t, x, σ̆(t, x)),      σ̆ = πE σ.
+Equip Σ0 () with the (complete) C 0 metric.              For x = πX g(t, y) and x0 = πX g0 (t, y), and
+using (2.8), we thus have
+     |`] σ(t, y) − σ0 (t, y)|
+         = |`] σ(t, y) − ((`0 )] σ0 )(t, y)|
+         = |`(g(t, y), σ̆(g(t, y))) − `0 (g0 (t, y), σ̆0 (g0 (t, y)))|
+         ≤ |(`˘ − `˘0 )(g(t, y), σ̆(g(t, y)))| + |`˘0 (g(t, y), σ̆(g(t, y))) − `˘0 (g(t, y), σ̆0 (g(t, y)))|
+                 + |`˘0 (g(t, y), σ̆0 (g(t, y))) − `˘0 (g0 (t, y), σ̆0 (g(t, y)))|
+                    TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                      11
+
+
+                 + |`˘0 (g0 (t, y), σ̆0 (g(t, y))) − `˘0 (g0 (t, y), σ̆0 (g0 (t, y)))|
+         ≤C
+          e1 ρ(t) + kx |σ̆(g(t, y)) − σ̆0 (g(t, y))| + C0 Cρ(t)
+                                                          e     + kx0 C0 Cρ(t)
+                                                                         e
+         ≤ CΣ ρ(t),
+
+where C    e1 , C,
+                e resp. C0 , are upper bounds for `,
+                                                   e the Lipschitz constant of fe (via (2.8)), resp.
+                                                         e + kx ) ≤ CΣ , which can be arranged
+`0 , σ̆0 ; the final inequality requires C1 + kx CΣ + C0 C(1
+                                         e
+                                                                 0
+to hold for all x by fixing
+
+                                 CΣ > C1 +C1−K
+                                            0 C(1+K)
+                                          e       e
+                                                     ,         K := sup kx .                          (2.9)
+                                                                       x∈X1
+
+Thus `] σ ∈ Σ0 (). We further estimate for σ, σ 0 ∈ Σ0 ():
+           |`] σ(t, y) − `] σ 0 (t, y)| ≤ (ky + o(1))|σ(t + 1, y) − σ 0 (t + 1, y)|,         → 0.
+The contraction mapping principle implies the existence of a unique invariant section of `] ,
+                                          σ` ∈ Σ0 () ⊂ σ0 + ρCb0 .
+
+   Step 3: Lipschitz regularity (r = 1). Using the assumptions for r = 1, we next prove that
+σ` is Lipschitz; this uses the estimate (2.7). Consider the space of sections
+                        Σ() := σ ∈ Σ0 () : L(t,x) (σ̆ − σ̆0 ) ≤ CΣ ρ(t) .
+                                
+                                                                                      (2.10)
+Here, the Lipschitz constant is defined using the triviality of Ē by
+                                                         |σ̆(s, y) − σ̆(t, x)|Ēx
+                             L(t,x) (σ̆) := lim sup                               ,                  (2.11)
+                                              (s,y)→(t,x) |s − t| + d(y, x)
+
+where d is the Riemannian distance function on X . We contend that `] (σ) ∈ Σ() for
+σ ∈ Σ(). Indeed, for (t + 1, x) = g(t, y), we have the bound
+     L(t,y) (πE (`] σ − σ0 )) ≤ L(t,y) (πE (`σ − `0 σ)g) + L(t,y) (πE (`0 σ − `0 σ0 )g)
+                                                                                            
+                              ≤ L(t,y) (`)L
+                                        e (t+1,x) (σ̆) + L(t,y) (πE `0 )L(t+1,x) (σ̆ − σ̆0 ) L(t,x) (g)
+                                                                               
+                              ≤ Cρ(t)(C
+                                e         0 + CΣ ρ(t)) + kf¯−1 (y) CΣ ρ(t + 1) (αf¯−1 (y) + o(1))
+                              ≤ (kx αx + o(1))CΣ ρ(t),              →0
+
+where in the last step we used |f¯−1 (y) − x| ≤ Cρ(t)
+                                                e     from (2.8), and also that CC
+                                                                                e 0 + kx CΣ <
+CΣ by our choice of Σ. In view of assumption (2.5), this proves our contention. Applying
+the contraction mapping principle produces a unique `] -invariant section in Σ(), which
+must be equal to that constructed in the previous step. Thus,
+                                                   σ` ∈ Σ().
+
+   Step 4: pointwise differentiability (r = 1). As in [HPS77, §3], consider the bundle J b →
+f (M1 ()) =: M2 (), where the base is equipped with the discrete topology;6 the fibers are
+                    b
+                   J(t,x) = {J(t,x) σ ∈ J b (M2 (), (t, x); E0 , σ` (t, x)) : σ ∈ Σ()},
+
+  6This circumvents difficulties in giving J b the structure of a Banach bundle over M () with its usual
+                                                                                            2
+topology; see also the proof of [HPS77, Theorem (3.5)].
+12                                           PETER HINTZ
+
+
+where we define σ` = σ on M1 () and σ` (t, x) = `(σ(g(t, x))) for (t, x) ∈ M2 () \ M1 (),
+and membership in Σ() near such (t, x) is defined by the bounds in (2.10). The bundle
+map ` induces a bundle map J` on J b |M1 () , covering f , by
+                                      J`(J(t,x) σ) = Jf (t,x) (`] σ).
+This is well-defined by the estimates from the previous step. It is also a fiber contraction:
+        |J`(J(t,x) σ) − J`(J(t,x) σ 0 )| = Lf (t,x) (πE `σg − πE `σ 0 g)
+                                       ≤ Lσ` (t,x) (πE `)L(t,x) (σ − σ 0 )Lf (t,x) (g)
+                                                                                            0
+                                       ≤ (kx + Cρ(t))(α
+                                               e
+                                                        f¯−1 πX f (t,x) + o(1))L(t,x) (σ − σ )
+                                       ≤ (kx αx + o(1))L(t,x) (σ − σ 0 ),          → 0,
+by (2.7). The contraction mapping principle produces a unique bounded J`-invariant sec-
+tion σJ` of J. On the other hand, Jσ` is a bounded section of J b which by construction is
+J`-invariant, hence
+                                          Jσ` = σJ` .
+Now, J` preserves the closed subbundle J d → M2 () of Lipschitz jets of differentiable
+sections, as g is differentiable whenever f is. Thus, σJ` is necessarily a section of J d ,
+proving the pointwise differentiability of σ` .
+   Step 5: ρCb1 -regularity. Consider the bundle L → M2 (), where the base carries its
+standard topology again, and the fibers of L are spaces of linear maps:
+                                   L(t,x) = L(T(t,x) M, (E0 )(t,x) ).
+We shall work in the subbundle
+                        B(t,x) = {P ∈ L(t,x) : kP − D(t,x) σ0 k ≤ CΣ ρ(t)},
+on which we have a bundle map L` which acts on P ∈ L(t,x) by
+                              graph(L`(P )) = (Dσ(t,x) `)(graph(P ))
+where on the right, we write, using the triviality of E0 ,
+                      graph(P ) := {ξ + P ξ : ξ ∈ T(t,x) M} ⊂ T(t,x,σ̆(t,x)) E0 ,
+similarly on the left. The previous estimates show that L`, which covers the base map
+f , contracts the fibers by kx αx + o(1), hence, using the contraction mapping principle as
+before, there exists a unique bounded invariant section of L`, denoted
+                                            σL` : M1 → B.
+Since ` is C 1 , so L` is C 0 , the section σL` is necessarily equal to the unique continuous
+invariant section. The (a priori discontinuous) section Dσ` of B must be equal to σL` and
+is therefore continuous, which gives
+                                             σ` − σ0 ∈ ρCb1
+under the r = 1 assumptions.
+  Step 6: ρCbr -regularity. We argue inductively. Thus, assume σ` − σ0 ∈ ρCbr−1 , r ≥ 2.
+Consider again the map L` from the previous step: under the ρCbr -assumptions of the
+theorem, L` is a ρCbr−1 -perturbation of its stationary analogue L`0 , and it contracts fibers
+by kx αx + o(1). Therefore, it satisfies the ρCbr−1 -assumptions of the theorem, which implies
+that σL` − σL`0 ∈ ρCbr−1 . Therefore, σ` − σ0 ∈ ρCbr , finishing the inductive step.        
+                    TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                      13
+
+
+2.3. Stable/unstable manifold theorem for maps. We now turn to the main dynam-
+ical result of this paper. Let X denote a closed n-dimensional (n ≥ 1) manifold. We make
+the following assumptions:
+  (I.1) Γ is a closed C ∞ submanifold of X ;
+  (I.2) f¯: X → X is a C ∞ map so that f¯(Γ) = Γ, and there exists an open neighborhood
+        U of Γ so that f¯: U → f¯(U) is a diffeomorphism;
+  (I.3) there is a C ∞ bundle splitting
+                                   TΓ X = T Γ ⊕ N̄ u ⊕ N̄ s                                          (2.12)
+         which is preserved by the linearization Df¯ at Γ. Denote
+                               Γp f¯ := Dp f¯|Tp Γ ,   N̄pu/s f¯ := Dp f¯|N̄ u/s ;
+                                                                             p
+
+  (I.4) for all r ∈ N, the map f¯ is immediately relatively r-normally hyperbolic at Γ in the
+        sense of [HPS77, Definition 2]. That is, for all r, there exist fiber metrics on the
+        summands in (2.12) with respect to which
+               m(N̄pu f¯) > kΓp f¯kk ,    kN̄ps f¯k < m(Γp f¯)k ,         ∀ p ∈ Γ, 0 ≤ k ≤ r.        (2.13)
+  By [HPS77, Theorem 4.1], these assumptions imply that in a neighborhood of Γ, there
+exist stable (s) and unstable (u) manifolds
+                                          TΓ Γ̄u/s = T Γ ⊕ N̄ u/s ,
+                                Γ̄s , Γ̄u ⊂ X ,
+which are C ∞ and locally invariant under f¯, namely f¯(Γ̄s ) ⊂ Γ̄s and f¯(Γ̄u ) ⊃ Γ̄u .
+   On the spacetime
+                                              M := Rt × X ,                                          (2.14)
+define then the stationary model f0 : M → M by7
+                                         f0 (t, x) := (t − 1, f¯(x)).                                (2.15)
+
+   As perturbations of f0 , we consider smooth maps
+                                               f : M → M,
+defined for t > t0 ∈ R, with the following properties:
+ (II.1) let πT : M → Rt , (t, x) 7→ t, denote the projection, then πT (f (t, x)) = t − 1;
+ (II.2) f is a ρCbr -perturbation of f0 for every r. That is, fixing a Riemannian metric on X
+        and denoting by exp its exponential map, we have
+                          f (t, x) = t − 1, expf¯(x) Ve (t, f¯(x)) , x ∈ U,
+                                                                  
+
+         where Ve (t, −) ∈ V(X ), Ve ∈ ρCb∞ ({t > t0 }; T X ), is a t-dependent vector field on X .
+   Let us denote by
+                                              u/s
+                                    Γ0 := Rt × Γ̄u/s                                (2.16)
+the stationary spacetime extension of the unstable and stable manifolds, and Γ0 := Rt × Γ.
+   7One can equally well consider time translations t 7→ t + 1 instead, as done in §1, in which case unstable
+and stable manifolds exchange roles in Theorem 2.3 below. We consider (2.15) for simpler comparison
+with [HPS77, §4] since in this case the unstable manifold is canonical, and it is the unstable manifold which
+was explicitly discussed in the reference.
+14                                             PETER HINTZ
+
+
+Theorem 2.3. Under the assumptions (I.1)–(I.4) and (II.1)–(II.2), there exists a subman-
+ifold Γu ⊂ M with the following properties:
+      (1) Γu is f -invariant in the sense that
+                                  f (Γu ) ∩ {t > t0 } = Γu ∩ {t > t0 };                               (2.17)
+      (2) Γu approaches Γu0 as t → ∞ in a ρCb∞ sense. This means: let Γ̄u () denote an
+          -neighborhood of Γ within Γ̄u , and fix a C ∞ tubular neighborhood of Γ̄u () in X .
+          Extend this t-independently to a tubular neighborhood of Γu0 () in M. Then, for
+          small  > 0, the unstable manifold Γu is the graph of a function in the space
+          ρCb∞ (Γu0 (); N Γu0 );
+      (3) Γu is the unique manifold satisfying (2.17) within the class of manifolds approaching
+          Γu0 in a ρCb1 sense.
+     Furthermore:
+      (4) there exists a (non-unique) manifold Γs ⊂ M approaching Γs0 as t → ∞ in a ρCb∞
+          sense, that is, Γs is the graph of a function in the space ρCb∞ (Γs0 (); N Γs0 ) (defined
+          using the stationary extension of a tubular neighborhood of Γ̄s analogously to (2))
+          so that f (Γs ) ∩ {t > t0 } ⊂ Γs .
+In these statements, the regularity of Γu and Γs is ρCbr if we relax assumption (II.2) by only
+assuming ρCbr -regularity, for some fixed r ≥ 1, of Ve .8
+
+
+                                         X
+                                                       Γ̄u
+                                               Γ             Γ̄s     “t = ∞”
+                                                                           t
+
+                                 M                      Γu
+
+
+                                         Γu0
+
+          Figure 2.1. Illustration of Theorem 2.3, parts (1) and (2). The stationary
+          model f0 (or f¯) should be thought of living at “t = ∞”, see Remark 2.4. Its
+          invariant (Γ), stable (Γs ), and unstable (Γ̄u ) manifolds are shown, as well
+          as the stationary extension Γu0 . The unstable manifold for f is a ρCb∞ -graph
+          over Γu0 . Also drawn is the arrow indicating the action of f in the time
+          variable.
+
+     Assuming that Γ̄u is orientable, an equivalent formulation of (2) is the following:
+
+   8One can likewise relax assumptions (I.3) and (I.4) by assuming that the bundle splitting (2.12) is merely
+continuous, and only assuming r-normal hyperbolicity for r fixed, in which case Γ, Γ̄u/s are merely C r . This
+adds only minor technical complications to the proof, which can be handled by smoothing techniques as
+in [HPS77, §4]. We do not state the theorem in this generality, as it will not be needed in our application.
+                       TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                                 15
+
+
+     (2’) let ϕ̄u ∈ C ∞ (X ) denote a defining function of Γ̄u , that is, (ϕ̄u )−1 (0) = Γ̄u , and
+                                                          eu ∈ ρCb∞ (M) such that
+          dϕ̄u 6= 0 on Γ̄u . Then there exists a function ϕ
+                                          ϕu (t, x) := ϕ̄u (x) + ϕ
+                                                                 eu (t, x)                                         (2.18)
+           is a defining function of Γu .
+     Similarly, claim (4) can be restated using defining functions when Γ̄s is orientable:
+     (4’) let ϕ̄s ∈ C ∞ (X ) denote a defining function of Γ̄s . There exists a function ϕ
+                                                                                         es ∈
+             ∞
+          ρCb (M) such that
+                                    ϕs (t, x) := ϕ̄s (x) + ϕ
+                                                           es (t, x)                    (2.19)
+                                                    s
+          is a defining function of a manifold Γ as in (4).
+Remark 2.4. Introducing a coordinate τe := e−t as in the introduction, the action of f0 in
+the time variable is given by τe 7→ eτe , hence f0 induces a map on [0, ∞)τe × X for which
+{0} × Γ̄s is the stable manifold and [0, ∞) × Γ̄u the unstable manifold. (While Γu0 has an
+invariant interpretation as the interior of the unstable manifold of {0} × Γ̄, the manifold Γs0
+has no such interpretation, and we only introduce it for convenience.) The perturbations
+considered here, which are very singular in τe (for ρ(t) = hti−α of size hlog τexp i−α ), can be
+analyzed because of the particular t-dependence of f . Namely, πT f is a family (depending
+on t) of smooth small perturbations of f¯; one can show that this is already sufficient to
+guarantee the existence of a family of manifolds Γu (t) ⊂ X which remain close to Γ̄u for all
+t and are invariant in the sense that f (t, Γu (t)) ⊂ Γu (t − 1). The point here is that under
+our stronger assumptions on f , we can obtain more precise control on Γu .
+
+Proof of Theorem 2.3. We closely follow the constructions and arguments of [HPS77, §4]
+and explain the required extensions and modifications. The first, main, part of the proof
+concerns claims (1)–(3) about Γu ; in the second part, we prove claim (4) using a simple
+adaptation of the methods from the first part. As in the reference, the construction of Γu
+proceeds in several steps:
+        • After some preliminary simplifications, we will find Γu as the graph of a section
+          σ via a fixed point argument using a graph transform à la Hadamard, which was
+          already used in §2.2. Here, starting e.g. with the candidate Γu0 , we replace the
+          current candidate by its image under f , which stretches it out along Γu0 and flattens
+          it in the stable directions. (The perturbative part of f is damped by the main part,
+          f0 , in the stable directions.) In steps 1 and 2, we show that this is a well-defined
+          procedure on candidate sections which are small sections of the normal bundle Γu0 .
+        • In step 3, we prove that this graph transform is a contraction on a space of Lipschitz
+          sections decaying (together with its pointwise Lipschitz constants) at rate ρ, thus
+          furnishing Γu as a Lipschitz submanifold ρ-close to Γu0 .9
+        • In step 4, we improve this to pointwise differentiability using the contraction map-
+          ping principle applied to a graph transform on a priori discontinuous families of
+          Lipschitz jets. The key point, as in the proof of Theorem 2.2, is that the graph
+     9As a simple toy example, one may keep the following in mind: Γ is a point, Γ̄u and Γ̄s (with coordinates
+x and s, respectively) are 1-dimensional, f¯(xU , s) = (2xU , 21 s), so f0 (t, xU , s) = (t − 1, 2xU , 12 s), and the
+ U
+
+perturbed map is f (t, xU , s) = (t − 1, 2xU , 12 s + ρ(t)). The graph transform, denoted f] in (2.23), maps the
+section (t, xU ) 7→ σ(t, xU ) = (t, xU , σ̆(t, xU )) into f] σ(t, xU ) = t, xU , 21 σ̆(t + 1, xU /2) + ρ(t + 1) . Acting on
+                                                                                                                
+
+O(ρ)-sections, the unique fixed point of this transform is the section σf (t, xU ) = ∞                   −j
+                                                                                                 P
+                                                                                                   j=0 2    ρ(t + 1 + j).
+16                                          PETER HINTZ
+
+
+       transform preserves jets of differentiable sections, which implies the pointwise dif-
+       ferentiability of Γu .
+     • In step 5, we show in a similar manner (considering the graph transform acting on
+       tangent planes based at points of Γu , on the one hand on a priori discontinuous, on
+       the other hand on continuous sections) that the tangent distribution of Γu must be
+       continuous.
+     • Higher regularity is proved in step 6 using an inductive argument in which one
+       improves the regularity of the tangent bundle of Γu .
+     To start, fix a Riemannian metric on X which restricts to that of assumption (I.4) (with
+r = 1) at Γ. For  > 0 small, denote by Γ̄u () the -neighborhood of Γ within Γ̄u . Extend
+the bundle N̄ s → Γ of stable tangent directions and its fiber metric to a C ∞ vector bundle
+S̄ 0 → Γ̄u (). Using the exponential map on X , embed an -neighborhood, S̄ 0 (), of the zero
+section diffeomorphically into X . For convenience, we fix a vector bundle S̄ 00 → Γ̄u () such
+that S̄ := S̄ 0 ⊕ S̄ 00 is trivial, i.e. S̄ ∼
+                                            = Γ̄u () × S for some fixed vector space S. Choose the
+fiber metric on S̄ to be the direct sum of that on S̄ 0 and any fixed metric on S̄ 00 . We extend
+f¯ to a map on S̄() by setting f¯(s0 ⊕ s00 ) := f¯(s0 ) ⊕ 0; we likewise extend f to a map on
+Rt × S̄() by setting
+                                        f (t, s0 ⊕ s00 ) := f (t, s0 ) ⊕ 0,                  (2.20)
+similarly for f0 . We let S := Rt × S̄.
+  Let CΣ > 0 denote a constant, which will be specified in the course of the proof and only
+depends on Lipschitz properties of f , see (2.36). For small  > 0, we set
+                                    T () := {t ∈ R : ρ(t) < 2 },
+                                                                                            (2.21)
+                         Γu0 () := T () × Γ̄u (),   S() := T () × S̄(),
+in particular S() ∼
+                   = Γu0 () × S is trivial; we denote the projection by
+                                        π0U : S() → Γu0 (),
+and π̄ U := πX π0U , where πX : M → X is the projection. (We use the capital letter ‘U ’ to
+emphasize that this projects onto more than the unstable tangent directions N̄ u , which is
+only part of the tangent bundle of Γ̄u as it does not include T Γ.) Denote points on Γ̄u by
+xU .
+  Part 1: proof of claims (1)–(3). We shall find Γu ⊂ S() as the image of a section in
+the space
+   Σ() := sections σ : Γu0 () → S() : |σ(t, xU )| ≤ CΣ ρ(t), L(t,xU ) (σ̆) ≤ CΣ ρ(t) , (2.22)
+          
+
+where we define the fiber value map σ̆ : Γu0 () → S by σ(t, xU ) = (t, xU , σ̆(t, xU )); the
+Lipschitz constant is defined analogously to (2.11) using the triviality of S̄. The space Σ(),
+equipped with the Cb0 metric, is complete. The idea is to define a graph transform on Σ()
+by mapping σ to a section f] σ whose graph is the image of the graph of σ under f : we wish
+to take
+                                        f] σ := f σg,                                    (2.23)
+where g : Γ̄u () → Γ̄u () is a right inverse of π0U f σ. We shall see that this is a contraction
+for two reasons: first, f expands, thus g contracts, the base Γu0 (), and second, f contracts
+the fibers. Here, the behavior of f is dominated by f0 , while the perturbation only affects
+these statements by a decaying (as t → ∞) amount.
+                    TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                     17
+
+
+   Step 1: construction of g. We first show that the right inverse g is well-defined when
+ > 0 is sufficiently small. We introduce local coordinates on Γ̄u (0 ), 0 > 0 small and fixed,
+                                              u
+using the Riemannian exponential map expΓ̄ as follows: for p ∈ Γ and small v U = (v, n) ∈
+Tp Γ̄u = Tp Γ ⊕ N̄pu , we let
+                                                         u
+                                      χ̄p (v U ) := expΓ̄p (v U + hp (v U )),                        (2.24)
+where hp : Tp Γ̄u → Tp Γ̄u vanishes quadratically at 0 and is chosen such that for v ∈ Tp Γ,
+              u
+we have expΓ̄p (v + hp (v)) = expΓp (v) ∈ Γ, thus straightening out Γ. Using the triviality of
+S̄, this induces local coordinates (v U , s) ∈ Tp Γ̄u ⊕ S on S̄ via
+                                 ēp (v U , s) := (χ̄p (v U ), s).                                   (2.25)
+The local coordinate representation of f¯,
+                              f¯p := ē−1
+                                       f¯(p)
+                                             f¯ēp : Tp Γ̄u × S → Tf¯(p) Γ̄u × S,
+
+can be written as f¯p = Dp f¯ + r̄p , where r̄p vanishes quadratically at 0. Since f¯ preserves Γ
+as well as Γ̄u , f¯p preserves the origin of N̄ u ⊕ S as well as of S (considered as subbundles
+of T Γ ⊕ N̄ u ⊕ S). Moreover,
+                                          ¯
+                                          Γp f ⊕ N̄pu f¯
+                                                                   
+                                     ¯                      0
+                                 Dp f =                              .                     (2.26)
+                                                 0       Dp f¯|S̄p
+The charts (2.24)–(2.25) have natural spacetime extensions χp (giving coordinates on Γu0 )
+and ep (giving coordinates on S):
+                      χp (t, v U ) := (t, χ̄p (v U )),   ep (t, v U , s) := (t, ēp (v U , s)).
+Writing (f0 )p = e−1   f e and fp = e−1
+                  f¯(p) 0 p          f¯(p)
+                                           f ep (note that we use the chart centered at f¯(p) even
+for the perturbed map f ), we have (f0 )p (t, v U , s) = (t − 1, f¯p (v U , s)), while the perturbation
+                                 fep := fp − (f0 )p ,     πT fep (t, v U , s) ≡ 0,
+satisfies
+                                           fep ∈ ρCb∞
+as a map {t > t0 } × W → {0} × Tf¯(p) Γ̄u × S where W is a neighborhood of the origin in
+Tp Γ̄u × S, as follows from assumptions (II.1)–(II.2) (increasing t0 if necessary to stay within
+the coordinate patches ep and ef¯(p) ).
+   Let now σ ∈ Σ(). Write σp := e−1                               u               u
+                                              p σχp : T () × Tp Γ̄ → T () × Tp Γ̄ × S, which has the
+form σp (t, v U ) = (t, v U , σ̆p (t, v U )), and satisfies the bounds in (2.22) (with respect to the
+fixed fiber metric on S coming from S̄p ), with the right hand sides multiplied by 1 + O()
+(since the norm on the fibers of S may change smoothly away from p). We then have
+                 χ−1   π U f σχp = π0U e−1
+                  f¯(p) 0               f¯(p)
+                                              f ep e−1       U                   Ue
+                                                    p σχp = π0 fp σp = L + (0, π̄ L),
+
+where the main and remainder terms (for present purposes) are, respectively,
+ L(t, v U ) = (t − 1, Dp f¯(v U )),
+                                 e v U ) = Dp f¯ ◦ (0, σ̆p (t, v U )) + r̄p (v U , σ̆p ) + fep σp (t, v U ).
+                                 L(t,
+                                                                                                      (2.27)
+(Thus, L+(0, L) is the local coordinate representation of f σ.) Fix λ, µ and ω, ω (depending
+              e                                                                             0
+
+on p) so that
+       0 < µ < µ := m(Γp f¯), 1 < λ < λ := m(N̄ u f¯), 0 < ω < ω 0 < 1, λω > 1.
+                                                                p
+18                                                PETER HINTZ
+
+
+We claim that, for 0 > 0 fixed and small, we have, for all sufficiently small  > 0:
+                     χ−1    π U f σχp is injective on T () × (Tp Γ(0 ) ⊕ N̄pu (ω 0 )),
+                       f¯(p) 0
+                                                                                                (2.28)
+     χ−1   π U f σχp T () × (Tp Γ(ω) ⊕ N̄pu (ω)) ⊃ T () × (Tf¯(p) Γ(µω) ⊕ N̄fu¯(p) (λω)). (2.29)
+                                                    
+      f¯(p) 0
+
+              e were identically zero, this would be clear.) Now, only points (t, v U ) with the
+(Note that if L
+same t-values can possibly map to the same point under L + (0, π̄ U L),
+                                                                      e hence (2.28) follows
+from (2.26) (which implies that π̄ U annihilates the first term of L)
+                                                                   e and
+      χ−1   π U f σχp (t, v U ) − χ−1
+       f¯(p) 0
+                                        π U f σχp (t, wU )
+                                   f¯(p) 0
+
+           ≥ |Dp f¯(v U − wU )| − |r̄p (v U , σ̆p (t, v U )) − r̄p (wU , σ̆p (t, wU ))|
+                        − |π̄ U fep (t, v U , σ̆p (t, v U )) − π̄ U fep (t, wU , σ̆p (t, wU ))|       (2.30)
+                                                                                                U U
+                                                                           
+           ≥ µ − Cr (0 + )(1 + CΣ ) − Cρ(t)(C e           Σ ρ(t) + 1) (1 − O(0 + ))|v − w |
+
+           ≥ (µ − o(1))|v U − wU |,            0 ,  → 0,
+where C e is greater than the Lipschitz constant of ρ−1 fep , and Cr bounds the C 2 norm of r̄p ;
+we may fix C, e Cr uniformly for p ∈ Γ. The factor 1 − O(0 + ) accounts for the fact that
+the norms used in the definition of Lipschitz constants may vary away from p.
+   To prove (2.29), note that |π̄ U L(t,
+                                    e v U )| ≤ Cr 2 + Cρ(t)
+                                                       e        for (t, v U ) ∈ T () × (Tp Γ(ω) ⊕
+N̄p (ω)). Let now t ∈ T (), and consider y = (y, n) ∈ Tf¯(p) Γ ⊕ N̄fu¯(p) satisfying (slightly
+  u                                           U
+
+increasing Cr and C  e to accommodate the (1 − O(0 + )) factor in (2.30), now with 0 = )
+
+     |y| ≤ (µ − δ)ω − µ(Cr 2 + Cρ(t
+                                 e    + 1)),            |n| ≤ (λ − δ)ω − λ(Cr 2 + Cρ(t
+                                                                                    e    + 1)),       (2.31)
+where 0 < δ < min(µ − µ, λ − λ). Using the form (2.26) of Dp f¯, we see that
+                       G : v U 7→ (Dp f¯)−1 y U − π U L(t
+                                                      e + 1, v U )
+                                                                   
+                                                                                                      (2.32)
+maps Tp Γ(ω) ⊕ N̄pu (ω) into itself for small  > 0 since k(Γp f¯)−1 k ≤ µ−1 and k(N̄pu f¯)−1 k ≤
+λ−1 . It also is a contraction, since, similarly to (2.30),
+     |G(v U ) − G(wU )| ≤ µ−1 2Cr + Cρ(t + 1)(CΣ ρ(t + 1) + 1) |v U − wU | = o(1)|v U − wU |
+                                                               
+                                     e
+
+as  → 0. Letting v U denote the unique fixed point of G, we have
+                                     χ−1   π U f σχp (t + 1, v U ) = (t, y U ).
+                                      f¯(p) 0
+                                                                                                      (2.33)
+
+Choosing  sufficiently small and recalling from (2.21) that ρ(t + 1) < 2 , the second
+summand on the right in (2.29) is contained in the set of (t, y, n) satisfying (2.31) and
+t ∈ T (), hence we have proved (2.29).
+     We define                                       [
+                                                           χp Tp Γ(ω) ⊕ N̄pu (ω)
+                                                                                  
+                              g : S() → T () ×
+                                                     p∈Γ
+
+to be the map which in the χp , χf¯(p) charts is given by (t, y U ) 7→ (t + 1, v U ) with v U
+as in (2.33). In these charts, we record (using (2.32)) that for (t + 1, v U ) = g(t, y U ) and
+(t0 + 1, v 0U ) = g(t0 , y 0U ), and ρ± = ρ± (t + 1, t0 + 1),
+                                  
+            |v U − v 0U | ≤ µ−1 |y U − y 0U | + 2Cr + Cρ  e − (CΣ ρ− + 1) |v U − v 0U |
+                                                                          
+                       TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                                  19
+                                                                                                              
+                                                                         e Σ ρ+ + 1) ρ+ |t − t0 | ;
+                                                                                    
+                                                             + 2Cr CΣ + C(C
+
+this uses the Lipschitz estimate (2.4) applied to fep as well as the Lipschitz bounds on σ.
+Hence
+    |g(t, y U ) − g(t0 , y 0U )| ≤ (µ−1 + o(1))|y U − y 0U | + (1 + o(1))|t − t0 |,                       → 0.    (2.34)
+
+    Step 2: mapping properties of f] . For σ ∈ Σ(), we can now define f] σ = f σg as a section
+Γu0 () → S. We proceed to check that f] σ ∈ Σ(). Let us work in local coordinates as above,
+and let (t + 1, v U ) = g(t, y U ). Using (2.27), and writing πS for the projection onto the fiber,
+the length of (πS f] σ)(t, y U ) ∈ S(t,yU ) = S is bounded by
+        |(πS f] σ)(t, y U )| ≤ |πS Dp f¯(v U , σ̆p (t + 1, v U ))| + |πS r̄p (v U , σ̆p (t + 1, v U ))|
+                                      + |πS fep (t + 1, v U , σ̆p (t + 1, v U ))|                                  (2.35)
+                                ≤ kN̄ps f¯kCΣ ρ(t + 1) + Cr CΣ ρ(t + 1) + Cρ(t
+                                                                           e    + 1),
+where we used crucially that f¯ preserves Γ̄u in the estimate of the term involving r̄p , as
+this gives πS r̄p (v U , 0) = 0. Since kN̄ps f¯k < 1, we may fix
+                                                             C
+                                                             e
+                                   CΣ >                                           .                               (2.36)
+                                             inf p∈Γ min(1, m(Γp f¯)) − kN̄ps f¯k
+For small  > 0, this implies the desired estimate
+                                                      |πS f] σ| ≤ CΣ ρ.                                            (2.37)
+
+  In order to verify the Lipschitz condition of Σ() for f] σ, we estimate, using (2.34),
+    L(t,yU ) (πS f] σ)
+       ≤ L(t+1,vU ) (πS f σ)L(t,yU ) (g)
+       ≤ kN̄vsU f¯kCΣ ρ(t + 1) + Cr (CΣ ρ(t + 1) + 1) + Cρ(t
+                                                                                   
+                                                         e    + 1)(CΣ ρ(t + 1) + 1)                                (2.38)
+                           −1
+              × max(µ           , 1)(1 + o(1))
+       ≤ CΣ ρ(t)
+for small  > 0 due to our choice (2.36).
+   Step 3: f] is a contraction. We next show that f] is a contraction on Σ() equipped with
+the (complete!) Cb0 metric. To this end, let σ, σ 0 ∈ Σ() and denote by g, g 0 the right inverses
+of π0U f σ, π0U f σ 0 . Recalling the definition of L e from (2.27), let us make the dependence on
+σ explicit by writing L    e σ . Using the construction of g, resp. g 0 , via the fixed point argument
+involving (2.32), with L     e replaced by L             e σ0 , we estimate at a point (t, y U ), with y U
+                                             e σ , resp. L
+-close to p ∈ Γ, and using the local coordinates as above:
+  |g − g 0 | ≤ µ−1 |π̄ U L              e σ0 (g 0 )|
+                         e σ (g) − π̄ U L
+            ≤ |π̄ U r̄p (π̄ U g, σ̆p (t + 1, π̄ U g)) − π̄ U r̄p (π̄ U g 0 , σ̆p0 (t + 1, π̄ U g 0 ))|
+             + |π̄ U fep (t + 1, π̄ U g, σ̆p (t + 1, π̄ U g)) − π̄ U fep (t + 1, π̄ U g 0 , σ̆p0 (t + 1, π̄ U g 0 ))| (2.39)
+                              + 1)(1 + CΣ ρ(t + 1)) |π̄ U g − π̄ U g 0 |
+                                                            
+            ≤ Cr + Cρ(t e
+
+               + (Cr + Cρ(t
+                        e    + 1))|σ̆p (t + 1, π̄ U g) − σ̆p0 (t + 1, π̄ U g)|;
+20                                                 PETER HINTZ
+
+
+the first term on the right can be absorbed into the left hand side, and we thus obtain, in
+our local coordinates,
+                             |g − g 0 | ≤ o(1)|σ − σ 0 |,  → 0.                    (2.40)
+We use this to estimate at (t, y U ), using the Lipschitz estimate (2.38):
+     |πS f] σ − πS f] σ 0 | ≤ |πS f σg − πS f σ 0 g| + |πS f σ 0 g − πS f σ 0 g 0 |
+                            ≤ kN̄ps f¯k + Cr + Cρ(t     + 1) |σ − σ 0 | + CΣ ρ(t + 1) · o(1)|σ − σ 0 |
+                                                              
+                                                   e
+                            ≤ θ|σ − σ 0 |
+where we fix θ such that supp∈Γ kN̄ps f¯k < θ < 1, and use  = 1 with 1 > 0 sufficiently
+small. By the contraction mapping principle, this implies the existence of an f] -invariant
+section
+                               σf ∈ Σ(1 ), f] σf = σf .
+Note that σf automatically takes values in S 0 ⊕ 0 in view of the definition (2.20), hence the
+image of σf ,
+                                    Γu := σf (Γu0 (1 )),
+is a Lipschitz submanifold of M which is ρ-close to Γu0 .
+   The uniqueness claim (3) is an immediate consequence of our construction and the con-
+traction mapping principle.
+  Step 4: pointwise differentiability. We next improve the Lipschitz regularity of Γu to the
+pointwise existence of tangent planes. We again argue using Lipschitz jets. Thus, consider
+ ∈ (0, 1 ) such that Γu0 (1 ) ⊃ π0U f σf Γu0 (), and equip Γu0 (1 ) with the discrete topology.
+Define the fiber bundle Db → Γu0 (1 ) whose fiber at (t, xU ) is
+                b
+                          J(t,xU ) σ ∈ J b Γu0 (1 ), (t, xU ); S, σf (t, xU ) : σ ∈ Σ(1 ) .
+                                                                             
+              D(t,xU) =                                                                       (2.41)
+
+This is a subbundle of the vector bundle J b whose fiber over (t, xU ) is equal to all of
+J b (Γu0 (1 ), (t, xU ); S, σf (t, xU )). The map f induces a natural bundle map Jf : Db |Γu0 () →
+Db covering the map (t, xU ) 7→ (t − 1, xU              U           U
+                                                 1 ) = π0 f σf (t, x ), defined by
+
+                            Jf (J(t,xU ) σ) := J(t−1,xU ) (f] σ) = J(t−1,xU ) (f σg),
+                                                         1                     1
+
+where g is the right inverse, defined near (t − 1, xU               U
+                                                          1 ), of π0 f σ constructed above. Note that
+since σ is tangent to σf at (t, xU ), we have g(t − 1, xU                    U
+                                                                  1 ) = (t, x ), so the Lipschitz jet is
+                                          b
+well-defined. The membership in D(t−1,xU ) follows from the estimates (2.37) and (2.38).
+                                               1
+
+   We contend that Jf is a fiber contraction. Let σ, σ 0 ∈ Σ(1 ) denote two local sections
+near (t, xU ) with σ(t, xU ) = σ 0 (t, xU ) = σf (t, xU ), and let g, g 0 denote the local right inverses
+of π0U f σ, π0U f σ 0 , defined near (t − 1, xU
+                                              1 ). Then in local coordinates as above, and with
+σ̆ = πS σ, σ̆ 0 = πS σ 0 , we estimate using (2.34):
+ L(t−1,xU ) (πS f σg − πS f σ 0 g 0 )
+         1
+
+     ≤ L(t−1,xU ) (πS f σg − πS f σ 0 g) + L(t−1,xU ) (πS f σ 0 g − πS f σ 0 g 0 )
+               1                                       1
+
+     ≤ Lσf (t,xU ) (πS f ) L(t,xU ) (σ̆ − σ̆ 0 )L(t−1,xU ) (g) + L(t,xU ) (σ̆ 0 )L(t−1,xU ) (g − g 0 )
+                                                                                                      
+                                                       1                        1
+
+     ≤ (kN̄fs¯(xU ) f¯k + o(1)) L(t,xU ) (σ̆ − σ̆ 0 )(max(µ−1 , 1) + o(1)) + o(1) · o(1)L(t,xU ) (σ̆ − σ̆ 0 )
+                                                                                                              
+
+                                                                                                      (2.42)
+                    TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                    21
+
+
+as  → 0; the estimate on L(t−1,xU ) (g − g 0 ) follows similarly to the estimates (2.39)–(2.40).
+                                 1
+By the normal hyperbolicity of f¯, we have kN̄fs(xU ) f¯k < min(1, µ), hence this proves our
+contention. Consider then the map J] f on sections of Db |Γu0 () , defined by mapping a section
+             U                                       U
+{J(t,xU ) σ (t,x ) } to (t, xU ) 7→ Jf (Jg(t,xU ) σ g(t,x ) ); this is the analogue of the map f] above.10
+This is a contraction and hence has a unique fixed point, the section σJf of Db |Γu0 () .
+   Since Jf (meaning: its composition with restriction of sections of Db to Γu0 ()) has the
+invariant bounded, but a priori discontinuous, section Jσf , we have
+                                               Jσf = σJf .
+On the other hand, Jf maps differentiable jets into differentiable jets since f is differ-
+entiable, and g is differentiable when σ is. That is, Jf preserves the closed subbundle
+Dd , defined like (2.41) but using J d and differentiable sections σ; the unique bounded Jf -
+invariant section thus necessarily lies in J d , which proves the pointwise differentiability
+of σf . (Strictly speaking, this only holds over Γu0 () rather than Γu0 (1 ); but the image
+σf (Γu0 (1 )) is obtained from σf (Γu0 ()) by repeated application of f , hence the former in-
+herits the regularity of the latter.)
+   Step 5: ρCb1 -regularity. We improve the pointwise differentiability to continuous differen-
+tiability: we shall show that σf ∈ ρCb1 (Γu0 ; S), using arguments similar to those employed
+in the proof of Theorem 2.2. To wit, consider the bundle L → Γu0 (with the base equipped
+with its standard topology coming from M) with fibers equal to spaces of linear maps,
+                                   L(t,xU ) = L(T(t,xU ) Γu0 , S(t,xU ) ).
+Consider then the smooth disc subbundle B → Γu0 () with fibers
+                          B(t,xU ) = {P ∈ L(t,xU ) : kP k ≤ CΣ ρ(t)}.
+Since S → Γ0 is trivial, we can identify T(t,xU ,s) S = T(t,xU ) Γu0 ⊕ S. Define then the bundle
+           u
+
+map Lf on B as mapping L(t,xU ) 3 P 7→ Lf (P ) ∈ LπU f σf (t,xU ) such that
+                                                                0
+
+                             graph(Lf (P )) = (Dσf (t,xU ) f )(graph(P )),                          (2.43)
+where on the right,
+                    graph(P ) := {ξ + P ξ : ξ ∈ T(t,xU ) Γu0 } ⊂ T(t,xU ,σ̆f (t,xU )) S,
+similarly on the left.
+   By the same estimates as in the previous step, Lf is a well-defined fiber contraction.
+One invariant section of Lf is given by the (a priori discontinuous) tangent bundle of Γu ,
+i.e. the pointwise derivative (t, xU ) 7→ D(t,xU ) σf . On the other hand, Lf is continuous since
+σf is, hence it preserves the space of continuous sections (which is L∞ -closed in the space
+of sections of B, which are bounded by definition). Thus, Lf has a continuous invariant
+section, which is the unique bounded section, and therefore must agree with Dσf . This
+gives
+                                            σf ∈ ρCb1 .
+  Step 6: ρCbr -regularity. To prove higher regularity, we proceed inductively. Thus, assume
+that σf ∈ ρCbr−1 , r ≥ 2. Consider again the map Lf in (2.43), acting on the C ∞ fiber bundle
+  10We could have worked with J f from the beginning of this step of the proof; however, the present
+                                   ]
+arguments are more easily extended to the inductive argument for proving higher regularity below.
+22                                                  PETER HINTZ
+
+
+B → Γu0 . In view of assumption (II.2),11 the map Lf is ρCbr−1 -close to Lf0 , where the latter
+is defined by (2.43) with f replaced by f0 , and σf0 (t, xU ) = (t, xU , 0). Indeed, the image
+of σf0 is the unstable manifold Γu0 for f0 ; note similarly that Dσf0 is the invariant section
+of Lf0 , and is smooth and stationary, i.e. t-invariant. Furthermore, Lf0 is covered by the
+base map π0U f0 σf0 , for whose inverse gf0 the Lipschitz constant of xU 7→ π̄ U gf0 (t = 0, xU ) is
+m(Γp f¯)−1 +o(1),  → 0, in an -neighborhood of f¯(p) by (a simplified version of) (2.34). On
+the other hand, L0 f contracts fibers by the factor supp∈Γ kN̄ps f¯k max(m(Γp f¯)−1 , 1) + o(1)
+by (2.42). In view of the r-normal hyperbolicity of f¯, Lf therefore satisfies the ρCbr−1 -
+assumptions of Theorem 2.2. We conclude that Dσf ∈ ρCbr−1 , hence σf ∈ ρCbr , finishing the
+inductive step.
+     This finishes the proof of claims (1)–(3) of the theorem.
+  Part 2: proof of claim (4) of the theorem. This proceeds along somewhat similar lines,
+with the roles of Γu0 , N̄ s , f now being played by Γs0 , N̄ u , f −1 . Note here that the inverse
+map f −1 satisfies analogous conditions to f , namely, it is ρCbr -close to f0−1 for all r, though
+now πT f −1 (t, x) = t + 1 steps forward in time.
+   The main difference to the unstable manifold theorem is that there is no unique f -
+invariant spacetime extension Γs of the stable manifold Γ̄s at Γ. We construct one possible
+Γs as follows. For I ⊂ R, let Γs0 (I) := Γs0 ∩ t−1 (I); let further t0 () denote the value of t for
+which ρ(t) = . For  small, define the C ∞ submanifolds
+                                Γs (t0 (), t0 () + 12 ) := Γs0 (t0 (), t0 () + 21 ),
+                           Γs (t0 () + 1, t0 () + 32 ) := f −1 Γs (t0 (), t0 () + 21 ) ,
+                                                                                          
+
+which are graphs of smooth local sections (uniformly bounded in ρCbr for all r as  → 0)
+of the vector bundle U , which we define to be an extension of N̄ u from Γ to Γ̄s and then,
+by stationarity, to Γs0 ; if necessary, we take the direct sum with another stationary vector
+bundle to obtain a trivial vector bundle, as done above for S. We shall henceforth assume
+that U is trivial. Define Γs• to be the graph of a local section σ• of U over Γs0 ((t0 (), t0 ()+ 23 ))
+such that it is equal to Γs (t0 (), t0 () + 12 ) and Γs (t0 () + 1, t0 () + 23 ) over the respective
+slabs in Γs0 ; we may arrange that σ• has ρCbr bounds for all r, with the bound depending
+on the ρCbr bounds on the perturbation of f0 in assumption (II.2), and that moreover the
+ρCbr norms of σ• are uniformly bounded as  → 0. See Figure 2.2.
+     We then define                                       [
+                                                 Γs :=          f −n Γs• ,
+                                                         n∈N0
+
+where f −n = f −1 ◦ . . . ◦ f −1 (n-fold composition); by construction of Γs• , this is the graph
+of a smooth section σ : Γs0 → U defined in t > t0 (). Our goal is to show that σ ∈ ρCb∞ . It
+is reasonable to expect this to be the case: the map f¯−1 expands in the direction of Γ̄s and
+contracts in the fiber directions, thus ‘flattening out’ any reasonable initial piece Γs• to Γ̄s
+as t → ∞. To prove this rigorously, we shall describe Γs more indirectly in a way analogous
+to our construction of Γu .
+     Denote by Γ̄s () an -neighborhood of Γ inside of X ; with T () as in (2.21), put then
+Γs0 () = T () × Γ̄s ().Let also U () denote the ball bundle of radius  inside of U → Γs0 .
+
+     11The ρC r -regularity version is sufficient at this point.
+              b
+                   TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                23
+
+                                           X
+                                                          Γ̄u
+                                                   Γ            Γ̄s   “t = ∞”
+                                                                          t
+
+                                  Γs
+                                                    Γs•
+
+                                                                Γs0
+
+        Figure 2.2. Construction of a spacetime extension of the stable manifold:
+        starting from a prescribed part Γs• , we iteratively apply f −1 to obtain Γs .
+        The arrows at “t = ∞” indicate the behavior of the stationary model f0−1 .
+
+
+Write points on Γs0 as (t, xS ), xS ∈ Γ̄s . Consider then the space of sections
+      Σ() = sections σ : Γs0 () → U () :
+              
+
+                  σ|                       3
+                                              = σ• , |σ| ≤ CΣ ρ(t), L S (σ̆) ≤ CΣ ρ(t)
+                      Γs0 ()∩Γs0 (t0 (),t0 ()+ 2 )                         (t,x )
+
+which initially agree with Γs• (we omit the -dependence of the latter from the notation); we
+write σ̆ = πU σ, where πU projects from U onto the typical fiber of the trivial vector bundle
+U . Here, CΣ will be fixed later; it is in particular chosen to be larger than a constant C,
+                                                                                           e
+                                                                           ∞
+depending only on the perturbation of f0 , so that σ• satisfies the L and Lipschitz bounds
+with constant C.e When  is sufficiently small, we can define a map f ] : Σ() → Σ() by
+                                  (
+                     ]      S       σ• (t, xS ),        t0 () < t < t0 () + 23 ,
+                    f σ(t, x ) :=
+                                    f −1 σg − (t, xS ), t > t0 () + 1,
+
+where g − is a right inverse of π0S f −1 σ, with π0S : U → Γs0 denoting projection to the base.
+Note that by definition of σ• , the two expressions on the right hand side agree for t0 ()+1 <
+t < t0 () + 23 .
+   One can now proceed as in the case of Γu to infer that for small  > 0, f ] is a well-defined
+contraction on Σ(), equipped with the complete C 0 metric. Indeed, up to additive o(1)
+errors as  → 0, the map g − has Lipschitz constants max(kΓp f¯k, 1), while f −1 contracts
+the fibers of U by no less than m(N̄pu f )−1 . The product of these two quantities, which
+arises in estimates on f ] σ similarly to before, is less than unity by 1-normal hyperbolicity.
+Moreover, the mapping properties of f ] rely on the fact that f¯ preserves Γ̄s ; see (2.35) for
+the analogous estimate for Γu .
+   Letting σ s denote the unique fixed point of f ] , the graph of σ s is by definition equal to Γs ∩
+U (). We then proceed as before, improve the regularity of σ s to pointwise differentiability,
+then to ρCb1 , and then inductively, using Theorem 2.2, to σ s ∈ ρCbr under ρCbr -assumptions
+on the perturbation of f0 . This finishes the proof of part (4), and thus of the theorem. 
+
+  This theorem remains true if we relax assumption (I.4) to eventual relative r-normal
+hyperbolicity as in [HPS77, Definition 3], that is: for some constants 0 < µ < 1 < λ < ∞
+24                                              PETER HINTZ
+
+
+and C > 1, we have
+ m(N̄ u f¯n ) ≥ C −1 λn kΓp f¯n kk ,
+         p                              kN̄ps f¯n k ≤ Cµn m(Γp f¯n )k ,
+                                                                    ∀ p ∈ Γ, 0 ≤ k ≤ r, n ≥ 0.
+                                                                                         (2.44)
+Indeed, for all n ≥ N0 , with N0 sufficiently large, the map f¯n is then immediately relatively
+r-normally hyperbolic, and f n satisfies the assumptions of Theorem 2.3 upon rescaling time
+by a factor of n. Then, denoting by Γu the corresponding unstable manifold, note that
+                                    f n (f (Γu )) = f (f n (Γu )) = f (Γu ),                          (2.45)
+so f (Γu ) is another ρCb1 -perturbation of Γu0 which is invariant under f n and approaches
+f0 (Γu0 ) = Γu0 as t → ∞; by uniqueness, Γu is therefore f -invariant as well. Part (4) of
+Theorem 2.3 applies as well to f n ; to ensure that Γs is f -invariant, we work with initial
+sections—which now need to have t-size atSleast n—which are f -invariant; in the notation
+of the above proof, we can take this to be n−1 j=0 f
+                                                     −j Γs .
+                                                         •
+   We end this section by noting that other notions of regularity carry over from the per-
+turbation to the invariant manifolds. We only explicitly state one case of interest. Namely,
+                       0 ≡ C 0 , and define the space C r exactly like C r in (2.2), but in addi-
+working in t ≥ 1, let Cb,b  b                          b,b              b
+tion allowing any number of the Vi to be equal to t∂t .12 We strengthen the assumption (2.1)
+correspondingly by requiring
+                                       |(t∂t )k ρ| ≤ Ck ρ    ∀ k ∈ N0 .
+This is satisfied for polynomial weights ρ(t) = hti−α , α > 0.
+Theorem 2.5. Under the assumptions (I.1)–(I.4) and (II.1), and assuming in assump-
+                        ∞ , the unstable manifold Γu ⊂ M is, resp. the stable manifold Γs
+tion (II.2) that Ve ∈ ρCb,b
+                                                                         ∞ . This remains true
+can be chosen to be, the graph over Γu0 , resp. Γs0 , of a function in ρCb,b
+                  ∞ by C r for r ∈ N fixed.
+upon replacing Cb,b      b,b
+
+Proof. Introducing the new time coordinate t̃ := log t, we have ∂t̃ = t∂t , and we need
+to prove ρCb∞ -regularity of the (un)stable manifold over Rt̃ × X . But this follows by a
+minor adaptation of the proof of Theorem 2.3. Indeed, the only fact about the t-behavior
+of f and f0 used in the proof is that πT f (t̃, x) = t̃ − δ(t̃) = πT f0 (t̃, x) change t̃ by the
+same amount for every fixed t̃; for the Lipschitz estimate (2.34), it suffices to assume
+(t̃ − δ(t̃)) − (t̃0 − δ(t̃0 )) ≥ (1 − o(1))(t̃ − t̃0 ) as t̃, t̃0 → ∞. Note that t 7→ t − 1 means
+t̃ 7→ log(et̃ − 1) = t̃ − δ(t̃) with δ(t̃) = log(1 + et̃1−1 ), which fits this assumption.     
+
+2.4. Stable/unstable manifold theorem for flows. For the analogous theorem for flows
+on the closed manifold X and the spacetime M = Rt × X , we make the following assump-
+tions:
+ (IF .1) Γ is a closed C ∞ submanifold of X ;
+ (IF .2) V̄ ∈ V(X ) is a smooth vector field tangent to Γ;
+ (IF .3) for all r ∈ N, the time one flow f¯ := eV̄ is immediately relatively r-normally hyper-
+         bolic at Γ, see (I.3)–(I.4), or in fact just eventually relatively r-normally hyperbolic
+         in the sense of (2.44).
+     12The reason for the notation is that the vector fields on X together with t∂ span the space of b-vector
+                                                                                  t
+fields on the compactification (1.3) of M at future infinity.
+                  TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                         25
+
+
+  Denote by V0 := −∂t + V̄ ∈ V(M) the spacetime extension which moves at speed 1 in
+the t-direction. We consider the following class of perturbations V ∈ V(M):
+(IIF .1) we have V t = V0 t = −1;
+(IIF .2) V is a ρCbr -perturbation of V0 for every r. That is,
+
+                                Ve := V − V0 ∈ ρCb∞ (M; T X ).
+Theorem 2.6. Under these assumptions, and using the notation used in the statement of
+Theorem 2.3, in particular (2.16), there exists a submanifold Γu ⊂ M such that:
+   (1) V is tangent to Γu ;
+   (2) Γu approaches Γu0 as t → ∞ in a ρCb∞ sense;
+   (3) Γu is the unique manifold satisfying (1) within the class of manifolds approaching
+       Γu0 in a ρCb1 sense.
+Furthermore:
+   (4) there exists a (non-unique) manifold Γs ⊂ M approaching Γs0 as t → ∞ in a ρCb∞
+       sense and such that V is tangent to Γs .
+In these statements, the regularity of Γu and Γs is ρCbr if we relax assumption (IIF .2) by
+                                                            ∞ , then Γu is, resp. Γs can be
+only assuming ρCbr -regularity of Ve . Moreover, if Ve ∈ ρCb,b
+                  ∞ -graph over Γu , resp. Γs . This remains true upon replacing C ∞ by C r
+chosen to be, a ρCb,b              0        0                                     b,b    b,b
+for r ∈ N fixed.
+
+Proof. The time one flow, denoted f , of V satisfies the assumptions of Theorem 2.3 (in
+the relaxed form using eventual hyperbolicity as around (2.44) under the assumption on
+eventual relative normal hyperbolicity) and, for the final part, those of Theorem 2.5. An
+argument analogous to (2.45) shows that the time t flow etV preserves Γu for all t, in
+particular as t → 0, so V is tangent to Γu . For the construction of Γs , and using the
+notation of the proof of Theorem 2.3, we need to define Γs• slightly more carefully; for
+instance, we can take
+                                      [T
+                                  s
+                                Γ• =     e−tV Γs0 ({t0 ()})
+                                         t=0
+for large and fixed T depending on the constants in the eventual hyperbolicity of f .      
+
+
+           3. Microlocal estimates at normally hyperbolic trapping
+
+   Our microlocal estimates for PDEs with Hamilton flow having a normally hyperbolic
+trapped set require certain non-degeneracy assumptions which go beyond the purely dy-
+namical results of §2. Thus, for clarity and simplicity, rather than indirectly controlling
+the (un)stable manifold via dynamical assumptions, we state the assumptions on them
+as well as the non-degeneracy requirements directly. This section can therefore be read
+independently of the previous one.
+   We first sketch the proof of microlocal estimates in the technically simpler setting of
+closed manifolds in §3.1. A detailed proof in the setting of asymptotically stationary space-
+times, with microlocal analysis taking place at future infinity, is given in §3.2.
+26                                             PETER HINTZ
+
+
+3.1. Estimates on closed manifolds. We first consider microlocal estimates at normally
+hyperbolic trapping on closed manifolds without boundary and for the simplest class of
+operators, in order to present the main ideas without the technical complications caused
+by microlocal analysis on manifolds with boundary.
+   Thus, let X denote a closed manifold with a fixed volume density, and let P ∈ Ψm (X)
+be a self-adjoint classical pseudodifferential operator of order m ∈ R, with (real) principal
+symbol p. The Hamilton vector field Hp ∈ V(T ∗ X) is homogeneous of degree m − 1; if
+ρb ∈ C ∞ (T ∗ X \ o) denotes a positive function which is homogeneous of degree −1, the
+rescaled vector field
+                                  Hp := ρbm−1 Hp ∈ V(S ∗ X)
+induces a vector field on the cosphere bundle S ∗ X = (T ∗ X \ o)/R+ . We will occasionally
+identify subsets of S ∗ X with their conic extensions into T ∗ X \ o. Let
+                                       Σ := p−1 (0) \ o ⊂ T ∗ X \ o
+denote the characteristic set of P . Suppose then that Hp is tangent to a closed C ∞ sub-
+manifold Γ ⊂ Σ, and dp 6= 0 in a neighborhood of Γ, so Σ has codimension 1 there. Assume
+that ρb is such that
+                                       Hp ρb ≡ 0 near Γ;                                (3.1)
+                                                                   13
+this will allow us to shift the regularity in our estimate at will. Suppose there are local
+orientable manifolds Γu/s ⊂ Σ near Γ to which Hp is tangent; we assume they are of class C ∞ ,
+orientable, and non-trivial, i.e. Γu/s ) Γ, and with codimΣ Γu/s = 1. Let φu/s ∈ C ∞ (S ∗ X)
+be such that φu/s are defining functions for Γu/s within Σ ∩ S ∗ X;14 we extend them to
+functions on T ∗ X \ o by homogeneity of degree 0. We make the hyperbolicity and non-
+degeneracy assumptions
+                            Hp φu = −wu φu ,      H p φs = w s φs ,   wu/s > 0,                      (3.2)
+                                     ρb−1 Hφu φs = ρb−1 {φu , φs } > 0,                              (3.3)
+on Γ.15 Note that Hφu φu = 0 and Hφu p = −Hp φu = 0 on Γu ; arguing similarly for Hφs
+shows that Hφu/s |Γu/s ∈ T Γu/s . Assumption (3.3) on the other hand ensures that Hφu/s is
+transversal to Γs/u within Σ.
+Theorem 3.1. There exist operators B0 , B1 , G ∈ Ψ0 (X), with WF0 (B0 ), WF0 (B1 ), WF0 (G)
+contained in any fixed neighborhood of Γ, such that B0 is elliptic at Γ, while WF0 (B1 )∩Γu =
+∅, and G is elliptic near Γ, such that for s, N ∈ R and some C > 0,
+                                                                          
+                   kB0 vkH s ≤ C kB1 vkH s+1 + kGP vkH s−m+2 + kvkH −N .                 (3.4)
+This holds in the strong sense that if all norms on the right are finite, then so is the norm
+on the left, and the inequality holds.
+     13This can always be arranged locally along the H flow; here however we make this assumption in a full
+                                                      p
+neighborhood of Γ.
+   14The case of higher codimension can easily be treated by using vector-valued φu/s here and in the proof
+below.
+   15Condition (3.3) is independent of the choice of defining functions, up to an overall sign. It holds in
+the following important situation: Γ can be extended off Σ to a conic symplectic submanifold of T ∗ X (of
+codimension 2), see also [Dya15b, §5.1]. In condition (3.2), wu/s can be controlled precisely for carefully
+chosen φu/s if the flow of Hp is absolutely 1-normally hyperbolic, see [Dya15b, Lemma 5.1] and also [HPS77,
+Theorem 2.2].
+                  TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                             27
+
+
+   The geometric control condition for (3.4) to hold is that WF0 (B0 ) ⊂ Ell(G), and all
+backward null-bicharacteristics from WF0 (B0 ) either reach Ell(B1 ) in finite time or tend to
+Γ, all while remaining in Ell(G). See Figure 1.2.
+Remark 3.2. It suffices to assume that P has real scalar principal symbol, as long as the
+                         1
+imaginary part ρbm−1 σ( 2i (P − P ∗ )) of the subprincipal symbol is not too large relative to
+ws and wu , see Remark 3.6. One can also let P be a principally scalar operator acting on
+sections of a vector bundle. We shall consider these more general cases in §3.2 as they are
+crucial for applications in relativity.
+Remark 3.3. Theorem 3.1 is different from (and in a certain sense more degenerate than)
+the saddle point radial estimates considered in [Vas13, §2], see also [DZ18, §E.5.2]. Indeed,
+in the simplest situation where Γ ⊂ T ∗ X \ o is a single ray, assumption (3.1) above implies
+that the Hamilton vector field Hp vanishes at Γ ⊂ T ∗ X \ o, hence weights in the fiber such
+as ρb−2s+m−1 cannot give positivity in positive commutator estimates. On the other hand,
+if in this situation Hp were non-trivially radial at Γ, i.e. ρb−1 Hp ρb 6= 0 at Γ, one would have
+the estimate (3.4) with the H s , resp. H s−m+1 norm on B1 v, resp. GP v on the right for
+s below or above (depending on the sign of ρb−1 Hp ρb) a certain threshold, by considering
+commutants of the form χ(φu )χ(φs )b ρ−2s+m−1 .
+Remark 3.4. For v ∈ C ∞ (X), the estimate (3.4) can be proved by means of an argument by
+contradiction using defect measures, as done by Dyatlov [Dya16] in the semiclassical setting.
+A simple approximation argument proves (3.4) more generally for all v ∈ H s (X) for which
+the norms on the right are finite, namely, one applies the estimate to smoothed versions J v
+of v, where J = Op((1 + b ρ−1 )−2 ) is uniformly bounded in Ψ0 (X) and tends to I in Ψδ (X)
+for all δ → 0, and thus strongly on H σ (X) for all σ, and uses that k[GP, J ]vkH s−m+2 ≤
+CkvkH s remains uniformly bounded in view of (3.1); one thus obtains the boundedness
+of B0 J v in H s , and thus by a weak compactness argument the membership B0 v ∈ H s
+with the estimate (3.4). What one cannot obtain in this fashion is the strong version of
+Theorem 3.1, which allows us to conclude H s -membership of v at Γ; this is proved by
+regularizing the (positive commutator) argument itself.
+Example 3.5. We demonstrate that operators P as above exist: take X to be the 3-torus
+X = S1x × S1y × S1z , and let
+                                    P = Dy + (sin x)Dx .
+Writing covectors as ξ dx + η dy + ζ dz, the principal symbol of P is p = η + (sin x)ξ, whose
+differential is non-vanishing, so Σ = p−1 (0) \ o is smooth. The Hamilton vector field is
+Hp = ∂y + (sin x)∂x − (cos x)ξ∂ξ , the conic submanifold
+              Γ = {x = 0, ξ = 0} ∩ Σ = {(x = 0, y, z; ξ = 0, η = 0, ζ) : ζ 6= 0}
+is invariant under the Hp -flow, and ρb = |ζ|−1 , defined in a conic neighborhood of Γ, Poisson-
+commutes with p. Let φu = |ζ|−1 ξ and φs = x, then the manifolds
+                   Γu = (φu )−1 (0) ∩ Σ = {(x, y, z; 0, 0, ζ) : ζ 6= 0},
+                   Γs = (φs )−1 (0) ∩ Σ = {(0, y, z; ξ, 0, ζ) : (ξ, ζ) 6= (0, 0)}
+are Hp -invariant; moreover, ρb−1 {φu , φs } = 1, and (3.2) holds with wu/s = 1 at Γ. Thus,
+Theorem 3.1 applies. (Note that the trapping at Γ is not the only delicate structure of P :
+for example, over x = 0 there is also a radial set at {x = 0, η = 0, ζ = 0}∩Σ = N ∗ {x = 0}\o,
+which however is disjoint from Γ.)
+28                                              PETER HINTZ
+
+
+    The key ingredient for the proof is a quantitative propagation estimate for classical
+                                                                                              1
+operators L ∈ Ψm with real principal symbol ` and subprincipal part `1 = ρbm−1 σ( 2i            (L −
+  ∗                      ∗
+L )). Working on S X, suppose H` = ρb             m−1 H` is transversal to a hypersurface Z, and let
+K ⊂ Z be compact. For intervals I ⊂ R, we write, schematically, kukH s (I) for the “H s
+norm of u on {exp(xH` )z : z ∈ K, x ∈ I}”, by which we mean, roughly, the H s norm of the
+microlocalization of u to a small neighborhood of this set; this will be made rigorous later.
+Then for T1 , T2 > 0 and δ0 > 0, and assuming `1 ≤ 0, we have (up to numerical constants
+independent of T1 , T2 , δ0 , and using a slight enlargement of K in the norms on the right)
+                           r
+                             T2                            p
+       kvkH s ([0,T2 ]) ≤       kvkH s ([−T1 ,0]) + (T2 + T1 T2 )kLvkH s−m+1 ([−T1 ,T2 +δ0 ])
+                             T1                                                                 (3.5)
+                            + CkvkH s−1/2 ([−T1 ,T2 +δ0 ]) .
+
+For general `1 , one can apply this to Lγ = e−γs Leγs and vγ = e−γs v for γ ≥ max{0, sup `1 }—
+thus Lγ has non-positive subprincipal part—and obtain the same estimate but with an
+overall factor of eγ(T1 +T2 ) on the right. Thus, if L is symmetric, we get a quantitative
+propagation estimate depending on the lengths of the control and conclusion regions; if L
+has a subprincipal part, the prototypical example being L = Dx + i`1 on Rx , `1 ∈ R, which
+in particular annihilates v = e`1 x , the constants scale accordingly. We sketch the proof
+of (3.5) at the end of this section.
+   We shall only sketch the main steps of the proof of Theorem 3.1, leaving the details to
+the reader; we give a detailed proof in the spacetime setting, which is of primary interest, in
+§3.2. We work in a fixed neighborhood |φu | < 0 of Γu ; by k · kH s (I) , we shall mean the H s
+norm on the subdomain where φs ∈ I. We shall also drop localizers to the characteristic
+set, as well as irrelevant constants. Recall that in (3.4) we are effectively assuming a priori
+H s -control on v in a punctured neighborhood of Γu .
+     (1) Let Φu denote a quantization of φu . The weak localization Φu v off the unstable
+         manifold satisfies a better equation due to (3.2),
+
+                                     (P − iW u )Φu v = Φu P v + Rv,
+
+         with R ∈ Ψm−2 , and W u = (W u )∗ ∈ Ψm−1 quantizing ρb−m+1 wu . A simple com-
+         mutator argument exploiting the positivity of wu gives, for fixed small 0 > 0,
+
+        kΦu vkH s+1 ([−0 ,0 ]) ≤ kP vkH s−m+2 + kvkH s ([−20 ,20 ]) + kvkH s+1 ({|φu |>0 }) ;      (3.6)
+
+         the second term comes from R, and the last one is an error term arising from the
+         localization near Γu .
+     (2) The quantitative estimate (3.5) applied to L = Φu allows us to control, for δ > 0 to
+         be chosen later,
+
+            kvkH s ([−2δ,2δ]) ≤ δ 1/2 (kvkH s (±[2δ,0 ]) + kΦu vkH s+1 ([−0 ,0 ]) ) + kvkH s−1/2 ;   (3.7)
+
+         see Figure 3.1. This uses assumption (3.3), which implies that φs is comparable to
+         the affine parameter along the integral curves of ρb−1 Hφu .
+            For small δ > 0, combined with (3.6) and absorbing the piece kvkH s [−2δ,2δ]) of the
+         second term on the right in (3.6) (which gets the small prefactor δ 1/2 from (3.7))
+         into the left hand side of (3.7), this controls v close to Γ by a small constant times
+                      TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                   29
+
+                                             Γs
+
+                                Hφu
+
+                                                                              Γu
+
+
+                                      −2δ          2δ                   0
+
+          Figure 3.1. Quantitative propagation estimate for v in terms of Φu v: the
+          norm of v in the light gray box is small, O(δ 1/2 ), compared to that in the
+          dark gray box due its small size in the Hφu direction (red). The labels
+          indicate the φs -variable. Also shown is the Hφu flow along which we propa-
+          gate.
+
+          v away from Γ:
+               kvkH s ([−2δ,2δ]) ≤ δ 1/2 (kvkH s (−[2δ,20 ]) + kvkH s ([2δ,20 ]) + kP vkH s−m+2 )
+                                                                                                      (3.8)
+                                             + kvkH s+1 ({|φu |>0 }) + kvkH s−1/2 .
+          This is analogous to the Lipschitz estimate [Dya16, Lemma 3.2] on the defect mea-
+          sure in the semiclassical setting.
+      (3) Using a quantitative propagation estimate (3.5) for P , we can conversely estimate
+          v in φs ∈ ±[2δ, 20 ] by v in ±[δ, 2δ]; this requires time ∼ log δ −1 propagation along
+          Hp by the unstable dynamics of Hp within Γu .16 Thus,
+                kvkH s (±[2δ,20 ]) ≤ (log δ −1 )1/2 kvkH s (±[δ,2δ]) + (log δ −1 )kP vkH s−m+1
+                                                                                                      (3.9)
+                                               + kvkH s ({|φu |>0 }) + kvkH s−1/2 ;
+          see Figure 3.2.
+
+                                       Γs
+
+
+
+
+                                                                               Γu
+                                                                              Hp
+
+
+
+                                            δ 2δ                         0
+
+          Figure 3.2. Control of v for φs ∈ [2δ, 0 ] (medium gray) by v on φs ∈ [δ, 2δ]
+          (light gray) and v away from Γu (dark gray) by time ∼ log δ −1 propagation
+          along Hp (red). There is an analogous, symmetric, picture for φs < 0.
+
+
+     16To control v in the fixed  -neighborhood of Γu , we again need to use the a priori control away from
+                                 0
+ u
+Γ , propagated along Hp , but the constants for this part of the estimates do not matter.
+30                                           PETER HINTZ
+
+
+     (4) Plugging (3.9) into (3.8), we can absorb kvkH s (±[δ,2δ]) into the left hand side of (3.8),
+         giving unconditional control on kvkH s ([−2δ,2δ]) . Plugged back into (3.9), this gives
+         control on v near Γu , resulting in the estimate (3.4) with N = s − 12 . To obtain the
+         better error term, one proceeds iteratively, applying this estimate to a microlocalized
+         version B00 v of v, where B00 ∈ Ψ0 (X) is elliptic at Γ, and take B0 , B1 to have
+         WF0 (B0 ), WF0 (B1 ) ⊂ Ell(B00 ), and WF0 (I − B00 ) ∩ WF0 (G) = ∅; one can then
+         estimate the error term kB00 vkH s−1/2 by the analogous estimate with s reduced by
+         1
+         2 and with slightly enlarged elliptic sets of B1 , G.
+
+Remark 3.6. If p1 := ρbm−1 σ( 2i  1
+                                    (P − P ∗ )) was non-zero, one would get an extra factor
+          s
+∼ δ −γ/w on the right in (3.9), with γ ≥ max{0, sup p1 }, which can still be absorbed
+in (3.8) for γ < 12 ws . (On the other hand, step (1) requires γ < wu .)
+
+   We finally indicate the proof of the model estimate (3.5); the key tool is Gårding’s
+inequality, which allows one to translate symbolic bounds into operator bounds. Namely,
+dropping localizers to Σ and to Γu (the latter can be taken to be Hp -invariant, identically
+one in a small neighborhood of K) and choosing coordinates in which Hp = ∂x , we consider
+commutants a = ρb−2s+m−1 e   a, where we design e
+                                                a=e  a(x) with support in [−T1 , T2 + δ0 ] such
+that 0 ≤ ea ≤ 1, and Hp e                            a ≤ − 2T1 2 on [0, T2 ]. The latter implies
+                         a ≤ T21 on [−T1 , 0] and Hp e
+a ≤ 2T2 (−Hp e
+e            a) on [0, T2 ], which we arrange on all of [0, T2 + δ0 ]. See Figure 3.3.
+
+                                               1
+
+
+
+
+                                                                       x
+                                −T1                       T2 T2 + δ0
+
+         Figure 3.3. The commutant e     a=e  a(x) used in the quantitative propagation
+         estimate; the slope of e
+                                a is controlled from above on [−T1 , 0], and has definite
+         decay on [0, T2 ].
+                                                      √
+  We can arrange that e   a = ea21 + e
+                                     a22 , where e
+                                                 a2 = e a on [0, T2 + δ0 ], and 0 ≤ e
+                                                                                    a1 ≤ 1 is
+supported in [−T1 , 0), and so that for aj = ρb −s+(m−1)/2 aj , j = 1, 2,
+                                                           e
+                                                    1 −m+1 2
+                                  Hp a = −b2 −         ρb a2 + e,
+                                                   4T2
+where b is non-negative, with lower bound b ≥ 2√1T ρb−s on [0, T2 ], while e is supported in
+                                                           2
+[−T1 , 0] with |e| ≤ T21 ρb−2s . For A = A∗1 A1 + A∗2 A2 , B, E denoting quantizations of a (and
+a1 , a2 ), b, e, one gets by means of Gårding’s inequality
+      2 ImhP u, Aui = hi[P, A]u, ui
+                               1
+           ≤ −kBuk2L2 −           kA2 uk2H −(m−1)/2 + |hEu, ui| + Ckuk2H s−1/2
+                             4T2
+                 1                       1                      2
+           ≤−       kuk2H s ([0,T2 ]) −     kA2 uk2H −(m−1)/2 + kuk2H s ([−T1 ,0]) + Ckuk2H s−1/2 .
+                4T2                     4T2                    T1
+                        TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                      31
+
+
+The left hand side can be estimated by
+  2|hP u, Aui| ≥ −2kA1 ukH −(m−1)/2 kA1 P ukH (m−1)/2 − 2kA2 ukH −(m−1)/2 kA2 P ukH (m−1)/2
+                   2                     1
+               ≥ − kuk2H s ([−T1 ,0]) −     kA2 uk2H −(m−1)/2
+                  T1                    4T2
+                            T           
+                               1
+                         −        + 4T2 kP uk2H s−m+1 ([−T1 ,T2 +δ0 ]) .
+                              2
+Combining the two gives the desired estimate
+                      16T2
+kuk2H s ([0,T2 ]) ≤        kuk2H s ([−T1 ,0]) + (2T1 T2 + 16T22 )kP uk2H s−m+1 ([−T1 ,T2 +δ0 ]) + Ckuk2H s−1/2 .
+                       T1
+When making this precise (in particular the H s norms here) in the cusp setting in §3.2, we
+shall simply keep writing 4T2 kBuk2 for the term on the left. The basic estimate then is:
+Lemma 3.7. Let B, B 0 ∈ Ψs (X) with WF0 (B 0 ) ⊂ Ell(B), and suppose that their rescaled
+symbols b = ρbs σ(B), b0 = ρbs σ(B 0 ) satisfy |b0 | ≤ b on WF0 (B 0 ). Then for any δ > 0, there
+exists a constant C such that
+                                kB 0 ukH s ≤ (1 + δ)kBukH s + CkukH s−1/2 .
+
+Proof. The principal symbol of (1 + δ)2 B ∗ B − (B 0 )∗ B 0 has a smooth real square root e ∈
+S s (T ∗ X): near WF0 (B 0 ), this follows from (1 + δ)b > |b0 |, while away from WF0 (B 0 ), we
+simply have e = (1 + δ)σ(B). Thus, (1 + δ)2 B ∗ B − (B 0 )∗ B 0 − E ∗ E ∈ Ψ2s−1 (X). Applying
+this to u and then pairing with u gives the desired result.17                                  
+
+3.2. Estimates in the spacetime setting. Let X denote a closed (n − 1)-dimensional
+manifold, and let
+                                 M ◦ = Rt × X.
+We describe the (partial) compactification M of M ◦ at future infinity and the relevant
+operator algebra and function spaces—(complete) cusp pseudodifferential operators and
+weighted cusp Sobolev spaces—in §3.2.1, before stating and proving the microlocal estimate
+at trapped sets lying over ∂M in §3.2.2. While our main applications concern wave equations
+on Lorentzian spacetimes, our arguments in the present section are entirely microlocal, and
+thus apply to any pseudodifferential operator with suitable null-bicharacteristic flow and
+subprincipal symbol conditions.
+
+3.2.1. Compactification and the cusp algebra. The cusp ps.d.o. algebra was introduced by
+Mazzeo–Melrose [MM99] in more generality than needed here, hence we give a simplified
+account adapted to present interests. As a further reference, we refer the reader to the
+lecture notes [Vas]. We partially compactify M ◦ by introducing
+               M = M ◦ t ([0, ∞)τ × X) / ∼, (t, x) ∼ (τ = t−1 , x), t > 0.
+                                        
+                                                                                   (3.10)
+
+  17The sharp Gårding inequality allows one to take δ = 0. On the other hand, for δ > 0, one can replace
+the error term by CkukH −N for any fixed N ∈ R by improving the square root construction in the proof:
+one takes e to be the full symbol of (1 + δ)B in a fixed small neighborhood of WF0 (B 0 ), hence one only
+needs to solve away the Ψ2s−1 (X)-error term near WF0 (B 0 ), where e is positive, so the usual square root
+construction applies. Neither improvement will be needed in our application, so we settle for the simplest
+version here.
+32                                             PETER HINTZ
+
+
+The manifold M has a natural smooth structure, with functions near τ = 0 being smooth
+if and only if they are smooth functions of (τ, x). Consider then the Lie algebra of cusp
+vector fields,
+                         Vcu (M ) := {V ∈ V(M ) : V τ ∈ τ 2 C ∞ (M )}.
+If x1 , . . . , xn−1 denotes local coordinates on X, Vcu (M ) is generated over C ∞ (M ) by τ 2 ∂τ =
+−∂t and ∂x1 , . . . , ∂xn−1 ; hence Vcu (M ) is a uniform version of V(M ◦ ) as t → ∞, encoding
+the stationary nature (t-invariance) of M ◦ .18 This also shows directly that Vcu (M ) is the
+space of smooth sections of a natural vector bundle cu T M , called cusp tangent bundle, with
+local frame
+                                          τ 2 ∂τ , ∂x1 , . . . , ∂xn−1 ;                     (3.11)
+we emphasize that τ 2 ∂τ is non-vanishing as a cusp vector field down to τ = 0.19 The dual
+bundle cu T ∗ M , called cusp cotangent bundle, thus has local sections dτ
+                                                                         τ2
+                                                                            , dx1 , . . . , dxn−1 ,
+with dτ
+     τ2
+         = −dt non-singular as a cusp 1-form down to τ = 0. We note that there are
+natural smooth maps cu T M → T M and T ∗ M → cu T ∗ M which are isomorphisms over M ◦ ,
+but not over ∂M , where they have 1-dimensional kernel and cokernel.
+   Of particular importance in applications is the symmetric second tensor power S 2 cu T ∗ M .
+Indeed, stationary metrics are smooth non-degenerate sections of S 2 cu T ∗ M down to τ =
+0; conversely, smooth non-degenerate sections g ∈ C ∞ (M ; S 2 cu T ∗ M ) are ‘asymptotically
+stationary’, in that the components of g − g|∂M in the frame (3.11) decay at a polynomial
+rate as t → ∞. We shall also make use of the cusp density bundle whose sections are of the
+form a| dτ
+        τ2
+           dx1 · · · dxn−1 | = a|dtdx1 · · · dxn−1 | with a ∈ C ∞ (M ); by a cusp volume density,
+we mean a positive such density, i.e. a > 0.
+     Recall the filtered algebra of cusp differential operators
+                                                  [
+                                   Diff cu (M ) =     Diff m
+                                                           cu (M ),
+                                                      m≥0
+
+where Diff m                              ∞
+             cu (M ) is generated over C (M ) by up to m-fold products of cusp vector fields;
+                          0           ∞
+for m = 0, we set Diff cu (M ) := C (M ). If E, F → M are smooth vector bundles, we define
+Diff cu (M ; E, F ) in local trivializations of E, F as rank F × rank E matrices of elements of
+Diff cu (M ). Thus, elements of Diff cu (M ; E, F ) define continuous linear maps C ∞ (M ; E) →
+C ∞ (M ; F ) and C˙∞ (M ; E) → C˙∞ (M ; F ); here C˙∞ consists of smooth functions or sections
+vanishing to infinite order at ∂M .
+   The (in our setup canonical) cusp vector field τ 2 ∂τ induces a natural fiber-linear func-
+tion20
+                           σ($) := −$(τ 2 ∂τ ), $ ∈ cu T ∗ M.                          (3.12)
+
+    18In previous works, see in particular [HV18b, §3.3], we encoded stationarity by compactifying using
+τ 0 = e−t as the defining function of future infinity and the b-structure corresponding to the natural smooth
+structure generated by C ∞ (X) and smooth functions of τ 0 . The relationship between the two structures is
+τ 0 = e−1/τ , τ 0 ∂τ 0 = τ 2 ∂τ . Since we are mainly interested in polynomial weights in t, as appropriate for
+perturbations of the Kerr spacetime, the cusp setting is more natural; but we could equally well work in the
+b-setting with logarithmic weights | log τ 0 |α .
+    19For general manifolds M , not necessarily arising from our specific construction, cu T M is well-defined
+once one fixes the equivalence class of a defining function τ ∈ C ∞ (M ) of ∂M modulo τ 2 C ∞ (M ) (note that
+the latter space is independent of τ ).
+    20For general M and with τ fixed modulo τ 2 C ∞ (M ), this function is well-defined at cu T ∗ M .
+                                                                                                ∂M
+                    TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                    33
+
+
+This is the same as the coordinate σ in the set of local fiber coordinates on cu T ∗ M defined
+by writing cusp 1-forms as
+                                     − σ dτ
+                                         τ2
+                                            + ξi dxi = σ dt + ξi dxi .                              (3.13)
+Given an operator
+                       X
+               P =             ajα (τ, x)(−τ 2 Dτ )j Dxα ∈ Diff m
+                                                                cu (M ),    ajα ∈ C ∞ (M ),
+                     j+|α|≤m
+
+we define its principal symbol in the coordinates (3.13) by
+                                             X
+                                  m
+                                 σcu (P ) :=       ajα σ j ξ α ;
+                                                    j+|α|=m
+
+we often simply write σ(P ) for brevity. The symbol has the usual properties
+                     m1 +m2                             m1 +m2 −1
+                    σcu     (P1 ◦ P2 ) = p1 p2 ,       σcu        (i[P1 , P2 ]) = Hp1 p2            (3.14)
+                m                  m
+for Pj ∈ Diff cuj (M ), pj = σcuj (Pj ), j = 1, 2, where for a function p ∈ C ∞ (cu T ∗ M ) its
+Hamilton vector field Hp is given by
+            Hp = −(∂σ p)τ 2 ∂τ + (∂ξi p)∂xi + (τ 2 ∂τ p)∂σ − (∂xi p)∂ξi ∈ Vcu (cu T ∗ M ).
+In particular, Hp t = ∂σ p is a smooth function down to τ = 0.
+  The algebra Diff cu (M ) can be microlocalized, which amounts to allowing as symbols
+more general functions than polynomials in the fibers. Thus, denote by S m (cu T ∗ M ) the
+space of symbols of order m, i.e. functions a ∈ C ∞ (cu T ∗ M ) satisfying the bounds
+                      |∂τj ∂xα ∂σk ∂ξβ a(τ, x, σ, ξ)| ≤ Cjαkβ (1 + |σ| + |ξ|)m−(k+|β|)              (3.15)
+
+in local coordinates; the quantization Op(a) of a ∈ S m acts on smooth functions u ∈ C˙∞ (M )
+supported in a coordinate chart near τ = 0 via the usual formula21
+                              ZZZZ
+                                             0       0
+       Op(a)u(t, x) = (2π)−n          ei((t−t )σ+(x−x )ξ) a(τ, x, σ, ξ)u(t0 , x0 ) dt0 dx0 dσ dξ,
+
+For general u, define Op(a)u using a partition of unity. The space Ψm
+                                                                    cu (M ) then consists
+                                                                          m : Ψm (M ) →
+of all operators of the form Op(a). The principal symbol map extends to σcu     cu
+  m
+S /S   m−1  cu ∗
+           ( T M ) enjoying the properties (3.14).
+   We further define the operator wave front set WF0cu (A) ⊂ cu T ∗ M \ o of A = Op(a)
+as the essential support ess supp a of the full symbol a, which is the complement of all
+$ ∈ cu T ∗ M \ o such that a is of order −∞ in a conic neighborhood of $. This is a conic
+set by definition, hence can be identified with its image in the quotient space
+                                       cu ∗
+                                        S M := (cu T ∗ M \ o)/R+ ,
+the cusp cosphere bundle of M . It is often convenient to radially compactify cu T ∗ M , namely,
+in a local trivialization U × Rn of cu T ∗ M , we set
+                                              cu T ∗ M := U × Rn ,
+                                                  U
+
+   21The Schwartz kernel of Op(a) in (t, x)-variables is super-polynomially decreasing away from the diag-
+onal, which is sufficient for Op(a) to act on the polynomially weighted function spaces below. Thus, unlike
+in the b-setting [HV15, §2], we do not need to insert a cutoff for t near t0 .
+34                                            PETER HINTZ
+
+
+where Rn is the radial compactification
+                                       
+          Rn := Rn t [0, ∞)ρ × Sn−1 / ∼,                   Rn \ {0} = rω ∼ (ρ = r−1 , ω).
+
+We can then identify cu S ∗ M with the new boundary ‘at fiber infinity’ of cu T ∗ M . Thus,
+functions, resp. vector fields, which are homogeneous of degree 0 are identified with func-
+tions, resp. induce vector fields, on S ∗ M . (In the case of vector fields, the restriction
+b T (cu T ∗ M )|cu ∗       cu ∗        ∗
+                  S M → T ( S M ) to S M has a non-trivial kernel generated by the fiber-
+radial vector field.) We shall identify conic subsets of cu T ∗ M \ o with their closures in
+cu T ∗ M \ o and also with their boundary at fiber at infinity, or equivalently their quotient
+
+in cu S ∗ M .
+  Working on M ◦ , we can define another closely related class of operators, Ψm
+                                                                              ∞ (M ): given
+                       m   ∗   ◦
+a uniform symbol a ∈ S∞ (T M ) satisfying
+                      |∂tj ∂xα ∂σk ∂ξβ a(t, x, σ, ξ)| ≤ Cjαkβ (1 + |σ| + |ξ|)m−(k+|β|)           (3.16)
+(the difference to S m being that we use ∂t , not ∂τ ), we define the quantization Op(a) of a by
+the same formula as above; its Schwartz kernel is again super-polynomially decaying off the
+diagonal. This defines the uniform algebra Ψ∞ (M ) which generalizes Ψcu (M ) in that the
+symbols are no longer required to be smooth down to τ = 0, so Ψcu (M ) ⊂ Ψ∞ (M ); on the
+other hand, uniform symbols do not have well-defined limits at τ = 0. Since the regularity
+of a ∈ S∞m in the base is precisely boundedness with respect to iterative application of cusp
+
+vector fields, we shall think of elements of Ψ∞ (M ) as cusp ps.d.o.s with coefficients having
+infinite cusp regularity. They form a filtered algebra, Ψm               m2
+                                                             ∞ (M ) ◦ Ψ∞ (M ) ⊂ Ψ∞
+                                                               1                    m1 +m2 (M ),
+
+and the symbolic properties (3.14) continue to hold in τ > 0.
+    Both classes of operators are invariant under conjugation by polynomial weights in t
+or equivalently τ = t−1 , which allows us to define bi-filtered algebras τ α Ψm  cu (M ) and
+τ α Ψm
+     ∞ (M ), α ∈ R, with both orders additive upon composition of operators. We point
+out that if for P ∈ τ α Ψm                            α m   α m−1 (cu T ∗ M ), then one can
+                         cu (M ) one has σ(P ) = 0 ∈ τ S /τ S
+                           α  m−1
+only conclude that P ∈ τ Ψcu (M ), likewise for the uniform algebra; thus, the principal
+symbol captures only the leading order behavior of P in the sense of differential order, but
+not in the sense of decay at τ = 0.
+     Closely related to uniform symbols (3.16) are cusp-conormal functions
+      Acu (M ) := {u ∈ L∞ (M ) : Au ∈ L∞ (M ) ∀ A ∈ Diff cu (M )},
+                                                               Aαcu (M ) := τ α Acu (M ).
+                                                                                      (3.17)
+                                0 (T ∗ M ◦ ). In the notation of §2, we have (restricting
+Indeed, Acu (M ) = A0cu (M ) ⊂ S∞
+supports to t ≥ 1)
+                                Aαcu (M ) = t−α Cb∞ (M ◦ ).
+Standard conormal functions are defined using b- instead of cusp operators, to wit
+     Ab (M ) := {u ∈ L∞ (M ) : Au ∈ L∞ (M ) ∀ A ∈ Diff b (M )},          Aαb (M ) := τ α Ab (M ). (3.18)
+Thus, Aαb (M ) = t−α Cb,b
+                       ∞ (M ◦ ) ⊂ Aα (M ). Conormal functions valued in vector bundles are
+                                     cu
+defined using local trivializations, or equivalently using connections to define derivatives of
+sections.
+   Finally, we define the natural L2 -based function spaces for cusp analysis. Being interested
+in uniform analysis near τ = 0, we shall implicitly assume that all functions have support
+                    TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                    35
+
+
+in, say, τ ≤ 1 (i.e. t ≥ 1). Fixing any cusp volume density22 ν, we define the L2 -space
+                                   0
+                                  Hcu (M ) ≡ L2cu (M ) := L2 (M ; ν),
+                                                  0,α
+as well as its weighted analogue τ α L2cu (M ) ≡ Hcu  (M ), α ∈ R, consisting of all u ∈ L2loc (M )
+             −α      2
+for which τ u ∈ Lcu (M ). For integers k ≥ N0 , we define the weighted cusp Sobolev space
+              k,α
+           Hcu    (M ) := {u ∈ τ α L2cu (M ) : P u ∈ τ α L2cu (M ) ∀ P ∈ Diff kcu (M )}.
+This becomes a Hilbert space with the norm kuk2 k,α            = j kPj uk2τ α L2 (M ) , where {Pj } ⊂
+                                                                P
+                                                        Hcu (M )                   cu
+
+Diff kcu (M ) is a finite collection of operators spanning Diff kcu (M ) over C ∞ (M ). For general
+            k,α
+k ∈ R, Hcu      (M ) can be defined by duality and interpolation. Any operator P ∈ τ −β Ψm   cu (M )
+or P ∈ τ Ψm−β      (M  ) then  defines a continuous linear map
+                 ∞
+                                 s,α         s−m,α−β
+                            P : Hcu  (M ) → Hcu      (M ),         s, α ∈ R.
+Using local trivializations and partitions of unity, one can similarly define Ψm
+                                                                               cu (M ; E, F ),
+ m                                                                         s,α
+Ψ∞ (M ; E, F ) for vector bundles E, F → M , as well as function spaces Hcu (M ; E).
+  Lastly, we remark that the basic lemma 3.7 is proved using a purely symbolic argument,
+hence applies to cusp ps.d.o.s and the uniform algebra as well.
+
+3.2.2. Setup and proof of the microlocal estimate. Define M by (3.10), and let E → M
+denote a smooth vector bundle such as E = S 2 cu T ∗ M . Let
+                                             P ∈ Ψm
+                                                  cu (M ; E)
+                                                                m (P ) ∈ C ∞ (cu T ∗ M ). Its
+denote a principally scalar operator with principal symbol p = σcu
+characteristic set is denoted
+                                        Σ := p−1 (0) ⊂ cu T ∗ M \ o.
+We define the stationary model at ∂M as follows: denote the restriction of the Hamilton
+vector field Hp ∈ Vcu (cu T ∗ M ) to cu T∂M
+                                         ∗ M as a cusp vector field by H ; in local coordinates,
+                                                                        p0
+this simply means
+                  Hp0 = −(∂σ p0 )τ 2 ∂τ + (∂ξi p0 )∂xi − (∂xi p0 )∂ξi ,   p0 := p|τ =0 ,
+the point being that we keep the τ 2 ∂τ -term. We can identify this with the stationary vector
+field (i.e. it commutes with L∂t )
+                         (∂σ p0 )∂t + (∂ξi p0 )∂xi − (∂xi p0 )∂ξi ∈ V(T ∗ M ◦ ),
+which is indeed the same as the Hamilton vector field Hp0 (and thus justifies the notation)
+if we define p0 ∈ C ∞ (T ∗ M ◦ ) by stationary extension, to wit, p0 (t, x, σ, ξ) ≡ p0 (x, σ, ξ).
+  We make the following assumptions near the compact C ∞ submanifold Γ ⊂ Σ ∩ cu S∂M
+                                                                                 ∗ M:
+
+ (P.1) we have dp0 6= 0 on Σ near Γ;
+ (P.2) there exists a function ρb ∈ C ∞ (cu T ∗ M \ o), ρb > 0, which is homogeneous of degree
+       −1 such that Hp0 ρb = 0 near Γ;
+ (P.3) the rescaled Hamilton vector field for the stationary model, Hp0 := ρbm−1 Hp0 ∈
+       Vcu (cu S ∗ M ), is tangent to Γ, and satisfies
+                                               inf Hp0 t > 0.
+                                                Γ
+  22All choices lead to the same function spaces with equivalent norms since we are restricting supports to
+the fixed compact subset τ ≤ 1 of M .
+36                                                PETER HINTZ
+
+
+ (P.4) there are C ∞ orientable submanifolds Γ̄u/s ⊂ Σ ∩ cu S∂M    ∗ M near Γ intersecting
+                                                    23
+       transversally at Γ which have codimension 1 inside of Σ ∩ cu S∂M   ∗ M and to which
+
+       Hp0 is tangent;
+ (P.5) there exist defining functions φ̄u/s ∈ C ∞ (cu S∂M
+                                                       ∗ M ) of Γ̄u/s inside of Σ ∩ cu S ∗ M ,
+                                                                                        ∂M
+       defined locally near Γ, such that in a neighborhood of Γ inside Σ,
+                                    Hp0 φ̄u = −w̄u φ̄u ,        Hp0 φ̄s = w̄s φ̄s ,                       (3.19)
+                                         −1       s        −1     u    s
+                                       ρb Hφ̄u φ̄ = ρb {φ̄ , φ̄ } > 0,                                    (3.20)
+
+           where we denote the homogeneous degree 0 and τ -independent extensions of φ̄u/s
+           to cu T ∗ M \ o by the same letters; we assume that
+                                              n                o
+                                  νmin := min inf w̄u , inf w̄s > 0.               (3.21)
+                                                       Γ           Γ
+
+ (P.6) there exist C ∞ submanifolds Γu/s ⊂ Σ such that Γu/s ∩ cu S∂M ∗ M = Γ̄u/s , and so that
+
+       Hp := ρbm−1 Hp is tangent to Γ . There exist defining functions φu/s ∈ C ∞ (cu S ∗ M )
+                                     u/s
+
+       of Γu/s inside of Σ so that φu/s − φ̄u/s ∈ τ C ∞ (cu S ∗ M ).
+Remark 3.8. The conditions in assumptions (P.5)–(P.6) only depend on the restrictions of
+                                ∗ M , resp. Σ ∩ cu S ∗ M .
+φ̄u/s , resp. φu/s , to Σ ∩ cu S∂M
+
+   It is important for our application to relax the regularity of P and Γu/s . Thus, we shall
+allow
+                          P ∈ Ψm              α m
+                                cu (M ; E) + τ Ψ∞ (M ; E),    α > 0.                   (3.22)
+(The characteristic set of such P is still smooth, and will be described precisely in Lemma 4.6
+below.) We then relax assumption (P.6) to:
+ (P.6’) there exist subsets Γu/s ⊂ Σ, which are C ∞ submanifolds of S ∗ M ◦ in τ > 0, such
+                        ∗ M = Γ̄u/s , and so that H := ρ
+        that Γu/s ∩ cu S∂M                                   bm−1 Hp is tangent to Γu/s in τ > 0.
+                                                      p
+        There exist functions φ u/s ∈ C (S M ) such that Γu/s = Σ ∩ (φu/s )−1 (0) near Γ,
+                                        ∞    ∗  ◦
+
+        and so that
+                                 φu/s − φ̄u/s ∈ Aαcu (cu S ∗ M );
+           see also Figures 2.1 and 2.2.
+   The weight in (P.2) can be taken to be τ -independent by replacing it with (τ, x) 7→ ρb(0, x).
+Assumption (P.3) implies a uniform lower bound for Hp t near Γ, and thus ensures that null-
+bicharacteristics of P on Γu tend to ∂M . A crucial consequence of assumption (P.6’) is
+that
+                              Hp φu = −wu φu , Hp φs = ws φs ,                            (3.23)
+in Σ, where wu/s − w̄u/s ∈ Aαcu (cu S ∗ M ) (or C ∞ (cu S ∗ M ) in the smooth case). We can now
+state the main microlocal theorem of this paper:
+Theorem 3.9. Suppose E is equipped with a positive definite fiber metric so that
+                                                 m−1 1
+                                                                  
+                 sup p1 < 21 νmin , p1 := ρbm−1 σcu      (P − P ∗ ) .                                     (3.24)
+                  Γ                                   2i
+
+     23As in §3.2, the case of higher codimension can be treated similarly, but is not needed for our application.
+                  TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                             37
+
+
+Then there exist operators B0 , B1 , G ∈ Ψ0cu (M ), with WF0cu (B0 ), WF0cu (B1 ), WF0cu (G) con-
+tained in any fixed neighborhood of Γ, such that B0 is elliptic at Γ, while WF0cu (B1 )∩ Γ̄u = ∅,
+and G is elliptic near Γ, such that for all s, r, N ∈ R, we have
+                                                                              
+                         s,r ≤ C kB1 vk s+1,r + kGP vk s−m+2,r + kvk −N,r
+                 kB0 vkHcu              Hcu              Hcu            H
+                                                                                           (3.25)
+                                                                               cu
+
+                                                                     −∞,r
+for some constant C > 0. This holds in the strong sense that if v ∈ Hcu   and the quantities
+on the right are finite, then so is the quantity on the left, and the inequality holds.
+   This estimate also holds for P ∗ in place of P and for suitable choices of B0 , B1 , G, where
+the assumption on B1 is now WF0cu (B1 ) ∩ Γs = ∅.
+                            s,r
+  Thus, we can propagate Hcu    -control from Σ\ Γ̄u into a neighborhood of Γ, and from there
+by standard real principal type propagation, out along Γ̄u . The last statement concerns
+propagation in the opposite direction for the adjoint problem: control from Σ \ Γs can be
+propagated into Γ and out along Γs (in particular, into τ > 0). See Figure 3.4.
+
+                                Σ ∩ cu S ∗ M
+                                               Γ̄u
+                                        Γ            Γ̄s         τ =0
+
+                                                                    t = τ −1
+
+                                        Γs
+
+
+
+
+                   Figure 3.4. Illustration of the setup of Theorem 3.9.
+
+Remark 3.10. One can replace the weighted Hcu -norms in the theorem by weighted Hb -
+norms, with the same indices, on the exponential compactification
+                               Me = [0, ∞)τe × X,          τe = e−t ,                     (3.26)
+of M , provided P ∈ Ψm  b (Me ). Note that then r is the order of an exponential weight. One
+                                              s,0
+can reduce to the case r = 0 (for which Hcu       (M ) = Hbs,0 (Me )) by conjugating P by the
+exponential e−rt ; this changes p1 , and we therefore only obtain an estimate at Γ on Hbs,r
+when r < r0 for some threshold r0 ∈ R; in fact r0 is positive when P is symmetric to
+leading and subleading order, i.e. modulo Ψm−2b    . In this way, Theorem 3.9 extends [HV14,
+Theorem 3.2], which takes place in the setting P − P ∗ ∈ Ψm−2 b   , to a wider range of weights,
+in particular providing direct estimates on exponentially decaying function spaces which
+however become more lossy once one crosses the weight r = 0.
+Remark 3.11. The analogues of the observations in Remark 3.4 apply also here. Further-
+more, with nonlinear applications in mind, we recall that positive commutator arguments,
+as used in the proof below, can be generalized easily to the case that P has coefficients with
+high, but only finite regularity, with quantitative control of C in (3.25) on their H s -norm
+(roughly speaking); in fact, one can prove more precise tame estimates as in [Hin16, HV16].
+Details will be discussed elsewhere.
+38                                            PETER HINTZ
+
+
+Proof of Theorem 3.9. We drop the bundle E from the notation. We shall first consider
+the case that P ∈ Ψmcu and work under the stronger assumption (P.6). Denote by Φ
+                                                                                      u/s =
+   u/s ∗    0                         u/s
+(Φ ) ∈ Ψcu (M ) quantizations of φ . In order to not overburden the notation, we will
+re-use symbols for microlocal cutoffs and adjust their size to our needs as we proceed.
+   Steps 1–4 of the proof follow the outline (1)–(4) in the closed manifold setting. We first
+prove the estimate (3.25) for v ∈ C˙∞ (M ), leaving the regularization argument giving the
+stronger statement to step 5. In step 6, we consider the general case (P.6’); in step 7, we
+prove the adjoint estimate.
+   Step 1: equation and estimate for Φu v. Let W u/s ∈ Ψm−1
+                                                        cu (M ) denote quantizations of
+ρb−m+1   u/s
+       w ; then by (3.23), we have
+                  i[P, Φu ] = −W u Φu + iR1 P + iR2 ,         R1 ∈ Ψ−1         m−2
+                                                                    cu , R2 ∈ Ψcu ;
+
+the term R1 P arises because (3.23) only controls the principal symbol of the commutator
+on the characteristic set, see also equation (3.31) below. Therefore,
+              P 0v0 = f 0,    P 0 := P − iW u , v 0 := Φu v, f 0 := (Φu + R1 )P v + R2 v.            (3.27)
+We record that f 0 satisfies the estimate
+                 kGf 0 kHcu
+                                                                                         
+                                      e vk s−m+2,r + kGvk
+                         s−m+2,r ≤ C kGP              e   s,r + kvk s−1,r
+                                                         Hcu                                         (3.28)
+                                          Hcu                      Hcu
+
+       e ∈ Ψ0cu (M ) with WF0cu (G) ⊂ Ellcu (G).
+for G, G                                     e
+    We point out that this is the step which requires Γu —even though in the dynamical
+setting of Theorem 2.3 and 2.6 (where we consider backwards propagation, hence the roles
+of Γs and Γu are reversed relative to the present discussion) it is not canonically defined—to
+be preserved by the Hp flow. Indeed, without arranging Hp φu = 0 on Γu , one would get an
+error term from the commutator [P, Φu ] which on Σ does not factor through Φu and which
+thus, while decaying, has too high order in the differential sense to be absorbed later on:
+                                                                                      s−m+2,r
+f 0 would get an extra term τ Ψm−1cu (M )v, but since we need to estimate the Hcu              norm
+     0                                              s+1,r−1
+of f , this would necessitate control of the Hcu             norm of v near Γ, which is of higher
+                                                         s,r
+order in the sense of differential orders than the Hcu       control we will be able to get (having
+a weaker weight r − 1 does not affect this issue).
+    Noting that p01 := ρbm−1 σ 2i
+                                1
+                                  (P 0 − (P 0 )∗ ) = p1 − wu on Σ, the assumption (3.24) implies
+                                                  
+
+that p01 < − 12 νmin has a favorable sign at Γ. Quantitatively, letting p = ρbm p, define the
+commutant
+               a = ǎ2 , ǎ = τ −r ρb−s−1+(m−1)/2 χu (φu )2 χs (φs )2 χT (τ )χΣ (p),
+                                                                      
+                                                                                              (3.29)
+                                                                                   p
+where χu/s , χT , χΣ ∈ Cc∞ (R) have non-positive derivatives on [0, ∞), and −χu/s (χu/s )0 ,
+    −χT χ0T ∈ C ∞ ([0, ∞)). We can choose the supports of the cutoffs so small that supp a is
+p
+
+localized in any fixed neighborhood of Γ inside cu S ∗ M .
+                       s+1−(m−1)/2
+  With Ǎ ∈ τ −r Ψcu                     (M ) and A = Ǎ∗ Ǎ denoting quantizations of ǎ and a, we
+                         2
+then consider the Lcu pairing
+                                                                 D                 0    0 )∗   0 0E
+    Imhf 0 , Av 0 i = 12 i hAv 0 , P 0 v 0 i − hP 0 v 0 , Av 0 i = 12 i[P 0 , A] + P −(P
+                                                                                      2i      A v ,v . (3.30)
+
+Writing
+                             Hp φu = −wu φu + ru p,      Hp φs = ws φs + rs p,                       (3.31)
+                     TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                  39
+
+
+and fixing 0 < c < − inf Γ p01 , we compute the principal symbol of the operator on the right
+as
+       ǎHp ǎ + ρb−m+1 p01 ǎ2 = −cb
+                                    ρ−m+1 ǎ2 − (b
+                                                 ρ−s−1 b0 )2 − (b
+                                                                ρ−s−1 bs )2
+                                                                                       (3.32)
+                                                     ρ−s−1 bu )2 + (b
+                                                  + (b              ρ−s−1 bT )2 + hp,
+where, writing χ = χu χs χT χΣ , and χ
+                                     cu = χs χT χΣ etc,
+                                                                                         1/2
+             b0 = τ −r χ −p01 − c + rτ (τ −2 Hp τ ) + (s + 1 − (m − 1)/2)(b    ρ−1 Hp ρb)     ,
+                                 q
+           bu/s = τ −r χdu/s φu/s −2w u/s χu/s (χu/s )0 ,
+                           q
+            bT = τ −r χ cT τ χT χ0T (τ −2 Hp τ ),
+              h = 2τ −2r ρb−2s−2+m χ χ cu (χu )0 φu ru + χ
+                                                         cs (χs )0 φs rs + mχ
+                                                                            cΣ χ0Σ (b
+                                                                                    ρ−1 Hp ρb) ;
+                                                                                              
+
+note here that τ −2 Hp τ = −Hp t < 0 on Γ by assumption (P.3), and ρb−1 Hp ρb = o(1) as τ → 0
+by assumption (P.2), hence all square roots are well-defined and smooth provided supp a is
+sufficiently close to Γ. Writing B0 = Op(b0 ) etc, we thus find that
+    ckǍv 0 k2 (m−1)/2 + kB0 v 0 k2H s+1,r + kB s v 0 k2H s+1,r
+            Hcu                      cu                  cu
+
+          ≤ kB u v 0 k2H s+1,r + kBT v 0 k2H s+1,r + |hP 0 v 0 , Hv 0 i|
+                        cu                  cu
+
+              + kGv 0 k2 s+1/2,r + Ckv 0 k2 s−1/2,r + ckǍv 0 k2 (m−1)/2 + 2c
+                                                                           1
+                                                                              kǍP 0 v 0 kH −(m−1)/2
+                                                         
+                            Hcu                  Hcu                Hcu                      cu
+
+for some constant C ∈ R, where the terms in parentheses on the last line are due to
+the equality (3.32) only concerning the principal symbols; we keep a microlocalization
+G ∈ Ψ0cu (M ) near supp a, which is estimated in a norm which is 21 weaker than the control
+afforded by B0 , to set up an iterative argument, given momentarily, for improving the
+error term to kv 0 k2 s−1/2,r . Absorbing the second to last term into the left hand side, and
+                    Hcu
+simplifying by dropping the last term on the left, we obtain
+                                               0
+  kB0 Φu vkHcu               u                                   u                   u
+               s+1,r ≤ kB1 Φ vk s+1,r + kGf k s−m+2,r + kGΦ vk s+1/2,r + CkΦ vk s−1/2,r ;
+                                 Hcu              Hcu                Hcu                 Hcu
+                                                                                             (3.33)
+here, B1 ∈ Ψ0cu (M ) is a suitable operator, microlocalized near Γ, which is elliptic on
+Ellcu (B u ) ∪ Ellcu (BT ) and satisfies WF0cu (B1 ) ∩ Γ̄u = ∅. This estimate can be iterated for
+the term GΦu v, i.e. replacing B0 by G, and replacing the control terms on the right by ones
+with slightly larger microsupport. (Recall that our arguments can be localized arbitrarily
+closely to Γ.) Iterating twice, we can combine the resulting term kG00 Φu vkH s+1/2−2·1/2,r ,
+                                                                                       cu
+with WF0cu (G00 ) near Γ, into the final term; estimating Gf 0 using (3.28) gives
+   kB0 Φu vk s+1,r ≤ C kB1 Φu vk s+1,r + kGP
+                                                                                           
+                                                 e vk s−m+2,r + kGvk
+                                                                   e     s,r + kvk s−1/2,r   (3.34)
+             Hcu                          Hcu                 Hcu          Hcu         Hcu
+
+upon slightly re-defining B0 , B1 , G;
+                                    e their properties are: for some small fixed 0 > 0,
+                         U30 := {τ, |φu |, |φs |, |p| < 30 } ⊂ Ellcu (B0 ),
+while WF0cu (B1 ) is disjoint from an 0 -neighborhood of Γ̄u , and G,   e B0 , B1 are all microsup-
+ported in U40 .
+   Step 2: quantitative propagation for Φu . We now estimate v close to Γ̄s as the solution
+of the equation Φu v = v 0 via a propagation estimate. We choose a new commutant
+                   a = ǎ2 , ǎ = τ −r ρb−s−1/2 ψ(φs )χu (φu )2 χT (τ )χΣ (p),
+                                                               
+                                                                                     (3.35)
+40                                                PETER HINTZ
+
+
+where χu , χT , χΣ as before, identically 1 in [−0 , 0 ], and with their supports and supp ψ
+chosen small enough so that supp a ⊂ U30 . Concretely, for 0 < δ < 30 to be chosen later,
+we arrange the smooth function ψ to satisfy supp ψ ⊂ [−4δ, 20 ], 0 ≤ ψ ≤ 1, with ψ 0 ≥ 0 in
+φs ≤ 0, ψ(−3δ) ≥ 41 , and ψ 0 ≥ 12δ
+                                 1
+                                    on [−3δ, 3δ], while ψ 0 ≥ − 10 in φs ≥ 0. In [−3δ, 3δ], this
+implies ψ ≤ 12δψ 0 ; we arrange for this to hold in all of [−4δ, 3δ].
+  Split ψ 2 = ψ−
+               2 + ψ 2 , where ψ = ψ in φs ≤ 3δ and supp ψ ⊂ [−4δ, 4δ], and 0 ≤ ψ ≤ 1
+                    +           −                         −                      +
+has supp ψ+ ⊂ (3δ, 20 ]. We can then write
+                                          ψψ 0 = 24δ
+                                                  1   2
+                                                     ψ−    1 e2
+                                                        + 24δ bδ − ee,
+                             e| ≤ 10 , and ebδ ≥ 0, supp ebδ ⊂ [−4δ, 4δ], and, crucially, ebδ ≥ 41 in
+where supp ee ⊂ (3δ, 20 ], |e
+[−3δ, 3δ].24 We define ǎ± by replacing ψ by ψ± in the definition (3.35) of ǎ, so ǎ2 = ǎ2− +ǎ2+ .
+  By assumption (3.20), and shrinking 0 if necessary (also in the construction of the
+commutant), we can choose Cφ > 1 so that
+                          Cφ−1 ≤ Hφu φs ≤ Cφ on U30 ,                Hφu := ρb−1 Hφu .
+Therefore,
+ ǎHφu ǎ = 48C1 φ δ ρb ǎ2− + (τ −r ρb−s b− )2 + 24C1 φ δ (τ −r ρb−s bδ )2 + τ −2r ρb−2s e1 − τ −2r ρb−2s e2 , (3.36)
+where
+                                                                                                    1/2
+        b− = ψ− χu χT χΣ √24δ  1
+                                   (Hφu φs − √12 Cφ−1 ) − rτ (τ −2 Hφu τ ) − (s + 12 )(b ρ−1 Hφu ρb)     ,
+                          q
+         bδ = χu χT χΣebδ Cφ (Hφu φs ),
+        e1 = ψ 2 (χu )2 τ 2 χT χ0T χ2Σ (τ −2 Hφu τ ) + χ2T χΣ χ0Σ (Hφu p) ,
+                                                                         
+                                                                                        
+        e2 = (χu )2 χ2T χ2Σ (Hφu φs )e  e + ψ+2
+                                                                              ρ−1 Hφu ρb) .
+                                                 rτ (τ −2 Hφu τ ) + (s + 12 )(b
+The supports of χu , χT , and χΣ can be taken to be independent of δ. Taking δ > 0 small
+ensures that the square roots in b− and bδ are well-defined and smooth. The key point is
+then that
+                             bδ ≥ 14 on U0 ∩ {−3δ ≤ φs ≤ 3δ},
+while the a priori control term e2 has support in U30 and satisfies
+                               φs > 3δ on supp e2 ,           |e2 | ≤ Cφ −1
+                                                                          0 +C
+                                                                               0
+
+for some δ-independent constant C 0 . The error term e1 is the sum of a piece with support
+in τ > 0 and a piece supported away from the characteristic set of P ; both places are away
+from Γ̄u and hence we have a priori control there.
+   Quantizing these symbols, with the corresponding operators denoted by upper case let-
+ters, evaluation of the pairing Imhv 0 , Avi = h 12 i[Φu , A]v, vi gives
+            1           2                2         1         2
+          48Cφ δ kǍ− vkHcu
+                          −1/2,0 + kB− vkH s,r + 24C δ kBδ vkH s,r
+                                           cu        φ         cu
+
+                ≤ |hE1 v, vi| + |hE2 v, vi| + |hǍ− v 0 , Ǎ− vi| + |hǍ+ v 0 , Ǎ+ vi| + Ckvk
+                                                                                          e    2
+                                                                                                 s−1/2,r
+                                                                                                   Hcu
+
+     24Smoothness of e
+                     bδ is only an issue near the left boundary of its support (while near its right boundary we
+                                                                                                                s
+               bδ off smoothly in [3δ, 4δ]); but this can be ensured by taking ψ to be of the form e−1/(φ +4δ)
+may simply cut e
+in φ > −4δ near φs = √
+     s
+                        −4δ. This relies on the fact that for f (x) = e−1/x (x > 0), one has f 0 = x−2 f , so
+e.g. f f − Cf = (x f 1 − Cx2 )2 indeed has a smooth square root near x = 0 since x−1 f is smooth.
+        0    2     −1
+                    TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                           41
+
+
+            ≤ |hE2 v, vi| + kB1 vk2Hcu
+                                    s,r +
+                                            1           2                     u 2
+                                          48Cφ δ kǍ− vk −1/2,0 + 24Cφ δkǍ− Φ vk 1/2,0
+                                                      Hcu                                Hcu
+                    1         2                  u 2              2
+                 + 20 kǍ+ vk −1/2,0 + 0 kǍ+ Φ vk 1/2,0 + Ckvk
+                                                             e      s−1/2,r ,
+                              Hcu                   Hcu           Hcu
+
+where B1 ∈ Ψ0cu (M ) (with implicit dependence on δ) is elliptic on supp e1 and has wave
+front set disjoint from an 0 -neighborhood of Γ̄u ; the constant C e depends on δ and arises
+from the fact that (3.36) only captures principal symbols. The third term on the right can
+be absorbed into the left hand side, and the second term on the left can be dropped. In view
+of the bounds on the symbols, and using Gårding’s inequality in the form of Lemma 3.7,
+we obtain, after overall multiplication by 24Cφ δ, the estimate (cf. the estimate (3.5))
+                               p
+                      s,r ≤ C
+              kBδ vkHcu                eδ vk s,r + kB1 vk s,r
+                                 δ/0 kE    Hcu          Hcu
+                                           p
+                                                      u
+                                                                                      (3.37)
+                                   + (δ + δ0 )kGΦ vkHcu   s+1,r + Ckvk
+                                                                   e
+                                                                        H
+                                                                          s−1/2,r ,
+                                                                              cu
+
+where C is a δ-independent constant; here, Eeδ ∈ Ψ0cu (M ) controls the terms involving E2 v
+and Ǎ+ v, has principal symbol bounded from above by 1, and has φs > 3δ on WF0cu (E     eδ );
+and
+                  Bδ ∈ Ψ0cu (M ), σ(Bδ ) ≥ 1 on U0 ∩ {−3δ ≤ φs ≤ 3δ}.                 (3.38)
+                     0                                                               s
+The operator G ∈ Ψcu (M ) is microsupported in U30 . A similar estimate holds in φ < 0.
+   Let us now appeal to the estimate (3.34) (which is of course independent of δ), with
+the present G taking the place of B0 there. Its third term gives a contribution C(δ +
+√
+  δ0 )kGvk
+        e    s,r in (3.37), where we may assume that |σ(G)|
+                                                         e ≤ 1 and that C is independent
+           Hcu
+of δ. But then we can bound
+         kGvk
+          e
+              Hcus,r ≤ 2kBδ vk s,r + 2kEδ vk s,r + CkB
+                               Hcu             Hcu
+                                                   e 1 vk s,r + Ckvk
+                                                                e
+                                                               Hcu   s−1/2,r ,
+                                                                             Hcu
+                                                                                   (3.39)
+where Eδ ∈ Ψ0cu (M ) satisfies |σ(Eδ )| ≤ 1,
+                     σ(Eδ ) = 1 on {3δ ≤ φs ≤ 40 , |φu | ≤ 0 , |p| ≤ 0 },
+                     WF0cu (Eδ ) ⊂ { 52 δ ≤ φs ≤ 50 , |φu | ≤ 20 , |p| ≤ 20 }.
+The third term kB                        e more than 0 away from Γ̄u . Choosing δ > 0 small
+                 √ 1 vk, takes
+                            1
+                                care of Gv
+so that 2C(δ + δ0 ) ≤ 2 , we can absorb the first term in (3.39) into the left hand side
+of (3.37). Dropping irrelevant δ-dependencies and fixing 0 , we conclude that
+                     1/2
+                                                                                    
+   kBδ vkHcu
+           s,r ≤ C δ     kEδ vkHcu
+                                 s,r + kB1 vk s+1,r + kGP
+                                             Hcu
+                                                       e vk s−m+2,r + Ckvk
+                                                           Hcu
+                                                                       e
+                                                                           H
+                                                                             s−1/2,r . (3.40)
+                                                                                    cu
+
+We summarize the key features: C, C   e are constants, with C (but not C)   e independent
+                                  0
+of δ; Bδ is as in (3.38), while WFcu (B1 ) is disjoint from an 0 -neighborhood of Γ̄u ; and
+WF0cu (G)
+       e ⊂ U4 . (We give ourselves some extra room compared to the sketch of the
+                 0
+argument in §3.2.)
+   Step 3: quantitative propagation for P . We now use quantitative real principal type
+propagation for P to estimate kEδ vkHcu    s,r by kBδ vk s,r in (3.40).
+                                                        Hcu              The two qualitative
+differences to the previous step are (1) the repelling nature of Hp at Γs , necessitating a
+different time scale log δ −1 for propagation from φs = δ to φs = 0 , and (2) the presence of
+the subprincipal part p1 of P , leading to exponential (in the propagation time) growth of
+the constants in the propagation estimate. Thus, fixing β ∈ R subject to
+                                       n sup p o
+                                             Γ 1
+                                   max           , 0 < β < 12 ,                         (3.41)
+                                          νmin
+42                                                    PETER HINTZ
+
+
+we consider a commutant of the form
+         a = ǎ2 ,     ǎ = τ −r ρb−s+(m−1)/2 |φs |−β ψ log |φs /δ| χu (φu )2 χT (τ )χΣ (p),
+                                                                            
+                                                                                                              (3.42)
+where χu , χT , χΣ are cutoffs    as above and chosen to be identically 1 on [−30 , 30 ], while
+      ∞               −1
+ψ ∈ Cc (0, log(60 δ )) , which in particular cuts out the singularity of |φs |β at φs = 0.
+                            
+
+Since the weight |φs |−β will give positivity, as we explain below, we may choose ψ less
+carefully than above (and with various sign switches, as the direction of propagation is now
+away from Γs ).25 Namely, we arrange 0 ≤ ψ ≤ 1, further ψ 0 ≤ 1 on [0, log 49 ], and ψ 0 < 0
+and ψ ≥ 41 on [log 94 , log(50 δ −1 )]. We may then further arrange
+                                                     ψψ 0 = −eb2` + ee,
+                               e| ≤ 1, while eb` ≥ 0, with supp eb` ⊂ [log 32 , log(60 δ −1 )), is
+where supp ee ⊂ [0, log 94 ), |e
+smooth. We again write ψ = ψ− 2     2 + ψ 2 , where now ψ = ψ on [log 9 , log(6 δ −1 )], and
+                                         +                +              4          0
+0 ≤ ψ− ≤ 1 has supp ψ− ⊂ [0, log 94 ).
+  Denote by Ǎ and A = Ǎ∗ Ǎ quantizations of ǎ and a, respectively. Similarly to (3.30),
+we then consider the commutator
+                                     D                  ∗    E
+                        ImhP v, Avi = 21 i[P, A] + P −P
+                                                     2i   A  v, v .
+
+Fixing c ∈ (0, βνmin − supΓ p1 ), we then calculate, using (3.31),
+ ǎHp ǎ + ρb−m+1 p1 ǎ2 = −cb
+                             ρ−m+1 ǎ2 − (τ −r ρb−s b`,− )2 − (τ −r ρb−s b`,+ )2 + e1 + e2 + hp, (3.43)
+where now
+        b`,± = |φs |−β ψ± χu χT χΣ βws − p1 − c
+                                                                                    1/2
+                            + rτ (τ −2 Hp τ ) + (s − (m − 1)/2)(b
+                                                                ρ−1 Hp ρb) + wseb2`      ,
+          e1 = τ −2r ρb−2s |φs |−2β ψ 2 χ2Σ 2(φu Hp φu )χu (χu )0 χ2T + (τ −2 Hp τ )τ 2 (χu )2 χT χ0T ,
+                                                                                                     
+
+          e2 = τ −2r ρb−2s |φs |−2β ws ee(χu )2 χ2T χ2Σ ,
+                                                                    s
+                                                                                ρ−1 Hp ρb)χΣ χ0Σ .
+           h = τ −2r ρb−2s+m |φs |−2β ψ 2 (χu )2 χ2T (−βrs + ψψ 0 φr s )χ2Σ + m(b
+                                                                                                
+
+                                                s
+Here, the weight |φs |−β = e−β log |φ | in ǎ, which is exponentially decreasing along the Hp
+flow near Γ̄u , means that we are giving up control as we get farther away from Γs ; this
+counteracts the allowed growth of amplitudes caused by the subprincipal symbol p1 of P .
+Furthermore, e2 , which has a quantitative bound coming from that of ee, captures errors
+near Γ̄s , which is where we propagate from; the term e1 captures terms away from Γ̄u ,
+where we have a priori control. The main term in this calculation in b`,+ ≥ 0, which gives
+control away from Γs . Concretely, we have uniform lower and upper bounds
+                     b`,+ ≥ c0                          on U30 ∩ {|φs | ∈ [ 94 δ, 50 ]},
+                                                                                                              (3.44)
+                     |e2 | ≤ C 0 τ −2r ρb−2s δ −2β      on supp e2 ⊂ U40 ∩ {|φs | ∈ [δ, 94 δ)}
+for some δ-independent constants c0 , C 0 > 0.
+   25In part (3) of the proof sketch in §3.2, we did not exploit the freedom of inserting a weight |φs |−β , and
+instead relied on quantitative decay of ψ on [log 49 , log(20 δ −1 ] at a rate ψ 0 ∼ 1/ log δ −1 , giving in (3.43) a
+contribution of the same sign as b`,+ but by a factor 1/ log δ −1 smaller than the fixed size control afforded
+by β > 0.
+                  TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                               43
+
+
+  We now proceed as usual by quantizing the relation (3.43), obtaining
+          ckǍvk2 (m−1)/2,0 + kB`,+ vk2Hcu            2
+                                        s,r + kB`,− vk s,r
+                                                      Hcu
+                 Hcu
+                                                                                2
+               ≤ |hE1 v, vi| + |hE2 v, vi| + |hP v, Hvi| + |hǍP v, Ǎvi| + Ckvk
+                                                                            e     s−1/2,r
+                                                                                     Hcu
+                                              e 0 P vk2 s−m+1,r + Ck
+               ≤ |hE1 v, vi| + |hE2 v, vi| + kG                   e Ge 0 vk2 s−1,r
+                                                      Hcu                  H cu
+
+                         + ckǍvk2 (m−1)/2,0 + 2c
+                                               1
+                                                  kǍP vk2 −(m−1)/2,0 + Ckvk
+                                                                        e   2
+                                                                              s−1/2,r ,
+                                 Hcu                     Hcu                Hcu
+
+where G e 0 ∈ Ψ0cu (M ) is elliptic near supp a and has wave front set contained in a small
+neighborhood thereof, and C    e is a δ-dependent constant. We can absorb the fifth term on
+the right into the left hand side, drop the third term on the left, and combine the G         e0 v
+term with the last, error, term. We estimate |hE2 v, vi| by means of Gårding’s inequality
+and (3.44). Using the operators in (3.40), this gives the estimate
+                      −β                                e 0 P vk s−m+1,r + Ckvk
+                                                                                         
+   kEδ vkHcus,r ≤ C δ    kBδ vkHcus,r + kB
+                                         e1 vk s,r + Ck
+                                              Hcu
+                                                     e G
+                                                                Hcu
+                                                                           e
+                                                                               H
+                                                                                 s−1/2,r   (3.45)
+                                                                                      cu
+
+for some δ-independent constant C, while C      e may depend on δ; here, B  e1 is a quantization of
+                                                           1
+a symbol eb1 which is elliptic in the complement of an 2 0 -neighborhood of Γ̄u within U60 ,
+and with WF0cu (B  e1 ) disjoint from an 1 0 -neighborhood of Γ̄u ; this takes care of those parts
+                                         4
+of |hE1 v, vi| which lie outside the elliptic set of Bδ and are thus away from Γ̄u .
+  Step 4: combining the estimates. Plugging the estimate (3.45) into (3.40), we can absorb
+the resulting term δ 1/2−β kBδ uk (with β < 21 by (3.41)) into the left hand side of (3.40)
+upon fixing δ > 0 sufficiently small, giving the estimate
+                                                e 0 P vk s−m+2,r + kvk s−1/2,r ,
+                                                                              
+                       s,r ≤ C
+               kBδ vkHcu     e kBe1 vk s+1,r + kG
+                                      Hcu               Hcu           H
+                                                                                     (3.46)
+                                                                             cu
+
+which controls v in a δ-neighborhood of Γ. This finishes the proof of the estimate (3.25) for
+N = s − 12 ; the case of general N follows as in §3.2 by applying (3.25) to a microlocalized
+version of v and iterating the estimate for the resulting microlocalized error term.
+   Step 5: regularization. The pairings and integrations by parts in the above argument
+are not justified if we only assume the terms on the right in (3.25) to be finite. This
+is easily remedied by a standard regularization argument: in the first step, we replace the
+commutant ǎ in (3.29) by ǎη = ǎϕη , where ϕη (b          ρ−1 )−1 , η > 0. In the commutator
+                                                  ρ) := (1+ηb
+calculation (3.32), the Hp -derivative falling on ϕη can be absorbed by the main term b0 in
+view of
+                                        η    2 −1           η
+                          ϕη Hp ϕη = η+b  ρ ϕη (b
+                                                ρ Hp ρb),  η+bρ ≤ 1,
+and the vanishing of ρb−1 Hp ρb at τ = 0; that is, this term can be made arbitrarily small by
+localizing close enough to τ = 0. For η > 0, one can then quantize aη = ǎ2η , which for
+η > 0 is a symbol of 2 orders less, and proceed as written (starting with s = −N + 21 ); this
+gives an estimate of the form (3.33) with B0 etc. replaced by operators B0,η (quantizing
+ϕη ρbs+1 b0 ). Taking η → 0 and using a weak-*-compactness argument (see [Vas] or [Mel94,
+                                                                 s+1,r
+Proof of Proposition 7 and §9]) then implies that B0 Φu v ∈ Hcu        and the estimate (3.33)
+holds. One argues similarly for steps 2–4, where one combines the regularized estimates
+from steps 2 and 3 to obtain a regularized version of (3.46) at which point one takes the
+regularization parameter to 0 to conclude. One obtains (3.25) for general N by the usual
+inductive argument.
+44                                       PETER HINTZ
+
+
+   Step 6: relaxing the regularity requirements. Under the weaker assumption (P.6’), the
+proof goes through with only minor changes. Indeed, the positivity of the Poisson brackets
+in the above positive (or negative) commutator arguments near τ = 0 is preserved upon
+adding O(τ α ) errors, provided one localizes in a sufficiently small neighborhood of τ = 0.
+Quantizations of unweighted zeroth order symbols now lie in Ψ0cu + τ α Ψ0∞ , with the orders
+of both summands shifted by the same amounts for weighted symbols of general order. If
+one defines the elliptic set of an operator A = A0 + A,   e A0 ∈ Ψ0 , A e ∈ τ α Ψ0 at τ = 0 to
+                                                                    cu           ∞
+be equal to Ellcu (A0 ), microlocal elliptic regularity holds by the usual proof (inverting the
+principal symbol σ(A) = σ(A0 ) + σ(A)),  e hence the positivity of symbols gives microlocal
+control of v just as in the smooth setting.
+   Step 7: proof of the final statement (backward propagation). The estimate (3.25) for P ∗ in
+place of P , and with B1 microlocalized away from Γs , is proved by a completely analogous
+argument. The key differences are: (1) the roles of φu and φs (and correspondingly wu and
+ws ) are switched; (2) passing to P ∗ switches the sign of the imaginary part of its subprincipal
+symbol, but we must now propagate backwards along the Hp flow, as we assume a priori
+control on Γ̄u \ Γ and want to propagate this into Γ—hence the threshold condition for step
+3 above is still given by (3.24); (3) the −Hp -derivative of the time cutoff χT (τ ) now has a
+favorable sign, as we are now propagating estimates in the direction of increasing τ —that
+is, we do not need to place a priori assumptions on supp χ0T .                                 
+
+     4. Applications to wave equations on asymptotically Kerr spacetimes
+
+  For black hole masses m > 0 and subextremal angular momenta a ∈ R, |a| < m, we
+consider the Kerr metric in Boyer–Lindquist coordinates,
+             ∆                2      dr2       sin2 θ                    2
+     gm,a = 2 dt − a sin2 θ dϕ − ρ2        + dθ2 −     2
+                                                         a dt − (r2 + a2 )dϕ ,
+            ρ                           ∆            ρ                         (4.1)
+                     2     2    2   2             2         2
+                    ρ = r + a cos θ,        ∆ = r − 2mr + a ,
+as a stationary Lorentzian metric of signature (+, −, −, −) on
+                                M ◦ := Rt × (r+ , ∞)r × S2 ,
+                                                        √
+using spherical coordinates on S2 , and where r+ := m + m2 − a2 is the radius of the event
+                             −1 the dual metric function. Partially compactifying M ◦ as
+horizon. Denote by Gm,a = gm,a
+                                        
+   M := M ◦ t [0, ∞)τ × (r+ , ∞) × S2 / ∼, (t, r, ω) ∼ (τ = t−1 , r, ω) for t > 0, (4.2)
+the discussion in §3.2.1 implies that gm,a ∈ C ∞ (M ; S 2 cu T ∗ M ) is a smooth cusp metric.
+Denote the characteristic set by
+                                  Σ := G−1
+                                        m,a (0) ⊂
+                                                  cu ∗
+                                                    T M \ o;
+it has two components, Σ = Σ+ tΣ− , where Σ± = {$ ∈ Σ : ±Gm,a ($, dt) > 0}. Identifying
+Σ with its closure inside cu T ∗ M \ o, let
+                                    ∗                            ∗
+                      X∨ := Σ ∩ cu T∂M M,     X := ∂X∨ = Σ ∩ cu S∂M M.                     (4.3)
+denote the characteristic set at future infinity (‘∨’ indicating its conic version, rather than
+its boundary at fiber infinity X ).
+   The Hamilton flow HGm,a restricted to Σ has a trapped set in r > r+ at which the flow is
+r-normally hyperbolic for every r (the latter r being an integer, not the radius function!).
+                    TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                       45
+
+
+This was first proved by Wunsch and Zworski [WZ11] for |a|  m, and extended to the
+full subextremal range by Dyatlov [Dya15a], see also [DZ13]. (The Kerr–de Sitter case was
+discussed by Vasy [Vas13].) This is usually phrased as a condition on the t-independent
+spacetime trapped set (though all geodesics in the spacetime trapped set escape to t = ∞,
+hence trapping really only occurs there). Concretely, define
+             Γ∨ := $ ∈ X∨ : HGm,a r = (HGm,a )2 r = 0 at $ , Γ := ∂Γ∨ ⊂ X .
+                   
+                                                                                     (4.4)
+As shown in the references, Γ(∨) is a smooth codimension 2 submanifold of X(∨) , and HGm,a
+is tangent to Γ∨ . Write
+                                       Γ± := Γ ∩ Σ± .
+  We also recall that the fiber-linear function σ = ∂t (·) ∈ C ∞ (cu T ∗ M ) (which was already
+defined in (3.12)) is non-zero on Γ∨ ; indeed, ±σ > 0 on Γ±                  ±
+                                                             ∨ = Γ∨ ∩ Σ . Thus, |σ|
+                                                                                        −1 is a
+
+smooth function, homogeneous of degree −1, near Γ∨ , and
+                                       HGm,a ρb = 0,       ρb := |σ|−1 ,                               (4.5)
+since the Kerr metric is stationary. Furthermore, HGm,a t 6= 0 on Γ∨ , hence the rescaled
+vector field
+                               H := HG1 t HGm,a , Ht = 1,
+                                               m,a
+
+induces a vector field tangent to Γ; and H, or rather its projection to a cusp vector field on
+M over ∂M , is future null. The following is a reformulation of the results of [Dya15a, §3.2]:
+Proposition 4.1. The H-flow within X is eventually absolutely r-normally hyperbolic at
+Γ for every r. The stable and unstable manifolds Γ̄u/s at Γ are smooth and orientable, of
+codimension 1 within X , intersect transversally at Γ, and admit defining functions φ̄u/s ∈
+C ∞ (X ) which satisfy the non-degeneracy conditions (3.19)–(3.21).
+   Let Ξ ∈ C ∞ (M ), Ξ > 0, denote a smooth conformal factor. We denote by
+                                                 νmin > 0
+                                             ρHGm,a near Γ± ;26 Hp0 = Ξσ −1 (HGm,a t) · H is
+the quantity defined in (3.21) with Hp0 := ±Ξb
+a smooth positive multiple of H.
+   This verifies assumptions (P.1)–(P.5) of Theorem 3.9, and, by stationarity, also assump-
+tion (P.6) for the Kerr spacetime (M, gm,a ), thereby providing us with microlocal estimates
+at the trapped set for bundle-valued wave equations on exact Kerr. The main advance in
+the present paper is that we can consider significant perturbations of the Kerr spacetime:
+Definition 4.2. Let α > 0. A metric g ∈ C ∞ (M ◦ ; S 2 T ∗ M ◦ ) is an asymptotically (subex-
+tremal) Kerr metric if there exist parameters m and a ∈ (−m, m) of a subextremal Kerr
+black hole and a symmetric 2-tensor ge such that
+                             g = gm,a + ge,          ge ∈ Aαcu (M ; S 2 cu T ∗ M ).
+   In particular, smooth metrics g ∈ C ∞ (M ; S 2 cu T ∗ M ) with g − gm,a ∈ τ C ∞ are examples
+of asymptotically Kerr metrics, though the smoothness requirement is unnatural from the
+point of view of applications.
+  Combining the results of §2.4 (describing the null-geodesic flow near the trapped set of
+the asymptotically Kerr spacetime) with those of §3.2 (microlocal estimates), we obtain:
+   26In the Schwarzschild case a = 0 and for Ξ = ρ2 , we have ν                √
+                                                                      min   = 6 3m; this can be read off from
+[Dya15a, Proposition 3.8] and Ξ = 9m2 , σ −1 HGm,0 t = 6 at Γ.
+46                                          PETER HINTZ
+
+
+Theorem 4.3. Let g = gm,a + ge denote an asymptotically subextremal Kerr metric, and
+let G = g −1 . Let Σ := G−1 (0) ⊂ cu T ∗ M \ o denote the characteristic set, and define X as
+in (4.3). Define the trapped set Γ as in (4.3) and (4.4); let further Γ̄u/s ⊂ X denote the
+unstable/stable manifold of Γ inside of X , and denote by Γs0 = [0, ∞)τ × Γ̄s ⊂ cu S ∗ M the
+stationary extension of Γ̄s . Denote the speed 1 rescaling of the Hamilton vector field by
+                             H := H1G t HG ∈ (C ∞ + Aαcu )Vcu (cu T ∗ M ),
+defined in a neighborhood of Γ. Then:
+      (1) (Existence and smoothness of the stable manifold.) There exists a subset Γs ⊂ Σ,
+          with Γs ∩ X = Γ̄s and with Γs ∩ S ∗ M ◦ a smooth manifold, such that Γs approaches
+          Γs0 in an Aαcu sense (see the statement of part (2) of Theorem 2.3), and such that
+          H is tangent to Γs .
+      (2) (Microlocal estimates.) Let E → M be a vector bundle, let P0 ∈ Ψ2cu (M ; E) denote
+                                         2 (P ) = ΞG                    α 2
+          a classical cusp ps.d.o. with σcu  0       m,a , and let P ∈ τ Ψ∞ (M ; E) denote an
+                                                                   e
+          operator with σ 2 (Pe) = Ξ(G − Gm,a ); let
+                                            P = P0 + Pe.
+          Suppose that
+                                                        1               
+                     sup p1 < 21 νmin ,   p1 := ±b 1
+                                                 ρσcu         (P0 − P0∗ ) on Γ± .         (4.6)
+                         Γ                               2i
+          Then the conclusions of Theorem 3.9 hold for P .
+If ge ∈ Aαb (M ; S 2 cu T ∗ M ), then part (1) holds with Ab in place of Acu .
+Remark 4.4. Due to the structural stability of r-normally hyperbolic trapping [HPS77,
+Theorem (4.1)], and due to the fact that the proof of Theorem 3.9 for any fixed level of
+Sobolev regularity only requires a finite degree of smoothness of the coefficients of P , one
+can consider a much more general situation: suppose B is an open subset of a Banach space
+of parameters (which in Theorem 4.3 was taken to be B = {(m, a) : |a| < m}) smoothly
+parameterizing C ∞ stationary metrics by assigning B ∈ b 7→ gb , and let b0 ∈ B be such that
+gb0 is a subextremal Kerr metric. Then, for regularity and weights confined to compact
+subsets of R, the estimates of Theorem 4.3 hold at the trapped set of gb when b is close to
+b0 .
+Remark 4.5. The main calculation required to apply the microlocal estimates is the verifi-
+cation of the subprincipal symbol condition (4.6). This was verified for the linearization of
+the gauge-fixed Einstein equation in [HV18b, §9.1] at the Schwarzschild–de Sitter metric,
+but the calculations there work directly for Schwarzschild metrics as well. By continuity,
+the condition (4.6) is verified also for slowly rotating Kerr black holes. More generally, it
+holds for wave equations on tensors on slowly rotating Kerr, as follows in the same manner
+from [Hin17], and can in fact be explicitly verified in the full subextremal range by using the
+relationship, explained in [Hin17], between (4.6) and parallel transport along trapped null-
+geodesics, with the latter being described by Marck [Mar83]; the details will be presented
+elsewhere.
+
+     The results of §2.4 take place on the stationary manifold
+                                           M := Rt × X .                                  (4.7)
+                   TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                            47
+
+
+One would like to take M to be the characteristic set Σ ∩ S ∗ M ◦ ; however, since g is not
+stationary when ge 6= 0, we need to relate Σ ∩ M ◦ and (4.7). To this effect, we have the
+following general result:
+Lemma 4.6. With M = [0, ∞)τ × X, X compact, let E → M denote a vector bundle with
+zero section o, and let SE → M be the fiber bundle with fibers SEp := (Ep \ op )/R+ . Let
+p0 ∈ C ∞ (SE), and suppose that dp0 6= 0 on X := p−1
+                                                  0 (0) ∩ SE|∂M , which we assume to be
+non-empty. Put M0 := [0, ∞)τ × X ⊂ SE, which is thus smooth and of codimension 1. Let
+moreover α > 0 and pe ∈ Aαcu (SE), and let
+                               p = p0 + pe,      M := p−1 (0) ⊂ SE.
+Let $ ∈ X, and let U × (−1, 1) be a tubular neighborhood of an open neighborhood U ⊂
+X of $ within SE|∂M ; extend this to a tubular neighborhood ([0, ∞) × U) × (−1, 1) of
+[0, ∞)τ × U ⊂ M0 inside SE.27 Then there exists τ0 > 0 such that in this neighborhood,
+M ∩ {τ < τ0 } is the graph over M0 ∩ {τ < τ0 } of a function f ∈ Aαcu (M0 ). More generally,
+if k ∈ N is such that Diff kcu (SE)e
+                                   p ⊂ τ α L∞ , then Diff kcu (M0 )f ⊂ τ α L∞ (with continuous
+dependence).
+
+  This also holds true if one replaces Acu by Ab throughout the statement of the lemma.
+
+Proof of Lemma 4.6. We may assume that in local coordinates (x0 , x0 ) ∈ R × Rn−2+rank E
+on SE|∂M , we have p0 = x0 , so X = {x0 = 0} and M0 = {x0 = 0} in the product
+coordinate system; the defining equation for M reads p(τ, x0 , x0 ) = x0 + pe(τ, x0 , x0 ) = 0.
+Write x0 = τ α y and qe = τ −α pe, which satisfies Diff kcu · qe ⊂ L∞ . We then need to solve
+y + qe(τ, τ α y, x0 ) = 0, which can be solved using the contraction mapping principle on the
+y-ball of radius ke   q kL∞ + 1. Higher regularity follows by differentiating this equation along
+τ 2 ∂τ and ∂x0 .                                                                               
+
+Proof of Theorem 4.3. By the previous lemma, Σ ∩ S ∗ M ◦ is an Aαcu graph over M ⊂ S ∗ M ◦
+near τ = 0. Let Φ : M → Σ ∩ S ∗ M ◦ be the diffeomorphism M 3 $ 7→ ($, f ($)) (using
+the notation and the collar neighborhood of Lemma 4.6). Then
+                                        Φ∗ H =: V = V0 + Ve ,
+where V0 = HG1 t HGm,a is the stationary model, and Ve ∈ ρCb∞ (M; T X ), ρ(t) = t−α , is the
+              m,a
+perturbation. The vector field −V thus satisfies the assumptions of Theorem 2.6, proving
+part (1).
+   Theorem 2.6 also produces a (non-unique) unstable manifold Γu ⊂ Σ, with Γu ∩ X = Γ̄u ,
+which is an Aαcu graph over Γu0 = [0, ∞)τ × Γ̄u near τ = 0, and to which H is tangent; thus, we
+get defining functions φu/s ∈ (C ∞ +Aαcu )(cu S ∗ M ) of Γu/s within Σ. Thus, assumption (P.6’)
+of Theorem 3.9 is verified as well. In Σ+ , we can thus apply this theorem to the operator
+P , while in Σ− , we apply it to −P since the Hamilton vector field of −P is future null in
+Σ− . This proves part (2).                                                                    
+Remark 4.7. For those parameters of Kerr–de Sitter black holes for which normal hyperbol-
+icity was verified in [Dya15a, Vas13], we can similarly analyze asymptotically Kerr–de Sitter
+metrics g: in this case, natural metric perturbations ge of such a Kerr–de Sitter metric lie
+  27If the normal bundle of X is orientable, one can take U = X simply.
+48                                           PETER HINTZ
+
+
+in the class e−αt Acu on the compactification (4.2) (or equivalently τeα Ab on the exponen-
+tial compactification (3.26)). Theorem 4.3 then provides a description of the spacetime
+stable/unstable manifolds and gives microlocal trapping estimates even on function spaces
+with (sufficiently mild) exponential decay in t; see Remark 3.10.
+
+
+
+                                            References
+[AB15a]  Lars Andersson and Pieter Blue. Hidden symmetries and decay for the wave equation on the
+         Kerr spacetime. Annals of Mathematics, 182:787–853, 2015.
+[AB15b] Lars Andersson and Pieter Blue. Uniform energy bound and asymptotics for the Maxwell field
+         on a slowly rotating Kerr black hole exterior. Journal of Hyperbolic Differential Equations,
+         12(04):689–743, 2015.
+[Are12]  Stefanos Aretakis. Decay of axisymmetric solutions of the wave equation on extreme Kerr back-
+         grounds. Journal of Functional Analysis, 263(9):2770–2831, 2012.
+[BBR10] Jean-François Bony, Nicolas Burq, and Thierry Ramond. Minoration de la résolvante dans le cas
+         captif. Comptes Rendus Mathematique, 348(23–24):1279–1282, 2010.
+[BH08]   Jean-François Bony and Dietrich Häfner. Decay and non-decay of the local energy for the
+         wave equation on the de Sitter–Schwarzschild metric. Communications in Mathematical Physics,
+         282(3):697–719, 2008.
+[BS06]   Pieter Blue and Jacob Sterbenz. Uniform decay of local energy and the semi-linear wave equation
+         on Schwarzschild space. Communications in mathematical physics, 268(2):481–504, 2006.
+[Chr07]  Hans Christianson. Semiclassical non-concentration near hyperbolic orbits. Journal of Functional
+         Analysis, 246(2):145–195, 2007.
+[DHR16] Mihalis Dafermos, Gustav Holzegel, and Igor Rodnianski. The linear stability of the Schwarz-
+         schild solution to gravitational perturbations. Preprint, arXiv:1601.06467, 2016.
+[DHR17] Mihalis Dafermos, Gustav Holzegel, and Igor Rodnianski. Boundedness and decay for the Teukol-
+         sky equation on Kerr spacetimes I: the case |a|  M . Preprint, arXiv:1711.07944, 2017.
+[DRSR16] Mihalis Dafermos, Igor Rodnianski, and Yakov Shlapentokh-Rothman. Decay for solutions of
+         the wave equation on Kerr exterior spacetimes III: The full subextremal case |a| < M . Ann. of
+         Math. (2), 183(3):787–913, 2016.
+[DSS11]  Roland Donninger, Wilhelm Schlag, and Avy Soffer. A proof of Price’s law on Schwarzschild
+         black hole manifolds for all angular momenta. Advances in Mathematics, 226(1):484–540, 2011.
+[DSS12]  Roland Donninger, Wilhelm Schlag, and Avy Soffer. On pointwise decay of linear waves on a
+         Schwarzschild black hole background. Communications in Mathematical Physics, 309(1):51–86,
+         2012.
+[Dya11a] Semyon Dyatlov. Exponential energy decay for Kerr–de Sitter black holes beyond event horizons.
+         Mathematical Research Letters, 18(5):1023–1035, 2011.
+[Dya11b] Semyon Dyatlov. Quasi-normal modes and exponential energy decay for the Kerr–de Sitter black
+         hole. Comm. Math. Phys., 306(1):119–163, 2011.
+[Dya12]  Semyon Dyatlov. Asymptotic distribution of quasi-normal modes for Kerr–de Sitter black holes.
+         In Annales Henri Poincaré, volume 13, pages 1101–1166. Springer, 2012.
+[Dya15a] Semyon Dyatlov. Asymptotics of Linear Waves and Resonances with Applications to Black Holes.
+         Comm. Math. Phys., 335(3):1445–1485, 2015.
+[Dya15b] Semyon Dyatlov. Resonance projectors and asymptotics for r-normally hyperbolic trapped sets.
+         J. Amer. Math. Soc., 28(2):311–381, 2015.
+[Dya16]  Semyon Dyatlov. Spectral gaps for normally hyperbolic trapping. Ann. Inst. Fourier (Grenoble),
+         66(1):55–82, 2016.
+[DZ13]   Semyon Dyatlov and Maciej Zworski. Trapping of waves and null geodesics for rotating black
+         holes. Physical Review D, 88(8):084037, 2013.
+[DZ18]   Semyon Dyatlov and Maciej Zworski. Mathematical theory of scattering resonances. Book in
+         progress, http://math.mit.edu/dyatlov/res/, 2018.
+[Fen71]  Neil Fenichel. Persistence and Smoothness of Invariant Manifolds for Flows. Indiana University
+         Mathematics Journal, 21(3):193–226, 1971.
+                    TRAPPING ON ASYMPTOTICALLY STATIONARY SPACETIMES                                     49
+
+
+[FKSY06] Felix Finster, Niky Kamran, Joel Smoller, and Shing-Tung Yau. Decay of Solutions of the Wave
+         Equation in the Kerr Geometry. Communications in Mathematical Physics, 264(2):465–503,
+         2006.
+[Gér91] Patrick Gérard. Microlocal defect measures. Communications in Partial Differential Equations,
+         16(11):1761–1794, 1991.
+[GS87]   Christian Gérard and Johannes Sjöstrand. Semiclassical resonances generated by a closed tra-
+         jectory of hyperbolic type. Communications in Mathematical Physics, 108(3):391–421, 1987.
+[Hin16]  Peter Hintz. Global analysis of quasilinear wave equations on asymptotically de Sitter spaces.
+         Annales de l’Institut Fourier, 66(4):1285–1408, 2016.
+[Hin17]  Peter Hintz. Resonance expansions for tensor-valued waves on asymptotically Kerr–de Sitter
+         spaces. J. Spectr. Theory, 7:519–557, 2017.
+[Hin18]  Peter Hintz. Non-linear Stability of the Kerr–Newman–de Sitter Family of Charged Black Holes.
+         Annals of PDE, 4(1):11, Apr 2018.
+[HPS77] Morris W. Hirsch, Charles C. Pugh, and Michael Shub. Invariant manifolds, volume 583.
+         Springer-Verlag, Berlin-New York, 1977.
+[HV14]   Peter Hintz and András Vasy. Non-trapping estimates near normally hyperbolic trapping. Math.
+         Res. Lett., 21(6):1277–1304, 2014.
+[HV15]   Peter Hintz and András Vasy. Semilinear wave equations on asymptotically de Sitter, Kerr–de
+         Sitter and Minkowski spacetimes. Anal. PDE, 8(8):1807–1890, 2015.
+[HV16]   Peter Hintz and András Vasy. Global Analysis of Quasilinear Wave Equations on Asymptotically
+         Kerr–de Sitter Spaces. International Mathematics Research Notices, 2016(17):5355–5426, 2016.
+[HV18a] Peter Hintz and András Vasy. Asymptotics for the wave equation on differential forms on Kerr–de
+         Sitter space. Journal of Differential Geometry, 110(2):221–279, 2018.
+[HV18b] Peter Hintz and András Vasy. The global non-linear stability of the Kerr–de Sitter family of
+         black holes. Acta mathematica, 220:1–206, 2018.
+[KW87]   Bernard S. Kay and Robert M. Wald. Linear stability of Schwarzschild under perturbations
+         which are non-vanishing on the bifurcation 2-sphere. Classical and Quantum Gravity, 4(4):893,
+         1987.
+[LP93]   Pierre-Louis Lions and Thierry Paul. Sur les mesures de Wigner. Revista Matemática Iberoamer-
+         icana, 9(3):553–618, 1993.
+[Luk13]  Jonathan Luk. The null condition and global existence for nonlinear wave equations on slowly
+         rotating Kerr spacetimes. Journal of the European Mathematical Society, 15(5):1629–1700, 2013.
+[Mar83]  Jean-Alain Marck. Parallel-tetrad on null geodesics in Kerr–Newman space-time. Physics Letters
+         A, 97(4):140 – 142, 1983.
+[Mel94]  Richard B. Melrose. Spectral and scattering theory for the Laplacian on asymptotically Euclidian
+         spaces. In Spectral and scattering theory (Sanda, 1992), volume 161 of Lecture Notes in Pure
+         and Appl. Math., pages 85–130. Dekker, New York, 1994.
+[MM99]   Rafe R. Mazzeo and Richard B. Melrose. Pseudodifferential operators on manifolds with fibred
+         boundaries. Asian J. Math., 2(4):833–866, 1999.
+[MSBV14] Richard B. Melrose, Antônio Sá Barreto, and András Vasy. Asymptotics of solutions of the wave
+         equation on de Sitter–Schwarzschild space. Communications in Partial Differential Equations,
+         39(3):512–529, 2014.
+[NZ13]   Stéphane Nonnenmacher and Maciej Zworski. Decay of correlations for normally hyperbolic
+         trapping. Inventiones mathematicae, 200(2):345–438, 2013.
+[Ral69]  James V. Ralston. Solutions of the wave equation with localized energy. Communications on
+         Pure and Applied Mathematics, 22(6):807–823, 1969.
+[SBZ97]  Antônio Sá Barreto and Maciej Zworski. Distribution of resonances for spherical black holes.
+         Mathematical Research Letters, 4:103–122, 1997.
+[Tar90]  Luc Tartar. H-measures, a new approach for studying homogenisation, oscillations and concen-
+         tration effects in partial differential equations. Proc. Roy. Soc. Edinburgh Sect. A, 115(3-4):193–
+         230, 1990.
+[Tat13]  Daniel Tataru. Local decay of waves on asymptotically flat stationary space-times. American
+         Journal of Mathematics, 135(2):361–401, 2013.
+[Toh12]  Mihai Tohaneanu. Strichartz estimates on Kerr black hole backgrounds. Trans. Amer. Math.
+         Soc., 364(2):689–702, 2012.
+50                                            PETER HINTZ
+
+
+[TT11]      Daniel Tataru and Mihai Tohaneanu. A local energy estimate on Kerr black hole backgrounds.
+            Int. Math. Res. Not., (2):248–292, 2011.
+[Vas]       András Vasy. A minicourse on microlocal analysis for wave propagation. In Asymptotic Analysis
+            in General Relativity, London Mathematical Society Lecture Note Series. Cambridge University
+            Press, to appear.
+[Vas13]     András Vasy. Microlocal analysis of asymptotically hyperbolic and Kerr–de Sitter spaces (with
+            an appendix by Semyon Dyatlov). Invent. Math., 194(2):381–513, 2013.
+[Wal79]     Robert M. Wald. Note on the stability of the Schwarzschild metric. Journal of Mathematical
+            Physics, 20(6):1056–1058, 1979.
+[Wun12]     Jared Wunsch. Resolvent estimates with mild trapping. Journées équations aux dérivées par-
+            tielles, 2012:1–15, 2012.
+[WZ11]      Jared Wunsch and Maciej Zworski. Resolvent estimates for normally hyperbolic trapped sets. In
+            Annales Henri Poincaré, volume 12, pages 1349–1385. Springer, 2011.
+[Zwo17]     Maciej Zworski. Mathematical study of scattering resonances. Bulletin of Mathematical Sciences,
+            7(1):1–85, 2017.
+
+  Department of Mathematics, Massachusetts Institute of Technology, Cambridge, MA 02139-
+4307, USA
+     E-mail address: phintz@mit.edu
+

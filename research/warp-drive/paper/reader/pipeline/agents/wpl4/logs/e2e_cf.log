@@ -1,0 +1,12 @@
+2026-12-12T03:11:30Z start (13067 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/wpd4/wpd.py cf /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/runs/tB2 2 1
+  element (2,1) mu 1e-05: batch 1/1296 (1 cells) 192 CPU-s; 233 s
+cf element (2,1): 1 of 1296 cells done (checkpoint /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/runs/tB2/cf/el_2_1.json); the next CF job resumes it; this slice 191.9 CPU-s, VmHWM 1071 MB
+2026-12-12T03:15:23Z end rc=0
+2026-12-12T03:15:29Z start (13151 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/wpd4/wpd.py verify /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpl4/runs/tB2
+level 0: 720 cells, 360 chunks, 1 complete and consistent
+Lambda_4 records (levels computed: [0]): 1 complete and consistent, 0 pending
+cf element (2,1): not written
+359 chunk files or gphi elements not written: the summary below is over what is written
+case 1A: over 2 leaf cells meeting D^kappa: K3 <= 4048.17 (L 3791.25, threshold 21332.03), k3^psi <= 5.50314, k3^psi(nu) <= 81.4631  [run not finished: partial]
+verify: 0 problems
+2026-12-12T03:15:29Z end rc=0

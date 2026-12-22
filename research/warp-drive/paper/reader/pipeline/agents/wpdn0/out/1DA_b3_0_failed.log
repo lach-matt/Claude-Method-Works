@@ -1,0 +1,25 @@
+case 1DA K 16 w 1/20 S4 components ['uv', 'ux', 'vv', 'vx', 'xx', '11', '22', 'U2', 'U3'] Nt 72 MX 166
+l1 1 R t_x0 1.235e-45 t_x1 5.516e-42 x0 1.257e-48 x1 5.976e-45 x2 1.727e-41 x3 3.663e-38
+l1 1 s t_x0 1.216e-45 t_x1 4.984e-42 x0 1.247e-48 x1 5.907e-45 x2 1.749e-41 x3 3.891e-38
+l1 2 R t_x0 1.396e-45 t_x1 4.925e-42 x0 1.486e-48 x1 7.409e-45 x2 2.453e-41 x3 6.314e-38
+l1 2 s t_x0 1.510e-45 t_x1 5.368e-42 x0 1.599e-48 x1 8.731e-45 x2 3.234e-41 x3 9.326e-38
+sup Phi' <= [2.0009785 +/- 3.38e-9]
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn0/code/b3.py", line 112, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn0/code/b3.py", line 87, in main
+    b = sb.source(tab, comp, dx=dx).sup(wa)
+        ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn0/code/tm.py", line 370, in source
+    a, ea = self.coef_tm(coef_series)
+            ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdn0/code/tm.py", line 306, in coef_tm
+    cf = fn(thin).coeffs()
+         ^^^^^^^^^^^^^^^
+AttributeError: 'flint.types.arb.arb' object has no attribute 'coeffs'
+
+real	0m8.467s
+user	0m1.262s
+sys	0m0.059s
+exit 1

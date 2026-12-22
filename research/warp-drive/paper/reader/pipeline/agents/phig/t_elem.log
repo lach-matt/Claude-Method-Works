@@ -1,0 +1,29 @@
+1. sha256 34cf8d16443ad2cdb1e4b69eb6656527923f714f793599a69c88042a9489984f; .sha256 file 34cf8d16443ad2cdb1e4b69eb6656527923f714f793599a69c88042a9489984f: agree (1.8 CPU-s)
+2. parameter digest: python e725aa99f65f83b33d2b6c4a37959f6fbbbc1eb420905c6a7e4b46acfb963d13, rule params e725aa99f65f83b33d2b6c4a37959f6fbbbc1eb420905c6a7e4b46acfb963d13, canonical strings identical: True
+   segment 0 owns xi-nodes: {0: '0..86 (87)', 1: '0..86 (87)', 2: '0..23 (24)', 3: '0..23 (24)'}; least |XB - xi_a| met in the decisions: -2.893e-89
+3. header: digest e725aa99f65f83b33d2b6c4a37959f6fbbbc1eb420905c6a7e4b46acfb963d13 (= parameter digest: True), seg 0, records 30414; scan 3.1 CPU-s
+   element 0 (1,1): 11919 records, expected 11919 (87 xi-nodes x 137 v-nodes), the same (a, b): True, NXe 185
+   element 1 (1,2): 11919 records, expected 11919 (87 xi-nodes x 137 v-nodes), the same (a, b): True, NXe 185
+   element 2 (2,1): 3288 records, expected 3288 (24 xi-nodes x 137 v-nodes), the same (a, b): True, NXe 185
+   element 3 (2,2): 3288 records, expected 3288 (24 xi-nodes x 137 v-nodes), the same (a, b): True, NXe 185
+   order (e, a, b) strictly increasing: True; trailing bytes 0; longest value 40 bytes -> PASS
+4a. (float) decay of the Chebyshev-Lobatto coefficients of Gamma, element (1,1), a = 40
+   R along x (b = 68): |c_0| 1.230e-04, max |c_n| n in 20-39: 8.86e-12, 60-99: 6.76e-19, 140-184: 1.72e-18
+   m along x (b = 68): |c_0| 4.948e-03, max |c_n| n in 20-39: 9.23e-13, 60-99: 1.47e-17, 140-184: 4.06e-17
+   n along x (b = 68): |c_0| 1.921e-02, max |c_n| n in 20-39: 4.03e-13, 60-99: 5.55e-17, 140-184: 1.53e-16
+   W along x (b = 68): |c_0| 2.762e-05, max |c_n| n in 20-39: 4.25e-11, 60-99: 2.17e-19, 140-184: 4.59e-19
+   s along x (b = 68): |c_0| 1.996e-04, max |c_n| n in 20-39: 8.70e-12, 60-99: 3.50e-19, 140-184: 8.73e-19
+   R along sigma (k = 7): |c_0| 6.659e-05, max |c_n| n in 20-39: 2.19e-14, 60-99: 1.43e-19, 110-136: 8.48e-20
+   m along sigma (k = 7): |c_0| 8.966e-03, max |c_n| n in 20-39: 2.95e-14, 60-99: 8.00e-17, 110-136: 1.31e-16
+   n along sigma (k = 7): |c_0| 1.261e-02, max |c_n| n in 20-39: 1.25e-14, 60-99: 4.83e-17, 110-136: 1.16e-16
+   W along sigma (k = 7): |c_0| 1.425e-04, max |c_n| n in 20-39: 2.83e-15, 60-99: 4.14e-19, 110-136: 2.32e-19
+   s along sigma (k = 7): |c_0| 1.696e-04, max |c_n| n in 20-39: 3.70e-15, 60-99: 4.89e-19, 110-136: 2.76e-19
+4b. (float) Gamma against (F_prov - F_seed)/(v - 1/2)^4 of the provisional table (g0/appC_R528_264_40_48.npz)
+   element 0 (1,1) node a 40 b 68 (xi -8.71325, v 1.31155): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 1.29e-08/2.42e-04, m 8.87e-09/5.72e-03, n 1.22e-08/2.25e-02, W 4.68e-09/2.11e-04, s 1.18e-08/3.20e-04
+   element 0 (1,1) node a 80 b 68 (xi -8.04365, v 1.31155): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 7.40e-08/6.02e-04, m 1.13e-07/1.00e-02, n 1.17e-07/4.34e-02, W 2.02e-08/1.13e-03, s 3.33e-08/1.77e-03
+   element 0 (1,1) node a 86 b 136 (xi -7.97854, v 2.12310): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 1.22e-08/7.03e-04, m 2.74e-07/4.91e-03, n 6.38e-08/6.00e-03, W 2.88e-09/1.15e-03, s 2.49e-08/1.99e-03
+   element 1 (1,2) node a 40 b 30 (xi -8.71325, v 2.07396): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 2.55e-09/2.92e-04, m 4.10e-08/2.42e-03, n 2.19e-08/3.84e-03, W 6.31e-10/2.16e-04, s 6.68e-09/3.67e-04
+   element 2 (2,1) node a 10 b 68 (xi -8.10084, v 1.31155): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 6.61e-08/5.61e-04, m 9.66e-08/9.60e-03, n 9.89e-08/4.12e-02, W 1.78e-08/1.01e-03, s 3.05e-08/1.54e-03
+   element 3 (2,2) node a 20 b 100 (xi -8.01600, v 3.30674): max_k |Gamma - Gamma_prov| / max_k |Gamma|: R 2.08e-09/3.75e-04, m 3.11e-08/8.69e-05, n 1.65e-09/2.32e-04, W 3.37e-10/2.17e-04, s 2.57e-09/2.52e-04
+total 5.0 CPU-s
+[cpujob] exit 0, wall 27.4 s, cpu 5.3 s (user 5.2, sys 0.2), maxrss 1149 MB

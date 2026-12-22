@@ -1,0 +1,62 @@
+id	file	note
+XOPEN-1	46-s27-nonlinear.md	Item 1: name the c with which R_0 was fixed (c_ext) and lower only a second c, which no earlier choice uses
+XOPEN-2	46-s27-nonlinear.md	Item 1: the exterior steps of the proof of thm:iv3-2-1 keep c_ext
+XOPEN-3	46-s27-nonlinear.md	Item 1: r_ext is fixed before c and c_♮; the proof asks nothing more of it
+XOPEN-4	46-s27-nonlinear.md	Item 1: the exterior part of (ii) from Step 3 of thm:iv2-2-4 at c_ext, not from prop:iv-4-1 at c_♮
+XOPEN-5	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 269 (1 occurrence(s))
+XOPEN-6	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 1156 (1 occurrence(s))
+XOPEN-7	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 1160 (1 occurrence(s))
+XOPEN-8	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 1179 (2 occurrence(s))
+XOPEN-9	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 1268 (1 occurrence(s))
+XOPEN-10	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 1269 (1 occurrence(s))
+XOPEN-11	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 1270 (1 occurrence(s))
+XOPEN-12	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 1288 (1 occurrence(s))
+XOPEN-13	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 2347 (1 occurrence(s))
+XOPEN-14	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 2352 (2 occurrence(s))
+XOPEN-15	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 2355 (1 occurrence(s))
+XOPEN-16	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md lines 2365-2367 (3 occurrence(s)), rewrapped to 120
+XOPEN-17	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 2502 (1 occurrence(s))
+XOPEN-18	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 2503 (1 occurrence(s))
+XOPEN-19	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 2535 (1 occurrence(s))
+XOPEN-20	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 2555 (1 occurrence(s))
+XOPEN-21	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 2557 (1 occurrence(s))
+XOPEN-22	81-class-system.md	Item 2: sets S_A -> 𝖲_A, 81-class-system.md line 2562 (1 occurrence(s))
+XOPEN-23	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 991 (1 occurrence(s))
+XOPEN-24	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 992 (2 occurrence(s))
+XOPEN-25	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1004 (1 occurrence(s))
+XOPEN-26	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1006 (1 occurrence(s))
+XOPEN-27	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1007 (1 occurrence(s))
+XOPEN-28	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1013 (1 occurrence(s))
+XOPEN-29	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1047 (2 occurrence(s))
+XOPEN-30	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1048 (1 occurrence(s))
+XOPEN-31	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1049 (1 occurrence(s))
+XOPEN-32	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1063 (1 occurrence(s))
+XOPEN-33	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1066 (1 occurrence(s))
+XOPEN-34	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1070 (1 occurrence(s))
+XOPEN-35	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1075 (1 occurrence(s))
+XOPEN-36	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1076 (1 occurrence(s))
+XOPEN-37	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1148 (1 occurrence(s))
+XOPEN-38	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1181 (1 occurrence(s))
+XOPEN-39	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1195 (1 occurrence(s))
+XOPEN-40	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1196 (1 occurrence(s))
+XOPEN-41	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1247 (1 occurrence(s))
+XOPEN-42	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1263 (1 occurrence(s))
+XOPEN-43	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1264 (2 occurrence(s))
+XOPEN-44	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1295 (1 occurrence(s))
+XOPEN-45	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1366 (1 occurrence(s))
+XOPEN-46	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 1504 (1 occurrence(s))
+XOPEN-47	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 2040 (1 occurrence(s))
+XOPEN-48	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md lines 2203-2205 (2 occurrence(s)), rewrapped to 120
+XOPEN-49	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 2241 (1 occurrence(s))
+XOPEN-50	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 2243 (1 occurrence(s))
+XOPEN-51	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 2314 (1 occurrence(s))
+XOPEN-52	82-vlasov.md	Item 2: sets S_A -> 𝖲_A, 82-vlasov.md line 2380 (1 occurrence(s))
+XOPEN-53	83-localised-data.md	Item 2: sets S_A -> 𝖲_A, 83-localised-data.md line 332 (1 occurrence(s))
+XOPEN-54	82-vlasov.md	Item 2 (variant): S′_A -> 𝖲′_A, 82 line 1075
+XOPEN-55	82-vlasov.md	Item 2 (variant): S′_A -> 𝖲′_A, 82 line 1076
+XOPEN-56	81-class-system.md	Item 2 (variant): S_in -> 𝖲_in, 81 line 2552
+XOPEN-57	81-class-system.md	Item 2 (variant): S_out -> 𝖲_out, 81 line 2553
+XOPEN-58	82-vlasov.md	Item 2 (variant): S_in, S_out -> 𝖲_in, 𝖲_out, 82 line 2126 (those of cor:class-two-dust)
+XOPEN-59	82-vlasov.md	Item 2 (variant): S_in, S_out -> 𝖲_in, 𝖲_out, 82 line 2242 (those of cor:class-two-dust)
+XOPEN-60	82-vlasov.md	Item 2 (variant): S_𝔨 -> 𝖲_𝔨, 82 line 2044
+XOPEN-61	82-vlasov.md	Item 2 (variant): S_𝔨 -> 𝖲_𝔨, 82 line 2382

@@ -1,0 +1,88 @@
+You are R-W-L2, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, W-L2, has taken the remaining levers on
+the proved W at case (1, D_A) and run W and the rates together through H. Its main claims:
+- of four levers on W, (a) the first-order family with L chosen per face lowers W by about 0.173 decades at both leaves;
+  (b) ζ₁ from the order-2 enclosures raises W and was dropped; (c) has nothing to give, because K_rec^r is already formed
+  per query cell; (d) the row's own 𝔵^ψ, 𝔵^ψ_q in place of the list maxima lowers W by about 0.01;
+- the lowest W, PROVED in WPF's sense on FLOAT inputs (the letters, couplings and ϖ′; the rates; the leaf scalars), is
+  11.402181 at WPF's leaf and 11.402907 at RC7cr's rule-row leaf on the evaluator's rates, with the query cells' own
+  order-2 enclosures ("covq"); 0.0434 above a point floor and 0.0737 above a node floor;
+- re-optimising (t, 𝔲₀) is proved unable to lower W by more than 0.00166 decades;
+- the same setting on WPE's depth-2 rates, WPE-K's V0 and V0x shifts W by +0.1764, −0.1085, −0.0677;
+- with each case's proved W and every other input the record's (FLOAT), every element (2,1) margin at (1, D_A) is
+  positive; the smallest is 0.2138 (the rule row on WPE's depth-2 rates, with R-PHI-C's 0.27 allowance);
+- every W and the V0/V0x f and ϱ include the strip [u_N, u*]; the records of the present pin and of WPE's leaf on the
+  evaluator's rates omit it.
+This decides how far case (1, D_A) is from certification. Your job is to find out whether the claims are true, whether
+each new construction is admissible under the text and proved where it says so, and whether anything FLOAT is
+labelled PROVED. Nothing W-L2 says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 98e973d1. Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwl2/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/W-L2.md (md5 e4b58e56; rewrapped by the coordinator from S/reader/reports/W-L2.md, md5
+  7140bc1f, content identical). W-L2's task: S/brief_wl2.txt. Its working log: S/wl2/NOTES.md.
+- The code and records: S/wl2/ (the report's "Files" table gives every md5; check them first). S/wl2/code/out holds
+  symlinks to large inputs under S/wdec/out (473 MB if dereferenced): copy with symlinks preserved (cp -a), never
+  dereference them, and keep your own files under 300 MB.
+- What it builds on: notes/reports/W-DEC.md and notes/reviews/R-W-DEC.md (R-W-DEC's fixed wdproved.py is md5
+  2aa481d8: diff it against S/wl2/code/wdproved.py and account for every change); notes/reports/WPF.md, WPH.md,
+  WPE.md, WPE-K.md with their reviews in notes/reviews/; R-WPH's fixed h.py (f9c4165b) and conv.py (da36e584).
+- The text: chapters/87-ten-l5.md (md5 134adfed): lem:tl5-hfj-forms (about 9151), lem:tl5-hfj-face (9189-9262),
+  lem:tl5-hfxi-choices (10296-10318), eq:tl5-hfr-krec (8686), K_rec^r's closed form (8443-8444), the leaf conditions,
+  and def:tl5-hf-rates.
+
+CHECK:
+1. Lever (a) (report §2, §4): that a first-order family with L chosen per face, per fine piece, is a choice the text
+   admits (lem:tl5-hfj-forms, lem:tl5-hfj-face), and that the TOP/DEEP tables bound what they claim: decay from the
+   right end (t2hi, b′_(i−1)), outward rounding (yup/ydn, exp_up, rup), and the L brackets. Read the code, not only
+   the selftest.
+2. Lever (d): that the text lets the evaluation use the row's own 𝔵^ψ, 𝔵^ψ_q (lem:tl5-hfxi-choices), and that the
+   leaf values read for rc7cr_own and rw1_own are the records' (θ 0.75, 𝔰₁, 𝔵, p22's R₂₂, R₂₂Q).
+3. covq: that the query cells' own order-2 enclosures enclose what is put in the bound over the whole cell (not at
+   points only), and that the wiring of 𝔷₁^u, 𝔷₂^u, 𝔯_♯ into 𝔨_rec is the text's formula.
+4. Levers (b) and (c): that (b)'s ζ₁ was built as asked and raises W; that K_rec^r is per query cell in the code
+   (W-DEC §7 item 3), so (c) gives 0.
+5. The (t, 𝔲₀) bound (§2.4, §5): is the 0.00166 a proved statement, from enclosures that hold over D^κ, or a FLOAT
+   estimate? Is the 0.109-decade lead of 𝔨_rec over 𝔤₁C_S^h at the W cell measured as stated?
+6. The finals: rerun one final from scratch in a copy, the cheapest that tests covq (about 620 CPU-s), and confirm
+   its W to the last printed digit; check the others from the stored records (code/out/wdv_ad_*.json), and that the
+   least stage is taken as each run's W. Check the floors are labelled FLOAT as floors.
+7. The rounding of the printed W (§1: rounded up at the sixth decimal, and the R-W-DEC M1-type gap): is every
+   printed W above the computed bound?
+8. The joint run (§6; h/jointH.py, h/out_final.json): that h.py and conv.py are unchanged; that each record row's
+   own W reproduces its pins; that the margin is pin + 21.734 and the allowance is subtracted as 0.27; that every
+   figure in the report's tables matches out_final.json; that "the own split and the 15 swept splits gave identical
+   pins" holds.
+9. The basis (§6, R-WPE-K m2): which records include the strip [u_N, u*] and which omit it; whether the comparisons
+   the report draws are like for like, and the status of the +0.14 estimate.
+10. §7: that every input still FLOAT is listed and nothing FLOAT is labelled PROVED, in the report and its summary.
+11. Selftests (§3): rerun wdself4.py in a copy; confirm each negative control fails for the right reason and that
+    no control is blind (W-L2 replaced one blind control; check the others); say what is not covered.
+12. Costs (§8): spot-check against the logs.
+
+DELIVER a review at S/reader/reviews/R-W-L2.md. Findings graded M (a quantity other than the text's, a choice the text
+does not admit, a test that does not prove what it claims, a false figure, a FLOAT labelled PROVED), m (a gap or
+mislabel that changes no bound) or n (wording); each with file and line, what is wrong, and the fix. A fixed copy at
+S/rwl2/W-L2.fixed.md if needed; code changes in a copy under S/rwl2/code_fix/ with the affected run or test rerun.
+Verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with what would settle it.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents.
+- S/wl2/, S/wdec/, S/rwdec/, S/wpf/, S/wph/, S/rwph/, S/wpe/, S/wpek/, S/rwpek/, S/rpflt/, S/wpd/, S/bsolv/,
+  S/prodprep/ and every other agent's directory are read only; copy what you need into S/rwl2/. Never signal a
+  process you did not start; PIDs 650 and 716, and every process of the production run, must never be touched.
+  Another agent (WP-D) is running jobs; do not touch them.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. Costs in CPU-seconds. Free disk is about 6 GB and the long runs need it.
+- Keep notes in S/rwl2/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; the review's path
+and md5, and the fixed copy's if any. If a write to S/reader/reviews/ is refused, write the review under S/rwl2/.

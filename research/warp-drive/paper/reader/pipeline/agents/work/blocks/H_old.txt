@@ -1,0 +1,2 @@
+R_in := {ξ = 2σ, η = 0}, and for Im σ > 0 the characteristic set over ρ = 0 is R_out ([Hin26a, (B.15)–(B.18)], free of
+the dimension).

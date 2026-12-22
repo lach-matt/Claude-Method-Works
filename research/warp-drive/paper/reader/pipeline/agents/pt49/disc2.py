@@ -1,0 +1,12 @@
+import sympy as sp, pickle, time
+i, k, h = sp.symbols('iota kappa h')
+coeffs = pickle.load(open('coeffs.pkl','rb'))
+P = sum(c*i**(6-j) for j,c in enumerate(coeffs))
+t=time.time()
+D = sp.discriminant(sp.Poly(P, i))
+D = sp.Poly(sp.expand(D.as_expr()), k, h)
+print('time', time.time()-t, 'deg', D.degree(k), D.degree(h))
+pickle.dump(D, open('D_biv.pkl','wb'))
+f = sp.factor_list(D.as_expr())
+print([(sp.Poly(a,k,h).degree(k), sp.Poly(a,k,h).degree(h), m) for a,m in f[1]])
+pickle.dump(f, open('D_biv_factors.pkl','wb'))

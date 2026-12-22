@@ -1,0 +1,74 @@
+[
+ {
+  "id": "W-RR12-1",
+  "file": "27-s08-iota-normal.md",
+  "old": "is non-increasing along the future flow over sf, constant near the radial sets [[eq:ii-f-1-14]], and",
+  "new": "is non-increasing along the future flow on the characteristic set of G_(ι,±1) over sf (off it no sign is\nassumed), constant near the radial sets [[eq:ii-f-1-14]], and"
+ },
+ {
+  "id": "W-RR12-2",
+  "file": "27-s08-iota-normal.md",
+  "old": "Let U_0 be a neighbourhood of γ([−T, 0]) on which ς𝖧_z𝖻 ≤ 0 for z ∈ Z. Suppose Im 𝐏 =",
+  "new": "Let U_0 ⊂ 𝒫_ι be a neighbourhood of\nγ([−T, 0]) with compact closure at finite frequencies on which, for z ∈ Z, the *monotonicity condition*\n\n    ς𝖧_z𝖻 ≤ g_z Re(λ_zw_𝐦⁻¹𝐠_z) + ℓr_z\n\nholds, where 𝐠_z is the principal symbol of 𝐏, λ_z ∈ ℂ, g_z and r_z are real and smooth near Ū_0, all continuous\nin z, and ℓ is as below; r_z = 0 unless |ℓ| ≤ Ch, or (B) holds with M̃ real and scalar, Ū_0 lies over a compact\nsubset of (ι⁺)° and r_z = Σ_(j,k) c_jM̃_(jk) Im σ(W_k) with c_j real, smooth near Ū_0 and continuous in z. (For\ng_z = r_z = 0 the condition is ς𝖧_z𝖻 ≤ 0.) Suppose Im 𝐏 ="
+ },
+ {
+  "id": "W-RR12-3",
+  "file": "27-s08-iota-normal.md",
+  "old": "The\nmonotonicity is needed for 𝖻 only, the weights being constant (D7). ∎",
+  "new": "The\nmonotonicity is needed for 𝖻 only, the weights being constant (D7). It enters through the term\n2(ς𝖧_z𝖻) log ρ_sf⁻¹ of the factor multiplying w_(2𝐨)φ² in the principal symbol of ςC. Write ς𝖧_z𝖻 = f_z +\ng_z Re(λ_zw_𝐦⁻¹𝐠_z) + ℓr_z, so that f_z ≤ 0 on U_0, and let χ̃ and U_1 be as in the proof of [[prop:i-b-4-5]].\n(1) f_z is smooth near 𝒫_ι and ≤ 0 on U_0 ⊂ {ρ_sf = 0}, so f_z ≤ C_fρ_sf on Ū_1, uniformly in z. As for the decay\norder in that proof, 2χ̃f_z log ρ_sf⁻¹ = −κ_b + 2χ̃C_fρ_sf log ρ_sf⁻¹ with κ_b := 2χ̃(C_fρ_sf − f_z) log ρ_sf⁻¹ ≥ 0,\nwhich satisfies the hypotheses of [[lem:ii-f-2-2]] (e); the last term is bounded (ρ_sf log ρ_sf⁻¹ ≤ e⁻¹) and is\npart of β. (2) Let q := 2w_(2𝐨)w_𝐦⁻¹φ²g_z log ρ_sf⁻¹, which lies in S^(2𝐨−𝐦+ϵ𝐞) for every ϵ > 0, and T :=\n½(Op(q)λ_z𝐏 + (Op(q)λ_z𝐏)*). By [[lem:ii-f-2-2]] (b) the principal symbol of T is q Re(λ_z𝐠_z), the part of the\nterm above that comes from g_z, so T is one more term of the decomposition of ςC, with an error of the class of\nthe remainders, and the identity for ‖Bu‖² in the proof of [[lem:i-b-3-3]] has the further term ⟨Tu, u⟩. It is\nbounded as follows. Op(q)* maps H^(𝐨−(1−ϵ)𝐞) to H^(−𝐨+𝐦−𝐞), so by [[lem:ii-f-2-2]] (a), (c) and (h), with G\nelliptic on Ū_0 and ϵ ≤ ½,\n\n    ⟨Tu, u⟩ = Re⟨λ_z𝐏u, Op(q)*u⟩ ≤ C‖G𝐏u‖²_(𝐨−𝐦+𝐞) + C‖Gu‖²_(𝐨−½𝐞) + C‖u‖²_(𝐨−K𝐞):\n\nthe term ‖G𝐏u‖_(𝐨−𝐦+𝐞) of [[eq:ii-f-2-5]] has one 𝐞 to spare, and the logarithm uses ϵ of it. (3) If |ℓ| ≤ Ch,\nthen |2ℓr_z log ρ_sf⁻¹| ≤ 4C|r_z|ρ_sf log ρ_sf⁻¹ (h ≤ 2ρ_sf) is bounded and is part of β. In case (B), Ū_0 lies\nover a compact subset of (ι⁺)°, where only the sf order matters and w_(𝐦−𝐞) ≍ ρ_sf at finite frequencies. As\nw_(2𝐨) = w_(𝐦−𝐞)w_𝐤² (D6), the part 2ℓw_(2𝐨)φ²r_z log ρ_sf⁻¹ = 2ℓǎ²Σ_(j,k)d_jM̃_(jk) Im σ(W_k), with d_j :=\nχ̃w_(𝐦−𝐞)c_j log ρ_sf⁻¹, is the principal symbol of T_r := 2ℓ Re Σ_(j,k)(D_jǍ)*M̃_(jk)W_kǍ, D_j := Op(id_j),\nwhich lies in Ψ^(−(1−ϵ)𝐞) there. By the Cauchy–Schwarz inequality for the form M̃ ≥ 0,\n\n    ⟨T_ru, u⟩ ≤ ℓΣ_(j,k)⟨M̃_(jk)W_kǍu, W_jǍu⟩ + ℓΣ_(j,k)⟨M̃_(jk)D_kǍu, D_jǍu⟩.\n\nThe first sum is at most ½⟨F_Bu, u⟩, where F_B := 2ℓǍ(𝒜 − 𝒜_1)Ǎ is the absorbing term of case (B), which enters\nςC with the sign − and has ⟨F_Bu, u⟩ ≥ 2ℓΣ_(j,k)⟨M̃_(jk)W_kǍu, W_jǍu⟩ ([[rem:i-b-4-7]] (b)); so ½F_B is left,\nwith its sign. The second sum is ⟨R_Du, u⟩ with R_D ∈ Ψ^(2𝐨−𝐞+2ϵ𝐞), a remainder of the class of\n[[prop:ii-f-2-3]]. Nothing in (1)–(3) depends on the order, so the iteration (D5) and the chaining are unchanged. ∎"
+ },
+ {
+  "id": "W-RR12-4",
+  "file": "27-s08-iota-normal.md",
+  "old": "(c) *Propagation.* Along curves in Σ_1 ∖ o_sf use [[prop:ii-f-2-5]] for 𝐏 = P, ς = +1: for y ≤ hν_1 with |ℓ| ≤ Ch (the\nterm −yQ_1 in 𝒫_1), for y ∈ [hν_1, ν] with (A), ℓ = y and 𝒜 = Q_1, as q > 0 there; 𝖻_+ is non-increasing along 𝖧 on a\nneighbourhood of these curves by [[eq:ii-f-1-17]] ([[def:ii-c-2-4]] (1) pulled back). Along o_sf use [[prop:ii-f-2-5]]\nfor 𝐏 = P̃, ς = +1, with (B) for Im z ≥ 0 and |ℓ| ≤ Ch for Im z < 0 ([[lem:ii-f-3-3]], the proof of (R2)); 𝖻_+ is\nnon-increasing along 𝖧 = 2R∂_R on o_sf (the same flow as at z = 1), and 𝖻_mid is constant.",
+  "new": "(c) *Propagation.* Along curves in Σ_1 ∖ o_sf use [[prop:ii-f-2-5]] for 𝐏 = P, ς = +1: for y ≤ hν_1 with |ℓ| ≤ Ch (the\nterm −yQ_1 in 𝒫_1), for y ∈ [hν_1, ν] with (A), ℓ = y and 𝒜 = Q_1, as q > 0 there. Along o_sf use [[prop:ii-f-2-5]]\nfor 𝐏 = P̃, ς = +1, with (B) for Im z ≥ 0 and |ℓ| ≤ Ch for Im z < 0 ([[lem:ii-f-3-3]], the proof of (R2)), on\nsegments of o_sf over compact subsets of (ι⁺)°. 𝖻_mid is constant. For 𝖻_+, [[eq:ii-f-1-17]] ([[def:ii-c-2-4]] (1)\npulled back) gives 𝖧𝖻_+ ≤ 0 on Σ_1 only, 𝖧 being the field of G_(ι,1); the monotonicity condition of\n[[prop:ii-f-2-5]] holds as follows. Over sf at finite frequencies, G_(ι,1) = −σ(Q_1) + σ(𝒜) ([[lem:ii-f-3-2]] (c)), and\np̂ := w_𝐦⁻¹G_(ι,1) is in each fibre a positive function times 2ξ_cħ + σ(𝒜) near F_K and times −ξ + x_I⁻²σ(𝒜) near F_I\n(where G_(ι,1) itself vanishes in the fibre at x_I = 0): a linear form that is not 0 plus a positive definite form,\nwhose fibre differential vanishes only at its minimum, where it is negative. So p̂ is a defining function of Σ_1 there.\nFor a smooth retraction π of a neighbourhood of Σ_1 onto Σ_1, Hadamard's lemma gives 𝖧𝖻_+ − (𝖧𝖻_+)∘π = g p̂ with g\nsmooth, and (𝖧𝖻_+)∘π ≤ 0, so 𝖧𝖻_+ ≤ g p̂ near Σ_1. For 𝐏 = P, Re G_(ι,z) = G_(ι,1) (Re z = 1), so 𝖧_z = 𝖧 and the\ncondition holds with g_z = g, λ_z = 1 and r_z = 0. For 𝐏 = P̃ and z = 1 + iy (also for y ∈ [ν, 1] in (e)),\nRe z⁻¹ − 1 = −yℓ gives Re(z⁻¹G_(ι,z)) = G_(ι,1) − yℓσ(𝒜), so 𝖧_z𝖻_+ = 𝖧𝖻_+ + ℓr_z with r_z := −yw_(𝐦−𝐞)⁻¹H_(σ(𝒜))𝖻_+,\nand Re(zw_𝐦⁻¹z⁻¹G_(ι,z)) = p̂: the condition holds with g_z = g and λ_z = z. As σ(𝒜) vanishes to second order on o_sf,\nr_z vanishes there; over a compact subset of (ι⁺)° the symbols Im σ(W_k) of the fields of [[lem:ii-f-3-2]] (c) span the\nfibre-linear functions (R∂_R and the Z_a span the tangent space, as in [[sec:ii-f-4-1]]) and M̃ is diagonal, scalar and\npositive, so Hadamard's lemma gives r_z = Σ_(j,k) c_jM̃_(jk) Im σ(W_k) with c_j smooth, as (B) requires; for Im z < 0\nany r_z is allowed. On o_sf itself 𝖧_z = 𝖧 = 2R∂_R, the same flow as at z = 1."
+ },
+ {
+  "id": "W-RR12-5",
+  "file": "27-s08-iota-normal.md",
+  "old": "set, [[prop:ii-f-2-5]] for P̃ with (B) along o_sf, (R2) at R_(ℐ⁺,out), and the elliptic estimate elsewhere, uniformly",
+  "new": "set, [[prop:ii-f-2-5]] for P̃ with (B) along o_sf (its monotonicity condition as in (c)), (R2) at R_(ℐ⁺,out),\nand the elliptic estimate elsewhere, uniformly"
+ },
+ {
+  "id": "W-RR12-6",
+  "file": "27-s08-iota-normal.md",
+  "old": "the dual sf order −𝖻 − 1 is non-increasing\nalong −𝖧. So the assembly runs backwards: from R_(ℐ⁺,out) (now a source), along o_sf and Σ_1 ∖ o_sf backwards, to",
+  "new": "the dual sf order −𝖻 − 1\nmeets the monotonicity condition of [[prop:ii-f-2-5]] for ς = −1 with the g_z and r_z of (c) in the proof of\n[[lem:ii-f-3-4]] and with λ_z replaced by its conjugate, as −𝖧_z(−𝖻 − 1) = 𝖧_z𝖻 and the principal symbol of 𝐏* is\nthe conjugate of that of 𝐏. So the assembly runs backwards: from R_(ℐ⁺,out) (now a source), along o_sf and\nΣ_1 ∖ o_sf backwards, to"
+ },
+ {
+  "id": "RW12-s01-1",
+  "file": "20-s01-spectral-bounded.md",
+  "old": "(d) 𝐬 is an order whose component 𝗄_F on F satisfies 𝖧_f𝗄_F ≤ 0 near γ.",
+  "new": "(d) 𝐬 is an order whose component 𝗄_F on F satisfies 𝖧_f𝗄_F ≤ 0 near γ, or only on F ∩ {p = 0} near γ when\nd(w⁻¹p)|_F ≠ 0 on γ for a weight w > 0 of order 𝐦."
+ },
+ {
+  "id": "RW12-s01-2",
+  "file": "20-s01-spectral-bounded.md",
+  "old": "[[eq:i-a-5-1]] with ‖Gu‖_(𝐬₀) ≤ ‖u‖_(−𝐌). ∎",
+  "new": "[[eq:i-a-5-1]] with ‖Gu‖_(𝐬₀) ≤ ‖u‖_(−𝐌).\n\n*If (d) holds on {p = 0} only.* Let p̂ := w⁻¹p. Taking δ and δ₁ smaller, there is a smooth retraction π of O\nonto O ∩ {p̂ = 0}, and Hadamard's lemma gives 𝖧_f𝗄 = f_− + g̃p̂ on O, with f_− := (𝖧_f𝗄) ∘ π ≤ 0 and g̃ smooth\nand real; extend both off F as z and y are extended. With f_− in place of 𝖧_f𝗄 in Q_ε and Λ_ϱ, all of the above\nholds, except that μ[𝖧_f(ǎ_ε²) + 2ǎ_ε²p′] = −b_ε² − b_(e,ε)² + e_ε² + q_εp, with q_ε := 2μǎ_ε²g̃w⁻¹ log ϱ⁻¹ a\nscalar symbol bounded in S^(2𝐬−𝐦+δ𝟏) for every δ > 0. Let T_ε := ½(Op(q_ε)P + (Op(q_ε)P)^(∗h)). Its principal\nsymbol is q_εp Id, since P − P_R = iP_I and [Op(q_ε), P_I] is of lower order. So T_ε is added on the right of\n[[eq:i-a-3-1]], and in Step 2 of [[lem:i-a-3-1]], ⟨T_εv, v⟩ = Re⟨ΦPu, Op(q_ε)^(∗h)v⟩ up to a term bounded by\nC‖u‖²_(−𝐌) (Step 0). As Op(q_ε)^(∗h) maps H^(𝐬−𝟏+δ𝟏) to H^(−𝐬+𝐦−𝟏), for δ ≤ ½ the modulus of ⟨T_εv, v⟩\nis at most C(‖GPu‖²_(𝐬−𝐦+𝟏) + ‖v‖²_(𝐬−κ𝟏) + ‖u‖²_(−𝐌)), which (e) of that proof, read with [[rem:i-a-3-3]],\ncovers; the limit t → 0 is taken as for the first term in Step 1. ∎"
+ },
+ {
+  "id": "RW12-s01-3",
+  "file": "20-s01-spectral-bounded.md",
+  "old": "asks for monotonicity along −𝖧_f of the dual order, which is minus the order: the same condition.",
+  "new": "asks for monotonicity along −𝖧_f of the dual order, which is minus the order: the same condition. (O2) gives\n(d) in its second form: Σ^∂_(σ₀) lies at finite frequencies, and the fibre differential 2(σ₀ + ξ) dξ + 2η·dη of\ng_(σ₀) vanishes only at ξ = −σ₀, η = 0, where g_(σ₀) = −σ₀² ≠ 0."
+ },
+ {
+  "id": "RW12-s02-1",
+  "file": "21-s02-spectral-high.md",
+  "old": "characteristic set but on the support of a commutant could not be absorbed. [[sec:i-b-1-4]] is stated in this form.",
+  "new": "characteristic set but on the support of a commutant could not be absorbed by the commutator alone (one bounded\nby a multiple of the symbol of P can be, through P itself, as in the proof of [[prop:i-a-5-2]]). [[sec:i-b-1-4]]\nis stated in this form."
+ },
+ {
+  "id": "C-W12-1",
+  "file": "27-s08-iota-normal.md",
+  "old": "log⟨x⟩ and the nonnegative term built from it in the proof of [[prop:i-b-4-5]] are absent; and log(1/h) is log ρ_sf⁻¹,\nso the nonnegative term built from 𝖻 there becomes −2χ̃(ς𝖧𝖻) log ρ_sf⁻¹ ≥ 0, which satisfies the hypotheses of\n[[lem:ii-f-2-2]] (e).",
+  "new": "log⟨x⟩ and the nonnegative term built from it in the proof of [[prop:i-b-4-5]] are absent; and log(1/h) is log ρ_sf⁻¹,\nso the nonnegative term built from 𝖻 there is built as the one from the decay order: ς𝖧𝖻 is smooth near 𝒫_ι and ≤ 0 on\nU_0 ⊂ 𝒫_ι, so ς𝖧𝖻 ≤ C_bρ_sf on Ū_1, and κ_b := 2χ̃(C_bρ_sf − ς𝖧𝖻) log ρ_sf⁻¹ ≥ 0 satisfies the hypotheses of\n[[lem:ii-f-2-2]] (e), the rest 2χ̃C_bρ_sf log ρ_sf⁻¹ being bounded and part of β. [[prop:ii-f-2-5]] applies the same\ndevice to a part of ς𝖧_z𝖻 only."
+ },
+ {
+  "id": "C-W12-2",
+  "file": "27-s08-iota-normal.md",
+  "old": "admissible at σ_0 = ±1 with weight α_+ in the sense of [[sec:i-a-1-4]]: non-increasing along the boundary flow (the\nrestriction to F_K of the flow over sf) and constant near R_in, R_out with the thresholds 𝗋 + α_+ > ½(−1 + ϑ_in), 𝗋 +\nα_+ < −½ + S̄, which are [[eq:ii-f-1-17]] at F_K. *Fredholm estimates.* The proof of [[thm:i-c-4-3]] (1) with σ̂ in",
+  "new": "admissible at σ_0 = ±1 with weight α_+ in the sense of [[sec:i-a-1-4]]: non-increasing along the boundary flow (the\nrestriction to F_K of the flow over sf) on its characteristic set, which is what (O2) of [[def:i-a-admissible]] asks,\nand constant near R_in, R_out with the thresholds 𝗋 + α_+ > ½(−1 + ϑ_in), 𝗋 + α_+ < −½ + S̄, which are [[eq:ii-f-1-17]]\nat F_K. *Fredholm estimates.* The proof of [[thm:i-c-4-3]] (1) with σ̂ in"
+ }
+]

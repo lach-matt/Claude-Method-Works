@@ -1,0 +1,5 @@
+12:53:18 start avail 12033: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdcount.py
+1 24921 US_HI -2.0 {0.02: 6067, 0.05: 9129, 0.1: 9489, 0.15: 9817} cells meeting the WPF W box 9 their tau1_hi min -2.023315351201368 chart t of cells with tau1_hi >= u*-0.15: min -0.09969055652618408
+2 47313 US_HI -2.0 {0.02: 22893, 0.05: 31521, 0.1: 31881, 0.15: 32209} cells meeting the WPF W box 36 their tau1_hi min -2.0822358705439408 chart t of cells with tau1_hi >= u*-0.15: min -0.09969055652618408
+RUSAGE /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/wdcount.py cpu 0.5 s wall 1.0 s maxrss 274 MB
+12:53:19 end rc 0

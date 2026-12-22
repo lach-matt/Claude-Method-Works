@@ -1,0 +1,51 @@
+== letters fix batches 15:54:42
+fix batch cell 1040: k3_1A 1555.11 (cold), stored (c00034, original blend) inf; every letter <= stored: True
+fix batch cell 1041: k3_1A 1593.11 (cold), stored (c00034, original blend) inf; every letter <= stored: True
+fix batch cell 1042: k3_1A 1628.36 (cold), stored (c00034, original blend) inf; every letter <= stored: True
+fix batch cell 1043: k3_1A 1666.2 (cold), stored (c00034, original blend) inf; every letter <= stored: True
+fix batch cell 1044: k3_1A 1709.6 (cold), stored (c00034, original blend) inf; every letter <= stored: True
+fix batch cell 1045: k3_1A 1753.44 (cold), stored (c00034, original blend) inf; every letter <= stored: True
+fix batch cell 1046: k3_1A 1812.03 (cold), stored (c00034, original blend) inf; every letter <= stored: True
+fix batch cell 1047: k3_1A 1935.28 (cold), stored (c00034, original blend) inf; every letter <= stored: True
+fix batch 1040..1047: failed 0, 463.6 CPU-s (58.0 per cell) []
+fix batch cell 1016: k3_1A 2185.91 (cold), stored (c00033, original blend) 2185.91; every letter <= stored: True
+fix batch cell 1017: k3_1A 2218.65 (cold), stored (c00033, original blend) 2218.65; every letter <= stored: True
+fix batch cell 1018: k3_1A 2254.62 (cold), stored (c00033, original blend) 2254.62; every letter <= stored: True
+fix batch cell 1019: k3_1A 2290.94 (cold), stored (c00033, original blend) 2290.94; every letter <= stored: True
+fix batch cell 1020: k3_1A 2330.68 (cold), stored (c00033, original blend) 2330.68; every letter <= stored: True
+fix batch cell 1021: k3_1A 2378.12 (cold), stored (c00033, original blend) 2378.12; every letter <= stored: True
+fix batch cell 1022: k3_1A 2444.78 (cold), stored (c00033, original blend) 2444.78; every letter <= stored: True
+fix batch cell 1023: k3_1A 2568.33 (cold), stored (c00033, original blend) 2568.33; every letter <= stored: True
+fix batch 1016..1023: failed 0, 459.3 CPU-s (57.4 per cell) []
+VmHWM 642 MB
+== supersede 16:15:22
+-- list (expect chunks [25, 26]: 24's hot cells carry no residue)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun2 level 0: 2 written chunks qualify: [25, 26]
+  c00025 cells 32 residue 32 failed 0 hot-residue 8 hot-other 0 cpu 669 s
+  c00026 cells 32 residue 24 failed 8 hot-residue 8 hot-other 8 cpu 1785 s
+  cells 64, original CPU-s 2454
+-- neg: a live worker of this run (a process whose command line is worker.sh R2 0)
+moved 2 chunks to /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun2/superseded_gf/L00 (ledger /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun2/superseded_gf/superseded.tsv); they are pending again
+-- neg: chunk 25 claimed
+  cells 0, original CPU-s 0
+-- move
+  cells 0, original CPU-s 0
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun2/store/L00:
+c00024.npz
+c00024.npz.sha256
+
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun2/superseded_gf/L00:
+c00025.npz
+c00025.npz.sha256
+c00026.npz
+c00026.npz.sha256
+level	chunk	sha256	cells	residue	failed	hot_residue	hot_other	cpu_s
+0	25	e907fe800f4f4993d6980814cf2e687fbe71dfc4046470d29089197dace07165	32	32	0	8	0	669.0
+0	26	03ad24ccd6344ab4229a03c75da95347619efc7ca6e484edaf634195f458da40	32	24	8	8	8	1785.1
+e907fe800f4f4993d6980814cf2e687fbe71dfc4046470d29089197dace07165	03ad24ccd6344ab4229a03c75da95347619efc7ca6e484edaf634195f458da40
+e907fe800f4f4993d6980814cf2e687fbe71dfc4046470d29089197dace07165	03ad24ccd6344ab4229a03c75da95347619efc7ca6e484edaf634195f458da40
+-- list again (expect none)
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun2 level 0: 0 written chunks qualify: []
+== end 16:15:24
+
+[run.sh] rc 0 cpu 925.5 s wall 1242 s maxrss 642 MB

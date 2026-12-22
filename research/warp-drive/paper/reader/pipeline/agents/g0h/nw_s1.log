@@ -1,0 +1,26 @@
+[s1] geometry, extras, growth 36 s
+[s1] cached rates: 172
+[s1] u* -2.00 E faces 12 s: kappa {'point_seed_max': 1.161, 'point_seed_med': 1.008, 'face_seed_max': 1.648, 'face_seed_med': 1.131, 'face_opt_CS_max': 1.628, 'face_opt_CS_med': 1.13, 'face_opt_pure_max': 1.635, 'face_opt_pure_med': 1.132, 'face4_max': 1.628, 'face4_med': 1.246, 'edges': 0, 'merged_w4v4_max': 6.043, 'E_w4v4_max': 0.281, 'merged_w4v4_med': 5.118, 'E_w4v4_med': 0.025, 'CS_ratio': -3.625, 'C00_ratio': -4.067}
+[s1] u* -2.00: cap per unit vartheta: Sigma_1 1.034e-02 Sigma_2 1.966e-03; c_* kappa/2 1.89e-03; 6 pairs
+[s1] u* -2.00 N 4: E constants 9 s
+[s1] u* -2.00 N 4 mu 1e-05: rays + 6 LPs 7 s
+[s1] u* -2.00 N 4 mu 1e-05: best -|0.5|0.00190072|0.01|0.01|0.0001|1e-05 f -29.5 rho -32.0 eta0 -22.9 Mw 24.5 (SF 23.5 SM 20.333) s1 2.0e-05 gap -0.4 L 9.2 eta 0.98
+[s1] u* -2.00 N 4 mu 3e-06: rays + 6 LPs 7 s
+[s1] u* -2.00 N 4 mu 3e-06: best -|0.5|0.00190072|0.01|0.01|0.0001|3e-06 f -29.8 rho -32.4 eta0 -23.2 Mw 24.9 (SF 23.8 SM 20.636) s1 2.0e-05 gap -0.2 L 8.2 eta 0.98
+[s1] u* -2.00 N 6: E constants 9 s
+[s1] u* -2.00 N 6 mu 1e-05: rays + 6 LPs 13 s
+[s1] u* -2.00 N 6 mu 1e-05: best -|1|0.00570216|0.03|0.01|0.0001|1e-05 f -36.8 rho -45.6 eta0 -24.7 Mw 27.7 (SF 26.7 SM None) s1 4.0e-05 gap +3.3 L 11.1 eta 0.96
+[s1] u* -2.00 N 6 mu 3e-06: rays + 6 LPs 13 s
+[s1] u* -2.00 N 6 mu 3e-06: best -|1|0.00570216|0.03|0.01|0.0001|3e-06 f -37.4 rho -46.4 eta0 -26.2 Mw 27.6 (SF 26.5 SM None) s1 4.4e-05 gap +4.0 L 9.3 eta 0.96
+[s1] u* -1.10 E faces 22 s: kappa {'point_seed_max': 1.591, 'point_seed_med': 1.023, 'face_seed_max': 2.166, 'face_seed_med': 1.198, 'face_opt_CS_max': 2.237, 'face_opt_CS_med': 1.191, 'face_opt_pure_max': 2.29, 'face_opt_pure_med': 1.194, 'face4_max': 2.05, 'face4_med': 1.646, 'edges': 0, 'merged_w4v4_max': 6.043, 'E_w4v4_max': 0.866, 'merged_w4v4_med': 4.515, 'E_w4v4_med': 0.055, 'CS_ratio': -3.46, 'C00_ratio': -4.067}
+[s1] u* -1.10: cap per unit vartheta: Sigma_1 1.034e-02 Sigma_2 4.529e-04; c_* kappa/2 4.34e-04; 6 pairs
+[s1] u* -1.10 N 4: E constants 19 s
+[s1] u* -1.10 N 4 mu 1e-05: rays + 6 LPs 15 s
+[s1] u* -1.10 N 4 mu 1e-05: best -|0.75|0.00131353|0.03|0.01|0.0001|1e-05 f -37.0 rho -40.5 eta0 -29.2 Mw 31.6 (SF 30.5 SM 28.204) s1 1.4e-05 gap -0.3 L 22.6 eta 0.96
+[s1] u* -1.10 N 4 mu 3e-06: rays + 6 LPs 14 s
+[s1] u* -1.10 N 4 mu 3e-06: best -|0.75|0.00131353|0.03|0.01|0.0001|3e-06 f -36.0 rho -39.5 eta0 -28.3 Mw 30.6 (SF 29.5 SM 27.062) s1 1.4e-05 gap -0.0 L 19.2 eta 0.96
+[s1] u* -1.10 N 6: E constants 19 s
+[s1] u* -1.10 N 6 mu 1e-05: rays + 6 LPs 27 s
+[s1] u* -1.10 N 6 mu 1e-05: best -|1|0.00131353|0.03|0.01|0.0001|1e-05 f -47.5 rho -56.3 eta0 -25.6 Mw 37.4 (SF 36.3 SM None) s1 1.1e-05 gap +3.8 L 29.5 eta 0.96
+[s1] u* -1.10 N 6 mu 3e-06: rays + 6 LPs 26 s
+[s1] u* -1.10 N 6 mu 3e-06: best -|1|0.00131353|0.03|0.01|0.0001|3e-06 f -45.9 rho -54.9 eta0 -27.0 Mw 35.1 (SF 34.0 SM None) s1 1.4e-05 gap +4.5 L 23.6 eta 0.96

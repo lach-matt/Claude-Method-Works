@@ -1,0 +1,61 @@
+3959,3963c3959,3964
+< 𝒦_A^0 lies in the interior of 𝒦_A″ relative to the faces; as P_2^A = P_1^A on supp κ_A ∩ 𝒦_(s_*), the two curves agree
+< from y to w, by uniqueness of integral curves, and w ∈ 𝒯_A^0. From a point w of 𝒟, as g_2 is within Cθ^(k+1) of g_1
+< there, the curve reaches 𝒦_(s_*) or 𝒦_A^0 after a parameter of at most Cθ′, at a point of 𝒯_A^0; so w lies within Cθ′ of
+< the compact set 𝒯_A^0 and, for θ small, in 𝒯_A. So family A enters the other rows only through terms bounded by
+< κ_A^(1/2) |z|. The boundary of 𝒟 consists of the slice {τ^N = s_*} and pieces of the past faces, where z = 0 (B_0), and
+---
+> the compact set 𝒦_A^0 lies in the interior of 𝒦_A″ relative to the faces, where P_1^A crosses them; as P_2^A = P_1^A on
+> supp κ_A ∩ 𝒦_(s_*), the two curves agree from y to w, by uniqueness of integral curves, and w ∈ 𝒯_A^0. From a point w of
+> 𝒟, as g_2 is within Cθ^(k+1) of g_1 there, the curve reaches 𝒦_(s_*) or 𝒦_A^0 after a parameter of at most Cθ′, at a
+> point of 𝒯_A^0; so w lies within Cθ′ of the compact set 𝒯_A^0 and, for θ small, in 𝒯_A. So family A enters the other
+> rows only through terms bounded by κ_A^(1/2) |z|. The boundary of 𝒟 consists of the slice {τ^N = s_*} and pieces of the
+> past faces, where z = 0 (B_0), and
+4021,4036c4022,4041
+< := Φ(Q1′) = [0, u_1′] × [0, v_1′] × S³ in the coordinates (ũ, ṽ, ω̃), U_2 := U, and, for each further family, 𝒦_A^0 :=
+< 𝒦_A ∩ R′, the part of 𝒦_A in the past faces, 𝒦_A″ := the union of the η-neighbourhood of 𝒦_A^0 in the past faces and of
+< the caps within δ_3 of the axes of the A-sections of U_1 through its points within δ_3 of the axes (δ_3 in place of the
+< δ_2 there), and 𝒦_A^+ a compact neighbourhood of 𝒦_A″ in the past faces lying in the interior of 𝒦_A′, on which U and
+< the state of g̃ agree with all derivatives. For ε and ε_2 small, depending only on 𝒦_A′, the ů_A and the background,
+< family A of U_1 crosses the faces on 𝒦_A′, as the background's does with a margin by (F-b), and the caps within δ_3 of
+< the axes of its sections through points within δ_3 of the axes lie within Cδ_3 of these points; so for η and δ_3 small
+< 𝒦_A″ lies in the interior of 𝒦_A′ and satisfies the conditions there for U_1, (F-a) holding for 𝒦_A′. η and δ_3 may
+< depend on how deep 𝒦_A lies in 𝒦_A′, but they enter only [[lem:loc-t5-uniqueness]], which assumes no smallness. The
+< phases of A of U_1 and of U are defined on a neighbourhood of the union of the curves of P_1^A in R′ from 𝒦_A^+, that of
+< U_1 by the hypothesis on 𝒯_A^g and that of U by [[lem:loc-t5-constraints]], on the curves of P_A from 𝒦_A^♯, which
+< contains the points of N within η_2 of 𝒦_A′, for ε and ε_2 small depending on η_2, by continuous dependence on the
+< field. The density of U_1 vanishes off 𝒯_A, being carried by the curves of P_1^A from 𝒦_A′ and vanishing on 𝒦_A′ ∖ 𝒦_A;
+< that of U vanishes on the past faces off 𝒦_A^0, and the phase of U is defined near its support, which lies in the 𝒯_A of
+< [[lem:loc-t5-constraints]]. So U = U_1 on R′, with the densities, and step (4) of the proof of [[lem:loc-axis-unique]]
+< concludes, the further phases and densities being carried along.
+---
+> := Φ(Q1′) = [0, u_1′] × [0, v_1′] × S³ in the coordinates (ũ, ṽ, ω̃), U_2 the state U with each Θ_A replaced by div_g
+> P_A on 𝒯_A^♯ (the U′ of the proof of [[lem:loc-t5-constraints]]), and, for each further family, 𝒦_A^0 := 𝒦_A ∩ R′, the
+> part of 𝒦_A in the past faces, 𝒦_A″ := the union of the η-neighbourhood of 𝒦_A^0 in the past faces and of the caps
+> within δ_3 of the axes of the A-sections of U_1 through its points within δ_3 of the axes (δ_3 in place of the δ_2
+> there), and 𝒦_A^+ a compact neighbourhood of 𝒦_A″ in the past faces lying in the interior of 𝒦_A′, on which U and the
+> state of g̃ agree with all derivatives. U_2 has the metric, phases and densities of U, so solves [[eq:class-system]] as
+> U does; it has Θ_A = div_g P_A wherever its phase of A is defined, as the lemma assumes, while that proof gives this for
+> U only where its κ_A equal 1; and it agrees with U, with all derivatives, on N near 𝒦_A^♯ ⊃ 𝒦_A^+, where Θ_A − div_g P_A
+> vanishes with all its derivatives. For ε and ε_2 small, depending only on 𝒦_A′, the ů_A and the background, family A of
+> U_1 crosses the faces on 𝒦_A′, as the background's does with a margin by (F-b), and the caps within δ_3 of the axes of
+> its sections through points within δ_3 of the axes lie within Cδ_3 of these points; so for η and δ_3 small 𝒦_A″ lies in
+> the interior of 𝒦_A′ and satisfies the conditions there for U_1, (F-a) holding for 𝒦_A′. η and δ_3 may depend on how
+> deep 𝒦_A lies in 𝒦_A′, but they enter only [[lem:loc-t5-uniqueness]], which assumes no smallness. The phases of A of U_1
+> and of U are defined on a neighbourhood of the union of the curves of P_1^A in R′ from 𝒦_A^+, that of U_1 by the
+> hypothesis on 𝒯_A^g and that of U by [[lem:loc-t5-constraints]], on the curves of P_A from 𝒦_A^♯, which contains the
+> points of N within η_2 of 𝒦_A′, for ε and ε_2 small depending on η_2, by continuous dependence on the field. The density
+> of U_1 vanishes off 𝒯_A, being carried by the curves of P_1^A from 𝒦_A′ and vanishing on 𝒦_A′ ∖ 𝒦_A; that of U vanishes
+> on the past faces off 𝒦_A^0, and the phase of U is defined near its support, which lies in the 𝒯_A of
+> [[lem:loc-t5-constraints]]. So U_2 = U_1 on R′, with the densities, U having the metric, phases and densities of U_2,
+> and step (4) of the proof of [[lem:loc-axis-unique]] concludes, the further phases and densities being carried along.
+4041,4044c4046,4049
+< and Û = Ů there except in the phases of the further families. The further densities of U vanish on [0, u′] × [0, v′] ×
+< S³, the curves from 𝒦_A entering F at points with v ≥ v_K or u ≥ u_K and keeping that inequality.
+< [[lem:loc-t5-uniqueness]], with U_1 := Ů in the coordinates (u, v, ω), which solves [[eq:class-system]] in the gauge
+< relative to g_e = Ĝ there, R′ := [0, u′] × [0, v′] × S³, U_2 := U and 𝒦_A″ := ∅, gives U = Ů there, and Ψ is the
+---
+> and Û = Ů there except in the phases of the further families. The further densities of U vanish on the past faces of R′
+> := [0, u′] × [0, v′] × S³, as the data do there. [[lem:loc-t5-uniqueness]], with U_1 := Ů in the coordinates (u, v, ω),
+> which solves [[eq:class-system]] in the gauge relative to g_e = Ĝ there, U_2 the state U with each Θ_A replaced by div_g
+> P_A on 𝒯_A^♯, as in (c), and 𝒦_A″ := ∅, gives U = Ů there, the further densities of U vanishing on R′, and Ψ is the

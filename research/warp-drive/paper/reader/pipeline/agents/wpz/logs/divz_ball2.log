@@ -1,0 +1,13 @@
+2026-12-12T04:00:18Z start (12682 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py divz_ball.py 12 20
+k=12 1A (-0.03, -0.27, -0.9)         seed: D in [-2.02e-12, +2.02e-12] (0 in: True; divZ holds float cov: True) | approx: D in [+6.177e-07, +6.276e-07], b dx zb +6.226e-07 in: True, 0 in: False  (2.5 s)
+k=12 1A (-0.300516, 0.232, -0.5)     seed: D in [-9.58e-13, +9.58e-13] (0 in: True; divZ holds float cov: True) | approx: D in [-1.335e-06, -1.312e-06], b dx zb -1.323e-06 in: True, 0 in: False  (2.4 s)
+k=12 1S (0.744248, 0.417567, -0.5)   seed: D in [-2.24e-11, +2.24e-11] (0 in: True; divZ holds float cov: True) | approx: D in [-1.122e-02, -1.119e-02], b dx zb -1.120e-02 in: True, 0 in: False  (2.0 s)
+k=12 2A (-0.819645, -0.248, -0.5)    seed: D in [-3.17e-13, +3.17e-13] (0 in: True; divZ holds float cov: True) | approx: D in [+2.093e-12, +2.831e-12], b dx zb +2.462e-12 in: True, 0 in: False  (1.9 s)
+k=12 2S (-0.661715, 0.621, -0.5)     seed: D in [-3.02e-13, +3.02e-13] (0 in: True; divZ holds float cov: True) | approx: D in [-2.427e-09, -2.403e-09], b dx zb -2.415e-09 in: True, 0 in: False  (1.7 s)
+k=20 1A (-0.03, -0.27, -0.9)         seed: D in [-5.44e-13, +5.44e-13] (0 in: True; divZ holds float cov: True) | approx: D in [+6.226e-07, +6.227e-07], b dx zb +6.226e-07 in: True, 0 in: False  (1.7 s)
+k=20 1A (-0.300516, 0.232, -0.5)     seed: D in [-3.06e-13, +3.06e-13] (0 in: True; divZ holds float cov: True) | approx: D in [-1.323e-06, -1.323e-06], b dx zb -1.323e-06 in: True, 0 in: False  (2.1 s)
+k=20 1S (0.744248, 0.417567, -0.5)   seed: D in [-3.96e-12, +3.96e-12] (0 in: True; divZ holds float cov: True) | approx: D in [-1.120e-02, -1.120e-02], b dx zb -1.120e-02 in: True, 0 in: False  (1.9 s)
+k=20 2A (-0.819645, -0.248, -0.5)    seed: D in [-6.49e-14, +6.49e-14] (0 in: True; divZ holds float cov: True) | approx: D in [+2.378e-12, +2.546e-12], b dx zb +2.462e-12 in: True, 0 in: False  (2.0 s)
+k=20 2S (-0.661715, 0.621, -0.5)     seed: D in [-1.03e-13, +1.03e-13] (0 in: True; divZ holds float cov: True) | approx: D in [-2.415e-09, -2.415e-09], b dx zb -2.415e-09 in: True, 0 in: False  (1.9 s)
+[vm] VmHWM 264044 kB, CPU 23.2 s
+2026-12-12T04:00:52Z end rc=0

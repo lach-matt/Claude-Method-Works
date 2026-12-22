@@ -1,0 +1,62 @@
+[
+ {
+  "id": "RR05-m1",
+  "file": "21-s02-spectral-high.md",
+  "old": "(1) (High-energy estimates, I.) For ν ≥ 0 there are C, h_0 > 0 such that for z ∈ z_0 + i[0, ν] and h ∈ (0, h_0),",
+  "new": "(1) (High-energy estimates, I.) For ν ∈ [0, √3] (so that |z| ≤ 2) there are C, h_0 > 0 such that for\nz ∈ z_0 + i[0, ν] and h ∈ (0, h_0),"
+ },
+ {
+  "id": "RR05-m1",
+  "file": "21-s02-spectral-high.md",
+  "old": "(b) For ν ≥ ν_1, [[eq:i-b-8-1]] holds for z ∈ z_0 + i[ν_1, ν] with δ = 0.",
+  "new": "(b) For ν ∈ [ν_1, √3], [[eq:i-b-8-1]] holds for z ∈ z_0 + i[ν_1, ν] with δ = 0."
+ },
+ {
+  "id": "RR05-m1",
+  "file": "21-s02-spectral-high.md",
+  "old": "Let z_0 ∈ {1, −1}, ν_1 > 0 and Z_in := z_0 + i[0, ν_1]. Let\n𝗋, 𝖻 be constant near R_(z_0,in),",
+  "new": "Let z_0 ∈ {1, −1}, ν_1 ∈ (0, √3] and Z_in := z_0 + i[0, ν_1].\nLet 𝗋, 𝖻 be constant near R_(z_0,in),"
+ },
+ {
+  "id": "RR05-m2",
+  "file": "21-s02-spectral-high.md",
+  "old": "*Proof of [[thm:i-b-1-3]] (3).* Let σ with Im σ ≥ 0 and |σ| ≥ C_0.",
+  "new": "*Proof of [[thm:i-b-1-3]] (3).* Fix ν′ ∈ (0, √3/2] in part (2), so that √(1 − ν′²) ≥ ½; the case split\nbelow and h in (5) use this ν′. Let σ with Im σ ≥ 0 and |σ| ≥ C_0."
+ },
+ {
+  "id": "RR05-m3",
+  "file": "21-s02-spectral-high.md",
+  "old": "Consequently, for every ϵ > 0 and z ∈ z_0 + i[h(γ_− + ϵ), h(γ_+ + ϵ)],",
+  "new": "Consequently, for every ϵ ∈ (0, γ_+ − γ_−) and z ∈ z_0 + i[h(γ_− + ϵ), h(γ_+ + ϵ)],"
+ },
+ {
+  "id": "RR05-m3",
+  "file": "21-s02-spectral-high.md",
+  "old": "*Proof.* For Im z ≥ h(γ_+ + ϵ) this is [[eq:i-b-6-4]], with δ = 0;",
+  "new": "*Proof.* As δ_Γ is non-increasing, the estimate for some ϵ gives it for every larger ϵ, so we may take\nϵ < γ_+ − γ_−. For Im z ≥ h(γ_+ + ϵ) this is [[eq:i-b-6-4]], with δ = 0;"
+ },
+ {
+  "id": "RR05-m4",
+  "file": "21-s02-spectral-high.md",
+  "old": "**Lemma {#lem:i-b-6-9}** (Direction of propagation.) Let 𝐏″ be P′ − iz_0Q̃ (or its adjoint, with forward replaced by\nbackward) with ‖(𝐏″)⁻¹‖ ≤ Ch⁻¹. Let X ∈ Ψ^0 be microsupported in a compact K_X ⊂ T*X̃°, and let ϖ ∉ K_X not lie in the",
+  "new": "**Lemma {#lem:i-b-6-9}** (Direction of propagation.) Let 𝐏″ be P′ − iz_0Q̃ or its adjoint, V being the field\nof [[sec:i-b-6-1]] for 𝐏″ (the past field for the adjoint), with ‖(𝐏″)⁻¹‖ ≤ Ch⁻¹. Let X ∈ Ψ^0 be microsupported\nin a compact K_X ⊂ T*X̃°, and let ϖ ∉ K_X not lie in the"
+ },
+ {
+  "id": "RR05-n1",
+  "file": "21-s02-spectral-high.md",
+  "old": "change by the same scalar and, for P_Q, by O(Im z) more.",
+  "new": "change by the same scalar up to O(Im z)."
+ },
+ {
+  "id": "RR05-n1",
+  "file": "21-s02-spectral-high.md",
+  "old": "h⁻¹ Op_h(Im G_z), a scalar, and X(z) − X(z_0) = O(Im z) in Ψ^(−∞).",
+  "new": "h⁻¹ Op_h(Im G_z), a scalar, plus (Im z)(Re_h T − h⁻¹Op_h(τ_1)), which is O(Im z) and of order 0, and\nX(z) − X(z_0) = O(Im z) in Ψ^(−∞)."
+ },
+ {
+  "id": "RR05-n2",
+  "file": "21-s02-spectral-high.md",
+  "old": "The two arguments by contradiction\n([[prop:i-b-6-4]] and the absorption in part (a) of the proof of [[prop:i-b-6-7]]) are run with sequences",
+  "new": "The argument by contradiction\nof [[prop:i-b-6-4]], on which part (a) of the proof of [[prop:i-b-6-7]] rests, is run with sequences"
+ }
+]

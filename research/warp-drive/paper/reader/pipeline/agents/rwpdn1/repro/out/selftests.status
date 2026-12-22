@@ -1,0 +1,5 @@
+ghat_selftest rc=0
+b6_selftest rc=0
+dev_selftest rc=0
+b7_selftest rc=0
+done

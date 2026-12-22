@@ -1,0 +1,31 @@
+{
+ "tag": "base",
+ "switches": {
+  "COVER": "own",
+  "SEL1": "same",
+  "SEL0": "old",
+  "U1": "pb",
+  "REF": 0,
+  "MAXC": 60000,
+  "RTOL": 0.02,
+  "QLEV": 3,
+  "QTOP": 16,
+  "QMAX": 8,
+  "RTARGET": "ent",
+  "LEAF": "wpf",
+  "QTOL": 0.0,
+  "O2": "off",
+  "CANDS": "pb",
+  "ZETA0": "off",
+  "YF": "pb",
+  "ZETA1": "off",
+  "O2FILE": "o2cov_s1_A_base.npz"
+ },
+ "query": 0,
+ "cover": 47313,
+ "nodes_inside": 12150,
+ "wall_s": 913.4332456588745,
+ "cpu_s": 367.909679301,
+ "VmHWM_MB": 626.62109375,
+ "file": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/wdnodes_s2_A_base.npz"
+}

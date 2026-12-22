@@ -1,0 +1,7 @@
+grid (p_xi 3, p_v 4, M 4) built in 0.0 s
+data on N1: 3 rows in 0.0 s
+terminate called after throwing an instance of 'std::out_of_range'
+  what():  basic_string::substr: __pos (which is 10661) > this->size() (which is 1000)
+grid (p_xi 3, p_v 4, M 4) built in 0.0 s
+data on N1: 3 rows in 0.0 s
+case sha256 7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f

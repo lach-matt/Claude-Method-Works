@@ -1,0 +1,122 @@
+[
+ [
+  "E1",
+  "old",
+  163,
+  "because 2P + Q = (1 + x)m and P + 2Q = (1 − x)n vanish at x = −1 and x = 1 and b = (1 − x²)s\n([[pending:lem-tl5-cip-axis]]); its form is the double-null form, and the invariances hold for every metric of the\nclass. (b) Each correction is (v − 1/2)^κ times a smooth function, and m, n, s vanish for the seed. (c) is the\ndefinition. ∎"
+ ],
+ [
+  "E1",
+  "new",
+  170,
+  "because 2P + Q = (1 + x)m and P + 2Q = (1 − x)n vanish at x = −1 and x = 1 and b = (1 − x²)s\n([[lem:tl5-cip-fields]], in the coordinates (u, v)); its form is the double-null form, and the invariances hold for\nevery metric of the class. (b) Each correction is (v − 1/2)^κ times a smooth function, and m, n, s vanish for the\nseed. (c) is the definition. ∎"
+ ],
+ [
+  "E2",
+  "old",
+  178,
+  "**Remark {#rem:appc-rhs-origin}** (What the sequence evaluates.) In exact arithmetic, with exact jets of a metric of\nthe class, X_R, X_m, X_n, X_W and X_s are the values of ∂_u∂_vR, ∂_u∂_vm, ∂_u∂_vn, ∂_u∂_vW and ∂_v²s determined by\nthe five equations f̃_11 − f̃_xx = 0, f̃_22 − f̃_xx = 0, f̃_xx = 0, f̃_ln = 0 and f̃_lx = 0 of [[eq:appc-regular]],\nthe first two divided by 1 + x and 1 − x, which divide them as polynomials [[pending:appc-evolution-identity]]. This\nis why a fixed point of the cell maps approximates the solution of the characteristic problem. Neither the\ndefinition of ĝ nor its certificate uses it."
+ ],
+ [
+  "E2",
+  "new",
+  187,
+  "**Remark {#rem:appc-rhs-origin}** (What the sequence evaluates.) The rule follows the characteristic problem through\n(c), whose outputs X_R, X_m, X_n, X_W and X_s stand for ∂_u∂_vR, ∂_u∂_vm, ∂_u∂_vn, ∂_u∂_vW and ∂_v²s; this is why a\nfixed point of the cell maps approximates the solution of the characteristic problem. Neither the definition of ĝ nor\nits certificate uses it."
+ ],
+ [
+  "E3",
+  "old",
+  194,
+  "defined these are the operations of the binary64 format of the IEEE standard [[pending:ref-ieee-754]], with rounding\nto"
+ ],
+ [
+  "E3",
+  "new",
+  199,
+  "defined these are the operations of the binary64 format of the IEEE standard [IEEE19], with rounding to"
+ ],
+ [
+  "E4",
+  "old",
+  203,
+  "of the Secure Hash Standard [[pending:ref-fips-180-4]] applied to the sequence of its character numbers, one byte per"
+ ],
+ [
+  "E4",
+  "new",
+  207,
+  "of the Secure Hash Standard [NIST15] applied to the sequence of its character numbers, one byte per"
+ ],
+ [
+  "E5",
+  "old",
+  212,
+  "every quantity that argument uses: the derivatives in (u, v, x) follow by [[eq:tl5-chain]] with the element's chart,\nand the Lie derivatives of Ric(ĝ) along the commutation fields of the level-K estimate, weighted by μ^(|I|/2), are\nexplicit combinations of these derivatives, of f_ab themselves and of the fields' jets, as\n[[pending:lem-tl5-f3-residual]] states. With the weight φ of the weighted norm, whose rates are those of\n[[pending:lem-tl5-l7-rates]], the target of element (i, j) is"
+ ],
+ [
+  "E5",
+  "new",
+  220,
+  "every quantity that argument uses: the derivatives in (u, v, x) follow by [[eq:tl5-chain]] with the element's chart,\nand the Lie derivatives of Ric(ĝ) along the commutation fields of the level-K estimate, weighted by μ^(|I|/2), are\nbounded on U_ij by explicit combinations of the suprema over U_ij of these derivatives and of the fields' jets\n([[lem:tl5-hf-residual]], whose hypothesis on the f̃_ab holds by [[lem:appc-regular]]). With the weight φ of the\nweighted norm, φ = Φ_o(τ₁) + Φ_i(τ₂) of [[prop:tl5-hf-linear]] for its admissible rates a_o, a_i\n([[def:tl5-hf-norm]]; at level four those of [[def:tl5-hf4-constants]] and (b) of [[thm:tl5-hfpsi4]]), the target of\nelement (i, j) is"
+ ],
+ [
+  "E5",
+  "old",
+  232,
+  "- [IK03] A. Ishibashi, H. Kodama, *Stability of higher-dimensional Schwarzschild black holes*, Prog. Theor. Phys. 110"
+ ],
+ [
+  "E5",
+  "new",
+  236,
+  "- [IEEE19] Microprocessor Standards Committee of the IEEE Computer Society, *IEEE Standard for Floating-Point\n  Arithmetic*, IEEE Std 754-2019 (revision of IEEE Std 754-2008), IEEE, Piscataway, NJ (2019).\n  doi:10.1109/IEEESTD.2019.8766229\n- [IK03] A. Ishibashi, H. Kodama, *Stability of higher-dimensional Schwarzschild black holes*, Prog. Theor. Phys. 110"
+ ],
+ [
+  "E5",
+  "old",
+  243,
+  "- [Poi02] E. Poisson, *A reformulation of the Barrabès–Israel null-shell formalism*, preprint (2002)."
+ ],
+ [
+  "E5",
+  "new",
+  247,
+  "- [NIST15] National Institute of Standards and Technology, *Secure Hash Standard (SHS)*, Federal Information\n  Processing Standards Publication 180-4, U.S. Department of Commerce, Gaithersburg, MD (2015).\n  doi:10.6028/NIST.FIPS.180-4\n- [Poi02] E. Poisson, *A reformulation of the Barrabès–Israel null-shell formalism*, preprint (2002)."
+ ],
+ [
+  "P1",
+  "old",
+  256,
+  "- [[pending:lem-tl5-cip-axis]], [[pending:lem-tl5-f3-residual]] and [[pending:lem-tl5-l7-rates]]: as in the draft.\n- [[pending:appc-evolution-identity]] (in [[rem:appc-rhs-origin]]): the identity that the sequence of (c) of\n  [[def:appc-cell]] evaluates, in exact arithmetic, the solution of the five equations named there for the five\n  second derivatives. Neither the definition nor the certificate uses it; it needs a written derivation from\n  [[eq:appc-regular]] (exact divisions by 1 ± x and the solution of a 4 × 4 system of determinant −1/(Ω⁸R)), or the\n  remark can be reduced to its last two sentences."
+ ],
+ [
+  "P1",
+  "new",
+  265,
+  "- The axis lemma, the residual along the commutation fields and the rates are cited: [[lem:tl5-cip-fields]] and\n  [[lem:tl5-hf-residual]] are new lemmas of chapter 87 (proof file P-APPCPEND, merged with or before this appendix),\n  and the weight with its rates is that of [[prop:tl5-hf-linear]], [[def:tl5-hf-norm]], [[def:tl5-hf4-constants]]\n  and (b) of [[thm:tl5-hfpsi4]]. [[rem:appc-rhs-origin]] is reduced to its last two sentences: the identity it\n  stated has no written derivation of the sequence of (c) itself, and neither the definition nor the certificate\n  uses it."
+ ],
+ [
+  "P2",
+  "old",
+  274,
+  "- [[pending:ref-ieee-754]]: a bibliography entry for the IEEE standard, for example \"[IEEE19] IEEE Standard for\n  Floating-Point Arithmetic, IEEE Std 754-2019\", cited as [IEEE19]. (A title quoted in the references is exempt from\n  the word list of the lint; elsewhere the text says \"binary64 format\" and defines the arithmetic itself.)\n- [[pending:ref-fips-180-4]]: a bibliography entry for the Secure Hash Standard, for example \"[NIST15] National\n  Institute of Standards and Technology, *Secure Hash Standard (SHS)*, Federal Information Processing Standards\n  Publication 180-4 (2015)\", added to the references and cited as [NIST15]."
+ ],
+ [
+  "P2",
+  "new",
+  283,
+  "- [IEEE19] and [NIST15] are cited; their entries are added to the references (item 3)."
+ ],
+ [
+  "P3",
+  "old",
+  287,
+  "    rem:appc-rhs-origin     paper/reader/proofs/P-APPC2.md@PENDING:693      P-APPC2, Remark the sequence is the\n    axis-regular evolution system (pending identity); not used"
+ ],
+ [
+  "P3",
+  "new",
+  292,
+  "    rem:appc-rhs-origin     paper/reader/proofs/P-APPC2.md@PENDING:693      P-APPC2, Remark what the outputs of the\n    sequence stand for; not used (the identity with the axis-regular evolution system not stated)"
+ ]
+]

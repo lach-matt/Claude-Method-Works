@@ -1,0 +1,12 @@
+[s1] geometry, extras, growth 46 s
+[s1] cached rates: 172
+[s1] u* -2.00 E faces 19 s: kappa {'point_seed_max': 1.161, 'point_seed_med': 1.008, 'face_seed_max': 1.648, 'face_seed_med': 1.131, 'face_opt_CS_max': 1.628, 'face_opt_CS_med': 1.13, 'face_opt_pure_max': 1.635, 'face_opt_pure_med': 1.132, 'face4_max': 1.628, 'face4_med': 1.246, 'edges': 0, 'merged_w4v4_max': 6.043, 'E_w4v4_max': 0.281, 'merged_w4v4_med': 5.118, 'E_w4v4_med': 0.025, 'CS_ratio': -3.625, 'C00_ratio': -4.067}
+[s1] u* -2.00 N 4: E constants 16 s (edges 0)
+[s1] u* -2.00 mu 0.001 (cache): log F2 39.34 | best q|-|0.5|0.0001|0.001: Mw 37.2 (SF 36.1 SM 33.1) f -42.6 rho -45.5 eta -34.4 s1 3e-06 [closing -0.6] | G0b-type 26.9 f -32.1
+[s1] u* -2.00 mu 0.0003 (cache): log F2 22.45 | best q|-|0.5|0.0001|0.0003: Mw 29.3 (SF 28.3 SM 25.1) f -34.8 rho -37.2 eta -26.7 s1 6e-06 [closing -0.8] | G0b-type 19.4 f -24.6
+[s1] u* -2.00 mu 0.0001 (cache): log F2 15.09 | best q|-|0.5|0.0001|0.0001: Mw 26.3 (SF 25.2 SM 21.9) f -31.7 rho -34.1 eta -23.7 s1 1e-05 [closing -0.8] | G0b-type 16.6 f -21.7
+[s1] u* -2.00 mu 3e-05 (cache): log F2 11.07 | best q|-|0.5|0.0001|3e-05: Mw 25.0 (SF 23.9 SM 20.6) f -30.4 rho -32.8 eta -22.6 s1 2e-05 [closing -0.9] | G0b-type 15.5 f -20.7
+[s1] u* -2.00 mu 1e-05 (cache): log F2 9.26 | best q|-|0.5|0.0001|1e-05: Mw 24.8 (SF 23.7 SM 20.3) f -30.2 rho -32.7 eta -22.5 s1 2e-05 [closing -0.7] | G0b-type 15.4 f -20.6
+[s1] u* -2.00 mu 3e-06 (cache): log F2 8.27 | best q|-|0.5|0.0001|3e-06: Mw 25.1 (SF 24.0 SM 20.6) f -30.5 rho -33.1 eta -22.9 s1 2e-05 [closing -0.5] | G0b-type 15.8 f -20.9
+[s1] u* -2.00 mu 1e-06 (cache): log F2 7.81 | best q|-|0.5|0.0001|1e-06: Mw 25.6 (SF 24.5 SM 21.1) f -31.0 rho -33.7 eta -23.4 s1 2e-05 [closing -0.3] | G0b-type 16.3 f -21.5
+[s1] u* -2.00 mu 3e-07 (LP): log F2 7.55 | best q|-|0.5|0.0001|3e-07: Mw 26.2 (SF 25.2 SM 21.8) f -31.7 rho -34.5 eta -24.1 s1 2e-05 [closing -0.0] | G0b-type 17.0 f -22.2

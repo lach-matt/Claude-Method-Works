@@ -1,0 +1,82 @@
+{
+ "version": 1,
+ "mode": "prov",
+ "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/pilot/s1",
+ "K": 3,
+ "N": 5,
+ "words": "full",
+ "chunk": 4,
+ "batch": 4,
+ "tol": 0.08,
+ "maxlev": 3,
+ "created": "2026-12-11T22:32:12Z",
+ "seed": 1,
+ "nt": 16,
+ "ns": 16,
+ "nx": 16,
+ "background": "prov:078cdcaba5de7993406768c5b6d74859",
+ "engine": {
+  "code/elements.py": "3540b16cd52a1c73b45d519331961795",
+  "code/elemfile.py": "6150d0c5643e2d2feeed1332c9ac3c74",
+  "code/eng/ball.py": "379625b6eb9f57ac736cd8fc5f3f0c2c",
+  "code/eng/bjet.py": "b574e018269deee28f1b87ed257d2ad0",
+  "code/eng/cells.py": "981202bf6971af4c3b59dc7d11bea68e",
+  "code/eng/cells3.py": "efc7b11c460d82196c18c87707a5fb81",
+  "code/eng/che.py": "1ceccc224f4c57463fbf033201bf41d4",
+  "code/eng/k3b.py": "e1793a7905cfffa8127a786621322d67",
+  "code/eng/letters.py": "acf54306059c9ff850b4244bed010233",
+  "code/eng/tm.py": "fce63af4967b3a82170c8e559fdd6b23",
+  "code/eng/tmk.py": "2e5430af5691b58f4daf3991910caea9",
+  "code/phic.py": "22124672fdf976e7f4e34412b41f5f84",
+  "code/prodbg.py": "0cb8e30eaf989b55a3b7b0cb1e7dcd11",
+  "wpd.py": "38dc96a87d4b2f12f580f3624c8d4590"
+ },
+ "cases": [
+  "1A",
+  "1S"
+ ],
+ "lref": {
+  "1A": 3791.25,
+  "1S": 6944.9
+ },
+ "threshold": {
+  "1A": 21332.033333333333,
+  "1S": 9217.454561118622
+ },
+ "level0": {
+  "cells": 4096,
+  "kept": 4096
+ },
+ "extras": {
+  "cplc": {
+   "module": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/fixrun/code/cplmod.py",
+   "func": "couplings",
+   "md5": "2367c21d0bd60956f9c38361cfc93ad9"
+  },
+  "cplb": {
+   "module": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/fixrun/code/cplmod.py",
+   "func": "bulk",
+   "md5": "2367c21d0bd60956f9c38361cfc93ad9"
+  },
+  "cpl": {
+   "module": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/fixrun/code/cplmod.py",
+   "func": "both",
+   "md5": "2367c21d0bd60956f9c38361cfc93ad9"
+  },
+  "cpf": {
+   "module": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/cpfmod.py",
+   "func": "F",
+   "md5": "58dc59e4080d7b688c0b69b41508a13d"
+  },
+  "cpf0": {
+   "module": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf/code/cpfmod.py",
+   "func": "F",
+   "md5": "58dc59e4080d7b688c0b69b41508a13d"
+  },
+  "cpf2": {
+   "module": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpcpf2/code/cpfmod2.py",
+   "func": "F",
+   "md5": "fb70b41cc9df79489f84a386790cdbc2"
+  }
+ }
+}

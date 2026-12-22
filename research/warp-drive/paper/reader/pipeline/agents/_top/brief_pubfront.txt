@@ -1,0 +1,45 @@
+PUB-FRONT: the front matter and the scope of the concluded paper, held against the merged text, before the paper is
+published on the author's website.
+
+Context. The paper is "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes", the
+reader's edition, concluded at its merged text on 2026-12-13. Directory P =
+/home/user/Claude-Method-Works/research/warp-drive/paper/reader/. Chapters are P/chapters/*.md. File names map to
+printed numbers: 00-front (title, abstract), 01-introduction, 02-10 the first chapters, 20-48 -> chapters 11-40, 60-66
+-> 41-47, 70-71 -> 48-49, 80-87 -> 50-57, 90-scope -> 58, 95/96 -> appendices A/B, 98 the references. P/PAPER.md is the
+assembled paper (10.6 MB, labels resolved into printed numbers): grep it, never read it whole. P/STYLE.md is the house
+style. Every chapter has been confirmed by two independent readings; the front matter and the scope chapter were last
+changed on 2026-11-27 and on 2026-12-13 (the date only), while chapter 57 (87-ten-l5.md) received 27 commits between
+2026-11-27 and 2026-12-13 (its sections 57.21 to 57.43: sharpened continuation constants, thresholds, the residual,
+two lemmas). The edition stops at existence on the seed and on a strip at the physical wavelength 10 l5
+(rem:tl5-beyond); existence beyond the strip and Appendix C's certificates are open work and must not be claimed.
+
+Scratch S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad. Work only in
+S/pubaudit/front/. Do not edit, add or commit anything in the repository. Do not read method/, drive/, extracted/ or
+recovered/. Do not run plain `python3 assemble.py` (it rewrites PAPER.md); `python3 assemble.py --check` and
+`python3 lint.py --chapters` write nothing and may be run from P.
+
+Tasks.
+1. Every claim and every number in the abstract (00-front.md), the introduction (01-introduction.md), the theorem
+   chapter (03-theorems.md) and the scope chapter (90-scope.md): find where it is proved (its label and file:line),
+   and check that the statement matches the proved one in hypotheses, quantifiers, constants, ranges and exponents;
+   that nothing is claimed beyond what is proved (above all at 10 l5: the seed and the strip only); and that the
+   numbers quoted (bounds on d, lambda0, the 10^6 lower bound, mu0 > sqrt(72) l5^2, and every other) are the merged
+   values. Pay most attention to whatever chapter 57's December sections changed.
+2. Text references written out in prose ("Chapter 57", "Section 57.38", "Appendix B", "Theorem 3.1",
+   "Proposition 12.4") anywhere in the chapters: check, by script over PAPER.md where the numbers are resolved, that
+   each names something that exists and is the thing meant. Report a sample-free count: how many were checked, how
+   many are wrong.
+3. The abstract and introduction as a reader meets them: anything a referee would flag as unclear, inconsistent with
+   the body, or missing a headline result the body proves. These are m or n unless they mislead.
+
+Output.
+- S/pubaudit/PUB-FRONT.md: one row per finding, graded M (a claim stronger than proved, a wrong number or a wrong
+  reference that misleads), m (imprecise or inconsistent, not misleading) or n (style); each with file:line, the text
+  as it stands, the evidence (the label and file:line where the proved statement is), and the replacement text.
+  Then the table of task 1: claim, where proved, MATCH / MISMATCH. Then task 2's counts and exceptions.
+- For every finding you fix: a fixed copy of the affected chapter file in S/pubaudit/front/ under its own name, with
+  only the fixes applied, house style kept (P/STYLE.md), new lines <= 120 characters, no file or program names and no
+  code in chapter text.
+- Your final message: the counts by grade, every M and m in one line each, and the paths you wrote.
+
+Budget: about two hours of work. If you stop before the end, write what you have and list what you did not reach.

@@ -1,0 +1,3 @@
+15:39:50 start mkz2_rc7cr avail 11748: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdmkz2.py rc7cr zeta1_o2_rc7cr.npz
+{"leaf": "rc7cr", "nodes": 12150, "o2_hit": 375, "zp_median_dec": -0.20863315649436057, "rs_median_dec": -1.083953608730067, "ratio_quantiles": [0.4383615863974833, 0.6981265307487281, 0.767956035551036, 0.902289676306436, 1.850322418947873], "vs_ev_lJ_quantiles": [0.8266676420195824, 1.014271775897127, 1.071177059105222, 1.2518271967176344, 2.734019477097226], "cpu_s": 41.616366519, "VmHWM_MB": 460.79296875, "out": "zeta1_o2_rc7cr.npz"}
+TIME cpu_user 41.6 cpu_sys 0.3 wall 138 maxrss_MB 460 rc 0

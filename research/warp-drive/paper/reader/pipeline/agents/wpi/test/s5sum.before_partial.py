@@ -1,0 +1,155 @@
+"""S5 (WP-I): the certificates eq:appc-certificate of every element of case (1, D_A) from the outputs of s5own.py and
+s5ovl.py, with the coverage and binding checks.
+
+  B^(ab)_(ij,alpha) = own^(ab)_alpha + max over the strips of element (i, j) of Lambda^(ab)_alpha     (rounded upward)
+by prop:appc-element-bound (own, on 𝔅 ⊇ U_ij) and prop:appc-overlap (Lambda = 0 off the strips); then
+  B^rho_ij = max over ab, |alpha| <= 3 of B (held against rho_ij = rho_t/(2 G^rho_ij)),
+  B^Xi_ij  = max over ab, |alpha| <= 4 of mu^(|alpha|/2) B, mu = 10^-5 for (1, D_A) (held against f_ij = f e^(phi_ij/2)).
+Refuses unless: every element of layout B has exactly one own file and one overlap file, each naming that element and its
+box; the overlap file holds each strip of the element (s5layout.strips) exactly once and nothing else; every file is bound
+to this case.txt and digests.txt, with the digests of the blocks it read.
+
+usage: s5sum.py RUNDIR [--mu 1e-5] [--rho-t LOG10] [--f LOG10] [--twoG 11=LOG10 12=LOG10 21=LOG10 22=LOG10]
+writes RUNDIR/certificates.json and RUNDIR/certificates.txt
+"""
+import sys, os, json, math, argparse, glob
+from decimal import Decimal, ROUND_CEILING
+from fractions import Fraction as Fr
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import s5case, s5layout, s5own
+
+COMPS = s5own.COMPS
+FN = s5own.FN
+
+
+def up(x, sig=3):
+    """x rounded upward to sig significant digits (exact decimal arithmetic on the binary value of x)"""
+    if x == 0:
+        return '0'
+    if not math.isfinite(x):
+        return 'inf'
+    d = Decimal(x)
+    e = d.adjusted() - (sig - 1)
+    q = (d.scaleb(-e)).to_integral_value(rounding=ROUND_CEILING).scaleb(e)
+    return '{:.{}e}'.format(q, sig - 1)
+
+
+def load_checked(rundir, case):
+    own, ovl = {}, {}
+    names = {os.path.basename(f) for f in glob.glob(os.path.join(rundir, 'own_??.json')) + glob.glob(os.path.join(rundir, 'ovl_??.json'))}
+    expected = set()
+    for (i, j) in s5layout.elements():
+        e = '%d%d' % (i + 1, j + 1)
+        expected |= {'own_%s.json' % e, 'ovl_%s.json' % e}
+    if names - expected:
+        raise s5case.Refused('files for no element of layout B: %s' % sorted(names - expected))
+    for (i, j) in s5layout.elements():
+        e = '%d%d' % (i + 1, j + 1)
+        fo, fv = os.path.join(rundir, 'own_%s.json' % e), os.path.join(rundir, 'ovl_%s.json' % e)
+        if not (os.path.exists(fo) and os.path.exists(fv)):
+            raise s5case.Refused('element (%d,%d): own or overlap output missing' % (i + 1, j + 1))
+        O = json.load(open(fo)); V = json.load(open(fv))
+        for R, kind in ((O, 'own'), (V, 'overlap')):
+            if R.get('kind') != kind or R.get('element') != [i + 1, j + 1]:
+                raise s5case.Refused('%s file of element (%d,%d) names element %s' % (kind, i + 1, j + 1, R.get('element')))
+            s5case.check_binding(R, case)
+        mine = {'%d %d %s' % (i + 1, j + 1, F) for F in FN}
+        if set(O['binding']['blocks']) != mine:
+            raise s5case.Refused('own file of (%d,%d) was formed from blocks %s' % (i + 1, j + 1, sorted(O['binding']['blocks'])))
+        box = s5layout.box_B(i, j)
+        if (Fr(O['box']['tc']), Fr(O['box']['th']), Fr(O['box']['sc']), Fr(O['box']['sh'])) != box:
+            raise s5case.Refused('own file of (%d,%d) is on another box' % (i + 1, j + 1))
+        want = [([str(q) for q in xr], [str(q) for q in vr], kind, sorted('%d%d' % (a + 1, b + 1) for a, b in nb))
+                for (xr, vr, kind, nb) in s5layout.strips(i, j)]
+        got = [(s['strip'][0], s['strip'][1], s['kind'], sorted(s['neighbours'])) for s in V['strips']]
+        if sorted(map(str, got)) != sorted(map(str, want)) or len(got) != len(want):
+            raise s5case.Refused('overlap file of (%d,%d): strips %s, expected each of %s once' % (i + 1, j + 1, got, want))
+        need = mine | {'%d %d %s' % (a + 1, b + 1, F) for (_, _, _, nb) in s5layout.strips(i, j) for (a, b) in nb for F in FN}
+        if not need <= set(V['binding']['blocks']):
+            raise s5case.Refused('overlap file of (%d,%d) lacks the digests of blocks %s' % (i + 1, j + 1, sorted(need - set(V['binding']['blocks']))))
+        own[(i, j)] = O; ovl[(i, j)] = V
+    return own, ovl
+
+
+def certificates(own, ovl, mu=1e-5):
+    out = {}
+    for (i, j), O in own.items():
+        V = ovl[(i, j)]
+        K = O['K']
+        B = {}; split = {}
+        for ab in COMPS:
+            B[ab] = {}
+            for al, v in O['bounds'][ab].items():
+                lam = 0.0
+                for s in V['strips']:
+                    lam = max(lam, s['Lambda'][ab][s['beta'].index(al)])
+                ow = v['main'] + v['tail']
+                B[ab][al] = (ow + lam) * (1 + 1e-12)
+                split.setdefault(al, []).append((ab, ow, lam))
+        by_order = {}
+        for k in range(K + 1):
+            als = [al for al in B['ll'] if sum(map(int, al)) == k]
+            b = max(B[ab][al] for ab in COMPS for al in als)
+            ow = max(O['bounds'][ab][al]['main'] + O['bounds'][ab][al]['tail'] for ab in COMPS for al in als)
+            lam = max(s['Lambda'][ab][s['beta'].index(al)] for s in V['strips'] for ab in COMPS for al in als)
+            mainp = max(O['bounds'][ab][al]['main'] for ab in COMPS for al in als)
+            tailp = max(O['bounds'][ab][al]['tail'] for ab in COMPS for al in als)
+            by_order[k] = dict(B=b, own=ow, interpolant=mainp, tail=tailp, overlap=lam)
+        Brho = max(B[ab][al] for ab in COMPS for al in B[ab] if sum(map(int, al)) <= 3)
+        BXi = max(mu ** (sum(map(int, al)) / 2) * B[ab][al] for ab in COMPS for al in B[ab] if sum(map(int, al)) <= 4)
+        out[(i, j)] = dict(B=B, by_order=by_order, B_rho=Brho * (1 + 1e-12), B_Xi=BXi * (1 + 1e-12))
+    return out
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument('rundir'); ap.add_argument('--mu', type=float, default=1e-5)
+    ap.add_argument('--rho-t', type=float); ap.add_argument('--f', type=float)
+    ap.add_argument('--twoG', nargs='*', default=[])
+    a = ap.parse_args(argv)
+    cfg, case = s5own.open_run(a.rundir)
+    s5layout.check_against_bsolv()
+    own, ovl = load_checked(a.rundir, case)
+    C = certificates(own, ovl, a.mu)
+    twoG = {kv.split('=')[0]: float(kv.split('=')[1]) for kv in a.twoG}
+    lines = ['S5 certificates, case %s (digests.txt %s), mu = %g' % (case.case_sha, case.digests_sha, a.mu)]
+    res = dict(binding=dict(case_sha256=case.case_sha, digests_sha256=case.digests_sha), mu=a.mu, elements={})
+    for (i, j) in s5layout.elements():
+        O = own[(i, j)]; c = C[(i, j)]; e = '%d%d' % (i + 1, j + 1)
+        rec = dict(box=O['box'], element_box=O['element_box'], rho=O['rho'], N=O['N'], nodes=O['nodes'], prec=O['prec'], M=up(O['M']),
+                   analytic=O['analytic'], B={ab: {al: up(v) for al, v in c['B'][ab].items()} for ab in COMPS},
+                   by_order={k: {kk: up(vv) for kk, vv in v.items()} for k, v in c['by_order'].items()},
+                   B_rho=up(c['B_rho']), B_Xi=up(c['B_Xi']),
+                   strips=[dict(strip=s['strip'], kind=s['kind'], neighbours=s['neighbours'],
+                                Lambda_by_order={k: up(v) for k, v in s['Lambda_by_order'].items()}) for s in ovl[(i, j)]['strips']])
+        lines.append('element (%d,%d): box t %s..%s, sigma %s..%s; rho %s; N %s (%d nodes); M %s; r_s %.4f, q_R %.3e; '
+                     'H covered by %d balls of side %g; covering of E_rho1: %d squares' % (
+                         i + 1, j + 1, O['box']['t'][0], O['box']['t'][1], O['box']['sigma'][0], O['box']['sigma'][1], O['rho'], O['N'],
+                         O['nodes'], up(O['M']), O['analytic']['r_s'], O['analytic']['q_R'], O['analytic']['H_balls'], O['analytic']['nH'],
+                         O['analytic']['t_cover']))
+        for k, v in c['by_order'].items():
+            lines.append('   |alpha| = %d: B %s = own %s (interpolant %s, tail %s) + overlap %s' % (
+                k, up(v['B']), up(v['own']), up(v['interpolant']), up(v['tail']), up(v['overlap'])))
+        lines.append('   B^rho = %s, B^Xi = %s' % (up(c['B_rho']), up(c['B_Xi'])))
+        if a.rho_t is not None and e in twoG:
+            rij = a.rho_t - twoG[e]
+            rec['rho_ij_log10'] = rij; rec['margin_rho_decades'] = rij - math.log10(c['B_rho'])
+            lines.append('   rho_ij = 10^%.3f: margin %.2f decades' % (rij, rec['margin_rho_decades']))
+        if a.f is not None:
+            rec['margin_f_decades_at_least'] = a.f - math.log10(c['B_Xi'])
+            lines.append('   against f = 10^%.2f (f_ij >= f): margin at least %.2f decades' % (a.f, rec['margin_f_decades_at_least']))
+        res['elements'][e] = rec
+    res['coverage'] = 'each of the 4 elements: one own part, one overlap file with each of its strips once; all bound to the case'
+    json.dump(res, open(os.path.join(a.rundir, 'certificates.json'), 'w'), indent=1)
+    open(os.path.join(a.rundir, 'certificates.txt'), 'w').write('\n'.join(lines) + '\n')
+    print('\n'.join(lines))
+    return res
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except s5case.Refused as ex:
+        print('REFUSED:', ex, flush=True)
+        sys.exit(2)

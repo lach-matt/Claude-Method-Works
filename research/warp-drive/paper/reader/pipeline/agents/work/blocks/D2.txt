@@ -1,0 +1,1 @@
+dimension 4 + 1.) At every point of M^♭, [[lem:iv4-1-1]] and [[lem:iv4-1-causal]] hold for (g, c, e), with

@@ -1,0 +1,2268 @@
+                                             EXTERIOR STABILITY OF MINKOWSKI SPACE IN GENERALIZED
+                                                               HARMONIC GAUGE
+
+                                                                                       PETER HINTZ
+arXiv:2302.13804v1 [math.AP] 27 Feb 2023
+
+
+
+
+                                                   Abstract. We give a short proof of the existence of a small piece of null infinity for
+                                                   (3 + 1)-dimensional spacetimes evolving from asymptotically flat initial data as solutions
+                                                   of the Einstein vacuum equations. We introduce a modification of the standard wave
+                                                   coordinate gauge in which all non-physical metric degrees of freedom have strong decay
+                                                   at null infinity. Using a formulation of the gauge-fixed Einstein vacuum equations which
+                                                   implements constraint damping, we establish this strong decay regardless of the validity
+                                                   of the constraint equations. On a technical level, we use notions from geometric singular
+                                                   analysis to give a streamlined proof of semiglobal existence for the relevant quasilinear
+                                                   hyperbolic equation.
+
+
+
+
+                                                                                    1. Introduction
+
+                                              The goal of this paper is to introduce a novel generalized wave coordinate gauge on
+                                           asymptotically flat spacetimes, and to demonstrate its utility by proving the existence of a
+                                           piece of null infinity for the spacetime evolving from asymptotically flat initial data sets.
+                                           Theorem 1.1 (Main theorem, rough version). Let Σ = {x ∈ R3 : |x| > R} for some R > 0,
+                                           and suppose γ, k ∈ C ∞ (Σ; S 2 T ∗ Σ) are a Riemannian metric, resp. smooth symmetric 2-
+                                           tensor on Σ satisfying the constraint equations,1 with
+                                                                                     2m −1 2
+                                                         γ = γm + γ̃,     γm = 1 −           dr + r2 g/ (m ∈ R, R > 2m),
+                                                                                       r
+                                           where g/ is the standard metric on S2 . Let `0 ∈ (0, 1). Suppose that γ̃ and k are small in
+                                           the sense that2              X
+                                                                               kr−1/2+`0 (r∇)α (γ̃, rk)kL2 <                    (1.1)
+                                                                           |α|≤N
+                                           with N large,  > 0 small. Then there exists a Lorentzian metric g on
+                                               Ω = {(t, r, ω) ∈ [0, ∞) × (R, ∞) × S2 : r∗ − t > R + 1} ⊂ R4 = {(z 0 = t, z 1 , z 2 , z 3 )},
+                                           where r∗ = r + 2m log(r − 2m), with the following properties:
+                                               (1) g solves the Einstein vacuum equations Ric(g) = 0;
+
+                                              Date: February 28, 2023.
+                                              2010 Mathematics Subject Classification. Primary 35B40, Secondary 83C05, 35L05.
+                                              Key words and phrases. Nonlinear stability, gauge conditions, edge metrics.
+                                              1These are R − |k|2 + (tr k)2 = 0, δ k + d tr k = 0, with R the scalar curvature and δ the (negative)
+                                                            γ     γ     γ           γ         γ              γ                         γ
+                                           divergence. As shown by Choquet-Bruhat [CB52], the constraint equations are necessary and sufficient for
+                                           the existence of a short time solution of the initial value problem for the Einstein vacuum equations.
+                                              2This implies pointwise r −1−`0 decay of γ to γ , and pointwise r −2−`0 decay of k as r → ∞.
+                                                                                                m
+                                                                                               1
+2                                                   PETER HINTZ
+
+
+     (2) identifying Σ ∩ {r∗ > R + 1} with t−1 (0) ⊂ Ω, the induced metric and second
+         fundamental form of g at Σ are given by γ and k;
+     (3) g is in a modified  wave coordinate gauge relative to the Schwarzschild metric gm =
+         − 1 − 2m
+                    2
+                 r  dt +  γ m , see (1.5) and (1.3);
+     (4) g approaches the Schwarzschild metric in a quantitative manner,
+                                                   g = gm + r−1 h,
+          where all coefficients h(∂z i , ∂z j ) are uniformly bounded. More precisely, if L =
+          ∂t + ∂r∗ and L = ∂t − ∂r∗ denote outgoing and incoming null vector fields for the
+                       ¯
+          Schwarzschild metric, and Ω denotes an arbitrary vector field on S2 , then3
+                  |h(L, L)|, |h(L, r−1 Ω)|, | trg/ h|, |h(L, L)|, |h(L, Ω)| . r−`0 + ,  (1.2)
+                                                             ¯       ¯
+          while the trace-free part of the restriction of h to T S2 and the component h(L, L)
+                                                                                        ¯ ¯
+          have have smooth limits as r → ∞, |r∗ − t| . 1, with (r∗ − t)−`0 decay.
+
+  More generally, we prove a semiglobal existence theorem and the same asymptotics for
+the solution g of a quasilinear hyperbolic (gauge-fixed) version of the Einstein equations for
+general (i.e. not necessarily arising from an initial data set) suitably decaying and regular
+Cauchy data for h; see Corollary 3.36. Through a combination of the new gauge with
+constraint damping and a simple nonlinear iteration scheme, we are able to obtain these
+asymptotics in one fell swoop.
+
+
+                                     t − r∗                                     I+
+                                                                                       t/r∗
+                                         I+                                Ω
+                                    Ω                                             I0
+                                              i0
+                      Σ      R0                                 Σ
+
+          Figure 1.1. Illustration of Theorem 1.1, on the left in a Penrose-
+          diagrammatic fashion, and on the right in the blow-up of the Penrose dia-
+          gram at spacelike infinity i0 .
+
+   We recall that Christodoulou–Klainerman [CK93] gave the first proof of the nonlinear
+stability of Minkowski space, with initial data given on all of R3 (requiring stronger de-
+cay `0 > 21 but less regularity); the evolving spacetime metric is geodesically complete.
+Klainerman–Nicolò [KN03] gave a new proof of the stability of the exterior region (as in
+Theorem 1.1) using a double null foliation; see [She22] for improvements. Earlier work
+by Friedrich [Fri86] established the global nonlinear stability for special initial data (γ, k)
+which are equal to (γm , 0) outside a compact set; the existence of such data was proved
+by Corvino [Cor00, CD03]. Bieri [BZ09] lowered the decay assumptions to `0 > − 12 and
+required only N = 3 derivatives on the initial data. (There is a vast literature on extensions
+and variants of the nonlinear stability problem on asymptotically flat spacetimes, including
+[Wan10, LM15, BC16, Chr17, Tay17, LT20, FJS21, KS21a, DHR19, ABBM19, HHV21,
+IP22, DHRT21, KS21b, Wan22].)
+    3In the main body of the text, we will use a more convenient notation for metric coefficients, with h(L, L),
+h(L, L), h(L, r−1 Ω) denoted h00 , h11 , h0ā etc; see Lemma 3.23.
+  ¯ ¯
+                                     EXTERIOR STABILITY                                         3
+
+
+   Closely related to the present work is the global stability proof by Lindblad–Rodnianski
+[LR05, LR10] in the standard wave coordinate gauge g z µ = 0; due to logarithmic di-
+vergences arising in simplistic formal nonlinear iteration arguments (see [LR10, §1] and
+also (1.7) below), this gauge condition was considered unsuitable for a proof of global
+stability until Lindblad–Rodnianski [LR03] discovered that the Einstein equations in wave
+coordinates satisfy a weak null condition at null infinity I + . Lindblad [Lin17] subsequently
+proved sharp decay at I + by using vector field multipliers and commutators adapted to the
+large scale Schwarzschild geometry (rather than the Minkowski geometry as in [LR10]). In
+the wave coordinate gauge, only the first three components in (1.2) have the stated decay,
+while all other components of h have leading order terms at I + , with the exception of
+h(L, L) which blows up logarithmically as r → ∞. This result was extended by the author
+   ¯ ¯
+and Vasy in [HV20] where it was shown that the geodesically complete spacetime metric g,
+evolving from initial data close to the trivial data, is polyhomogeneous on a compactifica-
+tion of R4 to a manifold with corners; this result utilizes a wave map gauge relative to the
+Schwarzschild metric (discussed further below). Furthermore, in this gauge, [HV20] clari-
+fied the nature of the logarithmically divergent leading order term of h(L, L) by relating its
+                                                                           ¯ ¯
+average over spherical sections of null infinity to the Bondi mass [BvdBM62, Chr91]. In a
+different direction, Keir [Kei18], focusing on the analysis of weak null conditions, proved the
+global well-posedness of the Einstein equations in harmonic coordinates (in the standard
+formulation, i.e. without constraint damping) for general small Cauchy data.
+   By contrast, in the novel gauge introduced here, h(L, L) remains bounded, the spherical
+                                                      ¯ ¯
+averages of its limit at I + being related to the Bondi mass; and the trace-free spherical
+part of h directly encodes the Bondi news function and outgoing energy flux, as indicated
+in Remark 3.38 (following [HV20, §8]). All other metric components have faster decay; in
+this sense, our gauge suppresses all ‘non-physical’ degrees of freedom to leading order at
+null infinity. We discuss this in §1.1.
+  In addition to this improved decay, our analysis takes full advantage of notions from
+geometric singular analysis, concretely the notions of b- and edge-metrics and -operators
+going back to Melrose [Mel93] and Mazzeo [Maz91]; see §1.2.
+
+1.1. Constraint damping and novel gauge. A natural generalized wave coordinate
+gauge or generalized harmonic gauge for a spacetime metric g which is a perturbation
+of gm is the wave map gauge relative to gm : this requires the identity map (Ω, g) → (Ω, gm )
+to be a wave map. One can solve the Einstein vacuum equations in this gauge by solving
+the quasilinear wave equation
+  Ric(g) − δg∗ Υ(g; gm ) = 0,    Υ(g; gm )κ := g µν (Γ(g)κµν − Γ(gm )κµν ) (gauge 1-form), (1.3)
+for g; here, (δg∗ Υ)µν = 21 (Υµ;ν + Υν;µ ) is the symmetric gradient. Constraint damping
+amounts to modifying δg∗ by zeroth order terms; it was introduced in [GCHMG05, BFHR99]
+and used to by Pretorius [Pre05] as a device in numerical evolution schemes to ensure that
+violations of the gauge condition are damped. It also played a key role in the recent proofs of
+black hole stability in cosmological spacetimes [HV18, Hin18]: when solving linearizations
+of equation (1.3) (with nontrivial right hand side) in a Nash–Moser iteration scheme, con-
+straint damping ensures improved decay of Υ(g; gm ) throughout the iteration. Concretely,
+we modify (δg∗ Υ)µν in (1.3) by a zeroth order term not involving derivatives of g to
+      ∗                                  C                    C
+    (δg,E           1                                              κ
+          C Υ)µν := 2 (Υµ;ν + Υν;µ ) + 2γ (cµ Υν + cν Υµ ) − γ Υκ c gµν ,    E C = (c, γ C ),
+4                                        PETER HINTZ
+
+
+where we take c = r−1 dt and γ C > 0. (This is similar to the definition of δ̃ ∗ in [HV20,
+§3.3].) Usage of δg,E
+                  ∗                 ∗
+                      C instead of δg in the modified gauge-fixed Einstein vacuum equations
+
+                                           ∗
+                                 Ric(g) − δg,E C Υ(g; gm ) = 0                           (1.4)
+does not change the gauge in which one solves Ric(g) = 0. However, it ensures, for general
+Cauchy data which may violate the constraint equations, that Υ satisfies a modified (here:
+damped ) wave equation δg Gg δg,E∗
+                                    C Υ(g; gm ) = 0 by virtue of the second Bianchi identity.
+                  1
+(Here, Gg = 1 − 2 g trg is the trace reversal operator, and δg is the negative divergence.) On
+Minkowski space and with general Cauchy data, this ensures that Υ(g; gm ) decays faster
+than r−1 at null infinity, which concretely means that certain metric components—4 in
+number, matching the number of components of the 1-form Υ(g; gm )—of r−1 h = g − gm (in
+fact the first three in (1.2), with Ω accounting for 2 components) similarly have stronger
+decay; notably, the component h(L, L) controls the deviation of outgoing light cones for
+the metric g from the Schwarzschildean ones. This improved decay and the resulting fixing
+of the geometry near null infinity allowed for an application of a global nonlinear iteration
+scheme for solving (1.4) in [HV20].
+    The new gauge we introduce here is a modification of Υ(g; gm ) by a zeroth order term,
+                       ΥE Υ (g; gm )µ := Υ(g; gm )µ − 2γ Υ cν (g − gm )µν ;              (1.5)
+we again use c = r−1 dt, and γ Υ < 0. (See Definitions 2.2 and 3.27, and Remark 2.3 for the
+duality of gauge modifications and constraint damping.) The gauge-fixed Einstein vacuum
+equations we shall solve in the proof of Theorem 1.1 are then
+                                         ∗
+                               Ric(g) − δg,E C ΥE Υ (g; gm ) = 0.                        (1.6)
+The coefficients of r−1 h = g − gm which have improved decay by virtue of ΥE Υ (g; gm ) = 0
+(or strong decay of ΥE Υ (g; gm ) at I + due to constraint damping) are the same as in the
+formulation (1.4). On the other hand, upon combining the new gauge with the ungauged
+Einstein operator, 2 further components of h (the final two in (1.2)) have improved decay,
+and furthermore h(L, L) does not diverge logarithmically anymore; see §3.6. We alert
+                     ¯ ¯
+the reader to Appendix A where gauge changes and constraint damping of this sort are
+discussed in the context of the Maxwell equations; there, we also give a more conceptual
+explanation for why the gauge modification has the advertised effect.
+   We substantiate this discussion schematically in terms of the often used model for cou-
+plings and semilinear interactions for the Einstein vacuum equations in harmonic gauge,
+                       g φ1 = (∂t2 − ∂x2 )φ1 = 0,      g φ2 = (∂t φ1 )2 ,
+with g the Minkowski metric (see [LR10, §1]). Here,
+    (1) φ1 encodes gravitational radiation escaping to null infinity and corresponds to the
+        trace-free spherical part of metric perturbations r−1 h above;
+    (2) φ2 ∼ h(L, L) encodes the Bondi mass.
+                ¯ ¯
+The O(r−1 ) decay of φ1 creates O(r−2 ) forcing for φ2 , leading to the logarithmic divergence
+of φ2 = O(r−1 log r) at I + . We supplement this by two more equations,
+                g φ1 = 0,     g φ2 = (∂t φ1 )2 ,     g φ3 = 0,       g φ4 = 0,       (1.7)
+where we ignore couplings at sub-leading order at I + . Here,
+                                    EXTERIOR STABILITY                                       5
+
+
+   (3) φ3 models the 4 metric coefficients whose leading order behavior at I + is con-
+       strained by the wave coordinate condition, as discussed after (1.4);
+   (4) φ4 models the remaining 3 metric coefficients which are affected only once one
+       combines the new gauge with the ungauged Einstein equations, and which do not
+       encode any leading order physical degrees of freedom at I + .
+  Constraint damping turns the equation for φ3 into a damped wave equation of the sort
+                                   (g + 2γ C r−1 ∂t )φ3 = 0;
+                              C
+this leads to φ3 = O(r−1−γ ) decay at null infinity. Since a main effect of constraint
+damping is of quasilinear nature (namely, it fixes the geometry near null infinity), a more
+precise model than (1.7) replaces all occurrences of g by “g + φ3 ”; this makes apparent the
+advantage of ensuring better decay for φ3 .
+  The improvement afforded by the gauge change leads to the schematic model
+                           g+φ3 φ1 = 0,      (g+φ3 − 2γ Υ r−1 ∂t )φ2 = (∂t φ1 )2 ,
+                                                                                         (1.8)
+             (g+φ3 + 2γ C r−1 ∂t )φ3 = 0,    (g+φ3 − 2γ Υ r−1 ∂t )φ4 = 0.
+Thus, φ3 and φ4 have better-than-r−1 decay at I + , and the O(r−2 ) forcing term for φ2 is no
+longer borderline, and hence φ2 = O(r−1 ). This leaves φ1 , φ2 as the only components with
+nontrivial radiation fields; the other components (φ3 and φ4 ) decay faster. The relationship
+between the model (1.8) and the gauge-fixed Einstein equations is further discussed at the
+end of §2, after Definition 3.20, and after the statement of Corollary 3.31.
+
+1.2. Energy estimates and edge-b-metrics. Our analysis here is based on energy esti-
+mates. The rough ‘background’ estimate uses the vector field multiplier
+                    r 2αI
+                                (r∗ − t)2α0 rL + (r∗ − t)∂t ,
+                                                           
+              W =                                               L = ∂t + ∂r∗ ,
+                     r∗ − t
+for suitable weights α0 , αI ∈ R; this is stronger than ∂t and weaker than the conformal
+Morawetz vector field, while still being compatible with the types of metric perturbations
+one encounters in the stability problem. Concretely, usage of W allows one to control the
+derivatives of the metric perturbation along
+   r(∂t + ∂r∗ ), (r∗ − t)(∂t − ∂r∗ ) (weighted approx. outgoing/incoming derivative),
+          r − t 1/2
+            ∗                                                                           (1.9)
+                      Ω (spherical vector fields with r−1/2 decay at null infinity),
+              r
+in a weighted spacetime L2 -space. (One can replace the incoming null vector field by the
+scaling vector field t∂t + r∗ ∂r∗ .) Higher regularity is proved by commuting stronger vector
+fields (see Remark 3.9) through the equation; a minor simplification is that due to our
+strong background estimate we can relax the requirements on these commutator vector
+fields, cf. Lemma 3.16. By contrast, in [LR10], the background estimate is weaker than the
+edge-b-estimate, and thus the commutator vector fields need to be chosen more carefully,
+much as in [Kla86].
+   Besides proving the improved asymptotics in the new gauge, a secondary goal of this
+paper is to contribute to the development of the global analytic point of view for nonelliptic
+PDE using techniques from geometric singular analysis. Concretely, as discussed in detail
+in §3.2, the Schwarzschild metric is a weighted edge-metric (with Lorentzian signature) at
+6                                             PETER HINTZ
+
+
+null infinity in the sense of Mazzeo [Maz91]; see Corollary 3.14. Indeed, pulling back gm to
+the interior of
+                      Rt∗ × [0, ∞)xI × S2 ,   t∗ = t − r∗ , xI = r−1/2 ,              (1.10)
+with xI−1 (0) being (the interior of) null infinity, one computes
+                                    dxI        dxa dxb
+                   xI2 gm = 4 dt∗       + g/ab         + [terms with more decay]
+                                     xI        xI xI
+                                                                                        a
+where x2 , x3 are local coordinates on S2 . Dual to the 1-forms dt∗ , dx   I   dx
+                                                                          xI , xI appearing here
+are the vector fields ∂t∗ , xI ∂xI , xI ∂xa , which are precisely those smooth vector fields on the
+manifold (1.10) which are tangent to the fibers of the fibration (t∗ , ω) 7→ ω of the boundary
+xI−1 (0); and linear combinations of these vector fields are precisely those listed in (1.9). The
+compactification of the domain Ω in Theorem 1.1, as shown on the right in Figure 1.1, has a
+second boundary hypersurface I 0 where gm is a weighted b-metric [Mel93]; globally, gm is a
+weighted edge-b-metric, or eb-metric for short. This observation is key for the streamlining
+of the functional analytic setup in the present paper as compared to [HV20].4
+   The metric perturbations arising in Theorem 1.1 are lower order perturbations of gm as
+symmetric edge-b-2-tensors; see Lemma 3.23. Thus, regularity with respect to the vector
+fields (1.9) is a very natural notion. Unlike in Riemannian geometry, there are typically
+many different types of rescaled vector bundles and boundary fibration structures with
+respect to which a given Lorentzian metric is nondegenerate down to boundaries at infinity,
+such as xI−1 (0) in (1.10). And indeed, while the edge-b point of view is convenient for
+the purpose of proving estimates, controlling the geometry of metric perturbations is more
+conveniently done in terms of the standard vector fields ∂z µ on R4 or linear combinations
+thereof as used in (1.2) and discussed in detail around Definition 3.10; cf. the significance of
+h(L, L) for controlling outgoing light cones. Since the Einstein equations are quasilinear, it
+is important to understand the relationship between the two points of view (Lemma 3.13).
+
+1.3. Structure of the paper. In §2, we present calculations for the linearized gauge-
+fixed Einstein vacuum equations on Minkowski space, with constraint damping and the
+(linearization of the) novel gauge, which lend support to the claims made in §1.1. In §3,
+we prove Theorem 1.1. We first introduce edge-b-structures in §3.1; the partial compact-
+ification of the spacetime on which we shall work and a basic edge-b-energy estimate are
+presented in §3.2. The stability proof starts in §3.3 where we define the class of metric
+perturbations arising in the stability problem in our new gauge. In §3.4, we define the
+modified gauge-fixed Einstein operator and describe its structure as an edge-b-differential
+operator. This is used in §3.5 to prove (tame) energy estimates and in §3.6 to obtain sharp
+decay for metric perturbations using a Nash–Moser iteration. Appendix A illustrates the
+choice of gauge and constraint damping in the simpler setting of the Maxwell equations.
+
+Acknowledgments. The author is grateful for support from NSF grant DMS-1955614.
+This material is based upon work supported by the NSF under grant No. DMS-1440140
+while the author was in residence at MSRI during the Fall 2019 semester. Part of this work
+was conducted during the period the author held Clay and Sloan Research Fellowships.
+   4The companion paper [HV23], joint with Vasy, goes significantly further by giving a (microlocal) linear
+analysis of a large class of tensorial wave type equations; we refer to its introduction for a more detailed
+discussion of edge-b-analysis near null infinity. The present paper only uses physical space techniques.
+                                          EXTERIOR STABILITY                                                  7
+
+
+                   2. Motivation; calculations on Minkowski space
+
+  Fix a background metric g 0 . Then the operator
+                  P (g) = Ric(g) − δg∗ Υ(g; g 0 ),           Υ(g; g 0 ) = g(g 0 )−1 δg Gg g 0 ,           (2.1)
+is a quasilinear wave operator when g is a Lorentzian metric; that is, its linearization is
+principally scalar, and its principal part is equal to 21 g (see below).
+Lemma 2.1 (Linearizations). The linearization of the Ricci tensor is
+ Dg Ric = 12 g −δg∗ δg Gg +Rg ,      (Rg u)µν = Rκ µν λ uκλ + 21 (Ric(g)µ κ uκν +Ric(g)κ ν uµκ ), (2.2)
+where R is the Riemann curvature tensor of g, and g = − trg ∇2 . Moreover,
+  Υ(g; g 0 )µ = gµν g κλ (Γ(g)νκλ − Γ(g 0 )νκλ ),
+  Dg Υ(−; g 0 ) = −δg Gg − Cg + Yg ,                                                                      (2.3)
+       Cg (u)κ = gκλ Cµν
+                      λ µν
+                         u ,          λ
+                                     Cµν = Γ(g)λµν − Γ(g 0 )λµν ,           Yg (u)κ = Υ(g; g 0 )λ uκλ .
+
+Proof. See [GL91], [HV20, §3.3].                                                                             
+
+  In the linearization of P around g = g 0 , given by Dg P = Dg Ric + δg∗ δg Gg , we now
+generalize δg∗ , resp. δg , for the purpose of (linearized) constraint damping, resp. gauge
+change, as follows:
+Definition 2.2 (Modifications). Let E C = (cC , γ C ), where cC is a 1-form on spacetime, and
+γ C ∈ R. The modified symmetric gradient is then defined as
+                         ∗         ∗     C
+                                           2cC ⊗s (−) − gιg−1 (cC ) .
+                                                                   
+                        δg,E C := δg + γ                                                (2.4)
+For a pair E Υ = (cΥ , γ Υ ), we define the modified divergence by
+                                     ∗      ∗         Υ
+                                                        2ιg−1 (cΥ ) − cΥ trg .
+                                                                            
+                          δg,E Υ = (δg,E Υ ) = δg + γ                                                     (2.5)
+Finally, the linearized modified gauge-fixed Einstein operator is
+                                  0                       ∗
+                                 Pg,E C ,E Υ := Dg Ric + δg,E C δg,E Υ Gg .                               (2.6)
+
+  Consider now the Minkowski metric
+                      g := −dx0 dx1 + r2 g/,  x0 = t + r, x1 = t − r.                        (2.7)
+                      ¯
+                                                                   0
+In this section, we study the asymptotic behavior of solutions of Pg,E           −1 u) = 0 at null
+                                                                       C ,E Υ (r
+                                                                                   ¯
+infinity I + , i.e. for bounded x1 when x0 → ∞. In this region, we fix
+                        cC = cΥ = r−1 dt,           γ C ∈ (0, 1),      γ Υ ∈ (−1, 0).                     (2.8)
+We work with the bundle splittings
+                  T ∗ R4 = hdx0 i ⊕ hdx1 i ⊕ rT ∗ S2 ,
+               S 2 T ∗ R4 = h(dx0 )2 i ⊕ h2dx0 dx1 i ⊕ (2dx0 ⊗s rT ∗ S2 )                                 (2.9)
+                                  ⊕ h(dx1 )2 i ⊕ (2dx1 ⊗s rT ∗ S2 ) ⊕ hr2 g/i ⊕ r2 ker tr
+                                                                                       /.
+Thus, we rescale the spherical part of the cotangent bundle, recording e.g. the covector
+ω0 dx0 + ω1 dx1 + rω      / ∈ T ∗ S2 as (ω0 , ω1 , ω
+                   / with ω                        / ). We shall only record the ‘main’ terms of
+                           0                    ∗               ∗
+                         2Pg,E C ,E Υ = g + 2(δg,E C δg,E Υ − δg δg )Gg + 2Rg
+                            ¯              ¯        ¯    ¯            ¯ ¯    ¯         ¯
+8                                             PETER HINTZ
+
+
+and drop all ‘error’ terms (writing ‘≡’ for an equality up to error terms). Concretely, we
+assign the weights 1, −1, 0, 0 to r, ∂0 , ∂1 , V(S2 ) (thus regarding r∂0 ∼ r(∂t +∂r ) ∂1 ∼ ∂t −∂r ,
+V(S2 ) as unweighted vector fields), and only record terms of total weight ≤ 0. In the proof
+of Proposition 3.29, we shall find r2 g r−1 ≡ 4∂1 r∂0 and expressions for δg , δg∗ , and Gg (the
+                                          ¯                             ∗      ∗¯ ¯           ¯
+first terms in (3.39), (3.42), and (3.40), respectively), and for δg,E    C − δg , resp. δg,E Υ − δg
+                                                                          ¯           ¯   ¯       ¯
+(the first terms in (3.36), resp. (3.43)). They give
+                                         0            −1
+                     Lg,E C ,E Υ := 2r2 Pg,E C ,E Υ r    ≡ 2∂1 (2r∂0 + AE C ,E Υ ),           (2.10)
+                       ¯                  ¯
+where the endomorphism AE C ,E Υ of S 2 T ∗ R4 is given by
+                              C                                    
+                               2γ       0         0      0   0 0 0
+                             −γ Υ −γ Υ           0      0   0 0 0
+                                                   C
+                                                                   
+                              0        0        γ       0   0 0 0
+                                                                 C 0
+                                                                   
+                 AE C ,E Υ =   0   −2γ    Υ      0    −2γ Υ 0 γ                              (2.11)
+                                                                   
+                              0
+                                       0 γ C − γ Υ 0 −γ Υ 0 0     
+                              2γ C     0         0      0   0 γ C 0
+                                0       0         0      0   0 0 0
+
+  Passing to ρI = (x0 )−1 (which, in the region of bounded x1 = t − r, vanishes at future
+null infinity I + ), we note that 2r = x0 − x1 = ρI−1 (1 − ρI x1 ) and ∂0 = −ρI2 ∂ρI ; thus,
+                               0            −1
+                           r2 Pg,E C ,E Υ r    ≡ −2∂1 (ρI ∂ρI − AE C ,E Υ ).
+                               ¯
+By standard regular-singular ODE analysis (and as previously shown rigorously in [HV20,
+§3.3]), we can read off the decay at I + of a metric perturbation u solving
+                                               0
+                                              Pg,E C ,E Υ u = 0                               (2.12)
+                                               ¯
+from the spectral decomposition of AE C ,E Υ .
+Remark 2.3 (Duality of constraint damping and gauge change). By (2.2), the adjoint of
+Dg Ric is (Dg Ric)∗ = Gg ◦ Dg Ric ◦ Gg (i.e. Gg ◦ Dg Ric is formally self-adjoint); thus,
+                                        0           ∗      0
+                                   Gg (Pg,E C ,E Υ ) Gg = Pg,E Υ ,E C ,                       (2.13)
+
+demonstrating a duality between constraint damping and gauge changes. Equation (2.13)
+also implies Gg A∗E C ,E Υ Gg = −AE Υ ,E C . Since we would like as many eigenvalues as possible
+                ¯           ¯
+of AE C ,E Υ to be positive, this suggests taking γ C and γ Υ to have opposite signs. In view
+of (2.13), this forces the endomorphism AE Υ ,E C corresponding to (Pg,E 0          ∗
+                                                                            C ,E Υ ) to have many
+
+negative eigenvalues. See Appendix A for a discussion of this point in a simpler context.
+
+    To study AE C ,E Υ , we introduce the bundle projections (respecting the splitting (2.9))
+
+                      π C : S 2 T ∗ R4 → h(dx0 )2 i ⊕ (2dx0 ⊗s rT ∗ S2 ) ⊕ hr2 g/i,
+                     π Υ : S 2 T ∗ R4 → h2dx0 dx1 i ⊕ (2dx1 ⊗s rT ∗ S2 ),
+                                                                                              (2.14)
+                      / 0 : S 2 T ∗ R4 → r2 ker tr,
+                      π                         /
+                     π11 : S 2 T ∗ R4 → h(dx1 )2 i.
+                                       EXTERIOR STABILITY                                           9
+
+
+Then π C AE C ,E Υ (1 − π C ) = 0; in the splitting ran π C ⊕ ran(1 − π C ), the top left block of
+AE C ,E Υ (capturing rows and columns 1, 3, 6) is then
+                                                      C         
+                                                      2γ   0 0
+                                 π C AE C ,E Υ π C =  0 γ C 0                            (2.15a)
+                                                      2γ C 0 γ C
+Thus, π C u is expected to have components of size O(ρI1+λ ) at I + , where λ = γ C , 2γ C .
+Next, the bottom right block (capturing rows 2, 4, 5, 7) is
+                                                     −γ Υ
+                                                                      
+                                                           0     0   0
+                                                   −2γ Υ −2γ Υ  0   0
+                  (1 − π C )AE C ,E Υ (1 − π C ) =                Υ
+                                                                       ,       (2.15b)
+                                                    0     0    −γ   0
+                                                      0    0     0   0
+with eigenvalues −γ Υ , −2γ Υ , and 0. It is thus natural to further split off the trace-free
+spherical part (the final row) using π/ 0 , with π             / 0 = 0. In §3.4, we will see that
+                                                 / 0 AE C ,E Υ π
+when solving the nonlinear Einstein equations via an iteration scheme, the π      / 0 part will be
+a source term for the (1, 1) component in the subsequent iteration step; this is why we
+further split the bundle ran(π Υ + π11 ) into the ranges of π Υ (rows 2 and 5 of AE C ,E Υ ), π11
+(row 4).
+   Altogether then, the solution u of (2.12) can be analyzed step by step for bounded t − r
+as follows (we omit error terms throughout):
+                                                                                           C
+    (1) π C u satisfies a decoupled equation (to leading order), thus π C u = O(ρI1+γ ).
+    (2) π Υ u satisfies an equation with source terms given by π C u. Choosing our parameters
+                                                             Υ
+        so that −γ Υ < γ C , we then have πΥ u = O(ρI1−γ ).
+        / 0 u has a radiation field, i.e. a leading order term of size O(ρI ) = O(r−1 ), and has
+    (3) π
+                                          Υ
+        lower order terms of size ρI1−γ from coupling to the remaining metric components.
+    (4) π11 u has the same decay as π Υ u.
+   These improved decay rates (compared to the O(ρI ) decay of typical scalar waves on
+Minkowski space) will persist for the nonlinear gauge-fixed Einstein vacuum equations,
+except for the decay of π11 u (which is replaced by a O(ρI )-leading order term), as al-
+ready indicated before. In terms of our model (1.8), π      / 0 u, π11 u, π C u, π Υ u thus correspond
+to φ1 , φ2 , φ3 , φ4 , respectively. Leaving the model (1.8) behind, one can simplify the above
+scheme by solving at once for (π C + π Υ )u, which in itself satisfies a decoupled equation
+leading to improved decay. This is the path we will take in §3.6.
+
+                                    3. Nonlinear stability
+
+3.1. Differential operators and function spaces. Consider an n-dimensional manifold
+M with corners which has exactly two embedded boundary hypersurfaces H0 , H1 . Assume
+furthermore that H1 is equipped with a fibration φ : H1 → Y with typical fiber F .
+Definition 3.1 (b- and edge-b-vector fields).       (1) The Lie algebra Vb (M ) ⊂ V(M ) of
+       b-vector fields [Mel93] consists of all smooth vector fields V ∈ V(M ) which are
+       tangent to H0 and H1 .
+   (2) The Lie algebra Ve,b (M ) ⊂ Vb (M ) of edge-b-vector fields consists of all b-vector
+       fields V ∈ Vb (M ) for which V |H1 ∈ Vb (H1 ) is tangent to the fibers of H1 → Y .
+10                                                       PETER HINTZ
+
+
+   On manifolds with a single embedded boundary hypersurface, edge vector fields were
+introduced by Mazzeo [Maz91]. See [AGR17] for iterated structures giving rise to general-
+izations of Ve,b (M ).
+  We discuss here only the case of interest for us: H0 and H1 have nonempty intersection,
+and a neighborhood of H0 ∩ H1 ⊂ M is diffeomorphic to
+                            [0, ∞)ρ0 × [0, ∞)ρ1 × Rn−2
+                                                   y   ,                      y = (y 2 , . . . , y n−1 ),                (3.1)
+where ρ0 , ρ1 are defining functions of H0 , H1 , respectively, and with the fibration of H1
+given by (ρ0 , y) 7→ y; thus, the fibers F are 1-dimensional. In this case, elements of Vb (M ),
+resp. Ve,b (M ) are linear combinations, with C ∞ (M ) coefficients, of
+        ρ0 ∂ρ0 , ρ1 ∂ρ1 , ∂y2 , . . . , ∂yn−1 ,         resp.            ρ0 ∂ρ0 , ρ1 ∂ρ1 , ρ1 ∂y2 , . . . , ρ1 ∂yn−1 .   (3.2)
+The b-tangent bundle and eb-tangent bundle
+                                           b                          e,b
+                                               T M → M,                     T M → M,
+are then the rank n vector bundles with local frames given by the respective sets of vector
+fields (3.2); over the interior M ◦ , these are naturally isomorphic to the standard tangent
+bundle. By continuous extension from M ◦ , one can thus regard smooth sections of b T M as
+vector fields on M , and in this sense, we have Vb (M ) = C ∞ (M ; b T M ), likewise Ve,b (M ) =
+C ∞ (M ; e,b T M ).5 The dual bundles b T ∗ M → M and e,b T ∗ M → M are called b-cotangent
+bundle and eb-cotangent bundle, respectively. Their smooth sections are linear combinations
+with C ∞ (M ) coefficients of
+                dρ0 dρ1                                                       dρ0 dρ1 dy 2        dy n−1
+                    ,    , dy 2 , . . . , dy n−1 ,               resp.            ,    ,    ,...,        .
+                 ρ0   ρ1                                                       ρ0   ρ1   ρ1         ρ1
+Definition 3.2 (b- and eb-differential operators). Let k ∈ N0 , α0 , α1 ∈ R.
+                               k,(α ,α )
+      (1) The space Diff b 0 1 (M ) = ρ−α     0
+                                                  0 −α1
+                                                   ρ1 Diff kb (M ) consists of all differential operators
+                                           −α     −α
+          P on M ◦ of the form P = ρ0 0 ρ1 1 P0 , where P0 ∈ Diff kb (M ) is a locally finite sum
+          of compositions of up to k b-vector fields.
+                           k,(α ,α )
+      (2) The space Diff e,b 0 1 (M ) = ρ−α     0
+                                                   0 −α1
+                                                    ρ1 Diff ke,b (M ) is defined analogously, with eb-
+          vector fields replacing b-vector fields.
+      (3) The space Diff m;ke,b;b (M ) consists of all locally finite sums of operators of the form
+          P P where P ∈ Diff m
+            [  ]          [                     ]       k
+                                    e,b (M ), P ∈ Diff b (M ).
+
+   Assume for the moment that M is compact. Fix a smooth positive b-density on M ; in
+local coordinates as above, this takes the form a(ρ0 , ρ1 , y)| dρ 0 dρ1
+                                                                ρ0 ρ1 dy| with a > 0 smooth.
+We then denote the L2 space on M by L2b (M ).
+Definition 3.3 (b- and eb-Sobolev spaces). Let k ∈ N0 , α0 , α1 ∈ R.
+      (1) The weighted b-Sobolev space
+                                               k,(α0 ,α1 )
+                                           Hb                (M ) = ρα0 0 ρα1 1 Hbk (M )
+           consists of all functions u of the form u = ρα0 0 ρα1 1 u0 with u0 ∈ L2b (M ) and P u0 ∈
+                                                                                            k,(α ,α )
+           L2b (M ) for all P ∈ Diff kb (M ). Equivalently, P u ∈ L2b (M ) for all P ∈ Diff b 0 1 (M ).
+     5The benefit of using b T M and e,b T M is that one can capture the precise behavior (regularity, bound-
+edness, decay) of vector fields at ∂M without the need for any irrelevant choices (e.g. metrics).
+                                          EXTERIOR STABILITY                                                       11
+
+                                                     k,(α ,α )
+   (2) The weighted eb-Sobolev space He,b 0 1 (M ) = ρα0 0 ρα1 1 He,b
+                                                                  k (M ) is defined analo-
+
+       gously, with Diff e,b replacing Diff b .6
+                                                   (m;k),(α ,α )                  (m;k)
+   (3) Let m ∈ N0 . The mixed eb-b-Sobolev space He,b;b 0 1 (M ) = ρα0 0 ρα1 1 He,b;b (M )
+                                                     m (M ) for all P ∈ Diff                      k,(α0 ,α1 )
+        consists of all functions u for which P u ∈ He,b                     b                                  (M ).
+        (Equivalently, P u ∈ L2b (M ) for all P ∈ ρ−α
+                                                   0
+                                                      0 −α1
+                                                       ρ1 Diff m;k
+                                                               e,b;b (M ).)
+
+  All these spaces can be given the structure of Hilbert
+                                                   P spaces;      for instance, we can equip
+ 1 (M ) with the squared norm kuk2
+He,b                                    =  kuk2 +     kV   uk2 , where {V } is a finite set of
+                                    H 1       L 2        i   L2            i
+                                             e,b           b              b
+edge-b-vector fields spanning Ve,b (M ) over C ∞ (M ). We also note the L∞ estimate
+                           s,(α ,α )                                 n
+                        Hb 0 1 (M ) ,→ ρα0 0 ρα1 1 L∞ (M ),    s> .                        (3.3)
+                                                                     2
+This follows from the standard Sobolev embedding after the change of variables z0 = log ρ0 ,
+z1 = log ρ1 , which transforms ρj ∂ρj into ∂zj and the b-density | dρ 0 dρ1
+                                                                    ρ0 ρ1 dy| into |dz0 dz1 dy|.
+  If M is a manifold with boundary and ρ ∈ C ∞ (M ) denotes a boundary defining function,
+then Hbk,α (M ) = ρα Hbk (M ) is defined completely analogously (with respect to a smooth
+b-density). In the setting of Definition 3.3, this allows us to define spaces such as Hbk,α (H1 ).
+   Lastly, if M is noncompact and equipped with a smooth positive b-density, the spaces
+  k
+Hb,loc (M ) consist of distributions which upon multiplication with elements of Cc∞ (M ) lie
+in L2b (M ) together with all their derivatives along all P ∈ Diff kb (M ); weighted spaces, eb-
+Sobolev spaces, and mixed edge-b;b-Sobolev spaces are defined analogously. If Ω b M is
+an open set with compact closure, then we define
+                                  k                     k
+                                 He,b (Ω) = {u|Ω : u ∈ He,b,loc (M )};
+it can be given the structure of a Hilbert space as before. We analogously define
+                                              (m;k),(α0 ,α1 )
+                                            He,b;b              (Ω).
+
+  Finally, we introduce the following general notation:
+Definition 3.4 (Operators with generalized coefficients). If F ⊂ D 0 (M ◦ ) is a linear sub-
+space of the space of distributions on M ◦ and D denotes a space of differential operators
+on M with smooth coefficients, thenPFD is the space of all operators C ∞ (M ◦ ) → D 0 (M ◦ )
+of locally finite linear combinations  ai Pi , where ai ∈ F and Pi ∈ D.
+                                                                              k,(α0 ,α1 )
+  Examples of interest in the present paper are spaces such as Hb                           Diff 2e,b (M ).
+
+3.2. Spacetime manifold; basic energy estimate.
+Definition 3.5 (Schwarzschild spacetime). Let m ∈ R. The Schwarzschild spacetime is
+                                                2m  2         2m −1 2
+     Rt × max(0, 2m), ∞ r × S2 ,                                          dr + r2 g/.
+                        
+                                     gm = − 1 −       dt + 1 −
+                                                  r               r
+The Regge–Wheeler tortoise coordinate r∗ and the null coordinates x0 , x1 are defined by
+                    r∗ := r + 2m log(r − 2m),             x0 = t + r∗ ,   x1 = t − r∗ .                         (3.4)
+  6We still use the b-density though, thus H 0,(0,0) (M ) = L2 (M ).
+                                              e,b                b
+12                                               PETER HINTZ
+
+
+Lemma 3.6 (Compactification of the far field of the Schwarzschild spacetime). Define
+                     1            r∗ − t          1/2
+            ρ0 :=        , ρI :=         , xI := ρI ,    ρ := ρ0 ρI = r−1 .        (3.5)
+                  r∗ − t             r
+                       q
+                          3 √1
+                                                        p
+  (1) Put x̄I := min      2 , 8m when m > 0 and x̄I :=     3/2 when m ≤ 0. Then the
+          map (ρ0 , xI , ω) → (t, r∗ , ω) with domain M ◦ = (0, 2)ρ0 × (0, x̄I )xI × S2 , where
+                                      M := [0, 2)ρ0 × [0, x̄I )xI × S2 ,                                     (3.6)
+          is a diffeomorphism onto its image.
+      (2) Denoting the pullback of gm to M by gm still, the hypersurface xI−1 (c) ⊂ M is
+          spacelike for all c ∈ (0, x̄I ), and the hypersurface ρ−1
+                                                                 0 (c) is lightlike for all c ∈ (0, 1).
+
+Proof. We have r = ρ−1      −1       −1 −2       1 −2
+                       0 ρI = ρ0 xI > 2 xI > 4m, hence r∗ = r + 2m log(r − 2m) is
+well-defined, and we then have t = r∗ − ρ−1     0 . This proves the first part. For the second
+part, we record that in the coordinates (3.4), the Schwarzschild metric reads
+                 2m  0 1                     −1
+                                                               2m −1
+    gm = − 1 −        dx dx + r2 g/,         gm    = −4 1 −             ∂0 ⊗s ∂1 + r−2 g/−1 . (3.7)
+                   r                                             r
+Thus, ρ−2                            1
+        0 dρ0 = −d(r∗ − t) = dx is null indeed. Furthermore,
+                              x1                x1                 x1      2m 
+               r dρI = −r d          = −dx1 + dr = −dx1 +                 1−       dr∗
+                               r                  r                   r        r
+                       x1       2m  0              x1       2m  1
+                     =       1−        dx − 1 +            1−         dx ,
+                        2r         r                  2r         r
+the inner product of which with itself is
+                       −1                     2x1        x1      2m 
+                     gm   (r dρI , r dρI ) =         1+        1−          < 0.               (3.8)
+                                               r          2r        r
+            1                                                                          1
+Indeed, xr = −xI2 < 0; and the second factor is positive, too, since | x2r | = 12 xI2 < 43 < 1. 
+
+   The upper bound ρ0 < 2 can be increased arbitrarily; choosing a larger upper merely
+places a stronger restriction on x̄I .7
+Definition 3.7 (Ideal boundaries). The boundary hypersurfaces of the spacetime manifold
+M defined by (3.6) are denoted I 0 := ρ−1
+                                        0 (0) (blown-up spacelike infinity) and I
+                                                                                  + := x−1 (0)
+                                                                                        I
+(null infinity). Moreover, I + is fibered by the projection I + = [0, ∞)ρ0 × S2 → S2 .
+
+   In the context of Definition 3.1, the boundary hypersurfaces of M are H0 := I 0 and
+                                                       1/2
+H1 := I + , with defining functions ρ0 and ρ1 := xI = ρI , respectively. Thus, the space
+Ve,b (M ) is spanned over C ∞ (M ) by
+                                                                                 1/2
+                           ρ0 ∂ρ0 ,      xI ∂xI = 2ρI ∂ρI ,           xI Ω = ρI Ω,                           (3.9)
+where Ω ranges over all vector fields on S2 . (These are, roughly, the spacetime scaling
+vector field, the weighted outgoing null vector field, and weighted spherical vector field.)
+     7The bound x̄
+                       p                                                 √
+                 I ≤     3/2 can be relaxed to any number less than 2—this still ensures that M is disjoint
+from a neighborhood of past null infinity in the blow-up of the Penrose diagram of the Schwarzschild
+                                                                                                 −1
+spacetime at spacelike infinity i0 (see Figure 1.1); indeed, in t, r coordinates, the level set xI  (c) is O(log r)-
+                   2
+close to t = (1 − c )r..
+                                              EXTERIOR STABILITY                                         13
+
+
+Remark 3.8 (Comparison of function spaces). The Sobolev space HI       1 of [HV20, Defini-
+                          1
+tion 4.1] is the same as He,b (M ) (upon restricting to functions with compact support in
+                                1,k                     (1,k)
+M ) in view of (3.9); moreover HI ,b = He,b;b (M ). Moreover, in the notation of [HV20], if
+              1/2
+we adjoin ρI = xI to the smooth structure of the spacetime manifold M there, smooth
+sections of the bundle S 2 β T M + ρI S 2 b T M in [HV20, Equation (4.17)] are the same as
+smooth sections of S 2 e,b T M for the manifold M in (3.6).
+
+  For later use, we compute
+                 1                  1            2m 
+  ∂0 ≡ ∂x0 = (∂t + ∂r∗ ) = − ρ0 ρI2 1 −                 ∂ρI ∈ ρ0 ρI Ve,b (M ),
+                 2                  2              r                                          (3.10)
+                 1                                  1         2m          
+  ∂1 ≡ ∂x1 = (∂t − ∂r∗ ) = ρ0 ρ0 ∂ρ0 − 1 − ρI 1 −                      ρI ∂ρI ∈ ρ0 Ve,b (M ),
+                 2                                    2           r
+                 1         1       2m 
+        ∂0 r = ∂r∗ r =        1−         = −∂1 r.                                             (3.11)
+                 2         2         r
+Remark 3.9 (b-regularity). From (3.10), we also obtain
+                                  2m −1
+              ρI ∂ρI = −r 1 −              (∂t + ∂r∗ ),      ρ0 ∂ρ0 = (r∗ − t)∂t + ρI ∂ρI .
+                                    r
+Membership in Hbk (M ) is thus equivalent to the condition that up to k derivatives along
+r(∂t + ∂r∗ ), (r∗ − t)(∂t − ∂r∗ ), V(S2 ) lie in L2b (M ). (These vector fields were already used by
+Lindblad [Lin17] and in [HV20].) Thus, unlike in (1.9), the spherical vector fields do not
+have a decaying weight at I + anymore.
+Definition 3.10 (Rescaled vector bundle). The vector bundle8 Te∗ M → M is defined by
+                            Te∗ M := hdx0 i ⊕ hdx1 i ⊕ T ∗ S2 .
+                                      ∗ M ∼ T ∗ M by identifying a section (ω , ω , ω ) of
+Over the interior M ◦ , we identify TeM ◦  = M◦                              0   1 /
+  ∗                         0
+T M with the 1-form ω0 dx + ω1 dx + rω1         ◦
+e                                         / on M .
+
+  Likewise, we identify sections of S 2 Te∗ M with symmetric 2-tensors over M ◦ . In order to
+make the scaling of spherical tensors apparent, we thus write the bundle splittings as
+               Te∗ M = hdx0 i ⊕ hdx1 i ⊕ rT ∗ S2 ,
+                 S 2 Te∗ M = h(dx0 )2 i ⊕ h2dx0 dx1 i ⊕ (2dx0 ⊗s rT ∗ S2 )                           (3.12)
+                                    ⊕ h(dx1 )2 i ⊕ (2dx1 ⊗s rT ∗ S2 ) ⊕ hr2 g/i ⊕ r2 ker tr,
+                                                                                         /
+by direct analogy with (2.9). Choosing local coordinates x2 , x3 on S2 , a smooth section
+ω ∈ C ∞ (M ; Te∗ M ) is thus a linear combination ω = ω0 dx0 + ω1 dx1 + 3a=2 ωā r dxa ,
+                                                                                   P
+ω0 , ω1 , ω2̄ , ω3̄ ∈ C ∞ (M ). More generally, we use the following index notation:
+Definition 3.11 (Weights of spherical indices). For µ1 , . . . , µp ∈ {0, 1, 2, 3}, set
+                                           
+                   s(µ1 , . . . , µp ) := # i ∈ {1, . . . , p} : µi ∈ {2, 3} .
+With x2 , x3 denoting coordinates on S2 , and for a tensor T on M ◦ of type (p, q), we set
+                                   ν̄ ...ν̄                                       ν ...ν
+                                 Tµ̄11...µ̄qp := rs(ν1 ,...,νq )−s(µ1 ,...,µp ) Tµ11...µqp .
+   8This is equal to pullback of the scattering cotangent bundle on a suitable radial compactification of R4
+to the blow-up of the future light cone at infinity, denoted β ∗ S 2 sc T ∗ R4 in [HV20].
+14                                                PETER HINTZ
+
+
+We shall henceforth denote indices in {0, 1, 2, 3} by Greek letters µ, ν, κ, . . ., and spherical
+indices in {2, 3} by Roman letters a, b, c, . . ..
+
+     Returning to metrics on M , we have, directly from the definitions (3.7) and (3.12):
+Lemma 3.12 (Uniform behavior of gm ). We have gm ∈ C ∞ (M ; S 2 Te∗ M ), and gm is a
+nondegenerate section with Lorentzian signature down to I 0 ∪ I + .
+
+   While S 2 Te∗ M is the appropriate bundle for the unknown in the Einstein equations—the
+metric—to take values in, the metric also determines the linearized operators we need to
+study; hence, we need to connect gm and its perturbations to the eb-theory in which our
+(energy) estimates will take place.
+Lemma 3.13 (Relationship between Te∗ M and e,b T ∗ M ). Let ω
+                                                            / ∈ C ∞ (S2 ; T ∗ S2 ). Then
+ dx0 ∈ ρ−1 −2 ∞
+        0 xI C (M ;    T M ), dx1 ∈ ρ−1
+                    e,b ∗               ∞
+                                     0 C (M ;
+                                              e,b ∗
+                                                         / ∈ ρ−1
+                                                 T M ), rω       −1 ∞
+                                                              0 xI C (M ;
+                                                                          e,b ∗
+                                                                             T M ).
+Writing C ∞ = C ∞ (M ; S 2 e,b T ∗ M ) for brevity, we have, for h
+                                                                 / ∈ C ∞ (S2 ; S 2 T ∗ S2 ),
+      (dx0 )2 ∈ ρ−2 −4 ∞
+                 0 xI C ,           dx0 ⊗s dx1 ∈ ρ−2 −2 ∞
+                                                  0 xI C ,                        / ∈ ρ−2
+                                                                          dx0 ⊗s rω       −3 ∞
+                                                                                       0 xI C ,
+                                                                                                       (3.13)
+      (dx1 )2 ∈ ρ−2 ∞
+                 0 C ,                       / ∈ ρ−2
+                                     dx1 ⊗s rω       −1 ∞
+                                                  0 xI C ,
+                                                                                     / ∈ ρ−2
+                                                                                  r2 h       −2 ∞
+                                                                                          0 xI C .
+
+Proof. We only need to prove the first part. It follows by duality from (3.10) and the fact
+that if V ∈ V(S2 ), then r−1 V = ρ0 xI · xI V ∈ ρ0 xI Ve,b (M ).                         
+Corollary 3.14 (gm as an eb-metric). We have gm ∈ ρ−2         −2 ∞
+                                                           0 xI C (M ; S
+                                                                           2 e,b T ∗ M ) and g −1 ∈
+                                                                                              m
+ 2  2  ∞
+ρ0 xI C (M ; S  2 e,b T M ). Moreover,
+                          dρ 2     dρ0    dρI
+                              0
+         ρ20 xI2 gm ≡ 2          +2      ⊗s     + xI−2 g/ mod xI C ∞ (M ; S 2 e,b T ∗ M ),
+                            ρ0       ρ0      ρI
+         ρ−2 −2 −1                                   2 −1
+          0 xI gm ≡ 2(ρ0 ∂ρ0 − ρI ∂ρI ) ⊗s ρI ∂ρI + xI g
+                                                                 ∞
+                                                       / mod xI C (M ; S
+                                                                         2 e,b
+                                                                               T M ).
+Remark 3.15 (Connection of weighted eb-metrics). The Koszul formula, together with the
+fact that Ve,b (M ) is a Lie algebra (with differentiation along any element of Ve,b (M ) being
+bounded on ρ`00 xI`I C ∞ (M ) for any `0 , `I ∈ R), implies that the Levi-Civita connection of
+gm ∈ ρ−2   −2 ∞
+       0 xI C (M ; S
+                        2 e,b T ∗ M ) satisfies ∇ ∈ Diff 1 (M ; e,b T M, e,b T ∗ M ⊗ e,b T M ). Writing
+                                                         e,b
+eb-tensor bundles as e,b T p,q M = e,b T ∗ M ⊗p ⊗ e,b T M ⊗q , this gives
+                                  ∇ ∈ Diff 1e,b (M ; e,b T p,q M, e,b T p+1,q M ).
+In particular, the tensor wave operator satisfies
+                            gm ∈ ρ20 xI2 Diff 2e,b (M ; e,b T p,q M ),     p, q ∈ N0 ,                (3.14)
+Lemma 3.16 (gm as an eb-operator; commutators). Consider gm acting on functions.
+The operator L := ρI ρ−3 gm ρ ∈ Diff 2e,b (M ) is equal to
+                L = −2ρI ∂ρI (ρ0 ∂ρ0 − ρI ∂ρI ) + xI2 ∆
+                                                      / + L̃,                L̃ ∈ xI Diff 2e,b (M ).   (3.15)
+                                                         9
+If Ω ∈ V(S2 ) is a spherical vector field, then
+                                                                         1,1
+                            [L, ρ0 ∂ρ0 ], [L, ρI ∂ρI ], [L, Ω] ∈ xI Diff e,b;b (M ).                   (3.16)
+     9In fact, we have [L, ρ ∂                      2
+                           0 ρ0 ], [L, Ω] ∈ xI Diff e,b (M ) when Ω is a rotation vector field.
+                                            EXTERIOR STABILITY                                               15
+
+
+Proof. The membership L ∈ Diff 2e,b (M ) is an immediate consequence of (3.14), and will be
+confirmed here by a direct calculation. The expression for L mod xI Diff 2e,b (M ) only de-
+pends on gm modulo ρ−2   −1 ∞
+                     0 xI C (M ; S
+                                      2 e,b T ∗ M ); we may thus replace g −1 by the Minkowski
+                                                                          m
+dual metric g −1 = −4∂0 ⊗s ∂1 + r−2 g/−1 , cf. (2.7), for which, in view of (3.10)–(3.11),
+            ¯
+                   g = 2r−2 ∂0 r2 ∂1 + 2r−2 ∂1 r2 ∂0 + r−2 ∆/
+                    ¯                                                                    (3.17)
+                      ≡ −2ρ20 ρI (ρI ∂ρI − 1)(ρ0 ∂ρ0 − ρI ∂ρI ) + ρ20 ρI2 ∆
+                                                                          /
+modulo ρ20 xI3 Diff 2e,b (M ). Multiplying this on the left by ρI ρ−3 = ρI−2 ρ−3
+                                                                              0 and on the right
+by ρ = ρ0 ρI proves (3.15).
+   The expression (3.15) together with ρ0 ∂ρ0 ∈ Ve,b (M ) immediately gives [L, ρ0 ∂ρ0 ] =
+[L̃, ρ0 ∂ρ0 ] ∈ xI Diff 2e,b (M ) since Ve,b (M ) is a Lie algebra. Similarly,
+                                                    / + [L̃, ρI ∂ρI ],
+                                 [L, ρI ∂ρI ] = −ρI ∆
+with the commutator lying in xI Diff 2e,b (M ); in the first term on the other hand, we can write
+                   / = k Ωk,1 Ωk,2 +Ω[ +f with spherical vector fields Ωk,1 , Ωk,2 , Ω[ ∈ V(S2 )
+                         P
+/ as a finite sum ∆
+∆
+and f ∈ C ∞ (S2 ); but V(S2 ) ⊂ xI−1 Ve,b (M ) ∩ Vb (M ), and hence
+                   X
+      ρI ∆/ = xI ·      (xI Ωk,1 )Ωk,2 + xI · xI Ω[ + xI2 f
+                    k                                                                        (3.18)
+                      1,1                  1           2      0                  1,1
+            ∈ xI Diff e,b;b (M ) + xI Diff e,b (M ) + xI Diff e,b (M ) = xI Diff e,b;b (M ).
+
+  Finally, we consider
+                                                    / + [L̃, Ω].
+                                    [L, Ω] = ρI [Ω, ∆]
+                                                               1,1
+The term [Ω, ∆]/ ∈ Diff 2 (S2 ) contributes ρI [Ω, ∆]
+                                                   / ∈ xI Diff e,b;b (M ) by the same argument as
+in (3.18). In the second term, we use the fact that lifts of vector fields from the base S2 of the
+fibration I + → S2 enjoy improved commutation properties with eb-differential operators,
+cf. [HV23, §5.1]. Concretely, in local coordinates (3.1) (with y 2 , y 3 local coordinates on S2 ),
+we have Ω = 3j=2 Ωj (y)∂yj where the Ωj are smooth in y (and independent of ρ0 ); writing
+               P
+
+any V ∈ Ve,b (M ) as V = a0 ρ0 ∂ρ0 + a1 ρI ∂ρI + 3j=2 aj xI ∂yj with aµ ∈ C ∞ (M ), this gives
+                                                    P
+                                                       X
+           [Ω, V ] = (Ωa0 )ρ0 ∂ρ0 + (Ωa1 )ρI ∂ρI + xI     [Ω, aj ∂yj ] ∈ Ve,b (M ).        (3.19a)
+                                                                j
+
+(This improves over the naive expectation coming from Ω ∈ xI−1 Ve,b (M ) that one only has
+[Ω, V ] ∈ xI−1 Ve,b (M ).) Using the Leibniz rule, we infer that
+                               2,(α ,α1 )               2,(α ,α1 )
+                 [−, Ω] : Diff e,b 0        (M ) → Diff e,b 0        (M ),   α0 , α1 ∈ R.            (3.19b)
+Applying this to L̃ ∈ xI Diff 2e,b (M ) gives [L̃, Ω] ∈ xI Diff 2e,b (M ). This finishes the proof. 
+Proposition 3.17 (Energy estimate). In the notation (3.6), let c < x̄I . Define
+                        Ω = {xI < c, ρ0 < 1} ⊂ M,               Σ = xI−1 (c) ⊂ M.
+                                                                                            k,(α ,2α )
+Let k ∈ N0 . Let α0 , αI ∈ R with αI < min(α0 , 0). Suppose f ∈ Hb 0 I (Ω) =
+ρα0 0 xI2αI Hbk (Ω) = ρα0 0 ρIαI Hbk (Ω) vanishes near Σ. Then the unique forward solution u
+(i.e. with vanishing Cauchy data at Σ) of
+                                   Lu = f,           L = ρI ρ−3 gm ρ,                                   (3.20)
+16                                                   PETER HINTZ
+
+                   (1;k),(α0 ,2αI )
+satisfies u ∈ He,b;b                  (Ω), with an estimate10
+                 kuk (1;k),(α0 ,2αI )         ≤ Ckf k k,(α0 ,2αI )         = Ckf k (0;k),(α0 ,2αI )         .   (3.21)
+                     He,b;b             (Ω)           Hb             (Ω)            He,b;b            (Ω)
+
+Proof. We follow the arguments used in the proof of [HV20, Propositions 4.3 and 4.8] and
+shall thus be brief. While one can work directly with gm (as done in [HV23, §6]), we work
+with L in order to simplify the weight arithmetic. Note now that gm is symmetric with
+respect to the volume density
+                |dgm | ∈ ρ−4 −4 ∞
+                          0 xI C (M ; |Λ      T M |) = ρ−4
+                                         4 e,b ∗           −3 ∞       4b ∗
+                                                        0 ρI C (M ; |Λ T M |),
+                                                             dg
+                                                              /
+where we use Lemma 3.13 and the relationship | dρ0 dρI
+                                               ρ0 ρI        dim S2
+                                                                   | = ρI−1 | dρ 0 dρI
+                                                                              ρ0 ρI dg /| between
+                                                           xI
+smooth nonzero eb- and b-densities. Since gm is formally self-adjoint on L2 (M ; |dgm |),
+the operator L is formally self-adjoint on L2b (M ) := L2 (M, µb ), where µb = ρ40 ρI3 |dgm | is a
+smooth positive b-density on M .
+   In order to prove (3.21), one can cut and paste energy estimates using domain of de-
+pendence properties. Away from M ◦ , the estimate (3.21) estimates the H k+1 -norm of u
+by the H k -norm of f ; it thus suffices to work near I 0 ∪ I + . But away from I + , L is a
+b-differential operator, L ∈ Diff 2b (M \ I + ), for which xI is, near I 0 \ I + , a (past directed)
+time function, the gradient of which can thus be used as a vector field multiplier giving the
+estimate (3.21) away from I + —this was discussed in detail in [HV20, Proposition 4.3].
+   We thus work in a small neighborhood of I + , in coordinates ρ0 , ρI . For k = 0, (3.21)
+follows from an energy estimate on Ω with the vector field multiplier
+                                    0 −αI
+        W = w2 V,          w := ρ−α
+                                 0   ρI ,             V = −(1 + c)ρI ∂ρI + ρ0 ∂ρ0 ∈ Ve,b (M ),                  (3.22)
+with c > 0 (one may take c = 1);11 W is future timelike. Consider the L2b (Ω)-pairing
+         2 RehwLu, wV ui = hQu, ui + [boundary terms],
+                                                               0 −4αI
+                                                                                                                (3.23)
+              Q := L∗ W + W ∗ L = [L, W ] − (divµb W )L ∈ ρ−2α
+                                                           0    xI    Diff 2e,b (M ).
+We compute the principal symbol of Q at I + . Since
+                                                              dρ0 dρI
+              µb ≡ µb mod xI C ∞ (M ; |Λ4 b T ∗ M |),   µb :=          dg/ ,                                    (3.24)
+                   ¯                                    ¯      ρ0 ρI
+we may replace L by its leading order term in (3.15), and µb by µb . Thus,
+                                                                ¯
+          − divµb W = w2 V + (w2 V )∗ = −[V, w2 ] = w2 −2(1 + c)αI + 2α0 ,
+                                                                             
+                      ¯
+                                                  0 −4αI +1
+and a quick calculation then gives Q ≡ Q mod ρ−2α
+                                               0   xI       Diff 2e,b (M ) for
+                                      ¯
+        Q = w2 −4αI (ρ0 Dρ0 − ρI DρI )2 + 4c(α0 − αI )(ρI DρI )2
+        ¯                                                                                                      (3.25)
+                                    + 1 + 2(α0 − αI ) + c(1 − 2αI ) xI2 ∆
+                                                                       
+                                                                           / .
+
+Since αI < 0 and c > 0, α0 − αI > 0, and recalling that ∆      / = − tr
+                                                                      /∇ / 2 , this is a positive
+                     −2α0 −4αI      2
+elliptic element of ρ0   xI    Diff e,b (M ). Therefore, hQu, ui controls one eb-derivative of
+                                                          ¯
+     10Thus, u gains 1 eb-derivative relative to f ; and u inherits the full amount of b-regularity from f .
+     11See [HV20, Lemma 4.4], and also [HV23, Proof of Theorem 6.4] where a positive multiple of V is used
+(with a different value of c).
+                                                  EXTERIOR STABILITY                                                              17
+
+
+u in ρα0 0 ρIαI L2b . Using a Poincaré inequality to control kukρα0 ραI L2 by kρI ∂ρI ukρα0 ραI L2
+                                                                  0 I     b               0 I     b
+(using αI < 0), an application of the Cauchy–Schwarz inequality to (3.23) (and using the
+fact that the boundary terms vanish at Σ and have a good sign at ρ−1       0 (1) due to the future
+causal nature of W and −dρ0 , and can thus be dropped) implies the estimate (3.21) for
+k = 0.
+  We prove higher b-regularity by commuting the vector fields from Lemma 3.16 through
+                                                                             k+1,(α0 ,2αI )
+the equation. Suppose we have established (3.21) for k ∈ N0 . Let f ∈ Hb                    (Ω).
+Let X0 = ρ0 ∂ρ0 , X1 = ρ1 ∂ρ1 , and let X2 , X3 , X4 ∈ V(S ) be vector fields spanning T S2
+                                                          2
+
+pointwise (e.g. rotation vector fields); put moreover X5 ≡ 1. Thus, the Xk span Diff 1b (M )
+over C ∞ (M ). By Lemma 3.16, we can write
+                                               5
+                                               X
+                             [L, Xj ] =              xI Yjk Xk ,               Yjk ∈ Diff 1e,b (M ).
+                                               k=0
+Applying the inductive hypothesis to L(Xj u) = Xj Lu + [L, Xj ]u gives
+                                                           X                            
+         kXj uk (1;k),(α0 ,2αI ) ≤ C kXj f k k,(α0 ,2αI ) +   kxI Xk uk (1;k),(α0 ,2αI )
+                    He,b;b                                      Hb                                He,b;b
+                                                                                    k
+Summing these estimates over j = 0, . . . , 5, the sums over k on the right can be absorbed
+into the sum over j on the left, provided we localize to a neighborhood of I + where xI is
+small. This gives (3.21) for k + 1 in place of k, and completes the proof.                
+Remark 3.18 (Multiplier in (t, r∗ )-coordinates). In the coordinates t < r∗ and modulo
+irrelevant lower order terms, the vector field multiplier (3.22) is (using Remark 3.9)
+                    W = r2αI (r∗ − t)2(α0 −αI ) (r∗ − t)∂t + cr(∂t + ∂r∗ ) .
+                                                                          
+
+3.3. Metric perturbations. Following the rough discussion of couplings of metric coeffi-
+cients in §2, we now define the function space for metric perturbations of the Schwarzschild
+metric gm in (3.7) near spacelike and null infinity.
+Definition 3.19 (Projections to subbundles). The projections π C , π Υ , π                / 0 , π11 : S 2 Te∗ M →
+S 2 Te∗ M respecting the splitting (3.12) are defined as in (2.14). (In the notation of Defi-
+nition 3.11, π C (h) = (h00 , h0ā , 21 g/ab hāb̄ ), π Υ (h) = (h01 , h1ā ), π
+                                                                               / 0 (h) = (h − 21 g/ab hāb̄ g/), and
+π11 (h) = (h11 ).) We set π CΥ := π C + π Υ (mapping h 7→ (h00 , h01 , h0ā , h1ā , 21 g/ab hāb̄ )).
+Definition 3.20 (Metric perturbations). Let `0 , `I ∈ R with `I < min(−γ Υ , `0 , 12 ), and
+let k ∈ N, k ≥ 3. With x̄I as in (3.6), fix c ∈ (0, x̄I ) and put
+                                      n                      1     o
+                                Ω = xI < c, ρ0 < 1 + ρI`I .                                   (3.26)
+                                                             2
+                                k,(` ,−1)
+Then the space G˜k,(`0 ,`I ) ⊂ H 0        (Ω; S 2 Te∗ M ) consists of all h for which there exist
+                                           b
+            (0)
+           h11 ∈ Hbk,`0 (Ω ∩ I + ; π11 S 2 Te∗ M ),                      / (0) ∈ Hbk,`0 (Ω ∩ I + ; π
+                                                                         h                         / 0 S 2 Te∗ M ),
+                                                 (0)            k,(`0 ,2`I )
+so that π CΥ h, π     / (0) , π11 h − h11 ∈ Hb
+                /0h − h                                                        (Ω; S 2 Te∗ M ). The norm on G˜k,(`0 ,`I ) is
+                                                       (0)
+                     / (0) k k,`0
+khkG˜k,(`0 ,`I ) := kh                     + kh11 kH k,`0 (Ω∩I + )
+                            Hb    (Ω∩I + )                       b
+                                                                                   (0)
+                  + k/
+                     π0h − h     / (0)   k k,(`0 ,2`I )         + kπ11 h − h11 k k,(`0 ,2`I )           + kπ CΥ hk k,(`0 ,2`I )         .
+                                          Hb              (Ω)                            Hb       (Ω)               Hb            (Ω)
+18                                            PETER HINTZ
+
+
+We finally define the affine space
+                             G k,(`0 ,`I ) := {gm + r−1 h : h ∈ G˜k,(`0 ,`I ) }.
+
+   Matching the model (1.8) with π    / 0 h, π11 h, π C h, π Υ h corresponding to φ1 , φ2 , φ3 , φ4 , the
+trace-free spherical tensor π
+                            / 0 h has a radiation field, and the leading order term of π11 h at
+I + is sourced by it. See Remark 3.38 for an interpretation of these terms.
+Remark 3.21. Note that all components of h, modulo the leading order terms of π      / 0 h and
+π11 h, have the same decay rates at I + . This is a significant simplification of [HV20, Defi-
+nition 3.1], made possible by the absence of logarithmic terms in π11 h due to our new choice
+of gauge (cf. by contrast the logarithmic coupling term Bh,11 in [HV20, Equation (3.26c)]).
+
+                                                   ρ0
+                                                         I+
+
+                                             Σf
+                                                        Ω
+
+                                                   Σ            I0
+                                                                xI
+
+        Figure 3.1. The domain Ω defined in (3.26) inside the manifold M defined
+        in (3.6). Also shown are the spacelike hypersurfaces Σ, Σf from Lemma 3.24.
+
+Notation 3.22 (Remainder space). For k ∈ N0 , α, β ∈ R, we shall use the abbreviation
+                                                        k,(α,2β)
+                                         Okα,β := Hb               (Ω).
+
+   The factor of 2 in the I + -weight is included so that β measures the decay rate in ρI ,
+as O3α,β ,→ ρα0 xI2β L∞ (Ω) = ρα0 ρIβ L∞ (Ω). We shall repeatedly use that for k ≥ 3,
+                   u1 ∈ Okα1 ,β1 , u2 ∈ Okα2 ,β2            =⇒ u1 u2 ∈ Okα1 +α2 ,β1 +β2 ,
+                                   u2 ∈ Hbk,α2 (I + ) =⇒ u1 u2 ∈ Okα1 +α2 ,β1 .
+
+Lemma 3.23 (Metric coefficients). Let k ≥ 3 and h ∈ G˜k,(`0 ,`I ) . Suppose khkG˜3,(`0 ,`I ) is
+sufficiently small. Then g = gm + r−1 h is a Lorentzian metric on Ω◦ . In the notation of
+Definition 3.11, we have
+                                     1
+        g00 ∈ Ok1+`0 ,1+`I , g01 ∈ − + mr−1 + Ok1+`0 ,1+`I ,    g0b ∈ Ok`0 ,`I ,
+                                     2
+        g11 = r−1 h11 ,      g1b ∈ Ok`0 ,`I ,                   gab = r2 g/ab + rhāb̄ ,
+and the coefficients of the dual metric g −1 are
+           g 00 ∈ −4r−1 h11 + Ok1+`0 ,1+`I ,            g 01 ∈ −2 − 4mr−1 + Ok1+`0 ,1+`I ,
+           g 0b ∈ Ok2+`0 ,2+`I ,                        g 11 ∈ Ok1+`0 ,1+`I ,
+           g 1b ∈ Ok2+`0 ,2+`I ,                        g ab ∈ r−2 g/ab − r−3 hāb̄ + Ok3+`0 ,3+`I .
+                                        EXTERIOR STABILITY                                              19
+
+
+As a symmetric eb-2-tensor, r−1 h is a decaying perturbation of gm (cf. Corollary 3.14):
+                                                k,(1+`0 ,2`I )
+                         g − gm ∈ ρ0−2 xI−2 Hb                   (Ω; S 2 e,b T ∗ M ).               (3.27)
+
+Proof. Sobolev embedding (3.3) implies the pointwise bound |hµ̄ν̄ | ≤ CkhkG˜3,(`0 ,`I ) ρ`00 . The
+Lorentzian nature of g then follows for small h from the nondegenerate Lorentzian nature of
+gm as a section of S 2 Te∗ M (see Lemma 3.12). The expressions for the inverse metric follow
+from (3.7) by working in the bundle S 2 Te∗ M and writing g −1 = gm −1 −r −1 g −1 hg −1 +r −2 E(h),
+                                                                              m      m
+                                                            2`0 ,0−
+where E(h) vanishes quadratically at h = 0, so E(h) ∈ Ok            since h ∈ Ok`0 ,0− . This gives
+
+     g 00 ∈ −r−1 gm
+                  01      01
+                     h11 gm  + Ok2+2`0 ,2− ⊂ −4r−1 h11 + r−2 C ∞ (M ) · Ok`0 ,0− + Ok2+2`0 ,2− ,
+
+similarly for the other coefficients.
+  The statement (3.27) follows from (3.13); for instance, this gives
+
+                    r−1 h00 (dx0 )2 ∈ Ok1+`0 ,1+`I · ρ−2 −2 ∞
+                                                      0 ρI C (Ω; S
+                                                                   2 e,b ∗
+                                                                        T M)
+                                                   k,(1+`0 ,2`I )
+                                    ⊂ ρ−2 −2
+                                       0 xI Hb                      (Ω; S 2 e,b T ∗ M ).                
+
+Lemma 3.24 (Causal nature of ∂Ω). For h ∈ G˜3,(`0 ,`I ) with sufficiently small norm,
+           n                  1   o                  n                     1   o
+      Σ = xI = c, ρ0 < 1 + ρI`I       and Σf = xI < c, ρ0 = 1 + ρI`I
+                              2                                            2
+are spacelike hypersurfaces for g = gm + r−1 h.
+
+Proof. We recall from the proof of Lemma 3.6 that
+                                                x1     2m 
+      r dρI = a0 dx0 − a1 dx1 ,         a0 :=        1−      < −θρI ,              a1 := 1 + a0 ,   (3.28)
+                                                2r       r
+                                        1
+for some θ > 0; note here that xr = −ρI . The expression (3.8) gives an upper bound
+ −1 (r dρ , r dρ ) ≤ −θρ with θ > 0; since a and a are bounded, we have
+gm       I      I       I                   0     1
+
+                                                                           1
+                    (g −1 − gm
+                             −1
+                                )(r dρI , r dρI ) ≤ Cr−1 khkG˜3,(`0 ,`I ) ≤ θρI
+                                                                           2
+on Ω for small h. Therefore, dxI is (past) timelike for g.
+  For Σf , we compute for the differential of its defining function, using ρ0 = −(x1 )−1 ,
+                            1                              1                
+             2ρI1−`I r d ρ0 − ρI`I = 2ρI1−`I ρ0 ρI−1 dx1 − `I ρI`I −1 · r dρI
+                             2                                2
+                                                            −`I
+                                    = −`I a0 dx + 2ρ0 ρI + `I a1 dx1 .
+                                                  0
+                                                                       
+
+The squared length of the 1-form with respect to g −1 is
+
+(4 + O(r−1 ))`I a0 (2ρ0 ρI−`I + `I a1 ) + O(r−1 ) · O(ρI2 )O(ρ`00 ) + O(ρ20 ρI−2`I + 1)O(ρ`00 ρI`I ) .
+                                                                                                    
+
+For small h, the first term is positive, and in view of (3.28) dominates the second term
+                                                                                       0 1−`I
+(collecting the contributions from h00 , h11 ) which is of size O(khkG˜3,(`0 ,`I ) ρ1+`
+                                                                                    0   ρI    ). 
+20                                               PETER HINTZ
+
+
+Lemma 3.25 (Connection coefficients). Let g ∈ G k,(`0 ,`I ) , with g − gm ∈ G˜3,(`0 ,`I ) small.
+Then the Christoffel symbols of the first kind Γκµν = 12 (∂µ gνκ + ∂ν gµκ − ∂κ gµν ) are12
+         2+`0 ,1+`I                                                2+`0 ,1+`I
+ Γ000 ∈ Ok−1        ,                                      Γ001 ∈ Ok−1        ,
+                    2+`0 ,1+`I                                     2+`0 ,1+`I
+ Γ100 ∈ − 12 mr−2 +Ok−1        ,                           Γ101 ∈ Ok−1        ,
+         1+`0 ,`I                                                  1+`0 ,`I
+ Γc00 ∈ Ok−1      ,                                        Γc01 ∈ Ok−1      ,
+         1+`0 ,`I                                                           2+`0 ,1+`I
+ Γ00b ∈ Ok−1      ,                                        Γ011 ∈ 12 mr−2 +Ok−1        ,
+         1+`0 ,`I                                                                 2+`0 ,1+`I
+ Γ10b ∈ Ok−1      ,                                        Γ111 ∈ 12 r−1 ∂1 h11 +Ok−1        ,
+                        `0 ,−1+`I                                  1+`0 ,`I
+ Γc0b ∈ 21 (r−2m)g/bc +Ok−1       ,                        Γc11 ∈ Ok−1      ,
+         1+`0 ,`I                                                                   `0 ,−1+`I
+ Γ01b ∈ Ok−1      ,                                        Γ0ab ∈ − 12 (r−2m)g/ab +Ok−1       ,
+         1+`0 ,`I                                                                                `0 ,−1+`I
+ Γ11b ∈ Ok−1      ,                                        Γ1ab ∈ 12 (r−2m)g/ab − 21 r∂1 hāb̄ +Ok−1       ,
+                                         `0 ,−1+`I                           −1+`0 ,−2+`I
+ Γc1b ∈ − 12 (r−2m)g/bc + 12 r∂1 hb̄c̄ +Ok−1       ,       Γcab ∈ r2 Γ
+                                                                     / cab +Ok−1          .
+
+The Christoffel symbols of the second kind, Γκµν = g κλ Γλµν , are
+                   2+`0 ,1+`I                                                2+`0 ,1+`I
+     Γ000 ∈ mr−2 +Ok−1        ,                                      Γ001 ∈ Ok−1        ,
+             2+`0 ,1+`I                                                      2+`0 ,1+`I
+     Γ100 ∈ Ok−1        ,                                            Γ101 ∈ Ok−1        ,
+             3+`0 ,2+`I                                                      3+`0 ,2+`I
+     Γc00 ∈ Ok−1        ,                                            Γc01 ∈ Ok−1        ,
+             1+`0 ,`I                                                                     2+`0 ,1+`I
+     Γ00b ∈ Ok−1      ,                                              Γ011 ∈ −r−1 ∂1 h11 +Ok−1        ,
+             1+`0 ,`I                                                               2+`0 ,1+`I
+     Γ10b ∈ Ok−1      ,                                              Γ111 ∈ −mr−2 +Ok−1        ,
+                                2+`0 ,1+`I                                   3+`0 ,2+`I
+     Γc0b ∈ 12 r−1 (1− 2m   c
+                        r )δb +Ok−1        ,                         Γc11 ∈ Ok−1        ,
+             1+`0 ,`I                                                                           `0 ,−1+`I
+     Γ01b ∈ Ok−1      ,                                              Γ0ab ∈ −rg/ab +r∂1 hāb̄ +Ok−1       ,
+             1+`0 ,`I                                                               `0 ,−1+`I
+     Γ11b ∈ Ok−1      ,                                              Γ1ab ∈ rg/ab +Ok−1       ,
+                                               2+`0 ,1+`I                           1+`0 ,`I
+     Γc1b ∈ − 21 r−1 (1− 2m   c 1 −1        c̄
+                          r )δb + 2 r ∂1 hb̄ +Ok−1        ,                 / cab +Ok−1
+                                                                     Γcab ∈ Γ                .
+
+Proof. Direct computation using Lemma 3.23 and equation (3.11).                                               
+
+Corollary 3.26 (Curvature coefficients). Let g = gm + r−1 h ∈ G k,(`0 ,`I ) , k ≥ 4, with
+khkG˜3,(`0 ,`I ) small. Define the Riemann curvature tensor by Rκ λµν = ∂µ Γκλν − ∂ν Γκλµ +
+Γκµρ Γρλν −Γκνρ Γρλµ . Use the notation from Definition 3.11. Then, modulo r−3 C ∞ +Ok−2
+                                                                                     3+`0 ,1+`I
+                                                                                                ,
+
+                             R0 b̄1d¯ ≡ r−1 ∂12 hb̄d¯,   Rā 11d¯ ≡ 12 r−1 ∂12 hd¯ā ,
+
+while Rκ̄ λ̄µ̄ν̄ ≡ 0 for all other κ, λ, µ, ν with µ < ν; and Rκ̄ λ̄µ̄ν̄ = −Rκ̄ λ̄ν̄ µ̄ . The Ricci tensor
+                                             3+`0 ,1+`I
+Ric(g)λ̄ν̄ = Rκ̄ λ̄κ̄ν̄ satisfies Ric(g) ∈ Ok−2         .
+
+   12Since the asymptotics and decay rates of the metric coefficients here are stronger than those in [HV20],
+the expressions here and in Corollary 3.26 can also be read off from those in [HV20, §A.2]; many terms, due
+to the stronger metric asymptotics and weaker error spaces here, can be regarded as error terms. Note that
+our signature convention for g is different from the reference, which causes a number of sign switches.
+                                             EXTERIOR STABILITY                                                 21
+
+
+Proof. Direct computation. The stated membership of Rκ̄ λ̄µ̄ν̄ gives Ric(g) ∈ r−3 C ∞ +
+ 3+`0 ,1+`I
+Ok−2        , with the r−3 C ∞ term coming from gm which satisfies Ric(gm ) = 0.      
+
+3.4. Gauge-fixed Einstein operator. Encouraged by the calculations in §2, we now
+define the nonlinear gauge-fixed Einstein operator whose linearization will be shown to
+have the main properties of Lg,E C ,E Υ discussed after (2.10).
+                                      ¯
+Definition 3.27 (Nonlinear modified gauge-fixed Einstein operator). Set cC = cΥ :=
+r−1 dt = 12 r−1 (dx0 + dx1 ) as in (2.8), and choose γ C ∈ (0, 1), γ Υ ∈ (−1, 0) with −γ Υ < γ C .
+Write E • = (c• , γ • ), • = C, Υ, and define δg,E
+                                                ∗
+                                                   C , δg,E Υ by (2.4)–(2.5). Given a Lorentzian
+
+metric g, and denoting by gm the Schwarzschild metric from Definition 3.5, put
+                        ΥE Υ (g; gm ) := Υ(g; gm ) − (δgm ,E Υ − δgm )Ggm (g − gm ),
+where Υ(g; gm ) = g(gm )−1 δg Gg gm as in (2.1). We then define13
+                 PE C ,E Υ (g) := Ric(g) − δg∗m ,E C ΥE Υ (g; gm ),
+                        0
+                       Pg,E C ,E Υ := Dg PE C ,E Υ ,       Lg,E C ,E Υ := 2ρI ρ−3 Pg,E
+                                                                                   0
+                                                                                       C ,E Υ ρ.
+
+                                                                            2+`0 ,1+`I
+Lemma 3.28 (Gauge 1-form). For g as in Lemma 3.25, we have ΥE Υ (g; gm ) ∈ Ok−1        .
+
+Proof. We have Υ(g; gm )µ = g κλ (Γ(g)µκλ − Γ(gm )µκλ ); lowering the index using g gives
+                                                                      2+`0 ,1+`I
+Υ(g; gm )0 ≡ − 21 Υ(g; gm )1 and Υ(g; gm )1 ≡ − 21 Υ(g; gm )0 modulo Ok−1        . For E Υ =
+(0, 0, 0), the result can now be read off from Lemma 3.25. Likewise,
+                                                                              2+`0 ,1+`I
+               ΥE Υ (g; gm ) − Υ(g; gm ) = −(δgm ,E Υ − δgm )Ggm (g − gm ) ∈ Ok−1
+
+since δgm ,E Υ − δgm ∈ r−1 C ∞ (M ; Hom(S 2 Te∗ M, Te∗ M )) and g − gm ∈ Ok1+`0 ,1− .                           
+Proposition 3.29 (Structure of the linearized gauge-fixed Einstein operator). Write sym-
+metric scattering 2-tensors in the splitting (3.12). Let g = gm + r−1 h ∈ G k,(`0 ,`I ) , k ≥ 4,
+with khkG˜3,(`0 ,`I ) small. Then the operator Lg,E C ,E Υ from Definition 3.27 takes the form
+    Lg,E C ,E Υ = L0g,E C ,E Υ + L̃g,E C ,E Υ ,
+          L0g,E C ,E Υ = −2(ρI ∂ρI − Ag,E C ,E Υ )(ρ0 ∂ρ0 − ρI ∂ρI ) + xI2 ∆   / + 2Bg,E C ,E Υ ,         (3.29a)
+                                       k−2,(`0 ,2`I )
+          L̃g,E C ,E Υ ∈ xI C ∞ (Ω) + Hb              (Ω) Diff 2e,b (M ; S 2 Te∗ M ),
+                                                         
+                                                                                                         (3.29b)
+
+where the endomorphisms Ag,E C ,E Υ and Bg,E C ,E Υ of S 2 Te∗ M are defined by
+                           2γ C
+                                                                                  
+                                     0        0       0        0   0       0
+                          −γ Υ −γ Υ          0       0        0   0       0       
+                                               C
+                                                                                  
+                          0         0       γ        0        0   0       0       
+                                                                                  
+           Ag,E C ,E Υ =  0            Υ               Υ           C    1    āb̄
+                                    −2γ       0    −2γ         0 γ − 2 ∂1 h       ,
+                         
+                          0         0     C
+                                          γ −γ   Υ    0      −γ  Υ 0       0       
+                                                                                  
+                          2γ C      0        0       0        0 γ  C      0       
+                          2∂1 hāb̄  0        0       0        0   0       0
+
+   13The definition of P 0
+                         g,E C ,E Υ is consistent with the motivational Definition 2.2 for g = gm , as follows from
+a brief calculation using Lemma 2.1.
+22                                                      PETER HINTZ
+                                                                                
+                                   0                0     0    0    0     0    0
+                             
+                                  0                0     0    0    0     0    0
+                              −10 2                0     0    0    0     0    0
+                             
+                                                                                 
+                             2ρ0 ∂1 h11
+               Bg,E C ,E Υ =                       0     0    0    0     0    0.
+                             
+                                  0                0     0    0    0     0    0
+                                  0                0     0    0    0     0    0
+                               2ρ−1  2
+                                 0 ∂1 hāb̄         0     0    0    0     0    0
+
+   If h = 0, then Ag,E C ,E Υ equals AE C ,E Υ from (2.11). General h contribute bounded terms
+at I + and do not affect the block triangular structure of Ag,E C ,E Υ ; see §3.6.
+
+Proof of Proposition 3.29. We will analyze the terms in the expression
+                  0                    ∗         ∗            ∗
+                2Pg,E C ,E Υ = g + 2(δg ,E C − δg )δg Gg + 2δg ,E C (δgm ,E Υ − δgm )Ggm
+                                        m                      m
+                                                                                                                   (3.30)
+                                     + 2δg∗m ,E C Cg − 2δg∗m ,E C Yg + 2Rg ,
+with Cg and Yg defined in (2.3), one by one.
+     • Tensor wave operator. Following Definition 3.11, we set
+                            Γκ̄µ̄ν̄ = rs(κ)−s(µ,ν) Γκµν ,           Γκ̄µ̄ν̄ = r−s(κ,µ,ν) Γκµν .
+By Lemma 3.25, we have
+                                             2+`0 ,1+`I
+                         Γσ̄0µ̄ ∈ r−2 C ∞ + Ok−1        ,                                 s(σ, ν) < 2,            (3.31a)
+                                                          2+`0 ,1+`I
+                         Γσ̄0µ̄ ∈ 12 r−1 δµσ + r−2 C ∞ + Ok−1        ,                    s(σ, ν) = 2,            (3.31b)
+                          σ̄        −1 ∞        2+`0 ,1−
+                         Γκ̄µ̄ ∈ r C + Ok−1                                               ∀ σ, κ, µ.              (3.31c)
+     Given a symmetric 2-tensor u on Ω ⊂ M , we begin by calculating the form of
+                    uµ̄ν̄;κ̄ = r−s(µ,ν,κ) ∂κ rs(µ,ν) uµ̄ν̄ − Γσ̄κ̄µ̄ uσ̄ν̄ − Γσ̄ν̄ κ̄ uµ̄σ̄ .
+                                                          
+
+For κ = 0, note that r−s(µ,ν) [∂0 , rs(µ,ν) ] ≡ 21 s(µ, ν)r−1 mod r−2 C ∞ , which cancels the con-
+tribution of the leading order term of (3.31b). Thus, by (3.10),
+                                    2+`0 ,1+`I                     2+`0 ,1+`I 
+  uµ̄ν̄;0 ∈ ∂0 uµ̄ν̄ + r−2 C ∞ + Ok−1            u ⊂ ρ0 xI2 C ∞ + Ok−1             Diff 1e,b (M )u, (3.32a)
+                                    2+`0 ,1−                    2+`0 ,1− 
+  uµ̄ν̄;1 ∈ ∂1 uµ̄ν̄ + r−1 C ∞ + Ok−1          u    ⊂ ρ0 C ∞ + Ok−1         Diff 1e,b (M )u,        (3.32b)
+                                       2+`0 ,1−                     2+`0 ,1−
+  uµ̄ν̄;c̄ ∈ r−1 ∂c uµ̄ν̄ + r−1 C ∞ + Ok−1       )u ⊂ ρ0 xI C ∞ + Ok−1         Diff 1e,b (M )u.
+                                                                             
+                                                                                                    (3.32c)
+We use this to compute the form of
+                         (g u)µ̄ν̄ = −r−s(µ,ν,κ,λ) g κ̄λ̄ ∂λ rs(µ,ν,κ) uµ̄ν̄;κ̄
+                                                                                           
+                                                                                                                   (3.33)
+                                           + g κ̄λ̄ Γσ̄µ̄λ̄ uσ̄ν̄;κ̄ + Γσ̄ν̄ λ̄ uµ̄σ̄;κ̄ + Γσ̄κ̄λ̄ uµ̄ν̄;σ̄ .
+                                                                                                           
+
+In the second line of (3.33), those terms in which u is covariantly differentiated along
+                               3+` ,3/2−
+∂0 , ∂a lie in (ρ20 xI3 C ∞ + Ok−20      )Diff 1e,b (M )u by (3.31c), (3.32a), and (3.32c) (using that
+                                 α,1−                 α,3/2−
+multiplication by xI maps Ok−2        → Ok−2 ). Next, Lemmas 3.23 and 3.25 give g κ̄λ̄ Γ1κ̄λ̄ ∈
+         2+`0 ,1+`I
+2r−1 +Ok−1          ; using (3.32b), the terms in the second line of (3.33) involving derivatives
+                                               3+`0 ,1+`I
+of u along ∂1 are thus modulo (r−2 C ∞ + Ok−1             )Diff 1e,b (M )u equal to
+               g 10 Γσ̄µ̄0 uσ̄ν̄;1 + g 10 Γσ̄ν̄0 uµ̄σ̄;1 + g κ̄λ̄ Γ1κ̄λ̄ uµ̄ν̄;1 ≡ (−s(µ, ν) + 2)r−1 ∂1 uµ̄ν̄ .
+                                         EXTERIOR STABILITY                                            23
+
+
+For the first term on the right in (3.33), all terms with (κ, λ) 6= (0, 1), (1, 0), (a, b) produce
+            3+`0 ,1+`I
+terms in Ok−2          Diff 2e,b (M )u. The remaining terms sum to
+                                                                        3+`0 ,1+`I 
+         2r−s(µ,ν) ∂0 rs(µ,ν) ∂1 uµ̄ν̄ + 2∂1 ∂0 uµ̄ν̄ + r−2 C ∞ + Ok−1               Diff 2e,b (M )u
+                                        
+
+                                                           3+` ,3/2− 
+                   − r−2 g/ab ∂a ∂b uµ̄ν̄ + ρ20 xI3 C ∞ + Ok−20        Diff 2e,b (M )u,
+with the first line capturing the non-spherical, the second line the spherical terms. Plugging
+                                          3+` ,3/2−       1+`0 ,`I
+in (3.10) and using 2`I < 1 (so ρI ρ−3 Ok−20        ρ ⊂ Ok−2       ), we thus obtain
+        (ρI ρ−3 g ρu)µ̄ν̄ ∈ −2ρI ∂ρI (ρ0 ∂ρ0 − ρI ∂ρI )uµ̄ν̄ − g/ab (xI ∂a )(xI ∂b )uµ̄ν̄
+                                                1+`0 ,`I 
+                                                                                                   (3.34)
+                                 + xI C ∞ + Ok−2           Diff 2e,b (M )u.
+The coordinate derivatives ∂a on S2 can be replaced by covariant derivatives ∇
+                                                                             / a , the dif-
+                                       / a − ∂a )xI ∂a ∈ xI Diff 1e,b .
+ference in local coordinates being xI (∇
+  • Modified symmetric gradient. Next, consider the second summand in (3.30). We have
+               (δg∗m ,E C − δg∗ )ω µ̄ν̄ = (δg∗m ,E C − δg∗m )ω µ̄ν̄ + (δg∗m − δg∗ )ω µ̄ν̄
+                                                                                  
+
+                                        = (δg∗m ,E C − δg∗m )ω µ̄ν̄ + Cµ̄ν̄
+                                                                       κ̄
+                                                              
+                                                                            ωκ̄ ,         (3.35)
+       κ̄ = Γ(g)κ̄ − Γ(g )κ̄ . In the splittings (3.12), we have cC = cΥ = ( 1 , 1 , 0), so
+where Cµ̄ν̄         µ̄ν̄       m µ̄ν̄                                        2 2
+                                           
+                                      1 0 0
+                                  0 0 0 
+                                  0 0 1 
+                                           
+                                          2
+       δg∗m ,E C − δg∗m ∈ γ C r−1             −2 ∞          e∗     2 e∗
+                                  
+                                  0 1 01  + r C (M ; Hom(T M, S T M )).                (3.36)
+                                            
+                                  0 0      
+                                         2
+                                  1 1 0 
+                                      0 0 0
+                                                                      2+`0 ,1+`I
+For the second term in (3.35), we infer from Lemma 3.25 that, modulo Ok−1        , we have
+          0
+         C11 ≡ −r−1 ∂1 h11 ,        C1c̄b̄ = Cb̄1
+                                              c̄
+                                                  ≡ 21 r−1 ∂1 hb̄ c̄ ,   Cā0b̄ ≡ r−1 ∂1 hāb̄ ,   (3.37)
+
+while Cµ̄ν̄                                / h ∈ Ok`0 ,`I , the operator ω 7→ (Cµ̄ν̄
+       κ̄ ≡ 0 for all other κ, µ, ν. Using tr                                   κ̄ ω ) is thus
+                                                                                     κ̄
+                                                      
+                                   0     0       0
+                              0         0       0 
+                                                      
+                              0         0       0 
+                         r−1                           + O2+`0 ,1+`I .
+                                                      
+                              −∂  1 h11 0       0          k−1                          (3.38)
+                              0             1      b̄ 
+                                        0     ∂  h
+                                             2 1 ā 
+                              0         0       0 
+                                ∂1 hāb̄ 0       0
+
+   We compute (δg u)µ̄ = −g λ̄κ̄ uµ̄λ̄;κ̄ using (3.32a)–(3.32c) and Lemma 3.23. The terms with
+                                  2+`0 ,1− 
+κ 6= 1 contribute ρ0 xI C ∞ + Ok−1           Diff 1e,b (M )u, as do the terms with κ = 1, λ 6= 0, so
+                                                
+                2∂1 0       0 0 0 0 0
+                                                                       2+`0 ,1− 
+         δg ∈  0 2∂1 0 0 0 0 0 + ρ0 xI C ∞ + Ok−1                               Diff 1e,b . (3.39)
+                 0    0 2∂1 0 0 0 0
+24                                            PETER HINTZ
+
+
+     Lastly, Lemma 3.23 implies
+                                                    
+                           1 0        0   0   0   0 0
+                          0 0                    1
+                                     0   0   0   2 0
+                                                     
+                          0 0        1   0   0   0 0
+                                                        −1 ∞  1+`0 ,1−
+                    Gg ∈ 0 0        0   1   0       + r C + Ok
+                                                  0 0                   .                (3.40)
+                          0 0        0   0   1   0 0
+                                                    
+                          0 2        0   0   0   0 0
+                           0 0        0   0   0   0 1
+
+Combining (3.35), (3.36), and (3.38)–(3.40) gives
+
+                ρI ρ−3 2(δg∗m ,E C − δg∗ )δg Gg ρ
+                                                
+
+                            2γ C
+                                                                          
+                                      0           0          0    0 0    0
+                            0        0           0          0    0 0    0
+                                                   C
+                                                                          
+                            0        0          γ           0    0 0    0 −1
+                                                                  0 γC
+                       
+                       −2∂1 h11 0
+                    ∈ 2                          0          0           0 ρ 0 ∂1       (3.41)
+                            0        0    γ C + ∂ h b̄ 0         0 0    0
+                                                    1 ā                  
+                        2γ C         0           0          0    0 γC   0
+                           2∂1 hāb̄ 0            0          0    0 0    0
+                                  ∞       1+`0 ,`I       1
+                        + xI C + Ok−1                Diff e,b .
+
+     • Modified divergence. Using Lemma 3.25 with h = 0, the third summand in (3.30) is
+                                           
+                                     0 0 0
+                                    1 0 0
+                                   2       
+                                   0 0 0
+                       δg∗m ,E C ∈                           1
+                                           
+                                    0 1 01  ∂1 + ρ0 xI Diff e,b ,                (3.42)
+                                            
+                                   0 0     
+                                         2
+                                   0 0 0
+                                     0 0 0
+                                                                      
+                                          −2 0 0         0      0 −1 0
+               δgm ,E Υ − δgm ∈ γ Υ r−1  0 0 0 −2 0 −1 0 + r−2 C ∞ .             (3.43)
+                                           0 0 −2 0 −2 0 0
+
+Therefore,
+
+          ρI ρ−3 2δg∗m ,E C (δgm ,E Υ − δgm )Ggm ρ
+                                                
+                                                                  
+                     0         0         0      0    0        0   0
+                −γ Υ −γ Υ               0      0    0        0   0
+                                                                  
+                 0            0         0      0    0        0   0
+                                 Υ               Υ
+                                                                   
+             ∈ 2
+                    0       −2γ         0    −2γ    0        0     (ρ0 ∂ρ0 − ρI ∂ρI )
+                                                                  0                      (3.44)
+                 0
+                              0       −γ Υ     0   −γ Υ      0   0
+                                                                   
+                 0            0         0      0    0        0   0
+                     0         0         0      0    0        0   0
+                                     1+` ,`
+                 + xI C ∞ + Ok−10 I Diff 1e,b .
+                                            
+                                          EXTERIOR STABILITY                                            25
+
+
+   • Term involving Cg . We turn to the fourth summand in (3.30). When calculating
+                                 λ̄ u , one can replace g ∈ g + O 1+`0 ,1− by g at the expense of
+(Cg u)κ̄ = gκ̄λ̄ g µ̄σ̄ g ν̄ τ̄ Cµ̄ν̄ σ̄τ̄                           m      k             m
+                           3+2`0 ,2−             λ̄      2+`0 ,1−
+an error term in Ok−1                     since Cµ̄ν̄ ∈ Ok−1      (cf. (3.37)); furthermore, the components
+                                                                                   2+`0 ,1+`I
+of the tensor C other than those in (3.37) contribute terms in Ok−1                           . Therefore,
+                                                                                    
+                              0            0        0        0 0 0            0
+                                                                                              2+`0 ,1+`I
+         Cg = 2r−1 ∂1 h11 0                        0        0 0 0 − 12 r−1 ∂1 hāb̄  + Ok−1            .
+                              0            0 −2r−1 ∂1 hā b̄ 0 0 0            0
+
+Together with (3.42), and using again that `I < 12 , we thus have
+                                                                             
+                                       0     0       0     0 0 0     0
+                                     0      0       0     0 0 0     0        
+                                                                             
+                                     0      0       0     0 0 0     0        
+          −3 ∗               −1
+     2ρI ρ δgm ,E C Cg ρ ∈ 2ρ0 ∂1 ◦ 2∂1 h11 0                     1
+                                                                        āb̄
+                                                                              
+                                                    0     0 0 0 − 2 ∂1 h 
+                                                                                                    (3.45)
+                                                                              
+                                     0
+                                            0 −∂1 hā b̄ 0 0 0      0        
+                                                                              
+                                     0      0       0     0 0 0     0        
+                                       0     0       0     0 0 0     0
+                                     1+`0 ,`I
+                                  + Ok−1      Diff 1e,b .
+
+   • Term involving Yg . For the fifth summand in (3.30), note that δg∗m ,E C ∈ ρ0 Diff 1e,b
+                                        2+`0 ,1+`I
+by (3.42). Together with Υ(g; gm )ν̄ ∈ Ok−1        from Lemma 3.28, we get
+                                                            1+`0 ,`I
+                                − 2ρI ρ−3 δg∗m ,E C Yg ρ ∈ Ok−1      Diff 1e,b .                    (3.46)
+
+   • Curvature term. The final term of (3.30) can be computed using Corollary 3.26. A
+                                                                                 3+`0 ,1−
+fortiori, all components of the Riemann and Ricci tensor lie in r−3 C ∞ +Ok−2             , and hence
+                                                         4+`0 ,2−
+replacing g by gm in the definition of Rg produces Ok−2           error terms. One computes
+                                                                     
+                              0       0    0       0 0 0       0
+                          0          0    0       0 0 0       0 
+                                                                     
+                          0          0    0       0 0 0       0 
+                                                                                          1+`0 ,`I
+     2ρI ρ−3 Rg ρ ∈ 2ρ−1                           0 0 0 21 ∂12 hāb̄        4 ∞
+                                                                     
+                                                                       + ρ0 xI C + Ok−2 .
+                          0          0    0
+                      0 
+                          0
+                                     0 ∂12 hā b̄ 0 0 0       0     
+                          0          0    0       0 0 0       0 
+                           2∂12 hāb̄ 0    0       0 0 0       0
+
+Combining this with (3.34), (3.41), and (3.44)–(3.46), and recalling that ρ−1
+                                                                           0 ∂1 ≡ ρ0 ∂ρ0 −
+ρI ∂ρI mod xI Diff 1e,b , proves the Proposition.                                        
+
+Definition 3.30 (Forcing terms). For k ∈ N0 and `0 , `I ∈ R, `I > 0, we define
+                            (0)                k,(` ,2` )              (0)
+ F k,(`0 ,`I ) := f = f˜ + f11 (dx1 )2 : f˜ ∈ Hb 0 I (Ω; S 2 Te∗ M ), f11 ∈ Hbk,`0 (I + ∩ Ω) ,
+                 
+
+                                                              (0)
+with norm kf kF k,(`0 ,`I ) := kf˜k k,(`0 ,2`I )         + kf11 kH k,`0 (I + ∩Ω) .
+                                     Hb            (Ω)              b
+26                                                  PETER HINTZ
+
+
+Corollary 3.31 (Nonlinear error term). Let g = gm + r−1 h ∈ G k,(`0 ,`I ) , k ≥ 4, with h
+small in G˜3,(`0 ,`I ) . Then 2ρI−1 ρ3 PE C ,E Υ (g) ∈ F k−2,(`0 ,`I ) ; more precisely,14
+                                                       1                
+                                                                                      `0 ,`I
+        2ρI−1 ρ3 PE C ,E Υ (g) ∈ ρ−1
+                                  0    −4γ   Υ
+                                                ∂ h
+                                                 1 11 −   |∂  π
+                                                              /  h|
+                                                             1 0 g
+                                                                    2
+                                                                    /−1
+                                                                           (dx1 )2 + Ok−2    . (3.47)
+                                                        2
+   By contrast to [HV20, Lemma 3.5], it is the leading order term of h11 that enters in (3.47),
+rather than a logarithmically divergent term of h11 . The term |∂1 π / 0 h|2 is captured by the
+term (∂t φ1 )2 in the equation for φ2 in (1.8) (with φ1 , φ2 being models for π / 0 h, h11 ).
+
+Proof of Corollary 3.31. Instead of a direct computation, we integrate up the linearization
+of PE C ,E Υ : the fundamental theorem of calculus gives
+                                                         Z 1
+                                 −1
+                PE C ,E Υ (gm + r h) = PE C ,E Υ (gm ) +     Pg0m +r−1 sh,E C ,E Υ (r−1 h) ds;
+                                                                     0
+since PE C ,E Υ (gm ) = 0, we can therefore use Proposition 3.29 to compute
+                                                    Z 1
+                           2ρI−1 ρ3 PE C ,E Υ (g) =     Lgm +r−1 sh,E C ,E Υ (h) ds
+                                                             0
+Using Definition 3.20 and (3.29b), the error term of the Proposition contributes
+                                                                     `0 ,`I
+                                        L̃gm +r−1 sh,E C ,E Υ (h) ∈ Ok−2    .                                       (3.48)
+                                                                                         `0 ,1−
+   Regarding the main term (3.29a), the contribution xI2 ∆h   / ∈ ρI Diff 2b (M )h ⊂ Ok−2       lies,
+                                                               `0 ,`I              `0 ,`I
+a fortiori, in the space (3.48); and Bgm +r−1 sh,E C ,E Υ h ∈ Ok      since h00 ∈ Ok      . In the
+first term of (3.29a),
+                                                                              `0 ,`I
+                   ρI ∂ρI (ρ0 ∂ρ0 − ρI ∂ρI )h = (ρ0 ∂ρ0 − ρI ∂ρI )ρI ∂ρI h ∈ Ok−2
+is an error term as well since ρI ∂ρI annihilates the leading order terms of h at I + ; thus,
+                                        Z 1
+                                                                                   `0 ,`I
+             2ρI−1 ρ3 PE C ,E Υ (g) ≡ 2     Agm +r−1 sh,E C ,E Υ (ρ−1
+                                                                   0 ∂1 h) ds mod Ok−2 .  (3.49)
+                                             0
+                                                                                        ` ,`
+All coefficients of h in the splitting (3.12) except for π11 h and π      / 0 h lie in Ok0 I and thus
+contribute error terms. The π11 h, resp. π    / 0 h component only contributes through the (4, 4),
+resp. (4, 7) entry of Agm +r−1 sh,E C ,E Υ . Therefore, only the 4-th, i.e. (dx1 )2 , component
+                            `0 ,`I                     `0 ,`I
+of (3.49) does not lie in Ok−2     , and modulo Ok−2          it equals
+            Z 1
+        −1           Υ            1      āb̄
+                                                     
+                                                                −1
+                                                                   
+                                                                        Υ          1         āb̄
+                                                                                                  
+      2ρ0        −2γ ∂1 h11 − ∂1 (sh )∂1 hāb̄ ds = ρ0 −4γ ∂1 h11 − ∂1 hāb̄ ∂1 h .                 
+             0                    2                                                2
+
+3.5. Tame energy estimate. With the modification parameters E C , E Υ fixed as in Defi-
+nition 3.27, we shall now drop them from the notation, and thus simply write
+              P (g) := PE C ,E Υ (g),        Lg := Lg,E C ,E Υ ,            Ag := Ag,E C ,E Υ ,       etc.
+   The first key step is an energy estimate for the linearized operator from Definition 3.27
+on spaces with fixed weights but arbitrarily high b-regularity; precise decay is obtained in
+a second step in §3.6.
+     14We can replace h          / 0 h by their I   +                          (0)
+                                                                                     / (0) , cf. Definition 3.20.
+                          11 and π                      -leading order terms h11 and h
+                                           EXTERIOR STABILITY                                                          27
+
+
+Proposition 3.32 (Tame energy estimate). Fix `0 , `I as in Definition 3.20, and let g =
+gm + r−1 h ∈ G k,(`0 ,`I ) , with h small in G˜8,(`0 ,`I ) . Let α0 , αI ∈ R with αI < min(α0 , 0),
+                                                                       m,(α ,2α )
+and let k, m ∈ N0 with k ≥ 8 and m ≤ k − 3. Suppose f ∈ Hb 0 I (Ω; S 2 Te∗ M ) vanishes
+near Σ (in the notation of Lemma 3.24). Then the unique forward solution u of
+                                                  Lg u = f                                                         (3.50)
+                (1;m),(α0 ,2αI )
+satisfies u ∈ He,b;b           (Ω; S 2 Te∗ M ). For m ≥ 3, we moreover have the tame estimate
+                                                                                        
+        kuk (1;m),(α0 ,2αI ) ≤ C kf k m,(α0 ,2αI ) + khkG˜m+3,(`0 ,`I ) kf k 3,(α0 ,2αI ) , (3.51)
+            He,b;b                         Hb                                    Hb
+
+where C depends on m, k, α0 , αI , `0 , `I , but not on f, h.
+
+  We shall give a proof based on elementary (and rather imprecise) considerations.
+Lemma 3.33 (Tame product estimate). Write points x ∈ Rn = R × Rn−1 as x = (x1 , x0 ).
+Let q ≤ m ∈ N0 . For p ∈ N0 , denote by dp = d p+1                                p
+                                                   2 e the smallest integer > 2 . Then there
+                                                     ∞
+exists a constant C = C(m, q) so that for all h ∈ Cc (R   n−1             ∞     n
+                                                               ) and u ∈ Cc (R ),
+                                                                                              
+  k(Dq h)(Dm−q u)kL2 (Rn ) ≤ C khkH dn−1 (Rn−1 ) kukH m (Rn ) + khkH m+dn−1 (Rn−1 ) kukL2 (Rn ) .
+
+Proof. We repeatedly use the following estimate for integers 0 ≤ a < b < c:
+                                                                c−b        b−a
+                                   kDb ukL2 ≤ Cabc kDa ukLc−a  c  c−a
+                                                           2 kD ukL2 ;                                             (3.52)
+this follows by an inductive argument from the base case
+                     Z              Z             Z
+           kDukL2 = D(uDu) dx + uD u dx = uD2 u dx ≤ kukL2 kD2 ukL2 .
+                2                         2
+
+
+
+  We then estimate, using Sobolev embedding H dn−1 (Rn−1 ) ,→ L∞ (Rn−1 ),
+                k(Dq h)(Dm−q u)k2L2 (Rn ) ≤ kDq hkL∞ (Rn−1 ) kDm−q ukL2 (Rn )
+                                                . kDq hkH dn−1 (Rn−1 ) kDm−q ukL2 (Rn ) .
+
+Since kDq hkH dn−1 . kDq+dn−1 hkL2 + kDq hkL2 , we can further estimate, using (3.52),
+                                                               m−q               q           q               m−q
+       kDq (Ddn−1 h)kL2 kDm−q ukL2 . kDdn−1 hkL2m kDm+dn−1 hkLm2 kukLm2 kDm ukL2m
+                                            ≤ khkH m+dn−1 kukL2 + khkH dn−1 kukH m .
+We can estimate kDq hkL2 kDm−q ukL2 by the same right hand side.                                                       
+Lemma 3.34 (Commutator identity). Let A be an algebra. Let L, X1 , . . . , XN ∈ A. Write
+adXj = [−, Xj ]. Then
+                                 N
+                                 X                  X                                    N
+                                                                                         Y
+                                   (−1)q−1
+                                                                                  
+             [L, X1 · · · XN ] =                               adXi1 . . . adXiq L                    Xj .
+                                     q=1          i1 <···<iq                              j=1
+                                                                                      j6=i1 ,...,iq
+
+
+
+Proof. The case N = 1 is clear. The inductive step follows from [L, X1 · · · XN +1 ] =
+[L, X1 · · · XN ]XN +1 + [L, XN +1 ]X1 · · · XN − [adXN +1 L, X1 · · · XN ].         
+28                                                     PETER HINTZ
+
+
+Proof of Proposition 3.32. • Basic energy estimate. For fixed α0 ∈ R, we first prove the
+Proposition for m = 3 and fixed but large negative αI < α0 . We use the vector field
+multiplier W = w2 V from (3.22) with, say, c = 1, the volume density µb from (3.24),
+and a pairing calculation analogous to (3.23). Using the L2 inner product¯ on sections of
+S 2 TeΩ∗ M → Ω relative to µb and any fixed smooth, positive definite fiber inner product on
+                            ¯
+S 2 Te∗ M , we shall evaluate
+                             2 RehwLg u, wV ui = hQu, ui + [boundary terms],
+                                     Q := [Lg , W ] − (divµb W )Lg + (L∗g − Lg )W,
+                                                                ¯
+The first two summands of Q were computed to leading order at I + to be equal to Q
+                                                                                             ¯
+in (3.25); the point now is that for αI sufficiently large and negative, Q dominates the prin-
+                                                                         ¯
+cipal symbol of the skew-adjoint part (L∗g −Lg )W ∈ w2 L∞ (Ω)Diff 2e,b (using Proposition 3.29
+and Sobolev embedding) whose bound in this space only depending on khkG˜5,(`0 ,`I ) .15 Fol-
+lowing the proof of Proposition 3.17, this gives
+                                       kuk 1,(α0 ,2αI ) ≤ C0 kLg uk 0,(α0 ,2αI ) ,                                      (3.53)
+                                           He,b                             Hb
+
+with C0 independent of h as long as khkG˜5,(`0 ,`I ) is small. One can commute any number
+b-derivatives through the equation Lg u = f as in the proof of Proposition 3.17; we give
+details in a tame setting momentarily. We content ourselves with 3 b-derivatives for now;
+thus, for a constant C3 only depending on khkG˜8,(`0 ,`I ) , we have
+                                     kuk (1;3),(α0 ,2αI ) ≤ C3 kLg uk 3,(α0 ,2αI ) .                                    (3.54)
+                                          He,b;b                             Hb
+
+  • Tame estimate. We shall localize to small neighborhoods of I + whenever convenient
+below; proofs of tame estimates away from I + follow from simplifications of the arguments
+below. Recall from the proof of Proposition 3.17 the set of commutators
+                                     X = {X0 , . . . , X5 } ⊂ Diff 1b (M ; S 2 Te∗ M )
+given by X0 = ρ0 ∂ρ0 , X1 = ρ1 ∂ρ1 , spherical vector fields X2 , X3 , X4 ∈ V(S2 ) (acting by co-
+variant differentiation on spherical 1-forms and symmetric 2-tensors in the splitting (3.12)),
+and X5 ≡ 1. The estimate (3.53) and Lemma 3.34 applied to V1 · · · Vl u for l ≤ m and
+V1 , . . . , Vl ∈ X give
+     kuk (1;m),(α0 ,2αI )
+        He,b;b
+              
+       ≤ C0 kLg uk m,(α0 ,2αI )
+                        Hb
+
+              X       X        l
+                               X        X                                                                                 
+          +                                      k(adVi1 · · · adViq Lg )V1 . . . Vc
+                                                                                   i1 . . . V
+                                                                                            ciq . . . Vl uk 0,(α 0 ,2αI )   ,
+                                                                                                            Hb
+              l≤m V1 ,...,Vl ∈X q=1 i1 <···<iq
+
+which we schematically write as
+                                                                                    
+                                                     k(adqX Lg )X l−q uk 0,(α0 ,2αI ) .
+                                                   X
+   kuk (1;m),(α0 ,2αI ) ≤ C0 kLg uk m,(α0 ,2αI ) +                                                                      (3.55)
+         He,b;b                               Hb                                                  Hb
+                                                                    q≤l≤m
+
+     15The boundedness of h   at I + comes in handy here and allows for a proof of the energy estimate
+                                11
+without the need for using the block triangular structure of Ag yet, unlike in [HV20, §4.1].
+                                           EXTERIOR STABILITY                                              29
+
+
+   Consider first the contributions from L̃g to (3.55). We can write L̃g in (3.29b) as
+                                                                k−2,(`0 ,2`I )
+                       X
+                 L̃g =    (xI aj + ãj )Pj ,  aj ∈ C ∞ , ãj ∈ Hb              ,       (3.56)
+
+where the operators Pj ∈ Diff 2e,b (M ; S 2 Te∗ M ) span Diff 2e,b (M ; S 2 Te∗ M ) over C ∞ (M ), and
+so that, for some constant C = C(k, `0 , `I ),
+                    kL̃g kk−2,(`0 ,2`I ) := max kãj k k−2,(`0 ,2`I ) ≤ CkhkG˜k,(`0 ,`I ) ;            (3.57)
+                                               j       Hb
+
+this uses: (1) the coefficients of L̃g are rational functions of up to 2 b-derivatives of h; (2) for
+k ≥ 5, Hbk−2 (Ω) is an algebra, with a Moser estimate for the norm of products (which is a
+consequence of the corresponding result on Rn , see e.g. [Tay11, §13, Proposition 3.7], upon
+passing to coordinates log ρ0 and log ρI ).
+   We will use the fact that commutators with elements Xj ∈ X preserve the space
+Diff ke,b (M ; S 2 Te∗ M ) for all k; this is clear for j = 0, 1, 5 (in which case Xj is itself an
+eb-operator), and for spherical vector fields (j = 2, 3, 4) relies on their ρ0 -independence, as
+discussed in (3.19a) and (3.19b). Thus, for 1 ≤ q ≤ l ≤ m, we have (using (3.56))
+               k(adqX L̃g )X l−q uk 0,(α0 ,2αI )
+                                    Hb
+
+                  ≤ kxI Le,b
+                          2
+                             Lbl−q uk 0,(α0 ,2αI ) + k(Lbq ã)Le,b
+                                                                2
+                                                                   Lbl−q uk 0,(α0 ,2αI )
+                                          Hb                                      Hb
+
+                  ≤ Cm kuk (1;m),(α0 ,2αI −1) + k(Lbq ã)(Le,b
+                                                            1
+                                                               Lbm−q+1 u)k 0,(α0 ,2αI ) ,              (3.58)
+                          H     e,b;b                                     H            b
+
+where we write Lba and Le,b  b for elements of Diff a and Diff b , respectively, whose precise
+                                                      b              e,b
+forms do not matter; and in passing to the second line, we used Diff 1e,b ⊂ Diff 1b . The second
+term of (3.58) is ≤ kLbq ãkρ`0 x2`I L∞ kuk (1;m−q+1),(α0 −`0 ,2(αI −`I )) ; due to the weaker weight
+                          0 I        He,b;b
+at I , we can conclude that upon working in a sufficiently small neighborhood of I + , this
+    +
+
+is bounded by a small constant times kuk (1;m),(α0 ,2αI ) and can thus be absorbed into the
+                                                   He,b;b
+left hand side of (3.55); similarly for the first term. To get a tame estimate, we use [Tay11,
+§13, Proposition 3.6] and Sobolev embedding (3.3) to bound the second term in (3.58) by
+                                                                                                           
+   Cm kLb1 ãkρ`0 x2`I L∞ kLe,b   1
+                                    uk m,(α0 −`0 ,2(αI −`I )) + kLb1 ãk m,(`0 ,2`I ) kLe,b1
+                                                                                              ukρα0 x2αI L∞
+                                       Hb                                 Hb
+              0 I                                                                                   I
+                                                                                                  0
+
+          0
+      ≤ Cm kãk 4,(`0 ,2`I ) kuk (1;m),(α0 ,2(αI −`I )) + kãk m+1,(`0 ,2`I ) kuk (1;3),(α0 ,2αI )
+                  Hb                He,b;b                       Hb                  He,b;b
+                                                                                                  
+          00
+      ≤ Cm     khkG˜6,(`0 ,`I ) kuk (1;m),(α0 ,2(αI −`I )) + khkG˜m+3,(`0 ,`I ) kLg uk 3,(α0 ,2αI ) ,
+                                 He,b;b                                             Hb
+
+where in passing to the final line we used the estimates (3.57) and (3.54). The first term only
+involves a fixed low regularity norm of h, and upon localizing to a sufficiently small (only
+depending on m) neighborhood of I + can be absorbed into the left hand side of (3.55).
+The second term already fits into the estimate (3.51).
+   Next, we decompose the main term L0g of Lg in (3.29a) into L0gm +(L0g −L0gm ), with the first
+term capturing the smooth terms and the second term capturing the terms involving h. Us-
+ing [L0gm , Xi ] ∈ xI Diff 1,1                                          0
+                           e,b;b as in Lemma 3.16, the contribution of Lgm to the second summand
+on the right in (3.55) can be estimated by Cm kxI uk (1;m),(α0 ,2αI ) = Cm kuk (1;m),(α0 ,2αI −1) ,
+                                                                He,b;b                        He,b;b
+which can again be absorbed into the left hand side of (3.55) for small xI .
+30                                                 PETER HINTZ
+
+
+     Turning to the term Ah Le,b
+                              1 of L0 − L0 , where A := A − A , we decompose A =
+                                    g    gm         h    g   gm               h
+A0h + Ãh into the ρI -independent leading order term A0h ∈ Hbk−1,1+`0 (I + ∩ Ω) plus a
+                          k−1,(1+`0 ,2`I )
+remainder term Ãh ∈ Hb                    (Ω). The contribution from Ãh to the second term on
+the right in (3.55) can be treated like the contribution from L̃g . For the contribution from
+A0h , which is linear in ∂1 h
+                            / (0) in the notation of Definition 3.20, we apply Lemma 3.33 in
+logarithmic coordinates log ρ0 , log ρI (with log ρI playing the role of x1 in the lemma) with
+n = 4, and h, m there replaced by Lb1 ∂1 h    / (0) , l − 1 where l ≤ m, so
+        k(adqX A0h )(X l−q Le,b
+                              1
+                                  u)k 0,(α0 ,2αI ) = k(adX  q−1
+                                                                adX A0h )(X l−1−(q−1) Le,b 1
+                                                                                              u)k 0,(α0 ,2αI )
+                                      Hb                                                         Hb
+                  
+           ≤ Cm kLb1 ∂1 h   / (0) k 2,1+`0 + kLe,b
+                                     Hb    (I ∩Ω)
+                                                         1
+                                                            uk m−1,(α0 −1−`0 ,2αI )
+                                                              Hb                    (Ω)
+                                                                                          
+                           1 / (0)                            1
+                    + kLb ∂1 h kH m+1,1+`0 (I + ∩Ω) kLe,b uk 0,(α0 −1−`0 ,2αI )
+                                        b                          Hb                 (Ω)
+                                                                                                
+                0
+           ≤ Cm     khkG˜4,(`0 ,`I ) kuk (1;m−1),(α0 ,2αI ) + khkG˜m+3,(`0 ,`I ) kuk 1,(α0 ,2αI ) ,
+                                       He,b;b                                       He,b
+
+We can then use (3.53) to bound the second term on the right. The contribution from Bg
+to the right hand side of (3.55) is analyzed similarly. This finishes the proof of (3.51).
+   • Estimate with sharp weights. Ag is lower triangular in the bundle splitting S 2 Te∗ M =
+ran(π CΥ )⊕ran π/ 0 ⊕ran π11 , with scalar diagonal entries that are independent of h; see (3.59a)
+below for the explicit expression.16 We may thus choose a positive definite fiber inner
+product on S 2 Te∗ M with respect to which the skew-adjoint part of Ag is as small as we like
+along I + in ρ1+`
+                0
+                    0 ∞
+                     L (I + ∩ Ω) (using only that khkG˜3,(`0 ,`I ) . 1). The calculation (3.25)
+thus shows that the condition αI < min(α0 , 0) suffices to obtain the estimate (3.51).          
+
+3.6. Recovery of decay; proof of nonlinear stability. In the splitting S 2 Te∗ M =
+ran(π C + π Υ ) ⊕ ran π / 0 ⊕ ran π11 , the endomorphisms Ag and Bg from Proposition 3.29 are
+         CΥ                    
+          A         0        0
+  Ag = A  / CΥ 0            0 ,                                                      (3.59a)
+          ACΥ11   A/ 11    A 11
+           C                                      
+              2γ           0       0     0     0
+           0             γC       0     0     0 
+     CΥ
+                                                        A11 = −2γ Υ ,
+           C                       C
+                                                   
+   A =    2γ             0      γ      0     0  ,
+          −γ Υ            0       0 −γ Υ      0 
+                0       C
+                      γ −γ     Υ   0     0    −γ Υ
+     A/ CΥ = (2∂1 hāb̄ , 0, 0, 0, 0),     ACΥ           C          Υ
+                                            11 = (0, 0, γ , −2γ , 0),        A/ 11 = − 21 ∂1 hāb̄ ,
+                            
+               0    0 0
+     Bg = B / CΥ   0 0 ,             / CΥ = (2ρ−1
+                                       B             2
+                                                 0 ∂1 hāb̄ , 0, 0, 0, 0),
+                                                                            CΥ
+                                                                           B11  = (2ρ−1    2
+                                                                                      0 ∂1 h11 , 0, 0, 0, 0).
+               CΥ
+             B11 0 0
+                                                                                                      (3.59b)
+Theorem 3.35 (Tame estimate with sharp decay). Fix `0 , `I as in Definition 3.20. Let
+k, m ∈ N0 with k ≥ m + 11. Let g = gm + r−1 h ∈ G k,(`0 ,`I ) , with h small in G˜8,(`0 ,`I ) .
+     16For g = g , a simpler version of this is (2.15a)–(2.15b).
+                m
+                                         EXTERIOR STABILITY                                                             31
+
+
+Consider f ∈ F m+8,(`0 ,`I ) (see Definition 3.30) which vanishes near Σ. Then the unique
+forward solution u of Lg u = f satisfies u ∈ G˜m,(`0 ,`I ) and a tame estimate
+                                                                                            
+             kukG˜m,(`0 ,`I ) ≤ C kf kF m+8,(`0 ,`I ) + khkG˜m+11,(`0 ,`I ) kf kF 3,(`0 ,`I ) . (3.60)
+
+Proof. For α0 = `0 and αI ∈ (−`I , 0), we can apply Proposition 3.32 to obtain u ∈
+  (1;m+8),(`0 ,2αI )
+He,b;b               (Ω) satisfying the estimate (3.51) with m + 8 in place of m. Write
+                                                                                            k−2,(`0 ,2`I )
+Lg = −2(ρI ∂ρI −Ag )(ρ0 ∂ρ0 −ρI ∂ρI )+2Bg +L[g ,               L[g ∈ (xI C ∞ (Ω)+Hb                           (Ω))Diff 2b ,
+where spherical derivatives are error terms since we work in the b-setting now. We now use
+                        2(ρI ∂ρI − Ag )(ρ0 ∂ρ0 − ρI ∂ρI )u = f + 2Bg u + L[g u                                   (3.61)
+repeatedly, together with the spectral information on Ag given in (3.59a), to prove sharp
+decay for the various components of h at I + .
+  • First improvement. Applying π CΥ to (3.61), we get
+                                                             m+8,(`0 ,2`I )         m+6,(`0 ,2(αI +`I ))
+        (ρI ∂ρI − ACΥ )(ρ0 ∂ρ0 − ρI ∂ρI )(π CΥ u) ∈ Hb                        + Hb
+                                                              m+6,(`0 ,2(αI +`I ))
+                                                       ⊂ Hb                          .
+Definition 3.20 ensures that all eigenvalues of ACΥ are > `I . Thus, we get improved decay
+                              m+6,(`0 ,2(αI +`I ))
+(ρ0 ∂ρ0 − ρI ∂ρI )(π CΥ u) ∈ Hb                    at the cost of 2 b-derivatives. Integrating this
+from Σ (see [HV20, Lemma 7.7(1)]) and using that αI + `I < `I < `0 gives
+                                                 m+6,(`0 ,2(αI +`I ))
+                                    π CΥ u ∈ Hb                         .                                        (3.62)
+
+   Applying π                                                                  / CΥ (ρ0 ∂ρ0 −
+             / 0 to (3.61) and using (3.62) to estimate the contributions from A
+               CΥ
+             / , we obtain
+ρI ∂ρI ) and B
+                                     m+6,(`0 ,2(αI +`I ))      m+5,(1+2`0 ,2(αI +`I ))            m+5,(`0 ,2(αI +`I ))
+(ρ0 ∂ρ0 −ρI ∂ρI )ρI ∂ρI (/
+                         π 0 u) ∈ Hb                        +Hb                             ⊂ Hb                              .
+                                                            m+5,(`0 ,2(αI +`I ))
+Integrating ρ0 ∂ρ0 − ρI ∂ρI gives ρI ∂ρI (/
+                                          π 0 u) ∈ Hb                               and therefore
+                                         m+5,`0                             m+5,(`0 ,2(αI +`I ))
+       π     / (0) + u,
+       /0u = u       /̃         / (0) ∈ Hb
+                                u               (I + ∩ Ω),          /̃ ∈ Hb
+                                                                    u                              .             (3.63)
+  Lastly, we apply π11 to (3.61) and use (3.62)–(3.63), and note that π
+                                                                      / 0 u is coupled to
+                 k−1,1+`0   +
+          /
+π11 u via A11 ∈ Hb        (I ∩ Ω) to obtain
+                                                                                     m+4,(`0 ,2(αI +`I ))
+  (ρI ∂ρI − A11 )(ρ0 ∂ρ0 − ρI ∂ρI )(π11 u) ∈ Hbm+4,1+2`0 (I + ∩ Ω) + Hb                                          (Ω).
+Since A11 = −2γ Υ > `I > αI + `I , integration of this implies
+           (0)                (0)                                             m+4,(`0 ,2(αI +`I ))
+ π11 u = u11 + ũ11 ,       u11 ∈ Hbm+4,1+2`0 (I + ∩ Ω),            ũ11 ∈ Hb                          (Ω). (3.64)
+
+  • Second improvement. We again apply π CΥ to (3.61); exploiting the sharper (as far as
+decay is concerned) information (3.62)–(3.64), we now get
+                                                                  m+8,(`0 ,2`I )         m+2,(`0 ,2`I )
+           (ρI ∂ρI − ACΥ )(ρ0 ∂ρ0 − ρI ∂ρI )(π CΥ u) ∈ Hb                          + Hb                   ,
+with the second term coming from the second order operator L[g acting on π              / 0 u, π11 u.
+                                  m+2,(`  ,2`I )
+Integrating this gives π CΥ u ∈ Hb      0
+                                                 . For π/ 0 u, this improved information gives
+                                                                 m+1,(`0 ,2`I )
+                        ρI ∂ρI (ρ0 ∂ρ0 − ρI ∂ρI )(/ π 0 u) ∈ Hb                 ,
+32                                                   PETER HINTZ
+
+                                m+1,(`0 ,2`I )
+                   /̃ ∈ Hb
+which implies that u                             in (3.63). This in turn gives
+                                                                                          m,(`0 ,2`I )
+         (ρI ∂ρI − A11 )(ρ0 ∂ρ0 − ρI ∂ρI )(π11 u) ∈ Hbm+4,1+2`0 (I + ∩ Ω) + Hb                           (Ω),
+                          m,(` ,2` )
+and hence ũ11 ∈ Hb 0 I (Ω) in (3.64). This demonstrates that u ∈ G m,(`0 ,`I ) . The
+tame estimate (3.60) follows from that in Proposition 3.32 together with tame estimates
+for products, as already exploited in the proof of Proposition 3.32.                 
+Corollary 3.36 (Nonlinear stability near the far end). Let Ω and Σ be as in Definition 3.20
+and Lemma 3.24, and consider the quasilinear wave operator P (g) from Definition 3.27.
+Let `0 > 0, and let `I ∈ (0, min(`0 , 21 )). Suppose h0 , h1 ∈ Hb∞,`0 (Σ; S 2 Te∗ M ); putting
+k(h0 , h1 )km := kh0 kH m+1,`0 + kh1 kH m,`0 , assume that (h0 , h1 ) is small in the sense that
+                            b                    b
+k(h0 , h1 )k22 < C where C = C(k(h0 , h1 )k2433 ), with C = C(q) positive and continuous in
+q ∈ [0, ∞).17 Then the initial value problem
+                             P (gm + r−1 h) = 0,           (h, LxI h)|Σ = (h0 , h1 )                            (3.65)
+has a unique solution h ∈ G˜∞,(`0 ,`I ) .18
+  In particular, if the induced metric and second fundamental form of g := gm + r−1 h ∈
+G ∞,(`0 ,`I ) at Σ satisfy the constraint equations, and Υ
+                                                          E Υ (g; gm ) = 0 at Σ, then g solves the
+Einstein vacuum equations Ric(g) = 0 in the gauge ΥE Υ (g; gm ) = 0.
+Remark 3.37 (Initial data). Given geometric initial data (i.e. a Riemannian metric and
+second fundamental form) on Σ satisfying the constraint equations, it is easy to construct
+h0 , h1 so that g = gm + r−1 h, with h having initial data h0 , h1 at Σ, attains these data at
+Σ and satisfies ΥE Υ (g; gm ) = 0 at Σ, see e.g. [HV20, Lemma 6.2] (for a slightly different
+choice of gauge).
+
+Proof of Corollary 3.36. While so far we have only discussed forcing problems, our energy
+estimate based arguments apply to initial value problems as well. Alternatively, one can
+piece together a short time solution hin on xI−1 ([ 21 c, c]), say, with the forward solution of
+                        Pfw (h) := ρI ρ−3 P gm + r−1 (χhin + h) = 0,
+                                                                     
+
+                                                                         ∞,(`0 ,∞)
+where χ ∈ Cc∞ (( 21 c, c]) is 1 on [ 34 c, c]. Since Pfw (h) ∈ Hb                    (Ω; S 2 Te∗ M ) is small in
+ 22,(` ,1)
+Hb 0 (Ω) and has support in xI−1 ([ 12 c, 43 c]), Nash–Moser iteration can be applied to the
+nonlinear map
+                                  G˜∞,(`0 ,`I ) 3 h 7→ Pfw (h) ∈ F ∞,(`0 ,`I )
+in view of Corollary 3.31 and Theorem 3.35, upon restricting to inputs h vanishing on
+xI−1 ([ 21 c, c]). Indeed, applying the main theorem of [SR89] with loss of derivatives parameter
+d = 11 (cf. (3.60)) produces the solution of (3.65); here, 2433 = 16d2 + 43d + 24.
+  The second part is standard: given a solution g = gm + r−1 h of (3.65) satisfying
+the constraint equations and the gauge condition initially, one first concludes that also
+L∂xI ΥE Υ (g; gm ) = 0 at Σ. The second Bianchi identity implies the homogeneous wave-
+                        ∗
+type equation 2δg Gg δg,E C (ΥE Υ (g; gm )) = 0 which gives ΥE Υ (g; gm ) ≡ 0 and therefore, by
+
+definition of P (g), also Ric(g) = 0.                                                         
+     17Thus, there exists  > 0 so that any (h , h ) with k(h , h )k
+                                              0   1          0   1 2433 <  is small in this sense.
+     18Recall the causal structure of Ω recorded in Lemma 3.6.
+                                          EXTERIOR STABILITY                                              33
+
+
+Remark 3.38 (Gravitational radiation and Bondi mass). Given a Ricci-flat metric g =
+gm + r−1 h ∈ G ∞,(`0 ,`I ) in the gauge ΥE Υ (g; gm ) = 0, one can (with some effort) adapt the
+arguments in [HV20, §8] to identify the Bondi mass at retarded time u := −ρ−1     0 = t − r∗ as
+
+                                 γΥ
+                                    Z
+                                          (0)
+              MB (u) = m +               h dg/,        S(u) := I + ∩ ρ−1
+                                                                       0 (−1/u),
+                                 4π S(u) 11
+using the notation of Definition 3.20. By (3.47), MB (u) satisfies the mass loss formula
+                                              Z
+                           d              1
+                              MB (u) = −               / (0) |2g−1 dg/.
+                                                   |∂u h
+                          du             32π S(u)              /
+
+
+Remark 3.39 (Polyhomogeneity of the metric). The methods of [HV20, §7] apply, mutatis
+mutandis, to demonstrate the polyhomogeneity of the spacetime metric g = gm + r−1 h on
+M provided the initial data h0 , h1 are polyhomogeneous. Since the metric perturbation h
+here has stronger decay at I + compared to the reference, the index sets will be smaller
+than in [HV20, Theorem 7.1].
+
+
+    Appendix A. Constraint damping and gauge change for the Maxwell
+                                     equations
+
+   As a simpler analogue to the Einstein vacuum equations, we consider the Maxwell equa-
+tions for a 1-form (gauge potential) A on the domain of dependence t < r − 1 of the comple-
+ment of the ball of radius 1 inside t−1 (0) inside Minkowski space (R4 , g), g = −dx0 dx1 +r2 g/,
+                                                δg dA = 0.                                           (A.1)
+A standard way to break the gauge invariance A → A + dχ is the imposition of the Lorenz
+gauge δg A = 0. The most simple-minded gauge-fixed Maxwell equations are then δg dA +
+dδg A = 0; this is the tensor wave equation on 1-forms on (R4 , g). Constraint damping and
+a gauge change amount to modifications in the second, gauge breaking, term: letting
+                           dE C := d + 2γ C cC ,      δg,E Υ := δg + 2γ Υ ιcΥ
+for E • = (c• , γ • ), • = C, Υ, we consider
+                                PE0 C ,E Υ A := δg dA + dE C δg,E Υ A = 0.                           (A.2)
+
+On Minkowski space, we concretely take cC = cΥ = r−1 dt, γ C > 0, γ Υ < 0. Writing 1-forms
+in the splitting (3.12), we compute on functions, resp. 1-forms,
+                                                                C
+                    ∂0                                            γ
+            d =  ∂1  ,                         dE C − d = r−1 γ C  ,
+                   r−1 d
+                       /                                           0
+           δg = (2r−2 ∂1 r2 , 2r−2 ∂0 r2 , r−1 /δ),   δg,E Υ − δg = r−1 (−2γ Υ , −2γ Υ , 0).
+In the notation of §3.1 and Lemma 3.6, recall that ∂0 , r−1 d/, r−1 /δ ∈ xI Ve,b (M ) decay at
+I , whereas ∂1 = ρ0 (ρ0 ∂ρ0 − ρI ∂ρI ) does not; the analogue of Proposition 3.29 then reads
+  +
+
+
+    L := ρI ρ−3 PE0 C ,E Υ ρ = L0 + L̃,
+       L0 = −2(ρI ∂ρI − SE C ,E Υ )(ρ0 ∂ρ0 − ρI ∂ρI ) + xI2 ∆,
+                                                            /           L̃ ∈ xI Diff 2e,b (M ; Te∗ M ),
+34                                           PETER HINTZ
+
+                      γC
+                                        
+                           0   0
+                    C
+       SE C ,E Υ = γ −γ Υ −γ Υ 0 .
+                  
+                      0    0   0
+Thus, if ω = (ω0 , ω1 , ω/ ) solves Lω = 0 with sufficiently decaying initial data, then ω0
+(the Maxwell analogue of π C h in Definition 3.20 or φ3 in the model (1.8)) and ω1 (the
+Maxwell analogue of π Υ h or φ4 ) decay at I + , while ω
+                                                       / has a leading order term at I + . For
+initial data satisfying the Maxwell constraint equations and the gauge condition δg,E Υ ω =
+0 initially, A := r−1 ω solves (A.1) and globally satisfies the gauge condition (using an
+argument in which the Bianchi identity δg Gg Ric(g) ≡ 0 is replaced by δg δg ≡ 0)
+                                              δg,E Υ A = 0.                                         (A.3)
+
+   Now to leading order at I + , this gauge condition reads ∂1 ω0 = 0 (independently of
+γ Υ ) and thus, by itself, only recovers the improved decay of ω0 at I + . The improvement
+coming from the gauge change encoded by E Υ only arises once one considers (A.3) together
+with the Maxwell equations (A.1); on an algebraic level, the gauge condition (A.3) allows
+one to exchange occurrences of ∂1 ω0 in (A.1) (in particular in second order terms ∂12 ω0 ,
+which do appear for (A.1) but not for gauge-fixed equations such as (A.2)) by lower order
+terms in the sense of decay, and one particular such combination is (A.2) which implies the
+desired improved decay of ω1 due to the structure of SE C ,E Υ .
+   We give a more conceptual (but more abstract) reason for the fact that the gauge change
+improves decay for a component (ω1 ) other than ω0 (which is affected by constraint damping
+and the accompanying improved decay of the gauge condition), based on duality consid-
+erations. Namely, since d∗E C = δg,E C , constraint damping with strength γ C > 0, resp. a
+gauge change with strength γ Υ < 0, is dual to a gauge change with strength γ C > 0, resp.
+constraint damping with strength γ Υ < 0 (note the ‘wrong’ signs), in the sense that E Υ and
+E C get interchanged when passing from PE0 C ,E Υ in (A.2) to its adjoint (PE0 C ,E Υ )∗ = PE0 Υ ,E C .
+Taking for simplicity E C = 0, ‘negative’ constraint damping (encoded by E Υ for the adjoint
+operator) allows one to solve the adjoint (thus, backwards) forcing problem (P0,E      0     ∗
+                                                                                          Υ ) ũ = f
+                                                                                                     ˜
+for ũ, f˜ having additional terms with more growth at I + than without ‘inverse’ constraint
+damping—concretely, f˜ may have growing contributions which are sections of the bundle
+hdx0 + dx1 i spanned by the nonzero eigenvector of SE Υ ,0 , or equivalently f˜ lies in a space
+of more growing 1-forms so that π f˜ has standard bounds, with π any bundle projection
+with ker π = hdx0 + dx1 i. Dually, this means that one can solve the forward problem for
+P0,E Υ ω = f on function spaces encoding extra decay in certain components—concretely,
+for suitably decaying f , the solution ω is the sum of a 1-form with improved decay and
+a 1-form valued in ran π ∗ = (ker π)⊥ = hdx0 − dx1 i ⊕ rT ∗ S2 with standard r−1 decay at
+I + . Since the annihilator of ran π ∗ is ∂0 + ∂1 , this means that ω0 + ω1 has improved decay.
+Combined with constraint damping (which gives the improved decay of ω0 as discussed
+after (A.3)), this finally provides improved decay of ω1 . Analogous remarks apply to the
+(linearized) gauge-fixed Einstein equations; see Remark 2.3.
+
+
+                                             References
+[ABBM19]     Lars Andersson, Thomas Bäckdahl, Pieter Blue, and Siyuan Ma. Stability for linearized gravity
+             on the Kerr spacetime. Preprint, arXiv:1903.03859, 2019.
+                                        EXTERIOR STABILITY                                            35
+
+
+[AGR17]   Pierre Albin and Jesse Gell-Redman. The index formula for families of Dirac type operators
+          on pseudomanifolds. Preprint, arXiv:1712.08513, 2017.
+[BC16]    Lydia Bieri and Piotr T. Chruściel. Future-complete null hypersurfaces, interior gluings, and
+          the trautman-bondi mass. Proceedings of the Harvard Center for Mathematical Sciences and
+          Applications, to appear, 2016.
+[BFHR99]  Othmar Brodbeck, Simonetta Frittelli, Peter Hübner, and Oscar A Reula. Einstein’s equa-
+          tions with asymptotically stable constraint propagation. Journal of Mathematical Physics,
+          40(2):909–923, 1999.
+[BvdBM62] H. Bondi, M. G. J. van der Burg, and A. W. K. Metzner. Gravitational waves in general
+          relativity. VII. Waves from axi-symmetric isolated systems. Proceedings of the Royal Society
+          of London. Series A, Mathematical and Physical Sciences, pages 21–52, 1962.
+[BZ09]    Lydia Bieri and Nina Zipser. Extensions of the stability theorem of the Minkowski space in
+          general relativity, volume 45. American Mathematical Society, 2009.
+[CB52]    Yvonne Choquet-Bruhat. Théorème d’existence pour certains systèmes d’équations aux
+          dérivées partielles non linéaires. Acta mathematica, 88(1):141–225, 1952.
+[CD03]    Piotr T. Chrusciel and Erwann Delay. On mapping properties of the general relativistic con-
+          straints operator in weighted function spaces, with applications. Mem. Soc. Math. France,
+          94:1–103, 2003.
+[Chr91]   Demetrios Christodoulou. Nonlinear nature of gravitation and gravitational-wave experiments.
+          Physical Review Letters, 67(12):1486, 1991.
+[Chr17]   Piotr T. Chruściel. Long time existence from interior gluing. Classical and Quantum Gravity,
+          34(14):145016, 2017.
+[CK93]    Demetrios Christodoulou and Sergiu Klainerman. The global nonlinear stability of the
+          Minkowski space, volume 41 of Princeton Mathematical Series. Princeton University Press,
+          Princeton, NJ, 1993.
+[Cor00]   Justin Corvino. Scalar curvature deformation and a gluing construction for the Einstein con-
+          straint equations. Comm. Math. Phys., 214(1):137–189, 2000.
+[DHR19]   Mihalis Dafermos, Gustav Holzegel, and Igor Rodnianski. The linear stability of the Schwarz-
+          schild solution to gravitational perturbations. Acta Mathematica, 222:1–214, 2019.
+[DHRT21]  Mihalis Dafermos, Gustav Holzegel, Igor Rodnianski, and Martin Taylor. The nonlinear stabil-
+          ity of the Schwarzschild solution to gravitational perturbations. Preprint, arXiv:2104.08222,
+          2021.
+[FJS21]   David Fajman, Jérémie Joudioux, and Jacques Smulevici. The Stability of the Minkowski
+          space for the Einstein-Vlasov system. Anal. PDE, 14(2):425–531, 2021. doi:10.2140/apde.
+          2021.14.425.
+[Fri86]   Helmut Friedrich. On the existence of n-geodesically complete or future complete solutions of
+          Einstein’s field equations with smooth asymptotic structure. Comm. Math. Phys., 107(4):587–
+          609, 1986. doi:10.1007/BF01205488.
+[GCHMG05] Carsten Gundlach, Gioel Calabrese, Ian Hinder, and José M. Martı́n-Garcı́a. Constraint damp-
+          ing in the Z4 formulation and harmonic gauge. Classical and Quantum Gravity, 22(17):3767,
+          2005.
+[GL91]    C. Robin Graham and John M. Lee. Einstein metrics with prescribed conformal infinity on
+          the ball. Adv. Math., 87(2):186–225, 1991.
+[HHV21]   Dietrich Häfner, Peter Hintz, and András Vasy. Linear stability of slowly rotating Kerr black
+          holes. Inventiones mathematicae, 223:1227–1406, 2021. doi:10.1007/s00222-020-01002-4.
+[Hin18]   Peter Hintz. Non-linear Stability of the Kerr–Newman–de Sitter Family of Charged Black
+          Holes. Annals of PDE, 4(1):11, Apr 2018. doi:10.1007/s40818-018-0047-y.
+[HV18]    Peter Hintz and András Vasy. The global non-linear stability of the Kerr–de Sitter family of
+          black holes. Acta mathematica, 220:1–206, 2018. doi:10.4310/acta.2018.v220.n1.a1.
+[HV20]    Peter Hintz and András Vasy. Stability of Minkowski space and polyhomogeneity of the metric.
+          Annals of PDE, 6(2), 2020. doi:10.1007/s40818-020-0077-0.
+[HV23]    Peter Hintz and András Vasy. Microlocal analysis near null infinity of asymptotically flat
+          spacetimes. Preprint, 2023.
+36                                            PETER HINTZ
+
+
+[IP22]        Alexandru D. Ionescu and Benoı̂t Pausader. The Einstein–Klein–Gordon Coupled System:
+              Global Stability of the Minkowski Solution, volume 213 of Annals of Mathematics Studies.
+              Princeton University Press, Princeton, NJ, 2022. doi:doi:10.1515/9780691233031.
+[Kei18]       Joseph Keir. The weak null condition and global existence using the p-weighted energy method.
+              Preprint, arXiv:1808.09982, 2018.
+[Kla86]       Sergiu Klainerman. The null condition and global existence to nonlinear wave equations. In
+              Nonlinear systems of partial differential equations in applied mathematics, Part 1 (Santa Fe,
+              N.M., 1984), Lectures in Appl. Math., pages 293–326. Amer. Math. Soc., Providence, RI,
+              1986.
+[KN03]        Sergiu Klainerman and Francesco Nicolò. The evolution problem in general relativity, vol-
+              ume 25 of Progress in Mathematical Physics. Birkhäuser Boston, Inc., Boston, MA, 2003.
+              doi:10.1007/978-1-4612-2084-8.
+[KS21a]       Sergiu Klainerman and Jérémie Szeftel. Global Nonlinear Stability of Schwarzschild Spacetime
+              under Polarized Perturbations: (AMS-210). Princeton University Press, 2021. doi:doi:10.
+              1515/9780691218526.
+[KS21b]       Sergiu Klainerman and Jérémie Szeftel. Kerr stability for small angular momentum. Preprint,
+              arXiv:2104.11857, 2021.
+[Lin17]       Hans Lindblad. On the Asymptotic Behavior of Solutions to the Einstein Vacuum Equations
+              in Wave Coordinates. Communications in Mathematical Physics, 353(1):135–184, Jul 2017.
+              doi:10.1007/s00220-017-2876-z.
+[LM15]        Philippe G. LeFloch and Yue Ma. The global nonlinear stability of Minkowski space for self-
+              gravitating massive fields. Communications in Mathematical Physics, pages 1–63, 2015.
+[LR03]        Hans Lindblad and Igor Rodnianski. The weak null condition for Einstein’s equations. Comptes
+              Rendus Mathematique, 336(11):901–906, 2003.
+[LR05]        Hans Lindblad and Igor Rodnianski. Global existence for the Einstein vacuum equations in
+              wave coordinates. Comm. Math. Phys., 256(1):43–110, 2005.
+[LR10]        Hans Lindblad and Igor Rodnianski. The global stability of Minkowski space-time in harmonic
+              gauge. Ann. of Math. (2), 171(3):1401–1477, 2010.
+[LT20]        Hans Lindblad and Martin Taylor. Global Stability of Minkowski Space for the Einstein–Vlasov
+              System in the Harmonic Gauge. Archive for Rational Mechanics and Analysis, 235(1):517–633,
+              2020. doi:10.1007/s00205-019-01425-1.
+[Maz91]       Rafe Mazzeo. Elliptic theory of differential edge operators I. Communications in Partial Dif-
+              ferential Equations, 16(10):1615–1664, 1991. doi:10.1080/03605309108820815.
+[Mel93]       Richard B. Melrose. The Atiyah-Patodi-Singer index theorem, volume 4 of Research Notes in
+              Mathematics. A K Peters, Ltd., Wellesley, MA, 1993. doi:10.1016/0377-0257(93)80040-i.
+[Pre05]       Frans Pretorius. Evolution of Binary Black-Hole Spacetimes. Phys. Rev. Lett., 95:121101, 2005.
+[She22]       Dawei Shen. Stability of Minkowski spacetime in exterior regions. Preprint, arXiv:2211.15230,
+              2022.
+[SR89]        Xavier Saint-Raymond. A simple Nash–Moser implicit function theorem. Enseign. Math. (2),
+              35(3-4):217–226, 1989.
+[Tay11]       Michael E. Taylor. Partial differential equations III. Nonlinear equations, volume 117 of
+              Applied Mathematical Sciences. Springer, New York, second edition, 2011. doi:10.1007/
+              978-1-4419-7049-7.
+[Tay17]       Martin Taylor. The global nonlinear stability of Minkowski space for the massless Einstein–
+              Vlasov system. Annals of PDE, 3(1):9, 2017.
+[Wan10]       Fang Wang. Radiation field for vacuum Einstein equation. PhD thesis, Massachusetts Institute
+              of Technology, 2010.
+[Wan22]       Xuecheng Wang. Global stability of the Minkowski spacetime for the Einstein–Vlasov system.
+              Preprint, arXiv:2210.00512, 2022.
+
+     Department of Mathematics, ETH Zürich, Rämistrasse 101, 8092 Zürich, Switzerland
+     Email address: peter.hintz@math.ethz.ch
+

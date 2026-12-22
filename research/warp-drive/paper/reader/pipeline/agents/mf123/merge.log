@@ -1,0 +1,76 @@
+== base check
+item 2 old (base): 87-ten-l5.md own=1 all=1 at line 11 OK
+item 3 old (base): 87-ten-l5.md own=1 all=1 at line 446 OK
+item 4 old (base): 87-ten-l5.md own=1 all=1 at line 568 OK
+item 5a old (base): 87-ten-l5.md own=1 all=1 at line 584 OK
+item 5b old (base): 87-ten-l5.md own=1 all=1 at line 595 OK
+item 6 old (base): 87-ten-l5.md own=1 all=1 at line 598 OK
+item 7 old (base): 87-ten-l5.md own=1 all=1 at line 1150 OK
+item 8 old (base): 87-ten-l5.md own=1 all=1 at line 1153 OK
+item 9 old (base): 87-ten-l5.md own=1 all=1 at line 1180 OK
+item 10a old (base): 87-ten-l5.md own=1 all=1 at line 1204 OK
+item 10b old (base): 87-ten-l5.md own=1 all=1 at line 1207 OK
+item 10c old (base): 87-ten-l5.md own=1 all=1 at line 1212 OK
+item 11 old (base): 87-ten-l5.md own=1 all=1 at line 1229 OK
+item 12 old (base): 90-scope.md own=1 all=1 at line 230 OK
+item 13 old (base): 01-introduction.md own=1 all=1 at line 157 OK
+item 14 old (base): 03-theorems.md own=1 all=1 at line 394 OK
+item 15 old (base): 00-front.md own=1 all=1 at line 38 OK
+item 16i old (base): 95-standard-results.md own=1 all=1 at line 761 OK
+item 17ii old (base): 98-references.md own=1 all=1 at line 39 OK
+item 1 anchor (base): 87-ten-l5.md own=1 all=1 at line 1146 OK
+item 16 anchor (base): last line of thm:std-ctg-neighbourhood at 502 'suitable Sobolev spaces" (p. 3).'
+new labels 31 none defined in chapters
+== apply in order
+item 2 old (at its turn): 87-ten-l5.md own=1 all=1 at line 11 OK
+item 3 old (at its turn): 87-ten-l5.md own=1 all=1 at line 450 OK
+item 4 old (at its turn): 87-ten-l5.md own=1 all=1 at line 572 OK
+item 5a old (at its turn): 87-ten-l5.md own=1 all=1 at line 589 OK
+item 5b old (at its turn): 87-ten-l5.md own=1 all=1 at line 602 OK
+item 6 old (at its turn): 87-ten-l5.md own=1 all=1 at line 606 OK
+item 7 old (at its turn): 87-ten-l5.md own=1 all=1 at line 1161 OK
+item 8 old (at its turn): 87-ten-l5.md own=1 all=1 at line 1165 OK
+item 9 old (at its turn): 87-ten-l5.md own=1 all=1 at line 1183 OK
+item 10a old (at its turn): 87-ten-l5.md own=1 all=1 at line 1203 OK
+item 10b old (at its turn): 87-ten-l5.md own=1 all=1 at line 1206 OK
+item 10c old (at its turn): 87-ten-l5.md own=1 all=1 at line 1211 OK
+item 11 old (at its turn): 87-ten-l5.md own=1 all=1 at line 1229 OK
+item 12 old (at its turn): 90-scope.md own=1 all=1 at line 230 OK
+item 13 old (at its turn): 01-introduction.md own=1 all=1 at line 157 OK
+item 14 old (at its turn): 03-theorems.md own=1 all=1 at line 394 OK
+item 15 old (at its turn): 00-front.md own=1 all=1 at line 38 OK
+item 16i old (at its turn): 95-standard-results.md own=1 all=1 at line 761 OK
+item 17ii old (at its turn): 98-references.md own=1 all=1 at line 39 OK
+item 1 anchor (at its turn): 87-ten-l5.md own=1 all=1 at line 1157 OK
+item 1 inserted 787 lines at line 1159
+item 16 (ii) appended 14 lines after line 502 ; (iii) 12 lines at 518
+wrote 87-ten-l5.md
+wrote 90-scope.md
+wrote 01-introduction.md
+wrote 03-theorems.md
+wrote 00-front.md
+wrote 95-standard-results.md
+wrote 98-references.md
+== after
+item 2: new at 87-ten-l5.md:11-23 (all=1), old left=0
+item 3: new at 87-ten-l5.md:450-451 (all=1), old left=0
+item 4: new at 87-ten-l5.md:572-579 (all=1), old left=0
+item 5a: new at 87-ten-l5.md:589-594 (all=1), old left=0
+item 5b: new at 87-ten-l5.md:602-604 (all=1), old left=0
+item 6: new at 87-ten-l5.md:606-612 (all=1), old left=0
+item 7: new at 87-ten-l5.md:1949-1951 (all=1), old left=0
+item 8: new at 87-ten-l5.md:1953-1969 (all=1), old left=0
+item 9: new at 87-ten-l5.md:1971-1982 (all=1), old left=0
+item 10a: new at 87-ten-l5.md:1991-1992 (all=1), old left=0
+item 10b: new at 87-ten-l5.md:1994-1997 (all=1), old left=0
+item 10c: new at 87-ten-l5.md:1999-2001 (all=1), old left=0
+item 11: new at 87-ten-l5.md:2017-2027 (all=1), old left=0
+item 12: new at 90-scope.md:230-245 (all=1), old left=0
+item 13: new at 01-introduction.md:157-159 (all=1), old left=0
+item 14: new at 03-theorems.md:394-396 (all=1), old left=0
+item 15: new at 00-front.md:38-39 (all=1), old left=0
+item 16i: new at 95-standard-results.md:788-796 (all=1), old left=0
+item 17ii: new at 98-references.md:39-40 (all=1), old left=0
+block 1: 87-ten-l5.md:1159-1945 count 1
+block 16ii: 95-standard-results.md:503-516 count 1
+block 16iii: 95-standard-results.md:518-529 count 1

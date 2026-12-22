@@ -1,0 +1,10 @@
+g^{vv}, g^{vR}, g^{RR} = [0, exp(-psi(vh, R)), f(vh, R)]
+G = g(T,T) = -(f(vh, R)*exp(psi(vh, R)) - 2)*exp(psi(vh, R))  expected q(2-qf): True
+g^-1(dtau,dtau) + N^-2 = 0 with N=(2/q-f)^(-1/2): True
+n^vh - N/q: 0  n^R - N(qf-1)/q: 0
+g(nabla_T T, n) - N N_kappa: 0
+kappa - stated: 0
+N_s - N/q: 0
+Y_s components (should be prop. to (1,1)): [(f(vh, R)*exp(psi(vh, R)) - 1)*exp(-psi(vh, R))/(f(vh, R)*exp(psi(vh, R)) - 2), (f(vh, R)*exp(psi(vh, R)) - 1)*exp(-psi(vh, R))/(f(vh, R)*exp(psi(vh, R)) - 2)]  Y^R - (1-qf)/G: 0  Y^vh - Y^R: 0
+N_s^2 G - 1: 0  N_s^2 - G Y^2 - f: 0
+vacuum N_kappa - stated: 0

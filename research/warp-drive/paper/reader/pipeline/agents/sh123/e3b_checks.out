@@ -1,0 +1,11 @@
+seed: K/K_0 - 1: interior |x|<=0.9: min -0.000, max 0.000; at |x| >= 0.99: min -0.000, max 0.000
+approximant: K/K_0 - 1: interior |x|<=0.9: min -0.882, max 23.742; at |x| >= 0.99: min -0.447, max 23.231
+ratio ||2Riem|| approx/seed on |x|<=0.5     : median 2.366, 90% 18.965, max 40.496
+ratio ||2Riem|| approx/seed on 0.5<|x|<=0.9 : median 2.504, 90% 19.255, max 45.395
+ratio ||2Riem|| approx/seed on 0.9<|x|<0.99 : median 2.546, 90% 19.497, max 46.203
+ratio ||2Riem|| approx/seed on |x|>=0.99    : median 2.559, 90% 19.455, max 46.258
+largest ratio at u = -4.0000, v = 1.4915, x = 0.99990 (approx 0.943, seed 0.020)
+approx ||2Riem|| max over (u, v) at x = -1+1e-4, -0.999, -0.99, 0, 0.99, 0.999, 1-1e-4: ['17.374', '17.365', '17.273', '8.245', '13.588', '13.663', '13.671']
+seed on Pi, both           : log10 F^2 = 18.88
+seed on Pi, curvature only : log10 F^2 = 12.09
+seed on Pi, frame only     : log10 F^2 = 12.87

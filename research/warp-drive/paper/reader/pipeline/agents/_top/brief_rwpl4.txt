@@ -1,0 +1,118 @@
+You are R-WP-L4, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional
+Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A builder, WP-L4, has built the order-four letters
+Λ_4 and Λ^R_4 of def:tl5-hfg-graded and the inputs of 𝒞_f (𝒢^Φ_(k) per element at the case μ, k ≤ 4) as two new job
+kinds of the jets pass (`L4 LEV CHUNK` and `CF I J`), delivered as a patch against R-WP-D's fixed code, which the long
+run p1A is running now. Its main claims:
+- decision: Λ_4 and Λ^R_4 enter later through their own claimable job kind, not through a version-2 store or addq; only
+  level 0 (2,880 cells for (1, D_A)) is computed and every finer cell takes min(own raw = +inf, parent), i.e. its
+  level-0 ancestor's record; by default the new jobs run only once the letters are DONE, so K₃ never waits for them;
+- why level 0 suffices: only package P reads Λ_4, Λ^R_4 (WPP §2.4; k3b.k3 sets Lk[4] = 0), and multiplying Lk4 and LR4
+  by 10 moves package P's grq by at most +0.55 % and the K family not at all (computed);
+- PROVED: the L4 record's L4x, LR4, L4 and lev_<kind>_3 are upper ends over each cell for the run's background table,
+  given the engine's ball and Taylor-model arithmetic (report §2: order-6 jets, the words built by letters.py's calls,
+  nval, the real-word triangle inequality with SAFE4 = 1 + 4·10⁻¹², Λ_4 = max(Λ_3, L4x), child ∩ parent, +inf on
+  failure);
+- 𝒞_f: `CF I J` runs prodbg.gphi_element_prod unchanged at μ = mu_up(case μ), kmax 4, with R-PHI-F's fast phic
+  recommended and stage 2 one cell at a time (s2batch 1), which it says changes memory and cost, not numbers;
+- validation: Λ_4 word by word against RIG-S1's lie5c (largest relative difference 8.9e-11 at 4 points; at 108 points
+  every value inside its cell's upper end, the ends 1.9–13.6× the largest float value in the cell), negative controls
+  (order-6 coefficients zeroed, the other seed's table, order-2 and order-3 levels); 𝒞_f by PHI-G's test (c) at μ = 1e-5,
+  a phic mutant rejected, a μ wrong by ×100 downward not caught (recorded as a limit);
+- selftest 62 of 62, the first 34 lines byte-identical to R-WP-D's run, the 28 new checks each with a negative control;
+- costs: Λ_4 level 0 43–88 CPU-h (estimated, extrapolated from 2–12-cell jobs), 𝒞_f fast phic about 34 CPU-h for 5,184
+  cells (computed on one slice), adopted phic about ×8; a version-2 store +147 to +412 CPU-h on the K₃ critical path;
+  39–61 h of wall time added after DONE on p1A's two workers;
+- run instructions (report §9): stop p1A's workers, keep v1, patch, selftest, enable, resume.
+Your job is to find out whether these claims are true, whether the quantities are the text's, and whether the patch and
+§9's commands are safe on the long run that is running now. Nothing WP-L4 says counts until you have checked it.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 2661ac43. Absolute paths. Scratchpad /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad,
+  written S/ below. Work in S/rwpl4/ only.
+
+WHAT YOU READ.
+- The report: notes/reports/WP-L4.md (md5 b62370d6; the builder's hand-back report, saved and rewrapped by the
+  coordinator, content identical to S/reader/reports/WP-L4.md 47532e95). Its decision in full: S/wpl4/DECISION.md
+  (eb3f0878). WP-L4's task: S/brief_wpl4.txt and its resume brief S/brief_wpl4r.txt. Its working log: S/wpl4/NOTES.md.
+- The code: S/wpl4/patch/ (wpd.py.diff c81f4697, worker.sh.diff df0ff655, l4/letters6.py 82e9bb8c, l4/phic_fast.py
+  1871c3b7, MD5SUMS), the patched copy S/wpl4/wpd5/ (wpd.py 0f8a467e, run/worker.sh bf878311), logs/ (st6.log,
+  st_fixorig.log, e2e_l4.log, e2e_cf*.log, j*.log, o6_4.log, f5_4.log, chain*.out), meas/, ref/, runs/.
+- What it builds on: notes/reports/WP-D.md (R-WP-D's fixed copy) and notes/reviews/R-WP-D.md; S/wpdp/ (the long run's
+  code: wpd.py 1477e3e6, run/worker.sh dfb8bd63, run/wpd_run.sh 5ddaf2fa) read only; notes/reports/WPP.md and
+  notes/reviews/R-WPP.md (package P, its P1 and grq, §2.4); notes/reports/PHI-*.md, notes/reviews/R-PHI-C.md, R-PHI-G.md,
+  R-PHI-F.md, R-PHI-F-addendum.md and S/rphif/code_fix/ (the fast phic); RIG-S1's lie5c (S/rig, copied to S/wpl4/ref/lie);
+  notes/reports/WP-CPL.md and notes/reviews/R-WP-CPL.md (the other module waiting to run on p1A after DONE.json).
+- The text: chapters/87-ten-l5.md (md5 134adfed): def:tl5-hfg-graded (about 5204), where Λ_k, Λ^R_k and their use in
+  the level-4 estimate are defined; 𝒞_f (about 10509) and lem:tl5-hfphi-residual (about 10564), lem:tl5-hfxi-residual
+  (b)/(c) (j′ ≤ N = 4); the case μ of each case.
+
+CHECK:
+1. The quantities: that L4x is the text's |B| ≤ 3 bound for the four kinds (|ℒ^B π^Z|, |ℒ^B Γ′[π^Z]|, |ℒ^B D̂Γ′[π^Z]|,
+   |D̂ℒ^B Γ′[π^Z]|, Z ∈ Γ) in the text's norm, and LR4 the |B| = 4 bound of R̂; that N = 6 jets carry every derivative
+   these words need (the counts 4, 5, 6, 6 and 6, control N1′); that Λ_4 = max(Λ_3, L4x) is what the text's
+   monotonicity allows and that the stored Λ_3 it uses is the already intersected one. A different norm or word set is
+   an M finding even if the bound holds.
+2. Outwardness, line by line in letters6.py against letters.py: the walk order (the claim that letters6 at N = 5
+   reproduces letters.py's letters bit for bit — rerun it if under about 300 CPU-s), nval, expand_abs, the only4 column
+   set (the 38 shortened labels), the γ_(n+1) argument for SAFE4, +inf on non-finite values, batch halving.
+3. Child ∩ parent and level 0 only: that a finer cell's record is a valid upper end; that package P can use it as it
+   stands; the ×10 sensitivity (+0.55 % of grq) against its log — computed or estimated, and over which inputs.
+4. 𝒞_f: that 𝒢^Φ_(k)(V_ℓ) at mu_up(μ) with kmax 4 is what 𝒞_f and 𝒢^q need (which j′, which μ per case); that 𝒢^Φ is
+   nondecreasing in μ as used; that the fast phic is R-PHI-F's confirmed fixed copy (md5) and computes the same quantity;
+   that s2batch 1 changes no number (the bitwise claim at tB2 element (2, 1)); the ×100-in-μ blind spot of test (c) — is
+   there a cheap check that would catch it (for example a second μ)?
+5. The selftest: rerun it on a copy of the patched code in S/rwpl4/ (about 6 CPU-s) and confirm 62 of 62 and the
+   first 34 lines identical to R-WP-D's; for a sample of the 28 new checks, confirm the negative control fails for the
+   right reason (mutate the code in your copy if needed).
+6. The patch: apply both diffs to fresh copies of R-WP-D's fixed files with patch -p0 and confirm the md5s of §8; read
+   the whole diff; confirm that a run without the config fields `l4` and `cf` behaves exactly as v1 (scheduling,
+   verify, finish, claim release in wpd_run.sh), and that the one removed v1 line (the DONE test in `next`) reduces to
+   v1's. Test on a copy of a small store (S/wpl4/runs/tB2 or S/wpd/pilot, not p1A).
+7. Interactions with the long run, which matter most:
+   - DONE semantics: with the patch enabled, DONE.json waits for every L4 and CF record (39–61 h more). What else keys
+     on DONE.json: R-WP-CPL's addq conditions (only after DONE.json, no worker running, before finish), the
+     coordinator's watcher, finish and the hand-off. Can the cplmod addq still run in the right order, and on which
+     state (letters done but run not DONE)? Say what order of operations is safe.
+   - Installation: §9 stops p1A's workers mid-chunk and resumes on the patched code. Check what happens to a chunk
+     in flight (claims, partial outputs, the stale-claim release), that `work` still accepts the engine record with
+     wpd.py changed, and that chunks written before and after the swap are alike. Compare with the alternative of
+     letting p1A reach its letters' end on v1 and patching then (does `enable` work on a run whose DONE.json exists,
+     and would v1 have written DONE.json and stopped its workers by then?). Recommend the safer path, with the exact
+     command lines.
+   NEVER run anything on S/wpdp/runs/p1A or write into S/wpdp/; never stop, signal or patch the running workers. Test
+   only on copies in S/rwpl4/; do not copy p1A (its block cache is 0.4 GB).
+8. Validation (§5): the lie5c comparison (its independence from letters6), the 108-point containment, the negative
+   controls; the 𝒞_f test at μ = 1e-5. Rerun one small piece of each if each costs under about 300 CPU-s.
+9. Costs (§6): spot-check against the logs; whether each figure is labelled computed, FLOAT or estimated correctly; the
+   50–107 CPU-s range's basis.
+10. Weights: confirm that nothing built reads the energy identity's weights z, z̲ (the author ruled on 2026-12-12 that
+    they are functions of (u, v), and another builder is rebuilding the evaluation to match).
+
+DELIVER a review at S/reader/reviews/R-WP-L4.md. Findings graded M (a quantity other than the text's, a bound that does
+not hold, a test that does not prove what it claims, a false figure, a hazard to other processes or to the store, a
+FLOAT labelled proved), m (a gap or mislabel that changes no bound) or n (wording); each with file and line, what is
+wrong, and the fix. A fixed copy of the report at S/rwpl4/WP-L4.fixed.md if needed; code changes in a copy under
+S/rwpl4/code_fix/ (with a new patch and its md5s) and the affected tests rerun. Verdict: CONFIRMED, CONFIRMED WITH THE
+FIXED COPY (and fixed code), or NOT CONFIRMED with what would settle it. Say plainly whether the patch is safe to install
+on p1A, when (now or after its letters finish), and with which command lines, in order with the cplmod addq.
+
+RULES.
+- Edit no repository file and commit nothing. Never write in the repository root. Do not read method/, drive/,
+  extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never push to GitHub.
+- S/wpl4/, S/wpdp/, S/wpd/, S/rwpd/, S/wpcpl/, S/rwpcpl/, S/cplrun/, S/wpcpf/, S/wpz/, S/rphif/, S/bsolv/, S/prodprep/
+  and every other agent's directory are read only; copy what you need into S/rwpl4/. Never signal a process you did not
+  start. In particular never touch the reference rerun (PID 14955, solver_qd_fix), the jets pass's workers under
+  S/wpdp/runs/p1A (worker.sh PIDs 15694 and 15696 and their children), or the jobs of the builders WP-Z and WP-CPF.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. The machine is loaded (the reference and the jets pass take most of it), so your jobs run slowly:
+  keep them small. Costs in CPU-seconds. Free disk is about 4.9 GB and the long runs need it: keep your files under
+  200 MB.
+- Keep notes in S/rwpl4/NOTES.md as you go; the container restarts without warning. Run "date -u" before writing any
+  time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the review is written, with: the verdict; the findings by grade, one line each; whether the patch
+is safe to install on p1A, when, and the command lines in order; the review's path and md5, and the fixed copy's and
+fixed patch's if any. If a write to S/reader/reviews/ is refused, put the whole review in your hand-back text instead.

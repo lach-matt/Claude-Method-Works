@@ -1,0 +1,37 @@
+14:01:36 start avail 11824: /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwdec/code/wdtargets.py 11.591370 11.588716
+{
+ "wpf_leaf": {
+  "W": 11.59137,
+  "delta": 0.2942809999999998,
+  "pins_a": [
+   -20.758035568577764,
+   -20.908035568577766
+  ],
+  "slack_b": [
+   -0.2809809999999998,
+   -0.2806809999999998
+  ],
+  "margin_a": 0.9719644314222364,
+  "margin_b": 0.9790190000000002,
+  "margin_a_allow": 0.7019644314222364,
+  "margin_b_allow": 0.7090190000000002
+ },
+ "rc7cr_leaf": {
+  "W": 11.588716,
+  "delta": 0.2949470000000005,
+  "pins_a": [
+   -20.758687434273043,
+   -20.908687434273045
+  ],
+  "slack_b": [
+   -0.28164700000000054,
+   -0.2813470000000005
+  ],
+  "margin_a": 0.4913125657269555,
+  "margin_b": 0.4983529999999995,
+  "margin_a_allow": 0.22131256572695546,
+  "margin_b_allow": 0.22835299999999947
+ }
+}
+RUSAGE /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwdec/code/wdtargets.py cpu 0.0 s wall 0.0 s maxrss 13 MB
+14:01:36 end rc 0

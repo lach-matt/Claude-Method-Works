@@ -1,0 +1,22 @@
+{
+ "tag": "base",
+ "switches": {
+  "SEL1": "same",
+  "SEL0": "old",
+  "U1": "pb",
+  "REF": 0,
+  "MAXC": 60000,
+  "RTOL": 0.02,
+  "QLEV": 3,
+  "QTOP": 16,
+  "QMAX": 8,
+  "RTARGET": "ent"
+ },
+ "query": 0,
+ "cover": 24921,
+ "nodes_inside": 12150,
+ "wall_s": 1454.5746145248413,
+ "cpu_s": 248.095642525,
+ "VmHWM_MB": 623.3671875,
+ "file": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wdec/out/wdnodes_s1_A_base.npz"
+}

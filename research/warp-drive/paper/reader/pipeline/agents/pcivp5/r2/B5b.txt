@@ -1,0 +1,65 @@
+**Lemma {#lem:loc-t5-uniqueness}** (Dependence on the past faces with further families.) Let Ĝ′ be a smooth G-invariant
+Lorentzian metric and, for i = 1, 2, U_i smooth G-invariant states with N_f families on a neighbourhood 𝒪 of a compact set
+R′, each p_i^A the negative of the differential of a phase null for g_i, P_i^A := g_i⁻¹p_i^A future directed and Θ_i^A
+= div_(g_i) P_i^A, the phases of the further families being defined on the sets given below, that solve [[eq:class-system]]
+with N_f families on R′ in the gauge D(g_i) = 0 relative to Ĝ′. Let (ũ, ṽ, ω̃) be coordinates on 𝒪 with p_1^out = −dũ
+and p_1^in = −dṽ, in which g_1 has the form [[eq:loc-double-null]] with fields smooth through the axes and R′ = [0, a] ×
+[0, b] × S³. For every further family A let 𝒦_A″ be a compact G-invariant subset of the past faces R′ ∩ ({ũ = 0} ∪ {ṽ =
+0}) on which family A of U_1 crosses the face it lies in, at positive distance from the circles in which {ũ = ṽ = 0}
+meets the axes, and which contains, with each of its points within δ_2 > 0 of an axis, the cap within δ_2 of that axis
+of the section of the face by the level set of the phase of A of U_1 through the point; let 𝒯_A be the union of the
+integral curves of P_1^A in R′ from 𝒦_A″, let the phases of A of U_1 and U_2 be defined on a neighbourhood of 𝒯_A, and
+let the densities of A of both vanish on R′ ∖ 𝒯_A. If U_2 and U_1 agree, with all their derivatives, on the past faces,
+then U_2 = U_1 on R′. No smallness of U_1, of U_2 or of U_2 − U_1 is assumed.
+
+*Proof.* *Times.* Let μ and x := e^(ṽ−μũ) ω̃ be as in the proof of [[lem:loc-axis-dependence]]. For an integer N ≥ 1 put
+Φ_N := (ũ/a)^N + (ṽ/b)^N + (ũ + ṽ)/(N(a + b)); its derivatives in ũ and ṽ are positive near R′, so dΦ_N is timelike
+for g_1, which has g_1^(ũũ) = g_1^(ṽṽ) = 0 and g_1^(ũṽ) < 0, and (Φ_N, x) is a chart whose field ∂_(Φ_N), a positive
+multiple of ∂_ũ + μ∂_ṽ, is future timelike for g_1. The construction of [[sec:loc-t5-times]], with Φ_N in place of τ0,
+the faces of R′ in place of the edges, the sections of the faces by the level sets of the phases of U_1, the sets 𝒯_A in
+place of the supports of the ξ_A and g_1 in place of g_e, gives times t_A^N, an evolution time τ^N and numbers δ_*(N),
+r_L(N), for which (a)–(d) of [[lem:loc-t5-times]] hold, with δ_*(N) chosen also with K(N) δ_*(N)² ≤ 1/(4N). The
+proof of [[lem:loc-t5-times]] uses of τ0 and g_e only these properties. Let δ_♮(N) be a closure radius for U_1 in these
+charts as in [[sec:loc-t5-system]]. U_1 and U_2, being solutions with null phases, solve the rows of 𝒜^♮ with ψ_♮ of
+radius δ_♮(N), Ĝ′ in place of Ĝ and σ_A computed in the slices of t_A^N, at every point x near an axis at which the
+level set through x of the phase of family A, in the slice through x, is from the axis to x a graph as in
+[[lem:loc-axis-leaf]] (ii) in 𝒪 with p_A(∂_z) ≠ 0: by that lemma it is then the leaf through x, and the paragraph *The
+equations* of the proof of [[lem:loc-axis-dependence]] applies to every family. For U_1 this holds at every point of R′ within δ_♮(N)/2
+of an axis, after decreasing δ_♮(N), U_1 being smooth on the compact R′ and its leaves satisfying |h′| ≤ C_L r.
+
+*Triangles.* By the proof of [[lem:loc-t5-tubes]], with P_1^A in place of P̊_A and the tangency sets of family A of U_1
+on the faces, 𝒯_A avoids a neighbourhood of those sets, so near the axes the closure of a further family is used only
+near the faces it crosses. Let T_N := {ũ, ṽ ≥ 0} ∩ {τ^N ≤ 1}. As τ^N ≥ Φ_N ≥ (ũ/a)^N, (ṽ/b)^N, T_N ⊂ R′, and every point with ũ < a and
+ṽ < b lies in T_N for N large, since Φ_N tends to 0 there and τ^N − Φ_N ≤ 1/(4N). For s ≤ 1 and a family A put
+D_(A,t,s) := T_N ∩ {t_A^N = t} ∩ {τ^N ≤ s}, intersected with 𝒯_A for a further family. As in the proof of
+[[lem:loc-t5-constraints]], with U_1 in place of U′ and the cap condition on 𝒦_A″ in place of its choice there, every
+point of D_(A,t,s) within δ_♮(N)/2 of an axis has its arc of U_1 in D_(A,t,s), after decreasing δ_♮(N): the sections of
+the faces by the slices of t_A^N are leaves of U_1 near the axes, by the proof of [[lem:loc-t5-faces]] with U_1 in place
+of Û.
+
+*Continuity in τ^N.* Fix N, and let s_* be the supremum of the s ∈ [0, 1] with U_2 = U_1 on 𝒦_s := T_N ∩ {τ^N ≤ s}; the
+set of these s is closed and contains 0, 𝒦_0 lying in the past faces. Suppose s_* < 1. U_2 − U_1 is smooth and vanishes
+with all derivatives on 𝒦_(s_*), and on the past faces by hypothesis. For θ ∈ (0, 1] let 𝒩_θ be the set of points of 𝒪
+whose coordinates (ũ, ṽ) lie within θ of those of a point of 𝒦_(s_*) or of the past faces of R′ with the same ω̃; as in
+the paragraph *Continuity in t* of the proof of [[lem:loc-axis-dependence]], Taylor's formula along the segment to a
+nearest such point bounds the derivatives of order at most k of U_2 − U_1 on 𝒩_θ by Cθ^(k+1), and with a G-invariant
+cut-off χ_θ equal to 1 on 𝒩_(θ/2), supported in 𝒩_θ, with derivatives of order j at most Cθ^(−j), W := U_1 + χ_θ (U_2 −
+U_1) is within Cθ of U_1 in C^k. For θ small W has, on the slices of every t_A^N, the bounds of U_1 doubled, and its
+slices are spacelike for its metric. Along the curves of constant x, on which τ^N grows at a rate bounded below near R′,
+every point of T_N ∩ {s_* ≤ τ^N ≤ s_* + θ′} lies within Cθ′ of 𝒦_(s_*) or of the past faces; for θ′ := θ/(8C) the slab
+lies in 𝒩_(θ/8), and the arc of U_1 through each of its points near an axis lies in T_N ∩ {τ^N ≤ s_* + θ′}, by the arc
+property of the sets D_(A,t,s), hence in 𝒩_(θ/8) ∪ 𝒦_(s_*). While the arc of
+the leaf of W through such a point stays in 𝒩_(θ/2), where W = U_2, it lies within Cθ² of that of U_1 in C¹; so it stays
+there, is the arc of the leaf of U_2 by the uniqueness in [[lem:class-volterra]], and σ_A[W] = σ_A[U_2] at the point.
+Likewise the level set of the phase of A of U_2 through the point is a graph within Cθ² in C¹ of that of U_1, in
+𝒩_(θ/2) ⊂ 𝒪, so U_2 solves the rows of 𝒜^♮ there, with σ_A[W]. So the difference z of the first-order variables of U_2
+and U_1, for a further family on 𝒯_A only, satisfies on 𝒟 := T_N ∩ {s_* ≤ τ^N ≤ s_* + θ′} a system 𝐀^μ ∂_μ z = Mz + 𝔫,
+with 𝐀^μ at U_1, M bounded and 𝔫 the difference of the terms in σ_A, times bounded factors. [[lem:class-leaf-arc]] (c)
+with V := U_1 and U := W on the sets D_(A,t,s), where W − U_1 = z on the slab and 0 on 𝒦_(s_*), and Fubini's theorem in
+the charts (t_A^N, x) give ∫_(𝒟_s) |𝔫|² ≤ C ∫_(𝒟_s) |z|². The boundary of 𝒟 consists of the slice {τ^N = s_*} and pieces of
+the past faces, where z = 0 (B_0), of the slices {τ^N = s}, spacelike for g_1, and of the lateral boundaries of the 𝒯_A,
+ruled by integral curves of P_1^A, through which the transports of family A have no flux; the densities of A of both
+vanishing off 𝒯_A, family A enters the other rows only on 𝒯_A. [[lem:loc-t5-energy]] gives z = 0 on 𝒟, against the
+definition of s_*. So s_* = 1, and U_2 = U_1 on T_N for every N, hence on R′ ∩ {ũ < a, ṽ < b}, and on R′ by
+continuity. ∎
+

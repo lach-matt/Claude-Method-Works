@@ -1,0 +1,6 @@
+PASS F1 max|H| >= max|h|/(n A) on 2000 exact random cases (largest ratio 0.917 <= 1)
+PASS F2 at the corner the b-coefficient h1 = 1, continuous: |h1| >= 1/2 on [0, 1/4]^2
+PASS F3 in the log chart x d_x = d_u: the chart coefficient of X is h1, bounded below up to the face
+PASS N1 control: in the non-log chart the coefficient x*h1 of d_x tends to 0 at x = 0
+PASS N2 control: with only e = B d, |B| <= 1, a field with b-coefficient 1 can have chart coefficients 1e-6
+5 PASS, 0 FAIL

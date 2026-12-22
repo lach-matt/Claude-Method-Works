@@ -1,0 +1,5 @@
+21:43:52 start v0chk avail 12406: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/code/wdv0chk.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/r/phi_1A_V0.npz /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/r/phi_1A_V0x.npz
+{"file": "phi_1A_V0.npz", "knots": [47, 70], "points": 1368, "max_rel_exact_vs_wpe_phi": 5.699006788934566e-16, "outward_bracket": true, "control_resampled_max_abs": 0.1353456023491617, "control_nostrip_points": 118, "strip_phi_max": 0.1712685987392213, "strip_points": 118, "control_other_pair_max_abs": 0.23256928534232557, "ok": true}
+{"file": "phi_1A_V0x.npz", "knots": [47, 70], "points": 1368, "max_rel_exact_vs_wpe_phi": 5.510036071829975e-16, "outward_bracket": true, "control_resampled_max_abs": 0.13669905837265262, "control_nostrip_points": 118, "strip_phi_max": 0.1729812847266139, "strip_points": 118, "control_other_pair_max_abs": 0.23489497819574723, "ok": true}
+ALL OK
+TIME cpu_user 0.3 cpu_sys 0.0 wall 2 maxrss_MB 35 rc 0

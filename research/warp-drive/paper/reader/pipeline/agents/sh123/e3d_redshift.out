@@ -1,0 +1,4 @@
+c_add = 0.0: crude tensor log10 F^2: seed over D* 35.74, seed on Pi 18.87, approximant on Pi 30.70; scalar (principal) on Pi 0.52; norm factor max 1/c on Pi 11.5
+c_add = 0.1: crude tensor log10 F^2: seed over D* 32.61, seed on Pi 14.82, approximant on Pi 21.68; scalar (principal) on Pi 1.06; norm factor max 1/c on Pi 5.4
+c_add = 0.3: crude tensor log10 F^2: seed over D* 36.08, seed on Pi 15.23, approximant on Pi 18.38; scalar (principal) on Pi 1.88; norm factor max 1/c on Pi 2.6
+c_add = 1.0: crude tensor log10 F^2: seed over D* 77.17, seed on Pi 22.49, approximant on Pi 24.50; scalar (principal) on Pi 3.79; norm factor max 1/c on Pi 0.9

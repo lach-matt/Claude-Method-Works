@@ -1,0 +1,5 @@
+The certificates, held against their targets as in [[sec:appc-norm]], give the first two hypotheses of
+[[lem:appc-closing]], since the printed ϱ_t is at most ϱ^♯/10 and the printed f gives 2f 𝒮₀[𝒢] ≤ s_ℵ ε^♯/10. The other
+two are conditions on the data of [[thm:tl5-hfaleph4]]. Its hypothesis (b), on the rates, is not shown by the
+certificates: it is a condition on the rates of the case, which follows by (a) of [[lem:tl5-hfxi-rates]] from one on
+each set of a finite covering of D^κ, and the rates are entered with the targets [[pending:computational-appc-targets]].

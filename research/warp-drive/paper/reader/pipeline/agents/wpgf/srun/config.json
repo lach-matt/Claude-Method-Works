@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "mode": "prod",
+ "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/srun",
+ "K": 3,
+ "N": 5,
+ "words": "full",
+ "chunk": 32,
+ "batch": 32,
+ "keep_jets": false,
+ "tol": "thr",
+ "maxlev": 5,
+ "created": "2026-12-12T01:08:18Z",
+ "case": "1A",
+ "case_dir": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/out",
+ "cfg": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/prodprep/run_s1A/s1A.cfg",
+ "layout": "1A",
+ "elements": "",
+ "ht": 0.0625,
+ "hs": 0.0625,
+ "hx": 0.0625,
+ "chart": "global",
+ "gphi": true,
+ "gphi_batch": 8,
+ "gphi_grid": null,
+ "param_digest": "e725aa99f65f83b33d2b6c4a37959f6fbbbc1eb420905c6a7e4b46acfb963d13",
+ "background": "prod:51bac7e8da23544268f2415448d5a0ff34828dcd1bb3bb6f467b96a3b2d235d3",
+ "engine": {
+  "code/elements.py": "3540b16cd52a1c73b45d519331961795",
+  "code/elemfile.py": "6150d0c5643e2d2feeed1332c9ac3c74",
+  "code/eng/ball.py": "379625b6eb9f57ac736cd8fc5f3f0c2c",
+  "code/eng/bjet.py": "b574e018269deee28f1b87ed257d2ad0",
+  "code/eng/cells.py": "981202bf6971af4c3b59dc7d11bea68e",
+  "code/eng/cells3.py": "efc7b11c460d82196c18c87707a5fb81",
+  "code/eng/che.py": "1ceccc224f4c57463fbf033201bf41d4",
+  "code/eng/k3b.py": "e1793a7905cfffa8127a786621322d67",
+  "code/eng/letters.py": "acf54306059c9ff850b4244bed010233",
+  "code/eng/tm.py": "fce63af4967b3a82170c8e559fdd6b23",
+  "code/eng/tmk.py": "2e5430af5691b58f4daf3991910caea9",
+  "code/phic.py": "22124672fdf976e7f4e34412b41f5f84",
+  "code/prodbg.py": "0cb8e30eaf989b55a3b7b0cb1e7dcd11",
+  "wpd.py": "1477e3e67e2d9cec31da0fd2adf4995b"
+ },
+ "cases": [
+  "1A"
+ ],
+ "lref": {
+  "1A": 3791.25
+ },
+ "threshold": {
+  "1A": 21332.03333333333
+ },
+ "level0": {
+  "cells": 2880,
+  "kept": 2880
+ },
+ "extras": {
+  "gfprobe": {
+   "module": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpgf/tests/addq_probe.py",
+   "func": "probe",
+   "md5": "7515f005ccb581953595884c4411f5b3"
+  }
+ }
+}

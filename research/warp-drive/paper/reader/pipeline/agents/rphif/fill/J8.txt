@@ -1,0 +1,2 @@
+All 36 arrays (2,856 values) are bitwise equal between the two copies (`out/J8a_adopt.npz`, `J8b_new_old.npz`,
+  `cmp_npz.py`; 92.2 and 92.1 CPU-s).

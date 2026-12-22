@@ -1,0 +1,53 @@
+You are R-P-SLABTXT, an independent line-by-line reader for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as High-Frequency Limits of Vacuum Spacetimes". A writer, P-SLABTXT, has patched chapter 87 to close two gaps an earlier reader found (R-SLAB-G's findings m1 and m2): (1) the weight 𝔲_M may be fixed per τ₁-slab, a function of τ₁ alone constant on finitely many intervals, rather than continuous; (2) a function of t formed with numbers fixed face by face (lem:tl5-hft-face (a), (b); the forms of lem:tl5-hfj-face (b); route (𝔯)) need not be measurable, so the integrals over t are now upper integrals, by a new paragraph after the proof of lem:tl5-hft-face. Nothing the writer says counts until you have checked it. This is chapter text for a self-contained paper: every proof must be complete and correct as written.
+
+- **Working directory:** /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD ea89cecd. Use absolute paths.
+- **Scratchpad:** /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad, written S/ below. Work in S/rpslabtxt/.
+
+**What you read.**
+- **The report:** notes/reports/P-SLABTXT.md (rewrapped; the original is S/reader/reports/P-SLABTXT.md, md5 c5cdf9ab; the coordinator saved it from the writer's hand-back).
+- **The patch:** S/pslabtxt/PATCH.diff (md5 ac0e6680; 40 lines added, 6 removed) and the patched chapter S/pslabtxt/87-ten-l5.md (md5 d880d6ab, 12,056 lines); the writer's notes S/pslabtxt/NOTES.md. Read only; copy what you need.
+- **The base:** chapters/87-ten-l5.md (md5 6a21e38a, 12,022 lines). The report cites base line numbers; the patched text sits at the "patched" numbers it gives.
+- **The findings being closed:** notes/reviews/R-SLAB-G.md (m1, m2) and notes/reports/SLAB-G.md (§1.4, §6 items 5 and 6).
+- **The appendix:** proofs/P-APPC2.md (md5 443c510e), lines 1205–1253 and 1398–1406.
+- **The style rules:** STYLE.md and WRITER-BRIEF.md in the working directory.
+
+**Check.**
+1. **Apply.** Apply PATCH.diff to a copy of the base in S/rpslabtxt/ and confirm it reproduces d880d6ab. Read every added and removed line in context.
+2. **The upper-integral paragraph (patched 6016–6037), sentence by sentence.**
+   - The definition: the least integral of a measurable G ≥ F, possibly +∞. Is "a least one exists, as the infimum of a sequence … is one" correct (the infimum of countably many measurable functions is measurable, lies above F, and its integral is at most each)? Is "for a measurable F it is the integral of F" correct?
+   - (i) monotone in F and in the domain, positively homogeneous, subadditive: check each, including homogeneity with a factor 0 and with +∞ values, and monotonicity in the domain (a G on the larger set restricts).
+   - (ii) and (iii): check the proofs. In (iii), is H^(1/2) ≥ F (pointwise, given H ≥ F² and F ≥ 0)? Does Cauchy–Schwarz for measurable H^(1/2) and g give exactly (∫ F²)^(1/2)(∫ g²)^(1/2) with the least H? Does Minkowski give (∫(F₁+F₂)²)^(1/2) ≤ … with (F₁+F₂)² ≤ (H₁^(1/2)+H₂^(1/2))², and is the upper integral of the left side at most ∫ (H₁^(1/2)+H₂^(1/2))²?
+   - The claim "The proofs above and below use these integrals in no other way". This is the load-bearing sentence. Test it: go through every place in chapter 87 that integrates over t, or over a face, a function that may be non-measurable (the report's list in "Uses checked" under Gap 2, plus anything it missed: search for ∫, "integral", "integrate", "over t", "Fubini", "Tonelli", "almost every", "measurable", "Hölder", "Cauchy–Schwarz", "Minkowski", "convergence", "limit"), and confirm each use is one of: a bound by (ii) from a measurable integrand below; an expansion by (i); a face Cauchy–Schwarz by (iii); a comparison of constants through integrands at each t by (i). Name any use that is not (an equality of integrals, a change of variables, an iterated integral, a lower bound, a limit, a difference of integrals, a use of additivity rather than subadditivity, an integral appearing on the left of an inequality whose right side is measurable). Read in particular prop:tl5-hf-linear (3917–3958), prop:tl5-hf-bootstrap Step 3 (4675–4683), prop:tl5-hf4-bootstrap Step 2 (5022–5040), the index w (6443, 6466), route (𝔯) (7926–7981), persistence (5119–5122), lem:tl5-hfxi-residual (10156, 10187), and the Ω, Λ and ℵ closings (11241–11295, 11525, 11904–11973).
+   - Placement: the paragraph claims that before it every integrand is continuous in t (a supremum of a continuous function over a continuously moving face). Check whether anything before 6016 integrates a function formed with per-face numbers, and whether "From here on" therefore suffices or the convention must reach back.
+   - Do the bootstrap and continuation arguments (persistence, the closing inequalities, any "the set of a′ where … is closed / open") need anything of the integrals as functions of the upper limit a′ (continuity, monotonicity) that upper integrals might not give? Check monotonicity in the domain covers it, and whether continuity in a′ is used anywhere.
+3. **Route (𝔯) split.** The bulk's positive part f ≤ e^(−φ) 2Ω̂² s (√e_o + √c √e_i). Check: the two pieces with weights √e_o/(√e_o+√c√e_i) and √c√e_i/(√e_o+√c√e_i), set to 0 where e_o = e_i = 0, are measurable (depend only on continuous densities) and sum to f where the denominator is positive; on e_o = e_i = 0, f ≤ 0 so f = 0 there and the pieces sum to f. Is c > 0 assumed? Then check the face-by-face bound by (iii) and in t by (ii) reproduces exactly "Y times the two terms of 𝒮, as there", against the proof of prop:tl5-hf-linear. Is the claim that Fubini fails for upper integrals (so one cannot iterate an upper integral over Q) relevant and correctly avoided?
+4. **The 𝔲_M sentence (patched 10283–10285) and its proof (patched 10303–10313).** Check against def:tl5-hfe-constants (7566–7582), thm:tl5-hfe (7604–7613) and its proof at 7634–7638, lem:tl5-hfe-face (c) (7476–7479) with its proof (7502–7507) and lem:tl5-hfu-face (7076–7097):
+   - Is it true that (c) at t, its proof and the suprema defining 𝔱_(3,0)(t; 𝔲) and 𝔱_(3,1)(t; 𝔲) take 𝔲 only at points of Σ₁(t, v*), and that the term on S_t carries no weight? Is S_t ⊂ Σ₁(t, v*) needed anywhere (the writer did not check it)?
+   - Does anything else in chapter 87 use 𝔲_M at a point off Σ₁(t, v*), or use its continuity (as a function on the region, across t), e.g. through the option ∘ of lem:tl5-hfomega-mixed (11236, 11277–11295), lem:tl5-hflambda-mixed (11512–11562), the ℵ closing, rem:tl5-hfe-what (7655–7674) and the "unchanged" lists the report names?
+   - Is "𝔲_M and 𝔲_M⁻¹ are bounded, as they take finitely many values" what the bounds of the functions of the point need, and where are they needed?
+   - At an interval endpoint, a step function has one value; is "constant on each of finitely many intervals" precise enough (do the intervals partition the τ₁-range, and does every t get one value)?
+   - The summary line at the head of sec:tl5-hfxi (patched 9934–9937): is its new wording consistent with the lemma, and is the ordinal list after it ("the first, the fifth, the sixth and part (c) of the fourth") still correct with the sentence inserted?
+5. **Wider consistency.** Does any other chapter (search chapters/ for 𝔲_M, hfxi-choices, hft-face, "upper integral", "measurable") or proofs/P-APPC2.md need a change? Do the proof reports in notes/ that mention 𝔲_M or lem:tl5-hfxi-choices (P-GRD21, P-GRD25, P-GRD26) state anything the patch contradicts? Does the patch change any constant, number or pin? (It should not.)
+6. **Chapter-text rules.** New lines ≤ 120 characters counted in Python code points; no wrapped line starting with "+ ", "- ", "* ", "> ", "#", "=" or "|"; labels lowercase; no file or program names, no code, no AI language; the text's own style (STYLE.md). Run the lint as the writer did: copy lint.py, OUTLINE.md and all of chapters/ into a temporary tree under S/rpslabtxt/, put the patched chapter in place, run `python3 lint.py --chapters` there, and compare with the base. Delete the temporary tree afterwards.
+
+**Deliver** a review at S/reader/reviews/R-P-SLABTXT.md.
+- Findings are graded M (a proof step that is false or missing, a use of the integrals the paragraph does not cover, a claim about the text that is false), m (a gap or imprecision that a sentence closes) or n (wording).
+- Each finding gives the patched line, what is wrong, and the fix as exact replacement text.
+- If the patch needs fixes, write a fixed patched chapter at S/rpslabtxt/87-ten-l5.fixed.md and its diff against the base at S/rpslabtxt/PATCH.fixed.diff, re-run the lint on it, and give both md5s.
+- End with a verdict: CONFIRMED, CONFIRMED WITH THE FIXED COPY, or NOT CONFIRMED with what would settle it.
+
+**Rules.**
+- Edit no repository file and commit nothing. Never write in the repository root. Never run plain assemble.py.
+- Do not read method/, drive/, extracted/ or recovered/.
+- Never use the Workflow tool, and spawn no subagents.
+- **Computation.** This is a reading task; you should need no heavy computation. Four cores are held by a production run and a reference solve that must not be slowed. Any job you run: prefix with `echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;`, nice 19, PYTHONDONTWRITEBYTECODE=1, explicit timeouts under 100 minutes.
+- Never touch S/bsolv/, S/prodprep/ or any process you did not start. S/pslabtxt/, S/slabg/ and S/rslabg/ are read only.
+- Keep notes in S/rpslabtxt/NOTES.md as you go; the container restarts without warning.
+- Refer to the author as they/them.
+
+**Hand back** with:
+- the verdict;
+- the findings by grade, with one line each;
+- the review's path and md5, and the fixed copy's and fixed diff's if any.
+
+If a write to S/reader/reviews/ is refused, put the whole review in your final answer and say so at the top.

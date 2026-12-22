@@ -1,0 +1,56 @@
+[
+ {
+  "id": "RR18-M1a",
+  "file": "33-s14-constraint-damping.md",
+  "old": "Hence ℓ(ζ) is negative definite if and only\nif ⟨c, ζ⟩ < 0 and 2(1 − e)⟨c, ζ⟩² + eG(c)G(ζ) > 0. With the trace weight 1 in place of 2/3, the damping symbol has this\nform with e′ = (3e − 1)/2 < 0, for which B is indefinite.",
+  "new": "Hence, for e > 0, ℓ(ζ) is negative\ndefinite if and only if ⟨c, ζ⟩ < 0 and 2(1 − e)⟨c, ζ⟩² + eG(c)G(ζ) > 0. With the trace weight 1 in place of 2/3, the\ndamping symbol has this form with e′ = (3e − 1)/2, which is negative for e < 1/3; for such e, B is indefinite."
+ },
+ {
+  "id": "RR18-M1b",
+  "file": "33-s14-constraint-damping.md",
+  "old": "replaces e by e′, and B(c, c) = −e′G(c) < 0 while B is\npositive on c^⊥.",
+  "new": "replaces e by e′, and\nfor e < 1/3, B(c, c) = −e′G(c) < 0 while B is positive on c^⊥."
+ },
+ {
+  "id": "RR18-m1",
+  "file": "33-s14-constraint-damping.md",
+  "old": "time t of [[sec:iii-b-3-1]] is the outgoing Kerr–Schild time",
+  "new": "time t of [[sec:iii-b-3-2]] is the outgoing Kerr–Schild time"
+ },
+ {
+  "id": "RR18-m2",
+  "file": "33-s14-constraint-damping.md",
+  "old": "equal to |x|⁻¹(dt − v_C d|x|) for large |x|, put",
+  "new": "equal to |x|⁻¹(dt − v_C d|x|) for large |x| up to a term in |x|⁻³C^∞, put"
+ },
+ {
+  "id": "RR18-n1",
+  "file": "33-s14-constraint-damping.md",
+  "old": "ρ_∞⁻¹H_Gρ_∞ = f′(r_h) = 2/r_h for ρ_∞ = ξ⁻¹",
+  "new": "ρ_∞⁻¹(ρ_∞H_G)ρ_∞ = f′(r_h) = 2/r_h for ρ_∞ = ξ⁻¹"
+ },
+ {
+  "id": "RR18-n2",
+  "file": "33-s14-constraint-damping.md",
+  "old": "and S̄^C constant with spectrum",
+  "new": "and S̄^C independent of t_* and ρ, with spectrum"
+ },
+ {
+  "id": "RR18-r2-1",
+  "file": "30-s11-myers-perry.md",
+  "old": "with c_C = |x|⁻¹(dt − v_C d|x|) for large |x|, v_C ∈ (0, 1), all three smooth on\n{|x| ≥ ½r_♭} ∪ ∂X̄ (the domain of [[lem:s11-ks-domain]]), and e_Υ, γ_Υ, γ_(Υ,H), e_C, γ_C ∈ ℝ. For a metric g₀,",
+  "new": "with c_C = |x|⁻¹(dt − v_C d|x|) + a_C(|x|) d|x| for large |x|, where a_C ∈ |x|⁻³C^∞,\nv_C ∈ (0, 1), all three smooth on {|x| ≥ ½r_♭} ∪ ∂X̄ (the domain of [[lem:s11-ks-domain]]), and e_Υ, γ_Υ,\nγ_(Υ,H), e_C, γ_C ∈ ℝ. For a metric g₀,"
+ },
+ {
+  "id": "RR18-r2-2",
+  "file": "46-s27-nonlinear.md",
+  "old": "are supported in {|x| < 5R₁}, and equal |x|⁻¹dt or |x|⁻¹(dt − v_C d|x|) for large |x|. The proofs use the forms",
+  "new": "are supported in {|x| < 5R₁}, and for large |x| equal |x|⁻¹dt or |x|⁻¹(dt − v_C d|x|) + a_C(|x|) d|x| with\na_C ∈ |x|⁻³C^∞. The proofs use the forms"
+ },
+ {
+  "id": "RR18-r2-3",
+  "file": "70-resolvent-bounds.md",
+  "old": "r⁻¹(dt − v_C dr), and c_(Υ,H) only through its support; the choices c_(Υ,H) = −½χ(r)dr of [[sec:iii-d1-1]] and c_C of\n[[sec:iv4-0]], built from [[eq:s14-cform]], are of this form.",
+  "new": "r⁻¹(dt − v_C dr) + a_C(r) dr, and c_(Υ,H) only through its support; the choices c_(Υ,H) = −½χ(r)dr of\n[[sec:iii-d1-1]] and c_C of [[sec:iv4-0]], built from [[eq:s14-cform]], are of this form."
+ }
+]

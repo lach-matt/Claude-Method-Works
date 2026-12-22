@@ -1,0 +1,215 @@
+notes/reports/B-SOLV.md:54:  The implicit angular treatment was not needed: with defect correction the inner Picard sweeps in double cost
+notes/reports/P-TRF.md:20:    the simplicity of the roots.
+notes/reports/S-RULE.md:589:| truncation toward zero in place of floor (C's `/` and `>>` on negative values) | the text says "floor"; a spot value with a negative product |
+notes/reviews/C-P-APPC2.md:170:- It is real-analytic by the analytic implicit function theorem, since F′ > 0, and W is real-analytic, since u ≠ 1 and R > 0 (87:539).
+notes/reviews/C-P-GRD3.md:66:- As 4×4 matrices acting on vectors the commutator has the opposite sign, [J₁⁺, J₂⁺] = +J₃⁺. The text says "the fields … satisfy", which is the right reading, and the sign does not enter the Casim
+notes/reviews/C-P-GRD3.md:153:The new text reads: "every constant formed from the Sobolev inequality on a face, at level four also 𝔛, carries 6C_(E,r)² in place of 6C_(S³)² 𝔭_r, and these constants, 𝔜 and 𝔪 carry the operator
+notes/reviews/C-P-GRD5.md:109:- The text states the first two steps; the last is immediate.
+notes/reviews/R-P-APPC2.md:26:There is one Major finding. In the binary64 part (def:appc-iteration (iv)), two of the text's own instructions give
+notes/reviews/R-P-APPC2.md:153:operations, and is well defined on its stated domain. The text states no error bounds ("the accuracy of these
+notes/reviews/R-P-APPC2.md:177:- The text states these properties for every p ≥ 1 and every M, which fails for astronomically large degrees (n-1).
+notes/reviews/R-P-CLD.md:235:At HEAD the same old text reads, in its third and fourth lines, "H_L[U] is that of [[lem:class-leaf-differences]], its
+notes/reviews/R-P-CLD.md:574:  Arzelà–Ascoli, the implicit function theorem, the Taylor argument for smoothness in y, z0[U] smooth. (b): the four-term
+notes/reviews/R-P-D0.md:237:    states, whose offsets are ≥ 1. So the extension is plausible but is not stated or proved.
+notes/reviews/R-P-D0.md:415:  - T3's new text has 234 lines as stated.
+notes/reviews/R-P-GRD.md:291:  admissible λ_k that the text gives for Λ_k = 1 are 5, 27.36, 222.1, 2403, 32507 and 527651. With them 𝔠^Q_n = 85, 921,
+notes/reviews/R-P-GRD2.md:61:- Format: chapter text has no file or program names, code or AI language. Labels are lowercase.
+notes/reviews/R-P-GRD4.md:57:- Format: the chapter text has no file or program names, no code and no AI language. Labels are lowercase.
+notes/reviews/R-P-GRD7.md:92:  and the chapter text says the section applies at every N ≥ 4. The evaluation reads this line. m2.
+notes/reviews/R-P-TRF.md:65:  - The monotonicity argument of lem:is-flat-memberships (c) then gives ℰ^(ι,φ)_ind ⊂ ℰ^ι_ind. It needs no simplicity
+notes/reviews/R-P-UB3.md:94:  proof file only; no chapter text states it.
+notes/reviews/R-P-XT.md:275:  upper bound; 0.14658 would be one. The chapter text uses only the formula, which is right.
+notes/reviews/R2-P-TR.md:186:  simplicity, and orders at most 1, 3 or 50 (thm:tr-transfer (i), prop:tr-inputs).
+notes/reports/G0m.md:23:- **The products** (S_M, 𝔯_M, ε_M) take C^♯ only, as the text has them.
+notes/reports/G0m.md:263:5. **The products take C^♯ and no weights,** as the text has them. Weights there are the hypothetical lever of §G0m.3.
+notes/reports/G0p.md:17:  C_(0,0) is unchanged, as the text has it.
+notes/reports/G0s.md:99:- **Level 4 is unchanged**, as the text says (computed: the round-16 runs reproduce G0r to 0.001).
+notes/reports/P-GRD9.md:102:The task asked for a free δ. It is not stated, because it is dominated. The triangle inequality in L² gives the factors
+notes/reviews/R-P-GRD12.md:34:  - The longest line of chapter text has 120 characters.
+notes/reviews/R-P-GRD15.md:168:  parts. The text says "for all the pairs at once".
+notes/reviews/R-P-GRD16.md:21:  placed, and each takes the factor the text gives it.
+notes/reviews/R-P-GRD17.md:88:  - The section keeps them, and the chapter text says so in the opening, the lemma and the Remark.
+notes/reviews/R-P-GRD17.md:315:    (G0r §G0r.0). The text says "at fixed parameters" for the lower figures but not for the gain (n7).
+notes/reviews/R-P-GRD18.md:338:    on the P-GRD14 optimum, as the text says;
+notes/reviews/R-P-GRD18.md:379:  that condition is one on kind 3, as the text says. Every weight falls by at most (2/5)^½, or (17/35)^½ on [1/7, 7].
+notes/reviews/R-P-GRD19.md:333:  - For the reader: the least pointwise falls of C₁^(υ,a)(ΓB), 0.093 / 0.093 / 0.078 / 0.079 (in the text's own
+notes/reports/P-GRD22.md:36:  μ^((o+2)/2) ≥ μ^((|B|+3)/2), whereas the text uses "at least μ^((|B|+4)/2)" (87:5190–5192, 5888, 6055).
+notes/reviews/R-P-GRD22.md:444:  old text no longer ends the chapter, and the order of the two pointers is not stated.
+notes/reviews/R-A-APPC2.md:113:the merged appendix would state the targets as "one tenth of the bounds its closing needs", with nothing anywhere
+notes/reports/APPC-PEND.md:278:      the word list of the lint; elsewhere the text says "binary64 format" and defines the arithmetic itself.)
+notes/reports/APPC-PEND.md:300:Placement item 3 of P-APPC2 should also say that the two entries of 2.2 are added to the references, and that
+notes/reports/P-GRD24.md:127:- the chapter text has no file or program names.
+notes/reports/P-XITH.md:46:## What fails or is not stated
+notes/reviews/R-APPCPEND.md:43:    the replaced supremum implicit (n2); the level-four ϱ is not cited (n3); Placement item 4 overstates where the
+notes/reviews/R-APPCPEND.md:348:- n9. P2's new text says the entries are added "(item 3)". The report says item 3 "should also say" so, but gives no
+notes/reviews/R-APPCPEND.md:365:| n2 | P:103–109 | (e): the replaced supremum depends on x; the number used is not stated | fixed copy P:104–110 |
+notes/reviews/R-P-XITH.md:28:- **What the writer leaves unstated is rightly left unstated.** Nothing is claimed that is not proved, and nothing the
+notes/reviews/R-P-XITH.md:54:  - Item 2's 13 old lines occur once, at 87:9898–9910. The new text has 18 lines, M:9899–9916: the first two old lines
+notes/reviews/R-P-XITH.md:241:## 7. What the writer leaves unstated (item 6 of the brief)
+notes/reports/A-APPC3.md:47:1. **The appendix needs one theorem, not a chain of containments.** thm:tl5-hfomega4 holds for every choice of options
+notes/reports/A-APPC3.md:169:> diagnostic level: there 𝔜′_(o,t) exceeds 𝔜′_(∘,t) at some face by at least 10^0.19 and 10^0.21 in the text's form (in
+notes/reports/A-APPC3.md:205:- In the Placement, thm:tl5-hfpi4 now appears only in the containment sentence of S6. The appendix text has no "hfpi".
+notes/reports/A-APPC3.md:222:  - HEAD's text gives the same 8 at 810, 832, 1237–1239, 1242, 1245 and 1270.
+notes/reports/A-APPC3.md:236:- The appendix text has no file or program names, no code and no AI language:
+notes/reports/A-APPC3.md:260:   - The text says "not admissible where the evaluation measures it" and "in D* it is not measured".
+notes/reports/A-APPC3.md:339:- **Appendix-text words:** the appendix text has "hfpi" once, at A1. No added appendix line has a file, program or
+notes/reports/P-GRD25.md:164:- the chapter text has no file or program names (the lint's list, 0 hits).
+notes/reports/P-GRD25.md:193:  - ℓ_γ = 0 at level four, which is the text's form.
+notes/reports/P-GRD26.md:35:**The 𝔜 half of admissibility in products is certified in the text's forms in every run.** P10 gives margins of
+notes/reports/P-GRD26.md:36:0.265–0.399 decade without the products, at every level x. The 𝔜′ half is the evaluator's test in the text's forms. So
+notes/reports/P-GRD26.md:158:- The evaluator forms 𝔨_dir^Λ exactly. Its 𝔛₁ is at least 𝔛^Λ. Its 𝔜′ test uses the text's forms.
+notes/reports/RIG-S2.md:67:  allow every replacement used here. The one domain discrepancy, c_* at u = −2.0228, is the program's, not the text's.
+notes/reports/RIG-S3-A.md:204:- P21X (x-dependent forms, which the chapter does not allow) was off in round 24.
+notes/reports/RIG-S3.md:323:**Q5. The rates.** The chapter needs a continuous choice. I read the program's node rates as functions of τ and
+notes/reports/SCOPE-K.md:74:  - **P**: the admissible rule in products, with the 𝔜′ condition in the text's own forms. It is worth +0.122 at s1 and
+notes/reports/SCOPE-K.md:76:  - **P′**, most of P, needs no text at all: the program's 𝔜′ test in the text's forms, with the definition as it
+notes/reports/SCOPE-K.md:90:- **The 𝔜 half is now certified in the text's forms** (computed, P10: the text's old 𝔜^l_(1,t) is at least (μ 𝔲_M [𝔳₀⁶
+notes/reports/SCOPE-K.md:128:**What the text has.** lem:tl5-hfpi-column (c) (87:10733–10734) bounds |𝒳_γ (D̂Φ_Z)_Z|² ≤ 𝔨_dir Σ_Z P₁[Φ_Z] with 𝔨_dir
+notes/reports/SCOPE-K.md:281:- **The text's own forms on both sides of the 𝔜′ condition (SK_YT).** The writer's runs test the evaluator's form 2
+notes/reports/SCOPE-K.md:286:  / +0.114 at s1 / s2, §2.1): the condition is already stated in the text's forms (87:11237–11238); only the evaluator's
+notes/reports/SCOPE-K.md:301:**Certification.** With SK_YT the 𝔜′ condition is tested in the text's forms (new c₁ (∂_γ^1)² against old 2 |∂_γ|²/𝔲_M,
+notes/reports/SCOPE-K.md:308:**The 𝔜 half, in the text's forms (computed, P10).** 𝔱_(3,0)(t; 𝔲) := [𝔳₀⁶ R⁻³ (𝔲 + 18𝔲⁻¹ |D̂∂_γ|²)]_t and 𝔱_(3,1)(t; 𝔲)
+notes/reports/SCOPE-K.md:311:new from above, the condition 𝔜_(o_t,t) ≤ 𝔜_(∘,t) holds in the text's forms. log₁₀ of the ratio, over the faces at x =
+notes/reports/SCOPE-K.md:318:So round 25's choice, P′'s and K's pass the 𝔜 half in the text's forms too, and R-P-GRD25 n3's caveat is removed for the
+notes/reports/SCOPE-K.md:338:- **P** (SK_YT = 1, SK_YP = 1): the admissible rule in products, with the 𝔜′ condition tested in the text's forms
+notes/reports/SCOPE-K.md:339:  (§1.4); **P′** is SK_YT alone, the test in the text's forms with the present definition;
+notes/reports/SCOPE-K.md:368:- **Most of P needs no text** (P′): the evaluator's test in the text's forms, with the definition as it stands, gives
+notes/reports/SCOPE-K.md:389:- **The 𝔜 half is certified in the text's forms at both optima measured** (P10, §1.4): log₁₀ of the lower bound of the
+notes/reports/SCOPE-K.md:489:4. *Nothing for SK_YT.* The condition is already written in the text's forms (eq:tl5-hfomega-factors, 87:11232, against
+notes/reports/SCOPE-K.md:492:   What the writer must change is the program: the test in the text's forms on both sides (P5 of mkK.py does it). Alone,
+notes/reports/SCOPE-K.md:494:5. *The 𝔜 half in the text's forms (checked, P10).* The text's old 𝔜^l_(1,t) is (μ 𝔱_(3,0)(t; 𝔲_M) + 𝔱_(3,1)(t; 𝔲_M)
+notes/reports/SCOPE-K.md:497:   exceeds the evaluator's new one, the 𝔜 half holds in the text's forms; P10 records the margin (§2). This answers
+notes/reports/SCOPE-K.md:588:  the text's forms with 0.048 decade to spare at the writer's optimum and 0.371 at K's (s1; s2: 0.258 at P′'s, 0.276 at
+notes/reports/SCOPE-K.md:623:    - P5 SK_YT, the 𝔜′ test in the text's forms;
+notes/reports/SCOPE-K.md:665:   with the 𝔜 half certified in the text's forms (P10). The text is one definition rewritten (admissible in products,
+notes/reports/SCOPE-K.md:668:   lem:tl5-hfomega-mixed (a) and 𝔛^Ω_(1,t)'s definition (87:11229). The program needs SK_YT's test in the text's forms,
+notes/reports/SCOPE-K.md:670:   - The first step costs no text: **P′**, the evaluator's 𝔜′ test in the text's forms with the definition as it stands,
+notes/reports/SCOPE-L.md:433:  - S2 needs a count the chapter does not have: the second sum of 𝔠^(2♮)_n split by the order of its two factors (7/8 of
+notes/reviews/R-A-APPC3.md:251:text's form (at the optimum and in D* it is not measured)."
+notes/reviews/R-A-APPC3.md:320:**n-2 (fixed in the Placement).** The tie rule of the evaluation's choice is unstated. The choice is reproducible only
+notes/reviews/R-P-GRD25.md:189:  2𝔵^ψ)𝒥_g)/(1 − 𝔵^ψ), with 𝔵^Π = 𝔵^ψ + 𝔰₁(1 − 𝔵^ψ), as the text says:
+notes/reviews/R-P-GRD25.md:369:  text's form they read −0.306 / −0.322 / −0.306 / −0.301; the last is exactly log₁₀ ½. For the free runs they read
+notes/reviews/R-P-GRD25.md:370:  +0.495 / +0.516, and +0.194 / +0.215 in the text's form. All agree with P:663–665 and P:688–691.
+notes/reviews/R-P-GRD25.md:472:  - The bullet also leaves implicit that "admissible" below means admissible in the evaluator's forms. P:709–713 says
+notes/reviews/R-P-GRD25.md:556:  - The runs called admissible are admissible in the evaluator's forms. The part with ϱ is certified in the text's form;
+notes/reviews/R-P-GRD26.md:41:  exactly; the 𝔜′ test is in the text's forms; P10x certifies the half with 𝔜 at every face taken.
+notes/reviews/R-P-GRD26.md:119:  the axes the identity follows by continuity, as the text says.
+notes/reviews/R-P-GRD26.md:227:- lem:tl5-hfr-rec and lem:tl5-hfr-fam, which the proof applies, hold for every υ > 0, as the text says.
+notes/reviews/R-P-GRD26.md:352:  in the text's forms, with an 𝔛₁ at least the text's on the left.
+notes/reviews/R-P-GRD26.md:357:  / 0.375 and 0.563 / 0.720 / 0.505 / 0.654. So the half with 𝔜 holds factor by factor in the text's forms, which is
+notes/reviews/R-P-RES2.md:169:(φ_ij is a minimum over the empty set), and the text has just said such an element needs no targets. (c) of
+notes/reports/A-APPC4.md:39:**1.2 How the choice is defined** (deduced from 87, computed from levelM_dz.py; the text states it in the paper's terms):
+notes/reports/A-APPC4.md:163:| SK_YT=1 | the text's forms of 𝔜′ (the option taken; the test when SH_YCON is on) | 𝔜′_(o,t), 𝔜′_(∘,t) of lem:tl5-hfomega-mixed |
+notes/reports/A-APPC4.md:214:  - the choice, with its tie rule and the bound of the text's forms (R-P-GRD25 §7, P-GRD26 §3);
+notes/reports/COMB27.md:309:   **Its faces are u-slices, not the text's tilted faces τ₁ = t**; whether its face integrals bound the text's is not
+notes/reports/DZ-FIX2.md:12:- **The text takes DZ1 and ZT at each point of D^κ, and nowhere else.** (deduced, §1)
+notes/reports/DZ-FIX2.md:95:- **Per-point use is allowed by the text's forms for both DZ1 and ZT.** (deduced) Every form above is a function of
+notes/reports/DZ-FIX2.md:97:  - DZ-FIX's constants (the proved suprema over D^κ) are therefore valid wherever the text uses them.
+notes/reports/DZ-FIX2.md:99:- **The evaluation's faces are not the text's faces.** (deduced, recorded and not settled)
+notes/reports/DZ-FIX2.md:303:2. **The evaluation's faces are u-slices, not the text's tilted faces τ₁ = t** (§1). Whether its face integrals bound
+notes/reports/DZ-FIX2.md:321:     for forms that do not allow per-point use, and the text's forms allow it.
+notes/reports/P-SLABTXT.md:30:  proves the three properties the text uses.
+notes/reports/P-SLABTXT.md:86:  values, 𝔲_M and 𝔲_M⁻¹ are bounded, and the new text says so. This is why the statement keeps the restriction to
+notes/reports/PHI-C.md:32:  - **F2:** at μ = 1, gres with p over a few x-nodes reports less than the text's definition gives. [R-PHI-C] The ×5.8
+notes/reports/PHI-C.md:112:  ±0.985), at its (1, D*) maximum node S1(2,1) (−1.1, 2.2605), k3 is 5,092.8 as the text takes p, 4,353.3 with p over
+notes/reports/PHI-C.md:382:  - The text's own number near u* is about 4.7–5.1 × 10³ (the thin cell gives 5,081 at x = −0.25). Refining the cells at
+notes/reports/PHI-C.md:384:    node, over its 9 x-nodes with p as the text takes it, is 5,092.8 (at x = 0): +0.042 decades against 4,626.5, and a
+notes/reports/PORT-B.md:339:   sum of six |D̂K_ab|², each at most DZ1². The text has d_K² exactly.
+notes/reports/PREFLIGHT.md:70:  choices before the loop: HMAX (𝔥), R22 and R22Q (𝔵^ψ, 𝔵^ψ_q) and G1X (𝔤₁ = 1 + 2 max s_b). The text forms each with
+notes/reports/PREFLIGHT.md:200:- **Which baseline is right (deduced).** The text forms these constants with the row's own 𝔰₁, s_b and θ, so the
+notes/reports/PREFLIGHT.md:255:| tau | the slabs taken in the text's τ: the outer face's column at v_j sits at τ = u + κ(v_j − ½) and ends at its own boundary of D^κ; the inner face's at τ = v + κ(u_i + 10); the u-on integrals take
+notes/reports/PREFLIGHT.md:439:⟦R⟧ **The slack is not an envelope of the text's forms.** It leaves 𝒞_f unchanged, which R-PHI-C shows can move
+notes/reports/SCOPE-R.md:372:- The text takes every point function at points of D^κ and nothing else (DZ-FIX2 §1).
+notes/reports/SLAB-G.md:496:- the text-over-evaluator factor ratios per row (min, median, max), which column (i) comes from;
+notes/reports/SLAB-G.md:667:0.18 on S_M. There they are conservative, and a run of the text's own integrals can expect up to that much back.
+notes/reports/SLAB-G.md:913:   exceeds the evaluator's allotment r/2 by 4 % and 8 %; the text reads 𝔯 only through η_ℵ = 1 − max(ϑ₁, ϑ₂) − 𝔯, so 𝔯 ≤
+notes/reports/WPF.md:45:     RIG-S3-A2 and PORT-B put (1 − 𝔵^Π_q)⁻¹ there, which is valid and larger but is not the text's factor.
+notes/reports/WPF.md:81:     - the record's nodes outside D^κ: −0.109, 0, −0.866, −0.441 (the evaluator's; valid for the record, not the text's
+notes/reports/WPF.md:154:𝔵^ψ_q) but it is not the text's factor; `wpfrun.py` carries both (§4).
+notes/reports/WPF.md:189:and is what the text's own bound (11901) does. `alpha_aleph_M` is the (a) bound with aC[i] = iℳ^ℵ. `family_aleph`
+notes/reports/WPF.md:611:   - The text forms it as 𝔵^ψ + 𝔰₁(1 − 𝔵^ψ) (10830), and validate passes it the same HMAX for 𝔰₁.
+notes/reports/WPF.md:988:  its supremum runs over grid nodes outside D^κ, which is valid (larger) for the record and is not the text's set.
+notes/reports/WPF.md:1198:  not the text's set). The sup sits at the vertex (u, v) = (−1.12134, 2.63393), where τ₁ = u + κ′(v − ½) = −1.1000 = u*.
+notes/reports/WPF.md:1416:    inside, at (2, D*) 0.44 decades. That is valid for the record (larger), but it is not the text's set, and it nearly
+notes/reports/WPF.md:1417:    cancels the text's own φ(τ₁, τ₂) excess (+0.78 and +0.36 decades at τ₁ = u*). The near-equality of the text's W and
+notes/reviews/R-A-APPC4.md:140:  - SK_YT only makes the 𝔜′ of the option taken the text's form;
+notes/reviews/R-A-APPC4.md:239:**What is wrong.** The bullet says that at 𝔵^z = 0.05 "the option taken exceeds ∘ in 𝔜′_(o,t), in the text's form, by
+notes/reviews/R-A-APPC4.md:246:| case | Yp_text_over_old | text ∘ / evaluated ∘ | largest text-to-text excess over the faces |
+notes/reviews/R-A-APPC4.md:254:text's form, is larger than the printed figures in every case. That excess is what the condition asks 𝔛^Λ_(1,t) to
+notes/reviews/R-A-APPC4.md:259:sentence had "by at least 10^0.19 and 10^0.21 in the text's form", which was right. The writer's report (§1.6) makes
+notes/reviews/R-A-APPC4.md:264:**Fix (in the fixed copy).** "…exceeds ∘ in 𝔜′_(o,t), in the text's form, by at least 10^0.24, 10^0.26, 10^0.27 and
+notes/reviews/R-P-GRD27.md:318:- **Patterns.** The chapter text has no file name, program, code or AI language. The evaluator's switches and file
+notes/reviews/R-P-SLABTXT.md:97:nondecreasing in the bounds, and the text forms some constants from differences (𝔠^ϱ_n ≤ 𝔠^♮_n − 𝔠^D_n).
+notes/reviews/R-PHI-C.md:48:| m3 | Summary, line 16; §6 item 10, line 285 | "At μ = 1, gres reports up to ×5.8 less than the text's definition gives" is stated as a property of gres. The ×5.8 is gres with p over the validation cell's th
+notes/reviews/R-PHI-C.md:221:  S1(2,1) at (−1.1, 2.2605), at all 9 x-nodes, with p over those 9 nodes and with p as the text takes it
+notes/reviews/R-PREFLIGHT.md:60:- The offset is the four list maxima and nothing else, and the text forms each per row (87:9774–9782, 87:5620).
+notes/reviews/R-PREFLIGHT.md:65:- **M1: the τ-slab faces are not the text's.**
+notes/reviews/R-PREFLIGHT.md:97:- **M**: could mislead the re-pin or the production; not the text's; or a label claiming more than was done.
+notes/reviews/R-PREFLIGHT.md:103:### M1: the τ-slab faces are not the text's, and in D_A they move f the wrong way
+notes/reviews/R-PREFLIGHT.md:111:- It weights with the evaluator's φ(u, v), not the text's φ = Φ_o(τ₁) + Φ_i(τ₂) (SCOPE-R §4(d); SLAB-G (iii)).
+notes/reviews/R-PREFLIGHT.md:155:sup W) leaves 𝒞_f untouched. So "at the slack's far end" (390) is not an envelope of the text's forms.
+notes/reviews/R-PREFLIGHT.md:270:**The faces on τ-slabs, with the strip. Not the text's faces (M1).** `pf_sf` (pf7 353–368) and its helpers
+notes/reviews/R-PREFLIGHT.md:279:- **The weight is the evaluator's φ(u, v) = Φ_o(u) + Φ_i(v) at the nodes**, not the text's φ = Φ_o(τ₁) + Φ_i(τ₂) on the
+notes/reviews/R-PREFLIGHT.md:344:**The text forms each with the row's own numbers (read).**
+notes/reviews/R-PREFLIGHT.md:473:  text's forms will do. It is a fixed allowance smaller than two known effects.
+notes/reviews/R-PREFLIGHT.md:710:  artefact of M1, not the text's S_F, and are read as the text's.
+notes/reviews/R-PREFLIGHT.md:711:- **§0 and §7: the slack "range" is labelled computed** and is computed. The text reads it as the far end of what the
+notes/reviews/R-PREFLIGHT.md:712:  text's forms can do (390–391, §0 "slack" column). That is an estimate, and below two known effects (M2, M1).
+notes/reviews/R-PREFLIGHT.md:713:- **§8's "× 3.8" columns** are labelled as a case "in case the certificate's derivatives need it". The text says they
+notes/reviews/R-SLAB-G.md:45:   3: +0.009 and −0.0007 at (1, D_A), −0.019 and −0.012 at (1, D*)), and with e^(−φ), the text's own 𝒮, they lie 0.84 to
+notes/reviews/R-SLAB-G.md:73:| n5 | report 803–804 | Item 4(a), (∂_γ¹)² ≤ \|∂_γ\|², is a bound, not a reading (the text uses ∂_γ¹ ≤ \|∂_γ\|, 10856). Item 4(b) describes the evaluator's `Ro` (2π² max R³ · max f²); 
+notes/reviews/R-SLAB-G.md:375:trapezoid omits), or the factor 1.10 to 1.14 on f is kept in hand. ϱ_t is safe in the text's own 𝒮: with e^(−φ), ε's ϱ
+notes/reviews/R-SLAB-G.md:420:At the record's (ϱ, η₀): 𝔯_w in the text's form (the supremum of the sum) 5.534·10⁻⁴, as the evaluator splits it
+notes/reviews/R-SLAB-G.md:422:total 𝔯 is 5.58·10⁻⁴ with 𝔯_w in the text's form and 5.84·10⁻⁴ split, against the record's 5.59·10⁻⁴ and r = 10⁻³.
+notes/reviews/R-SLAB-G.md:442:At the record's (ϱ, η₀) = (2.96·10⁻²⁷, 6.15·10⁻²⁰): 𝔯_w in the text's form 5.405·10⁻⁴, split 5.388·10⁻⁴ (B, K = 50)
+notes/reviews/R-SLAB-G.md:452:  −0.016 and −0.029 at K = 200 and 800: slack, then below the record. In the text's own form (the supremum of the sum)
+notes/reviews/R-SLAB-G.md:454:  0.3 % (the text's form comes out the larger: both are bounds of different brackets, and the text's value lies below
+notes/reviews/R-SLAB-G.md:460:  by K = 200); r/2 is the evaluator's allotment, not the text's condition, and the ϱ side leaves far more unused.
+notes/reviews/R-SLAB-G.md:469:  about 0.01, and at (1, D*) the record overstates them. With e^(−φ), the text's own 𝒮, the bounds lie 0.84 to 1.14
+notes/reviews/R-SLAB-G.md:471:  text's ε by a factor of 7 to 29, on the safe side wherever ε is used as the text forms it (ε's ϱ part, hence ϱ_t).
+notes/reviews/R-SLAB-G.md:548:SLAB-G's machinery computes the integrals the text states (§1), with a choice of options the theorem admits (§2), and
+notes/reports/W-DEC.md:246:φ(u, v), not the text's φ(τ₁, τ₂) (+0.090 at nodes). (iii) works the other way: its maximum node is outside D^κ, which
+notes/reports/W-DEC.md:259:| the weight | the text's φ(τ₁, τ₂) | φ(u, v) is not the text's weight: the record is 0.090 too low at the nodes (WPF's finding, §4.1) |
+notes/reports/W-L2.md:157:  maxima over θ and s_b. The text forms them with the row's own θ and s_b (PREFLIGHT item 3). The leaves `*_own` take,
+notes/reports/WPE.md:39:- **The evaluator's own rates, read as the text reads them (at τ, with the tilt, on D^κ), fail at the nodes in three
+notes/reports/WPE.md:134:evaluator's reading. The remark is not stated for hypothesis (b) of thm:tl5-hfpsi4, thm:tl5-hfpsi and
+notes/reports/WPE.md:370:| ℭ^Ξ_(00ϰ) = 0, ℭ^Ξ_(jjϰ) = jℳ_(0,ϰ) | the two closed forms the text states | PASS |
+notes/reports/WPE.md:417:| **M1: evaluator's rates read as the text reads them (τ, tilt, D^κ)** | **1.06674** | **1.11005** | 0.99916 | **1.11163** |
+notes/reports/WPE.md:438:- **The evaluator's own rates fail the text's reading in three cases out of four**, and the failure sits where the
+notes/reports/WPE.md:565:The evaluator reads its rates at (u, v) on the whole rectangle. The text reads them at (τ₁, τ₂) on D^κ, so the rates the
+notes/reports/WPH.md:47:2. **Transcribed (§1)** from chapter 87 (md5 134adfed) and P-APPC2 (443c510e), with line numbers. The text has no names
+notes/reports/WPH.md:90:Every display below is copied from the file and line named. Where the text has no name for a quantity the evaluator
+notes/reports/WPH.md:91:uses, the row says so and gives the text's definition the quantity bounds.
+notes/reports/WPH.md:118:- ε^ℵ ≤ 𝒞_f f + 𝒞_ϱε ϱ, with factor 1 on 𝒞_ϱε (the text's form; c_r is the evaluator's, §1.3);
+notes/reports/WPH.md:284:| r, sp, c_r | choice | the evaluator's budget of 𝔯^ℵ, the split of ε̄, the factor on 𝒞_ϱε (P-APPC2 1358; the text has c_r = 1) | yes |
+notes/reports/WPH.md:347:Every per-row constant is formed with the row's own choices, as the text forms it: with the row's 𝔰₁ in 𝔨_♯, the
+notes/reports/WPH.md:533:#### Rows, pins and margins, c_r = 1 (the text's form)
+notes/reports/WPH.md:786:| N1 | None of the chain's names (R₀, r_M0, L_η, R_ϱ, r_Mϱ, L_ϱ, 𝒞_ϱε, c_εM, c_r, r, sp, ε̄) occurs in chapter 87; §1.2 identifies each as a coefficient of a quantity the text defines. P-APPC2 1358–
+notes/reports/WPH.md:863:5. **T5 against the text's own η₀.** The η₀ budget is a choice of the chain. Whether the data's η₀ meets it is WP-I's
+notes/reports/WPP.md:202:  every input on the domain the text gives them:
+notes/reviews/R-WPE-K.md:43:Graded M (a quantity other than the text's, a test not proving what it claims, a false figure, FLOAT labelled PROVED),
+notes/reviews/R-WPE-K.md:233:- *Lemma 1* is right, and is the text's own remark (87:3888–3892).
+notes/reviews/R-WPE.md:29:Graded M (a quantity other than the text's, a test not proving what it claims, a false figure, FLOAT labelled PROVED),
+notes/reviews/R-WPE.md:154:the proof uses, and the text says nothing about a choice among pairs. What is needed is that the pair the evaluator
+notes/reviews/R-WPE.md:215:0.9955935 (evaluator's reading), M1 1.0667356 (35 nodes above 1) and 0.9991611 (text's reading with the evaluator's
+notes/reviews/R-WPF.md:28:**M1 (𝔤₁ is not the text's in three of the four cases).** `S/wpf/wpfrun.py` line 274 and `S/wpf/wpfnodes.py` line 27
+notes/reviews/R-WPF.md:41:run's quantity at (1, D*) is not the text's and the report states a false figure; no bound reported for W is affected.
+notes/reviews/R-WPF.md:107:2u) from it. So the proved run's 𝔤₁ is 1.0006 everywhere: larger than the text's at the two seed-2 cases (valid), and
+notes/reviews/R-WPF.md:108:**smaller than the text's 1.002 at (1, D*)**, where the 𝔤₁C_S^(h,Ω) branch of C_P⁰ is then not an upper bound of the
+notes/reviews/R-WPH.md:122:budget split, which the appendix leaves to "the evaluation's rule" (1355) and its names (1358–1359).
+notes/reviews/R-WPP.md:82:**n1 (the q's).** Report lines 142–144. The text gives 𝔮_(jj′) ≤ 𝔮^Ξ_(jj′) ((a), 10087), and every constant formed with
+notes/reviews/R-WPP.md:84:𝔮^Ξ gives an upper bound of the text's. The report says the first and not the second. The text says the second only for
+notes/reviews/R-WPP.md:153:  text states the consequence for s_N only; the clause of n1 would cover the constants.
+notes/reviews/R-WPP.md:234:**Could either effect make a proved S_F lower than the text's?** No. In a proved run the base's cells enclose the true
+notes/reports/WP-AX.md:21:- ℳ^ℵ ≤ ℳ_0 (P-AX5), 7^(1/2) tighter than the text's ℳ^ℵ ≤ ℳ′₀;
+notes/reports/WP-AX.md:181:ℳ^ℵ ≤ ℳ_0 ≤ `M_0`. This is 7^(1/2) tighter than the text's ℳ^ℵ ≤ ℳ′_0 used through P-AX2. WPF then forms
+notes/reports/WP-CPF.md:35:- the text's own recursion, which agrees with the point route to 6e-14;
+notes/reports/WP-CPF.md:270:- `cpf.Ops` follows the text's own recursion, 𝔭_(WK) = 𝔏_W 𝔭_K with 𝒦[π^Z] = 𝔏_Z L̂ (TMK);
+notes/reports/WP-Z.md:55:2. **The weights chosen are the text's own: z and z̲ on the seed radius R_s(u, v)** (§2). They are what G0's LP optimised
+notes/reports/WP-Z.md:152:∂_uR_s = −f(R_s)/f(u), f(r) = 1 − r⁻² (lem:tl5-seed (b); the u-derivative by implicit differentiation).
+notes/reviews/R-W-L2.md:73:The text forms 𝔵^ψ and 𝔵^ψ_q with the row's own numbers (𝔵^ψ_q := 𝔵^ψ(ν), ν = μ^θ, 9510; formed with the row's 𝔰₁,
+notes/reviews/R-W-L2.md:75:s_b × θ lists while the text takes the row's own. So the own values are the text's quantities and the list maxima were
+notes/reviews/R-WP-AX.md:335:- P-AX5. The one-letter words are the m = 0 family, so ℳ^ℵ ≤ ℳ_0 holds, and it is √7 tighter than the text's ℳ^ℵ ≤ ℳ′₀.
+notes/reviews/R-WP-CPL.md:45:1. The bulk matrix 𝔅 is enclosed for the evaluator's weights. Those weights lie outside the text's family (M4). This
+notes/reviews/R-WP-CPL.md:124:**M4. 𝔅 is enclosed for weights outside the text's family, and the report blames the remark and understates the effect.**
+notes/reviews/R-WP-Z.md:69:Read the weight builders: `S/g0/drive0.py` 8–13 (`weights(par, U, V, R)`, equal to the text's formula),

@@ -1,0 +1,4 @@
+upper, tiny = 1e-8         n =   8: F-layout sum == left-to-right True; C-layout sum == pairwise-like True; old upper MISSES by 2.12e-14, old lower sound
+upper, tiny = 1e-8         n = 128: F-layout sum == left-to-right True; C-layout sum == pairwise-like True; old upper MISSES by 2.12e-14, old lower sound
+lower, tiny = sqrt(1.01U)  n =   8: F-layout sum == left-to-right True; C-layout sum == pairwise-like True; old upper encloses, old lower ABOVE by 2.43e-14
+lower, tiny = sqrt(1.01U)  n = 128: F-layout sum == left-to-right True; C-layout sum == pairwise-like True; old upper encloses, old lower ABOVE by 2.43e-14

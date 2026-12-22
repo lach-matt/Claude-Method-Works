@@ -1,0 +1,21 @@
+# R2-P-SLABTXT notes
+- start: hashes match brief (base 6a21e38a, diff 6b64cd4a, fixed a8686037, review orig 06d0a54b; notes/reviews copy b05c8d4c differs -- check)
+- step1 done: patch -p1 of PATCH.fixed.diff on base -> a8686037. Other hunks = original PATCH.diff + m2 insertions only (word diff).
+- read 3650-4787 (sec:tl5-hf). Bulk integrand of identity: e^-phi(2Om^2 divJ - dphi(J)) continuous (a_o,a_i continuous). Step2 bound 4671: m=0, s=s_N+1/4 g_N k2 rho, A_o=s𝔞_o, A_i=s𝔞_i. Pointwise holds.
+- note: Step 3 sup over Sigma1(t,v*) of 𝔰𝔞_o, 𝔰 only on D^k_s (base looseness, not patch).
+- "∫ a_o" intervals unspecified in para (nit candidate).
+- read 4787-6190: hf4 (Step2 m = e^-phi mu^4 sum 2Om^2|N^M_I|(...) measurable, foliated by Tonelli, CS on faces; S_M upper int), hfg, hfs, hft. Bulk shapes: hfg A_o=mu^-3/2 s_P 𝔞_(o,g); hfs A_o = mu^-3/2(f2 g_Js P + f0 s_P). All of form f<=m+e^-phi(...). s_N[g] continuous (q_jj' op norms). prop:hf-linear statement used w/ measurable s in cor:level0 and linear-n.
+- tau1 composition: tau1 is linear coordinate (lem identity proof: coords (tau1,tau2,x,phi1,phi2)), so a'(tau1) Lebesgue meas (preimage of null under projection null). no Borel needed; a clause would help (n/m).
+- M1 premise confirmed (no measurability for Λ, Λ_k, Λ^R_k, λ_k anywhere; grep measurab/Borel).
+- route (r) 7961-8018 covered by split; hfw 6491-6499 covered (s non-meas via g_rho^v).
+- uses of prop:hf-linear statement w/ measurable s: cor:level0, linear-n, persistence(4714,5123). Argument w/ non-meas s: 4675, 6498, 8015. 
+- sampled later sites (hfq 6311, hfv 6370-6466, hfj 9304, hfpi 10893, Omega 11262-11300 Borel options, Lambda 11683, aleph 11999): all fit m + e^-phi(2Om^2 s(..) + A_o e_o + A_i e_i); options on Borel sets compared via integrands (i). "no other way" holds.
+- continuation (thm:hf proof 4750) uses continuity of Y_sigma only, constants fixed numbers. OK.
+- m2: D-bar = [-10,u*]x[1/2,v*]xS3 (2015); 𝔲_M defined on D-bar (def hfe-constants 7603). cover of tau1(D-bar) correct.
+- Q(a,b) := D-bar ∩ {tau1<=a, tau2<=b}; on Q, u<=tau1, v<=tau2 => tau1 in [-10,a'], tau2 in [1/2,b'].
+- DECISION findings: m-A measurability of a_o'(tau1) unstated (add clause: density in (tau1,tau2,S3 coords), Tonelli -> preimage of null is null);
+  n-B name intervals [-10,u*],[1/2,v*]; m-C placement: no notice in sec:tl5-hf of convention; fix = pointer sentence after def:tl5-hf-domains (after line 3746). Keep paragraph where it is.
+- next: write fixed2, diff, lint, review.
+- fixed2 written: md5 134adfed..., 12077 lines; PATCH.fixed2.diff md5 57aaec92..., applies to base -> 134adfed. Lint fixed2: 62 files, 5511 labels, 0 hits. Lint fixed: same. linttree deleted.
+- next: write review S/reader/reviews/R2-P-SLABTXT.md, handback.
+- review written; handback next

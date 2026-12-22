@@ -1,0 +1,106 @@
+You are WP-PROV, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". The paper's chapter 87 and its Appendix C (proofs/P-APPC2.md, confirmed,
+not merged) close the continuation argument only if certain constants are proved, not sampled. The proved evaluation
+is built in pieces, each confirmed by an independent reader: WPF (W and the first-order quantities), WPE (the rate test),
+WPP with SLAB-G (products, faces, options; S_F), WPH (H, the aggregate, the closing chain and the one re-pin), W-L2 (the
+final W setting). Every one of them still runs on FLOAT stubs for its per-cell inputs. Those inputs are now being
+computed, with proofs, by the jets pass p1A on case (1, D_A): a store of per-cell outward enclosures over an adaptive
+cover, plus post-passes that add the couplings, ℱ_(m,ϰ), WPF's ℵ inputs, Λ₄/Λ^R_4 and 𝒞_f. Nothing yet connects the
+store to the consumers. Your job is to build that connection (the provider), prove that it serves each consumer only
+sound enclosures, and run the whole chain end to end on pilot data, so that when p1A finishes the certification of
+(1, D_A) is a matter of running it.
+
+STATE (2026-12-12, 18:4x UTC; check it yourself):
+- p1A, S/wpdp/runs/p1A, runs now with two workers under WP-GF's fixed engine (wpd.py 15288c29 with gf/); level 0 has 24
+  of 96 chunks written, and three 𝒢^Φ elements are being completed. After DONE.json the agreed order is: the coupling
+  addq (NAME cpl, cplmod 2d86d7dd, frozen in S/cplmod_p1A), WP-L4's install (wpd.py 042da6c7) and its Λ₄/Λ^R_4 and 𝒞_f
+  records, then the ℱ addq (NAME cpf2, cpfmod2 c097ac5a, frozen in S/cpfmod2gf_p1A; IMAX = 0, so interior entries at
+  m ≥ 1 are +∞ and only leaves carry values), then the ax addq (NAME ax, axmod f99b6236, frozen in S/axmod_p1A, reading
+  cpl and cpf2). Expect days before the store is complete.
+- Pilot stores that already carry those sidecars: R-WP-AX's copies under S/rwpax/pilot/ (tB2b: production ĝ, two cells
+  in one chunk, with cpl, cpf2 and ax written under wpd.py 042da6c7 with gf/; see notes/reviews/R-WP-AX-addendum.md for
+  the exact run); WP-CPF's S/wpcpf/pilot/; WP-L4's and R-WP-L4's pilots (S/wpl4/, S/rwpl4/) for L4 and CF records;
+  WP-Z's and R-WP-Z's for the coupling module. Find the right ones from the reports.
+
+WHAT YOU READ (repository paths relative to /home/user/Claude-Method-Works/research/warp-drive/paper/reader/):
+- What each consumer needs, and the reviews' findings about it: notes/reports/WPF.md, WPE.md, WPE-K.md, WPP.md,
+  SLAB-G.md, WPH.md, W-DEC.md, W-L2.md and their notes/reviews/R-*.md. Above all: WPE "must hand over, per cell and leaf
+  piece, 43 upper ends (27 in the reduced form) and 6 lower ends, the m = 0 ones tight, on a cover that reaches u*";
+  R-WP-AX: "to read the enclosures WPF must take, per chart cell, the largest value over the store leaves whose closed
+  box meets it"; R-WP-CPF2 m4: WPE's provider must read leaves only; WPP's provider interface (SLAB-G's).
+- What the store holds and how it was proved: notes/reports/WP-D.md, WP-CPL.md, WP-Z.md, WP-CPF.md, WP-CPF2.md,
+  WP-AX.md, WP-L4.md, WP-GF.md and their reviews (and R-WP-AX-addendum.md). The store's code: S/wpdp/wpd.py and
+  S/wpdp/code (read only), the frozen modules' directories (read only).
+- The consumers' adopted code: each report and review names where it lives (S/wpf, S/rwpf, S/wpe, S/rwpe, S/wpek,
+  S/wpp, S/rwpp, S/slabg, S/rslabg, S/wph, S/rwph, S/wl2, S/rwl2 and so on); use the adopted (fixed) copy, read only,
+  and copy what you need into your own directory.
+- The text, where a quantity's definition matters: chapters/87-ten-l5.md and proofs/P-APPC2.md (find labels with grep;
+  do not read them whole).
+
+DO:
+1. An inventory: every per-cell or per-element input that E, F, G (WPP/SLAB-G) and H read, and for each the store
+   quantity that encloses it (record or sidecar, key, level), the direction it must be (upper or lower end), whether it
+   is read at leaves only, and its status once p1A is complete (PROVED, with what it is proved about; or still FLOAT, and
+   why). Include the letters (Λ_k, Λ^R_k, H′), K₃, k₃^ψ and k₃^ψ(ν) at (μ, θ, s_b), the couplings, ℱ, ℳ^ℵ and the 𝒜^Ξ,
+   𝒢^ρ per element, Λ₄ and Λ^R_4, 𝒞_f. Then the inputs that p1A does not produce at all (W-L2 §7 lists W's FLOAT inputs:
+   for example the rates, the record's f and ϱ, ϖ′, the factor 2.187, B3, the allowance): for each, what would prove or
+   enclose it, at what cost, and whether anything is already built.
+2. The provider: given a store directory (complete or partial) and a consumer's cell (a box in the consumer's own
+   coordinates), it returns the sound enclosure of each input over that box: the largest upper end (smallest lower end)
+   over all store leaves whose closed box meets it, after mapping coordinates exactly or outward. It must:
+   - read leaves only (never an interior record, whose sidecar entries may be +∞ by design), and refuse if the leaves
+     meeting the box do not cover it, or any of them lacks the quantity;
+   - check every binding before reading: each chunk's sha256 against its .sha256, each sidecar's binding to its chunk
+     and its module md5 against the accepted set (cpl 2d86d7dd; cpf2 c097ac5a, or cpf 58dc59e4 as the fallback; ax
+     f99b6236; the L4/CF records of 042da6c7), the store's config against the case digest, and refuse on any mismatch;
+   - label each returned value with its status, never upgrading FLOAT to PROVED;
+   - be exact about closed boxes and boundaries (a leaf touching the box only at a face or corner meets it).
+   Prove in the report that each returned value encloses the input over the whole box, from the store's own proved
+   statements and the covering argument.
+3. Connect it to E, F, G and H through each one's existing input interface, with the stubs left selectable behind a
+   switch so that the old setting reproduces the adopted figures bit for bit.
+4. Run the chain end to end on pilot data: provider → E (rates on cells) → F (W) → G (S_F) → H (aggregate, closing,
+   re-pin), on whatever pilot store best exercises it, with the stub for every input or region the pilot does not hold,
+   each such value labelled FLOAT. The point is the plumbing and the refusals, not the numbers: show that a value read
+   from the store reaches each consumer unchanged, and that a missing leaf, a gap in the cover, an interior record, a
+   wrong md5 or a tampered checksum each produce a refusal. A selftest with a negative control for every claim.
+5. The resolution question: does p1A's cover (refined only where K₃ exceeds the case threshold, to level 5 at most) give
+   E, F and G tight enough inputs? For instance, WPE's rate fit on cells at depth 2 and WPF's W cell (which reads nodes
+   in six level-0 cells, R-WP-AX) take the maximum over every leaf meeting their cells, so a coarse leaf loosens them.
+   Measure it on what you can (the pilot, and p1A's written level-0 chunks, copied), and estimate what (1, D_A)'s W,
+   rates and margins become with level-0 enclosures. If refinement beyond p1A's own is needed, specify the small planner
+   that refines named leaves only (the store's own refinement cannot target cells): what it refines, the store rules it
+   must keep, and its cost (about 1,500 CPU-s per level-0 cell per level with every addq, 630 with cpf2, R-WP-AX m3).
+6. The run plan for when p1A is complete: exact command lines, each with its check, from the finished store to the
+   re-pinned targets of (1, D_A), with costs.
+
+HAND OVER a report at S/reader/reports/WP-PROV.md in the scratchpad (not in the repository; if that write is refused,
+put the whole report in your hand-back text): the inventory, the provider and its proof, the connections, the end-to-end
+run and its refusals, the selftest, the resolution answer, the run plan, costs, files with md5s, and what is left. Label
+every figure PROVED (with the inputs it is proved about), computed, FLOAT or estimated.
+
+RULES.
+- Working directory /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz, HEAD
+  ea00afcd. Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpprov/ only.
+- p1A is live. NEVER run wpd.py, worker.sh, wpd_run.sh or any program of the run against S/wpdp/runs/p1A, never take or
+  release a claim there, and never write anything under S/wpdp/. You may list p1A's files and copy complete chunks (an
+  .npz whose sha256 equals its .sha256) and its config and levels into S/wpprov/ to read them there; nothing else.
+- Edit no repository file and commit nothing. Do not write into the repository's notes/. Never write in the repository
+  root. Do not read method/, drive/, extracted/ or recovered/. Never use the Workflow tool; spawn no subagents. Never
+  push to GitHub.
+- Every other agent's directory is read only (S/wpdp/, S/cplmod_p1A/, S/cpfmod_p1A/, S/cpfmod2gf_p1A/, S/axmod_p1A/,
+  S/rwpax/, S/wpf/, S/wpe/ and the rest). Never signal a process you did not start: never touch the reference rerun
+  (PID 14955, solver_qd_fix) or p1A's workers (worker.sh PIDs 11211 and 11213 and their children).
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. All four cores are busy with the reference and p1A, so your jobs run slowly: keep them small.
+  Costs in CPU-seconds. Free disk is under 5 GB and p1A needs it: keep your files under 300 MB.
+- Keep notes in S/wpprov/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with a short summary: the inventory's bottom line (what p1A will prove,
+what stays FLOAT and what would prove it), the provider and its proof in brief, the end-to-end run and the refusals,
+the resolution answer (with any planner needed), the run plan in brief, what is left, and the report's path and md5.

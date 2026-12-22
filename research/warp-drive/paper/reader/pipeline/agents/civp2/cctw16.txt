@@ -1,0 +1,16157 @@
+arXiv:1406.3009v2 [gr-qc] 26 Mar 2016
+AURORE CABET, PIOTR T. CHRU´SCIEL and ROGER TAGNE WAFO
+On the characteristic initial value problem for nonlinear
+symmetric hyperbolic systems, including Einstein equations
+
+Aurore Cabet
+D´epartement d’Informatique
+Universit´e de Tours, France
+E-mail: aurore.cabet@univ-tours.fr
+Piotr T. Chru´sciel
+Faculty of Physics and Erwin Schr¨odinger Institute, Universit¨at Wien, Austria
+homepage.univie.ac.at/piotr.chrusciel
+E-mail: piotr.chrusciel@univie.ac.at
+Roger Tagne Wafo
+University of Douala, Cameroon
+Faculty of Science
+Department of Mathematics and Computer Science
+E-mail: rtagnewafo@yahoo.com
+
+CONTENTS 3
+Contents
+Contents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+1. Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+2. The basic energy identity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+3. The iterative scheme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+3.1. Outline of the iteration argument. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+3.2. Bounds for the iterative scheme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+3.3. Convergence of the iterative sequence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+3.4. Existence and uniqueness . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+3.5. Continuous dependence upon data. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+3.6. A continuation criterion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+4. Application to semi-linear wave equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+4.1. Double-null coordinate systems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+4.1.1. R-parametrisations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+4.1.2. Regularity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+4.2. The wave-equation in doubly-null coordinates. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+4.3. The existence theorem . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 48
+5. Einstein equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49
+5.1. The Einstein vacuum equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50
+5.2. Einstein equations with sources satisfying wave equations . . . . . . . . . . . . . . . . . . . 56
+5.3. Friedrich’s conformal equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
+A.A . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 59
+A.1. Connection coefficients in a doubly null frame . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 59
+A.2. The double-null decomposition of Weyl-type tensors . . . . . . . . . . . . . . . . . . . . . . . . 62
+A.3. The double-null decomposition of the Bianchi equations . . . . . . . . . . . . . . . . . . . . 63
+A.4. Bianchi equations and symmetric hyperbolic systems . . . . . . . . . . . . . . . . . . . . . . . 66
+Bibliography . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 68
+
+Abstract
+We consider a characteristic initial value problem for a class of symmetric hyperbolic systems
+with initial data given on two smooth null intersecting characteristic surfaces. We prove ex-
+istence of solutions on a future neighborhood of the initial surfaces. The result is applied to
+general semilinear wave equations, as well as the Einstein equations with or without sources,
+and conformal variations thereof.
+Acknowledgements. Partly based upon work supported by the National Science Foundation un-
+der Grant No. 0932078 000, while two of the authors (PTC, RTW) were in residence at the Math-
+ematical Science Research Institute in Berkeley, California, during the fall semester of 2014. Part
+of work on this paper has been carried-out at the Erwin Schr¨odinger Institute, Vienna. Partially
+supported by Narodowe Centrum Nauki (Poland) under the grant DEC-2011/03/B/ST1/02625
+and the Austrian Science Fund (FWF) under project P 23719-N16. RTW acknowledges financial
+support from the Berlin Mathematical School (BMS). PTC acknowledges useful discussions with
+Helmut Friedrich. RTW is grateful to the group “Geometry in Potsdam” and its members for
+hospitality during part of work of this paper.
+2010 Mathematics Subject Classification: Primary 35L45; Secondary 35L52, 58J45, 83C05.
+Key words and phrases: Characteristic Cauchy problem, Symmetric hyperbolic systems, Wave
+equations
+[4]
+
+1. Introduction
+There are several reasons why a characteristic Cauchy problem is of interest in general
+relativity. First, the general relativistic constraint equations on characteristic surfaces
+are trivial to solve (see, e.g., [7, 12, 37]), while they are not on spacelike ones. Thus,
+a good understanding of the characteristic Cauchy problem is likely to provide more
+flexibility in constructing space-times with interesting properties. Next, an observer can
+in principle measure the initial data on her past light cone, and use those to determine the
+physical fields throughout her past by solving the field equations backwards in time; on
+the other hand, initial data on a spacelike surface near the observer can not be measured
+instantaneously. Finally, Friedrich’s conformal field equations may be used to construct
+space-times using initial data prescribed on past null infinity [13, 23, 27] which, at least
+in some situations, is a null cone emerging from a single point representing past timelike
+infinity.
+The characteristic initial value problem for the vacuum Einstein equations with initial
+data given on two smooth null intersecting hypersurfaces has been studied by several
+authors [5, 6, 9, 15, 16, 21, 22, 36, 38, 39]; compare, in different settings, [3, 4, 28]. The most
+satisfactory treatment of the local evolution problem, for a large class of quasi-linear
+wave equations and symmetric hyperbolic systems, has been given by Rendall [37], who
+proved existence of a solution in a neighborhood of the intersection of the initial data
+hypersurfaces. A similar result for a neighborhood of the tip of a light-cone has been
+established by Dossa [17]. The region of existence has been extended by Cabet [1, 2] for
+a class of non-linear wave-equations satisfying certain structure conditions. In these last
+papers existence of the solution in a whole neighborhood of the initial data hypersurfaces,
+rather than of their intersection, is established. We will refer to this kind of results
+as “the neighborhood theorem”. Similar results have been established by Dossa and
+collaborators [18–20, 29, 30] for various families of semilinear wave equations. Finally,
+Luk [33] established the neighborhood theorem for the vacuum Einstein equations in
+four space-time dimensions, in an argument which makes use of the specific structure of
+the nonlinearities occurring in those equations.
+The aim of this work is to show that no conditions on the non-linearity are necessary
+for existence near an (optimal) maximal subset of the initial data hypersurfaces for the
+large class of non-linear wave equations which can be written in a doubly-null form.
+We further show that our result applies to Einstein equations in four space-time
+dimensions, as well as to a version, due to Paetz [35], of the conformal field equations of
+Friedrich.
+[5]
+
+6 2. The basic energy identity
+As a result we obtain that vacuum general relativistic characteristic initial data with
+suitable asymptotic behavior (as analyzed in detail in [14, 34]) lead to space-times with
+a piece of smooth Scri, without any smallness conditions on the data.(
+1
+) Moreover, a
+global-to-the-future Scri is obtained if the data are sufficiently close to Minkowskian ones.
+Higher-dimensional Einstein equations can be handled by a variation of our tech-
+niques, this will be discussed elsewhere.
+Our analysis is tailored to a setting where the initial data are given on two transversely
+intersecting smooth characteristic surfaces. The characteristic initial value problem with
+initial data on a light cone issued from a point is readily reduced to the one considered
+here, by first solving locally near the tip (see [10, 17] and references therein), and then
+using the results proved here to obtain a solution near the maximal domain, within the
+light-cone, of existence of solutions of the transport equations.
+2. The basic energy identity
+Let Y be a (n − 1)-dimensional compact manifold without boundary. We are interested
+in quasi-linear first order symmetric hyperbolic systems of the form
+Lf = G , (2.1)
+on subsets of
+˜
+M := {u ∈ [0, ∞), v ∈ [0, ∞), y ∈ Y } . (2.2)
+In (2.1), f is assumed to be a section of a real vector bundle over 
+˜
+M , equipped with
+a scalar product, similarly for G. We will use the same symbol ∇, respectively 〈·, ·〉, to
+denote connections, respectively scalar products, on all relevant vector bundles. Both the
+scalar product and the connection coefficients are allowed to depend upon f , and we
+assume that ∇ is compatible with 〈·, ·〉. Similarly 
+˜
+M will be assumed to be equipped
+with a measure dμ, possibly dependent upon f . L is a first order operator of the form
+L = A
+μ
+∇
+μ 
+,
+where the A
+μ
+’s are self-adjoint, and are smooth functions of f and of the space-time
+coordinates. The summation convention is used throughout.
+Let q
+r 
+, r = 1, . . . , m, denote a collection of smooth vector fields on Y such that for
+each y ∈ Y the vectors q
+r 
+(y) span T
+y 
+Y ; clearly m ≥ dim Y . We will often write 
+˚
+∇
+r 
+for
+˚
+∇
+q
+r 
+.
+For k ∈ N let P
+k 
+denote the collection of differential operators of the form
+˚
+∇
+q
+r
+1 
+. . . 
+˚
+∇
+q
+r
+ℓ 
+, 0 ≤ ℓ ≤ k . (2.3)
+Here 
+˚
+∇ is a fixed, arbitrarily chosen, smooth connection which is f , u, and v–independent.
+We number the operators (2.3) in an arbitrary way and call them P
+r 
+, thus
+P
+k 
+= {P
+r 
+, r = 1, . . . , N (k)} ,
+for a certain N (k), with P
+1 
+= 1, the identity map.
+(
+1
+) Once this work was completed we have been made aware of a similar result in [32].
+
+2. The basic energy identity 7
+Let w
+r 
+be any smooth functions on 
+˜
+M , we set
+X
+μ
+(k) :=
+N (k)
+∑
+r=1
+w
+r 
+〈P
+r 
+f, A
+μ
+P
+r 
+f 〉 , (2.4)
+so that
+∇
+μ
+(X
+μ
+(k)) = 
+∑
+r
+{
+〈P
+r 
+f, A
+μ
+P
+r 
+f 〉∂
+μ
+w
+r
+︸ 
+︷︷ ︸
+I
+r
++w
+r
+( 
+〈P
+r 
+f, (∇
+μ
+A
+μ
+)P
+r 
+f 〉
+︸ 
+︷︷ ︸
+II
+r
++ 2〈P
+r
+f, LP
+r 
+f 〉
+︸ 
+︷︷ ︸
+III
+r
+)
+}
+.
+(2.5)
+Let
+Ω
+a,b 
+= [0, a]
+︸ 
+︷︷ ︸
+∋u
+× [0, b]
+︸
+︷︷︸
+∋v
+× Y
+︸︷︷︸
+∋x
+B
+,
+and let dμ = du dv dμ
+Y 
+be any measure, absolutely continuous with respect to the coor-
+dinate Lebesgue measure, on Ω
+ab
+, with smooth density function. From Stokes’ theorem
+we have 
+∫
+∂Ω
+a,b
+X
+α
+(k)dS
+α 
+=
+∫
+Ω
+a,b
+∇
+μ
+(X
+μ
+(k))dμ ,
+so that 
+∫
+u=a
+X
+α
+(k)dS
+α 
++
+∫
+v=b
+X
+α
+(k)dS
+α 
+=
+∫
+u=0
+X
+α
+(k)dS
+α 
++
+∫
+v=0
+X
+α
+(k)dS
+α
++
+∫
+Ω
+a,b
+∇
+μ
+(X
+μ
+(k))dμ . (2.6)
+From now on we specialise to f ’s which are of the form
+f =
+( 
+ϕ
+ψ
+)
+, (2.7)
+with A
+v 
+and A
+u 
+satisfying
+A
+u 
+=
+( 
+A
+u
+ϕϕ 
+0
+0 0
+)
+, A
+v 
+=
+( 
+0 0
+0 A
+v
+ψψ
+)
+, and A
+v
+ψψ 
+> 0, A
+u
+ϕϕ 
+> 0. (2.8)
+It is further assumed that the connections ∇ and 
+˚
+∇ preserve the splitting (2.7). We
+will write
+G =
+( 
+G
+ϕ
+G
+ψ
+)
+. (2.9)
+From (2.7)-(2.8) we obtain, for fields supported in a compact set K
+∫
+u=a
+X
+α
+(k)dS
+α 
+≥ c(K) 
+∑
+r
+∫
+u=a
+w
+r 
+〈P
+r 
+ϕ, P
+r 
+ϕ〉 dv dμ
+Y 
+,
+=: c(K) E
+k,{w
+r 
+}
+[ϕ, a] , (2.10)
+∫
+v=b
+X
+α
+(k)dS
+α 
+≥ c(K) 
+∑
+r
+∫
+v=b
+w
+r 
+〈P
+r 
+ψ, P
+r 
+ψ〉 du dμ
+Y
+=: c(K) E
+k,{w
+r 
+}
+[ψ, b] , (2.11)
+
+8 2. The basic energy identity
+for some constant c(K). Equations (2.5)-(2.6) give thus
+E
+k,{w
+r 
+}
+[ϕ, a] + E
+k,{w
+r 
+}
+[ψ, b] ≤ C
+1
+(K)
+{
+E
+k,{w
+r 
+}
+[ϕ, 0] + E
+k,{w
+r 
+}
+[ψ, 0]
++
+∫
+Ω
+a,b
+∑
+r
+(I
+r 
++ w
+r 
+(II
+r 
++ III
+r 
+))
+}
+, (2.12)
+for some constant C
+1
+(K).
+Let λ ≥ 0, we choose the weights to be independent of r:
+w
+r 
+= e
+−λ(u+v) 
+, (2.13)
+and we will write E
+k,λ 
+for E
+k,{w
+r 
+} 
+with this choice of weights, similarly for E
+k,λ
+. From
+(2.10) we find
+E
+k,λ
+[ϕ, a] = 
+∑
+0≤j≤k
+∫
+[0,b]×Y
+|
+˚
+∇
+q
+r
+1 
+. . . 
+˚
+∇
+q
+r
+j 
+ϕ(a, v, ·)|
+2
+e
+−λ(a+v)
+dvdμ
+Y
+=:
+∫ 
+b
+0
+e
+−λ(a+v)
+‖ϕ(a, v)‖
+2
+H
+k 
+(Y )
+dv , (2.14)
+where one recognises the usual Sobolev norms H
+k
+(Y ) on Y . One similarly has
+E
+k,λ
+[ψ, b] = 
+∑
+0≤j≤k
+∫
+[0,a]×Y
+|
+˚
+∇
+q
+r
+1 
+. . . 
+˚
+∇
+q
+r
+j 
+ψ(u, b, ·)|
+2
+e
+−λ(u+b)
+du dμ
+Y
+=:
+∫ 
+a
+0
+e
+−λ(u+b)
+‖ψ(u, b)‖
+2
+H
+k 
+(Y )
+du . (2.15)
+We recall some general inequalities, which will be used repeatedly. Recall that Y is a
+compact manifold without boundary (compare, however, Remark 3.10, p. 33). First, we
+have the Moser product inequality:
+‖f g‖
+H
+k
+(Y ) 
+≤ C
+M 
+(Y, k)
+(
+‖f ‖
+L
+∞
+(Y )
+‖g‖
+H
+k 
+(Y ) 
++ ‖f ‖
+H
+k 
+(Y )
+‖g‖
+L
+∞
+(Y )
+)
+. (2.16)
+Next, we have the Moser commutation inequality, for 0 ≤ r ≤ k:
+‖P
+r
+(f g) − P
+r 
+(f )g‖
+L
+2
+(Y ) 
+≤ C
+M 
+(Y, k)
+(
+‖f ‖
+L
+∞
+(Y )
+‖g‖
+H
+k
+(Y ) 
++ ‖f ‖
+H
+k−1
+(Y )
+‖g‖
+W 
+1,∞
+(Y )
+)
+.
+(2.17)
+We shall also need the Moser composition inequality:
+‖F (f, ·)‖
+H
+k 
+(Y ) 
+≤ 
+ˆ
+C
+M
+(
+Y, k, F, ‖f ‖
+L
+∞
+(Y )
+)(
+‖F (f = 0, ·)‖
+H
+k 
+(Y ) 
++ ‖f ‖
+H
+k
+(Y )
+)
+. (2.18)
+The constants C
+M 
+and 
+ˆ
+C
+M 
+also depend upon the connection 
+˚
+∇.
+We return to the energy identity on a set U × Y , with U coordinatised by u and v.
+If X(k) is given by (2.4), with w
+r 
+= e
+−λ(u+v)
+, then, writing LP
+r 
+f as P
+r 
+Lf + [L, P
+r 
+]f ,
+and assuming
+〈ϕ, A
+u
+ϕϕ
+ϕ〉 ≥ c|ϕ|
+2 
+, 〈ψ, A
+v
+ψψ 
+ψ〉 ≥ c|ψ|
+2 
+, (2.19)
+
+2. The basic energy identity 9
+with c > 0, one obtains for k > 
+n−1
+2
+∫
+U ×Y
+∇
+α
+(X
+α
+(k))dμ ≤
+∫
+U
+e
+−λ(u+v)
+{ 
+(
+‖∇
+μ
+A
+μ
+‖
+L
+∞
+(Y ) 
+− cλ
+) 
+‖f ‖
+2
+H
+k 
+(Y ) 
++ C(Y, k)‖f ‖
+H
+k 
+(Y )
+‖G‖
+H
+k 
+(Y )
++2
+∫
+U ×Y
+〈P
+r 
+f, [L, P
+r
+]f 〉e
+−λ(u+v) 
+dμ
+}
+. (2.20)
+Some special cases are worth pointing out:
+1. The case of ODE’s in u with a parameter v, or vice-versa, corresponds to Y being
+a single point and k = 0.
+2. The usual energy inequality for symmetric hyperbolic systems is obtained when
+U = I is an interval in R.
+To control the commutators we will assume (2.8). We identify (ϕ, 0) with ϕ, similarly
+for (0, ψ) and ψ, and write
+[A
+μ
+∇
+μ
+, P
+r 
+]f = [A
+u
+∇
+u
+, P
+r
+]f + [A
+v
+∇
+v 
+, P
+r 
+]f + [A
+B 
+∇
+B 
+, P
+r 
+]f
+= [A
+u
+∇
+u
+, P
+r
+]ϕ + [A
+v 
+∇
+v 
+, P
+r 
+]ψ + [A
+B 
+∇
+B 
+, P
+r 
+]f . (2.21)
+Thus, it suffices to estimate [A
+u
+ϕϕ
+∇
+u
+, P
+r 
+]ϕ, [A
+v
+ψψ 
+∇
+v 
+, P
+r 
+]ψ, and [A
+B 
+∇
+B 
+, P
+r
+]f . We define
+the relative connection coefficients Γ
+μ 
+by the formula
+Γ
+μ
+f := ∇
+μ
+f − 
+˚
+∇
+μ
+f . (2.22)
+By hypothesis the connections preserve the (ϕ, ψ) decomposition, so that Γ
+μ 
+can be
+written as
+Γ
+μ 
+=
+( 
+Γ
+ϕϕ,μ 
+0
+0 Γ
+ψψ,μ
+)
+. (2.23)
+This leads to the following form of [A
+B 
+∇
+B 
+, P
+r 
+]f :
+‖[A
+B 
+∇
+B 
+, P
+r 
+]f ‖
+L
+2
+(Y ) 
+= ‖[A
+B 
+˚
+∇
+B 
+, P
+r 
+]f + [A
+B 
+Γ
+B 
+, P
+r 
+]f ‖
+L
+2
+(Y ) 
+.
+Using (2.17)-(2.18), the first term is estimated as
+C
+′
+M
+(
+‖A‖
+W 
+1,∞
+(Y )
+‖f ‖
+H
+k
+(Y ) 
++ ‖A‖
+H
+k 
+(Y )
+‖f ‖
+W 
+1,∞
+(Y )
+)
+,
+and the second as
+C
+′′
+M
+(
+‖A
+B
+Γ
+B 
+‖
+W 
+1,∞ 
+(Y )
+‖f ‖
+H
+k−1
+(Y ) 
++ ‖A
+B 
+Γ
+B 
+‖
+H
+k 
+(Y )
+‖f ‖
+L
+∞
+(Y )
+)
+,
+leading, by (2.16), to an overall estimation
+‖[A
+B 
+∇
+B 
+, P
+r 
+]f ‖
+L
+2
+(Y ) 
+≤ C
+(
+Y, k, ‖f ‖
+W 
+1,∞
+(Y )
+, ‖A‖
+W 
+1,∞ 
+(Y )
+, ‖Γ‖
+W 
+1,∞
+(Y )
+)
+×
+(
+‖f ‖
+H
+k 
+(Y ) 
++ ‖A‖
+H
+k 
+(Y ) 
++ ‖Γ‖
+H
+k 
+(Y )
+)
+. (2.24)
+Here we have written
+‖A‖
+H
+k 
+(Y ) 
+= 
+∑
+μ
+‖A
+μ
+‖
+H
+k 
+(Y ) 
+, ‖Γ‖
+H
+k 
+(Y ) 
+= 
+∑
+μ
+‖Γ
+μ
+‖
+H
+k 
+(Y ) 
+. (2.25)
+
+10 2. The basic energy identity
+Writing ∇
+μ
+ϕ as ∂
+μ
+ϕ + γ
+ϕϕ,μ
+ϕ we have
+[A
+u
+ϕϕ
+(∂
+u 
++ γ
+ϕϕ,u
+), P
+r 
+]ϕ
+︸ 
+︷︷ ︸
+α
+= [A
+u
+ϕϕ
+, P
+r 
+] ∂
+u
+ϕ
+︸︷︷︸
+∇
+u
+ϕ−γ
+ϕϕ,u
+ϕ
++[A
+u
+ϕϕ
+γ
+ϕϕ,u
+, P
+r 
+]ϕ
+= [A
+u
+ϕϕ
+, P
+r 
+]
+{
+(A
+u
+ϕϕ
+)
+−1
+[
+−A
+B
+ϕϕ
+∇
+B 
+ϕ − A
+B
+ϕψ 
+∇
+B 
+ψ
+︸ 
+︷︷ ︸
+−A
+B
+ϕϕ
+(
+˚
+∇
+B 
++Γ
+ϕϕ,B 
+)ϕ−A
+B
+ϕψ 
+(
+˚
+∇
+B 
++Γ
+ψψ,B 
+)ψ
++G
+ϕ
+]
+︸ 
+︷︷ ︸
+α
+1
+−γ
+ϕϕ,μ
+ϕ
+}
++ [A
+u
+ϕϕ
+γ
+ϕϕ,u
+, P
+r 
+]ϕ
+︸ 
+︷︷ ︸
+α
+3
+=: α
+1 
++ α
+2 
++ α
+3 
+, (2.26)
+with α
+2 
+defined by the last equality. Set:
+˜
+A
+B
+ϕϕ,u 
+:= 
+(
+A
+u
+ϕϕ
+)
+−1 
+A
+B
+ϕϕ
+, 
+˜
+A
+B
+ϕψ,u 
+:= 
+(
+A
+u
+ϕϕ
+)
+−1 
+A
+B
+ϕψ 
+, 
+˜
+G
+ϕ 
+= 
+(
+A
+u
+ϕϕ
+)
+−1 
+G
+ϕ
+and
+˜
+A
+B
+ψϕ,v 
+:= 
+(
+A
+v
+ψψ
+)
+−1 
+A
+B
+ψϕ
+, 
+˜
+A
+B
+ψψ,v 
+:= 
+(
+A
+u
+ψψ
+)
+−1 
+A
+B
+ψψ 
+, 
+˜
+G
+ψ 
+= 
+(
+A
+v
+ψψ
+)
+−1 
+G
+ψ 
+.
+By (2.17)-(2.18) we have the estimate
+‖α
+1
+‖
+L
+2
+(Y ) 
+≤ C
+M
+(
+‖A
+u
+‖
+W 
+1,∞ 
+(Y )
+‖∇
+u
+ϕ‖
+H
+k−1 
+(Y ) 
++ ‖A
+u
+‖
+H
+k 
+(Y )
+‖∇
+u
+ϕ‖
+L
+∞
+(Y )
+)
+≤ C
+(
+Y, k, ‖f ‖
+W 
+1,∞
+(Y )
+, ‖A
+u
+‖
+W 
+1,∞ 
+(Y )
+, ‖ 
+˜
+A‖
+L
+∞
+(Y )
+, ‖Γ‖
+L
+∞
+(Y )
+, ‖ 
+˜
+G
+ϕ
+‖
+L
+∞
+(Y )
+)
+×
+(
+‖f ‖
+H
+k 
+(Y ) 
++ ‖A
+u
+‖
+H
+k 
+(Y ) 
++ ‖ 
+˜
+A‖
+H
+k−1 
+(Y ) 
++ ‖Γ‖
+H
+k−1
+(Y ) 
++ ‖ 
+˜
+G
+ϕ
+‖
+H
+k−1 
+(Y )
+)
+.
+(2.27)
+Similarly,
+‖α
+2
+‖
+L
+2
+(Y ) 
+≤ C
+(
+Y, k, ‖ϕ‖
+L
+∞
+(Y )
+, ‖A
+u
+‖
+W 
+1,∞ 
+(Y )
+, ‖γ
+ϕϕ,u
+‖
+L
+∞
+(Y )
+)
+×
+(
+‖ϕ‖
+H
+k−1
+(Y ) 
++ ‖A
+u
+‖
+H
+k 
+(Y ) 
++ ‖γ
+ϕϕ,u
+‖
+H
+k−1 
+(Y )
+)
+, (2.28)
+and
+‖α
+3
+‖
+L
+2
+(Y ) 
+≤ C
+(
+Y, k, ‖ϕ‖
+L
+∞
+(Y )
+, ‖A
+u
+‖
+W 
+1,∞ 
+(Y )
+, ‖γ
+ϕϕ,u
+‖
+W 
+1,∞ 
+(Y )
+)
+×
+(
+‖ϕ‖
+H
+k−1 
+(Y ) 
++ ‖A
+u
+‖
+H
+k 
+(Y ) 
++ ‖γ
+ϕϕ,u
+‖
+H
+k 
+(Y )
+)
+. (2.29)
+By symmetry we have a similar contribution from [A
+v
+ψψ 
+∇
+v 
+, P
+r 
+]ψ. It follows that there
+exists a constant
+ˆ
+C
+1 
+= C
+(
+Y, k, ‖f ‖
+W 
+1,∞
+(Y )
+, ‖A‖
+W 
+1,∞ 
+(Y )
+, ‖ 
+˜
+A‖
+L
+∞
+(Y )
+, ‖γ‖
+W 
+1,∞ 
+,
+‖Γ‖
+W 
+1,∞ 
+, ‖G‖
+W 
+1,∞ 
+, ‖ 
+˜
+G‖
+L
+∞
+)
+(2.30)
+
+3. The iterative scheme 11
+so that (2.20) can be rewritten as
+∫
+U ×Y
+∇
+μ
+(X
+μ
+(k))dμ ≤
+∫
+U
+e
+−λ(u+v)
+{ 
+(
+‖∇
+μ
+A
+μ
+‖
+L
+∞
+(Y ) 
+− cλ
+) 
+‖f ‖
+2
+H
+k
+(Y )
++ 
+ˆ
+C
+1
+‖f ‖
+H
+k 
+(Y ) 
+×
+(
+‖f ‖
+H
+k
+(Y ) 
++ ‖A‖
+H
+k 
+(Y ) 
++ ‖ 
+˜
+A‖
+H
+k−1 
+(Y )
++‖Γ‖
+H
+k 
+(Y ) 
++ ‖γ‖
+H
+k
+(Y ) 
++ ‖G‖
+H
+k 
+(Y ) 
++ ‖ 
+˜
+G‖
+H
+k−1 
+(Y )
+)}
+du dv .
+(2.31)
+3. The iterative scheme
+3.1. Outline of the iteration argument. For the purpose of the arguments in this
+section, we let
+N 
+− 
+:= {u = 0 , v ∈ [0, b
+0
+]} × Y , N 
++ 
+:= {u ∈ [0, a
+0
+], v = 0} × Y ;
+we will see later how to handle general initial characteristic hypersurfaces for systems
+arising from wave equations. The initial data 
+f ≡ f |
+N 
+will be given on
+N := N 
+− 
+∪ N 
++ 
+,
+and will belong to a suitable Sobolev class. More precisely, we are free to prescribe
+ϕ(v) ≡ ϕ(0, v) on N 
+− 
+and ψ(u) ≡ ψ(u, 0) on N 
++
+, and then the fields ψ(0, v) on N 
+−
+and ϕ(u, 0) on N 
++ 
+can be calculated by solving transport equations. In this section we
+assume that these equations have global solutions on N 
+±
+, this hypothesis will be relaxed
+later.
+Throughout we use the convention that overlining a field denotes restriction to N
+(consistently with the last paragraph).
+Our hypotheses will be symmetric with respect to the variables u and v, and therefore
+the result will also be symmetric. We will construct solutions on a neighborhood of N 
+−
+in
+Ω
+a
+0
+,b
+0 
+:= {u ∈ [0, a
+0
+] , v ∈ [0, b
+0
+]} × Y ,
+and a neighborhood of N 
++ 
+can then be obtained by applying the result to the system
+in which u is interchanged with v.
+The method is to use a sequence 
+f
+i 
+of smooth initial data approaching f, and to solve
+a sequence of linear problems: We let f
+0 
+be any smooth extension of 
+f
+0 
+to Ω
+a
+0
+,b
+0 
+. Then,
+given f
+i
+, the field f
+i+1 
+is defined as the solution of the linear system
+L
+i
+f
+i+1 
+= G
+i 
+, (3.1)
+where
+L
+i 
+= A
+μ
+(f
+i
+, ·)∇(i)
+μ 
+, G
+i 
+= G(f
+i
+, ·) , (3.2)
+and where we have used the symbol ∇(i) to denote ∇, as determined by f
+i
+. (The reader
+may wonder why we do not replace ∇ by an f -independent connection, putting all the
+dependence of ∇ upon f into the right-hand side of the equation. However, in some
+situations the new connection might not be compatible with the scalar product, which
+
+12 3. The iterative scheme
+has been assumed in our calculations.) For smooth initial data and f
+i
+, (3.1) always has
+a global smooth solution on Ω
+a
+0
+,b
+0 
+by [37].
+By continuity, the f
+i
+’s will satisfy a certain set of inequalities, to be introduced shortly,
+on a subset
+Ω
+i 
+:= {u ∈ [0, a
+i
+] , v ∈ [0, b
+0
+]} × Y .
+We will show that there exists a
+∗ 
+> 0 such that a
+i 
+≥ a
+∗
+, so that there will be a common
+domain
+Ω
+∗ 
+:= {u ∈ [0, a
+∗
+] , v ∈ [0, b
+0
+]} × Y
+on which the desired inequalities will be satisfied by all the f
+i
+’s. This will allow us to
+show convergence to a solution of the original problem defined on Ω
+∗
+.
+We note that our system implies a system of non-linear constraint equations on 
+f,
+sometimes called transport equations. The solutions of these constraints might blow up in
+finite time, see e.g. [1] for an example arising from a semilinear wave equation. It is part
+of our hypotheses that the constraints are satisfied throughout N ; in some situations
+this might require choosing a
+0 
+and b
+0 
+small enough so that a smooth solution of the
+constraint equations exists.
+3.2. Bounds for the iterative scheme. In order to apply the energy identity of
+Section 2 we need to estimate the volume integrals appearing in (2.6). We could appeal
+to (2.31), but it is instructive to analyse (2.12) directly. All terms arising from I
+r 
+in (2.5)
+give a negative contribution, bounded above by
+−λc(K)
+∫ 
+a
+0
+∫ 
+b
+0
+e
+−λ(u+v)
+‖f
+i+1
+(u, v)‖
+2
+H
+k 
+(Y )
+du dv . (3.3)
+The terms arising from II
+r 
+give a contribution which, using obvious notation, is estimated
+by
+‖(∇
+μ
+A
+μ
+)
+i
+‖
+L
+∞
+∫ 
+a
+0
+∫ 
+b
+0
+e
+−λ(u+v)
+‖f
+i+1
+(u, v)‖
+2
+H
+k 
+(Y )
+du dv . (3.4)
+The estimation of the terms arising from III
+r 
+requires care, as we need to control λ-
+dependence of the constants. One can proceed as follows:
+2 
+∑
+r
+∫ 
+a
+0
+∫ 
+b
+0
+〈P
+r 
+f
+i+1
+, LP
+r 
+f
+i+1
+〉e
+−λ(u+v)
+du dv dμ
+Y
+= 2 
+∑
+r
+∫ 
+a
+0
+∫ 
+b
+0
+〈P
+r 
+f
+i+1
+, P
+r 
+G
+i 
++ [L
+i
+, P
+r 
+]f
+i+1
+〉e
+−λ(u+v)
+du dv dμ
+Y
+≤ 2
+∫ 
+a
+0
+∫ 
+b
+0
+e
+−λ(u+v)
+‖f
+i+1
+(u, v)‖
+H
+k 
+(Y )
+(
+‖G
+i
+(u, v)‖
+H
+k 
+(Y )
+︸ 
+︷︷ ︸
+III
+1
++ 
+∑
+r
+‖[L
+i
+, P
+r 
+]f
+i+1
+(u, v)‖
+L
+2
+(Y )
+︸ 
+︷︷ ︸
+III
+2
+)
+du dv dμ
+Y 
+.
+
+3.2. Bounds for the iterative scheme 13
+The term III
+1 
+can be estimated by the usual Moser inequality on Y ,
+‖G
+i
+(u, v)‖
+H
+k 
+(Y ) 
+≤ C
+(
+k, Y, ‖f
+i
+(u, v)‖
+L
+∞
+(Y )
+)(
+‖ 
+˚
+G(u, v)‖
+H
+k 
+(Y ) 
++ ‖f
+i
+(u, v)‖
+H
+k 
+(Y )
+)
+,
+where 
+˚
+G = G(f = 0). Let 0 < ǫ ≤ 1 be a constant which will be determined later,
+the inequality ab ≤ a
+2
+/(4ǫ) + ǫb
+2 
+leads then to a contribution of III
+1 
+in (2.12) which is
+estimated by
+C
+3
+(
+k, Y, sup
+u,v
+‖f
+i
+(u, v)‖
+L
+∞
+(Y )
+) 
+∫ 
+a
+0
+∫ 
+b
+0
+e
+−λ(u+v)
+(
+‖ 
+˚
+G(u, v)‖
+2
+H
+k 
+(Y )
++ ǫ‖f
+i
+(u, v)‖
+2
+H
+k 
+(Y ) 
++ c
+1
+(ǫ)‖f
+i+1
+(u, v)‖
+2
+H
+k 
+(Y )
+)
+du dv , (3.5)
+with c
+1
+(ǫ) → ∞ as ǫ → 0. The analysis of III
+2 
+proceeds as in (2.21). Since the P
+r 
+’s are
+u–independent we have
+[A
+u
+∂
+u
+, P
+r 
+]ϕ = [A
+u
+, P
+r 
+]∂
+u
+ϕ ,
+and, calculating as in (2.26), we can use the equation satisfied by ϕ
+i+1 
+to replace ∂
+u
+ϕ
+i+1
+by a first order differential operator in f
+i+1 
+tangential to Y (with coefficients that perhaps
+depend upon f
+i
+), similarly for A
+v
+∂
+v 
+ψ
+i+1
+. The Moser commutation inequality (2.17) on
+Y can then be used to obtain the following estimation for the corresponding contribution
+to (2.12):
+C
+3
+(
+k, Y, sup
+u,v
+‖f
+i
+(u, v)‖
+W 
+1,∞ 
+(Y )
+, sup
+u,v
+‖f
+i+1
+(u, v)‖
+W 
+1,∞ 
+(Y )
+)
+×
+∫ 
+a
+0
+∫ 
+b
+0
+e
+−λ(u+v)
+(
+ǫ‖f
+i
+(u, v)‖
+2
+H
+k 
+(Y ) 
++ c
+2
+(ǫ)‖f
+i+1
+(u, v)‖
+2
+H
+k 
+(Y ) 
++ ‖ 
+˚
+A‖
+2
+H
+k 
+(Y )
++‖ 
+˚
+˜
+A‖
+2
+H
+k−1 
+(Y ) 
++ ‖
+˚
+Γ‖
+2
+H
+k 
+(Y ) 
++ ‖˚γ‖
+2
+H
+k 
+(Y ) 
++ ‖ 
+˚
+G‖
+2
+H
+k 
+(Y ) 
++ ‖ 
+˚
+˜
+G‖
+2
+H
+k−1 
+(Y )
+)
+du dv , (3.6)
+where
+˚
+A
+μ 
+= A
+μ
+|
+f =0 
+, 
+˚
+Γ
+μ 
+= Γ
+μ
+|
+f =0 
+, etc.,
+with norms defined as in (2.25).
+Define
+C
+0 
+= 1 + sup
+i∈N,(u,v)∈([0,a
+0
+]×{0})∪({0}×[0,b
+0
+])
+‖
+f
+i
+(u, v)‖
+W 
+1,∞ 
+(Y ) 
+.
+We assume that C
+0 
+is finite.
+Let K be a compact neighborhood of the image of the initial data map 
+f. We will
+assume that the sequence 
+f 
+i 
+converges to f in L
+∞
+(N ), similarly for first and second-order
+derivatives, in particular we can assume that the image of 
+f
+i 
+lies in K .
+Let
+C
+div 
+:= sup |∇
+μ
+A
+μ
+| + 1 , (3.7)
+where the supremum is taken over all points in N 
++ 
+∪ N 
+− 
+and over all (ϕ, ψ, ∇ϕ, ∇ψ)
+satisfying
+(ϕ, ψ) ∈ K , |
+˚
+∇
+B 
+f (u, v)| ≤ 2C
+0 
+, |∂
+u
+ψ| ≤ 2 sup
+i 
+‖ 
+∂ψ
+i
+∂u 
+‖
+L
+∞
+(N 
++ 
+∪N 
+−
+) 
++ 1 ,
+|∂
+v 
+ϕ| ≤ 2 sup
+i 
+‖ 
+∂ϕ
+i
+∂v 
+‖
+L
+∞
+(N 
++ 
+∪N 
+−
+) 
++ 1 . (3.8)
+
+14 3. The iterative scheme
+(The suprema over i will be finite in view of our hypotheses on the sequence 
+f
+i
+.) We note
+that
+∇
+μ
+A
+μ 
+= ∂
+ψ 
+A
+μ
+∂
+μ
+ψ + ∂
+ϕ
+A
+μ
+∂
+μ
+ϕ + terms independent of derivatives of f , (3.9)
+so that to control C
+div 
+one needs to control those derivatives of f which appear in
+∂
+ψ 
+A
+μ
+∂
+μ
+ψ + ∂
+ϕ
+A
+μ
+∂
+μ
+ϕ. Now, in the right-hand side of (3.9) the values ∂
+u
+ϕ and ∂
+v 
+ψ can
+be algebraically determined in terms of other fields involved using the field equations:
+Indeed, using (2.1) we can view ∂
+u
+ϕ as a function, say F , of f and 
+˚
+∇
+B 
+f . Then, when
+calculating C
+div
+, we consider all values of F with f ∈ K and |
+˚
+∇
+B 
+f | ≤ 2C
+0
+; similarly for
+∂
+v
+ψ.
+Remark 3.1. It should be clear from (3.9) that the condition on ∂
+v
+ϕ in (3.8) is irrelevant
+if A
+v 
+does not depend upon ϕ. Similarly the condition on ∂
+u
+ψ in (3.8) is irrelevant if A
+u
+does not depend upon ψ. ✷
+Let a
+i 
+be the largest number in (0, a
+0
+] such that
+‖(∇
+μ
+A
+μ
+)
+i
+‖
+L
+∞
+(Ω
+a
+i 
+,b
+0 
+) 
+≤ C
+div 
+, (3.10a)
+sup
+(u,v)∈[0,a
+i
+]×[0,b
+0
+] 
+‖f
+i
+(u, v)‖
+W 
+1,∞ 
+(Y )
+, ≤ 4C
+0 
+. (3.10b)
+For any ǫ > 0 we can choose λ large enough, independent of i, so that the sum of
+(3.3), (3.4), and of the f
+i+1 
+contribution to (3.5) and (3.6), is negative on
+Ω
+ˆa
+i
+,b
+0 
+, where ˆa
+i 
+= min(a
+1
+, . . . , a
+i+1
+) .
+If we let M
+k
+(u, v) be any function satisfying
+M
+k
+(u, v) ≥ ‖ 
+˚
+G(u, v)‖
+2
+H
+k 
+(Y ) 
++ ‖ 
+˚
+˜
+G(u, v)‖
+2
+H
+k−1 
+(Y ) 
++ ‖ 
+˚
+A‖
+2
+H
+k 
+(Y )
++‖ 
+˚
+˜
+A(u, v)‖
+2
+H
+k−1
+(Y ) 
++ ‖˚γ(u, v)‖
+2
+H
+k 
+(Y ) 
++ ‖
+˚
+Γ(u, v)‖
+2
+H
+k 
+(Y ) 
+, (3.11)
+we conclude that:
+Lemma 3.2. Let 0 ≤ b ≤ b
+0 
+< ∞, suppose that Y is compact and that (3.10) holds. Then
+for every 0 < ǫ ≤ 1 there exist constants λ
+0
+(k, C
+0
+, C
+div
+, Y, ǫ) and C
+4
+(a
+0
+, b
+0
+, Y, k, C
+0
+, C
+div
+)
+such that for all λ ≥ λ
+0 
+and 0 ≤ a ≤ ˆa
+i 
+≤ a
+0 
+we have
+E
+k,λ
+[ϕ
+i+1
+, a] + E
+k,λ
+[ψ
+i+1
+, b] ≤ C
+4
+{
+E
+k,λ
+[
+ϕ
+i+1
+] + E
+k,λ
+[ψ
+i+1
+]
++
+∫ 
+a
+0
+∫ 
+b
+0
+e
+−λ(u+v)
+(
+M
+k
+(u, v) + ǫ‖f
+i
+(u, v)‖
+2
+H
+k 
+(Y )
+)
+du dv
+}
+. (3.12)
+✷
+We need, next, to get rid of the i-dependent terms in the integrals at the right-hand-
+side of (3.12), this can be done as follows: Set
+ˆ
+C(a, b) := C
+4
+{
+sup
+i∈N
+(E
+k,λ
+[
+ϕ
+i+1
+] + E
+k,λ
+[ψ
+i+1
+]) +
+∫ 
+a
+0
+∫ 
+b
+0
+e
+−λ(u+v)
+M
+k
+(u, v)du dv
+}
+; (3.13)
+note that this depends only upon the initial data and the structure of the equations.
+Suppose that 
+∫ 
+a
+0
+∫ 
+b
+0
+e
+−λ(u+v)
+‖f
+i
+(u, v)‖
+2
+H
+k 
+(Y )
+du dv ≤ 2 
+ˆ
+C(a
+0 
++ b
+0
+) . (3.14)
+
+3.2. Bounds for the iterative scheme 15
+We then have, using (3.12),
+∫ 
+a
+0
+∫ 
+b
+0
+e
+−λ(u+v)
+‖ϕ
+i+1
+(u, v)‖
+2
+H
+k 
+(Y )
+du dv =
+∫ 
+a
+0
+E
+k,λ
+[ϕ
+i+1
+, u]du
+≤
+∫ 
+a
+0
+( ˆC + 2ǫC
+4 
+ˆ
+C(a
+0 
++ b
+0
+))du ≤ ( ˆC + 2ǫC
+4 
+ˆ
+C(a
+0 
++ b
+0
+))a
+0 
+≤ 2 ˆCa
+0 
+,
+if ǫ is chosen small enough. Similarly,
+∫ 
+a
+0
+∫ 
+b
+0
+e
+−λ(u+v)
+‖ψ
+i+1
+(u, v)‖
+2
+H
+k 
+(Y )
+du dv
+=
+∫ 
+b
+0
+E
+k,λ
+[ψ
+i+1
+, v]dv ≤ ( 
+ˆ
+C + 2ǫC
+4 
+ˆ
+C(a
+0 
++ b
+0
+))b
+0 
+≤ 2 
+ˆ
+Cb
+0 
+.
+Adding one obtains (3.14) with i replaced by i + 1. Decreasing ǫ if necessary we obtain:
+Lemma 3.3. Let 
+ˆ
+C be defined by (3.13). Under the hypotheses of Lemma 3.2, one can
+choose ǫ
+0
+(a
+0
+, b
+0
+, Y, k, C
+0
+, C
+div
+) so that (3.14) is preserved under the iteration for all 0 ≤
+b ≤ b
+0
+, provided that 0 ≤ a ≤ ˆa
+i 
+≤ a
+0
+, with the right-hand-side of (3.12) being less than
+2 
+ˆ
+C(a
+0
+, b
+0
+) for all λ ≥ λ
+0
+(k, C
+0
+, C
+div
+, Y, ǫ
+0
+). ✷
+To continue, let us write
+A
+μ 
+=
+(
+A
+μ
+ϕϕ 
+A
+μ
+ϕψ
+A
+μ
+ψϕ 
+A
+μ
+ψψ
+)
+.
+Since, by hypothesis, the only non-vanishing component of A
+u 
+is A
+u
+ϕϕ
+, on any level set
+of u the field ψ
+i+1 
+is a solution of the symmetric hyperbolic system
+(A
+μ
+ψψ 
+∇
+μ
+)
+i
+ψ
+i+1 
+≡ A
+μ
+ψψ 
+(f
+i
+, ·)∇
+μ
+(i)ψ
+i+1 
+= ( 
+ˆ
+G
+ψ 
+)
+i 
+, (3.15)
+where
+( 
+ˆ
+G
+ψ 
+)
+i 
+≡ (G
+ψ 
+)
+i 
+− (A
+μ
+ψϕ
+∇
+μ
+)
+i
+ϕ
+i+1 
+:= G
+ψ 
+(f
+i
+, ·) − A
+μ
+ψϕ
+(f
+i
+, ·)∇
+μ
+(i)ϕ
+i+1 
+.
+Set
+C
+div,ψψ 
+= sup |∇
+μ
+A
+μ
+ψψ 
+| ≤ C
+div 
+, (3.16)
+where the sup is taken as in (3.7). A calculation similar to the one leading to the proof
+of Lemma 3.3 shows that for any 0 < δ ≤ 1 there exists λ
+1
+(k, C
+0
+, C
+div,ψψ 
+, Y, δ) < ∞ such
+that for λ ≥ λ
+1 
+we obtain (recall that ψ
+i+1
+(u, 0) = 
+ψ
+i+1
+(u))
+‖ψ
+i+1
+(u, v)‖
+2
+H
+k−1 
+(Y ) 
+≤ C
+5
+(Y, k, C
+0
+, C
+div,ψψ
+)e
+λv 
+{
+‖
+ψ
+i+1
+(u)‖
+2
+H
+k−1 
+(Y )
++
+δ
+∫ 
+v
+0
+e
+−λs
+(
+‖f
+i
+(u, s)‖
+2
+H
+k−1
+(Y ) 
++ M
+k
+(u, s) + ‖( 
+ˆ
+G
+ψ 
+)
+i
+(u, s)‖
+2
+H
+k−1 
+(Y )
+︸ 
+︷︷ ︸
+∗
+)
+ds
+}
+. (3.17)
+
+16 3. The iterative scheme
+The contribution of ∗ can be estimated as follows:
+∫ 
+v
+0
+∗ dv =
+∫ 
+v
+0
+e
+−λs
+‖((G
+ψ 
+)
+i 
+− (A
+B
+ψϕ
+∇
+B 
+)
+i
+ϕ
+i+1
+)(u, s)‖
+2
+H
+k−1 
+(Y )
+ds
+≤ 2
+∫ 
+v
+0
+e
+−λs 
+(
+‖(G
+ψ 
+)
+i
+(u, s)‖
+2
+H
+k−1 
+(Y ) 
++ ‖(A
+B
+ψϕ
+∇
+B 
+)
+i
+ϕ
+i+1
+)(u, s)‖
+2
+H
+k−1 
+(Y )
+)
+ds
+≤ C
+6
+(Y, k, C
+0
+)
+∫ 
+v
+0
+e
+−λs
+(
+‖ 
+˚
+G
+ψ 
+(u, s)‖
+2
+H
+k−1
+(Y ) 
++ ‖ 
+˚
+A‖
+2
+H
+k−1 
+(Y ) 
++
++ ‖
+˚
+Γ‖
+2
+H
+k−1 
+(Y ) 
++ ‖f
+i
+(u, s)‖
+2
+H
+k−1 
+(Y ) 
++ ‖ϕ
+i+1
+(u, s)‖
+2
+H
+k 
+(Y )
+)
+ds
+= C
+6
+(Y, k, C
+0
+)
+{ 
+∫ 
+v
+0
+e
+−λs
+(
+‖ 
+˚
+G
+ψ 
+(u, s)‖
+2
+H
+k−1 
+(Y ) 
++ ‖ 
+˚
+A‖
+2
+H
+k−1 
+(Y ) 
++
++ ‖
+˚
+Γ‖
+2
+H
+k−1 
+(Y ) 
++ ‖f
+i
+(u, s)‖
+2
+H
+k−1 
+(Y )
+)
+ds + e
+λu
+E
+k,λ
+[ϕ
+i+1
+, u]
+}
+,
+with 
+˚
+G
+ψ 
+(·) = G
+ψ 
+(f = 0, ·). It follows that, for 0 ≤ u ≤ a ≤ ˆa
+i 
+≤ a
+0
+,
+e
+−λv 
+‖ψ
+i+1
+(u, v)‖
+2
+H
+k−1 
+(Y ) 
+≤ C
+7
+(Y, k, C
+0
+, C
+div,ψψ
+)
+{
+‖
+ψ
+i+1
+(u)‖
+2
+H
+k−1 
+(Y )
++
+∫ 
+v
+0
+e
+−λs
+(
+M
+k
+(u, s) + δ‖f
+i
+(u, s)‖
+2
+H
+k−1 
+(Y )
+)
+ds + e
+λu
+E
+k,λ
+[ϕ
+i+1
+, u]
+}
+.
+By Lemma 3.3 the ϕ
+i 
+part of the f
+i 
+contribution can be estimated by e
+λu
+E
+k−1,λ
+[ϕ
+i
+, u] ≤
+2e
+λu 
+ˆ
+C(u, v) ≤ 2e
+λu 
+ˆ
+C(u, b), so that
+e
+−λv
+‖ψ
+i+1
+(u, v)‖
+2
+H
+k−1 
+(Y ) 
+≤ C
+7
+(Y, k, C
+0
+, C
+div,ψψ 
+)
+{
+‖
+ψ
+i+1
+(u)‖
+2
+H
+k−1 
+(Y ) 
++ 2e
+λu 
+ˆ
+C(u, b)
++
+∫ 
+v
+0
+e
+−λs
+(
+M
+k
+(u, s) + δ‖ψ
+i
+(u, s)‖
+2
+H
+k−1
+(Y )
+)
+ds + e
+λu
+E
+k,λ
+[ϕ
+i+1 
+, u]
+}
+.
+(3.18)
+Integrating in v one obtains, for 0 ≤ b ≤ b
+0
+,
+∫ 
+b
+0
+e
+−λv
+‖ψ
+i+1
+(u, v)‖
+2
+H
+k−1 
+(Y )
+dv ≤ 
+˜
+C
+ψ 
+(u, b)+
++C
+7
+(Y, k, C
+0
+, C
+div,ψψ
+)δ
+∫ 
+b
+0
+∫ 
+v
+0
+e
+−λs
+‖ψ
+i
+(u, s)‖
+2
+H
+k−1 
+(Y )
+ds dv , (3.19)
+where
+˜
+C
+ψ 
+(a, b) = C
+7
+(Y, k, C
+0
+, C
+div,ψψ
+) sup
+i∈N,u∈[0,a]
+{
+b‖
+ψ
+i+1
+(u)‖
+2
+H
+k−1 
+(Y )
++
+∫ 
+b
+0
+∫ 
+v
+0
+e
+−λs
+M
+k
+(u, s) ds dv + 2be
+λu 
+ˆ
+C(u, b) + be
+λu
+E
+k,λ
+[ϕ
+i+1 
+, u]
+}
+.
+Suppose that there exists a constant C
+div,ψψ 
+such that
+sup
+i 
+|(∇
+μ
+A
+μ
+ψψ 
+)
+i
+| ≤ C
+div,ψψ 
+, (3.20)
+(note that we necessarily have C
+div,ψψ 
+≤ C
+div
+), and that
+∀ 0 ≤ v ≤ b 
+∫ 
+v
+0 
+e
+−λs
+‖ψ
+i
+(u, s)‖
+2
+H
+k−1 
+(Y )
+ds ≤ 2 
+˜
+C
+ψ 
+(u, b) . (3.21)
+
+3.2. Bounds for the iterative scheme 17
+Equation (3.19) shows that
+∫ 
+b
+0
+e
+−λv
+‖ψ
+i+1
+(u, v)‖
+2
+H
+k−1 
+(Y )
+dv
+≤ 
+˜
+C
+ψ 
+(u, b) + C
+7
+δ
+∫ 
+b
+0
+∫ 
+v
+0
+e
+−λs
+‖ψ
+i
+(u, s)‖
+2
+H
+k−1
+(Y )
+ds dv
+≤ 
+˜
+C
+ψ 
+(u, b) + 2δb
+0
+C
+7 
+˜
+C
+ψ 
+(u, b) ≤ 2 
+˜
+C
+ψ 
+(u, b) , (3.22)
+if δ = δ(b
+0
+, 
+˜
+C
+ψ 
+(a
+0
+, b
+0
+), C
+7
+) is chosen small enough. It follows that (3.21) is preserved
+under the iteration scheme if (3.10) and (3.20) hold. With this choice of δ, (3.18) gives
+now
+e
+−λv 
+‖ψ
+i+1
+(u, v)‖
+2
+H
+k−1 
+(Y ) 
+≤ C
+7
+(Y, k, C
+0
+, C
+div
+)
+{
+‖
+ψ
+i+1
+(u)‖
+2
+H
+k−1
+(Y )
++2e
+λu 
+ˆ
+C(u, b) +
+∫ 
+v
+0
+e
+−λs
+M
+k
+(u, s)ds + 2δ 
+˜
+C
+ψ 
+(u, b) + e
+λu
+E
+k,λ
+[ϕ
+i+1
+, u]
+}
+. (3.23)
+By an essentially identical argument using the symmetry of the equations under the
+interchange of u and v, but still working with 0 ≤ u ≤ ˆa
+i
+, 0 ≤ v ≤ b
+0
+, if we let C
+div,ϕϕ
+be a constant such that
+sup
+i 
+|(∇
+μ
+A
+μ
+ϕϕ
+)
+i
+| ≤ C
+div,ϕϕ 
+(3.24)
+(note that C
+div,ϕϕ 
+≤ C
+div
+), then the condition
+∀ 0 ≤ u ≤ ˆa
+i
+∫ 
+u
+0 
+e
+−λs
+‖ϕ
+i
+(s, v)‖
+2
+H
+k−1 
+(Y )
+ds ≤ 2 
+˜
+C
+ϕ
+(a, v) , (3.25)
+where
+˜
+C
+ϕ
+(a, b) = C
+7
+(Y, k, C
+0
+, C
+div,ϕϕ
+) sup
+i∈N,v∈[0,b]
+{
+a‖
+ϕ
+i+1
+(v)‖
+2
+H
+k−1 
+(Y )
++
+∫ 
+a
+0
+∫ 
+u
+0
+e
+−λs
+M
+k
+(s, v)ds du + 2ae
+λv 
+ˆ
+C(a, v) + ae
+λv
+E
+k,λ
+[ψ
+i+1
+, v]
+}
+,
+is preserved under iteration, and we are led to:
+Lemma 3.4. Under the hypotheses of Lemma 3.2, the inequalities (3.21) and (3.25) are
+preserved under iteration, and there exist constants
+λ
+2 
+= λ
+2
+(k, C
+0
+, C
+div
+, Y, 
+˜
+C
+ψ 
+(a
+0
+, b
+0
+), 
+˜
+C
+ϕ
+(a
+0
+, b
+0
+)) ,
+C
+7 
+= C
+7
+(Y, k, C
+0
+, C
+div
+) and
+C
+8 
+= C
+8
+(Y, k, C
+0
+, C
+div
+, a
+0
+, b
+0
+, 
+˜
+C
+ψ 
+(a
+0
+, b
+0
+), 
+˜
+C
+ϕ
+(a
+0
+, b
+0
+))
+such that for all λ ≥ λ
+2 
+we have, for (u, v) ∈ [0, ˆa
+i
+] × [0, b
+0
+],
+‖f
+i+1
+(u, v)‖
+2
+H
+k−1 
+(Y ) 
+≤ C
+7
+e
+λ(a
+0
++b
+0 
+)
+{
+‖
+ϕ
+i+1
+(v)‖
+2
+H
+k−1 
+(Y )
++‖
+ψ
+i+1
+(u)‖
+2
+H
+k−1 
+(Y ) 
++
+∫ 
+a
+0
+0
+e
+−λs
+M
+k
+(s, v)ds +
+∫ 
+b
+0
+0
+e
+−λs
+M
+k
+(u, s)ds
++C
+8
+( 
+ˆ
+C(a
+0
+, b
+0
+) + 
+˜
+C
+ψ 
+(a
+0
+, b
+0
+) + 
+˜
+C
+ϕ
+(a
+0
+, b
+0
+)
+)}
+. (3.26)
+✷
+
+18 3. The iterative scheme
+From now on, we will use the inequalities (3.12), (3.17) and (3.26)
+with λ chosen to be the largest of λ
+0
+, λ
+1 
+and λ
+2
+regardless of the value of the parameter λ that might occur in the equation in which one
+of these inequalities is being used.
+In what follows the letter C will denote a constant which depends perhaps upon C
+0
+,
+ˆ
+C, 
+˜
+C
+ψ 
+, 
+˜
+C
+ϕ
+, Y , a
+0
+, b
+0 
+and k, and which may vary from line to line; similarly the numbered
+constants C
+n 
+that follow may depend upon all those quantities, but not on i. We wish to
+show that we can choose 0 < a
+∗ 
+≤ a
+0 
+small enough so that ˆa
+i 
+≥ a
+∗
+, hence for 0 ≤ u ≤ a
+∗
+the inequalities (3.10), (3.20) and (3.24) hold. Let
+k
+1 
+be the smallest integer such that k
+1 
+> (n − 1)/2 + 3 . (3.27)
+For k ≥ k
+1
+, from (3.26) with k = k
+1 
+we obtain, by Sobolev’s embedding, for 0 ≤ u ≤ ˆa
+i
+,
+0 ≤ v ≤ b
+0
+,
+‖f
+i+1
+(u, v)‖
+C
+2
+(Y ) 
+≤ C . (3.28)
+It follows from the equations satisfied by f that
+‖∂
+u
+ϕ
+i+1
+(u, v)‖
+C
+1
+(Y ) 
+≤ C , (3.29)
+‖∂
+v
+ψ
+i+1
+(u, v)‖
+C
+1
+(Y ) 
+≤ C . (3.30)
+Integrating (3.29) in u from (0, v) to (u, v) we find
+‖ϕ
+i+1
+(u, v)‖
+C
+1
+(Y ) 
+≤ C
+0 
++ Cu ≤ C
+0 
++ Ca ≤ 2C
+0 
+(3.31)
+for a small enough, namely
+0 ≤ a ≤ min(ˆa
+i
+, C
+0
+C
+−1
+) . (3.32)
+(Note that the bound is independent of k.) Further,
+‖ϕ
+i+1
+(u, v)‖
+C
+1
+(Y ) 
+cannot exceed 2C
+0 
+for 0 ≤ u ≤ C
+0
+C
+−1
+. (3.33)
+Next, we u-differentiate the equation satisfied by ψ
+i+1
+,
+(A
+μ
+ψψ 
+∇
+μ
+)
+i
+∂ψ
+i+1
+∂u 
+= −∂
+u
+(
+(A
+μ
+ψψ 
+∇
+μ
+)
+i
+)
+ψ
+i+1 
+− ∂
+u
+(
+(A
+μ
+ψϕ
+∇
+μ
+)
+i
+ϕ
+i+1 
+− (G
+ψ 
+)
+i
+)
+=: (B
+ψ 
+)
+i
+∂ψ
+i
+∂u 
++ (b
+ψ 
+)
+i 
+, (3.34)
+where, symbolically,
+(B
+ψ 
+)
+i 
+:= −∂
+ψ
+(
+(A
+μ
+ψψ 
+∇
+μ
+)
+i
+)
+ψ
+i+1 
+− ∂
+ψ
+(
+(A
+μ
+ψϕ
+∇
+μ
+)
+i
+ϕ
+i+1 
+− (G
+ψ 
+)
+i
+)
+.
+The system (3.34) is again a symmetric hyperbolic system of first order, linear in ∂
+u
+ψ
+i
+and ∂
+u
+ψ
+i+1
+, to which we apply (2.31) with U = {u} × [0, v], with 0 ≤ u ≤ ˆa
+i
+. Note that,
+from the definition of ˆa
+i 
+(see (3.10)) the relevant constant 
+ˆ
+C
+1 
+there will be bounded from
+above by a finite constant, say, 
+ˇ
+C
+1 
+≥ 1 which is i, λ, and f
+i
+–independent. Thus, by (2.31)
+
+3.2. Bounds for the iterative scheme 19
+with k there replaced by m,
+e
+−λ(u+v)
+‖∂
+u
+ψ
+i+1
+(u, v)‖
+2
+H
+m 
+(Y ) 
+≤ 
+ˇ
+C
+1
+{
+e
+−λu
+‖∂
+u
+ψ
+i+1
+(u, 0)‖
+2
+H
+m
+(Y )
++
+∫ 
+v
+0
+e
+−λ(u+s)
+(
+‖(∇
+μ
+A
+μ
+ψψ 
+)
+i
+‖
+L
+∞
+(Y ) 
+− cλ
+)
+‖∂
+u
+ψ
+i+1
+‖
+2
+H
+m 
+(Y ) 
++ ‖∂
+u
+ψ
+i+1
+‖
+H
+m 
+(Y ) 
+×
+(
+‖∂
+u
+ψ
+i+1
+‖
+H
+m
+(Y ) 
++ ‖(A)
+i
+‖
+H
+m
+(Y ) 
++ ‖( 
+˜
+A)
+i
+‖
+H
+m−1 
+(Y ) 
++ ‖(Γ)
+i
+‖
+H
+m 
+(Y ) 
++ ‖(γ)
+i
+‖
+H
+m
+(Y )
++‖(B
+ψ 
+)
+i
+∂ψ
+i
+∂u 
++ (b
+ψ 
+)
+i
+‖
+H
+m 
+(Y ) 
++ ‖( 
+˜
+B
+ψ 
+)
+i
+∂ψ
+i
+∂u 
++ (
+˜
+b
+ψ 
+)
+i
+‖
+H
+m−1 
+(Y )
+)
+ds
+}
+, (3.35)
+where ( 
+˜
+B
+ψ 
+)
+i 
+= (A
+v
+ψψ 
+)
+−1
+i 
+( 
+˜
+B
+ψ 
+)
+i 
+, (
+˜
+b
+ψ 
+)
+i 
+= (A
+v
+ψψ 
+)
+−1
+i 
+(
+˜
+b
+ψ 
+)
+i 
+and (A)
+i
+, the value of the matrix
+A as determined by f
+i
+. Again from (2.18) we have
+‖(A)
+i
+‖
+H
+m 
+(Y ) 
++ ‖( 
+˜
+A)
+i
+‖
+H
+m−1
+(Y ) 
++ ‖(Γ)
+i
+‖
+H
+m
+(Y ) 
++ ‖(γ)
+i
+‖
+H
+m 
+(Y ) 
+≤
+C(Y, m, ‖f
+i
+‖
+L
+∞ 
+)
+(
+‖f
+i
+‖
+H
+m 
++ ‖ 
+˚
+A‖
+H
+m
+(Y ) 
++ ‖ 
+˚
+˜
+A‖
+H
+m−1
+(Y ) 
++ ‖
+˚
+Γ‖
+H
+m
+(Y ) 
++ ‖˚γ‖
+H
+m 
+(Y )
+)
+≤ C(Y, k, C
+0
+)
+(
+‖f
+i
+‖
+H
+m 
+(Y ) 
++ 
+√
+M
+k
+(u, s)
+)
+for m ≤ k . (3.36)
+Now, after eliminating ∂
+v
+ψ
+i+1 
+and ∇
+B 
+∂
+u
+ϕ
+i+1 
+using the equations, we have (B
+ψ 
+)
+i 
+=
+B
+ψ
+(
+f
+i
+, f
+i+1
+, 
+˚
+∇
+B 
+f
+i+1
+)
+and
+(b
+ψ 
+)
+i 
+= b
+ψ
+(
+f
+i
+, f
+i+1
+, 
+˚
+∇
+B 
+f
+i+1
+, 
+˚
+∇
+B 
+˚
+∇
+C 
+f
+i+1
+, ∂
+u
+ϕ
+i
+)
+,
+which are affine functions of 
+˚
+∇
+B 
+f
+i+1 
+and 
+˚
+∇
+B 
+˚
+∇
+C 
+f
+i+1
+. Using again (2.18) we have:
+‖(B
+ψ 
+)
+i
+∂ψ
+i
+∂u 
++ (b
+ψ 
+)
+i
+‖
+H
+m 
+(Y ) 
++ ‖( 
+˜
+B
+ψ 
+)
+i
+∂ψ
+i
+∂u 
++ (
+˜
+b
+ψ 
+)
+i
+‖
+H
+m−1 
+(Y ) 
+≤
+C
+(
+Y, m, ‖f
+i
+‖
+L
+∞ 
+, ‖f
+i+1
+‖
+W 
+2,∞ 
+, ‖∂
+u
+ϕ
+i
+‖
+L
+∞
+)
+×
+(
+‖∂
+u
+ψ
+i
+‖
+H
+m
+(Y ) 
++ ‖f
+i
+‖
+H
+m 
+(Y ) 
++ ‖f
+i+1
+‖
+H
+m+2 
+(Y ) 
++ ‖∂
+u
+ϕ
+i
+‖
+H
+m 
+(Y )
++ ‖ 
+˚
+B
+ψ 
+‖
+H
+m
+(Y ) 
++ ‖
+˚
+b
+ψ
+‖
+H
+m 
+(Y ) 
++ ‖ 
+˚
+˜
+B
+ψ
+‖
+H
+m 
+(Y ) 
++ ‖
+˚
+˜
+b
+ψ
+‖
+H
+m
+(Y )
+)
+. (3.37)
+For k ≥ 3 let 
+ˆ
+M
+k
+(u, v) be any function such that
+ˆ
+M
+k
+(u, v) ≥ M
+k
+(u, v) + ‖ 
+˚
+B
+ψ 
+(u, v)‖
+2
+H
+k−3 
+(Y ) 
++ ‖
+˚
+b
+ψ
+(u, v)‖
+2
+H
+k−3 
+(Y )
++‖ 
+˚
+˜
+B
+ψ
+(u, v)‖
+2
+H
+k−3 
+(Y ) 
++ ‖
+˚
+˜
+b
+ψ
+(u, v)‖
+2
+H
+k−3 
+(Y ) 
+. (3.38)
+Then, by using simultaneously inequalities (3.10), and (3.26)-(3.29) with i + 1 there
+replaced by i (note that ˆa
+i 
+is decreasing by definition), one obtains for m + 2 = k − 1
+‖(B
+ψ 
+)
+i
+∂ψ
+i
+∂u 
++ (b
+ψ 
+)
+i
+‖
+H
+k−3 
+(Y ) 
++ ‖( 
+˜
+B
+ψ 
+)
+i
+∂ψ
+i
+∂u 
++ (
+˜
+b
+ψ 
+)
+i
+‖
+H
+k−3 
+(Y )
+≤ C
+(
+‖∂
+u
+ψ
+i
+‖
+H
+k−3 
+(Y ) 
++
+√
+ˆ
+M
+k
+(u, s) + C
+)
+. (3.39)
+
+20 3. The iterative scheme
+Adding (3.36) and (3.39) we obtain
+e
+−λ(u+v)
+‖∂
+u
+ψ
+i+1
+(u, v)‖
+2
+H
+k−3 
+(Y ) 
+≤ C
+9
+{
+e
+−λu
+‖∂
+u
+ψ
+i+1
+(u)‖
+2
+H
+k−3 
+(Y )
++
+∫ 
+v
+0
+e
+−λ(u+s)
+(
+‖(∇
+μ
+A
+μ
+ψψ 
+)
+i
+‖
+L
+∞
+(Y ) 
+− cλ
+)
+‖∂
+u
+ψ
+i+1
+‖
+2
+H
+k−3 
+(Y )
++‖∂
+u
+ψ
+i+1
+‖
+H
+k−3 
+(Y )
+(
+‖∂
+u
+ψ
+i+1
+‖
+H
+k−3 
+(Y ) 
++ ‖∂
+u
+ψ
+i
+‖
+H
+k−3 
+(Y )
++
+√
+ˆ
+M
+k
+(u, s) + C
+10
+)
+ds
+}
+.
+≤ C
+9
+{
+e
+−λu
+‖∂
+u
+ψ
+i+1
+(u)‖
+2
+H
+k−3 
+(Y ) 
++
+∫ 
+v
+0
+e
+−λ(u+s)
+(
+ǫ‖∂
+u
+ψ
+i
+‖
+2
+H
+k−3 
+(Y )
++ 
+ˆ
+M
+k
+(u, s) + C
+2
+10 
++ 
+(
+‖(∇
+μ
+A
+μ
+ψψ 
+)
+i
+‖
+L
+∞
+(Y ) 
+− cλ + C(ǫ)
+)
+‖∂
+u
+ψ
+i+1
+‖
+2
+H
+k−3
+(Y )
+)
+ds
+}
+,
+(3.40)
+where in the last step we have used Cauchy-Schwarz with ǫ. It then follows from (3.20)
+that there exists a constant λ
+3 
+= λ
+3
+(Y, k, C
+0
+, C
+div
+) such that for all λ ≥ λ
+3
+e
+−λv 
+‖∂
+u
+ψ
+i+1
+(u, v)‖
+2
+H
+k−3 
+(Y ) 
+≤ C
+9
+{
+‖∂
+u
+ψ
+i+1
+(u)‖
+2
+H
+k−3 
+(Y )
++
+∫ 
+v
+0
+e
+−λs
+( 
+ˆ
+M
+k
+(u, s) + C
+2
+10 
++ ǫ‖∂
+u
+ψ
+i
+‖
+2
+H
+k−3 
+(Y )
+)
+ds
+}
+. (3.41)
+Set
+ˇ
+C
+ψ 
+= C
+9
+{
+sup
+i∈N
+sup
+u∈[0,a
+0
+]
+‖∂
+u
+ψ
+i
+(u)‖
+2
+H
+k−3 
+(Y ) 
++
+∫ 
+b
+0
+0
+e
+−λs
+( 
+ˆ
+M
+k
+(u, s) + C
+2
+10
+)
+ds
+}
++ 1 .
+By an argument which should be standard by now, one can choose ǫ small enough such
+that the inequality
+‖∂
+u
+ψ
+i+1
+(u, v)‖
+2
+H
+k−3 
+(Y ) 
+≤ 2e
+λv 
+ˇ
+C
+ψ 
+(3.42)
+is preserved by iteration on [0, ˆa
+i
+] × [0, b
+0
+] × Y .
+(This is not good enough yet for our purposes when A
+u 
+depends upon ψ, as we
+will then need (3.42) with 2C
+0 
+at the right-hand side to be able to make sure that the
+contribution from (∇
+μ
+A
+μ
+)
+i 
+can be estimated by C
+div
+, so that some more work will have
+to be done in the general case).
+In any case, let
+k
+2 
+be the smallest integer larger than or equal to 
+n+7
+2 
+. (3.43)
+For k ≥ k
+2 
+we can use (3.42) with k replaced by k
+2 
+there and the Sobolev embedding to
+obtain
+∀(u, v) ∈ [0, ˆa
+i
+] × [0, b
+0
+], ‖∂
+u
+ψ
+i+1
+(u, v)‖
+C
+1
+(Y ) 
+≤ C . (3.44)
+By integration in u we therefore find
+‖ψ
+i+1
+(u, v)‖
+C
+1
+(Y ) 
+≤ C
+0 
++ Cu ≤ 2C
+0 
+, (3.45)
+again in the range (3.32) (but note that the constant C there might have to be taken
+larger now, remaining independent of i and k).
+
+3.2. Bounds for the iterative scheme 21
+Keeping in mind (3.33), we conclude that the condition
+‖f
+i+1
+(u, v)‖
+C
+1
+(Y ) 
+cannot exceed 4C
+0 
+for 0 ≤ u ≤ C
+0
+C
+−1 
+(3.46)
+is stable under iteration.
+Moreover, replacing the bound C
+0
+C
+−1 
+by a smaller i-independent number, say a
+∗
+, if
+necessary, integration in u shows that
+f
+i+1
+(u, v) cannot leave the neighborhood K for 0 ≤ u ≤ a
+∗
+. (3.47)
+with K as in (3.8).
+If A
+v 
+does not depend upon ϕ, and A
+u 
+does not depend upon ψ, the conditions on
+∂
+u
+ψ and ∂
+v 
+ϕ in (3.8) are irrelevant for all the estimates so far, and so
+the bounds (3.10b) cannot be violated for 0 ≤ u ≤ a
+∗
+. (3.48)
+Hence, using the definition of C
+div
+,
+the inequalities (3.10) cannot be violated for 0 ≤ u ≤ a
+∗
+. (3.49)
+Recall that ˆa
+i 
+was defined as either a
+0 
+or the first number at which the inequalities (3.10)
+fail for f
+i 
+or f
+i+1
+. So, if we assume that the inequalities (3.10) hold at the induction step
+i with a
+i 
+≥ a
+∗
+, we conclude that a
+i+1 
+≥ a
+∗ 
+as well. Hence
+ˆa
+i 
+≥ a
+∗ 
+.
+The above implies that (3.20) and (3.24) hold for 0 ≤ u ≤ a
+∗
+. We have therefore
+obtained:
+Proposition 3.5. Let k > (n + 7)/2, assume that A
+v 
+does not depend upon ϕ, and that
+A
+u 
+does not depend upon ψ. Suppose that there exists a constant C such that
+sup
+N 
+−
+∪N 
++
+{ 
+∣
+∣
+∂
+v 
+f
+i
+∣
+∣ 
++ 
+∣
+∣
+∂
+u
+f 
+i
+∣
+∣ 
++ ‖
+f
+i
+(u, v)‖
+H
+k 
+(Y ) 
++ M
+k
+(u, v)
+}
+≤ C . (3.50)
+There exists a constant 0 < a
+∗ 
+= a
+∗
+(a
+0
+, b
+0
+, C , Y ) ≤ a
+0 
+such that all the fields f
+i 
+satisfy
+the hypotheses of Lemmata 3.2–3.4 on [0, a
+∗
+] × [0, b
+0
+] × Y , as well as their conclusions
+with ˆa
+i 
+replaced by a
+∗
+.
+It remains to obtain the pointwise bounds (3.10a), (3.20) and (3.24) in the general
+case; this will follow from pointwise estimates on ∂
+v
+ϕ, and on improved estimates on ∂
+u
+ψ.
+We start by showing that the inequality
+sup
+i
+sup
+(u,v)∈[0,a
+∗
+]×[0,b
+0
+]
+|∂
+u
+ψ
+i
+(u, v)| ≤ 2 sup
+i
+sup
+v∈[0,b
+0
+]
+|∂
+u
+ψ
+i
+(0, v)| + 1
+is preserved by iteration, after reducing a
+∗ 
+if necessary.
+We consider the restriction of the u-differentiated equation satisfied by ψ
+i+1 
+on N 
+−
+,
+that is for u = 0, which we write as
+(A
+μ
+ψψ 
+∇
+μ
+)
+i
+∂ψ
+i+1
+∂u 
+= 
+(B
+ψ 
+)
+i
+∂ψ
+i
+∂u 
++ 
+(b
+ψ 
+)
+i 
+. (3.51)
+Setting Ψ
+i 
+= 
+∂ψ
+i
+∂u 
+− 
+∂ψ
+i
+∂u 
+and subtracting (3.51) from (3.34) gives an equation of the form
+(A
+μ
+ψψ 
+∇
+μ
+)
+i
+Ψ
+i+1 
+= (B
+ψ 
+)
+i
+Ψ
+i 
++ E
+i 
+, (3.52)
+
+22 3. The iterative scheme
+where
+E
+i 
+= −
+(
+(A
+μ
+ψψ 
+∇
+μ
+)
+i 
+− 
+(A
+μ
+ψψ 
+∇
+μ
+)
+i
+) 
+∂ψ
+i+1
+∂u
+︸ 
+︷︷ ︸
+∆
+1
++
+(
+(B
+ψ 
+)
+i 
+− 
+(B
+ψ 
+)
+i
+) 
+∂ψ
+i
+∂u
+︸ 
+︷︷ ︸
+∆
+2
++ (b
+ψ 
+)
+i 
+− 
+(b
+ψ 
+)
+i
+︸ 
+︷︷ ︸
+∆
+3
+.
+(3.53)
+It is easy to see that both (B
+ψ 
+)
+i 
+and (b
+ψ 
+)
+i 
+are affine in 
+˚
+∇
+B 
+f
+i+1 
+and 
+˚
+∇
+B 
+˚
+∇
+C 
+f
+i+1 
+with
+coefficients depending upon f
+i 
+and f
+i+1
+, thus if k − 1 > (n − 1)/2 + 3 by (3.26), (3.28),
+(2.16) and (2.18), we have
+‖(B
+ψ 
+)
+i
+‖
+H
+k−2 
+(Y ) 
++ ‖(b
+ψ
+)
+i
+‖
+H
+k−3 
+(Y ) 
++ ‖(B
+ψ 
+)
+i
+‖
+W 
+1,∞
+(Y ) 
++ ‖(b
+ψ 
+)
+i
+‖
+W 
+2,∞ 
+(Y ) 
+< C . (3.54)
+Further,
+(A
+μ
+ψψ 
+∇
+μ
+)
+i
+∂ψ
+i+1
+∂u 
+= (A
+v
+ψψ 
+)
+i
+∂
+u
+∂ψ
+i+1
+∂v 
++
+(
+(A
+v
+ψψ 
+γ
+ψψ,v
+)
+i 
++ (A
+B
+ψψ 
+)
+i 
+˚
+∇
+B 
++ (A
+B
+ψψ 
+Γ
+ψψ,B 
+)
+i
+) 
+∂ψ
+i+1
+∂u 
+.
+Hence we have the following contribution to the first term in (3.53):
+(
+(A
+v
+ψψ 
+)
+i 
+− 
+(A
+v
+ψψ 
+)
+i
+)
+∂
+u
+∂
+v 
+ψ
+i+1
+=
+{
+u
+∫ 
+1
+0
+∂(A
+v
+ψψ
+i 
+)
+∂u
+(
+tu, v, tf
+i
+(u, v) + (1 − t)f
+i
+(0, v)
+)
+dt + (f
+i
+(u, v) − f
+i
+(0, v)) ×
+∫ 
+1
+0
+∂(A
+v
+ψψ
+i 
+)
+∂f
+(
+tu, v, tf
+i
+(u, v) + (1 − t)f
+i
+(0, v)
+)
+dt
+}
+∂
+u
+∂
+v 
+ψ
+i+1
+Now recall that by hypothesis the quantity sup
+v∈[0,b
+0 
+] 
+sup
+i 
+‖
+∂
+v
+∂
+u
+ψ
+i
+‖
+H
+k 
+(Y ) 
+is bounded
+and that the derivative 
+∂ψ
+i+1
+∂v 
+is an affine function of f
+i+1 
+and 
+˚
+∇f
+i+1 
+with coefficients
+depending upon f
+i
+. Thus there exists a constant
+C = C(C
+0
+, sup
+v∈[0,b
+0
+]
+sup
+i
+‖
+∂
+v
+∂
+u
+ψ
+i
+‖
+H
+k 
+(Y )
+) > 0 , (3.55)
+which is i−independent, such that ∀(u, v) ∈ [0, ˆa
+i
+] × [0, b
+0
+],
+‖
+(
+(A
+μ
+ψψ 
+∇
+μ
+)
+i 
+− 
+(A
+μ
+ψψ 
+∇
+μ
+)
+i
+)
+∂
+u
+ψ
+i+1
+‖
+L
+2
+(Y ) 
+≤ C 
+(
+u + ‖f
+i
+(u, v) − f
+i
+(0, v)‖
+L
+2
+(Y )
+) 
+.
+The L
+2
+−norm of remaining terms in the first term ∆
+1 
+of (3.53) are estimated in the same
+way with (A
+μ
+ψψ 
+)
+i 
+replaced successively by (A
+v
+ψψ 
+γ
+ψψ,v
+)
+i
+, (A
+B
+ψψ 
+)
+i 
+˚
+∇
+B 
+, (A
+B
+ψψ 
+Γ
+ψψ,B 
+)
+i 
+and
+∂
+u
+∂
+v 
+ψ
+i+1 
+replaced by ∂
+u
+ψ
+i+1 
+leading to the following estimate for ∆
+1
+:
+∀(u, v) ∈ [0, ˆa
+i
+] × [0, b
+0
+], ‖∆
+1
+(u, v)‖
+L
+2
+(Y ) 
+≤ C 
+(
+u + ‖f
+i
+(u, v) − f
+i
+(0, v)‖
+L
+2
+(Y )
+) 
+. (3.56)
+We continue with the analysis of the second term ∆
+2 
+of (3.53). The explicit expression
+of (B
+ψ 
+)
+i 
+shows that (B
+ψ 
+)
+i 
+is a collection of terms of the form Γ
+i
+P
+r 
+f
+i+1
+, 0 ≤ r ≤ 1 where
+the Γ
+i
+’s are smooth function depending upon the fields f
+i
+. We order these terms in an
+arbitrary way and write
+(B
+ψ 
+)
+i 
+=
+p
+∑
+m=1
+Γ
+i,m
+P
+r
+m 
+f
+i+1
+
+3.2. Bounds for the iterative scheme 23
+where P
+r
+m 
+is either the identity or 
+˚
+∇
+B 
+. We have
+∆
+2 
+=
+(
+(B
+ψ 
+)
+i 
+− 
+(B
+ψ 
+)
+i
+)
+∂
+u
+ψ
+i
+=
+p
+∑
+m=1
+(
+Γ
+i,m
+P
+r
+m 
+f
+i+1 
+− 
+Γ
+i,m
+P
+r
+m 
+f
+i+1
+) 
+∂
+u
+ψ
+i 
+.
+Thus,
+(
+Γ
+i
+P
+r 
+f
+i+1 
+− 
+Γ
+i
+P
+r 
+f
+i+1
+) 
+∂
+u
+ψ
+i
+= Γ
+i
+(
+P
+r 
+f
+i+1 
+− 
+P
+r 
+f
+i+1
+) 
+∂
+u
+ψ
+i 
++ 
+(
+Γ
+i 
+− Γ
+i
+) 
+P
+r 
+f
+i+1
+∂
+u
+ψ
+i
+= Γ
+i
+(
+P
+r 
+f
+i+1 
+− 
+P
+r 
+f
+i+1
+) 
+∂
+u
+ψ
+i
++u
+[∫
+ 
+1
+0
+∂Γ
+i
+∂u 
+(tu, tf
+i
+(u, v) + (1 − t)f
+i
+(0, v)) dt
+]
+P
+r 
+f
+i+1
+∂
+u
+ψ
+i
++(f
+i
+(u, v) − f (0, v))
+[∫
+ 
+1
+0
+∂Γ
+i
+∂f 
+(tu, tf
+i
+(u, v) + (1 − t)f
+i
+(0, v)) dt
+]
+P
+r 
+f
+i+1
+∂
+u
+ψ
+i 
+.
+We then see that
+‖ 
+(
+Γ
+i
+P
+r 
+f
+i+1 
+− 
+Γ
+i
+P
+r 
+f
+i+1
+) 
+∂
+u
+ψ
+i
+‖
+L
+2
+(Y ) 
+≤
+C(C
+0
+) 
+(
+u + ‖f
+i
+(u, v) − f
+i
+(0, v)‖
+L
+2
+(Y ) 
++ ‖f
+i+1
+(u, v) − f
+i+1
+(0, v)‖
+H
+1 
+(Y )
+) 
+,
+which gives
+‖∆
+2
+‖
+L
+2
+(Y ) 
+≤ C(C
+0
+) 
+(
+u + ‖f
+i
+(u, v) − f
+i
+(0, v)‖
+L
+2
+(Y ) 
++ ‖f
+i+1
+(u, v) − f
+i+1
+(0, v)‖
+H
+1 
+(Y )
+) 
+.
+(3.57)
+As far as the last term ∆
+3 
+of (3.53) is concerned, we note that (b
+ψ 
+)
+i 
+is a sum of terms of
+the form
+˜
+Γ
+i 
+˚
+∇
+r
+1 
+. . . 
+˚
+∇
+r
+j 
+f
+i+1 
+,
+with 0 ≤ j ≤ 2 and 
+˜
+Γ
+i 
+depending upon f
+i 
+and ∂
+u
+ϕ
+i
+. Thus as in the previous case, we see
+that
+‖∆
+3
+‖
+L
+2
+(Y ) 
+≤ C(C
+0
+)
+(
+u + ‖f
+i
+(u, v) − f
+i
+(0, v)‖
+L
+2
+(Y ) 
++ ‖∂
+u
+ϕ
+i
+(u, v) − ∂
+u
+ϕ
+i
+(0, v)‖
+L
+2
+(Y )
++‖f
+i+1
+(u, v) − f
+i+1
+(0, v)‖
+H
+2 
+(Y )
+)
+. (3.58)
+Now from (3.29) and (3.44) we find that (note that from these inequalities and the
+equation satisfied by ϕ
+i+1
+, the L
+∞ 
+norm of ∂
+2
+u
+ϕ
+i 
+is uniformly bounded):
+∀(u, v) ∈ [0, ˆa
+i
+] × [0, b
+0
+] × Y, ‖E
+i
+(u, v)‖
+L
+2
+(Y ) 
+≤ Cu . (3.59)
+By (3.54), the L
+2
+−norm of the right-hand-side of (3.52) is estimated as:
+‖(B
+ψ 
+)
+i
+Ψ
+i 
++ E
+i
+‖
+L
+2
+(Y ) 
+≤ ‖(B
+ψ 
+)
+i
+Ψ
+i
+‖
+L
+2
+(Y ) 
++ ‖E
+i
+‖
+L
+2
+(Y )
+≤ Cu + ‖(B
+ψ 
+)
+i
+‖
+L
+∞
+(Y )
+‖Ψ
+i
+‖
+L
+2
+(Y )
+≤ C 
+(
+u + ‖Ψ
+i
+‖
+L
+2
+(Y )
+) 
+. (3.60)
+Next, we write the energy estimate for the system (3.52). Consider the vector field (recall
+w
+r 
+= e
+−λ(u+v)
+)
+Z
+μ 
+:= w
+r 
+〈Ψ
+i+1
+, (A
+μ
+ψψ 
+)
+i
+Ψ
+i+1
+〉 , (3.61)
+
+24 3. The iterative scheme
+so that
+∇
+μ
+(Z
+μ
+) =
+{
+− 2λ〈Ψ
+i+1
+, (A
+v
+ψψ 
+)
+i
+Ψ
+i+1
+〉
++〈Ψ
+i+1
+, (∇
+μ
+A
+μ
+ψψ 
+)
+i
+Ψ
+i+1
+〉 + 2〈Ψ
+i+1
+, (A
+μ
+ψψ 
+∇
+μ
+)
+i
+Ψ
+i+1
+〉
+}
+w
+r 
+.
+We apply Stokes’ theorem on the set {u} × [0, v] × Y and obtain
+e
+−λv
+‖Ψ
+i+1
+(u, v)‖
+2
+L
+2
+(Y ) 
+≤ C
+{
+‖Ψ
+i+1
+(u, 0)‖
+2
+L
+2
+(Y ) 
++ e
+λu
+∫ 
+v
+0
+∇
+μ
+(Z
+μ
+)(s, v)dsdμ
+Y
+}
+≤ C
+{
+‖Ψ
+i+1
+(u, 0)‖
+2
+L
+2
+(Y ) 
+− 2λ
+∫ 
+v
+0
+e
+−λs
+(
+〈Ψ
+i+1
+, (A
+v
+ψψ 
+)
+i
+Ψ
+i+1
+〉
++〈Ψ
+i+1
+, (∇
+μ
+A
+μ
+ψψ 
+)
+i
+Ψ
+i+1
+〉 + 2〈Ψ
+i+1
+, (A
+μ
+ψψ 
+∇
+μ
+)
+i
+Ψ
+i+1
+〉
+)
+dsdμ
+Y
+}
+≤ C
+{
+‖Ψ
+i+1
+(u, 0)‖
+2
+L
+2
+(Y )
++
+∫ 
+v
+0
+e
+−λs
+{ (
+‖(∇
+μ
+A
+μ
+ψψ 
+)
+i
+‖
+L
+∞
+(Y ) 
+− 2cλ
+)
+‖Ψ
+i+1
+(u, s)‖
+2
+L
+2
+(Y )
++2‖Ψ
+i+1
+(u, s)‖
+L
+2
+(Y )
+‖((B
+ψ 
+)
+i
+Ψ
+i 
++ E
+i
+)(u, s)‖
+L
+2
+(Y )
+}
+ds
+}
+.
+Now from (3.60), we have:
+e
+−λv
+‖Ψ
+i+1
+(u, v)‖
+2
+L
+2
+(Y ) 
+≤ C
+{
+‖Ψ
+i+1
+(u, 0)‖
+2
+L
+2
+(Y )
++
+∫ 
+v
+0
+e
+−λs
+{ (
+‖(∇
+μ
+A
+μ
+ψψ 
+)
+i
+‖
+L
+∞
+(Y ) 
+− 2cλ
+)
+‖Ψ
+i+1
+(u, s)‖
+2
+L
+2
+(Y )
++‖Ψ
+i+1
+(u, s)‖
+L
+2
+(Y )
+(
+u + ‖Ψ
+i
+(u, s))‖
+L
+2
+(Y )
+) 
+}
+ds
+}
+≤ C
+{
+‖Ψ
+i+1
+(u, 0)‖
+2
+L
+2
+(Y )
++
+∫ 
+v
+0
+e
+−λs
+{ (
+‖(∇
+μ
+A
+μ
+ψψ 
+)
+i
+‖
+L
+∞
+(Y ) 
+− 2cλ + C(ǫ)
+)
+‖Ψ
+i+1
+(u, s)‖
+2
+L
+2
+(Y )
++
+(
+u
+2 
++ ǫ‖Ψ
+i
+(u, s)‖
+2
+L
+2
+(Y )
+) }
+ds
+}
+≤ C
+{
+‖Ψ
+i+1
+(u, 0)‖
+2
+L
+2
+(Y ) 
++
+∫ 
+v
+0
+e
+−λs 
+(
+u
+2 
++ ǫ‖Ψ
+i
+(u, s)‖
+2
+L
+2
+(Y )
+)
+ds
+}
+,
+for λ large enough. Thus there exists λ
+ǫ 
+> 0 such that for all (u, v) ∈ Ω
+ˆa
+i 
+,
+e
+−λ
+ǫ 
+v
+‖Ψ
+i+1
+(u, v)‖
+2
+L
+2
+(Y ) 
+≤ C
+{
+‖Ψ
+i+1
+(u, 0)‖
+2
+L
+2
+(Y ) 
++
+∫ 
+v
+0
+e
+−λ
+ǫ 
+s
+(u
+2 
++ ǫ‖Ψ
+i
+(u, s)‖
+2
+L
+2
+(Y )
+)ds
+}
+.
+Recall Ψ
+i+1
+(u, 0) = ∂
+u
+ψ(u, 0) − ∂
+u
+ψ(0, 0), thus,
+|Ψ
+i+1
+(u, 0)| ≤ u · sup
+i∈N
+sup
+u∈[0,a
+0
+]
+‖∂
+2
+u
+ψ
+i
+(u, 0)‖
+L
+∞
+(Y )
+︸ 
+︷︷ ︸
+=:ˆc
+,
+leading to
+e
+−λ
+ǫ
+v 
+‖Ψ
+i+1
+(u, v)‖
+2
+L
+2
+(Y )
+≤ u
+2
+(
+ˆc
+2
+μ
+Y 
+(Y ) + C
+∫ 
+v
+0
+e
+−λ
+ǫ
+s
+ds
+)
++ ǫC
+∫ 
+v
+0
+e
+−λ
+ǫ
+s
+‖Ψ
+i
+(u, s)‖
+2
+L
+2
+(Y )
+ds .
+
+3.2. Bounds for the iterative scheme 25
+Suppose now for the purpose of induction that (the constant 
+C
+0 
+will be chosen shortly,
+see (3.64))
+(u, v) ∈ [0, ˆa
+i
+] × [0, b
+0
+], ‖Ψ
+i
+(u, v)‖
+2
+L
+2
+(Y ) 
+≤ 
+C
+0
+e
+λ
+ǫ 
+(v−b
+0
+) 
+, (3.62)
+then by the previous inequality,
+e
+−λ
+ǫ
+(v−b
+0 
+)
+‖Ψ
+i+1
+(u, v)‖
+2
+L
+2
+(Y ) 
+≤ u
+2 
+e
+λ
+ǫ 
+b
+0 
+(
+ˆc
+2
+μ
+Y 
+(Y ) + 
+C
+λ
+ǫ
+)
+︸ 
+︷︷ ︸
+=:C(λ
+ǫ
+)
++ǫC
+C
+0
+b
+0 
+.
+We choose ǫ small enough such that ǫCb
+0 
+≤ 1/2. Once this choice of ǫ is made (then
+C(λ
+ǫ
+) is fixed) we see that u
+2
+C(λ
+ǫ
+) ≤ 
+C
+0
+/2 provided that
+0 < u ≤ 
+C
+0
+(√
+2C(λ
+ǫ
+)
+)
+−1
+. (3.63)
+We have thus proved that in the range of the u−variable given by (3.63) it holds that
+‖Ψ
+i+1
+(u, v)‖
+2
+L
+2
+(Y ) 
+≤ 
+C
+0
+e
+λ
+ǫ
+(v−b
+0 
+) 
+.
+This proves that (3.62) is preserved by iteration.
+Now, recall that from (3.42),
+e
+−λv 
+‖∂
+u
+ψ
+i+1
+(u, v)‖
+2
+H
+k−3 
+(Y ) 
+≤ 2 
+ˇ
+C
+ψ 
+.
+Note that the constant 
+ˇ
+C
+ψ 
+in (3.62) can be chosen independently of λ, and that the λ
+here is independent from λ
+ǫ 
+in the previous inequalities, but it is convenient to chose
+them to be equal, and we shall do so. Thus we can write
+e
+−λv/2
+‖Ψ
+i+1
+(u, v)‖
+H
+k−3 
+(Y ) 
+≤ C
+0 
++ (2 
+ˇ
+C
+ψ 
+)
+1/2 
+=: C .
+By interpolation, there exists a constant c
+m 
+> 0 such that for all m ∈ (0, k − 3),
+‖Ψ
+i+1
+(u, v)‖
+H
+m
+(Y ) 
+≤ c
+m
+‖Ψ
+i+1
+(u, v)‖
+θ
+H
+k−3 
+(Y )
+‖Ψ
+i+1
+(u, v)‖
+1−θ
+L
+2
+(Y ) 
+,
+with a certain constant θ ∈ (0, 1). Then, multiplying by e
+−λv/2 
+we obtain,
+e
+−λv/2
+‖Ψ
+i+1
+(u, v)‖
+H
+m
+(Y ) 
+≤ c
+m
+‖e
+−λv/2
+Ψ
+i+1
+(u, v)‖
+θ
+H
+k−3 
+(Y )
+‖e
+−λv/2
+Ψ
+i+1
+(u, v)‖
+1−θ
+L
+2
+(Y )
+≤ c
+m
+C
+θ 
+(
+C
+0
+e
+−λb
+0 
+)
+1/2(1−θ) 
+,
+which can be rewritten as
+e
+−λ(v−b
+0 
+)/2
+‖Ψ
+i+1
+(u, v)‖
+H
+m
+(Y ) 
+≤ c
+m
+C
+θ 
+(
+C
+0
+)
+1/2(1−θ)
+(e
+λb
+0 
+)
+θ/2 
+.
+For m = k − 4 > 
+n−1
+2 
+(which is possible if k > 
+n+7
+2 
+), from the Sobolev’s embedding
+theorem there exists a constant C
+S 
+> 0 such that
+e
+−λ(v−b
+0
+)/2
+‖Ψ
+i+1
+(u, v)‖
+L
+∞
+(Y ) 
+≤ C
+S 
+C
+θ 
+(
+C
+0
+)
+1/2(1−θ)
+(e
+λb
+0 
+)
+θ/2 
+.
+Finally, we choose 
+C
+0 
+small enough so that
+C
+S 
+C
+θ 
+(
+C
+0
+)
+1/2(1−θ)
+(e
+λb
+0 
+)
+θ/2 
+< sup
+i
+sup
+v∈[0,b
+0
+]
+|∂
+u
+ψ
+i
+(0, v)| + 1 , (3.64)
+and obtain that
+‖Ψ
+i+1
+(u, v)‖
+L
+∞
+(Y ) 
+≤ e
+λ(v−b
+0 
+)/2
+(sup
+i
+sup
+v∈[0,b
+0
+]
+|∂
+u
+ψ
+i
+(0, v)| + 1) ,
+
+26 3. The iterative scheme
+which leads to
+‖∂
+u
+ψ
+i+1
+(u, v)‖
+L
+∞
+(Y ) 
+≤ 2 sup
+i
+sup
+v∈[0,b
+0 
+]
+|∂
+u
+ψ
+i
+(0, v)| + 1 , (3.65)
+for all v ∈ [0, b
+0
+] and all u in the range of (3.63), with 
+C
+0 
+defined in (3.64). Thus we
+conclude, as after (3.49), that after reducing a
+∗ 
+if necessary,
+sup
+i
+sup
+(u,v)∈[0,a
+∗
+]×[0,b
+0
+]
+|∂
+u
+ψ
+i
+(u, v)| ≤ 2 sup
+i
+sup
+v∈[0,b
+0 
+]
+|∂
+u
+ψ
+i
+(0, v)| + 1 .
+The estimate (|∇
+μ
+A
+μ
+|)
+i 
+≤ C
+div 
+for all i follows when A
+v 
+does not depend upon ϕ.
+When A
+v 
+depends upon ϕ it remains to obtain pointwise estimate on ∂
+v
+ϕ, we start
+by v-differentiating the equation satisfied by ϕ:
+(A
+μ
+ϕϕ
+∇
+μ
+)
+i
+∂ϕ
+i+1
+∂v 
+= −∂
+v
+(
+(A
+μ
+ϕϕ
+∇
+μ
+)
+i
+)
+ϕ
+i+1 
+− ∂
+v
+(
+(A
+μ
+ϕψ 
+∇
+μ
+)
+i
+ψ
+i+1 
+− (G
+ϕ
+)
+i
+)
+=: (B
+ϕ
+)
+i
+∂ϕ
+i
+∂v 
++ (b
+ϕ
+)
+i 
+, (3.66)
+where
+(B
+ϕ
+)
+i 
+:= −∂
+ϕ
+(
+(A
+μ
+ϕϕ
+∇
+μ
+)
+i
+)
+ϕ
+i+1 
+− ∂
+ϕ
+(
+(A
+μ
+ϕψ 
+∇
+μ
+)
+i
+ψ
+i+1 
+− (G
+ϕ
+)
+i
+)
+,
+and with (b
+ϕ
+)
+i 
+containing all the remaining terms. After replacing v-derivatives of ψ
+i+1
+using the field equations, (B
+ϕ
+)
+i 
+and (b
+ϕ
+)
+i 
+become affine in 
+˚
+∇
+B 
+f
+i+1 
+and 
+˚
+∇
+B 
+˚
+∇
+C 
+f
+i+1
+, with
+coefficients depending upon f
+i
+.
+Recall that k
+2 
+has been defined in (3.43); for k ≥ k
+2 
+by (2.16) and (2.18) we have the
+estimate
+‖(B
+ϕ
+)
+i
+‖
+H
+k−2
+(Y ) 
++ ‖(b
+ϕ
+)
+i
+‖
+H
+k−3 
+(Y ) 
++ ‖(B
+ϕ
+)
+i
+‖
+W 
+2,∞
+(Y ) 
++ ‖(b
+ϕ
+)
+i
+‖
+W 
+1,∞ 
+(Y ) 
+≤ C
+9 
+(3.67)
+Applying (2.31) with k replaced by k − 3, with U = [0, u] × {v}, f = 
+∂ϕ
+i+1
+∂v 
+, etc., to
+(3.66), we obtain
+e
+−λ(u+v)
+‖ 
+∂ϕ
+i+1
+∂v 
+(u, v)‖
+2
+H
+k−3 
+(Y ) 
+≤ C
+10
+{
+e
+−λv 
+‖ 
+∂ϕ
+i+1
+∂v 
+(0, v)‖
+2
+H
+k−3 
+(Y )
+︸ 
+︷︷ ︸
+‖ 
+∂
+ϕ
+i+1
+∂v 
+(v)‖
+2
+H
+k−3
+(Y )
++
+∫ 
+u
+0
+e
+−λ(s+v)
+[ 
+(
+‖(∇
+μ
+A
+μ
+ϕϕ
+)
+i
+(s, v)‖
+L
+∞
+(Y ) 
+− cλ
+) 
+‖ 
+∂ϕ
+i+1
+∂v 
+(s, v)‖
+2
+H
+k−3 
+(Y ) 
++
+C
+11
+‖ 
+∂ϕ
+i+1
+∂v 
+(s, v)‖
+H
+k−3 
+(Y )
+(
+‖ 
+∂ϕ
+i
+∂v 
+(s, v)‖
+H
+k−3 
+(Y ) 
++ ‖ 
+∂ϕ
+i+1
+∂v 
+(s, v)‖
+H
+k−3 
+(Y ) 
++ C
+12
+)]
+ds
+}
+.
+(3.68)
+As before, using the inequality ab ≤ a
+2
+/(4ǫ) + ǫb
+2
+, one is led to
+e
+−λu
+‖ 
+∂ϕ
+i+1
+∂v 
+(u, v)‖
+2
+H
+k−3 
+(Y ) 
+≤ C
+10
+{
+‖ 
+∂
+ϕ
+i+1
+∂v 
+(v)‖
+2
+H
+k−3 
+(Y )
++
+∫ 
+u
+0
+e
+−λs
+{ 
+(
+‖(∇
+μ
+A
+μ
+ϕϕ
+)
+i
+(s, v)‖
+L
+∞
+(Y ) 
++ 2C
+11 
++ 
+C
+11
+4ǫ 
+− cλ
+)
+‖ 
+∂ϕ
+i+1
+∂v 
+(s, v)‖
+2
+H
+k−3 
+(Y )
++ ǫC
+11
+‖ 
+∂ϕ
+i
+∂v 
+(s, v)‖
+2
+H
+k−3 
+(Y ) 
++ C
+11
+C
+2
+12
+}
+. (3.69)
+
+3.2. Bounds for the iterative scheme 27
+Since (see (3.10a))
+|(∇
+μ
+A
+μ
+ϕϕ
+)
+i
+| ≤ |(∇
+μ
+A
+μ
+)
+i
+| ≤ C
+div
+, ∀(u, v) ∈ [0, a
+i
+] × [0, b
+0
+] ,
+there exists a constant λ
+3 
+= λ
+3
+(C
+10
+, C
+div
+, C
+0
+, k) which does not depend on i such that,
+for all λ ≥ λ
+3
+, the previous inequality implies
+e
+−λu
+‖ 
+∂ϕ
+i+1
+∂v 
+(u, v)‖
+2
+H
+k−3 
+(Y ) 
+≤ C
+10
+{
+‖ 
+∂
+ϕ
+i+1
+∂v 
+‖
+2
+H
+k−3
+(Y )
++ C
+11
+∫ 
+u
+0
+e
+−λs
+{
+ǫ‖ 
+∂ϕ
+i
+∂v 
+(s, v)‖
+2
+H
+k−3 
+(Y ) 
++ C
+2
+12
+}
+ds
+}
+. (3.70)
+Integrating in u, for 0 ≤ u ≤ ˆa
+i 
+≤ a
+0
+, one obtains
+∫ 
+u
+0
+e
+−λt
+‖ 
+∂ϕ
+i+1
+∂v 
+(t, v)‖
+2
+H
+k−3 
+(Y )
+dt ≤ C
+10
+{
+a
+0
+‖ 
+∂
+ϕ
+i+1
+∂v 
+(v)‖
+2
+H
+k−3 
+(Y )
++C
+11
+∫ 
+u
+0
+∫ 
+t
+0
+e
+−λs
+{
+ǫ‖ 
+∂ϕ
+i
+∂v 
+‖
+2
+H
+k−3
+(Y ) 
++ C
+2
+12
+}
+dsdt
+}
+. (3.71)
+Let
+˚
+C
+ϕ
+(u) := C
+10
+{
+sup
+i∈N
+sup
+v∈[0,b
+0 
+]
+a
+0
+‖ 
+∂
+ϕ
+i+1
+∂v 
+(v)‖
+2
+H
+k−3 
+(Y ) 
++
+∫ 
+u
+0
+∫ 
+t
+0
+C
+11
+C
+2
+12
+dsdt
+)}
+. (3.72)
+Proceeding as before one gets rid of the 
+∂ϕ
+i
+∂v 
+terms in the integral appearing in (3.70), for
+all 0 ≤ u ≤ ˆa
+i 
+as follows: suppose that
+∀ 0 ≤ t ≤ u ≤ ˆa
+i 
+≤ a
+0
+,
+∫ 
+t
+0
+e
+−λs
+‖ 
+∂ϕ
+i
+∂v 
+(s, v)‖
+2
+H
+k−3 
+(Y )
+ds ≤ 2 
+˚
+C
+ϕ
+(t) , (3.73)
+then, equation (3.71) gives
+∫ 
+u
+0
+e
+−λt
+‖ 
+∂ϕ
+i+1
+∂v 
+(t, v)‖
+2
+H
+k−3 
+(Y )
+dt ≤ 
+˚
+C
+ϕ
+(u) + 2a
+0
+ǫC
+10
+C
+11 
+˚
+C
+ϕ
+(u) .
+Thus, one can choose ǫ = ǫ(C
+10
+, C
+11
+, C
+12
+, C
+div
+, C
+0
+, k, λ
+3
+) small enough so that
+∫ 
+u
+0
+e
+−λt
+‖ 
+∂ϕ
+i+1
+∂v 
+(t, v)‖
+2
+H
+k−3 
+(Y )
+dt ≤ 2 
+˚
+C
+ϕ
+(u) ,
+which shows that (3.73) is preserved under iteration.
+For any λ ≥ λ
+3
+|
+k=k
+2 
+we obtain from (3.70) that:
+‖ 
+∂ϕ
+i+1
+∂v 
+(u, v)‖
+2
+H
+k
+2 
+−3
+(Y ) 
+≤ C .
+Now, Sobolev’s embedding implies
+‖ 
+∂ϕ
+i+1
+∂v 
+(u, v)‖
+W 
+1,∞ 
+(Y ) 
+≤ C .
+As this holds for all i, (3.66) proves that
+‖ 
+∂
+2
+ϕ
+i+1
+∂u∂v 
+(u, v)‖
+L
+∞
+(Y ) 
+≤ C . (3.74)
+
+28 3. The iterative scheme
+By integration
+∣
+∣
+∣
+∣
+∂ϕ
+i+1
+∂v 
+(u, v)
+∣
+∣
+∣
+∣ 
+≤
+∣
+∣
+∣
+∣
+∂ϕ
+i+1
+∂v 
+(0, v)
+∣
+∣
+∣
+∣ 
++ Cu ≤ 2 sup
+i∈N
+‖ 
+∂
+ϕ
+i
+∂v 
+‖
+L
+∞
+(N 
++
+∪N 
+−
+) 
+,
+provided that
+0 ≤ u ≤ C
+−1
+( 
+sup
+i∈N
+‖ 
+∂
+ϕ
+i
+∂v 
+‖
+L
+∞
+(N 
++ 
+∪N 
+−
+)
+) 
+. (3.75)
+Now, we choose a
+∗ 
+to be the smallest of a
+0 
+and of the four constants appearing in the
+right-hand-side of inequalities (3.33), (3.47), (3.63) and (3.75). Recall that a
+i 
+was defined
+as either a
+0 
+or the first number at which the inequalities (3.10) fail for f
+i 
+or f
+i+1
+. So,
+if we assume that the inequalities (3.10) hold at the induction step i with a
+i 
+≥ a
+∗
+, we
+conclude that a
+i+1 
+≥ a
+∗ 
+as well. Hence ˆa
+i 
+≥ a
+∗ 
+, ∀i ∈ N. The above implies that (3.20)
+and (3.24) hold for 0 ≤ u ≤ a
+∗
+. Since a
+∗ 
+is independent of k, we have obtained:
+Proposition 3.6. Let N ∋ k > (n + 7)/2, and suppose that there exists a constant C
+such that for (u, v) ∈ [0, a
+0
+] × [0, b
+0
+] we have
+sup
+N 
+−
+∪N 
++
+{ 
+∣
+∣
+∂
+v 
+f
+i
+∣
+∣ 
++ 
+∣
+∣
+∂
+u
+f 
+i
+∣
+∣ 
++ ‖
+f
+i
+(u, v)‖
+H
+k 
+(Y ) 
++ M
+k
+(u, v)
+}
+≤ C . (3.76)
+There exists a constant 0 < a
+∗ 
+= a
+∗
+(a
+0
+, b
+0
+, C , Y ) ≤ a
+0 
+such that the fields f
+i 
+satisfy the
+hypotheses of Lemma 3.2 on [0, a
+∗
+] × [0, b
+0
+] × Y . As a consequence, there exists a constant
+C = C(a
+0
+, b
+0
+, C , Y, k) such that for (u, v) ∈ [0, a
+∗
+] × [0, b
+0
+] we have
+∫ 
+a
+∗
+0
+‖ψ
+i
+(s, v)‖
+2
+H
+k 
+(Y )
+ds +
+∫ 
+b
+0
+0
+‖ϕ
+i
+(u, s)‖
+2
+H
+k 
+(Y )
+ds + ‖f
+i
+(u, v)‖
+H
+k−1 
+(Y )
++ ‖∂
+v
+ψ
+i
+(u, v)‖
+H
+k−2 
+(Y ) 
++ ‖∂
+u
+ϕ
+i
+(u, v)‖
+H
+k−2 
+(Y )
++ ‖∂
+u
+ψ
+i
+(u, v)‖
+H
+k−3 
+(Y ) 
++ ‖∂
+v
+ϕ
+i
+(u, v)‖
+H
+k−3 
+(Y ) 
+≤ C . (3.77)
+Remark 3.7. The result remains true for k ∈ R; this can be established by commuting
+the equation with an appropriate pseudo-differential operator in the Y -variables. How-
+ever, this will be of no concern to us here. ✷
+3.3. Convergence of the iterative sequence. To prove convergence of the sequence,
+we set
+δf
+i+1 
+:= f
+i+1 
+− f
+i 
+.
+We have the equation
+(A
+μ
+∇
+μ
+)
+i
+δf
+i+1 
+= δG
+i 
+, (3.78)
+with
+δG
+i 
+:= G
+i 
+− G
+i−1 
+− ((A
+μ
+∇
+μ
+)
+i 
+− (A
+μ
+∇
+μ
+)
+i−1
+) f
+i 
+.
+The standard identity
+h(x) − h(y) = (x − y)
+∫ 
+1
+0
+h
+′
+(tx + (1 − t)y)dt ,
+
+3.3. Convergence of the iterative sequence 29
+applied both to G
+i 
+− G
+i−1
+, and (A
+μ
+∇
+μ
+)
+i 
+− (A
+μ
+∇
+μ
+)
+i−1
+, leads to the straightforward
+estimate, for all λ and 0 ≤ a ≤ a
+∗
+,
+‖e
+−λ(u+v)
+δG
+i
+‖
+L
+2
+([0,a]×[0,b
+0
+]×Y ) 
+≤ C
+1
+‖e
+−λ(u+v)
+δf
+i
+‖
+L
+2
+([0,a]×[0,b
+0
+]×Y ) 
+,
+with a constant C
+1 
+which depends upon sup
+i 
+‖f
+i
+‖
+W 
+1,∞ 
+, and which is independent of λ
+and of i. Here we reset the numbering of the constants, so that the constant C
+1 
+of this
+section has nothing to do with the constant C
+1 
+of the previous section, etc.
+We apply the energy inequality (2.12) with k = 0; there are then no commutator
+terms in (2.20), leading to
+‖e
+−λ(u+v)
+δϕ
+i+1
+(u)‖
+L
+2
+([0,b
+0
+]×Y ) 
++ ‖e
+−λ(u+v)
+δψ
+i+1
+(v)‖
+L
+2 
+([0,a
+∗
+]×Y )
+≤ C
+2
+{
+‖e
+−λv
+δ
+ϕ
+i+1
+‖
+L
+2
+([0,b
+0
+]×Y ) 
++ ‖e
+−λu
+δψ
+i+1
+‖
+L
+2
+([0,a
+∗
+]×Y )
++ (‖(A
+μ
+∇
+μ
+)
+i
+‖
+L
+∞ 
+− cλ) ‖e
+−λ(u+v)
+δf
+i+1
+‖
+2
+L
+2
+([0,a
+∗
+]×[0,b
+0
+]×Y )
++ 2‖e
+−λ(u+v)
+δf
+i+1
+‖
+L
+2
+([0,a
+∗ 
+]×[0,b
+0
+]×Y )
+‖e
+−λ(u+v)
+δG
+i
+‖
+L
+2
+([0,a
+∗
+]×[0,b
+0
+]×Y )
+}
+≤ C
+2
+{
+‖e
+−λv
+δ
+ϕ
+i+1
+‖
+L
+2
+([0,b
+0
+]×Y ) 
++ ‖e
+−λu
+δψ
+i+1
+‖
+L
+2
+([0,a
+∗
+]×Y )
++ (‖(A
+μ
+∇
+μ
+)
+i
+‖
+L
+∞ 
++ C
+1 
+− cλ) ‖e
+−λ(u+v)
+δf
+i+1
+‖
+2
+L
+2
+([0,a
+∗
+]×[0,b
+0
+]×Y )
+}
++ C
+1
+C
+2
+‖e
+−λ(u+v)
+δf
+i
+‖
+2
+L
+2
+([0,a
+∗
+]×[0,b
+0
+]×Y ) 
+. (3.79)
+Now, for the purpose of the proof of Theorem 3.9, the sequences (
+ϕ
+i
+)
+i∈N 
+and (ψ
+i
+)
+i∈N
+are Cauchy sequences in the spaces H
+k
+([0, b
+0
+] × Y ) and H
+k
+([0, a
+0
+] × Y ) respectively and
+thus in L
+2
+([0, b
+0
+] × Y ) and L
+2
+([0, a
+0
+] × Y ). Therefore, without loss of generality they can
+be replaced by subsequences, still denoted as (
+ϕ
+i
+)
+i∈N 
+and (ψ
+i
+)
+i∈N
+, such that
+C
+2
+‖δ
+ϕ
+i
+‖
+L
+2
+([0,b
+0
+]×Y ) 
+≤ 
+1
+2
+i+1 
+and C
+2
+‖δ
+ψ
+i
+‖
+L
+2
+([0,a
+0
+]×Y ) 
+≤ 
+1
+2
+i+1 
+. (3.80)
+Assuming that (3.80) holds, we have:
+‖e
+−λ(u+v)
+δϕ
+i+1
+(u)‖
+L
+2
+([0,b
+0
+]×Y ) 
++ ‖e
+−λ(u+v)
+δψ
+i+1
+(v)‖
+L
+2
+([0,a
+∗
+]×Y )
+≤ 
+1
+2
+i 
++ C
+2 
+(‖(A
+μ
+∇
+μ
+)
+i
+‖
+L
+∞ 
++ C
+1 
+− cλ) ‖e
+−λ(u+v)
+δf
+i+1
+‖
+2
+L
+2
+([0,a
+∗
+]×[0,b
+0
+]×Y )
++ C
+1
+C
+2
+‖e
+−λ(u+v)
+δf
+i
+‖
+2
+L
+2
+([0,a
+∗
+]×[0,b
+0
+]×Y ) 
+. (3.81)
+In particular, given any 0 < α < 1/2, for all λ sufficiently large and for all (u, v) ∈
+
+30 3. The iterative scheme
+[0, a
+∗
+] × [0, b
+0
+], we find
+‖e
+−λ(u+v)
+δϕ
+i+1
+(u)‖
+2
+L
+2
+([0,b
+0 
+]×Y ) 
+≤ 
+1
+2
+i 
++ C
+1
+C
+2
+‖e
+−λ(u+v)
+δf
+i
+‖
+2
+L
+2
+([0,a
+∗
+]×[0,b
+0
+]×Y ) 
+,
+(3.82a)
+‖e
+−λ(u+v)
+δψ
+i+1
+(v)‖
+2
+L
+2
+([0,a
+∗ 
+]×Y ) 
+≤ 
+1
+2
+i 
++ C
+1
+C
+2
+‖e
+−λ(u+v)
+δf
+i
+‖
+2
+L
+2
+([0,a
+∗
+]×[0,b
+0
+]×Y ) 
+,
+(3.82b)
+‖e
+−λ(u+v)
+δf
+i+1
+‖
+2
+L
+2
+([0,a
+∗ 
+]×[0,b
+0
+]×Y ) 
+≤ 
+1
+C
+2 
+· 2
+i 
++ α‖e
+−λ(u+v)
+δf
+i
+‖
+2
+L
+2
+([0,a
+∗
+]×[0,b
+0
+]×Y ) 
+;
+(3.82c)
+Here λ has to be chosen so that
+0 < 
+C
+1
+cλ − ‖(A
+μ
+∇
+μ
+)
+i
+‖
+L
+∞ 
+− C
+1
+< α < 
+1
+2 
+. (3.83)
+We can now make use of the elementary fact: If (U
+n
+)
+n∈N 
+is a sequence of positive real
+numbers satisfying U
+n+1 
+≤ αU
+n 
++ 
+β
+2
+n 
+, then
+U
+n 
+≤ α
+n
+U
+0 
++ 2β
+( 
+(1/2)
+n 
+− (α)
+n
+1 − 2α
+)
+. (3.84)
+Equations (3.82c)-(3.84) show that
+∑ 
+e
+−λ(u+v)
+δf
+i 
+converges in L
+2
+([0, a
+∗
+] × [0, b
+0
+] × Y ).
+This implies that f
+i 
+converges in the same space to some function f . It further follows from
+(3.82a) that for all 0 ≤ u ≤ a
+∗ 
+the sum 
+∑
+i 
+e
+−λ(u+v)
+δϕ
+i
+(u) converges in L
+2
+([0, b
+0
+] × Y ),
+uniformly in u; this implies uniform convergence of ϕ
+i
+(u) to some function ϕ(u) in that
+topology. Similarly for all v ∈ [0, b
+0
+] the sequence ψ
+i
+(v) converges, uniformly in v, to some
+function ψ(v) in L
+2
+([0, a
+∗
+] × Y ).
+For k > (n + 7)/2 the estimates of the previous section apply and show that the se-
+quence of derivatives ∇f
+i 
+is uniformly bounded so that, by Arzela-Ascoli, a subsequence
+f
+i
+j 
+can be chosen which converges uniformly to some function which is Lipschitz contin-
+uous in all variables on [0, a
+∗
+] × [0, b
+0
+] × Y . It follows that f has a Lipschitz continuous
+representative, this representative will be chosen from now on. Similarly, f
+i
+j 
++1 
+has a
+subsequence, still denoted by the same symbol, uniformly converging to some Lipschitz
+continuous function f 
+′
+. Since f
+i
+j 
++1 
+converges to f in L
+2 
+we must have f 
+′ 
+= f , thus f
+i
+j 
++1
+converges uniformly to f .
+Now, by Proposition 3.6 the sequence f
+i
+j 
+(u, v) is bounded in H
+k−1
+(Y ), and converges
+uniformly to the continuous function f (u, v). By weak compactness
+f (u, v) ≡ 
+(
+ϕ(u, v), ψ(u, v)
+) 
+≡ 
+(
+ϕ(u, v, ·), ψ(u, v, ·)
+) 
+∈ H
+k−1
+(Y ) .
+By interpolation, for every s < k − 1 we have
+f
+i
+j 
+(u, v) , f
+i
+j 
++1
+(u, v) → f (u, v) in H
+s
+(Y ) , (3.85)
+uniformly in u and v. In particular
+f
+i
+j 
+(u, v) , f
+i
+j 
++1
+(u, v) → f (u, v) in C
+1
+(Y ) , (3.86)
+uniformly in u and v. Thus both ϕ and ψ are differentiable with respect to the x
+A
+’s.
+
+3.3. Convergence of the iterative sequence 31
+Using the notation of Section 2, (3.1) now shows that the sequence ∂
+u
+ϕ
+i
+j 
++1
+(u, v)
+converges uniformly to the Lipschitz-continuous function
+(∗) := (A
+u
+ϕϕ
+)
+−1
+[
+− A
+B
+ϕϕ
+∇
+B 
+ϕ − A
+B
+ϕψ 
+∇
+B 
+ψ + G
+ϕ
+]
+− γ
+ϕϕ,u
+ϕ .
+Similarly ∂
+v
+ψ
+i
+j 
++1
+(u, v) converges uniformly to a Lipschitz-continuous function, as deter-
+mined by the right-hand-side of the equation involving ∂
+v 
+ψ. From
+ϕ
+i
+j 
++1
+(u
+2
+, ·)
+︸ 
+︷︷ ︸
+→ϕ(u
+2 
+,·)
+− ϕ
+i
+j 
++1
+(u
+1
+, ·)
+︸ 
+︷︷ ︸
+→ϕ(u
+1
+,·)
+=
+∫ 
+u
+2
+u
+1
+∂
+u
+ϕ
+i
+j 
++1
+(s, ·)
+︸ 
+︷︷ ︸
+→(∗)
+ds (3.87)
+one finds that ϕ is differentiable in u. Similarly ψ is differentiable in v, and (2.1) holds.
+From what has been said we have
+f ∈ L
+∞
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+k−1
+(Y )
+)
+, (3.88)
+∂
+A
+f , ∂
+u
+ϕ , ∂
+v
+ψ ∈ L
+∞
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+k−2
+(Y )
+)
+, (3.89)
+∂
+v 
+ϕ , ∂
+u
+ψ ∈ L
+∞
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+k−3
+(Y )
+)
+. (3.90)
+Thus
+f ∈ ∩
+0≤i≤1
+W 
+i,∞
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+k−2−i
+(Y )
+)
+⊂ C
+0,1
+([0, a
+∗
+] × [0, b
+0
+] × Y ) . (3.91)
+We note that the new field
+f 
+′ 
+=
+( 
+ϕ
+′
+ψ
+′
+)
+, where ϕ
+′ 
+=
+
+
+
+
+ϕ
+∂
+v
+ϕ
+∂
+u
+ϕ
+∂
+A
+ϕ
+
+
+
+ 
+and ψ
+′ 
+=
+
+
+
+
+ψ
+∂
+v 
+ψ
+∂
+u
+ψ
+∂
+A
+ψ
+
+
+
+ 
+(3.92)
+is defined on [0, a
+∗
+] × [0, b
+0
+] × Y and solves a system of equations satisfying our structure
+conditions. By what has been said the initial data are of H
+k−3 
+differentiability class. So
+if k − 3 > (n + 7)/2, the argument leading to (3.91) applies to f 
+′ 
+and gives
+f ∈ L
+∞
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+k−1
+(Y )
+)
+∩
+0<i≤2 
+W 
+i,∞
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+k−3i
+(Y )
+)
+⊂ C
+1,1
+([0, a
+∗
+] × [0, b
+0
+] × Y ) . (3.93)
+This argument can be applied k
+1 
+times, where
+k
+1 
+is the largest number such that k − 3k
+1 
+> (n + 7)/2. (3.94)
+It ensues that
+f ∈ L
+∞
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+k−1
+(Y )
+)
+∩
+0<3i≤k− 
+n+7
+2
+W 
+i,∞
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+k−3i
+(Y )
+)
+⊂ C
+k
+1 
+−1,1
+([0, a
+∗
+] × [0, b
+0
+] × Y ) , (3.95)
+where the last inclusion holds provided that k
+1 
+≥ 1.
+Remark 3.8. For k > 6 + (n + 7)/2 the first line of (3.95) can be partly improved to
+f ∈ C
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+k−1
+(Y )
+)
+∩
+0<3i≤k− 
+n+7
+2 
+−6 
+C
+i
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+k−3i
+(Y )
+)
+.
+(3.96)
+
+32 3. The iterative scheme
+To see this, note first that the map
+(u, v) 7 → ∂
+i
+u
+∂
+j
+v
+f (u, v, ·) ∈ H
+k−3(i+j) 
+(Y ) (3.97)
+is weakly continuous, being the limit of a bounded sequence of continuous maps. Using
+the equation satisfied by f and the trivial identities
+∂
+i
+u
+∂
+j
+v 
+ϕ(u, v) = ∂
+i
+u
+∂
+j
+v 
+ϕ(0, v) + 
+∫ 
+u
+0
+(
+∂
+u
+∂
+i
+u
+∂
+j
+v
+ϕ(s, 0) + 
+∫ 
+v
+0 
+∂
+u
+∂
+v 
+∂
+i
+u
+∂
+j
+v 
+ϕ(s, t)dt
+)
+ds ,
+∂
+i
+u
+∂
+j
+v
+ψ(u, v) = ∂
+i
+u
+∂
+j
+v 
+ψ(u, 0) + 
+∫ 
+v
+0
+(
+∂
+v 
+∂
+i
+u
+∂
+j
+v 
+ψ(0, t) + 
+∫ 
+u
+0 
+∂
+u
+∂
+v
+∂
+i
+u
+∂
+j
+v
+ψ(s, t)ds
+)
+dt ,
+one sees that the function
+(u, v) 7 → ‖∂
+i
+u
+∂
+j
+v 
+f (u, v, ·)‖
+H
+k−3(i+j) 
+(Y )
+is continuous. This, together with standard arguments, implies that the map (3.97) is
+continuous, and (3.96) easily follows. ✷
+3.4. Existence and uniqueness. In order to complete the proof of existence of a
+solution for the system (2.1), we need to initialize the iteration and make sure that
+condition (3.76) is fulfilled. Recall that in the current setting
+N 
+− 
+= {0} × [0, b
+0
+] × Y , N 
++ 
+= [0, a
+0
+] × {0} × Y .
+We have the following:
+Theorem 3.9. Let Y be a (n − 1)−dimensional compact manifold without boundary, let
+a
+0 
+and b
+0 
+two positive real numbers and set
+Ω
+0 
+= [0, a
+0
+] × [0, b
+0
+] × Y
+Consider the symmetric hyperbolic system (2.1) on Ω
+0 
+with the splitting (2.7) and assume
+that (2.8) holds. Let 
+ϕ and ψ be defined respectively on N 
+− 
+and N 
++
+, providing Cauchy
+data for (2.1): 
+{ 
+ϕ = 
+ϕ on N 
+−
+ψ = 
+ψ on N 
++ 
+. (3.98)
+Let ℓ ∈ N, ℓ > 
+n+9
+2 
+and suppose that
+ϕ ∈ ∩
+0≤j≤ℓ
+C
+j 
+([0, b
+0
+]; H
+ℓ−j 
+(Y )) and ψ ∈ ∩
+0≤j≤ℓ
+C
+j 
+([0, a
+0
+]; H
+ℓ−j 
+(Y )) . (3.99)
+Assume that the transport equations
+A
+μ
+ϕϕ
+|
+v=0
+∂
+μ
+ϕ|
+v=0 
+= 
+( 
+− A
+μ
+ϕψ 
+∂
+μ
+ψ + G
+ϕ
+)∣
+∣
+v=0 
+, (3.100)
+A
+μ
+ψψ 
+|
+u=0
+∂
+μ
+ψ|
+u=0 
+= 
+( 
+− A
+μ
+ψϕ
+∂
+μ
+ϕ + G
+ψ
+)∣
+∣
+u=0 
+, (3.101)
+with initial data
+ϕ|
+u=v=0 
+= 
+ϕ|
+v=0 
+and ψ|
+u=v=0 
+= ψ|
+u=0
+,
+have a global solution on ([0, a
+0
+] × Y ) ∪ ([0, b
+0
+] × Y ). Then there exists an ℓ-independent
+constant a
+∗ 
+∈ (0, a
+0
+] such that the Cauchy problem (2.1), (3.98) has a solution f defined
+on [0, a
+∗
+] × [0, b
+0
+] × Y satisfying (3.88)-(3.90) with k = ℓ − 1. If ℓ > 
+n+12
+2 
+we further have
+f ∈ L
+∞
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+ℓ−2
+(Y )
+)
+∩
+0<3i≤ℓ− 
+n+9
+2
+W 
+i,∞
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+ℓ−1−3i
+(Y )
+)
+⊂ C
+ℓ
+1 
+−1,1
+([0, a
+∗
+] × [0, b
+0
+] × Y ) , (3.102)
+
+3.4. Existence and uniqueness 33
+where ℓ
+1 
+is the largest number such that ℓ − 3ℓ
+1 
+> 
+n+9
+2 
+. The solution f is unique within
+the class of C
+1 
+solutions, and is smooth if 
+ϕ and ψ are.
+Remark 3.10. Some remarks about the hypothesis that Y is compact without boundary
+are in order. First, our analysis applies to compact manifolds with boundary without fur-
+ther due when suitable boundary conditions are imposed on the boundary. For instance,
+in case of systems obtained by rewriting the wave equation as in Section 4, Dirichlet,
+Neumann or maximally dissipative boundary conditions at ∂Y are suitable. Next, again
+for systems of wave equations, the case of non-compact Y ’s can be reduced to the compact
+one as follows: let p ∈ Y , we replace Y by a small conditionally compact neighborhood
+of p with smooth boundary. We solve the equation on the new Y imposing e.g. Dirichlet
+conditions on [0, a
+0
+] × [0, b
+0
+] × ∂Y . Arguments based on uniqueness in domains of de-
+pendence show that there is a one-sided space-time neighborhood of the generators of
+N
+± 
+through p on which the solution is independent of the boundary conditions imposed.
+This provides the desired solution on the neighborhood. Returning to the original Y , the
+union of such neighborhoods with the corresponding solutions yields the desired solution.
+✷
+Proof. Let (
+ϕ
+i
+)
+i∈N 
+and (ψ
+i
+)
+i∈N 
+be any two sequences of smooth initial data which con-
+verge towards 
+ϕ and ψ respectively in the spaces
+∩
+0≤j≤ℓ
+C
+j 
+([0, b
+0
+]; H
+ℓ−j 
+(Y )) and ∩
+0≤j≤ℓ 
+C
+j 
+([0, a
+0
+]; H
+ℓ−j 
+(Y )) .
+Set f
+−1 
+≡ 0, and for i ∈ N define 
+f 
+i 
+= (ϕ
+i
+, ψ
+i
+). Given f
+i
+, we let f
+i+1 
+to be the solution
+of the linear system (3.1) with Cauchy data
+{ 
+ϕ
+i+1 
+= 
+ϕ
+i+1 
+on N 
+−
+ψ
+i+1 
+= 
+ψ
+i+1 
+on N 
++ 
+.
+We wish to apply Proposition 3.6 with k = ℓ−1, for this we need to show that the constant
+C of (3.76) is finite. We start by noting that the sequence (
+ψ
+i
+)
+i∈N 
+has been chosen to
+converge in the space ∩
+0≤j≤2
+C
+j 
+([0, a
+0
+]; H
+ℓ−j 
+(Y )), and since ℓ > 
+n+7
+2 
+the continuous
+embedding
+∩
+0≤j≤2
+C
+j 
+([0, a
+0
+]; H
+ℓ−j 
+(Y ))֒ → ∩
+0≤j≤2 
+C
+j 
+([0, a
+0
+]; W 
+1,∞
+(Y ))
+ensures that this convergence also holds in ∩
+0≤j≤2
+C
+j 
+([0, a
+0
+]; W 
+1,∞
+(Y )). Since convergent
+sequences are bounded, we obtain that
+sup
+i∈N,u∈[0,a
+0
+]
+(
+‖
+ψ
+i
+(u)‖
+W 
+1,∞ 
+(Y ) 
++ ‖∂
+u
+ψ
+i
+(u)‖
+W 
+1,∞
+(Y ) 
++ ‖∂
+2
+u
+ψ
+i
+(u)‖
+W 
+1,∞ 
+(Y )
+)
+< ∞ . (3.103)
+Similarly,
+sup
+i∈N,v∈[0,b
+0 
+]
+(
+‖
+ϕ
+i
+(v)‖
+W 
+1,∞ 
+(Y ) 
++ ‖∂
+v
+ϕ
+i
+(v)‖
+W 
+1,∞ 
+(Y ) 
++ ‖∂
+2
+v 
+ϕ
+i
+(v)‖
+W 
+1,∞ 
+(Y )
+)
+< ∞ . (3.104)
+By hypothesis, the transport equations with the initial data (
+ϕ, ψ) have global solu-
+tions on N 
+±
+. Continuous dependence of solutions of symmetric hyperbolic systems upon
+data implies that the transport equations with (
+ϕ
+i
+, ψ
+i
+) will also have global solutions on
+
+34 3. The iterative scheme
+N 
+± 
+for all i large enough, bounded in C
+1
+(N ) uniformly in i. We can thus use (3.23) at
+u = 0 to obtain, for all i ∈ N and all λ sufficiently large,
+e
+−λv 
+‖ψ
+i
+(0, v)‖
+2
+H
+ℓ−1
+(Y ) 
+≤ C
+7
+(Y, ℓ, C
+0
+, C
+div
+)
+{
+‖ψ
+i
+(0, 0)‖
+2
+H
+ℓ−1
+(Y )
++2 
+ˆ
+C(0, b) +
+∫ 
+v
+0
+e
+−λs
+M
+ℓ
+(0, s)ds + 2δ 
+˜
+C
+ψ 
+(0, b
+0
+) + E
+ℓ,λ
+[
+ϕ
+i
+, 0]
+}
+.
+The right-hand-side is bounded uniformly in i and v ∈ [0, b
+0
+]. Thus there exists a constant,
+which we denote again by C, such that
+∀i ∈ N, ∀v ∈ [0, b
+0
+], ‖ψ
+i
+(0, v)‖
+2
+H
+ℓ−1 
+(Y ) 
+≤ C .
+We can repeat this process using the transport equation satisfied by ∂
+u
+ψ
+i+1
+(0, v),
+which is obtained by u−differentiating the equation satisfied by ψ
+i+1
+. This leads to the
+inequality (3.42) at u = 0 for every i ∈ N with k − 3 there replaced by ℓ − 2; the gain of
+one derivative here, as compared to (3.42), is due to the fact that ϕ|
+u=0 
+is directly given
+in terms of initial data, and hence is controlled in H
+ℓ
+(Y ), while in (3.42) we only had
+uniform control in H
+k−1
+(Y ). That is, for all i ∈ N,
+‖∂
+u
+ψ
+i
+(0, v)‖
+2
+H
+ℓ−2 
+(Y ) 
+≤ 2e
+λv
+[
+C
+9
+{
+sup
+i∈N
+sup
+u∈[0,a
+0
+]
+‖∂
+u
+ψ
+i
+(0)‖
+2
+H
+ℓ−2
+(Y )
++
+∫ 
+b
+0
+0
+e
+−λs
+( 
+ˆ
+M
+ℓ
+(0, s) + C
+2
+10
+)
+ds
+}
++ 1
+]
+.
+An identical argument using (3.70) gives the desired control of ϕ(u, 0) and ∂
+v 
+ϕ(u, 0).
+This proves that the left-hand side of (3.76) is finite.
+We can now appeal to Section 3.3 to conclude that the sequence (f
+i
+)
+i∈N 
+converges
+towards a solution f of the Cauchy problem (2.1), (3.98) in a space as stated in the
+theorem. This requires choosing more carefully the sequences (ϕ
+i
+)
+i∈N
+, (ψ
+i
+)
+i∈N
+, see (3.80),
+which is possible because the constant C
+2 
+appearing in (3.80) is the same for all suitably
+bounded sequences, possibly after taking i ≥ i
+0 
+for some i
+0 
+large enough.
+Note that the neighborhood of N 
+− 
+on which the solution has been constructed is
+independent of the Sobolev differentiability class of the data. This implies that smooth
+initial data lead to smooth solutions.
+We continue with uniqueness of solutions. Let f
+ℓ
+, ℓ = 1, 2, be two solutions of (2.1)
+with identical initial data (3.98). Setting δf = f
+1 
+− f
+2 
+leads to the equation
+(A
+μ
+∇
+μ
+)
+1
+δf = (G)
+1 
+− (G)
+2 
+−
+(
+(A
+μ
+∇
+μ
+)
+1 
+− (A
+μ
+∇
+μ
+)
+2
+)
+f
+2 
+, (3.105)
+with δf vanishing on N . The calculation now is similar to that of Section 3.3. Equation
+(3.105) can be rewritten as (3.78) with δf
+i+1 
+and δf
+i 
+there replaced by δf , A
+μ
+(f
+i
+)∇
+μ
+(f
+i
+)
+replaced by A
+μ
+(f
+1
+)∇
+μ
+(f
+1
+) and δG
+i 
+there replaced here by
+δG := (G)
+1 
+− (G)
+2 
+−
+(
+(A
+μ
+∇
+μ
+)
+1 
+− (A
+μ
+∇
+μ
+)
+2
+)
+f
+2 
+.
+
+3.4. Existence and uniqueness 35
+The current equivalent of (3.79) with 
+δϕ = δψ ≡ 0 there reads
+‖e
+−λ(u+v)
+δϕ(u)‖
+L
+2
+([0,b
+0
+]×Y ) 
++ ‖e
+−λ(u+b)
+δψ(b)‖
+L
+2
+([0,a
+∗
+]×Y )
+≤ (‖(A
+μ
+(f
+1
+)∇
+μ
+(f
+1
+))‖
+L
+∞ 
+− cλ) ‖e
+−λ(u+v)
+δf ‖
+2
+L
+2
+([0,a
+∗
+]×[0,b
+0
+]×Y )
++C
+1
+‖e
+−λ(u+v)
+δf ‖
+2
+L
+2
+([0,a
+∗
+]×[0,b
+0
+]×Y ) 
+. (3.106)
+It then follows (compare with (3.82c)) that there exists a real number α ∈ (0, 1) such
+that
+‖e
+−λ(u+v)
+δf ‖
+2
+L
+2
+([0,a]×[0,b
+0
+]×Y ) 
+≤ α‖e
+−λ(u+v)
+δf ‖
+2
+L
+2
+([0,a]×[0,b
+0
+]×Y ) 
+.
+This means that f
+1 
+= f
+2 
+almost everywhere on [0, a] × [0, b
+0
+] × Y , and since f
+1 
+and f
+2
+are continuous, equality holds everywhere.
+The symmetry of the problem under the interchange of u and v shows that our
+construction also provides a solution in a neighborhood of N 
++
+:
+Corollary 3.11. Under the hypotheses of Theorem 3.9, there exists two constants 0 <
+a
+∗ 
+≤ a
+0 
+and 0 < b
+∗ 
+≤ b
+0 
+and a unique solution f of the Cauchy problem (2.1), (3.98)
+defined on the neighborhood
+(
+[0, a
+∗
+] × [0, b
+0
+] × Y
+)
+∪
+(
+[0, a
+0
+] × [0, b
+∗
+] × Y
+)
+of N = N 
++ 
+∪ N 
+− 
+such that
+f ∈ L
+∞
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+ℓ−2
+(Y )
+)
+∩
+0<3i≤ℓ− 
+n+9
+2
+W 
+i,∞
+(
+[0, a
+∗
+] × [0, b
+0
+]; H
+ℓ−1−3i
+(Y )
+)
+similarly on [0, a
+0
+] × [0, b
+∗
+].
+Remark 3.12. Theorem 3.9 can be used to obtain a solution of (2.1), (3.98) when the
+transport equations can be solved globally on the hypersurfaces
+̂
+ N 
+−
+= {0} × [0, ∞) × Y
+and
+̂
+ N 
++
+= [0, ∞) × {0} × Y as follows: Let a
+0 
+and b
+0 
+be two arbitrary positive real
+numbers. Corollary 3.11 shows that there exist two constants 0 < a
+∗ 
+≤ a
+0 
+and 0 < b
+∗ 
+≤ b
+0
+and a unique continuous solution f of the Cauchy problem (2.1), (3.98) defined on
+U
+a
+0 
+,b
+0 
+:=
+(
+[0, a
+∗
+] × [0, b
+0
+] × Y
+)
+∪
+(
+[0, a
+0
+] × [0, b
+∗
+] × Y
+)
+.
+Here a
+∗ 
+and b
+∗ 
+might depend upon a
+0 
+and b
+0
+. Uniqueness of solutions on each U
+a
+0 
+,b
+0
+shows that solutions defined on two such overlapping regions coincide on the overlap.
+This allows one to define a solution on
+U = ∪
+a
+0
+,b
+0 
+∈R
++
+U
+a
+0 
+,b
+0
+in an obvious way. We thus obtain a neighborhood of the entire initial data hypersurface
+̂
+N =
+̂
+ N 
+−
+∪
+̂
+ N 
++
+. Note that the thickness of the neighborhood might shrink to zero when
+receding to infinity along
+̂
+ N . ✷
+
+36 3. The iterative scheme
+3.5. Continuous dependence upon data. The aim of this section is to prove that the
+solutions obtained in Theorem 3.9 are stable under small perturbations of the Cauchy
+data. More precisely:
+Theorem 3.13. Let f be a solution of (2.1) on [0, a
+0
+] × [0, b
+0
+] × Y , and let (f
+i
+)
+i∈N 
+be a
+sequence of solutions on [0, a
+0
+] × [0, b
+0
+] × Y such that the sequence of the associated initial
+data (
+f 
+i
+)
+i∈N 
+converges to f in the topology determined by (3.99) with ℓ ≥ 
+n+15
+2 
+. Then
+1. There exists 0 < a
+∗ 
+≤ a
+0 
+so that
+the sequence f
+i 
+is bounded in C
+1,1
+([0, a
+∗
+] × [0, b
+0
+] × Y ).
+2. Suppose that 0 < a ≤ a
+0 
+is such that the sequence (f
+i
+)
+i∈N 
+is bounded in C
+1,1
+([0, a] ×
+[0, b] × Y ), then for any 0 < s < ℓ − (n + 9)/2 the sequence (f
+i
+)
+i∈N 
+converges to f
+in the topology of
+L
+∞
+(
+[0, a
+∗
+]×[0, b
+0
+]; H
+ℓ−2
+(Y )
+)
+∩
+0<3i≤s 
+W 
+i,∞
+(
+[0, a
+∗
+]×[0, b
+0
+]; H
+ℓ−1−3i
+(Y )
+)
+. (3.107)
+Remark 3.14. The sequence (f
+i
+)
+i∈N 
+of point 2. converges also in C
+1
+([0, a] × [0, b
+0
+] × Y ).
+✷
+Proof. Let us denote by ‖
+f‖
+ℓ 
+the norm associated to (3.99), and by |||f |||
+s 
+the norm in
+the space (3.107).
+Let (
+f 
+i,j 
+)
+j∈N 
+be a sequence of smooth initial data such that
+‖
+f
+i,j 
+− f
+i
+‖
+ℓ 
+≤ 
+1
+2
+j 
+.
+Let f
+i,j 
+be the (smooth) solution of (2.1) with initial data 
+f
+i,j 
+. By the estimates of
+Section 3.2 for all i, j large enough we can find 0 ≤ a
+∗ 
+≤ a
+0 
+so that all the f
+i,j 
+’s are defined
+on a common set [0, a
+∗
+] × [0, b
+0
+] × Y , with a common bound in C
+1,1
+([0, a
+∗
+] × [0, b
+0
+] × Y ).
+By Arzela-Ascoli, when j tends to infinity the f
+i,j 
+’s converge to a solution of (2.1),
+say g
+i
+, with initial data 
+f 
+i
+. By uniqueness g
+i 
+= f
+i
+. This proves point 1.
+Since 
+f 
+i,j 
+converges to f 
+i 
+and f 
+i 
+converges to f, there exists a sequence f
+i,j(i) 
+which
+converges to 
+f as i tends to infinity. By the argument just given, the associated solutions
+of (2.1) f
+i,j(i) 
+converge, as i tends to infinity, to a solution g of (2.1). By uniqueness,
+g = f . Hence the f
+i,j(i)
+’s converge to f .
+Thus, for every ǫ > 0 there exists i
+ǫ 
+so that for i ≥ i
+ǫ 
+and j ≥ j
+0
+(i) we have
+|||f
+i,j 
+− f |||
+s 
+≤ 
+1
+2 
+ǫ .
+But for j large enough it holds that
+|||f
+i,j 
+− f
+i
+|||
+s 
+≤ 
+1
+2 
+ǫ ,
+which implies the claim.
+3.6. A continuation criterion. What has been said so far easily leads to the following
+continuation criterion for solutions with smooth initial data:
+
+4. Application to semi-linear wave equations 37
+Theorem 3.15. Suppose that (ϕ, ψ) is a C
+1 
+solution on [0, a)×[0, b
+0
+]×Y of the equations
+considered so far, for some a < a
+0
+, with smooth initial data on N . If (ϕ, ψ) is bounded
+in C
+1 
+norm on [0, a] × [0, b
+0
+] × Y , then there exists ǫ > 0 such that the solution can be
+extended to a smooth solution defined on [0, a + ǫ] × [0, b
+0
+] × Y .
+Indeed, for smooth data, if an a priori control of the C
+1
+-norm of the fields is known,
+for any k one obtains the estimate for the k’th order energy directly from (2.12), (2.31)
+and Gronwall’s inequality, with no need to introduce the iterative scheme of Section 3.
+We emphasise that in the current case the constant 
+ˆ
+C
+1 
+of equation (2.30) is controlled
+directly.
+One would like to have a similar continuation criterion for solutions of finite differen-
+tiability class. However, due to the losses of differentiability occurring in our argument it
+is not clear whether such a result can be established. We have not attempted to investigate
+this issue any further.
+4. Application to semi-linear wave equations
+4.1. Double-null coordinate systems. Let (M , g) be a smooth (n + 1)-dimensional
+space-time, and let
+̂
+ N 
+±
+be two null hypersurfaces in M emanating from a spacelike
+manifold Y of codimension two. We will denote by N 
+± 
+the intersection of
+̂
+ N 
+±
+with the
+causal future of Y .
+In order to apply our results above to semi-linear wave equations with initial data on
+N 
+± 
+we need to construct local coordinate systems (u, v, x
+A
+), where the x
+A
+’s are local
+coordinates on Y , near
+N := N 
++ 
+∪ N 
+−
+so that
+N 
+− 
+:= {u = 0} , N 
++ 
+:= {v = 0} . (4.1)
+We will further need
+g(∇u, ∇u) = 0 = g(∇v, ∇v) , (4.2)
+wherever defined. Such coordinates can be constructed in a standard way, but we give
+the details as specific parametrisations will be needed in the problem at hand.
+Let ℓ
+Y 
+and ω
+Y 
+be any smooth null future pointing vector fields defined along Y and
+normal to Y such that ℓ
+Y 
+is tangent to N 
++ 
+and ω
+Y 
+is tangent to N 
+−
+. Then both
+̂
+ N 
++
+and N 
++ 
+are threaded by the null geodesics issued from Y with initial tangent ℓ
+Y 
+at Y .
+These geodesics will be referred to as the generators of
+̂
+ N 
++
+, respectively of N 
++
+. The
+associated field of tangents, normalised in any convenient way, will be denoted by ℓ
++
+.
+Let r
++ 
+denote the corresponding parameter along the integral curves of ℓ
++
+, with r
++ 
+= 0
+at Y . We emphasise that the normalisation of ℓ
++ 
+is arbitrary at this stage, so that r
++
+could e.g. be required to be affine, but we do not impose this condition. Similarly
+̂
+ N 
+−
+and N 
+− 
+are threaded by their null geodesic generators issued from Y , tangent to ω
+Y 
+at
+Y , with field of tangents ω
+− 
+and parameter r
+−
+.
+
+38 4. Application to semi-linear wave equations
+Let x
+A
+Y 
+be any local coordinates on an open subset O of Y , they can be propagated
+to functions x
+A
+± 
+on N 
+± 
+by requiring the x
+A
+±
+’s to be equal to x
+A
+Y 
+along the corresponding
+null geodesic generators of N 
+±
+. Then (r
+±
+, x
+A
+±
+) define local coordinates on N 
+± 
+near each
+of the relevant generators.
+On
+̂
+ N 
++
+we let ω
++ 
+be any smooth field of null vectors transverse to
+̂
+ N 
++
+and normal
+to the level-sets of r
++ 
+such that ω
++
+|
+Y 
+= ω
+Y 
+. The function u is defined by the requirement
+that u is constant along the null geodesics issued from
+̂
+ N 
++
+with initial tangent ω
++
+, equal
+to r
++ 
+at
+̂
+ N 
++
+. We denote by ω the field of tangents to those geodesics, normalised in any
+suitable way. Thus
+ω(u) = 0 , u|
+N 
+− 
+= 0 . (4.3)
+We claim that the level sets of u, say N 
+−
+u 
+, are null hypersurfaces. To see this, consider
+a one-parameter family λ 7 → x(λ, s) of generators within N 
+−
+u 
+. Then X := ∂
+λ
+x is tangent
+to N 
+−
+u 
+and solves the Jacobi equation along each of the generators s 7 → x(λ, s). Further,
+every vector tangent to N 
+−
+u 
+belongs to such a family of vectors. We have
+d(g(X, ω))
+ds 
+= g
+( 
+DX
+ds 
+, ω
+) 
+= g
+( 
+D
+∂s
+∂x
+∂λ 
+, 
+∂x
+∂s
+) 
+= g
+( 
+D
+∂λ
+∂x
+∂s 
+, 
+∂x
+∂s
+)
+= 
+1
+2 
+∂
+λ
+(
+g(ω, ω)
+) 
+= 0 . (4.4)
+Now, on N 
+−
+u 
+∩ N 
++ 
+the vector X can be decomposed as X = X
+‖ 
++ αω, where X
+‖ 
+is
+tangent to N 
+−
+u 
+∩ N 
++ 
+and α ∈ R. Both X
+‖ 
+and ω are orthogonal to ω, hence g(X, ω) = 0
+at the intersection. Equation (4.4) gives g(X, ω) ≡ 0. This shows that all vectors tangent
+to N 
+−
+u 
+are orthogonal to ω, and since ω is also tangent to N 
+−
+u 
+we conclude that T N 
+−
+u
+is null. Consequently ∇u is proportional to the null vector ω, and thus
+g(∇u, ∇u) = 0 .
+Similarly, on N 
+− 
+we let ℓ
+− 
+be any smooth field of null vectors transverse to N 
+−
+and normal to the level-sets of r
+− 
+such that ℓ
+−
+|
+Y 
+= ℓ
+Y 
+. The function v is defined by
+the requirement that v is constant along the null geodesics issued from N 
+− 
+with initial
+tangent ℓ
+−
+, and with initial value r
+− 
+at N 
+−
+. We denote by ℓ the field of tangents to
+those geodesics, normalised in any convenient way. It holds that
+ℓ(v) = 0 , v|
+N 
++ 
+= 0 , g(∇v, ∇v) = 0 . (4.5)
+By construction we have
+ℓ|
+N 
+± 
+= ℓ
+± 
+, ω|
+N 
+± 
+= ω
+± 
+. (4.6)
+So far the construction was completely symmetric; this symmetry will be broken now
+by defining the functions x
+A 
+through the requirement that the x
+A
+’s be constant along
+the null geodesics starting from N 
+− 
+with initial tangent ℓ
+−
+, and taking the values x
+A
+−
+at the intersection point.
+The construction just given breaks down when the geodesics start intersecting. How-
+ever, it always provides the desired coordinates in a neighborhood of N . In particular,
+given two generators of N 
+± 
+emanating from the same point on Y , there exists a neigh-
+borhood of those generators on which (u, v, x
+A
+) form a coordinate system. We emphasise
+
+4.1. Double-null coordinate systems 39
+that
+g(ω, ω) = g(ℓ, ℓ) = 0 , (4.7)
+and that we also have
+ℓ
+v 
+= 0 = ℓ
+A 
+⇐⇒ ℓ = ℓ
+u
+∂
+u 
+, ω
+u 
+= 0 ⇐⇒ ω = ω
+v
+∂
+v 
++ ω
+A
+∂
+A 
+. (4.8)
+The first group of equations (4.8) follows from the fact that both x
+A 
+and v are constant
+along the integral curves of ℓ, while the second is a consequence of the fact that u is
+constant along the integral curves of ω.
+Finally, once the coordinates u and v have been constructed, for some purposes it
+might be convenient to rescale ℓ, or ω, or both, so that
+g(ω, ℓ) = − 
+1
+2 
+. (4.9)
+Such rescalings do not affect (4.7)-(4.8), which are the key properties of ℓ and ω for
+us. Equation (4.9) determines ℓ and ω up to one multiplicative strictly positive factor,
+ℓ 7 → αℓ, ω 7 → α
+−1
+ω.
+4.1.1. R-parametrisations. Let us finish this section by providing a construction in
+which the functions u and v run from zero to infinity on all generators of N 
++ 
+and N 
+−
+.
+Let U 
++ 
+⊂
+̂
+ N 
++
+× R be the maximal domain of definition of the map, which we denote
+by
+Ψ
++
+(p, s) : U 
++ 
+→ M , p ∈
+̂
+ N 
++
+, s ∈ R ,
+defined by following a null geodesic from p ∈
+̂
+ N 
++
+an affine-parameter s ∈ R in the
+direction ℓ
++ 
+at p. Let V 
++ 
+⊂ U 
++ 
+be the domain of injectivity of Ψ
++
+. Then Ψ
++
+(V 
++
+) is
+an open subset of M containing
+̂
+ N 
+−
+.
+Let the set U 
+− 
+⊂
+̂
+ N 
+−
+× R, the map Ψ
+−
+, and the set V 
+− 
+⊂ U 
+− 
+be the corresponding
+constructs on
+̂
+ N 
+−
+, using the integral curves of ω. Then Ψ
+−
+(V 
+−
+) is an open subset of M
+containing N 
++
+.
+Set
+O := Ψ
++
+(V 
++
+) ∩ Ψ
+−
+(V 
+−
+) ⊃ N 
++ 
+∪ N 
+− 
+.
+Let h be any complete smooth Riemannian metric on O, rescale ℓ and ω to new vector
+fields on O, still denoted by ℓ and ω, so that h(ℓ, ℓ) = 1 = h(ω, ω). Then the integral
+curves of ℓ and ω are complete in O. The corresponding parameters r
+± 
+on
+̂
+ N 
+±
+run over
+R for all generators of
+̂
+ N 
+±
+, as desired.
+It should be pointed out that the above normalisation of ℓ and ω has only been
+imposed for the sake of constructing u and v. Once we have the functions u and v on
+O we can revert to any other normalisation of the fields ℓ and ω, in particular we can
+assume that (4.9) holds. It might then not be true anymore that ℓ(u) = 1 on N 
+− 
+and/or
+ω(v) = 1 on N 
++
+, but these conditions are irrelevant for our purposes in this section. In
+fact, the condition (4.9) plays no essential role in what follows in this section either.
+4.1.2. Regularity. Now, it is well known that coordinate systems obtained by shooting
+geodesics lead to a loss of differentiability of the metric. The aim of this section is to show
+that, in our context, the optical functions u, v are of the same differentiability class as
+
+40 4. Application to semi-linear wave equations
+the metric.(
+1
+) As a result, after passing to a doubly-null coordinate system one loses one
+derivative of the metric. While unfortunate, this is not a serious problem for semi-linear
+equations, as considered in this section. On the other hand, this leads to difficulties when
+attempting to apply our techniques to the harmonically-reduced Einstein equations. This
+is why we will restrict ourselves to dimension four when analyzing the Einstein equations,
+as then a doubly-null formulation of Einstein equations is directly available, without
+having to pass to harmonic coordinates.
+First, to avoid a conflict of notation, we will use the symbol x for the coordinate u of
+Section 3, and y for the coordinate v used there, without assuming that x or y solve the
+eikonal equation. Thus, we let (x, y, x
+A
+) be any coordinate system such that N 
+− 
+= {x =
+0}, and N 
++ 
+= {y = 0}. We assume that these hypersurfaces are characteristic for the
+metric g. We have just seen how to construct solutions u and v to the eikonal equation,
+and we wish to analyze their differentiability properties.
+To obtain the desired estimates, we start by differentiating the eikonal equation:
+g
+μν 
+∂
+μ
+v ∂
+ν 
+v = 0 =⇒ g
+μν 
+∂
+ν 
+v ∂
+μ
+∂
+α
+v = − 
+1
+2 
+∂
+α
+(g
+μν 
+)∂
+μ
+v ∂
+ν 
+v . (4.10)
+Setting f ≡ ϕ ≡ (ϕ
+α
+) := (∂
+α
+v), we obtain a symmetric-hyperbolic evolution system
+g
+μν 
+ϕ
+μ
+∂
+ν 
+ϕ
+α 
+= − 
+1
+2 
+∂
+α
+(g
+μν 
+)ϕ
+μ
+ϕ
+ν 
+⇐⇒ A
+μ
+∂
+μ
+ϕ = G , (4.11)
+with
+A
+μ 
+= (A
+μ
+α
+β 
+) = (−g
+μν 
+ϕ
+ν 
+δ
+β
+α
+) , G = (G
+α
+) = ( 
+1
+2 
+∂
+α
+(g
+μν 
+)ϕ
+μ
+ϕ
+ν 
+) (4.12)
+(the negative sign above is related to our convention (− + · · · +) for the signature of
+the metric, together with the requirement that ∇u and ∇v are both past pointing). The
+function v is required to vanish on N 
++
+.
+An obvious corresponding equation can be derived for the second null coordinate u,
+which is required to vanish on N 
+−
+.
+We have:
+Theorem 4.1. Let (M , g) be a smooth space-time with a metric g with components
+g
+μν 
+∈ ∩
+0≤j≤ℓ
+C
+j 
+([0, a
+0
+] × [0, b
+0
+]; H
+ℓ−j 
+(Y ))
+in the coordinate system above, with some ℓ ∈ N satisfying ℓ > 
+n+6
+2 
+. Let 
+u, v be continuous
+functions on N , with 
+u ≡ 0 on N 
+−
+, differentiable on N 
++ 
+and ∂
+x
+u strictly positive there,
+and 
+v ≡ 0 on N 
++
+, differentiable on N 
+− 
+and ∂
+y 
+v strictly positive there, with
+u|
+N 
++ 
+∈ ∩
+0≤j≤ℓ
+C
+j 
+([0, a
+0
+]; H
+ℓ−j 
+(Y )) , 
+v|
+N 
+− 
+∈ ∩
+0≤j≤ℓ
+C
+j 
+([0, b
+0
+]; H
+ℓ−j 
+(Y )) . (4.13)
+There exist ℓ-independent constants μ
+∗ 
+> 0 and a
+∗ 
+∈ (0, a
+0
+], with b
+0 
+− μ
+∗
+a
+∗ 
+> 0, such
+that the eikonal equations g(∇u, ∇u) = 0 = g(∇v, ∇v) have unique solutions u and v,
+realising the initial data 
+u and v, defined on
+Ω
+∗ 
+:= {x ∈ [0, a
+∗
+], 0 ≤ y ≤ b
+0 
+− μ
+∗
+x} × Y (4.14)
+(
+1
+) The argument here has been suggested to us by Hans Lindblad. We are grateful to Hans
+for useful discussions concerning this point.
+
+4.1. Double-null coordinate systems 41
+PSfrag replacements
+a
+∗
+b
+0
+b
+0 
+− μ
+∗
+a
+∗
+x
+y
+N 
+−
+N 
++
+0
+Ω
+∗
+Fig. 4.1. The set Ω
+∗ 
+.
+(see Figure 4.1), of differentiability class C
+3
+(Ω
+∗
+), with ∇u and ∇v without zeros and
+linearly independent there, and satisfying
+u ∈ L
+∞
+([0, b
+0 
+− μ
+∗
+a
+∗
+]; H
+ℓ
+([0, a
+∗
+] × Y ))
+∩
+1≤j≤ℓ−1
+C
+j 
+([0, b
+0 
+− μ
+∗
+a
+∗
+]; H
+ℓ−j 
+([0, a
+∗
+] × Y )) , (4.15)
+v ∈ L
+∞
+([0, a
+∗
+]; H
+ℓ
+([0, b
+0 
+− μ
+∗
+a
+∗
+] × Y ))
+∩
+1≤j≤ℓ−1
+C
+j 
+([0, a
+∗
+]; H
+ℓ−j 
+([0, b
+0 
+− μ
+∗
+a
+∗
+] × Y )) . (4.16)
+The solutions u and v are smooth if the metric and the initial data 
+u and v are.
+Remark 4.2. The constant μ
+∗ 
+is only needed for the function v, and can be set to zero
+if u only is considered. The functions u and v possess differentiability properties similar
+to those in (4.15)-(4.16) on that part of Ω
+∗ 
+which is not covered by (4.15)-(4.16), which
+we didn’t exhibit as the result is somewhat cumbersome to write formally. ✷
+Proof. Since the metric is C
+2
+, existence follows from the arguments above, and we only
+need to justify the regularity properties. The result is established through a simplified
+version of the arguments from Section 3. Special care has to be taken in the proof to
+make sure that there are no unwanted contributions to the energy from some boundaries.
+Let us start with the initial data for the function u. On N 
++ 
+the inverse metric takes
+the form, for any function χ, (see, e.g., [7, Appendix A])
+g(∇χ, ∇χ)|
+N 
++ = g
+xx
+(∂
+x
+χ)
+2 
++ 2g
+xy 
+∂
+x
+χ ∂
+y 
+χ + 2g
+xA
+∂
+x
+χ ∂
+A
+χ + g
+AB 
+∂
+A
+χ ∂
+A
+χ . (4.17)
+Since neither 
+g
+xy 
+nor ∂
+x
+u has zeros, it follows from (4.17) that the equation
+g(∇u, ∇u)|
+N 
++ 
+= 0
+allows us to calculate
+∂
+y 
+u ∈ ∩
+0≤j≤ℓ−1
+C
+j 
+([0, a
+0
+]; H
+ℓ−j−1
+(Y ))
+on N 
++ 
+in terms of g and the tangential derivatives of u, leading to
+ψ|
+N 
++ 
+≡ (∂
+μ
+u)|
+N 
++ 
+∈ ∩
+0≤j≤ℓ−1
+C
+j 
+([0, a
+0
+]; H
+ℓ−j−1
+(Y )) .
+
+42 4. Application to semi-linear wave equations
+Next, we will need to control ∇u on N 
+−
+, this proceeds as follows: On N 
+− 
+we have,
+for any function 
+u,
+g(∇u, ∇u) = g
+yy
+(∂
+y 
+u)
+2 
++ 2g
+xy 
+∂
+y 
+u ∂
+x
+u + 2g
+yA
+∂
+y 
+u ∂
+A
+u + g
+AB 
+∂
+A
+u ∂
+A
+u . (4.18)
+Since 
+u ≡ 0 in our case, the equation g(∇u, ∇u) = 0 holds identically. We further have
+∇u|
+N 
+− 
+= 
+g
+xy
+∂
+x
+u∂
+y 
+, (4.19)
+and we need an equation for ∂
+x
+u|
+x=0
+. For this we can use the u-equivalent of (4.10),
+g
+μν 
+∂
+ν 
+u ∂
+μ
+∂
+x
+u = − 
+1
+2 
+∂
+x
+(g
+μν 
+)∂
+μ
+u ∂
+ν 
+u , (4.20)
+which on N 
+− 
+becomes
+g
+xy 
+∂
+x
+u ∂
+y 
+(∂
+x
+u) = − 
+1
+2 
+∂
+x
+g
+xx
+|
+N 
+− 
+(
+∂
+x
+u)
+2 
+(4.21)
+(note that g
+xx 
+vanishes on N 
+−
+, but there is a priori no reason why ∂
+x
+g
+xx
+|
+N 
+− 
+should
+vanish as well). From this it is straightforward to obtain
+∂
+x
+u|
+N 
+− 
+∈ ∩
+0≤j≤ℓ−1
+C
+j 
+([0, b
+0
+]; H
+ℓ−j−1
+(Y )) . (4.22)
+Summarising:
+ψ|
+N 
++ 
+≡ (∂
+μ
+u)|
+N 
++ 
+∈ ∩
+0≤j≤ℓ−1
+C
+j 
+([0, a
+0
+]; H
+ℓ−j−1
+(Y )) ,
+ψ|
+N 
+− 
+∈ ∩
+0≤j≤ℓ−1
+C
+j 
+([0, b
+0
+]; H
+ℓ−j−1
+(Y )) .
+We continue with the energy inequality. Let h = h
+αβ 
+dx
+α
+dx
+β 
+be any smooth Rieman-
+nian metric on Ω
+a
+0 
+,b
+0 
+× Y . The L
+2
+-energy-density vector associated with (4.11) can be
+defined as
+E
+μ 
+:= h(ψ, A
+μ
+ψ) = −ψ
+μ
+h(ψ, ψ) = −h
+αβ 
+∂
+α
+u ∂
+β 
+u ∇
+μ
+u . (4.23)
+Similarly to Section 2, the energy inequality with k = 0 is obtained by integrating the
+divergence of e
+−λy 
+E
+μ 
+over a suitable set, say Ω
+a,b,σ
+, with 0 ≤ a ≤ a
+0
+, 0 ≤ b ≤ b
+0
+, with
+Ω
+a,b,σ 
+:= {0 ≤ y ≤ b , 0 ≤ ¯x ≤ a − σy} , (4.24)
+where ¯x will be defined shortly, and where 0 < σ < a
+0
+/2b
+0 
+is a small constant which will
+also be determined shortly.
+Indeed, for further purposes we will need to have good control of the causal character
+of the level sets of x. This is achieved by modifying x so that, after suitable redefinitions,
+∂
+x
+g
+xx
+|
+N 
+− 
+= 0. For this, let us pass to a new coordinate system
+¯x = χ(x, y, x
+A
+)x , ¯y = y , ¯x
+A 
+= x
+A 
+=⇒ ∂
+x 
+= ∂
+x
+(xχ)∂
+¯x 
+,
+with a function χ which is determined as follows: We have
+g
+¯x¯x 
+= g
+μν 
+(
+x 
+∂χ
+∂x
+μ 
++ 
+∂x
+∂x
+μ 
+χ)(x 
+∂χ
+∂x
+ν 
++ 
+∂x
+∂x
+ν 
+χ)
+= x
+2
+g
+μν 
+∂χ
+∂x
+μ
+∂χ
+∂x
+ν 
++ 2xg
+μx 
+∂χ
+∂x
+μ 
+χ + g
+xx
+χ
+2 
+,
+leading to
+∂
+¯x
+g
+¯x¯x
+∣
+∣
+x=0 
+= 
+1
+χ 
+∂
+x
+g
+¯x¯x
+∣
+∣
+x=0 
+= 2g
+yx
+∣
+∣
+¯x=0
+∂
+y 
+χ + ∂
+x
+g
+xx
+∣
+∣
+x=0
+χ .
+
+4.1. Double-null coordinate systems 43
+This will vanish if we set
+χ(0, y, x
+A
+) = exp
+(
+− 
+1
+2
+∫ 
+y
+0
+∂
+x
+g
+xx
+g
+xy
+∣
+∣
+∣
+∣
+x=0
+(s, x
+A
+)dx
+)
+× 
+∂
+u
+∂x 
+(0, 0, x
+A
+)
+∈ ∩
+0≤j≤ℓ−1
+C
+j 
+([0, b
+0
+]; H
+ℓ−j−1
+(Y )) . (4.25)
+We let χ(x, y, x
+A
+) be any extension of χ(0, y, x
+A
+) which is smooth in all its arguments
+for x > 0; the existence of such extensions is standard. We pass to the new coordinate
+system, and change the notation (¯x, ¯y, ¯x
+A
+) back to (x, y, x
+A
+) for the new coordinates.
+The factor 
+∂
+u
+∂x 
+(0, 0, x
+A
+) in (4.25) has been chosen to obtain
+∂
+x
+u(x = 0, y = 0, x
+A
+) = 1 . (4.26)
+In the new coordinates, from (4.21) we find
+∂
+x
+u(x = 0, y, x
+A
+) = 1 . (4.27)
+Now, ∂Ω
+a,b,σ 
+takes the form
+∂Ω
+a,b,σ 
+= N 
+− 
+∪ N 
++ 
+∪ 
+(
+{y ∈ [0, b] , x = a − σy} × Y 
+)
+︸ 
+︷︷ ︸
+=:II
+σ
+∪ 
+(
+{y = b , 0 ≤ x ≤ a − σb} × Y 
+)
+︸ 
+︷︷ ︸
+=:I
+σ
+, (4.28)
+see Figure 4.2. Before analyzing the boundary terms arising, recall that we wish to obtain
+PSfrag replacements
+a
+0
+b
+0
+a
+0 
+− σb
+0
+x
+y
+N 
+−
+N 
++
+0
+II
+σ
+I
+σ
+Ω
+a
+0
+,b
+0
+,σ
+Fig. 4.2. The set Ω
+a
+0 
+,b
+0
+,σ 
+.
+estimates on various norms of the field. This will be achieved by repeating the inductive
+scheme of Section 3, but now using Sobolev spaces associated with the level sets of y
+instead of H
+k
+(Y ). For this we let 
+u
+i 
+be a sequence of smooth functions on N 
++ 
+converging
+to 
+u, with u
+i 
+= 0 on N 
+−
+, each u
+i 
+solving a linear equation as done in Section 3 with
+coefficients determined by u
+i−1
+. Let c
+1 
+and C
+1 
+be any positive constants such that
+sup
+i∈N
+sup
+N
+(
+|∂u
+i
+| + |∂
+x
+∂u
+i
+| + |∂
+2
+x
+∂u
+i
+|
+) 
+≤ C
+1 
+, inf
+i∈N 
+inf
+N 
+∂
+x
+u
+i 
+≥ c
+1 
+> 0 . (4.29)
+Note that a pair of such constants can be determined purely in terms of the initial data
+for u on N .
+
+44 4. Application to semi-linear wave equations
+To the definition of the sequence 0 < a
+i
+, given just before (3.10), we add the require-
+ment that a
+i 
+≤ 1, and that
+inf
+Ω
+a
+i 
+,b
+0 
+,σ
+i 
+∂
+x
+u
+i 
+≥ 
+1
+2 
+c
+1 
+, (4.30)
+sup
+Ω
+a
+i
+,b
+0 
+,σ
+i
+(
+|∂u
+i
+| + |∂
+x
+∂u
+i
+| + |∂
+2
+x
+∂u
+i
+|
+) 
+≤ C
+1 
++ 1 . (4.31)
+Consider the L
+2
+-energy identity on Ω
+a
+i 
+,b
+0
+,σ
+i 
+associated with the equation satisfied by
+u
+i
+, 
+∫
+∂Ω
+a
+i 
+,b
+0 
+,σ
+e
+−λy
+E
+μ
+n
+μ 
+=
+∫
+Ω
+a
+i 
+,b
+0 
+,σ
+∇
+μ
+(e
+−λy 
+E
+μ
+) , (4.32)
+with E
+μ 
+given by
+E
+μ 
+:= h(ψ
+i
+, A
+μ
+(ψ
+i−1
+)ψ
+i
+) = −ψ
+μ
+i−1
+h(ψ
+i
+, ψ
+i
+) = −h
+αβ 
+∂
+α
+u
+i 
+∂
+β 
+u
+i 
+∇
+μ
+u
+i−1 
+. (4.33)
+On N 
+− 
+= {x = 0} the conormal n
+μ
+dx
+μ 
+satisfies n
+y 
+= n
+A 
+= 0, so by (4.19) the boundary
+integrand vanishes
+h(ψ
+i
+, ψ
+i
+)n
+μ
+∇
+μ
+u
+i−1 
+= h(ψ
+i
+, ψ
+i
+)n
+x 
+∇
+x
+u
+i−1
+︸ 
+︷︷ ︸
+=0
+= 0 on N 
+− 
+.
+On N 
++ 
+the conormal n
+μ
+dx
+μ 
+satisfies n
+x 
+= n
+A 
+= 0, so by (4.19) the boundary
+integrand satisfies
+h(ψ
+i
+, ψ
+i
+)∇
+μ
+u
+i−1 
+n
+μ
+|
+N 
++ 
+= h(ψ
+i
+, ψ
+i
+)∇
+y 
+u
+i−1 
+n
+y
+|
+N 
++ 
+= h(ψ
+i
+, ψ
+i
+)g
+xy
+∂
+x
+u
+i−1 
+n
+y 
+|
+N 
++
+∼ h(ψ
+i
+, ψ
+i
+) ,
+where “f ∼ g” means that the functions f and g are bounded by positive constant
+multiples of each other.
+On II
+σ 
+the conormal n = n
+μ
+dx
+μ 
+is proportional to dx + σdy. Differentiability of the
+metric implies that there exists a constant C
+2 
+such that, for x > 0,
+|g
+μν 
+(x, ·) − g
+μν 
+(0, ·)| ≤ C
+2
+x .
+By definition of a
+i
+, on Ω
+a
+i 
+,b
+0
+,0 
+it holds that
+|∂
+2
+x
+∂u
+i
+| ≤ (1 + C
+1
+) . (4.34)
+Since u
+i 
+vanishes on N 
+− 
+so do ∂
+y
+u
+i 
+and ∂
+A
+u
+i
+. Further, from (4.27), ∂
+x
+∂
+y 
+u
+i 
+and ∂
+x
+∂
+A
+u
+i
+vanish on N 
+− 
+as well and we obtain
+|∂
+A
+u
+i
+| + |∂
+y 
+u
+i
+| ≤ (1 + C
+1
+)x
+2 
+. (4.35)
+This gives, writing the conormal n
+μ 
+to the level sets of II
+σ
+i 
+as n
+μ
+dx
+μ 
+= n
+x
+(dx + σ
+i
+dy),
+
+4.1. Double-null coordinate systems 45
+with n
+x 
+≥ δ > 0 and 0 < σ
+i 
+< 1, for any i,
+g
+μν 
+n
+ν 
+∂
+μ
+u
+i 
+= n
+x
+(g
+μx 
++ σ
+i
+g
+μy 
+)∂
+μ
+u
+i
+= n
+x
+︸︷︷︸
+≥δ
+(
+( g
+xx
+︸︷︷︸
+O(x
+2 
+)≥−CC
+3
+x
+2
++σ
+i 
+g
+xy
+︸︷︷︸
+≥c
+) ∂
+x
+u
+i
+︸
+︷︷︸
+1+O(x)≥1−(1+C
+1
+)x≥1/2
++ (g
+yx 
++ σ
+i
+g
+yy 
+)∂
+y 
+u
+i 
++ (g
+Ax 
++ σ
+i
+g
+Ay
+)∂
+A
+u
+i
+︸ 
+︷︷ ︸
+≥−C(1+C
+1
+)x
+2
+)
+≥ 
+δ
+2
+( 
+(cσ
+i 
+− CC
+3
+x
+2
+︸ 
+︷︷ ︸
+≤CC
+3
+a
+i
+x
+)
+︸ 
+︷︷ ︸
+≥cσ
+i
+/2
+− 2C(1 + C
+1
+)x
+2
+︸ 
+︷︷ ︸
+≤2C(1+C
+1
+)xa
+i
+) 
+≥ 0 , (4.36)
+for
+x ≤ min 
+( 
+1
+2(1 + C
+1
+) 
+, 
+c
+2CC
+3
+× 
+σ
+i
+a
+i
+, 
+c
+4C(1 + C
+1
+) 
+× 
+σ
+i
+a
+i
+) 
+, (4.37)
+where C
+1 
+is as in (4.34) and
+C
+3 
+= sup |∂
+2
+x
+g
+μν 
+| . (4.38)
+Choosing
+σ
+i 
+= 
+a
+i
+2b
+0
+(4.39)
+leads to an i-independent bound in (4.37).
+The II
+σ
+i 
+boundary integral gives now a contribution to the energy identity which we
+simply discard, replacing equality by an inequality.
+Note that with this choice we have
+[0, 
+1
+2 
+a
+i
+] × [0, b
+0
+] × Y ⊂ Ω
+a
+i
+,b
+0
+,σ
+i 
+⊂ [0, a
+i
+] × [0, b
+0
+] × Y . (4.40)
+On I
+σ
+i 
+the conormal n
+μ
+dx
+μ 
+takes the form n
+y
+dy, and from (4.18) the boundary
+integrand takes the form
+e
+−λb
+0 
+h(ψ
+i
+, ψ
+i
+)∇
+μ
+u
+i−1 
+n
+μ
+|
+I
+σ
+i 
+= e
+−λb
+0 
+h(ψ
+i
+, ψ
+i
+)
+(
+g
+xy
+∂
+x
+u
+i−1 
+n
+y 
++ O(x)
+)
+|
+y=b
+0
+∼ h(ψ
+i
+, ψ
+i
+) .
+As a result we obtain
+∀ 0 ≤ b ≤ b
+0 
+E
+0,λ
+[ψ
+i
+, b] ≤ CE
+0,λ
+[ψ
+i
+, 0] +
+∫
+Ω
+a
+i
+,b,σ
+i
+∇
+μ
+(e
+−λy 
+E
+μ
+) , (4.41)
+similarly for higher-order energy inequalities, with
+E
+k,λ
+[ψ
+i
+, b] = e
+−λb 
+∑
+0≤j+ℓ≤k
+∫
+[0,a
+i
+−σ
+i 
+b]×Y
+|
+˚
+∇
+q
+r
+1 
+. . . 
+˚
+∇
+q
+r
+j 
+∂
+ℓ
+x
+ψ
+i
+|
+2
+dxdμ
+Y
+= e
+−λb 
+∑
+0≤ℓ≤k
+∫ 
+a
+i
+−σ
+i 
+b
+0
+‖∂
+ℓ
+x
+ψ(x, b)‖
+2
+H
+k−ℓ 
+(Y )
+dx . (4.42)
+A simpler version of the arguments of Section 3 gives the result.
+The estimates for v are essentially standard, as we only need to solve for a short-time
+in the evolving direction. Should one want to use an iterative argument as in Section 3, we
+
+46 4. Application to semi-linear wave equations
+note that given μ
+∗ 
+> 0 as in the statement of the theorem we can impose an i-independent
+upper bound on the a
+i
+’s so that the boundary
+{x ∈ [0, a
+∗
+] , 0 ≤ y ≤ b
+0 
+− μ
+∗
+x} × Y
+gives a non-negative contribution to the energy-identity, and hence is harmless when
+considering energy estimates.
+4.2. The wave-equation in doubly-null coordinates. We are ready now to pass to
+the PDE problem. Let W be a vector bundle over M . We will be seeking a section h
+of W , defined on a neighborhood of N 
+− 
+and of differentiability class at least C
+2 
+there,
+such that the following hold:
+✷
+g 
+h = H(h, ∇h, ·) on I
++
+(N 
++ 
+∪ N 
+−
+), (4.43a)
+h = h
++ 
+on N 
++ 
+, (4.43b)
+h = h
+− 
+on N 
+− 
+. (4.43c)
+with prescribed fields h
+±
+, for some map H, allowed to depend upon the coordinates. For
+simplicity we assume H to be smooth in all its arguments, though the results here apply
+to maps of finite, sufficiently large, order of differentiability in h and ∇h, and of Sobolev
+differentiability in the coordinates: the resulting thresholds can be easily read from the
+conditions set forth in Section 2.
+Let (u, v, x
+A
+) be a coordinate system as in Section 4.1, and let ω, and ℓ be the vector
+fields defined there, with
+g(ω, ω) = g(ℓ, ℓ) = 0 , g(ω, ℓ) = −2 . (4.44)
+As already pointed out, ℓ and ω are determined up to one multiplicative strictly
+positive factor,
+ℓ 7 → αℓ , ω 7 → α
+−1
+ω , α = α(u, v, x
+A
+) > 0 . (4.45)
+Now, every vector orthogonal to ℓ is tangent to the level sets of v. Similarly, a vector
+orthogonal to ω is tangent to the level sets of u. Hence vectors orthogonal to both have no
+u- and v-components in the coordinate system above. We can thus write (V ect{ω, ℓ})
+⊥ 
+=
+V ect{e
+B
+; B = 1, . . . , n − 1}, where the e
+B 
+’s form an ON-basis of T Y . Thus
+g(e
+A
+, e
+B 
+) = δ
+A
+B 
+, and e
+A 
+= e
+A
+B 
+∂
+B 
+⇐⇒ e
+A
+u 
+= 0 = e
+A
+v 
+.
+For further purposes, we note that the e
+A
+’s are determined up to an O(n−1) rotation:
+e
+A 
+7
+ 
+→ ω
+A
+B 
+e
+B 
+, ω
+A
+B 
+= ω
+A
+B 
+(u, v, x
+C 
+) ∈ O(n − 1) ; (4.46)
+this freedom can be used to impose constraints on the projection on V ect{e
+B
+; B =
+1, . . . , n − 1} of ∇
+ℓ
+e
+A 
+or ∇
+ω 
+e
+A
+.
+The inverse metric in terms of this frame reads
+g
+♯ 
+= − 
+1
+2 
+(ℓ ⊗ ω + ω ⊗ ℓ) + 
+∑
+B
+e
+B 
+⊗ e
+B 
+,
+so that the wave operator takes the form
+− 
+1
+2 
+∇
+ω 
+∇
+ℓ 
+− 
+1
+2 
+∇
+ℓ
+∇
+ω 
++ 
+∑
+C
+∇
+e
+C 
+∇
+e
+C 
++ . . . ,
+
+4.2. The wave-equation in doubly-null coordinates 47
+where . . . denotes first- and zero-derivative terms arising from the precise nature of the
+field h. This can be rewritten as
+−∇
+ω
+∇
+ℓ 
++ 
+∑
+C
+∇
+e
+C 
+∇
+e
+C 
+− 
+1
+2 
+[∇
+ℓ
+, ∇
+ω 
+] + . . . ,
+or
+−∇
+ℓ
+∇
+ω 
++ 
+∑
+C
+∇
+e
+C 
+∇
+e
+C 
+− 
+1
+2 
+[∇
+ω 
+, ∇
+ℓ
+] + . . .
+(where the commutator terms can be absorbed in “. . .” in any case). Setting
+ϕ
+0 
+= ψ
+0 
+= h, ϕ
+A 
+= ψ
+A 
+= e
+A
+(h), ϕ
++ 
+= ω(h), ψ
+− 
+= ℓ(h) , (4.47)
+leads to the following set of equations:
+ℓ(ϕ
+0
+) = ψ
+0 
+,
+ℓ(ϕ
++
+) − 
+∑
+C
+e
+C 
+(ψ
+C 
+) = H
+ϕ
++ 
+, (4.48)
+ℓ(ϕ
+C 
+) − e
+C 
+(ψ
+−
+) = H
+ϕ
+C 
+,
+ω(ψ
+−
+) − 
+∑
+C
+e
+C 
+(ϕ
+C 
+) = H
+ψ
+− 
+, (4.49)
+ω(ψ
+C 
+) − e
+C 
+(ϕ
++
+) = H
+ψ
+C 
+,
+ω(ψ
+0
+) = ϕ
+0 
+, (4.50)
+where H
+ϕ
++ 
+, etc., contains H and all remaining terms that do not involve second deriva-
+tives of h.
+This is a first-order system of PDEs in the unknown f =
+(
+ϕ
+ψ
+)
+, with ϕ =
+
+
+ϕ
+0
+ϕ
++
+ϕ
+A
+
+
+and ψ =
+
+
+ψ
+0
+ψ
+−
+ψ
+A
+
+
+. Let us check that it is symmetric hyperbolic, of the form considered in
+Section 2. We have
+A
+μ
+∇
+μ
+f = G(f ) ,
+equivalently
+(
+A
+μ
+ϕϕ 
+A
+μ
+ϕψ
+A
+μ
+ψϕ 
+A
+μ
+ψψ
+)
+∇
+μ
+(
+ϕ
+ψ
+)
+=
+(
+G
+ϕ
+G
+ψ
+)
+, (4.51)
+
+48 4. Application to semi-linear wave equations
+with
+A
+u
+ϕϕ 
+= ℓ
+u 
+· Id , A
+u
+ϕψ 
+= A
+u
+ψϕ 
+= A
+u
+ψψ 
+= 0 , (4.52)
+A
+v
+ψψ 
+= ω
+v 
+· Id , A
+v
+ϕψ 
+= A
+v
+ψϕ 
+= A
+v
+ϕϕ 
+= 0 , (4.53)
+A
+B
+ϕψ 
+= A
+B
+ψϕ 
+= −
+
+
+
+
+
+
+
+0 0 0 . . . 0
+0 0 δ
+B
+1 
+. . . δ
+B
+n−1
+0 δ
+B
+1 
+0 . . . 0
+.
+.
+. 
+.
+.
+. 
+.
+.
+. 
+.
+.
+.
+0 δ
+B
+n−1 
+0 . . . 0
+
+
+
+
+
+
+
+, (4.54)
+A
+B
+ϕϕ 
+= 0 , A
+B
+ψψ 
+= ω
+B 
+· Id , (4.55)
+G
+ϕ
+(ϕ, ψ) =
+
+
+ψ
+0
+H
+ϕ
++
+H
+ϕ
+C
+
+ 
+and G
+ψ 
+(ϕ, ψ) =
+
+
+H
+ψ
+−
+H
+ψ
+C
+ϕ
+0
+
+ 
+. (4.56)
+4.3. The existence theorem. We denote by 
+φ
+− 
+the restriction of a map φ to N 
+− 
+and
+by 
+φ
++ 
+the restriction of φ to N 
++
+.
+In order to apply the results of the previous sections to the Cauchy problem (4.43)
+we need to show, given smooth data h
++ 
+on N 
++ 
+and h
+− 
+on N 
+−
+, how to determine the
+initial data for f on a suitable subset of N 
++ 
+∩ N 
+−
+, and that these fields are in the right
+spaces. We recall that
+T N 
++ 
+= V ect{ℓ, e
+1
+, . . . , e
+n−1
+} and T N 
+− 
+= V ect{ω, e
+1
+, . . . , e
+n−1
+} ,
+which implies that:
+ω(h)
+− 
+= ω(h
+−
+) , ℓ(h)
++ 
+= ℓ(h
++
+) , e
+B 
+(h)
+± 
+= e
+B 
+(h
+±
+) .
+The remaining restrictions ℓ(h)
+−
+and ω(h)
++
+will be determined using the wave equation:
+Indeed, considering the restriction of (4.48) to N 
++ 
+and the restriction of (4.49) to N 
+−
+leads to the following, in general non-linear, transport equations for 
+ℓ(h)
+− 
+and ω(h)
++ 
+:
+−ω(
+ℓ(h)
+−
+) + g
+BC 
+−
+∇
+e
+B 
+∇
+e
+C 
+h
+− 
+= H
+ψ
+− 
+(h
+−
+, ∂h
+−
+, 
+ℓ(h)
+−
+, ·) , (4.57)
+ℓ(h)
+−
+∣
+∣
+∣
+N 
++ 
+∩N 
+− 
+= ℓ(h
++
+)
+∣
+∣
+∣
+N 
++
+∩N 
+− 
+,
+and
+−ℓ(
+ω(h)
++
+) + g
+BC 
+−
+∇
+e
+B 
+∇
+e
+C 
+h
++ 
+= H
+ϕ
++ 
+(h
++
+, ∂h
++
+, 
+ω(h)
++
+, ·) , (4.58)
+ω(h)
++
+∣
+∣
+∣
+N 
++ 
+∩N 
+− 
+= ω(h
+−
+)
+∣
+∣
+∣
+N 
++ 
+∩N 
+− 
+.
+These are ODEs along the integral curves of the vector fields ω and ℓ.
+For every generator, say Γ, of N 
+− 
+let Γ
+0 
+be the maximal interval of existence of the
+solution of the transport equation (4.58). Thus the set
+N 
+−
+0 
+= ∪
+Γ
+Γ
+0 
+⊂ N 
+−
+is the largest subset of N 
+− 
+on which the solution of the transport equation, with the
+required data on N 
+− 
+∩ N 
++
+, exists. By lower semi-continuity of the existence time of
+
+5. Einstein equations 49
+solutions of ODES the set N 
+−
+0 
+is an open subset of N 
+−
+.
+The set N 
++
+0 
+is defined analogously.
+Applying the construction of Section 4.1.1 to N 
+−
+0 
+∪ N 
++
+0 
+instead of N 
+− 
+∪ N 
++
+, we
+obtain a double-null coordinate system (u, v, x
+A
+) near N 
++
+0 
+∪ N 
+−
+0 
+in which the function
+v runs from 0 to ∞ along all generators of N 
+−
+0 
+, and the function u runs from 0 to ∞
+along all generators of N 
++
+0 
+. Theorem 3.9 and Remark 3.12 apply, leading to:
+Theorem 4.3. Let ℓ ≥ 
+n+11
+2 
+. Consider the Cauchy problem (4.43) for a semilinear sys-
+tem of wave equations, with H = H(h, ∇h, ·) of C
+ℓ 
+differentiability class in all arguments.
+Without loss of generality we can parameterize N 
+± 
+by [0, ∞) × Y , with the level sets of
+the first coordinate transverse to the generators of N 
+±
+. Given the initial data
+h
+± 
+∈ ∩
+ℓ
+j=0
+C
+j 
+([0, ∞), H
+ℓ−j 
+(Y )) (4.59)
+denote by
+N
+0 
+= N 
++
+0 
+∪ N 
+−
+0 
+⊂ N 
++ 
+∪ N 
+−
+the maximal domain of existence on N 
+− 
+∪ N 
++ 
+of the transport equations (4.57)-(4.58).
+There exists a neighborhood V of N
+0 
+and a unique solution h defined there with the
+following properties: Reparameterising the generators of N 
+±
+0 
+if necessary, we can obtain
+N 
+±
+0 
+≈ [0, ∞) × Y . Then for every i ∈ N there exist a
+i
+, b
+i 
+> 0 so that the set (see
+Figure 4.3)
+V
+i 
+:=
+( 
+(
+[0, a
+i
+] × [0, i]
+) 
+∪ 
+(
+[0, i] × [0, b
+i
+]
+)
+︸ 
+︷︷ ︸
+=:U
+i
+)
+× Y
+is included in V , and we have
+h ∈ L
+∞
+(
+U
+i
+; H
+ℓ−2
+(Y )
+)
+∩ W 
+1,∞
+(
+U
+i
+; H
+ℓ−3
+(Y )
+)
+∩
+0<3j≤ℓ− 
+n+11
+2
+W 
+j+1,∞
+(
+U
+i
+; H
+ℓ−2−3j 
+(Y )
+)
+⊂ C
+ℓ
+1
+−1,1
+(U
+i 
+× Y ) , (4.60)
+with the last inclusion holding provided that ℓ > 
+n+17
+2 
+, with ℓ
+1 
+≥ 1 being the largest
+integer such that ℓ − 3ℓ
+1 
+> 
+n+11
+2 
+. The solution depends continuously on initial data, and
+is smooth if the initial data are.
+Remark 4.4. Condition (4.59) will hold for h
+± 
+∈ C
+ℓ
+([0, ∞) × Y ). ✷
+Remark 4.5. An obvious analogue of Remark 3.8 concerning further regularity of h
+applies. ✷
+5. Einstein equations
+In this section we will show that our existence theorems above can be used (in a somewhat
+indirect manner) to establish neighborhood theorems for both Einstein equations with
+suitable sources and the Friedrich conformal vacuum Einstein equations.
+
+50 5. Einstein equations
+PSfrag replacements
+i i
+i+1 i+1
+b
+i
+a
+i
+a
+i+1 
+b
+i+1
+N 
+−
+N 
++
+V
+Fig. 4.3. The neighborhood V of N .
+One could try to analyse whether the harmonic coordinate reduction of Einstein
+equations leads to equations with a non-linearity structure to which Theorem 3.9 applies.
+Here a problem arises, because our iteration scheme requires a doubly-null decomposition
+of the principal symbol of the wave equation, which is the wave operator. This requires
+going to harmonic coordinates, but those lead to a loss of derivative of the coefficients.
+It is conceivable that this can be overcome, but it appears simpler to work directly in a
+formalism where the doubly-null decomposition of the equation is built-in from the outset,
+namely the Newman-Penrose-Friedrich-Christodoulou-Klainerman-Nicol`o equations. We
+will show that this decomposition fits indeed in our set-up.
+We use the conventions and notations of [11]. For the convenience of the reader we
+include in Appendix A a shortened version of that section in [11] which introduces the
+relevant formalism.
+5.1. The Einstein vacuum equations. We start with the vacuum Einstein equations,
+which we write as a set of equations for a tetrad e
+q 
+= e
+q
+μ
+∂
+μ
+, for the related connection
+coefficients defined as
+∇
+i
+e
+j 
+= Γ
+i
+k
+j 
+e
+k 
+, (5.1)
+and for the tetrad components d
+i
+jkℓ 
+of the Weyl tensor. We assume that the scalar
+products g
+ij 
+:= g(e
+i
+, e
+j 
+) are point-independent, with the matrix g
+ij 
+having Lorentzian
+signature. We require that ∇ is g-compatible, which is equivalent to
+Γ
+ijk 
+= −Γ
+ikj 
+, where Γ
+ijk 
+:= g
+jℓ
+Γ
+i
+ℓ
+k 
+. (5.2)
+Consider the set of equations due to Friedrich (see [26] and references therein)
+[e
+p
+, e
+q
+] = (Γ
+p 
+l 
+q 
+− Γ
+q 
+l 
+p
+) e
+l 
+, (5.3a)
+e
+p
+(Γ
+q 
+i 
+j 
+) − e
+q
+(Γ
+p 
+i 
+j 
+) − 2 Γ
+k 
+i 
+j 
+Γ
+[p 
+k 
+q] 
++ 2 Γ
+[p 
+i 
+|k|
+Γ
+q] 
+k 
+j
+= d
+i 
+jpq 
++ δ
+i
+[p
+R
+q]j 
+− g
+j[p
+R
+q]
+i 
++ 
+R
+3 
+g
+j[p
+δ
+i
+q] 
+, (5.3b)
+D
+i
+d
+i 
+jkl 
+= J
+jkl 
+. (5.3c)
+The first equation (5.3a) says that Γ has no torsion. Recall that we assumed that the
+
+5.1. The Einstein vacuum equations 51
+Γ
+ijk 
+’s are anti-symmetric in the last two-indices; together with (5.3a) this implies that Γ
+is the Levi-Civita connection of g. We will assume that d
+ijkl 
+has the symmetries of the
+Weyl tensor, then the left-hand-side of (5.3b) is simply the definition of the curvature
+tensor of the connection Γ, with d
+ijkl 
+being the Weyl tensor, R
+ij 
+being the Ricci tensor
+and R the Ricci scalar.
+In vacuum (R
+ij 
+≡ λg
+ij 
+for some constant λ), (5.3c) with J
+jkl 
+≡ 0 follows from the
+Bianchi identities for the curvature tensor.
+As shown by Friedrich [21, Theorem 1] (compare [35]), every solution of (5.3) with
+J
+jkl 
+≡ 0 satisfying suitable constraint equations on the initial data surface is a solution
+of the vacuum Einstein equations.
+In Section 5.2 below we will consider a class of non-vacuum Einstein equations, in
+which case we will complement the above with equations for further fields satisfying
+wave equations, and then R
+ij 
+and J
+jkl 
+in (5.3) will be viewed as prescribed functions of
+the remaining fields, their first derivatives, the tetrad, the Christoffel coefficients, and the
+d
+ijkl 
+’s, as determined from the energy-momentum tensor of the matter fields.
+We would like to apply Theorem 3.9 to the problem at hand. The first step is to show
+that we can bring a subset of (5.3) to the form needed there. This will be done using the
+frame formalism of Christodoulou and Klainerman, as described in Appendix A.
+Before pursuing, we will need to reduce the gauge-freedom available. For this we need
+to understand what conditions can be imposed on coordinates and frames without losing
+generality.
+Given a metric g, we have seen in Section 4 how to construct a coordinate system
+(u, v, x
+A
+) and vector fields e
+i
+, i = 1, . . . , 4, with e
+3 
+proportional to the vector field ℓ
+constructed there, and e
+4 
+proportional to ω there, so that the metric takes the form
+(A.1) below, with
+e
+3 
+= ∂
+u 
+, e
+4 
+= e
+4
+v
+∂
+v 
++ e
+4
+A
+∂
+A 
+. (5.4)
+With this choice of tetrads e
+i 
+= e
+i
+μ
+∂
+μ
+, (5.3a) becomes an evolution equation for the
+tetrad coefficients e
+i
+μ
+[e
+3
+, e
+i
+] = ∂
+u
+e
+i
+μ
+∂
+μ 
+= (Γ
+3 
+l 
+i 
+− Γ
+i 
+l 
+3
+) e
+l 
+. (5.5)
+By construction, the ∂
+u
+e
+a
+’s have no u and v components, which gives the identities
+0 = (Γ
+3 
+3 
+a 
+− Γ
+a 
+3 
+3
+) = (Γ
+3 
+4 
+a 
+− Γ
+a 
+4 
+3
+︸ 
+︷︷ ︸
+=0
+) . (5.6)
+Equivalently, in the notation of Appendix A,
+η
+a 
+= ζ
+a 
+, ξ
+a 
+= 0 . (5.7)
+Similarly, ∂
+u
+e
+4 
+has no u component, which implies
+0 = Γ
+3 
+3 
+4
+︸ 
+︷︷ ︸
+=0
+−Γ
+4 
+3 
+3 
+⇐⇒ υ 
+= 0 . (5.8)
+Next, the vector fields e
+a
+, a = 1, 2 are determined up to rotations in the planes
+Vect{e
+1
+, e
+2
+}, and we can get rid of this freedom by imposing
+Γ
+3
+a
+b 
+= 0 . (5.9)
+
+52 5. Einstein equations
+By construction, the integral curves of the vector fields e
+3 
+and e
+4 
+are null geodesics,
+though not necessarily affinely-parameterised:
+∇
+e
+3 
+e
+3 
+∼ e
+3 
+, ∇
+e
+4 
+e
+4 
+∼ e
+4 
+. (5.10)
+In this gauge, using the notation of Appendix A (see (A.8f)),
+Γ
+3
+a
+3 
+= 0 = Γ
+4
+a
+4 
+⇐⇒ ξ
+a 
+= 0 = ξ
+a 
+. (5.11)
+The vanishing of the rotation coefficients just listed allows us to get rid of the second
+term in some of the combinations
+e
+3
+(Γ
+q 
+i 
+j 
+) − e
+q 
+(Γ
+3 
+i 
+j 
+)
+appearing in (5.3b). In this way, we can algebraically determine
+∂
+u
+Γ
+q 
+a 
+3 
+and ∂
+u
+Γ
+q 
+a 
+b
+in terms of the remaining fields appearing in (5.3b). Similarly we have
+e
+4
+(Γ
+q 
+a 
+4
+) − e
+q
+(Γ
+4 
+a 
+4
+) = e
+4
+(Γ
+q 
+a 
+4
+) , e
+4
+(Γ
+q 
+3 
+3
+) − e
+q
+(Γ
+4 
+3 
+3
+) = e
+4
+(Γ
+q 
+3 
+3
+) ,
+which gives equations for e
+4
+(Γ
+q 
+a 
+4
+) and e
+4
+(Γ
+q 
+3 
+3
+).
+Keeping in mind (5.7) and the symmetries of the Γ
+i
+j 
+k
+’s, all the non-vanishing con-
+nection coefficients satisfy ODEs along the integral curves of e
+3 
+= ∂
+u 
+or of e
+4
+.
+The analysis of the divergence equation (5.3c) in Appendix A leads in vacuum to the
+following two collections of fields,
+ϕ = (e
+i
+, Γ
+i
+a
+b
+, Γ
+i
+a
+3
+, α, 
+˚
+β
+, ρ, σ, 
+˚
+β) , (5.12)
+ψ = (Γ
+i
+a
+4
+, Γ
+i
+3
+3
+, β
+,˚σ, ˚ρ, β, α) , (5.13)
+with the gauge conditions just given,
+e
+3
+u 
+= 1 , 0 = e
+3
+v 
+= e
+3
+A 
+= e
+4
+u 
+= e
+a
+u 
+= e
+a
+v 
+,
+Γ
+3
+3
+a 
+= Γ
+a
+3
+3 
+, 0 = Γ
+3
+a
+3 
+= Γ
+4
+i
+4 
+= Γ
+3
+a
+b 
+, (5.14)
+to which Theorem 3.9, p. 32 and Remark 3.12, p. 35 apply. This will be used to establish
+our main result for the vacuum Einstein equations. However, before stating the theorem,
+an overview of some initial value problems for the vacuum Einstein equations is in order.
+As discussed in detail in [12], the characteristic initial data for the vacuum Einstein
+equations on each of the hypersurfaces N 
+± 
+consist of a symmetric tensor field ˜g with
+signature (0, +, . . . , +), so that the integral curves of the kernel of ˜g describe the gen-
+erators of N 
+±
+. To the tensor field ˜g one needs to add a connection κ on the bundle of
+tangents to the generators. In a coordinate system (r, x
+A
+) on N so that ∂
+r 
+is tangent
+to the generators we have ∇
+∂
+r 
+∂
+r 
+= κ∂
+r 
+. The fields ˜g and κ are not arbitrary, but are
+subject to a constraint, the Raychaudhuri equation. If we write
+˜g = 
+g
+AB 
+(r, x
+C 
+)dx
+A
+dx
+B 
+(5.15)
+and, in dimension n + 1, we set
+τ = 
+1
+2 
+g
+AB 
+∂
+r 
+g
+AB 
+, σ
+AB 
+= 
+1
+2 
+∂
+r 
+g
+AB 
+− 
+1
+2 
+τ 
+g
+AB 
+, (5.16)
+
+5.1. The Einstein vacuum equations 53
+then, in vacuum, the Raychaudhuri constraint equation reads
+∂
+r 
+τ − κτ + |σ|
+2 
++ 
+τ 
+2
+n − 1 
+= 0 . (5.17)
+Here it is appropriate to mention the alternative approach of Rendall [37], where one
+prescribes the conformal class of ˜g and one solves (5.17) for the conformal factor, after
+adding the requirement that κ vanishes identically. Thus, in Rendall’s scheme the starting
+point is an initial data symmetric tensor field γ = γ
+AB 
+(r, x
+C 
+)dx
+A
+dx
+B 
+which is assumed
+to form a one-parameter family of Riemannian metrics r 7 → γ(r, x
+A
+) on the level sets
+of r, all assumed to be diffeomorphic to a fixed (n − 1)-dimensional manifold Y . The
+conformal factor Ω relating ˜g and the initial data γ, 
+g
+AB 
+= Ω
+2
+γ
+AB 
+can be written as
+Ω = ϕ
+( 
+det s
+det γ
+)
+1/(2n−2)
+. (5.18)
+where s = s
+AB 
+(x
+C 
+)dx
+A 
+dx
+B 
+is any r-independent convenient auxiliary metric on the
+surfaces r = const. Note that the field σ
+AB 
+defined in (5.16) is independent of ϕ, thus is
+defined uniquely by the representative γ of the conformal class of ˜g. One has
+τ = (n − 1)∂
+r 
+log ϕ , (5.19)
+which allows one to rewrite (5.17) as a second-order linear ODE:
+∂
+2
+r 
+ϕ − κ∂
+r 
+ϕ + 
+|σ|
+2
+n − 1 
+ϕ = 0 . (5.20)
+In this case, after solving (5.20), one has to replace the initial hypersurfaces by its subset
+on which ϕ > 0.
+Recall next that, again in the approach of Rendall (compare [7]), the remaining metric
+functions on N are obtained by solving linear ODE’s along the generators of N . One
+could then worry that the requirement that the resulting tensor has Lorentzian signature
+might lead to the need of passing to a further subset of N . This is indeed the case
+in the original formulation of [37], the problem goes away when handled appropriately,
+as it can be reformulated in such a way that the remaining metric functions are freely
+prescribable [12].
+We finally note that the characteristic data on each of N 
+± 
+have to be complemented
+by certain data on N 
++ 
+∩ N 
+−
+, the precise description of which is irrelevant here; the
+reader is referred to [7, 12, 37] for details.
+To continue, it is useful to summarize some known results about Cauchy problems for
+the Einstein equations:
+Theorem 5.1 (Rendall). Given smooth characteristic vacuum initial data on N =
+N 
++ 
+∪ N 
+−
+, complemented by suitable data on Y := N 
++ 
+∩ N 
+−
+, there exists a unique,
+up to isometry, vacuum metric defined in a future neighborhood of N 
++ 
+∩ N 
+−
+, as shown
+in Figure 5.1.
+The following result is standard:
+Theorem 5.2. Given smooth vacuum initial data on a spacelike hypersurface Σ with
+non-empty boundary ∂Σ there exists a unique, up to isometry, vacuum metric defined
+
+54 5. Einstein equations
+PSfrag replacements 
+N 
++ 
+N 
+−
+V
+0
+Fig. 5.1. The guaranteed domain of existence of the solution in Rendall’s Theorem.
+in a future neighborhood of Σ, bounded near ∂Σ by smooth null “ingoing” hypersurfaces
+orthogonal to ∂Σ, as shown in Figure 5.2.
+PSfrag replacements
+Σ
+Fig. 5.2. The guaranteed future domain of existence of the solution with initial data on a hy-
+persurface with boundary.
+One has of course a similar domain of existence to the past of Σ, but this is irrelevant
+for our purposes.
+From Theorems 5.1 and 5.2 one easily obtains existence of solutions of the mixed
+Cauchy problems illustrated in Figures 5.3 and 5.4.
+PSfrag replacements 
+N 
+−
+V
+0
+Σ
+Fig. 5.3. The guaranteed domain of existence of solutions of a mixed Cauchy problem with
+a “left” boundary and a characteristic initial data hypersurface emanating normally from the
+“right” boundary.
+We are ready to pass now to our main result, which for simplicity we state for smooth
+metrics. The interested reader can chase the losses of differentiability which arise in
+various steps of the proof to obtain the corresponding theorem with initial data of finite
+Sobolev differentiability; compare [33]:
+Theorem 5.3. For any set of smooth characteristic initial data for the vacuum Einstein
+equations on two transversally intersecting null hypersurfaces N := N 
++ 
+∪ N 
+− 
+there
+exists a smooth vacuum metric defined in a future neighborhood U of N . The solution
+is unique up to diffeomorphism when U is appropriately chosen and when appropriate
+initial data on N 
++ 
+∩ N 
+− 
+are given.
+
+5.1. The Einstein vacuum equations 55
+PSfrag replacements
+N 
++ 
+N 
+−
+V
+0
+Σ
+Fig. 5.4. The guaranteed domain of existence of solutions of a mixed Cauchy problem with
+characteristic initial data hypersurfaces emanating normally from the boundaries of a spacelike
+hypersurface.
+Proof. As shown in Section 4.1.1, without loss of generality we can parameterise each of
+N 
+± 
+as [0, ∞) × Y . Symmetry under interchange of u and v, together with the argument
+presented in Remark 3.12 shows that it suffices to establish that given b
+0 
+> 0 there
+exists a
+∗ 
+> 0 and a solution of the vacuum Einstein equations defined in a doubly-null
+coordinate system covering the set [0, a
+∗
+] × [0, b
+0
+] × Y .
+Theorem 3.9 shows indeed that there exists such a constant a
+∗ 
+and a set of fields (5.12)-
+(5.13) solving the equations described above with the initial data determined from the
+general relativistic initial data by a standard procedure. The theorem would immediately
+follow if one knew that every resulting set of fields (5.12)-(5.13) provides a solution of
+the Einstein equations. While we believe that this is the case, such a direct proof would
+require a considerable amount of work. Fortunately one can proceed in a less work-
+intensive manner, adapting the idea of Luk [33] to use the function u + v as a tool to
+“build-up” the solution:
+Let U be any maximal domain of existence of a solution of the vacuum Einstein
+equations assuming the given initial data. (Note that the question, whether a unique
+such maximal domain exists is irrelevant for our purposes.) As explained in Section 4.1,
+there exists a neighborhood V
+0 
+of N in U on which we can introduce a coordinate system
+(u, v, x
+A
+) comprising a pair of null coordinates u and v. On V
+0 
+define
+t := u + v , (5.21)
+then ∇t is timelike, and hence the level sets of t are spacelike.
+Define
+t
+∗ 
+:= sup 
+{
+t | the coordinates u and v cover the set
+([0, a
+∗
+] × [0, b
+0
+]) ∩ {u + v < t}
+} 
+. (5.22)
+It follows from Theorem 5.1 that t
+∗ 
+> 0.
+On the set 
+(
+([0, a
+∗
+] × [0, b
+0
+]) ∩ {u + v < t
+∗
+}
+) 
+× Y . (5.23)
+we have a solution of the vacuum Einstein equations, and therefore corresponding fields
+(ϕ, ψ) as in (5.12)-(5.13) calculated from the vacuum metric, with 
+˚
+β = β, 
+˚
+β 
+= β, ˚σ = σ,
+and ˚ρ = ρ. Let us denote those fields by (ϕ
+E 
+, ψ
+E 
+). But on this set we also have a smooth
+solution (ϕ, ψ) of the equations described in Appendix A, with initial data calculated
+form the solution of the Einstein equation. Since both fields satisfy the same system of
+
+56 5. Einstein equations
+PSfrag replacements
+N 
++
+N 
+−
+t
+∗
+a
+∗
+a
+0
+b
+0
+Fig. 5.5. The case a
+∗ 
+> t
+∗
+.
+PSfrag replacements
+N 
++
+N 
+−
+a
+∗ 
+= t
+∗
+a
+0
+b
+0
+Fig. 5.6. The case a
+∗ 
+= t
+∗
+.
+equations and have identical initial data, uniqueness gives
+(ϕ, ψ) = (ϕ
+E 
+, ψ
+E 
+) .
+Suppose that t
+∗ 
+< a
+∗
+, as shown in Figure 5.5. Since (ϕ, ψ) extend smoothly to the
+boundary t = t
+∗
+, so do (ϕ
+E 
+, ψ
+E 
+). The pair (ϕ
+E 
+, ψ
+E 
+) at t = t
+∗ 
+can be used to determine
+smooth Cauchy data for the vacuum Einstein equations for a Cauchy problem as shown in
+Figure 5.4. The solution of this Cauchy problem allows us to extend the solution beyond
+t = t
+∗
+, contradicting the fact that t
+∗ 
+was maximal.
+The hypothesis that a
+∗ 
+≤ t
+∗ 
+≤ b
+0 
+leads to a contradiction by an identical argument,
+using instead the Cauchy problem illustrated in Figure 5.3, see Figures 5.6 and 5.7.
+The hypothesis that b
+0 
+≤ t
+∗ 
+< a
+∗ 
++ b
+0 
+(see Figure 5.8) leads to a contradiction by an
+identical argument, using Theorem 5.2, compare Figure 5.2.
+Hence t
+∗ 
+= a
+∗ 
++ b
+0
+, and the result is established.
+5.2. Einstein equations with sources satisfying wave equations. The analysis
+of the previous section generalises immediately to Einstein equations with matter fields
+satisfying wave equations, such as the Einstein-scalar field system or the Einstein-Yang-
+
+5.3. Friedrich’s conformal equations 57
+PSfrag replacements
+N 
++
+N 
+−
+t
+∗
+a
+∗
+a
+0
+b
+0
+Fig. 5.7. The case a
+∗ 
+< t
+∗ 
+< b
+0
+.
+PSfrag replacements
+N 
++ 
+N 
+−
+b
+0 
+= t
+∗
+a
+∗
+a
+0
+Fig. 5.8. The case a
+∗ 
+< t
+∗ 
+= b
+0
+.
+Mills-Higgs equations. More generally, consider a system of equations of the form
+R
+μν 
+− 
+R
+2 
+g
+μν 
+= T
+μν 
+, T
+μν 
+= T
+μν 
+(Φ, ∂Φ, g, ∂g) , (5.24)
+with ∇
+μ
+T 
+μ
+ν 
+= 0 whenever the matter fields Φ satisfy a set of wave-equations of the form
+✷
+g 
+Φ = F (Φ, ∂Φ, g, ∂g) . (5.25)
+As explained in Section 4.1, one can obtain a doubly-null system of equations from (5.25).
+The Einstein equations (5.24) are treated as in the vacuum case, with non-zero source
+terms J
+ijk 
+in the Bianchi equations determined by the matter fields. This leads to an
+obvious equivalent of Theorem 5.3, the reader should have no difficulties formulating a
+precise statement.
+5.3. Friedrich’s conformal equations. Let ˜g be the physical space-time metric (not
+to be confused with the initial data tensor field of (5.15)), let Ω be a function and let g =
+Ω
+2 
+˜g be the unphysical conformally rescaled counterpart of ˜g. (To make easier reference
+to [21, 22, 24, 25], throughout this section the symbol g denotes the unphysical metric.)
+Consider any frame field e
+k 
+= e
+μ 
+k 
+∂
+x
+μ 
+such that the g(e
+i
+, e
+k
+) ≡ g
+ik
+’s are constants,
+with i, k, etc. running from zero to three. Using the Einstein vacuum field equations,
+Friedrich [21, 22] has derived a set of equations for the fields
+e
+μ 
+k
+, Γ
+i 
+j 
+k
+, d
+i 
+jkl 
+= Ω
+−1 
+C
+i 
+jkl 
+, L
+ij 
+= 
+1
+2 
+R
+ij 
+− 
+1
+12 
+R g
+ij 
+,
+
+58 5. Einstein equations
+Ω, s = 
+1
+4 
+∇
+i
+∇
+i
+Ω + 
+1
+24 
+R Ω,
+where Γ
+i 
+j 
+k 
+denotes the Levi-Civita connection coefficients in the frame e
+k
+, ∇
+i
+e
+k 
+=
+Γ
+i 
+j 
+k
+e
+j 
+, while C
+i 
+jkl 
+, R
+ij 
+, and R stand, respectively, for the Weyl tensor, the Ricci tensor,
+and the Ricci scalar of g. Friedrich’s “conformal field equations” read
+[e
+p
+, e
+q
+] = (Γ
+p 
+l 
+q 
+− Γ
+q 
+l 
+p
+) e
+l 
+, (5.26a)
+e
+p
+(Γ
+q 
+i 
+j 
+) − e
+q
+(Γ
+p 
+i 
+j 
+) − 2 Γ
+k 
+i 
+j 
+Γ
+[p 
+k 
+q] 
++ 2 Γ
+[p 
+i 
+|k|
+Γ
+q] 
+k 
+j
+= 2 g
+i 
+[p 
+L
+q]j 
+− 2 g
+ik 
+g
+j[p 
+L
+q]k 
++ Ω d
+i 
+jpq 
+, (5.26b)
+∇
+i
+d
+i 
+jkl 
+= 0 , (5.26c)
+∇
+i
+L
+jk 
+− ∇
+j 
+L
+ik 
+= ∇
+l
+Ω d
+l 
+kij 
+, (5.26d)
+∇
+i 
+∇
+j 
+Ω = −Ω L
+ij 
++ sg
+ij 
+, (5.26e)
+∇
+i
+s = −L
+ij 
+∇
+j 
+Ω , (5.26f)
+6Ω s − 3 ∇
+j 
+Ω ∇
+j 
+Ω = 0 . (5.26g)
+The first equation expresses the fact that the Levi-Civita connection is torsion free; the
+second is the definition of the Riemann tensor; the third is the Bianchi identity assuming
+that ˜g is Ricci flat. The remaining equations are obtained by algebraic manipulations
+from the vacuum Einstein equations, using the conformal transformation laws for the
+various objects at hand. In regions where Ω > 0 the system is equivalent to the vacuum
+Einstein equations [21, 22].
+We have seen in Section 5.1 how to bring (5.26a)-(5.26c) to a form to which Theo-
+rem 3.9 applies. It remains to provide equations for the fields L
+ij 
+, s and Ω. For this we
+can use a subset of the wave equations derived in [35]:
+✷
+g
+L
+ij 
+= 4L
+ik
+L
+j 
+k 
+− g
+ij 
+|L|
+2 
+− 2Ωd
+imj 
+ℓ
+L
+ℓ
+m 
++ 
+1
+6 
+∇
+i
+∇
+j 
+R , (5.27)
+✷
+g
+s = Ω|L|
+2 
+− 
+1
+6 
+∇
+k
+R ∇
+k
+Ω − 
+1
+6 
+sR , (5.28)
+✷
+g
+Ω = 4s − 
+1
+6 
+ΩR , (5.29)
+with the conformal gauge R = 0. In order to control the first derivatives of the Christoffel
+symbols that appear in ✷
+g
+L
+ij 
+we add to the above set of equations the set of equations
+obtained by differentiating (5.26a)-(5.26c) with respect to all coordinates. This collection
+of fields will be referred to as Friedrich’s fields.
+The wave equations (5.27)-(5.29) are rewritten as a doubly-null system as in Sec-
+tion 4, noting that the inverse metric g
+μν 
+= g
+ij 
+e
+μ
+i
+e
+ν 
+j 
+is directly in a doubly-null form by
+construction. This leads to a system of equations to which Theorem 3.9 applies provided
+that the initial data have the properties required there.
+For this, we will assume that the characteristic initial data on two transversally inter-
+secting null hypersurfaces N := N 
++ 
+∪ N 
+− 
+are smoothly conformally extendable across
+a boundary at infinity. The reader is referred to [14, 34] for a detailed description of this
+class of initial data.
+Given such initial data, we can use Theorem 5.1 to solve the Einstein equations to
+
+A. A 59
+the future of N . The solution can be used to provide the initial data for Friedrich’s
+collection of fields just described on N . We can then extend the resulting initial data to
+a hypersurface which extends beyond the conformal boundary at infinity. Theorem 3.9
+guarantees the existence of a uniform neighborhood of the extended hypersurface and
+a smooth solution of the Friedrich fields there. An argument identical to the one in the
+proof of Theorem 5.1 shows that the solution of the Einstein equations exists on a uniform
+neighborhood of N in the region where Ω > 0. This leads to:
+Theorem 5.4. For any set of characteristic initial data for the vacuum Einstein equa-
+tions on two transversally intersecting null hypersurfaces N := N 
++ 
+∪ N 
+− 
+which are
+smoothly conformally extendable across a boundary at infinity there exists a smooth vac-
+uum metric defined in a future neighborhood U of N such that the resulting space-time
+has a smooth non-empty conformal boundary at null infinity . The solution is unique up
+to diffeomorphism when U is appropriately chosen and when appropriate initial data on
+N 
++ 
+∩ N 
+− 
+are given.
+An identical theorem applies to initial data given on a null cone. When the initial
+data are sufficiently near to the Minkowskian ones, all causal geodesics will be future
+complete in the resulting vacuum space-time, with the null geodesics acquiring an end
+point on a conformal boundary at null infinity.
+A. Doubly-null decompositions of the vacuum Einstein equations
+The material in this appendix follows closely the presentation in [11].
+A.1. Connection coefficients in a doubly null frame. Consider any field of vectors
+e
+i
+, i = 1, . . . , 4, such that
+(g
+ij 
+) := (g(e
+i
+, e
+j 
+)) =
+
+
+δ
+a
+b 
+0 0
+0 0 −2
+0 −2 0
+
+ 
+, (A.1)
+where indices i, j etc. run from 1 to 4, while indices a, b etc. run from 1 to 2. One therefore
+has
+(g
+ij 
+) := g(θ
+i
+, θ
+j 
+) =
+
+
+δ
+a
+b 
+0 0
+0 0 −1/2
+0 −1/2 0
+
+ 
+,
+where θ
+i 
+is a basis of T 
+∗
+M dual to e
+i
+. If α
+i
+, i = 1, · · · , 4, is a usual Lorentzian orthonormal
+basis of T M ,
+g(α
+i
+, α
+j 
+) = η
+ij 
+= diag(+1, +1, +1, −1) ,
+then a basis e
+i 
+as above can be constructed by setting
+e
+a 
+= α
+a 
+, e
+3 
+= α
+3 
++ α
+4 
+, e
+4 
+= α
+4 
+− α
+3 
+.
+
+60 A. A
+Let Vol
+g 
+be the Lorentzian volume element of g, with the associated completely anti-
+symmetric tensor ǫ
+ijkl 
+:
+Vol
+g 
+= β
+1 
+∧ β
+2 
+∧ β
+3 
+∧ β
+4 
+= 
+1
+4! 
+ǫ
+ijkl 
+β
+i 
+∧ β
+j 
+∧ β
+k 
+∧ β
+l 
+,
+where β
+i 
+is a basis dual to α
+j 
+. We have θ
+3 
+= (β
+3 
++ β
+4
+)/2, θ
+4 
+= (β
+4 
+− β
+3
+)/2, β
+3 
+= θ
+3 
+− θ
+4
+,
+β
+4 
+= θ
+3 
++ θ
+4
+, hence
+Vol
+g 
+= 2θ
+1 
+∧ θ
+2 
+∧ θ
+3 
+∧ θ
+4 
+= 
+1
+4! 
+ǫ
+ijkl 
+θ
+i 
+∧ θ
+j 
+∧ θ
+k 
+∧ θ
+l 
+.
+It follows that in the basis e
+i 
+the entries of the ǫ tensor are zeros, twos, and their negatives:
+ǫ
+1234 
+= 2 . (A.2)
+We let
+S = Vect({e
+1
+, e
+2
+}) ,
+where Vect(X) denotes the vector space spanned by the elements of the set X.
+For any connection D we define the connection coefficients Γ
+i
+j 
+k 
+by the formula
+Γ
+i
+j 
+k 
+:= θ
+j 
+(D
+e
+i 
+e
+k
+) ,
+so that
+D
+e
+i 
+e
+k 
+= Γ
+i
+j 
+k
+e
+j 
+.
+The connection D has no torsion if and only if
+D
+e
+i 
+e
+k 
+− D
+e
+k 
+e
+i 
+= [e
+i
+, e
+k
+] ,
+and it is metric compatible if and only if
+D
+i
+g
+jk 
+≡ (D
+e
+i 
+g)(e
+j 
+, e
+k
+) = −Γ
+ijk 
+− Γ
+ikj 
+= 0 . (A.3)
+Here and elsewhere,
+Γ
+ijk 
+:= g
+jm
+Γ
+i
+m
+k 
+.
+The null second fundamental forms of a codimension two submanifold S are the two
+symmetric tensors on S defined as(
+1
+)
+χ(X, Y ) = g(D
+X 
+e
+4
+, Y ) , χ
+(X, Y ) = g(D
+X 
+e
+3
+, Y ) , (A.4)
+where D is the Levi-Civita connection of (M , g), while X, Y are tangent to S. The torsion
+of S is a 1-form on S, defined for vector fields X tangent to S by the formula
+ζ(X) = − 
+1
+2 
+g(D
+X 
+e
+3
+, e
+4
+) = 
+1
+2 
+g(D
+X 
+e
+4
+, e
+3
+) . (A.5)
+In the definitions above it is also assumed that e
+3 
+and e
+4 
+are normal to S, so that S
+coincides, over S, with the distribution T S of the planes tangent to S. (Throughout the
+indices are raised and lowered with the metric g.)
+(
+1
+) Those objects are only defined up to an overall multiplicative function, related to the
+possibility of rescaling the null vector fields e
+3 
+and e
+4
+; some definite choices of this scale will be
+made later.
+
+A.1. Connection coefficients in a doubly null frame 61
+Following(
+2
+) Klainerman and Nicol`o, we use the following labeling of the remaining
+Newman-Penrose coefficients associated with the frame fields e
+i
+:
+ξ
+a 
+= 
+1
+2 
+g(
+̂
+D
+e
+4 
+e
+4
+, e
+a
+) , (A.6a)
+ξ
+a 
+= 
+1
+2 
+g(
+̂
+D
+e
+3 
+e
+3
+, e
+a
+) , (A.6b)
+η
+a 
+= − 
+1
+2 
+g(
+̂
+D
+e
+3 
+e
+a
+, e
+4
+) = 
+1
+2 
+g(
+̂
+D
+e
+3 
+e
+4
+, e
+a
+) , (A.6c)
+η
+a 
+= − 
+1
+2 
+g(
+̂
+D
+e
+4 
+e
+a
+, e
+3
+) = 
+1
+2 
+g(
+̂
+D
+e
+4 
+e
+3
+, e
+a
+) , (A.6d)
+2ω = − 
+1
+2 
+g(
+̂
+D
+e
+4 
+e
+3
+, e
+4
+) , (A.6e)
+2ω 
+= − 
+1
+2 
+g(
+̂
+D
+e
+3 
+e
+4
+, e
+3
+) , (A.6f)
+2υ = − 
+1
+2 
+g(
+̂
+D
+e
+3 
+e
+3
+, e
+4
+) , (A.6g)
+2υ 
+= − 
+1
+2 
+g(
+̂
+D
+e
+4 
+e
+4
+, e
+3
+) . (A.6h)
+(The principle that determines which symbols are underlined, and which are not, should
+be clear from Equation (A.8) below: all the terms at the right hand side of that equation
+have a coefficient in front of e
+4 
+which is underlined.) The above definitions, together with
+the properties of the connection coefficients Γ
+ijk 
+, imply the following:
+χ
+ab 
+= Γ
+ab4 
+= −Γ
+a4b 
+= 2Γ
+a
+3
+b 
+= −2Γ
+ab
+3 
+, (A.7a)
+χ
+ab 
+= Γ
+ab3 
+= −Γ
+a3b 
+= 2Γ
+a
+4
+b 
+= −2Γ
+ab
+4 
+, (A.7b)
+ζ
+a 
+= Γ
+a
+3
+3 
+= − 
+1
+2 
+Γ
+a43 
+= Γ
+a4
+4 
+, (A.7c)
+ζ
+a 
+= Γ
+a
+4
+4 
+= − 
+1
+2 
+Γ
+a34 
+= −Γ
+a3
+3 
+, (A.7d)
+ξ
+a 
+= Γ
+4
+3
+a 
+= −Γ
+4a
+3 
+= 
+1
+2 
+Γ
+4a4 
+= − 
+1
+2 
+Γ
+44a 
+, (A.7e)
+ξ
+a 
+= Γ
+3
+4
+a 
+= −Γ
+3a
+4 
+= 
+1
+2 
+Γ
+3a3 
+= − 
+1
+2 
+Γ
+33a 
+, (A.7f)
+η
+a 
+= Γ
+3
+3
+a 
+= − 
+1
+2 
+Γ
+34a 
+= 
+1
+2 
+Γ
+3a4 
+= −Γ
+3a
+3 
+, (A.7g)
+η
+a 
+= Γ
+4
+4
+a 
+= − 
+1
+2 
+Γ
+43a 
+= 
+1
+2 
+Γ
+4a3 
+= −Γ
+4a
+4 
+, (A.7h)
+2ω = Γ
+4
+3
+3 
+= − 
+1
+2 
+Γ
+443 
+= Γ
+44
+4 
+, (A.7i)
+2ω 
+= Γ
+3
+4
+4 
+= − 
+1
+2 
+Γ
+334 
+= Γ
+33
+3 
+, (A.7j)
+2υ = Γ
+3
+3
+3 
+= − 
+1
+2 
+Γ
+343 
+= Γ
+34
+4 
+, (A.7k)
+2υ 
+= Γ
+4
+4
+4 
+= − 
+1
+2 
+Γ
+434 
+= Γ
+43
+3 
+. (A.7l)
+(
+2
+) We are grateful to Klainerman and Nicol`o for making their tex files available to us.
+
+62 A. A
+This leads to
+D
+a
+e
+b 
+= ∇/ 
+a
+e
+b 
++ 
+1
+2 
+χ
+ab
+e
+3 
++ 
+1
+2 
+χ
+ab
+e
+4 
+, (A.8a)
+D
+3
+e
+a 
+= ∇/ 
+3
+e
+a 
++ η
+a
+e
+3 
++ ξ
+a
+e
+4 
+, (A.8b)
+D
+4
+e
+a 
+= ∇/ 
+4
+e
+a 
++ η
+a
+e
+4 
++ ξ
+a
+e
+3 
+, (A.8c)
+D
+a
+e
+3 
+= χ
+a
+b
+e
+b 
++ ζ
+a
+e
+3 
+, (A.8d)
+D
+a
+e
+4 
+= χ
+a
+b
+e
+b 
++ ζ
+a
+e
+4 
+, (A.8e)
+D
+3
+e
+3 
+= 2ξ
+a
+e
+a 
++ 2υe
+3 
+, (A.8f)
+D
+4
+e
+4 
+= 2ξ
+a
+e
+a 
++ 2υ
+e
+4 
+, (A.8g)
+D
+4
+e
+3 
+= 2η
+b
+e
+b 
++ 2ωe
+3 
+, (A.8h)
+D
+3
+e
+4 
+= 2η
+b
+e
+b 
++ 2ω
+e
+4 
+. (A.8i)
+Here and elsewhere, ∇/ 
+a
+e
+b
+, ∇/ 
+3
+e
+a 
+and ∇/ 
+4
+e
+a 
+are defined as the orthogonal projection of
+the left-hand side of the corresponding equation to S. We stress that no simplifying
+assumptions have been made concerning the nature of the vector fields e
+a
+, except for the
+orthonormality relations (A.1).
+A.2. The double-null decomposition of Weyl-type tensors. Let d
+i
+jkl 
+be any tensor
+field with the symmetries of the Weyl tensor,
+d
+ijkl 
+= d
+klij 
+, d
+ijkl 
+= −d
+jikl 
+, g
+jk
+d
+ijkl 
+= 0 , d
+i[jkl] 
+= 0 ; (A.9)
+we decompose d
+i
+jkl 
+into its null components, relative to the null pair {e
+3
+, e
+4
+}, as follows:
+α
+(d)(X, Y ) = d(X, e
+3
+, Y, e
+3
+) , α(d)(X, Y ) = d(X, e
+4
+, Y, e
+4
+) , (A.10a)
+β
+(d)(X) = 
+1
+2 
+d(X, e
+3
+, e
+3
+, e
+4
+) , β(d)(X) = 
+1
+2 
+d(X, e
+4
+, e
+3
+, e
+4
+) , (A.10b)
+ρ(d) = 
+1
+4 
+d(e
+3
+, e
+4
+, e
+3
+, e
+4
+) , σ(d) := ρ(
+⋆
+g 
+d) = 
+1
+4
+⋆
+g 
+d(e
+3
+, e
+4
+, e
+3
+, e
+4
+) , (A.10c)
+where X, Y are arbitrary vector fields orthogonal to e
+3 
+and e
+4
+, while 
+⋆
+g 
+denotes the
+space-time Hodge dual with respect to the first two indices of d
+ijkl 
+:
+⋆
+g 
+d
+ijkl 
+= 
+1
+2 
+ǫ
+ij 
+mn
+d
+mnkl 
+. (A.11)
+The fields α and α 
+are symmetric and traceless. From Equation (A.10) one finds
+d
+a3b3 
+= α
+ab 
+, d
+a4b4 
+= α
+ab 
+, (A.12a)
+d
+a334 
+= 2β
+a 
+, d
+a434 
+= 2β
+a 
+, (A.12b)
+d
+3434 
+= 4ρ , d
+ab34 
+= 2σǫ
+ab 
+, (A.12c)
+d
+abc3 
+= ǫ
+ab 
+⋆
+β
+c 
+, d
+abc4 
+= −ǫ
+ab 
+⋆
+β
+c 
+, (A.12d)
+d
+a
+3b4 
+= −ρδ
+a
+b 
++ σǫ
+a
+b 
+, d
+abcd 
+= −ρǫ
+ab
+ǫ
+cd 
+, (A.12e)
+where
+ǫ
+12 
+= −ǫ
+21 
+= 1 , ǫ
+11 
+= ǫ
+22 
+= 0 . (A.13)
+Further, 
+⋆ 
+denotes the Hodge dual on S with respect to the metric induced by g on S:
+⋆
+β
+a 
+= ǫ
+a
+b
+β
+b 
+. (A.14)
+
+A.3. The double-null decomposition of the Bianchi equations 63
+A.3. The double-null decomposition of the Bianchi equations. Recall the second
+Bianchi identity for the Levi-Civita connection D,
+D
+i
+R
+jkℓm 
++ D
+j 
+R
+kiℓm 
++ D
+k
+R
+ijℓm 
+= 0 . (A.15)
+Contracting i with m one obtains
+D
+i
+R
+jkℓ 
+i 
++ D
+j 
+R
+kℓ 
+− D
+k
+R
+jℓ 
+= 0 . (A.16)
+Inserting into this equation the expression for the Riemann tensor in terms of the Weyl
+and Ricci tensors,
+R
+jkℓ
+i
+[g] = W
+jkℓ 
+i 
++ 2
+(
+g
+ℓ[j 
+L
+k]
+i 
+− δ
+i
+[j 
+L
+k]ℓ
+)
+, (A.17)
+where
+L
+ij 
+:= 
+1
+2 
+R
+ij 
+− 
+1
+12 
+Rg
+ij 
+, (A.18)
+we obtain
+D
+i
+W 
+i
+jkℓ 
+= J
+jkℓ 
+, (A.19)
+where
+J
+jkl 
+= D
+[j 
+R
+k]ℓ 
+− 
+1
+6 
+g
+ℓ[k
+D
+j]
+R . (A.20)
+Here, and elsewhere, square brackets around a set of ℓ indices denote antisymmetrization
+with a multiplicative factor 1/ℓ!.
+Recall that the dual 
+⋆
+g 
+W 
+i
+jkℓ 
+of W 
+i
+jkℓ 
+is defined as
+⋆
+g 
+W
+ijkℓ 
+:= 
+1
+2 
+ǫ
+ijmn
+W 
+mn
+kℓ 
+.
+The well-known identity
+ǫ
+ijmn
+W 
+mn
+kℓ 
+= ǫ
+kℓmn
+W 
+mn
+ij 
+,
+together with (A.19) leads to
+D
+i
+⋆
+g 
+W 
+i
+jkℓ 
+= 
+⋆
+g 
+J
+jkℓ 
+, (A.21)
+where
+⋆
+g 
+J
+jmn 
+:= 
+1
+2 
+ǫ
+mn
+kℓ
+J
+jkℓ 
+= 
+1
+2 
+ǫ
+mn
+kℓ
+(
+D
+[j 
+R
+k]ℓ 
+− 
+1
+6 
+g
+ℓ[k
+D
+j]
+R
+) 
+. (A.22)
+Equations (A.19) and (A.21) are often referred to as the Bianchi equations.
+We use, as in Section A.2, the symbol d
+ijkl 
+for the Weyl tensor W
+ijkl 
+. In vacuum
+(A.19) becomes
+D
+i
+(g
+im
+d
+mjkl 
+) = g
+im
+D
+i
+d
+mjkl 
+= 0 . (A.23)
+Equation (A.23) with k = 3 and k = 4 gives
+D
+3
+d
+43kl 
+= 2h
+ab
+D
+a
+d
+b3kl 
+− 2J
+3kl 
+, (A.24a)
+D
+4
+d
+34kl 
+= 2h
+ab
+D
+a
+d
+b4kl 
+− 2J
+4kl 
+, (A.24b)
+which will give equations for β, β
+, σ and ρ; we use the symbol h to denote the metric
+induced on S by g: for all X, Y ∈ T M ,
+h(X, Y ) = g(X, Y ) + 
+1
+2 
+g(e
+3
+, X)g(e
+4
+, Y ) + 
+1
+2 
+g(e
+4
+, X)g(e
+3
+, Y ) . (A.25)
+
+64 A. A
+The equations for α
+ab 
+and α
+ab 
+can be obtained from
+D
+i
+d
+i
+ab4 
+= J
+ab4 
+. (A.26)
+For any tensor field T
+ab 
+we denote by 
+T
+ab 
+the symmetric traceless part of T
+ab
+, and by trT
+its trace. As already pointed out, we set
+∇/ 
+3
+β
+a 
+:= e
+3
+(β
+a
+) − Γ
+3
+b
+a
+β
+b 
+, (A.27)
+∇/ 
+3
+α
+ab 
+:= e
+3
+(α
+ab
+) − Γ
+3
+c
+a
+α
+cb 
+− Γ
+3
+c
+b
+α
+ac 
+. (A.28)
+Following Christodoulou and Klainerman [8], we use the notation η
+⊗
+s 
+β for twice the
+trace-free symmetric tensor product of vectors,
+(X
+⊗
+s 
+Y )
+ab 
+= X
+a
+Y 
+b 
++ X
+b
+Y 
+a 
+− g
+ab
+X
+c
+Y 
+c 
+, (A.29)
+similarly for covectors. We let ∇/ be the orthogonal projection on S of the relevant co-
+variant derivatives in directions tangent to S, e.g.
+∇/ 
+a
+e
+b 
+= Γ
+a
+c
+b
+e
+c 
+. (A.30)
+Tedious but otherwise straightforward, calculations allow one to obtain the equations
+satisfied by the tensor field d, listed out as Equation (A.34) below. A useful symmetry
+principle, which allows to reduce the number of calculations by half, is to note that under
+the interchange of e
+3 
+with e
+4 
+the underlined rotation coefficients (A.7) are exchanged
+with the non-underlined ones. On the other hand, the null components of the tensor d
+transform as follows:
+α ↔ α 
+, ρ ↔ ρ ,
+β ↔ −β 
+, σ ↔ −σ . (A.31)
+A convenient identity in the relevant manipulations is
+∇/ 
+c
+ǫ
+ab 
+= −2f
+c
+ǫ
+ab 
+= −(ζ
+c 
++ ζ
+c
+)ǫ
+ab 
+, (A.32)
+as well as
+∇/ 
+c
+ǫ
+a
+b 
+= 0 . (A.33)
+The dynamical equations obtained by the doubly-null decomposition of Equation
+
+A.3. The double-null decomposition of the Bianchi equations 65
+(A.19) read(
+3
+)
+∇/ 
+4
+α 
+= − 
+1
+2 
+trχα 
+− ∇/ ⊗
+s 
+β + (2ω − 2υ)α
+−3(χρ − 
+⋆
+χσ) − (4η − ζ)⊗
+s 
+β + 2J(·, ·, e
+3
+) , (A.34a)
+∇/ 
+3
+β 
+= −2trχβ − div/ α + 2υβ − α · (η − 2ζ) + 3(−ξρ + 
+⋆
+ξσ)
+−J(e
+3
+, ·, e
+3
+) , (A.34b)
+∇/ 
+4
+β = −trχβ − ∇/ ρ + 
+⋆
+∇/ σ + 2χ · β + 2ωβ + 3(−ηρ + 
+⋆
+ησ)
++(ζ + ζ
+)ρ − (
+⋆
+ζ + 
+⋆
+ζ)σ − ξ · α + J(e
+4
+, e
+3
+, ·) , (A.34c)
+̂
+D
+3
+ρ = − 
+3
+2 
+trχ
+ρ − div/ β − 
+1
+2 
+χ · α + (2ζ + ζ − 2η) · β
++2ξ · β + 4(υ + ω)ρ + 
+1
+2 
+J
+334 
+, (A.34d)
+̂
+D
+4
+ρ = − 
+3
+2 
+trχρ + div/ β − 
+1
+2 
+χ · α − (2ζ + ζ − 2η) · β
+−2ξ · β + 4(υ + ω)ρ + 
+1
+2 
+J
+443 
+, (A.34e)
+̂
+D
+3
+σ = − 
+3
+2 
+trχ
+σ − div/ 
+⋆
+β + 2(ω + υ)σ − 
+1
+2
+t
+χ · 
+⋆
+α 
+− 2ξ · 
+⋆
+β
++(ζ + 2ζ − 2η) · 
+⋆
+β − 
+1
+2 
+a(J(e
+3
+, ·, ·)) , (A.34f)
+̂
+D
+4
+σ = − 
+3
+2 
+trχσ − div/ 
+⋆
+β + 2(ω + υ
+)σ + 
+1
+2
+t
+χ 
+· 
+⋆
+α − 2ξ · 
+⋆
+β
++(ζ + 2ζ − 2η) · 
+⋆
+β − 
+1
+2 
+ǫ
+ab
+J
+4ab 
+, (A.34g)
+∇/ 
+3
+β = −trχ
+β + ∇/ ρ + 
+⋆
+∇/ σ + 2χ · β + 2ωβ + 3(ηρ + 
+⋆
+ησ)
+−(ζ + ζ
+)ρ − (
+⋆
+ζ + 
+⋆
+ζ)σ + ξ · α − J(e
+3
+, e
+4
+, ·) , (A.34h)
+∇/ 
+4
+β = −2trχβ + div/ α + 2υ
+β + α · (η − 2ζ) + 3(ξρ + 
+⋆
+ξσ)
+−J(e
+4
+, ·, e
+4
+) , (A.34i)
+∇/ 
+3
+α = − 
+1
+2 
+trχ
+α + ∇/ ⊗
+s 
+β + (2ω − 2υ)α
+−3(
+χρ + 
+⋆
+χσ) + (4η − ζ)⊗
+s 
+β + 2J(·, ·, e
+4
+) . (A.34j)
+For the convenience of the reader we give a summary of notations used: The operators
+∇/ 
+4 
+and ∇/ 
+3 
+are defined as the orthogonal projections on S of the D-covariant derivatives
+along the null directions e
+3 
+and e
+4
+, e.g.:
+∇/ 
+3
+e
+a 
+= Γ
+3
+b
+a
+e
+b 
+, ∇/ 
+4
+e
+a 
+= Γ
+4
+b
+a
+e
+b 
+.
+In particular
+∇/ 
+3
+ρ =
+̂
+ D
+3
+ρ = e
+3
+(ρ) , ∇/ 
+3
+σ =
+̂
+ D
+3
+σ = e
+3
+(σ) ,
+(
+3
+) Equations (A.34) are essentially a subset of the Newman-Penrose equations written out in
+a tensor formalism. The equations in [8] or in [31] can be obtained from (A.34) by specialisation,
+and straightforward changes of notation. We have corrected some inessential misprints in the
+equations in [31].
+
+66 A. A
+etc., with ∇/ 
+3
+β and ∇/ 
+3
+α
+ab 
+written out explicitly in Equation (A.27) and Equation (A.28).
+Next, the ∇/ 
+a
+’s are differential operators in directions tangent to S defined as the or-
+thogonal projection on S of the relevant covariant derivatives in directions tangent to S,
+cf. Equation (A.30). We use the symbol div/ to denote the “S-divergence” operator: if
+X = X
+a
+e
+a 
+and Y = Y 
+ab
+e
+a 
+⊗ e
+b 
+then
+div/ X = ∇/ 
+a
+X
+a 
+, div/ Y = (∇/ 
+a
+Y 
+ab
+)e
+b 
+.
+We have also set
+t
+χ
+ab 
+= χ
+ba 
+.
+Next, a bar over a valence-two tensor denotes its symmetric traceless part, e.g.
+χ
+ab 
+= 
+1
+2
+{
+χ
+ab 
++ χ
+ba 
+− g
+cd
+χ
+cd
+g
+ab
+} 
+,
+while, for any two-index tensor χ
+ab
+,
+a(χ) = ε
+ab
+χ
+ab 
+.
+To avoid ambiguities, we emphasize that in Equations (A.34) the free slot in J, whenever
+occurring, refers to vectors in S, in particular
+a(J(e
+4
+, ·, ·)) := ǫ
+ab
+J
+4ab 
+, a(J(e
+3
+, ·, ·)) := ǫ
+ab
+J
+3ab 
+.
+Finally the symbol 
+⊗
+s 
+has been defined in Equation (A.29).
+A.4. Bianchi equations and symmetric hyperbolic systems. Let us pass now to a
+specific null reformulation of the equations at hand. Let α, β, etc, be the null components
+of d, and for reasons which will become apparent below introduce
+˚
+β := β , 
+˚
+β 
+:= β , (A.35a)
+˚σ := σ , ˚ρ := ρ . (A.35b)
+
+A.4. Bianchi equations and symmetric hyperbolic systems 67
+A convenient doubly-null form of Equation (A.34) is obtained, in vacuum, by rewriting
+(A.34) using (A.35) as follows (
+4
+)
+∇/ 
+4
+α 
++ 
+1
+2 
+trχα 
+= −∇/ ⊗
+s 
+β + (2ω − 2υ)α − 3(χρ − 
+⋆
+χσ)
+−(4η 
+− ζ)⊗
+s 
+β + 2J(·, ·, e
+3
+) , (A.36a)
+∇/ 
+3
+β 
++ 2trχβ = −div/ α + 2υβ − α · (η − 2ζ) + 3(−ξρ + 
+⋆
+ξσ)
+−J(e
+3
+, ·, e
+3
+) , (A.36b)
+∇/ 
+4 
+˚
+β + trχ
+˚
+β = −∇/ ˚ρ + 
+⋆
+∇/ ˚σ + 2χ · β + 2ω 
+˚
+β + 3(−η˚ρ + 
+⋆
+η˚σ)
++(ζ + ζ
+)˚ρ − (
+⋆
+ζ + 
+⋆
+ζ)˚σ − ξ · α + J(e
+4
+, e
+3
+, ·) , (A.37a)
+D
+3
+˚σ + 
+3
+2 
+trχ
+˚σ = −div/ 
+⋆
+˚
+β 
++ 2(ω + υ)˚σ − 
+1
+2
+t
+χ · 
+⋆
+α 
+− 2ξ · 
+⋆
+β
++(ζ + 2ζ − 2η) · 
+⋆
+˚
+β 
+− 
+1
+2 
+a(J(e
+3
+, ·, ·)) , (A.37b)
+D
+3
+˚ρ + 
+3
+2 
+trχ
+˚ρ = −div/ 
+˚
+β − 
+1
+2 
+χ · α + (2ζ + ζ − 2η) · 
+˚
+β
++2ξ · β + 4(υ + ω)˚ρ + 
+1
+2 
+J
+334 
+, (A.37c)
+D
+4
+ρ + 
+3
+2 
+trχρ = div/ β − 
+1
+2 
+χ · α − (2ζ + ζ − 2η) · β
+−2ξ · β 
++ 4(υ + ω)ρ + 
+1
+2 
+J
+443 
+, (A.38a)
+D
+4
+σ + 
+3
+2 
+trχσ = −div/ 
+⋆
+β + 2(ω + υ
+)σ + 
+1
+2
+t
+χ 
+· 
+⋆
+α − 2ξ · 
+⋆
+β
++(ζ + 2ζ − 2η) · 
+⋆
+β − 
+1
+2 
+ǫ
+ab
+J
+4ab 
+, (A.38b)
+∇/ 
+3
+β + trχ
+β = ∇/ ρ + 
+⋆
+∇/ σ + 2χ · β + 2ωβ + 3(ηρ + 
+⋆
+ησ)
+−(ζ + ζ
+)ρ − (
+⋆
+ζ + 
+⋆
+ζ)σ + ξ · α − J(e
+3
+, e
+4
+, ·) , (A.38c)
+∇/ 
+4 
+˚
+β + 2trχ
+˚
+β = div/ α + 2υ
+˚
+β + α · (η 
+− 2ζ) + 3(ξρ + 
+⋆
+ξσ)
+−J(e
+4
+, ·, e
+4
+) , (A.39a)
+∇/ 
+3
+α + 
+1
+2 
+trχ
+α = ∇/ ⊗
+s 
+˚
+β + (2ω 
+− 2υ)α − 3(χρ + 
+⋆
+χσ)
++(4η − ζ
+)⊗
+s 
+β + 2J(·, ·, e
+4
+) . (A.39b)
+We have kept the source terms J for future reference; however, in vacuum, which is of
+interest here, we have J ≡ 0.
+Let us show that the principal part of each of the systems (A.36)-(A.39) is symmet-
+ric hyperbolic, and of the form required in our analysis, when the scalar products are
+appropriately chosen.
+1. The (α
+, β) equations (A.36): We have α
+12 
+= α
+21
+, α
+11 
+= −α
+22 
+hence the pair
+(α
+, β) can be parameterized by f = (α
+11
+, α
+12
+, β
+1
+, β
+2
+). Equation (A.36) can be
+(
+4
+) There is a certain amount of freedom which undifferentiated terms at the right should
+be decorated with “o”’s, which is irrelevant for our purposes in this work.
+
+68 BIBLIOGRAPHY
+rewritten as
+A
+μ
+∂
+μ
+f + Af = F , (A.40)
+with
+A
+μ
+∂
+μ 
+=
+
+
+
+
+e
+4 
+0 e
+1 
+−e
+2
+0 e
+4 
+e
+2 
+e
+1
+e
+1 
+e
+2 
+e
+3 
+0
+−e
+2 
+e
+1 
+0 e
+3
+
+
+
+ 
+, (A.41)
+which is obviously symmetric with respect to the scalar product
+〈f, f 〉 = α
+2
+11 
++ α
+2
+12 
++ β
+2
+1 
++ β
+2
+2 
+(A.42a)
+= 
+1
+2 
+h
+ac
+h
+bd
+α
+ab
+α
+cd 
++ h
+ab
+β
+a
+β
+b 
+. (A.42b)
+2. The (
+˚
+β
+, (˚σ, ˚ρ)) equations (A.37): The analysis of (A.37) is obtained by obvious
+renamings and permutations from that of (A.38), leading to a system with identical
+principal part.
+3. The ((ρ, σ), β) equations (A.38): We set f = ((ρ, σ), β) = (ρ, σ, β
+1
+, β
+2
+). Equa-
+tion (A.38) can be rewritten in the form (A.40) with
+A
+μ
+∂
+μ 
+=
+
+
+
+
+e
+4 
+0 −e
+1 
+−e
+2
+0 e
+4 
+−e
+2 
+e
+1
+−e
+1 
+−e
+2 
+e
+3 
+0
+−e
+2 
+e
+1 
+0 e
+3
+
+
+
+ 
+, (A.43)
+which is obviously symmetric with respect to the scalar product
+〈f, f 〉 = ρ
+2 
++ σ
+2 
++ β
+2
+1 
++ β
+2
+2
+= ρ
+2 
++ σ
+2 
++ h
+ab
+β
+a
+β
+b 
+.
+4. The (
+˚
+β, α) equations (A.39): The analysis of (A.39) is obtained by obvious
+renamings and permutations from that of (A.36), done above.
+Bibliography
+[1] A. Cabet, Local existence of a solution of a semi-linear wave equation in a neighbor-
+hood of initial characteristic hypersurfaces, Annales Fac. Sci. Toulouse, S´erie 6 XII
+(2003), 47–102. MR 2124075 (2005m:35185)
+[2] 
+, Local existence of a solution of a semilinear wave equation with gradient in
+a neighborhood of initial characteristic hypersurfaces of a Lorentzian manifold, Com-
+mun. Partial Diff. Eq. 33 (2008), no. 10-12, 2105–2156. MR 2475332 (2009k:58058)
+[3] G. Caciotta and F. Nicol`o, Global characteristic problem for Einstein vacuum equa-
+tions with small initial data. I. The initial data constraints, Jour. Hyp. Differ. Equ.
+2 (2005), 201–277, arXiv:gr-qc/0409028. MR MR2134959 (2006i:58042)
+[4] 
+, On a class of global characteristic problems for the Einstein vacuum equa-
+tions with small initial data, Jour. Math. Phys. 51 (2010), 102503 (21 pp.), arXiv:
+gr-qc/0608038.
+
+BIBLIOGRAPHY 69
+[5] F. Cagnac, Probl`eme de Cauchy sur les hypersurfaces caract´eristiques des ´equations
+d’Einstein du vide, C. R. Acad. Sci. Paris S´er. A-B 262 (1966), A1488–A1491. MR
+MR0198931 (33 #7081)
+[6] 
+, Probl`eme de Cauchy sur les hypersurfaces caract´eristiques des ´equations
+d’Einstein du vide, C. R. Acad. Sci. Paris S´er. A-B 262 (1966), A1356–A1359. MR
+MR0198930 (33 #7080)
+[7] Y. Choquet-Bruhat, P.T. Chru´sciel, and J.M. Mart´ın-Garc´ıa, The Cauchy problem
+on a characteristic cone for the Einstein equations in arbitrary dimensions, Ann. H.
+Poincar´e 12 (2011), 419–482, arXiv:1006.4467 [gr-qc]. MR 2785136
+[8] D. Christodoulou and S. Klainermann, On the global nonlinear stability of Minkowski
+space, Princeton University Press, Princeton, 1995.
+[9] D. Christodoulou and H. M¨uller zum Hagen, Probl`eme de valeur initiale car-
+act´eristique pour des syst`emes quasi lin´eaires du second ordre, C. R. Acad. Sci. Paris
+S´er. I Math. 293 (1981), 39–42. MR MR633558 (82i:35118)
+[10] P.T. Chru´sciel, The existence theorem for the Cauchy problem on the light-cone for
+the vacuum Einstein equations, Forum of Mathematics, Sigma 2 (2014), e10 (50 pp.),
+arXiv:1209.1971 [gr-qc].
+[11] P.T. Chru´sciel and O. Lengard, Solutions of Einstein equations polyhomogeneous at
+Scri, in preparation.
+[12] P.T. Chru´sciel and T.-T. Paetz, The many ways of the characteristic Cauchy prob-
+lem, Class. Quantum Grav. 29 (2012), 145006, 27 pp., arXiv:1203.4534 [gr-qc]. MR
+2949552
+[13] 
+, Solutions of the vacuum Einstein equations with initial data on past null
+infinity , Class. Quantum Grav. 30 (2013), 235037, arXiv:1307.0321 [gr-qc].
+[14] , Light-cone initial data and smoothness of Scri. I. Formalism and results,
+Ann. H. Poincar´e (2014), in press, arXiv:1403.3558 [gr-qc].
+[15] T. Damour and B. Schmidt, Reliability of perturbation theory in general relativity,
+Jour. Math. Phys. 31 (1990), 2441–2453. MR MR1072957 (91m:83007)
+[16] G. Dautcourt, Zum charakteristischen Anfangswertproblem der Einsteinschen Feld-
+gleichungen, Ann. Physik (7) 12 (1963), 302–324. MR MR0165949 (29 #3229)
+[17] M. Dossa, Probl`emes de Cauchy sur un cono¨ıde caract´eristique pour les ´equations
+d’Einstein (conformes) du vide et pour les ´equations de Yang-Mills-Higgs, Ann.
+H. Poincar´e 4 (2003), 385–411. MR MR1985778 (2004h:58041)
+[18] M. Dossa and S. Bah, Solutions de probl`emes de Cauchy semi-lin´eaires hyperboliques
+sur un cono¨ıde caract´eristique, C. R. Acad. Sci. Paris S´er. I Math. 333, 179–184.
+[19] M. Dossa and F. Touadera, Solutions globales de syst`emes hyperboliques non lin´eaires
+sur un cˆone caract´eristique, C. R. Math. Acad. Sci. Paris 341 (2005), 409–414. MR
+MR2168739 (2006d:35166)
+[20] M. Dossa and R. Tagne Wafo, Solutions with a uniform time of existence of a
+class of characteristic semi-linear wave equations near null infinity, arXiv:1307.6412
+[math.AP].
+[21] H. Friedrich, The asymptotic characteristic initial value problem for Einstein’s vac-
+uum field equations as an initial value problem for a first-order quasilinear sym-
+
+70 BIBLIOGRAPHY
+metric hyperbolic system, Proc. Roy. Soc. London Ser. A 378 (1981), 401–421. MR
+MR637872 (83a:83007)
+[22] 
+, On the regular and the asymptotic characteristic initial value problem for
+Einstein’s vacuum field equations, Proc. Roy. Soc. London Ser. A 375 (1981), 169–
+184. MR MR618984 (82k:83002)
+[23] 
+, On purely radiative space-times, Commun. Math. Phys. 103 (1986), 35–65.
+MR MR826857 (87e:83029)
+[24] , Einstein equations and conformal structure: Existence of anti-de-Sitter-type
+space-times, Jour. Geom. and Phys. 17 (1995), 125–184.
+[25] 
+, Gravitational fields near space-like and null infinity, Jour. Geom. Phys. 24
+(1998), 83–163.
+[26] 
+, Smoothness at null infinity and the structure of initial data, The Einstein
+Equations and the Large Scale Behavior of Gravitational Fields (P.T. Chru´sciel and
+H. Friedrich, eds.), Birkh¨auser, Basel, 2004, pp. 121–203, arXiv:gr–qc/0304003.
+[27] 
+, The Taylor expansion at past time-like infinity, Commun. Math. Phys. 324
+(2013), 263–300, arXiv:1306.5626 [gr-qc]. MR 3116325
+[28] S.A. Hayward, The general solution to the Einstein equations on a null surface,
+Classical Quantum Gravity 10 (1993), 773–778. MR MR1214441 (94e:83004)
+[29] D.E. Houpa Danga and M. Dossa, Probl`emes de Goursat pour des syst`emes semi-
+lin´eaires hyperboliques, C. R. Math. Acad. Sci. Paris 341 (2005), 15–20. MR 2153385
+(2006a:35189)
+[30] 
+, Solutions semi-globales de probl`emes de Goursat semi-lin´eaires hyper-
+boliques. I. Solutions semi-globales du syst`eme int´egral des formules de Kirchhoff
+associ´ees, IMHOTEP Jour. Afr. Math. Pures Appl. 7 (2007), 15–100. MR 2458292
+(2010j:35333)
+[31] S. Klainerman and F. Nicol`o, The evolution problem in general relativity, Progress
+in Mathematical Physics, vol. 25, Birkh¨auser, Boston, MA, 2003. MR 1 946 854
+[32] J. Li and Xi-P. Zhu, On the Local Extension of the Future Null Infinity, (2014),
+arXiv:1406.0048 [gr-qc].
+[33] J. Luk, On the local existence for the characteristic initial value problem in general
+relativity, Int. Math. Res. Not. IMRN (2012), 4625–4678. MR 2989616
+[34] T.-T. Paetz, Light-cone initial data and smoothness of Scri. II. Asymptotic expan-
+sions and construction of conformally smooth data sets, 55 (2014), arXiv:1403.3560
+[gr-qc].
+[35] 
+, Conformally covariant systems of wave equations and their equivalence to
+Einstein’s field equations, Ann. H. Poincar´e 16 (2015), 2059–2129, arXiv:1306.6204
+[gr-qc]. MR 3383323
+[36] R. Penrose, Null hypersurface initial data for classical fields of arbitrary spin and for
+general relativity, Gen. Rel. Grav. 12 (1980), 225–264. MR MR574333 (81d:83044)
+[37] A.D. Rendall, Reduction of the characteristic initial value problem to the Cauchy
+problem and its applications to the Einstein equations, Proc. Roy. Soc. London A
+427 (1990), 221–239. MR MR1032984 (91a:83004)
+[38] R.K. Sachs, On the characteristic initial value problem in gravitational theory, Jour.
+
+BIBLIOGRAPHY 71
+Math. Phys. 3 (1962), 908–914.
+[39] H. M¨uller zum Hagen and H.-J. Seifert, On characteristic initial-value and mixed
+problems, Gen. Rel. Grav. 8 (1977), 259–301. MR MR0606056 (58 #29307)

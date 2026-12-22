@@ -1,0 +1,101 @@
+      [residual eval (full) 1.79 s]
+    outer 0: |P(G) - G|/|G| = 9.90e-02
+        inner 0: |Real|/|d| = 4.71e-02
+        inner 1: |Real|/|d| = 2.54e-03
+        inner 2: |Real|/|d| = 1.41e-04
+        inner 3: |Real|/|d| = 5.07e-06
+        inner 4: |Real|/|d| = 1.36e-07
+        inner 10: |Real|/|d| = 9.56e-14
+      inner sweeps 18 [t = 4.60 s]
+      [residual eval (full) 6.11 s]
+    outer 1: |P(G) - G|/|G| = 6.64e-15
+        inner 0: |Real|/|d| = 7.34e-01
+        inner 1: |Real|/|d| = 4.65e-01
+        inner 2: |Real|/|d| = 1.30e-01
+        inner 3: |Real|/|d| = 9.16e-02
+        inner 4: |Real|/|d| = 3.74e-02
+        inner 10: |Real|/|d| = 4.35e-04
+        inner 20: |Real|/|d| = 2.87e-09
+        inner 30: |Real|/|d| = 1.83e-12
+      inner sweeps 32 [t = 11.75 s]
+      [residual eval (full) 13.30 s]
+    outer 2: |P(G) - G|/|G| = 1.87e-26
+        inner 0: |Real|/|d| = 1.08e+00
+        inner 1: |Real|/|d| = 6.74e-01
+        inner 2: |Real|/|d| = 1.62e-01
+        inner 3: |Real|/|d| = 3.67e-03
+        inner 4: |Real|/|d| = 3.87e-03
+        inner 10: |Real|/|d| = 7.36e-07
+        inner 20: |Real|/|d| = 5.56e-12
+      inner sweeps 28 [t = 18.11 s]
+      [residual eval (full) 19.77 s]
+    outer 3: |P(G) - G|/|G| = 3.13e-30
+cell (0,0): outer 4, inner sweeps 78, 19.8 s, last 3.1e-30
+      [residual eval (full) 1.44 s]
+    outer 0: |P(G) - G|/|G| = 6.74e-02
+        inner 0: |Real|/|d| = 5.34e-02
+        inner 1: |Real|/|d| = 5.94e-03
+        inner 2: |Real|/|d| = 3.17e-04
+        inner 3: |Real|/|d| = 1.06e-05
+        inner 4: |Real|/|d| = 2.65e-07
+        inner 10: |Real|/|d| = 6.27e-14
+      inner sweeps 17 [t = 4.69 s]
+      [residual eval (full) 6.22 s]
+    outer 1: |P(G) - G|/|G| = 1.34e-14
+        inner 0: |Real|/|d| = 7.63e-01
+        inner 1: |Real|/|d| = 1.39e+00
+        inner 2: |Real|/|d| = 9.81e-01
+        inner 3: |Real|/|d| = 5.81e-01
+        inner 4: |Real|/|d| = 2.39e-01
+        inner 10: |Real|/|d| = 7.10e-03
+        inner 20: |Real|/|d| = 1.32e-07
+        inner 30: |Real|/|d| = 7.64e-12
+      inner sweeps 34 [t = 11.72 s]
+      [residual eval (full) 13.14 s]
+    outer 2: |P(G) - G|/|G| = 8.83e-26
+        inner 0: |Real|/|d| = 9.88e-01
+        inner 1: |Real|/|d| = 1.84e+00
+        inner 2: |Real|/|d| = 2.09e-01
+        inner 3: |Real|/|d| = 3.54e-02
+        inner 4: |Real|/|d| = 6.29e-03
+        inner 10: |Real|/|d| = 4.37e-06
+        inner 20: |Real|/|d| = 1.18e-10
+        inner 30: |Real|/|d| = 1.25e-12
+      inner sweeps 31 [t = 18.58 s]
+      [residual eval (full) 20.31 s]
+    outer 3: |P(G) - G|/|G| = 4.56e-30
+cell (0,1): outer 4, inner sweeps 82, 20.3 s, last 4.6e-30
+      [residual eval (full) 1.50 s]
+    outer 0: |P(G) - G|/|G| = 7.51e-02
+        inner 0: |Real|/|d| = 5.62e-02
+        inner 1: |Real|/|d| = 6.18e-03
+        inner 2: |Real|/|d| = 3.24e-04
+        inner 3: |Real|/|d| = 1.07e-05
+        inner 4: |Real|/|d| = 2.62e-07
+        inner 10: |Real|/|d| = 1.07e-13
+      inner sweeps 18 [t = 4.56 s]
+      [residual eval (full) 5.83 s]
+    outer 1: |P(G) - G|/|G| = 1.08e-14
+        inner 0: |Real|/|d| = 8.00e-01
+        inner 1: |Real|/|d| = 9.24e-01
+        inner 2: |Real|/|d| = 8.27e-01
+        inner 3: |Real|/|d| = 4.97e-01
+        inner 4: |Real|/|d| = 2.35e-01
+        inner 10: |Real|/|d| = 7.95e-03
+        inner 20: |Real|/|d| = 1.52e-07
+        inner 30: |Real|/|d| = 8.86e-12
+      inner sweeps 35 [t = 10.79 s]
+      [residual eval (full) 12.12 s]
+    outer 2: |P(G) - G|/|G| = 2.26e-25
+        inner 0: |Real|/|d| = 1.01e+00
+        inner 1: |Real|/|d| = 1.08e+00
+        inner 2: |Real|/|d| = 5.54e-02
+        inner 3: |Real|/|d| = 1.58e-02
+        inner 4: |Real|/|d| = 2.07e-03
+        inner 10: |Real|/|d| = 1.15e-06
+        inner 20: |Real|/|d| = 1.15e-10
+        inner 30: |Real|/|d| = 2.39e-13
+      inner sweeps 32 [t = 17.14 s]
+      [residual eval (full) 18.62 s]
+    outer 3: |P(G) - G|/|G| = 6.63e-30
+cell (0,2): outer 4, inner sweeps 85, 18.6 s, last 6.6e-30

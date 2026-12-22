@@ -1,0 +1,762 @@
+{
+ "case": "2S",
+ "sub": 4,
+ "rates_sel": "t",
+ "n_points": 22621,
+ "n_nodes": 1450,
+ "geo_linear_features": 90,
+ "models": {
+  "lin/tau": {
+   "sup": 1.1761625828231055,
+   "sup_nodes": 0.999093807673024,
+   "sup_between": 1.1761625828231055,
+   "n_over1": 324,
+   "n_over1_between": 324,
+   "top": [
+    {
+     "u": -1.1148,
+     "v": 1.772,
+     "lam": 1.17616,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.7395,
+      1.8693
+     ],
+     "tau2_kinks_in_cell": [
+      1.7804
+     ]
+    },
+    {
+     "u": -1.1215,
+     "v": 2.4194,
+     "lam": 1.15128,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    },
+    {
+     "u": -1.1215,
+     "v": 2.4506,
+     "lam": 1.14458,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.8044,
+     "lam": 1.12971,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.7395,
+      1.8693
+     ],
+     "tau2_kinks_in_cell": [
+      1.7804
+     ]
+    },
+    {
+     "u": -1.1195,
+     "v": 2.4506,
+     "lam": 1.12724,
+     "node": false,
+     "on_u_node": true,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.7395,
+     "lam": 1.11689,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.7395,
+      1.8693
+     ],
+     "tau2_kinks_in_cell": [
+      1.7804
+     ]
+    }
+   ]
+  },
+  "lin/uv": {
+   "sup": 1.0990016436301746,
+   "sup_nodes": 0.999093807673024,
+   "sup_between": 1.0990016436301746,
+   "n_over1": 28,
+   "n_over1_between": 28,
+   "top": [
+    {
+     "u": -1.1148,
+     "v": 1.8693,
+     "lam": 1.099,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.9019,
+     "lam": 1.08664,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.9346,
+     "lam": 1.07542,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.9673,
+     "lam": 1.06534,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.8368,
+     "lam": 1.05993,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.7395,
+      1.8693
+     ],
+     "tau2_kinks_in_cell": [
+      1.7804
+     ]
+    },
+    {
+     "u": -1.1215,
+     "v": 2.513,
+     "lam": 1.05715,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      2.513,
+      2.6339
+     ],
+     "tau2_kinks_in_cell": [
+      2.5451
+     ]
+    }
+   ]
+  },
+  "geo/tau": {
+   "sup": 1.153325602864063,
+   "sup_nodes": 0.9990938076730239,
+   "sup_between": 1.153325602864063,
+   "n_over1": 227,
+   "n_over1_between": 227,
+   "top": [
+    {
+     "u": -1.1148,
+     "v": 1.772,
+     "lam": 1.15333,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.7395,
+      1.8693
+     ],
+     "tau2_kinks_in_cell": [
+      1.7804
+     ]
+    },
+    {
+     "u": -1.1215,
+     "v": 2.4194,
+     "lam": 1.14357,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    },
+    {
+     "u": -1.1215,
+     "v": 2.4506,
+     "lam": 1.13526,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    },
+    {
+     "u": -1.1195,
+     "v": 2.4506,
+     "lam": 1.11851,
+     "node": false,
+     "on_u_node": true,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.7395,
+     "lam": 1.11659,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.7395,
+      1.8693
+     ],
+     "tau2_kinks_in_cell": [
+      1.7804
+     ]
+    },
+    {
+     "u": -1.1215,
+     "v": 2.3882,
+     "lam": 1.11394,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    }
+   ]
+  },
+  "geo/uv": {
+   "sup": 1.0987438916829193,
+   "sup_nodes": 0.9990938076730239,
+   "sup_between": 1.0987438916829193,
+   "n_over1": 23,
+   "n_over1_between": 23,
+   "top": [
+    {
+     "u": -1.1148,
+     "v": 1.8693,
+     "lam": 1.09874,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.9019,
+     "lam": 1.08041,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.9346,
+     "lam": 1.06593,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.9673,
+     "lam": 1.05693,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1215,
+     "v": 2.513,
+     "lam": 1.05674,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      2.513,
+      2.6339
+     ],
+     "tau2_kinks_in_cell": [
+      2.5451
+     ]
+    },
+    {
+     "u": -1.1164,
+     "v": 1.8693,
+     "lam": 1.05522,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9112
+     ]
+    }
+   ]
+  },
+  "cubv/tau": {
+   "sup": 1.2074459763620935,
+   "sup_nodes": 0.999093807673024,
+   "sup_between": 1.2074459763620935,
+   "n_over1": 746,
+   "n_over1_between": 746,
+   "top": [
+    {
+     "u": -1.1148,
+     "v": 1.772,
+     "lam": 1.20745,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.7395,
+      1.8693
+     ],
+     "tau2_kinks_in_cell": [
+      1.7804
+     ]
+    },
+    {
+     "u": -1.1215,
+     "v": 2.4194,
+     "lam": 1.18111,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    },
+    {
+     "u": -1.1215,
+     "v": 2.4506,
+     "lam": 1.18038,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.8044,
+     "lam": 1.16448,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.7395,
+      1.8693
+     ],
+     "tau2_kinks_in_cell": [
+      1.7804
+     ]
+    },
+    {
+     "u": -1.1195,
+     "v": 2.4506,
+     "lam": 1.16198,
+     "node": false,
+     "on_u_node": true,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    },
+    {
+     "u": -3.1297,
+     "v": 2.1956,
+     "lam": 1.12237,
+     "node": false,
+     "on_u_node": true,
+     "v_cell": [
+      2.1307,
+      2.2605
+     ],
+     "tau2_kinks_in_cell": [
+      2.1918
+     ]
+    }
+   ]
+  },
+  "cubv/uv": {
+   "sup": 1.1229439442868212,
+   "sup_nodes": 0.999093807673024,
+   "sup_between": 1.1229439442868212,
+   "n_over1": 272,
+   "n_over1_between": 272,
+   "top": [
+    {
+     "u": -1.1148,
+     "v": 1.9346,
+     "lam": 1.12294,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.9019,
+     "lam": 1.11867,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.9673,
+     "lam": 1.10462,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.8693,
+     "lam": 1.099,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.8368,
+     "lam": 1.08127,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.7395,
+      1.8693
+     ],
+     "tau2_kinks_in_cell": [
+      1.7804
+     ]
+    },
+    {
+     "u": -1.1164,
+     "v": 1.9346,
+     "lam": 1.07969,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9112
+     ]
+    }
+   ]
+  },
+  "cub/tau": {
+   "sup": 1.2068522080321589,
+   "sup_nodes": 0.999093807673024,
+   "sup_between": 1.2068522080321589,
+   "n_over1": 701,
+   "n_over1_between": 701,
+   "top": [
+    {
+     "u": -1.1148,
+     "v": 1.772,
+     "lam": 1.20685,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.7395,
+      1.8693
+     ],
+     "tau2_kinks_in_cell": [
+      1.7804
+     ]
+    },
+    {
+     "u": -1.1215,
+     "v": 2.4194,
+     "lam": 1.18031,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    },
+    {
+     "u": -1.1215,
+     "v": 2.4506,
+     "lam": 1.17959,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.8044,
+     "lam": 1.16392,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.7395,
+      1.8693
+     ],
+     "tau2_kinks_in_cell": [
+      1.7804
+     ]
+    },
+    {
+     "u": -1.1195,
+     "v": 2.4506,
+     "lam": 1.16198,
+     "node": false,
+     "on_u_node": true,
+     "v_cell": [
+      2.3882,
+      2.513
+     ],
+     "tau2_kinks_in_cell": [
+      2.4242
+     ]
+    },
+    {
+     "u": -3.1297,
+     "v": 2.1956,
+     "lam": 1.12237,
+     "node": false,
+     "on_u_node": true,
+     "v_cell": [
+      2.1307,
+      2.2605
+     ],
+     "tau2_kinks_in_cell": [
+      2.1918
+     ]
+    }
+   ]
+  },
+  "cub/uv": {
+   "sup": 1.122462744897698,
+   "sup_nodes": 0.999093807673024,
+   "sup_between": 1.122462744897698,
+   "n_over1": 235,
+   "n_over1_between": 235,
+   "top": [
+    {
+     "u": -1.1148,
+     "v": 1.9346,
+     "lam": 1.12246,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.9019,
+     "lam": 1.11817,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.9673,
+     "lam": 1.10417,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.8693,
+     "lam": 1.09849,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9111
+     ]
+    },
+    {
+     "u": -1.1148,
+     "v": 1.8368,
+     "lam": 1.08076,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.7395,
+      1.8693
+     ],
+     "tau2_kinks_in_cell": [
+      1.7804
+     ]
+    },
+    {
+     "u": -1.1164,
+     "v": 1.9346,
+     "lam": 1.07908,
+     "node": false,
+     "on_u_node": false,
+     "v_cell": [
+      1.8693,
+      2.0
+     ],
+     "tau2_kinks_in_cell": [
+      1.9112
+     ]
+    }
+   ]
+  }
+ },
+ "dmin": {
+  "lin": 0.06169047874493417,
+  "geo": 0.06169047874493418,
+  "cubv": 0.06169047874493417,
+  "cub": 0.06169047874493416
+ },
+ "cpu_s": 57.106625443999995,
+ "VmHWM_MB": 453
+}

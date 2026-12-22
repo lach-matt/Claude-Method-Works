@@ -1,0 +1,3584 @@
+## At the prescribed wavelength 10 l5 {#ch:ten-l5}
+
+[[thm:main]] is a statement for small λ. This chapter treats the problem at the prescribed wavelength λ = 10 l5, at
+two seeds, with the envelope sin⁴(π(v − 1/2)/3) on [1/2, 7/2]. That envelope is C³ and not C⁴, so [[thm:main]] does
+not apply to it at any λ ([[rem:envelope-regularity]]); for the smooth envelope of [[def:lambda0-point]], whose
+parameters are those of the first seed below, the threshold λ0 that the proof of [[thm:main]] delivers lies below
+0.0024433 in the operator norm ([[prop:lambda0]]), and 10 l5 exceeds it by a factor above 409. At 10 l5 the wavelength
+is not small against the curvature length ([[prop:tl5-scales]]), and the problem is posed as a characteristic initial
+value problem in double-null gauge: the seed on an ingoing cone, the incoming wave on an outgoing one.
+
+The chapter proves the following. The problem has a solution where the solution is the seed and, for u* < u₀ (u* and u₀
+as in [[def:tl5-problem]] and [[lem:tl5-seed]] (a)), also on a strip 1/2 ≤ v ≤ s beyond it, whose width is not
+estimated; that solution is smooth beyond the seed and of class C³ ([[thm:ten-l5]]). Wherever a vacuum solution exists
+in the gauge with the seed's transverse derivative of R on the seed's cone, its leaves inside the seed's horizon
+generator are outer trapped, and its T²-invariant marginally outer trapped sections lie at or outside that generator
+and, under a condition on the generators through them, in an explicit band ([[prop:tl5-leaves]], [[cor:tl5-mots]]). On
+the data cone the outgoing constraint has exact solutions, and an explicit approximant satisfies it up to an explicit
+residual ([[sec:cone-approximant]]). Two explicit metrics of the class on a region beyond the seed have explicit
+residual bounds ([[sec:tl5-residuals]]). For smooth data the characteristic problem in the gauge has local existence,
+uniqueness and continuation ([[thm:tl5-cip]]); the data at 10 l5 are smooth on two stages, to each of which it applies
+([[cor:tl5-cip-staged]]), and a continuation lemma states what existence on a given region beyond the seed would further
+need ([[lem:tl5-continuation]]). No existence is proved beyond the strip, and [[rem:tl5-beyond]] says why. Numerical
+observations, which no proof uses, are kept as remarks.
+
+### The seeds and the scales {#sec:tl5-scales}
+
+**Definition {#def:tl5-seeds}** (The two seeds.) Fix l5 > 0 and the wavelength λ := 10 l5. The first seed is the
+five-dimensional Schwarzschild–Tangherlini metric of mass μ0 = 100 l5², the second that of mass μ0 = 1000 l5². Lengths
+are measured in units of the horizon radius r_h := √μ0, so that μ0 = 1 and f(r) := 1 − r⁻²; then l5 = 1/10 and λ = 1
+at the first seed, and l5 = 1000^(−1/2) and λ = 10^(−1/2) at the second. The envelope is env(v) := sin⁴(π(v − 1/2)/3)
+for 1/2 < v < 7/2 and env(v) := 0 otherwise, with amplitude A = 1. The first seed has the μ0 and l5 of
+[[def:lambda0-point]].
+
+**Proposition {#prop:tl5-scales}** (No separation of scales.) Let 𝒦 = 72 μ0²/r⁸ be the Kretschmann scalar of the seed
+([[prop:vaidya]] (b)) and L := 𝒦^(−1/4) its curvature length. At both seeds λ/L = 10 on x_K = 1, that is at
+r = r_q := (√72 μ0 l5²)^(1/4). At the horizon r = √μ0,
+
+    λ/L = 72^(1/4) ∈ (2.912, 2.913)  (first seed),      λ/L = (72/100)^(1/4) ∈ (0.9211, 0.9212)  (second seed).
+
+Against the areal radius, λ/r = 1 and λ/r = 10^(−1/2) ∈ (0.3162, 0.3163) at the horizon, and on x_K = 1
+
+    λ/r_q = 10^(1/2) 72^(−1/8) ∈ (1.852, 1.853)  (first seed),
+    λ/r_q = 10 · 72^(−1/8) 1000^(−1/4) ∈ (1.041, 1.042)  (second seed).
+
+*Proof.* On x_K = 1, l5² √𝒦 = 1 by the definition of x_K ([[ch:setting]]), so L = l5 and λ/L = 10. At r = √μ0,
+𝒦 = 72/μ0² and L = √μ0 · 72^(−1/4), so λ/L = 10 l5 · 72^(1/4)/√μ0; this is 72^(1/4) when √μ0 = 10 l5 and
+72^(1/4)/√10 = (72/100)^(1/4) when √μ0 = √1000 l5. Likewise λ/√μ0 = 10 l5/√μ0 is 1 and 10^(−1/2). On x_K = 1,
+r_q⁸ = 72 μ0² l5⁴, so (λ/r_q)⁸ = 10⁸ l5⁴/(72 μ0²), which is 10⁴/72 at the first seed and 10²/72 at the second. The
+bounds follow from 2.912⁴ < 72 < 2.913⁴, 0.9211⁴ < 0.72 < 0.9212⁴, 0.3162² < 0.1 < 0.3163², 1.852⁸ < 10⁴/72 < 1.853⁸
+and 1.041⁸ < 10²/72 < 1.042⁸. ∎
+
+So the expansion parameter of a high-frequency theorem, the wavelength over the curvature length, is 10 on x_K = 1 and
+of order one at the horizon. The statement of [[sec:main-statement]] that the waves are high-frequency on D_T once
+λ < l5/10 concerns the approximant, not the threshold λ0. Against the scale r on which the curvature varies the ratio
+is of order one as well; that is the parameter a construction from waves exact on a locally linear background, in the
+manner of [AB26, Section 3.1], would see, and there the wavelengths are chosen, while here λ is prescribed.
+
+**Remark {#rem:tl5-bondi-scheme}** (Numerical observation.) A numerical scheme in the Bondi chart, which evolves
+ingoing null slices from a timelike excision boundary inside x_K = 1 and whose premise is that the outgoing expansion of
+the round spheres has one zero on each column and that the boundary is outflow, was run at λ = 10 l5 at both seeds. The
+premise fails before the peak of the shell: a second zero holds over 0.04 in v from v = 1.50 at the first seed (1.496
+on a finer grid) and from v = 1.583 at the second (three grids agreeing to 0.0005), and the boundary ceases to be
+outflow within 0.1 after; deeper excisions, at r = 0.39 and 0.25 at the first seed and at r = 0.21 at the second, fail
+earlier. Up to the failure the growth factor of the radiation field, the exponential of the integral in v of the largest
+v-derivative of its two polarizations, is 1.9 and 2.1, and a finite-difference amplification of the data along one
+direction, a lower bound for the norm of the propagator, is 1.28 and 1.00; at λ = l5 at the first seed, where the scheme
+completes, they are 6.9 and 1.71, while the sup-norm Grönwall factor is 17, 2 × 10⁵ and 6 × 10³ in the three cases.
+These breakdown times were measured at one angular resolution; at its own time step the scheme is unstable in angle at
+the two finer angular resolutions tried, on the seed itself, before the wave arrives. No approximant on D_T comes from
+that scheme at 10 l5, and no proof uses these observations.
+
+### The data cone: an explicit approximant and exact data {#sec:cone-approximant}
+
+This section concerns the characteristic data on the outgoing cone u = −10 at the two seeds of [[def:tl5-seeds]], whose
+wavelength parameters are λ = 1 (the first seed) and λ = 1/√10 (the second seed). On this cone the Raychaudhuri
+constraint determines the areal radius R from the other data. We prove two things. First, an explicit approximant
+R_app, a tensor Chebyshev series with the coefficients of [[sec:cone-tables]], satisfies the constraint
+up to an explicit residual ([[prop:cone-residual]]). Second, the constraint has an exact solution on every generator,
+positive and within an explicit distance of the Tangherlini radius ([[prop:cone-exact]]); the approximant equals it
+for v ≤ 1/2, lies within 10⁻⁶ of it for 1/2 ≤ v ≤ 7/2, and departs from it at most linearly in r beyond
+([[cor:cone-compare]]).
+
+### The constraint on the data cone {#sec:cone-constraint}
+
+The metrics of the class are written in double-null gauge as
+
+    g = −4 e^(2W) du dv + G_x (dx − β du)² + R² ((1 + x)/2) e^(2P) dφ1² + R² ((1 − x)/2) e^(2Q) dφ2²,
+    G_x = R² e^(−2(P + Q))/(4(1 − x²)),
+
+with R > 0, P, Q, W and β functions of (u, v, x), and x ∈ [−1, 1]. The choice of G_x is the gauge: the leaves
+u = const, v = const carry the volume element (R³/4) dx dφ1 dφ2.
+
+**Lemma {#lem:cone-raychaudhuri}** (The outgoing constraint.) For every metric of the class, at every point
+with |x| < 1,
+
+    Ric_vv = −(3/R) (∂_v²R − 2 ∂_vW ∂_vR) − ((∂_vP)² + (∂_vQ)² + (∂_vP + ∂_vQ)²).          {#eq:cone-raychaudhuri}
+
+*Proof.* Write (y¹, y², y³) := (x, φ1, φ2), let γ be the diagonal matrix with entries γ₁₁ := G_x,
+γ₂₂ := R² ((1 + x)/2) e^(2P) and γ₃₃ := R² ((1 − x)/2) e^(2Q), and put β¹ := β and β² = β³ := 0, so that
+g = −4 e^(2W) du dv + γ_AB (dy^A − β^A du)(dy^B − β^B du), indices A, B, C running over 1, 2, 3. Then
+g_vv = g_vA = 0 and g_uv = −2 e^(2W). The inverse metric has g^(uu) = g^(uA) = 0, g^(uv) = −e^(−2W)/2 and
+g^(AB) = γ^(AB), and det g = −4 e^(4W) det γ, since in the coframe (du, dv, dy^A − β^A du), whose determinant
+against (du, dv, dy^A) is 1, the metric is block diagonal. For the Christoffel symbols of g, with indices μ, ν
+running over u, v, y¹, y², y³, this gives
+
+    Γ^μ_vv = g^(μu) ∂_v g_uv,  so  Γ^v_vv = 2 ∂_vW  and  Γ^u_vv = Γ^A_vv = 0;
+    Γ^u_vν = (1/2) g^(uv) ∂_ν g_vv = 0;      Γ^A_vB = (1/2) γ^(AC) ∂_vγ_CB =: χ^A_B;
+    Γ^μ_μv = ∂_v ln |det g|^(1/2) = 2 ∂_vW + (1/2) ∂_v ln det γ,
+
+where every other term of Γ^A_vB contains g^(Au) = 0 or a derivative of g_vv or of g_vC, which vanish. In
+Ric_vv = ∂_μΓ^μ_vv − ∂_vΓ^μ_vμ + Γ^μ_μν Γ^ν_vv − Γ^μ_vν Γ^ν_vμ, the last sum has no term with μ = u or ν = u, and
+Γ^A_vv = 0 reduces it to (Γ^v_vv)² + χ^A_B χ^B_A. So
+
+    Ric_vv = ∂_v(2∂_vW) − ∂_v(2∂_vW + (1/2) ∂_v ln det γ) + 2∂_vW (2∂_vW + (1/2) ∂_v ln det γ) − 4 (∂_vW)²
+             − χ^A_B χ^B_A
+           = −(1/2) ∂_v² ln det γ + ∂_vW ∂_v ln det γ − χ^A_B χ^B_A.
+
+In the gauge, det γ = R⁶/16, so ∂_v ln det γ = 6 ∂_vR/R and ∂_v² ln det γ = 6 ∂_v²R/R − 6 (∂_vR/R)². The matrix χ
+is diagonal with entries (1/2) ∂_v ln γ_AA, namely ρ − ∂_vP − ∂_vQ, ρ + ∂_vP and ρ + ∂_vQ, where ρ := ∂_vR/R; so
+χ^A_B χ^B_A = 3ρ² + (∂_vP)² + (∂_vQ)² + (∂_vP + ∂_vQ)². Substituting gives [[eq:cone-raychaudhuri]]. ∎
+
+The right side of [[eq:cone-raychaudhuri]] contains no shift and no derivative in x, and so is determined by the data
+(R, P, Q, W) on an outgoing cone u = const. For such data, given for x ∈ [−1, 1], Ric_vv[R] denotes the right side
+of [[eq:cone-raychaudhuri]], also at x = ±1.
+
+Put f(r) := 1 − r^(−2). Along the cone u = −10 the Tangherlini areal radius r ∈ [10, ∞) is a parameter on each
+generator, related to v by
+
+    v(r) = 2(r − 10) + ln(11(r − 1)/(9(r + 1))),        v′(r) = 2 + 2/(r² − 1) = 2/f(r),                {#eq:cone-v}
+
+so v(10) = 0 and dr/dv = f/2. Let r_s < r_e be the solutions of v(r_s) = 1/2 and v(r_e) = 7/2 (v is increasing);
+r_s = 10.2475603901…, r_e = 11.7350863591…. The data on the cone are W = (1/2) ln(f(r)/(2 f(10))) and
+
+    m = h(x) φ(r) cos θ(r),     n = h(x) φ(r) sin θ(r),     h(x) = (2/(1 + x²))^(1/2),
+    φ(r) = (λ/2) r^(−3/2) env(v(r)),     θ(r) = v(r)/λ,
+    P = (2(1 + x) m − (1 − x) n)/3,     Q = (2(1 − x) n − (1 + x) m)/3,                               {#eq:cone-data}
+
+where env(v) = sin⁴(π(v − 1/2)/3) for 1/2 < v < 7/2 and env(v) = 0 otherwise. The function env is C³, so φ is C³ in
+r, and φ = φ′ = 0 for r ∉ (r_s, r_e): there the data are those of Tangherlini. R is the unknown.
+
+This envelope, the one of the two seeds of [[def:tl5-seeds]], is C³ and not C⁴ at v = 1/2 and v = 7/2, so it is not an
+envelope of [[thm:main]], and nothing in this section uses [[thm:main]]. The constraint on a generator needs only
+φ ∈ C¹ with φ = φ′ = 0 outside (r_s, r_e). [[lem:cone-ellipse]] uses that on [r_s, r_e] env is the restriction of
+an entire function; the smooth envelope of [[lem:envelope-constant]] is not, since it has essential singularities at
+v = 1/2 and v = 7/2.
+
+**Lemma {#lem:cone-generator}** (The constraint on a generator.) Let A := (φ cos θ)′ and B := (φ sin θ)′, the prime
+denoting d/dr, and
+
+    w(r, x) := (4/(9(1 + x²))) H(r, x),      H := (1 + x)² A² − (1 − x²) A B + (1 − x)² B².                {#eq:cone-w}
+
+Then s := (∂_vP)² + (∂_vQ)² + (∂_vP + ∂_vQ)² = (3f²/4) w, w vanishes for r ∉ (r_s, r_e), and for R(·, x) of class C²
+in r and nonzero,
+
+    Ric_vv[R] = −(3f²/(4R)) (∂_r²R + w R).                                                               {#eq:cone-ricvv}
+
+*Proof.* Since dr/dv = f/2 and f′ = 2r^(−3), ∂_vR = (f/2) ∂_rR and ∂_v²R = (f/2)² ∂_r²R + (f/(2r³)) ∂_rR, while
+∂_vW = (f/2) f′/(2f) = 1/(2r³). Hence ∂_v²R − 2 ∂_vW ∂_vR = (f/2)² ∂_r²R. Next, ∂_r m = h A and ∂_r n = h B. With
+a := (1 + x) A and b := (1 − x) B,
+
+    ∂_vP = (f h/6)(2a − b),     ∂_vQ = (f h/6)(2b − a),     ∂_vP + ∂_vQ = (f h/6)(a + b),
+
+and (2a − b)² + (2b − a)² + (a + b)² = 6(a² − ab + b²). So s = (f² h²/6)(a² − ab + b²) = (f²/(3(1 + x²))) H =
+(3f²/4) w. Substituting both in [[eq:cone-raychaudhuri]] gives [[eq:cone-ricvv]]. Outside (r_s, r_e), φ = φ′ = 0, so
+A = B = 0 and w = 0. ∎
+
+So on each generator the constraint Ric_vv = 0 is the linear equation ∂_r²R = −w R, that is
+∂_r²R = −(4/(3f²)) R s.
+
+**Lemma {#lem:cone-w}** (The size of w.) On [r_s, r_e] × [−1, 1], A² + B² = φ′² + φ² θ′² and
+
+    0 ≤ w ≤ (8/9)(A² + B²) ≤ W̄,      s ≤ s̄,
+
+with W̄ = 1.99 × 10⁻³ and s̄ = 1.46 × 10⁻³ at the first seed, and W̄ = 8.55 × 10⁻⁴ and s̄ = 6.3 × 10⁻⁴ at the second.
+
+*Proof.* Expanding,
+
+    H = (1 + x²)(A² + B²) + A B (x² − 1) + 2(A² − B²) x.
+
+By the Cauchy–Schwarz inequality, |A B (x² − 1) + 2(A² − B²) x| ≤ (A²B² + (A² − B²)²)^(1/2) ((x² − 1)² + 4x²)^(1/2),
+and A²B² + (A² − B²)² ≤ 4A²B² + (A² − B²)² = (A² + B²)², (x² − 1)² + 4x² = (1 + x²)². Hence
+0 ≤ H ≤ 2(1 + x²)(A² + B²), which is the first claim. Next, A + iB = (φ e^(iθ))′ = (φ′ + iφθ′) e^(iθ), so
+A² + B² = φ′² + φ²θ′². Write σ := sin(π(v − 1/2)/3) and κ := cos(π(v − 1/2)/3), so env = σ⁴ and
+d env/dv = (4π/3) σ³ κ. With v′ = 2/f,
+
+    φ θ′ = r^(−3/2) σ⁴/f,      φ′ = λ r^(−3/2) σ³ ((4π/3) κ/f − 3σ/(4r)),
+    A² + B² = r^(−3) f^(−2) σ⁶ (σ² + λ² ((4π/3) κ − 3fσ/(4r))²).
+
+On [r_s, r_e] we have 0 ≤ σ ≤ 1, |κ| = (1 − σ²)^(1/2), 3f/(4r) ≤ 3/(4r_s) ≤ β := 0.0732, and r^(−3) f^(−2) =
+r/(r² − 1)² is decreasing, so r^(−3) f^(−2) ≤ r_s/(r_s² − 1)² ≤ 9.473 × 10⁻⁴. With y := σ² ∈ [0, 1] and a := 4π/3
+(a² = 16π²/9 = 17.5460…),
+
+    σ⁶ (σ² + λ² (aκ − 3fσ/(4r))²) ≤ g(y) := y⁴ + λ² y³ (a (1 − y)^(1/2) + β)².
+
+The function y³ (1 − y)^(1/2) has its maximum on [0, 1] at y = 6/7, equal to 216/(343 √7) ≤ 0.23803. At the first
+seed, g(y) = α y³ − γ y⁴ + 2aβ y³ (1 − y)^(1/2) with α := a² + β² and γ := a² − 1; the polynomial α y³ − γ y⁴ has
+its maximum on [0, ∞) at y = 3α/(4γ), equal to 27α⁴/(256γ³) ≤ 2.2097. So g ≤ 2.2097 + 2aβ (0.23803) ≤ 2.3557 and
+w ≤ (8/9)(9.473 × 10⁻⁴)(2.3557) ≤ 1.99 × 10⁻³. At the second seed, λ² = 1/10 and the polynomial part of g is
+(1 − a²/10) y⁴ + ((a² + β²)/10) y³, whose derivative y² (4(1 − a²/10) y + 3(a² + β²)/10) is positive on (0, 1]
+because 1 − a²/10 < 0 and 4(1 − a²/10) + 3(a² + β²)/10 ≥ 4 − a²/10 > 0. So the polynomial part is at most its value
+1 + β²/10 at y = 1, g ≤ 1 + β²/10 + (2aβ/10)(0.23803) ≤ 1.0152, and w ≤ (8/9)(9.473 × 10⁻⁴)(1.0152) ≤ 8.55 × 10⁻⁴.
+Finally s = (3f²/4) w ≤ (2f²/3)(A² + B²) = (2/3) r^(−3) σ⁶ (σ² + λ² (aκ − 3fσ/(4r))²) ≤ (2/3) r_s^(−3) g, with
+r_s^(−3) ≤ 9.294 × 10⁻⁴; this gives s̄. ∎
+
+### The approximant {#sec:cone-approximant-def}
+
+T_k denotes the Chebyshev polynomial of degree k, T_k(cos ψ) = cos(kψ).
+
+**Definition {#def:cone-approximant}** (The approximant.) Let N_r := 40 at the first seed and N_r := 64 at the
+second, c := (r_s + r_e)/2, ℓ := (r_e − r_s)/2 and t := (r − c)/ℓ, so that t ∈ [−1, 1] for r ∈ [r_s, r_e]. Let
+C_(ij), 0 ≤ i ≤ N_r, 0 ≤ j ≤ 28, be the decimal numbers of [[sec:cone-table-c1]] (first seed) and
+[[sec:cone-table-c2]] (second seed), and
+
+    S(r, x) := Σ_(i=0)^(N_r) Σ_(j=0)^(28) C_(ij) T_i(t) T_j(x),    a(x) := r_s − S(r_s, x),    b(x) := 1 − ∂_rS(r_s, x).
+
+The approximant is
+
+               ⎧ r                                                  for 10 ≤ r ≤ r_s,
+    R_app :=   ⎨ S(r, x) + a(x) + b(x)(r − r_s)                     for r_s ≤ r ≤ r_e,
+               ⎩ R_app(r_e, x) + (∂_rS(r_e, x) + b(x))(r − r_e)     for r ≥ r_e,             {#eq:cone-approximant}
+
+and g_app denotes the data (R_app, P, Q, W) on the cone.
+
+Since T_i(−1) = (−1)^i and T_i′(−1) = (−1)^(i−1) i², the corrections are a(x) = Σ_j a_j T_j(x) and
+b(x) = Σ_j b_j T_j(x) with
+
+    a_j = r_s δ_(j0) − Σ_i (−1)^i C_(ij),      b_j = δ_(j0) − ℓ^(−1) Σ_i (−1)^(i−1) i² C_(ij),
+
+δ_(j0) the Kronecker symbol. By construction R_app is C¹ in r: both formulas at r_s give the value r_s and the slope
+1, and the last line continues the middle one to first order at r_e. Moreover ∂_r²R_app = 0 for r ∉ [r_s, r_e] and
+∂_r²R_app = ∂_r²S = ℓ^(−2) ∂_t²S on (r_s, r_e). The approximant has 41 × 29 = 1,189 coefficients at the first seed and
+65 × 29 = 1,885 at the second.
+
+**Proposition {#prop:cone-residual}** (The residual of the approximant.) At each seed:
+
+(a) Ric_vv[g_app] = 0 on the cone outside 1/2 ≤ v ≤ 7/2.
+
+(b) For 1/2 ≤ v ≤ 7/2 and x ∈ [−1, 1] (one-sided at v = 1/2 and
+v = 7/2), |Ric_vv[g_app]| ≤ 4.97 × 10⁻⁵ at the first seed and |Ric_vv[g_app]| ≤ 2.28 × 10⁻⁵ at the second.
+
+(c) The jumps of ∂_r²R_app across v = 1/2 and across v = 7/2 are at most 3.6 × 10⁻⁸ at the first seed and at most
+8.5 × 10⁻⁸ at the second.
+
+The proof occupies the next section. It bounds the residual of the linear equation by its values at the nodes of a
+Chebyshev grid: in x it uses that the residual, multiplied by 1 + x², is a polynomial of degree 30; in r it uses that
+the polynomial part is reproduced exactly by interpolation and that the rest is holomorphic on an explicit ellipse.
+
+### Proof of the residual bound {#sec:cone-residual-proof}
+
+On [r_s, r_e] × [−1, 1] put
+
+    ℰ := ∂_r²R_app + w R_app,      G := (1 + x²) ℰ = (1 + x²) ℓ^(−2) ∂_t²S + F,      F := (4/9) H R_app,   {#eq:cone-g}
+
+with H as in [[eq:cone-w]]. By [[lem:cone-generator]], Ric_vv[g_app] = −(3f²/(4R_app)) ℰ wherever R_app ≠ 0.
+
+**Lemma {#lem:cone-structure}** (Structure of G.) (a) For each r ∈ [r_s, r_e], G(r, ·) is a polynomial of degree at
+most 30. (b) For each x ∈ [−1, 1], (1 + x²) ℓ^(−2) ∂_t²S is a polynomial in t of degree at most N_r − 2, and H and
+F are the restrictions to t ∈ [−1, 1] of functions holomorphic in t on the set {t : Re(c + ℓt) > 1}.
+
+*Proof.* (a) S is a polynomial of degree 28 in x, hence so are ∂_t²S, a, b and R_app(r, ·); H is a polynomial of
+degree 2 in x. (b) The first statement is clear. For the second, r ↦ v(r) extends holomorphically to Re r > 1 as
+2(r − 10) + ln(11/9) + Log(r − 1) − Log(r + 1), Log the principal branch; r^(−3/2) extends as the principal branch on
+Re r > 0; on [r_s, r_e], env is the restriction of the entire function sin⁴(π(v − 1/2)/3), cos θ and sin θ are
+entire functions of v, and S, a, b are polynomials. ∎
+
+**Lemma {#lem:cone-ellipse}** (F on a Bernstein ellipse.) For ϱ > 1 let E_ϱ be the closed region bounded by the
+ellipse with foci ±1 and semi-axes (ϱ + ϱ^(−1))/2 and (ϱ − ϱ^(−1))/2. Take ϱ = 2 at the first seed and ϱ = 3/2 at the
+second. Then for t ∈ E_ϱ and x ∈ [−1, 1], with r = c + ℓt, the holomorphic extension of F satisfies |F| ≤ M, where
+M = 192.3 at the first seed and M = 7.878 at the second.
+
+*Proof.* Let t ∈ E_ϱ and z := c + ℓt = p + iq. Then |q| ≤ η := ℓ(ϱ − ϱ^(−1))/2, |z − c| ≤ ℓ(ϱ + ϱ^(−1))/2 and
+p ≥ r_− := c − ℓ(ϱ + ϱ^(−1))/2. At the first seed η ≤ 0.5579, ℓ(ϱ + ϱ^(−1))/2 ≤ 0.9298 and r_− ≥ 10.061; at the second
+η ≤ 0.3100, ℓ(ϱ + ϱ^(−1))/2 ≤ 0.8058 and r_− ≥ 10.185. Put V := 2 + 2/(r_−² − 1) ≤ 2.021 (both seeds).
+
+(i) The phase. Im v(z) = 2q + arctan(q/(p − 1)) − arctan(q/(p + 1)), and since arctan has derivative at most
+1, |arctan(q/(p − 1)) − arctan(q/(p + 1))| ≤ |q| (1/(p − 1) − 1/(p + 1)) = 2|q|/(p² − 1). So |Im v(z)| ≤ η V =: η_v,
+with η_v ≤ 1.128 (first seed) and η_v ≤ 0.6266 (second). Also v′(z) = 2 + 2/(z² − 1) and |z² − 1| ≥ |z|² − 1 ≥
+r_−² − 1, so |v′(z)| ≤ V.
+
+(ii) The trigonometric factors. For complex ξ, |sin ξ| and |cos ξ| are at most cosh(Im ξ). With env and d env/dv
+extended as the entire functions sin⁴(π(v − 1/2)/3) and (4π/3) sin³(π(v − 1/2)/3) cos(π(v − 1/2)/3), this
+gives |env(v(z))| ≤ c₄ and |d env/dv (v(z))| ≤ (4π/3) c₄, where c₄ := cosh⁴(π η_v/3) ≤ 10.1 (first seed), ≤ 2.24
+(second); and |cos θ|, |sin θ| ≤ cosh(η_v/λ) ≤ 1.707 (first seed), ≤ 3.696 (second).
+
+(iii) A and B. Here φ = (λ/2) z^(−3/2) env(v(z)), φ′ = (λ/2)(−(3/2) z^(−5/2) env + z^(−3/2) (d env/dv) v′) and
+θ′ = v′/λ, with |z| ≥ p ≥ r_−. Since A = φ′ cos θ − φ θ′ sin θ and B = φ′ sin θ + φ θ′ cos θ, |A| and |B| are at
+most (|φ′| + |φ| |θ′|) cosh(η_v/λ) ≤ Ā, where
+
+    Ā := r_−^(−3/2) c₄ cosh(η_v/λ) ((λ/2)(3/(2r_−) + (4π/3) V) + V/2).
+
+At the first seed r_−^(−3/2) ≤ 0.03134, the last factor is at most 5.318 and Ā ≤ 2.874; at the second
+r_−^(−3/2) ≤ 0.03077, the last factor is at most 2.373 and Ā ≤ 0.6046.
+
+(iv) R_app. Each t ∈ E_ϱ is t = (ω + ω^(−1))/2 with 1 ≤ |ω| ≤ ϱ, and T_i(t) = (ω^i + ω^(−i))/2, so |T_i(t)| ≤ ϱ^i.
+Also |T_j(x)| ≤ 1 and |z − r_s| ≤ |z − c| + ℓ. So
+
+    |R_app| ≤ Σ_(i,j) |C_(ij)| ϱ^i + Σ_j |a_j| + Σ_j |b_j| (ℓ(ϱ + ϱ^(−1))/2 + ℓ) ≤ R̄,
+
+with R̄ = 13.089 at the first seed and R̄ = 12.122 at the second, by the sums of [[sec:cone-table-constants]].
+
+(v) Since (1 + x)² + (1 − x²) + (1 − x)² = 3 + x² ≤ 4, |H| ≤ 4Ā², and |F| ≤ (16/9) Ā² R̄. This is at most
+(16/9)(2.874)²(13.089) ≤ 192.3 at the first seed and (16/9)(0.6046)²(12.122) ≤ 7.878 at the second. ∎
+
+The nodes of the grid are
+
+    t_k := cos(kπ/n),  r_k := c + ℓ t_k  (0 ≤ k ≤ n),      x_l := cos(lπ/30)  (0 ≤ l ≤ 30),
+
+with n := 40 at the first seed and n := 64 at the second.
+
+**Lemma {#lem:cone-nodes}** (Values at the nodes.) For 0 ≤ k ≤ n and 0 ≤ l ≤ 30, |G(r_k, x_l)| ≤ ε_*, with
+ε_* = 1.5 × 10⁻⁸ at the first seed and ε_* = 7.4 × 10⁻⁸ at the second. More finely, |G(r_k, x_l)| ≤ ε_k for each k,
+where ε_k is the entry of row k of [[sec:cone-table-n1]] (first seed) or [[sec:cone-table-n2]] (second seed).
+
+*Proof.* Write G = G₁ + F with G₁ := (1 + x²) ℓ^(−2) ∂_t²S, as in [[eq:cone-g]]. At a node, T_i(t_k) = cos(ikπ/n)
+and T_j(x_l) = cos(jlπ/30); with ψ := kπ/n,
+
+    T_i″(cos ψ) = (i cos ψ sin(iψ) − i² sin ψ cos(iψ))/sin³ψ   (0 < k < n),      T_i″(±1) = (±1)^i i²(i² − 1)/3.
+
+By the definitions of a and b, R_app(r, x) = r + S(r, x) − S(r_s, x) − (r − r_s) ∂_rS(r_s, x) on [r_s, r_e], and
+r_k − r_s = ℓ(1 + t_k), ∂_rS = ℓ^(−1) ∂_tS, T_i′(−1) = (−1)^(i−1) i². So at the node (r_k, x_l)
+
+    G₁ = (1 + x_l²) ℓ^(−2) Σ_(i,j) C_(ij) T_i″(t_k) T_j(x_l),        F = (4/9) H(r_k, x_l) (r_k + D_k(x_l)),
+    D_k(x) := Σ_(i,j) C_(ij) (cos(ikπ/n) − (−1)^i + (−1)^i i² (1 + t_k)) T_j(x),
+
+where H(r_k, x_l) is given by [[eq:cone-data]] and [[eq:cone-w]] through values of sin, cos, ln and square roots at
+r_k. Each node value is thus a finite sum of products of the tabulated coefficients with cosines of rational
+multiples of π, together with one value of H. Arranged as Σ_j T_j(x_l) Σ_i (…), all node values take about
+2 × 10⁵ multiplications at the first seed and 4 × 10⁵ at the second. At the nodes, |G₁| and |F| are at most
+3.1 × 10⁻² at the first seed and 1.5 × 10⁻² at the second, and they cancel. At the end nodes k = 0 and k = n, that
+is r_k = r_e and r_k = r_s, φ = φ′ = 0, so H = F = 0 and G = G₁.
+
+*The data fix the node values to within 10⁻¹⁶.* The coefficients C_(ij) are exact decimals: they define S. Besides
+them and the angles, G₁ depends only on ℓ, and F only on r_k = c + ℓ t_k. The twenty-decimal values of c and ℓ in
+[[sec:cone-tables]] give ℓ to within 5 × 10⁻²¹, which changes G₁ by less than 10⁻²¹ (as |G₁| ≤ 3.1 × 10⁻² and
+ℓ > 0.74), and r_k to within 10⁻²⁰. For F, put Φ(r) := (4/9) H(r, x_l)(r + D_k(x_l)), so that F = Φ(r_k). By
+[[lem:cone-structure]] (b) and [[lem:cone-ellipse]] (iii) and (v), t ↦ H(c + ℓt, x_l) is holomorphic on a
+neighbourhood of E_ϱ and bounded on E_ϱ by 4Ā². Put δ_ϱ := (ϱ + ϱ^(−1))/2 − 1, which is 1/4 at the first seed and
+1/12 at the second. For real t within δ_ϱ/2 of [−1, 1], every point of the disc of radius δ_ϱ/2 about t lies within
+δ_ϱ of a point of [−1, 1], so the sum of its distances to ±1 is at most 2 + 2δ_ϱ = ϱ + ϱ^(−1); the disc therefore
+lies in E_ϱ, and Cauchy's estimate gives |∂_tH| ≤ 8Ā²/δ_ϱ. Since r_k + D_k(x_l) = R_app(r_k, x_l) has modulus at
+most R̄ ([[lem:cone-ellipse]] (iv)), |r + D_k(x_l)| ≤ R̄ + 1 for real r within ℓδ_ϱ/2 of r_k, and there
+
+    |Φ′(r)| ≤ (4/9)(ℓ^(−1) (8Ā²/δ_ϱ)(R̄ + 1) + 4Ā²) = (16/9) Ā² (2(R̄ + 1)/(ℓ δ_ϱ) + 1) ≤ 2.3 × 10³
+
+at both seeds, so the error in r_k changes F by less than 3 × 10⁻¹⁷.
+
+*The precision each bound needs.* If G₁ and F are known to within e at a node, G is known to within 2e, and |G|
+≤ ε follows as soon as the approximate value has modulus at most ε − 2e; this is the case whenever |G| + 4e ≤ ε.
+The largest |G| at the nodes is attained at the end nodes: it is below 1.4439 × 10⁻⁸ at the first seed (k = 0)
+and below 7.3612 × 10⁻⁸ at the second (k = 64), so its margins to ε_* exceed 5.6 × 10⁻¹⁰ and 3.8 × 10⁻¹⁰. At the
+interior nodes |G| ≤ 4.3 × 10⁻⁹ (first seed) and |G| ≤ 2.7 × 10⁻⁸ (second). So ε_* is confirmed at every node
+with e = 5 × 10⁻¹¹, and at the interior nodes already with e = 10⁻⁹. The entries ε_k are the row maxima of |G|
+rounded up to two significant digits. The smallest margin ε_k − max_l |G(r_k, x_l)| exceeds 1.3 × 10⁻¹⁴ at the
+first seed (k = 19) and 1.6 × 10⁻¹⁴ at the second (k = 32), so every ε_k is confirmed with e = 3 × 10⁻¹⁵, that
+is, with G₁ and F to about fourteen significant digits. The data allow this, by the previous paragraph. Two node
+values of each seed, one at an end node and one where G₁ and F are largest, are printed as checkpoints with the tables
+of [[sec:cone-table-n1]] and [[sec:cone-table-n2]]. ∎
+
+We use two results on polynomial interpolation in the Chebyshev points ξ_k := cos(kπ/n), 0 ≤ k ≤ n. For a
+continuous g on [−1, 1], I_n g denotes the polynomial of degree at most n that equals g at these n + 1 points;
+I_n g = g when g is a polynomial of degree at most n, and I_n is linear. In Lagrange form I_n g = Σ_k g(ξ_k) L_k,
+where L_k is the polynomial of degree n with L_k(ξ_k) = 1 and L_k(ξ_m) = 0 for m ≠ k, and the Lebesgue constant of
+the points is Λ_n := max_(x∈[−1, 1]) Σ_k |L_k(x)| [Tre19, (15.2)–(15.4), p. 108].
+So |I_n g| ≤ Λ_n max_k |g(ξ_k)| on [−1, 1].
+
+- (I1) [Tre19, Theorem 15.2, (15.8a), p. 109]: Λ_n ≤ (2/π) ln(n + 1) + 1.
+- (I2) [Tre19, Theorem 8.2, (8.3), p. 57]: if g is analytic in [−1, 1] and analytically continuable to the open
+  region bounded by the ellipse of [[lem:cone-ellipse]] with parameter ϱ > 1, where |g| ≤ M,
+  then |g − I_n g| ≤ 4M ϱ^(−n)/(ϱ − 1) on [−1, 1], for every n ≥ 0.
+
+In particular Λ_30 ≤ 3.19, Λ_40 ≤ 3.37 and Λ_64 ≤ 3.66.
+
+**Lemma {#lem:cone-residual-bound}** (The residual of the linear equation.) On [r_s, r_e] × [−1, 1],
+
+    |ℰ| ≤ |G| ≤ ℰ̄ := Λ_30 (Λ_n ε_* + 4M ϱ^(−n)/(ϱ − 1)),
+
+and ℰ̄ ≤ 1.7 × 10⁻⁷ at the first seed and ℰ̄ ≤ 8.7 × 10⁻⁷ at the second.
+
+*Proof.* The first inequality holds because 1 + x² ≥ 1. Fix r ∈ [r_s, r_e]. By [[lem:cone-structure]] (a), G(r, ·)
+is a polynomial of degree at most 30, so it equals its interpolant in the points x_l, and by the Lagrange form with
+n = 30, |G(r, x)| ≤ Λ_30 max_l |G(r, x_l)|. Now fix l and put g_l(t) := G(c + ℓt, x_l) for t ∈ [−1, 1]. By [[eq:cone-g]],
+g_l = P_l + F_l, where P_l := (1 + x_l²) ℓ^(−2) ∂_t²S(·, x_l) is a polynomial of degree at most N_r − 2 ≤ n and
+F_l(t) := F(c + ℓt, x_l). So I_n P_l = P_l and g_l − I_n g_l = F_l − I_n F_l. By [[lem:cone-structure]] (b) and
+[[lem:cone-ellipse]], F_l is holomorphic on a neighbourhood of E_ϱ (whose points have Re(c + ℓt) ≥ r_− > 1) and
+bounded on E_ϱ by M, so (I2) gives |F_l − I_n F_l| ≤ 4M ϱ^(−n)/(ϱ − 1). By the Lagrange form and
+[[lem:cone-nodes]], |I_n g_l| ≤ Λ_n max_k |g_l(t_k)| ≤ Λ_n ε_*. Hence |g_l| ≤ Λ_n ε_* + 4M ϱ^(−n)/(ϱ − 1) on
+[−1, 1], for every l, and the bound on G follows. At the first seed 4M ϱ^(−n)/(ϱ − 1) = 4(192.3) 2^(−40) ≤
+7.0 × 10⁻¹⁰ and ℰ̄ ≤ 3.19 (3.37 × 1.5 × 10⁻⁸ + 7.0 × 10⁻¹⁰) ≤ 1.7 × 10⁻⁷. At the second,
+8(7.878)(2/3)^64 ≤ 3.4 × 10⁻¹⁰ and ℰ̄ ≤ 3.19 (3.66 × 7.4 × 10⁻⁸ + 3.4 × 10⁻¹⁰) ≤ 8.7 × 10⁻⁷. ∎
+
+*Proof of [[prop:cone-residual]].* Let W̄ be as in [[lem:cone-w]] and R̄ as in [[lem:cone-ellipse]] (iv), which
+bounds R_app also for real t ∈ [−1, 1] ⊂ E_ϱ. On [r_s, r_e] × [−1, 1], ∂_r²R_app = ℰ − w R_app, so by
+[[lem:cone-residual-bound]] and [[lem:cone-w]]
+
+    |∂_r²R_app| ≤ K := ℰ̄ + W̄ R̄,      K ≤ 0.0261 (first seed),  K ≤ 0.0104 (second seed).
+
+Since R_app(r_s, x) = r_s and ∂_rR_app(r_s, x) = 1,
+
+    R_app(r, x) − r = ∫_(r_s)^r (r − q) ∂_r²R_app(q, x) dq ≥ −K (r − r_s)²/2,
+
+so R_app(r, x) ≥ r_s + (r − r_s)(1 − Kℓ) ≥ r_s on [r_s, r_e], as Kℓ ≤ 0.02. Also
+∂_rR_app(r_e, x) ≥ 1 − 2ℓK ≥ 0.96.
+
+(a) For 10 ≤ r < r_s, R_app = r, so ∂_r²R_app = 0, and w = 0 by [[lem:cone-generator]]. For r > r_e, ∂_r²R_app = 0
+and w = 0, and R_app ≥ R_app(r_e, x) ≥ r_s > 0 since R_app increases there. In both cases [[eq:cone-ricvv]] gives
+Ric_vv[g_app] = 0.
+
+(b) On [r_s, r_e], f² ≤ (1 − r_e^(−2))² and R_app ≥ r_s, so by [[eq:cone-ricvv]] and [[lem:cone-residual-bound]]
+
+    |Ric_vv[g_app]| ≤ (3 (1 − r_e^(−2))²/(4 r_s)) ℰ̄ ≤ 0.0722 ℰ̄.
+
+This is at most 0.0722 × 1.7 × 10⁻⁷ ≤ 1.3 × 10⁻⁸ ≤ 4.97 × 10⁻⁵ at the first seed, and at most
+0.0722 × 8.7 × 10⁻⁷ ≤ 6.3 × 10⁻⁸ ≤ 2.28 × 10⁻⁵ at the second.
+
+(c) For r < r_s and for r > r_e, ∂_r²R_app = 0. Since T_i″(±1) = (±1)^i i²(i² − 1)/3, the one-sided values at the
+ends are
+
+    ∂_r²R_app(r_s+, x) = Σ_j δ^s_j T_j(x),      ∂_r²R_app(r_e−, x) = Σ_j δ^e_j T_j(x),
+    δ^s_j := ℓ^(−2) Σ_i (−1)^i (i²(i² − 1)/3) C_(ij),      δ^e_j := ℓ^(−2) Σ_i (i²(i² − 1)/3) C_(ij).
+
+As |T_j| ≤ 1 on [−1, 1], the jumps are at most Σ_j |δ^s_j| and Σ_j |δ^e_j|. By [[sec:cone-table-jumps]] these are at
+most 2.56 × 10⁻⁸ and 2.72 × 10⁻⁸ at the first seed, and 6.85 × 10⁻⁸ and 7.29 × 10⁻⁸ at the second. ∎
+
+The proof gives more than the proposition states: |Ric_vv[g_app]| ≤ 1.3 × 10⁻⁸ at the first seed and
+≤ 6.3 × 10⁻⁸ at the second. The two terms on the right of [[eq:cone-raychaudhuri]] cancel in Ric_vv, and the second
+of them is −s. At x = −1, [[eq:cone-w]] gives H = 4B², w = (8/9) B² and s = (2/3) f² B². At the first seed and
+r = 10.73, [[eq:cone-v]] and [[eq:cone-data]] give v = 1.47373… and B = 3.9165 × 10⁻², so s = 1.0049 × 10⁻³; at the
+second seed and r = 10.98, v = 1.97801… and B = 2.7668 × 10⁻², so s = 5.019 × 10⁻⁴. With [[lem:cone-w]], sup s lies
+between 1.00 × 10⁻³ and 1.46 × 10⁻³ at the first seed and between 5.0 × 10⁻⁴ and 6.3 × 10⁻⁴ at the second. So the
+residual is below 1.3 × 10⁻⁵ (first seed) and 1.3 × 10⁻⁴ (second) times the largest size of the terms that cancel
+in it.
+
+### Exact data on the cone {#sec:cone-exact}
+
+**Proposition {#prop:cone-exact}** (Exact data.) Fix a seed and x ∈ [−1, 1]. There is exactly one function
+R(·, x) ∈ C²([10, ∞)) with R(r, x) = r for 10 ≤ r ≤ r_s and
+
+    ∂_r²R = −(4/(3f²)) R s      on [10, ∞).                                                                {#eq:cone-ode}
+
+With W̄ as in [[lem:cone-w]] it satisfies:
+
+(a) for r_s ≤ r ≤ r_e, 0 ≤ r − R(r, x) ≤ W̄ r (r − r_s)²/2 and 1 − W̄ (r² − r_s²)/2 ≤ ∂_rR(r, x) ≤ 1; so
+r − R ≤ 0.0259 and ∂_rR ≥ 0.967 at the first seed, and r − R ≤ 0.0112 and ∂_rR ≥ 0.986 at the second;
+
+(b) for r ≥ r_e, R(r, x) = R(r_e, x) + ∂_rR(r_e, x)(r − r_e), so 0 ≤ r − R(r, x) ≤ 0.0259 + 0.0326 (r − r_e) at the
+first seed and 0 ≤ r − R(r, x) ≤ 0.0112 + 0.0140 (r − r_e) at the second;
+
+(c) R > 0 on [10, ∞) × [−1, 1]; R and ∂_rR are continuous there, and R is C^∞ in x.
+
+The data (R, P, Q, W) therefore satisfy the Raychaudhuri constraint exactly: Ric_vv[R] = 0 on the whole cone, by
+[[eq:cone-ricvv]]. The constraint Ric_vx determines the shift on the cone; [[lem:tl5-cip-shift]] solves it.
+
+*Proof.* By [[lem:cone-generator]], [[eq:cone-ode]] is ∂_r²R = −w R, with w continuous on [10, ∞) × [−1, 1] and zero
+outside (r_s, r_e). On [10, r_s] the function R = r solves it. On [r_s, ∞) the linear equation ∂_r²R = −w R with
+R(r_s) = r_s and ∂_rR(r_s) = 1 has exactly one C² solution, and the two pieces join to a C² function because
+w(r_s, x) = 0. Any solution equal to r on [10, r_s] has these values at r_s, which gives uniqueness.
+
+For the bounds we compare with the solution r of ∂_r²R = 0. Let r₁ be the supremum of the r₁′ ∈ (r_s, r_e] with
+R > 0 on [r_s, r₁′]. On [r_s, r₁), ∂_r²R = −w R ≤ 0, so ∂_rR ≤ 1 and R ≤ r; hence 0 ≤ w R ≤ W̄ q at every
+q ∈ [r_s, r₁), and
+
+    ∂_rR(r) = 1 − ∫_(r_s)^r w R dq ≥ 1 − W̄ (r² − r_s²)/2,
+    r − R(r) = ∫_(r_s)^r (r − q) w R dq ∈ [0, W̄ r (r − r_s)²/2].
+
+So R(r) ≥ r (1 − W̄ (r − r_s)²/2) ≥ r (1 − 2ℓ² W̄) on [r_s, r₁), and 2ℓ² W̄ ≤ 0.0023. If r₁ < r_e, continuity would
+give R(r₁) > 0 and R > 0 beyond r₁, against the definition of r₁; so r₁ = r_e and the bounds hold on [r_s, r_e]. With
+r ≤ r_e, (r − r_s)²/2 ≤ 2ℓ² ≤ 1.1064 and (r_e² − r_s²)/2 ≤ 16.35, they give the numbers in (a). For r ≥ r_e, w = 0,
+so R is affine in r with slope ∂_rR(r_e, x), and by (a) 1 − ∂_rR(r_e, x) ≤ W̄ (r_e² − r_s²)/2, which is at most
+1.99 × 10⁻³ × 16.35 ≤ 0.0326 at the first seed and 8.55 × 10⁻⁴ × 16.35 ≤ 0.0140 at the second, while
+∂_rR(r_e, x) ≤ 1. Since r − R(r) = (r_e − R(r_e)) + (1 − ∂_rR(r_e))(r − r_e), this gives (b), and R > 0 there; on
+[10, r_s], R = r > 0.
+
+For the regularity, R(r, x) = r − ∫_(r_s)^r (r − q) w(q, x) R(q, x) dq on [r_s, r_e]. By [[eq:cone-w]], w is
+continuous on [r_s, r_e] × [−1, 1] and smooth in x, with every x-derivative continuous (it is a polynomial in x
+divided by 1 + x²). The Picard iterates of this integral equation and all their x-derivatives converge uniformly on
+[r_s, r_e] × [−1, 1]. Fix m; by induction on k, for all orders up to m at once, the x-derivatives of order at most m
+of the k-th increment are bounded by C_m D_m^k (r − r_s)^(2k)/(2k)! for constants C_m and D_m, because by the Leibniz
+rule the x-derivative of order j ≤ m of the next increment involves only the x-derivatives of w of order at most j
+and those of the k-th increment of order at most j. So R and ∂_rR are continuous and R is C^∞ in x on
+[r_s, r_e] × [−1, 1], and then on [10, ∞) × [−1, 1] by the explicit formulas on the other two intervals. ∎
+
+**Corollary {#cor:cone-compare}** (The approximant and the exact data.) With R as in [[prop:cone-exact]] and ℰ̄ as in
+[[lem:cone-residual-bound]], put Δ := 2ℓ² ℰ̄/(1 − 2ℓ² W̄). On [r_s, r_e] × [−1, 1]
+
+    |R_app − R| ≤ Δ,      |∂_r(R_app − R)| ≤ 2ℓ (ℰ̄ + W̄ Δ),
+
+that is, |R_app − R| ≤ 1.9 × 10⁻⁷ and |∂_r(R_app − R)| ≤ 2.6 × 10⁻⁷ at the first seed, and |R_app − R| ≤ 9.7 × 10⁻⁷
+and |∂_r(R_app − R)| ≤ 1.3 × 10⁻⁶ at the second. For r ≤ r_s, R_app = R; for r ≥ r_e both are affine in r,
+so |R_app − R| grows at most linearly, with these values and slopes at r_e.
+
+*Proof.* D := R_app − R satisfies D(r_s, x) = ∂_rD(r_s, x) = 0 and, on [r_s, r_e], ∂_r²D = (ℰ − w R_app) + w R =
+ℰ − w D. Let Δ₀ := max |D| over [r_s, r_e] × [−1, 1]. Then |D(r, x)| ≤ ∫_(r_s)^r (r − q)(ℰ̄ + W̄ Δ₀) dq ≤
+2ℓ²(ℰ̄ + W̄ Δ₀), so Δ₀ (1 − 2ℓ² W̄) ≤ 2ℓ² ℰ̄, that is Δ₀ ≤ Δ; and |∂_rD| ≤ ∫_(r_s)^r (ℰ̄ + W̄ Δ₀) dq ≤
+2ℓ(ℰ̄ + W̄ Δ). The numbers follow from [[lem:cone-w]], [[lem:cone-residual-bound]], 2ℓ² ≤ 1.1064 and 2ℓ ≤ 1.4876. ∎
+
+### The characteristic problem and the seed {#sec:tl5-problem}
+
+We call the form of the metrics of [[sec:cone-constraint]], in the coordinates (u, v, x, φ1, φ2), the gauge. The leaves
+are the three-dimensional orbits S_(u,v) := {u, v fixed}, which are spheres with the metric γ, the restriction of g,
+and ∂_v is null and orthogonal to them. The outgoing generators are the integral curves of ∂_v, and the outgoing
+expansion of S_(u,v) is θ_leaf := Σ_A g(∇_(e_A) ∂_v, e_A), the sum over a γ-orthonormal frame of the leaf.
+
+**Lemma {#lem:tl5-leaf-expansion}** (The expansion of a leaf.) For every metric of the class in the gauge,
+θ_leaf = 3 ∂_vR/R.
+
+*Proof.* For vector fields X, Y tangent to the leaves that commute with ∂_v, such as ∂_x, ∂_φ1 and ∂_φ2,
+g(∇_X ∂_v, Y) = g(∇_(∂_v) X, Y), and the compatibility of ∇ with g gives
+g(∇_(∂_v) X, Y) + g(∇_(∂_v) Y, X) = ∂_v g(X, Y). So θ_leaf = (1/2) γ^(AB) ∂_v γ_AB = ∂_v ln (det γ)^(1/2) in the
+coordinates (x, φ1, φ2), and det γ = R⁶/16 in the gauge, as in the proof of [[lem:cone-raychaudhuri]]; at x = ±1 the
+identity follows by continuity. ∎
+
+**Lemma {#lem:tl5-seed}** (The seed in the gauge.) Let F(R) := e^(2R) (R − 1)/(R + 1) for R > 0. For −10 ≤ u < 0 and
+v ≥ 0 let R(u, v) > 0 solve
+
+    F(R) = e^(v − 2u) (u + 1)/(u − 1)                                                       {#eq:tl5-seed-radius}
+
+where a solution exists, call that set of (u, v) D_seed, and put
+
+    e^(2W) := (R + 1)² u² e^(v − 2u − 2R)/(2 R² (u − 1)²),      P = Q := 0,      β := 0.             {#eq:tl5-seed-lapse}
+
+(a) F is an increasing bijection of (0, ∞) onto (−1, ∞), so R(u, v) is unique where it exists. For u ≤ −1 it exists
+for every v ≥ 0; for −1 < u < 0 it exists exactly when v < 2u + ln((1 − u)/(1 + u)). At v = 1/2 it exists exactly for
+u < u₀, where −0.7698 < u₀ < −0.7697. The set D_seed is connected.
+
+(b) R and W are real-analytic on D_seed, ∂_vR = f(R)/2 there, and e^(2W) = f(R)/(2 f(−u)) where u ≠ −1.
+
+(c) With these R, P, Q, W and β, the metric of the class in the gauge on D_seed × S³ is a vacuum metric: it is the seed,
+the five-dimensional Schwarzschild–Tangherlini metric of mass 1.
+
+(d) It induces on {v = 0} the values R = −u, P = Q = β = 0 and e^(2W) = 1/2, and on {u = −10, 0 ≤ v ≤ 1/2} the values
+of [[eq:cone-data]] with R = r, r the parameter of [[eq:cone-v]].
+
+*Proof.* (a) F′(R) = 2R² e^(2R)/(R + 1)² > 0, F(R) → −1 as R → 0 and F(R) → ∞ as R → ∞. For u ≤ −1 the right side
+of [[eq:tl5-seed-radius]] is nonnegative. For −1 < u < 0 it is −e^(v − 2u)(1 + u)/(1 − u), which exceeds −1 exactly
+when v < h(u) := 2u + ln((1 − u)/(1 + u)). On (−1, 0), h′(u) = 2 − 2/(1 − u²) < 0, h → ∞ as u → −1 and h(0) = 0, so
+h(u) > 1/2 exactly for u < u₀ with h(u₀) = 1/2; and h(−0.7698) > 0.50005 > 1/2 > 0.49980 > h(−0.7697). For each u the
+admissible v form an interval containing 0, since at v = 0 the right side equals F(−u) > −1; so D_seed is connected.
+
+(b) R is real-analytic by the analytic implicit function theorem, since F′ > 0, and then so is W, as u ≠ 1 and R > 0.
+Differentiating [[eq:tl5-seed-radius]] in v gives F′(R) ∂_vR = F(R), so ∂_vR = F(R)/F′(R) = (R² − 1)/(2R²) = f(R)/2.
+Where u ≠ −1, [[eq:tl5-seed-radius]] gives e^(v − 2u) = F(R)(u − 1)/(u + 1); substituting in [[eq:tl5-seed-lapse]],
+e^(2W) = (R + 1)(R − 1) u²/(2R² (u − 1)(u + 1)) = f(R)/(2 f(−u)).
+
+(c) Let r*(ρ) := ρ + (1/2) ln((ρ − 1)/(ρ + 1)) for ρ > 1, so that dr*/dρ = 1/f(ρ). Where u < −1, the right side of
+[[eq:tl5-seed-radius]] is positive, so R > 1, and taking logarithms the equation reads 2 r*(R) = v + 2 r*(−u). Put
+t := v/2 − r*(−u). Then dt = dv/2 + du/f(−u) and d(r*(R)) = dv/2 − du/f(−u), so by (b)
+
+    −f(R) dt² + dR²/f(R) = −f(R) (dt − d(r*(R)))(dt + d(r*(R))) = −2 f(R) du dv/f(−u) = −4 e^(2W) du dv.
+
+With P = Q = β = 0 the remaining part of the metric is R² (dx²/(4(1 − x²)) + ((1 + x)/2) dφ1² + ((1 − x)/2) dφ2²),
+which is R² times the round metric of S³ (with x = cos 2ϑ it is R² (dϑ² + cos²ϑ dφ1² + sin²ϑ dφ2²)). So on {u < −1}
+the metric is −f dt² + f⁻¹ dr² + r² γ_(S³) with r = R, which is [[eq:vr-form]] with μ = 1 in the coordinate
+t + r*(r), since −f (dt + dr/f)² + 2 (dt + dr/f) dr = −f dt² + dr²/f. By [[prop:vaidya]] (a) with μ′ = 0 it is
+vacuum there. The components of the metric in the coordinates (u, v, ϑ, φ1, φ2), 0 < ϑ < π/2, are real-analytic by (b),
+hence so are those of its Ricci tensor; they vanish on the open set {u < −1} of the connected set D_seed × (0, π/2), so
+they vanish identically, and the metric is vacuum on D_seed × S³ by continuity at the axes, where it is R² times the
+round metric in the angular directions and smooth. It is the seed on all of D_seed × S³, the horizon u = −1 and the
+region u > −1 included: differentiating [[eq:tl5-seed-radius]] in u gives F′(R) ∂_uR = −2u² e^(v − 2u)/(u − 1)², so
+∂_uR = −2e^(2W) by the formula for F′ in (a) and [[eq:tl5-seed-lapse]], and with ∂_vR = f(R)/2 from (b) this gives
+2 dv dR − f(R) dv² = −4e^(2W) du dv. For each v the admissible u form an interval: by (a) they are the u ∈ [−10, −1]
+and the u ∈ (−1, 0) with h(u) > v, and h is decreasing. As ∂_uR < 0, the map (u, v) ↦ (v, R) is therefore injective
+on D_seed, with Jacobian determinant −∂_uR > 0, so (v, R, ϑ, φ1, φ2) are coordinates on D_seed × S³ away from the
+axes, and in them the metric is [[eq:vr-form]] with μ = 1 and r = R. By continuity, (u, v, ω) ↦ (v, R(u, v), ω),
+ω ∈ S³, is then an isometry of D_seed × S³, the axes included, onto a region of the seed.
+
+(d) At v = 0, R = −u solves [[eq:tl5-seed-radius]], since F(−u) = e^(−2u)(u + 1)/(u − 1), and then
+[[eq:tl5-seed-lapse]] gives e^(2W) = (1 − u)² u²/(2u² (u − 1)²) = 1/2. At u = −10 the equation reads
+2R + ln((R − 1)/(R + 1)) = v + 20 + ln(9/11), that is v = v(R) with v(·) of [[eq:cone-v]], and (b) gives
+e^(2W) = f(R)/(2 f(10)), the W of [[eq:cone-data]]. For v ≤ 1/2, env(v) = 0, so the P and Q of [[eq:cone-data]]
+vanish, as for the seed. ∎
+
+**Definition {#def:tl5-problem}** (The characteristic problem at 10 l5.) Fix a seed and u* ∈ (−10, 0), and let
+C₀ := {v = 0, −10 ≤ u ≤ u*} and N := {u = −10, v ≥ 0}. The data on C₀ are those of the seed: R = −u, P = Q = β = 0 and
+e^(2W) = 1/2. The data on N are W, P and Q of [[eq:cone-data]], with r the parameter of [[eq:cone-v]], and the R of
+[[prop:cone-exact]]; on N ∩ {v ≤ 1/2} the shift is β = 0, and beyond it is the solution of the constraint Ric_vx = 0
+with β = ∂_vβ = 0 at v = 1/2, which exists, is unique, is smooth in x and of class C⁴ in v, and is smooth on
+N ∩ {1/2 ≤ v ≤ 7/2} and on N ∩ {v ≥ 7/2} ([[lem:tl5-cip-shift]] and the paragraph after it). A solution on a set
+D ⊂ {−10 ≤ u ≤ u*, v ≥ 0} × S³ is a T²-invariant vacuum metric of the class in the gauge on D, whose R, P, Q, W and β
+are C² functions of (u, v, x) on D and whose values on D ∩ C₀ and D ∩ N are the data.
+
+On N ∩ {v ≤ 1/2}, r ≤ r_s, so the R of [[prop:cone-exact]] is r and the data there are the seed's ([[lem:tl5-seed]]
+(d)).
+
+**Theorem {#thm:ten-l5}** (The prescribed wavelength 10 l5.) At either seed of [[def:tl5-seeds]]:
+
+(a) there is no separation of scales: on x_K = 1 the wavelength λ = 10 l5 is 10 times the curvature length, and at the
+horizon it is more than 2.91 times it at the first seed and more than 0.92 times it at the second;
+
+(b) the characteristic problem of [[def:tl5-problem]] has a solution where the solution is the seed: on
+D⁰ := ({−10 ≤ u ≤ u*, 0 ≤ v ≤ 1/2} ∩ D_seed) × S³, which is all of {−10 ≤ u ≤ u*, 0 ≤ v ≤ 1/2} × S³ when u* < u₀
+([[lem:tl5-seed]] (a)), the seed of [[lem:tl5-seed]] is a smooth vacuum metric of the class in the gauge that induces
+the data on D⁰ ∩ C₀ and on D⁰ ∩ N; and when u* < u₀ the problem also has a solution beyond the seed: for some
+s ∈ (1/2, 7/2] there is a solution on {−10 ≤ u ≤ u*, 0 ≤ v ≤ s} × S³ that is the seed for v ≤ 1/2 and smooth for
+v ≥ 1/2, of class C³, and no other solution there has smooth restrictions to {v ≤ 1/2} and to {v ≥ 1/2};
+
+(c) for every solution on a set D as in [[prop:tl5-leaves]] whose transverse derivative ∂_vR on C₀ is the seed's,
+every leaf with −1 < u < 0 is outer trapped where it meets D; every T²-invariant marginally outer trapped section of an
+ingoing cone contained in the interior of D has its innermost point at u ≤ −1; and every such section for which D
+contains the two generator segments named in [[cor:tl5-mots]] (c) lies in the band of [[cor:tl5-mots]] (c), between
+the infimum and the supremum of u over the zeros of the leaves' expansion on that cone in D.
+
+Existence beyond v = 1/2 is asserted only on the strip of (b), whose width s − 1/2 is not estimated:
+[[lem:tl5-continuation]] states what existence on a given region would need, and [[rem:tl5-beyond]] why the bounds
+proved in this chapter do not provide it.
+
+*Proof.* (a) is [[prop:tl5-scales]]. (b) D⁰ ⊂ D_seed × S³, so by [[lem:tl5-seed]] (b) and (c) the seed is a smooth
+vacuum metric of the class in the gauge on D⁰, and by [[lem:tl5-seed]] (d) and the sentence after [[def:tl5-problem]] it
+induces the data on D⁰ ∩ C₀ and D⁰ ∩ N. When u* < u₀, [[cor:tl5-cip-staged]] (a) and (F1) of [[thm:tl5-cip]] give
+s ∈ (1/2, 7/2] and a solution of the first stage on [−10, u*] × [1/2, s] × S³, and by [[cor:tl5-cip-staged]] (c) it
+continues the seed to a solution of class C³ on {−10 ≤ u ≤ u*, 0 ≤ v ≤ s} × S³, the only one there with smooth
+restrictions to {v ≤ 1/2} and to {v ≥ 1/2}. (c) is [[prop:tl5-leaves]] and [[cor:tl5-mots]] (b) and (c), since θ_S = 0
+on a marginally outer trapped section. ∎
+
+**Remark {#rem:tl5-runs}** (Numerical observation.) The characteristic problem was solved numerically in the gauge,
+with an expansion in the polar angle, at both seeds. At the second seed, with the angular and null grids refined
+together, the two coarser angular resolutions agree up to v ≈ 3.5 and the finest departs from them from v ≈ 3.25, at
+every angle; on a finer null grid the resolutions with 32 and 40 angular modes agree to 0.09 𝒦₀ up to v = 3.5 and to
+0.53 𝒦₀ up to v = 4.5, where 𝒦₀ = 72/R⁸, away from the cells that the run with 48 modes masks, and that run departs
+from v ≈ 3.25 as on the coarser grid: beyond v ≈ 3.25 the second seed's solution is not resolved in angle. At the first
+seed, a scheme that imposes the outgoing constraint along every generator, with its singular coupling at the axes
+regularised, converges at second order in the null step to v ≈ 1.8 at areal radius at least 0.9 and to v ≈ 2.0 at
+areal radius at least 1.2 (observed orders 2.00–2.03), and is resolved in angle there (the runs with 40 and 48 modes
+change the metric by at most 3.0 × 10⁻⁹ and 3.3 × 10⁻⁹); the scheme that does not impose it is consistent with
+second-order convergence to v ≈ 1.8 at areal radius at least 1. Beyond, with 32 modes the metric still converges in
+the null step while the unimposed constraint does not fall, so that limit is not vacuum; from v ≈ 1.9 at areal radius
+0.9–1.0 and from v ≈ 2.0 at 1.0–1.2 the violation grows with the angular resolution, and at 1.0–1.2 on [1.8, 2.0) the
+comparison in angular resolution does not decide. The linear scattering of the shell off the seed at 10 l5 was also
+solved numerically; no conclusion is drawn from it. No proof uses these observations.
+
+### The second zero {#sec:tl5-second-zero}
+
+The second zero of [[rem:tl5-bondi-scheme]] is a zero of the outgoing expansion of the round spheres of the Bondi
+chart. The results of this section concern the exact solution in the gauge wherever it exists; they are not existence
+results.
+
+**Proposition {#prop:tl5-leaves}** (The leaves inside the horizon generator.) Let g be a solution on a set D such that
+with each point (u, v, x) the set D contains the segment {(u, v′, x) : 0 ≤ v′ ≤ v}, and suppose ∂_vR = f(R)/2 on
+D ∩ C₀, as for the seed ([[lem:tl5-seed]] (b)). Then on D
+
+    e^(−2W) ∂_vR ≤ 1 − u⁻²,                                                                           {#eq:tl5-leaves}
+
+and every leaf S_(u,v) with −1 < u < 0 that meets D has θ_leaf < 0 at each of its points in D: it is outer trapped.
+
+*Proof.* At points with |x| < 1, [[eq:cone-raychaudhuri]] with Ric_vv = 0 gives
+∂_v²R − 2 ∂_vW ∂_vR = −(R/3) s with s := (∂_vP)² + (∂_vQ)² + (∂_vP + ∂_vQ)² ≥ 0, so
+
+    ∂_v(e^(−2W) ∂_vR) = e^(−2W) (∂_v²R − 2 ∂_vW ∂_vR) = −(R/3) e^(−2W) s ≤ 0,
+
+since R > 0; by continuity this holds also at x = ±1. So e^(−2W) ∂_vR does not increase along the outgoing generators.
+On C₀, R = −u, e^(2W) = 1/2 and ∂_vR = f(−u)/2, so e^(−2W) ∂_vR = f(−u) = 1 − u⁻² there, and [[eq:tl5-leaves]]
+follows. For −1 < u < 0, 1 − u⁻² < 0, so ∂_vR < 0, and θ_leaf = 3 ∂_vR/R < 0 by [[lem:tl5-leaf-expansion]]. ∎
+
+Let C_v be an ingoing cone {v = const}. The vector field L̲ := ∂_u + β ∂_x is tangent to C_v, null, and orthogonal to
+every vector tangent to C_v: g(L̲, L̲) = G_x β² − 2G_x β² + G_x β² = 0, g(L̲, ∂_x) = −G_x β + G_x β = 0,
+g(L̲, ∂_φi) = 0 and g(L̲, ∂_v) = −2e^(2W). Its integral curves are the ingoing generators of C_v. A T²-invariant
+section of C_v is a compact T²-invariant C² submanifold S ⊂ C_v of dimension three that meets every generator of C_v
+exactly once, and transversally; then S = {u = Ũ} for a C² function Ũ on C_v, constant along the generators and
+T²-invariant, and U := u|_S. The leaf through a point of C_v is its intersection with {u = const}, and γ denotes its
+metric. With θ_S its outgoing expansion along the null normal l_S of [[lem:tl5-section]], S is marginally outer trapped
+if θ_S = 0 on S. Its innermost point is a point where U is largest, its outermost point one where U is smallest.
+
+**Lemma {#lem:tl5-section}** (The expansion of a section.) Let g be a C² metric of the class in the gauge on a
+neighbourhood of a T²-invariant section S of C_v, and on C_v put Z := 2 e^(2W) grad_γ Ũ, the gradient of Ũ along the
+leaf through each point, a := e^(2W) |dŨ|²_γ and l_S := ∂_v + a L̲ + Z.
+
+(i) l_S is null, orthogonal to S, and g(l_S, L̲) = −2e^(2W).
+
+(ii) At every critical point p of U, including points on the axes,
+
+    θ_S(p) = θ_leaf(p) + 2 e^(2W(p)) Δ_S U(p),                                                       {#eq:tl5-section}
+
+where θ_S := Σ_A g(∇_(e_A) l_S, e_A) over an orthonormal frame of S and Δ_S is the Laplacian of the induced metric
+of S.
+
+(iii) At a point of S with |x| < 1 at which U is critical, if S is described near it as u = U(ξ), x = X(ξ) with X′ ≠ 0,
+then [[eq:tl5-section]] reads θ_S = 3 ∂_vR/R + 2 e^(2W) U″/(X′² G_x).
+
+*Proof.* (i) A vector at a point of S is V = Ŷ + c L̲ with Ŷ tangent to the leaf, and V is tangent to S if and only if
+du(V) = dŨ(V); since du(Ŷ) = 0, du(L̲) = 1 and L̲Ũ = 0, this reads c = Ŷ(Ũ). For such V, using g(∂_v, Ŷ) = 0,
+g(∂_v, L̲) = −2e^(2W), g(L̲, Ŷ) = g(L̲, L̲) = 0 and g(Z, L̲) = 0,
+
+    g(l_S, V) = −2e^(2W) Ŷ(Ũ) + 2e^(2W) γ(grad_γ Ũ, Ŷ) = 0,      g(l_S, l_S) = −4a e^(2W) + |Z|²_γ = 0.
+
+(ii) Let p be a critical point of U. Then Ŷ(Ũ) = 0 for every Ŷ tangent to the leaf at p, so T_pS is the tangent space
+of the leaf at p, Z(p) = 0, a(p) = 0, and da(p) = 0 because a is quadratic in the derivatives of Ũ along the leaf. Let
+e_A be an orthonormal frame of S near p. In g(∇_(e_A) l_S, e_A) = g(∇_(e_A) ∂_v, e_A) + e_A(a) g(L̲, e_A) +
+a g(∇_(e_A) L̲, e_A) + g(∇_(e_A) Z, e_A) the middle two terms vanish at p. The first, summed, depends only on the
+e_A(p), an orthonormal basis of the leaf's tangent space, and gives θ_leaf(p). In the last, ∇_(e_A(p)) Z depends only
+on e_A(p); for X tangent to a leaf and Z tangent to the leaves, the component of ∇_X Z tangent to the leaf is ∇^γ_X Z,
+∇^γ the Levi-Civita connection of γ, so the sum is the divergence of Z in γ at p:
+2 e^(2W) Δ_γ Ũ(p) + 2 γ(grad_γ e^(2W), grad_γ Ũ)(p) = 2 e^(2W) Δ_γ Ũ(p). Finally, label the points of S and of the
+leaf through p by the generators through them. In these coordinates U and Ũ are the same function, the two induced
+metrics coincide at p, and both functions are critical at p, so Δ_S U(p) and Δ_γ Ũ(p) are both the trace of the
+matrix of second derivatives at p in the common metric at p. Nothing here uses the coordinate x, so the argument holds
+at the axes as well, where θ_leaf = 3 ∂_vR/R by continuity.
+
+(iii) At such a point T_pS is spanned by ∂_x, ∂_φ1 and ∂_φ2, the leaf metric there is G_x dx² + …, and the tangent
+vector of the curve is X′ ∂_x, so Δ_S U = U″/(X′² G_x) at a critical point. ∎
+
+**Corollary {#cor:tl5-mots}** (Sections of an ingoing cone.) Let g be a solution on D as in [[prop:tl5-leaves]], and S
+a T²-invariant section of C_v contained in the interior of D, so that [[lem:tl5-section]] applies, with innermost point
+p and outermost point q.
+
+(a) θ_S(p) ≤ θ_leaf(p) and θ_S(q) ≥ θ_leaf(q).
+
+(b) If θ_S(p) ≥ 0, then u(p) ≤ −1.
+
+(c) Suppose S is marginally outer trapped, D contains the segment of the generator of C_v through q from N to q, and
+the segment of the generator through p from p to a point with u > −1. Then θ_leaf has a zero on the first segment and a
+zero on the second; so S lies in the band between the infimum and the supremum of u over the zeros of θ_leaf on
+C_v ∩ D.
+
+*Proof.* (a) U attains its maximum at p, so p is a critical point and the Hessian of U at p is negative semidefinite,
+whence Δ_S U(p) ≤ 0; [[eq:tl5-section]] gives the first inequality, and the minimum at q the second. (b) If
+−1 < u(p) < 0 then θ_leaf(p) < 0 by [[prop:tl5-leaves]], so θ_S(p) < 0 by (a). (c) Here θ_S = 0, so by (a)
+θ_leaf(p) ≥ 0 and θ_leaf(q) ≤ 0. On the second segment θ_leaf is continuous, nonnegative at p and negative at its end
+with u > −1 ([[prop:tl5-leaves]]), so it vanishes at some point with u ≥ u(p). At the end of the first segment on N,
+θ_leaf = 3 ∂_vR/R = (3f/(2R)) ∂_rR > 0 by [[eq:cone-v]] and [[prop:cone-exact]] (a)–(c), which give ∂_rR ≥ 0.967 and
+R > 0 on N; so θ_leaf vanishes at some point of the first segment with u ≤ u(q). Hence u(q) is at least that infimum
+and u(p) at most that supremum, and every point of S has u between them. ∎
+
+**Remark {#rem:tl5-second-zero-runs}** (Numerical observation.) On the computed solutions of [[rem:tl5-runs]] the
+leaves' expansion has one zero per angular node along every ingoing cone of the converged region: at the first seed at
+u ∈ [−1.0070, −1.0035], areal radius 1.013–1.024, at v = 1.5, and at u ∈ [−1.0121, −1.0056] at v = 1.75; at the second
+seed at u ∈ [−1.0029, −1.0014] at v = 1.5 and at u ∈ [−1.0080, −1.0036] at v = 1.9. By [[cor:tl5-mots]] a T²-invariant
+marginally outer trapped section of these cones would lie in that band, near areal radius 1.01–1.05. Every further zero
+of ∂_vR found up to v = 1.8 lies at u > −1 next to the inner cut-off of the computation, where [[prop:tl5-leaves]]
+excludes it for the exact solution. The round spheres of the Bondi chart, rebuilt on the double-null solution at the
+first seed, are tilted against the leaves, and their outgoing expansion reproduces the Bondi scheme's: on the sphere of
+least areal radius reached (0.64–0.78), the band of columns along which the rebuilt spheres are untrapped has each edge
+within one column spacing of the Bondi scheme's up to v = 1.525, at two radii of the data cone and two null resolutions,
+and at v = 1.55 the Bondi scheme's band reaches the axis while the rebuilt one stops about four spacings short; from 800
+to 1600 rows of the null grid the rebuilt outer zero changes by at most 0.007 up to v = 1.375, against its difference
+from the Bondi scheme's from v = 1.3, 0.026–0.046 at the larger radius of the data cone and 0.053–0.106 at the smaller,
+which is consistent with the truncation of the data, halving as the radius of the data cone doubles, at two radii; the
+leaves' own expansion leaves no column untrapped. At the second seed the rebuild reaches no sphere below areal radius
+about 0.5, so the Bondi scheme's second zero there, at 0.21–0.30, is neither reproduced nor contradicted. No proof uses
+these observations.
+
+### The residuals of two explicit approximants {#sec:tl5-residuals}
+
+This section proves residual bounds for two explicit metrics of the class on the region of the
+first seed where the solution is resolved. The metrics are polynomials in a chart whose coefficients are printed in
+[[sec:tab-d-coefficients]]; the bounds are proved from those coefficients by Taylor's theorem and explicit
+enclosures, and the resulting numbers are listed in [[sec:tab-d-points]] and [[sec:tab-d-boxes]]. No theorem of this
+paper uses these bounds, and no bound for the residual over the whole region Π of [[eq:tl5-region]] is stated: no
+argument of the paper uses one.
+
+#### The chart and the approximants {#sec:tl5-objects}
+
+**Definition {#def:tl5-chart}** (The chart.) Put a := 1/500, ξ_a := −arsinh 1500, ξ_b := −arsinh 50 and
+h_ξ := (ξ_b − ξ_a)/2. For u ∈ [−4, −11/10] and v ∈ [11/20, 8/5] put
+
+    ξ := arsinh((u + 1)/a),      t := (ξ − ξ_a)/h_ξ − 1,      σ := (40v − 43)/21.                    {#eq:tl5-chart}
+
+The map (u, v) ↦ (t, σ) is a diffeomorphism onto [−1, 1]², and x ∈ (−1, 1) is the angular coordinate of the class.
+The region of this section is
+
+    Π := [−1, 1] × [−1, 1] × [−x₁, x₁],      x₁ := cos(π/32),                                        {#eq:tl5-region}
+
+in the coordinates (t, σ, x). Since u + 1 = a sinh ξ, we have dξ/du = 1/(a cosh ξ), hence
+
+    ∂_u = φ₁ ∂_t,   ∂_u² = φ₁² ∂_t² + φ₂ ∂_t,   ∂_v = (40/21) ∂_σ,
+    φ₁ := 1/(a h_ξ cosh ξ),   φ₂ := −φ₁² h_ξ tanh ξ.                                                  {#eq:tl5-chain}
+
+Here φ₁ = dt/du and φ₂ = d²t/du², since dφ₁/du = −sinh ξ/(a² h_ξ cosh³ ξ) = −φ₁² h_ξ tanh ξ.
+
+**Definition {#def:tl5-approximants}** (The approximants.) Let T_k be the Chebyshev polynomial of degree k,
+T_k(cos θ) = cos kθ. Each of the two tables of [[sec:tab-d-coefficients]] gives, for every F ∈ {R, m, n, W, s},
+integers z^F_ijk (0 ≤ i ≤ 24, 0 ≤ j ≤ 30, 0 ≤ k ≤ 15); put C̃^F_ijk := z^F_ijk × 10⁻¹⁸ and ε₀ := 5 × 10⁻¹⁹. An
+approximant of the first (second) kind is the metric
+
+    g := −4 e^(2W) du dv + R² e^(−2(P+Q)) (dx − (1 − x²) s du)² / (4(1 − x²))
+         + (1/2) R² (1 + x) e^(2P) dφ1² + (1/2) R² (1 − x) e^(2Q) dφ2²,                               {#eq:tl5-metric}
+
+with P := (2(1 + x)m − (1 − x)n)/3 and Q := (2(1 − x)n − (1 + x)m)/3, whose fields are
+
+    F(t, σ, x) := Σ_i Σ_j Σ_k C^F_ijk T_i(t) T_j(σ) T_k(x)                                             {#eq:tl5-fields}
+
+for real numbers C^F_ijk with |C^F_ijk − C̃^F_ijk| ≤ ε₀ for all F, i, j, k, the C̃ taken from the first (second)
+table. The printed approximants, C = C̃, are of these kinds. So are the two fitted approximants. Let U be the
+discrete solution of the characteristic problem of [[def:tl5-problem]] on one null grid, and U₂ the discrete solution on
+the grid of twice its null step, whose nodes are every second node of the first. The first fitted approximant is a
+least-squares fit of U; the second is a fit of the Richardson combination (4U − U₂)/3, taken at the nodes of the
+coarser grid, which removes the leading error of a scheme of second order in the null step. Each printed C̃ is the
+corresponding fitted coefficient rounded to the nearest multiple of 10⁻¹⁸. Every result below holds for every
+approximant of the kind named; f^(1)_ab and f^(2)_ab denote the residuals of approximants of the first and second
+kind. At every point and on every box used below, R is positive ([[lem:tl5-positive]]), and there [[eq:tl5-metric]]
+is a Lorentzian metric of the class [[eq:class-metric]].
+
+**Definition {#def:tl5-residual}** (The residual.) Let Ω² := e^(2W), b := (1 − x²) s and
+
+    l := ∂_v,   n̂ := (∂_u + b ∂_x)/(2Ω²),   e_x := e^(−ζ) ∂_x,   e_1 := e^(−A) ∂_φ1,   e_2 := e^(−B) ∂_φ2,
+
+with ζ, A, B of [[eq:tl5-radii]] below; then g(l, n̂) = −1, g(e_x, e_x) = g(e_1, e_1) = g(e_2, e_2) = 1 and all other
+products of these vectors vanish. The residual of g is the family of eight functions on Π
+
+    f_ab := ρ Ric[g](e_a, e_b),   ρ := R⁴/√72,   ab ∈ {ll, ln, nn, lx, nx, xx, 11, 22}.               {#eq:tl5-residual}
+
+The other components of Ric[g] in this frame vanish identically, by [[lem:warped-ricci]]. The factor ρ is 1/√𝒦₀,
+where 𝒦₀ = 72/R⁸ is the Kretschmann scalar of the five-dimensional Tangherlini metric of unit mass at areal radius
+R; we say that f_ab is measured in units of the curvature scale.
+
+#### The residual in closed form {#sec:tl5-formula}
+
+Write [[eq:tl5-metric]] as g = g3 + e^(2A) dφ1² + e^(2B) dφ2² with
+
+    g3 := −4 e^(2W) du dv + e^(2ζ) (dx − b du)²,
+    ζ := log R − (P + Q) − (1/2) log(4(1 − x²)),
+    A := log R + P + (1/2) log((1 + x)/2),      B := log R + Q + (1/2) log((1 − x)/2).                 {#eq:tl5-radii}
+
+Let L := ∂_v, Y := ∂_u + b ∂_x and E := e^(−ζ) ∂_x, so that g3(L, Y) = −2Ω², g3(E, E) = 1 and the other products
+vanish. Define the six functions
+
+    ω := L(W),   ω̲ := Y(W),   k := L(ζ),   k̲ := Y(ζ) + ∂_x b,   η := E(W),
+    τ := e^(ζ − 2W) ∂_v b / 4.                                                                         {#eq:tl5-scalars}
+
+**Lemma {#lem:tl5-connection}** (The connection of g3.) The Levi-Civita connection ∇ of g3 is given by
+
+    ∇_L L = 2ω L,             ∇_L Y = 2Ω²(η + τ) E,     ∇_L E = (η + τ) L,
+    ∇_Y L = 2Ω²(η − τ) E,     ∇_Y Y = 2ω̲ Y,             ∇_Y E = (η − τ) Y,
+    ∇_E L = (η + τ) L + k E,  ∇_E Y = (η − τ) Y + k̲ E,  ∇_E E = (k̲ L + k Y)/(2Ω²).    {#eq:tl5-connection}
+
+*Proof.* The brackets of the frame are [L, Y] = (∂_v b) ∂_x = 4Ω²τ E, [L, E] = ∂_v(e^(−ζ)) ∂_x = −k E and
+[Y, E] = Y(e^(−ζ)) ∂_x − e^(−ζ)(∂_x b) ∂_x = −k̲ E. The table is torsion free: ∇_L Y − ∇_Y L = 4Ω²τ E,
+∇_L E − ∇_E L = −k E and ∇_Y E − ∇_E Y = −k̲ E. It is metric: the only non-constant product is g3(L, Y) = −2Ω², and
+X g3(L, Y) = g3(∇_X L, Y) + g3(L, ∇_X Y) reads −4Ω²ω = 2ω(−2Ω²) for X = L, −4Ω²ω̲ = 2ω̲(−2Ω²) for X = Y, and
+−4Ω²η = −2Ω²(η + τ) − 2Ω²(η − τ) for X = E. The constant products are preserved: no ∇_X L has a Y-component, no
+∇_X Y an L-component and no ∇_X E an E-component; and g3(∇_X L, E) + g3(L, ∇_X E) vanishes for X = L, Y, E (the sums
+are 0 + 0, 2Ω²(η − τ) − 2Ω²(η − τ) and k − k), as does g3(∇_X Y, E) + g3(Y, ∇_X E) (2Ω²(η + τ) − 2Ω²(η + τ), 0 + 0
+and k̲ − k̲). A torsion-free metric connection is the Levi-Civita connection. ∎
+
+**Lemma {#lem:tl5-ricci3}** (The Ricci tensor of g3.) In the frame (L, Y, E),
+
+    Ric[g3](L, L) = −L(k) + 2ωk − k²,
+    Ric[g3](Y, Y) = −Y(k̲) + 2ω̲k̲ − k̲²,
+    Ric[g3](L, E) = −L(η) + L(τ) + 2kτ,
+    Ric[g3](Y, E) = −Y(η) − Y(τ) − 2k̲τ,
+    Ric[g3](L, Y) = −L(k̲) − 2L(ω̲) − kk̲ + Ω²(2E(η) + 2E(τ) + 4η² + 8ητ − 4τ²),
+    Ric[g3](E, E) = −2E(η) − 2η² − 2τ² + (L(k̲) + Y(k) + 2kk̲)/(2Ω²).                                  {#eq:tl5-ricci3}
+
+*Proof.* With R(X, Z)V := ∇_X ∇_Z V − ∇_Z ∇_X V − ∇_[X,Z] V and the dual frame, Ric(Z, V) = −(g3(R(L, Z)V, Y) +
+g3(R(Y, Z)V, L))/(2Ω²) + g3(R(E, Z)V, E). Since g3(R(X, Z)V, V′) is antisymmetric in (V, V′) and R(X, X) = 0,
+
+    Ric(L, L) = ⟨R(E, L)L, E⟩,   Ric(Y, Y) = ⟨R(E, Y)Y, E⟩,   Ric(L, E) = −⟨R(Y, L)E, L⟩/(2Ω²),
+    Ric(Y, E) = −⟨R(L, Y)E, Y⟩/(2Ω²),   Ric(L, Y) = −⟨R(Y, L)Y, L⟩/(2Ω²) + ⟨R(E, L)Y, E⟩,
+    Ric(E, E) = −(⟨R(L, E)E, Y⟩ + ⟨R(Y, E)E, L⟩)/(2Ω²),
+
+with ⟨·, ·⟩ := g3. Each curvature term is expanded with [[eq:tl5-connection]], the Leibniz rule
+∇_X(φV) = X(φ)V + φ∇_X V and [X, Z] = ∇_X Z − ∇_Z X. For the first, [E, L] = kE and
+
+    ∇_E ∇_L L = 2E(ω) L + 2ω((η + τ) L + k E),
+    ∇_L ∇_E L = L(η + τ) L + 2ω(η + τ) L + L(k) E + k(η + τ) L,      ∇_[E,L] L = k(η + τ) L + k² E,
+
+so R(E, L)L = (2E(ω) − L(η + τ) − 2k(η + τ)) L + (2ωk − L(k) − k²) E and ⟨R(E, L)L, E⟩ = −L(k) + 2ωk − k². The
+same expansion gives
+
+    ⟨R(E, Y)Y, E⟩ = −Y(k̲) − k̲² + 2ω̲k̲,          ⟨R(Y, L)E, L⟩ = 2Ω²(L(η) − L(τ) − 2kτ),
+    ⟨R(L, Y)E, Y⟩ = 2Ω²(Y(η) + Y(τ) + 2k̲τ),     ⟨R(Y, L)Y, L⟩ = 4Ω² L(ω̲) − 4Ω⁴(η² + 2ητ − 3τ²),
+    ⟨R(E, L)Y, E⟩ = −L(k̲) − kk̲ + 2Ω²(E(η) + E(τ) + η² + 2ητ + τ²),
+    ⟨R(L, E)E, Y⟩ = 2Ω²(E(η) + E(τ) + (η + τ)²) − L(k̲) − kk̲,
+    ⟨R(Y, E)E, L⟩ = 2Ω²(E(η) − E(τ) + (η − τ)²) − Y(k) − kk̲,
+
+and substituting these into the six traces gives [[eq:tl5-ricci3]]. ∎
+
+**Proposition {#prop:tl5-components}** (The eight components.) For ψ ∈ {A, B} put ψ_L := L(ψ), ψ_Y := Y(ψ),
+ψ_E := E(ψ), and
+
+    h_ψ(L, Y) := L(ψ_Y) − 2Ω²(η + τ) ψ_E,      h_ψ(E, E) := E(ψ_E) − (k̲ψ_L + kψ_Y)/(2Ω²),
+    □ψ := −h_ψ(L, Y)/Ω² + h_ψ(E, E),           ⟨dψ, dχ⟩ := −(ψ_L χ_Y + ψ_Y χ_L)/(2Ω²) + ψ_E χ_E,
+    M_ψ(L, L) := L(ψ_L) − 2ωψ_L + ψ_L ψ_L,     M_ψ(Y, Y) := Y(ψ_Y) − 2ω̲ψ_Y + ψ_Y ψ_Y,
+    M_ψ(L, Y) := h_ψ(L, Y) + ψ_L ψ_Y,          M_ψ(E, E) := h_ψ(E, E) + ψ_E ψ_E,
+    M_ψ(L, E) := L(ψ_E) − (η + τ)ψ_L + ψ_L ψ_E,  M_ψ(Y, E) := Y(ψ_E) − (η − τ)ψ_Y + ψ_Y ψ_E,
+
+and N(X, Z) := Ric[g3](X, Z) − M_A(X, Z) − M_B(X, Z). Then
+
+    f_ll = N(L, L) ρ,              f_ln = N(L, Y)/(2Ω²) · ρ,      f_nn = N(Y, Y)/(4Ω⁴) · ρ,
+    f_lx = N(L, E) ρ,              f_nx = N(Y, E)/(2Ω²) · ρ,      f_xx = N(E, E) ρ,
+    f_11 = −(□A + ⟨dA, dA⟩ + ⟨dA, dB⟩) ρ,      f_22 = −(□B + ⟨dB, dB⟩ + ⟨dA, dB⟩) ρ.    {#eq:tl5-components}
+
+*Proof.* By [[lem:warped-ricci]], Ric[g](X, Z) = Ric[g3](X, Z) − Σ_ψ (∇∇ψ(X, Z) + X(ψ) Z(ψ)) for X, Z tangent to
+the orbit space, and Ric[g](e_1, e_1) = e^(−2A) R11 = −(□A + |dA|² + ⟨dA, dB⟩), likewise for e_2. The Hessian is
+∇∇ψ(X, Z) = X(Z(ψ)) − (∇_X Z)(ψ); by [[eq:tl5-connection]] it equals L(ψ_L) − 2ωψ_L on (L, L), Y(ψ_Y) − 2ω̲ψ_Y on
+(Y, Y), h_ψ(L, Y) on (L, Y), L(ψ_E) − (η + τ)ψ_L on (L, E), Y(ψ_E) − (η − τ)ψ_Y on (Y, E) and h_ψ(E, E) on (E, E).
+The inverse of g3 is −(L ⊗ Y + Y ⊗ L)/(2Ω²) + E ⊗ E, which gives □ψ and ⟨dψ, dχ⟩. Finally l = L, n̂ = Y/(2Ω²) and
+e_x = E. ∎
+
+*The derivatives.* Every quantity in [[eq:tl5-components]] is an explicit expression in x and in the values of the
+five fields and their first and second derivatives in u, v and x. With ℓ_a := R_a/R and ℓ_ab := R_ab/R − ℓ_a ℓ_b for
+a, b ∈ {u, v, x} (the derivatives of log R), S := P + Q = ((1 + x)m + (1 − x)n)/3 and w := (1 + x)(1 − x):
+
+    S_a = ((1 + x)m_a + (1 − x)n_a)/3,   P_a = (2(1 + x)m_a − (1 − x)n_a)/3,   Q_a = (2(1 − x)n_a − (1 + x)m_a)/3
+        for a ∈ {u, v, uu, uv, vv};
+    S_x = (m − n + (1 + x)m_x + (1 − x)n_x)/3,           S_xx = (2m_x − 2n_x + (1 + x)m_xx + (1 − x)n_xx)/3,
+    P_x = (2m + n + 2(1 + x)m_x − (1 − x)n_x)/3,         P_xx = (4m_x + 2n_x + 2(1 + x)m_xx − (1 − x)n_xx)/3,
+    Q_x = (−2n − m + 2(1 − x)n_x − (1 + x)m_x)/3,        Q_xx = (−4n_x − 2m_x + 2(1 − x)n_xx − (1 + x)m_xx)/3,
+    S_ax, P_ax, Q_ax (a ∈ {u, v}): S_x, P_x, Q_x with (m, n, m_x, n_x) replaced by (m_a, n_a, m_ax, n_ax);
+    ζ_a = ℓ_a − S_a,  A_a = ℓ_a + P_a,  B_a = ℓ_a + Q_a   for a ∈ {u, v, uu, uv, vv, ux, vx};
+    ζ_x = ℓ_x − S_x + x/w,   A_x = ℓ_x + P_x + 1/(2(1 + x)),   B_x = ℓ_x + Q_x − 1/(2(1 − x)),
+    ζ_xx = ℓ_xx − S_xx + (1 + x²)/w²,   A_xx = ℓ_xx + P_xx − 1/(2(1 + x)²),   B_xx = ℓ_xx + Q_xx − 1/(2(1 − x)²);
+    b_a = w s_a (a ∈ {u, v, uv, vv}),  b_x = w s_x − 2xs,  b_ax = w s_ax − 2x s_a (a ∈ {u, v}),
+    b_xx = w s_xx − 4x s_x − 2s;     e^(−ζ) = 2√w e^S/R.                                 {#eq:tl5-derivatives}
+
+Write μ := e^(−ζ), ϑ := e^(ζ − 2W)/4 (so τ = ϑ b_v) and Y(ζ) = ζ_u + bζ_x. Then ω = W_v, ω̲ = W_u + bW_x, k = ζ_v,
+k̲ = ζ_u + bζ_x + b_x, η = μW_x, and
+
+    L(k) = ζ_vv,   Y(k) = ζ_uv + bζ_vx,   L(k̲) = ζ_uv + b_v ζ_x + bζ_vx + b_vx,   L(ω̲) = W_uv + b_v W_x + bW_vx,
+    Y(k̲) = ζ_uu + b_u ζ_x + bζ_ux + b_ux + b(ζ_ux + b_x ζ_x + bζ_xx + b_xx),
+    L(η) = μ(W_vx − ζ_v W_x),   Y(η) = μ(W_ux + bW_xx − Y(ζ) W_x),   E(η) = μμ(W_xx − ζ_x W_x),
+    L(τ) = τ(ζ_v − 2ω) + ϑ b_vv,   Y(τ) = τ(Y(ζ) − 2ω̲) + ϑ(b_uv + b b_vx),
+    E(τ) = μ(τ(ζ_x − 2W_x) + ϑ b_vx),                                                    {#eq:tl5-frame-derivatives}
+
+and for ψ ∈ {A, B}: ψ_L = ψ_v, ψ_Y = ψ_u + bψ_x, ψ_E = μψ_x, L(ψ_L) = ψ_vv, L(ψ_Y) = ψ_uv + b_v ψ_x + bψ_vx,
+Y(ψ_Y) = ψ_uu + b_u ψ_x + bψ_ux + b(ψ_ux + b_x ψ_x + bψ_xx), L(ψ_E) = μ(ψ_vx − ζ_v ψ_x),
+Y(ψ_E) = μ(ψ_ux + bψ_xx − Y(ζ) ψ_x), E(ψ_E) = μμ(ψ_xx − ζ_x ψ_x). The u- and v-derivatives of a field are those in
+(t, σ) through [[eq:tl5-chain]]: F_u = φ₁F_t, F_uu = φ₁φ₁F_tt + φ₂F_t, F_uv = (40/21)φ₁F_tσ, F_ux = φ₁F_tx,
+F_v = (40/21)F_σ, F_vv = (40/21)²F_σσ, F_vx = (40/21)F_σx. Each line follows from the definitions by the product and
+chain rules; for instance ∂_x(−(1/2) log(1 − x²)) = x/w and ∂_x(x/w) = (1 + x²)/w².
+
+*The order of evaluation.* [[eq:tl5-chain]], [[eq:tl5-components]], [[eq:tl5-derivatives]] and
+[[eq:tl5-frame-derivatives]] are the formula used below. The enclosures of [[lem:tl5-jet-enclosure]] evaluate it one
+operation at a time, and the following conventions fix every operation. Each quantity is formed from the expression
+displayed for it, a product of several factors from left to right. A quotient p/q is the product p · (1/q), and a
+square is a product: ℓ_a := R_a · (1/R), ℓ_ab := R_ab · (1/R) − ℓ_a ℓ_b, x/w := x · (1/w), η² := ηη, k² := kk,
+k̲² := k̲k̲ and τ² := ττ. The remaining quantities are formed as
+
+    cosh ξ := (e^ξ + e^(−ξ))/2,   sinh ξ := (e^ξ − e^(−ξ))/2,   tanh ξ := sinh ξ · (1/cosh ξ),
+    φ₁ := 1/(cosh ξ · h_ξ a),   φ₂ := −(φ₁φ₁) tanh ξ · h_ξ,   w := (1 + x)(1 − x),   b := ws,
+    S := ((1 + x)m + (1 − x)n)/3,   μ := 2√w · e^S · (1/R),   Ω² := e^(2W),   ϑ := (1/μ)(1/Ω²)/4,
+    ρ := (RR)(RR)/√72,
+    1/(2(1 ± x)) := (1/(1 ± x))/2,   1/(2(1 ± x)²) := (1/(1 ± x))(1/(1 ± x))/2,   (1 + x²)/w² := (1 + xx)(1/w)(1/w),
+    X/Ω² := X · (1/Ω²),   X/(2Ω²) := X · (1/Ω²)/2,   X/(4Ω⁴) := X · (1/Ω²)(1/Ω²)/4,
+
+where e^q, √q and 1/q are the exponential, the square root and the reciprocal of [[def:tl5-jets]] applied to the jet
+q, and X is the numerator displayed. A factor that is a rational number or one of the numbers a, h_ξ, 40/21 and 1/√72
+scales each interval exactly, so its place in a product does not change the result.
+
+#### Bounds at points and on boxes {#sec:tl5-enclosures}
+
+For a multi-index α = (α₁, α₂, α₃), a function f on Π and p ∈ Π write ∂^α := ∂_t^α₁ ∂_σ^α₂ ∂_x^α₃,
+f_α(p) := ∂^α f(p)/α! (α! := α₁!α₂!α₃!) and |α| := α₁ + α₂ + α₃. A box is a set
+𝔟 = {p : |p_d − c_d| ≤ h_d, d = 1, 2, 3} ⊂ Π with centre c and half-widths h; h^α := h₁^α₁ h₂^α₂ h₃^α₃.
+
+**Lemma {#lem:tl5-taylor}** (One box.) For f ∈ C³(𝔟),
+
+    sup_𝔟 |f| ≤ Σ_(|α|≤2) |f_α(c)| h^α + Σ_(|α|=3) sup_(p∈𝔟) |f_α(p)| h^α.                               {#eq:tl5-taylor}
+
+*Proof.* By Taylor's formula with the Lagrange remainder, for p = c + y ∈ 𝔟 there is θ ∈ (0, 1) with
+f(p) = Σ_(|α|≤2) f_α(c) y^α + Σ_(|α|=3) f_α(c + θy) y^α, and |y^α| ≤ h^α. ∎
+
+**Lemma {#lem:tl5-chebyshev}** (Derivatives of the fields.) For F of [[eq:tl5-fields]] and every multi-index γ,
+∂^γ F = Σ C^(F,γ)_ijk T_i(t) T_j(σ) T_k(x), where C^(F,γ) arises from C^F by applying γ₁ times in the first index,
+γ₂ times in the second and γ₃ times in the third the map (c_i) ↦ (c′_i),
+
+    c′_i := (2/(1 + δ_i0)) Σ_(i′ > i, i′ − i odd) i′ c_i′.                          {#eq:tl5-cheb-derivative}
+
+Consequently |F_γ| ≤ Σ_ijk |C^(F,γ)_ijk|/γ! on [−1, 1]³.
+
+*Proof.* The identity T′_k = 2k(T_(k−1) + T_(k−3) + …), with the last term T_0 halved when k is odd, follows from
+T′_k(cos θ) = k sin kθ/sin θ and the identity 2 sin θ (cos (k−1)θ + cos (k−3)θ + …) = sin kθ, in which the last
+term, cos 0 = 1, is again halved when k is odd. The latter telescopes by 2 sin θ cos mθ = sin (m + 1)θ − sin (m − 1)θ;
+for k odd the halved term contributes sin θ. Summing over k gives [[eq:tl5-cheb-derivative]], and the bound follows
+from |T_k| ≤ 1 on [−1, 1]. ∎
+
+**Lemma {#lem:tl5-rounding}** (The rounding.) For n, a ≥ 0 one has T_n^(a)(1) = ∏_(r<a) (n² − r²)/(2r + 1), and on
+[−1, 1] one has |T_n^(a)| ≤ T_n^(a)(1). Hence, if two fields F and F̃ of the form [[eq:tl5-fields]] have
+coefficients that differ by at most ε₀, then for every multi-index γ
+
+    sup_([−1,1]³) |∂^γ F − ∂^γ F̃| ≤ ε₀ Θ_γ,      Θ_γ := Θ₂₄^(γ₁) Θ₃₀^(γ₂) Θ₁₅^(γ₃),   Θ_n^(a) := Σ_(i=0..n) T_i^(a)(1).
+                                                                                       {#eq:tl5-rounding}
+
+In particular Θ₂₄^(a) = 25, 4,900, 586,040, Θ₃₀^(a) = 31, 9,455, 1,754,848 and Θ₁₅^(a) = 16, 1,240, 59,024 for
+a = 0, 1, 2, so that the values of the fields move by at most ε₀Θ_(0,0,0) = 6.2 × 10⁻¹⁵, their first derivatives in
+t, σ and x by at most 1.3 × 10⁻¹², 1.9 × 10⁻¹² and 4.9 × 10⁻¹³, and their second derivatives in tt, tσ, tx, σσ, σx
+and xx by at most 1.5 × 10⁻¹⁰, 3.8 × 10⁻¹⁰, 9.5 × 10⁻¹¹, 3.6 × 10⁻¹⁰, 1.5 × 10⁻¹⁰ and 2.3 × 10⁻¹¹.
+
+*Proof.* T_n solves (1 − x²)y″ − xy′ + n²y = 0. Differentiating a times gives
+(1 − x²)y^(a+2) − (2a + 1)x y^(a+1) + (n² − a²)y^(a) = 0, and at x = 1 this reads
+(2a + 1) T_n^(a+1)(1) = (n² − a²) T_n^(a)(1); with T_n(1) = 1 the product formula follows. The map
+[[eq:tl5-cheb-derivative]] has nonnegative entries, so T_n^(a) = Σ_l β_l T_l with β_l ≥ 0, and therefore one has
+the bound |T_n^(a)(x)| ≤ Σ_l β_l = T_n^(a)(1), because |T_l| ≤ 1 = T_l(1). Then the difference of the fields
+satisfies |∂^γ(F − F̃)| ≤ Σ_ijk |C_ijk − C̃_ijk| |T_i^(γ₁)| |T_j^(γ₂)| |T_k^(γ₃)| ≤ ε₀ Θ_γ. Finally
+Θ_n^(1) = Σ i² and Θ_n^(2) = Σ i²(i² − 1)/3, whose values are the stated ones. ∎
+
+*Enclosures of the fields.* For an approximant of either kind the coefficients are known only to lie within ε₀ of
+the printed ones. For n, a ≥ 0 let 𝟙^(a)_n ∈ ℝ^(n+1) be the vector obtained from (1, 1, …, 1) by applying a times
+the map [[eq:tl5-cheb-derivative]]; it is the coefficient vector of Σ_(i ≤ n) T_i^(a), its entries are nonnegative
+integers, and their sum is Θ_n^(a). For a point c = (c₁, c₂, c₃) of [−1, 1]³, a field F and a multi-index γ put
+
+    J^F_γ(c) := [F̃_γ(c) − r_γ(c), F̃_γ(c) + r_γ(c)],
+    r_γ(c) := (ε₀/γ!) ∏_(d=1,2,3) Σ_(l=0..n_d) (𝟙^(γ_d)_(n_d))_l |T_l(c_d)|,      (n₁, n₂, n₃) := (24, 30, 15),
+
+with F̃ the printed field; the radius r_γ(c) depends neither on the field nor on the kind. Let Λ^F_γ be the number
+(Σ_ijk |C̃^(F,γ)_ijk| + ε₀Θ_γ)/γ! rounded upward to four significant digits, where C̃^(F,γ) arises from the printed
+coefficients as in [[lem:tl5-chebyshev]]; these numbers are printed in [[sec:tab-d-constants]].
+
+**Lemma {#lem:tl5-centre}** (Enclosures of the fields.) For every approximant of either kind, every point
+c ∈ [−1, 1]³, every field F and every multi-index γ, F_γ(c) ∈ J^F_γ(c), and |F_γ| ≤ Λ^F_γ on [−1, 1]³.
+
+*Proof.* By [[lem:tl5-chebyshev]], ∂^γ(F − F̃) = Σ_ijk D_ijk T_i(t) T_j(σ) T_k(x), where D arises from the array
+C^F − C̃^F by applying the map [[eq:tl5-cheb-derivative]] γ₁ times in the first index, γ₂ times in the second and γ₃
+times in the third. The map has nonnegative entries and the entries of C^F − C̃^F lie in [−ε₀, ε₀], so, index by
+index, the entries of D satisfy |D_ijk| ≤ ε₀ (𝟙^(γ₁)_24)_i (𝟙^(γ₂)_30)_j (𝟙^(γ₃)_15)_k. Multiplying by the
+numbers |T_i(c₁)| |T_j(c₂)| |T_k(c₃)|, summing and dividing by γ! gives |F_γ(c) − F̃_γ(c)| ≤ r_γ(c). For the second
+claim, by [[lem:tl5-chebyshev]] and [[lem:tl5-rounding]], the field satisfies |F_γ| ≤ |F̃_γ| + |F_γ − F̃_γ| ≤
+Σ_ijk |C̃^(F,γ)_ijk|/γ! + ε₀Θ_γ/γ!, and rounding upward only increases the bound. ∎
+
+**Lemma {#lem:tl5-field-box}** (Taylor coefficients of a field on a box.) Let 𝔟 be a box with centre c and
+half-widths h, F a field of an approximant and γ a multi-index. For every p ∈ 𝔟, F_γ(p) lies in J^F_γ(c) enlarged on
+each side by
+
+    Σ_d (γ_d + 1) max|J^F_(γ+e_d)(c)| h_d + (1/2) Σ_(d,d′) (γ_d + 1)(γ_d′ + δ_dd′ + 1) Λ^F_(γ+e_d+e_d′) h_d h_d′,
+
+where e_d is the d-th unit multi-index.
+
+*Proof.* ∂_d F_γ = (γ_d + 1) F_(γ+e_d) and ∂_d′ ∂_d F_γ = (γ_d + 1)(γ_d′ + δ_dd′ + 1) F_(γ+e_d+e_d′). Taylor's formula
+for F_γ at c to first order gives the claim, with F_(γ+e_d)(c) ∈ J^F_(γ+e_d)(c) and with the Lagrange remainder
+bounded by the inequalities |F_(γ+e_d+e_d′)| ≤ Λ^F_(γ+e_d+e_d′) of [[lem:tl5-centre]]. ∎
+
+**Definition {#def:tl5-jets}** (Jets and enclosures.) The jet of f at p is J_p f := (f_α(p))_(|α|≤3), twenty
+numbers. For jets a, a′ put (a + a′)_α := a_α + a′_α and (aa′)_α := Σ_(β+β′=α) a_β a′_β′; for a jet a write a₀ for
+its coefficient at α = 0 and ν := a − a₀ (the jet a with a₀ replaced by 0), with ν^j := ν^(j−1)ν, and put
+
+    1/a := Σ_(j=0..3) (−1)^j a₀^(−j−1) ν^j,     √a := Σ_(j=0..3) binom(1/2, j) a₀^(1/2−j) ν^j,
+    e^a := e^(a₀) Σ_(j=0..3) ν^j/j!.
+
+Then J_p(fg) = (J_p f)(J_p g), J_p(1/f) = 1/J_p f, J_p √f = √(J_p f) and J_p e^f = e^(J_p f), because the Taylor
+coefficients of order at most 3 of a product or of a composition depend only on those of the factors, and
+ν⁴ = 0 in this product. An enclosure of a jet on a set is a family of closed intervals (I_α)_(|α|≤3) containing the
+jet at every point of the set and for every approximant of the kind considered. Intervals are added and multiplied by
+the endpoint rules [p₁, p₂] + [q₁, q₂] = [p₁ + q₁, p₂ + q₂] and [p₁, p₂][q₁, q₂] = [min, max] of the four products
+p_i q_j. For a jet whose constant term lies in an interval [p₁, p₂], the coefficient e^(a₀) is increasing in a₀ and
+is enclosed by its values at p₁ and p₂; when p₁ > 0, so are the coefficients a₀^(−j−1) and a₀^(1/2−j), which are
+monotone in a₀.
+
+**Lemma {#lem:tl5-jet-enclosure}** (The components on a box and at a point.) Let 𝔟 be a box in Π with centre c.
+Enclose, for every field and |γ| ≤ 5, the coefficient F_γ on 𝔟 by [[lem:tl5-field-box]]; enclose the jets of x and
+of ξ = ξ_a + (t + 1)h_ξ on 𝔟 (constant terms ranging over 𝔟, the coefficient 1 at (0, 0, 1) for x and h_ξ at
+(1, 0, 0) for ξ, the others 0); and evaluate [[eq:tl5-chain]], [[eq:tl5-derivatives]], [[eq:tl5-frame-derivatives]]
+and [[eq:tl5-components]] with jets, by the rules of [[def:tl5-jets]] and in the order fixed in [[sec:tl5-formula]],
+the jet of ∂^δF (|δ| ≤ 2) having the coefficients ((α + δ)!/α!) F_(α+δ). Wherever a reciprocal or a square root is
+formed, suppose the enclosure of the constant term is a positive interval. Then the result encloses J_p f_ab on 𝔟
+for each ab, for every approximant of the kind. The same evaluation with the intervals J^F_γ(c) at the single point
+c gives enclosures J^ab_α(c) of (f_ab)_α(c); with jets of order 0 it gives an interval containing f_ab(c) for every
+approximant of the kind.
+
+*Proof.* The jets the evaluation starts from contain, at every p ∈ 𝔟 and for every approximant, the jets at p of
+the functions they stand for: for the fields by [[lem:tl5-field-box]], since the coefficient at α of the jet of
+∂^δF at p is ((α + δ)!/α!) F_(α+δ)(p), and for x and ξ because these are affine in (t, x). Each step is a sum, a
+product, a reciprocal, a square root or an exponential of jets with this property; by [[def:tl5-jets]] the exact
+results are the jets at p of the corresponding functions, and the endpoint rules return intervals containing every
+value the operation takes on the given intervals. Induction over the steps gives the claim on 𝔟; at c the same
+argument applies with [[lem:tl5-centre]] in place of [[lem:tl5-field-box]]. ∎
+
+**Definition {#def:tl5-certificate}** (The number of a box.) For a box 𝔟 with centre c and half-widths h, let
+
+    κ_ab(𝔟) := Σ_(|α|≤2) max|J^ab_α(c)| h^α + Σ_(|α|=3) max|I^ab_α| h^α,      κ(𝔟) := max_ab κ_ab(𝔟),
+                                                                                       {#eq:tl5-certificate}
+
+with J^ab_α(c) and I^ab_α the enclosures of [[lem:tl5-jet-enclosure]] at c and on 𝔟, formed in the order fixed in
+[[sec:tl5-formula]]. By [[lem:tl5-taylor]], sup_𝔟 max_ab |f_ab| ≤ κ(𝔟) for every approximant of the kind.
+[[sec:tab-d-boxes]] gives, for every box of the subdivisions below, an integer v with κ(𝔟) ≤ v × 10⁻⁶. Another order
+of the same operations also gives enclosures, by the same induction, and the number it gives in place of κ(𝔟) also
+bounds sup_𝔟 max_ab |f_ab|; it need not equal κ(𝔟), and the tables bound κ(𝔟) itself. At a point p of G,
+[[sec:tab-d-points]] gives an integer v such that the eight intervals of [[lem:tl5-jet-enclosure]] (jets of order 0)
+containing the values f_ab(p) lie in [−vu, vu], with the unit u stated there.
+
+#### The bounds {#sec:tl5-bounds}
+
+Let d_k := (1 − cos(π/32))(3/2)^k for 0 ≤ k ≤ 9 and d_10 := 1/4. The grid G consists of the 24 × 24 × 28 = 16,128
+points (t_p, t_q, x_r) with t_p := (2p − 23)/24 (0 ≤ p, q ≤ 23) and x_r running over the midpoints of the twenty
+intervals [−1 + d_k, −1 + d_(k+1)] and [1 − d_(k+1), 1 − d_k] (0 ≤ k ≤ 9) and the eight numbers
+−3/4 + (2r + 1)·3/32 (0 ≤ r ≤ 7); [[sec:tab-d-points]] numbers them x_0 < x_1 < … < x_27.
+
+**Lemma {#lem:tl5-positive}** (Positivity.) Let 𝔟 be one of the boxes of the subdivision in the proof of
+[[prop:tl5-box-first]], taken with the first kind, or of the subdivisions in the proof of [[prop:tl5-boxes-second]],
+taken with the second kind, and let c be a point of G. For that kind the enclosure of R on 𝔟 by [[lem:tl5-field-box]]
+(γ = 0) lies in [1.80, ∞), and for either kind J^R_0(c) lies in [1.17, ∞). In the evaluations of
+[[lem:tl5-jet-enclosure]] on 𝔟 and at its centre, for that kind, and at c, for either kind, the constant term of
+every reciprocal and of every square root formed is a positive interval.
+
+*Proof.* The lower ends of J^R_0(c) and of the enclosure of R on 𝔟 are the first numbers that the entries of
+[[sec:tab-d-points]] and [[sec:tab-d-boxes]] require, and those sections record that they exceed 1.172 at every
+point of G, for either kind, and 1.807, 4.431 and 2.549 on the boxes of Π*, of Π₁, Π₂ and Π₃, and of Π₄ (the boxes of
+[[prop:tl5-box-first]] and [[prop:tl5-boxes-second]]). The enclosure of R at the centre of 𝔟 is J^R_0 there, which
+lies inside the enclosure on 𝔟. The other quantities that are inverted or square-rooted are cosh ξ, cosh ξ · h_ξ a,
+1 + x, 1 − x, w = (1 + x)(1 − x), μ and Ω². The constant terms of e^ξ and e^(−ξ) are positive, hence so is that of
+cosh ξ. The boxes and the points lie in Π, so the constant terms of 1 ± x lie in [1 − x₁, 1 + x₁], and that of w is a
+product of positive intervals. The constant terms of e^S and of Ω² = e^(2W) are positive, and that of
+μ = 2√w · e^S · (1/R) is a product of positive intervals. ∎
+
+**Proposition {#prop:tl5-points}** (The residuals at the points of G.) At every point of G and for every ab, every
+approximant of the first kind satisfies |f^(1)_ab| ≤ 2.42 × 10⁻³ and every approximant of the second kind satisfies
+the bound |f^(2)_ab| ≤ 3.73 × 10⁻⁵. Two approximants of the same kind have residuals that differ by at most
+1.3 × 10⁻⁷ at every point of G. The largest values are taken by f_ll at (−23/24, 23/24, −21/32), where |f^(1)_ll|
+lies in [2.4141, 2.4143] × 10⁻³, and at (−23/24, 23/24, x₆), x₆ := −1 + (d₆ + d₇)/2, where |f^(2)_ll| lies in
+[3.715, 3.728] × 10⁻⁵. In particular 2.41 × 10⁻³, the value of |f^(1)_ll| at (−23/24, 23/24, −21/32) rounded to
+three significant figures, is not an upper bound for |f^(1)_ll| on G; the least number with three significant
+figures that is an upper bound is 2.42 × 10⁻³.
+
+*Proof.* By [[lem:tl5-positive]], [[lem:tl5-jet-enclosure]] applies with jets of order 0 at every point of G, with
+the intervals J^F_γ of [[lem:tl5-centre]], and gives eight intervals containing the values f_ab there for every
+approximant of the kind. [[sec:tab-d-points]] lists, for each kind and each point, an integer v with these intervals
+in [−vu, vu], where u = 10⁻⁵ for the first kind and u = 10⁻⁷ for the second; the largest entries are 242 and 373,
+which gives the first two bounds. The same section lists, for each (p, q), an integer w_pq such that, for either
+kind, each of these intervals at the points (t_p, t_q, x_r) has width at most w_pq × 10⁻⁹. The largest is 128. The
+residuals of two approximants of one kind lie in the same interval, so they differ by at most 1.28 × 10⁻⁷, which is
+at most 1.3 × 10⁻⁷.
+
+That section lists also the interval of f_ll at the two points named: [−2.41424, −2.41411] × 10⁻³ for the first kind
+at (t_0, t_23, x_10) = (−23/24, 23/24, −21/32), and [−3.72733, −3.71597] × 10⁻⁵ for the second kind at
+(t_0, t_23, x_6). So there the values satisfy |f^(1)_ll| ∈ [2.41411, 2.41424] × 10⁻³ ⊂ [2.4141, 2.4143] × 10⁻³
+and |f^(2)_ll| ∈ [3.71597, 3.72733] × 10⁻⁵ ⊂ [3.715, 3.728] × 10⁻⁵. At these two points the other seven intervals
+lie in [−2.15 × 10⁻⁴, 2.15 × 10⁻⁴] and [−1.39 × 10⁻⁶, 1.39 × 10⁻⁶], and at every other point of G the entry of the
+table is at most 239 for the first kind and 364 for the second. Since 2.41411 × 10⁻³ > 2.39 × 10⁻³ and
+3.71597 × 10⁻⁵ > 3.64 × 10⁻⁵, the largest values of max_ab |f_ab| over G are those of f_ll at the two points named.
+Finally 2.41411 × 10⁻³ > 2.41 × 10⁻³. ∎
+
+**Proposition {#prop:tl5-box-first}** (The first kind on one box.) On Π* := [−1/2, 0] × [−1/2, 0] × [0, 1/4], every
+approximant of the first kind satisfies
+
+    sup_(Π*) max_ab |f^(1)_ab| ≤ 3.01 × 10⁻⁴.
+
+*Proof.* Divide Π* into the 32³ = 32,768 boxes of half-widths (1/128, 1/128, 1/256). By [[lem:tl5-positive]],
+[[lem:tl5-jet-enclosure]] applies on each box 𝔟 and at its centre, and by [[def:tl5-certificate]] the supremum of
+max_ab |f^(1)_ab| over 𝔟 is at most κ(𝔟) for every approximant of the first kind, since κ(𝔟) is formed with the
+intervals J^F_γ and the constants Λ^F_γ of [[lem:tl5-centre]]. [[sec:tab-d-boxes]] gives an integer v with
+κ(𝔟) ≤ v × 10⁻⁶ for each of the boxes; the largest is 299, and 2.99 × 10⁻⁴ ≤ 3.01 × 10⁻⁴. ∎
+
+**Proposition {#prop:tl5-boxes-second}** (The second kind on four boxes.) Let Π₁ := I_t × I_σ × [−21/32, −41/64],
+Π₂ := I_t × I_σ × X₉, Π₃ := I_t × I_σ × X₈ and Π₄ := [−1/2, −3/8] × [3/8, 1/2] × [5/8, 11/16], where
+I_t := [−31/32, −15/16], I_σ := [15/16, 31/32] and X_k is the eighth of the sixteen equal subintervals of
+[−1 + d_k, −1 + d_(k+1)] counted from the left. Every approximant of the second kind satisfies
+
+    sup_(Πi) max_ab |f^(2)_ab| ≤ 5.0 × 10⁻⁴   (i = 1, 2, 3, 4);
+
+the bounds proved are 6.1 × 10⁻⁵, 4.92 × 10⁻⁴, 4.89 × 10⁻⁴ and 1.74 × 10⁻⁴. Each Πi contains a point of G at which
+every approximant of the first kind has |f^(1)_ll| ≥ 1.09 × 10⁻³: (−23/24, 23/24, −21/32), (−23/24, 23/24,
+−1 + (d₉ + d_10)/2), (−23/24, 23/24, −1 + (d₈ + d₉)/2) and (−11/24, 11/24, 21/32), where it is at least
+2.414, 2.387, 2.347 and 1.095 × 10⁻³.
+
+*Proof.* Divide Π₁ into 8³ equal boxes, Π₂ and Π₃ into 4³ and Π₄ into 16³. As in the proof of
+[[prop:tl5-box-first]], [[sec:tab-d-boxes]] gives an integer v with κ(𝔟) ≤ v × 10⁻⁶ for each of the 4,736 boxes, and
+the largest for Π₁, Π₂, Π₃ and Π₄ are 61, 492, 489 and 174. The four points are (t_0, t_23, x_10), (t_0, t_23, x_9),
+(t_0, t_23, x_8) and (t_6, t_17, x_17). Since t_0 = −23/24 ∈ I_t and t_23 = 23/24 ∈ I_σ, the first lies in Π₁
+(x_10 = −21/32 is the left end of its third factor), the second and the third lie in Π₂ and Π₃ (x_9 and x_8 are the
+right ends of X₉ and X₈), and the fourth lies in Π₄. [[sec:tab-d-points]] lists the intervals of f^(1)_ll at these
+points: [−2.41424, −2.41411] × 10⁻³, [−2.38766, −2.38753] × 10⁻³, [−2.34786, −2.34773] × 10⁻³ and
+[1.09560, 1.09563] × 10⁻³. Their ends nearest 0 give the four lower bounds. ∎
+
+**Remark {#rem:tl5-how-checked}** (Checking a row.) Each entry of the tables is a finite calculation with the printed
+coefficients, the number ε₀, the constants Λ^F_γ and the rules of [[def:tl5-jets]], in the order fixed in
+[[sec:tl5-formula]]. [[sec:tab-d-worked]] carries one box of [[prop:tl5-box-first]] through it completely: its
+intervals at the centre, the constants Λ^F_γ, the enclosures of [[lem:tl5-field-box]], the jets of the quantities of
+[[eq:tl5-components]] for the component that attains κ(𝔟), the coefficients of all eight components and the sum
+[[eq:tl5-certificate]]. A printed interval contains the one these rules give, and a printed number is at least the
+one these rules give; [[sec:tab-d-tables]] says where they differ.
+
+### The characteristic problem in the gauge {#sec:tl5-cip}
+
+This section proves the local existence, uniqueness and continuation of the characteristic problem in the gauge for
+smooth data ([[thm:tl5-cip]]); these are the properties (F1)–(F3) that [[lem:tl5-continuation]] uses. Uniqueness is
+proved for vacuum metrics in double-null form, without any symmetry ([[prop:tl5-cip-unique]]): two of them that agree
+along the two data hypersurfaces have the same derivatives of all orders there ([[lem:tl5-cip-jets]]), so one smooth
+extension across the hypersurfaces serves both, and local harmonic coordinates reduce the comparison to the uniqueness
+of the Cauchy problem for linear wave equations. Existence comes from [[thm:std-ctg-neighbourhood]], through double-null
+coordinates on its development ([[lem:tl5-cip-chart]]); the symmetry of the solution, and with it the form of the class,
+follows from the uniqueness. Everything is done on the five-manifold, in charts of S³, so the axes play no special role
+([[rem:tl5-cip-axes]]). The data of [[def:tl5-problem]] are not smooth, but they are smooth on the stages 1/2 ≤ v ≤ 7/2
+and v ≥ 7/2 of the outgoing cone; the theorem applies to each stage, and the solutions glue to the seed and to each
+other in class C³ ([[cor:tl5-cip-staged]]).
+
+#### Metrics in double-null form {#sec:tl5-cip-form}
+
+Write 𝒬 := ℝ² × S³, with coordinates (u, v) on ℝ² and S³ ⊂ ℂ² the unit sphere, and on S³ the function
+x := |z₁|² − |z₂|² and the angles φ_i := arg z_i, which with x form a chart of {|x| < 1}. The group G = O(2) × O(2) of
+[[sec:class]] acts on S³ ⊂ ℂ² = ℝ² × ℝ², hence on 𝒬, trivially on (u, v); in the chart (x, φ1, φ2) the rotations are
+φ_i ↦ φ_i + c_i and the reflections φ_i ↦ −φ_i. A box is a set I × J × S³ with I, J compact intervals; a function, a
+tensor field or a map on a box is smooth if all its partial derivatives, taken in charts at interior points, extend
+continuously to the box. We use coordinates (u, v, y^A), y a chart of S³, with indices A, B, C, D, E running over 1, 2,
+3; the spheres {u, v constant} are the leaves.
+
+**Definition {#def:tl5-cip-null}** (Double-null form.) A smooth metric g on a box, or on an open subset of 𝒬, is in
+double-null form if g(∂_v, ∂_v) = 0, g(∂_v, X) = 0 for every X tangent to the leaves, g⁻¹(dv, dv) = 0,
+g(∂_u, ∂_v) < 0, and the metric γ that g induces on the leaves is positive definite.
+
+**Lemma {#lem:tl5-cip-form}** (The form.) (a) A smooth metric g is in double-null form if and only if, in every chart
+y of S³,
+
+    g = −2e^(2W) (du ⊗ dv + dv ⊗ du) + γ_AB (dy^A − b^A du) ⊗ (dy^B − b^B du)                  {#eq:tl5-cip-form}
+
+with W, b^A and γ_AB smooth and γ positive definite; then g is Lorentzian, and with e₃ := ∂_u + b^A∂_A and e₄ := ∂_v,
+
+    g⁻¹ = −(e^(−2W)/2) (e₃ ⊗ e₄ + e₄ ⊗ e₃) + γ^(AB) ∂_A ⊗ ∂_B.
+
+(b) If g is in double-null form and G-invariant, then on {|x| < 1} it is a metric of the class in the gauge of
+[[sec:cone-constraint]], with β := b^x and with R > 0, P and Q given by R⁶ := 16 det γ, e^(2P) := 2γ_(φ1φ1)/(R²(1 + x))
+and e^(2Q) := 2γ_(φ2φ2)/(R²(1 − x)), where γ and det γ are taken in the chart (x, φ1, φ2). Conversely, a smooth metric
+of the class in the gauge is G-invariant and in double-null form.
+
+*Proof.* (a) Put θ^A := dy^A − b^A du; the frame (e₃, e₄, ∂_A) is dual to (du, dv, θ^A). If g has the form
+[[eq:tl5-cip-form]], then g(∂_v, ∂_v) = 0, g(∂_v, ∂_A) = 0 and g(∂_u, ∂_v) = −2e^(2W) < 0; in this frame g is block
+diagonal, with the block ((0, −2e^(2W)), (−2e^(2W), 0)) on (e₃, e₄) and γ on the leaves, so g is Lorentzian, its inverse
+is the one stated, and g⁻¹(dv, dv) = 0 since dv(e₃) = dv(∂_A) = 0. Conversely, let g be in double-null form, and define
+W and b by g(∂_u, ∂_v) = −2e^(2W) and b^A := −γ^(AB) g(∂_u, ∂_B). Then g minus the right side of [[eq:tl5-cip-form]] is
+c du ⊗ du with c := g(∂_u, ∂_u) − γ_AB b^A b^B, so in the frame above the (e₃, e₄) block of g is
+((c, −2e^(2W)), (−2e^(2W), 0)); its inverse has the entry −c e^(−4W)/4 in the place of (dv, dv), and g⁻¹(dv, dv) = 0
+gives c = 0.
+
+(b) The rotations act by translations of φ1 and φ2, so the components of g in the chart (u, v, x, φ1, φ2) do not depend
+on φ1, φ2. The reflection φ1 ↦ −φ1 maps ∂_(φ1) to −∂_(φ1) and fixes ∂_u, ∂_v, ∂_x and ∂_(φ2), so its invariance gives
+g(∂_(φ1), Y) = 0 for these Y; likewise for φ2. Hence γ is diagonal and b^(φi) = −γ^(φiφi) g(∂_u, ∂_(φi)) = 0. With R,
+P, Q as stated, γ_(φ1φ1) = R² ((1 + x)/2) e^(2P), γ_(φ2φ2) = R² ((1 − x)/2) e^(2Q), and
+γ_xx = det γ/(γ_(φ1φ1)γ_(φ2φ2)) = R² e^(−2(P + Q))/(4(1 − x²)) = G_x; so [[eq:tl5-cip-form]] is the metric of
+[[sec:cone-constraint]], in which −4e^(2W) du dv stands for −2e^(2W) (du ⊗ dv + dv ⊗ du). Conversely, that metric has
+the form [[eq:tl5-cip-form]] on {|x| < 1}, with components independent of φ1, φ2 and with no term that contains exactly
+one dφ_i, so it is invariant under G there, and on the whole box by continuity; it is in double-null form on {|x| < 1}
+by (a), and at the axes by continuity, γ being positive semi-definite there and nondegenerate, as a vector X tangent to
+a leaf with γ(X, ·) = 0 has g(X, ·) = 0. ∎
+
+**Lemma {#lem:tl5-cip-axis}** (Regularity at the axes.) (a) Let g be a smooth G-invariant metric in double-null form on
+a box I × J × S³. Then the functions R, P, Q, W and β of [[lem:tl5-cip-form]] (b) are the restrictions to
+I × J × (−1, 1) of smooth functions of (u, v, x) on I × J × [−1, 1].
+
+(b) Let J be an interval, k a nonnegative integer or ∞, and R > 0, P, Q functions on J × [−1, 1] whose partial
+derivatives ∂_v^j∂_x^l with j ≤ k exist and are continuous, with P + 2Q = 0 at x = 1 and 2P + Q = 0 at x = −1. Then the
+metrics
+
+    R² e^(−2(P + Q)) dx²/(4(1 − x²)) + R² ((1 + x)/2) e^(2P) dφ1² + R² ((1 − x)/2) e^(2Q) dφ2²
+
+on {|x| < 1} ⊂ S³, one for each v ∈ J, extend to Riemannian metrics on S³ whose components in every chart y of S³ have
+continuous partial derivatives ∂_v^j∂_y^α for j ≤ k.
+
+*Proof.* (a) G acts transitively on each set {x = c} ⊂ S³, a torus or, for c = ±1, a circle, so a G-invariant function f
+on the box is f = F(u, v, x) for a function F on I × J × [−1, 1]. Let ω(ϑ) := (cos ϑ, sin ϑ) ∈ S³ ⊂ ℂ², so that
+x(ω(ϑ)) = cos 2ϑ, and E(u, v, ϑ) := f(u, v, ω(ϑ)), a smooth function on I × J × ℝ. The rotations (z₁, z₂) ↦ (−z₁, z₂)
+and (z₁, z₂) ↦ (z₁, −z₂) map ω(ϑ) to ω(π − ϑ) and to ω(−ϑ), so E is even about ϑ = 0 and about ϑ = π/2, and ∂_ϑE is odd
+about both. Hence ∂_ϑE(u, v, ϑ) = ϑ ∫₀¹ ∂_ϑ²E(u, v, tϑ) dt and sin 2ϑ = ϑ ∫₀¹ 2 cos(2tϑ) dt, the last integral being
+positive for |ϑ| < π/4, and likewise about π/2; so Ẽ := −∂_ϑE/(2 sin 2ϑ) extends from 0 < ϑ < π/2 to a smooth function
+on I × J × (−π/4, 3π/4), again even about 0 and about π/2. For 0 < ϑ < π/2, x = cos 2ϑ gives
+∂_xF(u, v, cos 2ϑ) = Ẽ(u, v, ϑ). By induction, ∂_x^l F(u, v, cos 2ϑ) = E_l(u, v, ϑ) with E_l smooth and even about 0 and
+π/2, so every partial derivative ∂_u^i∂_v^j∂_x^l F, as a function of (u, v, ϑ) with 0 < ϑ < π/2, extends continuously to
+0 ≤ ϑ ≤ π/2; by the mean value theorem, F extended by continuity to x = ±1 is smooth on I × J × [−1, 1].
+
+W = (ln(−g(∂_u, ∂_v)/2))/2 and β = dx(b), with b^A = −γ^(AB) g(∂_u, ∂_B), are smooth and G-invariant, since G acts on S³
+alone and preserves ∂_u, ∂_v and the leaves. With the round metric
+γ₀ := dx²/(4(1 − x²)) + ((1 + x)/2) dφ1² + ((1 − x)/2) dφ2² of S³, whose determinant in the chart (x, φ1, φ2) is 1/16,
+R³ = (det γ/det γ₀)^(1/2) in every chart, a smooth positive G-invariant function. The field ∂_(φ1), which generates the
+rotations of z₁, is smooth on S³ and vanishes exactly on {x = −1}; so γ(∂_(φ1), ∂_(φ1)) is smooth and G-invariant, equal
+to K₁(u, v, x) with K₁ smooth on I × J × [−1, 1] and zero at x = −1, and K₁ = (1 + x) K with
+K := ∫₀¹ ∂_xK₁(u, v, −1 + t(1 + x)) dt smooth. By compactness γ ≥ c γ₀ for some c > 0, so K ≥ c
+γ₀(∂_(φ1), ∂_(φ1))/(1 + x) = c/2, and e^(2P) = 2K/R² shows that P is smooth. Likewise for Q, with ∂_(φ2) and x = 1.
+
+(b) On {|x| < 1}, x and the angles form charts, in which the components are R² e^(−2(P + Q))/(4(1 − x²)),
+R² ((1 + x)/2) e^(2P) and R² ((1 − x)/2) e^(2Q). Near {x = 1}, where z₁ ≠ 0, take the chart (φ1, ξ¹, ξ²) with
+z₂ = ξ¹ + iξ², and put ρ² := |z₂|², so that 1 − x = 2ρ². With A := R² e^(−2(P + Q))/(1 − ρ²), B := R² e^(2Q) and
+C := R² (1 − ρ²) e^(2P), taken at x = 1 − 2ρ², the metric is A dρ² + B ρ² dφ2² + C dφ1², that is
+
+    B ((dξ¹)² + (dξ²)²) + ((A − B)/(4ρ²)) (d(ρ²))² + C dφ1²,
+
+since dρ² + ρ² dφ2² = (dξ¹)² + (dξ²)² and 4ρ² dρ² = (d(ρ²))². As functions of (v, ρ²), A, B and C have continuous
+derivatives ∂_v^j∂_(ρ²)^l for j ≤ k, and A = B at ρ = 0, since P + 2Q = 0 at x = 1; so
+(A − B)/ρ² = ∫₀¹ ∂₂(A − B)(v, tρ²) dt, ∂₂ denoting the derivative in the second variable, has such derivatives as well.
+With ρ² = (ξ¹)² + (ξ²)², the components in this chart have continuous derivatives ∂_v^j∂_ξ^α for j ≤ k, and the metric
+is positive definite, equal to B ((dξ¹)² + (dξ²)²) + C dφ1² at ρ = 0. Near {x = −1} the same holds with z₁ and z₂
+exchanged and 2P + Q = 0. Other charts differ from these by diffeomorphisms of S³. ∎
+
+**Lemma {#lem:tl5-cip-causal}** (Causal structure.) Let g be in double-null form on an open set 𝒪 ⊂ 𝒬, time-oriented
+so that e₃ and e₄ are future directed.
+
+(a) For every future directed causal vector X ≠ 0, du(X) ≥ 0, dv(X) ≥ 0, du(X) + dv(X) > 0 and
+γ(X′, X′) ≤ 4e^(2W) du(X) dv(X), where X′ := X − du(X) e₃ − dv(X) e₄ is tangent to the leaves.
+
+(b) Let ψ₁, ψ₂ be smooth functions of one variable with ψ₁′, ψ₂′ ≥ 0, and τ := u + v + ψ₁(u) + ψ₂(v). Then τ is
+strictly increasing along future directed causal curves and g⁻¹(dτ, dτ) < 0, so every level set of τ is a smooth
+spacelike hypersurface, acausal in 𝒪. Each of the sets {u < a}, {v < b} and {τ < c}, and every union of such sets, is a
+past set: a past directed causal curve that starts in it stays in it.
+
+(c) e₄ = −2e^(2W) ∇u and e₃ = −2e^(2W) ∇v, and ∇_(∇w)∇w = 0 for w = u, v; so the integral curves of e₄ and of e₃ are
+null pregeodesics.
+
+*Proof.* (a) Write X = λe₃ + μe₄ + X′ with λ = du(X), μ = dv(X). Then g(X, X) = −4e^(2W)λμ + γ(X′, X′) ≤ 0, so
+λμ ≥ γ(X′, X′)/(4e^(2W)) ≥ 0. As e₃ + e₄ is future directed and timelike, g(X, e₃ + e₄) = −2e^(2W)(λ + μ) < 0, so
+λ + μ > 0, and with λμ ≥ 0 both are non-negative. (b) dτ(X) = (1 + ψ₁′)du(X) + (1 + ψ₂′)dv(X) > 0 by (a), and by the
+inverse in [[lem:tl5-cip-form]] (a), g⁻¹(du, du) = g⁻¹(dv, dv) = 0 and g⁻¹(du, dv) = −e^(−2W)/2, so
+g⁻¹(dτ, dτ) = −(1 + ψ₁′)(1 + ψ₂′) e^(−2W) < 0. A causal curve meets a level set of τ at most once, and along a past
+directed causal curve u, v and τ do not increase. (c) By the inverse in [[lem:tl5-cip-form]] (a), ∇u = −(e^(−2W)/2) e₄
+and ∇v = −(e^(−2W)/2) e₃. For w = u, v, g(∇w, ∇w) = 0 everywhere, and as ∇∇w is symmetric,
+g(∇_(∇w)∇w, Y) = ∇∇w(Y, ∇w) = Y(g(∇w, ∇w))/2 = 0 for every Y. ∎
+
+**Lemma {#lem:tl5-cip-frame}** (The vacuum equations in double-null form.) Let g be in double-null form, with
+[[eq:tl5-cip-form]] in a chart y, e₃ := ∂_u + b^A∂_A and e₄ := ∂_v, and put
+
+    χ_AB := ∂_vγ_AB/2,    χ̲_AB := (e₃γ_AB + γ_CB ∂_Ab^C + γ_AC ∂_Bb^C)/2,    ζ_A := e^(−2W) γ_AB ∂_vb^B/4,
+
+with indices raised by γ, trχ := χ_A^A, |χ|² := χ_A^B χ_B^A, ⟨χ, χ̲⟩ := χ_A^B χ̲_B^A, likewise for χ̲, and |dW|² :=
+γ^(AB) ∂_AW ∂_BW, ⟨ζ, dW⟩ := γ^(AB) ζ_A ∂_BW, |ζ|² := γ^(AB) ζ_A ζ_B. Let ∇̸, Γ̸, Ric̸ and Δ̸ be the Levi-Civita
+connection, its Christoffel symbols, the Ricci tensor and the Laplacian of γ on the leaves, and put (div̸ χ)_A :=
+γ^(BC) ∇̸_B χ_CA, div̸ ζ := γ^(AB) ∇̸_A ζ_B, (ℒ₃ζ)_A := e₃(ζ_A) + ∂_Ab^B ζ_B and (ℒ₃χ)_AB := e₃(χ_AB) + ∂_Ab^C χ_CB +
+∂_Bb^C χ_AC. Then
+
+    Ric(e₄, e₄) = −∂_v trχ + 2∂_vW trχ − |χ|²,
+    Ric(e₃, e₃) = −e₃(trχ̲) + 2e₃(W) trχ̲ − |χ̲|²,
+    Ric(e₄, ∂_A) = ∂_vζ_A + trχ ζ_A − ∂_A∂_vW + trχ ∂_AW + (div̸ χ)_A − ∂_A trχ,
+    Ric(e₃, ∂_A) = −(ℒ₃ζ)_A − trχ̲ ζ_A − ∂_A(e₃W) + trχ̲ ∂_AW + (div̸ χ̲)_A − ∂_A trχ̲,
+    Ric(∂_A, ∂_B) = (e^(−2W)/2) (∂_vχ̲_AB + (ℒ₃χ)_AB + trχ χ̲_AB + trχ̲ χ_AB − 2χ_A^C χ̲_CB − 2χ̲_A^C χ_CB)
+                    − 2∇̸_A∇̸_BW − 2∂_AW ∂_BW − 2ζ_A ζ_B + Ric̸_AB,
+    Ric(e₃, e₄) = −2e₃(∂_vW) − e₃(trχ) − ⟨χ, χ̲⟩ + 2e^(2W) (Δ̸W − div̸ ζ + 2|dW|² − 4⟨ζ, dW⟩ − 2|ζ|²).
+                                                                                                {#eq:tl5-cip-ricci}
+
+*Proof.* The commutators of the frame are [e₄, e₃] = ∂_vb^A ∂_A, [∂_A, e₃] = ∂_Ab^B ∂_B and [∂_A, e₄] = [∂_A, ∂_B] = 0;
+the products are g(e₃, e₄) = −2e^(2W) and g(∂_A, ∂_B) = γ_AB, all others vanishing. Put a_A := ∂_AW + ζ_A and
+a̲_A := ∂_AW − ζ_A, and write ∇_3 := ∇_(e₃), ∇_4 := ∇_(e₄), ∇_A := ∇_(∂_A). The Koszul formula
+2g(∇_XY, Z) = Xg(Y, Z) + Yg(X, Z) − Zg(X, Y) + g([X, Y], Z) − g([X, Z], Y) − g([Y, Z], X), evaluated on the frame, gives
+
+    ∇_4e₄ = 2∂_vW e₄,    ∇_3e₃ = 2e₃(W) e₃,    ∇_4e₃ = 2e^(2W) a^A ∂_A,    ∇_3e₄ = 2e^(2W) a̲^A ∂_A,
+    ∇_Ae₄ = ∇_4∂_A = χ_A^B ∂_B + a_A e₄,    ∇_Ae₃ = χ̲_A^B ∂_B + a̲_A e₃,    ∇_3∂_A = ∇_Ae₃ − ∂_Ab^B ∂_B,
+    ∇_A∂_B = Γ̸^C_AB ∂_C + (e^(−2W)/2) (χ̲_AB e₄ + χ_AB e₃).                                    {#eq:tl5-cip-connection}
+
+For instance 2g(∇_Ae₄, e₃) = ∂_A g(e₄, e₃) − g([∂_A, e₃], e₄) − g([e₄, e₃], ∂_A) = −2∂_A e^(2W) − γ_AB ∂_vb^B, which is
+−4e^(2W) a_A, and 2g(∇_Ae₄, ∂_B) = ∂_vγ_AB; the other entries follow in the same way, and
+∇_4e₃ − ∇_3e₄ = [e₄, e₃] checks the third and fourth. With R(Z, X)Y := ∇_Z∇_XY − ∇_X∇_ZY − ∇_([Z, X])Y,
+
+    Ric(X, Y) = θ³(R(e₃, X)Y) + θ⁴(R(e₄, X)Y) + γ^(CD) g(R(∂_C, X)Y, ∂_D),
+
+where θ³(V) := −e^(−2W) g(V, e₄)/2 and θ⁴(V) := −e^(−2W) g(V, e₃)/2 are the components of V along e₃ and e₄.
+
+For Ric(e₄, e₄) the first two terms vanish, R being antisymmetric in its last two slots after lowering. The ∂_D
+component of R(∂_C, e₄)e₄ = ∇_C(2∂_vW e₄) − ∇_4(χ_C^B ∂_B + a_C e₄), paired by g, is
+2∂_vW χ_CD − γ_BD ∂_vχ_C^B − χ_C^B χ_BD, and the contraction with γ^(CD) is the first line. For Ric(e₃, e₃) the same
+steps with e₃, χ̲, a̲ give the second line: the term −∇_([∂_C, e₃])e₃ = −∂_Cb^B ∇_Be₃ and the term −∂_Bb^E ∂_E of ∇_3∂_B
+contribute −∂_Cb^B χ̲_B^C and +χ̲_E^B ∂_Bb^E to the contraction, which cancel.
+
+For Ric(e₄, ∂_A): θ³(R(e₃, ∂_A)e₄) = 0; the e₄ component of R(e₄, ∂_A)e₄ = ∇_4(χ_A^B ∂_B + a_A e₄) − ∇_A(2∂_vW e₄) is
+χ_A^B a_B + ∂_va_A − 2∂_A∂_vW; and since g(∇_C∇_Ae₄, ∂_D) = γ_BD ∂_Cχ_A^B + γ_ED Γ̸^E_CB χ_A^B + a_A χ_CD, the
+contraction of R(∂_C, ∂_A)e₄ is (div̸ χ)_A − ∂_A trχ + a_A trχ − χ_A^B a_B. The sum, with a = dW + ζ, is the third
+line. For Ric(e₃, ∂_A) the same steps, with the extra term −∇_([e₃, ∂_A])e₃ = ∂_Ab^B ∇_Be₃, give
+θ³(R(e₃, ∂_A)e₃) = χ̲_A^B a̲_B + e₃(a̲_A) + ∂_Ab^B a̲_B − 2∂_A(e₃W) and the contraction
+(div̸ χ̲)_A − ∂_A trχ̲ + a̲_A trχ̲ − χ̲_A^B a̲_B; as e₃(∂_AW) + ∂_Ab^B ∂_BW = ∂_A(e₃W), the sum is the fourth line.
+
+For Ric(∂_A, ∂_B): from g(∇_A∂_B, e₃) = −χ̲_AB, g(∇_4∂_B, e₃) = −2e^(2W) a_B and [[eq:tl5-cip-connection]],
+
+    θ⁴(R(e₄, ∂_A)∂_B) = (e^(−2W)/2) (∂_vχ̲_AB − χ_B^C χ̲_AC) − ∇̸_Aa_B − 2∂_AW a_B + a_B a̲_A,
+
+and in the same way, the terms of [e₃, ∂_A] and of ∇_3∂_B combining into ℒ₃χ,
+
+    θ³(R(e₃, ∂_A)∂_B) = (e^(−2W)/2) ((ℒ₃χ)_AB − χ̲_B^C χ_AC) − ∇̸_Aa̲_B − 2∂_AW a̲_B + a̲_B a_A;
+
+the contraction of R(∂_C, ∂_A)∂_B is, by the last line of [[eq:tl5-cip-connection]],
+Ric̸_AB + (e^(−2W)/2)(trχ χ̲_AB + trχ̲ χ_AB − χ_A^C χ̲_CB − χ̲_A^C χ_CB). Since χ_B^C χ̲_AC = χ̲_A^C χ_CB,
+a + a̲ = 2dW and a_B a̲_A + a̲_B a_A = 2∂_AW ∂_BW − 2ζ_A ζ_B, the sum is the fifth line.
+
+For Ric(e₃, e₄): θ³(R(e₃, e₃)e₄) = 0, and R(e₄, e₃)e₄ = ∇_4(2e^(2W) a̲^B ∂_B) − ∇_3(2∂_vW e₄) − ∂_vb^B ∇_Be₄ has, as
+g(∇_3e₄, e₃) = 0 and ∂_vb^B = 4e^(2W) ζ^B, the e₄ component 2e^(2W) a̲^B a_B − 2e₃(∂_vW) − 4e^(2W) ζ^B a_B; the
+contraction of R(∂_C, e₃)e₄ = ∇_C(2e^(2W) a̲^B ∂_B) − ∇_3(χ_C^B ∂_B + a_C e₄) − ∂_Cb^B ∇_Be₄ is
+2e^(2W)(div̸ a̲ + 2⟨dW, a̲⟩) − e₃(trχ) − ⟨χ, χ̲⟩ − 2e^(2W) ⟨a, a̲⟩, the two terms in ∂b cancelling as before. With
+div̸ a̲ = Δ̸W − div̸ ζ, the sum is the sixth line. ∎
+
+#### Data, constraints and the shift {#sec:tl5-cip-data}
+
+**Definition {#def:tl5-cip-data}** (Data in the gauge.) Let u* ∈ (−10, 0) and v* > 1/2, and put
+N₀ := [−10, u*] × {1/2} × S³, N₁ := {−10} × [1/2, v*] × S³, N := N₀ ∪ N₁ and S := N₀ ∩ N₁. Characteristic data in
+the gauge on N are a field g_N that assigns to every p ∈ N a symmetric bilinear form on T_p𝒬, whose components in the
+coordinates (u, v, y) are smooth functions on N₀ and on N₁, which is G-invariant and which satisfies at every point the
+conditions of [[def:tl5-cip-null]]. By [[lem:tl5-cip-form]], g_N amounts to functions W, b^A, γ_AB on N in every
+chart, and on {|x| < 1} to functions R > 0, P, Q, W and β of (u, x) on N₀ and of (v, x) on N₁. A metric g on a set that
+contains a part N′ of N induces the data on N′ if g = g_N at every point of N′. The data satisfy the characteristic
+constraints if
+
+    Ric(e₄, e₄) = 0  and  Ric(e₄, ∂_A) = 0  on N₁,      Ric(e₃, e₃) = 0  on N₀.               {#eq:tl5-cip-constraints}
+
+By [[eq:tl5-cip-ricci]] the left sides contain only derivatives of W, b, γ along N₁, respectively along N₀
+(e₃ is tangent to N₀, and χ̲ contains e₃γ and ∂_Ab), so they are defined by g_N. For s ∈ (1/2, v*] we put
+D_s := [−10, u*] × [1/2, s] × S³.
+
+In the variables of [[sec:cone-constraint]], Ric(e₄, e₄) on N₁ is the right side of [[eq:cone-raychaudhuri]], the
+components Ric(e₄, ∂_(φi)) vanish identically ([[lem:warped-ricci]]), and Ric(e₄, ∂_x) = 0 is the constraint on the
+shift that the next lemma solves.
+
+**Lemma {#lem:tl5-cip-shift}** (The shift constraint.) Let a G-invariant metric γ on the leaves of N₁ and a G-invariant
+function W on N₁ be given, smooth in y and of class C^m in v for some m ≥ 1 (all derivatives ∂_y^α∂_v^jγ, ∂_y^α∂_v^jW
+with j ≤ m continuous), and on S a G-invariant vector field b_S tangent to the leaves and a G-invariant 1-form ζ_S.
+There is exactly one field b along N₁, tangent to the leaves, with Ric(e₄, ∂_A) = 0 on N₁, b = b_S and ζ = ζ_S on S; it
+is G-invariant, smooth in y and of class C^(m+1) in v, and smooth if γ and W are. In the variables of
+[[sec:cone-constraint]], b = β ∂_x and
+
+    Ric(∂_v, ∂_x) = (1/(4R³)) ∂_v(R³ e^(−2W) G_x ∂_vβ) − 𝔣,
+    𝔣 := ∂_x∂_vW − 3 (∂_vR/R) ∂_xW + 2∂_x∂_v ln R + ∂_x∂_v(P + Q)
+         + (∂_xR/R + ∂_xP + 1/(2(1 + x))) ∂_v(2P + Q) + (∂_xR/R + ∂_xQ − 1/(2(1 − x))) ∂_v(P + 2Q),
+                                                                                                {#eq:tl5-cip-shift}
+
+so that on {|x| < 1} the constraint reads ∂_v(R³ e^(−2W) G_x ∂_vβ) = 4R³ 𝔣. With x = cos 2ϑ, Ω = e^W,
+γ_ϑ = R² e^(−2(P + Q)), A_c = ln(R cos ϑ) + P, A_s = ln(R sin ϑ) + Q and b = −β/(2 sin 2ϑ) in [[eq:loc-double-null]],
+Ric(∂_v, ∂_x) = −Ric(∂_v, ∂_ϑ)/(2 sin 2ϑ), so the constraint is the vanishing of the second line of [[eq:loc-cone]].
+
+*Proof.* By the third line of [[eq:tl5-cip-ricci]], Ric(e₄, ∂_A) = 0 reads
+
+    ∂_vζ_A + trχ ζ_A = F_A,      F_A := ∂_A∂_vW − trχ ∂_AW − (div̸ χ)_A + ∂_A trχ,
+
+where trχ, χ and F are determined by γ and W. In every chart this is, along each generator v ↦ (−10, v, y), a linear
+system of ordinary differential equations for the components ζ_A, whose coefficients and right sides are continuous in v
+and, together with all their derivatives in y, continuous in (v, y). It has exactly one solution with ζ = ζ_S at
+v = 1/2, smooth in y by the differentiable dependence of solutions of linear equations on parameters; solutions in
+overlapping charts agree, by uniqueness, as the equation is tensorial on the leaves. Since ζ′ = −trχ ζ + F, with trχ and
+F of class C^(m−1) in v, ζ is of class C^m in v. Then ∂_vb^A = 4e^(2W) γ^(AB) ζ_B determines b with b = b_S on S,
+uniquely, and of class C^(m+1) in v, as ζ and γ are C^m. For σ ∈ G the field σ*b solves the same problem, the equation
+and the data being invariant, so σ*b = b.
+
+In the chart (x, φ1, φ2), G-invariance makes γ diagonal and b = β ∂_x ([[lem:tl5-cip-form]] (b)), so
+ζ_x = e^(−2W) G_x ∂_vβ/4 and ζ_(φi) = 0. As det γ = R⁶/16, trχ = 3∂_vR/R and ∂_vζ_x + trχ ζ_x =
+R⁻³ ∂_v(R³ ζ_x). With ϰ_1 := (ln G_x)/2, ϰ_2 := (ln γ_(φ1φ1))/2, ϰ_3 := (ln γ_(φ2φ2))/2, the Christoffel symbols of the
+diagonal metric γ that depends on x alone give Γ̸^C_(Cx) = ∂_xϰ_C, and (div̸ χ)_x = ∂_xχ_x^x + Σ_C Γ̸^C_(Cx) χ_x^x −
+Σ_C Γ̸^C_(Cx) χ_C^C = ∂_x∂_vϰ_1 + (∂_xϰ_2 + ∂_xϰ_3) ∂_vϰ_1 − ∂_xϰ_2 ∂_vϰ_2 − ∂_xϰ_3 ∂_vϰ_3. Hence
+−(div̸ χ)_x + ∂_x trχ = Σ_(i=2,3) (∂_x∂_vϰ_i + ∂_xϰ_i (∂_vϰ_i − ∂_vϰ_1)), and with ϰ_2 = ln R + (ln((1 + x)/2))/2 + P,
+ϰ_3 = ln R + (ln((1 − x)/2))/2 + Q and ϰ_1 = ln R − P − Q − (ln(4(1 − x²)))/2 this is 𝔣 − ∂_x∂_vW + 3(∂_vR/R)∂_xW,
+which gives [[eq:tl5-cip-shift]]. The components Ric(∂_v, ∂_(φi)) vanish by [[lem:warped-ricci]]. Finally, with
+x = cos 2ϑ we have dx = −2 sin 2ϑ dϑ and G_x (dx − β du)² = 4(1 − x²) G_x (dϑ + β du/(2 sin 2ϑ))², which is the term
+γ_ϑ (dϑ − b du)² of [[eq:loc-double-null]] with the stated γ_ϑ and b; the other terms match as stated, and ∂_x and
+∂_ϑ differ by the factor dϑ/dx = −1/(2 sin 2ϑ). ∎
+
+The lemma applies to the data on N of [[def:tl5-problem]]. There W is a smooth function of v, and P and Q are smooth in
+x, with 2P + Q = (1 + x) m and P + 2Q = (1 − x) n by [[eq:cone-data]], so that 2P + Q = 0 at x = −1 and P + 2Q = 0 at
+x = 1. In v, env is smooth on each of the intervals [0, 1/2], [1/2, 7/2] and [7/2, ∞), being there the restriction of 0,
+of the entire function sin⁴(π(v − 1/2)/3) and of 0, and it is C³ on [0, ∞), its derivatives of order at most 3 vanishing
+at 1/2 and 7/2; so P and Q, with all their derivatives in x, are smooth on each interval and C³ in v. R > 0
+([[prop:cone-exact]] (c)) is smooth on each interval: on [r_s, r_e] it solves ∂_r²R = −w R with w smooth on
+[r_s, r_e] × [−1, 1] and initial values at r_s that do not depend on x, and for r ≥ r_e it is affine in r with
+coefficients smooth in x. It is C⁷ in v across v = 1/2 and v = 7/2: by the formulas in the proof of [[lem:cone-w]], A
+and B are σ³ times smooth functions on [r_s, r_e], so w is σ⁶ times a smooth function, σ has simple zeros at r_s and
+r_e, and ∂_r^(k+2)∂_x^l R = −∂_r^k∂_x^l(w R) vanishes there for k ≤ 5, as do the derivatives of order at least 2 in r of
+r and of R(r_e, x) + ∂_rR(r_e, x)(r − r_e), while the values and first derivatives in r, with all their derivatives in
+x, agree by construction. By [[lem:tl5-cip-axis]] (b), the leaf metrics on N are smooth on each interval and C³ in v on
+N. At the corner, where the data are the seed's, b_S = 0 and ζ_S = 0; for v ≤ 1/2, 𝔣 = 0, as P = Q = 0 and W, R depend
+on v alone there, so β = 0 for v ≤ 1/2. The solution of the lemma continues it. It is smooth on each of the intervals
+[1/2, 7/2] and [7/2, ∞), by the lemma applied there, after a translation in v, with the values of b and ζ at the left
+end, and C⁴ in v on N, by the lemma with m = 3 applied on all of N after a translation in v.
+
+#### Uniqueness {#sec:tl5-cip-uniqueness}
+
+**Lemma {#lem:tl5-cip-extend}** (Extension and gluing.) (a) Every smooth function on a box [a, b] × [c, d] × S³ is the
+restriction of a smooth function on (a − 1, b + 1) × (c − 1, d + 1) × S³, given by an extension operator that is linear
+and acts on the variables u, v alone; so it commutes with multiplication by functions of y and with changes of chart
+of S³, and extends tensor fields component by component.
+
+(b) Let O be an open set, a box or a product of compact intervals, w a coordinate function of a chart (w, w′) on O, and
+f a continuous function on O that is smooth on O ∩ {w ≥ c} and on O ∩ {w ≤ c}, the partial derivatives of the two pieces
+agreeing on {w = c}. Then f is smooth on O. If instead, for some m ≥ 1, the partial derivatives of order at most m of
+the two pieces exist, extend continuously to the closed pieces and agree on {w = c}, then f is of class C^m on O.
+
+(c) Let 𝒪 := (−10 − ε, u*) × (1/2 − ε, s) × S³ with ε > 0, and h a function on 𝒪 that vanishes on 𝒪 ∖ D_s and is
+smooth on 𝒪 ∩ D_s, with every partial derivative zero on N ∩ 𝒪. Then h is smooth on 𝒪.
+
+(d) Let O be an open subset of ℝⁿ, for instance the image of a chart, F ⊂ O a relatively closed set with interior F°,
+and h a function on O that vanishes on O ∖ F°, is smooth on F°, and whose partial derivatives on F°, h included, all
+extend continuously to F, with the value 0 on F ∖ F°. Then h is smooth on O, and its derivatives vanish on O ∖ F°.
+
+*Proof.* (a) For a function f on the box and u < a put, with Seeley's sequences a_k, b_k and cut-off φ
+([[thm:std-seeley]]) and ℓ := (b − a)/2, (Ef)(u, v, y) := Σ_k a_k φ(b_k (u − a)/ℓ) f(a + b_k (u − a), v, y). Each
+point a + b_k(u − a) with φ(b_k(u − a)/ℓ) ≠ 0 lies in [a, b], the sum is finite for each u, and Seeley's argument, which
+treats each line {(v, y)} × ℝ separately and uses only bounds of the derivatives of f on compact sets, shows that Ef,
+equal to f for u ≥ a, has derivatives of all orders continuous on [a − 1, b] × [c, d] × S³; derivatives in v and y
+commute with E. The same at u = b, with u replaced by −u, and then in v at c and at d, gives the extension.
+
+(b) For each multi-index α the partial derivatives ∂^α of the two pieces define one continuous function f_α on O. At
+a point of {w = c}, the difference quotients of f_α in the direction of w have one-sided limits from both sides, both
+equal to f_(α + e_w); in the directions of w′ the line stays in {w = c}, where both pieces have the derivative
+f_(α + e). So every f_α has continuous partial derivatives f_(α + e), and f is smooth. For the second statement the same
+argument applies to the f_α with |α| < m.
+
+(c) In the charts (u, v, y), 𝒪 ∩ D_s is relatively closed in 𝒪, the points of it that are not interior are those of
+N ∩ 𝒪, and the partial derivatives of h on 𝒪 ∩ D_s are continuous and vanish on N ∩ 𝒪; so (c) is a case of (d).
+
+(d) For a multi-index α let f_α be ∂^α h on F° and 0 on O ∖ F°; it is continuous on O by the hypothesis. Let z ∈ O and e
+a coordinate direction. If z ∈ F°, or z ∉ F, then f_α = ∂^α h, respectively f_α = 0, near z, and f_α has the partial
+derivative f_(α + e) at z. Let z ∈ F ∖ F°, so that f_α(z) = 0 = f_(α + e)(z), and let t ≠ 0 be small. If
+f_α(z + te) ≠ 0, then z + te lies in an interval I of the segment from z to z + te that is contained in F° and has an
+end point z′ not in F°, the one nearer to z, where f_α(z′) = 0; on I, f_α is differentiable along e with derivative
+f_(α + e), so by the mean value theorem |f_α(z + te)| ≤ |t| sup |f_(α + e)|, the supremum over the segment. This is
+o(|t|) as f_(α + e) is continuous and vanishes at z; so f_α has the partial derivative 0 = f_(α + e)(z). Hence every f_α
+has the continuous partial derivatives f_(α + e), and h = f_0 is smooth. ∎
+
+**Lemma {#lem:tl5-cip-wave}** (One-sided uniqueness for linear waves.) Let (X, h) be a time-oriented Lorentzian
+manifold, Σ ⊂ X a connected smooth spacelike hypersurface that is acausal, and 𝔓 a linear differential operator on
+ℝ^k-valued functions on X with smooth coefficients and principal part −h^(ij) ∂_i∂_j times the identity. Let V ⊂ X be
+an open set containing D⁺(Σ), the set of points p such that every past inextendible causal curve through p meets Σ. If
+w is a smooth function on V with 𝔓w = 0, and w and its derivative along a vector field transverse to Σ vanish on Σ,
+then w = 0 on D⁺(Σ). The same holds with D⁻(Σ).
+
+*Proof.* In a chart near a point of Σ in which Σ = {ξ⁰ = 0}, h^(00) ≠ 0 as Σ is spacelike, so 𝔓w = 0 gives ∂_0²w in
+terms of derivatives with at most one ∂_0; by induction all derivatives of w vanish on Σ. By [[thm:std-bgp-development]]
+the Cauchy development D(Σ) is an open, globally hyperbolic and causally compatible subset of X with Cauchy
+hypersurface Σ, and by [[thm:std-bgp-causal]] (3) it has a Cauchy time-function t with Σ = t⁻¹(0), whose gradient is
+timelike. Then D(Σ) ∩ {t ≥ 0} = D⁺(Σ) ⊂ V, and the function w̃ equal to w on {t ≥ 0} and to 0 on {t < 0} is smooth on
+D(Σ) by [[lem:tl5-cip-extend]] (b), with t as a coordinate near Σ, and solves 𝔓w̃ = 0. Its support lies in J⁺(Σ), and
+J⁺(Σ) ∩ J⁻(q) is compact for every q ∈ D(Σ) by [[thm:std-bgp-causal]] (4); so w̃ has past compact support. 𝔓 is
+normally hyperbolic in the sense of [[def:std-normally-hyperbolic]], and [[thm:std-bgp-cauchy]] (2) gives w̃ = 0. ∎
+
+**Lemma {#lem:tl5-cip-jets}** (Transverse derivatives on null hypersurfaces.) Let g₁ and g₂ be smooth vacuum metrics
+in double-null form, with W_i, b_i, γ_i in [[eq:tl5-cip-form]] in a chart y; write ∂_v^k g_i, ∂_u^k g_i for the
+derivatives of order k of (W_i, b_i, γ_i) in v, in u.
+
+(a) Let H := [−10, u₁] × {s₀} × S³ and Z := {−10} × {s₀} × S³, and let g_i be defined on [−10, u₁] × I_i × S³, with I₁,
+I₂ intervals that have s₀ as an endpoint, on the same side of s₀ or on opposite sides. If g₁ = g₂ at every point of H
+and ∂_v^k g₁ = ∂_v^k g₂ on Z for every k, then ∂_v^k g₁ = ∂_v^k g₂ on H for every k, the derivatives in v at s₀ being
+one-sided. The same holds for every m ≥ 0 with "for every k" replaced by "for every k ≤ m", in the hypothesis on Z
+and in the conclusion.
+
+(b) Let H′ := {−10} × [s₀, s₁] × S³ and Z := {−10} × {s₀} × S³, and let g₁, g₂ be defined on
+[−10, −10 + η] × [s₀, s₁] × S³. If g₁ = g₂ at every point of H′, and ∂_u^k g₁ = ∂_u^k g₂ and ∂_u^k∂_vb₁ = ∂_u^k∂_vb₂
+on Z for every k, then ∂_u^k g₁ = ∂_u^k g₂ on H′ for every k.
+
+(c) If g₁ and g₂ are defined on D_s and g₁ = g₂ at every point of N ∩ D_s, then every partial derivative of g₁ − g₂ in
+the coordinates (u, v, y) vanishes on N ∩ D_s.
+
+*Proof.* We write δ for the difference of a quantity computed from g₁ and from g₂. Since Ric(g_i) = 0, every
+derivative of every line of [[eq:tl5-cip-ricci]] vanishes.
+
+(a) By induction on k; the case k = 0 is the hypothesis. Let k ≥ 1 and suppose ∂_v^j g₁ = ∂_v^j g₂ on H for j < k.
+Then all derivatives of W, b, γ with at most k − 1 derivatives in v agree on H, being derivatives along H of functions
+that agree there; we call a quantity known if it is built from these. On H, e₃ = ∂_u + b^A∂_A is the same for both
+metrics, and its integral curves in H start on Z and fill H, as b is tangent to the spheres.
+
+(i) In the fourth line of [[eq:tl5-cip-ricci]], derivatives in v occur only in ζ = e^(−2W) γ ∂_vb/4, through
+−(ℒ₃ζ)_A − trχ̲ ζ_A; the other terms contain derivatives in u and y alone. Applying ∂_v^(k−1), with
+[∂_v, e₃] = ∂_vb^C ∂_C, gives on H
+
+    0 = −e^(−2W) γ_AB e₃(∂_v^k b^B)/4 + m_AB ∂_v^k b^B + n_A,
+
+with m and n known. So δ∂_v^k b satisfies a linear homogeneous system of ordinary differential equations along the
+integral curves of e₃, and vanishes on Z; hence it vanishes on H. (In each chart the system is of this form, and as it
+is tensorial on the leaves, vanishing passes from chart to chart along a curve.)
+
+(ii) In the fifth line, ∂_vχ̲ = (ℒ₃(∂_vγ) + ℒ_(∂_vb)γ)/2, where (ℒ_(∂_vb)γ)_AB := ∂_vb^C ∂_Cγ_AB + γ_CB ∂_A∂_vb^C +
+γ_AC ∂_B∂_vb^C and ℒ₃ acts on 2-tensors as on χ, and (ℒ₃χ)_AB = (ℒ₃(∂_vγ))_AB/2; the other derivatives in v are those
+of γ in χ and trχ, and those of b in ζ. Applying ∂_v^(k−1) gives on H
+
+    0 = (e^(−2W)/2) (ℒ₃(∂_v^k γ))_AB + (terms linear in ∂_v^k γ, with known coefficients)
+        + (terms in ∂_v^k b and ∂_C∂_v^k b, with known coefficients) + (known),
+
+so by (i) δ∂_v^k γ satisfies a linear homogeneous system along the integral curves of e₃ and vanishes on Z, hence on
+H. In the sixth line the terms with k derivatives in v after applying ∂_v^(k−1) are −2e₃(∂_v^k W),
+−γ^(AB) e₃(∂_v^k γ_AB)/2, terms linear in ∂_v^k γ, and terms in ∂_v^k b and ∂_C∂_v^k b from div̸ ζ and ζ; so
+e₃(δ∂_v^k W) = 0 on H, and δ∂_v^k W = 0. The step to k uses the hypothesis on Z for this k only, so the induction
+stopped at m gives the second statement.
+
+(b) By induction on k, as in (a), with "known" now meaning built from derivatives with at most k − 1 derivatives in u.
+The fifth line contains no derivative in u of W or of b: derivatives in u occur only in e₃γ (in χ̲) and in e₃χ (in
+ℒ₃χ). So ∂_u^(k−1) of it is, on H′, (e^(−2W)/2) ∂_v(∂_u^k γ_AB) + (terms linear in ∂_u^k γ) + (known), and δ∂_u^k γ
+satisfies a linear homogeneous system along the generators v ↦ (−10, v, y) of H′ and vanishes on Z; so it vanishes.
+In the sixth line ∂_u^(k−1) gives −2∂_v(∂_u^k W) plus terms in ∂_u^k γ, ∂_v∂_u^k γ and known ones, so ∂_v(δ∂_u^k W) = 0
+and δ∂_u^k W = 0. The third line contains b only through ζ and no derivative in u; ∂_u^k of it is
+∂_vY_A + trχ Y_A plus terms now known, with Y_A := e^(−2W) γ_AB ∂_v∂_u^k b^B/4. So δY satisfies ∂_v δY + trχ δY = 0,
+δY = 0 on Z by hypothesis, hence δY = 0, ∂_v δ∂_u^k b = 0, and δ∂_u^k b = 0 as it vanishes on Z.
+
+(c) Apply (a) with H = N₀, s₀ = 1/2 and I₁ = I₂ = [1/2, s]: on S the derivatives in v are derivatives along N₁, where
+g₁ = g₂. Then apply (b) with H′ = N₁ ∩ D_s: on S the derivatives in u are derivatives along N₀, and ∂_u^k∂_vb₁ =
+∂_u^k∂_vb₂ on S because ∂_vb₁ = ∂_vb₂ on N₀ by (a). Every partial derivative ∂_u^i ∂_v^j ∂_y^α of g₁ − g₂ at a point of
+N₁ is a derivative along N₁ of ∂_u^i(g₁ − g₂), which vanishes there, and likewise on N₀. ∎
+
+**Proposition {#prop:tl5-cip-unique}** (Uniqueness in double-null form.) Let s ∈ (1/2, v*] and let g₁, g₂ be smooth
+vacuum metrics on D_s in double-null form with g₁ = g₂ at every point of N ∩ D_s. Then g₁ = g₂.
+
+*Proof.* Step 1 (a common extension). By [[lem:tl5-cip-extend]] (a), applied to W₁, b₁ and γ₁ of g₁ in charts of S³,
+these extend to smooth W, b, γ on (−11, u* + 1) × (−1/2, s + 1) × S³, and [[eq:tl5-cip-form]] with them defines a
+smooth metric in double-null form wherever γ is positive definite, which holds on 𝒪 := (−10 − ε, u*) × (1/2 − ε, s) × S³
+for some ε > 0, by compactness. Call it ĝ₁; it equals g₁ on 𝒪 ∩ D_s. Let ĝ₂ equal g₂ on 𝒪 ∩ D_s and ĝ₁ on 𝒪 ∖ D_s. By
+[[lem:tl5-cip-jets]] (c) every partial derivative of g₂ − g₁ vanishes on N ∩ D_s, so ĝ₂ − ĝ₁ is smooth on 𝒪 by
+[[lem:tl5-cip-extend]] (c). So ĝ₁ and ĝ₂ are smooth metrics on 𝒪 in double-null form, vacuum on 𝒪 ∩ D_s, and equal on
+𝒫 := 𝒪 ∖ D_s = 𝒪 ∩ ({u < −10} ∪ {v < 1/2}). We time-orient both as in [[lem:tl5-cip-causal]] and put
+τ := u + v + 1/(u* − u) + 1/(s − v) on 𝒪, which is of the form of [[lem:tl5-cip-causal]] (b) for both metrics; for
+every c the set {τ ≤ c} ∩ D_s ∩ 𝒪 is compact.
+
+Step 2 (a first point of disagreement). Let 𝔅 be the set of q ∈ 𝒪 such that ĝ₁ ≠ ĝ₂ somewhere in every neighbourhood of
+q. It is closed in 𝒪 and contained in D_s, as 𝒫 is open. Suppose 𝔅 is not empty. Then τ attains its minimum T on 𝔅,
+at a point p, since 𝔅 ∩ {τ ≤ c} is compact for every c; and ĝ₁ = ĝ₂ on the open set 𝒜 := 𝒫 ∪ {q ∈ 𝒪 : τ(q) < T}, hence,
+with all derivatives, on its closure 𝒜̄ in 𝒪, which contains Σ := {τ = T}. We show that ĝ₁ = ĝ₂ near p, which
+contradicts p ∈ 𝔅; so 𝔅 is empty, ĝ₁ = ĝ₂ on 𝒪, g₁ = g₂ on 𝒪 ∩ D_s, and by continuity on D_s.
+
+Step 3 (harmonic coordinates). Σ is a smooth spacelike hypersurface, acausal for ĝ₁ and for ĝ₂
+([[lem:tl5-cip-causal]] (b)), and both metrics induce the same Cauchy data on it. Fix a chart ξ = (ξ⁰, …, ξ⁴) of 𝒪 at p,
+a connected open neighbourhood Σ₀ of p in Σ inside the domain of ξ, and χ ∈ C_c^∞(Σ₀) equal to 1 near p. For i = 1, 2,
+D_i := D(Σ₀) in (𝒪, ĝ_i) is open and globally hyperbolic with Cauchy hypersurface Σ₀ ([[thm:std-bgp-development]]), and
+by [[thm:std-bgp-cauchy]] (5) there are z_i^μ ∈ C^∞(D_i) with □_(ĝ_i) z_i^μ = 0, z_i^μ = χξ^μ and n(z_i^μ) = χ n(ξ^μ) on
+Σ₀, n the future unit normal of Σ, the same for both metrics. Near p, z_i and ξ agree to first order on Σ₀, so
+dz_i(p) = dξ(p), and z_i := (z_i^μ) is a chart on a neighbourhood U_i ⊂ D_i of p.
+
+Step 4 (the coordinates agree on 𝒜̄ near p). (i) The past side. Membership of a point q with τ(q) ≤ T in D(Σ₀) depends
+only on the causal curves from q up to their first point on Σ, which lie in {τ ≤ T}, where the two metrics agree; so
+D_1 ∩ {τ ≤ T} = D_2 ∩ {τ ≤ T}. Let Z equal z₁ on D_2 ∩ {τ ≤ T} and z₂ on D_2 ∩ {τ ≥ T}. As z₁ and z₂ have the same
+Cauchy data on Σ₀ and solve wave equations whose coefficients agree with all derivatives on Σ₀, the induction of
+[[lem:tl5-cip-wave]] shows that their derivatives of all orders agree on Σ₀; so Z is smooth by [[lem:tl5-cip-extend]]
+(b), and □_(ĝ₂) Z = 0 on D_2, as ĝ₁ = ĝ₂ on {τ ≤ T}. By [[lem:tl5-cip-wave]] with V = D_2, Z − z₂ = 0 on D⁻(Σ₀), so
+z₁ = z₂ on D_2 ∩ {τ ≤ T}. (ii) The outer side. Suppose p ∈ N, so that 𝒫 meets every neighbourhood of p. The sets
+𝒫⁰ := 𝒪 ∩ {v < 1/2} and 𝒫¹ := 𝒪 ∩ {u < −10}, whose union is 𝒫, are past sets for both metrics
+([[lem:tl5-cip-causal]] (b)), and ĝ₁ = ĝ₂ on them. Near p, Σ is a graph v = v_Σ(u, y) over a box of the variables (u, y)
+with v_Σ decreasing in u, so for Σ₀ small each Σʲ := Σ₀ ∩ 𝒫ʲ, j = 0, 1, is connected or empty. Every past inextendible
+causal curve in 𝒪 from a point of D⁺(Σʲ), the development taken in (𝒫ʲ, ĝ₁), stays in 𝒫ʲ and meets Σʲ; so
+D⁺(Σʲ) ⊂ D_1 ∩ D_2, and on it z₁ and z₂ solve □_(ĝ₁) z = 0 with the same Cauchy data on Σʲ. [[lem:tl5-cip-wave]] in
+(𝒫ʲ, ĝ₁), with V = 𝒫ʲ ∩ D_1 ∩ D_2, gives z₁ = z₂ on D⁺(Σʲ). By [[lem:tl5-cip-causal]] (a), along a causal curve near p
+the coordinates y change by at most a constant times the change of u + v, and from a point q near p with τ(q) ≥ T the
+function u + v decreases by at most τ(q) − T before τ reaches T; a past inextendible causal curve from q, which cannot
+stay in a compact subset of a chart without an end point, therefore meets Σ near p, inside Σ₀; a point of 𝒫 near p with
+τ ≥ T lies in exactly one of 𝒫⁰, 𝒫¹, as τ < T on 𝒫⁰ ∩ 𝒫¹ near p, and such curves from it stay in that set. So for a
+neighbourhood V_p of p every point of 𝒜̄ ∩ V_p lies in D_2 ∩ {τ ≤ T}, in D⁺(Σ⁰) or D⁺(Σ¹), or in their closure; hence
+z₁ = z₂ on 𝒜̄ ∩ V_p, with all derivatives, as 𝒜̄ is the closure of its interior.
+
+Step 5 (the transition map). Let Ψ := z₂⁻¹ ∘ z₁, a diffeomorphism between neighbourhoods of p with Ψ(p) = p; by Step 4,
+Ψ = id on 𝒜̄ near p. If q ∉ 𝒜̄ is near p and Ψ(q) ∈ 𝒜̄, then Ψ(Ψ(q)) = Ψ(q), so Ψ(q) = q ∈ 𝒜̄ by injectivity, which is
+absurd; hence Ψ maps points near p outside 𝒜̄, which lie in D_s, to points outside 𝒜̄, again in D_s. Put
+G_i := (z_i⁻¹)*ĝ_i on z_i(U_i) ⊂ ℝ⁵. The coordinate functions are harmonic for G_i, so H^λ := G_i^(αβ) Γ^λ_(αβ) = 0, and
+[[thm:std-cbcm-reduced]] with the flat background gives
+
+    Ric(G_i)_(αβ) = −(1/2) G_i^(λμ) ∂_λ∂_μ (G_i)_(αβ) + f̂[G_i, ∂G_i]_(αβ),
+
+f̂ being, by the coordinate formula for the Ricci tensor, a polynomial in ∂G with coefficients rational in G. Moreover
+Ric(G₁) = Ric(G₂) =: 𝒯 near z₁(p) = z₂(p): at w = z₁(q), if q ∈ 𝒜̄ then z₂⁻¹(w) = q, and Ric(ĝ₁), Ric(ĝ₂) and the
+differentials of z₁, z₂ agree at q; if q ∉ 𝒜̄, then q and Ψ(q) lie in D_s, where both Ricci tensors vanish.
+
+Step 6 (the metrics agree near p). δ := G₂ − G₁ satisfies
+
+    0 = −(1/2) G₂^(λμ) ∂_λ∂_μ δ + (1/2) G₂^(λρ) δ_(ρσ) G₁^(σμ) ∂_λ∂_μ G₁ + f̂[G₂, ∂G₂] − f̂[G₁, ∂G₁],
+
+and f̂[G₂, ∂G₂] − f̂[G₁, ∂G₁] = 𝒜₀δ + 𝒜₁∂δ, with 𝒜₀, 𝒜₁ smooth, by the fundamental theorem of calculus along G₁ + θδ. So
+𝔓δ = 0 for an operator 𝔓 with principal part −(1/2) G₂^(λμ) ∂_λ∂_μ, and 2𝔓 is as in [[lem:tl5-cip-wave]] for
+(z₁(U₁) ∩ z₂(U₂), G₂). δ vanishes with all derivatives on z₁(𝒜̄ ∩ V_p), which contains z₁(Σ′) = z₂(Σ′) for a connected
+open neighbourhood Σ′ of p in Σ, the image under the isometry z₂ of a hypersurface acausal and spacelike for ĝ₂. By
+[[lem:tl5-cip-wave]], δ = 0 on D⁺(z₁(Σ′)), and δ = 0 on D⁻(z₁(Σ′)) ⊂ z₁(𝒜̄); so δ = 0 on D(z₁(Σ′)), an open
+neighbourhood of z₁(p) ([[thm:std-bgp-development]]). Hence Ψ*ĝ₂ = z₁*G₂ = z₁*G₁ = ĝ₁ near p: Ψ is an isometry of ĝ₁
+onto ĝ₂ there.
+
+Step 7 (the gauge fixes Ψ). Let q be near p with q ∉ 𝒜̄, and write q = (u_q, v_q, y_q) in the coordinates (u, v, y) of
+𝒪. The curve c: v′ ↦ (u_q, v′, y_q) is a null pregeodesic of ĝ₁ and of ĝ₂ ([[lem:tl5-cip-causal]] (c)); followed
+from q in the direction of decreasing v′ it enters the interior of 𝒜̄ after a short arc, along which τ decreases. Let
+c̃ be its reparametrization by an affine parameter of ĝ₁ starting at a point c₀ of that interior and ending at q. Then
+Ψ ∘ c̃ is a geodesic of ĝ₂ with the initial point c₀ and the initial velocity c̃′(0), since Ψ = id near c₀; the maximal
+geodesic of ĝ₂ with these initial data is a reparametrization of the integral curve of ∂_v through c₀, because c is a
+pregeodesic of ĝ₂. So Ψ(q) lies on that integral curve: u(Ψ(q)) = u_q and y(Ψ(q)) = y_q. Likewise let d be the integral
+curve through q of e₃ = ∂_u + b₁^A∂_A, a null pregeodesic of ĝ₁ in {v = v_q}, followed in the direction of decreasing u
+into the interior of 𝒜̄, to a point d₀. There ĝ₁ = ĝ₂, so b₁ = b₂ and the direction of d at d₀ is that of the field
+e₃ of ĝ₂; the geodesic Ψ ∘ d̃ of ĝ₂ has the initial data of d̃ at d₀, so it lies on the integral curve of the e₃ of ĝ₂
+through d₀, which is a pregeodesic of ĝ₂ in {v = v_q}. So v(Ψ(q)) = v_q, and Ψ(q) = q. The arcs used are short for q
+near p and lie where Ψ is defined and isometric. Hence Ψ = id near p, and ĝ₁ = Ψ*ĝ₂ = ĝ₂ near p. ∎
+
+#### Existence and the continuation {#sec:tl5-cip-existence}
+
+**Definition {#def:tl5-cip-development}** (Development.) Let g_N be data in the gauge on N satisfying
+[[eq:tl5-cip-constraints]], with W, b, γ as in [[def:tl5-cip-data]], e₃ = ∂_u + b^A∂_A on N₀ and e₄ = ∂_v on N₁. A
+development of the data consists of a time-oriented smooth Lorentzian manifold (M̃, g̃) of dimension five, a closed set
+M ⊂ M̃ with Ric(g̃) = 0 on M, and an injective map ι: N → M with smooth restrictions to N₀ and N₁ that are immersions,
+such that, with ∇̃ the connection of g̃:
+
+(a) g̃(dι X, dι Y) = g_N(X, Y) for X, Y tangent to N₀ at a point of N₀, and for X, Y tangent to N₁ at a point of N₁;
+
+(b) along N₁, ∇̃_V V = 2∂_vW V for V := dι(e₄), and along N₀, ∇̃_(V̲) V̲ = 2e₃(W) V̲ for V̲ := dι(e₃), these fields
+being future directed;
+
+(c) at every point of S, g̃(dι ∂_u, dι ∂_v) = g_N(∂_u, ∂_v), and g̃(∇̃_(dιX) V, dι e₃) = −X(e^(2W)) − γ(X, ∂_vb)/2 for
+X tangent to S;
+
+(d) there is an open set U ⊂ M̃ that contains ι(N) and satisfies U ∩ J⁺(ι(N)) ⊂ M, J⁺ taken in (U, g̃).
+
+By (a), ι(N₀) and ι(N₁) are null hypersurfaces, with generators the images of the integral curves of e₃ in N₀ and of
+∂_v in N₁, whose spacelike leaves ι({u = c} ∩ N₀) and ι({v = d} ∩ N₁) carry the metrics γ. The right sides of (b) and
+(c) are the values that a metric in double-null form with the data's W, b, γ has, by [[eq:tl5-cip-connection]].
+
+**Lemma {#lem:tl5-cip-data-extend}** (Extending the data.) Let g_N be data in the gauge on N satisfying
+[[eq:tl5-cip-constraints]]. There are η > 0 with u* + η < 0 and data in the gauge on
+N′ := ([−10, u* + η] × {1/2} × S³) ∪ ({−10} × [1/2, v* + η] × S³), in the sense of [[def:tl5-cip-data]] with u* + η and
+v* + η in place of u* and v*, that satisfy [[eq:tl5-cip-constraints]] and whose restriction to N is g_N.
+
+*Proof.* On N₁ put Ω := (det γ/det γ₀)^(1/6), with γ₀ the round metric of the proof of [[lem:tl5-cip-axis]], and
+γ̂ := Ω⁻²γ, so that det γ̂ = det γ₀ in every chart. Then χ_A^B = (∂_vΩ/Ω) δ_A^B + χ̂_A^B, where χ̂_AB := ∂_vγ̂_AB/2 and
+the index is raised with γ̂, and χ̂ has trace zero, as det γ̂ does not depend on v; so trχ = 3∂_vΩ/Ω
+and |χ|² = 3(∂_vΩ/Ω)² + |χ̂|², |χ̂|² taken with γ̂, and the first line of [[eq:tl5-cip-ricci]] reads
+
+    Ric(e₄, e₄) = −(3/Ω) (∂_v²Ω − 2∂_vW ∂_vΩ + |χ̂|² Ω/3).
+
+Extend W and γ̂ beyond v = v* by the operator of [[lem:tl5-cip-extend]] (a), multiply the extended γ̂ by
+(det γ₀/det γ̂)^(1/3), so that its determinant is again that of γ₀, and let Ω solve ∂_v²Ω − 2∂_vW ∂_vΩ + |χ̂|² Ω/3 = 0
+along each generator, with its value and first derivative at v = 1/2. On [1/2, v*] it is the given Ω, by uniqueness for
+this linear equation, as Ric(e₄, e₄) = 0 there; it is smooth in (v, y), and for η > 0 small it is positive and the
+extended γ̂ is positive definite on [1/2, v* + η], by continuity, as both hold on the compact set
+{−10} × [1/2, v*] × S³. Put γ := Ω²γ̂ there; then Ric(e₄, e₄) = 0 on {−10} × [1/2, v* + η] × S³. [[lem:tl5-cip-shift]],
+with the given b and ζ on S, gives a smooth b on [1/2, v* + η] with Ric(e₄, ∂_A) = 0, by its uniqueness the given one on
+[1/2, v*].
+
+On N₀ let ψ_u be the flow of the field b(u, ·) on S³ from u = −10, so that the curves u ↦ (u, ψ_u(ỹ)) are the integral
+curves of e₃ in N₀ and (u, ỹ) are coordinates on N₀ in which e₃ = ∂_u. As ∂_u(ψ_u*γ) = ψ_u*(∂_uγ + ℒ_bγ), ℒ_b the Lie
+derivative on S³, the field γ̃ := ψ_u*γ has ∂_uγ̃ = 2ψ_u*χ̲, so in these coordinates the second line of
+[[eq:tl5-cip-ricci]] is the first with u in place of v. Extend W and b beyond u = u* by the operator of
+[[lem:tl5-cip-extend]] (a), so that ψ_u is defined for u ≤ u* + η; extend γ̃ as γ was extended on N₁, with u in place of
+v, γ₀ taken in the coordinates ỹ and the conformal factor's value and first derivative at u = −10; and put
+γ := (ψ_u⁻¹)*γ̃. Then Ric(e₃, e₃) = 0 on [−10, u* + η] × {1/2} × S³.
+
+The operator of [[lem:tl5-cip-extend]] (a) acts on u and v alone and so commutes with G, γ₀ and the equations are
+G-invariant, and ψ_u commutes with G as b is G-invariant; so the extended data are G-invariant. They are smooth on each
+of the two hypersurfaces, agree on S, equal g_N on N, and are in double-null form at every point, γ being positive
+definite. ∎
+
+We use [[thm:std-ctg-neighbourhood]] in the following form: smooth data in the gauge satisfying
+[[eq:tl5-cip-constraints]] have a development. The characteristic data of that theorem are those of the theorem of
+Rendall that [CTG23, Section 1, p. 2] recalls, in the formulation of [CP12, Theorem 2.1, p. 5] ([[thm:std-cp-rendall]],
+and the passages quoted with [[thm:std-ctg-neighbourhood]]): on each hypersurface a family of Riemannian metrics on the
+sections, given up to a conformal factor, in coordinates in which the generators are affinely parametrized, and on the
+intersection the conformal factor and its derivatives along the two hypersurfaces, g₁₂ and the torsion. The data g_N
+determine these: the metrics γ, in the angular coordinates y on N₁ and, on N₀, in those that are constant along the
+integral curves of e₃; the affine parameters, which by (b) are the functions with derivative a constant times e^(2W)
+along ∂_v on N₁ and along e₃ on N₀; and on S the values in (c). The conformal factor that the theorem determines from
+them by the Raychaudhuri equations, with the value 1 and the derivatives 0 on S, is the one of γ, as g_N satisfies
+Ric(e₄, e₄) = 0 on N₁ and Ric(e₃, e₃) = 0 on N₀; so the metric of the theorem satisfies (a)–(c).
+
+To obtain a development we apply the theorem to the data on N′ ⊃ N of [[lem:tl5-cip-data-extend]], on the two
+hypersurfaces without their far ends {u = u* + η} and {v = v* + η}. By its proof (the passages quoted with
+[[thm:std-ctg-neighbourhood]]), the solution g is defined in a double-null coordinate system (p, q, z), z ∈ S³, in which
+the two hypersurfaces are {q = 0} and {p = 0}, each parametrised as [0, ∞) × S³, and g^(pp) = g^(qq) = 0: for all a₀,
+a₀′ > 0 there are a₁, a₁′ > 0 such that the coordinates cover B := [0, a₀] × [0, a₁] × S³ and
+B′ := [0, a₁′] × [0, a₀′] × S³, and g is smooth on B and on B′ up to their boundaries, as the metric of
+[[thm:std-cp-rendall]] is on the closed region {x¹ ≥ 0, x² ≥ 0}. Let ι be the identification of N with its image, choose
+a₀ and a₀′ with ι(N₀) ⊂ {p < a₀} and ι(N₁) ⊂ {q < a₀′}, and then a₁ ≤ a₀′ and a₁′ ≤ a₀, as we may, and put
+M₀ := ([0, a₀] × [0, a₁/2] ∪ [0, a₁′/2] × [0, a₀′]) × S³. Extend the components of g⁻¹ from B and from B′ by
+[[lem:tl5-cip-extend]] (a), and glue the two extensions with a smooth function of (p, q) that is 1 near the points of M₀
+outside B′ and 0 on {q ≥ a₁}. The result is a smooth field equal to g⁻¹ on M₀, and its components (pp) and (qq) vanish,
+as the extension operator is linear. Near ι(N) it is defined and nondegenerate and its component (pq) is negative, as
+g⁻¹ has these properties on ι(N). Let M̃ be a connected open neighbourhood of ι(N) in
+{p < a₀, q < a₀′} ∩ ({q < a₁/2} ∪ {p < a₁′/2}) on which they hold, g̃ its inverse there, Lorentzian as M̃ is connected
+and g̃ = g on ι(N), and M := M₀ ∩ M̃, a closed subset of M̃ on which Ric(g̃) = Ric(g) = 0. On M̃, ∇p and ∇q are null and
+nonzero, and g̃(∇p, ∇q) = g̃^(pq) < 0, so ∇p + ∇q is timelike; we time-orient M̃ so that ∇p + ∇q is past directed, which
+on M is the time orientation of the development, in which p and q increase towards the future. As g̃(∇p, ∇p + ∇q) and
+g̃(∇q, ∇p + ∇q) equal g̃^(pq) < 0, ∇p and ∇q are past directed. Then (a)–(c) hold, as g̃ = g on M, and (d) holds with
+U := M̃: for a future directed causal vector X, dp(X) = g̃(∇p, X) ≥ 0 and dq(X) ≥ 0, so a future directed causal curve
+in M̃ from ι(N) stays in {p ≥ 0, q ≥ 0} ∩ M̃, which is contained in M. The uniqueness of the development is not used.
+
+**Lemma {#lem:tl5-cip-dn-form}** (Double-null form from null coordinate functions.) Let g_N be data in the gauge on N
+satisfying [[eq:tl5-cip-constraints]], u₁ ∈ (−10, u*], v₁ ∈ (1/2, v*], D′ := [−10, u₁] × [1/2, v₁] × S³ and
+N_D := N ∩ D′, and let g be a smooth time-oriented Lorentzian metric on D′, with ∇ its gradient in the coordinates
+(u, v, y).
+
+(a) If g⁻¹(du, du) = g⁻¹(dv, dv) = 0 and ∂_v = f∇u with f < 0, ∂_v being future directed, then g is in double-null form.
+
+(b) If g is in double-null form and vacuum, and (a)–(c) of [[def:tl5-cip-development]] hold on N_D with (D′, g) in place
+of (M̃, g̃) and the inclusion of N_D in place of ι, then g = g_N at every point of N_D.
+
+*Proof.* (a) ∂_v = f∇u gives g(∂_v, ∂_v) = f² g⁻¹(du, du) = 0, g(∂_v, ∂_A) = f du(∂_A) = 0 and
+g(∂_u, ∂_v) = f du(∂_u) = f < 0, and g⁻¹(dv, dv) = 0 is assumed. ∇u and ∇v are null and independent, so they span a
+timelike plane, and the tangent space of a leaf, the common kernel of du and dv, is its orthogonal complement, hence
+spacelike; so γ is positive definite.
+
+(b) On N₀ ∩ D′, (a) of [[def:tl5-cip-development]] gives g = g_N on pairs of vectors tangent to N₀; by
+[[eq:tl5-cip-form]] these values are γ_AB, −γ_AB b^B and γ_AB b^A b^B, so g and g_N have the same γ and b there, and
+likewise the same γ on N₁ ∩ D′. So they have the same e₄ = ∂_v on N₁ and the same e₃ = ∂_u + b^A∂_A on N₀. For a metric
+in double-null form ∇_(e₄)e₄ = 2∂_vW e₄ and ∇_(e₃)e₃ = 2e₃(W) e₃ ([[eq:tl5-cip-connection]]); with (b) of
+[[def:tl5-cip-development]], the functions W of g and of g_N have the same derivative along the generators of N₁ and
+along the integral curves of e₃ in N₀, which start on S, and at S they agree by the first part of (c). So W agrees on
+N_D. By [[eq:tl5-cip-connection]], g(∇_X e₄, e₃) = −X(e^(2W)) − γ(X, ∂_vb)/2 for X tangent to S, so the second part of
+(c) gives the same ζ on S. Finally g satisfies Ric(e₄, ∂_A) = 0 on N₁ ∩ D′, being vacuum, and g_N does by
+[[eq:tl5-cip-constraints]]; by [[lem:tl5-cip-shift]], with v₁ in place of v*, the same γ and W on N₁ ∩ D′, the same b on
+S and the same ζ on S, the two have the same b on N₁ ∩ D′. As W, b and γ determine all components, g = g_N on N_D. ∎
+
+**Lemma {#lem:tl5-cip-chart}** (Double-null coordinates on a development.) Let (M̃, g̃, M, ι) be a development of data
+g_N on N. There are s ∈ (1/2, v*] and a smooth map Φ: D_s → M̃, a diffeomorphism onto its image, with Φ(D_s) ⊂ M and
+Φ = ι on N ∩ D_s, such that g := Φ*g̃ is a vacuum metric on D_s in double-null form with g = g_N at every point of
+N ∩ D_s.
+
+*Proof.* We use repeatedly that a smooth map on a box or a product of boxes that has invertible differential at the
+points of a compact set K and is injective on K is a diffeomorphism of a neighbourhood of K in its domain onto its
+image: near each point it extends smoothly ([[lem:tl5-cip-extend]] (a), in charts of M̃) to a local diffeomorphism, and
+injectivity on a neighbourhood of K follows from that on K by compactness.
+
+(1) The function v. For d ∈ [1/2, v*] let L_d := ι({−10} × {d} × S³), a spacelike leaf of ι(N₁), and K(d, y) the future
+directed null normal of L_d at ι(−10, d, y) with g̃(K, dι ∂_v) = −2, transverse to ι(N₁). For d = 1/2 the geodesic
+t ↦ exp(tK) is, up to parametrization, the generator of ι(N₀) through ι(−10, 1/2, y), the null normal of ι(S) transverse
+to ι(N₁) being the direction of these generators. Let t_*(y) be its affine parameter at the point where u = u*, and
+Ξ(d, t, y) := exp_(ι(−10, d, y))(t K(d, y)) for d ∈ [1/2, 1/2 + δ] and t ∈ [−δ, t_*(y) + δ]; for δ > 0 small these
+geodesics exist in M̃, being close to the generators of ι(N₀) continued slightly beyond their ends, and with
+t = (t_*(y) + 2δ)t′ − δ, Ξ is a smooth map of (d, t′, y) on the box [1/2, 1/2 + δ] × [0, 1] × S³. Along a geodesic with
+d = 1/2 the field J := ∂_dΞ is a Jacobi field, and as all the curves t ↦ Ξ(d, t, y) are null geodesics,
+∂_t g̃(J, ∂_tΞ) = g̃(∇̃_J ∂_tΞ, ∂_tΞ) = J(g̃(∂_tΞ, ∂_tΞ))/2 = 0, so g̃(J, ∂_tΞ) = g̃(dι ∂_v, K) = −2. Since ∂_tΞ spans
+the null normal direction of ι(N₀), every vector tangent to ι(N₀) is orthogonal to it; so J is transverse to ι(N₀).
+Ξ(1/2, ·, ·) is, for δ small, an injective immersion whose image contains ι(N₀), so dΞ is invertible on {d = 1/2}, and
+for δ small Ξ is a diffeomorphism onto a closed set 𝒱. Put v := d on 𝒱. The tangent space of a level set H_d of v is
+spanned by ∂_tΞ, which is null, and by the Jacobi fields ∂_(y^A)Ξ, with g̃(∂_(y^A)Ξ, ∂_tΞ) constant in t by the same
+calculation and zero at t = 0, as K is normal to L_d. So H_d is a null hypersurface, and g̃⁻¹(dv, dv) = 0 on 𝒱.
+
+(2) The function u and the angles. For c ∈ [−10, u*] let S_c := ι({c} × {1/2} × S³) and L(c, y) the future directed
+null normal of S_c at ι(c, 1/2, y) transverse to ι(N₀), with g̃(L, V̲) = −2e^(2W). For c = −10 it is tangent to ι(N₁),
+whose generator through ι(−10, 1/2, y) is the geodesic λ ↦ exp(λL) up to parametrization. Let
+Θ(c, λ, y) := exp_(ι(c, 1/2, y))(λ L(c, y)) for λ ∈ [0, λ₀]. As in (1), for λ₀ small Θ is a diffeomorphism onto a
+closed set 𝒰, and with u := c on 𝒰 the level sets C_c of u are null hypersurfaces, so g̃⁻¹(du, du) = 0, whose
+generators λ ↦ Θ(c, λ, y) are the integral curves of ∇u. Let y also denote the third component of Θ⁻¹; it is constant
+along these generators.
+
+(3) The chart. At a point of ι(N₀) the linear form g̃(·, V̲) vanishes on the tangent space of ι(N₀) and is negative on
+J and on L; so L = κJ + Y with κ > 0 and Y tangent to ι(N₀). Hence dv(L) = κ > 0, and the curves λ ↦ Θ(c, λ, y) leave
+ι(N₀) to the side into which J points, where Ξ, extended near ι(N₀) to a local diffeomorphism, takes values with
+d > 1/2. By compactness there are λ₀ > 0 and κ₀ > 0 with Θ([−10, u*] × [0, λ₀] × S³) ⊂ 𝒱 and ∂_λ v(Θ(c, λ, y)) ≥ κ₀
+there. Let s ∈ (1/2, v*] with s ≤ 1/2 + κ₀λ₀. For (u, v, y) ∈ D_s there is exactly one λ ∈ [0, λ₀] with
+v(Θ(u, λ, y)) = v; put Φ(u, v, y) := Θ(u, λ, y). Φ is smooth, with the smooth inverse (u, v, y) on its image. On N₀,
+λ = 0 and Φ = ι. On N₁, Θ(−10, λ, y) runs along the generator ι({−10} × [1/2, v*] × {y}) of ι(N₁), on which
+v(ι(−10, d, y)) = d, as ι(−10, d, y) = Ξ(d, 0, y); so Φ = ι there. Each point Θ(u, λ, y) is joined to ι(N₀) by the
+future directed null geodesic Θ(u, ·, y) on [0, λ], so for λ₀ small it lies in U ∩ J⁺(ι(N)) ⊂ M.
+
+(4) The double-null form. In the coordinates (u, v, y) the field ∂_v is tangent to the generators of the C_u, so it is a
+multiple f∇u of ∇u, and g⁻¹(du, du) = 0 by (2) and g⁻¹(dv, dv) = 0 by (1). ∂_v = ∂_λΘ/∂_λv is future directed, and ∇u is
+past directed, since g̃(∇u, V̲) = du(V̲) = du(e₃) = 1 > 0 with V̲ future directed; so f < 0. By [[lem:tl5-cip-dn-form]]
+(a), g is in double-null form, and it is vacuum as Φ(D_s) ⊂ M.
+
+(5) The data. Φ = ι on N ∩ D_s, so dΦ = dι on vectors tangent to N₀ and to N₁, and Φ is an isometry of (D_s, g) onto its
+image; so (a)–(c) of [[def:tl5-cip-development]] hold on N ∩ D_s with (D_s, g) in place of (M̃, g̃) and the inclusion in
+place of ι, and [[lem:tl5-cip-dn-form]] (b), with u₁ = u* and v₁ = s, gives g = g_N at every point of N ∩ D_s. ∎
+
+**Theorem {#thm:tl5-cip}** (The characteristic problem in the gauge.) Let u* ∈ (−10, 0) and v* > 1/2, and let smooth
+characteristic data in the gauge be given on N₀ and N₁ ([[def:tl5-cip-data]]), satisfying the characteristic constraints
+[[eq:tl5-cip-constraints]]. With D_s as in [[def:tl5-cip-data]], call a solution on D_s a smooth T²-invariant vacuum
+metric of the class on D_s, in the gauge, that induces the data on N ∩ D_s. Then:
+
+(F1) there are s ∈ (1/2, v*] and a solution on D_s;
+
+(F2) two solutions on the same D_s coincide;
+
+(F3) a solution on D_s with s < v* is the restriction of a solution on D_(s′) for some s′ ∈ (s, v*].
+
+Uniqueness holds more generally for vacuum metrics in double-null form on D_s, without symmetry
+([[prop:tl5-cip-unique]]).
+
+*Proof.* By [[lem:tl5-cip-form]] (b), a solution on D_s is a G-invariant vacuum metric on D_s in double-null form that
+induces the data on N ∩ D_s.
+
+(F2) is [[prop:tl5-cip-unique]].
+
+(F1) By [[thm:std-ctg-neighbourhood]], in the form stated after [[def:tl5-cip-development]], the data have a
+development, and [[lem:tl5-cip-chart]] gives s ∈ (1/2, v*] and a vacuum metric g on D_s in double-null form that induces
+the data. For σ ∈ G, σ*g is vacuum and in double-null form, since σ acts on S³ alone and preserves ∂_v, dv and the
+leaves, and σ*g = σ*g_N = g_N on N ∩ D_s, since the data and N are G-invariant. By [[prop:tl5-cip-unique]], σ*g = g. So
+g is G-invariant, and a solution on D_s.
+
+(F3) Let g be a solution on D_s with s < v*. Let g′ be the field on N′ := ([−10, u*] × {s} × S³) ∪ ({−10} × [s, v*] × S³)
+equal to g on the first part and to g_N on the second; the two agree on {−10} × {s} × S³, as g induces the data on
+N₁ ∩ D_s. g′ is smooth on each part, G-invariant and in double-null form at every point, so it is data in the gauge
+for the problem with v = 1/2 replaced by v = s, and it satisfies the constraints: on the second part they are those of
+g_N, and on the first Ric(e₃, e₃) is, by [[eq:tl5-cip-ricci]], computed from derivatives along {v = s}, so it is that of
+g, which vanishes. By (F1), applied to this problem after the translation v ↦ v − s + 1/2, there are s′ ∈ (s, v*] and
+a solution g″ on [−10, u*] × [s, s′] × S³ that induces g′. Let ḡ equal g on D_s and g″ there. By
+[[lem:tl5-cip-jets]] (a), with H = [−10, u*] × {s} × S³, I₁ = [1/2, s] and I₂ = [s, s′], all one-sided derivatives in v
+of g and g″ agree on H: on Z = {−10} × {s} × S³ they are the derivatives in v along N₁ of g_N, which is smooth on N₁.
+With the derivatives along H, all partial derivatives of the two pieces agree on H, so ḡ is smooth on D_(s′) by
+[[lem:tl5-cip-extend]] (b). It is G-invariant, vacuum and in double-null form, and induces the data on N ∩ D_(s′); so
+it is a solution on D_(s′), and its restriction to D_s is g. ∎
+
+**Remark {#rem:tl5-cip-axes}** (The axes.) The regions D_s contain the axes {x = ±1}, where the T² orbits degenerate.
+The proofs above use the coordinates (x, φ1, φ2) only to express G-invariance ([[lem:tl5-cip-form]] (b)); the equations
+[[eq:tl5-cip-ricci]], the transport along the generators in [[lem:tl5-cip-jets]] and [[lem:tl5-cip-shift]], the
+extension and the harmonic coordinates are written in charts of S³ near any point, axes included, with smooth
+coefficients. The reduction to the orbit space ([[prop:reduction]]), whose equations are singular at the axes, is not
+used. In particular the shift β of [[lem:tl5-cip-shift]] is a smooth function that vanishes at the axes, as β = −2e^(2W)
+g⁻¹(dv, dx) and dx = 0 there. By [[lem:tl5-cip-axis]] (a), the functions R, P, Q, W and β of a solution are smooth
+functions of (u, v, x) up to the axes.
+
+#### The problem at 10 l5 in two stages {#sec:tl5-cip-staged}
+
+The data of [[def:tl5-problem]] are not smooth on N, but they are smooth on the parts of N on which env is the
+restriction of an analytic function, and for u* < u₀, with u₀ as in [[lem:tl5-seed]] (a), the seed covers
+[−10, u*] × [0, 1/2] × S³ and solves the problem there. So the problem splits into the seed and two characteristic
+problems with smooth data, to which [[thm:tl5-cip]] applies. Below, g_N denotes the field on N, in the sense of
+[[def:tl5-cip-data]], that has in the variables of [[lem:tl5-cip-form]] (b) the data's R, P, Q, W and β; it is
+G-invariant and in double-null form, smooth on N ∩ {v ≤ 1/2}, on N ∩ {1/2 ≤ v ≤ 7/2} and on N ∩ {v ≥ 7/2}, and of class
+C³ in v on N (the paragraph after [[lem:tl5-cip-shift]]).
+
+**Corollary {#cor:tl5-cip-staged}** (The problem at 10 l5 in two stages.) Fix a seed and u* ∈ (−10, u₀), with u₀ as in
+[[lem:tl5-seed]] (a), and let g_N be as above.
+
+(a) For v* ∈ (1/2, 7/2], the field equal to the seed on N₀ = [−10, u*] × {1/2} × S³ and to g_N on
+N₁ = {−10} × [1/2, v*] × S³ is smooth characteristic data in the gauge satisfying [[eq:tl5-cip-constraints]]. So
+(F1)–(F3) of [[thm:tl5-cip]] hold for it; its solutions are called solutions of the first stage.
+
+(b) Let g₁ be a solution of the first stage on D_(7/2), and v* > 7/2. The field equal to g₁ on [−10, u*] × {7/2} × S³
+and to g_N on {−10} × [7/2, v*] × S³ is, after the translation v ↦ v − 3, smooth characteristic data in the gauge
+satisfying [[eq:tl5-cip-constraints]]. So (F1)–(F3) hold for it; its solutions, translated back to regions
+[−10, u*] × [7/2, s] × S³, are called solutions of the second stage.
+
+(c) Let s ∈ (1/2, 7/2] and g₁ be a solution of the first stage on D_s. The metric equal to the seed on
+[−10, u*] × [0, 1/2] × S³ and to g₁ on D_s is a solution of [[def:tl5-problem]] on [−10, u*] × [0, s] × S³; it is of
+class C³, with Lipschitz derivatives of order 3, and smooth on each of the two pieces, and its R, P, Q, W and β are C³
+functions of (u, v, x). If s = 7/2 and g₂ is a solution of the second stage on [−10, u*] × [7/2, s₂] × S³, the metric
+equal to g₂ there and to the former one on [−10, u*] × [0, 7/2] × S³ is a solution on [−10, u*] × [0, s₂] × S³ with the
+same properties. Conversely, let g′ be a solution of [[def:tl5-problem]] on [−10, u*] × [0, s′] × S³, s′ > 1/2, whose
+restrictions to [−10, u*] × [0, 1/2] × S³, to [−10, u*] × [1/2, min(s′, 7/2)] × S³ and, if s′ > 7/2, to
+[−10, u*] × [7/2, s′] × S³ are smooth. Then g′ is the seed on the first of these sets, a solution of the first stage on
+the second and a solution of the second stage on the third; by (F2), there is at most one such g′ for each s′.
+
+*Proof.* (a) By [[lem:tl5-seed]] (a), every (u, v) with −10 ≤ u ≤ u* and 0 ≤ v ≤ 1/2 lies in D_seed: for u ≤ −1 every
+v ≥ 0 does, and for −1 < u ≤ u* those with v < 2u + ln((1 − u)/(1 + u)) do, a bound that exceeds 1/2 as u < u₀. So the
+seed, real-analytic on D_seed × S³ ([[lem:tl5-seed]] (b), (c)), is a smooth vacuum metric of the class in the gauge on
+[−10, u*] × [0, 1/2] × S³, G-invariant and in double-null form ([[lem:tl5-cip-form]] (b)), and the field is smooth on
+N₀; on N₁ it is smooth, as stated above. The two agree on S: by [[lem:tl5-seed]] (d), the seed induces on
+{u = −10, 0 ≤ v ≤ 1/2} the data's W, P and Q, with R = r, which is r_s = R(r_s, x) at v = 1/2, and β = 0, which is the
+data's β at v = 1/2; so W, b and γ agree on S, and with them the fields ([[lem:tl5-cip-form]] (a)). On N₁,
+Ric(e₄, e₄) = Ric_vv is on {|x| < 1} the right side of [[eq:cone-raychaudhuri]] ([[lem:cone-raychaudhuri]]), which
+vanishes by [[prop:cone-exact]], and it vanishes at x = ±1 by continuity; Ric(e₄, ∂_A) = 0 on N₁ by the choice of β
+([[lem:tl5-cip-shift]]); and on N₀, Ric(e₃, e₃) is determined by the field on N₀, which the seed induces, so it
+vanishes, the seed being vacuum.
+
+(b) g₁ is smooth on D_(7/2), G-invariant and in double-null form, so the field is smooth on [−10, u*] × {7/2} × S³; on
+{−10} × [7/2, v*] × S³ it is smooth, as stated above. The two agree on {−10} × {7/2} × S³, as g₁ induces g_N on
+N₁ ∩ D_(7/2). The constraints hold as in (a), with g₁, which is vacuum, in place of the seed. The translation v ↦ v − 3
+preserves the class, the gauge and the vacuum equations, and maps these hypersurfaces to N₀ and N₁ of
+[[def:tl5-cip-data]] with v* − 3 in place of v*.
+
+(c) Write g for the glued metric, H := [−10, u*] × {1/2} × S³ and Z := {−10} × {1/2} × S³. The seed is smooth on
+[−10, u*] × [0, 1/2] × S³ by (a), g₁ is smooth on D_s, and the two agree at every point of H, as g₁ induces the seed's
+values on N₀. On Z the derivatives ∂_v^k of their W, b and γ are those of g_N along N, from below and from above
+v = 1/2, since both induce g_N on their parts of N; as g_N is C³ in v on N, they agree for k ≤ 3. By
+[[lem:tl5-cip-jets]] (a) with m = 3, I₁ = [0, 1/2] and I₂ = [1/2, s], the derivatives ∂_v^k of W, b and γ of the two
+agree on H for k ≤ 3; so do the derivatives of these along H, and so all partial derivatives of order at most 3. By
+[[lem:tl5-cip-extend]] (b), the components of g in charts of S³ are C³ on [−10, u*] × [0, s] × S³; their derivatives of
+order 3 are Lipschitz on compact convex sets of a chart, being smooth on each piece, as a segment meets {v = 1/2} at
+most once or lies in it. So g is a G-invariant metric of class C³ in double-null form, and Ric(g), which is continuous,
+vanishes on both pieces and hence everywhere. The functions R, P, Q, W and β of g₁ are smooth on
+[−10, u*] × [1/2, s] × [−1, 1] by [[lem:tl5-cip-axis]] (a), and those of the seed are smooth on
+[−10, u*] × [0, 1/2] × [−1, 1], P, Q and β being 0 and R and W not depending on x. For |x| < 1 their partial derivatives
+of order at most 3 from the two sides of v = 1/2 are the same expressions in those of the components of g in the chart
+(x, φ1, φ2), so they agree, and at x = ±1 they agree by continuity; by [[lem:tl5-cip-extend]] (b) in the variables
+(u, v, x), they are C³. Finally g induces the data on C₀ and on N ∩ {v ≤ 1/2} ([[lem:tl5-seed]] (d) and the sentence
+after [[def:tl5-problem]]) and on N ∩ {1/2 ≤ v ≤ s}; so it is a solution of [[def:tl5-problem]]. The second gluing is
+the same argument at v = 7/2, with g₁ and g₂ in place of the seed and g₁, I₁ = [1/2, 7/2] and I₂ = [7/2, s₂].
+
+Conversely, the restrictions of g′ are G-invariant vacuum metrics in double-null form ([[lem:tl5-cip-form]] (b)). On
+{v = 0} and on N ∩ {v ≤ 1/2}, g′ and the seed have the data's R, P, Q, W and β, which determine the metric on {|x| < 1}
+and by continuity everywhere; so by [[prop:tl5-cip-unique]], after the translation v ↦ v + 1/2 and with s = v* = 1, g′
+is the seed on [−10, u*] × [0, 1/2] × S³. Then its restriction to [−10, u*] × [1/2, min(s′, 7/2)] × S³ induces the data
+of the first stage and so is a solution of the first stage; and if s′ > 7/2, its restriction to
+[−10, u*] × [7/2, s′] × S³ is a solution of the second stage for the restriction of g′ to D_(7/2). By (F2) for each
+stage, g′ is determined by s′. ∎
+
+**Remark {#rem:tl5-cip-regularity}** (Regularity.) [[thm:tl5-cip]] is proved for smooth data, and smoothness enters at
+three places: [[thm:std-ctg-neighbourhood]] is a theorem about smooth data; the common extension in the proof of
+[[prop:tl5-cip-unique]] uses derivatives of all orders, and the linear theory of [[thm:std-bgp-cauchy]] is for smooth
+coefficients; and the gluing in (F3) uses derivatives of all orders. The data of [[def:tl5-problem]] are C³ and not C⁴
+in v at v = 1/2 and v = 7/2, as env is ([[rem:envelope-regularity]]), but they are smooth on each stage, and
+[[cor:tl5-cip-staged]] applies the theorem stage by stage. Only the gluing across v = 1/2 and v = 7/2 is done in finite
+regularity, by [[lem:tl5-cip-jets]] (a) with m = 3, and the solutions of [[cor:tl5-cip-staged]] (c) are of class C³ and
+not C⁴, since the fourth derivatives in v of P and Q on N jump at v = 1/2 and v = 7/2. No theorem of finite regularity
+is used, and the regularity of the data is no obstruction to existence on a given region: what [[lem:tl5-continuation]]
+needs beyond [[thm:tl5-cip]] is (H1)–(H3) ([[rem:tl5-beyond]]). For an envelope that is smooth on ℝ and vanishes outside
+[1/2, 7/2], the data on N would be smooth, and the theorem would apply in one stage, posed on {v = 0} and N after a
+translation in v, as long as the R of the Raychaudhuri constraint stays positive.
+
+### The reduced problem in the wave gauge {#sec:tl5-wg}
+
+This section and the next treat the characteristic problem in a second gauge: the wave gauge relative to a fixed
+background metric ĝ, in which the Einstein equations become a quasilinear wave system for the components of the metric.
+We write the system and its linearisation, define its data on N₀ ∪ N₁ and the regions on which it is solved, and prove
+its local theory: uniqueness ([[prop:tl5-wg-unique]]), propagation of the gauge and of the symmetry
+([[prop:tl5-wg-vacuum]]), and local existence and continuation ([[prop:tl5-wg-local]]); [[thm:tl5-wg]] collects them.
+In this gauge the coordinate hypersurfaces {v = s} are null for ĝ but in general not for a solution g, so the regions
+are bounded to the future by hypersurfaces that are spacelike for every metric close to ĝ ([[def:tl5-wg-domains]]).
+[[sec:tl5-dn]] then puts a solution close to ĝ into the double-null gauge of [[sec:cone-constraint]] on an explicit
+region ([[thm:tl5-dn]]). We use the notation of [[sec:tl5-cip-form]]: 𝒬 = ℝ² × S³, the group G = O(2) × O(2)
+acting on S³, charts y of S³ with indices A, B, C running over 1, 2, 3, the regions N₀, N₁, N = N₀ ∪ N₁ and
+S = N₀ ∩ N₁ of [[def:tl5-cip-data]], and D̄:
+
+    D̄ := [−10, u*] × [1/2, v*] × S³,   N₀ := [−10, u*] × {1/2} × S³,   N₁ := {−10} × [1/2, v*] × S³,
+
+with u* ∈ (−10, 0) and v* > 1/2 fixed. A function on a closed subset of 𝒬 is smooth if, in charts, all its partial
+derivatives at interior points extend continuously to the set; at points of the boundary the derivatives are these
+limits.
+
+#### The gauge and the reduced equations {#sec:tl5-wg-equations}
+
+**Definition {#def:tl5-wg-background}** (The background.) A background is a smooth G-invariant metric ĝ in double-null
+form ([[def:tl5-cip-null]]) on an open G-invariant set 𝒪̂ ⊂ 𝒬 that contains D̄. In a chart y of S³ we write,
+as in [[lem:tl5-cip-form]],
+
+    ĝ = −2Ω̂² (du ⊗ dv + dv ⊗ du) + γ̂_AB θ̂^A ⊗ θ̂^B,    θ̂^A := dy^A − b̂^A du,    ê₃ := ∂_u + b̂^A ∂_A,    ê₄ := ∂_v,
+
+with Ω̂ > 0, and we time-orient ĝ so that ê₃ and ê₄ are future directed. Put e₀ := (ê₃ + ê₄)/(2Ω̂) and
+k̂ := ĝ + 2 ĝ(e₀, ·) ⊗ ĝ(e₀, ·). For tensors of every type, |·| is the norm induced by k̂. D̂, Γ̂ and R̂ denote the
+connection, the Christoffel symbols and the curvature of ĝ.
+
+The vector field e₀ is unit timelike: ĝ(e₀, e₀) = ĝ(ê₃, ê₄)/(2Ω̂²) = −1. With e₁ := (ê₄ − ê₃)/(2Ω̂) and a γ̂-orthonormal
+frame f₁, f₂, f₃ of the leaves, (e₀, e₁, f₁, f₂, f₃) is ĝ-orthonormal, and in it k̂ is the identity matrix. So k̂ is
+Riemannian, |T| for a 2-tensor T is the Frobenius norm of its matrix in such a frame, and
+
+    k̂⁻¹ = ĝ⁻¹ + 2 e₀ ⊗ e₀ = (1/(2Ω̂²)) (ê₃ ⊗ ê₃ + ê₄ ⊗ ê₄) + γ̂^(AB) ∂_A ⊗ ∂_B,  {#eq:tl5-wg-khat}
+
+since e₀ ⊗ e₀ + e₁ ⊗ e₁ = (1/(2Ω̂²))(ê₃ ⊗ ê₃ + ê₄ ⊗ ê₄) and ĝ⁻¹ = −e₀ ⊗ e₀ + e₁ ⊗ e₁ + Σ f_i ⊗ f_i. In
+particular |du|² = |dv|² = 1/(2Ω̂²) and k̂⁻¹(du, dv) = 0.
+
+**Definition {#def:tl5-wg-gauge}** (The wave gauge.) For a smooth Lorentzian metric g on a subset of 𝒪̂ let
+C := Γ(g) − Γ̂, a tensor field of type (1, 2), and
+
+    Υ(g)^μ := g^(αβ) C^μ_αβ,      Ric^W(g)_αβ := Ric(g)_αβ − (1/2) (g_αλ D̂_β Υ^λ + g_βλ D̂_α Υ^λ).  {#eq:tl5-wg-def}
+
+The metric g is in the wave gauge if Υ(g) = 0, and the reduced equation is
+
+    Ric^W(g) = 0.  {#eq:tl5-wg-reduced}
+
+Υ is the vector H of [[thm:std-cbcm-reduced]] for the background ĝ, since there W^λ = g^(αβ) Γ̂^λ_αβ, and Ric^W(g) is
+the tensor R^(H) of that theorem. So, by [CBCM10, (2.9), p. 8],
+
+    Ric^W(g)_αβ = −(1/2) g^(λμ) D̂_λ D̂_μ g_αβ + f̂[g, D̂g]_αβ,
+
+with f̂ independent of the second derivatives of g. In coordinates (u, v, y), D̂_λD̂_μ g_αβ is ∂_λ∂_μ g_αβ plus terms
+with at most one derivative of g and coefficients built from Γ̂ and ∂Γ̂, and the coordinate formulae for Ric(g) and
+for the last term of [[eq:tl5-wg-def]] are polynomials in g_μν, g^μν, ∂g, ∂²g, Γ̂ and ∂Γ̂. Hence
+
+    Ric^W(g)_αβ = −(1/2) g^(λμ) ∂_λ ∂_μ g_αβ + Φ_αβ(p, g(p), ∂g(p)),  {#eq:tl5-wg-form}
+
+where Φ is a polynomial in g_μν, g^μν, ∂_λ g_μν and in the values at p of Γ̂ and ∂Γ̂; it is smooth on the set of
+(p, g, ∂g) with p ∈ 𝒪̂ and g Lorentzian. The reduced equation is a quasilinear system of fifteen wave equations for the
+components of g, with principal part −(1/2) g^(λμ) ∂_λ∂_μ times the identity. Write h := g − ĝ.
+
+**Lemma {#lem:tl5-wg-linear}** (The linearisation.) (a) Υ(ĝ) = 0 and Ric^W(ĝ) = Ric(ĝ).
+
+(b) For a smooth symmetric 2-tensor field h,
+
+    𝓡̂ h := R̂iem·h − (1/2) (R̂ic ∘ h + h ∘ R̂ic),
+    (d/dt) Ric^W(ĝ + t h)|_(t=0) = −(1/2) (□̂ h + 2 𝓡̂ h),                                            {#eq:tl5-wg-lin}
+
+where □̂ h := ĝ^(λμ) D̂_λ D̂_μ h, (R̂iem·h)_αβ := R̂_αμβν h^(μν), (R̂ic ∘ h)_αβ := R̂ic_αρ h^ρ_β, (h ∘ R̂ic)_αβ :=
+h_αρ R̂ic^ρ_β, indices are moved with ĝ, and the curvature convention is R̂^ρ_σμν V^σ = [D̂_μ, D̂_ν] V^ρ with
+R̂ic_σν = R̂^ρ_σρν, R̂_ρσμν := ĝ_ρλ R̂^λ_σμν. Its principal part is −(1/2) ĝ^(λμ) ∂_λ∂_μ times the identity; on a vacuum
+background, □̂ + 2𝓡̂ is the Lichnerowicz wave operator.
+
+(c) At every smooth Lorentzian g, the linearisation h ↦ (d/dt) Ric^W(g + t h)|_(t=0) is a linear second-order
+operator with principal part −(1/2) g^(λμ) ∂_λ∂_μ times the identity.
+
+(d) If σ is a diffeomorphism of 𝒪̂ with σ*ĝ = ĝ, then Υ(σ*g) = σ*Υ(g) and Ric^W(σ*g) = σ*Ric^W(g).
+
+*Proof.* (a) C = 0 for g = ĝ.
+
+(b) Let g_t := ĝ + th and δΓ := (d/dt) Γ(g_t)|_(t=0), a tensor; differentiating the formula of the Christoffel
+symbols gives δΓ^μ_αβ = (1/2) ĝ^(μλ) (D̂_α h_βλ + D̂_β h_αλ − D̂_λ h_αβ). At a point p, in coordinates in which
+Γ̂(p) = 0, the derivative at t = 0 of Ric(g_t)_αβ = ∂_μ Γ^μ_αβ − ∂_β Γ^μ_μα + Γ^μ_μλ Γ^λ_αβ − Γ^μ_βλ Γ^λ_μα is
+∂_μ δΓ^μ_αβ − ∂_β δΓ^μ_μα at p, so, both sides being tensors, δRic_αβ = D̂_μ δΓ^μ_αβ − D̂_β δΓ^μ_μα everywhere. With
+δΓ^μ_μα = (1/2) D̂_α tr h, tr h := ĝ^(μν) h_μν,
+
+    δRic_αβ = (1/2) (D̂_μ D̂_α h_β^μ + D̂_μ D̂_β h_α^μ − □̂ h_αβ − D̂_α D̂_β tr h).
+
+By the convention, D̂_μ D̂_α h_β^μ − D̂_α D̂_μ h_β^μ = −R̂^ρ_βμα h_ρ^μ + R̂^μ_ρμα h_β^ρ, and R̂^ρ_βμα h_ρ^μ =
+R̂_ρβμα h^(ρμ) = R̂_αμβρ h^(μρ) = (R̂iem·h)_αβ by the symmetries of R̂, while R̂^μ_ρμα h_β^ρ = (h ∘ R̂ic)_βα. Treating
+the second term alike and writing (div h)_β := D̂_μ h_β^μ,
+
+    δRic_αβ = −(1/2) □̂ h_αβ − (R̂iem·h)_αβ + (1/2) (R̂ic ∘ h + h ∘ R̂ic)_αβ
+              + (1/2) (D̂_α ψ_β + D̂_β ψ_α),      ψ := div h − (1/2) d tr h.
+
+On the other hand Υ(g_t)^μ = g_t^(αβ) (Γ(g_t) − Γ̂)^μ_αβ, so (d/dt) Υ(g_t)|_(t=0) = ĝ^(αβ) δΓ^μ_αβ = ψ^μ, and since
+Υ(ĝ) = 0 the derivative of the last term of [[eq:tl5-wg-def]] at t = 0 is (1/2)(D̂_β ψ_α + D̂_α ψ_β). The difference is
+[[eq:tl5-wg-lin]]. Its second-order part is −(1/2) ĝ^(λμ) ∂_λ ∂_μ h. When R̂ic = 0, □̂ h + 2𝓡̂ h = □̂ h + 2 R̂iem·h.
+
+(c) By [[eq:tl5-wg-form]], (d/dt) Ric^W(g + th) = −(1/2) g^(λμ) ∂_λ ∂_μ h + (terms with at most one derivative of h).
+
+(d) Γ(σ*g) − Γ(σ*ĝ) = σ*(Γ(g) − Γ(ĝ)) and σ*ĝ = ĝ, so C, Υ and D̂Υ transform as tensors, as does Ric. ∎
+
+#### The tilted domains {#sec:tl5-wg-tilted}
+
+**Definition {#def:tl5-wg-domains}** (The tilted domains.) Fix κ, κ′ ∈ (0, 1/4] with κ′(v* − 1/2) < u* + 10 and κ(u* +
+10) < v* − 1/2, and put κ_m := min(κ, κ′),
+
+    τ₁ := u + κ′ (v − 1/2),      τ₂ := v + κ (u + 10),
+    D^κ := D̄ ∩ {τ₁ ≤ u*} ∩ {τ₂ ≤ v*},      D^κ_s := D^κ ∩ {τ₂ ≤ s}   (1/2 ≤ s ≤ v*).  {#eq:tl5-wg-tilted}
+
+A smooth Lorentzian metric g on a set X ⊂ 𝒪̂ is tilted on X if |g⁻¹ − ĝ⁻¹| ≤ κ_m at every point of X. A tilted metric
+is time-oriented so that dτ₂ is past directed.
+
+D^κ_(1/2) = S, and D^κ_(v*) = D^κ. By the two conditions on κ and κ′, τ₁ < u* on N₁ and τ₂ < v* on N₀, so N ⊂ D^κ, N₁
+does not meet {τ₁ = u*} and N₀ does not meet {τ₂ = v*}. The sets D^κ_s are the sublevel sets of τ₂ in D^κ, and their
+boundaries consist of parts of N₀ and N₁ and of the future boundaries D^κ ∩ {τ₂ = s} and D^κ ∩ {τ₁ = u*}.
+
+**Lemma {#lem:tl5-wg-norms}** (Inverse metrics.) At a point of 𝒪̂ let g be a symmetric 2-tensor and h := g − ĝ.
+
+(a) If |h| ≤ 1/2, then g is Lorentzian and |g⁻¹ − ĝ⁻¹| ≤ 2|h|.
+
+(b) If g is invertible and |g⁻¹ − ĝ⁻¹| ≤ 1/4, then |h| ≤ 1/3; and if g′ is another such tensor, every
+g + θ(g′ − g), 0 ≤ θ ≤ 1, is Lorentzian.
+
+*Proof.* In a frame as after [[def:tl5-wg-background]], ĝ has the matrix η := diag(−1, 1, 1, 1, 1), which is orthogonal,
+and |·| is the Frobenius norm, which bounds the operator norm ‖·‖ and is unchanged by multiplication with η. (a) With H
+the matrix of h, g = η(1 + ηH) and ‖ηH‖ ≤ 1/2, so g is invertible, g⁻¹ − η = −(1 + ηH)⁻¹ ηHη and |g⁻¹ − η| ≤ ‖(1 +
+ηH)⁻¹‖ |H| ≤ 2|H|. Each η + tH, 0 ≤ t ≤ 1, is invertible, so its eigenvalues keep their signs and g has the signature
+of η. (b) With K the matrix of g⁻¹ − ĝ⁻¹, g = (η + K)⁻¹ and g − η = −(1 + ηK)⁻¹ ηKη, so |h| ≤ |K|/(1 − ‖K‖) ≤ 1/3. Then
+g + θ(g′ − g) − ĝ has norm at most 1/3, and (a) applies. ∎
+
+**Lemma {#lem:tl5-wg-domains}** (Geometry of the tilted domains.) (a) ĝ⁻¹(dτ₁, dτ₁) = −κ′/Ω̂²,
+ĝ⁻¹(dτ₂, dτ₂) = −κ/Ω̂² and ĝ⁻¹(dτ₁, dτ₂) = −(1 + κκ′)/(2Ω̂²).
+
+(b) Let g be tilted at a point. Then g⁻¹(dτ₁, dτ₁) ≤ −15κ′/(32Ω̂²), g⁻¹(dτ₂, dτ₂) ≤ −15κ/(32Ω̂²) and
+g⁻¹(dτ₁, dτ₂) < 0, so dτ₁ and dτ₂ are g-timelike and both past directed; so is every combination a dτ₁ + b dτ₂
+with a, b ≥ 0, (a, b) ≠ 0. For ĝ, dτ₂ is past directed for the time orientation of [[def:tl5-wg-background]].
+
+(c) Let g be tilted on a set X. Along every future directed g-causal curve in X, τ₁ and τ₂ are strictly increasing.
+Let p ∈ X ∩ N₁, and suppose the tangent space of N₁ at p is degenerate for g, with ∂_v in its kernel. Then ∂_v is
+future directed null at p, and du(V) ≥ 0 for every future directed g-causal vector V at p. Likewise, if p ∈ X lies on
+{v = 1/2} and the tangent space of {v = 1/2} at p is degenerate for g with kernel spanned by a vector e with
+du(e) = 1, then e is future directed null at p and dv(V) ≥ 0 for every future directed g-causal V at p.
+
+(d) [−10, u* − κ′(v* − 1/2)] × [1/2, v* − κ(u* + 10)] × S³ ⊂ D^κ, and, for 1/2 ≤ s ≤ v*,
+D^κ_s ⊂ [−10, −10 + (s − 1/2)/κ] × [1/2, s] × S³.
+
+*Proof.* (a) By the inverse in [[lem:tl5-cip-form]] (a), ĝ⁻¹(du, du) = ĝ⁻¹(dv, dv) = 0 and
+ĝ⁻¹(du, dv) = −1/(2Ω̂²), as du(ê₃) = dv(ê₄) = 1, du(ê₄) = dv(ê₃) = 0 and du, dv vanish on ∂_A.
+
+(b) For covectors ω, ω′, |(g⁻¹ − ĝ⁻¹)(ω, ω′)| ≤ |g⁻¹ − ĝ⁻¹| |ω| |ω′|, and by [[eq:tl5-wg-khat]] |dτ₁|² = (1 + κ′²)/(2Ω̂²)
+and |dτ₂|² = (1 + κ²)/(2Ω̂²). With κ_m ≤ κ ≤ 1/4, g⁻¹(dτ₂, dτ₂) ≤ (−κ + κ(1 + 1/16)/2)/Ω̂² = −15κ/(32Ω̂²), likewise for
+τ₁, and g⁻¹(dτ₁, dτ₂) ≤ (−(1 + κκ′) + (1/4)(17/16))/(2Ω̂²) < 0. Two timelike covectors with negative product lie in the
+same component of the timelike cone, and so does every positive combination; dτ₂ is past directed by definition. For ĝ,
+dτ₂(ê₄) = 1 > 0 with ê₄ future directed null.
+
+(c) A past directed timelike covector is positive on every nonzero future directed causal vector, so τ₁ and τ₂
+increase strictly along future directed causal curves. At p ∈ N₁, dτ₂(∂_v) = 1 > 0 and ∂_v is null (it is in the
+kernel of the degenerate tangent space, hence orthogonal to itself), so ∂_v is future directed. The vector g⁻¹(du) is
+orthogonal to T_pN₁, as du vanishes there, so it lies in the kernel of the degenerate form on T_pN₁, which is
+spanned by ∂_v: g⁻¹(du) = λ ∂_v with λ = dv(g⁻¹(du)) = g^(uv). Since |g^(uv) − ĝ^(uv)| ≤ κ_m |du| |dv| ≤
+1/(8Ω̂²) and ĝ^(uv) = −1/(2Ω̂²), λ < 0. For future directed causal V, g(∂_v, V) ≤ 0, so du(V) = λ g(∂_v, V) ≥ 0. At
+a point of {v = 1/2} the same argument with e, for which dτ₂(e) = κ > 0, with g⁻¹(dv) = g^(uv) e and dv(V) =
+g^(uv) g(e, V), gives the second statement.
+
+(d) On the first set τ₁ ≤ u* − κ′(v* − 1/2) + κ′(v − 1/2) ≤ u* and τ₂ ≤ v* − κ(u* + 10) + κ(u + 10) ≤ v*. On D^κ_s,
+v − 1/2 ≥ 0 and u + 10 ≥ 0, and (v − 1/2) + κ(u + 10) = τ₂ − 1/2 ≤ s − 1/2. ∎
+
+By (d), with v* − 1/2 = 3 and u* ≤ −1, D^κ contains [−10, u* − 3κ′] × [1/2, v* − 9κ] × S³, and for s close to 1/2 the
+set D^κ_s is a small neighbourhood of S in D̄.
+
+#### Data and solutions {#sec:tl5-wg-data-solutions}
+
+Let g_N be smooth characteristic data in the gauge satisfying the characteristic constraints
+([[def:tl5-cip-data]], [[eq:tl5-cip-constraints]]), with W, b and γ as there; on N₁ its shift is the
+solution of the constraint Ric(e₄, ∂_A) = 0 ([[lem:tl5-cip-shift]]), and e₃ = ∂_u + b^A ∂_A on N₀. The
+reduced equation needs all components of the metric on N, and the gauge condition on N involves their transverse
+derivatives; the data of the reduced problem are therefore given through a metric defined near N. The data on N₀ are
+taken on a slightly longer piece N₀⁺ of the cone {v = 1/2}, which the continuation uses near the corner
+{u = u*, v = 1/2}.
+
+**Definition {#def:tl5-wg-data}** (Data in the wave gauge.) Let u⁺ ∈ (u*, 0), let g_N be given, as data in the gauge
+satisfying the constraints, on N⁺ := N₀⁺ ∪ N₁ with N₀⁺ := [−10, u⁺] × {1/2} × S³ ⊃ N₀. Data in the wave gauge for g_N
+are a smooth G-invariant Lorentzian metric G^♯ on a G-invariant open set 𝒰^♯ ⊂ 𝒪̂ that contains N⁺, such that, with
+N₀⁺ and N⁺ in place of N₀ and N:
+
+(W1) G^♯(X, Y) = g_N(X, Y) for X, Y tangent to N₀ at a point of N₀, and for X, Y tangent to N₁ at a point of N₁;
+
+(W2) every partial derivative, in the coordinates (u, v, y), of the components of Ric^W(G^♯) and of Υ(G^♯) vanishes
+at every point of N;
+
+(W3) the conditions (b) and (c) of [[def:tl5-cip-development]] hold for G^♯ with ι the inclusion: along N₁,
+∇^♯_(∂_v) ∂_v = 2 ∂_vW ∂_v, and along N₀, ∇^♯_(e₃) e₃ = 2 e₃(W) e₃, ∇^♯ being the connection of G^♯; and at every
+point of S, G^♯(∂_u, ∂_v) = g_N(∂_u, ∂_v) and G^♯(∇^♯_X ∂_v, e₃) = −X(e^(2W)) − γ(X, ∂_v b)/2 for X tangent to S;
+
+(W4) G^♯ is tilted on N, with |G^♯⁻¹ − ĝ⁻¹| < κ_m at every point of N.
+
+By (W1), N₀⁺ and N₁ are null for G^♯, with null directions e₃ and ∂_v. By (W2), Ric(G^♯) also vanishes to infinite
+order on N⁺, as Ric(G^♯) − Ric^W(G^♯) is linear in Υ(G^♯) and its first derivatives; and (W2) says in addition that
+the coordinates are wave coordinates relative to ĝ along N⁺, to infinite order. Data in the wave gauge exist for smooth
+data g_N on N⁺ satisfying the constraints, in particular for the data of the first stage of the problem at 10 l5,
+whenever two explicit conditions on N⁺ hold ([[thm:tl5-wg-data]], [[cor:tl5-wg-data-first-stage]]); at the first
+stage with u* < −1 they hold for an explicit background built from the seed and the data ([[cor:tl5-xt-data]]), and
+for a background with the seed's values and first derivatives on N₀⁺ they follow from explicit inequalities on its
+departure from the data along N₁ ([[thm:tl5-xt]]). By
+[[lem:tl5-wg-jets]] below, two choices of G^♯ that agree at the points of N have the same derivatives of all orders
+there, so only the field G^♯|_N enters, and G^♯ is needed only near N.
+
+**Definition {#def:tl5-wg-solution}** (Solutions of the reduced problem.) For s ∈ (1/2, v*], a solution of the reduced
+problem on D^κ_s is a smooth Lorentzian metric g on D^κ_s that is tilted on D^κ_s, satisfies Ric^W(g) = 0 on D^κ_s and
+equals G^♯ at every point of N ∩ D^κ_s.
+
+**Lemma {#lem:tl5-wg-jets}** (Transverse derivatives on N.) Let s ∈ (1/2, v*], 𝒰 an open set containing N ∩ D^κ_s,
+and g₁, g₂ smooth Lorentzian metrics on D^κ_s ∩ 𝒰 such that every partial derivative of Ric^W(g₁) and of Ric^W(g₂)
+vanishes on N ∩ D^κ_s, g₁ = g₂ at every point of N ∩ D^κ_s, and N₀ and N₁ are null for g₁, with null directions e₃
+and ∂_v. Then every partial derivative of g₁ − g₂ vanishes on N ∩ D^κ_s.
+
+*Proof.* Write E(g) := Ric^W(g) in the form [[eq:tl5-wg-form]], and N₀ ∩ D^κ_s = [−10, u_s] × {1/2} × S³ with
+u_s := min(u*, −10 + (s − 1/2)/κ), N₁ ∩ D^κ_s = {−10} × [1/2, s] × S³ ([[lem:tl5-wg-domains]] (d)).
+
+On N₀, g₁^(vv) = g₂^(vv) = 0, and, as in the proof of [[lem:tl5-wg-domains]] (c), the vector field
+V := g₁^(vμ) ∂_μ = g₂^(vμ) ∂_μ is g^(uv) e₃ with g^(uv) ≠ 0: it is tangent to N₀ and transverse to S. Its integral
+curves, the reparametrised integral curves of e₃, start on S and fill N₀ ∩ D^κ_s, since b is tangent to the spheres.
+We show by induction on k ≥ 1 that ∂_v^k g₁ = ∂_v^k g₂ on N₀ ∩ D^κ_s, the derivatives in v being one-sided. Let
+δ_k := ∂_v^k (g₁ − g₂) there, and suppose δ_j = 0 for j < k; then all derivatives of g₁ − g₂ with fewer than k
+derivatives in v vanish on N₀ ∩ D^κ_s, being derivatives along N₀ of functions that vanish there. Apply ∂_v^(k−1) to
+E(g_i) and restrict to N₀. The term with ∂_v^(k+1) g_i has the coefficient −(1/2) g_i^(vv) = 0. The terms with
+∂_v^k g_i are −V(∂_v^k g_i), from the pairs (λ, μ) with exactly one index v, −(1/2)(k − 1) ∂_v g_i^(vv) ∂_v^k g_i
+(for k ≥ 2), and ∂Φ/∂(∂_v g)(p, g_i, ∂g_i) ∂_v^k g_i; all other terms contain derivatives of g_i with at most k − 1
+derivatives in v. For k ≥ 2 the coefficients of ∂_v^k g_i and the remaining terms are the same for i = 1, 2, so
+0 = −V(δ_k) + M δ_k on N₀ ∩ D^κ_s, with M continuous. For k = 1, Φ(p, g, ∂g₁) − Φ(p, g, ∂g₂) =
+M′ (∂g₁ − ∂g₂), M′ := ∫₀¹ ∂Φ/∂(∂g)(p, g, ∂g₂ + θ(∂g₁ − ∂g₂)) dθ, and ∂g₁ − ∂g₂ has δ₁ as its only nonzero entries,
+so again 0 = −V(δ₁) + M δ₁. In both cases δ_k solves a linear homogeneous system of ordinary differential equations
+along the integral curves of V; at S, ∂_v is tangent to N₁, where g₁ = g₂, so δ_k = 0 on S, and δ_k = 0 on
+N₀ ∩ D^κ_s. The same induction on N₁ ∩ D^κ_s, with ∂_u in place of ∂_v, g^(uμ) ∂_μ = g^(uv) ∂_v and initial values at S
+that are derivatives along N₀, gives ∂_u^k g₁ = ∂_u^k g₂ there. Every partial derivative of g₁ − g₂ at a point of N₀
+(of N₁) is a derivative along N₀ (along N₁) of some ∂_v^k (g₁ − g₂) (of some ∂_u^k (g₁ − g₂)), and so vanishes. ∎
+
+**Lemma {#lem:tl5-wg-zero}** (Vanishing for linear wave systems.) Let s ∈ (1/2, v*], g a smooth Lorentzian metric
+tilted on D^κ_s, and 𝔓 a linear differential operator of second order on ℝ^m-valued functions on D^κ_s with smooth
+coefficients and principal part c g^(λμ) ∂_λ∂_μ times the identity, c a nonzero constant. If w is smooth on D^κ_s,
+𝔓w = 0 on D^κ_s and every partial derivative of w vanishes on N ∩ D^κ_s, then w = 0.
+
+*Proof.* Let X := D^κ_s ∩ {τ₁ < u*} ∩ {τ₂ < s} and τ := τ₂ + 1/(u* − τ₁) + 1/(s − τ₂) on X. Then
+dτ = (1 + (s − τ₂)⁻²) dτ₂ + (u* − τ₁)⁻² dτ₁ is past directed timelike for g on X ([[lem:tl5-wg-domains]] (b)), and
+X ∩ {τ ≤ c} is compact for every c. Let 𝔅 be the set of q ∈ X such that w ≠ 0 at some point of every neighbourhood of
+q in D^κ_s; it is closed in X. Suppose 𝔅 ≠ ∅, and let p ∈ 𝔅 be a point where τ attains its minimum T on 𝔅. Then
+w = 0 on X ∩ {τ < T} near p.
+
+Near p we use a smooth extension. If p ∉ N, a neighbourhood of p in 𝒬 lies in D^κ_s; put w̃ := w and 𝔓̃ := 𝔓 there. If
+p ∈ N, take a box B_p := [a₁, a₂] × [b₁, b₂] × S³ ⊂ D^κ_s with p in its relative interior in D̄ (it exists as
+τ₁(p) < u* and τ₂(p) < s), extend the coefficients of 𝔓 and the components of g from B_p by
+[[lem:tl5-cip-extend]] (a) to a neighbourhood U_p of p, and let w̃ be w on D^κ_s ∩ U_p and 0 on U_p ∖ D̄. The
+function w̃ is smooth by [[lem:tl5-cip-extend]] (d), applied in the charts (u, v, y) with U_p ∩ D̄ as its set F,
+whose points not interior to it lie in N for U_p small, since every partial derivative of w vanishes on N; for U_p
+small the extended g is Lorentzian, dτ is timelike for it, and the extended operator 𝔓̃ satisfies
+𝔓̃w̃ = 0 on U_p, by the equation on D^κ_s and since w̃ = 0 on the rest. In both cases w̃ and all its derivatives vanish
+on Σ := {τ = T} near p, being limits from {τ < T} (on D^κ_s ∖ N) or zero (on N and beyond). Σ is a smooth spacelike
+hypersurface near p, and every connected open piece Σ₀ ∋ p of it in a neighbourhood U of p small enough is acausal in
+U, since τ increases strictly along causal curves. [[lem:tl5-cip-wave]], applied in (U, g) to the operator
+−𝔓̃/c, whose principal part is −g^(λμ)∂_λ∂_μ times the identity, gives w̃ = 0 on D⁺(Σ₀); and w̃ = 0 on
+D⁻(Σ₀) ⊂ {τ ≤ T}. D(Σ₀) is an open neighbourhood of p ([[thm:std-bgp-development]]), so w = 0 near p, against
+p ∈ 𝔅. Hence 𝔅 = ∅, w = 0 on X, and by continuity on D^κ_s. ∎
+
+**Proposition {#prop:tl5-wg-unique}** ((F2_W): uniqueness.) Let g₁ be a solution on D^κ_s and g₂ a solution on
+D^κ_(s′). Then g₁ = g₂ on D^κ_(min(s, s′)).
+
+*Proof.* Let s″ := min(s, s′); both restrictions are solutions on D^κ_(s″). By (W1) and [[lem:tl5-wg-jets]], every
+partial derivative of δ := g₂ − g₁ vanishes on N ∩ D^κ_(s″). By [[eq:tl5-wg-form]],
+
+    0 = E(g₂) − E(g₁) = −(1/2) g₂^(λμ) ∂_λ∂_μ δ + (1/2) (g₂⁻¹ δ g₁⁻¹)^(λμ) ∂_λ∂_μ g₁ + 𝒜₀ δ + 𝒜₁ ∂δ,
+
+where g₁⁻¹ − g₂⁻¹ = g₂⁻¹ δ g₁⁻¹, and 𝒜₀, 𝒜₁ are the integrals over θ ∈ [0, 1] of the derivatives of Φ in g and in
+∂g at (p, g₁ + θδ, ∂g₁ + θ∂δ). These are smooth: by [[lem:tl5-wg-norms]] (b) every g₁ + θδ is Lorentzian. So 𝔓δ = 0
+for an operator 𝔓 with smooth coefficients and principal part −(1/2) g₂^(λμ) ∂_λ∂_μ, and [[lem:tl5-wg-zero]], with
+g₂ in place of g, gives δ = 0. ∎
+
+**Proposition {#prop:tl5-wg-vacuum}** ((F4_W): the gauge and the symmetry.) Let g be a solution on D^κ_s. Then:
+
+(a) Υ(g) = 0 and Ric(g) = 0 on D^κ_s;
+
+(b) g is G-invariant; so g(∂_(φi), ∂_a) = 0 for a ∈ {u, v, x} and g(∂_(φ1), ∂_(φ2)) = 0 on {|x| < 1}, and h = g − ĝ
+lies there in the eight-dimensional space of symmetric 2-tensors with these properties;
+
+(c) g and G^♯ have the same partial derivatives of all orders on N ∩ D^κ_s; in particular (W1) and (W3) hold with g in
+place of G^♯ on N ∩ D^κ_s.
+
+*Proof.* (c) is [[lem:tl5-wg-jets]] with 𝒰 := 𝒰^♯, since Ric^W(G^♯) vanishes to infinite order on N by (W2); (W1) and
+(W3) involve only the values and the first derivatives of the metric on N.
+
+(a) Let ∇ be the connection of g, Υ_β := g_βμ Υ(g)^μ and S := Ric(g) − Ric^W(g) = Ric(g) on D^κ_s. Since
+D̂_β Υ^λ = ∇_β Υ^λ − C^λ_βμ Υ^μ,
+
+    S_αβ = (1/2) (∇_α Υ_β + ∇_β Υ_α) − (1/2) (C_αβμ + C_βαμ) Υ^μ,      C_αβμ := g_αλ C^λ_βμ.
+
+The contracted Bianchi identity ∇^α (Ric_αβ − (1/2) g_αβ g^(γδ) Ric_γδ) = 0 gives
+∇^α S_αβ − (1/2) ∇_β (g^(γδ) S_γδ) = 0. Here ∇^α(∇_α Υ_β + ∇_β Υ_α)/2 − ∇_β ∇^α Υ_α/2 = (1/2) ∇^α∇_α Υ_β +
+(1/2) g^(αγ) [∇_γ, ∇_β] Υ_α, and the commutator is linear in Υ with coefficients given by the curvature of g; the terms
+with C contain at most one derivative of Υ. So Υ_β solves 𝔓Υ = 0 for a linear operator 𝔓 with smooth coefficients
+and principal part (1/2) g^(λμ) ∂_λ∂_μ times the identity. Υ(g) is a polynomial in g_μν, g^μν, ∂g and Γ̂, so by (c)
+its partial derivatives at points of N ∩ D^κ_s are those of Υ(G^♯), which vanish by (W2). [[lem:tl5-wg-zero]] gives
+Υ = 0, and then Ric(g) = Ric^W(g) = 0.
+
+(b) Let σ ∈ G. It acts on S³ alone, so it preserves u, v, τ₁, τ₂, D^κ_s and N, and σ*ĝ = ĝ. By
+[[lem:tl5-wg-linear]] (d), Ric^W(σ*g) = σ*Ric^W(g) = 0; σ*g = σ*G^♯ = G^♯ at points of N ∩ D^κ_s, as G^♯ is
+G-invariant; and σ*g is tilted, since σ preserves ê₃, ê₄ and Ω̂, hence e₀ and k̂. So σ*g is a solution on D^κ_s, and
+σ*g = g by [[prop:tl5-wg-unique]]. The remaining statements follow from the invariance under the rotations and the
+reflections φ_i ↦ −φ_i, as in the proof of [[lem:tl5-cip-form]] (b). ∎
+
+#### Local existence and continuation {#sec:tl5-wg-existence}
+
+Existence is reduced to the Cauchy problem, by Rendall's method ([Ren90, p. 221]): near the boundary of the
+region already solved, a metric is built that equals the data to infinite order on N; its residual, cut off along N, is
+a smooth forcing term for a Cauchy problem posed to the past; and uniqueness on the past side identifies the solution
+of that problem with the built metric there, so that it takes the data.
+
+**Lemma {#lem:tl5-wg-cauchy}** (The Cauchy problem near a point.) Let 𝒱 ⊂ 𝒪̂ be open, G a smooth Lorentzian metric on
+𝒱, F a smooth symmetric 2-tensor field on 𝒱, t a smooth function on 𝒱 with dt timelike for G, and q ∈ 𝒱. There are
+coordinates (τ, z) = (τ, z¹, …, z⁴) on a neighbourhood of q, with τ = t − t(q), z(q) = 0 and
+G = G_ττ dτ² + G_ab dz^a dz^b, and numbers r₀ > 0 and C_c ≥ 1 with the following property: on
+K₀ := [−r₀, r₀] × B̄_(r₀), B̄_r the closed Euclidean ball of radius r about 0, every vector V that is causal for some
+symmetric 2-tensor g′ whose components in the coordinates (u, v, y) of 𝒬 differ from those of G by at most a number
+η′ ∈ (0, 1], fixed in the proof, satisfies |V^z| ≤ C_c |V^τ|. For every η″ ∈ (0, η′] there is
+ε₀ ∈ (0, r₀/(16 C_c)] such that for every ε ∈ (0, ε₀] there is a smooth Lorentzian metric g on
+𝒲_ε := (−2ε, ε) × B_(r₀/2) with Ric^W(g) = F on 𝒲_ε, with g and its first partial derivatives equal to those of G on
+𝒲_ε ∩ {τ = −ε}, and with the components of g − G in the coordinates (u, v, y) at most η″ on 𝒲_ε.
+
+*Proof.* (i) *The chart.* Z := −G⁻¹(dt)/G⁻¹(dt, dt) satisfies dt(Z) = 1 and is G-orthogonal to the levels of t, which
+are spacelike. Take a chart z of the level {t = t(q)} near q with z(q) = 0 and transport it along the flow of Z: in
+the resulting coordinates (τ, z), ∂_τ = Z, so G(∂_τ, ∂_a) = 0, G_ττ = G(Z, Z) < 0 and (G_ab) is positive definite.
+Choose r₀ > 0 so small that K₀ lies in the chart, and c₀ > 0 with −G^(ττ) ≥ 2c₀ and G^(ab) ξ_a ξ_b ≥ 2c₀ |ξ|² on
+K₀. A vector with V^τ = 0 is G-spacelike; by continuity and compactness there is η′ ∈ (0, 1] such that it is spacelike
+also for every g′ with |g′ − G| ≤ η′ in the components in (u, v, y) at points of K₀, and such that these g′ are
+Lorentzian with −g′^(ττ) ≥ c₀ and g′^(ab) ξ_a ξ_b ≥ c₀ |ξ|². Then |V^z|/|V^τ| is bounded on the compact set of such
+(p, g′, V) with V causal for g′ and |V^τ|² + |V^z|² = 1; let C_c ≥ 1 be a bound.
+
+(ii) *The equation.* Let w be the array of the fifteen components of g − G in the coordinates (u, v, y) of 𝒬, as
+functions of (τ, z). By [[eq:tl5-wg-form]], Ric^W(G + w) = F reads
+
+    −(1/2) (G + w)^(λμ) ∂_λ∂_μ w + Ψ(p, w, ∂w) = 0,    Ψ := Φ(p, G + w, ∂G + ∂w) − (1/2) (G + w)^(λμ) ∂_λ∂_μ G − F,
+
+and in the coordinates (τ, z) it takes the same form, −(1/2) (G + w)^(αβ) ∂_α∂_β w + Ψ̃(τ, z, w, ∂w) = 0, the
+indices now referring to (τ, z) and Ψ̃ smooth where G + w is Lorentzian. Let ε₂ := η″.
+
+(iii) *The modified system.* As in Step 8 (iii) of [[sec:ue-existence]], let ϒ: ℝ¹⁵ → ℝ¹⁵ be smooth with ϒ(w) = w for |w|
+≤ ε₂/2 and |ϒ(w)| ≤ ε₂ (maximum of the components), and χ a smooth function of (τ, z) with compact support in the
+interior of K₀, equal to 1 on [−r₀/2, r₀/2] × B̄_(r₀/2). Replace (G + w)^(αβ) by 𝔤^(αβ) := χ (G + ϒ(w))^(αβ) + (1 − χ)
+m^(αβ), m := −dτ² + Σ (dz^a)², and Ψ̃ by χ Ψ̃(τ, z, ϒ(w), ∂w). The conditions 𝔤^(ττ) ≤ −min(c₀, 1) and 𝔤^(ab) ξ_a ξ_b ≥
+min(c₀, 1) |ξ|² are convex in 𝔤⁻¹ and hold for both terms, so they hold for every value of w. Outside K₀ the system is
+the wave equation of m, so it may be posed on ℝ × 𝕋⁴_L, 𝕋⁴_L a torus of period L > 2r₀ in z. In V := (w, ∂_τ w, ∂_z w)
+it is the first-order system of Step 8 (iii) of [[sec:ue-existence]], with 𝔤 in place of g there and −χΨ̃ in place of F̃;
+the calculation there of its symmetrizer and of its eigenvalues ζ_− < 0 < ζ_+ and 0 uses only that 𝔤^(ττ) < 0 and that
+(𝔤^(ab)) is positive definite, so the system satisfies (A1)–(A4) of [DS23] on the whole state space, with bounds
+uniform in τ, its coefficients being independent of τ outside [−r₀, r₀]. The relation between the last components of V
+and ∂_z w propagates, as there.
+
+(iv) *The initial time.* For σ ∈ [−r₀/2, r₀/2] consider W(τ′) := V(σ + τ′), which solves the system with coefficients
+and forcing term at σ + τ′, and adjoin σ as an unknown with ∂_(τ′)σ = 0; this adds the eigenvalue 0, which the symbol has
+already, so (A1)–(A4) still hold. [[thm:std-ds-existence]] at the datum (W, σ) = (0, 0), with r := 4, gives T₀ > 0
+and a solution W₀ on [−T₀, T₀], and by [[thm:std-ds-stability]], applied to sequences σ_n → 0, there is σ₁ > 0 such
+that for |σ| ≤ σ₁ the solution W_σ with datum (0, σ) exists on [−T₀, T₀] and sup_(|τ′|≤T₀) ‖W_σ(τ′) − W₀(τ′)‖_r ≤ ϑ,
+for any given ϑ > 0. As H⁴(𝕋⁴_L) lies in the continuous functions, with a norm bound ([[thm:std-bh-manifold]]), and W₀
+is continuous into H⁴ with
+W₀(0) = 0, there are τ₁ ∈ (0, T₀] and σ₂ ∈ (0, σ₁] with |W_σ(τ′)| ≤ ε₂/2 for |τ′| ≤ τ₁ and |σ| ≤ σ₂. Put
+ε₀ := min(σ₂, τ₁/3, r₀/(16 C_c), r₀/4). For ε ∈ (0, ε₀], V := W_(−ε)(· + ε) solves the modified system on
+[−2ε, ε], V(−ε) = 0, and |V| ≤ ε₂/2 there, since τ + ε ∈ [−ε, 2ε] ⊂ [−τ₁, τ₁].
+
+(v) *Conclusion.* By the first clause of [[thm:std-ds-continuation]] at every r ≥ 4, V lies in C(H^r) for every r, and
+it is smooth, as in Step 8 (iv) of [[sec:ue-existence]]. On 𝒲_ε, χ = 1 and ϒ(w) = w, so w solves the equation of (ii),
+g := G + w is Lorentzian with Ric^W(g) = F, |g − G| ≤ ε₂/2 ≤ η″, and at τ = −ε, w = 0, ∂_τ w = 0 and ∂_z w = 0. ∎
+
+**Lemma {#lem:tl5-wg-nullfn}** (Null functions near N.) Let G be a smooth Lorentzian metric on an open set 𝒱 ⊂ 𝒪̂, and
+q ∈ 𝒱 ∩ N₁ with v(q) < v*. Suppose that the tangent spaces of N₁ ∩ 𝒱 are degenerate for G with kernel spanned by ∂_v,
+and that du(V) ≥ 0 for every future directed G-causal vector V at points of N₁ ∩ 𝒱. Then there are an open
+neighbourhood U ⊂ 𝒱 of q that is a coordinate box (u(q) − a, u(q) + a) × (v(q) − a, v(q) + a) × U′, U′ open in S³, and
+a smooth function ũ on U with G⁻¹(dũ, dũ) = 0, ∂_uũ > 0, ũ = −10 on U ∩ N₁ and dũ(V) ≥ 0 for every future directed
+G-causal V on U; so ũ does not increase along past directed G-causal curves in U, {ũ < −10} is a past set in U, and on
+U ∩ {v ≥ 1/2} the sign of ũ + 10 is that of u + 10. If v(q) > 1/2, U may be taken in {v > 1/2}, and then
+{ũ < −10} = U ∩ {u < −10} and {ũ = −10} = U ∩ N₁. Likewise, let q ∈ 𝒱 ∩ N₀⁺ with u(q) < u⁺, let the tangent spaces of
+N₀⁺ ∩ 𝒱 be degenerate for G with kernel spanned by a vector field e with du(e) = 1, and let dv(V) ≥ 0 for every future
+directed G-causal V at points of N₀⁺ ∩ 𝒱. Then there are such a box U and a smooth function ṽ on U with
+G⁻¹(dṽ, dṽ) = 0, ∂_vṽ > 0, ṽ = 1/2 on U ∩ N₀⁺ and dṽ(V) ≥ 0 for every future directed G-causal V on U; so
+{ṽ < 1/2} is a past set in U, and on U ∩ {u ≥ −10} the sign of ṽ − 1/2 is that of v − 1/2. If u(q) > −10, U may be
+taken in {u > −10}, and then {ṽ < 1/2} = U ∩ {v < 1/2} and {ṽ = 1/2} = U ∩ N₀⁺.
+
+*Proof.* Let v_q := v(q) and, for c near −10, 𝒮_c := {u = c, v = v_q} near q. At q, G is positive semidefinite on
+T_qN₁ with kernel ∂_v, so it is positive definite on the tangent space of the leaf; hence the 𝒮_c are spacelike near
+q. At each of their points the G-orthogonal complement of T𝒮_c is a timelike 2-plane containing two null lines, which
+depend smoothly on the point; let K(c, y) be the future directed null normal of 𝒮_c with dv(K) = 1 that equals ∂_v at
+points of 𝒮_(−10) ⊂ N₁, where ∂_v is a null normal. Let Θ(c, λ, y) := exp_((c, v_q, y))(λ K(c, y)). At
+(−10, 0, y(q)), dΘ maps ∂_c, ∂_λ and ∂_(y^A) to ∂_u, ∂_v and ∂_A, so Θ is a diffeomorphism of a neighbourhood of that
+point onto a neighbourhood U of q; put ũ := c ∘ Θ⁻¹. For c = −10 the curves λ ↦ Θ(−10, λ, y) are null geodesics
+tangent to ∂_v at their initial points, so their arcs in N₁ (λ ≥ 0, and all λ if v_q > 1/2) are reparametrised
+generators of N₁ (the generators of a null hypersurface are null pregeodesics); for U small these arcs cover U ∩ N₁, so
+ũ = −10 on U ∩ N₁, and {ũ = −10} = U ∩ N₁ if v_q > 1/2. The level sets of ũ are null: their tangent
+spaces are spanned by J₀ := ∂_λΘ, null, and the Jacobi fields J := ∂_(y^A)Θ, and ∂_λ G(J, J₀) = G(∇_J J₀, J₀) =
+J(G(J₀, J₀))/2 = 0 with G(J, J₀) = 0 at λ = 0, as K is normal to 𝒮_c; so G⁻¹(dũ, dũ) = 0. As dũ(∂_u) = 1 at q, for
+U small ∂_uũ > 0 on U and dũ = ϱ du on U ∩ N₁ with ϱ > 0, which gives dũ(V) ≥ 0 on U ∩ N₁. Shrinking U to a box as
+stated, ũ = −10 at the points (−10, v, y) of U with v ≥ 1/2 and ∂_uũ > 0 give the sign of ũ + 10 on U ∩ {v ≥ 1/2},
+and, if v_q > 1/2 and a < v_q − 1/2, the description of {ũ < −10};
+since dũ is a nowhere vanishing null covector field on U, taken connected, the sign of dũ on future directed causal
+vectors is the same everywhere. A past directed causal curve in U along which ũ does not increase cannot leave
+{ũ < −10}. The second statement is proved in the same way, with 𝒮_c := {v = c, u = u(q)} and the null normal tangent
+to N₀⁺ at c = 1/2. ∎
+
+Below, Q₊ := {u ≥ −10} ∩ {v ≥ 1/2} ⊂ 𝒬, and K_s := D^κ ∩ {τ₂ = s} is the front of D^κ_s; K_(1/2) = S.
+
+**Proposition {#prop:tl5-wg-local}** ((F1_W) and (F3_W): existence and continuation.) Let G^♯ be data in the wave
+gauge for g_N.
+
+(a) There are s₁ ∈ (1/2, v*] and a solution of the reduced problem on D^κ_(s₁).
+
+(b) Let s ∈ (1/2, v*) and g a solution on D^κ_s with |g⁻¹ − ĝ⁻¹| < κ_m at every point of D^κ_s. Then there are
+s′ ∈ (s, v*] and a solution g′ on D^κ_(s′) with g′ = g on D^κ_s.
+
+*Proof.* We treat (a) as the case s = 1/2 of (b), with D^κ_(1/2) = S and g := G^♯ on S; the hypothesis of (b) is then
+(W4). Fix q ∈ K_s.
+
+*Step 1 (a metric near q).* Near q, D^κ_s coincides with a set {ε₁ w₁ ≥ ε₁ a₁} ∩ {τ₂ ≤ s}, where (w₁, ε₁, a₁) is
+(u, 1, −10) if q ∈ N₁, (v, 1, 1/2) if q ∈ N₀, (τ₁, −1, u*) if τ₁(q) = u* and q ∉ N₀, and where the first condition is
+absent otherwise: at a point of K_s ∩ N₀ ∩ {τ₁ = u*}, that is u = u*, v = 1/2, the conditions v ≥ 1/2 and τ₂ ≤ s
+imply κ(u − u*) ≤ 1/2 − v ≤ 0 and then τ₁ − u* ≤ (u − u*)(1 − κκ′) ≤ 0; and N₀ ∩ N₁ = S, where τ₂ = 1/2 < s. In
+the coordinates (w₁, τ₂, y), with w₁ := u where the first condition is absent, D^κ_s is a box near q if s > 1/2. If
+s = 1/2, let G_q := G^♯. If s > 1/2, extend g from the box by [[lem:tl5-cip-extend]] (a), after the affine
+change of variables (u, v) ↦ (w₁, τ₂), to a smooth metric g_E on an open neighbourhood of q, and put G_q := g_E if
+q ∉ N.
+If q ∈ N₁, in the coordinates (u, τ₂, y) let d_k(τ₂, y) := ∂_u^k (G^♯ − g_E)(−10, τ₂, y) for τ₂ ≥ s and d_k := 0 for
+τ₂ < s. By [[prop:tl5-wg-vacuum]] (c), g and G^♯ have the same derivatives of all orders on N₁ ∩ D^κ_s, so d_k and all
+its derivatives vanish at τ₂ = s, and d_k is smooth by [[lem:tl5-cip-extend]] (b). Fix χ₀ ∈ C_c^∞(ℝ) with
+χ₀ = 1 near 0 and choose ε_k ∈ (0, 1] so small that the term c_k := χ₀((u + 10)/ε_k) (u + 10)^k d_k(τ₂, y)/k! has
+all its derivatives of order less than k bounded by 2^(−k) on a fixed compact neighbourhood of q; this is possible as
+each such derivative is a sum of terms bounded by a constant times ε_k. Then c := Σ_k c_k converges with all
+derivatives, ∂_u^k c = d_k at u = −10 (near u = −10 the terms with index m < k are polynomials of degree m in u + 10,
+and those with m > k vanish to order m there), and c = 0 for τ₂ ≤ s. Put G_q := g_E + c. If q ∈ N₀, do the same in
+the coordinates (v, τ₂, y), with ∂_v and v = 1/2, and with G^♯ on N₀⁺. In all cases, on a small open neighbourhood
+𝒱_q of q, G_q is smooth and |G_q⁻¹ − ĝ⁻¹| < κ_m, by continuity, since c = 0 at q; and:
+
+(P1) G_q = g on D^κ_s ∩ 𝒱_q;
+
+(P2) every partial derivative of G_q − G^♯ vanishes at the points of N⁺ ∩ 𝒱_q; on N⁺ ∩ D^κ_s by (P1) and
+[[prop:tl5-wg-vacuum]] (c), elsewhere by the choice of c;
+
+(P3) Ric^W(G_q) = 0 on D^κ_s ∩ 𝒱_q, by (P1), and every partial derivative of Ric^W(G_q) vanishes at the points of
+N⁺ ∩ 𝒱_q, by (P2) and (W2).
+
+Shrinking 𝒱_q, we may assume that 𝒱_q ∩ ∂Q₊ ⊂ N⁺: since s < v*, q ∈ N₁ has v(q) < v*, and q ∈ N₀ has u(q) ≤ u* < u⁺.
+
+*Step 2 (the forcing term and the past region).* Let F_q := Ric^W(G_q) on 𝒱_q ∖ Q₊ and F_q := 0 on 𝒱_q ∩ Q₊. By (P3) and
+[[lem:tl5-cip-extend]] (d), applied in the charts (u, v, y) with the closure of 𝒱_q ∖ Q₊ in 𝒱_q as its set F,
+whose points not interior to it lie in 𝒱_q ∩ ∂Q₊ ⊂ N⁺, F_q is smooth. Let
+
+    R_q := (𝒱_q ∖ Q₊) ∪ (𝒱_q ∩ {τ₁ < u*} ∩ {τ₂ < s}).
+
+On 𝒱_q ∩ Q₊ ∩ {τ₁ < u*} ∩ {τ₂ < s} ⊂ D^κ_s, Ric^W(G_q) = 0 = F_q; so Ric^W(G_q) = F_q on R_q. By
+[[lem:tl5-wg-domains]] (c) and (W1), [[lem:tl5-wg-nullfn]] applies to G_q at q if q ∈ N₁ or q ∈ N₀ (both if q ∈ S);
+shrinking 𝒱_q to a coordinate box U_q about q on which the null functions ũ, ṽ of that lemma exist, R_q is the union
+of the sets {ũ < −10} (if q ∈ N₁), {ṽ < 1/2} (if q ∈ N₀) and U_q ∩ {τ₁ < u*} ∩ {τ₂ < s}. If q ∉ S, this is the
+description of {ũ < −10} or of {ṽ < 1/2} in that lemma. If q ∈ S, then s = 1/2 and R_q = U_q ∖ Q₊; by the signs of
+ũ + 10 on U_q ∩ {v ≥ 1/2} and of ṽ − 1/2 on U_q ∩ {u ≥ −10}, the first two sets do not meet Q₊ and contain
+U_q ∩ {u < −10} ∩ {v ≥ 1/2} and U_q ∩ {u ≥ −10} ∩ {v < 1/2} respectively, and U_q ∩ {u < −10} ∩ {v < 1/2} lies in
+the third set, as τ₁ < −10 < u* and τ₂ < 1/2 there. Each of the three sets is a past set in U_q for G_q: along past
+directed causal curves ũ, ṽ, τ₁ and τ₂ do not increase ([[lem:tl5-wg-domains]] (b)).
+
+*Step 3 (the Cauchy problem).* Apply [[lem:tl5-wg-cauchy]] to (U_q, G_q, F_q, τ₂, q), with η″ ≤ η′ so small that every
+metric within η″ of G_q in components at the points of K₀ is tilted with strict inequality; this is possible by
+continuity, as G_q is so near q. Let ε ∈ (0, ε₀] be so small that 𝒲_ε ⊂ U_q, and let g_q be the metric on 𝒲_ε.
+
+*Step 4 (the past side).* Let δ := g_q − G_q on 𝒲_ε. On R_q ∩ 𝒲_ε both metrics satisfy Ric^W(·) = F_q, so, as in the
+proof of [[prop:tl5-wg-unique]] with the roles arranged so that the principal part comes from G_q, 𝔓δ = 0 there for a
+linear operator 𝔓 with smooth coefficients on 𝒲_ε and principal part −(1/2) G_q^(λμ) ∂_λ∂_μ. Let
+
+    𝒞 := {(τ, z) : −2ε < τ < ε, |z| < r₀/2 − C_c (τ + 2ε)},      X := 𝒞 ∩ R_q,
+
+and w := δ on X ∩ {τ ≥ −ε}, w := 0 on X ∩ {τ < −ε}. As δ and its first derivatives vanish on {τ = −ε}, w is of class C¹
+and smooth on both sides, so its second derivatives in the sense of distributions are the pointwise ones off {τ = −ε},
+and 2𝔓w = 0 on X, with supp w ⊂ {τ > −3ε/2}. We apply [[lem:ii-f-1-3]] on (X, G_q) to the operator 2𝔓, whose
+principal symbol is G_q⁻¹(ζ, ζ) times the identity, with the time function τ and c := −3ε/2. Let p ∈ X with τ(p) > c. A
+past directed G_q-causal curve in X from p, parametrised by τ, satisfies |dz/dτ| ≤ C_c, so |z| ≤ |z(p)| + C_c(τ(p) − τ)
+along it; and it stays in each of the past sets of Step 2 that contain p, on which, respectively, ũ ≤ ũ(p), ṽ ≤ ṽ(p),
+or τ₁ ≤ τ₁(p) and τ₂ ≤ τ₂(p). So J⁻_X(p) ∩ {τ ≥ c} lies in the set L_p of the points with c ≤ τ ≤ τ(p), |z| ≤ |z(p)| +
+C_c(τ(p) − τ) and these inequalities, which is compact and, since |z(p)| + C_c(τ(p) − τ) < r₀/2 − C_c(τ + 2ε) for p ∈
+𝒞, lies in X. By [[lem:ii-f-1-3]], w = 0. So g_q = G_q on X ∩ {τ ≥ −ε}, which contains R_q ∩ 𝒲′ for 𝒲′ := (−ε, ε) ×
+B_(r₀/8), since r₀/2 − 3C_c ε ≥ r₀/8.
+
+*Step 5 (the local solution).* On Q₊ ∩ 𝒲′: g_q = G_q = g on D^κ_s ∩ 𝒲′, by Step 4 and (P1), first on the interior of
+D^κ_s ∩ R_q and then by continuity, with all derivatives; at the points of N ∩ 𝒲′, which are limits of points of
+𝒲′ ∖ Q₊ ⊂ R_q, g_q = G_q = G^♯ by (P2); Ric^W(g_q) = F_q = 0; and g_q is tilted on 𝒲′ by the choice of η″.
+
+*Step 6 (agreement of two local solutions).* Let q, q′ ∈ K_s, with local solutions g_q on Q₊ ∩ 𝒲′_q and g_(q′) on
+Q₊ ∩ 𝒲′_(q′) as in Step 5, 𝒲′_q and 𝒲′_(q′) being the sets 𝒲′ of Step 4 for q and q′, and let
+p ∈ K_s ∩ 𝒲′_q ∩ 𝒲′_(q′). Then δ := g_q − g_(q′) is smooth near p
+(both metrics are defined on open sets by [[lem:tl5-wg-cauchy]]), vanishes on D^κ_s near p by Step 5, and vanishes with
+all its derivatives at the points of N, since by Step 4 and (P2) both metrics equal G^♯ to infinite order there. So
+δ̃ := δ on Q₊ and δ̃ := 0 off Q₊ is smooth on {τ₁ < u*} near p ([[lem:tl5-cip-extend]] (d), with
+Q₊ ∩ {τ₁ < u*} near p as its set F, whose points not interior to it lie in N), vanishes on {τ₁ < u*} ∩ {τ₂ ≤ s}, as
+Q₊ ∩ {τ₁ < u*} ∩ {τ₂ ≤ s} ⊂ D^κ_s, and satisfies 2𝔓̃δ̃ = 0 for the operator 𝔓̃ of the proof of [[prop:tl5-wg-unique]]
+built from g_q and g_(q′), with principal part −(1/2) g_q^(λμ) ∂_λ∂_μ: on Q₊ as both are solutions, and off Q₊ as
+δ̃ = 0. In the chart of
+[[lem:tl5-wg-cauchy]] for q, where τ(p) = 0, take ρ > 0 and ε′ ∈ (0, ρ/(4C_c)] with
+
+    𝒞_p := {(τ, z) : −2ε′ < τ < ε′, |z − z(p)| < ρ − C_c (τ + 2ε′)} ⊂ 𝒲′_q ∩ 𝒲′_(q′).
+
+C_c bounds |dz/dτ| along g_q-causal curves, as g_q is within η″ ≤ η′ of G_q. As in Step 4, with
+X := 𝒞_p ∩ {τ₁ < u*}, the past set {τ₁ < u*}, on which τ₁ ≤ τ₁(p′) along past directed causal curves from p′, and
+c := −ε′, [[lem:ii-f-1-3]] gives δ̃ = 0 on X; so g_q = g_(q′) on Q₊ ∩ {τ₁ ≤ u*} ∩ 𝒞_p, by continuity, and 𝒞_p is a
+neighbourhood of p.
+
+*Step 7 (gluing).* Choose q₁, …, q_n ∈ K_s and open sets 𝒲″_j with compact closures in the sets 𝒲′_j of Step 4 for q_j,
+such that the 𝒲″_j cover the compact set K_s, and let g_j be the local solutions. For each i, j the compact set K_s ∩
+𝒲̄″_i ∩ 𝒲̄″_j ⊂ 𝒲′_i ∩ 𝒲′_j is covered by finitely many of the neighbourhoods of Step 6, so g_i = g_j on
+Q₊ ∩ {τ₁ ≤ u*} ∩ O_ij for an open set O_ij containing it. With Y_(s′) the closure of D^κ_(s′) ∖ D^κ_s, the compact sets
+Y_(s′) ∩ 𝒲̄″_i ∩ 𝒲̄″_j and Y_(s′) ∖ ⋃_j 𝒲″_j decrease, as s′ decreases to s, to subsets of K_s ∩ 𝒲̄″_i ∩ 𝒲̄″_j and to
+the empty set, so there is s′ ∈ (s, v*] with D^κ_(s′) ∖ D^κ_s ⊂ ⋃_j 𝒲″_j and (D^κ_(s′) ∖ D^κ_s) ∩ 𝒲″_i ∩ 𝒲″_j ⊂ O_ij
+for all i, j. Let g′ := g on D^κ_s and g′ := g_j on (D^κ_(s′) ∖ D^κ_s) ∩ 𝒲″_j; this is well defined, as D^κ_(s′) ∖
+D^κ_s ⊂ Q₊ ∩ {τ₁ ≤ u*}. Since g_j = g on D^κ_s ∩ 𝒲′_j (Step 5), g′ = g_j on D^κ_(s′) ∩ 𝒲″_j, so g′ is smooth on
+D^κ_(s′); it is tilted, satisfies Ric^W(g′) = 0, and equals G^♯ at the points of N ∩ D^κ_(s′). So it is a solution on
+D^κ_(s′) extending g. For s = 1/2 this is (a), with s₁ := s′. ∎
+
+**Theorem {#thm:tl5-wg}** (The reduced problem.) Let ĝ be a background, κ and κ′ as in [[def:tl5-wg-domains]], g_N
+smooth characteristic data in the gauge satisfying the constraints on N⁺, and G^♯ data in the wave gauge for g_N.
+
+(F1_W) There are s₁ ∈ (1/2, v*] and a solution of the reduced problem on D^κ_(s₁).
+
+(F2_W) Two solutions of the reduced problem, on D^κ_s and on D^κ_(s′), coincide on D^κ_(min(s, s′)).
+
+(F3_W) A solution g on D^κ_s with s < v* and |g⁻¹ − ĝ⁻¹| < κ_m on D^κ_s is the restriction of a solution on
+D^κ_(s′) for some s′ ∈ (s, v*].
+
+(F4_W) Every solution g on D^κ_s is a G-invariant vacuum metric in the wave gauge, Υ(g) = 0, and has on N ∩ D^κ_s the
+derivatives of all orders of G^♯; so it satisfies (a)–(c) of [[def:tl5-cip-development]] on N ∩ D^κ_s with
+ι the inclusion, and g − ĝ lies in the eight-dimensional class subspace of [[prop:tl5-wg-vacuum]] (b).
+
+*Proof.* (F1_W) and (F3_W) are [[prop:tl5-wg-local]], (F2_W) is [[prop:tl5-wg-unique]], and (F4_W) is
+[[prop:tl5-wg-vacuum]], with (W1) and (W3). ∎
+
+**Remark {#rem:tl5-wg-continuation}** (Use in the continuation argument.) The proof of [[lem:tl5-continuation]] uses of
+the regions D_s only that they increase with s, that a solution on D_s restricts to solutions on D_σ, σ < s, that
+D_(s̄) is the closure of ⋃_(s<s̄) D_s and a smooth function on that union whose derivatives of every order are bounded
+extends smoothly to D_(s̄), that the conditions defining a solution pass to such limits, and (F1)–(F3). The regions
+D^κ_s and the solutions of the reduced problem have these properties, the tilt |g⁻¹ − ĝ⁻¹| ≤ κ_m being a closed
+condition, and [[thm:tl5-wg]] supplies (F1)–(F3), with the strict tilt in (F3_W) as an extra hypothesis that an a
+priori bound y ≤ 2A must imply. By [[lem:tl5-wg-norms]] (a), |h| ≤ κ_m/2 at a point gives |g⁻¹ − ĝ⁻¹| ≤ κ_m, with
+strict inequality if |h| < κ_m/2. A solution obtained on D^κ in this way is put into the double-null gauge by
+[[thm:tl5-dn]].
+
+#### Data in the wave gauge from a development {#sec:tl5-wg-first-stage}
+
+We construct data in the wave gauge ([[def:tl5-wg-data]]) from a vacuum development of the data: a G-invariant vacuum
+metric in double-null form on a one-sided neighbourhood of all of N⁺ ([[lem:tl5-wg-lchart]]), pushed forward by a map
+that is the identity on N⁺ and, to infinite order on N⁺, a wave map to (𝒪̂, ĝ) ([[lem:tl5-wg-wavemap]]). Its first
+transverse derivative on N⁺ solves an explicit linear transport equation ([[lem:tl5-wg-tension]]), which gives the
+explicit conditions of [[thm:tl5-wg-data]] for the invertibility of the map and for (W4). [[sec:tl5-xt]] shows that
+they hold at the first stage when u* < −1, for an explicit background.
+
+**Lemma {#lem:tl5-wg-lchart}** (A double-null development near N⁺.) Let g_N be smooth data in the gauge on N⁺
+satisfying the constraints. There are δ ∈ (0, v* − 1/2] with δ ≤ u⁺ + 10 and a G-invariant vacuum metric g′ in
+double-null form on
+
+    𝒩_δ := D′₀ ∪ D′₁,   D′₀ := [−10, u⁺] × [1/2, 1/2 + δ] × S³,   D′₁ := [−10, −10 + δ] × [1/2, v*] × S³,
+
+with g′ = g_N at every point of N⁺.
+
+*Proof.* *The development.* By [[lem:tl5-cip-data-extend]], with u⁺ in place of u*, there are η > 0 with u⁺ + η < 0 and
+data in the gauge on N⁺_η := ([−10, u⁺ + η] × {1/2} × S³) ∪ ({−10} × [1/2, v* + η] × S³) that satisfy the constraints
+and restrict to g_N on N⁺. By [[thm:std-ctg-neighbourhood]], in the form stated in [[sec:tl5-cip-existence]] (smooth
+data in the gauge satisfying [[eq:tl5-cip-constraints]] have a development), these data have a development (M̃, g̃, M,
+ι) ([[def:tl5-cip-development]], with N⁺_η, u⁺ + η and v* + η in place of N, u* and v*). We use that a smooth map from
+a relatively open subset of [a, b] × ℝ × S³ to M̃ that has invertible differential at the points of a compact set 𝒦 and
+is injective on 𝒦 is a diffeomorphism of a neighbourhood of 𝒦 in its domain onto its image: near each point it extends
+smoothly ([[lem:tl5-cip-extend]] (a), in charts of M̃) to a local diffeomorphism, and injectivity on a neighbourhood of
+𝒦 follows from that on 𝒦 by compactness. Let V̲ := dι(e₃) on ι(N₀⁺_η) and V := dι(∂_v) on ι(N₁_η), N₀⁺_η and N₁_η being
+the two parts of N⁺_η; they are future directed by (b) of [[def:tl5-cip-development]], by (a) they span the kernels of
+the degenerate tangent spaces of the null hypersurfaces ι(N₀⁺_η) and ι(N₁_η), whose generators are the images of the
+integral curves of e₃ and of the curves {u = −10, y constant}, and by (c), g̃(V, V̲) = g_N(∂_v, ∂_u) = −2e^(2W) at the
+points of ι(S).
+
+(1) *The function v.* For d ∈ [1/2, v* + η] let L_d := ι({−10} × {d} × S³), a spacelike leaf of ι(N₁_η), and K(d, y)
+the future directed null normal of L_d at ι(−10, d, y) with g̃(K, V) = −2, transverse to ι(N₁_η). At d = 1/2 the null
+normal of ι(S) transverse to ι(N₁_η) is that of V̲, which is null, orthogonal to the tangent space of ι(N₀⁺_η) and not
+orthogonal to V; so K(1/2, y) = e^(−2W) V̲, and t ↦ exp(tK(1/2, y)) is, up to parametrization, the generator of
+ι(N₀⁺_η) through ι(−10, 1/2, y), the generators of a null hypersurface being null pregeodesics. Let t_*(y) be its
+affine parameter at the point where u = u⁺. Ξ(d, t, y) := exp_(ι(−10, d, y))(t K(d, y)) is smooth on a relatively open
+subset of [1/2, v* + η] × ℝ × S³ containing 𝒦₁ := {(1/2, t, y) : 0 ≤ t ≤ t_*(y)} ∪ ([1/2, v* + η/2] × {0} × S³). At the
+points of 𝒦₁ with t = 0, ∂_dΞ = V and the ∂_(y^A)Ξ = dι ∂_A span the tangent space of ι(N₁_η), and ∂_tΞ = K is
+transverse to it, as g̃(K, V) ≠ 0 while V is orthogonal to that tangent space. Along t ↦ Ξ(1/2, t, y), J := ∂_dΞ is a
+Jacobi field, and as all the curves t ↦ Ξ(d, t, y) are null geodesics, ∂_t g̃(J, ∂_tΞ) = g̃(∇̃_J ∂_tΞ, ∂_tΞ) =
+J(g̃(∂_tΞ, ∂_tΞ))/2 = 0, so g̃(J, ∂_tΞ) = g̃(V, K) = −2; since ∂_tΞ spans the null normal direction of ι(N₀⁺_η), J is
+transverse to ι(N₀⁺_η), while (t, y) ↦ Ξ(1/2, t, y) is ι composed with a diffeomorphism onto N₀⁺, the affine parameter
+increasing along each generator. So dΞ is invertible on 𝒦₁; and Ξ is injective on 𝒦₁, as ι is injective and the two
+parts of 𝒦₁ are mapped onto ι(N₀⁺) and ι({−10} × [1/2, v* + η/2] × S³), whose intersection ι(S) is the image of the
+common points (1/2, 0, y). Hence Ξ is a diffeomorphism of a neighbourhood 𝒜 of 𝒦₁ in its domain onto its image 𝒱; put
+v := d ∘ Ξ⁻¹ on 𝒱. Then v = d on L_d, v = 1/2 on ι(N₀⁺), and 𝒱 is a neighbourhood in M̃ of every point of ι({−10} ×
+(1/2, v* + η/2) × S³). The tangent space of a level set H_d := Ξ(𝒜 ∩ {d} × ℝ × S³) is spanned by ∂_tΞ, which is null,
+and by the Jacobi fields ∂_(y^A)Ξ, with g̃(∂_(y^A)Ξ, ∂_tΞ) constant in t by the same calculation and zero at t = 0, as
+K is normal to L_d; so H_d is a null hypersurface, and g̃⁻¹(dv, dv) = 0 on 𝒱.
+
+(2) *The function u and the angles.* For c ∈ [−10, u⁺] let S_c := ι({c} × {1/2} × S³), a spacelike leaf of ι(N₀⁺_η),
+and L(c, y) its future directed null normal at ι(c, 1/2, y) transverse to ι(N₀⁺_η) with g̃(L, V̲) = −2e^(2W). As in
+(1), L(−10, y) = V, so λ ↦ exp(λ L(−10, y)) is the generator of ι(N₁_η) through ι(−10, 1/2, y), equal to ι(−10, ν(λ,
+y), y) with ν(0, y) = 1/2 and ∂_λν > 0; let λ_*(y) be defined by ν(λ_*(y), y) = v* + η/4. Θ(c, λ, y) := exp_(ι(c, 1/2,
+y))(λ L(c, y)) is smooth on a relatively open subset of [−10, u⁺] × ℝ × S³ containing 𝒦₀ := ([−10, u⁺] × {0} × S³) ∪
+{(−10, λ, y) : 0 ≤ λ ≤ λ_*(y)}. At λ = 0, ∂_cΘ = dι ∂_u and the ∂_(y^A)Θ = dι ∂_A span the tangent space of ι(N₀⁺_η),
+and ∂_λΘ = L is transverse to it; at c = −10, ∂_λΘ and the ∂_(y^A)Θ span the tangent space of ι(N₁_η), and J̲ := ∂_cΘ
+is a Jacobi field with g̃(J̲, ∂_λΘ) constant in λ, as in (1), equal at λ = 0 to g̃(dι ∂_u, V) = −2e^(2W) ≠ 0, so that
+J̲ is transverse to ι(N₁_η). So dΘ is invertible on 𝒦₀, Θ is injective on 𝒦₀ as Ξ is on 𝒦₁, and Θ is a diffeomorphism
+of a neighbourhood ℬ of 𝒦₀ in its domain onto its image 𝒰. Put u := c ∘ Θ⁻¹, and let y also denote the third component
+of Θ⁻¹. By the calculation of (1), with L normal to S_c, the level sets C_c of u are null hypersurfaces, so g̃⁻¹(du,
+du) = 0 on 𝒰, and their generators, along which y is constant, are the curves λ ↦ Θ(c, λ, y), tangent to the null
+vector ∇u, which is orthogonal to C_c.
+
+(3) *The chart.* At a point of ι(N₀⁺) the linear form g̃(·, V̲) vanishes on the tangent space of ι(N₀⁺_η) and is
+negative on L and on J, as ∂_tΞ is a positive multiple of V̲ and g̃(J, ∂_tΞ) = −2; so L = κJ + Y with κ > 0 and Y
+tangent to ι(N₀⁺_η), and dv(L) = κ > 0. So the curves λ ↦ Θ(c, λ, y), λ ≥ 0, leave ι(N₀⁺) to the side into which J
+points, where Ξ, extended near ι(N₀⁺) to a local diffeomorphism, takes values with d ≥ 1/2, that is, into 𝒱; and at c =
+−10, Θ(−10, λ, y) = ι(−10, ν(λ, y), y) ∈ 𝒱 with v(Θ(−10, λ, y)) = ν(λ, y) for λ ≤ λ_*(y). Let U be the open set of (d)
+of [[def:tl5-cip-development]], which contains ι(N⁺_η). By compactness there are λ₀ ∈ (0, min λ_*], κ₀ > 0 and δ ∈ (0,
+v* − 1/2] with δ ≤ min(κ₀λ₀, u⁺ + 10) such that on 𝒦₂ := ([−10, u⁺] × [0, λ₀] × S³) ∪ {(c, λ, y) : −10 ≤ c ≤ −10 + δ,
+0 ≤ λ ≤ λ_*(y)} ⊂ ℬ, Θ takes values in 𝒱 ∩ U and ∂_λ(v ∘ Θ) ≥ κ₀, and v(Θ(c, λ_*(y), y)) > v* for c ≤ −10 + δ, as
+v(Θ(−10, λ_*(y), y)) = v* + η/4. As v(Θ(c, 0, y)) = 1/2, for every (u, v, y) ∈ 𝒩_δ there is exactly one λ with (u, λ,
+y) ∈ 𝒦₂ and v(Θ(u, λ, y)) = v; put Φ(u, v, y) := Θ(u, λ, y). By the implicit function theorem Φ is smooth, and it has
+the smooth inverse (u, v, y) on its image; so it is a diffeomorphism onto its image. At v = 1/2, λ = 0 and Φ = ι on
+N₀⁺, and Φ(−10, v, y) = ι(−10, v, y); so Φ = ι on N⁺. Each point Φ(u, v, y) = Θ(u, λ, y) is joined to ι(u, 1/2, y) by
+the future directed null geodesic Θ(u, ·, y) on [0, λ], which lies in U; so Φ(𝒩_δ) ⊂ U ∩ J⁺(ι(N⁺_η)) ⊂ M, J⁺ taken in
+(U, g̃).
+
+(4) *The double-null form and the data.* Let g′ := Φ*g̃, a time-oriented vacuum metric on 𝒩_δ, as Φ(𝒩_δ) ⊂ M. In the
+coordinates (u, v, y), ∂_v is tangent to the generators of the C_u, so it is a multiple f∇u of the g′-gradient of u;
+g′⁻¹(du, du) = 0 by (2) and g′⁻¹(dv, dv) = 0 by (1); ∂_v = ∂_λΘ/∂_λ(v ∘ Θ) is future directed; and ∇u is past directed,
+being a nowhere vanishing null vector field on each of the two connected boxes of 𝒩_δ with g̃(∇u, V̲) = du(dι e₃) = 1 >
+0 at their points on N₀⁺; so f < 0. [[lem:tl5-cip-dn-form]] (a), with u⁺ in place of u*, on the boxes D′₀ (u₁ = u⁺,
+v₁ = 1/2 + δ) and D′₁ (u₁ = −10 + δ, v₁ = v*), shows that g′ is in double-null form on 𝒩_δ = D′₀ ∪ D′₁. As Φ = ι on N⁺,
+dΦ = dι on vectors tangent to N₀⁺ and to N₁, and Φ is an isometry of (𝒩_δ, g′) onto its image, (a)–(c) of
+[[def:tl5-cip-development]] hold on N⁺ ∩ D′ᵢ with (D′ᵢ, g′) in place of (M̃, g̃) and the inclusion in place of ι; so
+[[lem:tl5-cip-dn-form]] (b) on each box gives g′ = g_N at every point of N⁺ ∩ D′ᵢ, i = 0, 1, that is, of N⁺.
+
+(5) *Symmetry.* For σ ∈ G, σ*g′ is a vacuum metric in double-null form on 𝒩_δ, as σ acts on S³ alone and preserves 𝒩_δ,
+∂_v, dv and the leaves, and σ*g′ = σ*g_N = g_N at the points of N⁺, the data and N⁺ being G-invariant.
+[[prop:tl5-cip-unique]], applied on D′₀ (with u⁺ and 1/2 + δ in place of u* and s) and on D′₁ (with −10 + δ and v* in
+place of u* and s), gives σ*g′ = g′ on both. ∎
+
+**Lemma {#lem:tl5-wg-tension}** (The tension field and its transport.) Let g′ be a smooth metric in double-null form on
+an open set 𝒰 ⊃ N⁺, with W, b, γ, χ and χ̲ as in [[lem:tl5-cip-frame]], and Ψ: 𝒰 → 𝒪̂ a smooth map with
+Ψ = id on N⁺. Its tension field relative to g′ and ĝ is the vector field τ(Ψ) := tr_(g′) ∇dΨ along Ψ, where
+(∇dΨ)(X, Y) := ∇̂_X(dΨ(Y)) − dΨ(∇′_X Y), ∇′ the connection of g′; in coordinates
+
+    τ(Ψ)^μ = g′^(ab) (∂_a ∂_b Ψ^μ − Γ′^c_ab ∂_c Ψ^μ + Γ̂^μ_αβ(Ψ) ∂_a Ψ^α ∂_b Ψ^β).  {#eq:tl5-wg-tension}
+
+(a) If Ψ is a diffeomorphism onto an open set and G := (Ψ⁻¹)*g′, then Υ(G) ∘ Ψ = −τ(Ψ).
+
+(b) Let ξ := dΨ(∂_v) − ∂_v on N₀⁺ and ξ′ := dΨ(∂_u) − ∂_u on N₁, vectors at the same points, as Ψ = id there. Then
+ξ = ξ′ = 0 on S, dΨ = id + ξ ⊗ dv on N₀⁺ and dΨ = id + ξ′ ⊗ du on N₁, and
+
+    τ(Ψ) = −e^(−2W) (∇̂_(e₃) ξ + (1/2) trχ̲ ξ) − Υ(g′)   on N₀⁺,
+    τ(Ψ) = −e^(−2W) (∇̂_(e₄) ξ′ + (1/2) trχ ξ′) − Υ(g′)   on N₁,  {#eq:tl5-wg-transport}
+
+where ∇̂_(e₃) ξ is the ĝ-covariant derivative of ξ along the integral curves of e₃ in N₀⁺, likewise for ξ′.
+
+*Proof.* (a) For a metric G and the identity map of (𝒰′, G) to (𝒰′, ĝ), [[eq:tl5-wg-tension]] gives
+τ(id)^μ = G^(ab)(Γ̂^μ_ab − Γ(G)^μ_ab) = −Υ(G)^μ. Ψ is an isometry of (𝒰, g′) onto (Ψ(𝒰), G); in a chart x′ of Ψ(𝒰)
+and the chart x′ ∘ Ψ of 𝒰 the components of g′ are those of G, and those of Ψ are those of the identity, so
+[[eq:tl5-wg-tension]] for Ψ at p is that for the identity at Ψ(p); τ is a vector field along the map, independent of
+the charts.
+
+(b) At S, ∂_v is tangent to N₁ and ∂_u to N₀⁺, where Ψ = id, so ξ = ξ′ = 0 there; dΨ is the identity on the tangent
+spaces of N₀⁺ and N₁, which gives the forms of dΨ. Let p ∈ N₀⁺. By [[lem:tl5-cip-form]] (a),
+g′⁻¹ = −(e^(−2W)/2)(e₃ ⊗ e₄ + e₄ ⊗ e₃) + γ^(AB) ∂_A ⊗ ∂_B, e₄ = ∂_v, so τ(Ψ) = −e^(−2W)(∇dΨ)(e₃, e₄) +
+γ^(AB)(∇dΨ)(∂_A, ∂_B), ∇dΨ being symmetric. For X tangent to N₀⁺, ∇̂_X(dΨ(Y)) is the ĝ-derivative along N₀⁺ of the
+field dΨ(Y) = Y + dv(Y) ξ. By [[eq:tl5-cip-connection]], ∇′_(e₃) e₄ = 2e^(2W) a̲^A ∂_A is tangent to N₀⁺, and
+∇′_A ∂_B = Γ̸^C_AB ∂_C + (e^(−2W)/2)(χ̲_AB e₄ + χ_AB e₃). So
+
+    (∇dΨ)(e₃, e₄) = ∇̂_(e₃) ξ + (∇̂_(e₃) e₄ − ∇′_(e₃) e₄),
+    (∇dΨ)(∂_A, ∂_B) = (∇̂_A ∂_B − ∇′_A ∂_B) − (e^(−2W)/2) χ̲_AB ξ.
+
+The terms ∇̂_X Y − ∇′_X Y = −C(X, Y), with C = Γ(g′) − Γ̂, traced with g′⁻¹, give −Υ(g′); the rest gives the first
+line of [[eq:tl5-wg-transport]]. On N₁ the same calculation with e₃ and e₄ exchanged, dΨ(e₃) = e₃ + ξ′ (b being tangent
+to N₁), ∇′_(e₄) e₃ = 2e^(2W) a^A ∂_A tangent to N₁ and the e₃-component (e^(−2W)/2) χ_AB of ∇′_A ∂_B gives the second
+line. ∎
+
+**Lemma {#lem:tl5-wg-wavemap}** (A wave map to infinite order on N⁺.) Let g′ be a smooth G-invariant metric in
+double-null form on a G-invariant open set 𝒰 ⊃ N⁺. There are a G-invariant open neighbourhood 𝒰₁ ⊂ 𝒰 of N⁺ and a smooth
+map Ψ: 𝒰₁ → 𝒪̂ that commutes with G, equals the identity on N⁺, and is such that every partial derivative of the
+components of τ(Ψ) vanishes at every point of N⁺.
+
+*Proof.* (i) *Transport.* Let Ψ be smooth near a point of N₁ with Ψ = id on N₁, and use the same chart (u, v, y) in the
+domain and in the target. Apply ∂_u^(k−1), k ≥ 1, to [[eq:tl5-wg-tension]] and restrict to N₁, where g′^(uu) = 0 and
+g′^(ua) ∂_a = g′^(uv) ∂_v ([[lem:tl5-cip-form]] (a)). The derivative ∂_u^(k+1)Ψ occurs only with the coefficient
+g′^(uu). The terms with ∂_u^kΨ are 2g′^(uv) ∂_v ∂_u^kΨ^μ, (k − 1) ∂_u g′^(uu) ∂_u^kΨ^μ, −g′^(ab) Γ′^u_ab ∂_u^kΨ^μ and
+2g′^(au) Γ̂^μ_αβ(Ψ) ∂_aΨ^α ∂_u^kΨ^β over a ≠ u, the terms with a = b = u carrying the factor g′^(uu); all others
+contain only the ∂_u^jΨ with j < k and their derivatives along N₁. So, with J_k := ∂_u^kΨ on N₁,
+
+    ∂_u^(k−1) τ(Ψ) = 2g′^(uv) ∂_v J_k + M_k J_k + R_k   on N₁,
+
+M_k and R_k depending only on the J_j with j < k, their derivatives along N₁, and g′, ĝ and their derivatives. The
+equations ∂_u^(k−1) τ(Ψ) = 0 on N₁, k ≥ 1, are linear systems of ordinary differential equations for the J_k along the
+generators of N₁, with continuous coefficients smooth in y and initial values at S equal to the derivatives of the
+identity in u along N₀⁺; they have unique solutions on all of N₁, smooth in (v, y). The conditions do not depend on the
+charts, τ(Ψ) being a vector field along Ψ, so the solutions in overlapping charts belong to the same jets. On N₀⁺ the
+same holds with ∂_v, g′^(vv) = 0, g′^(va) ∂_a = g′^(uv) e₃ and the integral curves of e₃, which start on S and fill
+N₀⁺, and with initial values at S the derivatives of the identity in v along N₁.
+
+To sum these jets we use the inclusion S³ ⊂ ℂ² = ℝ⁴ and π(w) := w/|w| for w ∈ ℝ⁴ ∖ {0}: for a map Ψ into 𝒬 let Ψ̃ :=
+(u ∘ Ψ, v ∘ Ψ, z ∘ Ψ), an ℝ⁶-valued function, z ∈ S³ ⊂ ℝ⁴ the S³-component, and for an ℝ⁶-valued Φ̃ with
+positive |Φ̃_z| let π(Φ̃) := (Φ̃_u, Φ̃_v, π(Φ̃_z)), so that π(Ψ̃) = Ψ. By the chain rule, the u-jets of Ψ̃ on N₁ and
+those of Ψ in charts determine each other; let 𝔍¹_k be the ℝ⁶-valued functions on N₁ corresponding to the solutions
+J_k, and 𝔍⁰_k those on N₀⁺ (with ∂_v). Extend the 𝔍¹_k smoothly in v beyond [1/2, v*] by [[lem:tl5-cip-extend]]
+(a) (applied to functions constant in u), and the 𝔍⁰_k in u beyond [−10, u⁺] likewise.
+
+(ii) *Summation along N₁.* Let ι̃ := (u, v, z) and χ₀ ∈ C_c^∞(ℝ) with χ₀ = 1 on [−1, 1] and support in [−2, 2]. Choose
+ε_k ∈ (0, 1] so small that c_k := χ₀((u + 10)/ε_k) (u + 10)^k (𝔍¹_k − ∂_u^k ι̃)(v, y)/k! has all its derivatives of
+order less than k bounded by 2^(−k) on [−12, −8] × [−1/2, v* + 1] × S³, in a fixed finite atlas; each such derivative is
+a sum of terms bounded by a constant times ε_k. Then Ψ̃₁ := ι̃ + Σ_(k≥1) c_k converges with all its derivatives,
+Ψ̃₁ = ι̃ on N₁ and where |u + 10| ≥ 2, and ∂_u^k Ψ̃₁ = 𝔍¹_k on N₁ (near u = −10 the term c_m is a polynomial of degree
+m in u + 10). Let Ψ₁ := π(Ψ̃₁) where |(Ψ̃₁)_z| ≥ 1/2, a neighbourhood of N⁺. In a chart near a point of N₁, the same
+formula with the chart jets J_k gives a map Ψ_c with those jets; Ψ̃₁ − Ψ̃_c and hence Ψ₁ − Ψ_c = π(Ψ̃₁) − π(Ψ̃_c) vanish
+with all derivatives on N₁. So the u-jets of Ψ₁ on N₁ are the J_k, and every partial derivative of τ(Ψ₁) vanishes at
+the points of N₁: its derivatives ∂_u^(k−1) do, by (i), and so do their derivatives along N₁.
+
+(iii) *The corner.* Let J¹_k := ∂_v^k Ψ₁ and J⁰_k the solutions of (i) on N₀⁺, in a chart near a point of S. We show by
+induction on k that J¹_k − J⁰_k vanishes with all its derivatives along N₀⁺ at the points of S; for k = 0 both are the
+identity. By (ii), E_k := ∂_v^(k−1) τ(Ψ₁) on N₀⁺ vanishes with all its derivatives along N₀⁺ at S. By (i),
+E_k = 2g′^(uv) e₃(J¹_k) + M_k(J¹_<k) J¹_k + R_k(J¹_<k) and 0 = 2g′^(uv) e₃(J⁰_k) + M_k(J⁰_<k) J⁰_k + R_k(J⁰_<k), so
+δ_k := J¹_k − J⁰_k satisfies 2g′^(uv) e₃(δ_k) + M_k(J⁰_<k) δ_k = E′_k, where E′_k is E_k minus the differences of
+M_k J¹_k and of R_k between the arguments J¹_<k and J⁰_<k, which agree to infinite order at S; so E′_k vanishes with all
+its derivatives along N₀⁺ at S. At S, J¹_k is the k-th derivative in v along N₁ of Ψ₁ = id, so δ_k = 0 on S. Solving the
+equation for ∂_u δ_k = e₃(δ_k) − b^A ∂_A δ_k and differentiating it in u and in y shows that all derivatives of δ_k
+along N₀⁺ vanish at S.
+
+(iv) *Summation along N₀⁺.* Let D_k := 𝔍⁰_k − ∂_v^k Ψ̃₁ on N₀⁺, for k ≥ 1. By (iii) and the chain rule, D_k vanishes
+with all its derivatives at u = −10; extended by 0 to u < −10 it is smooth ([[lem:tl5-cip-extend]] (b)). With
+ε′_k chosen as in (ii), Ψ̃ := Ψ̃₁ + Σ_(k≥1) χ₀((v − 1/2)/ε′_k) (v − 1/2)^k D_k(u, y)/k! is smooth, ∂_v^k Ψ̃ = 𝔍⁰_k on
+N₀⁺, and the correction vanishes on {u ≤ −10}, so the u-jets of Ψ̃ on N₁ are those of Ψ̃₁. Let 𝒰₁ be a G-invariant open
+neighbourhood of N⁺ on which |Ψ̃_z| ≥ 1/2 and Ψ := π(Ψ̃) takes values in 𝒪̂. As in (ii), the jets of Ψ on N₀⁺ and on N₁
+are the solutions of (i), so every partial derivative of τ(Ψ) vanishes at the points of N⁺, and Ψ = id on N⁺.
+
+(v) *Symmetry.* For σ ∈ G, σ*g′ = g′ and σ*ĝ = ĝ, and σ preserves N₀⁺, N₁, S and the identity; so σ ∘ Ψ ∘ σ⁻¹ satisfies
+the same transport equations with the same initial values, and by uniqueness the J_k are equivariant. G acts on
+ℝ⁶ = ℝ² × ℂ² linearly, commuting with π, and the sums in (ii) and (iv) and the extensions act on u and v alone; so Ψ̃₁,
+the D_k, Ψ̃ and Ψ commute with G. ∎
+
+**Theorem {#thm:tl5-wg-data}** (Data in the wave gauge exist.) Let ĝ be a background with N⁺ ⊂ 𝒪̂, g_N smooth data in
+the gauge on N⁺ satisfying the constraints, δ and g′ as in [[lem:tl5-wg-lchart]], and extend W, b and γ of g′ from the
+boxes D′₀ and D′₁ of 𝒩_δ by [[lem:tl5-cip-extend]] (a), to E₀ and E₁ say, and glue them as ϖ E₁ + (1 − ϖ) E₀, with ϖ a
+smooth function of (v − 1/2) − (u + 10) equal to 1 on [δ/3, ∞) and to 0 on (−∞, −δ/3]. At the points of 𝒩_δ where
+min(u + 10, v − 1/2) < δ/3 the glued fields are W, b and γ, as there D′₀ ∖ D′₁ lies in {ϖ = 0} and D′₁ ∖ D′₀ in
+{ϖ = 1}; so [[eq:tl5-cip-form]] defines a G-invariant metric in double-null form, again called g′, on a G-invariant
+open neighbourhood 𝒰 of N⁺ in {min(u + 10, v − 1/2) < δ/3}, equal to g′ on 𝒩_δ ∩ 𝒰. Let Ψ be the map of
+[[lem:tl5-wg-wavemap]], ξ and ξ′ as in [[lem:tl5-wg-tension]], and, with W, χ and χ̲ those of g′ at the points of N⁺
+and the norms those of k̂,
+
+    Y₀ := max_(N₀⁺) e^(2W) |Υ(g′)|,   K₀ := max_(N₀⁺) ((1/2) |∇̂_(e₃) k̂| + (1/2) |trχ̲|),
+    Y₁ := max_(N₁) e^(2W) |Υ(g′)|,    K₁ := max_(N₁) ((1/2) |∇̂_(e₄) k̂| + (1/2) |trχ|),
+    ξ₀ := Y₀ (u⁺ + 10) e^(K₀(u⁺ + 10)),   ξ₁ := Y₁ (v* − 1/2) e^(K₁(v* − 1/2)).
+
+By [[lem:tl5-cip-jets]] (c), applied on D′₀ (with u⁺ and 1/2 + δ in place of u* and s) and on D′₁ (with −10 + δ and v*
+in place of u* and s), the derivatives of all orders of g′ at the points of N⁺ do not depend on the choice of g′ in
+[[lem:tl5-wg-lchart]]; so Y₀, K₀, Y₁ and K₁ depend only on g_N and ĝ. Then |ξ| ≤ ξ₀ on N₀⁺ and |ξ′| ≤ ξ₁ on N₁. Suppose
+
+    (X)  ξ₀ < √2 min_(N₀⁺) Ω̂   and   ξ₁ < √2 min_(N₁) Ω̂.
+
+Then there is a G-invariant open neighbourhood 𝒰^♯ ⊂ 𝒪̂ of N⁺ on which G^♯ := (Ψ⁻¹)*g′ is a smooth G-invariant Lorentzian
+metric satisfying (W1), (W2) and (W3) of [[def:tl5-wg-data]]. At the points of N⁺,
+
+    G^♯⁻¹ = g_N⁻¹ − (e^(−2W)/2)(ξ ⊗ e₃ + e₃ ⊗ ξ)  on N₀⁺,      G^♯⁻¹ = g_N⁻¹ − (e^(−2W)/2)(ξ′ ⊗ e₄ + e₄ ⊗ ξ′)  on N₁,
+
+so G^♯ also satisfies (W4) if
+
+    (T)  |g_N⁻¹ − ĝ⁻¹| + e^(−2W) |e₃| ξ₀ < κ_m  on N₀⁺   and   |g_N⁻¹ − ĝ⁻¹| + e^(−2W) |e₄| ξ₁ < κ_m  on N₁,
+
+and is then data in the wave gauge for g_N. If g′ and ĝ have the same values and first derivatives at the points of
+N₀⁺, then Y₀ = 0, ξ = 0 and G^♯ = g_N on N₀⁺.
+
+*Proof.* *The bounds.* Along an integral curve of e₃ in N₀⁺, parametrised by u from S, (d/du) k̂(ξ, ξ) =
+(∇̂_(e₃) k̂)(ξ, ξ) + 2k̂(∇̂_(e₃) ξ, ξ). As Ψ is the identity on N⁺ and every derivative of τ(Ψ) vanishes there,
+τ(Ψ) = 0 on N⁺, so by [[eq:tl5-wg-transport]] ∇̂_(e₃) ξ = −(1/2) trχ̲ ξ − e^(2W) Υ(g′), and f := (|ξ|² + ϵ²)^(1/2),
+ϵ > 0, satisfies f′ ≤ K₀ f + Y₀ with f(−10) = ϵ. So (e^(−K₀(u + 10)) f)′ ≤ Y₀ e^(−K₀(u + 10)) ≤ Y₀, and
+f(u) ≤ (ϵ + Y₀(u + 10)) e^(K₀(u + 10)); let ϵ → 0. On N₁ the same with e₄, v and K₁, Y₁.
+
+*The map.* By [[lem:tl5-wg-tension]] (b), dΨ = id + ξ ⊗ dv on N₀⁺, with determinant 1 + dv(ξ), and |dv(ξ)|
+≤ |dv| |ξ| = |ξ|/(√2 Ω̂) < 1 by [[eq:tl5-wg-khat]] and (X); likewise on N₁ with du and ξ′. So dΨ is invertible at the
+points of N⁺; Ψ is the identity, hence injective, on the compact set N⁺; so Ψ is a diffeomorphism of a G-invariant open
+neighbourhood 𝒰₂ ⊂ 𝒰₁ of N⁺ onto an open set 𝒰^♯ := Ψ(𝒰₂) ⊂ 𝒪̂, which is G-invariant as Ψ commutes with G, and G^♯ is a
+smooth G-invariant Lorentzian metric on 𝒰^♯.
+
+*(W1)–(W3).* dΨ is the identity on vectors tangent to N⁺, so G^♯ and g′ agree on pairs of such vectors, and g′ = g_N at
+the points of N⁺ ([[lem:tl5-wg-lchart]]); this is (W1). g′ is vacuum on 𝒩_δ ∩ 𝒰, of which every point of N⁺ is a limit
+of interior points, so every partial derivative of Ric(g′) vanishes at the points of N⁺, and Ric(G^♯) = (Ψ⁻¹)*Ric(g′),
+with Ψ = id on N⁺, vanishes with all its derivatives there. By [[lem:tl5-wg-tension]] (a), Υ(G^♯) = −τ(Ψ) ∘ Ψ⁻¹ vanishes
+with all its derivatives at N⁺, and then so does Ric^W(G^♯), which differs from Ric(G^♯) by terms linear in Υ(G^♯) and
+its first derivatives; this is (W2). Ψ is an isometry of g′ onto G^♯ that is the identity on N⁺, so it maps the field
+∂_v along N₁ and the field e₃ along N₀⁺ to themselves, and ∇^♯_(∂_v) ∂_v = dΨ(∇′_(∂_v) ∂_v) = 2∂_vW ∂_v along N₁ and
+∇^♯_(e₃) e₃ = 2e₃(W) e₃ along N₀⁺, by [[eq:tl5-cip-connection]] for g′, whose W is that of g_N; at S,
+G^♯(∂_u, ∂_v) = g′(∂_u, ∂_v) = g_N(∂_u, ∂_v), and G^♯(∇^♯_X ∂_v, e₃) = g′(∇′_X ∂_v, e₃), which by
+[[eq:tl5-cip-connection]] for g′ is the right side of (c) of [[def:tl5-cip-development]]; this is (W3).
+
+*(W4).* At p ∈ N₀⁺, G^♯⁻¹(ω, ω′) = g′⁻¹(ω ∘ dΨ, ω′ ∘ dΨ) with ω ∘ dΨ = ω + ω(ξ) dv, and g′⁻¹(dv, dv) = 0 and
+g′⁻¹(dv) = −(e^(−2W)/2) e₃ by [[lem:tl5-cip-form]] (a); this gives the formula on N₀⁺, and likewise on N₁ with
+g′⁻¹(du) = −(e^(−2W)/2) e₄. As |ξ ⊗ e₃ + e₃ ⊗ ξ| ≤ 2|ξ| |e₃|, (T) gives |G^♯⁻¹ − ĝ⁻¹| < κ_m on N⁺.
+
+If g′ and ĝ have the same 1-jet at the points of N₀⁺, then Υ(g′) = g′^(ab) C_ab = 0 there, so Y₀ = 0, ξ = 0 by the
+bound, and G^♯⁻¹ = g_N⁻¹ on N₀⁺. ∎
+
+**Corollary {#cor:tl5-wg-data-first-stage}** (The first stage.) Fix a seed, u* < u⁺ < u₀ with u₀ as in
+[[lem:tl5-seed]] (a), and v* ∈ (1/2, 7/2], and let g_N be the data of the first stage of
+[[cor:tl5-cip-staged]] (a), with u⁺ in place of u*: the seed on N₀⁺ and the data of [[def:tl5-problem]] on N₁.
+They are smooth data in the gauge on N⁺ satisfying the constraints, so [[lem:tl5-wg-lchart]] applies to them. For every
+background ĝ with N⁺ ⊂ 𝒪̂ for which (X) and (T) of [[thm:tl5-wg-data]] hold, G^♯ of that theorem is data in the wave
+gauge for g_N, and [[thm:tl5-wg]] applies.
+
+*Proof.* [[cor:tl5-cip-staged]] (a) with u⁺ ∈ (−10, u₀) in place of u* gives the first sentence, and
+[[thm:tl5-wg-data]] the rest. ∎
+
+#### The conditions (X) and (T) at the first stage {#sec:tl5-xt}
+
+This subsection shows that the conditions (X) and (T) of [[thm:tl5-wg-data]] hold at the first stage of the problem at
+10 l5 when u* < −1, for an explicit background built from the seed and the data ([[cor:tl5-xt-data]]), and that for
+every other background with the seed's values and first derivatives on N₀⁺ they follow from explicit inequalities on
+its departure from the data along N₁ ([[thm:tl5-xt]]). Three facts make this
+possible. (X) follows from (T) ([[lem:tl5-xt-implies]]). On N₀⁺ the development has the seed's partial derivatives of
+order at most 3 ([[lem:tl5-xt-seed-jets]]), so (X) and (T) hold there for every background with the seed's values and
+first derivatives on N₀⁺ ([[lem:tl5-xt-order]]). On N₁, for a background equal to the data at the points of N₁, the
+gauge vector of the development is ∂_v times 3e^(−2W)/(2R) times the difference of the transverse derivatives of R
+([[lem:tl5-xt-gauge]]), and that derivative of the development is one quadrature of the data ([[lem:tl5-xt-rho]]).
+
+Throughout, a seed is fixed, u* < u⁺ < u₀ with u₀ as in [[lem:tl5-seed]] (a), v* ∈ (1/2, 7/2], κ and κ′ are as in
+[[def:tl5-wg-domains]], g_N is the data of the first stage of [[cor:tl5-wg-data-first-stage]], and δ, g′, Ψ, ξ, ξ′, Y₀,
+Y₁, K₁, ξ₀ and ξ₁ are those of [[thm:tl5-wg-data]]. The partial derivatives of g′ at the points of N⁺ are those of the
+development of [[lem:tl5-wg-lchart]], taken on 𝒩_δ, since g′ equals that development on 𝒩_δ ∩ 𝒰 and every point of N⁺ is
+a limit of interior points of 𝒩_δ ∩ 𝒰. On N₁ the data's fields R, P, Q, W and β are functions of (v, x): r is the
+parameter of [[eq:cone-v]], R that of [[prop:cone-exact]], W = (1/2) ln(f(r)/(2f(10))) depends on v alone, b = β ∂_x, and
+ζ is the 1-form of [[lem:tl5-cip-frame]], with ζ_x = e^(−2W) G_x ∂_vβ/4 and ζ_(φ1) = ζ_(φ2) = 0. As r increases with v
+and f with r, e^W increases along N₁, and we put
+
+    e₋ := e^W at v = 1/2,   e₊ := e^W at v = 7/2,   so e₋² = f(r_s)/(2f(10)),   e₊² = f(r_e)/(2f(10)).  {#eq:tl5-xt-ew}
+
+Norms are those of k̂ ([[eq:tl5-wg-khat]]). For a background ĝ we write R̂, Ŵ, b̂, γ̂ and Ω̂ = e^Ŵ for its fields, and ζ̂
+for its 1-form of [[lem:tl5-cip-frame]].
+
+**Lemma {#lem:tl5-xt-implies}** ((T) gives (X).) Let ĝ be a background with N⁺ ⊂ 𝒪̂. If (T) of [[thm:tl5-wg-data]]
+holds, then (X) holds.
+
+*Proof.* Let p ∈ N₁. By (T), |g_N⁻¹ − ĝ⁻¹| < κ_m ≤ 1/4 at p, so |g_N − ĝ| ≤ 1/3 at p by [[lem:tl5-wg-norms]] (b). By
+[[eq:tl5-wg-khat]], k̂(ê₃, ê₃) = k̂(ê₄, ê₄) = 2Ω̂², and ĝ(ê₃, ê₄) = −2Ω̂²; as g_N is in double-null form at p,
+g_N(ê₃, ê₄) = g_N(∂_u, ∂_v) + b̂^A g_N(∂_A, ∂_v) = −2e^(2W). Hence 2|e^(2W) − Ω̂²| = |(g_N − ĝ)(ê₃, ê₄)| ≤ (1/3) 2Ω̂²,
+so e^(2W) ≤ (4/3) Ω̂². Since e₄ = ê₄ = ∂_v, |e₄| = √2 Ω̂, and (T) gives e^(−2W) √2 Ω̂ ξ₁ < 1/4, that is
+
+    ξ₁ < e^(2W)/(4√2 Ω̂) ≤ Ω̂/(3√2) < √2 Ω̂   at p.
+
+Taking p where Ω̂ attains its minimum on the compact set N₁ gives the second inequality of (X). On N₀⁺ the same argument
+applies with e₃ = ∂_u + b^A ∂_A in place of e₄: g_N(ê₃, ê₄) = −2e^(2W) as before, and |e₃| ≥ |du(e₃)|/|du| = √2 Ω̂ by
+[[eq:tl5-wg-khat]], so (T) gives ξ₀ < e^(2W)/(4√2 Ω̂) ≤ Ω̂/(3√2) at every point of N₀⁺. ∎
+
+**Lemma {#lem:tl5-xt-seed-jets}** (The development on N₀⁺.) (a) At every point of N₀⁺ the components of g′ and of the
+seed in the coordinates (u, v, y) have the same partial derivatives of order at most 3, the derivatives in v being taken
+in v ≥ 1/2 for g′ and in v ≤ 1/2 for the seed.
+
+(b) Put c₀ := cos(1/(2λ)) and s₀ := sin(1/(2λ)), λ the wavelength of the seed ([[def:tl5-seeds]]). At every point of
+N₀⁺ with −1 < x < 1 and (2c₀ − s₀) + (2c₀ + s₀) x ≠ 0, the fourth derivatives in v of the leaf metrics of g′ and of
+the seed differ. The excluded set is at most one of the tori {x = c}.
+
+*Proof.* (a) The seed is a smooth vacuum metric in double-null form on [−10, u⁺] × [0, 1/2] × S³, which lies in D_seed
+× S³ as u⁺ < u₀ ([[lem:tl5-seed]] (a), as in the proof of [[cor:tl5-cip-staged]] (a)), and g′ is one on D′₀ = [−10, u⁺]
+× [1/2, 1/2 + δ] × S³ ([[lem:tl5-wg-lchart]]). They agree at every point of H := N₀⁺ = [−10, u⁺] × {1/2} × S³, where
+g′ = g_N is the seed. On Z := S the derivatives ∂_v^k of W, b and γ of g′ are those of g_N along N₁, taken in v ≥ 1/2,
+and those of the seed are those of the seed along {u = −10, v ≤ 1/2}, which are the data of [[def:tl5-problem]] there
+([[lem:tl5-seed]] (d)). The field of [[sec:tl5-cip-staged]] that carries these data on all of N is C³ in v, so the two
+agree on Z for k ≤ 3. [[lem:tl5-cip-jets]] (a) with u₁ = u⁺, s₀ = 1/2, I₁ = [0, 1/2], I₂ = [1/2, 1/2 + δ] and m = 3
+gives ∂_v^k W, ∂_v^k b and ∂_v^k γ equal on H for k ≤ 3; so are their derivatives along H, which are all the partial
+derivatives of order at most 3 of W, b and γ, and with them those of the components.
+
+(b) On N₀⁺ the seed has b = 0, so e₃ = ∂_u there for both metrics, and the integral curves of e₃ are the curves
+u ↦ (u, 1/2, y). By (a), the derivatives with at most three derivatives in v agree on N₀⁺. The proof of
+[[lem:tl5-cip-jets]] (a), step (i) with k = 4, shows that δ∂_v⁴b, the difference of the fourth derivatives in v of b,
+solves a linear homogeneous system of ordinary differential equations along these curves; it vanishes on S, since b is
+C⁴ in v on N (the paragraph after [[lem:tl5-cip-shift]]) and vanishes for v ≤ 1/2; so δ∂_v⁴b = 0 on N₀⁺. Step (ii) with
+k = 4 then shows that δ∂_v⁴γ solves a linear homogeneous system along the same curves. So δ∂_v⁴γ does not vanish at any
+point of a curve if it does not vanish at the curve's point on S, which has the same y. At S, in the chart
+(x, φ1, φ2), the seed has
+γ_(φ1φ1) = r² (1 + x)/2 below v = 1/2 and the data have γ_(φ1φ1) = R² ((1 + x)/2) e^(2P) above, where R − r has
+vanishing one-sided derivatives in v of order at most 7 at v = 1/2 and P of order at most 3 (the paragraph after
+[[lem:tl5-cip-shift]]). With m and n of [[eq:cone-data]] written as functions of v, m = h (λ/2) r^(−3/2) env(v)
+cos(v/λ) and n = h (λ/2) r^(−3/2) env(v) sin(v/λ), and env(v) = sin⁴(π(v − 1/2)/3) has the one-sided derivatives 0 of
+order at most 3 and 4! (π/3)⁴ of order 4 at v = 1/2. The Leibniz rule gives at the point of S above (x, φ1, φ2)
+
+    δ∂_v⁴γ_(φ1φ1) = r_s² (1 + x) ∂_v⁴P = (4λπ⁴/81) r_s^(1/2) (1 + x) h(x) (2(1 + x) c₀ − (1 − x) s₀),
+
+which is not zero for −1 < x < 1 unless (2c₀ − s₀) + (2c₀ + s₀) x = 0. If 2c₀ + s₀ = 0, then 2c₀ − s₀ = 4c₀ ≠ 0, as c₀
+and s₀ do not both vanish; so this equation has at most one root. ∎
+
+**Lemma {#lem:tl5-xt-order}** (Agreement to order m on N₀⁺.) Let ĝ be a background with N⁺ ⊂ 𝒪̂ and m ≥ 1 an integer,
+and suppose that the components of ĝ − g′ and their partial derivatives of order at most m vanish at every point of N₀⁺.
+Then:
+
+(a) the components of Υ(g′) and their partial derivatives of order at most m − 1 vanish at every point of N₀⁺; so
+Y₀ = 0 and ξ₀ = 0;
+
+(b) the components of Ψ − id and their partial derivatives of order at most m vanish at every point of N₀⁺; in
+particular ξ = 0;
+
+(c) if (X) holds, the components of G^♯ − ĝ and their partial derivatives of order at most m − 1 vanish at every point
+of N₀⁺, and G^♯ = g_N there;
+
+(d) (X) and (T) hold on N₀⁺, for every κ_m.
+
+For m ≤ 3 the hypothesis says, by [[lem:tl5-xt-seed-jets]] (a), that the components of ĝ have at the points of N₀⁺ the
+seed's partial derivatives of order at most m.
+
+*Proof.* (a) Put h′ := g′ − ĝ. With D̂ the connection of ĝ, C = Γ(g′) − Γ̂ has the components C^μ_αβ = (1/2) g′^(μλ)
+(D̂_α h′_βλ + D̂_β h′_αλ − D̂_λ h′_αβ), as D̂ĝ = 0. In the coordinates, D̂h′ is ∂h′ plus products of Γ̂ with h′, so its
+components and their partial derivatives of order at most m − 1 vanish on N₀⁺; by the Leibniz rule so do those of C and
+of Υ(g′) = g′^(αβ) C_αβ. Then Y₀ = 0, and ξ₀ = Y₀ (u⁺ + 10) e^(K₀(u⁺ + 10)) = 0.
+
+(b) Use the transport of step (i) of the proof of [[lem:tl5-wg-wavemap]] on N₀⁺, in a chart (u, v, y) used in the domain
+and in the target. For a smooth map Φ near a point of N₀⁺ with Φ = id on N₀⁺, the components of ∂_v^(k−1)τ(Φ) on N₀⁺
+depend only on the ∂_v^j Φ, j ≤ k, on N₀⁺ and their derivatives along N₀⁺, since ∂_v^(k+1)Φ occurs only with the
+coefficient g′^(vv) = 0; they are affine in ∂_v^k Φ, with coefficients that depend on the ∂_v^j Φ with j < k. The jets
+J⁰_k := ∂_v^k Ψ on N₀⁺ are the unique solutions of the linear equations ∂_v^(k−1)τ(Ψ) = 0 along the integral curves of
+e₃, with the derivatives in v of the identity along N₁ as initial values on S. For the identity map,
+[[lem:tl5-wg-tension]] (a) with G = g′ gives τ(id) = −Υ(g′), so ∂_v^(k−1)τ(id) = 0 on N₀⁺ for 1 ≤ k ≤ m by (a). Suppose
+that J⁰_j = ∂_v^j id for j < k ≤ m. Then the equation for J⁰_k is the equation that ∂_v^k id satisfies, both having the
+same lower jets, and the initial values on S agree; so J⁰_k = ∂_v^k id. Hence ∂_v^k (Ψ − id) = 0 on N₀⁺ for k ≤ m, and so
+are its derivatives along N₀⁺; these are all the partial derivatives of order at most m. For k = 1 this is ξ = 0.
+
+(c) G^♯ = Φ*g′ with Φ := Ψ⁻¹ on 𝒰^♯, and Φ = id on N⁺. At p ∈ N₀⁺, Ψ(p) = p, and the partial derivatives of Φ of order
+at most m at p are polynomials in those of Ψ of order at most m at p and in dΨ(p)⁻¹, the same polynomials as for Ψ = Φ =
+id; by (b) they are those of the identity. The components (Φ*g′)_μν = (g′_αβ ∘ Φ) ∂_μΦ^α ∂_νΦ^β have at p partial
+derivatives of order at most m − 1 built from those of Φ of order at most m and of g′ of order at most m − 1; so they
+are those of g′. Hence G^♯ − g′, and with the hypothesis G^♯ − ĝ, vanishes with its partial derivatives of order at most
+m − 1 on N₀⁺. At order zero, G^♯ = g′ = g_N at the points of N₀⁺.
+
+(d) By (a), ξ₀ = 0 < √2 min_(N₀⁺) Ω̂. By the hypothesis at order zero, ĝ = g′ = g_N at the points of N₀⁺, so the
+norm |g_N⁻¹ − ĝ⁻¹| vanishes there, and the left side of (T) on N₀⁺ is 0 < κ_m. ∎
+
+**Lemma {#lem:tl5-xt-gauge}** (The gauge vector and the constant K₁ on N₁.) Let ĝ be a background with N⁺ ⊂ 𝒪̂.
+
+(a) At every point of 𝒪̂, with â := dŴ + ζ̂,
+
+    |∇̂_(∂_v) k̂| = 2√2 ((∂_vŴ)² + Ω̂² |â|²_γ̂)^(1/2),
+    K₁ = max_(N₁) (√2 ((∂_vŴ)² + Ω̂² |â|²_γ̂)^(1/2) + (3/2) ∂_vR/R),
+
+R the data's R.
+
+(b) If ĝ = g_N at every point of N₁, let R′ be the R of g′; then R′ = R̂ = R on N₁, and on N₁
+
+    Υ(g′) = (3e^(−2W)/(2R)) ∂_u(R′ − R̂) ∂_v,      e^(2W) |Υ(g′)| = (3e^W/(√2 R)) |∂_u(R′ − R̂)|.  {#eq:tl5-xt-upsilon}
+
+Moreover Ŵ = W, â = ζ and Ω̂ = e^W on N₁, so K₁ = max_(N₁) (√2 ((∂_vW)² + e^(2W) |ζ|²_γ)^(1/2) + (3/2) ∂_vR/R).
+
+(c) In general let ε₀ := max_(N₁) |g_N − ĝ| and ε₁ := max_(N₁) |D̂(g′ − ĝ)|, and suppose ε₀ ≤ 1/4. Then on N₁
+
+    |g_N⁻¹ − ĝ⁻¹| ≤ 2ε₀,   (1 − ε₀) Ω̂² ≤ e^(2W) ≤ (1 + ε₀) Ω̂²,   Y₁ ≤ (3/2) (1 + 2ε₀) (√5 + 2ε₀) e₊² ε₁.
+
+*Proof.* (a) Put e₁ := (ê₄ − ê₃)/(2Ω̂). By [[eq:tl5-cip-connection]] for ĝ, ∇̂_(ê₄) ê₄ = 2∂_vŴ ê₄ and
+∇̂_(ê₄) ê₃ = 2Ω̂² â^A ∂_A, so, with ê₄ = ∂_v and e₀ = (ê₃ + ê₄)/(2Ω̂),
+
+    w := ∇̂_(∂_v) e₀ = −(∂_vŴ/(2Ω̂)) (ê₃ + ê₄) + (1/(2Ω̂)) (2Ω̂² â^A ∂_A + 2∂_vŴ ê₄) = ∂_vŴ e₁ + Ω̂ â^A ∂_A.
+
+As ∇̂ĝ = 0, ∇̂_(∂_v) k̂ = 2 (w♭ ⊗ e₀♭ + e₀♭ ⊗ w♭) with w♭ := ĝ(w, ·) and e₀♭ := ĝ(e₀, ·). In the frame
+(e₀, e₁, f₁, f₂, f₃) of [[sec:tl5-wg-equations]], e₀♭ has the components (−1, 0, 0, 0, 0), and w♭ has e₀-component 0, as
+ĝ(w, e₀) = (1/2) ∂_v ĝ(e₀, e₀) = 0; so |∇̂_(∂_v) k̂|² = 8 |w|², and |w|² = (∂_vŴ)² + Ω̂² |â|²_γ̂. In K₁, e₄ = ∂_v and
+trχ = 3∂_vR/R, χ being that of g′, whose leaf metric on N₁ is the data's ([[lem:tl5-leaf-expansion]]); and ∂_vR =
+(f/2) ∂_rR > 0 on N₁ by [[prop:cone-exact]] (a), so (1/2) |trχ| = (3/2) ∂_vR/R.
+
+(b) For a metric g in double-null form, by [[lem:tl5-cip-form]] (a) g^(uu) = g^(uA) = 0 and g^(uv) = −e^(−2W)/2, and in
+the coordinates (u, v, y) the determinant is −4e^(4W) det γ, as in the proof of [[lem:cone-raychaudhuri]]; so the
+functions |det g|^(1/2) g^(uμ) are −(det γ)^(1/2) δ^μ_v. By the identity g^(αβ) Γ(g)^μ_αβ = −|det g|^(−1/2) ∂_α(|det
+g|^(1/2) g^(αμ)),
+
+    Υ(g)^μ = −|det g|^(−1/2) ∂_α(|det g|^(1/2) g^(αμ)) − g^(αβ) Γ̂^μ_αβ.
+
+At p ∈ N₁ the components of g′ and ĝ agree, so the last terms agree, the terms with α ≠ u are derivatives along N₁ of
+functions that agree on N₁, and Υ(ĝ) = 0. The term with α = u gives Υ(g′)^μ = |det g′|^(−1/2) ∂_u((det γ′)^(1/2) − (det
+γ̂)^(1/2)) δ^μ_v. In the chart (x, φ1, φ2), (det γ)^(1/2) = R³/4 and |det g|^(1/2) = e^(2W) R³/2, which gives the first
+formula of [[eq:tl5-xt-upsilon]] for |x| < 1, and at the axes by continuity. By [[eq:tl5-wg-khat]], the norm of ∂_v is √2
+Ω̂ = √2 e^W, which gives the second. The fields of ĝ restricted to N₁ are those of g_N, so their derivatives along N₁ are
+the data's; W depends on v alone, so dŴ = 0 there, and (a) gives K₁.
+
+(c) In a k̂-orthonormal frame in which ĝ has the matrix η = diag(−1, 1, 1, 1, 1), let G be the matrix of g′⁻¹. At points
+of N₁, g′ = g_N, so by [[lem:tl5-wg-norms]] (a) the Frobenius norm of G − η is at most 2ε₀; so |G| ≤ √5 + 2ε₀ and the
+operator norm of G is at most 1 + 2ε₀. With h′ := g′ − ĝ, the formula for C in the proof of [[lem:tl5-xt-order]] gives
+Υ(g′)^μ = G^(μλ) ν_λ, ν_λ := G^(αβ) D̂_α h′_βλ − (1/2) G^(αβ) D̂_λ h′_αβ, and by the Cauchy–Schwarz inequality in (α, β)
+for each λ, |ν| ≤ (3/2) |G| |D̂h′|. So |Υ(g′)| ≤ (3/2)(1 + 2ε₀)(√5 + 2ε₀) ε₁ on N₁, and e^(2W) ≤ e₊² there. For the
+second inequality, (g_N − ĝ)(ê₃, ê₄) = −2e^(2W) + 2Ω̂², as in the proof of [[lem:tl5-xt-implies]], and its absolute value
+is at most ε₀ |ê₃| |ê₄| = 2ε₀ Ω̂². ∎
+
+**Lemma {#lem:tl5-xt-rho}** (The transverse derivative of R.) (a) Let g be a vacuum metric in double-null form, and R
+the positive function with R⁶ det γ₀ = det γ in every chart of S³, γ₀ the round metric. Then at every point
+
+    ∂_v(R² ∂_uR) = (R³/3) e^(2W) (2Δ̸W + 2|dW|² + 2|ζ|²_γ − R̸)
+                   − (R³/6) (∂_v div_γ b + 3 b(∂_vR/R) + 6 (∂_vR/R) div_γ b),
+
+where R̸ is the scalar curvature of the leaf metric γ and div_γ b := (det γ)^(−1/2) ∂_A((det γ)^(1/2) b^A).
+
+(b) On N₁, the R′ of g′ satisfies ∂_v(R² ∂_uR′) = 𝒢, where, with the data's fields,
+
+    𝒢 := (R³/3) e^(2W) (2|ζ|²_γ − R̸) − (R³/6) (∂_v div_γ b + 3β ∂_x(∂_vR/R) + 6 (∂_vR/R) div_γ b),
+    div_γ b = ∂_xβ + 3β ∂_xR/R,
+    R̸ = −2e^(−2ϰ₁) (∂_x²ϰ₂ + ∂_x²ϰ₃ + (∂_xϰ₂)² + (∂_xϰ₃)² + ∂_xϰ₂ ∂_xϰ₃ − ∂_xϰ₁ (∂_xϰ₂ + ∂_xϰ₃)),
+
+with ϰ₁ := (ln G_x)/2, ϰ₂ := ln R + P + (1/2) ln((1 + x)/2) and ϰ₃ := ln R + Q + (1/2) ln((1 − x)/2) for |x| < 1, and
+∂_uR′ = −f(r_s)/f(10) on S. So ∂_uR′ = ρ on N₁, where
+
+    ρ(v, x) := R(v, x)⁻² (−r_s² f(r_s)/f(10) + ∫_(1/2)^v 𝒢(v′, x) dv′).  {#eq:tl5-xt-rho}
+
+*Proof.* (a) Contract the fifth line of [[eq:tl5-cip-ricci]] with γ^(AB). Since ∂_vγ^(AB) = −2χ^(AB),
+γ^(AB) ∂_vχ̲_AB = ∂_v trχ̲ + 2⟨χ, χ̲⟩. Since e₃γ_CD = 2χ̲_CD − γ_ED ∂_Cb^E − γ_CE ∂_Db^E, γ^(AB) e₃(χ_AB) = e₃(trχ) +
+2⟨χ, χ̲⟩ − 2χ^C_E ∂_Cb^E, and the two terms of ℒ₃χ with ∂b add 2χ^C_E ∂_Cb^E; so γ^(AB) (ℒ₃χ)_AB = e₃(trχ) + 2⟨χ, χ̲⟩.
+The products contribute 2 trχ trχ̲ − 4⟨χ, χ̲⟩. Hence
+
+    0 = γ^(AB) Ric(∂_A, ∂_B) = (e^(−2W)/2) (∂_v trχ̲ + e₃(trχ) + 2 trχ trχ̲) − 2Δ̸W − 2|dW|² − 2|ζ|²_γ + R̸.
+
+As ln det γ = 6 ln R + ln det γ₀ with det γ₀ independent of u and v, trχ = (1/2) γ^(AB) ∂_vγ_AB = 3∂_vR/R, and trχ̲ =
+(1/2) e₃(ln det γ) + ∂_Ab^A = 3∂_uR/R + div_γ b. Then e₃(trχ) = 3∂_u(∂_vR/R) + 3b(∂_vR/R), and
+
+    ∂_v trχ̲ + e₃(trχ) + 2 trχ trχ̲ = (6/R³) ∂_v(R² ∂_uR) + ∂_v div_γ b + 3b(∂_vR/R) + 6 (∂_vR/R) div_γ b,
+
+since 3∂_v(∂_uR/R) + 3∂_u(∂_vR/R) + 18 ∂_vR ∂_uR/R² = 6 ∂_u∂_vR/R + 12 ∂_uR ∂_vR/R². Solving for ∂_v(R² ∂_uR) gives (a).
+
+(b) g′ is a vacuum metric in double-null form on D′₁ ∋ N₁ ([[lem:tl5-wg-lchart]]), so (a) holds at the points of N₁, with
+the derivative in u taken in u ≥ −10. All other terms are derivatives along N₁ of the fields of g′ on N₁, which are the
+data's. On N₁, W depends on v alone, so Δ̸W = |dW|² = 0. In the chart (x, φ1, φ2), (det γ)^(1/2) = R³/4 and b = β ∂_x,
+which gives div_γ b. The leaf metric is e^(2ϰ₁) dx² + e^(2ϰ₂) dφ1² + e^(2ϰ₃) dφ2²; with the arc length t, dt = e^(ϰ₁) dx,
+the scalar curvature of dt² + a² dφ1² + c² dφ2² is −2(a_tt/a + c_tt/c + a_t c_t/(a c)), and a = e^(ϰ₂), c = e^(ϰ₃) give
+the formula for R̸. On N₀⁺, g′ = g_N is the seed, so at S, ∂_uR′ is the seed's ∂_uR, which is −2e^(2W) by the proof of
+[[lem:tl5-seed]] (c), and e^(2W) = f(r_s)/(2f(10)) at S by [[lem:tl5-seed]] (b). Integrating ∂_v(R² ∂_uR′) = 𝒢 from v =
+1/2, where R = r_s, gives [[eq:tl5-xt-rho]]; it holds at x = ±1 by continuity. ∎
+
+For the seed itself (a) gives ∂_v(R² ∂_uR) = −2e^(2W) R, as there b = 0, ζ = 0, W does not depend on the angles and
+R̸ = 6/R²; along u = −10 this is ∂_v(−r² f(r)/f(10)) with ∂_vr = f(r)/2.
+
+**Lemma {#lem:tl5-xt-rx}** (Derivatives in x of the exact radius.) Let W̄ be as in [[lem:cone-w]] and ℓ = (r_e − r_s)/2.
+On [r_s, r_e] × [−1, 1] the function R of [[prop:cone-exact]] satisfies
+
+    |∂_xR| ≤ X̄ := 2ℓ² W̄ r_e/(1 − 2ℓ² W̄),      |∂_x∂_rR| ≤ X̄′ := 2ℓ W̄ (r_e + X̄),
+
+with X̄ ≤ 0.025895 and X̄′ ≤ 0.034817 at the first seed, and X̄ ≤ 0.011112 and X̄′ ≤ 0.014940 at the second.
+
+*Proof.* With p(x) := (x² − 1)/(1 + x²) and q(x) := 2x/(1 + x²), [[eq:cone-w]] reads w = (4/9)(A² + B² + AB p +
+(A² − B²) q), A and B not depending on x. Since p′ = 4x/(1 + x²)² and q′ = 2(1 − x²)/(1 + x²)², p′² + q′² = 4/(1 + x²)²,
+and by the Cauchy–Schwarz inequality and A²B² + (A² − B²)² ≤ (A² + B²)²,
+
+    |∂_xw| = (4/9) |AB p′ + (A² − B²) q′| ≤ (8/9)(A² + B²)/(1 + x²) ≤ W̄.
+
+By the proof of [[prop:cone-exact]], R(r, x) = r − ∫_(r_s)^r (r − q) w(q, x) R(q, x) dq on [r_s, r_e], with 0 < R ≤ q
+in the integrand, and R has continuous derivatives in x. So ∂_xR(r, x) = −∫_(r_s)^r (r − q)(∂_xw R + w ∂_xR) dq. Let X be
+the maximum of |∂_xR| on [r_s, r_e] × [−1, 1]. Then |∂_xR| ≤ W̄ (r_e + X)(r − r_s)²/2 ≤ 2ℓ² W̄ (r_e + X), so
+X (1 − 2ℓ² W̄) ≤ 2ℓ² W̄ r_e, which is X ≤ X̄. Likewise ∂_x∂_rR = −∫_(r_s)^r (∂_xw R + w ∂_xR) dq, with absolute value at
+most 2ℓ W̄ (r_e + X̄). With 2ℓ² ≤ 1.1064, 2ℓ ≤ 1.4876 (the proof of [[cor:cone-compare]]) and r_e ≤ 11.7351
+([[eq:cone-v]]), at the first seed 2ℓ² W̄ ≤ 2.20174 × 10⁻³, X̄ ≤ 0.0258377/0.997798 ≤ 0.025895 and X̄′ ≤ 2.96033 ×
+10⁻³ × 11.76100 ≤ 0.034817; at the second 2ℓ² W̄ ≤ 9.4598 × 10⁻⁴, X̄ ≤ 0.0111012/0.999054 ≤ 0.011112 and
+X̄′ ≤ 1.271898 × 10⁻³ × 11.746212 ≤ 0.014940. ∎
+
+**Lemma {#lem:tl5-xt-k1}** (The constant K₁.) Let ĝ be a background with N⁺ ⊂ 𝒪̂ and ĝ = g_N at every point of N₁.
+Then for every v* ∈ (1/2, 7/2]
+
+    K₁ ≤ 𝔎,   𝔎 := 0.1038 at the first seed,   𝔎 := 0.09194 at the second.  {#eq:tl5-xt-k1}
+
+*Proof.* We bound the three quantities of the formula for K₁ in [[lem:tl5-xt-gauge]] (b) on N₁, where r ∈ [r_s, r_e]
+as v* ≤ 7/2. The constants used are r_s ∈ (10.24756039, 10.24756040) and r_e ∈ (11.73508635, 11.73508636), from
+v(10.24756039) < 1/2 < v(10.24756040) and v(11.73508635) < 7/2 < v(11.73508636) in [[eq:cone-v]]; then f(r_s) ≥
+0.9904773 and f(r_e) ≤ 0.992739, so by [[eq:tl5-xt-ew]] e₋² ≥ 0.500241, e₊² ≤ 0.501384, e₋ ≥ 0.707277 and
+e₊/e₋ ≤ 1.001142.
+
+*The first two.* By the proof of [[lem:cone-generator]], ∂_vW = 1/(2r³) ≤ 1/(2r_s³) ≤ 4.6464 × 10⁻⁴. By
+[[prop:cone-exact]] (a), 0 < ∂_rR ≤ 1 and R ≥ r_s on [r_s, r_e], so (3/2) ∂_vR/R = (3f/4) ∂_rR/R ≤ 3f(r_e)/(4r_s) ≤
+0.072657.
+
+*The 1-form.* By the proof of [[lem:tl5-cip-shift]], ∂_v(R³ ζ_x) = R³ 𝔣 with ζ_x = 0 at v = 1/2, and on N₁, where
+∂_xW = 0, [[eq:tl5-cip-shift]] with 2P + Q = (1 + x) m and P + 2Q = (1 − x) n reads
+
+    𝔣 = 2∂_x(∂_vR/R) + ∂_x(∂_vP + ∂_vQ) + (∂_vm − ∂_vn)/2 + (∂_xR/R + ∂_xP)(1 + x) ∂_vm + (∂_xR/R + ∂_xQ)(1 − x) ∂_vn.
+
+With Θ := (A² + B²)^(1/2), A and B as in [[lem:cone-generator]], ∂_vm = (f/2) h A and ∂_vn = (f/2) h B. We use h ≤ √2,
+the bound |h′| = √2 |x| (1 + x²)^(−3/2) ≤ (2/3)^(3/2), Θ² ≤ (9/8) W̄ ([[lem:cone-w]]), and φ ≤ φ̄ := (λ/2) r_s^(−3/2) on
+[r_s, r_e]. Then: 2∂_x(∂_vR/R) = f (∂_x∂_rR/R − ∂_rR ∂_xR/R²), at most f (X̄′/r_s + X̄/r_s²) by [[lem:tl5-xt-rx]]; the
+bound |∂_vm − ∂_vn| ≤ (f/2) h √2 Θ ≤ fΘ holds; ∂_x(∂_vP + ∂_vQ) = (1/3)(∂_vm − ∂_vn + (f/2) h′ ((1 + x) A + (1 − x) B)),
+and the factor |h′| ((1 + x)² + (1 − x)²)^(1/2) = 2|x|/(1 + x²) is at most 1, so it is at most fΘ/2; (1 + x)|∂_vm| + (1 −
+x)|∂_vn| ≤ (f/2) h ((1 + x)² + (1 − x)²)^(1/2) Θ = fΘ; and from P_x = (2m + n + 2(1 + x) m_x − (1 − x) n_x)/3
+with |m|, |n| ≤ hφ and |m_x|, |n_x| ≤ |h′| φ, |∂_xP| ≤ (h + 2|h′|) φ ≤ 𝔭̄ := (√2 + 2(2/3)^(3/2)) φ̄, and |∂_xQ| ≤ 𝔭̄
+likewise. Hence
+
+    |𝔣| ≤ 𝔣̄ := f(r_e) (X̄′/r_s + X̄/r_s² + Θ̄ (1 + X̄/r_s + 𝔭̄)),   Θ̄ := ((9/8) W̄)^(1/2).
+
+As R increases along each generator, |ζ_x(v)| ≤ R(v)⁻³ ∫_(1/2)^v R³ |𝔣| dv′ ≤ (v − 1/2) 𝔣̄. With
+G_x = R² e^(−2(P+Q))/(4(1 − x²)) and |P + Q| = |(1 + x) m + (1 − x) n|/3 ≤ 2φ/3, by the Cauchy–Schwarz inequality
+and h ((1 + x)² + (1 − x)²)^(1/2) = 2,
+
+    |ζ|_γ = |ζ_x|/G_x^(1/2) = 2 (1 − x²)^(1/2) e^(P+Q) |ζ_x|/R ≤ ζ̄ := 2 e^(2φ̄/3) · 3 𝔣̄/r_s   on N₁,
+
+for |x| < 1 and at the axes by continuity.
+
+*The numbers.* r_s^(−3/2) ≤ 0.0304839, √2 + 2(2/3)^(3/2) ≤ 2.502876, and 1/(2√10) ≤ 0.1581139. At the first seed
+(λ = 1, W̄ = 1.99 × 10⁻³): φ̄ ≤ 0.0152420, 𝔭̄ ≤ 0.0381489, Θ̄ ≤ 0.0473155, X̄′/r_s ≤ 0.0033976, X̄/r_s² ≤ 0.00024659,
+X̄/r_s ≤ 0.0025270, Θ̄ (1 + X̄/r_s + 𝔭̄) ≤ 0.0492402, 𝔣̄ ≤ 0.992739 × 0.0528844 ≤ 0.05251, e^(2φ̄/3) ≤ 1.010214 and ζ̄ ≤
+0.03106. At the second seed (λ = 10^(−1/2), W̄ = 8.55 × 10⁻⁴): φ̄ ≤ 0.00481993, 𝔭̄ ≤ 0.0120637, Θ̄ ≤ 0.0310142,
+X̄′/r_s ≤ 0.0014580, X̄/r_s² ≤ 0.00010582, X̄/r_s ≤ 0.0010844, Θ̄ (1 + X̄/r_s + 𝔭̄) ≤ 0.0314220,
+𝔣̄ ≤ 0.992739 × 0.0329859 ≤ 0.03275, e^(2φ̄/3) ≤ 1.003219 and ζ̄ ≤ 0.01924. So √2 ((∂_vW)² + e^(2W) |ζ|²_γ)^(1/2) ≤ √2
+((4.6464 × 10⁻⁴)² + 0.501384 ζ̄²)^(1/2), which is at most 0.03111 at the first seed and 0.01928 at the second, and K₁ ≤
+0.072657 + 0.03111 ≤ 0.1038, respectively K₁ ≤ 0.072657 + 0.01928 ≤ 0.09194. ∎
+
+**Theorem {#thm:tl5-xt}** (The conditions (X) and (T) at the first stage.) Let ĝ be a background with N⁺ ⊂ 𝒪̂ whose
+components have at every point of N₀⁺ the seed's values and first partial derivatives.
+
+(a) Y₀ = 0, ξ₀ = 0 and ξ = 0, and (X) and (T) hold on N₀⁺ for every κ_m; when (X) holds on N₁ as well, G^♯ = g_N at the
+points of N₀⁺.
+
+(b) Suppose ĝ = g_N at every point of N₁, and put ε_R := max_(N₁) |∂_uR̂ − ρ|, ρ as in [[eq:tl5-xt-rho]]. Then
+Y₁ ≤ 3e₊ ε_R/(√2 r_s) and K₁ ≤ 𝔎, and (X) and (T) hold, so that G^♯ is data in the wave gauge for g_N, if
+
+    3 (e₊/e₋) (v* − 1/2) e^(𝔎(v* − 1/2)) ε_R < r_s κ_m.  {#eq:tl5-xt-condition}
+
+For v* = 7/2 this holds if ε_R ≤ 0.8329 κ_m at the first seed and if ε_R ≤ 0.8630 κ_m at the second, and for smaller v*
+under the same bounds. If ε_R = 0, it holds for every κ_m, Y₁ = ξ₁ = 0, ξ′ = 0 and G^♯ = g_N at every point of N⁺.
+
+(c) In general, let ε₀ and ε₁ be as in [[lem:tl5-xt-gauge]] (c) and K̄₁ ≥ K₁, for instance K₁ itself, given by the
+formula of [[lem:tl5-xt-gauge]] (a). Then (X) and (T) hold, and G^♯ is data in the wave gauge for g_N, if
+
+    2ε₀ + 4.996 (v* − 1/2) e^(K̄₁(v* − 1/2)) ε₁ < κ_m.  {#eq:tl5-xt-condition-general}
+
+For v* = 7/2 and K̄₁ ≤ 0.11 this holds if 2ε₀ + 20.9 ε₁ < κ_m.
+
+*Proof.* (a) By [[lem:tl5-xt-seed-jets]] (a), ĝ − g′ vanishes with its first partial derivatives at the points of N₀⁺;
+[[lem:tl5-xt-order]] with m = 1 gives the claims.
+
+(b) By [[lem:tl5-xt-rho]] (b), ∂_uR′ = ρ on N₁, so by [[eq:tl5-xt-upsilon]] and R ≥ r_s, e^(2W) |Υ(g′)| ≤ 3e₊ ε_R/(√2
+r_s) on N₁, which bounds Y₁; [[lem:tl5-xt-k1]] bounds K₁, so ξ₁ ≤ (3e₊ ε_R/(√2 r_s)) (v* − 1/2) e^(𝔎(v* − 1/2)). On
+N₁, |g_N⁻¹ − ĝ⁻¹| = 0 and |e₄| = |∂_v| = √2 Ω̂ = √2 e^W, so the left side of (T) on N₁ is √2 e^(−W) ξ₁ ≤ √2 ξ₁/e₋, which
+is less than κ_m under [[eq:tl5-xt-condition]]. (T) on N₀⁺ is (a), and (X) follows by [[lem:tl5-xt-implies]];
+[[thm:tl5-wg-data]] gives the data in the wave gauge. For v* = 7/2 the left side of [[eq:tl5-xt-condition]] divided by
+r_s is c_R ε_R with c_R := 9 (e₊/e₋) e^(3𝔎)/r_s; with e^(0.3114) ≤ 1.3654 and e^(0.27582) ≤ 1.3177, c_R ≤ 9 × 1.001142 ×
+1.3654/10.24756039 ≤ 1.2006 at the first seed and c_R ≤ 9 × 1.001142 × 1.3177/10.24756039 ≤ 1.1587 at the second, and
+0.8329 × 1.2006 < 1 and 0.8630 × 1.1587 < 1. The left side increases with v*. If ε_R = 0, then Y₁ = 0, ξ₁ = 0, |ξ′| ≤
+ξ₁ = 0, and the formula of [[thm:tl5-wg-data]] gives G^♯⁻¹ = g_N⁻¹ on N₁; on N₀⁺, G^♯ = g_N by (a).
+
+(c) Under [[eq:tl5-xt-condition-general]], 2ε₀ < κ_m ≤ 1/4, so ε₀ ≤ 1/8 and [[lem:tl5-xt-gauge]] (c) applies. On N₁ the
+norm of e₄ is √2 Ω̂ ≤ √2 e^W (1 − ε₀)^(−1/2), so the left side of (T) on N₁ is at most 2ε₀ + √2 (1 − ε₀)^(−1/2) ξ₁/e₋,
+with ξ₁ ≤ (3/2)(1 + 2ε₀)(√5 + 2ε₀) e₊² ε₁ (v* − 1/2) e^(K̄₁(v* − 1/2)). With ε₀ ≤ 1/8, √2 (8/7)^(1/2)
+(3/2)(5/4)(√5 + 1/4) e₊²/e₋ ≤ 1.511858 × 1.875 × 2.486068 × 0.501384/0.707277 ≤ 4.996. (T) on N₀⁺ and the rest follow as
+in (b). For v* = 7/2 and K̄₁ ≤ 0.11, 3 × 4.996 × e^(0.33) ≤ 14.988 × 1.39097 ≤ 20.9. ∎
+
+The constant κ_m enters [[eq:tl5-xt-condition]] and [[eq:tl5-xt-condition-general]] linearly: halving it halves the
+departure of ĝ from the data along N₁ that they admit, and nothing else. Neither condition involves N₀⁺, beyond the
+agreement of ĝ with the seed to first order there.
+
+**Definition {#def:tl5-xt-natural}** (A background from the seed and the data.) Suppose u* < −1. The proof of
+[[lem:tl5-seed]] uses −10 ≤ u only through u < 0, so the seed's R_s and W_s are defined, real-analytic, and give a
+vacuum metric of the class in the gauge, also for −11 < u < −10 and v ≥ 0; its leaf metric is γ_s = R_s² γ₀. Let E be
+the extension in v of smooth tensor fields on [1/2, v*] × S³ to (−1/2, v* + 1) × S³ by Seeley's operator, acting
+component by component, as in the proof of [[lem:tl5-cip-extend]] (a); it is linear, acts on v alone and commutes with G
+and with changes of chart. Let χ₀ ∈ C^∞(ℝ) with 0 ≤ χ₀ ≤ 1, χ₀ = 1 on [−1/2, 1/2] and support in (−1, 1), and for
+η₁ ∈ (0, 1) put χ(u) := χ₀((u + 10)/η₁). On N₁ put γ_s¹(v) := γ_s(−10, v), ρ_s(v) := ∂_uR_s(−10, v),
+
+    D := γ_N − γ_s¹,      λ := 2ρ/R − (2ρ_s/(3r)) tr_(γ_N) γ_s¹,
+
+with γ_N, b_N the leaf metric and the shift of the data and ρ of [[eq:tl5-xt-rho]]. The background ĝ_♮ is the metric
+[[eq:tl5-cip-form]] with
+
+    Ŵ := W_s,      b̂ := χ(u) E b_N,      γ̂ := γ_s + χ(u) (E D + (u + 10) E(λ γ_N)).  {#eq:tl5-xt-natural}
+
+**Lemma {#lem:tl5-xt-natural}** (The background ĝ_♮.) Fix u′ ∈ (u*, −1). For η₁ and η ∈ (0, 1/4] small enough, ĝ_♮ is a
+background ([[def:tl5-wg-background]]) on
+
+    𝒪̂ := ((−10 − η, u′) × (1/2 − η, v* + η) ∪ (−10 − η, u⁺ + η) × (1/2 − η, 1/2 + η)) × S³,
+
+which contains D̄ and N⁺, and:
+
+(a) ĝ_♮ is the seed where |u + 10| ≥ η₁;
+
+(b) at every point of N₀⁺ the components of ĝ_♮ have the seed's partial derivatives of order at most 3;
+
+(c) ĝ_♮ = g_N at every point of N₁, and ∂_uR̂ = ρ on N₁.
+
+*Proof.* The seed is defined on 𝒪̂ for η small: for u < −1 for every v ≥ 0, and for −1 ≤ u < u⁺ + η where
+v < 1/2 + η < 2u + ln((1 − u)/(1 + u)), as this bound exceeds 1/2 for u < u₀ ([[lem:tl5-seed]] (a)). The data on N₁ are
+smooth ([[cor:tl5-cip-staged]] (a)), and so are ρ, by [[lem:tl5-xt-rho]] (b), and λ; E gives smooth G-invariant
+extensions, and χ is smooth; so Ŵ, b̂ and γ̂ are smooth and G-invariant. At u = −10 and v ∈ [1/2, v*], γ_s + E D = γ_N is
+positive definite; by compactness and continuity, γ_s(u, v) + E D(v) is positive definite for v ∈ [1/2 − η, v* + η]
+and −η₁ ≤ u + 10 ≤ η₁, for η and then η₁ small; there γ̂ = (1 − χ) γ_s + χ (γ_s + E D) + χ (u + 10) E(λγ_N) is a convex
+combination of two positive definite fields, with a uniform lower bound, plus a field of size at most η₁ times a
+constant, so it is positive definite for η₁ small; where |u + 10| ≥ η₁ it is γ_s. By [[lem:tl5-cip-form]] (a), ĝ_♮ is a
+smooth G-invariant metric in double-null form on 𝒪̂, that is, a background.
+
+(a) χ = 0 there. (b) The corrections in [[eq:tl5-xt-natural]] are sums of products of functions of u with E D, E(λγ_N)
+and E b_N, whose one-sided derivatives in v at v = 1/2 are those of D, λγ_N and b_N. These vanish up to order 3 at
+v = 1/2: the field of [[sec:tl5-cip-staged]] on N is C³ in v and equals the seed's for v ≤ 1/2, so D and b_N vanish to
+order 3 (b_N even to order 4). For λ, the seed along u = −10 satisfies ∂_v(r² ρ_s) = 𝒢_s by [[lem:tl5-xt-rho]] (a), 𝒢_s
+being 𝒢 computed from the seed's fields, since R_s(−10, v) = r (the proof of [[lem:tl5-seed]] (d)); and 𝒢 contains
+derivatives of W, b and γ with at most one derivative in v, so 𝒢 − 𝒢_s vanishes to order 2 at v = 1/2. As
+r_s² ρ_s(1/2) = −r_s² f(r_s)/f(10),
+R²ρ − r²ρ_s = ∫_(1/2)^v (𝒢 − 𝒢_s) vanishes to order 3, and so does R − r, hence ρ − ρ_s. Since
+
+    λ = 2(ρ − ρ_s)/R + 2ρ_s (1/R − 1/r) + (2ρ_s/(3r)) (3 − tr_(γ_N) γ_s¹)
+
+and tr_(γ_N) γ_s¹ − 3 vanishes to order 3, λ vanishes to order 3. So every partial derivative of order at most 3 of the
+corrections vanishes at the points of N₀⁺, and (b) follows.
+
+(c) At u = −10, χ = 1 and ∂_uχ = 0, so γ̂ = γ_s¹ + D = γ_N, b̂ = b_N and Ŵ = W_s = W, since W_s(−10, v) is the data's W
+(the proof of [[lem:tl5-seed]] (d)); and ∂_uγ̂ = ∂_uγ_s + λγ_N. As γ_s = R_s² γ₀, ∂_uγ_s = (2ρ_s/r) γ_s¹ on N₁, so
+tr_(γ_N) ∂_uγ̂ = (2ρ_s/r) tr_(γ_N) γ_s¹ + 3λ = 6ρ/R. Since R̂⁶ det γ₀ = det γ̂, 6∂_uR̂/R̂ = tr_(γ̂) ∂_uγ̂, and on N₁
+this is 6ρ/R with R̂ = R. ∎
+
+**Corollary {#cor:tl5-xt-data}** (Data in the wave gauge for the first stage.) At both seeds, for every u* ∈ (−10, −1),
+u⁺ ∈ (u*, u₀), v* ∈ (1/2, 7/2] and κ, κ′ as in [[def:tl5-wg-domains]], the background ĝ_♮ of
+[[lem:tl5-xt-natural]] satisfies (X) and (T) of [[thm:tl5-wg-data]], with Y₀ = Y₁ = ξ₀ = ξ₁ = 0. So G^♯ is data in the
+wave gauge for g_N, G^♯ = g_N at every point of N⁺, G^♯ − ĝ_♮ vanishes with its partial derivatives of order at most 2
+at the points of N₀⁺, and [[thm:tl5-wg]] applies.
+
+*Proof.* By [[lem:tl5-xt-natural]] (b) and (c), [[thm:tl5-xt]] (a) and (b) apply with ε_R = 0. By
+[[lem:tl5-xt-natural]] (b) and [[lem:tl5-xt-seed-jets]] (a), ĝ_♮ − g′ vanishes to order 3 on N₀⁺, and
+[[lem:tl5-xt-order]] (c) with m = 3 gives the order 2. As g_N is smooth data in the gauge on N⁺ satisfying the
+constraints ([[cor:tl5-wg-data-first-stage]]) and ĝ_♮ is a background, [[thm:tl5-wg]] applies. ∎
+
+**Proposition {#prop:tl5-xt-seed}** (The seed as background.) Suppose u* < −1, and let ĝ be the seed, a background on
+the set 𝒪̂ of [[lem:tl5-xt-natural]]. Its values and first derivatives on N₀⁺ are the seed's, so [[thm:tl5-xt]] (a)
+applies. But on N₁, at the point with v = 9/4 and x = 1 at the first seed (if v* ≥ 9/4), and with v = 2 and x = 1 at the
+second (if v* ≥ 2),
+
+    |g_N⁻¹ − ĝ⁻¹| ≥ 0.01967   (first seed),      |g_N⁻¹ − ĝ⁻¹| ≥ 0.01100   (second seed);
+
+so (T) fails on N₁ whenever κ_m ≤ 0.01967, respectively κ_m ≤ 0.01100.
+
+*Proof.* For |x| < 1, the covector θ := dφ1/|dφ1| has norm 1, and as dφ1(ê₃) = dφ1(ê₄) = dφ1(e₃) = dφ1(e₄) = 0, the
+inverses in [[lem:tl5-cip-form]] (a) and [[eq:tl5-wg-khat]] give |dφ1|² = γ_s^(φ1φ1) = 2/(r²(1 + x)) and
+
+    (g_N⁻¹ − ĝ⁻¹)(θ, θ) = γ_N^(φ1φ1)/γ_s^(φ1φ1) − 1 = r² e^(−2P)/R² − 1,
+
+so |g_N⁻¹ − ĝ⁻¹| ≥ |r² e^(−2P)/R² − 1|, and the same holds at x = 1 by continuity, with P(v, 1) = (4/3) m(v, 1) =
+(4/3) φ cos(v/λ), as h(1) = 1. At the first seed take v = 9/4: v(11.1148) < 9/4 < v(11.1149) in [[eq:cone-v]], so r ∈
+(11.1148, 11.1149) and r^(−3/2) ≥ 0.0269861; env(9/4) = sin⁴(7π/12) = (7 + 4√3)/16 ≥ 0.870512 and cos(9/4) ≤ −0.628173.
+So P < 0 and, as R ≤ r, r² e^(−2P)/R² − 1 ≥ e^(−2P) − 1 ≥ −2P, and −2P equals (4/3) r^(−3/2) env(9/4) |cos(9/4)| ≥
+(4/3) × 0.0269861 × 0.870512 × 0.628173 ≥ 0.01967. At the second seed take v = 2: r ∈ (10.9909, 10.9910), env(2) = 1,
+cos(2√10) ≥ 0.999144 and φ = (1/(2√10)) r^(−3/2) ≥ 0.0043392, so P ≥ (4/3) × 0.0043392 × 0.999144 ≥ 0.00578 and
+e^(−2P) ≤ e^(−0.01156) ≤ 0.988507. By [[prop:cone-exact]] (a), r − R ≤ W̄ r (r − r_s)²/2 ≤
+8.55 × 10⁻⁴ × 10.991 × 0.74344²/2 ≤ 0.0025970, so r/R ≤ 10.9910/10.988303 ≤ 1.000246 and r²/R² ≤ 1.000493; hence
+r² e^(−2P)/R² − 1 ≤ 0.988507 × 1.000493 − 1 ≤ −0.01100. The left side of (T) is at least |g_N⁻¹ − ĝ⁻¹|. ∎
+
+**Remark {#rem:tl5-xt-background}** (The background of the estimate.) ĝ_♮ serves [[thm:tl5-wg]]: it gives data in the
+wave gauge and the local existence, uniqueness and continuation of the reduced problem for the first stage. It is the
+seed outside the strip |u + 10| < η₁, and across the strip it passes from the data to the seed; nothing here bounds its
+Ricci tensor there. A background for an a priori estimate is to have a small Ricci tensor on all of D̄; by
+[[prop:tl5-xt-seed]] the seed itself does not satisfy (T) for κ_m ≤ 0.01967 at the first seed when v* ≥ 9/4, nor for
+κ_m ≤ 0.01100 at the second when v* ≥ 2. For a background whose values and first derivatives on N₀⁺ are the seed's,
+(X) and (T) follow from [[eq:tl5-xt-condition]] or [[eq:tl5-xt-condition-general]], conditions on N₁ alone. For
+G^♯ − ĝ to vanish with its partial derivatives of order at most k on N₀⁺ by [[lem:tl5-xt-order]], ĝ − g′ is to vanish to
+order k + 1 there; for k ≥ 3, by [[lem:tl5-xt-seed-jets]] (b), this asks that the derivatives in v of ĝ of the orders 4
+to k + 1 at the points of N₀⁺ be those of the development, which at order 4 are not the seed's.
+
+### Double-null coordinates for a metric close to the background {#sec:tl5-dn}
+
+Let g be a G-invariant metric close to ĝ on D^κ, for instance a solution of the reduced problem. The null hypersurfaces
+of g through the leaves of N₀ and of N₁ define double-null coordinates, as in [[lem:tl5-cip-chart]]; here we
+show that they have no caustics and cover an explicit region D′, the loss of D′ against D̄ being bounded by an
+explicit multiple of the distance of g to ĝ. The construction reduces to three dimensions.
+
+**Definition {#def:tl5-dn-slice}** (The slice.) Let M_σ ⊂ 𝒬 be the set of points (u, v, z) with z = (cos ϑ, sin ϑ) ∈ S³
+⊂ ℂ² real, ϑ ∈ ℝ/2πℤ. On M_σ, (u, v, ϑ) are coordinates, x = cos 2ϑ, and the axes are ϑ ∈ (π/2)ℤ. For a metric g on
+a G-invariant set X, g_σ denotes the metric that g induces on X ∩ M_σ.
+
+**Lemma {#lem:tl5-dn-geodesic}** (The slice is totally geodesic.) Let g be a smooth G-invariant metric on an open
+G-invariant set X ⊂ 𝒬. (a) X ∩ M_σ is the set of points of X fixed by the reflections ρ₁: (z₁, z₂) ↦ (z̄₁, z₂) and ρ₂:
+(z₁, z₂) ↦ (z₁, z̄₂) of G. At p ∈ M_σ, every vector of T_p𝒬 is the sum of a vector tangent to M_σ and a vector on which
+dρ₁ or dρ₂ is −1, and these summands are g-orthogonal. A g-geodesic whose initial point lies in M_σ and whose initial
+velocity is tangent to M_σ stays in M_σ while it stays in X. (b) Every G-orbit in 𝒬 meets M_σ. (c) If g is in
+double-null form, so is g_σ, in the coordinates (u, v, ϑ).
+
+*Proof.* (a) ρ₁ and ρ₂ are the reflections φ₁ ↦ −φ₁ and φ₂ ↦ −φ₂, and their common fixed points are the points with z₁,
+z₂ real. They are commuting involutions, so T_p𝒬 splits into the joint eigenspaces of dρ₁, dρ₂; the one for the
+eigenvalues (1, 1) is T_pM_σ, the tangent space of the fixed point set. If dρ_i V = V and dρ_i W = −W, then g(V, W) =
+g(dρ_i V, dρ_i W) = −g(V, W) = 0. If γ is the geodesic, ρ_i ∘ γ is a geodesic with the same initial point and velocity,
+so ρ_i ∘ γ = γ. (b) A rotation of the angles of z₁ and z₂ maps any point of S³ to one with z₁, z₂ real and nonnegative.
+(c) ∂_u, ∂_v and ∂_ϑ are tangent to M_σ at its points, so g(∂_v, ∂_v) = 0, g(∂_v, ∂_ϑ) = 0, g(∂_u, ∂_v) < 0 and the
+positivity on the leaves restricts to g_σ. The covector dv vanishes on the vectors on which dρ₁ or dρ₂ is −1, which are
+g-orthogonal to M_σ by (a); so g_σ⁻¹(dv, dv) = g⁻¹(dv, dv) = 0. ∎
+
+#### One family of null hypersurfaces {#sec:tl5-dn-one}
+
+We work in coordinates (t, r, z) on ℝ³, all functions being 2π-periodic in z. Let t₀ < t₁, r₀ < r₁, T := t₁ − t₀,
+ρ ∈ (0, 1], B := [t₀, t₁] × [r₀, r₁] × ℝ and B_ρ := [t₀, t₁] × [r₀ − ρ, r₁ + ρ] × ℝ. For vectors |·| is the maximum
+of the absolute values of the components, and ‖·‖ is the induced norm of linear and bilinear maps.
+
+*The reference metric.* ĝ is a smooth Lorentzian metric on a neighbourhood of B_ρ, and β̂ a smooth function there, with
+ĝ(ê, ê) = ĝ(ê, ∂_z) = 0 and ĝ(ê, ∂_r) < 0 for ê := ∂_t + β̂ ∂_z. So every surface {r = c} is null for ĝ with null
+generator field ê, whose integral curves are therefore null pregeodesics (ĝ⁻¹(dr) is a multiple of ê, and the
+integral curves of the gradient of a function whose gradient is everywhere null are pregeodesics, as in
+[[lem:tl5-cip-causal]] (c)).
+
+*The metric.* g is a smooth Lorentzian metric on an open neighbourhood of B, time-oriented, such that: (i) at every
+point of {t = t₀} the form g on span(∂_r, ∂_z) is degenerate; (ii) the surface {r = r₀} is null for g, with null
+generator field ê_g := ∂_t + β ∂_z for a smooth β, ê_g future directed; (iii) dr(V) ≥ 0 for every future directed
+g-causal vector V at the points of {r = r₀}. Put
+
+    ε := max over B of |∂^α (g − ĝ)_μν|,   μ, ν ∈ {t, r, z},   |α| ≤ 2.                                 {#eq:tl5-dn-eps}
+
+*The vector fields.* For a 1-jet j¹ = (g_μν, ∂_λ g_μν) at a point (t, r, z), with (g_μν) invertible, and
+Y = (r, z, p, q) ∈ ℝ⁴, let Ẋ := (1, p, q) and
+
+    𝔉(t, Y; j¹) := (p, q, −Γ^r_αβ Ẋ^α Ẋ^β + p Γ^t_αβ Ẋ^α Ẋ^β, −Γ^z_αβ Ẋ^α Ẋ^β + q Γ^t_αβ Ẋ^α Ẋ^β),  {#eq:tl5-dn-field}
+
+the Christoffel symbols being those that j¹ determines. Put F_g(t, Y) := 𝔉(t, Y; j¹g(t, r, z)) and F̂ := F_ĝ. A curve
+t ↦ X(t) = (t, r(t), z(t)) satisfies Y′ = F_g(t, Y), Y := (r, z, r′, z′), if and only if ∇_(X′) X′ = κ X′ with
+κ := Γ^t_αβ X′^α X′^β, the t-component of the geodesic equation holding trivially; that is, if and only if X is a
+pregeodesic of g parametrised by t. Write 𝔊(t, Y; j²) := ∂_Y 𝔉 + ∂_(j¹) 𝔉 · ∂_(r,z) j¹ for the derivative in Y of
+𝔉(t, Y; j¹g(t, r, z)), expressed through the 2-jet j² of the metric. For a 0-jet j⁰ = (g_μν) let
+
+    𝔑(j⁰) := (p₀, q₀),   p₀ := −C/(2B̃),   q₀ := −(g_tz + p₀ g_rz)/g_zz,
+    C := g_tt − g_tz²/g_zz,   B̃ := g_tr − g_rz g_tz/g_zz.  {#eq:tl5-dn-normal}
+
+At a point of {t = t₀}, where g_rr − g_rz²/g_zz = 0 by (i), V := ∂_t + p₀∂_r + q₀∂_z is the unique vector with
+dt(V) = 1, g(V, ∂_z) = 0 and g(V, V) = 0, provided g_zz > 0 and B̃ ≠ 0: the first condition gives q in terms of p, and
+substituting gives g(V, V) = C + 2B̃p + (g_rr − g_rz²/g_zz)p². For ĝ, the same formula gives 𝔑(ĝ) = (0, β̂), as Ĉ = 0
+and q̂₀ = −ĝ_tz/ĝ_zz = β̂, by the two conditions on ê.
+
+*The reference generators.* For (c, z₀) ∈ [r₀ − ρ, r₁ + ρ] × ℝ let ẑ(t; c, z₀) solve ∂_t ẑ = β̂(t, c, ẑ),
+ẑ(t₀) = z₀, and Ŷ(t; c, z₀) := (c, ẑ, 0, β̂(t, c, ẑ)). It solves Ŷ′ = F̂(t, Ŷ), as t ↦ (t, c, ẑ) is an integral curve of
+ê. Let ψ̂_t(c, z₀) := (c, ẑ(t; c, z₀)) and Ẑ := ∂Ŷ/∂(c, z₀).
+
+**Definition {#def:tl5-dn-constants}** (The constants of a family.) In this setting let 𝒯 be the set of (t, c, z₀, Y)
+with t ∈ [t₀, t₁], c ∈ [r₀, r₁] and |Y − Ŷ(t; c, z₀)| ≤ ρ; it is compact modulo the periods. Let ε_* ∈ (0, 1] be such
+that for every point of B_ρ and every k-jet within ε_* of that of ĝ (in the maximum of the components), k ≤ 2, the
+matrix (g_μν) is Lorentzian, g_zz ≥ min ĝ_zz/2 and |B̃| ≥ min |ĝ(ê, ∂_r)|/2, the minima being over B_ρ; such an ε_*
+exists by compactness. Let 𝒥_k denote the closed ε_*-neighbourhood of the k-jets of ĝ over the points involved. Put
+
+    L := max_𝒯 ‖D_Y F̂(t, Y)‖,   L₂ := max_𝒯 ‖D_Y² F̂(t, Y)‖,
+    Λ₀ := max ‖D𝔑(j⁰)‖,   Λ₀′ := max ‖D²𝔑(j⁰)‖   (j⁰ ∈ 𝒥₀ at points of {t₀} × [r₀, r₁] × ℝ),
+    Λ₁ := max ‖∂_(j¹) 𝔉(t, Y; j¹)‖,   Λ₂ := max ‖∂_(j²) 𝔊(t, Y; j²)‖   ((t, ·, ·, Y) ∈ 𝒯, j¹ ∈ 𝒥₁, j² ∈ 𝒥₂),
+    M₁ := max_({t₀} × [r₀, r₁] × ℝ) |∂_(r,z) ĝ_μν|,   Ĵ := max ‖Ẑ‖,   Ĵ⁻ := max ‖(Dψ̂_t)⁻¹‖,
+    b_min := min ∂_(z₀) ẑ,   b_∞ := max |β̂|,
+
+the last four over t ∈ [t₀, t₁], c ∈ [r₀ − ρ, r₁] and z₀ ∈ ℝ, and the jet norms being maxima over components. Here
+Dψ̂_t = ((1, 0), (∂_c ẑ, ∂_(z₀) ẑ)) and ∂_(z₀) ẑ = exp ∫ ∂_z β̂ > 0. Finally let
+
+    η₀ := (Λ₀ + Λ₁ T) ε e^(L T),
+    η₁ := (2 (Λ₀′ M₁ + Λ₀) ε + T Ĵ (Λ₂ ε + L₂ η₀)) e^((L + Λ₂ ε) T),
+    η₂ := η₀ + 2 (b_∞ + 1) η₁ / b_min.                                                                {#eq:tl5-dn-eta}
+
+η₀, η₁ and η₂ are at most a constant times ε, the constants depending only on ĝ, β̂, ρ and the box. At Y = Ŷ the
+entries of D_Y F̂ are built from the Christoffel symbols Γ̂^μ_αβ contracted with ê and their first derivatives; for
+β̂ = 0 these are the Γ̂^μ_tα, the entry for the pair (z, q) is Γ̂^t_tt − 2Γ̂^z_tz, and 2Γ̂^z_tz = ∂_t ln ĝ_zz is twice
+the null expansion of the circles {t, r constant} along ê; so the exponential rate L is a bound for the null expansions
+and the related connection coefficients of ĝ along the reference generators, enlarged to the tube 𝒯.
+
+**Lemma {#lem:tl5-dn-gronwall}** (Comparison of solutions.) Let F, F̂ be continuous on [a, b] × ℝ^m, F̂ of class C¹ in
+Y, Ŷ a solution of Ŷ′ = F̂(t, Ŷ) on [a, b], and L > 0 with L ≥ ‖D_Y F̂‖ on 𝒯_ρ := {(t, Y) : |Y − Ŷ(t)| ≤ ρ}. Let Y be a
+C¹ solution of Y′ = F(t, Y) on [a, b′), b′ ≤ b, with |F(t, Y(t)) − F̂(t, Y(t))| ≤ θ whenever (t, Y(t)) ∈ 𝒯_ρ,
+and |Y(a) − Ŷ(a)| ≤ θ₀. If (θ₀ + θ(b − a)) e^(L(b − a)) < ρ, then (t, Y(t)) ∈ 𝒯_ρ and |Y(t) − Ŷ(t)| ≤ (θ₀ + θ(t − a))
+e^(L(t − a)) for all t ∈ [a, b′).
+
+*Proof.* Let t₂ be the supremum of the t′ ∈ [a, b′) with (t, Y(t)) ∈ 𝒯_ρ for t ∈ [a, t′]. On [a, t₂), φ := |Y − Ŷ|
+satisfies φ(t) ≤ θ₀ + ∫_a^t (|F(Y) − F̂(Y)| + |F̂(Y) − F̂(Ŷ)|) ≤ α(t) + L ∫_a^t φ, α(t) := θ₀ + θ(t − a), by the
+mean value inequality on the segment from Ŷ(s) to Y(s), which lies in the convex fibre of 𝒯_ρ. With
+ψ(t) := ∫_a^t φ, (e^(−L(t−a)) ψ)′ ≤ α e^(−L(t−a)), so ψ(t) ≤ α(t)(e^(L(t−a)) − 1)/L and φ ≤ α + Lψ ≤
+α e^(L(t − a)) < ρ. If t₂ < b′, continuity would give (t, Y(t)) ∈ 𝒯_ρ beyond t₂; so t₂ = b′. ∎
+
+**Lemma {#lem:tl5-dn-family}** (One family.) In the setting above suppose ε ≤ ε_*, η₀ < ρ, η₀ < r₁ − r₀,
+Ĵ⁻ η₁ ≤ 1/2 and η₁ (1 + 2(Ĵ + 1)/b_min) ≤ 1/2, and put P := [t₀, t₁] × [r₀, r₁ − η₀] × ℝ.
+
+(a) For (c, z₀) ∈ [r₀, r₁ − η₀] × ℝ the solution Y(t; c, z₀) of Y′ = F_g(t, Y) with Y(t₀) = (c, z₀, 𝔑(j⁰g(t₀, c, z₀)))
+exists on [t₀, t₁], the curve X(t; c, z₀) := (t, r, z) lies in B, r ≥ r₀, and |Y − Ŷ| ≤ η₀. X is a future directed null
+pregeodesic of g, normal to the circle {t = t₀, r = c} at its initial point and transverse to {t = t₀}; for c = r₀ it
+is the integral curve of ê_g through (t₀, r₀, z₀).
+
+(b) Z := ∂Y/∂(c, z₀) satisfies |Z − Ẑ| ≤ η₁ on P.
+
+(c) Φ(t, c, z₀) := X(t; c, z₀) is a diffeomorphism of P onto a subset Φ(P) of B that contains
+[t₀, t₁] × [r₀, r₁ − 2η₀] × ℝ, and Φ(t, c, z₀ + 2π) = Φ(t, c, z₀) + (0, 0, 2π).
+
+(d) On Φ(P), r̃ := c ∘ Φ⁻¹ and z̃ := z₀ ∘ Φ⁻¹ are smooth, g⁻¹(dr̃, dr̃) = 0, |r̃ − r| ≤ η₀; on {t = t₀}, r̃ = r and
+z̃ = z; on {r = r₀}, r̃ = r₀ and z̃ is constant along the integral curves of ê_g; and
+dr̃ = λ (dr + a_t dt + a_z dz) with λ > 0 and |a_t|, |a_z| ≤ η₂.
+
+*Proof.* F_g is defined near B. At points of B, the jets of g lie within ε
+of those of ĝ, so |F_g − F̂| ≤ Λ₁ ε along a solution in B and in 𝒯, by the mean value inequality in the jet variable,
+and |Y(t₀) − Ŷ(t₀)| = |𝔑(j⁰g) − 𝔑(j⁰ĝ)| ≤ Λ₀ ε.
+
+(a) Fix (c, z₀). The vector V of [[eq:tl5-dn-normal]] at (t₀, c, z₀) is the null normal of the circle with dt(V) = 1;
+for c = r₀ it is ê_g, which by (ii) is null, orthogonal to ∂_z and has dt(ê_g) = 1. It depends continuously on (c, z₀)
+and never vanishes, so it is future directed for all (c, z₀), as it is for c = r₀. Let [t₀, t₂) be the largest interval
+on which the solution exists, lies in B and satisfies (t, c, z₀, Y(t)) ∈ 𝒯. On it, |Y − Ŷ| ≤ (Λ₀ + Λ₁(t − t₀)) ε
+e^(L(t − t₀)) ≤ η₀ by [[lem:tl5-dn-gronwall]], so r ≤ c + η₀ ≤ r₁. The curve X is a pregeodesic with null initial
+velocity, so g(X′, X′) = 0 throughout, since (d/dt) g(X′, X′) = 2κ g(X′, X′); and X′ stays future directed. If c = r₀, X
+is the integral curve of ê_g, which is a null pregeodesic (a generator of {r = r₀}) parametrised by t and so solves the
+same equation with the same initial data. If c > r₀ and r(t₃) = r₀ for a first t₃ < t₂, then dr(X′(t₃)) ≤ 0, and
+dr(X′(t₃)) ≥ 0 by (iii); so X′(t₃) is a causal vector tangent to the null surface {r = r₀}, hence a multiple of ê_g, and
+equal to ê_g as dt(X′) = 1. By uniqueness, X is then the integral curve of ê_g through X(t₃), on which r = r₀
+throughout, against r(t₀) = c. So r > r₀ on [t₀, t₂). If ε = 0, then g = ĝ on B and X is the reference generator.
+Otherwise the bound of [[lem:tl5-dn-gronwall]] is either identically 0, and then Y = Ŷ, a curve in B, or strictly
+increasing in t, since L ≥ 1 (the first two components of F̂ are p and q); in the latter case, for t₂ < t₁ the solution
+extends to t₂ with |Y − Ŷ| < η₀ < ρ and r₀ < r < c + η₀ ≤ r₁ at t₂ (r > r₀ at t₂ by the same argument), and then beyond
+t₂ within B and 𝒯, against the choice of t₂. So t₂ = t₁, and the solution extends to [t₀, t₁] by continuity.
+
+(b) Z solves Z′ = 𝔊(t, Y; j²g) Z, and Ẑ solves Ẑ′ = 𝔊(t, Ŷ; j²ĝ) Ẑ. So
+(Z − Ẑ)′ = 𝔊(t, Y; j²g)(Z − Ẑ) + (𝔊(t, Y; j²g) − 𝔊(t, Y; j²ĝ) + D_Y F̂(t, Y) − D_Y F̂(t, Ŷ)) Ẑ, with
+‖𝔊(t, Y; j²g)‖ ≤ L + Λ₂ ε and the bracket bounded by Λ₂ ε + L₂ η₀. At t₀ the first two rows of Z − Ẑ vanish, and the
+last two are ∂_(c,z₀)(𝔑(j⁰g) − 𝔑(j⁰ĝ)) = (D𝔑(j⁰g) − D𝔑(j⁰ĝ)) ∂j⁰ĝ + D𝔑(j⁰g) ∂(j⁰g − j⁰ĝ), of norm at most
+Λ₀′ ε · 2M₁ + Λ₀ · 2ε, the derivatives ∂ being in (r, z) along {t = t₀}. Grönwall's inequality for the linear
+equation gives (b).
+
+(c) Fix t, put ψ_t(c, z₀) := (r, z)(t; c, z₀) and Δ := ψ_t − ψ̂_t on A₀ := [r₀, r₁ − η₀] × ℝ. By (a) and (b), |Δ| ≤ η₀
+and ‖DΔ‖ ≤ η₁, so Δ is η₁-Lipschitz on the convex set A₀; and Δ_r(r₀, z₀) = 0 by (a). The inverse of the diffeomorphism
+ψ̂_t of [r₀ − ρ, r₁ + ρ] × ℝ is Ĵ⁻-Lipschitz on convex subsets of [r₀ − ρ, r₁] × ℝ.
+If ψ_t(a) = ψ_t(a′), then |a − a′| ≤ Ĵ⁻ |ψ̂_t(a) −
+ψ̂_t(a′)| = Ĵ⁻ |Δ(a) − Δ(a′)| ≤ |a − a′|/2, so a = a′. Periodicity, which holds as g and ĝ are periodic, makes ψ_t
+injective modulo 2π in z as well. For surjectivity let w = (w_r, w_z) with r₀ ≤ w_r ≤ r₁ − 2η₀. Put Δ̃(a) := Δ(max(a_r,
+r₀), a_z) on A := [r₀ − ρ, r₁ − η₀] × ℝ; it is η₁-Lipschitz, |Δ̃| ≤ η₀, and Δ̃_r(a) = 0 for a_r ≤ r₀. The map T_w(a) :=
+ψ̂_t⁻¹(w − Δ̃(a)) is defined on A, since ψ̂_t⁻¹ preserves the first component and w_r − Δ̃_r(a) ∈ [r₀ − η₀, r₁ − η₀],
+maps A into A, and is a contraction with constant Ĵ⁻ η₁ ≤ 1/2; let a* be its fixed point. Then ψ̂_t(a*) + Δ̃(a*) = w.
+If a*_r < r₀, the first component reads a*_r = w_r ≥ r₀, a contradiction; so a* ∈ A₀ and ψ_t(a*) = w. Hence Φ is a
+bijection of P onto Φ(P), which contains the stated set. Its differential is triangular, with blocks 1 and
+Dψ_t = Dψ̂_t + DΔ, which is invertible as ‖(Dψ̂_t)⁻¹‖ ‖DΔ‖ ≤ 1/2; so Φ is a diffeomorphism onto its image.
+
+(d) The level set {r̃ = c} = Φ({c} × ·) has the tangent vectors X′ = ∂_tΦ and J := ∂_(z₀)Φ, and [X′, J] = 0. As g(X′,
+X′) = 0 for all (t, c, z₀), ∂_t g(J, X′) = g(∇_J X′, X′) + κ g(J, X′) = J(g(X′, X′))/2 + κ g(J, X′) = κ g(J, X′), and
+g(J, X′) = g(∂_z, V) = 0 at t₀; so g(J, X′) = 0, the level set is null, and g⁻¹(dr̃, dr̃) = 0. The statements on {t =
+t₀} and {r = r₀} follow from Φ(t₀, c, z₀) = (t₀, c, z₀) and (a), and |r̃ − r| ≤ η₀ from (a). With X′ = (1, p, q) and
+J = (0, a, b), a covector vanishing on both is a multiple of (pb − qa, −b, a), that is of dr + a_t dt + a_z dz with a_t
+:= −p + qa/b and a_z := −a/b. By (a) and (b), |p| ≤ η₀, |q| ≤ b_∞ + η₀, |a| ≤ η₁ and b ≥ b_min − η₁ ≥ b_min/2, so |a_z|
+≤ 2η₁/b_min ≤ η₂ and |a_t| ≤ η₀ + 2(b_∞ + 1)η₁/b_min = η₂. Write dr̃ = λ(dr + a_t dt + a_z dz). Since r̃(Φ(t, c, z₀)) =
+c, 1 = dr̃(∂_cΦ) = λ(∂_c r + a_z ∂_c z), with ∂_c r ≥ 1 − η₁ and |∂_c z| ≤ Ĵ + η₁, so the bracket is at least 1 − η₁ −
+2η₁(Ĵ + 1)/b_min ≥ 1/2, and λ > 0. ∎
+
+#### Double-null coordinates on an explicit region {#sec:tl5-dn-chart}
+
+**Theorem {#thm:tl5-dn}** (Double-null coordinates for a metric close to the background.) Let ĝ be a background, κ, κ′
+as in [[def:tl5-wg-domains]], u_m := u* − κ′(v* − 1/2), v_m := v* − κ(u* + 10), so that
+B := [−10, u_m] × [1/2, v_m] × S³ ⊂ D^κ ([[lem:tl5-wg-domains]] (d)), and g_N data in the gauge on N satisfying the
+constraints. Let g be a smooth G-invariant vacuum metric on B, tilted on B, such that (a)–(c) of
+[[def:tl5-cip-development]] hold for g on N ∩ B with ι the inclusion. Let ε be the quantity
+[[eq:tl5-dn-eps]] for g_σ and ĝ_σ on B ∩ M_σ in the coordinates (u, v, ϑ), the C²-distance (in the maximum of the
+components) of the two metrics on the slice, and let the constants of [[def:tl5-dn-constants]] be formed, with one
+ρ ∈ (0, 1] for which 𝒪̂ contains [−10 − ρ, u_m + ρ] × [1/2 − ρ, v_m + ρ] × S³, for
+
+- the outgoing family: (t, r, z) := (v, u, ϑ), t₀ := 1/2, t₁ := v_m, r₀ := −10, r₁ := u_m, β̂ := 0, β := 0;
+- the ingoing family: (t, r, z) := (u, v, ϑ), t₀ := −10, t₁ := u_m, r₀ := 1/2, r₁ := v_m, β̂ := dϑ(b̂), β := dϑ(b),
+
+where b̂ and b, the shifts of ĝ and of g_N, are tangent to M_σ at its points. Denote by η₀^out, η₀^in, η₂^in the
+quantities [[eq:tl5-dn-eta]] of the two families, suppose that the hypotheses of [[lem:tl5-dn-family]] hold for both
+and that η₂^in η₀^out < 1/2, and put
+
+    η := max(κ′(v* − 1/2) + η₀^out, κ(u* + 10) + 3η₀^in),   D′ := [−10, u* − η] × [1/2, v* − η] × S³  {#eq:tl5-dn-region}
+
+If η < min(u* + 10, v* − 1/2), then there are a closed set D″ ⊂ B containing N ∩ D′, and smooth functions ũ, ṽ and a
+smooth map ỹ: D″ → S³, such that:
+
+(a) ũ is constant on the outgoing null hypersurfaces of g through the leaves of N₀ and equal to u on N₀ ∩ D″; ṽ is
+constant on the ingoing null hypersurfaces of g through the leaves of N₁ and equal to v on N₁ ∩ D″; ỹ is constant
+along the outgoing null generators and equal to the S³-component on N₀ ∩ D″; these hypersurfaces have no caustics
+and do not cross on D″; and in the coordinates of S³, φ_i ∘ ỹ = φ_i;
+
+(b) Ψ := (ũ, ṽ, ỹ) is a G-equivariant diffeomorphism of D″ onto D′, equal to the identity on N ∩ D″; on D″ ∩ M_σ, |ũ −
+u| ≤ η₀^out and |ṽ − v| ≤ η₀^in;
+
+(c) the metric g̃ := (Ψ⁻¹)*g on D′ is a smooth G-invariant vacuum metric in double-null form, so of the class in the
+gauge of [[sec:cone-constraint]], with R, P, Q, W and β smooth functions of (u, v, x) up to the axes; and g̃ = g_N at
+every point of N ∩ D′. In particular, for the data of [[def:tl5-problem]] at a stage with smooth data
+([[cor:tl5-cip-staged]] (a)), g̃ is a solution on D′ in the sense of [[thm:tl5-cip]], with u* − η and
+v* − η in place of u* and s.
+
+*Proof.* *The slice.* Extend g from B by [[lem:tl5-cip-extend]] (a) to a smooth metric on a neighbourhood of
+B, Lorentzian near B and G-invariant, as the operator acts on u and v alone; the quantities below depend only on its
+values on B. By [[lem:tl5-dn-geodesic]] (c), ĝ_σ satisfies the hypotheses on the reference metric for both
+families: ∂_v and ê₃ restricted to M_σ are null, orthogonal to ∂_ϑ, and ĝ(∂_v, ∂_u) = ĝ(ê₃, ∂_v) = −2Ω̂² < 0. The
+metric g_σ satisfies (i)–(iii) for both families, by (a) of [[def:tl5-cip-development]], which makes the
+restrictions of g and g_N to TN₀ and TN₁ equal, with kernels e₃ and ∂_v, and by [[lem:tl5-wg-domains]] (c).
+
+*Five dimensions.* Let 𝔜^out(v; c, y₀), for (c, y₀) ∈ [−10, u_m − η₀^out] × S³, be the null pregeodesic of g (extended
+as above), parametrised by v, with initial point (c, 1/2, y₀), normal to the leaf {u = c, v = 1/2} and transverse to
+N₀; and 𝔜^in(u; d, y₀), for (d, y₀) ∈ [1/2, v_m − η₀^in] × S³, the one parametrised by u from (−10, d, y₀), normal to
+the leaf {u = −10, v = d} and transverse to N₁. The null normals depend smoothly on the initial point, so Φ^out(v, c,
+y₀) := 𝔜^out(v; c, y₀) and Φ^in(u, d, y₀) := 𝔜^in(u; d, y₀) are smooth where they are defined. Since g, the leaves and
+the transversal directions are G-invariant, Φ^out(v, c, σy₀) = σ Φ^out(v, c, y₀) for σ ∈ G, likewise for Φ^in. If y₀
+lies in M_σ, the null normal is tangent to M_σ by [[lem:tl5-dn-geodesic]] (a), being fixed by dρ₁ and dρ₂, and the
+pregeodesic stays in M_σ; it is a null pregeodesic of g_σ normal to the circle {u = c, v = 1/2} of the slice, and so it
+is the curve X of [[lem:tl5-dn-family]] (a) for the outgoing family, with z₀ = ϑ₀, and likewise for the ingoing family.
+So, by (a) of that lemma and by equivariance, Φ^out and Φ^in exist on [1/2, v_m] × [−10, u_m − η₀^out] × S³ and [−10,
+u_m] × [1/2, v_m − η₀^in] × S³, and their restrictions to the slice are the maps Φ of the two families. The reflection
+ϑ ↦ −ϑ is the rotation by π of z₂ restricted to M_σ, and ϑ ↦ π − ϑ the rotation by π of z₁; both are isometries of g_σ
+and ĝ_σ fixing the axes, so the generators from the axes stay on them, and the maps ψ_t of [[lem:tl5-dn-family]] (c),
+which are injective, map each interval (kπ/2, (k + 1)π/2) of ϑ₀ onto a subset of itself. Likewise every reflection φ_i
+↦ 2φ_i⁰ − φ_i fixing a point fixes the generator from it, so φ₁ and φ₂ are constant along the generators.
+
+*Injectivity and immersion.* Let Φ^out(v, c, y₀) = Φ^out(v′, c′, y₀′). Then v = v′, and by (b) of [[lem:tl5-dn-geodesic]]
+and equivariance we may take y₀ ∈ M_σ; as the orbit of y₀′ meets M_σ, the injectivity of the slice map modulo the
+reflections gives c = c′ and y₀′ = σ y₀ for some σ ∈ G, so that σ fixes p := Φ^out(v, c, y₀). The isotropy group of
+y₀ is contained in that of p, and both are isomorphic to ℤ₂ × ℤ₂ if 0 < ϑ₀ < π/2 modulo π/2, and to O(2) × ℤ₂ on the
+axes, as the slice map preserves these classes; a closed subgroup of a compact Lie group isomorphic to it with the
+same number of components and the same dimension is the whole group, so σ fixes y₀ and y₀′ = y₀. At a point with y₀
+in M_σ off the axes, T𝒬 is the sum of TM_σ and the tangent space of the T²-orbit; dΦ^out maps the generators of the
+T²-action to the generators at the image (equivariance), which span the orbit's tangent space there, and maps TM_σ
+isomorphically onto TM_σ by [[lem:tl5-dn-family]] (c); so it is invertible. At a point on an axis, say z₂ = 0, the
+rotations of z₂ fix the point and its image; dΦ^out commutes with them, so it maps the subspace they fix
+(spanned by ∂_v, ∂_c and the orbit direction ∂_(φ₁)) to the one at the image and the plane of z₂ to the plane of z₂.
+On the first it is invertible by the slice and by equivariance; on the plane of z₂ it commutes with all rotations and
+with the reflection z₂ ↦ z̄₂, so it is multiplication by a real number, which is the derivative ∂_(ϑ₀)ϑ of the slice
+map, at least 1 − η₁ > 0 by (b) (for Φ^in at least b_min − η₁ ≥ b_min/2). So Φ^out is an injective immersion, hence
+a diffeomorphism onto its image; likewise Φ^in.
+
+*The chart.* Let ũ := c ∘ (Φ^out)⁻¹, ỹ := y₀ ∘ (Φ^out)⁻¹ and ṽ := d ∘ (Φ^in)⁻¹; they are smooth, ũ and ṽ are
+G-invariant, ỹ is G-equivariant, and their level sets are null (on the slice by [[lem:tl5-dn-family]] (d), and
+everywhere by invariance). For (c, y₀) with c ∈ [−10, u_m − η₀^out], the outgoing generator lies in
+{c − η₀^out ≤ u ≤ c + η₀^out} ∩ {u ≥ −10} ⊂ [−10, u_m] and, for v ≤ v_m − 2η₀^in, in the image of Φ^in, which by
+[[lem:tl5-dn-family]] (c) contains [−10, u_m] × [1/2, v_m − 2η₀^in] × S³. Put V(v; c, y₀) := ṽ(Φ^out(v, c, y₀)). Then
+V(1/2) = 1/2, as N₀ is the ingoing null hypersurface through the leaf {u = −10, v = 1/2}; V(v) ≥ v − η₀^in; and
+∂_v V = dṽ(ℓ) with ℓ := ∂_vΦ^out. At a point of the slice, by [[lem:tl5-dn-family]] (a) and (d),
+ℓ = ∂_v + p ∂_u + q ∂_ϑ with |p|, |q| ≤ η₀^out, and dṽ = λ(dv + a_u du + a_ϑ dϑ) with λ > 0 and |a_u|, |a_ϑ| ≤ η₂^in;
+so ∂_v V ≥ λ(1 − 2η₂^in η₀^out) > 0, and by invariance everywhere. So, for each (c, y₀), V(·; c, y₀) is increasing and
+maps [1/2, v_m − 2η₀^in] onto an interval containing [1/2, v_m − 3η₀^in]. Hence
+
+    Ψ ∘ Φ^out (v, c, y₀) = (c, V(v; c, y₀), y₀)
+
+is a diffeomorphism of {(v, c, y₀) : −10 ≤ c ≤ u* − η, 1/2 ≤ v, V(v; c, y₀) ≤ v* − η} onto D′, since
+u* − η ≤ u_m − η₀^out and v* − η ≤ v_m − 3η₀^in by [[eq:tl5-dn-region]]; let D″ be the image of that set under Φ^out.
+Then Ψ is a diffeomorphism of D″ onto D′. On N₀, ũ = u and ỹ = y as Φ^out(1/2, c, y₀) = (c, 1/2, y₀), and ṽ = 1/2;
+on N₁, ṽ = v, ũ = −10 as N₁ is the outgoing null hypersurface through the leaf {u = −10, v = 1/2}, and ỹ = y as the
+generators of N₁ are the curves {u = −10, y constant} (their tangent ∂_v spans the kernel of g on TN₁). So Ψ is the
+identity on N ∩ D″, and (a) and (b) hold, the bounds on the slice being [[lem:tl5-dn-family]] (d).
+
+*The metric.* As η < min(u* + 10, v* − 1/2), D′ is the box of [[lem:tl5-cip-dn-form]] with u₁ := u* − η and
+v₁ := v* − η, and in the coordinates (ũ, ṽ, ỹ) on D′ the hypotheses of its part (a) hold for g̃: dũ and dṽ are null;
+∂_ṽ is tangent to the outgoing generators, on which ũ and ỹ are constant and which are the integral curves of the
+gradient ∇ũ of ũ, so ∂_ṽ = f∇ũ for a function f; ∂_ṽ = ℓ/∂_vV is future directed; and ∇ũ is past directed, being a
+nowhere vanishing null vector field on the connected set D′ with dũ a positive multiple of du on N₁
+([[lem:tl5-dn-family]] (d) for the outgoing family), where g(∇u, V) = du(V) ≥ 0 for every future directed causal V
+([[lem:tl5-wg-domains]] (c)); so f < 0, and g̃ is in double-null form. Since Ψ is an isometry of g onto g̃ that is the
+identity on N ∩ D″, with differential the identity on vectors tangent to N, (a)–(c) of
+[[def:tl5-cip-development]] hold on N ∩ D′ with D′ and g̃ in place of the development and the inclusion in
+place of ι, as they do for g. So part (b) of [[lem:tl5-cip-dn-form]], g̃ being vacuum as g is, gives g̃ = g_N
+at every point of N ∩ D′. It is G-invariant by equivariance, hence of the class in the gauge with fields smooth up to
+the axes ([[lem:tl5-cip-form]] (b), [[lem:tl5-cip-axis]] (a)). ∎
+
+**Remark {#rem:tl5-dn-use}** (The size of the loss.) η is the tilt of [[def:tl5-wg-domains]] plus a multiple of ε:
+by [[eq:tl5-dn-eta]], η₀^out and η₀^in are (Λ₀ + Λ₁T) ε e^(LT) for the two families, the exponential rates L being
+bounds for the connection coefficients of ĝ along its own null generators (the null expansions among them,
+[[def:tl5-dn-constants]]). In an application to a solution g of the reduced problem, ε is bounded through the a
+priori estimate: a bound for h = g − ĝ in C² on D^κ, expressed in the coordinates (u, v, ϑ) of the slice, bounds
+ε. The theorem uses neither uniqueness in the double-null gauge nor the existence theory of the characteristic problem
+in that gauge: it is applied to a metric already known to exist.
+
+### Continuation beyond the seed {#sec:tl5-beyond}
+
+The following lemma reduces existence beyond the seed to an a priori estimate on the whole region and a closing
+condition; the local existence, uniqueness and continuation of the characteristic problem in the gauge that it uses are
+[[thm:tl5-cip]].
+
+**Lemma {#lem:tl5-continuation}** (Existence by continuity.) Let u* ∈ (−10, 0) and v* > 1/2, and let smooth
+characteristic data in the gauge ([[def:tl5-cip-data]]) be given on N₀ := {v = 1/2, −10 ≤ u ≤ u*} × S³ and
+N₁ := {u = −10, 1/2 ≤ v ≤ v*} × S³, satisfying the characteristic constraints [[eq:tl5-cip-constraints]]. Put
+D := {−10 ≤ u ≤ u*, 1/2 ≤ v ≤ v*} × S³ and D_s := D ∩ {v ≤ s}, and call a solution on D_s a smooth T²-invariant
+vacuum metric of the class on D_s, in the gauge, that induces the data. Suppose that to every solution g on a D_s and
+every σ ∈ [1/2, s] a number y_σ(g) ≥ 0 is assigned, depending only on the restriction of g to D_σ and continuous in σ,
+and that there are A, B > 0 such that:
+
+(H1) y_s(g) ≤ A + B y_s(g)² for every solution g on every D_s;
+
+(H2) for every k ≥ 0 there is C_k such that every solution g on a D_s with y_σ(g) ≤ 2A for all σ ∈ [1/2, s] has its
+components and their derivatives of order at most k, and the components of g⁻¹, bounded by C_k on D_s, in a fixed
+finite atlas of [−10, u*] × [1/2, v*] × S³;
+
+(H3) 4AB < 1, and y_(1/2)(g) ≤ A for every solution g.
+
+Then there is a solution g on D, and y_σ(g) ≤ 2A for every σ ∈ [1/2, v*].
+
+The proof uses three properties of the characteristic problem in the gauge, for the data of the lemma: (F1) there are
+s ∈ (1/2, v*] and a solution on D_s; (F2) two solutions on the same D_s coincide; (F3) a solution on D_s with s < v* is
+the restriction of a solution on D_(s′) for some s′ ∈ (s, v*]. For smooth data satisfying the constraints these are
+[[thm:tl5-cip]]. Its proof does not use the uniqueness of a maximal development, which [CP12, Section 4.3, p. 16] and
+the proof of [CCTW16, Theorem 5.3, p. 55] leave aside: [[thm:std-ctg-neighbourhood]] is used only for the existence of
+one development, on which double-null coordinates cover a region D_s ([[lem:tl5-cip-chart]]), uniqueness is proved in
+the gauge, for vacuum metrics in double-null form on the regions D_s, axes included ([[prop:tl5-cip-unique]]), and the
+symmetry of the class follows from the uniqueness. For the problem of [[def:tl5-problem]] with u* < u₀ the lemma applies
+stage by stage: to the data of the first stage of [[cor:tl5-cip-staged]] (a), with v* ≤ 7/2, and, given a solution on
+the whole first stage, to the data of its second stage, translated by v ↦ v − 3 ([[cor:tl5-cip-staged]] (b)); with the
+seed, the solutions it gives form a solution of [[def:tl5-problem]] of class C³ ([[cor:tl5-cip-staged]] (c)). No proof
+in this paper uses the lemma.
+
+*Proof.* First, if 4AB < 1 and y ≥ 0 satisfies y ≤ A + By², then y ∉ (2A, 1/(2B)), and if moreover y ≤ 2A then
+y ≤ A + 4A²B < 2A. Indeed q(y) := By² − y + A is convex with q(2A) = A(4AB − 1) < 0 and q(1/(2B)) =
+(4AB − 1)/(4B) < 0, so q < 0 on [2A, 1/(2B)], an interval since 2A < 1/(2B); and 4A²B < A.
+
+Let I be the set of s ∈ (1/2, v*] for which there is a solution g on D_s with y_σ(g) ≤ 2A for all σ ∈ [1/2, s]. If
+s ∈ I and 1/2 < s′ < s, then s′ ∈ I, by restriction.
+
+I is not empty. By (F1) of [[thm:tl5-cip]] there is a solution g on some D_(s₁); y_(1/2)(g) ≤ A < 2A by (H3), and
+y_σ(g) is continuous in σ, so y_σ(g) ≤ 2A on [1/2, s₂] for some s₂ ∈ (1/2, s₁], and s₂ ∈ I.
+
+I is open in (1/2, v*]. Let s ∈ I with s < v*, and g the solution on D_s. For σ ∈ (1/2, s] the restriction of g to D_σ
+is a solution on D_σ, so (H1) and y_σ(g) ≤ 2A give y_σ(g) ≤ A + 4A²B < 2A; at σ = 1/2, y_(1/2)(g) ≤ A by (H3). By
+(F3) of [[thm:tl5-cip]], g is the restriction of a solution g′ on some D_(s′), s′ > s, and since y_σ(g′) is continuous
+in σ and y_s(g′) = y_s(g) < 2A, y_σ(g′) ≤ 2A on [1/2, s″] for some s″ ∈ (s, s′]. So s″ ∈ I.
+
+I is closed. Let s_n ∈ I increase to s̄ ≤ v*, with solutions g_n on D_(s_n). By (F2) of [[thm:tl5-cip]], g_m
+restricted to D_(s_n) is g_n for m ≥ n, so the g_n define a smooth metric g on D ∩ {v < s̄}, with y_σ(g) ≤ 2A for
+σ < s̄. By (H2) the
+components of g and of g⁻¹ in the charts of the atlas are bounded on D ∩ {v < s̄} together with all their derivatives,
+so each component and each derivative is uniformly continuous there and extends continuously to D_(s̄); the extended
+components are smooth, and the extended metric is nondegenerate, since the components of g⁻¹ extend as well. The
+extension is T²-invariant, of the form of the class in the gauge, vacuum and induces the data on D_(s̄), since each of
+these conditions is preserved under limits of the components and their derivatives. So it is a solution ḡ on D_(s̄).
+For σ ≤ s_n, y_σ(ḡ) = y_σ(g_n) ≤ 2A, since y_σ depends only on the restriction to D_σ; so y_σ(ḡ) ≤ 2A for σ < s̄,
+and y_(s̄)(ḡ) ≤ 2A by the continuity of y_σ(ḡ) in σ. Hence s̄ ∈ I.
+
+So I = (1/2, v*], and v* ∈ I is the claim. ∎
+
+In an application y_σ(g) is a norm of g − ĝ on D_σ, ĝ an explicit approximant on D, and (H1) is an a priori estimate
+with A = F ε_r and B = F G: ε_r is the size of the residual of ĝ, F the constant of a linear estimate for the problem
+linearised about ĝ, and G the constant of its quadratic remainder. The condition 4AB < 1 of (H3) is then the closing
+condition 4F²G ε_r < 1.
+
+**Remark {#rem:tl5-beyond}** (Why existence beyond the seed is claimed only on a strip.) [[lem:tl5-continuation]]
+concerns smooth data, for which (F1)–(F3) hold ([[thm:tl5-cip]]). The data of [[def:tl5-problem]] are not smooth: env is
+C³ and not C⁴ at v = 1/2 and v = 7/2 ([[rem:envelope-regularity]]), and so are the fields P and Q on N there. But for
+u* < u₀ the problem splits into the seed and two stages with smooth data, whose solutions glue in class C³
+([[cor:tl5-cip-staged]]); so the regularity of the data is no obstruction: (F1) gives the strip of [[thm:ten-l5]] (b),
+and the lemma applies stage by stage. What is missing for a given region D is (H1)–(H3). (H1) is an estimate on all of
+D, axes included. An estimate for the linearised problem on a truncated domain of dependence that avoids the axes would
+not give (H1): no such domain contains a region of the form D_s, since D_s contains the axes. The residual bounds of
+[[sec:tl5-residuals]] hold at points and on boxes of the region Π of [[eq:tl5-region]], which is not of the form D_s,
+and are not bounds of a norm over a region D_s. So (H1)–(H3) are established in this paper for no region D with
+v* > 1/2, and no existence is claimed beyond the strip of [[thm:ten-l5]] (b), whose width is not estimated.
+
+**Remark {#rem:tl5-constants}** (Numerical observation.) Write the vacuum equations of the class as three-dimensional
+gravity for the rescaled orbit metric of [[prop:reduction]] coupled to its two waves, in a null frame of that metric,
+and linearise them about a metric of the class. A Grönwall argument for the energies of the linear system on a domain
+of dependence truncated to avoid the axes would bound them by F² times the energies of their data and sources, with
+F² = exp(2∫a_o du + 2∫a_i dv), where a_o(u) and a_i(v) are the largest, over the unknowns measured on outgoing and on
+ingoing cones, of the sums of the absolute values of the coefficients with which each unknown enters. On a computed
+solution at the first seed, over |x| ≤ 1/2 on the (u, v)-rectangle of [[def:tl5-chart]], where no such truncated
+domain exists, so that no such bound applies, this number evaluates to F² ≈ 10^138, and to about 10^66.9 with weights
+in the energy norms; toward the axes the coefficients grow like the inverse distance to the axis, and with the band
+widened to |x| ≤ 0.95 the figure is about 10^1916. The couplings of the coefficients across a cut in the angular
+Chebyshev degree do not depend on the cut beyond the degree of the coefficient, since
+T_j T_k = (T_(j+k) + T_(|j−k|))/2, and on the computed coefficients they are of the coefficients' own size, so a Schur
+complement estimate on the high angular modes does not lower the constant at any angular resolution. At F² = 10^66.9
+the closing condition 4F²G ε_r < 1 asks a residual ε_r of order 10⁻⁶⁸/G, against the bounds 3.73 × 10⁻⁵ at points and
+5.0 × 10⁻⁴ on sub-boxes of [[prop:tl5-points]] and [[prop:tl5-boxes-second]]. No proof uses these observations.

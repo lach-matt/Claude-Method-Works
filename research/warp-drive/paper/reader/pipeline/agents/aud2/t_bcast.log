@@ -1,0 +1,8 @@
+== code
+default (term list chosen)   term list used: True   violations 30 of 90  worst |f - p|/rad 5.81
+dense path                   term list used: False  violations 0 of 90  worst |f - p|/rad 0
+numpy einsum shape (2, 3, 5) ; c0 default vs dense, entry (0,0,0): 0.6520924104360901 2.5844948295172934 2.584494829517293
+== fix
+default (term list chosen)   term list used: False  violations 0 of 90  worst |f - p|/rad 0
+dense path                   term list used: False  violations 0 of 90  worst |f - p|/rad 0
+numpy einsum shape (2, 3, 5) ; c0 default vs dense, entry (0,0,0): 2.5844948295172934 2.5844948295172934 2.584494829517293

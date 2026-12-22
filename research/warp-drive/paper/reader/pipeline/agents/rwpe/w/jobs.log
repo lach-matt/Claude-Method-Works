@@ -1,0 +1,17 @@
+12-11 12:13:17 selftest rc 0 cpu_s 0.4 wall 3 VmHWM_MB 35 maxrss_children_MB 35
+12-11 12:14:10 ratemin1A1 rc 0 cpu_s 1.0 wall 3 VmHWM_MB 51 maxrss_children_MB 51
+12-11 12:14:57 misc rc 0 cpu_s 1.0 wall 3 VmHWM_MB 102 maxrss_children_MB 102
+12-11 12:16:19 margins1A rc 0 cpu_s 15.2 wall 54 VmHWM_MB 333 maxrss_children_MB 333
+12-11 12:18:10 margins1S rc 0 cpu_s 29.9 wall 101 VmHWM_MB 564 maxrss_children_MB 564
+12-11 12:24:35 an6_1A rc 0 cpu_s 32.1 wall 106 VmHWM_MB 265 maxrss_children_MB 265
+12-11 12:28:01 an6_2A rc 0 cpu_s 32.2 wall 101 VmHWM_MB 266 maxrss_children_MB 265
+12-11 12:31:22 an6_1S rc 0 cpu_s 60.1 wall 200 VmHWM_MB 457 maxrss_children_MB 457
+12-11 12:34:11 an6_2S rc 0 cpu_s 57.7 wall 168 VmHWM_MB 453 maxrss_children_MB 453
+12-11 12:36:17 an6ev_1A rc 0 cpu_s 22.0 wall 70 VmHWM_MB 257 maxrss_children_MB 257
+12-11 12:37:26 an6ev_2A rc 0 cpu_s 21.3 wall 69 VmHWM_MB 257 maxrss_children_MB 257
+12-11 12:39:48 an6ev_1S rc 0 cpu_s 40.9 wall 142 VmHWM_MB 434 maxrss_children_MB 434
+12-11 12:42:02 an6ev_2S rc 0 cpu_s 41.6 wall 133 VmHWM_MB 434 maxrss_children_MB 434
+12-11 12:53:50 selftest_fix rc 0 cpu_s 0.4 wall 2 VmHWM_MB 35 maxrss_children_MB 36
+12-11 12:54:00 chk_ratemin_fix rc 0 cpu_s 1.2 wall 2 VmHWM_MB 51 maxrss_children_MB 51
+12-11 12:54:37 r2cmp_1A_1 rc 0 cpu_s 9.9 wall 30 VmHWM_MB 113 maxrss_children_MB 112
+12-11 12:55:15 r2cmp_1S_1 rc 0 cpu_s 16.1 wall 28 VmHWM_MB 140 maxrss_children_MB 140

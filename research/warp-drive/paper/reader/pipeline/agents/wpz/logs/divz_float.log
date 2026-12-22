@@ -1,0 +1,8 @@
+2026-12-12T03:45:06Z start (12840 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py divz_float.py
+1A (-0.03, -0.27, -0.9)         seed: cov-rem +0.000e+00 (rel +0.00e+00) | approx: cov-rem +6.226e-07 = b dx zb +6.226e-07 (resid +6.9e-18), dB33 +7.182e-07 rel +1.512e-06
+1A (-0.300516, 0.232, -0.5)     seed: cov-rem -2.776e-17 (rel -2.01e-16) | approx: cov-rem -1.323e-06 = b dx zb -1.323e-06 (resid -2.0e-17), dB33 -1.450e-06 rel -7.356e-06
+1S (0.744248, 0.417567, -0.5)   seed: cov-rem +3.331e-16 (rel +3.72e-16) | approx: cov-rem -1.120e-02 = b dx zb -1.120e-02 (resid +2.6e-16), dB33 -3.235e-02 rel -5.997e-03
+2A (-0.819645, -0.248, -0.5)    seed: cov-rem +0.000e+00 (rel +0.00e+00) | approx: cov-rem +2.462e-12 = b dx zb +2.462e-12 (resid +9.2e-20), dB33 +2.472e-12 rel +5.218e-11
+2S (-0.661715, 0.621, -0.5)     seed: cov-rem +1.388e-17 (rel +1.66e-16) | approx: cov-rem -2.415e-09 = b dx zb -2.415e-09 (resid +3.6e-17), dB33 -2.451e-09 rel -2.758e-08
+[vm] VmHWM 78044 kB, CPU 0.6 s
+2026-12-12T03:45:07Z end rc=0

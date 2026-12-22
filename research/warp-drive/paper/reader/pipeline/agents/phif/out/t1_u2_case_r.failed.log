@@ -1,0 +1,21 @@
+RUSAGE cpu 65.3 s wall 294.3 s maxrss 941 MB
+Traceback (most recent call last):
+  File "<string>", line 6, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/t1w.py", line 89, in <module>
+    out, tm, cpu, wall = run(cl)
+                         ~~~^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/t1w.py", line 83, in run
+    out, tm = PH.gphi_cells(bg, cells, PH.LAY[lay]['h'][i], PH.HV[j], mu, kmax, 0, K=3, method='tm', nb=4, deep=deep,
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            s2batch=s2b)
+                            ^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/phif/code/phic.py", line 1532, in gphi_cells
+    tm[k_] = tm.get(k_, 0.0) + v_
+             ~~~~~~~~~~~~~~~~^~~~
+TypeError: unsupported operand type(s) for +: 'float' and 'str'
+EXIT 1 after 295 s

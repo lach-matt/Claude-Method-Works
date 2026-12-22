@@ -1,0 +1,92 @@
+4,5c4,6
+< 10 l5 for an explicit background built from the seed and the data ([[cor:tl5-xt-data]]), and states them for every other
+< background as explicit inequalities on its departure from the data along N₁ ([[thm:tl5-xt]]). Three facts make this
+---
+> 10 l5 when u* < −1, for an explicit background built from the seed and the data ([[cor:tl5-xt-data]]), and that for
+> every other background with the seed's values and first derivatives on N₀⁺ they follow from explicit inequalities on
+> its departure from the data along N₁ ([[thm:tl5-xt]]). Three facts make this
+9c10
+< gauge vector of the development is a multiple of ∂_v whose size is the difference of the transverse derivatives of R
+---
+> gauge vector of the development is ∂_v times 3e^(−2W)/(2R) times the difference of the transverse derivatives of R
+148c149,150
+< trχ = 3∂_vR/R, χ being that of g′, whose leaf metric on N₁ is the data's ([[lem:tl5-leaf-expansion]]).
+---
+> trχ = 3∂_vR/R, χ being that of g′, whose leaf metric on N₁ is the data's ([[lem:tl5-leaf-expansion]]); and ∂_vR =
+> (f/2) ∂_rR > 0 on N₁ by [[prop:cone-exact]] (a), so (1/2) |trχ| = (3/2) ∂_vR/R.
+234,237c236,239
+< most 2ℓ W̄ (r_e + X̄). With 2ℓ² ≤ 1.1064, 2ℓ ≤ 1.4876 and r_e ≤ 11.7351 ([[cor:cone-compare]], [[eq:cone-v]]), at the
+< first seed 2ℓ² W̄ ≤ 2.20174 × 10⁻³, X̄ ≤ 0.0258377/0.997798 ≤ 0.025895 and X̄′ ≤ 2.96033 × 10⁻³ × 11.76100 ≤
+< 0.034817; at the second 2ℓ² W̄ ≤ 9.4598 × 10⁻⁴, X̄ ≤ 0.0111011/0.999054 ≤ 0.011112 and X̄′ ≤ 1.27190 × 10⁻³ × 11.74622
+< ≤ 0.014940. ∎
+---
+> most 2ℓ W̄ (r_e + X̄). With 2ℓ² ≤ 1.1064, 2ℓ ≤ 1.4876 (the proof of [[cor:cone-compare]]) and r_e ≤ 11.7351
+> ([[eq:cone-v]]), at the first seed 2ℓ² W̄ ≤ 2.20174 × 10⁻³, X̄ ≤ 0.0258377/0.997798 ≤ 0.025895 and X̄′ ≤ 2.96033 ×
+> 10⁻³ × 11.76100 ≤ 0.034817; at the second 2ℓ² W̄ ≤ 9.4598 × 10⁻⁴, X̄ ≤ 0.0111012/0.999054 ≤ 0.011112 and
+> X̄′ ≤ 1.271898 × 10⁻³ × 11.746212 ≤ 0.014940. ∎
+271c273,274
+< G_x = R² e^(−2(P+Q))/(4(1 − x²)) and |P + Q| = |(1 + x) m + (1 − x) n|/3 ≤ 2φ/3,
+---
+> G_x = R² e^(−2(P+Q))/(4(1 − x²)) and |P + Q| = |(1 + x) m + (1 − x) n|/3 ≤ 2φ/3, by the Cauchy–Schwarz inequality
+> and h ((1 + x)² + (1 − x)²)^(1/2) = 2,
+300,301c303,304
+< (c) In general, let ε₀ and ε₁ be as in [[lem:tl5-xt-gauge]] (c) and K̄₁ ≥ K₁, for instance the value of the formula of
+< [[lem:tl5-xt-gauge]] (a). Then (X) and (T) hold, and G^♯ is data in the wave gauge for g_N, if
+---
+> (c) In general, let ε₀ and ε₁ be as in [[lem:tl5-xt-gauge]] (c) and K̄₁ ≥ K₁, for instance K₁ itself, given by the
+> formula of [[lem:tl5-xt-gauge]] (a). Then (X) and (T) hold, and G^♯ is data in the wave gauge for g_N, if
+318c321
+< ξ₁ = 0, and the formula of [[thm:tl5-wg-data]] gives G^♯⁻¹ = g_N⁻¹ on N₁.
+---
+> ξ₁ = 0, and the formula of [[thm:tl5-wg-data]] gives G^♯⁻¹ = g_N⁻¹ on N₁; on N₀⁺, G^♯ = g_N by (a).
+327,328c330,331
+< admissible departure of ĝ from the data along N₁, and nothing else. Neither condition involves N₀⁺, beyond the agreement
+< of ĝ with the seed to first order there.
+---
+> departure of ĝ from the data along N₁ that they admit, and nothing else. Neither condition involves N₀⁺, beyond the
+> agreement of ĝ with the seed to first order there.
+372,373c375,377
+< being 𝒢 computed from the seed's fields, since R_s(−10, v) = r ([[lem:tl5-seed]] (d)); and 𝒢 contains derivatives of W, b
+< and γ with at most one derivative in v, so 𝒢 − 𝒢_s vanishes to order 2 at v = 1/2. As r_s² ρ_s(1/2) = −r_s² f(r_s)/f(10),
+---
+> being 𝒢 computed from the seed's fields, since R_s(−10, v) = r (the proof of [[lem:tl5-seed]] (d)); and 𝒢 contains
+> derivatives of W, b and γ with at most one derivative in v, so 𝒢 − 𝒢_s vanishes to order 2 at v = 1/2. As
+> r_s² ρ_s(1/2) = −r_s² f(r_s)/f(10),
+382c386
+< ([[lem:tl5-seed]] (d)); and ∂_uγ̂ = ∂_uγ_s + λγ_N. As γ_s = R_s² γ₀, ∂_uγ_s = (2ρ_s/r) γ_s¹ on N₁, so
+---
+> (the proof of [[lem:tl5-seed]] (d)); and ∂_uγ̂ = ∂_uγ_s + λγ_N. As γ_s = R_s² γ₀, ∂_uγ_s = (2ρ_s/r) γ_s¹ on N₁, so
+394c398,399
+< [[lem:tl5-xt-order]] (c) with m = 3 gives the order 2. ∎
+---
+> [[lem:tl5-xt-order]] (c) with m = 3 gives the order 2. As g_N is smooth data in the gauge on N⁺ satisfying the
+> constraints ([[cor:tl5-wg-data-first-stage]]) and ĝ_♮ is a background, [[thm:tl5-wg]] applies. ∎
+422,429c427,434
+< seed outside the strip |u + 10| < η₁, and across the strip it passes from the data to the seed, so its Ricci tensor there
+< is not small. A background for an a priori estimate needs a small Ricci tensor on all of D̄, and so carries the incoming
+< wave on all of D̄; by [[prop:tl5-xt-seed]] the seed itself does not satisfy (T) for κ_m below 0.019 and 0.011. For such a
+< background, if its values and first derivatives on N₀⁺ are the seed's, (X) and (T) reduce to [[eq:tl5-xt-condition]] or
+< [[eq:tl5-xt-condition-general]] on N₁ alone. If G^♯ − ĝ is to vanish with its partial derivatives of order at most k on
+< N₀⁺, [[lem:tl5-xt-order]] asks that ĝ − g′ vanish to order k + 1 there; for k ≥ 3, by [[lem:tl5-xt-seed-jets]] (b), the
+< derivatives in v of ĝ of the orders 4 to k + 1 at the points of N₀⁺ must then be those of the development, which at order
+< 4 are not the seed's.
+---
+> seed outside the strip |u + 10| < η₁, and across the strip it passes from the data to the seed; nothing here bounds its
+> Ricci tensor there. A background for an a priori estimate is to have a small Ricci tensor on all of D̄; by
+> [[prop:tl5-xt-seed]] the seed itself does not satisfy (T) for κ_m ≤ 0.01967 at the first seed when v* ≥ 9/4, nor for
+> κ_m ≤ 0.01100 at the second when v* ≥ 2. For a background whose values and first derivatives on N₀⁺ are the seed's,
+> (X) and (T) follow from [[eq:tl5-xt-condition]] or [[eq:tl5-xt-condition-general]], conditions on N₁ alone. For
+> G^♯ − ĝ to vanish with its partial derivatives of order at most k on N₀⁺ by [[lem:tl5-xt-order]], ĝ − g′ is to vanish to
+> order k + 1 there; for k ≥ 3, by [[lem:tl5-xt-seed-jets]] (b), this asks that the derivatives in v of ĝ of the orders 4
+> to k + 1 at the points of N₀⁺ be those of the development, which at order 4 are not the seed's.
+455,456c460,462
+<     stage they hold for an explicit background built from the seed and the data ([[cor:tl5-xt-data]]), and for any other
+<     background they are explicit inequalities on its departure from the data along N₁ ([[thm:tl5-xt]]). By
+---
+>     stage with u* < −1 they hold for an explicit background built from the seed and the data ([[cor:tl5-xt-data]]), and
+>     for a background with the seed's values and first derivatives on N₀⁺ they follow from explicit inequalities on its
+>     departure from the data along N₁ ([[thm:tl5-xt]]). By
+465c471
+<     they hold at the first stage.
+---
+>     they hold at the first stage when u* < −1, for an explicit background.

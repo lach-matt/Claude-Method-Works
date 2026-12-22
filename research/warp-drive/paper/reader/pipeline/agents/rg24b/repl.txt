@@ -1,0 +1,24 @@
+*Commutants near o.* A *cut-off* below is a smooth function χ of one variable with values in [0, 1], equal to 1 on a
+closed interval J, positive on a larger open interval I and 0 outside I, non-decreasing to the left of J and
+non-increasing to its right, such that (χχ′)^(1/2) is smooth to the left of J and (−χχ′)^(1/2) to its right; "supported
+in I" means this I. Such cut-offs exist: with
+φ(x) := e^(−1/x) for x > 0 and φ(x) := 0 for x ≤ 0, the function χ(x) := φ(β − x)/(φ(β − x) + φ(x − α)), α < β, is
+equal to 1 on (−∞, α], positive on (−∞, β) and 0 on [β, ∞), and near α and near β the function −χχ′ is the square of
+(for s_1 < −s + 2, β_1 < −β + 2 and ℓ_1 < −ℓ − 1 with ℓ_1 > −½ − h⁻¹(1 − e)(1 − v) near R_out, in the strong sense,
+the adjoint being taken for the L² pairing of these spaces; [Hin26a, (B.28)]) hold uniformly for σ in e^(i[0,π−δ]) near
+1 and in e^(i[δ,π]) near −1, for fixed orders admissible on that set ([[def:iv6-0-2]]).
+part in (−2, 100], and β − 2 ∈ (−2, C_0] is not the real part of a root. This gives, for every M and ω in the domain,
+([Hin26a, (B.19)–(B.20)]), which implies [[eq:iv6-1-2]], in the strong sense by that of the pieces ([[rem:i-a-7-3]]).
+The adjoint chain of the same proof (the estimates (2) of
+a = w⁻¹χ_cf(𝔛ρ_cf)χ_0(𝔛|ζ|)χ₁(t/r), w := ρ_sf^(α_sf+1)ρ_cf^(α_cf−1), with 𝔛 := δ_r⁻¹, χ_cf a cut-off equal to 1 on
+[0, 5/2] and supported in [0, 4), and χ₁ := χ_(τ,0) of [[sec:iv5-1]] at T, δ_r being fixed below so small that 𝔛 is
+large. By
+(a) The forward cone estimate holds on {ρ_cf < 4δ_r} ∩ {τ ≥ T/40} and the backward one on
+{ρ_cf < 4δ_r} ∩ {τ ≥ (2.75/10)T}, globally in t, with a priori sets in
+the dilations), that (6) holds on 𝗌𝖿 ∩ {s ∈ [δ_r, v(1 − δ_sf)]}, and that 𝔛 = δ_r⁻¹ is as large as the cone-face symbols
+need. Then:
+*Proof.* (1) Replace P_h by 𝓛_h. Let χ_sf be a cut-off equal to 1 on [0, 5/4] and supported in [0, 2), and χ_K a
+for 𝔛 ≥ max(6(|α_sf| + 1) max(1, 5Γ/3), (4/3)λ_*). There
+𝔛 ≥ r_♯⁻¹ max(6(3|α_K| + 1) max(1, 2Γ), (4/3)λ_*). There w²r⁻⁴ and w² lie between positive multiples of ρ_K^(−2α_K), so
+future, resp. past, lightlike covectors, dτ being past timelike on supp χ′_(τ,1).
+let f_1, …, f_k ∈ C^∞(N) be such that at each point at most two of them vanish, and those that vanish there have

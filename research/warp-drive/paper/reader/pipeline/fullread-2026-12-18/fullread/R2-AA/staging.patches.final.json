@@ -1,0 +1,32 @@
+[
+ {
+  "id": "RR53-m1",
+  "file": "chapters/85-equality-edge.md",
+  "old": "of size env^(N−1)(λ + 1/κ_(N−2))(1 + O(ϵ′)) against |T + i|⁻¹ env^(N−1) for the bracket, and |T + i|/κ_(N−2) ≤ 2/κ +\n4λ, so it is O(λ + 1/κ) relative for every T; the commutator with c_N′ is O(λ) relative; and the corrections of the\nsolve are relative by construction.",
+  "new": "of size env^(N−1)(λ/|T + i| + 1/κ_(N−2))(1 + O(ϵ′)), as |κ_(N−1) + i/λ| = |T + i|/λ, against |T + i|⁻¹ env^(N−1) for\nthe bracket, and |T + i|/κ_(N−2) ≤ 2/κ + 4λ, so it is O(λ + 1/κ) relative for every T; the commutator with c_N′ is\nO(λ) relative; and the corrections of the solve are relative by construction."
+ },
+ {
+  "id": "RR53-n1",
+  "file": "chapters/85-equality-edge.md",
+  "old": "made; and ê the rest, every term of which is O((1/κ + λ)|B_s|) with |∂_v^k ê| ≤ C κ^k (1/κ + λ)|B_s|, k ≤ 2, by the\nproofs of [[lem:edge-constraint]] and [[prop:edge-horizon-value]] (the lower families of F_ρ, the corrections of the\nsolve, the commutators with c_N, p and r^(−7/2), the remainder of [[lem:edge-ingoing]] and its forcing term's part).",
+  "new": "made; and ê the rest (here and in [[lem:edge-rho-star]], not the ê of [[eq:edge-sigma]]), every term of which is\nO((1/κ + λ)|B_s|) with |∂_v^k ê| ≤ C κ^k (1/κ + λ)|B_s|, k ≤ 2, by the proofs of [[lem:edge-constraint]] and\n[[prop:edge-horizon-value]] (the lower families of F_ρ, the corrections of the solve, the commutators with c_N, p and\nr^(−7/2), the remainder of [[lem:edge-ingoing]] and its forcing term's part)."
+ },
+ {
+  "id": "RR53-r2-1",
+  "file": "chapters/85-equality-edge.md",
+  "old": "amplitude as s on the amplitude. The solution from zero at r = a with this oscillating forcing term is a = −(p s)⁻¹ F_ρ\nplus terms of relative order 1/|s̃| (from Δ_p a, b′·∂_S a, c a and e·(ϖ, q), the last through the J-equations, where ϖ is\nof order (F_J,r + 2r⁻² ∂_ϑ q)/(6 s̃)); the remainder after two terms of this expansion has a forcing term of relative\norder |s̃|⁻², and [[lem:linear-evolution]] on [a, r] makes it O(x^(1/2)/|s̃|) relative. The smooth coefficients p⁻¹",
+  "new": "amplitude as s on the amplitude. The solution from zero at the inner sphere with this oscillating forcing term is\na = −(p s)⁻¹ F_ρ plus terms of relative order 1/|s̃| (from Δ_p a, b′·∂_S a, c a and e·(ϖ, q), the last through the\nJ-equations, where ϖ is of order (F_J,r + 2r⁻² ∂_ϑ q)/(6 s̃)); the remainder after two terms of this expansion has a\nforcing term of relative order |s̃|⁻², and [[lem:linear-evolution]], outward from that sphere, makes it O(x^(1/2)/|s̃|)\nrelative. The smooth coefficients p⁻¹"
+ },
+ {
+  "id": "RR53-x1",
+  "file": "chapters/85-equality-edge.md",
+  "old": "H²(S³) ⊂ L^∞ ([[thm:std-bh-embedding]], as in",
+  "new": "H²(S³) ⊂ L^∞ ([[thm:std-bh-manifold]], as in"
+ },
+ {
+  "id": "RR53-r2-2",
+  "file": "chapters/85-equality-edge.md",
+  "old": "−6544, −82950 and −877515",
+  "new": "−6544, −82949 and −877515"
+ }
+]

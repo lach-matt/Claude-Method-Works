@@ -1,0 +1,20 @@
+[
+ {
+  "id": "RR35-m1",
+  "file": "63-own-data.md",
+  "old": "[[eq:own-pointwise]] (the g_T satisfy it with constants independent of T, and its derivatives have order at most\nk1 − 2 ≤ k_J − 3), and has E_σ[Γ^α h_R^(J)] ≤ C ϑ(σ) → 0 as σ → −∞ for |α| ≤ k1. G-invariance passes to the limit.",
+  "new": "[[eq:own-pointwise]] (the g_T satisfy it with constants independent of T; its derivatives have order at most\nk1 − 2 ≤ k_J − 2; those of order at most k_J − 3 converge, and those of order k_J − 2, which occur only when\nk_J = k1, satisfy it almost everywhere, as bounds uniform in T on the local Lipschitz constants of the derivatives of\norder k_J − 3; the parts with |β| = 0, all that [[lem:own-two-continuations]] uses of g, hold everywhere), and has\nE_σ[Γ^α h_R^(J)] ≤ C ϑ(σ) → 0 as σ → −∞ for |α| ≤ k1. G-invariance passes to the limit."
+ },
+ {
+  "id": "RR35-n1",
+  "file": "63-own-data.md",
+  "old": "B_(J+1) = 2 + max(B_J + 1, J − 2) = B_J + 3, and B_J = 3J − 9. The coefficient S_q of r^(−q) involves the G_k, k ≤ J,\nonly; by the same count its λ-order is at most J − 3, and the integral over v costs nothing: G_(J+1) has λ-order\n(J + 1) − 4. ∎",
+  "new": "B_(J+1) = 2 + max(B_J + 1, J − 2): B_4 = 2 + max(0, 1) = 3, and for J ≥ 4, if B_J = 3J − 9, then B_J + 1 ≥ J − 2\nand B_(J+1) = B_J + 3; so B_J = 3J − 9 for J ≥ 4. The coefficient S_q of r^(−q) involves the G_k, k ≤ J, only; by\nthe same count its λ-order is at most J − 3, and the integral over v costs nothing: G_(J+1) has λ-order (J + 1) − 4. ∎"
+ },
+ {
+  "id": "RR35-n2",
+  "file": "63-own-data.md",
+  "old": "sin⁴(π(v − ½)/3), which is C³ but not C^∞ at its ends, |ê(ω)| ω⁵ stays between 17 and 61 for ω = 10, …, 320, so a_1 is of\norder λ⁶ there rather than O(λ^∞). No proof uses these values.",
+  "new": "sin⁴(π(v − ½)/3), which is C³ but not C^∞ at its ends, |ê(ω)| ω⁵ lies between 17 and 61 at ω = 10, 20, 40, …, 320, so\na_1 is of order λ⁶ there rather than O(λ^∞). No proof uses these values."
+ }
+]

@@ -1,0 +1,3 @@
+det(nu - Sbar) = -nu**5*(gamma_U - nu)**3*(2*gamma_U - nu)*(e_U*gamma_U - gamma_U + nu)*(gamma_C*v_C - gamma_C + nu)**3*(2*gamma_C*v_C - 2*gamma_C + nu)*(e_C*gamma_C*v_C - e_C*gamma_C - gamma_C*v_C + gamma_C - nu)
+spectrum of eq. iii-f-3-1 confirmed
+exit 0

@@ -1,0 +1,2319 @@
+                                            ELLIPTIC PARAMETRICES IN THE 0-CALCULUS OF MAZZEO AND
+                                                                   MELROSE
+
+                                                                                       PETER HINTZ
+arXiv:2112.08130v1 [math.AP] 15 Dec 2021
+
+
+
+
+                                                   Abstract. The purpose of this note is to spell out the details of the construction of
+                                                   parametrices for fully elliptic uniformly degenerate pseudodifferential operators on mani-
+                                                   folds X with boundary. Following the original work by Mazzeo–Melrose on the 0-calculus,
+                                                   the parametrices are shown to have (polyhomogeneous) conormal Schwartz kernels on the
+                                                   0-double space, a resolution of X 2 . The extended 0-double space introduced by Lauter
+                                                   plays a useful role in the construction.
+
+
+
+
+                                                                                    1. Introduction
+
+                                              In this note, we present complete details for the construction of elliptic parametrices in the
+                                           0-calculus. The reader is assumed to have some basic familiarity with blow-up constructions
+                                           and polyhomogeneous conormal distributions; we refer the reader to [Mel92, Gri01, Mel96],
+                                           [Maz91, §2A], and further references throughout the paper for the relevant background.
+                                              Let n ≥ 1, and let X be a smooth n-dimensional manifold with boundary ∂X 6= ∅.
+                                           Following Mazzeo–Melrose [MM87], the Lie algebra of uniformly degenerate vector fields
+                                           (or 0-vector fields) is defined as
+                                                                         V0 (X) := {V ∈ V(X) : V = 0 at ∂X}.
+                                           In local coordinates x ≥ 0 and y ∈ Rn−1 near a point in ∂X, 0-vector fields are linear
+                                           combinations of x∂x and x∂yj (j = 1, . . . , n − 1) with smooth coefficients. For m ∈ N,
+                                           the space Diff m
+                                                          0 (X) of uniformly degenerate differential operators consists of all m-th order
+                                           operators which are locally finite sums of up to m-fold compositions of 0-vector fields.
+                                              The spectral family ∆Hn − λ, λ ∈ C, of the Laplace operator on the Poincaré disc
+                                           model of hyperbolic n-space Hn is an example of an elliptic element of Diff 20 (X) where X
+                                           is the closed unit ball (the conformal compactification of the Poincaré disc). Indeed, in
+                                           suitable local coordinates x ≥ 0, y ∈ Rn−1 corresponding to thePupper half plane model of
+                                                                                                              n−1
+                                           hyperbolic space, one has ∆Hn − λ = (xDx )2 + i(n − 1)xDx + j=1        (xDyj )2 − λ. Writing
+                                           λ = ζ(n − 1 − ζ), Mazzeo–Melrose [MM87] study the meromorphic continuation of the
+                                           resolvent (∆g −ζ(n−1−ζ))−1 in ζ from Re ζ  1 for asymptotically hyperbolic metrics g on
+                                           compact manifolds X with boundary; these are suitable variable coefficient generalizations
+                                           of the exact hyperbolic metric. The core of [MM87] is the development of a calculus of
+                                           0-pseudodifferential operators in which rather precise approximate parametrices (or exact
+                                           inverses if they exist) of the spectral family can be constructed.
+
+                                              Date: December 16, 2021.
+                                              2010 Mathematics Subject Classification. Primary 35J75, Secondary 35A17, 35C20.
+                                              Key words and phrases. uniformly degenerate operators, 0-calculus, elliptic parametrices, polyhomoge-
+                                           neous expansions.
+                                                                                               1
+2                                         PETER HINTZ
+
+
+   The spectral family of asymptotically hyperbolic Laplacians features prominently in re-
+cent works on the asymptotic behavior of solutions of the wave equation on spacetimes
+equipped with suitable asymptotically Minkowskian metrics, such as the Lorentzian scat-
+tering metrics of [BVW15, BVW18]. Roughly speaking, when foliating the cone t > r in an
+asymptotically Minkowski spacetime by the hyperboloidal level sets of s = (t2 − r2 )1/2 , the
+wave operator is, approximately, conformally related to the wave operator on the hyper-
+bolic space obtained by restricting a rescaling of the spacetime metric to s = s0 and letting
+s0 % ∞. On exact (n + 1)-dimensional Minkowski space, the wave operator is indeed equal
+to s−2 (−(sDs )2 + i(n − 1)sDs + ∆Hn ). Upon passing to the Mellin transform in s, the
+properties of the spectral family (in particular the location of its resonances) determine the
+asymptotic behavior of waves in the forward light cone. In the works [BVW15, BVW18],
+a direct analysis of the asymptotically hyperbolic resolvent can be avoided since the space-
+times of interest have a global approximate dilation-invariance in (t, r), including near the
+light cone t = r. On the other hand, on asymptotically flat spacetimes that arise in the con-
+text of Einstein’s vacuum equations in general relativity, dilation-invariance fails near the
+light cone, and a direct analysis of a hyperbolic resolvent becomes necessary when studying
+wave asymptotics in t > r. In [HV20], following [Vas13, Vas14], this was accomplished,
+in the context of a carefully designed (near the light cone) wave equation on symmetric
+2-tensors, via an extension across the conformal boundary; see [Zwo16], [DZ19, §5], and
+[Zwo17, §3] for detailed accounts of this procedure, and for some historical context of scat-
+tering theory on (asymptotically) hyperbolic manifolds. The present note arose out of the
+desire to relax the requirements on the wave equation near the light cone, in which case an
+extension across the boundary can no longer be performed; this is used in ongoing work on
+the analysis of the Einstein equation on asymptotically flat spacetimes, including Kerr and
+Schwarzschild spacetimes.
+   Here, we will revisit the construction of parametrices for arbitrary fully elliptic 0-pseudo-
+differential operators; these notions will be defined below. A construction of parametri-
+ces for edge differential operators—which generalize 0-differential operators—was given by
+Mazzeo [Maz91]. As we will discuss below, Albin [Alb08] described the 0-pseudodifferential
+case in some detail, and Lauter [Lau03] constructed rough parametrices in this general-
+ity as well. The detailed construction of a parametrix with a polyhomogeneous conormal
+Schwartz kernel in the present note requires a number of technical ingredients which appear
+here for the first time.
+    We now return to the general setup. The space V0 (X) is equal to the space C ∞ (X; 0 T X)
+of smooth sections of the 0-tangent bundle 0 T X → X; in local coordinates x ≥ 0, y ∈ Rn−1
+as above, a local frame for 0 T X is given by the vector fields x∂x , x∂yj (j = 1, . . . , n − 1).
+Denote by 0 Ωα X → X the corresponding bundle of α-densities, with local frame given by
+      dy α     dx dy 1 ···dy n−1 α
+| dx
+   x xn−1 | = | x     xn−1
+                                | .
+  With diag∂X = {(p, p) : p ∈ ∂X} ⊂ X denoting the boundary diagonal, the 0-double
+space is defined as the real blow-up
+
+                                      X02 := [X 2 ; diag∂X ].
+
+The boundary hypersurfaces of X02 are denoted lb (the lift of ∂X × X), rb (the lift of
+X × ∂X) and ff (the front face). The lift of the diagonal diagX ⊂ X to X02 is the 0-diagonal
+
+                                diag0 := diagX \ diag∂X ⊂ X02 ;
+                                ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                         3
+
+
+it is a p-submanifold, i.e. given in suitable local coordinates on X02 by the vanishing of a
+subset of the coordinates. See Figure 1.1.
+
+
+                                                                          diag0
+                                                    lb
+
+                           x0                                                 y
+
+                                                     ff
+                                                                     rb
+
+                                                     x
+
+           Figure 1.1. The 0-double space X02 in a local coordinate chart x, y, x0 , y 0
+           with y 0 fixed and suppressed, see also the notation in §2.2. The boundary
+           diagonal which was blown up here is (x, y, x0 , y 0 ) = (0, y 0 , 0, y 0 ).
+
+   Schwartz kernels of 0-vector fields, or more generally of elements of Diff m 0 (X), lift to
+distributional right densities on X02 which are conormal to diag0 smoothly (up to a weight
+factor) down to ff 0 ; in fact, they are sums of differentiated δ-distributions supported at
+diag0 . Conversely, any such distribution is the Schwartz kernel of a 0-differential operator,
+as follows from the fact that the lift of V0 (X) to the left factor of X 2 and then to X02 is
+transversal to diag0 , see [MM87, (4.15)]. This fact also implies that one can identify
+                                                   N ∗ diag0 ∼
+                                                             = 0 T ∗ X.                                     (1.1)
+Definition 1.1 (0-pseudodifferential operators). Define the kernel density bundle
+                                                           1              1
+                                                                    ∗ 0 2
+                                            KD0 := πL∗ (0 Ω 2 X) ⊗ πR ( Ω X),                               (1.2)
+where πL and πR : X02 → X are the lifts of the left and right projections (p, q) 7→ p and
+(p, q) 7→ q. Then the space of 0-pseudodifferential operators (acting on 0- 21 -densities, i.e.
+uniformly degenerate 21 -densities, on X) is defined on the level of Schwartz kernels as
+                                 1
+                    Ψm    0 2            m  2
+                     0 (X, Ω X) := {κ ∈ I (X0 , diag0 , KD0 ) : κ ≡ 0 at lb ∪ rb}.
+
+Here, ‘≡ 0’ means vanishing in Taylor series, and I m is the space of conormal distributions
+of order m.
+
+     In view of (1.1), the principal symbol map for 0-ps.d.o.s fits into the short exact sequence1
+                                        1                      1   0 σm
+                                                                m−1 0 ∗
+                 0 → Ψm−1
+                      0   (X, 0 Ω 2 X) ,→ Ψm    0 2         m
+                                           0 (X, Ω X) −−→ (S /S    )( T X) → 0.
+
+    1The principal symbol is valued in the bundle Ω              ∗                                        ∗
+                                                         fiber (N diag0 ) ⊗ (KD0 )|diag0 , where Ωfiber (N diag0 )
+is the bundle of translation-invariant densities along each fiber of N ∗ diag0 . In view of (1.1), we have a
+natural isomorphism Ωfiber (N ∗ diag0 ) ∼
+                                        = Ωfiber (0 T ∗ X). Since 0 T X ∼ = N diag0 , we can moreover identify
+                  1         1                                                                       1
+            ∼  0 2
+(KD0 )|diag = Ω (X) ⊗ Ω     2
+                                ( T X). Altogether then, the principal symbol is valued in Ω 2 (0 T ∗ X) ⊗
+                                 0
+             0                  fiber                                                              fiber
+0    1
+    Ω 2 (X), which has a canonical nonvanishing section given by the symplectic form.
+4                                                        PETER HINTZ
+
+                                             1
+    An operator P ∈ Ψm          0 2
+                          0 (X, Ω X) is elliptic (in the symbolic sense) if its principal symbol
+0 σ m (P ) is elliptic. In order for P to be Fredholm on weighted function spaces, a further
+
+assumption on its behavior at ∂X is needed; we proceed to introduce the relevant objects
+in the case that P ∈ Diff m         0 1
+                              0 (X, Ω 2 X) is a differential operator. In local coordinates, and
+                                1                                dy 12
+fixing a trivialization of 0 Ω 2 X (e.g. using the section | dx
+                                                              x xn−1 | ), we can write P as
+                                      X
+                                P =         ajβ (x, y)(xDx )j (xDy )β .                     (1.3)
+                                                 j+|β|≤m
+
+(Its principal symbol is j+|β|=m ajβ (x, y)ξ j η β , where (ξ, η) ∈ 0 T(x,y) ∗
+                                   P
+                                                                                X.) Freezing the co-
+efficients of P at (0, y0 ) ∈ ∂X and exploiting the translation-invariance in y of the resulting
+operator by passing to the Fourier transform in y gives the transformed normal operator
+                                            X
+                           N (P, y0 , η̃) =     ajβ (0, y0 )(x̃Dx̃ )j (x̃η̃)β .                (1.4)
+                                                      j+|β|≤m
+
+We use x̃ here instead of x as we consider N (P, y0 , η̃) as acting on a model space [0, ∞)x̃ .
+The scaling invariance (x̃, η̃) 7→ (λx̃, η̃/λ) for λ > 0 of the operator (1.4) can be further
+exploited by passing to the reduced normal operator
+                              X                                                   η̃
+            N̂ (P, y0 , η̂) =      ajβ (0, y0 )(tDt )j (tη̂)β , t = x̃|η̃|, η̂ =      .  (1.5)
+                                                                                 |η̃|
+                                     j+|β|≤m
+
+On the compactified positive half line [0, ∞]t (i.e. using T = t−1 as a defining function
+of ∞), this is a weighted b-scattering differential operator, i.e. near t = 0 based on the
+b-vector field t∂t [Mel93] and near T = 0 on the scattering vector field T 2 ∂T = −∂t [Mel94]
+with an overall weight of tm = T −m . We record this as
+                                                                   m,(0,m)
+                                           N̂ (P, y0 , η̂) ∈ Diff b,sc       ([0, ∞]),                              (1.6)
+with smooth dependence on (y0 , η̂) ∈ Rn−1 × Sn−2 (which can be identified with S ∗ ∂X,
+if desired, upon fixing a collar neighborhood of ∂X and choosing a Riemannian metric on
+X). The operator (1.6) is elliptic, including in the sense of decay at T = 0.2 Any tempered
+element in its nullspace is thus automatically smooth in (0, ∞) and Schwartz as t → ∞.
+  Near t = 0 on the other hand, the behavior of tempered elements of the kernel of the
+Fuchsian operator N̂ (P, y0 , η̂) is controlled by its indicial operator (or b-normal operator)
+                                              X
+                                 I(P, y0 ) :=     aj0 (0, y0 )(tDt )j
+                                                            j≤m
+
+and, via the Mellin transform in t, by the indicial family
+                                         X
+                         I(P, y0 , σ) :=   aj0 (0, y0 )σ j ,                         σ ∈ C.
+                                                        j≤m
+
+    2In T < 1, one has
+                                  X
+         T m N̂ (P, y0 , η̂) ≡             ajβ (0, y0 )η̂ β Dtj mod T −m+1 Diff m−1
+                                                                                sc  ([0, 1)T )   (Dt = −T 2 DT ),
+                                 j+|β|=m
+
+which due to the (symbolic) ellipticity of P shows that N̂ (P, y0 , η̂) is indeed fully elliptic as a weighted
+scattering differential operator.
+                           ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                        5
+
+
+(Note that the leading order coefficient am0 (0, y0 ) is nonzero.) As reflected in the notation,
+I(P, y0 ) and I(P, y0 , σ) do not depend on η̂. At each y0 ∈ ∂X, we define the boundary
+spectrum by
+  Specb (P, y0 ) := {(z, k) ∈ C × N0 : I(P, y0 , σ)−1 has a pole at σ = −iz of order ≥ k + 1}.
+                                                                                          (1.7)
+Elements in the nullspace of N̂ (P, y0 , η̂) have asymptotic expansions at t = 0 involving
+terms3 tz (log t)k for (z, k) ∈ Specb (P, y0 ) (as well as further terms with z increased by
+integers, and possibly larger k arising from integer coincidences, i.e. from the existence of
+(z1 , 0) and (z2 , 0) ∈ Specb (P, y0 ) with z2 − z1 ∈ Z \ {0}).
+   In §2, we will discuss the definitions of the (reduced) normal operator and indicial opera-
+tor/family and boundary spectrum for pseudodifferential operators P ∈ Ψm                     0 21
+                                                                                       0 (X, Ω X). In
+                                                  m,(0,m)              1
+particular, in this generality N̂ (P, y0 , η̂) ∈ Ψb,sc    ([0, ∞], b Ω 2 [0, ∞]) is an elliptic weighted
+b-scattering-pseudodifferential operator.
+Definition 1.2 (Invertibility of the reduced normal operator). Let α ∈ R, and let P ∈
+Ψm      0 12
+  0 (X, Ω X) be an operator with elliptic principal symbol. We say that N̂ (P, y0 , η̂) is
+invertible at the weight α if the following three conditions hold:
+    (1) α 6= Re z for all (z, k) ∈ Specb (P, y0 ).
+    (2) If u ∈ tα L2 ([0, ∞], | dtt |) solves N̂ (P, y0 , η̂)u = 0, then u = 0.
+    (3) If v ∈ t−α L2 ([0, ∞], | dtt |) solves N̂ (P, y0 , η̂)∗ v = 0, then v = 0. Here, the adjoint is
+        defined with respect to the volume density | dtt |, or more generally with respect to
+        any polynomially weighted (at infinity) b-volume density a(t)(1 + t)−w | dtt | where
+        0 < a ∈ C ∞ ([0, ∞]), w ∈ R.
+If N̂ (P, y0 , η̂) is invertible at the weight α for all y0 , η̂, then we say that P is fully elliptic
+at the weight α.
+Remark 1.3 (Invertibility as an operator between Sobolev spaces). The invertibility at the
+weight α can be phrased slightly more naturally as the invertibility of N̂ (P, y0 , η̂) acting
+between suitable weighted b-scattering-Sobolev spaces,
+                                      t α                          dt 
+                    s,α,r                                                     s−m,α,r−m
+ N̂ (P, y0 , η̂) : Hb,sc  ([0, ∞]) =        (t + 1)−r Hb,sc
+                                                       s
+                                                              [0, ∞];      → Hb,sc      ([0, ∞]),
+                                      t+1                              t
+for any s, r ∈ R. (By ellipticity, the invertibility is independent of the choice of s, r.) See
+(the proof of) Proposition 3.1.
+
+   In order to state the main result, we need to introduce the large 0-calculus. Recall
+first that an index set is a subset E ⊂ C × N0 with the property that (z, k) ∈ E implies
+(z + 1, k) ∈ E and (when k ≥ 1) (z, k − 1) ∈ E, and so that moreover for any C the set
+{(z, k) ∈ E : Re z < C} is finite.4 Recall moreover that spaces of polyhomogeneous conormal
+                                                                (E1 ,...,Ek )
+distributions are local, and it suffices to define the space Aphg             ([0, ∞)kx ×Rn−k
+                                                                                          y   ) for index
+sets E1 , . . . , Ek ∈ C × N0 . This space can be defined by induction over k [Mel96, §4.13], and
+consists of distributions which at x1 = 0 are asymptotic sums of terms xz1 (log x1 )k az,k (x0 , y),
+  3The introduction of the factor i in (1.7) eliminates a factor of i here.
+  4Other conventions, with factors of ±i in the first component, are also frequently used in the literature.
+Our present convention is chosen to match (1.7).
+6                                                   PETER HINTZ
+
+                                                                                      (E ,...,Ek )
+(z, k) ∈ E1 , x0 = (x2 , . . . , xn ), where the az,k themselves lie in Aphg
+                                                                           2
+                                                                                                     ([0, ∞)k−1    n−k );
+                                                                                                            x0 × R y
+similarly at all other boundary hypersurfaces xj = 0.
+Definition 1.4 (Full 0-calculus). For a collection E = (Elb , Eff , Erb ) of index sets Elb , Eff ,
+Erb ⊂ C × N0 , we define the space of residual operators
+                                     Ψ0−∞,E (X) := AEphg (X02 , KD0 ),
+with the index set EH associated with the boundary hypersurface H ⊂ X02 . More generally
+for m ∈ R ∪ {−∞}, put
+                                 Ψm,E       E    m  2
+                                  0 (X) := Aphg I (X0 , diag0 , KD0 ),
+
+i.e. where the conormal distribution to diag0 has coefficients which are polyhomogeneous
+down to ff with index set Eff . For E 0 = (E0 , E1 ), we moreover define the space of fully
+residual operators
+                                    0           0
+                              Ψ−∞,E (X) := AEphg (X 2 , KD0 ),
+with the index set E0 , resp. E1 associated with the boundary hypersurface ∂X × X, resp.
+X × ∂X of X × X.
+
+    Recall also that the sum and extended union of two index sets E, F are defined as
+                  E + F := {(z1 + z2 , k1 + k2 ) : (z1 , k1 ) ∈ E, (z2 , k2 ) ∈ F},
+                     E ∪ F := E ∪ F ∪ {(z, k1 + k2 + 1) : (z, k1 ) ∈ E, (z, k2 ) ∈ F}.
+We moreover set E + j = E + {(j 0 , 0) : j 0 ∈ N0 , j 0 ≥ j}. With this setup, our main result is:
+                                                                                                            1
+Theorem 1.5 (Parametrices of fully elliptic 0-ps.d.o.s). Let P ∈ Ψm         0 2
+                                                                      0 (X, Ω X) be fully
+elliptic at the weight α, and assume that Specb (P, y0 ) is independent of y0 ∈ ∂X; put
+Specb (P ) := Specb (P, y0 ). Denote by E± ⊂ C × N0 the smallest index sets5 with
+                            E+ ⊃ {(z, k) : (z, k) ∈ Specb (P ), Re z > α},
+                                                                                                                    (1.8)
+                            E− ⊃ {(−z, k) : (z, k) ∈ Specb (P ), Re z < α}.
+
+(Thus, Re E+ > α, i.e. Re z > α for all (z, k) ∈ E+ , and Re E− > −α.) Set Ec     ± (0) := E± and
+                                                                      S∞ c
+E± (j) := E± ∪ (E± (j − 1) + 1) for j = 1, 2, 3, . . ., and let E± := j=0 E± (j). Define similarly
+ c              c                                               c
+
+Ec[ := Ec ∪ (Ec + 1) ∪ · · · , and put E ] := Ec[ ∪ (Ec + 1), Ec   ±
+                                                                     := N ∪ (Ec + Ec[ + (n − 1)).
+                                       c
+    ±     ±      ±                              ±        ±      ±           ff            0          ∓     ±
+Then there exist parametrices
+                                                                 − c  ]
+                                            1           −∞,(Ec
+                                                             + ,Eff ,E− +(n−1))
+                                                                c                              1
+                       Q ∈ Ψ−m   0 2
+                            0 (X, Ω X) + Ψ0                                          (X, 0 Ω 2 X),
+                                                             ] c
+                                                        −∞,(E+ ,Eff+ ,Ec
+                                                                       − +(n−1))
+                                            1
+                                                            c                                  1
+                      Q0 ∈ Ψ−m   0 2
+                            0 (X, Ω X) + Ψ0                                          (X, 0 Ω 2 X),
+so that
+                                                                  [                        1
+                                                    R ∈ Ψ−∞,(∅,E− +(n−1)) (X, 0 Ω 2 X),
+                                                                  c
+                         P Q = I − R,
+                                                                [                1
+                         Q0 P = I − R 0 ,       R0 ∈ Ψ−∞,(E+ ,∅) (X, 0 Ω 2 X).
+                                                                c
+
+
+    5The existence of these index sets is proved in Corollary 2.16.
+                        ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                              7
+
+
+   For compact X, this implies that P is Fredholm as a map between weighted 0-Sobolev
+                      1                       1
+spaces ρα H0s (X, 0 Ω 2 X) → ρα H0s−m (X, 0 Ω 2 X) (with ρ ∈ C ∞ (X) a boundary defining func-
+tion). Its generalized inverse moreover has the same structure as the parametrices in The-
+orem 1.5 with slightly different index sets at lb and rb; see Remark 3.2 and Corollary 3.3.
+The index sets of Q, resp. Q0 at ff and rb, resp. lb are likely much bigger than needed in
+order for the error terms R, R0 to be fully residual with trivial index set at one of the two
+boundaries of X 2 ; we do not aim to optimize them here.
+   When P is an element of the spectral family of the Laplacian on an asymptotically
+hyperbolic manifold, with spectral parameter lying in the resolvent set, Theorem 1.5 gives
+the same information on the resolvent kernel as [MM87] (except with less precise index sets).
+Note however that the meromorphic continuation of the resolvent in the spectral parameter
+(away from an exceptional set [Gui05]) proved in [MM87] goes far beyond Theorem 1.5, since
+the parametrix construction for individual 0-operators provided by Theorem 1.5 cannot
+distinguish between the cases that the spectral parameter lies in the resolvent set or in the
+continuation region.
+   Albin’s lecture notes [Alb08] give a rather detailed account of the proof of Theorem 1.5;
+we largely follow the arguments of [Alb08, §5.5] and supplement them with the necessary
+auxiliary technical results. The first step of the parametrix construction is purely symbolic,
+i.e. uses the invertibility of the principal symbol of P . The next step is the inversion of
+the reduced normal operator; showing that the inverse is itself in the range of the reduced
+normal operator is a subtle task due to the absence of a simple description of the range of
+the reduced normal operator map in general. See Proposition 3.1. The main work in this
+step is the construction of left and right parametrices of the reduced normal operator; the
+nontrivial part is the full parametrix construction in the b-calculus [Mel93] while remaining
+in the range of the reduced normal operator map. Given the normal operator inverse, the
+construction of a full right 0-parametrix follows a standard procedure (solving away the
+remaining error to infinite order at lb using indicial operator arguments, and then using an
+asymptotic Neumann series to solve away the remaining error at ff to infinite order).
+   When the boundary spectrum Specb (P, y0 ) does depend on y0 , Schwartz kernels of sim-
+ilarly precise parametrices are no longer polyhomogeneous, but one can still prove their
+conormality (with rather sharp bounds) on X02 under a mild gap condition on the bound-
+ary spectra; see Theorem 3.4. In this generality, Lauter [Lau03] constructs a parametrix on
+the extended 0-double space which is sufficiently precise to deduce Fredholm properties of
+P . (In the notation of Theorem 1.5, Lauter’s error terms RL and RR are residual operators
+which vanish to some small positive order at the hypersurfaces ff 0 ∪ ff b of the extended
+0-double space, cf. Figure 2.1.)
+Remark 1.6 (Bundles). We shall only consider operators acting between 21 -densities. The
+analysis of operators acting between sections on bundles requires purely notational changes.
+Remark 1.7 (Generalizations). A detailed parametrix construction for fully elliptic pseu-
+dodifferential operators in Mazzeo’s edge calculus [Maz91] can be given in much the same
+way as in the present note. In particular, the reduced normal operator is still a b-scattering
+operator, just not on [0, ∞] but rather on the product of [0, ∞] with the typical fiber of the
+boundary fibration.
+Acknowledgments. I gratefully acknowledge support from the U.S. National Science
+Foundation under Grant No. DMS-1955416 and from a Sloan Research Fellowship.
+8                                                      PETER HINTZ
+
+
+                                     2. The (extended) 0-calculus
+
+  The (large) 0-calculus was already introduced in Definitions 1.1 and 1.4. Following
+[Lau03], defining extended 0-calculus requires a further resolution of the 0-double space:
+Definition 2.1 (Extended 0-double space). The extended 0-double space6 X020 is defined
+as the iterated blow-up
+                                X020 := X 2 ; (∂X)2 ; diag∂X .
+                                                           
+
+Its boundary hypersurfaces are denoted lb0 (lift of ∂X × X), ff 0 (lift of diag∂X ), rb0 (lift of
+X × ∂X), and ff b (lift of (∂X)2 ).
+
+    See Figure 2.1.
+
+
+
+                                                      lb0
+
+                           x0
+                                                                          ff b
+                                                            ff 0
+                                           ff b                                  rb0
+
+                                                                x
+
+                           Figure 2.1. The extended 0-double space X020 .
+
+   Since diag∂X ⊂ (∂X)2 , the order of the two blow-ups is immaterial in the sense that the
+identity map on (X ◦ )2 extends to a diffeomorphism
+                                                                    ∼
+                                                                    =
+                                                        → [X 2 ; diag∂X ; (∂X)2 ].
+                                [X 2 ; (∂X)2 ; diag∂X ] −
+Thus, X020 is the blow-up of X02 along the lift of (∂X)2 ; moreover, ff 0 is the blow-up of ff at
+the corner ff ∩ (lb ∪ rb).
+    Since X02 and X020 are naturally diffeomorphic near diag0 , we can equivalently define
+                           1
+                                                                     0           0
+             Ψm    0 2            m  2
+              0 (X, Ω X) := {κ ∈ I (X00 , diag0 , KD0 ) : κ ≡ 0 at lb ∪ ff b ∪ rb }.                                (2.1)
+Here, we abuse notation and write KD0 also for its lift to X020 . Spaces of residual operators
+lift according to
+                   −∞,(Elb ,Eff ,Erb )            1                 −∞,(Elb ,Eff ,Elb +Erb ,Erb )           1
+                 Ψ0                      (X, 0 Ω 2 X) ⊂ Ψ00                                         (X, 0 Ω 2 X),   (2.2)
+where the right hand side consist of polyhomogeneous Schwartz kernels with the stated
+index sets at lb0 , ff 0 , ff b , and rb0 (in this order). Conversely, we note the inclusion
+                      −∞,(Elb ,Eff ,∅,Erb )                 1            −∞,(Elb ,Eff ,Erb )            1
+                    Ψ00                       (X, 0 Ω 2 X) ⊂ Ψ0                                (X, 0 Ω 2 X).
+  We shall also consider less precise classes of residual operators whose Schwartz kernels
+are merely conormal at some of the boundary hypersurfaces. For a general manifold with
+    6This is denoted X 2
+                       0,e in [Lau03]; we use a slightly different notation here to avoid confusion with the
+notation for the edge double space in [Maz91].
+                                ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                                             9
+
+
+corners M and embedded boundary hypersurfaces H1 , . . ., HN with boundary defining
+functions ρH1 , . . ., ρHN , we denote by
+                              A(α1 ,...,αN ) (M )   (α1 , . . . , αN ∈ R)
+                                     αj
+the space of elements of ( N                 ∞
+                             Q
+                               j=1 ρHj )Lloc (M ) which remain in this space under application
+of any number of b-vector fields (smooth vector fields on M tangent to all Hj ). More
+generally, let H = {Hi : i ∈ I} ⊂ {H1 , . . . , HN } denote a subset of boundary hypersurfaces,
+where I ⊂ {1, . . . , N }. Consider weights β = (βi : i ∈ I) where βi ∈ R; then
+                                                              AβH (M )
+
+consists of those elements of ( i∈I ρβHii )L∞
+                               Q
+                                            loc (M ) which remain in this space upon application
+of any number of smooth vector fields on M which are tangent to all elements of H.
+  For weights αlb , αff , αrb ∈ R ∪ {∞}, we now let
+                m,(αlb ,αrb )             1                            1           −∞,(αlb ,αrb )                 1
+              Ψ0                (X, 0 Ω 2 X) := Ψm    0 2
+                                                 0 (X, Ω X) + Ψ0                                      (X, 0 Ω 2 X),
+where
+                                −∞,(αlb ,αrb )               1             (α ,α )
+                              Ψ0                  (X, 0 Ω 2 X) := A{lb,rb}
+                                                                     lb rb
+                                                                           (X02 , KD0 ),
+                          −∞,(αlb ,αff ,αrb )                1
+                        Ψ0                        (X, 0 Ω 2 X) := A(αlb ,αff ,αrb ) (X02 , KD0 ).
+The 0-calculus with bounds is then the space of all operators in
+         m,(αlb ,αff ,αrb )          1                             1             −∞,(αlb ,αrb )              1
+        Ψ0                    (X, 0 Ω 2 X) := Ψm    0 2
+                                               0 (X, Ω X) + Ψ0                                      (X, 0 Ω 2 X)
+                                                                                         −∞,(αlb ,αff ,αrb )              1
+                                                                                  + Ψ0                           (X, 0 Ω 2 X)
+for m, αlb , αff , αrb ∈ R. Very residual operators have Schwartz kernels in
+                                                             1
+                                Ψ−∞,(α0 ,α1 ) (X, 0 Ω 2 X) := A(α0 ,α1 ) (X 2 , KD0 ).
+
+2.1. Composition. For calculations with polyhomogeneous conormal distributions, it is
+convenient to work with b-densities. We have a natural isomorphism of weighted density
+bundles 0 ΩX ∼  = ρ−(n−1) b ΩX where ρ ∈ C ∞ (X) is a boundary defining function. If we
+denote by ρH a smooth defining function of a hypersurface H, then since b ΩX 2 lifts to X02
+as ρn−1
+    ff
+        b ΩX 2 , we have
+            0
+                              n−1   n−1         n−1                        n−1     n−1        n−1      n−1
+                    −     −     −                           1        −      −      −       −                          1
+             KD0 ∼
+                 = ρlb 2 ρrb 2 ρff 2                  b
+                                                          Ω 2 X02 ∼
+                                                                  = ρlb0 2 ρrb0 2 ρff 0 2 ρff b 2            b
+                                                                                                                 Ω 2 X020 .     (2.3)
+
+  In the 0-calculus, we need the full range of composition results.
+Proposition 2.2 (Composition of 0-ps.d.o.s). Let E = (Elb , Eff , Erb ) and F = (Flb , Fff , Frb )
+be two collections of index sets, and put G = (Glb , Gff , Grb ) where
+                          Glb = Elb ∪ (Eff + Flb ),                    Grb = (Erb + Fff ) ∪ Frb ,
+                                              Gff = (Eff + Fff ) ∪ (Elb + Frb ).
+Suppose that Re(Erb + Flb ) > n − 1. Then for m, m0 ∈ R ∪ {−∞}, we have
+                                      1               0                1                  0             1
+                    Ψm,E  0 2      m ,F
+                     0 (X, Ω X) ◦ Ψ0    (X, 0 Ω 2 X) ⊂ Ψm+m
+                                                        0
+                                                            ,G
+                                                               (X, 0 Ω 2 X).
+10                                                     PETER HINTZ
+
+
+Remark 2.3 (Properly supported Schwartz kernels). If X is noncompact, we shall consider
+compositions of two 0-ps.d.o.s only under the assumption (which we will not spell out
+henceforth) that the Schwartz kernel of at least one of them is properly supported in X02 .
+Note that any P ∈ Ψm        0 12
+                      0 (X, Ω X) is equal to the sum of a properly supported operator and
+an element of A∅phg (X 2 , KD0 ). Thus, for the purposes of parametrix constructions, we can
+restrict to the subclass of operators with properly supported Schwartz kernels.
+
+Proof of Proposition 2.2. We sketch the proof using the machinery of triple spaces and
+b-fibrations; we shall only consider the case m = m0 = −∞. The 0-triple space is
+                                            X03 := [X 3 ; B 0 ; BF , BS , BC ],                                              (2.4)
+where B 0 = {(p, p, p) : p ∈ ∂X} is the triple diagonal of the boundary, and BF , BS , BC
+are the lifts to [X 3 ; B 0 ] of the preimages of diag∂X under the projection maps X 3 → X 2
+given by πF : (p, q, r) 7→ (p, q), πS : (p, q, r) 7→ (q, r), and πC : (p, q, r) 7→ (p, r), respectively.
+We denote the lift of B 0 by fff, and the lifts of BF , BS , BC by ff F , ff S , ff C ; the lifts of
+X × X × ∂X, ∂X × X × X, and X × ∂X × X are denoted bf F , bf S , and bf C , respectively.
+The projection maps πF , πS , πC lift to b-fibrations X03 → X02 , see [Alb08, §4.6].
+     Consider now residual 0-ps.d.o.s A, B with Schwartz kernels
+                                                0            1                            0               1
+         KA ∈ AEphg (X02 , KD0 ) = AEphg (X02 , b Ω 2 X02 ),                KB ∈ AF     2 b 2 2
+                                                                                  phg (X0 , Ω X0 ),                          (2.5)
+                                  0 , E 0 , E 0 ) := E − ( n−1 , n−1 , n−1 ), similarly for F 0 . The
+where, in view of (2.3), E 0 = (Elb    ff rb                2     2     2
+Schwartz kernel of A ◦ B (if the composition is defined) is the push-forward
+                         KA◦B = ν −1 (πC )∗ πF∗ KA · πS∗ KB · πC    ∗
+                                                                        
+                                                                       ν ,
+                                     1
+where 0 < ν ∈ C ∞ (X02 , b Ω 2 X02 ) is arbitrary. Upon ordering the hypersurfaces of X03 by fff,
+ff F , ff S , ff C , bf F , bf S , bf C , we have
+     πF∗ KA · πS∗ KB · πC
+                        ∗
+                          ν
+            (E 0 +Fff0 + n−1          0 + n−1 ,E 0 +F 0 + n−1 ,E 0 +F 0 + n−1 , F 0 ,E 0 ,E 0 +F 0 )
+                             , Eff0 +Flb                                                                                     (2.6)
+             ff
+        ∈ Aphg            2                2    rb   ff    2    lb   rb    2     rb lb rb       lb
+                                                                                                       (X03 , b ΩX03 ).
+
+The shifts by n−1                                          1
+               2 arise due to the relationship between b- 2 -density bundles upon blowing
+up a submanifold which has codimension n − 1 in the smallest boundary face containing it.
+(This is analogous to the discussion leading up to (2.3).)
+   The map πC maps fff ∪ ff C to ff, bf S ∪ ff F to lb, and bf F ∪ ff S to rb; push-forward of (2.6)
+along πC is well-defined provided Re(Erb  0 + F 0 ) > 0. Under this condition,
+                                                  lb
+                                 0 + n−1 ),(E 0 +F 0 + n−1 ) ∪ (E 0 +F 0 + n−1 ),F 0 ∪ (E 0 +F 0 + n−1 ))
+                  (E 0 ∪ (Eff0 +Flb                                                                                      1
+               lb
+     KA◦B ∈ Aphg                      2      ff   ff    2        lb   rb    2     rb     rb   ff    2
+                                                                                                              (X02 , b Ω 2 X02 ).
+Reverting back to the density KD0 , we obtain KA◦B as a section of KD0 , with all index
+sets increased relative to those of KA◦B by n−1
+                                             2 . This gives the claimed result.      
+Lemma 2.4 (Action on polyhomogeneous distributions). Let E = (Elb , Eff , Erb ) be a collec-
+tion of index sets and A ∈ Ψm,E   0 12
+                            0 (X, Ω X). Let F ⊂ C × N0 denote an index set. Suppose
+Re(Erb + F) > n − 1, and let G = (F + Eff ) ∪ Elb . Then
+                                                         1                          1
+                                                         G
+                                    A : AF      0 2             0 2
+                                         phg (X, Ω X) → Aphg (X, Ω X).                                                       (2.7)
+                                 ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                      11
+
+
+Proof. For simplicity of notation, we only consider the case m = −∞. Let πL , πR : X02 → X
+                                                                                         1
+denote the stretched left and right projections. Fix a b-density 0 < ν ∈ C ∞ (X, b Ω 2 X).
+                0           1
+Write KA = AEphg (X02 , b Ω 2 X02 ), E 0 = E − ( n−1 n−1 n−1
+                                                  2 , 2 , 2 ) for the Schwartz kernel of A as
+                                       1               0              1
+in (2.5). For f ∈ AF      0 2       F        b 2       0         n−1
+                   phg (X, Ω X) = Aphg (X, Ω X), F = F − 2 , we compute
+
+                            Af = ν −1 (πL )∗ KA · πR
+                                                   ∗
+                                                     f · πL∗ ν .
+                                                              
+
+Note then that the index set at rb of
+                                   ∗                  (E 0 ,E 0 +F 0 + n−1   0 +F 0 )
+                                                                           ,Erb
+                             KA · πR f · πL∗ ν ∈ Aphg
+                                                    lb ff               2
+                                                                                        (X02 , b ΩX02 )
+has real part larger than 0, and hence pushforward along (πL )∗ produces an element of
+  E 0 ∪ (E 0 +F 0 + n−1 )                                                                                 1
+   lb
+Aphg    ff           2
+                            (X, b ΩX). Division by ν and regarding the result as a section of 0 Ω 2 X
+gives (2.7).                                                                                        
+Remark 2.5 (Action on polyhomogeneous distributions does not determine Eff ). The index
+set G can be significantly smaller than stated in Lemma 2.4. For example, the opera-
+tor (xDy1 )N ∈ ΨN                                                                  F
+                  0 (X)—whose Schwartz kernel does not vanish at ff—maps Aphg (X) →
+AF +N
+  phg (X). Using the notation (2.10), this is related to the fact that the first N moments
+of KP0 in the Υ-variables vanish, or equivalently that its Fourier transform in Υ vanishes to
+order N at η = 0. More generally then, one can construct an operator P ∈ Ψ−∞          0 12
+                                                                               0 (X, Ω X)
+with nontrivial normal operator but which maps AF                 ∅          ˙∞
+                                                    phg (X) → Aphg (X) =: C (X) for all F.
+
+  In the extended 0-calculus, we only need the following result:
+Proposition 2.6 (Composition of extended 0-ps.d.o.s). Let E = (Elb0 , Eff 0 , Eff b , Erb0 ) denote
+a collection of index sets, and let m ∈ R. Then
+                                       1   −∞,E                           1                         1
+                            Ψm    0 2
+                             0 (X, Ω X) ◦ Ψ00   (X, 0 Ω 2 X) ⊂ Ψ−∞,E
+                                                                00   (X, 0 Ω 2 ).
+                                                                                             1
+Proof. Lifting the Schwartz kernel of an element of Ψm      0 2          2
+                                                       0 (X, Ω X) to X00 (see (2.1)), the
+proof follows via pullback and pushforward results completely analogously to the proof of
+Proposition 2.2. In fact, general compositions in the extended 0-calculus can be analyzed
+by means of an appropriate extended 0-triple space, defined as
+    X030 := X 3 ; (∂X)3 ; X × ∂X × ∂X, ∂X × X × ∂X, ∂X × ∂X × X; B 0 ; BF , BS , BC
+                                                                                   
+
+where B 0 , BF , BS , BC are as after (2.4); the three projections X 3 → X 2 lift to b-fibrations
+X030 → X020 . We leave the details to the reader.                                              
+
+  In the calculus with bounds, we shall use the following composition result; the (omitted)
+proof follows again from pullback and pushforward results [Mel92].
+Proposition 2.7 (Composition in the 0-calculus with bounds). Given α = (αlb , αff , αrb )
+and β = (βlb , βff , βrb ) ∈ R3 , fix γ = (γlb , βff , βrb ) ∈ R3 so that
+  γlb ≤ min(αlb , αff + βlb ), γrb ≤ min(αrb + βff , βrb ), γff ≤ min(αff + βff , αlb + βrb ),
+     with strict inequality in each individual case when both arguments of min are equal.
+                                                                                            (2.8)
+Suppose that αrb + βlb > n − 1. Then for m, m0 ∈ R ∪ {−∞}, we have
+                                       1          0               1                      0          1
+                       Ψm,α  0 2      m ,β
+                        0 (X, Ω X) ◦ Ψ0    (X, 0 Ω 2 X) ⊂ Ψm+m
+                                                           0
+                                                               ,γ
+                                                                  (X, 0 Ω 2 X).
+12                                                     PETER HINTZ
+
+
+When αff = 0, βff = 0, let γlb , γrb be as in (2.8), and let γff = αlb + βrb unless αlb + βrb =
+k ∈ N0 in which case fix γff < k. Then
+                     m,(αlb ,αrb )            1          m0 ,(βlb ,βrb )            1
+                   Ψ0                (X, 0 Ω 2 X) ◦ Ψ0                     (X, 0 Ω 2 X)
+                               m+m0 ,(γlb ,γrb )               1             −∞,(γlb ,γff ,γrb )          1
+                          ⊂ Ψ0                     (X, 0 Ω 2 X) + Ψ0                               (X, 0 Ω 2 X).
+
+2.2. Schwartz kernel of the (reduced) normal operator. Let x ≥ 0, y ∈ Rn−1 denote
+local coordinates near a point in ∂X. The lifts of these functions along the left projection of
+X02 and X020 to X are denoted by the same letters x, y, and the lifts along the right projection
+by primed letters x0 , y 0 . (Discussions of the invariant content of various constructions below
+can be found in [MM87, Lau03].)
+     At first, let us work locally near ff \ rb, where we can use the coordinates
+                                            x                  y − y0
+                                     s=        ,      Υ=              ,          x0 ,       y0.                    (2.9)
+                                            x0                   x0
+                                                               1
+Consider two operators P, Q ∈ Ψ−∞                0 2
+                                         0 (X, Ω X) whose Schwartz kernels are supported away
+                                                                                   m,(α ,α )     1
+from lb∪rb; note that the space of such operators is dense in the space Ψ0 lb rb (X, 0 Ω 2 X)
+                           m+,(αlb −,αrb −)         1
+in the topology of Ψ0                          (X, 0 Ω 2 X) for any m ∈ R, αlb , αrb ∈ R, and  > 0.
+Write the Schwartz kernel of P in local coordinates as
+                          dx dy dx0 dy 0 12                        0 0 dx dy dx dy
+                                                                                   0    0  1
+
+     KP (x, y, x0 , y 0 )                                0                                 2
+                                                   =  K  P (s, Υ, x , y )                    , (2.10)
+                          x xn−1 x0 x0n−1                                 x xn−1 x0 x0n−1
+                                                                                    dy dx dy          0   0   1
+and likewise for Q. The Schwartz kernel KP0 ◦Q (s, Υ, x0 , y 0 )| dx           x xn−1 x0 x0n−1 | of P ◦ Q in the
+                                                                                                       2
+                                    0              0       0
+coordinates (2.9) (thus x = sx and y = y + x Υ) is then given by
+                                                                                           dx00 dy 00
+                           ZZ
+KP0 ◦Q (s, Υ, x0 , y 0 ) =    KP (sx0 , y 0 + x0 Υ, x00 , y 00 )KQ (x00 , y 00 , x0 , y 0 ) 00 00n−1
+                                                                                            x x
+                           ZZ      sx0 y 0 − y 00 + x0 Υ                        x00 y 00 − y 0             00 dy 00
+                                                                                                       0 0 dx
+                                                                        
+                                                                  00 00
+                         =    KP0       ,                      , x  , y   K 0
+                                                                            Q          ,            , x , y
+                                    x00          x00                              x0        x0                 x00 x00n−1
+                           ZZ      s Υ − Υ0                                                           0
+                                                                                                     ds dΥ   0
+                         =    KP0 0 ,         0
+                                                 , s0 x0 , y 0 + x0 Υ0 KQ    0 0
+                                                                                (s , Υ0 , x0 , y 0 ) 0 0n−1 ,
+                                    s       s                                                         s s
+                                       00                 00       0
+where we introduced s0 = xx0 and Υ0 = y x−y0  . Upon restriction to the 0-front face x0 = 0,
+we thus find that
+                                ZZ     s Υ − Υ0                                   0    0
+                                                                              0 ds dΥ
+                                                          
+            0              0                            0     0 0    0
+          KP ◦Q (s, Υ, 0, y ) =    KP0 0 ,       , 0, y     KQ (s , Υ  , 0, y  )          .
+                                       s     s0                                  s0 s0n−1
+Thus, operator composition in the 0-calculus restricts at ff to the composition of convolution
+                                      n−1
+operators on the semidirect product RΥ    o (R+ )s , with smooth parametric dependence on
+                     0
+the boundary point y . That is, the normal operator map
+                                                   N (P, y 0 ) := KP0 |ff y0 ,
+where ff y0 is the fiber over y 0 of the blow-down map ff → diag∂X ∼
+                                                                   = ∂X, is a homomorphism
+        −∞          1
+from Ψ0 (X, Ω 2 X) into the space of convolution operators on Rn−1 o R+ . By the afore-
+                 0
+
+mentioned density, the homomorphism property N (P ◦Q, y 0 ) = N (P, y 0 )◦N (Q, y 0 ) continues
+to hold for elements P, Q of the (extended) large calculus whenever the composition P ◦ Q
+is defined.
+                              ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                              13
+
+
+   Let us extend the restriction KP0 (s, Υ, 0, y 0 ) to the Schwartz kernel of the unique operator
+which has normal operator KP0 (s, Υ, 0, y 0 ) and is invariant under the action of the group
+Rn−1 o R+ . To make this explicit, we use tildes to denote coordinates on the model space
+Xy0 := [0, ∞)x̃ × Rn−1      . Thus, we identify N (P, y 0 ) with the operator in Ψ−∞                         0 12
+                       ỹ                                                                           0 (Xy 0 , Ω Xy 0 )
+whose Schwartz kernel is
+                                                     x̃ ỹ − ỹ 0           dx̃ dỹ dx̃0 dỹ 0 1
+              N (P, y 0 )(x̃, ỹ, x̃0 , ỹ 0 ) = KP0 0 ,                  0                           2
+                                                                 0
+                                                                   , 0, y            n−1     0   0n−1
+                                                                                                        .
+                                                     x̃       x̃               x̃ x̃       x̃ x̃
+For fixed (x̃, x̃0 ), this is a convolution in the ỹ-variables. Trivializing the 12 -density bundle
+in the tangential variables ỹ, ỹ 0 via |dỹ dỹ 0 | and conjugating by the Fourier transform, we
+obtain an operator family with Schwartz kernel
+                                                                             dx̃ dx̃0 1
+                                                      0 x̃ , x̃0 η̃, 0, y 0
+                                                        
+                              (x̃, x̃0 ) 7→ x̃0n−1 K
+                                                                                         2
+                                                    d
+                                                      P                                    ,
+                                                          x̃0                 x̃n x̃0n
+where Kd 0 denotes the Fourier transform in the second argument (Υ); this is an operator
+           P
+                                                                                          1
+acting on the bundle of weighted b- 12 -densities with local frame | x̃dx̃n | 2 . Multiplication by
+  n−1
+x̃ 2 is an isomorphism between this bundle and the unweighted b- 12 -density bundle, and
+upon conjugation by this weight we obtain the transformed normal operator (changing y 0
+to y0 for notational consistency with the introduction)
+                                                                                        dx̃ dx̃0 1
+                                                                 0 x̃ , x̃0 η̃, 0, y 0
+                                          n−1    n−1
+                                                                   
+            N (P, y0 , η̃)(x̃, x̃0 ) := x̃ 2 x̃0− 2 · x̃0n−1 Kd                                   2
+                                                                 P
+                                                                     x̃0                 x̃n x̃0n   (2.11)
+                                             x̃             dx̃ dx̃0 1
+                                          0       0       0              2
+                                     = KP 0 , x̃ η̃, 0, y
+                                       d                                   ,
+                                             x̃                x̃ x̃0
+as an operator acting on sections of the b- 12 -density bundle over [0, ∞].
+Definition 2.8 (Normal operator). In local coordinates x, y on X, lifted to the left, resp.
+right factor of X 2 as x, y, resp. x0 , y 0 , write the Schwartz kernel of an element P of the (large)
+(extended) 0-calculus as (2.10) in the coordinates (2.9). Then the operator N (P, y0 , η̃)
+defined by (2.11) (acting on b- 21 -densities on [0, ∞]) is the transformed normal operator.
+The reduced normal operator is the operator family, acting on b- 21 -densities on [0, ∞]t ,
+parameterized by y0 ∈ Rn−1 and η̂ ∈ Sn−2 , with Schwartz kernel
+                                                                          dt dt0 1
+                                                      0 t , t0 η̂, 0, y
+                                                        
+                         N̂ (P, y0 , η̂)(t, t0 ) := K
+                                                                                  2
+                                                    d
+                                                      P                0            .
+                                                          t0               t t0
+   Thus, N̂ (P, y0 , η̂) arises from N (P, y0 , η) by changing variables t = x̃|η̃|, t0 = x̃0 |η̃| and
+setting η̂ = η̃/|η̃|. In the case that P is the differential operator given by (1.3) in the
+                          dy 12            0 12
+trivialization | dx    x xn−1 | of Ω X, then N (P, y0 , η) and N̂ (P, y0 , η̂) are (the Schwartz ker-
+nels of) the operators (1.4) and (1.5). By construction, the maps P 7→ N (P, y0 , η) and
+P 7→ N̂ (P, y0 , η̂) are homomorphisms in the generalized sense that they respect operator
+compositions in the large (extended) 0-calculus whenever the composition is defined. As a
+simple but important example, we note that the reduced normal operator of the identity I,
+                                            0 1
+N̂ (I, y0 , η̂)(t, t0 ) = δ( tt0 )| dtt dtt0 | 2 , is the identity operator on b- 12 -densities.
+Remark 2.9 (Short exact sequence). Directly from the definition, if all normal operators
+N (P, y0 ) of an operator P ∈ Ψm     0 21                           m    0 12
+                                0 (X, Ω X) vanish, then P ∈ ρff Ψ0 (X, Ω X) (i.e. the
+Schwartz kernel vanishes to leading order at ff). The analogous statements for the trans-
+formed or reduced normal operator are discussed in Remark 2.18.
+14                                                  PETER HINTZ
+
+
+   For the study of the boundary behavior of the reduced normal operator, it is compu-
+tationally more convenient to pass to a different coordinate system which does not give
+preference to lb or rb. Thus, consider as local coordinates near ff \ (lb ∩ rb) = ff 0 \ ff b inside
+the (extended) 0-double space of X
+                                                   x − x0                                      y − y0
+     ρ = x + x0 ,        y 0 ∈ Rn−1 ,        τ :=            ∈    [−1,  1],         Y    :=             ∈ Rn−1 . (2.12)
+                                                   x + x0                                      x + x0
+Thus, ρ is a local defining function of ff, while τ + 1 and τ − 1 are local defining functions
+of lb and rb. Also, hY i−1 extends by continuity to a local defining function of ff b inside
+X020 . We similarly define ρ̃, ỹ 0 , τ̃ , Ỹ on (Xy0 )20 . Let us write (the Schwartz kernel of) P in
+these coordinates as
+                                                         dx dy dx0 dy 0 12
+                                  P = p(ρ, y 0 , τ, Y )                                   .                      (2.13)
+                                                           x xn−1 x0 x0n−1
+(Thus, if P lies in the small 0-calculus, then p vanishes rapidly as τ → ±1 or |Y | → ∞, and
+p has a conormal singularity at the 0-diagonal (τ, Y ) = (0, 0).) The transformed normal
+operator is then
+                                     x̃0 −(n−1)  x̃ − x̃0                                   dx̃ dx̃0 1
+        N (P, y0 , η̃)(x̃, x̃0 ) :=                                                     0                 2
+                                             0
+                                                        p̂  y 0 ,          0
+                                                                             , (x̃ + x̃   )η̃          0
+                                                                                                            ,
+                                     x̃Z+ x̃                       x̃ + x̃                       x̃ x̃
+                                                                                                                 (2.14)
+                                                −iY ·η
+                     p̂(y0 , τ, η) :=          e       p(0, y0 , τ, Y ) dY.
+                                         Rn−1
+                                                                                            η̃
+The reduced normal operator is correspondingly (via t = x̃|η̃|, t0 = x̃0 |η̃|, η̂ = |η̃|       for η̃ 6= 0,
+as before) given by
+                                        t0 −(n−1)  t − t0                    dt dt0 1
+                                  0                                       0             2
+              N̂ (P, y0 , η̂)(t, t ) =             p̂ y0 ,        , (t + t )η̂            .        (2.15)
+                                        t + t0             t + t0                 t t0
+Conversely, we can recover p̂(y0 , τ, η) for η 6= 0 from N̂ (P, y0 , η̂) by computing the solution
+                                0                                                     η
+(t, t0 , η̂) of the system t−t                 0                                               0  1
+                             t+t0 = τ , (t + t )η̂ = η, which is given by η̂ = |η| , (t, t ) = 2 |η|(1 +
+τ, 1 − τ ); this gives the formula
+                    1 − τ n−1  dt dt0 − 1                  
+                                                            η  1
+                                            2                                   1
+                                                                                              
+ p̂(y0 , τ, η) =                              N̂  P, y 0 ,       2 |η|(1 + τ ), 2 |η|(1 − τ )   ,  η 6= 0.
+                       2           t t0                    |η|
+                                                                                                    (2.16)
+
+2.3. b-scattering pseudodifferential operators. Following [Lau03, §3], we now de-
+scribe the class of operators in which the reduced normal operator of a 0-ps.d.o. lies.
+Definition 2.10 (b-scattering double space). Let [0, ∞] denote the compactification of
+[0, ∞)t with (1 + t)−1 as the defining function of infinity. We define the b-scattering double
+space of [0, ∞] as
+                                [0, ∞]2b,sc := [0, ∞)2 ; ∂ diag ,
+                                                              
+
+where [0, ∞)2 is the closure of the first quadrant in the radial compactification R2 (thus
+it is closed quarter disc), and diag ⊂ [0, ∞)2 is the closure of the diagonal {t = t0 }, with
+boundary consisting of two points: ∂ diag = {(0, 0), (∞, ∞)}. We denote by diagb,sc ⊂
+[0, ∞]2b,sc the lifted diagonal, and by lbb , rbb , and ff b,0 , ff sc , and ff b,∞ the lifts of {0} ×
+[0, ∞], [0, ∞] × {0}, and of {(0, 0)}, {(∞, ∞)}, and of the boundary at infinity of [0, ∞)2 ,
+respectively.
+                              ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                             15
+
+
+   See Figure 2.2.
+
+                                    t0              ff b,∞
+
+
+                                         lbb                          ff sc
+
+
+
+
+                                                                 sc
+                                                                 b,
+                                                             g
+                                                                                  ff b,∞
+
+
+
+
+                                                           a
+                                                        di
+                                               ff b,0
+
+                                                                      rbb
+                                                                                   t
+
+                             Figure 2.2. The b-scattering double space.
+                                                    0
+                                     t−t
+   In terms of the coordinates τ̂ = t+t                 0
+                                        0 and ρ̂ = t + t (analogous to τ , ρ in (2.12)), the
+                                                                            
+b-scattering double space is diffeomorphic to [−1, 1]τ̂ × [0, ∞]ρ̂ ; {(0, ∞)} .
+                                                                                       1          1
+Definition 2.11 (b-scattering ps.d.o.s). Let KDb := πL∗ b Ω 2 [0, ∞] ⊗ πR            ∗ b Ω 2 [0, ∞] (which
+                                      0  1
+thus has the global section | dtt dtt0 | 2 ). Let ρff sc ∈ C ∞ ([0, ∞]2b,sc ) denote a defining function
+of ff sc . For m, r ∈ R, we define7 8
+  m,(0,r)             1
+Ψb,sc ([0, ∞], b Ω 2 ) := κ ∈ A−r−1          m         2
+                           
+                                   ff sc I ([0, ∞]b,sc , diagb,sc ; KDb ) : κ ≡ 0 at lbb ∪rbb ∪ff b,∞ ,
+
+where A−r−1
+          ff sc I
+                  m is the space of conormal distributions which are smooth down to ff and
+                                                                                                b
+conormal down to ff sc .9 For a collection of index sets E = (Elbb , Eff b,0 , Erbb ), we define
+                     b 12
+   Ψm,E                              E   m       2
+                             
+     b,sc ([0, ∞]), Ω ) := κ ∈ Aphg I ([0, ∞]b,sc , diagb,sc ; KDb ) : κ ≡ 0 at ff b,∞ ∪ ff sc ,
+
+i.e. the index sets at ff sc and ff b,∞ are trivial.10 For E 0 = (E0 , E1 ), we finally set
+                               0            1        (E0 ,E1 ,∅)
+                       Ψ−∞,E ([0, ∞], b Ω 2 ) := Aphg
+                                                                              
+                                                                 [0, ∞)2 , KDb ,
+with index set E0 , E1 , ∅ assigned to {0} × [0, ∞], [0, ∞] × {0}, and the boundary at infinity,
+respectively.
+
+  The shift of the weight −r at ff sc by −1 is due to the relationship between scattering
+and b- 21 -density bundles near ff sc
+                                                    1        1    1    dt dt0 21
+                                          |dt dt0 | 2 = t 2 t0 2                 ,
+                                                                        t t0
+   7In view of the rapid vanishing at ff
+                                            b,∞ , one can equivalently replace ρff sc in this definition by the total
+defining function (1 + t + t0 )−1 of ff sc ∪ ff b,∞ .
+                  1       1
+   8
+     We write b Ω 2 = b Ω 2 [0, ∞] here for better readability.
+   9That is, omitting the density bundle, they are inverse Fourier transforms from the σ-variable to t − t0
+of symbols a = a(t, σ) on [0, ∞]t × Rσ satisfying estimates |∂tj ∂σk a| . hσim−k for t ≤ 2 and |(t∂t )j ∂σk a| .
+(t−1 )−r−1 hσim−k for t ≥ 1.
+   10For m = −∞, this space equals A(Elbb ,Eff b,0 ,Erbb ,∅,∅) ([0, ∞]2
+                                          phg                                 b,sc , KDb ).
+16                                                   PETER HINTZ
+
+         1   1
+with t 2 t0 2 a smooth positive multiple of ρ−1     −1
+                                             ff sc ρff b,∞ near ff sc . The chosen normalization thus
+                                                                                             0,(0,0)          1
+ensures that the identity operator on b- 12 -densities on [0, ∞] lies in Ψb,sc ([0, ∞], b Ω 2 ).
+   Under composition, b-scattering-ps.d.o.s behave like b-ps.d.o.s near lbb ∪ ff b,0 ∪ rbb and
+like scattering ps.d.o.s near ff sc . We refer the reader to [Lau03, §3], [Mel93, §5], [Mel94] for
+more in-depth treatments. Here, we only record:
+Proposition 2.12 (Composition of b-scattering-ps.d.o.s). Let E = (Elbb , Eff b,0 , Erbb ) and
+F = (Flbb , Fff b,0 , Frbb ) be two index sets. Define G = (Glbb , Gff b,0 , Grbb ) by
+                     Glbb = Elbb ∪ (Eff b,0 + Flbb ),              Grbb = (Erbb + Fff b,0 ) ∪ Frbb ,
+                                    Gff b,0 = (Eff b,0 + Fff b,0 ) ∪ (Elbb + Frbb ).
+The composition of b-scattering ps.d.o.s (acting on b- 12 -densities on [0, ∞]) then satisfies:
+                                        m,(0,r)      m0 ,(0,r0 )       m+m0 ,(0,r+r0 )
+                                      Ψb,sc       ◦ Ψb,sc          ⊂Ψb,sc                ,
+                                        m,(0,r)
+                                      Ψb,sc       ◦ Ψ−∞,E
+                                                     b,sc          ⊂Ψ−∞,E
+                                                                     b,sc ,
+
+                                       Ψ−∞,E    −∞,F
+                                        b,sc ◦ Ψb,sc ⊂Ψ−∞,G
+                                                       b,sc .
+
+2.4. Range of the reduced normal operator. The range of the homomorphism from
+0-ps.d.o.s to reduced normal operators is difficult to describe in a useful manner; this means
+that special care is required in ensuring that parametrix constructions on the level of the
+reduced normal operator remain in the range of the reduced normal operator. In this
+section, we collect several results which will facilitate this task in §3.
+Proposition 2.13 (Reduced normal operator for the small 0-calculus). Fix an operator
+P ∈ Ψm      0 12                           m,(0,m)              1
+                                                   ([0, ∞], b Ω 2 ), with smooth parametric
+       0 (X, Ω X). Then N̂ (P, y0 , η̂) ∈ Ψb,sc
+dependence on y0 ∈ Rn−1 and η̂ ∈ Sn−2 . Moreover, if 0 σ m (P )|0 Ty∗ X is elliptic, then
+                                                                                              0
+N̂ (P, y0 , η̂) is elliptic, in the sense that its principal symbol
+                   b,sc m,(0,m)
+                       σ          (N̂ (P, y0 , η̂)) ∈ (S m,(0,m) /S m−1,(0,m−1) )(b,sc T ∗ [0, ∞])            (2.17)
+is invertible.11 Finally, the indicial operator I(P, y0 ) of N̂ (P, y0 , η̂) at t = 0 is independent
+of η̂ ∈ Sn−2 .
+
+   Here, b,sc T ∗ [0, ∞] has local frame dtt in t ≤ 2 and dt = − dT
+                                                                 T2
+                                                                     in T = t−1 ≤ 1. Moreover,
+S m,(0,r) (b,sc T ∗ [0, ∞]) is the space of symbols of order m which are smooth down to t = 0
+and conormal with weight (t−1 )−r at t−1 = 0. We also used the following terminology:
+Definition 2.14 (Indicial operator). The indicial operator (or b-normal operator ) I(P, y0 )
+of N̂ (P, y0 , η̂) is the dilation-invariant extension of the restriction N (P, y0 , η̂)|ff b,0 to a b-
+ps.d.o. acting on 21 -b-densities on [0, ∞]; thus, its Schwartz kernel is
+                       t0 −(n−1)  t − t0  dt dt0 1               t          dt dt0 1
+                 0                                          2      0                           2
+ I(P, y0 )(t, t ) =         0
+                                     p̂ y0 ,     0
+                                                   ,0     0
+                                                              = KP 0 , 0, 0, y0
+                                                                d
+                                                                                          0
+                                                                                                 (2.18)
+                        t+t                  t+t      t t             t              t t
+in the notation of (2.13), (2.14) and (2.10), (2.11).
+     11In particular, in T = t−1 < 1, the operator N̂ (P, y , η̂) is fully elliptic as a scattering ps.d.o.
+                                                                   0
+                          ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                  17
+
+
+Proof of Proposition 2.13. Write P as in (2.13); we restrict p to the 0-front face ρ = 0 and
+fix y 0 = y0 . Thus, p|ff y0 = p(0, y0 , τ, Y ) is an oscillatory integral
+                                                     ZZ
+                                                  −n
+                          p(0, y0 , τ, Y ) = (2π)        ei(τ ξ+Y ·η) a(ξ, η) dξ dη
+
+for some symbol a ∈ S m (Rn(ξ,η) ); moreover, p is smooth away from (τ, Y ) = (0, 0) and
+vanishes to infinite order as τ → ±1 or |Y | → ∞. We then have
+                                                    Z
+                                                 −1
+                             p̂(y0 , τ, η) = (2π)     eiτ ξ a(ξ, η) dξ.            (2.19)
+
+This is a smooth function of η with values in distributions on (−1, 1)τ which are conormal
+(of order m) to 0 and vanish to infinite order at τ = ±1. The formula (2.15) thus shows
+that N̂ (P, y0 , η̂) lies in Ψm
+                              b ([0, ∞)t ). Note also that if (ξ, η) 7→ a(ξ, η) is an elliptic symbol,
+then also ξ 7→ a(ξ, η) is elliptic for any fixed η ∈ Rn−1 .
+  Near ff ◦sc ⊂ [0, ∞]2b,sc , we pass to the coordinates
+                                                      t − t0 .
+                           T = (t + t0 )−1 ,     s=            T = t − t0 ,
+                                                      t + t0
+i.e. t = 12 (T −1 + s) and t0 = 12 (T −1 − s). Thus, T is a local defining function of ff ◦sc , and
+diagb,sc = {s = 0}. We then compute the Schwartz kernel of T m+1 N̂ (P, y0 , η̂) to be
+
+                                          −(n−1) m+1                        dt dt0 12
+                              1
+                                                     p̂(y0 , sT, T −1 η̂)
+                                         
+                  (T, s) 7→   2 (1 − T s)       T                                     .
+                                                                             t t0
+But changing variables via T ξ = σ in (2.19), we obtain
+                                                   Z
+               T m+1 p̂(y0 , sT, T −1 η̂) = (2π)−1 eisT ξ T m+1 a(ξ, T −1 η̂) dξ
+                                                   Z
+                                                −1
+                                          = (2π)     eisσ T m a(T −1 σ, T −1 η̂) dσ.
+
+The map asc (η̂; T, σ) := T m a(T −1 σ, T −1 η̂) obeys the conormal (at T = 0) symbolic (in σ)
+bounds |(T ∂T )j ∂σk asc | . hσim−k−|α| , as do its derivatives in η̂. We have thus proved that
+                   m,(0,m)              1
+N̂ (P, y0 , η̂) ∈ Ψb,sc    ([0, ∞], b Ω 2 ), with smooth dependence on y0 , η̂. (The rapid vanishing
+at ff b,∞ = s−1 ({±∞}) is a consequence of the fact that the inverse Fourier transform of a
+symbol vanishes rapidly at infinity.)
+  Moreover, if a(σ, η) is elliptic, i.e. is bounded from below by c(1+|σ|+|η|)m for |σ|+|η| >
+C for some constants c, C > 0, then also
+                    |asc (η̂; T, σ)| ≥ cT m (1 + T −1 |σ| + T −1 )m ≥ c(1 + |σ|)m
+provided |σ| + 1 > CT , and thus for all σ ∈ R when T < C −1 . Together with the ellipticity
+of N̂ (P, y0 , η̂) near t = 0, this proves the ellipticity of (2.17).                     
+
+  Recall that parametrix constructions in the b-calculus require the inversion of the b-
+normal operator, which in the present context concretely concerns the indicial operator
+I(P, y0 ) from Definition 2.14. The indicial family for a fixed boundary point y0 is the
+Mellin transform of I(P, y0 )|ff b,0 (which can be identified with a b- 12 -density on ff b,0 , see
+18                                              PETER HINTZ
+
+
+[Mel93, §4.15]) in the projective coordinate s = t/t0 ∈ [0, ∞] along ff b,0 , and hence (upon
+                                      1
+dropping the 21 -density factor |dσ| 2 ) explicitly given by
+                                           Z ∞
+                                                                       ds
+                           I(P, y0 , σ) :=       siσ K
+                                                     d 0
+                                                      P (s, 0, 0, y0 )    .
+                                            0                           s
+                                                                                   1
+Lemma 2.15 (Properties of the indicial family). Let P ∈ Ψm          0 2
+                                                              0 (X, Ω X). Then the indicial
+family I(P, y0 , σ) is holomorphic in σ ∈ C. Furthermore, if P is elliptic, then for any C1 > 0
+there exist c, C2 > 0 so that
+                        |I(P, y0 , σ)| > c|σ|m ,       | Im σ| < C1 , | Re σ| > C2 .                    (2.20)
+
+Proof. The function s 7→ K      0
+                               P (s, 0, 0, y0 ) vanishes to infinite order at s = 0 and s = ∞,
+                             d
+which implies the holomorphicity of I(P, y0 , σ). When P is elliptic, we write
+                                                ZZ
+                 KP0 (s, Y, 0, y0 ) = (2π)−n        ei(σ log s+η·Y ) a(y0 , σ, η) dσ dη
+
+                                                         0                     −1 siσ a(y , σ, 0) dσ
+                                                                                 R
+where a is an elliptic symbol of order m. Thus, K     d
+                                                        P (s, 0, 0, y0 ) = (2π)          0
+has Mellin transform I(P, y0 , σ) = a(y0 , σ, 0) which thus satisfies (2.20) for real σ. For
+Im σ = α with arbitrary α ∈ R, the estimate (2.20) follows from the fact that also
+sα KP0 (s, Y, 0, y0 ) is the inverse Fourier transform of an elliptic symbol.                      
+
+     The boundary spectrum
+                                          Specb (P, y0 ) ⊂ C × N0
+is defined by (1.7).
+                                                                                                1
+Corollary 2.16 (Index set from boundary spectrum). Suppose P ∈ Ψm                0 2
+                                                                            0 (X, Ω X) is ellip-
+tic, and let α ∈ R. Let E ⊂ C×N0 the smallest set containing {(z, k) ∈ Specb (P, y0 ) : Re z >
+α} which has the properties that (z, k) ∈ E implies (z + 1, k) ∈ E and (when k ≥ 1)
+(z, k − 1) ∈ E. Then E is an index set (as defined before Definition 1.4). The same is true
+if instead E is required to contain {(−z, k) : (z, k) ∈ Specb (P, y0 ), Re z < α}.
+
+Proof. Lemma 2.15 implies that for any C, the set {(z, k) ∈ Specb (P, y0 ) : α < Re z < C}
+is finite, as is the set {(z, k) ∈ Specb (P, y0 ) : − C < Re z < α}. This implies the claim. 
+
+  For special classes of residual operators, it is possible to give a full characterization of
+the range of the reduced normal operator map:
+Lemma 2.17 (Reduced normal operator for residual extended 0-ps.d.o.s). Let Elb0 , Erb0 ⊂
+C × N0 denote two index sets, and put E = (Elb0 , N0 , ∅, Erb0 ) (i.e. the index set at ff b is
+                                           1
+trivial). Then for P ∈ Ψ−∞,E
+                           00      (X, 0 Ω 2 X), we have
+                                                 (Elb0 ,N0 ,Erb0 −(n−1))              1 
+                  N̂ (P, y0 , η̂) ∈ C ∞ Sn−2
+                                           η̂ ; Ψb,sc                    ([0, ∞], b Ω 2 ) ,
+and in fact the function p̂(y0 , τ, η) defined in terms of N̂ (P, y0 , η̂) for η 6= 0 by (2.16) extends
+across η = 0 to an element
+                                                     (Elb0 ,Erb0 )
+                          p̂(y0 , ·, ·) ∈ S Rn−1
+                                                                                
+                                              η   ; Aphg           ([−1, 1]τ ) .                          (2.21)
+                                                                (Elb0 ,N0 ,Erb0 −(n−1))               1
+Conversely, any family of operators N ∈ C ∞ Sn−2      η̂    ; Ψb,sc                       ([0, ∞], b Ω 2 )) with
+                                                                                       0   1
+the property that (−1, 1) × (Rn−1 \ {0}) 3 (τ, η) 7→ ( 1−τ n−1 (| dt dt |− 2 N ( η ))( 1 |η|(1 +
+                                                        2 )        t t0         |η|    2
+                                  ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                  19
+
+
+τ ), 12 |η|(1 − τ )) extends to an element of the space in (2.21) is the reduced normal operator
+                                     1
+of an element of Ψ−∞,E  00   (X, 0 Ω 2 X).
+
+Proof. This follows directly from the definition (2.15) of N̂ (P, y0 , η̂) (for the first part) and
+the formula (2.16) (for the second part). The shift of the index set at rbb comes from the
+          t0 −(n−1)                   t0
+factor ( t+t0)      ; note here that t+t 0 is a defining function of rbb .                        
+Remark 2.18 (Decay at ff b and regularity in η). When the Schwartz kernel of an element
+        −∞,(E   0 ,N0 ,Eff   ,E   0)         1
+P ∈ Ψ00         lb        b rb
+                                 (X, 0 Ω 2 X) has nontrivial index set Eff b at ff b , then p̂(y0 , τ, η) is
+typically singular (albeit conormal) at η = 0. Since the Schwartz kernel of N̂ (P, y0 , η̂) is
+defined only with reference to η 6= 0, possible (differentiated) δ-distributional contributions
+to p̂(y0 , τ, η) at η = 0 are lost when passing to the transformed or reduced normal operator.
+This problem does not occur however when Re Eff b > 0, and this will always be the case
+in this paper; thus, under this condition, if all reduced normal operators of P are zero,
+                                                               −∞,(Elb0 ,N0 +1,Eff b ,Erb0 )         1
+then P vanishes to leading order at ff 0 , i.e. P ∈ Ψ00                                      (X, 0 Ω 2 X). For
+        −∞,(Elb ,N0 ,Erb )         1
+P ∈ Ψ0                     (X, 0 Ω 2 X), the corresponding condition is Re(Elb + Erb ) > 0 by (2.2).
+Corollary 2.19 (0-operator from indicial operator). Let E0 , E1 ⊂ C × N0 be two index sets.
+             (E0 ,E1 )                                   −∞,(E0 ,N0 ,∅,E1 +(n−1))         1
+Suppose a ∈ Aphg       ([−1, 1]). Then there exists P ∈ Ψ00                       (X, 0 Ω 2 X) with
+                             0         0 1
+I(P, y0 )(t, t0 ) = a( t−t    dt dt 2
+                       t+t0 )| t t0 | . If a in addition depends smoothly on a parameter y ∈ R
+                                                                                               n−1 ,
+
+so a = a(y), then one can find a single such P with I(P, y) = a(y) for all y.
+
+Proof. Let χ ∈ Cc∞ (Rn−1 ) be identically 1 near 0. Set
+                                            1 − τ n−1
+                                 q(τ, η) =              a(τ )χ(η),
+                                               2
+which lies in the space (2.21) for Elb0 = E0 , Erb0 = E1 + (n − 1). Thus, by (the proof of)
+Lemma 2.17, if we set
+                                                    Z
+                                            −(n−1)
+                       p(y0 , τ, Y ) := (2π)              eiY ·η q(τ, η) dη,
+                                                           Rn−1
+                          dy dx0 dy 0 21
+then p(y0 , τ, Y )| dxx xn−1 x0 x0n−1 | is the restriction of the Schwartz kernel of an element
+        −∞,(E0 ,N0 ,∅,E1 +(n−1))         1
+P ∈ Ψ00                          (X, 0 Ω 2 X) to ff y0 . By construction, the reduced normal operator
+satisfies N (P, y0 , 0)(t, t0 ) = ( 1−τ  −(n−1) q(τ, 0) = a(τ ) where τ = t−t0 .
+                                     2 )                                    t+t0
+  Since the given construction depends smoothly on the point y0 , the final statement of
+the Corollary follows.                                                                
+
+   The next result shows the surjectivity of the reduced normal operator map onto fully
+residual operators:
+Proposition 2.20 (0-ps.d.o. from fully residual reduced normal operators). Consider an
+                                                                1
+operator family N (η̂) ∈ C ∞ (Sn−2 ; Ψ−∞,(E0 ,E1 ) ([0, ∞], b Ω 2 )) with Re(E0 + E1 ) > −(n − 1).
+                                                                      −∞,(E0 ,N0 ,E1 +(n−1))         1
+Let y0 ∈ Rn−1 denote a point on ∂X. Then there exists P ∈ Ψ0                                 (X, 0 Ω 2 X)
+with N (P, y0 , η̂) = N (η̂) for all η̂ ∈ Sn−2 . If N in addition depends smoothly on a parameter
+y ∈ Rn−1 , so N = N (y, η̂), then one can find P with N (P, y, η̂) = N (y, η̂) for all y, η̂.
+                                                                                                       1
+  The analogous conclusions hold when N (η̂) takes values in Ψ−∞,(α0 ,α1 ) ([0, ∞], b Ω 2 ) for
+                              −∞,(α0 ,α1 +(n−1))         1
+α0 + α1 > −(n − 1), with P ∈ Ψ0                  (X, 0 Ω 2 X) then.
+20                                                  PETER HINTZ
+
+
+Proof. Write the Schwartz kernel of N (η̂) as
+                                              dt dt0 21
+                                                n(η̂; t, t0 )
+                                                        .
+                                               t t0
+Let αi < Re Ei for j = 0, 1 be such that α0 + α1 > −(n − 1). We then have estimates
+                                 |∂η̂α (t∂t )j (t0 ∂t0 )k n| . tα0 t0α1 (1 + t + t0 )−N       (2.22)
+for all α, j, k, N . The polyhomogeneity of n is equivalent to the statement that for all
+C ∈ R,                     Y          
+                     ∂η̂α     (t∂t − z) (t0 ∂t0 )k n . tC t0α1 (1 + t + t0 )−N ,   (2.23)
+                                (z,k)∈E0
+                                 Re z≤C
+
+together with analogous estimates capturing the expansion at t0 = 0; see [Mel96, Proposi-
+tion 4.14.2].
+     By analogy with (2.16), define now for τ ∈ (−1, 1) and η ∈ Rn−1 \ {0}
+                                1 − τ n−1  η                                  
+                    q(τ, η) :=             n     , 12 |η|(1 + τ ), 12 |η|(1 − τ ) .           (2.24)
+                                   2         |η|
+The estimates (2.22) imply
+                    j
+        (1 − τ 2 )∂τ η α ∂ηβ q(τ, η) . (1 + τ )α0 (1 − τ )α1 +n−1 |η|α0 +α1 (1 + |η|)−N       (2.25)
+for all j and α, β ∈ Nn−1
+                      0   with |β| ≤ |α|. Thus, the function q can be extended uniquely
+across η = 0 as an element of L1loc ((−1, 1)τ × Rn−1
+                                                 η   ) (which is conormal at η = 0), with
+rapid decay as |η| → ∞ for any fixed τ ∈ (−1, 1). As such, we can take its inverse Fourier
+transform in η,                               Z
+                                 p(τ, Y ) := (2π)−(n−1)                eiY ·η q(τ, η) dη.     (2.26)
+                                                                Rn−1
+The bound (2.25) implies |p(τ, Y )| . (1 + τ )α0 (1 − τ )α1 +n−1 , and similarly for derivatives
+along any power of (1−τ 2 )∂τ and along Y β ∂Yα for |β| ≤ |α|. We can prove a better bound for
+|Y | ≥ 1 by exploiting the conormal regularity of q at η: we split the domain of integration
+and prepare for an integration by parts argument (for improved decay in Y ) by writing
+                    Z                      Z                                
+                                                                      M
+       |p(τ, Y )| .         |q(τ, η)| dη +               |Y |−2 Y · Dη eiY ·η q(τ, η) dη
+                       |η|<|Y |−1                        |η|>|Y |−1
+
+for some M chosen below. Write w := (1 + τ )α0 (1 − τ )α1 +n−1 , then the first integral is
+bounded by
+                      Z |Y |−1
+                    w          rα0 +α1 rn−2 dr . w|Y |−(n−1)−α0 −α1 .
+                                   0
+In the second integral, we can integrate  R by partsα M        times; each boundary term at |η| =
+    −1
+|Y | can be estimated by w|Y |       −k−1                   +α   −k dη ∼ w|Y |−α0 −α1 −(n−1) for some
+                                           |η|=|Y |−1 |η|
+                                                          0    1
+
+k = 0, . . . , M − 1, and the final bulk integral is bounded from above by
+                 Z                                                     Z ∞
+       w|Y |−M             |η|α0 +α1 −M (1 + |η|)−N dη . w|Y |−M             rα0 +α1 −M +n−2 dr
+                   |η|>|Y |−1                                                     |Y |−1
+                                                                             −α0 −α1 −n+1
+                                                                  . w|Y |
+                           ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                     21
+
+
+as well, provided we choose M > α0 + α1 + n − 1. Altogether, we have thus proved
+                                        1 + τ α0  1 − τ α1 +n−1
+                          |p(τ, Y )| .                              ,            (2.27)
+                                          hY i        hY i
+
+likewise for derivatives along (1 − τ 2 )∂τ and Y β ∂Yα , |β| ≤ |α|.
+   This gives the desired conormality of p at lb and rb away from lb ∩ rb. To prove that
+indeed p ∈ A(α0 ,α1 +n−1) (ff), ff ⊂ X02 , it remains to analyze the behavior of p near the corner
+lb ∩ rb ⊂ X02 , where we pass to the coordinates
+
+                                  1+τ                     1−τ                  Y
+                          ρlb =         ,        ρrb =          ,      Ŷ =        ;
+                                   |Y |                    |Y |               |Y |
+
+these are related to the coordinates τ , ρY := |Y |−1 , Ŷ near ff 0 ∩ ff b ⊂ X020 by ρY = ρlb +ρ
+                                                                                               2
+                                                                                                 rb
+
+          ρlb −ρrb                                                      ∞
+and τ = ρlb +ρrb . While (2.27) thus already gives the desired L -bound for p, it is more
+transparent to write
+                                                  ρ − ρ        2Ŷ    
+                                                    lb    rb
+                          p0 (ρlb , ρrb , Ŷ ) = p           ,
+                                                   ρlb + ρrb ρlb + ρrb
+for the function p in the new coordinates; using (2.24) and (2.26) and the change of variables
+η = (ρlb + ρrb )ζ, one finds
+                                               Z                     ζ                     
+                                        −(n−1)
+             p0 (ρlb , ρrb , Ŷ ) = (2π)             e2iŶ ·ζ ρn−1
+                                                               rb  n      , ρlb |ζ|, ρrb |ζ|  dζ, (2.28)
+                                                Rn−1                  |ζ|
+
+with the pointwise bound
+                                            |p0 | . ραlb0 ραrb1 +n−1                               (2.29)
+from (2.27). Directly differentiating the integral expression (2.28) shows that the derivative
+of p0 along any power of ρlb ∂ρlb , ρrb ∂ρrb , and ∂Ŷ obeys the same pointwise bound in view
+of (2.22). This proves p ∈ A(α0 ,α1 +n−1) (ff).
+  For the polyhomogeneous version, note that for any C, the derivative
+                                                          !
+                                          Y
+                p0,C (ρlb , ρrb , Ŷ ) :=   (ρlb ∂ρlb − z) p0 (ρlb , ρrb , Ŷ )
+                                               (z,k)∈E0
+                                                Re z≤C
+
+
+obeys the bound (2.29) with α0 replaced by C, and so do all derivatives of p0,C along
+any power of ρlb ∂ρlb , ρrb ∂ρrb , ∂Ŷ ; indeed, this follows from (2.23). This, together with an
+                                        0 1      (E ,E +n−1)
+analogous argument at rb, proves p ∈ Aphg                      (ff) and thus finishes the proof.       
+
+
+                           3. Elliptic parametrix construction
+
+  In this section, we shall prove Theorem 1.5 as well as a weaker result (Theorem 3.4)
+when the boundary spectrum is not constant. Thus, P ∈ Ψm       0 12
+                                                          0 (X, Ω X) is fully elliptic at
+the weight α ∈ R in the sense of Definition 1.2.
+22                                                 PETER HINTZ
+
+
+3.1. Constant boundary spectrum. In this section, we assume that the boundary spec-
+trum Specb (P, y) of P is independent of the boundary point y; we denote it by Specb (P ) ⊂
+C × N0 .
+  At first, we focus on the construction of a right parametrix. The usual symbolic para-
+metrix construction produces Q0 ∈ Ψ−m       0 12
+                                     0 (X, Ω X) with the property that
+                                                                               1
+                             P Q0 = I − R0 ,             R0 ∈ Ψ−∞   0 2
+                                                               0 (X, Ω X).
+Passing to reduced normal operators in local coordinates x ≥ 0, y ∈ Rn−1 , η̂ ∈ Sn−2 on the
+0-cosphere bundle, this implies
+                              N̂ (P, y, η̂)N̂ (Q0 , y, η̂) = I − N̂ (R0 , y, η̂).
+We wish to find a residual operator Q1 in the large 0-calculus so that (recalling Proposi-
+tion 2.13)
+                                                                      −∞,(∅,N0 ,∅)                 1
+                N̂ (P, y, η̂)N̂ (Q1 , y, η̂) = N̂ (R0 , y, η̂) ∈ Ψb,sc               ([0, ∞], b Ω 2 ).               (3.1)
+
+   For the analysis of the reduced normal operator, we need to work with weighted b-
+scattering Sobolev spaces. Thus, let
+                                1
+                                        t α                           1
+               0,(α,r)
+             Hb,sc ([0, ∞], b Ω 2 ) :=        (1 + t)−r L2 ([0, ∞], b Ω 2 [0, ∞]), (3.2)
+                                        t+1
+                s,(α,r)            1
+and define Hb,sc ([0, ∞], b Ω 2 ) for s ≥ 0 to consist of those elements of the space (3.2)
+which remain in this space upon application of any elliptic s-th order b-scattering ps.d.o.
+    s,(0,0)           1                       s,(α,r)           1
+in Ψb,sc ([0, ∞], b Ω 2 ); for s < 0, define Hb,sc ([0, ∞], b Ω 2 ) as the space of distributions
+                                                   0,(α,r)              1                   |s|,(0,0)                1
+of the form u1 + Au2 where u1 , u2 ∈ Hb,sc                   ([0, ∞], b Ω 2 ) and A ∈ Ψb,sc             ([0, ∞], b Ω 2 ) is
+elliptic.
+     We shall use the notation of index sets E± , Ec      c c[ c] c       ±
+                                                   ± (j), E± , E± , E± , Eff from Theorem 1.5.
+
+Proposition 3.1 (Inverse of the normal operator). The map
+                                  s,(α,r)                1          s−m,(α,r−m)                   1
+                 N̂ (P, y, η̂) : Hb,sc      ([0, ∞], b Ω 2 ) → Hb,sc               ([0, ∞], b Ω 2 )                  (3.3)
+is invertible for any s, r ∈ R. There exists
+                                             1          −∞,(Ec                              1
+                                                             + ,N0 ,E− +(n−1))
+                    P − ∈ Ψ−m   0 2
+                                                                                   (X, 0 Ω 2 X)
+                                                                    c
+                           0 (X, Ω X) + Ψ0
+
+so that N̂ (P − , y, η̂) = N̂ (P, y, η̂)−1 (the inverse of (3.3)) for all y, η̂.
+
+Proof. We shall construct the difference P − − Q0 by solving (3.1); the choice of the weight
+α will inform the asymptotics at lb and rb. Recall that by Proposition 2.13, N̂ (P, y, η̂) ∈
+ m,(0,m)              1
+Ψb,sc    ([0, ∞], b Ω 2 ) is an elliptic operator with η̂-independent indicial operator I(P, y).
+     • (1) Inverting the b-normal operator. Passing to indicial operators in (3.1), we first solve
+                                         I(P, y)I(Q11 , y) = I(R0 , y).                                              (3.4)
+Passing to indicial families and using the full ellipticity at the weight α as well as the lower
+bound (2.20), we may thus set
+                                      Z
+                                   −1
+                  q11 (y, s) = (2π)            siσ I(P, y, σ)−1 I(R0 , y, σ) dσ.
+                                                 Im σ=−α
+                             ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                                          23
+
+
+Shifting the contour of integration and using the residue theorem, one finds that q11 ∈
+             (E+ ,E− )
+C ∞ (Rn−1
+      y   , Aphg       ([0, ∞]s )) where E+ , E− ⊂ C × N0 are defined around (1.8) (see also
+Corollary 2.16). Using τ = s−1    s+1 and Corollary 2.19, we conclude that there exists
+                              −∞,(E+ ,N0 ,∅,E− +(n−1))             1
+                    Q11 ∈ Ψ00                               (X, 0 Ω 2 X),         I(Q11 ) = q11 .                          (3.5)
+Proposition 2.6 implies that
+                                                                   −∞,(E+ ,N0 ,∅,E− +(n−1))                1
+         R11 := I − P (Q0 + Q11 ) = R0 − P Q11 ∈ Ψ00                                            (X, 0 Ω 2 X).
+Then Proposition 2.12 and equation (3.4) give
+                                                                               −∞,(E+ ,N0 +1,E− )                      1
+    N̂ (R11 , y, η̂) = N̂ (R0 , y, η̂) − N̂ (P, y, η̂)N̂ (Q11 , y, η̂) ∈ Ψb,sc                        ([0, ∞], b Ω 2 ).
+It is important to keep track of the stronger information provided by Lemma 2.17, namely
+that rc11 (y, τ, η) (defined via a partial Fourier transform of the de-densitized Schwartz kernel
+of R11 restricted to ff 0y , or directly in terms of N̂ (R11 , y, η̂) by the formula (2.16)) is an
+                            (E ,E +(n−1))
+element of S (Rn−1
+               η
+                        + −
+                   ; Aphg                     ([−1, 1]τ )) and moreover, by construction, vanishes at
+η = 0.
+  • (2) Solving away the error at lbb . Define the index sets
+                                                                                                ∞
+                                                                                                [
+                                                                
+      Ef
+       ± (0) := E± ∪ E± ,           ± (j + 1) := E± ∪ E± (j) + 1 ,
+                                   Ef                 f                                 Ef
+                                                                                         ± :=         Ef
+                                                                                                       ± (j).              (3.6)
+                                                                                                j=0
+
+We claim that there exists
+                              −∞,(Ef                   1               −∞,(Ef                   1
+                                   + ,N0 ,∅,∅)                              + ,N0 ,∅)
+                   Q12 ∈ Ψ00                     (X, 0 Ω 2 X) = Ψ0                      (X, 0 Ω 2 X)                       (3.7)
+so that the reduced normal operator of the remaining error
+                                                                       −∞,(Ef                                  1
+                                                                            + ,N0 ,∅,E− +(n−1))
+  R12 := I − P (Q0 + Q11 + Q12 ) = R11 − P Q12 ∈ Ψ00                                                (X, 0 Ω 2 X) (3.8)
+has trivial index set at lbb , that is,
+                                                                              −∞,(∅,N0 +1,E− )                     1
+ N̂ (R12 , y, η̂) = N̂ (R11 , y, η̂) − N̂ (P, y, η̂)N̂ (Q12 , y, η̂) ∈ Ψb,sc                     ([0, ∞], b Ω 2 ). (3.9)
+
+  In order to accomplish this, we first make a general observation. If Flbb , Fff b,0 ⊂ C × N0
+                                     −∞,(Flb ,Fff     ,∅)                 1
+are any index sets and B ∈ Ψb,sc       b  b,0
+                                                ([0, ∞], b Ω 2 ), then N̂ (P, y, η̂) ◦ B is to leading
+order at lbb given by the action of I(P, y), lifted to the left factor, on the polyhomogeneous
+expansion of B at lbb . More precisely, consider local coordinates
+                                     t
+                                s = 0 ∈ [0, 1),       t0 ∈ [0, ∞]                                (3.10)
+                                    t
+                                        0 1           0 1
+near lbb ⊂ [0, ∞]2b,sc . Then | dtt dtt0 | 2 = | ds dt 2
+                                                 s t0 | . We define Ilbb (P, y) to have Schwartz kernel
+given by the same formula as I(P, y) in (2.18) but in the s-coordinates, so
+                                                                   ds ds0 1
+                                                    0 s , 0, 0, y
+                                                      
+                                                                              2
+                              Ilbb (P, y) = K    d
+                                                    P     0              0
+                                                                                 .
+                                                        s            s s
+This acts fiberwise (on each fiber of [0, 1) × [0, ∞] → [0, ∞]) on extendible distributions
+with compact support on [0, 1)s × [0, ∞]t0 . With χ ∈ Cc∞ ([0, 1) × [0, ∞]) ⊂ C ∞ ([0, ∞]2b,sc )
+denoting a cutoff, identically 1 near {0} × [0, ∞], we then have
+                                                            −∞,(Flbb +1,Fff b,0 ,∅)              1
+                                                                                    ([0, ∞], b Ω 2 ).
+                                                     
+       χ N̂ (P, y, η̂) ◦ B − Ilbb (P, y) ◦ (χB) ∈ Ψb,sc                                               (3.11)
+24                                               PETER HINTZ
+
+
+This can easily be proved by direct inspection of the integral kernel of N̂ (P, y, η̂) ◦ B.
+     Returning to the task at hand, the first step is to find an operator family B0 (y, η̂) ∈
+  −∞,(Eb (0),N0 +1,∅)              1
+                                                                                    dt0 12
+Ψb,sc +               ([0, ∞], b Ω 2 ), with Schwartz kernel B0 (y, η̂)(s, t0 )| ds
+                                                                                  s t0 |             vanishing for
+s ≥ 21 (using the coordinates (3.10)), so that
+                                                          −∞,(Ef                                 1
+                                                               + (0)+1,N0 +1,E− )
+         N̂ (R11 , y, η̂) − N̂ (P, y, η̂) ◦ B0 (y, η̂) ∈ Ψb,sc                      ([0, ∞], b Ω 2 )         (3.12)
+has index set at lbb improved by 1. In view of (3.11), this holds provided
+                                                                      −∞,(Ef (0)+1,N0 +1,∅)              1
+  χ N̂ (R11 , y, η̂)(st0 , t0 ) − Ilbb (P, y) ◦ B0 (y, η̂)(s, t0 ) ∈ Ψb,sc +                ([0, ∞], b Ω 2 ).
+                                                                  
+
+(Here the arguments of N̂ are t = st0 and t0 .) We can explicitly construct such an operator
+B0 using the (inverse) Mellin transform: with χ0 ∈ Cc∞ ([0, 12 )) identically 1 on [0, 14 ], we
+define
+                                   Z ∞                                        0 −1
+                                                                                    
+                             0          −iσ                        0 0 ds dt      2   ds
+          n(R11 , y, η̂)(σ, t ) :=     s χ0 (s) N̂ (R11 , y, η̂)(st , t )    0
+                                    0                                     s t         s
+and then set
+                                                                                                     ds dt0 12
+                                     Z
+      B0 (y, η̂)(s, t0 ) := (2π)−1             siσ χ0 (s)I(P, y, σ)−1 n(R11 , y, η̂)(σ, t0 ) dσ                .
+                                     Im σ=−α                                                         s t0
+Note then that n(R11 , y, η̂)(σ, t0 ) is meromorphic in σ with divisor E+ , and thus the integrand
+defining B0 (y, η̂) is meromorphic and its divisor in Im σ > −α is contained in E+ ∪ E+ =
+Ef
+ + (0). For later use, we note that if we define
+
+                                              α0 :=     min Re z                                             (3.13)
+                                                      (z,k)∈E+
+
+and let  ∈ (0, 1) be such that Re z ∈
+                                     / (α0 −, α0 ) for all (z, k) ∈ E0 , then we may equivalently
+integrate over Im σ = −(α0 − 2 ).
+   Having thus arranged (3.12), we next show that the family B0 (y, η̂) is the reduced nor-
+mal operator of an element of the large extended 0-calculus. With the partially Fourier
+transformed Schwartz kernels p̂ and rc      11 of the normal operators of P, R11 at hand, we need
+                                                                                              0
+to study (cf. (2.16) relative to B0 , and note that tt0 = 1−τ     1+τ
+                                                                       when τ = t−t     t+t0 )
+                     1 − τ n−1  dt dt0 − 1  η  1 + τ                                   
+    (0)                                        2                            1
+   q12 (y, τ, η) :=                              B   y,                   ,   |η|(1    − τ  )
+   d
+                                                   0
+                        2             t t0               |η|      1−τ 2
+                    1 − τ n−1          Z            1 + τ iσ  1 + τ 
+                 =               (2π)−1                           χ0
+                       2                   Im σ=−α 1 − τ               1−τ
+                                                             −1
+                                                                              η 
+                                                                                       σ, 12 |η|(1 − τ ) dσ
+                                                                                                        
+                                              × I(P, y, σ) n R11 , y,
+                                                                              |η|
+                    1 − τ n−1  1 + τ 
+                 =               χ0           (2π)−1
+                       2Z             1−τ
+                                   1 + τ iσ
+                     ×                          I(P, y, σ)−1
+                          Im σ=−α 1 − τ
+                              Z ∞                                  s0 − 1                      1 − τ  ds0
+                           ×       s0−iσ χ0 (s0 )(1 + s0 )n−1 rc
+                                                               11   y,          , (s 0
+                                                                                       +  1)         η      dσ.
+                               0                                       s0 + 1                     2      s0
+                                 ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                                   25
+
+                                          0
+Changing variables via κ = ss0 −1        0    1+κ
+                               +1 (i.e. s = 1−κ ), this equals
+    1 − τ n−1  1 + τ 
+                χ0        (2π)−1
+       2 Z         1−τ                        Z ∞
+                    1 + τ iσ
+                                           −1      1 + κ −iσ                       2 dκ
+        ×                       I(P, y, σ)                    r̃11 y, κ, (1 − τ )η         dσ,
+            Im σ=−α 1 − τ                      0   1−κ                              1 − κ2
+                            1+κ 1−κ −(n−1)              ζ
+where r̃11 (y, κ, ζ) = χ0 ( 1−κ )( 2 )     rc
+                                            11 (y, κ, 1−κ ) is supported in κ < 0 and thus lies in
+                                             (E+ ,∅)
+                                     S Rζ ; Aphg
+                                                                
+                                                     ([−1, 1]κ )
+with smooth dependence on y ∈ Rn−1 . We thus conclude that
+                      (0)                      (Ef
+                                                 + (0),∅)
+                     q12 (y, τ, η) ∈ S Rn−1
+                                                                     
+                                            ; Aphg        ([−1, 1]τ )
+                     d
+                                        η
+
+inherits the smooth dependence on η across η = 0 from rc11 (y, τ, η), and like the latter
+vanishes at η = 0. By (the proof of) the second part of Lemma 2.17, this implies the
+existence of an element of
+                  (0)       −∞,(Ef                         1
+                                 + (0),N0 ,∅,∅)                                  (0)
+               Q12 ∈ Ψ00                           (X, 0 Ω 2 X),        N̂ (Q12 , y, η̂) = B0 (y, η̂).
+Thus, setting
+                           (0)                     (0)     −∞,(Ef                         1
+                                                                + (0),N0 ,∅,E− )
+                         R11 := R11 − P Q12 ∈ Ψ00                                  (X, 0 Ω 2 X),
+                (0)                    −∞,(Ef (0)+1,N +1,E )               1
+we have N̂ (R11 , y, η̂) ∈ Ψb,sc +  0    −
+                                           ([0, ∞], b Ω 2 ), and indeed the sharper regular-
+ity across η = 0 captured by Lemma 2.17.
+                                                                                   (0)
+   We then solve away the improved leading order term of R11 at lbb using the same argu-
+ment, but now taking the Mellin transform along a contour Im σ = −α0 lower in the complex
+plane. Concretely, with α0 defined by (3.13), we have α0 + 1 = min(z,k)∈Ef+ (0)+1 Re z; we
+then pick  ∈ (0, 1) such that no (z, k) ∈ Ef
+                                            + (0) + 1 has real part in (α0 + 1 − , α0 + 1), and
+take α0 = α0 + 1 − 2 . Setting
+                      E 0 (1) := (Ef
+                                   + (0) + 1) ∪ {(z, k) ∈ E : Re z ≥ α0 + 1} ⊂ E+ (1),
+                                                                               f
+                                                         −∞,(E 0 (1),N0 +1,∅)              1
+this produces an operator B1 (y, η̂) ∈ Ψb,sc                                    ([0, ∞], b Ω 2 ) in the range of the
+                                                         (1)
+reduced normal operator map, and indeed with q12 defined analogously to (2.16) (relative
+                                                        d
+to B1 ) satisfying
+                (1)                      (E 0 (1),∅)                (1)
+               q12 (y, τ, η) ∈ S Rn−1
+                                                                
+                                      ; Aphg         ([−1, 1]τ ) , q12 (y, τ, 0) = 0,
+               d                                                   d
+                                  η
+with the property that
+       (1)                       (0)                                        −∞,(E 0 (1)+1,N0 +1,E− )                1
+  N̂ (R11 , y, η̂) := N̂ (R11 , y, η̂) − N̂ (P, y, η̂)B1 (y, η̂) ∈ Ψb,sc                               ([0, ∞], b Ω 2 ).
+Note that E 0 (1) + 1 ⊂ {(z, k) ∈ Ef
+                                   + (1) + 1 : Re z ≥ α0 + 2} encodes one more order of decay
+                                                              (0)
+than the index set E+ (0) + 1 of the previous error term R11 .
+                     f
+   Proceeding iteratively, we obtain a sequence of partially Fourier transformed, de-densi-
+tized Schwartz kernels
+             (j)                      (E 0 (j),∅)                (j)
+            q12 (y, τ, η) ∈ S Rn−1
+                                                             
+                                   ; Aphg         ([−1, 1]τ ) , q12 (y, τ, 0) = 0,
+            d                                                   d
+                               η
+
+                      E 0 (j) := (E 0 (j − 1) + 1) ∪ {(z, k) ∈ E : Re z ≥ α0 + j} ⊂ Ef
+                                                                                     + (j),
+26                                                  PETER HINTZ
+
+                                                                              −∞,(E 0 (j),N0 +1,∅)                    1
+corresponding to reduced normal operators Bj (y, η̂) ∈ Ψb,sc                                            ([0, ∞], b Ω 2 ) via
+the relationship (2.16), so that
+      (j)                 (j−1)                                             −∞,(E 0 (j)+1,N0 +1,E− )                      1
+ N̂ (R11 , y, η̂) := N̂ (R11         , y, η̂) − N̂ (P, y, η̂)Bj (y, η̂) ∈ Ψb,sc                            ([0, ∞], b Ω 2 ).
+
+                                                  (j)
+  We then asymptotically sum the q12 , j = 0, 1, 2, . . ., at τ = −1; noting that S (Rn−1 ) =
+ ∅
+Aphg (Rn−1 ), this is a standard asymptotic sum for polyhomogeneous conormal distributions
+on [−1, 0)τ × Rn−1 . Thus, there exists q12 = q12 (y, τ, η),
+                                          (Ef
+                    X (j)
+                                            + ,∅)
+                       q12 ∈ S Rηn−1 ; Aphg
+                                                             
+              q12 ∼                               ([−1, 1]τ ) ,                       q12 (y, τ, 0) = 0,
+                       j≥0
+
+with smooth y-dependence, corresponding to a reduced normal operator
+                                                             −∞,(Ef                               1
+                                                                  + ,N0 +1,∅)
+                     B(y, η̂) := N̂ (Q12 , y, η̂) ∈ Ψb,sc                       ([0, ∞], b Ω 2 )
+of an operator Q12 as in (3.7), so that (3.8)–(3.9) hold. While (3.8) states that the restriction
+of the Schwartz kernel of R12 to ff 0 has index set Ef             0    0
+                                                            + at lb ∩ ff , Lemma 2.17 and the
+membership (3.9) show that this can be improved to the index set ∅. Thus, we have
+                                     
+        N̂ P (Q0 + Q11 + Q12 ), y, η̂ = I − N̂ (R3 , y, η̂),
+                       −∞,(∅,N0 ,∅,E− +(n−1))               1            −∞,(∅,N0 ,E− +(n−1))                 1
+              R3 ∈ Ψ00                             (X, 0 Ω 2 X) = Ψ0                                  (X, 0 Ω 2 X),
+                                                         −∞,(∅,N0 +1,E− )                   1
+              N̂ (R3 , y, η̂) = N̂ (R12 , y, η̂) ∈ Ψb,sc                    ([0, ∞], b Ω 2 ),
+
+  • (3) Solving away the error at ff b,0 . We now solve away the error R3 using an asymptotic
+Neumann series argument. To this end, note that by Proposition 2.12, we have
+                                             −∞,(∅,N0 ,∪j (E− +(n−1)))            1
+                                R3j ∈ Ψ0                                 (X, 0 Ω 2 X),
+                                                          −∞,(∅,N0 +j,Ec                                  1
+                                                                       − (j)+(n−1))
+              N̂ (R3j , y, η̂) = N̂ (R3 , y, η̂)j ∈ Ψb,sc                                ([0, ∞], b Ω 2 )             (3.14)
+
+for any j ∈ N, where ∪j E = E ∪ · · · ∪ E (j extended unions). The stated membership of R3j
+shows that Lemma 2.17 is applicable, and in view of the stated membership of N̂ (R3j , y, η̂),
+we may replace R3j by an operator
+                                       (j)      −∞,(∅,N0 ,Ec                    1
+                                                           − +(n−1))
+                                     R3 ∈ Ψ0                           (X, 0 Ω 2 X)
+                               (j)                                                              (j)
+with N̂ (R3j , y, η̂) = N (R3 , y, η̂); the point is that the index set of R3 at rb is fixed.
+                                                                (j)
+   We wish to take an asymptotic sum of N̂ (R3 , y, η̂) at ff b,0 while remaining in the range
+of the reduced normal operator map; this is most easily done by working with the partially
+                                                  (j)
+Fourier transformed restricted Schwartz kernels R3 |ff 0 ,
+                          (j)                      (∅,Ec +(n−1))
+                         r3 (y, τ, η) ∈ S Rηn−1 ; Aphg −
+                                                                            
+                                                                 ([−1, 1]τ ) .
+                         d
+
+                                          (j)
+Note that by (2.16) and (3.14), we have |r3 (y, τ, η)| . (1 + τ )N (1 − τ )β0 +(n−1) |η|j for
+                                         d
+                                                      (j)
+|η| < 1, and with β0 < Re Ec
+                           − and N ∈ R; but since r3 is smooth in η, this implies that
+                                                    d
+                                  ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                                     27
+
+ (j)
+r3 in fact vanishes together with all its derivatives of order ≤ j − 1 at η = 0. We record
+d
+this as
+                         (j)                (∅,Ec +(n−1))
+                       r3 ∈ I j S Rηn−1 ; Aphg −
+                                                                     
+                                                          ([−1, 1]τ ) ,
+                       d
+
+where I j S (Rn−1 ) is the space of Schwartz functions vanishing at 0 together with all their
+derivatives of order ≤ j − 1.
+                                              (j)
+  We can thus asymptotically sum the r3 at η = 0, obtaining
+                                             d
+
+                                         (∅,Ec +(n−1))
+               r̃3 (y, τ, η) ∈ S Rn−1
+                                                                  
+                                  η   ; Aphg −         ([−1, 1]τ ) ,
+                           N −1
+                                   (j)               (∅,Ec +(n−1))
+                           X
+                                  r3 ∈ I N S Rn−1 ; Aphg −
+                                                                            
+                   r̃3 −                                           ([−1, 1]) ,                            N ∈ N.
+                                  d
+                           j=1
+
+Upon taking the inverse Fourier transform of r̃3 in η, we obtain, upon extension off ff 0 , an
+operator
+                     −∞,(∅,N0 ,Ec                        1
+                                − +(n−1))
+          R̃3 ∈ Ψ0                              (X, 0 Ω 2 X),                                                             (3.15)
+                                 N −1
+                                                                 −∞,(∅,N0 +N,Ec                       1
+                                                                              −)
+                                        N̂ (R3j , y, η̂) ∈ Ψb,sc
+                                 X
+          N̂ (R̃3 , y, η̂) −                                                          ([0, ∞], b Ω 2 ),          N ∈ N.
+                                  j=1
+
+Therefore, I + R̃3 is an approximate inverse of I − R3 on the reduced normal operator level,
+in the sense that
+                                 (I − R3 )(I + R̃3 ) = I − R0
+where
+                            −∞,(∅,N0 ,Ec                          1
+                                       − +(n−1))
+                  R0 ∈ Ψ0                            (X, 0 Ω 2 X),
+                                                                          1                                      1
+                                                                                                                          (3.16)
+                                         −∞,(∅,∅,Ec
+                                                  −)
+                  N̂ (R0 , y, η̂) ∈ Ψb,sc              ([0, ∞], b Ω 2 ) = Ψ−∞,(∅,E− ) ([0, ∞], b Ω 2 ).
+                                                                                            c
+
+
+   • (4) Full right parametrix. The memberships (3.5) and (3.7) give Q0 + Q11 + Q12 ∈
+              1             −∞,(Ef ,N ,E +(n−1))                      1
+Ψ−m      0 2
+  0 (X, Ω X) + Ψ0
+                           + 0 −
+                                         (X, 0 Ω 2 X). Enlarging the index set of this operator
+as well as of (3.15) at rb to Ef
+                               − + (n − 1) for symmetry reasons (already having in mind the
+construction of a left parametrix below), Proposition 2.2 shows that
+                                                           −∞,Ẽ              1                  00          1
+              (Q0 + Q11 + Q12 )(I + R̃3 ) ∈ Ψ−m   0 2
+                                             0 (X, Ω X) + Ψ0     (X, 0 Ω 2 X),
+with Ẽ 00 = (Ẽlb , Ẽff0 , Ẽrb
+                               0 ) where we can take
+
+
+                                  Ẽff0 = N0 ∪ Ef                                        0
+                                                                
+        Ẽlb = Ef
+                + ∪ E+ ,
+                    f                           + + E− + (n − 1) ,
+                                                    f                                  Ẽrb = (Ef
+                                                                                                − ∪ E− ) + (n − 1).
+                                                                                                    f
+
+Setting Ẽ 0 = (Ẽlb , N0 , Ẽrb
+                              0 ), extension off ff gives an operator
+
+                                                        −∞,Ẽ1                    0          1
+                                   Q01 ∈ Ψ−m   0 2
+                                          0 (X, Ω X) + Ψ0     (X, 0 Ω 2 X)                                                (3.17)
+with the property that
+                                            N (P Q01 , y, η̂) = I − N (R0 , y, η̂)
+with R0 as in (3.16).
+28                                                      PETER HINTZ
+
+
+   • (5) Left parametrix; true inverse. Analogous arguments (or application of the right
+parametrix construction to P ∗ followed by taking adjoints) produce a left parametrix Q̃01
+in the same space as Q01 in (3.17) with
+          N (Q̃01 P, y, η̂) = I − N (R̃0 , y, η̂),
+                         −∞,(Ef                     1                                                                  1
+                              + ,N0 ,∅)
+                R̃0 ∈ Ψ0                  (X, 0 Ω 2 X),             N̂ (R̃0 , y, η̂) ∈ Ψ−∞,(E+ ,∅) ([0, ∞], b Ω 2 ).
+                                                                                                 f
+
+
+                                      s−m,(α,r−m)                       1                                                       1
+     Since N̂ (R0 , y, η̂) maps Hb,sc                   ([0, ∞], b Ω 2 ) (for any s, r) into A∅phg ([0, ∞], b Ω 2 ), it
+                                       s−m,(α,r−m)                          1
+is a compact operator on Hb,sc                          ([0, ∞], b Ω 2 X); similarly, N̂ (R̃0 , y, η̂) is a compact
+                    s,(α,r)                1                                                    ∞,(α+,∞)                   1
+operator on Hb,sc  ([0, ∞], b Ω 2 ) (as it maps this space into Hb,sc                                        ([0, ∞], b Ω 2 ) for
+ > 0 chosen so small that α +  < Re Ef  + ). Therefore,
+                                       s,(α,r)                  1               s−m,(α,r−m)                  1
+                    N̂ (P, y, η̂) : Hb,sc        ([0, ∞], b Ω 2 ) → Hb,sc                     ([0, ∞], b Ω 2 )              (3.18)
+
+is Fredholm, with approximate right, resp. left inverse N̂ (Q01 , y, η̂), resp. N̂ (Q̃01 , y, η̂). The
+full ellipticity assumption on P now implies that N̂ (P, y, η̂) has trivial kernel and cokernel
+(for the particular value of α, but for any s, r), and thus is invertible. The Schwartz kernel
+of the inverse of (3.18) can then be related to the left and right parametrices constructed
+above via
+ N̂ (P, y, η̂)−1 = N̂ (Q01 , y, η̂) + N̂ (Q̃01 , y, η̂)N̂ (R0 , y, η̂) + N̂ (R̃0 , y, η̂)N̂ (P, y, η̂)−1 N̂ (R0 , y, η̂).
+                                                                                                                  (3.19)
+     We first claim that
+                                                                                                            1
+                    N̂ (R̃0 , y, η̂)N̂ (P, y, η̂)−1 N̂ (R0 , y, η̂) ∈ Ψ−∞,(E+ ,E− ) ([0, ∞], b Ω 2 ),                       (3.20)
+                                                                                     f f
+
+
+with smooth dependence on y and η̂. Indeed, the Schwartz kernel of (3.20) can be computed
+by applying N̂ (P, y, η̂)−1 and then the (smoothing) operator N (R̃0 , y, η̂) to the restrictions
+of the Schwartz kernel of N (R0 , y, η̂) to level sets of t0 (see step (6) below for a more delicate
+version of this argument); the statement (3.20) follows from this description. Smoothness in
+y and η̂ follows by direct differentiation and repeated application of (the inverse of) (3.18).
+     By Proposition 2.20 then, the operator (3.20) lies in the range of the reduced normal
+                                                                                −∞,(Ef ,N ,Ef +(n−1))             1
+operator; it is equal to N (R00 , y, η̂) for some R00 ∈ Ψ0 + 0 −
+                                                                      (X, 0 Ω 2 X). Taking
+ −                                    0      0 0    00
+P to be an extension off ff of Q1 + Q̃1 R + R (cf. (3.19)), we have thus shown that
+                                                                              −∞,Ẽ   1                            1
+          N̂ (P, y, η̂)−1 = N̂ (P − , y, η̂),            P − ∈ Ψ−m   0 2
+                                                                0 (X, Ω X) + Ψ0     (X, 0 Ω 2 X),
+                                              0 ∪ (E
+where Ẽ = (Ẽlb , N0 , Ẽrb ) with Ẽrb := Ẽrb     − + (n − 1)) in view of Proposition 2.2.
+                                                   f
+   • (6) Sharpening of the index sets. We first claim that the index set of P − |ff at lb is
+contained in Ec                                                    −
+                 + ; to prove this, we need to show that N̂ (P , y, η̂) has index set E+ at lbb
+                                                                                      c
+                                            0                                   ∞
+for all y, η̂. For this purpose, fix t0 ∈ (0, ∞) and a cutoff function χ ∈ Cc ([0, ∞)) with
+χ(t) = 1 for t < 12 t00 and χ(t) = 0 for t > 34 t00 . In the coordinates t ≥ 0, t0 ∈ (0, ∞) on
+[0, ∞]2b,sc near lbb \ (ff b,0 ∪ ff b,∞ ), the cut-off restriction
+
+                                                            1                             dt0 − 21
+        qt00 (t) := χ(t)p−
+                         t0
+                            (t) ∈ AẼphg
+                                      lb
+                                         ([0, t00 )t , b Ω 2 ),             p−
+                                                                             t0
+                                                                                (t) :=             N̂ (P − , y, η̂)(t, t00 ),
+                              0                                                 0          t0
+                             ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                               29
+
+
+lies in the approximate nullspace of N̂ (P, y, η̂); to wit,
+                                                                                          1
+        N̂ (P, y, η̂)qt00 = χN̂ (P, y, η̂)p−  + [N̂ (P, y, η̂), χ]p−  ∈ A∅phg [0, ∞), b Ω 2 [0, ∞) .
+                                                                                                  
+                                           t00                     t0 0
+
+Here we used that N̂ (P, y, η̂)p−
+                                t00
+                                    is supported at t = t00 and thus outside of supp χ; and for
+the second term we also used that the Schwartz kernel of [N̂ (P, y, η̂), χ] vanishes to infinite
+order at all boundary hypersurfaces of [0, ∞]b,sc and is supported in t, t0 < t00 . But as in
+step (2) of the proof, we can then use the (inverse) Mellin transform and the indicial family
+                        Ec               1
+                      +
+to show that qt00 ∈ Aphg ([0, ∞), b Ω 2 [0, ∞)). This proves the claim. By extension off ff, we
+may thus replace the index set Ẽlb of P − at lb by Ec  +.
+  The index set of P − |ff at rb can be similarly improved by using the fact that
+                                    N̂ (P, y, η̂)∗ N̂ (P − , y, η̂)∗ = 0,
+                                                                               1
+where we define adjoints with respect to the L2 ([0, ∞], b Ω 2 ) inner product. Note that
+(z, k) ∈ Specb (N̂ (P, y, η̂)∗ ) if and only if (−z̄, k) ∈ Specb (N̂ (P, y, η̂)); indeed, the inverse of
+
+                              I N̂ (P, y, η̂)∗ , y, σ = I N̂ (P, y, η̂), y, σ̄
+                                                                              
+
+has a pole at −iz of order ≥ k + 1 iff iz̄ is a pole of I(N̂ (P, y, η̂), y, σ)−1 of order ≥ k + 1.
+We thus conclude that P ∗ is fully elliptic at the weight −α, and moreover that
+       {(z, k) ∈ Specb (N̂ (P, y, η̂)∗ ) : Re z > −α}
+             = {(−z, k) : (z̄, k) ∈ Specb (N̂ (P, y, η̂)), Re z < α} = {(z̄, k) : (z, k) ∈ E− }.
+
+  On the other hand, the index set of N̂ (P − , y, η̂)∗ at lbb is {(z̄, k) : (z, k) ∈ Ẽrb }. Following
+the previous arguments thus shows that we can shrink the index set of N̂ (P − , y, η̂)∗ at lbb
+to the set of (z, k) so that (z̄, k) ∈ Ec
+                                        − ; that is, we can replace Ẽrb by E− . The proof is
+                                                                                    c
+complete.                                                                                             
+
+End of proof of Theorem 1.5. We may now apply Proposition 3.1 to the task (3.1): we set
+                   −∞,(Ec
+                        + ,N0 ,E− +(n−1))           1
+Q1 = P − R0 ∈ Ψ0                            (X, 0 Ω 2 X). We then have
+                               c
+
+
+                                                                    −∞,(Ec                              1
+                                                                         + ,N0 +1,E− +(n−1))
+     P (Q0 + Q1 ) = I − R1 ,          R1 := R0 − P Q1 ∈ Ψ0                                      (X, 0 Ω 2 X),
+                                                                                  c
+
+
+since all normal operators of R1 vanish (see also Remark 2.18).
+   • Solving away the error at lb. This is analogous to the corresponding step in the inver-
+sion of the normal operator and involves, via the Mellin transform, the inversion of the
+                                                                  −∞,(Ec
+                                                                       + ,N0 +1,∅)          1
+indicial family I(P, y, σ). Thus, there exists Q2 ∈ Ψ0                               (X, 0 Ω 2 X) so that
+                                                                          −∞,(∅,N0 +1,Ec                    1
+                                                                                       − +(n−1))
+  P (Q0 + Q1 + Q2 ) = I − R2 ,               R2 := R1 − P Q1 ∈ Ψ0                                  (X, 0 Ω 2 X).
+
+  Here, naive accounting of index sets would suggest merely
+                                            −∞,(Ef                         1
+                                                 + (0),N0 +1,∅)
+                                 Q2 ∈ Ψ0                          (X, 0 Ω 2 X),
+where we recall (3.6). The fact that we can take Ec+ as the index set of Q2 at lb can be
+seen by adapting the argument in step (6) of the proof of Proposition 3.1 to the 0-setting;
+30                                                      PETER HINTZ
+
+
+the only difference is that now we need to localize also in the boundary variables. Thus,
+denote the Schwartz kernel of Q0 + Q1 + Q2 by
+                                                dx dy dx0 dy 0 21
+                                         q(x, y, x0 , y 0 )          ,
+                                                 x xn−1 x0 x0n−1
+fix z00 = (x00 , y00 ) with x00 > 0 and y00 ∈ Rn−1 , and consider the restriction
+                                                            dx dy 12    Ef
+                                                                         + (0)
+                                                                                       1
+                          qz00 = q(−, −, x00 , y00 )            n−1
+                                                                     ∈ Aphg    (X, 0 Ω 2 X)
+                                                            x x
+Let
+                         K = [0, x00 )x × {y ∈ Rn−1 : |y − y00 | < x00 }
+and fix a sequence of cutoff functions χ0 , χ1 , . . . ∈ Cc∞ (K) so that
+              χj (x, y) = 1,         x ≤ 21 x00 ,       |y − y00 | < 12 x00 ;     supp χj ⊂ {χj−1 = 1}.
+                         Ef (0)             1
+                    +
+We have χ0 qz00 ∈ Aphg (K, 0 Ω 2 K). We claim that, for j ∈ N0 ,
+                                                                                                     1
+                    χj+1 P (χj qz00 ) = χj+1 P qz00 + χj+1 [P, χj ]qz00 ∈ A∅phg (K, 0 Ω 2 K).                               (3.21)
+Indeed, for the first term, we note that P qz00 is given by the restriction of the Schwartz
+kernel of I − R2 to (x0 , y 0 ) = z00 (ignoring half-density factors) and thus vanishes to infinite
+order at ∂X and has singular support equal to (x, y) = z00 , thus outside of supp χj+1 . For
+                                                        m−1,(∅,∅,∅)         1
+the second term, note simply that χj+1 [P, χj ] ∈ Ψ0                (X, 0 Ω 2 X) and use Lemma 2.4.
+Starting with j = 0 in (3.21) and passing to indicial operators shows that χ0 qz00 must lie in
+     E
+  +
+Aphg up to an error term in Aα0 +1 where α0 was defined in (3.13). Using this information
+                                                                  Ec (1)
+                                                +
+in equation (3.21) with j = 1 gives χ1 qz00 ≡ Aphg                         mod Aα0 +2 ; and upon using induction,
+                                          Ec            1
+                              +
+we conclude that χ∞ qz00 ∈ Aphg  (K, 0 Ω 2 K) where χ∞ ∈ Cc∞ (K) has supp χ∞ ⊂ {χj = 1}
+for all j. Since we can take χ∞ to be equal to 1 in a neighborhood of (0, y00 ), and since x00
+and y00 were arbitrary, we conclude that we can reduce the index set of Q2 at lb to Ec  + , as
+claimed.
+  • Solving away the error at ff. This is again an asymptotic Neumann series argument.
+                  [
+     −∞,(∅,N0 +1,Ec
+                  − +(n−1))         1
+                            (X, 0 Ω 2 X) 3 R̃2 ∼ ∞    j                   c[
+                                                P
+Let Ψ0                                           j=1 R2 , where we recall E− = E− ∪ (E− +
+                                                                               c     c
+                                                                                                                        1
+1) ∪ · · · . Then Proposition 2.2 and the fact that Q0 + Q1 + Q2 ∈ Ψ−m   0 2
+                                                                    0 (X, Ω X) +
+     −∞,(Ec
+          + ,N0 ,E− +(n−1))          1
+                              (X, 0 Ω 2 X) give
+                 c
+Ψ0
+                                                                                         − c  ]
+                                                                     1          −∞,(Ec
+                                                                                     + ,Eff ,E− )
+                                                                                        c                  1
+         Q := (Q0 + Q1 + Q2 )(I + R̃2 ) ∈ Ψ−m   0 2
+                                           0 (X, Ω X) + Ψ0                                          (X, 0 Ω 2 X);           (3.22)
+and we have
+                                                  [
+                                         −∞,(∅,∅,Ec
+                                                  − +(n−1))
+                                                                           1                [                       1
+                                                                (X, 0 Ω 2 X) ⊂ Ψ−∞,(∅,E− +(n−1)) (X, 0 Ω 2 X).
+                                                                                            c
+         P Q = I − R,          R ∈ Ψ0
+
+   The construction of a left parametrix is analogous, or one can take Q0 to be the adjoint
+of a full right parametrix for P ∗ . The proof of Theorem 1.5 is complete.               
+Remark 3.2 (Index set at the right boundary). The index set of the right parametrix Q at
+rb can in general not be reduced without modifying Q. Indeed, note that one can add to Q
+                 −∞,(∅,F )         1
+any element of Ψ0          (X, 0 Ω 2 X) for any index set F, and one will still have P Q = I − R
+                                ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                                       31
+
+
+with R fully residual. That is, sharpening Q at rb to a smaller index set requires either
+more careful bookkeeping or a suitable modification of Q. (An analogous comment applies
+to the index set of the left parametrix Q0 at lb.)
+                                                                                          1
+  Relative to the intrinsic L2 -space on 0- 21 -densities L2 (X, 0 Ω 2 X), we define weighted 0-
+Sobolev spaces in the usual manner. Thus, let ρ ∈ C ∞ (X) denote a boundary defining
+function. For a ∈ R and s ≥ 0, we then set
+                       1                                  1                       1
+        ρa H0s (X, 0 Ω 2 X) = u = ρa u0 : u0 ∈ L2 (X, 0 Ω 2 X), Au0 ∈ L2 (X, 0 Ω 2 X) ,
+                             
+
+                            1
+where A ∈ Ψs0 (X, 0 Ω 2 X) has an elliptic principal symbol; and for s < 0, we define the
+                     1                                                                  1
+space ρa H0s (X, 0 Ω 2 X) to consist of all sums u0 + Au1 where u0 , u1 ∈ ρa L2 (X, 0 Ω 2 X), with
+       |s|        1
+A ∈ Ψ0 (X, 0 Ω 2 X) any (fixed) operator with an elliptic principal symbol. We remark
+                1          n−1           1
+that L2 (X, 0 Ω 2 X) = ρ 2 L2 (X, b Ω 2 X) (with equivalent norms), similarly for weighted
+0-Sobolev spaces valued in b- 12 -densities.
+                                                                                                                      1
+Corollary 3.3 (Generalized inverse). Suppose X is compact. Let P ∈ Ψm    0 2
+                                                                    0 (X, Ω X) be
+fully elliptic at the weight α. Then
+                                    n−1             1                     n−1                  1
+                      P : ρα− 2 H0s (X, 0 Ω 2 X) → ρα− 2 H0s−m (X, 0 Ω 2 X)                                               (3.23)
+                        1                                   1
+(i.e. P : ρα H0s (X, b Ω X) → ρα H0s−m (X, b Ω X)) is a Fredholm operator. Denote by
+                        2                                   2
+
+                                    n−1                 1                       n−1            1
+                      G : ρα− 2 H0s−m (X, 0 Ω 2 X) → ρα− 2 H0s (X, 0 Ω 2 X)
+its generalized inverse; that is, G|(ran P )⊥ ≡ 0, and for f ∈ ran P we set Gf = u where u
+is the unique solution of P u = f with u ⊥ ker P ; here, orthogonal complements are defined
+                        n−1           1
+with respect to the ρα− 2 L2 (X, 0 Ω 2 X) inner product. Then, with index sets defined as in
+Theorem 1.5, we have
+                                1          −∞,(Ec                                                             1
+                                                + ∪ (E− +2α),Eff ,(E− ∪ (E+ −2α)+(n−1))
+          G ∈ Ψ−m   0 2
+                                                                                                   (X, 0 Ω 2 X),
+                                                     c             c     c
+               0 (X, Ω X) + Ψ0
+                          c]    c]                  12
+where with Ecff := N0 ∪ (E+ + E− + (n − 1)) we put
+                                                                                    
+      Eff = Ec   ∪   E   +
+                            c[
+                            2(E  − α) ∪ 2(Ec[ + α) + (n − 1) ∪ Ec] + Ec] + (n − 1) .
+              ff      ff
+                     c
+                               +            −                      +     −
+
+Furthermore, the orthogonal projections Π = I − GP to the nullspace of P in (3.23) and
+Π0 = I − P G to the orthogonal complement of the range of P satisfy
+                                                                                      1
+                                    Π ∈ Ψ−∞,(E+ ,E+ −2α+(n−1)) (X, 0 Ω 2 X),
+                                                c c
+
+                                                                                      1
+                                                                                                                          (3.24)
+                                    Π0 ∈ Ψ−∞,(E− +2α,E− +(n−1)) (X, 0 Ω 2 X).
+                                                c           c
+
+                                                                1                −∞,(Ec
+                                                                                      + ,Eff ,E− +(n−1))          1
+If P is invertible, then G = P −1 ∈ Ψ−m   0 2                                                              (X, 0 Ω 2 X).
+                                                                                         c c
+                                     0 (X, Ω X) + Ψ0
+
+Proof. Let Q, Q0 , R, R0 be as in Theorem 1.5. Thus P Q = I − R, with R a compact opera-
+           n−1              1                     n−1              1                    1
+tor on ρα− 2 H0s−m (X, 0 Ω 2 X) (since it maps ρα− 2 H0s−m (X, 0 Ω 2 X) → A∅phg (X, 0 Ω 2 X),
+                                                                    n−1                    1
+and the inclusion of this space back into ρα− 2 H0s−m (X, 0 Ω 2 X) is compact); likewise
+                                          n−1        1
+Q0 P = I − R0 , with R0 compact on ρα− 2 H0s (X, 0 Ω 2 X) (as it maps this space into
+  12We make no attempt to optimize the index set E
+                                                      ff here. We merely point out that Eff is equal to the
+union of N0 with an index set all of whose elements (z, k) have Re z > n − 1.
+32                                                 PETER HINTZ
+
+              1                                                                                   n−1   1
+Aα+ (X, 0 Ω 2 X) for some small  > 0, the inclusion of which into ρα− 2 H0s (X, 0 Ω 2 X)
+is compact). Therefore, P is Fredholm.
+                                                                                                        1
+     Now, every u ∈ ker P in the domain of (3.23) satisfies u = −R0 u ∈ Aα (X, 0 Ω 2 X);
+                                                       Ec               1
+                                       +
+but then P u = 0 in fact implies u ∈ Aphg (X, 0 Ω 2 X) in view of the same arguments as
+                                                       Ec               1
+                                            +
+around (3.21). Thus, if u1 , . . . , uN ∈ Aphg (X, 0 Ω 2 X) is an orthonormal basis of ker P ,
+                                       PN
+then the orthogonal projection Π = j=1 h−, uj i α− n−1 2 0 1 uj to ker P has Schwartz
+                                                                    ρ       2   L (X, Ω 2 X)
+kernel
+                                                       N
+                                                       X
+                              X × X 3 (z, z 0 ) 7→              uj (z)ρ0−2α+(n−1) uj (z 0 ),
+                                           j=1
+       0
+where ρ is the lift of the boundary defining function of X to the second factor. This implies
+the membership of Π in (3.24).
+   To control Π0 , we consider its adjoint (Π0 )∗ = I − G∗ P ∗ , which is the orthogonal
+                              n−1          1
+projection to ker P ∗ in ρ−α+ 2 L2 (X, 0 Ω 2 X). A calculation based on the relationship
+0 ΩX = ρ−(n−1) b ΩX shows that the boundary spectrum of P ∗ ∈ Ψm (X, 0 Ω 12 X) is given by
+                                                                    0
+                           ∗
+                                
+                   Specb (P ) = (z, k) : (−z̄ + (n − 1), k) ∈ Specb (P ) .           (3.25)
+                     n−1                 1
+Now, if v ∈ ρ−α+ 2 L2 (X, 0 Ω 2 X) ∩ ker P ∗ , then
+                                                                                           1
+                           v = Q∗ P ∗ v + R∗ v = R∗ v ∈ A−α+(n−1) (X, 0 Ω 2 X).
+But by (3.25), the smallest index set containing all elements (z, k) ∈ Specb (P ∗ ) with Re z >
+−α+(n−1) is equal to E− +(n−1) where E− = {(z̄, k) : (z, k) ∈ E− }, and therefore P ∗ v = 0
+                  Ec +(n−1)          1
+              −
+implies v ∈ Aphg              (X, 0 Ω 2 X). Therefore,
+                                                                                      1
+                                (Π0 )∗ ∈ Ψ−∞,(E− +(n−1),E− +2α) (X, 0 Ω 2 X),
+                                                   c               c
+
+
+which implies (3.24).
+     The generalized inverse G is related to the left and right parametrices via
+        G = (Q0 P + R0 )G = Q0 (I − Π0 ) + R0 G(P Q + R)
+             = Q0 (I − Π0 ) + R0 (I − Π)Q + R0 GR = Q0 + R0 Q + R0 GR − Q0 Π0 − R0 ΠQ;
+note then that
+                                              [ c [   ]         ]
+                                         −∞,(Ec
+                                              + ,E+ +E− +(n−1),E− +(n−1))
+                                                     c         c                           1
+                           R0 Q ∈ Ψ0                                               (X, 0 Ω 2 X)
+                                 [ c
+                                   [                        1
+and also R0 GR ∈ Ψ−∞,(E+ ,E− +(n−1)) (X, 0 Ω 2 X) lies in this space. If P is invertible and
+                                 c
+
+therefore Π = 0, Π0 = 0, then from P G = I and P ∗ G∗ = I we conclude that the index set
+of G at lb, resp. rb can be reduced to Ec
+                                        + , resp. E− + (n − 1).
+                                                  c
+     If P is not invertible, we compute using Proposition 2.2 that
+                                                                                       1
+                                Q0 Π0 , R0 ΠQ ∈ Ψ−∞,(Elb ,Eff ,Erb ) (X, 0 Ω 2 X)
+for some (explicit) index sets Elb , Erb with Re Elb > α and Re Erb > −α + (n − 1), and with
+(the somewhat wasteful index set) Eff given in the statement of the Corollary. The index set
+of G at lb can then be improved using P G = I −Π0 by a simple adaptation of the arguments
+around (3.21): the restriction Gz00 of the Schwartz kernel of G to the preimage of z00 ∈ X ◦
+                          ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                       33
+
+
+under the projection X × X ◦ → X ◦ after division by the lift of a positive 12 -density on X ◦
+                          Ec +2α           1
+                           −
+satisfies P (χ0 Gz00 ) ∈ Aphg      (X, 0 Ω 2 X) where χ0 ∈ Cc∞ (X) cuts off to a neighborhood of
+                           Ec ∪ (Ec
+                                  − +2α)            1
+z00 ; therefore χ0 Gz00 ∈ Aphg
+                            +
+                                   (X, 0 Ω 2 X) by indicial operator arguments. Thus, the
+index set of G at lb can be reduced to Ec+ ∪ (E− + 2α). The argument at rb is analogous
+                                               c
+upon passing to the adjoint equation P G = I − (Π0 )∗ .
+                                       ∗   ∗                                           
+
+3.2. Parametrices in the calculus with bounds. In the case that the fully elliptic
+0-ps.d.o. P does not have constant boundary spectrum, the Schwartz kernel of detailed
+parametrices cannot be polyhomogeneous anymore (see however [KM13]). In this case, one
+can still construct a parametrix in the calculus with bounds.
+Theorem 3.4 (Precise parametrix in the 0-calculus with bounds). Let α0 < α1 . Let
+P ∈ Ψm     0 12
+      0 (X, Ω X) be fully elliptic at all weights α ∈ [α0 − , α1 + ] for some small  > 0.
+Then there exists operators
+                      1            −∞,(α1 ,−α0 +(n−1))           1                                  1
+Q, Q0 ∈ Ψ−m   0 2
+         0 (X, Ω X) + Ψ0                                 (X, 0 Ω 2 X) + Ψ−∞,(α1 ,−α0 +(n−1)) (X, 0 Ω 2 X)
+                                                                                                    (3.26)
+so that P Q = I − R and Q0 P = I − R0 with
+                                                1                                           1
+            R ∈ Ψ−∞,(∞,−α0 +(n−1)) (X, 0 Ω 2 X),              R0 ∈ Ψ−∞,(α1 ,∞) (X, 0 Ω 2 X).
+Remark 3.5 (Existence of a gap when X is compact). When X is compact and P is fully
+elliptic at the weight α ∈ R, then the hypotheses of Theorem 3.4 are satisfied when α0 < α
+and α1 > α are sufficiently close to α and  > 0 is sufficiently small.
+
+Proof of Theorem 3.4. Since the arguments are very similar to and indeed more transpar-
+ent (requiring less bookkeeping) than those in §3.1, we shall be brief. We take Q0 ∈
+Ψ−m      0 21                                                                     −∞     0 21
+  0 (X, Ω X) to be a symbolic parametrix, so P Q0 = I − R0 with R0 ∈ Ψ0 (X, Ω X).
+We can apply Proposition 3.1 to write the inverse N̂ (P, y, η̂)−1 (of N̂ (P, y, η̂) regarded as a
+map between the spaces in (3.3)) for each y separately as the reduced normal operator at
+y of an element of the large 0-calculus. Note that the index set of N̂ (P, y, η̂)−1 at lbb has
+real part larger than α1 + , and the index set at rbb has real part larger than −(α0 − ).
+Assembling these inverses, we can thus construct an operator
+                                         −m,(α01 ,−α00 +(n−1))          1
+                                 P − ∈ Ψ0                        (X, 0 Ω 2 X)
+
+with N̂ (P − , y, η̂) = N (P, y, η̂)−1 for all y, η̂. Here, we denote by α00 ∈ [α0 − , α0 ) and
+α10 ∈ (α1 , α1 + ] two weights which may increase (in the case of α00 ) or decrease (in the
+case of α10 ) from line to line throughout the rest of the proof.
+                                                −∞,(α01 ,−α00 +(n−1))             1
+  Proposition 2.7 gives Q1 := P − R0 ∈ Ψ0                               (X, 0 Ω 2 X), and we have
+                                                    −∞,(α01 ,−α00 +(n−1))             1
+                     R1 = R0 − P Q1 ∈ ρff Ψ0                                (X, 0 Ω 2 X).
+At lb, we can solve this error away using indicial operator arguments, thus producing an
+                   −∞,(α01 ,∞)         1
+operator Q2 ∈ ρff Ψ0           (X, 0 Ω 2 X) so that
+                                                    −∞,(∞,−α00 +(n−1))                1
+                     R2 = R1 − P Q2 ∈ ρff Ψ0                             (X, 0 Ω 2 X).
+34                                                PETER HINTZ
+
+
+This is solved away using an asymptotic Neumann series, i.e. taking an operator R̃2 ∈
+      −∞,(∞,−α00 +(n−1))         1
+                         (X, 0 Ω 2 X) with R̃2 ∼ ∞    j 13
+                                                P
+ρff Ψ0                                           j=1 R2 .  Defining Q = (Q0 + Q1 + Q2 )(I +
+R̃2 ), we then have
+                                   −∞,(∞,∞,−α00 +(n−1))              1                    0                1
+ P Q = I − R,            R ∈ Ψ0                             (X, 0 Ω 2 X) ⊂ Ψ−∞,(∞,−α0 +(n−1)) (X, 0 Ω 2 X),
+as desired. In the membership (3.26), we use that
+             −∞,(α1 ,α1 −α0 +(n−1),−α0 +(n−1))               1                                        1
+           Ψ0                                    (X, 0 Ω 2 X) = Ψ−∞,(α1 ,−α0 +(n−1)) (X, 0 Ω 2 X).
+   We can construct a left parametrix Q0 as usual as the adjoint of a right parametrix (Q0 )∗
+for P ∗ . The proof is complete.                                                           
+Corollary 3.6 (Generalized inverse in the 0-calculus with bounds). Suppose X is compact,
+and let P be an operator satisfying the assumptions of Theorem 3.4 (see also Remark 3.5).
+Then for any α ∈ [α0 , α1 ], the operator P is a Fredholm operator as in (3.23). Put
+ βlb := min(α1 , −α0 + (n − 1) + 2α) > α,                        βrb := βlb − 2α + (n − 1) > −α + (n − 1).
+Then the generalized inverse G of P satisfies
+                               1           −∞,(βlb ,βrb )           1                             1
+            G ∈ Ψ−m   0 2
+                 0 (X, Ω X) + Ψ0                            (X, 0 Ω 2 X) + Ψ−∞,(βlb ,βrb ) (X, 0 Ω 2 X).
+
+Proof. We leave the proof to the reader, as it is a straightforward modification of that of
+Corollary 3.3.                                                                           
+
+                                                 References
+[Alb08] Pierre Albin. Analysis on non-compact manifolds. Lecture notes for 18.158, available online, 2008.
+        URL: https://faculty.math.illinois.edu/~palbin/18158/18158May26.pdf.
+[BVW15] Dean Baskin, András Vasy, and Jared Wunsch. Asymptotics of radiation fields in asymptotically
+        Minkowski space. Amer. J. Math., 137(5):1293–1364, 2015.
+[BVW18] Dean Baskin, András Vasy, and Jared Wunsch. Asymptotics of scalar waves on long-range asymp-
+        totically Minkowski spaces. Advances in Mathematics, 328:160–216, 2018.
+[DZ19]  Semyon Dyatlov and Maciej Zworski. Mathematical theory of scattering resonances, volume 200
+        of Graduate Studies in Mathematics. American Mathematical Society, 2019.
+[Gri01] Daniel Grieser. Basics of the b-Calculus, pages 30–84. Birkhäuser Basel, Basel, 2001. doi:10.
+        1007/978-3-0348-8253-8_2.
+[Gui05] Colin Guillarmou. Meromorphic properties of the resolvent on asymptotically hyperbolic mani-
+        folds. Duke Mathematical Journal, 129(1):1 – 37, 2005. doi:10.1215/S0012-7094-04-12911-2.
+[HV20]  Peter Hintz and András Vasy. Stability of Minkowski space and polyhomogeneity of the metric.
+        Annals of PDE, 6(2), 2020. doi:10.1007/s40818-020-0077-0.
+[KM13] Thomas Krainer and Gerardo A. Mendoza. The Kernel Bundle of a Holomorphic Fredholm Fam-
+        ily. Communications in Partial Differential Equations, 38(12):2107–2125, 2013. doi:10.1080/
+        03605302.2013.818017.
+[Lau03] Robert Lauter. Pseudodifferential analysis on conformally compact spaces. Mem. Amer. Math.
+        Soc., 163(777):xvi+92, 2003. doi:10.1090/memo/0777.
+[Maz91] Rafe Mazzeo. Elliptic theory of differential edge operators I. Communications in Partial Differ-
+        ential Equations, 16(10):1615–1664, 1991. doi:10.1080/03605309108820815.
+[Mel92] Richard B. Melrose. Calculus of conormal distributions on manifolds with corners. International
+        Mathematics Research Notices, 1992(3):51–61, 1992.
+[Mel93] Richard B. Melrose. The Atiyah-Patodi-Singer index theorem, volume 4 of Research Notes in
+        Mathematics. A K Peters, Ltd., Wellesley, MA, 1993. doi:10.1016/0377-0257(93)80040-i.
+
+     13The composition properties of elements of ρj Ψ−∞,(βlb ,βrb ) (X, 0 Ω 12 X) can be deduced for general j
+                                                       ff    0
+from those for j = 0 by writing ρff = x0 ρ−1
+                                          rb .
+                            ELLIPTIC PARAMETRICES IN THE 0-CALCULUS                                        35
+
+
+[Mel94]   Richard B. Melrose. Spectral and scattering theory for the Laplacian on asymptotically Euclidian
+          spaces. In Spectral and scattering theory (Sanda, 1992), volume 161 of Lecture Notes in Pure and
+          Appl. Math., pages 85–130. Dekker, New York, 1994.
+[Mel96]   Richard B. Melrose. Differential analysis on manifolds with corners. Book, in preparation, available
+          online, 1996. URL: https://math.mit.edu/~rbm/daomwcf.ps.
+[MM87]    Rafe R. Mazzeo and Richard B. Melrose. Meromorphic extension of the resolvent on complete
+          spaces with asymptotically constant negative curvature. J. Funct. Anal., 75(2):260–310, 1987.
+          doi:10.1016/0022-1236(87)90097-8.
+[Vas13]   András Vasy. Microlocal analysis of asymptotically hyperbolic and Kerr–de Sitter spaces
+          (with an appendix by Semyon Dyatlov). Invent. Math., 194(2):381–513, 2013. doi:10.1007/
+          s00222-012-0446-8.
+[Vas14]   András Vasy. Resolvents, Poisson operators and scattering matrices on asymptotically hyperbolic
+          and de Sitter spaces. J. Spectr. Theory, 4(4):643–673, 2014.
+[Zwo16]   Maciej Zworski. Resonances for asymptotically hyperbolic manifolds: Vasy’s method revisited. J.
+          Spectr. Theory, 2016(6):1087–1114, 2016.
+[Zwo17]   Maciej Zworski. Mathematical study of scattering resonances. Bulletin of Mathematical Sciences,
+          7(1):1–85, 2017.
+
+  Department of Mathematics, ETH Zürich, Rämistrasse 101, 8092 Zürich, Switzerland
+  Email address: peter.hintz@math.ethz.ch
+

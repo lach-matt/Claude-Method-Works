@@ -1,0 +1,18 @@
+{
+ "run": "runs/s2_v1_cpf2",
+ "name": "cpf2",
+ "seed": 2,
+ "cells": [
+  {
+   "chunk": "L00/c00187",
+   "id": 2992,
+   "mhere": 2,
+   "checks": 135,
+   "fails": [],
+   "min_ratio": 1.9937651839512434
+  }
+ ],
+ "checks": 135,
+ "fails": 0,
+ "cpu": 237.915259661
+}

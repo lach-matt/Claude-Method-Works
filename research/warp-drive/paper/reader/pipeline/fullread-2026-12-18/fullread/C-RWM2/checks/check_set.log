@@ -1,0 +1,6 @@
+patches.final.json: 17 patches, 0 problems
+  control duplicated old: caught
+  control line over 120: caught
+  control wrapped line starting '*': caught
+  control file name: caught
+  control undefined label: caught

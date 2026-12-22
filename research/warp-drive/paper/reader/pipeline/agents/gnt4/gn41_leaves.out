@@ -1,0 +1,18 @@
+(1) code check: max |h - h_exact| = 4.25e-13, max |h'/r - exact| = 4.27e-12
+(2) large reference V: min over z0 in [-0.3, 0.3] of dh/dz0 at r = 0.1, 0.25, 0.4, 0.6: 0.9902, 0.9365, 0.8234, 0.2319 ; foliation up to r = 0.600 (end of grid 0.6)
+    leaf excursion: max |h - z0| over leaves and r <= 0.5: 0.3608; max |h'| = 3.5682
+(2) H = 0 on the same metric: min over z0 in [-0.3, 0.3] of dh/dz0 at r = 0.1, 0.25, 0.4, 0.6: 0.9999, 0.9991, 0.9976, 0.9936 ; foliation up to r = 0.600 (end of grid 0.6)
+    leaf excursion: max |h - z0| over leaves and r <= 0.5: 0.0556; max |h'| = 0.2524
+(3) Lipschitz quotients at the large reference V (weight r dr dz):
+    concentrating, eps = 0.200, amplitude 0.01: Q = 0.15695   (same box in the denominator: 0.21480)
+    concentrating, eps = 0.100, amplitude 0.01: Q = 0.31596   (same box in the denominator: 0.42282)
+    concentrating, eps = 0.050, amplitude 0.01: Q = 0.36205   (same box in the denominator: 0.48450)
+    concentrating, eps = 0.025, amplitude 0.01: Q = 0.37129   (same box in the denominator: 0.49686)
+    amplitude A = 0.400 (width 0.15, z-dependent): Q = 0.22809
+    amplitude A = 0.200 (width 0.15, z-dependent): Q = 0.22773
+    amplitude A = 0.100 (width 0.15, z-dependent): Q = 0.22756
+    amplitude A = 0.050 (width 0.15, z-dependent): Q = 0.22747
+    amplitude A = 0.025 (width 0.15, z-dependent): Q = 0.22743
+    shear of the foliation dH = A z, A = 0.20: Q = 0.01698
+    shear of the foliation dH = A z, A = 0.10: Q = 0.01695
+    shear of the foliation dH = A z, A = 0.05: Q = 0.01693

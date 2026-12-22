@@ -1,0 +1,68 @@
+=== seed 1, u* = -2.0   (record G0b L3: log Mw 12.63, f 1e-16.5, F3^2G 17.62, floor 10.87)
+ level0 5-block 6.87, 4-block 6.87
+ N=3 | P-HF: logF2 9.70 logG 47.77 F2G 57.47 logMw 51.15 f -56.2 rho -69.1 [closing] mu 3e-05 | floor(mu=1, no cross): F2 7.21 F2G 48.19 Mw 43.44 f -48.4
+       graded: Mw 44.03 f -49.0 rho -53.4 mu 3e-05 | G0b-type mu^-N/2: Mw 14.62 (F2 9.70, F2G 20.03) f -19.3 mu 3e-05 conv_s 2111 | mu^-N: Mw 21.03 f -25.7 mu 0.0001 | floor G0b-type 6.82
+       maxima at the P-HF optimum: g_N 5.5e+16 k1 3.5e+03 Lam 3.0e+04 C_S 1.6e+04 C1 3.5e+11 C_inf 2.7e+15 c_N 1.8e+22 alphaA 1.9e+03 sigN 2.0e+01 conv0 106 conv_s 2.11e+03 conv_r 1.92e+16 s0 8.2e-18 s1 4.1e-18 rw 1.1e+36
+ N=4 | P-HF: logF2 11.07 logG 68.87 F2G 79.93 logMw 72.25 f -77.7 rho -101.1 [closing] mu 3e-05 | floor(mu=1, no cross): F2 7.31 F2G 67.13 Mw 62.06 f -67.5
+       graded: Mw 53.77 f -59.2 rho -66.2 mu 3e-05 | G0b-type mu^-N/2: Mw 17.79 (F2 11.07, F2G 23.96) f -22.9 mu 3e-05 conv_s 5587 | mu^-N: Mw 26.61 f -31.7 mu 0.0001 | floor G0b-type 7.15
+       maxima at the P-HF optimum: g_N 6.6e+27 k1 1.9e+04 Lam 8.1e+05 C_S 1.6e+04 C1 9.4e+12 C_inf 1.4e+18 c_N 1.5e+35 alphaA 1.2e+04 sigN 5.3e+01 conv0 106 conv_s 5.59e+03 conv_r 1.57e+27 s0 3.2e-29 s1 1.6e-29 rw 1.8e+52
+ N=5 | P-HF: logF2 12.60 logG 95.05 F2G 107.65 logMw 98.96 f -104.8 rho -142.7 [closing] mu 3e-05 | floor(mu=1, no cross): F2 7.42 F2G 91.16 Mw 86.04 f -91.9
+       graded: Mw 67.92 f -73.8 rho -84.2 mu 3e-05 | G0b-type mu^-N/2: Mw 21.05 (F2 12.60, F2G 28.05) f -26.6 mu 3e-05 conv_s 14782 | mu^-N: Mw 32.36 f -37.9 mu 3e-05 | floor G0b-type 7.49
+       maxima at the P-HF optimum: g_N 1.7e+42 k1 8.4e+06 Lam 2.6e+07 C_S 1.6e+04 C1 3.0e+14 C_inf 5.3e+22 c_N 2.7e+51 alphaA 5.2e+06 sigN 1.4e+02 conv0 106 conv_s 1.48e+04 conv_r 1.13e+42 s0 6.6e-44 s1 3.3e-44 rw 7.0e+74
+ N=6 | P-HF: logF2 14.26 logG 122.12 F2G 136.38 logMw 126.55 f -132.8 rho -189.4 [closing] mu 3e-05 | floor(mu=1, no cross): F2 7.52 F2G 116.07 Mw 110.89 f -117.2
+       graded: Mw 80.35 f -86.6 rho -101.1 mu 3e-05 | G0b-type mu^-N/2: Mw 24.30 (F2 10.99, F2G 30.43) f -30.3 mu 1e-05 conv_s 39107 | mu^-N: Mw 37.95 f -43.9 mu 3e-05 | floor G0b-type 7.83
+       maxima at the P-HF optimum: g_N 1.4e+60 k1 1.9e+08 Lam 9.3e+08 C_S 1.6e+04 C1 1.1e+16 C_inf 1.2e+26 c_N 1.5e+71 alphaA 1.2e+08 sigN 3.7e+02 conv0 106 conv_s 3.91e+04 conv_r 1.33e+61 s0 5.1e-62 s1 2.6e-62 rw 2.2e+99
+ N=7 | P-HF: logF2 16.03 logG 152.83 F2G 168.87 logMw 157.81 f -164.5 rho -243.4 [closing] mu 3e-05 | floor(mu=1, no cross): F2 7.63 F2G 144.64 Mw 139.40 f -146.1
+       graded: Mw 92.97 f -99.7 rho -118.6 mu 3e-05 | G0b-type mu^-N/2: Mw 27.54 (F2 11.95, F2G 34.20) f -33.9 mu 1e-05 conv_s 103472 | mu^-N: Mw 43.61 f -50.0 mu 3e-05 | floor G0b-type 8.16
+       maxima at the P-HF optimum: g_N 4.0e+81 k1 4.4e+09 Lam 3.8e+10 C_S 1.6e+04 C1 4.4e+17 C_inf 2.9e+29 c_N 3.0e+94 alphaA 2.8e+09 sigN 9.8e+02 conv0 106 conv_s 1.03e+05 conv_r 8.06e+83 s0 1.2e-83 s1 5.8e-84 rw 3.4e+127
+=== seed 1, u* = -1.1   (record G0b L3: log Mw 17.99, f 1e-21.9, F3^2G 28.05, floor 20.17)
+ level0 5-block 12.97, 4-block 12.98
+ N=3 | P-HF: logF2 17.22 logG 57.70 F2G 74.92 logMw 65.54 f -71.1 rho -84.6 [closing] mu 3e-06 | floor(mu=1, no cross): F2 15.24 F2G 64.66 Mw 56.44 f -62.0
+       graded: Mw 57.48 f -63.0 rho -68.3 mu 3e-06 | G0b-type mu^-N/2: Mw 19.40 (F2 17.22, F2G 29.18) f -24.6 mu 3e-06 conv_s 7149 | mu^-N: Mw 27.21 f -32.4 mu 1e-05 | floor G0b-type 10.17
+       maxima at the P-HF optimum: g_N 1.6e+20 k1 3.7e+04 Lam 5.2e+05 C_S 3.6e+04 C1 1.1e+14 C_inf 3.6e+18 c_N 1.6e+27 alphaA 2.3e+04 sigN 2.0e+01 conv0 357 conv_s 7.15e+03 conv_r 2.63e+17 s0 1.6e-21 s1 7.8e-22 rw 3.0e+44
+ N=4 | P-HF: logF2 22.55 logG 80.32 F2G 102.87 logMw 87.23 f -93.2 rho -119.0 [closing] mu 1e-05 | floor(mu=1, no cross): F2 16.21 F2G 86.53 Mw 75.36 f -81.3
+       graded: Mw 69.00 f -75.0 rho -83.6 mu 3e-06 | G0b-type mu^-N/2: Mw 23.36 (F2 19.14, F2G 34.16) f -29.0 mu 3e-06 conv_s 18920 | mu^-N: Mw 33.96 f -39.6 mu 1e-05 | floor G0b-type 10.92
+       maxima at the P-HF optimum: g_N 1.2e+33 k1 8.5e+05 Lam 1.4e+07 C_S 3.6e+04 C1 3.0e+15 C_inf 2.1e+22 c_N 2.4e+41 alphaA 5.3e+05 sigN 5.3e+01 conv0 357 conv_s 1.89e+04 conv_r 1.25e+30 s0 3.5e-34 s1 1.8e-34 rw 1.3e+61
+ N=5 | P-HF: logF2 25.85 logG 107.58 F2G 133.43 logMw 115.37 f -121.8 rho -164.0 [closing] mu 1e-05 | floor(mu=1, no cross): F2 17.27 F2G 112.35 Mw 100.36 f -106.7
+       graded: Mw 82.91 f -89.3 rho -101.7 mu 3e-06 | G0b-type mu^-N/2: Mw 27.43 (F2 21.26, F2G 39.34) f -33.5 mu 3e-06 conv_s 50067 | mu^-N: Mw 40.85 f -46.9 mu 1e-05 | floor G0b-type 11.72
+       maxima at the P-HF optimum: g_N 3.1e+48 k1 2.4e+08 Lam 4.5e+08 C_S 3.6e+04 C1 9.7e+16 C_inf 5.0e+26 c_N 7.5e+58 alphaA 1.5e+08 sigN 1.4e+02 conv0 357 conv_s 5.01e+04 conv_r 9.55e+46 s0 4.1e-50 s1 2.1e-50 rw 9.9e+81
+ N=6 | P-HF: logF2 23.51 logG 137.72 F2G 161.23 logMw 144.96 f -151.8 rho -212.2 [closing] mu 3e-06 | floor(mu=1, no cross): F2 18.39 F2G 139.55 Mw 126.86 f -133.7
+       graded: Mw 97.04 f -103.8 rho -120.7 mu 3e-06 | G0b-type mu^-N/2: Mw 31.57 (F2 23.51, F2G 44.65) f -38.1 mu 3e-06 conv_s 132482 | mu^-N: Mw 47.87 f -54.4 mu 1e-05 | floor G0b-type 12.54
+       maxima at the P-HF optimum: g_N 6.5e+65 k1 5.6e+09 Lam 1.6e+10 C_S 3.6e+04 C1 3.5e+18 C_inf 1.1e+30 c_N 7.0e+79 alphaA 3.5e+09 sigN 3.7e+02 conv0 357 conv_s 1.32e+05 conv_r 3.97e+65 s0 1.9e-69 s1 9.3e-70 rw 8.3e+106
+ N=7 | P-HF: logF2 25.88 logG 170.20 F2G 196.08 logMw 178.18 f -185.4 rho -269.0 [closing] mu 3e-06 | floor(mu=1, no cross): F2 19.55 F2G 170.42 Mw 156.88 f -164.1
+       graded: Mw 111.65 f -118.9 rho -140.5 mu 3e-06 | G0b-type mu^-N/2: Mw 35.78 (F2 25.88, F2G 50.08) f -42.7 mu 3e-06 conv_s 350562 | mu^-N: Mw 54.99 f -61.9 mu 1e-05 | floor G0b-type 13.38
+       maxima at the P-HF optimum: g_N 1.1e+88 k1 1.3e+11 Lam 6.6e+11 C_S 3.6e+04 C1 1.4e+20 C_inf 2.7e+33 c_N 2.5e+104 alphaA 8.0e+10 sigN 9.9e+02 conv0 357 conv_s 3.51e+05 conv_r 1.35e+89 s0 2.4e-92 s1 1.2e-92 rw 5.5e+135
+=== seed 2, u* = -2.0   (record G0b L3: log Mw 11.76, f 1e-15.6, F3^2G 16.10, floor 9.71)
+ level0 5-block 6.15, 4-block 6.15
+ N=3 | P-HF: logF2 9.40 logG 50.41 F2G 59.80 logMw 54.56 f -59.6 rho -76.5 [closing] mu 0.0003 | floor(mu=1, no cross): F2 6.28 F2G 51.40 Mw 48.04 f -53.0
+       graded: Mw 45.47 f -50.5 rho -58.4 mu 0.0003 | G0b-type mu^-N/2: Mw 12.99 (F2 9.40, F2G 18.22) f -17.7 mu 0.0003 conv_s 2076 | mu^-N: Mw 18.28 f -23.0 mu 0.0003 | floor G0b-type 6.45
+       maxima at the P-HF optimum: g_N 4.1e+19 k1 2.6e+03 Lam 6.6e+04 C_S 1.6e+04 C1 8.1e+11 C_inf 5.5e+15 c_N 4.2e+23 alphaA 1.3e+03 sigN 2.0e+01 conv0 104 conv_s 2.08e+03 conv_r 1.63e+20 s0 7.7e-19 s1 3.8e-19 rw 1.5e+40
+ N=4 | P-HF: logF2 8.75 logG 70.84 F2G 79.59 logMw 74.75 f -80.2 rho -108.4 [closing] mu 0.0001 | floor(mu=1, no cross): F2 6.30 F2G 69.15 Mw 65.78 f -71.2
+       graded: Mw 55.62 f -61.0 rho -71.7 mu 0.0001 | G0b-type mu^-N/2: Mw 15.73 (F2 8.75, F2G 20.59) f -20.9 mu 0.0001 conv_s 5492 | mu^-N: Mw 22.91 f -28.0 mu 0.0003 | floor G0b-type 6.76
+       maxima at the P-HF optimum: g_N 1.9e+31 k1 1.4e+04 Lam 2.5e+06 C_S 1.6e+04 C1 3.0e+13 C_inf 3.2e+18 c_N 4.0e+37 alphaA 8.4e+03 sigN 5.3e+01 conv0 104 conv_s 5.49e+03 conv_r 8.64e+31 s0 3.7e-31 s1 1.8e-31 rw 4.2e+56
+ N=5 | P-HF: logF2 9.75 logG 94.60 F2G 104.35 logMw 98.92 f -104.8 rho -149.1 [closing] mu 0.0001 | floor(mu=1, no cross): F2 6.32 F2G 90.93 Mw 87.56 f -93.4
+       graded: Mw 66.84 f -72.7 rho -87.5 mu 0.0001 | G0b-type mu^-N/2: Mw 18.46 (F2 9.75, F2G 23.89) f -24.0 mu 0.0001 conv_s 14532 | mu^-N: Mw 27.75 f -33.3 mu 0.0003 | floor G0b-type 7.07
+       maxima at the P-HF optimum: g_N 2.0e+47 k1 1.6e+06 Lam 1.1e+08 C_S 1.6e+04 C1 1.3e+15 C_inf 1.3e+22 c_N 1.6e+55 alphaA 9.9e+05 sigN 1.4e+02 conv0 104 conv_s 1.45e+04 conv_r 3.00e+48 s0 4.8e-47 s1 2.4e-47 rw 2.7e+77
+ N=6 | P-HF: logF2 10.90 logG 122.98 F2G 133.88 logMw 127.78 f -134.1 rho -198.9 [closing] mu 0.0001 | floor(mu=1, no cross): F2 6.35 F2G 117.33 Mw 113.97 f -120.2
+       graded: Mw 79.92 f -86.2 rho -105.9 mu 0.0001 | G0b-type mu^-N/2: Mw 21.28 (F2 10.90, F2G 27.34) f -27.2 mu 0.0001 conv_s 38448 | mu^-N: Mw 32.83 f -38.8 mu 0.0003 | floor G0b-type 7.37
+       maxima at the P-HF optimum: g_N 1.2e+67 k1 4.7e+07 Lam 5.5e+09 C_S 1.6e+04 C1 6.7e+16 C_inf 5.3e+25 c_N 3.5e+76 alphaA 2.9e+07 sigN 3.7e+02 conv0 104 conv_s 3.84e+04 conv_r 2.47e+69 s0 1.2e-66 s1 6.2e-67 rw 2.3e+103
+ N=7 | P-HF: logF2 12.19 logG 155.72 F2G 167.91 logMw 161.06 f -167.8 rho -257.2 [closing] mu 0.0001 | floor(mu=1, no cross): F2 6.37 F2G 148.09 Mw 144.72 f -151.4
+       graded: Mw 93.76 f -100.5 rho -125.6 mu 0.0001 | G0b-type mu^-N/2: Mw 24.18 (F2 12.19, F2G 30.94) f -30.6 mu 0.0001 conv_s 101727 | mu^-N: Mw 38.16 f -44.6 mu 0.0003 | floor G0b-type 7.69
+       maxima at the P-HF optimum: g_N 5.3e+90 k1 1.5e+09 Lam 3.1e+11 C_S 1.6e+04 C1 3.8e+18 C_inf 2.5e+29 c_N 5.8e+101 alphaA 9.3e+08 sigN 9.8e+02 conv0 104 conv_s 1.02e+05 conv_r 2.83e+94 s0 4.9e-90 s1 2.4e-90 rw 6.5e+133
+=== seed 2, u* = -1.1   (record G0b L3: log Mw 15.27, f 1e-19.1, F3^2G 22.33, floor 15.28)
+ level0 5-block 11.20, 4-block 11.21
+ N=3 | P-HF: logF2 14.31 logG 56.43 F2G 70.73 logMw 62.90 f -68.4 rho -84.9 [closing] mu 3e-05 | floor(mu=1, no cross): F2 11.68 F2G 61.32 Mw 54.98 f -60.5
+       graded: Mw 54.43 f -59.9 rho -67.8 mu 3e-05 | G0b-type mu^-N/2: Mw 16.51 (F2 14.31, F2G 24.76) f -21.7 mu 3e-05 conv_s 6559 | mu^-N: Mw 23.03 f -28.2 mu 0.0001 | floor G0b-type 8.51
+       maxima at the P-HF optimum: g_N 1.0e+20 k1 2.0e+04 Lam 2.0e+05 C_S 2.1e+04 C1 4.2e+13 C_inf 8.8e+17 c_N 3.3e+25 alphaA 1.2e+04 sigN 2.0e+01 conv0 328 conv_s 6.56e+03 conv_r 1.90e+20 s0 2.9e-20 s1 1.5e-20 rw 1.4e+44
+ N=4 | P-HF: logF2 15.77 logG 76.80 F2G 92.57 logMw 84.03 f -90.0 rho -118.9 [closing] mu 3e-05 | floor(mu=1, no cross): F2 11.81 F2G 79.56 Mw 73.27 f -79.2
+       graded: Mw 65.59 f -71.5 rho -83.5 mu 3e-05 | G0b-type mu^-N/2: Mw 19.75 (F2 15.77, F2G 28.79) f -25.4 mu 3e-05 conv_s 17358 | mu^-N: Mw 28.75 f -34.4 mu 0.0001 | floor G0b-type 8.87
+       maxima at the P-HF optimum: g_N 4.1e+32 k1 1.5e+05 Lam 7.4e+06 C_S 2.1e+04 C1 1.6e+15 C_inf 7.1e+20 c_N 9.2e+39 alphaA 9.1e+04 sigN 5.3e+01 conv0 328 conv_s 1.74e+04 conv_r 1.67e+33 s0 4.7e-33 s1 2.4e-33 rw 2.4e+61
+ N=5 | P-HF: logF2 17.41 logG 102.76 F2G 120.17 logMw 109.33 f -115.7 rho -161.2 [closing] mu 3e-05 | floor(mu=1, no cross): F2 11.94 F2G 103.39 Mw 95.74 f -102.1
+       graded: Mw 77.82 f -84.2 rho -100.8 mu 3e-05 | G0b-type mu^-N/2: Mw 23.03 (F2 14.77, F2G 31.54) f -29.1 mu 1e-05 conv_s 45922 | mu^-N: Mw 34.40 f -40.4 mu 3e-05 | floor G0b-type 9.23
+       maxima at the P-HF optimum: g_N 6.9e+48 k1 9.1e+06 Lam 3.2e+08 C_S 2.1e+04 C1 7.0e+16 C_inf 1.4e+25 c_N 1.1e+58 alphaA 5.7e+06 sigN 1.4e+02 conv0 328 conv_s 4.59e+04 conv_r 1.63e+50 s0 2.1e-49 s1 1.0e-49 rw 8.5e+82
+ N=6 | P-HF: logF2 19.20 logG 132.30 F2G 151.50 logMw 139.18 f -146.0 rho -212.2 [closing] mu 3e-05 | floor(mu=1, no cross): F2 12.09 F2G 130.82 Mw 122.77 f -129.5
+       graded: Mw 91.53 f -98.3 rho -120.0 mu 3e-05 | G0b-type mu^-N/2: Mw 26.29 (F2 15.75, F2G 35.32) f -32.8 mu 1e-05 conv_s 121503 | mu^-N: Mw 40.08 f -46.5 mu 3e-05 | floor G0b-type 9.59
+       maxima at the P-HF optimum: g_N 6.7e+68 k1 2.7e+08 Lam 1.6e+10 C_S 2.1e+04 C1 3.5e+18 C_inf 5.3e+28 c_N 7.2e+79 alphaA 1.7e+08 sigN 3.7e+02 conv0 328 conv_s 1.22e+05 conv_r 2.30e+71 s0 1.8e-69 s1 9.0e-70 rw 1.8e+109
+ N=7 | P-HF: logF2 16.80 logG 167.49 F2G 184.29 logMw 173.33 f -180.5 rho -269.9 [closing] mu 1e-05 | floor(mu=1, no cross): F2 12.25 F2G 162.24 Mw 154.07 f -161.3
+       graded: Mw 105.99 f -113.2 rho -138.6 mu 1e-05 | G0b-type mu^-N/2: Mw 29.59 (F2 16.80, F2G 39.17) f -36.5 mu 1e-05 conv_s 321481 | mu^-N: Mw 45.84 f -52.7 mu 3e-05 | floor G0b-type 9.95
+       maxima at the P-HF optimum: g_N 1.0e+91 k1 8.5e+09 Lam 9.2e+11 C_S 2.1e+04 C1 2.0e+20 C_inf 2.5e+32 c_N 3.5e+105 alphaA 5.3e+09 sigN 9.8e+02 conv0 328 conv_s 3.21e+05 conv_r 8.48e+94 s0 2.4e-93 s1 1.2e-93 rw 1.3e+140

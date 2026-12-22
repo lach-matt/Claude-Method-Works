@@ -1,0 +1,8 @@
+(−1, 1)_τ × [0, ∞]_r × 𝕊³. Here r²η⁻¹(dτ, dτ) = −(1 − τ²), and b-norms on {t/r ∈ I} are edge-b norms. The proof of
+[[prop:iv5-6-1]], with the level-set density r⁴|dr d𝑔̸|, gives [Hin26a, (B.34) and (B.35)] at T := ½, with
+ρ_sf = (1 + r)⁻¹ and ρ_cf = r(1 + r)⁻¹ there. In it, [[lem:iv5-6-tform]] and [[cor:iv5-6-energy]] are used on
+N := ℝ_t × (ℝ⁴ ∖ 0), with k = 1 and f_1 := τ − T, as there is no inner boundary. Their hypotheses hold: the components
+of η and of rc = dt − v x̂ · dx in the frame dt, dx^i lie in a compact set of pairs and are bounded with their
+derivatives along r∂_t and r∂_(x^i); e = 1/102400 < 2/5; r dτ = dt − τ dr has η⁻¹(r dτ, r dτ) = −(1 − τ²) ≤ −¾ for
+0 ≤ τ ≤ ½; and r dρ_sf/ρ_sf and r dρ_cf/ρ_cf are bounded, so that the bulk covector of the weight is past timelike,
+with a uniform κ, for 𝔛 large.

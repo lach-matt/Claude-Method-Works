@@ -1,0 +1,13 @@
+2026-12-12T00:05:58Z w0 worker start (pid 31066, nice 19, min free 4000 MB, chunk timeout 3600 s)
+2026-12-12T00:21:25Z L00/c00000 cells 4 cpu 212.4 s (53.10 s/cell) wall 925 s VmHWM 338 MB failed 0 sha eecfabec8524e6fc
+{"level": 0, "leaves": 4, "hot": 1, "tol": 0.47, "cases": {"1A": {"k3_upper": 5624.453183636513, "hot": 1, "cells": 4}, "1S": {"k3_upper": 2150.2120191549357, "hot": 0, "cells": 4}}, "time": "2026-12-12T00:21:27Z"}
+level 1: 8 children of 1 hot leaves (0 dropped outside every D^kappa), 2 chunks
+2026-12-12T00:21:27Z w0 refine level 0 rc=0
+2026-12-12T00:23:05Z w0 worker start (pid 2433, nice 19, min free 4000 MB, chunk timeout 3600 s)
+2026-12-12T00:32:53Z L01/c00000 cells 4 cpu 199.0 s (49.75 s/cell) wall 587 s VmHWM 337 MB failed 0 sha eed5bc3c0b566939
+2026-12-12T00:39:59Z w0 worker start (pid 936, nice 19, min free 4000 MB, chunk timeout 3600 s)
+2026-12-12T00:44:30Z L01/c00001 cells 4 cpu 265.3 s (66.34 s/cell) wall 271 s VmHWM 337 MB failed 0 sha c02d6194ec500c94
+{"level": 1, "leaves": 11, "hot": 0, "tol": 0.47, "cases": {"1A": {"k3_upper": 5496.347419375821, "hot": 0, "cells": 11}, "1S": {"k3_upper": 2126.4080944605344, "hot": 0, "cells": 11}}, "time": "2026-12-12T00:44:31Z"}
+DONE
+2026-12-12T00:44:31Z w0 refine level 1 rc=0
+2026-12-12T00:44:31Z w0 run complete (DONE.json): exit

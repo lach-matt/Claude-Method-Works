@@ -1,0 +1,1772 @@
+                                           RESONANCE EXPANSIONS FOR TENSOR-VALUED WAVES ON
+                                                 ASYMPTOTICALLY KERR-DE SITTER SPACES
+arXiv:1502.03183v2 [math.AP] 27 May 2020
+
+
+
+
+                                                                                   PETER HINTZ
+
+
+                                                    Abstract. In recent joint work with András Vasy [HV15], we analyze the low
+                                                    energy behavior of differential form-valued waves on black hole spacetimes. In
+                                                    order to deduce asymptotics and decay from this, one in addition needs high
+                                                    energy estimates for the wave operator acting on sections of the form bundle.
+                                                    The present paper provides these on perturbations of Schwarzschild-de Sitter
+                                                    spaces in all spacetime dimensions n ≥ 4. In fact, we prove exponential decay,
+                                                    up to a finite-dimensional space of resonances, of waves valued in any finite
+                                                    rank subbundle of the tensor bundle, which in particular includes differential
+                                                    forms and symmetric tensors. As the main technical tool for working on vector
+                                                    bundles that do not have a natural positive definite inner product, we introduce
+                                                    pseudodifferential inner products, which are inner products depending on the
+                                                    position in phase space.
+
+
+
+
+                                                                                1. Introduction
+                                              We continue the analysis of (linear) aspects of the black hole stability problem
+                                           by studying linear tensor-valued wave equations on perturbations of Schwarzschild-
+                                           de Sitter spaces with spacetime dimension n ≥ 4; in particular, this includes wave
+                                           equations for differential forms and symmetric 2-tensors. In our main result, we
+                                           establish exponential decay up to a finite-dimensional space of resonances:
+                                           Theorem 1. Let (M, g) denote a Kerr-de Sitter spacetime with small angular
+                                           momentum. Let E ⊂ Tk be a subbundle of the bundle Tk of (covariant) rank k
+                                           tensors on M , so that the tensor wave operator g = − tr ∇2 acts on sections of
+                                           E; for instance, one can take E to be equal to Tk , symmetric rank k-tensors or
+                                           differential forms of degree k. Let Ω denote a small neighborhood of the domain of
+                                           outer communications, bounded beyond but close to the cosmological and the black
+                                           hole horizons by spacelike boundaries, and let t∗ be a smooth time coordinate on Ω.
+                                           See Figure 1 for the setup.
+                                              Then for any f ∈ Cc∞ (Ω, E), the wave equation g u = f has a unique global
+                                           forward solution (supported in the causal future of supp f ) u ∈ C ∞ (Ω, E), and u
+                                           has an asymptotic expansion
+                                                                      N m j −1 dj
+                                                                      X X     X
+                                                                 u=                  e−it∗ σj tm                  0
+                                                                                               ∗ ujm` ajm` (x) + u ,
+                                                                      j=1 m=0 `=1
+
+                                           where ujm` ∈ C, the resonant states ajm` , only depending on g , are smooth func-
+                                           tions of the spatial coordinates and σj ∈ C are resonances with Im σj > −δ (whose
+
+                                             Date: March 16, 2015. Final revision: November 29, 2015.
+                                             2010 Mathematics Subject Classification. Primary: 35L05; Secondary: 58J40, 35P25, 83C57.
+                                             Key words and phrases. Non-scalar waves; normally hyperbolic trapping; high energy esti-
+                                           mates; analytic continuation; pseudodifferential inner products.
+                                                                                           1
+2                                  PETER HINTZ
+
+
+multiplicity is mj ≥ 1 and for which the space of resonant states has dimension dj ),
+while u0 ∈ e−δt∗ L∞ (Ω, E) is exponentially decaying, for δ > 0 small; we measure the
+size of sections of E by means of a t∗ -independent positive definite inner product.
+   The same result holds true if we add any stationary 0-th order term to , and
+one can also add stationary first order terms which are either small or subject to a
+natural, but somewhat technical condition, which we explain in Remark 4.9. In fact,
+we can even work on spacetimes which merely approach a stationary perturbation
+of Schwarzschild-de Sitter space of any spacetime dimension n ≥ 4 exponentially
+fast. See §2 for the form of the Schwarzschild-de Sitter metric and the precise as-
+sumptions on regularity and asymptotics of perturbations, for details on the setup,
+and Theorem 2.1 for the full statement of Theorem 1.
+
+
+
+
+        Figure 1. Setup for Theorem 1 and Theorem 2.1 below. Shown
+                                                                         +
+        are the black hole horizon H+ and the cosmological horizon H ,
+        beyond which we put an artificial spacelike hypersurface H2 with
+        two connected components. The hypersurface H1 plays the role of
+        a Cauchy hypersurface, and the forcing as well as the solution to
+        the wave equation are supported in its causal future. The domain
+        Ω is bounded by the hypersurfaces H1 and H2 . The ‘point at future
+        infinity’ in the usual Penrose diagrammatic representation is shown
+        blown-up here, since the wave operator is well-behaved (namely, a
+        b-operator in the sense of Melrose [Mel93]) on the blown-up space,
+        and the asymptotic information is encoded on the front face ff of
+        the blow-up.
+
+   The resonances and resonant states depend strongly on the precise form of the
+operator and which bundle one is working on. In the case of the trivial bundle,
+thus considering scalar waves, they were computed in the Kerr-de Sitter setting
+by Dyatlov [Dya11], following work by Sá Barreto and Zworski [SBZ97] as well
+as Bony and Häfner [BH08]. In recent work with Vasy [HV15], we compute the
+resonances for the Hodge d’Alembertian on differential forms, which equals the
+tensor wave operator plus a zeroth order curvature term: We show that there
+is only one resonance σ1 = 0 in Im σ ≥ 0, with multiplicity m1 = 1, and we
+canonically identify the 0-resonant states with cohomological information of the
+underlying spacetime. Note however that [HV15] deals with a very general class
+of warped product type spacetimes with asymptotically hyperbolic ends, while the
+present paper is only concerned with (perturbations of) Schwarzschild-de Sitter
+spacetimes. We remark that in general one expects that g = − tr ∇2 on a bundle
+E as in Theorem 1 has resonances in Im σ > 0, thus causing linear waves to grow
+exponentially in time.
+                     TENSOR-VALUED WAVES ON KERR-DE SITTER                               3
+
+
+   We point out that if there are no resonances for g (plus lower order terms)
+in Im σ ≥ 0, thus solutions decay exponentially, we can combine Theorem 1 with
+the framework for quasilinear wave-type equations developed by the author [Hin]
+and in collaboration with Vasy [HVa] and immediately obtain the global solvability
+of quasilinear equations. This also works if there is merely a simple resonance at
+σ = 0 which is annihilated by the nonlinearity.
+   The specific point of view from which we approach the proof of Theorem 1 was
+developed by Vasy [Vas13] and extended by Vasy and the author [HVb], building
+on a number of earlier works. In the context of scalar waves, more general and
+precise versions of Theorem 1 are known. See the references below. Thus, the main
+novelty is that we give a conceptually transparent framework that allows us to deal
+with tensor-valued waves on black hole spacetimes, where the natural inner product
+on the tensor bundle induced by the spacetime metric is not positive definite. The
+central motivation for the study of such waves is the black hole stability problem,
+see the lecture notes by Dafermos and Rodnianski [DR08] for details. Notice that
+in order to obtain energy estimates for waves, one needs to work with positive inner
+products on the tensor bundle, relative to which however  is in general not well-
+behaved: Most severely, it is in general far from being symmetric at the trapped set,
+which prevents the use of estimates at normally hyperbolic trapping. In the context
+of black hole spacetimes, such estimates were pioneered by Wunsch and Zworski
+[WZ11] and Dyatlov [Dya15b, Dya14]. On a pragmatic level, we show that one
+can conjugate  by a suitable 0-th order pseudodifferential operator so as to make
+the conjugated operator (almost) symmetric at the trapped set with respect to a
+positive definite inner product, and one can then directly apply Dyatlov’s results
+[Dya14]. In other words, we reduce the high frequency analysis of tensor-valued
+waves to an essentially scalar problem. The conceptually correct point of view to
+accomplish this conjugation is that of pseudodifferential inner products, which we
+introduce in this paper.
+   Roughly
+      R      speaking, pseudodifferential inner products replace ordinary inner prod-
+ucts hB0 (u), vi |dg|, where B0 is an inner product on the fibers of E, mapping E
+                     ∗                                       R
+into its anti-dual E , by ‘inner products’ of the form hB(x, D)u, vi |dg|, where
+B ∈ Ψ0 is a zeroth order pseudodifferential operator mapping sections of E into
+              ∗
+sections of E . Thus, we gain a significant amount of flexibility, since we can allow
+the inner product to depend on the position in phase space, rather than merely on
+the position in the base: Indeed, the principal symbol b = σ0 (B) is an inner product
+on the vector bundle π ∗ E over T ∗ M \ 0, where π : T ∗ M \ 0 → M is the projection.
+   One can define adjoints of operators P ∈ Ψm (M, E) (e.g. P = g ), acting
+on sections of E, relative to a pseudodifferential inner product B, denoted P ∗B ,
+which are well-defined modulo smoothing operators. Moreover, there is an invariant
+symbolic calculus involving the subprincipal operator Ssub (P ), which is a first order
+differential operator on T ∗ M \ 0 acting on sections of π ∗ E that invariantly encodes
+the subprincipal part of P , for computing principal symbols of commutators and
+imaginary parts of such operators. In the case that P is principally scalar and
+real, the principal symbol of P − P ∗B ∈ Ψm−1 (M, E) then vanishes in some conic
+subset of phase space T ∗ M \ 0 if and only if Ssub (P ) − Ssub (P )∗b (taking the adjoint
+with respect to the inner product b) does, which in turn can be reinterpreted as
+saying that the principal symbol of QP Q−1 − (QP Q−1 )∗B0 vanishes there, where
+B0 is an ordinary inner product on E, and Q ∈ Ψ0 (M, E) is a suitably chosen
+4                                   PETER HINTZ
+
+
+elliptic operator. In the case considered in Theorem 1 then, it turns out that the
+subprincipal operator of g on tensors, decomposed into parts acting on tangential
+and normal tensors according to the product decompositions M = Rt × Xx and
+X = (r− , r+ ) × Sn−2 , at the trapped set equals the derivative along the Hamilton
+vector field HG , G the dual metric function, plus a nilpotent zeroth order term.
+This then enables one to choose a positive definite inner product b on π ∗ E relative
+to which Ssub (g ) is arbitrarily close to being symmetric at the trapped set; thus
+with B = b(x, D), the operator g is arbitrarily close to being symmetric with
+respect to the pseudodifferential inner product B. Hence, one can indeed appeal to
+Dyatlov’s results on spectral gaps by considering a conjugate of g , which is the
+central ingredient in the proof of Theorem 1.
+    We point out that refined microlocal propagation results, in the sense of polar-
+ization sets, for systems of real principal type were proved by Dencker [Den82], and
+in fact the subprincipal operator we define here is very closely related to the partial
+connection along the Hamilton flow defined in [Den82]; see Remark 3.10 for details.
+In fact, for principally scalar operators, which are the focus of the present paper,
+the partial connection of [Den82] is canonically defined — not merely up to a rescal-
+ing — and agrees (up to a factor of i) with the subprincipal operator; from this
+perspective, the present paper shows that Dencker’s partial connection turns out
+to play a key role also for a certain kind of quantitative analysis of (subprincipally)
+non-scalar operators.
+
+1.1. Related work. The study of non-scalar waves on black hole backgrounds
+has focused primarily on Maxwell’s equations: Sterbenz and Tataru [ST13] showed
+local energy decay for Maxwell’s equations on a class of spherically symmetric
+asymptotically flat spacetimes including Schwarzschild. Blue [Blu08] established
+conformal energy and pointwise decay estimates in the exterior of the Schwarzschild
+black hole; Andersson and Blue [AB13] proved similar estimates on slowly rotating
+Kerr spacetimes. These followed earlier results for Schwarzschild by Inglese and
+Nicolo [IN00] on energy and pointwise bounds for integer spin fields in the far
+exterior of the Schwarzschild black hole, and by Bachelot [Bac91], who proved
+scattering for electromagnetic perturbations. Finster, Kamran, Smoller and Yau
+[FKSY03] proved local pointwise decay for Dirac waves on Kerr. There are further
+works which in particular establish bounds for certain components of the Maxwell
+field, see Donninger, Schlag and Soffer [DSS12] and Whiting [Whi89]. Dafermos
+[Daf03, Daf14] studied the non-linear Einstein-Maxwell-scalar field system under
+the assumption of spherical symmetry.
+    The framework in which we describe resonances was introduced by Vasy [Vas13].
+In the scalar setting, this can directly be combined with estimates at normally
+hyperbolic trapping by Dyatlov [Dya15b, Dya14] and Nonnenmacher and Zworski
+[NZ13], building on [WZ11], to obtain resonance expansions for scalar waves. On
+exact Kerr-de Sitter space, Dyatlov proved a significant strengthening of this in
+[Dya12], obtaining a full resonance expansion for scalar waves, improving on the
+result of Bony and Häfner [BH08] and Melrose, Sá Barreto and Vasy [MSBV14] in
+the Schwarzschild-de Sitter setting, which in turn followed Sá Barreto and Zworski
+[SBZ97]. Vasy [Vas12] proved the meromorphic continuation of the resolvent of
+the Laplacian on differential forms on asymptotically hyperbolic spaces (following
+earlier works by Mazzeo and Melrose [MM87] and Guillarmou [Gui05] in the scalar
+setting and Mazzeo [Maz88], Carron and Pedon [CP04] and Guillarmou, Moroianu
+                    TENSOR-VALUED WAVES ON KERR-DE SITTER                             5
+
+
+and Park [GMP10] for forms and spinors; see also the work of Dyatlov, Faure and
+Guillarmou [DFG14], which in particular involves a discussion of Laplacians on
+compact hyperbolic manifolds acting on symmetric tensors). The fact that the
+analysis presented in [Vas13], which underlies [Vas12], works on sections of vector
+bundles just as it does on functions is fundamental for the present paper.
+   There is a large literature on linear scalar waves on black hole spacetimes, see the
+works by Dafermos, Rodnianski [DR07, DR11, DR10] and Dafermos, Rodnianski
+and Shlapentokh-Rothman [DRSR14], following work by Wald [Wal79] and Kay
+and Wald [KW87], further Tataru [Tat13] as well as Tataru and Tohaneanu [TT11];
+further references are given in the introduction of [Vas13].
+
+1.2. Structure of the paper. In §2, we recall the Schwarzschild-de Sitter metric
+and its extension past the horizons, put it into the framework of [HVb, Vas13] for
+the study of asymptotics of waves, and establish the normally hyperbolic nature of
+its trapping. We proceed to sketch the proof of Theorem 1, leaving the discussion of
+high energy estimates at the trapped set to the subsequent sections, which comprise
+the central part of the paper: We introduce pseudodifferential inner products on
+vector bundles in full generality in §3, and we use the theory developed there in
+§4 to study pseudodifferential inner products for wave operators on tensor bundles,
+uncovering the nilpotent nature of the subprincipal operator of  on Schwarzschild-
+de Sitter space at the trapping in §4.2 and thereby finishing the proof of Theorem 1.
+
+Acknowledgments. I am very grateful to András Vasy and Alexandr Zamorzaev
+for many useful discussions, and to Semyon Dyatlov for suggesting the definition
+of the subprincipal operator in a closely related context. I am also grateful to an
+anonymous referee for many helpful comments and suggestions.
+   I gratefully acknowledge support by a Gerhard Casper Stanford Graduate Fel-
+lowship and András Vasy’s National Science Foundation grants DMS-1068742 and
+DMS-1361432.
+
+            2. Detailed setup and proof of the main theorem
+  We recall the form of the n-dimensional Schwarzschild-de Sitter metric, n ≥ 4:
+We equip M = Rt × X, X = (r− , r+ )r × Sn−2ω   , with r± defined below, with the
+metric
+                        g0 = µ dt2 − (µ−1 dr2 + r2 dω 2 ),                  (2.1)
+where dω 2 is the round metric on the sphere Sn−2 , and µ = 1 − r2M       2
+                                                                  n−3 − λr ,
+                                                                    •
+
+         2Λ
+λ = (n−2)(n−1) , with M• > 0 the black hole mass and Λ > 0 the cosmological
+constant. The assumption
+                                            (n − 3)n−3
+                               M•2 λn−3 <                                         (2.2)
+                                            (n − 1)n−1
+guarantees that µ has two unique positive roots 0 < r− < r+ . Indeed, let µ      e =
+r−2 µ = r−2 − 2M• r1−n − λ. Then µ   e0 = −2r−n (rn−3 − (n − 1)M• ) has a unique
+                                         e0 (r) > 0 for r ∈ (0, rp ) and µ
+positive root rp = [(n − 1)M• ]1/(n−3) , µ                                e0 (r) < 0
+for r > rp ; moreover, µ
+                       e(r) < 0 for r > 0 small and µ  e(r) → −λ < 0 as r → ∞,
+thus the existence of the roots 0 < r− < r+ of µ e is equivalent to the requirement
+              −2
+e(rp ) = n−3
+µ        n−1 rp − λ > 0, which is equivalent to (2.2).
+6                                    PETER HINTZ
+
+
+    Define α = µ1/2 , thus dα = 12 µ0 α−1 dr, and let
+                                                   2
+                                   β± (r) := ∓                                    (2.3)
+                                                 µ0 (r)
+near r± , so β± (r± ) > 0 there. Then the metric g0 can be written as
+             g0 = α2 dt2 − h,   h = α−2 dr2 + r2 dω 2 = β±
+                                                         2
+                                                           dα2 + r2 dω 2 ,
+We introduce a new time variable t∗ = t − F (α), with ∂α F = −α−1 β± near r = r± .
+Then
+                        g0 = µ dt2∗ − β± dt∗ dµ − r2 dω 2
+near r = r± , which extends as a non-degenerate Lorentzian metric to a neighbor-
+hood Mf = Rt × X                 e = (r− − 2δ, r+ + 2δ) × Sn−2 . We will consider
+                  e of M , where X
+              ∗
+
+the Cauchy problem for the tensor wave equation in the domain Ω ⊂ M f,
+
+                       Ω = [0, ∞)t∗ × [r− − δ, r+ + δ]r × Sn−2 .
+Thus, Ω is bounded by theSCauchy surface H1 = {t∗ = 0}, which is spacelike, and
+by the hypersurface H2 = ± {r = r± ± δ}, which has two spacelike components,
+one lying beyond the black hole (r− ) and the other beyond the cosmological (r+ )
+horizon; see Figure 1.
+    For the purpose of analysis on spacetimes close to (but not necessarily asymptot-
+ically equal to!) Schwarzschild-de Sitter space, we encode the uniform (asymptot-
+ically stationary) structure of the spacetime by working on a compactified model,
+which puts the problem into the setting of Melrose’s b-analysis, see [Mel93]: Define
+τ := e−t∗ , and partially compactify M  f to a manifold M with boundary by adding
+τ = 0 as the boundary at future infinity and declaring τ to be a smooth boundary
+defining function. The metric g0 becomes a smooth Lorentzian b-metric on M : If
+dxi denotes coordinate differentials on X,  e then g0 is a linear combination of dτ22 ,
+                                                                                   τ
+dτ                  dτ
+ τ  ⊗ dx i + dx i ⊗ τ  and  dx i ⊗ dxj with  coefficients which are smooth on  M , and
+g0 , written in such coordinates, is a non-degenerate matrix (with Lorentzian sig-
+nature) up to and including τ = 0. Invariantly, we have the Lie algebra Vb (M )
+of b-vector fields, which are the vector fields tangent to the boundary, spanned by
+τ ∂τ = −∂t∗ and ∂xi ; elements of Vb (M ) are sections of a natural vector bundle
+b
+  T M , the b-tangent bundle, and we have the dual bundle b T ∗ M , spanned by dτ    τ
+and dxi . Thus, g is a smooth non-degenerate section of the symmetric second tensor
+power S 2b T ∗ M .
+    Now, given a complex vector bundle E → M of finite rank, equip it with an arbi-
+trary Hermitian inner product and any smooth b-connection, which gives a notion
+of differentiating sections of E along b-vector fields; over Ω (which has compact
+closure in M ), all choices of inner products are equivalent. We can then define the
+b-Sobolev space Hbs (Ω, E) for s ∈ Z≥0 to consist of all sections of E over Ω which
+are square integrable (with respect to the volume density |dg| induced by the metric
+g) together with all of its b-derivatives up to order s, and extend this to all s ∈ R
+by duality and interpolation, or via the use of b-pseudodifferential operators. For
+the forward problem for the wave equation, we work on spaces of functions which
+vanish in the past of H1 and which extend across H2 . Thus, we work with the space
+Hbs (Ω, E)•,− of distributions u ∈ Hbs (Ω, E) which are extendible distributions at H2
+and supported distributions at H1 , i.e. they are restrictions to Ω of distributions
+on M which are supported in t∗ ≥ 0. See Hörmander [Hör07, Appendix B] for
+                    TENSOR-VALUED WAVES ON KERR-DE SITTER                               7
+
+
+details. We also have weighted b-Sobolev spaces Hbs,r (Ω, E) = τ r Hbs (Ω, E), likewise
+for spaces of supported/extendible distributions. Note that the b-Sobolev spaces
+Hbs are independent of the choice of boundary defining function τ in that the choice
+τ 0 = aτ γ , a = a(x) smooth, γ > 0, while it changes the smooth structure of M ,
+yields the same spaces Hbs with equivalent norms. The asymptotic behavior of
+waves will be encoded on the boundary ∂∞ Ω at future infinity of Ω, that is, on
+                     ∂∞ Ω = {τ = 0} × [r− − δ, r+ + δ]r × Sn−2 ,
+which is a smooth manifold with boundary. Similarly to the above definitions,
+we can define Sobolev spaces (including semiclassical versions of these) with sup-
+ported/extendible character at the boundary.
+    Suppose g is a Lorentzian b-metric such that for some smooth Lorentzian b-
+metric g 0 , we have g − g 0 ∈ Hb∞,r (Ω, S 2b T ∗ M ) for some r > 0. (By the discussion
+of b-Sobolev spaces above, this condition on g is invariant, i.e. independent of the
+specific choice of the boundary defining function e−t∗ of the spacetime at future
+infinity.) Changing g 0 so as to make it invariant under time translations does not
+affect this condition, since the difference between g 0 and the metric obtained from
+g 0 by replacing the metric coefficients (which are smooth on M ) by their values
+at τ = 0 lies in τ C ∞ (Ω, S 2b T ∗ M ) ⊂ Hb∞,1 (Ω, S 2b T ∗ M ); thus, let us assume g 0
+is t∗ -invariant, i.e. its coefficients are independent of t∗ (equivalently, τ ). We will
+consider the wave operator g acting on sections of the bundle Tk of covariant
+tensors of rank k over Ω. We assume that g 0 and g0 are close (in the C k sense for
+sufficiently large k), so that the dynamical and geometric structure of g is close to
+that of g0 (see [HVb, §3] and [HVa, §5] for details); in other words, the metric g is
+exponentially approaching a stationary metric close to the Schwarzschild-de Sitter
+metric, so for instance perturbations (within this setting) of Kerr-de Sitter spaces
+are allowed. Most importantly, we require that the nature of the trapping for g 0 (and
+thus for g) still be normally hyperbolic, and the subprincipal operator (see §3.3) of
+g at the trapped set, while not necessarily having the nilpotent structure alluded
+to in the introduction and explained in §4.2, have small imaginary part relative to
+(the symbol of) a pseudodifferential inner product on Tk . We point out that we
+will show the r-normal hyperbolicity for every r of the trapping for Schwarzschild-
+de Sitter space in all spacetime dimensions below, and r-normal hyperbolicity (for
+large, but finite r) is structurally stable under perturbations of the metric, see
+Dyatlov [Dya15b] and Hirsch, Shub and Pugh [HSP77]. We then have:
+Theorem 2.1. In the above notation, if g 0 is sufficiently close to the Schwarzschild-
+de Sitter metric g0 , then there exist s0 ∈ R and δ > 0 as well as a finite set
+{σj : j = 1, . . . , N } ⊂ C, Im σj > −δ, integers mj ≥ 1 and dj ≥ 1, and smooth
+functions ajm` ∈ C ∞ (∂∞ Ω), 1 ≤ j ≤ N , 0 ≤ m ≤ mj − 1, 1 ≤ ` ≤ dj , such that the
+following holds: The equation
+                      g u = f,    f ∈ Hbs,δ (Ω, Tk )•,− ,     s ≥ s0 ,            (2.4)
+has a unique solution u ∈ Hb−∞,−∞ (Ω, Tk )•,− , which has an asymptotic expansion
+                              N mj −1 dj
+                              X X    X
+                  u = χ(τ )                 τ iσj | log τ |m ujm` ajm` + u0 ,
+                              j=1 m=0 `=1
+
+where χ is a cutoff function, i.e. χ(τ ) ≡ 1 near τ = 0 and χ(τ ) ≡ 0 near the Cauchy
+surface H1 , and ujm` ∈ C, while the remainder term is u0 ∈ Hbs,δ (Ω, Tk )•,− .
+8                                    PETER HINTZ
+
+
+   The same result holds true if we restrict to a subbundle of Tk which is preserved
+by the action of , for instance the degree k form bundle, or the symmetric rank k
+tensor bundle.
+   If V ∈ C ∞ (M , End(Tk )) + Hb∞,r (Ω, End(Tk )), r > 0, is a smooth (conormal)
+End(Tk )-valued potential (without restriction on its size), the analogous result holds
+for g replaced by g + V . We may even change g by adding a first order b-
+differential operator L acting on Tk with coefficients which are elements of C ∞ +
+Hb∞,r , provided either the coefficients of L are small, or the subprincipal operator
+of g +L is sufficiently close to being symmetric with respect to a pseudodifferential
+inner product on Tk , see Remark 4.9.
+
+
+   The numbers σj are called resonances or quasinormal modes, and the functions
+ajm` resonant states. They have been computed in various special cases; see the
+discussion in the introduction for references. The threshold regularity s0 is related
+to the dynamics of the flow of the Hamiltonian vector field HG of the dual metric
+function G (i.e. G(x, ξ) = |ξ|2G(x) , with G the dual metric of g) near the horizons
+which are generalized radial sets, see [HVb, Proposition 2.1]. Thus, s0 can easily
+be made explicit, but this is not the point of the present paper.
+   The proof of Theorem 2.1 proceeds in the same way as the proof of [HVb,
+Theorem 2.20] in the scalar setting, so we shall be brief: Denote by N (g ) the
+normal operator of g : We freeze the coefficients of g ∈ Diff 2b (Ω, Tk ) at ∂∞ Ω and
+thus obtain a dilation-invariant operator N (g ), with g −N (g ) being an operator
+whose coefficients decay exponentially (in t∗ ) by assumption on the structure of g.
+Denote by   cg (σ) ∈ Diff 2 (∂∞ Ω, Tk ) the Mellin transformed normal operator family,
+depending holomorphically on σ ∈ C, which we obtain from N (g ) by replacing
+Dt∗ by −σ. (Note that changing the boundary defining function τ to a(x)τ γ , we
+can express the normal operator with respect to the new defining function in terms
+of the normal operator with respect to τ , namely it equals a(x)−1        cg (γσ)a(x).)
+                                                    −1
+Once we show high energy estimates for g (σ) , which are polynomial bounds on
+                                              c
+its operator norm between suitable Sobolev spaces as | Re σ| → ∞ in Im σ > −δ,
+we can use a contour shifting argument to iteratively improve on the decay of u,
+picking up contributions of the poles of     cg (σ)−1 which give rise to the resonance
+expansion. Concretely, these spaces are semiclassical Sobolev spaces with extendible
+character at the boundary of ∂∞ Ω, see in particular [Vas13] and the proof of [HVb,
+Theorem 2.20]. Furthermore, as shown by Vasy [Vas13, §7], these high energy
+estimates in Im σ  0 are automatic if the boundary defining function of future
+infinity is timelike; our choice does not satisfy this, but changing t∗ by a smooth
+function of the spatial variables, this can easily be arranged, see [Vas13, §6], and in
+fact we can arrange t∗ = t away from the black hole and cosmological horizons. The
+fact that the remainder term u0 has the same regularity as the forcing term f , thus
+u0 loses 2 derivatives relative to the elliptic gain of 2 derivatives, comes from the
+high energy estimate losing a power of 2, see [HVa, Theorem 5.5], which in turn is
+caused by the same loss for high energy estimates at normally hyperbolic trapping,
+see [Dya14, Theorem 1], or [HVa, Theorem 4.5] for a microlocalized version of
+Dyatlov’s estimate.
+   Thus, the crucial point is to obtain high energy estimates at the trapped set for
+the operator g acting on Tk in Im σ > −δ. Dyatlov’s result [Dya14, Theorem 1]
+                     TENSOR-VALUED WAVES ON KERR-DE SITTER                               9
+
+
+(see also the discussion preceding [HVa, Theorem 5.5]) shows that a sufficient con-
+dition for these to hold is
+                                      1              
+                           |σ|−1 σb,1      (g − ∗g ) < νmin /2                     (2.5)
+                                        2i
+at the trapped set Γ, where νmin is the minimal normal expansion rate of the
+Hamilton flow at the trapping, see [Dya14] and the computation below. (We work
+in the b-setting here, which via the Mellin transform is equivalent, at least on
+the normal operator level, which is all that matters, to the semiclassical setting
+considered in Dyatlov’s work; see the discussion in [HVa, §5].) Here, the adjoint is
+taken with respect to a positive definite inner product on Tk ; note that the inner
+product induced by g, with respect to which g is of course symmetric, is not
+positive definite, except when k = 0, i.e. for the scalar wave equation. Since g is
+close to the Schwarzschild-de Sitter metric, it suffices to obtain such a bound for
+the Schwarzschild-de Sitter metric g0 . While this bound is impossible to obtain
+directly for the full range of Schwarzschild-de Sitter spacetimes, we show in §4.2
+how it can be obtained if we use pseudodifferential products, see Definition 3.1.
+We refer to Proposition 3.11 for the efficient calculation of g − ∗g in an abstract
+setting, with the adjoint taken relative to a pseudodifferential inner product — see
+Definition 3.3 — and using the subprincipal operator defined in Definition 3.8; for
+g concretely, the subprincipal operator is computed in Propositions 4.1 and 4.7.
+Prosaically, as we show in Proposition 3.12, the use of a pseudodifferential inner
+product is equivalent to considering a conjugated operator P := Qg Q− , where
+Q ∈ Ψ0b (M , Tk ) is a carefully chosen elliptic operator with parametrix Q− : For any
+ > 0, we can arrange |σ|−1 σb,1 ( 2i1
+                                       (P − P ∗ )) <  (with the adjoint taken relative to
+an ordinary positive definite inner product on Tk ), thus (2.5) holds for g replaced
+by P ; we will prove this in Theorem 4.8. Hence [Dya14, Theorem 1] applies to P ,
+establishing a spectral gap; indeed, by the remark following [Dya14, Theorem 1],
+Dyatlov’s result applies for operators on bundles as well, as soon as one establishes
+(2.5). Arranging (2.5) in a natural fashion lies at the heart of §§3 and 4.
+   It remains to establish the r-normal hyperbolicity for all r for the Schwarzschild-
+de Sitter metric. The dynamics at the trapping only depend on properties of the
+(scalar!) principal symbol of g0 . For easier comparison with [Dya15a, Vas13,
+WZ11], we consider the operator
+              P = −r2 g0 = −r2 µ−1 Dt2 + r−n+4 Dr rn−2 µDr + ∆Sn−2                 (2.6)
+instead. We take the Fourier transform in −t and rescale to a semiclassical operator
+on X (this amounts to multiplying Pb by h2 , giving a second order semiclassical
+differential operator Ph , with h = |σ|−1 , and we then define z = hσ). Introducing
+coordinates on T ∗ X by writing 1-forms as ξ dr + η dω, and letting
+                         ∆r = r2 µ = r2 (1 − λr2 ) − 2M• r5−n ,
+Ph has semiclassical principal symbol
+                                              r4 2
+                               p = ∆r ξ 2 −      z + |η|2 ,
+                                              ∆r
+and correspondingly the Hamilton vector field is
+                                             r4  
+               Hp = 2∆r ξ∂r − ∂r ∆r ξ 2 − ∂r       z 2 ∂ξ + H|η|2
+                                               ∆r
+10                                     PETER HINTZ
+
+
+We work with real z, hence z = ±1. First, we locate the trapped set: If Hp r =
+2∆r ξ = 0, then ξ = 0, in which case Hp2 r = 2∆r Hp ξ = 2∆r ∂r (r4 /∆r )z 2 . Recall
+the definition of the function µ     e = µ/r2 = ∆r /r4 , then we can rewrite this as
+   2              −2         2
+Hp r = −2∆r µ   e (∂r µ  e)z . We have already seen that ∂r µ         e has a single root rp ∈
+                            e < 0 for r 6= rp . Therefore, Hp2 r = 0 implies (still assuming
+(r− , r+ ), and (r − rp )∂r µ
+Hp r = 0) r = rp . We rephrase this to show that the only trapping occurs in the
+cotangent bundle over r = rp : Let F (r) = (r − rp )2 , then Hp F = 2(r − rp )Hp r
+and Hp2 F = 2(Hp r)2 + 2(r − rp )Hp2 r. Thus, if Hp F = 0, then either r = rp ,
+in which case Hp2 F = 2(Hp r)2 > 0 unless Hp r = 0, or Hp r = 0, in which case
+Hp2 F = 2(r − rp )Hp2 r > 0 unless r = rp . So Hp F = 0, p = 0 implies either Hp2 F > 0
+or r = rp , Hp r = 0, i.e.
+                                           n                 r4 2          o
+                     (r, ω; ξ, η) ∈ Γ~ := (rp , ω; 0, η) :      z = |η|2 ,
+                                                             ∆r
+                                     ∗
+so Γ~ is the only trapping in T X, and F is an escape function. We compute the
+linearization of the Hp -flow at Γ~ in the normal coordinates r − rp and ξ, to wit
+                                                               2rp4 µ
+                                                                                
+                r − rp                      0                       e|r=rp    r − rp
+           Hp             =
+                   ξ            2(n − 3)rp−4 (e
+                                              µ|r=rp )−2 z 2         0           ξ
+                           + O(|r − rp |2 + |ξ|2 ),
+where we used ∂rr µ   e|r=rp = −2(n − 3)rp−4 , which gives ∂r µe = −2(n − 3)rp−4 (r −
+                  2
+rp ) + O(|r − rp | ). The eigenvalues of the linearization are therefore
+                                                    !1/2
+                                          n−1
+                               ±2rp                      ,
+                                      1 − n−1   2
+                                           n−3 rp λ
+
+which reduces to the expression given in [Vas13, p. 85] in the case n = 4, where
+rp = 3M• = 32 rs with rs = 2M• , and λ = Λ/3. In particular, the minimal expansion
+rate for the semiclassical rescaling of  at the trapping Γ~ is
+                                                     !1/2
+                                   −1      n−1
+                        νmin = 2rp          n−1 2         > 0.
+                                        1 − n−3 rp λ
+The expansion rate of the flow within the trapped set is 0 by spherical symme-
+try; note that integral curves of Hp on Γ~ are simply unit speed geodesics of the
+round unit sphere Sn−2 . This shows the normal hyperbolicity (in fact, r-normal
+hyperbolicity for every r) of the trapping and finishes the proof of Theorem 2.1.
+   For later reference, we note that the spacetime trapped set, i.e. the set of points
+in phase space that never escape through either horizon along the Hamilton flow,
+is given by
+                    Γ = {(t, r = rp , ω; σ, ξ = 0, η) : σ 2 = Ψ2 |η|2 },         (2.7)
+where Ψ = αr , Ψ0 (rp ) = 0.
+               −1
+
+
+                     3. Pseudodifferential inner products
+   We now develop a general theory of pseudodifferential inner products, which we
+apply to the setting of Theorem 2.1 in §4.
+   We work on a complex rank N vector bundle E over the smooth compact n-
+dimensional manifold X without boundary. We will define pseudodifferential inner
+products on E, which are inner products depending on the position in phase space
+                       TENSOR-VALUED WAVES ON KERR-DE SITTER                        11
+
+
+T ∗ X, rather than merely the position in the base X. As indicated in the intro-
+duction, we achieve this by replacing ordinary inner products by pseudodifferential
+operators whose symbols are inner products on the bundle π ∗ E → T ∗ X \ 0, where
+π : T ∗ X \ 0 → X is the projection.
+    In our application, we will use b-pseudodifferential inner products on tensor
+bundles over the spacetime manifold M , but since the discussion in this section is
+purely symbolic, we work with standard ps.d.o.s throughout; see also Remark 3.2.
+
+
+3.1. Notation. Let V be a complex N -dimensional vector space. We denote by V
+the complex conjugate of V, i.e. V = V as sets, and the identity map ι : V → V is
+antilinear, so ι(λv) = λι(v) for v ∈ V, λ ∈ C, which defines the linear structure
+on V. (We prefer to write ι(v) rather than v to prevent possible confusion with
+taking complex conjugates in complexifications of real vector spaces.) A Hermitian
+inner product H on V is thus a linear map H : V ⊗ V → C such that H(u, ι(v)) =
+H(v, ι(u)) for u, v ∈ V, and H(u, ι(u)) > 0 for all non-zero u ∈ V. This can be
+                                                        ∗
+rephrased this in terms of the linear map B : V → V defined by B(u) = H(u, ·)
+                                      ∗
+and the natural dual pairing of V with V, namely hBu, ι(v)i = hBv, ι(u)i, and
+hBu, ι(u)i > 0 for all non-zero u ∈ V.
+                                ∗                             ∗
+   A linear map A : V → V has an adjoint A∗ : V → V , which is also linear,
+satisfying hAu, ι(v)i = hA∗ v, ι(u)i. The symmetry of a Hermitian inner product B
+as above is then simply expressed by B = B ∗ . Similarly, a linear map P : V → V has
+                   ∗      ∗                                             ∗
+an adjoint P ∗ : V → V defined by h`, ι(P v)i = hP ∗ `, ι(v)i for ` ∈ V and v ∈ V.
+                                                  ∗
+These definitions of adjoints of maps A : V → V and P : V → V are compatible in
+                       ∗      ∗ ∗                              ∗
+the sense that (AP ) = P A . Furthermore, if B : V → V is a Hermitian inner
+                                                     ∗
+product and Q : V → V is invertible, then B1 = Q BQ defines another Hermitian
+inner product, hB1 u, ι(v)i = hBQu, ι(Qv)i.
+   Now, given an inner product B on V and any map P : V → V, the adjoint P ∗B
+of P with respect to B is the unique map P ∗B : V → V such that hBP u, ι(v)i =
+hBu, ι(P ∗B v)i for all u, v ∈ V. We find a formula for P ∗B by computing
+
+          hBP u, ι(v)i = hB ∗ (B ∗ )−1 P ∗ B ∗ v, ι(u)i = hBu, ι((BP B −1 )∗ v)i,
+
+i.e. P ∗B = (BP B −1 )∗ = B −1 P ∗ B. The self-adjointness of P with respect to B is
+thus expressed by the equality P = B −1 P ∗ B.
+    If E is a complex rank N vector bundle, we can similarly define the complex
+conjugate bundle E as well as adjoints of vector bundle maps E → E and E →
+  ∗
+E . We can also define adjoints of pseudodifferential operators mapping between
+these bundles: For convenience, we remove the dependence of adjoints on a volume
+                                                                      1
+density on X by tensoring all bundles with the half-density bundle Ω 2 over X, then
+we have a natural pairing
+             ∗     1              1
+          (E ⊗ Ω 2 )x × (E ⊗ Ω 2 )x 3 (`, ι(v)) 7→ h`, ι(v)i ∈ Ω1x ,    x ∈ X,
+                                         1   ∗       1
+Thus, an operator A ∈ Ψm (X, E ⊗ Ω 2 , E ⊗ Ω 2 ) has an adjoint A∗ ∈ Ψm (X, E ⊗
+  1    ∗    1
+Ω 2 , E ⊗ Ω 2 ) defined by
+                           Z               Z
+                               ∗
+                             hA u, ι(v)i =   hAv, ι(u)i,
+                             X                   X
+12                                     PETER HINTZ
+
+                                                                          ∗
+with principal symbol σm (A∗ ) = σm (A)∗ ∈ S m (T ∗ X \ 0, π ∗ Hom(E, E )), and like-
+                       1                                   ∗     1
+wise P ∈ Ψm (X, E ⊗ Ω 2 ) has an adjoint P ∗ ∈ Ψm (X, E ⊗ Ω 2 ) with σm (P ∗ ) =
+       ∗
+σm (P ) .
+
+3.2. Definition of pseudodifferential inner products; adjoints. We work
+with classical, i.e. one-step polyhomogeneous, symbols and operators, and denote
+      m
+by Shom  (T ∗ X \ 0) symbols which are homogeneous of degree m with respect to
+dilations in the fibers of T ∗ X \ 0.
+Definition 3.1. A pseudodifferential inner product (or Ψ-inner product) on the
+                                                                      1    ∗    1
+vector bundle E → X is a pseudodifferential operator B ∈ Ψ0 (X; E ⊗ Ω 2 , E ⊗ Ω 2 )
+satisfying B = B ∗ , and such that moreover the principal symbol σ 0 (B) = b ∈
+                              ∗
+  0
+Shom  (T ∗ X \ 0; π ∗ Hom(E, E )) of B satisfies
+                                    hb(x, ξ)u, ι(u)i > 0                          (3.1)
+for all non-zero u ∈ Ex , where x ∈ X, ξ ∈ Tx∗ X \ 0. If the context is clear, we will
+also call the sesquilinear pairing
+                                                             Z
+                         1                   1
+           C ∞ (X, E ⊗ Ω 2 ) × C ∞ (X, E ⊗ Ω 2 ) 3 (u, v) 7→   hB(x, D)u, ι(v)i
+                                                           X
+the pseudodifferential inner product associated with B.
+   In particular, the principal symbol b of B is a Hermitian inner product on π ∗ E.
+                                                      ∗
+                           0
+Conversely, for any b ∈ Shom  (T ∗ X \ 0; π ∗ Hom(E, E )) satisfying b = b∗ and (3.1),
+there exists a Ψ-inner product B with σ 0 (B) = b; indeed, simply take B  e to be any
+                                 1 e       ∗
+quantization of b and put B = 2 (B + B ).e
+
+Remark 3.2. While we will develop the theory of Ψ-inner products only in the
+standard calculus on a closed manifold, everything works mutatis mutandis in other
+settings as well. Thus, in the b-calculus of Melrose [Mel93], Ψb -inner products on
+a manifold with boundary are defined similarly to Ψ-inner products, except that
+adjoints are defined on the space C˙∞ of functions vanishing to infinite order at the
+boundary, and the space of ‘trivial’ (with respect to their symbolic order) operators
+is now Ψ−∞b , likewise for the scattering calculus [Mel95], replacing ‘b’ by ‘sc.’ In
+the semiclassical calculus on a closed manifold, adjoints are again defined on C ∞ ,
+but the space of ‘trivial’ operators is now h∞ Ψ−∞
+                                                 ~ , and suitable factors of h need
+to be put in for computations involving subprincipal symbols.
+     We next discuss adjoints of ps.d.o.s relative to Ψ-inner products.
+                                                                              1
+Definition 3.3. Let B be a Ψ-inner product, and let P ∈ Ψm (X, E ⊗ Ω 2 ), then
+                    1
+P ∗B ∈ Ψm (X, E ⊗ Ω 2 ) is called an adjoint of P with respect to B if there exists an
+                               1  ∗     1
+operator R ∈ Ψ−∞ (X, E ⊗ Ω 2 , E ⊗ Ω 2 ) such that
+                 Z                  Z                  Z
+                   hBP u, ι(v)i = hBu, ι(P ∗B v)i + hRu, ι(v)i                   (3.2)
+                             1
+for all u, v ∈ C ∞ (X, E ⊗ Ω 2 ).
+Remark 3.4. This definition and the following lemma have straightforward general-
+izations to the case that P maps sections of E into sections of another vector bundle
+F, provided a (Ψ-)inner product on F is given.
+                     TENSOR-VALUED WAVES ON KERR-DE SITTER                                   13
+
+
+Lemma 3.5. In the notation of Definition 3.3, the adjoint of P with respect to B
+                                                           1
+exists and is uniquely determined modulo Ψ−∞ (X, E ⊗Ω 2 ). In fact, P = (BP B − )∗ ,
+                                                                                     1
+where B is a parametrix for B. Moreover, (P ) = P modulo Ψ−∞ (X, E ⊗Ω 2 ).
+         −                                        ∗B ∗B
+                  B
+In particular, Im P = 2i  1
+                            (P − P ∗B ) is self-adjoint with respect to B (i.e. its own
+                  −∞
+adjoint modulo Ψ ).
+                                                                                         1
+Proof. Let B − be a parametrix of B and put RL = I − B − B ∈ Ψ−∞ (X, E ⊗ Ω 2 ).
+Then          Z               Z
+                  hBP u, ι(v)i =     hBP B − Bu, ι(v)i + hBP RL u, ι(v)i,
+
+hence (3.2) holds with P ∗B = (BP B − )∗ and R = BP RL . To show the uniqueness
+of P ∗B modulo smoothing operators, suppose that Pe is another adjoint of P with
+respect to B, with error term Re (i.e. (3.2) holds with P ∗B and R replaced by Pe
+and R).
+     e Then
+       Z                        Z                          Z
+              ∗B                             ∗B
+         hB(P − P )v, ι(u)i = hBu, ι((P − P )v)i = h(R
+                    e                              e          e − R)u, ι(v)i
+                                Z
+                             = h(R   e − R)∗ v, ι(u)i
+
+                         1
+                                                 e − R)∗ ∈ Ψ−∞ (X, E ⊗ Ω 21 , E ∗ ⊗ Ω 12 ),
+for u, v ∈ C ∞ (X, E ⊗ Ω 2 ), so B(P ∗B − Pe) = (R
+                                                             1
+and the ellipticity of B implies P ∗B − Pe ∈ Ψ−∞ (X, E ⊗ Ω 2 ), as claimed.
+                                                    −
+   Since B is self-adjoint, we can assume that B is self-adjoint by replacing it by
+     −
+1
+2 (B    + (B − )∗ ) (which changes B − by an operator in Ψ−∞ ). Then the second
+claim follows from
+                     (P ∗B )∗B = (BP ∗B B − )∗ = B − BP B − B = P
+                         1
+modulo Ψ−∞ (X, E ⊗ Ω 2 ).                                                                    
+
+   We note that self-adjointness on the operator level implies self-adjointness on
+the symbolic level:
+                                              1
+Lemma 3.6. Suppose P ∈ Ψm (X, E ⊗ Ω 2 ) is self-adjoint with respect to B. Then
+its principal symbol p is self-adjoint with respect to b = σ 0 (B), i.e.
+     hb(x, ξ)p(x, ξ)u, ι(v)i = hb(x, ξ)u, ι(p(x, ξ)v)i,   x ∈ X, ξ ∈ Tx X, u, v ∈ Ex .
+Proof. The hypothesis on P means (BP B − )∗ = P modulo Ψ−∞ , thus on the level
+of principal symbols, p = b−1 p∗ b = p∗b (see §3.1 for the notation used), which
+proves the claim.                                                             
+                                                            1
+   We now specialize to the case that P ∈ Ψm (X, E ⊗Ω 2 ) has a real, scalar principal
+symbol, which is the case of interest in our application, see (2.6). Fix a coordinate
+system of X and a local trivialization of E, then the full symbol of P is a sum
+of homogeneous symbols p ∼ pm + pm−1 + . . ., with pj homogeneous of degree
+j and valued in complex N × N matrices. We recall from [Hör07, §18] that the
+subprincipal symbol
+                              1 X
+    σsub (P ) = pm−1 (x, ξ) −                           m−1
+                                    ∂xj ξj pm (x, ξ) ∈ Shom (T ∗ X \ 0, CN ×N )  (3.3)
+                              2i j
+14                                      PETER HINTZ
+
+
+is well-defined under changes of coordinates; however, it does depend on the choice
+of local trivialization of E. As explained in §2, we need to understand (the size of)
+the principal symbol of
+                                           1
+                                ImB P := (P − P ∗B )
+                                          2i
+for such P in a local trivialization of E. We first give a formula computing this
+symbol in a local trivialization; we will present an invariant formulation in Propo-
+sition 3.11 below.
+                                               1
+Lemma 3.7. Let P ∈ Ψm (X, E ⊗ Ω 2 ) be a principally real and scalar, and let
+                                                                   1
+B = b(x, D) be a Ψ-inner product on E. Then ImB P ∈ Ψm−1 (X, E ⊗ Ω 2 ) has the
+principal symbol
+                                                     1
+                    σ m−1 (ImB P ) = Imb σsub (P ) + b−1 Hp (b),               (3.4)
+                                                     2
+where Imb σsub (P ) = 2i
+                       1
+                         σsub (P ) − σsub (P )∗b . Here, we interpret b and σsub (P )
+                                                
+
+as N × N matrices of scalar-valued symbols using a local frame of E and the corre-
+                         ∗
+sponding dual frame of E , and the action of Hp is component-wise.
+   If the bundle was trivial, E = X × CN , and b the standard Hermitian inner
+product on E, i.e. b is the N × N identity matrix with respect to standard bases,
+then (3.4) simply states the well-known fact σ m−1 (P − P ∗ ) = σsub (P ) − σsub (P )∗ .
+The presence of a non-trivial inner product B causes an extra twist in the symbol
+of P − P ∗B , which is the second term in (3.4).
+
+Proof of Lemma 3.7. We compute in a local coordinate system over which E and
+E are trivialized by a choice of N linearly independent sections e1 , . . . , eN , and E ∗
+       ∗
+and E are trivialized by the dual sections e∗1 , . . . , e∗N ∈ E ∗ satisfying e∗i (ej ) = δij ,
+extended linearly as linear functionals on E, resp. on E, in the case of E ∗ , resp.
+ ∗                     1                           1
+E . We trivialize Ω 2 using the section |dx| 2 . Let bij (x, ξ) = hb(x, ξ)ej , ι(ei )i, then
+                                                                                         ∗
+b(x, ξ) = (bij (x, ξ))i,j=1,...,N , a linear map from the fibers of E to the fibers of E , is
+                                                      P               1      P              1
+the symbol of B in local coordinates: If u = j uj ej |dx| 2 and v = j vj ej |dx| 2 ,
+we have                                       X
+                          hb(x, ξ)u, ι(v)i =      bij (x, ξ)uj · vi |dx|,
+                                                   ij
+
+thus                   Z                  XZ
+                           hBu, ι(v)i =                 (bij (x, D)uj ) · vj dx.
+                                          ij
+
+Note that b(x, ξ) is a Hermitian matrix, i.e. bij (x, ξ) = bji (x, ξ), and in fact B =
+b(x, D) is self-adjoint (with respect to the standard Hermitian inner product on
+CN ). The adjoint of P = p(x, D), which in local coordinates is simply an N × N
+matrix of scalar ps.d.o.s, with respect to B is the operator Pe = pe(x, D) such that
+  Z                           Z                           Z
+     b(x, D)p(x, D)u · v dx = b(x, D)u · pe(x, D)v dx + Ru · v dx, R ∈ Ψ−∞ .
+
+Let B − := b− (x, D) be a parametrix for b(x, D), in particular b− (x, ξ) = b(x, ξ)−1
+modulo S −1 ; we may assume B − (x, D)∗ = B − (x, D). We then have
+                            pe(x, D) = b− (x, D)p(x, D)∗ b(x, D)
+                          TENSOR-VALUED WAVES ON KERR-DE SITTER                             15
+
+
+by Lemma 3.5. Write p(x, ξ) = pm (x, ξ) + pm−1 (x, ξ) + . . ., then the full symbol of
+P − Pe = B − (BP −P ∗ B) (where P ∗ is the adjoint of P with respect to the standard
+Hermitian inner product on CN ) is given, modulo S m−2 , by
+             1X
+ b−1 bpm +           ∂ξj b∂xj pm + bpm−1
+               i j
+                  1X                      1X                            
+        − p∗m b −        (∂xj ξj p∗m )b −      ∂ξj p∗m ∂xj b − p∗m−1 b
+                   i j                    i j
+                   1 X                                1 X              ∗
+      = pm−1 −             ∂xj ξj pm − b−1 pm−1 −                ∂xj ξj pm b + ib−1 Hpm (b),
+                    2i j                                 2i j
+
+where we used that pm is scalar and real. The claim follows.                                
+3.3. Invariant formalism for subprincipal symbols of operators acting on
+                                                                1
+bundles. We continue to denote by P ∈ Ψm (X, E ⊗Ω 2 ) a principally scalar ps.d.o.
+acting on the vector bundle E, with principal symbol p; we remark that the discus-
+sion until Proposition 3.8 works for principally non-scalar operators as well, with
+mostly notational changes. We will show how to modify the definition, given in
+equation (3.3), of the subprincipal symbol of P , expressed in terms of a local trivi-
+alization of E, in an invariant fashion, i.e. in a way that is both independent of the
+choice of local trivialization and of local coordinates on X. This provides a com-
+pletely invariant formulation of Lemma 3.7. The advantage of being able to study
+principally scalar, subprincipally non-scalar operators in an invariant manner, apart
+from the naturality, is of course the freedom to choose particularly convenient lo-
+cal frames in concrete applications; for a warped product type spacetime geometry
+(2.1) for instance, the cotangent bundle has a very natural partial frame.
+   Let U ⊂ X be an open subset over which E is trivial, and pick a frame e(x) =
+{e1 (x), . . . , eN (x)} trivializing E over U . Let us write P e for P in the frame e, i.e.
+                                                                                 1
+P e = (Pjk e
+              )j,k=1,...,N is the N × N matrix of operators Pjk     e
+                                                                      ∈ Ψm (U, Ω 2 ) defined by
+                                                                 1
+                                   e
+                                     (uk )ej (x), uk ∈ C ∞ (U, Ω 2 ). Then σsub
+                                                                            e
+   P                        P
+P ( k uk (x)ek (x)) = jk Pjk                                                    (P ) as defined
+in (3.3), with the superscript making the choice of frame explicit, is simply an
+N × N matrix of scalar symbols:
+                                e                  e
+                               σsub (P ) = (σsub (Pjk ))j,k=1,...,N .
+We will consider the effect of a change of frame on the subprincipal symbol (3.3).
+Thus, let C ∈ C ∞ (U, End(E)) be a change of frame, i.e. C(x) is invertible for all
+x ∈ X. Then ej (x) = C(x)e0j (x) defines another frame e0 (x) = {e01 (x), . . . , e0N (x)}
+of E over U . One easily computes
+                  0                      0      0         0        0        0
+                e
+               σsub (C −1 P C) = (C e )−1 σsub
+                                           e
+                                               (P )C e − i(C e )−1 Hp (C e ),
+with Hp interpreted as the diagonal N ×N matrix 1N ×N Hp of first order differential
+                  0                                                              0
+operators, and C e is the matrix of C in the frame e0 . Now note that (C −1 P C)e =
+ e         e0 −1       e0        e0 −1    e0
+P and (C ) Hp (C ) = (C ) Hp C − Hp ; thus, we obtain
+                                           0
+                                                 e0
+                                                                0
+                     e
+                    σsub  (P ) − iHp = (C e )−1 σsub (P ) − iHp C e            (3.5)
+                      0
+                e
+Thus, viewing σsub (P ) − iHp as the N × N matrix (in the frame e0 ) of a differential
+operator acting on C ∞ (T ∗ X \ 0, π ∗ E), the right hand side of (3.5) is the matrix
+of the same differential operator, but expressed in the frame e. Notice that the
+16                                         PETER HINTZ
+
+
+principal symbol p of P as a scalar, i.e. diagonal, N × N matrix of symbols, is
+well-defined independently of the choice of frame. To summarize:
+                                              1
+Definition 3.8. For P ∈ Ψm (X, E ⊗ Ω 2 ) with scalar principal symbol p, there is a
+well-defined subprincipal operator Ssub (P ) ∈ Diff 1 (T ∗ X \ 0, π ∗ E), homogeneous of
+degree m − 1 with respect to dilations in the fibers of T ∗ X \ 0, defined as follows:
+                                                                                       1
+If {e1 (x), . . . , eN (x)} is a local frame of E, define the operators Pjk ∈ Ψm (X, Ω 2 )
+                                                                    1
+by P ( k uk (x)ek (x)) = jk Pjk (uk )ej (x), uk ∈ C ∞ (X, Ω 2 ). Then
+       P                       P
+                      X                     X                         X
+         Ssub (P )         qk (x, ξ)ek (x) :=    (σsub (Pjk )qk )ej − i  (Hp qk )ek .
+                     k                        jk                    k
+
+In shorthand notation, Ssub (P ) = σsub (P ) − iHp , understood in a local frame as a
+matrix of first order differential operators. We emphasize the dependence on the
+                                                                               1
+order of the operator by writing Ssub,m (P ), so that for P ∈ Ψm (X, E ⊗ Ω 2 ), we
+have Ssub,m+1 (P ) = σm (P ).
+   In §3.4, we present a very simple example of the formalism developed here. For
+our application, we will need to compute the subprincipal operator of the Laplace-
+Beltrami or Hodge-d’Alembert operator acting on sections of the tensor bundle, see
+§4.
+Remark 3.9. For Ψb -inner products, the subprincipal operator of an operator P ∈
+               1
+                                                                           1 b ∗
+Ψmb (X, E ⊗ Ωb ) acting on E-valued b-half-densities is an element of Diff b ( T X \
+               2
+
+    ∗               b ∗
+0, πb E), where πb : T X \ 0 → X is the projection. In the semiclassical setting,
+                     1                            1  ∗     ∗
+P ∈ Ψm   ~ (X, E ⊗ Ω ), we have Ssub (P ) ∈ Diff (T X, π E); this is not a semi-
+                     2
+
+classical operator, since the leading order part (the Hamilton derivative) and the
+zeroth order part (coming from the subprincipally non-scalar nature of P ) are of
+the same size: For instance, (3.6) below for semiclassical operators P, Q reads:
+       0
+σ~m+m −1 (h−1 [P, Q]) = [Ssub (P ), q].
+Remark 3.10. As already mentioned in §1, Dencker [Den82] proved that polarization
+sets propagate along so-called Hamilton orbits, which are line subbundles of the
+pullback of π ∗ E to null-bicharacteristics, and which are spanned by sections of this
+bundle which are parallel with respect to a partial connection DP . In the case of
+interest for us, when P is principally scalar, his definition [Den82, Equation (4.6)],
+choosing pe = id, agrees with our definition of Ssub (P ) up to a factor of i. Since
+Ssub (P ) is only defined for principally scalar operators, whereas DP is defined for
+general operators of real principal type, but in general only up to rescaling (the
+motivation for introducing DP in [Den82] being quite different from the objective
+of the present paper), we use the notation Ssub (P ) for clarity.
+   We can now express the symbols of commutators and imaginary parts in a com-
+pletely invariant fashion:
+                                                    1
+Proposition 3.11. Let P ∈ Ψm (X, E ⊗ Ω 2 ) be a ps.d.o. with scalar principal
+symbol p.
+                         0             1
+     (1) Suppose Q ∈ Ψm (X, E ⊗Ω 2 ) is an operator acting on E-valued half-densities,
+         with principal symbol q. (We do not assume Q is principally scalar.) Then
+                                   0
+                             σ m+m −1 ([P, Q]) = [Ssub (P ), q].                    (3.6)
+                              TENSOR-VALUED WAVES ON KERR-DE SITTER                                      17
+
+
+        If Q is elliptic with parametrix Q− , then
+                                           Ssub (QP Q− ) = qSsub (P )q −1 .                           (3.7)
+  (2) Suppose in addition that p is real. Let B be a Ψ-inner product on E with
+      principal symbol b, then
+                             σ m−1 (ImB P ) = Imb Ssub (P ),                        (3.8)
+                  b             1                       ∗b
+                                                           
+        where Im Ssub (P ) = 2i Ssub (P ) − Ssub (P ) ; we take the adjoint of the
+        differential operator Ssub (P ) with respect to the inner product b on π ∗ E and
+        the symplectic volume density on T ∗ X.
+  In the context of Remark 3.10, one can check that (3.6) is equivalent to [Den82,
+Equation (4.7)].
+Proof of Proposition 3.11. We verify this in a local frame e(x) = {e1 (x), . . . , eN (x)}
+of E. We compute
+             X                           
+    Ssub (P )    qjk (x, ξ)uk (x, ξ)ej (x)
+                    jk
+              XX                                         
+          =                   σsub (P )jk qk` − iHp (qj` ) u` ej − iqj` Hp (u` )ej − iqj` u` ej Hp ,
+               j`        k
+
+while
+                    X                
+          qSsub (P )   u` (x, ξ)e` (x)
+                                  `
+                         X X                            
+                     =                    qjk σsub (P )k` u` ej − iqj` Hp (u` )ej − iqj` u` ej Hp ,
+                             j`       k
+
+hence Ssub (P )q − qSsub (P ) = [σsub (P ), q] − iHp (q) as an endomorphism (a zeroth
+order differential operator acting on sections of E) of E in the frame e, which equals
+      0
+σ m+m −1 ([P, Q]) according to the usual (full) symbolic calculus.
+   Furthermore,
+    Ssub,m (QP Q− ) = Ssub,m (P ) + Ssub,m (Q[P, Q− ])
+              = Ssub,m (P ) + qσm+m0 −1 ([P, Q− ]) = Ssub,m (P ) + q[Ssub,m (P ), q −1 ]
+              = qSsub,m (P )q −1 ,
+noting that Q[P, Q− ] is of order m − 1.
+   For the second part, we have Ssub (P )∗b = σsub (P )∗b − (iHp )∗b = b−1 σsub (P )∗ b +
+ib (Hp )∗ b, where (Hp )∗ is the adjoint of Hp as an operator acting on Cc∞ (T ∗ X \0),
+  −1
+
+and we equip T ∗ X with the natural symplectic volume density |dx dξ|. We have
+(Hp )∗ = −Hp̄ = −Hp since p is real. Therefore,
+              Ssub (P ) − Ssub (P )∗b = σsub (P ) − σsub (P )∗b − iHp + ib−1 Hp b
+                                                 = σsub (P ) − σsub (P )∗b + ib−1 Hp (b),
+which indeed gives (3.4) upon division by 2i.                                                            
+   In particular, (3.8) provides a very elegant point of view for understanding the
+imaginary part of a principally scalar and real (pseudo)differential operator with
+respect to a Ψ-inner product B, as already indicated in the introduction: For
+instance, the principal symbol of the imaginary part ImB P vanishes (or is small
+18                                        PETER HINTZ
+
+
+relative to b = σ 0 (B)) in a subset of phase space if and only if the imaginary part
+of the first order differential operator Ssub (P ) on T ∗ X \ 0 has vanishing (or small
+with respect to the fiber inner product b of π ∗ E) coefficients in this subset.
+3.4. A simple example. On Rnx = Rx1 × Rxn−1         0  , we consider the operator P =
+Dx1 + A ∈ Ψ1 (Rn , CN ), where A = A(x, D) ∈ Ψ0 (Rn , CN ) is independent of x1 .
+                                                           1
+Trivializing the half-density bundle over Rn via |dx| 2 , we can consider P as an
+                               1
+operator in Ψ1 (Rn , CN ⊗ Ω 2 ). Its principal symbol is σ1 (P )(x, ξ) = ξ1 , where we
+use the standard coordinates on T ∗ Rn , i.e. writing covectors as ξ dx, so the Hamilton
+vector field is Hσ1 (P ) = ∂x1 ; moreover, in the trivialization of CN by means of its
+standard basis, σsub (P )(x, ξ) = A(x, ξ). Thus, the subprincipal operator of P is
+                Ssub (P )(x, ξ) = A(x, ξ) − i∂x1 ∈ Diff 1 (T ∗ Rn \ 0, π ∗ CN ),
+with A homogeneous of degree 0 in the fiber variables. Suppose we are interested
+in bounding 2i 1
+                  (P − P ∗ ) on Z := T{x    ∗
+                                              0 =0} R
+                                                      n
+                                                        \ 0 relative to a suitably chosen inner
+product. Let us assume that A(0, ξ) is nilpotent for all |ξ| = 1, and that in fact at
+x = 0 and |ξ| = 1, we can choose a smooth frame e1 (ξ), . . . , eN (ξ) of the bundle
+π ∗ CN → T ∗ Rn \ 0 so that A(0, ξ), written in the basis e1 (ξ), . . . , eN (ξ), is a single
+Jordan block with zeros on the diagonal and ones directly above. Extend the ej
+by homogeneity (of degree 0) in the fiber variables, and define them to be constant
+in the x1 -direction along Z, i.e. ej (x1 , 0; ξ) = ej (0, 0; ξ), and extend them in an
+arbitrary manner to a neighborhood of Z.
+    Now, on Z we have Aej = ej−1 , writing e0 := 0. Introduce a new frame
+e0j := j ej with  > 0 fixed, then Ae0j = e0j−1 . Define the inner product b on
+π ∗ CN by hb(x, ξ)(e0i (x, ξ)), ι(e0j (x, ξ))i = δij , that is, {e01 , . . . , e0N } is an orthonor-
+mal frame for b. Then on Z, we find that Imb Ssub (P ) (which is of order 0) in
+the frame {e01 , . . . , e0N } is given by the matrix which is zero apart from entries /2i
+directly above and −/2i directly below the diagonal. Thus, defining the Ψ-inner
+product B = b(x, D), we have arranged that kσ0 (ImB P )(x, ξ)kb ≤  on Z. Since
+σ0 (ImB P ) is self-adjoint with respect to b, this is equivalent to the statement that
+its eigenvalues are bounded from above and below by  and −, respectively.
+    In Proposition 3.12 below we will show in general how to express the adjoint
+of an operator P with respect to an Ψ-inner product as the ordinary adjoints of
+a conjugated version of P ; in our example at hand, we can implement this very
+concretely as follows: If vj denotes the standard basis of CN and hB0 (vi ), ι(vj )i =
+δij the standard inner product on CN (the particular choice of an ordinary inner
+product being irrelevant, see the statement of Proposition 3.12), define the map
+             0
+q(x, ξ) ∈ Shom    (T ∗ Rn \ 0, π ∗ CN ) by q(x, ξ)e0j (x, ξ) = vj . Let Q = q(x, D) and
+denote by Q a parametrix of Q, then we find that QP Q− ∈ Ψ1 (Rn , CN ) satisfies
+              −
+
+kσ0 (ImB0 QP Q− )kB0 ≤ .
+    If A has several Jordan blocks not all of which are nilpotent, one can (under the
+assumption of the existence of a smooth family of Jordan bases) similarly construct
+a Ψ-inner product so that the imaginary part of A relative to it is bounded by the
+maximal imaginary part of the eigenvalues of A (plus ) from above, and by the
+minimal imaginary part (minus ) from below.
+3.5. Interpretation of pseudodifferential inner products in traditional
+terms. Since the spectral gaps result [Dya14] which we will invoke for our appli-
+cation is stated in terms of ordinary inner products, we now show how to interpret
+                       TENSOR-VALUED WAVES ON KERR-DE SITTER                                    19
+
+
+the imaginary part ImB P of an operator P with respect to a Ψ-inner product B in
+terms of the imaginary part of a conjugated version of P with respect to a standard
+inner product; we remark however that the proof of [Dya14, Theorem 1] would go
+through essentially unchanged if one used a Ψ-inner product directly.
+Proposition 3.12. Let B be a Ψ-inner product on E. Then for any positive definite
+                                                   1   ∗    1
+Hermitian inner product B0 ∈ C ∞ (X, Hom(E ⊗ Ω 2 , E ⊗ Ω 2 )) on E, there exists an
+                                      1
+elliptic operator Q ∈ Ψ0 (X, End(E ⊗Ω 2 )) such that B−Q∗ B0 Q ∈ Ψ−∞ (X, Hom(E ⊗
+  1    ∗     1
+Ω 2 , E ⊗ Ω 2 )).
+                                                      1
+    In particular, denoting by Q− ∈ Ψ0 (X, End(E ⊗Ω 2 )) a parametrix of Q, we have
+                            1
+for any P ∈ Ψm (X, E ⊗ Ω 2 ) with real and scalar principal symbol.
+                              Q(ImB P )Q− = ImB0 (QP Q− ),                                   (3.9)
+and σ m−1 (ImB P ) and σ m−1 (ImB0 (QP Q− )) (which are self-adjoint with respect to
+σ 0 (B) and B0 , respectively, hence diagonalizable) have the same eigenvalues.
+   On a symbolic level, equation (3.9) is the same as equation (3.7).
+Proof of Proposition 3.12. In order to shorten the notation, fix a global trivializa-
+                1                                             1
+tion of Ω 2 over X and use it to identify E ⊗ Ω 2 with E, likewise for all other
+half-density bundles appearing in the statement. Denote the principal symbol of B
+                                           ∗
+by b ∈ Shom   0
+                  (T ∗ X \ 0, π ∗ Hom(E, E )). We similarly put b0 := B0 , which is an inner
+                    ∗
+product on π E that only depends on the base point.
+     We start with on the symbolic level by constructing an elliptic symbol q1 ∈
+  0
+Shom    (T ∗ X \ 0, π ∗ End(E)) such that b = q1∗ b0 q1 ; recall that q1∗ ∈ Shom        0
+                                                                                           (T ∗ X \
+                  ∗
+0, π ∗ End(E )). For t ∈ [0, 1], define the Hermitian inner product bt := (1−t)b0 +tb.
+We will construct a differentiable family qt of symbols such that bt = qt∗ b0 qt for
+t ∈ [0, 1]. Observe that for any such family, we have ∂t bt = b − b0 = (∂t qt )∗ b0 qt +
+qt∗ b0 ∂t qt , which suggests requiring ∂t qt = 12 b−1      ∗ −1
+                                                        0 (qt )  (b − b0 ), which we can write
+as a linear expression in qt by noting that (qt ) = b0 qt b−1
+                                                       ∗ −1
+                                                                      t . Moreover, q0 = id is a
+valid choice for qt at t = 0. Thus, we are led to define qt , t ∈ [0, 1], as the solution
+of the ODE
+                                         1
+                                  ∂t qt = qt b−1 (b − b0 ), q0 = id .
+                                         2 t
+Reversing these arguments, for the solution qt we then have qt∗ b0 qt = bt for t = 0,
+and both qt∗ b0 qt and bt are solutions of the same ODE, namely
+                                1
+                       ∂tebt = (b − b0 )b−1   e e −1
+                                                                  
+                                           t bt + bt bt (b − b0 ) ,
+                                                                        eb0 = b0 ,
+                                2
+hence qt∗ b0 qt = bt for all t ∈ [0, 1].
+     Let Q1 ∈ Ψ0 (X, End(E)) be a quantization of q1 , then we conclude that B −
+Q1 B0 Q1 ∈ Ψ−1 . We iteratively remove this error to obtain a smoothing error:
+   ∗
+
+Suppose Qk ∈ Ψ0 (X, End(E)) is such that B − Q∗k B0 Qk ∈ Ψ−k for some k ≥ 1.
+                                                                −k
+We will find Dk ∈ Ψ−k , a quantization of dk ∈ Shom                  (T ∗ X \ 0, π ∗ E), such that
+                                           ∗                   −k−1
+Qk+1 := Qk + Dk satisfies B − Qk+1 B0 Qk+1 ∈ Ψ                      . This is equivalent to the
+equality of symbols
+   rk := σ −k (B − Q∗k B0 Qk ) = σ −k (Dk∗ B0 Qk + Q∗k B0 Dk ) = d∗k b0 q1 + (b0 q1 )∗ dk ,
+which in view of rk∗ = rk is satisfied for dk = 12 ((b0 q1 )∗ )−1 rk . We define Q ∈
+Ψ0 (X, End(E)) to be the asymptotic limit of the Qk as k → ∞, i.e. Q ∼ Q1 +
+20                                              PETER HINTZ
+
+P∞                                      ∗         −∞
+     k=1 Dk , which thus satisfies B − Q B0 Q ∈ Ψ    .This proves the first part of
+the proposition.
+   For the second part, denote parametrices of B and Q by B − and Q− , respectively.
+Then, modulo operators in Ψ−∞ , we have
+          P ∗B = (BP B − )∗ = (Q∗ B0 QP Q− B0−1 (Q− )∗ )∗ = Q− (QP Q− )∗B0 Q,
+hence
+                           Q(P − P ∗B )Q− = (QP Q− ) − (QP Q− )∗B0
+modulo Ψ−∞ .                                                                                       
+
+                   4. Subprincipal operators of tensor Laplacians
+   Let (M, g) be a smooth manifold equipped with a metric tensor g of arbitrary
+                                 Nk ∗
+signature. Denote by Tk M =           T M , k ≥ 1, the bundle of (covariant) tensors
+of rank k on M . The metric g induces a metric (which we also call g) on Tk M .
+We study the symbolic properties of ∆k = − tr ∇2 ∈ Diff 2 (M, Tk M ), the Laplace-
+Beltrami operator on M acting on the bundle Tk M . Denote by G ∈ C ∞ (T ∗ M ) the
+metric function, i.e. G(x, ξ) = |ξ|2G(x) , where G is the dual metric of g.
+Proposition 4.1. The subprincipal operator of ∆k is
+                                                 ∗
+                   Ssub (∆k )(x, ξ) = −i∇πHGTk M ∈ Diff 1 (T ∗ M \ 0, π ∗ Tk M ),               (4.1)
+           ∗
+where ∇π Tk M is the pullback connection, with π : T ∗ M \ 0 → M being the projec-
+tion.
+Proof. Since both sides of (4.1) are invariantly defined, it suffices to prove the
+equality in an arbitrary local coordinate system. At a fixed point x0 ∈ M , introduce
+normal coordinates so that ∂k gij = 0 at x0 . Then we schematically have
+                   (∆k u)i1 ...ik = −g jk ui1 ...ik ,jk = −g jk (∂k ui1 ...ik ,j + Γ · ∂u)
+                                 = −g jk ∂jk ui1 ...ik + ∂(Γ · u) + Γ · ∂u
+                                 = −g jk ∂jk ui1 ...ik + Γ · ∂u + ∂Γ · u,
+with Γ denoting Christoffel symbols. This suffices to see that the full symbol of ∆k
+in the local coordinate system is given by
+                     σ(∆k )(x, ξ) = g jk (x)ξj ξk + (xj − xj0 )`j (x, ξ) + e(x),
+where `j (x, ξ) is a linear map in ξ with values in End((Tk M )x ), and e(x) is an
+endomorphism of (Tk M )x . Therefore, σsub (∆k )(x0 , ξ) = 0, since ∂i g jk (x0 ) = 0.
+Thus,
+                      Ssub (∆k )(x0 , ξ) = −iH|ξ|2g = −2ig jk ξk ∂xj .            (4.2)
+We now compute the right hand side of (4.1). First, writing dxI = dxi1 ⊗ · · · ⊗ dxik
+for multi-indices I = (i1 , . . . , ik ), we note that sections of π ∗ Tk M are of the form
+uI (x, ξ) dxI , while pullbacks (under π) of sections of Tk M are of the form uI (x) dxI .
+                                                 ∗
+By definition, the pullback connection ∇π Tk M is given by
+               ∗                                                      ∗
+          ∇∂π jTk M (uI (x) dxI ) = ∇T∂kjM (uI (x) dxI ),         ∇π∂ξ Tk M (uI (x) dxI ) = 0
+               x                            x                          k
+
+on pulled back sections and extended to sections of the pullback bundle using the
+Leibniz rule; thus,
+                            ∗
+                        ∇∂π jTk M (uI (x, ξ) dxI ) = ∇T∂kjM (uI (·, ξ) dxI )(x),
+                            x                              x
+                        TENSOR-VALUED WAVES ON KERR-DE SITTER                                      21
+
+                         ∗
+                      ∇∂πξ Tk M (uI (x, ξ) dxI ) = ∂ξk uI (x, ξ) dxI .
+                          k
+                                                                                ∗
+Thus, in normal coordinates at x0 ∈ M , we simply have ∇π∂ jTk M = ∂xj and
+                                                                                x
+   ∗
+∇∂πξ Tk M = ∂ξk , therefore
+    k
+                                         ∗
+                                      ∇πH Tk2M = 2g jk ξk ∂xj
+                                          |ξ|g
+
+at x0 , which verifies (4.1) in view of (4.2).                                                     
+   To simplify the study of the pullback connection on π ∗ Tk M for general k, we
+observe that there is a canonical bundle isomorphism π ∗ Tk M ∼
+                                                                  Nk ∗ ∗
+                                                                =    π T M ; hence
+                  π ∗ Tk M
+                                                               Nk ∗ ∗
+the connection ∇           is simply the product connection on   π T M . Therefore,
+if we understand certain properties of Ssub (∆1 ), we can easily deduce them for
+Ssub (∆k ) for any k. In our application, we will need to choose a positive definite
+pseudodifferential inner product Bk = bk (x, D) on the bundle Tk M with respect
+to which ∆k is arbitrarily close to being symmetric in certain subsets of phase
+space. Concretely, this means that we want the operator Ssub (∆k ) to be (almost)
+symmetric with respect to the inner product bk on π ∗ Tk M . The following lemma
+shows that it suffices to accomplish this for k = 1:
+Lemma 4.2. Let U ⊂ T ∗ M \ 0 be open, and let f ∈ C ∞ (U ) be real-valued. Fix
+a Hermitian inner product b (antilinear in the second slot) on π ∗ T ∗ M , and define
+R ∈ End(π ∗ T ∗ M ) by requiring that
+         Z                           Z                        Z
+                 π∗ T ∗ M                   π∗ T ∗ M
+             hi∇Hf        u, vib dσ − hu, i∇Hf       vib dσ =   hu, Rvib dσ
+              U                              U                           U
+for all u, v ∈ Cc∞ (U, π ∗ T ∗ M ), where dσ is the natural symplectic volume density
+on T ∗ M . There exists a constant Ck > 0, independent of U, f and b, such that
+the following holds: If supU kRkb ≤  (using b to measure the operator norm of R
+                                                                           Nk
+acting on each fiber) for some  > 0, then the inner product bk =               b induced by
+     Nk ∗ ∗ ∼ ∗
+b on      π T M = π Tk M satisfies
+         Z                           Z                             Z
+               π ∗ Tk M                        π ∗ Tk M
+            hi∇H f
+                        u, vibk dσ −    hu, i∇ Hf       vi bk dσ =   hu, Rk vibk dσ,
+          U                       U                         U
+        ∞      ∗                      ∗
+u, v ∈ Cc (U, π Tk M ), for Rk ∈ End(π Tk M ) satisfying supU kRk kbk ≤ k.
+Proof. We show this for k = 2, the proof for general k being entirely analogous.
+                 π∗ T ∗ M                   π ∗ T2 M
+Denote S = i∇H      f
+                          , then S2 = i∇H     f
+                                                     acts by S2 (u1 ⊗u2 ) = Su1 ⊗u2 +u1 ⊗Su2 .
+Hence using S(au) = aSu + iHf (a)u for sections u of π ∗ T ∗ M and functions a on
+U , we calculate
+    Z                                      Z
+       hS2 (u1 ⊗ u2 ), v1 ⊗ v2 ib2 dσ =         hSu1 , v1 ib hu2 , v2 ib + hu1 , v1 ib hSu2 , v2 ib dσ
+     U                                       U
+          Z D                               Z
+                                      E         D                       E
+        =       u1 , S v1 hu2 , v2 ib     +        u2 , S v2 hu1 , v1 ib      dσ
+            U                           b     U                             b
+               Z
+             + hu1 ⊗ u2 , (R ⊗ id + id ⊗R)(v1 ⊗ v2 )ib2 dσ
+                 U
+          Z                                          Z
+        =     hu1 ⊗ u2 , S2 (v1 ⊗ v2 )ib2 dσ − i         Hf (hu1 , v1 ib hu2 , v2 ib ) dσ
+            U                                          U
+               Z
+             + hu1 ⊗ u2 , R2 (v1 ⊗ v2 )ib2 dσ
+                  U
+22                                            PETER HINTZ
+
+           Z                                            Z
+       =       hu1 ⊗ u2 , S2 (v1 ⊗ v2 )ib2 dσ +              hu1 ⊗ u2 , R2 (v1 ⊗ v2 )ib2 dσ
+           U                                             U
+                                                 R               R
+with R2 = R ⊗ id + id ⊗R, where we used that U Hf u dσ = − U uHf 1 dσ = 0 for
+u ∈ Cc∞ (U ). From the explicit form of R2 , we see that kR2 kb2 ≤ 2 indeed. 
+
+4.1. Warped product spacetimes. Let X be an (n − 1)-dimensional manifold
+equipped with a smooth Riemannian metric h = h(x, dx), and let α ∈ C ∞ (X) be
+a positive function. We consider the manifold M = Rt × X, equipped with the
+Lorentzian metric
+                                g = α2 dt2 − h.                          (4.3)
+On such a spacetime, we have a natural splitting of 1-forms into their tangential
+and normal part relative to α dt, i.e.
+                                            u = uT + uN α dt.                                 (4.4)
+                                                                   ∗   ∗
+In this section, we will compute the form of ∇πHGT M as a 2 × 2 matrix of differ-
+ential operators with respect to this decomposition. For brevity, we will use the
+notation ∇  e M := ∇π∗ T ∗ M , similarly ∇  e X := ∇π∗ T ∗ X , and we will moreover use the
+abstract index notation, fixing x0 = t, and x0 = (x1 , . . . , xn−1 ) are coordinates on
+X (independent of t). We let Greek indices µ, ν, λ, . . . run from 0 to n − 1, Latin
+indices i, j, k, . . . from 1 to n−1. Moreover, the canonical dual variables ξ0 =: σ and
+ξ 0 = (ξ1 , . . . , ξn−1 ) on the fibers of T ∗ M are indexed by decorated Greek indices
+e (running from 0 to n − 1) and Latin indices ei, e
+µ                                                          j, . . . (running from 1 to n − 1).
+If an index appears both with and        Pn without  tilde in one expression, it is summed
+accordingly, for instance aj bej = j=1 aj bej . Thus, for a section u of π ∗ T ∗ M , we
+have
+                               eM
+                               ∇           M
+                                 µ uν = ∇µ uν ,
+                                                   e M uν = ∂µe uν ,
+                                                   ∇ µ
+                                                     e
+
+where we interpret ∇M µ as acting on u for fixed values of the fiber variables, i.e.
+viewing u as a family of sections of T ∗ M depending on the fiber variables. As
+before, we denote by G the metric function on T ∗ M , and we let H denote the
+metric function on T ∗ X, interpreted as a (t, σ)-independent function on T ∗ M .
+Lastly, we denote the Christoffel symbols of (M, g) by M Γκµν , and those of (X, h)
+by X Γkij .
+   We point out that once we discuss Schwarzschild-de Sitter space in the next
+section, in the region where t∗ = t (which we can in particular arrange near the
+trapped set), σ in the present notation is equal to −σ in the notation of §2.
+Lemma 4.3. The Christoffel symbols of M are given by:
+                            M
+                                Γ000 = 0,    M
+                                                 Γ0i0 = α−1 αi ,        M
+                                                                            Γ0ij = 0,
+                        M
+                                                                                              (4.5)
+                            Γk00 = αhk` α` ,       M
+                                                       Γki0 = 0,       M
+                                                                           Γkij = X Γkij .
+
+Proof. We have g00 = α2 , g0i = gi0 = 0 and gij = −hij , and g is t-independent,
+thus ∂0 gµν = 0. Using M Γκµν = 12 (∂µ gκν + ∂ν gκµ − ∂κ gµν ), we then compute
+                            M                 M                        M
+                                Γ000 = 0,         Γ0i0 = ααi ,             Γ0ij = 0,
+                    M                          M                   M
+                        Γk00 = −ααk ,              Γki0 = 0,           Γkij = −X Γkij ,
+which immediately gives (4.5).                                                                   
+                          TENSOR-VALUED WAVES ON KERR-DE SITTER                                            23
+
+
+Proposition 4.4. For the metric g as in (4.3), the subprincipal operator of 1
+(the tensor wave operator acting on 1-forms on M ) in the decomposition (4.4) of
+1-forms is given by
+        iSsub (1 )(t, x0 , σ, ξ 0 )
+                                                                                                !
+                      2α−2 σ∂t + σ 2 ∇
+                                     eX       eX
+                                       Hα−2 − ∇HH                 −2α−2 σ dα
+                 =                                                                                  .
+                             −2α−2 σi∇X α                  2α−2 σ∂t + σ 2 Hα−2 − HH
+
+Proof. We start by computing the form of ∇ eM         e M uν for tangential and
+                                             µ uν and ∇µe
+                                              µ
+normal 1-forms. For tangential forms u = uµ dx with u0 = 0, we have
+                     e M u0 = −M Γλ uλ = −αhdα, uiH ,
+                     ∇                                                  e M ui = ∂0 ui ,
+                                                                        ∇
+                       0          00                                      0
+              eM
+              ∇ j u0 = 0,
+                                 eM
+                                 ∇         X
+                                   j ui = ∇j ui ,
+                                                       e M u0 = 0,
+                                                       ∇                    e M ui = ∂µe ui ,
+                                                                            ∇
+                                                         µ
+                                                         e                    µ
+                                                                              e
+
+while for normal forms u = uµ dxµ with ui = 0 and u0 = αv, we compute
+                                 eM
+                                 ∇ 0 u0 = α∂t v,
+                                                      eM
+                                                      ∇ 0 ui = −αi v,
+   eM
+   ∇ j u0 = ∂j (αv) − αj v = α∂j v,
+                                              eM
+                                              ∇ j ui = 0,
+                                                                e M u0 = α∂µe v,
+                                                                ∇                          e M ui = 0.
+                                                                                           ∇
+                                                                  µ
+                                                                  e                          µ
+                                                                                             e
+
+Since G = α−2 σ 2 − H, we find HG = 2α−2 σ∂t + σ 2 Hα−2 − HH . Using hdα, ·iH =
+i∇X α , we obtain                               
+                               M      ∂t    −dα
+                            ∇∂t =
+                             e                      .
+                                    −i∇X α   ∂t
+Moreover, for any f ∈ C ∞ (T ∗ X) (we will take f = α−2 and f = H), viewed
+as a (t, σ)-independent function on T ∗ M , we have Hf = fej ∂j − fj ∂ej . Hence on
+tangential forms,
+                     eM
+                     ∇                 eM
+                                       ∇             X                 eX
+                       Hf u0 = 0,                 j ∇j ui − fj ∂e
+                                         Hf ui = fe             j ui = ∇Hf ui ,
+
+while on normal forms as above,
+                     eM
+                     ∇                                                    eM
+                                 j ∂j v − αfj ∂e
+                       Hf u0 = αfe             j v = αHf v,               ∇ Hf ui = 0.
+
+Thus,
+                                                
+                                                    eX
+                                                                
+                                       eM           ∇ Hf    0
+                                       ∇ Hf =                       .
+                                                     0     Hf
+The claim follows.                                                                                         
+4.2. Schwarzschild-de Sitter space. We stay in the setting of the previous sec-
+tion, and now the spatial metric h has a decomposition
+                                       h = α−2 dr2 + r2 dω 2 ,
+where dω 2 is the round metric on the unit sphere Y = Sn−2 , with dual metric
+denoted Ω; see (2.1). Thus, writing ξ, resp. η, for the dual variables of r, resp.
+ω ∈ Sn−2 , we have H = α2 ξ 2 + r−2 |η|2Ω . Write 1-forms on X as
+                                        u = uT + uN α−1 dr.                                             (4.6)
+Abbreviate the derivative of a function f with respect to r by f . Since dα = α0 dr 0
+
+and ∇X α = α2 α0 ∂r , we have, in the decomposition (4.6),
+                                   
+                                  0
+                                      , i∇X α = 0 αα0 .
+                                                         
+                         dα =
+                                αα0
+24                                                PETER HINTZ
+
+
+   We will need the Christoffel symbols of h. We continue using the notation to the
+previous section, except now x1 = r and ξ1 = ξ, while x2 , . . . , xn are r-independent
+coordinates on Sn−2 , and moreover the lower bound for Greek indices is 1, and 2
+for Latin indices.
+Lemma 4.5. The Christoffel symbols of X are given by:
+                 X
+                     Γ111 = −α−1 α0 ,             X
+                                                      Γ1i1 = 0,   X
+                                                                      Γ1ij = −rα2 (dω 2 )ij ,
+                                                                                                               (4.7)
+                        X
+                            Γk11 = 0,         X
+                                                  Γki1 = r−1 δik ,       X
+                                                                             Γkij = Y Γkij .
+Proof. We have h11 = α−2 , h1i = hi1 = 0 and hij = r2 (dω 2 )ij , and (dω 2 )ij is
+r-independent. We then compute
+                 X
+                     Γ111 = −α−3 α0 ,             X
+                                                      Γ1i1 = 0,      X
+                                                                         Γ1ij = −r(dω 2 )ij ,
+                  X                   X
+                      Γk11 = 0,           Γki1 = r(dω 2 )ki ,            X
+                                                                             Γkij = r2Y Γkij ,
+which immediately gives (4.7).                                                                                    
+  We are only interested in the subprincipal operator of 1 at the trapped set,
+which we recall from (2.7) to be the set
+        Γ = {r = rp , ξ = 0, σ 2 = Ψ2 |η|2 },                where Ψ = αr−1 , Ψ0 (rp ) = 0.                    (4.8)
+Thus, at Γ, we have
+     HH = 2α2 ξ∂r − 2αα0 ξ 2 ∂ξ + 2r−3 |η|2 ∂ξ + r−2 H|η|2 = 2r−3 |η|2 ∂ξ + r−2 H|η|2 ,
+while σ 2 Hα−2 = 2σ 2 α−3 α0 ∂ξ . Now α−1 α0 = (rΨ)−1 (rΨ)0 = r−1 at r = rp , therefore
+σ 2 α−3 α0 = r−3 |η|2 , and we thus obtain
+                                  σ 2 Hα−2 − HH = −r−2 H|η|2 at Γ.                                             (4.9)
+                 2      ∞     ∗
+Notice that |η| ∈ C (T Y ) is independent of (r, ξ).
+Lemma 4.6. For a function f ∈ C ∞ (T ∗ Y ), viewed as an (r, ξ)-independent func-
+tion on X, we have
+                           
+                                eY          αr(iHf dω 2 )
+                                                         
+                   eX          ∇ Hf
+                   ∇ Hf =                                  .
+                             −αr−1 iHf          Hf
+in the decomposition (4.6) of 1-forms on X.
+Proof. On tangential forms u, i.e. u1 = 0, we have
+        e X u1 = −r−1 uj , ∇
+        ∇                   e X ui = ∇Y ui , ∇ e X u1 = 0,                              e X ui = ∂eui ,
+                                                                                        ∇
+            j                             j              j           j
+                                                                     e                    j
+                                                                                          e       j
+
+thus in view of Hf = fej ∂j − fj ∂ej , we get, using that π ∗ T ∗ X can be canonically
+identified with the horizontal subbundle of T ∗ (T ∗ X):
+                     −1
+        ∇eX
+          H u1 = −r
+             f
+                        feuj = −r−1 u(Hf ) = −r−1 iH u, ∇
+                              j
+                                                              e X ui = ∇e Y ui .
+                                                                              f         Hf         Hf
+                                          −1
+On normal forms u, i.e. u1 = α v, ui = 0, we compute
+    eX         −1       eX            2       e X u1 = α−1 ∂ev,                                  e X ui = 0,
+    ∇ j u1 = α    ∂j v, ∇ j ui = rα(dω )ij v, ∇                       j
+                                                                      e                   j      ∇ j
+                                                                                                   e
+
+hence
+                                    −1
+                        eX
+                        ∇ Hf u1 = α    fej ∂j v − α−1 fj ∂ej v = α−1 Hf v,
+                            e X ui = ferα(dω 2 )ij v = αr(iH dω 2 )v.
+                            ∇ Hf      j                     f
+
+The claim follows immediately.                                                                                    
+                    TENSOR-VALUED WAVES ON KERR-DE SITTER                            25
+
+
+   Combining Proposition 4.4 and Lemma 4.6, we can thus compute the subprinci-
+pal operator of 1 acting on 1-forms (sections of the pullback of T ∗ M to T ∗ M \ 0)
+decomposed as
+                          u = uT T + uT N α−1 dr + uN α dt.                     (4.10)
+
+In view of (4.9), we merely need to apply Lemma 4.6 to f = |η|2 , in which case
+Hf = 2Ωjk ηj ∂k − ∂` Ωjk ηj ηk ∂`e, so iHf = 2iη on 1-forms (identifying the 1-form η
+with a tangent vector using the metric dω 2 ), while iHf dω 2 = 2η. Thus, we obtain:
+
+Proposition 4.7. In the decomposition (4.10), the subprincipal operator of 1 on
+Schwarzschild-de Sitter space at the trapped set Γ is given by
+
+ iSsub (1 )
+                                                                                
+             2α−2 σ∂t − r−2 ∇
+                            eY
+                              H|η|2           −2αr−1 η                 0
+        =         2αr−3 iη              2α−2 σ∂t − r−2 H|η|2        −2r−1 σ     .
+                                                                                
+                       0                       −2r−1 σ            −2      −2
+                                                                2α σ∂t − r H|η|2
+                                                                              (4.11)
+
+   Since 1 is symmetric with respect to the natural inner product G on the 1-
+form bundle, which in the decomposition (4.10) is an orthogonal direct sum of
+inner products, G = (−r−2 Ω) ⊕ (−1) ⊕ 1, the operator Ssub (1 ) is a symmetric
+operator acting on sections of π ∗ T ∗ M over T ∗ M \ 0 if we equip π ∗ T ∗ M with the
+fiber inner product G and use the symplectic volume density on T ∗ M \ 0.
+   The matrix −2r−2 s, with
+
+                                           Ψr2 η 0
+                                                     
+                                       0
+                            s = −Ψiη         0    rσ  ,
+                                       0     rσ     0
+
+of 0-th order terms of Ssub (1 ) is nilpotent, which suggests in analogy to the
+discussion in §3.4 that the imaginary part of Ssub (1 ) with respect to a Riemannian
+fiber inner product can be made arbitrarily small. Indeed, for any fixed  > 0, define
+the ‘change of basis matrix’
+                                                                   
+                              id              0             0
+                q=            0          −1 Ψr2           0       ,
+                          −2   −1 2 2                 −2    −1   3
+                       − |η| Ψ r iη          0       |η| Ψr σ
+
+then
+                                                        
+                                            0   η    0
+                                    −1
+                              qsq        = 0    0   |η| .
+                                            0    0    0
+
+In order to compute qSsub (1 )q −1 , we note that the diagonal matrix of t-derivatives
+in (4.11) commutes with q, and it remains to study the derivatives along H|η|2 ; more
+specifically, q has a block structure, with the columns and rows 1, 3 being the first
+block and the (2, 2) entry the second, and the (2, 2) block is an η-independent
+multiple of the identity, hence commutes with the relevant (2, 2) entry ir−2 H|η|2 of
+26                                        PETER HINTZ
+
+
+Ssub (1 ). For the 1, 3 block, we compute
+      "                  !                                                 #
+          ∇eY        0                id                         0
+            H|η|2
+                           ,
+             0     H|η|2      −−2 |η|−1 Ψ2 r2 iη     −2 |η|−1 Ψr3 σ
+                                                                                      !         (4.12)
+                                     −2    2 2   −1
+                                                                       0            0
+                                =        Ψ r |η|        eY                             .
+                                                      iη ∇ H         2
+                                                                       − H|η|2 iη   0
+                                                               |η|
+
+                                                                                            ∗   n−2
+Now ∇ eY                                                                    π ΛS
+        H|η|2 and H|η|2 are the restrictions of the pullback connection ∇H|η|2    of
+the full form bundle to 1-forms and functions, respectively, and the latter commutes
+with iη , since by Proposition 3.11,
+                                                           ∗ ΛSn−2 
+                 0 = Ssub ([, δ]) = −i[Ssub (), iη ] = − ∇πH|η| 2
+                                                                    , iη ,
+where  denotes the Hodge d’Alembertian on the form bundle and δ is the codif-
+ferential. Thus, (4.12) in fact vanishes, and therefore
+     qSsub (1 )q −1
+                                                                                         
+               2α−2 σ∂t − r−2 ∇
+                              eY
+                                H|η|2           −2r2 η                          0
+      = −i                               2α−2 σ∂t − r−2 H|η|2                −2r2 |η|   .
+                                                                                         
+                         0
+                                                                           −2        −2
+                         0                         0                     2α σ∂t − r H|η|2
+Equip the 1-form bundle over M in the decomposition (4.10) with the Hermitian
+inner product
+                                    B0 = Ω ⊕ 1 ⊕ 1,                              (4.13)
+                   −1
+then qSsub (1 )q      has imaginary part (with respect to B0 ) of size O(). Put
+differently, Ssub (1 ) has imaginary part of size O() relative to the Hermitian inner
+product b := B0 (q·, q·), which is the symbol of a pseudodifferential inner product
+on π ∗ T ∗ M . We can now invoke Lemma 4.2 on a neighborhood of Γ ∩ {|σ| = 1} and
+use the homogeneity of q, b and Ssub (1 ) to obtain:
+Theorem 4.8. For any  > 0, there exists a (positive definite) t∗ -independent
+pseudodifferential inner product B = b(x, D) on Tk M (thus, b is an inner product
+on π ∗ Tk M , homogeneous of degree 0 with respect to dilations in the base T ∗ M \ 0),
+such that
+                                1
+                     sup |σ|−1     (Ssub (k ) − Ssub (k )∗b ) ≤ ,
+                      Γ         2i                             b
+where Γ is the trapped set (4.8). Put differently, there is an elliptic ps.d.o. Q,
+invariant under t∗ -translations, acting on sections of Tk M , with parametrix Q− ,
+such that relative to the ordinary positive definite inner product (4.13), we have
+                                                              
+                                1
+                sup |σ|−1 σ1       (Qk Q− − (Qk Q− )∗B0 )          ≤ .
+                 Γ              2i                               B0
+By restriction, the analogous statements are true for  acting on subbundles of the
+tensor bundle on M , for instance differential forms of all degrees and symmetric
+2-tensors.
+   By the t∗ -translation invariance of the involved symbols, inner products and
+operators, this is really a statement about Ψb -inner products, and Q is a b-pseudo-
+differential operator; see the discussion preceding Theorem 2.1 for the relationship
+of the stationary and the b-picture.
+                     TENSOR-VALUED WAVES ON KERR-DE SITTER                                   27
+
+
+Remark 4.9. Adding a 0-th order term to  does not change  or its imaginary
+part at the principal symbol level, thus does not affect the subprincipal operator of
+ either; therefore, Theorem 4.8 holds in this case as well.
+   Adding a first order operator L (acting on sections of Tk M ), which we assume to
+be t-independent for simplicity, does affect the subprincipal operator, more specif-
+ically its 0-th order part, since Ssub ( + L) = Ssub () + σ1 (L). Thus, if σ1 (L)
+is small at Γ, we can use the same Ψ-inner product as for  and obtain a bound
+on Imb Ssub ( + L) which is small, but no longer arbitrarily small. However, the
+bound merely needs to be smaller than νmin /2, see (2.5), which does hold for small
+L.
+   If we do not restrict the size of L, we can still obtain a spectral gap, provided
+one can choose a Ψ-inner product as in Theorem 4.8, again with  > 0 sufficiently
+(but not necessarily arbitrarily) small. This is the case if the 0-th order part of
+Ssub ( + L) is nilpotent (or has small eigenvalues) and can be conjugated in a t-
+independent manner to an operator which is sufficiently close to being symmetric,
+in the sense that it satisfies the bound (2.5) with  replaced by  + L.
+
+   We remark that the subprincipal operator iSsub () = HG + iσsub (G) induces
+a notion of parallel transport on π ∗ Tk M along the Hamilton flow of HG . As a
+consequence of the nilpotent structure of Ssub () at the trapped set, parallel sec-
+tions along the trapped set grow only polynomially in size (with respect to a fixed
+t-invariant positive definite inner product), rather than exponentially. Parallel sec-
+tions as induced by Ssub ( + L), with L as in Remark 4.9, may grow exponentially,
+with their size bounded by Ceκ|σ|t for some constants C > 0 and κ, where the
+additional factor of |σ| in the exponent accounts for the homogeneity of the parallel
+transport. If such a bound does not hold for any κ < νmin /2, the dispersion of
+waves concentrated at the trapped set caused by the normally hyperbolic nature
+of the trapping is expected to be too weak to counteract the exponential growth
+caused by the subprincipal part of  + L, and correspondingly one does not expect
+a spectral gap. Notice that the growth of parallel sections is an averaged condition
+in that it involves the behavior of the parallel transport for large times, while the
+choice of Ψ-inner products as explained above is a local condition and depends
+on the pointwise structure of Ssub (); thus, establishing spectral gaps only using
+averaged data is an interesting natural problem, even in the scalar setting.
+
+
+
+                                       References
+[AB13]    Lars Andersson and Pieter Blue. Uniform energy bound and asymptotics for the
+          Maxwell field on a slowly rotating Kerr black hole exterior. Preprint, 2013.
+[Bac91]   Alain Bachelot. Gravitational scattering of electromagnetic field by Schwarzschild
+          black-hole. In Annales de l’IHP Physique théorique, volume 54, pages 261–320. El-
+          sevier, 1991.
+[BH08]    Jean-François Bony and Dietrich Häfner. Decay and non-decay of the local energy for
+          the wave equation on the de Sitter-Schwarzschild metric. Communications in Mathe-
+          matical Physics, 282(3):697–719, 2008.
+[Blu08]   Pieter Blue. Decay of the Maxwell field on the Schwarzschild manifold. J. Hyperbolic
+          Differ. Equ., 5(4):807–856, 2008.
+[CP04]    Gilles Carron and Emmanuel Pedon. On the differential form spectrum of hyperbolic
+          manifolds. Annali della Scuola Normale Superiore di Pisa, Classe di Scienze, 3(4):705–
+          747, 2004.
+28                                       PETER HINTZ
+
+
+[Daf03]  Mihalis Dafermos. Stability and instability of the Cauchy horizon for the spherically
+         symmetric Einstein-Maxwell-scalar field equations. Ann. of Math. (2), 158(3):875–928,
+         2003.
+[Daf14]  Mihalis Dafermos. Black holes without spacelike singularities. Comm. Math. Phys.,
+         332(2):729–757, 2014.
+[Den82]  Nils Dencker. On the propagation of polarization sets for systems of real principal type.
+         Journal of Functional Analysis, 46(3):351–372, 1982.
+[DFG14] Semyon Dyatlov, Frédéric Faure, and Colin Guillarmou. Power spectrum of the geo-
+         desic flow on hyperbolic manifolds. Preprint, arXiv:1403.0256, 2014.
+[DR07]   Mihalis Dafermos and Igor Rodnianski. The wave equation on Schwarzschild-de Sitter
+         spacetimes. Preprint, arXiv:0709.2766, 2007.
+[DR08]   Mihalis Dafermos and Igor Rodnianski. Lectures on black holes and linear waves.
+         Evolution equations, Clay Mathematics Proceedings, 17:97–205, 2008.
+[DR10]   Mihalis Dafermos and Igor Rodnianski. Decay for solutions of the wave equation
+         on Kerr exterior spacetimes I-II: The cases |a|  m or axisymmetry. Preprint,
+         arXiv:1010.5132, 2010.
+[DR11]   Mihalis Dafermos and Igor Rodnianski. A proof of the uniform boundedness of solu-
+         tions to the wave equation on slowly rotating Kerr backgrounds. Inventiones mathe-
+         maticae, 185(3):467–559, 2011.
+[DRSR14] Mihalis Dafermos, Igor Rodnianski, and Yakov Shlapentokh-Rothman. Decay for solu-
+         tions of the wave equation on Kerr exterior spacetimes III: The full subextremal case
+         |a| < M . Preprint arXiv:1402.7034, 2014.
+[DSS12]  Roland Donninger, Wilhelm Schlag, and Avy Soffer. On pointwise decay of linear waves
+         on a Schwarzschild black hole background. Communications in Mathematical Physics,
+         309(1):51–86, 2012.
+[Dya11]  Semyon Dyatlov. Quasi-normal modes and exponential energy decay for the Kerr-de
+         Sitter black hole. Comm. Math. Phys., 306(1):119–163, 2011.
+[Dya12]  Semyon Dyatlov. Asymptotic distribution of quasi-normal modes for Kerr-de Sitter
+         black holes. In Annales Henri Poincaré, volume 13, pages 1101–1166. Springer, 2012.
+[Dya14]  Semyon Dyatlov. Spectral gaps for normally hyperbolic trapping. Preprint,
+         arXiv:1403.6401, 2014.
+[Dya15a] Semyon Dyatlov. Asymptotics of Linear Waves and Resonances with Applications to
+         Black Holes. Comm. Math. Phys., 335(3):1445–1485, 2015.
+[Dya15b] Semyon Dyatlov. Resonance projectors and asymptotics for r-normally hyperbolic
+         trapped sets. J. Amer. Math. Soc., 28(2):311–381, 2015.
+[FKSY03] Felix Finster, Niky Kamran, Joel Smoller, and Shing-Tung Yau. The long-time dynam-
+         ics of Dirac particles in the Kerr-Newman black hole geometry. Advances in Theoretical
+         and Mathematical Physics, 7(1):25–52, 2003.
+[GMP10] Colin Guillarmou, Sergiu Moroianu, and Jinsung Park. Eta invariant and selberg zeta
+         function of odd type over convex co-compact hyperbolic manifolds. Advances in Math-
+         ematics, 225(5):2464–2516, 2010.
+[Gui05]  Colin Guillarmou. Meromorphic properties of the resolvent on asymptotically hyper-
+         bolic manifolds. Duke Mathematical Journal, 129(1):1–37, 2005.
+[Hin]    Peter Hintz. Global well-posedness of quasilinear wave equations on asymptotically de
+         Sitter spaces. Annales de l’Institut Fourier, to appear.
+[Hör07] Lars Hörmander. The analysis of linear partial differential operators. III. Classics in
+         Mathematics. Springer, Berlin, 2007.
+[HSP77]  Morris W. Hirsch, Michael Shub, and Charles C. Pugh. Invariant manifolds. Springer,
+         1977.
+[HVa]    Peter Hintz and András Vasy. Global analysis of quasilinear wave equations on asymp-
+         totically Kerr-de Sitter spaces. International Mathematics Research notices, to appear.
+[HVb]    Peter Hintz and András Vasy. Semilinear wave equations on asymptotically de Sitter,
+         Kerr-de Sitter and Minkowski spacetimes. Analysis&PDE, to appear.
+[HV15]   Peter Hintz and András Vasy. Asymptotics for the wave equation on differential forms
+         on Kerr-de Sitter space. Preprint, arXiv:1502.03179, 2015.
+[IN00]   Walter Inglese and Francesco Nicolo. Asymptotic properties of the electromagnetic
+         field in the external Schwarzschild spacetime. In Annales Henri Poincaré, volume 1,
+         pages 895–944. Springer, 2000.
+                      TENSOR-VALUED WAVES ON KERR-DE SITTER                                  29
+
+
+[KW87]   Bernard S. Kay and Robert M. Wald. Linear stability of Schwarzschild under pertur-
+         bations which are non-vanishing on the bifurcation 2-sphere. Classical and Quantum
+         Gravity, 4(4):893, 1987.
+[Maz88]  Rafe R. Mazzeo. The Hodge cohomology of a conformally compact metric. J. Differ-
+         ential Geom., 28(2):309–339, 1988.
+[Mel93]  Richard B. Melrose. The Atiyah-Patodi-Singer index theorem, volume 4 of Research
+         Notes in Mathematics. A K Peters, Ltd., Wellesley, MA, 1993.
+[Mel95]  Richard B. Melrose. Geometric scattering theory, volume 1. Cambridge University
+         Press, 1995.
+[MM87]   Rafe R. Mazzeo and Richard B. Melrose. Meromorphic extension of the resolvent on
+         complete spaces with asymptotically constant negative curvature. Journal of Func-
+         tional Analysis, 75(2):260–310, 1987.
+[MSBV14] Richard B. Melrose, Antônio Sá Barreto, and András Vasy. Asymptotics of solutions
+         of the wave equation on de Sitter-Schwarzschild space. Communications in Partial
+         Differential Equations, 39(3):512–529, 2014.
+[NZ13]   Stéphane Nonnenmacher and Maciej Zworski. Decay of correlations for normally hy-
+         perbolic trapping. Inventiones mathematicae, pages 1–94, 2013.
+[SBZ97]  Antônio Sá Barreto and Maciej Zworski. Distribution of resonances for spherical black
+         holes. Mathematical Research Letters, 4:103–122, 1997.
+[ST13]   Jacob Sterbenz and Daniel Tataru. Local energy decay for Maxwell fields part I: Spher-
+         ically symmetric black-hole backgrounds. Preprint, arXiv:1305.5261, 2013.
+[Tat13]  Daniel Tataru. Local decay of waves on asymptotically flat stationary space-times.
+         American Journal of Mathematics, 135(2):361–401, 2013.
+[TT11]   Daniel Tataru and Mihai Tohaneanu. A local energy estimate on Kerr black hole
+         backgrounds. Int. Math. Res. Not. IMRN, (2):248–292, 2011.
+[Vas12]  András Vasy. Analytic continuation and high energy estimates for the resolvent of the
+         Laplacian on forms on asymptotically hyperbolic spaces. Preprint, arXiv:1206.5454,
+         2012.
+[Vas13]  András Vasy. Microlocal analysis of asymptotically hyperbolic and Kerr-de Sitter
+         spaces (with an appendix by Semyon Dyatlov). Invent. Math., 194(2):381–513, 2013.
+[Wal79]  Robert M. Wald. Note on the stability of the Schwarzschild metric. Journal of Math-
+         ematical Physics, 20(6):1056–1058, 1979.
+[Whi89]  Bernard F. Whiting. Mode stability of the Kerr black hole. Journal of Mathematical
+         Physics, 30(6):1301–1305, 1989.
+[WZ11]   Jared Wunsch and Maciej Zworski. Resolvent estimates for normally hyperbolic
+         trapped sets. In Annales Henri Poincaré, volume 12, pages 1349–1385. Springer, 2011.
+
+   Department of Mathematics, Stanford University, CA 94305-2125, USA
+   E-mail address: phintz@math.stanford.edu
+
+  Department of Mathematics, University of California, Berkeley, CA 94720-3840,
+USA
+  E-mail address: phintz@berkeley.edu
+

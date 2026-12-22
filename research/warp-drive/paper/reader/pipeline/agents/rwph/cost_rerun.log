@@ -1,0 +1,8 @@
+1DA_cr1.json: 210 rows; load 0.012 s, chain 0.0008 s/row, chain + A1 (twice) + rule 0.0025 s/row (process time)
+  rule row over the sweep: th0.6875|r=0.001,sp=0.99, pins -20.47 / -20.62
+  at 128 bits: 0.0019 s/row, same rule row True, same pins True
+[cpu] rc 0 user 1.13 sys 0.01 cpu 1.15 s; maxrss 25 MB; VmHWM polled 25 MB; wall 7.6 s
+2Ds_cr1.json: 210 rows; load 0.014 s, chain 0.0009 s/row, chain + A1 (twice) + rule 0.0025 s/row (process time)
+  rule row over the sweep: th0.875|r=0.001,sp=0.9, pins -24.70 / -24.70
+  at 128 bits: 0.0017 s/row, same rule row True, same pins True
+[cpu] rc 0 user 1.10 sys 0.02 cpu 1.12 s; maxrss 25 MB; VmHWM polled 25 MB; wall 7.6 s

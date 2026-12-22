@@ -1,0 +1,38 @@
+[
+ {
+  "id": "RR07-M1a",
+  "file": "23-s04-compactified.md",
+  "old": "smooth hypersurface in M. Then Ω has property (D) for every variable order 𝗌.",
+  "new": "smooth hypersurface in M, Ω lying locally on one side of it. Then Ω has property (D) for every variable\norder 𝗌."
+ },
+ {
+  "id": "RR07-M1b",
+  "file": "23-s04-compactified.md",
+  "old": "with a compact smooth boundary, [[lem:ii-a-7-d]])",
+  "new": "on one side of a compact smooth boundary, [[lem:ii-a-7-d]])"
+ },
+ {
+  "id": "RR07-n1",
+  "file": "23-s04-compactified.md",
+  "old": "in the coordinates (t_*, r), which equals (1 − ρ_K)t∂_t.",
+  "new": "in the coordinates (t_*, r), which equals\n(1 − ρ_K)t∂_t near K⁺ and (1 + ρ_K)t∂_t near K⁻."
+ },
+ {
+  "id": "RR07-n2",
+  "file": "23-s04-compactified.md",
+  "old": "(ρ_tf ∼ ς there, and ρ_zf/ρ_tf is the ztf weight)",
+  "new": "(ρ_tf ρ_zf ∼ ς, and ρ_zf is the ztf weight)"
+ },
+ {
+  "id": "RR07-r2-1",
+  "file": "23-s04-compactified.md",
+  "old": "the converse inequality follows by applying (S9) to the minimal extension. ∎",
+  "new": "the converse inequality follows by applying (S9) to the minimal extension. Both maps are onto. In the\nsupported case, ℱ⁻¹g for g in the target is supported in ℝ × Ω̄, as it pairs to 0 with every test function\nsupported off ℝ × Ω̄. In the extendible case, for f in the target put λ(v) := (2π)⁻¹∫ ⟨v̂(σ), f(σ)⟩ dσ,\nv ∈ C_c^∞(ℝ × Ω), each f(σ) paired through its minimal extension; as v̂(σ) ∈ C_c^∞(Ω), the first bound of\n[[lem:ii-a-7-3]] (1) at each σ, the Cauchy–Schwarz inequality and (S9) for −𝗌 give |λ(v)| ≤ C‖f‖‖v‖_(H^(−𝗌)).\nExtended to H^(−𝗌)_𝒱(ℝ × X) with the same norm, λ is ⟨·, ũ⟩ for some ũ ∈ H^𝗌_𝒱(ℝ × X) with ‖ũ‖ ≤ C‖f‖\n([[lem:ii-a-7-1]] (2), without parameter). By Plancherel, ∫ ⟨v̂(σ), (ℱũ)(σ) − f(σ)⟩ dσ = 0 for all such v;\ntesting with v = φ(t)ψ(x) gives (ℱũ)(σ) = f(σ) on Ω for almost every σ, so u := ũ|_(ℝ×Ω) has û = f. ∎"
+ },
+ {
+  "id": "RR07-r2-2",
+  "file": "23-s04-compactified.md",
+  "old": "equal 1 near ∂Ω, with\nsupp ψ′ in the interior of {ψ = 1}.",
+  "new": "equal 1 near ∂Ω, with\nsupp ψ in the union of the patches chosen below and supp ψ′ in the interior of {ψ = 1}."
+ }
+]

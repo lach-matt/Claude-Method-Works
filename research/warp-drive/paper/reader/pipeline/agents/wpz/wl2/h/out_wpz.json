@@ -1,0 +1,2546 @@
+[
+ {
+  "name": "present pin (XSC x .2), ev rates",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/rec/levelV_s1_4_-2.0_vq_dDK_XSC.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.29708947026811,
+  "log10W": 11.402181,
+  "delta_W": 0.10509152973189018,
+  "record_f": -19.617500178077393,
+  "record_rho": -19.46779985327647,
+  "record_pin_rho_t": -20.47,
+  "record_field12": -0.011129294724122375,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.72,
+   "f": -19.71146241308516,
+   "rho": -19.56176208828424,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.0939622350077709,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.09176208828424137
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.09146241308516068
+    }
+   },
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.72,
+   "f": -19.71146241308516,
+   "rho": -19.56176208828424,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.0939622350077709,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.09176208828424137
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.09146241308516068
+    }
+   },
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  }
+ },
+ {
+  "name": "present pin (XSC x .2), ev rates [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/rec/levelV_s1_4_-2.0_vq_dDK_XSC.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.29708947026811,
+  "log10W": 11.406815,
+  "delta_W": 0.10972552973188954,
+  "record_f": -19.617500178077393,
+  "record_rho": -19.46779985327647,
+  "record_pin_rho_t": -20.47,
+  "record_field12": -0.011129294724122375,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.72,
+   "f": -19.71609641308516,
+   "rho": -19.56639608828424,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.09859623500777026,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.09639608828424073
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.09609641308516004
+    }
+   },
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.72,
+   "f": -19.71609641308516,
+   "rho": -19.56639608828424,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.09859623500777026,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.09639608828424073
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.09609641308516004
+    }
+   },
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  }
+ },
+ {
+  "name": "present pin (XSC x .2), ev rates [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwph/code_fix/wph/rec/levelV_s1_4_-2.0_vq_dDK_XSC.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.29708947026811,
+  "log10W": 11.29708947026811,
+  "delta_W": 0.0,
+  "record_f": -19.617500178077393,
+  "record_rho": -19.46779985327647,
+  "record_pin_rho_t": -20.47,
+  "record_field12": -0.011129294724122375,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.47,
+   "pin_f": -20.62,
+   "f": -19.617500178077393,
+   "rho": -19.46779985327647,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.0111292947241175,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.0022001467235277516
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.0024998219226084473
+    }
+   },
+   "margin21": 1.2638187539523749,
+   "margin21_allow": 0.9938187539523748
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.47,
+   "pin_f": -20.62,
+   "f": -19.617500178077393,
+   "rho": -19.46779985327647,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.0111292947241175,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.0022001467235277516
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.0024998219226084473
+    }
+   },
+   "margin21": 1.2638187539523749,
+   "margin21_allow": 0.9938187539523748
+  }
+ },
+ {
+  "name": "present pin (B0 x .2), ev rates",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WB0x.json",
+  "row": "1|-|0.6875|1|0.2",
+  "record_log10W": 11.27900232977022,
+  "log10W": 11.402181,
+  "delta_W": 0.12317867022978035,
+  "record_f": -19.610180152779996,
+  "record_rho": -19.460251715373733,
+  "record_pin_rho_t": -20.47,
+  "record_field12": -0.021896409924615043,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.72,
+   "f": -19.71146241308516,
+   "rho": -19.5615339756789,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.10128226030516707,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.09153397567889954
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.09146241308516068
+    }
+   },
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.72,
+   "f": -19.71146241308516,
+   "rho": -19.5615339756789,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.10128226030516707,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.09153397567889954
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.09146241308516068
+    }
+   },
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  }
+ },
+ {
+  "name": "present pin (B0 x .2), ev rates [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WB0x.json",
+  "row": "1|-|0.6875|1|0.2",
+  "record_log10W": 11.27900232977022,
+  "log10W": 11.406815,
+  "delta_W": 0.1278126702297797,
+  "record_f": -19.610180152779996,
+  "record_rho": -19.460251715373733,
+  "record_pin_rho_t": -20.47,
+  "record_field12": -0.021896409924615043,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.72,
+   "f": -19.71609641308516,
+   "rho": -19.566167975678898,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.10591626030516643,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.0961679756788989
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.09609641308516004
+    }
+   },
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.72,
+   "f": -19.71609641308516,
+   "rho": -19.566167975678898,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.10591626030516643,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.0961679756788989
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.09609641308516004
+    }
+   },
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  }
+ },
+ {
+  "name": "present pin (B0 x .2), ev rates [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WB0x.json",
+  "row": "1|-|0.6875|1|0.2",
+  "record_log10W": 11.27900232977022,
+  "log10W": 11.27900232977022,
+  "delta_W": 0.0,
+  "record_f": -19.610180152779996,
+  "record_rho": -19.460251715373733,
+  "record_pin_rho_t": -20.47,
+  "record_field12": -0.021896409924615043,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.47,
+   "pin_f": -20.62,
+   "f": -19.610180152779996,
+   "rho": -19.460251715373733,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.021896409924611504,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.009748284626265757
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.009819847220004618
+    }
+   },
+   "margin21": 1.2638187539523749,
+   "margin21_allow": 0.9938187539523748
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.47,
+   "pin_f": -20.62,
+   "f": -19.610180152779996,
+   "rho": -19.460251715373733,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.021896409924611504,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.009748284626265757
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.009819847220004618
+    }
+   },
+   "margin21": 1.2638187539523749,
+   "margin21_allow": 0.9938187539523748
+  }
+ },
+ {
+  "name": "present pin (x .2), c2p rates",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WR1x.json",
+  "row": "1|-|0.6875|1|0.2",
+  "record_log10W": 11.504960739838172,
+  "log10W": 11.578594,
+  "delta_W": 0.07363326016182903,
+  "record_f": -19.81424215292333,
+  "record_rho": -19.66431371551763,
+  "record_pin_rho_t": -20.67,
+  "record_field12": 0.00978349622805154,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.74,
+   "pin_f": -20.89,
+   "f": -19.887875413085162,
+   "rho": -19.73794697567946,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.08341675638988022,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.267946975679461
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.26787541308516083
+    }
+   },
+   "margin21": 0.9938187539523753,
+   "margin21_allow": 0.7238187539523753
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.74,
+   "pin_f": -20.89,
+   "f": -19.887875413085162,
+   "rho": -19.73794697567946,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.08341675638988022,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.267946975679461
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.26787541308516083
+    }
+   },
+   "margin21": 0.9938187539523753,
+   "margin21_allow": 0.7238187539523753
+  }
+ },
+ {
+  "name": "present pin (x .2), c2p rates [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WR1x.json",
+  "row": "1|-|0.6875|1|0.2",
+  "record_log10W": 11.504960739838172,
+  "log10W": 11.583228,
+  "delta_W": 0.07826726016182839,
+  "record_f": -19.81424215292333,
+  "record_rho": -19.66431371551763,
+  "record_pin_rho_t": -20.67,
+  "record_field12": 0.00978349622805154,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.75,
+   "pin_f": -20.9,
+   "f": -19.89250941308516,
+   "rho": -19.74258097567946,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.08805075638987958,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.2725809756794604
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.2725094130851602
+    }
+   },
+   "margin21": 0.9838187539523737,
+   "margin21_allow": 0.7138187539523737
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.75,
+   "pin_f": -20.9,
+   "f": -19.89250941308516,
+   "rho": -19.74258097567946,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.08805075638987958,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.2725809756794604
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.2725094130851602
+    }
+   },
+   "margin21": 0.9838187539523737,
+   "margin21_allow": 0.7138187539523737
+  }
+ },
+ {
+  "name": "present pin (x .2), c2p rates [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WR1x.json",
+  "row": "1|-|0.6875|1|0.2",
+  "record_log10W": 11.504960739838172,
+  "log10W": 11.504960739838172,
+  "delta_W": 0.0,
+  "record_f": -19.81424215292333,
+  "record_rho": -19.66431371551763,
+  "record_pin_rho_t": -20.67,
+  "record_field12": 0.00978349622805154,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.67,
+   "pin_f": -20.82,
+   "f": -19.814242152923335,
+   "rho": -19.664313715517633,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.009783496228052968,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.19431371551763377
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.19424215292333358
+    }
+   },
+   "margin21": 1.063818753952372,
+   "margin21_allow": 0.793818753952372
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.67,
+   "pin_f": -20.82,
+   "f": -19.814242152923335,
+   "rho": -19.664313715517633,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.009783496228052968,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.19431371551763377
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.19424215292333358
+    }
+   },
+   "margin21": 1.063818753952372,
+   "margin21_allow": 0.793818753952372
+  }
+ },
+ {
+  "name": "rule row (RC7cr th .75 x .17), ev",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rpflt/run/levelV_s1_4_-2.0_vq_dDK_RC7cr.json",
+  "row": "1|-|0.75|1",
+  "record_log10W": 11.293769252927154,
+  "log10W": 11.402907,
+  "delta_W": 0.10913774707284674,
+  "record_f": -20.19322838674184,
+  "record_rho": -19.941205466291372,
+  "record_pin_rho_t": -20.95,
+  "record_field12": -0.0023175600442308375,
+  "theta": 0.75,
+  "x": 0.17,
+  "s1": 9.690654421936087e-05,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.75",
+   "pin_rho_t": -21.05,
+   "pin_f": -21.31,
+   "f": -20.30004857377046,
+   "rho": -20.04802565331999,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.10682018702861917,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.683818753952373,
+   "margin21_allow": 0.413818753952373
+  },
+  "swept": {
+   "picked": "th0.75|sp=0.99",
+   "pin_rho_t": -21.05,
+   "pin_f": -21.31,
+   "f": -20.30004857377046,
+   "rho": -20.04802565331999,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.10682018702861917,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.683818753952373,
+   "margin21_allow": 0.413818753952373
+  }
+ },
+ {
+  "name": "rule row (RC7cr th .75 x .17), ev [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rpflt/run/levelV_s1_4_-2.0_vq_dDK_RC7cr.json",
+  "row": "1|-|0.75|1",
+  "record_log10W": 11.293769252927154,
+  "log10W": 11.407538,
+  "delta_W": 0.11376874707284657,
+  "record_f": -20.19322838674184,
+  "record_rho": -19.941205466291372,
+  "record_pin_rho_t": -20.95,
+  "record_field12": -0.0023175600442308375,
+  "theta": 0.75,
+  "x": 0.17,
+  "s1": 9.690654421936087e-05,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.75",
+   "pin_rho_t": -21.06,
+   "pin_f": -21.31,
+   "f": -20.30467957377046,
+   "rho": -20.05265665331999,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.111451187028619,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.673818753952375,
+   "margin21_allow": 0.403818753952375
+  },
+  "swept": {
+   "picked": "th0.75|sp=0.99",
+   "pin_rho_t": -21.06,
+   "pin_f": -21.31,
+   "f": -20.30467957377046,
+   "rho": -20.05265665331999,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.111451187028619,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.673818753952375,
+   "margin21_allow": 0.403818753952375
+  }
+ },
+ {
+  "name": "rule row (RC7cr th .75 x .17), ev [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rpflt/run/levelV_s1_4_-2.0_vq_dDK_RC7cr.json",
+  "row": "1|-|0.75|1",
+  "record_log10W": 11.293769252927154,
+  "log10W": 11.293769252927154,
+  "delta_W": 0.0,
+  "record_f": -20.19322838674184,
+  "record_rho": -19.941205466291372,
+  "record_pin_rho_t": -20.95,
+  "record_field12": -0.0023175600442308375,
+  "theta": 0.75,
+  "x": 0.17,
+  "s1": 9.690654421936087e-05,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.75",
+   "pin_rho_t": -20.95,
+   "pin_f": -21.2,
+   "f": -20.193228386741843,
+   "rho": -19.941205466291372,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.0023175600442293387,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.7838187539523744,
+   "margin21_allow": 0.5138187539523744
+  },
+  "swept": {
+   "picked": "th0.75|sp=0.99",
+   "pin_rho_t": -20.95,
+   "pin_f": -21.2,
+   "f": -20.193228386741843,
+   "rho": -19.941205466291372,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.0023175600442293387,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.7838187539523744,
+   "margin21_allow": 0.5138187539523744
+  }
+ },
+ {
+  "name": "rule row (RW1: th .75 x .2), c2p",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev7/levelV_s1_4_-2.0_vq_dDK_RW1.json",
+  "row": "1|-|0.75|1",
+  "record_log10W": 11.47067440072339,
+  "log10W": 11.581451,
+  "delta_W": 0.1107765992766101,
+  "record_f": -20.33038918153111,
+  "record_rho": -20.16492801387717,
+  "record_pin_rho_t": -21.17,
+  "record_field12": -0.03314685444928485,
+  "theta": 0.75,
+  "x": 0.2,
+  "s1": 0.00011400574945162446,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.75",
+   "pin_rho_t": -21.25,
+   "pin_f": -21.41,
+   "f": -20.40801892635844,
+   "rho": -20.242557758704496,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.07762974482732332,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.4838187539523737,
+   "margin21_allow": 0.2138187539523737
+  },
+  "swept": {
+   "picked": "th0.75|sp=0.99",
+   "pin_rho_t": -21.25,
+   "pin_f": -21.41,
+   "f": -20.40801892635844,
+   "rho": -20.242557758704496,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.07762974482732332,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.4838187539523737,
+   "margin21_allow": 0.2138187539523737
+  }
+ },
+ {
+  "name": "rule row (RW1: th .75 x .2), c2p [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev7/levelV_s1_4_-2.0_vq_dDK_RW1.json",
+  "row": "1|-|0.75|1",
+  "record_log10W": 11.47067440072339,
+  "log10W": 11.586071,
+  "delta_W": 0.11539659927661106,
+  "record_f": -20.33038918153111,
+  "record_rho": -20.16492801387717,
+  "record_pin_rho_t": -21.17,
+  "record_field12": -0.03314685444928485,
+  "theta": 0.75,
+  "x": 0.2,
+  "s1": 0.00011400574945162446,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.75",
+   "pin_rho_t": -21.25,
+   "pin_f": -21.42,
+   "f": -20.41263892635844,
+   "rho": -20.2471777587045,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.08224974482732605,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.4838187539523737,
+   "margin21_allow": 0.2138187539523737
+  },
+  "swept": {
+   "picked": "th0.75|sp=0.99",
+   "pin_rho_t": -21.25,
+   "pin_f": -21.42,
+   "f": -20.41263892635844,
+   "rho": -20.2471777587045,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.08224974482732605,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.4838187539523737,
+   "margin21_allow": 0.2138187539523737
+  }
+ },
+ {
+  "name": "rule row (RW1: th .75 x .2), c2p [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev7/levelV_s1_4_-2.0_vq_dDK_RW1.json",
+  "row": "1|-|0.75|1",
+  "record_log10W": 11.47067440072339,
+  "log10W": 11.47067440072339,
+  "delta_W": 0.0,
+  "record_f": -20.33038918153111,
+  "record_rho": -20.16492801387717,
+  "record_pin_rho_t": -21.17,
+  "record_field12": -0.03314685444928485,
+  "theta": 0.75,
+  "x": 0.2,
+  "s1": 0.00011400574945162446,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.75",
+   "pin_rho_t": -21.17,
+   "pin_f": -21.34,
+   "f": -20.330389181531118,
+   "rho": -20.164928013877176,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.033146854449285,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.563818753952372,
+   "margin21_allow": 0.293818753952372
+  },
+  "swept": {
+   "picked": "th0.75|sp=0.99",
+   "pin_rho_t": -21.17,
+   "pin_f": -21.34,
+   "f": -20.330389181531118,
+   "rho": -20.164928013877176,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.033146854449285,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "margin21": 0.563818753952372,
+   "margin21_allow": 0.293818753952372
+  }
+ },
+ {
+  "name": "WPE leaf (x .25), ev rates",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WB0x.json",
+  "row": "1|-|0.6875|1|0.25",
+  "record_log10W": 11.28186974231922,
+  "log10W": 11.405019,
+  "delta_W": 0.12314925768077956,
+  "record_f": -19.61069423021784,
+  "record_rho": -19.58569189543271,
+  "record_pin_rho_t": -20.59,
+  "record_field12": -0.1164404538345757,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.6,
+   "pin_f": -20.62,
+   "f": -19.617403034065163,
+   "rho": -19.59240069928003,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.0067088038473155365,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.1338187539523723,
+   "margin21_allow": 0.8638187539523723
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.6,
+   "pin_f": -20.62,
+   "f": -19.617403034065163,
+   "rho": -19.59240069928003,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.0067088038473155365,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.1338187539523723,
+   "margin21_allow": 0.8638187539523723
+  }
+ },
+ {
+  "name": "WPE leaf (x .25), ev rates [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WB0x.json",
+  "row": "1|-|0.6875|1|0.25",
+  "record_log10W": 11.28186974231922,
+  "log10W": 11.409637,
+  "delta_W": 0.12776725768078023,
+  "record_f": -19.61069423021784,
+  "record_rho": -19.58569189543271,
+  "record_pin_rho_t": -20.59,
+  "record_field12": -0.1164404538345757,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.6,
+   "pin_f": -20.63,
+   "f": -19.622021034065163,
+   "rho": -19.59701869928003,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.011326803847316214,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.1338187539523723,
+   "margin21_allow": 0.8638187539523723
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.6,
+   "pin_f": -20.63,
+   "f": -19.622021034065163,
+   "rho": -19.59701869928003,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.011326803847316214,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.1338187539523723,
+   "margin21_allow": 0.8638187539523723
+  }
+ },
+ {
+  "name": "WPE leaf (x .25), ev rates [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WB0x.json",
+  "row": "1|-|0.6875|1|0.25",
+  "record_log10W": 11.28186974231922,
+  "log10W": 11.28186974231922,
+  "delta_W": 0.0,
+  "record_f": -19.61069423021784,
+  "record_rho": -19.58569189543271,
+  "record_pin_rho_t": -20.59,
+  "record_field12": -0.1164404538345757,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.59,
+   "pin_f": -20.62,
+   "f": -19.610694230217845,
+   "rho": -19.585691895432713,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.11644045383346402,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.1438187539523739,
+   "margin21_allow": 0.8738187539523739
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.59,
+   "pin_f": -20.62,
+   "f": -19.610694230217845,
+   "rho": -19.585691895432713,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.11644045383346402,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.1438187539523739,
+   "margin21_allow": 0.8738187539523739
+  }
+ },
+ {
+  "name": "WPE leaf (R1c2p x .25), c2p",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/ev/levelV_s1_4_-2.0_vq_dDK_R1c2p.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.507809771009622,
+  "log10W": 11.581431,
+  "delta_W": 0.07362122899037793,
+  "record_f": -19.804951780499245,
+  "record_rho": -19.779949445714568,
+  "record_pin_rho_t": -20.78,
+  "record_field12": -0.08475797542557655,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.78,
+   "pin_f": -20.81,
+   "f": -19.80495178049925,
+   "rho": -19.779949445714568,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.01113674643407947,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 0.9538187539523726,
+   "margin21_allow": 0.6838187539523726
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.78,
+   "pin_f": -20.81,
+   "f": -19.80495178049925,
+   "rho": -19.779949445714568,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.01113674643407947,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 0.9538187539523726,
+   "margin21_allow": 0.6838187539523726
+  }
+ },
+ {
+  "name": "WPE leaf (R1c2p x .25), c2p [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/ev/levelV_s1_4_-2.0_vq_dDK_R1c2p.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.507809771009622,
+  "log10W": 11.586049,
+  "delta_W": 0.07823922899037683,
+  "record_f": -19.804951780499245,
+  "record_rho": -19.779949445714568,
+  "record_pin_rho_t": -20.78,
+  "record_field12": -0.08475797542557655,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.78,
+   "pin_f": -20.81,
+   "f": -19.80495178049925,
+   "rho": -19.779949445714568,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.006518746434082345,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 0.9538187539523726,
+   "margin21_allow": 0.6838187539523726
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.78,
+   "pin_f": -20.81,
+   "f": -19.80495178049925,
+   "rho": -19.779949445714568,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.006518746434082345,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 0.9538187539523726,
+   "margin21_allow": 0.6838187539523726
+  }
+ },
+ {
+  "name": "WPE leaf (R1c2p x .25), c2p [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpe/ev/levelV_s1_4_-2.0_vq_dDK_R1c2p.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.507809771009622,
+  "log10W": 11.507809771009622,
+  "delta_W": 0.0,
+  "record_f": -19.804951780499245,
+  "record_rho": -19.779949445714568,
+  "record_pin_rho_t": -20.78,
+  "record_field12": -0.08475797542557655,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.78,
+   "pin_f": -20.81,
+   "f": -19.80495178049925,
+   "rho": -19.779949445714568,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.08475797542445918,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 0.9538187539523726,
+   "margin21_allow": 0.6838187539523726
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.78,
+   "pin_f": -20.81,
+   "f": -19.80495178049925,
+   "rho": -19.779949445714568,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.08475797542445918,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 0.9538187539523726,
+   "margin21_allow": 0.6838187539523726
+  }
+ },
+ {
+  "name": "V0 rule row = present pin leaf (x .2), V0",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.220286838988114,
+  "log10W": 11.29368,
+  "delta_W": 0.07339316101188587,
+  "record_f": -19.553120506089513,
+  "record_rho": -19.403192068683083,
+  "record_pin_rho_t": -20.41,
+  "record_field12": -0.02355225401623981,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.46,
+   "pin_f": -20.61,
+   "f": -19.60296141308516,
+   "rho": -19.453032975678735,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.04984090699564625,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.01696702432126429
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.017038586914839726
+    }
+   },
+   "margin21": 1.2738187539523729,
+   "margin21_allow": 1.0038187539523729
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.46,
+   "pin_f": -20.61,
+   "f": -19.60296141308516,
+   "rho": -19.453032975678735,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.04984090699564625,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.01696702432126429
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.017038586914839726
+    }
+   },
+   "margin21": 1.2738187539523729,
+   "margin21_allow": 1.0038187539523729
+  }
+ },
+ {
+  "name": "V0 rule row = present pin leaf (x .2), V0 [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.220286838988114,
+  "log10W": 11.298314,
+  "delta_W": 0.07802716101188523,
+  "record_f": -19.553120506089513,
+  "record_rho": -19.403192068683083,
+  "record_pin_rho_t": -20.41,
+  "record_field12": -0.02355225401623981,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.46,
+   "pin_f": -20.61,
+   "f": -19.60759541308516,
+   "rho": -19.457666975678734,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.05447490699564561,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.01233302432126493
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.012404586914840365
+    }
+   },
+   "margin21": 1.2738187539523729,
+   "margin21_allow": 1.0038187539523729
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.46,
+   "pin_f": -20.61,
+   "f": -19.60759541308516,
+   "rho": -19.457666975678734,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.05447490699564561,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.01233302432126493
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.012404586914840365
+    }
+   },
+   "margin21": 1.2738187539523729,
+   "margin21_allow": 1.0038187539523729
+  }
+ },
+ {
+  "name": "V0 rule row = present pin leaf (x .2), V0 [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.220286838988114,
+  "log10W": 11.220286838988114,
+  "delta_W": 0.0,
+  "record_f": -19.553120506089513,
+  "record_rho": -19.403192068683083,
+  "record_pin_rho_t": -20.41,
+  "record_field12": -0.02355225401623981,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.41,
+   "pin_f": -20.56,
+   "f": -19.553120506089517,
+   "rho": -19.403192068683087,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.023552254016239615,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.06680793131691232
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.0668794939104842
+    }
+   },
+   "margin21": 1.3238187539523736,
+   "margin21_allow": 1.0538187539523736
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.41,
+   "pin_f": -20.56,
+   "f": -19.553120506089517,
+   "rho": -19.403192068683087,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.023552254016239615,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.06680793131691232
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.0668794939104842
+    }
+   },
+   "margin21": 1.3238187539523736,
+   "margin21_allow": 1.0538187539523736
+  }
+ },
+ {
+  "name": "WPE leaf (x .25), V0",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0.json",
+  "row": "1|-|0.6875|1|0.25",
+  "record_log10W": 11.223135870159565,
+  "log10W": 11.296518,
+  "delta_W": 0.0733821298404358,
+  "record_f": -19.55362388875762,
+  "record_rho": -19.528621553972354,
+  "record_pin_rho_t": -20.53,
+  "record_field12": -0.1181039845340067,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.53,
+   "pin_f": -20.56,
+   "f": -19.55362388875762,
+   "rho": -19.528621553972354,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.04472185469245815,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.2038187539523726,
+   "margin21_allow": 0.9338187539523726
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.53,
+   "pin_f": -20.56,
+   "f": -19.55362388875762,
+   "rho": -19.528621553972354,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.04472185469245815,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.2038187539523726,
+   "margin21_allow": 0.9338187539523726
+  }
+ },
+ {
+  "name": "WPE leaf (x .25), V0 [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0.json",
+  "row": "1|-|0.6875|1|0.25",
+  "record_log10W": 11.223135870159565,
+  "log10W": 11.301136,
+  "delta_W": 0.0780001298404347,
+  "record_f": -19.55362388875762,
+  "record_rho": -19.528621553972354,
+  "record_pin_rho_t": -20.53,
+  "record_field12": -0.1181039845340067,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.53,
+   "pin_f": -20.56,
+   "f": -19.55362388875762,
+   "rho": -19.528621553972354,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.04010385469245925,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.2038187539523726,
+   "margin21_allow": 0.9338187539523726
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.53,
+   "pin_f": -20.56,
+   "f": -19.55362388875762,
+   "rho": -19.528621553972354,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.04010385469245925,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.2038187539523726,
+   "margin21_allow": 0.9338187539523726
+  }
+ },
+ {
+  "name": "WPE leaf (x .25), V0 [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0.json",
+  "row": "1|-|0.6875|1|0.25",
+  "record_log10W": 11.223135870159565,
+  "log10W": 11.223135870159565,
+  "delta_W": 0.0,
+  "record_f": -19.55362388875762,
+  "record_rho": -19.528621553972354,
+  "record_pin_rho_t": -20.53,
+  "record_field12": -0.1181039845340067,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.53,
+   "pin_f": -20.56,
+   "f": -19.55362388875762,
+   "rho": -19.528621553972354,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.11810398453289395,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.2038187539523726,
+   "margin21_allow": 0.9338187539523726
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.53,
+   "pin_f": -20.56,
+   "f": -19.55362388875762,
+   "rho": -19.528621553972354,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.11810398453289395,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.2038187539523726,
+   "margin21_allow": 0.9338187539523726
+  }
+ },
+ {
+  "name": "V0x rule row = present pin leaf (x .2), V0x",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0x.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.260813013304983,
+  "log10W": 11.334442,
+  "delta_W": 0.07362898669501661,
+  "record_f": -19.589617000675613,
+  "record_rho": -19.43968856326927,
+  "record_pin_rho_t": -20.44,
+  "record_field12": -0.019522574285471737,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.5,
+   "pin_f": -20.65,
+   "f": -19.643723413085162,
+   "rho": -19.493794975678817,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.054106412409543836,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.023794975678818275
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.023723413085161127
+    }
+   },
+   "margin21": 1.2338187539523737,
+   "margin21_allow": 0.9638187539523737
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.5,
+   "pin_f": -20.65,
+   "f": -19.643723413085162,
+   "rho": -19.493794975678817,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.054106412409543836,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.023794975678818275
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.023723413085161127
+    }
+   },
+   "margin21": 1.2338187539523737,
+   "margin21_allow": 0.9638187539523737
+  }
+ },
+ {
+  "name": "V0x rule row = present pin leaf (x .2), V0x [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0x.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.260813013304983,
+  "log10W": 11.339076,
+  "delta_W": 0.07826298669501774,
+  "record_f": -19.589617000675613,
+  "record_rho": -19.43968856326927,
+  "record_pin_rho_t": -20.44,
+  "record_field12": -0.019522574285471737,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.5,
+   "pin_f": -20.65,
+   "f": -19.64835741308516,
+   "rho": -19.49842897567882,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.05874041240954497,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.02842897567882119
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.028357413085160488
+    }
+   },
+   "margin21": 1.2338187539523737,
+   "margin21_allow": 0.9638187539523737
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.5,
+   "pin_f": -20.65,
+   "f": -19.64835741308516,
+   "rho": -19.49842897567882,
+   "by_eps": "s_*",
+   "by_rho": 0,
+   "log10_epscl_over_epss": 0.05874041240954497,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": false,
+     "slack": -0.02842897567882119
+    },
+    "pin_f": {
+     "met": false,
+     "slack": -0.028357413085160488
+    }
+   },
+   "margin21": 1.2338187539523737,
+   "margin21_allow": 0.9638187539523737
+  }
+ },
+ {
+  "name": "V0x rule row = present pin leaf (x .2), V0x [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0x.json",
+  "row": "1|-|0.6875|1",
+  "record_log10W": 11.260813013304983,
+  "log10W": 11.260813013304983,
+  "delta_W": 0.0,
+  "record_f": -19.589617000675613,
+  "record_rho": -19.43968856326927,
+  "record_pin_rho_t": -20.44,
+  "record_field12": -0.019522574285471737,
+  "theta": 0.6875,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.44,
+   "pin_f": -20.59,
+   "f": -19.589617000675617,
+   "rho": -19.439688563269275,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.01952257428547277,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.030311436730723784
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.030382999324384485
+    }
+   },
+   "margin21": 1.2938187539523724,
+   "margin21_allow": 1.0238187539523724
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.44,
+   "pin_f": -20.59,
+   "f": -19.589617000675617,
+   "rho": -19.439688563269275,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.01952257428547277,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 0,
+   "F1_ds1_rel_max": 0.0,
+   "provisional": {
+    "pin_rho_t": {
+     "met": true,
+     "slack": 0.030311436730723784
+    },
+    "pin_f": {
+     "met": true,
+     "slack": 0.030382999324384485
+    }
+   },
+   "margin21": 1.2938187539523724,
+   "margin21_allow": 1.0238187539523724
+  }
+ },
+ {
+  "name": "WPE leaf (x .25), V0x",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0x.json",
+  "row": "1|-|0.6875|1|0.25",
+  "record_log10W": 11.263662044476431,
+  "log10W": 11.337279,
+  "delta_W": 0.07361695552356906,
+  "record_f": -19.59012043239902,
+  "record_rho": -19.565118097613823,
+  "record_pin_rho_t": -20.57,
+  "record_field12": -0.11407435385853981,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.6,
+   "f": -19.590120432399022,
+   "rho": -19.565118097613826,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.04045739833385831,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.6,
+   "f": -19.590120432399022,
+   "rho": -19.565118097613826,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.04045739833385831,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  }
+ },
+ {
+  "name": "WPE leaf (x .25), V0x [deep stage W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0x.json",
+  "row": "1|-|0.6875|1|0.25",
+  "record_log10W": 11.263662044476431,
+  "log10W": 11.341897,
+  "delta_W": 0.07823495552356796,
+  "record_f": -19.59012043239902,
+  "record_rho": -19.565118097613823,
+  "record_pin_rho_t": -20.57,
+  "record_field12": -0.11407435385853981,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.6,
+   "f": -19.590120432399022,
+   "rho": -19.565118097613826,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.03583939833385941,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.6,
+   "f": -19.590120432399022,
+   "rho": -19.565118097613826,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.03583939833385941,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  }
+ },
+ {
+  "name": "WPE leaf (x .25), V0x [record W]",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wl2/ev/levelV_s1_4_-2.0_vq_dDK_WV0x.json",
+  "row": "1|-|0.6875|1|0.25",
+  "record_log10W": 11.263662044476431,
+  "log10W": 11.263662044476431,
+  "delta_W": 0.0,
+  "record_f": -19.59012043239902,
+  "record_rho": -19.565118097613823,
+  "record_pin_rho_t": -20.57,
+  "record_field12": -0.11407435385853981,
+  "theta": 0.6875,
+  "x": 0.25,
+  "s1": 0.0001454520343523729,
+  "sp": 0.99,
+  "own_split": {
+   "picked": "th0.6875",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.6,
+   "f": -19.590120432399022,
+   "rho": -19.565118097613826,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.11407435385742559,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 1,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  },
+  "swept": {
+   "picked": "th0.6875|sp=0.99",
+   "pin_rho_t": -20.57,
+   "pin_f": -20.6,
+   "f": -19.590120432399022,
+   "rho": -19.565118097613826,
+   "by_eps": "closing",
+   "by_rho": 0,
+   "log10_epscl_over_epss": -0.11407435385742559,
+   "admissible": true,
+   "A1_at_targets": {
+    "eta_pos": true,
+    "closing": true,
+    "closing_margin": true,
+    "s_star_lt_s1": true,
+    "eta0_lt_s1": true,
+    "s1_cap": true,
+    "s1_x": true
+   },
+   "label": "FLOAT",
+   "label_numbers": "FLOAT",
+   "F1_rows": 15,
+   "F1_ds1_rel_max": -2.563764339088685e-12,
+   "margin21": 1.1638187539523734,
+   "margin21_allow": 0.8938187539523734
+  }
+ }
+]

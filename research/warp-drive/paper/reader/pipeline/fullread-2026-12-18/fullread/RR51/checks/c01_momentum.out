@@ -1,0 +1,9 @@
+eq:loc-dm R   : 0
+eq:loc-dm th  : 0
+eq:loc-dm phi : 0 0
+Dh            : 0
+(trdK)^2-|dK|^2: 0
+c = beta-2/3  : 0
+M_R seed form : 0
+eq:charge-flux residual: 0
+Gamma(psi=0)  : 4*mu/R  a= (-R**2 - 2*mu)/(R*(R**2 + mu))

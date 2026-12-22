@@ -1,0 +1,8 @@
+[
+ {
+  "id": "RR38-m1",
+  "file": "70-resolvent-bounds.md",
+  "old": "[[eq:i-b-8-chain]] before absorption in the proof of [[prop:i-b-8-1]], in its parts (a)–(c) (with δ = 0 in (b) and\n(c)), h_c the least of their thresholds, C_K the constant of the absorption step [[eq:i-b-8-absorb]] there, h_1 as in",
+  "new": "[[eq:i-b-8-chain]] before absorption in the proof of [[prop:i-b-8-1]], in its parts (a)–(c) (with δ = 0 in (b) and\n(c), and in (b) with ν := max(ν_1, 2ν′), ν_1 being that of (a), so that (a)–(c) cover every z of [[sec:i-b-8-4]]),\nh_c the least of their thresholds, C_K the constant of the absorption step [[eq:i-b-8-absorb]] there, h_1 as in"
+ }
+]

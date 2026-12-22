@@ -1,0 +1,17 @@
+2026-12-12T01:09:30Z switch start (pid 12708): waiting for 'Q1 column 19/30' and its checkpoint; reference pid 9455
+2026-12-12T04:36:01Z column ended: Q1 column 19/30: 12524.6 s, max sweeps 1464, worst last update 8.8e-55; total 570 cells, 274935 s
+2026-12-12T04:36:03Z reference 9455 stopped; checkpoint 2070987458 2026-12-12T04:35:44
+2026-12-12T04:41:16Z reference resumed: pid 14955; RESUME config s1C.cfg, M = 184, pxi = 28, pv = 30, threads 2
+2026-12-12T04:41:16Z start: 2 workers; 0 stale claims released
+  worker 0: pid 15694 (session leader; its chunks run in its process group)
+  worker 1: pid 15696 (session leader; its chunks run in its process group)
+2026-12-12T04:41:16Z jets pass start returned 0
+w0: alive (pid 15694)
+w1: alive (pid 15696)
+L00: 0 of 96 chunks written
+2026-12-12T04:41:16Z w0 worker start (pid 15694, nice 5, autogroup /autogroup-4508 nice 0, min free 4000 MB, chunk timeout 14400 s)
+2026-12-12T04:41:16Z w1 worker start (pid 15696, nice 5, autogroup /autogroup-4509 nice 0, min free 4000 MB, chunk timeout 14400 s)
+memory available: 11858 MB
+disk available:  4.9G
+run directory: 407M	/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpdp/runs/p1A
+2026-12-12T04:41:46Z switch done

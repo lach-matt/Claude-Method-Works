@@ -1,0 +1,45 @@
+   - Level four, thm:tl5-hfomega4 (route (𝔰)), Z1 and the S_M levers, the admissible choice (SH_YCON = 1; records
+     _ZSY): −20.297 / −19.305 / −27.033 / −23.916, gains **+0.248 / +0.170 / +0.117 / +0.036** (+0.2478 / +0.1702 /
+     +0.1166 / +0.0357). In D_A the closing binds, as in round 24, with 𝔰_* 0.049 / 0.058 decades away (round 24: 0.010 /
+     0.015), at round 24's optimum; log₁₀ S_F falls 14.466 → 14.273 and 13.377 → 13.317, log₁₀ S_M 14.671 → 14.385 and
+     13.640 → 13.395, still the larger part, by 0.113 / 0.078 (0.205 / 0.262 in round 24), and the gain is the fall of the
+     sum, 0.248 / 0.170 (log₁₀ 14.882 → 14.634 and 13.829 → 13.659); with the old S_M at the new parameters the figure
+     would be −20.480 / −19.455, so at these parameters Z1 accounts for 0.064 / 0.020 and the S_M levers for the rest
+     (SCOPE-H's run of Z alone, re-optimised, gave +0.069 in seed 1 D_A, record). In D* 𝔰_*
+     binds, the closing 0.119 / 0.239 decades away; log₁₀ S_M falls 20.637 → 20.053 and 17.355 → 16.950 and S_F stays
+     near 20.48–20.50 and 17.34–17.36, so S_F is now the larger part by 0.444 / 0.389; the optimum moves (seed 1: the grid
+     level x of 𝔵^z 0.6 → 0.65, 𝔰₁ 1.71 × 10⁻⁴ → 1.74 × 10⁻⁴, 𝔰_♭ 3 × 10⁻⁴ → 10⁻³; seed 2: x 0.85 → 0.8, 𝔰₁ 5.21 × 10⁻⁵
+     → 4.92 × 10⁻⁵, 𝔰_♭ 3 × 10⁻⁴ → 10⁻⁴, the split 0.9 → 0.95), μ, the pair and θ being round 24's in all four cases. In
+     seed 2 D* the old S_M gives the same figure at the new parameters, so its gain is Z1's alone, through 𝔰_*; in seed 1
+     D* the old S_M gives −27.158 there, so the levers allow the moved optimum (𝔰_♭ raised) and Z1 pays through 𝔰_*. C_P⁰
+     falls by 0.349 / 0.381 / 0.377 / 0.579 (log₁₀ 13.357 → 13.008, 11.579 → 11.198, 20.446 → 20.069, 17.087 → 16.508), and
+     afterwards 𝔨_rec leads 𝔰_*'s supremum, by 0.062 / 0.167 over C_P⁰ in D_A and by 0.297 / 0.347 over C₁ in D* (C_P⁰
+     0.045 / 0.071 below C₁ there).
+   - The free choice (SH_YCON = 0, the option on 𝔜 alone; thm:tl5-hfomega4 holds for it, without containment):
+     @FREE@
+   - The targets at level four (the evaluator's convention, one tenth is the figure minus 1), in the order (1, D_A),
+     (2, D*), (1, D*), (2, D_A), at the optimum of each run:
+     - admissible choice: f/10 −21.297 / −24.916 / −28.033 / −20.305, ϱ/10 −21.288 / −24.877 / −27.864 / −20.057; f is the
+       stricter in all four (by 0.009 / 0.039 / 0.169 / 0.248), bound by the closing in D_A and by 𝔰_* in D*, ϱ by its
+       entry ε in all four;
+     @FREET@
+     - round 24 (thm:tl5-hfpi4, records _w5s): f/10 −21.544 / −24.952 / −28.150 / −20.475, ϱ/10 −21.536 / −24.740 /
+       −27.912 / −20.227.
+   - The factors (computed, at x = 0.05 and the optimum μ, log₁₀ new/old over the faces, min / median / max): 𝔛₁ −0.296 /
+     −0.177 / −0.028, −0.268 / −0.175 / −0.018, −0.356 / −0.029 / −0.004, −0.345 / −0.020 / −0.004; 𝔜₁ (admissible)
+     −0.462 / −0.343 / −0.187, −0.462 / −0.272 / −0.178, −0.497 / −0.326 / −0.182, −0.491 / −0.324 / −0.185 (free, SCOPE-H
+     §1.2, record: medians −0.67 / −0.64 / −0.71 / −0.63); 𝔛₂ −0.293 / −0.178 / −0.035, −0.287 / −0.177 / −0.042, −0.355 /
+     −0.038 / −0.004, −0.353 / −0.034 / −0.004; 𝔜₂ −0.575 / −0.429 / −0.402, −0.542 / −0.433 / −0.402, −1.246 / −0.563 /
+     −0.413, −1.052 / −0.534 / −0.407. The new 𝔜₁ is taken on every face (share 1.0); the admissible weights 𝔲 are 768–1075,
+     464–649, 2488–5760 and 1503–3481, against 52–121 and 102–649 for the free choice (SCOPE-H §1.2). The largest ratio,
+     over the faces, of the evaluator's new part with ϱ of 𝔜₁ to its old one is 10^(−0.005) / 10^(−0.021) / 10^(−0.005) / 1
+     (at most 1 by the constraint, met with equality at a face in seed 2 D*); in the text's form c₁ (∂_γ^1)² of the new
+     part the ratio is 10^(−0.31) / 10^(−0.32) / 10^(−0.31) / 10^(−0.30) of the evaluator's old part (a diagnostic only, the
+     old part being in the evaluator's form). In D_A S_M is led by its first term, 𝔛₁𝔜₁ (log₁₀ 14.350 against 13.279 for
+     𝔛₂𝔜₂ in seed 1; 13.381 against 11.878 in seed 2).
+   - What would pay next (deduced, upper figures at these parameters): at level six a lower C_P⁰ pays nothing now; the
+     entry 𝔐^(2) leads by 0.140 / 0.247 / 0.307 / 0.358, the closing being 2–5 decades away, so the next lever is the
+     entry, which is formed with 𝔨_dir (SCOPE-H §6 item 5). At level four in D_A the closing binds with 𝔰_* 0.049 / 0.058
+     decades away, so a smaller S_F + S_M pays at most that much at these parameters before 𝔰_*, led by 𝔨_rec, binds;
+     there S_M is the larger part, by 0.113 / 0.078, and its first term leads it. In D* 𝔰_* binds, led by 𝔨_rec. The
+     recovery's constants (𝔨_rec and the entry, both formed with 𝔨_dir) are where the joint 𝔨_dir would act (item 4).

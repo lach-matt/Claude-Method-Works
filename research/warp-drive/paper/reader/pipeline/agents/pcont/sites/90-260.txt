@@ -1,0 +1,13 @@
+([[cor:tl5-cip-staged]]). So the regularity of the data is no obstruction. Beyond the strip the continuation lemma,
+which applies stage by stage, needs an a priori estimate on a whole region, the axes included, and a closing condition
+([[lem:tl5-continuation]]). The residual bounds proved for the two explicit metrics of [[sec:tl5-residuals]] hold at
+points and on boxes of a region not of that form; those of the explicit backgrounds of [[app:approximant]] hold on boxes
+that cover the region, and with them the hypotheses of the last existence theorem of the chapter at level four hold. So
+at either seed a smooth vacuum metric that induces the data exists on the tilted domain of {−10 ≤ u ≤ −11/10,
+1/2 ≤ v ≤ 7/2}, the region less two slivers of width at most 3/100 in u and 9/100 in v, in the wave gauge relative to
+such a background ([[thm:tl5-beyond]]). It is not claimed in the double-null gauge, which would need the hypotheses of
+[[thm:tl5-dn]] for the background, nor on any other region beyond the strip ([[rem:tl5-beyond]]). Beyond v = 1/2 the
+shift on the outgoing data cone is the solution of its constraint ([[lem:tl5-cip-shift]]). The size of the constant of a
+linear estimate on a numerical solution at the first seed, and with it how far the closing condition of the continuation
+lemma lies from the residual bounds of [[sec:tl5-residuals]], is a numerical observation that no proof uses
+([[rem:tl5-constants]]).

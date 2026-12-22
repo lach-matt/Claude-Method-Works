@@ -1,0 +1,29 @@
+orders of g^{ab}: vv 4  vr 0  rr 0  v th 6  r th 6  th th 4
+(A) nu_1: involves remainder coefficients: False (= 0)
+(A) nu_2: involves remainder coefficients: False (= 0)
+(A) nu_3: involves remainder coefficients: False (= 0)
+(A) nu_4: involves remainder coefficients: False 
+(A) nu_5: involves remainder coefficients: False 
+(A) nu_6: involves remainder coefficients: False 
+(A) nu_7: involves remainder coefficients: True 
+(A) nu_4 + E_4/2 - d_th(u0_2)/2 = 0  (text: -4 nu_4 = 2 E_4 - 2 d_th u0_2)
+(B) rho_1: involves remainder coefficients: False (= 0)
+(B) rho_2: involves remainder coefficients: False (= 0)
+(B) rho_3: involves remainder coefficients: False 
+(B) rho_4: involves remainder coefficients: False 
+(B) rho_5: involves remainder coefficients: False 
+(B) rho_6: involves remainder coefficients: False 
+(B) rho_7: involves remainder coefficients: True 
+(B) rho_4 - [(F_4 + G_4 + H_4)/6 - div(nu_4)/3] = 0
+(C) W, generic rho: s^1 coefficient contains d_v rho_k for k = []; coefficient of d_v rho_3: -
+(C) W, generic rho: s^2 coefficient contains d_v rho_k for k = [4]; coefficient of d_v rho_4: 2
+(C) W, generic rho: s^3 coefficient contains d_v rho_k for k = [5]; coefficient of d_v rho_5: 2
+(C) W, generic rho: s^4 coefficient contains d_v rho_k for k = [4, 6]; coefficient of d_v rho_6: 2
+(C) W, generic rho: s^5 coefficient contains d_v rho_k for k = [4, 5, 7]; coefficient of d_v rho_7: 2
+(C) W with rho from (B): s^1 coefficient involves remainder coefficients: False
+(C) W with rho from (B): s^2 coefficient involves remainder coefficients: False
+(C) W with rho from (B): s^3 coefficient involves remainder coefficients: False
+(C) W with rho from (B): s^4 coefficient involves remainder coefficients: False
+(C) W with rho from (B): s^5 coefficient involves remainder coefficients: True
+done
+EXIT 0 (53 s)

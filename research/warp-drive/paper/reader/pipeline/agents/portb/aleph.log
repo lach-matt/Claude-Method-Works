@@ -1,0 +1,58 @@
+=== python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/portb/aleph.py selftest  (06:27:21, avail 10990 MB)
+{
+ "1S": {
+  "addup": "holds (Ball overlap) at n = 0..4, 4000 inputs",
+  "evaluator_contained": "counts, K^D, K^aleph: all 4000 contained; max rel dev of a count 1.28e-15; rel width of K^aleph <= 4.70e-14",
+  "err27": 4.707359860844111e-14,
+  "Kaleph_over_KD": [
+   0.01149328140771965,
+   0.20503532886707543,
+   0.9563330963892644
+  ]
+ },
+ "1A": {
+  "addup": "holds (Ball overlap) at n = 0..4, 4000 inputs",
+  "evaluator_contained": "counts, K^D, K^aleph: all 4000 contained; max rel dev of a count 1.33e-15; rel width of K^aleph <= 4.68e-14",
+  "err27": 6.959020273592083e-14,
+  "Kaleph_over_KD": [
+   0.012343785209782307,
+   0.19352964313775417,
+   0.9653063516999103
+  ]
+ },
+ "2S": {
+  "addup": "holds (Ball overlap) at n = 0..4, 4000 inputs",
+  "evaluator_contained": "counts, K^D, K^aleph: all 4000 contained; max rel dev of a count 1.34e-15; rel width of K^aleph <= 4.67e-14",
+  "err27": 6.68317915367835e-14,
+  "Kaleph_over_KD": [
+   0.013354563400373836,
+   0.17290884203564885,
+   0.9438844978198923
+  ]
+ },
+ "2A": {
+  "addup": "holds (Ball overlap) at n = 0..4, 4000 inputs",
+  "evaluator_contained": "counts, K^D, K^aleph: all 4000 contained; max rel dev of a count 1.44e-15; rel width of K^aleph <= 4.71e-14",
+  "err27": 6.541615370450214e-14,
+  "Kaleph_over_KD": [
+   0.009817580083164053,
+   0.18079009412335517,
+   0.932973404729298
+  ]
+ },
+ "sb0.01": {
+  "addup": "holds (Ball overlap) at n = 0..4, 4000 inputs",
+  "evaluator_contained": "counts, K^D, K^aleph: all 4000 contained; max rel dev of a count 1.33e-15; rel width of K^aleph <= 4.79e-14",
+  "err27": 7.368015928122801e-15,
+  "Kaleph_over_KD": [
+   0.04903395124253372,
+   0.5083447976423802,
+   0.992701949917699
+  ]
+ },
+ "neg_kinds": "c^(o) keeping c^(beta): add-up fails at 8000; beta1 beta1 for (beta1-1)(beta1-1): fails at 16000",
+ "neg_kB": "k_A = k_B = 1e-3 (< 1): K^aleph > K^D at 1609 of 4000 inputs (must be > 0)",
+ "split": "beta1^<= + beta1^> = beta1 - 1 and beta1^> = 0 for b <= a + 2, a, b <= 4"
+}
+=== exit 0 (06:27:40)
+=== queue done

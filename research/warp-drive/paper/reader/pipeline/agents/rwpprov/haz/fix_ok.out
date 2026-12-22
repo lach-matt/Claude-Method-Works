@@ -1,0 +1,15 @@
+{
+ "named": 5,
+ "children": 40,
+ "dropped_outside": 0,
+ "chunks": 2,
+ "cost_cpu_s_all_addq": 7500.0,
+ "cost_cpu_s_cpf2": 3150.0,
+ "disk_kb": 120.0,
+ "level": 1,
+ "leaves_before": 2880,
+ "leaves_after": 2915,
+ "holes_kept": 0,
+ "holes_dropped_outside": 0,
+ "plan_accepted": true
+}

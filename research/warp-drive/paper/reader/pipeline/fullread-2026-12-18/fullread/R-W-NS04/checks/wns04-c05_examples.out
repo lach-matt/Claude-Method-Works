@@ -1,0 +1,10 @@
+PASS E1a H s_k = k * l_inf
+PASS E1b zero on Char (tau = 0)
+PASS E1c both signs at distances 1e-3, 1e-6, 1e-12 from Char: first form fails on every neighbourhood
+PASS E1d split: f_- = 0 and g~ = k (bounded)
+PASS E2a H_l s = 0 everywhere (first form holds for L)
+PASS E2b H_(a l) s = -exp(x) tau^3/|(tau, xi)|^3
+PASS E2c zero on Char: the second form survives rescaling
+PASS E2d positive for tau < 0 at distances 1e-3, 1e-6, 1e-12: the first form fails for L' = aL
+PASS E3 control: H s = s'(t) on Char; with s' > 0 on the segment the second form fails (rem example)
+9 PASS, 0 FAIL

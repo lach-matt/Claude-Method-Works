@@ -1,0 +1,99 @@
+You are WP-AX, a builder for the reader's edition of the mathematics paper "Five-Dimensional Vaidya Black Holes as
+High-Frequency Limits of Vacuum Spacetimes". The proved evaluation of chapter 87's continuation constants is split into
+packages (notes/reports/SCOPE-R.md §5-6). Package F (notes/reports/WPF.md, §2.5 "What WP-D must hand over") forms W from
+per-cell upper ends of a short list of quantities, and today it reads them from float stubs. Two builders have enclosed
+the per-cell inputs of package E: WP-CPL (couplings, 𝔅, Ē_o, Ē_i, |T|, λ_M, K_rec^r; adopted from its reader's fixed
+copy, then fixed again by WP-Z for the weights) and WP-CPF (the sixteen ℱ_(m,ϰ); its reader is running now). What is
+still enclosed nowhere is package F's list and the ℵ1 row of SCOPE-R: ℳ′_m, ℋ′_m, ℱ′_m, the 𝒜^Ξ_(ij′) they feed through
+eq:tl5-hfxi-recursion, ℳ^ℵ, a_C^ℵ by length, and 𝔯₀ (WP-CPL.md "Not built"; STATUS.md). Until they are enclosed, W
+cannot be proved. Your job is to build those enclosures per cell, with an independent float, as `addq` modules for the
+jets pass's store; validate them, measure the precision W needs, cost them, and hand over code ready for a reader.
+
+- Working directory: /home/user/Claude-Method-Works/research/warp-drive/paper/reader/, branch ccr-af9edcf6-9a60sz,
+  HEAD 5de80777. Absolute paths. Scratchpad S = /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad.
+  Work in S/wpax/ only.
+
+WHAT YOU READ (before you write code):
+- The consumer: notes/reports/WPF.md in full, above all §2.1 (every formula nondecreasing in its inputs), §2.5 (the
+  table of per-cell inputs and how WPF forms α^ℵ, the families 𝔞_𝔄(B), 𝔞_𝔄(𝔚), 𝔞_𝔄(𝔙)), its float stubs for these
+  inputs and their source; notes/reviews/R-WPF.md; notes/reports/PORT-B.md and notes/reviews/R-PORT-B.md (what PORT-B
+  already proves letter-free: K_rec^r, 𝔷′); notes/reports/SCOPE-R.md, the ℵ1 and ℵ3 rows and its §5-6;
+  notes/reports/W-L2.md (the lowest proved W at (1, D_A), on FLOAT inputs), and WPF's or W-L2's code that reads the
+  stubs (S/wpf/, S/wl2/code, with WP-Z's fixed copies in S/wpz/wpf and S/wpz/wl2/code), read only.
+- The builders before you, as models and as machinery to reuse rather than rebuild: notes/reports/WP-CPL.md and
+  notes/reviews/R-WP-CPL.md with notes/reviews/R-WP-CPL-correction.md (R-WP-CPL's lessons: M1, a radius valid only on
+  the diagonal, prove every radius for every entry it bounds; M2, measure precision across the cell's x-range, at least
+  x = −0.75, −0.5 and the ends; M3, a module must refuse before any write to a store); notes/reports/WP-Z.md and
+  notes/reviews/R-WP-Z.md (the weights z, z̲ are functions of (u, v) on the seed radius; the fixed module tree is
+  S/wpz/run/code, frozen for the long run as S/cplmod_p1A/code, read only); notes/reports/WP-CPF.md (the projections
+  𝔭_K as the top ε-coefficient of L̂[ĝ + H], the vertex bound for operator norms over a cell, the module cpfmod.py
+  with its PIN, binding, memguard and refusals; code S/wpcpf/code, read only). WP-CPF's reader is checking that code
+  now: if you reuse its vertex bound or point route, say so, and keep your use of it in one function so a fix can be
+  carried over.
+- The jets pass: notes/reports/WP-D.md (§3.1-3.5: cells, record, the addq interface) and notes/reviews/R-WP-D.md; its
+  code S/wpdp/ (wpd.py 1477e3e6), read only. S/wpdp/runs/p1A is the live long run: never run anything against it and
+  never write in S/wpdp/. Test only on copies of the pilot stores S/wpd/pilot/s1, s2, tB2 (tB2 with production ĝ through
+  prodbg) and S/rwpcpl/fixrun/pilot/s1x, made in S/wpax/.
+- What is already proved elsewhere, so you do not build it twice: max_Z |D̂Z| (DZ1) and max_Z |D̂²Z| (DZ2) in
+  notes/reports/DZ-FIX.md and DZ-FIX2.md (say whether their proved values, per cell or as suprema over D^κ, serve WPF as
+  they stand); the letters Λ₁, Λ₂ (the jets pass's own records); K_rec^r (PORT-B, letter-free) and |T|, λ_M (WP-CPL).
+- The text: chapters/87-ten-l5.md (md5 134adfed): def:tl5-hfxi-terms (about 10052–10072: ℳ′_m, ℋ′_m and ℱ′_m, the
+  largest over words K of length m + 1 of the stated norms of v_Z ↦ 𝔭²_K · ℛ^V v, L ↦ 𝔭²_K · ℛ^L L and (D, Y) ↦
+  𝔭²_K · (ℛ^D D + ℛ^Y Y) + 𝔭¹_K · D + 𝔭⁰_K · Y); lem:tl5-hfxi-couplings (about 10074–10165) with eq:tl5-hfxi-recursion
+  (𝒜^Ξ_(jj′), 𝒬^Ξ_(jj′)) and its (c) (monotonicity) and the bound ℳ′_m ≤ 7^(1/2) max_K (…)^(1/2); lem:tl5-hfaleph-level
+  (about 11880–11912: ℳ^ℵ, a_C^ℵ, eq:tl5-hfaleph-alpha, the bounds a_C^ℵ ≤ l ℳ^ℵ, a_C^ℵ ≤ Σ‖𝔄_CJ‖, ℳ^ℵ ≤ ℳ′₀, and the
+  form of α^ℵ through 𝒜^Ξ); 𝔯₀ := (8/3)‖𝓡̂‖ + √2 ‖𝒞_(·1)‖ (about 4488) and its uses in k₁ (4490, 5313, 5645, 6661);
+  lem:tl5-hf-recovery (about 4216) for ℛ_p, ℛ^V, ℛ^L, ℛ^D, ℛ^Y and the projections 𝔭^k_K; def:tl5-hf-coupling for 𝔄_IJ.
+
+BUILD:
+1. An inventory: every per-cell input of WPF §2.5 and of the ℵ1 row, its defining formula and line in chapter 87, the
+   operator and the family it is a norm on, the jets and order it needs, whether it reads the weights z, z̲ (if so, the
+   (u, v) weights on the seed radius, through WP-Z's seedr), and whether it is already proved elsewhere (with where).
+   Then which of the remaining ones WPF actually reads and which only bound others (for example ℳ^ℵ ≤ ℳ′₀, a_C^ℵ ≤
+   l ℳ^ℵ): build first what WPF reads, and say what the optional ones (a_C^ℵ, 𝒜^Ξ_(ii)) would buy in W.
+2. Enclosures over a cell: an outward upper end valid at every point of the cell (the axis x = ±1 included), from jets
+   on the cell in Ball arithmetic or Taylor models, each child ∩ its parent; 𝒜^Ξ_(ij′) by the recursion from enclosed
+   primes (monotone by (c)). Prove in the report that each holds at every point of the cell, every radius included.
+3. An independent float of every quantity at points, written from the text and not from your enclosure code (different
+   arithmetic and, where you can, a different route to the same operator); containment at points inside each test cell,
+   near v = ½ and at the cells where W is decided (W-L2's and WPF's W cells), across x. Widths against the point values,
+   per level of refinement.
+4. Precision: how much W moves when each input is widened by a given factor (run WPF's or W-L2's W on WP-Z's fixed tree
+   with the stub multiplied, FLOAT), so the precision each enclosure needs; then the cell width at which each enclosure
+   meets it, across x, and so the refinement the store needs beyond the K₃ rule. If it cannot be met at an affordable
+   width, say so with the numbers.
+5. The modules as `addq` functions, refusing before any write unless proved, pinning the files they read, binding parent
+   values, with a memory guard; test them on the pilot copies with the store's verify and your own checker.
+6. Costs per cell (CPU-s, memory), for the long run's level 0 and for its finished cover (estimated), and the store size
+   the sidecars add.
+7. A selftest with a negative control for every claim of containment, isotony, binding and refusal.
+8. The order on the long run: after its DONE.json, the coupling addq (cplmod 2d86d7dd), WP-CPF's ℱ addq and WP-L4's fixed
+   patch already wait (notes/reviews/R-WP-L4.md §9, notes/reviews/R-WP-Z.md). Say where your addq goes among them and
+   why, and give the exact command lines.
+
+HAND OVER a report at S/reader/reports/WP-AX.md in the scratchpad (not in the repository; if that write is refused, put
+the whole report in your hand-back text): the inventory, the proofs, the validation, the precision W needs and the widths
+that meet it, the modules with md5s and run instructions, the costs, the selftest, and what is left. Label every figure
+PROVED (with the inputs it is proved about), computed, FLOAT or estimated.
+
+RULES.
+- Edit no repository file and commit nothing: everything you write goes under S/wpax/, and the report to
+  S/reader/reports/WP-AX.md. Never write in the repository root. Do not read method/, drive/, extracted/ or recovered/.
+  Never use the Workflow tool; spawn no subagents. Never push to GitHub.
+- Every other agent's directory is read only (S/wpdp/, S/wpd/, S/wpcpl/, S/rwpcpl/, S/cplrun/, S/cplmod_p1A/, S/wpcpf/,
+  S/rwpcpf2/, S/wpz/, S/rwpz/, S/wpl4/, S/rwpl4/, S/wpf/, S/wl2/, S/rwl2/, S/bsolv/ and the rest). Never signal a
+  process you did not start. In particular never touch the reference rerun (PID 14955, solver_qd_fix), the jets pass's
+  workers under S/wpdp/runs/p1A (worker.sh PIDs 15694 and 15696 and their children), or the jobs of the reader
+  R-WP-CPF. NEVER run anything on S/wpdp/runs/p1A or write into S/wpdp/.
+- Every job: begin with "echo 10 > /proc/self/autogroup; echo 800 > /proc/self/oom_score_adj;", nice 19,
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1, one at a time, under 2.5 GB (check
+  VmHWM), started only if "free -m" shows more than 4,000 MB available, background commands with an explicit timeout
+  under 100 minutes. The machine is loaded (the reference and the jets pass take most of it), so your jobs run slowly:
+  keep them small. Costs in CPU-seconds. Free disk is about 5 GB and the long runs need it: keep your files under 300 MB.
+- Keep notes in S/wpax/NOTES.md as you go; the container restarts without warning, so the notes must let a fresh
+  instance resume. Run "date -u" before writing any time.
+- Refer to the author as they/them. Plain prose, no AI language.
+
+HAND BACK once, when the report is written, with a short summary: what is enclosed and how, the validation, the precision
+W needs and whether it is met, the costs, the modules and their md5s, where the addq goes on the long run, what is left,
+and the report's path and md5.

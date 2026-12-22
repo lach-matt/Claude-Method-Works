@@ -1,0 +1,243 @@
+<title>Vaidya paper preview</title>
+<meta name="claude:search" content="A live reading copy of a long mathematical research paper, one chapter at a time, updated as the paper is written. A strip across the top maps every chapter by length and marks in yellow the chapters changed since a chosen moment; changed passages are marked in the text, with their previous wording a tap away. Like a preprint server's HTML view with review marks.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=JetBrains+Mono:wght@400&family=Noto+Sans+Math&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a document to read, reviewed while it is written
+   IDEA a preprint on the reviewer's desk, with change marks in the margin
+   PICTURE the paper's map: every chapter a bar as long as its text, the changed ones in safety yellow
+   COLOUR white paper, black ink, concrete planes #d8d8d4, safety yellow #ffe600 for changes; night #1a1a19
+   TYPE STIX Two Text, the mathematics' own face, with Hanken Grotesk for the instrument's labels
+   LAYOUT laptop: title and map across the top, contents left, text column right; phone: title, map, contents drawer, text */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ecebe6);--soft:light-dark(#5b5b57,#a9a8a1);--plane:light-dark(#ecece8,#262624);--bar:light-dark(#cfcfca,#44443f);--rule:light-dark(#d8d8d4,#3a3a36);--mark:#ffe600;--markbg:light-dark(#fff7b3,#3b3712);--code:light-dark(#f6f6f2,#222220)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 'STIX Two Text','Noto Sans Math',Georgia,serif;margin:0;overflow-x:clip}
+.ui,button,select,summary,.toc,.meta,.cap,.nav,.chip{font-family:'Hanken Grotesk',system-ui,sans-serif}
+.band{padding-block:clamp(20px,3vw,40px) 16px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1.t{font-size:clamp(26px,3.4vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;font-weight:600;max-width:30ch}
+.meta{color:var(--soft);font-size:14px;margin:0 0 18px}
+.map{display:flex;gap:2px;height:64px;align-items:stretch}
+.map button{flex:1 1 0;min-width:3px;border:0;padding:0;background:var(--bar);cursor:pointer;border-radius:1px}
+.map button.c{background:var(--mark)}
+.map button.cur{outline:2px solid var(--ink);outline-offset:1px}
+.parts{display:flex;gap:2px;margin-top:4px;font:13px/1.2 'Hanken Grotesk',sans-serif;color:var(--soft)}
+.parts span{flex:1 1 0;min-width:3px;border-top:1px solid var(--rule);padding-top:3px;overflow:hidden;white-space:nowrap}
+.cap{font-size:14px;min-height:22px;margin:8px 0 0;color:var(--soft)}
+.cap b{color:var(--ink);font-weight:600}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px;font-size:14px}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.seg button{border:0;background:none;color:var(--ink);padding:8px 12px;font-size:14px;cursor:pointer;min-height:40px}
+.seg button+button{border-left:1px solid var(--rule)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+details.log{font-size:14px}
+details.log summary{cursor:pointer;padding:8px 0}
+details.log ol{margin:4px 0 0;padding-left:18px;max-height:320px;overflow:auto}
+details.log li{margin:0 0 8px}
+details.log a{color:var(--ink)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-bottom:80px}
+@media(min-width:960px){.grid{grid-template-columns:270px minmax(0,1fr)}.toc{position:sticky;top:0;max-height:100vh;overflow:auto;padding-top:20px}#tocd>summary{display:none}}
+.toc{font-size:14px;line-height:1.35}
+#tocd>summary{cursor:pointer;padding:10px 0;font-weight:600;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.toc h4{font-size:13px;margin:16px 0 6px;color:var(--soft);font-weight:600}
+.toc a{display:grid;grid-template-columns:2.2em minmax(0,1fr) 10px;gap:4px;padding:5px 6px;color:var(--ink);text-decoration:none;border-radius:4px}
+.toc a:hover{background:var(--plane)}
+.toc a.cur{background:var(--ink);color:var(--bg)}
+.toc a i{width:8px;height:8px;border-radius:50%;align-self:center}
+.toc a.c i{background:var(--mark);box-shadow:0 0 0 1px #0003}
+.nav{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;border-bottom:1px solid var(--rule);padding:14px 0 10px;color:var(--soft)}
+.nav button{border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:6px;padding:7px 12px;font-size:14px;cursor:pointer;min-height:38px}
+.nav button:disabled{opacity:.4;cursor:default}
+.nav .sp{flex:1}
+#text{max-width:46rem}
+#text h1{font-size:30px;line-height:1.12;letter-spacing:-.02em}
+#text h2{font-size:24px;line-height:1.2;margin:28px 0 10px;padding-bottom:6px;border-bottom:1.5px solid var(--ink)}
+#text h3{font-size:19px;margin:26px 0 8px}
+#text h4{font-size:17px;margin:20px 0 6px}
+#text p{margin:0 0 12px;hyphens:auto;overflow-wrap:anywhere}
+#text li{overflow-wrap:anywhere}
+#text pre{font:13.5px/1.45 'JetBrains Mono','DejaVu Sans Mono','Noto Sans Math',monospace;background:var(--code);border-left:2.5px solid var(--bar);padding:10px 12px;overflow-x:auto;margin:12px 0}
+#text code{font:14px 'JetBrains Mono','DejaVu Sans Mono','Noto Sans Math',monospace;background:var(--code);padding:0 3px;border-radius:2px;overflow-wrap:anywhere}
+#text pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
+#text table{display:block;overflow-x:auto;border-collapse:collapse;font-size:14px;margin:12px 0}
+#text th,#text td{border-bottom:1px solid var(--rule);padding:5px 8px;text-align:left;vertical-align:top}
+#text blockquote{margin:12px 0;padding:8px 14px;background:var(--plane);border-left:2.5px solid var(--ink)}
+#text a{color:var(--ink)}
+#text a.ref{text-decoration-color:var(--soft);text-underline-offset:2px}
+#text .chg.on{background:var(--markbg);box-shadow:inset 4px 0 0 var(--mark);padding:4px 10px 2px 14px;margin:0 0 10px -18px;border-radius:2px}
+#text .chg.on::before{content:attr(data-l);display:block;font:12px 'Hanken Grotesk',sans-serif;color:var(--soft);margin-bottom:2px}
+#text details.prev,#text .del{display:none}
+#text .chg.on details.prev{display:block}
+#text .del.on{display:block;margin:0 0 12px -18px;padding:2px 10px 2px 14px;border-left:4px dashed var(--mark)}
+#text details.prev summary,#text .del summary{font:13px 'Hanken Grotesk',sans-serif;color:var(--soft);cursor:pointer;padding:4px 0}
+#text details[open]>summary~*{opacity:.75}
+#text .hit{outline:2px solid var(--mark);outline-offset:3px}
+#text .chg.focus{outline:2px solid var(--ink);outline-offset:2px}
+.msg{color:var(--soft);font:15px 'Hanken Grotesk',sans-serif;padding:24px 0}
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;align-items:center;background:var(--ink);color:var(--bg);border-radius:999px;padding:6px 8px 6px 16px;font:14px 'Hanken Grotesk',sans-serif;box-shadow:0 2px 10px #0004}
+.dock button{border:0;border-radius:999px;background:var(--mark);color:#111;font:600 14px 'Hanken Grotesk',sans-serif;min-width:44px;min-height:36px;cursor:pointer}
+@media(max-width:600px){.map{height:48px}.parts{font-size:11px}.seg button{padding:8px 9px}}
+</style>
+<div class="band"><div class="wrap">
+  <h1 class="t" id="ptitle">The paper, live</h1>
+  <p class="meta ui" id="pmeta">Loading the paper's contents…</p>
+  <div class="map" id="map" role="list" aria-label="Chapters by length"></div>
+  <div class="parts" id="parts" aria-hidden="true"></div>
+  <p class="cap" id="cap">Every bar is a chapter, as wide as its text. Yellow: changed since the moment chosen below.</p>
+  <div class="ctl ui">
+    <span>Mark changes since</span>
+    <span class="seg" id="seg">
+      <button data-m="latest" aria-pressed="false">Latest update</button><button data-m="visit" aria-pressed="false">Last visit</button><button data-m="week" aria-pressed="false">7 days</button><button data-m="off" aria-pressed="false">Off</button>
+    </span>
+    <details class="log" id="log"><summary>What changed, update by update</summary><ol id="logl"></ol></details>
+  </div>
+</div></div>
+<div class="grid">
+  <nav class="toc ui" aria-label="Contents"><details id="tocd"><summary>Contents</summary><div id="toc"></div></details></nav>
+  <main>
+    <div class="nav ui"><button id="prev">‹ Previous</button><button id="next">Next ›</button><span class="sp" id="cinfo"></span></div>
+    <article id="text"><p class="msg">Loading…</p></article>
+  </main>
+</div>
+<div class="dock" id="dock" hidden><span id="dockt"></span><button id="cprev" aria-label="Previous change">‹</button><button id="cnext" aria-label="Next change">›</button></div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmt=t=>t?`${+t.slice(8,10)} ${MON[+t.slice(5,7)-1]} ${t.slice(0,4)}, ${t.slice(11,16)} UTC`:'';
+const kb=n=>n>=1e6?(n/1e6).toFixed(1)+' MB':Math.round(n/1e3)+' KB';
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let first=true,man=null,labels={},cur=null,since='',mode='latest',visitT=null,marks=[],mi=-1;
+const cache=new Map();
+
+async function getJSON(url,onp){
+  const r=await fetch(url,{cache:'no-cache'});
+  if(!r.ok)throw new Error(url+' '+r.status);
+  if(!r.body||!onp)return r.json();
+  const rd=r.body.getReader(),parts=[];let n=0;
+  for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;onp(n)}
+  const all=new Uint8Array(n);let o=0;for(const p of parts){all.set(p,o);o+=p.length}
+  return JSON.parse(new TextDecoder().decode(all));
+}
+const label=c=>c.num?(/^[A-Z]$/.test(c.num)?'Appendix '+c.num:'Chapter '+c.num):'Front matter';
+const isChanged=c=>!!(since&&c.changed&&c.changed>=since);
+
+function sinceFor(m){
+  if(m==='off')return '';
+  if(m==='week'){return new Date(Date.now()-7*864e5).toISOString().slice(0,16)+'Z'}
+  if(m==='visit'&&visitT)return visitT>man.built?man.built:visitT;
+  const u=man.updates.find(u=>!u.first);return u?u.t:'9999';
+}
+function setMode(m){
+  mode=m;store.set('pv.mode',m);since=sinceFor(m);
+  for(const b of $('seg').children)b.setAttribute('aria-pressed',b.dataset.m===m);
+  drawMap();drawToc();applyMarks();
+}
+
+function drawMap(){
+  const ch=man.chapters;
+  $('map').innerHTML=ch.map((c,i)=>`<button role="listitem" data-i="${i}" style="flex-grow:${c.bytes}" class="${isChanged(c)?'c':''}${c.key===cur?' cur':''}" aria-label="${esc(label(c)+': '+c.title)}"></button>`).join('');
+  const groups=[];for(const c of ch){const g=c.num?(/^[A-Z]$/.test(c.num)?'App.':(c.part?c.part.num:'')):'';const l=groups[groups.length-1];if(l&&l.g===g)l.n+=c.bytes;else groups.push({g,n:c.bytes})}
+  const tot=groups.reduce((s,g)=>s+g.n,0);
+  $('parts').innerHTML=groups.map(g=>`<span style="flex-grow:${g.n}">${g.n/tot>0.03?esc(g.g):''}</span>`).join('');
+}
+function capFor(c){return `<b>${esc(label(c))}. ${esc(c.title)}</b> · ${kb(c.bytes)}${c.changed?' · last changed '+esc(fmt(c.changed)):''}`}
+function drawToc(){
+  let h='',part=null;
+  for(const c of man.chapters){
+    const p=c.num&&!/^[A-Z]$/.test(c.num)&&c.part?`Part ${c.part.num}. ${c.part.title}`:(/^[A-Z]$/.test(c.num)?'Appendices':'');
+    if(p!==part){part=p;if(p)h+=`<h4>${esc(p)}</h4>`}
+    h+=`<a href="#c-${esc(c.key)}" class="${isChanged(c)?'c':''}${c.key===cur?' cur':''}"><span>${esc(c.num||'·')}</span><span>${esc(c.title)}</span><i></i></a>`;
+  }
+  $('toc').innerHTML=h;
+}
+function drawLog(){
+  $('logl').innerHTML=man.updates.map(u=>{
+    const head=`<b>${esc(fmt(u.t))}</b> · ${esc(u.commit)}${u.dirty?' (uncommitted)':''}`;
+    if(u.first)return `<li>${head}<br>The preview's first publish: nothing is marked before it.</li>`;
+    return `<li>${head}<br>`+u.chapters.map(c=>`<a href="#c-${esc(c.key)}">${esc(c.num||'Front')}. ${esc(c.title)}</a>: ${c.changed} changed, ${c.added} added, ${c.removed} removed`).join('<br>')+'</li>';
+  }).join('');
+}
+
+function clean(html){
+  const t=document.createElement('template');t.innerHTML=html;
+  t.content.querySelectorAll('script,style,iframe,object,embed,link,meta').forEach(e=>e.remove());
+  t.content.querySelectorAll('*').forEach(e=>{for(const a of [...e.attributes]){if(/^on/i.test(a.name)||(a.name==='href'&&/^\s*javascript:/i.test(a.value)))e.removeAttribute(a.name)}});
+  return t.content;
+}
+function applyMarks(){
+  marks=[];mi=-1;
+  for(const e of $('text').querySelectorAll('.chg,.del')){
+    const on=!!(since&&e.dataset.t>=since);e.classList.toggle('on',on);
+    if(on){e.dataset.l=(e.classList.contains('del')?'Removed ':'Changed ')+fmt(e.dataset.t);marks.push(e)}
+  }
+  const c=man.chapters.find(c=>c.key===cur);
+  $('cinfo').textContent=c?(marks.length?`${marks.length} marked passage${marks.length>1?'s':''} · `:'')+(c.changed?'last changed '+fmt(c.changed):'unchanged since the first publish'):'';
+  $('dock').hidden=!marks.length;$('dockt').textContent=marks.length?`${marks.length} change${marks.length>1?'s':''}`:'';
+}
+function step(d){
+  if(!marks.length)return;
+  if(mi>=0)marks[mi].classList.remove('focus');
+  mi=(mi+d+marks.length)%marks.length;const e=marks[mi];e.classList.add('focus');
+  e.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  $('dockt').textContent=`Change ${mi+1} of ${marks.length}`;
+}
+
+async function open(key,target){
+  const c=man.chapters.find(c=>c.key===key);
+  if(!c){$('text').innerHTML='<p class="msg">No such chapter.</p>';return}
+  if(cur!==key){
+    cur=key;drawMap();drawToc();
+    $('text').innerHTML=`<p class="msg">Loading ${esc(label(c))}… <span id="prog"></span></p>`;
+    let d=cache.get(key);
+    if(!d){
+      try{d=await getJSON('c/'+key+'.json?'+c.md5.slice(0,8),n=>{const p=$('prog');if(p)p.textContent=`${kb(n)} of about ${kb(c.bytes)}`})}
+      catch(err){$('text').innerHTML=`<p class="msg">Could not load ${esc(label(c))}: ${esc(err.message)}. Reload to try again.</p>`;cur=null;return}
+      cache.set(key,d);
+    }
+    if(cur!==key)return;
+    $('text').replaceChildren(clean(d.html));applyMarks();
+    const i=man.chapters.indexOf(c);$('prev').disabled=i<=0;$('next').disabled=i>=man.chapters.length-1;
+    if($('tocd').open&&innerWidth<960)$('tocd').open=false;
+  }
+  const el=target&&document.getElementById(target);
+  if(el){el.scrollIntoView({block:'start'});const b=el.closest('p,pre,li,h2,h3,h4,table,blockquote');if(b){b.classList.add('hit');setTimeout(()=>b.classList.remove('hit'),2400)}}
+  else if(!target&&!first)scrollTo(0,$('text').getBoundingClientRect().top+scrollY-80);
+  first=false;
+}
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  if(!h){open(man.chapters[0].key);return}
+  if(h.startsWith('c-')){open(h.slice(2));return}
+  const k=labels[h];
+  if(k)open(k,h);else open(man.chapters[0].key);
+}
+
+async function start(){
+  try{man=await getJSON('manifest.json')}
+  catch(e){$('pmeta').textContent='The preview could not load its contents ('+e.message+').';return}
+  $('ptitle').textContent=man.title;
+  const tot=man.chapters.reduce((s,c)=>s+c.bytes,0);
+  $('pmeta').textContent=`Live preview · updated ${fmt(man.built)} · commit ${man.commit}${man.dirty?' with uncommitted chapters':''} · ${man.chapters.length} parts and chapters, ${kb(tot)}`+(man.unresolved.length?` · ${man.unresolved.length} unresolved references`:'');
+  visitT=store.get('pv.seen');store.set('pv.seen',man.built);
+  drawLog();
+  const m=store.get('pv.mode');setMode(['latest','visit','week','off'].includes(m)?m:(visitT?'visit':'latest'));
+  try{labels=await getJSON('labels.json')}catch(e){labels={}}
+  route();addEventListener('hashchange',route);
+}
+$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setMode(b.dataset.m)});
+$('map').addEventListener('click',e=>{const b=e.target.closest('button');if(b)location.hash='c-'+man.chapters[+b.dataset.i].key});
+const hov=e=>{const b=e.target.closest('button');if(b&&man)$('cap').innerHTML=capFor(man.chapters[+b.dataset.i])};
+$('map').addEventListener('mouseover',hov);$('map').addEventListener('focusin',hov);
+$('prev').addEventListener('click',()=>{const i=man.chapters.findIndex(c=>c.key===cur);if(i>0)location.hash='c-'+man.chapters[i-1].key});
+$('next').addEventListener('click',()=>{const i=man.chapters.findIndex(c=>c.key===cur);if(i<man.chapters.length-1)location.hash='c-'+man.chapters[i+1].key});
+$('cprev').addEventListener('click',()=>step(-1));$('cnext').addEventListener('click',()=>step(1));
+if(innerWidth>=960)$('tocd').open=true;
+start();
+}
+</script>

@@ -1,0 +1,10 @@
+2026-12-12T02:15:28Z start (12964 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/orig/vm.py /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpcpl/gramtest.py
+a=0.5   sampled max 1.309016994  cpl.gram_top 1.250000000 (FAILS)  fixed 1.309016994 (HOLDS)
+a=0.2   sampled max 1.052461655  cpl.gram_top 1.040000000 (FAILS)  fixed 1.052461655 (HOLDS)
+a=0.05  sampled max 1.003329650  cpl.gram_top 1.002500000 (FAILS)  fixed 1.003329650 (HOLDS)
+a=0.01  sampled max 1.000133327  cpl.gram_top 1.000100000 (FAILS)  fixed 1.000133327 (HOLDS)
+random 7x5, eps 0.05: 200 trials, cpl.gram_top below the sampled max in 0, fixed in 0
+random 7x5, eps 0.20: 200 trials, cpl.gram_top below the sampled max in 0, fixed in 0
+random 7x5, eps 0.50: 200 trials, cpl.gram_top below the sampled max in 0, fixed in 0
+[vm] VmHWM 48008 kB, CPU 1.8 s
+2026-12-12T02:15:31Z end rc=0

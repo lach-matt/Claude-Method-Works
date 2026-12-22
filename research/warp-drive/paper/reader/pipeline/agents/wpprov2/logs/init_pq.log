@@ -1,0 +1,5 @@
+start 2026-12-12T22:59:33Z avail 11107MB: python3 eng/wpd.py init pilot/pq --mode prod --case-dir /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/ref/tB2 --cfg /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpd/ref/tB2.cfg --layout 1A --elements 2,1 --chunk 2 --batch 2 --maxlev 0 --no-gphi
+case directory bound to the configuration: 6 files carry parameter digest 1d280788290fb734
+init /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpprov2/pilot/pq: mode prod, background prod:7e3031563bce9558462c30329dfc332f3e24cb2069d0ca8a9807a4ffc3f0884f, level 0: 720 cells kept of 720, 360 chunks
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.0 wall 1.0 maxrss_MB 60
+end 2026-12-12T22:59:34Z rc 0

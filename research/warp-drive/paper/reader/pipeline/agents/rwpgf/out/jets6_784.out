@@ -1,0 +1,13 @@
+[job] start 2026-12-12T17:53:22Z avail 12936 MB: python3 -I /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpgf/scripts/jets6.py 784 6
+cell 784 element [1, 2] box [[-0.9999668598175049, -0.6210607886314392], [0.6999492645263672, 0.8999180793762207], [-1.0, -0.875]] N 6
+[orig] 71.2 CPU-s; largest radius per field {'R': '5.98e+09', 'W': '2.07e+12', 'm': '6.1e+12', 'n': '2.46e+12', 's': '3.2e+11'}
+      value hulls {'R': '[-23.399, 44.811]', 'W': '[-22.2836, 21.5951]', 'm': '[-22.9315, 22.931]', 'n': '[-116.489, 116.489]', 's': '[-39.8974, 39.8955]'}
+[fix] 38.8 CPU-s; largest radius per field {'R': '0.00037', 'W': '0.00031', 'm': '0.000476', 'n': '0.000532', 's': '3.15e-05'}
+      value hulls {'R': '[9.68233, 11.7297]', 'W': '[-0.34568, -0.34285]', 'm': '[-0.000599309, 0.000126704]', 'n': '[-0.000515119, 0.00018584]', 's': '[-0.00139294, -0.000488078]'}
+  field R: centres bit for bit True; every radius fix <= orig True; strictly smaller 84 of 84; max radius 5.98e+09 -> 0.00037
+  field W: centres bit for bit True; every radius fix <= orig True; strictly smaller 84 of 84; max radius 2.07e+12 -> 0.00031
+  field m: centres bit for bit True; every radius fix <= orig True; strictly smaller 84 of 84; max radius 6.1e+12 -> 0.000476
+  field n: centres bit for bit True; every radius fix <= orig True; strictly smaller 84 of 84; max radius 2.46e+12 -> 0.000532
+  field s: centres bit for bit True; every radius fix <= orig True; strictly smaller 84 of 84; max radius 3.2e+11 -> 3.15e-05
+
+[job] end 2026-12-12T17:55:13Z rc 0 cpu 110.2 s wall 111 s VmHWM(maxrss) 454 MB

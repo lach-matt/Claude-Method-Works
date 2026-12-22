@@ -1,0 +1,7 @@
+([[cor:tl5-cip-staged]]), and a continuation lemma reduces existence on a given region beyond the seed to an a priori
+estimate and a closing condition ([[lem:tl5-continuation]]). For explicit backgrounds, defined by an exactly specified
+rule in [[app:approximant]], the hypotheses of the last existence theorem of the chapter at level four hold
+([[thm:tl5-hfaleph4]]). So at either seed a smooth vacuum metric that induces the data on the two cones u = −10 and
+v = 1/2 exists on the tilted domain of the region {−10 ≤ u ≤ −11/10, 1/2 ≤ v ≤ 7/2}, in the wave gauge relative to such
+a background ([[thm:tl5-beyond]]); [[rem:tl5-beyond]] says what is not claimed beyond the strip. Numerical observations,
+which no proof uses, are kept as remarks.

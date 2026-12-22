@@ -1,0 +1,29 @@
+04:12:05 started 1 6 -2.0 q_dDK 1e-05 _ZC (SH_ROT=1 SH_CSTAR=0.375) levelJ 54f24f8c runJ sb+nw0.5
+04:15:19 end 1 6 -2.0 q_dDK_ZC rc 1
+04:15:19 started 2 6 -2.0 q_dDK 3e-05 _ZC (SH_ROT=1 SH_CSTAR=0.375) levelJ 54f24f8c runJ sb+nw0.5
+04:20:11 end 2 6 -2.0 q_dDK_ZC rc 1
+04:20:11 started 1 6 -1.1 q_dDK 1e-06 _ZC (SH_ROT=1 SH_CSTAR=0.375) levelJ 54f24f8c runJ sb+nw0.5
+04:22:50 end 1 6 -1.1 q_dDK_ZC rc 143
+04:23:04 started 1 6 -2.0 q_dDK 1e-05 _ZC (SH_ROT=1 SH_CSTAR=0.375) levelJ 54f24f8c runJ sb+nw0.5
+04:35:46 end 1 6 -2.0 q_dDK_ZC rc 0
+04:35:46 started 2 6 -2.0 q_dDK 3e-05 _ZC (SH_ROT=1 SH_CSTAR=0.375) levelJ 54f24f8c runJ sb+nw0.5
+04:52:00 end 2 6 -2.0 q_dDK_ZC rc 0
+04:52:00 started 1 6 -1.1 q_dDK 1e-06 _ZC (SH_ROT=1 SH_CSTAR=0.375) levelJ f8fc0999 runJ sb+nw0.5
+05:12:54 end 1 6 -1.1 q_dDK_ZC rc 0
+05:12:54 started 2 6 -1.1 q_dDK 3e-06 _ZC (SH_ROT=1 SH_CSTAR=0.375) levelJ f8fc0999 runJ sb+nw0.5
+05:37:27 end 2 6 -1.1 q_dDK_ZC rc 0
+05:37:27 chainR done
+05:37:32 started 1 4 -2.0 q_dDK 1e-05 _ZSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375) levelJ f8fc0999 runJ sb+nw0.5
+05:45:55 end 1 4 -2.0 q_dDK_ZSY rc 0
+05:45:55 started 2 4 -2.0 q_dDK 3e-05 _ZSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375) levelJ f8fc0999 runJ sb+nw0.5
+05:56:14 end 2 4 -2.0 q_dDK_ZSY rc 0
+05:56:14 started 1 4 -1.1 q_dDK 1e-06 _ZSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375) levelJ f8fc0999 runJ sb+nw0.5
+06:19:22 end 1 4 -1.1 q_dDK_ZSY rc 0
+06:19:22 started 2 4 -1.1 q_dDK 3e-06 _ZSY (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_YCON=1 SH_CSTAR=0.375) levelJ f8fc0999 runJ sb+nw0.5
+06:41:32 end 2 4 -1.1 q_dDK_ZSY rc 0
+06:41:32 chainR done
+06:41:50 started 1 4 -2.0 q_dDK 1e-05 _ZSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375) levelJ f8fc0999 runJ sb+nw0.5
+06:53:51 end 1 4 -2.0 q_dDK_ZSC rc 0
+06:53:51 started 2 4 -2.0 q_dDK 3e-05 _ZSC (SH_ROT=1 SH_SM=1 SH_SMR=1 SH_YCOL=1 SH_CSTAR=0.375) levelJ f8fc0999 runJ sb+nw0.5
+07:05:50 end 2 4 -2.0 q_dDK_ZSC rc 0
+07:05:50 chainR done

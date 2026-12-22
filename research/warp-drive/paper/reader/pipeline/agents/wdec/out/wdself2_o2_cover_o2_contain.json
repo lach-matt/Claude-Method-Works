@@ -1,0 +1,43 @@
+{
+ "o2_cover": {
+  "synthetic": {
+   "zp": [
+    2.0,
+    1.0,
+    Infinity,
+    Infinity
+   ],
+   "rsharp": [
+    4.0,
+    3.0,
+    Infinity,
+    Infinity
+   ]
+  },
+  "self_exact": true,
+  "equals_contain_on_sources": true,
+  "halves_take_parent": true,
+  "widened_control_inf": true,
+  "ok": true,
+  "cpu_s": 5.341624435
+ },
+ "o2_contain": {
+  "values": {
+   "zp": [
+    1.0,
+    2.0,
+    Infinity,
+    1.0
+   ],
+   "rsharp": [
+    3.0,
+    4.0,
+    Infinity,
+    3.0
+   ]
+  },
+  "ok": true,
+  "cpu_s": 0.00017553900000066847
+ },
+ "all_ok": true
+}

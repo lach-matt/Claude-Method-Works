@@ -1,0 +1,92 @@
+[
+ {
+  "id": "RR17-M1",
+  "file": "32-s13-gauge-potential.md",
+  "old": "a compact neighbourhood 𝒦 of 𝗉_0 with e_Υ ≥ 0, satisfies (H1)–(H5) with ϑ_ℋ = 1 ([[lem:iii-d-5-1]]), (G) for every α\nwith α + 2 ∈ (0, 2) ([[lem:iii-d-4-1]]: (0, 2) lies in the gap (0, ι^Υ_(s1,2)), which is (0, 2) when",
+  "new": "a compact neighbourhood 𝒦 of 𝗉_0 with e_Υ ≥ 0, satisfies (H1)–(H5) with ϑ_ℋ < 2, and ϑ_ℋ = 1 at b_0\n([[lem:iii-d-5-1]]), (G) for every α with α + 2 ∈ (0, 2) ([[lem:iii-d-4-1]]: (0, 2) lies in the gap\n(0, ι^Υ_(s1,2)), which is (0, 2) when"
+ },
+ {
+  "id": "RR17-M1",
+  "file": "32-s13-gauge-potential.md",
+  "old": "𝒳_σ → 𝒴_σ when σ ≠ 0, and when σ = 0 as a map 𝒳_0 → 𝒴_0 for every s > 3/2 and every α with\nα + 2 ∈ (0, ι^Υ_(s1,2)). In particular (□^Υ_b)^(0) has trivial kernel on 𝒜^ϵ(X̄; E) for every ϵ > 0.",
+  "new": "𝒳_σ → 𝒴_σ when σ ≠ 0, and when σ = 0 as a map 𝒳_0 → 𝒴_0 for every s > ½ + ϑ_ℋ, ϑ_ℋ the threshold quantity\nof (□^Υ_b)^(·) (1 at b_0, [[lem:iii-d-5-1]]), and every α with α + 2 ∈ (0, ι^Υ_(s1,2)). In particular\n(□^Υ_b)^(0) has trivial kernel on 𝒜^ϵ(X̄; E) for every ϵ > 0."
+ },
+ {
+  "id": "RR17-M1",
+  "file": "32-s13-gauge-potential.md",
+  "old": "hence for all s > 3/2 and all α",
+  "new": "hence for all s > ½ + ϑ_ℋ and all α"
+ },
+ {
+  "id": "RR17-M1",
+  "file": "32-s13-gauge-potential.md",
+  "old": "(1) For s > 3/2 and α ∈ (0, ι^Υ_(s1,2)),",
+  "new": "(1) For s > ½ + ϑ_ℋ (as in [[prop:iii-d1-4-1]]) and α ∈ (0, ι^Υ_(s1,2)),"
+ },
+ {
+  "id": "RR17-M1",
+  "file": "32-s13-gauge-potential.md",
+  "old": "The threshold is 3/2 for every γ_(Υ,H) ([[lem:iii-d-5-1]]).",
+  "new": "At b_0 the threshold is 3/2 for every γ_(Υ,H) ([[lem:iii-d-5-1]])."
+ },
+ {
+  "id": "RR17-M1",
+  "file": "32-s13-gauge-potential.md",
+  "old": "for every s > 3/2 and every weight in the gap",
+  "new": "for every s > ½ + ϑ_ℋ and every weight in the gap"
+ },
+ {
+  "id": "RR17-m1",
+  "file": "32-s13-gauge-potential.md",
+  "old": "H̄_b^(∞,α″) for every α″ < 2 ([[lem:iii-d1-5-1]]), so that (δ*_(g_b))^(0) of it is O(ρ^(α″+1)), α″ ∈ (1, 2). So, in",
+  "new": "H̄_b^(∞,α−1) ([[lem:iii-d1-5-1]]; α − 1 ∈ (1, 2) lies in the gap), so that (δ*_(g_b))^(0) of it is O(ρ^α).\nSo, in"
+ },
+ {
+  "id": "RR17-n1",
+  "file": "32-s13-gauge-potential.md",
+  "old": "[[lem:iii-a-1-4]] is stated for scalar operators; its proof uses A only through the\nmeromorphy of N(A, ι)⁻¹ with bounds on vertical strips, which hold for the matrix-valued indicial family\n[[eq:i-c-1-3]] by [[lem:i-c-2-4]]; so it applies verbatim on E. The same holds for [[lem:iii-a-1-5]]. ∎",
+  "new": "[[lem:iii-a-1-4]] is stated for ℂ^(N_E)-valued b-operators\n([[sec:iii-a-1-1]]), and A is elliptic in that sense, its principal symbol near ∂X being a scalar one times the\nidentity; so it applies on E, and so does [[lem:iii-a-1-5]]. ∎"
+ },
+ {
+  "id": "RR17-n1",
+  "file": "32-s13-gauge-potential.md",
+  "old": "[[lem:iii-a-1-5]] (formal solutions; on the\nbundle, by the argument given for [[lem:iii-a-1-4]] in the proof of [[lem:iii-d1-5-1]]) with β = 3 gives u_1 ∈ 𝒜^(ℰ_1)",
+  "new": "[[lem:iii-a-1-5]] (formal solutions, for\nℂ^(N_E)-valued b-operators, [[sec:iii-a-1-1]]) with β = 3 gives u_1 ∈ 𝒜^(ℰ_1)"
+ },
+ {
+  "id": "RR17-n2",
+  "file": "32-s13-gauge-potential.md",
+  "old": "rotations, where Kerr has three.",
+  "new": "rotations, where Schwarzschild has three."
+ },
+ {
+  "id": "RR17-n3",
+  "file": "32-s13-gauge-potential.md",
+  "old": "g − ḡ = m_0ρ²dt² + m_0ρ²(1 − m_0ρ²)⁻¹dr² for ḡ := −dt² + dr² + r²g_𝕊",
+  "new": "g − η = m_0ρ²dt² + m_0ρ²(1 − m_0ρ²)⁻¹dr² for η := −dt² + dr² + r²g_𝕊"
+ },
+ {
+  "id": "RR17-n3",
+  "file": "32-s13-gauge-potential.md",
+  "old": "and g − ḡ = (1 − f)dt² + (f⁻¹ − 1)dr². ∎",
+  "new": "and g − η = (1 − f)dt² + (f⁻¹ − 1)dr². ∎"
+ },
+ {
+  "id": "RR17-r2-1",
+  "file": "46-s27-nonlinear.md",
+  "old": "Im σ ≥ 0, (□^Υ_b)^(σ) is invertible, as a map 𝒳_σ → 𝒴_σ when σ ≠ 0, and as a map 𝒳_0 → 𝒴_0 for every s > 3/2 and every\nα with α + 2 ∈ (0, ι^Υ_(s1,2)) when σ = 0 (the spaces of [[sec:iii-d1-1]]); this is the conclusion of",
+  "new": "Im σ ≥ 0, (□^Υ_b)^(σ) is invertible, as a map 𝒳_σ → 𝒴_σ when σ ≠ 0, and as a map 𝒳_0 → 𝒴_0 for every s > ½ + ϑ_ℋ,\nϑ_ℋ the horizon threshold of (□^Υ_b)^(·), and every α with α + 2 ∈ (0, ι^Υ_(s1,2)) when σ = 0 (the spaces of\n[[sec:iii-d1-1]]); this is the conclusion of"
+ },
+ {
+  "id": "RR17-r2-2",
+  "file": "32-s13-gauge-potential.md",
+  "old": "dimension 4 + 1 it is the same at γ_(Υ,H) = 0, and for this c_(Υ,H) it is exactly 3/2",
+  "new": "dimension 4 + 1, at b_0, it is the same at γ_(Υ,H) = 0, and for this c_(Υ,H) it is exactly 3/2"
+ },
+ {
+  "id": "RR17-r2-3",
+  "file": "32-s13-gauge-potential.md",
+  "old": "ω̆′_(b_S) ∈ ρ⁵C^∞ are all O(ρ^(2+ϵ)) for some ϵ > 0, and h̆¹_b and h̆¹_(b_S) have the\nsame ρ² term.",
+  "new": "ω̆′_(b_S) ∈ 𝒜^((5,0)∪(5+ℰ_ind)) are all O(ρ^(2+ϵ)) for some ϵ > 0, and h̆¹_b and\nh̆¹_(b_S) have the same ρ² term."
+ }
+]

@@ -1,0 +1,9 @@
+2026-12-12T03:58:28Z start (12748 MB available): python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpz/run/vm.py l0.py
+1 u*=-2.00 L0 final3 6.7157255130 | seed 6.7157255130 (diff 0.0e+00) | approx 6.715678 | approx, remark only 6.715679
+1 u*=-1.10 L0 final3 12.6711752573 | seed 12.6711752573 (diff 0.0e+00) | approx 12.638890 | approx, remark only 12.639025
+seed 1: 24.4 CPU-s
+2 u*=-2.00 L0 final3 6.0192533459 | seed 6.0192533459 (diff 0.0e+00) | approx 6.019379 | approx, remark only 6.019379
+2 u*=-1.10 L0 final3 10.9816978395 | seed 10.9816978395 (diff 0.0e+00) | approx 10.976410 | approx, remark only 10.976409
+seed 2: 24.9 CPU-s
+[vm] VmHWM 811832 kB, CPU 49.8 s
+2026-12-12T03:59:48Z end rc=0

@@ -1,0 +1,34 @@
+element files: 120  mismatched: 0  layout rows: 120
+  the observed configurations table                    ok
+  the tower                                            ok
+  COORDINATES-2.13 (csv)                               ok
+  the record's ground configurations (118 elements)    ok
+  LOWDIN-WALK.tsv                                      ok (the walk table the index was built from)
+  data/papers.js                                       ok (download, md5 as the index records it)
+  data/papers/languages/THE-HIERARCHY-LAW.pdf          ok (download, md5 as the index records it)
+  data/papers/closure-law/01-closure-law.pdf           ok (download, md5 as the index records it)
+  data/papers/lattice/02-lambda.pdf                    ok (download, md5 as the index records it)
+  data/papers/bracket/03-bracket.pdf                   ok (download, md5 as the index records it)
+  data/papers/polarisation-ratio/04-seaton.pdf         ok (download, md5 as the index records it)
+  data/papers/tower/05-tower.pdf                       ok (download, md5 as the index records it)
+  data/papers/order-recovery/06-order-recovery.pdf     ok (download, md5 as the index records it)
+  data/papers/parent-term-wall/07-wall-janet.pdf       ok (download, md5 as the index records it)
+  data/papers/chemical-index/08-chemical-index.pdf     ok (download, md5 as the index records it)
+  data/papers/occupation-law/09-occupation-hull.pdf    ok (download, md5 as the index records it)
+  data/papers/closure-beyond/10-beyond-the-atom.pdf    ok (download, md5 as the index records it)
+  data/papers/everything-is-relative/EVERYTHING-IS-RELATIVE.pdf ok (download, md5 as the index records it)
+  data/papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf ok (download, md5 as the index records it)
+  data/papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf ok (download, md5 as the index records it)
+  data/particles.js                                    ok (download, md5 as the index records it)
+  data/nuclides.js                                     ok (download, md5 as the index records it)
+  data/LOWDIN-WALK.tsv                                 ok (download, md5 as the index records it)
+  data/lowdin/CHECK.tsv                                ok (download, md5 as the index records it)
+  data/lowdin/LAMBDA-CHAIN.jsonl                       ok (download, md5 as the index records it)
+  data/lowdin/LAMBDA-CINF-CHAIN.jsonl                  ok (download, md5 as the index records it)
+  data/lowdin/LAMBDA-CINF-SEALED.jsonl                 ok (download, md5 as the index records it)
+  data/lowdin/LAMBDA-CINF2.jsonl                       ok (download, md5 as the index records it)
+  data/lowdin/RUNS.tsv                                 ok (download, md5 as the index records it)
+  data/lowdin/SCORE.tsv                                ok (download, md5 as the index records it)
+  figures/FIG6relativisticvsnonrelativistic.png        ok (extracted/LEDGER.tsv md5)
+plain pages: 20 files (a page for each of 17 papers, the list, the sitemap, the robots file)  wrong: 0
+VERIFY OK

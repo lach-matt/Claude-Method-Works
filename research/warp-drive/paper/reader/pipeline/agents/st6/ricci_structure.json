@@ -1,0 +1,39 @@
+{
+ "uu": {
+  "duv R": "-R(u, v, x)*b(u, v, x)**2*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(4*x**2 - 4)",
+  "duu R": "-3/R(u, v, x)",
+  "duv P": "R(u, v, x)**2*b(u, v, x)**2*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(4*(x**2 - 1))",
+  "duv Q": "R(u, v, x)**2*b(u, v, x)**2*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(4*(x**2 - 1))",
+  "duv b": "-R(u, v, x)**2*b(u, v, x)*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(8*x**2 - 8)"
+ },
+ "uv": {
+  "duv R": "-3/R(u, v, x)",
+  "duv W": "-2",
+  "dvv b": "R(u, v, x)**2*b(u, v, x)*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(16*(x**2 - 1))"
+ },
+ "vv": {
+  "dvv R": "-3/R(u, v, x)"
+ },
+ "ux": {
+  "duv R": "R(u, v, x)*b(u, v, x)*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(4*(x**2 - 1))",
+  "duv P": "-R(u, v, x)**2*b(u, v, x)*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(4*x**2 - 4)",
+  "duv Q": "-R(u, v, x)**2*b(u, v, x)*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(4*x**2 - 4)",
+  "duv b": "R(u, v, x)**2*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(16*(x**2 - 1))"
+ },
+ "vx": {
+  "dvv b": "-R(u, v, x)**2*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(16*x**2 - 16)"
+ },
+ "xx": {
+  "duv R": "-R(u, v, x)*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(4*x**2 - 4)",
+  "duv P": "R(u, v, x)**2*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(4*(x**2 - 1))",
+  "duv Q": "R(u, v, x)**2*exp(-2*P(u, v, x) - 2*Q(u, v, x) - 2*W(u, v, x))/(4*(x**2 - 1))"
+ },
+ "11": {
+  "duv R": "(x + 1)*R(u, v, x)*exp(2*P(u, v, x) - 2*W(u, v, x))/2",
+  "duv P": "(x + 1)*R(u, v, x)**2*exp(2*P(u, v, x) - 2*W(u, v, x))/2"
+ },
+ "22": {
+  "duv R": "(1 - x)*R(u, v, x)*exp(2*Q(u, v, x) - 2*W(u, v, x))/2",
+  "duv Q": "(1 - x)*R(u, v, x)**2*exp(2*Q(u, v, x) - 2*W(u, v, x))/2"
+ }
+}

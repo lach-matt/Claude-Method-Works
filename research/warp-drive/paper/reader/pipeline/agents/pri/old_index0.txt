@@ -1,0 +1,33 @@
+*Index 0.* (□^C)^(σ) commutes with the rotations of 𝕊³, and with the dilations up to the factor of (a). Decompose
+sections of 𝒯*_X by harmonics on 𝕊³ ([[ch:s11]]): scalar type of degree l ≥ 0 (three components for l ≥ 1, the dt, dr
+and gradient parts; two for l = 0), and vector type of degree l ≥ 1 (one component, the co-closed 1-forms on 𝕊³). The
+projections onto a type and degree are bounded on the spaces with rotation-invariant orders (the proof of
+[[prop:i-c-5-3]]), and (□^C)^(σ) commutes with them. So [[eq:iv6-1-1]] is the direct sum of its restrictions to the
+sectors. Each restriction is Fredholm, and only finitely many have nonzero kernel or cokernel, as the kernel and the
+cokernel of the sum are finite-dimensional. Fix a sector and write I
+for its index on [[eq:iv6-1-1]], with ℓ a variable order > −½ at R_in and < −½ at R_out. Take for ℓ the order of
+[[ch:s03]] for the free operator at this σ = e^(iθ): that of [[lem:i-a-7-1]] with θ_in = 0 and S̄ = 0 for θ ∈ {0, π},
+or r_mid for θ ∈ (0, π). It is invariant under the rotations of 𝕊³, > −½ at R_in and < −½ at R_out, so it is admissible
+for every h⁻¹ ≥ 0; as the index does not depend on the admissible orders, I is the index of the sector for all of them.
+
+(i) *Lowering β.* In the sector, (□^C)^(0) has finitely many indicial roots at r = 0, continuous in
+h⁻¹ ∈ [0, h_f⁻¹], h_f ∈ (0, 10⁻⁶] the value at hand ([[eq:iv6-0-2]]: they are the roots of the sector's indicial
+polynomial, whose coefficients are polynomial in h⁻¹ with leading coefficient free of it). Fix β₁ below all of them for
+all such h⁻¹. Moving the weight from β to β₁ raises the index by the number of roots, with multiplicity, whose real
+part lies in [β₁ − 2, β − 2). This is Melrose's relative index theorem [Mel93, Theorem 6.5], a theorem on b-operators
+in every dimension ([Hin26a, p. 91]). These are the roots −ι with Re ι ≥ 2: two in the scalar sector l = 0, three in
+each scalar sector l ≥ 1, one in each vector sector ([[lem:iv4-1-3]] (a)). The index becomes I + j, with j = 2, 3, 1.
+
+(ii) *Removing the damping.* Deform h⁻¹ to 0 at the weight β₁. The family is continuous in operator norm between the
+fixed spaces, as the h⁻¹-terms (2iσρh⁻¹S̄, and the first-order part h⁻¹ρ²Q̃ of (□^C)^(0) from L_h) map H^(s,(ℓ,β₁))
+boundedly to H^(s−2,(ℓ+1,β₁−2)). It stays Fredholm, by the estimates above, whose thresholds hold for every h⁻¹ ≥ 0
+with this ℓ and whose weight β₁ stays root-free. So the index I + j is kept at h⁻¹ = 0. There the operator is
+2δ_ηG_ηδ*_η = □_η on 1-forms (Ric(η) = 0, [[lem:s14-box-c]]), acting componentwise in the frame dt, dx^i.
+
+(iii) *Raising β for the free operator.* Its roots at r = 0 are those of [[lem:s14-tf-inputs]] (v), and the window
+between the groups contains (−2, 0). Raising β₁ to β₂ with β₂ − 2 ∈ (−2, 0) crosses 2, 3 or 1 roots and lowers the
+index by as many, to I. On these spaces (□_η)^(σ) is invertible: it is N_tf of the free operator, which is
+tf-admissible with every weight in (0, 2) ([[prop:i-c-5-3]], whose data are those of □_η componentwise). By
+[[cor:i-c-5-2]] (a) it is invertible on the spaces of [[sec:i-c-4]] with q ∈ (0, 2), the free gap being (0, 2), and
+these are the spaces here with β = q and ℓ the order fixed above ([[sec:iv6-4]]); take β₂ := q. So I = 0 in every
+sector, and the index of [[eq:iv6-1-1]] is 0. ∎

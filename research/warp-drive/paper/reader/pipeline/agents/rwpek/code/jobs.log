@@ -1,0 +1,12 @@
+12-11 19:49:41 chk rc 0 cpu_s 0.6 wall 3 VmHWM_MB 87 maxrss_children_MB 100
+12-11 19:54:26 r2own1A rc 0 cpu_s 84.6 wall 267 VmHWM_MB 130 maxrss_children_MB 129
+12-11 20:02:29 r2own1S rc 0 cpu_s 153.8 wall 461 VmHWM_MB 171 maxrss_children_MB 171
+12-11 20:05:32 an7v0c2S rc 0 cpu_s 38.0 wall 127 VmHWM_MB 442 maxrss_children_MB 442
+12-11 20:06:51 an7v0cfix rc 0 cpu_s 21.0 wall 64 VmHWM_MB 432 maxrss_children_MB 432
+12-11 20:13:12 wabs1S rc 0 cpu_s 115.6 wall 375 VmHWM_MB 196 maxrss_children_MB 196
+12-11 20:15:57 refine1A rc 0 cpu_s 36.7 wall 125 VmHWM_MB 144 maxrss_children_MB 144
+12-11 20:16:13 tquick rc 0 cpu_s 2.5 wall 6 VmHWM_MB 236 maxrss_children_MB 238
+12-11 20:16:38 twpd rc 0 cpu_s 5.7 wall 19 VmHWM_MB 238 maxrss_children_MB 238
+12-11 20:21:09 tkelley rc 0 cpu_s 86.5 wall 263 VmHWM_MB 262 maxrss_children_MB 262
+12-11 20:27:05 evV0_1A rc 0 cpu_s 110.0 wall 344 VmHWM_MB 2 maxrss_children_MB 1055
+12-11 20:37:58 cand1A rc 0 cpu_s 198.8 wall 638 VmHWM_MB 1056 maxrss_children_MB 1055

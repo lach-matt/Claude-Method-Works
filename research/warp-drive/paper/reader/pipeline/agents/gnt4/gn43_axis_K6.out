@@ -1,0 +1,24 @@
+  axis 2, conical1=True: d_v Om1: negative powers []; wrong-parity powers []
+  axis 2, conical1=True: d_v gam1: negative powers []; wrong-parity powers []
+  axis 2, conical1=True: d_v b1: negative powers []; wrong-parity powers []
+  axis 2, conical1=True: d_v a1: negative powers []; wrong-parity powers []
+  axis 2, conical1=True: d_v s1: negative powers []; wrong-parity powers []
+  axis 2: d_v(gam1 - 2 s1 gam0) at x=0 = 0
+  axis 1, conical1=True: d_v Om1: negative powers []; wrong-parity powers []
+  axis 1, conical1=True: d_v gam1: negative powers []; wrong-parity powers []
+  axis 1, conical1=True: d_v b1: negative powers []; wrong-parity powers []
+  axis 1, conical1=True: d_v a1: negative powers []; wrong-parity powers []
+  axis 1, conical1=True: d_v s1: negative powers []; wrong-parity powers []
+  axis 1: d_v(gam1 - 2 a1 gam0) at x=0 = 0
+  axis 2, conical1=False: d_v Om1: negative powers []; wrong-parity powers []
+  axis 2, conical1=False: d_v gam1: negative powers []; wrong-parity powers []
+  axis 2, conical1=False: d_v b1: negative powers [-1]; wrong-parity powers []
+      x^-1: 2*(gam1_0(v) - 2*s1_0(v)*exp(2*s0_0(v)))*Om0_0(v)**2*exp(-4*s0_0(v))
+  axis 2, conical1=False: d_v a1: negative powers []; wrong-parity powers []
+  axis 2, conical1=False: d_v s1: negative powers []; wrong-parity powers []
+  axis 1, conical1=False: d_v Om1: negative powers []; wrong-parity powers []
+  axis 1, conical1=False: d_v gam1: negative powers []; wrong-parity powers []
+  axis 1, conical1=False: d_v b1: negative powers [-1]; wrong-parity powers []
+      x^-1: 2*(2*a1_0(v)*exp(2*a0_0(v)) - gam1_0(v))*Om0_0(v)**2*exp(-4*a0_0(v))
+  axis 1, conical1=False: d_v a1: negative powers []; wrong-parity powers []
+  axis 1, conical1=False: d_v s1: negative powers []; wrong-parity powers []

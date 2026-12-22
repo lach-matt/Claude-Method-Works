@@ -1,0 +1,145 @@
+{
+ "ident": {
+  "qcells": 1995,
+  "SEL1F_equals_SEL1": true,
+  "TOP7_equals_FT7L2": true,
+  "terms2_equal": {
+   "C1GL2": true,
+   "C1G_Pi1L2": true,
+   "C1L2": true,
+   "CP0_Pi1": true,
+   "CP0_txt": true,
+   "CSf3": true,
+   "CSh3": true,
+   "CSh3_g1": true,
+   "entry_Pi1L2": true,
+   "entry_txtPi1L2": true,
+   "krec_Pi1L2": true
+  },
+  "control_JF2_cells_changed": 6,
+  "control_JF2_never_above": true,
+  "ok": true,
+  "cpu_s": 29.0,
+  "VmHWM_MB": 514.76171875
+ },
+ "fam1": {
+  "qcells": 60,
+  "pieces": 159304,
+  "table_below_direct": 0,
+  "deep_sets_value": 22927,
+  "terms2_below_direct": 0,
+  "L_brackets_ge_L0": true,
+  "L4_bracket_rise_median": 0.025232263937647215,
+  "control_deep_at_bi": 22927,
+  "control_decay_at_t2lo": 117554,
+  "control_no_deep": 22927,
+  "control_terms2_overdecay": 8,
+  "L_shares": {
+   "0": 0.2607879638671875,
+   "1": 0.5675430297851562,
+   "4": 0.156402587890625,
+   "16": 0.01526641845703125
+  },
+  "ok": true,
+  "cpu_s": 33.5,
+  "VmHWM_MB": 514.76171875
+ },
+ "zeta1": {
+  "cells": 300,
+  "points": 1800,
+  "u1_violations": 0,
+  "u1inv_violations": 0,
+  "control_swapped_u1": 1682,
+  "control_swapped_u1inv": 1759,
+  "zeta_q_range": [
+   0.49129175383396967,
+   0.8651883967381616
+  ],
+  "ok": true,
+  "cpu_s": 21.8,
+  "VmHWM_MB": 555.703125
+ },
+ "covq": {
+  "cells": 10,
+  "points": 40,
+  "krec_violations": 0,
+  "entry_violations": 0,
+  "krec_formula_wired": true,
+  "o2_below_table_frac": {
+   "z1u": 1.0,
+   "z2u": 1.0,
+   "rsharp": 1.0
+  },
+  "control_zero_z_violations": 12,
+  "ok": true,
+  "cpu_s": 21.8,
+  "VmHWM_MB": 555.703125
+ },
+ "leaf": {
+  "s1": true,
+  "xpsi": true,
+  "xpsiq": true,
+  "b7_by_hand_equal": true,
+  "control_wpf_b7_differs": 24921,
+  "b7_rc7cr_le_wpf": true,
+  "krec_at_leaf_s1_equal": true,
+  "control_wpf_s1_cells_differ": 711,
+  "ok": true,
+  "cpu_s": 19.4,
+  "VmHWM_MB": 559.95703125
+ },
+ "leafown": {
+  "stub_R22_is_list_max": true,
+  "stub_R22Q_is_list_max": true,
+  "wpf_own": {
+   "s1": true,
+   "xpsi": true,
+   "xpsiq": true,
+   "b7_by_hand_equal": true,
+   "control_list_xpsi_b7_differs": 24921,
+   "b7_own_le_list_same_s1": true,
+   "b7_own_le_wpf": true,
+   "entry_factor_own": true,
+   "control_list_factor_cells": 660,
+   "ok": true
+  },
+  "wpe_own": {
+   "s1": true,
+   "xpsi": true,
+   "xpsiq": true,
+   "b7_by_hand_equal": true,
+   "control_list_xpsi_b7_differs": 24921,
+   "b7_own_le_list_same_s1": true,
+   "entry_factor_own": true,
+   "control_list_factor_cells": 660,
+   "ok": true
+  },
+  "rc7cr_own": {
+   "s1": true,
+   "xpsi": true,
+   "xpsiq": true,
+   "b7_by_hand_equal": true,
+   "control_list_xpsi_b7_differs": 24921,
+   "b7_own_le_list_same_s1": true,
+   "entry_factor_own": true,
+   "control_list_factor_cells": 661,
+   "leaf_is_record_row": true,
+   "ok": true
+  },
+  "rw1_own": {
+   "s1": true,
+   "xpsi": true,
+   "xpsiq": true,
+   "b7_by_hand_equal": true,
+   "control_list_xpsi_b7_differs": 24921,
+   "b7_own_le_list_same_s1": true,
+   "entry_factor_own": true,
+   "control_list_factor_cells": 662,
+   "leaf_is_record_row": true,
+   "ok": true
+  },
+  "ok": true,
+  "cpu_s": 76.3,
+  "VmHWM_MB": 565.0
+ }
+}

@@ -1,0 +1,20 @@
+| site | ratio, 𝒢^Φ max ; 𝒢^Φ_(k) at k3 | `r4` | `min` |
+|---|---|---|---|
+| u2 | vc / thin | 1.080 ; 1.165 | 1.080 ; 1.163 |
+| u2 | t4 / thin | 1.496 ; 1.746 | 1.242 ; 1.617 |
+| u2 | vc / float | 1.136 ; 1.339 | 1.135 ; 1.337 |
+| u2 | t4 / float | 1.573 ; 2.007 | 1.306 ; 1.859 |
+| b2 | d00 / thin | 1.799 ; 2.830 | 1.660 ; 2.146 |
+| b2 | d00 / float | 1.449 ; 2.464 | 1.337 ; 1.868 |
+| b2 | t4 / thin | 16.843 ; 62.032 | 2.595 ; 4.207 |
+| b2 | t4 / float | 13.568 ; 54.002 | 2.090 ; 3.662 |
+| b2 | t4 / max(d00, d04), k1 / k2 / k3 | 1.811;2.440 / 3.415;5.996 / 6.784;16.407 | 1.025;1.108 / 1.069;1.204 / 1.118;1.415 |
+
+`min`/`r4` at k3: u2 vc 0.9996 ; 0.9978, t4 0.8301 ; 0.9261; b2 d00 0.9226 ; 0.7581, d04 0.9346 ; 0.7861, t4 0.1541 ;
+0.0678. Every figure is the report's (lines 79–80, 99–100, and the b2 rows of the t-cliff table, lines 135 and 138), to the
+printed digit, including the t-cliff ×6.8 → ×1.12. My batches of three and four cells agree with PHI-F's batches of 15
+to at most 2.2 × 10⁻¹⁶ relative per value; 5 of the 14 (cell, form) pairs are bitwise equal and the rest differ in the
+last one or two places, which is the batch-size effect of §3. The two forms cost the same today: 25.3 / 27.0 CPU-s for
+u2's three cells (`r4` / `min`) and 30.2 / 29.2 for b2's four. The b2 thin cell lies below the float (2.4097 against
+2.9914), which is no fault: the float is the sampled maximum over the whole d00 tile and the thin cell sits at its corner;
+every tile's bound exceeds the float.

@@ -1,0 +1,7 @@
+[ -4.0, -1.10] x [0.55, 1.6]: approx L0 6.30, L3(same) 7.88 | seed L0 3.41 | surcharge L0 +2.90, L3 +4.47
+[ -4.0, -1.10] x [0.50, 3.5]: approx L0 12.70, L3(same) 18.71 | seed L0 4.66 | surcharge L0 +8.04, L3 +14.05
+[-10.0, -1.10] x [0.50, 1.6]: approx L0 7.69, L3(same) 9.79 | seed L0 3.55 | surcharge L0 +4.14, L3 +6.24
+[-10.0, -1.10] x [0.50, 2.5]: approx L0 14.06, L3(same) 19.58 | seed L0 4.25 | surcharge L0 +9.82, L3 +15.34
+[-10.0, -1.10] x [0.50, 3.5]: approx L0 15.44, L3(same) 22.41 | seed L0 4.71 | surcharge L0 +10.73, L3 +17.70
+[-10.0, -2.00] x [0.50, 1.6]: approx L0 4.47, L3(same) 5.31 | seed L0 1.12 | surcharge L0 +3.35, L3 +4.19
+[-10.0, -2.00] x [0.50, 3.5]: approx L0 8.64, L3(same) 10.98 | seed L0 1.83 | surcharge L0 +6.82, L3 +9.16

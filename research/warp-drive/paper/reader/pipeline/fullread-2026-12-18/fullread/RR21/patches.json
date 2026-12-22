@@ -1,0 +1,26 @@
+[
+ {
+  "id": "RR21-n1",
+  "file": "/home/user/Claude-Method-Works/research/warp-drive/paper/reader/chapters/34-s15-linearised.md",
+  "old": "mass times the centre of mass, in the normalisations used.",
+  "new": "mass times the centre of mass, with L normalised as here; in the normalisation 2L of [Hin26] they are twice these."
+ },
+ {
+  "id": "RR21-n2",
+  "file": "/home/user/Claude-Method-Works/research/warp-drive/paper/reader/chapters/34-s15-linearised.md",
+  "old": "(at z = 0 the first and third pairs\nwould meet, which is why z > 0 is assumed). ",
+  "new": "(at z = 0, 2 − ι^Υ_(sl,l+2)\nwould meet −l and 1 + ι^Υ_(sl,l+1) would meet l + 2, which is why z > 0 is assumed).\n"
+ },
+ {
+  "id": "RR21-n3",
+  "file": "/home/user/Claude-Method-Works/research/warp-drive/paper/reader/chapters/34-s15-linearised.md",
+  "old": "2, the threshold s > 5/2 of [Hin26, footnote\n78], is its value without the damping (γ_C = 0). ",
+  "new": "2 is its value without the\ndamping (γ_C = 0), which gives the s > 5/2 of [Hin26, footnote 78], stated there for γ_(Υ,H) = 0.\n"
+ },
+ {
+  "id": "RR21-n3",
+  "file": "/home/user/Claude-Method-Works/research/warp-drive/paper/reader/chapters/34-s15-linearised.md",
+  "old": "(b) The threshold s > 5/2 of [Hin26, footnote 78] is that of the operator without constraint damping;\n[[lem:iii-f2-1-1]] gives the threshold with it. ",
+  "new": "(b) [Hin26, footnote 78] takes s > 5/2, stated there for γ_(Υ,H) = 0; here this is the threshold\nwithout constraint damping, and [[lem:iii-f2-1-1]] gives the lower threshold with it.\n"
+ }
+]

@@ -1,0 +1,89 @@
+{
+ "cells": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/out/in/wscan_c46_2_cells.npz",
+ "cells_md5": "a6706a6f962ac4f23b9d41543c07d417",
+ "meta": {},
+ "theta": 0.6875,
+ "mu": 1e-05,
+ "nu": 0.0003651741272548377,
+ "y0": 9999999999.999998,
+ "y1": 99999.99999999999,
+ "s1": 0.00011636501258745998,
+ "x_z": 0.2,
+ "fx": 1.0116993859736405,
+ "q1_sup": 9.196561257738974,
+ "R3_sup": 1615.1434612128487,
+ "k2z": 9.197631540248933,
+ "T_nu": 6.078222484422963,
+ "n_cells": 848,
+ "finite": 848,
+ "s_rho": 11393694318.602032,
+ "s_rho_log": 23.156325909366867,
+ "s_rho_at": {
+  "box": [
+   [
+    -0.14546900987625122,
+    -0.02339315414428711
+   ],
+   [
+    0.25,
+    0.5
+   ],
+   [
+    -0.25,
+    0.0
+   ]
+  ],
+  "C1rho": 46.63788941615202,
+  "k1": 8.00103610119081,
+  "Kr": 1.5760777792191674,
+  "Ksharp_Krec": 2.3849357093935035,
+  "CrL2": 0.0003734166378020245,
+  "I": 74284.25389985563
+ },
+ "lead_k1_term": 1.0,
+ "C1rho_max": 48.221883083160165,
+ "k1_range": [
+  2.873044672817717,
+  8.09919248064591
+ ],
+ "s_eta0": null,
+ "s_eta0_status": "NOT BUILT on the store: C_(0,0), C_(0,0)^h and C_(1,0)(nu) (87:4506, 4348, 7962-7972, 6243) have no producer; the evaluator stub value is below (FLOAT)",
+ "stub": {
+  "mu": 1e-05,
+  "nu": 0.0003651741272548377,
+  "theta": 0.6875,
+  "T_nu": 6.078222484422959,
+  "q2": 0.04080667603658461,
+  "q3": 0.04080667603658461,
+  "t_level": 0.31622776601683833,
+  "ts": 0.24803205580013213,
+  "t0s": 0.24803205580013213,
+  "fx": 1.0116993859736405,
+  "lrs": 23.52277402354433,
+  "les_lower": 21.00944334771929,
+  "s_rho": 4109140265.4788933,
+  "s_eta0_lower": 332832189.8688625,
+  "q1_sup": 9.196561257738974,
+  "R_sup": 11.732854937446088,
+  "x": 0.2,
+  "s1": 0.00011636501258745998,
+  "k2_eval_max": 9.203463758491425,
+  "dump": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf/ev/wpfdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz",
+  "dump_md5": "c0c6756356ce3bd638696b615cf251e4",
+  "record": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf/ev/levelV_s1_4_-2.0_vq_dDK_WPF.json",
+  "record_md5": "b077fec64a4241ec9a2e5446d1439fd3"
+ },
+ "s_rho_over_stub": 2.7727684095675844,
+ "labels": {
+  "s1": "FLOAT: the dump's k_s1",
+  "x^z": "FLOAT: the evaluator's design x (k_xl)",
+  "fx": "FLOAT: 1/(1 - x^psi_q), x_fx of /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpf/ev/wpfdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz (as F)",
+  "q1": "FLOAT: max over the dump nodes (w_q1); the store holds no q1 (87:4486)",
+  "R^3": "FLOAT: max over the dump nodes (w_R)^3; PORT-B keeps no upper end of R",
+  "k_sharp K_rec": "PROVED: ksharp.py (lf3.item4, u = 1, h = 2e-4) per cell, /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/out/ksharp_c46_2.npz; max with K_rec^r on 0 cells",
+  "zp, r_sharp": "the provider table sup_s1_S_o2.npz (supbb proved bounds), looked up here"
+ },
+ "label_s_rho": "FLOAT (letter-free part PROVED as PORT-B; k_sharp K_rec as labelled; q1, R^3, x^z, s1 and fx FLOAT)",
+ "text_md5": "102eaeba528380ac7603eeddbef2c08b",
+ "code_md5": "14317fd23b252d5dcac27b0d076adb57"
+}

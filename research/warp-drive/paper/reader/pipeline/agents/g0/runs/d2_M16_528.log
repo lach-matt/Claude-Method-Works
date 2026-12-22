@@ -1,0 +1,25 @@
+equations set up in 40 s
+  diag 50 49 3.510e-13 9 s
+  diag 100 99 6.069e-07 24 s
+  diag 150 149 2.369e-04 42 s
+  diag 200 199 1.130e-03 69 s
+  diag 250 249 1.956e-03 95 s
+  diag 300 299 5.596e-03 126 s
+  diag 350 349 9.881e-03 162 s
+  diag 400 399 1.622e-02 202 s
+  diag 450 449 2.455e-02 247 s
+  diag 500 499 3.477e-02 296 s
+  diag 550 528 4.803e-02 352 s
+  diag 600 505 6.287e-02 406 s
+  diag 650 455 7.564e-02 456 s
+  diag 700 405 8.560e-02 503 s
+  diag 750 355 9.288e-02 545 s
+  diag 800 305 9.789e-02 581 s
+  diag 850 255 1.111e-01 613 s
+  diag 900 205 1.286e-01 639 s
+  diag 950 155 1.345e-01 659 s
+  diag 1000 105 5.960e-02 673 s
+  diag 1050 55 5.432e-02 683 s
+  diag 1100 5 8.961e-02 687 s
+run done in 687 s; masked cells 0 of 305233
+written runs/d2_M16_528.npz

@@ -1,0 +1,66 @@
+**Lemma {#lem:loc-t5-constraints}** (The constraints.) Let 𝒦_A″ be the compact set defined in the proof, 𝒦_A′ ⊂ 𝒦_A″ ⊂
+𝒦_A^♯, and 𝒯_A the union of the integral curves of P_A in 𝒯 = F ∩ {τ ≤ s*} from 𝒦_A″. On 𝒯, g⁻¹(p_A, p_A) = 0, dp_A =
+0 and Θ_A = div_g P_A for the adapted families, and on 𝒯_A for every further family A, and D(g) = 0. There are smooth
+G-invariant functions u_in, u_out on 𝒰′ := (P ∩ 𝒰^♭) ∪ 𝒯 and u_A on a neighbourhood of 𝒯_A with p_in = −du_in, p_out =
+−du_out, p_A = −du_A, u_in = v and u_out = u on P ∩ 𝒰^♭ and u_A = û_A on N near 𝒦_A^♯; q_A vanishes on 𝒯 ∖ 𝒯_A; and (g,
+u_in, u_out, u_A, q_in, q_out, q_A) solves [[eq:class-system]] with N_f families on 𝒯, with Ric(g) = Σ_A q_A du_A ⊗ du_A,
+in the gauge D(g) = 0 relative to Ĝ, and with q_A ≥ 0 on Q1 for every family.
+
+*Proof.* *The sets.* Near each axis i at which A crosses an edge, let 𝒦_A″ consist of 𝒦_A′ and of the caps {ρ_i ≤
+2δ_2} of the A-sections {U_A = c} of that edge that meet 𝒦_A′ ∩ {ρ_i ≤ 2δ_2}. A point of the A-section through a point x
+of 𝒦_A′ lies within Cε of the background's section through it, which passes within Cε of x; so for ε small 𝒦_A″ lies,
+with a neighbourhood, in 𝒦_A^♯. 𝒦_A″ is cap-closed: with a point y with ρ_i(y) ≤ 2δ_2 it contains the cap {ρ_i ≤ 2δ_2}
+of the A-section through y, which is the cap of a section meeting 𝒦_A′ when y lies in such a cap. By
+[[lem:loc-t5-past]] the quantities below vanish, with all their derivatives, on N ∩ 𝒰^♭, as they do for Û, on N ∩ {ζ_A
+= 1} ⊃ 𝒦_A^♯ for a further family. Every point of 𝒯 lies on an integral curve of P_A that, followed backwards, stays in
+𝒯 until it reaches N: τ decreases along it at a rate bounded below, and it cannot leave 𝒯 through its slice in {τ =
+s*}; for a point of the union 𝒯_A^♯ of the curves from 𝒦_A^♯ the curve lies in {ξ_A = 1} ([[lem:loc-t5-existence]]).
+*The phases.* For the adapted families this is the paragraph *The phases* of the proof of [[lem:loc-axis-propagation]],
+with 𝒯 and 𝒰′ in place of 𝔗(s*) and its 𝒰′. For a further family, on 𝒯_A^♯, where ξ_A = 1, (Aug2) holds, and
+P_A(ν_A) = 0, ℒ_(P_A) dp_A = d(i_(P_A) dp_A) = 0 where ν_A = 0 ([[prop:class-augmented]] (b)), ν_A := g⁻¹(p_A, p_A); so
+ν_A = 0 and dp_A = 0 on 𝒯_A^♯, these vanishing on N. Then ℒ_(P_A) p_A = d(i_(P_A) p_A) = dν_A = 0. Let u_A be constant
+along the integral curves of P_A and equal to û_A on N near 𝒦_A^♯; then ℒ_(P_A) du_A = 0 and du_A = −p_A on N, so p_A
+= −du_A on 𝒯_A^♯, a neighbourhood of 𝒯_A. *The weights.* For a further family A let κ̄_A be a smooth G-invariant
+function on N with values in [0, 1], equal to 1 on 𝒦_A″, supported in the interior of 𝒦_A^♯ and, on {ρ_i ≤ δ_2} near
+each axis i at which A crosses an edge, a function of U_A: as 𝒦_A″ ∩ {ρ_i ≤ 2δ_2} = U_A⁻¹(Γ) ∩ {ρ_i ≤ 2δ_2} for a compact
+set Γ of values, by its cap-closure, take κ̄_A := χ_2(ρ_i) k(U_A) + (1 − χ_2(ρ_i)) κ̃ there, with χ_2 equal to 1 on [0,
+δ_2] and to 0 on [2δ_2, ∞), k equal to 1 on Γ and supported in values whose caps lie in the interior of 𝒦_A^♯, and κ̃
+equal to 1 on 𝒦_A″ and supported in the interior of 𝒦_A^♯. Let κ_A be constant along the integral curves of P_A and
+equal to κ̄_A on N, and κ_A := 0 at the points whose curve meets N outside 𝒦_A^♯; κ_A is smooth, κ̄_A vanishing near
+the boundary of 𝒦_A^♯ and P_A being transverse to N on the crossing sets, P_A(κ_A) = 0, κ_A = 1 on 𝒯_A, and supp κ_A ⊂
+𝒯_A^♯. For an adapted family put κ_A := 1. *The gauge and the expansions.* Let U′ be U with each Θ_A replaced by div_g
+P_A = □_g(−u_A) on 𝒯_A^♯. For an eikonal u_A the level sets of u_A in a slice of t_A, near an axis, are leaves of U′, by
+[[lem:loc-axis-leaf]] (ii): p_A vanishes on them, and their expansion is □_g(−u_A), as in the proof of its part (iii).
+For s ≤ s* and t let D_(A,t,s) be the union of the arcs of U′, in the slice {t_A = t}, through the points of supp κ_A ∩
+{τ ≤ s} in that slice within δ_♮/2 of an axis. The arc of such a point x lies in {τ ≤ τ(x)} by [[lem:loc-t5-times]]
+(c); in F, the edge sections being leaves of U′ near the points where an edge meets the axis ([[lem:loc-t5-past]],
+[[lem:loc-axis-leaf]] (iii)) and leaves not crossing; and, for a further family, in supp κ_A, on whose points near the
+axis κ_A is constant along the arcs: the arc lies in the level set of u_A through x, whose points within δ_♮ of the axis
+lie on integral curves of P_A from points of the edge within δ_2 of the axis on one A-section, by (iii) of the choice of
+δ_♮, the axis being invariant under the flow as [P_A, K_i] = 0, and κ̄_A is constant on that part of the section. With
+Δ_A := Θ_A − div_g P_A, subtracting the equation of [[eq:class-raychaudhuri]] for the eikonal from the closure row, as
+in the proof of [[lem:loc-axis-propagation]] and with [[eq:class-defect]] off the axes and [[prop:class-augmented]] (e),
+
+    P_A(Δ_A) = −Δ_A ((1 − ψ_♮)(Θ_A + div_g P_A − 2κ_A1 − 2κ_A2) + ½ ψ_♮ (Θ_A + div_g P_A − 2κ_A⊥))
+               − ½ ψ_♮ (σ_A[U]² − σ_A[U′]²) + g(∇_(P_A) D, P_A) + L(P_A, P_A),
+
+and D solves [[eq:class-gauge-wave]] with B_g T = Σ_A Δ_A q_A p_A. U′ has bounds (M, c) on the slices, the norm of
+[[lem:loc-t5-existence]] controlling div_g P_A at the order k − 1, as in Step 10 of the proof of [[thm:class-stability]].
+U − U′ has the components Δ_B only, and σ_A depends only on the metric and on p_A and Θ_A. The proof of
+[[lem:class-leaf-states]] (c) integrates the pointwise bound [[eq:class-leaf-pointwise]] over each leaf of its first
+state and then over the axis points; so its bound holds with both sides integrated against a bounded function that is
+constant on the parts of those leaves within its radius. With U := U′, U′ := U, δ := δ_♮/2, D := D_(A,t,s) and the
+weight κ_A, and with |σ_A| ≤ C, it gives ∫ κ_A |σ_A[U]² − σ_A[U′]²|² ≤ C ∫ κ_A |Δ_A|² over D_(A,t,s) ∩ 𝒰_(δ_♮/2)(p) and
+over D_(A,t,s) ∩ 𝒰_(δ_♮)(p), at every point p of the axis. On 𝒯 ∩ {τ ≤ s} the edges are the past boundary, where D, ∂D
+and Δ_A vanish, and {τ = s} is spacelike. Multiply the row of Δ_A by κ_A: as P_A(κ_A) = 0, the divergence identity of the
+proof of [[lem:loc-t5-energy]] for κ_A |Δ_A|² P_A gains no term in dκ_A, so no lateral boundary enters; q_A vanishes off
+𝒯_A (below), where κ_A = 1, so B_g T = Σ_A κ_A Δ_A q_A p_A. So the energy of the first-order variables of D plus Σ_A
+∫ κ_A |Δ_A|² on 𝒯 ∩ {τ = s} obeys the integrated inequality of the proof of [[lem:loc-t5-energy]], the non-local terms
+being bounded, after integration over t by Fubini's theorem, by these weighted norms, and D = 0 on 𝒯, Δ_A = 0 on {κ_A =
+1} ⊃ 𝒯_A. Then (Aug1) is Ric(g) = Σ_A q_A p_A ⊗ p_A and (Aug4) the conservation law, as in the proof of
+[[lem:loc-cone-constraints]]. *The densities.* The row of q_A is ξ_A (P_A(q_A) + Θ_A q_A) + (1 − ξ_A) P̄_A(q_A − q̂_A) =
+0, and q̂_A vanishes where ξ_A < 1, its support lying in the interior of {ξ_A = 1}; so q_A is transported along the
+integral curves of ξ_A P_A + (1 − ξ_A) P̄_A, which on 𝒯 start on N, homogeneously, and vanishes along those that do not
+start in 𝒦_A, where q_A = q̂_A = 0 on N. The curves from 𝒦_A lie in 𝒯_A, where ξ_A = 1. So q_A vanishes on 𝒯 ∖ 𝒯_A, and
+along each curve keeps the sign of its value on N; a curve that reaches Q1 starts on N ∩ Q1, where the densities are
+nonnegative, u and v not decreasing along it. ∎

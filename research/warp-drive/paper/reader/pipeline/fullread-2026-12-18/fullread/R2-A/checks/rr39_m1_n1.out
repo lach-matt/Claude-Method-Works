@@ -1,0 +1,7 @@
+m1: 2547683 admissible grid points
+m1: disagreements, delta <= 1/2: 0; delta > 1/2 and Re k < 3/2: 247960; delta > 1/2 and Re k >= 3/2: 0
+n1: T=99  (d) exact 3398, 34T + 32 = 3398;  (e) exact 5758, 58T + 16 = 5758
+n1: T=100  (d) exact 3431, 34T + 32 = 3432;  (e) exact 5815, 58T + 16 = 5816
+n1: T=101  (d) exact 3466, 34T + 32 = 3466;  (e) exact 5874, 58T + 16 = 5874
+n1: T=102  (d) exact 3499, 34T + 32 = 3500;  (e) exact 5931, 58T + 16 = 5932
+ALL OK

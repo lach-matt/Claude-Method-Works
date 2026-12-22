@@ -1,0 +1,10 @@
+e^((Φ_o(u*) + Φ_i(v*))/2), and the closing condition is linear in it. No numerical value of them is used or stated in
+this paper: for a given background they are suprema and integrals of explicit functions over D^κ, and establishing the
+inequalities (a)–(c) for a background at 10 l5 requires enclosures of those functions, of the residual Ric(ĝ) and of the
+data on N. The paper gives such enclosures at level four only, for the constants of [[thm:tl5-hfaleph4]] and the
+backgrounds of [[app:approximant]] ([[thm:tl5-beyond]]). The hypotheses (X) and (T) of [[thm:tl5-wg-data]] that give
+G^♯, and those of [[thm:tl5-dn]], are conditions on the background of the same kind. The derivatives of G^♯ − ĝ on N₀
+transverse to N₀ need not vanish, so η₀ and the terms on N₀ in δ_w are small only for a background whose transverse
+derivatives on N₀ of order at most N are close to those of G^♯. [[thm:tl5-hfg]] gives the conclusions of [[thm:tl5-hf]]
+under sharpened constants: graded background bounds, and μ^(−3/2) in place of the factor μ^(−N) of S_F
+([[sec:tl5-hfg]]).

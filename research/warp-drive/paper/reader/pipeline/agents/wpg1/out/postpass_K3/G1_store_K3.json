@@ -1,0 +1,836 @@
+{
+ "schema": "WPG1-G/1",
+ "argv": [
+  "--s1",
+  "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/data/s1_dump.json",
+  "--K",
+  "3",
+  "--store",
+  "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/p1Acopy",
+  "--names",
+  "0,phi",
+  "--out",
+  "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/out/postpass_K3/G1_store_K3.json"
+ ],
+ "started": "2026-12-13T05:11:29Z",
+ "code_md5": {
+  "g1run.py": "11b429e3de88df4eb96fa375ef80a59c",
+  "m1.py": "b2c56e4cedf8bd422ac111a095c8f71f",
+  "fport.py": "c8fd0ca4494190b3e318ecff8c00b702",
+  "weights.py": "22d85cf371b18212e49fe10211d432f8",
+  "vendor/wpp/wpp.py": "616559af6e6bff6787df08a5933a2870",
+  "vendor/wpp/wpp_e2e.py": "30fd2b4b3ff91c6737e1fea875b3f91a",
+  "vendor/wpp/wpp_validate.py": "20fde3a6efc690b4cab66c94024fda4b",
+  "vendor/wpp/lib/aleph.py": "533039ab172ef887d3112653e6c0b87b",
+  "vendor/wpp/lib/ball.py": "379625b6eb9f57ac736cd8fc5f3f0c2c",
+  "vendor/wpp/lib/cg.py": "62a4039663eb18293e5890c73960e5dc",
+  "vendor/wpp/lib/cg2.py": "a5736a32d0b7063220bdc58303dae69d",
+  "vendor/wpp/lib/integrals.py": "bd46f5fdc3f8c621585260df7e3e296a",
+  "vendor/wpp/lib/k3b.py": "e1793a7905cfffa8127a786621322d67",
+  "vendor/wpp/lib/phi.py": "82d0cd910565efdbca802075e59a26c4",
+  "vendor/wpp/lib/provider.py": "1e8ab12f6d903c02e2c92a7fbe857f4e",
+  "vendor/wpp/lib/sg_validate.py": "7698b6af24d37d8a6e8bcfc95b8c40b2",
+  "vendor/wpp/lib/slabg.py": "1b490b284950ce1b3ddd049866498690",
+  "vendor/prov/adapters.py": "9f31d490b1a325e67bbc910c555028ae",
+  "vendor/prov/contract.py": "30ac33e137c85835da7d28420341a5d2",
+  "vendor/prov/rundigest.py": "a50d1114e553c807dffb27e5b4127a7c",
+  "vendor/prov/s1file.py": "3bb6742b8bad8e38a4253a0b0f49868d",
+  "vendor/prov/storeprov.py": "3fa407903b7e16d4c2aa5f4a57b0c172"
+ },
+ "inputs_md5": {
+  "wppdump_s1_-2.0_mu1e-05_sb0.0003_x0.2.npz": "5a7bd812134ffb97380e9f55add234f7",
+  "sgdump_s1_-2.0_mu1e-05_t0.00561258_0.03_sb0.0003_th0.6875_x0.2_s1.npz": "f2f9841fe869d7fde423e26ee570269d",
+  "s1_dump.json": "0baff1171bf4cdbfbe1c0e8edbfa2802",
+  "sup_s1_A_o1.npz": "fe9cfe915111536ca8682addfca02a2b",
+  "pi2_s1_A.npz": "d77e61cace88449666f7f3173558d76f"
+ },
+ "store_before": {
+  "schema": "WPPROV-DIGEST/1",
+  "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/p1Acopy",
+  "digest": "f10569a9910bec4aa1943af9eb54b74e7e45b912b44060ca4166d5aeee1e33c7",
+  "n_files": 74,
+  "incomplete": [],
+  "files": [
+   [
+    "config.json",
+    "87c9ea91ea074c341e0358678dab547e86a44d9886bb64f9976627fd65a661ac"
+   ],
+   [
+    "levels/L00.npz",
+    "4202f8bfc4ef3b14113d1363a5a00e91c3890c58df943f0660ad7d0793071b26"
+   ],
+   [
+    "store/L00/c00000.npz",
+    "c051f4f945b0505a72721a09e644d5108e1f3c5ce36738e081371e4ee8267217"
+   ],
+   [
+    "store/L00/c00001.npz",
+    "0785c9ac5d65b570e1c7df6da72d15ac174861f76352b712f9280c1ad2482392"
+   ],
+   [
+    "store/L00/c00002.npz",
+    "d9da857b13e8e81ff9652aa5ba9a716adaab28351e60a9d9b03c7b09f53854b7"
+   ],
+   [
+    "store/L00/c00003.npz",
+    "36f0d1a8509012c9ab361a045499d582b88e3a5a264f0f8cb8a01362c33a1aad"
+   ],
+   [
+    "store/L00/c00004.npz",
+    "54734515aa86fab282add45194bdde2cfcade0c3107f5dd3ffaad61552bd04a3"
+   ],
+   [
+    "store/L00/c00005.npz",
+    "2f4b6ff2aa0636af323c472d13ceaf8c363b04cf6cd11594e942b36f23da58eb"
+   ],
+   [
+    "store/L00/c00006.npz",
+    "c2ab527812732c9baf842bdbe04db8639a4b5b76689d99deba921cb628d54018"
+   ],
+   [
+    "store/L00/c00007.npz",
+    "b13a5154a328e4f6744ca28b1e1a9dd1037f70b09f393d7f98f29f875e8f9967"
+   ],
+   [
+    "store/L00/c00008.npz",
+    "8c13df9988e85ed47f063d564617ea9e697300e98e7c3fff69ed18b356305b74"
+   ],
+   [
+    "store/L00/c00009.npz",
+    "654d9319cc477e0c597ffbd942fbcfd16e83f3d17ab502cb7c33f993c824e271"
+   ],
+   [
+    "store/L00/c00010.npz",
+    "e8bab40e237badd35f0c92f2bc544ad6386de752d57c90fdb28bc2fcccf8baf2"
+   ],
+   [
+    "store/L00/c00011.npz",
+    "7bde6bdf45bbc8cc7220106cee960c376a96efc46311b991b931e0dccb21ad4d"
+   ],
+   [
+    "store/L00/c00012.npz",
+    "39328c42639b4ec3ffa389f83196c6b17ce79fcbd0fd08710dd32b82b4408745"
+   ],
+   [
+    "store/L00/c00013.npz",
+    "d53b13ce1ba42adb8f95c08c367ff57fed7e45fe789eb97225e99c8cefe819ed"
+   ],
+   [
+    "store/L00/c00014.npz",
+    "0a53f8d36ae1cff3f7311650191a11cc14a4826681dfcadf6f83a4db0a4a1e10"
+   ],
+   [
+    "store/L00/c00015.npz",
+    "00120b04868dd18a16be6af052d726eab387da96451ad2a02b2c945e69e74894"
+   ],
+   [
+    "store/L00/c00016.npz",
+    "d5197b456a0eac24a2120d285ad494f1453ef6e8ec0fcd5cabd449ed34605ce1"
+   ],
+   [
+    "store/L00/c00017.npz",
+    "30fae93d5d5c123d6d0f1733713cef7375e1594d90c9b823dc01aba693b698a7"
+   ],
+   [
+    "store/L00/c00018.npz",
+    "5004c60af79f95fb7e1f4c17d9adcecb85f75400869d7b6a0c1ebb0bec6f356b"
+   ],
+   [
+    "store/L00/c00019.npz",
+    "9484b544b5b146c0edb95d525f840856d32e674bdeab500bc3e963ac8f9c809b"
+   ],
+   [
+    "store/L00/c00020.npz",
+    "3752dd47ea47d98cf88dfdeaef204c53355cd7059ec5029d189c60346e9363c4"
+   ],
+   [
+    "store/L00/c00021.npz",
+    "25e9d2f31739da447feae0841a14c28adb08a34dcac36a78e40c73b41eb2325f"
+   ],
+   [
+    "store/L00/c00022.npz",
+    "6c123738f1281706316e954af3de5c4077c6a9cb0c41972e3c7da9e6ab9d9392"
+   ],
+   [
+    "store/L00/c00023.npz",
+    "ce3369419bd94361321b04943a0ea8e2a54fbe33749e2a05b905f59e6b11f892"
+   ],
+   [
+    "store/L00/c00024.npz",
+    "5a64e9190bab2e3d993bada639e4d667a30385ebaed745e6ec107018df73159f"
+   ],
+   [
+    "store/L00/c00025.npz",
+    "ccfebc714f538247ed46deee6285b2a1a406371c285a725a6bcf08e67754ac05"
+   ],
+   [
+    "store/L00/c00026.npz",
+    "f50b6275163d2b500d3f28d56f36b6b283a95b2cb0800930e496056e76ee080e"
+   ],
+   [
+    "store/L00/c00027.npz",
+    "57c2e1e59841546b0f4aa7b21397944665f9b05858c92ba1c5fd28139c47836a"
+   ],
+   [
+    "store/L00/c00028.npz",
+    "53e55e9ca7998f649e3d5e35bd6cf2783c95c461979457e8a365ca7a9c586404"
+   ],
+   [
+    "store/L00/c00029.npz",
+    "88b8e169443ff4d5789f1d860dc4e950e8a73cfbf1373f82863938575bd5b8e0"
+   ],
+   [
+    "store/L00/c00030.npz",
+    "59ed1e30175163413662875673f0947865703a1932b1ce66ca70a63041b0fefc"
+   ],
+   [
+    "store/L00/c00031.npz",
+    "5c88b1e45a052007b0fd33f7662d8acaa8d3120e361dfb0c161543669eab8850"
+   ],
+   [
+    "store/L00/c00032.npz",
+    "b826d02a62101d546efe5a432492de95dc2cb9c748697f2b8901debbfb9cf319"
+   ],
+   [
+    "store/L00/c00033.npz",
+    "8dd0e29879d5ee0be1a753a7190cefa476429d52e47ed4ce99edbadaf8c2c0fb"
+   ],
+   [
+    "store/L00/c00034.npz",
+    "bce4a220cbbb09cb2bb4051401c2e6ab82baf4f3b688229d9a5dd055bbc4d8a5"
+   ],
+   [
+    "store/L00/c00035.npz",
+    "dbb4cebfaf4ae019430bebf7e0f7cf2792c13abca38f648119101d94f2f924fc"
+   ],
+   [
+    "store/L00/c00036.npz",
+    "942dee85eb2993e508f441498bcf83590cdef904b67c0895154131fddb7c2b92"
+   ],
+   [
+    "store/L00/c00037.npz",
+    "d3104a5bbba5c82028d39737f194e1679d54e8fee4e3cccbac4a512cab4d1969"
+   ],
+   [
+    "store/L00/c00038.npz",
+    "41501cf46343f8b34b4f2a60975a1fd0a6520a0aa8a532d2afff0ae27e5af45f"
+   ],
+   [
+    "store/L00/c00039.npz",
+    "85bbe0dcb04006711f1aae4acd17864683f1fa8e8173c499a053acc0ca1aac68"
+   ],
+   [
+    "store/L00/c00040.npz",
+    "86f501e428f0da5e7e989ee29f4214f68d5a6da295c9167d30ab34b67671ccdc"
+   ],
+   [
+    "store/L00/c00041.npz",
+    "70fc5f64376051e384e3515f7550f73db159cd061ab33f6eb6103cae1af5f830"
+   ],
+   [
+    "store/L00/c00042.npz",
+    "cf167af2936d344b6af6cea78ba2b999baa90c89a14e67aa0aa280e069baa51d"
+   ],
+   [
+    "store/L00/c00043.npz",
+    "34780f8376dd4ed9edece7794282c9b2944cc543c248d75481f5f836a45991ae"
+   ],
+   [
+    "store/L00/c00044.npz",
+    "423f681b10e79610a324d94befbeedbdfa4ec61330c5b1c8e54cd02c62945c08"
+   ],
+   [
+    "store/L00/c00045.npz",
+    "8dd3787628d022a8b5fe4097a4615729186b2e63703bba1f2804e890f34f4e65"
+   ],
+   [
+    "store/L00/c00046.npz",
+    "ccfd5ff3ed5bf385a9c8ba629abe03543e68ed25c2d4d61a6abb53eacc838ebb"
+   ],
+   [
+    "store/L00/c00047.npz",
+    "06ed67f1cd81aa97a94056f48c51259cec9fa512899b64e9047d6cea6ad40461"
+   ],
+   [
+    "store/L00/c00048.npz",
+    "e64f4478ab4dc28dd4777600a5b276ef42a02c3259312acb91f33d0778f51bb0"
+   ],
+   [
+    "store/L00/c00049.npz",
+    "3e89db0f2b50df217b57b31fc0b7f661f3eaed67776931bf6fc697045b4ec8d1"
+   ],
+   [
+    "store/L00/c00050.npz",
+    "bcad0709fc46890388d067ea18f79f3a6a551c6d3182db228989dbb1b3120f39"
+   ],
+   [
+    "store/L00/c00051.npz",
+    "f530e5f9b7e569cb1bcf45f87bb9959c9cbefdba121e0577439fe8414f22331f"
+   ],
+   [
+    "store/L00/c00052.npz",
+    "8749d8145c6052a38a9e16b7731e91e65f72d6854d2d86dbd6ef1f14dc2e072d"
+   ],
+   [
+    "store/L00/c00053.npz",
+    "84e81e2891a5e02371139f4a9e052c85cf5b9d743ad25af08651eb7217f744b5"
+   ],
+   [
+    "store/L00/c00054.npz",
+    "2206fa3a8097611e012ac03c460f8bea05d67bac08ea50d5f674577735607bb2"
+   ],
+   [
+    "store/L00/c00055.npz",
+    "8dd5fd784f8099886f35103de92095b66f4b1a58933a662d882e2ce8ac78889d"
+   ],
+   [
+    "store/L00/c00056.npz",
+    "e74f62747dac88ddd8b4f8d5ac0a92333e53681f52f691a58ef8aa941282b9f4"
+   ],
+   [
+    "store/L00/c00057.npz",
+    "a786e3a267a6a01cb92b5d60fa8c15cfa97a6fcf18c8b6965c835fef439863e6"
+   ],
+   [
+    "store/L00/c00058.npz",
+    "4ebc234246927ae5c297d084250ea6cdb267a06b984c2c60caec82483ca7b6ac"
+   ],
+   [
+    "store/L00/c00059.npz",
+    "cc2c47b35753cdb4a15a0d0cb3ce0333000e905c1b6272585a12628f5bc3b81d"
+   ],
+   [
+    "store/L00/c00060.npz",
+    "e0cb7e7ebb8ec783f5339314972476fc21dccb109c147abed557b4eedebd5911"
+   ],
+   [
+    "store/L00/c00061.npz",
+    "59f5e60249f01a93700f2d5855da450ff60a651653226808a4cfbe1b3f755212"
+   ],
+   [
+    "store/L00/c00062.npz",
+    "534cf1776aec4c535159dd24da8d5609bc924f577c962255638a1928fa6f8770"
+   ],
+   [
+    "store/L00/c00063.npz",
+    "e9c551facb09a51378a83177fb0ca27c1f8d516a8663650f3526423a704592f5"
+   ],
+   [
+    "store/L00/c00064.npz",
+    "ce271d53a51527dafc7655607fbcc7ba4320f80f6acd21b1324167fe50a44a15"
+   ],
+   [
+    "store/L00/c00065.npz",
+    "baaf942755b1bcb55f695ed8513b0c02f3fbf0d24ad5aedc40bce5685261c208"
+   ],
+   [
+    "store/L00/c00066.npz",
+    "3cec398506b738fefebefb31e80cef1ed7e292027795e979b82ce0befc2f16ac"
+   ],
+   [
+    "store/L00/c00067.npz",
+    "a4bbe884775ae7ee53c56af7709ef2c0c0394eaf2ccc1479c36c3e3ae3db77d3"
+   ],
+   [
+    "store/L00/c00068.npz",
+    "1bf7fb636b6f64b5e67a8deab75756c811a7aff6221591472b97525e7bb57718"
+   ],
+   [
+    "store/gphi/el_1_1.npz",
+    "cb1c89a1b597b891fb8b290bde582dfaab73dace7c0b214f9b3bb64fddfbbf0d"
+   ],
+   [
+    "store/gphi/el_1_2.npz",
+    "feb6c6dc6cf9dbf9c7c4a3fd4f8351868973654981dc3b6a362653e92b75cca0"
+   ],
+   [
+    "store/gphi/el_2_1.npz",
+    "eafd58870a00965dd1f5c1e6e58b74bc03eeb8fa17ccd7c5aa94ea3b4526ec43"
+   ]
+  ]
+ },
+ "s1_used": {
+  "path": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/data/s1_dump.json",
+  "sha256": "9b9ca592090c2364c97d4671318d3da298e53dec1e4e9f1227c494befe4abea3",
+  "id": "1a1d68d1ff6cb29cdedf3f41cee483e217b8211f74e41b41446047163794322b",
+  "s1": "8586222425339459/73786976294838206464",
+  "s1_hex": "0x1.e811fb19ff643p-14",
+  "s1_repr": "0.00011636501258745998",
+  "source": "evaluator-dump",
+  "run_digest": null,
+  "case": [
+   1,
+   "A"
+  ],
+  "equal_to_dump": true,
+  "dump_k_s1": "0.00011636501258745998",
+  "dumps_k_s1": {
+   "sgdump": "0.00011636501258745998"
+  }
+ },
+ "base": "SlabStore",
+ "base_label": "FLOAT",
+ "case": "(1, D_A)",
+ "K": 3,
+ "f2": "j",
+ "m1": true,
+ "setup_cpu": 0.624356904,
+ "r_w": {
+  "0": {
+   "R": 3.1207074728862444e+18,
+   "R_hex": "0x1.5a77d74c8a552p+61",
+   "o": 64161801767.13223,
+   "i": 34523633487.154625,
+   "nref": [
+    26,
+    80
+   ],
+   "label": "FLOAT",
+   "cells": 1184,
+   "cpu": 26.550929931000002,
+   "builds": 87,
+   "built_cells": 1184
+  },
+  "phi": {
+   "R": 1.8080649983404413e+17,
+   "R_hex": "0x1.412d46ddd84f7p+57",
+   "o": 4149905767.8468614,
+   "i": 1567697784.5374925,
+   "nref": [
+    85,
+    28
+   ],
+   "label": "FLOAT",
+   "cells": 1256,
+   "cpu": 3.4289195769999985,
+   "builds": 18,
+   "built_cells": 72
+  }
+ },
+ "ratio_R0_over_Phi": 17.25992968035237,
+ "m1_stats": {
+  "cells": 1256,
+  "outside": 0,
+  "nobox": 0,
+  "c0_fall": 0,
+  "extra_served": 0,
+  "extra_fall": 0,
+  "branch_yes": 0,
+  "branch_no": 20096,
+  "branch_open": 0,
+  "j_dominated": 20096,
+  "j_not": 0,
+  "cpu": 0.7307759360000077
+ },
+ "m1_serve": [
+  "zfr",
+  "f2o",
+  "f2i"
+ ],
+ "m1_labels": {
+  "zfr": "PROVED",
+  "f2o": "PROVED",
+  "f2i": "PROVED"
+ },
+ "m1_src": {
+  "sup_s1_A_o1.npz": "fe9cfe915111536ca8682addfca02a2b",
+  "pi2_s1_A.npz": "d77e61cace88449666f7f3173558d76f"
+ },
+ "compare_m1_over_base": {
+  "f2o": {
+   "n": 20096,
+   "min": -0.0032379567655707927,
+   "p05": 0.00015707163692615177,
+   "median": 0.0017730805878765593,
+   "p95": 0.016111525726256,
+   "max": 0.02544536920765335,
+   "frac_below": 0.0019406847133757962
+  },
+  "f2i": {
+   "n": 20096,
+   "min": -0.002594784171545108,
+   "p05": 0.0004925653283333004,
+   "median": 0.003576805120979225,
+   "p95": 0.020116760501117673,
+   "max": 0.031587872837355174,
+   "frac_below": 9.952229299363058e-05
+  },
+  "zfr": {
+   "n": 20096,
+   "min": 6.272199480400692e-05,
+   "p05": 0.004951963251528153,
+   "median": 0.02972355272960439,
+   "p95": 0.049309736394362556,
+   "max": 0.09127068115986252,
+   "frac_below": 0.0
+  }
+ },
+ "compare_cpu": 0.2529953280000008,
+ "store_after": {
+  "schema": "WPPROV-DIGEST/1",
+  "run": "/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/wpg1/p1Acopy",
+  "digest": "f10569a9910bec4aa1943af9eb54b74e7e45b912b44060ca4166d5aeee1e33c7",
+  "n_files": 74,
+  "incomplete": [],
+  "files": [
+   [
+    "config.json",
+    "87c9ea91ea074c341e0358678dab547e86a44d9886bb64f9976627fd65a661ac"
+   ],
+   [
+    "levels/L00.npz",
+    "4202f8bfc4ef3b14113d1363a5a00e91c3890c58df943f0660ad7d0793071b26"
+   ],
+   [
+    "store/L00/c00000.npz",
+    "c051f4f945b0505a72721a09e644d5108e1f3c5ce36738e081371e4ee8267217"
+   ],
+   [
+    "store/L00/c00001.npz",
+    "0785c9ac5d65b570e1c7df6da72d15ac174861f76352b712f9280c1ad2482392"
+   ],
+   [
+    "store/L00/c00002.npz",
+    "d9da857b13e8e81ff9652aa5ba9a716adaab28351e60a9d9b03c7b09f53854b7"
+   ],
+   [
+    "store/L00/c00003.npz",
+    "36f0d1a8509012c9ab361a045499d582b88e3a5a264f0f8cb8a01362c33a1aad"
+   ],
+   [
+    "store/L00/c00004.npz",
+    "54734515aa86fab282add45194bdde2cfcade0c3107f5dd3ffaad61552bd04a3"
+   ],
+   [
+    "store/L00/c00005.npz",
+    "2f4b6ff2aa0636af323c472d13ceaf8c363b04cf6cd11594e942b36f23da58eb"
+   ],
+   [
+    "store/L00/c00006.npz",
+    "c2ab527812732c9baf842bdbe04db8639a4b5b76689d99deba921cb628d54018"
+   ],
+   [
+    "store/L00/c00007.npz",
+    "b13a5154a328e4f6744ca28b1e1a9dd1037f70b09f393d7f98f29f875e8f9967"
+   ],
+   [
+    "store/L00/c00008.npz",
+    "8c13df9988e85ed47f063d564617ea9e697300e98e7c3fff69ed18b356305b74"
+   ],
+   [
+    "store/L00/c00009.npz",
+    "654d9319cc477e0c597ffbd942fbcfd16e83f3d17ab502cb7c33f993c824e271"
+   ],
+   [
+    "store/L00/c00010.npz",
+    "e8bab40e237badd35f0c92f2bc544ad6386de752d57c90fdb28bc2fcccf8baf2"
+   ],
+   [
+    "store/L00/c00011.npz",
+    "7bde6bdf45bbc8cc7220106cee960c376a96efc46311b991b931e0dccb21ad4d"
+   ],
+   [
+    "store/L00/c00012.npz",
+    "39328c42639b4ec3ffa389f83196c6b17ce79fcbd0fd08710dd32b82b4408745"
+   ],
+   [
+    "store/L00/c00013.npz",
+    "d53b13ce1ba42adb8f95c08c367ff57fed7e45fe789eb97225e99c8cefe819ed"
+   ],
+   [
+    "store/L00/c00014.npz",
+    "0a53f8d36ae1cff3f7311650191a11cc14a4826681dfcadf6f83a4db0a4a1e10"
+   ],
+   [
+    "store/L00/c00015.npz",
+    "00120b04868dd18a16be6af052d726eab387da96451ad2a02b2c945e69e74894"
+   ],
+   [
+    "store/L00/c00016.npz",
+    "d5197b456a0eac24a2120d285ad494f1453ef6e8ec0fcd5cabd449ed34605ce1"
+   ],
+   [
+    "store/L00/c00017.npz",
+    "30fae93d5d5c123d6d0f1733713cef7375e1594d90c9b823dc01aba693b698a7"
+   ],
+   [
+    "store/L00/c00018.npz",
+    "5004c60af79f95fb7e1f4c17d9adcecb85f75400869d7b6a0c1ebb0bec6f356b"
+   ],
+   [
+    "store/L00/c00019.npz",
+    "9484b544b5b146c0edb95d525f840856d32e674bdeab500bc3e963ac8f9c809b"
+   ],
+   [
+    "store/L00/c00020.npz",
+    "3752dd47ea47d98cf88dfdeaef204c53355cd7059ec5029d189c60346e9363c4"
+   ],
+   [
+    "store/L00/c00021.npz",
+    "25e9d2f31739da447feae0841a14c28adb08a34dcac36a78e40c73b41eb2325f"
+   ],
+   [
+    "store/L00/c00022.npz",
+    "6c123738f1281706316e954af3de5c4077c6a9cb0c41972e3c7da9e6ab9d9392"
+   ],
+   [
+    "store/L00/c00023.npz",
+    "ce3369419bd94361321b04943a0ea8e2a54fbe33749e2a05b905f59e6b11f892"
+   ],
+   [
+    "store/L00/c00024.npz",
+    "5a64e9190bab2e3d993bada639e4d667a30385ebaed745e6ec107018df73159f"
+   ],
+   [
+    "store/L00/c00025.npz",
+    "ccfebc714f538247ed46deee6285b2a1a406371c285a725a6bcf08e67754ac05"
+   ],
+   [
+    "store/L00/c00026.npz",
+    "f50b6275163d2b500d3f28d56f36b6b283a95b2cb0800930e496056e76ee080e"
+   ],
+   [
+    "store/L00/c00027.npz",
+    "57c2e1e59841546b0f4aa7b21397944665f9b05858c92ba1c5fd28139c47836a"
+   ],
+   [
+    "store/L00/c00028.npz",
+    "53e55e9ca7998f649e3d5e35bd6cf2783c95c461979457e8a365ca7a9c586404"
+   ],
+   [
+    "store/L00/c00029.npz",
+    "88b8e169443ff4d5789f1d860dc4e950e8a73cfbf1373f82863938575bd5b8e0"
+   ],
+   [
+    "store/L00/c00030.npz",
+    "59ed1e30175163413662875673f0947865703a1932b1ce66ca70a63041b0fefc"
+   ],
+   [
+    "store/L00/c00031.npz",
+    "5c88b1e45a052007b0fd33f7662d8acaa8d3120e361dfb0c161543669eab8850"
+   ],
+   [
+    "store/L00/c00032.npz",
+    "b826d02a62101d546efe5a432492de95dc2cb9c748697f2b8901debbfb9cf319"
+   ],
+   [
+    "store/L00/c00033.npz",
+    "8dd0e29879d5ee0be1a753a7190cefa476429d52e47ed4ce99edbadaf8c2c0fb"
+   ],
+   [
+    "store/L00/c00034.npz",
+    "bce4a220cbbb09cb2bb4051401c2e6ab82baf4f3b688229d9a5dd055bbc4d8a5"
+   ],
+   [
+    "store/L00/c00035.npz",
+    "dbb4cebfaf4ae019430bebf7e0f7cf2792c13abca38f648119101d94f2f924fc"
+   ],
+   [
+    "store/L00/c00036.npz",
+    "942dee85eb2993e508f441498bcf83590cdef904b67c0895154131fddb7c2b92"
+   ],
+   [
+    "store/L00/c00037.npz",
+    "d3104a5bbba5c82028d39737f194e1679d54e8fee4e3cccbac4a512cab4d1969"
+   ],
+   [
+    "store/L00/c00038.npz",
+    "41501cf46343f8b34b4f2a60975a1fd0a6520a0aa8a532d2afff0ae27e5af45f"
+   ],
+   [
+    "store/L00/c00039.npz",
+    "85bbe0dcb04006711f1aae4acd17864683f1fa8e8173c499a053acc0ca1aac68"
+   ],
+   [
+    "store/L00/c00040.npz",
+    "86f501e428f0da5e7e989ee29f4214f68d5a6da295c9167d30ab34b67671ccdc"
+   ],
+   [
+    "store/L00/c00041.npz",
+    "70fc5f64376051e384e3515f7550f73db159cd061ab33f6eb6103cae1af5f830"
+   ],
+   [
+    "store/L00/c00042.npz",
+    "cf167af2936d344b6af6cea78ba2b999baa90c89a14e67aa0aa280e069baa51d"
+   ],
+   [
+    "store/L00/c00043.npz",
+    "34780f8376dd4ed9edece7794282c9b2944cc543c248d75481f5f836a45991ae"
+   ],
+   [
+    "store/L00/c00044.npz",
+    "423f681b10e79610a324d94befbeedbdfa4ec61330c5b1c8e54cd02c62945c08"
+   ],
+   [
+    "store/L00/c00045.npz",
+    "8dd3787628d022a8b5fe4097a4615729186b2e63703bba1f2804e890f34f4e65"
+   ],
+   [
+    "store/L00/c00046.npz",
+    "ccfd5ff3ed5bf385a9c8ba629abe03543e68ed25c2d4d61a6abb53eacc838ebb"
+   ],
+   [
+    "store/L00/c00047.npz",
+    "06ed67f1cd81aa97a94056f48c51259cec9fa512899b64e9047d6cea6ad40461"
+   ],
+   [
+    "store/L00/c00048.npz",
+    "e64f4478ab4dc28dd4777600a5b276ef42a02c3259312acb91f33d0778f51bb0"
+   ],
+   [
+    "store/L00/c00049.npz",
+    "3e89db0f2b50df217b57b31fc0b7f661f3eaed67776931bf6fc697045b4ec8d1"
+   ],
+   [
+    "store/L00/c00050.npz",
+    "bcad0709fc46890388d067ea18f79f3a6a551c6d3182db228989dbb1b3120f39"
+   ],
+   [
+    "store/L00/c00051.npz",
+    "f530e5f9b7e569cb1bcf45f87bb9959c9cbefdba121e0577439fe8414f22331f"
+   ],
+   [
+    "store/L00/c00052.npz",
+    "8749d8145c6052a38a9e16b7731e91e65f72d6854d2d86dbd6ef1f14dc2e072d"
+   ],
+   [
+    "store/L00/c00053.npz",
+    "84e81e2891a5e02371139f4a9e052c85cf5b9d743ad25af08651eb7217f744b5"
+   ],
+   [
+    "store/L00/c00054.npz",
+    "2206fa3a8097611e012ac03c460f8bea05d67bac08ea50d5f674577735607bb2"
+   ],
+   [
+    "store/L00/c00055.npz",
+    "8dd5fd784f8099886f35103de92095b66f4b1a58933a662d882e2ce8ac78889d"
+   ],
+   [
+    "store/L00/c00056.npz",
+    "e74f62747dac88ddd8b4f8d5ac0a92333e53681f52f691a58ef8aa941282b9f4"
+   ],
+   [
+    "store/L00/c00057.npz",
+    "a786e3a267a6a01cb92b5d60fa8c15cfa97a6fcf18c8b6965c835fef439863e6"
+   ],
+   [
+    "store/L00/c00058.npz",
+    "4ebc234246927ae5c297d084250ea6cdb267a06b984c2c60caec82483ca7b6ac"
+   ],
+   [
+    "store/L00/c00059.npz",
+    "cc2c47b35753cdb4a15a0d0cb3ce0333000e905c1b6272585a12628f5bc3b81d"
+   ],
+   [
+    "store/L00/c00060.npz",
+    "e0cb7e7ebb8ec783f5339314972476fc21dccb109c147abed557b4eedebd5911"
+   ],
+   [
+    "store/L00/c00061.npz",
+    "59f5e60249f01a93700f2d5855da450ff60a651653226808a4cfbe1b3f755212"
+   ],
+   [
+    "store/L00/c00062.npz",
+    "534cf1776aec4c535159dd24da8d5609bc924f577c962255638a1928fa6f8770"
+   ],
+   [
+    "store/L00/c00063.npz",
+    "e9c551facb09a51378a83177fb0ca27c1f8d516a8663650f3526423a704592f5"
+   ],
+   [
+    "store/L00/c00064.npz",
+    "ce271d53a51527dafc7655607fbcc7ba4320f80f6acd21b1324167fe50a44a15"
+   ],
+   [
+    "store/L00/c00065.npz",
+    "baaf942755b1bcb55f695ed8513b0c02f3fbf0d24ad5aedc40bce5685261c208"
+   ],
+   [
+    "store/L00/c00066.npz",
+    "3cec398506b738fefebefb31e80cef1ed7e292027795e979b82ce0befc2f16ac"
+   ],
+   [
+    "store/L00/c00067.npz",
+    "a4bbe884775ae7ee53c56af7709ef2c0c0394eaf2ccc1479c36c3e3ae3db77d3"
+   ],
+   [
+    "store/L00/c00068.npz",
+    "1bf7fb636b6f64b5e67a8deab75756c811a7aff6221591472b97525e7bb57718"
+   ],
+   [
+    "store/gphi/el_1_1.npz",
+    "cb1c89a1b597b891fb8b290bde582dfaab73dace7c0b214f9b3bb64fddfbbf0d"
+   ],
+   [
+    "store/gphi/el_1_2.npz",
+    "feb6c6dc6cf9dbf9c7c4a3fd4f8351868973654981dc3b6a362653e92b75cca0"
+   ],
+   [
+    "store/gphi/el_2_1.npz",
+    "eafd58870a00965dd1f5c1e6e58b74bc03eeb8fa17ccd7c5aa94ea3b4526ec43"
+   ]
+  ]
+ },
+ "store_moved": false,
+ "store_account": {
+  "served_cell_pieces": {
+   "Lk1": 11893,
+   "Lk2": 11893,
+   "Lk3": 11893,
+   "Lk4": 0,
+   "LR0": 11893,
+   "LR1": 11893,
+   "LR2": 11893,
+   "LR3": 11893,
+   "LR4": 0,
+   "H0": 0,
+   "H1": 0,
+   "H2": 0,
+   "H3": 0
+  },
+  "fell_back_cell_pieces": {
+   "Lk1": 8203,
+   "Lk2": 8203,
+   "Lk3": 8203,
+   "Lk4": 20096,
+   "LR0": 8203,
+   "LR1": 8203,
+   "LR2": 8203,
+   "LR3": 8203,
+   "LR4": 20096,
+   "H0": 20096,
+   "H1": 20096,
+   "H2": 20096,
+   "H3": 20096,
+   "k1mu": 1256,
+   "xpsi": 1256,
+   "xpsiq": 1256,
+   "C1": 1256,
+   "krec": 1256,
+   "C1r": 1256,
+   "krecr": 1256,
+   "k2": 1256,
+   "C10": 1256,
+   "krec0": 1256,
+   "f0": 1256,
+   "f1": 1256,
+   "CP0": 1256,
+   "CP00": 1256,
+   "f2o": 1256,
+   "f2i": 1256,
+   "zfr": 1256
+  },
+  "refusals": {
+   "engine": 67184,
+   "missing-leaf": 110813
+  },
+  "cells_asked": 1256,
+  "pieces": 16
+ },
+ "cpu_total": 30.864630389,
+ "wall_total": 249.6632206439972,
+ "VmHWM_MB": 322,
+ "ru_utime": 30.817578,
+ "ru_maxrss_MB": 322,
+ "finished": "2026-12-13T05:15:39Z"
+}

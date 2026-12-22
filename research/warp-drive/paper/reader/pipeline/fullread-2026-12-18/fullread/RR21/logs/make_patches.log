@@ -1,0 +1,16 @@
+RR21-n1: occurrences=1 longest spliced line=114 PASS
+   [114] mass times the centre of mass, with L normalised as here; in the normalisation 2L of [Hin26] they are twice these.
+RR21-n2: occurrences=1 longest spliced line=108 PASS
+   [108] l + 2 < 1 + ι^Υ_(sl,l+1) < l + 9/4 < l + 3 < 1 + ι^Υ_(sl,l+2) < l + 13/4 < l + 4 (at z = 0, 2 − ι^Υ_(sl,l+2)
+   [ 84] would meet −l and 1 + ι^Υ_(sl,l+1) would meet l + 2, which is why z > 0 is assumed).
+   [ 71] The roots from □^C are distinct among themselves by (C2), and at v1 the
+RR21-n3: occurrences=1 longest spliced line=98 PASS
+   [ 98] ϑ_L = max(0, 2 − 2x): it is 0 when a_v γ_C r_h ≥ 1, and below 2 always; 2 is its value without the
+   [ 97] damping (γ_C = 0), which gives the s > 5/2 of [Hin26, footnote 78], stated there for γ_(Υ,H) = 0.
+   [ 59] For every δ > 0 there is a neighbourhood of b_0 (and of the
+RR21-n3: occurrences=1 longest spliced line=103 PASS
+   [103] there. (b) [Hin26, footnote 78] takes s > 5/2, stated there for γ_(Υ,H) = 0; here this is the threshold
+   [ 85] without constraint damping, and [[lem:iii-f2-1-1]] gives the lower threshold with it.
+   [ 58] (c) In the proof of [Hin26, Proposition 8.14], the printed
+wrote /tmp/claude-0/s/973586964190/scratchpad/fullread/RR21/patches.json
+ALL PASS

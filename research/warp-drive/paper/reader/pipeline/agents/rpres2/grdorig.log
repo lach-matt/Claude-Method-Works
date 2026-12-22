@@ -1,0 +1,10 @@
+pointer line 121 chars; rows 6 ; chapter now 10614 lines
+pointer line 115 chars; rows 18 ; chapter now 11019 lines
+ea095bf66a0f61fac4a3aed9acaa4045  chapters/87-ten-l5.md
+11019 chapters/87-ten-l5.md
+--- lint --chapters
+chapters: 62 file(s), 5464 label(s) defined, 0 hit(s)
+--- assemble --check
+labels 5464, computations cited 0, problems 0
+--- in-memory assembled lint
+[] 0

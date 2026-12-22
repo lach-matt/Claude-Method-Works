@@ -1,0 +1,6 @@
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/sdn/dnconst.py:333: RuntimeWarning: overflow encountered in scalar multiply
+  e1 = (2 * (c['Lambda0p'] * c['M1'] + c['Lambda0']) * eps + T * c['Jhat'] * (c['Lambda2'] * eps + c['L2'] * e0)) \
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/sdn/dnconst.py:335: RuntimeWarning: overflow encountered in scalar multiply
+  e2 = e0 + 2 * (c['b_inf'] + 1) * e1 / c['b_min']
+/tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/sdn/dnconst.py:342: RuntimeWarning: overflow encountered in scalar multiply
+  out += [e0 < RHO, c['Jhat_inv'] * e1 <= 0.5, e1 * (1 + 2 * (c['Jhat'] + 1) / c['b_min']) <= 0.5]

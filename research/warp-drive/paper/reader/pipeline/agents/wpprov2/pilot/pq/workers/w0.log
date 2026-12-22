@@ -1,0 +1,9 @@
+2026-12-12T23:01:27Z w0 worker start (pid 21904, nice 19, autogroup /autogroup-20432 nice 10, min free 4000 MB, chunk timeout 14400 s)
+2026-12-12T23:21:07Z L00/c00000 cells 1 cpu 262.7 s (262.72 s/cell) wall 1178 s VmHWM 124 MB failed 0 sha 5cfeaef12c228c3d
+{"level": 0, "leaves": 1, "hot": 0, "tol": "thr", "cases": {"1A": {"k3_upper": 4048.166256955363, "hot": 0, "cells": 1}}, "time": "2026-12-12T23:21:09Z"}
+DONE
+2026-12-12T23:21:10Z w0 refine level 0 rc=0
+2026-12-12T23:21:10Z w0 run complete (DONE.json): exit
+2026-12-12T23:23:18Z w0 worker start (pid 26529, nice 19, autogroup /autogroup-20432 nice 10, min free 4000 MB, chunk timeout 14400 s)
+2026-12-13T00:44:32Z l4 L00/c00000 cells 1 computed cpu 1157.8 s (1157.82 s/cell) VmHWM 105 MB failed 0 sha a97b3b287958b58a
+2026-12-13T00:44:33Z w0 run complete (DONE.json): exit

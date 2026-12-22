@@ -1,0 +1,6 @@
+- [IEEE19] Microprocessor Standards Committee of the IEEE Computer Society, *IEEE Standard for Floating-Point
+  Arithmetic*, IEEE Std 754-2019 (revision of IEEE Std 754-2008), IEEE, Piscataway, NJ (2019).
+  doi:10.1109/IEEESTD.2019.8766229
+- [NIST15] National Institute of Standards and Technology, *Secure Hash Standard (SHS)*, Federal Information
+  Processing Standards Publication 180-4, U.S. Department of Commerce, Gaithersburg, MD (2015).
+  doi:10.6028/NIST.FIPS.180-4

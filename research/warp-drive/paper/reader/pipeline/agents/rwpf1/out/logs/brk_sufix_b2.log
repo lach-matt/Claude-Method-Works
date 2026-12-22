@@ -1,0 +1,15 @@
+start 2026-12-13T04:45:53Z avail 9427MB cwd /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/breaks/b2: python3 /tmp/claude-0/-home-user-Claude-Method-Works/36602a96-aefb-52fa-89f4-29a4ab038dc7/scratchpad/rwpf1/breaks/b2/sufix.py
+{
+ "enclosure_ok": false,
+ "positive": true,
+ "on_seam": 0.125,
+ "far": 2.0,
+ "lipschitz_max": 0.9375000000000125,
+ "lipschitz_bound": 0.9375,
+ "continuity_ok": true,
+ "control_centre_caught": true,
+ "const_ok": true,
+ "pass": false
+}
+CPURUN rc 0 cpu_user 0.3 cpu_sys 0.2 wall 3.9 maxrss_MB 136
+end 2026-12-13T04:45:58Z rc 0

@@ -1,0 +1,5 @@
+cells 2048 terms per cell 625 ; F-contiguous blocks: True
+float sum of squares vs exact, relative: min -2.545e-16  max 2.762e-16  (in U: -2.3 .. 2.5)
+smallest margin of the returned upper bound: 9.158e-15 relative (cell 959)  [negative = not contained]
+smallest margin of the returned lower bound: 9.418e-15 relative (cell 1029)
+cell with the max upper bound: 1951, its margin 1.030e-14

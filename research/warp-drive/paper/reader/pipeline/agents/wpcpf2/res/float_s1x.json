@@ -1,0 +1,34 @@
+{
+ "run": "runs/s1x_v1_cpf2",
+ "name": "cpf2",
+ "seed": 1,
+ "cells": [
+  {
+   "chunk": "L00/c00234",
+   "id": 937,
+   "mhere": 1,
+   "checks": 90,
+   "fails": [],
+   "min_ratio": 1.066289321451395
+  },
+  {
+   "chunk": "L01/c00000",
+   "id": 0,
+   "mhere": 1,
+   "checks": 90,
+   "fails": [],
+   "min_ratio": 1.0276947576312814
+  },
+  {
+   "chunk": "L01/c00000",
+   "id": 4,
+   "mhere": 1,
+   "checks": 90,
+   "fails": [],
+   "min_ratio": 1.0137710706925966
+  }
+ ],
+ "checks": 270,
+ "fails": 0,
+ "cpu": 101.244626691
+}

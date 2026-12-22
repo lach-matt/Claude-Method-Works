@@ -1,0 +1,22 @@
+The numbers α, β, ρ are fixed face by face, with no condition on how they vary with the face, and so are the forms of
+[[lem:tl5-hfj-face]] (b); so a function of t formed with them, such as 𝔵_r(t) or a supremum over Σ₁(t, v*) of a function
+of the point formed with C_S^E, need not be measurable. From here on the integral of a function F ≥ 0 over an interval
+of t or over a face is its upper integral: the least integral, possibly +∞, of a measurable function G ≥ F. A least one
+exists, as the infimum of a sequence of such functions whose integrals tend to the infimum of all of them is one. For a
+measurable F it is the integral of F, as F is such a G and every such G has at least its integral. It has three
+properties. (i) It is monotone in F and in the interval or the face, positively homogeneous and subadditive, as a
+measurable G ≥ F is one on a smaller set as well and G₁ + G₂ ≥ F₁ + F₂ when G₁ ≥ F₁ and G₂ ≥ F₂. (ii) If f is measurable
+and f ≤ F, then ∫ f ≤ ∫ F, as ∫ f ≤ ∫ G for every measurable G ≥ F. (iii) If f, g ≥ 0 are measurable and f ≤ F g, then
+∫ f ≤ (∫ F²)^(1/2) (∫ g²)^(1/2); and (∫ (F₁ + F₂)²)^(1/2) ≤ (∫ F₁²)^(1/2) + (∫ F₂²)^(1/2) for F₁, F₂ ≥ 0. For let H, H₁
+and H₂ be measurable functions at least F², F₁² and F₂² with the least integrals; then f ≤ H^(1/2) g and (F₁ + F₂)² ≤
+(H₁^(1/2) + H₂^(1/2))², and the inequalities of Cauchy–Schwarz and of Minkowski for these measurable functions give
+both. The proofs above and below use these integrals in no other way: at each t they bound the integral over a face of a
+measurable function through suprema over the face and integrals over it of measurable functions, or through (iii), and
+they integrate the bound over t by (ii) and expand it by (i); 𝒮 is monotone, subadditive and positively homogeneous by
+(i) and (iii); and constants are compared through their integrands at each t, by (i). In the argument of the proof of
+[[prop:tl5-hf-linear]] with a function s ≥ 0 that need not be measurable, as in route (𝔯) of [[def:tl5-hff-constants]],
+the bulk is the integral of a measurable function whose positive part f satisfies f ≤ e^(−φ) 2Ω̂² s (√e_o + √c √e_i).
+Then f is the sum of f √e_o/(√e_o + √c √e_i) and f √c √e_i/(√e_o + √c √e_i), both put 0 where e_o = e_i = 0, which are
+measurable and at most e^(−φ) 2Ω̂² s √e_o and e^(−φ) 2Ω̂² s √c √e_i; and (iii) on the faces Σ₁(t, b′) and Σ₂(a′, t) and
+(ii) in t bound their integrals by Y times the two terms of 𝒮, as there. So the statements above and below hold as
+written with these integrals.
