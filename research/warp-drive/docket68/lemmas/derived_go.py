@@ -9,8 +9,8 @@ seed_derive.py D3 gives there.  Labels: computed (exact unless marked), deduced,
      lam/sqrt(mu0) = 5.949/sqrt(L); the core boundary x_K = 1 sits at r_K = (sqrt 72/L)^(1/4) sqrt(mu0) (hf_core5);
      the wave's metric amplitude there is a := (lam/sqrt(mu0)) A r_K^(-3/2) with A = 1.  growth5's two points are
      reproduced as the control (L = 100 at lam = 10 l5: 2.52; L = 1000: 1.89; the record's regime, lam/sqrt(mu0) =
-     0.1 at L = 100: 0.25).  At lam_P: copper (L = 102.4) 1.50, the example README (60.9) 1.60, r0 = 20 ell (808.5)
-     1.16, the Earth cap (917.2) 1.14.  hf_mirror5 X9 recorded the high-frequency regime as ending near a = 1.2.
+     0.1 at L = 100: 0.25).  At lam_P: copper (L = 102.4) 1.50, the example README (60.9) 1.60, r0 = 20 ell (801.7)
+     1.16, the Earth cap (920.6) 1.14.  hf_mirror5 X9 recorded the high-frequency regime as ending near a = 1.2.
   D2 (computed, numerical; pinned) The record's own scheme (hf_mirror5's, on hf_core5's domain: seed 1, A = 1, the
      record's envelope on [1/2, 7/2], the slices continued to x_K = 1) run by growth5.run at the derived point, with
      growth5's own breakdown criterion (a second zero of the round spheres' outgoing expansion persisting over 0.01 in
@@ -19,12 +19,18 @@ seed_derive.py D3 gives there.  Labels: computed (exact unless marked), deduced,
        1.42; W >= 0 at the core boundary from 1.5625; the slice solve fails at 1.81-1.86.
      - The example README (60.9, 0.762): a second zero for one step at 1.45 (a transient the criterion excludes); W >= 0
        at the boundary from 1.5125; the solve fails at 1.725.
-     - r0 = 20 ell (808.5, 0.209): a second zero persists from v = 1.833 to 2.02 (Ny = 20; 1.8326 at Ny = 28), again
-       over 2.09-2.14; W < 0 at the boundary throughout, and the run reaches v = 4.5.  After the break its mass aspect
-       at past null infinity, which the mass law fixes from the data alone (to second order 1 + (2/9) A^2 int (env^2 +
-       lam^2 env'^2) = 1.202; the record's control run sits 0.005 from its own), swings by about 0.1 and differs
-       between the grids (1.460 and 1.183 at v = 4.5): not a converged solution past the break.
-  D3 (computed) Grids: copper at Ny = 20 and 28, the breakdown agreeing to 0.005; r0 = 20 ell at 20 and 28, to 0.0003.
+     - r0 = 20 ell (801.7, 0.210): a second zero persists from v = 1.838 to 2.08 (Ny = 20; 1.8374 to 2.06 at Ny = 28),
+       again over 2.10-2.15 and 2.18-2.19; W < 0 at the boundary throughout (at most -1.44), and the run reaches
+       v = 4.5.  After the break its mass aspect at past null infinity, which the mass law fixes from the data alone
+       (to second order 1 + (2/9) A^2 int (env^2 + lam^2 env'^2) = 1.202; the record's control run sits 0.005 from its
+       own), swings by 0.1 to 0.2 and differs between the grids (1.472 and 1.179 at v = 4.5): not a converged solution
+       past the break.
+       [Item 626: rerun at the window's top's anchor, 801.7 l5^2 (M: "rerun derived_go and mots545").  The runs at
+       the old top's 808.5 are kept on record, superseded, as r0=20ell-808.5: the second zero from 1.833 to 2.02
+       (1.8326 at Ny = 28), again over 2.09-2.14, W at most -1.50, the mass aspect 1.460 and 1.183 at v = 4.5.  The
+       verdict is the same at both anchors.]
+  D3 (computed) Grids: copper at Ny = 20 and 28, the breakdown agreeing to 0.005; r0 = 20 ell at 20 and 28, to 0.0003
+     (0.00014 at 801.7, 0.00025 at the old top's 808.5).
   D4 (deduced) What it decides.  At the record's own derived point the record's scheme gives no approximant on D_T
      either: at the small end's two anchors it fails both clauses of its premise before the shell's peak; at the large
      end's anchor it fails the one-zero clause at the peak, the boundary staying outflow, and its run past the break
@@ -36,12 +42,11 @@ seed_derive.py D3 gives there.  Labels: computed (exact unless marked), deduced,
      one-zero clause fails on these slices only by the angular shift's term, and the outer horizon is the only
      marginally trapped surface of any shape wherever the boundary is outflow, so no inner one forms.  What stops the
      scheme at the small end is the causal clause (the boundary inflow from 1.5625 and 1.5125).  At the large end
-     nothing stops it but the run's convergence past 1.833.
-  [Item 624, the audit: the large end's two anchors are seed_derive D3's at the window's top, and they moved with it
-     -- r0 = 20 ell from 808.5 to 801.7 l5^2, the Earth cap from 917.2 to 920.6 (the small end's are in l5 and do not
-     move).  POINTS and the banked runs stay at 808.5 and 917.2, the anchors at 13.964 um: at 801.7 the amplitude is
-     1.157 (lam/sqrt(mu0) = 0.210) against 1.155 (0.209), the Earth cap's unchanged at 1.137.  The runs at the new
-     anchors are not made (about 75 minutes at Ny = 20 and 28); D2-D4 are the old top's.]
+     nothing stops it but the run's convergence past 1.838.
+  [Item 624, the audit, and 626: the large end's two anchors are seed_derive D3's at the window's top, and moved with
+     it -- r0 = 20 ell from 808.5 to 801.7 l5^2, the Earth cap from 917.2 to 920.6 (the small end's are in l5 and do
+     not move).  The audit recorded the runs as the old top's; 626 reran r0 = 20 ell at 801.7 at both grids (1593 s
+     and 3634 s), and D1-D4 are now the new top's.]
 
 What this does not claim: anything about the event horizon or the exterior (growth5's measurement is of the round
 spheres inside the seed's horizon, in the scheme's gauge); a theorem (a run of a scheme is not one); the large end's
@@ -55,7 +60,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 G5 = os.path.join(HERE, "..", "n1star", "growth5.py")
 DATA = os.path.join(HERE, "data", "derived_go_runs.json")
 LAM_P = (64*math.pi**2/3)**(1/3)
-POINTS = {"copper": 102.4, "example": 60.9, "r0=20ell": 808.5, "earth": 917.2}   # seed_derive D3, at lam_P
+POINTS = {"copper": 102.4, "example": 60.9, "r0=20ell": 801.7, "earth": 920.6}   # seed_derive D3, at lam_P (626)
+POINTS_OLD_TOP = {"r0=20ell-808.5": 808.5, "earth-917.2": 917.2}  # at 13.964 um, before 624; kept on record
 MUT = {}
 
 
@@ -114,8 +120,12 @@ PINNED = {    # the runs of 2026-10-20 (data/derived_go_runs.json): breakdown, e
     "copper_20x16": dict(v_break=1.398438, end="scheme failed at v = 1.8125: LinAlgError", int_Kv=0.3972),
     "copper_28x16": dict(v_break=1.403226, end="scheme failed at v = 1.8589: LinAlgError", int_Kv=0.4037),
     "example_20x16": dict(v_break=1.5125, end="scheme failed at v = 1.7250: LinAlgError", int_Kv=0.588),
-    "r0=20ell_20x16": dict(v_break=1.832865, end="complete", int_Kv=1.0127),
-    "r0=20ell_28x16": dict(v_break=1.832615, end="complete", int_Kv=1.0123),
+    # the runs of 2026-12-22 (item 626) at the window's top's anchor, 801.7
+    "r0=20ell_20x16": dict(v_break=1.837571, end="complete", int_Kv=1.0227),
+    "r0=20ell_28x16": dict(v_break=1.837428, end="complete", int_Kv=1.0224),
+    # the old top's runs (808.5), superseded and kept on record
+    "r0=20ell-808.5_20x16": dict(v_break=1.832865, end="complete", int_Kv=1.0127),
+    "r0=20ell-808.5_28x16": dict(v_break=1.832615, end="complete", int_Kv=1.0123),
 }
 
 
@@ -156,6 +166,13 @@ def checks():
             c, e = PINNED["r0=20ell_20x16"]["v_break"], PINNED["r0=20ell_28x16"]["v_break"]
             ok["D3 the breakdown agrees between Ny = 20 and 28: copper to 0.005, r0 = 20 ell to 0.0003"] = (
                 a is not None and b is not None and abs(a - b) < 0.01 and abs(c - e) < 0.001)
+            new, old = ("r0=20ell_20x16", "r0=20ell_28x16"), ("r0=20ell-808.5_20x16", "r0=20ell-808.5_28x16")
+            same = all(k_ in R for k_ in new + old) and all(R[k_]["end"] == "complete" for k_ in new + old)
+            same &= all(max(st[5] for st in R[k_]["steps"]) < 0 for k_ in new + old)
+            same &= all(abs(PINNED[a_]["v_break"] - PINNED[b_]["v_break"]) < 0.01 for a_, b_ in zip(new, old))
+            same &= [R[k_]["cfg"]["L"] for k_ in new + old] == [801.7, 801.7, 808.5, 808.5]
+            ok["D2 the anchor moved with the window's top (626): at 801.7 as at the old top's 808.5, complete, the "
+               "boundary outflow throughout, the break within 0.01"] = same
     return ok
 
 
@@ -198,7 +215,7 @@ if __name__ == "__main__":
     if "--run" in sys.argv:
         i = sys.argv.index("--run")
         name, Ny = sys.argv[i + 1], int(sys.argv[i + 2])
-        L = POINTS[name]
+        L = {**POINTS, **POINTS_OLD_TOP}[name]
         G = g5()
         rec = G.run(L, lam_hat(L), Ny, 16)
         R = load()

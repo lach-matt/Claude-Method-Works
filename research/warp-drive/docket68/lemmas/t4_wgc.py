@@ -54,11 +54,11 @@ where marked; not verified by a separate session); 2026-12-22.
      constants review's figure, it moves by +0.1 doubling).  For hypercharge (g' = e m_Z/m_W =
      0.3436, on shell) the form would reach under the absolute ceiling only if position 2's hypercharge sector has no
      new physics below 1.46 TeV (1.29 TeV for e).  Neither is decided here.
-  K7 (deduced; for M) The status.  Under 441 no row rests on a conjecture, so this is a named reading, proposed as
+  K7 (deduced; M's at 626) The status.  Under 441 no row rests on a conjecture, so this is a named reading,
      H-WGC-CEILING: position 2's G is at most alpha hbar c/m_e^2 = 2^141.580 times ours, with our alpha and electron
-     mass.  Seated or not is M's.  With 237's floor it would hold position 2's G within 99.70 doublings, and it moves
-     no row's status: no register row rests on a ceiling on position 2's G (wbound and weight_address stand in the
-     theorem's T1 list, under no row).
+     mass.  Proposed at 625, seated by M at 626 (M-WGC-SEATED).  With 237's floor it holds position 2's G within 99.70
+     doublings, and it moves no row's status: no register row rests on a ceiling on position 2's G (wbound and
+     weight_address stand in the theorem's T1 list, under no row; t4_wgc joins it at 626).
 
 What this does not show.
   - The conjecture is a conjecture.  The review's abstract says its variations, some "much stronger", are "satisfied
@@ -67,8 +67,9 @@ What this does not show.
     take D = 5 (gamma = 2/3, kappa5^2 = 8 pi G5); the record holds no bulk U(1) coupling, so that form is not computed.
   - The magnetic form fixes no coefficient, and position 2's Lambda_NP is not known.
   - Position 2's own alpha and masses are not known (226); K3's ceiling is the 2P reading, matter at ours.
-  - No cypher run: the four ceilings' coordinates would repeat wbound Z6's one-hot table.  Whether the reading enters
-    the cypher program (614) is put to M.
+  - No finite-cell run: the four ceilings' coordinates would repeat wbound Z6's one-hot table.  [Item 626: under 614
+    the reading enters the cypher program through its native indexes instead -- a claim contract with its open
+    conditions, the electric form as a registered equation with a dimension check, and the two works (CW-128).]
 
 Imports wbound.py (and through it bulk5_index.py, p2_gravity.py) by path; reads captures/PDG-2026.tsv.
 Stdlib + sympy.  python3 t4_wgc.py [--selftest | --mutants]
@@ -315,7 +316,7 @@ def checks(o):
     ok &= 1450 < m["thr_y"] < 1475 and 1280 < m["thr_e"] < 1300 and b["abs"] < m["em_log2"] < b["wgc"]
     add("K6 the magnetic form, order of magnitude: with Lambda_NP = m_W, G2 <~ 2^106.05 G, between the absolute and the "
         "electric ceilings; under the absolute one only if Lambda_NP >= 1.46 TeV (hypercharge), 1.29 TeV (e)", ok)
-    add("K7 with 237's floor the named reading would hold position 2's G within 99.70 doublings",
+    add("K7 with 237's floor the named reading (seated at 626) holds position 2's G within 99.70 doublings",
         "%.2f" % (b["wgc"] - b["floor"]) == "99.70")
     return res
 

@@ -240,3 +240,22 @@ arXiv:2201.08380, 10.1103/RevModPhys.95.035003. The papers themselves were read 
   "for the lightest charged particle", (III) "for the state with smallest mass/charge ratio".
 - The Reissner-Nordström extremality relation, G M² = Q²/(4πε₀), is computed in `lemmas/t4_wgc.py` K2, not read.
 
+
+## 626: the two works' journal identifiers, checked at Crossref
+
+Before both works entered the cypher program's bibliography index (collaboration PR #53), each DOI was looked up in
+the DOI registry (Crossref, through the doi.org metadata route), 2026-12-22.
+
+| work | DOI | what Crossref returns |
+|---|---|---|
+| AMNV | 10.1088/1126-6708/2007/06/060 | "The string landscape, black holes and gravity as the weakest force"; Arkani-Hamed, Motl, Nicolis, Vafa; JHEP 2007, issue 06, page 060, issued 2007-06-15 |
+| HHRR | 10.1103/RevModPhys.95.035003 | "Weak gravity conjecture"; Harlow, Heidenreich, Reece, Rudelius; Rev. Mod. Phys. 95, 035003, published 2023-09-06 |
+
+- AMNV's DOI was not in the record before (625 gave the journal reference from INSPIRE's reference lists). Crossref
+  confirms it, and the publisher's page, iopscience.iop.org/article/10.1088/1126-6708/2007/06/060, carries it.
+- The journal titles the review "Weak gravity conjecture"; its arXiv title is "The Weak Gravity Conjecture: A
+  Review". The bibliography index keeps the arXiv title, the version that was read.
+- The ceiling's inputs are unchanged from 625 (CODATA 2022 through scipy 1.17.1; PDG 2026 at its source md5s).
+- T5 (626) uses one outside figure beyond 625's: CODATA 2022's Planck length, 1.616255(18)e-35 m, read in the same
+  NIST tables (scipy 1.17.1 `_codata.py`, md5 f65f9f0e...). `lemmas/t5_gravity_first.py` K6 checks it against them.
+  T5's other source is the record's own constants paper (`paper/constants26/PAPER.md`, section 3).

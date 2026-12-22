@@ -2002,9 +2002,10 @@ NOTE_545_SOURCE = ("  [Item 545] The inner marginally trapped surface investigat
                    "544's sentence is withdrawn.  What stops the record's scheme at the small end is its core "
                    "boundary turning inflow (copper from v = 1.5625, the example README from 1.5125): the passage at "
                    "the physical wavelength stays named theorized (Part E).  At the large end the boundary stays "
-                   "outflow and one horizon holds; the run past v = 1.83 is not converged.  Mitigation, measured: at "
-                   "lam_P a seed of mu0 >= 808.5 l5^2 keeps the core boundary outflow through the shell (808.5 on two "
-                   "grids, 1000), every seed up to 750 turning it inflow before the shell ends (300 at v = 1.82, 500 "
+                   "outflow and one horizon holds; the run past v = 1.84 is not converged.  Mitigation, measured: at "
+                   "lam_P a seed of mu0 >= 801.7 l5^2 keeps the core boundary outflow through the shell (801.7 on two "
+                   "grids, the anchor at the window's top since 626; 808.5 at the old top; 1000), every seed up to "
+                   "750 turning it inflow before the shell ends (300 at v = 1.82, 500 "
                    "at 2.50, 650 at 2.18, 750 at 2.13); seed_derive D2 allows the larger seed.  No status moves")
 NOTE_545_SETTLE = ("  [Item 545] At the physical wavelength no inner marginally trapped surface forms on the record's "
                    "slices (mots545): the formed hole has one horizon there, where the scheme computes with its core "
@@ -2487,7 +2488,9 @@ def lemma_selftests():
               # item 545: the inner marginally trapped surface investigated exhaustively
               "mots545.py",
               # item 548: the asymmetric settling, the row beside SETTLEs and SETTLE
-              "settle_asym.py"):
+              "settle_asym.py",
+              # item 626: H-WGC-CEILING seated, a named reading on which no row rests (T4, item 625)
+              "t4_wgc.py"):
         mod = _load(os.path.join(HERE, "lemmas", f), "wt_" + f[:-3])
         with contextlib.redirect_stdout(io.StringIO()):
             out[f] = mod.selftest()

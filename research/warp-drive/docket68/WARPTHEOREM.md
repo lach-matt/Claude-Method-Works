@@ -1031,7 +1031,8 @@ Adelberger et al.'s 68 % bound. They cannot. No row moves.
   - **One not restated.** `derived_go` and `mots545` run at `seed_derive`'s large-end anchors at the old top, 808.5
     and 917.2 l₅². At the new top these are 801.7 and 920.6. 801.7 lies between `mots545`'s measured 750 (inflow)
     and 808.5 (outflow), so r₀ = 20ℓ's own side of that threshold is not computed at the new top. The runs at the
-    new anchors (about 75 minutes) are not made, and both files say so.
+    new anchors (about 75 minutes) are not made, and both files say so. *[Item 626: made on your word; the boundary
+    stays outflow at 801.7, the same verdict, and the old top's runs are kept on record.]*
   - **Documents.** This file's live sections (the statement, energy at both ends, the work left) follow, as do
     `MEASURE-TERM.md` (the Majorana rows are now above the top) and `SETTLE-PROOF.md`. The other dated write-ups keep
     their figures, as they did at 620.
@@ -1059,6 +1060,59 @@ under 441 it is at most a named reading. No row moves.
   showed no new physics below about 1.5 TeV. Its coefficient is not fixed, so neither is decided.
 - **For you.** Proposed as a named reading, H-WGC-CEILING: position 2's G at most αħc/m_e² = 2^141.580 times ours,
   with our α and m_e. With 237's floor it holds position 2's G within 99.70 doublings.
+  *[Item 626: seated by you (M-WGC-SEATED), a named reading on which no row rests; `t4_wgc.py` joins the theorem's
+  T1 list, and the reading enters the cypher program as a claim contract with its equation and works.]*
+
+**Item 626: H-WGC-CEILING seated, the two lemmas rerun, and T5** (M: "Yes, seat it, rerun derived_go and mots545,
+then T5").
+- **The seat (M-WGC-SEATED).** H-WGC-CEILING is listed with your readings under Named hypotheses, and `t4_wgc.py`
+  joins the theorem's T1 list. No row rests on it.
+- **Into the cypher program (614, 619).** The collaboration's PR #53 enters the reading through the program's
+  native indexes (main ba46bec; acceptance 33/33, 1,120 unit tests; CI green; `collab/HANDOFF-LEDGER.md` CW-128):
+  - the electric form, αħc q² ≥ G m², as a registered equation with a dimension check;
+  - a claim contract that keeps the conjecture, its four-dimensional form and position 2's constants as open
+    conditions;
+  - the two works in the bibliography index, their DOIs checked at Crossref (`verify-619/VERIFY-SOURCES.md`, 626).
+
+  It is not a finite-cell binding: T4 found a table of its ceilings would repeat a one-hot table already void as
+  evidence. The program's gate refuses to close any obligation without reviewed evidence, so nothing closes.
+- **The reruns (computed).** `derived_go` reran r₀ = 20ℓ at the window's top's anchor, 801.7 l₅², at Ny = 20 and
+  28 (1593 s and 3634 s). `mots545` reran its scan there. The same verdict holds as at the old top's 808.5:
+  - the run completes, and the core boundary stays outflow throughout (W at most −1.44; −1.50 at 808.5);
+  - the second zero sets in at v = 1.8376 and 1.8374 on the two grids (1.8329 and 1.8326 before);
+  - the scan's 71 slices give the same summary, one marginally trapped surface on each;
+  - past the break the mass aspect still does not converge (1.472 and 1.179 at v = 4.5).
+
+  So 624's open point closes. r₀ = 20ℓ's own seed is on the outflow side, and the measured threshold now runs from
+  750 to 801.7. The old top's runs are kept on record, superseded, as `r0=20ell-808.5`.
+- **T5, the gravity-first basis in four and five dimensions** (`lemmas/t5_gravity_first.py` K0–K8, selftest 8/8,
+  mutants 5/5). Read from the record's own constants paper: Theorem 2 (a), c = (Għ/ℓ²)^(1/3); Proposition 4, no
+  preferred triple. In the record ℓ is the bulk radius, so the Planck length is written l_P.
+  - **Four dimensions (exact).** c = (Għ/l_P²)^(1/3). The one relation 3 ln c − ln G − ln ħ + 2 ln l_P = 0 solves
+    for each of the four.
+  - **Five dimensions (exact).** The bulk's Planck length l₅³ = ħG₅/c³ gives c = (G₅ħ/l₅³)^(1/3). Its relation
+    3 ln c − ln G₅ − ln ħ + 3 ln l₅ = 0 prefers no triple either.
+  - **The two agree (exact).** With the record's G₅ = gGℓ, l₅³ = g l_P² ℓ and G₅ħ/l₅³ = Għ/l_P², so the bulk's form
+    returns the plane's c at every ℓ and under each G₅ reading.
+  - **(H)'s bit in both (exact).** A bit takes 4 ln2 l_P² of the plane's horizon (exactE's A_bit). It takes 4 ln2 l₅³
+    of the bulk hole's 3-area (area_law5 A1). The cell is fixed by the resolution unit alone, and c does not enter.
+  - **On your reading of the Planck length as the qubit** (551, M-PLANCK-QUBIT). The record's count puts 4 ln2 =
+    2.77 Planck areas to a bit, so one Planck area holds 0.361 of a bit. A bit needs a square of side 1.665 l_P on
+    the plane and a cube of side 1.405 l₅ in the bulk.
+  - **SI (computed).** CODATA 2022's l_P (1.616255e-35 m) returns c. At ℓ_H, the dark-energy tie and the top,
+    l₅ = 5.59e-27, 1.25e-25 and 1.405e-25 m, and (G₅ħ/l₅³)^(1/3) returns c to 1e-14.
+  - **The record's universes in this basis.** Each one shares our ħ and c (225 A), so each lies on one line of
+    constant c, with l_P going as G^(1/2). Position 2P (G × 2, l_P × √2, ℓ × √2) keeps c in both forms, with
+    l₅ × √2. The reading of 2P that would move c, l_P changed at our G and ħ, was excluded at 227 because it breaks
+    the shared SI. Under it c would go as l_P^(−2/3) on the plane, or as l₅^(−1) in the bulk at fixed ℓ.
+- **For you.** Carrying T5 into the register would add one clause beside (H):
+
+  > In the gravity-first basis the speed of light is c = (Għ/l_P²)^(1/3) on the plane and (G₅ħ/l₅³)^(1/3) in the
+  > bulk, one value. A bit takes 4 ln2 cells of the resolution unit at either end: l_P² on the plane, l₅³ in the
+  > bulk. The basis moves no figure (Corollary 2) and prefers no triple (Proposition 4).
+
+  It is an identity, not a conjecture, so it is not a named reading. It moves no row's status. Whether the register
+  carries it is yours.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
@@ -3103,6 +3157,11 @@ after items 423-424 moved six rows to derived; RECON and ENCODE are 437's.]* *Co
 - M-ONE-LIGHT-CONE (328), M-ACCOUNT-BEFORE-VERIFY (330), M-UPDATE-STALE-NOW (331), M-HOLD-IS-THE-FACE (334),
   M-ENERGY-STAYS (336), M-ARRIVAL-FOR-THE-MATH (340), with your guess A (H-ARRIVAL-FORMS-THE-FACE),
   M-SOURCE-IN-THE-MAP (344), M-SOURCE-LAST (345), M-SOURCE-BY-END (346), M-PLANCK-ENDS (353).
+- **H-WGC-CEILING, seated by you at 626 (M-WGC-SEATED).** Position 2's G is at most αħc/m_e² = 4.1656e42 = 2^141.580
+  times ours, the weak gravity conjecture's electric form (Arkani-Hamed, Motl, Nicolis and Vafa; Harlow, Heidenreich,
+  Reece and Rudelius) with our α and electron mass (`lemmas/t4_wgc.py` K0-K7). A conjecture, so a named reading under
+  441: no register row rests on it. With 237's floor (`wbound`) it holds position 2's G within 99.70 doublings, and it
+  binds under the relative reading only.
 
 **The board's, to be overruled by you at any point:**
 - ~~H-HOLD-IS-THE-FACE~~ (331), confirmed by you as M-HOLD-IS-THE-FACE (334).

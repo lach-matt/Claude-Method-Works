@@ -60,7 +60,7 @@ wavelength, investigated exhaustively.  It does not form.  Labels: computed (exa
        10 l5, mu0 = 1000 l5^2         1.40-1.68      29       28               9           0        28      27    5.93
        lam_P, copper (102.4)          1.30-1.80      51       26              10           0        26      26    5.92
        lam_P, the example README (60.9) 1.30-1.73      35       17              10           0        17      17    5.90
-       lam_P, r0 = 20 ell (808.5)     1.60-2.30      71       71              47           0        71      71    5.70
+       lam_P, r0 = 20 ell (801.7)     1.60-2.30      71       71              47           0        71      71    5.70
      226 slices: on all 163 with the boundary outflow the search finds one marginally trapped surface, the outer
      apparent horizon, strictly stable; 162 are unique of any shape by the sweeps.  The 163rd (10 l5 at mu0 = 1000,
      v = 1.671, two steps before the slice solve fails) sweeps completely, but one leaf's expansion between the nodes
@@ -76,15 +76,17 @@ wavelength, investigated exhaustively.  It does not form.  Labels: computed (exa
      makes the scheme itself unstable (it fails at v = 0.39).
   M10 (computed; pinned) Mitigation at the small end.  What stops the scheme at the least seeds is its core boundary
      turning inflow, not an inner surface.  At lam_P on larger seeds (growth5.run, the same envelope, its breakdown
-     criterion): a seed of mu0 >= 808.5 l5^2 keeps the core boundary outflow
-     through the shell (r0 = 20 ell's own run, both grids, W at the boundary at most -1.50; mu0 = 1000, at most -3.59),
+     criterion): a seed of mu0 >= 801.7 l5^2 keeps the core boundary outflow
+     through the shell (r0 = 20 ell's own run, both grids, W at the boundary at most -1.44; 808.5's, at the old top,
+     at most -1.50; mu0 = 1000, at most -3.59),
      and every seed up to 750 l5^2 turns it inflow before the shell ends: 300 at v = 1.82, 500 at 2.50 (2.53 at Ny =
      28), 650 at 2.18 (2.19), 750 at 2.13 -- not monotone below the threshold.  So the record's scheme stays valid
      through the shell at the small end on a seed some 8 to 13 times the least (copper 102, the example README 61
      l5^2).  seed_derive D2 lets a seed exceed the least, since escape falls as it grows.
-     [Item 624, the audit: r0 = 20 ell's seed is seed_derive D3's at the window's top, 808.5 l5^2 at 13.964 um and
-     801.7 at 10.607 um.  801.7 lies between the 750 measured inflow and the 808.5 measured outflow, so which side
-     r0 = 20 ell's own seed is on at the new top is not computed here; the threshold's two measured sides stand.]
+     [Item 624, the audit, and 626: r0 = 20 ell's seed is seed_derive D3's at the window's top, 808.5 l5^2 at 13.964
+     um and 801.7 at 10.607 um.  The audit found 801.7 between the 750 measured inflow and the 808.5 measured outflow,
+     its side not computed; 626 reran it (derived_go, both grids, and M8's scan): outflow throughout, the scan's
+     summary the same as at 808.5.  The old top's scan is kept on record as r0=20ell-808.5.]
   M11 (READ) Prior art.
      - Booth, Chan, Hennigar, Kunduri and Muth (2210.15685v2, p. 17): "self-intersecting MOTSs may also be found in D =
        5 Schwarzschild and they are qualitatively the same as in D = 4"; p. 49: "a family of closed, self-intersecting
@@ -137,7 +139,8 @@ MITIG = os.path.join(HERE, "data", "mots545_mitigation.json")
 LAM_P = (64*math.pi**2/3)**(1/3)
 POINTS = {"L100_10l5": (100.0, 1.0), "L1000_10l5": (1000.0, 10/math.sqrt(1000)),
           "copper": (102.4, LAM_P/math.sqrt(102.4)), "example": (60.9, LAM_P/math.sqrt(60.9)),
-          "r0=20ell": (808.5, LAM_P/math.sqrt(808.5))}
+          "r0=20ell": (801.7, LAM_P/math.sqrt(801.7)),                 # the window's top's anchor (626)
+          "r0=20ell-808.5": (808.5, LAM_P/math.sqrt(808.5))}           # the old top's, superseded, kept on record
 FIELDS = ("w", "w_y", "w_x", "q", "q_y", "q_x", "b", "b_y", "b_x", "F", "F_y", "F_x", "G", "G_y", "G_x")
 NEED = ("w", "q", "q_x", "q_y", "b", "b_y", "b_x", "G", "G_y", "G_x", "F", "F_y", "F_x")
 MUT = set()
@@ -594,7 +597,7 @@ def legendre_identity():
     return sp.simplify(Y*L(Y) - 2*g2(Y) + L(u)/u**3) == 0
 
 
-PINNED = {    # M8, the runs of 2026-10-21 (data/mots545_scans.json)
+PINNED = {    # M8, the runs of 2026-10-21 (data/mots545_scans.json); r0=20ell's rerun at 801.7, 2026-12-22 (626)
     'L100_10l5': dict(n=40, valid=21, nz2=10, nzW2=0, not_one=0, unique_valid=21,
                       lam1_min=5.89, past=19, past_one=19),
     'L1000_10l5': dict(n=29, valid=28, nz2=9, nzW2=0, not_one=0, unique_valid=27,
@@ -605,6 +608,10 @@ PINNED = {    # M8, the runs of 2026-10-21 (data/mots545_scans.json)
                     lam1_min=5.9, past=18, past_one=18),
     'r0=20ell': dict(n=71, valid=71, nz2=47, nzW2=0, not_one=0, unique_valid=71,
                      lam1_min=5.7, past=0, past_one=0),
+}
+PIN_OLD = {    # M8 at the old top's anchor, 808.5 (kept on record; item 626 reran it at 801.7)
+    'r0=20ell-808.5': dict(n=71, valid=71, nz2=47, nzW2=0, not_one=0, unique_valid=71,
+                           lam1_min=5.7, past=0, past_one=0),
 }
 PIN_RES = {    # M9
     'copper_28x16': dict(n=16, valid=13, nz2=13, nzW2=0, not_one=0, unique_valid=13,
@@ -669,6 +676,9 @@ def checks(fast=False):
         ok["M8 unique of any shape by the sweeps on 162 of the 163; on the 63 slices past the premise one each"] = (
             sum(a["unique_valid"] for a in S5) == 162 and sum(a["past"] for a in S5) == 63
             and sum(a["past_one"] for a in S5) == 63 and min(a["lam1_min"] for a in S5) > 5)
+    ok["M8 the old top's scan (808.5), kept on record, reads back as pinned; the new top's (801.7) gives the same "
+       "summary"] = (all(k in R and summary(R[k]) == pin for k, pin in PIN_OLD.items())
+                     and "r0=20ell" in R and summary(R["r0=20ell"]) == PIN_OLD["r0=20ell-808.5"])
     if PIN_RES:
         ok["M9 the resolution scans read back as pinned"] = all(
             k in R and summary(R[k]) == pin for k, pin in PIN_RES.items())
@@ -686,11 +696,14 @@ def checks(fast=False):
         ok["M10 the mitigation runs read back as pinned"] = all(
             k in Mt and {kk: Mt[k][kk] for kk in pin} == pin for k, pin in PIN_MIT.items())
         dg = load(os.path.join(HERE, "data", "derived_go_runs.json"))
-        r0w = [max(st[5] for st in dg[k]["steps"]) for k in ("r0=20ell_20x16", "r0=20ell_28x16") if k in dg]
-        ok["M10 at lam_P: every seed up to 750 l5^2 turns the core boundary inflow inside the shell; 808.5 (both "
-           "grids) and 1000 never"] = (
+        keys = ("r0=20ell_20x16", "r0=20ell_28x16", "r0=20ell-808.5_20x16", "r0=20ell-808.5_28x16")
+        r0w = [max(st[5] for st in dg[k]["steps"]) for k in keys if k in dg]
+        seeds = [dg[k]["cfg"]["L"] for k in keys if k in dg]
+        ok["M10 at lam_P: every seed up to 750 l5^2 turns the core boundary inflow inside the shell; 801.7 (both "
+           "grids; 808.5 at the old top) and 1000 never"] = (
             all(d["wex_first"] is not None and d["wex_first"] < 3.5 for d in Mt.values() if d["L"] <= 750)
-            and Mt.get("L1000_Ny20", {}).get("wex_first", 0) is None and len(r0w) == 2 and max(r0w) < 0)
+            and Mt.get("L1000_Ny20", {}).get("wex_first", 0) is None and len(r0w) == 4 and max(r0w) < 0
+            and seeds == [801.7, 801.7, 808.5, 808.5])
     return ok
 
 
