@@ -879,6 +879,32 @@ to agree. No register row moves.
   - two errors in the working list, the Naylor–Sasaki DOI and the Cognola–Elizalde–Zerbini title, were corrected
     against Crossref and arXiv (the collaboration's `literature/vacuum-energy-works.md`).
 
+**Item 617, T1: the paper's Table 1 against the record's 26** (`lemmas/t1_table1.py` Y0–Y5, selftest 10/10, mutants
+3/3). You said "Continue", and the board took up the queue of 551–552. T1 compares the hierarchy paper's 26 with the
+record's own table, `address26` A2, and with the instruments that fix ℓ from them. No register row moves.
+- **The set (computed, exact).** The paper's 26 slots map one to one onto the record's 26 coordinates. Its tiers
+  (4, 10, 6, 6) and the record's groups (6, 4, 6, 4, 2, 3, 1, `p2_indep` I7's count) are two partitions of one set.
+- **The values (computed).** Each pair is compared in one convention: the cosmological entry as ρ_Λ/ρ_Pl, the paper's
+  Λℓ² being 8π times it, and the hypercharge coupling as g′²/4π.
+  - Eleven agree to the rounding: the nine charged-fermion masses, m_H and v, the same PDG 2026 numbers.
+  - The three neutrino masses are unmeasured in the record and a benchmark in the paper.
+  - Twelve differ by source: the CKM entries (PDG 2024 against 2026); the PMNS entries (NuFIT 6.0 against PDG 2026,
+    sin²θ₂₃ 0.470 against 0.533, the octant); the two electroweak couplings (0.12 % and 0.21 %); α_s (the record's
+    electroweak fit 0.1187 against the world average 0.1180); the cosmological entry (0.16 %).
+- **The floor's inputs (computed).** The run that fixes ℓ_H (`qb_baez`, `ell_higgs` H3) takes m_H 125.09, m_t 172.57
+  and α_s 0.1180. Those are not the record's own table, which holds 125.13 and 172.60 as the paper does.
+  - At the run's inputs: the quartic's zero 3.637e10 GeV, ℓ_H 0.611 nm, the statement's floor.
+  - At the table's masses with the world-average α_s, which are the paper's inputs: 3.544e10 GeV, ℓ_H 0.661 nm. The
+    example README's figures there are r_h 4.051e-22 m and E 3.542e10 J, against 3.94781e-22 m and 3.63442e10 J.
+  - At the table's own α_s, 0.1187: ℓ_H 0.041 nm, sixteen times lower.
+  - Across m_t's 0.27 GeV the floor runs 0.035 to 8.7 nm. The dark-energy tie moves by 0.02 % (7.428 to 7.430 μm),
+    and the window's top by nothing.
+- **What it decides (deduced).** No row moves: ℓ is not fixed (380), every row holds across the window, and the
+  floor is a reading of the Higgs tie whose inputs are the record's choice. Two findings, proposed for you:
+  1. The statement's floor rests on inputs older than the record's own table. At that table's masses it is 0.661 nm.
+  2. The floor's α_s must be named. The record's table holds the electroweak fit (`address26`: "not the world
+     average"), and the run the world average, and the two put the floor a factor 16 apart.
+
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
 withdraws its own word "free": ℓ is not yet fixed, which is a statement about the board, not the theory. No runs.
