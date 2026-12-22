@@ -840,6 +840,32 @@ moves: the theorem holds for every ℓ in the window.
   acceptance 32/32, CI green (`collab/HANDOFF-LEDGER.md` CW-124). There your hypothesis is true by extensivity, its
   cell being the measure term's own row. The open condition, no classical offset, is no coordinate of the index.
 
+**Item 616: the offset index** (`lemmas/offset_index.py` O0–O6, selftest 7/7, mutants 3/3). You asked at 615 for an
+offset index and approved it at 616. For each cell the record has, it asks where the plane's offset comes from: how the
+record fixes it, what a measure term of our bulk fields would put there (item 614), and the field content the two need
+to agree. No register row moves.
+- **The cells (computed, exact).** The bulk index's unit cell of twenty-four (items 245–246: i whole steps of 2b, j
+  thirds of 2P, three laws), each at G × 2^g with tension and offset × 2^s and ℓ × 2^−(g+s)/2 (`bulk5_index.py` K1).
+  Also position 2, the far side of our plane at clause (B), of radius 2ℓ.
+- **How the record fixes each offset.** In the unit cell, with the tension: the positions keep the offset's ratio to
+  it. `bulk5_index.py` K7 calls that ratio an unseen axis, so this is a construction, not your ruling. At position 2
+  the offset is derived, half ours (322's B = 0, solved again here).
+- **The content factor (computed, exact).** A measure term of our fields goes as ℓ⁻⁴. Against the record's offset:
+  - in the unit cell the field content needed is 4^−i of ours, whatever j and the law. Our plane, the two other
+    laws and the whole 2P line (twelve cells) need exactly our content; the twelve one 2b step away need a quarter;
+  - at position 2 the factor is 8 or 16, by how its term enters the side totals (`ell_cocycle.py` C5).
+- **The unseen axis filled (computed, exact).** If every plane's offset is its measure term with our fields, the
+  offset's ratio to the tension is 4^i: kept along 2P, four times larger per 2b step. λ is then the same in every cell,
+  where under the kept ratio each 2b step halves λ² (`ell_de.py` D4). The two readings differ exactly on 2b.
+- **What it decides (deduced).**
+  - On our plane and the 2P line, a measure term with our fields can be the whole offset.
+  - On a 2b cell it can be so only with a quarter of our content per step, or else the kept ratio gives way and the
+    measure term fills K7.
+  - At position 2 the offset is derived, so its side must carry 8 or 16 times our content: other fields than ours.
+  - Wherever the content is not the one needed, the difference is that plane's classical offset.
+  *[The board's 615 reply said the 2b steps "conflict". That conflict is with the kept-ratio construction of K7, not
+  with a ruling.]*
+
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
 withdraws its own word "free": ℓ is not yet fixed, which is a statement about the board, not the theory. No runs.
