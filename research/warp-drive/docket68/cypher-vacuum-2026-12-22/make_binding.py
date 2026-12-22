@@ -5,9 +5,12 @@ is the index as first declared.  Version 2 (VACUUM-DE-v2.binding.json) adds the 
 found in exactly the hypothesis's geometry: the bulk vacuum energy for a single de Sitter brane in AdS5, which two
 groups computed to vanish, coded exact.  Version 3 (VACUUM-DE-v3.binding.json) codes that row uncertain, because
 the same authors' follow-up finds the zero holds on the conformally related cylinder while the actual metric
-carries a non-zero measure term.  Full citations and the coding of every row are in VACUUM-DE.md.  Stdlib only.
+carries a non-zero measure term.  Version 4 (VACUUM-DE-v4.binding.json, item 614) replaces that row with the measure
+term itself, read in full: the fermion row's c4 gives rho/rho_Lambda = (c4/16 pi^2)(L_DE/l)^4, in the match class for
+l from 2.02 um to the window's top and high below (lemmas/ell_cocycle.py).  Full citations and the coding of every row
+are in VACUUM-DE.md.  Stdlib only.
 
-Usage: python3 make_binding.py [1|2|3]
+Usage: python3 make_binding.py [1|2|3|4]
 """
 import itertools
 import json
@@ -56,6 +59,12 @@ SOURCES = {
     "naylor_sasaki_enoo_v3": {"edition": "as naylor_sasaki_enoo; Moss, Naylor, Santiago-German, Sasaki, PRD 67, 125010",
                               "locator": "zero on the conformal cylinder; actual metric: cocycle term non-zero",
                               "generator": GEN + " (version 3); coded from the abstracts", "coding": "uncertain"},
+    "mnss2003_match": {"edition": "Moss, Naylor, Santiago-German, Sasaki, PRD 67, 125010 (2003)",
+                       "locator": "eq. (40), Table II, Majorana c4 = 167/3840; ell from 2.02 to 13.96 um",
+                       "generator": GEN + " (version 4); ell_cocycle C4, ratio 1.0e3 to 0.44", "coding": "exact"},
+    "mnss2003_high": {"edition": "Moss, Naylor, Santiago-German, Sasaki, PRD 67, 125010 (2003)",
+                      "locator": "eq. (40), Table II, Majorana c4 = 167/3840; ell from 0.611 nm to 2.02 um",
+                      "generator": GEN + " (version 4); ell_cocycle C4, ratio 1.2e17 to 1.0e3", "coding": "exact"},
     "mvv2023": {"edition": "Montero, Vafa, Valenzuela, JHEP 02 (2023) 022",
                 "locator": "the dark dimension: rho_Lambda ~ lam^4/R^4, R about a micron",
                 "generator": GEN + "; a proposal, its coefficient fitted", "coding": "uncertain"},
@@ -75,6 +84,8 @@ ROWS = [
 ]
 ROWS_V2 = [([5, 1, "horizon", "meso", 4, "low"], "naylor_sasaki_enoo")]  # one dS brane in AdS5: zero
 ROWS_V3 = [([5, 1, "horizon", "meso", 4, "low"], "naylor_sasaki_enoo_v3")]  # the same row, uncertain
+ROWS_V4 = [([5, 1, "horizon", "meso", 4, "match"], "mnss2003_match"),       # the measure term, upper window
+           ([5, 1, "horizon", "meso", 4, "high"], "mnss2003_high")]         # the measure term, lower window
 CANDIDATES = {
     "H": ([5, 1, "horizon", "meso", 4, "match"],
           "M's hypothesis: a bulk field (606), coefficient fixed (608), in 607's dS bulk ending at a horizon"),
@@ -85,9 +96,11 @@ CANDIDATES = {
 
 
 def binding(version=1):
-    rows = ROWS + {1: [], 2: ROWS_V2, 3: ROWS_V3}[version]
-    extra = {1: set(), 2: {"naylor_sasaki_enoo"}, 3: {"naylor_sasaki_enoo_v3"}}[version]
-    sources = {k: v for k, v in SOURCES.items() if not k.startswith("naylor_sasaki_enoo") or k in extra}
+    rows = ROWS + {1: [], 2: ROWS_V2, 3: ROWS_V3, 4: ROWS_V4}[version]
+    extra = {1: set(), 2: {"naylor_sasaki_enoo"}, 3: {"naylor_sasaki_enoo_v3"},
+             4: {"mnss2003_match", "mnss2003_high"}}[version]
+    optional = ("naylor_sasaki_enoo", "mnss2003")
+    sources = {k: v for k, v in SOURCES.items() if not k.startswith(optional) or k in extra}
     return {
         "schema": "cypher-binding/0.3",
         "name": "vacuum-energy-mechanisms-item609" + ("" if version == 1 else "-v%d" % version),

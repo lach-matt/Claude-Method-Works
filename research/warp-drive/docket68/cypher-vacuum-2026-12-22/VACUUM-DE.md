@@ -165,6 +165,34 @@ end: a second brane or a compact direction (Hc, supported here only by proposals
 None of this is read beyond the abstracts and one search excerpt; the papers themselves are the next thing to read
 before any of it enters the theorem.
 
+## 6a. Version 4, after the measure term was read in full (item 614)
+
+Section 6 rested on abstracts. Reading Moss, Naylor, Santiago-German and Sasaki in full (`../measure-term-2026-12-22/`,
+`lemmas/ell_cocycle.py`) replaced row 9. The cylinder's zero is not the one-plane result. In the actual metric the
+cocycle's c4 term is a tension shift of exactly the tie's form, rho = (c4/16 pi^2) hbar c/l^4. For the Majorana row,
+c4 = 167/3840, which the authors do not flag, rho/rho_Lambda = 2.754e-4 (L_DE/l)^4. That is in the match class from
+2.02 um to the window's top (0.44 there) and in the high class below 2.02 um (1.2e17 at the floor). Version 4 codes
+the two parts as two exact rows, (5, 1, horizon, meso, 4, match) and (5, 1, horizon, meso, 4, high), both from that
+row, and drops version 2's and 3's row 9.
+
+What the program returned (`SUMMARY-v4.json`, census `CENSUS-v4.tsv`):
+
+- H, the hypothesis: CONDITIONAL, true, by extensivity. Its cell is now an exact row, the measure term's own: a
+  calculable five-dimensional vacuum energy bounded by the horizon, at l in the window, of the dark energy's size.
+- H0, the bare bulk: UNDECIDED, admitted by no language from any rows, in this version as in every other.
+- Hc, a compact direction: UNDECIDED; no language from the exact rows, four with the two proposals counted.
+- H4, a four-dimensional field: UNDECIDED; algebra, geometry, order and statistics from the exact rows (two non-row
+  cells have more); information alone holds out.
+- The census returns true for exactly the eight exact rows and UNDECIDED for the other 316 cells. The rows still
+  demand no cell beyond themselves. H's true is that its cell is a row, not that other rows demand it, and
+  `rank_census.py` counts no languages for a row.
+
+What the true means and does not. The coordinates say what kind of mechanism a row is and how large its energy is at
+its own length. The measure term is such a mechanism with that size, so the hypothesis's cell exists in established
+physics. Whether the measure term is the whole of our dark energy is a further condition, that the classical tension
+carries no offset (`lemmas/ell_cocycle.py` C6 (1)). That condition is no coordinate of the index, and the program
+cannot decide it.
+
 ## 7. Limits
 
 - The coding is the board's, unreviewed by M's choice at 609; row 9 is coded from abstracts.
