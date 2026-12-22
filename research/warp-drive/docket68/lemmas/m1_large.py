@@ -66,8 +66,8 @@ at item 356; deduced where marked; not verified by a separate session; not seate
      elliptic problem is solved; b4_static S2's singular surface belongs to eq. (17)'s static bulk, which this is not.
      The bulk's far edge is FW's boundary condition, "the metric tends to the Poincare horizon of AdS" (FAR's Q8, 355).
      Classical control (computed): the background's curvature in five-dimensional Planck units is 40 (l5/ell)^4 = 40
-     (l_P/ell)^(8/3), with l5^3 = l_P^2 ell -- 1.2e-78 at the window's floor, 13 at its top; below 1% of the Planck
-     scale for ell >= 22.4 l_P, w <= 189.1 of the window's 196.885 doublings.  The large hole adds less at its face
+     (l_P/ell)^(8/3), with l5^3 = l_P^2 ell -- 1.2e-78 at the window's floor, 6.25 at its top; below 1% of the Planck
+     scale for ell >= 22.4 l_P, w <= 189.1 of the window's 196.092 doublings.  The large hole adds less at its face
      (12/r0^4 on the plane, r0 >= 10 ell where the large end is controlled).  Through the faces: a static region with a
      non-degenerate Killing horizon extends smoothly through it (Racz and Wald; standard-not-READ), and FW's metric
      functions, smooth in the polar pair (r, tau) and independent of tau, are smooth functions of r^2 (Whitney's
@@ -160,7 +160,7 @@ QUOTES = ("R_AB = - 4/ell^2 g_AB", "phi_max -> 0 in the continuum limit", "E_ab 
           "the Hawking temperature and entropy for the RSII black hole have the same")
 C_LIGHT, G_N, H_PL = 299792458.0, 6.67430e-11, 6.62607015e-34
 HBAR = H_PL / (2 * math.pi)
-ELL_MAX, W_TOP = 10.607e-6, 196.885
+ELL_MAX, W_TOP = 10.607e-6, 196.092                   # the window's top and width (624; 13.964e-6, 196.885 before)
 F_FLW = (1, -1.062, 0.554, -0.120)                              # AFPY eq. (15), the fit to FW's data
 _MOD, _C = {}, {}
 
@@ -424,7 +424,7 @@ def report(o):
         print("     %-7s %s" % (nm, " ".join("%+.3g" % v for v in c[nm])))
     print("   tangential tail rho^5 (G) / (lambda M) -> %.4g" % c["tail"])
     d = o["m5"]
-    print("M5 40 (l5/ell)^4: %.2g at the floor, %.2g at the top (ell = %.3f l_P); 1%% at ell = %.1f l_P, w = %.1f; "
+    print("M5 40 (l5/ell)^4: %.2g at the floor, %.3g at the top (ell = %.3f l_P); 1%% at ell = %.1f l_P, w = %.1f; "
           "the flux's bound %.2g of sigma (from parts %.2g)" % (d["floor"], d["top"], d["top_over_lP"], d["ell_1pc"],
                                                                d["w_1pc"], d["bath"], d["bath_parts"]))
     print("M6 (U, V) -> (-U, -V) an isometry of the axisymmetric Kruskal form: %s" % o["m6"]["isometry"])
@@ -463,8 +463,8 @@ def checks(o):
         and all(v < 0 for v in c["tang"]) and c["tail"] < 0 and all(abs(c["tang"][i + 1]) < abs(c["tang"][i])
                                                                     for i in range(len(c["tang"]) - 1)))
     d = o["m5"]
-    add("M5 the background's curvature in 5D Planck units 1.2e-78 at the floor, 13 at the top; 1% at 22.4 l_P, w = "
-        "189.1", "%.2g" % d["floor"] == "1.2e-78" and "%.2g" % d["top"] == "13" and "%.1f" % d["ell_1pc"] == "22.4"
+    add("M5 the background's curvature in 5D Planck units 1.2e-78 at the floor, 6.25 at the top; 1% at 22.4 l_P, w = "
+        "189.1", "%.2g" % d["floor"] == "1.2e-78" and "%.3g" % d["top"] == "6.25" and "%.1f" % d["ell_1pc"] == "22.4"
         and "%.1f" % d["w_1pc"] == "189.1")
     add("M5 (estimate) the state: the outgoing flux's density near the face at most g* (l_P ell/r0^2)^2/(5760 pi) of "
         "sigma, 1.2e-9 at r0 = 10 ell, ell = 22.4 l_P, g* = 106.75 -- the closed form and the blackbody's parts agree",

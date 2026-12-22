@@ -32,7 +32,7 @@ matter law.
      G-weighting of exponent about 1/67 (1/34), a number the record does not compute.  The control: other addresses near
      ours fitted the same way give |z|/x from 5 % to 67 % -- (5, -3), (-10, 10), (20, 0), (0, 20), (-30, -30), (40, 40)
      in (i, j) -- so landing on G's ray is the destination's own, not nearness to ours.  Under it position 2's address is
-     centred on 2a-2P but spread: log2 G over 139 (69) doublings; the destination family weighs 8.5e-5 (1.7e-4).
+     centred on 2a-2P but spread: log2 G over 138 (69) doublings; the destination family weighs 8.5e-5 (1.7e-4).
   A4b (computed) The trade along each ray, scanned in strength x: as x grows, position 2's G rises to the ceiling, its
      spread falls (about 2/x doublings on G's ray) and the destination's weight falls (about 2^(-x W) once the mean has
      passed it): 7.6e-5, 8.2e-6, 3.8e-8, 2.0e-13, 2.8e-30, 4.5e-59 at x = 0.02, 0.05, 0.1, 0.2, 0.5, 1 (G's ray,

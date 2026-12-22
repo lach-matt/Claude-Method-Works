@@ -20,10 +20,10 @@ standard (not READ here), M's.  Worked in the conversation; not verified; not se
   C3 (computed; standard values, not READ) A crystal: its Bravais lattice (one of 14), its basis (Z and the site as
      integer fractions), its size as whole numbers of cells, and its defects as (cell, site, new Z or a vacancy).  One
      cubic centimetre of copper, a perfect fcc block of 27,662,517 cells a side (a = 3.615 A), is 174 bits; its energy at
-     the small end 2.0 J (ledger.e_small).  Its spacing is not in it: the count of cells is.
+     the small end 2.2 J (ledger.e_small).  Its spacing is not in it: the count of cells is.
   C4 (computed; estimate where marked) A real piece.  At 99.99 % purity the block holds 8.49e18 foreign atoms, each a
-     defect label of about 151 bits: N ~ 1.3e21 bits (estimate), E5 ~ 7.7e12 J, 1 % of the copper's own m c^2 and far
-     under its crossover N* = 1.37e24 (encode_read E4) -- the object can pay for its own README.
+     defect label of about 151 bits: N ~ 1.3e21 bits (estimate), E5 ~ 8.5e12 J, 1 % of the copper's own m c^2 and far
+     under its crossover N* = 1.19e24 (encode_read E4) -- the object can pay for its own README.
   C5 (computed; deduced) Invariance across the 26-lattice.  The README holds integers only (checked: no real number
      enters).  Moving the electron's mass coordinate halves every atomic length in Planck units (encode_read E1); the
      README is unchanged, and the copy built under position 2's 26 is the same count of cells of position 2's own
@@ -281,7 +281,7 @@ def selftest(quiet=False):
           and dec[2] == [(29, (0, 0, 0))] and abs(e_small(len(c)) - 2.23) < 0.01)
     ok.append(c3); say("C3 1 cm^3 copper: %d cells a side, %d bits, decoded exactly: %s" % (n, len(c), c3))
     d, per, N, E, mc2 = real_piece()
-    c4 = 1.2e21 < N < 1.6e21 and 0.005 < E / mc2 < 0.02 and N < 1.37e24
+    c4 = 1.2e21 < N < 1.6e21 and 0.005 < E / mc2 < 0.02 and N < 1.19e24
     ok.append(c4); say("C4 99.99 %% copper: N = %.2g bits, E5 = %.2g of m c^2, under N*: %s" % (N, E / mc2, c4))
     ints = all(ch in "01" for ch in c)
     # C5: one real coordinate must not survive the encoder

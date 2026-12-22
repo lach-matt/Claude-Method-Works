@@ -32,7 +32,7 @@ M's 109, 162, 390.  Labels: computed (exact unless marked), deduced, READ, M's.
      - A magnetic throat is held open (traversable) only by the negative energy of the charged fermions' field-line
        circles (MMP; in five dimensions MM's AdS3 energy): E(l) = r^3/(G l^2) - c2/(8 L), L the circle's length.
      - The circle closes through the space outside, so L = l + d, d the return path.  For any finite d, E has a
-       minimum: one universe, MM's corridor.  At 1 m on our plane it is l = 3.0e5 m, binding 7.3e32 J, held only below
+       minimum: one universe, MM's corridor.  At 1 m on our plane it is l = 4.1e5 m, binding 7.3e32 J, held only below
        5.6e-9 K.  The binding falls as the return path grows: 6.3e22 J at a light-year, 6.3e12 J at 1e10 light-years.
      - Between two different spacetimes there is no return path.  Each field line runs from infinity in one to infinity
        in the other (section 19), so L is infinite, the negative energy is zero, and dE/dl = -2 r^3/(G l^3) < 0 for
@@ -160,7 +160,7 @@ def checks(o):
              "3.5e18 T, the horizon field itself", "%.2g" % a["S"] == "4.2e+77" and "%.2g" % b["S"] == "8.4e+77"
              and "%.2g" % a["B_one"] == "3.5e+18" and abs(a["B_one"] / a["B_T"] - 1) < 1e-12),
             ("G3: with the return path infinite (two spacetimes) dE/dl = -2 r^3/(G l^3) < 0: no minimum; one universe "
-             "at 1 m: l 3.0e5 m, binding 7.3e32 J, below 5.6e-9 K; the binding falls with the return path",
+             "at 1 m: l 4.1e5 m, binding 7.3e32 J, below 5.6e-9 K; the binding falls with the return path",
              th["no_min"] and "%.2g" % th["p"]["l"] == "4.1e+05" and "%.2g" % th["p"]["Eb_J"] == "7.3e+32"
              and "%.2g" % th["p"]["Tmax"] == "5.6e-09" and all(bd[ds[i]] > bd[ds[i + 1]] for i in range(len(ds) - 1))
              and abs(bd[0.0] / th["p"]["Eb_J"] - 1) < 1e-3)]

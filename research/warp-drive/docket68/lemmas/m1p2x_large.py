@@ -32,7 +32,7 @@ READ where marked; deduced where marked; not verified by a separate session; not
      the horizon area 0.062 (ell/r0)^2 above 4 pi r0^2 -- 6.2e-4 at r0 = 10 ell (m1_large M4), where the small end's
      entered at O(r_h/ell).  Items 320-328 are end-independent; position 2's offset x+ = 2.625e-10 J/m^3 against
      sigma/4 is smaller still at the large end, where ell is smaller and sigma larger (c8_level V7's ratio at the
-     example, 7.1e-63, an upper bound).
+     example, 4.1e-63, an upper bound).
   Y7 (computed; deduced) What remains is the README's emergence within position 2's open period, and that is how the
      README comes in -- the large end's ARRIVAL, SOURCE's (358, reading (a); reported under (c), not forced).  It is
      not idle: at the small end the README crosses within 4.79 clocks (arrival_small V2, a reading on the null-dust

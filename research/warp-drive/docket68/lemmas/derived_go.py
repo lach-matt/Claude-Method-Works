@@ -37,6 +37,11 @@ seed_derive.py D3 gives there.  Labels: computed (exact unless marked), deduced,
      marginally trapped surface of any shape wherever the boundary is outflow, so no inner one forms.  What stops the
      scheme at the small end is the causal clause (the boundary inflow from 1.5625 and 1.5125).  At the large end
      nothing stops it but the run's convergence past 1.833.
+  [Item 624, the audit: the large end's two anchors are seed_derive D3's at the window's top, and they moved with it
+     -- r0 = 20 ell from 808.5 to 801.7 l5^2, the Earth cap from 917.2 to 920.6 (the small end's are in l5 and do not
+     move).  POINTS and the banked runs stay at 808.5 and 917.2, the anchors at 13.964 um: at 801.7 the amplitude is
+     1.157 (lam/sqrt(mu0) = 0.210) against 1.155 (0.209), the Earth cap's unchanged at 1.137.  The runs at the new
+     anchors are not made (about 75 minutes at Ny = 20 and 28); D2-D4 are the old top's.]
 
 What this does not claim: anything about the event horizon or the exterior (growth5's measurement is of the round
 spheres inside the seed's horizon, in the scheme's gauge); a theorem (a run of a scheme is not one); the large end's

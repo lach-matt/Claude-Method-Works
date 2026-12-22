@@ -40,7 +40,7 @@ and estimate where marked; not verified by a separate session); 2026-10-14.
      by more than eighty orders.  A corridor that ends our universe is not the theorem's.  So the theorem requires
      E_I >= E5, ell >= ell_H: a bound from relativity (Euclidean gravity's tunnelling, its action an area difference)
      with the measured Standard Model, under 380 (nothing added between to save the vacuum).  It excludes item 380's
-     reduced-Planck value (12.28 l_P, E5 = 5.3e18 GeV) and the integer kind's floor, and keeps 0.59 nm to 13.964 um.
+     reduced-Planck value (12.28 l_P, E5 = 5.3e18 GeV) and the integer kind's floor, and keeps 0.59 nm to 10.607 um.
      The tunnelling action for the theorem's own holes is not computed here; H2's is for tidal brane holes.
   H6 (READ; deduced) The equality.  H1's fixed point drives lambda to zero where gravity becomes strong.  On our plane
      gravity becomes five-dimensional and strong at E5, so k_tr = E5 and lambda(E5) ~ 0: the Higgs tie, sitting exactly

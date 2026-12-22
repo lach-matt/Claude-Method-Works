@@ -49,7 +49,7 @@ these.  The excluded tables stand as the record of what was computed with the in
      positive a fortiori, and the verdict at C4 is unchanged.]
   P5 (estimate) The state.  The one-way object opens -- it is formed, not eternal -- so its quantum state is the
      collapse-formed one, outgoing Hawking flux without the Hartle-Hawking bath's ingoing half; m1_small N4's bath
-     (rho/sigma = 0.305, bending P1 0.92 as much as the tension) is the eternal manifold's and is dropped.  The outgoing
+     (rho/sigma = 0.254, bending P1 0.76 as much as the tension) is the eternal manifold's and is dropped.  The outgoing
      flux keeps the order: with the hole's luminosity P = E/(2 life) from hold_small L5 (greybody included), the flux's
      energy density on P1 at r = r_h, P/(4 pi r_h^2 c), is 0.24 sigma -- the same order as the bath.  C4's
      qualification (5), "C4 is classical", stands on the one-way object: near the hole the plane's quantum load is of
@@ -1166,7 +1166,7 @@ def report(o):
     print("P4 the README carries P2 past sigma/4 within %.3g m = %.3g r_h; the crossing share positive: %s" % (
         p["R"], p["R_rh"], p["share_pos"]))
     s = o["st"]
-    print("P5 luminosity %.3g W (life %.3g s); outgoing flux on P1 at r_h: %.2g sigma (m1_small N4's bath: 0.305)" % (
+    print("P5 luminosity %.3g W (life %.3g s); outgoing flux on P1 at r_h: %.2g sigma (m1_small N4's bath: 0.254)" % (
         s["P"], s["life"], s["ratio"]))
     ca = o["ca"]
     for tag in ("board", "with139"):

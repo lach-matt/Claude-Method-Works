@@ -44,7 +44,7 @@ its parent" -- and the orders are recovered; §15.5, "For an index whose graph h
      +1).  Sweeping the offset's power in the capacity (pc, N_max ~ dsigma^-pc) and the README's power in the throat's
      area (qN, 4 pi r0^2 = N^qN A_bit) over -1, 0, 1, 2: the cell opens in every order exactly when pc < 0 and qN > 0 --
      a capacity that grows with the offset, beside a throat that grows with the README -- and is closed everywhere else
-     (with qN <= 0 the regime never binds inside the window, its constant 199.07 exceeding W = 196.89).  The cypher's
+     (with qN <= 0 the regime never binds inside the window, its constant 198.28 exceeding W = 196.09).  The cypher's
      verdict and the binding sign-parity rule agree at every swept point.  The stated forms have (1, 1): with the regime
      read as a bound, the capacity's form (its offset power's sign) and the throat's bit area (its README power's sign)
      are what keep each cell closed; with the regime read as a regime, nothing has to.

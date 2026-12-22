@@ -24,7 +24,7 @@ READ, estimate.
   Y3 (computed) On our plane.  Both particles are the plane's matter, moving along a line in it.  The configuration is
      symmetric under reflection across the plane, so the orbifold keeps it, and a source on the fixed plane has its
      image coincide with it.  The ratio M_AH / sqrt(s) is therefore the flat five-dimensional 0.665.  The plane's
-     tension changes it by O((r_h/ell)^2) = 6.4e-31 at the example (scope C1).  No ray has to leave the plane and return
+     tension changes it by O((r_h/ell)^2) = 9.3e-31 at the example (scope C1).  No ray has to leave the plane and return
      (emitter E2): the collision is on the plane.  At the large end, r_h >> ell, the plane's gravity is four-dimensional
      (Randall-Sundrum), and the D = 4 figure 1/sqrt(2) applies, up to the plane's corrections in ell/r_h.
   Y4 (READ; estimate) It settles to the corridor's face.  A head-on collision carries J = 0 and is axisymmetric.  The one

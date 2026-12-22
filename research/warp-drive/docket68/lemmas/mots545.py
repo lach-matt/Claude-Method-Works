@@ -82,6 +82,9 @@ wavelength, investigated exhaustively.  It does not form.  Labels: computed (exa
      28), 650 at 2.18 (2.19), 750 at 2.13 -- not monotone below the threshold.  So the record's scheme stays valid
      through the shell at the small end on a seed some 8 to 13 times the least (copper 102, the example README 61
      l5^2).  seed_derive D2 lets a seed exceed the least, since escape falls as it grows.
+     [Item 624, the audit: r0 = 20 ell's seed is seed_derive D3's at the window's top, 808.5 l5^2 at 13.964 um and
+     801.7 at 10.607 um.  801.7 lies between the 750 measured inflow and the 808.5 measured outflow, so which side
+     r0 = 20 ell's own seed is on at the new top is not computed here; the threshold's two measured sides stand.]
   M11 (READ) Prior art.
      - Booth, Chan, Hennigar, Kunduri and Muth (2210.15685v2, p. 17): "self-intersecting MOTSs may also be found in D =
        5 Schwarzschild and they are qualitatively the same as in D = 4"; p. 49: "a family of closed, self-intersecting

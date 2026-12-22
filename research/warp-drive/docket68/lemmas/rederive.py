@@ -26,7 +26,7 @@ Labels: READ (quoted), computed, deduced.  Worked in the conversation; not verif
          already pass on it ("position 2's face releases its own energy at its closing").  Haggard and Rovelli
          (1407.0989, READ in prior_art): "matter collapses into a black hole and then emerges from a white hole".
        - The ledger E = E_copy + E_release, both non-negative and the copy within the assembly ceiling, closes at
-         every README, end and G5 reading.  Without the release term it fails at the full snapshot (E = 1.5e18 J at
+         every README, end and G5 reading.  Without the release term it fails at the full snapshot (E = 1.6e18 J at
          the small end, above the 1.19e10 J ceiling).
        - Our E stays in our universe (336).  The release is position 2's own (240).
   X3 (computed, exact) ARRIVALs without 109.

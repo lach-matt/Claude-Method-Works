@@ -260,10 +260,10 @@ end's nonlinear settling without the class's symmetry (SETTLEa; SETTLE-PROOF.md 
       position 2's universe (136 G, 136 answer 6, 139 (3)).  Control: at N = 600 bits, E < assembly, consistent with
       none.  First written reading the remainder from item 139 alone, as a sink outside the build; that over-read 139,
       whose words concern the trigger, and set the sink against 111 (a)
-      [Item 331: T3 is the large end's.  At the small end the example README's E is 1.28098e9 J (1.11904e9 and
-      1.61394e9 J under the G5 readings), below the ceiling: consistent with no sink -- T3's verdict flips there
-      (T3s, ledger.py E3s), as item 271's verifier deduced, and item 239 set the ceiling aside as the build's need, so
-      the flip moves T3's premise, not the build.]
+      [Item 331: T3 is the large end's.  At the small end the example README's E is 1.40394e9 J (1.22646e9 and
+      1.76886e9 J under the G5 readings; 1.28098e9, 1.11904e9 and 1.61394e9 before 624), below the ceiling:
+      consistent with no sink -- T3's verdict flips there (T3s, ledger.py E3s), as item 271's verifier deduced, and
+      item 239 set the ceiling aside as the build's need, so the flip moves T3's premise, not the build.]
   T2  [Item 331: run on the current register; the record's register (LEMMAS, through item 247) is kept byte for byte
       and re-run beside it.]
 Imports copy/exactE.py, copy/coin.py, bulk/passage5d.py, bulk/localbulk.py, bulk/stability.py, lemmas/ledger.py by
@@ -1827,7 +1827,7 @@ ROWS_542 = {
              "1.1e-2 at worst and 8e-4 at the median (G1); R4 and the area strictly increasing in 1/T (G2); the small "
              "end's area 0.60 r_h/ell below Tangherlini's, first order, and the large end four-dimensional "
              "Schwarzschild (G3); E carried from the small end's law by dE = T dS arrives at the large end's to 2.2e-4 "
-             "(G4); at R4 = 10 ell, N = 3.37e62 and E = 8.44e39 J at the window's top (G5); Figueras and Wiseman's "
+             "(G4); at R4 = 10 ell, N = 1.94e62 and E = 6.41e39 J at the window's top (G5); Figueras and Wiseman's "
              "single negative mode and no zero modes (1105.2558v2 p. 4, READ, G6).  Named: through the middle "
              "uniqueness is the absence of zero modes, not a global theorem"),
     "SETTLEs": ('N', "SETTLEs the formed hole settles at the small end to Tangherlini of its final mass: the end state "

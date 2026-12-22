@@ -17,7 +17,7 @@ separate session); 2026-10-14.
      is a README with fewer bits than that CFT's count of degrees of freedom, the large end one with more.
   E3 (computed) ell's window, as the record holds it: at most 10.607 um (the table-top floor on sigma, B6P-SCALE, from
      Tan et al. 2020 and Maartens-Koyama (41), READ in b6p_scale; 13.964 um until 624); at least 22.4 l_P for a
-     classical bulk (m1_large, w <= 189.9), and 8.5415 m1 = 2.0 l_P on positivity (item 197, sigma_cypher W1).
+     classical bulk (m1_large, w <= 189.1), and 8.5415 m1 = 2.0 l_P on positivity (item 197, sigma_cypher W1).
      sigma^(1/4) runs from 1.05e4 GeV at the ceiling to 1.80e18 GeV at the classical floor; N runs from 8.23e29 to 28.
   [Item 381 (ell_positivity Y1-Y5): the positivity floor ell > 8.5415 m1 = 2.0 l_P is item 197's, for position 2's
      plane held at a depth; under 275 the planes coincide everywhere, the floor has no premise and is withdrawn, and

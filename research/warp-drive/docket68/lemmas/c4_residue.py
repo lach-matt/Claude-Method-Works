@@ -19,7 +19,7 @@ all 6 orderings, R10 as before; R4's parts imported from c4_oneway's continuatio
      manifold of class C^2 with dim M >= 3. Then g is real analytic in harmonic and geodesic normal coordinates."  So a
      static brane hole that exists with a regular horizon is analytic there in the bulk, and P15's continuation follows
      -- on the brane itself by elliptic regularity up to the boundary (Morrey and Nirenberg, 1957; cited, not READ).
-     What stays is existence at r_h/ell = 8.0e-16: the small-hole limit (KTN to ~0.2 ell; Figueras-Wiseman's family down
+     What stays is existence at r_h/ell = 9.6e-16: the small-hole limit (KTN to ~0.2 ell; Figueras-Wiseman's family down
      to 0.07 ell, read at 261), disputed by Yoshino 2009 and Kleihaus et al. 2011 as 261 records; Karasik, Sahabandu,
      Suranyi and Wijewardhana (READ, gr-qc/0404015, abstract, the RS-I TeV brane, not ours): "We find a solution with a
      regular horizon but its asymptotic expansion in the mass also contains half integer powers."  That is the
@@ -142,7 +142,7 @@ all 6 orderings, R10 as before; R4's parts imported from c4_oneway's continuatio
      beyond 4.9 r_h, the bending below 1% beyond 8.4 r_h.]
   R12 (deduced) The ledger.  Closed: (2) both halves, (3), (4), (6), (8) (as an effective metric), (9), (10), (11), (12),
      the inner horizon's exterior, the vacuum reading.  Stated, not closable by the board: small brane holes' existence
-     at r_h/ell = 8.0e-16, for the warp-order kink only (R1, the literature's); the quantum region's quantum-gravitational
+     at r_h/ell = 9.6e-16, for the warp-order kink only (R1, the literature's); the quantum region's quantum-gravitational
      form (R6); and (7), a separate session's verification, which waits on M's finalization (249).  Still bearing
      weight, derived: tension and matter read at statistics' rank (R4 (iv), P13, 292).  The form C4's question now
      stands in: clause by clause, the continuation one condition over four interiors, tension and matter at statistics'

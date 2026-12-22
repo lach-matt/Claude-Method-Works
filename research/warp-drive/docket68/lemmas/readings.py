@@ -854,7 +854,7 @@ def q25():
     small = {}
     for lab, U in (("reach", 1 + 2 * T_s), ("cover", 1.05 * (1 + 2 * T_s))):
         small[lab] = dict(U=U, mu_U2=1 / U ** 2, bound=5 / U ** 2,     # Q24's bound, mu/min(U, ell)^2 with U << ell
-                          round_ok=1 / (4 * U ** 2) + 1 / (2 * U * 1.25e15) < 1)     # F4's round margin, ell/r_h
+                          round_ok=1 / (4 * U ** 2) + 1 / (2 * U * 1.04e15) < 1)     # F4's round margin, ell/r_h
     large = {}
     for lab, U in (("reach", 2 + 2 * T_l), ("cover", 1.05 * (2 + 2 * T_l))):
         Ug = U if not MUT.get("cover_needed") else 1.0                  # the mutant: the cover read as the reach itself

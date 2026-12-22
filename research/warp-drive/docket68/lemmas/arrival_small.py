@@ -265,7 +265,7 @@ V14.]
      carries. The floor and the thresholds carry no G5: the floor is (3/2)(5 N ln2/Z)^(1/3) - 1 clocks, its only symbols
      N and Z (write_small S3, computed), and V2-V4 run in units of r_h. (3) V1-V4 are a two-derivative, flat-order
      computation: the bulk's law Einstein's, the Gauss-Bonnet coupling zero under M-ONE-LIGHT-CONE (328; 332 (Q1)), the
-     results exact at that order (337 (Q4)); the warp enters at O(r_h/ell) = 8.0e-16 (computed), first order and not its
+     results exact at that order (337 (Q4)); the warp enters at O(r_h/ell) = 9.6e-16 (computed), first order and not its
      square (317 (Q8)). (4) 211's audit in V9 ran on each question's canonical coding, as O1c's Z7 did (337, outside);
      run here under all 96 codings of each of the four questions -- every ordering of K's four values with each flip of
      t and m, 384 indexes -- none is flagged (computed). (5) V12 (e)'s rests-on, completed -- 341 (Q2)'s finding for C8

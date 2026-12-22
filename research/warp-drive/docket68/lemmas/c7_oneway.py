@@ -78,7 +78,7 @@ marked; STRUCTURAL where marked; deduced where marked; not verified by a separat
      stated.  T3/E3 are those rows' (V10 (6)), with item 239's softening.]
      (3) The far hemisphere (the C4 verifier's reading at c4_residue R8): a warp-order question; C7 is claimed at flat
      order, as M1 is, where both halves of the hole are Tangherlini's (deduced), at most (r_h/ell)^2 = 9.3e-31.
-     [Item 317 (V11 (Q8)): at O(r_h/ell) = 8.0e-16, not its square.]
+     [Item 317 (V11 (Q8)): at O(r_h/ell) = 9.6e-16, not its square.]
      (4) V4's passage now stands on c5_oneway U11 (4): every timelike and null route crosses the core; and V2's
      "position 2's face" is reached by the README as its own image under the forced map (U, V) -> (-U, -V), a
      consequence of M's 273 (c5_oneway U10, U11 (9); c4_residue R13).  [Item 317 (V11 (Q3), (Q7)): forced on 270 (a)'s
@@ -139,7 +139,7 @@ marked; STRUCTURAL where marked; deduced where marked; not verified by a separat
      [Item 319 (V12 (Q7 e)): that too is the quantum row read back -- flipping every other interior's row leaves
      96/96 at 1 (computed); nothing in V8 is a result beyond the entered row.]
      (Q7) V9 (4)'s map (U, V) -> (-U, -V) is forced on 270 (a)'s single Kruskal chart, a board reading.
-     (Q8) V9 (3): warp-order corrections enter at O(r_h/ell) = 8.0e-16 (m1_small's item-269 note), not (r_h/ell)^2
+     (Q8) V9 (3): warp-order corrections enter at O(r_h/ell) = 9.6e-16 (m1_small's item-269 note), not (r_h/ell)^2
      (computed below); negligible either way, and C7 is claimed at flat order.
      (Q4) V1's "the README is held on the horizon's 3-sphere" is C2 R1's count -- the horizon's area holding N bits --
      not a duration: nothing within the horizon lasts more than its stay (c5_oneway U12 (Q4)); V2's "hold" is the face
@@ -434,7 +434,7 @@ def checks(o):
     ok &= ["%.2f" % ag["g5"][g]["k2"] for g in (1, 1.5, 0.5)] == ["33.42", "33.28", "33.65"]
     add("V9 against the verifications (item 315): 240's words read; V1's E below the ceiling on every G5 (1.226e9, "
         "1.769e9 J); no future causal curve from position 2's exterior reaches its face; warp order at O(r_h/ell) = "
-        "8.0e-16 (item 317)", ok)
+        "9.6e-16 (item 317)", ok)
     f, E1, E2, k = sp.symbols("f E1 E2 kappa", positive=True)
     ok = sp.simplify(h["s"] - 4 * E1 * E2 / f) == 0 and sp.simplify(h["growth"] + sp.Symbol("kappa", real=True)) == 0
     ok &= "%.2g" % h["blue"] == "3.3e+14" and ["%.2g" % h["dose"][T] for T in (3.0, 1e10)] == ["2.2e-57", "2.8e-19"]

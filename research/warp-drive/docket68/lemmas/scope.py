@@ -16,7 +16,7 @@ one".  Labels: computed (exact unless marked), deduced, READ.
   C2 (computed) The domain.  The curvature scale at the horizon is x_h = l5^2 sqrt(K) = sqrt(72) (l5/r_h)^2 (K =
      72 mu^2/r^8).  A classical horizon (x_h < 0.01) needs r_h > 29.1 l5, N > 1.76e5 bits; the five-dimensional
      interior is computed for mu/l5^2 from 1e6 to 1e40 (transition5q H7), r_h >= 1e3 l5, N >= 7.12e9 bits, up to the
-     large end's onset (N_L = 5.3e60), where the large end's own interior takes over.  The example README (2.74e15
+     large end's onset (N_L = 3.1e60), where the large end's own interior takes over.  The example README (2.74e15
      bits) lies inside; a 174-bit README (r_h = 2.90 l5, x_h = 1.01) lies outside, the corridor itself Planck-scale, and
      the theorem claims nothing there.
 
@@ -99,7 +99,7 @@ def checks(o):
             "large end; the example inside (x_h 1.6e-9), a 174-bit README outside (r_h 2.90 l5, x_h 1.01)",
             "%.3g" % d["N_cl"] == "1.76e+05" and "%.1f" % d["rr_cl"] == "29.1" and "%.3g" % d["N_in"] == "7.12e+09"
             and d["ex_inside"] and not d["cu_inside"] and "%.2f" % d["rr_174"] == "2.90" and "%.2f" % d["x_174"] == "1.01"
-            and "%.2g" % d["x_ex"] == "1.6e-09" and d["N_top"] > 5.3e60)]
+            and "%.2g" % d["x_ex"] == "1.6e-09" and d["N_top"] > 3.1e60)]
     return out
 
 

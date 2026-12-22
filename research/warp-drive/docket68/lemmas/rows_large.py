@@ -22,7 +22,7 @@ not verified by a separate session; not seated); 2026-10-13.
      carries no stress (Z1t), so no matter energy lies between the horizon and any surface.  The plane's four-
      dimensional reading, its Misner-Sharp mass m(R) = (R/2)(1 - g^RR) in the area radius, is M + 93 lambda/(2000 M) on
      the horizon and M at infinity (computed; 93/250 = F(1)), so between them it reads -F(1) lambda/(8M) = -0.031
-     (ell/r0)^2 E -- negative, as at the small end, and negligible: the small end's -5.3e14 E came from gravity being
+     (ell/r0)^2 E -- negative, as at the small end, and negligible: the small end's -4.4e14 E came from gravity being
      five-dimensional at r << ell, while at the large end the plane reads four-dimensional gravity and the deficit is
      the dual stress's energy.
   B2t (READ; from m1_large) Its instance beneath the corridor at the large end: the large hole's bulk, Figueras and

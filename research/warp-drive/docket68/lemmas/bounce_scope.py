@@ -26,7 +26,7 @@ estimate, deduced, standard.  Worked in the conversation; not verified; not seat
      if "the classical trajectory of the inner horizon goes to zero quickly").
   [Item 484: B2's e-folds and B4 calculate with the semiclassical inner horizon; struck from the checks, M-NO-CAUCHY.]
   B4 (estimate) The room it gives.  If the inner horizon lingers one wavelength at a rate lambda ~ 1/r0, it has
-     about 57 e-folds at the large end: more than the 7.8-20.8 the plane requires, fewer than the 145-157 a single
+     about 57 e-folds at the large end: more than the 7.8-20.8 the plane requires, fewer than the 144-157 a single
      field would.  The estimate is the research question, not its answer; C1-C3 of BOUNCE-RESEARCH.md compute it.
 
 python3 bounce_scope.py [--selftest | --mutants]

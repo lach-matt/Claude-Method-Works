@@ -180,7 +180,7 @@ READINGS = {
     "201": ("S", "B6': our universe defined by its plane's tension and its dark-energy offset",
             ["SMS", "BDEL", "GS_DS", "DS_IN_ADS", "DS_THICK", "MK_42", "ADEL", "KAPNER", "DUFF"], "EST",
             "as a consistent, realizable model agreeing with measurement (not derivable as true, flag (b)); remains: "
-            "our sigma, offset and ell = 13.96 um meet SMS's relation with the measured G and Lambda (computed)"),
+            "our sigma, offset and ell = 10.61 um meet SMS's relation with the measured G and Lambda (computed)"),
     "R0": ("S", "the read: the README the corridor's inflow at the opening; N read from the README",
            ["DG", "BBCJPW", "KOLM"], "PART",
            "a null radiation envelope forms the brane hole (DG); remains: the shell of E(N) forming the face "

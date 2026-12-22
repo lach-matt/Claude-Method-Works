@@ -43,7 +43,7 @@ l5^2 R, so a term l5 ell R reaches one at R* = 1/(l5 ell), where x = l5/ell = 1.
 computed below is l5 sqrt(R*), the group carrying hbar^(1/3), not x.  S5 pins that wrong value.  The conclusion, the
 onset far before x = 1 and P3 what excludes it, holds a fortiori.  (Q2) "each term a positive power of x" is an
 assumption about the expansion's form, not a deduction.  (Q3) Q3 holds on the 4D form only, which does not hold at
-r_q4 = 2.8e-18 m; at the large end the onset is core_face B1's, in 5D.  (Q4) Haggard and Rovelli's criterion is q =
+r_q4 = 2.4e-18 m; at the large end the onset is core_face B1's, in 5D.  (Q4) Haggard and Rovelli's criterion is q =
 l_P R tau (their eq. (13)), not the time compared in Q4; evaluated inside on the local time q is a function of x, x ~
 31 q^2 (4D) and 34 q^2 (5D), so x = 1 comes first by an order-one factor and "only x decides" stands by that
 argument; Q4's "below 1e-29 for any hole with r0 >= ell" holds at ell's ceiling only (2 pi l_P/r0 < 1e-29 iff r0 >

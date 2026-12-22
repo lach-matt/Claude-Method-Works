@@ -27,7 +27,7 @@ propagation of a quantum field on a globally hyperbolic background.
      The plane's channel: the README as the plane's own radiation at T_H (detailed balance for a round inflow absorbed
      at the plane's share of the power), entropy (4/3) E/T; with N ln2 k T_H = (2/3) E5 (first law) the inflow is
      E5(N)/2 exactly, and tau_write = E_in / P_plane = (1 + b) of the life (hold_small L5, which counts every channel;
-     b = 0.0062 the bulk gravitons' share): 8.63e14 face clocks, 3.2e-14 s, at the example README.  The bulk's
+     b = 0.0062 the bulk gravitons' share): 8.63e14 face clocks, 2.9e-14 s, at the example README.  The bulk's
      channel, done on its own: 5D radiation absorbed on the capture ball of radius 2 r_h holds the face only at
      T_in = 1.98 T_H, tau = 2.12 lives, the inflow 1.06 E5(N).  The plane's channel is the faster, and the one the
      theorem uses; its thermal inflow saturates the 4D room bound exactly (S = (4/3) E_in / T = N ln2).  At the large

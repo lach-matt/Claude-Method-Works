@@ -27,8 +27,8 @@ deduced, M's.
      the large end's E = (S/4 pi)^(1/2) to 2.2e-4 at N = 24 and 7e-4 at N = 20: the family is one thermodynamic object,
      its two end laws joined by its own temperature, the area law S = N ln2 at every member.
   G5 (computed) E(N) through the band, at the window's top (ell = 10.607 um): N = A ell^2/(4 l_P^2 ln2), E = E_d ell
-     c^4/G.  At R4 = 10 ell the family gives N = 3.37e62 and E = 8.44e39 J against the large end's 3.38e62 and 8.45e39 J
-     at r0 = 10 ell; at its smallest member, R4 = 0.198 ell, N = 3.62e58 and E = 7.15e37 J (the anchor).
+     c^4/G.  At R4 = 10 ell the family gives N = 1.94e62 and E = 6.41e39 J against the large end's 1.95e62 and 6.42e39 J
+     at r0 = 10 ell; at its smallest member, R4 = 0.198 ell, N = 2.09e58 and E = 5.43e37 J (the anchor).
   G6 (READ) Figueras and Wiseman (1105.2558v2, READ): "we have been able to construct braneworld black holes with
      R4/ell in [0.07, 20]" (p. 3), "the inverse temperature as beta = 4 pi beta~ ell" (p. 3), and "for all our
      solutions there is a single negative mode, which for small R4/ell tends to the usual negative mode of 5d

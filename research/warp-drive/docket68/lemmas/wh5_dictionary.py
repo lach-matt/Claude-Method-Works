@@ -30,7 +30,7 @@ verified; not seated.  2026-10-16.
      Which clock each plane keeps is the convention M-CLOCK-OFFSET's hour fixes.
   W5 (computed, exact; quadrature where marked) The charged hole away from extremality, at the small end: a five-
      dimensional Reissner-Nordstrom hole on the plane, f = 1 - mu/r^2 + q^2/r^4 (the AdS term r^2/ell^2 at
-     (r_h/ell)^2 = 6.4e-31, and the plane equatorial to O(r_h/ell), as the record's small end).  Its horizons are
+     (r_h/ell)^2 = 9.3e-31, and the plane equatorial to O(r_h/ell), as the record's small end).  Its horizons are
      r_+-^2 = (mu +- sqrt(mu^2 - 4 q^2))/2, its surface gravities k_+- = (r_+^2 - r_-^2)/r_+-^3.  Inside r_- f falls
      monotonically from +infinity to 0 (f' < 0 there, exact), so every massive radial route turns at one r_min < r_-
      and passes out through the white hole into the next exterior, in a finite proper time (quadrature); every route

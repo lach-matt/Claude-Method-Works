@@ -28,7 +28,7 @@ before the shell), on the fixed background (first order in hbar), four-dimension
      The plane's multiplier c scales every term and changes no sign.
   Q5 (computed; estimate where marked) Where the multiplier makes it large.  Near the centre B -> 7M/r^3 (5D: 10 mu/r^4),
      so the first-order mass gain is 7 hbar M/(96 pi r^2); with hbar l_P^2 -> c l_P^2 = pi ell^2/8 (bounce_scope B2)
-     it equals M at r_1 = ell sqrt(7/768) = 0.0955 ell = 1.33 um -- inside ell, where the plane's hole is five-
+     it equals M at r_1 = ell sqrt(7/768) = 0.0955 ell = 1.013 um -- inside ell, where the plane's hole is five-
      dimensional and the four-dimensional dual reading no longer applies (estimate: the first-order term is past its
      validity there, but it is positive all the way in).
   Q6 (deduced) What C2 settles.  The in vacuum's negative energy sits outside 3M/2 and shrinks the outer horizon; at

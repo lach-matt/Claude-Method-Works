@@ -35,12 +35,13 @@ crossing the plane as a delta-function potential (their Tables I and II).
 The record's dark energy is the tension's detuning d sigma (D2, SMS (18)), and its tie is d sigma = lam^4 hbar c/l^4
 (D5: d sigma/(sigma - 2 d sigma) = (4 pi/3) lam^4 (l_P/l)^2). The c4 term is a tension shift of exactly that form,
 with a fixed coefficient. So if the bulk fields' measure term is the whole detuning, lam^4 = c4/(16 pi^2) per field
-(M3, computed; L_DE = 88.097 um, the Casimir lam_C = 0.08432, the window's top lam = 0.15851 at 13.964 um):
+(M3, computed; L_DE = 88.097 um, the Casimir lam_C = 0.08432, the window's top lam = 0.12040 at 10.607 um since 624,
+0.15851 at 13.964 um before):
 
 - a scalar crossing the plane (delta row): lam 0.0936, l = 8.24 um, inside the window, 1.11 lam_C;
-- a Majorana fermion on one side: lam 0.1288, l = 11.35 um, inside;
+- a Majorana fermion on one side: lam 0.1288, l = 11.35 um, above the window's top (inside before 624);
 - a Majorana fermion on both sides (twice the one-sided row, by the paper's doubling rule): lam 0.1532, l = 13.50 um,
-  inside, just below the top;
+  above the top (inside, just below the old top, before 624);
 - a Dirichlet (odd) scalar: lam 0.1687, l = 14.86 um, above the window's top;
 - a Robin (even) scalar: lam^4 = -7.33e-4, negative, an anti-de Sitter shift.
 
@@ -82,7 +83,8 @@ or 16 times our side's c4 sum: `lemmas/ell_cocycle.py` C5.]*
   one-brane result in the actual metric is not zero: at the tie it is of the dark energy's size. Row 9's magnitude was
   coded on the cylinder's zero and would need recoding.
 - The numbers are a prediction only under the conditions: for one conformal scalar on both sides, l = 8.24 um; for
-  one Majorana fermion on both sides, 13.50 um; both under the 38.6 um bound of Lee et al. and inside the window.
+  one Majorana fermion on both sides, 13.50 um; both under the 38.6 um bound of Lee et al.; the scalar inside the
+  window, the fermion above its top since 624.
 
 ## Files
 

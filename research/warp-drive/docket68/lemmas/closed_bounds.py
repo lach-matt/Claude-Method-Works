@@ -60,7 +60,7 @@ translated to these forms is the board's reading, named below.
      check.  Each is functionally independent of the rest.  Two disjoint paths to G (§16.4): through the bulk's coupling
      (SMS) and through its curvature as the window states it (ell^2 = kap / sigma); with the curvature as the sector
      states it (with the offset) the two agree exactly, and the paths disagree by exactly (sigma - 2 delta sigma) /
-     sigma -- by 2^-(the plane positivity's slack), 2^-206.457 at ours, reaching total disagreement exactly where the
+     sigma -- by 2^-(the plane positivity's slack), 2^-207.250 at ours, reaching total disagreement exactly where the
      positivity bound fails (exact rational algebra).  A universal bound is the measure of the defence two constants
      supply.
   C5 (computed; bounds.py B6, re-read) The constants leave the kind coordinate: the sixteen acting bounds in M's three

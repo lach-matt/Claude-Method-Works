@@ -130,7 +130,7 @@ marked; not verified by a separate session; not seated); 2026-10-12.
      position-2 figures are the construction's single chart (319 (Q3)); the junction's sign in V3 does not turn on
      r_h.  Its (7): V3.  The C5 verifier's Q1: the
      pairing withdrawn, the negative the quantum region's (318); Q7: the gluing map forced on the one chart; Q8: warp
-     order enters at O(r_h/ell) = 8.0e-16, C8 being a flat-order claim like C5 and C7 -- 9.2e-16 and 6.4e-16 under the
+     order enters at O(r_h/ell) = 9.6e-16, C8 being a flat-order claim like C5 and C7 -- 1.1e-15 and 7.6e-16 under the
      G5 readings (computed), r_h moving as (G5/G ell)^(1/3).
      [Item 341 (Q10): "each plane reads its own horizon" is 226's and 330's (M-P2-OWN-G), not 240's, which is about
      mass; and the two faces' unequal durations beside the construction's time symmetry rest on c_junction J3's
@@ -186,7 +186,7 @@ marked; not verified by a separate session; not seated); 2026-10-12.
      -sigma/4, coincident with ours everywhere (275); the object's interior at our tension, so no junction on our face;
      the one junction on position 2's white-hole face, rising from the opening on every reading of position 2's side
      (V3); position 2's matter -- the README -- emerging at that face and carrying it past sigma/4 where the rays cross
-     (V1, 284); every owed item closed one-way (V5); at flat order, warp order entering at 8.0e-16 (V6).  It rests on 139
+     (V1, 284); every owed item closed one-way (V5); at flat order, warp order entering at 9.6e-16 (V6).  It rests on 139
      (1)'s tensions, 273, 275 and 276, and on the verified C4, C5 and C7 for the figures V5 imports.
      [Item 341, the C8 verifier's (Q1), (Q2), (Q8), residue under 314. (Q1) "every owed item closed one-way (V5)" drops
      (d)'s condition: (d) closes on reading (i) (264 (1)), and on reading (ii) since 340 (V5's item-341 note). (Q2) The

@@ -296,7 +296,7 @@ session; not seated); 2026-10-12.
      (Q7) (U, V) -> (-U, -V) is forced on 270 (a)'s single Kruskal chart, a board reading; in Haggard and Rovelli's
      double cover the time reflection opens the white hole on another sheet unless the sheets are identified outside
      the horizon.
-     (Q8) Warp-order corrections enter at O(r_h/ell) = 8.0e-16 (m1_small's item-269 note: "the deviation first order in
+     (Q8) Warp-order corrections enter at O(r_h/ell) = 9.6e-16 (m1_small's item-269 note: "the deviation first order in
      rho_h/ell"), not (r_h/ell)^2 = 9.3e-31; negligible either way.
      (Q9) U10's smallest semiclassical hole holding the Standard Model's 106.75 species is r_h = 106.75^(1/3) l5 = 4.74
      l5, not l5, which moves reading (ii)'s seed margin from 4.8 to 109 (computed); U8 (2)'s species factor used the

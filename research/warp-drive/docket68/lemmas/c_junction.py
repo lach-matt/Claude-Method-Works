@@ -54,7 +54,7 @@ one-way re-closure is i_oneway.py.]
      blueshifted at most e^(33.4) = 3.3e14 = (pi/10)(ell/r_h) over J1's open period -- not C7's e^66980 (item 271 (3)),
      which took the face open for the write's floor.  J2's short-scale threshold is an inflow of 0.28 E; position 2's
      ambient radiation onto the face's sphere over the open period, as blackbody flux, is 6.9e-72 J at 3 K and 8.5e-34 J
-     at 1e10 K -- 80 and 41 orders of magnitude below it at the example (E = 1.281e9 J; clock 3.74e-29 s).
+     at 1e10 K -- 80 and 41 orders of magnitude below it at the example (E = 1.404e9 J; clock 3.41e-29 s).
      [Item 341 (the C8 verifier's (Q3)): J5's inflow was marked at item 277 a passage from position 2 into the corridor
      (this file's item-277 note); the C7 verifier's critic re-admitted its bound at 319, as what rays hugging the face,
      never crossing it, could deliver to what emerges, and 330 seated it -- a board reading, not M's. Barcelo's 0.28 M

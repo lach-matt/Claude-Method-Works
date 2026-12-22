@@ -17,8 +17,9 @@ Labels: proved, computed (exact), computed (numerical; with method, error contro
 4. a proof of the nonlinear statement in the class is open in the field (theorized, named).
 
 **Hypotheses.** General relativity in five dimensions. At the hole's scale the bulk's Lambda is negligible:
-r_h/ell = 8.0e-16 to 6.5e-13 at the example README (ell_si L2). At finite ell the end state is the static brane hole of
-G0s and GMID; S1 is its flat-limit statement, and G0s carries it to finite ell order by order.
+r_h/ell = 9.6e-16 to 6.1e-13 at the example README (ell_si L2; 8.0e-16 to 6.5e-13 before 620 and 624). At finite
+ell the end state is the static brane hole of G0s and GMID; S1 is its flat-limit statement, and G0s carries it to
+finite ell order by order.
 
 ## 2. Proofs
 

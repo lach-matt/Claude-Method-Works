@@ -19,11 +19,11 @@ verified by a separate session; not seated); 2026-10-11.
      2742570311524972, E = 2.405878e16 J at ours) G2 >= 4.055362e12 G, 41.883 doublings above ours.  The record already
      reads the ledger this way per position (p2_gravity's N* = (A / E1(G_u))^2).
   Z3 (computed) With the bound the plausible region is finite: 21274 lattice universes per law under the relative floor,
-     7239 under the absolute; position 2's G between 2^41.883 and the ceiling (2^196.885 / 2^98.443) times ours.
+     7239 under the absolute; position 2's G between 2^41.883 and the ceiling (2^196.092 / 2^98.046) times ours.
   Z4 (computed) Items 234 and 235 re-run on the bounded region.  234's rule: the unweighted count is now a probability,
      so (i) fails -- UNWEIGHTED: no weighting is needed.  The statistics language's maximum entropy with nothing but the
      support is uniform; position 2's address under it: log2 G = 111.71 +- 44.15 (relative) or 67.87 +- 16.31
-     (absolute); with the window share 93.30 +- 36.62 / 60.48 +- 13.42.  The record's G-weights still normalise and
+     (absolute); with the window share 93.03 +- 36.44 / 60.35 +- 13.32.  The record's G-weights still normalise and
      still press position 2 to the ceiling, but nothing now requires them.
   Z5 (computed; the matter law, an illustration) The bound falls as A^-2, and A is the build's matter-scale need, so the
      matter law moves it: for an object of one metal, whose need scales with its cohesive energy, position 2's minimum G

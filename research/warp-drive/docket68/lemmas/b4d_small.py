@@ -37,7 +37,7 @@ not verified by a separate session; not seated); 2026-10-13.
   D3 (imported) The hold.  The static localized hole stands from the arrival through the life: O3s and WRITEs (DERIVED,
      334, 336), our face damped for all advanced time (stability S6), Schlue's boundedness READ for the scalar wave.
      Near the hole it is Tangherlini (C1, verified 254), each side Einstein (B8, 328), the warp entering at first order
-     in r_h/ell = 8.0e-16 (317 (Q8)).
+     in r_h/ell = 9.6e-16 (317 (Q8)).
   D4 (computed; estimate where marked) The interior, down to the quantum region.  Inside our face the Kretschmann
      scalar is 72 r_h^4/r^8, which reaches the five-dimensional Planck curvature 1/l5^4 at r_c = 72^(1/8) (r_h l5)^(1/2)
      = 6.47e-23 m = 6.3e-3 r_h at the example (computed; l5 and r_h C2's, verified 258).  Every causal geodesic of our
@@ -84,7 +84,7 @@ not verified by a separate session; not seated); 2026-10-13.
      hole -- Tangherlini near it, each side of the coincident pair AdS far from it (far_small F2), the two joined only
      numerically for one plane (Kudoh-Tanaka-Nakamura, read in full at 254, reaching ~0.2 ell; Figueras-Wiseman's one
      smooth branch at R4/ell 0.07-20, 261 (Q1); Yoshino and Kleihaus et al. disputing the small holes, 261 (Q3)), and at
-     the example's r_h/ell = 8.0e-16 known only through its first-order deviation; the interior, D4; 273's region;
+     the example's r_h/ell = 9.6e-16 known only through its first-order deviation; the interior, D4; 273's region;
      position 2's face, D5; the closing, D6; after it, our universe holding the radiation (336).  Every cell but two is a
      row computed, derived, verified or M's: the open ones are D6's last instant and D7's core.
   D11 (deduced) The fork, put to M.  B4d at the small end is regular in five dimensions wherever classical GR is kept, on

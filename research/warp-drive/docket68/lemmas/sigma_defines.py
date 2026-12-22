@@ -11,7 +11,7 @@ the rest.
   T1 (imported) no lemma derives sigma: every chain clause is free of ell (b6_k.py B6b), and on the index of what the
      theory fixes sigma is an axis nothing determines (sigma_cypher.py C1).  A definition cannot contradict a derived
      value; there is none
-  T2 (computed) it meets every constraint: the window [1.48e53, 2.75e112] J/m^3 is not empty (sigma_cypher W1);
+  T2 (computed) it meets every constraint: the window [2.57e53, 2.75e112] J/m^3 is not empty (sigma_cypher W1);
      sigma > 0 gives G > 0 (SMS p.3, READ); 139 (1) and 200 (1) then give position 2's plane -sigma/4 and k_R = k_L/2
   T3 (computed; cypher) it individuates the gravitational sector: with one coupling (H-ONE-G5), G = kappa5^4 sigma/(48 pi)
      (SMS 19), ell^2 = 3c^4/(4 pi G sigma), k_R/k_L = 1/2, sigma2 = -sigma/4 are functions of sigma.  On an index of
@@ -20,7 +20,7 @@ the rest.
   T4 (computed) dark energy needs a second number.  With sigma alone and Randall-Sundrum's tuning, SMS (18) gives
      Lambda4 = 0 identically.  Our Lambda4 is observed (Planck, via cosmo.py: rho_Lambda = 5.84e-27 kg/m^3), so either
      (a) the definition is the pair (sigma, delta sigma) with delta sigma = rho_Lambda c^2 = 5.25e-10 J/m^3 -- at most
-     3.5e-63 of sigma -- or (b) sigma alone, with Lambda4 = 0 and dark energy a field on the plane with w > -1 strictly
+     2.04e-63 of sigma -- or (b) sigma alone, with Lambda4 = 0 and dark energy a field on the plane with w > -1 strictly
      (Z3c allows it): a prediction that w is not exactly -1.  On the universe index with Lambda4 included, information
      reports Lambda4 as adding something: sigma alone does not individuate the universe once dark energy is counted
   T5 (deduced, STRUCTURAL; flagged, not decided) with sigma a universe's key, 139 (1)'s quarter ties a destination's key
@@ -77,7 +77,7 @@ def t4_symbolic():
     c, G = 299792458.0, 6.67430e-11
     rho_L = 5.84e-27                                             # kg/m^3, Planck via cosmo.py (B1-MATTER / F1-AUDIT)
     dsig = rho_L * c**2                                          # Lambda4 c^4/(8 pi G) = rho_L c^2
-    return {"tuned": tuned, "dsig": dsig, "frac": dsig / 1.482e53}
+    return {"tuned": tuned, "dsig": dsig, "frac": dsig / 2.56824e53}             # sigma_min at the top (624)
 
 
 def universe_index(cy, with_L4=False, sigma_free_prop=False):
@@ -128,8 +128,8 @@ def checks(d):
     add("T3 control: a universe property free of sigma adds something", not d["cy"]["ctrl"]["free_prop"])
     t4 = d["t4"]
     add("T4 RS tuning gives Lambda4 = 0 identically (SMS 18); our observed dark energy needs delta sigma = rho_L c^2 = "
-        "5.25e-10 J/m^3 (<= 3.5e-63 of sigma) or a field with w > -1", t4["tuned"] == 0
-        and 5.2e-10 < t4["dsig"] < 5.3e-10 and t4["frac"] < 4e-63)
+        "5.25e-10 J/m^3 (<= 2.04e-63 of sigma) or a field with w > -1", t4["tuned"] == 0
+        and 5.2e-10 < t4["dsig"] < 5.3e-10 and t4["frac"] < 2.1e-63)
     add("T4 cypher: with Lambda4 counted, Lambda4 adds something on the universe index (sigma alone does not individuate "
         "the universe); sigma no longer a key", not d["cy"]["withL4"]["Lambda4"] and "sigma" not in d["cy"]["lkeys"])
     return res

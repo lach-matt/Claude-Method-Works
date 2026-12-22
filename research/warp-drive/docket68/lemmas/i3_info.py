@@ -2,7 +2,7 @@
 """i3_info.py -- item 542, lemmas I3s and I3: our universe's information over the hole's life.  M, 542, to the gaps:
 "add lemmas to close these gaps. nothing gets narrowed, only expanded to complete the statement".  The gap (541, A3):
 after the README's release our face radiates for the rest of its life (CLOSEs; 336), the Hawking partners stay in the
-core (b4d_small D15), and D14 ends the face at most 2.05 J and 176 bits; read semiclassically the radiation's
+core (b4d_small D15), and D14 ends the face at most 2.25 J and 176 bits; read semiclassically the radiation's
 fine-grained entropy grows toward N ln2, 1.6e13 times the end's capacity, and no row said what our universe's
 evolution then is.  Labels: computed (exact unless marked numerical), READ, deduced, theorized, M's.
 
@@ -47,7 +47,7 @@ evolution then is.  Labels: computed (exact unless marked numerical), READ, dedu
   I6 (computed, exact) The end.  At D14's end, r_h = 72^(1/4) l5 = 2.91 l5, S = 2 pi^2 (2.91 l5)^3/(4 l5^3) = 176
      bits: what the end has left to purify is at most its own 176 bits, within its capacity, not 1.6e13 times it.  So
      our universe's evolution is unitary through the life and the information leaves in the radiation; D14's choice,
-     complete evaporation or a remnant of at most 2.05 J, stays the quantum region's, and either is consistent with it.
+     complete evaporation or a remnant of at most 2.25 J, stays the quantum region's, and either is consistent with it.
   I9 (computed, exact) The large end.  There E = r0/2G and T = 1/(4 pi r0): the plane's emission gives P proportional
      to 1/E^2, so E^3 falls linearly and S = S0 (1 - t/tau)^(2/3); Page's crossing for the same 4/3 is at S = (4/7) S0,
      t = (1 - (4/7)^(3/2)) tau = 0.568 tau.  With beta/2pi = 2 r0 and |dr0/dt| = r0/(3 tau(t)), Penington's (66) puts the

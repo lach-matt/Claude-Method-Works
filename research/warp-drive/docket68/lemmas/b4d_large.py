@@ -59,7 +59,7 @@ verified; not seated.
      108.75 (an upper bound on the power), longer by 108.75/Z where the face is colder (bearing26 G3: Z = 2 at r0 = 20
      ell, ell = 10.607 um).  The life ends at the small end (close_large L3): as r0 falls through ell the face becomes
      the localized hole, the last (ell/r0)^3 of the life -- 1e-3 from r0 = 10 ell, 1.7e-9 from the Earth cap (r0 =
-     8.870 mm) -- and its end is B4ds D14's: a Planck-scale place 2.91 l5 across, at most 2.05 J and 176 bits, open to
+     8.870 mm) -- and its end is B4ds D14's: a Planck-scale place 2.91 l5 across, at most 2.25 J and 176 bits, open to
      our universe, complete evaporation or a remnant on M's rulings (imported, READING since 355).
   K7 (deduced) The core over the life.  As b4d_small D15: what enters our face after position 2's face closes stays
      (336) -- the Hawking partners' negative energy taking the mass to zero, our universe's infall leaving in the

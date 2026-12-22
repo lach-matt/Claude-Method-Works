@@ -45,7 +45,7 @@ not verified; not seated.
      = 1e8).  The README is a long wave train (core_face: its quanta 56.96 r0 long at the large end), so its first parts,
      out through the centre, cross its later parts still falling in: counter-streaming fluxes at r_-, the setting of
      mass inflation (Poisson and Israel; for regular cores, Carballo-Rubio et al., cited by 2404.07058v2, not read here).
-     By that mechanism the blueshift runs kappa_- dv = 1.0e23 e-folds at r0 = 20 ell and 1.4e29 at 2.8e7 ell: the static
+     By that mechanism the blueshift runs kappa_- dv = 8.6e22 e-folds at r0 = 20 ell and 1.2e29 at 2.8e7 ell: the static
      core cannot be assumed through the README's own passage.  READ, 2404.07058v2 p. 9: "inner extremal solutions only
      exist for a specific value of the mass" (kappa_- = 0, no mass inflation, in every quasi-topological theory); READ,
      2412.02740v2 p. 1: "evidence for a solution-independent upper bound on the curvature" (no singularity, if it holds).

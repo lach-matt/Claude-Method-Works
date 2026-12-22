@@ -267,7 +267,7 @@ SPEC = {
     ],
     "SOURCE (the large end)": [
         ("the README's labels in the one fixed encoding: N bits (every laboratory object lies at the small end, "
-         "N < N_L = 5.31e60)", "computed", "encode_labels; encode_read E3"),
+         "N < N_L = 3.07e60)", "computed", "encode_labels; encode_read E3"),
         ("energy exactly E(N) = m c^2, 4 pi r0^2 = 4 N l_P^2 ln2, no rest mass", "computed", "U2; exactE"),
         ("delivered as the warped Vaidya shell in the bulk conforming to the large hole, e^(2y/ell)-weighted near the "
          "plane, reading on the plane as the 4D step with no matter there", "computed", "settle_arrival A4, A7"),

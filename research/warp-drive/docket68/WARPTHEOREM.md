@@ -96,7 +96,7 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
     open while the README is within it** (390). Held whole through the write and released at its end (432 (2)), the
     README crosses once: the face is open at most 2 r_h/c, 4 clocks of GM/c³ at the large end. **It holds through that
     period** (`face2_release.py`, item 491): in position 2's vacuum t_q = 35.8 clocks (620) is 17.9 (155) times longer,
-    a perturbation would need 4.9e7 J (5.5e40 J) to trap it, and the README passes it whole at the covariant bound.
+    a perturbation would need 5.3e7 J (5.5e40 J) to trap it, and the README passes it whole at the covariant bound.
     FACE2s and FACE2 are proved. *[Item 491: 489 had this face open the whole write, 8.63e14 clocks, and its holding
     OPEN -- a premise against 432 (2), withdrawn.]*
 - **(Z) Null energy never violated**, net along each light ray (183).
@@ -1017,6 +1017,24 @@ Adelberger et al.'s 68 % bound. They cannot. No row moves.
 - **The cypher program.** The record's version 4 binding states the new top; its rerun returns the same four
   decisions and census (`cypher-vacuum-2026-12-22/run_v4_624.log`). The collaboration's copy carries the top with its
   source and a validator check, merged as PR #52 (main a9f62a3, acceptance 33/33; `collab/HANDOFF-LEDGER.md` CW-127).
+- **Corrected after T4: the restatement's own audit.** The first pass carried the top through the lemmas whose
+  selftests failed and the constants a search found. Lemmas that passed while printing a figure at the old top were
+  not compared. Every lemma's report has since been run at both tops and diffed, and every number that moved was
+  looked for in its own file and in every other lemma's. 49 more lemmas held prose, labels or pins at 13.964 μm, and
+  they now state the new top. Cross-citations moved too, e.g. `encode_labels` quoting `encode_read`'s crossover, and
+  the r_h/ℓ family's 8.0e-16 is now 9.6e-16.
+  - **One real error, in the first pass itself.** `m1_large` took the new top with the old window's width (196.885).
+    That put the window's Planck end at 1.524 l_P instead of 2.006 l_P, and re-pinned the curvature there as 13
+    instead of 6.25. It now holds 196.092.
+  - **One wording no longer true.** `o1c_oneway`'s 330 note had warp order "below 1e-15" under every G5 reading. At
+    (3/2) Gℓ it is now 1.1e-15, so the note reads "near 1e-15 (below 1.2e-15)". No bound turns on it.
+  - **One not restated.** `derived_go` and `mots545` run at `seed_derive`'s large-end anchors at the old top, 808.5
+    and 917.2 l₅². At the new top these are 801.7 and 920.6. 801.7 lies between `mots545`'s measured 750 (inflow)
+    and 808.5 (outflow), so r₀ = 20ℓ's own side of that threshold is not computed at the new top. The runs at the
+    new anchors (about 75 minutes) are not made, and both files say so.
+  - **Documents.** This file's live sections (the statement, energy at both ends, the work left) follow, as do
+    `MEASURE-TERM.md` (the Majorana rows are now above the top) and `SETTLE-PROOF.md`. The other dated write-ups keep
+    their figures, as they did at 620.
 
 **Item 625, T4: the weak gravity conjecture as a ceiling on position 2's G** (`lemmas/t4_wgc.py` K0–K7, selftest 8/8,
 mutants 5/5). T4 asks what the conjecture would say about position 2's G, beside 237's floor. It is a conjecture, so
@@ -2921,10 +2939,11 @@ after items 423-424 moved six rows to derived; RECON and ENCODE are 437's.]* *Co
 
 - **T3, the large end, stands as computed.** The record's E is 2.405878e16 J. Against the 1.1947e10 J assembly ceiling,
   the ledger needs an absorber besides the copy.
-- **T3s, the small end, flips.** The example README's E is **1.28098e9 J**. It is 1.11904e9 J under G₅ = (3/2)Gℓ and
-  1.61394e9 J under Gℓ/2. All three are below the ceiling, so the ledger is consistent with no sink. This is the
-  record's 600-bit control, as item 271's verifier deduced (`ledger.py` E3s, `warptheorem.py` T3s).
-- At the full snapshot (N = 1.088e29, still r_h ≪ ℓ), E is 1.49e18 J, above the ceiling.
+- **T3s, the small end, flips.** The example README's E is **1.40394e9 J**. It is 1.22646e9 J under G₅ = (3/2)Gℓ and
+  1.76886e9 J under Gℓ/2 (1.28098e9, 1.11904e9 and 1.61394e9 J at the top before 624). All three are below the
+  ceiling, so the ledger is consistent with no sink. This is the record's 600-bit control, as item 271's verifier
+  deduced (`ledger.py` E3s, `warptheorem.py` T3s).
+- At the full snapshot (N = 1.088e29, still r_h ≪ ℓ), E is 1.63e18 J, above the ceiling.
 - **E3 closes everywhere.** E = E_copy + E_expansion, both non-negative, holds at both ends, for both READMEs and
   under every G₅ reading.
 - Item 239 set the ceiling aside as the build's need. So the flip moves T3's own premise, not the build. As
@@ -2951,9 +2970,9 @@ after items 423-424 moved six rows to derived; RECON and ENCODE are 437's.]* *Co
   - **The opening.** A ray escapes the arrival's singular onset exactly when λ ≤ 1/27 (exact). On your guess A, with
     340's compact arrival, the face is born before the onset at every order computed, so the opening is regular
     outside our face.
-  - **The interior.** It is classical down to r_c = 72^(1/8) (r_h l₅)^(1/2) = 7.09×10⁻²³ m, where the curvature
+  - **The interior.** It is classical down to r_c = 72^(1/8) (r_h l₅)^(1/2) = 6.47×10⁻²³ m, where the curvature
     reaches the five-dimensional Planck scale. Both of the record's estimates of where the bounce sits lie inside r_c.
-  - **Position 2's face** is open at most 33.60 clocks, with its blueshift bounded by e^33.6 = 3.9×10¹⁴.
+  - **Position 2's face** is open at most 33.42 clocks, with its blueshift bounded by e^33.4 = 3.3×10¹⁴.
   - **Our face's closing** is semiclassical through all but its end: the horizon's curvature is 2.6×10⁻¹⁸ Planck
     units now and reaches 1 at r = 2.91 l₅, when the face holds 176 bits and has 2.2×10⁻³ clocks left.
   - **The gluing.** Our exterior is determined classically everywhere: 273's region lies inside our face, and its
@@ -2962,7 +2981,7 @@ after items 423-424 moved six rows to derived; RECON and ENCODE are 437's.]* *Co
     yours, except the three places below.
   - **The fork: three Planck-scale places your 273 does not name.** (a) Our face's last 2.2×10⁻³ clocks, which are on
     the face and open to our exterior. (b) The core over the hole's life once position 2's face has closed: the record
-    does not say where anything entering our face after 33.6 clocks goes. (c) Position 2's face's own end, if it
+    does not say where anything entering our face after 33.4 clocks goes. (c) Position 2's face's own end, if it
     closes by shrinking to zero. Each can be read as 273's region extended to it, left open as not claimed, or worked
     for the math.
   - *Item 352: you chose "for the math" at all three (`b4d_small.py` D13–D18).*
@@ -2970,12 +2989,12 @@ after items 423-424 moved six rows to derived; RECON and ENCODE are 437's.]* *Co
       from the metric). So any face whose μ goes to zero reaches the Planck curvature at a radius of 2.91 l₅, however
       it shrinks, and the interior's Planck core meets the face there.
     - **(a) Our face's end.** An outgoing ray outside the trapping surface stays outside and escapes (exact), so the
-      end is open to our universe. At most 2.05 J (1.6×10⁻⁹ of E) and 176 bits pass through it. Your rulings decide
+      end is open to our universe. At most 2.25 J (1.6×10⁻⁹ of E) and 176 bits pass through it. Your rulings decide
       what can complete it: the energy stays in our universe (336), no white hole may face us (270, 276), and nothing
-      crosses to position 2. That leaves complete evaporation or a remnant of at most 2.05 J; which one needs the
+      crosses to position 2. That leaves complete evaporation or a remnant of at most 2.25 J; which one needs the
       quantum region's own law.
-    - **(b) The core over the life.** What enters our face after 33.6 clocks is the Hawking partners' negative energy,
-      which takes the mass inside from E to zero, plus at most 6.3×10⁻⁵⁸ J from the cosmic background. None of it
+    - **(b) The core over the life.** What enters our face after 33.4 clocks is the Hawking partners' negative energy,
+      which takes the mass inside from E to zero, plus at most 4.8×10⁻⁵⁸ J from the cosmic background. None of it
       crosses: only the README does (336), position 2's release is its own (240), and the corridor is one for one
       README (162). The core keeps what enters and meets the face at (a).
     - **(c) Position 2's face's end.** Every point of the outgoing form lies on a ray reaching position 2's future

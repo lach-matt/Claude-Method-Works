@@ -87,8 +87,8 @@ THE CELLS (every value from an instrument or note already run; U = not computed,
      entered 1, citing only F6's regularity, J3 and 166, none of which bears on (Z)) and not U (the pointwise sign is
      computed).
   W5 (item 331; computed, imported; READ where marked) The small end -- the README's own localized hole, which item
-     251 made the corridor (rows_small G3s: its least sphere is the horizon; r_h = 1.12e-20 m at the example README,
-     r_h/ell = 8.0e-16).  Coded beside the main cells, never in place of them: corridor 1 (251); static 1 (Tangherlini,
+     251 made the corridor (rows_small G3s: its least sphere is the horizon; r_h = 1.02e-20 m at the example README,
+     r_h/ell = 9.6e-16).  Coded beside the main cells, never in place of them: corridor 1 (251); static 1 (Tangherlini,
      static; over C6's floor its E falls 3.9e-11 and r_h 1.95e-11, computed from hold_small's life -- 162's fixed size
      held to that); lasts 1 (the life, 8.57e14 clocks of r_h/c, outlasts the floor, 66,980, 1.28e10-fold: C5 U4,
      verified, item 317); keeps_Z 1 (a vacuum bulk -- Tangherlini, Ricci-flat, the plane totally geodesic at flat order,

@@ -62,7 +62,7 @@ session; not seated); 2026-10-13.
      T), T the write's floor (write_small S3): at the example README U = 140,660 r_h = 1.44e-15 m, U/ell = 1.36e-10,
      mu/U^2 = 5.05e-11 (computed). Position 2's side carries its own face's mu, within V6's readings r_h^2 to 4^(2/3)
      r_h^2 (arrival_small V6), mu/U^2 at most 1.27e-10. The minimum of theta+ U over T_E with the hole, at W/U = 1, 1.5
-     and 3, both kinds of side and ell/r_h from 10 to 1.2e15, at the example and at N = 1e3 (U = 9.0 r_h), is positive
+     and 3, both kinds of side and ell/r_h from 10 to 1.04e15, at the example and at N = 1e3 (U = 9.0 r_h), is positive
      (computed; at ell/r_h = 10 it is the test form's figure, outside rho << ell).
   F5 (computed, exact where marked; deduced where marked) Through the write, the arrival and the hole's life. (a) Exact
      in spherical symmetry: on either Vaidya form, ingoing (the arrival, arrival_small V1) or outgoing (the emission,

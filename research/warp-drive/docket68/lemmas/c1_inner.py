@@ -26,7 +26,7 @@ verified; not seated.  2026-10-16.
      absorbed at the centre, the spread delivery shows a naked singular onset (K2, K3); passing through it, it forms
      no face at the large end and at most a core 0.05 r_h across at the small (K4).  So C2 is re-posed, not run as
      written: an inner horizon can come only from the quantum fields themselves -- the renormalized stress tensor of
-     the collapse's "in" vacuum, multiplied on the plane by c = 2.93e59, making the centre untrapped (a regular core,
+     the collapse's "in" vacuum, multiplied on the plane by c = 1.69e59, making the centre untrapped (a regular core,
      which closing a trapped region formed by null shells requires, prior_art CTH) -- and that is put to M before it
      runs (414).
 

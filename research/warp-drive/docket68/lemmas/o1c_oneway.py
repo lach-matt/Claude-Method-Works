@@ -129,11 +129,12 @@ marked; deduced where marked; not verified by a separate session; not seated); 2
      interior in finite affine parameter (Z2), the README by position 2's face into position 2's exterior and a body
      crossing a t-independent core into flat space inside the emerging shell (Z4, Z2b).  The null energy the region
      gives up is confined to it (pair_math P2, P4).  At the small end -- the corridor's, the README fixing r_h at 72,762
-     l5, r_h/ell = 8.0e-16 (c5_oneway U9, U12 (Q8)) -- at flat order, warp order entering at O(r_h/ell) = 8.0e-16.  It
+     l5, r_h/ell = 9.6e-16 (c5_oneway U9, U12 (Q8)) -- at flat order, warp order entering at O(r_h/ell) = 9.6e-16.  It
      rests on M1 (C4, verified at the small end) and on 273.
      [Item 330, accounting before verification (the C4 verifier's note outside its claim at 310, and 319 (Q2)): under
-     the 2 : 1 bulk's G5 readings r_h moves as (G5/G ell)^(1/3), so r_h/ell is 9.2e-16 at (3/2) G ell and 6.4e-16 at
-     G ell/2 (c8_level, computed); warp order still enters below 1e-15, and no bound of Z2-Z6 turns on the value.]
+     the 2 : 1 bulk's G5 readings r_h moves as (G5/G ell)^(1/3), so r_h/ell is 1.1e-15 at (3/2) G ell and 7.6e-16 at
+     G ell/2 (c8_level, computed); warp order still enters near 1e-15 (below 1.2e-15), and no bound of Z2-Z6 turns
+     on the value.]
      [Item 337 (Z8 (Q1), (Q6)): Z6 holds for causal geodesics through the open interiors and the README's region; the
      faces' own null generators (E~ = 0, on U = 0 and U' = 0) are not claimed -- whether they extend is the CLOSE row's
      (CLOSEs since 336: our face's generators end where it closes by Hawking emission, after the hole's life) and, on
@@ -200,7 +201,7 @@ CITED = (("c7_oneway.py", "never reaches its white-hole face U' = 0"),          
          ("c4_residue.py", "R6 does not model along the README"),                           # Z3
          ("c5_oneway.py", "that side is Q1's image of what opened the hole, not an exterior"),  # Z4
          ("c5_oneway.py", "r_h/(c (1 + E~))"),                                              # Z2
-         ("c5_oneway.py", "r_h/l5 = 72,762"), ("c5_oneway.py", "O(r_h/ell) = 8.0e-16"),     # Z6
+         ("c5_oneway.py", "r_h/l5 = 72,762"), ("c5_oneway.py", "O(r_h/ell) = 9.6e-16"),     # Z6
          ("pair_math.py", "Outside the quantum region every ray segment keeps 183"),        # Z6
          ("pair_math.py", "the negative is confined to the quantum region"),                # Z6
          ("c7_oneway.py", "It is carried by rays that never meet the face"),                # Z5, item 319

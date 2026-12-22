@@ -19,7 +19,7 @@ conversation (computed, exact where marked; not verified by a separate session; 
   A3 (computed) The example README (N = 2,742,570,311,524,972), against the record's E = 2.4059e16 J: reading 5D, at
      ell = 10.607 um, r_h = 1.022e-20 m (both sides) or 1.288e-20 m (one side), E = 1.404e9 J or 2.229e9 J -- about
      1e-7 of the record's -- temperature 3.6e16 or 2.8e16 K; r_h / l5 = 7.3e4 or 9.2e4 at every ell (semiclassical), and
-     r_h / ell = 1.0e-15 (the flat limit holds better than in step 1).  Reading 4D: E = 2.1e-6 J.
+     r_h / ell = 9.6e-16 or 1.2e-15 (the flat limit holds better than in step 1).  Reading 4D: E = 2.1e-6 J.
   A4 (deduced, standard) Far from the hole, r >> ell, the plane recovers four-dimensional gravity (Randall-Sundrum):
      there it reads a 1/r pull with the hole's mass, 2GM/c^2 = 2GE/c^4 for A1's E.  The 1/r tail D2 found missing at
      r << ell is the plane's reading at r >> ell.

@@ -44,7 +44,7 @@ seated.  2026-10-20.
   C6 (deduced) The small end's Lambda spread.  In minisuperspace the bounce's place maps to sigma_Lambda L_z, the
      fiducial cell's freedom, which is not physical; with the place fixed by curvature (C4, C5) nothing the rows use
      depends on the cell or on Lambda's spread, and inside the hole that spread is negligible for any cell above
-     4.4e-26 m (bounce_qm Q8).  The 1.1e4 m bound was that reading's, superseded as the scale's source.
+     4.0e-26 m (bounce_qm Q8).  The 7.2e3 m bound was that reading's, superseded as the scale's source.
 
 What remains beyond established physics, named: quantum mechanics applied to general relativity's own minisuperspace
 (the Wheeler-DeWitt equation with unitarity in the bulk's clock), which is quantum mechanics and general relativity but

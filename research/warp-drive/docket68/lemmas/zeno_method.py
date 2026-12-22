@@ -6,7 +6,7 @@ marked; deduced where marked; not verified by a separate session; not seated); 2
 
   Z0 (read) M's 392, verbatim in the rulings file.
   Z1 (deduced) The method.  A run must cross a range whose ends differ by a large factor -- the large end's 5D stretch
-     runs from R_5 to 273's region, about 4.95e-14 R_5, some 44 halvings (interior_large I2).
+     runs from R_5 to 273's region, about 5.6e-14 R_5, some 44 halvings (interior_large I2).
      - Cut the remaining distance to the end in halves: segment k runs from R_k = 2^(-k) R_0 to R_k/2.
      - Rescale each segment to one size, R = R_k rho with rho in [1/2, 1], and time by the segment's own scale.
      - Give every segment the same fixed effort (here N steps).

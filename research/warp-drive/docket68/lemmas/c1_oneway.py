@@ -20,8 +20,8 @@ deduced where marked; not verified by a separate session; not seated); 2026-10-1
      V = 0 -- the bifurcation sphere U = V = 0 and the reverse passage -- lies on neither face.  Our plane, the
      equator, is untouched by the chart, so it runs on our side up to our face and, the same surface, on position 2's
      side from its face: not "through the bifurcation sphere".
-     [Item 304 (2): the 33.4 clocks are at the small-end example, C2's R1 (255, 258): r_h = 1.120e-20 m, E = 1.281e9 J;
-     at H6's r_h (4.854e-17 m, the large end's 4D-count energy placed in a 5D hole) J1's form gives 25.2.  K2 needs only
+     [Item 304 (2): the 33.4 clocks are at the small-end example, C2's R1 (255, 258): r_h = 1.022e-20 m, E = 1.404e9 J;
+     at H6's r_h (4.231e-17 m, the large end's 4D-count energy placed in a 5D hole) J1's form gives 25.1.  K2 needs only
      finiteness; its check pins the example's figure.]
   K3 (computed; j_readings J1, i_oneway I2) The README's route.  Our exterior reaches position 2's exterior only
      through our future interior, the bounce (H-BOUNCE-TO-P2) and position 2's past interior; no chart of the object

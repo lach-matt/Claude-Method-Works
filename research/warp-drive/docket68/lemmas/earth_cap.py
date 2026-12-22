@@ -16,7 +16,7 @@ not verified by a separate session); 2026-10-13.
      8.6e-57 of it.  The large end becomes finite: from its start (ell/m = 1.596) to N*.
   K3 (computed) At ell's table-top ceiling, 10.607 um: r0/ell = 836.2, ell^2/r0^2 = 1.43e-6 (the plane's reading is
      four-dimensional Schwarzschild to that order at the top, FW and Abdolrahimi et al. as C3 reads them); the large end
-     starts at 8.949e21 kg (r0 = 1.253 ell), 507 times below the Earth.  The cap stays at the large end for every ell
+     starts at 8.949e21 kg (r0 = 1.253 ell), 667 times below the Earth.  The cap stays at the large end for every ell
      below 1.596 m_earth = 7.08 mm, which the window's ceiling is far inside.
   K4 (computed) The offset drops out of the large end: r0^2 Lambda4 at the cap is 8.6e-57 (Lambda4 = 8 pi G dsigma/c^4
      from p2_gravity's offset), so the flat-plane solutions the interior is computed on hold there to that order; the
@@ -27,7 +27,7 @@ not verified by a separate session); 2026-10-13.
      N_L = (pi^2/(2 ln2)) (ell/l_P)^2, for every ell above 5.84e-10 m, and at the large end below that.
   K6 (deduced) The board's reading of 372: (B) is the bound independent of ell, and it covers (A) wherever ell falls in
      the window, so the large end proved up to N* proves the Earth's corridor at either end.  O1b and O1c at the large
-     end stay OPEN; their family is now finite.  The cap does not fix ell: at the cap r0/ell runs from 635 (ceiling) to
+     end stay OPEN; their family is now finite.  The cap does not fix ell: at the cap r0/ell runs from 836 (ceiling) to
      2.45e31 (the floor 22.4 l_P).  Nor can the Earth's own gravity see ell: MK's correction 2 ell^2/(3 r^2) is 1.8e-24
      at its surface (R = 6.371e6 m, standard value) with ell at the ceiling.
   K7 (estimate) What the cap supplies the interior: a calibrated target.  Inside the horizon the plane reads the
