@@ -2161,7 +2161,11 @@ _MONTHS = ("January", "February", "March", "April", "May", "June", "July", "Augu
 _DATE_RX = re.compile(r"\b(\d{1,2}) (%s) (\d{4})\b" % "|".join(_MONTHS))
 # a byline that prints a month and a year and no day ("December 2026"): the date is that month, and no day is supplied
 _MONTH_RX = re.compile(r"\b(%s) (\d{4})\b" % "|".join(_MONTHS))
-DESCRIPTION_CHARS = 300
+# A page's description, cut at a word with the cut marked, mark included. Bing Webmaster Tools counts one
+# longer than 160 characters as an error ("between 25 and 160 characters"), and a search result shows about
+# that much; it was 300 until 2026-12-22, when Bing's report on the site named it.
+DESCRIPTION_CHARS = 160
+DESCRIPTION_MIN = 25
 _PARA_RX = re.compile(r"<p(?: [^>]*)?>(.*?)</p>", re.S)
 # Three papers print no date in their byline, and a scholarly index asks for one. The author's decision of
 # 2026-12-05: the page of each carries the day the paper first went onto the site -- the date of the first
@@ -2212,10 +2216,10 @@ def _attr(t):
 
 
 def _clip(t, n=DESCRIPTION_CHARS):
-    """A description no longer than n characters: cut at a word, and marked as cut."""
+    """A description no longer than n characters, the mark included: cut at a word, and marked as cut."""
     if len(t) <= n:
         return t
-    return t[:n].rsplit(" ", 1)[0].rstrip(" ,;:—–-(") + "…"
+    return t[:n - 1].rsplit(" ", 1)[0].rstrip(" ,;:—–-(") + "…"
 
 
 def paper_page_meta(p):
@@ -2457,6 +2461,13 @@ def edition_chapter_page(p, e, prv, nxt, html):
         nav.append('<a href="../%s">PDF</a>' % _attr(os.path.basename(pdf["file"])))
     nav.append('<a href="%sindex.html#paper=%s/%s">Open in the explorer</a>' % (up, p["slug"], e["id"]))
     n = sum(1 for x in p["contents"] if x["kind"] != "part")
+    # Exactly one <h1> to a page: Bing Webmaster Tools counts a page with none, and one with two, as an error.
+    # The text is the paper's as it stands, its Part's heading an <h1> and a chapter's an <h2>, so a chapter
+    # that opens a Part carries its <h1> and one that does not carries none. Where the text holds none, the
+    # masthead naming the paper is the page's <h1>; where it holds one, the masthead is set the same way as a
+    # paragraph. Nothing in the text is changed.
+    mast = "p" if re.search(r"<h1\b", html) else "h1"
+    mast = '<%s class="ed-mast">%s</%s>\n' % (mast, html_escape(p["title"]), mast)
     what = {"chapter": "Chapter " + e["label"], "appendix": e["label"], "references": "The references"}[e["kind"]]
     foot = ['%s of <a rel="up" href="../%s">%s</a>, by %s%s: one of the %d pages that carry the paper\'s text, each a chapter, an appendix '
             'or the references. The paper\'s own page carries its title, its abstract, its contents and its PDF.'
@@ -2470,7 +2481,7 @@ def edition_chapter_page(p, e, prv, nxt, html):
     return (_page_open("%s · %s · %s" % (e["name"], p["title"], SITE_TITLE), desc, url, "\n".join(head) + "\n", up)
             + '<header class="plain-head"><a class="plain-brand" href="%sindex.html">%s</a>'
               '<nav aria-label="This page">%s</nav></header>\n' % (up, html_escape(SITE_TITLE), "".join(nav))
-            + '<main class="plain-main">\n%s\n<article class="paper paper-edition">\n%s\n</article>\n%s\n' % (steps, html, steps)
+            + '<main class="plain-main">\n%s%s\n<article class="paper paper-edition">\n%s\n</article>\n%s\n' % (mast, steps, html, steps)
             + '<footer class="plain-foot">%s</footer>\n</main>\n</body>\n</html>\n' % "".join("<p>%s</p>" % f for f in foot)).encode("utf-8")
 
 
@@ -2598,6 +2609,8 @@ def edition_page_faults(p, pages):
             faults.append("%s: carries a bibliographic tag" % crel)
         if "<script" in t:
             faults.append("%s: carries a script element" % crel)
+        if len(re.findall(r"<h1\b", t)) != 1:
+            faults.append("%s: carries %d <h1>, not one" % (crel, len(re.findall(r"<h1\b", t))))
         if t.count('<link rel="canonical"') != 1 or '<link rel="canonical" href="%s">' % _attr(_page_url(crel)) not in t:
             faults.append("%s: does not name itself as canonical" % crel)
         if '<a rel="up" href="../%s">' % PAGE_NAME not in t:
@@ -6105,9 +6118,9 @@ def selftest(warp_root=WARP_ROOT):
               ([rel for rel, t in txt.items() if t.count("<script") != (1 if rel.endswith(".html") and rel not in chapter_pages else 0)],
                [q["slug"] for q in held_papers if not (lambda d: d["name"] == q["title"] and d["author"]["name"] == SITE_AUTHOR_NAME and d["url"] == SITE_URL + "data/" + q["page"]
                                                        and d.get("datePublished") == (lambda t: _ld_date(t) if t else None)(pmeta[q["slug"]]["date"] or pmeta[q["slug"]]["site_date"]))(ld_of(ppage[q["slug"]]))]), ([], []))
-        check("pages: each page names its own address as canonical, has a description of at most %d characters and a cut one is marked, and addresses every figure beside itself, where the file is" % DESCRIPTION_CHARS,
+        check("pages: each page names its own address as canonical, has a description of %d to %d characters and a cut one is marked, and addresses every figure beside itself, where the file is" % (DESCRIPTION_MIN, DESCRIPTION_CHARS),
               ([q["slug"] for q in held_papers if '<link rel="canonical" href="%sdata/%s">' % (SITE_URL, q["page"]) not in ppage[q["slug"]]],
-               [q["slug"] for q in held_papers if not (pmeta[q["slug"]]["description"] and len(pmeta[q["slug"]]["description"]) <= DESCRIPTION_CHARS + 1)],
+               [q["slug"] for q in held_papers if not (pmeta[q["slug"]]["description"] and DESCRIPTION_MIN <= len(pmeta[q["slug"]]["description"]) <= DESCRIPTION_CHARS)],
                [q["slug"] for q in held_papers if 'src="data/' in ppage[q["slug"]] or not all(
                    not src.startswith(("/", "..", "data/")) and "://" not in src and os.path.isfile(os.path.join(OUT, os.path.dirname(q["page"]), src)) for src in re.findall(r'<img src="([^"]+)"', ppage[q["slug"]]))],
                sum(len(re.findall(r"<img ", t)) for t in ppage.values()) == sum(1 for q in held_papers for f in q["figures"] if f.get("held"))),
@@ -6140,9 +6153,14 @@ def selftest(warp_root=WARP_ROOT):
             bad = dict(pages, **{c12: pages[c12].replace(b"<head>", b'<head>\n<meta name="citation_title" content="x">', 1)})
             nos = dict(pages, **{c12: pages[c12].replace(b"</body>", b"<script>1</script></body>", 1)})
             lost = {rel: b for rel, b in pages.items() if rel != c12}
-            check("pages: a chapter's page that carries a bibliographic tag or a script, or is missing, fails (negative controls)",
-                  ([f for f in edition_page_faults(vq, bad) if "bibliographic tag" in f], [f for f in edition_page_faults(vq, nos) if "script" in f], edition_page_faults(vq, lost)),
-                  (["%s: carries a bibliographic tag" % c12], ["%s: carries a script element" % c12], ["%s: missing" % c12]))
+            # Chapter 12 opens no Part, so its masthead is its one <h1>: taken away it has none, and a second added makes two
+            noh = dict(pages, **{c12: pages[c12].replace(b'<h1 class="ed-mast">', b'<p class="ed-mast">', 1)})
+            twoh = dict(pages, **{c12: pages[c12].replace(b'<article class="paper paper-edition">', b'<article class="paper paper-edition">\n<h1>x</h1>', 1)})
+            check("pages: a chapter's page that carries a bibliographic tag or a script, carries no <h1> or two, or is missing, fails (negative controls)",
+                  ([f for f in edition_page_faults(vq, bad) if "bibliographic tag" in f], [f for f in edition_page_faults(vq, nos) if "script" in f],
+                   edition_page_faults(vq, noh), edition_page_faults(vq, twoh), edition_page_faults(vq, lost)),
+                  (["%s: carries a bibliographic tag" % c12], ["%s: carries a script element" % c12],
+                   ["%s: carries 0 <h1>, not one" % c12], ["%s: carries 2 <h1>, not one" % c12], ["%s: missing" % c12]))
             check("pages: its own page says 2026 to a scholarly index and 2026-12 to JSON-LD -- its byline prints the month, and no day is supplied -- and it is not dated by the day it went online",
                   (tag(vq["slug"], "citation_publication_date"), ld_of(ppage[vq["slug"]]).get("datePublished"), pmeta[vq["slug"]]["date"], pmeta[vq["slug"]]["site_date"],
                    vq["slug"] in FIRST_ON_SITE, tag(vq["slug"], "citation_online_date")),
@@ -6169,6 +6187,14 @@ def selftest(warp_root=WARP_ROOT):
                                                       sm.replace(b"</loc></url>", b"</loc><lastmod>13/12/2026</lastmod></url>", 1),
                                                       many)]),
                   ([SITE_URL + c12], [True] * 6))
+        # What Bing Webmaster Tools counts as errors on a page (2026-12-22): no <h1>, more than one, and a
+        # description outside 25 to 160 characters. Every plain page and the explorer's own page, held to all three.
+        desc_of = lambda t: _unescape((re.search(r'<meta name="description" content="([^"]*)">', t) or [None, ""])[1])
+        html_pages = dict({rel: t for rel, t in txt.items() if rel.endswith(".html")}, **{"index.html": home})
+        check("pages: every page, the explorer's among them, carries exactly one <h1> and a description of %d to %d characters" % (DESCRIPTION_MIN, DESCRIPTION_CHARS),
+              ([rel for rel, t in html_pages.items() if len(re.findall(r"<h1\b", t)) != 1],
+               [rel for rel, t in html_pages.items() if not DESCRIPTION_MIN <= len(desc_of(t)) <= DESCRIPTION_CHARS], len(html_pages)),
+              ([], [], len(chapter_pages) + len(held_papers) + 2))
         check("pages: on disk every plain file is the one data/papers.js makes, byte for byte",
               [rel for rel, b in pages.items() if not (_page_dest(rel, OUT) and os.path.isfile(_page_dest(rel, OUT)) and open(_page_dest(rel, OUT), "rb").read() == b)], [])
         check("pages: the explorer's own page links the list in its markup, where a crawler that runs no script finds it, names its own address as canonical, and asks for the fonts the plain pages ask for",
@@ -6176,7 +6202,7 @@ def selftest(warp_root=WARP_ROOT):
         check("pages: a paper that prints no date and is not in the table gets none whatever else its text dates, and a description is cut at a word and marked",
               (paper_page_meta({"html": "<h1>T</h1>\n<p><b>%s</b> — Independent</p>\n<hr>\n<p>Received 3 March 2021.</p>" % SITE_AUTHOR_NAME})["date"],
                paper_page_meta({"html": "<h1>T</h1>\n<p><b>%s</b></p>\n<p>%s · 3 March 2021</p>\n<hr>" % ("word " * 80, SITE_AUTHOR_NAME)})),
-              (None, {"date": (2021, 3, 3), "names_author": True, "description": ("word " * 60).strip()[:299] + "…", "site_date": None}))
+              (None, {"date": (2021, 3, 3), "names_author": True, "description": ("word " * 31).strip() + "…", "site_date": None}))
         check("pages: a date the byline prints comes before the table: a paper named in it that prints one carries the printed date and no other",
               (lambda m: (m["date"], m["site_date"]))(paper_page_meta({"slug": "lowdin", "html": "<h1>T</h1>\n<p><b>%s</b> · 3 March 2021</p>\n<hr>" % SITE_AUTHOR_NAME})),
               ((2021, 3, 3), None))

@@ -68,7 +68,7 @@ boot or element load and reports it on the console only, so console errors count
 the harness itself turns away from another host (the fonts). Each scenario has three minutes; one
 that stops responding is reported as failed and the run goes on.
 
-## What it checks — 44 scenarios, 274 checks
+## What it checks — 44 scenarios, 276 checks
 
 Each scenario runs in fresh browser contexts, closed when it ends, so one cannot leak into the next;
 a scenario that throws is reported as a failure and the run goes on.
@@ -170,7 +170,9 @@ a scenario that throws is reported as a failure and the run goes on.
   script; its body is the title block, the abstract and the contents, all 73 entries linked to the
   61 pages, each served; Chapter 12 opens from the contents at an address of its own, canonical to
   itself, with no `citation_*` tag and no script element at all, its links up, back to Chapter 11
-  and on to Chapter 13 served; nothing scrolls sideways; its next link opens Chapter 13, and its
+  and on to Chapter 13 served; it carries one `<h1>`, the masthead naming the paper, and a
+  description of 25 to 160 characters, the two things Bing's report counted as errors on a page
+  (docs/WEB-INDEX.md, "What Bing's report found"); nothing scrolls sideways; its next link opens Chapter 13, and its
   link to the explorer opens the paper there on the same chapter.
 
 - **`caveats`** — the caveats as reviewed on 2026-10-17 (docs/CAVEATS.md). The root plate lists
