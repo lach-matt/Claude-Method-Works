@@ -2571,9 +2571,37 @@ def sitemap_urls(papers):
     return out
 
 
+# The sitemap's own head. Bing Webmaster Tools' site scan of 2026-12-22 read sitemap.xml as a page and counted
+# four errors on it: no title, no description, no language, no <h1>. The author's decision the same day,
+# reversing the ruling that left the sitemap as it was: answer them in the sitemap itself. The protocol has room
+# for it -- its schema (sitemap.xsd, 2008-03-26) opens <urlset> with <xsd:any namespace="##other"
+# processContents="strict">, any number of elements of another namespace before the first <url>, which a
+# sitemap reader passes over -- so the head is an XHTML 1.0 <html> standing there: lang and xml:lang, a <title>,
+# a description and the content-language Bing's own help names, and a <body> holding one <h1>. Read as XML it
+# validates against sitemap.xsd with XHTML 1.0 Strict's schema; read as a page, an HTML parser that meets an
+# <html> tag inside <body> copies its attributes to the document's own <html>, so the page has lang="en", and
+# the title, the description and the <h1> are where a checker looks for them. An XSL stylesheet, the usual way
+# to make a sitemap read as a page, would not serve: Chrome 158 (17 November 2026) and Edge 159 (10 December
+# 2026), the browser Bing renders with, no longer apply one.
+XHTML_NS = "http://www.w3.org/1999/xhtml"
+SITEMAP_TITLE = "Sitemap · " + SITE_TITLE
+SITEMAP_H1 = "Sitemap of " + SITE_TITLE
+SITEMAP_DESCRIPTION = ("Every address of The Master Index for a search engine: the explorer, the list of papers, "
+                       "the page and PDF of each paper, and the page of each chapter.")
+
+
+def sitemap_head():
+    """The sitemap's head: an XHTML <html> in the protocol's extension slot, before the first <url>."""
+    return ('<html xmlns="%s" lang="en" xml:lang="en"><head><title>%s</title><meta name="description" content="%s"/>'
+            '<meta http-equiv="content-language" content="en"/></head><body><h1>%s</h1></body></html>\n'
+            % (XHTML_NS, _xml_escape(SITEMAP_TITLE), _xml_escape(SITEMAP_DESCRIPTION), _xml_escape(SITEMAP_H1)))
+
+
 def sitemap_xml(papers):
-    """The sitemap (the sitemaps.org 0.9 protocol): every address of sitemap_urls(), with <lastmod> where it is known."""
+    """The sitemap (the sitemaps.org 0.9 protocol): its head (above), then every address of sitemap_urls(), with
+    <lastmod> where it is known."""
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + sitemap_head()
             + "".join("<url><loc>%s</loc>%s</url>\n" % (_xml_escape(u), "<lastmod>%s</lastmod>" % d if d else "")
                       for u, d in sitemap_urls(papers)) + "</urlset>\n").encode("utf-8")
 
@@ -2584,7 +2612,8 @@ SITEMAP_MAX_URLS, SITEMAP_MAX_BYTES = 50000, 50 * 1024 * 1024
 
 def sitemap_faults(blob):
     """What is wrong with a sitemap by the sitemaps.org 0.9 protocol, [] when nothing is: UTF-8 and well-formed,
-    a <urlset> in the protocol's namespace holding only <url> elements, each with one <loc> that is an absolute
+    a <urlset> in the protocol's namespace holding <url> elements and, before the first of them only, elements of
+    another namespace (the schema's xsd:any ##other); at least one <url>, each with one <loc> that is an absolute
     address under the site's own, written entity-escaped, shorter than 2,048 characters and listed once, and a
     <lastmod> only as a W3C date (YYYY-MM-DD); at most 50,000 addresses and 50 MB."""
     import xml.etree.ElementTree as ET
@@ -2600,13 +2629,19 @@ def sitemap_faults(blob):
         faults.append("no XML declaration naming UTF-8")
     if root.tag != SITEMAP_NS + "urlset":
         faults.append("the root is %s, not a urlset in the 0.9 namespace" % root.tag)
-    if len(root) > SITEMAP_MAX_URLS:
-        faults.append("%d addresses, over the protocol's 50,000" % len(root))
-    seen = set()
+    n_urls = sum(1 for u in root if u.tag == SITEMAP_NS + "url")
+    if not n_urls:
+        faults.append("no <url>, where the protocol asks for one at least")
+    if n_urls > SITEMAP_MAX_URLS:
+        faults.append("%d addresses, over the protocol's 50,000" % n_urls)
+    seen, after = set(), False
     for u in root:
         if u.tag != SITEMAP_NS + "url":
-            faults.append("an element %s where only <url> may stand" % u.tag)
+            # ##other: an element of a namespace that is neither the protocol's nor none, and only before the first <url>
+            if after or not u.tag.startswith("{") or u.tag.startswith(SITEMAP_NS):
+                faults.append("an element %s where only <url> may stand%s" % (u.tag, " (after the first <url>)" if after else ""))
             continue
+        after = True
         locs = [c.text or "" for c in u if c.tag == SITEMAP_NS + "loc"]
         if len(locs) != 1:
             faults.append("a <url> with %d <loc> elements" % len(locs))
@@ -2636,12 +2671,90 @@ def sitemap_coverage(blob, papers):
     that it lacks, those it names that sitemap_urls() does not, and those whose lastmod is not the record's."""
     import xml.etree.ElementTree as ET
     got = {}
-    for u in ET.fromstring(blob):
+    for u in ET.fromstring(blob).findall(SITEMAP_NS + "url"):
         loc = next((c.text for c in u if c.tag == SITEMAP_NS + "loc"), None)
         got[loc] = next((c.text for c in u if c.tag == SITEMAP_NS + "lastmod"), None)
     want = dict(sitemap_urls(papers))
     return (sorted(set(want) - set(got)), sorted(set(got) - set(want)),
             sorted(u for u in set(want) & set(got) if want[u] != got[u]))
+
+
+def sitemap_as_page(blob):
+    """What a checker that reads the sitemap's bytes as a web page finds, as Bing's site scan did on 2026-12-22:
+    (the lang of the first <html> tag, the text of the first <title>, the first description, the number of <h1>)."""
+    from html.parser import HTMLParser
+
+    class Reader(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self.lang = self.title = self.description = None
+            self.h1, self._title = 0, None
+
+        def handle_starttag(self, tag, attrs):
+            a = dict(attrs)
+            if tag == "html" and self.lang is None:
+                self.lang = a.get("lang")
+            elif tag == "title" and self.title is None:
+                self._title = []
+            elif tag == "meta" and (a.get("name") or "").lower() == "description" and self.description is None:
+                self.description = a.get("content")
+            elif tag == "h1":
+                self.h1 += 1
+
+        def handle_endtag(self, tag):
+            if tag == "title" and self._title is not None:
+                self.title, self._title = "".join(self._title).strip(), None
+
+        def handle_data(self, data):
+            if self._title is not None:
+                self._title.append(data)
+
+    r = Reader()
+    r.feed(blob.decode("utf-8"))
+    r.close()
+    return r.lang, r.title, r.description, r.h1
+
+
+def sitemap_head_faults(blob):
+    """What is wrong with the sitemap's head, [] when nothing is. As XML: one XHTML <html> among <urlset>'s
+    children, before the first <url>, with lang and xml:lang "en", a <head> holding a <title> and a description
+    and a <body> holding one <h1>, the one XHTML <h1> in the sitemap. As a page (sitemap_as_page): lang "en",
+    a title, a description of DESCRIPTION_MIN to DESCRIPTION_CHARS characters and exactly one <h1>."""
+    import xml.etree.ElementTree as ET
+    faults, X = [], "{%s}" % XHTML_NS
+    try:
+        root = ET.fromstring(blob)
+    except ET.ParseError as ex:
+        return ["not well-formed XML: %s" % ex]
+    kids = [c.tag for c in root]
+    heads = [i for i, t in enumerate(kids) if t == X + "html"]
+    first_url = kids.index(SITEMAP_NS + "url") if SITEMAP_NS + "url" in kids else len(kids)
+    if len(heads) != 1:
+        faults.append("%d XHTML <html> elements in the urlset, not one" % len(heads))
+    elif heads[0] > first_url:
+        faults.append("the head stands after the first <url>")
+    else:
+        h = root[heads[0]]
+        if h.get("lang") != "en" or h.get("{http://www.w3.org/XML/1998/namespace}lang") != "en":
+            faults.append('the head\'s <html> does not carry lang and xml:lang "en"')
+        if not (h.findtext(X + "head/" + X + "title") or "").strip():
+            faults.append("the head has no <title>")
+        if not any(m.get("name") == "description" for m in h.iterfind(X + "head/" + X + "meta")):
+            faults.append("the head has no description")
+        if len(h.findall(X + "body/" + X + "h1")) != 1:
+            faults.append("the head's <body> holds %d <h1>, not one" % len(h.findall(X + "body/" + X + "h1")))
+    if len(list(root.iter(X + "h1"))) != 1:
+        faults.append("%d XHTML <h1> in the sitemap, not one" % len(list(root.iter(X + "h1"))))
+    lang, title, desc, h1 = sitemap_as_page(blob)
+    if lang != "en":
+        faults.append("read as a page: its <html> carries lang %r, not \"en\"" % lang)
+    if not title:
+        faults.append("read as a page: no <title>")
+    if not DESCRIPTION_MIN <= len(desc or "") <= DESCRIPTION_CHARS:
+        faults.append("read as a page: a description of %d characters, outside %d to %d" % (len(desc or ""), DESCRIPTION_MIN, DESCRIPTION_CHARS))
+    if h1 != 1:
+        faults.append("read as a page: %d <h1>, not one" % h1)
+    return faults
 
 
 def edition_page_faults(p, pages):
@@ -6253,6 +6366,25 @@ def selftest(warp_root=WARP_ROOT):
                                                       sm.replace(b"</loc></url>", b"</loc><lastmod>13/12/2026</lastmod></url>", 1),
                                                       many)]),
                   ([SITE_URL + c12], [True] * 6))
+        # The sitemap's own head (see sitemap_head): what Bing's site scan asked of sitemap.xml read as a page, held
+        # here both ways -- as the XML a sitemap reader parses and as the page a checker reads -- with its controls.
+        check("pages: the sitemap carries its own head before its first <url>, in the protocol's extension slot -- an XHTML <html lang=\"en\"> with a title, "
+              "a description and one <h1> -- and read as a page it has the language, the title, a description of %d to %d characters and the one <h1> Bing's site scan asked of it"
+              % (DESCRIPTION_MIN, DESCRIPTION_CHARS),
+              (sitemap_head_faults(sm), sitemap_as_page(sm), sm.index(b"<html ") < sm.index(b"<url>"), sm.count(sitemap_head().encode("utf-8"))),
+              ([], ("en", SITEMAP_TITLE, SITEMAP_DESCRIPTION, 1), True, 1))
+        hd, one = sitemap_head().encode("utf-8"), re.search(rb"<url>.*?</url>\n", sm).group(0)
+        bare = sm.replace(hd, b"", 1)
+        late = bare.replace(one, one + hd, 1)
+        check("pages: a sitemap whose head is missing, stands after a <url>, is doubled, or loses its language, its title or its description, or carries a second <h1> or a "
+              "description over %d characters, fails; one with no head still holds to the protocol, which does not ask for one, and one with the head after a <url>, an element "
+              "of no namespace or an element of the protocol's own before the first <url>, does not (negative controls)" % DESCRIPTION_CHARS,
+              ([bool(sitemap_head_faults(x)) for x in (bare, late, sm.replace(hd, hd + hd, 1), sm.replace(b' lang="en" xml:lang="en"', b"", 1),
+                                                       re.sub(rb"<title>.*?</title>", b"", sm, count=1), sm.replace(b'<meta name="description"', b'<meta name="summary"', 1),
+                                                       sm.replace(b"</h1>", b"</h1><h1>x</h1>", 1), sm.replace(b'content="Every', b'content="' + b"x" * 20 + b"Every", 1))],
+               sitemap_faults(bare),
+               [bool(sitemap_faults(x)) for x in (late, bare.replace(one, b'<note xmlns="">x</note>\n' + one, 1), bare.replace(one, b"<changefreq>daily</changefreq>\n" + one, 1))]),
+              ([True] * 8, [], [True] * 3))
         # What Bing Webmaster Tools counts as errors on a page (2026-12-22): no <h1>, more than one, and a
         # description outside 25 to 160 characters. Every plain page and the explorer's own page, held to all three.
         desc_of = lambda t: _unescape((re.search(r'<meta name="description" content="([^"]*)">', t) or [None, ""])[1])
@@ -7011,9 +7143,10 @@ def verify(out_dir=OUT):
         sm = _page_dest(SITEMAP, out_dir)
         if sm and os.path.isfile(sm):
             with open(sm, "rb") as fh:
-                for f in sitemap_faults(fh.read()):
-                    wrong += 1
-                    print("  SITEMAP %s" % f)
+                smb = fh.read()
+            for f in sitemap_faults(smb) + sitemap_head_faults(smb):
+                wrong += 1
+                print("  SITEMAP %s" % f)
         bad += wrong
         print("plain pages: %d files (a page for each of %d papers, %d chapter pages, the list, the sitemap, the robots file)  wrong: %d"
               % (len(pages), pb["pages"]["count"], pb["pages"].get("chapter_pages", 0), wrong))

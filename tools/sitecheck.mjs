@@ -629,13 +629,20 @@ scenario('pages', 'the sitemap, and the way between the explorer and the plain p
     const plain = [...document.querySelectorAll('.paper-toc a')].find((x) => x.textContent === 'plain page'), pages = document.querySelector('#dlg-papers .dlg-pages');
     const own = await fetch('google0ea082f8acaf644f.html').then(async (r) => [r.status, await r.text()]);
     const dates = [...xml.matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?<\/url>/g)].map((m) => [m[1], m[2] || null]);
-    return { own, locs: locs.length, same: JSON.stringify(locs) === JSON.stringify(want), xml: xml.startsWith('<?xml'), status: await Promise.all(locs.map((u) => fetch(u, { method: 'HEAD' }).then((r) => r.status))),
+    // the sitemap read as a page, as Bing's site scan read it, and as the XML a sitemap reader parses
+    const hp = new DOMParser().parseFromString(xml, 'text/html'), xp = new DOMParser().parseFromString(xml, 'application/xml'), dm = hp.querySelector('meta[name=description]');
+    const asPage = { lang: hp.documentElement.lang, title: hp.title, desc: dm ? dm.content.length : 0, h1: hp.querySelectorAll('h1').length };
+    const asXml = { err: !!xp.querySelector('parsererror'), title: xp.title, urls: xp.getElementsByTagNameNS('http://www.sitemaps.org/schemas/sitemap/0.9', 'url').length };
+    return { own, asPage, asXml, locs: locs.length, same: JSON.stringify(locs) === JSON.stringify(want), xml: xml.startsWith('<?xml'), status: await Promise.all(locs.map((u) => fetch(u, { method: 'HEAD' }).then((r) => r.status))),
       undated: dates.slice(0, 2).map((d) => d[1]), lastmod: dates.filter((d) => d[1]).every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d[1])), every: dates.length === locs.length,
       robots: (/^Sitemap: (.+)$/m.exec(robots) || [])[1], plain: plain && plain.href, pages: pages && pages.href, pdf: [...document.querySelectorAll('.paper-toc a')].filter((x) => x.textContent === 'PDF').length,
       canonical: (document.querySelector('link[rel=canonical]') || {}).href }; }, B);
   ok('the sitemap names the explorer, the list, every paper\'s page, every PDF and every chapter\'s page, in that order and nothing else, and each address is served',
     s.xml && s.same && s.locs === 96 && s.status.every((x) => x === 200), { xml: s.xml, same: s.same, locs: s.locs, bad: s.status.filter((x) => x !== 200) });
   ok('the explorer and the list carry no lastmod, and every lastmod is a W3C date', s.every && JSON.stringify(s.undated) === '[null,null]' && s.lastmod, { every: s.every, undated: s.undated, lastmod: s.lastmod });
+  ok('the sitemap, read as a page, has lang "en", its title, a description of 25 to 160 characters and one <h1>; read as XML it is well-formed, with the same title and every address',
+    s.asPage.lang === 'en' && s.asPage.title === 'Sitemap \u00b7 The Master Index' && s.asPage.desc >= 25 && s.asPage.desc <= 160 && s.asPage.h1 === 1
+    && !s.asXml.err && s.asXml.title === s.asPage.title && s.asXml.urls === 96, { asPage: s.asPage, asXml: s.asXml });
   // Search Console reads this file at the site's root for as long as the site stays verified: removing it un-verifies the site
   ok('the ownership file Google gave the author is served at the site\'s root, as given', s.own[0] === 200 && s.own[1] === 'google-site-verification: google0ea082f8acaf644f.html', s.own);
   ok('the robots file names the sitemap at its address, and the explorer names its own address as canonical', s.robots === B + 'sitemap.xml' && s.canonical === B, { robots: s.robots, canonical: s.canonical });

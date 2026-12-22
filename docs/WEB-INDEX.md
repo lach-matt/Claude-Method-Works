@@ -1508,11 +1508,12 @@ URL inspection ("Analyze SEO/GEO issues") reported five errors, one instance eac
 sitemap's**: title, meta description, meta language and `<h1>` missing, on a URL served as
 `application/xml`, gzip-encoded to 902 bytes (`gzip -9` of `sitemap.xml` is 906), last modified at
 the 18 December deploy, and `sitemap.xml` is the only XML file the site serves. Those four are page
-checks run on a file that is not a page: a sitemap has no head, no language tag and no heading under
-the sitemaps.org protocol, and adding any would make it invalid. Nothing links the sitemap, it does
-not list itself, and Pages cannot send the `X-Robots-Tag` header that would keep it out of an index,
-so the four stand where Bing applies page checks to it, and the sitemap is left as the protocol has
-it. **The fifth was real**, a description longer than the 25 to 160 characters Bing accepts: the
+checks run on a file that is not a page. Nothing links the sitemap, it does not list itself, and
+Pages cannot send the `X-Robots-Tag` header that would keep it out of an index, so Bing applies page
+checks to it. They were first read as unanswerable, a sitemap having no head, language tag or
+heading under the sitemaps.org protocol and adding any making it invalid, and the sitemap was left
+as it was; that reading was wrong, and the four are answered in the sitemap itself (below,
+"The sitemap's own head"). **The fifth was real**, a description longer than the 25 to 160 characters Bing accepts: the
 explorer's own (184) and every paper's (cut at 300) were longer, and 77 of the 81 pages were over.
 Both are now within it: the explorer's hand-written description is 157 characters, and a paper's
 or a chapter's is cut to 160. The same audit run over every page for what the report counts as an
@@ -1524,6 +1525,38 @@ measured and left, each because changing it changes what a page is: 70 titles ov
 over 125 KB of HTML (a paper's or a chapter's text on one page; Appendix B's is 1.95 MB). A third,
 51 of the 61 figures with an empty `alt`, was left that morning as well, and repaired the same day
 when the site was read against Bing's guidelines (below).
+
+**The sitemap's own head, 2026-12-22.** The author's decision the same day reversed the ruling that
+left the sitemap as it was: the four errors Bing's scan counted on it are answered in the sitemap
+itself. The protocol has room for them. Its schema (`sitemap.xsd`, last modified 2008-03-26) opens
+`<urlset>` with `<xsd:any namespace="##other" processContents="strict">`, any number of elements of
+another namespace before the first `<url>`, and a sitemap reader passes over what it does not
+know. The sitemap now opens with an XHTML 1.0 `<html lang="en" xml:lang="en">` there: its `<head>`
+holds a `<title>` ("Sitemap · The Master Index"), a description of 150 characters and the
+`content-language` meta that Bing's own help names, and its `<body>` one `<h1>`; the 96 addresses
+follow it unchanged (`sitemap_head`). **Read as XML** it validates against `sitemap.xsd` with the
+wildcard processed strictly against XHTML 1.0 Strict's schema (`xmllint --schema`; the sitemap
+schema read from sitemaps.org through a web connector, since the proxy refuses the host, and
+XHTML's and the XML namespace's taken from the `xmlschema` 4.3.2 wheel on PyPI), and the same
+validator rejects the head moved after a `<url>`, a head with no `<title>` and an `<h1>` put in
+`<head>`. **Read as a page**, as Bing's scan read it, an HTML parser that meets an `<html>` tag
+inside the body copies its attributes onto the document's own `<html>`, so in Chromium the page has
+`lang="en"`, `document.title` is the title, the description and the one `<h1>` are found, and the
+96 addresses are all still there. One limit is measured and stands: the title sits in the body, so
+a checker that looks for it only inside `<head>` would not find it, and nothing a sitemap can carry
+changes that. The usual way to make a sitemap read as a page, an XSL stylesheet, was set aside:
+Chrome 158 (17 November 2026) and Edge 159 (10 December 2026), the browser Bing renders with, no
+longer apply one. The selftest holds the head both ways (`sitemap_head_faults`, `sitemap_as_page`),
+with controls for the head missing, after a `<url>` or doubled, without its language, title or
+description, with a second `<h1>` or a description over 160 characters; `sitemap_faults` now
+follows the schema's order (an element of another namespace only before the first `<url>`; a
+sitemap with no head still passes, since the protocol asks for none); `--verify` runs both; and
+`sitecheck.mjs` reads the served sitemap as a page and as XML. Whether Bing's next scan counts the
+four answered is Bing's to say, after the author resubmits the sitemap by hand. One cost may come
+with it: Google's sitemap report has been seen to warn "Invalid XML tag" on an extension element it
+does not recognise (a 2014 report, for elements inside `<url>`) while still reading every address,
+so Search Console may count the head as a warning. If Bing's or Google's sitemap report names it,
+the head is one function to drop (`sitemap_head`) with its two checks.
 
 **What Bing's guidelines ask, 2026-12-22.** The Bing Webmaster Guidelines
 (`bing.com/webmasters/help/webmaster-guidelines-30fba23a`) were read against the site the same day,

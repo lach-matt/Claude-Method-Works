@@ -68,7 +68,7 @@ boot or element load and reports it on the console only, so console errors count
 the harness itself turns away from another host (the fonts). Each scenario has three minutes; one
 that stops responding is reported as failed and the run goes on.
 
-## What it checks — 44 scenarios, 280 checks
+## What it checks — 44 scenarios, 281 checks
 
 Each scenario runs in fresh browser contexts, closed when it ends, so one cannot leak into the next;
 a scenario that throws is reported as a failure and the run goes on.
@@ -165,7 +165,9 @@ as a `<figure>` with its caption and `alt` text, and the index paper's subtitle 
   the explorer links to its plain page and the dialog to the list, with the PDF link still found by
   its exact text; and following those links goes there and back. The sitemap now names every
   chapter's page too (96 addresses), the explorer and the list carry no `lastmod`, and every
-  `lastmod` is a W3C date; the list holds all eighteen. And, with scripting on so that a script
+  `lastmod` is a W3C date; the sitemap read as a page, as Bing's site scan read it, has `lang="en"`,
+  its title, a description of 25 to 160 characters and one `<h1>`, and read as XML it is
+  well-formed with the same title and every address; the list holds all eighteen. And, with scripting on so that a script
   error would count, the reader's edition as plain pages at desktop and phone width: its own page
   names itself as canonical and carries the title, the author, the year (`2026`), no online date
   and its PDF beside it, which is served; its JSON-LD is a ScholarlyArticle of `2026-12`; it runs no
