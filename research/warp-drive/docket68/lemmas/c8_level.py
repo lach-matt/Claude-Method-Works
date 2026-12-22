@@ -25,13 +25,14 @@ marked; not verified by a separate session; not seated); 2026-10-12.
      coincidence that has that gravity expands with its total positive (computed).  Each position 2 carries its own
      universe's values (226, "Its own values"), its G among them (the board's reading of 226), so the two rows are no
      position 2 (deduced).  And positivity is owed only where it is relevant (284, 285: where the README lands and the
-     corridor's rays cross position 2's plane), where the README supplies it within (3E/(pi sigma))^(1/3) = 2.0e-15 m
-     of the face whatever the plane's sides (e_positive E7, recomputed here; the C4 verifier's 2.0211e-15 m); at the
+     corridor's rays cross position 2's plane), where the README supplies it within (3E/(pi sigma))^(1/3) = 1.7e-15 m
+     of the face whatever the plane's sides (e_positive E7, recomputed here; the C4 verifier's 2.0211e-15 m at the
+     top before 624, 1.7348e-15 m at 10.607 um); at the
      coincidence B5a's readings are positive on every ray (b5a_residue A2, finalized at 329).  So 274's caveat is
      closed, as 275 (a) and 284 (a) read it, and on the computed rows.  [Item 330: the reading of 226 confirmed by M
      (M-P2-OWN-G).  And E7's distance under the 2 : 1 bulk's G5 readings (310, outside the claim): E moves as
-     (G5/G ell)^(-1/3) (319 (Q2)), so R = (3E/(pi sigma))^(1/3) as (G5/G ell)^(-1/9) -- 1.93e-15 m at (3/2) G ell and
-     2.18e-15 m at G ell/2 (computed), sigma independent of G5; the README still carries the plane past sigma/4 within
+     (G5/G ell)^(-1/3) (319 (Q2)), so R = (3E/(pi sigma))^(1/3) as (G5/G ell)^(-1/9) -- 1.66e-15 m at (3/2) G ell and
+     1.87e-15 m at G ell/2 (computed), sigma independent of G5; the README still carries the plane past sigma/4 within
      1e5 r_h of the face.]
      [Item 339 (the B5a verifier's (Q4), (Q6), accounted before the next verification, 330): B5a's readings are positive
      on every ray with the null condition proved classically for every V and rho >= 0 relative to the offset inside its
@@ -40,10 +41,10 @@ marked; not verified by a separate session; not seated); 2026-10-12.
      README supplies it" is stale wording; E7's figures stand.]
      [Item 341, the C8 verifier's report (CONFIRMED with qualifications, nothing refuted), (Q4) and (Q10): the
      G5-reading figures here and in V5 (c)/V6 rest on two conventions. This note holds sigma fixed while E moves as
-     g^(-1/3) (g = G5/(G ell)), which gives R = 1.93e-15 and 2.18e-15 m; V5 (c) moved only r_h inside J1's logarithm,
-     whose prefactor (10/pi)(r_h/ell) has G5 = G ell built into E. With sigma fixed the open period is 33.06 and 34.53
-     clocks, the bound at most e^34.53 = 9.9e14; with sigma = 3 c^4/(4 pi G5 ell) it is 33.47 and 33.83 clocks but R =
-     2.21e-15 and 1.73e-15 m (V10, computed). The record does not fix how sigma moves with G5, and every conclusion
+     g^(-1/3) (g = G5/(G ell)), which gives R = 1.66e-15 and 1.87e-15 m; V5 (c) moved only r_h inside J1's logarithm,
+     whose prefactor (10/pi)(r_h/ell) has G5 = G ell built into E. With sigma fixed the open period is 32.88 and 34.34
+     clocks, the bound at most e^34.34 = 8.2e14; with sigma = 3 c^4/(4 pi G5 ell) it is 33.28 and 33.65 clocks but R =
+     1.90e-15 and 1.49e-15 m (V10, computed). The record does not fix how sigma moves with G5, and every conclusion
      stands under both, the margins 65 and 27 orders. And E ~ g^(-1/3) is c7_oneway V12 (Q2)'s computation, not 319
      (Q2)'s text.]
   V2 (computed; the cypher, roster 1173, audited) C8's index under 275.  m1p2x_oneway O5 populated 16 cells over
@@ -78,16 +79,16 @@ marked; not verified by a separate session; not seated); 2026-10-12.
      verifier left it (319 (Q1); c7_oneway V12 (Q1)): no future causal curve from position 2's exterior reaches its
      white-hole face, but that is true of every white hole and does not exclude the threat, which rides on position-2
      rays that hug the face and never meet it, gathering one e-fold per clock.  What limits it is the face's open
-     period: at most e^33.6 = 3.9e14 over it (c_junction J5), and a blackbody bath of position 2 from 3 K to 1e10 K
-     delivers 3.6e-57 to 4.4e-19 J onto the face's sphere, 65 and 27 orders below Barcelo's 0.28 E (c7_oneway V12,
+     period: at most e^33.4 = 3.3e14 over it (c_junction J5), and a blackbody bath of position 2 from 3 K to 1e10 K
+     delivers 2.2e-57 to 2.8e-19 J onto the face's sphere, 65 and 27 orders below Barcelo's 0.28 E (c7_oneway V12,
      computed there); the face's stability against position 2's other ambient fields is position 2's variances (240),
      not claimed.  [Item 330: this replaces the first form of (a), which closed the threat by causal reach alone -- the
      form 319 (Q1) refuted for C7.]  (b) The continuation: the quantum bounce
      M chose (273), its negative null energy confined to the quantum region and every classical ray keeping 183
      (pair_math P1-P4, 318).  (c) The junction's ends: position 2's face opens where the bounce releases the white hole
-     and is open at most 33.6 of its clocks (c_junction J4, J1 using m1p2x_fifth F1 as outflow -- 304, outside; the C4
-     verifier reproduced 33.601 at R7); 33.47 and 33.83 under the 2 : 1 bulk's G5 readings (319 (Q2), computed here),
-     and the bound of (a) e^33.83 = 4.9e14 at most, its margin still 27 orders.  (d) Eternal
+     and is open at most 33.4 of its clocks (c_junction J4, J1 using m1p2x_fifth F1 as outflow -- 304, outside; the C4
+     verifier reproduced 33.601 at R7, at the top before 624); 33.28 and 33.65 under the 2 : 1 bulk's G5 readings
+     (319 (Q2), computed here), and the bound of (a) e^33.65 = 4.1e14 at most, its margin still 27 orders.  (d) Eternal
      versus evaporating: the hold is the write, our face open at least the write's floor of 66,980 clocks while the
      hole's life is 8.57e14, 1.28e10 times longer (i_oneway I5; C5, verified at 317) -- on reading (i), the hole
      standing at its size through the write (264 (1)); the floor a lower bound, outliving it necessary and not
@@ -98,7 +99,7 @@ marked; not verified by a separate session; not seated); 2026-10-12.
      goes to its verifier (330, 331): our face, the hold standing (334), now lasts the hole's life -- it closes by
      Hawking emission after 8.57e14 clocks, its energy ours (close_small K5, K9; i_oneway I5's item-336 note) -- so
      (d)'s "the hold is the write" reads as the write lying within the hold, its floor of 66,980 clocks a lower bound;
-     and position 2's face still closes within 33.6 of its clocks (c_junction J1), releasing position 2's own energy
+     and position 2's face still closes within 33.4 of its clocks (c_junction J1), releasing position 2's own energy
      (110, 111 (a), 240). (d) stays conditional on reading (i), the hole standing at its size through the write (264
      (1)), which the ARRIVAL row's reading (ii) bears on.]
      [Item 341, the C8 verifier's (Q1), (Q3), (Q8), (Q9), (Q10) on V5. (a) (Q3): its bound comes from c_junction J5 (the
@@ -106,8 +107,8 @@ marked; not verified by a separate session; not seated); 2026-10-12.
      passage from position 2 into the corridor; the C7 verifier's critic re-admitted J5's bound under 240 (319), as an
      upper bound on what rays hugging the face, never crossing it, deliver to what emerges, and 330 seated it -- a board
      reading, not M's. Barcelo's 0.28 M (their eq. (25)) is a threshold on accreted, unblueshifted mass for white-hole
-     horizons lasting about 2 r_s; at the 33.6-e-fold face their eqs. (17) and (20) give about 1e-15 E, and the
-     unblueshifted bath, 9.1e-72 to 1.1e-33 J, sits 65 and 27 orders below that, the same margins. (b) (Q9): "every
+     horizons lasting about 2 r_s; at the 33.4-e-fold face their eqs. (17) and (20) give about 1e-15 E, and the
+     unblueshifted bath, 6.9e-72 to 8.5e-34 J, sits 65 and 27 orders below that, the same margins. (b) (Q9): "every
      classical ray keeping 183" is pair_math P2's uncorrected wording; its item-319 note corrects it -- classical
      segments keep net >= 0, zero only on vacuum segments, and a ray crossing the README carries net > 0. (c) (Q4): see
      V1's item-341 note and V10. (d) (Q1): closed on reading (i), as stated; and since item 340 the board reads the
@@ -118,8 +119,8 @@ marked; not verified by a separate session; not seated); 2026-10-12.
      the README" is stale since 336 -- the energy at position 2's face is position 2's own (V1's item-339 note). And the
      item-336 note's "releasing position 2's own energy" is 336 (a), the board's reading (Q10).]
      [Item 348 (Q6), outside C8 (the ARRIVAL verifier): J1 is evaluated at our face's r_h. At each destination's own
-     face -- its own ell_2 and r_h2 under 240 (b), the G5 readings in both conventions -- the open period is 32.60-34.53
-     of position 2's clocks (arrival_small V14 (c)); (c)'s "33.6 of its clocks" and V10's bound e^34.53 = 9.9e14 cover
+     face -- its own ell_2 and r_h2 under 240 (b), the G5 readings in both conventions -- the open period is 32.42-34.34
+     of position 2's clocks (arrival_small V14 (c)); (c)'s "33.4 of its clocks" and V10's bound e^34.34 = 8.2e14 cover
      it.]
   V6 (deduced) The verifications that bear on C8.  The C4 verifier's (1): a body crossing a t-independent core leaves
      by the map's image of the second exterior; the README leaves by position 2's face as the construction's time
@@ -135,7 +136,7 @@ marked; not verified by a separate session; not seated); 2026-10-12.
      mass; and the two faces' unequal durations beside the construction's time symmetry rest on c_junction J3's
      H-ASYMMETRIC-BOUNCE, the board's, named now.]
   V7 (computed; deduced) Items 320-328.  Position 2's offset (322) adds to its plane's tension: x+ = 2.625e-10 J/m^3
-     against sigma/4 = 3.7e52 J/m^3 at the example, a ratio of 7.1e-63 (computed), so s2 stays -sigma/4 to that order
+     against sigma/4 = 6.42e52 J/m^3 at the example, a ratio of 4.1e-63 (computed), so s2 stays -sigma/4 to that order
      and V3's signs stand.  The pointwise condition (320, pointwise.py) is what z_net's emerging matter meets.  The
      separation held at zero by identity of position (321; pointwise P10) is V2's apart = 0.  No bulk is ever empty
      (320): V3's mu' > 0 and B5a's positivity are strict inequalities, open conditions, so the bulk's content leaves
@@ -155,7 +156,8 @@ marked; not verified by a separate session; not seated); 2026-10-12.
      [Item 341 (Q6): the item-339 note's "the quadratic's root to 1.9e-69 J/m^3" is wrong -- the root is d1/2 - 2.79e-72
      J/m^3, that is 3 d1^2/(2 sigma), the series' second term, and the two-term series is exact to 6 d1^3/sigma^2 =
      4.0e-134 J/m^3 (V10, computed at 200 digits); 1.9e-69 came from 339 (Q7)'s report, an exponent slip for d1^2/sigma
-     = 1.86e-72. Nothing turns on it. (Q10): "the pointwise condition" carries 339 (Q4)'s scope, as V1's item-339 note
+     = 1.86e-72 -- all at the top before 624; at 10.607 um the root is d1/2 - 1.61e-72 J/m^3, exact to 1.3e-134.
+     Nothing turns on it. (Q10): "the pointwise condition" carries 339 (Q4)'s scope, as V1's item-339 note
      does -- the null condition classically for every V, rho >= 0 inside the offset's basin, quantum states under 120.]
   V8 (computed) C8's question through the calculator, clause by clause in the form C4's stands in (291; c4_residue
      R9, R12): the attributes the construction's choices -- position 2's tension (139 (1)'s -1/4, or any other: -1/8,
@@ -194,10 +196,10 @@ marked; not verified by a separate session; not seated); 2026-10-12.
      re-reading of J5 and 336 (a). (Q8) "the README ... carrying it past sigma/4" is stale since 336: the energy at
      position 2's face is position 2's own.]
   V10 (item 341; computed) The C8 verifier's figures, computed here. (a) J1's open period under the G5 readings g =
-     G5/(G ell) = 3/2, 1/2, with sigma fixed (V1's convention): ln(1 + (pi/10)(ell/r_h)/g), r_h ~ g^(1/3) -- 33.06 and
-     34.53 clocks, the bound at most e^34.53 = 9.9e14; with sigma = 3 c^4/(4 pi G5 ell) the record's 33.47 and 33.83,
-     and E7's R as g^(2/9), 2.21e-15 and 1.73e-15 m. (b) x+ as the root of 4 x^2 + (4 d1 + 2 sigma) x - sigma d1 = 0 at
-     200 digits: d1/2 - x+ = 2.79e-72 J/m^3 = 3 d1^2/(2 sigma), the two-term series exact to 4.0e-134. (c) V5 (d) on
+     G5/(G ell) = 3/2, 1/2, with sigma fixed (V1's convention): ln(1 + (pi/10)(ell/r_h)/g), r_h ~ g^(1/3) -- 32.88 and
+     34.34 clocks, the bound at most e^34.34 = 8.2e14; with sigma = 3 c^4/(4 pi G5 ell) the record's 33.28 and 33.65,
+     and E7's R as g^(2/9), 1.90e-15 and 1.49e-15 m. (b) x+ as the root of 4 x^2 + (4 d1 + 2 sigma) x - sigma d1 = 0 at
+     200 digits: d1/2 - x+ = 1.61e-72 J/m^3 = 3 d1^2/(2 sigma), the two-term series exact to 1.3e-134. (c) V5 (d) on
      reading (ii) (340): the hole's life, 8.57e14 clocks, against the README's crossing and fall, 4.79 + 1 clocks
      (arrival_small V2; hold_small L1, L5) -- 1.48e14 times.
 
@@ -314,13 +316,13 @@ def v7(quarter):
 
 def g5_readings():
     """310 (outside) and 319 (Q2): g = G5/(G ell) in {3/2, 1/2}; r_h ~ g^(1/3), E ~ g^(-1/3), R ~ g^(-1/9)"""
-    rh_ell = 8.02117e-16
+    rh_ell = 9.63495e-16
     out = {}
     for g in (1.0, 1.5, 0.5):
         ge = 1.0 if MUT.get("g5_ignored") else g                # the mutant: the G5 readings not carried
         r = rh_ell * ge ** (1 / 3)
         clocks = math.log(1 + (math.pi / 10) / r)
-        out[g] = dict(rh_ell=r, clocks=clocks, bound=math.exp(clocks), R=2.0211e-15 * ge ** (-1 / 9))
+        out[g] = dict(rh_ell=r, clocks=clocks, bound=math.exp(clocks), R=1.73476e-15 * ge ** (-1 / 9))
     return out
 
 
@@ -377,13 +379,13 @@ def v8():
 
 def v10(quarter):
     """item 341: the C8 verifier's figures -- the open period under both G5 conventions, x+ exactly, V5 (d) on (ii)"""
-    rh_ell = 8.02117e-16
+    rh_ell = 9.63495e-16
     conv = {}
     for g in (1.5, 0.5):
         r = rh_ell * g ** (1 / 3)
         fixed = r if MUT.get("v10_only_rh") else r * g            # the mutant: only r_h moved, sigma's G5 dropped
         conv[g] = dict(sigma_fixed=math.log(1 + (math.pi / 10) / fixed), sigma_g5=math.log(1 + (math.pi / 10) / r),
-                       R_sigma_g5=2.0211e-15 * g ** (2 / 9))
+                       R_sigma_g5=1.73476e-15 * g ** (2 / 9))
     sig = sp.Float(4 * quarter, 200)
     d1 = sp.Float("5.25e-10", 200)
     bq = 4 * d1 + 2 * sig
@@ -433,9 +435,9 @@ def checks(o):
     add("V0 the words C8 rests on, M's from 270 to 329 and the C4 verifier's, verbatim in the rulings file",
         all(w in rul for w in WORDS))
     add("V1 at the coincidence (14 of 40 rows) the slab counter-case is gone; the two rows still pairing expansion with "
-        "a negative total have no gravity of position 2's own; every row with it expands positive; E7's 2.0e-15 m",
+        "a negative total have no gravity of position 2's own; every row with it expands positive; E7's 1.7e-15 m",
         a["n_coin"] == 14 and not a["counter_in"] and len(a["conflict"]) == 2 and a["conflict_gravity"] == [0, 0]
-        and a["grav_ok"] and abs(a["R"] - 2.0211e-15) < 5e-19)
+        and a["grav_ok"] and abs(a["R"] - 1.73476e-15) < 5e-19)
     add("V2 C8's index at apart = 0: 8 cells, the key cell alone holds all five; keeps139 = reads_leg, audit flagged; "
         "positive planes: no junction, d_ours, nec, z_net", b["n"] == 8 and b["full"] == [(NEG, POS, 0, 1)] and b["same"]
         and bool(b["audit"]["keys"] or b["audit"]["onehot"])
@@ -445,11 +447,11 @@ def checks(o):
         and all(r["rising"] and not r["ours"] for r in c.values()))
     g5 = o["g5"]
     gs = (1.0, 1.5, 0.5)
-    add("V5-V6 the G5 readings (310, 319 (Q2)): 33.60, 33.47, 33.83 clocks; bound at most 4.9e14; r_h/ell 8.0, 9.2, "
-        "6.4e-16; E7's R 2.02, 1.93, 2.18e-15 m", [round(g5[g]["clocks"], 2) for g in gs] == [33.6, 33.47, 33.83]
-        and max(r["bound"] for r in g5.values()) < 5e14 and [round(g5[g]["rh_ell"] * 1e16, 1) for g in gs]
-        == [8.0, 9.2, 6.4] and [round(g5[g]["R"] * 1e15, 2) for g in gs] == [2.02, 1.93, 2.18])
-    add("V7 position 2's offset x+ (read in p2_offset) is 7.1e-63 of sigma/4: s2's sign and V3 stand",
+    add("V5-V6 the G5 readings (310, 319 (Q2)): 33.42, 33.28, 33.65 clocks; bound at most 4.1e14; r_h/ell 9.6, 11.0, "
+        "7.6e-16; E7's R 1.73, 1.66, 1.87e-15 m", [round(g5[g]["clocks"], 2) for g in gs] == [33.42, 33.28, 33.65]
+        and max(r["bound"] for r in g5.values()) < 4.2e14 and [round(g5[g]["rh_ell"] * 1e16, 1) for g in gs]
+        == [9.6, 11.0, 7.6] and [round(g5[g]["R"] * 1e15, 2) for g in gs] == [1.73, 1.66, 1.87])
+    add("V7 position 2's offset x+ (read in p2_offset) is 4.1e-63 of sigma/4: s2's sign and V3 stand",
         d["read"] and 1e-63 < d["ratio"] < 1e-62)
     ones = Counter({(1,): 4 * _load("c4_residue.py", "c8l_cr").NPERM})
     add("V8 clause by clause (291): rising and z_net (F18, survival built in) each 1 at orders 2 and 3 in 24/24 (96/96 on "
@@ -460,12 +462,12 @@ def checks(o):
         and all(e[c]["out"][k] == ones and not e[c]["flagged"] for c in ("rising", "z_net") for k in (2, 3))
         and e["join"] == 1 and e["conjunction"]["out"][2] != ones)
     q = o["v10"]
-    add("V10 (item 341) J1's open period with sigma fixed 33.06 and 34.53 clocks (bound < 1e15), with sigma's G5 33.47 "
-        "and 33.83; d1/2 - x+ = 3 d1^2/(2 sigma) = 2.79e-72 J/m^3, the two-term series exact to < 1e-133; V5 (d) on "
+    add("V10 (item 341) J1's open period with sigma fixed 32.88 and 34.34 clocks (bound < 1e15), with sigma's G5 33.28 "
+        "and 33.65; d1/2 - x+ = 3 d1^2/(2 sigma) = 1.61e-72 J/m^3, the two-term series exact to < 1e-133; V5 (d) on "
         "reading (ii): the life 1.48e14 times the crossing",
-        [round(q["conv"][g]["sigma_fixed"], 2) for g in (1.5, 0.5)] == [33.06, 34.53]
-        and [round(q["conv"][g]["sigma_g5"], 2) for g in (1.5, 0.5)] == [33.47, 33.83]
-        and math.exp(q["conv"][0.5]["sigma_fixed"]) < 1e15 and abs(q["gap"] / 2.790235e-72 - 1) < 1e-5
+        [round(q["conv"][g]["sigma_fixed"], 2) for g in (1.5, 0.5)] == [32.88, 34.34]
+        and [round(q["conv"][g]["sigma_g5"], 2) for g in (1.5, 0.5)] == [33.28, 33.65]
+        and math.exp(q["conv"][0.5]["sigma_fixed"]) < 1e15 and abs(q["gap"] / 1.609928e-72 - 1) < 1e-5
         and abs(q["gap"] / q["second"] - 1) < 1e-9 and q["series"] < 1e-133 and q["ratio"] > 1e14)
     return res
 

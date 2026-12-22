@@ -41,8 +41,8 @@ note -- its notes are headed "Item 282 (c), under 316". (Q5)'s open point is clo
        J2's split at tau = 3/4 -- (sigma/2 + 3 rho1/4 + rho2) k_y^2 + (3 w1/4 + w2) |k_space|^2;
      w = rho + p.  Each tension part is positive and each matter weight positive (computed), so each reading is positive
      on every ray when each universe's matter on the sheets has rho + p >= 0 and rho > -sigma/6, the weakest of the four
-     bounds -3 sigma/8, -sigma, -sigma/6, -2 sigma/7 (computed; sigma/6 = 2.5e52 J/m^3 at the example, e_positive E7's
-     sigma/4 = 3.7e52).  Both are proved, at every point and for every universe (pointwise.py, item 320): matter built
+     bounds -3 sigma/8, -sigma, -sigma/6, -2 sigma/7 (computed; sigma/6 = 4.3e52 J/m^3 at the example, e_positive E7's
+     sigma/4 = 6.4e52).  Both are proved, at every point and for every universe (pointwise.py, item 320): matter built
      of particles, scalar fields and gauge fields satisfies the weak and null conditions pointwise with every mass,
      coupling and potential left general, so ours does and, by 202's "the same definitions as we do, perhaps different
      values", every position 2's, the README's rebuilt matter included -- rho >= 0 above the vacuum and rho + p >= 0,
@@ -53,7 +53,7 @@ note -- its notes are headed "Item 282 (c), under 316". (Q5)'s open point is clo
      tension does (S = -delta sigma h): ours, 5.25e-10 J/m^3 > 0 (201), only adds; position 2's is its own (226) -- ours
      for 2a, 2b and 2c, positive planes -- and for 139 (1)'s plane unstated (theorem_p2 TC: "undecided for 139's plane,
      offset unstated").  With the offsets the side reading's tension part is sigma/2 + delta sigma_1 + 2 delta sigma_2,
-     positive if and only if delta sigma_2 > -sigma/4 - delta sigma_1/2 = -3.7e52 J/m^3, the strictest of the four
+     positive if and only if delta sigma_2 > -sigma/4 - delta sigma_1/2 = -6.4e52 J/m^3, the strictest of the four
      (computed; the summed reading needs delta sigma_2 > -3 sigma/4 - delta sigma_1).  So B5a holds for every position 2
      whose offset exceeds -sigma/4 - delta sigma_1/2: every positive plane (226), and 139 (1)'s plane when its own offset
      does, which no ruling gives -- the one question put to M.  [Item 322: M sent the board to the vacuum decay boundary
@@ -79,7 +79,7 @@ note -- its notes are headed "Item 282 (c), under 316". (Q5)'s open point is clo
      not matter, and outside this row. "Every potential" needs V bounded below. Quantum states are read under M's 120,
      pointwise P7's reading, a dependency named now. (Q6) Since item 336 (M-ENERGY-STAYS) the energy at position 2's
      face is position 2's own, the one value read from two sides: "the README's density" is stale wording, E7's number
-     stands -- 2.0e-15 m, 1.93e-15 and 2.18e-15 m under the 2 : 1 bulk's G5 readings (c8_level V1) -- and A2's every-ray
+     stands -- 1.7e-15 m, 1.66e-15 and 1.87e-15 m under the 2 : 1 bulk's G5 readings (c8_level V1) -- and A2's every-ray
      result does not use E7. (Q7) x+ is the root of the quadratic 4 x^2 + (4 d1 + 2 sigma) x - sigma d1 = 0; d1/2 - 3
      d1^2/(2 sigma) is its series truncation ("+ ...", as items 322 and 325 write), the difference 1.9e-69 J/m^3.
      "Exactly" in the item-332 and 323-328 notes is on Lovelock's premises, as the item-337 note says. Code-only, from
@@ -530,11 +530,11 @@ def checks(o):
                                                      "J2": sp.Rational(1, 2)}
     ok &= b["bounds"] == {"summed": -sp.Rational(3, 8), "ours": -1, "side": -sp.Rational(1, 6),
                           "J2": -sp.Rational(2, 7)} and b["weakest"] == -sp.Rational(1, 6)
-    ok &= "%.2g" % b["sigma6"] == "2.5e+52" and "%.2g" % b["sigma4"] == "3.7e+52" and b["pointwise"]
+    ok &= "%.2g" % b["sigma6"] == "4.3e+52" and "%.2g" % b["sigma4"] == "6.4e+52" and b["pointwise"]
     d1 = sp.Symbol("delta_1", real=True)
-    ok &= sp.simplify(b["strict"] - (-sig / 4 - d1 / 2)) == 0 and "%.2g" % b["strict_SI"] == "-3.7e+52"
+    ok &= sp.simplify(b["strict"] - (-sig / 4 - d1 / 2)) == 0 and "%.2g" % b["strict_SI"] == "-6.4e+52"
     add("A2 every reading positive on every ray: the matter condition proved pointwise (pointwise.py, item 320); with "
-        "the offsets, position 2's must exceed -sigma/4 - delta sigma_1/2 = -3.7e52 J/m^3", ok)
+        "the offsets, position 2's must exceed -sigma/4 - delta sigma_1/2 = -6.4e52 J/m^3", ok)
     c = o["a3"]
     ok = c["gap"] and c["trace_id"] and c["first"] and c["pair"] and c["scalar_nec"] and c["scalar_comps"]
     ok &= all(d["Tvv"] and d["ratio"] == 1 and sp.simplify(d["static"] + sp.Symbol("k", positive=True)) == 0

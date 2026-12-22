@@ -66,8 +66,8 @@ at item 356; deduced where marked; not verified by a separate session; not seate
      elliptic problem is solved; b4_static S2's singular surface belongs to eq. (17)'s static bulk, which this is not.
      The bulk's far edge is FW's boundary condition, "the metric tends to the Poincare horizon of AdS" (FAR's Q8, 355).
      Classical control (computed): the background's curvature in five-dimensional Planck units is 40 (l5/ell)^4 = 40
-     (l_P/ell)^(8/3), with l5^3 = l_P^2 ell -- 5.9e-79 at the window's floor, 6.2 at its top; below 1% of the Planck
-     scale for ell >= 22.4 l_P, w <= 189.9 of the window's 196.885 doublings.  The large hole adds less at its face
+     (l_P/ell)^(8/3), with l5^3 = l_P^2 ell -- 1.2e-78 at the window's floor, 13 at its top; below 1% of the Planck
+     scale for ell >= 22.4 l_P, w <= 189.1 of the window's 196.885 doublings.  The large hole adds less at its face
      (12/r0^4 on the plane, r0 >= 10 ell where the large end is controlled).  Through the faces: a static region with a
      non-degenerate Killing horizon extends smoothly through it (Racz and Wald; standard-not-READ), and FW's metric
      functions, smooth in the polar pair (r, tau) and independent of tau, are smooth functions of r^2 (Whitney's
@@ -97,7 +97,7 @@ at item 356; deduced where marked; not verified by a separate session; not seate
      definition with E the ADM mass, the energy the bulk's own -- not 230 (b)'s sheet energy, which 232 (7) overruled.
      Position 2 reads its own face's mass, its own under its laws (240; M1P2x).
   M8 (computed; deduced) Clause (f), P2 admissible: 139 (2) where it bears (284 (4), 285).  At the small end the README
-     alone supplies it within 2.0e-15 m (e_positive E7).  At the large end it does not: the README's mean density inside
+     alone supplies it within 1.7e-15 m (e_positive E7).  At the large end it does not: the README's mean density inside
      r0 is 2 ell^2/r0^2 of sigma/4 (computed, exact), at most 0.02 where the large end is controlled (r0 >= 10 ell).
      It is not needed.  What a ray crossing position 2's plane picks up is the side's total, tau sigma + S2 = sigma/2 =
      (2/3) lambda_RS > 0 with no matter at all (tau_share T4, imported; c4_oneway P19), so the crossing share Sigma+
@@ -120,7 +120,7 @@ at item 356; deduced where marked; not verified by a separate session; not seate
      order), FW's numerics being non-perturbative up to R_4 = 20 ell; (ii) to FW's construction beyond 20 ell, whose one
      assumption is FW's own, that the AdS5-CFT4 solution persists under a regular perturbation of its boundary metric
      -- supported by FW's spectrum, a single negative mode and no zero modes at every size computed; (iii) to the
-     classical bulk, ell >= 22.4 l_P (w <= 189.9), the window's top being Planck-scale as C3's verifier said (261 (2));
+     classical bulk, ell >= 22.4 l_P (w <= 189.1), the window's top being Planck-scale as C3's verifier said (261 (2));
      (iv) within one family member at a time: position 2's face and its own mass are M1P2x's.  Left to other rows: the
      interiors between the faces (O1b, O1c, large end).
 
@@ -160,7 +160,7 @@ QUOTES = ("R_AB = - 4/ell^2 g_AB", "phi_max -> 0 in the continuum limit", "E_ab 
           "the Hawking temperature and entropy for the RSII black hole have the same")
 C_LIGHT, G_N, H_PL = 299792458.0, 6.67430e-11, 6.62607015e-34
 HBAR = H_PL / (2 * math.pi)
-ELL_MAX, W_TOP = 13.964e-6, 196.885
+ELL_MAX, W_TOP = 10.607e-6, 196.885
 F_FLW = (1, -1.062, 0.554, -0.120)                              # AFPY eq. (15), the fit to FW's data
 _MOD, _C = {}, {}
 
@@ -463,9 +463,9 @@ def checks(o):
         and all(v < 0 for v in c["tang"]) and c["tail"] < 0 and all(abs(c["tang"][i + 1]) < abs(c["tang"][i])
                                                                     for i in range(len(c["tang"]) - 1)))
     d = o["m5"]
-    add("M5 the background's curvature in 5D Planck units 5.9e-79 at the floor, 6.2 at the top; 1% at 22.4 l_P, w = "
-        "189.9", "%.2g" % d["floor"] == "5.9e-79" and "%.2g" % d["top"] == "6.2" and "%.1f" % d["ell_1pc"] == "22.4"
-        and "%.1f" % d["w_1pc"] == "189.9")
+    add("M5 the background's curvature in 5D Planck units 1.2e-78 at the floor, 13 at the top; 1% at 22.4 l_P, w = "
+        "189.1", "%.2g" % d["floor"] == "1.2e-78" and "%.2g" % d["top"] == "13" and "%.1f" % d["ell_1pc"] == "22.4"
+        and "%.1f" % d["w_1pc"] == "189.1")
     add("M5 (estimate) the state: the outgoing flux's density near the face at most g* (l_P ell/r0^2)^2/(5760 pi) of "
         "sigma, 1.2e-9 at r0 = 10 ell, ell = 22.4 l_P, g* = 106.75 -- the closed form and the blackbody's parts agree",
         "%.2g" % d["bath"] == "1.2e-09" and abs(d["bath_parts"] / d["bath"] - 1) < 1e-9)

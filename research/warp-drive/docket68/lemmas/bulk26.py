@@ -30,7 +30,7 @@ theorem).  Worked in the conversation; not verified; not seated.  2026-10-17.
      k = 27.7, 28.0 and 28.3: all within half a bit of k = 28.  So, in binary, E5 = 2^-28 M_Pl = 4.55e10 GeV and
      ell = 2^84 l_P = 0.313 nm, the bulk's length 84 bits above the Planck length.  This is the placement the hierarchy
      gives, not a derivation from an object of the theorem (384: the theorem holds no object forcing it).
-  W6 (computed) Against the record's window.  ell = 0.313 nm lies inside 13.964 um (B6P) and inside the Higgs tie's
+  W6 (computed) Against the record's window.  ell = 0.313 nm lies inside 10.607 um (B6P) and inside the Higgs tie's
      band (0.024 to 9.6 nm over the top mass's one sigma).  ell_higgs H5's floor (E_I >= E5, the theorem's corridors not
      seeding the Higgs vacuum's decay) holds for a top mass at or below 172.51 GeV, 0.06 GeV under the run's central
      172.57.  At the edge, as the Higgs route itself is.
@@ -121,7 +121,7 @@ RHO_L_JM3 = 5.25e-10                    # rho_Lambda c^2, J/m^3
 GEV_J = 1.602176634e-10
 LAM_C = CKM["s12"]
 E_I = {172.57: 3.68e10, 172.86: 1.45e10, 172.28: 1.06e11}   # ell_higgs H3: the quartic's zero by the top mass
-B6P_ELL_MAX = 13.964e-6                 # m
+B6P_ELL_MAX = 10.607e-6                 # m (624)
 MU_T, R4_P2 = 0.42, 1.79                # P2's lam = 64 member (section 22)
 RFIT = [(1.57, 0.13), (1.38, 0.18), (1.20, 0.19), (1.02, 0.22), (0.94, 0.21), (0.86, 0.25), (0.775, 0.27)]
 ALPHA0 = 1 / 137.035999                 # the fine-structure constant at zero momentum (CODATA)
@@ -253,7 +253,7 @@ def report():
     b = binary()
     print("W5 binary: k = %d (all within %.2f bit): E5 = 2^-%d M_Pl = %.4g GeV, ell = 2^%d l_P = %.4g nm" % (
         b["k"], b["spread"], b["k"], b["E5"], b["bits"], b["ell"] * 1e9))
-    print("W6 window: ell < 13.964 um %s; Higgs-vacuum floor holds for m_t <= %.2f GeV" % (b["ell"] < B6P_ELL_MAX,
+    print("W6 window: ell < 10.607 um %s; Higgs-vacuum floor holds for m_t <= %.2f GeV" % (b["ell"] < B6P_ELL_MAX,
                                                                                       floor_top_mass(b["E5"])))
     st = setting(b["ell"])
     print("W7 sets: E5 %.4g GeV, sigma^1/4 %.4g GeV, Lambda_5 %.3g m^-2, log2(L/ell) %.1f bits, table-top %.2g" % (

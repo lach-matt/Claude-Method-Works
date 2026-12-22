@@ -10,13 +10,13 @@ tabulated in solid-state texts, standard-not-READ), deduced.  Worked in the conv
      vacuum nothing.  The copy's room is the original's volume times arrival_small V7's ratio, which is 1 at every
      destination of our matter law; for the 1 cm^3 copper example, W = 0 in vacuum, 0.101 J at one atmosphere,
      101 J at a thousand.
-  W2 (computed) The budget.  The build's energy is the README's E (111; ledger E3): 2.04 J for the perfect block's
+  W2 (computed) The budget.  The build's energy is the README's E (111; ledger E3): 2.23 J for the perfect block's
      174 bits at the small end (encode_labels C5), and for the real 99.99 % piece's ~1.3e21 bits, E(N) by the same
      law (computed here).
   W3 (computed) Inside solid matter.  Displacing a solid takes at least its cohesive energy: copper's 3.49 eV per atom
      at 8.49e28 atoms per m^3 is 4.75e10 J/m^3 (standard), 4.75e4 J per cm^3.
   W4 (deduced) R6 proved realizable: in vacuum, in a gas and in a liquid at ordinary pressure the displacement fits
-     inside the perfect block's E with room to spare (0.101 J of 2.04 J at one atmosphere).  A finding, recorded: a
+     inside the perfect block's E with room to spare (0.101 J of 2.23 J at one atmosphere).  A finding, recorded: a
      landing site inside solid matter asks 4.75e4 J per cm^3, more than the perfect block's README carries, though not
      more than the real piece's.  "Stays" asks nothing further: once the room is taken, the new whole is static and
      no work holds it.
@@ -88,7 +88,7 @@ def selftest(quiet=False):
     r = work_fluid(0) == 0 and abs(work_fluid(ATM) - 0.101325) < 1e-9; ok.append(r)
     say("W1 W = p V (0 in vacuum, 0.101 J at 1 atm): %s" % r)
     n1, e1, n2, e2 = budget()
-    r = abs(e1 - 2.04) < 0.01 and e2 > 1e6; ok.append(r); say("W2 the budget (2.04 J; the real piece's): %s" % r)
+    r = abs(e1 - 2.23) < 0.01 and e2 > 1e6; ok.append(r); say("W2 the budget (2.23 J; the real piece's): %s" % r)
     r = abs(work_solid() - 4.75e4) / 4.75e4 < 0.01; ok.append(r); say("W3 copper's cohesive work 4.75e4 J: %s" % r)
     r = work_fluid(ATM) < e1 and work_solid() > e1 and work_solid() < e2; ok.append(r)
     say("W4 fits in fluids, not inside a solid for the perfect block, inside for the real piece: %s" % r)

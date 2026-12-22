@@ -29,8 +29,8 @@ in {0, 1/3, 2/3, 1}, three laws.  They are the bulk index's unit cell, not the i
      every order, and in the 5D basis under exactly two (the geometry axis and the coupling axis running opposite ways),
      open under the other two -- closure under some order, as §15.3 asks.  No window admits a universe between the
      thirds: the cypher's completion stops at the cell's step.  The plausible part, on the thirds: i <= 98 and j <=
-     196 2/3 (relative floor), reaching the scanned box's lower edge -- infinite, as item 233's K3 found on the coarser
-     lattice.
+     196 (relative floor; 196 2/3 at the top before 624), reaching the scanned box's lower edge -- infinite, as item
+     233's K3 found on the coarser lattice.
   U5 (deduced) What item 246 corrects.  The members the instruments compute -- twelve (item 233), eighteen (item 245),
      twenty-four (here) -- are cells of the bulk index, not the index.  The index is infinite on the lattice alone, and
      item 233's unseen axes (the offset's ratio; the matter law between and beyond the three computed) are continuous
@@ -329,11 +329,11 @@ def checks(o):
     closing5 = sorted(o_ for o_, E in s5.items() if o_ is not None and all(E[lg] == 0 for lg in LANGS))
     ok &= closing5 == [(False, True), (True, False)]
     pl = o["pl"]
-    ok &= pl["imax"] == 98 and pl["jmax"] == F(590, 3) and pl["reaches_edge"]
+    ok &= pl["imax"] == 98 and pl["jmax"] == F(196) and pl["reaches_edge"]
     add("U4 every lattice universe is a cell member moved by whole steps; every translate tried and every window from ours "
         "closed in both bases; 2 x 2 cells around ours closed in 201's basis under every order and in the 5D basis under "
         "exactly the two opposite orders; nothing admitted between the thirds; the plausible part infinite (i <= 98, "
-        "j <= 196 2/3, reaching the box's edge)", ok)
+        "j <= 196, reaching the box's edge)", ok)
     return res
 
 

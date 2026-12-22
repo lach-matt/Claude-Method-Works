@@ -6,7 +6,7 @@ estimates marked; deduced where marked; the cypher run and audited; not verified
 2026-10-12.
 
 [M, item 284: 139 (2)'s positivity is owed where the README lands and the corridor's rays cross position 2's plane
-("Where it lands").  E7 carries it: the README's own density is above sigma/4 within 2.0e-15 m of the face, where
+("Where it lands").  E7 carries it: the README's own density is above sigma/4 within 1.7e-15 m of the face, where
 those rays cross; owed item (e) is closed on E7.]
 
 [Auditing agent, item 281 (the reverse passage, 270/276): written after 270 and missed by item 277: E6's counter-case
@@ -58,8 +58,8 @@ b5_positive B5a).  Kept as written.]
      (+1, -1, 2, none), opposite sides with the growing one of infinite extent -- excluded here only by the like-sides
      reading.  They carry no four-dimensional gravity of position 2's own (E4's test, computed), each position 2
      carries its own values (226), and positivity is owed only where it is relevant (284, 285), where E7 supplies it.]
-  E7 (computed) At the example (ell = 13.964 um, E = 1.281e9 J): sigma/4 = 3.7e52 J/m^3; near the face the emerging
-     README alone carries the plane past sigma/4 within R <= (3E/(pi sigma))^(1/3) = 2.0e-15 m = 1.8e5 r_h.  Beyond it
+  E7 (computed) At the example (ell = 10.607 um, E = 1.404e9 J): sigma/4 = 6.42e52 J/m^3; near the face the emerging
+     README alone carries the plane past sigma/4 within R <= (3E/(pi sigma))^(1/3) = 1.7e-15 m = 1.7e5 r_h.  Beyond it
      the excess rho_b is the bulk's (E6), of the plane's own scale -- with like sides of position 2's own ell2, static
      and without bulk mass, rho_b = 6 k2/kappa^2, position 2's lambda_RS.
 
@@ -310,9 +310,9 @@ def checks(o):
     add("E6 M4's arrangement at r > 0 expands with gravity and a negative total, (0, 1, 1), 139 (1)'s quarter; positive "
         "only past C_L - C_R = (7/16) k_L^2 a^4", ok)
     x = o["ex"]
-    ok = "%.2g" % x["quarter"] == "3.7e+52" and "%.2g" % x["R"] == "2e-15" and "%.2g" % x["R_rh"] == "1.8e+05"
+    ok = "%.2g" % x["quarter"] == "6.4e+52" and "%.2g" % x["R"] == "1.7e-15" and "%.2g" % x["R_rh"] == "1.7e+05"
     ok &= abs(x["at_R"] - 1) < 1e-9
-    add("E7 sigma/4 = 3.7e52 J/m^3; the README covers it within 2.0e-15 m = 1.8e5 r_h", ok)
+    add("E7 sigma/4 = 6.42e52 J/m^3; the README covers it within 1.7e-15 m = 1.7e5 r_h", ok)
     return res
 
 

@@ -23,13 +23,13 @@ no inner horizon, no Cauchy horizon -- and no bounce enters SOURCE.
      as high-frequency limits of vacuum spacetimes" (Huneau and Luk, arXiv 2009.08968, READ; 3+1, carried to 5D as the
      board's reading; Isaacson 1968, Burnett 1989): the shell can be gravitational waves of the bulk alone, energy and
      no matter (386).  The window is wide: r_h = 7.3e4 l5 at the example README, so waves of 10 l5 are 1.0e10 quanta,
-     each below the 5D Planck energy; at the large end r0/l5 is 1.8e21 (r0 = 20 ell) to 5.8e22 (the Earth cap).
+     each below the 5D Planck energy; at the large end r0/l5 is 1.5e21 (r0 = 20 ell) to 6.3e22 (the Earth cap).
   U4 (computed) What a delivery all at once can carry.  The most states massless radiation holds at energy E in volume V
      is e^S, S = (5/4)(a5 V)^(1/5) E^(4/5) in five dimensions (a5 = Z 2 pi^2 Gamma(5) zeta(5)/(2 pi hbar c)^4); what crosses
      the face within w lay in V = A c w (Liouville: an isotropic gas there is the most), A = 2 pi^2 r_h^3 at the small
      end, and at the large end the black string's area with Tolman's weighting to its cap, V = 4 pi r0^2 c w (r0 - ell)
      (computed).  So S/(N ln2) grows only as w^(1/5) and falls as (r_h/l5)^(-3/5): at one face clock it is 7.6e-4 at
-     the small end (Z = 8, the bulk graviton and U(1); 7.0e-4 with the graviton alone), 1.4e-13 at r0 = 20 ell and
+     the small end (Z = 8, the bulk graviton and U(1); 7.0e-4 with the graviton alone), 1.6e-13 at r0 = 20 ell and
      3.7e-14 at the Earth cap; at w -> 0 it is zero.  The README's N bits fit only over w_min = 3.9e15 face clocks
      (small end) -- the record's own 4D figure, 1.0e14 at Z = 106.75 (source_capacity S2), as Z^(-1) makes it.
   U5 (computed) What closes that gap, each way computed.  (a) A delivery of width w_min: its face (r^2 = mu(v)) is at

@@ -27,22 +27,22 @@ eternal bridge (C1); put to M with it.  Kept as written.]
      radiates mainly into the plane's own fields.  As a blackbody of cross-section 4 pi r_h^2 at T = hbar c/(2 pi k
      r_h), with g* = 106.75 (all Standard Model species, T ~ 3e16 K ~ 2.8 TeV) and greybody factors between 0.1 and 1,
      the power is P = (g*/2) sigma_SB 4 (4 pi r_h^2) T^4 x greybody.  Since P ~ r_h^-2 ~ 1/E, the lifetime is E/(2P).
-     For the example README at ell = 13.964 um (C2: r_h = 1.120e-20 m, E = 1.281e9 J): P = 2.1e22 W at greybody 1,
-     lifetime 3.0e-14 s (3.0e-13 s at greybody 0.1).  [Verifier, item 267: "greybody factors between 0.1 and 1" is
+     For the example README at ell = 10.607 um (C2: r_h = 1.022e-20 m, E = 1.404e9 J): P = 2.1e22 W at greybody 1,
+     lifetime 2.7e-14 s (2.7e-13 s at greybody 0.1).  [Verifier, item 267: "greybody factors between 0.1 and 1" is
      overstated -- the brane greybody factors computed for f = 1 - r_h^2/r^2 (the verifier's code, checked on 4D
      Schwarzschild against Page to 1.3%) are scalar 1.003, fermion 0.999, vector 0.687 of geometric optics (Harris-
      Kanti hep-ph/0309054 Table 5, READ by the verifier, agrees), 0.93 for the Standard Model's degrees of freedom
      (combined here, L5): greybody 1 is 7% conservative and 0.1 an arbitrary tenfold margin with no source.  Brane
      dominance holds more strongly than the abstract says: the 5D graviton's five helicities emit 0.61 scalar-degree
      equivalents (Cardoso-Cavaglia-Gualtieri hep-th/0512002 Table II, READ by the verifier), 0.6% of the power (L5) --
-     if gravity is the only bulk field (clause (B)'s vacuum bulk).  So the life is 3.2e-14 s, 8.57e14 clocks (L5).]
+     if gravity is the only bulk field (clause (B)'s vacuum bulk).  So the life is 2.9e-14 s, 8.57e14 clocks (L5).]
   L4 (computed, exact in its scaling) The lifetime in the hole's own clock r_h/c grows as N and carries no ell -- t / (r_h
      /c) is fixed by N alone: 8.0e14 clocks for the example (0.29 N), at every ell.  [Verifier, item 267: exactly
      t/(r_h/c) = 45 N ln2/(g* gamma), gamma the greybody (computed, L5) -- fixed by N given g* and gamma; "at every ell"
      only where the example is at the small end: r_h < 0.1 ell needs ell > 1.0e-26 m, and r_h = ell at 3.2e-28 m (L5;
      C3's w < ~140.5); the sampled ells stop at 1e-20 m, inside it.]  The write at the small end
      (write_small.py S3, item 260: T >= (3/2)(5 N ln2/Z)^(1/3) - 1 clocks of r_h/c, 66,980 for the example at Z =
-     106.75) grows as N^(1/3) and carries no ell either; at ell = 13.964 um it is 2.5e-24 s.  The hole outlives the
+     106.75) grows as N^(1/3) and carries no ell either; at ell = 10.607 um it is 2.3e-24 s.  The hole outlives the
      write's floor by 1.2e10 (greybody 1), 1.2e11 (greybody 0.1); every variant of write_small S3 fits at g* = 106.75.
      [Verifier, item 264: on reading (i) only -- the hole standing at its size through the write (162-163); on reading
      (ii) (198) the lifetime bounds only the completed hole.  "8.0e14 at every ell" holds g* at 106.75 even where the
@@ -62,7 +62,7 @@ eternal bridge (C1); put to M with it.  Kept as written.]
 What this does not show.
   - Species beyond the Standard Model (H-SPECIES-FINITE).  [First written "the evaporation's greybody factors ...;
     bulk graviton emission (subdominant by the abstract read)" -- both now computed or READ (L3, L5; item 267): greybody
-    0.93, bulk 0.6% of the power, the life 3.2e-14 s.]
+    0.93, bulk 0.6% of the power, the life 2.9e-14 s.]
   - The WRITE row's cypher at the small end (item 260 (b)).  L4 uses write_small's count, a floor: outliving it is
     necessary, not sufficient -- a write longer than the hole's life is excluded by nothing here [verifier, item 267].
   - [Verifier, item 267, the most serious: the lifetime is an evaporating hole's, formed by collapse, which has no
@@ -208,21 +208,21 @@ def checks(o):
         sp.simplify(o["cap"]["rps"] - sp.sqrt(2) * rh) == 0 and sp.simplify(o["cap"]["bc"] - 2 * rh) == 0)
     L = o["life"]
     x = L["rows"][L["ell_max"]]
-    ok = "%.1e" % x["rows"][1.0]["t"] == "3.0e-14" and "%.1e" % x["rows"][0.1]["t"] == "3.0e-13"
+    ok = "%.1e" % x["rows"][1.0]["t"] == "2.7e-14" and "%.1e" % x["rows"][0.1]["t"] == "2.7e-13"
     clocks = [row["rows"][1.0]["clocks"] for row in L["rows"].values()]
     ok &= max(clocks) / min(clocks) - 1 < 1e-9 and "%.1e" % clocks[0] == "8.0e+14"
-    ok &= "%.2g" % (x["rows"][1.0]["t"] / x["write_s"]) == "1.2e+10" and "%.1e" % x["write_s"] == "2.5e-24"
+    ok &= "%.2g" % (x["rows"][1.0]["t"] / x["write_s"]) == "1.2e+10" and "%.1e" % x["write_s"] == "2.3e-24"
     ok &= "%.0f" % L["write_clocks"] == "66980"
-    add("L3/L4 the example's lifetime 3.0e-14 s (grey 1) to 3.0e-13 s (grey 0.1); 8.0e14 clocks at every ell; the write "
-        "at the small end (write_small: 66,980 clocks = 2.5e-24 s) outlived by 1.2e10", ok)
+    add("L3/L4 the example's lifetime 2.7e-14 s (grey 1) to 2.7e-13 s (grey 0.1); 8.0e14 clocks at every ell; the write "
+        "at the small end (write_small: 66,980 clocks = 2.3e-24 s) outlived by 1.2e10", ok)
     v = o["l5"]
     rh, Et, Nn, g, gam = sp.symbols("r_h E_t N g gamma", positive=True)
     ok = sp.simplify(v["tau"] - rh / (1 + Et)) == 0 and sp.simplify(v["clocks"] - 45 * Nn * sp.log(2) / (g * gam)) == 0
     ok &= abs(v["dof"] - 106.75) < 1e-12 and "%.2f" % v["gamma_eff"] == "0.93" and "%.1f" % (100 * v["bulk"]) == "0.6"
-    ok &= "%.2g" % v["life"] == "3.2e-14" and "%.3g" % v["life_clocks"] == "8.57e+14" and "%.3g" % v["over_floor"] == "1.28e+10"
+    ok &= "%.2g" % v["life"] == "2.9e-14" and "%.3g" % v["life_clocks"] == "8.57e+14" and "%.3g" % v["over_floor"] == "1.28e+10"
     ok &= "%.2g" % v["ell_tenth"] == "1e-26" and "%.2g" % v["ell_one"] == "3.2e-28"
     add("L5 (item 267) horizon to r = 0 in r_h/(1 + E~); t/(r_h/c) = 45 N ln2/(g* gamma) exactly; greybody 0.93 and "
-        "bulk 0.6% give 3.2e-14 s = 8.57e14 clocks = 1.28e10 x the floor; small end for ell > 1e-26 m", ok)
+        "bulk 0.6% give 2.9e-14 s = 8.57e14 clocks = 1.28e10 x the floor; small end for ell > 1e-26 m", ok)
     return res
 
 

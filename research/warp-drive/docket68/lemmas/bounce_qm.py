@@ -74,7 +74,7 @@ import mpmath as mp
 HERE = os.path.dirname(os.path.abspath(__file__))
 MUT = set()
 mp.mp.dps = 30
-RH_SMALL = 1.12008e-20                       # b4d_small RH: the example README's own hole (m)
+RH_SMALL = 1.02198e-20                       # b4d_small RH (624): the example README's own hole (m)
 C1 = math.sqrt(2) * math.gamma(0.75) ** 2 / math.pi
 
 

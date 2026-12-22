@@ -14,9 +14,9 @@ not verified by a separate session); 2026-10-13.
      N A_bit, r0 = 2GM/c^2 = 8.870 mm) and whose one E = E1 sqrt(N) is the Earth's rest energy, 5.3675e41 J.
   K2 (computed) Against the theorem's present top, the Nariai cap N_max = 1.5918e122 (p2_gravity.corridor): the cap is
      8.6e-57 of it.  The large end becomes finite: from its start (ell/m = 1.596) to N*.
-  K3 (computed) At ell's table-top ceiling, 13.964 um: r0/ell = 635.2, ell^2/r0^2 = 2.48e-6 (the plane's reading is
+  K3 (computed) At ell's table-top ceiling, 10.607 um: r0/ell = 836.2, ell^2/r0^2 = 1.43e-6 (the plane's reading is
      four-dimensional Schwarzschild to that order at the top, FW and Abdolrahimi et al. as C3 reads them); the large end
-     starts at 1.178e22 kg (r0 = 1.253 ell), 507 times below the Earth.  The cap stays at the large end for every ell
+     starts at 8.949e21 kg (r0 = 1.253 ell), 507 times below the Earth.  The cap stays at the large end for every ell
      below 1.596 m_earth = 7.08 mm, which the window's ceiling is far inside.
   K4 (computed) The offset drops out of the large end: r0^2 Lambda4 at the cap is 8.6e-57 (Lambda4 = 8 pi G dsigma/c^4
      from p2_gravity's offset), so the flat-plane solutions the interior is computed on hold there to that order; the
@@ -28,11 +28,11 @@ not verified by a separate session); 2026-10-13.
   K6 (deduced) The board's reading of 372: (B) is the bound independent of ell, and it covers (A) wherever ell falls in
      the window, so the large end proved up to N* proves the Earth's corridor at either end.  O1b and O1c at the large
      end stay OPEN; their family is now finite.  The cap does not fix ell: at the cap r0/ell runs from 635 (ceiling) to
-     2.45e31 (the floor 22.4 l_P).  Nor can the Earth's own gravity see ell: MK's correction 2 ell^2/(3 r^2) is 3.2e-24
+     2.45e31 (the floor 22.4 l_P).  Nor can the Earth's own gravity see ell: MK's correction 2 ell^2/(3 r^2) is 1.8e-24
      at its surface (R = 6.371e6 m, standard value) with ell at the ceiling.
   K7 (estimate) What the cap supplies the interior: a calibrated target.  Inside the horizon the plane reads the
      four-dimensional Schwarzschild interior until the curvature radius reaches ell (K = 12 r0^2/r^6 = ell^-4, taken as
-     the edge; radial geodesic from rest at the horizon): 99.87 % of the proper time to r = 0 at r0/ell = 635, 95.8 % at
+     the edge; radial geodesic from rest at the horizon): 99.91 % of the proper time to r = 0 at r0/ell = 836, 95.8 % at
      r0/ell = 20 (the largest FW hole computed), none at 1.13 (where the interior runs sit).
 
 Imports p2_gravity.py by path.  Stdlib only.
@@ -116,7 +116,7 @@ def compute():
                 M_start=m_start * C ** 2 / G, r_start=2 * m_start / ell, ell_leave=ELL_START * G * M / C ** 2,
                 lam_r0=r0 ** 2 * L4, A=A, A_over_N=A / N, ell_A=lP * math.sqrt(A * 2 * LN2 / math.pi ** 2),
                 N_over_NL=N / NL(ell), q_floor=r0 / (LP_FLOOR * lP), surf=2 * ell ** 2 / (3 * R_EARTH ** 2),
-                share={q: share(q) for q in (635.2, 20.0, 1.13)})
+                share={q: share(q) for q in (836.2, 20.0, 1.13)})
 
 
 def report(o):
@@ -124,7 +124,7 @@ def report(o):
     print("K1 N*(70 kg) %.4g; N*(Earth) %.5g bits; r0 %.4g m; 4 pi r0^2/A_bit %.5g; E1 sqrt(N) %.5g J = M c^2 %.5g J"
           % (o["n70"], o["N"], o["r0"], o["area_N"], o["E"], o["Mc2"]))
     print("K2 N_max %.5g; N*/N_max %.2g" % (o["N_max"], o["frac"]))
-    print("K3 at ell = 13.964 um: r0/ell %.1f, ell^2/r0^2 %.3g; the large end starts at %.4g kg (r0 = %.3f ell), %.0f "
+    print("K3 at ell = 10.607 um: r0/ell %.1f, ell^2/r0^2 %.3g; the large end starts at %.4g kg (r0 = %.3f ell), %.0f "
           "times below; the cap leaves the large end only for ell above %.3g m" % (
               o["q_top"], o["corr"], o["M_start"], o["r_start"], o["Mc2"] / o["M_start"] / 299792458.0 ** 2,
               o["ell_leave"]))
@@ -146,19 +146,19 @@ def checks(o):
         and abs(o["area_N"] / o["N"] - 1) < 1e-12 and abs(o["E"] / o["Mc2"] - 1) < 1e-6
         and "%.4g" % o["r0"] == "0.00887")
     add("K2 the cap is 8.6e-57 of the Nariai cap", "%.2g" % o["frac"] == "8.6e-57")
-    add("K3 at the ceiling r0/ell 635.2, ell^2/r0^2 2.48e-6; the large end starts at 1.178e22 kg (r0 = 1.253 ell); the "
-        "cap leaves the large end only above 7.08 mm", "%.1f" % o["q_top"] == "635.2" and "%.3g" % o["corr"] ==
-        "2.48e-06" and "%.4g" % o["M_start"] == "1.178e+22" and "%.3f" % o["r_start"] == "1.253"
+    add("K3 at the ceiling r0/ell 836.2, ell^2/r0^2 1.43e-6; the large end starts at 8.949e21 kg (r0 = 1.253 ell); the "
+        "cap leaves the large end only above 7.08 mm", "%.1f" % o["q_top"] == "836.2" and "%.3g" % o["corr"] ==
+        "1.43e-06" and "%.4g" % o["M_start"] == "8.949e+21" and "%.3f" % o["r_start"] == "1.253"
         and "%.3g" % o["ell_leave"] == "0.00708")
     add("K4 the offset at the cap, r0^2 Lambda4, is 8.6e-57", "%.2g" % o["lam_r0"] == "8.6e-57")
     add("K5 (A) 9.3e51 bits, 6.8e-15 of N*, small end above ell = 5.84e-10 m", "%.2g" % o["A"] == "9.3e+51"
         and "%.2g" % o["A_over_N"] == "6.8e-15" and "%.3g" % o["ell_A"] == "5.84e-10")
-    add("K6 the cap at the large end at the ceiling (N*/N_L 2.57e5) and r0/ell 2.45e31 at the floor: ell not fixed; the "
-        "Earth's surface sees ell at 3.2e-24", "%.3g" % o["N_over_NL"] == "2.57e+05" and "%.3g" % o["q_floor"] ==
-        "2.45e+31" and "%.2g" % o["surf"] == "3.2e-24")
+    add("K6 the cap at the large end at the ceiling (N*/N_L 4.45e5) and r0/ell 2.45e31 at the floor: ell not fixed; the "
+        "Earth's surface sees ell at 1.8e-24", "%.3g" % o["N_over_NL"] == "4.45e+05" and "%.3g" % o["q_floor"] ==
+        "2.45e+31" and "%.2g" % o["surf"] == "1.8e-24")
     s = o["share"]
-    add("K7 the Schwarzschild share: 99.87 % at r0/ell 635.2, 95.8 % at 20, none at 1.13",
-        s[1.13] is None and "%.4f" % s[635.2] == "0.9987" and "%.3f" % s[20.0] == "0.958")
+    add("K7 the Schwarzschild share: 99.91 % at r0/ell 836.2, 95.8 % at 20, none at 1.13",
+        s[1.13] is None and "%.4f" % s[836.2] == "0.9991" and "%.3f" % s[20.0] == "0.958")
     return res
 
 

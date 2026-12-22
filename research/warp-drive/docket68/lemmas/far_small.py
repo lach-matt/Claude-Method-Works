@@ -59,7 +59,7 @@ session; not seated); 2026-10-13.
      strictly untrapped wherever mu/(4 U^2) + mu/(2 U ell) < 1 -- so, within the test form, at every ell > r_h for any U
      > r_h, the margin at least 1/4, and at every README size of the small end, since its cover U = 1.05 (1 + 2 T) r_h
      exceeds r_h (deduced). The surface covers the write as the record's did, U = 1.05 R_reach with R_reach = r_h (1 + 2
-     T), T the write's floor (write_small S3): at the example README U = 140,660 r_h = 1.58e-15 m, U/ell = 1.13e-10,
+     T), T the write's floor (write_small S3): at the example README U = 140,660 r_h = 1.44e-15 m, U/ell = 1.36e-10,
      mu/U^2 = 5.05e-11 (computed). Position 2's side carries its own face's mu, within V6's readings r_h^2 to 4^(2/3)
      r_h^2 (arrival_small V6), mu/U^2 at most 1.27e-10. The minimum of theta+ U over T_E with the hole, at W/U = 1, 1.5
      and 3, both kinds of side and ell/r_h from 10 to 1.2e15, at the example and at N = 1e3 (U = 9.0 r_h), is positive
@@ -73,12 +73,12 @@ session; not seated); 2026-10-13.
      (267's brane dominance): neither is spherical, and each moves T_E's theta+ by order mu/U^2 (deduced). (c) Beyond
      the near zone (U >~ ell) the hole is the brane's four-dimensional mass m = G E/c^4 = (3 pi/8)(r_h/ell) r_h: at the
      far surface its field is of order m/U = (3 pi/8)(r_h/ell)(r_h/U) (computed identity; the brane's 1/r law beyond ell
-     standard-not-READ) -- 6.7e-21 at the example's U, with G5 = G ell; the G5 readings move it by a factor of order
+     standard-not-READ) -- 8.1e-21 at the example's U, with G5 = G ell; the G5 readings move it by a factor of order
      one. (d) No bulk is ever empty (320): the bulk's content traps a round surface only when its own Misner-Sharp mu
-     reaches R^2, a uniform density rho_b >= 3 c^4/(4 pi G5 R^2) = (sigma/ell)(ell/R)^2 -- at the example's U, 7.9e19
+     reaches R^2, a uniform density rho_b >= 3 c^4/(4 pi G5 R^2) = (sigma/ell)(ell/R)^2 -- at the example's U, 5.4e19
      times the bulk's own vacuum energy density |Lambda5| c^4/(8 pi G5) = sigma/ell (computed). (e) Our plane's own dark
-     energy enters as H U/c = 9.5e-42 (computed); if position 2's side's own Lambda and its junction disagree, the pair
-     is curved (B5a's offset), and its curvature enters as H U/c, at most U/ell = 1.13e-10 for any H up to c/ell
+     energy enters as H U/c = 8.7e-42 (computed); if position 2's side's own Lambda and its junction disagree, the pair
+     is curved (B5a's offset), and its curvature enters as H U/c, at most U/ell = 1.36e-10 for any H up to c/ell
      (deduced). So T_E stays strictly untrapped through the write, the arrival and the life, every correction smaller
      than its margin by at least nine orders at the example.
   F6 (deduced; computed where marked) (Z), (G), 139 (1) and 166 in this far model.  (Z): each side is Einstein, R_ab =
@@ -117,16 +117,16 @@ session; not seated); 2026-10-13.
      energy" is exact in 320 (b)'s limit, an empty bulk apart from the README; with the bulk's content F5 (d)'s
      criterion governs. The emission's quantum negative influx lies inside our face (273, 318) and only lowers mu, never
      raising it at T_E. (c) F4's figures are at G5 = G ell. mu/U^2 carries no G5, since U is counted in clocks of r_h
-     and the floor carries only N and Z (write_small S3); U/ell moves as g^(1/3), to 1.29e-10 and 8.95e-11 (computed);
+     and the floor carries only N and Z (write_small S3); U/ell moves as g^(1/3), to 1.55e-10 and 1.08e-10 (computed);
      m/U moves by a factor of order one (F5 (c)). (d) F4's test form holds in the near zone, U << ell, which is ell >>
-     140,660 r_h (the example has ell = 1.25e15 r_h). For r_h < ell <~ 1.4e5 r_h the far surface lies beyond ell, and F5
+     140,660 r_h (the example has ell = 1.04e15 r_h). For r_h < ell <~ 1.4e5 r_h the far surface lies beyond ell, and F5
      (c)'s order of magnitude replaces the test form: F4's "at every ell > r_h" is the test form's statement, not the
      hole's. F3 holds at every ell regardless. (e) F6's matter condition is pointwise's: classical, rho >= 0 relative to
      the offset inside its vacuum's basin, the quantum case read under 120 (339 (Q4)). (f) The cover U = 1.05 R_reach is
      the record's choice (b4c_far), the board's. FAR needs a surface outside r_h that encloses the write's region, and
      F3-F5 hold for any larger U in the near zone. (g) "Both planes at once" (166) read as the coincident pair is the
      board's reading of 166 under 275: the record's 166 had a slab between the planes, which 275 removed. (h) Where T_E
-     crosses the pair, the sheets carry our plane's dark energy beside the tension, 3.6e-63 of sigma (computed), and our
+     crosses the pair, the sheets carry our plane's dark energy beside the tension, 2.1e-63 of sigma (computed), and our
      matter likewise far below it: the pair's junction moves by that fraction. (i) The rests-on, completed: F8 (c) with
      276 and 323 (b5a_residue A1's our side carrying S1), A2 and A6; 328 and B8 (each side Einstein, the Gauss-Bonnet
      coupling zero); 184; 232 (2); 210 (B4d rests on FAR); the verified C6 (264: the floor) and arrival_small V1 and V6
@@ -143,7 +143,7 @@ session; not seated); 2026-10-13.
      r_h at the write's own T: F3 holds at every U, F4-F5 at any larger U in the near zone, and F5 (c)'s order beyond
      it.  (b) 271 (Q3), 319 (Q1), 341 (Q3): position 2's face is a white-hole face with kappa = c^2/r_h, and position 2's
      own fields hugging it are blueshifted one e-fold per clock, bounded over the face's open period by c_junction J5 --
-     at most e^33.6 = 3.9e14, e^34.53 = 9.9e14 under the G5 readings (computed; c8_level V10), J5 re-admitted at 319 and
+     at most e^33.4 = 3.3e14, e^34.34 = 8.2e14 under the G5 readings (computed; c8_level V10), J5 re-admitted at 319 and
      Barcelo's threshold read at the face (341 (Q3)).  The Misner-Sharp mu at T_E counts the energy inside T_E, which a
      blueshift at the face redistributes but does not raise, so F4's position-2 mu stands.  (c) 304 (outside): F4's "the
      1/r^2 pull" (254 (Q2)'s words) names the potential's fall-off, mu/(4 rho^2) in psi; the force goes as r_h^2/rho^3,
@@ -153,12 +153,12 @@ session; not seated); 2026-10-13.
      either identification of that side -- our hole's far hemisphere (mu = r_h^2) or position 2's own face -- and each
      side's T_E is computed on that side alone (F3), so nothing in F3-F5 runs from position 2's side back onto ours.  (e)
      317 (Q8): warp order enters the hole's near field at first order in rho/ell (m1_small's item-269 note), not its
-     square: at T_E that is U/ell = 1.13e-10 at the example, inside F4's margin of at least 1/4.  (f) 332 (Q8): 226's
+     square: at T_E that is U/ell = 1.36e-10 at the example, inside F4's margin of at least 1/4.  (f) 332 (Q8): 226's
      "Its own values" read to include each position 2's tension -- F2's destinations, bulk5_index's sigma x 2^s -- is
      the board's reading of M's words, as gb_alpha B0's was; the option M chose said FAR must be recomputed.  (g) 337
      (Q3), (Q4): each side Einstein (F6) holds on Lovelock's premises, at the two-derivative order (324, 328); classical
      GR is given up only inside 273's quantum region, inside our face, which T_E encloses.  (h) 337 (Q9), 348 (Q11): F0's
-     273 and 275 are the options M chose, their texts the board's.  (i) 341 (Q4): U/ell's 1.29e-10 and 8.95e-11 hold
+     273 and 275 are the options M chose, their texts the board's.  (i) 341 (Q4): U/ell's 1.55e-10 and 1.08e-10 hold
      under both conventions for sigma, r_h/ell moving as g^(1/3) in each (c8_level V10); mu/U^2 carries no G5, and m/U's
      factor of order one (F5 (c)) is the conventions'.  (j) 348 (Q2): arrival_small's one E holds for a lossless
      collapse.  A lossy one radiates part of E outward, which lowers mu inside T_E and crosses T_E outgoing and positive
@@ -173,7 +173,7 @@ session; not seated); 2026-10-13.
      Hooft-Redmount; Eardley's white-hole conversion) can raise mu inside T_E, never above the total enclosed, so any
      trapped sphere lies at r <= mu_tot^(1/2) << U.  Correct statement: "not above the total energy enclosed, given
      classical positive energy for position 2's fields outside its face".  (b) Q2: J5's re-reading at 319 is a board
-     reading -- since proved (readings Q14) -- and e^33.6 rests on c_junction J1, which uses m1p2x_fifth F1 as outflow
+     reading -- since proved (readings Q14) -- and e^33.4 rests on c_junction J1, which uses m1p2x_fifth F1 as outflow
      (304, outside), and on J3's H-ASYMMETRIC-BOUNCE, since proved (readings Q20).  None is load-bearing here: the mu
      argument does not use the bound's size.  (c) Q3: 273 (a) is the board's reading of the bounce as Haggard and
      Rovelli's with the Kruskal isometry (U, V) -> (-U, -V); the white hole opening on position 2's exterior is the
@@ -436,7 +436,7 @@ def f5():
         out[kind] = sp.simplify(gi[1, 1])                          # g^ab d_a r d_b r
     ex = example()
     rh, ell, U = ex["rh"], ex["ell"], ex["U"]
-    E = 1.28098e9
+    E = 1.40394e9
     m4 = G_N * E / C_LIGHT ** 4
     m_identity = (3 * math.pi / 8) * rh ** 2 / ell
     sigma = 3 * C_LIGHT ** 4 / (4 * math.pi * G_N * ell ** 2)     # G5 = G ell (the record's reading)
@@ -575,21 +575,21 @@ def checks(o):
         and all(sp.simplify(x - 3 / BF().U) == 0 for x in b["round"]))
     c = o["f4"]
     add("F4 the hole at the centre: the closed form is b4c_far's theta+ on both sides under either lapse; the round "
-        "surface exact; U = 140,660 r_h, U/ell = 1.13e-10, mu/U^2 = 5.05e-11 (1.27e-10 on position 2's side); "
+        "surface exact; U = 140,660 r_h, U/ell = 1.36e-10, mu/U^2 = 5.05e-11 (1.27e-10 on position 2's side); "
         "theta+ positive over T_E at the example and at N = 1e3",
         all(c["agree"].values()) and c["round_exact"] and round(c["U"]) == 140660
-        and "%.3g" % c["U_ell"] == "1.13e-10" and "%.3g" % c["mu_U2"] == "5.05e-11"
+        and "%.3g" % c["U_ell"] == "1.36e-10" and "%.3g" % c["mu_U2"] == "5.05e-11"
         and "%.3g" % c["mu2_U2"] == "1.27e-10" and all(v > 0.5 for v in c["mins"].values())
         and 8.5 < c["U_small"] < 9.5)
     d = o["f5"]
     rr = sp.Symbol("r", positive=True)
     mu_v = sp.Function("mu")(sp.Symbol("v", positive=True))
     add("F5 through the write, the arrival and the life: g^ab dr dr = 1 - mu/r^2 on both Vaidya forms; m = G E/c^4 "
-        "= (3 pi/8)(r_h/ell) r_h; the far field m/U = 6.7e-21; the bulk's content traps only at 7.9e19 sigma/ell; "
-        "H U/c = 9.5e-42",
+        "= (3 pi/8)(r_h/ell) r_h; the far field m/U = 8.1e-21; the bulk's content traps only at 5.4e19 sigma/ell; "
+        "H U/c = 8.7e-42",
         all(sp.simplify(x - (1 - mu_v / rr ** 2)) == 0 for x in d["ms"].values())
-        and abs(d["m4"] / d["m_identity"] - 1) < 2e-3 and "%.2g" % d["mfar"] == "6.7e-21"
-        and "%.2g" % d["content_ratio"] == "7.9e+19" and "%.2g" % d["HU"] == "9.5e-42")
+        and abs(d["m4"] / d["m_identity"] - 1) < 2e-3 and "%.2g" % d["mfar"] == "8.1e-21"
+        and "%.2g" % d["content_ratio"] == "5.4e+19" and "%.2g" % d["HU"] == "8.7e-42")
     add("F6 (Z): each side of the pair is Einstein, R_ab = -(4/ell^2) g_ab, decaying and growing alike",
         all(o["f6"].values()))
     z = o["f7"]
@@ -606,19 +606,19 @@ def checks(o):
         and z["f2"]["out_all"][2] == Counter({(1,): 14, ("refused",): 10})
         and all(z[n]["out_all"][3] == Counter({("refused",): 24}) for n in ("f1", "f2")))
     q = o["f9"]
-    add("F9 (item 349) the residue pass's figures: U/ell 1.29e-10 and 8.95e-11 under the G5 readings; the sheets' "
-        "dark energy 3.6e-63 of sigma; ell = 1.25e15 r_h at the example, far above the near zone's 140,660 r_h",
-        ["%.3g" % v for v in q["u_ell_g5"]] == ["1.29e-10", "8.95e-11"] and "%.2g" % q["de_sigma"] == "3.6e-63"
-        and "%.3g" % q["ell_rh"] == "1.25e+15")
+    add("F9 (item 349) the residue pass's figures: U/ell 1.55e-10 and 1.08e-10 under the G5 readings; the sheets' "
+        "dark energy 2.1e-63 of sigma; ell = 1.04e15 r_h at the example, far above the near zone's 140,660 r_h",
+        ["%.3g" % v for v in q["u_ell_g5"]] == ["1.55e-10", "1.08e-10"] and "%.2g" % q["de_sigma"] == "2.1e-63"
+        and "%.3g" % q["ell_rh"] == "1.04e+15")
     # [item 351] the gate's rows, each named in F10 (the mutant: F10 left unwritten)
     doc = __doc__ if not MUT.get("gate_unwritten") else __doc__.split("  F10 (item 351")[0]
     f10 = " ".join(doc.split("  F10 (item 351")[1].split("What this does not claim")[0].split()) \
         if "  F10 (item 351" in doc else ""
     gate = ("267 (Q6)", "271 (Q3)", "319 (Q1)", "341 (Q3)", "304 (outside)", "310 (Q3)", "317 (Q8)", "332 (Q8)",
             "337 (Q3)", "337 (Q9)", "348 (Q11)", "341 (Q4)", "348 (Q2)", "341 (Q2)", "348 (Q5)")
-    add("F10 (item 351) the gate: every row carried here named in F10; the blueshift bound e^33.6 = 3.9e14, and "
-        "e^34.53 = 9.9e14 under the G5 readings", all(g in f10 for g in gate)
-        and "%.2g" % math.exp(33.6) == "3.9e+14" and "%.2g" % math.exp(34.53) == "9.9e+14")
+    add("F10 (item 351) the gate: every row carried here named in F10; the blueshift bound e^33.4 = 3.3e14, and "
+        "e^34.34 = 8.2e14 under the G5 readings", all(g in f10 for g in gate)
+        and "%.2g" % math.exp(33.42) == "3.3e+14" and "%.2g" % math.exp(34.34) == "8.2e+14")
     # [item 355] the verifier's qualifications, each named in F11 (the mutant: F11 left unwritten)
     doc = __doc__ if not MUT.get("verdict_unwritten") else __doc__.split("  F11 (item 355")[0]
     f11 = " ".join(doc.split("  F11 (item 355")[1].split("What this does not claim")[0].split()) \

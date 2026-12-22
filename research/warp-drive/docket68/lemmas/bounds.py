@@ -33,7 +33,7 @@ across the bulk.  Each bound is a slack, c0 + sum a_v v >= 0, exact in these var
      positivity plus the throat's matter regime, plus log2(4/3) exactly: N_max / N = (4/3) (sigma / 2 delta sigma)
      (rho_E / 2 sigma) for every universe and README (the constants cancel symbolically; checked at random points to
      1e-12) -- a universal bound identified by a universal and a structural one.  The capacity also follows from the
-     top whenever z + n <= log2 N_max0 - W + w = 209.06 + w (the example README sits 157.78 inside).  The closing
+     top whenever z + n <= log2 N_max0 - W + w = 209.85 + w (the example README sits 158.57 inside).  The closing
      energy's tolerance acts along the gravity floor's direction at half its rate (E2/E = (G2/G)^-1/2).
   B3 (computed) The open direction (item 233's 2P step, j -> -infinity at fixed i).  No structural bound closes it.
      Four close it: survivability's gravity floor, its closing-energy tolerance and its dark-energy ceiling (relativity:
@@ -476,12 +476,12 @@ def checks(o):
     ok = ("G ceiling", "top (corridor inside the curvature)", "table-top floor (relative)") in ids
     g = [r for cn, a, d, la, lb, r in o["ids"] if cn == "G ceiling" and a == "top (corridor inside the curvature)"]
     ok &= bool(g) and g[0] == 0
-    ok &= "%.2f" % o["cap"]["margin0"] == "209.06" and "%.2f" % o["cap"]["at_example"] == "157.78"
+    ok &= "%.2f" % o["cap"]["margin0"] == "209.85" and "%.2f" % o["cap"]["at_example"] == "158.57"
     cid = [r for cn, a, d, la, lb, r in o["ids"] if cn == "README capacity"]
     ok &= bool(cid) and abs(float(cid[0]) - math.log2(4 / 3)) < 1e-9 and all(abs(x - 1) < 1e-12 for x in o["cap_id"])
     add("B2 the G ceiling is exactly the top plus the relative floor (residual 0); the capacity is positivity plus the "
         "throat regime plus log2(4/3) (N_max/N = (4/3)(sigma/2 delta sigma)(rho_E/2 sigma), to 1e-12 at three points); "
-        "the capacity follows from the top while z + n <= 209.06 + w (the example 157.78 inside)", ok)
+        "the capacity follows from the top while z + n <= 209.85 + w (the example 158.57 inside)", ok)
     ok = o["closers"] == ["one coupling, below", "survive: closing energy", "survive: dark energy, above",
                           "survive: gravity, below"]
     f = o["finite"]

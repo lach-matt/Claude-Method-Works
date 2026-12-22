@@ -16,8 +16,8 @@ marked; deduced where marked; not verified by a separate session; not seated); 2
      (2) and 320 exactly as at the small end, the far model is the same coincident pair's two-sided bulk (far_small
      F2).  What differs is the hole.  At the large end it is the record's four-dimensional corridor: Schwarzschild on our
      plane at r0 = 2m (C3 F5, verified 261; 256), with r0 >> ell.  It is larger than the warp's scale, so its field
-     reaches into the bulk.  ell itself runs from 14 um down to about 2 l_P (the board's question at 256), and the large
-     end begins at N = (pi^2/2 ln2)(ell/l_P)^2: 5.3e60 bits at ell = 14 um, and 28 bits at 2 l_P (computed).
+     reaches into the bulk.  ell itself runs from 10.6 um down to about 2 l_P (the board's question at 256), and the
+     large end begins at N = (pi^2/2 ln2)(ell/l_P)^2: 3.1e60 bits at ell = 10.6 um, and 28 bits at 2 l_P (computed).
   L2 (computed, imported) The background: far_small F2 and F3 hold at both ends.  Every side of the pair is AdS, its
      warp decaying away from the pair at every position 2 the record holds, and on it every far surface with W >= U is
      strictly untrapped at every ell.
@@ -95,8 +95,8 @@ marked; deduced where marked; not verified by a separate session; not seated); 2
      eq. (17)'s 5/4 (M1, open at the large end) the bound moves to (45/16) m K/(K - 1) and the round tip's threshold to
      ell < (15/8) m.  (g) The Figueras-Wiseman horizon's depth, Z of order R_4, is an order of magnitude deduced from
      their READ proper depth; T_E encloses it at any cover U >> R_4.  (h) "Every ell": L4 (b)'s bound does not contain
-     ell; the round tip's threshold does.  The large end's ell runs from 14 um to 2 l_P (256), and near l_P the classical
-     bulk is beyond control (the does-not list).  (i) The rests-on: M's 139 (1), 166, 183, 226, 256, 273, 275, 320, 336
+     ell; the round tip's threshold does.  The large end's ell runs from 10.6 um to 2 l_P (256), and near l_P the
+     classical bulk is beyond control (the does-not list).  (i) The rests-on: M's 139 (1), 166, 183, 226, 256, 273, 275, 320, 336
      and 350, with 232 (2), 210 and 328 (B8); the verified C3 (261) and B5a (339); FARs' instrument (far_small F2, F3,
      F6, F7 -- FARs not yet finalized, 350 (a)); o3_write's floor; b4c_far's level-set theta+ and its cover; the READ
      Garriga-Tanaka and Figueras-Wiseman; and the board's readings -- H-GT-IN-WARP, the record's cover, and 166 under
@@ -172,7 +172,7 @@ WORDS = ((139, 'M, verbatim: "1 - yes 2 - positive, and you have to prove it.'),
          (320, '"A consequence of 275 with 276 - no bulk is ever empty. It will always contain something wether it is '
                'information or matter."'), (336, '"I think it is B"'), (350, '"We need to settle FAR at the large end"'))
 HBAR, C_LIGHT, G_N = 1.054571817e-34, 299792458.0, 6.67430e-11
-ELL_MAX = 13.964e-6
+ELL_MAX = 10.607e-6
 _MOD = {}
 
 
@@ -327,7 +327,7 @@ def compute():
 def report(o):
     print("far_large.py -- the FAR row at the large end (item 350)\n")
     a = o["l1"]
-    print("L1 the large end begins at N = %.3g (ell = 14 um) and %.3g (ell = 2 l_P)" % (a["N_L_max"], a["N_L_min"]))
+    print("L1 the large end begins at N = %.3g (ell = 10.6 um) and %.3g (ell = 2 l_P)" % (a["N_L_max"], a["N_L_min"]))
     b = o["l3"]
     print("L3 Garriga-Tanaka (16) in conformal coordinates: %s; axis/wall %s; int q^2 K_2 = %s; |grad Phi| d^2/m <= %s"
           % (b["rel"], b["ratio"], b["kint"], b["c"]))
@@ -349,8 +349,8 @@ def checks(o):
     add("L0 139 (1), 166, 183, 226, 256, 273, 275, 320, 336 and 350 verbatim, each inside its own item",
         all(" ".join(w.split()) in _item(n) for n, w in WORDS))
     a = o["l1"]
-    add("L1 the large end begins at 5.3e60 bits at ell = 14 um and 28 bits at 2 l_P",
-        "%.2g" % a["N_L_max"] == "5.3e+60" and round(a["N_L_min"]) == 28)
+    add("L1 the large end begins at 3.1e60 bits at ell = 10.6 um and 28 bits at 2 l_P",
+        "%.2g" % a["N_L_max"] == "3.1e+60" and round(a["N_L_min"]) == 28)
     fs = o["fs"]
     add("L2 the background imported: far_small F2 (every position 2's side decaying) and F3 (W >= U untrapped at every "
         "ell, z3 with its guard)", all(d["sigma_plus"] > 0 for d in fs["f2"]["dest"].values())

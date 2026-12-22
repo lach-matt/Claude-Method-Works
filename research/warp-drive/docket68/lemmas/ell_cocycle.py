@@ -30,7 +30,9 @@ verified by a separate session); 2026-12-22.
      our side's bulk fields is the whole of d1, lam^4 is the sum of c4/(16 pi^2) over those fields.  Per field: an odd
      (Dirichlet) scalar 0.1687, 14.86 um, above the window's top; an even (Robin) scalar, negative, no dark energy; a
      Majorana fermion 0.1288, 11.35 um; the even-and-odd pair, the delta row, 0.0936, 8.24 um, 1.11 lam_C; two Majorana
-     fields (both of the paper's sides) 0.1532, 13.50 um.  The window's top is lam 0.15851 (13.964 um).
+     fields (both of the paper's sides) 0.1532, 13.50 um.  The window's top is lam 0.12040 (10.607 um, Tan et al. 2020,
+     since 624): the pair lies inside, and the Majorana fermion and the two fields above it with the odd scalar.  [Until
+     624 the top was lam 0.15851 (13.964 um), with the Majorana fermion and the two fields inside.]
   C5 (computed; deduced) Unequal sides, at the theorem's clause (B), k2 = k1/2 (position 2's side of radius 2 l).  The
      one induced metric's two Gauss equations give B = sigma (d1 - 2x) - 4x (d1 + x) = 0 (p2_offset V5, recomputed):
      x = d1/2, position 2's offset half ours.  A measure term on position 2's side, at radius 2 l, is 1/16 of the same
@@ -196,14 +198,14 @@ def checks(o):
         all(abs(v) < 1e-62 for v in o["g_shift"].values()) and all(abs(v) < 1e-125 for v in o["h4"].values()))
     add("C4 a tension shift is the vacuum energy one for one at leading order (to 1e-9)",
         abs(o["H2_ratio"] - 1) < 1e-8)
-    add("C4 lam: D 0.1687 (14.86 um, above), R negative, M 0.1288 (11.35 um), delta 0.0936 (8.24 um), 2M 0.1532 "
-        "(13.50 um); the window's top 0.15851, lam_C 0.08432",
+    add("C4 lam: D 0.1687 (14.86 um, above), R negative, M 0.1288 (11.35 um, above), delta 0.0936 (8.24 um), 2M 0.1532 "
+        "(13.50 um, above); the window's top 0.12040 (624), lam_C 0.08432",
         "%.4f" % per["D"]["lam"] == "0.1687" and not per["D"]["inside"] and per["R"]["lam"] is None
         and "%.4f" % per["M"]["lam"] == "0.1288" and "%.2f" % (per["M"]["ell"] * 1e6) == "11.35"
         and "%.4f" % per["delta"]["lam"] == "0.0936" and "%.2f" % (per["delta"]["ell"] * 1e6) == "8.24"
         and "%.4f" % per["2M"]["lam"] == "0.1532" and "%.2f" % (per["2M"]["ell"] * 1e6) == "13.50"
-        and per["delta"]["inside"] and per["M"]["inside"] and per["2M"]["inside"]
-        and "%.5f" % o["lam_max"] == "0.15851" and "%.5f" % o["lamC"] == "0.08432")
+        and per["delta"]["inside"] and not per["M"]["inside"] and not per["2M"]["inside"]
+        and "%.5f" % o["lam_max"] == "0.12040" and "%.5f" % o["lamC"] == "0.08432")
     add("C5 B = 0 gives x = d1/2 at k2 = k1/2; the far side's weight 1/16; position 2 needs 8 x or 16 x our c4 sum",
         abs(o["xp"] - 0.5) < 1e-8 and abs(o["B"]) < 1e-20 and o["far"] == 1 / 16
         and abs(o["need_x"] - 8) < 1e-6 and abs(o["need_2x"] - 16) < 1e-6)

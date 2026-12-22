@@ -30,7 +30,7 @@ deduced where marked; not verified by a separate session; not seated); 2026-10-1
      c^4/(4 pi G ell^2), the coefficient 3/(4 pi) exact; the same sigma is the tension of every junction in the record
      (139 (1), p2_assume Q3).  With alpha it reads (2 + s1)/(4 pi (2 - s1)), so (2 + s1)/(2 - s1) = 3, s1 = 1
      (computed; with ell read as 1/k, 3 s^2 - s - 2 = 0, roots 1 and -2/3, and s >= 0 leaves 1).  s1 = 1 means alpha
-     k1^2 = 0, and our bulk's radius is finite (ell <= 13.964 um, B6P-SCALE), k1 != 0: alpha = 0 exactly (deduced).
+     k1^2 = 0, and our bulk's radius is finite (ell <= 10.607 um, B6P-SCALE), k1 != 0: alpha = 0 exactly (deduced).
      The estimate came from leaving alpha's coefficient open; B6''s coefficient closes it.  It holds whatever sigma's
      scale is, which the record has not fixed (201's window) -- alpha needs no scale, only the coefficient.
   B3 (deduced; computed, exact) Evaluated for position 2's bulk.  202 gives position 2 "the same definitions as we do":

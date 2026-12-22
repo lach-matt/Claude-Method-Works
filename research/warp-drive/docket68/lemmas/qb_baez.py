@@ -31,7 +31,7 @@ with sympy and mpmath; READ where marked; deduced where marked; not verified by 
        ell = lam_C (hbar c/rho_L c^2)^(1/4)
        with Casimir's lam_C = 0.08432: ell_D 7.43 um, K_P 4.13e99 m^-4.  It moves with the cosmological constant, the
        26th, as rho_L^(1/3);
-     - (F) a fixed ell: the window's top, 13.964 um (a measurement: E5 1.28e9 GeV, K_P 1.78e99 m^-4), or 12.28 l_P
+     - (F) a fixed ell: the window's top, 10.607 um (a measurement: E5 1.40e9 GeV, K_P 2.57e99 m^-4), or 12.28 l_P
        (Einstein's coupling, ell_fix X4, excluded by ell_higgs H5: K_P 5.17e137 m^-4): it moves with none of the 26.
   B3 (computed) The table, ours against each variation.  Under (H), across m_t's 1 sigma (172.28-172.86 GeV) K_P runs
      over a factor 2.9e3, across alpha_s's 1 sigma 7.8e3, across m_H's 39, across m_W's 1.6 %; across the metastable
@@ -52,8 +52,8 @@ with sympy and mpmath; READ where marked; deduced where marked; not verified by 
      Higgs tie (the 26 unchanged).  2P (G x 2, ell x sqrt 2): x 1/4 on its own ell, which is ours in Planck units
      (K_P l_P^4 x 1), as p2_planck Q2 found for every geometric clause.
   B6 (computed; READ) Against what is tested.  The highest collision energy reached is 13.6 TeV (CERN, Run 3; READ).
-     Under (H) our E5 is 2.7e6 times it, 6.43 orders.  The tie meets the window's top at m_t 173.84 GeV: beyond it ell_H
-     exceeds the measured 13.964 um, so wherever the window holds, E5 >= 1.28e9 GeV, 4.97 orders above.  Across the whole
+     Under (H) our E5 is 2.7e6 times it, 6.43 orders.  The tie meets the window's top at m_t 173.80 GeV: beyond it ell_H
+     exceeds the measured 10.607 um, so wherever the window holds, E5 >= 1.40e9 GeV, 5.01 orders above.  Across the whole
      metastable window, the window's top set aside, the gap never falls below 2.79 orders (at 177.68 GeV, where ell_H is
      52 m).  E5 would reach 13.6 TeV only at m_t 195.7 GeV or m_H 99.3 GeV (estimates: Buttazzo's matching is linear
      about 173.34 and 125.15 GeV, extrapolated), where our vacuum would be unstable.  Under (D) the gap is 5.07 orders.
@@ -94,7 +94,7 @@ C, HBAR, G = 299792458.0, 6.62607015e-34 / (2 * math.pi), 6.67430e-11
 L_P = math.sqrt(HBAR * G / C ** 3)                # the theorem's l_P, no 8 pi (384)
 OFFSET = 5.25e-10                                 # J/m^3, rho_Lambda c^2 (201)
 LAM_C = (3 * 1.0369277551433699 / (2 * math.pi) ** 6) ** 0.25        # Casimir's lam (ell_de D3): zeta(5)
-ELL_TOP = 13.964e-6                               # the window's top (ell_fix X2)
+ELL_TOP = 10.607e-6                               # the window's top (ell_fix X2; Tan et al. 2020, 624)
 ELL_EIN = math.sqrt(48 * math.pi) * L_P           # Einstein's coupling (ell_fix X4)
 OURS = dict(mh=125.09, mt=172.57, a3=0.1180, mw=80.384)               # p2_offset READ; start()'s m_W
 SIG = dict(mh=0.24, mt=0.29, a3=0.0009, mw=0.0133)                    # p2_offset READ; PDG 2024 m_W
@@ -309,7 +309,7 @@ def checks(o):
     ck["B2"] = ("%.4g" % H["ours"]["EI"] == "3.637e+10" and "%.3g" % (u0["ell"] * 1e9) == "0.611"
                 and "%.3g" % u0["l5"] == "5.43e-27" and "%.3g" % u0["KP"] == "1.15e+105"
                 and "%.3g" % (D[1.0]["ell"] * 1e6) == "7.43" and "%.3g" % D[1.0]["KP"] == "4.13e+99"
-                and "%.3g" % F["top"]["KP"] == "1.78e+99" and "%.3g" % F["top"]["E5"] == "1.28e+09"
+                and "%.3g" % F["top"]["KP"] == "2.57e+99" and "%.3g" % F["top"]["E5"] == "1.4e+09"
                 and abs(F["ein"]["ell"] / L_P - 12.28) < 0.01 and abs(F["ein"]["lam"] + 0.2118) < 1e-3)
     f1 = H["mt -1 sigma"]["u"]["KP"] / H["mt +1 sigma"]["u"]["KP"]
     fw = H["m_t 171.00"]["u"]["KP"] / H["m_t 177.68"]["u"]["KP"]
@@ -333,7 +333,7 @@ def checks(o):
     gaps = [r["u"]["gap"] for r in o["H"] if r["u"] and 171.0 <= r["p"]["mt"] <= 177.68 and r["p"]["mh"] <= 125.81]
     ck["B6"] = ("%.2g" % (u0["E5"] / E_LHC) == "2.7e+06" and "%.2f" % min(gaps) == "2.79"
                 and 195 < o["mt_star"] < 196.5 and 98.5 < o["mh_star"] < 100 and 173.5 < o["mt_top"] < 174.2
-                and "%.2f" % F["top"]["gap"] == "4.97" and "%.2f" % D[1.0]["gap"] == "5.07")
+                and "%.2f" % F["top"]["gap"] == "5.01" and "%.2f" % D[1.0]["gap"] == "5.07")
     return ck
 
 

@@ -17,7 +17,7 @@ conversation; not verified; not seated.  2026-10-16.
   T3 (computed, numerical; RK4) From that mode the flow reaches AdS5 (sig' -> 1, lam' -> 1) at every lhat taken; the
      tt component, which the integration does not use, holds along it, and halving the step moves the end by < 1e-9.
   T4 (computed) On our plane (R5 = ell), lhat = l_B/r_e with MM's (3.25) l_B (mmp_corridor): 0.513 at r_e = 10 ell,
-     0.193 at 100 ell, 0.083 at the Earth cap; the sphere's correction to the AdS3 radius is -1.1%, -0.16% and -0.03%.
+     0.193 at 100 ell, 0.073 at the Earth cap; the sphere's correction to the AdS3 radius is -1.1%, -0.16% and -0.03%.
      MM's own case: lhat = 5.4e-6.
   T5 (deduced) The throat's five-dimensional section exists at the plane's numbers, as MM argue and now computed in
      one dimension: AdS5 at the plane, AdS3 x S^2 below it, the field-line circle to be closed through that AdS3 by
@@ -184,8 +184,8 @@ def selftest(quiet=False):
     o1, o2, ett = t1(); r = o1 and o2; ok.append(r); say("T1 MM's (A.30) derived from the metric: %s" % r)
     r = all(t2()); ok.append(r); say("T2 the infrared fixed point, (A.31), the AdS3 radius, the growing mode: %s" % r)
     lhs, mm = plane_lhat()
-    r = abs(lhs["10 ell"] - 0.513) < 2e-3 and abs(lhs["Earth cap"] - 0.0832) < 5e-4 and abs(mm / 5.45e-6 - 1) < 1e-2
-    ok.append(r); say("T4 lhat on the plane 0.513, 0.193, 0.083; MM's 5.4e-6: %s" % r)
+    r = abs(lhs["10 ell"] - 0.513) < 2e-3 and abs(lhs["Earth cap"] - 0.0733) < 5e-4 and abs(mm / 5.45e-6 - 1) < 1e-2
+    ok.append(r); say("T4 lhat on the plane 0.513, 0.193, 0.073; MM's 5.4e-6: %s" % r)
     good = True
     for lh in list(lhs.values()) + [mm]:
         f, f2 = flow(lh, ett), flow(lh, None, h=5e-4)

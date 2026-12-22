@@ -95,7 +95,7 @@ THE CELLS (every value from an instrument or note already run; U = not computed,
      C1 H1-H2, verified -- coded as eq17-static-flat is; the bounce's negative null energy sits in the quantum region at
      the core, outside the bulk held through the write: pair_math P2, 318's reading); survives 1 (bulk/stability.py S6:
      our face damps every transverse derivative at kappa = 1/r_h; Schlue's uniform boundedness READ for the scalar wave,
-     arXiv:1012.5963v1 Prop. 5.2; position 2's face bounded by e^33.6 over its open period, c7_oneway V12 (Q1)
+     arXiv:1012.5963v1 Prop. 5.2; position 2's face bounded by e^33.4 over its open period, c7_oneway V12 (Q1)
      [item 491: open only for the release, at most 2 r_h/c, so e^2 = 7.4; face2_release V2, stability S6] -- the
      scalar model, as W3's hole is coded on Ishibashi-Kodama; gravitational perturbations hold mode stability only);
      stands 1 (251; 162 held to 1.95e-11; 166's both planes -- the hole's trace is r = r_h on each, rows_small H2tu-s);

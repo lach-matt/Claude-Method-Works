@@ -131,7 +131,7 @@ V14.]
   V8 (deduced; M's statements named) The rebuild, step by step, and what each rests on.  (1) Our face forms as the
      README arrives, compact, all together, and each part falls to the bounce's region within a clock (V2; hold_small
      L1, L5) -- computed.  (2) The bounce carries it to position 2's face (273; O1c verified, 337).  (3) Position 2's
-     face is open at most 33.6 of its clocks (c_junction J1) -- computed; the README emerges there (m1p2x_oneway O4;
+     face is open at most 33.4 of its clocks (c_junction J1) -- computed; the README emerges there (m1p2x_oneway O4;
      c5_oneway U12 (Q3)).  The compact arrival's width, at most 4.79 of our clocks, is shorter than that open period,
      so even a bounce that kept the span would fit it (computed comparison); J3's asymmetry is not needed for the
      README's crossing.  (4) Position 2 absorbs the bits (136 (6)) -- M's.  (5) Position 2's face closes, releasing
@@ -145,20 +145,20 @@ V14.]
      H-INSTANTANEOUS.  How bits become matter is M's statement, not a configuration: the cypher NOT-RUN for it (an index
      of steps would carry the answer as a key, 211); copy_p2 C5 already ran the destinations' variances through it.
      [Item 348 (Q2, Q5, Q6), the verifier: (1)'s "compact" and (3)'s comparison use the model's 4.79 clocks against J1's
-     33.06-34.53, a margin of about 6.9, so (3) and its "J3's asymmetry is not needed" rest on the model's value (V12's
+     32.88-34.34, a margin of about 6.9, so (3) and its "J3's asymmetry is not needed" rest on the model's value (V12's
      item-348 note). (5) uses the board's 336 (a), named at 341 (Q10). And J1 is evaluated at our face's r_h: at each
-     destination's own face, with its own ell and the G5 readings, the period is 32.60-34.53 of position 2's clocks (V14
-     (c); the verifier's convention gives 31.2-34.1), at least 6.91 w* in our clocks -- the comparison stands.]
+     destination's own face, with its own ell and the G5 readings, the period is 32.42-34.34 of position 2's clocks (V14
+     (c); the verifier's convention gives 31.2-34.1), at least 6.87 w* in our clocks -- the comparison stands.]
      [Item 387: M ruled position 2's own sigma, ours at 218's destination, so J1's junction does not rise. The open
      period is J2's short phase, about 2 clocks (c_junction J4; READ, an order). (3)'s comparison is then reversed:
      the width must be below about 2 clocks, under the 4.79. That is a requirement on SOURCE (SOURCE-REQUIRED item
      10). Kept as written.]
      [Item 388: this holds at every destination, not only at our sigma. At the small end the junction would bind only
-     for sigma2 below -7.7e13 sigma, so J2 governs everywhere, the quarter included: 2 to 3.17 of our clocks over the
+     for sigma2 below -6.4e13 sigma, so J2 governs everywhere, the quarter included: 2 to 3.17 of our clocks over the
      record's twelve and the quarter (junction_own G5, G7).]
      [The board's correction after item 389: the two notes above rest on J2, withdrawn on the one-way object (277;
      i_oneway I3). (3)'s comparison stands as first written. Wherever the junction rises its period is 32-34 of
-     position 2's e-folds (33.6 on the quarter), above the 4.79. At our sigma there is no junction, and the face ends 2
+     position 2's e-folds (33.4 on the quarter), above the 4.79. At our sigma there is no junction, and the face ends 2
      clocks after the README's last part (109; junction_own G8-G9).]
   V9 (computed) ARRIVAL's question through the calculator, clause by clause in the form C4's stands in (291; c4_residue
      R9, R12): the classes t, the arrival compact (within V4's widths) or spread, and m, the README or other matter --
@@ -257,9 +257,9 @@ V14.]
      verify_ledger): earlier corrections that bear on ARRIVAL and were not yet written here -- ten of the ledger's rows,
      in five findings, (1)-(5) -- and M's 344, (6). (1) The floor is the write's least time (267 (Q6)): 66,980 clocks is
      the least the approach takes, so a compact arrival's span is at most 8.0e-5 of the write (V11), and V10's "the
-     write's 66,980 clocks are the approach" means at least that long. (2) Position 2's face open at most 33.6 of its
-     clocks (V8 (3); c_junction J1) is 33.47 and 33.83 under the 2 : 1 bulk's G5 readings with sigma = 3 c^4/(4 pi G5
-     ell), and 33.06 and 34.53 with sigma fixed (319 (Q2), 341 (Q4); c8_level V10) -- each at least 6.9 times the
+     write's 66,980 clocks are the approach" means at least that long. (2) Position 2's face open at most 33.4 of its
+     clocks (V8 (3); c_junction J1) is 33.28 and 33.65 under the 2 : 1 bulk's G5 readings with sigma = 3 c^4/(4 pi G5
+     ell), and 32.88 and 34.34 with sigma fixed (319 (Q2), 341 (Q4); c8_level V10) -- each at least 6.8 times the
      compact width 4.79 (computed) -- and position 2's clock r_h2/c is no shorter than ours at any destination under 240
      (b), r_h2/r_h = (G5_2/G5)^(1/3) >= 1 (V6, computed): V8 (3)'s comparison stands on every reading the record
      carries. The floor and the thresholds carry no G5: the floor is (3/2)(5 N ln2/Z)^(1/3) - 1 clocks, its only symbols
@@ -274,8 +274,8 @@ V14.]
      (a)) -- is a row of the warp travel theorem's map, SOURCE, worked after the current board is cleared, the completed
      theorem saying what it requires (344, M-SOURCE-IN-THE-MAP); nothing in V0-V12 rests on it (V12 (b)-(c)).
      [Item 348 (Q4, Q5, Q6): (4)'s audit is clean, and V9's counts depend on the protocol (V9's item-348 note); (5) is
-     completed in V12's item-348 note; (3)'s r_h/ell = 8.0e-16, like the does-not list's R/ell = 5.4e-11, is at G5 = G
-     ell -- 9.18e-16 and 6.37e-16 under the G5 readings, R/ell 6.15e-11 and 4.26e-11 (V14 (d)). Item 346
+     completed in V12's item-348 note; (3)'s r_h/ell = 9.6e-16, like the does-not list's R/ell = 5.4e-11, is at G5 = G
+     ell -- 1.1e-15 and 7.65e-16 under the G5 readings, R/ell 7.39e-11 and 5.12e-11 (V14 (d)). Item 346
      (M-SOURCE-BY-END): (6)'s SOURCE is now two rows, and the model ARRIVALs uses stands in for SOURCEs, the small
      end's.]
   V14 (item 348; computed) The verifier's points, computed here. (a) Q1: at orders 3 and 4, with the face born at the
@@ -285,9 +285,9 @@ V14.]
      seeing every condition, 96/96 as V9 states; every language seeing every condition, 1 in 60/96 and refused in 36,
      the spread's f2 at order 2 "both" 36, refused 36, 1 in 24. (c) Q6: J1, ln(1 + (pi/10) (ell_2/r_h2)), at each
      destination's own face -- its own ell_2 = ell 2^(-(g+s)/2) (bulk5_index), its face r_h2 = r_h (G5_2/G5)^(1/3) under
-     240 (b) (V6), at G5 = G ell and under both G5 readings in both conventions for sigma (c8_level V10): 32.60-34.53 of
-     position 2's clocks, at least 6.91 times the compact width in ours. (d) r_h/ell and R/ell under the G5 readings,
-     r_h moving as g^(1/3): 9.18e-16 and 6.37e-16, 6.15e-11 and 4.26e-11.
+     240 (b) (V6), at G5 = G ell and under both G5 readings in both conventions for sigma (c8_level V10): 32.42-34.34 of
+     position 2's clocks, at least 6.87 times the compact width in ours. (d) r_h/ell and R/ell under the G5 readings,
+     r_h moving as g^(1/3): 1.1e-15 and 7.65e-16, 7.39e-11 and 5.12e-11.
 
 What this does not claim.
   - That a carrier of the README's states can converge compactly: V5's choreography is allowed by causality, its state
@@ -830,14 +830,14 @@ def checks(o):
         abs(q["wstar"] - 4.7857) < 1e-3 and 5.3 < max(q["span"].values()) < 5.45 and q["frac"] < 1e-4)
     u = o["v13"]
     pr = {k: round(v, 2) for k, v in u["per"].items()}
-    add("V13 (item 344) the accounting before the hand-off: J1's 33.60 clocks, 33.06 and 34.53 with sigma fixed, 33.47 "
-        "and 33.83 with sigma by G5, each at least 6.9 times the compact width; position 2's clock no shorter than ours "
-        "under 240 (b); the floor's only symbols N and Z; r_h/ell = 8.0e-16; the audit clean under all 96 codings (384 on "
+    add("V13 (item 344) the accounting before the hand-off: J1's 33.42 clocks, 32.88 and 34.34 with sigma fixed, 33.28 "
+        "and 33.65 with sigma by G5, each at least 6.8 times the compact width; position 2's clock no shorter than ours "
+        "under 240 (b); the floor's only symbols N and Z; r_h/ell = 9.6e-16; the audit clean under all 96 codings (384 on "
         "the record; 484, item 489)",
-        round(u["per0"], 2) == 33.60 and pr == {(1.5, "sigma fixed"): 33.06, (1.5, "sigma by G5"): 33.47,
-                                                 (0.5, "sigma fixed"): 34.53, (0.5, "sigma by G5"): 33.83}
-        and min(u["per"].values()) / u["wstar"] >= 6.9 and min(u["clock2"].values()) >= 1 - 1e-12
-        and u["floor_syms"] == ["N", "Z"] and "%.1e" % u["warp"] == "8.0e-16" and u["asked"] == 4 * NC
+        round(u["per0"], 2) == 33.42 and pr == {(1.5, "sigma fixed"): 32.88, (1.5, "sigma by G5"): 33.28,
+                                                 (0.5, "sigma fixed"): 34.34, (0.5, "sigma by G5"): 33.65}
+        and min(u["per"].values()) / u["wstar"] >= 6.8 and min(u["clock2"].values()) >= 1 - 1e-12
+        and u["floor_syms"] == ["N", "Z"] and "%.1e" % u["warp"] == "9.6e-16" and u["asked"] == 4 * NC
         and u["flagged"] == 0)
     x = o["v14"]
     c60 = Counter({(1,): 14, ("refused",): 10})          # [489] 60 / 36 on the record's 96
@@ -847,12 +847,12 @@ def checks(o):
     ok &= all(x["counts"][(nm, c)][k] == c60 for nm, c in (("f1", (1, 1)), ("f1", (0, 1)), ("f2", (1, 1)))
               for k in (2, 3))
     ok &= x["counts"][("f2", (0, 1))][2] == Counter({("both",): 8, ("refused",): 10, (1,): 6})   # [489] 36/36/24
-    ok &= "%.2f" % x["per2"][0] == "32.60" and "%.2f" % x["per2"][1] == "34.53" and x["ratio"] >= 6.9
-    ok &= ["%.3g" % v for v in x["g5"]] == ["9.18e-16", "6.37e-16"] and ["%.3g" % v for v in x["R_ell"]] == [
-        "6.15e-11", "4.26e-11"]
+    ok &= "%.2f" % x["per2"][0] == "32.42" and "%.2f" % x["per2"][1] == "34.34" and x["ratio"] >= 6.8
+    ok &= ["%.3g" % v for v in x["g5"]] == ["1.1e-15", "7.65e-16"] and ["%.3g" % v for v in x["R_ell"]] == [
+        "7.39e-11", "5.12e-11"]
     add("V14 (item 348) the verifier's points: at orders 3 and 4 born at the onset, rays escape from the onset along "
         "the trapping horizon, K diverging; V9 with every language 1 in 14/24, refused 10 (the spread's f2 both 8, "
-        "refused 10, 1 in 6; 60/96 and 36/36/24 on the record, 484, item 489); J1 at each destination's face 32.60-34.53 position-2 clocks, at least 6.9 w*; the G5 "
+        "refused 10, 1 in 6; 60/96 and 36/36/24 on the record, 484, item 489); J1 at each destination's face 32.42-34.34 position-2 clocks, at least 6.8 w*; the G5 "
         "readings of r_h/ell and R/ell", ok)
     return res
 

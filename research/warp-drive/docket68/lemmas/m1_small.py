@@ -67,8 +67,8 @@ horizon; put to M with C1.  Kept as written.]
          state "r_h/ell"); KTN compute only outside the horizon, so the kink through the horizon and the bridge is
          deduced, not read.  KTN is gr-qc/0301089 (the board's brief to the verifier miscited it as hep-th).
          Unnamed before: C4 is classical.  The eternal hole (b) and (f) need is static quantum-mechanically only in
-         the Hartle-Hawking state, whose bath on P1 at the Hawking temperature is rho_bath/sigma = 0.305 at the example
-         and bends the plane 0.92 as much as the tension does -- K r_h = 7.4e-16 against 8.0e-16 (computed, N4).]
+         the Hartle-Hawking state, whose bath on P1 at the Hawking temperature is rho_bath/sigma = 0.254 at the example
+         and bends the plane 0.76 as much as the tension does -- K r_h = 7.4e-16 against 9.6e-16 (computed, N4).]
   N3 (deduced) So at the small end M1 holds on every clause the record words -- (a)-(f), 203 and the kink (flat order
      exact, warp order the literature's construction) -- with one question left for M: whether item 232's (e) "through
      the whole bulk" admits the hole's interior singularity, which lies outside the static bulk and outside the bridge's
@@ -169,10 +169,10 @@ def checks(o):
     ell = sp.symbols("ell", positive=True)
     ok = sp.simplify(v["M_ads"] - (3 * sp.pi * rh ** 2 / (8 * G5) + 3 * sp.pi * r ** 4 / (8 * G5 * ell ** 2))) == 0
     ok &= sp.simplify(v["M_half"] - 3 * sp.pi * rh ** 2 / (16 * G5)) == 0 and v["first_law_half"]
-    ok &= "%.3f" % v["ratio"] == "0.305" and "%.2f" % v["K_ratio"] == "0.92"
-    ok &= "%.2g" % v["K_bath"] == "7.4e-16" and "%.2g" % v["K_tension"] == "8e-16"
+    ok &= "%.3f" % v["ratio"] == "0.254" and "%.2f" % v["K_ratio"] == "0.76"
+    ok &= "%.2g" % v["K_bath"] == "7.4e-16" and "%.2g" % v["K_tension"] == "9.6e-16"
     add("N4 (item 269) with the AdS term the Komar integral grows by 3 pi r^4/(8 G5 ell^2); the hemisphere gives 3 pi "
-        "r_h^2/(16 G5), the first law holding; the Hartle-Hawking bath is 0.305 of the tension and bends the plane 0.92 "
+        "r_h^2/(16 G5), the first law holding; the Hartle-Hawking bath is 0.254 of the tension and bends the plane 0.76 "
         "as much", ok)
     return res
 

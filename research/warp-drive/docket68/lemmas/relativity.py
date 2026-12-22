@@ -250,7 +250,7 @@ def lovelock():
     worst = worst if worst is not None else float("nan")
     # the natural size: alpha ~ l5^2, M5^3 = Mbar_Pl^2/ell (one-plane relation), k1 = 1/ell
     hbarc = 1.973269804e-16                                 # GeV m, standard
-    ell = 13.964e-6 / hbarc                                 # GeV^-1, B6P-SCALE's ell (p2_gravity)
+    ell = 10.607e-6 / hbarc                                 # GeV^-1, B6P-SCALE's ell (p2_gravity; 624)
     Mpl_red = 2.435e18                                      # GeV, standard
     M5 = (Mpl_red ** 2 / ell) ** (1 / 3)
     u_nat = (1 / M5) ** 2 / ell ** 2

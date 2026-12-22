@@ -249,7 +249,7 @@ def checks(o):
         and sp.simplify(d["large"]["own"] - 15 * r_ ** 2 / ell ** 2) == 0
         and sp.simplify(d["large"]["side"] - 6 * r_ ** 2 / ell ** 2) == 0 and "%.2g" % d["at10"]["own"] == "0.00067"
         and "%.2g" % d["clocks10"] == "0.0027" and "%.2g" % d["at10"]["side"] == "0.0017"
-        and "%.1f" % d["small_t"] == "33.6")
+        and "%.1f" % d["small_t"] == "33.4")
     return res
 
 

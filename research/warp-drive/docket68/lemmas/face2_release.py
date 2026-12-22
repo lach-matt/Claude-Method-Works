@@ -28,9 +28,9 @@ against M's rulings.  432 (2): the passage is held whole through the write and r
      t_q = 35.8 clocks (620 at the Earth cap), 17.9 (155) times the longest the face is open.
   V4 (computed: face2_open W3's rates; READ) No perturbation reaches it.  On Barcelo, Carballo-Rubio and Garay's
      criterion (JHEP 01 (2016) 157, READ: "black holes turn white fast", a short white phase is robust), a perturbation
-     traps the face within T_open only if it carries 0.28 E e^(-kappa T_open): 4.9e7 J at the example, 5.5e40 J at the
+     traps the face within T_open only if it carries 0.28 E e^(-kappa T_open): 5.3e7 J at the example, 5.5e40 J at the
      Earth cap, the order of the hole's own energy.  At the example the expected number of particles of any kind
-     crossing the capture disc within T_open is 9.9e-16 inside a nucleus and 4.8e-51 in a 3 K bath.  At the Earth cap
+     crossing the capture disc within T_open is 7.5e-16 inside a nucleus and 3.7e-51 in a 3 K bath.  At the Earth cap
      the hottest environment computed, a 1e10 K blackbody, delivers 5.6e19 J onto the disc within T_open.
   V5 (computed, exact) The README fits through the face whole.  Position 2's face has our face's area, since the mass
      is equal (V1), and the README's N ln2 is exactly A/(4 l5^3), the area law of (H) and G3.  So the release meets the
@@ -155,11 +155,11 @@ def checks(o):
              "mass reaches 2.2e-15 of the face's at the example, 1.4e-67 at the Earth cap; t_q 17.9 and 155 times the "
              "open period", o["kind"] == "release" and "%.2g" % h["neg_s"] == "2.2e-15" and "%.2g" % h["neg_l"] == "1.4e-67"
              and "%.1f" % h["ratio_s"] == "17.9" and round(h["ratio_l"]) == 155),
-            ("V4: a perturbation must carry 4.9e7 J (example), 5.5e40 J (Earth cap) to trap the face within T_open; "
-             "expected particles within it 9.9e-16 inside a nucleus, 4.8e-51 in a 3 K bath (example); a 1e10 K "
+            ("V4: a perturbation must carry 5.3e7 J (example), 5.5e40 J (Earth cap) to trap the face within T_open; "
+             "expected particles within it 7.5e-16 inside a nucleus, 3.7e-51 in a 3 K bath (example); a 1e10 K "
              "blackbody delivers 5.6e19 J within it (Earth cap)",
-             "%.2g" % h["trap_s"] == "4.9e+07" and "%.2g" % h["trap_l"] == "5.5e+40" and "%.2g" % nuc == "9.9e-16"
-             and "%.2g" % bb3 == "4.8e-51" and "%.2g" % h["hot_l"] == "5.6e+19" and h["hot_l"] < 1e-20 * h["trap_l"]),
+             "%.2g" % h["trap_s"] == "5.3e+07" and "%.2g" % h["trap_l"] == "5.5e+40" and "%.2g" % nuc == "7.5e-16"
+             and "%.2g" % bb3 == "3.7e-51" and "%.2g" % h["hot_l"] == "5.6e+19" and h["hot_l"] < 1e-20 * h["trap_l"]),
             ("V5: position 2's face (equal area) holds exactly N ln2 = A/(4 l5^3): the README passes whole at the "
              "covariant bound", o["ent"])]
 

@@ -210,3 +210,11 @@ HUST paper. All three use Adelberger's convention, V = -G m m'/r β_k (1 mm/r)^(
 **Two corrections to 622.** T3 said no power-law fit of the 2020 data was published; the 2021 paper is one, and
 622's search missed it. T3 also called 2007's bound the tightest published; HUST's is tighter. T3's floor holds
 against the 2021 fit (2.5 × 10⁻⁴ ≥ 1.58 × 10⁻⁴).
+
+## 624: the window's top restated
+
+Item 624 approved restating the top at HUST's bound (M-TOP-HUST). The input is the one verified at 623, Tan et al.
+2020, Table I, |β₃| ≤ 7.5 × 10⁻⁵ at 68 % for k = 3, carried into ℓ by Maartens–Koyama eq. (41): ℓ = √(1.5 β₃) mm =
+10.6066 μm. `lemmas/b6p_scale.py` now reads it as `TAN_T1`; Adelberger's 1.3 × 10⁻⁴ (13.964 μm) stays in its READS
+as superseded. No new source was read for 624.
+

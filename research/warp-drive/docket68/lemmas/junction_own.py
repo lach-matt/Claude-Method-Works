@@ -32,8 +32,8 @@ a separate session; not seated); no test run; 2026-10-14.
      e-folds at the small end, one at the large.  In our clocks (arrival_small V14 (c)'s conversion), one of position
      2's e-folds is r2/r_h of our r_h/c at the small end, and 4 r02/r0 of our GM/c^3 at the large.
   G5 (computed) Where the junction binds.
-     - Small end: only if b > 1/(K0 (e^2 - 1)), about 7.7e13 for our own G5: sigma2 below -7.7e13 sigma.  At every
-       destination of the record, 139 (1)'s quarter included, the open period is J2's.  J1's 33.6 clocks never bound.
+     - Small end: only if b > 1/(K0 (e^2 - 1)), about 6.4e13 for our own G5: sigma2 below -6.4e13 sigma.  At every
+       destination of the record, 139 (1)'s quarter included, the open period is J2's.  J1's 33.4 clocks never bound.
      - Large end, at r0 = 10 ell and our own G: if sigma2 is below sigma by more than 4.85e-4 sigma, or above it by
        more than 1.32e-3 sigma; the band scales as (ell/r0)^2.  Then the period is about
        (ell/r0)^2/(3 (G2/G)^(3/2) |b|) of our clocks.
@@ -69,8 +69,8 @@ a separate session; not seated); no test run; 2026-10-14.
        G3 period. The README must have emerged within it.
      - Elsewhere, at our sigma, the face lasts from its opening through the README's emergence and 2 r_s2/c beyond
        (G8). Item 10 then puts no bound on SOURCE.
-     - Small end: the junction's period is 32 to 34 of position 2's e-folds wherever it rises (33.6 on the quarter;
-       46.3 of our clocks at 2P), well above the compact 4.79. arrival_small V8's comparison stands as first written.
+     - Small end: the junction's period is 32 to 34 of position 2's e-folds wherever it rises (33.4 on the quarter;
+       46.0 of our clocks at 2P), well above the compact 4.79. arrival_small V8's comparison stands as first written.
      - Large end: the junction's figures in G7 stand where sigma2 differs. At our sigma there is no bound from the face.
   G10 (item 390; computed, exact) M, 390: "if it opens because of the README, then it would stand to read me that it
      closes when there is nothing contained within the corridor" -- M-CLOSES-WHEN-EMPTY.
@@ -356,15 +356,15 @@ def checks(o):
         o["lw"]["free"] and o["sigma_jump"])
     add("G2 the seen energy K0 [(a + b) e^Dtau - b] and the condition mu >= 0, from mu(V) and V(tau)",
         o["cf"]["ok"] and o["cf"]["pos_ok"])
-    add("G3 reproduces the record on 139 (1)'s quarter: J1's 33.6 clocks and close_large L4's 2.67e-3 at 10 ell",
-        "%.1f" % o["j1_re"] == "%.1f" % ex["j1"] == "33.6" and abs(o["l4_re"] / ex["l4"] - 1) < 1e-9
+    add("G3 reproduces the record on 139 (1)'s quarter: J1's 33.4 clocks and close_large L4's 2.67e-3 at 10 ell",
+        "%.1f" % o["j1_re"] == "%.1f" % ex["j1"] == "33.4" and abs(o["l4_re"] / ex["l4"] - 1) < 1e-9
         and "%.3g" % o["l4_re"] == "0.00267")
     add("G3 rising below our sigma, none at it, falling above: 2P and the quarter rise, inverse 2P falls; the two "
         "signs agree to order 1/(K0 b)^2", rows["2P"]["b"] > 0 and rows["ours"]["b"] == 0
         and rows["inverse 2P (G/2, 4 sigma)"]["b"] < 0
         and all(abs(r - f) < 2 / K ** 2 for (r, f), K in zip(o["sym"], (1e2, 1e4))))
-    add("G4-G5 small end: J2 binds at every destination, the quarter included; the junction only past b = 7.7e13",
-        all(r["small"][1] == "J2" for r in rows.values()) and 7e13 < o["b_star_small"] < 8e13)
+    add("G4-G5 small end: J2 binds at every destination, the quarter included; the junction only past b = 6.4e13",
+        all(r["small"][1] == "J2" for r in rows.values()) and 6e13 < o["b_star_small"] < 7e13)
     lg = {n: r["large"][10.0] for n, r in rows.items()}
     add("G5 large end at 10 ell: the junction binds wherever sigma2 differs; J2 where it does not; band 4.85e-4/1.32e-3",
         all(lg[n][1] == ("J2" if rows[n]["b"] == 0 else "junction") for n in lg)
@@ -385,9 +385,9 @@ def checks(o):
         and fe["small"] == 2.0)
     rise_s = [r["small"][0] for r in ow.values() if r["b"] > 0 and r["small"][0] is not None]
     fm = lambda v, f: f % v if v is not None else "none"
-    add("G9 one-way: no bound at our sigma; small end 33.6 on the quarter and 46.3 at 2P, all above 4.79 x 6.9; large "
+    add("G9 one-way: no bound at our sigma; small end 33.4 on the quarter and 46.0 at 2P, all above 4.79 x 6.9; large "
         "end 1.57e-3 at 2P", all(r["small"][1] == r["large"][1] == "README (109)" for r in ow.values() if r["b"] == 0)
-        and fm(ow["139 (1) quarter"]["small"][0], "%.1f") == "33.6" and fm(ow["2P"]["small"][0], "%.1f") == "46.3"
+        and fm(ow["139 (1) quarter"]["small"][0], "%.1f") == "33.4" and fm(ow["2P"]["small"][0], "%.1f") == "46.0"
         and bool(rise_s) and min(rise_s) > 4.79 * 6.9 and fm(ow["2P"]["large"][0], "%.3g") == "0.00157")
     at = o["at"]
     add("G10 anti-trapped exactly where r < r_s2, never inside the emerging shell: the face closes as the last part "

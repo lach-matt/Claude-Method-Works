@@ -25,7 +25,7 @@ The premises, each named so that it can be refused:
      boundary is x = 1.  What P4 adds is the 1: nature's own order-one factor (the unknown coefficients of the
      higher-curvature terms) is not derived here, and the board does not choose one.
   Q3 (computed; reproduces I2) On the 4D stretch's form, K = 12 r0^2 / r^6, so x = 1 at r_q = (12 r0^2 l5^4)^(1/6), and
-     r_q / R_5 = (l5/ell)^(2/3) = 4.95e-14 with ell at its ceiling and l5 = (l_P^2 ell)^(1/3).
+     r_q / R_5 = (l5/ell)^(2/3) = 5.6e-14 with ell at its ceiling and l5 = (l_P^2 ell)^(1/3).
   Q4 (computed; Haggard and Rovelli's time READ through b_bounce Q3, their eq. (2)) Their second, long-time criterion
      cannot act inside.  Their time is of order m^2/l_P; between our face and any radius the interior's clock spans less
      than pi r0/2 (I1), and the ratio of the two is 2 pi l_P / r0 -- below 1e-29 for any hole with r0 >= ell.  Inside the
@@ -134,8 +134,8 @@ def selftest(quiet=False):
     s2 = x2[1] == sp.Rational(2, 3) and y2[1] == 0 and (A * x2).is_zero_matrix and (A * y2).is_zero_matrix
     ok.append(s2); say("S2 l5^2 R carries hbar^(2/3), ell^2 R none, both dimensionless: %s" % s2)
     o = onset_4d(); ell, l5 = sp.symbols("ell l_5", positive=True)
-    s3 = sp.simplify(o["ratio"] - (l5 / ell) ** sp.Rational(2, 3)) == 0 and abs(o["value"] - 4.95e-14) < 0.01e-14
-    ok.append(s3); say("S3 r_q/R_5 = (l5/ell)^(2/3) = %.3g, I2's 4.95e-14: %s" % (o["value"], s3))
+    s3 = sp.simplify(o["ratio"] - (l5 / ell) ** sp.Rational(2, 3)) == 0 and abs(o["value"] - 5.6e-14) < 0.01e-14
+    ok.append(s3); say("S3 r_q/R_5 = (l5/ell)^(2/3) = %.3g, I2's 5.6e-14: %s" % (o["value"], s3))
     lt = long_time()
     s4 = lt["at_ell"] < 1e-29
     ok.append(s4); say("S4 the interior lasts %.2g of Haggard-Rovelli's time at r0 = ell, below 1e-29: %s" % (

@@ -9,8 +9,8 @@ C (and the order beyond it) left unevaluated, and lam left abstract.  Here both 
 (exact unless marked), READ (the record's values, by path), deduced, M's.
 
   A0 (M's) 514, verbatim.
-  A1 (READ, by path) Our universe's values, as the record holds them: l5 = 1.54e-25 m and the example README's face,
-     N = 2.74e15 bits, E5 = 1.28e9 J, r_h = 1.12e-20 m = 72,762 l5 (source_spec consts, energy_check); the record's
+  A1 (READ, by path) Our universe's values, as the record holds them: l5 = 1.40e-25 m and the example README's face,
+     N = 2.74e15 bits, E5 = 1.40e9 J, r_h = 1.02e-20 m = 72,762 l5 (source_spec consts, energy_check); the record's
      least-spread shell, the sin^8 flux over D = 269.15 r_h (src_hole D_REC; sigma_t = 28.5 r_h, emitter_process C2);
      the least seed sqrt(72) l5^2 (src_hole S4, 508); the emitter's wavelength window, from 10 l5 (source_spec U3) to
      the r_h/10 the emitter names (emitter_process C4).
@@ -165,7 +165,7 @@ def checks(o):
     ch["A0 words of 514"] = o["words"]
     R = o["a1"]
     ch["A1 our universe's values, as the record holds them"] = (
-        abs(R["rh_l5"] - 72762) < 1 and R["N"] > 1e15 and abs(R["D"] - 269.15) < 0.01 and abs(R["l5"] - 1.539e-25) < 1e-28)
+        abs(R["rh_l5"] - 72762) < 1 and R["N"] > 1e15 and abs(R["D"] - 269.15) < 0.01 and abs(R["l5"] - 1.405e-25) < 1e-28)
     c = o["c"]
     a = c["meas"]
     ch["A2 the first order: P/lam -> sqrt(2) A, within 3 % at lam <= 0.025"] = all(

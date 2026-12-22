@@ -39,7 +39,7 @@ these.  The excluded tables stand as the record of what was computed with the in
      null energy too; no matter on the ray brings its net to zero.  The part was set against the total it belongs to.
      273's "paired per ray under 183" against 183's zero net per ray is put to M (c5_oneway U12 (Q1)).]
   P4 (computed; e_positive E7, item 284) Clause (f) re-posed: P2 carries 139 (1)'s tension -sigma/4 and its own matter
-     (268), positive where the README lands -- the README's density above sigma/4 within 2.0e-15 m = 1.8e5 r_h of the
+     (268), positive where the README lands -- the README's density above sigma/4 within 1.7e-15 m = 1.7e5 r_h of the
      face (E7) -- which is where the corridor's rays cross P2 (284).  A ray crossing P2 there at angle a picks up e sin a
      + (e + P) cos^2 a / sin a >= 0 for e > 0 and e + P >= 0 (m1p2x_sixth W1, a direction-neutral share).  The
      earlier (f) -- the same positive tension, within one universe (L7) -- is set aside: between universes 139 (1)
@@ -51,7 +51,7 @@ these.  The excluded tables stand as the record of what was computed with the in
      collapse-formed one, outgoing Hawking flux without the Hartle-Hawking bath's ingoing half; m1_small N4's bath
      (rho/sigma = 0.305, bending P1 0.92 as much as the tension) is the eternal manifold's and is dropped.  The outgoing
      flux keeps the order: with the hole's luminosity P = E/(2 life) from hold_small L5 (greybody included), the flux's
-     energy density on P1 at r = r_h, P/(4 pi r_h^2 c), is 0.29 sigma -- the same order as the bath.  C4's
+     energy density on P1 at r = r_h, P/(4 pi r_h^2 c), is 0.24 sigma -- the same order as the bath.  C4's
      qualification (5), "C4 is classical", stands on the one-way object: near the hole the plane's quantum load is of
      the order of its tension.
   P6 (deduced) The ledger.  Kept: N1 (203, with its qualifications), (a), (c), (d), the kink at warp order (KTN,
@@ -181,11 +181,11 @@ these.  The excluded tables stand as the record of what was computed with the in
   P14 (computed, exact where marked; estimate where marked) The outgoing flux's back-reaction on P1, owed since P5.
      The flux is a null fluid on the plane, S_ab = rho k_a k_b, traceless (exact).  Israel on P1 (m1_small N4's
      method), K_ab = -(kappa^2/2)(S_ab - S h_ab/3): the flux puts (kappa^2/2) rho into K_tt in the hole's static frame
-     against the tension's (kappa^2/6) sigma = 1/ell -- 3 rho/sigma (exact), 0.86 at r = r_h on P5's rho = 0.29 sigma
-     (estimate): K r_h = 6.9e-16 against the tension's 8.0e-16, falling as (r_h/r)^2, 0.0086 at 10 r_h.  Warp order:
+     against the tension's (kappa^2/6) sigma = 1/ell -- 3 rho/sigma (exact), 0.71 at r = r_h on P5's rho = 0.24 sigma
+     (estimate): K r_h = 6.9e-16 against the tension's 9.6e-16, falling as (r_h/r)^2, 0.0071 at 10 r_h.  Warp order:
      P1 stays the equator to a part in 10^15, the flux bending it as much as the tension's own kink does near the hole
      and falling away across clause (c)'s window r_h << r << ell.  The flux's K lies along its null direction, so
-     K_ab K^ab vanishes and 0.86 is the static frame's component, the frame P5's rho is defined in; the formed hole's
+     K_ab K^ab vanishes and 0.71 is the static frame's component, the frame P5's rho is defined in; the formed hole's
      ingoing negative flux at the face (c5_oneway U3) is of the same size (estimate).  C4's qualification (5), "C4 is
      classical", stands as the verifier seated it, its bending now sized.
   P15 (computed, exact; deduced where marked) The kink through the faces, owed since P6.  KTN solve the brane condition
@@ -306,7 +306,7 @@ these.  The excluded tables stand as the record of what was computed with the in
          (298's audit) -- and its question is owed through the calculator; 282 (b) puts C1 before C4.
      (2) Conditional: the kink through the faces, on KTN's profile being analytic at the horizon (P15); tau = 3/4
          where the sheets coincide, not at the corridor, and no single number with matter on position 2's plane (P19).
-     (3) Estimates: the outgoing flux, 0.29 sigma at r_h (P5); its bending, 0.86 of the tension's, a static-frame
+     (3) Estimates: the outgoing flux, 0.24 sigma at r_h (P5); its bending, 0.71 of the tension's, a static-frame
          junction component, not the plane's solved shape (P14).
      (4) The board's readings, M's to overrule, on which the cypher's agreement rests: tension and matter read at
          statistics' rank (P13); the continuation as one condition (P17) or as its own two clauses (P20); the object's
@@ -327,7 +327,7 @@ these.  The excluded tables stand as the record of what was computed with the in
      so P7-P20's inner-horizon configurations carry C4's outside clauses as the board's simplification.]
      [Item 306, found on M's question: (8) the quantum bounce's two-exterior form -- on which (b)/(e) at the bounce,
      P3's quantum region and P1's "position 2 reads the same mass" rest -- is b_interior B4's "named, not
-     constructed": b_bounce Q1 gives the map, not the glued solution.  (9) Position 2's face's closing within 33.6
+     constructed": b_bounce Q1 gives the map, not the glued solution.  (9) Position 2's face's closing within 33.4
      clocks (c1_oneway K2) rests on c_junction J1, which uses m1p2x_fifth F1, marked two-way at 270 (d) and let stand
      as outflow at 277.  (10) tau's consequence -- flat, static planes need the bulk 2 : 1 across the junction (P19) --
      is not carried into P1's position-2 reading at warp order, where N4's AdS term uses one ell.  (11) The population
@@ -340,7 +340,7 @@ these.  The excluded tables stand as the record of what was computed with the in
      (P13, 292); the inner horizon's exterior by recomputation (R5), which makes the form the one condition over four
      interiors; (5) and (8) by an effective bounce metric (R6); (9) from the Killing field (R7); (10) carried (R8);
      (11) refined (R9); (12) read as vacuous (R10); (6) as a computed scope (R11).  Not closable by the board: small brane
-     holes' existence at r_h/ell = 8.0e-16, for the warp-order kink only (R1, the literature's); the quantum region's
+     holes' existence at r_h/ell = 9.6e-16, for the warp-order kink only (R1, the literature's); the quantum region's
      quantum-gravitational form (R6); (7), a separate session's verification, after M's finalization (249).]
   P22 (computed; item 307) The residue, addressed and closed where reasoning and computation close it -- c4_residue.py
      R0-R12, imported; its own selftest and mutants run there.  The form C4's question now stands in: clause by clause,
@@ -360,7 +360,7 @@ What this does not show.
     quantum region of Haggard and Rovelli's kind, which nothing here models (c4_residue R13).
   - [Item 310, outside the claim, the verifier's] G5 under the 2 : 1 bulk: the zero mode gives 1/G4 = (ell_1 +
     ell_2)/(2 G5), so G5 = (3/2) G ell over both sides, or G ell/2 over ours alone (276 (a)), not G ell -- an O(1)
-    change at flat order in r_h, E and P5's 0.29, which R8 does not carry; M1's clauses are unaffected.
+    change at flat order in r_h, E and P5's 0.24, which R8 does not carry; M1's clauses are unaffected.
 
 Imports m1_small.py, c1_oneway.py, e_positive.py, hold_small.py, p2_gravity.py, b_interior.py, index_audit.py,
 calculator.py, tau_share.py, c4_residue.py, research/warp-drive/hlaw.py and tools/cypher.py by path.  Stdlib + sympy.
@@ -1263,11 +1263,11 @@ def checks(o):
         o["c1"]["K2"] and o["c1"]["K3"])
     add("P3 regular on both exteriors and faces (c1_oneway K4)", o["c1"]["K4"])
     p = o["pos"]
-    add("P4 P2 positive where the README lands: above sigma/4 within 2.0e-15 m = 1.8e5 r_h; the crossing share positive",
-        "%.2g" % p["R"] == "2e-15" and "%.2g" % p["R_rh"] == "1.8e+05" and p["share_pos"])
+    add("P4 P2 positive where the README lands: above sigma/4 within 1.7e-15 m = 1.7e5 r_h; the crossing share positive",
+        "%.2g" % p["R"] == "1.7e-15" and "%.2g" % p["R_rh"] == "1.7e+05" and p["share_pos"])
     s = o["st"]
-    add("P5 the collapse-formed state's outgoing flux on P1 at r_h is 0.29 sigma, the order of N4's bath",
-        "%.2f" % s["ratio"] == "0.29")
+    add("P5 the collapse-formed state's outgoing flux on P1 at r_h is 0.24 sigma, the order of N4's bath",
+        "%.2f" % s["ratio"] == "0.24")
     if RECORD:                                              # [item 489] P7-P13: the continuation tables
         ch = o["ch"]
         ok = ch["n"] == 12 and len(ch["held"]) == 9 and ch["holders"] == [(0, "quantum", "-sigma/4", 1)]
@@ -1358,9 +1358,9 @@ def checks(o):
             "96 codings at order 2; it agrees too with geometry or every language but information reading them, and refuses "
             "in 42 whenever information does; C4's continuation and its P2 state are each seen, their combination not", ok)
     fb = o["fb"]
-    add("P14 the outgoing flux is traceless; by Israel it bends P1 3 rho/sigma = 0.86 as much as the tension at r_h "
-        "(K r_h 6.9e-16 against 8.0e-16), falling as (r_h/r)^2", fb["traceless"] and str(fb["ratio_sym"]) == "3*rho/sigma"
-        and "%.2f" % fb["ratio"] == "0.86" and "%.2g" % fb["K_flux"] == "6.9e-16" and "%.2g" % fb["K_tension"] == "8e-16")
+    add("P14 the outgoing flux is traceless; by Israel it bends P1 3 rho/sigma = 0.71 as much as the tension at r_h "
+        "(K r_h 6.9e-16 against 9.6e-16), falling as (r_h/r)^2", fb["traceless"] and str(fb["ratio_sym"]) == "3*rho/sigma"
+        and "%.2f" % fb["ratio"] == "0.71" and "%.2g" % fb["K_flux"] == "6.9e-16" and "%.2g" % fb["K_tension"] == "9.6e-16")
     fc = o["fc"]
     add("P15 the horizon is non-extremal (kappa = 1/r_h; SAdS's root simple), d(UV)/dr = -e^2/(2 r_h) at r_h: r is "
         "analytic in UV across both faces; the bounce's map keeps UV", fc["analytic"] and fc["ok_rstar"]

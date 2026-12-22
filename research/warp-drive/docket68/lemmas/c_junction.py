@@ -15,17 +15,17 @@ one-way re-closure is i_oneway.py.]
      with Killing energy E~ sees the junction's surface energy mu E~/(kappa |V|) (m1p2x_fifth F1 with U and V
      exchanged), over the plane's horizon sphere 4 pi r_h^3 E~ mu/|V|.  With the interior at our tension the junction
      rises, mu = mu_0 + (5/4) sigma (V - V_s) (m1p2x_oneway O3); from mu_0 = 0 the seen energy is (10/pi)(r_h/ell) E~ E
-     (e^(Delta tau_2) - 1) -- it reaches E~ E at Delta tau_2 = ln(1 + (pi/10)(ell/r_h)) = 33.6 clocks at the example
+     (e^(Delta tau_2) - 1) -- it reaches E~ E at Delta tau_2 = ln(1 + (pi/10)(ell/r_h)) = 33.4 clocks at the example
      README.  Past that, what emerges meets more energy in the junction than the README carries: position 2's
-     white-hole face can stay open at most 33.6 of position 2's clocks.
+     white-hole face can stay open at most 33.4 of position 2's clocks.
      [Item 387: M ruled that position 2's plane carries its own sigma, which at 218's destination is ours. So J1's
      junction does not rise there (c8_level V2), and the open period is J2's short phase, about 2 clocks (J4). J1 is
      kept as written: it is the period on 139 (1)'s quarter.]
      [Item 388: for a destination with its own sigma2 the jump is sigma - sigma2 (junction_own G1). At the small end
-     J2's short phase binds at every destination the record holds, the quarter included: J1's 33.6 never bound
+     J2's short phase binds at every destination the record holds, the quarter included: J1's 33.4 never bound
      (junction_own G5).]
      [The board's correction after item 389: the two notes above used J2, which this file's own item-277 note withdraws
-     on the one-way object. J1 stands wherever the junction rises (33.6 clocks on the quarter). With no junction the
+     on the one-way object. J1 stands wherever the junction rises (33.4 clocks on the quarter). With no junction the
      face ends 2 clocks after the README's last part (109; junction_own G8).]
   J2 (READ) Barcelo, Carballo-Rubio & Garay, arXiv:1511.00633: "transitions with long characteristic time scales are
      pathologically unstable: occasional perturbations away from the perfect vacuum around these compact objects, even
@@ -42,29 +42,29 @@ one-way re-closure is i_oneway.py.]
      [Item 338 (with item 340), seated after C8's verdict (its verifier loaded this file): since 336 our face stands the
      hole's life, 8.57e14 clocks; since 340 the board reads the README's arrival as compact, within 4.79 clocks
      (arrival_small V2, V11), so even a bounce that kept the span would carry the README's crossing within position 2's
-     33.6-clock open period -- the asymmetry is not needed for the crossing (arrival_small V8 (3)). It stays for the
-     faces' durations, ours the life and position 2's at most 33.6 clocks (the board's, named at 341 (Q10)).]
+     33.4-clock open period -- the asymmetry is not needed for the crossing (arrival_small V8 (3)). It stays for the
+     faces' durations, ours the life and position 2's at most 33.4 clocks (the board's, named at 341 (Q10)).]
   J4 (computed) The junction's ends.  Start: position 2's face opens where the quantum region releases the white
-     hole; any mu_0 >= 0 serves, the junction only rising.  End: the closing, within J1's 33.6 clocks; at J2's short
-     duration (about two clocks) the junction's seen energy is (10/pi)(r_h/ell)(e^2 - 1) E~ E = 1.6e-14 E~ E -- what
+     hole; any mu_0 >= 0 serves, the junction only rising.  End: the closing, within J1's 33.4 clocks; at J2's short
+     duration (about two clocks) the junction's seen energy is (10/pi)(r_h/ell)(e^2 - 1) E~ E = 2.0e-14 E~ E -- what
      position 2 receives with the README at the closing beside E itself (E1, E2), drawn from the plane's change of
      tension.  Our black-hole face carries no junction (the interior at our tension, m1p2x_oneway O5); its ends are the
      formation and the bounce.
   J5 (computed; J2's criterion) The white-hole blueshift closed.  Any inflow from position 2 meeting the face is
-     blueshifted at most e^(33.6) = 3.9e14 = (pi/10)(ell/r_h) over J1's open period -- not C7's e^66980 (item 271 (3)),
+     blueshifted at most e^(33.4) = 3.3e14 = (pi/10)(ell/r_h) over J1's open period -- not C7's e^66980 (item 271 (3)),
      which took the face open for the write's floor.  J2's short-scale threshold is an inflow of 0.28 E; position 2's
-     ambient radiation onto the face's sphere over the open period, as blackbody flux, is 9.1e-72 J at 3 K and 1.1e-33 J
+     ambient radiation onto the face's sphere over the open period, as blackbody flux, is 6.9e-72 J at 3 K and 8.5e-34 J
      at 1e10 K -- 80 and 41 orders of magnitude below it at the example (E = 1.281e9 J; clock 3.74e-29 s).
      [Item 341 (the C8 verifier's (Q3)): J5's inflow was marked at item 277 a passage from position 2 into the corridor
      (this file's item-277 note); the C7 verifier's critic re-admitted its bound at 319, as what rays hugging the face,
      never crossing it, could deliver to what emerges, and 330 seated it -- a board reading, not M's. Barcelo's 0.28 M
-     (their eq. (25)) is a threshold for white-hole horizons lasting about 2 r_s; at the 33.6-e-fold face their eqs.
+     (their eq. (25)) is a threshold for white-hole horizons lasting about 2 r_s; at the 33.4-e-fold face their eqs.
      (17) and (20) give about 1e-15 E, which the unblueshifted bath still clears by 65 and 27 orders. Under the G5
-     readings with sigma fixed the bound is e^34.53 = 9.9e14 (c8_level V10).]
+     readings with sigma fixed the bound is e^34.34 = 8.2e14 (c8_level V10).]
 
 What this does not show.
   - The asymmetric bounce as a metric (J3 names it); the quantum region's near-horizon part (b_bounce Q6).
-  - Where the junction's 1.6e-14 E comes from in the energy ledger beyond "the plane's change of tension" (E1's E_P2 =
+  - Where the junction's 2.0e-14 E comes from in the energy ledger beyond "the plane's change of tension" (E1's E_P2 =
     E exactly is then exceeded by that amount).
   - Position 2's ambient fields other than a blackbody bath.
 
@@ -153,13 +153,13 @@ def checks(o):
     rh, ell = s["rh"], s["ell"]
     ok = sp.simplify(s["prefactor"] - 10 * rh / (sp.pi * ell)) == 0
     ok &= len(s["t_full"]) == 1 and sp.simplify(s["t_full"][0] - sp.log(1 + sp.pi * ell / (10 * rh))) == 0
-    ok &= "%.1f" % x["t_full"] == "33.6"
+    ok &= "%.1f" % x["t_full"] == "33.4"
     add("J1 the junction seen on position 2's face grows as (10/pi)(r_h/ell)(e^Delta tau - 1) E~ E, reaching E~ E at "
-        "ln(1 + (pi/10)(ell/r_h)) = 33.6 clocks", ok)
-    ok = "%.2g" % x["short"] == "1.6e-14" and "%.2g" % x["blue"] == "3.9e+14"
+        "ln(1 + (pi/10)(ell/r_h)) = 33.4 clocks", ok)
+    ok = "%.2g" % x["short"] == "2e-14" and "%.2g" % x["blue"] == "3.3e+14"
     ok &= abs(x["blue"] / (1 + math.pi / 10 * x["ell_over_rh"]) - 1) < 1e-9
-    add("J4/J5 at two clocks the junction is 1.6e-14 E~ E; an inflow's blueshift over the open period is at most "
-        "3.9e14 = 1 + (pi/10)(ell/r_h)", ok)
+    add("J4/J5 at two clocks the junction is 2.0e-14 E~ E; an inflow's blueshift over the open period is at most "
+        "3.3e14 = 1 + (pi/10)(ell/r_h)", ok)
     ok = x["bath"][3.0] < 1e-70 and x["bath"][1e10] < 1e-30 and x["threshold"] > 1e8
     ok &= x["bath"][1e10] / x["threshold"] < 1e-40
     add("J5 a blackbody bath of position 2 onto the face over the open period is >= 40 orders below J2's 0.28 E "

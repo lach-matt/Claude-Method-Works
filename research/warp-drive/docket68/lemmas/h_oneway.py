@@ -35,7 +35,7 @@ I6).  Kept as written.]
      position 2 is anti-de Sitter, not expanding.
   H5 (computed; standard H0) The excess is position 2's own cosmological content.  For position 2 to expand at our
      rate H0 (67.4 km/s/Mpc, Planck 2018, standard, not READ here), S2 = 3 H0^2 c^2/(8 pi G) = 7.7e-10 J/m^3 -- our
-     critical density -- 5.2e-63 of sigma above sigma/4 = 3.7e52 J/m^3.
+     critical density -- 3.0e-63 of sigma above sigma/4 = 6.42e52 J/m^3.
   H6 (computed; the cypher, roster 1173, audited) The index: influence (two-way, one-way) x rho_m (0, sigma/8, sigma/2)
      x position 2's bulk mass C2 (0, > 0) -- 12 rows, each with ours_kept (our expansion untouched by position 2),
      expands_now (H2^2 > 0 somewhere, a bulk mass allowing it for a while) and p2_expands (without bound).
@@ -58,7 +58,7 @@ What this does not show.
   - 139 (3) read as momentary: with a bulk mass C2 > 0 a negative S2 expands for a while (to H3's a_max) and then
     falls back; H4 needs the expansion to be without bound.
   - m1p2x_oneway's junction law itself re-derived under 276 (H8 reads where it lies, not its law).
-  - Where position 2 is not a Friedmann universe (near the corridor, the README's 2.0e-15 m; e_positive E7).
+  - Where position 2 is not a Friedmann universe (near the corridor, the README's 1.7e-15 m; e_positive E7).
 
 Imports p2_gravity.py, index_audit.py and tools/cypher.py by path.  Stdlib + sympy.
 python3 h_oneway.py [--selftest | --mutants]
@@ -214,8 +214,8 @@ def checks(o):
     add("H3 late-time H2^2 has the sign of S2 (2 sigma + S2); a bulk mass only bounds a negative S2's expansion; "
         "matter-free -sigma/4 is anti-de Sitter; absorbing raises H2^2", ok)
     n = o["n"]
-    ok = "%.2g" % n["S2"] == "7.7e-10" and "%.2g" % n["frac"] == "5.2e-63" and "%.2g" % n["quarter"] == "3.7e+52"
-    add("H5 position 2 at our H0 needs S2 = 7.7e-10 J/m^3 (our critical density) = 5.2e-63 sigma", ok)
+    ok = "%.2g" % n["S2"] == "7.7e-10" and "%.2g" % n["frac"] == "3e-63" and "%.2g" % n["quarter"] == "6.4e+52"
+    add("H5 position 2 at our H0 needs S2 = 7.7e-10 J/m^3 (our critical density) = 3.0e-63 sigma", ok)
     cy, rows = o["cy"], o["rows"]
     ok = cy["reached"] and len(rows) == 12 and all(p["p2_expands"] == p["p2_positive"] for p in rows.values())
     ok &= cy["holders"] == sorted([("one", "1/2", 0), ("one", "1/2", 1)])

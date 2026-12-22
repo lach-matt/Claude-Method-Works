@@ -50,10 +50,10 @@ five-dimensional vacuum, the plane's tension a correction of order r_h/ell.
      rework, the next step.
   H6 (computed) The example README (N = 2,742,570,311,524,972): E = 2.4059e16 J, r0 = 2GE/c^4 = 3.976e-28 m.  The 5D
      horizon r_h^2 = 8 G5 M / 3 pi c^2 with G5 = G ell (item 234's normalisation, 8 pi G = kappa5^2 / ell): at ell =
-     13.964 um, r_h = 4.854e-17 m = 1.22e11 r0, r_h/ell = 3.5e-12, Hawking temperature hbar c / 2 pi k r_h = 7.5e12 K.
+     10.607 um, r_h = 4.231e-17 m = 1.06e11 r0, r_h/ell = 4.0e-12, Hawking temperature hbar c / 2 pi k r_h = 8.6e12 K.
      (The Z2 factor between the 5D mass and the plane's reading is not fixed here; it moves r_h by sqrt 2 at most.)
   H7 (deduced; the warp's kink) The plane's tension sigma = 6/(kappa5^2 ell) is the warp's kink.  Near the corridor it
-     enters at order r_h/ell (3.5e-12 for the example): at flat order the plane is the exact equator, and the kink rides
+     enters at order r_h/ell (4.0e-12 for the example): at flat order the plane is the exact equator, and the kink rides
      on that surface through the bridge -- the kink follows our plane into the corridor and out the other side.  The
      bulk at warp order is the small brane black hole the record surveyed (F1-AUDIT: Tangherlini, KTN, FW grids; "at
      x < 0.004 the Tangherlini limit"); its first-order deformation is not computed here.
@@ -240,9 +240,9 @@ def checks(o):
     ex = o["ex"]
     x = ex["rows"][ex["ell_max"]]
     ok = "%.4e" % ex["E"] == "2.4059e+16" and "%.3e" % ex["r0"] == "3.976e-28"
-    ok &= "%.3e" % x["rh"] == "4.854e-17" and 1.2e11 < x["over_r0"] < 1.23e11 and "%.1e" % x["over_ell"] == "3.5e-12"
-    ok &= 7.4e12 < x["T"] < 7.6e12
-    add("H6 example README: r_h = 4.854e-17 m = 1.22e11 r0 at ell = 13.964 um; r_h/ell 3.5e-12; T 7.5e12 K", ok)
+    ok &= "%.3e" % x["rh"] == "4.231e-17" and 1.06e11 < x["over_r0"] < 1.07e11 and "%.1e" % x["over_ell"] == "4.0e-12"
+    ok &= 8.5e12 < x["T"] < 8.7e12
+    add("H6 example README: r_h = 4.231e-17 m = 1.06e11 r0 at ell = 10.607 um; r_h/ell 4.0e-12; T 8.6e12 K", ok)
     return res
 
 

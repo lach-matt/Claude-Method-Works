@@ -18,14 +18,14 @@ Point (2), the face static from v = w on (the verifier's qualification at 348 (Q
      flux (negative energy going in, d_evap's record; under 136 G the README's own energy leaving).  With the blackbody
      power hbar c^6/(15360 pi G^2 M^2) (species and greybody factors move it by about tenfold, not included), the face
      moves at |dr_h/dv| = l_P^2/(1920 pi r0^2) and the mass lost over the widest arrival, 8 clocks of r0/c, is
-     l_P^2/(240 pi r0^2): 4.4e-66 at r0 = 20 ell, 4.4e-69 at the Earth cap.  Its ingoing flux breaks F4's R_kk >= 0 by
+     l_P^2/(240 pi r0^2): 7.7e-66 at r0 = 20 ell, 4.4e-69 at the Earth cap.  Its ingoing flux breaks F4's R_kk >= 0 by
      a part in l_P^2/r0^2 against the focusing term at the face (estimate), and inside by quantum_onset Q2's x.
   So point (2) closes: by 418, and independently by A2 and A3.
 
 Point (1), the large end's 5D core.
   B1 (computed) The onset, x = l5^2 sqrt(K) = 1, on the 5D form with the README's mass, mu5 = (8/(3 pi)) m ell
-     (b4d_stage1, m = r0/2), is at r_q = (72 mu5^2 l5^4)^(1/8): 4.27e-15 m at r0 = 20 ell, 1.01e-14 m at the Earth cap,
-     r_q/ell = 3.1e-10 and 7.3e-10.  On the 4D form it would be deeper still.  Either way the onset lies far inside
+     (b4d_stage1, m = r0/2), is at r_q = (72 mu5^2 l5^4)^(1/8): 3.56e-15 m at r0 = 20 ell, 9.04e-15 m at the Earth cap,
+     r_q/ell = 3.3e-10 and 8.5e-10.  On the 4D form it would be deeper still.  Either way the onset lies far inside
      ell: the core's onset is five-dimensional.
   B2 (computed) Where the 4D stretch hands over to the core, r = ell, x is 1e-38 to 3e-37 on either form: the
      transition region is deeply classical, its curvature finite whatever its exact geometry.
@@ -64,7 +64,8 @@ in the ledger.  G1-G2 compute the two that move or bound a number.
   (304 (Q5)) the bounce's own (B) is a board reading at 304: this object stops at x = 1 and claims nothing inside.
   (310 (Q1)) the README leaves by position 2's face on a quantum region of 273's kind, which this object does not model.
   (310 (outside G5), 319 (Q2), 348 (Q6)) under the G5 readings, (3/2) G ell and G ell/2, r_q moves as G5^(5/12), by
-     1.184 and 0.749, and quantum_onset's r_q/R_5 as G5^(2/9), by 1.094 and 0.857 (G1): r_q/ell stays below 1e-9.
+     1.184 and 0.749, and quantum_onset's r_q/R_5 as G5^(2/9), by 1.094 and 0.857 (G1): r_q/ell stays below
+     1.1e-9 (1.01e-9 at the worst reading; below 1e-9 at the top before 624).
   (310 (Q3), 355 (Q10)) position 2's side carries its own mass, m2/m = (G2/G)^(1/2) = 1, 1.41 or 2: its time reverse
      sits at its own r_s2.
   (317 (Q3)) position 2's side as the time reverse is the construction's time symmetry (M's 273), not READ.
@@ -94,7 +95,7 @@ in the ledger.  G1-G2 compute the two that move or bound a number.
   (355 (Q14)) every round surface is trapped at the large end for N > 1.13 N_L, met from its start (ell/m = 1.596).
   G1 (computed) the G5 readings: r_q = (72 mu5^2 l5^4)^(1/8) with mu5 and l5^3 each proportional to G5, so r_q goes as
      G5^(5/12); r_q/R_5 = (l5/ell)^(2/3) as G5^(2/9).
-  G2 (computed) r0 = 20 ell and the Earth cap lie above 10 ell, (ell/r0)^2 = 2.5e-3 and 2.5e-6.
+  G2 (computed) r0 = 20 ell and the Earth cap lie above 10 ell, (ell/r0)^2 = 2.5e-3 and 1.4e-6.
 
 Item 430, the interior's verifier (CONFIRMED with qualifications), beside the text:
   (Q6) B4 at the large end: P_nu alone rests on smoothness at xi = 1, which at the large end is the 5D form's own
@@ -119,7 +120,7 @@ Item 430, the interior's verifier (CONFIRMED with qualifications), beside the te
      result.  The rests-on, completed: RDUST's form (386 (2')), 136 G, 162 and 336 besides those named; 328 only
      through P2.
   (Q12) B2 is an estimate in its "finite whatever its exact geometry"; covered by 422.
-  Since 426: A3's 4.4e-66 and 4.4e-69 are over the widest compact arrival, 8 clocks.  Over the long write, the write
+  Since 426: A3's 7.7e-66 and 4.4e-69 are over the widest compact arrival, 8 clocks.  Over the long write, the write
      a fixed 5.9 % of the life (S7, the same species emitting and carrying), the face loses about 2 % of its mass by
      Hawking emission (estimate); counting the emission as photons alone against a Z-species write gives
      45/(7680 Z) of the mass instead (the verifier's first estimate; the species counted unequally).  So A1's static
@@ -291,11 +292,11 @@ def selftest(quiet=False):
                        "and does not rescue a slow arrival (4D w = 10: %+.3f -> %+.3f): %s" % (b0, b1, d0, d1, c0, c1,
                                                                                                a2))
     ev = evaporation(); e20, eE = ev["r0 = 20 ell"], ev["the Earth cap"]
-    a3 = abs(e20["lost"] / 4.4e-66 - 1) < 0.02 and abs(eE["lost"] / 4.4e-69 - 1) < 0.02 and e20["flux"] < 1e-60
+    a3 = abs(e20["lost"] / 7.7e-66 - 1) < 0.02 and abs(eE["lost"] / 4.4e-69 - 1) < 0.02 and e20["flux"] < 1e-60
     ok.append(a3); say("A3 mass lost over 8 clocks %.3g (r0 = 20 ell), %.3g (Earth cap): %s" % (
         e20["lost"], eE["lost"], a3))
     cs = core_scales(); c20, cE = cs["r0 = 20 ell"], cs["the Earth cap"]
-    b1_ = (abs(c20["rq5"] / 4.271e-15 - 1) < 2e-3 and abs(cE["rq5"] / 1.014e-14 - 1) < 2e-3
+    b1_ = (abs(c20["rq5"] / 3.556e-15 - 1) < 2e-3 and abs(cE["rq5"] / 9.042e-15 - 1) < 2e-3
            and max(c20["rq_ell"], cE["rq_ell"]) < 1e-9 and c20["rq4"] < c20["rq5"])
     ok.append(b1_); say("B1 the onset at %.4g m and %.4g m, r_q/ell %.2g and %.2g, far inside ell: %s" % (
         c20["rq5"], cE["rq5"], c20["rq_ell"], cE["rq_ell"], b1_))
@@ -310,12 +311,12 @@ def selftest(quiet=False):
     gn = gate_numbers()
     g1 = (gn["power"] == sp.Rational(5, 12) and gn["p5"] == sp.Rational(5, 12)
           and abs(gn["fac"][1.5][0] - 1.184) < 1e-3 and abs(gn["fac"][0.5][0] - 0.749) < 1e-3
-          and abs(gn["fac"][1.5][1] - 1.094) < 1e-3 and abs(gn["fac"][0.5][1] - 0.857) < 1e-3 and gn["worst"] < 1e-9)
-    ok.append(g1); say("G1 (item 424) r_q as G5^(5/12): x %.3f and %.3f under the G5 readings, r_q/ell below 1e-9: "
+          and abs(gn["fac"][1.5][1] - 1.094) < 1e-3 and abs(gn["fac"][0.5][1] - 0.857) < 1e-3 and gn["worst"] < 1.1e-9)
+    ok.append(g1); say("G1 (item 424) r_q as G5^(5/12): x %.3f and %.3f under the G5 readings, r_q/ell below 1.1e-9: "
                        "%s" % (
         gn["fac"][1.5][0], gn["fac"][0.5][0], g1))
     g2 = (all(v > 10 for v in gn["ctrl"].values()) and abs(gn["corr"]["r0 = 20 ell"] - 2.5e-3) < 1e-6
-          and abs(gn["ctrl"]["the Earth cap"] - 635.2) < 0.1)
+          and abs(gn["ctrl"]["the Earth cap"] - 836.2) < 0.1)
     ok.append(g2); say("G2 (item 424) both reference holes above 10 ell (20, %.1f), (ell/r0)^2 = 2.5e-3 at 20 ell: "
                        "%s" % (
         gn["ctrl"]["the Earth cap"], g2))

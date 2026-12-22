@@ -71,7 +71,7 @@ def constants():
     LDE = (hb * c / dsig) ** 0.25
     zeta5 = sum(n ** -5.0 for n in range(1, 4000))
     lamC = (3 * zeta5 / (2 * math.pi) ** 6) ** 0.25
-    return {"lP": lP, "LH": LH, "LDE": LDE, "lamC": lamC, "lam_max": 13.964e-6 / LDE, "pg": pg}
+    return {"lP": lP, "LH": LH, "LDE": LDE, "lamC": lamC, "lam_max": 10.607e-6 / LDE, "pg": pg}
 
 
 def report():
@@ -82,7 +82,7 @@ def report():
     dr = [x + y for x, y in zip(TABLE_II["D"], TABLE_II["R"])] == TABLE_II["delta"]
     da = [x + y for x, y in zip(TABLE_I["D"], TABLE_I["R"])] == TABLE_I["delta"]
     out.append("M1 delta = D + R: Table II %s, Table I %s" % (dr, da))
-    out.append("M3 lam^4 = c4/(16 pi^2) per field; L_DE %.4f um, lam_C %.5f (%.3f um), window top lam %.5f (13.964 um)"
+    out.append("M3 lam^4 = c4/(16 pi^2) per field; L_DE %.4f um, lam_C %.5f (%.3f um), window top lam %.5f (10.607 um)"
                % (k["LDE"] * 1e6, k["lamC"], k["lamC"] * k["LDE"] * 1e6, k["lam_max"]))
     rows = {}
     for r in ("D", "R", "M", "M2", "delta"):
@@ -134,13 +134,15 @@ def selftest():
     rhol = R * (Wl(R + h) - Wl(R - h)) / (2 * h) / (4 * (8 * math.pi ** 2 / 3) * R ** 4)
     checks.append(("M2 the alpha0 term gives -alpha0 H^4/(64 pi^2)",
                    abs(rhol / (-0.25 / (64 * math.pi ** 2 * R ** 4)) - 1) < 1e-8))
-    checks.append(("M3 the record's lam_C is 0.08432 and the window top 0.15851",
-                   "%.5f" % k["lamC"] == "0.08432" and "%.5f" % k["lam_max"] == "0.15851"))
+    checks.append(("M3 the record's lam_C is 0.08432 and the window top 0.12040 (0.15851 before 624)",
+                   "%.5f" % k["lamC"] == "0.08432" and "%.5f" % k["lam_max"] == "0.12040"))
     checks.append(("M3 the delta row gives lam 0.0936, ell 8.24 um, inside the window",
-                   "%.4f" % rows["delta"][1] == "0.0936" and "%.2f" % (rows["delta"][2] * 1e6) == "8.24"))
+                   "%.4f" % rows["delta"][1] == "0.0936" and "%.2f" % (rows["delta"][2] * 1e6) == "8.24"
+                   and rows["delta"][1] <= k["lam_max"]))
     checks.append(("M3 the Robin row is negative", rows["R"][1] is None))
-    checks.append(("M3 the two-sided fermion gives lam 0.1532, ell 13.50 um, inside the window",
-                   "%.4f" % rows["M2"][1] == "0.1532" and "%.2f" % (rows["M2"][2] * 1e6) == "13.50"))
+    checks.append(("M3 the two-sided fermion gives lam 0.1532, ell 13.50 um, above the window's top since 624",
+                   "%.4f" % rows["M2"][1] == "0.1532" and "%.2f" % (rows["M2"][2] * 1e6) == "13.50"
+                   and rows["M2"][1] > k["lam_max"]))
     for line in out:
         print(line)
     ok = all(v for _, v in checks)

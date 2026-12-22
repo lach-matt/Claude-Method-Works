@@ -20,7 +20,7 @@ estimates marked; the cypher run and audited; not verified by a separate session
      position 2's past horizon.  Inflow from position 2 runs instead toward V = 0 -- position 2's future horizon, the
      reverse passage, which the one-way object does not have (272's dependency).  So nothing from position 2 meets the
      face: Eardley's blueshift and Barcelo's suffocation both need that inflow (c_junction J2, J5).  What stands is
-     c_junction J1, outflow: what emerges sees the junction, and position 2's face is open at most 33.6 of its clocks.
+     c_junction J1, outflow: what emerges sees the junction, and position 2's face is open at most 33.4 of its clocks.
   I4 (deduced) Owed item (b) re-closed.  The white hole opens on position 2's exterior only (b_interior B6's cells
      exiting into ours are the reverse passage).  Our black-hole face and position 2's white-hole face lie in different
      exteriors joined only through the interior (m1p2x_oneway O1), so no region outside a horizon joins them: the

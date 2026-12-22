@@ -1,0 +1,6 @@
+H  CONDITIONAL  True  null
+H0  UNDECIDED  None  {"exact_rows": [], "all_rows": [], "saturation": ["algebra", "geometry", "information", "order", "statistics"]}
+Hc  UNDECIDED  None  {"exact_rows": [], "all_rows": ["algebra", "geometry", "order", "statistics"], "saturation": ["algebra", "geometry", "information", "order", "statistics"]}
+H4  UNDECIDED  None  {"exact_rows": ["algebra", "geometry", "order", "statistics"], "all_rows": ["algebra", "geometry", "order", "statistics"], "saturation": ["algebra", "geometry", "information", "order", "statistics"]}
+census {'CONDITIONAL True': 8, 'UNDECIDED None': 316}
+demanded by the exact rows: []

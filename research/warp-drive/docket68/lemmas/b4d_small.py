@@ -40,15 +40,15 @@ not verified by a separate session; not seated); 2026-10-13.
      in r_h/ell = 8.0e-16 (317 (Q8)).
   D4 (computed; estimate where marked) The interior, down to the quantum region.  Inside our face the Kretschmann
      scalar is 72 r_h^4/r^8, which reaches the five-dimensional Planck curvature 1/l5^4 at r_c = 72^(1/8) (r_h l5)^(1/2)
-     = 7.09e-23 m = 6.3e-3 r_h at the example (computed; l5 and r_h C2's, verified 258).  Every causal geodesic of our
+     = 6.47e-23 m = 6.3e-3 r_h at the example (computed; l5 and r_h C2's, verified 258).  Every causal geodesic of our
      interior reaches it within a clock (o1c_oneway Z1-Z3, verified 337).  Above r_c the interior is regular and
      classical; below it is 273's region, where classical GR is given up -- the record's two estimates of where the
-     bounce sits, 2.9e-23 m (b_bounce Q5) and 6.4e-24 m (c4_residue R6), lie inside r_c, with K l5^4 = 1.3e3 and 2.3e8
+     bounce sits, 2.9e-23 m (b_bounce Q5) and 6.4e-24 m (c4_residue R6), lie inside r_c, with K l5^4 = 6.1e2 and 1.1e8
      there (computed).  Haggard and Rovelli's order-of-magnitude rule, curvature at the Planck scale, is 273 (b)'s
      estimate; r_c is where it says the region begins.
   D5 (computed; imported) Position 2's face.  It opens on position 2's exterior by the bounce (273 (a)) and stays open at
-     most ln(1 + (pi/10)(ell/r_h)) = 33.60 of position 2's clocks (c_junction J1, computed here); a blueshift of position
-     2's own fields hugging it is bounded by e^33.60 = 3.9e14 over that period (c_junction J5, the board's reading
+     most ln(1 + (pi/10)(ell/r_h)) = 33.42 of position 2's clocks (c_junction J1, computed here); a blueshift of position
+     2's own fields hugging it is bounded by e^33.42 = 3.3e14 over that period (c_junction J5, the board's reading
      re-admitted at 319).  Past outer, it shrinks as it releases (close_small K2).  Over its open period its classical
      evolution is regular.  How it closes is not modelled beyond J1's bound: if its radius goes to zero continuously, its
      last instant reaches the Planck scale as D6's does, in position 2's exterior -- position 2's own (240) -- the time
@@ -60,9 +60,9 @@ not verified by a separate session; not seated); 2026-10-13.
      l5 = 2.91 l5, when the face holds 176 bits and has 2.2e-3 clocks left, 2.6e-18 of its life (computed; g* held at
      106.75, H-SPECIES-FINITE -- more species shorten it).  That last instant is Planck-scale at our face itself, open to
      our exterior: 273's region lies inside the face, so 273 does not reach it (deduced).
-  D7 (deduced) The core over the life.  Position 2's face is open for at most 33.6 clocks (D5) and our face for 8.57e14
+  D7 (deduced) The core over the life.  Position 2's face is open for at most 33.4 clocks (D5) and our face for 8.57e14
      (D6).  For the rest of the life our interior's core is 273's region with position 2's face closed: what the
-     record's bounce does with anything entering our face after 33.6 clocks -- our universe's own matter and radiation
+     record's bounce does with anything entering our face after 33.4 clocks -- our universe's own matter and radiation
      falling into the hole -- is not given anywhere in it.  The faces' own generators are already listed as not
      claimed (337 (Q1)); this is the core's evolution, not theirs.
   D8 (deduced; standard-not-READ where marked) The gluing.  Outside the causal future of the opening the bulk is the
@@ -104,7 +104,7 @@ not verified by a separate session; not seated); 2026-10-13.
      270, 273, 276, 320, 334, 336, 340 and 351, and on FARs and FAR (D8), at their verifier since 351 -- so neither row
      moves before FAR's verdict is accounted (330).  (f) Nothing here proves global hyperbolicity: D8 uses Theorem W's
      premises only to locate where 273 gives them up.  (g) The fork's three places are each stated with the condition
-     under which they arise: D6's at fixed g*, D7's for the life after 33.6 clocks, D5's if position 2's face closes by
+     under which they arise: D6's at fixed g*, D7's for the life after 33.4 clocks, D5's if position 2's face closes by
      shrinking to zero.
   D13 (item 352; read; computed, exact) M's answer to the fork, verbatim: "For each place, which do you want? - 3" --
      each place worked for the math.  What the three share.  On either Vaidya form, ingoing or outgoing, the Kretschmann
@@ -120,23 +120,23 @@ not verified by a separate session; not seated); 2026-10-13.
      there (q = r^2 - mu > 0), and so escapes (computed, exact).  The points of r^2 = mu as mu -> 0, where K = 72/mu^2
      diverges, are seen from our exterior: in the classical model the evaporation ends in a curvature singularity open to
      our universe, Planck-scale for its last 2.2e-3 clocks (D6).  (ii) Bounded: what passes through it is at most E(2.91
-     l5) = (3 pi/8) 72^(1/2) hbar c/l5 = 2.05 J, 1.6e-9 of E, with the face's capacity there of 176 bits
+     l5) = (3 pi/8) 72^(1/2) hbar c/l5 = 2.25 J, 1.6e-9 of E, with the face's capacity there of 176 bits
      (computed).  (iii) Constrained by M's rulings: whatever completes it -- the hole evaporating entirely, a remnant, or
      the hole turning into a white hole -- keeps that energy in our universe (336), opens no white hole facing us (270,
      276: that is the reverse passage), and sends nothing to position 2, where only the README crosses (336, 240)
-     (deduced).  So the end is complete evaporation or a remnant of at most 2.05 J; a black hole turning white in our own
+     (deduced).  So the end is complete evaporation or a remnant of at most 2.25 J; a black hole turning white in our own
      exterior, as in Haggard and Rovelli's two-way construction, is excluded on M's rulings (deduced).  Which of the two,
      the math does not decide: both need the quantum region's own law.
   D15 (computed; deduced) (b) The core over the life.  (i) What enters our face after position 2's face closes: the
      Hawking partners' negative energy, which takes the Misner-Sharp mass inside our face from E to zero over the life
-     (close_small K3's flux law; 336), and whatever our universe sends in -- at most 6.3e-58 J over the life from a
+     (close_small K3's flux law; 336), and whatever our universe sends in -- at most 4.8e-58 J over the life from a
      2.725 K bath on the capture cross-section pi (2 r_h)^2 (267's b_c = 2 r_h; the bath's temperature
-     standard-not-READ; computed), 4.9e-67 of E.  (ii) Where it goes: none of it crosses.  Only the README crosses (336);
+     standard-not-READ; computed), 3.4e-67 of E.  (ii) Where it goes: none of it crosses.  Only the README crosses (336);
      position 2's release is position 2's own energy (240); the passage is one corridor for one README, of the size that
      holds it once (162).  So the core keeps what enters, the mass inside the face falling from E to zero as the partners
      arrive, and our universe's infall leaves again in the Hawking emission (336) (deduced).  (iii) Its size: 273's
      region continued in the evaporating interior, r_c(v) = 72^(1/8) (r_h(v) l5)^(1/2), inside the face until r_h = 2.91
-     l5, where it meets the face (D13): (b)'s core and (a)'s end close together.  The core needs no exit after 33.6
+     l5, where it meets the face (D13): (b)'s core and (a)'s end close together.  The core needs no exit after 33.4
      clocks: the gluing (273 (a)) carried the README across while position 2's face was open, and 336 keeps the rest in
      our universe (deduced).
   D16 (computed; deduced) (c) Position 2's face's end.  (i) Open to position 2: on the outgoing form -(1 - mu(u)/r^2)
@@ -147,7 +147,7 @@ not verified by a separate session; not seated); 2026-10-13.
      arrival hides its onset behind our face (D2), while a white hole's interior always lies in its exterior's causal
      past, so its end is seen.  (iii) Bounded: Planck-scale while mu < (2.91 l5)^2 -- the last (1.6e-9)^(1/n) of a
      release of width w ending as x^n, that is 1.6e-9 w, 4.0e-5 w, 1.2e-3 w and 6.3e-3 w clocks at orders 1-4 (computed,
-     at position 2a's values, ours by 218); at most 2.05 J of position 2's own energy there.  (iv) Constrained: position
+     at position 2a's values, ours by 218); at most 2.25 J of position 2's own energy there.  (iv) Constrained: position
      2's own (240), its release a positive outflow, G_uu = -3 mu'/(2 r^3) > 0 (close_small K1).  Whether the release ends
      as x^n at all, or by the asymmetric bounce c_junction J3 names, the math does not decide.
   D17 (the calculator NOT-RUN, stated) At (a) each completion is decided by M's rulings directly (336, 270, 276, 240),
@@ -211,7 +211,7 @@ WORDS = ((152, '"I had not considered this yet. It could very well be possible, 
          (351, "Let's move on"), (352, '"For each place, which do you want? - 3"'),
          (353, '"I propose one reading for you to confirm. - confirmed"'))
 # the example README at the small end (C2 R1, verified 258; C7's verifier for r_h/ell, 319; C5 U3, verified 317)
-RH, L5, RH_ELL = 1.12008e-20, 1.53937e-25, 8.02117e-16
+RH, L5, RH_ELL = 1.02198e-20, 1.40455e-25, 9.63495e-16  # at the top, 10.607 um (624)
 N_EX, LIFE = 2742570311524972, 8.573276e14
 CORES = (2.9e-23, 6.4e-24)                      # b_bounce Q5's e and c4_residue R6's r_q (item 310's two estimates)
 COMPACT, SPREAD3, SPREAD4 = 4.79, 5.27, 4.79    # arrival_small V2, V11 (verified 348): the widths named in D2
@@ -298,7 +298,7 @@ def d10():
 
 
 # ---------------------------------------------------------------------------------- D13-D16 the three places (352)
-HBAR, C_L, E_EX = 1.054571817e-34, 299792458.0, 1.28098e9
+HBAR, C_L, E_EX = 1.054571817e-34, 299792458.0, 1.40394e9
 T_BATH, A_RAD = 2.725, 7.5657e-16                 # the cosmic background (standard-not-READ); the radiation constant
 
 
@@ -433,13 +433,13 @@ def checks(o):
         a["least"] == sp.Rational(-1, 27) and a["x0"] == sp.Rational(1, 3) and a["thr"] == sp.Rational(1, 27)
         and a["w_naked"] == [9] and a["sides"] and a["compact_inside"])
     b = o["d4"]
-    add("D4 the interior classical down to r_c = 72^(1/8) (r_h l5)^(1/2) = 7.09e-23 m = 6.3e-3 r_h; both core "
-        "estimates inside it, K l5^4 = 1.3e3 and 2.3e8 there; 1 at r_c",
-        "%.3g" % b["rc"] == "7.09e-23" and "%.2g" % b["rc_rh"] == "0.0063" and b["cores_inside"]
-        and ["%.2g" % k for k in b["k_at"]] == ["1.3e+03", "2.3e+08"] and abs(b["k_rc"] - 1) < 1e-9)
+    add("D4 the interior classical down to r_c = 72^(1/8) (r_h l5)^(1/2) = 6.47e-23 m = 6.3e-3 r_h; both core "
+        "estimates inside it, K l5^4 = 6.1e2 and 1.1e8 there; 1 at r_c",
+        "%.3g" % b["rc"] == "6.47e-23" and "%.2g" % b["rc_rh"] == "0.0063" and b["cores_inside"]
+        and ["%.2g" % k for k in b["k_at"]] == ["6.1e+02", "1.1e+08"] and abs(b["k_rc"] - 1) < 1e-9)
     c = o["d5"]
-    add("D5 position 2's face open at most 33.60 clocks, the blueshift at most 3.9e14",
-        "%.2f" % c["j1"] == "33.60" and "%.2g" % c["bound"] == "3.9e+14")
+    add("D5 position 2's face open at most 33.42 clocks, the blueshift at most 3.3e14",
+        "%.2f" % c["j1"] == "33.42" and "%.2g" % c["bound"] == "3.3e+14")
     d = o["d6"]
     add("D6 the horizon's curvature 2.6e-18 Planck units at the example; Planckian at 2.91 l5, with 176 bits and 2.2e-3 "
         "clocks left, 2.6e-18 of the life",
@@ -458,13 +458,13 @@ def checks(o):
         and "%.3g" % f["rs_l5"] == "2.91" and "%.2g" % f["core_ratio"] == "0.0063")
     g = o["d14"]
     add("D14 (a) outgoing rays outside the trapping surface stay outside and escape (d(r^2 - mu)/dv = q/r + p > 0); at "
-        "most 2.05 J, 1.6e-9 of E, and 176 bits through our face's end", g["outward"]
+        "most 2.25 J, 1.6e-9 of E, and 176 bits through our face's end", g["outward"]
         and sp.simplify(g["rate"] - (sp.Symbol("q", positive=True) / sp.Symbol("r", positive=True)
                                      + sp.Symbol("p", positive=True))) == 0
-        and "%.3g" % g["e_star"] == "2.05" and "%.2g" % g["frac"] == "1.6e-09" and round(g["bits"]) == 176)
+        and "%.3g" % g["e_star"] == "2.25" and "%.2g" % g["frac"] == "1.6e-09" and round(g["bits"]) == 176)
     h = o["d15"]
-    add("D15 (b) the 2.725 K bath sends at most 6.3e-58 J into our face over the life, 4.9e-67 of E",
-        "%.2g" % h["joules"] == "6.3e-58" and "%.2g" % h["frac"] == "4.9e-67")
+    add("D15 (b) the 2.725 K bath sends at most 4.8e-58 J into our face over the life, 3.4e-67 of E",
+        "%.2g" % h["joules"] == "4.8e-58" and "%.2g" % h["frac"] == "3.4e-67")
     k = o["d16"]
     add("D16 (c) on the outgoing form d_r null and future-directed (g(d_r, d_u) = -1); the release Planck-scale for "
         "its last 1.6e-9, 4.0e-5, 1.2e-3 and 6.3e-3 at orders 1-4", k["null"] and k["cross"] == -1

@@ -20,14 +20,15 @@ not seated.  2026-10-16.
      plane's differs by ell^2 H^2 times a logarithm (computed).
   D3 (computed on READ and standard inputs) Our universe.  G = 6.67430e-11 (CODATA, standard); H0 = 67.36 km/s/Mpc
      (Planck 2018, PINNED in cosmo.py) and Omega_m = 0.3153 (READ there), flat, so the offset is
-     rho_Lambda c^2 = 5.24e-10 J/m^3 (sigma_defines' 5.25e-10); ell = 13.964 um, the table-top ceiling (b6p_scale S4,
-     READ Adelberger et al.).  Then sigma = 3 c^4/(4 pi G ell^2) = 1.48e53 J/m^3 (lambda^(1/4) = 9.2 TeV, above
+     rho_Lambda c^2 = 5.24e-10 J/m^3 (sigma_defines' 5.25e-10); ell = 10.607 um, the table-top ceiling (b6p_scale S4,
+     READ Tan et al. 2020; 13.964 um, Adelberger et al., until 624).  Then sigma = 3 c^4/(4 pi G ell^2) = 2.57e53 J/m^3
+     (lambda^(1/4) = 10.5 TeV, above
      Maartens-Koyama's 1 TeV), delta sigma / sigma = 3.5e-63, ell H = 8.4e-32, and G from the zero mode equals the
      measured G to that order.
   D4 (computed) Agreement with measurement.  Newton's law on the plane, V = (GM/r)(1 + 2 ell^2/(3 r^2)) (READ MK eq.
-     41): at ell = 13.964 um the power-law coefficient equals Adelberger's 68% bound beta_3 = 1.3e-4 (mm^2), so every
+     41): at ell = 10.607 um the power-law coefficient equals Tan et al.'s 68% bound beta_3 = 7.5e-5 (mm^2), so every
      ell at or below it agrees; at the solar system the correction is (ell/r)^2 ~ 1e-32, against Cassini's 2.3e-5;
-     the high-energy term rho/lambda is 1.4e-19 at nuclear density and 6e-34 in water.
+     the high-energy term rho/lambda is 8.0e-20 at nuclear density and 6e-34 in water.
   D5 (deduced) What B6' is not shown to be: true.  Established physics carries no fifth dimension (prior_art
      flag (b)).  What is shown is a solution of established physics, exact, meeting 201's definition with our
      measured G and Lambda, and agreeing with every measurement the plane touches.  The smooth realization is the
@@ -51,7 +52,7 @@ MUT = set()
 WORDS = ("σ and its dark-energy offset", "M-PROOF-STANDARD")
 G_SI, C_SI = 6.67430e-11, 299792458.0             # standard (CODATA 2018; the metre's definition)
 MPC_M = 3.0856775814913673e22                     # standard (IAU)
-ELL_M = 13.9642e-6                                # b6p_scale S4's ceiling (READ Adelberger et al.)
+ELL_M = 10.6066e-6                                # b6p_scale S4's ceiling (READ Tan et al. 2020; 624)
 BETA3_MM2 = 1.3e-4                                # READ (b6p_scale, ADEL_T1), 68% CL, k = 3, in mm^2
 CASSINI = 2.3e-5                                  # READ (b6p_scale, WILL_CASSINI), the 1-sigma on gamma - 1
 TEV4_J_M3 = (1.602176634e-7) ** 4 / (1.054571817e-34 * C_SI) ** 3    # (1 TeV)^4 in J/m^3, standard
@@ -164,8 +165,8 @@ def selftest(quiet=False):
     r1, lam = d1(); ok.append(r1); say("D1 exact plane, junction, RS limit: %s" % r1)
     r2, _ = d2(lam); ok.append(r2); say("D2 SMS exact, offset = Lambda_4, zero mode: %s" % r2)
     n = numbers()
-    r3 = (abs(n["rho_lambda_J_m3"] / 5.25e-10 - 1) < 0.01 and abs(n["sigma_J_m3"] / 1.4817e53 - 1) < 1e-3
-          and abs(n["ratio"] / 3.54e-63 - 1) < 0.02 and n["lambda_quarter_TeV"] > 1 and n["ell_H"] < 1e-30)
+    r3 = (abs(n["rho_lambda_J_m3"] / 5.25e-10 - 1) < 0.01 and abs(n["sigma_J_m3"] / 2.5682e53 - 1) < 1e-3
+          and abs(n["ratio"] / 2.04e-63 - 1) < 0.02 and n["lambda_quarter_TeV"] > 1 and n["ell_H"] < 1e-30)
     ok.append(r3); say("D3 our numbers (offset 5.24e-10, sigma 1.48e53, 9.2 TeV, ell H 8.4e-32): %s" % r3)
     r4, _ = d4(n); ok.append(r4); say("D4 table-top, solar system, high-energy term: %s" % r4)
     say("%d/%d" % (sum(ok), len(ok)))

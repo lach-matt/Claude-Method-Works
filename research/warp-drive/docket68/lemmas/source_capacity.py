@@ -23,16 +23,16 @@ This instrument asks whether the two can hold together for a carrier made of the
      c^2, sigma = 27 pi r0^2/4) it is exactly tau_min = (45/4) N ln2/Z clocks of r0/c -- no free number, independent of
      G, hbar and ell.  The README at the bound is the hole's own entropy, and bringing it in takes the time its Hawking
      emission takes to carry it out, up to order one (deduced; close_large L3's life, at least 2.417 N clocks of m/c).
-  S3 (computed) The figures.  Small end (the example README, r_h = 1.12e-20 m, N = 2.74e15, E = 1.28098e9 J; the
+  S3 (computed) The figures.  Small end (the example README, r_h = 1.02e-20 m, N = 2.74e15, E = 1.40394e9 J; the
      carrier on the plane, captured within b_c = 2 r_h, Tangherlini's photon sphere): tau_min = 5.3e15 clocks at Z = 2,
-     1.0e14 at Z = 106.75, against the compact 4.79 (and the hole's life, 8.57e14).  Large end at r0 = 20 ell: 5.3e63
-     and 9.7e61 clocks (Z = 2, 108.75); at the Earth cap (N* = 1.3651e66): 5.3e66 and 9.8e64 clocks, against the compact
+     1.0e14 at Z = 106.75, against the compact 4.79 (and the hole's life, 8.57e14).  Large end at r0 = 20 ell: 3.0e63
+     and 5.6e61 clocks (Z = 2, 108.75); at the Earth cap (N* = 1.3651e66): 5.3e66 and 9.8e64 clocks, against the compact
      4.31-8 and the junction's 1.6e-3.
   S4 (computed; solved self-consistently) What a compact arrival would cost.  At energy E the hole is larger (r_h^2
      proportional to E at the small end, r0 to E at the large), and so are its cross-section and its clock.  Solving
      N ln2 = S(E_c, sigma(E_c) w r(E_c)) for E_c, at the compact w: E_c/E(N) = 912 (small end, Z = 106.75, w = 4.79),
-     1.5e10 (r0 = 20 ell) and 4.8e10 (Earth cap; Z = 108.75, w = 8) -- growing as N^(2/9) and N^(1/6).  The face that
-     E_c forms holds N_c = 2.8e4 N, 2.3e20 N and 2.3e21 N bits: a compact README sits far above the bound, its hole far
+     1.4e10 (r0 = 20 ell) and 4.8e10 (Earth cap; Z = 108.75, w = 8) -- growing as N^(2/9) and N^(1/6).  The face that
+     E_c forms holds N_c = 2.8e4 N, 1.91e20 N and 2.3e21 N bits: a compact README sits far above the bound, its hole far
      larger than the size its bits need (136 (1), 162).  [Item 424, beside the text: the first figures written here,
      2.8e4 and 2.3e21 for E_c/E(N), held the hole at E(N)'s size while raising its energy; corrected in the same pass,
      before any report.]
@@ -152,7 +152,7 @@ def cases():
     k = consts(); c, G, hbar, ell = k["c"], k["G"], k["hbar"], k["ell"]
     out = {}
     # small end: the example README's five-dimensional hole (G5 = G ell), the carrier on the plane, b_c = 2 r_h
-    G5 = G * ell; Es = 1.28098e9
+    G5 = G * ell; Es = 1.40394e9
     rh = math.sqrt(8 * G5 * Es / (3 * math.pi * c ** 4))
     l5c = G5 * hbar / c ** 3
     Ns = 2 * math.pi ** 2 * rh ** 3 / (4 * k["ln2"] * l5c)
@@ -220,7 +220,7 @@ def selftest(quiet=False):
     k = consts()
     # the large end's numbers must equal S2's closed form
     closed = lambda d, Z: 45 / 4 * d["N"] * k["ln2"] / Z
-    s3 = (abs(sm["r"] / 1.12008e-20 - 1) < 1e-4 and abs(sm["N"] / 2.742e15 - 1) < 2e-3
+    s3 = (abs(sm["r"] / 1.02198e-20 - 1) < 1e-4 and abs(sm["N"] / 2.742e15 - 1) < 2e-3
           and all(abs(d["tau"][Z] / closed(d, Z) - 1) < 1e-9 for d in (tw, ec) for Z in d["Zs"])
           and abs(ec["N"] / ec["N_check"] - 1) < 2e-3 and abs(sm["tau"][2] / 5.3e15 - 1) < 0.05
           and abs(ec["tau"][108.75] / 9.8e64 - 1) < 0.05)
@@ -232,7 +232,7 @@ def selftest(quiet=False):
     ok.append(s5); say("S5 every case: tau_min above 1e12 times the compact width, the room at that width under 1e-3 of "
                        "the bits: %s" % s5)
     s4 = (abs(sm["Ec_ratio"][106.75] / 912 - 1) < 0.02 and abs(ec["Ec_ratio"][108.75] / 4.8e10 - 1) < 0.02
-          and abs(tw["Ec_ratio"][108.75] / 1.52e10 - 1) < 0.02 and abs(ec["Nc_ratio"][108.75] / 2.3e21 - 1) < 0.03
+          and abs(tw["Ec_ratio"][108.75] / 1.38e10 - 1) < 0.02 and abs(ec["Nc_ratio"][108.75] / 2.3e21 - 1) < 0.03
           and abs(sm["Nc_ratio"][106.75] / 2.76e4 - 1) < 0.03)
     ok.append(s4); say("S4 the compact energy, self-consistent: E_c/E(N) = %.3g (small), %.3g (Earth cap); N_c/N = "
                        "%.3g, %.3g: %s" % (sm["Ec_ratio"][106.75], ec["Ec_ratio"][108.75], sm["Nc_ratio"][106.75],

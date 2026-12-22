@@ -26,28 +26,28 @@ The prior art is two papers, both READ in full:
      log(r_e/R5), the same for s = 1 and s = 2 (our plane is two-sided, B6'), and independent of the gauge coupling.
      Hence l = (4/pi) r_e^2 sqrt(L)/R5 and E_bind = (pi^2/16) R5^2/(G4 r_e L), as MM print.  MM's own case (r_e = 0.05
      light-seconds, R5 = 50 um) reproduces their (3.27): c_2 7e72, l 3e3 light-years, gamma 2e12, E_bind 5e9 kg.
-  V3 (computed) On our plane, R5 = ell = 13.964 um (bounce_scope), at the large end (r_e = r0):
-     - the Earth cap (8.870 mm): c_2 = 2.35e63, l = 18.2 m, the passage seen outside pi l/c = 1.9e-7 s, the boost
-       gamma = 2055, E_bind = 2.5e35 J (2.8e18 kg), the gap hbar c/l = 1.1e-8 eV, so the dark sector must be colder
-       than 1.3e-4 K; each mouth an extremal hole of 1.19e25 kg (two Earths);
-     - r_e = 10 ell: l = 2.70 mm, E_bind = 4.5e37 J;
+  V3 (computed) On our plane, R5 = ell = 10.607 um (bounce_scope; 13.964 um until 624), at the large end (r_e = r0):
+     - the Earth cap (8.870 mm): c_2 = 1.75e63, l = 24.5 m, the passage seen outside pi l/c = 2.6e-7 s, the boost
+       gamma = 2762, E_bind = 1.4e35 J (1.6e18 kg), the gap hbar c/l = 8.0e-9 eV, so the dark sector must be colder
+       than 9.3e-5 K; each mouth an extremal hole of 1.19e25 kg (two Earths);
+     - r_e = 10 ell: l = 2.05 mm, E_bind = 3.4e37 J;
      - r0 = 1.25 ell, the large end's foot, lies outside MM's regime (r_e/R5 = 1.25; l_B is not between R5 and r_e).
      The README filling a face of the mouth's radius carries, by the record's E (the face's own mass, r0 c^4/(2G); at
-     the Earth cap N* = 1.3651e66 bits, 5.37e41 J), 2.1e6 times the binding: it passes in parts, at least 0.40 s
+     the Earth cap N* = 1.3651e66 bits, 5.37e41 J), 3.8e6 times the binding: it passes in parts, at least 0.98 s
      outside, since the throat holds at most E_bind for pi l/c.  Carried at the gap instead (one quantum of hbar c/l
-     per bit), 9.3e3 parts, at least 1.8 ms.  Capacity is not the limit (MM: "~ c_2 qubits per l"; N*/c_2 = 583).
+     per bit), 1.3e4 parts, at least 3.2 ms.  Capacity is not the limit (MM: "~ c_2 qubits per l"; N*/c_2 = 782).
      [Corrected in the same round: the first version set the binding against room_work's 7.79e12 J, which is the
      small-end example README's energy, not a large-end README's.]
   V4 (computed; estimate where marked) Holding the mouths.  Orbiting (MM B.32), Omega = sqrt(r_e/d^3) << 1/l needs
-     d >> (r_e l^2)^(1/3) = 1.43 m at the Earth cap, with d <~ l = 18.2 m; MM's lifetime (B.34) (3/4) d^3/r_e^2 is
-     0.19 s at d = l, 1e6 passages.  Always pi l > d (MMP 5.46, figure 7): slower than light outside.
-  V5 (computed) A corridor whose outside delay is one hour (pi l = c x 3600 s) has mouths of r_e = 942 m (0.64 solar
+     d >> (r_e l^2)^(1/3) = 1.75 m at the Earth cap, with d <~ l = 24.5 m; MM's lifetime (B.34) (3/4) d^3/r_e^2 is
+     0.47 s at d = l, 1.8e6 passages.  Always pi l > d (MMP 5.46, figure 7): slower than light outside.
+  V5 (computed) A corridor whose outside delay is one hour (pi l = c x 3600 s) has mouths of r_e = 819 m (0.55 solar
      masses each).  Put to M as a question, not a reading: whether 218's hour is the corridor's delay.
      [446 (2): M -- "The clock of position 2 is an hour ahead to the relative time of the clock at position 1": the
      hour is the clocks' offset, not the corridor's delay; V5 stays computed and is not a reading.]
   V6 (computed on READ conditions; deduced) The Standard Model's own fields (MMP section 8) need the mouths' distance
-     below the electroweak scale, hbar c/(1 TeV) = 1.97e-19 m, 1.4e-14 of ell: there the plane's hole is five-
-     dimensional and MMP's four-dimensional gravity does not hold.  The small end (r_h = 1.12e-20 m, b4d_small) is
+     below the electroweak scale, hbar c/(1 TeV) = 1.97e-19 m, 1.9e-14 of ell: there the plane's hole is five-
+     dimensional and MMP's four-dimensional gravity does not hold.  The small end (r_h = 1.022e-20 m, b4d_small) is
      below that scale but five-dimensional for the same reason.  Neither end takes the Standard Model version.
      [446 (2): M -- "the wormhole in 5D, but when viewed in 4D it appears as a black hole/white hole respectively",
      and to computing this wormhole on the plane as the corridor, "- no".  V7 below is the record of the plane option,
@@ -248,20 +248,20 @@ def selftest(quiet=False):
     ok.append(r1); say("V2 MM's (3.27) reproduced: %s" % r1)
     rows, rd = v3()
     cap, ten, foot = rows["Earth cap"], rows["10 ell"], rows["1.25 ell"]
-    r1 = (abs(cap["c2"] / 2.345e63 - 1) < 2e-3 and abs(cap["l"] - 18.22) < 0.02 and abs(cap["gamma"] - 2055) < 2
-          and abs(cap["Eb_J"] / 2.543e35 - 1) < 2e-3 and abs(ten["l"] / 2.698e-3 - 1) < 2e-3 and cap["regime"]
-          and ten["regime"] and not foot["regime"] and abs(cap["Tmax"] / 1.256e-4 - 1) < 5e-3)
+    r1 = (abs(cap["c2"] / 1.745e63 - 1) < 2e-3 and abs(cap["l"] - 24.5) < 0.02 and abs(cap["gamma"] - 2762) < 2
+          and abs(cap["Eb_J"] / 1.4071e35 - 1) < 2e-3 and abs(ten["l"] / 2.0492e-3 - 1) < 2e-3 and cap["regime"]
+          and ten["regime"] and not foot["regime"] and abs(cap["Tmax"] / 9.3467e-5 - 1) < 5e-3)
     ok.append(r1); say("V3 the Earth cap and 10 ell on our plane; the foot outside the regime: %s" % r1)
-    r1 = (abs(rd["N"] / 1.3651e66 - 1) < 1e-3 and abs(rd["E"] / 5.37e41 - 1) < 2e-3 and abs(rd["parts"] / 2.11e6 - 1)
-          < 5e-3 and abs(rd["t_min"] - 0.403) < 4e-3 and abs(rd["gap_parts"] / 9.3e3 - 1) < 1e-2
-          and abs(rd["t_gap"] / 1.78e-3 - 1) < 1e-2 and abs(rd["per_c2"] - 583) < 2)
+    r1 = (abs(rd["N"] / 1.3651e66 - 1) < 1e-3 and abs(rd["E"] / 5.37e41 - 1) < 2e-3 and abs(rd["parts"] / 3.81e6 - 1)
+          < 5e-3 and abs(rd["t_min"] - 0.979) < 4e-3 and abs(rd["gap_parts"] / 1.2519e4 - 1) < 1e-2
+          and abs(rd["t_gap"] / 3.214e-3 - 1) < 1e-2 and abs(rd["per_c2"] - 782.4) < 2)
     ok.append(r1)
-    say("V3 the README filling the cap passes in parts (2.1e6 bindings, 0.40 s; at the gap 1.8 ms): %s" % r1)
-    r1 = (abs(cap["d_rot"] - 1.433) < 0.01 and cap["d_rot"] < cap["l"] and cap["life_at_l"] > 1e5 * cap["delay"])
-    ok.append(r1); say("V4 an orbiting window 1.43 m << d <~ 18.2 m; lifetime >> passage: %s" % r1)
+    say("V3 the README filling the cap passes in parts (3.8e6 bindings, 0.98 s; at the gap 3.2 ms): %s" % r1)
+    r1 = (abs(cap["d_rot"] - 1.7461) < 0.01 and cap["d_rot"] < cap["l"] and cap["life_at_l"] > 1e5 * cap["delay"])
+    ok.append(r1); say("V4 an orbiting window 1.75 m << d <~ 24.5 m; lifetime >> passage: %s" % r1)
     r1h, msun = v5()
-    r1 = abs(r1h - 942) < 2 and abs(msun - 0.64) < 0.01; ok.append(r1)
-    say("V5 the one-hour corridor's mouths, 942 m: %s" % r1)
+    r1 = abs(r1h - 819.5) < 2 and abs(msun - 0.56) < 0.01; ok.append(r1)
+    say("V5 the one-hour corridor's mouths, 819 m: %s" % r1)
     tev, tev_ell, rh, below, rh_ell = v6()
     r1 = abs(tev / 1.973e-19 - 1) < 1e-3 and tev_ell < 1e-13 and below and rh_ell < 1e-15; ok.append(r1)
     say("V6 the Standard Model version below ell at both ends: %s" % r1)

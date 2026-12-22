@@ -17,9 +17,9 @@ conversation (computed, exact where marked; not verified by a separate session; 
      and E = 3 pi c^4 r0^2 / (8 G ell), proportional to N / ell.  This is the four-dimensional count applied to a
      five-dimensional hole; it is not the hole's entropy.
   A3 (computed) The example README (N = 2,742,570,311,524,972), against the record's E = 2.4059e16 J: reading 5D, at
-     ell = 13.964 um, r_h = 1.120e-20 m (both sides) or 1.411e-20 m (one side), E = 1.281e9 J or 2.033e9 J -- about
-     1e-7 of the record's -- temperature 3.2e16 or 2.6e16 K; r_h / l5 = 7.3e4 or 9.2e4 at every ell (semiclassical), and
-     r_h / ell = 8e-16 (the flat limit holds better than in step 1).  Reading 4D: E = 1.6e-6 J.
+     ell = 10.607 um, r_h = 1.022e-20 m (both sides) or 1.288e-20 m (one side), E = 1.404e9 J or 2.229e9 J -- about
+     1e-7 of the record's -- temperature 3.6e16 or 2.8e16 K; r_h / l5 = 7.3e4 or 9.2e4 at every ell (semiclassical), and
+     r_h / ell = 1.0e-15 (the flat limit holds better than in step 1).  Reading 4D: E = 2.1e-6 J.
   A4 (deduced, standard) Far from the hole, r >> ell, the plane recovers four-dimensional gravity (Randall-Sundrum):
      there it reads a 1/r pull with the hole's mass, 2GM/c^2 = 2GE/c^4 for A1's E.  The 1/r tail D2 found missing at
      r << ell is the plane's reading at r >> ell.
@@ -124,12 +124,12 @@ def checks(o):
         "the bulk's Planck units; E grows as N^(2/3)", ok)
     n = o["num"]
     x = n["rows"][n["ell_max"]]
-    ok = "%.3e" % x["both"]["rh"] == "1.120e-20" and "%.3e" % x["one"]["rh"] == "1.411e-20"
-    ok &= "%.3e" % x["both"]["E"] == "1.281e+09" and "%.3e" % x["one"]["E"] == "2.033e+09"
+    ok = "%.3e" % x["both"]["rh"] == "1.022e-20" and "%.3e" % x["one"]["rh"] == "1.288e-20"
+    ok &= "%.3e" % x["both"]["E"] == "1.404e+09" and "%.3e" % x["one"]["E"] == "2.229e+09"
     ok &= all(abs(row["both"]["over_l5"] - x["both"]["over_l5"]) < 1e-6 * x["both"]["over_l5"] for row in n["rows"].values())
-    ok &= "%.1e" % x["both"]["over_l5"] == "7.3e+04" and "%.1e" % x["4d"]["E"] == "1.6e-06"
-    add("A3 example README at ell = 13.964 um: r_h 1.120e-20 m (both) / 1.411e-20 m (one), E 1.281e9 / 2.033e9 J; "
-        "r_h/l5 = 7.3e4 at every ell; reading 4D E = 1.6e-6 J", ok)
+    ok &= "%.1e" % x["both"]["over_l5"] == "7.3e+04" and "%.1e" % x["4d"]["E"] == "2.1e-06"
+    add("A3 example README at ell = 10.607 um: r_h 1.022e-20 m (both) / 1.288e-20 m (one), E 1.404e9 / 2.229e9 J; "
+        "r_h/l5 = 7.3e4 at every ell; reading 4D E = 2.1e-6 J", ok)
     return res
 
 

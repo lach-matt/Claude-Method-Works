@@ -37,14 +37,14 @@ all 6 orderings, R10 as before; R4's parts imported from c4_oneway's continuatio
      corridor, where the sheets coincide"); at the corridor what position 2 receives is what passes, the README, whose
      density at its plane is E7's.  With matter on position 2's plane what it receives is determined in full -- the
      summed stress S1 + S2, a tensor (tau_share T3, computed, exact); "no single number" is its form, not a gap.
-  R3 (P21 (3), (5): the flux's size and its bending) Closed by bound and by order.  P5's 0.29 sigma carries hold_small's
-     effective greybody gamma_eff; with every greybody factor at 1 (the bound) the flux is 0.29/gamma_eff sigma and its
+  R3 (P21 (3), (5): the flux's size and its bending) Closed by bound and by order.  P5's 0.24 sigma carries hold_small's
+     effective greybody gamma_eff; with every greybody factor at 1 (the bound) the flux is 0.24/gamma_eff sigma and its
      bending 3 rho/sigma of the tension's (computed): both below the figures R3 prints.  The bending is K r_h = 3
      (rho/sigma)(r_h/ell), so it vanishes at flat order with r_h/ell (computed, exact) -- warp order, like the kink, and
      falling as (r_h/r)^2: the plane's solved shape under the flux is a warp-order correction outside M1's flat-order
      claim, bounded here.
      [Item 310, the C4 verifier's (9) and (10): greybody 1 is not strictly the bound -- the scalar's factor is 1.003 --
-     and P5's 0.29 includes the bulk graviton's 0.6%, which does not land on P1; both under 1%.  The check was one-sided
+     and P5's 0.24 includes the bulk graviton's 0.6%, which does not land on P1; both under 1%.  The check was one-sided
      (K_max < 7.5e-16) and passed with Israel's factor 3 dropped; it now pins K_max = 7.4e-16 per r_h, with that mutant.]
   R4 (P21 (4): the board's readings) Each reduced to a ruling, a computation or a derivation.  (i) The density scaling
      (P18) realizes M's 300 and nothing more: the cells it gives are those of "survival built in" itself, (the README,
@@ -102,14 +102,14 @@ all 6 orderings, R10 as before; R4's parts imported from c4_oneway's continuatio
      matter emerging across position 2's face, mu E~/(kappa |V|) -- follows from the Kruskal Killing field alone: xi =
      kappa (V d_V - U d_U), on the face U = 0 xi = kappa V d_V, so the emerging matter's momentum along the face's
      generator is p_V = E~/(kappa |V|) (computed, exact), with nothing from position 2 reaching ours.  With the junction's
-     rise from m1p2x_oneway O3 (one-way), J1's 33.6 clocks reproduce (computed).
+     rise from m1p2x_oneway O3 (one-way), J1's 33.4 clocks reproduce (computed).
      [Item 310, the C4 verifier's (1): "E~ = |p . xi|" hides the sign -- matter crossing U = 0, V < 0 outward has p . xi
      > 0, while a route entering our face keeps p . xi = -E~ through a t-independent core and cannot leave by U = 0, V <
-     0 of b_bounce Q1's image chart (R13).  33.6 clocks is the magnitude at that face, standing where the README does
+     0 of b_bounce Q1's image chart (R13).  33.4 clocks is the magnitude at that face, standing where the README does
      emerge there.]
   R8 (P21 (10): tau's 2 : 1 bulk at warp order) Carried.  With position 2's side at curvature k/2 (P19, our side at its
      own k), position 2's exterior at warp order is Schwarzschild-AdS5 of radius 2 ell: at a shared horizon its mass
-     parameter r_h^2 (1 + r_h^2/ell_2^2) differs from ours by -(3/4)(r_h/ell)^2 = -4.8e-31 (computed).  P1's "position 2
+     parameter r_h^2 (1 + r_h^2/ell_2^2) differs from ours by -(3/4)(r_h/ell)^2 = -7e-31 (computed).  P1's "position 2
      reads the same mass" is exact at flat order and holds to 5e-31 at warp order.
      [Item 310, the C4 verifier's (3), accepted: item 240 (READ, M verbatim): "The mass on position 2's side is not
      equal to ours" -- M-P2-MASS-OWN, the board's m2 = m overruled there, 240 (a) re-reading 203's "read the same from
@@ -134,12 +134,12 @@ all 6 orderings, R10 as before; R4's parts imported from c4_oneway's continuatio
      positivity where relevant holds nowhere-relevant -- or left out of (f)'s question, C4's (f) is unchanged (computed);
      and the one-condition form (P17-P18) has no singular interior.
   R11 (P21 (6): "C4 is classical") Closed as a computed scope.  The formed hole's outgoing flux loads P1 with rho/sigma
-     = 0.29 (r_h/r)^2: below 1% beyond 5.3 r_h and below 0.1% beyond 17 r_h (computed), so clause (d) -- no matter stress
+     = 0.24 (r_h/r)^2: below 1% beyond 4.9 r_h and below 0.1% beyond 15 r_h (computed), so clause (d) -- no matter stress
      on P1 -- holds semiclassically there, and M1's far reading (c), r_h << r << ell, lies wholly beyond; near the hole
      the plane's quantum load is of the tension's order, and M1 is classical there, as the qualification says.
-     [Item 310, the C4 verifier's (9): 5.3 r_h is where the load rho/sigma falls below 1%; by P14's own Israel ratio
-     the bending is 3 rho/sigma, below 1% only beyond 9.3 r_h and below 0.1% beyond 29 r_h.  Seated: the load below 1%
-     beyond 5.3 r_h, the bending below 1% beyond 9.3 r_h.]
+     [Item 310, the C4 verifier's (9): 4.9 r_h is where the load rho/sigma falls below 1%; by P14's own Israel ratio
+     the bending is 3 rho/sigma, below 1% only beyond 8.4 r_h and below 0.1% beyond 27 r_h.  Seated: the load below 1%
+     beyond 4.9 r_h, the bending below 1% beyond 8.4 r_h.]
   R12 (deduced) The ledger.  Closed: (2) both halves, (3), (4), (6), (8) (as an effective metric), (9), (10), (11), (12),
      the inner horizon's exterior, the vacuum reading.  Stated, not closable by the board: small brane holes' existence
      at r_h/ell = 8.0e-16, for the warp-order kink only (R1, the literature's); the quantum region's quantum-gravitational
@@ -576,8 +576,8 @@ def checks(o):
     add("R1 M1's flat-order plane is the exact equator in every chart (P2): the kink is warp order", o["r1"]["flat_exact"])
     add("R2 what position 2 receives is determined in full: S1 + S2 (tau_share T3)", o["r2"]["T3"])
     r3 = o["r3"]
-    add("R3 the flux at most %.2f sigma with every greybody 1 (0.29 at gamma_eff); its bending at most 7.4e-16 per r_h "
-        "(pinned, item 310), zero at flat order" % r3["ratio_max"], r3["gamma"] < 1 and "%.2f" % r3["ratio"] == "0.29"
+    add("R3 the flux at most %.2f sigma with every greybody 1 (0.24 at gamma_eff); its bending at most 7.4e-16 per r_h "
+        "(pinned, item 310), zero at flat order" % r3["ratio_max"], r3["gamma"] < 1 and "%.2f" % r3["ratio"] == "0.24"
         and r3["ratio_max"] < 0.32 and "%.2g" % r3["K_max"] == "7.4e-16" and r3["flat"])
     r4 = o["r4"]
     ok = r4["density"] and all(r4["stat"][k] == Counter({(1, 1, 1): 4 * NPERM}) for k in (2, 3))
@@ -599,10 +599,10 @@ def checks(o):
         "bounce, the E~ = 0 route a geodesic through it, finite there; the core crossed in 1.6e-7 of a clock (pinned, "
         "item 310)", r6["vac"] and r6["neg"] and r6["geod"] and r6["finite"] and r6["first"]
         and "%.2g" % r6["core_clocks"] == "1.6e-07")
-    add("R7 J1's seen energy from the Killing field alone, p_V = E~/(kappa |V|); 33.6 clocks reproduce",
-        o["r7"]["pV"] and "%.1f" % o["r7"]["dtau"] == "33.6")
-    add("R8 position 2's mass at warp order differs by -(3/4)(r_h/ell)^2 = -4.8e-31",
-        o["r8"]["coef"] == -sp.Rational(3, 4) and "%.2g" % o["r8"]["value"] == "-4.8e-31")
+    add("R7 J1's seen energy from the Killing field alone, p_V = E~/(kappa |V|); 33.4 clocks reproduce",
+        o["r7"]["pV"] and "%.1f" % o["r7"]["dtau"] == "33.4")
+    add("R8 position 2's mass at warp order differs by -(3/4)(r_h/ell)^2 = -7e-31",
+        o["r8"]["coef"] == -sp.Rational(3, 4) and "%.2g" % o["r8"]["value"] == "-7e-31")
     add("R9 refined tension and matter classes: 1, 1, 1 at orders 2 and 3 under all %d orderings of the %s interiors"
         % (NPERM, "four" if RECORD else "three (484, item 489)"),
         all(o["r9"]["out"][k] == Counter({(1, 1, 1): NPERM}) for k in (2, 3)))
@@ -612,9 +612,9 @@ def checks(o):
         all(r10["vacuous"][k] == 1 for k in (2, 3, "channel")) and all(r10["left_out"][k] == 1 for k in (2, 3))
         and r10["left_out"]["channel"] == "refused")
     r11 = o["r11"]
-    add("R11 the flux load below 1% beyond 5.3 r_h, below 0.1% beyond 17 r_h; the bending below 1% beyond 9.3 r_h, "
-        "0.1% beyond 29 r_h (item 310)", "%.1f" % r11["r1"] == "5.3" and "%.0f" % r11["r01"] == "17"
-        and "%.1f" % r11["b1"] == "9.3" and "%.0f" % r11["b01"] == "29")
+    add("R11 the flux load below 1% beyond 4.9 r_h, below 0.1% beyond 15 r_h; the bending below 1% beyond 8.4 r_h, "
+        "0.1% beyond 27 r_h (item 310)", "%.1f" % r11["r1"] == "4.9" and "%.0f" % r11["r01"] == "15"
+        and "%.1f" % r11["b1"] == "8.4" and "%.0f" % r11["b01"] == "27")
     r13 = o["r13"]
     add("R13 through a t-independent core a body leaves by the face opposite the map's image of ours, onto the image of "
         "the second exterior, under Q1 (V' = 0) and the time reflection (U' = 0) alike; the README as its own image "

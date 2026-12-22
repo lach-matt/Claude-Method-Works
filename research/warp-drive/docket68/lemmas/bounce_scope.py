@@ -16,7 +16,7 @@ estimate, deduced, standard.  Worked in the conversation; not verified; not seat
      (l_P^2 lambda/(192 pi)) e^{lambda (v - v_f)} and turns the collapse when it reaches lambda r_i^2.  On the plane
      the classical bulk is dual to a four-dimensional field theory of central charge c = pi ell^2/(8 l_P^2) (Emparan,
      Fabbri, Kaloper hep-th/0206155; Tanaka gr-qc/0203082, READ: a conjecture with evidence), so l_P^2 becomes
-     pi ell^2/8: c = 2.93e59 at ell = 13.964 um, and the e-folds needed fall from 145-157 to 7.8-20.2 across the large
+     pi ell^2/8: c = 1.69e59 at ell = 10.607 um, and the e-folds needed fall from 144-157 to 7.8-20.8 across the large
      end (r0 = 1.25 ell to the Earth cap).
   B3 (computed, exact) The README cannot arrive as a sharp step.  Each bit's energy is ((D-2)/(D-3)) k T_H ln 2
      (encode_read E2); a quantum of that energy has wavelength 4 pi^2 r0/ln 2 = 56.96 r0 at the large end
@@ -26,7 +26,7 @@ estimate, deduced, standard.  Worked in the conversation; not verified; not seat
      if "the classical trajectory of the inner horizon goes to zero quickly").
   [Item 484: B2's e-folds and B4 calculate with the semiclassical inner horizon; struck from the checks, M-NO-CAUCHY.]
   B4 (estimate) The room it gives.  If the inner horizon lingers one wavelength at a rate lambda ~ 1/r0, it has
-     about 57 e-folds at the large end: more than the 7.8-20.2 the plane requires, fewer than the 145-157 a single
+     about 57 e-folds at the large end: more than the 7.8-20.8 the plane requires, fewer than the 145-157 a single
      field would.  The estimate is the research question, not its answer; C1-C3 of BOUNCE-RESEARCH.md compute it.
 
 python3 bounce_scope.py [--selftest | --mutants]
@@ -44,7 +44,7 @@ RULINGS = os.path.join(D68, "M-RULINGS-2026-10-03.md")
 MUT = set()
 WORDS = ("they are provable. It's going to take more work and deeper research",)
 LP = 1.616255e-35                                  # m, standard (CODATA)
-ELL = 13.9642e-6                                   # m, b6p_scale's ceiling
+ELL = 10.6066e-6                                   # m, b6p_scale's ceiling (624)
 R_EARTH_CAP = 8.870e-3                             # m, the large end's top (372)
 
 
@@ -91,7 +91,7 @@ def selftest(quiet=False):
     ok = []
     r = words(); ok.append(r); say("B0 words: %s" % r)
     c = central_charge()
-    r = abs(c / 2.931e59 - 1) < 1e-3; ok.append(r); say("B2 c = 2.931e59: %s" % r)
+    r = abs(c / 1.691e59 - 1) < 1e-3; ok.append(r); say("B2 c = 1.691e59: %s" % r)
     # [item 484, M-NO-CAUCHY: B2's e-folds and B4 grow the semiclassical inner horizon's mass; struck from the checks]
     w = wavelengths()
     r = sp.simplify(w[4] - 4 * sp.pi ** 2 / sp.log(2)) == 0 and sp.simplify(w[5] - 8 * sp.pi ** 2 / (3 * sp.log(2))) == 0

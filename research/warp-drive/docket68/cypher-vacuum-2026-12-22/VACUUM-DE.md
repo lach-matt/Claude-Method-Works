@@ -17,7 +17,8 @@ established mechanisms. The candidate's coordinates come from M's rulings, not f
 - `field_dim` 5: the field's wavelength is ell (606), and ell is the bulk's curvature length, so it is a bulk field;
 - `calculable` 1: to be the dark energy (608) its coefficient lam^4 must be fixed, not absorbed in the tension (D2);
 - `bounded_by` horizon: the de Sitter bulk of the board's 607 reply, which ends at a horizon;
-- `length` meso: ell in the window, 0.611 nm to 13.964 um (the floor 0.667 nm since 620, at one PDG 2026 edition);
+- `length` meso: ell in the window, 0.611 nm to 13.964 um (the floor 0.667 nm since 620, at one PDG 2026 edition;
+  the top 10.607 um since 624, at Tan et al. 2020's 68 % bound);
 - `power` 4: rho = lam^4 hbar c/ell^4, the dark-energy tie of `lemmas/ell_de.py`;
 - `magnitude` match: the hypothesis itself (608).
 
@@ -171,9 +172,10 @@ Section 6 rested on abstracts. Reading Moss, Naylor, Santiago-German and Sasaki 
 `lemmas/ell_cocycle.py`) replaced row 9. The cylinder's zero is not the one-plane result. In the actual metric the
 cocycle's c4 term is a tension shift of exactly the tie's form, rho = (c4/16 pi^2) hbar c/l^4. For the Majorana row,
 c4 = 167/3840, which the authors do not flag, rho/rho_Lambda = 2.754e-4 (L_DE/l)^4. That is in the match class from
-2.02 um to the window's top (0.44 there) and in the high class below 2.02 um (1.2e17 at the floor; 8.4e16 at the
-floor of 620, 0.667 nm). Version 4 codes the two parts as two exact rows, (5, 1, horizon, meso, 4, match) and
-(5, 1, horizon, meso, 4, high), both from that row, and drops version 2's and 3's row 9.
+2.02 um to the window's top (1.31 there at 10.607 um since 624; 0.44 at 13.964 um) and in the high class below
+2.02 um (1.2e17 at the floor; 8.4e16 at the floor of 620, 0.667 nm). Version 4 codes the two parts as two exact rows,
+(5, 1, horizon, meso, 4, match) and (5, 1, horizon, meso, 4, high), both from that row, and drops version 2's and 3's
+row 9.
 
 What the program returned (`SUMMARY-v4.json`, census `CENSUS-v4.tsv`):
 
@@ -186,6 +188,8 @@ What the program returned (`SUMMARY-v4.json`, census `CENSUS-v4.tsv`):
 - The census returns true for exactly the eight exact rows and UNDECIDED for the other 316 cells. The rows still
   demand no cell beyond themselves. H's true is that its cell is a row, not that other rows demand it, and
   `rank_census.py` counts no languages for a row.
+- Rerun at 624 with the top at 10.607 um (`run_v4_624.log`, engine checkout 0edb11ea): the four decisions, the
+  summary and `CENSUS-v4.tsv` are identical to 620's; in the traces only the binding's hash moves.
 
 What the true means and does not. The coordinates say what kind of mechanism a row is and how large its energy is at
 its own length. The measure term is such a mechanism with that size, so the hypothesis's cell exists in established

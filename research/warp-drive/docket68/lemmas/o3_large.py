@@ -20,7 +20,7 @@ verified by a separate session; not seated); 2026-10-13.
      Wiseman (READ): "Our numerical solutions indicate the RSII black holes are dynamically stable for axisymmetric
      perturbations for all radii" -- for the static family, beyond the small end's mode stability.
   Q3 (computed, imported) Position 2's face: its blueshift bounded over its open period -- at most e at its own sigma,
-     at most e^(6.7e-4) on 139 (1)'s quarter at r0 = 10 ell (close_large L4) -- against the small end's e^33.6; the
+     at most e^(6.7e-4) on 139 (1)'s quarter at r0 = 10 ell (close_large L4) -- against the small end's e^33.4; the
      bath 72 orders below Barcelo's 0.28 E (m1p2x_large Y3).
   Q4 (deduced) The row.  O3 at the large end, for the scalar wave on the plane as O3s for Wall E's: the face standing
      from the opening through the large hole's life (334, 336), our face damped, position 2's bounded.  It rests on

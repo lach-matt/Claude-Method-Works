@@ -13,7 +13,7 @@ and density matter supplies.  "Relative gravity" is gravity against matter's own
      and the plane's own parameters contains matter: neither its density nor its law ever helps fix G, and G is the same
      in position 1 and 2a, which differ only in the law.  The offset is a member of {curvature, tension, offset} and
      {coupling, curvature, offset}, never of {coupling, tension}: it moves G only when G is read through the bulk's
-     curvature, by d ln G / d ln delta_sigma = 2r/(1 - 2r), at most 7.08e-63 in ours (r taken at our tension window's
+     curvature, by d ln G / d ln delta_sigma = 2r/(1 - 2r), at most 4.09e-63 in ours (r taken at our tension window's
      floor; exact in r), and not at all through the coupling (G = kappa5^4 sigma c^4 / 48 pi).  The mass that governs G is the plane's own -- its tension, an energy
      density -- carried by the bulk's coupling.
   R2 (computed; the record's bodies, p2_gravity's integrator on item 221's solids) Relative gravity: at our G a 1e22 kg
@@ -31,9 +31,9 @@ and density matter supplies.  "Relative gravity" is gravity against matter's own
      coupling at density rho is G (1 + rho / 2 sigma) (the quadratic term of Shiromizu-Maeda-Sasaki's equations, as
      in the brane Friedmann equation).  Over (G, the tension, the offset, matter's density) every minimal set of the
      bulk's, the plane's and matter's parameters fixing this effective coupling contains matter's density.  For ordinary
-     matter it is negligible: gold's rho c^2 / 2 sigma <= 5.3e-33 at the bottom of our tension's window.  For the README
+     matter it is negligible: gold's rho c^2 / 2 sigma <= 3.1e-33 at the bottom of our tension's window.  For the README
      at the corridor's throat it is not: E / (4/3 pi r0^3) = 9.1e97 J/m^3 at the example README, above 2 sigma over the
-     lower 75.1 % of our tension's window (in doublings) -- there the README's own mass-energy governs its gravity.  The
+     lower 75.0 % of our tension's window (in doublings) -- there the README's own mass-energy governs its gravity.  The
      term is the plane's: it applies to the README as energy on our plane, arriving, at the throat's scale; the corridor
      itself lies in the bulk (179).
   R5 (READ, deduced) The offset is mass too -- rho_Lambda = 5.84e-27 kg/m^3, the record's value -- and it gravitates as
@@ -249,10 +249,10 @@ def checks(o):
     pats = sorted(tuple(sorted(S)) for S in a["G_prim"])
     ok = pats == [("coupling", "curvature", "offset"), ("coupling", "tension"), ("curvature", "offset", "tension")]
     ok &= not any(CLASS[n] == "matter" for S in a["G_prim"] for n in S) and a["same_G"]
-    ok &= "%.2e" % float(a["sens"]) == "7.08e-63"
+    ok &= "%.2e" % float(a["sens"]) == "4.09e-63"
     ok &= all("offset" not in S for S in a["G_prim"] if "coupling" in S and "tension" in S)
     add("R1 no minimal set of bulk, plane and matter parameters fixing G contains matter; G the same in 1 and 2a; the "
-        "offset only with the curvature, d ln G / d ln delta_sigma = 7.08e-63 in ours, 0 through the coupling", ok)
+        "offset only with the curvature, d ln G / d ln delta_sigma = 4.09e-63 in ours, 0 through the coupling", ok)
     b = o["r2"]["rows"]
     ok = ["%.3f" % b[(el, l)]["g"] for el in ("Cu", "Ag", "Au") for l in ("min", "mirror")] == [
         "1.042", "1.084", "1.143", "1.246", "1.008", "1.022"]
@@ -267,9 +267,9 @@ def checks(o):
     c = o["r4"]
     ep = sorted(tuple(sorted(S)) for S in a["Geff_prim"])
     ok = bool(ep) and all("rho_m" in S for S in ep) and ("coupling", "rho_m", "tension") in ep
-    ok &= "%.1e" % c["rho_E"] == "9.1e+97" and "%.1f" % (100 * c["frac"]) == "75.1" and c["au"] < 6e-33
+    ok &= "%.1e" % c["rho_E"] == "9.1e+97" and "%.1f" % (100 * c["frac"]) == "75.0" and c["au"] < 6e-33
     add("R4 the effective coupling G (1 + rho/2 sigma): every primitive minimal set contains matter's density; gold's "
-        "term <= 5.3e-33; the README at the throat 9.1e97 J/m^3, above 2 sigma over 75.1 % of our tension's window", ok)
+        "term <= 3.1e-33; the README at the throat 9.1e97 J/m^3, above 2 sigma over 75.0 % of our tension's window", ok)
     d = o["r6"]
     ok = d["t_G"] == [] and d["t_E_all_matter"] and bool(d["run"]["verdicts"]) and not d["audit"]["keys"]
     add("R6 the cypher (run and audited, no key): 'matter fixes G with the bulk and the plane' held by none; every set "

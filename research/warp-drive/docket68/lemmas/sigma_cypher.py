@@ -7,9 +7,9 @@ The plane is ours (P1).  Its tension sigma sets k: clause (B) sigma = 6 k_L/kapp
 ell^2 = 3c^4/(4 pi G sigma) (b6p_scale.py B6''a0, SMS (19) READ); 139 (1) and 200 (1) then fix position 2's plane at
 -sigma/4 and its bulk at k_R = k_L/2.
 
-  W1 (computed) the window: sigma >= 1.48e53 J/m^3 (table-top, ell <= 13.964 um, B6P-SCALE) and sigma <= 2.75e112 J/m^3
+  W1 (computed) the window: sigma >= 2.57e53 J/m^3 (table-top, ell <= 10.607 um, B6P-SCALE) and sigma <= 2.75e112 J/m^3
      (ITEM197's positivity on P2 at the quarter tension, ell > 8.5415 m, for a 1-bit README): energy scales
-     sigma^(1/4) from 9.18e3 GeV to 6.03e18 GeV
+     sigma^(1/4) from 1.05e4 GeV to 6.03e18 GeV
   [Item 381 (ell_positivity Y1-Y5): the positivity floor ell > 8.5415 m1 = 2.0 l_P is item 197's, for position 2's
      plane held at a depth; under 275 the planes coincide everywhere, the floor has no premise and is withdrawn, and
      B5a holds at every ell.  Kept as written; the window's change is put to M.]
@@ -58,7 +58,7 @@ def _cy():
 def window():
     lP = math.sqrt(hbar * G / c**3)
     m1 = lP * math.sqrt(math.log(2) / math.pi) / 2
-    ell_max, ell_min = 13.964e-6, 8.5415 * m1
+    ell_max, ell_min = 10.607e-6, 8.5415 * m1
     if MUT.get("drop_positivity"):
         ell_min = lP / 100
     smin, smax = KAPPA / ell_max**2, KAPPA / ell_min**2
@@ -148,8 +148,8 @@ def checks(d):
     res = []
     add = lambda n, ok: res.append((n, bool(ok)))
     w = d["w"]
-    add("W1 window: sigma in [1.48e53, 2.75e112] J/m^3, scales 9.18e3 to 6.03e18 GeV",
-        1.47e53 < w["smin"] < 1.49e53 and 2.7e112 < w["smax"] < 2.8e112 and 9.1e3 < w["gev"][0] < 9.3e3 and 6.0e18 < w["gev"][1] < 6.1e18)
+    add("W1 window: sigma in [2.57e53, 2.75e112] J/m^3, scales 1.05e4 to 6.03e18 GeV",
+        2.56e53 < w["smin"] < 2.58e53 and 2.7e112 < w["smax"] < 2.8e112 and 1.04e4 < w["gev"][0] < 1.06e4 and 6.0e18 < w["gev"][1] < 6.1e18)
     add("W2 Higgs and TeV below the window, Planck above it; intermediate, GUT and reduced Planck inside",
         w["inside"] == {"Higgs 246 GeV": False, "TeV": False, "intermediate 1e11 GeV": True, "GUT 1e16 GeV": True,
                         "reduced Planck 2.435e18 GeV": True, "Planck 1.2209e19 GeV": False})

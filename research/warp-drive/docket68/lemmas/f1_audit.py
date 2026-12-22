@@ -101,7 +101,7 @@ COSMO = os.path.join(WD, "cosmo.py")
 
 RHO_NUC = 2.3e17              # kg/m^3, nuclear density (standard-not-READ; ITEM185 uses the same)
 RHO_NS = 2.0e18               # kg/m^3, several times nuclear (neutron-star cores; standard-not-READ) -- F1A-R11
-ELL_MAX = 13.964e-6           # m, ITEM185's refined upper edge (deduced from READ Adelberger et al. p.3; MK eq. 41)
+ELL_MAX = 10.607e-6           # m, the upper edge: READ Tan et al. 2020 Table I with MK eq. 41 (624; ITEM185's 13.964)
 EDGE_SIM2 = 27.07             # ell > 27.07 m(N), SIM2-FACING's lower edge (computed WITH eq. (17) on our plane: rests on
 #                               F1, which M1 grants; to be redone)
 EDGE_B4C = 4.0e5              # ell > 4.0e5 m(N), B4c's edge with the write's hold (ITEM179; to be redone)
@@ -684,7 +684,7 @@ def part_c(cfg):
                  "crossings": [cap_crossings(A0, lam=lam) for A0 in CROSS_A0],
                  "c_flat": (flat["L"] * flat["Ap_A"] + 2 * flat["L"] * flat["Rp_R"]) / 3 if flat else None}
     # C6 the window and H-OWN-MATTER-ONLY.  The window's lower edges rest on F1 (SIM2-FACING's 27.07m) or are to be
-    #    redone (B4c's 4.0e5m); the example-README figure uses only the upper edge 13.964 um.
+    #    redone (B4c's 4.0e5m); the example-README figure uses only the upper edge 10.607 um (13.964 um until 624).
     A0e = find_A0_for_x(2 / EDGE_SIM2, lam)
     ce = cap_cut(A0e, lam=lam)
     me = plane_matter(ce, sgn, cfg["swap_ab"])
@@ -1049,10 +1049,10 @@ def checks(d):
         and abs(small[0] - C["C4"]["c_flat"]) < 0.01 * C["C4"]["c_flat"] and abs(big - 1 / 6) < 1e-3)
     c6 = C["C6"]
     add("C6 computed (gates at the printed figures): at SIM2's edge rho = 8.02 sigma_RS (>= 8.0); B4c's edge 1.3e5; "
-        "sigma_RS = 7.17e18 x nuclear (ell <= 13.964 um); the example README needs 1.67e41 x nuclear; ours suffices "
+        "sigma_RS = 1.24e19 x nuclear (ell <= 10.607 um); the example README needs 2.2e41 x nuclear; ours suffices "
         "only for 2m >= 1.53e4 m, N >= 4.0e78 (4.6e77 at 2e18 kg/m^3) >> 1.088e29; without the upper edge ell >= 2.3e36 m",
-        8.0 <= c6["rho_edge"] < 8.05 and 1.30e5 < c6["rho_b4c"] < 1.35e5 and 7.1e18 < c6["sigma_over_nuc"] < 7.2e18
-        and 1.6e41 < c6["need_example_over_nuc"] < 1.7e41 and 1.52e4 < c6["L_star_m"] < 1.53e4
+        8.0 <= c6["rho_edge"] < 8.05 and 1.30e5 < c6["rho_b4c"] < 1.35e5 and 1.23e19 < c6["sigma_over_nuc"] < 1.25e19
+        and 2.1e41 < c6["need_example_over_nuc"] < 2.3e41 and 1.52e4 < c6["L_star_m"] < 1.53e4
         and 4.0e78 < c6["N_star"] < 4.1e78 and 4.6e77 < c6["N_star_ns"] < 4.7e77 and c6["N_star"] > 1e40 * SNAPSHOT_N
         and 2.3e36 < c6["ell_need_example_m"] < 2.4e36)
     add("C7 computed: b > a at every cap's cut, so two capped sides cannot cancel their anisotropy (J1's Pi_L = -Pi_R)",
@@ -1212,7 +1212,7 @@ def report(d):
     c6 = C["C6"]
     print("  C5 rho/sigma -> %.4f ell/(2m) small, -> (1/6)(ell/2m)^2 large (Bertotti-Robinson)" % C["C4"]["c_flat"])
     print("  C6 at 2m/ell = %.4f (SIM2's edge, itself resting on F1): rho = %.3f sigma_RS; at B4c's edge %.3g sigma_RS; "
-          "sigma_RS/nuclear = %.3g at ell = 13.964 um; needed at the example README %.3g x nuclear; nuclear density would "
+          "sigma_RS/nuclear = %.3g at ell = 10.607 um; needed at the example README %.3g x nuclear; nuclear density would "
           "do only for 2m >= %.3g m, N >= %.2g bits (%.2g at 2e18 kg/m^3); without the upper edge, ell >= %.2g m"
           % (c6["x_edge"], c6["rho_edge"], c6["rho_b4c"], c6["sigma_over_nuc"], c6["need_example_over_nuc"],
              c6["L_star_m"], c6["N_star"], c6["N_star_ns"], c6["ell_need_example_m"]))

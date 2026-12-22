@@ -18,9 +18,9 @@ the record of the two-way reading, its computations (the junction's law, the cro
      falling across a junction at Kruskal U sees the surface energy mu E~/(kappa U) (the delta(V) integral of S_ab u^a
      u^b, with u . xi = -E~ and xi = kappa U d/dU on the horizon) -- over the 2-sphere 4 pi r_h^3 E~ (mu_0/U - [lambda])
      by m1p2x_index Y1.  The start decays as e^(-tau) in clocks; what is left is fixed by the tension's jump: on
-     position 2's horizons with the hole's interiors at +sigma, -(10/pi)(r_h/ell) E~ E -- -2.6e-15 E~ E at the example
+     position 2's horizons with the hole's interiors at +sigma, -(10/pi)(r_h/ell) E~ E -- -3.1e-15 E~ E at the example
      README (sigma = 3 c^4/(4 pi G ell^2), p2_planck).  If the README's own E is laid on the junction (seen at E~ = 1
-     where it is laid), it pays for the fall for ln((pi/10)(ell/r_h)) = 33.6 clocks after; the hold is the write, at
+     where it is laid), it pays for the fall for ln((pi/10)(ell/r_h)) = 33.4 clocks after; the hold is the write, at
      least 66,980 clocks (write_small S3).  So
      the start, the README's or any, does not carry a falling junction through the hold: the coordinate repopulates
      no profile, and the all-four cell stays unreached and admitted.
@@ -44,7 +44,7 @@ the record of the two-way reading, its computations (the junction's law, the cro
      every formed cell; on F2's coordinate a formed hole with a negative interior has net per ray 0.  Added, it
      repopulates (0, 0, 0, 0) and (0, 0, 1, 1); the all-four cell stays as F2 left it.
   F4 (computed at flat order; deduced at warp order) Position 2's own bulk, ell_2 = 2 ell (m1x_cypher X0).  Near the
-     hole the bulk's curvature enters as r^2/ell^2 -- r_h^2/ell^2 = 6.4e-31 at the example -- so at flat order it
+     hole the bulk's curvature enters as r^2/ell^2 -- r_h^2/ell^2 = 9.3e-31 at the example -- so at flat order it
      changes no cell.  At warp order two bulks of different Lambda (-6/ell^2 and -6/ell_2^2) joined through one bridge
      meet across a bulk junction carrying stress, by the bulk's own Codazzi equation as X2 found for the plane --
      another stress, in the bulk, not on the plane; it moves none of the four properties.
@@ -213,9 +213,9 @@ def checks(o):
     E_t, mu, U, kap = sp.symbols("E_t mu U kappa", positive=True)
     rh, ell = sp.symbols("r_h ell", positive=True)
     ok = sp.simplify(a["sig"] - E_t * mu / (U * kap)) == 0 and sp.simplify(a["late"] + 10 * rh / (sp.pi * ell)) == 0
-    ok &= "%.2g" % a["late_ex"] == "-2.6e-15" and "%.1f" % a["covered"] == "33.6" and a["covered"] < a["hold"]
+    ok &= "%.2g" % a["late_ex"] == "-3.1e-15" and "%.1f" % a["covered"] == "33.4" and a["covered"] < a["hold"]
     ok &= not a["cy"]["reached"] and all(a["cy"]["admits"].values())
-    add("F1 seen energy mu E~/(kappa U); late -(10/pi)(r_h/ell) E~ E = -2.6e-15; the README covers 33.6 clocks of a "
+    add("F1 seen energy mu E~/(kappa U); late -(10/pi)(r_h/ell) E~ E = -3.1e-15; the README covers 33.4 clocks of a "
         "66,980-clock hold; the all-four cell unreached, admitted by every language", ok)
     b = o["f2"]
     ok = b["every_crosses"] and abs(b["sweeps"][2.2] - 1.3508546) < 1e-6 and abs(b["sweeps"][3] - 1.1130811) < 1e-6
@@ -226,8 +226,8 @@ def checks(o):
     add("F3 formed cells keep neither 139 (1) nor the leg; the cell stays unreached",
         all(x[0] == 0 and x[1] == 0 for x in c["formed"]) and not c["cy"]["reached"])
     d = o["f4"]
-    add("F4 the bulk's curvature at the hole is 6.4e-31 (flat order unchanged); the two bulks' Lambda differ by 9/2 "
-        "per ell^2", "%.2g" % d["curv"] == "6.4e-31" and d["jump"] == sp.Rational(-9, 2))
+    add("F4 the bulk's curvature at the hole is 9.3e-31 (flat order unchanged); the two bulks' Lambda differ by 9/2 "
+        "per ell^2", "%.2g" % d["curv"] == "9.3e-31" and d["jump"] == sp.Rational(-9, 2))
     return res
 
 

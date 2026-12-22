@@ -15,12 +15,12 @@ deduced where marked; not verified by a separate session; not seated); 2026-10-1
      metric (H4's first half); the example (H6) and the kink at order r_h/ell (H7).
   K2 (computed, exact) [Item 304 (9): deduced; c_junction J1 computed.] The faces, not the bridge.  Our black-hole face is U = 0 from the opening, V >= V_open > 0
      (270 (c): the faces begin at the opening); position 2's white-hole face is U = 0 from V_s < 0 to its closing,
-     V_close = V_s e^(-Delta tau_2) with Delta tau_2 <= 33.6 clocks at the small-end example (c_junction J1; ln(1 +
-     (pi/10)(ell/r_h)), finite at every r_h, which is all K2 needs), so V_close = V_s e^(-33.6) < 0.
+     V_close = V_s e^(-Delta tau_2) with Delta tau_2 <= 33.4 clocks at the small-end example (c_junction J1; ln(1 +
+     (pi/10)(ell/r_h)), finite at every r_h, which is all K2 needs), so V_close = V_s e^(-33.4) < 0.
      V = 0 -- the bifurcation sphere U = V = 0 and the reverse passage -- lies on neither face.  Our plane, the
      equator, is untouched by the chart, so it runs on our side up to our face and, the same surface, on position 2's
      side from its face: not "through the bifurcation sphere".
-     [Item 304 (2): the 33.6 clocks are at the small-end example, C2's R1 (255, 258): r_h = 1.120e-20 m, E = 1.281e9 J;
+     [Item 304 (2): the 33.4 clocks are at the small-end example, C2's R1 (255, 258): r_h = 1.120e-20 m, E = 1.281e9 J;
      at H6's r_h (4.854e-17 m, the large end's 4D-count energy placed in a 5D hole) J1's form gives 25.2.  K2 needs only
      finiteness; its check pins the example's figure.]
   K3 (computed; j_readings J1, i_oneway I2) The README's route.  Our exterior reaches position 2's exterior only
@@ -396,8 +396,8 @@ def checks(o):
     add("K1 C1's outside-the-hole figures hold (localized_hole H1, H2, H3, H6; the horizon's chart: kappa = 1/r_h, F "
         "finite and positive, the pullback)", all(k["checks"].values()) and k["kappa_ok"] and k["F_pos"] and k["pullback"])
     f = o["f"]
-    add("K2 our face begins at V_open > 0 and position 2's closes at V_s e^(-33.6) < 0: V = 0 is on neither face",
-        f["ours"] and f["theirs"] and "%.1f" % f["t_full"] == "33.6")
+    add("K2 our face begins at V_open > 0 and position 2's closes at V_s e^(-33.4) < 0: V = 0 is on neither face",
+        f["ours"] and f["theirs"] and "%.1f" % f["t_full"] == "33.4")
     rt = o["rt"]
     add("K3 no chart joins the exteriors; the README's route runs through the bounce, and only through our future "
         "interior (the cut, item 304); nothing returns from position 2's exterior; each part crosses in at most a clock",

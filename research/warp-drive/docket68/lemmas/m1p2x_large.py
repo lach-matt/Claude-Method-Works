@@ -21,7 +21,7 @@ READ where marked; deduced where marked; not verified by a separate session; not
      quarter, at most ln(1 + (ell/r0)^2/15) = 6.7e-4 e-folds at r0 = 10 ell -- at most 1.0007.  A blackbody bath of
      position 2 at 1e10 K onto the face's sphere over the open period, blueshifted by e, delivers 8.1e-57 J at the
      example README, 72 orders below Barcelo's 0.28 E (E = 2.41e16 J) (computed) -- the small end's (a) closed the
-     same way with e^33.6.
+     same way with e^33.4.
   Y4 (computed; imported) (d) Our face stands the large hole's life, at least 3.3e10 times the write's floor at the
      example README (close_large L3, write_large X1), on reading (i), the hole standing through the write (264 (1)).
      Reading (ii), the README's compact arrival, is the large end's ARRIVAL, which rests on SOURCE.
@@ -107,7 +107,7 @@ def y2():
 def y3():
     cl = _load("close_large.py", "mx_cl")
     l4 = cl.l4()
-    blue_own = math.e ** (1 if not MUT.get("open_long") else 33.6)    # the mutant: the small end's 33.6 e-folds
+    blue_own = math.e ** (1 if not MUT.get("open_long") else 33.4)    # the mutant: the small end's 33.4 e-folds
     blue_q = math.exp(l4["at10"]["own"])
     r0 = math.sqrt(N_EX * math.log(2) / math.pi) * L_P
     E = 459404002.42356985 * math.sqrt(N_EX)
@@ -187,7 +187,7 @@ def checks(o):
 
 
 MUTANTS = {"no_glue": "the large hole's Kruskal form read without the bounce's isometry (Y1)",
-           "open_long": "the small end's 33.6 e-folds carried to position 2's face at the large end (Y3)"}
+           "open_long": "the small end's 33.4 e-folds carried to position 2's face at the large end (Y3)"}
 
 
 def selftest():

@@ -16,7 +16,7 @@ marked), deduced, READ, M's.
      plane, no rest mass (settle_arrival A2, A7; source_spec U2).
      - One bit of it is k T_H ln2 exactly.  From E5 = 3 pi hbar c r_h^2/(8 l5^3) and N = 2 pi^2 r_h^3/(4 l5^3 ln2),
        dE5/dN = hbar c ln2/(2 pi r_h) = k T_H ln2: the first law with S = N k ln2.
-     - For the real copper piece (reader A2): N = 1.28e21, r_h = 8.7e-19 m, E5 = 7.7e12 J, one bit 4.0e-9 J.  That is
+     - For the real copper piece (reader A2): N = 1.28e21, r_h = 7.9e-19 m, E5 = 8.5e12 J, one bit 4.4e-9 J.  That is
        (2/3) E5/N, reader B1's slope.
   A2 (computed, exact; READ) Its carrier is the bulk's own gravity, and the shell is round only on average.
      - For a round metric -e^(2a) dt^2 + e^(2b) dr^2 + r^2 dOmega_3^2, G^t_r is proportional to d_t b.  So the vacuum
@@ -56,7 +56,7 @@ marked), deduced, READ, M's.
      - A massless shell's arrival amplitude is the Fourier transform of its energy amplitude.  With the energy
        confined to a band of width k T_H ln2, the least arrival spread is the first Dirichlet eigenvalue:
        sigma_t >= pi hbar/(k T_H ln2).
-     - At the small end that is 2 pi^2 r_h/(c ln2) = 28.5 face clocks (8.3e-26 s for the copper piece), 4.3e-4 of
+     - At the small end that is 2 pi^2 r_h/(c ln2) = 28.5 face clocks (7.5e-26 s for the copper piece), 4.3e-4 of
        the write's floor of 66,980 clocks.  At the large end it is 8 pi^2/ln2 = 113.9 clocks of GM/c^3.
      - The record's compact arrival (arrival_small: 4.79 clocks, onset order 4, sigma 0.80 clocks) is too sharp: its
        energy is uncertain by at least 5.7 bits.
@@ -68,8 +68,8 @@ marked), deduced, READ, M's.
      packets).  Three reflections already cancel the angular momentum; a point reflection alone cancels the momentum
      but not the angular momentum.
   C4 (computed) High frequency, and all of it captured.  Wavelengths well below r_h (source_spec U3's window).  At
-     r_h/10 the copper piece's shell is 3.4e18 quanta of 14 TeV each, fewer quanta than the README has bits: it carries
-     energy, not the README.  Its power is E5/sigma_t = 9.3e37 W.  At the large end the power is c^5/(113.9 G), 1/114
+     r_h/10 the copper piece's shell is 3.4e18 quanta of 16 TeV each, fewer quanta than the README has bits: it carries
+     energy, not the README.  Its power is E5/sigma_t = 1.1e38 W.  At the large end the power is c^5/(113.9 G), 1/114
      of the Planck luminosity.
   D. HOW THE FUNCTION IS EXECUTED
   D1 The read completes and encodes N (reader).  Our plane's fields send N's 141 bits into the bulk to the emitter
@@ -279,10 +279,10 @@ def compute():
 def checks(o):
     d, s, f = o["df"], o["st"], o["fn"]
     return [("P0: M's 496, 486, 130 and 162 verbatim in the rulings", o["words"]),
-            ("A1: one bit of E5 is k T_H ln2 exactly (the first law); the copper piece N 1.28e21, r_h 8.7e-19 m, "
-             "E5 7.7e12 J, one bit 4.0e-9 J = (2/3) E5/N",
-             d["first_law"] and "%.3g" % d["N"] == "1.28e+21" and "%.2g" % d["rh"] == "8.7e-19"
-             and "%.2g" % d["E5"] == "7.7e+12" and "%.2g" % d["bit_r"] == "4e-09"
+            ("A1: one bit of E5 is k T_H ln2 exactly (the first law); the copper piece N 1.28e21, r_h 7.9e-19 m, "
+             "E5 8.5e12 J, one bit 4.4e-9 J = (2/3) E5/N",
+             d["first_law"] and "%.3g" % d["N"] == "1.28e+21" and "%.2g" % d["rh"] == "7.9e-19"
+             and "%.2g" % d["E5"] == "8.5e+12" and "%.2g" % d["bit_r"] == "4.4e-09"
              and abs(d["bit_r"] / d["slope"] - 1) < 1e-6),
             ("A2: G^t_r of the round five-dimensional metric is proportional to d_t b: no round gravitational wave "
              "(Birkhoff); Bizon-Chmaj-Schmidt's squashed sphere has no mirror (least defect > 1 at e^(2B) = 1.5; round "
@@ -293,17 +293,17 @@ def checks(o):
             ("B2: from a coordinate sphere about the face's centre every inward null line arrives at one coordinate "
              "time (spread 0 over 1e4 directions)", s["spread"] < 1e-9),
             ("C1-C2: the energy within half a bit (2.6e-22 of E5) costs sigma_t >= pi hbar/(k T_H ln2), the first "
-             "Dirichlet eigenvalue (exact; least, 1e-4): 28.5 face clocks (8.3e-26 s), 4.3e-4 of the write's 66,980; "
+             "Dirichlet eigenvalue (exact; least, 1e-4): 28.5 face clocks (7.5e-26 s), 4.3e-4 of the write's 66,980; "
              "113.9 GM/c^3 at the large end; the compact arrival (sigma 0.80 clocks) leaves 5.7 bits",
              f["edge"] and f["dirichlet"] and f["least_ok"] and f["wider"] and "%.2g" % f["half"] == "2.6e-22"
-             and "%.3g" % f["sig_small"] == "28.5" and "%.2g" % f["sig_s"] == "8.3e-26" and round(f["floor"]) == 66980
+             and "%.3g" % f["sig_small"] == "28.5" and "%.2g" % f["sig_s"] == "7.5e-26" and round(f["floor"]) == 66980
              and "%.2g" % f["frac"] == "0.00043" and "%.4g" % f["sig_large"] == "113.9"
              and "%.2g" % f["sig_c"] == "0.8" and "%.2g" % f["bits_c"] == "5.7"),
             ("C3: symmetric under the four coordinate reflections (the plane's mirror one): total momentum and angular "
              "momentum zero over 1,024 packets", f["n_pk"] == 1024 and f["Ptot"] < 1e-12 and f["Ltot"] < 1e-12),
-            ("C4: at r_h/10 the shell is 3.4e18 quanta of 14 TeV (fewer than N), power 9.3e37 W; the large end at "
-             "1/114 of c^5/G", "%.2g" % f["n_q"] == "3.4e+18" and round(f["e_q_TeV"]) == 14 and f["n_q"] < d["N"]
-             and "%.2g" % f["power"] == "9.3e+37" and round(1 / f["planck_frac"]) == 114)]
+            ("C4: at r_h/10 the shell is 3.4e18 quanta of 16 TeV (fewer than N), power 1.1e38 W; the large end at "
+             "1/114 of c^5/G", "%.2g" % f["n_q"] == "3.4e+18" and round(f["e_q_TeV"]) == 16 and f["n_q"] < d["N"]
+             and "%.2g" % f["power"] == "1.1e+38" and round(1 / f["planck_frac"]) == 114)]
 
 
 def report(o=None):

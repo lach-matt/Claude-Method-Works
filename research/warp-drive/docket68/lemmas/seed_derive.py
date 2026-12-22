@@ -21,20 +21,20 @@ theorem), estimate, M's.
   D3 (computed) The derived seed.  Half a bit is (ln 2/(4 pi)) (l5/r_hf) E_P5 at the small end (the 5D first law,
      emitter_process C1) and (ln 2/(8 pi)) (l5/r0) E_P5 at the large end (the record's four-dimensional relation
      there, emitter_process C2: k T_H = hbar c^3/(8 pi G M), M = r0 c^2/(2 G); it equals E/(4 N) of earth_cap's own
-     figures).  At lam_P: copper 102 l5^2 (r_h0 10.1 l5), the example README 61 l5^2, r0 = 20 ell 808 l5^2
-     (28.4 l5), the Earth cap 917 l5^2 (30.3 l5); at 2 pi l5: 116, 69, 906, 1028.  At 10 l5 (522-525, a value in the
-     window, now superseded as the wavelength): 324, 199, 2368, 2682.
+     figures).  At lam_P: copper 102 l5^2 (r_h0 10.1 l5), the example README 61 l5^2, r0 = 20 ell 802 l5^2
+     (28.3 l5), the Earth cap 921 l5^2 (30.3 l5); at 2 pi l5: 116, 69, 899, 1031.  At 10 l5 (522-525, a value in the
+     window, now superseded as the wavelength): 324, 199, 2354, 2690.
   D4 (computed; deduced) The law.  x0* = 0.577 ln(r_hf/l5) + 1.75 at lam_P over the four anchors (residual 0.04):
      the slope is 1/ln((1 + sqrt 2)^2) = 0.567 to 2 %, because at large x the escape is set by the modes at their
      barrier tops, l near 2x, whose share of the record's power falls as (1 + sqrt 2)^(-2k) -- the poles of h(x) =
-     sqrt(2/(1 + x^2)) at x = +-i (seed_types T3).  So the derived seed grows as (ln r_hf)^2: 102 to 917 l5^2 from a
+     sqrt(2/(1 + x^2)) at x = +-i (seed_types T3).  So the derived seed grows as (ln r_hf)^2: 102 to 921 l5^2 from a
      copper piece to the Earth cap, sixteen orders of magnitude in N.
-  D5 (computed) The large end.  The derived seed is 28-30 l5 against ell = 9.07e19 l5: (r_h0/ell)^2 = 1e-37, so the
+  D5 (computed) The large end.  The derived seed is 28-30 l5 against ell = 7.55e19 l5: (r_h0/ell)^2 = 1.4e-37, so the
      seed phase is five-dimensional Tangherlini and the warp enters at that order; its shell (sigma_t = 113.9 GM/c^3,
      emitter_process C2; the same sin^8 profile, D = 9.444 sigma_t) reaches the seed phase at s = 3e-5 of its length.
   D6 (computed; estimate) The proof's second part at the derived point.  The strain at the horizon and the growth per
      crossing where escape is decided (r_h0 to 2 r_h0): copper 1.3e-4 and 3.8e-6; the example 8.5e-4 and 9.0e-5;
-     r0 = 20 ell 9.3e-11 and 1.4e-17; the Earth cap 1.9e-11 and 7.0e-19.  The second order at 2w (seed_types T7,
+     r0 = 20 ell 1.0e-10 and 1.6e-17; the Earth cap 1.8e-11 and 6.3e-19.  The second order at 2w (seed_types T7,
      slope 3 from x = 3) lets out at most 1.2e-15 half bits (copper), 2.4e-13 (the example) and below 1e-35 at the
      large end.
   D7 (deduced) What is proved.  At (lam_P, mu0*) the shell delivers E5(N) within half a bit: to first order exactly,
@@ -218,26 +218,27 @@ def checks(o):
         abs(r["copper"][P]["mu0"] - 102.4) < 1 and abs(r["copper"][P]["rh"] - 10.12) < 0.05
         and abs(r["example"][P]["mu0"] - 60.9) < 1 and abs(r["copper"][2*np.pi]["mu0"] - 115.9) < 1
         and abs(r["example"][2*np.pi]["mu0"] - 68.9) < 1)
-    ch["D3 large end at lam_P: 20 ell 808 l5^2 (28.4), the Earth cap 917 l5^2 (30.3); at 2 pi: 906, 1028"] = (
-        abs(r["r0 = 20 ell"][P]["mu0"] - 808.5) < 2 and abs(r["r0 = 20 ell"][P]["rh"] - 28.43) < 0.05
-        and abs(r["Earth cap"][P]["mu0"] - 917.1) < 2 and abs(r["Earth cap"][P]["rh"] - 30.28) < 0.05
-        and abs(r["r0 = 20 ell"][2*np.pi]["mu0"] - 906.0) < 2 and abs(r["Earth cap"][2*np.pi]["mu0"] - 1027.8) < 2)
-    ch["D3 at 10 l5 (superseded as the wavelength): 324, 199 (522-525), 2368, 2682"] = (
+    ch["D3 large end at lam_P: 20 ell 802 l5^2 (28.3), the Earth cap 921 l5^2 (30.3); at 2 pi: 899, 1031"] = (
+        abs(r["r0 = 20 ell"][P]["mu0"] - 801.7) < 2 and abs(r["r0 = 20 ell"][P]["rh"] - 28.32) < 0.05
+        and abs(r["Earth cap"][P]["mu0"] - 920.6) < 2 and abs(r["Earth cap"][P]["rh"] - 30.34) < 0.05
+        and abs(r["r0 = 20 ell"][2*np.pi]["mu0"] - 898.8) < 2 and abs(r["Earth cap"][2*np.pi]["mu0"] - 1031.4) < 2)
+    ch["D3 at 10 l5 (superseded as the wavelength): 324, 199 (522-525), 2354, 2690"] = (
         abs(r["copper"][10.0]["mu0"] - 323.7) < 1 and abs(r["example"][10.0]["mu0"] - 198.8) < 1
-        and abs(r["r0 = 20 ell"][10.0]["mu0"] - 2368) < 3 and abs(r["Earth cap"][10.0]["mu0"] - 2682) < 3)
+        and abs(r["r0 = 20 ell"][10.0]["mu0"] - 2354) < 3 and abs(r["Earth cap"][10.0]["mu0"] - 2689.5) < 3)
     lw = o["law"]
     ch["D4 x0* = 0.577 ln(r_hf/l5) + 1.75, residual < 0.05; the slope is 1/ln((1+sqrt2)^2) = 0.567 to 2 %"] = (
-        abs(lw["slope"] - 0.5772) < 0.003 and abs(lw["icpt"] - 1.753) < 0.02 and lw["resid"] < 0.05
+        abs(lw["slope"] - 0.5771) < 0.003 and abs(lw["icpt"] - 1.754) < 0.02 and lw["resid"] < 0.05
         and abs(lw["slope"]/lw["q"] - 1) < 0.02)
     lg = o["large"]
-    ch["D5 large end: (r_h0/ell)^2 = 1e-37; the 4D half bit equals E/(4N) of earth_cap's figures to 1e-3"] = (
+    ch["D5 large end: (r_h0/ell)^2 = 1.4e-37; the 4D half bit equals E/(4N) of earth_cap's figures to 1e-3"] = (
         1e-38 < lg["ratio2"] < 1e-36 and abs(lg["first_law"] - 1) < 1e-3)
     w = o["win"]
-    ch["D6 strain/growth where escape is decided: 1.3e-4/3.8e-6 (copper), 8.5e-4/9e-5, 9.3e-11/1.4e-17, 2e-11/7e-19"] = (
+    ch["D6 strain/growth where escape is decided: 1.3e-4/3.8e-6 (copper), 8.5e-4/9e-5, 1.0e-10/1.6e-17, "
+       "1.8e-11/6.3e-19"] = (
         abs(w["copper"]["hH"]/1.34e-4 - 1) < 0.02 and abs(w["copper"]["eps"]/3.76e-6 - 1) < 0.02
         and abs(w["example"]["hH"]/8.50e-4 - 1) < 0.02 and abs(w["example"]["eps"]/8.97e-5 - 1) < 0.02
-        and abs(w["r0 = 20 ell"]["hH"]/9.31e-11 - 1) < 0.02 and abs(w["r0 = 20 ell"]["eps"]/1.43e-17 - 1) < 0.02
-        and abs(w["Earth cap"]["hH"]/1.93e-11 - 1) < 0.02 and abs(w["Earth cap"]["eps"]/6.95e-19 - 1) < 0.02)
+        and abs(w["r0 = 20 ell"]["hH"]/1.00e-10 - 1) < 0.02 and abs(w["r0 = 20 ell"]["eps"]/1.64e-17 - 1) < 0.02
+        and abs(w["Earth cap"]["hH"]/1.83e-11 - 1) < 0.02 and abs(w["Earth cap"]["eps"]/6.28e-19 - 1) < 0.02)
     so = o["so"]
     ch["D6 the second order at the derived point: 1.2e-15 half bits (copper), 2.4e-13 (example), < 1e-35 (large)"] = (
         abs(so["copper"]["ratio"]/1.17e-15 - 1) < 0.05 and abs(so["example"]["ratio"]/2.36e-13 - 1) < 0.05

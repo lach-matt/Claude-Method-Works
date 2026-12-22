@@ -11,7 +11,7 @@ sympy, exact where marked; deduced where marked; not verified by a separate sess
      sigma > 0 and our matter's rho_1 >= 0, rho_1 + p_1 >= 0 -- positive on every ray, whatever position 2 carries.
   B2 (computed, exact; e_positive E7, item 284) Position 2's sheet carries tau of ours, received (j_readings J2), and
      its own stress, -sigma/4 plus its matter.  Where the README lands its own total is positive (E7: above sigma/4
-     within 2.0e-15 m), so the share on rays crossing it there is positive for every tau in [0, 1]: tau sigma >= 0 only
+     within 1.7e-15 m), so the share on rays crossing it there is positive for every tau in [0, 1]: tau sigma >= 0 only
      adds.  Positivity is owed there (284).
      [Item 301: tau = 3/4, tau_share.py T2; the share at that value is positive (T5).]
      [Item 282 (c), under 316 (b5a_residue.py A1, A2): with matter on position 2's plane the junction fixes its side
@@ -28,7 +28,7 @@ sympy, exact where marked; deduced where marked; not verified by a separate sess
      and c4_oneway P4's; shares() enters the formula and does not derive it, and the verifier re-derived it (positive in
      any fluid frame, since (u . k)^2 >= k_y^2). (Q6) Since item 336 (M-ENERGY-STAYS) the energy at position 2's face is
      position 2's own, the one value read from two sides, so "the README carries position 2's plane past sigma/4" is
-     stale wording; E7's figure stands, 2.0e-15 m, and is 1.93e-15 or 2.18e-15 m under the 2 : 1 bulk's G5 readings
+     stale wording; E7's figure stands, 1.7e-15 m, and is 1.66e-15 or 1.87e-15 m under the 2 : 1 bulk's G5 readings
      (c8_level V1). (Q9) B3's "direction-neutral (the auditing agent's note)": the phrase is in neither item 281 nor
      b5_positive's item-281 note -- it is the board's own (c4_oneway P4). And "What this does not show: position 2's
      sheet away from the landing" is superseded by b5a_residue A2, positive on every ray of the plane. b5a_residue
@@ -104,8 +104,8 @@ def checks(o):
     add("B0 M's item-282 words verbatim in the rulings file", M282 in rul)
     add("B1 our sheet's share is free of position 2's stress and positive on every ray (chi = 0, j_readings J2)",
         o["sh"]["ours_free"] and o["sh"]["ours_pos"] and o["J2"])
-    add("B2 position 2's share where the README lands is positive for every tau (E7: within 2.0e-15 m)",
-        o["sh"]["theirs_pos"] and "%.2g" % o["R"] == "2e-15")
+    add("B2 position 2's share where the README lands is positive for every tau (E7: within 1.7e-15 m)",
+        o["sh"]["theirs_pos"] and "%.2g" % o["R"] == "1.7e-15")
     return res
 
 

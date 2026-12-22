@@ -26,8 +26,8 @@ i_oneway.py.]
      fixed by the rule.  Under 158 (2), "exactly as long as the write needs", the board's reading is H-BOUNCE-AFTER-WRITE:
      the bounce comes when the write is done; at p = 1 both scale as N^(1/3), so the reading is consistent in scaling,
      its coefficient unproved.
-  D4 (computed) In seconds at ell = 13.964 um: the write's floor 2.50e-24 s, the bounce 2.72e-24 to 7.33e-22 s (times
-     the coefficient), the life 3.20e-14 s, position 2's white hole at most 33.6 clocks = 1.26e-27 s (c_junction J1).
+  D4 (computed) In seconds at ell = 10.607 um: the write's floor 2.28e-24 s, the bounce 2.48e-24 to 6.69e-22 s (times
+     the coefficient), the life 2.92e-14 s, position 2's white hole at most 33.4 clocks = 1.14e-27 s (c_junction J1).
 
 What this does not show.
   - The bounce's order-one coefficient (D3) -- the 5D quantum-gravity computation Haggard and Rovelli leave open.
@@ -73,7 +73,7 @@ def compute():
     clock = rl * l5 / PG.C
     return dict(life=life, floor=floor, p1=p1, p32=p32, sooner=(life / p1, life / p32),
                 radiated=(p1 / (2 * life), p32 / (2 * life)), coeff_needed=floor / rl, over_floor=p32 / floor,
-                sec=dict(floor=floor * clock, p1=p1 * clock, p32=p32 * clock, life=l5c["life"], white=33.6 * clock))
+                sec=dict(floor=floor * clock, p1=p1 * clock, p32=p32 * clock, life=l5c["life"], white=33.42 * clock))
 
 
 def report(o):
@@ -100,9 +100,9 @@ def checks(o):
     add("D3 the write's floor is 0.921 (r_h/l5); the p = 3/2 bounce exceeds it 293-fold; at p = 1 a coefficient >= 0.921 "
         "is needed", ok)
     s = o["sec"]
-    ok = "%.3g" % s["floor"] == "2.5e-24" and "%.3g" % s["p1"] == "2.72e-24" and "%.3g" % s["p32"] == "7.33e-22"
-    ok &= "%.3g" % s["life"] == "3.2e-14" and "%.3g" % s["white"] == "1.26e-27"
-    add("D4 in seconds: floor 2.50e-24, bounce 2.72e-24 to 7.33e-22, life 3.20e-14, white hole <= 1.26e-27", ok)
+    ok = "%.3g" % s["floor"] == "2.28e-24" and "%.3g" % s["p1"] == "2.48e-24" and "%.3g" % s["p32"] == "6.69e-22"
+    ok &= "%.3g" % s["life"] == "2.92e-14" and "%.3g" % s["white"] == "1.14e-27"
+    add("D4 in seconds: floor 2.28e-24, bounce 2.48e-24 to 6.69e-22, life 2.92e-14, white hole <= 1.14e-27", ok)
     return res
 
 

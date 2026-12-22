@@ -57,6 +57,9 @@ verified by a separate session); 2026-12-22.
      "two"'s 13.50 um and the odd scalar's 14.86 um lie above.  Combined by inverse variance, if each bound is its
      1 sigma about zero (an assumption, since none prints its central value), the three give 9.71 um.  No figure
      here enters the statement or the cypher program without M's decision: the window's top is the statement's.
+     [Item 624: M approved restating the top at HUST's 10.607 um (M-TOP-HUST); the statement, the record's lemmas and
+     both cypher bindings now use it, and 13.964 um is kept on record as superseded.  This lemma's ELL_TOP stays
+     Adelberger's 13.964 um, because K0-K5 are the analysis of that top.]
 
 Imports ell_cocycle.py (and through it ell_de.py and p2_gravity.py) by path.
 python3 t3_powerlaw_top.py [--selftest | --mutants]

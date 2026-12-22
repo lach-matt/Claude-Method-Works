@@ -25,16 +25,16 @@ Worked in the conversation; not verified; not seated.
      is N binary units each a fixed multiple of the face's own Landauer cost: 432 (1)'s "information is energy" holds
      at the face with the standard relations (Smarr, Landauer; standard, not READ here).
   E3 (computed; a finding, recorded beside SOURCE-REQUIRED, not repaired) Ordinary READMEs are at the small end.  The
-     large end begins at N_L = pi^2 ell^2/(2 l_P^2 ln2) = 5.31e60 bits (far_large L1), above every reading of any
+     large end begins at N_L = pi^2 ell^2/(2 l_P^2 ln2) = 3.07e60 bits (far_large L1), above every reading of any
      laboratory object; the record's copper table (SOURCE-REQUIRED, item 399) priced its readings with the large end's
      459,404,002.42 J per sqrt(bit).  At the small end, E5(N) = 3 pi hbar c r_h^2/(8 l5^3), r_h = l5 (2 N ln2/pi^2)^(1/3)
-     (ledger.e_small), the four readings of 1 cm^3 of copper cost 6.5e6 J (envelope voxels), 1.0e15 J (atomic grid),
-     1.2e14 J (isotope labels) and 2.9 J (perfect crystal), not 4.6e14, 6.5e20, 1.3e20 and 8.0e9 J.
+     (ledger.e_small), the four readings of 1 cm^3 of copper cost 7.2e6 J (envelope voxels), 1.1e15 J (atomic grid),
+     1.3e14 J (isotope labels) and 3.2 J (perfect crystal), not 4.6e14, 6.5e20, 1.3e20 and 8.0e9 J.
   E4 (computed) The object's own energy against the README's.  E5 grows as N^(2/3), so an object of mass m carries
      E5(N) in its own rest energy exactly when N <= N*(m) = (m c^2/E5(1))^(3/2), which grows as m^(3/2).  For 1 cm^3 of
-     copper (m c^2 = 8.05e14 J) N* = 1.37e24 bits: the isotope reading (7.57e22, 14.5 % of m c^2) and the crystal's
+     copper (m c^2 = 8.05e14 J) N* = 1.19e24 bits: the isotope reading (7.57e22, 15.9 % of m c^2) and the crystal's
      labels lie under it, the 1 A atomic grid (2e24) over it.  A per-atom reading grows as m, so it lies under N* for
-     every piece heavier than (N/N*)^2 m: 27.5 mg of copper for the isotope reading, 19.2 g for the atomic grid.
+     every piece heavier than (N/N*)^2 m: 36.2 mg of copper for the isotope reading, 25.2 g for the atomic grid.
   E5 (computed on READ bounds) The least write time, by the size.  Margolus and Levitin (quant-ph/9710043, READ): an
      orthogonal state takes "tau >= h/(4E)" (eq. 4).  Each bit flipped on its own share (E2): tau = pi hbar/(2 E/N) =
      (pi^2/ln2) r0/c = 14.24 r0/c = 28.48 m/c clocks on the 4D plane, (2 pi^2/(3 ln2)) r_h/c = 9.49 r_h/c on the 5D
@@ -51,7 +51,7 @@ Worked in the conversation; not verified; not seated.
      (399; the read before the write).  So what crosses into the face by the opening is the read's output.  (a) Its
      source: the object's own rest energy when N <= N*(m) (the destroying read, 136 (4)); the device's input making up
      at least E(N) - m c^2 when N > N* (130 (2)).  (b) Its timing: the object's energy cannot reach the face faster than
-     light crosses the object -- 3.3e-11 s for 1 cm, 2.9e15 face clocks at the isotope reading -- so the read is long in
+     light crosses the object -- 3.3e-11 s for 1 cm, 3.2e15 face clocks at the isotope reading -- so the read is long in
      face clocks and the opening is the end of its delivery.  On a slice (Misner-Sharp, T0) the face first appears at
      full size when the fill keeps 2m(r) < r inside until the last increment -- a uniform fill does, a centre-heavy fill
      closes a smaller face first, which 162 refuses.  Whether the delivery crosses as one whole at the opening (the
@@ -60,9 +60,9 @@ Worked in the conversation; not verified; not seated.
 [Item 438, beside E1, E3, E4 and E6, not repairing them.  E1's labels are M's (fork (a): "confirm",
 M-GEOMETRY-AS-LABELS).  The isotope is not in the README (fork (b): "no", M-ISOTOPE-OUT): "The README only contains the
 last state of the object at position 1, not all of its states possible states, however, potential to be other states is
-carried as part of the README" (M-LAST-STATE, M-POTENTIAL-IN).  So E3 and E4's isotope reading (7.57e22 bits, 1.2e14 J)
+carried as part of the README" (M-LAST-STATE, M-POTENTIAL-IN).  So E3 and E4's isotope reading (7.57e22 bits, 1.3e14 J)
 is not the copper's README; its README is the labels of its last state -- the crystal's element, lattice and shape,
-about 300 bits for a perfect crystal (2.9 J at the small end), more with a real piece's defects, far under N*.  E6's
+about 300 bits for a perfect crystal (3.2 J at the small end), more with a real piece's defects, far under N*.  E6's
 fork is answered by the math (b4d_large K12): what crosses is energy alone on the light cone (386), so the delivery is
 null, and a null inflow keeps 162 only as a step -- the README crosses into the face all at once at the opening.]
 
@@ -82,7 +82,7 @@ HBAR, G, C = 1.0545718176461565e-34, 6.6743e-11, 299792458.0      # as sync_face
 LN2 = math.log(2)
 LP = math.sqrt(HBAR * G / C ** 3)
 MP = math.sqrt(HBAR * C / G)
-ELL = 13.964e-6                                                   # ell at its table-top ceiling (p2_gravity.ELL_MAX)
+ELL = 10.607e-6                                                   # ell at the table-top ceiling (624)
 EXAMPLE_N = 2742570311524972
 E_LARGE_PER_SQRT_BIT = 459404002.42356985                         # exactE.py (warptheorem T1)
 # CODATA 2018 (standard, not READ here)
@@ -253,16 +253,16 @@ def selftest(quiet=False):
     ok.append(g2); say("E2 E(N)/N = 2 kT ln2 (4D) and (3/2) kT ln2 (5D) exactly; E/sqrt(N) = exactE's: %s" % g2)
     cu = copper()
     pr = [price(N) for _, N in cu["readings"]]
-    g3 = (abs(n_large_start() / 5.31e60 - 1) < 2e-3 and abs(cu["atoms"] - 8.491e22) < 1e19 and abs(cu["h"] - 0.8914)
+    g3 = (abs(n_large_start() / 3.07e60 - 1) < 2e-3 and abs(cu["atoms"] - 8.491e22) < 1e19 and abs(cu["h"] - 0.8914)
           < 1e-4 and all(N < n_large_start() for _, N in cu["readings"])
-          and [round(math.log10(p), 1) for p in pr] == [6.8, 15.0, 14.1, 0.5])
-    ok.append(g3); say("E3 N_L = 5.31e60; copper's four readings at the small end: %s J: %s"
+          and [round(math.log10(p), 1) for p in pr] == [6.9, 15.1, 14.1, 0.5])
+    ok.append(g3); say("E3 N_L = 3.07e60; copper's four readings at the small end: %s J: %s"
                        % (", ".join("%.2g" % p for p in pr), g3))
     ns = n_star(CU_M)
     iso = cu["readings"][2][1]
-    g4 = (abs(ns / 1.366e24 - 1) < 2e-3 and abs(price(ns) / (CU_M * C ** 2) - 1) < 1e-9 and iso < ns < 2e24
-          and abs((iso / ns) ** 2 * CU_M * 1e6 - 27.5) < 0.1 and abs((2e24 / ns) ** 2 * CU_M * 1e3 - 19.2) < 0.1)
-    ok.append(g4); say("E4 N*(1 cm^3 Cu) = %.4g, isotope reading under it, atomic grid over; 27.5 mg and 19.2 g: %s"
+    g4 = (abs(ns / 1.191e24 - 1) < 2e-3 and abs(price(ns) / (CU_M * C ** 2) - 1) < 1e-9 and iso < ns < 2e24
+          and abs((iso / ns) ** 2 * CU_M * 1e6 - 36.2) < 0.1 and abs((2e24 / ns) ** 2 * CU_M * 1e3 - 25.2) < 0.1)
+    ok.append(g4); say("E4 N*(1 cm^3 Cu) = %.4g, isotope reading under it, atomic grid over; 36.2 mg and 25.2 g: %s"
                        % (ns, g4))
     w = write_time()
     hs = hawking_share(w["t5_rh"], w["t4_m"])

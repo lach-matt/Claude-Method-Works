@@ -12,7 +12,7 @@ position 2 into the corridor.  Kept as written; i_oneway.py I3.]
 
 [Item 272's owed items, worked 2026-10-12 after M's "Not yet, we have to close everything that is still owed": (b) the
 interior's continuation -- b_interior.py (Penrose) and, under item 273's quantum bounce, b_bounce.py; (c) the junction's
-ends and (a) the white-hole blueshift -- c_junction.py (position 2's face open at most 33.6 clocks; the bounce
+ends and (a) the white-hole blueshift -- c_junction.py (position 2's face open at most 33.4 clocks; the bounce
 asymmetric); (d) eternal versus evaporating -- d_evap.py (the hole bounces 4.4e7-1.2e10 times sooner than it
 evaporates); (e) the proof 139 (2) orders -- e_positive.py (positive with expansion only where the warp decays on every
 side; with like sides, rho_m > sigma/4).  O6 and the list below are kept as written.]

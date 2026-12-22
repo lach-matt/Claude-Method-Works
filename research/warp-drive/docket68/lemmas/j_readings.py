@@ -57,7 +57,7 @@ way and bounded.  Kept as written.]
 What this does not show.
   - The value of tau: J2 shows the conclusion holds for all of it.
   - The README's trigger as a local event on an infinite sheet: its energy over the sheet is nil on the homogeneous
-    scale; within 2.0e-15 m it exceeds sigma/4 (e_positive E7).  That the static state is unstable (F' > 0) is what
+    scale; within 1.7e-15 m it exceeds sigma/4 (e_positive E7).  That the static state is unstable (F' > 0) is what
     lets a local trigger start it -- how it spreads is not computed (estimate).
   - Reading (i) away from the corridor rests on 276 for chi = 0; no causal structure computes it there.
 

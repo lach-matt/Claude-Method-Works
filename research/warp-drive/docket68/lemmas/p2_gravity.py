@@ -14,8 +14,8 @@ changes gravity at fixed matter.  So the two differ from ours, and from each oth
        lambda^2/6)/2;
      - ell^2 = 3c^4 / (4 pi G (sigma - 2 delta sigma)), with item 201's delta sigma = rho_Lambda c^2;
      - the corridor, E = sqrt(N h c^5 ln2 / (8 pi^2 G)), m = GE/c^4, A_bit = 2hG ln2/(pi c^3);
-     - MK (41), V ~ GM/r (1 + 2 ell^2/(3 r^2)), and Adelberger's |beta_3| <= 1.3e-4, as B6P-SCALE reads them (the
-       table-top floor ell <= 13.964 um);
+     - MK (41), V ~ GM/r (1 + 2 ell^2/(3 r^2)), and Tan et al. 2020's |beta_3| <= 7.5e-5, as B6P-SCALE reads them (the
+       table-top floor ell <= 10.607 um; Adelberger's 1.3e-4 and 13.964 um until 624);
      - for stars, Eddington's radiative L ~ G^4 M^3 and the Chandrasekhar mass ~ (hbar c / G)^(3/2) (READ, Wikipedia,
        retrieved 2026-10-11; CHANDRA_READ, ML_READ below); for the Sun, L ~ G^7 (Teller, via astro-ph/9509090) to
        "approximately ... the eighth power of G" (Pochoda & Schwarzschild 1964, ApJ 139, 587), L ~ G^7.8 M^5.5 in Uzan's
@@ -32,7 +32,7 @@ changes gravity at fixed matter.  So the two differ from ours, and from each oth
        leaves G (00011).  Holding kappa5 (SMS (19) with its c's) gives 00101, and moves_ell rather than moves_G adds
        nothing; holding G5 (kappa5^2 = 8 pi G5 / c^4) gives 00111, with E 7 / 7 / 4 / 3 / 4.  The rule picks kappa5
        under all three (computed; the physics critic's finding).
-     - The offset moves ell only through 2 delta sigma / sigma, at most 7.08e-63 across the window.  A pipeline at 12
+     - The offset moves ell only through 2 delta sigma / sigma, at most 4.09e-63 across the window.  A pipeline at 12
        significant figures reads the offset's row as 01000 (mutant float_compare): exact values are needed (209).
      - Stage 2: one index over the candidates, with P2a as a control.  Its six coordinates are the five measured moves
        and the board's reading "leaves matter ours", which is not measured here: h and c move alpha = e^2/(4 pi eps0
@@ -62,8 +62,8 @@ changes gravity at fixed matter.  So the two differ from ours, and from each oth
        not apply to the two-brane case), the short-range term relative to Newton's, 2 ell^2/(3 r^2), is x 1/2, while
        the absolute term 2 G M ell^2 / (3 r^3) is x 1.
      - On that one-plane law, position 2b's floor on sigma depends on what its experiment holds fixed.  At our relative
-       precision, |beta_3| <= 1.3e-4 against its own G, it is 7.4086e52 J/m^3, half our 1.4817e53.  At our absolute
-       force precision it is ell <= 9.874 um and sigma >= 1.4817e53, the same as ours, since the absolute term reads
+       precision, |beta_3| <= 7.5e-5 against its own G, it is 1.2840e53 J/m^3, half our 2.5680e53.  At our absolute
+       force precision it is ell <= 7.5 um and sigma >= 2.5680e53, the same as ours, since the absolute term reads
        sigma alone.  Which applies is an assumption about the experiment, not a result (DEDUCED).
   Y3 (computed) The corridor at fixed N under position 2b's own G.
      - E1: 4.594040e8 -> 3.248477e8 J (x 1/sqrt 2).
@@ -316,7 +316,7 @@ def stage2(cy, ia, s1, with_planes=True):
 
 
 # ------------------------------------------------------------------------------------------- position 2b's sectors
-ELL_MAX = 13.964e-6                                # B6P-SCALE: the table-top floor, ell <= 13.964 um (MK (41), |beta_3| <= 1.3e-4)
+ELL_MAX = 10.607e-6                                # B6P-SCALE: ell <= 10.607 um (MK (41), beta_3 7.5e-5; 624)
 M_P = 1.67262192369e-27
 
 
@@ -609,7 +609,7 @@ def checks(o):
     s1, s2 = o["s1"], o["s2"]
     ok1 = all(s1[n]["moves"] == m and set(s1[n]["per_lang"].values()) == {m} and s1[n]["keys"] == []
               for n, m in MOVES_FIX.items())
-    ok1 &= "%.2e" % o["gs"]["offset_in_ell"] == "7.08e-63"
+    ok1 &= "%.2e" % o["gs"]["offset_in_ell"] == "4.09e-63"
     L = s2["laws"]
     ok1 &= len(L["cells"]) == 8 and all(len(v) == 1 for v in L["shared"].values()) and L["audit"]["keys"] == []
     ok1 &= L["audit"]["onehot"] == [] and L["adds_nothing"] == ["moves_offset", "moves_G"]
@@ -638,7 +638,7 @@ def checks(o):
     ok1 &= cv[-4]["E"] == {"order": 7, "algebra": 7, "geometry": 4, "information": 3, "statistics": 4}
     ok1 &= all(r["chosen"] == ["kappa5"] for r in cv.values())
     add("Y1 the choice through the cypher: stage 1's move binaries as fixed, every language agreeing, no keys; the offset "
-        "reaches ell at 7.08e-63; stage 2's laws index 8 cells, unshared, audit clean, moves_offset and moves_G adding "
+        "reaches ell at 4.09e-63; stage 2's laws index 8 cells, unshared, audit clean, moves_offset and moves_G adding "
         "nothing, E as fixed with analysis NOT-RUN and documentary SILENT; the rule's target held by kappa5 and admitted "
         "by all five; 'all five' and 'offset with G' held by none, refused by geometry and statistics, admitted by the "
         "other three; with the record's plane coded offset-moved both are held by it and admitted by all, coded "
@@ -648,13 +648,13 @@ def checks(o):
     ok2 &= abs(r["L4"] - 2) < 1e-12 and abs(r["L5"] - 2) < 1e-12 and abs(r["L5_density"] - 2 ** 0.5) < 1e-12
     ok2 &= abs(r["beta3_rel"] - 0.5) < 1e-12 and abs(r["short_abs"] - 1) < 1e-12
     ok2 &= all(abs(u["L5"] * u["ell"] ** 2 + 6) < 1e-9 for u in gs["u"].values())
-    ok2 &= "%.4e" % gs["u"]["ours"]["sigma_floor"] == "1.4817e+53" and "%.4e" % gs["u"]["2b"]["sigma_floor"] == "7.4086e+52"
-    ok2 &= abs(gs["u"]["ours"]["beta3_rel"] / 1.3e-4 - 1) < 0.01
-    ok2 &= "%.4g" % (gs["u"]["2b"]["ell_max_abs"] * 1e6) == "9.874" and "%.4e" % gs["u"]["2b"]["sigma_floor_abs"] == "1.4817e+53"
+    ok2 &= "%.4e" % gs["u"]["ours"]["sigma_floor"] == "2.5680e+53" and "%.4e" % gs["u"]["2b"]["sigma_floor"] == "1.2840e+53"
+    ok2 &= abs(gs["u"]["ours"]["beta3_rel"] / 7.5e-5 - 1) < 0.01
+    ok2 &= "%.4g" % (gs["u"]["2b"]["ell_max_abs"] * 1e6) == "7.5" and "%.4e" % gs["u"]["2b"]["sigma_floor_abs"] == "2.5680e+53"
     ok2 &= o["cells201"]["si"] == 1
     add("Y2 position 2b's sector: G x2, ell x1/sqrt2, k xsqrt2, Lambda4 x2, Lambda5 x2 (geometric, = -6/ell^2) and xsqrt2 "
-        "(energy density), the relative short-range term x1/2 and the absolute one x1; sigma's table-top floor 1.4817e53 "
-        "(ours, where beta_3 = 1.3e-4) and 7.4086e52 (2b); item 201's coordinates make one SI cell of the three", ok2)
+        "(energy density), the relative short-range term x1/2 and the absolute one x1; sigma's table-top floor 2.5680e53 "
+        "(ours, where beta_3 = 7.5e-5) and 1.2840e53 (2b); item 201's coordinates make one SI cell of the three", ok2)
     co, cb = o["cor"]["ours"], o["cor"]["2b"]
     fx = lambda v, w, t=1e-12: abs(v / w - 1) < t
     st6 = lambda c: ("%.6e" % c["E1"], "%.6e" % c["m1"], "%.6e" % c["A_bit"], "%.4e" % c["sigma_P"], "%.4e" % c["N_max"])

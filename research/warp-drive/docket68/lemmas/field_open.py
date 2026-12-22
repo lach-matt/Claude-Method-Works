@@ -61,15 +61,15 @@ no).  Labels: computed (exact unless marked), deduced, READ, M's.
   F4 (computed by mmp_corridor; READ) Held, it can pass information and matter.
      - The hold is the field's own quantum modes: massless charged fermions on the closed field lines, negative
        Casimir energy (MMP).  In the board's RS2 with the bulk U(1), MM's classical five-dimensional form.
-     - At 1 m on our plane: l = 3.0e5 m, gap 6.5e-13 eV (held below 7.5e-9 K), binding 1.3e33 J, and a throat
-       destroyed by 2.1e34 J (16 x binding, MMP's q/l).  At 2 m: l = 1.3e6 m, below 1.8e-9 K, binding 6.1e32 J.
-       At MM's floor (10 R5 = 0.14 mm on the board's R5): l = 2.7 mm, below 0.85 K.
+     - At 1 m on our plane: l = 4.1e5 m, gap 4.9e-13 eV (held below 5.6e-9 K), binding 7.3e32 J, and a throat
+       destroyed by 1.2e34 J (16 x binding, MMP's q/l).  At 2 m: l = 1.7e6 m, below 1.4e-9 K, binding 3.5e32 J.
+       At MM's floor (10 R5 = 0.11 mm on the board's R5): l = 2.0 mm, below 1.1 K.
      - No mouth in MM's regime holds in the cosmic background (2.725 K): the largest held temperature, at the floor,
-       is 0.85 K, and it falls as the mouth grows.
+       is 1.1 K, and it falls as the mouth grows.
      - Information passes as low-energy waves.  Matter passes if smaller than the mouth (large N_f, MMP 7) and far
        below the destroying energy: "If enough energy is sent through the wormhole mouth, a pair of horizons will
        develop" (MMP, READ).
-     - It is never a shortcut: pi l > d (211 times at 1 m at the orbit's d, 8.4 at the floor), "a long wormhole
+     - It is never a shortcut: pi l > d (233 times at 1 m at the orbit's d, 8.4 at the floor), "a long wormhole
        that does not lead to causality violations" (MMP, READ).
      - It has no horizon (MMP, READ), so no inner or Cauchy horizon is used anywhere (481, 484).  The opening's
        instanton uses only the section outside r+.
@@ -94,7 +94,7 @@ no).  Labels: computed (exact unless marked), deduced, READ, M's.
      - Its scales:
        - The opening is real only near the Planck size (6e51 T), where semiclassical physics is not trusted.
        - The holding needs r_e << hbar c/TeV in the Standard Model, or r >= 10 R5 in RS2, and a throat colder than
-         0.85 K even at RS2's floor.
+         1.1 K even at RS2's floor.
        - At 1-2 m the opening needs a field 3e7 times a magnetar's, tuned to 1e-34.
      - Neutral pairs opened by vacuum energy (Bousso and Hawking gr-qc/9606052, READ: suppressed unless the vacuum
        energy is near Planck's) carry no flux to hold a throat, and with quantum effects most evaporate.
@@ -327,15 +327,15 @@ def checks(o):
             ("F3: the made pair stays bound only if the field ends within one mouth radius beyond d0 = 2/B; with the "
              "field on it runs away; no static field holds it (zero Laplacian); the orbit is MMP's Omega = 2 sqrt(r/d^3)",
              c["bound_ok"] and c["runaway"] and c["lap"] and c["mmp_650"]),
-            ("F4: held at 1 m: l 3.0e5 m, below 7.5e-9 K, binding 1.3e33 J, destroyed by 2.1e34 J; 2 m: l 1.3e6 m, "
-             "1.8e-9 K, 6.1e32 J; 10 R5: l 2.7 mm, below 0.85 K, so none held in the 2.725 K background (the bound falls "
-             "with size); pi l / d = 211 at 1 m, every case long",
-             "%.2g" % P["1 m"]["l"] == "3e+05" and "%.2g" % P["1 m"]["Tmax"] == "7.5e-09"
-             and "%.2g" % P["1 m"]["Eb_J"] == "1.3e+33" and "%.2g" % P["1 m"]["E_destroy"] == "2.1e+34"
-             and "%.2g" % P["2 m"]["l"] == "1.3e+06" and "%.2g" % P["2 m"]["Tmax"] == "1.8e-09"
-             and "%.2g" % P["2 m"]["Eb_J"] == "6.1e+32" and "%.2g" % P["10 R5"]["l"] == "0.0027"
-             and "%.2g" % P["10 R5"]["Tmax"] == "0.85" and P["10 R5"]["Tmax"] < T_CMB and d["falls"]
-             and "%.3g" % P["1 m"]["long"] == "211" and all(p["long"] > 1 for p in P.values()))]
+            ("F4: held at 1 m: l 4.1e5 m, below 5.6e-9 K, binding 7.3e32 J, destroyed by 1.2e34 J; 2 m: l 1.7e6 m, "
+             "1.4e-9 K, 3.5e32 J; 10 R5: l 2.0 mm, below 1.1 K, so none held in the 2.725 K background (the bound falls "
+             "with size); pi l / d = 233 at 1 m, every case long",
+             "%.2g" % P["1 m"]["l"] == "4.1e+05" and "%.2g" % P["1 m"]["Tmax"] == "5.6e-09"
+             and "%.2g" % P["1 m"]["Eb_J"] == "7.3e+32" and "%.2g" % P["1 m"]["E_destroy"] == "1.2e+34"
+             and "%.2g" % P["2 m"]["l"] == "1.7e+06" and "%.2g" % P["2 m"]["Tmax"] == "1.4e-09"
+             and "%.2g" % P["2 m"]["Eb_J"] == "3.5e+32" and "%.2g" % P["10 R5"]["l"] == "0.002"
+             and "%.2g" % P["10 R5"]["Tmax"] == "1.1" and P["10 R5"]["Tmax"] < T_CMB and d["falls"]
+             and "%.3g" % P["1 m"]["long"] == "233" and all(p["long"] > 1 for p in P.values()))]
 
 
 def report(o=None):

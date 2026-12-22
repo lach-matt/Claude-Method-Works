@@ -26,7 +26,7 @@ deduced, M's.
      3 pi r_h^2/8 (from its S), carried up by dE = T dS (monotone cubic in log bt), arrives at the largest member at
      the large end's E = (S/4 pi)^(1/2) to 2.2e-4 at N = 24 and 7e-4 at N = 20: the family is one thermodynamic object,
      its two end laws joined by its own temperature, the area law S = N ln2 at every member.
-  G5 (computed) E(N) through the band, at the window's top (ell = 13.964 um): N = A ell^2/(4 l_P^2 ln2), E = E_d ell
+  G5 (computed) E(N) through the band, at the window's top (ell = 10.607 um): N = A ell^2/(4 l_P^2 ln2), E = E_d ell
      c^4/G.  At R4 = 10 ell the family gives N = 3.37e62 and E = 8.44e39 J against the large end's 3.38e62 and 8.45e39 J
      at r0 = 10 ell; at its smallest member, R4 = 0.198 ell, N = 3.62e58 and E = 7.15e37 J (the anchor).
   G6 (READ) Figueras and Wiseman (1105.2558v2, READ): "we have been able to construct braneworld black holes with
@@ -58,7 +58,7 @@ WORDS = ((542, "add lemmas to close these gaps. nothing gets narrowed, only expa
 BT_MIN = 0.12
 G, C, HBAR = 6.67430e-11, 299792458.0, 1.054571817e-34
 L_P = math.sqrt(HBAR * G / C ** 3)
-ELL = 13.964e-6
+ELL = 10.607e-6
 _MOD = {}
 
 

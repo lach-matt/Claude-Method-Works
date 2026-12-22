@@ -223,8 +223,8 @@ def selftest(quiet=False):
     r1 = r1 and roots == [sp.Rational(7, 4) * M] and at_h; ok.append(r1)
     say("Q4 the mass grows inward at both ends; dm/dv -L on the horizon, positive inside 7M/4: %s" % r1)
     l4, l5, c, r1v, x = q5()
-    r1 = l4 == 7 * M and l5 == 10 * mu and abs(x - math.sqrt(7 / 768)) < 1e-4 and abs(r1v * 1e6 - 1.333) < 2e-3
-    ok.append(r1); say("Q5 B -> 7M/r^3 and 10 mu/r^4; r_1 = 0.0955 ell = 1.333 um: %s" % r1)
+    r1 = l4 == 7 * M and l5 == 10 * mu and abs(x - math.sqrt(7 / 768)) < 1e-4 and abs(r1v * 1e6 - 1.013) < 2e-3
+    ok.append(r1); say("Q5 B -> 7M/r^3 and 10 mu/r^4; r_1 = 0.0955 ell = 1.013 um: %s" % r1)
     say("%d/%d" % (sum(ok), len(ok)))
     return all(ok)
 

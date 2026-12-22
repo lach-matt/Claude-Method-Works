@@ -137,7 +137,7 @@ marked; deduced where marked; not verified by a separate session; not seated); 2
      [Item 337 (Z8 (Q1), (Q6)): Z6 holds for causal geodesics through the open interiors and the README's region; the
      faces' own null generators (E~ = 0, on U = 0 and U' = 0) are not claimed -- whether they extend is the CLOSE row's
      (CLOSEs since 336: our face's generators end where it closes by Hawking emission, after the hole's life) and, on
-     position 2's side, its face's closing within 33.6 clocks (c1_oneway K2, c_junction J1). And the row rests besides
+     position 2's side, its face's closing within 33.4 clocks (c1_oneway K2, c_junction J1). And the row rests besides
      on the board's readings it names elsewhere: 270 (a)'s single chart and 273 (a)'s map, the README as Haggard and
      Rovelli's thin null shell (c5_oneway U10, b_bounce Q5 with 115 (c)), 320 (b)-(c)'s limit reading, and
      M-ONE-LIGHT-CONE (328) through C9.]
@@ -167,7 +167,7 @@ What this row does not claim -- each left out with its reason, none open in it (
     bites (b_interior B1, B2), is where it is decided.
   - [Item 337 (Q1)] The faces' own null generators (E~ = 0, on U = 0 and U' = 0): where they end is the CLOSE row's --
     CLOSEs since 336, our face closing by Hawking emission after the hole's life -- and, on position 2's side, its
-    face's closing within 33.6 clocks (c1_oneway K2, c_junction J1); not O1c's.
+    face's closing within 33.4 clocks (c1_oneway K2, c_junction J1); not O1c's.
   - Corrections beyond flat order (Z6), as for C5 (c5_oneway U11 (10)).
   - The large end.  The corridor is at the small end (Z6); the large end enters only to show that eq. (17) at r0 = 2m
     is the geometry of neither end (Z1), and its interior is not computed here.
@@ -431,8 +431,8 @@ def checks(o):
         and all(z["out"][k] == Counter({1: 96}) for k in (2, 3)) and not z["audit"])
     e = o["z8"]
     add("Z8 (item 337 (Q1)) the faces' own generators, not claimed, end where the faces close: ours after the hole's "
-        "life, 8.57e14 clocks (CLOSEs, 336); position 2's within its open period, 33.6 clocks",
-        "%.3g" % e["life"] == "8.57e+14" and "%.1f" % e["open2"] == "33.6" and "I think it is B" in rul)
+        "life, 8.57e14 clocks (CLOSEs, 336); position 2's within its open period, 33.4 clocks",
+        "%.3g" % e["life"] == "8.57e+14" and "%.1f" % e["open2"] == "33.4" and "I think it is B" in rul)
     return res
 
 

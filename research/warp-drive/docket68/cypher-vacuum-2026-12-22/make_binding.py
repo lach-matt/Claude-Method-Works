@@ -60,8 +60,9 @@ SOURCES = {
                               "locator": "zero on the conformal cylinder; actual metric: cocycle term non-zero",
                               "generator": GEN + " (version 3); coded from the abstracts", "coding": "uncertain"},
     "mnss2003_match": {"edition": "Moss, Naylor, Santiago-German, Sasaki, PRD 67, 125010 (2003)",
-                       "locator": "eq. (40), Table II, Majorana c4 = 167/3840; ell from 2.02 to 13.96 um",
-                       "generator": GEN + " (version 4); ell_cocycle C4, ratio 1.0e3 to 0.44", "coding": "exact"},
+                       "locator": "eq. (40), Table II, Majorana c4 = 167/3840; ell from 2.02 to 10.61 um",
+                       "generator": GEN + " (version 4; top at Tan et al. 2020, item 624); ell_cocycle C4, ratio "
+                                    "1.0e3 to 1.3", "coding": "exact"},
     "mnss2003_high": {"edition": "Moss, Naylor, Santiago-German, Sasaki, PRD 67, 125010 (2003)",
                       "locator": "eq. (40), Table II, Majorana c4 = 167/3840; ell from 0.667 nm to 2.02 um",
                       "generator": GEN + " (version 4; floor at PDG 2026, item 620); ell_cocycle C4, ratio 8.4e16 to "

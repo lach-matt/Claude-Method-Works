@@ -59,11 +59,11 @@ states, NOT bits (p.2).
          alike (READ + computed).  Gravitational perturbations: Ishibashi-Kodama's mode stability only (rows_small
          O2s), not a bound -- OPEN for them.
          position 2's face (the white-hole side): the transverse derivative grows as e^(kappa u), Eardley's blueshift,
-         bounded by the face's open period, at most 33.6 clocks (c_junction J1): e^33.6 = 3.9e14 (J5; c7_oneway V12
+         bounded by the face's open period, at most 33.4 clocks (c_junction J1): e^33.4 = 3.3e14 (J5; c7_oneway V12
          (Q1), verified).  A blackbody bath of position 2 over that period lands 27 to 65 orders below Barcelo's 0.28 E
          (V12 (Q1)); position 2's other ambient fields are its variances (240), not claimed.
          [Item 491: position 2's face is open for the release whole at the write's end, at most 2 r_h/c (432 (2);
-         face2_release V2; stability S6), so its blueshift is at most e^2 = 7.4; the 33.6 clocks above (c_junction
+         face2_release V2; stability S6), so its blueshift is at most e^2 = 7.4; the 33.4 clocks above (c_junction
          J1) remain an upper bound and the bath's margin only widens.]
        At the large end (four-dimensional Schwarzschild, kappa = 1/(4M), S6) the same identity holds, damping one
        e-fold per four clocks of m/c on our face, and Schlue's n = 3 covers it; the write there is the record's

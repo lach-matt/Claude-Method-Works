@@ -8,7 +8,7 @@ one".  Labels: computed (exact unless marked), deduced, READ.
      4.061 at a/R = 0.25, 0.5, 1, 2, and grows without bound as a^2 -> mu.  Among static vacuum holes the hole is unique:
      Gibbons, Ida and Shiromizu, Phys. Rev. Lett. 89, 041101 (2002) (READ: a static, asymptotically flat vacuum black
      hole in higher dimensions is Schwarzschild-Tangherlini), and the plane moves the localized hole off Tangherlini by
-     O((r_h/ell)^2) = 6.4e-31 at the example (Figueras-Wiseman's family continuous from it, READ at 261).  The corridor
+     O((r_h/ell)^2) = 9.3e-31 at the example (Figueras-Wiseman's family continuous from it, READ at 261).  The corridor
      is static because its delivery is round: a radial null shell carries T_v phi = 0, so J = 0 exactly; the README's
      inflow over the write is round only in the mean, its random angular momentum ~ sqrt(n) hbar giving a/r_h = 7.6e-8
      and E/E_T - 1 = 1.8e-15 at the example.  So the statement reads: exactly one static (J = 0) corridor, as the round
@@ -91,10 +91,10 @@ def checks(o):
     t = u["table"]
     out = [("C1: at one N the spinning family's energy E/E_T = 1.021, 1.091, 1.466, 4.061 at a/R = 0.25, 0.5, 1, 2, "
             "growing with a; the round shell carries T_v phi = 0 (J = 0); the inflow's random spin a/r_h = 7.6e-8, "
-            "E/E_T - 1 = 1.8e-15; the plane's correction (r_h/ell)^2 = 6.4e-31",
+            "E/E_T - 1 = 1.8e-15; the plane's correction (r_h/ell)^2 = 9.3e-31",
             ["%.3f" % t[a] for a in (0.25, 0.5, 1.0, 2.0)] == ["1.021", "1.091", "1.466", "4.061"]
             and t[5.0] > t[2.0] and u["grows"] and u["T_vphi"] == 0 and "%.2g" % u["a_over_r"] == "7.6e-08"
-            and 1e-15 < u["dE"] < 1e-14 and "%.2g" % u["brane"] == "6.4e-31"),
+            and 1e-15 < u["dE"] < 1e-14 and "%.2g" % u["brane"] == "9.3e-31"),
            ("C2: a classical horizon needs N > 1.76e5 (r_h > 29.1 l5); the interior is computed from N = 7.12e9 to the "
             "large end; the example inside (x_h 1.6e-9), a 174-bit README outside (r_h 2.90 l5, x_h 1.01)",
             "%.3g" % d["N_cl"] == "1.76e+05" and "%.1f" % d["rr_cl"] == "29.1" and "%.3g" % d["N_in"] == "7.12e+09"

@@ -24,11 +24,11 @@ conversation (computed, exact where marked; verified once -- item 261, CONFIRMED
      plane held at a depth; under 275 the planes coincide everywhere, the floor has no premise and is withdrawn, and
      B5a holds at every ell.  Kept as written; the window's change is put to M.]
   F3 (computed) ell is set by our plane's tension: ell^2 = 3 c^4 / (4 pi G (sigma - 2 delta sigma)) (p2_planck), so
-     with our tension at S0 x 2^w, ell = 13.964 um x 2^(-w/2) up to the offset's 2^-206 -- 13.964 um at the window's
-     floor, 8.5415 m1 = 3.24e-35 m at its top -- and the crossover N moves as 2^-w: 5.31e60 bits at the floor, 28.7 at the
-     top.  The example README (N = 2,742,570,311,524,972) is at the small end for w < 150.44 doublings of the window's
-     196.885, at the large end above.  [Verifier, item 261: 150.44 is the r_h = ell convention -- 149.79 by r0 = ell,
-     144.98 where the two energy formulas agree (r_h = 0.283 ell); neither end is controlled for about 140.5 < w <
+     with our tension at S0 x 2^w, ell = 10.607 um x 2^(-w/2) up to the offset's 2^-206 -- 10.607 um at the window's
+     floor, 8.5415 m1 = 3.24e-35 m at its top -- and the crossover N moves as 2^-w: 3.07e60 bits at the floor, 28.7 at the
+     top.  The example README (N = 2,742,570,311,524,972) is at the small end for w < 149.65 doublings of the window's
+     196.092, at the large end above.  [Verifier, item 261: 149.65 is the r_h = ell convention -- 149.00 by r0 = ell,
+     144.18 where the two energy formulas agree (r_h = 0.283 ell); neither end is controlled for about 140.5 < w <
      156.4 (r_h > 0.1 ell, r0 < 10 ell), so the switch is a labelling convention, not a sharp physical one.  The
      28.7-bit crossover at the window's top (ell = 2.0 l_P, l5 = 1.26 l_P) is a Planck-scale extrapolation outside
      semiclassical control.]
@@ -148,11 +148,11 @@ def checks(o):
     add("F2 crossover at N = pi^2 ell^2/(2 ln2 l_P^2) (small) and pi ell^2/(ln2 l_P^2) (large), pi/2 apart; the ends' E "
         "agree within 3 pi/4 (equal radius) and (3/4) sqrt(2 pi) = 1.88 (equal N)", ok)
     ok = abs(w["ell0"] / w["ell_max"] - 1) < 1e-9 and abs(w["ellW"] / w["top"] - 1) < 1e-6
-    ok &= "%.3g" % w["Nx0"] == "5.31e+60" and "%.3g" % w["NxW"] == "28.7" and "%.2f" % w["wx"] == "150.44"
-    add("F3 ell runs from 13.964 um (floor) to 8.5415 m1 (top); the crossover from 5.31e60 to 28.7 bits; the example "
-        "README switches ends at w = 150.44 of 196.885", ok)
-    ok = "%.2f" % w["wx_r0"] == "149.79" and "%.2f" % w["wx_E"] == "144.98" and "%.3f" % w["rh_E"] == "0.283"
-    add("F3b (item 261) the switch is a convention: 149.79 by r0 = ell, 144.98 where the E formulas agree (r_h = 0.283 "
+    ok &= "%.3g" % w["Nx0"] == "3.07e+60" and "%.3g" % w["NxW"] == "28.7" and "%.2f" % w["wx"] == "149.65"
+    add("F3 ell runs from 10.607 um (floor) to 8.5415 m1 (top); the crossover from 3.07e60 to 28.7 bits; the example "
+        "README switches ends at w = 149.65 of 196.092", ok)
+    ok = "%.2f" % w["wx_r0"] == "149.00" and "%.2f" % w["wx_E"] == "144.18" and "%.3f" % w["rh_E"] == "0.283"
+    add("F3b (item 261) the switch is a convention: 149.00 by r0 = ell, 144.18 where the E formulas agree (r_h = 0.283 "
         "ell)", ok)
     ok = not (sp.simplify(e["rh"] / l5).free_symbols - {N}) and not (sp.simplify(e["r0"] / sp.sqrt(lP2)).free_symbols - {N})
     add("F4 each end fixed by N alone in its own Planck units (r_h/l5, r0/l_P)", ok)

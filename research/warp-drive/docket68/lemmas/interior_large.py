@@ -18,7 +18,7 @@ not verified by a separate session; not seated); 2026-10-14.
      Kretschmann scalar 12 r0^2/R^6 reaches 1/ell^4 at R_5 = 12^(1/6) (r0 ell^2)^(1/3): 3.26 ell at r0 = 10 ell, and
      7.02 ell at r0 = 100 ell.  Below R_5 the bulk dimension enters at leading order and I1 no longer applies.  The
      quantum region (273; its boundary where the curvature reaches the bulk's Planck scale, 273 (b)'s estimate) lies
-     far below R_5.  Even on the 4D form it would sit at R_5 (l5/ell)^(2/3) = 4.95e-14 R_5, with ell at its ceiling.  So
+     far below R_5.  Even on the 4D form it would sit at R_5 (l5/ell)^(2/3) = 5.6e-14 R_5, with ell at its ceiling.  So
      between I1's stretch and 273's region lies a five-dimensional stretch of the large hole's interior.
   I3 (computed, exact; 273's construction) The README's own route.  The README is the thin null shell (o1c_oneway Z2b,
      the construction M chose at 273), and inside it the geometry is flat.  The shell's generators are radial null
@@ -215,7 +215,7 @@ def checks(o):
         and sp.simplify(s["null_lb"] - s["E"] ** 2 * s["Rc"] / (s["r0"] - s["Rc"])) == 0)
     add("I2 Kretschmann 12 r0^2/R^6; R_5 = 12^(1/6) (r0 ell^2)^(1/3): 3.26 ell at 10 ell, 7.02 at 100; the quantum "
         "region far below it", sp.simplify(w["K"] - 12 * w["r0"] ** 2 / sp.Symbol("r", positive=True) ** 6) == 0
-        and "%.3g" % w["at10"] == "3.26" and "%.3g" % w["at100"] == "7.02" and "%.3g" % w["ratio"] == "4.95e-14")
+        and "%.3g" % w["at10"] == "3.26" and "%.3g" % w["at100"] == "7.02" and "%.3g" % w["ratio"] == "5.6e-14")
     add("I3 the shell's generators are affine radial null geodesics on the flat side and the outer side, n = 2 and 3, "
         "reaching r = 0 at lambda = r0/E", all(r[(n, side)]["null"] == 0 and r[(n, side)]["geodesic"]
                                                 for n in (2, 3) for side in ("flat", "outer"))

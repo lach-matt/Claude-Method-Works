@@ -19,13 +19,13 @@ through the paper's own check; deduced where marked; not verified by a separate 
      the two ranges were re-read in the two abstracts (verified); the 0.099 was not (Fig. 5 prints it in no words).
      At 622 it and the 2.40 were reproduced from the dissertation's Table 11.4 (t3_powerlaw_top K2): verified.
   J3 (computed) The record's tie at coefficient 1 is excluded too, by another term.  ell = lam L_DE; at lam = 1 it is
-     88.1 um, 6.3 times the window's top, 13.964 um (lam_top = 0.1585), the bound the one-plane correction's power law
-     sets (b6p_scale S4, Adelberger et al.; verified at 621: Table I's k = 3, 1.3e-4 at 68 %, and MK eq. (41)).
-     The record's coefficients all sit an order of magnitude lower:
+     88.1 um, 8.3 times the window's top, 10.607 um (lam_top = 0.1204), the bound the one-plane correction's power law
+     sets (b6p_scale S4; since 624 Tan et al. 2020's Table I, k = 3, 7.5e-5 at 68 %, verified at 623, with MK eq.
+     (41); until 624 Adelberger et al.'s 1.3e-4, 13.964 um, 6.3 times).  The record's coefficients sit lower:
        - Casimir's lam_C = 0.0843, the dark dimension's Casimir value, 7.43 um (ell_de D3, the statement's tie);
-       - the measure term (ell_cocycle C4): the even-and-odd pair 0.0936, 8.24 um; a Majorana fermion 0.1288, 11.35
-         um; two 0.1532, 13.50 um; inside the window;
-       - an odd scalar alone 0.1687, 14.86 um, above the top: the one candidate the window excludes.
+       - the measure term (ell_cocycle C4): the even-and-odd pair 0.0936, 8.24 um, inside the window; a Majorana
+         fermion 0.1288, 11.35 um, and two 0.1532, 13.50 um, above the top since 624 (inside it before);
+       - an odd scalar alone 0.1687, 14.86 um, above the top.
   J4 (computed; READ through the paper) The paper's exclusion does not reach the record's coefficients.  Every
      candidate length lies below 30.9 um, where the 2020 curve's first vertex already allows alpha^2 up to 2.40; the
      published crossing of strength 1 is 38.6 um, and that alone, verified in the abstract, carries the conclusion
@@ -34,16 +34,19 @@ through the paper's own check; deduced where marked; not verified by a separate 
      window's top, a power law; whether the 2020 data sharpen it is T3.
   J5 (deduced) What it decides.  No row moves.  The paper's 88.1 um is the record's L_DE, the tie's scale at
      coefficient 1.  Both exclude coefficient 1, the paper by a Yukawa limit and the record by the power-law window,
-     and the two exclusions agree.  The record's coefficients are calculable since 614, and each lies inside the window
-     except the odd scalar's.  One note for M, applied at 622 (M-NAME-CASIMIR): the statement quoted the dark-energy
-     tie at 7.43 um without its coefficient, and now names it, the dark dimension's Casimir coefficient (ell_de D3);
-     since 614 the geometry's own coefficient gives 8.24 to 13.50 um inside the window.  [Corrected at 622: this
+     and the two exclusions agree.  The record's coefficients are calculable since 614; since 624 Casimir's and the
+     pair's lie inside the window and the Majorana fermion's, the two fields' and the odd scalar's above it.  One note
+     for M, applied at 622 (M-NAME-CASIMIR): the statement quoted the dark-energy tie at 7.43 um without its
+     coefficient, and now names it, the dark dimension's Casimir coefficient (ell_de D3);
+     since 614 the geometry's own coefficient gives 8.24 to 13.50 um (only the 8.24 um pair inside the window since
+     624).  [Corrected at 622: this
      lemma called lam_C "parallel-plate"; it is the Casimir value of Montero, Vafa and Valenzuela's circle, ell_de
      D1-D2.]
   J6 (verified, 621) What T2 rests on, each re-read at its source (verify-619/VERIFY-SOURCES.md, section 621): every
      candidate length lies below Lee's 38.6 um, so strength 1 is allowed at all of them; the window's top is
-     sqrt(1.5 beta_3) mm at Adelberger's 68 % beta_3 = 1.3e-4; and L_DE is Planck 2018's.  The comparison mixes two
-     confidences: the Yukawa limits are 95 %, the top 68 %, and the odd scalar's 14.86 um lies 6.4 % above that top,
+     sqrt(1.5 beta_3) mm at the 68 % beta_3 (Tan et al.'s 7.5e-5 since 624, verified at 623; Adelberger's 1.3e-4 at
+     621); and L_DE is Planck 2018's.  The comparison mixes two confidences: the Yukawa limits are 95 %, the top 68 %,
+     and the odd scalar's 14.86 um lies 40 % above that top (6.4 % above Adelberger's),
      so its exclusion is a 68 % one.  A 95 % top is T3's (the 2020 data refitted for k = 3).
 
 Imports the paper's check.py and ell_cocycle.py (and through it ell_de.py and p2_gravity.py) by path.
@@ -64,9 +67,9 @@ PAPER = os.path.join(WD, "paper", "constants26", "check.py")
 RULINGS = os.path.join(D68, "M-RULINGS-2026-10-03.md")
 MUT = {}
 WORDS = ((551, "Let us assign all 4 to task when the project here is resumed"), (618, "continue with T2"))
-ELL_TOP = 13.964e-6                       # the window's top (ell_fix X2; b6p_scale S4)
+ELL_TOP = 10.607e-6                       # the window's top (b6p_scale S4; Tan et al. 2020, 624)
 LEE_ABS = 38.6e-6                         # Lee et al. 2020, abstract: verified 621
-BETA3_68 = 1.3e-4                         # Adelberger et al. 2007, Table I, k = 3, 68 %: verified 621
+BETA3_68 = 7.5e-5                         # Tan et al. 2020, Table I, k = 3, 68 %: verified 623 (624; 1.3e-4 before)
 _MOD = {}
 
 
@@ -155,20 +158,20 @@ def checks(o):
     add("J2 the paper's reading: strength 1 excluded above 38.6 um and 56 um; alpha^2 < 0.099 at 88.1 um",
         "%.1f" % (p["lee_cross"] * 1e6) == "38.6" and round(p["kapner_cross"] * 1e6) == 56
         and "%.3f" % p["lim_vac"] == "0.099")
-    add("J3 coefficient 1 is 6.3 times the window's top; lam_top 0.1585",
-        "%.1f" % (c["one"]["ell"] / ELL_TOP) == "6.3" and "%.4f" % r["lam_top"] == "0.1585")
-    add("J3 the record's candidates: Casimir 7.43, pair 8.24, Majorana 11.35, two 13.50 inside; odd scalar 14.86 above",
+    add("J3 coefficient 1 is 8.3 times the window's top; lam_top 0.1204",
+        "%.1f" % (c["one"]["ell"] / ELL_TOP) == "8.3" and "%.4f" % r["lam_top"] == "0.1204")
+    add("J3 the record's candidates: Casimir 7.43, pair 8.24 inside; Majorana 11.35, two 13.50, odd scalar 14.86 above",
         ["%.2f" % (c[k]["ell"] * 1e6) for k in ("casimir", "delta", "M", "2M", "D")]
         == ["7.43", "8.24", "11.35", "13.50", "14.86"]
         and [c[k]["inside"] for k in ("casimir", "delta", "M", "2M", "D", "one")]
-        == [True, True, True, True, False, False])
+        == [True, True, False, False, False, False])
     add("J4 every candidate but coefficient 1 lies below the 2020 curve's first vertex, where alpha^2 < 2.40 > 1",
         all(v["ell"] * 1e6 < p["first"][0] for k, v in c.items() if k != "one") and p["first"][1] > 1
         and c["one"]["ell"] > p["lee_cross"])
-    add("J6 verified figures alone: every candidate below 38.6 um; top sqrt(1.5 beta_3) mm; odd scalar 6.4 % over",
+    add("J6 verified figures alone: every candidate below 38.6 um; top sqrt(1.5 beta_3) mm; odd scalar 40 % over",
         all(v["ell"] < LEE_ABS for k, v in c.items() if k != "one")
         and abs(math.sqrt(1.5 * BETA3_68) * 1e-3 / ELL_TOP - 1) < 1e-4
-        and "%.3f" % (c["D"]["ell"] / ELL_TOP) == "1.064")
+        and "%.3f" % (c["D"]["ell"] / ELL_TOP) == "1.401")
     return res
 
 

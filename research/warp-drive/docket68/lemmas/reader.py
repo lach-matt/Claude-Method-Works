@@ -18,8 +18,8 @@ estimate (standard values, not READ here), M's.
      ether's different 79.  A perfect cm^3 copper block reads to 174 bits, a 99.99 % piece to 1.3e21 (estimate).
   A2 (computed: ledger, scope C2) N is the trip's input (130: "your input to the device for each trip, read from the
      object being moved").  It fixes the corridor: r_h and E5(N) (G1, G3), and the theorem's domain N >= 7.12e9.  A
-     molecule's README and a perfect crystal's lie below that domain; the real copper piece's lies inside: r_h = 8.7e-19 m,
-     E5 = 7.7e12 J.  The device therefore reads to the README the corridor is built from: it is the theorem's first
+     molecule's README and a perfect crystal's lie below that domain; the real copper piece's lies inside: r_h = 7.9e-19 m,
+     E5 = 8.5e12 J.  The device therefore reads to the README the corridor is built from: it is the theorem's first
      act, and its only input.
   B. HOW ITS START IS INITIATED
   B1 (computed) Before everything else.  E5 grows as N^(2/3) (dE/dN = (2/3) E/N > 0), so the opening's energy and the
@@ -58,7 +58,7 @@ estimate (standard values, not READ here), M's.
      read's own least energy for N orthogonal records in T_read is pi hbar N/(2 T_read): 9.9e-11 J for the real piece in
      2.2 ms.  Resetting the device's memory for the next trip costs N k T ln2: 3.7 J at 300 K.  E5(N) is paid by the
      object's own rest energy when N <= N*(m) (the destroying read, 136 (4); encode_read E4).  The real piece's
-     N* = 1.37e24 is above its 1.3e21, so it pays: E5 is 0.96 % of its m c^2.  Otherwise the device's input makes up the
+     N* = 1.19e24 is above its 1.3e21, so it pays: E5 is 1.1 % of its m c^2.  Otherwise the device's input makes up the
      difference (130 (2)).
   D. HOW THAT FUNCTION IS EXECUTED
   D1 (computed) The read: on the user's choice, C1's projective read of every label, C3's probe, C4's channels, within
@@ -68,11 +68,11 @@ estimate (standard values, not READ here), M's.
   D3 (computed: ledger; source_spec U2) The hand-off: N fixes r_h and E5(N), and the opening shell delivers E5(N) all at
      once.  That shell is the bulk emitter's (486, proved: emitter.py), the third of SOURCE's needs and not the device's.
   D4 (computed: passage_est Q4, Q6) The write: the device emits the README as radiation into our face at T_H.
-     - It is the plane's own radiation, so energy stays in our universe (336).  For the real piece, T_H = 4.2e14 K, a
-       mean quantum of 98 GeV, wavelengths across the absorbed band of 1.8e-19 to 5.5e-17 m.
+     - It is the plane's own radiation, so energy stays in our universe (336).  For the real piece, T_H = 4.6e14 K, a
+       mean quantum of 107 GeV, wavelengths across the absorbed band of 1.7e-19 to 5.0e-17 m.
      - Each quantum carries 5.20 bits, the thermal entropy per quantum (4/3)(3 zeta(4)/zeta(3))/ln2 (exact).  So the
        README's N bits ride on 2.5e20 quanta, its state the code: R1 is met by r1_exact's exact inverse.
-     - The inflow E5/2 is spread over tau_w = (1 + b) of the hole's life, 1.2e-6 s.  Its power must match the face's
+     - The inflow E5/2 is spread over tau_w = (1 + b) of the hole's life, 1.1e-6 s.  Its power must match the face's
        to 1/N (passage_est Q6), round in the mean.
   D5 (computed: face2_release, r1_exact) The release: the passage is held whole and released at the write's end (432
      (2)).  Position 2's face is open at most 2 r_h/c and holds, and position 2 inverts the interior's unitary map
@@ -227,9 +227,9 @@ def checks(o):
              df["water"] == 22 and df["ethanol"] == 79 and df["ether"] == 79 and df["differ"] and df["canon"]
              and df["exact"] and df["cu"] == 174),
             ("A2: N is the trip's input and fixes the corridor; the real copper piece (1.3e21 bits) inside the domain "
-             "N >= 7.12e9 at r_h 8.7e-19 m, E5 7.7e12 J; a molecule and the perfect crystal below it",
+             "N >= 7.12e9 at r_h 7.9e-19 m, E5 8.5e12 J; a molecule and the perfect crystal below it",
              "%.2g" % df["N_real"] == "1.3e+21" and df["N_real"] >= df["domain"] and df["cu"] < df["domain"]
-             and "%.2g" % df["rhr"] == "8.7e-19" and "%.2g" % df["E5r"] == "7.7e+12"),
+             and "%.2g" % df["rhr"] == "7.9e-19" and "%.2g" % df["E5r"] == "8.5e+12"),
             ("B1-B2: dE5/dN = (2/3) E5/N, one defect label more moves E5 by 7.9e-20 of itself, so the read completes "
              "before the opening; one instant: 464 label changes per second per cm^3 of copper at 300 K (the read "
              "within 2.2 ms), 2.2e-94 at 77 K",
@@ -245,14 +245,14 @@ def checks(o):
              "E_K 11.4 keV, above it", "%.3g" % (fn["E_ph"] / 1e3) == "4.85" and round(fn["E_el"]) == 23
              and "%.3g" % (fn["E_K"] / 1e3) == "11.4" and fn["E_K"] > fn["E_ph"]),
             ("C4-C5: 1.1e5 s in sequence, 5.3e7 channels within 2.2 ms; least read energy 9.9e-11 J, reset 3.7 J at "
-             "300 K; each bit (3/2) k T_H ln2 at the face; N* 1.37e24 above the piece's N, E5 0.96 % of its m c^2",
+             "300 K; each bit (3/2) k T_H ln2 at the face; N* 1.19e24 above the piece's N, E5 1.1 % of its m c^2",
              "%.2g" % fn["seq"] == "1.1e+05" and "%.2g" % fn["channels"] == "5.3e+07" and "%.2g" % fn["e_ml"] == "9.9e-11"
-             and "%.2g" % fn["e_reset"] == "3.7" and abs(fn["smarr"] - 1.5) < 1e-9 and "%.3g" % fn["nstar"] == "1.37e+24"
-             and fn["nstar"] > df["N_real"] and "%.2g" % (100 * fn["frac"]) == "0.96"),
-            ("D4: the write at T_H 4.2e14 K, mean quantum 98 GeV, 5.20 bits per quantum (exact), 2.5e20 quanta over "
-             "tau_w 1.2e-6 s, the bits saturating (4/3) E_in/(k T_H ln2) = N, power matched to 1/N",
-             "%.2g" % ex["TH"] == "4.2e+14" and round(ex["q_TeV"] * 1e3) == 98 and "%.3g" % ex["bpq"] == "5.2"
-             and "%.2g" % ex["n_q"] == "2.5e+20" and "%.2g" % ex["tau_w"] == "1.2e-06" and ex["bits_check"] < 1e-9),
+             and "%.2g" % fn["e_reset"] == "3.7" and abs(fn["smarr"] - 1.5) < 1e-9 and "%.3g" % fn["nstar"] == "1.19e+24"
+             and fn["nstar"] > df["N_real"] and "%.2g" % (100 * fn["frac"]) == "1.1"),
+            ("D4: the write at T_H 4.6e14 K, mean quantum 107 GeV, 5.20 bits per quantum (exact), 2.5e20 quanta over "
+             "tau_w 1.1e-6 s, the bits saturating (4/3) E_in/(k T_H ln2) = N, power matched to 1/N",
+             "%.2g" % ex["TH"] == "4.6e+14" and round(ex["q_TeV"] * 1e3) == 107 and "%.3g" % ex["bpq"] == "5.2"
+             and "%.2g" % ex["n_q"] == "2.5e+20" and "%.2g" % ex["tau_w"] == "1.1e-06" and ex["bits_check"] < 1e-9),
             ("D5: R1 met by the exact inverse (r1_exact selftest)", o["r1"])]
 
 

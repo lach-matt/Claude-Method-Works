@@ -18,24 +18,24 @@ matter law.
      with them through the ensemble's covariance, positive definite.
   A2 (computed; sums exact, the j-tails in closed form) Each of the record's weightings, under each floor reading, as
      an ensemble over the plausible bulk (weight x item 233's window share).  Every one puts position 2 within a few
-     doublings of the G ceiling where its own tension window closes -- G <= ours x 2^W (relative, W = 196.885) or x
-     2^(W/2) (absolute): mean log2 G 193.9 / 95.6 for G's weight.  2a-2P (item 229's destination: the addresses of 2a,
-     2b, 2c and 2P) weighs 2.6e-59 under G's weight (relative) and 1.3e-174 under the coupling's; position 1 less still.
+     doublings of the G ceiling where its own tension window closes -- G <= ours x 2^W (relative, W = 196.092) or x
+     2^(W/2) (absolute): mean log2 G 193.2 / 95.1 for G's weight.  2a-2P (item 229's destination: the addresses of 2a,
+     2b, 2c and 2P) weighs 4.5e-59 under G's weight (relative) and 5.6e-174 under the coupling's; position 1 less still.
   A3 (computed) M's guess H-WEIGHT-GOVERNS-ADDRESS, tested.  G's weights fix position 2's G (spread 2-4 doublings) and
      leave its tension, its coupling and its 5D curvature spread along the whole top edge (57 doublings): one aspect
      each, as M guessed.  The coupling's and the tension's weights fix two -- G and the 5D curvature, the latter at ours
      (the 2P direction: position 2 a 2P-like universe of very high coupling).  No weighting the record computes touches
      the matter law (each law 1/3) or the offset (item 233 K7).
   A4 (computed; the statistics language's maximum-entropy principle, register 1174, with the destination's mean address
-     as the constraint) The destination itself picks the weighting in the family: x = 0.014879, z = -0.000112 (relative)
-     or x = 0.029579, z = -0.000045 (absolute) -- G's ray, the tension's multiplier zero to within 1 % of G's.  It is a
+     as the constraint) The destination itself picks the weighting in the family: x = 0.014941, z = -0.000113 (relative)
+     or x = 0.029702, z = -0.000045 (absolute) -- G's ray, the tension's multiplier zero to within 1 % of G's.  It is a
      G-weighting of exponent about 1/67 (1/34), a number the record does not compute.  The control: other addresses near
      ours fitted the same way give |z|/x from 5 % to 67 % -- (5, -3), (-10, 10), (20, 0), (0, 20), (-30, -30), (40, 40)
      in (i, j) -- so landing on G's ray is the destination's own, not nearness to ours.  Under it position 2's address is
-     centred on 2a-2P but spread: log2 G over 139 (69) doublings; the destination family weighs 8.4e-5 (1.7e-4).
+     centred on 2a-2P but spread: log2 G over 139 (69) doublings; the destination family weighs 8.5e-5 (1.7e-4).
   A4b (computed) The trade along each ray, scanned in strength x: as x grows, position 2's G rises to the ceiling, its
      spread falls (about 2/x doublings on G's ray) and the destination's weight falls (about 2^(-x W) once the mean has
-     passed it): 7.6e-5, 8.0e-6, 3.6e-8, 1.8e-13, 2.1e-30, 2.6e-59 at x = 0.02, 0.05, 0.1, 0.2, 0.5, 1 (G's ray,
+     passed it): 7.6e-5, 8.2e-6, 3.8e-8, 2.0e-13, 2.8e-30, 4.5e-59 at x = 0.02, 0.05, 0.1, 0.2, 0.5, 1 (G's ray,
      relative).  Fixing position 2's G and carrying the destination trade against each other: to give 2a-2P a weight
      of 1e-3, G must be left spread over tens of doublings (one scanned strength, G's ray at x = 0.2 absolute, does both
      at the stated margins: a spread of 10 doublings and a weight of 7e-8).
@@ -118,7 +118,7 @@ def normalisable(a, b, floor):
 
 
 # ================================================================================ A2 the ensemble, exact sums
-def moments(a, b, floor, tail=60.0):
+def moments(a, b, floor, tail=59.6):
     """the ensemble 2^(a i + b j) x window share over item 233's plausible lattice: normaliser-free moments of (i, j), the
     destination's and position 1's weights.  For each i the j-tail below the floor's threshold is summed in closed form
     (geometric series with linear and quadratic terms); the finite rest term by term; i is cut where the weight has
@@ -307,7 +307,7 @@ def report(o):
                      r["ad"]["log2sigma"][1], r["ad"]["c1"][1], r["m"]["dest"], r["m"]["ours"]))
     print("\nA4b the strength scan (ray, floor, x): mean log2 G +- spread, curvature spread, 2a-2P's weight")
     for (ray, fl, x), r in sorted(o["r4b"].items()):
-        print("  %-8s %s x %.4f%s  log2 G %6.1f +- %5.1f  c1 +- %5.1f  2a-2P %.2e" % (
+        print("  %-8s %s x %.4f%s  log2 G %6.1f +- %5f  c1 +- %5f  2a-2P %.2e" % (
             ray, fl, x, " (fitted)" if r["fitted"] else (" (record)" if r["record"] else ""), r["ad"]["log2G"][0],
             r["ad"]["log2G"][1], r["ad"]["c1"][1], r["m"]["dest"]))
     c = o["cy"]
@@ -331,11 +331,11 @@ def checks(o):
     ok = len(r2) == 11 and ("1/sigma", "abs") not in r2
     ok &= all(r["ceiling"] - r["ad"]["log2G"][0] < 12 for r in r2.values())
     g = r2[("G", "rel")]
-    ok &= "%.2f" % g["ad"]["log2G"][0] == "193.94" and "%.2f" % r2[("G", "abs")]["ad"]["log2G"][0] == "95.62"
-    ok &= "%.2e" % g["m"]["dest"] == "2.62e-59" and "%.2e" % r2[("kappa5^4", "rel")]["m"]["dest"] == "1.29e-174"
+    ok &= "%.2f" % g["ad"]["log2G"][0] == "193.17" and "%.2f" % r2[("G", "abs")]["ad"]["log2G"][0] == "95.09"
+    ok &= "%.2e" % g["m"]["dest"] == "4.53e-59" and "%.2e" % r2[("kappa5^4", "rel")]["m"]["dest"] == "5.64e-174"
     ok &= all(r["m"]["dest"] < 1e-14 and r["m"]["ours"] < r["m"]["dest"] for r in r2.values())
     add("A2 every record weighting puts position 2's G within 12 doublings of its ceiling (2^W relative, 2^(W/2) "
-        "absolute): G's weight 193.94 / 95.62; 2a-2P weighs 2.62e-59 (G) to 1.29e-174 (kappa5^4) and below 1e-14 in all", ok)
+        "absolute): G's weight 193.17 / 95.09; 2a-2P weighs 4.53e-59 (G) to 5.64e-174 (kappa5^4) and below 1e-14 in all", ok)
     gov = {k: (r["ad"]["log2G"][1] <= GOVERN_G, r["ad"]["c1"][1] <= GOVERN_C1) for k, r in r2.items()}
     ok = all(gov[(n, f)] == (True, False) for n in ("G", "m1") for f in ("rel", "abs"))
     ok &= all(gov[(n, f)] == (True, True) for n in ("kappa5^4", "G5", "l5") for f in ("rel", "abs"))
@@ -349,15 +349,15 @@ def checks(o):
         "9.1 / 19.3 against 56.9 makes the thresholds immaterial", ok)
     r4 = o["r4"]
     rel, abs_ = r4["rel"]["named"], r4["abs"]["named"]
-    ok = "%.6f" % rel["x"] == "0.014879" and "%.6f" % abs_["x"] == "0.029579"
+    ok = "%.6f" % rel["x"] == "0.014941" and "%.6f" % abs_["x"] == "0.029702"
     ok &= abs(rel["z"]) < 0.01 * rel["x"] and abs(abs_["z"]) < 0.01 * abs_["x"] and rel["cov_pd"] and abs_["cov_pd"]
     ok &= abs(r4["rel"]["universes"]["x"] - rel["x"]) < 5e-6 and abs(r4["abs"]["universes"]["x"] - abs_["x"]) < 1.1e-5
-    ok &= "%.1e" % rel["m"]["dest"] == "8.4e-05" and "%.1e" % abs_["m"]["dest"] == "1.7e-04"
+    ok &= "%.1e" % rel["m"]["dest"] == "8.5e-05" and "%.1e" % abs_["m"]["dest"] == "1.7e-04"
     ok &= rel["ad"]["log2G"][1] > 100 and abs_["ad"]["log2G"][1] > 60
     ctrl = [abs(solve(t, "rel")["z"]) / solve(t, "rel")["x"] for t in ((5, -3), (-10, 10), (20, 0), (0, 20))]
     ok &= abs(rel["z"]) / rel["x"] < 0.01 and min(ctrl) > 0.05
-    add("A4 the destination's mean address picks G's ray (|z| < 1 % of x): x = 0.014879 relative, 0.029579 absolute (the "
-        "six universes within 4.9e-6 / 1.0e-5); 2a-2P then weighs 8.4e-5 / 1.7e-4 and log G spreads over > 100 / 60 doublings; "
+    add("A4 the destination's mean address picks G's ray (|z| < 1 % of x): x = 0.014941 relative, 0.029702 absolute (the "
+        "six universes within 4.9e-6 / 1.0e-5); 2a-2P then weighs 8.5e-5 / 1.7e-4 and log G spreads over > 100 / 60 doublings; "
         "control: other addresses near ours give |z|/x > 5 %", ok)
     sc = o["r4b"]
     ok = True
@@ -368,10 +368,10 @@ def checks(o):
             ok &= all(p["ad"]["log2G"][0] < q["ad"]["log2G"][0] and p["ad"]["log2G"][1] > q["ad"]["log2G"][1]
                       and p["m"]["dest"] > q["m"]["dest"] for p, q in zip(seq, seq[1:]))
     gr = [sc[("G", "rel", x)] for x in SCAN]
-    ok &= ["%.1e" % r["m"]["dest"] for r in gr] == ["7.6e-05", "8.0e-06", "3.6e-08", "1.8e-13", "2.1e-30", "2.6e-59"]
+    ok &= ["%.1e" % r["m"]["dest"] for r in gr] == ["7.6e-05", "8.2e-06", "3.8e-08", "2.0e-13", "2.8e-30", "4.5e-59"]
     ok &= all(abs(r["ad"]["log2G"][1] * x / 2.04 - 1) < 0.02 for r, x in zip(gr, SCAN) if x >= 0.1)
     add("A4b the trade, on both rays and both floors: from the fitted strength up, mean log G rises, its spread falls and "
-        "2a-2P's weight falls; on G's ray (relative) 7.6e-5 ... 2.6e-59 at x = 0.02 ... 1, the spread 2.04/x to 2 %", ok)
+        "2a-2P's weight falls; on G's ray (relative) 7.6e-5 ... 4.5e-59 at x = 0.02 ... 1, the spread 2.04/x to 2 %", ok)
     c = o["cy"]
     ok = c["targets"] == [] and bool(c["run"]["verdicts"])
     ok &= any(any("destination-fitted" in n for n in v) for k, v in c["cells"].items() if k[2] == 1)

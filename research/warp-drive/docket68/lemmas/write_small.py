@@ -31,14 +31,14 @@ First headed "... not verified by a separate session ...".
             T >= (3/2)(5 N ln2/Z)^(1/3) - 1 clocks of r_h/c          (d = 3, on the plane)
      -- at equal Z one third of the record's ball, (9/2)(5 N ln2/Z)^(1/3) in clocks of m/c, each end in its own clock.
      [Verifier, item 264: "one third" is a clock convention -- m/c = 1/(4 c kappa) there, r_h/c = 1/(c kappa) here; in
-     horizon radii the ratio is 2/3, in units of 1/kappa 4/3 (computed, S5); physically the small end's ball is 1.9e7
-     times the record's (7.5e-16 m against 4.0e-23 m) and its write as much longer in seconds (computed, S5).]
+     horizon radii the ratio is 2/3, in units of 1/kappa 4/3 (computed, S5); physically the small end's ball is 1.7e7
+     times the record's (6.85e-16 m against 4.0e-23 m) and its write as much longer in seconds (computed, S5).]
      Z is fixed by the gas's own temperature: at the bound 4E/(3S) = hbar c/(pi r_h), twice the hole's Hawking
-     temperature, 5.6 TeV at the example README -- every Standard Model species is lighter, so Z >= 106.75 (the plane's
+     temperature, 6.15 TeV at the example README -- every Standard Model species is lighter, so Z >= 106.75 (the plane's
      species; at R << ell the graviton is five-dimensional, not a field of the plane, and enters V2).  At the example
      README: 66,980 clocks (Z = 106.75); the record's Z = 108.75 gives 66,567.06 = (199,702.19 + 2)/3 - 1, exactly.
-     The count carries no ell: r_h/l5 is fixed by N (C3 F4).  In seconds at ell = 13.964 um (clock r_h/c = 3.74e-29 s):
-     2.5e-24 s, and at every ell as ell^(1/3).  Self-gravity at the start: (r_h/R)^2 = 2.2e-10; R/ell = 5.4e-11.
+     The count carries no ell: r_h/l5 is fixed by N (C3 F4).  In seconds at ell = 10.607 um (clock r_h/c = 3.41e-29 s):
+     2.28e-24 s, and at every ell as ell^(1/3).  Self-gravity at the start: (r_h/R)^2 = 2.2e-10; R/ell = 6.5e-11.
      [Verifier, item 264: three of O3-WRITE's twelve hypotheses were left unnamed.  H-EXACT-ENERGY-AT-BOUND (G1) is
      replaced by C2's R1 count -- the count carries R1, which item 258 records as resting on convention-consistency:
      under R2 (one side) 1 + T halves and the head is 33,490 clocks (computed, S5).  H-WRITE-IN-STATIC-HOLD is carried
@@ -355,10 +355,10 @@ def checks(o):
     e = o["ex"]
     ok = "%.0f" % e["head"] == "66980" and abs(e["record_z"] - ((o["record"] + 2) / 3 - 1)) < 1e-6
     ok &= "%.2f" % e["record_z"] == "66567.06" and "%.2f" % o["record"] == "199702.19"
-    ok &= 5.5e3 < o["sec"]["tgas_GeV"] < 5.7e3 and e["self_grav"] < 3e-10 and e["R_over_ell"] < 1e-10
-    ok &= "%.2g" % e["sec"][o["sec"]["ell_max"]] == "2.5e-24"
+    ok &= 6.1e3 < o["sec"]["tgas_GeV"] < 6.2e3 and e["self_grav"] < 3e-10 and e["R_over_ell"] < 1e-10
+    ok &= "%.2g" % e["sec"][o["sec"]["ell_max"]] == "2.3e-24"
     add("S3b at the example README: 66,980 clocks (Z = 106.75); the record's Z gives 66,567.06 = (199,702.19 + 2)/3 - 1; "
-        "gas at 5.6 TeV; (r_h/R)^2 < 3e-10; 2.5e-24 s at ell = 13.964 um", ok)
+        "gas at 6.15 TeV; (r_h/R)^2 < 3e-10; 2.28e-24 s at ell = 10.607 um", ok)
     ok = "%.4g" % e["v2"] == "1.251e+04" and "%.4g" % e["v3"] == "1.253e+04" and "%.3g" % e["v4"] == "39.6"
     ok &= "%.4g" % e["v5"] == "2.658e+04" and e["v2"] < e["v3"] < e["v3_one_side"] < e["head"]
     ok &= "%.3e" % e["v3_one_side"] == "1.490e+04"
@@ -375,11 +375,11 @@ def checks(o):
     ok = "%.0f" % v["head_r2"] == "33490" and "%.3e" % v["v2_one"] == "1.486e+04"
     ok &= "%.2g" % v["z_v3"] == "6.8e+12" and "%.2g" % v["z_v3_one"] == "5.7e+12" and v["head_fits"]
     ok &= "%.2g" % v["zero_at"] == "3.2e+16"
-    ok &= v["in_radii"] == sp.Rational(2, 3) and v["in_kappa"] == sp.Rational(4, 3) and "%.2g" % v["R_ratio"] == "1.9e+07"
-    ok &= "%.2g" % v["R_small"] == "7.5e-16" and "%.2g" % v["R_rec"] == "4e-23"
+    ok &= v["in_radii"] == sp.Rational(2, 3) and v["in_kappa"] == sp.Rational(4, 3) and "%.2g" % v["R_ratio"] == "1.7e+07"
+    ok &= "%.2g" % v["R_small"] == "6.8e-16" and "%.2g" % v["R_rec"] == "4e-23"
     add("S5 (item 264) R2's head 33,490; V2 over one side 1.486e4; V3 outlasts the life above Z = 6.8e12 (5.7e12 one "
         "side) while the head fits at every Z (to 3.2e16, where its floor is 0); the ball 2/3 of the record's in horizon "
-        "radii, 4/3 in 1/kappa, 1.9e7 in metres", ok)
+        "radii, 4/3 in 1/kappa, 1.7e7 in metres", ok)
     return res
 
 

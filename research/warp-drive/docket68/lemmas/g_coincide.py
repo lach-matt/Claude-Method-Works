@@ -22,10 +22,10 @@ i_oneway.py follow it.]
      position 2's tension plus static matter is tau2: with 139 (1) kept it is -tau1/4, negative.
   G3 (computed; standard H0) Matter that is not static gravitates on the one sheet both universes share: the
      coincident sheet's Friedmann form (like decaying sides, e_positive E3) gives H^2 = (8 pi G/3)(rho/c^2)(1 +
-     rho/(2 sigma)).  At rho = sigma/4 = 3.7e52 J/m^3, H = 1.6e13 s^-1 -- 7.4e30 times our H0 (67.4 km/s/Mpc, Planck
-     2018, standard, not READ here), at ell = 13.964 um, the largest the table-top bound allows; a smaller ell raises
+     rho/(2 sigma)).  At rho = sigma/4 = 6.42e52 J/m^3, H = 2.1e13 s^-1 -- 9.7e30 times our H0 (67.4 km/s/Mpc, Planck
+     2018, standard, not READ here), at ell = 10.607 um, the largest the table-top bound allows; a smaller ell raises
      sigma and H with it.  So position 2's matter at sigma/4 cannot be spread over its sheet; within the README's
-     2.0e-15 m of the face (e_positive E7) it is the README itself.
+     1.7e-15 m of the face (e_positive E7) it is the README itself.
   G4 (computed) The rays.  At the coincidence every null ray through position 2's sheet crosses ours at the same
      point, and its share is the composite's: tension tau1 + tau2 = +1 of the one-plane value (b5_positive B5a),
      share e sin a > 0 on every ray -- with no matter on position 2's sheet at all.  183's pair ("never violated as a
@@ -213,8 +213,8 @@ def checks(o):
     add("G2 at r = 0, C_r = (24 M^3)^2/tau2; 139 (1)'s quarter is gamma = 5/4, tau2 = -tau1/4, C_r < 0; a positive "
         "static total gives gamma in (1/2, 1) and C_r > 0", ok)
     ex = o["ex"]
-    ok = "%.2g" % ex["quarter"] == "3.7e+52" and "%.2g" % ex["H"] == "1.6e+13" and "%.2g" % ex["over_H0"] == "7.4e+30"
-    add("G3 position 2's matter at sigma/4 spread over the shared sheet: H = 1.6e13 s^-1 = 7.4e30 H0", ok)
+    ok = "%.2g" % ex["quarter"] == "6.4e+52" and "%.2g" % ex["H"] == "2.1e+13" and "%.2g" % ex["over_H0"] == "9.7e+30"
+    add("G3 position 2's matter at sigma/4 spread over the shared sheet: H = 2.1e13 s^-1 = 9.7e30 H0", ok)
     ry = o["ry"]
     add("G4 the composite's tension is +1 of the one-plane value; every ray's share is (sin a) > 0",
         ry["e"] == 1 and sp.simplify(ry["share"] - sp.sin(sp.Symbol("a", positive=True))) == 0 and ry["positive"])

@@ -15,24 +15,24 @@ separate session); 2026-10-14.
      fourth root.
   E2 (computed) The family's two ends meet at N_L = (pi^2/(2 ln2))(ell/l_P)^2, which is exactly pi N^2/ln2: the small end
      is a README with fewer bits than that CFT's count of degrees of freedom, the large end one with more.
-  E3 (computed) ell's window, as the record holds it: at most 13.964 um (the table-top floor on sigma, B6P-SCALE, from
-     Adelberger et al. and Maartens-Koyama (41), READ in b6p_scale); at least 22.4 l_P for a classical bulk (m1_large,
-     w <= 189.9), and 8.5415 m1 = 2.0 l_P on positivity (item 197, sigma_cypher W1).  sigma^(1/4) runs from 9.18e3 GeV at
-     the ceiling to 1.80e18 GeV at the classical floor; N runs from 1.08e30 to 28.
+  E3 (computed) ell's window, as the record holds it: at most 10.607 um (the table-top floor on sigma, B6P-SCALE, from
+     Tan et al. 2020 and Maartens-Koyama (41), READ in b6p_scale; 13.964 um until 624); at least 22.4 l_P for a
+     classical bulk (m1_large, w <= 189.9), and 8.5415 m1 = 2.0 l_P on positivity (item 197, sigma_cypher W1).
+     sigma^(1/4) runs from 1.05e4 GeV at the ceiling to 1.80e18 GeV at the classical floor; N runs from 8.23e29 to 28.
   [Item 381 (ell_positivity Y1-Y5): the positivity floor ell > 8.5415 m1 = 2.0 l_P is item 197's, for position 2's
      plane held at a depth; under 275 the planes coincide everywhere, the floor has no premise and is withdrawn, and
      B5a holds at every ell.  Kept as written; the window's change is put to M.]
   E4 (computed) The theorem's headline small-end numbers take ell at its ceiling.  For the identity-core README
-     (N = 2.7426e15): r_h = 1.12008e-20 m x (ell/ceiling)^(1/3), E = 1.2810e9 J x (ell/ceiling)^(-1/3), r_h/ell =
-     8.0e-16 x (ell/ceiling)^(-2/3), the classical core r_c = 7.09e-23 m x (ell/ceiling)^(1/3).  No row's status turns
+     (N = 2.7426e15): r_h = 1.02198e-20 m x (ell/ceiling)^(1/3), E = 1.4040e9 J x (ell/ceiling)^(-1/3), r_h/ell =
+     9.6e-16 x (ell/ceiling)^(-2/3), the classical core r_c = 6.47e-23 m x (ell/ceiling)^(1/3).  No row's status turns
      on these values: the rows are proved in N and ell.
   E5 (computed) The interior.  273's region begins at the Planck curvature (360 (c)), which in units of ell is
-     (ell/l5)^4 = (ell/l_P)^(8/3): 6.77e79 at the ceiling, 3.99e3 at the classical floor.  The runs reach 2.5e3, which is
+     (ell/l5)^4 = (ell/l_P)^(8/3): 3.25e79 at the ceiling, 3.99e3 at the classical floor.  The runs reach 2.5e3, which is
      (ell/l_P)^(8/3) at ell = 18.8 l_P, below the classical floor: for no ell in the window does an evolution so far
      reach the Planck curvature.  The interior problem in units of ell depends on r0/ell alone; ell sets only how far
      it must be carried.
-  E6 (computed) The large end: its start at m = ell/1.596 (1.18e22 kg at the ceiling), its corrections (ell/r0)^2, the
-     Earth's cap at r0/ell = 635 at the ceiling (372), and the Earth's own README on the small end for every ell above
+  E6 (computed) The large end: its start at m = ell/1.596 (8.95e21 kg at the ceiling), its corrections (ell/r0)^2, the
+     Earth's cap at r0/ell = 836 at the ceiling (372), and the Earth's own README on the small end for every ell above
      0.584 nm (earth_cap K5).  Position 2's bulk at 139 (1)'s quarter has 2 ell (k_R = k_L/2).
   E7 (computed) The ledger: the small end's E for the identity core stays under the assembly ceiling 1.1947e10 J (T3s,
      no sink) only for ell >= 17.2 nm -- informational, since item 239 set the ceiling aside as the build's need.
@@ -65,7 +65,7 @@ RULINGS = os.path.join(D68, "M-RULINGS-2026-10-03.md")
 MUT = {}
 WORDS = ((378, "Everything comes down to ℓ"),)
 HHR = ("l^3/G = 2N^2/pi", "G4 = G/l", "l = lambda^(1/4) l_s")     # hep-th/0003052 (2.2), (2.17), (2.1), READ
-N_CORE = 2.7426e15                       # the identity-core README behind the theorem's 1.12008e-20 m (item 108)
+N_CORE = 2.7426e15                       # the identity-core README behind the theorem's 1.02198e-20 m (item 108)
 A_CEIL = 1.1947e10                       # T3's assembly ceiling, J
 RUNS_K = 2.5e3                           # the curvature the large end's interior runs reach, ell^-4 (README C4)
 FLOOR_LP, POS_M1, START = 22.4, 8.5415, 1.596
@@ -156,26 +156,26 @@ def checks(o):
     w = o["win"]
     add("E0 378 verbatim inside its own item", all(" ".join(t.split()) in _item(n) for n, t in WORDS))
     add("E2 N_L is exactly pi N^2/ln2 with HHR's N^2 = (pi/2)(ell/l_P)^2", abs(o["NL_over"] - 1) < 1e-12)
-    add("E3 the window: 8.640e29 l_P (N 1.08e30, 9.18e3 GeV) to 22.4 l_P (N 28.1, 1.80e18 GeV); positivity 2.0 l_P",
-        "%.3e" % w["ceiling"]["lp"] == "8.640e+29" and "%.2e" % w["ceiling"]["N"] == "1.08e+30"
-        and "%.3g" % w["ceiling"]["gev"] == "9.18e+03" and "%.3g" % w["floor"]["N"] == "28.1"
+    add("E3 the window: 6.563e29 l_P (N 8.23e29, 1.05e4 GeV) to 22.4 l_P (N 28.1, 1.80e18 GeV); positivity 2.0 l_P",
+        "%.3e" % w["ceiling"]["lp"] == "6.563e+29" and "%.2e" % w["ceiling"]["N"] == "8.23e+29"
+        and "%.3g" % w["ceiling"]["gev"] == "1.05e+04" and "%.3g" % w["floor"]["N"] == "28.1"
         and "%.3g" % w["floor"]["gev"] == "1.8e+18" and "%.2g" % w["positivity"]["lp"] == "2")
-    add("E4 the headline small-end numbers are the ceiling's: 1.12008e-20 m, 1.2810e9 J, 8.0e-16, 7.09e-23 m; powers "
-        "1/3, -1/3, 1/3", "%.5e" % o["rh"] == "1.12008e-20" and "%.4e" % o["E"] == "1.2810e+09"
-        and "%.1e" % o["q"] == "8.0e-16" and "%.3g" % o["rc"] == "7.09e-23" and abs(o["pw_rh"] - 1 / 3) < 1e-9
+    add("E4 the headline small-end numbers are the ceiling's: 1.02198e-20 m, 1.4040e9 J, 9.6e-16, 6.47e-23 m; powers "
+        "1/3, -1/3, 1/3", "%.5e" % o["rh"] == "1.02198e-20" and "%.4e" % o["E"] == "1.4040e+09"
+        and "%.1e" % o["q"] == "9.6e-16" and "%.3g" % o["rc"] == "6.47e-23" and abs(o["pw_rh"] - 1 / 3) < 1e-9
         and abs(o["pw_E"] + 1 / 3) < 1e-9 and abs(o["pw_rc"] - 1 / 3) < 1e-9)
-    add("E5 the Planck span 6.77e79 at the ceiling, 3.99e3 at the floor; the runs' reach is 18.8 l_P, below the floor",
-        "%.3g" % w["ceiling"]["span"] == "6.77e+79" and "%.3g" % w["floor"]["span"] == "3.99e+03"
+    add("E5 the Planck span 3.25e79 at the ceiling, 3.99e3 at the floor; the runs' reach is 18.8 l_P, below the floor",
+        "%.3g" % w["ceiling"]["span"] == "3.25e+79" and "%.3g" % w["floor"]["span"] == "3.99e+03"
         and "%.3g" % o["ell_reach"] == "18.8" and o["ell_reach"] < FLOOR_LP)
-    add("E6 the large end's start 1.18e22 kg, the Earth's cap at 635 ell, the Earth's README small-end above 0.584 nm",
-        "%.3g" % o["m_start"] == "1.18e+22" and round(o["earth_q"]) == 635
+    add("E6 the large end's start 8.95e21 kg, the Earth's cap at 836 ell, the Earth's README small-end above 0.584 nm",
+        "%.3g" % o["m_start"] == "8.95e+21" and round(o["earth_q"]) == 836
         and "%.3g" % o["earth_readme_ell"] == "5.84e-10")
     add("E7 the ledger's no-sink condition at the small end needs ell >= 17.2 nm", "%.3g" % o["ell_A"] == "1.72e-08")
     s = o["scales"]
-    add("E8 TeV 1.18 mm; GUT 1.18e-29 m (span 4.3e15); reduced Planck 12.3 l_P; the dark-energy length 88.1 um, 6.31x",
+    add("E8 TeV 1.18 mm; GUT 1.18e-29 m (span 4.3e15); reduced Planck 12.3 l_P; the dark-energy length 88.1 um, 8.31x",
         "%.3g" % s["TeV"]["ell"] == "0.00118" and "%.3g" % s["GUT"]["ell"] == "1.18e-29"
         and "%.2g" % s["GUT"]["span"] == "4.3e+15" and "%.3g" % s["reduced Planck"]["lp"] == "12.3"
-        and "%.3g" % o["Ld"] == "8.81e-05" and "%.3g" % o["Ld_ratio"] == "6.31")
+        and "%.3g" % o["Ld"] == "8.81e-05" and "%.3g" % o["Ld_ratio"] == "8.31")
     return res
 
 

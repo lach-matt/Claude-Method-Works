@@ -10,15 +10,15 @@ not verified; not seated.
   G1 (computed) The 26 enter the face's physics through one door: the species count Z, the particles lighter than the
      face's temperature.  The carrier at the bound has kT = (8/3) kT_H (source_capacity S6), kT_H = hbar c/(4 pi r0)
      on the 4D plane and hbar c/(2 pi r_h) on the 5D hole (hbar c = 197.3269804 MeV fm, PDG 2024 table 1.1, READ).
-     Small end (r_h = 1.12008e-20 m): kT = 7.5 TeV, every Standard Model species free, Z = 106.75 -- the record's
-     figure (standard count: 28 bosonic, 90 fermionic at 7/8).  Large end: kT = 1.5e-4 eV at r0 = 20 ell and 4.7e-6 eV
+     Small end (r_h = 1.02198e-20 m): kT = 8.2 TeV, every Standard Model species free, Z = 106.75 -- the record's
+     figure (standard count: 28 bosonic, 90 fermionic at 7/8).  Large end: kT = 2.0e-4 eV at r0 = 20 ell and 4.7e-6 eV
      at the Earth cap -- below the electron by nine orders and below the two heavier neutrinos (m2 >= 8.65 meV, m3 >=
      50.1 meV from NuFIT 6.0's splittings): Z = 2 (the photon), or 3.75 if the lightest neutrino, whose mass no one
      has measured, lies below kT.  The graviton is not counted, as in 386's Z = 2.
   G2 (computed) Position 2's side.  Its face is the same in its own Planck units (address26 A5), so its temperature
      over its own Planck energy is the same; a species counts there iff its mass over position 2's Planck mass lies
      below that, which on the lattice is D_i < D_i* = log2((kT/E_P) / (m_i/m_P)_ours) for each mass axis.  At the large
-     end D* for the electron is -31.7 doublings: a position 2 emits electrons from its face only if its electron is
+     end D* for the electron is -31.3 doublings: a position 2 emits electrons from its face only if its electron is
      2^31.7 times lighter (relative to its Planck mass) than ours.  Z2 is a step function of position 2's mass
      coordinates, nothing else.
   G3 (computed; a finding, recorded beside source_capacity, not repaired) The record's large-end figures at Z = 108.75
@@ -31,7 +31,7 @@ not verified; not seated.
          READ, 143's text: only gravity crosses), so it sees sigma, Lambda and E(N), and the other 25 live on the
          planes.  The synchronization model stands unchanged.
      (b) The 26 through Z: the write's least time, the face's life, the Hawking loss over the write (its 2 % share
-         Z-free), and ARRIVAL's clocks -- at the large end set by whether the lightest neutrino is below 1.5e-4 eV.
+         Z-free), and ARRIVAL's clocks -- at the large end set by whether the lightest neutrino is below 2.0e-4 eV.
      (c) Position 2's 26: what position 2 builds (240), whether the README's object can be reconstructed from its
          stock (24, 136 H), the copy's survival (240), and its own Z2 (G2).  Reachable is every position (427, 431
          (2)); reconstructible is a region of the lattice, not yet measured.
@@ -62,8 +62,8 @@ MUT = set()
 WORDS = ((433, "consider how the new navigation coordinates bear on the very work we are doing"),
          (436, "Thank you. Please continue"))
 HBARC_EV_M = 197.3269804e-9              # eV m (PDG 2024 table 1.1: 197.3269804 MeV fm)
-ELL = 13.964e-6                          # ell at its table-top ceiling (earth_cap K3)
-HOLES = {"small end (5D, r_h = 1.12008e-20 m)": (1.12008e-20, 5), "large end, r0 = 20 ell": (20 * ELL, 4),
+ELL = 10.607e-6                          # ell at its table-top ceiling (earth_cap K3; 624)
+HOLES = {"small end (5D, r_h = 1.02198e-20 m)": (1.02198e-20, 5), "large end, r0 = 20 ell": (20 * ELL, 4),
          "large end, the Earth cap (r0 = 8.870 mm)": (8.870e-3, 4)}
 E_P_EV = 1.22089e28                      # the Planck energy (CODATA 2018, scipy), eV
 # (species, mass in eV, bosonic dof, fermionic dof); masses READ (PDG 2026 data file; NuFIT 6.0 splittings); the
@@ -140,16 +140,16 @@ def selftest(quiet=False):
         if not quiet:
             print(s, flush=True)
     w = words(); ok.append(w); say("G0 M's words verbatim inside 433 and 436: %s" % w)
-    Ts = kT(1.12008e-20, 5)
+    Ts = kT(1.02198e-20, 5)
     g1s = abs(Z(Ts, True) - 106.75) < 1e-9 and Ts > 1e12
     ok.append(g1s); say("G1 small end: kT = %.3g eV, every species free, Z = 106.75 (the record's): %s" % (Ts, g1s))
     Tl, Te = kT(20 * ELL, 4), kT(8.870e-3, 4)
-    g1l = (Z(Tl, False) == 2 and Z(Tl, True) == 3.75 and Z(Te, False) == 2 and abs(Tl - 1.5e-4) < 0.05e-4
+    g1l = (Z(Tl, False) == 2 and Z(Tl, True) == 3.75 and Z(Te, False) == 2 and abs(Tl - 1.97e-4) < 0.05e-4
            and abs(Te - 4.7e-6) < 0.1e-6)
     ok.append(g1l)
     say("G1 large end: kT = %.2g and %.2g eV, Z = 2 or 3.75 by the lightest neutrino: %s" % (Tl, Te, g1l))
     th = thresholds(Tl)
-    g2 = abs(th["e"] - (-31.7)) < 0.05 and all(v < 0 for v in th.values())
+    g2 = abs(th["e"] - (-31.3)) < 0.05 and all(v < 0 for v in th.values())
     ok.append(g2); say("G2 position 2's thresholds: the electron at %.1f doublings, all species below ours: %s"
                        % (th["e"], g2))
     g3 = abs(stale(108.75) - 0.0717) < 1e-4 and abs(stale(2) - 3.90) < 0.005 and abs(stale(3.75) - 2.08) < 0.005

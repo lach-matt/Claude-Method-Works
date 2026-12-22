@@ -40,8 +40,8 @@ the record of the two-way reading, its computations (the junction's law, the cro
      (m1p2x_fifth F1), whether position 2's own infalling matter pairs it on those rays (183) not computed.
 
 What this does not show.
-  - The proof 139 (2) orders: that position 2's matter has rho >= sigma/4 -- sigma/4 = 3 c^4/(16 pi G ell^2) = 3.7e52
-    J/m^3 at ell = 13.964 um (computed, W5), 1.8e18 times nuclear matter's 2.07e34 J/m^3 (2.3e17 kg/m^3 c^2): the
+  - The proof 139 (2) orders: that position 2's matter has rho >= sigma/4 -- sigma/4 = 3 c^4/(16 pi G ell^2) = 6.42e52
+    J/m^3 at ell = 10.607 um (computed, W5), 3.1e18 times nuclear matter's 2.07e34 J/m^3 (2.3e17 kg/m^3 c^2): the
     plane's own scale, not ordinary matter's.  The index places the requirement; it does not meet it.
   - The pairing of the falling junction by position 2's infalling matter along in-plane rays (183).
   - Which value of m2 M takes; 202 bears on m2 = 2.
@@ -194,8 +194,8 @@ def checks(o):
         "(1) and the leg); never with m2 = 0", ok)
     ok = c5["reached"] and all(h[4] == 2 for h in c5["holders"])
     add("W4 the all-five cell (with the junctions' own null energy) only by m2 = 2 -- reading (A) renamed", ok)
-    add("W5 sigma/4 = 3.7e52 J/m^3 at ell = 13.964 um, 1.8e18 x nuclear matter",
-        "%.2g" % o["w5"]["quarter"] == "3.7e+52" and "%.2g" % o["w5"]["ratio"] == "1.8e+18")
+    add("W5 sigma/4 = 6.42e52 J/m^3 at ell = 10.607 um, 3.1e18 x nuclear matter",
+        "%.2g" % o["w5"]["quarter"] == "6.4e+52" and "%.2g" % o["w5"]["ratio"] == "3.1e+18")
     return res
 
 

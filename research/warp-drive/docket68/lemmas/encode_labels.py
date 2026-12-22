@@ -278,7 +278,7 @@ def selftest(quiet=False):
     n, c = copper_block()
     dec = decode_crystal(c)
     c3 = (n == 27662517 and len(c) == 174 and dec[0] == "cF" and dec[3] == (n, n, n) and dec[5]
-          and dec[2] == [(29, (0, 0, 0))] and abs(e_small(len(c)) - 2.04) < 0.01)
+          and dec[2] == [(29, (0, 0, 0))] and abs(e_small(len(c)) - 2.23) < 0.01)
     ok.append(c3); say("C3 1 cm^3 copper: %d cells a side, %d bits, decoded exactly: %s" % (n, len(c), c3))
     d, per, N, E, mc2 = real_piece()
     c4 = 1.2e21 < N < 1.6e21 and 0.005 < E / mc2 < 0.02 and N < 1.37e24

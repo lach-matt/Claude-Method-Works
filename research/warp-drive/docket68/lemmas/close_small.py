@@ -75,10 +75,10 @@ exact where marked; READ where marked; deduced where marked; not verified by a s
      write's floor (K5), its energy radiated into our universe -- no negative null energy in our exterior beyond the
      emission's own, and nothing of E crosses. 158 (2) no longer times the hold: the face standing (334) lasts the life.
      115 (a)'s "energy moved" is given up for position 1's horizon, which still ends (109). Position 2's face, past
-     outer (K2), closes within 33.6 clocks (c_junction J1), its release position 2's own energy (110, 111 (a), 240): the
+     outer (K2), closes within 33.4 clocks (c_junction J1), its release position 2's own energy (110, 111 (a), 240): the
      energy plane 2 read while its face held, which the build uses exactly. What crosses is the README. So the CLOSE row
      at the small end is closed on M's ruling (computed: the life and the floor, K5; the open period, c_junction J1).
-     [Items 387-389: J1's 33.6 clocks is the period where the junction rises: 139 (1)'s quarter, or any sigma2 below
+     [Items 387-389: J1's 33.4 clocks is the period where the junction rises: 139 (1)'s quarter, or any sigma2 below
      ours (junction_own G3). At a destination at its own sigma equal to ours there is no junction. Position 2's face
      then ends 2 clocks after the README's last part -- the reflection of our face's birth, 109 (junction_own G8). Either
      way it closes, and K9 stands.]
@@ -310,9 +310,9 @@ def checks(o):
         and e["path"][-1] == "position 2's exterior" and e["release"] == "position 2's exterior" and e["net"] == 0)
     rul336 = rul.split("336. **")[-1]
     add("K9 (item 336) M's answer \"I think it is B\", seated M-ENERGY-STAYS: our face closes by Hawking emission after "
-        "its life, 1.28e10 writes, the energy ours; position 2's face within 33.6 clocks",
+        "its life, 1.28e10 writes, the energy ours; position 2's face within 33.4 clocks",
         "I think it is B" in rul336 and "Seated as M's: M-ENERGY-STAYS" in rul336 and d["ratio"] > 1e10
-        and o["k9"]["close_clocks"] == d["life"] and "%.1f" % o["k9"]["open2"] == "33.6")
+        and o["k9"]["close_clocks"] == d["life"] and "%.1f" % o["k9"]["open2"] == "33.4")
     return res
 
 

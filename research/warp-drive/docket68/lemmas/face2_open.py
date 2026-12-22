@@ -2,7 +2,7 @@
 """face2_open.py -- item 489 (F1 of the 488 verification): position 2's face over its open period, on 390.
 
 M, 390: "it closes when there is nothing contained within the corridor" (M-CLOSES-WHEN-EMPTY); 427: "Destination with
-any sigma is supposed to be reachable" -- the junction model of position 2's face (c_junction J1, its 33.6 clocks)
+any sigma is supposed to be reachable" -- the junction model of position 2's face (c_junction J1, its 33.4 clocks)
 withdrawn as the board's.  Six rows still rested on J1's period (O2's S6, O3s, B4ds D5/D15, E2us, E2xs, CLOSEs) and the
 large end's on J2's 4 clocks (O3, M1P2x, E2u, E2x, CLOSE).  Here the period is computed on 390 and the face is held
 against established physics over it.  Labels: computed (exact unless marked), deduced, READ, estimate.
@@ -19,14 +19,14 @@ against established physics over it.  Labels: computed (exact unless marked), de
   whole at its end -- and are withdrawn: position 2's face is open only for the release, at most 2 r_h/c, and holds
   (face2_release.py).  W1 (the write), W3's rates and W4's t_q stand and are used there.]
   W2 (computed, exact on 390 and junction_own G10) Position 2's face is open exactly while the README is within it:
-     from the first part's emergence to the last part's, T_open = tau_w -- 8.63e14 clocks (3.2e-14 s) at the example,
-     1.5e67 clocks of GM/c^3 (2.2e56 s) at the Earth cap.  J1's 33.6 clocks and J2's 4 are not its period.
+     from the first part's emergence to the last part's, T_open = tau_w -- 8.63e14 clocks (2.9e-14 s) at the example,
+     1.5e67 clocks of GM/c^3 (2.2e56 s) at the Earth cap.  J1's 33.4 clocks and J2's 4 are not its period.
   W3 (READ, computed) A perturbation from position 2.  Barcelo, Carballo-Rubio and Garay, JHEP 01 (2016) 157
      (arXiv:1511.00633, READ): a white-hole face open long is unstable to imperceptibly small perturbations; on the
      criterion the record used (c_junction J2), an inflow epsilon crossing near the face at age t forms a trapped surface
-     once epsilon e^(kappa t) reaches 0.28 E -- 63.0 clocks for 1 eV at the example.  The expected number of perturbing
-     particles over T_open, onto the capture disc pi (2 r_h)^2: blackbody photons 2.1e-36 (3 K) to 7.7e-8 (1e10 K), air
-     6.4e-25, a metal's electrons 1.3e-15, inside a nucleus 0.43; at the Earth cap's 8.9 mm face over 2.2e56 s, every
+     once epsilon e^(kappa t) reaches 0.28 E -- 63.1 clocks for 1 eV at the example.  The expected number of perturbing
+     particles over T_open, onto the capture disc pi (2 r_h)^2: blackbody photons 1.6e-36 (3 K) to 5.9e-8 (1e10 K), air
+     4.8e-25, a metal's electrons 9.6e-16, inside a nucleus 0.32; at the Earth cap's 8.9 mm face over 2.2e56 s, every
      environment delivers one (above 1e60).
   W4 (computed; the stress exact in the s-wave model, the crossing in Dray-'t Hooft-Redmount form) Position 2's vacuum.
      With nothing coming in from position 2 (its past null infinity in vacuum, as (O) has it), the ingoing stress at the
@@ -39,14 +39,14 @@ against established physics over it.  Labels: computed (exact unless marked), de
      algebra gives f_fut < 0 (Eardley's black hole).  So the face does not stay a semiclassical white hole past t_q.
   W5 (computed) The one state that holds it: the time reverse of our face's state (b_bounce Q1's isometry carried to the
      quantum state), T_vv' = T_uu(Unruh) = kappa^2/(48 pi) - M(2r - 3M)/(48 pi r^4), zero at the face as f^2 (regular).
-     It needs position 2 to send in kappa^2/(48 pi) at infinity -- the face's own power at T_H (3.3e16 K at the example),
+     It needs position 2 to send in kappa^2/(48 pi) at infinity -- the face's own power at T_H (3.6e16 K at the example),
      P T_open = 0.503 E over the open period, correlated as our face's Hawking radiation.  Nothing in the theorem
      supplies it: the board's model of position 2 has a vacuum there.
   W6 (deduced) So the face's holding through its open period is not given by established physics: T_open / t_q =
      2.4e13 at the example, 2.4e64 at the Earth cap.  Every row that needs position 2's face to hold until the README
      has emerged rests on FACE2s / FACE2, OPEN: the release at its closing (E2us, E2xs, E2u, E2x, E3, R5), the bits
      rebuilt at position 2 (ARRIVALs, ARRIVAL), the one object one way (O1a) and the complete bulk (B3s, B3).  The
-     record's figure passed for a reason now seen: J1's withdrawn 33.6 clocks lies below t_q (control, mutant).
+     record's figure passed for a reason now seen: J1's withdrawn 33.4 clocks lies below t_q (control, mutant).
 
 What this does not claim: the quantum state at position 2's face beyond the s-wave model, or that no other mechanism
 holds it -- only that none in the theorem does, and that the vacuum the board's position 2 carries does not.
@@ -65,7 +65,7 @@ WORDS = ((390, "it closes when there is nothing contained within the corridor"),
 EV = 1.602176634e-19
 KB = 1.380649e-23
 N_STAR = 1.3651e66                                                   # the Earth cap (item 372)
-J1_OPEN = 33.6                                                       # c_junction J1, withdrawn at 427
+J1_OPEN = 33.42                                                      # c_junction J1, withdrawn at 427
 
 
 def _load(name, alias):
@@ -210,15 +210,15 @@ def checks(o):
         and sm["ein4"] == sp.Rational(3, 8) and abs(w["E_in"] / w["E"] - 0.5) < 1e-12
         and abs(w["tau_w"] / w["life"] - (1 + w["b"])) < 1e-12 and "%.3g" % w["tau_w"] == "8.63e+14"
         and "%.2g" % w["b"] == "0.0062")
-    chk("W2: position 2's face open exactly while the README is within it (390, G10): T_open = tau_w, 3.2e-14 s at "
-        "the example and 2.2e56 s at the Earth cap -- not J1's 33.6 clocks",
-        w["T_open"] == w["tau_w"] and "%.2g" % pt["T_s"] == "3.2e-14" and "%.2g" % pt["T_L_s"] == "2.2e+56")
+    chk("W2: position 2's face open exactly while the README is within it (390, G10): T_open = tau_w, 2.9e-14 s at "
+        "the example and 2.2e56 s at the Earth cap -- not J1's 33.4 clocks",
+        w["T_open"] == w["tau_w"] and "%.2g" % pt["T_s"] == "2.9e-14" and "%.2g" % pt["T_L_s"] == "2.2e+56")
     c = pt["counts"]
-    chk("W3: Barcelo's criterion, 63.0 clocks for 1 eV; expected perturbations over T_open: 2.1e-36 (3 K) to 7.7e-8 "
-        "(1e10 K), 6.4e-25 (air), 1.3e-15 (a metal's electrons), 0.43 (inside a nucleus); every environment above 1e60 at "
+    chk("W3: Barcelo's criterion, 63.1 clocks for 1 eV; expected perturbations over T_open: 1.6e-36 (3 K) to 5.9e-8 "
+        "(1e10 K), 4.8e-25 (air), 9.6e-16 (a metal's electrons), 0.32 (inside a nucleus); every environment above 1e60 at "
         "the Earth cap",
-        "%.1f" % pt["t_eV"] == "63.0" and "%.2g" % c["blackbody 3 K"] == "2.1e-36"
-        and "%.2g" % c["blackbody 1e10 K"] == "7.7e-08" and 1e-25 < c["air (2.5e25 /m^3 at 500 m/s)"] < 1e-24
+        "%.1f" % pt["t_eV"] == "63.1" and "%.2g" % c["blackbody 3 K"] == "1.6e-36"
+        and "%.2g" % c["blackbody 1e10 K"] == "5.9e-08" and 1e-25 < c["air (2.5e25 /m^3 at 500 m/s)"] < 1e-24
         and 1e-16 < c["a metal's electrons (2.5e30 /m^3 at 1e7 m/s)"] < 1e-14
         and 0.1 < c["inside a nucleus (1.4e44 /m^3 at 0.2 c)"] < 1 and min(pt["counts_L"].values()) > 1e60)
     chk("W4: position 2's vacuum -- the Boulware stress -M(2r - 3M)/(48 pi r^4), -kappa^2/(48 pi) at the face; the "
@@ -229,11 +229,11 @@ def checks(o):
                         / (2 * sp.Symbol("r_h", positive=True))) == 0
         and "%.1f" % tq["t_q"] == "35.8" and "%.1f" % tq["t_q1"] == "31.2" and "%.0f" % tq["t_qL_efolds"] == "155")
     chk("W5: the time-reversed Unruh state is regular at the face (zero as f^2) and needs kappa^2/(48 pi) sent in from "
-        "position 2's infinity: 0.503 E at T_H = 3.3e16 K over the open period",
+        "position 2's infinity: 0.503 E at T_H = 3.6e16 K over the open period",
         st["regular"] and sp.simplify(st["infinity"] - 1 / (768 * sp.pi * sp.Symbol("M", positive=True) ** 2)) == 0
-        and "%.3f" % rf["need"] == "0.503" and "%.2g" % rf["TH"] == "3.3e+16")
+        and "%.3f" % rf["need"] == "0.503" and "%.2g" % rf["TH"] == "3.6e+16")
     chk("W6: T_open / t_q = 2.4e13 at the example and 2.4e64 at the Earth cap -- the face's holding is not given; "
-        "control: J1's withdrawn 33.6 clocks lies below t_q",
+        "control: J1's withdrawn 33.4 clocks lies below t_q",
         "%.2g" % (w["T_open"] / tq["t_q"]) == "2.4e+13" and "%.2g" % (w["T_open_L"] / tq["t_qL_clocks"]) == "2.4e+64"
         and J1_OPEN < tq["t_q"])
     return out
@@ -259,7 +259,7 @@ def report(o=None):
                                                                     w["T_open_L"] / tq["t_qL_clocks"]))
 
 
-MUTANTS = {"short_open": "position 2's face open J1's 33.6 clocks (W2, W6)",
+MUTANTS = {"short_open": "position 2's face open J1's 33.4 clocks (W2, W6)",
            "positive_vac": "the vacuum's packet read as positive (W4)"}
 
 

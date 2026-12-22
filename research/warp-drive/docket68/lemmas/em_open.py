@@ -44,7 +44,7 @@ mmp_corridor (MMP and MM).  Labels: computed (exact unless marked), deduced, REA
        level with no exponential suppression, and the field's energy becomes excitations in the throat, which MMP
        6.1.3 says end in a horizon.
      - So E.B must be 0 to within an energy small against the throat's destroying energy.  At 1 m that is
-       E_par < 3.5e19 V/m, 3.4e-8 of c B_h (deduced, order of magnitude: the field's energy over the throat's volume
+       E_par < 2.3e19 V/m, 2.2e-8 of c B_h (deduced, order of magnitude: the field's energy over the throat's volume
        4 pi r^2 l).
   E5 (deduced) So an electromagnetic field adds no condition and opens no new route.
      - Crossed fields (E.B = 0, |E| < c|B|) are 494's magnetic corridor seen from a moving frame.
@@ -190,8 +190,8 @@ def checks(o):
              and "%.2g" % c["expo"]["1 m"] == "4e-09" and "%.2g" % c["expo"]["one Dirac charge"] == "2.2e-42"
              and c["mag_tau"] == float("inf")),
             ("E4: a purely electric mouth has no zero modes, c2 = 0, and dE/dl = -2 r^3/(G l^3): no hold; the stray "
-             "E along B tolerated at 1 m is 3.5e19 V/m, 3.4e-8 of the mouth's field",
-             d["no_hold"] and "%.2g" % d["Emax"] == "3.5e+19" and "%.2g" % d["frac"] == "3.4e-08")]
+             "E along B tolerated at 1 m is 2.3e19 V/m, 2.2e-8 of the mouth's field",
+             d["no_hold"] and "%.2g" % d["Emax"] == "2.3e+19" and "%.2g" % d["frac"] == "2.2e-08")]
 
 
 def report(o=None):

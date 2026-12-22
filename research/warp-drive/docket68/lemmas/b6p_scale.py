@@ -72,7 +72,8 @@ WHAT IS COMPUTED HERE
      (the board's functional-dependence test), never from cypher.py, and are labelled so.
   S2 THE RELATION (computed, sympy; READ SMS eqs. (18), (19), p.3; MK eqs. (19), (25), (27), pp.8-9).
   S3 LAMBDA_4 (computed; READ SMS p.3-4, MK p.9), and through the cypher with a control (196).
-  S4 THE WINDOW (computed; READ Adelberger et al. p.3, MK pp.10-11), scoped: 68% CL, MK eq. (41)'s one-plane law;
+  S4 THE WINDOW (computed; READ Tan et al. 2020 Table I since 624, Adelberger et al. p.3 before it, MK pp.10-11),
+     scoped: 68% CL, MK eq. (41)'s one-plane law;
      the composite's window; the README caps under H-ONE-K-LAW; and the N-free ties run folded in (S4b).
   S5 WHICH G, WHICH k (computed from bulk/multiplane.py, imported; READ MK p.9, Will 1403.7377v1 p.43).
   S6 STATUS (STRUCTURAL): the board's accounting of its own labels -- what B6'' earns, on what; C15 checks the labels'
@@ -157,6 +158,9 @@ READS = {
     "ADEL_T1": ("Adelberger et al., hep-ph/0611223v3", 3,
                 "TABLE I: 68% confidence laboratory constraints on power-law potentials from this work and "
                 "previous[14, 15] results. ... k = 3: |beta_k| (this work) 1.3 x 10^-4"),
+    "TAN_T1": ("Tan et al., Phys. Rev. Lett. 124, 051301 (2020)", 5,
+               "TABLE I. Constraints on the power-law potentials with 68% confidence from this work and from "
+               "previous result of Ref. [8]. ... 3 7.5 x 10^-5 1.3 x 10^-4"),
     "GRS": ("Gregory, Rubakov, Sibiryakov, hep-th/0002072v2", 3,
             "The constant k is related to sigma and Lambda as follows: sigma = 3k/(4 pi G5), Lambda = -sigma k, where "
             "G5 is the five-dimensional Newton constant."),
@@ -164,7 +168,8 @@ READS = {
                      "A significant improvement was reported in 2003 from Doppler tracking of the Cassini spacecraft "
                      "while it was on its way to Saturn [38], with a result gamma - 1 = (2.1 +- 2.3) x 10^-5."),
 }
-BETA3_MAX = 1.3e-4             # READ ADEL_T1 (68% CL, k = 3)
+BETA3_MAX = 7.5e-5             # READ TAN_T1 (68% CL, k = 3): the window's top at Tan et al. 2020 (623, 624, M-TOP-HUST)
+BETA3_ADEL = 1.3e-4            # READ ADEL_T1 (68% CL, k = 3): the top until 624, 13.964 um, superseded
 E_README_155 = 3.8e22          # J: the board's figure quoted in item 155's question ("an exact README needs E >= 3.8e22 J")
 V_EW_GEV = 246.22              # GeV, the electroweak scale from G_F: standard-not-READ (carried from item 191's ties run)
 GAMMA_M1, GAMMA_SIG = 2.1e-5, 2.3e-5    # READ WILL_CASSINI
@@ -660,7 +665,7 @@ def floor_equivalence():
 
 def window_composite(mut=None):
     """The window in the chain's configuration (deduced, on H-LR-ZERO-MODE at r = 0): the composite is one RS plane at
-    k_R (S5), so MK eq. (41)'s one-plane law bounds ell_R, and ell_R <= 13.964 um gives sigma_sum >= sigma_min; with
+    k_R (S5), so MK eq. (41)'s one-plane law bounds ell_R, and ell_R <= 10.607 um gives sigma_sum >= sigma_min; with
     sigma_sum = (3/4) sigma_1 (139 (1)), sigma_1 >= (4/3) sigma_min.  (Bounding ell_L instead, with 9/(16 pi), would give
     0.75 sigma_min; ell_L has no bulk region at r = 0, so that is not the bound.)"""
     w = window()
@@ -676,11 +681,11 @@ def check_C12(mut=None):
     w = window(None if mut == "composite_on_ellL" else mut)
     wc = window_composite(mut)
     cap = w["N_cap"]["SIM2 down the throat (ell_w_class)"]
-    ok = (abs(w["ell_max_m"] / 13.9642e-6 - 1) < 1e-4                     # ITEM185's 13.964 um
-          and abs(w["sigma_min_J_m3"] / 1.4818e53 - 1) < 2e-3
-          and abs(wc["sigma1_min_J_m3"] / 1.9756e53 - 1) < 2e-3            # the composite, sigma_1 = (4/3) sigma_sum
+    ok = (abs(w["ell_max_m"] / 10.6066e-6 - 1) < 1e-4                     # Tan et al. 2020 (624); 13.964 before
+          and abs(w["sigma_min_J_m3"] / 2.56824e53 - 1) < 2e-3               # 1.4818e53 before 624
+          and abs(wc["sigma1_min_J_m3"] / 3.42432e53 - 1) < 2e-3            # the composite, sigma_1 = (4/3) sigma_sum
           and w["MK42_consistent"]                                         # consistency remark, not a guard
-          and abs(cap / 1.85e58 - 1) < 0.01                               # ITEM186 S3's N < 1.85e58 at 13.96 um
+          and abs(cap / 1.0657e58 - 1) < 0.01                             # N < 1.07e58 (ITEM186's 1.85e58 before)
           and floor_equivalence())
     out = {k: (v if not isinstance(v, dict) else {kk: float(vv) for kk, vv in v.items()}) for k, v in w.items()}
     out["composite"] = wc
@@ -700,7 +705,7 @@ def check_C13(mut=None):
 
 def ties_window(mut=None):
     """S4b, the N-free ties run folded in (item 191's task, a separate AI session's work, checked there; carried, not
-    re-run).  Re-computed here: the window's tension scales.  Bottom: sigma^(1/4) at ell = 13.964 um.  Top: at the ell
+    re-run).  Re-computed here: the window's tension scales.  Bottom: sigma^(1/4) at ell = 10.607 um.  Top: at the ell
     below which item 155's README no longer fits SIM2's down-the-throat edge, ell = 27.07 m1 sqrt(N155), with
     N155 = (3.8e22 J/E1)^2 (the board's 3.8e22 J quoted in item 155's question).  And the electroweak scale v^4
     (standard-not-READ) as a tension, which lands outside the window."""
@@ -724,12 +729,12 @@ def ties_window(mut=None):
 
 
 def check_C17(mut=None):
-    """S4b: the window admits tension scales from (9.18 TeV)^4 to about (3.7e11 GeV)^4; v^4 gives ell = 1.94 cm, outside,
-    with v about 37 times below the bottom (the ties run's figures, re-computed)."""
+    """S4b: the window admits tension scales from (10.53 TeV)^4 to about (3.7e11 GeV)^4; v^4 gives ell = 1.94 cm,
+    outside, with v about 43 times below the bottom (the ties run's figures, re-computed; 9.18 TeV and 37 before 624)."""
     d = ties_window(mut)
-    ok = (abs(d["N155"] / 6.8419e27 - 1) < 1e-3 and abs(d["bottom_quarter_TeV"] / 9.1812 - 1) < 1e-3
+    ok = (abs(d["N155"] / 6.8419e27 - 1) < 1e-3 and abs(d["bottom_quarter_TeV"] / 10.5347 - 1) < 1e-3
           and abs(d["top_quarter_GeV"] / 3.7217e11 - 1) < 2e-3 and d["v4_outside_window"]
-          and abs(d["ell_from_v4_m"] / 1.94166e-2 - 1) < 1e-3 and abs(d["bottom_over_v"] / 37.29 - 1) < 2e-3)
+          and abs(d["ell_from_v4_m"] / 1.94166e-2 - 1) < 1e-3 and abs(d["bottom_over_v"] / 42.786 - 1) < 2e-3)
     return ok, d
 
 
@@ -917,8 +922,8 @@ PROPOSED_ROWS = [
      "lemmas/b6p_scale.py S2, S5: SMS, MK, PRZ (READ); your 57, 58, 120, 127, 139 (1), 141, 184; B5; the board's "
      "H-LR-ZERO-MODE (the radion removed) and H-ONE-G5; the cypher classifies it (H-CYPHER-COUPLING-INDEX), it does not "
      "derive it"),
-    ("B", "B6''b sigma, the tension, by measurement (136 (8), carried to sigma through B6''a): sigma >= 1.48e53 J/m^3 on "
-          "one RS plane (68% CL; MK eq. (41), the one-plane law), i.e. sigma_sum >= 1.48e53 and sigma_1 >= 1.98e53 J/m^3 "
+    ("B", "B6''b sigma, the tension, by measurement (136 (8), carried to sigma through B6''a): sigma >= 2.57e53 J/m^3 on "
+          "one RS plane (68% CL; MK eq. (41), the one-plane law), i.e. sigma_sum >= 2.57e53 and sigma_1 >= 3.42e53 J/m^3 "
           "on the composite; Lambda_4 fixes only sigma - sigma_RS, never sigma; the electroweak v^4 lands outside the "
           "window (S4b; the other N-free ties are item 191's run, carried)",
      "NATURE", "item 136 answer 8; lemmas/b6p_scale.py S3-S4b; item 191's N-free ties run"),
@@ -965,14 +970,14 @@ CHECKS = {
             "control with no bulk term flips",
             [("drop_bulk_term", "the law's cells built with no bulk term"),
              ("one_bulk_scale", "the law's cells at one bulk scale only")]),
-    "C12": (check_C12, "S4 the window (68% CL, one-plane law): 13.964 um, sigma_min; the composite's sigma_1 >= (4/3) "
+    "C12": (check_C12, "S4 the window (68% CL, one-plane law): 10.607 um, sigma_min; the composite's sigma_1 >= (4/3) "
             "sigma_min; ITEM186's N cap; the l5/l_P floor; MK (42) as a remark",
             [("beta_k2", "Table I's k = 2 bound used"), ("no_c4", "c^4 dropped"),
              ("inverted", "ell = sqrt(2 beta/3) mm"), ("m1_not_squared", "the README cap not squared"),
              ("composite_on_ellL", "the composite's bound put on ell_L with 9/(16 pi)")]),
     "C13": (check_C13, "S4 STRUCTURAL: the typed tie has no N; the corridor control does",
             [("tie_to_corridor", "ell tied to c m1 sqrt(N)")]),
-    "C17": (check_C17, "S4b the ties run folded in: tension scales (9.18 TeV)^4 to ~(3.7e11 GeV)^4; v^4 outside",
+    "C17": (check_C17, "S4b the ties run folded in: tension scales (10.53 TeV)^4 to ~(3.7e11 GeV)^4; v^4 outside",
             [("N_unsquared", "N155 not squared"), ("no_hbar_c", "the (hbar c)^3 conversion dropped"),
              ("v_inside", "the electroweak scale replaced by 100 TeV")]),
     "C14": (check_C14, "S5 radion removed: c0 = -1 + 8 Mhat^2/C_r split; G_meas/G_loc = 1/(1 + X), gamma = 1; 3/4 at "
@@ -1055,7 +1060,7 @@ def report(d):
         print("  %-40s c = %-10.6g README cap N <= %.4e (under H-ONE-K-LAW); sigma_max at the example README %.4e J/m^3"
               % (k, ce, s4["N_cap"][k], s4["sigma_max_at_example_J_m3"][k]))
     t = d["S4b"]
-    print("  S4b (ties run folded in): tension scales from (%.4f TeV)^4 to (%.4e GeV)^4 (ell from 13.964 um down to %.4e "
+    print("  S4b (ties run folded in): tension scales from (%.4f TeV)^4 to (%.4e GeV)^4 (ell from 10.607 um down to %.4e "
           "m, item 155's README at SIM2's edge, N155 = %.5e); v^4 gives ell = %.5e m, outside: %s; bottom/v = %.2f"
           % (t["bottom_quarter_TeV"], t["top_quarter_GeV"], t["ell_floor_155_SIM2_m"], t["N155"], t["ell_from_v4_m"],
              t["v4_outside_window"], t["bottom_over_v"]))

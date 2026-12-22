@@ -15,11 +15,11 @@ marked; STRUCTURAL where marked; deduced where marked; not verified by a separat
      verifiers), and r_h takes r0 = 2m's place without the relation carrying (2 G E/c^4 = 1.89e-15 r_h, kept).
      [Item 315 (V9 (1)): the identity holds on each face in that side's own l5 (240 (b)).]
      [Item 319 (V12 (Q3), (Q7 f)): "no static throat" is the C1 verifier's (254 (3)), not the C7 verifier's; the faces,
-     V2's identity on both and the 33.6 clocks are the construction's single chart, position 2's r_h and l5 ours.]
+     V2's identity on both and the 33.4 clocks are the construction's single chart, position 2's r_h and l5 ours.]
   V3 (computed, exact; H2tu-s re-posed) The horizon's trace on each plane is r = r_h.  Position 2's plane reads the same
      f because the bounce's map (U, V) -> (-U, -V) is an isometry of the Kruskal form (b_bounce Q1) -- position 2's
      reading of its own side, nothing passing back -- not because the eternal solution's two exteriors are isometric.
-     The 2-area reading, 7.9e14 N at the example, is kept with the verifier's qualification (a 4D-G reading).
+     The 2-area reading, 6.6e14 N at the example, is kept with the verifier's qualification (a 4D-G reading).
      [Item 315 (V9 (1), V10 (3)): narrowed -- each plane reads its own horizon's trace, position 2's mass its own (240);
      that its r_h equals ours is the effective geometry's simplification, not claimed.  The 2-area reading is stated as
      the 4D-G reading of a 5D horizon it is.]
@@ -69,15 +69,15 @@ marked; STRUCTURAL where marked; deduced where marked; not verified by a separat
      simplification, not claimed.  V2's identity 2 pi^2 r_h^3 = 4 N ln2 l5^3 holds on each face in that side's own l5
      (the board's reading 240 (b), carried: "its throat holds exactly the README at position 2's own bit area").
      (2) G5 under the 2 : 1 bulk (the C4 verifier's, outside its claim; computed).  r_h is fixed by the README's bits
-     in units of l5, so V1's E moves as (G5/G ell)^(-1/3): 1.281e9 J, 1.119e9 J at (3/2) G ell, 1.614e9 J at G ell/2 --
+     in units of l5, so V1's E moves as (G5/G ell)^(-1/3): 1.404e9 J, 1.226e9 J at (3/2) G ell, 1.769e9 J at G ell/2 --
      each below ledger.py's assembly ceiling 1.1947e10 J, so the C7 verifier's T3/E3 flip at the small end stands on
-     every G5; the readings H2tu-s's 7.9e14 N and E4r-s's -5.3e14 E move by the same factor (6.9e14 and -4.6e14; 1.0e15
+     every G5; the readings H2tu-s's 6.6e14 N and E4r-s's -4.4e14 E move by the same factor (6.9e14 and -4.6e14; 8.7e14
      and -6.7e14); every clock-denominated figure is unchanged (c5_oneway U9).
-     [Item 319 (V12 (Q2), (Q4)): with the measured G held, H2tu-s and E4r-s move as (G5/G ell)^(+2/3) -- 1.04e15 N and
-     -6.93e14 E at (3/2) G ell, 5.00e14 N and -3.33e14 E at G ell/2 -- and K2's 33.6 clocks to 33.47 and 33.83; E as
+     [Item 319 (V12 (Q2), (Q4)): with the measured G held, H2tu-s and E4r-s move as (G5/G ell)^(+2/3) -- 8.66e14 N and
+     -5.77e14 E at (3/2) G ell, 5.00e14 N and -2.77e14 E at G ell/2 -- and K2's 33.4 clocks to 33.28 and 33.65; E as
      stated.  T3/E3 are those rows' (V10 (6)), with item 239's softening.]
      (3) The far hemisphere (the C4 verifier's reading at c4_residue R8): a warp-order question; C7 is claimed at flat
-     order, as M1 is, where both halves of the hole are Tangherlini's (deduced), at most (r_h/ell)^2 = 6.4e-31.
+     order, as M1 is, where both halves of the hole are Tangherlini's (deduced), at most (r_h/ell)^2 = 9.3e-31.
      [Item 317 (V11 (Q8)): at O(r_h/ell) = 8.0e-16, not its square.]
      (4) V4's passage now stands on c5_oneway U11 (4): every timelike and null route crosses the core; and V2's
      "position 2's face" is reached by the README as its own image under the forced map (U, V) -> (-U, -V), a
@@ -90,22 +90,22 @@ marked; STRUCTURAL where marked; deduced where marked; not verified by a separat
      Barcelo's instabilities, which need that inflow (c_junction J2, J5), arise.
      [Item 319 (V12 (Q1), (Q7 a)): refuted as a closure -- the fact is deduced, not computed, and holds in every white
      hole, the eternal one included; the threat rides on rays that hug the face and never meet it (V12).]
-     (6) K2's closing of position 2's face within 33.6 clocks rests on c_junction J1, whose input c4_residue R7
+     (6) K2's closing of position 2's face within 33.4 clocks rests on c_junction J1, whose input c4_residue R7
      re-derived from the Killing field alone (one-way), with R7's item-310 note on the sign.
   V10 (deduced, with what is computed marked; item 315, M-NO-RESIDUE-TO-VERIFIER, 314) C7's residue closed to
      completion: the qualifications V1-V6 carried are each stated as a result with its scope, or left out of the claim
      with the reason.
      (1) Z1t-s and Z2r-s: both readings zero on the radial ray -- exact for the matter-free flat-order equator, which is
      what C7 claims (flat order, as M1); semiclassically the hole's outgoing flux loads the plane (c4_oneway P5, 0.29
-     sigma at r_h), below 1% beyond 5.3 r_h and its bending below 1% beyond 9.3 r_h (c4_residue R11, computed), so the
+     sigma at r_h), below 1% beyond 4.9 r_h and its bending below 1% beyond 8.4 r_h (c4_residue R11, computed), so the
      zero is C7's classical statement, as "C4 is classical" was closed for M1 (R11).
      [Item 319 (V12 (Q5)): the matter-free equator is a limit (184: "There are no matter free planes"); on M's plane
      the zero holds to M1-c's order in our matter (271 (4)).]
      (2) E4r-s: claimed for r_h << R << ell -- the five-dimensional field energy between the horizon and any sphere zero,
-     the plane's 4D reading -(4/(3 pi))(ell/r_h)(1 - r_h/R) E, -5.3e14 E at the example, its ratio to E falling as
+     the plane's 4D reading -(4/(3 pi))(ell/r_h)(1 - r_h/R) E, -4.4e14 E at the example, its ratio to E falling as
      N^(-1/3) ell^(2/3) (the C7 verifier's (1), (5), (6), all results); its value at r = ell, the r << ell form at its
      edge, is not claimed.
-     (3) H2tu-s: the trace's 2-area read in the plane's bits, 7.9e14 N at the example, is a 4D-G reading of a 5D
+     (3) H2tu-s: the trace's 2-area read in the plane's bits, 6.6e14 N at the example, is a 4D-G reading of a 5D
      horizon -- stated as what it is; the 2N/pi at the crossover r_h = ell lies outside the small end (r_h < 0.1 ell)
      and is not claimed.
      (4) G3s: the hold at r_h takes r0 = 2m's place and the relation does not carry (2 G E/c^4 = 1.89e-15 r_h) -- a
@@ -158,24 +158,24 @@ marked; STRUCTURAL where marked; deduced where marked; not verified by a separat
      does not exclude it.  The board's reading that 276 bars position 2's own fields from the face is not taken: 240's
      M-SURVIVABILITY (M: "Survivability of the object when contained in position 2 depends on how well it is equipped to
      mitigate") puts position 2's variances on the object.  What limits the threat on the one-way object is the face's
-     open period: the face is open at most 33.6 clocks (V9 (6), c_junction J1), so a hugging ray gathers at most e^33.6
-     = 3.9e14 (c_junction J5, computed).  Against Barcelo's threshold of 0.28 E (c_junction J2, READ), a blackbody bath
-     of position 2 from 3 K to 1e10 K delivers onto the face's sphere over the open period, with that blueshift, 3.6e-57
-     to 4.4e-19 J -- 65 and 27 orders below (computed).  C7 claims that bound; the face's stability against position 2's
+     open period: the face is open at most 33.4 clocks (V9 (6), c_junction J1), so a hugging ray gathers at most e^33.4
+     = 3.3e14 (c_junction J5, computed).  Against Barcelo's threshold of 0.28 E (c_junction J2, READ), a blackbody bath
+     of position 2 from 3 K to 1e10 K delivers onto the face's sphere over the open period, with that blueshift, 2.2e-57
+     to 2.8e-19 J -- 65 and 27 orders below (computed).  C7 claims that bound; the face's stability against position 2's
      other ambient fields is its variances (240) and not claimed.
      [Item 489, beside the text (F1 of the 488 verification): J1's period was withdrawn at 427.  On 390 the face is
      open while the README is within it, the write, 8.63e14 clocks (face2_open W2); over that the bound above is void,
      and the face's holding is face2_open's (W3-W6): FACE2s, OPEN.  V12's figures stand as the withdrawn model's.]
      (Q2) V9 (2): with the measured G held, r_h moves as g^(1/3), g = G5/(G ell), and both 4D-G readings -- H2tu-s =
-     (2/pi)(G5/G)/r_h and E4r-s, their ratio -2/3 -- as g^(+2/3): 1.04e15 N and -6.93e14 E at (3/2) G ell, 5.00e14 N and
-     -3.33e14 E at G ell/2 (computed).  K2's 33.6 clocks, ln(1 + (pi/10)(ell/r_h)), moves to 33.47 and 33.83 (computed);
+     (2/pi)(G5/G)/r_h and E4r-s, their ratio -2/3 -- as g^(+2/3): 8.66e14 N and -5.77e14 E at (3/2) G ell, 5.00e14 N and
+     -2.77e14 E at G ell/2 (computed).  K2's 33.4 clocks, ln(1 + (pi/10)(ell/r_h)), moves to 33.28 and 33.65 (computed);
      its finiteness is unaffected.  E moves as g^(-1/3), as stated.
-     [Item 341 (the C8 verifier's (Q4), outside C8): "K2's 33.6 clocks ... moves to 33.47 and 33.83" moves only r_h
+     [Item 341 (the C8 verifier's (Q4), outside C8): "K2's 33.4 clocks ... moves to 33.28 and 33.65" moves only r_h
      inside the logarithm, whose prefactor (pi/10)(ell/r_h) has G5 = G ell built into E. With sigma fixed and E as
-     g^(-1/3), as stated here, the prefactor carries 1/g as well -- 33.06 and 34.53 clocks, the bound e^34.53 = 9.9e14;
-     with sigma = 3 c^4/(4 pi G5 ell), 33.47 and 33.83 stand (c8_level V10, computed). The record does not fix how sigma
+     g^(-1/3), as stated here, the prefactor carries 1/g as well -- 32.88 and 34.34 clocks, the bound e^34.34 = 8.2e14;
+     with sigma = 3 c^4/(4 pi G5 ell), 33.28 and 33.65 stand (c8_level V10, computed). The record does not fix how sigma
      moves with G5; the finiteness is unaffected either way.]
-     (Q3) C7's position-2 statements -- V2's face and its 33.6 clocks, V3's trace, V4's emergence, V9 (4)'s image -- are
+     (Q3) C7's position-2 statements -- V2's face and its 33.4 clocks, V3's trace, V4's emergence, V9 (4)'s image -- are
      claims about the construction's single chart, where the map (U, V) -> (-U, -V) fixes one r_h on both faces and V2's
      identity then fixes position 2's l5 at ours (deduced).  Under 240 what carries to position 2's own laws is the
      face's existence and the finiteness of its closing, not the figures or the isometry.
@@ -416,7 +416,7 @@ def checks(o):
     add("V4 the passage through the bounce (c5_oneway U1)", o["c5"].get("U1"))
     h = o["hg"]
     add("V5 kappa = c^2/r_h (rows_small O2s); the white-hole blueshift bounded over J1's open period (V12 (Q1), "
-        "item 319; that period withdrawn at 427, face2_open at 489)", rs.get("O2s") and "%.2g" % h["blue"] == "3.9e+14")
+        "item 319; that period withdrawn at 427, face2_open at 489)", rs.get("O2s") and "%.2g" % h["blue"] == "3.3e+14")
     add("V6 Z1t-s/Z2r-s and E4r-s, outside the hole (rows_small)", rs.get("Z1t-s/Z2r-s") and rs.get("E4r-s"))
     cq = o["cq"]
     add("V8 C7's question through the calculator in R12's form: the rows read from b_interior's cells; every clause 1 "
@@ -426,22 +426,22 @@ def checks(o):
         and not any(cq["audit"].values()))
     ag = o["ag"]
     rul_ok = "The mass on position 2's side is not equal to ours" in rul
-    ok = rul_ok and all(v["below"] for v in ag["g5"].values()) and "%.4g" % ag["g5"][1.5]["E"] == "1.119e+09"
-    ok &= "%.4g" % ag["g5"][0.5]["E"] == "1.614e+09" and ag["causal"] and ag["never"]
-    ok &= "%.2g" % ag["warp"] == "6.4e-31" and "%.2g" % ag["warp1"] == "8e-16"
-    ok &= ["%.3g" % ag["g5"][g][q] for g in (1.5, 0.5) for q in ("bits", "field")] == ["1.04e+15", "-6.93e+14",
-                                                                                     "5e+14", "-3.33e+14"]
-    ok &= ["%.2f" % ag["g5"][g]["k2"] for g in (1, 1.5, 0.5)] == ["33.60", "33.47", "33.83"]
-    add("V9 against the verifications (item 315): 240's words read; V1's E below the ceiling on every G5 (1.119e9, "
-        "1.614e9 J); no future causal curve from position 2's exterior reaches its face; warp order at O(r_h/ell) = "
+    ok = rul_ok and all(v["below"] for v in ag["g5"].values()) and "%.4g" % ag["g5"][1.5]["E"] == "1.226e+09"
+    ok &= "%.4g" % ag["g5"][0.5]["E"] == "1.769e+09" and ag["causal"] and ag["never"]
+    ok &= "%.2g" % ag["warp"] == "9.3e-31" and "%.2g" % ag["warp1"] == "9.6e-16"
+    ok &= ["%.3g" % ag["g5"][g][q] for g in (1.5, 0.5) for q in ("bits", "field")] == ["8.66e+14", "-5.77e+14",
+                                                                                     "4.16e+14", "-2.77e+14"]
+    ok &= ["%.2f" % ag["g5"][g]["k2"] for g in (1, 1.5, 0.5)] == ["33.42", "33.28", "33.65"]
+    add("V9 against the verifications (item 315): 240's words read; V1's E below the ceiling on every G5 (1.226e9, "
+        "1.769e9 J); no future causal curve from position 2's exterior reaches its face; warp order at O(r_h/ell) = "
         "8.0e-16 (item 317)", ok)
     f, E1, E2, k = sp.symbols("f E1 E2 kappa", positive=True)
     ok = sp.simplify(h["s"] - 4 * E1 * E2 / f) == 0 and sp.simplify(h["growth"] + sp.Symbol("kappa", real=True)) == 0
-    ok &= "%.2g" % h["blue"] == "3.9e+14" and ["%.2g" % h["dose"][T] for T in (3.0, 1e10)] == ["3.6e-57", "4.4e-19"]
+    ok &= "%.2g" % h["blue"] == "3.3e+14" and ["%.2g" % h["dose"][T] for T in (3.0, 1e10)] == ["2.2e-57", "2.8e-19"]
     ok &= all(v > 26 for v in h["orders"].values())
     add("V12 (item 319) the blueshift rides on rays that hug the face: s = 4 E1 E2/f, one e-fold per clock; bounded by "
-        "e^33.6 = 3.9e14 over J1's open period (withdrawn, 427; face2_open, 489); a blackbody bath with it 3.6e-57 to 4.4e-19 J, 27 orders or more below "
-        "0.28 E; the G5 readings as g^(2/3), K2 33.47-33.83 (V9)", ok)
+        "e^33.4 = 3.3e14 over J1's open period (withdrawn, 427; face2_open, 489); a blackbody bath with it 2.2e-57 to 2.8e-19 J, 27 orders or more below "
+        "0.28 E; the G5 readings as g^(2/3), K2 33.28-33.65 (V9)", ok)
     return res
 
 

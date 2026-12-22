@@ -34,18 +34,20 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - ℓ is set by our plane's tension (B6').
   - At the small end r_h = (2N ln2/π²)^(1/3) l₅ and **E = 3πc⁴r_h²/(8G₅)**, so r_h goes as ℓ^(1/3) and E as ℓ^(-1/3).
     ℓ is not yet fixed (380). It lies between the Higgs tie's bound and the window's top, the largest observation
-    allows: ℓ_H = 0.667 nm ≤ ℓ ≤ 13.964 μm. ℓ_H is the Higgs tie at one edition, PDG 2026 (m_H 125.13, m_t 172.60,
+    allows: ℓ_H = 0.667 nm ≤ ℓ ≤ 10.607 μm. ℓ_H is the Higgs tie at one edition, PDG 2026 (m_H 125.13, m_t 172.60,
     m_W 80.362 GeV, α_s 0.1180), known only to its band: 0.017 to 14 nm across α_s's 1σ, 0.035 to 8.8 nm across m_t's.
-    At the example README:
+    The top is Tan et al. 2020's 68 % bound on a power law at k = 3, |β₃| ≤ 7.5e-5 (HUST), through Maartens–Koyama
+    eq. (41). At the example README:
     - **4.06417e-22 m and 3.53036e10 J** at ℓ_H (r_h/ℓ = 6.1e-13);
     - **9.07553e-21 m and 1.58096e9 J** at the dark-energy tie, 7.43 μm at the dark dimension's Casimir coefficient
       λ_C = (3ζ(5)/(2π)⁶)^(1/4) = 0.0843 (`ell_de.py` D3);
-    - **1.12008e-20 m and 1.28098e9 J** at the window's top (r_h/ℓ = 8.0e-16).
+    - **1.02198e-20 m and 1.40394e9 J** at the window's top (r_h/ℓ = 9.6e-16).
 
     (`ell_si.py` L1-L4.) *[Corrected at 542, on your ruling: it gave the window's top alone, unnamed. Restated at 620,
     on your approval: ℓ_H read 0.611 nm, with 3.94781e-22 m and 3.63442e10 J, at inputs of three epochs (m_H of 2015,
     m_t of 2024, m_W of 2013; `verify-619/VERIFY-SOURCES.md`). Named at 622, on your approval: the dark-energy tie
-    gave 7.43 μm without its coefficient.]*
+    gave 7.43 μm without its coefficient. Restated at 624, on your approval: the top read 13.964 μm, with 1.12008e-20 m
+    and 1.28098e9 J, at Adelberger et al. 2007's β₃ ≤ 1.3e-4, kept on record as superseded.]*
   - At the large end **E = 459,404,002.42 J × √N** and r₀ = 2m.
   - **Static, and unique as such.** At one N a spinning hole carries more energy: 1.021 to 4.061 E at a/R = 0.25 to 2,
     without bound. The round delivery carries no angular momentum, and the inflow's random spin gives a/r_h = 7.6e-8.
@@ -989,6 +991,32 @@ Adelberger et al.'s 68 % bound. They cannot. No row moves.
   So the tightest published top is HUST's, not 13.964 μm. Under it Casimir's 7.43 μm and the pair's 8.24 μm lie
   inside, and the Majorana fermion (11.35 μm), "two" (13.50 μm) and the odd scalar (14.86 μm) lie above. The 2007
   data themselves are printed nowhere found. The statement's top is unchanged until you decide.
+
+**Item 624: the window's top at HUST's 10.607 μm** (M-TOP-HUST). You approved restating the top at Tan et al.
+2020's bound. The statement, the record's lemmas and both cypher bindings now use it, and Adelberger et al. 2007's
+13.964 μm is kept on record as superseded. No row's status moves.
+- **The top (READ at 623).** Tan et al. 2020, Table I: |β₃| ≤ 7.5e-5 at 68 % for k = 3, through Maartens–Koyama
+  eq. (41): ℓ ≤ 10.607 μm. `b6p_scale` reads it as `TAN_T1`, beside Adelberger's 1.3e-4.
+- **Why the claims hold (deduced).** The new top lies inside the old window, so every claim the theorem makes across
+  the window still holds there. Only figures evaluated at the top move:
+  - the example README at the top, 1.02198e-20 m and 1.40394e9 J (r_h/ℓ = 9.6e-16; were 1.12008e-20 m and
+    1.28098e9 J);
+  - the table-top floor on σ, 2.568e53 J/m³ (was 1.482e53), and σ^(1/4) = 10.5 TeV (was 9.18);
+  - J1's open period, 33.42 clocks (was 33.60), its blueshift bound e^33.4 = 3.3e14 (was 3.9e14);
+  - the interior's classical core r_c = 6.47e-23 m (was 7.09e-23), the Planck-scale end at most 2.25 J (was 2.05);
+  - the large end's start at the top, N_L = 3.07e60 bits (was 5.31e60).
+- **The candidates (computed; T2).** At λ_top = 0.1204 Casimir's 7.43 μm and the measure term's pair (8.24 μm) lie
+  inside. The Majorana fermion (11.35 μm), "two" (13.50 μm) and the odd scalar (14.86 μm) lie above. The measure
+  term's ratio at the top is 1.31, still in the match class, whose lower edge stays at 2.02 μm.
+- **One bound moves by more than a figure (computed).** `core_face` G1 had r_q/ℓ below 1e-9 under every G5 reading.
+  At 10.607 μm the worst reading gives 1.01e-9, so G1 now says below 1.1e-9. Nothing rests on the 1e-9 itself.
+- **Carried.** 95 lemmas, each selftest rerun. Eight held figures at the old top as constants (`b4d_small`,
+  `readings`, `c8_level`, `far_small`, `source_capacity`, `bearing26`, `bounce_qm`, `wh5_dictionary`); they now hold
+  the new ones. Register rows that quote a figure at the top quote the new one; no claim or status changed.
+  `t3_powerlaw_top` keeps 13.964 μm, since its K0–K5 analyse that top. Dated sections below keep their own figures.
+- **The cypher program.** The record's version 4 binding states the new top; its rerun returns the same four
+  decisions and census (`cypher-vacuum-2026-12-22/run_v4_624.log`). The collaboration's copy carries the top with its
+  source and a validator check, merged as PR #52 (main a9f62a3, acceptance 33/33; `collab/HANDOFF-LEDGER.md` CW-127).
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
@@ -2778,7 +2806,7 @@ An "s" on a row's name marks the small end's row, where the two ends differ.
 | O | O1b no curvature singularity on the passage at the large end | proved | M1 H-BOUNCE-TO-P2 | quantum_onset.py, focusing_parts.py, core_face.py; H-CORE-DELIVERS computed (core_large.py K1-K7, 478), which also closes what K cannot see (430 (Q5); 431); on the object standing from the opening (426), modelled by the board (428); H-BOUNCE-TO-P2 (M's 273) owed (443): computed in 4D with no inner horizon (transition_aos.py); realized in the 5D core with no inner horizon, exact GR wherever x < 1 (transition5.py F1-F8, 482); inside x >= 1 specified, not derived; proved at 483: 273 computed from the 5D quantum dynamics (transition5q.py H1-H9), resting on loop quantum gravity's effective dynamics, scales by 415 |
 | O | O1c every causal route of the passage complete at the large end | proved | M1 H-BOUNCE-TO-P2 | exact 4D forms on the stretch (focusing_parts F1-F3), not F4 (430 (Q2); 431); H-CORE-DELIVERS computed (core_large.py K1-K7, 478); on the object standing from the opening (426), modelled by the board (428); H-BOUNCE-TO-P2 (M's 273) owed (443): computed in 4D with no inner horizon (transition_aos.py); realized in the 5D core with no inner horizon, exact GR wherever x < 1 (transition5.py F1-F8, 482); inside x >= 1 specified, not derived; proved at 483: 273 computed from the 5D quantum dynamics (transition5q.py H1-H9), resting on loop quantum gravity's effective dynamics, scales by 415 |
 | O | O2 the horizon is not extremal: surface gravity c^2/r_h at the small end, 1/(4M) at the large | proved | M1s | rows_small.py, stability.py |
-| O | O3s the corridor survives its hold at the small end, for Wall E's scalar wave: the face standing from the opening through the hole's life (334, 336) | proved | WRITEs | o3_hold.py; proved at 478: claim computed by its owners, every reading proved (phase2 Q3); 489: the face held at its size through the write by the inflow, its life after it; position 2's face is FACE2s's, not 'bounded by e^33.6' |
+| O | O3s the corridor survives its hold at the small end, for Wall E's scalar wave: the face standing from the opening through the hole's life (334, 336) | proved | WRITEs | o3_hold.py; proved at 478: claim computed by its owners, every reading proved (phase2 Q3); 489: the face held at its size through the write by the inflow, its life after it; position 2's face is FACE2s's, not 'bounded by e^33.4' |
 | O | O3 the corridor survives its hold at the large end (158 (2); 160) | proved | WRITE | o3_large.py Q1-Q4 (362), re-posed as O3s; proved at 478: claim computed by its owners, every reading proved (phase2 Q3) |
 | Z | Z1q for a Z2-symmetric plane of tension q sigma_RS bounding the vacuum bulk, q 8 pi G tau(k,k) + kappa5^4 pi(k,k) = R4(k,k) + R5(n,k,n,k); R5(k,k) = 0 in the vacuum bulk; our plane is q = 1 | proved | -- | f1_audit.py |
 | Z | Z1ts along the mouth's radial ray, our leg: the five-dimensional null energy zero, and the plane's reading, at the small end | proved | M1s | rows_small.py |
@@ -2840,7 +2868,7 @@ An "s" on a row's name marks the small end's row, where the two ends differ.
 | N | WRITE the static bulk held through the whole write at the large end, its least time with the face at its size the balance write, 3 N ln2/(32 pi alpha) clocks of GM/c^3 (the energy's delivery 28.48 clocks) | proved | -- | write_large.py X1-X3 (362); the name read '>= 199,702.19 clocks of m/c' before 439; proved at 478: claim computed by its owners, every reading proved (phase2 Q3); the least time corrected at 489 |
 | N | ARRIVALs the arrival at the small end: E(N) forms our face as it arrives, all at once; the README's bits follow over the write (passage_est), their rebuild at position 2 R5's and E3's | proved | -- | arrival_small.py V0-V14 (verified 348); settle_arrival.py A2, A6 (439); 'compact' before 439; proved at 478: claim computed by its owners, every reading proved (phase2 Q3); name corrected at 489: the bits do not come all at once (486), and the rebuild is R5's and E3's (OPEN on FACE2s) |
 | N | ARRIVAL the arrival at the large end: the README's E forms the corridor at the opening, its bits following over the write; the rebuild inside the reconstructible region R5's (198, M's guess; 437 (3); 443 (1)) | proved | -- | arrival_large.py A1-A3; b4d_large.py K12; settle_arrival.py A4-A6 (439); at the large end's order; proved at 478: claim computed by its owners, every reading proved (phase2 Q3); name corrected at 489 |
-| N | CLOSEs the closing at the small end: our face by Hawking emission over the hole's life, the energy ours; position 2's face closing as the README's last part leaves it (390), its holding until then FACE2s's | proved | -- | close_small.py K1-K9 (335, 336); proved at 478: claim computed by its owners, every reading proved (phase2 Q3); corrected at 489: position 2's face open the write on 390, not J1's 33.6 clocks (withdrawn at 427) |
+| N | CLOSEs the closing at the small end: our face by Hawking emission over the hole's life, the energy ours; position 2's face closing as the README's last part leaves it (390), its holding until then FACE2s's | proved | -- | close_small.py K1-K9 (335, 336); proved at 478: claim computed by its owners, every reading proved (phase2 Q3); corrected at 489: position 2's face open the write on 390, not J1's 33.4 clocks (withdrawn at 427) |
 | N | FACE2s position 2's face holds through its open period at the small end: open while the README is within it (390; junction_own G10), the write | proved | -- | face2_open.py W1-W6 (489): open 8.63e14 clocks; any perturbation from position 2 forms a trapped surface (Barcelo et al., READ); in position 2's vacuum its own negative flux ends it as a white hole at 35.8 clocks; held only in the time-reversed state, position 2 sending in 0.503 E at T_H, which nothing supplies | [Item 491: proved -- position 2's face open for the release whole, at most 2 r_h/c, and holding (face2_release.py)]
 | N | CLOSE the closing at the large end: our face by Hawking emission; position 2's face closing as the README's last part leaves it (390), its holding until then FACE2's | proved | -- | close_large.py L1-L5 (362, on 336); proved at 478: claim computed by its owners, every reading proved (phase2 Q3); corrected at 489: not J2's 4 clocks |
 | N | FACE2 position 2's face holds through its open period at the large end: open while the README is within it (390), the write | proved | -- | face2_open.py W2-W6 (489): open 2.2e56 s at the Earth cap; more than 1e60 perturbing particles in every environment computed; in vacuum its own flux ends it after 155 e-folds | [Item 491: proved -- position 2's face open for the release whole, at most 2 r_h/c, and holding (face2_release.py)]

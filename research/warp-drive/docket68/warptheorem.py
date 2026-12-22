@@ -23,14 +23,16 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  = 0.25 to 2, without bound, and the static hole is unique (Gibbons-Ida-Shiromizu, READ; scope C1).
                  At the small end r_h = (2 N ln2/pi^2)^(1/3) l5 and E = 3 pi c^4 r_h^2/(8 G5), so r_h goes as
                  ell^(1/3) and E as ell^(-1/3).  ell is not yet fixed (380); it lies between the Higgs tie's bound
-                 and the window's top, the largest observation allows: ell_H = 0.667 nm <= ell <= 13.964 um, ell_H
+                 and the window's top, the largest observation allows: ell_H = 0.667 nm <= ell <= 10.607 um, ell_H
                  the Higgs tie at one edition, PDG 2026 (m_H 125.13, m_t 172.60, m_W 80.362 GeV, alpha_s 0.1180),
                  known only to its band: 0.017 to 14 nm across alpha_s's 1 sigma, 0.035 to 8.8 nm across m_t's
-                 (restated at 620, M-FLOOR-EDITION; it read 0.611 nm at 539's inputs of three epochs).  At the
-                 example README: 4.06417e-22 m and 3.53036e10 J at ell_H (r_h/ell = 6.1e-13); 9.07553e-21 m and
+                 (restated at 620, M-FLOOR-EDITION; it read 0.611 nm at 539's inputs of three epochs); the top Tan
+                 et al. 2020's 68 % bound at k = 3, |beta_3| <= 7.5e-5, through Maartens-Koyama (41) (restated at
+                 624, M-TOP-HUST; 13.964 um at Adelberger et al. 2007's 1.3e-4, kept on record as superseded).  At
+                 the example README: 4.06417e-22 m and 3.53036e10 J at ell_H (r_h/ell = 6.1e-13); 9.07553e-21 m and
                  1.58096e9 J at the dark-energy tie, 7.43 um at the dark dimension's Casimir coefficient lam_C =
-                 (3 zeta(5)/(2 pi)^6)^(1/4) = 0.0843 (ell_de D3; named at 622, M-NAME-CASIMIR); 1.12008e-20 m and
-                 1.28098e9 J at the window's top (r_h/ell = 8.0e-16) (ell_si L2; corrected at 542, M-ELL-SI: it gave
+                 (3 zeta(5)/(2 pi)^6)^(1/4) = 0.0843 (ell_de D3; named at 622, M-NAME-CASIMIR); 1.02198e-20 m and
+                 1.40394e9 J at the window's top (r_h/ell = 9.6e-16) (ell_si L2; corrected at 542, M-ELL-SI: it gave
                  the window's top alone, unnamed).
                  At the large end E = 459,404,002.42 J x sqrt(N), r0 = 2m, free of ell.  At the small end the static
                  corridor is unique order by order in r_h/ell, Tangherlini's static perturbations in the mirror class
@@ -411,8 +413,8 @@ SUPERSEDED_BY = {'B4c': 'B4d', 'B4b': 'B4d'}
 # M-HOLD-IS-THE-FACE.]
 LEMMAS_NOW = [
     ('G', 'G1 one exact energy, at the bound: E(N)', 'DERIVED',
-     ("small end: the hole's Komar mass, E = 3 pi c^4 r_h^2/(8 G5), r_h = (2 N ln2/pi^2)^(1/3) l5 -- 1.28098e9 J at "
-      'the example README (rows_small G1s; C4 N1; C7 verified, 271, 319), 1.11904e9 and 1.61394e9 J under G5 = (3/2) '
+     ("small end: the hole's Komar mass, E = 3 pi c^4 r_h^2/(8 G5), r_h = (2 N ln2/pi^2)^(1/3) l5 -- 1.40394e9 J at "
+      'the example README (rows_small G1s; C4 N1; C7 verified, 271, 319), 1.22646e9 and 1.76886e9 J under G5 = (3/2) '
       'G ell and G ell/2 (ledger E3s); large end: lemmas/axioms.py from 101 answer 6, 132, 131/133 and the bit area, '
       'E = 459,404,002.42 J x sqrt(N) -- item 356: the large end on C3 (verified 261), the plane reading '
       "four-dimensional Schwarzschild with r0 = 2GM/c^2 and S = N ln2, to O(ell^2/r0^2); the record's M1 not needed")),
@@ -430,7 +432,7 @@ LEMMAS_NOW = [
      ("270 (a): the one object is U = 0, our black-hole face and position 2's white-hole face; the README is held on "
       "the horizon's 3-sphere as C2 R1's count, not a duration (c7_oneway V11 (Q4))")),
     ('H', "H2tu within one universe the horizon's trace on each plane is r = r_h", 'DERIVED',
-     ("lemmas/rows_small.py H2tu-s (C7 verified): the plane's 2-area read with 4D G is 7.9e14 N at the example, "
+     ("lemmas/rows_small.py H2tu-s (C7 verified): the plane's 2-area read with 4D G is 6.6e14 N at the example, "
       'moving as (G5/G ell)^(2/3) (c7_oneway V12 (Q2)); large end r = 2m, area N A_bit -- item 356: on C3 (verified '
       "261), the brane's areal radius above 2GM/c^2 by about 0.062 (ell/r0)^2 of itself, not on the record's M1")),
     # [item 356] rows whose large half rested on an open large-end row, split by end: the small end keeps its status
@@ -485,7 +487,7 @@ LEMMAS_NOW = [
     ('O', 'O2 the horizon is not extremal: surface gravity c^2/r_h at the small end, 1/(4M) at the large', 'PROVED',
      ('lemmas/rows_small.py O2s (C7 verified, 271, 319); C3 F5 (the large end four-dimensional Schwarzschild, '
       'verified, 261); bulk/stability.py S6 (item 331): our face damps every transverse derivative at kappa, the '
-      "white-hole face's blueshift bounded by e^33.6 over its open period (c_junction J5, c7_oneway V12 (Q1))")),
+      "white-hole face's blueshift bounded by e^33.4 over its open period (c_junction J5, c7_oneway V12 (Q1))")),
     ('O',
      ("O3s the corridor survives its hold at the small end, for Wall E's scalar wave: the face standing from the "
       "opening through the hole's life (334, 336)"),
@@ -493,7 +495,7 @@ LEMMAS_NOW = [
      ("lemmas/o3_hold.py O3e: the hold, the face standing (M-HOLD-IS-THE-FACE, 334), lasts the hole's life, 8.57e14 "
       "clocks (M-ENERGY-STAYS, 336: 158 (2)'s timing given up), within which the write's floor, 66,980 clocks, runs "
       '(write_small S3, verified 264; C5 verified, 267, 317); our face damped for all advanced time (stability S6) '
-      "and Schlue's uniform boundedness READ for the scalar wave; position 2's face bounded by e^33.6; gravitational "
+      "and Schlue's uniform boundedness READ for the scalar wave; position 2's face bounded by e^33.4; gravitational "
       "perturbations hold Ishibashi-Kodama's mode stability only, outside the row's scope")),
     ('O', 'O3 the corridor survives its hold at the large end (158 (2); 160)', 'DERIVED',
      ("lemmas/o3_large.py Q1-Q4 (item 362), re-posed as O3s: the hold, the face standing (334), lasts the large hole's "
@@ -602,14 +604,14 @@ LEMMAS_NOW = [
       "kept, and data beyond the opening's causal future join the untouched exterior"),
      'DERIVED',
      ("lemmas/b4d_small.py D0-D12 (351): the opening regular outside our face on 340's compact reading, the onset's "
-      "escape exactly at lambda <= 1/27 (D2); the hold O3s's (D3); the interior classical down to r_c = 7.09e-23 m, "
-      "273's region below it (D4); position 2's face open at most 33.60 clocks (D5); the closing semiclassical until "
+      "escape exactly at lambda <= 1/27 (D2); the hold O3s's (D3); the interior classical down to r_c = 6.47e-23 m, "
+      "273's region below it (D4); position 2's face open at most 33.42 clocks (D5); the closing semiclassical until "
       "r = 2.91 l5, its last 2.2e-3 clocks Planck-scale at our face (D6); the core over the life after position 2's "
       "face closes not given by the record (D7); the gluing on our side, our exterior classical (D8); the calculator "
       "NOT-RUN (D9) -- worked, and a fork put to M: three Planck-scale places 273 does not name (D11); M: for the math "
       "at all three (352) -- one fact seen three ways, a face shrinking to zero ending in a Planck-scale region 2.91 "
-      "l5 across where the core meets it (D13): our face's end open to our universe, at most 2.05 J and 176 bits, "
-      "complete evaporation or a remnant on M's rulings (D14); the core keeping what enters after 33.6 clocks, none "
+      "l5 across where the core meets it (D13): our face's end open to our universe, at most 2.25 J and 176 bits, "
+      "complete evaporation or a remnant on M's rulings (D14); the core keeping what enters after 33.4 clocks, none "
       "of it crossing (D15); position 2's face's end open to position 2, the mirror of our face's birth (D16) -- "
       "READING on H-PLANCK-ENDS, confirmed by M as M-PLANCK-ENDS (353), once FAR's verdict is accounted (D18) -- "
       "accounted at 355: a READING, resting as M's on M-PLANCK-ENDS and on the board's readings that remain "
@@ -645,7 +647,7 @@ LEMMAS_NOW = [
      ("B5cs position 2's positivity where it bears: where the README lands and the corridor's rays cross position "
       "2's plane (139 (2); 284 (4), 285), at the small end"),
      'DERIVED',
-     ("lemmas/e_positive.py E7: the README carries position 2's plane past sigma/4 within 2.0e-15 m of the face (284 "
+     ("lemmas/e_positive.py E7: the README carries position 2's plane past sigma/4 within 1.7e-15 m of the face (284 "
       '(a), 285 (a)); item 356: split by end')),
     ('B', "B5c position 2's positivity where it bears, at the large end", 'DERIVED',
      ("lemmas/m1_large.py M8 (item 356): E7's mechanism is the small end's -- the README's mean density inside r0 is "
@@ -693,7 +695,7 @@ LEMMAS_NOW = [
       "its energy radiated into our universe; lemmas/close_large.py L3, L5 (item 362)")),
     ('E', "E2us within one universe, position 2's face releases its own energy at its closing, at the small end",
      'DERIVED',
-     ('110, 111 (a), 240; c_junction J1 (the face open at most 33.6 clocks); lemmas/close_small.py K9; '
+     ('110, 111 (a), 240; c_junction J1 (the face open at most 33.4 clocks); lemmas/close_small.py K9; '
       'item 356: split by end')),
     ('E', "E2u within one universe, position 2's face releases its own energy at its closing, at the large end",
      'DERIVED',
@@ -732,7 +734,7 @@ LEMMAS_NOW = [
       " the example's E lies below the assembly ceiling, which 239 set aside as the build's need")),
     ('E', 'E4rs the field energy outside the neck within the reach, at the small end', 'PROVED',
      ("lemmas/rows_small.py E4r-s: zero in five dimensions (Komar the same at every r); the plane's 4D reading "
-      'negative, -5.3e14 E at the example, moving as (G5/G ell)^(2/3); item 356: split by end')),
+      'negative, -4.4e14 E at the example, moving as (G5/G ell)^(2/3); item 356: split by end')),
     ('E', 'E4r the field energy outside the neck within the reach, at the large end', 'DERIVED',
      ("lemmas/rows_large.py E4r (item 356): no stress in the bulk outside the horizon; the plane's Misner-Sharp "
       "reading between the horizon and infinity -F(1) lambda/(8M) = -0.031 (ell/r0)^2 E, negative and negligible, the "
@@ -901,7 +903,7 @@ LEMMAS_NOW = [
      'DERIVED',
      ("M-ENERGY-STAYS (336) on lemmas/close_small.py K1-K9: our face is future outer (Hayward's second law, READ) and"
       " cannot shrink under non-negative null energy except by the emission's own negative influx; it closes after "
-      "8.57e14 clocks, 1.28e10 times the write (hold_small, C5 U4); position 2's past outer face closes within 33.6 "
+      "8.57e14 clocks, 1.28e10 times the write (hold_small, C5 U4); position 2's past outer face closes within 33.4 "
       'clocks (c_junction J1), releasing its own energy')),
     # [item 362] the large end's CLOSE and the E rows resting on it alone, worked beside the interior (360 (a))
     ('N', 'CLOSE the closing at the large end', 'DERIVED',
@@ -1064,7 +1066,7 @@ RESTS_ON_NOW = {'G1': 'M1s', 'G3': 'M1s', 'H2tu': 'M1s', 'H2txs': 'M1s M1P2xs', 
 # settles it and each status set to what 441 (1) allows (M-RULINGS 489; WARPTHEOREM.md history).
 NOTE_489_F1 = ("  [Item 489, F1 of the 488 verification] Position 2's face is open on 390 while the README is within it "
                "-- the write at the face's balance, 8.63e14 clocks at the example (face2_open W1-W2) -- not c_junction "
-               "J1's 33.6 clocks, withdrawn with the junction model at 427; its holding through that period is FACE2s's "
+               "J1's 33.4 clocks, withdrawn with the junction model at 427; its holding through that period is FACE2s's "
                "(OPEN), and what this row claims of position 2's face is corrected to that")
 NOTE_489_F1L = ("  [Item 489, F1] Position 2's face is open on 390 while the README is within it -- 3 N ln2/(32 pi alpha) "
                 "clocks of GM/c^3, 2.2e56 s at the Earth cap (face2_open W2) -- not J2's 4 clocks nor J1's period "
@@ -1124,10 +1126,10 @@ FACE2_ROWS = [
            "it (390; junction_own G10), the write"), 'OPEN',
      ("lemmas/face2_open.py W1-W6 (item 489, F1 of the 488 verification): the write at the face's balance lasts "
       "tau_w = (1 + b) x the life, 8.63e14 clocks at the example (W1), and position 2's face is open exactly that long "
-      "(W2), not c_junction J1's 33.6 clocks (withdrawn at 427).  Over it established physics does not hold the face: "
+      "(W2), not c_junction J1's 33.4 clocks (withdrawn at 427).  Over it established physics does not hold the face: "
       "any perturbation from position 2 forms a trapped surface on Barcelo et al.'s criterion (JHEP 01 (2016) 157, "
-      "READ; 63.0 clocks for 1 eV), the expected perturbations over the period 2.1e-36 in a 3 K bath, 1.3e-15 among a "
-      "metal's electrons, 0.43 inside a nucleus (W3); and in position 2's vacuum the face's own negative flux, crossing "
+      "READ; 63.1 clocks for 1 eV), the expected perturbations over the period 1.6e-36 in a 3 K bath, 9.6e-16 among a "
+      "metal's electrons, 0.32 inside a nucleus (W3); and in position 2's vacuum the face's own negative flux, crossing "
       "the emerging README (Dray-'t Hooft-Redmount), builds a negative mass reaching the face's own at t_q = 35.8 "
       "clocks (W4): T_open / t_q = 2.4e13 (W6).  The one state that holds it is the time reverse of our face's: position "
       "2 sending in the face's own power at T_H, 0.503 E over the open period (W5); nothing in the theorem supplies it.  "
@@ -1223,7 +1225,7 @@ NOTE_491_FACE2 = ("  [Item 491] Proved (lemmas/face2_release.py V0-V6).  What st
                   "README's release whole at the write's end (432 (2)) and closes as it leaves (390): open at most 2 r_h/c "
                   "(H9; the anti-trapped half 1.000), 4 clocks of GM/c^3 at the large end.  In position 2's vacuum the "
                   "negative mass reaches 2.2e-15 of the face's within it (1.4e-67 at the Earth cap), t_q being 17.9 (155) "
-                  "times longer.  Trapping it needs 4.9e7 J (5.5e40 J) within that period (Barcelo et al., READ: a short "
+                  "times longer.  Trapping it needs 5.3e7 J (5.5e40 J) within that period (Barcelo et al., READ: a short "
                   "white phase is robust).  The README passes it whole at the covariant bound, N ln2 = A/(4 l5^3).  489's "
                   "open period (the write) and 490's refutation rested on a premise against 432 (2), 163 and 336/386, and "
                   "are withdrawn")
@@ -1725,7 +1727,7 @@ NOTE_539_QB = ("  [Item 539] The Planckian curvature measured under varying valu
                "1 sigma and 4.2e33 across the metastable window, unfixed where the vacuum is stable; under the "
                "dark-energy tie as Lambda^(1/3); under a fixed ell not at all; in the copper study's 2a not at all "
                "(B2-B3, B5).  In every universe with a metastable vacuum E5 lies at least 2.79 orders above the "
-               "highest energy tested (13.6 TeV, READ), and at least 4.97 where the measured window holds (B6): the "
+               "highest energy tested (13.6 TeV, READ), and at least 5.01 where the measured window holds (B6): the "
                "step is untested in all of them, and the status stays COMPUTED-THEORIZED.  Found on the way: the "
                "running quartic's zero is 3.637e10 GeV (item 382's 3.68e10, H3, is the run's first step past it), "
                "so ell_H = 0.611 nm, not 0.588 nm")
@@ -1775,7 +1777,7 @@ LEMMAS_NOW = _rows_540
 NOTE_542_ONQB = ("  [Item 542] PROVED on QB (M: 'PROVED on QB'): every step a computed solution consistent with "
                  "established physics but QB's, the input row it rests on (COMPUTED-THEORIZED; complete proof "
                  "BOUNCE-PROOF.md)")
-NOTE_542_J1 = ("  [Item 542, D1] Corrected: c_junction J1's 33.6 clocks, cited above, was withdrawn with the junction "
+NOTE_542_J1 = ("  [Item 542, D1] Corrected: c_junction J1's 33.4 clocks, cited above, was withdrawn with the junction "
                "model at 427; on 432 (2) position 2's face is open only for the release, at most 2 r_h/c, and holds "
                "through it (face2_release V2-V4)")
 _rows_542 = []
@@ -1897,7 +1899,7 @@ ROWS_542 = {
             "lemmas/I3-PROOF.md (M-CT-PROOF).  Theorized, named: the island formula, semiclassical gravity beyond "
             "the established core, contested for a massless graviton by Geng and Karch (2006.02438v2, READ); on "
             "Laddha, Prabhu, Raju and Shrivastava's reading (2002.02448v2, READ) unitary with no Page curve.  D14's "
-            "choice, complete evaporation or a remnant of at most 2.05 J, stays the quantum region's"),
+            "choice, complete evaporation or a remnant of at most 2.25 J, stays the quantum region's"),
     "I3": ('I', "I3 our universe's information over the hole's life at the large end: the same, E^3 falling "
                 "linearly, Page at 0.568 tau from a pure start, the surface at most 0.18/N of r0 inside the event "
                 "horizon; the face shrinking through the middle into I3s's end (i3_info)",
@@ -1920,10 +1922,10 @@ GROW_542 = {
 NOTE_542_GROW = ("  [Item 542, M-WEAK-STRENGTHEN] Strengthened, not narrowed: the claim now carries what its new "
                  "support lemma gives (named in it); the name read before '%s'")
 NOTE_542_ELL = ("  [Item 542, M-ELL-SI] At the small end r_h goes as ell^(1/3) and E as ell^(-1/3); the figures quoted "
-                "are at the window's top, 13.964 um, one end of ell_H = 0.667 nm <= ell <= 13.964 um: 1.12008e-20 m "
-                "and 1.28098e9 J there, 9.07553e-21 m and 1.58096e9 J at the dark-energy tie, 4.06417e-22 m and "
-                "3.53036e10 J at ell_H (ell_si L1-L4; ell_H at one edition, PDG 2026, with its band, 620).  The "
-                "large end is free of ell")
+                "are at the window's top, 10.607 um, one end of ell_H = 0.667 nm <= ell <= 10.607 um: 1.02198e-20 m "
+                "and 1.40394e9 J there, 9.07553e-21 m and 1.58096e9 J at the dark-energy tie, 4.06417e-22 m and "
+                "3.53036e10 J at ell_H (ell_si L1-L4; ell_H at one edition, PDG 2026, with its band, 620; the top Tan "
+                "et al. 2020's, 624).  The large end is free of ell")
 _rows_542b = []
 for c, n, s_, t in LEMMAS_NOW:
     k = n.split()[0]
@@ -2121,7 +2123,7 @@ CURRENT_BASIS = {
     "B4d": "b4d_large K0-K12: the opening keeps the face's size, the closing by emission; the interior QB's -- on QB",
     "B5a": "b5a_oneway, b5a_residue A1-A6 (verified 339): the coincident sheets' summed stress meets B5'a one way; "
            "x+ = 2.625e-10 J/m^3 (322)",
-    "B5cs": "e_positive E7: the README carries position 2's plane past sigma/4 within 2.0e-15 m of the face",
+    "B5cs": "e_positive E7: the README carries position 2's plane past sigma/4 within 1.7e-15 m of the face",
     "B5c": "m1_large M8: a ray crossing position 2's plane picks up the side total sigma/2 > 0 with no matter "
            "(tau_share T4)",
     "B5pu": "b5p_cypher (b1_matter C3, C4); pointwise P5",
@@ -2154,7 +2156,7 @@ CURRENT_BASIS = {
     "E2x": "110, 111 (a), 240; close_large L4, L5; face2_release",
     "E3": "ledger E3, E3s: closes at both ends under reading (a) (M, 155); our E radiated into our universe, the build "
           "position 2's own energy",
-    "E4rs": "rows_small E4r-s: zero in five dimensions; the plane's four-dimensional reading -5.3e14 E at the example",
+    "E4rs": "rows_small E4r-s: zero in five dimensions; the plane's four-dimensional reading -4.4e14 E at the example",
     "E4r": "rows_large E4r: no bulk stress outside the horizon; the plane's reading -0.031 (ell/r0)^2 E",
     "R0": "M's definition (70, 101, 115 (c), 130 (2)); standing as realizable (441 (2))",
     "R1": "M's definition, realized: r1_exact X0-X5 -- held and released whole, recovered exactly by inverting the "
@@ -2600,9 +2602,9 @@ def selftest():
     chk("T3: the ledger is inconsistent unless the build has an absorber besides the copy, consistent with one",
         (not c["no_sink"]) and c["with_sink"])
     chk("T3 control: at N = 600 bits E is below the assembly ceiling and needs no sink", c["control_small_N"])
-    chk("T3s (item 331): at the small end the example README's E (1.28098e9 J; 1.11904e9 and 1.61394e9 J under the "
+    chk("T3s (item 331): at the small end the example README's E (1.40394e9 J; 1.22646e9 and 1.76886e9 J under the "
         "G5 readings) is below the ceiling and needs no sink -- T3's verdict flips there, as 271's verifier deduced",
-        all(c["no_sink_s"].values()) and "%.5e" % c["E_s"][1] == "1.28098e+09")
+        all(c["no_sink_s"].values()) and "%.5e" % c["E_s"][1] == "1.40394e+09")
     b0 = d["t2_record"]
     chk("T2 (record): the register through item 247 kept byte for byte -- 51 rows, its OPEN lemmas each needed",
         len(LEMMAS) == 51 and b0["entailed"] and all(b0["needed"].values()))

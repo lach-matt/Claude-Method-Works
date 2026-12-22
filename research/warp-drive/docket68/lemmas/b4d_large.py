@@ -57,8 +57,8 @@ verified; not seated.
      held at sigma2 != sigma.
   K6 (imported; computed) The closing.  CLOSE (362, on 336): by Hawking emission, life at least 2.417 N clocks at Z =
      108.75 (an upper bound on the power), longer by 108.75/Z where the face is colder (bearing26 G3: Z = 2 at r0 = 20
-     ell, ell = 13.964 um).  The life ends at the small end (close_large L3): as r0 falls through ell the face becomes
-     the localized hole, the last (ell/r0)^3 of the life -- 1e-3 from r0 = 10 ell, 3.9e-9 from the Earth cap (r0 =
+     ell, ell = 10.607 um).  The life ends at the small end (close_large L3): as r0 falls through ell the face becomes
+     the localized hole, the last (ell/r0)^3 of the life -- 1e-3 from r0 = 10 ell, 1.7e-9 from the Earth cap (r0 =
      8.870 mm) -- and its end is B4ds D14's: a Planck-scale place 2.91 l5 across, at most 2.05 J and 176 bits, open to
      our universe, complete evaporation or a remnant on M's rulings (imported, READING since 355).
   K7 (deduced) The core over the life.  As b4d_small D15: what enters our face after position 2's face closes stays
@@ -140,7 +140,7 @@ LIFE_PER_N = 2.417                          # close_large L3, clocks of m/c, Z =
 LEAST_WRITE_M = 28.4777                     # encode_read E5, clocks of m/c (4D)
 LEAST_WRITE_RH = 9.4926                     # encode_read E5, clocks of r_h/c (5D)
 V11_RAMP, V11_FLOOR = 5.39, 66980           # arrival_small V11 (b)
-ELL, EARTH_R0 = 13.964e-6, 8.870e-3         # earth_cap K3; close_large / bearing26
+ELL, EARTH_R0 = 10.607e-6, 8.870e-3         # earth_cap K3; close_large / bearing26
 CELLS = (("before the opening", "B7", "PROVED"), ("the global shape", "B4a", "PROVED"),
          ("the opening", "ARRIVAL", "PROVED"), ("the hold", "O3", "PROVED"), ("the write", "WRITE", "PROVED"),
          ("the interior", "O1c", "PROVED on QB"), ("no singularity on the passage", "O1b", "PROVED on QB"),   # [542]
@@ -307,8 +307,8 @@ def selftest(quiet=False):
     c3 = abs(k3() - 2.328e14) / 2.328e14 < 1e-3
     ok.append(c3); say("K3 the hold covers the least write 2.33e14 times at the example README: %s" % c3)
     f1, f2 = k6()
-    c6 = abs(f1 - 1e-3) < 1e-12 and abs(f2 / 3.90e-9 - 1) < 0.01
-    ok.append(c6); say("K6 the life's last part at the small end, 1e-3 and 3.9e-9: %s" % c6)
+    c6 = abs(f1 - 1e-3) < 1e-12 and abs(f2 / 1.71e-9 - 1) < 0.01
+    ok.append(c6); say("K6 the life's last part at the small end, 1e-3 and 1.7e-9: %s" % c6)
     cells, b3, b4d = k9()
     c9 = all(now == st for _, _, st, now in cells) and b3 == b4d == "PROVED on QB"   # [542: M-PROVED-ON-QB]
     # [483: PROVED; 439: DERIVED, a READING at 438]

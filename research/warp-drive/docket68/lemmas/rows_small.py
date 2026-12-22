@@ -19,7 +19,7 @@ written.]
      (132), the throat being the bridge's least sphere, r_h (G3s); the energy is the pull (131/133), now the hole's
      Komar mass (C4 N1).  E(N) = 3 pi c^4 r_h(N)^2/(8 G5) = (3 pi/8)(2 N ln2/pi^2)^(2/3) (hbar^2 c^6/G5)^(1/3) -- one value
      for each N at a given ell (equal to corridor_family F1's small end, computed).  [Verifier, item 271: at the example
-     E falls from the record's 2.405878e16 J to 1.281e9 J (x 5.32e-8, computed, R1), below ledger.py's assembly ceiling
+     E falls from the record's 2.405878e16 J to 1.404e9 J (x 5.84e-8, computed, R1), below ledger.py's assembly ceiling
      1.1947e10 J (ASSEMBLY_MAX_J, LOOSE L1) -- so T3's example verdict and E3's control ("with no expansion term the
      ledger is unsatisfiable") flip at the small end, the example behaving like T3's 600-bit control (deduced); item
      239's setting-aside of T3's ceiling softens this, it does not remove it.  G2, H1 and I1 still carry the 4D E(N) and
@@ -29,14 +29,14 @@ written.]
      and r_h = (8 G5 E/(3 pi c^4))^(1/2) is the record's r0 = 2m at the small end.  [C1 verifier, item 254: a least
      sphere on the time-symmetric slice only -- the bridge pinches on later slices; not a static throat.]  [Verifier,
      item 271: it takes the place of r0 = 2m; the relation itself does not carry -- 2 G E/c^4 = (3 pi/4)(r_h/ell) r_h =
-     1.89e-15 r_h at the example (computed, R1).]
+     2.27e-15 r_h at the example (computed, R1).]
   H2tu-s (computed, exact) The horizon's trace on each plane is r = r_h (f = 0 on the plane's metric); position 2's
      plane, the equator in the second exterior, reads the same f (the eternal solution's two exteriors are isometric,
      C1 H4) -- position 2 on our plane reads as ours.  But the record's "with area N A_bit" does not carry: the README
      is held by the horizon's 3-sphere, 2 pi^2 r_h^3 = 4 N ln2 l5^3 (C2 R1), and the trace's 2-area read in the
-     plane's bits, 4 pi r_h^2/A_bit, is (pi/ln2)(r_h/l_P)^2 = 7.9e14 N at the example README (ell = 13.964 um),
+     plane's bits, 4 pi r_h^2/A_bit, is (pi/ln2)(r_h/l_P)^2 = 6.6e14 N at the example README (ell = 10.607 um),
      falling as N^(-1/3) ell^(2/3) -- exactly 2N/pi where r_h reaches ell (the crossover, C3 F2), so the two ends'
-     holding agrees there within the pi/2 C3 already carries.  [Verifier, item 271: 7.9e14 N is a reading with 4D G,
+     holding agrees there within the pi/2 C3 already carries.  [Verifier, item 271: 6.6e14 N is a reading with 4D G,
      as E4r's is; the 2N/pi is exact for the formula at a crossover item 261 seated as a convention, outside the small
      end's control (r_h < 0.1 ell).]
   O1b, O1c (M's item 259) The static bulk, its horizon and the bridge are regular and complete for the passage; the
@@ -66,7 +66,7 @@ written.]
      Komar mass is the same at every r (C4 N1), so no energy lies between the horizon and any sphere.  The plane's
      four-dimensional reading, its Einstein tensor read with G, is the Weyl term as an energy density, rho_W = -r_h^2 c^4
      /(8 pi G r^4) -- negative, where the record's E4r is positive -- with Misner-Sharp mass c^2 r_h^2/(2 G r), so
-     between r_h and R it reads -(c^4 r_h/(2G))(1 - r_h/R) = -(4/(3 pi))(ell/r_h)(1 - r_h/R) E: -5.3e14 E at the example
+     between r_h and R it reads -(c^4 r_h/(2G))(1 - r_h/R) = -(4/(3 pi))(ell/r_h)(1 - r_h/R) E: -4.4e14 E at the example
      README (R >> r_h), its size set by ell, not by N.  At r = ell the plane's Misner-Sharp mass is (4/(3 pi)) E/c^2 =
      0.42 E/c^2 -- of the order of the hole's own, where the plane goes over to four-dimensional gravity and its 1/r tail
      (C1 H3, A4).  So within the reach the plane's 4D reading is the appearance (183, 254), not the energy: read with
@@ -233,9 +233,9 @@ def checks(o):
     add("G1s E(N) = (3 pi/8)(2 N ln2/pi^2)^(2/3) (hbar^2 c^6/G5)^(1/3), the Komar mass at r_h(N) -- corridor_family's "
         "small end", ok)
     ok = p["horizon"] == [rh] and sp.simplify(h["three"]) == 0
-    ok &= sp.simplify(h["at_cross"] - 2 / sp.pi) == 0 and "%.2g" % x["bits2_over_N"] == "7.9e+14"
+    ok &= sp.simplify(h["at_cross"] - 2 / sp.pi) == 0 and "%.2g" % x["bits2_over_N"] == "6.6e+14"
     add("G3s/H2tu-s the horizon (and least sphere) at r_h; its 3-area holds N (2 pi^2 r_h^3 = 4 N ln2 l5^3); the "
-        "trace's 2-area holds 7.9e14 N at the example, 2N/pi at the crossover -- the record's 'area N A_bit' does not carry",
+        "trace's 2-area holds 6.6e14 N at the example, 2N/pi at the crossover -- the record's 'area N A_bit' does not carry",
         ok)
     add("O2s surface gravity 1/r_h: not extremal (item 251)", sp.simplify(p["kappa"] - 1 / rh) == 0)
     ok = sp.simplify(p["radial"]) == 0 and sp.simplify(p["tangential"] + 2 * rh ** 2 / r ** 4) == 0
@@ -245,14 +245,14 @@ def checks(o):
     ok = sp.simplify(e["rho_W"] + rh ** 2 * c ** 4 / (8 * sp.pi * G * r ** 4)) == 0
     ok &= sp.simplify(e["field"] + c ** 4 * rh / (2 * G) * (1 - rh / R)) == 0
     ok &= sp.simplify(e["field_over_E"] + 4 * ell / (3 * sp.pi * rh) * (1 - rh / R)) == 0
-    ok &= sp.simplify(e["ms_at_ell_over_E"] - 4 / (3 * sp.pi)) == 0 and "%.2g" % x["field_over_E"] == "-5.3e+14"
+    ok &= sp.simplify(e["ms_at_ell_over_E"] - 4 / (3 * sp.pi)) == 0 and "%.2g" % x["field_over_E"] == "-4.4e+14"
     add("E4r-s the plane's Weyl reading is negative, rho_W = -r_h^2 c^4/(8 pi G r^4); between r_h and R it reads -(4/(3 "
-        "pi))(ell/r_h)(1 - r_h/R) E, -5.3e14 E at the example; Misner-Sharp at ell = (4/(3 pi)) E/c^2 (the 5D field "
+        "pi))(ell/r_h)(1 - r_h/R) E, -4.4e14 E at the example; Misner-Sharp at ell = (4/(3 pi)) E/c^2 (the 5D field "
         "energy is 0: Komar r-independent)", ok)
     v = o["r1"]
-    ok = sp.simplify(v["ratio"] + sp.Rational(2, 3)) == 0 and "%.3g" % v["r0_over_rh"] == "1.89e-15"
-    ok &= "%.3g" % v["E_ratio"] == "5.32e-08" and v["below_ceiling"]
-    add("R1 (item 271) E4r's ratio is -2/3 of H2tu-s's; 2GE/c^4 = 1.89e-15 r_h; the example's E is 5.32e-8 of the "
+    ok = sp.simplify(v["ratio"] + sp.Rational(2, 3)) == 0 and "%.3g" % v["r0_over_rh"] == "2.27e-15"
+    ok &= "%.3g" % v["E_ratio"] == "5.84e-08" and v["below_ceiling"]
+    add("R1 (item 271) E4r's ratio is -2/3 of H2tu-s's; 2GE/c^4 = 2.27e-15 r_h; the example's E is 5.84e-8 of the "
         "record's, below the assembly ceiling", ok)
     return res
 

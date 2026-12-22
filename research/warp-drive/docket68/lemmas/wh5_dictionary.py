@@ -75,8 +75,8 @@ SOURCES = {
     "HOD": ("1801.07261", "the instability of the dynamically formed inner Cauchy horizons"),
 }
 C = 299792458.0
-RH = 1.12008e-20                                                        # m, the small end's face (b4d_small RH)
-ELL = 13.9642e-6                                                        # m, bounce_scope.ELL
+RH = 1.02198e-20                                                        # m, the small end's face (b4d_small RH; 624)
+ELL = 10.6066e-6                                                        # m, bounce_scope.ELL (624)
 R_EARTH_CAP = 8.870e-3                                                  # m
 
 

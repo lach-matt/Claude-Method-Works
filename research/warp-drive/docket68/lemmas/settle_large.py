@@ -23,8 +23,8 @@ numerical), READ, deduced, M's.
   E3 (computed, exact) The data's distance from Schwarzschild at the large end.  The plane reads the large hole as
      four-dimensional Schwarzschild to O((ell/r0)^2) (C3, verified 261; m1_large): 2.5e-3 at r0 = 20 ell, falling as
      1/N.  The formation's departure from roundness is of order its wavelength over r0, 10 l5/r0, with l5/ell =
-     (l_P/ell)^(2/3): at most 4.2e-18 at ell_H (4.4e-18 at 0.611 nm before 620) and 5.5e-21 at the window's top,
-     from r0 = 20 ell on.
+     (l_P/ell)^(2/3): at most 4.2e-18 at ell_H (4.4e-18 at 0.611 nm before 620) and 6.6e-21 at the window's top
+     (5.5e-21 before 624), from r0 = 20 ell on.
   E4 (deduced) So at the large end the formed hole settles, nonlinearly, to Schwarzschild of its final mass, to
      O((ell/r0)^2): its data are axisymmetric with zero Komar J (E1), within the corollary's class (E2), and close to
      Schwarzschild by E3's margins once the corollary's threshold (unquantified in the paper) is met, which holds for
@@ -44,7 +44,7 @@ MUT = {}
 WORDS = ((542, "strengthen the existing lemmas, and ad more for support"),)
 G, C, HBAR = 6.67430e-11, 299792458.0, 1.054571817e-34
 L_P = math.sqrt(HBAR * G / C ** 3)
-ELL = {"H": 0.667e-9, "F": 13.964e-6}           # the Higgs tie (one edition, 620) and the window's top (ell_si L2)
+ELL = {"H": 0.667e-9, "F": 10.607e-6}           # the Higgs tie (one edition, 620) and the window's top (ell_si L2)
 
 
 def words():
@@ -112,7 +112,7 @@ def checks(o):
             "E1": e["zero"] and e["axisym"] and sp.simplify(e["norm"] * e["Kinf"] - sp.Symbol("J", positive=True)) == 0
                   and e["norm"] != 0,
             "E3": "%.2g" % x["bulk20"] == "0.0025" and "%.2g" % x["round"]["H"] == "4.2e-18"
-                  and "%.2g" % x["round"]["F"] == "5.5e-21"}
+                  and "%.2g" % x["round"]["F"] == "6.6e-21"}
 
 
 def report(o=None):

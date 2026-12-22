@@ -21,7 +21,7 @@ session; not seated); 2026-10-12.
   U2 (computed, exact; kept, hold_small L2) The capture radius for the plane's fields: photon sphere at sqrt2 r_h,
      critical impact parameter 2 r_h, cross-section 4 pi r_h^2 -- outside the hole, unchanged.
   U3 (estimate, kept; hold_small L3/L5 with the C5 verifier's figures) The hole radiates mainly into the plane's own
-     fields, greybody 0.93, the bulk graviton 0.6% of the power; its life 3.2e-14 s, 8.57e14 clocks.  On the one-way
+     fields, greybody 0.93, the bulk graviton 0.6% of the power; its life 2.92e-14 s, 8.57e14 clocks.  On the one-way
      object this emission is negative energy going in at our face and positive energy leaving from outside it --
      nothing exits the face (item 277's check), so it is not a reverse passage.
   U4 (computed; kept, hold_small L4 against write_small S3) The hold is the write: the hole outlives the write's floor,
@@ -103,7 +103,7 @@ session; not seated); 2026-10-12.
      Outside C4's claim (computed): G5 under the 2 : 1 bulk leaves every clock figure of C5 unchanged -- r_h is fixed by
      the README's bits in units of l5 (r_h/l5 = 72,762), so the life in clocks, 8.573e14, and its margin over the
      write's floor, 1.28e10, are functions of N alone; only the SI figures move, r_h and the life by (G5/G ell)^(1/3)
-     and E by its inverse (1.282e-20 m, 3.667e-14 s, 1.119e9 J at (3/2) G ell; 8.89e-21 m, 2.542e-14 s, 1.614e9 J at
+     and E by its inverse (1.17e-20 m, 3.346e-14 s, 1.226e9 J at (3/2) G ell; 8.111e-21 m, 2.32e-14 s, 1.769e9 J at
      G ell/2).
      Changed (deduced): item 310's (1) with the critic's scope.  U1, U4 and U5 hold the README as parts crossing a hole
      that stands open through the write -- each part in at most two clocks while the face is open at least 66,980
@@ -229,7 +229,7 @@ session; not seated); 2026-10-12.
      core-scale estimates and of Q4's "about 9/e".
      (10) The small brane hole's existence.  C5 is claimed at flat order in r_h/ell, as M1 is (c4_oneway P6), where the
      hole is Tangherlini exactly (the bulk Ricci-flat at flat order, C4's (a)); whether a static brane solution exists
-     is a warp-order question, entering C5's figures at most at (r_h/ell)^2 = 6.4e-31.
+     is a warp-order question, entering C5's figures at most at (r_h/ell)^2 = 9.3e-31.
      (11) Our face's closing is the CLOSE row's, not claimed here: C5 claims that the hole lasts at least the README's
      stay and the write, not when it closes.
      [Item 336, M-ENERGY-STAYS (M: "I think it is B"): the CLOSE row at the small end is closed on M's ruling -- our
@@ -297,7 +297,7 @@ session; not seated); 2026-10-12.
      double cover the time reflection opens the white hole on another sheet unless the sheets are identified outside
      the horizon.
      (Q8) Warp-order corrections enter at O(r_h/ell) = 8.0e-16 (m1_small's item-269 note: "the deviation first order in
-     rho_h/ell"), not (r_h/ell)^2 = 6.4e-31; negligible either way.
+     rho_h/ell"), not (r_h/ell)^2 = 9.3e-31; negligible either way.
      (Q9) U10's smallest semiclassical hole holding the Standard Model's 106.75 species is r_h = 106.75^(1/3) l5 = 4.74
      l5, not l5, which moves reading (ii)'s seed margin from 4.8 to 109 (computed); U8 (2)'s species factor used the
      fixed floor and is superseded by Q2; U8's pinned 2.0000002 is R6's model figure.
@@ -725,7 +725,7 @@ def checks(o):
         "route through the bounce (c1_oneway K3)", o["x"]["same"] and o["x"]["closed"] and o["rt"]["K3"])
     add("U2 the capture cross-section 4 pi r_h^2 (hold_small L2)", h["checks"].get("L2", False))
     ok = h["checks"].get("L3/L4", False) and h["checks"].get("L5", False) and "%.3g" % h["life_clocks"] == "8.57e+14"
-    add("U3 the life 3.2e-14 s, 8.57e14 clocks, greybody 0.93, bulk 0.6% (hold_small L3/L5)", ok)
+    add("U3 the life 2.92e-14 s, 8.57e14 clocks, greybody 0.93, bulk 0.6% (hold_small L3/L5)", ok)
     add("U4 the hole outlives the write's floor 1.28e10-fold (hold_small L4)",
         h["checks"].get("L3/L4", False) and "%.3g" % h["over"] == "1.28e+10")
     add("U5 the object's regularity outside, where the life is computed (c1_oneway K4)", o["rt"]["K4"])
@@ -769,11 +769,11 @@ def checks(o):
     ok &= c["o1"] and k["dv1"] == sp.log(2) - sp.Rational(1, 2) and k["dv2"] < float(k["dv1"])
     ok &= "%.2g" % k["loss"] == "1.1e-16" and "%.3g" % k["dr"] == "1.95e-11" and "%.2g" % k["bits"] == "1.6e+05"
     ok &= c["to_past"] == ["(-U,-V)", "(-V,-U)"] and c["one_way"] == ["(-U,-V)"]
-    ok &= "%.2g" % c["warp"] == "6.4e-31"                 # [item 317 (Q1): pair_edge no longer read as a pairing]
+    ok &= "%.2g" % c["warp"] == "9.3e-31"                 # [item 317 (Q1): pair_edge no longer read as a pairing]
     add("U11 C5's residue closed (item 314): the hold outlasts the stay and the floor on every admitted placement and "
         "at every species count a semiclassical hole admits; O1b/O1c regular and complete through the core, timelike "
         "and null; the README inside at most ln2 - 1/2 clocks of advanced time; the gluing map forced to (-U, -V) "
-        "(on 270 (a)'s chart); (r_h/ell)^2 at 6.4e-31 [item 317: the pairing withdrawn, warp order O(r_h/ell)]", ok)
+        "(on 270 (a)'s chart); (r_h/ell)^2 at 9.3e-31 [item 317: the pairing withdrawn, warp order O(r_h/ell)]", ok)
     v = o["vd"]
     ok = v["raych"] and "%.3g" % v["nstay"][0] == "4.58e+16" and "%.3g" % v["nstay"][1] == "3.05e+16"
     ok &= "%.3g" % v["dv"]["rest at 2 r_h"] == "0.232" and "%.3g" % v["dv"]["0.1"] == "1.49"

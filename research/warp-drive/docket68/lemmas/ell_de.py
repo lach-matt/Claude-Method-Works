@@ -30,10 +30,11 @@ separate session); 2026-10-14.
      coefficient, lam^4 = sum c4/(16 pi^2), conditional on no classical offset (ell_cocycle.py C4).]
   D3 (computed) The tie and its window.  Write ell = lam L_DE, L_DE = (hbar c/dsigma)^(1/4) = 88.097 um, which is
      (8 pi/3)^(1/4) sqrt(l_P L_H): the geometric mean of the Planck length and the de Sitter radius L_H = sqrt(3/Lambda4)
-     = 1.659e26 m.  The record's window becomes 4.11e-30 <= lam <= 0.15851 (the classical floor 22.4 l_P to the table-top
-     ceiling 13.964 um).  The dark dimension's 1e-4 < lam < 1 is ell in 8.81 nm to 88.1 um, 80.0% of it (in log) under
+     = 1.659e26 m.  The record's window becomes 4.11e-30 <= lam <= 0.12040 (the classical floor 22.4 l_P to the table-top
+     ceiling 10.607 um, Tan et al. 2020 since 624; 13.964 um and 0.15851 before).  The dark dimension's 1e-4 < lam < 1
+     is ell in 8.81 nm to 88.1 um, 77.0% of it (in log) under
      the ceiling; its central 1e-3 to 1e-1 is 88.1 nm to 8.81 um, all inside; its Casimir value lam_C =
-     (3 zeta(5)/(2 pi)^6)^(1/4) = 0.08432 gives ell = 7.43 um, inside, 0.53 of the ceiling.
+     (3 zeta(5)/(2 pi)^6)^(1/4) = 0.08432 gives ell = 7.43 um, inside, 0.70 of the ceiling.
   D4 (computed; deduced) In 201's coordinates the tie is, exactly, sigma - 2 dsigma = (3/(4 pi lam^2))
      sqrt(sigma_P dsigma): the tension is the geometric mean of the Planck density and the offset, times
      3/(4 pi lam^2).  201's two numbers (sigma, dsigma) become (lam, dsigma), so lam is sigma restated.  The record's
@@ -43,12 +44,12 @@ separate session); 2026-10-14.
   D5 (computed) What the tie would fix, in the theorem's terms.  Lambda4 ell^2 = 4 pi^2 lam^4/N^2 and Lambda4 l_P^2 =
      2 pi^3 lam^4/N^4, N the CFT's rank of ell_map E1: the dark energy is 1/N^2 in bulk units and 1/N^4 in Planck units;
      L_H = (sqrt 3/(2 pi lam^2)) N ell.  N_L = pi^2 lam^2 sqrt(2/ln2) sqrt(N_max): the two ends meet at the square root
-     of the universe's bit cap N_max = 1.5918e122 -- times 0.1192 at lam_C, 0.4212 at the ceiling.  And
+     of the universe's bit cap N_max = 1.5918e122 -- times 0.1192 at lam_C, 0.2430 at the ceiling.  And
      dsigma/(sigma - 2 dsigma) = (4 pi/3) lam^4 (l_P/ell)^2, 1.00e-63 at lam_C.
   D6 (computed) The coefficient-one forms tried are all excluded.  N_L = sqrt(N_max) needs lam = 0.2442 (21.5 um);
      L_H = N ell, 0.5250 (46.3 um); N^4 = N_max, 0.5199 (45.8 um); Cohen-Kaplan-Nelson saturated at L = L_H, ell =
-     sqrt(l_P L_H) = 51.8 um (lam 0.588), 116 um with the reduced Planck length.  Each lies 1.54 to 8.3 times above the
-     ceiling.  Only lam <= 0.1585 survives; the literature's Casimir 0.0843 does.
+     sqrt(l_P L_H) = 51.8 um (lam 0.588), 116 um with the reduced Planck length.  Each lies 2.03 to 8.3 times above the
+     ceiling.  Only lam <= 0.1204 survives; the literature's Casimir 0.0843 does.
   D7 (computed; READ) The numbers the tie would set at lam_C (7.43 um): N 5.76e29, N_L 1.50e60, sigma^(1/4) 1.26e4 GeV,
      and the five-dimensional Planck energy hbar c/l5 = 1.58e9 GeV -- inside the dark dimension's species scale
      "10^9 − 10^10 GeV" (READ), the same formula M5^3 = M_P^2/ell for one extra dimension (deduced).  The small end's
@@ -61,7 +62,7 @@ separate session); 2026-10-14.
      2 ell^2/(3 r^2), ell between 88 nm and 8.8 um on the dark dimension's central band, each factor gained in the
      ceiling cutting lam's top by the same factor.  It and option 2 are the two ends of one family,
      ell = lam l_P^a L_DE^(1-a): option 3 is a = 0, a Planck-scale tension a = 1; at lam = 1 the window admits
-     0.026 <= a <= 0.956.
+     0.030 <= a <= 0.956.
 
 Imports p2_gravity.py and ell_map.py by path.  Stdlib only.
 python3 ell_de.py [--selftest | --mutants]
@@ -215,20 +216,20 @@ def checks(o):
         "his rho_d); species scale at lam_C inside 1e9-1e10 GeV", "%.0e" % o["lamC4"] == "5e-05"
         and "%.3g" % (o["lamC"] * MVV_LDE_READ) == "%.3g" % MVV_L_READ and round(o["LDE"] * 1e6) == 88
         and MVV_SPECIES[0] < a["M5"] < MVV_SPECIES[1] and len(MVV) == 7 and BBM and len(CKN) == 2 and len(LEE) == 2)
-    add("D3 the window: L_DE 88.097 um = (8pi/3)^(1/4) sqrt(l_P L_H) (L_H 1.659e26 m); lam in [4.11e-30, 0.15851]; "
-        "80.0% of the dark dimension's range; lam_C 0.08432, ell 7.43 um",
+    add("D3 the window: L_DE 88.097 um = (8pi/3)^(1/4) sqrt(l_P L_H) (L_H 1.659e26 m); lam in [4.11e-30, 0.12040]; "
+        "77.0% of the dark dimension's range; lam_C 0.08432, ell 7.43 um",
         "%.5g" % (o["LDE"] * 1e6) == "88.097" and abs(o["LDE_geo"]) < 1e-12 and "%.4g" % o["LH"] == "1.659e+26"
-        and "%.3g" % o["lam_floor"] == "4.11e-30" and "%.5f" % o["lam_max"] == "0.15851"
-        and "%.3f" % o["mvv_frac"] == "0.800" and "%.4g" % o["lamC"] == "0.08432"
+        and "%.3g" % o["lam_floor"] == "4.11e-30" and "%.5f" % o["lam_max"] == "0.12040"
+        and "%.3f" % o["mvv_frac"] == "0.770" and "%.4g" % o["lamC"] == "0.08432"
         and "%.3g" % (a["ell"] * 1e6) == "7.43" and o["mvv_central"][1] < o["lam_max"] * o["LDE"])
     add("D4 the tie is exactly sigma - 2 dsigma = (3/(4 pi lam^2)) sqrt(sigma_P dsigma); 2P keeps lam, 2b lam/sqrt 2",
         all(abs(d["tie"]) < 1e-12 for d in o["ident"].values()) and abs(o["lam_2P"] - 1) < 1e-12
         and abs(o["lam_2b"] - 2 ** -0.5) < 1e-12)
     add("D5 Lambda4 ell^2 = 4pi^2 lam^4/N^2, Lambda4 l_P^2 = 2pi^3 lam^4/N^4, N_L = pi^2 lam^2 sqrt(2/ln2) sqrt(N_max), "
-        "L_H = (sqrt3/(2pi lam^2)) N ell; N_max 1.5918e122; 0.1192 and 0.4212; 1.00e-63",
+        "L_H = (sqrt3/(2pi lam^2)) N ell; N_max 1.5918e122; 0.1192 and 0.2430; 1.00e-63",
         all(abs(d[k]) < 1e-12 for d in o["ident"].values() for k in ("L4", "L4P", "NL", "LH"))
         and "%.5g" % o["Nmax"] == "1.5918e+122" and "%.4f" % a["NL_sq"] == "0.1192"
-        and "%.4f" % o["NL_sq_ceil"] == "0.4212" and "%.3g" % a["ds_rel"] == "1e-63")
+        and "%.4f" % o["NL_sq_ceil"] == "0.2430" and "%.3g" % a["ds_rel"] == "1e-63")
     one = o["one"]
     add("D6 coefficient-one forms: 0.2442 (21.5 um), 0.5250, 0.5199, CKN 51.8 um (0.588), 116 um reduced; all above "
         "the ceiling", "%.4f" % one["N_L = sqrt(N_max)"] == "0.2442" and "%.4f" % one["L_H = N ell"] == "0.5250"
@@ -244,8 +245,8 @@ def checks(o):
     add("D8 the span 9.20e81 lam^(8/3): 1.26e79 at lam_C, 9.2e73 at 1e-3, 2.0e71 at 1e-4; above the runs' reach even "
         "at the floor", "%.3g" % o["span_coef"] == "9.2e+81" and "%.3g" % sp[o["lamC"]] == "1.26e+79"
         and "%.2g" % sp[1e-3] == "9.2e+73" and "%.2g" % sp[1e-4] == "2e+71" and o["floor_span"] > o["runs_k"])
-    add("D9 the family ell = lam l_P^a L_DE^(1-a): the window at lam = 1 admits 0.026 <= a <= 0.956",
-        "%.3f" % o["a_lo"] == "0.026" and "%.3f" % o["a_hi"] == "0.956")
+    add("D9 the family ell = lam l_P^a L_DE^(1-a): the window at lam = 1 admits 0.030 <= a <= 0.956",
+        "%.3f" % o["a_lo"] == "0.030" and "%.3f" % o["a_hi"] == "0.956")
     return res
 
 

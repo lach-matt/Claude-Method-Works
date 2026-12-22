@@ -10,7 +10,7 @@ M, 542, to "The SI figures in the statement use ell = 13.964 um without saying w
      G))^(1/2) and r0 = 2GE/c^4 carry no ell.  So among the statement's SI figures only the small end's r_h, E and
      r_h/ell depend on the reading.
   L2 (computed) The example README (N = 2,742,570,311,524,972) at each reading the record holds (qb_baez B2):
-     - (F) the measured window's top, 13.964 um: r_h 1.12008e-20 m, E 1.28098e9 J, r_h/ell 8.0e-16 -- the statement's
+     - (F) the measured window's top, 10.607 um: r_h 1.02198e-20 m, E 1.40394e9 J, r_h/ell 9.6e-16 -- the statement's
        figures;
      - (D) the dark-energy tie, ell_D = lam_C (hbar c/rho_L c^2)^(1/4) = 7.43 um: r_h 9.08e-21 m, E 1.58e9 J,
        r_h/ell 1.2e-15;
@@ -22,15 +22,17 @@ M, 542, to "The SI figures in the statement use ell = 13.964 um without saying w
        m_W +- 0.008 GeV 0.665 to 0.669 nm.  It read 0.611 nm, r_h 3.95e-22 m and E 3.63e10 J, at qb_baez's inputs of
        539, which join three epochs (m_H of 2015, m_t of 2024, m_W of 2013; t1_table1 Y3).]
      The example stays at the small end at every reading (r_h/ell <= 6.1e-13).
-  L3 (deduced) What the statement's figures are, and what is correct.  13.964 um is the window's top: the largest ell
-     observation allows (Adelberger et al.'s bound through the one-plane law, b6p_scale S4, READ there).  ell is not yet
+  L3 (deduced) What the statement's figures are, and what is correct.  The window's top is the largest ell
+     observation allows: 10.607 um since 624, Tan et al. 2020's bound (Adelberger et al.'s 13.964 um before), through
+     the one-plane law (b6p_scale S4, READ there).  ell is not yet
      fixed (380: not free), M chose to fix it by an equality from relativity through the Higgs tie (381), and 384
      withdrew asymptotic safety as that equality's object, leaving ell >= ell_H standing as a bound (ell_higgs;
      WARPTHEOREM items 382-384).  So the statement gave one end of the window as if it were the value.  Corrected:
-     the small end's figures at both ends of the window, ell_H <= ell <= 13.964 um, with the dark-energy tie inside it,
+     the small end's figures at both ends of the window, ell_H <= ell <= 10.607 um, with the dark-energy tie inside it,
      and the scalings.
   L4 (computed, exact) The computed domain N >= 7.12e9 is r_h >= 1000 l5, ell's free; the large end's start N_L, where
-     r0 reaches ell, is not: pi (ell/l_P)^2/ln2, 7.72e51 at ell_H (6.49e51 before 620) and 3.38e60 at the window's top.
+     r0 reaches ell, is not: pi (ell/l_P)^2/ln2, 7.72e51 at ell_H (6.49e51 before 620) and 1.95e60 at the window's top
+     (3.38e60 before 624).
 
 Imports qb_baez.py (the readings, and through it p2_offset's run) and address26.py (the capture's path) by path.
 python3 ell_si.py [--selftest | --mutants]
@@ -143,15 +145,15 @@ def checks(o):
     out["L0"] = o["words"]
     out["L1"] = (sc["r_exp"] == sp.Rational(1, 3) and sc["e_exp"] == -sp.Rational(1, 3) and sc["large_free"]
                  and sc["rh_l5_free"])
-    out["L2"] = ("%.5e" % a["F"]["rh"] == "1.12008e-20" and "%.5e" % a["F"]["E"] == "1.28098e+09"
-                 and "%.1e" % a["F"]["ratio"] == "8.0e-16" and "%.3g" % (o["ells"]["H"] * 1e9) == "0.667"
+    out["L2"] = ("%.5e" % a["F"]["rh"] == "1.02198e-20" and "%.5e" % a["F"]["E"] == "1.40394e+09"
+                 and "%.1e" % a["F"]["ratio"] == "9.6e-16" and "%.3g" % (o["ells"]["H"] * 1e9) == "0.667"
                  and "%.5e" % a["H"]["rh"] == "4.06417e-22" and "%.5e" % a["H"]["E"] == "3.53036e+10"
                  and o["inputs"] == dict(mh=125.13, mt=172.6, a3=0.118, mw=80.362)
                  and ["%.2g" % (x * 1e9) for k in ("a3", "mt", "mh", "mw") for x in o["band"][k]]
                  == ["0.017", "14", "0.035", "8.8", "0.35", "1.2", "0.66", "0.67"]
                  and "%.3g" % (o["ells"]["D"] * 1e6) == "7.43" and all(x["ratio"] < 1e-12 for x in a.values()))
     out["L3"] = o["ells"]["H"] < o["ells"]["D"] < o["ells"]["F"]
-    out["L4"] = abs(o["domain"] - 1000) < 1 and "%.3g" % o["NL"]["F"] == "3.38e+60" \
+    out["L4"] = abs(o["domain"] - 1000) < 1 and "%.3g" % o["NL"]["F"] == "1.95e+60" \
         and "%.3g" % o["NL"]["H"] == "7.72e+51"
     return out
 

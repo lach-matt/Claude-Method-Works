@@ -16,8 +16,8 @@ and estimate where marked; not verified by a separate session); 2026-10-14.
   X2 (computed; deduced) No row can fix it.  The theorem is stated in N and ell, and its invariants do not move with ell
      (for the identity core the small end's r_h/l5 = 72762.24 and E G5/(c^4 l5^2) = 6.2373e9; the large end's E/E1 =
      sqrt N).  Every condition the record puts on ell is an inequality: positivity ell > 2.0 l_P (197); the bulk below
-     the Planck curvature, ell > 4.0 l_P; the board's 1 % floor, ell >= 22.4 l_P; the table-top, ell <= 13.964 um.
-     Even from the board's floor the window spans 28.6 decades, and nothing in it picks a point.
+     the Planck curvature, ell > 4.0 l_P; the board's 1 % floor, ell >= 22.4 l_P; the table-top, ell <= 10.607 um (624).
+     Even from the board's floor the window spans 28.5 decades, and nothing in it picks a point.
   [Item 381 (ell_positivity Y1-Y5): the positivity floor ell > 8.5415 m1 = 2.0 l_P is item 197's, for position 2's
      plane held at a depth; under 275 the planes coincide everywhere, the floor has no premise and is withdrawn, and
      B5a holds at every ell.  Kept as written; the window's change is put to M.]
@@ -41,7 +41,7 @@ and estimate where marked; not verified by a separate session); 2026-10-14.
      nothing relates the Earth's mass to the Higgs quartic, A is known to a factor of a few, and the Higgs value moves
      by a factor 390 within 1 sigma.
   X6 (READ; deduced; computed) The kinds of object that fix a scale with no free variable, and what the record holds:
-     - observation (247): fixes ell as it fixed G and rho_Lambda.  At 52 um the correction 2 ell^2/(3 r^2) is 4.8 % at
+     - observation (247): fixes ell as it fixed G and rho_Lambda.  At 52 um the correction 2 ell^2/(3 r^2) is 2.8 % at
        the ceiling, 2.5e-4 at 1 um and 8.5e-11 at 0.59 nm: present tests reach only the window's top (estimate);
      - an equality from relativity or consistency, as 326 found for alpha: none in the record (X2);
      - an integer fixed by topology.  In the one framework where ell is not a parameter, AdS/CFT from branes, ell in
@@ -229,11 +229,11 @@ def checks(o):
     add("X1 fourteen entries audited: one unfixed number (sigma), one board threshold (the 1 % floor); every name ell "
         "carries moves with it", o["audit_n"] == 14 and [a[0] for a in o["unfixed"]] == ["sigma (ell)"]
         and [a[0] for a in o["board"]] == ["the classical floor's 1 %"] and o["moved"] == list(ELL_NAMES))
-    add("X2 the invariants do not move with ell; floors 2.0, 4.0 and 22.4 l_P, ceiling 13.964 um: 28.6 decades from "
+    add("X2 the invariants do not move with ell; floors 2.0, 4.0 and 22.4 l_P, ceiling 10.607 um: 28.5 decades from "
         "the board's floor", abs(o["inv1"][0] / o["inv2"][0] - 1) < 1e-12
         and abs(o["inv1"][1] / o["inv2"][1] - 1) < 1e-12 and "%.7g" % o["inv1"][0] == "72762.24"
         and "%.5g" % o["inv1"][1] == "6.2373e+09" and "%.2g" % o["pos"] == "2" and "%.2g" % o["planck_floor"] == "4"
-        and "%.3g" % o["floor"] == "22.4" and "%.1f" % o["decades"] == "28.6")
+        and "%.3g" % o["floor"] == "22.4" and "%.1f" % o["decades"] == "28.5")
     add("X3 Planck ties 0.117 and 0.489 l_P below positivity and the Planck curvature, 12.3 l_P between them and the "
         "board's floor; dark-energy ties 21.5-116 um above the ceiling; the convention moves ell by 105",
         "%.3g" % o["p5"] == "0.117" and "%.3g" % o["p4"] == "0.489" and "%.3g" % o["pr"] == "12.3"
@@ -256,8 +256,8 @@ def checks(o):
         and "%.2g" % eh[MT - MT_SIG] == "2.4e-11" and "%.2g" % eh[MT + MT_SIG] == "9.6e-09"
         and "%.2g" % o["ell_H_red"] == "2.3e-11" and "%.1f" % (100 * abs(o["coinc"])) == "0.8"
         and o["h_spread"] > 300)
-    add("X6 observation: 4.8 % at the ceiling, 2.5e-4 at 1 um, 8.5e-11 at the Higgs value (52 um)",
-        "%.2g" % o["corr"]["ceil"] == "0.048" and "%.2g" % o["corr"]["um"] == "0.00025"
+    add("X6 observation: 2.8 % at the ceiling, 2.5e-4 at 1 um, 8.5e-11 at the Higgs value (52 um)",
+        "%.2g" % o["corr"]["ceil"] == "0.028" and "%.2g" % o["corr"]["um"] == "0.00025"
         and "%.2g" % o["corr"]["H"] == "8.5e-11")
     add("X6 the integer kind: N 28-72 is ell 22.3-57.4 l_P, the floor; span 3.96e3-4.91e4 against the runs' 2.5e3",
         "%.3g" % o["gkp_ell"][0] == "22.3" and "%.3g" % o["gkp_ell"][1] == "57.4"

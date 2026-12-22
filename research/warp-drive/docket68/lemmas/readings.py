@@ -78,10 +78,10 @@ goes to M; the board does not rule on M's meaning.
      energy -- survives, as 240 has it: "Position 2 accounts for the difference as it assembles the mass to match a
      README from position 1 under position 2's laws".
   Q14 (computed; deduced) 319's re-reading of J5 -- position 2's own fields reaching its face are bounded over its open
-     period (M1P2xs; FARs F10 (b); B4ds D5).  Computed: J1's open period, ln(1 + (pi/10)(ell/r_h)) = 33.60 clocks, bounds
-     any blueshift at the face by e^33.60 = 3.9e14; a blackbody bath of 3 K to 1e10 K so blueshifted delivers 3.6e-57 to
-     4.4e-19 J over that period, 65 and 27 orders below Barcelo's 0.28 E, and 51 and 12 below the 1e-15 E of their eqs.
-     (17) and (20) at a 33.6-e-fold face (341 (Q3)).  Deduced: anything beyond a bath is position 2's own content, and
+     period (M1P2xs; FARs F10 (b); B4ds D5).  Computed: J1's open period, ln(1 + (pi/10)(ell/r_h)) = 33.42 clocks, bounds
+     any blueshift at the face by e^33.42 = 3.3e14; a blackbody bath of 3 K to 1e10 K so blueshifted delivers 2.2e-57 to
+     2.8e-19 J over that period, 65 and 27 orders below Barcelo's 0.28 E, and 51 and 12 below the 1e-15 E of their eqs.
+     (17) and (20) at a 33.4-e-fold face (341 (Q3)).  Deduced: anything beyond a bath is position 2's own content, and
      the object's survival of position 2's variances is position 2's (240, M-SURVIVABILITY: "Survivability of the object
      when contained in position 2 depends on how well it is equipped to mitigate that variances of position 2").  So the
      bound is proved for every ambient bath to 1e10 K, and beyond it the question is 240's, not the board's.
@@ -98,7 +98,7 @@ goes to M; the board does not rule on M's meaning.
   Q17 (deduced; computed) 320 (b)-(c).  (b): "no bulk is ever empty" (320) makes every empty-bulk result the limit, not
      M's configuration -- direct.  (c): a bulk content of density at most X times the bulk's own vacuum energy density
      (sigma/ell = 3 c^4/(4 pi G5 ell^2)) adds to the Misner-Sharp mu inside r at most X (r/ell)^2 r^2, so it moves a
-     vacuum figure at the hole by at most X (r_h/ell)^2 = 6.4e-31 X of itself (computed) -- every vacuum figure holds
+     vacuum figure at the hole by at most X (r_h/ell)^2 = 9.3e-31 X of itself (computed) -- every vacuum figure holds
      with the content to that order.  What X is, the record does not fix; 320 says only that the content is "information
      or matter".
   Q18 (deduced) c1_oneway's (192) reading -- clause (B)'s vacuum bulk is no classical stress on the route (O1a).  273
@@ -109,9 +109,9 @@ goes to M; the board does not rule on M's meaning.
      through a dimension": the bulk over each position's sheet is one region joined through the extra dimension, so the
      plane's two ends are one end of the bulk -- escape (a); the alternative, two separate ends of the bulk, is excluded
      by "connected by/reached through a dimension".
-  Q20 (computed; deduced) H-ASYMMETRIC-BOUNCE -- our face stands the life, position 2's at most 33.6 clocks (c_junction
+  Q20 (computed; deduced) H-ASYMMETRIC-BOUNCE -- our face stands the life, position 2's at most 33.4 clocks (c_junction
      J3; M1P2xs; CLOSEs K9; B4ds D5).  Our face's duration is the life, 8.57e14 clocks, by 336 (M's); position 2's is at
-     most 33.60 clocks by J1 (computed).  So the bounce is asymmetric by a factor of at least 2.6e13 -- a consequence,
+     most 33.42 clocks by J1 (computed).  So the bounce is asymmetric by a factor of at least 2.6e13 -- a consequence,
      not a reading.
   Q21 (read; deduced) Four readings the inventory carried bear on no current row's claim, each read in its file and the
      register by path.  RPOS2, H-POSITIVE-ON-P2: B5pu rests on b5p_cypher and pointwise P5 (its row), whose claim is
@@ -213,11 +213,11 @@ goes to M; the board does not rule on M's meaning.
      by part -- excluded by "held as a single whole, not bit by bit"; the write is done when the README is in --
      survives, and on 340's compact arrival (Q2) being in is the arrival that forms the face.  (b) H-SMALL-CLOCK -- the
      clock r_h/c.  A unit: every comparison a row draws is a ratio in one clock, the life 1.28e10 floors in any
-     (computed); in seconds the floor is 2.5e-24 s at the example.  (c) H-HOLD-FRAME -- advanced time.  M's since 334:
+     (computed); in seconds the floor is 2.3e-24 s at the example.  (c) H-HOLD-FRAME -- advanced time.  M's since 334:
      M-HOLD-IS-THE-FACE seats the hold as "our face open, in advanced time, through the write".  (d) H-FLAT-START -- the
      plane and the bulk flat at the write's start.  On 340's reading (ii) no hole stands during the approach -- the
      README forms the face as it arrives -- so the only fields are the README's own: (r_h/R)^2 = 2.2e-10 at the start and
-     R/ell = 5.4e-11 (computed), reaching order one only within the arrival's last 4.79 clocks (Q2's width), 7.2e-5 of
+     R/ell = 6.5e-11 (computed), reaching order one only within the arrival's last 4.79 clocks (Q2's width), 7.2e-5 of
      the floor (computed).  (e) H-README-ALONE -- the gas carries only the README's E.  Alternative, a carrier with more
      energy than E, up to the collapse ('t Hooft's eq. (8), S3 V4) -- excluded by 136 G, "the README is the energy, not
      separate", and 136 (1), the one exact energy E(N): the carrier's energy is the README's, E.  So the floor rests on
@@ -232,7 +232,7 @@ goes to M; the board does not rule on M's meaning.
      -- 79 times at the cap, failing only past 3.05e16; and B4ds D6's place -- the curvature Planckian at 2.91 l5 with
      176 bits, which no count moves, the time left there 2.2e-3 clocks at 106.75 and shorter as 1/Z.  So no row's
      conclusion needs the species finite beyond what its own hole imposes.  One number does move: WRITEs' "66,980 clocks"
-     is the floor at the Standard Model's 106.75, the species lighter than the gas's 5.6 TeV (write_small S3), and it
+     is the floor at the Standard Model's 106.75, the species lighter than the gas's 6.15 TeV (write_small S3), and it
      falls to 4.37 clocks at the cap -- the row's figure is the Standard Model's, its claim (the bulk held through the
      write) holds at every count.  Recorded for the row, not repaired here.
   Q28 (read; deduced) RCALC -- c4_oneway's calculator protocols, P13 (the form of C4's question), P17 (the continuation
@@ -251,7 +251,7 @@ goes to M; the board does not rule on M's meaning.
      dOmega_3^2 with mu(v) arbitrary: the Ricci tensor is R_vv = (3/2) mu'/r^3 alone, so R = R_ab R^ab = 0, and the
      Kretschmann scalar is exactly 72 mu^2/r^8, with no term in mu'. The README's energy is positive (ARRIVALs V1), so
      mu' >= 0 and mu <= r_h^2: every profile's curvature is at most the finished hole's at the same r, and reaches the
-     five-dimensional Planck scale only at r_c = 72^(1/8) (r_h l5)^(1/2) = 7.09e-23 m, where 273's region begins (B4ds
+     five-dimensional Planck scale only at r_c = 72^(1/8) (r_h l5)^(1/2) = 6.47e-23 m, where 273's region begins (B4ds
      D4). Deduced: the geodesic equations' coefficients are bounded away from r = 0 for bounded mu and mu' -- a step, the
      thin shell, is crossed with the metric continuous (Barrabes and Israel, as o1c_oneway Z2b READs them) -- so a causal
      geodesic can end only by reaching r_c, the quantum region, complete by 273. And Z2b's causal argument -- v never
@@ -285,7 +285,7 @@ goes to M; the board does not rule on M's meaning.
      zero (computed, exact) -- and 2^N mutually orthogonal states need a space of dimension 2^N (computed).  So the
      carrier's states at energy E in the volume it fills number at least 2^N: e^S(E, V) >= 2^N, S the microcanonical
      entropy.  (b) H-FREE-GAS, those states at most the free gas's.  The carrier is M's since 344: "its true source is a
-     gas of the plane's fields".  At the gas's temperature, 5.6 TeV (S3), every Standard Model species is relativistic,
+     gas of the plane's fields".  At the gas's temperature, 6.15 TeV (S3), every Standard Model species is relativistic,
      and the free massless gas has S = (4/3) a^(1/4) V^(1/4) E^(3/4).  Interactions shift it.  READ: Kajantie, Laine,
      Rummukainen and Schroder (hep-ph/0211321) eqs. (6.4)-(6.7), p_QCD = (8 pi^2/45) T^4 [sum p_i (alpha_s/pi)^(i/2)]
      with p0 = 1 + 21 N_f/32 and p2 = -(15/4)(1 + 5 N_f/12), the first correction negative -- with their caution that the
@@ -452,8 +452,8 @@ INVENTORY = (
      "words", "proved here (Q17)"),
     ("R192", 304, "clause (B)'s vacuum bulk is no classical stress on the route", "O1a", "words", "proved here (Q18)"),
     ("R152", 152, "152 (1) as CENSOR5D's escape (a), one end", "B4a", "words", "proved here (Q19)"),
-    ("RASYM", 338, "H-ASYMMETRIC-BOUNCE: our face the life, position 2's at most 33.6 clocks",
-     "M1P2xs CLOSEs B4ds", "choice", "proved here (Q20) for our face's half; position 2's half -- the 33.6 clocks -- "
+    ("RASYM", 338, "H-ASYMMETRIC-BOUNCE: our face the life, position 2's at most 33.4 clocks",
+     "M1P2xs CLOSEs B4ds", "choice", "proved here (Q20) for our face's half; position 2's half -- the 33.4 clocks -- "
      "withdrawn with J1 at 427: on 390 the face is open the write, its holding FACE2s's, OPEN (face2_open, 489)"),
     ("RDUST", 338, "the README arriving as radial null dust", "ARRIVALs B4ds", "model",              # [Q30] not FARs
      "through SOURCE (M-SOURCE-LAST): SOURCEs replaces it -- discharged at 487 by computation: the shell exists "
@@ -563,8 +563,8 @@ def q8():
 
 # ---------------------------------------------------------------------------------- Q14 the J5 bound
 def q14():
-    rh, rh_ell, clock = 1.12008e-20, 8.02117e-16, 1.12008e-20 / 299792458.0
-    E = 1.28098e9
+    rh, rh_ell, clock = 1.02198e-20, 9.63495e-16, 1.02198e-20 / 299792458.0
+    E = 1.40394e9
     j1 = math.log(1 + (math.pi / 10) / rh_ell)
     blue = math.exp(j1)
     sb = 5.670374419e-8
@@ -605,12 +605,12 @@ def q17():
     rho = X * vac
     mu_content = 4 * sp.pi * G5 * rho * r ** 4 / (3 * c ** 4)          # F5 (d): trapping when mu_content = r^2
     rel = sp.simplify(mu_content / r ** 2)
-    return dict(rel=rel, exact=sp.simplify(rel - X * (r / ell) ** 2) == 0, at_hole=(8.02117e-16) ** 2)
+    return dict(rel=rel, exact=sp.simplify(rel - X * (r / ell) ** 2) == 0, at_hole=(9.63495e-16) ** 2)
 
 
 # ---------------------------------------------------------------------------------- Q20 the asymmetry
 def q20():
-    j1 = math.log(1 + (math.pi / 10) / 8.02117e-16)
+    j1 = math.log(1 + (math.pi / 10) / 9.63495e-16)
     return dict(life=8.573276e14, open=j1, factor=8.573276e14 / j1)
 
 
@@ -636,7 +636,7 @@ Q21_TEXTS = (("b5p_cypher.py", "(6) H-POSITIVE-ON-P2 (139 (2) as the board reads
              ("b5p_cypher.py", "were it decided the other way, the variant W139 (t2 = -1/4 > -1 - 2 eps) still meets "
                                "B5'a's condition with margin (P3, P7)"),
              ("e_positive.py", "near the face the emerging README alone carries the plane past sigma/4 within R <= "
-                               "(3E/(pi sigma))^(1/3) = 2.0e-15 m"),
+                               "(3E/(pi sigma))^(1/3) = 1.7e-15 m"),
              ("o3_hold.py", "O3e rests on no reading of the board's"),
              ("o3_hold.py", "O3b's static window is eq. (17)'s and does not bound it"))
 
@@ -868,20 +868,20 @@ def q25():
 # ---------------------------------------------------------------------------------- Q26 write_small's five mappings
 def q26():
     floor, life, arrival = 66980.0, 8.573276e14, 4.79                   # clocks of r_h/c (S3; C5 U4; Q2's width)
-    clock_s = 1.12008e-20 / 299792458.0                                 # r_h/c at the example, s
-    # H-SMALL-CLOCK: the comparison is a ratio, the same in every clock; in seconds the floor is 2.5e-24 s
+    clock_s = 1.02198e-20 / 299792458.0                                 # r_h/c at the example, s
+    # H-SMALL-CLOCK: the comparison is a ratio, the same in every clock; in seconds the floor is 2.3e-24 s
     ratio, ratio_s = life / floor, (life * clock_s) / (floor * clock_s)
     if MUT.get("clock_weighs"):
         ratio_s = (life * clock_s) / floor                              # the mutant: two clocks mixed
     # H-FLAT-START: the README's own gravity at the start, and the warp; at most the arrival's width against the floor
     R = (1 + floor)                                                     # the ball's radius at the start, r_h
     return dict(ratio=ratio, ratio_same=abs(ratio_s / ratio - 1) < 1e-12, floor_s=floor * clock_s,
-                selfgrav=1 / R ** 2, warp=R * 8.02117e-16, shift=arrival / floor)
+                selfgrav=1 / R ** 2, warp=R * 9.63495e-16, shift=arrival / floor)
 
 
 # ---------------------------------------------------------------------------------- Q27 species bounded by the hole
 def q27():
-    N, rh, l5, Z0, life0 = 2742570311524972, 1.12008e-20, 1.53937e-25, 106.75, 8.573276e14
+    N, rh, l5, Z0, life0 = 2742570311524972, 1.02198e-20, 1.40455e-25, 106.75, 8.573276e14
     cap = (rh / l5) ** 3                                                # Dvali-Redi: N_species <~ (r_h/l5)^3 in 5D
     life = lambda Z: life0 * Z0 / Z                                     # the life as 1/Z (hold_small)
     head = lambda Z: 1.5 * (5 * N * math.log(2) / Z) ** (1 / 3)         # 1 + T, write_small S3's head
@@ -934,7 +934,7 @@ def q29():
                                              for p, q, s_, t in nz) for i, j, k, l in nz))
     others = [(i, j) for i in range(n) for j in range(n) if (i, j) != (0, 0) and Ric[i, j] != 0]
     ricci_ok = not others and sp.simplify(Ric[0, 0] - sp.Rational(3, 2) * sp.diff(mu, v) / r ** 3) == 0
-    rc = 72 ** 0.125 * math.sqrt(1.12008e-20 * 1.53937e-25)           # where 72 mu^2/r^8 = l5^-4 at mu = r_h^2
+    rc = 72 ** 0.125 * math.sqrt(1.02198e-20 * 1.40455e-25)           # where 72 mu^2/r^8 = l5^-4 at mu = r_h^2
     z2b = "Z2b's causal argument needs neither" in _flat(os.path.join(HERE, "o1c_oneway.py"))
     return dict(ricci_ok=ricci_ok, R0=Rs == 0 and RR == 0, K_ok=sp.simplify(K - 72 * mu ** 2 / r ** 8) == 0, rc=rc,
                 z2b=z2b)
@@ -984,7 +984,7 @@ def q31():
     Vmin = sp.solve(sp.Eq(S, N * sp.log(2)), V)[0]
     R_ratio = sp.simplify((Vmin.subs(a, a * (1 + d)) / Vmin) ** sp.Rational(1, 3))    # the ball's radius, so the floor
     exact = sp.simplify(R_ratio - (1 + d) ** sp.Rational(-1, 3)) == 0
-    nf = 6                                                              # every quark below 5.6 TeV
+    nf = 6                                                              # every quark below 6.15 TeV
     p0, p2 = 1 + sp.Rational(21, 32) * nf, -sp.Rational(15, 4) * (1 + sp.Rational(5, 12) * nf)   # KLRS eqs. (6.5), (6.7)
     return dict(zero_only_orth=zero_only_orth, rank_ok=rank_ok, exact=exact,
                 band=[float(R_ratio.subs(d, x)) for x in (-0.2, 0.2)], p0=p0, p2=p2)
@@ -1080,18 +1080,18 @@ def checks(o):
     add("Q8 four discrete maps keep -F(UV) dU dV; only (-U, -V) takes II to IV and I to III",
         all(b["invariant"].values()) and b["keep"] == ["(-U,-V)"])
     c = o["q14"]
-    add("Q14 the open period 33.60 clocks, the blueshift 3.9e14; the bath's dose 3.6e-57 to 4.4e-19 J, 65 and 27 "
-        "orders below Barcelo's 0.28 E", "%.2f" % c["j1"] == "33.60" and "%.2g" % c["blue"] == "3.9e+14"
-        and ["%.2g" % d for d in c["dose"]] == ["3.6e-57", "4.4e-19"]
+    add("Q14 the open period 33.42 clocks, the blueshift 3.3e14; the bath's dose 2.2e-57 to 2.8e-19 J, 65 and 27 "
+        "orders below Barcelo's 0.28 E", "%.2f" % c["j1"] == "33.42" and "%.2g" % c["blue"] == "3.3e+14"
+        and ["%.2g" % d for d in c["dose"]] == ["2.2e-57", "2.8e-19"]
         and [round(x) for x in c["below_barcelo"]] == [65, 27] and [int(x) for x in c["below_eq17"]] == [50, 12])
     d = o["q15"]
     add("Q15 one fixed exact encoding: Shannon entropy 0 and von Neumann entropy 0", d["shannon"] == 0
         and d["von_neumann"] == 0)
     add("Q16 E2/E = (G5/G5_2)^(1/3) and r_h2/r_h = (G5_2/G5)^(1/3) from C2's count at each side's l5",
         o["q16"]["ratio"] and o["q16"]["radius"])
-    add("Q17 a content of X times the vacuum density adds X (r/ell)^2 of mu; (r_h/ell)^2 = 6.4e-31",
-        o["q17"]["exact"] and "%.2g" % o["q17"]["at_hole"] == "6.4e-31")
-    add("Q20 our face 8.57e14 clocks against position 2's 33.60: a factor 2.6e13",
+    add("Q17 a content of X times the vacuum density adds X (r/ell)^2 of mu; (r_h/ell)^2 = 9.3e-31",
+        o["q17"]["exact"] and "%.2g" % o["q17"]["at_hole"] == "9.3e-31")
+    add("Q20 our face 8.57e14 clocks against position 2's 33.42: a factor 2.6e13",
         "%.2g" % o["q20"]["factor"] == "2.6e+13")
     add("Q21 RPOS2, RT5, RE6 and RO3H bear on no row: B5pu, B6', B5cs and O3s cite their own entries, not the "
         "reading's, and the instruments' words are found", all(a and b for _, a, b in o["q21"]["cites"])
@@ -1123,10 +1123,10 @@ def checks(o):
         and "%.2g" % c["large"]["cover"]["k_test"] == "5.4e-06" and c["monotone"])
     e = o["q26"]
     add("Q26 write_small's five mappings: the write ends at the arrival (163, Q2); the clock a unit, the life 1.28e10 "
-        "floors in every clock; advanced time M's (334); the start flat to 2.2e-10 and 5.4e-11, the arrival's 4.79 "
+        "floors in every clock; advanced time M's (334); the start flat to 2.2e-10 and 6.5e-11, the arrival's 4.79 "
         "clocks 7.2e-5 of the floor; the README alone (136 G, 136 (1))",
-        "%.3g" % e["ratio"] == "1.28e+10" and e["ratio_same"] and "%.2g" % e["floor_s"] == "2.5e-24"
-        and "%.2g" % e["selfgrav"] == "2.2e-10" and "%.2g" % e["warp"] == "5.4e-11" and "%.2g" % e["shift"] == "7.2e-05")
+        "%.3g" % e["ratio"] == "1.28e+10" and e["ratio_same"] and "%.2g" % e["floor_s"] == "2.3e-24"
+        and "%.2g" % e["selfgrav"] == "2.2e-10" and "%.2g" % e["warp"] == "6.5e-11" and "%.2g" % e["shift"] == "7.2e-05")
     g = o["q27"]
     add("Q27 H-SPECIES-FINITE replaced by the hole's own semiclassicality: at most 3.85e14 species, where the life is "
         "238 clocks, 54 times the floor and 79 stays; failure only past 3.05e16 and 1.55e17; the floor's 66,980 the "
@@ -1141,8 +1141,8 @@ def checks(o):
         and k["p18_beside"] and k["concl"] and k["row_ok"])
     q = o["q29"]
     add("Q29 RSHELL: on every radial null-dust profile mu(v) -- the thin shell one of them -- the Ricci tensor is "
-        "R_vv = (3/2) mu'/r^3 alone, its invariants zero, and K = 72 mu^2/r^8, Planckian only at r_c = 7.09e-23 m",
-        q["ricci_ok"] and q["R0"] and q["K_ok"] and "%.3g" % q["rc"] == "7.09e-23" and q["z2b"])
+        "R_vv = (3/2) mu'/r^3 alone, its invariants zero, and K = 72 mu^2/r^8, Planckian only at r_c = 6.47e-23 m",
+        q["ricci_ok"] and q["R0"] and q["K_ok"] and "%.3g" % q["rc"] == "6.47e-23" and q["z2b"])
     x = o["q30"]
     add("Q30 FARs rests on neither RDUST nor RGAS: F5 (a) holds for every spherical README by the Misner-Sharp "
         "identity, d_r mu = (2 kappa/3) r^3 rho >= 0; a README off the centre moves theta+ by about 1e-9; the floor "

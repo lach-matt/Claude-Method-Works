@@ -21,11 +21,11 @@ build -- is M's (H-EXPANSION-IS-BUILD).  E3 is derived from M's rulings.
       PROVED UNDER reading (a), which stays the board's and is withdrawn if M corrects it
   E3s (item 331; computed, z3 over exact rationals) the ledger at the family's small end.  The README's E there is the
       localized hole's, E = 3 pi c^4 r_h^2/(8 G5), r_h = (2 N ln2/pi^2)^(1/3) l5 (rows_small G1s, C2/C4 verified):
-      1.28098e9 J at the example README, 1.11904e9 J and 1.61394e9 J under the bulk's G5 readings (3/2) G ell and G ell/2
+      1.40394e9 J at the example README, 1.22646e9 J and 1.76886e9 J under the bulk's G5 readings (3/2) G ell and G ell/2
       (E ~ g^(-1/3), c7_oneway V12 (Q2), verified) -- each below the 1.1947e10 J assembly ceiling.  So at the example
       the ledger closes with the expansion term and closes without it too: E3's control ("with no expansion term the
       ledger is unsatisfiable") flips there, the example behaving as T3's 600-bit control, as item 271's verifier
-      deduced (rows_small G1s).  At the full snapshot (N = 1.088e29, still r_h << ell) E = 1.49e18 J, above the ceiling:
+      deduced (rows_small G1s).  At the full snapshot (N = 1.088e29, still r_h << ell) E = 1.63e18 J, above the ceiling:
       the control holds there.  E3 itself -- E = E_copy + E_expansion, both non-negative, the copy within the ceiling --
       closes at both ends and both READMEs.  Item 239 (M-NEED-IS-ACTIVATION) set the ceiling aside as the build's need,
       so the flip moves T3's verdict for its own premise only, not the build: 239's setting-aside "softens this, it does
@@ -177,16 +177,16 @@ def checks(d):
         and not b["snapshot"]["no_expansion"])
     s = d["e3s"]
     ex = [s[("example", g)] for g in G5_READINGS]
-    chk("E3s (item 331): at the small end the example README's E is 1.28098e9 J (1.11904e9, 1.61394e9 under G5 = 3/2, 1/2 "
+    chk("E3s (item 331): at the small end the example README's E is 1.40394e9 J (1.22646e9, 1.76886e9 under G5 = 3/2, 1/2 "
         "G ell), below the 1.1947e10 J ceiling: the ledger closes with and without the expansion term -- E3's control "
         "flips there, as T3's 600-bit control",
-        ["%.5e" % v["E"] for v in ex] == ["1.28098e+09", "1.11904e+09", "1.61394e+09"]
+        ["%.5e" % v["E"] for v in ex] == ["1.40394e+09", "1.22646e+09", "1.76886e+09"]
         and all(v["below"] and v["closes"] and v["no_expansion"] for v in ex) and all(v["rh_over_ell"] < 0.1 for v in ex))
     sn = [s[("snapshot", g)] for g in G5_READINGS]
-    chk("E3s: at the full snapshot (N = 1.088e29, r_h << ell) E ~ 1.5e18 J is above the ceiling: closes only with the "
+    chk("E3s: at the full snapshot (N = 1.088e29, r_h << ell) E ~ 1.6e18 J is above the ceiling: closes only with the "
         "expansion term; E3 closes at every README, end and reading",
         all(v["closes"] and not v["no_expansion"] and v["rh_over_ell"] < 0.1 for v in sn)
-        and "%.2g" % s[("snapshot", 1)]["E"] == "1.5e+18")
+        and "%.2g" % s[("snapshot", 1)]["E"] == "1.6e+18")
     return out
 
 

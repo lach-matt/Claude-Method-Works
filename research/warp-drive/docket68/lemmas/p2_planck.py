@@ -30,7 +30,7 @@ separate session; not seated beyond what the history records.
   Q3 (computed; deduced) The window.
      - The table-top floor is matter-scale and the top is Planck-scale, so a Planck-scaled universe does not carry
        our window.
-     - 2P's sigma lies in its own window only if our sigma >= 2.9635e53 J/m^3 (relative reading) or >= 5.9269e53
+     - 2P's sigma lies in its own window only if our sigma >= 5.1361e53 J/m^3 (relative reading) or >= 1.0272e54
        (absolute): twice or four times our floor.
      - In general, l_P x lam needs our sigma >= lam^2 (relative) or lam^4 (absolute) times our floor.
   Q4 (computed) The combinations, multiplicatively.
@@ -454,10 +454,10 @@ def checks(o):
     add("Q2/Q4 2P and 2b+2P as factors of ours (as stated); 2P and 2b alike in E1, m1, A_bit, sigma_P, G, alpha_G and apart "
         "in ell and N_max; the ledger's ceiling writes 1352.6 bits in 2P as in 2b (676.3 ours)", ok)
     w = o["wins"]
-    ok = ("%.4e" % w["2P"]["need_rel"], "%.4e" % w["2P"]["need_abs"]) == ("2.9635e+53", "5.9269e+53")
+    ok = ("%.4e" % w["2P"]["need_rel"], "%.4e" % w["2P"]["need_abs"]) == ("5.1361e+53", "1.0272e+54")
     ok &= close(w["2P"]["need_rel"] / w["ours"]["need_rel"], 2) and close(w["2P"]["need_abs"] / w["ours"]["need_abs"], 4)
     ok &= close(w["2P"]["need_top"], w["ours"]["need_top"])
-    add("Q3 2P lies in its own window only if our sigma >= 2.9635e53 (relative) / 5.9269e53 (absolute): x2 / x4 our floor; "
+    add("Q3 2P lies in its own window only if our sigma >= 5.1361e53 (relative) / 1.0272e54 (absolute): x2 / x4 our floor; "
         "the top the same", ok)
     bd = o["bodies"]
     ok = all(member_body(bd, "2P", el, M)["g"] == member_body(bd, "2b", el, M)["g"] and

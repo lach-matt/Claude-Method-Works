@@ -191,8 +191,8 @@ ROWS = [
      [("e_positive.py", 281)],
      NO_O, C(B, "the summed stress S1 + S2"), C(E, "e_positive's row (+1, -1, 2, 2)")),
     (304, "Q1", "H7's continuation through the bridge is H4's dropped one", [("c1_oneway.py", 304)], NO_O, NO_B, NO_E),
-    (304, "Q2", "two example holes for one README; 33.6 clocks at the small end's r_h", [("c1_oneway.py", 304)], NO_O,
-     NO_B, C(E, "33.6 of its clocks")),
+    (304, "Q2", "two example holes for one README; 33.4 clocks at the small end's r_h", [("c1_oneway.py", 304)], NO_O,
+     NO_B, C(E, "33.4 of its clocks")),
     (304, "Q3,Q4,Q6", "K7's overclaim; its read-back; the singular interior decides nothing",
      [("c1_oneway.py", 304), ("c4_oneway.py", 304)],
      C(O, "the quantum bounce's own row read back"), C(B, "the population's read-back"),
@@ -251,7 +251,7 @@ ROWS = [
      N("(c) is the WRITE row's: C8's (d) compares the life with the floor, not the hold with the stay")),
     (319, "Q1", "the blueshift closure refuted; bounded over the face's open period (J5), under 240",
      [("c7_oneway.py", 319)], C(O, "c7_oneway V12 (Q1)"), NO_B, C(E, "319 (Q1)")),
-    (319, "Q2", "the G5 readings: 33.47 and 33.83 clocks; the 4D-G readings as g^(2/3)", [("c7_oneway.py", 319)],
+    (319, "Q2", "the G5 readings: 33.28 and 33.65 clocks; the 4D-G readings as g^(2/3)", [("c7_oneway.py", 319)],
      C(O, "Item 330, accounting before verification"), NO_B, C(E, "319 (Q2)")),
     (319, "Q3", "position-2 statements are the construction's single chart", [("c7_oneway.py", 319)],
      C(O, "Item 319 (c7_oneway V12 (Q3))"), NO_B, C(E, "319 (Q3)")),
@@ -475,7 +475,7 @@ ARRIVAL_BEAR = {
     (281, "marks"): N("ARRIVAL cites m1p2x_oneway O4, which excludes m1p2x_sixth W2's \"falls through\""),
     (281, "outside"): N("ARRIVAL uses no slab and no junction stress"),
     (304, "Q1"): N("ARRIVAL uses no continuation through a bridge"),
-    (304, "Q2"): C(A, "33.6 of its clocks"),
+    (304, "Q2"): C(A, "33.4 of its clocks"),
     (304, "Q3,Q4,Q6"): C(A, "the 1s add nothing to V1-V3"),
     (304, "Q5"): N("ARRIVAL uses neither (B) at the bounce nor an inner horizon"),
     (304, "Q7"): N("ARRIVAL makes no \"only through our future interior\" claim"),
@@ -492,7 +492,7 @@ ARRIVAL_BEAR = {
     (310, "Q8"): N("ARRIVAL cites no DeTurck-Kazdan step"),
     (310, "Q9"): N("ARRIVAL calls c4_residue's calculator, corrected there"),
     (310, "Q10"): N("c4_residue's mutants, tightened there"),
-    (310, "outside G5"): C(A, "9.18e-16 and 6.37e-16 under the G5 readings"),          # [item 348 (Q6)]
+    (310, "outside G5"): C(A, "1.1e-15 and 7.65e-16 under the G5 readings"),          # [item 348 (Q6)]
     (310, "outside metric"): N("ARRIVAL uses no plane's induced metric"),
     (310, "outside map"): C(A, "the glued object read as one Kruskal geometry"),
     (317, "Q1"): N("ARRIVAL has no pairing: mu' >= 0, nothing to pair (V1)"),
@@ -537,7 +537,7 @@ ARRIVAL_BEAR = {
     (341, "Q1"): N("ARRIVAL is where 340 is worked (V11); C8's V5 (d) carries it"),
     (341, "Q2"): C(A, "341 (Q2)'s finding for C8 holds here too"),
     (341, "Q3"): N("ARRIVAL uses J1 only, not J5 or J2"),
-    (341, "Q4"): C(A, "33.06 and 34.53 with sigma fixed"),
+    (341, "Q4"): C(A, "32.88 and 34.34 with sigma fixed"),
     (341, "Q5"): NO_A,
     (341, "Q6"): N("ARRIVAL uses no x+"),
     (341, "Q7"): N("ARRIVAL makes no past-interior claim"),
@@ -552,7 +552,7 @@ ARRIVAL_BEAR = {
     (348, "Q3"): C(A, "presume the face static from v = w on"),
     (348, "Q4"): C(A, "the 96/96 is the statistics-rank protocol"),
     (348, "Q5"): C(A, "the row rests also on the board's readings 270 (a)"),
-    (348, "Q6"): C(A, "32.60-34.53 of position 2's clocks"),
+    (348, "Q6"): C(A, "32.42-34.34 of position 2's clocks"),
     (348, "Q7-Q10"): C(A, "158 (2) is consonant, not a premise"),
     (348, "Q11"): C(A, "is the grid's first point above 5.27 and 4.79"),
     (348, "outside"): C(A, "the model ARRIVALs uses stands in for SOURCEs"),
@@ -631,7 +631,7 @@ FAR_BEAR = {
     (310, "Q8"): N("FAR cites no DeTurck-Kazdan step"),
     (310, "Q9"): N("FAR uses no P18 density and no R9 witness"),
     (310, "Q10"): N("FAR calls c4_residue's calculator, its mutants tightened there"),
-    (310, "outside G5"): C(FS_, "U/ell moves as g^(1/3), to 1.29e-10 and 8.95e-11"),
+    (310, "outside G5"): C(FS_, "U/ell moves as g^(1/3), to 1.55e-10 and 1.08e-10"),
     (310, "outside metric"): C(FS_, "the pair is curved (B5a's offset)"),
     (310, "outside map"): C(FS_, "uses that map through arrival_small V6's readings"),        # [item 355 (Q3)]
     (317, "Q1"): N("FAR uses no pairing; a ray meeting the corridor is Z3bs's reading of 318 (F6)"),
@@ -935,7 +935,7 @@ def compute():
     seated, carried, outstanding = [], [], []
     abear = dict(ARRIVAL_BEAR)                                      # [item 344] the queued ARRIVAL's column
     if MUT.get("arrival_stale"):
-        abear[(341, "Q4")] = C(A, "33.6 clocks on every reading")          # the mutant: the G5 readings not carried
+        abear[(341, "Q4")] = C(A, "33.4 clocks on every reading")          # the mutant: the G5 readings not carried
     if MUT.get("arrival_unaccounted"):
         del abear[(267, "Q6")]                                             # the mutant: a row left unaccounted
     fbear = dict(FAR_BEAR)                                          # [item 351] the queued FAR's column
@@ -1056,7 +1056,7 @@ MUTANTS = {"c8_stale": "C8 carrying the refuted blueshift closure instead of 319
            "outstanding": "an uncarried correction left for a queued object (L3)",
            "wrong_item": "a seated correction looked for under the wrong item (L1)",
            "register_stale": "the register's 248-333 history withheld (L4; item 331)",
-           "arrival_stale": "ARRIVAL carrying 33.6 clocks on every reading, not the G5 readings (L2; item 344)",
+           "arrival_stale": "ARRIVAL carrying 33.4 clocks on every reading, not the G5 readings (L2; item 344)",
            "arrival_unaccounted": "a row left unaccounted for ARRIVAL (L3, L6; item 344)",
            "far_stale": "FAR carrying one sigma convention, not 341 (Q4)'s two (L2; item 351)",
            "far_unaccounted": "a row left unaccounted for FAR (L3, L7; item 351)",

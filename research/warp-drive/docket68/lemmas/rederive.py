@@ -57,14 +57,14 @@ Labels: READ (quoted), computed, deduced.  Worked in the conversation; not verif
        - Position 2's face closes within a finite period at each of the record's twelve.
        - At sigma2 = sigma it closes 2 r_s/c after the README's last part (junction_own G8-G9).  At the 2P family it
          closes at its junction: 46-51 clocks at the small end, 5.6e-4 to 1.6e-3 at the large.
-       - The quarter's figures (33.6 clocks at the small end; 2.7e-3 at r0 = 10 ell, c_junction J1, close_large
+       - The quarter's figures (33.4 clocks at the small end; 2.7e-3 at r0 = 10 ell, c_junction J1, close_large
          L4 (b)) belong to 139 (1)'s plane, which 226 and 229 put outside the theorem's destination.
   X9 (computed, z3) B5c and B5cs at every destination of 229.  On a ray crossing position 2's plane at angle a, the
      share is Sigma+ sin a + (rho + p) cos^2 a/sin a.  Times sin a > 0 this is Sigma+ s^2 + (rho + p)(1 - s^2), with
      s = sin a in (0, 1], which is > 0 for Sigma+ > 0 and rho + p >= 0.  The README's density only adds to it, so
      e_positive E7's mechanism, which lifts the quarter's -sigma/4 past zero, is not needed.
   X10 (deduced) A finding, recorded and not repaired.  CLOSEs', E2us' and E2u's register notes cite the quarter's
-      figures, 33.6 clocks and 2.7e-3 clocks, though their audited readings omit 139.  At the destination the figures
+      figures, 33.4 clocks and 2.7e-3 clocks, though their audited readings omit 139.  At the destination the figures
       are X8's.  The notes are left as written (446); the item-465 note beside each carries the correction.
   X11 (computed) The audit with the re-derivations (phase2.py REDERIVED): the twelve rows pass.
 python3 rederive.py [--selftest | --mutants | --sources]
@@ -279,8 +279,8 @@ def checks(o):
         "F3's bound on decaying sides", x["decays"] and all(sp_ > 0 and 1 / 6 - 1e-12 <= er <= 1 / 3 + 1e-12
                                                           for sp_, er in x["dest"].values()) and bool(x["f3"]))
     x = o["x8"]
-    add("X8 position 2's face closes within a finite period at each of the twelve (G8-G9); the quarter's 33.6 clocks "
-        "excluded", x["finite"] and len(x["rows"]) == 12 and abs(x["quarter"]["small"][0] - 33.6) < 0.05)
+    add("X8 position 2's face closes within a finite period at each of the twelve (G8-G9); the quarter's 33.4 clocks "
+        "excluded", x["finite"] and len(x["rows"]) == 12 and abs(x["quarter"]["small"][0] - 33.4) < 0.05)
     x = o["x9"]
     add("X9 the crossing share Sigma+ s^2 + (rho + p)(1 - s^2) > 0 for s in (0, 1] and every destination (z3)",
         x["share"] and x["side"])

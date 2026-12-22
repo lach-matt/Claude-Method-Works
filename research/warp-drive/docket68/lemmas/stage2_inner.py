@@ -30,7 +30,7 @@ not verified; not seated.  2026-10-16.
      order): at the Earth cap with r_-/r_+ = 0.5, 1.4e-10 s with the plane's multiplier, 1.15e-9 s for one field.
   J5 (computed; the threshold an estimate) Which wins.  Gamma/kappa_- = 2 + 2 r_-/(r_+ - r_-) > 2 (exact): the
      semiclassical push outgrows the classical blueshift at late times always.  It closes the trapped region first if
-     the late classical influx is a fraction below (N l_P^2/(96 pi r_+ r_-))^(kappa_-/Gamma) of the mass: 0.9% at the
+     the late classical influx is a fraction below (N l_P^2/(96 pi r_+ r_-))^(kappa_-/Gamma) of the mass: 0.78% at the
      Earth cap with r_-/r_+ = 0.5 and the multiplier.
   J6 (computed) Before the Planck-curvature surface: the inner horizon stays at r_-, where the curvature in Planck
      units is K l_P^4 = 7.8e-129 at the Earth cap (r_-/r_+ = 0.5): the closing happens there, far outside any quantum
@@ -194,10 +194,10 @@ def selftest(quiet=False):
     tm, t1 = t_close(0.5, R_EARTH_CAP, nl) / C, t_close(0.5, R_EARTH_CAP, LP ** 2) / C
     th = threshold(0.5, R_EARTH_CAP, nl)
     closed = 0.25 * R_EARTH_CAP * math.log(1 + 768 * R_EARTH_CAP * 0.5 * R_EARTH_CAP / ELL ** 2) / C   # r_-^2/r_+
-    r = abs(tm / 1.394e-10 - 1) < 5e-3 and abs(t1 / 1.153e-9 - 1) < 5e-3 and abs(th - 8.96e-3) < 5e-5
+    r = abs(tm / 1.436e-10 - 1) < 5e-3 and abs(t1 / 1.153e-9 - 1) < 5e-3 and abs(th - 7.81e-3) < 5e-5
     r = r and abs(tm / closed - 1) < 1e-9
     ok.append(r)
-    say("J4-J5 the Earth cap: 1.39e-10 s with the multiplier, 1.15e-9 s one field, threshold 0.9%%: %s" % r)
+    say("J4-J5 the Earth cap: 1.44e-10 s with the multiplier, 1.15e-9 s one field, threshold 0.78%%: %s" % r)
     rp = R_EARTH_CAP
     K = kretschmann_rn(0.5 * rp, rp, 0.5 * rp) * LP ** 4
     r = abs(K / 7.76e-129 - 1) < 1e-2; ok.append(r); say("J6 the closing far from Planck curvature: %s" % r)
