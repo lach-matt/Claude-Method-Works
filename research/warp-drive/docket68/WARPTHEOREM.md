@@ -55,6 +55,11 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
       that break the class's symmetry it settles to a nearby rotating member: within Hintz's theorem at the large end,
       theorized at the small end, and for the inflow's own spin within 2.9e-15 of Tangherlini (`settle_asym.py`,
       SETTLEa, 548).
+      *[Item 604: at the small end the reader's edition proves five-dimensional Tangherlini nonlinearly stable, in
+      the class and without symmetry, and the formed hole settling for λ ≤ λ1. Its own formulas give
+      λ1 < δ ≤ 2^(−(32d+9)) < 4.5e-13, so it does not reach the record's λ/√μ0 of 0.1 (computed) or 0.20 to 0.76
+      (physical). SETTLEs and SETTLEa stay COMPUTED-THEORIZED; what is theorized is now that reach, not a theorem
+      open in the field (`lemmas/SETTLE-EDITION.md`).]*
   - **The domain is N ≥ 7.12e9**, where the five-dimensional interior is computed; a classical horizon needs N > 1.76e5.
     A 174-bit README would give r_h = 2.90 l₅, a Planck-scale corridor, and the theorem claims nothing there (C2).
 - **(H) Holding.** The horizon holds the README: exactly once written, in the mean during the write (it fluctuates by
@@ -132,7 +137,20 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 549 (noted, not carried).** You report the work continuing in the session "Five-dimensional
+**Where it stands, at item 604 (SETTLEs and SETTLEa read against the reader's edition).** At 603 you ruled the
+response to Huneau and Luk complete and published, and its contents and materials the board's; `main` was merged here
+(f8f741e2), the reader's edition with it. Read at source (paper/reader: thm:settling, thm:settling-precise,
+prop:ec-delta-cap; its chapters confirmed by two independent readings), the edition proves five-dimensional
+Tangherlini nonlinearly stable, in the class (cor:s27-rate) and without symmetry (thm:iii-k-4-3), the step both rows
+named as open in the field, and the formed hole's settling for 0 < λ ≤ λ1 (thm:settling (i)-(ii)). λ1 and δ are not
+evaluated; the proof's formulas give λ1 < δ ≤ 2^(−(32d+9)), below 4.5e-13 whatever the loss d, and log₁₀ δ < −3e12 on
+the proved set with γ_C ≥ 10⁶. The record's settling is computed at λ/√μ0 = 0.1 and its physical wavelength sits at
+0.20 to 0.76, more than 11 orders of magnitude above. So, on your approval ("apply the register change"), both rows stay
+COMPUTED-THEORIZED; their theorized step is now the stability threshold's reach to the record's wavelengths, a
+quantitative gap of SOURCE's kind (`lemmas/SETTLE-EDITION.md`; SETTLE-PROOF.md section 7). 94 rows: 65 PROVED, 16
+PROVED on QB, 6 DEFINITION, 7 COMPUTED-THEORIZED. Rulings items 603-604.
+
+**Where it stood at item 549 (noted, not carried).** You report the work continuing in the session "Five-dimensional
 Vaidya black holes reader edition", not yet finished. Noted from main (d3062af0): the reader's edition, final build
 2026-11-20, every chapter confirmed by a second reading, 1,948 pages. It states the settling outside the hole in the
 class and, for perturbations without symmetry small in Hintz's class, to slowly rotating Myers-Perry holes, with Hintz's

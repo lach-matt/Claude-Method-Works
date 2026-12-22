@@ -190,6 +190,12 @@ to a nearby Kerr hole by Hintz's theorem (2606.28253v2, READ), to O((ell/r0)^2);
 Myers-Perry hole, its linear settling proved (O3gs), its nonlinear proof theorized; for the inflow's own spin the end
 state within 2.9e-15 of Tangherlini (settle_asym.py; lemmas/SETTLE-PROOF.md section 6).  SETTLEs and SETTLE
 unchanged.  94 rows: 65 PROVED, 16 PROVED on QB, 6 DEFINITION, 7 COMPUTED-THEORIZED (BOUNCE-RESEARCH 69).]
+[Item 604: SETTLEs and SETTLEa read against the reader's edition (M: 'apply the register change', on 603's check).
+The edition proves five-dimensional Tangherlini nonlinearly stable, in the class and without symmetry, the step both
+rows named as open in the field, and the formed hole's settling for lambda <= lambda1; its own formulas give lambda1
+< delta <= 2^(-(32d+9)) < 4.5e-13, against the record's lam/sqrt(mu0) of 0.1 and 0.20-0.76.  Both rows stay
+COMPUTED-THEORIZED, their theorized step narrowed to the threshold's reach (lemmas/SETTLE-EDITION.md).  The counts
+unchanged.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -2200,6 +2206,43 @@ CURRENT_BASIS["SETTLEa"] = ("settle_asym A0-A3: the end state's parameters by sy
                             "Myers-Perry family's first law (exact), the inflow's spin moving it by 2.9e-15; "
                             "Hintz's theorem (READ) at the large end; theorized at the small end; "
                             "SETTLE-PROOF.md section 6")
+# [Item 604] M: "apply the register change" (M-SETTLE-EDITION), on 603's check (lemmas/SETTLE-EDITION.md).  The reader's
+# edition (main 2e39a90d, merged here at f8f741e2) proves five-dimensional Tangherlini nonlinearly stable, in the class
+# and without symmetry: the step SETTLEs and SETTLEa named as open in the field.  Its reach does not include the
+# record's wavelengths, so both rows stay COMPUTED-THEORIZED and their theorized step narrows to that reach.
+NOTE_604_REACH = ("lambda1 < delta <= 2^(-(32d+9)), d the Nash-Moser loss (prop:ec-delta-cap), so lambda1 < 2^(-41) "
+                  "= 4.5e-13 whatever d, and log10 delta < -3.052 gamma_C^2 on the proved set with gamma_C >= 10^6 "
+                  "(cor:ec-lb-delta); the record computes settling at lam/sqrt(mu0) = 0.1, and its physical "
+                  "wavelength lam_P = 5.949 l5 lies at 0.20 to 0.76 on the least seeds (derived_go D1), more than 11 "
+                  "orders of magnitude above any lambda1 the proof gives.  Theorized, named, in place of the theorem "
+                  "'open in the field': the stability threshold reaching the record's wavelengths, a quantitative "
+                  "gap of SOURCE's kind (lemmas/SETTLE-EDITION.md)")
+NOTE_604 = {
+    "SETTLEs": ("  [Item 604] Proved by the reader's edition (paper/reader, READ; its chapters confirmed by two "
+                "independent readings): five-dimensional Tangherlini is nonlinearly stable in the class G = O(2) x "
+                "O(2), data within delta settling to Tangherlini (cor:s27-rate), and the formed hole g_lambda, "
+                "within C lambda of Tangherlini after the shell (lem:vii-1-1), settles for 0 < lambda <= lambda1 to "
+                "Tangherlini of a mass within eps_m of mu_end at O(t*^(-2-eps)) (thm:settling (i), "
+                "thm:settling-precise); mu0 >= sqrt(72) l5^2 holds at every seed the record uses.  Its reach: "
+                + NOTE_604_REACH),
+    "SETTLEa": ("  [Item 604] Proved by the reader's edition (paper/reader, READ): the five-dimensional counterpart "
+                "of Hintz's theorem, data within delta of Tangherlini in Hintz's data class settling, after a cut-off "
+                "boost and translation below eps_m, to a slowly rotating Myers-Perry hole (thm:iii-k-4-3, "
+                "thm:settling (ii)); the route through the N1* session's route B is superseded.  Its reach: "
+                + NOTE_604_REACH),
+}
+LEMMAS_NOW = [(c, n, s_, t + NOTE_604[n.split()[0]]) if n.split()[0] in NOTE_604 else (c, n, s_, t)
+              for c, n, s_, t in LEMMAS_NOW]
+CURRENT_BASIS["SETTLEs"] = ("settle_late S0-S5: the end state Tangherlini (proved), linear settling (proved; N1*'s "
+                            "Proposition 10.1, 544), the nonlinear evolution computed; the stability theorem in the "
+                            "class proved by the reader's edition (thm:settling (i), 604) for lambda <= lambda1 < "
+                            "4.5e-13, below the record's wavelengths -- theorized, the threshold's reach; "
+                            "SETTLE-PROOF.md, SETTLE-EDITION.md")
+CURRENT_BASIS["SETTLEa"] = ("settle_asym A0-A3: the end state's parameters by symmetry (exact), the Myers-Perry "
+                            "family's first law (exact), the inflow's spin moving it by 2.9e-15; Hintz's theorem "
+                            "(READ) at the large end; at the small end the five-dimensional theorem proved by the "
+                            "reader's edition (thm:settling (ii), 604) within delta < 2^(-41) -- theorized, the "
+                            "threshold's reach; SETTLE-PROOF.md section 6, SETTLE-EDITION.md")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [

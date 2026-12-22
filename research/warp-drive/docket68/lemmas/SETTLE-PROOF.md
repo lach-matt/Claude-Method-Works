@@ -198,3 +198,26 @@ outside it: the vector type, the boosts' second-order pole at zero energy, the s
 states, whose linearised stability Emparan and Reall call "largely an open problem" (p. 20, 2008). The route is the N1*
 session's route B, whose inputs already follow Hintz without symmetry (N1STAR-PROOF 10.29-10.36 on main at 308c527a),
 [AHW24]'s rigidity beyond zero spin still OPEN there. SETTLEs and SETTLE are unchanged.
+
+## 7. The reader's edition (item 604)
+
+The reader's edition (paper/reader, merged at f8f741e2; M at 603: complete, and the board's) proves the theorem that
+sections 4 and 6 named as open in the field (`SETTLE-EDITION.md`):
+- **In the class.** Five-dimensional Tangherlini is nonlinearly stable in the class G = O(2) x O(2): data within delta
+  settle to Tangherlini (cor:s27-rate).
+- **Without symmetry.** Data within delta in Hintz's data class settle, after a cut-off boost and translation below
+  eps_m, to a slowly rotating Myers-Perry hole (thm:iii-k-4-3).
+- **The formed hole.** After the shell g_lambda lies within C lambda of Tangherlini (lem:vii-1-1), so for
+  0 < lambda <= lambda1 it settles: to Tangherlini in the class (thm:settling (i)), and its delta-perturbations to
+  Myers-Perry (thm:settling (ii)).
+
+**The reach.** lambda1 and delta are not evaluated. The proof's formulas give lambda1 < delta <= 2^(-(32d+9)), d the
+Nash-Moser loss (prop:ec-delta-cap):
+- so lambda1 < 4.5e-13 whatever d;
+- and log10 delta < -3.052 gamma_C^2 on the proved set with gamma_C >= 10^6 (cor:ec-lb-delta).
+
+The computation of section 3 runs at lam/sqrt(mu0) = 0.1, and the physical wavelength lies at 0.20 to 0.76. Neither is
+reached.
+
+**Theorized, named, from item 604:** the stability threshold reaching the record's wavelengths, in place of the
+theorem itself. SETTLEs and SETTLEa stay COMPUTED-THEORIZED.
