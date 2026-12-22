@@ -1018,6 +1018,30 @@ Adelberger et al.'s 68 % bound. They cannot. No row moves.
   decisions and census (`cypher-vacuum-2026-12-22/run_v4_624.log`). The collaboration's copy carries the top with its
   source and a validator check, merged as PR #52 (main a9f62a3, acceptance 33/33; `collab/HANDOFF-LEDGER.md` CW-127).
 
+**Item 625, T4: the weak gravity conjecture as a ceiling on position 2's G** (`lemmas/t4_wgc.py` K0–K7, selftest 8/8,
+mutants 5/5). T4 asks what the conjecture would say about position 2's G, beside 237's floor. It is a conjecture, so
+under 441 it is at most a named reading. No row moves.
+- **The conjecture (READ at source).** Arkani-Hamed, Motl, Nicolis and Vafa (hep-th/0601001v2): a charged state lighter
+  than its charge in Planck units, eq. (1), with "1" the ratio of a large extremal black hole (section 3). The 2023
+  review (arXiv:2201.08380v2), eqs. (3.3)–(3.6): e²q² ≥ γκ²m², κ² = 8πG, γ = 1/2 in four dimensions.
+- **In SI (computed, exact).** A Reissner–Nordström hole has a horizon exactly when GM² ≥ Q²/(4πε₀), so the bound is
+  αħc q² ≥ G m². For a universe with G₂ and our particles it reads G₂ ≤ αħc q²/m².
+- **The ceiling (computed).** Of the 288 charged rows of the PDG 2026 capture the electron gives the highest:
+  **G₂ ≤ 4.1656e42 G = 2^141.580 G**, at CODATA 2022 and at PDG 2026 alike. At ours the electron clears the bound by
+  2.04e21, the review's "more than 20 orders of magnitude".
+- **Beside the record (computed).** 237's floor 2^41.883 < the absolute ceiling 2^98.046 < the conjecture's 2^141.580 <
+  the relative ceiling 2^196.092. So it binds under the relative reading only. There `wbound`'s region falls from
+  21,274 universes per law to 15,100, and position 2's uniform address from log2 G = 111.71 ± 44.15 to 88.74 ± 28.73.
+  Under the absolute reading the record's ceiling is already 43.5 doublings lower, and nothing changes.
+- **Position 2's own values (computed, exact).** The ceiling is G₂m₂² ≤ α₂ħc. It moves by log₂(α₂/α) − 2 log₂(m₂/m_e)
+  with position 2's own α and masses, and where those masses keep their ratio to position 2's Planck mass it bounds
+  nothing. So it holds with our α and electron mass, as 550 said.
+- **The magnetic form (order of magnitude).** Λ ≲ e M_Pl: with Λ at m_W, as for electromagnetism inside the
+  electroweak group, G₂ ≲ 2^106.05 G. It would reach under the absolute ceiling only if position 2's hypercharge
+  showed no new physics below about 1.5 TeV. Its coefficient is not fixed, so neither is decided.
+- **For you.** Proposed as a named reading, H-WGC-CEILING: position 2's G at most αħc/m_e² = 2^141.580 times ours,
+  with our α and m_e. With 237's floor it holds position 2's G within 99.70 doublings.
+
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
 withdraws its own word "free": ℓ is not yet fixed, which is a statement about the board, not the theory. No runs.

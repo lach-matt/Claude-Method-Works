@@ -218,3 +218,25 @@ Item 624 approved restating the top at HUST's bound (M-TOP-HUST). The input is t
 10.6066 μm. `lemmas/b6p_scale.py` now reads it as `TAN_T1`; Adelberger's 1.3 × 10⁻⁴ (13.964 μm) stays in its READS
 as superseded. No new source was read for 624.
 
+## 625: T4's sources
+
+| source | what was read | read at |
+|---|---|---|
+| AMNV, hep-th/0601001v2 | abstract; eqs. (1), (4), (12); section 3, forms (I)-(III) | the paper, alphaXiv |
+| HHRR, arXiv:2201.08380v2 | eqs. (3.3)-(3.6), (3.12), (3.15); section 7.1.1 | the paper, alphaXiv |
+| CODATA 2022 | α, m_e, G (ħ, c, e exact) | scipy 1.17.1 `_codata.py`, md5 f65f9f0e... (619) |
+| PDG 2026 | the 572 rows' charges and masses; m_W, m_Z | `captures/PDG-2026.tsv` at its source md5s (619) |
+
+AMNV is Arkani-Hamed, Motl, Nicolis and Vafa, "The String Landscape, Black Holes and Gravity as the Weakest Force",
+JHEP 06 (2007) 060. HHRR is Harlow, Heidenreich, Reece and Rudelius, "The Weak Gravity Conjecture: A Review", Rev.
+Mod. Phys. 95, 035003 (2023). The journal references were checked outside the papers: AMNV's as INSPIRE's
+reference lists print it (JHEP 06 (2007) 060, e-Print hep-th/0601001), HHRR's by the DOI Semantic Scholar holds for
+arXiv:2201.08380, 10.1103/RevModPhys.95.035003. The papers themselves were read in their arXiv versions.
+
+- The review, (3.4)-(3.6): "e|Q|/M ext ≡ γ^(1/2) κ", "κ² = 8πG = 1/M_Pl^(D-2)", "γ = (D − 3)/(D − 2)" with no
+  moduli, "we have of course set ℏ = c = 1". (3.15): "Λ_NP ≲ e M_Pl". 7.1.1: "e = √(4πα) ≈ 0.30, so the electron
+  satisifies the WGC by more than 20 orders of magnitude" (the review's spelling).
+- AMNV, section 3: "it is natural to take the (M/Q) ratio that is equal to one for large extremal black holes"; (II)
+  "for the lightest charged particle", (III) "for the state with smallest mass/charge ratio".
+- The Reissner-Nordström extremality relation, G M² = Q²/(4πε₀), is computed in `lemmas/t4_wgc.py` K2, not read.
+
