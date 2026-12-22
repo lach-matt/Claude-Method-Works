@@ -68,6 +68,11 @@ coefficient is not calculable there" into a calculable coefficient, under condit
 5. The frame of 612. The three thin directions must stay thinner than about 6 l5 for this five-dimensional result to
    stand; their own vacuum energy is not included.
 
+*[Item 614: point 4 is superseded by the record's own reading. Its one-way split (276, `p2_offset.py` V5) has our
+side's Gauss equation read our side alone, so our dark energy takes our side's fields at radius l, and the far
+side's term enters position 2's offset instead. There the junction (B = 0, x = d1/2) asks position 2's side for 8
+or 16 times our side's c4 sum: `lemmas/ell_cocycle.py` C5.]*
+
 ## 5. What it changes, and what it does not
 
 - No register row changes: the theorem is stated for every l in the window. A register or lemma change is M's.

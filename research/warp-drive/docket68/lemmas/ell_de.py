@@ -26,6 +26,8 @@ separate session); 2026-10-14.
      detuning dsigma (SMS (18)), set apart from ell.  So in the theorem a dark-energy tie is a postulate, not a
      consequence; Cohen-Kaplan-Nelson's is a bound on local field theory, not a statement about a bulk.  Wall C (the
      global bulk) is open; a compact direction, a tip or a modulus would be new structure.
+     [Item 614: in zeta-function regularisation the one-plane measure term gives that brane energy a calculable
+     coefficient, lam^4 = sum c4/(16 pi^2), conditional on no classical offset (ell_cocycle.py C4).]
   D3 (computed) The tie and its window.  Write ell = lam L_DE, L_DE = (hbar c/dsigma)^(1/4) = 88.097 um, which is
      (8 pi/3)^(1/4) sqrt(l_P L_H): the geometric mean of the Planck length and the de Sitter radius L_H = sqrt(3/Lambda4)
      = 1.659e26 m.  The record's window becomes 4.11e-30 <= lam <= 0.15851 (the classical floor 22.4 l_P to the table-top

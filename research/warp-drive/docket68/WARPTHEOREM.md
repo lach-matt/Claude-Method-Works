@@ -772,6 +772,8 @@ look at option 3 first, then perhaps option 2. No runs.
   fields is a local term, absorbed in the tension, with no calculable coefficient. The dark energy is the tension's
   detuning δσ, set apart from ℓ. In the theorem a dark-energy tie is a postulate. Wall C, the global bulk, is open; a
   compact direction, a tip or a modulus would be new structure.
+  *[Item 614: in zeta-function regularisation the one-plane measure term gives that brane energy a calculable
+  coefficient, λ⁴ = Σ c4/(16π²), conditional on no classical offset (`lemmas/ell_cocycle.py`).]*
 - **The tie and its window (computed).** Write ℓ = λ L_DE, with L_DE = (ħc/δσ)^(1/4) = 88.097 μm. That length is
   exactly (8π/3)^(1/4)√(l_P L_H), the geometric mean of the Planck length and the de Sitter radius, L_H = 1.659×10²⁶ m.
   The record's window becomes 4.11×10⁻³⁰ ≤ λ ≤ 0.1585. The dark dimension's central band (λ from 10⁻³ to 10⁻¹, ℓ from
@@ -801,6 +803,37 @@ look at option 3 first, then perhaps option 2. No runs.
   7.1 μm is below 2σ and is not a finding.
 - **Toward option 2.** Options 3 and 2 are the two ends of one family, ℓ = λ l_P^a L_DE^(1−a): option 3 is a = 0, a
   Planck-scale tension a = 1. At λ = 1 the window admits 0.026 ≤ a ≤ 0.956.
+
+**Item 614: the tie's coefficient from the measure term** (`lemmas/ell_cocycle.py` C0–C6, selftest 8/8, mutants
+6/6; the reading and its instrument in `measure-term-2026-12-22/`). You approved reading Moss, Naylor, Santiago-Germán
+and Sasaki at 613 and, at 614, recording the measure term as a lemma and working the unequal sides. No register row
+moves: the theorem holds for every ℓ in the window.
+- **The paper (READ).** Phys. Rev. D 67, 125010 (2003): conformal fields at one loop on one de Sitter plane in AdS₅,
+  in zeta-function regularisation, which needs no infinite counterterm. The bulk behind the plane ends at its horizon,
+  the geometry of the board's 607 reply. The conformally related cylinder gives zero for one plane; in the actual
+  metric the measure (cocycle) term remains, in closed form.
+- **Reproduced (computed, exact).** Their Table II follows from their Table I for all four rows, and the delta row is
+  the Dirichlet row plus the Robin row.
+- **What it puts on the plane (computed).** The c4 term is a constant energy density c4/(16π²ℓ⁴), a shift of the
+  plane's tension. The other terms shift G by about 10⁻⁶³ of itself or are about 10⁻¹²⁶ of the dark energy.
+- **The tie's coefficient (computed; deduced).** Our side's Gauss equation (the one-way split of 276, `p2_offset.py`
+  V5) makes a shift of our tension our vacuum energy one for one. The tie is δσ = λ⁴ħc/ℓ⁴. So if the measure term of
+  our side's bulk fields is all of δσ, λ⁴ = Σ c4/(16π²):
+  - λ = 0.0936 (ℓ = 8.24 μm) for an even-and-odd scalar pair, 0.1288 (11.35 μm) for a Majorana fermion and 0.1532
+    (13.50 μm) for two, all inside the window;
+  - an odd scalar alone gives 0.1687 (14.86 μm, above the ceiling), and an even scalar alone a negative value.
+  D2's "no calculable coefficient" becomes calculable, under the conditions below.
+- **Unequal sides (computed; deduced).** At clause (B), k_R = k_L/2, the one induced metric makes position 2's offset
+  half ours (322's B = 0, recomputed). A measure term on position 2's side, of radius 2ℓ, is 1/16 of the same fields'
+  on ours. So if both offsets are measure terms, position 2's side carries 8 or 16 times our side's c4 sum; which of
+  the two depends on how a side's term enters the record's side totals, which the record does not fix. With the same
+  fields on both sides the junction fails: the two sides must differ, as 213 and 214 have them.
+- **The conditions (deduced).**
+  1. No classical offset: all of δσ is the measure term. That is your 608 "likely yes" as a condition. The authors
+     note c4 can be absorbed into a finite renormalisation of the tension when brane matter needs one.
+  2. Every bulk field counts, with its sign. The bulk graviton is not computed.
+  3. The delta row needs care, by the authors' own note.
+  4. The three thin directions of 612 stay below about 6 l₅.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
