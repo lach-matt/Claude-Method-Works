@@ -1,0 +1,325 @@
+cell	observed	decision	binary	basis	admits_exact	admits_all
+4 0 none planck 2 low		UNDECIDED	None	None	algebra,order	algebra,order
+4 0 none planck 2 match		UNDECIDED	None	None	algebra,order	algebra,order
+4 0 none planck 2 high		UNDECIDED	None	None		
+4 0 none planck 4 low		UNDECIDED	None	None	algebra,order	algebra,order
+4 0 none planck 4 match		UNDECIDED	None	None	algebra,order	algebra,order
+4 0 none planck 4 high	row	CONDITIONAL	True	EXTENSIVITY		
+4 0 none meso 2 low		UNDECIDED	None	None	algebra,order	algebra,order
+4 0 none meso 2 match		UNDECIDED	None	None	algebra,order	algebra,order
+4 0 none meso 2 high		UNDECIDED	None	None		
+4 0 none meso 4 low		UNDECIDED	None	None	algebra,order	algebra,order
+4 0 none meso 4 match		UNDECIDED	None	None	algebra,order	algebra,order
+4 0 none meso 4 high		UNDECIDED	None	None	algebra,geometry,order,statistics	algebra,geometry,order,statistics
+4 0 none hubble 2 low		UNDECIDED	None	None		
+4 0 none hubble 2 match		UNDECIDED	None	None		
+4 0 none hubble 2 high		UNDECIDED	None	None		
+4 0 none hubble 4 low		UNDECIDED	None	None		
+4 0 none hubble 4 match		UNDECIDED	None	None		
+4 0 none hubble 4 high		UNDECIDED	None	None		
+4 0 horizon planck 2 low		UNDECIDED	None	None		
+4 0 horizon planck 2 match		UNDECIDED	None	None		
+4 0 horizon planck 2 high		UNDECIDED	None	None		
+4 0 horizon planck 4 low		UNDECIDED	None	None		
+4 0 horizon planck 4 match		UNDECIDED	None	None		
+4 0 horizon planck 4 high		UNDECIDED	None	None		
+4 0 horizon meso 2 low		UNDECIDED	None	None		
+4 0 horizon meso 2 match		UNDECIDED	None	None		
+4 0 horizon meso 2 high		UNDECIDED	None	None		
+4 0 horizon meso 4 low		UNDECIDED	None	None		
+4 0 horizon meso 4 match		UNDECIDED	None	None		
+4 0 horizon meso 4 high		UNDECIDED	None	None		
+4 0 horizon hubble 2 low		UNDECIDED	None	None		
+4 0 horizon hubble 2 match		UNDECIDED	None	None		
+4 0 horizon hubble 2 high		UNDECIDED	None	None		
+4 0 horizon hubble 4 low		UNDECIDED	None	None		
+4 0 horizon hubble 4 match		UNDECIDED	None	None		
+4 0 horizon hubble 4 high		UNDECIDED	None	None		
+4 0 closed planck 2 low		UNDECIDED	None	None		
+4 0 closed planck 2 match		UNDECIDED	None	None		
+4 0 closed planck 2 high		UNDECIDED	None	None		
+4 0 closed planck 4 low		UNDECIDED	None	None		
+4 0 closed planck 4 match		UNDECIDED	None	None		
+4 0 closed planck 4 high		UNDECIDED	None	None		
+4 0 closed meso 2 low		UNDECIDED	None	None		
+4 0 closed meso 2 match		UNDECIDED	None	None		
+4 0 closed meso 2 high		UNDECIDED	None	None		
+4 0 closed meso 4 low		UNDECIDED	None	None		
+4 0 closed meso 4 match		UNDECIDED	None	None		
+4 0 closed meso 4 high		UNDECIDED	None	None		
+4 0 closed hubble 2 low		UNDECIDED	None	None		
+4 0 closed hubble 2 match		UNDECIDED	None	None		
+4 0 closed hubble 2 high		UNDECIDED	None	None		
+4 0 closed hubble 4 low		UNDECIDED	None	None		
+4 0 closed hubble 4 match		UNDECIDED	None	None		
+4 0 closed hubble 4 high		UNDECIDED	None	None		
+4 1 none planck 2 low		UNDECIDED	None	None		
+4 1 none planck 2 match		UNDECIDED	None	None		
+4 1 none planck 2 high		UNDECIDED	None	None		
+4 1 none planck 4 low		UNDECIDED	None	None		
+4 1 none planck 4 match		UNDECIDED	None	None		
+4 1 none planck 4 high		UNDECIDED	None	None		
+4 1 none meso 2 low		UNDECIDED	None	None		
+4 1 none meso 2 match		UNDECIDED	None	None		
+4 1 none meso 2 high		UNDECIDED	None	None		
+4 1 none meso 4 low		UNDECIDED	None	None		
+4 1 none meso 4 match		UNDECIDED	None	None		
+4 1 none meso 4 high		UNDECIDED	None	None		
+4 1 none hubble 2 low		UNDECIDED	None	None		
+4 1 none hubble 2 match		UNDECIDED	None	None		
+4 1 none hubble 2 high		UNDECIDED	None	None		
+4 1 none hubble 4 low		UNDECIDED	None	None		
+4 1 none hubble 4 match		UNDECIDED	None	None		
+4 1 none hubble 4 high		UNDECIDED	None	None		
+4 1 horizon planck 2 low		UNDECIDED	None	None	algebra,order	algebra,order
+4 1 horizon planck 2 match		UNDECIDED	None	None	algebra,order	algebra,order
+4 1 horizon planck 2 high		UNDECIDED	None	None		
+4 1 horizon planck 4 low		UNDECIDED	None	None	algebra,order	algebra,order
+4 1 horizon planck 4 match		UNDECIDED	None	None	algebra,order	algebra,order
+4 1 horizon planck 4 high		UNDECIDED	None	None	algebra,geometry,order	algebra,geometry,order
+4 1 horizon meso 2 low		UNDECIDED	None	None	algebra,order	algebra,order
+4 1 horizon meso 2 match		UNDECIDED	None	None	algebra,order	algebra,order
+4 1 horizon meso 2 high		UNDECIDED	None	None		
+4 1 horizon meso 4 low		UNDECIDED	None	None	algebra,order	algebra,order
+4 1 horizon meso 4 match		UNDECIDED	None	None	algebra,geometry,order	algebra,geometry,order
+4 1 horizon meso 4 high		UNDECIDED	None	None	algebra,geometry,order	algebra,geometry,order
+4 1 horizon hubble 2 low		UNDECIDED	None	None	algebra,order	algebra,order
+4 1 horizon hubble 2 match	row	CONDITIONAL	True	EXTENSIVITY		
+4 1 horizon hubble 2 high		UNDECIDED	None	None		
+4 1 horizon hubble 4 low	row	CONDITIONAL	True	EXTENSIVITY		
+4 1 horizon hubble 4 match		UNDECIDED	None	None	algebra,geometry,information,order	algebra,geometry,information,order,statistics
+4 1 horizon hubble 4 high		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+4 1 closed planck 2 low		UNDECIDED	None	None		
+4 1 closed planck 2 match		UNDECIDED	None	None		
+4 1 closed planck 2 high		UNDECIDED	None	None		
+4 1 closed planck 4 low		UNDECIDED	None	None		
+4 1 closed planck 4 match		UNDECIDED	None	None		algebra,order
+4 1 closed planck 4 high		UNDECIDED	None	None	algebra,geometry,order,statistics	algebra,geometry,order,statistics
+4 1 closed meso 2 low		UNDECIDED	None	None		
+4 1 closed meso 2 match		UNDECIDED	None	None		
+4 1 closed meso 2 high		UNDECIDED	None	None		
+4 1 closed meso 4 low		UNDECIDED	None	None		
+4 1 closed meso 4 match		UNDECIDED	None	None		algebra,geometry,order,statistics
+4 1 closed meso 4 high	row	CONDITIONAL	True	EXTENSIVITY		
+4 1 closed hubble 2 low		UNDECIDED	None	None		
+4 1 closed hubble 2 match		UNDECIDED	None	None		
+4 1 closed hubble 2 high		UNDECIDED	None	None		
+4 1 closed hubble 4 low		UNDECIDED	None	None		
+4 1 closed hubble 4 match		UNDECIDED	None	None		algebra,order
+4 1 closed hubble 4 high		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+5 0 none planck 2 low		UNDECIDED	None	None		
+5 0 none planck 2 match		UNDECIDED	None	None		
+5 0 none planck 2 high		UNDECIDED	None	None		
+5 0 none planck 4 low		UNDECIDED	None	None		
+5 0 none planck 4 match		UNDECIDED	None	None		algebra,order
+5 0 none planck 4 high		UNDECIDED	None	None	algebra,geometry,order,statistics	algebra,geometry,order,statistics
+5 0 none meso 2 low		UNDECIDED	None	None		
+5 0 none meso 2 match		UNDECIDED	None	None		
+5 0 none meso 2 high		UNDECIDED	None	None		
+5 0 none meso 4 low		UNDECIDED	None	None		
+5 0 none meso 4 match		UNDECIDED	None	None		algebra,order
+5 0 none meso 4 high	row	CONDITIONAL	True	EXTENSIVITY		
+5 0 none hubble 2 low		UNDECIDED	None	None		
+5 0 none hubble 2 match		UNDECIDED	None	None		
+5 0 none hubble 2 high		UNDECIDED	None	None		
+5 0 none hubble 4 low		UNDECIDED	None	None		
+5 0 none hubble 4 match		UNDECIDED	None	None		
+5 0 none hubble 4 high		UNDECIDED	None	None		
+5 0 horizon planck 2 low		UNDECIDED	None	None		
+5 0 horizon planck 2 match		UNDECIDED	None	None		
+5 0 horizon planck 2 high		UNDECIDED	None	None		
+5 0 horizon planck 4 low		UNDECIDED	None	None		
+5 0 horizon planck 4 match		UNDECIDED	None	None		
+5 0 horizon planck 4 high		UNDECIDED	None	None		
+5 0 horizon meso 2 low		UNDECIDED	None	None		
+5 0 horizon meso 2 match		UNDECIDED	None	None		
+5 0 horizon meso 2 high		UNDECIDED	None	None		
+5 0 horizon meso 4 low		UNDECIDED	None	None		
+5 0 horizon meso 4 match		UNDECIDED	None	None		
+5 0 horizon meso 4 high		UNDECIDED	None	None		
+5 0 horizon hubble 2 low		UNDECIDED	None	None		
+5 0 horizon hubble 2 match		UNDECIDED	None	None		
+5 0 horizon hubble 2 high		UNDECIDED	None	None		
+5 0 horizon hubble 4 low		UNDECIDED	None	None		
+5 0 horizon hubble 4 match		UNDECIDED	None	None		
+5 0 horizon hubble 4 high		UNDECIDED	None	None		
+5 0 closed planck 2 low		UNDECIDED	None	None		
+5 0 closed planck 2 match		UNDECIDED	None	None		
+5 0 closed planck 2 high		UNDECIDED	None	None		
+5 0 closed planck 4 low		UNDECIDED	None	None		
+5 0 closed planck 4 match		UNDECIDED	None	None		
+5 0 closed planck 4 high		UNDECIDED	None	None		
+5 0 closed meso 2 low		UNDECIDED	None	None		
+5 0 closed meso 2 match		UNDECIDED	None	None		
+5 0 closed meso 2 high		UNDECIDED	None	None		
+5 0 closed meso 4 low		UNDECIDED	None	None		
+5 0 closed meso 4 match		UNDECIDED	None	None		
+5 0 closed meso 4 high		UNDECIDED	None	None		
+5 0 closed hubble 2 low		UNDECIDED	None	None		
+5 0 closed hubble 2 match		UNDECIDED	None	None		
+5 0 closed hubble 2 high		UNDECIDED	None	None		
+5 0 closed hubble 4 low		UNDECIDED	None	None		
+5 0 closed hubble 4 match		UNDECIDED	None	None		
+5 0 closed hubble 4 high		UNDECIDED	None	None		
+5 1 none planck 2 low		UNDECIDED	None	None		
+5 1 none planck 2 match		UNDECIDED	None	None		
+5 1 none planck 2 high		UNDECIDED	None	None		
+5 1 none planck 4 low		UNDECIDED	None	None		
+5 1 none planck 4 match		UNDECIDED	None	None		
+5 1 none planck 4 high		UNDECIDED	None	None		
+5 1 none meso 2 low		UNDECIDED	None	None		
+5 1 none meso 2 match		UNDECIDED	None	None		
+5 1 none meso 2 high		UNDECIDED	None	None		
+5 1 none meso 4 low		UNDECIDED	None	None		
+5 1 none meso 4 match		UNDECIDED	None	None		
+5 1 none meso 4 high		UNDECIDED	None	None		
+5 1 none hubble 2 low		UNDECIDED	None	None		
+5 1 none hubble 2 match		UNDECIDED	None	None		
+5 1 none hubble 2 high		UNDECIDED	None	None		
+5 1 none hubble 4 low		UNDECIDED	None	None		
+5 1 none hubble 4 match		UNDECIDED	None	None		
+5 1 none hubble 4 high		UNDECIDED	None	None		
+5 1 horizon planck 2 low		UNDECIDED	None	None		
+5 1 horizon planck 2 match		UNDECIDED	None	None		
+5 1 horizon planck 2 high		UNDECIDED	None	None		
+5 1 horizon planck 4 low		UNDECIDED	None	None		
+5 1 horizon planck 4 match		UNDECIDED	None	None		algebra,order
+5 1 horizon planck 4 high		UNDECIDED	None	None	algebra,geometry,order	algebra,geometry,order
+5 1 horizon meso 2 low		UNDECIDED	None	None		
+5 1 horizon meso 2 match		UNDECIDED	None	None		
+5 1 horizon meso 2 high		UNDECIDED	None	None		
+5 1 horizon meso 4 low		UNDECIDED	None	None		
+5 1 horizon meso 4 match		UNDECIDED	None	None		algebra,geometry,order
+5 1 horizon meso 4 high		UNDECIDED	None	None	algebra,geometry,order	algebra,geometry,order
+5 1 horizon hubble 2 low		UNDECIDED	None	None		
+5 1 horizon hubble 2 match		UNDECIDED	None	None		
+5 1 horizon hubble 2 high		UNDECIDED	None	None		
+5 1 horizon hubble 4 low		UNDECIDED	None	None		
+5 1 horizon hubble 4 match		UNDECIDED	None	None		algebra,order
+5 1 horizon hubble 4 high		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+5 1 closed planck 2 low		UNDECIDED	None	None		
+5 1 closed planck 2 match		UNDECIDED	None	None		
+5 1 closed planck 2 high		UNDECIDED	None	None		
+5 1 closed planck 4 low		UNDECIDED	None	None		
+5 1 closed planck 4 match		UNDECIDED	None	None		algebra,order
+5 1 closed planck 4 high	row	CONDITIONAL	True	EXTENSIVITY		
+5 1 closed meso 2 low		UNDECIDED	None	None		
+5 1 closed meso 2 match		UNDECIDED	None	None		
+5 1 closed meso 2 high		UNDECIDED	None	None		
+5 1 closed meso 4 low		UNDECIDED	None	None		
+5 1 closed meso 4 match	row	UNDECIDED	None	None		algebra,geometry,order
+5 1 closed meso 4 high		UNDECIDED	None	None	algebra,geometry,information,order,statistics	algebra,geometry,information,order,statistics
+5 1 closed hubble 2 low		UNDECIDED	None	None		
+5 1 closed hubble 2 match		UNDECIDED	None	None		
+5 1 closed hubble 2 high		UNDECIDED	None	None		
+5 1 closed hubble 4 low		UNDECIDED	None	None		
+5 1 closed hubble 4 match		UNDECIDED	None	None		algebra,information,order
+5 1 closed hubble 4 high		UNDECIDED	None	None	algebra,information,order	algebra,information,order
+6 0 none planck 2 low		UNDECIDED	None	None		
+6 0 none planck 2 match		UNDECIDED	None	None		
+6 0 none planck 2 high		UNDECIDED	None	None		
+6 0 none planck 4 low		UNDECIDED	None	None		
+6 0 none planck 4 match		UNDECIDED	None	None		
+6 0 none planck 4 high		UNDECIDED	None	None		
+6 0 none meso 2 low		UNDECIDED	None	None		
+6 0 none meso 2 match		UNDECIDED	None	None		
+6 0 none meso 2 high		UNDECIDED	None	None		
+6 0 none meso 4 low		UNDECIDED	None	None		
+6 0 none meso 4 match		UNDECIDED	None	None		
+6 0 none meso 4 high		UNDECIDED	None	None		
+6 0 none hubble 2 low		UNDECIDED	None	None		
+6 0 none hubble 2 match		UNDECIDED	None	None		
+6 0 none hubble 2 high		UNDECIDED	None	None		
+6 0 none hubble 4 low		UNDECIDED	None	None		
+6 0 none hubble 4 match		UNDECIDED	None	None		
+6 0 none hubble 4 high		UNDECIDED	None	None		
+6 0 horizon planck 2 low		UNDECIDED	None	None		
+6 0 horizon planck 2 match		UNDECIDED	None	None		
+6 0 horizon planck 2 high		UNDECIDED	None	None		
+6 0 horizon planck 4 low		UNDECIDED	None	None		
+6 0 horizon planck 4 match		UNDECIDED	None	None		
+6 0 horizon planck 4 high		UNDECIDED	None	None		
+6 0 horizon meso 2 low		UNDECIDED	None	None		
+6 0 horizon meso 2 match		UNDECIDED	None	None		
+6 0 horizon meso 2 high		UNDECIDED	None	None		
+6 0 horizon meso 4 low		UNDECIDED	None	None		
+6 0 horizon meso 4 match		UNDECIDED	None	None		
+6 0 horizon meso 4 high		UNDECIDED	None	None		
+6 0 horizon hubble 2 low		UNDECIDED	None	None		
+6 0 horizon hubble 2 match		UNDECIDED	None	None		
+6 0 horizon hubble 2 high		UNDECIDED	None	None		
+6 0 horizon hubble 4 low		UNDECIDED	None	None		
+6 0 horizon hubble 4 match		UNDECIDED	None	None		
+6 0 horizon hubble 4 high		UNDECIDED	None	None		
+6 0 closed planck 2 low		UNDECIDED	None	None		
+6 0 closed planck 2 match		UNDECIDED	None	None		
+6 0 closed planck 2 high		UNDECIDED	None	None		
+6 0 closed planck 4 low		UNDECIDED	None	None		
+6 0 closed planck 4 match		UNDECIDED	None	None		
+6 0 closed planck 4 high		UNDECIDED	None	None		
+6 0 closed meso 2 low		UNDECIDED	None	None		
+6 0 closed meso 2 match		UNDECIDED	None	None		
+6 0 closed meso 2 high		UNDECIDED	None	None		
+6 0 closed meso 4 low		UNDECIDED	None	None		
+6 0 closed meso 4 match		UNDECIDED	None	None		
+6 0 closed meso 4 high		UNDECIDED	None	None		
+6 0 closed hubble 2 low		UNDECIDED	None	None		
+6 0 closed hubble 2 match		UNDECIDED	None	None		
+6 0 closed hubble 2 high		UNDECIDED	None	None		
+6 0 closed hubble 4 low		UNDECIDED	None	None		
+6 0 closed hubble 4 match		UNDECIDED	None	None		
+6 0 closed hubble 4 high		UNDECIDED	None	None		
+6 1 none planck 2 low		UNDECIDED	None	None		
+6 1 none planck 2 match		UNDECIDED	None	None		
+6 1 none planck 2 high		UNDECIDED	None	None		
+6 1 none planck 4 low		UNDECIDED	None	None		
+6 1 none planck 4 match		UNDECIDED	None	None		
+6 1 none planck 4 high		UNDECIDED	None	None		
+6 1 none meso 2 low		UNDECIDED	None	None		
+6 1 none meso 2 match		UNDECIDED	None	None		
+6 1 none meso 2 high		UNDECIDED	None	None		
+6 1 none meso 4 low		UNDECIDED	None	None		
+6 1 none meso 4 match		UNDECIDED	None	None		
+6 1 none meso 4 high		UNDECIDED	None	None		
+6 1 none hubble 2 low		UNDECIDED	None	None		
+6 1 none hubble 2 match		UNDECIDED	None	None		
+6 1 none hubble 2 high		UNDECIDED	None	None		
+6 1 none hubble 4 low		UNDECIDED	None	None		
+6 1 none hubble 4 match		UNDECIDED	None	None		
+6 1 none hubble 4 high		UNDECIDED	None	None		
+6 1 horizon planck 2 low		UNDECIDED	None	None		
+6 1 horizon planck 2 match		UNDECIDED	None	None		
+6 1 horizon planck 2 high		UNDECIDED	None	None		
+6 1 horizon planck 4 low		UNDECIDED	None	None		
+6 1 horizon planck 4 match		UNDECIDED	None	None		
+6 1 horizon planck 4 high		UNDECIDED	None	None		
+6 1 horizon meso 2 low		UNDECIDED	None	None		
+6 1 horizon meso 2 match		UNDECIDED	None	None		
+6 1 horizon meso 2 high		UNDECIDED	None	None		
+6 1 horizon meso 4 low		UNDECIDED	None	None		
+6 1 horizon meso 4 match		UNDECIDED	None	None		
+6 1 horizon meso 4 high		UNDECIDED	None	None		
+6 1 horizon hubble 2 low		UNDECIDED	None	None		
+6 1 horizon hubble 2 match		UNDECIDED	None	None		
+6 1 horizon hubble 2 high		UNDECIDED	None	None		
+6 1 horizon hubble 4 low		UNDECIDED	None	None		
+6 1 horizon hubble 4 match		UNDECIDED	None	None		
+6 1 horizon hubble 4 high		UNDECIDED	None	None		
+6 1 closed planck 2 low		UNDECIDED	None	None		
+6 1 closed planck 2 match		UNDECIDED	None	None		
+6 1 closed planck 2 high		UNDECIDED	None	None		
+6 1 closed planck 4 low		UNDECIDED	None	None		
+6 1 closed planck 4 match		UNDECIDED	None	None		
+6 1 closed planck 4 high		UNDECIDED	None	None		
+6 1 closed meso 2 low		UNDECIDED	None	None		
+6 1 closed meso 2 match		UNDECIDED	None	None		
+6 1 closed meso 2 high		UNDECIDED	None	None		
+6 1 closed meso 4 low		UNDECIDED	None	None		
+6 1 closed meso 4 match	row	UNDECIDED	None	None		
+6 1 closed meso 4 high		UNDECIDED	None	None		algebra,information,order
+6 1 closed hubble 2 low		UNDECIDED	None	None		
+6 1 closed hubble 2 match		UNDECIDED	None	None		
+6 1 closed hubble 2 high		UNDECIDED	None	None		
+6 1 closed hubble 4 low		UNDECIDED	None	None		
+6 1 closed hubble 4 match		UNDECIDED	None	None		algebra,information,order
+6 1 closed hubble 4 high		UNDECIDED	None	None		algebra,information,order

@@ -1,0 +1,175 @@
+{
+ "binding": "VACUUM-DE-v3.binding.json",
+ "engine_checkout": "24520d18a50c04b7f64ad5927c2925aacfeebd9b",
+ "engine_sha256": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+ "monotone_pin": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+ "candidates": {
+  "H": {
+   "cell": [
+    5,
+    1,
+    "horizon",
+    "meso",
+    4,
+    "match"
+   ],
+   "decision": "UNDECIDED",
+   "binary": null,
+   "basis": null,
+   "reason": "The exact rows do not demand the candidate, but other admissible rows could.",
+   "admits": {
+    "exact_rows": [],
+    "all_rows": [
+     "algebra",
+     "geometry",
+     "order",
+     "statistics"
+    ],
+    "saturation": [
+     "algebra",
+     "geometry",
+     "information",
+     "order",
+     "statistics"
+    ]
+   },
+   "uncertain_sources": [
+    "abpq2004",
+    "mvv2023",
+    "naylor_sasaki_enoo_v3"
+   ],
+   "missing_pairs_in_exact_rows": [
+    "field_dim=5 & bounded_by=horizon",
+    "field_dim=5 & magnitude=match",
+    "bounded_by=horizon & length=meso",
+    "length=meso & magnitude=match",
+    "power=4 & magnitude=match"
+   ]
+  },
+  "H0": {
+   "cell": [
+    5,
+    1,
+    "none",
+    "meso",
+    4,
+    "match"
+   ],
+   "decision": "UNDECIDED",
+   "binary": null,
+   "basis": null,
+   "reason": "The exact rows do not demand the candidate, but other admissible rows could.",
+   "admits": {
+    "exact_rows": [],
+    "all_rows": [],
+    "saturation": [
+     "algebra",
+     "geometry",
+     "information",
+     "order",
+     "statistics"
+    ]
+   },
+   "uncertain_sources": [
+    "abpq2004",
+    "mvv2023",
+    "naylor_sasaki_enoo_v3"
+   ],
+   "missing_pairs_in_exact_rows": [
+    "field_dim=5 & magnitude=match",
+    "calculable=1 & bounded_by=none",
+    "bounded_by=none & magnitude=match",
+    "length=meso & magnitude=match",
+    "power=4 & magnitude=match"
+   ]
+  },
+  "Hc": {
+   "cell": [
+    5,
+    1,
+    "closed",
+    "meso",
+    4,
+    "match"
+   ],
+   "decision": "UNDECIDED",
+   "binary": null,
+   "basis": null,
+   "reason": "The exact rows do not demand the candidate, but other admissible rows could.",
+   "admits": {
+    "exact_rows": [],
+    "all_rows": [
+     "algebra",
+     "geometry",
+     "order"
+    ],
+    "saturation": [
+     "algebra",
+     "geometry",
+     "information",
+     "order",
+     "statistics"
+    ]
+   },
+   "uncertain_sources": [
+    "abpq2004",
+    "naylor_sasaki_enoo_v3"
+   ],
+   "missing_pairs_in_exact_rows": [
+    "field_dim=5 & magnitude=match",
+    "bounded_by=closed & magnitude=match",
+    "length=meso & magnitude=match",
+    "power=4 & magnitude=match"
+   ]
+  },
+  "H4": {
+   "cell": [
+    4,
+    1,
+    "horizon",
+    "meso",
+    4,
+    "match"
+   ],
+   "decision": "UNDECIDED",
+   "binary": null,
+   "basis": null,
+   "reason": "The languages disagree, and they disagree for every completion that keeps the exact rows.",
+   "admits": {
+    "exact_rows": [
+     "algebra",
+     "geometry",
+     "order"
+    ],
+    "all_rows": [
+     "algebra",
+     "geometry",
+     "order",
+     "statistics"
+    ],
+    "saturation": [
+     "algebra",
+     "geometry",
+     "information",
+     "order",
+     "statistics"
+    ]
+   },
+   "uncertain_sources": [
+    "abpq2004",
+    "mvv2023",
+    "naylor_sasaki_enoo_v3"
+   ],
+   "missing_pairs_in_exact_rows": [
+    "bounded_by=horizon & length=meso",
+    "length=meso & magnitude=match",
+    "power=4 & magnitude=match"
+   ]
+  }
+ },
+ "census": {
+  "CONDITIONAL True": 6,
+  "UNDECIDED None": 318
+ },
+ "demanded_cells": []
+}

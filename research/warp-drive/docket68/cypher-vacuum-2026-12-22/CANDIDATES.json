@@ -1,0 +1,46 @@
+{
+ "H": {
+  "cell": [
+   5,
+   1,
+   "horizon",
+   "meso",
+   4,
+   "match"
+  ],
+  "meaning": "M's hypothesis: a bulk field (606), coefficient fixed (608), in 607's dS bulk ending at a horizon"
+ },
+ "H0": {
+  "cell": [
+   5,
+   1,
+   "none",
+   "meso",
+   4,
+   "match"
+  ],
+  "meaning": "variant: the theorem's bulk as D2 has it, nothing bounding it"
+ },
+ "Hc": {
+  "cell": [
+   5,
+   1,
+   "closed",
+   "meso",
+   4,
+   "match"
+  ],
+  "meaning": "variant: a compact direction, the dark dimension's cell"
+ },
+ "H4": {
+  "cell": [
+   4,
+   1,
+   "horizon",
+   "meso",
+   4,
+   "match"
+  ],
+  "meaning": "variant: a four-dimensional primordial field"
+ }
+}
