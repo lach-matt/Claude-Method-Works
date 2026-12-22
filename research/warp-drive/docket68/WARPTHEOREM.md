@@ -38,12 +38,14 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
     m_W 80.362 GeV, α_s 0.1180), known only to its band: 0.017 to 14 nm across α_s's 1σ, 0.035 to 8.8 nm across m_t's.
     At the example README:
     - **4.06417e-22 m and 3.53036e10 J** at ℓ_H (r_h/ℓ = 6.1e-13);
-    - **9.07553e-21 m and 1.58096e9 J** at the dark-energy tie's 7.43 μm;
+    - **9.07553e-21 m and 1.58096e9 J** at the dark-energy tie, 7.43 μm at the dark dimension's Casimir coefficient
+      λ_C = (3ζ(5)/(2π)⁶)^(1/4) = 0.0843 (`ell_de.py` D3);
     - **1.12008e-20 m and 1.28098e9 J** at the window's top (r_h/ℓ = 8.0e-16).
 
     (`ell_si.py` L1-L4.) *[Corrected at 542, on your ruling: it gave the window's top alone, unnamed. Restated at 620,
     on your approval: ℓ_H read 0.611 nm, with 3.94781e-22 m and 3.63442e10 J, at inputs of three epochs (m_H of 2015,
-    m_t of 2024, m_W of 2013; `verify-619/VERIFY-SOURCES.md`).]*
+    m_t of 2024, m_W of 2013; `verify-619/VERIFY-SOURCES.md`). Named at 622, on your approval: the dark-energy tie
+    gave 7.43 μm without its coefficient.]*
   - At the large end **E = 459,404,002.42 J × √N** and r₀ = 2m.
   - **Static, and unique as such.** At one N a spinning hole carries more energy: 1.021 to 4.061 E at a/R = 0.25 to 2,
     without bound. The round delivery carries no angular momentum, and the inflow's random spin gives a/r_h = 7.6e-8.
@@ -949,8 +951,10 @@ its reading of coefficient 1 as excluded. No register row moves.
 - **The paper's exclusion does not reach them (computed).** Every candidate lies below 30.9 μm, where the 2020 curve
   already allows α² up to 2.40. So a Yukawa reading would exclude none of them. What binds them is the window's top, a
   power law; whether newer data sharpen it is T3.
-- **For you (not applied).** The statement quotes the tie at Casimir's 7.43 μm without naming the coefficient. Since
-  614 the geometry's own coefficient gives 8.24 to 13.50 μm inside the window.
+- **For you (applied at 622).** The statement quoted the tie at Casimir's 7.43 μm without naming the coefficient; it
+  now names it, the dark dimension's Casimir coefficient λ_C = 0.0843. Since 614 the geometry's own coefficient gives
+  8.24 to 13.50 μm inside the window. *[Corrected at 622: this entry's lemma called λ_C "parallel-plate". It is the
+  Casimir value of the dark dimension's circle (Montero, Vafa and Valenzuela; `ell_de.py` D1–D3).]*
 - **The sources (verified, 621; `verify-619/VERIFY-SOURCES.md`, section 621).** Each was re-read at its source:
   - Lee's 38.6 μm and Kapner's 56 μm and 85 μm, from their abstracts;
   - Adelberger's β₃ ≤ 1.3e-4 at 68 % (Table I) and Maartens–Koyama eq. (41), which together set the top;

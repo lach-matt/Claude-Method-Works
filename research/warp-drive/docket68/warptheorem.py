@@ -28,8 +28,10 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  known only to its band: 0.017 to 14 nm across alpha_s's 1 sigma, 0.035 to 8.8 nm across m_t's
                  (restated at 620, M-FLOOR-EDITION; it read 0.611 nm at 539's inputs of three epochs).  At the
                  example README: 4.06417e-22 m and 3.53036e10 J at ell_H (r_h/ell = 6.1e-13); 9.07553e-21 m and
-                 1.58096e9 J at the dark-energy tie's 7.43 um; 1.12008e-20 m and 1.28098e9 J at the window's top
-                 (r_h/ell = 8.0e-16) (ell_si L2; corrected at 542, M-ELL-SI: it gave the window's top alone, unnamed).
+                 1.58096e9 J at the dark-energy tie, 7.43 um at the dark dimension's Casimir coefficient lam_C =
+                 (3 zeta(5)/(2 pi)^6)^(1/4) = 0.0843 (ell_de D3; named at 622, M-NAME-CASIMIR); 1.12008e-20 m and
+                 1.28098e9 J at the window's top (r_h/ell = 8.0e-16) (ell_si L2; corrected at 542, M-ELL-SI: it gave
+                 the window's top alone, unnamed).
                  At the large end E = 459,404,002.42 J x sqrt(N), r0 = 2m, free of ell.  At the small end the static
                  corridor is unique order by order in r_h/ell, Tangherlini's static perturbations in the mirror class
                  having no zero mode (G0s); through the middle, its radius on the plane from 0.2 to 20 ell, it is one

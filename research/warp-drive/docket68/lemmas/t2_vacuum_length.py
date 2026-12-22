@@ -22,7 +22,7 @@ through the paper's own check; deduced where marked; not verified by a separate 
      88.1 um, 6.3 times the window's top, 13.964 um (lam_top = 0.1585), the bound the one-plane correction's power law
      sets (b6p_scale S4, Adelberger et al.; verified at 621: Table I's k = 3, 1.3e-4 at 68 %, and MK eq. (41)).
      The record's coefficients all sit an order of magnitude lower:
-       - Casimir's parallel-plate lam_C = 0.0843, 7.43 um (ell_de D3, the statement's dark-energy tie);
+       - Casimir's lam_C = 0.0843, the dark dimension's Casimir value, 7.43 um (ell_de D3, the statement's tie);
        - the measure term (ell_cocycle C4): the even-and-odd pair 0.0936, 8.24 um; a Majorana fermion 0.1288, 11.35
          um; two 0.1532, 13.50 um; inside the window;
        - an odd scalar alone 0.1687, 14.86 um, above the top: the one candidate the window excludes.
@@ -35,9 +35,11 @@ through the paper's own check; deduced where marked; not verified by a separate 
   J5 (deduced) What it decides.  No row moves.  The paper's 88.1 um is the record's L_DE, the tie's scale at
      coefficient 1.  Both exclude coefficient 1, the paper by a Yukawa limit and the record by the power-law window,
      and the two exclusions agree.  The record's coefficients are calculable since 614, and each lies inside the window
-     except the odd scalar's.  One note for M, not applied: the statement quotes the dark-energy tie at Casimir's 7.43
-     um, the parallel-plate coefficient (ell_de D3); since 614 the geometry's own coefficient gives 8.24 to 13.50 um
-     inside the window, and the statement does not yet say which coefficient its 7.43 um uses.
+     except the odd scalar's.  One note for M, applied at 622 (M-NAME-CASIMIR): the statement quoted the dark-energy
+     tie at 7.43 um without its coefficient, and now names it, the dark dimension's Casimir coefficient (ell_de D3);
+     since 614 the geometry's own coefficient gives 8.24 to 13.50 um inside the window.  [Corrected at 622: this
+     lemma called lam_C "parallel-plate"; it is the Casimir value of Montero, Vafa and Valenzuela's circle, ell_de
+     D1-D2.]
   J6 (verified, 621) What T2 rests on, each re-read at its source (verify-619/VERIFY-SOURCES.md, section 621): every
      candidate length lies below Lee's 38.6 um, so strength 1 is allowed at all of them; the window's top is
      sqrt(1.5 beta_3) mm at Adelberger's 68 % beta_3 = 1.3e-4; and L_DE is Planck 2018's.  The comparison mixes two
