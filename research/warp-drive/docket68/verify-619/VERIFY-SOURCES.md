@@ -184,3 +184,29 @@ The table agrees with the PRL wherever both print: χ² = 274.99 with ν = 285, 
 at λ = 7.1 μm. T3's other sources: the PRL's supplement is paywalled here (HTTP 401), and the review of Murata,
 Fujiie and Suzuki (arXiv:2605.18212v2) gives power-law limits only as "illustrative reconstructions" from point-mass
 approximations, which its authors distinguish from confidence limits. Neither is used for a bound.
+
+## 623: the published power-law bounds
+
+Item 623 asked the board to look for the 2007 data where others cite them. The 2007 combined data are printed
+nowhere found: the PRL (arXiv:hep-ph/0611184) defers to Kapner's thesis (University of Washington 2005), which
+covers Experiment I only and is a scan with no text layer. The search did find two power-law fits published since
+2007, through a 2023 review (Klimchitskaya and Mostepanenko, arXiv:2312.01422, Table 13.1) and the citations of the
+HUST paper. All three use Adelberger's convention, V = -G m m'/r β_k (1 mm/r)^(k-1), and all are 68 %.
+
+| source | data | k = 3, 68 % | the window's top | read at |
+|---|---|---|---|---|
+| Adelberger et al., PRL 98, 131104 (2007), Table I | Kapner et al. 2007 | 1.3 × 10⁻⁴ | 13.964 μm | arXiv (621) |
+| Tan et al., PRL 124, 051301 (2020), Table I | HUST 2020 | 7.5 × 10⁻⁵ | 10.607 μm | the paper, ResearchGate |
+| Lee et al., CQG 38, 085020 (2021), Table 1 | Eöt-Wash 2020 | 2.5 × 10⁻⁴ | 19.365 μm | accepted manuscript, CHORUS |
+
+- HUST's table caption: "Constraints on the power-law potentials with 68% confidence from this work and from
+  previous result of Ref. [8]". Its "previous" column is Adelberger's Table I to the digit, and its eq. (4) has the
+  same form. Its abstract (Semantic Scholar, PubMed 32083933): "the constraints on the power-law potentials are
+  improved by about a factor of 2 for k=4 and 5".
+- The 2021 caption: "68% confidence limits from laboratory constraints of power law potentials from this work and
+  [25]", with [25] being Tan et al. Its text: "These limits confirm constraints placed by Tan et. al".
+- The review's Table 13.1, with r₀ = 1 fm, reprints the first two as 1.3 × 10²⁰ and 7.5 × 10¹⁹.
+
+**Two corrections to 622.** T3 said no power-law fit of the 2020 data was published; the 2021 paper is one, and
+622's search missed it. T3 also called 2007's bound the tightest published; HUST's is tighter. T3's floor holds
+against the 2021 fit (2.5 × 10⁻⁴ ≥ 1.58 × 10⁻⁴).

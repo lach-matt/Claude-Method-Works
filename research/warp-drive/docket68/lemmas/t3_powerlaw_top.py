@@ -19,7 +19,8 @@ verified by a separate session); 2026-12-22.
      alpha* +- sigma_alpha at 66 ranges from 5 um to 8.9 mm, each with the five parameters profiled, and
      |alpha_95| from the normal distribution N(alpha*, sigma_alpha).  The table is consistent with the PRL: its
      |alpha_95| crosses 1 at 38.63 um (the PRL's 38.6), and it reproduces the constants26 paper's reading of the
-     PRL's figure, 0.099 at 88.1 um and 2.40 at 30.9 um, the two figures 621 could not re-read.
+     PRL's figure, 0.099 at 88.1 um and 2.40 at 30.9 um, the two figures 621 could not re-read.  [Corrected at
+     623: a power-law fit of the 2020 data was published, by Lee et al. in 2021 (K6); the search at 622 missed it.]
   K3 (computed) The floor.  For a fit linear in its strength with the same profiled parameters, sigma_alpha(lam) =
      1/|P s_lam|, and the power law's signal is int lam^-3 s_lam dlam; by the triangle inequality
      |P S| <= int lam^-3/sigma_alpha dlam = 6.33e3 mm^-2 over Table 11.4 (the ranges outside it add under 0.1 %).
@@ -32,13 +33,30 @@ verified by a separate session); 2026-12-22.
      bound, the tightest published.  Combined with 2007's (if that bound is its 1 sigma about zero), the 68 % top
      could fall no lower than 12.3 um.  So, at 68 % and on that reading: Casimir's 7.43 um, the pair's 8.24 um and
      the Majorana fermion's 11.35 um lie inside the window however the two data sets combine; "two", 13.50 um, and
-     the odd scalar alone, 14.86 um, are the two a combined fit could move.
+     the odd scalar alone, 14.86 um, are the two a combined fit could move.  [Corrected at 623: "the tightest
+     published" is false.  Tan et al. 2020 (HUST) print 7.5e-5 at 68 % (K6), so the top's figure and the
+     candidates' standing in this paragraph are superseded by K6; the first sentence stands, confirmed by K6.]
   K5 (deduced) What is left.  A 95 % top needs a power-law fit of the data themselves: no published one exists
      since 2007 (K2), and Table I prints 68 % only.  The 2020 torques are printed (the dissertation's Appendix A,
      95 runs); a refit needs the Fourier-Bessel model of the two test masses as well.  Alone it could only confirm
      that the 2020 data are the weaker set for this term (K3); what it would add is the 2020 beta_3* and its sigma,
      which a combination with 2007 needs, and 2007's own fit is printed only as Table I's bound.  No row moves;
-     nothing enters the cypher program, whose window's top is unchanged.
+     nothing enters the cypher program, whose window's top is unchanged.  [Corrected at 623: three power-law fits
+     are published since 2007, all at 68 % (K6); a 95 % top is still printed by none.]
+  K6 (READ, verified at 623) The published k = 3 bounds, each at its source, each at 68 % and in the convention of
+     Adelberger's eq. (18), V = -G m m'/r beta_k (1 mm/r)^(k-1):
+       - Adelberger et al. 2007, Table I (the Kapner et al. 2007 data): 1.3e-4 -> a top of 13.964 um;
+       - Tan et al. 2020 (HUST), PRL 124, 051301, Table I ("Constraints on the power-law potentials with 68%
+         confidence"; eq. (4) the same form), read in the paper's own text through ResearchGate: 7.5e-5 -> 10.607 um;
+       - Lee et al. 2021, CQG 38, 085020 (the Eot-Wash 2020 data), Table 1, eq. (3) the same form, read in the
+         accepted manuscript (public through CHORUS): 2.5e-4 -> 19.365 um.
+     The 2023 review of Klimchitskaya and Mostepanenko (arXiv:2312.01422, Table 13.1, r0 = 1 fm) led to the first
+     two and reprints them (1.3e20 and 7.5e19).  The 2021 fit agrees with K3: 2.5e-4 is above the floor of 1.58e-4.
+     So the tightest published top is HUST's, 10.607 um at 68 %, since February 2020, not 13.964 um.  Under it
+     Casimir's 7.43 um and the pair's 8.24 um lie inside, and the Majorana fermion's 11.35 um (1.07 of the top),
+     "two"'s 13.50 um and the odd scalar's 14.86 um lie above.  Combined by inverse variance, if each bound is its
+     1 sigma about zero (an assumption, since none prints its central value), the three give 9.71 um.  No figure
+     here enters the statement or the cypher program without M's decision: the window's top is the statement's.
 
 Imports ell_cocycle.py (and through it ell_de.py and p2_gravity.py) by path.
 python3 t3_powerlaw_top.py [--selftest | --mutants]
@@ -60,6 +78,9 @@ WORDS = ((551, "Let us assign all 4 to task when the project here is resumed"),
 ELL_TOP = 13.964e-6            # the window's top (b6p_scale S4)
 BETA3_68 = 1.3e-4              # Adelberger et al. 2007, Table I, k = 3, 68 %: verified 621
 LEE_ABS_UM = 38.6              # Lee et al. 2020, abstract: verified 621
+PUBLISHED = {"adelberger2007": 1.3e-4,   # PRL 98, 131104, Table I, k = 3, 68 %: verified 621
+             "tan2020": 7.5e-5,          # PRL 124, 051301, Table I, k = 3, 68 %: verified 623
+             "lee2021": 2.5e-4}          # CQG 38, 085020, Table 1, n = 3, 68 %: verified 623
 # READ: Lee, dissertation (UW 2020), Table 11.4: lambda [mm], alpha*, sigma_alpha, |alpha_95|
 TABLE_11_4 = """0.0050 4.09e6 2.58e6 8.45e6|0.0056 8.6e5 5.29e5 1.75e6|0.0063 1.93e5 1.17e5 3.9e5
 0.0071 4.76e4 2.86e4 9.58e4
@@ -168,7 +189,13 @@ def compute():
     s07 = BETA3_68
     sc = 1 / math.sqrt(s07 ** -2 + s20 ** -2)
     ell = lambda b: math.sqrt(1.5 * b) * 1e-3
-    return dict(n=len(rs), I=I, half=part / I, s20=s20, top68=ell(s20), top95=ell(1.96 * s20), comb=ell(sc),
+    pub = dict(PUBLISHED)
+    if MUT.get("hust_k2"):
+        pub["tan2020"] = 3.7e-4
+    tops = {k: ell(v) for k, v in pub.items()}
+    allc = sum(v ** -2 for v in pub.values()) ** -0.5
+    return dict(tops=tops, tightest=min(tops, key=tops.get), comb3=ell(allc), lee21=pub["lee2021"],
+                n=len(rs), I=I, half=part / I, s20=s20, top68=ell(s20), top95=ell(1.96 * s20), comb=ell(sc),
                 cross=lo * 1e3, at881=a95(rs, 0.0881), at309=a95(rs, 0.03093), dec=decomposition(0.05),
                 top07=ell(BETA3_68), cands=candidates())
 
@@ -187,6 +214,8 @@ def report(o):
         st = ("inside under any combination" if v < o["comb"] else
               "inside the top, movable by a combined fit" if v <= ELL_TOP else "above the top, 68 %")
         print("   %-8s %7.3f um  %s" % (k, v * 1e6, st))
+    print("K6 the published 68 %% tops: %s; the three combined, if each is 1 sigma about zero, %.2f um"
+          % (", ".join("%s %.3f um" % (k, v * 1e6) for k, v in o["tops"].items()), o["comb3"] * 1e6))
 
 
 def checks(o):
@@ -204,7 +233,13 @@ def checks(o):
     add("K4 a 2020 top >= 15.4 um (1 sigma) and 21.5 um (1.96 sigma), looser than 13.964; combined >= 12.3 um",
         ["%.1f" % (o[k] * 1e6) for k in ("top68", "top95", "comb")] == ["15.4", "21.5", "12.3"]
         and o["top68"] > ELL_TOP)
-    add("K4 Casimir, the pair and the Majorana fermion inside under any combination; two and the odd scalar movable",
+    t = o["tops"]
+    add("K6 the published tops 13.964, 10.607 and 19.365 um; HUST's the tightest; the 2021 fit above K3's floor",
+        ["%.3f" % (t[k] * 1e6) for k in ("adelberger2007", "tan2020", "lee2021")] == ["13.964", "10.607", "19.365"]
+        and o["tightest"] == "tan2020" and o["lee21"] >= o["s20"] and "%.2f" % (o["comb3"] * 1e6) == "9.71")
+    add("K6 under HUST's top: Casimir and the pair inside; the Majorana fermion, two and the odd scalar above",
+        [c[k] <= t["tan2020"] for k in ("casimir", "delta", "M", "2M", "D")] == [True, True, False, False, False])
+    add("K4 (2007 and Eot-Wash 2020 only) Casimir, the pair, the Majorana fermion inside; two, the odd scalar movable",
         [c[k] < o["comb"] for k in ("casimir", "delta", "M", "2M", "D")] == [True, True, True, False, False]
         and c["2M"] <= ELL_TOP < c["D"])
     return res
@@ -212,7 +247,8 @@ def checks(o):
 
 MUTANTS = {"weight_lam2": "the power law decomposed with weight lam^-2, the k = 2 weight (K1, K3)",
            "a95_for_sigma": "the 95 % limit read as the 1 sigma (K3)",
-           "cut_at_200um": "Table 11.4 cut at 200 um (K2, K3)"}
+           "cut_at_200um": "Table 11.4 cut at 200 um (K2, K3)",
+           "hust_k2": "HUST's k = 2 bound read for k = 3 (K6)"}
 
 
 def selftest():

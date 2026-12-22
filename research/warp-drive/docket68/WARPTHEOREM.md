@@ -980,6 +980,15 @@ Adelberger et al.'s 68 % bound. They cannot. No row moves.
   scalar (14.86 μm) could move.
 - **What is left.** A 95 % top needs a power-law fit of the data themselves. The 2020 torques are printed (95 runs);
   a refit needs the Fourier-Bessel model of both test masses as well. The cypher program's window is unchanged.
+- **Corrected at 623 (K6; `verify-619/VERIFY-SOURCES.md`, section 623).** Looking for the 2007 data, at your
+  direction, found two fits this entry missed. Both are verified at source, both at 68 %, and both use the same
+  convention:
+  - Lee et al. 2021 fitted the 2020 Eöt-Wash data: β₃ ≤ 2.5e-4, a top of 19.4 μm. That is above the floor, as the
+    entry said.
+  - Tan et al. 2020 (HUST): β₃ ≤ 7.5e-5, a top of **10.607 μm**.
+  So the tightest published top is HUST's, not 13.964 μm. Under it Casimir's 7.43 μm and the pair's 8.24 μm lie
+  inside, and the Majorana fermion (11.35 μm), "two" (13.50 μm) and the odd scalar (14.86 μm) lie above. The 2007
+  data themselves are printed nowhere found. The statement's top is unchanged until you decide.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
