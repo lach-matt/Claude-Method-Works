@@ -1575,10 +1575,18 @@ that link: a click opens the dialog as before, a click with a modifier key opens
 crawler follows it from the header. The selftest now requires the link inside the header.
 (2) *No figure was marked as one*: none of the 61 images on the papers' pages sat in a `<figure>`,
 and 51 had an empty `alt`. The renderer now sets each image with the caption the paper prints under
-it (the paragraph that opens "Figure N" or "Fig. N", or the rest of the image's own paragraph) as a
-`<figure>` and its `<figcaption>`, and an image the paper gives no `alt` takes its caption as `alt`,
-cut at 160 characters as a description is (`_figures`); a list of figures, an item each, fills each
-item's `alt` from its item. The closure-beyond paper writes its four captions as the images' `alt`
+it (the paragraph that opens "Figure N." or "Fig. N:", a label followed by a full stop or a colon,
+or the rest of the image's own paragraph) as a `<figure>` and its `<figcaption>`, and an image the
+paper gives no `alt` takes the first sentence of its caption as `alt`, whole and without the label
+the caption under it prints (`_figures`, `_alt_text`); a list of figures, an item each, fills each
+item's `alt` from its item. Two points of that rule came from Graphify's review of the pull request
+the same day, and both were measured before they were repaired: the `alt` had first been the caption
+cut at 160 characters, as a description is, and 46 of the 57 stopped mid-sentence ("Left: as…"),
+where a caption's first sentence is never cut (median 110 characters, longest 293); and a caption
+had first been any paragraph opening "Figure N", so a paragraph of the text opening "Figure 4 shows"
+under an image would have been taken for its caption. None of the 57 was such a paragraph (each
+caption's label is followed by ". "), so the label rule moves nothing on the site today; the
+selftest now holds both, with a paragraph of that kind left as text. The closure-beyond paper writes its four captions as the images' `alt`
 text, as pandoc reads a caption (`![**Figure 1.** …](…)` alone in its paragraph): its PDF prints
 them, and the site had shown them to no reader, so they are now each figure's caption too. Nothing
 else in the text changes: only the elements that carry it. 57 of the 61 images are now figures with
