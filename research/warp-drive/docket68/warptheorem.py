@@ -203,6 +203,11 @@ rows named as open in the field, and the formed hole's settling for lambda <= la
 < delta <= 2^(-(32d+9)) < 4.5e-13, against the record's lam/sqrt(mu0) of 0.1 and 0.20-0.76.  Both rows stay
 COMPUTED-THEORIZED, their theorized step narrowed to the threshold's reach (lemmas/SETTLE-EDITION.md).  The counts
 unchanged.]
+[Item 627: T5's clause carried into the register (M: 'Yes, the register needs to carry the T5 clause').  H3, beside
+H1: the gravity-first basis -- c = (G hbar/l_P^2)^(1/3) on the plane and (G5 hbar/l5^3)^(1/3) in the bulk, one value
+through G5 = g G ell; a bit takes 4 ln2 cells of the resolution unit at either end, l_P^2 and l5^3; the basis moves no
+figure and prefers no triple (t5_gravity_first.py K0-K8).  An identity, not a named reading; no row rests on it.
+95 rows: 66 PROVED, 16 PROVED on QB, 6 DEFINITION, 7 COMPUTED-THEORIZED.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -2253,6 +2258,34 @@ CURRENT_BASIS["SETTLEa"] = ("settle_asym A0-A3: the end state's parameters by sy
                             "(READ) at the large end; at the small end the five-dimensional theorem proved by the "
                             "reader's edition (thm:settling (ii), 604) within delta < 2^(-41) -- theorized, the "
                             "threshold's reach; SETTLE-PROOF.md section 6, SETTLE-EDITION.md")
+# [Item 627] M: "Yes, the register needs to carry the T5 clause" (M-T5-CLAUSE), on 626's T5 (items 551, 552).  One
+# row, H3, beside H1: an identity, not a named reading (441); no row rests on it and it moves no row's status.
+ROW_627 = ('H', "H3 the gravity-first basis: c = (G hbar/l_P^2)^(1/3) on the plane and (G5 hbar/l5^3)^(1/3) in the "
+                "bulk, one value; a bit takes 4 ln2 cells of the resolution unit at either end, l_P^2 on the plane "
+                "and l5^3 in the bulk; the basis moves no figure and prefers no triple (t5_gravity_first)",
+           "PROVED",
+           "item 627 (M: 'Yes, the register needs to carry the T5 clause'), on 626's T5 (551: light speed 'a "
+           "product of gravity and planck length', the Planck length 'the smallest resolution unit of a given "
+           "universe'; 552).  lemmas/t5_gravity_first.py K0-K8: the constants paper's Theorem 2 (a) and (g), "
+           "Corollary 2 and Proposition 4 (paper/constants26, READ) (K1); four dimensions, c = (G hbar/l_P^2)^(1/3), "
+           "one relation (3, -1, -1, 2), each of the four solvable, basis change det -3/2 (K2, exact); five "
+           "dimensions, c = (G5 hbar/l5^3)^(1/3), one relation (3, -1, -1, 3), no triple preferred, det -1 (K3, "
+           "exact); with G5 = g G ell, l5^3 = g l_P^2 ell and G5 hbar/l5^3 = G hbar/l_P^2, one c at every ell and "
+           "G5 reading (K4, exact); a bit 4 ln2 l_P^2 on the plane (exactE's A_bit) and 4 ln2 l5^3 in the bulk "
+           "(area_law5 A1), c not entering, a Planck area 0.361 bit (K5, exact); CODATA 2022's l_P returns c to "
+           "2e-8, and l5 = 5.59e-27, 1.25e-25, 1.40455e-25 m at ell_H, the dark-energy tie and the top return it to "
+           "1e-14 (K6, computed); every universe the record indexes shares our hbar and c (225 A), so lies on one "
+           "constant-c line, position 2P keeping c in both forms (K7).  Not shown: that c is caused by G and l_P "
+           "(Proposition 4), or that a Planck area is a bit")
+_rows_627 = []
+for c, n, s_, t in LEMMAS_NOW:
+    _rows_627.append((c, n, s_, t))
+    if n.split()[0] == "H1":
+        _rows_627.append(ROW_627)
+LEMMAS_NOW = _rows_627
+CURRENT_BASIS["H3"] = ("t5_gravity_first K2-K7: c = (G hbar/l_P^2)^(1/3) and (G5 hbar/l5^3)^(1/3), one value "
+                       "through G5 = g G ell (exact); the bit's 4 ln2 l_P^2 and 4 ln2 l5^3 (exactE, area_law5 A1); "
+                       "the constants paper's Theorem 2 and Proposition 4 (READ) -- an identity, item 627")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [
@@ -2490,7 +2523,9 @@ def lemma_selftests():
               # item 548: the asymmetric settling, the row beside SETTLEs and SETTLE
               "settle_asym.py",
               # item 626: H-WGC-CEILING seated, a named reading on which no row rests (T4, item 625)
-              "t4_wgc.py"):
+              "t4_wgc.py",
+              # item 627: T5, the gravity-first basis, carried into the register as H3 (M-T5-CLAUSE)
+              "t5_gravity_first.py"):
         mod = _load(os.path.join(HERE, "lemmas", f), "wt_" + f[:-3])
         with contextlib.redirect_stdout(io.StringIO()):
             out[f] = mod.selftest()

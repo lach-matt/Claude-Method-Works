@@ -250,8 +250,10 @@ r_h/10 in a region of r_h/3. The scales separate (arithmetic).
     (READ). Interior marginally trapped surfaces belong to a slicing.
   - So no inner marginally trapped surface forms, and no inner trapping horizon. The face forms with one horizon at
     the physical wavelength too, on every slice the scheme computes with its core boundary outflow.
-  - Mitigation for the small end's inflow boundary, measured (M10): at lam_P a seed of mu0 >= 808.5 l5^2 keeps the
-    core boundary outflow through the shell (808.5 on two grids, 1000). Every seed up to 750 l5^2 turns it inflow
+  - Mitigation for the small end's inflow boundary, measured (M10): at lam_P a seed of mu0 >= 801.7 l5^2 keeps the
+    core boundary outflow through the shell (801.7, r0 = 20 ell's own seed at the window's top, on two grids, 626;
+    808.5 at the old top; 1000). *[Restated at 627: it read "mu0 >= 808.5" and "(808.5 on two grids, 1000)", the old
+    top's anchor, after 626's rerun at 801.7.]* Every seed up to 750 l5^2 turns it inflow
     before the shell ends (300 at v = 1.82, 500 at 2.50, 650 at 2.18, 750 at 2.13; not monotone). That is some 8 to
     13 times the small end's least seeds, which seed_derive D2 allows, since escape falls as the seed grows.
 - **Linear settling with every metric component and the harmonic gauge's objects** (544; N1STAR-PROOF.md Propositions
@@ -369,8 +371,9 @@ trapped surface on the record's slices at the physical wavelength either (mots54
 - (since 544; its reason refined at 545) the passage at the physical wavelength through the seed's interior to x = 1.
   N1* covers lam <= lam0, with lam0 not controlled. The record's scheme stops at the small end when its core boundary
   turns inflow (copper from v = 1.5625, the example README from 1.5125; at 10 l5 from 1.516 and 1.680). At the large
-  end it runs on unconverged past v = 1.83. No inner marginally trapped surface forms before either (mots545). A seed
-  of mu0 >= 808.5 l5^2 at lam_P keeps the boundary outflow through the shell. The delivery itself is computed outside
+  end it runs on unconverged past v = 1.84. No inner marginally trapped surface forms before either (mots545). A seed
+  of mu0 >= 801.7 l5^2 at lam_P keeps the boundary outflow through the shell (626; 808.5 and v = 1.83 at the old top,
+  restated at 627). The delivery itself is computed outside
   the horizon (D1-D7) and does not use it;
 - the floor's constant (D5, the hoop criterion);
 - linear adiabatic scattering in the seed phase, validated by the second order (D4, D7);

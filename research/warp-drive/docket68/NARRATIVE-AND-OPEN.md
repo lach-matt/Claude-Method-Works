@@ -1,0 +1,155 @@
+# What the Warp Theorem says about warp travel, and what is still open (item 627)
+
+M, 627: "Then please update the warp map, and assess what is open amongst the warp work. We need to examine the
+narrative context of what the warp theorem is saying about warp travel and assess what still requires explanation and
+supporting mathematics."
+
+This is the board's reading of the record as it stands at item 627: the statement and its 95 rows (`warptheorem.py`,
+`WARPTHEOREM.md`), the rulings, the proofs of the computed · theorized rows, and the lemmas since 548. Every figure
+in section 1 is the register's own or `lemmas/trip_timeline.py`'s (P0-P6, selftest 6/6, mutants 3/3), which turns
+the register's clocks into seconds. Nothing here moves a row. Sections 2 and 3 are findings, put to M.
+
+## 1. The trip, as the theorem tells it
+
+**What "warp" means here.** No ship moves, and nothing with mass crosses. The object's complete description, its
+README of N bits, crosses a five-dimensional passage from our universe (position 1) to position 2. Position 2 rebuilds
+the object exactly from its own matter. Relativity holds throughout (B8, I2): nothing travels faster than light, and
+null energy is kept, net, along every light ray (Z). The negative energy the passage needs is confined to its quantum
+region. So the theorem asks for no exotic matter and no superluminal motion. What it asks for instead is a black
+hole of exactly the README's size.
+
+**The two travellers the record carries.** The example README is the board's core README, 2.742570311524972e15 bits.
+It is an illustrative identity core: synapse density × bits per synapse × a 5e5 mm³ grey volume (H-CORE-README). The
+full atomic snapshot of a 70 kg body is 1.088e29 bits (item 108). Both sit at the family's small end, where the hole is
+five-dimensional Tangherlini with our plane through its equator.
+
+| | example README | 70 kg body |
+|---|---|---|
+| N (bits) | 2.74e15 | 1.088e29 |
+| the hole's radius r_h, ℓ_H to the top | 4.06e-22 to 1.02e-20 m | 1.39e-17 to 3.49e-16 m |
+| its energy E | 3.53e10 to 1.40e9 J | 4.11e19 to 1.63e18 J (6.5 to 0.26 × the body's m c²) |
+| the write, in the hole's clocks r_h/c | 8.63e14 | 3.42e28 |
+| the write, in seconds | 1.17e-15 to 2.94e-14 s | 1,582 s (26 min) to 39,786 s (11.05 h) |
+| the crossing, 2 r_h/c | 2.7e-30 to 6.8e-29 s | 9.2e-26 to 2.3e-24 s |
+| our face's life after the write | about one write again (1/(1 + b), b = 0.0062) | the same |
+
+ℓ_H is the Higgs tie (0.667 nm), and the top is the window's top (10.607 μm). The dark-energy tie (7.43 μm) sits
+near the top. ℓ is not yet fixed (380): a trip's time moves by a factor of 25 across the window, and its energy by 25.
+
+**The stations, in order.**
+1. **The read** (Source, part A). The object becomes its README, one fixed exact encoding (ENCODE). The read takes
+   every atom, each label with error below ε/n (1.2e-25 for 1 cm³ of copper). The device is defined as quantum
+   mechanics admits it, not built: 23 orders beyond demonstrated technology (`source_spec` U7).
+2. **The emitter and the formation** (Source, parts B-D; Formation). The README's information is sent as energy alone.
+   A round shell of the bulk's own gravitational waves carries E(N) onto the README's own five-dimensional hole,
+   arriving all at once. It forms our face (ARRIVAL), and the formed hole settles to Tangherlini (SETTLE, SETTLEs,
+   SETTLEa).
+3. **The hold and the write** (Supply, Holding). The horizon holds N bits at 4 ln2 cells of the resolution unit per
+   bit: l_P² on the plane, l₅³ in the bulk (H1, H3). The README streams in over the balance write, the plane's own
+   radiation holding the face at its size. The face survives every perturbation (O2, O3).
+4. **The crossing** (Crossing). At the write's end the README is released whole through the interior's unitary map:
+   our black-hole face, the quantum bounce (QB), position 2's white-hole face of our hole's mass. The crossing takes
+   2 r_h/c, and position 2's face is open at most that long and holds (FACE2s, FACE2). It is one way in every aspect.
+5. **The information route** (Information). Only information crosses: N bits of entanglement carrying the N-bit
+   README (I1, I2). Our universe's evolution stays unitary over the hole's life (I3s, I3; theorized).
+6. **The arrival and the build** (Arrival). Position 2 inverts the map exactly (R1) and builds an exact copy from its
+   own bulk (R2). It uses the energy its own face releases as it closes (E2, E3, R5), and the copy takes its room by
+   displacement (R6). It then obeys position 2's laws (RECON).
+7. **Afterwards.** Our face closes by Hawking emission over the hole's life, and E returns to our universe as
+   radiation (336, CLOSE). For the example that is 1.4e9 to 3.5e10 J in about 3e-14 to 1e-15 s. For the body it is
+   1.6e18 to 4.1e19 J over 11 hours to 26 minutes.
+8. **Where position 2 is** (Address). Position 2's address is its point on the lattice of the 26 constants (429-435).
+   Rows are carried within one universe, where the constants are ours (the "u" rows, 202), and between universes (the
+   "x" rows). Distance is irrelevant (101 (7)), and position 2 is realized where position 1 is while the corridor
+   exists (126, 127).
+
+## 2. What is open
+
+**In the register: nothing OPEN.** All 95 rows pass: 66 PROVED, 16 PROVED on QB, 6 DEFINITION and 7
+COMPUTED-THEORIZED, and T2 is entailed with none open. What the theorem still rests on is named in each
+computed · theorized row's complete proof.
+
+| What is theorized | Rows | What would close it |
+|---|---|---|
+| **QB**: quantum mechanics at Planckian curvature, at least 2.79 orders above anything tested wherever the vacuum is metastable; the minisuperspace off symmetry (BKL); the clock and the unitary extension; the place's naturalness (`BOUNCE-PROOF.md` section 4) | QB, and the 16 rows PROVED on QB: H2, O1a, O1bs, O1cs, O1b, O1c, Z3bs, Z3b, Z3q, B3s, B3, B4ds, B4d, M1, FACE2s, FACE2 | a tested quantum theory of gravity at that curvature; nothing the board can compute |
+| **SOURCEs, SOURCE**: the passage at the physical wavelength through the seed's interior (the record's scheme stops at the small end when its core boundary turns inflow, and runs on unconverged past v = 1.84 at the large); the floor's constant (the hoop criterion); linear adiabatic scattering in the seed phase; the second order taken monochromatic; copper rates not READ; Theorem M's last repairs not yet read (`SOURCE-PROOF.md` section 7) | SOURCEs, SOURCE (no row rests on them) | a converged evolution through the seed's interior at λ_P; reading Theorem M's repairs |
+| **I3s, I3**: the island formula in our setting, contested for a massless graviton (Geng and Karch) | I3s, I3 | a Page-curve computation with a massless graviton, or a proof that the islands survive |
+| **SETTLEs, SETTLEa**: the stability threshold reaching the record's wavelengths. The reader's edition proves the settling for λ ≤ λ1 < 4.5e-13; the record works at 0.1 and at 0.20 to 0.76, more than 11 orders above | SETTLEs, SETTLEa (O3s rests on SETTLEs) | a quantitative λ1, or a proof at the record's λ |
+
+**The six definitions.** R0, R1, R2, R6, RECON and B6' are M's, shown realizable but not proved true (441 (2)).
+They are where the theorem says what a trip is, rather than proving that one happens.
+
+**The one free number.** Every condition on ℓ in the record is an inequality, and only σ, our plane's tension,
+is fixed by nothing yet (380). ℓ_H, the dark-energy tie, the measure term (614) and the 26's hierarchy (461) are
+candidates, and none is a derivation. Every SI figure in section 1 moves with ℓ.
+
+**Readings and questions carried, not settled.**
+- **H-WGC-CEILING** (626): position 2's G at most 2^141.580 times ours. It is a conjecture, a named reading on
+  which no row rests. Its contract in the cypher program keeps four conditions open: the conjecture itself, its
+  four-dimensional form, position 2's matter and the magnetic coefficient.
+- **The primordial field's vacuum energy as the dark energy** (608, M-VACUUM-DE). It is computed only conditionally
+  (614, 616). If the measure term of our bulk fields is all of the offset, it fits inside the window for three field
+  contents. The conditions are not proved: no classical offset, every bulk field counted (the graviton is not
+  computed), the delta row, and the thin directions. The cypher program's "true" for it is by extensivity, not
+  evidence (CW-124). So 618's question, whether this was answered, is answered "conditionally, not yet".
+- **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
+  (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
+  with a clock in each cell. No instrument or record section answers the first.
+- **The original at position 1** (89: "Leave it open"; H-RETIRE-A). Whether the original stays or is retired is
+  open, and by 136 (4) it is irrelevant to the process (a destroying read is admissible).
+
+**Computations that stopped short.**
+- `derived_go`: at r₀ = 20ℓ the run past the break does not converge (the mass aspect 1.47 and 1.18 at v = 4.5 on the
+  two grids, 626).
+- At 10 l₅ no approximant comes from the record's scheme at either seed (544).
+- The seed threshold of 545's mitigation is measured between 750 (inflow) and 801.7 (outflow) l₅², not located (626).
+
+**The record itself, found stale at 627 and repaired.**
+- The warp map (`chainmap.html`) had not been updated since item 548: 79 items, H3 and the window's top were
+  missing. It is brought current and re-laid at 627.
+- `WARPTHEOREM.md`'s register table had stood at item 491's 82 rows. It is regenerated at 95 rows.
+- `SOURCE-PROOF.md` and `SETTLE-PROOF.md` still gave 545's mitigation seed as 808.5 l₅² after 626's rerun at 801.7.
+  Both are restated.
+- `STALE-LEDGER.md` (M-RULE-ONCE, 459) had not been kept since about item 484. Staleness since then was recorded
+  inline, beside what it superseded. S33-S39 enter what this pass confirmed; the rest is not backfilled.
+- "The work left now (item 331)" in `WARPTHEOREM.md` reads as current, though every row it lists as OPEN has since
+  passed. It is kept as the record, and now carries a note saying so.
+
+## 3. What still needs explanation and supporting mathematics
+
+The register proves a passage. The travel story around it rests on these, roughly in order of how much of the story
+each carries. For each, what is missing is named, and so is what would supply it.
+
+1. **Where the traveller arrives, within our own universe.** This carries the most. A trip from Earth to Proxima
+   is within one universe. There the 26 constants are the same at both ends, so the lattice gives position 2 the same
+   address as position 1. The record puts position 2 where position 1 is while the corridor exists (126, 127).
+   Distance is irrelevant (101 (7)), and the address is exact to the user's input (119). Yet no row turns an input
+   destination into the place where the copy appears. *Missing:* a definition of the within-universe address (M's),
+   and then a row that computes where position 2's white hole stands from it. That means the corridor's geometry
+   between two points of one plane, which R4 gives as a trajectory difference, "not a distance".
+2. **Whose clock, and when the traveller arrives.** The record has the traveller keeping position 1's elapsed time
+   (170, M's thought: H-OBJECT-KEEPS-P1-TIME), position 1's clock absorbed into position 2's (H-CLOCK-ABSORBED), and
+   no travel through time alone (169). The board's reading H-NOW-IN-P2-FRAME was offered and not seated. No row says
+   when the copy exists at position 2 against the departure. *Missing:* the arrival event computed in both frames,
+   with the write's 26 minutes to 11 hours for a body, and the chronology check for a return.
+3. **The build.** R2, R6 and RECON are definitions. R5 names the mechanism, what position 2's closing energy
+   activates, and there is no computation of assembling a body's 6.7e27 atoms exactly. *Missing:* the build's
+   physics: its energy against the assembly ceiling (1.19e10 J for the body's atoms at 11.11 eV), its rate, and its
+   error budget against R1's "no tolerance".
+4. **The read, and the original.** The device is defined, not built (23 orders), and a destroying read is admissible
+   (136 (4)).
+   *Missing:* the read's effect on the object read, which the narrative needs whichever way 89 is decided.
+5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
+   For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
+   temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the
+   emitter's E5(N) comes from.
+6. **Is it travel?** What arrives is a copy built to the README (86: "if the original matter did not travel, a copy").
+   The identity core is one of five counts (H-WHICH-COUNT). *Missing:* nothing the math can supply. The narrative
+   should say plainly that the theorem proves a transmission and a reconstruction.
+7. **The way back.** The corridor is one way in every aspect (276). A return is a second trip from position 2.
+   *Missing:* nothing new, but the narrative should state it.
+8. **The quantum step.** The crossing rests on QB, untested physics. *Missing:* nothing computable. The narrative
+   should name it as the one place the trip leaves established physics.
+
+Items 1 to 3 need M's definitions before the board can compute. Items 4 and 5 can be computed now from the record's own
+rows (hold_small's emission, passage_est, source_spec). Items 6 to 8 need only words.

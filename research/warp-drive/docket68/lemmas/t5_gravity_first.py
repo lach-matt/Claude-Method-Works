@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""t5_gravity_first.py -- items 551, 552 and 626, task T5: the gravity-first basis carried into the register in four
-and five dimensions (c^3 = G hbar/l_P^2 and c^3 = G5 hbar/l5^3, l5 the bulk's resolution unit, beside (H)'s 4 ln2
+"""t5_gravity_first.py -- items 551, 552, 626 and 627, task T5: the gravity-first basis carried into the register in
+four and five dimensions (c^3 = G hbar/l_P^2 and c^3 = G5 hbar/l5^3, l5 the bulk's resolution unit, beside (H)'s 4 ln2
 Planck areas a bit).  Worked in the conversation (computed, stdlib + sympy; READ where marked; deduced where marked;
 not verified by a separate session); 2026-12-22.
 
@@ -10,7 +10,8 @@ bulk radius, as everywhere in the record.
   K0 (read) M's words, verbatim in the rulings file: 551, the tier-1 arrangement "which identifies light speed as a
      product of gravity and planck length, which is defined here as sort of a quibit, the smallest resolution unit of
      a given universe" (M-PLANCK-QUBIT); 552, "Agreed and thank you" (T5 kept, with the two notes: the relation carries
-     hbar, and no triple is preferred); 626, "then T5".
+     hbar, and no triple is preferred); 626, "then T5"; 627, "Yes, the register needs to carry the T5 clause"
+     (M-T5-CLAUSE).
   K1 (READ, the record's own paper) research/warp-drive/paper/constants26/PAPER.md, section 3: Theorem 2 (a),
      c = (G hbar/ell^2)^(1/3); (g), the map from (c, hbar, G) to (G, ell, hbar) a bijection; Corollary 2, the natural
      units of the two bases coincide; Proposition 4, "exactly one relation, 3 ln c - ln G - ln hbar + 2 ln ell = 0",
@@ -42,11 +43,12 @@ bulk radius, as everywhere in the record.
      forms.  The one reading of 2P that would move c, l_P changed at our G and hbar (p2_planck Q1's c as carrier,
      excluded there because it breaks the shared SI and moves matter), gives c as l_P^(-2/3) on the plane and, the
      same thing at fixed ell, as l5^(-1) in the bulk.
-  K8 (deduced; for M) What carrying it into the register would be.  A clause beside (H): "In the gravity-first basis
-     the speed of light is c = (G hbar/l_P^2)^(1/3) on the plane and (G5 hbar/l5^3)^(1/3) in the bulk, one value; a bit
+  K8 (deduced; carried at 627, M-T5-CLAUSE) What carrying it into the register is.  A clause beside (H): "In the
+     gravity-first basis the speed of light is c = (G hbar/l_P^2)^(1/3) on the plane and (G5 hbar/l5^3)^(1/3) in the bulk, one value; a bit
      takes 4 ln2 cells of the resolution unit at either end, l_P^2 on the plane, l5^3 in the bulk.  The basis moves no
      figure (Corollary 2) and prefers no triple (Proposition 4)."  It is an identity, not a conjecture, so it is not a
-     named reading under 441; it moves no row's status.  Whether the register carries it is M's.
+     named reading under 441; it moves no row's status.  M carried it at 627: the register's row H3, PROVED on
+     K2-K7, beside H1 (warptheorem.py).
 
 What this does not show.
   - That c is caused by G and l_P.  Proposition 4: each of the four is fixed by the other three, and the relation does
@@ -76,7 +78,8 @@ MUT = {}
 WORDS = ((551, "which identifies light speed as a product of gravity and planck length, which is defined here as sort "
                "of a quibit, the smallest resolution unit of a given universe"),
          (552, "Agreed and thank you"),
-         (626, "Yes, seat it, rerun derived_go and mots545, then T5"))
+         (626, "Yes, seat it, rerun derived_go and mots545, then T5"),
+         (627, "Yes, the register needs to carry the T5 clause"))
 PAPER_LINES = ("**(a)** c = (Għ/ℓ²)^(1/3);",
                "**(g)** the map from (c, ħ, G) to (G, ℓ, ħ) is a bijection of triples of positive numbers.",
                "**Proposition 4 (no preferred triple).** The four quantities c, G, ħ and ℓ satisfy exactly one "
@@ -222,7 +225,7 @@ def compute():
 
 
 def report(o):
-    print("t5_gravity_first.py -- items 551, 552, 626: T5, the gravity-first basis in four and five dimensions\n")
+    print("t5_gravity_first.py -- items 551, 552, 626, 627: T5, the gravity-first basis in four and five dimensions\n")
     for D in (4, 5):
         r = o["r%d" % D]
         print("K%d D = %d: log relation coefficients (c, G_D, hbar, l_D) %s; each solvable %s; c form %s; basis det %s"
@@ -248,7 +251,7 @@ def report(o):
 def checks(o):
     res = []
     add = lambda n, ok: res.append((n, bool(ok)))
-    add("K0 551, 552 and 626 verbatim inside their own items", all(ok for _, ok in o["words"]))
+    add("K0 551, 552, 626 and 627 verbatim inside their own items", all(ok for _, ok in o["words"]))
     add("K1 the constants paper's Theorem 2 (a) and (g) and Proposition 4, as printed", all(o["paper"]))
     r4, r5 = o["r4"], o["r5"]
     add("K2 four dimensions: c = (G hbar/l_P^2)^(1/3); one relation (3, -1, -1, 2), each of the four solvable; basis "

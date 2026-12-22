@@ -114,8 +114,8 @@ instruments re-run here):
   wavelength no inner marginally trapped surface forms on the record's slices (mots545 M0-M12). On every slice where
   the core boundary is outflow the outer horizon is the only marginally trapped surface of any shape, so the formed
   hole has one horizon there too. What stops the scheme at the small end is that boundary turning inflow, so S3-S4's
-  run is still not repeated there; a seed of mu0 >= 808.5 l5^2 at lam_P keeps it outflow. At the large end the run
-  past v = 1.83 is not converged. The settling's statement is unchanged: theorized, named.
+  run is still not repeated there; a seed of mu0 >= 801.7 l5^2 at lam_P keeps it outflow (626; 808.5 at the old
+  top, restated at 627). At the large end the run past v = 1.84 (1.83 at the old top) is not converged. The settling's statement is unchanged: theorized, named.
 
 ## 5. The large end (SETTLE, PROVED)
 
