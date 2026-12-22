@@ -1419,7 +1419,8 @@ head carries
 - `citation_pdf_url`, for the fifteen that carry a PDF — not for the two that have none, and not
   for the index paper, whose PDF is withheld, which the page's footer says with what was masked;
 - a description (the paper's standfirst, else the first paragraph of its abstract, cut at a word
-  to 300 characters with the cut marked), Open Graph tags, a canonical link naming the page's own
+  to 160 characters with the cut marked, the mark counted; 300 until 2026-12-22, when Bing's report
+  counted a longer one as an error), Open Graph tags, a canonical link naming the page's own
   address, and one JSON-LD `ScholarlyArticle` block, which is data for an indexer and the only
   `script` element on the page.
 
@@ -1429,13 +1430,17 @@ it, and a body of the title block, the abstract and the contents, every entry li
 chapters, appendices and the references has a page of its own, `data/papers/vaidya/<id>/index.html`
 (61 pages): its text as the explorer shows it, a canonical link naming itself, a link up to the
 paper's page and links to the pages before and after it (`rel="up"`, `"prev"`, `"next"`, above and
-below the text), Open Graph tags and a description, and **no `citation_*` tag and no script at all**,
+below the text), a masthead naming the paper above them, Open Graph tags and a description, and
+**exactly one `<h1>`**: the text is set as the paper sets it, a Part's heading an `<h1>` and a
+chapter's an `<h2>`, so the twelve chapters that open a Part carry the Part's and the masthead is a
+paragraph set the same way, and on the other 49 pages, which carry none, the masthead is the `<h1>`
+— nothing in the text is changed for it. And **no `citation_*` tag and no script at all**,
 not even JSON-LD — the paper is one article, and a chapter's page is a page a reader lands on, not a
 second article for an index to list. Its footer names the paper it belongs to, the renderer and
 pandoc's version, and the source's and the file's md5. The largest is Appendix B's, 1,952,783 bytes;
-every plain file must be under 10 MB (asserted). `edition_page_faults` holds all of it, and the
-selftest's negative controls give it a chapter page carrying a citation tag, one carrying a script,
-and one missing.
+every plain file must be under 10 MB (asserted). `edition_page_faults` holds all of it, the one
+`<h1>` included, and the selftest's negative controls give it a chapter page carrying a citation
+tag, one carrying a script, and one missing.
 
 **Three more files make them reachable.** `data/papers/index.html` lists all eighteen with
 byline, description and plain links. `sitemap.xml`, at the site's root, names the explorer, the
@@ -1498,6 +1503,28 @@ as given. It is neither hand-written site nor generated data, no build writes or
 PDFs' own metadata (no author field, a title with line breaks) can change only at a next release,
 since a released PDF is never re-rendered; a DOI is a deposit the author decides on.
 
+**What Bing's report found, 2026-12-22.** With the site registered in Bing Webmaster Tools, its
+URL inspection ("Analyze SEO/GEO issues") reported five errors, one instance each. **Four were the
+sitemap's**: title, meta description, meta language and `<h1>` missing, on a URL served as
+`application/xml`, gzip-encoded to 902 bytes (`gzip -9` of `sitemap.xml` is 906), last modified at
+the 18 December deploy, and `sitemap.xml` is the only XML file the site serves. Those four are page
+checks run on a file that is not a page: a sitemap has no head, no language tag and no heading under
+the sitemaps.org protocol, and adding any would make it invalid. Nothing links the sitemap, it does
+not list itself, and Pages cannot send the `X-Robots-Tag` header that would keep it out of an index,
+so the four stand where Bing applies page checks to it, and the sitemap is left as the protocol has
+it. **The fifth was real**, a description longer than the 25 to 160 characters Bing accepts: the
+explorer's own (184) and every paper's (cut at 300) were longer, and 77 of the 81 pages were over.
+Both are now within it: the explorer's hand-written description is 157 characters, and a paper's
+or a chapter's is cut to 160. The same audit run over every page for what the report counts as an
+error found **49 chapter pages with no `<h1>`**, an error Bing had not yet reached; each now has
+one (above). The selftest holds every page, the explorer's among them, to one `<h1>` and a
+description of 25 to 160 characters. Three things the report counts as warnings or notices are
+measured and left, each because changing it changes what a page is: 70 titles over 70 characters
+(a page's title names the paper, and six of the eighteen paper titles are longer than that alone), 35 pages
+over 125 KB of HTML (a paper's or a chapter's text on one page; Appendix B's is 1.95 MB), and 51
+of the 61 figures with an empty `alt` (each captioned in the paragraph after it, which is the
+paper's own text; an `alt` would have to repeat the caption or be written for the site).
+
 **Three render defects were found and repaired while these pages were built**, each of which the
 dialog had shown too: a paragraph a paper wraps in `<div class='abstract'>` printed its tags as
 text (the three-body paper's abstract; now `<p class="abstract">`), `<sup>`/`<sub>`/`<b>`/`<i>`
@@ -1549,7 +1576,9 @@ build exits 0 without any of them:
   holds nearly all of its blobs and fetches the rest as it checks out. It has to be the whole tree:
   the instruments read `recovered/` and `extracted/` beside their own directory. A build from this
   checkout's own tree instead gives the same `particles.js` but for that one stamp, so the option
-  keeps a record, not a result.
+  keeps a record, not a result. The selftest takes the same two options and needs them: run against this
+  checkout's tree on 2026-12-22 it failed one check of 440, the page md5s the index records, at the
+  two papers read from the pinned tree (`indexes`, `languages`), and passed all 440 against it.
 - **pandoc 3.1.3 on the path**, for the reader's edition, whose renderer runs it. Without it a build
   stops on that paper. `--verify` renders the paper again from its source and compares it with the
   chapter files byte for byte only where the pandoc on the path is the version the record names;

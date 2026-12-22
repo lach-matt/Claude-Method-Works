@@ -667,12 +667,14 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the reader's edition as plain
   const c = await p.evaluate(async () => { const a = document.querySelector('article'), lk = (rel) => [...document.querySelectorAll(`a[rel="${rel}"]`)].map((x) => x.getAttribute('href'));
     return { url: location.href, canonical: [...document.querySelectorAll('link[rel=canonical]')].map((x) => x.href), cites: document.querySelectorAll('meta[name^="citation_"]').length,
       scripts: document.scripts.length, h2: (a.querySelector('h2') || {}).textContent, up: lk('up'), prev: lk('prev'), next: lk('next'),
+      h1: [...document.querySelectorAll('h1')].map((x) => x.textContent), desc: ((document.querySelector('meta[name="description"]') || {}).content || '').length,
       served: await Promise.all([...new Set([...lk('prev'), ...lk('next'), ...lk('up')])].map((h) => fetch(h, { method: 'HEAD' }).then((x) => x.status))),
       explorer: ([...document.querySelectorAll('.plain-head nav a')].find((x) => x.textContent === 'Open in the explorer') || {}).href,
       wide: [...a.querySelectorAll('pre, table')].filter((x) => x.getBoundingClientRect().right > document.documentElement.clientWidth + 1).length,
       hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth }; });
   ok('a chapter opens from the contents at an address of its own, which it names as canonical', c.url === here + 'chapter-12/index.html' && JSON.stringify(c.canonical) === JSON.stringify([c.url]) && /^12\. The spectral family/.test(c.h2 || ''), c);
   ok('it carries no bibliographic tag and no script at all: the paper is one article, and its page is the one an index reads', c.cites === 0 && c.scripts === 0, { cites: c.cites, scripts: c.scripts });
+  ok('it carries one <h1>, the masthead naming the paper, and a description of 25 to 160 characters: what Bing counts as errors on a page', c.h1.length === 1 && c.h1[0] === VD && c.desc >= 25 && c.desc <= 160, { h1: c.h1, desc: c.desc });
   ok('it links up to the paper\'s page, back to Chapter 11 and on to Chapter 13, each served', c.up.every((h) => h === '../index.html') && c.up.length >= 1 && c.prev.every((h) => h === '../chapter-11/index.html') && c.next.every((h) => h === '../chapter-13/index.html')
     && c.prev.length >= 1 && c.next.length >= 1 && c.served.every((x) => x === 200), c);
   ok('no horizontal scroll: a display block or table wider than the text scrolls in its own frame', !c.hscroll && c.wide === 0, { hscroll: c.hscroll, wide: c.wide });

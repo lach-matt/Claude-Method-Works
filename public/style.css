@@ -563,6 +563,8 @@ body.plain { font-size: 15px; }
 .plain-head nav { display: flex; gap: 6px 16px; flex-wrap: wrap; font-size: 13px; }
 .plain-main { max-width: 78ch; margin: 0 auto; padding: 22px 20px 56px; }
 .plain-main > h1 { font-family: var(--font-display); font-size: 26px; font-weight: 600; margin: 0 0 8px; }
+/* a chapter page's masthead, naming the paper: its one <h1> where the text holds none, else a paragraph set the same way */
+.plain-main > .ed-mast { font-family: var(--font-display); font-size: 15px; font-weight: 600; line-height: 1.35; color: var(--muted); margin: 0 0 4px; }
 .plain .paper { max-width: none; font-size: 16px; }
 .plain .paper img { cursor: default; }
 .plain-foot { margin-top: 32px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; overflow-wrap: anywhere; }
