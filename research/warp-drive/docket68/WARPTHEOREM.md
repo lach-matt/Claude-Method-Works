@@ -927,6 +927,10 @@ moves; no row's status does.
 - **Carried.** `ell_si` now reads m_H, m_t and m_W from the record's capture, so the floor cannot drift from the table
   again; its mutant `mixed_inputs` restores the old set and is caught. `settle_large` E3 (4.2e-18) and `g0_small` Z6
   (6.1e-13) follow. 618's restatement at mixed inputs is superseded.
+- **The cypher program (620).** The collaboration's vacuum-energy binding now carries the window as [6.671e-10,
+  1.3964e-05] m, with the edition, the band per input and a validator guard that each band brackets the floor. It was
+  merged as PR #51 (main 874ebe7, tree equal to the tested head), with CI green on the head and on main. No decision
+  moved.
 
 **Item 620, T2: the tie's length against the paper's 88.1 μm** (`lemmas/t2_vacuum_length.py` J0–J6, selftest 7/7,
 mutants 2/2; sources verified at 621). T2 compares the dark-energy tie with the hierarchy paper's vacuum length and
