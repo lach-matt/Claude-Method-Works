@@ -63,8 +63,9 @@ SOURCES = {
                        "locator": "eq. (40), Table II, Majorana c4 = 167/3840; ell from 2.02 to 13.96 um",
                        "generator": GEN + " (version 4); ell_cocycle C4, ratio 1.0e3 to 0.44", "coding": "exact"},
     "mnss2003_high": {"edition": "Moss, Naylor, Santiago-German, Sasaki, PRD 67, 125010 (2003)",
-                      "locator": "eq. (40), Table II, Majorana c4 = 167/3840; ell from 0.611 nm to 2.02 um",
-                      "generator": GEN + " (version 4); ell_cocycle C4, ratio 1.2e17 to 1.0e3", "coding": "exact"},
+                      "locator": "eq. (40), Table II, Majorana c4 = 167/3840; ell from 0.667 nm to 2.02 um",
+                      "generator": GEN + " (version 4; floor at PDG 2026, item 620); ell_cocycle C4, ratio 8.4e16 to "
+                                   "1.0e3", "coding": "exact"},
     "mvv2023": {"edition": "Montero, Vafa, Valenzuela, JHEP 02 (2023) 022",
                 "locator": "the dark dimension: rho_Lambda ~ lam^4/R^4, R about a micron",
                 "generator": GEN + "; a proposal, its coefficient fitted", "coding": "uncertain"},

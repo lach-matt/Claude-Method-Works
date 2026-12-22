@@ -14,9 +14,14 @@ M, 542, to "The SI figures in the statement use ell = 13.964 um without saying w
        figures;
      - (D) the dark-energy tie, ell_D = lam_C (hbar c/rho_L c^2)^(1/4) = 7.43 um: r_h 9.08e-21 m, E 1.58e9 J,
        r_h/ell 1.2e-15;
-     - (H) the Higgs tie, E5 = hbar c/l5 at the running quartic's zero, ell_H = 0.611 nm: r_h 3.95e-22 m, E 3.63e10 J,
-       r_h/ell 6.5e-13.
-     The example stays at the small end at every reading (r_h/ell <= 6.5e-13).
+     - (H) the Higgs tie, E5 = hbar c/l5 at the running quartic's zero, ell_H = 0.667 nm: r_h 4.06e-22 m, E 3.53e10 J,
+       r_h/ell 6.1e-13.  [Restated at 620, M-FLOOR-EDITION: one edition, PDG 2026 -- m_H 125.13, m_t 172.60 and m_W
+       80.362 GeV from the record's capture, alpha_s the world average 0.1180, every input verified at 619
+       (verify-619/VERIFY-SOURCES.md); E_I 3.533e10 GeV.  The floor is known only to its band, each input's 1 sigma
+       alone: alpha_s +- 0.0009 gives 0.017 to 14 nm, m_t +- 0.27 GeV 0.035 to 8.8 nm, m_H +- 0.11 GeV 0.35 to 1.2 nm,
+       m_W +- 0.008 GeV 0.665 to 0.669 nm.  It read 0.611 nm, r_h 3.95e-22 m and E 3.63e10 J, at qb_baez's inputs of
+       539, which join three epochs (m_H of 2015, m_t of 2024, m_W of 2013; t1_table1 Y3).]
+     The example stays at the small end at every reading (r_h/ell <= 6.1e-13).
   L3 (deduced) What the statement's figures are, and what is correct.  13.964 um is the window's top: the largest ell
      observation allows (Adelberger et al.'s bound through the one-plane law, b6p_scale S4, READ there).  ell is not yet
      fixed (380: not free), M chose to fix it by an equality from relativity through the Higgs tie (381), and 384
@@ -25,9 +30,9 @@ M, 542, to "The SI figures in the statement use ell = 13.964 um without saying w
      the small end's figures at both ends of the window, ell_H <= ell <= 13.964 um, with the dark-energy tie inside it,
      and the scalings.
   L4 (computed, exact) The computed domain N >= 7.12e9 is r_h >= 1000 l5, ell's free; the large end's start N_L, where
-     r0 reaches ell, is not: pi (ell/l_P)^2/ln2, 6.49e51 at ell_H and 3.38e60 at the window's top.
+     r0 reaches ell, is not: pi (ell/l_P)^2/ln2, 7.72e51 at ell_H (6.49e51 before 620) and 3.38e60 at the window's top.
 
-Imports qb_baez.py (the readings, and through it p2_offset's run) by path.
+Imports qb_baez.py (the readings, and through it p2_offset's run) and address26.py (the capture's path) by path.
 python3 ell_si.py [--selftest | --mutants]
 """
 import contextlib, importlib.util, io, math, os, sys
@@ -83,15 +88,51 @@ def small(ell, n=N_EX):
     return dict(ell=ell, l5=l5, rh=rh, E=e, ratio=rh / ell)
 
 
+ALPHA_S = 0.1180                                # PDG 2026 world average, rev-qcd (verify-619)
+SIGMA = dict(mh=0.11, mt=0.27, mw=0.008, a3=0.0009)   # PDG 2026: mass_width_2026.txt and rev-qcd (verify-619)
+
+
+def higgs_inputs():
+    """L2 (H), restated at 620: one edition, PDG 2026 -- m_H, m_t and m_W from the record's capture (captures/
+    PDG-2026.tsv, PDG's mass_width_2026.txt by md5), alpha_s the 2026 world average; all verified at 619"""
+    a26 = _load("address26.py", "elsi_a26")
+    m = a26.pdg_masses()
+    mw = None
+    for line in open(a26.PDG, encoding="utf-8"):
+        f = line.rstrip("\n").split("\t")
+        if f[0] == "24":
+            mw = float(f[11]) / 1e3
+    p = dict(mh=m["m_H"] / 1e3, mt=m["t"] / 1e3, a3=ALPHA_S, mw=mw)
+    if MUT.get("mixed_inputs"):
+        p = dict(_load("qb_baez.py", "elsi_qz").OURS)            # the mutant: 539's inputs, three epochs
+    return p
+
+
+def band(p):
+    """L2 (H): the floor across each input's 1-sigma, the others held"""
+    QZ = _load("qb_baez.py", "elsi_qz")
+    out = {}
+    for k in ("a3", "mt", "mh", "mw"):
+        ells = []
+        for sgn in (-1, 1):
+            q = dict(p)
+            q[k] += sgn * SIGMA[k]
+            ells.append(QZ.ell_h(QZ.e_i(q["mh"], q["mt"], q["a3"], q["mw"])))
+        out[k] = (min(ells), max(ells))
+    return out
+
+
 def readings():
     QZ = _load("qb_baez.py", "elsi_qz")
-    ei = QZ.e_i(QZ.OURS["mh"], QZ.OURS["mt"], QZ.OURS["a3"])
+    p = higgs_inputs()
+    ei = QZ.e_i(p["mh"], p["mt"], p["a3"], p["mw"])
     return {"F": QZ.ELL_TOP, "D": QZ.ell_d(), "H": QZ.ell_h(ei)}, ei
 
 
 def compute():
     r, ei = readings()
-    return dict(words=words(), sc=scalings(), ells=r, E_I=ei, at={k: small(v) for k, v in r.items()},
+    return dict(words=words(), sc=scalings(), ells=r, E_I=ei, inputs=higgs_inputs(), band=band(higgs_inputs()),
+                at={k: small(v) for k, v in r.items()},
                 domain=(2 * 7.12e9 * math.log(2) / math.pi ** 2) ** (1 / 3),
                 NL={k: math.pi * (v / L_P) ** 2 / math.log(2) for k, v in r.items()})
 
@@ -103,11 +144,15 @@ def checks(o):
     out["L1"] = (sc["r_exp"] == sp.Rational(1, 3) and sc["e_exp"] == -sp.Rational(1, 3) and sc["large_free"]
                  and sc["rh_l5_free"])
     out["L2"] = ("%.5e" % a["F"]["rh"] == "1.12008e-20" and "%.5e" % a["F"]["E"] == "1.28098e+09"
-                 and "%.1e" % a["F"]["ratio"] == "8.0e-16" and "%.3g" % (o["ells"]["H"] * 1e9) == "0.611"
+                 and "%.1e" % a["F"]["ratio"] == "8.0e-16" and "%.3g" % (o["ells"]["H"] * 1e9) == "0.667"
+                 and "%.5e" % a["H"]["rh"] == "4.06417e-22" and "%.5e" % a["H"]["E"] == "3.53036e+10"
+                 and o["inputs"] == dict(mh=125.13, mt=172.6, a3=0.118, mw=80.362)
+                 and ["%.2g" % (x * 1e9) for k in ("a3", "mt", "mh", "mw") for x in o["band"][k]]
+                 == ["0.017", "14", "0.035", "8.8", "0.35", "1.2", "0.66", "0.67"]
                  and "%.3g" % (o["ells"]["D"] * 1e6) == "7.43" and all(x["ratio"] < 1e-12 for x in a.values()))
     out["L3"] = o["ells"]["H"] < o["ells"]["D"] < o["ells"]["F"]
     out["L4"] = abs(o["domain"] - 1000) < 1 and "%.3g" % o["NL"]["F"] == "3.38e+60" \
-        and "%.3g" % o["NL"]["H"] == "6.49e+51"
+        and "%.3g" % o["NL"]["H"] == "7.72e+51"
     return out
 
 
@@ -121,6 +166,8 @@ def report(o=None):
         x = o["at"][k]
         print("L2 %-34s ell %.4g m: l5 %.4g m, r_h %.5e m, E %.5e J, r_h/ell %.2g"
               % (names[k], x["ell"], x["l5"], x["rh"], x["E"], x["ratio"]))
+    print("L2 (H) at %s; the band, each input's 1 sigma: %s" % (o["inputs"], ", ".join(
+        "%s %.2g-%.2g nm" % (k, lo * 1e9, hi * 1e9) for k, (lo, hi) in o["band"].items())))
     print("L3 ell_H < ell_D < the window's top: %s -- the statement's figures are the window's top" % ck["L3"])
     print("L4 the computed domain N >= 7.12e9 is r_h >= %.1f l5; N_L = %s" % (
         o["domain"], ", ".join("%s %.3g" % (k, v) for k, v in o["NL"].items())))
@@ -139,7 +186,8 @@ def selftest(quiet=False):
 
 
 MUTANTS = {"cube": "r_h taken proportional to ell, not ell^(1/3) (L1)",
-           "reduced": "the reduced Planck length, 8 pi in l5 (L2)"}
+           "reduced": "the reduced Planck length, 8 pi in l5 (L2)",
+           "mixed_inputs": "the Higgs tie at 539's inputs, three epochs, not one edition (L2, L4)"}
 
 
 def mutants():

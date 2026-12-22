@@ -23,8 +23,11 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  = 0.25 to 2, without bound, and the static hole is unique (Gibbons-Ida-Shiromizu, READ; scope C1).
                  At the small end r_h = (2 N ln2/pi^2)^(1/3) l5 and E = 3 pi c^4 r_h^2/(8 G5), so r_h goes as
                  ell^(1/3) and E as ell^(-1/3).  ell is not yet fixed (380); it lies between the Higgs tie's bound
-                 and the window's top, the largest observation allows: ell_H = 0.611 nm <= ell <= 13.964 um.  At the
-                 example README: 3.94781e-22 m and 3.63442e10 J at ell_H (r_h/ell = 6.5e-13); 9.07553e-21 m and
+                 and the window's top, the largest observation allows: ell_H = 0.667 nm <= ell <= 13.964 um, ell_H
+                 the Higgs tie at one edition, PDG 2026 (m_H 125.13, m_t 172.60, m_W 80.362 GeV, alpha_s 0.1180),
+                 known only to its band: 0.017 to 14 nm across alpha_s's 1 sigma, 0.035 to 8.8 nm across m_t's
+                 (restated at 620, M-FLOOR-EDITION; it read 0.611 nm at 539's inputs of three epochs).  At the
+                 example README: 4.06417e-22 m and 3.53036e10 J at ell_H (r_h/ell = 6.1e-13); 9.07553e-21 m and
                  1.58096e9 J at the dark-energy tie's 7.43 um; 1.12008e-20 m and 1.28098e9 J at the window's top
                  (r_h/ell = 8.0e-16) (ell_si L2; corrected at 542, M-ELL-SI: it gave the window's top alone, unnamed).
                  At the large end E = 459,404,002.42 J x sqrt(N), r0 = 2m, free of ell.  At the small end the static
@@ -1840,8 +1843,9 @@ ROWS_542 = {
                "so one rotation survives, and the other reflection makes the Komar angular momentum vanish "
                "identically (E1, exact; normalised on slowly rotating Kerr); Corollary III.3.1 (2104.08222v1 p. 16, "
                "READ); the data's distance from Schwarzschild O((ell/r0)^2), 2.5e-3 at r0 = 20 ell, and the "
-               "formation's roundness 10 l5/r0, at most 4.4e-18 (E3).  The corollary's threshold is not quantified "
-               "in the paper; both margins fall with N, so it holds for every N above a finite value"),
+               "formation's roundness 10 l5/r0, at most 4.2e-18 (E3, at ell_H of 620).  The corollary's threshold "
+               "is not quantified in the paper; both margins fall with N, so it holds for every N above a finite "
+               "value"),
     "O3gs": ('O', "O3gs our face under every gravitational perturbation at the small end: the master quantities of "
                   "every type decay, the metric with them, the vector type ringing down at omega r_h = 1.134 - 0.328 "
                   "i; below l = 2 the mass, or with the inflow's spin the member of that spin (face_grav)",
@@ -1914,9 +1918,10 @@ GROW_542 = {
 NOTE_542_GROW = ("  [Item 542, M-WEAK-STRENGTHEN] Strengthened, not narrowed: the claim now carries what its new "
                  "support lemma gives (named in it); the name read before '%s'")
 NOTE_542_ELL = ("  [Item 542, M-ELL-SI] At the small end r_h goes as ell^(1/3) and E as ell^(-1/3); the figures quoted "
-                "are at the window's top, 13.964 um, one end of ell_H = 0.611 nm <= ell <= 13.964 um: 1.12008e-20 m "
-                "and 1.28098e9 J there, 9.07553e-21 m and 1.58096e9 J at the dark-energy tie, 3.94781e-22 m and "
-                "3.63442e10 J at ell_H (ell_si L1-L4).  The large end is free of ell")
+                "are at the window's top, 13.964 um, one end of ell_H = 0.667 nm <= ell <= 13.964 um: 1.12008e-20 m "
+                "and 1.28098e9 J there, 9.07553e-21 m and 1.58096e9 J at the dark-energy tie, 4.06417e-22 m and "
+                "3.53036e10 J at ell_H (ell_si L1-L4; ell_H at one edition, PDG 2026, with its band, 620).  The "
+                "large end is free of ell")
 _rows_542b = []
 for c, n, s_, t in LEMMAS_NOW:
     k = n.split()[0]

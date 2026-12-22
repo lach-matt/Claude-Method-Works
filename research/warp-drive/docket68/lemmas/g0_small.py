@@ -37,10 +37,10 @@ deduced, M's.
   Z6 (deduced) The hypotheses read.  Gibbons, Ida and Shiromizu's uniqueness (gr-qc/0203004) needs asymptotic
      flatness and a non-degenerate horizon: it holds exactly at eps = 0 (kappa = 1/r_h).  At eps > 0 the plane breaks
      asymptotic flatness, and Z1-Z5 carry the uniqueness instead.  The example README sits at eps = 8.0e-16 (the
-     window's top) to 6.5e-13 (ell_H) (ell_si L2).  The nonlinear hole at finite eps is known numerically
-     (Kudoh, Tanaka and Nakamura, gr-qc/0301089, READ at 254; Figueras and Wiseman's family, READ at 261, "no zero
-     modes"), and gmid.py follows it from R4 = 0.2 ell up.  A proof that no static brane hole exists on a separate
-     branch, away from Tangherlini, is not in the field.
+     window's top) to 6.1e-13 (ell_H; 6.5e-13 before 620) (ell_si L2).  The nonlinear hole at finite eps is known
+     numerically (Kudoh, Tanaka and Nakamura, gr-qc/0301089, READ at 254; Figueras and Wiseman's family, READ at 261,
+     "no zero modes"), and gmid.py follows it from R4 = 0.2 ell up.  A proof that no static brane hole exists on a
+     separate branch, away from Tangherlini, is not in the field.
 
 Imports ../n1star/settle5.py (the potentials) by path.  numpy, scipy, sympy.
 python3 g0_small.py [--selftest | --mutants]

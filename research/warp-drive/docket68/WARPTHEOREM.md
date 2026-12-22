@@ -34,12 +34,16 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - ℓ is set by our plane's tension (B6').
   - At the small end r_h = (2N ln2/π²)^(1/3) l₅ and **E = 3πc⁴r_h²/(8G₅)**, so r_h goes as ℓ^(1/3) and E as ℓ^(-1/3).
     ℓ is not yet fixed (380). It lies between the Higgs tie's bound and the window's top, the largest observation
-    allows: ℓ_H = 0.611 nm ≤ ℓ ≤ 13.964 μm. At the example README:
-    - **3.94781e-22 m and 3.63442e10 J** at ℓ_H (r_h/ℓ = 6.5e-13);
+    allows: ℓ_H = 0.667 nm ≤ ℓ ≤ 13.964 μm. ℓ_H is the Higgs tie at one edition, PDG 2026 (m_H 125.13, m_t 172.60,
+    m_W 80.362 GeV, α_s 0.1180), known only to its band: 0.017 to 14 nm across α_s's 1σ, 0.035 to 8.8 nm across m_t's.
+    At the example README:
+    - **4.06417e-22 m and 3.53036e10 J** at ℓ_H (r_h/ℓ = 6.1e-13);
     - **9.07553e-21 m and 1.58096e9 J** at the dark-energy tie's 7.43 μm;
     - **1.12008e-20 m and 1.28098e9 J** at the window's top (r_h/ℓ = 8.0e-16).
 
-    (`ell_si.py` L1-L4.) *[Corrected at 542, on your ruling: it gave the window's top alone, unnamed.]*
+    (`ell_si.py` L1-L4.) *[Corrected at 542, on your ruling: it gave the window's top alone, unnamed. Restated at 620,
+    on your approval: ℓ_H read 0.611 nm, with 3.94781e-22 m and 3.63442e10 J, at inputs of three epochs (m_H of 2015,
+    m_t of 2024, m_W of 2013; `verify-619/VERIFY-SOURCES.md`).]*
   - At the large end **E = 459,404,002.42 J × √N** and r₀ = 2m.
   - **Static, and unique as such.** At one N a spinning hole carries more energy: 1.021 to 4.061 E at a/R = 0.25 to 2,
     without bound. The round delivery carries no angular momentum, and the inflow's random spin gives a/r_h = 7.6e-8.
@@ -904,6 +908,45 @@ record's own table, `address26` A2, and with the instruments that fix ℓ from t
   1. The statement's floor rests on inputs older than the record's own table. At that table's masses it is 0.661 nm.
   2. The floor's α_s must be named. The record's table holds the electroweak fit (`address26`: "not the world
      average"), and the run the world average, and the two put the floor a factor 16 apart.
+
+**Items 618–620: the floor at one verified edition** (`lemmas/ell_si.py` L2, selftest PASS, mutants 3/3;
+`verify-619/VERIFY-SOURCES.md`). You approved T1's restatement at 618, then held every change at 619 until the sources
+were settled ("the cypher program is supposed to be a precision tool"), and approved the result at 620. The statement
+moves; no row's status does.
+- **Both records verified (READ, re-read today).** The paper's Table 1, the record's table and the run's inputs were
+  each checked against their primary sources: PDG's 2024 and 2026 data files (the capture's md5s match), PDG's CKM,
+  QCD and neutrino reviews, arXiv:1503.07589, NuFIT 6.0 and Planck 2018. Every value matches its source.
+- **Why they differed.** By edition (CKM, m_t), by measurement (m_H 125.09 is the 2015 combination, your figure), by
+  determination (α_s's world average against the electroweak fit; the θ₂₃ octant, which no analysis decides), by
+  scheme (the couplings) and by precision (Planck's rounding). None by error.
+- **The floor (computed).** The run had joined three epochs (m_H of 2015, m_t of 2024, m_W of 2013). At one edition,
+  PDG 2026 for all four inputs, ℓ_H = 0.667 nm (the quartic's zero 3.533e10 GeV), with the example README at
+  4.06417e-22 m and 3.53036e10 J. Its band, each input's 1σ alone: α_s 0.017 to 14 nm, m_t 0.035 to 8.8 nm, m_H 0.35
+  to 1.2 nm, m_W 0.665 to 0.669 nm. The figure it replaces, 0.611 nm, lies deep inside that band, so the floor is
+  stated with it.
+- **Carried.** `ell_si` now reads m_H, m_t and m_W from the record's capture, so the floor cannot drift from the table
+  again; its mutant `mixed_inputs` restores the old set and is caught. `settle_large` E3 (4.2e-18) and `g0_small` Z6
+  (6.1e-13) follow. 618's restatement at mixed inputs is superseded.
+
+**Item 620, T2: the tie's length against the paper's 88.1 μm** (`lemmas/t2_vacuum_length.py` J0–J5, selftest 6/6,
+mutants 2/2). T2 compares the dark-energy tie with the hierarchy paper's vacuum length and its reading of coefficient
+1 as excluded. No register row moves.
+- **One length (computed).** The paper's vacuum range, ħ/(ρ_Λ^(1/4) c) = 88.11 μm, and the record's L_DE =
+  (ħc/ρ_Λc²)^(1/4) = 88.10 μm are one definition, 0.02 % apart by the density's rounding (`verify-619`). The paper's
+  other convention, 39.4 μm, drops the 8π the record's ρ_Λ carries.
+- **The paper's reading (READ, through the paper).** A field of gravitational strength at 88.1 μm is excluded: Lee
+  et al. 2020 exclude strength 1 above 38.6 μm and Kapner et al. 2007 above 56 μm, and at 88.1 μm α² < 0.099.
+- **The record agrees, by another term (computed).** At coefficient 1 the tie's ℓ is 88.1 μm, 6.3 times the window's
+  top of 13.964 μm, which the one-plane correction's power law sets (λ_top = 0.1585). The record's own coefficients sit
+  an order of magnitude lower:
+  - Casimir's 0.0843, 7.43 μm (the statement's tie);
+  - the measure term's even-and-odd pair 0.0936, 8.24 μm; a Majorana fermion 0.1288, 11.35 μm; two 0.1532, 13.50 μm;
+  - an odd scalar alone 0.1687, 14.86 μm, above the top: the one candidate the window excludes.
+- **The paper's exclusion does not reach them (computed).** Every candidate lies below 30.9 μm, where the 2020 curve
+  already allows α² up to 2.40. So a Yukawa reading would exclude none of them. What binds them is the window's top, a
+  power law; whether newer data sharpen it is T3.
+- **For you (not applied).** The statement quotes the tie at Casimir's 7.43 μm without naming the coefficient. Since
+  614 the geometry's own coefficient gives 8.24 to 13.50 μm inside the window.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

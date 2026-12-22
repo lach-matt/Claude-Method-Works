@@ -2800,8 +2800,8 @@
   },
   "mnss2003_high": {
    "edition": "Moss, Naylor, Santiago-German, Sasaki, PRD 67, 125010 (2003)",
-   "locator": "eq. (40), Table II, Majorana c4 = 167/3840; ell from 0.611 nm to 2.02 um",
-   "generator": "board coding, item 609, 2026-12-22 (version 4); ell_cocycle C4, ratio 1.2e17 to 1.0e3",
+   "locator": "eq. (40), Table II, Majorana c4 = 167/3840; ell from 0.667 nm to 2.02 um",
+   "generator": "board coding, item 609, 2026-12-22 (version 4; floor at PDG 2026, item 620); ell_cocycle C4, ratio 8.4e16 to 1.0e3",
    "coding": "exact"
   },
   "mvv2023": {
