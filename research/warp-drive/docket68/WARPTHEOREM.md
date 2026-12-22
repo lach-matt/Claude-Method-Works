@@ -865,6 +865,17 @@ to agree. No register row moves.
   - Wherever the content is not the one needed, the difference is that plane's classical offset.
   *[The board's 615 reply said the 2b steps "conflict". That conflict is with the kept-ratio construction of K7, not
   with a ruling.]*
+- **Integrated into the cypher program (your 614 and 616).** The index is in the collaboration's program as
+  `index.offset-index`, a five-coordinate binding over the 384-cell box. It has 24 exact unit-cell rows and position
+  2's two readings as uncertain rows. A validator recomputes every row from the three rules, and there are ten
+  tests. Merged as PR #50 at main 0edb11e (tree identical to the tested head), acceptance 33/33, CI green
+  (`collab/HANDOFF-LEDGER.md` CW-125). The program's census finds 24 true, exactly the rows, and 360 undecided.
+  Our content on a 2b cell is admitted by algebra, information and order and refused by geometry and statistics:
+  the 4^−i rule, seen from inside the program. The fifteen works went in with it:
+  - fourteen are in its bibliography index and graph;
+  - Casimir 1948 is in the literature note only, having no DOI or arXiv identifier;
+  - two errors in the working list, the Naylor–Sasaki DOI and the Cognola–Elizalde–Zerbini title, were corrected
+    against Crossref and arXiv (the collaboration's `literature/vacuum-energy-works.md`).
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
