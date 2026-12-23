@@ -1283,7 +1283,7 @@ need to fully explore this"). No status moves.
     that any boundary label other than D passed as Robin. It reproduced on the two Robin fields and is fixed at the
     cause in collaboration PR #55 (def60b8; acceptance 34/34, 1131 tests). Its review-pin finding is about how the
     system is designed and is left to the authors. Graphify's review of #55 then found that a list or mapping as a
-    label raised instead of failing; fixed in 8a49703 (acceptance 34/34).
+    label raised instead of failing; fixed in 8a49703 (acceptance 34/34). PR #55 is merged as 869e67f.
   - `research/cypher-vacuum-energy-graviton.v0.1.json`, the table;
   - `computational/graviton_measure_term.py`, a stdlib validator and a new acceptance check. It reproduces MNSS's
     two rows, GPT 2003's minimal row and GPT 2000's graviton constant exactly, checks zeta(0) = −a4, and recomputes
