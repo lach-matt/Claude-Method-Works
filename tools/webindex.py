@@ -84,6 +84,7 @@ DRIVE_MANIFEST = os.path.join(REPO, "drive", "MANIFEST.tsv")
 sys.path.insert(0, TOOLS)
 import populate  # noqa: E402  -- the instrument; this file only serialises
 import cypher    # noqa: E402  -- R, imported by populate; read here for its source
+import warpmap   # noqa: E402  -- makes the Warp page; read here for its address, and to check the page
 
 # The script wrappers of the data protocol. The page reads window.__mi.index
 # and window.__mi.el[Z]; nothing else is global.
@@ -2613,9 +2614,11 @@ def _xml_escape(t):
 
 def sitemap_urls(papers):
     """Every address a search engine should know, each with the day it last changed where the build knows it
-    exactly (else None): the explorer and the list, which are never dated (see the lastmod note above); then,
-    for each held paper, its page, its PDF, and the page of each chapter, appendix and its references."""
-    out = [(SITE_URL, None), (_page_url(PAGES_LIST), None)]
+    exactly (else None): the explorer, the Warp page and the list, which are never dated (see the lastmod note
+    above; the Warp page changes with the research tree's map, by tools/warpmap.py and between builds, so no date
+    written here would stay true); then, for each held paper, its page, its PDF, and the page of each chapter,
+    appendix and its references."""
+    out = [(SITE_URL, None), (_page_url(warpmap.PAGE), None), (_page_url(PAGES_LIST), None)]
     for p in papers:
         if not p.get("held"):
             continue
@@ -2642,8 +2645,8 @@ def sitemap_urls(papers):
 XHTML_NS = "http://www.w3.org/1999/xhtml"
 SITEMAP_TITLE = "Sitemap · " + SITE_TITLE
 SITEMAP_H1 = "Sitemap of " + SITE_TITLE
-SITEMAP_DESCRIPTION = ("Every address of The Master Index for a search engine: the explorer, the list of papers, "
-                       "the page and PDF of each paper, and the page of each chapter.")
+SITEMAP_DESCRIPTION = ("Every address of The Master Index for a search engine: the explorer, the warp map, the papers, "
+                       "each paper's page and PDF, and each chapter's page.")
 
 
 def sitemap_head():
@@ -6362,9 +6365,12 @@ def selftest(warp_root=WARP_ROOT):
               ([], [], [], True))
         check("pages: every link in a paper's text is a whole address, so it leads from the plain page where it leads from the explorer",
               [q["slug"] for q in held_papers if any(not re.match(r"https?://|mailto:", h) for h in re.findall(r'<a\b[^>]*?href="([^"]*)"', q["html"]))], [])
-        check("pages: outside the paper's own text a page cites nothing from the books, the list cites nothing, and no page names the tree",
+        # the sitemap names the Warp page twice, by its address and in its own description, by the author's decision of 2026-12-23
+        named = lambda rel, t: re.search(r"(?i)\bwarp\b|warp-drive", t.replace("%s%s</loc>" % (SITE_URL, warpmap.PAGE), "", 1).replace(" the warp map,", "", 1) if rel == SITEMAP else t)
+        check("pages: outside the paper's own text a page cites nothing from the books, the list cites nothing, and no page names the tree, the sitemap's two mentions of the Warp page excepted -- and a third there, or one on any page, still hits (negative control)",
               ([q["slug"] for q in held_papers if private_hits(re.sub(r'<nav class="ed-contents".*?</nav>', "", paper_page(dict(q, html="")).decode("utf-8"), flags=re.S))], private_hits(txt[PAGES_LIST]),
-               [rel for rel, t in txt.items() if re.search(r"(?i)\bwarp\b|warp-drive", t)]), ([], [], []))
+               [rel for rel, t in txt.items() if named(rel, t)],
+               [bool(named(rel, txt[rel] + s)) for rel, s in ((SITEMAP, " the warp map,"), (SITEMAP, "warp-drive"), (PAGES_LIST, " the warp map,"))]), ([], [], [], [True] * 3))
         own_of = {sp["slug"]: sp.get("own_terms") or {} for sp in RESEARCH_PAPERS.values()}
         check("pages: a chapter's page, outside its text, passes the guard with its paper's own terms excused as narrowly as in the text -- its head, its steps and its footer -- and a register named in its footer still hits (negative control)",
               ([rel for q in held_papers if q.get("contents") for rel in sorted(chapter_pages) if rel.startswith("data/" + os.path.dirname(q["page"]) + "/")
@@ -6373,11 +6379,11 @@ def selftest(warp_root=WARP_ROOT):
                 for q in held_papers if q.get("contents") for rel in sorted(chapter_pages)[:1]]),
               ([], [[r"\b[Rr]egisters?\s+\d"]]))
         locs = [e.text for e in ET.fromstring(pages[SITEMAP]).iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-        check("pages: the sitemap is well-formed and names the explorer, the list, every page, every PDF and every chapter's page, each once, each under the site's address and none needing an escape",
-              (locs == [SITE_URL, SITE_URL + PAGES_LIST] + [u for q in held_papers for u in [SITE_URL + "data/" + q["page"]] + ([SITE_URL + "data/" + q["pdf"]["file"]] if q.get("pdf") else [])
+        check("pages: the sitemap is well-formed and names the explorer, the Warp page, the list, every page, every PDF and every chapter's page, each once, each under the site's address and none needing an escape",
+              (locs == [SITE_URL, SITE_URL + warpmap.PAGE, SITE_URL + PAGES_LIST] + [u for q in held_papers for u in [SITE_URL + "data/" + q["page"]] + ([SITE_URL + "data/" + q["pdf"]["file"]] if q.get("pdf") else [])
                                                             + [SITE_URL + "data/" + e["page"] for e in q.get("contents", []) if e["kind"] != "part"]],
                len(locs), len(set(locs)), all(re.fullmatch(r"[A-Za-z0-9:/._-]+", u) and u.startswith(SITE_URL) for u in locs),
-               ("Sitemap: %s%s" % (SITE_URL, SITEMAP)) in pages[ROBOTS].decode("utf-8")), (True, 96, 96, True, True))
+               ("Sitemap: %s%s" % (SITE_URL, SITEMAP)) in pages[ROBOTS].decode("utf-8")), (True, 97, 97, True, True))
         # a paper read in chapters: its page is the one a scholarly index reads, and each chapter's page is a page
         # a reader lands on, never a second article
         vq = next((q for q in held_papers if q.get("contents")), None)
@@ -6404,10 +6410,12 @@ def selftest(warp_root=WARP_ROOT):
         sm = pages[SITEMAP]
         check("pages: the sitemap holds to the sitemaps.org 0.9 protocol, and names what the records name, each with the record's lastmod",
               (sitemap_faults(sm), sitemap_coverage(sm, full_papers)), ([], ([], [], [])))
-        check("pages: the explorer and the list carry no lastmod; every other address is dated exactly where its record is",
-              (sitemap_urls(full_papers)[:2], [u for u, d in sitemap_urls(full_papers) if d and not _W3C_DATE.match(d)],
+        check("pages: the explorer, the Warp page and the list carry no lastmod; every other address is dated exactly where its record is",
+              (sitemap_urls(full_papers)[:3], [u for u, d in sitemap_urls(full_papers) if d and not _W3C_DATE.match(d)],
                sum(1 for _u, d in sitemap_urls(full_papers) if d) == sm.count(b"<lastmod>")),
-              ([(SITE_URL, None), (SITE_URL + PAGES_LIST, None)], [], True))
+              ([(SITE_URL, None), (SITE_URL + warpmap.PAGE, None), (SITE_URL + PAGES_LIST, None)], [], True))
+        check("pages: the Warp page the sitemap names is on the site, is what tools/warpmap.py makes of the map it names, and gives this site's address as its own",
+              (warpmap.page_faults(warpmap.read_page() or b""), warpmap.SITE_URL), ([], SITE_URL))
         if vq:
             c12u = (SITE_URL + c12).encode("utf-8")
             first = re.search(rb"<url>.*?</url>\n", sm).group(0)
@@ -7237,6 +7245,9 @@ def verify(out_dir=OUT):
         bad += wrong
         print("plain pages: %d files (a page for each of %d papers, %d chapter pages, the list, the sitemap, the robots file)  wrong: %d"
               % (len(pages), pb["pages"]["count"], pb["pages"].get("chapter_pages", 0), wrong))
+    # the Warp page is made by tools/warpmap.py and not from data/, but the sitemap names it
+    if os.path.abspath(out_dir) == os.path.abspath(OUT):
+        bad += warpmap.verify()
     print("VERIFY OK" if bad == 0 else "VERIFY FAILED")
     return 0 if bad == 0 else 1
 

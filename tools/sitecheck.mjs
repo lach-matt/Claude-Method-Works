@@ -36,7 +36,7 @@ const RAW = 'https://raw.githubusercontent.com/lach-matt/Claude-Method-Works/';
 // the files held against GitHub's copy before a commit's bytes are served
 const KEY_FILES = ['index.html', 'script.js', 'style.css', 'data/index.js', 'data/papers.js',
   'data/papers/everything-is-relative/EVERYTHING-IS-RELATIVE.pdf', 'data/papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf',
-  'data/papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf', 'data/papers/index.html', 'data/papers/pirm/index.html', 'sitemap.xml'];
+  'data/papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf', 'data/papers/index.html', 'data/papers/pirm/index.html', 'warp/index.html', 'sitemap.xml'];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.pdf': 'application/pdf', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.tsv': 'text/tab-separated-values; charset=utf-8',
   '.json': 'application/json', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8' };
@@ -624,7 +624,7 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the papers as plain pages, sc
 scenario('pages', 'the sitemap, and the way between the explorer and the plain pages', async ({ open, ok, W }) => {
   const p = await open(DESK); await p.goto(B + '#paper=pirm'); await W(p, 3000);
   const s = await p.evaluate(async (base) => { const xml = await fetch('sitemap.xml').then((r) => r.text()), robots = await fetch('robots.txt').then((r) => r.text());
-    const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), want = [base, base + 'data/papers/index.html'];
+    const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), want = [base, base + 'warp/index.html', base + 'data/papers/index.html'];
     for (const x of window.__mi.papers.filter((y) => y.held)) { want.push(base + 'data/' + x.page); if (x.pdf) want.push(base + 'data/' + x.pdf.file); for (const e of (x.contents || []).filter((c) => c.kind !== 'part')) want.push(base + 'data/' + e.page); }
     const plain = [...document.querySelectorAll('.paper-toc a')].find((x) => x.textContent === 'plain page'), pages = document.querySelector('#dlg-papers .dlg-pages');
     const own = await fetch('google0ea082f8acaf644f.html').then(async (r) => [r.status, await r.text()]);
@@ -634,15 +634,15 @@ scenario('pages', 'the sitemap, and the way between the explorer and the plain p
     const asPage = { lang: hp.documentElement.lang, title: hp.title, desc: dm ? dm.content.length : 0, h1: hp.querySelectorAll('h1').length };
     const asXml = { err: !!xp.querySelector('parsererror'), title: xp.title, urls: xp.getElementsByTagNameNS('http://www.sitemaps.org/schemas/sitemap/0.9', 'url').length };
     return { own, asPage, asXml, locs: locs.length, same: JSON.stringify(locs) === JSON.stringify(want), xml: xml.startsWith('<?xml'), status: await Promise.all(locs.map((u) => fetch(u, { method: 'HEAD' }).then((r) => r.status))),
-      undated: dates.slice(0, 2).map((d) => d[1]), lastmod: dates.filter((d) => d[1]).every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d[1])), every: dates.length === locs.length,
+      undated: dates.slice(0, 3).map((d) => d[1]), lastmod: dates.filter((d) => d[1]).every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d[1])), every: dates.length === locs.length,
       robots: (/^Sitemap: (.+)$/m.exec(robots) || [])[1], plain: plain && plain.href, pages: pages && pages.href, pdf: [...document.querySelectorAll('.paper-toc a')].filter((x) => x.textContent === 'PDF').length,
       canonical: (document.querySelector('link[rel=canonical]') || {}).href }; }, B);
-  ok('the sitemap names the explorer, the list, every paper\'s page, every PDF and every chapter\'s page, in that order and nothing else, and each address is served',
-    s.xml && s.same && s.locs === 96 && s.status.every((x) => x === 200), { xml: s.xml, same: s.same, locs: s.locs, bad: s.status.filter((x) => x !== 200) });
-  ok('the explorer and the list carry no lastmod, and every lastmod is a W3C date', s.every && JSON.stringify(s.undated) === '[null,null]' && s.lastmod, { every: s.every, undated: s.undated, lastmod: s.lastmod });
+  ok('the sitemap names the explorer, the Warp page, the list, every paper\'s page, every PDF and every chapter\'s page, in that order and nothing else, and each address is served',
+    s.xml && s.same && s.locs === 97 && s.status.every((x) => x === 200), { xml: s.xml, same: s.same, locs: s.locs, bad: s.status.filter((x) => x !== 200) });
+  ok('the explorer, the Warp page and the list carry no lastmod, and every lastmod is a W3C date', s.every && JSON.stringify(s.undated) === '[null,null,null]' && s.lastmod, { every: s.every, undated: s.undated, lastmod: s.lastmod });
   ok('the sitemap, read as a page, has lang "en", its title, a description of 25 to 160 characters and one <h1>; read as XML it is well-formed, with the same title and every address',
     s.asPage.lang === 'en' && s.asPage.title === 'Sitemap \u00b7 The Master Index' && s.asPage.desc >= 25 && s.asPage.desc <= 160 && s.asPage.h1 === 1
-    && !s.asXml.err && s.asXml.title === s.asPage.title && s.asXml.urls === 96, { asPage: s.asPage, asXml: s.asXml });
+    && !s.asXml.err && s.asXml.title === s.asPage.title && s.asXml.urls === 97, { asPage: s.asPage, asXml: s.asXml });
   // Search Console reads this file at the site's root for as long as the site stays verified: removing it un-verifies the site
   ok('the ownership file Google gave the author is served at the site\'s root, as given', s.own[0] === 200 && s.own[1] === 'google-site-verification: google0ea082f8acaf644f.html', s.own);
   ok('the robots file names the sitemap at its address, and the explorer names its own address as canonical', s.robots === B + 'sitemap.xml' && s.canonical === B, { robots: s.robots, canonical: s.canonical });
@@ -656,6 +656,30 @@ scenario('pages', 'the sitemap, and the way between the explorer and the plain p
   await Promise.all([p.waitForNavigation(), p.click('#dlg-papers .dlg-pages')]); await W(p, 800);
   const c = await p.evaluate(() => ({ url: location.href, n: document.querySelectorAll('.plain-list > li').length }));
   ok('the dialog\'s link opens the list of all eighteen', c.url === B + 'data/papers/index.html' && c.n === 18, c);
+});
+
+// the Warp page: the research tree's map as tools/warpmap.py sets it, opened from the explorer's bar. The map changes
+// between builds, so what is held here is the page's shape and never the map's words
+for (const vp of [DESK, PHONE]) scenario('pages', `the Warp page, from its button and back, at ${vp.width} px`, async ({ open, ok, W }) => {
+  const p = await open(vp, vp === PHONE); await p.goto(B); await W(p, 2500);
+  const bar = await p.evaluate(() => { const a = document.querySelector('#btn-warp'), r = a.getBoundingClientRect();
+    return { text: a.textContent, after: a.previousElementSibling.id, seen: r.width > 0 && r.left >= 0 && r.right <= innerWidth, wide: document.documentElement.scrollWidth > innerWidth }; });
+  ok('the bar has a button reading "Warp" right after Indexes, in view, and the page is no wider than the screen', bar.text === 'Warp' && bar.after === 'btn-particles' && bar.seen && !bar.wide, bar);
+  await Promise.all([p.waitForNavigation(), p.click('#btn-warp')]); await W(p, 800);
+  const w = await p.evaluate(() => { const ids = new Set([...document.querySelectorAll('[id]')].map((x) => x.id)), d = document.querySelector('meta[name=description]').content.length;
+    const inner = [...document.querySelectorAll('a[href^="#"]')].map((x) => x.getAttribute('href').slice(1));
+    return { url: location.href, lang: document.documentElement.lang, title: document.title, h1: [...document.querySelectorAll('h1')].map((x) => x.textContent), desc: d,
+      canonical: document.querySelector('link[rel=canonical]').href, scripts: document.scripts.length, mode: document.compatMode, robots: !!document.querySelector('meta[name=robots]'),
+      inner: inner.length, broken: inner.filter((x) => !ids.has(x)), wide: document.documentElement.scrollWidth > innerWidth, words: document.body.innerText.length }; });
+  ok('it opens the map at an address of its own, which it names as canonical and lets a search engine list', w.url === B + 'warp/index.html' && w.canonical === w.url && !w.robots, w);
+  ok('the page has lang "en", its title with the site\'s name, a description of 25 to 160 characters and one <h1>', w.lang === 'en' && / \u00b7 The Master Index$/.test(w.title) && w.desc >= 25 && w.desc <= 160 && w.h1.length === 1 && w.mode === 'CSS1Compat', w);
+  ok('it carries no script, every link within it finds its place, and it is no wider than the screen', w.scripts === 0 && w.inner > 0 && !w.broken.length && !w.wide && w.words > 2000, w);
+  p.removeAllListeners('console');   // the refusal below is reported on the console, and is the point
+  const ran = await p.evaluate(() => { const s = document.createElement('script'); s.textContent = 'window.__ran = 1'; let refused = false;
+    document.addEventListener('securitypolicyviolation', () => { refused = true; }); document.head.appendChild(s); return new Promise((r) => setTimeout(() => r({ ran: !!window.__ran, refused }), 200)); });
+  ok('a script put on the page does not run: the page\'s own policy refuses it', !ran.ran && ran.refused, ran);
+  await Promise.all([p.waitForNavigation(), p.click('.mi-bar a:text-is("Open the explorer")')]); await W(p, 2500);
+  ok('its link back opens the explorer', p.url() === B + 'index.html#/' && await p.evaluate(() => !!document.querySelector('#btn-warp')), p.url());
 });
 
 // the reader's edition as plain pages: its own page is the one a scholarly index reads; each chapter's page is a

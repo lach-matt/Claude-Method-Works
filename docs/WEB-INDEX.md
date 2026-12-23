@@ -1045,7 +1045,12 @@ which the page, the cite line and the console footer read from `meta`), by the a
 research tree is named for is published. So the tree's own name is a private pattern in the guard
 (`(?i)\bwarp\b`, `warp-drive`), every path the site prints from that tree is rewritten by
 `public_path()` to `research/…`, its root is printed as "the research tree", and the selftest walks
-every paper's non-body fields as well as the index and the particle file for it.
+every paper's non-body fields as well as the index and the particle file for it. **One exception, by
+the author's decision of 2026-12-23**: the "Warp" button and the page it opens, which carries the
+research tree's map in full, its internal file names and references included ("The Warp page"), with
+the sitemap's two mentions of that page, its address and its place in the description. The rule stands
+everywhere else: the guard still walks everything under `data/`, and the selftest fails on a third
+mention in the sitemap or one on any other plain page.
 
 
 The books the index is drawn from are unpublished and not peer reviewed, and the author's ruling
@@ -1444,8 +1449,8 @@ tag, one carrying a script, and one missing.
 
 **Three more files make them reachable.** `data/papers/index.html` lists all eighteen with
 byline, description and plain links. `sitemap.xml`, at the site's root, names the explorer, the
-list, every page, every PDF and every chapter's page — 96 addresses (33 before the reader's
-edition). `robots.txt` names the sitemap; **it is inert where the
+Warp page, the list, every page, every PDF and every chapter's page — 97 addresses (33 before the
+reader's edition, 96 before the Warp page). `robots.txt` names the sitemap; **it is inert where the
 site is served today**, because a crawler reads that file only at the root of a host and
 `lach-matt.github.io/Claude-Method-Works/` is not one. It says so in its own comment and takes
 effect when the site has a domain of its own. `index.html` links the list in its markup (the
@@ -1464,7 +1469,8 @@ its last commit or never committed; and a last commit that is a **shallow clone'
 in `.git/shallow` (read at build, not hard-coded), since such a commit appears to add every file it
 holds and its date is the clone's horizon, not the file's. **The explorer and the list carry none**:
 each is made from every paper's record, the hand-written page and the generator, and no single
-commit dates what a reader is served at either. The dates are kept in each record (`lastmod`:
+commit dates what a reader is served at either. **Nor does the Warp page**, which changes between
+builds, so a date written at a build would soon be false. The dates are kept in each record (`lastmod`:
 `page`, `text`, `pdf`), so the sitemap stays a function of `data/papers.js`. Built in this
 session's shallow clone, 67 addresses carry one: the reader's edition's page, PDF and 61 chapter
 pages (2026-12-13), and the twenty-six constants and positive-geometry papers' pages and PDFs
@@ -1532,9 +1538,9 @@ itself. The protocol has room for them. Its schema (`sitemap.xsd`, last modified
 `<urlset>` with `<xsd:any namespace="##other" processContents="strict">`, any number of elements of
 another namespace before the first `<url>`, and a sitemap reader passes over what it does not
 know. The sitemap now opens with an XHTML 1.0 `<html lang="en" xml:lang="en">` there: its `<head>`
-holds a `<title>` ("Sitemap · The Master Index"), a description of 150 characters and the
-`content-language` meta that Bing's own help names, and its `<body>` one `<h1>`; the 96 addresses
-follow it unchanged (`sitemap_head`). **Read as XML** it validates against `sitemap.xsd` with the
+holds a `<title>` ("Sitemap · The Master Index"), a description of 146 characters and the
+`content-language` meta that Bing's own help names, and its `<body>` one `<h1>`; the addresses, 96
+that day, follow it unchanged (`sitemap_head`). **Read as XML** it validates against `sitemap.xsd` with the
 wildcard processed strictly against XHTML 1.0 Strict's schema (`xmllint --schema`; the sitemap
 schema read from sitemaps.org through a web connector, since the proxy refuses the host, and
 XHTML's and the XML namespace's taken from the `xmlschema` 4.3.2 wheel on PyPI), and the same
@@ -1634,6 +1640,47 @@ written as HTML in a paper's text printed as text (the lattice paper's z<sup>q</
 markup where bare and balanced, a code span and any other angle bracket staying text), and a
 card's byline was taken from the first bold paragraph that printed a middle dot, which for the
 occupation-law paper is its standfirst (now the name in bold and then the dot).
+
+## The Warp page
+
+`public/warp/index.html` is the research tree's own map — `chainmap.html`, the chain from start to
+finish with every row's standing — at an address of its own, opened by the **Warp** button after
+Indexes. The author asked for it on 2026-12-23: the name is "Warp", the map is shown complete, it
+always follows its newest version, and a search engine can list it, which it could not do for a
+claude.ai link.
+
+**It is not made by `webindex.py`.** `tools/warpmap.py` (standard library, `--selftest`, `--verify`)
+sets the map in a page: the document's head, a description, its canonical address, and a bar that
+links back to the explorer. The map inside is carried byte for byte, and the page names the commit it
+came from and the map's md5, so `--verify` takes the map back out and holds it against both. The page
+follows the reader's system for light or dark, as the map does; the explorer's own toggle does not
+reach it. `webindex.py` knows the page's address, for the sitemap, and its `--verify` and `--selftest`
+check the page; neither writes it.
+
+**No script can run on it.** The explorer, at the same origin, can keep a reader's own API key in the
+browser's storage, and a script on any page of the site could read it. So `warpmap.py` refuses a map
+that carries a script, a frame, a form, an event handler, a script address or a style sheet from
+anywhere but Google Fonts, and the page's own content policy tells the browser to run none, which
+`sitecheck.mjs` proves by trying.
+
+**It is kept current by `.github/workflows/warp-map.yml`.** The job finds the newest version of the
+map on the research branch or `main`; runs the map's own checker, `map_audit.py`, over it, which
+holds the page to the research record; makes the page; commits that one file to `main`; and starts
+the Pages deploy by name, since a commit made with a workflow's own token starts no other workflow.
+**There is no review step**, by the author's decision. A map the checker or `warpmap.py` turns away is
+not published and the last good page stays: the run fails if a push started it, and only warns if the
+timer did. It never publishes a map older than the one on the page.
+
+**When it runs.** On a push to the research branch that changes the map, once that branch holds the
+workflow file, because GitHub reads a push's workflows from the branch pushed to; and every quarter of
+an hour from `main`, which GitHub may run late. If the research moves to another branch, both places
+that name it in the workflow change.
+
+What was measured before it was relied on, 2026-12-23: the checker passes on a bare checkout of
+`docket68/`, under Python 3.11 and 3.12, for each of the map's last twelve versions; and the job's own
+steps, run against a stand-in repository, publish a newer map (with `main` moving meanwhile), leave an
+older one alone, and refuse a map that fails its checker or carries a script, on a push and on the
+timer. A run on GitHub itself can only follow the merge that puts the workflow on `main`.
 
 ## Provenance
 
@@ -1796,5 +1843,6 @@ all: `public/` copied to a phone and `index.html` opened from the file system is
 It is not a member, a Register entry, or mirrored content, and it writes to none of them.
 `public/data/` is derived from `method/members/LW1-ground.py`, `method/members/tower-2.py`,
 `tools/cypher.py`'s ℛ and `drive/The Method Materials/COORDINATES-2_13.csv`, through
-`tools/populate.py` alone. It replaces an earlier `public/index.html` and
+`tools/populate.py` alone; the Warp page beside it is made by `tools/warpmap.py` from the research
+tree's map. It replaces an earlier `public/index.html` and
 `tools/export_web_index.py` whose figures were invented rather than read; that pair is gone.

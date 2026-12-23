@@ -1,0 +1,278 @@
+#!/usr/bin/env python3
+"""warpmap.py -- the Warp page of the site, made from the research tree's own map.
+
+The map is research/warp-drive/docket68/chainmap.html, a page without its outer shell (it begins at its <title>),
+as the research session writes and publishes it. This program sets it in a shell -- the document's head, a
+description, its canonical address, a link back to the site -- and writes public/warp/index.html. The map itself is
+carried byte for byte: nothing in it is added, dropped or reworded, its internal file names and references included,
+by the author's decision of 2026-12-23. The page names the commit it was made from and the md5 of the map, so
+--verify can take the map back out of the page and hold it against both.
+
+It refuses a map that would be unsafe or broken as a page of this site. The explorer at the same address can hold a
+reader's own API key in the browser's storage, and a script on any page here could read it: so a map with a script,
+a frame, an event handler or a style sheet from anywhere but Google Fonts is refused, and the page's own policy tells
+the browser to run none. It also refuses a map that already has its outer shell, or has not one title and one <h1>.
+
+.github/workflows/warp-map.yml runs it whenever the map changes; see "The Warp page" in docs/WEB-INDEX.md.
+
+    python3 tools/warpmap.py MAP.html --commit SHA --date 2026-12-23T02:03:30Z     write the page
+    python3 tools/warpmap.py --recorded      the commit and date the page on the site was made from
+    python3 tools/warpmap.py --verify        the page against the commit, the md5 and this program
+    python3 tools/warpmap.py --selftest
+"""
+import argparse
+import hashlib
+import html
+import os
+import re
+import sys
+from html.parser import HTMLParser
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE_URL = "https://lach-matt.github.io/Claude-Method-Works/"
+PAGE = "warp/index.html"                                   # from the site's root
+OUT = os.path.join(REPO, "public", PAGE)
+SUFFIX = " · The Master Index"
+DESCRIPTION = ("The warp chain from start to finish: what happens at each stage of the trip, what decides it, "
+               "and what is still open, updated as the research moves.")
+FONTS = ("https://fonts.googleapis.com", "https://fonts.gstatic.com")
+POLICY = ("default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; "
+          "font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'")
+ICON = ("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%272%27 "
+        "y=%272%27 width=%2728%27 height=%2728%27 rx=%273%27 fill=%27%231f4e8c%27/%3E%3Ctext x=%2716%27 y=%2722%27 "
+        "text-anchor=%27middle%27 font-family=%27Georgia,serif%27 font-size=%2717%27 font-weight=%27600%27 "
+        "fill=%27%23ffffff%27%3EM%3C/text%3E%3C/svg%3E")
+
+RECORD = "<!-- made by tools/warpmap.py, never by hand: map at commit %s, %s, md5 %s -->\n"
+_RECORD = re.compile(r"<!-- made by tools/warpmap\.py, never by hand: map at commit ([0-9a-f]{40}), "
+                     r"(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ), md5 ([0-9a-f]{32}) -->\n")
+# what a map opens with: its title, links, styles and comments, before its first visible element
+_HEAD = re.compile(r"(?:\s*(?:<title>.*?</title>|<link\b[^>]*>|<meta\b[^>]*>|<style\b[^>]*>.*?</style>|<!--.*?-->))+", re.S | re.I)
+_TITLE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
+
+# the link back, in the map's own colours; its class names are this program's, so no rule of the map's meets them
+BAR_STYLE = ("<style>.mi-bar { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; "
+             "gap: 4px 18px; padding: 10px 20px; font-size: 14px; background: var(--surface, Canvas); "
+             "border-bottom: 1px solid var(--rule, GrayText); } .mi-bar a { color: var(--ink, CanvasText); } "
+             ".mi-bar .mi-name { font-weight: 600; text-decoration: none; }</style>\n")
+BAR = ('<nav class="mi-bar" aria-label="Site"><a class="mi-name" href="../index.html">The Master Index</a>'
+       '<a href="../index.html">Open the explorer</a></nav>\n')
+FOOT = "</body>\n</html>\n"
+
+
+class _Reader(HTMLParser):
+    """The elements of a map, for what stands in them."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.tags = []
+
+    def handle_starttag(self, tag, attrs):
+        self.tags.append((tag, {k: v or "" for k, v in attrs}))
+
+    def handle_decl(self, decl):
+        self.tags.append(("!doctype", {}))
+
+
+def _address(v):
+    """An address as a browser reads it: control characters and white space dropped, lower case."""
+    return re.sub(r"[\x00-\x20]", "", v).lower()
+
+
+def faults(text):
+    """Why a map cannot be a page of this site; [] when it can."""
+    r = _Reader()
+    r.feed(text)
+    r.close()
+    out = []
+    n = lambda *names: sum(1 for t, _a in r.tags if t in names)
+    if n("!doctype", "html", "head", "body"):
+        out.append("it already has the outer shell of a page (a doctype, <html>, <head> or <body>)")
+    for tag in ("title", "h1"):
+        if n(tag) != 1:
+            out.append("%d <%s> elements, where a page has one" % (n(tag), tag))
+    m = _HEAD.match(text)
+    if not m or not _TITLE.search(m.group(0)):
+        out.append("it does not open with its title and styles")
+    elif not text[m.end():].strip():
+        out.append("nothing follows its styles")
+    for tag in ("script", "iframe", "frame", "object", "embed", "base", "form", "portal"):
+        if n(tag):
+            out.append("%d <%s>: no page of this site may carry one" % (n(tag), tag))
+    for tag, a in r.tags:
+        for k, v in a.items():
+            if k.startswith("on"):
+                out.append("an event handler, %s, on <%s>" % (k, tag))
+            if k in ("href", "src", "xlink:href", "action", "formaction") and _address(v).startswith(("javascript:", "vbscript:", "data:text/html")):
+                out.append("a script address on <%s>" % tag)
+        if tag == "meta" and "http-equiv" in a:
+            out.append("a <meta http-equiv=%s>" % a["http-equiv"])
+        if tag == "link" and not any(a.get("href", "") == f or a.get("href", "").startswith(f + "/") for f in FONTS):
+            out.append("a <link> to %s, where only Google Fonts is loaded from outside" % (a.get("href") or "nothing"))
+    return sorted(set(out), key=out.index)
+
+
+def wrap(source, commit, date):
+    """The page, from the map's bytes. Raises ValueError with the reasons where the map is refused."""
+    text = source.decode("utf-8")
+    bad = faults(text)
+    if bad:
+        raise ValueError("; ".join(bad))
+    head = _HEAD.match(text).group(0)
+    record = RECORD % (commit, date, hashlib.md5(source).hexdigest())
+    if not _RECORD.fullmatch(record):
+        raise ValueError("a commit of 40 hexadecimal digits and a date as 2026-12-23T02:03:30Z, not %r and %r" % (commit, date))
+    esc = lambda t: html.escape(t, quote=True)
+    return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            '<meta http-equiv="Content-Security-Policy" content="%s">\n' % POLICY
+            + record
+            + '<meta name="description" content="%s">\n<link rel="canonical" href="%s">\n<link rel="icon" href="%s">\n'
+              % (esc(DESCRIPTION), esc(SITE_URL + PAGE), ICON)
+            + BAR_STYLE
+            + "<!-- map -->" + _TITLE.sub(lambda m: "<title>%s%s</title>" % (m.group(1), SUFFIX), head, count=1)
+            + "</head>\n<body>\n" + BAR + "<!-- map -->" + text[len(head):] + FOOT).encode("utf-8")
+
+
+def unwrap(page):
+    """(the map's bytes, commit, date, md5) back out of a page, or None where it is not one of these."""
+    text = page.decode("utf-8")
+    rec = _RECORD.search(text)
+    parts = text.split("<!-- map -->", 2)
+    if not rec or len(parts) != 3 or not parts[1].endswith("</head>\n<body>\n" + BAR) or not parts[2].endswith(FOOT):
+        return None
+    head = parts[1][:-len("</head>\n<body>\n" + BAR)]
+    head = _TITLE.sub(lambda m: "<title>%s</title>" % m.group(1).removesuffix(SUFFIX), head, count=1)
+    return ((head + parts[2][:-len(FOOT)]).encode("utf-8"),) + rec.groups()
+
+
+def page_faults(page):
+    """What is wrong with a page on the site; [] when it is what this program makes of the map it names."""
+    got = unwrap(page)
+    if got is None:
+        return ["not a page this program made"]
+    source, commit, date, md5 = got
+    if hashlib.md5(source).hexdigest() != md5:
+        return ["the map in it has md5 %s, and the page names %s" % (hashlib.md5(source).hexdigest(), md5)]
+    try:
+        return [] if wrap(source, commit, date) == page else ["not what this program makes of the map in it"]
+    except ValueError as ex:
+        return [str(ex)]
+
+
+def read_page(path=OUT):
+    if not os.path.isfile(path):
+        return None
+    with open(path, "rb") as fh:
+        return fh.read()
+
+
+def verify(path=OUT):
+    page = read_page(path)
+    bad = ["missing"] if page is None else page_faults(page)
+    if bad:
+        print("  WARP PAGE public/%s  %s" % (PAGE, "; ".join(bad)))
+        return 1
+    _src, commit, date, md5 = unwrap(page)
+    print("  %-52s ok (the map at %s, %s, md5 %s)" % ("public/" + PAGE, commit[:9], date, md5))
+    return 0
+
+
+def selftest():
+    n = [0, 0]
+
+    def check(name, got, want):
+        n[0] += 1
+        n[1] += got != want
+        print("%s %s%s" % ("ok  " if got == want else "FAIL", name, "" if got == want else "\n     got  %r\n     want %r" % (got, want)))
+
+    c, d = "0123456789abcdef0123456789abcdef01234567", "2026-12-23T02:03:30Z"
+    head = '<title>A &amp; B</title>\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=X">\n<style>\nh1 { color: red; }\n</style>\n'
+    body = '<div id="a">\n<h1>One</h1><p>It names a &lt;script&gt; tag, ℓ and <a href="#a">here</a>.</p>\n</div>\n'
+    src = (head + body).encode("utf-8")
+    page = wrap(src, c, d)
+    t = page.decode("utf-8")
+    check("the map comes back out of the page byte for byte, with its commit, date and md5",
+          unwrap(page), (src, c, d, hashlib.md5(src).hexdigest()))
+    check("the page's body holds the map's own bytes, unchanged", body in t and "h1 { color: red; }" in t, True)
+    r = _Reader()
+    r.feed(t)
+    names = [x for x, _a in r.tags]
+    check("the page has one doctype, <html lang=en>, <head>, <body>, <title> and <h1>",
+          [names.count(x) for x in ("!doctype", "html", "head", "body", "title", "h1")] + [dict(r.tags)["html"].get("lang")], [1] * 6 + ["en"])
+    check("its title is the map's with the site's name", _TITLE.search(t).group(1), "A &amp; B · The Master Index")
+    check("its description is 25 to 160 characters", 25 <= len(DESCRIPTION) <= 160, True)
+    check("it links back to the site and names its own address", ('href="../index.html"' in t, SITE_URL + PAGE in t), (True, True))
+    check("its policy runs no script and loads no more than Google Fonts",
+          ("default-src 'none'" in t, "script-src" in t, sorted(set(re.findall(r"https?://[^\s;'\"]+", POLICY)))), (True, False, sorted(FONTS)))
+    check("a page as made has no fault", page_faults(page), [])
+    # negative controls: each of these must be refused, or found
+    check("a changed letter is found", page_faults(page.replace(b"One</h1>", b"Two</h1>"))[0][:18], "the map in it has ")
+    check("a changed shell is found", page_faults(page.replace(b"Open the explorer", b"Open")), ["not a page this program made"])
+    check("a changed policy is found", page_faults(page.replace(b"default-src 'none'", b"default-src *")), ["not what this program makes of the map in it"])
+    for name, bad, say in (
+            ("a script", body + "<script>x()</script>", "<script>"),
+            ("a script in capitals", body + "<SCRIPT src=x></SCRIPT>", "<script>"),
+            ("an event handler", body.replace("<p>", '<p onclick="x()">'), "an event handler, onclick"),
+            ("a script address, spaced", body.replace('"#a"', '" java\tscript:x()"'), "a script address"),
+            ("a frame", body + "<iframe></iframe>", "<iframe>"),
+            ("a <base>", body + '<base href="https://example.com/">', "<base>"),
+            ("a second <h1>", body + "<h1>Two</h1>", "2 <h1>"),
+            ("no <h1>", body.replace("h1>", "h2>"), "0 <h1>"),
+            ("nothing after its styles", "", "nothing follows"),
+            ("an outer shell", "<body>" + body, "outer shell")):
+        got = faults(head + bad)
+        check("refused: %s" % name, any(say in g for g in got), True)
+    check("refused: a style sheet from anywhere else",
+          ["only Google Fonts" in g for g in faults(head.replace("fonts.googleapis.com", "fonts.googleapis.com.example.com") + body)], [True])
+    check("refused: a map with no title at its head", [g[:23] for g in faults(body + head)], ["it does not open with i"])
+    check("a word for a tag, escaped in the text, is not a tag", faults(head + body), [])
+    for what, args in (("a short commit", ("5bcd18c83", d)), ("a date without its zone", (c, "2026-12-23"))):
+        try:
+            wrap(src, *args)
+            check("refused: %s" % what, "made", "refused")
+        except ValueError:
+            check("refused: %s" % what, "refused", "refused")
+    held = read_page()
+    if held is not None:
+        check("the page on the site is what this program makes of the map it names", page_faults(held), [])
+    print("%d of %d" % (n[0] - n[1], n[0]))
+    return 1 if n[1] else 0
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("map", nargs="?", help="the map to make the page from")
+    ap.add_argument("--commit", help="the commit that last changed the map, in full")
+    ap.add_argument("--date", help="that commit's date in UTC, as 2026-12-23T02:03:30Z")
+    ap.add_argument("--out", default=OUT)
+    ap.add_argument("--recorded", action="store_true", help="print the commit and date the page was made from")
+    ap.add_argument("--verify", action="store_true")
+    ap.add_argument("--selftest", action="store_true")
+    args = ap.parse_args(argv)
+    if args.selftest:
+        return selftest()
+    if args.verify:
+        return verify(args.out)
+    if args.recorded:
+        got = unwrap(read_page(args.out) or b"")
+        if got:
+            print("%s %s" % (got[1], got[2]))
+        return 0
+    if not (args.map and args.commit and args.date):
+        ap.error("a map, --commit and --date")
+    with open(args.map, "rb") as fh:
+        source = fh.read()
+    try:
+        page = wrap(source, args.commit, args.date)
+    except (ValueError, UnicodeDecodeError) as ex:
+        print("refused: %s" % ex)
+        return 1
+    os.makedirs(os.path.dirname(args.out), exist_ok=True)
+    with open(args.out, "wb") as fh:
+        fh.write(page)
+    print("wrote %s: %d bytes, the map at %s" % (os.path.relpath(args.out, REPO), len(page), args.commit[:9]))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,131 @@
+# Copy the research tree's map onto the site's Warp page, whenever the map changes.
+#
+# The map is research/warp-drive/docket68/chainmap.html. The research session edits it on its own branch, and the
+# site is served from main, so this job takes the newest version on any branch named in BRANCHES, runs the map's own
+# checker over it (docket68/lemmas/map_audit.py, which holds every map to the research record before it is
+# published), sets it as a page with tools/warpmap.py, commits that one file to main, and starts the Pages deploy.
+# It publishes with no review step, by the author's decision of 2026-12-23.
+#
+#   * A map its checker fails, or tools/warpmap.py refuses (a script on it, say), is not published: the page stays as
+#     the last good map made it. A run started by a push then fails, so somebody is told. A run started by the timer
+#     only warns, or the same refused map would send an e-mail every quarter of an hour.
+#   * It never goes back: a map whose commit is older than the one on the page is left alone, so a branch that is
+#     deleted, or that cannot be read for a moment, changes nothing.
+#   * A push starts it only when this file is on the branch pushed to: GitHub reads a push's workflows from that
+#     branch. Until the research branch has it, the timer, which runs from main, finds the new map.
+#   * A commit made with a workflow's own token starts no other workflow, so the deploy is started by name.
+#   * GitHub may run a timer late, and turns timers off in a repository with no activity for 60 days.
+#
+# If the research moves to another branch, name it in BRANCHES and under push, below.
+
+name: Warp map
+
+on:
+  push:
+    branches: [claude/warp-drive-theory-ditjk4]
+    paths: ["research/warp-drive/docket68/chainmap.html"]
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write   # the commit to main
+  actions: write    # starting pages.yml
+
+concurrency:
+  group: warp-map
+  cancel-in-progress: false
+
+env:
+  MAP: research/warp-drive/docket68/chainmap.html
+  BRANCHES: claude/warp-drive-theory-ditjk4 main
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false   # the token is given to the last step alone
+          sparse-checkout: |
+            tools
+            public/warp
+          sparse-checkout-cone-mode: true
+
+      - name: Find the newest map
+        id: find
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          read -r have have_date < <(python3 tools/warpmap.py --recorded) || true
+          sha=""; date="${have_date:-}"
+          for b in $BRANCHES; do
+            row=$(gh api -X GET "repos/$GITHUB_REPOSITORY/commits" -f sha="$b" -f path="$MAP" -f per_page=1 \
+                    --jq '.[0] | select(.) | "\(.sha) \(.commit.committer.date)"') || { echo "::notice::$b could not be read"; continue; }
+            [ -n "$row" ] || continue
+            echo "$b: ${row}"
+            # dates are UTC to the second, so they sort as text
+            if [[ "${row#* }" > "$date" ]]; then sha="${row%% *}"; date="${row#* }"; fi
+          done
+          echo "on the page: ${have:-none} ${have_date:-}"
+          { echo "sha=$sha"; echo "date=$date"; } >> "$GITHUB_OUTPUT"
+          [ -n "$sha" ] || echo "Nothing newer to publish." | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/checkout@v4
+        if: steps.find.outputs.sha != ''
+        with:
+          ref: ${{ steps.find.outputs.sha }}
+          path: map-source
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: research/warp-drive/docket68
+          sparse-checkout-cone-mode: true
+
+      - name: Check the map and make the page
+        id: make
+        if: steps.find.outputs.sha != ''
+        env:
+          SHA: ${{ steps.find.outputs.sha }}
+          DATE: ${{ steps.find.outputs.date }}
+        run: |
+          refuse() {
+            echo "The map at ${SHA:0:9} was not published: $1 The page keeps the last good map." | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "made=no" >> "$GITHUB_OUTPUT"
+            if [ "$GITHUB_EVENT_NAME" = push ]; then echo "::error::map not published: $1"; exit 1; fi
+            echo "::warning::map not published: $1"; exit 0
+          }
+          # the checker is the research tree's own code: no token is within its reach
+          env -i PATH="$PATH" HOME="$HOME" timeout 300 python3 -I map-source/research/warp-drive/docket68/lemmas/map_audit.py \
+            || refuse "its own checker did not pass it."
+          python3 tools/warpmap.py "map-source/$MAP" --commit "$SHA" --date "$DATE" || refuse "tools/warpmap.py refused it."
+          python3 tools/warpmap.py --verify
+          echo "made=yes" >> "$GITHUB_OUTPUT"
+
+      - name: Commit the page to main and start the deploy
+        if: steps.make.outputs.made == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ steps.find.outputs.sha }}
+        run: |
+          gh auth setup-git   # git pushes with GH_TOKEN, in this step only
+          git config user.name  "warp-map[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/warp/index.html
+          git commit -q -m "Warp page: the map at ${SHA:0:9}" -m "Made by .github/workflows/warp-map.yml with tools/warpmap.py."
+          pushed=""
+          for wait in 0 5 15; do
+            sleep "$wait"
+            if git push -q origin HEAD:main; then pushed=yes; break; fi
+            git pull -q --rebase origin main || true   # main moved: put the page on top of it and try again
+          done
+          [ -n "$pushed" ] || { echo "::error::the page could not be pushed to main"; exit 1; }
+          for wait in 0 5 15; do
+            sleep "$wait"
+            if gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main; then
+              echo "Published the map at ${SHA:0:9}." >> "$GITHUB_STEP_SUMMARY"; exit 0
+            fi
+          done
+          echo "::error::the page is on main, but the deploy did not start: run the Pages workflow by hand"; exit 1
