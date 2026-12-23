@@ -19,8 +19,8 @@ independent comparison. What it holds of σ is a correction of 3 parts in 10⁶�
 ## 2. Why one more is not enough (deduced, exact)
 
 In the chain of 641 every cell shares the pull. Each new cell brings two facts, its gravity and its offset. It also
-brings three unknowns of its own: its ℓ, its a and its last push. However many cells we measured, we would stay two facts short.
-Other offsets help only if some rule joins the pushes.
+brings three unknowns of its own: its ℓ, its a and its last push. However many cells we measured, we would stay two
+facts short. Other offsets help only if some rule joins the pushes.
 
 Our own chain offers one rule to try, since it holds two near-balances (641). If both followed the same ratio, ℓ would be
 60 to 138 m. That is excluded.
