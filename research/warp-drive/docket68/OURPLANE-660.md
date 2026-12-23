@@ -107,5 +107,6 @@ You ruled at 650 that each universe has its own leak. For universes with our ℓ
 - **ℓ.** *[Item 662 (`STEP-662.md`): the step cannot be derived from what we have, and it and ℓ are one unknown. The
   strength is one "only if all the math supports it". The math allows it and does not single it out, so it is open.]*
 - Whether the separate field has spin 0.
-- What adds the second wave where position 2's bulk lies on the other side.
+- What adds the second wave where position 2's bulk lies on the other side. *[Item 669: it has to make the
+  difference between the two sides' pulls, 1/ℓ² and 1/(2ℓ)².]*
 - The law of 653 is still a named reading. Neither field is in the register.

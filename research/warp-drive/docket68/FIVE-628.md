@@ -176,6 +176,9 @@ most 8.8 μm, so a gravity test between 8.8 and 10.6 μm would settle whether th
 *[Item 667 (`COPIES-667.md`), a correction: that holds only if each leak is carried once. The bulk's symmetries can't
 give five copies. They give six if our plane's two sides are alike and separate, and then ℓ is at most 8.8 μm.]*
 
+*[Item 669 (`POSITIVE-669.md`): if position 2's bulk is on the other side, the limit of 8.8 μm goes. The light field's
+height then comes mostly from inside our plane, which is not worked out.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

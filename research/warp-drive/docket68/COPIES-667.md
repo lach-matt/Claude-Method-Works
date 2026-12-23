@@ -94,6 +94,11 @@ The two older rulings are about the trip, where position 2's plane lies on ours.
 about the whole bulk. Where position 2 sits in that shape has never been worked out. So this is a gap, and not yet a
 contradiction.
 
+*[Item 669 (`POSITIVE-669.md`), a correction: I read 214 wrongly. It speaks of two bulks. And the two do not have to be
+alike in size. If the two sides' leaks match in the flat chart, witnesses agree for any ratio. Position 2's bulk has a
+place on the other side of our plane in the 8D shape. So the six copies can be the three walls on our side and on
+position 2's, at a price.]*
+
 ## 5. Why not gravity's five parts (computed, exact)
 
 Your instinct has something real behind it. Turn our space by one fifth of a turn, and gravity's five parts do change
@@ -115,7 +120,8 @@ would have no height at all, and there would be no dark energy.
 | Nothing else pushes the light field | not settled |
 
 **The last was the strongest objection at 665.** The bulk's symmetries now forbid every direct push up to the fifth
-power, however strong. The sixth is allowed, and it has to be weaker than about 10⁻⁶³ of our plane's own push.
+power, however strong. *[Item 669: for two sides of one size. For unlike sides only the first two are forbidden
+exactly.]* The sixth is allowed, and it has to be weaker than about 10⁻⁶³ of our plane's own push.
 - If each power is as weak as the leaks are, it is 10⁻⁸⁸, and all is well.
 - The published estimate of gravity's own push is far too strong (READ, Alonso and Urbano 2017, eq. 35). For the reach
   the light field needs, it gives a suppression of e to the −1 to −3. The dark energy needs e to the −283.
@@ -136,6 +142,9 @@ full turn is six times what I gave at 665.
 So ℓ would lie between 0.667 nm and 8.8 μm, instead of 10.6. **That can be tested:** if ℓ were measured between 8.8 and
 10.6 μm, six copies carried once each would be wrong. The board's example of 8.24 μm still fits, but only with the light
 field near the top of its swing, at least 123° from rest.
+
+*[Item 669: this limit holds for two sides of one size. With position 2's bulk on the other side it does not, and the
+window's own top rules.]*
 
 **Corrected from 665:** I said an ℓ above 8.8 μm would mean exactly five copies. That holds only if each leak is
 carried once. If each of the six is carried twice, the longest ℓ is 10.1 μm. The second way of section 3 carries each

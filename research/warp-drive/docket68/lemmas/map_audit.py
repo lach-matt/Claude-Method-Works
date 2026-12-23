@@ -71,7 +71,8 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"Which kind it is waits on you", 664), (r"If you rule for the constant kind", 664),
               (r"our universe stops growing in 28", 665), (r"leak is 2\.66, a small", 665),
               (r"would mean exactly five copies", 667), (r"whether the separate field comes in equal copies", 667),
-              (r"so one for each would be\s+natural", 667))
+              (r"so one for each would be\s+natural", 667),
+              (r"sits in the 8D shape is not worked out", 669), (r"on a condition that waits on you", 669))
 
 
 def words():

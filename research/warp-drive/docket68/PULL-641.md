@@ -31,6 +31,9 @@ mutants 2/2). No register row rests on this, and none changes.
 
 ## 2. The pull (computed, exact; READ)
 
+*[Item 669 (`POSITIVE-669.md`): position 2's bulk fits on the other side of our plane, with the same three walls, and
+there the constant is 1/(2ℓ)² + 3/a². So the two sides of our plane do not share it.]*
+
 The 8D bulk bends inward everywhere at one constant, K₈ = 1/ℓ² + 3/a². Every cell shares it. Each wall pushes against it,
 and each push takes away part of the pull:
 

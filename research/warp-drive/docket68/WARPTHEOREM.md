@@ -153,7 +153,29 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 668 (the bulk's symmetries, and the literature).** You asked for the number of copies to be
+**Where it stands, at item 669 (positive geometry).** You asked what our work in positive geometry says to the open
+questions (M-POSITIVE-GEOMETRY). No status moves.
+- **It opens a way through the question of 667** (`POSITIVE-669.md`, `lemmas/ell_positive.py`), and corrects me: 214
+  speaks of two bulks, and I had read it as one side.
+- **The other side of our plane can be position 2's bulk** (275, B6), and the six copies can still work: three walls, on
+  our side and on position 2's. If the two sides' leaks match in the flat chart, every witness agrees, exactly, for any
+  ratio of sizes.
+- **Position 2 has a place in the 8D shape.** Its bulk is the other side of our plane, and the three walls run straight
+  through with the same push. The pull then differs between the two sides.
+- **The price.** 667's limit of 8.8 μm goes, and the light field's height is not predicted, since most of it comes from
+  inside our plane. That inside has to be a mirror to one part in 10¹⁵. The symmetries forbid a direct push only to the
+  second power. And 650 is strained: the two universes share a mean leak and a swing.
+- **The leaks are a positive geometry themselves,** a Vandermonde cell, for sides of one size.
+- **There is room for one light field.** With sides of one size a second way to move exists and is unsafe. With position
+  2 on the other side only the light field's way is left.
+- **It is silent** on the walls' angles, on gravity's own push, and on ℓ.
+- **All 95 rows stand.**
+- **Waits on you:** which picture holds. Is the other side of our plane position 2's bulk, or the same bulk again (638)?
+- **Open:** that; our plane's inside; a direct push on the light field; what makes the separate field end on our plane;
+  what holds the swing and the walls' angles; where the light field is now, and its reach; ℓ; the heavy field's
+  strength; the fields' spin; the second wave; and the law of 653, a named reading.
+
+**Where it stood at item 668 (the bulk's symmetries, and the literature).** You asked for the number of copies to be
 derived and for the bulk's symmetries to be identified (667, M-DERIVE-COPIES, M-BULK-SYMMETRIES), and for an agent to
 search the outside literature (668, M-BULK-LITERATURE). No status moves.
 - **The symmetries** (`COPIES-667.md`, `lemmas/ell_copies.py`). The empty 8D bulk has 36 motions. One, two and three
@@ -165,6 +187,7 @@ search the outside literature (668, M-BULK-LITERATURE). No status moves.
 - **What your rulings say of the other side.** The shape of 638 has it alike. In 214 each side sees its own reflection,
   and by 213, 275 and B6 position 2's bulk lies there, with twice our ℓ. In either of those the six fail. Where position
   2 sits in the 8D shape has not been worked out.
+  *[Item 669: corrected. 214 speaks of two bulks, the sizes may differ, and position 2 has a place in the shape.]*
 - **ℓ is at most 8.8 μm for six copies,** each leak carried once.
 - **The literature** (`LITERATURE-668.md`). The shape, its kind of symmetry and our way of counting are published. New to
   the record: the angles between the walls are light fields that something must hold; the published estimate of gravity's
@@ -2095,6 +2118,31 @@ register row changes.
   Alonso and Urbano's action is 0.70 over the reach, where 283 is needed; it is a four-dimensional estimate.
 - **ℓ (computed).** Six copies give 8.80 μm at most, 5.11 on the second branch, and 10.05 if each leak is carried twice.
 - **Corrected from 665:** an ℓ above 8.8 μm means five copies only if each leak is carried once.
+
+**Item 669: positive geometry on the open questions** (M: "Consider our works in positive geometry, what can those
+concepts of higher dimensional geometry say to are current questions?"). `POSITIVE-669.md`; `lemmas/ell_positive.py`
+(P0-P9, selftest 13/13, mutants 2/2); the index is `paper/pirm/`. No register row changes. Checked by an agent in this
+session.
+- **The cell (computed, exact; READ).** For sides of one size the four power sums of n leaks above the floor 2 − ν form
+  the Vandermonde cell of Mohammadi and Seemann (2510.11614), with the edges of a cyclic polytope: 8 faces of the top
+  size for six. Inside, n − 4 ways to move; on the edge, none. The least number five is the positivity of the moment
+  curve.
+- **One light field (computed).** Of the two ways of six leaks, the second is a saddle at rest: at a mean of 2.27 and a
+  swing of 0.98 the dark energy falls by 0.20 e² one way and rises by 0.25 e² the other. For unlike sides the bending
+  fixes five sums, and the one way left is the light field's.
+- **The ring (computed; READ).** A two-part pattern sent round n walls has every determinant positive only when its sign
+  turns on return, at 180/n degrees. Karp's unique positive fixed point (1805.06004).
+- **Edge or cut (computed, exact; READ).** With a leak b the half space gives a cosmological polytope's form plus
+  1/((x₁ + k)(x₂ + k)(k + b)). A field that passes through gives the same first part and half the second, so an image
+  alone decides nothing. Six copies need the separate field to end on our plane, which no ruling says.
+- **Flat chart (computed, exact).** The third wave in the logarithm is ¾A³(ĥ₁ − ĥ₂), ĥ = β − 3/(2ℓ), for any two radii.
+  Our plane's own law gives both sides B − ¾(1/ℓ₁ + 1/ℓ₂) when the edge term is 3/16, a choice.
+- **Our plane's inside (computed).** For ℓ and 2ℓ the height is −0.10A³ from the far part and −0.33A³ in all at t/ℓ =
+  0.005. An odd part in the leak's shape of order t/ℓ can turn its sign.
+- **Position 2's place (computed, exact).** Ω⁻¹ = 1 + |y|/ℓ_s + Σ|w_i|/a solves R = −7K_s g on each side, joins at our
+  plane, and leaves the walls' push the same.
+- **A direct third power (computed)** carries one factor of the bending: 3 × 10⁴ of the dark energy at 8.24 μm if each
+  power costs t/ℓ.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

@@ -170,7 +170,10 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   nearly cancel, and that is why it is weak. It swings between push and pull and never falls below zero.]* *[Items 667
   and 668 (`COPIES-667.md`, `LITERATURE-668.md`): the bulk's symmetries are identified. They can't give five copies.
   Three walls give three, and six if our plane's two sides are alike and separate. Whether they are waits on M. The
-  literature has the shape and the method, and warns that the angles between the walls are light fields too.]*
+  literature has the shape and the method, and warns that the angles between the walls are light fields too.]* *[Item
+  669 (`POSITIVE-669.md`): positive geometry opens a way through. The other side of our plane can be position 2's bulk,
+  and the six copies can still work, as three walls on our side and on position 2's. The price is the limit of 8.8 Î¼m
+  and part of the light field's protection. Which picture holds waits on M.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.
