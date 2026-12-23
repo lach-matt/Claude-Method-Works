@@ -173,6 +173,9 @@ light field rolls, not ℓ.]*
 32π²)^(1/4). D is a definite number once the count of copies and the swing are known. For six copies or more ℓ is at
 most 8.8 μm, so a gravity test between 8.8 and 10.6 μm would settle whether there are exactly five.]*
 
+*[Item 667 (`COPIES-667.md`), a correction: that holds only if each leak is carried once. The bulk's symmetries can't
+give five copies. They give six if our plane's two sides are alike and separate, and then ℓ is at most 8.8 μm.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

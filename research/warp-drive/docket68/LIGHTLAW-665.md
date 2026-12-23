@@ -102,6 +102,7 @@ gravity is, and past that the copy is unstable.
 
 What this gives:
 - **If ℓ is ever measured above 8.8 μm, there are exactly five copies.**
+  *[Item 667 (`COPIES-667.md`), a correction: only if each leak is carried once.]*
 - **ℓ is not sensitive to details.** It goes as a fourth root. Knowing D to a factor of 2 gives ℓ to 19 percent.
 - **For five copies, with the light field a quarter turn from rest:**
 
@@ -157,6 +158,9 @@ all of these hold:
 
 So the law explains the weakness **given** such a symmetry. Whether the bulk has it is not shown.
 
+*[Item 667 (`COPIES-667.md`): the bulk's symmetries are now identified. They forbid every direct push up to the fifth
+power, and allow the sixth.]*
+
 The agent also noted that at the very end of the swing one copy has no mass on our plane, and the light field's motion
 could then make particles. An ordinary swing avoids that.
 
@@ -164,6 +168,8 @@ could then make particles. An ordinary swing avoids that.
 
 - **The number of copies.** Five is the least, and gravity has five parts, so one copy for each part would be natural.
   I have not derived that.
+  *[Item 667: it can't be so. The bulk's symmetries never repeat after five steps, and gravity's parts cycle only by
+  turning our own space. The bulk gives three, or six if our plane's two sides are alike and separate.]*
 - **The swing A.** If the most open copy were exactly as open as gravity, the swing would be fixed too.
 - **Where the light field is now,** and its reach. To be rolling this slowly it needs a reach of about one Planck unit
   or more for each cycle, unless it started close to its highest point.

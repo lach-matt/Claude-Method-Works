@@ -30,8 +30,8 @@ Sources, READ (abstracts): [H] Hook, 1802.10093; [DGQR] Di Luzio, Gavela, Quilez
      rests.  For each N and swing they fix the mean leak and M^2, on two branches.
   J6 (computed) The path to l.  l = (hbar c D (1 - cos v)/(32 pi^2 rho))^(1/4).  The swing ends where one copy would be
      as open as gravity, b_k = 2 - nu, past which it is unstable.  So each N has a longest l: 13.9 um for 5, 8.8 for 6,
-     6.4 for 7, 5.0 for 8, 1.6 for 16.  An l above 8.8 um means exactly five copies.  And l goes as the fourth root, so D
-     known to a factor of 2 gives l to 19 percent.
+     6.4 for 7, 5.0 for 8, 1.6 for 16.  An l above 8.8 um means exactly five copies [667: if each leak is carried once].
+     And l goes as the fourth root, so D known to a factor of 2 gives l to 19 percent.
   J7 (computed) What it does.  It swings about its rest.  For a slope of 1 today, a quarter turn out: w = -0.87, it
      pushes for 16 Gyr more, pulls until 41, then pushes again.  Its energy is never below zero, so it always keeps WEC,
      and it breaks and keeps SEC in turn.  Our universe never stops growing.  Its mass is about 2e-33 eV.  [Corrects 664

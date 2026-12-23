@@ -49,6 +49,8 @@ the place where gravity is held.
 - **σ is not recomputed.** Items 632 to 635 used closed directions. *[Item 638 (`SIGMA-638.md`): recomputed. Still
   anti-de Sitter, c4 from −37 to −50; the fermion question reopens with the same answer as 633.]*
 - **Three walls are new.** No row has them. Their tensions have to be tuned, as our own plane's is.
+- *[Item 668 (`LITERATURE-668.md`): the angles between the walls are light fields too (READ, hep-th/0512247, pp. 5-6;
+  hep-th/0403208, p. 20). Something has to hold them. Not worked out.]*
 
 ## 5. A picture that comes with it (deduced)
 

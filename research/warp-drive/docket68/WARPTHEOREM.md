@@ -153,7 +153,30 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 665 (the light field's law).** You asked for the light field's law, to explain its weakness
+**Where it stands, at item 668 (the bulk's symmetries, and the literature).** You asked for the number of copies to be
+derived and for the bulk's symmetries to be identified (667, M-DERIVE-COPIES, M-BULK-SYMMETRIES), and for an agent to
+search the outside literature (668, M-BULK-LITERATURE). No status moves.
+- **The symmetries** (`COPIES-667.md`, `lemmas/ell_copies.py`). The empty 8D bulk has 36 motions. One, two and three
+  walls leave 28, 21 and 15, and our plane leaves 10, which are our own spacetime's. It also has 96 mirrors and
+  exchanges, and none takes five steps to return.
+- **The number.** Any law needs at least five different leaks. The bulk can't give five. Three walls always give three,
+  which is not enough. They give six when our plane's two sides are alike and are separate places. Then the light field
+  has to be an angle.
+- **What your rulings say of the other side.** The shape of 638 has it alike. In 214 each side sees its own reflection,
+  and by 213, 275 and B6 position 2's bulk lies there, with twice our ℓ. In either of those the six fail. Where position
+  2 sits in the 8D shape has not been worked out.
+- **ℓ is at most 8.8 μm for six copies,** each leak carried once.
+- **The literature** (`LITERATURE-668.md`). The shape, its kind of symmetry and our way of counting are published. New to
+  the record: the angles between the walls are light fields that something must hold; the published estimate of gravity's
+  own push on the light field is far too strong, though it is not made for a bulk like ours; and equal copies have been
+  used for dark energy already.
+- **All 95 rows stand.**
+- **Waits on you:** whether the other side of our plane is a real second place, alike and separate.
+- **Open:** that, and position 2's place in the 8D shape; the sixth power; what holds the swing and the walls' angles;
+  where the light field is now, and its reach; ℓ; the heavy field's strength; the fields' spin; the second wave beside
+  position 2; and the law of 653, a named reading.
+
+**Where it stood at item 665 (the light field's law).** You asked for the light field's law, to explain its weakness
 and open a path to ℓ (M-LIGHT-LAW), and allowed agents inside this session (666, M-AGENTS-IN-SESSION). No status moves.
 - **The law** (`LIGHTLAW-665.md`, `lemmas/ell_law.py`). The light field is an angle shared by N equal copies of the
   separate field, their leaks b + A cos(θ + 2πk/N). Its energy has a closed form and is one wave, (1 − cos ϑ)/2.
@@ -161,6 +184,7 @@ and open a path to ℓ (M-LIGHT-LAW), and allowed agents inside this session (66
   does not feel the angle at all, and every witness sees the same. With fewer, the field could not be light.
 - **The weakness is explained.** Each leak swings by order one, and the copies nearly cancel.
 - **The path to ℓ.** Each N has a longest ℓ: 13.9, 8.8, 6.4 and 5.0 μm for 5, 6, 7 and 8. An ℓ over 8.8 means five.
+  *[Item 667: only if each leak is carried once. And the bulk can't give five.]*
 - **It swings between push and pull,** and its energy is never below zero. Corrected from 664: our universe does not
   stop growing.
 - **All 95 rows stand,** and 649, 650 and 657 with them.
@@ -2048,6 +2072,29 @@ and M-AGENTS-IN-SESSION, directions. No row changes.
 - **Checked by an agent in this session, by its own methods.** The five-copy rule, the closed form, D and R confirmed.
   Its conditions, carried: the copies exactly equal; one single wave (two would need N ≥ 9); no direct term in our
   plane's push, which the copies do not forbid; and leaks of order one, which is gravity's own strength (exact).
+
+**Items 667 and 668: the bulk's symmetries, the number of copies, and the literature** (M: "we need to derive it. And we
+need to identify the symmetries of the bulk"; "Lets have an agent crawl the web for outside literature involving these
+bulk topics"). `COPIES-667.md`, `LITERATURE-668.md`, `lemmas/ell_copies.py` (K0-K10, selftest 11/11, mutants 2/2). No
+register row changes.
+- **Symmetries (computed, exact).** so(2,7) has 36 generators. Keeping one, two and three walls leaves 28, 21 and 15, and
+  our plane 10. The outside's mirrors and wall exchanges number 96, with orders 1, 2, 3, 4 and 6. A fourth like wall
+  would add order 8. The 4+4 of 611 is not a symmetry.
+- **The least number (computed, exact).** Four power sums fixed and one common mass leave no motion to four or fewer
+  different leaks, whatever law they follow. It is the plane's dimensions plus one. Gravity's parts equal the dimensions
+  only in five.
+- **The number (computed).** Of 30 kinds of place, seven leave a light field free, all on one side of our plane and with
+  the three directions told apart. The pattern has two parts, the first power felt is the sixth, and the smallest set is
+  six. A second way, from an agent and confirmed: 24 fields that point outside, in the eight corners, again six leaks.
+- **Not gravity's five parts (computed, exact).** A fifth of a turn of our space cycles them, but nothing may depend on
+  it.
+- **The other side of our plane (computed, exact; the record).** Alike and separate: six. Our own reflection (214):
+  three, and the third power is felt. Position 2's bulk (213, 275, B6): a third wave −9A³(r − 1)/8r stays in every
+  witness's logarithm.
+- **A direct push (computed; READ).** Forbidden to the fifth power. The sixth must be under 10⁻⁶³ of our plane's push.
+  Alonso and Urbano's action is 0.70 over the reach, where 283 is needed; it is a four-dimensional estimate.
+- **ℓ (computed).** Six copies give 8.80 μm at most, 5.11 on the second branch, and 10.05 if each leak is carried twice.
+- **Corrected from 665:** an ℓ above 8.8 μm means five copies only if each leak is carried once.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

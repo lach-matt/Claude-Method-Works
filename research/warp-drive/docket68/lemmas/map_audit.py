@@ -69,7 +69,9 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"Whether our plane is of the register", 660), (r"which is yours to rule", 660),
               (r"The\s+value the later work uses as its example", 663), (r"A cause for the step, or a measurement", 663),
               (r"Which kind it is waits on you", 664), (r"If you rule for the constant kind", 664),
-              (r"our universe stops growing in 28", 665), (r"leak is 2\.66, a small", 665))
+              (r"our universe stops growing in 28", 665), (r"leak is 2\.66, a small", 665),
+              (r"would mean exactly five copies", 667), (r"whether the separate field comes in equal copies", 667),
+              (r"so one for each would be\s+natural", 667))
 
 
 def words():
