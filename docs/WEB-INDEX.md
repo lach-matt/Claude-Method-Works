@@ -1663,9 +1663,15 @@ explorer's own, kept in the browser under the same name (`theme`), so a change o
 also in another tab and on going back to a page the browser had kept. Until a reader chooses, the page is light whatever the
 device is set to, and a `color-scheme` of `only light` keeps a browser from darkening it.
 
+**The map's own switch is set aside here.** Since item 657 (2026-12-23) the map has a light and dark switch of
+its own, for where it stands alone; it needs two scripts, and keeps its choice under another name. On the
+site those scripts, a plain `<script>` that names `data-theme`, are carried as escaped text under a type no
+browser runs, and the map's button is hidden, since the bar has one. `--verify` still gives the map back
+byte for byte. The first map with the switch was refused, and the page kept the map before it until this.
+
 **No script can run on it but that button's.** The explorer, at the same origin, can keep a reader's own
 API key in the browser's storage, and a script on any page of the site could read it. So `warpmap.py`
-refuses a map that carries a script, a frame, a form, an event handler, a script address or a style sheet from
+refuses a map that carries any other script, a frame, a form, an event handler, a script address or a style sheet from
 anywhere but Google Fonts, and the page's own content policy tells the browser to run one script, named by
 the sha256 of its text, and no other. That script is `SCRIPT` in `warpmap.py`: it reads and writes the
 light or dark choice and nothing else, and without it the button stays hidden. The policy is the wall,

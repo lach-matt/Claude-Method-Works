@@ -12,11 +12,12 @@ out of the page, without that addition, and hold it against both.
 The page opens light whatever the reader's device is set to, and a button in its bar turns it dark and back, by the
 author's decisions of the same day. The map has both sets of colours and takes the one its page's <html> names in
 data-theme, so the shell names it. The choice is the explorer's own, kept under the same name: made on either, it
-holds on both.
+holds on both. The map has a light and dark switch of its own for where it stands alone. Here it is set aside: its
+scripts, those that name data-theme, are carried as text that no browser runs, and its button is hidden.
 
 It refuses a map that would be unsafe or broken as a page of this site. The explorer at the same address can hold a
-reader's own API key in the browser's storage, and a script on any page here could read it: so a map with a script,
-a frame, an event handler or a style sheet from anywhere but Google Fonts is refused, and the page's own policy tells
+reader's own API key in the browser's storage, and a script on any page here could read it: so a map with any other
+script, a frame, an event handler or a style sheet from anywhere but Google Fonts is refused, and the page's own policy tells
 the browser to run one script, the button's, which it names by its sha256, and no other. That policy is the wall: it stands before anything of the map's, a browser applies it
 whatever it makes of the markup, and tools/sitecheck.mjs tries it in one. The refusals here are the check before it.
 They read the map twice, as elements and as plain text, because a browser and Python's parser can take odd markup two
@@ -89,20 +90,20 @@ RECORD = "<!-- made by tools/warpmap.py, never by hand: map at commit %s, %s, md
 _RECORD = re.compile(r"<!-- made by tools/warpmap\.py, never by hand: map at commit ([0-9a-f]{40}), "
                      r"(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ), md5 ([0-9a-f]{32}) -->\n")
 # what a map opens with: its title, links, styles and comments, before its first visible element
-_HEAD = re.compile(r"(?:\s*(?:<title>.*?</title>|<link\b[^>]*>|<meta\b[^>]*>|<style\b[^>]*>.*?</style>|<!--.*?-->))+", re.S | re.I)
+_HEAD = re.compile(r"(?:\s*(?:<title>.*?</title>|<link\b[^>]*>|<meta\b[^>]*>|<style\b[^>]*>.*?</style>|<script\b[^>]*>.*?</script>|<!--.*?-->))+", re.S | re.I)
 _TITLE = re.compile(r"(<title>)(.*?)(</title>)", re.S | re.I)
 # stands before each part of the map. It carries the map's md5, which no map can contain, so no text of a map's is one.
 MARK = "<!-- map %s -->"
 
 # the link back and the button, in the map's own colours; the class names are this program's, so no rule of the map's
-# meets them
+# meets them. The last rule hides the map's own switch, whose id its checker, map_audit.py, holds
 BAR_STYLE = ("<style>.mi-bar { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; "
              "gap: 4px 18px; padding: 10px 20px; font-size: 14px; background: var(--surface, Canvas); "
              "border-bottom: 1px solid var(--rule, GrayText); } .mi-bar a { color: var(--ink, CanvasText); } "
              ".mi-bar .mi-name { font-weight: 600; text-decoration: none; } .mi-bar .mi-tools { display: flex; align-items: center; gap: 10px; } "
              ".mi-bar .mi-theme { margin: -8px -10px -8px 0; min-width: 36px; min-height: 36px; padding: 0; border: 0; border-radius: 6px; "
              "background: transparent; color: var(--ink, CanvasText); font: inherit; font-size: 21px; line-height: 1; cursor: pointer; } "
-             ".mi-bar .mi-theme:hover { background: var(--sunk, transparent); }</style>\n")
+             ".mi-bar .mi-theme:hover { background: var(--sunk, transparent); } button#theme { display: none; }</style>\n")
 BAR = ('<nav class="mi-bar" aria-label="Site"><a class="mi-name" href="../index.html">The Master Index</a>'
        '<span class="mi-tools"><a href="../index.html">Open the explorer</a><button type="button" class="mi-theme" '
        'aria-label="Toggle light or dark theme" title="Toggle theme" hidden>◐</button></span></nav>\n')
@@ -122,6 +123,26 @@ class _Reader(HTMLParser):
         self.tags.append(("!doctype", []))
 
 
+# a script of the map's own light and dark switch: it names data-theme, and holds nothing a browser could read as the
+# end of it, or as the start of another. Under HELD's tag it is text, which no browser runs, and it is escaped, so that
+# no markup in it is markup wherever it stands. No map can contain HELD, since a script with an attribute is refused
+_SCRIPT = re.compile(r"<script>((?:(?!<!--|(?i:</?script)).)*)</script>", re.S)
+_HELD_ATTRS = [("type", "text/plain"), ("data-mi", "set-aside")]
+HELD = "<script%s>" % "".join(' %s="%s"' % kv for kv in _HELD_ATTRS)
+_HELD = re.compile(re.escape(HELD) + "([^<]*)</script>")
+
+
+def _set_aside(text, leave_out=False):
+    """The map with the scripts of its own switch as text, or without them."""
+    return _SCRIPT.sub(lambda m: m.group(0) if "data-theme" not in m.group(1) else
+                       "" if leave_out else HELD + html.escape(m.group(1), quote=False) + "</script>", text)
+
+
+def _put_back(text):
+    """The map again, from _set_aside's."""
+    return _HELD.sub(lambda m: "<script>" + m.group(1).replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&") + "</script>", text)
+
+
 BARRED = ("script", "iframe", "frame", "object", "embed", "base", "form", "portal")
 # the same, looked for in the plain text, wherever they stand: in a comment, in a style, in a drawing
 _BARRED_TEXT = re.compile(r"<(%s)[\s/>]" % "|".join(BARRED), re.I)
@@ -136,10 +157,15 @@ def _script_address(v):
 
 def faults(text):
     """Why a map cannot be a page of this site; [] when it can."""
+    held = _set_aside(text)
+    text = _set_aside(text, leave_out=True)
     r = _Reader()
-    r.feed(text)
+    r.feed(held)
     r.close()
     out = []
+    if r.tags.count(("script", _HELD_ATTRS)) != held.count(HELD):
+        out.append("a <script> of its own switch inside something else, a comment or an attribute")
+    r.tags = [t for t in r.tags if t != ("script", _HELD_ATTRS)]
     n = lambda *names: sum(1 for t, _a in r.tags if t in names)
     if n("!doctype", "html", "head", "body"):
         out.append("it already has the outer shell of a page (a doctype, <html>, <head> or <body>)")
@@ -192,8 +218,8 @@ def wrap(source, commit, date):
             + '<meta name="description" content="%s">\n<link rel="canonical" href="%s">\n<link rel="icon" href="%s">\n'
               % (esc(DESCRIPTION), esc(SITE_URL + PAGE), ICON)
             + "<script>" + SCRIPT + "</script>\n" + BAR_STYLE
-            + mark + _TITLE.sub(lambda m: m.group(1) + m.group(2) + SUFFIX + m.group(3), head, count=1)
-            + "</head>\n<body>\n" + BAR + mark + text[len(head):] + FOOT).encode("utf-8")
+            + mark + _TITLE.sub(lambda m: m.group(1) + m.group(2) + SUFFIX + m.group(3), _set_aside(head), count=1)
+            + "</head>\n<body>\n" + BAR + mark + _set_aside(text[len(head):]) + FOOT).encode("utf-8")
 
 
 def unwrap(page):
@@ -208,7 +234,7 @@ def unwrap(page):
         return None
     head = parts[1][:-len("</head>\n<body>\n" + BAR)]
     head = _TITLE.sub(lambda m: m.group(1) + m.group(2).removesuffix(SUFFIX) + m.group(3), head, count=1)
-    return ((head + parts[2][:-len(FOOT)]).encode("utf-8"),) + rec.groups()
+    return (_put_back(head + parts[2][:-len(FOOT)]).encode("utf-8"),) + rec.groups()
 
 
 def page_faults(page):
@@ -279,13 +305,20 @@ def selftest():
     check("its bar has the button, named, and hidden until the script that works it has run",
           re.findall(r'<button [^>]*>', t), ['<button type="button" class="mi-theme" aria-label="Toggle light or dark theme" title="Toggle theme" hidden>'])
     check("a page as made has no fault", page_faults(page), [])
+    first, second = "<script>try{root.setAttribute('data-theme',1<2&&'&lt;')}catch(e){}</script>", "<script>\nb.onclick = 'data-theme';\n</script>"
+    switch = (head.replace("</title>\n", "</title>\n" + first + "\n") + body.replace("<h1>", '<button id="theme">Dark</button><h1>') + second + "\n").encode("utf-8")
     for what, odd in (("a comment like the page's own markers", src.replace(b"</title>", b"</title>\n<!-- map -->", 1)),
                       ("another page's marker and record", src.replace(b"</title>\n", ("</title>\n" + RECORD % (c, d, "0" * 32) + MARK % ("0" * 32)).encode(), 1)),
                       ("its title tag in capitals", src.replace(b"<title>", b"<TITLE>").replace(b"</title>", b"</TITLE>")),
                       ("a title that already ends in the site's name", src.replace(b"</title>", (SUFFIX + "</title>").encode(), 1)),
+                      ("a light and dark switch of its own", switch),
                       ("line ends as Windows writes them", src.replace(b"\n", b"\r\n"))):
         made = wrap(odd, c, d)
         check("a map with %s comes back out whole" % what, (odd != src, page_faults(made), unwrap(made)[0] == odd), (True, [], True))
+    s = _Reader()
+    s.feed(wrap(switch, c, d).decode("utf-8"))
+    check("a map's own switch is set aside: the page runs its own script, the map's two are text, and the map's button is hidden",
+          ([dict(a).get("type") for x, a in s.tags if x == "script"], "button#theme { display: none; }" in t), ([None, "text/plain", "text/plain"], True))
     # negative controls: each of these must be refused, or found
     check("a changed letter is found", page_faults(page.replace(b"One</h1>", b"Two</h1>"))[0][:18], "the map in it has ")
     check("a page that is not UTF-8 is found, and does not stop the check", page_faults(page.replace(b"One</h1>", b"\xff</h1>")), ["not a page this program made"])
@@ -294,6 +327,13 @@ def selftest():
     check("a changed policy is found", page_faults(page.replace(b"default-src 'none'", b"default-src *")), ["not what this program makes of the map in it"])
     for name, bad, say in (
             ("a script", body + "<script>x()</script>", "<script>"),
+            ("a script beside its own switch's", body + second + "<script>x()</script>", "1 <script>"),
+            ("a script from an address, though it names data-theme", body + '<script src="x">data-theme</script>', "<script>"),
+            ("its switch's script, opened inside a comment that hides its end", body + "<script><!--<script>data-theme</script>x()</script>", "<script>"),
+            ("markup let out of an attribute by its switch's script", body + '<a title="<script>data-theme</script> <a href=javascript:x()>">', "a script address"),
+            ("its switch's script in capitals, which would not come back as it was", body + "<SCRIPT>data-theme</script>", "<script>"),
+            ("its switch's script inside a comment", body + "<!-- <script>data-theme</script> -->", "inside something else"),
+            ("a map that already says what this program would", body + HELD + "data-theme</script>", "<script>"),
             ("a script in capitals", body + "<SCRIPT src=x></SCRIPT>", "<script>"),
             ("an event handler", body.replace("<p>", '<p onclick="x()">'), "an event handler, onclick"),
             ("a script address, spaced", body.replace('"#a"', '" java\tscript:x()"'), "a script address"),
