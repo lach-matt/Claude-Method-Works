@@ -152,7 +152,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   (`CONSTANT-656.md`): gravity leaks too. The strength of our gravity is how much of the bulk's reaches our plane. So
   our universe has two leaks, one that makes its gravity and one that makes its dark energy.]* *[Item 657
   (`THICKNESS-657.md`): M accepted the two leaks. They hold for a plane with real thickness. How big the second one is
-  depends on what our plane is made of, which the theorem does not say yet.]*
+  depends on what our plane is made of, which the theorem does not say yet.]* *[Item 658
+  (`MAKER-658.md`): the primordial field does not make our plane. A heavier field of its own would. The register has
+  held a plane of that kind since 441, and on it the second leak is 2.58.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

@@ -153,7 +153,16 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 657 (a plane with real thickness).** You accepted the two leaks (M-TWO-LEAKS) and asked for
+**Where it stands, at item 658 (what makes our plane).** You asked whether the separate field makes our plane
+(M-PLANE-MAKER). No status moves.
+- **It does not** (`MAKER-658.md`, `lemmas/ell_maker.py`). A plane's maker has to settle on both sides. The separate
+  field's mass² is negative, which the leak needs, and with it every trace of the field grows away from the plane.
+- **A plane's maker is a heavy field,** above 1.9 TeV for ours. B5b's wall (441) is exactly such a plane.
+- **On B5b's wall the second leak is one number, 2.58,** 2.56 to 2.59 over the window.
+- **Corrected:** 657 said the theorem does not describe the plane's inside. B5b holds one that is possible.
+- **Open:** whether ours is of that kind, which is yours to rule; ℓ; and the law, a named reading.
+
+**Where it stood at item 657 (a plane with real thickness).** You accepted the two leaks (M-TWO-LEAKS) and asked for
 the plane's thickness to be tested (M-TEST-THICKNESS). No status moves.
 - **The second leak survives thickness** (`THICKNESS-657.md`, `lemmas/ell_thick.py`). On a smooth plane, in 30 forms, the
   energies of gravity and the field still cancel in 27. The three that fail all have a hollow middle.
@@ -1835,6 +1844,23 @@ M-TEST-THICKNESS. No row changes.
   the work had moved it. `lemmas/map_audit.py` now holds that at every render (A14 to A16, 17/17, mutants 15/15): each
   part names the item that last changed it, superseded wording may not read as current, and the light and dark switch
   (M-MAP-THEME) is there.
+
+**Item 658: what makes our plane** (M: "Yes, work out whether the separate field makes our plane"). `MAKER-658.md`;
+`lemmas/ell_maker.py` K0-K7, selftest 7/7, mutants 3/3. Carried as M's: M-PLANE-MAKER, a direction. No row changes.
+- **By its shape (computed, exact).** Off a plane that holds gravity a field goes as e^(sy/ℓ), s² − 4s − M² = 0. For
+  M² < 0 both s are positive, so it cannot settle and must be zero. In the 27 forms of 657 the leak carried has M² from
+  −2.75 to −1.71. The second leaks with M² > 0 (six forms, and 649's 7.97) would make planes 0.7 to 2.2 ℓ thick.
+- **One field for both (computed, exact).** On φ′ ~ sechⁿ, gravity's five parts and the maker's ripples leave
+  −n(1 + 2a)/8 of dependence on the witness's scale. Never zero.
+- **By its quantum energy (computed).** (w/12π)(l₅/t)³ of σ, w = 0.013 − 0.135 per e-fold of cut: under 1 percent for
+  t ≥ l₅.
+- **A maker's mass (computed; READ).** M² = q² + 4q/ℓ, q its rate of fading. t < 1.1e-19 m (2110.00500, 1/R > 1.86 TeV)
+  gives M > 1.9 TeV; t = l₅ gives 1.5e9 GeV.
+- **The leak on B5b's wall (computed; deduced).** Kink, leak spread as sech²: b = 2.5827 at 8.24 μm, 2.564 to 2.594 over
+  the window; 2.395 with the mass constant through the plane. The maker's ripples, balanced by 652, are −0.795 in c₄;
+  counted, b = 2.15.
+- **Corrects 657 (the record; computed).** B5b's wall is a smooth plane with an inside, seated since 441. Second leaks:
+  21 of 27 forms, 3.06 to 6.04, not five.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

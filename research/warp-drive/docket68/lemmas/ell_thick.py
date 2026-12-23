@@ -24,6 +24,9 @@ a separate session); 2026-12-23.  Built on ell_separate.py (654), whose R6 left 
   T5 (computed) G moves by 2 s0 t/l, so nothing seen can tell: at 1e-19 m, one part in 1e13 or less.
   T6 (deduced) So the leak exists, but its size needs the plane's inside, which the theorem does not have yet.  The
      relation between mass and leak does not depend on it.  No register row changes.
+  [Item 658, two corrections (ell_maker.py).  The register does hold one smooth plane, B5b's wall (b5b_wall.py, 441),
+  and it is the kink; it shows that such a plane can exist, not that ours is one.  And the search here stopped at a leak
+  of 3.4: over 649's whole range 21 forms allow a second leak, up to 6.04, and the same three still have none.]
 
 python3 ell_thick.py [--selftest | --mutants]
 """

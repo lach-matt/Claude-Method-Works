@@ -11,7 +11,9 @@ They are the two numbers of 201. And M-TEST-THICKNESS, done here. Instrument: `l
 - **How thick the plane is makes no difference.** It drops out.
 - **How the inside of the plane is arranged does make a difference.** The leak comes out between 2.03 and 2.77. The
   sharp plane gave 2.48.
-- **So the leak is not yet a number we can calculate.** For that we need to know what our plane is made of.
+- **So the leak is not yet a number we can calculate.** For that we need to know what our plane is made of. *[Item 658
+  (`MAKER-658.md`): the separate field does not make it. On the register's own smooth plane, B5b's, the leak is
+  2.58.]*
 
 ## 1. The test (computed)
 
@@ -47,7 +49,8 @@ thickness. A leak still exists however thick the plane is, and it slides down to
 | mass the same all through | 15 of 15 | 2.03 to 2.69 |
 | the sharp plane of 654 | | 2.48 |
 
-Five of the cases allow a second leak too, between 3.06 and 3.31.
+Five of the cases allow a second leak too, between 3.06 and 3.31. *[Item 658: I had searched only up to 3.4. Over the
+whole range 21 cases do, up to 6.04. The three that fail still have none.]*
 
 The three that fail are all planes with a hollow middle, with the leak spread as wide as the turn or wider. Their
 energy never comes below 0.156, where the window allows 0.033 at most. ℓ would have to be 15.6 μm or more, and the
@@ -70,7 +73,8 @@ G is hardly touched. For the kink it moves by 1.39 times the thickness over ℓ.
 
 ## 5. What is open
 
-- **What our plane is made of.** That would fix its inside, and then the leak.
+- **What our plane is made of.** That would fix its inside, and then the leak. *[Item 658: not the separate field. The
+  register has held one smooth plane since 441, B5b's, made by a heavy field. Whether ours is that kind is M's to say.]*
 - ℓ itself.
 - The law of 653 is still a named reading. The first three orders of the plane's own energy are uniform, so they are
   balanced by that law and not by this calculation.

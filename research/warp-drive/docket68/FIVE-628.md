@@ -147,6 +147,9 @@ much of the bulk's gravity leaks in. The separate field's leak is a second numbe
 and the thickness drops out. Its size depends on the plane's inside, from 2.03 to 2.77. So
 route A now needs what our plane is made of. ℓ is still open.]*
 
+*[Item 658 (`MAKER-658.md`): the separate field does not make our plane, because it cannot settle away from it. A heavy
+third field can, and the register's B5b holds such a plane already. On it the second leak is 2.58. ℓ is still open.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.
