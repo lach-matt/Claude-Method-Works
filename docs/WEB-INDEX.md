@@ -1653,19 +1653,23 @@ claude.ai link.
 sets the map in a page: the document's head, a description, its canonical address, and a bar that
 links back to the explorer. The map inside is carried byte for byte but for the site's name, added at
 the end of its title, and the page names the commit it came from and the map's md5, so `--verify`
-takes the map back out, without that addition, and holds it against both. **The page is light on every
-device**, by the author's decision of 2026-12-23. The map itself follows the reader's device, but its dark
-colours give way where a page's `<html>` says `data-theme="light"`, so the shell says it, and a
-`color-scheme` of `only light` keeps a browser from darkening the page itself; the map is unchanged. The
-explorer's own toggle does not reach the page. `webindex.py` knows the page's address, for the sitemap,
-and its `--verify` and `--selftest` check the page; neither writes it.
+takes the map back out, without that addition, and holds it against both. `webindex.py` knows the
+page's address, for the sitemap, and its `--verify` and `--selftest` check the page; neither writes it.
 
-**No script can run on it.** The explorer, at the same origin, can keep a reader's own API key in the
-browser's storage, and a script on any page of the site could read it. So `warpmap.py` refuses a map
-that carries a script, a frame, a form, an event handler, a script address or a style sheet from
-anywhere but Google Fonts, and the page's own content policy tells the browser to run none. The
-policy is the wall, since it holds whatever a browser makes of odd markup, and `sitecheck.mjs` proves it
-by trying four routes: an element, a handler, a handler hidden in a drawing's style, and a link with two
+**It opens light, and the ◐ button in its bar turns it dark and back**, by the author's decisions of
+2026-12-23. The map has both sets of colours: alone it follows the reader's device, and in a page it takes
+the one named by `data-theme` on `<html>`, so the shell names it and the map is unchanged. The choice is the
+explorer's own, kept in the browser under the same name (`theme`), so a change on either page holds on both,
+also on going back to a page the browser had kept. Until a reader chooses, the page is light whatever the
+device is set to, and a `color-scheme` of `only light` keeps a browser from darkening it.
+
+**No script can run on it but that button's.** The explorer, at the same origin, can keep a reader's own
+API key in the browser's storage, and a script on any page of the site could read it. So `warpmap.py`
+refuses a map that carries a script, a frame, a form, an event handler, a script address or a style sheet from
+anywhere but Google Fonts, and the page's own content policy tells the browser to run one script, named by
+the sha256 of its text, and no other. That script is `SCRIPT` in `warpmap.py`: it reads and writes the
+light or dark choice and nothing else, and without it the button stays hidden. The policy is the wall,
+since it holds whatever a browser makes of odd markup, and `sitecheck.mjs` proves it by trying four routes: an element, a handler, a handler hidden in a drawing's style, and a link with two
 addresses. With the policy taken out, that check fails. The refusals come before it, and read the map
 both as elements and as plain text.
 
