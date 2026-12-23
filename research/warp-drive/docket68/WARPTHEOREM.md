@@ -153,7 +153,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 638 (the 8D bulk adopted; σ recomputed in it).** You adopted 637's shape, our plane and
+**Where it stands, at item 639 (the offset as a constant that holds each cell to four dimensions).** You asked whether
+the offset is the bulk's own primordial constant, one that keeps every cell in its own four dimensions
+(M-OFFSET-CONTAINS). No status moves.
+- **It gives the sign a reason** (`CONTAIN-639.md`, `lemmas/ell_contain.py`). Gravity is held to a cell with a margin only if
+  the offset is positive, and the dark energy is. Items 629 to 638 could not give that sign without a fermion.
+- **It is a constant of its own.** The same bulk allows every positive offset, exactly. With ours, the depth belonging
+  to a cell ends 0.54 mm away at ℓ = 7.43 μm.
+- **It does not fix the size, or hold matter.** σ stays the one free number, and the tie ℓ = 7.43 μm would no longer
+  follow from the dark energy. If dark energy is found to change with time, this reading fails.
+
+**Where it stood at item 638 (the 8D bulk adopted; σ recomputed in it).** You adopted 637's shape, our plane and
 three crossing walls, as the 8D bulk (M-CROSSING-WALLS). No row rests on it and no status moves.
 - **It keeps the theorem's bulk** (`SIGMA-638.md`, `lemmas/ell_sigma8.py`). At the scale of ℓ gravity in it is the
   five-dimensional graviton's to 0.1 %, and the graviton is the only light field, as B8 has it.
@@ -1452,6 +1462,23 @@ on the 8D bulk; no status moves.
 - **The walls' own quantum energy** is of order ħc/a⁴, 1e65 to 1e79 in c4. Its sign and coefficient are not computed.
 - **The fermion (computed, exact).** A bulk one is not held at the crossing. One that lives on the three walls' crossing
   is 633's, unchanged.
+
+**Item 639: the offset as a constant that holds each cell** (M: "What if the offset is a property of the bulk, its own
+primordial constant in a hierarchy that acts as a constraint on every cell …"). `CONTAIN-639.md`;
+`lemmas/ell_contain.py` N0-N8, selftest 9/9, mutants 3/3. Carried as M's: M-OFFSET-CONTAINS, a named reading. No row
+rests on it; no status moves.
+- **Its own constant (computed, exact).** g = F⁻² (flat), F = 1 + q(R² − X·X) + Σ|wᵢ|/a, solves the adopted bulk's
+  equation with the same constant, 1/ℓ² + 3/a², for every rate H = 1/R. The walls are unchanged; our plane's tension
+  carries √(1/ℓ² + H²).
+- **The sign (computed; READ).** Positive: the massless graviton, and nothing else below 3H/2. Zero: "marginally bound".
+  Negative: "the massless bound state is lost", the lightest at m² = (3/2)ℓ²/ℓ₄⁴ (hep-th/0011156, hep-th/9912118).
+- **What it holds (computed; READ).** Gravity only: the margin is 1.8e-33 eV. Matter that can enter the bulk leaks
+  whatever this offset does (hep-th/0006046).
+- **The size (computed).** (ℓ/L_H)² is 2.0e-63, and holding allows anything between 0 and 1.
+- **A known kind (computed; READ).** A four-index field is a constant with positive energy (hep-th/0004134). It cannot
+  fill the adopted bulk with finite energy, so each cell carries its own.
+- **It replaces "no classical offset",** the assumption of 629 to 638. The constant and the quantum part add, and only
+  the sum is seen.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

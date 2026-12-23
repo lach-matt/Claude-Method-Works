@@ -85,6 +85,10 @@ masses are then continuous, and σ would have to be recomputed.]*
 walls' reach a is a second length the record does not fix. At one loop, no route tried from 629 to 638 gives ℓ inside
 the window without tuning.]*
 
+*[Item 639 (`CONTAIN-639.md`): your reading of the offset as a constant that holds each cell to four dimensions
+(M-OFFSET-CONTAINS). It gives the offset its positive sign and leaves its size open. Under it the offset is not all
+quantum energy, so route A no longer derives ℓ, and route B, observation, is what is left.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

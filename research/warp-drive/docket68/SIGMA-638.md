@@ -61,7 +61,9 @@ So 633's question does reopen, as I said at 637, and its answer is the same.
 
 - **Kept:** 5+3, 4+4, B8 and every row of the theorem, in one 8D shape.
 - **Not gained:** σ. Items 629 to 638 have now tried the graviton, every witness, closed and endless directions, and a
-  fermion. At one loop none of them gives the dark energy with ℓ inside the window without tuning.
+  fermion. At one loop none of them gives the dark energy with ℓ inside the window without tuning. *[Item 639
+  (`CONTAIN-639.md`): read instead as a constant that holds each cell to four dimensions, the offset has to be positive.
+  Its size stays open.]*
 - **Added cost:** the length a, and three walls with tensions matched to about one part in 10¹⁹ of ours.
 - **Named, not proved:** one loop; the five-scalar graviton; k; the walls' own quantum energy; the light content of the
   three-wall crossing, solved here for one wall.
