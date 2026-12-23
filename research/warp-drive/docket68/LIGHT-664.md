@@ -7,6 +7,11 @@ Carried as M-FOURTH-LIGHT, a ruling, with your "likely" kept beside it; M-SEC-AN
 M-HEAVY-LIGHT-PAIR, the reason. Instrument: `lemmas/ell_light.py` (I0-I10, selftest 9/9, mutants 2/2). No register row
 changes.
 
+*[Item 665 (`LIGHTLAW-665.md`), corrections: the light field's law is found. Moving the leak and the mass together is not
+enough; the separate field has to come in at least five equal copies. The light field then rests at zero and never falls
+below it, so section 5's far future and section 3's lowest point do not hold: our universe does not stop growing.
+The leak of 2.66 and section 4's 1/39 and 1/103 were for a single copy.]*
+
 **In short.**
 - **The energy conditions pick your field over mine.** A constant energy always keeps one of the two conditions and
   breaks the other. Only a field that moves can go between them. The constant kind I proposed at 663 is set aside.

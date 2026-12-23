@@ -153,7 +153,24 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 664 (the fourth field is a light one).** You ruled that the fourth field is weak and light,
+**Where it stands, at item 665 (the light field's law).** You asked for the light field's law, to explain its weakness
+and open a path to ℓ (M-LIGHT-LAW), and allowed agents inside this session (666, M-AGENTS-IN-SESSION). No status moves.
+- **The law** (`LIGHTLAW-665.md`, `lemmas/ell_law.py`). The light field is an angle shared by N equal copies of the
+  separate field, their leaks b + A cos(θ + 2πk/N). Its energy has a closed form and is one wave, (1 − cos ϑ)/2.
+- **At least five copies.** Our plane's own energy holds the leak up to its fourth power. With five or more copies it
+  does not feel the angle at all, and every witness sees the same. With fewer, the field could not be light.
+- **The weakness is explained.** Each leak swings by order one, and the copies nearly cancel.
+- **The path to ℓ.** Each N has a longest ℓ: 13.9, 8.8, 6.4 and 5.0 μm for 5, 6, 7 and 8. An ℓ over 8.8 means five.
+- **It swings between push and pull,** and its energy is never below zero. Corrected from 664: our universe does not
+  stop growing.
+- **All 95 rows stand,** and 649, 650 and 657 with them.
+- **It rests on a symmetry** that keeps the copies exactly equal and lets nothing else move the light field. Whether the
+  bulk has it is not shown.
+- **Waits on you:** whether the separate field comes in equal copies, and how many.
+- **Open:** N and the swing; where the light field is now, and its reach; ℓ; the heavy field's strength; the fields'
+  spin; the second wave beside position 2; and the law of 653, a named reading.
+
+**Where it stood at item 664 (the fourth field is a light one).** You ruled that the fourth field is weak and light,
 and asked for the two energy conditions, SEC and WEC, to be considered (M-FOURTH-LIGHT, M-SEC-AND-WEC,
 M-HEAVY-LIGHT-PAIR). No status moves.
 - **The conditions pick your field** (`LIGHT-664.md`, `lemmas/ell_light.py`). A constant energy keeps one and breaks the
@@ -2012,6 +2029,25 @@ and M-HEAVY-LIGHT-PAIR, a reason. No row changes.
 - **The data (READ: 2503.14743).** Better than a constant by 1.6 to 7.1 in χ², worse than a dip below w = −1, "cannot
   yet be ruled out".
 - **The population (computed).** 11 percent of 642's observers at 8.24 μm see as little as we do, 15 at the top.
+
+**Items 665 and 666: the light field's law** (M: "Yes, work out the light field's law. That will help to explanation the
+weakness of the field, and put us on a path for ℓ"; "And you may utilize additional agents so long as they work within
+this session"). `LIGHTLAW-665.md`; `lemmas/ell_law.py` J0-J9, selftest 9/9, mutants 2/2. Carried as M's: M-LIGHT-LAW
+and M-AGENTS-IN-SESSION, directions. No row changes.
+- **What a law must do (computed; deduced).** One moving leak moves our plane's own energy, (ℓ/t)³ ≈ 7e43 times the
+  size of the dark energy's order. 664's tie cures only the last of four orders.
+- **The law (computed, exact).** m_k² = (b_k/ℓt)cos²u + (M²/ℓ²)sin²u, b_k = b + A cos(θ + 2πk/N). The first power
+  whose sum feels θ is the N-th, and the four orders stop at the fourth, so N ≥ 5.
+- **Its energy (computed, exact).** (ħc/16π²ℓ⁴)∫x³ ln[(T_N(X) − cos ϑ)/(T_N(X) − 1)]dx, X = (S + b)/A. Greatest height
+  0.099, 0.016, 0.0045, 0.0017 for N = 5 to 8.
+- **The known mechanism (READ: 1802.10093, 2102.00012).** Shift and exchange symmetry; a mass "exponentially
+  suppressed".
+- **ℓ (computed).** ℓ = 88.1 μm (D(1 − cos ϑ)/32π²)^(1/4). Longest 13.9, 8.8, 6.4, 5.0, 1.6 μm for N = 5, 6, 7, 8, 16;
+  on the second branch 8.8, 5.1, 3.4, 2.4, 0.4.
+- **Its motion (computed).** Slope 1, a quarter turn out: w₀ −0.875; it pushes 16 Gyr more, pulls to 41, then pushes.
+- **Checked by an agent in this session, by its own methods.** The five-copy rule, the closed form, D and R confirmed.
+  Its conditions, carried: the copies exactly equal; one single wave (two would need N ≥ 9); no direct term in our
+  plane's push, which the copies do not forbid; and leaks of order one, which is gravity's own strength (exact).
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

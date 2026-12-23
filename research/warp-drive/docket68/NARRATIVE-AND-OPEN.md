@@ -165,7 +165,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   alike. A field that is constant in each universe, and changes in steps at the edges, fits. Our dark energy would be
   its first step. Whether it is that kind waits on M.]* *[Item 664
   (`LIGHT-664.md`): M rules it a light field instead, one that moves. It is still rolling, and our dark energy is what
-  is left of its height. One day it stops pushing and starts to pull.]*
+  is left of its height. One day it stops pushing and starts to pull.]* *[Item 665
+  (`LIGHTLAW-665.md`): its law is found. It is an angle shared by at least five equal copies of the separate field, which
+  nearly cancel, and that is why it is weak. It swings between push and pull and never falls below zero.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

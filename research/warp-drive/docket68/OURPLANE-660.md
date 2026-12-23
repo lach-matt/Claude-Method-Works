@@ -92,6 +92,8 @@ it, for our plane. For the pair, the law needs that addition, and I have not wor
 fields every universe in our bulk would have the same one. For each to have its own number, as at 650, something else
 has to differ. The figures below hold for a leak that could.]* *[Item 664 (`LIGHT-664.md`): M's light field is what
 differs. Its value sets each universe's leak. With its own waves counted, our leak is 2.66 at 8.24 μm, not 2.58.]*
+*[Item 665 (`LIGHTLAW-665.md`): that figure was for one copy of the separate field. It comes in at least five, with leaks
+spread around a mean of about 2.3.]*
 
 You ruled at 650 that each universe has its own leak. For universes with our ℓ:
 - the offset is zero at a leak just 0.001 below ours;

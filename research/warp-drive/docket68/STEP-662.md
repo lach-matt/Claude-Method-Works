@@ -114,6 +114,8 @@ strength *near* one, 7 to 17 TeV here, but not one exactly. You asked for all of
   proposes another field as the cause. An ordinary one is swallowed by the balance. A constant, four-index field is
   not, and its first step can be the dark energy.]* *[Item 664 (`LIGHT-664.md`): M rules that it is a light field. It
   sets how far our leak is from balance, and the step is there because it has not finished rolling.]*
+  *[Item 665 (`LIGHTLAW-665.md`): with the light field's law the balance is exact at rest, and the step is how far we
+  are from rest.]*
 - **The heavy field's strength.** A measurement of its mass, with ℓ, would settle it.
 - I set the heavy field's own quantum energy aside, as your law of 653 does for the plane's energy. If it were counted,
   the balance point itself would move (658: 2.15 in place of 2.58), but the count of demands would not.

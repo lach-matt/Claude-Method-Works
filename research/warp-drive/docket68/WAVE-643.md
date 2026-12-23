@@ -63,6 +63,7 @@ light field in the bulk. If DESI's change is confirmed, that field is what to lo
 *[Item 663 (`FOURTH-663.md`): M proposes a fourth field. If the dark energy is constant it is 639's; if it changes, a
 rolling one.]*
 *[Item 664 (`LIGHT-664.md`): M rules it the light, rolling kind. It is this field between push and pull.]*
+*[Item 665 (`LIGHTLAW-665.md`): its law is found. It swings about its rest, and pushes and pulls in turn.]*
 
 ## 6. Limits
 

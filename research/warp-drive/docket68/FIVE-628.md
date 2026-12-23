@@ -169,6 +169,10 @@ heavy field's mass would. It waits on M's ruling.]*
 energy still ties the step to ℓ, and route A stays open. A measured change in the dark energy would give how fast the
 light field rolls, not ℓ.]*
 
+*[Item 665 (`LIGHTLAW-665.md`): the light field's law gives route A its first real formula, ℓ = 88.1 μm × (D(1 − cos ϑ)/
+32π²)^(1/4). D is a definite number once the count of copies and the swing are known. For six copies or more ℓ is at
+most 8.8 μm, so a gravity test between 8.8 and 10.6 μm would settle whether there are exactly five.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.
