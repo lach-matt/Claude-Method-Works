@@ -1250,7 +1250,8 @@ survey (`FIVE-628.md`). No status moves.
 the collaboration's cypher program - yes"; "So "no classical offset" fixes ℓ only once a scale is named - this
 sounds like a law of observation"; "Do you want to name the scale at which "no classical offset" holds - yes, we
 need to fully explore this"). No status moves.
-- **The cypher program (M-CYPHER-GRAVITON).** Collaboration PR #54, `research/graviton-measure-term-2026-12-23`:
+- **The cypher program (M-CYPHER-GRAVITON).** Collaboration PR #54, `research/graviton-measure-term-2026-12-23`,
+  merged as c4e5629 once CI was green on its head 15340d7 (acceptance 34/34, 1130 tests):
   - `research/cypher-vacuum-energy-graviton.v0.1.json`, the table;
   - `computational/graviton_measure_term.py`, a stdlib validator and a new acceptance check. It reproduces MNSS's
     two rows, GPT 2003's minimal row and GPT 2000's graviton constant exactly, checks zeta(0) = −a4, and recomputes
