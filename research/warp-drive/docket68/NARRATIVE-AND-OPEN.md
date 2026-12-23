@@ -193,6 +193,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   example README is undecided.]*
   *[Item 677 (`WEIGHT-677.md`): a magnetic charge weighs about 454 TeV, enough for a body's hole to keep it. The example
   README just misses. One of about 4 × 10¹⁵ bits or more is held.]*
+  *[Item 679 (`ORIGIN-679.md`): the charges come from the bulk's own lines, always a north and a south together, by M's
+  principle. An ordinary magnet's lines squeezed to the hole's width make them on the spot. What squeezes the lines is
+  not known. The README's own fall can, if a billionth of it falls along our plane as matter that conducts.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

@@ -153,7 +153,24 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 678 (how heavy a magnetic charge is).** You asked for the weight of a magnetic charge
+**Where it stands, at item 679 (where the magnetic charges come from).** You asked for this to be worked out
+(M-CHARGES-ORIGIN), said that where one charge sits the opposite must be there too (M-OPPOSITE-PRESENT), and pointed to
+diamagnetism (M-READ-DIAMAGNETISM). No status moves.
+- **They come from the bulk's own lines, a north and a south together** (`ORIGIN-679.md`, `lemmas/charge_origin.py`).
+  Your principle is exact: a line's ends stay in the bulk, so each new crossing one way comes with one the other way.
+- **They can be made at the hole.** An ordinary magnet's lines are norths and souths not yet cut apart. Squeezed to the
+  hole's width a bundle cuts itself, and the same field presses one kind in, in about the right number. For a body it
+  takes a small magnet's lines and about 2 × 10⁸ joules.
+- **What squeezes the lines is owed.** The README's own fall can, on three conditions: the lines go in through about a
+  third of its surface or less, a billionth to 40 billionths of it falls along our plane as matter that conducts, and
+  some of that trails behind. No row has anything falling in along our plane.
+- **The opposite charges** fly off into our universe, or go into a second hole with a README of its own.
+- **Diamagnetism** shows your principle in a laboratory, and your Löwdin instrument gives it for five atoms within 8
+  percent of what is measured.
+- **Four corrections to 677** are marked in `WEIGHT-677.md`.
+- **Waits on you:** whether some of our plane's matter may fall in with the README and carry the lines.
+
+**Where it stood at item 678 (how heavy a magnetic charge is).** You asked for the weight of a magnetic charge
 (M-MAGNETIC-WEIGHT), pointed to Madelung's rule with its exceptions, positive geometry and the Löwdin work
 (M-LOOK-MADELUNG-LOWDIN-POSGEOM), and suggested that they hold the method (M-MADELUNG-LOWDIN-METHOD). At 678 you asked
 for the core resources to be used fully, with background agents and no workflows (M-USE-CORE-RESOURCES). No status moves.
@@ -2439,6 +2456,29 @@ them blind.
 
 **Item 678: the core resources** (M: "Lets start utilizing as much of our core resources as we can. Background agents are
 acceptable, only the workflows are blocked for reasons stated."). Kept from here on.
+
+**Item 679: where the magnetic charges come from** (M: "Yes, work out where the magnetic charges come from, and we should
+keep in mind that where one charge sit, for it to be measure, the opposite charge must also be present, lets read up
+about Diamagneticism"). `ORIGIN-679.md`; `lemmas/charge_origin.py` (C0-C11, selftest 12/12, mutant 1/1). No register row
+changed. Seven agents helped, three of them blind.
+- **The principle (computed, exact).** The crossings of our plane change only in opposite pairs. In 400 random lines
+  with their ends in the bulk, 356 cross and none leaves a surplus.
+- **A diamagnet (deduced).** A closed superconductor's wall is pierced 2 |N − S| times, each by h/2e.
+- **Cutting a bundle (computed, one dimension).** With b the field over √(μ₀σ), what stands in a pair's way is 28 at
+  b = 3, 19 at 4 and 14 at 5. A bundle r_h wide leaves 7.7 × 10⁵, 8.6 × 10⁷, 1.8 × 10⁸ and 2.6 × 10⁸ on each side at 3.0,
+  3.8, 4.0 and 4.5. A body needs 1.5 × 10⁸.
+- **The bill (computed).** 9.7 × 10⁻⁷ Wb; 3.4 × 10⁴ J for both kinds, 1.9 × 10⁸ J for the squeeze. Each charge is pushed
+  by 0.74 J, and the last needs 0.76 J.
+- **Dragged down by the fall (computed, one dimension; AGENT, blind).** Through 0.36 of the surface 2.1 × 10⁻⁶ Wb leave
+  1.6 × 10⁸, and through half nothing. The agent has 0.35 at 2 × 10⁻⁶ Wb.
+- **Heat (estimate).** A billionth of the README in r_h is at 11 TeV and makes no charges. At 4 × 10⁻⁸ of it its heat
+  makes as many as the lines have steps.
+- **The lines close up behind** unless something that conducts trails (AGENT, estimate).
+- **Diamagnetism on the Löwdin instrument (AGENT, computed).** He −1.88, Ne −7.42, Ar −20.57, Kr −30.96, Xe −48.45
+  against −2.02, −6.96, −19.32, −29.0, −45.5 × 10⁻⁶ cm³/mol. The two fillings of Cr and Cu differ by 13 percent, and
+  those of La and Th by half a percent or less.
+- **Other sources (READ; estimate).** Space gives a body's 1.5 × 10⁸ in seven months at best, with the whole Earth as
+  the net. Chance needs 10¹⁶ pairs or more.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

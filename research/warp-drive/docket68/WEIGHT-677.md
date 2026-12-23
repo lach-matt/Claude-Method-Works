@@ -21,6 +21,9 @@ register row changes.
 - **The example README falls just short.** One magnetic charge holds a README of about 4 × 10¹⁵ bits or more. The
   example has 2.74 × 10¹⁵.
 
+*[Item 679 (`ORIGIN-679.md`) corrects four things here, each marked where it stands, and works out where the charges
+come from.]*
+
 ## 1. The method, from Madelung and Löwdin
 
 **Madelung's rule** says which shell fills first: the smaller n+ℓ. It fails where two choices nearly tie. The rule
@@ -100,6 +103,8 @@ Its hole is half as wide as our plane is thick, so I solved the two together.
 - **It is close enough to turn.** If the other forces make the charge 10 to 20 percent heavier, it holds.
 - **About half as much again would do it.** A README of 4 × 10¹⁵ bits or more is held. Your 163 has the hole hold
   whatever falls in, so a small README could be sent with filler. The hole's energy would be about 30 percent higher.
+  *[Item 679: whatever falls in is your 418. 163 is that the README is held whole. And 30 against 32.5 is closer than
+  these figures can settle, which is the record's own caution at 222.]*
 - **676 said 10¹⁸ bits was the least that is settled.** Now it is about 4 × 10¹⁵.
 
 ## 5. What each of your three leads gave
@@ -107,10 +112,14 @@ Its hole is half as wide as our plane is thick, so I solved the two together.
 **Madelung's rule, next to a magnetic charge** (computed). In the potential where the n+ℓ rule holds exactly (Demkov
 and Ostrovsky 1972, READ), every row is a tie. A magnetic charge at the centre breaks all of them, always for the
 smaller ℓ. Madelung's own way of breaking a tie favours the larger ℓ. So near a magnetic charge the rule keeps its
-rows and turns their order round. I found no published filling order around a magnetic charge.
+rows and turns their order round. I found no published filling order around a magnetic charge. *[Item 679: the smaller
+ℓ first is also the direction of his real exceptions, lanthanum, actinium and thorium. So beside a magnetic charge the
+exception becomes the rule. The record worked those exceptions at 219 to 224 (`lemmas/madelung_field.py`,
+`no_madelung.py`), for position 2, and this page should have said so.]*
 
 **Löwdin** gave the method of section 1. The Löwdin work itself has nothing on magnetic fields, so this is a new use of
-it.
+it. *[Item 679: too broad. Your spectra index carries the diamagnetic shift, and the Löwdin instrument gives the
+diamagnetism of neon, argon, krypton and xenon to 6 or 7 percent.]*
 
 **Positive geometry** gives a count, not a weight. A magnetic charge of n steps is a segment of length n, one of the
 simplest positive geometries. The whole points on it, n+1 of them, are the lowest states of a particle circling the
@@ -137,7 +146,7 @@ came from the last of the three.
 - **660 and 676** are what the weight is built from.
 - **662** stays open. A strength near one is favoured here and not singled out.
 - **328** stands: the equations used keep the light cone.
-- **163** gives the filler its place.
+- **163** gives the filler its place. *[Item 679: that is 418.]*
 
 ## 8. What is not settled
 

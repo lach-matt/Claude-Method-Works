@@ -115,7 +115,8 @@ whole steps. Polchinski called magnetic charges "one of the safest bets that one
 - **Whether magnetic charge really fills a bulk of five dimensions, or eight.** The way light is kept is established.
   That this is what lies behind it has been argued, and not shown.
 - **How thin a magnetic line is.** That sets the charges' mass.
-- **How to make 10⁸ of them, sort them, and press them together.**
+- **How to make 10⁸ of them, sort them, and press them together.** *[Item 679 (`ORIGIN-679.md`): a bundle of an ordinary
+  magnet's lines does all three at once, if it is squeezed to the width of the hole.]*
 - **What happens to the magnetism at position 2's end** of the corridor. *[Item 676: nearly all of it is torn into pairs
   inside the hole. About 1 part in 10⁵ or 10⁶ may be left, and that is open.]*
 - It would be a field beyond the known particles and beyond the 26 constants of your paper. The register has no row

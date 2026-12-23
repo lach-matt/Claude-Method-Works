@@ -1,0 +1,18 @@
+{
+ "item": 679,
+ "what": "the diamagnetism of closed-shell atoms from the author's own Lowdin instrument (lowdin/, HFC.run2), at c = 137.035999, 8000 points: chi = -(N_A e^2/6 m c^2) sum <r^2>, in 1e-6 cm^3/mol; run by a helper in this session",
+ "measured_from": "the usual table of molar diamagnetic susceptibilities (He -2.02, Ne -6.96, Ar -19.32, Kr -29.0, Xe -45.5), READ by a helper",
+ "atoms": [
+  {"atom": "He", "r2": 2.3694, "chi": -1.877, "measured": -2.02},
+  {"atom": "Ne", "r2": 9.363880, "chi": -7.4162, "measured": -6.96},
+  {"atom": "Ar", "r2": 25.970597, "chi": -20.5687, "measured": -19.32},
+  {"atom": "Kr", "r2": 39.093614, "chi": -30.9621, "measured": -29.0},
+  {"atom": "Xe", "r2": 61.168799, "chi": -48.4457, "measured": -45.5}
+ ],
+ "ties": [
+  {"atom": "Cr", "taken": "3d5 4s1", "chi": -31.34, "other": "3d4 4s2", "other_chi": -35.41},
+  {"atom": "Cu", "taken": "3d10 4s1", "chi": -25.15, "other": "3d9 4s2", "other_chi": -28.32},
+  {"atom": "La", "taken": "5d1 6s2", "chi": -79.97, "other": "4f1 6s2", "other_chi": -80.01},
+  {"atom": "Th", "taken": "6d2 7s2", "chi": -90.51, "other": "5f1 6d1 7s2", "other_chi": -90.06}
+ ]
+}

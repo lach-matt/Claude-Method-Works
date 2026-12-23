@@ -89,7 +89,9 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"Whether the bulk is filled with magnetic charge</b> \(675\)", 676), (r"it waits on your ruling", 676),
               (r"Since 671 these trips do not finish\.</b>", 676), (r"example README is not helped", 676),
               (r"needs 1\.4 to 3\.2 × 10⁸ of them", 676), (r"too close to\s+call", 677), (r"Too close to call", 677),
-              (r"example is still undecided", 677), (r"from about 10¹⁸ bits up", 677))
+              (r"example is still undecided", 677), (r"from about 10¹⁸ bits up", 677),
+              (r"By your 163 the hole\s+holds whatever falls in", 679), (r"No row says how\.", 679),
+              (r"On its plane it has nowhere to come from", 679), (r"and nothing at position 2 accounts for it", 679))
 
 
 def words():
