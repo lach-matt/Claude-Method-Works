@@ -75,6 +75,9 @@ or a bulk field that counts with the other sign, a fermion.]*
 of the witness's scale, but one fermion gives ℓ of 21.5 to 29.2 μm, above the window. A tuned pair reaches the window;
 nothing in the record picks its masses. The constant part of c4 is uncertain by about 0.02 in this scheme.]*
 
+*[Item 635 (`BULK-635.md`): with mass read as motion in the thin directions, those masses are not available, so 633's
+cure is lost. Gravity alone does not hold the three directions thin; what does is open.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

@@ -153,7 +153,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 633 (a fermion allowed in the bulk).** You allowed a fermion in the bulk (633). No status
+**Where it stands, at item 635 (the 8D bulk as mass, and as universes).** You asked whether the 8D bulk is all mass
+(634), likely as motion in the other directions, and to explore a bulk made of universes too (635). No status moves.
+- **One statement behind both** (`BULK-635.md`, `lemmas/ell_bulkmass.py`): for anything massless in 8D, each side's
+  mass is the other side's motion, m² + M² = E².
+- **For σ it removes 633's cure.** Bulk masses become zero or about 10⁹ GeV, never near 1/ℓ.
+- **An assumption brought out.** Gravity alone does not hold three directions thin beside our bulk. Its two solutions
+  are excluded, one by colliders and one by the window. What holds them is open.
+- **Universes sharing our gravity would be dark matter** to us: at least 22 of them, thinner and colder than ours. The
+  small-end hole would open into every one.
+
+**Where it stood at item 633 (a fermion allowed in the bulk).** You allowed a fermion in the bulk (633). No status
 moves.
 - **It can turn the sign and stop the running** (`FERMION-633.md`, `lemmas/ell_fermion.py`). At four masses one
   fermion cancels the graviton's running exactly. The offset is then positive and the same for every fine witness, so
@@ -1387,6 +1397,20 @@ reading"). `PIXEL-631.md`; `lemmas/ell_pixel.py` X0-X7, selftest 12/12, mutants 
   −343/15360 = −0.0223, a local term. The scheme's constant is uncertain by that much.
 - **What is left (deduced).** σ now turns on which fermions the bulk holds and on a scheme that respects
   supersymmetry's zero. The record fixes neither.
+
+**Items 634 and 635: the 8D bulk as mass, and as universes** (M: "What if the 8D bulk is all mass?"; "Likely option 1,
+but i want to explore option 3 as well"). `BULK-635.md`; `lemmas/ell_bulkmass.py` B0-B9, selftest 10/10, mutants 3/3.
+Carried as M's: M-MASS-IS-MOTION, a named reading; M-BULK-OF-UNIVERSES, explored. No status moves.
+- **The identity (exact).** Massless in 8D with one shared time: m = p_outside to us, M = p_ours to the witness, and
+  m² + M² = E².
+- **The masses (computed).** On flat thin directions, 0 or at least πħ/(ac); 633's masses are 5e-20 of that step.
+- **8D gravity alone (computed, exact).** Beside AdS₅ of radius ℓ, three directions of fixed size must be hyperbolic,
+  of radius ℓ/√2. The 8D Planck mass is then 0.25 GeV, against ATLAS's 7.1 TeV (READ). In AdS₈ the graviton runs as
+  +45 ln(μℓ) and ℓ is about 168 μm. So the thinness assumed since 610 needs something besides gravity.
+- **Universes (computed; READ).** The energy in our Hubble radius is a black hole's of that radius. Neighbours that
+  share our gravity are dark matter: 5.4 times our matter, at least 22 of them, each colder than 0.2 of ours.
+- **For the theorem (deduced).** The stack is one plane in 5D, so no row changes. The small-end hole is about 170 times
+  wider than the thin directions and meets every universe in the stack.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

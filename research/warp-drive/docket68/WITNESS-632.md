@@ -94,5 +94,6 @@ The old figures are kept where they were recorded, with a note beside each.
     more.]*
 - **Named, not proved:**
   - one loop, and the five-scalar equivalence (item 629);
-  - the thin directions as a flat cubic torus at the plane;
+  - the thin directions as a flat cubic torus at the plane *[item 635 (`BULK-635.md`): gravity and a cosmological
+    constant alone do not allow that beside AdS₅; something else must hold them]*;
   - the remaining polarizations of an 8D graviton (20 in all, against the five computed).

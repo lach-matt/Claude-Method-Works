@@ -66,3 +66,6 @@ Unbroken supergravity itself gives no dark energy.
   - the graviton as five scalars (item 629), and the gravitino as two of section 1's fermions;
   - the finite local term of section 3;
   - the thin directions' own vacuum energy (item 632) is not included.
+
+*[Item 635 (`BULK-635.md`): if the bulk's mass is motion in flat or round thin directions, the four masses of section 2
+are not available. A bulk fermion is then massless or about 10¹⁹ times too heavy.]*
