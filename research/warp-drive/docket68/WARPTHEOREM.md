@@ -153,7 +153,16 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 642 (what another offset would tell us).** You asked whether the offset's size is underived
+**Where it stands, at item 643 (the offset between the push and the pull).** You accepted habitability in its limited
+role (M-HABITABILITY-LIMITED), and read the offset as a constant for each cell that acts as a wave or field between
+the push and the pull (M-OFFSET-WAVE). No status moves.
+- **642's population is the working explanation of the offset's size.** It is a likely size, and ℓ is untouched.
+- **The constant holds exactly** (`WAVE-643.md`, `lemmas/ell_wave.py`). Nudged, a cell settles back without swinging.
+- **Two things do move.** Motion in the bulk is mass and rides on the offset as C/a⁴, at most 7 parts in a million of
+  it today. Our plane bends around matter, and Einstein's gravity depends on that bending. Neither changes the offset.
+- **For the offset itself to move, something must set the push or the pull.** The theorem has no such field.
+
+**Where it stood at item 642 (what another offset would tell us).** You asked whether the offset's size is underived
 because we have no other offset to compare (M-NO-SECOND-OFFSET). No status moves.
 - **Half right** (`MANY-642.md`, `lemmas/ell_many.py`). One offset cannot tell a law from an accident. But one more would
   not be enough, and position 2's (322) is half of ours by derivation, so it adds nothing.
@@ -1548,6 +1557,16 @@ M-NO-SECOND-OFFSET, a question. No row rests on it; no status moves.
   offsets only from 639.
 - **Named, not proved.** Cells that differ (431 (a)); everything but the offset held fixed; habitability used for who is
   asking, not for which values are positions (24, 431).
+
+**Item 643: the offset between the push and the pull** (M: "Yes, I accept habitability in that limited role. Also,
+offset could be a constant of for each cell …"). `WAVE-643.md`; `lemmas/ell_wave.py` W0-W7, selftest 7/7, mutants 2/2.
+Carried as M's: M-HABITABILITY-LIMITED, a ruling; M-OFFSET-WAVE, a named reading. No row rests on either.
+- **The constant (READ; computed, exact).** H² = (push² − pull²) + C/a⁴ + matter, C the mass within the bulk
+  (hep-th/9912118). A departure falls as 1/a⁴, with no oscillation.
+- **Its size (READ; computed).** At most 7e-6 of the offset today and 3e-5 at z = 0.4, against DESI's 7 to 19 %.
+- **Waves (computed).** To look constant a wave needs a mass under 0.65 H. The bulk has none between 0 and 1.5 H
+  (639), and from 1.5 H up w = 0, as matter.
+- **The bending (READ; computed).** GMℓ/(3rc²): 5e-12 m at the Sun's edge (hep-th/9911055). It follows matter.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

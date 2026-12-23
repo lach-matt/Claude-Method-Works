@@ -131,6 +131,8 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   is open.]* *[Item 641 (`PULL-641.md`): the bulk pulls inward everywhere and four walls push back. The dark energy is
   the tiny excess of push over pull. Why it is so tiny is open.]* *[Item 642 (`MANY-642.md`): in most cells the excess
   would be too large for galaxies to form. Where anyone can ask, it would mostly be within about a hundred times ours.]*
+  *[Item 643 (`WAVE-643.md`): the dark energy is a constant for our universe. Motion in the bulk adds a little mass that
+  thins out, and our plane bends slightly around matter. Neither changes the dark energy.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

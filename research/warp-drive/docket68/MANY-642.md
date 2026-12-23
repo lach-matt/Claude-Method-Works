@@ -57,7 +57,8 @@ The published argument assumes two things. Your readings supply both.
 - **Not σ.** It says nothing about ℓ, so σ stays the one free number.
 - **Not testable by looking.** No other cell can be seen. It also needs cells that really differ, as you ruled at 431.
 - **It uses habitability.** You set that aside at 24 and 431, for where an object can arrive and for which values are
-  positions. Here every value is still a position. Habitability only decides where anyone is asking.
+  positions. Here every value is still a position. Habitability only decides where anyone is asking. *[Item 643: you
+  accept it in that limited role, so this is the working explanation of the offset's size.]*
 - **It holds everything else fixed.** If the unevenness of matter also differed from cell to cell, the range would widen.
 
 ## 6. The one second offset we can measure (deduced; READ)
