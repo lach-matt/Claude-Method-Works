@@ -109,6 +109,10 @@ formed at once, r would be below 10⁻¹⁸ everywhere in the window.
 
 ## 6. Limits
 
+- *[Item 650 (`GRAVLEAK-650.md`): sections 1, 3 and 4 take a plane with no gravity term of its own. If our plane has one
+  as strong as 650 finds, the window's top becomes 45 μm, and the heat limit and LISA's pitch weaken and must be
+  redone.]*
+
 - Papers marked READ in section 2 were read as abstracts, except 2601.22239 (its tables), 2605.18212 and 2611.26192.
   Most are preprints, the newest two days old, and the board has not checked their data.
 - Section 3 is for one flat plane in an otherwise empty bulk, with every known particle and no others in the plasma.

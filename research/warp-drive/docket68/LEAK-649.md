@@ -15,6 +15,10 @@ M-PRIMORDIAL-LEAK, a ruling (it leaks into our universe, and the leak gives our 
   with it, M² = −2.69/ℓ².
 - **What is not fixed:** what sets the leak. ℓ and σ are now one number, b, which nothing we have derives.
 
+*[Item 650 (`GRAVLEAK-650.md`): M ruled the leak each cell's own number, and read what leaks as gravity itself. That
+works in the shape adopted at 638 with no extra field: our plane's own gravity term, q near 7.4. The scalar below is
+then not needed.]*
+
 ## 1. The leak as a number
 
 You did not say what kind of field it is. I took the simplest, a scalar. (A fermion was done at 633, and one gives ℓ too

@@ -153,7 +153,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 649 (the primordial field that leaks into our universe).** You ruled that the primordial
+**Where it stands, at item 650 (gravity as the field that leaks).** You ruled that the leak is each cell's own number,
+and read what leaks as gravity itself, massive as a whole in the bulk and sparse up close (M-LEAK-PER-CELL,
+M-LEAK-IS-GRAVITY, M-DENSE-WHOLE-SPARSE-CLOSE). No status moves.
+- **It works with gravity alone** (`GRAVLEAK-650.md`, `lemmas/ell_gravleak.py`), in the 8D shape adopted at 638. Our
+  plane carries a gravity term of its own, of strength q. No field is added and no mass is chosen.
+- **The leak is pinned near 7.4,** 7.35 to 7.65 for every ℓ from 0.667 nm to 30 μm. About 94 % of our gravity is then our
+  own plane's, and 6 % the bulk's.
+- **The window would widen,** its top going from 10.6 to 45 μm, because the bulk's effect on the force is weaker.
+- **It would change G₅ = Gℓ to Gℓ(1 + 2q),** which the rows use. That is yours to decide; nothing is changed yet.
+
+**Where it stood at item 649 (the primordial field that leaks into our universe).** You ruled that the primordial
 field is separate from gravity, lives in the bulk beside it, and leaks into ours, giving our universe its constant
 (M-PRIMORDIAL-SEPARATE, M-PRIMORDIAL-LEAK). No status moves.
 - **It gives a real solution** (`LEAK-649.md`, `lemmas/ell_leak.py`). With gravity and one leaking scalar both counted,
@@ -1657,6 +1667,21 @@ M-PRIMORDIAL-SEPARATE and M-PRIMORDIAL-LEAK, rulings. No row rests on them. M na
 - **The solution (computed).** b from 2.4717 to 2.4882 with M² from −2.685 to −2.695 covers the window; ± 0.011 in b
   from the method's constant (633 F6). Another at b = 6.59 needs 0.04 %.
 - **The field (computed).** Stable (M² above −4, b above 0.86), and felt on our plane as a potential 1/r^5.3.
+
+**Item 650: gravity as the field that leaks** (M: "It's our universe's own number, each cell has its own, …").
+`GRAVLEAK-650.md`; `lemmas/ell_gravleak.py` J0-J9, selftest 9/9, mutants 2/2. Carried as M's: M-LEAK-PER-CELL, a ruling;
+M-LEAK-IS-GRAVITY and M-DENSE-WHOLE-SPARSE-CLOSE, named readings. No row rests on them.
+- **The leak (READ; deduced).** The plane's own gravity term r_c (hep-th/0202037): K₁ + qxK₂ = 0, q = r_c/2ℓ, G₅ =
+  Gℓ(1 + 2q).
+- **The running (computed, exact).** −(32s⁴ + 192s³ + 384s² + 240s − 45)/128 per polarization, s = 1/q, by two
+  derivations. One positive zero, q = 6.7036; the sign turns above it. Control: −1.540 at q = 600, against a shut
+  field's −1.537.
+- **No scale named (computed).** c₄ = −8.76 at q = 6.7036. Gravity's massless scalar parts with one shared leak: 37 to 57
+  μm, or none.
+- **In 638's shape (computed).** With the running stopped at a = 1.5 to 6 l₅: q = 7.35 to 7.65 for ℓ to 30 μm, 8.0 at 40.
+- **The top (READ; computed).** β = (2/3)ℓ²/(1 + 2q), so ℓ up to 45 μm under Tan et al.
+- **The density (computed).** At 8.24 μm the bulk's bending is 1.7e20 kg per pixel and 4e-40 of a Planck energy per
+  smallest cell.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

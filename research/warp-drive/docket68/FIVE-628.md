@@ -120,6 +120,10 @@ share not counted; gravity alone gives no real solution. So route A now waits on
 universe. With both counted, a scalar with leak b = 2.48 puts ℓ in the window with no scale named. So route A works for
 a definite leak, and what sets the leak is the open question.]*
 
+*[Item 650 (`GRAVLEAK-650.md`): with the leak read as gravity's own, route A works in 638's shape with no added field:
+our plane's own gravity term, q near 7.4, gives a real ℓ. It would change G₅ = Gℓ, so it waits on M. What fixes q, the
+quantum loops on our plane, is not computed.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

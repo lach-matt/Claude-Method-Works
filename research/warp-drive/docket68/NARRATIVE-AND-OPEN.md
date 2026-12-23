@@ -137,7 +137,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   uses, 7.43 μm, and LISA could hear any value in the window.]* *[Item 648 (`SOLVE-648.md`): the push and the bulk's
   length can be solved for exactly once the bulk's fields are listed. One field crossing our plane would give 8.24 μm.]*
   *[Item 649 (`LEAK-649.md`): M's primordial field is that second field. It leaks into our universe by a definite amount,
-  and that leak would set the bulk's length and our plane's push. What sets the leak is open.]*
+  and that leak would set the bulk's length and our plane's push. What sets the leak is open.]* *[Item 650
+  (`GRAVLEAK-650.md`): what leaks is gravity itself. Most of the gravity we feel, about 94 %, would be our own plane's,
+  and the rest the bulk's. It waits on M, because it changes a relation the theorem uses.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.
