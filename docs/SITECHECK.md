@@ -68,7 +68,7 @@ boot or element load and reports it on the console only, so console errors count
 the harness itself turns away from another host (the fonts). Each scenario has three minutes; one
 that stops responding is reported as failed and the run goes on.
 
-## What it checks — 48 scenarios, 307 checks
+## What it checks — 48 scenarios, 309 checks
 
 Each scenario runs in fresh browser contexts, closed when it ends, so one cannot leak into the next;
 a scenario that throws is reported as a failure and the run goes on.
@@ -180,12 +180,12 @@ as a `<figure>` with its caption and `alt` text, and the index paper's subtitle 
   link to the explorer opens the paper there on the same chapter. The Warp page at desktop and phone
   width: its button reads "Warp", stands right after Indexes and is in view; it opens an address of its
   own, canonical to itself, with `lang="en"`, a title naming the site, a description of 25 to 160
-  characters and one `<h1>`; it carries one script, its shell's own, and any other put on it is refused by
+  characters and one `<h1>`; it runs one script, its shell's own, and any other put on it is refused by
   the page's own policy; every link within it finds its place; nothing scrolls sideways; and its link back
-  opens the explorer. It opens light on a device set to dark; its ◐ button turns it dark, and it is still
-  dark when opened again; the explorer has the same choice, each way, also when gone back to and in another tab; and with
-  scripting off the page is light and shows no button. The map's own words are not checked, because they
-  change between builds.
+  opens the explorer. It opens light on a device set to dark; its ◐ button is the one such switch in view,
+  and turns it dark, and it is still dark when opened again; the explorer has the same choice, each way,
+  also when gone back to and in another tab; and with scripting off the page is light and shows no button.
+  The map's own words are not checked, because they change between builds.
 
 - **`caveats`** — the caveats as reviewed on 2026-10-17 (docs/CAVEATS.md). The root plate lists
   eleven, each with its state, and every repaired one prints what it read before. The Z > 108 caveat

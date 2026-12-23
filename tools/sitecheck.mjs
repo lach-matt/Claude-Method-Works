@@ -669,11 +669,11 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the Warp page, from its butto
   const w = await p.evaluate(() => { const ids = new Set([...document.querySelectorAll('[id]')].map((x) => x.id)), d = document.querySelector('meta[name=description]').content.length;
     const inner = [...document.querySelectorAll('a[href^="#"]')].map((x) => x.getAttribute('href').slice(1));
     return { url: location.href, lang: document.documentElement.lang, title: document.title, h1: [...document.querySelectorAll('h1')].map((x) => x.textContent), desc: d,
-      canonical: document.querySelector('link[rel=canonical]').href, scripts: [...document.scripts].map((s) => s.parentElement.tagName + (s.src || '')), mode: document.compatMode, robots: !!document.querySelector('meta[name=robots]'),
+      canonical: document.querySelector('link[rel=canonical]').href, scripts: [...document.scripts].filter((s) => s.type !== 'text/plain').map((s) => s.parentElement.tagName + (s.src || '')), mode: document.compatMode, robots: !!document.querySelector('meta[name=robots]'),
       inner: inner.length, broken: inner.filter((x) => !ids.has(x)), wide: document.documentElement.scrollWidth > innerWidth, words: document.body.innerText.length }; });
   ok('it opens the map at an address of its own, which it names as canonical and lets a search engine list', w.url === B + 'warp/index.html' && w.canonical === w.url && !w.robots, w);
   ok('the page has lang "en", its title with the site\'s name, a description of 25 to 160 characters and one <h1>', w.lang === 'en' && / \u00b7 The Master Index$/.test(w.title) && w.desc >= 25 && w.desc <= 160 && w.h1.length === 1 && w.mode === 'CSS1Compat', w);
-  ok('it carries one script, its shell\'s own, every link within it finds its place, and it is no wider than the screen', JSON.stringify(w.scripts) === '["HEAD"]' && w.inner > 0 && !w.broken.length && !w.wide && w.words > 2000, w);
+  ok('it runs one script, its shell\'s own, every link within it finds its place, and it is no wider than the screen', JSON.stringify(w.scripts) === '["HEAD"]' && w.inner > 0 && !w.broken.length && !w.wide && w.words > 2000, w);
   const heard = p.listeners('console'); p.removeAllListeners('console');   // the refusal below is reported on the console, and is the point
   const ran = await p.evaluate(() => { const s = document.createElement('script'); s.textContent = 'window.__ran = 1'; let refused = false;
     let n = 0; document.addEventListener('securitypolicyviolation', () => { refused = true; n++; }); document.head.appendChild(s);
@@ -698,8 +698,9 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the Warp page's light and dar
   const first = await tone();
   ok('it opens light on a device set to dark, with nothing saved', is(first, 'light', null) && first.device === 'dark', first);
   const b = await p.evaluate(() => { const x = document.querySelector('.mi-theme'), r = x.getBoundingClientRect(), a = document.querySelector('.mi-tools a').getBoundingClientRect();
-    return { name: x.getAttribute('aria-label'), text: x.textContent, w: r.width, h: r.height, seen: r.right <= innerWidth && r.top >= 0, beside: Math.abs((r.top + r.bottom) - (a.top + a.bottom)) < 6 && r.left >= a.right, bar: document.querySelector('.mi-bar').getBoundingClientRect().height, wide: document.documentElement.scrollWidth > innerWidth }; });
+    return { name: x.getAttribute('aria-label'), text: x.textContent, w: r.width, h: r.height, seen: r.right <= innerWidth && r.top >= 0, beside: Math.abs((r.top + r.bottom) - (a.top + a.bottom)) < 6 && r.left >= a.right, bar: document.querySelector('.mi-bar').getBoundingClientRect().height, switches: [...document.querySelectorAll('button')].filter((y) => y.getClientRects().length && /light|dark/i.test((y.getAttribute('aria-label') || '') + y.textContent)).length, wide: document.documentElement.scrollWidth > innerWidth }; });
   ok('its bar has the explorer\'s button, named as there, in view beside the link back, big enough to press', b.name === 'Toggle light or dark theme' && b.text === '\u25d0' && b.w >= 32 && b.h >= 32 && b.seen && b.beside && !b.wide, b);
+  ok('it is the one light and dark switch in view: one the map brings for itself is put away', b.switches === 1, b);
   await p.click('.mi-theme'); const dark = await tone(); await p.reload(); await W(p, 600); const kept = await tone();
   ok('pressed, it turns the page dark, and the page opened again is still dark', is(dark, 'dark', 'dark') && is(kept, 'dark', 'dark'), { dark, kept });
   await Promise.all([p.waitForNavigation(), p.click('.mi-bar a:text-is("Open the explorer")')]); await W(p, 2500);
