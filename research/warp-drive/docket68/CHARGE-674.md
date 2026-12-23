@@ -42,7 +42,9 @@ included: between bulks of 2 : 1 it holds a hole 0.48 ℓ wide. At 671 nothing u
   metre. Its energy there is half to all of our plane's own push.
 - For a 70 kg body that is 3 × 10⁷ to 2 × 10⁸ joules in all, squeezed into 3 × 10⁻¹⁶ m.
 - The lower end of the range is firm. The upper end assumes the field behaves normally where it is as dense as our
-  plane, and that isn't known.
+  plane, and that isn't known. *[Item 676 (`ROWS-676.md`), a correction: it doesn't. Our plane is made by the heavy
+  field and gives way to the charge's, by the law of Born and Infeld. So there is no upper end, and the lower one is
+  1.0 and not 0.92.]*
 
 **What it doesn't cost.** The field's energy is positive everywhere, so none of 673's trouble with empty space comes
 back. Ripples on the plane beside the hole move at light's speed or below, so your one light cone (328) stands. The
@@ -123,17 +125,21 @@ though there isn't one anywhere. It fits your picture at 671, gravity coming in 
 
 Below about 10¹⁷ bits a charge doesn't settle it, for three reasons. The hole's own heat shakes it loose. One whole
 step of magnetic charge is already too much for the example README. And that hole is narrower than our plane is thick,
-so this work doesn't describe it. A body's README, at 10²⁹ bits, is clear of all three.
+so this work doesn't describe it. A body's README, at 10²⁹ bits, is clear of all three. *[Item 676, a correction: one
+step is not too much, since there is no upper limit, and on a thin plane it may even hold. The third reason stands, so
+the example is still undecided. See `ROWS-676.md`, section 7.]*
 
 ## 7. What is open
 
 - **How a mouth could be born with flux through it.** This is now the question the holder hangs on. *[Item 675
   (`BORN-675.md`), a correction: the record had worked on this at 463 and 494, and I should have said so here. On its own
   a mouth can't be. M's suggestion of a magnetic field for the bulk opens a way.]*
-- **What the field does to our plane** where it is as dense as the plane itself.
+- **What the field does to our plane** where it is as dense as the plane itself. *[Item 676: it squeezes it, and our
+  plane keeps its grip.]*
 - **Whether light's field lines are kept to our plane.** The record takes light as kept to it, and this follows that.
   What keeps light there is itself unexplained (639, 659). *[Item 675: a bulk filled with magnetic charge would.]*
 - The record counts 107 kinds of particle in a hole's heat at every size. A body's hole is too cool for the heaviest, so
   its write would be longer than the ten hours used here. That makes the short-reach result stronger.
 
-Until the first is answered, 671's verdict on the rows stands: 11 don't hold as worded.
+Until the first is answered, 671's verdict on the rows stands: 11 don't hold as worded. *[Item 676: M ruled that the bulk
+is filled with magnetic charge. With it 2 don't hold.]*

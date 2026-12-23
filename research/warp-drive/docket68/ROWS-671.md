@@ -6,6 +6,11 @@ corrections at the large end, one response to both universes' matter, and no mir
 session read about a third of the rows each, and I reconciled the three reports and checked their main finding myself
 (`lemmas/pair_hole.py`). **Nothing in the register has been changed.** The reasons are in `SHARED-671.md`.
 
+*[Item 676 (`ROWS-676.md`): read again with the bulk filled with magnetic charge, as M ruled. Of the 11 rows in group 1,
+nine hold again if the hole carries magnetic charge; Z2rs and E1x still do not. And a correction to this page: a large
+hole shrinks as it ends, and at 1.1 ℓ it would slide off too. I3, CLOSE and E1u owe an argument for that, and I missed it
+here.]*
+
 | Verdict | Rows |
 |---|---|
 | 1. do not hold as worded | 11 |

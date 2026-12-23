@@ -187,7 +187,10 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   corridor would do the same with no particle, but a mouth has to be born with it.]* *[Item 675 (`BORN-675.md`): on its
   own a mouth can't be, as 463 had found. If the bulk is filled with magnetic charge, as M suggests, magnetic charges can
   stand on our plane, and a mouth is born magnetic when enough of them fall in. Such a field would also keep light on our
-  plane. It is not proved, and waits on M.]*
+  plane. It is not proved, and waits on M.]* *[Item 676 (`ROWS-676.md`): M ruled that the bulk is filled with it. A
+  small hole that carries magnetic charge stays, and there is no upper limit to the charge, because our plane gives way
+  to the field. Nine of 671's eleven rows hold again with it. What is owed now is where the charges come from, and the
+  example README is undecided.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

@@ -91,7 +91,9 @@ line's own core, the heavier.
 
 They also can't be too light. If they were, the hole's field would tear pairs out of nothing and lose its charge. For a
 body that asks for about 350 to 530 TeV, so the core has to be two to three times thinner than our plane. That is
-possible, and nothing yet says that it is so.
+possible, and nothing yet says that it is so. *[Item 676 (`ROWS-676.md`), a correction: with our plane's
+own answer to the field it is about 380 TeV for a body, and above about 450 no field tears one out. By the same law the
+charge's own field weighs 384 TeV however thin the core, so the weight does not grow without end.]*
 
 ## 6. How it could fail (computed; READ)
 
@@ -113,6 +115,8 @@ whole steps. Polchinski called magnetic charges "one of the safest bets that one
   That this is what lies behind it has been argued, and not shown.
 - **How thin a magnetic line is.** That sets the charges' mass.
 - **How to make 10⁸ of them, sort them, and press them together.**
-- **What happens to the magnetism at position 2's end** of the corridor.
+- **What happens to the magnetism at position 2's end** of the corridor. *[Item 676: nearly all of it is torn into pairs
+  inside the hole. About 1 part in 10⁵ or 10⁶ may be left, and that is open.]*
 - It would be a field beyond the known particles and beyond the 26 constants of your paper. The register has no row
-  for it. The eleven rows of 671 stay as they are until you rule on it.
+  for it. The eleven rows of 671 stay as they are until you rule on it. *[Item 676: M ruled that the bulk is filled with
+  it. Nine of the eleven hold again. See `ROWS-676.md`.]*

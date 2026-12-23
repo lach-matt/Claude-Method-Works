@@ -153,7 +153,25 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 675 (born magnetic, and a field for the bulk).** You asked whether a mouth could be born with
+**Where it stands, at item 676 (the rows with the bulk's magnetic field).** You ruled that the bulk is filled with the
+magnetic field of 675 (M-BULK-FILLED-MAGNETIC), and asked for the rows to be rechecked with it (M-RECHECK-ROWS-676). No
+status moves.
+- **The small trip holds again for a body, if its hole carries magnetic charge** (`ROWS-676.md`,
+  `lemmas/magnetic_rows.py`). Of the eleven rows that failed at 671, nine hold again, from about 10¹⁸ bits up. Z2rs and
+  E1x still do not. In all 79 stand, 14 need an argument and 2 do not hold as worded.
+- **There is no upper limit to the charge.** A plane made by the heavy field (660) gives way to the field by the law of
+  Born and Infeld, and keeps its grip. 674's limit of 2.16 came from a stiff plane.
+- **The example README is undecided.** Its hole sits inside our plane's thickness.
+- **What a magnetic charge weighs is no longer free** (estimate). Its own field weighs 384 TeV at the largest ℓ, and a
+  body's hole needs about 380. Too close to call.
+- **336 comes back for a body,** to 3 millionths. Its heat leaves along our own field lines.
+- **The bounce stands** with a field inside, up to about 10³⁷ bits.
+- **What is owed now:** where the charges come from and how they arrive (SOURCEs, ARRIVALs, B4ds); how they leave
+  (CLOSEs); the little magnetism that may reach position 2 (FACE2s); and what holds a large README's hole at its very
+  end, 1.1 ℓ (I3, CLOSE, E1u), which 671 missed. The rest is 671's list.
+- **Waits on you:** whether the register's rows take these words and figures.
+
+**Where it stood at item 675 (born magnetic, and a field for the bulk).** You asked whether a mouth could be born with
 magnetism (M-MOUTH-BORN-MAGNETIC), and suggested that if it can we look for a primordial magnetic field for the bulk
 (M-BULK-MAGNETIC). No status moves.
 - **On its own a mouth can't be** (`BORN-675.md`, `lemmas/born_magnetic.py`). The record had this at 463 and 494. As one
@@ -167,7 +185,8 @@ magnetism (M-MOUTH-BORN-MAGNETIC), and suggested that if it can we look for a pr
 - **What it asks:** charges heavier than about 350 to 530 TeV; a heavy field above about 3 TeV; no start hotter than
   about 10 TeV, or an even one.
 - **Not proved:** that magnetic charge fills a bulk of five or eight dimensions. No magnetic charge has been seen.
-- **Waits on you:** whether the bulk has this field. The rows of 671 have not been rechecked with it.
+- **Waits on you:** whether the bulk has this field. The rows of 671 have not been rechecked with it. *[Item 676: you
+  ruled that it has, and the rows are rechecked.]*
 - **Open:** how such charges are made, sorted and pressed together; the magnetism at position 2's end; 671's list.
 
 **Where it stood at item 674 (a charge can hold it).** You asked whether a charge could hold the small hole
@@ -2365,6 +2384,22 @@ tried to break it and corrected two figures; another found the sources.
 - **Tests (computed; READ).** Light's own heavy waves from 9.8 TeV at strength one, and Y = 3.4 × 10⁻⁵ against a limit of
   3.5 × 10⁻⁴, so the heavy field is above about 3 TeV. A start hotter than 10 TeV makes too many by 10⁹ or more, unless
   our plane formed evenly.
+
+**Item 676: the rows with the bulk's magnetic field** (M: "Yes, the bulk is filled with this field, recheck the rows.").
+`ROWS-676.md`; `lemmas/magnetic_rows.py` (R0-R9, selftest 15/15, mutant 1/1). No register row changed. Two agents read
+the rows; two more tested the physics without seeing the results.
+- **Our plane answers a field (computed, exact).** With D = cos² of the heavy field's angle, a field of energy x σ makes
+  it pull √(1 + 2x) σ along the lines and σ/√(1 + 2x) across: Born and Infeld's law, for a magnetic field alone.
+- **The hold (computed).** A hole rests for every e above about 0.2. The field there is 0.66 σ or more, and 1.4 σ or more
+  where one started in the middle turns. Fourteen holes near ℓ solved in both bulks, field up to 0.89 σ.
+- **The magnetic charge (estimate; AGENT, blind: 363 to 417).** The pull on it levels off at g √σ. It is kept over 380
+  TeV by a resting body's hole, and over 448 at any field; 507 and 591 at 10⁶⁰ bits. Its own field weighs 384 TeV.
+- **One step for the example (estimate; AGENT).** e = 12.4. On a thin plane 45 of the hole's heat stops the charge from
+  leaving at 400 TeV, and 35 stops the hole from leaving it behind; the write needs 34. But r_h is 0.49 of our plane's
+  thickness, which could reverse it.
+- **Inside (computed; estimate).** The field's bend stays 4.5 √(2e) r_h/ℓ of the hole's own, 2 × 10⁻¹⁰ for a body.
+- **Heat along the lines (computed; READ 2004.06084).** A balanced write needs E/3: 0.4 to 4.3 ms for a body. E falls in
+  a straight line, and Page's time is 1 − (2/3)^(2/3) = 0.237 of the life.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

@@ -140,6 +140,7 @@ it. It is recorded here and not yet repaired.
 ## 7. What is open
 
 - **What holds a small hole on our plane,** if gravity is shared. *[Item 672: in part. See `HOLD-672.md`.]*
+  *[Items 674 to 676: magnetic charge does, once the bulk is filled with it, as M ruled at 676. See `ROWS-676.md`.]*
   *[Item 674 (`CHARGE-674.md`): 672's holder is withdrawn since 673. A magnetic charge, or magnetic flux through the
   corridor, can hold it.]*
 - **Where position 2's own face stands.** One shared surface has one outside. The record puts position 2's face in a
