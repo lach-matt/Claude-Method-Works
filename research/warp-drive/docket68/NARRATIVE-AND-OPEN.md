@@ -129,7 +129,8 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   positive, as it is. Its size is still not explained, and matter is held by something else.]* *[Item 640
   (`SECOND-640.md`): its size would follow from how much of the outside space belongs to each cell. What sets that share
   is open.]* *[Item 641 (`PULL-641.md`): the bulk pulls inward everywhere and four walls push back. The dark energy is
-  the tiny excess of push over pull. Why it is so tiny is open.]*
+  the tiny excess of push over pull. Why it is so tiny is open.]* *[Item 642 (`MANY-642.md`): in most cells the excess
+  would be too large for galaxies to form. Where anyone can ask, it would mostly be within about a hundred times ours.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

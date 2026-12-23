@@ -1,0 +1,66 @@
+# What another offset would tell us (item 642)
+
+M, 642: "The offset's size is still not derived - because we have no other offset to compare to?"
+
+Carried as M-NO-SECOND-OFFSET, a question. Instrument: `lemmas/ell_many.py` (V0-V7, selftest 8/8, mutants 2/2). No
+register row rests on this, and none changes.
+
+**In short.** Half right.
+- With one offset we cannot tell a law from an accident. That is a real reason the size is not derived.
+- One more would not be enough. We already have one, position 2's, and it tells us nothing new.
+- A whole population of offsets does give a size, and that is your multiverse. Ours falls inside the predicted range, on
+  the low side.
+
+## 1. The second offset we have (the record; computed)
+
+Position 2's offset was derived at 322. It is **half of ours**. Because it was derived from ours, it is not an
+independent comparison. What it holds of σ is a correction of 3 parts in 10⁶³.
+
+## 2. Why one more is not enough (deduced, exact)
+
+In the chain of 641 every cell shares the pull. Each new cell brings two facts, its gravity and its offset. It also
+brings three unknowns of its own: its ℓ, its a and its last push. However many cells we measured, we would stay two facts short.
+Other offsets help only if some rule joins the pushes.
+
+Our own chain offers one rule to try, since it holds two near-balances (641). If both followed the same ratio, ℓ would be
+60 to 138 m. That is excluded.
+
+## 3. What the whole population gives (READ; computed)
+
+Suppose offsets differ from cell to cell. In most cells the offset is so large that space spreads out before any galaxy
+forms. Nobody in those cells asks about its size. Martel, Shapiro and Weinberg worked out what the rest would see, in
+January 1997, a year before the dark energy was found (astro-ph/9701099, READ).
+
+I repeated their calculation. It gives back their three printed constants to four digits. With today's data:
+
+| What counts as a galaxy | Observers with an offset as small as ours | 90 % of observers find | Middle value |
+|---|---|---|---|
+| 10¹² suns, about ours | 7.5 % | 0.6 to 115 times ours | 15 times ours |
+| their own choice, 1 Mpc | 9 % | 0.5 to 94 times ours | 12 times ours |
+| their own choice, 2 Mpc | 19 % | 0.2 to 35 times ours | 5 times ours |
+| 10¹¹ suns | 3.5 % | 1.5 to 283 times ours | 38 times ours |
+
+So our offset is on the small side but not strange. The alternative is a number 63 decades below its natural size, with
+no reason at all.
+
+## 4. What your readings add (deduced; computed)
+
+The published argument assumes two things. Your readings supply both.
+- **An even spread of offsets near zero.** In 641's chain the offset is a small difference between a large push and a
+  large pull. Any smooth spread of pushes is then even over this whole range, to 1 part in 10⁶⁰.
+- **No negative offsets.** They set those aside without a reason. 639 gives one: a cell with a negative offset does not
+  hold its gravity.
+
+## 5. What it is not
+
+- **Not a derivation.** It gives a likely size, within about a factor of 100.
+- **Not σ.** It says nothing about ℓ, so σ stays the one free number.
+- **Not testable by looking.** No other cell can be seen. It also needs cells that really differ, as you ruled at 431.
+- **It uses habitability.** You set that aside at 24 and 431, for where an object can arrive and for which values are
+  positions. Here every value is still a position. Habitability only decides where anyone is asking.
+- **It holds everything else fixed.** If the unevenness of matter also differed from cell to cell, the range would widen.
+
+## 6. The one second offset we can measure (deduced; READ)
+
+It is our own, at another time. In this reading each cell's offset is a constant, so it should come out the same. DESI's
+2.8 to 4.2 sigma hint of a change is exactly that comparison.

@@ -97,6 +97,9 @@ open again.]*
 pushes. That gives it a place without a new field. Its size is a near-balance of 2e-63, and ℓ comes from another one, of
 2e-40. Neither is explained.]*
 
+*[Item 642 (`MANY-642.md`): the offset has a likely size if it differs from cell to cell, by a published argument whose
+two assumptions your readings supply. ℓ, and so σ, is untouched by it.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

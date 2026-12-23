@@ -153,7 +153,16 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 641 (the multiverse as a closed index, and the bulk's pull).** You said the endless shape is
+**Where it stands, at item 642 (what another offset would tell us).** You asked whether the offset's size is underived
+because we have no other offset to compare (M-NO-SECOND-OFFSET). No status moves.
+- **Half right** (`MANY-642.md`, `lemmas/ell_many.py`). One offset cannot tell a law from an accident. But one more would
+  not be enough, and position 2's (322) is half of ours by derivation, so it adds nothing.
+- **A population of offsets gives a likely size.** In most cells no galaxy could form. Of observers in the rest, 90 %
+  would find an offset between 0.6 and 115 times ours, by a published argument repeated with today's data. Your readings
+  supply both of its assumptions.
+- **It is a likely size, not a derivation.** It says nothing about ℓ, and σ stays the one free number.
+
+**Where it stood at item 641 (the multiverse as a closed index, and the bulk's pull).** You said the endless shape is
 the multiverse, and that another force pulls the whole bulk together (M-BULK-IS-MULTIVERSE, M-BULK-PULL). No status
 moves.
 - **The pull is in the shape already** (`PULL-641.md`, `lemmas/ell_pull.py`). It is the 8D bulk's one constant, shared by
@@ -1525,6 +1534,20 @@ M-BULK-IS-MULTIVERSE, M-BULK-PULL. No row rests on it; no status moves.
 - **Not given.** The cell's share, and the offset's size: K₅/K₈ = 2e-40 and offset/K₅ = 2e-63, two near-balances.
 - **A disagreement in M's works.** `one_way_multiverse_theory_v4.pdf` has dark energy as inflow, which would change with
   time; 639 has it as a constant.
+
+**Item 642: what another offset would tell us** (M: "The offset's size is still not derived - because we have no other
+offset to compare to?"). `MANY-642.md`; `lemmas/ell_many.py` V0-V7, selftest 8/8, mutants 2/2. Carried as M's:
+M-NO-SECOND-OFFSET, a question. No row rests on it; no status moves.
+- **One more is not enough (deduced, exact).** In 641's chain the count of unknowns less facts is 2 for any number of
+  cells. Position 2's offset is δ/2 with σ entering at 3e-63. The same ratio at both near-balances needs ℓ = 60 to 138 m,
+  excluded.
+- **The population (READ; computed).** Martel, Shapiro and Weinberg (astro-ph/9701099): their constants 0.05897, 1.4851
+  and 11.1122 reproduced. With Planck 2018 and galaxies of 1e12 suns, 7.5 % of observers see an offset as small as ours;
+  3.5 to 19 % over other choices.
+- **Its two assumptions (deduced; computed).** An even spread near zero follows from 641 to 1 part in 1e60, and positive
+  offsets only from 639.
+- **Named, not proved.** Cells that differ (431 (a)); everything but the offset held fixed; habitability used for who is
+  asking, not for which values are positions (24, 431).
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

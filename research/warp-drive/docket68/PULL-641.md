@@ -86,7 +86,8 @@ balance.
 - **The share.** No distance is preferred, so nothing here says how much of the bulk belongs to a cell.
 - **The offset's size.** The chain drops twice by nearly complete cancellation: K₅ is 2 × 10⁻⁴⁰ of K₈, and the offset is
   2 × 10⁻⁶³ of K₅. The first drop is why ℓ is so much longer than a. The two puzzles, ℓ and the offset, now have the same
-  form. Neither is explained.
+  form. Neither is explained. *[Item 642 (`MANY-642.md`): if offsets differ from cell to cell, observers would mostly
+  find one between 0.6 and 115 times ours. That is a likely size, not a derivation.]*
 
 ## 6. Where your works disagree
 
