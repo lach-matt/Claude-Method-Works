@@ -153,7 +153,19 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 643 (the offset between the push and the pull).** You accepted habitability in its limited
+**Where it stands, at item 646 (two ways to learn σ, with the data of 2025 and 2026).** You asked to chase both routes
+to σ, and to look at the redshift, blueshift and background-radiation data of 2025 and 2026 (M-CHASE-SIGMA). No status
+moves.
+- **The window stands** (`CHASE-646.md`, `lemmas/ell_chase.py`). The 2020 balances are still the best, so the top stays
+  at 10.607 μm. One 2.04 times sharper than HUST's would decide the tie at 7.43 μm.
+- **Light cannot weigh σ, only the offset.** σ's part in the expansion was 1.4e-28 when helium formed. Surveys of 2026
+  prefer a changing dark energy at 2 to 3.2σ. That tests the offset as a constant (201), and it is not settled.
+- **One trace of σ in the background light.** The 2026 limit on extra radiation keeps the early plasma below about 3 to
+  34 times σ^(1/4).
+- **LISA could read ℓ from a pitch.** Every ℓ in the window sounds between 0.62 and 78 mHz, inside its band. How loud is
+  not predicted.
+
+**Where it stood at item 643 (the offset between the push and the pull).** You accepted habitability in its limited
 role (M-HABITABILITY-LIMITED), and read the offset as a constant for each cell that acts as a wave or field between
 the push and the pull (M-OFFSET-WAVE). No status moves.
 - **642's population is the working explanation of the offset's size.** It is a likely size, and ℓ is untouched.
@@ -1567,6 +1579,20 @@ Carried as M's: M-HABITABILITY-LIMITED, a ruling; M-OFFSET-WAVE, a named reading
 - **Waves (computed).** To look constant a wave needs a mass under 0.65 H. The bulk has none between 0 and 1.5 H
   (639), and from 1.5 H up w = 0, as matter.
 - **The bending (READ; computed).** GMℓ/(3rc²): 5e-12 m at the Sun's edge (hep-th/9911055). It follows matter.
+
+**Item 646: two ways to learn σ** (M: "How we could learn it - lets chase both ideas, …"). `CHASE-646.md`;
+`lemmas/ell_chase.py` X0-X9, selftest 10/10, mutants 3/3. Carried as M's: M-CHASE-SIGMA, a direction. No row rests on
+it.
+- **Short range (READ; computed).** 2605.18212 keeps the 2020 balances from 1 μm to 1 mm. β₃ = 7.5e-5 mm² is 2.04 times
+  the tie's at 7.43 μm.
+- **Why redshift is blind to σ (computed).** ρ/2σ is 1.4e-28 at 1 MeV and 2e-55 at last scattering. A clock on the ground
+  sees 2ℓ²/3r² = 1.8e-24, against 4.6e-5 tested (2611.27588).
+- **Leftover heat (READ; computed).** ΔN < 0.125 (2601.22239) with hep-th/0306281 gives ρ_i at most 2.7e3 to 4.8e7 σ, so
+  T at most 3 to 34 σ^(1/4), 31 to 360 TeV at the top. ACT's 0.134 for a fluid gives 3.5 to 48.
+- **Inflation (READ; computed).** r < 0.033 (2612.16093) with hep-th/0006007's factor: below 1e8 GeV at the top and
+  3e9 GeV at the bottom.
+- **The note (READ; computed).** astro-ph/0005044: 0.62 mHz at the top, 0.74 at 7.43 μm, 78 at the bottom, in LISA's
+  band. Inflation's own waves carry no mark of ℓ (hep-th/0511186).
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
