@@ -90,7 +90,8 @@ balanced. If they were counted as well, the leak would be 2.15.
 
 ## 7. What is open
 
-- **Whether our plane is the register's kind.** B5b shows that it can be. That it is would be your ruling.
+- **Whether our plane is the register's kind.** B5b shows that it can be. That it is would be your ruling. *[Item 660
+  (`OURPLANE-660.md`): M rules that it is.]*
 - The maker's mass. It does not affect the second leak, because the thickness drops out. *[Item 659: it does belong to ℓ.
   σ = 2f²M, so the maker's size and mass set the first leak.]*
 - ℓ, and the law of 653.

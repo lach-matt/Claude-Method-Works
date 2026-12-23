@@ -156,7 +156,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   (`MAKER-658.md`): the primordial field does not make our plane. A heavier field of its own would. The register has
   held a plane of that kind since 441, and on it the second leak is 2.58.]* *[Item 659
   (`HEAVY-659.md`): that heavier field is defined. It makes our plane's push, it can hold matter to our plane, and it
-  would weigh between about 2 and 52 TeV. No known particle is it.]*
+  would weigh between about 2 and 52 TeV. No known particle is it.]* *[Item 660
+  (`OURPLANE-660.md`): M rules that our plane is made by that field. M's primordial field is the other one: it leaks
+  through our plane and gives the dark energy. Every row stands.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

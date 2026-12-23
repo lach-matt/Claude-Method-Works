@@ -153,6 +153,10 @@ third field can, and the register's B5b holds such a plane already. On it the se
 *[Item 659 (`HEAVY-659.md`): the heavy field is defined. It is our plane's push, σ = 2f²M, so ℓ comes from its size
 and its mass. If its strength is one, its mass alone gives ℓ: about 10 TeV for 8.24 μm.]*
 
+*[Item 660 (`OURPLANE-660.md`): M rules that our plane is made by the heavy field. The second leak is then 2.58 for
+any ℓ in the window to within 0.02, and its last digits are the dark energy. What is left is ℓ, the size of the dark
+energy, and the heavy field's strength, which touches neither leak.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

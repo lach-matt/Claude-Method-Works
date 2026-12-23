@@ -35,7 +35,7 @@ I repeated their calculation. It gives back their three printed constants to fou
 
 | What counts as a galaxy | Observers with an offset as small as ours | 90 % of observers find | Middle value |
 |---|---|---|---|
-| 10¹² suns, about ours | 7.5 % | 0.6 to 115 times ours | 15 times ours |
+| 10¹² suns, about ours | 7.5 % | 0.6 to 115 times ours *[660: at most about 50 for our ℓ]* | 15 times ours |
 | their own choice, 1 Mpc | 9 % | 0.5 to 94 times ours | 12 times ours |
 | their own choice, 2 Mpc | 19 % | 0.2 to 35 times ours | 5 times ours |
 | 10¹¹ suns | 3.5 % | 1.5 to 283 times ours | 38 times ours |

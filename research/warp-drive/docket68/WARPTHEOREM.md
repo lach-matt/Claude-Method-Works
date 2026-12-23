@@ -153,7 +153,21 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 659 (the heavy field, defined).** You asked for the heavy field to be defined and identified
+**Where it stands, at item 661 (our plane, and the separate field).** You ruled that our plane is made by the heavy
+field (M-HEAVY-PLANE), and asked what the separate field is now. No status moves.
+- **The separate field is your primordial field of 649** (`OURPLANE-660.md`, `lemmas/ell_ourplane.py`): the one that
+  leaks in and gives the dark energy. It feels the heavy field, through the same single wave, exactly. It is zero
+  everywhere apart from its quantum energy.
+- **Its leak is 2.58,** 2.56 to 2.59 for any ℓ in the window, and its mass² −2.73/ℓ². The balance point, 2.594, is
+  calculated. The step of 0.011 from it is the dark energy, measured. So 201's two numbers are the two left. The heavy
+  field's strength is a third, and neither leak depends on it.
+- **All 95 rows stand.** B5b now describes our own plane, and B6′'s σ has a cause, σ = 2f²M.
+- **Position 2's plane** counts as −σ/4 beside ours, which no field makes. The two together are one surface of 3σ/4,
+  which a field makes exactly, with a second wave in its law.
+- **Open:** the heavy field's strength; ℓ; the separate field's spin, taken as 0 at 649; that second wave; and the
+  law, a named reading. Neither field is in the register.
+
+**Where it stood at item 659 (the heavy field, defined).** You asked for the heavy field to be defined and identified
 before you rule (M-DEFINE-HEAVY). No status moves.
 - **Defined** (`HEAVY-659.md`, `lemmas/ell_heavy.py`): one field of spin 0 in the bulk, zero on our plane, of opposite
   sign on the two sides, with B5b's energy law. It can be closed, an angle that makes one full turn across our plane.
@@ -1890,6 +1904,21 @@ row changes.
 - **The second leak (computed).** Closed kind 2.58 for every simplest coupling; two valleys 2.66 or 2.45.
 - **The rows (computed).** The plane's inside bends the small end's hole by about 1e-15. Its life may fall by up to
   another 0.4 percent; the write does not move.
+
+**Items 660 and 661: our plane, and the separate field** (M: "Yes, our plane is made by this field"; "And what is the
+"separate field" now?"). `OURPLANE-660.md`; `lemmas/ell_ourplane.py` P0-P7, selftest 7/7, mutants 2/2. Carried as M's:
+M-HEAVY-PLANE, a ruling; and a question. No row changes.
+- **One law for both fields (computed, exact).** With sin u = tanh(y/t), the separate field's mass² is (b/ℓt)cos²u +
+  (M²/ℓ²)sin²u. It is 657's field, with the leak spread as the bend and the mass made by the bending.
+- **Its numbers (computed).** b = 2.5827, M² = −2.7334/ℓ², 0.040 eV in size at 8.24 μm; on our plane +(0.8 MeV)² at
+  strength one. Stable, so it is zero. Spin 0 is the board's choice of 649.
+- **The rows (computed; the record).** 21 untouched, 32 far off, 36 at the small end, 4 on position 2's plane, 2 that
+  gain (B5b, B6′). ln cosh x ≤ x, so a smooth plane never bends more than the sharp one the rows allow for. The hole
+  is not pushed off a plane made by a field unless it is extremal (READ: hep-th/0012100), and O2 says ours is not; in
+  five dimensions the field at its edge is π/4 of the flat value.
+- **Position 2 (computed, exact).** A′ from −1/ℓ to 1/2ℓ across one surface: push 3σ/4, and V gains a wave in sin u.
+- **Each universe's leak (computed).** At our ℓ and M² the offset is zero at 0.001 below our leak, positive up to
+  2.79, and at most 45 to 50 times ours. This cuts the top of 642's range.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

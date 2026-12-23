@@ -85,5 +85,6 @@ for a sharp plane. The 65 was a worst case that a smooth plane does not reach.]*
 ## 7. What is open
 
 - Whether section 3 survives a plane with real thickness. *[Item 657: it does, but the figure needs the plane's inside.]*
+  *[Item 660: M rules our plane is made by the heavy field, and the figure is 2.58.]*
 - ℓ itself.
 - The law is still a named reading (653).

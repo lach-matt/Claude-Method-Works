@@ -2,8 +2,9 @@
 
 M, 659: "Before I can rule, we need to properly define/identify the heavy field".
 
-Carried as M-DEFINE-HEAVY, a direction. Your ruling on what our plane is (658) waits on it. Instrument:
-`lemmas/ell_heavy.py` (L0-L9, selftest 9/9, mutants 2/2). No register row changes.
+Carried as M-DEFINE-HEAVY, a direction. Your ruling on what our plane is (658) waits on it. *[Item 660
+(`OURPLANE-660.md`): M rules that our plane is made by this field.]* Instrument: `lemmas/ell_heavy.py` (L0-L9,
+selftest 9/9, mutants 2/2). No register row changes.
 
 **In short.**
 - **What it is.** One field with no direction and no charge (spin 0). It lives in the bulk, is zero on our plane, and

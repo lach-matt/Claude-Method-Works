@@ -56,7 +56,8 @@ At 201 you ruled that our universe is defined by two numbers, "σ and its dark-e
 | the separate field | about 2.48 | the dark-energy offset |
 
 *[Item 657: M accepted the two leaks. With real thickness the second is between 2.03 and 2.77 (`THICKNESS-657.md`).
-Item 658: 2.58 on the register's own smooth plane (`MAKER-658.md`).]*
+Item 658: 2.58 on the register's own smooth plane (`MAKER-658.md`). Item 660: M rules that our
+plane is that kind, so it is 2.58.]*
 
 **A correction.** At 655 I said the leak "doesn't create the strength of gravity". That is right for the separate
 field, and wrong for what leaks in as gravity.

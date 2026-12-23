@@ -65,7 +65,8 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"survives the walls.{0,8} thickness is open", 657), (r"waits on your\s+decision", 653),
               (r"Which\s+ruling gives way is yours", 654), (r"What still needs explaining</a>.{0,40}first", 628),
               (r"window.{0,12}top.{0,20}13\.964", 624), (r"which the theorem does not\s+describe", 658),
-              (r"Its size needs the plane's\s+inside", 658), (r"1\.5×10⁹ GeV if ours", 659))
+              (r"Its size needs the plane's\s+inside", 658), (r"1\.5×10⁹ GeV if ours", 659),
+              (r"Whether our plane is of the register", 660), (r"which is yours to rule", 660))
 
 
 def words():
