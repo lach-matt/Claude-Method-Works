@@ -1653,10 +1653,12 @@ claude.ai link.
 sets the map in a page: the document's head, a description, its canonical address, and a bar that
 links back to the explorer. The map inside is carried byte for byte but for the site's name, added at
 the end of its title, and the page names the commit it came from and the map's md5, so `--verify`
-takes the map back out, without that addition, and holds it against both. The page
-follows the reader's system for light or dark, as the map does; the explorer's own toggle does not
-reach it. `webindex.py` knows the page's address, for the sitemap, and its `--verify` and `--selftest`
-check the page; neither writes it.
+takes the map back out, without that addition, and holds it against both. **The page is light on every
+device**, by the author's decision of 2026-12-23. The map itself follows the reader's device, but its dark
+colours give way where a page's `<html>` says `data-theme="light"`, so the shell says it, and a
+`color-scheme` of `only light` keeps a browser from darkening the page itself; the map is unchanged. The
+explorer's own toggle does not reach the page. `webindex.py` knows the page's address, for the sitemap,
+and its `--verify` and `--selftest` check the page; neither writes it.
 
 **No script can run on it.** The explorer, at the same origin, can keep a reader's own API key in the
 browser's storage, and a script on any page of the site could read it. So `warpmap.py` refuses a map

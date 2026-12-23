@@ -674,6 +674,11 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the Warp page, from its butto
   ok('it opens the map at an address of its own, which it names as canonical and lets a search engine list', w.url === B + 'warp/index.html' && w.canonical === w.url && !w.robots, w);
   ok('the page has lang "en", its title with the site\'s name, a description of 25 to 160 characters and one <h1>', w.lang === 'en' && / \u00b7 The Master Index$/.test(w.title) && w.desc >= 25 && w.desc <= 160 && w.h1.length === 1 && w.mode === 'CSS1Compat', w);
   ok('it carries no script, every link within it finds its place, and it is no wider than the screen', w.scripts === 0 && w.inner > 0 && !w.broken.length && !w.wide && w.words > 2000, w);
+  await p.emulateMedia({ colorScheme: 'dark' });   // a reader whose device is set to dark
+  const tone = await p.evaluate(() => { const lum = (s) => { const [r, g, b] = s.match(/[\d.]+/g).map(Number); return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255; }, css = (q) => getComputedStyle(document.querySelector(q));
+    return { dark: matchMedia('(prefers-color-scheme: dark)').matches, scheme: css('html').colorScheme, page: lum(css('body').backgroundColor), bar: lum(css('.mi-bar').backgroundColor), ink: lum(css('h1').color), link: lum(css('.mi-bar a').color) }; });
+  ok('it is light on a device set to dark: its background and its bar light, its heading and its link dark', tone.dark && !/dark/.test(tone.scheme) && tone.page > 0.85 && tone.bar > 0.85 && tone.ink < 0.3 && tone.link < 0.3, tone);
+  await p.emulateMedia({ colorScheme: null });
   const heard = p.listeners('console'); p.removeAllListeners('console');   // the refusal below is reported on the console, and is the point
   const ran = await p.evaluate(() => { const s = document.createElement('script'); s.textContent = 'window.__ran = 1'; let refused = false;
     let n = 0; document.addEventListener('securitypolicyviolation', () => { refused = true; n++; }); document.head.appendChild(s);

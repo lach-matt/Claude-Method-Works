@@ -6,8 +6,10 @@ as the research session writes and publishes it. This program sets it in a shell
 description, its canonical address, a link back to the site -- and writes public/warp/index.html. The map itself is
 carried byte for byte, its internal file names and references included, by the author's decision of 2026-12-23: the
 one addition is the site's name at the end of its <title>, which a browser's tab and a search engine show and the page
-itself does not. The page names the commit it was made from and the md5 of the map, so --verify can take the map back
-out of the page, without that addition, and hold it against both.
+itself does not. The page is light on every device, by the author's decision of the same day: the map's own dark
+colours give way where a page's <html> says data-theme="light", and the shell says it. The page names the commit it
+was made from and the md5 of the map, so --verify can take the map back out of the page, without that addition, and
+hold it against both.
 
 It refuses a map that would be unsafe or broken as a page of this site. The explorer at the same address can hold a
 reader's own API key in the browser's storage, and a script on any page here could read it: so a map with a script,
@@ -50,6 +52,11 @@ ICON = ("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBo
         "y=%272%27 width=%2728%27 height=%2728%27 rx=%273%27 fill=%27%231f4e8c%27/%3E%3Ctext x=%2716%27 y=%2722%27 "
         "text-anchor=%27middle%27 font-family=%27Georgia,serif%27 font-size=%2717%27 font-weight=%27600%27 "
         "fill=%27%23ffffff%27%3EM%3C/text%3E%3C/svg%3E")
+
+# light, whatever the reader's device is set to: the first is what the map's own dark rules look for; the second is for a
+# browser, which would otherwise darken a page itself where its reader has asked for that ("only" is what refuses it)
+LIGHT = ' data-theme="light"'
+SCHEME = '<meta name="color-scheme" content="only light">\n'
 
 RECORD = "<!-- made by tools/warpmap.py, never by hand: map at commit %s, %s, md5 %s -->\n"
 _RECORD = re.compile(r"<!-- made by tools/warpmap\.py, never by hand: map at commit ([0-9a-f]{40}), "
@@ -146,8 +153,8 @@ def wrap(source, commit, date):
     if not _RECORD.fullmatch(record):
         raise ValueError("a commit of 40 hexadecimal digits and a date as 2026-12-23T02:03:30Z, not %r and %r" % (commit, date))
     esc = lambda t: html.escape(t, quote=True)
-    return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
-            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+    return ('<!DOCTYPE html>\n<html lang="en"%s>\n<head>\n<meta charset="utf-8">\n%s' % (LIGHT, SCHEME)
+            + '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             '<meta http-equiv="Content-Security-Policy" content="%s">\n' % POLICY
             + record
             + '<meta name="description" content="%s">\n<link rel="canonical" href="%s">\n<link rel="icon" href="%s">\n'
@@ -226,6 +233,8 @@ def selftest():
     names = [x for x, _a in r.tags]
     check("the page has one doctype, <html lang=en>, <head>, <body>, <title> and <h1>",
           [names.count(x) for x in ("!doctype", "html", "head", "body", "title", "h1")] + [dict(dict(r.tags)["html"]).get("lang")], [1] * 6 + ["en"])
+    check("it is light whatever the reader's device is set to: the map's dark rules and the browser are both told",
+          (dict(dict(r.tags)["html"]).get("data-theme"), [dict(a)["content"] for x, a in r.tags if x == "meta" and dict(a).get("name") == "color-scheme"]), ("light", ["only light"]))
     check("its title is the map's with the site's name", _TITLE.search(t).group(2), "A &amp; B · The Master Index")
     check("its description is 25 to 160 characters", 25 <= len(DESCRIPTION) <= 160, True)
     check("it links back to the site and names its own address", ('href="../index.html"' in t, SITE_URL + PAGE in t), (True, True))

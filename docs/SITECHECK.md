@@ -68,7 +68,7 @@ boot or element load and reports it on the console only, so console errors count
 the harness itself turns away from another host (the fonts). Each scenario has three minutes; one
 that stops responding is reported as failed and the run goes on.
 
-## What it checks — 46 scenarios, 293 checks
+## What it checks — 46 scenarios, 295 checks
 
 Each scenario runs in fresh browser contexts, closed when it ends, so one cannot leak into the next;
 a scenario that throws is reported as a failure and the run goes on.
@@ -180,9 +180,10 @@ as a `<figure>` with its caption and `alt` text, and the index paper's subtitle 
   link to the explorer opens the paper there on the same chapter. The Warp page at desktop and phone
   width: its button reads "Warp", stands right after Indexes and is in view; it opens an address of its
   own, canonical to itself, with `lang="en"`, a title naming the site, a description of 25 to 160
-  characters and one `<h1>`; it carries no script, and one put on it is refused by the page's own
-  policy; every link within it finds its place; nothing scrolls sideways; and its link back opens the
-  explorer. The map's own words are not checked, because they change between builds.
+  characters and one `<h1>`; it is light on a device set to dark; it carries no script, and one put on it
+  is refused by the page's own policy; every link within it finds its place; nothing scrolls sideways;
+  and its link back opens the explorer. The map's own words are not checked, because they change between
+  builds.
 
 - **`caveats`** — the caveats as reviewed on 2026-10-17 (docs/CAVEATS.md). The root plate lists
   eleven, each with its state, and every repaired one prints what it read before. The Z > 108 caveat
