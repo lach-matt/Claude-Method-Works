@@ -676,8 +676,11 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the Warp page, from its butto
   ok('it carries no script, every link within it finds its place, and it is no wider than the screen', w.scripts === 0 && w.inner > 0 && !w.broken.length && !w.wide && w.words > 2000, w);
   const heard = p.listeners('console'); p.removeAllListeners('console');   // the refusal below is reported on the console, and is the point
   const ran = await p.evaluate(() => { const s = document.createElement('script'); s.textContent = 'window.__ran = 1'; let refused = false;
-    document.addEventListener('securitypolicyviolation', () => { refused = true; }); document.head.appendChild(s); return new Promise((r) => setTimeout(() => r({ ran: !!window.__ran, refused }), 200)); });
-  ok('a script put on the page does not run: the page\'s own policy refuses it', !ran.ran && ran.refused, ran);
+    let n = 0; document.addEventListener('securitypolicyviolation', () => { refused = true; n++; }); document.head.appendChild(s);
+    // a handler, one hidden in a drawing's style, and a link whose first address is a script, with a second one after it
+    const d = document.createElement('div'); d.innerHTML = '<img src="data:," onerror="window.__ran = 2"><svg><style><img src="data:," onerror="window.__ran = 3"></style></svg><a href="javascript:window.__ran = 4" href="#top">x</a>';
+    document.body.appendChild(d); d.querySelector('a').click(); return new Promise((r) => setTimeout(() => { d.remove(); r({ ran: window.__ran || 0, refused, n }); }, 300)); });
+  ok('no script put on the page runs, as an element, a handler, one inside a drawing, or a link\'s first address: the page\'s own policy refuses all four', !ran.ran && ran.refused && ran.n === 4, ran);
   for (const f of heard) p.on('console', f);   // and from here on an error on the console counts again
   await Promise.all([p.waitForNavigation(), p.click('.mi-bar a:text-is("Open the explorer")')]); await W(p, 2500);
   ok('its link back opens the explorer', p.url() === B + 'index.html#/' && await p.evaluate(() => !!document.querySelector('#btn-warp')), p.url());

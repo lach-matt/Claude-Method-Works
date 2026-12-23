@@ -1661,8 +1661,11 @@ check the page; neither writes it.
 **No script can run on it.** The explorer, at the same origin, can keep a reader's own API key in the
 browser's storage, and a script on any page of the site could read it. So `warpmap.py` refuses a map
 that carries a script, a frame, a form, an event handler, a script address or a style sheet from
-anywhere but Google Fonts, and the page's own content policy tells the browser to run none, which
-`sitecheck.mjs` proves by trying.
+anywhere but Google Fonts, and the page's own content policy tells the browser to run none. The
+policy is the wall, since it holds whatever a browser makes of odd markup, and `sitecheck.mjs` proves it
+by trying four routes: an element, a handler, a handler hidden in a drawing's style, and a link with two
+addresses. With the policy taken out, that check fails. The refusals come before it, and read the map
+both as elements and as plain text.
 
 **It is kept current by `.github/workflows/warp-map.yml`.** The job finds the newest version of the
 map on the research branch or `main`; runs the map's own checker, `map_audit.py`, over it, which

@@ -12,7 +12,10 @@ out of the page, without that addition, and hold it against both.
 It refuses a map that would be unsafe or broken as a page of this site. The explorer at the same address can hold a
 reader's own API key in the browser's storage, and a script on any page here could read it: so a map with a script,
 a frame, an event handler or a style sheet from anywhere but Google Fonts is refused, and the page's own policy tells
-the browser to run none. It also refuses a map that already has its outer shell, or has not one title and one <h1>,
+the browser to run none. That policy is the wall: it stands before anything of the map's, a browser applies it
+whatever it makes of the markup, and tools/sitecheck.mjs tries it in one. The refusals here are the check before it.
+They read the map twice, as elements and as plain text, because a browser and Python's parser can take odd markup two
+ways. It also refuses a map that already has its outer shell, or has not one title and one <h1>,
 and any map whose page would not pass --verify: such a page is never written.
 
 .github/workflows/warp-map.yml runs it whenever the map changes; see "The Warp page" in docs/WEB-INDEX.md.
@@ -74,15 +77,22 @@ class _Reader(HTMLParser):
         self.tags = []
 
     def handle_starttag(self, tag, attrs):
-        self.tags.append((tag, {k: v or "" for k, v in attrs}))
+        self.tags.append((tag, [(k, v or "") for k, v in attrs]))   # each one: of two alike, a browser takes the first
 
     def handle_decl(self, decl):
-        self.tags.append(("!doctype", {}))
+        self.tags.append(("!doctype", []))
 
 
-def _address(v):
-    """An address as a browser reads it: control characters and white space dropped, lower case."""
-    return re.sub(r"[\x00-\x20]", "", v).lower()
+BARRED = ("script", "iframe", "frame", "object", "embed", "base", "form", "portal")
+# the same, looked for in the plain text, wherever they stand: in a comment, in a style, in a drawing
+_BARRED_TEXT = re.compile(r"<(%s)[\s/>]" % "|".join(BARRED), re.I)
+_HANDLER_TEXT = re.compile(r"<[a-z][^<>]*[\s/\"'](on[a-z]+)\s*=", re.I)
+
+
+def _script_address(v):
+    """Whether an attribute holds an address that runs as a script, read as a browser reads one: control characters
+    and white space dropped, in any case; or, as a drawing's animation may, a list of them."""
+    return any(p.startswith(("javascript:", "vbscript:", "data:text/html")) for p in re.sub(r"[\x00-\x20]", "", v).lower().split(";"))
 
 
 def faults(text):
@@ -102,19 +112,25 @@ def faults(text):
         out.append("it does not open with its title and styles")
     elif not text[m.end():].strip():
         out.append("nothing follows its styles")
-    for tag in ("script", "iframe", "frame", "object", "embed", "base", "form", "portal"):
+    for tag in BARRED:
         if n(tag):
             out.append("%d <%s>: no page of this site may carry one" % (n(tag), tag))
+        elif any(m.group(1).lower() == tag for m in _BARRED_TEXT.finditer(text)):
+            out.append("<%s> in its text, where a browser might read it as an element: write it &lt;%s&gt;" % (tag, tag))
     for tag, a in r.tags:
-        for k, v in a.items():
+        for k, v in a:
             if k.startswith("on"):
                 out.append("an event handler, %s, on <%s>" % (k, tag))
-            if k in ("href", "src", "xlink:href", "action", "formaction") and _address(v).startswith(("javascript:", "vbscript:", "data:text/html")):
+            if _script_address(v):
                 out.append("a script address on <%s>" % tag)
-        if tag == "meta" and "http-equiv" in a:
-            out.append("a <meta http-equiv=%s>" % a["http-equiv"])
-        if tag == "link" and not any(a.get("href", "") == f or a.get("href", "").startswith(f + "/") for f in FONTS):
-            out.append("a <link> to %s, where only Google Fonts is loaded from outside" % (a.get("href") or "nothing"))
+            if tag == "meta" and k == "http-equiv":
+                out.append("a <meta http-equiv=%s>" % v)
+        if tag == "link":
+            for v in [v for k, v in a if k == "href"] or [""]:
+                if not any(v == f or v.startswith(f + "/") for f in FONTS):
+                    out.append("a <link> to %s, where only Google Fonts is loaded from outside" % (v or "nothing"))
+    if not any(g.startswith("an event handler") for g in out):
+        out += ["an event handler, %s, in its text, where a browser might read it as one" % m.group(1).lower() for m in _HANDLER_TEXT.finditer(text)]
     return sorted(set(out), key=out.index)
 
 
@@ -206,7 +222,7 @@ def selftest():
     r.feed(t)
     names = [x for x, _a in r.tags]
     check("the page has one doctype, <html lang=en>, <head>, <body>, <title> and <h1>",
-          [names.count(x) for x in ("!doctype", "html", "head", "body", "title", "h1")] + [dict(r.tags)["html"].get("lang")], [1] * 6 + ["en"])
+          [names.count(x) for x in ("!doctype", "html", "head", "body", "title", "h1")] + [dict(dict(r.tags)["html"]).get("lang")], [1] * 6 + ["en"])
     check("its title is the map's with the site's name", _TITLE.search(t).group(2), "A &amp; B · The Master Index")
     check("its description is 25 to 160 characters", 25 <= len(DESCRIPTION) <= 160, True)
     check("it links back to the site and names its own address", ('href="../index.html"' in t, SITE_URL + PAGE in t), (True, True))
@@ -229,6 +245,11 @@ def selftest():
             ("a script in capitals", body + "<SCRIPT src=x></SCRIPT>", "<script>"),
             ("an event handler", body.replace("<p>", '<p onclick="x()">'), "an event handler, onclick"),
             ("a script address, spaced", body.replace('"#a"', '" java\tscript:x()"'), "a script address"),
+            ("a script address, the first of two on one link", body.replace('"#a"', '"javascript:x()" href="#a"'), "a script address"),
+            ("a script address on any attribute, or in a drawing's list of them", body + '<svg><set attributeName="href" to="#a;javascript:x()"/></svg>', "a script address"),
+            ("a handler inside a drawing's style, which a browser reads as markup", body + '<svg><style><img src=x onerror=x()></style></svg>', "an event handler, onerror"),
+            ("a script inside a comment, which a browser may end sooner", body + "<!--> <script>x()</script> -->", "<script>"),
+            ("a second policy, or any <meta http-equiv>", body + '<meta name="a" http-equiv="refresh" content="0">', "a <meta http-equiv=refresh>"),
             ("a frame", body + "<iframe></iframe>", "<iframe>"),
             ("a <base>", body + '<base href="https://example.com/">', "<base>"),
             ("a second <h1>", body + "<h1>Two</h1>", "2 <h1>"),
@@ -239,6 +260,8 @@ def selftest():
         check("refused: %s" % name, any(say in g for g in got), True)
     check("refused: a style sheet from anywhere else",
           ["only Google Fonts" in g for g in faults(head.replace("fonts.googleapis.com", "fonts.googleapis.com.example.com") + body)], [True])
+    check("refused: a style sheet from elsewhere, before a second address that is allowed",
+          ["https://example.com/x.css" in g for g in faults(head.replace('href="https://fonts', 'href="https://example.com/x.css" href="https://fonts') + body)], [True])
     check("refused: a map with no title at its head", [g[:23] for g in faults(body + head)], ["it does not open with i"])
     check("a word for a tag, escaped in the text, is not a tag", faults(head + body), [])
     for what, args in (("a short commit", ("5bcd18c83", d)), ("a date without its zone", (c, "2026-12-23"))):
