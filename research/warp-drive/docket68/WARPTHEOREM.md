@@ -153,7 +153,25 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 676 (the rows with the bulk's magnetic field).** You ruled that the bulk is filled with the
+**Where it stands, at item 678 (how heavy a magnetic charge is).** You asked for the weight of a magnetic charge
+(M-MAGNETIC-WEIGHT), pointed to Madelung's rule with its exceptions, positive geometry and the Löwdin work
+(M-LOOK-MADELUNG-LOWDIN-POSGEOM), and suggested that they hold the method (M-MADELUNG-LOWDIN-METHOD). At 678 you asked
+for the core resources to be used fully, with background agents and no workflows (M-USE-CORE-RESOURCES). No status moves.
+- **It weighs about 454 TeV** at the largest ℓ, at strength one (`WEIGHT-677.md`, `lemmas/magnetic_weight.py`). 676 had
+  384, which is the exact floor for a plane with no thickness. A blind agent got the same.
+- **A body's hole keeps its charge.** 113 stands in the way of losing it, and a write asks for 69 to 87. With no
+  thickness it is 74, a near tie.
+- **The method is the Löwdin work's:** solve the field with the newcomer in it, twice, with one constant changed. Here
+  the constant is our plane's thickness.
+- **The example README just misses.** One charge holds a README of about 4 × 10¹⁵ bits or more, so 676's rows hold from
+  there and not from 10¹⁸.
+- **Madelung's rule** keeps its rows beside a magnetic charge and turns their order round. **Positive geometry** gives a
+  count, a segment of length n, and no weight.
+- **662 is leaned on, not proved:** a strong heavy field makes the hold tight.
+- **Owed, as at 676:** where the charges come from and go.
+- **Waits on you:** whether to work out where the magnetic charges come from next.
+
+**Where it stood at item 676 (the rows with the bulk's magnetic field).** You ruled that the bulk is filled with the
 magnetic field of 675 (M-BULK-FILLED-MAGNETIC), and asked for the rows to be rechecked with it (M-RECHECK-ROWS-676). No
 status moves.
 - **The small trip holds again for a body, if its hole carries magnetic charge** (`ROWS-676.md`,
@@ -2401,6 +2419,26 @@ the rows; two more tested the physics without seeing the results.
 - **Inside (computed; estimate).** The field's bend stays 4.5 √(2e) r_h/ℓ of the hole's own, 2 × 10⁻¹⁰ for a body.
 - **Heat along the lines (computed; READ 2004.06084).** A balanced write needs E/3: 0.4 to 4.3 ms for a body. E falls in
   a straight line, and Page's time is 1 − (2/3)^(2/3) = 0.237 of the life.
+
+**Item 677: how heavy a magnetic charge is** (M: "Yes, work out how heavy a magnetic charge is. Look at the madelung rule
+with its exceptions, positive geometry, and look to the lowdin spectra work. ..."). `WEIGHT-677.md`;
+`lemmas/magnetic_weight.py` (W0-W9, selftest 13/13, mutant 1/1). No register row changed. Five agents helped, two of
+them blind.
+- **The weight (computed; AGENT, blind).** g/(4πr²) is alike at every depth and solves light's equation exactly. In
+  4πσr₀³ the weight is between Γ(¼)²/(6√π) = 1.23605 and that plus 0.3484/a², a = r₀/t. At strength one a = 1.081 and it
+  is 1.4601: 454 TeV.
+- **The barrier (computed, numerical; AGENT, blind and in part proved).** A ring of magnetic charge in our plane's own
+  law: 74 with no thickness, 124 with the flux alike at every depth, 113 with nothing left out, at a field of 0.66 σ. At
+  0.85, 1.12 and 1.39 σ it is 95, 76 and 65. Thickness only raises it.
+- **The need (estimate).** 87 for the ordinary write, 68 to 71 if the lines carry the heat.
+- **The smallest charge (READ 1705.01853, 2405.18689; computed).** At 10 TeV g² is 1.047 of the simple one.
+- **A small hole and our plane together (computed, numerical).** One step holds the example's hole by 30.0 of its heat,
+  against 32.5 (AGENT, blind: 29 against 34). At 4.3 × 10¹⁵ bits it is 37 against 33.
+- **Madelung beside a magnetic charge q (computed).** A channel moves by √((2ℓ+1)² − 4q²) − (2ℓ+1): the smallest ℓ first.
+- **Positive geometry (exact; READ 1703.04541, 0708.2710).** n steps, a segment of length n, n+1 lowest states.
+
+**Item 678: the core resources** (M: "Lets start utilizing as much of our core resources as we can. Background agents are
+acceptable, only the workflows are blocked for reasons stated."). Kept from here on.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

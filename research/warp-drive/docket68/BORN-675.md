@@ -91,9 +91,10 @@ line's own core, the heavier.
 
 They also can't be too light. If they were, the hole's field would tear pairs out of nothing and lose its charge. For a
 body that asks for about 350 to 530 TeV, so the core has to be two to three times thinner than our plane. That is
-possible, and nothing yet says that it is so. *[Item 676 (`ROWS-676.md`), a correction: with our plane's
-own answer to the field it is about 380 TeV for a body, and above about 450 no field tears one out. By the same law the
-charge's own field weighs 384 TeV however thin the core, so the weight does not grow without end.]*
+possible, and nothing yet says that it is so. *[Item 676 (`ROWS-676.md`), a correction: with our plane's own answer to
+the field it is about 380 TeV for a body, and above about 450 no field tears one out. By the same law the charge's own
+field weighs 384 TeV however thin the core, so the weight does not grow without end.]* *[Item 677 (`WEIGHT-677.md`):
+worked out with our plane's thickness it is about 454 TeV, and that is enough.]*
 
 ## 6. How it could fail (computed; READ)
 

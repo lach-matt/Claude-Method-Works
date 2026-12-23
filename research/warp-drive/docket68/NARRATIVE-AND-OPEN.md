@@ -191,6 +191,8 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   small hole that carries magnetic charge stays, and there is no upper limit to the charge, because our plane gives way
   to the field. Nine of 671's eleven rows hold again with it. What is owed now is where the charges come from, and the
   example README is undecided.]*
+  *[Item 677 (`WEIGHT-677.md`): a magnetic charge weighs about 454 TeV, enough for a body's hole to keep it. The example
+  README just misses. One of about 4 × 10¹⁵ bits or more is held.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

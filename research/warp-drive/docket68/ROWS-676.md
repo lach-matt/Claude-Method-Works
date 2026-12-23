@@ -15,6 +15,8 @@ below. **Nothing in the register has been changed.**
   by the heavy field gives way to the field and keeps its grip.
 - **It hangs on one number, how heavy a magnetic charge is.** A body's hole needs about 380 TeV each. The estimate for
   what they weigh is 384. That is too close to call (section 7).
+  *[Item 677 (`WEIGHT-677.md`): it is settled. With our plane's thickness a magnetic charge weighs about 454 TeV, and a
+  body's hole keeps its charge.]*
 - **The cost moved.** The rows that say how the README arrives, and how its hole ends, now have to say where the
   charges come from and where they go.
 - **I missed something at 671.** A large README's hole shrinks as it ends. At 1.1 ℓ it is small enough to slide off
@@ -52,7 +54,7 @@ For a 70 kg body that is at least 1.5 × 10⁸ steps of charge.
 
 ## 2. The rows that hold again, if the README carries its charge
 
-This is for READMEs from about 10¹⁸ bits up. A body's has 10²⁹.
+This is for READMEs from about 10¹⁸ bits up. A body's has 10²⁹. *[Item 677: from about 4 × 10¹⁵ bits up.]*
 
 | Row | What it should say |
 |---|---|
@@ -140,6 +142,8 @@ for a holder that can follow the README's size. This one can.
 **The example README is undecided.** Its hole needs one step of charge. On a thin plane that holds it through the
 write if the charge weighs over about 400 TeV. But this hole is half as wide as our plane is thick, so it sits inside
 our plane, and that could turn the answer round.
+*[Item 677: solved with our plane's thickness, it just misses. One charge holds a README of about 4 × 10¹⁵ bits or
+more.]*
 
 ## 8. What I had wrong
 
