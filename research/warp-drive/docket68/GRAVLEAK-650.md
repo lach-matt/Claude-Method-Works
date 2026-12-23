@@ -12,7 +12,8 @@ Instrument: `lemmas/ell_gravleak.py` (J0-J9, selftest 9/9, mutants 2/2). No regi
 - **The constant is the leak, q ≈ 7.4.** It stays between 7.35 and 7.65 for every ℓ from 0.667 nm to 30 μm.
 - **What it means:** about 94 % of the gravity we feel belongs to our own plane, and 6 % to the bulk.
 - **It rests on the 8D shape you adopted at 638.** Without its walls, the same idea gives no solution.
-- **It would change the theorem's dictionary,** so it needs your decision before it goes further.
+- **It would change the theorem's dictionary,** so it needs your decision before it goes further. *[Item 651: M adopts
+  it, once its explanations are complete.]*
 
 ## 1. Gravity's own leak (READ; deduced)
 
@@ -83,5 +84,7 @@ The difference is only how many cells are counted together. The bending's own si
 - The walls' own quantum energy is taken as zero or as part of the walls' push, as at 638. This is the largest
   assumption here.
 - The method's constant is unsure by 0.022 (633), which hardly moves q.
-- The leak is pinned, not derived. Quantum loops on our plane should set it, and that has not been computed.
+- The leak is pinned, not derived. Quantum loops on our plane should set it, and that has not been computed. *[Item 651
+  (`LEAKSOURCE-651.md`): computed, and withdrawn. Loops of matter fall far short. The leak is our Planck length in the
+  bulk's lengths, and its value is where gravity's own vacuum energy is zero, 7.40.]*
 - The factor for the force is the published one for a simple field, with gravity's usual 4/3 (deduced).

@@ -153,7 +153,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 650 (gravity as the field that leaks).** You ruled that the leak is each cell's own number,
+**Where it stands, at item 651 (what the leak is, and what sets it).** You adopted the leak, to be carried into every
+row once its explanations are complete (M-ADOPT-LEAK), and asked for it to be calculated from the primordial gravity work
+(M-LEAK-CALCULATE). No status moves yet.
+- **The leak is your variable Planck length** (`LEAKSOURCE-651.md`, `lemmas/ell_leaksource.py`). 1 + 2q = l₅³/(l_P² ℓ),
+  exactly. Cells of one bulk share the speed of light and the balanced push. Each has its own Planck length and gravity.
+- **Matter does not make it.** The known particles fall short by 10²² at the bulk's pixel, and by 35 at our own.
+- **Its value comes from gravity alone.** Gravity's own vacuum energy is zero at one leak, 7.40 at ℓ = 8.24 μm. The dark
+  energy is our excess over it, 0.0011, and 642's population explains why that is small.
+- **Next: the walls' own quantum energy** (M-WALLS-NEXT), with matter's on our plane. Then the rows. ℓ is still open.
+
+**Where it stood at item 650 (gravity as the field that leaks).** You ruled that the leak is each cell's own number,
 and read what leaks as gravity itself, massive as a whole in the bulk and sparse up close (M-LEAK-PER-CELL,
 M-LEAK-IS-GRAVITY, M-DENSE-WHOLE-SPARSE-CLOSE). No status moves.
 - **It works with gravity alone** (`GRAVLEAK-650.md`, `lemmas/ell_gravleak.py`), in the 8D shape adopted at 638. Our
@@ -170,7 +180,8 @@ field is separate from gravity, lives in the bulk beside it, and leaks into ours
   no scale has to be named, and ℓ falls inside the window. Gravity alone gave none.
 - **The leak is needed, and it is pinned.** Wide open or shut, there is no solution. Partly open, the leak is b = 2.48
   and the field's mass M² = −2.69/ℓ², each to within 0.7 % over the whole window.
-- **What sets the leak is open.** ℓ and σ now rest on that one number, and nothing in the theorem gives it.
+- **What sets the leak is open.** ℓ and σ now rest on that one number, and nothing in the theorem gives it. *[Item 651:
+  gravity's own vacuum energy sets it, near 7.40.]*
 
 **Where it stood at item 648 (ℓ and σ solved as variables).** You asked for ℓ and σ to be solved for as the unknowns
 of equations, with explicit values, and put to the cypher program that way (M-SOLVE). No status moves.
@@ -1682,6 +1693,22 @@ M-LEAK-IS-GRAVITY and M-DENSE-WHOLE-SPARSE-CLOSE, named readings. No row rests o
 - **The top (READ; computed).** β = (2/3)ℓ²/(1 + 2q), so ℓ up to 45 μm under Tan et al.
 - **The density (computed).** At 8.24 μm the bulk's bending is 1.7e20 kg per pixel and 4e-40 of a Planck energy per
   smallest cell.
+
+**Item 651: what the leak is, and what sets it** (M: "Yes, adopt the leak and recheck every row, but we need to complete
+its explanations first …"). `LEAKSOURCE-651.md`; `lemmas/ell_leaksource.py` L0-L9, selftest 9/9, mutants 3/3. Carried as
+M's: M-ADOPT-LEAK, an approval that waits for the explanations; M-LEAK-CALCULATE and M-WALLS-NEXT, directions. No row
+rests on it yet.
+- **The identity (computed, exact).** 1 + 2q = l₅³/(l_P² ℓ). T5's c is one value for every leak, and so is the balanced
+  push 3c⁴/(4πG₅ℓ) for every cell. With q = 0, l_P would be 3.98 times longer.
+- **Matter's loops (READ; computed).** 1/G = N/(12πa²): N = 1.4e22 needed at a = l₅, 35.3 at l_P (9.8 on Srednicki's
+  lattice), against the Standard Model's 1. This withdraws 650's "Quantum loops on our plane should set it".
+- **No pure number from G, ħ and l_P (READ; computed).** Their dimensions' determinant is −3.
+- **The balance leak (computed).** c₄ = 0 at q = 7.403 (7.35 to 7.46) at 8.24 μm, 7.34 to 7.62 over the window, 6.7036
+  for ℓ without end. Ours is above it by 5.7e-20 at 0.667 nm, 1.1e-3 at 8.24 μm, 0.65 at 40 μm.
+- **The strip (deduced; computed).** 90 % of observers: 0.0007 to 0.13 above it at 8.24 μm, so gravity within 1.6 % of
+  ours. The offset is linear in the leak there to 2 %, the even spread 642 assumed.
+- **For the recheck.** If position 2 is a cell of the same bulk and ℓ, that 1.6 % must be set against the
+  record's candidates for its G.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

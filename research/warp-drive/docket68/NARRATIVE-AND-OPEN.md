@@ -139,7 +139,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   *[Item 649 (`LEAK-649.md`): M's primordial field is that second field. It leaks into our universe by a definite amount,
   and that leak would set the bulk's length and our plane's push. What sets the leak is open.]* *[Item 650
   (`GRAVLEAK-650.md`): what leaks is gravity itself. Most of the gravity we feel, about 94 %, would be our own plane's,
-  and the rest the bulk's. It waits on M, because it changes a relation the theorem uses.]*
+  and the rest the bulk's. It waits on M, because it changes a relation the theorem uses.]* *[Item 651
+  (`LEAKSOURCE-651.md`): M adopts it, once it is explained. The leak is M's variable Planck length. Its value is where
+  gravity's own vacuum energy cancels, and the dark energy is how far our universe sits above that.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

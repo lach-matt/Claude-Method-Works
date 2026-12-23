@@ -124,6 +124,10 @@ a definite leak, and what sets the leak is the open question.]*
 our plane's own gravity term, q near 7.4, gives a real ℓ. It would change G₅ = Gℓ, so it waits on M. What fixes q, the
 quantum loops on our plane, is not computed.]*
 
+*[Item 651 (`LEAKSOURCE-651.md`): M adopts the leak, with its explanations to be completed first. Loops on our plane do
+not fix q. q is our Planck length in the bulk's lengths, and gravity's own vacuum energy is zero at one q, 7.40; the dark
+energy is our small excess over it. The walls' own quantum energy is next. ℓ is still open.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.
