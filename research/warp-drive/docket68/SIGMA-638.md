@@ -44,6 +44,9 @@ walls have to be matched far more finely than we do.
 
 ## 4. The walls' own quantum energy (sized, not computed)
 
+*[Item 652 (`WALLS-652.md`): settled. It is a push on each wall, edge and crossing, exactly, and has no number of its
+own; the shape's a and ℓ already contain it.]*
+
 It is of order ħc/a⁴, which is 10⁶⁵ to 10⁷⁹ in c4 across the window. I have not computed its sign or its coefficient. It
 would have to vanish, or count as classical, for section 2 to be the answer. The closed thin sides of item 632 had the
 same problem.

@@ -13,7 +13,9 @@ changes.
 - **Its value can now be calculated from gravity alone: 7.40.** That is the one leak at which gravity's own vacuum
   energy is zero. No measured dark energy goes in.
 - **The dark energy is how far above it we sit,** 0.001 at ℓ = 8.24 μm.
-- **It rests on the walls' own quantum energy,** which is next.
+- **It rests on the walls' own quantum energy,** which is next. *[Item 652 (`WALLS-652.md`): that energy is push,
+  exactly, and so is matter's. What 7.40 rests on is one law, M's of 630, holding in every universe. The range is wider
+  than the table in section 4 says: 7.1 to 7.7 at 8.24 μm.]*
 
 ## 1. What the leak is (computed, exact)
 
@@ -82,7 +84,8 @@ its number.
 
 ## 7. What is still open
 
-- **The walls' own quantum energy.** Sections 4 and 5 move if it is not zero. That is the next item.
+- **The walls' own quantum energy.** Sections 4 and 5 move if it is not zero. That is the next item. *[Item 652: done.
+  Sections 4 and 5 stand if the law of 630 holds in every universe, and not without it. Section 1 stands either way.]*
 - **Matter's own vacuum energy on our plane.** It is the same kind of question, and I had not listed it at 650. I am
   treating it as part of the push. It should be settled together with the walls.
 - **ℓ.** The two numbers that define our universe (201) are now ℓ, which belongs to the bulk, and the leak, which is

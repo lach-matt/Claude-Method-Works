@@ -153,7 +153,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 651 (what the leak is, and what sets it).** You adopted the leak, to be carried into every
+**Where it stands, at item 652 (the walls' quantum energy, and matter's).** You asked for both to be worked out, the
+walls' with no assumptions (M-WALLS-MATTER). No status moves.
+- **The walls' energy is a push, exactly** (`WALLS-652.md`, `lemmas/ell_walls.py`). Each of the shape's 16 parts looks
+  the same at every point of itself, so any quantum energy along it is a constant tension. ℓ and a already contain it.
+- **Matter's vacuum energy is the same kind of thing,** a constant push on our plane, about 10⁵⁵ times the dark energy.
+- **So the leak's 7.40 rests on one law, yours of 630:** in every universe everything uniform on a wall, an edge or a
+  crossing balances the pull, and the dark energy is what is left of gravity's own energy. It is not proved. Without it
+  the offset does not fix the leak, and the identity 1 + 2q = l₅³/(l_P² ℓ) still stands.
+- **The leak's range is wider:** 7.1 to 7.7 at ℓ = 8.24 μm. ℓ is still open.
+
+**Where it stood at item 651 (what the leak is, and what sets it).** You adopted the leak, to be carried into every
 row once its explanations are complete (M-ADOPT-LEAK), and asked for it to be calculated from the primordial gravity work
 (M-LEAK-CALCULATE). No status moves yet.
 - **The leak is your variable Planck length** (`LEAKSOURCE-651.md`, `lemmas/ell_leaksource.py`). 1 + 2q = l₅³/(l_P² ℓ),
@@ -1709,6 +1719,22 @@ rests on it yet.
   ours. The offset is linear in the leak there to 2 %, the even spread 642 assumed.
 - **For the recheck.** If position 2 is a cell of the same bulk and ℓ, that 1.6 % must be set against the
   record's candidates for its G.
+
+**Item 652: the walls' quantum energy, and matter's** (M: "Yes, work out the walls' quantum energy and matter's too").
+`WALLS-652.md`; `lemmas/ell_walls.py` W0-W9, selftest 8/8, mutants 2/2. Carried as M's: M-WALLS-MATTER, a direction. No
+row rests on it.
+- **Sixteen uniform parts (computed, exact).** For every wall, edge and crossing the measure of a slab about it is its
+  own volume element times a function of the distance alone. So a quantum field's energy on it is a constant tension, to
+  every order. Eight parts lie off our plane and enter ℓ; eight lie on it and enter our push.
+- **No number of its own (computed; READ).** One field: c₄ = 4e63 to 6e78 on our plane, of either sign or none by the way
+  it is cut.
+- **Matter (READ; computed).** −2.1e9 to +3.2e8 GeV⁴ by the scale (1105.6296's inputs return its −2e9), against 2.5e-47.
+- **The leak's part (computed, exact).** Per polarization s + 15/8, −s²/2 − 3s/2 − 15/16 and s³/3 + 3s²/2 + 15s/8 +
+  45/128 in (ℓ/a)³, (ℓ/a)² and ℓ/a, s = 1/q. The first moves c₄ by 2e54 between q = 7.4 and 7.5.
+- **The law (deduced; not proved).** M-OBS-LAW, in the form above, carries 7.40, 651's strip and its 1.6 %. Kaloper and
+  Padilla's mechanism (1606.04958, READ) cancels every vacuum energy but would take the remainder too.
+- **The range (computed).** Each of the logarithm's five pieces with its own number: 7.08 to 7.74 (1/3 to 3), 6.75 to
+  8.13 (0.1 to 10) at 8.24 μm; 7.15 to 7.94 at 0.667 nm.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

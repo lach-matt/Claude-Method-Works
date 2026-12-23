@@ -141,7 +141,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   (`GRAVLEAK-650.md`): what leaks is gravity itself. Most of the gravity we feel, about 94 %, would be our own plane's,
   and the rest the bulk's. It waits on M, because it changes a relation the theorem uses.]* *[Item 651
   (`LEAKSOURCE-651.md`): M adopts it, once it is explained. The leak is M's variable Planck length. Its value is where
-  gravity's own vacuum energy cancels, and the dark energy is how far our universe sits above that.]*
+  gravity's own vacuum energy cancels, and the dark energy is how far our universe sits above that.]* *[Item 652
+  (`WALLS-652.md`): the quantum energy of the walls, and of matter, is part of the push. The leak's value rests on one
+  law, M's of 630: in every universe the push balances the pull, and dark energy is what gravity itself leaves over.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.
