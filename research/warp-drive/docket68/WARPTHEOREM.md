@@ -153,7 +153,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 632 (the 8D witness tried; a sign corrected).** You approved trying the 8D witness of
+**Where it stands, at item 633 (a fermion allowed in the bulk).** You allowed a fermion in the bulk (633). No status
+moves.
+- **It can turn the sign and stop the running** (`FERMION-633.md`, `lemmas/ell_fermion.py`). At four masses one
+  fermion cancels the graviton's running exactly. The offset is then positive and the same for every fine witness, so
+  "no classical offset" needs no named scale.
+- **It does not give ℓ.** One fermion puts ℓ at 21.5 to 29.2 μm, above the window's top. A pair can be tuned into the
+  window, within 0.7 % in mass, and nothing in the record picks the masses.
+- **A limit on the method.** Graviton, gravitino and graviphoton should cancel. The running does; the constant leaves
+  −0.022, two thirds of the window's width. So a landing inside the window is not yet a prediction.
+
+**Where it stood at item 632 (the 8D witness tried; a sign corrected).** You approved trying the 8D witness of
 610-612 (632). No status moves.
 - **It does not give the dark energy its sign** (`WITNESS-632.md`, `lemmas/ell_witness8.py`). A witness that resolves
   the bulk is computed exactly, at every resolution: the offset is always negative. In the 5+3 count, at the bulk's own
@@ -1363,6 +1373,20 @@ reading"). `PIXEL-631.md`; `lemmas/ell_pixel.py` X0-X7, selftest 12/12, mutants 
   Momentum cuts give the power-law terms the other sign, so on their own those terms predict nothing.
 - **What is left (deduced).** 631's escape (iii) fails; (ii) is closed for a bulk witness; (i) has no sign of its own.
   Open: (iv), and a bulk field that counts with the other sign, a fermion.
+
+**Item 633: a fermion in the bulk** (M: "Yes, allow a fermion in the bulk and compute its offset"). `FERMION-633.md`;
+`lemmas/ell_fermion.py` F0-F7, selftest 8/8, mutants 3/3. Carried as M's: M-BULK-FERMION. No status moves.
+- **The fermion (computed, no expansion).** A Dirac fermion of mass m/ℓ, one chirality zero on the plane. Its c4 runs
+  as −m(m−1)(m²−m−3)/2 per unit of ln(μℓ), exactly.
+- **The check (computed; READ).** Massless, it gives 0.043488 against the published 167/3840 = 0.043490. The paper's
+  "Majorana" spinor has 8 real components, one Dirac fermion here, so items 613 and 614 stand.
+- **The running stops (computed, exact)** beside the graviton at m(m−1) = 9/8 or 15/8, four masses. There c4 is
+  +0.557, +1.046, +1.845 and +1.906, and ℓ is 21.5, 25.1, 29.0 and 29.2 μm: the right sign, too large.
+- **A pair (computed)** reaches the window with the lighter mass in [1.015, 1.023) and the heavier near 1.64.
+- **Supergravity (computed).** With the gravitino and the graviphoton the running is zero exactly and the constant is
+  −343/15360 = −0.0223, a local term. The scheme's constant is uncertain by that much.
+- **What is left (deduced).** σ now turns on which fermions the bulk holds and on a scheme that respects
+  supersymmetry's zero. The record fixes neither.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

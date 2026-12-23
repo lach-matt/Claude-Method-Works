@@ -71,6 +71,10 @@ the plane (610-612).]*
 negative offset at every resolution. 629's measure term is confirmed by a second route. Left open: beyond one loop,
 or a bulk field that counts with the other sign, a fermion.]*
 
+*[Item 633: a bulk fermion computed for every mass (`FERMION-633.md`). It can make the offset positive and independent
+of the witness's scale, but one fermion gives ℓ of 21.5 to 29.2 μm, above the window. A tuned pair reaches the window;
+nothing in the record picks its masses. The constant part of c4 is uncertain by about 0.02 in this scheme.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

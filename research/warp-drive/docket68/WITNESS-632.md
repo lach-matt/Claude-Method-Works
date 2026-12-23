@@ -89,7 +89,9 @@ The old figures are kept where they were recorded, with a note beside each.
 - **Open:**
   - escape (iv), beyond one loop or beyond the graviton as five minimal scalars;
   - a bulk field that counts with the other sign, which means a fermion. Cancelling the running is not enough: five
-    graviton polarizations with three odd minimal scalars have no logarithm, and c4 = −4.75.
+    graviton polarizations with three odd minimal scalars have no logarithm, and c4 = −4.75. *[Item 633
+    (`FERMION-633.md`): computed. A fermion turns the sign and can stop the running, but one puts ℓ at 21 μm or
+    more.]*
 - **Named, not proved:**
   - one loop, and the five-scalar equivalence (item 629);
   - the thin directions as a flat cubic torus at the plane;

@@ -118,6 +118,8 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   explained by the graviton alone at one loop.]* *[Item 632, with a correction (`WITNESS-632.md`): done exactly, that
   bulk resolution gives a negative offset (c4 = −0.407), so the 15.25 μm falls. The 8D witness of 610-612 does not
   give the dark energy its sign either, in 5+3 or in 4+4. To the 4+4 witness our dark energy is all classical.]*
+  *[Item 633 (`FERMION-633.md`): a fermion in the bulk can give the dark energy its positive sign, whatever the
+  witness's scale. One such fermion makes ℓ too large, 21 μm or more, so ℓ is still not derived.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

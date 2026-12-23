@@ -42,6 +42,8 @@ with a fixed coefficient. So if the bulk fields' measure term is the whole detun
 - a Majorana fermion on one side: lam 0.1288, l = 11.35 um, above the window's top (inside before 624);
 - a Majorana fermion on both sides (twice the one-sided row, by the paper's doubling rule): lam 0.1532, l = 13.50 um,
   above the top (inside, just below the old top, before 624);
+- *[Item 633: the paper's "Majorana" spinor has 8 real components, one Dirac fermion of four complex ones. The row is
+  reproduced by an exact sum over modes, `lemmas/ell_fermion.py` F2.]*
 - a Dirichlet (odd) scalar: lam 0.1687, l = 14.86 um, above the window's top;
 - a Robin (even) scalar: lam^4 = -7.33e-4, negative, an anti-de Sitter shift.
 
