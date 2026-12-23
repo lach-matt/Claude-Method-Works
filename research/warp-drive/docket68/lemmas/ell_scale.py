@@ -43,6 +43,8 @@ the heat-kernel coefficients a_0 to a_2 for mixed conditions, his Riemann sign o
        top.
      - The window needs L/l in (0.9451, 0.9568]: a resolution 4.3 to 5.5 % finer than the pixel.
      - Read the pixel as a diffusion length instead, 2 sqrt(t) = L: strongly anti-de Sitter (c4 = -7.58).
+     [Item 632, a correction: these are values of the expansion stopped at a_2.  Exactly, L = l gives c4 = -0.407
+     (ell_witness8.py V6): the sign was wrong, and the 15.25 um and the band (0.9451, 0.9568] fall.]
   S6 (deduced) What the law says and what it would need.  Only the total offset is observable (S1).  Which part is
      classical depends on the observer's scale, as M reads it.  For the plane's dark energy to come out positive and
      inside the window, the witness's scale must sit within 3 % of a definite multiple of the pixel: 1.14 to 1.18 l

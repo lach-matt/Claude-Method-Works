@@ -115,7 +115,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   (`PIXEL-631.md`): the 4D witness's scale is 2.9 to 6.0 times 1/ℓ, and the offset anti-de Sitter. Under item 630's
   split no witness on the plane gives a positive offset at any resolution. The 15.25 μm above is a bulk resolution
   of cells 2.5 to 3.4 pixels across that counts the bulk's terms. So for the story, the dark energy is not yet
-  explained by the graviton alone at one loop.]*
+  explained by the graviton alone at one loop.]* *[Item 632, with a correction (`WITNESS-632.md`): done exactly, that
+  bulk resolution gives a negative offset (c4 = −0.407), so the 15.25 μm falls. The 8D witness of 610-612 does not
+  give the dark energy its sign either, in 5+3 or in 4+4. To the 4+4 witness our dark energy is all classical.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

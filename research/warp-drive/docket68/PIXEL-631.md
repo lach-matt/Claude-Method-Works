@@ -81,6 +81,10 @@ answer depends on two things the pixel does not fix:
 | 5D proper time at L = ℓ, the plane's heat-kernel terms only (a½, a3/2, and a1's and a2's boundary parts), to a2 | +1.70 | 28.4 μm |
 | the same with the bulk's terms too (a0, and a1's and a2's bulk parts): item 630's S5 | +0.142 | 15.25 μm |
 
+*[Item 632, a correction (`WITNESS-632.md` section 6): the two proper-time rows are wrong in sign. Done exactly they
+are −0.407 (all terms) and −0.406 (the plane's), anti-de Sitter, with no ℓ. The two momentum-cut rows stand. So the
+paragraph below holds for those two only, and the sign of the power-law terms depends on how the cut is made.]*
+
 All four are de Sitter, and all are above the window's top of 10.607 μm. The window needs 0 < c4 ≤ 0.0332. The
 spread, from 0.14 to 47 in c4, comes from bookkeeping, and the pixel does not choose between the entries.
 
@@ -98,6 +102,8 @@ things qualify it.
   is −0.177 per polarization. For five polarizations that is 27 times the window's width in c4.
 
 So 15.25 μm is one bookkeeping, the last row of section 5, and not a prediction of the pixel.
+
+*[Item 632: the third point was decisive. The exact value has the other sign, −0.407.]*
 
 ## 7. What this says
 
@@ -119,6 +125,9 @@ So 15.25 μm is one bookkeeping, the last row of section 5, and not a prediction
   - (iii) a witness that is not on the plane: 610-612's 8D witness, or T5's bulk resolution units. A bulk-local
     resolution is not a weight on the plane's modes, so section 3 does not reach it;
   - (iv) beyond one loop, or beyond the graviton as five minimal scalars.
+
+  *[Item 632 (`WITNESS-632.md`): (iii) computed, and it fails in both counts; (ii) closed for a bulk witness; (i) has
+  no sign of its own. (iv) is open, with one more: a bulk field that counts with the other sign, a fermion.]*
 - **Named, not proved.**
   - One loop.
   - The five-scalar equivalence (item 629).

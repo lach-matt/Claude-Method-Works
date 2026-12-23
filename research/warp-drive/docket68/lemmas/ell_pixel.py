@@ -46,6 +46,8 @@ Sources: as ell_graviton.py (item 629) and ell_scale.py (item 630); nothing new 
          l = 15.25 um.
      All de Sitter and all above the window's top: the spread, 0.14 to 47 in c4, is bookkeeping the pixel does not
      fix.  The window needs 0 < c4 <= 0.0332.
+     [Item 632, a correction: the two proper-time rows are the expansion stopped at a_2.  Exactly they are -0.406 and
+     -0.407, anti-de Sitter (ell_witness8.py V6).  The two momentum-cut rows stand.]
   X5 (computed) Item 630's S5, qualified (recorded, not repaired).  Its proper-time cutoff at L = l is a resolution
      of the 5D bulk, not of the plane: its log scale e^(-gamma/2)/l equals a sharp cutoff on the plane at Lambda =
      1.2354/l, a Nyquist cell of 2.54 l or a Debye cell of 3.41 l.  It counts the bulk's terms.  And it stops at a_2

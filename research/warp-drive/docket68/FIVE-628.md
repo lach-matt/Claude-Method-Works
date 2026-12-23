@@ -67,6 +67,10 @@ power-law terms are classical, no witness on the plane reaches the band at any r
 the offset down. Route A at one loop therefore needs one of four named escapes, the nearest a witness that is not on
 the plane (610-612).]*
 
+*[Item 632: the 8D witness tried (`WITNESS-632.md`). It fails in both counts, 5+3 and 4+4: every bulk witness gives a
+negative offset at every resolution. 629's measure term is confirmed by a second route. Left open: beyond one loop,
+or a bulk field that counts with the other sign, a fermion.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

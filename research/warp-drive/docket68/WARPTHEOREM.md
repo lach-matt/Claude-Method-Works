@@ -153,7 +153,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 631 (the witness's scale, derived from the pixel).** You approved deriving the witness's
+**Where it stands, at item 632 (the 8D witness tried; a sign corrected).** You approved trying the 8D witness of
+610-612 (632). No status moves.
+- **It does not give the dark energy its sign** (`WITNESS-632.md`, `lemmas/ell_witness8.py`). A witness that resolves
+  the bulk is computed exactly, at every resolution: the offset is always negative. In the 5+3 count, at the bulk's own
+  cell l₅, c4 is −41 to −48. In the 4+4 count our universe is one pixel, and our dark energy is all classical.
+- **Item 629's measure term is confirmed** in the physical frame, by a route that never uses the conformal map.
+- **A correction.** Items 630 and 631 reported two proper-time figures as positive (15.25 and 28.4 μm). Done exactly
+  they are negative (c4 = −0.407 and −0.406). The figures fall; 630's exact law and 631's sign result stand.
+- **Left open for σ:** beyond one loop, or a bulk field that counts with the other sign, a fermion.
+
+**Where it stood at item 631 (the witness's scale, derived from the pixel).** You approved deriving the witness's
 scale from 607's pixel (631). No status moves.
 - **Derived** (`PIXEL-631.md`, `lemmas/ell_pixel.py`). The 4D witness sums over the plane's 4-momenta it resolves.
   Made exact in five ways (606's wavelength, Nyquist, one mode per pixel as a sphere or as the sampling cell, the
@@ -165,7 +175,8 @@ scale from 607's pixel (631). No status moves.
   resolves nothing.
 - **Counted instead,** the power-law terms give de Sitter, with ℓ from 15 to 65 μm according to the bookkeeping, all
   above the window. Item 630's 15.25 μm is one such bookkeeping: a bulk resolution of cells 2.5 to 3.4 pixels across,
-  counting the bulk's terms, and cut off where the dropped terms are 27 times the window's width.
+  counting the bulk's terms, and cut off where the dropped terms are 27 times the window's width. *[Item 632: wrong
+  in sign; exactly it is −0.407. Only the momentum-cut rows, 50 and 65 μm, are de Sitter.]*
 - **What stands** is the exact law: only the total offset is observable. What fails at one loop is the preferred split
   at the 4D witness's scale as the dark energy's source. Four escapes are named, none computed.
 
@@ -1300,6 +1311,7 @@ need to fully explore this"). No status moves.
   - *Note, item 631:* the reading "at the pixel itself" is a proper-time cutoff on the 5D bulk, equal on the plane to
     cells 2.5 to 3.4 pixels across; it counts the bulk's heat-kernel terms and stops at a2 where the dropped terms
     are 27 times the window's width (`PIXEL-631.md` section 6). The figures above are kept as recorded.
+  - *Correction, item 632:* done exactly, L = ℓ gives c4 = −0.407. The 15.25 μm and the band (0.9451, 0.9568] fall.
 - **The theorem selftest** for 629's register passed 13/13; bondi5 4/4.
 
 **Item 631: the witness's scale, derived from the pixel** (M: "Yes, derive the witness's scale from the pixel
@@ -1332,6 +1344,25 @@ reading"). `PIXEL-631.md`; `lemmas/ell_pixel.py` X0-X7, selftest 12/12, mutants 
   power-law terms, with a principle for which, and then the pixel gives 15 to 65 μm; (ii) a measure term of the
   other sign in the witness's scheme; (iii) a witness not on the plane (610-612's 8D witness, T5's bulk units);
   (iv) beyond one loop or the five-scalar equivalence. M-OBS-LAW stays a named reading.
+- *Correction, item 632:* the two proper-time figures above (+1.70 and +0.142) are wrong in sign; exactly −0.406 and
+  −0.407. The momentum-cut figures and the sign result stand.
+
+**Item 632: the 8D witness of 610-612** (M: "Yes, try the 8D witness of 610–612"). `WITNESS-632.md`;
+`lemmas/ell_witness8.py` V0-V7, selftest 8/8, mutants 4/4. No status moves.
+- **The bulk witness's sum (computed, no expansion).** On our side of AdS₅ the graviton's modes are Bessel functions
+  of imaginary order, and their count per unit area is a sum over the zeros of one function, N(λ) = Σ p_n⁴/(32π²).
+- **Item 629 confirmed (computed).** As the resolution goes to zero the constant is −0.027707 per polarization,
+  against 629's −0.027700 with the measure term −53/5120 in it. No conformal map is used.
+- **The sign (computed).** With the power-law terms classical, the offset is negative at every resolution and for
+  every damping of short times: c4 = −0.82 at ℓ/2, −0.38 at ℓ, −0.017 at 10ℓ. Counted, they leave it negative.
+- **Five plus three (computed).** At l₅, c4 is −41 to −48. Three thin directions of side a, as a flat cubic torus,
+  freeze the scale at μ = 2.0687/a. Their own Casimir energy on the plane is −0.05644 ħc/a⁴ per even polarization, c4
+  about −10⁷⁸ at 6 l₅ for the graviton's five.
+- **Four plus four (computed).** Our universe is one pixel, so none of our momenta is resolved: |c4| < 10⁻⁹⁰.
+- **The correction (computed).** At L = ℓ the exact total is −0.407 and the plane's part −0.406, not +0.142 and +1.70.
+  Momentum cuts give the power-law terms the other sign, so on their own those terms predict nothing.
+- **What is left (deduced).** 631's escape (iii) fails; (ii) is closed for a bulk witness; (i) has no sign of its own.
+  Open: (iv), and a bulk field that counts with the other sign, a fermion.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

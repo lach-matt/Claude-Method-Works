@@ -86,6 +86,10 @@ it equals cells 2.5 to 3.4 pixels across, not one. It counts the bulk's heat-ker
 G₅, and it stops at a₂ where the dropped terms are 27 times the window's width. The figures in this section are kept
 as recorded; derived from the pixel on the plane, the offset is anti-de Sitter.]*
 
+*[Item 632, a correction (`WITNESS-632.md` section 6): done exactly, this cutoff at L = ℓ gives c4 = −0.407, not
++0.1419. The sign was wrong: the expansion was stopped at a₂ where it does not hold. The 15.25 μm, the band
+(0.9451, 0.9568] and section 5's lines that use them fall; the exact law and the κ band stand.]*
+
 ## 5. What this says, and what a law would need
 
 - **Exact.** Only the total offset is observable, and its split is relative to the witness's scale. That is the part
