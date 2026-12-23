@@ -154,6 +154,8 @@ h1, h2, h3, h4 { margin: 0; }
 .ghost { border: 1px solid transparent; background: transparent; padding: 6px 8px; border-radius: var(--radius); font-size: 12.5px; min-height: 32px; color: var(--muted); }
 .ghost:hover { color: var(--ink); background: var(--surface-2); }
 .ghost:disabled { opacity: 0.45; cursor: default; }
+/* a header control that is a link (Papers, whose address is the papers' plain list), set as the buttons beside it */
+a.ghost { display: inline-flex; align-items: center; text-decoration: none; }
 #btn-theme { font-size: 14px; }
 .pick select { border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); color: var(--ink); padding: 6px 8px; font-size: 12.5px; min-height: 32px; max-width: 220px; }
 .pick select[hidden] { display: none; }
@@ -532,10 +534,15 @@ dialog.dlg-wide { width: min(1080px, calc(100vw - 24px)); }
 .paper h2 { font-size: 19px; margin: 26px 0 8px; font-weight: 600; border: 0; padding: 0; }
 .paper h3 { font-size: 16px; margin: 18px 0 6px; font-weight: 600; border: 0; padding: 0; font-family: var(--font-display); }
 .paper h4 { font-size: 15px; margin: 14px 0 4px; font-weight: 600; }
+/* a title's subtitle, set in the title's <hgroup> (the generator's _subtitle), where the heading it was is set */
+.paper hgroup > p.subtitle { font-size: 16px; margin: 18px 0 6px; font-weight: 600; }
 .paper p { max-width: none; margin: 0 0 12px; }
 .paper blockquote { margin: 12px 0; padding: 6px 16px; border-left: 3px solid var(--accent); color: var(--ink); background: var(--surface-2, transparent); }
 .paper blockquote p { margin: 6px 0; }
 .paper img { max-width: 100%; height: auto; display: block; margin: 14px auto; border: 1px solid var(--line); border-radius: 4px; cursor: zoom-in; }
+/* a figure and its caption (the generator sets each as one): the caption where the paragraph under the image stood */
+.paper figure { margin: 0 0 12px; }
+.paper figcaption { margin: 0; }
 .paper a.fig-link { display: block; }
 .fig-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .fig-scroll img { max-width: none; width: auto; max-height: 70vh; }

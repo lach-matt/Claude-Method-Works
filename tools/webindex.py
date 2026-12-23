@@ -1298,6 +1298,9 @@ _MD_INLINE = [
     (re.compile(r"\[([^\]]+)\]\(((?:https?://|mailto:|#|\.{0,2}/)[^)\s]+)\)"), lambda m, ctx: '<a href="%s" target="_blank" rel="noopener noreferrer">%s</a>' % (m.group(2), m.group(1))),
     (re.compile(r"`([^`]+)`"), lambda m, ctx: "<code>%s</code>" % m.group(1)),
     (re.compile(r"\*\*\*(.+?)\*\*\*"), lambda m, ctx: "<b><i>%s</i></b>" % m.group(1)),
+    # ***Label.** text*: a bold label opening an italic run, as the Löwdin paper sets its captions, nested as
+    # GitHub nests it. The two rules below read it as <b><i>Label.</b> text</i>, which no parser nests as written
+    (re.compile(r"\*\*\*(.+?)\*\*(?!\*)(.+?)(?<![\s*])\*(?![\w*])"), lambda m, ctx: "<i><b>%s</b>%s</i>" % (m.group(1), m.group(2))),
     (re.compile(r"\*\*(.+?)\*\*"), lambda m, ctx: "<b>%s</b>" % m.group(1)),
     (re.compile(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])"), lambda m, ctx: "<i>%s</i>" % m.group(1)),
 ]
@@ -1359,6 +1362,123 @@ def _table_cells(row):
 
 # the longest cell a column may hold, as text, and still be set on one line (md_to_html)
 PROSE_CELL = 40
+
+# A paper's figure, as the papers write one: an image in a paragraph of its own with its caption the paragraph
+# under it, the one that opens "Figure N" or "Fig. N" (plain, bold, italic or both), or the caption after the
+# image in the image's own paragraph. Set as <figure> with the caption its <figcaption>, which is what it is,
+# and an image the paper gives no alt text, or only a label ("Figure 1a"), takes the first sentence of its
+# caption as alt, whole and without its label, which the caption under it prints, and of a figure in panels the
+# first sentence of each panel the caption names besides ("(a)", "Left:", "Upper:", "Below,", "The inset"), so
+# that no panel goes undescribed: the image and the text that says what it shows, as Bing's guidelines ask
+# ("alt text", "captions", "semantic HTML elements"). A caption's label is followed by a full
+# stop or a colon ("Figure 4." or "Fig. 4:"), as all 57 captions of the papers' are, so a paragraph of the text
+# that opens "Figure 4 shows" under an image stays the text's (Graphify's review of PR #145, the same day;
+# until then the alt was the caption cut at 160 characters, and 46 of 57 stopped mid-sentence; and its second
+# review, of that repair, found the first sentence of a caption in panels describing the first panel alone, which
+# 16 of the 18 figures naming two or more panels did). An image alone in its paragraph whose alt is a panel's label
+# ("Figure 1b") takes the paragraph under it as its caption when that opens with the panel's mark ("(b)"), as
+# the Löwdin paper prints its Figure 1b. A caption the paper writes as alt text takes its alt by the same rule,
+# without the label the caption now prints. Until 2026-12-22 none of the 61 images on the papers' pages sat in a <figure> and 51 had an empty
+# alt. A list of figures, an item each (a label, the image, its caption), fills each image's alt from its item.
+# A paper that writes its caption as the image's alt text, as pandoc reads one (![**Figure 1.** caption](f.png)
+# alone in its paragraph: the closure-beyond paper's four), has that text set as the caption too: its PDF prints
+# it, and the site had shown it to no reader. An alt that is a bare label ("Figure 1b") is not a caption
+_FIG_LABEL = r"(?:<[bi]>)*\s*Fig(?:ure|\.)\s*\d"
+# a caption's label: the number, then a full stop or a colon, inside or outside its bold or italic
+_FIG_CAPTION = r"(?:<[bi]>)*\s*Fig(?:ure|\.)\s*\d+[a-z]?(?:\s*</[bi]>)*\s*[.:]"
+_FIG_IMGS = re.compile(r"\A<p>((?:<img [^>]*>\s*)+)</p>\Z")
+_FIG_CAP = re.compile(r"\A<p>(%s.*)</p>\Z" % _FIG_CAPTION, re.S)
+_FIG_ONE = re.compile(r"\A<p>((?:<img [^>]*>\s*)+)(%s.*)</p>\Z" % _FIG_CAPTION, re.S)
+_FIG_ALT = re.compile(r'\A<p>(<img [^>]*\balt="(Fig(?:ure|\.)\s*\d+[a-z]?\.?)( [^"]*[^"\s][^"]*)"[^>]*>)</p>\Z')
+# an image alone whose alt is a panel's label, and the paragraph under it, which opens with that panel's mark
+_FIG_SUB = re.compile(r'\A<p>(<img [^>]*\balt="Fig(?:ure|\.)\s*\d+([a-h])"[^>]*>)</p>\Z')
+_FIG_SUBCAP = r"\A<p>((?:<[bi]>)*\s*\(%s\)\s.*)</p>\Z"
+# the figures so set over every page, the selftest's count: measured at the build of 2026-12-22
+PAGE_FIGURES = 58
+
+
+# an alt's text: the caption's label taken off ("Figure 1.", "Fig. 3 —"), then its first sentence, whole: the
+# text up to the first full stop, question or exclamation mark followed by a space and a capital, a bracket or
+# a quotation mark, so a decimal, "Fig. 3" or a lower-case word after an abbreviation does not end it. A caption
+# that names panels, each at the start of a sentence, gives the first sentence of its lead, if it has one, and
+# the first sentence of each panel, its mark kept; a lone panel's mark is a label and is taken off with the other
+_ALT_LABEL = re.compile(r"\A\s*Fig(?:ure|\.)\s*\d+[a-z]?\s*(?:[.:]|[\u2014\u2013-])?\s*")
+_SENTENCE_END = re.compile(r"[.!?](?=\s+[A-Z(\"'\u2018\u201c])")
+_PANEL = re.compile(r"\([a-h]\)\s|(?:(?:Centre|Center|Middle) (?:left|right)|Left|Right|Top|Bottom|Upper|Lower|Centre|Center"
+                    r"|Middle|Inset)(?: panel)?:\s|(?:Below|Above),\s|The inset\b")
+_BARE_ALT = re.compile(r'\balt="(?:Fig(?:ure|\.)\s*\d+[a-z]?\.?)?"')
+
+
+def _first_sentence(t):
+    end = _SENTENCE_END.search(t)
+    return t[:end.end()] if end else t
+
+
+def _alt_text(caption):
+    body = _ALT_LABEL.sub("", caption, count=1).strip() or caption.strip()
+    starts = [0] + [m.end() + len(body[m.end():]) - len(body[m.end():].lstrip()) for m in _SENTENCE_END.finditer(body)]
+    panels = [k for k in starts if _PANEL.match(body, k)]
+    if not panels:
+        return _first_sentence(body)
+    cuts = ([0] if panels[0] else []) + panels
+    parts = [_first_sentence(body[a:b].strip()) for a, b in zip(cuts, cuts[1:] + [len(body)])]
+    if len(parts) == 1:
+        parts = [re.sub(r"\A\([a-h]\)\s+", "", parts[0])]
+    return " ".join(parts)
+
+
+def _alt_from(fragment, caption):
+    """The fragment with an alt that is empty, or a bare label, filled from the caption; any other alt is the paper's."""
+    alt = _attr(_alt_text(_text_of(caption)))
+    return _BARE_ALT.sub(lambda m: 'alt="%s"' % alt, fragment)
+
+
+def _figures(blocks):
+    """md_to_html's blocks with each figure set as one, as the note above says."""
+    out, i = [], 0
+    while i < len(blocks):
+        b = blocks[i]
+        one, imgs = _FIG_ONE.match(b), _FIG_IMGS.match(b)
+        cap = _FIG_CAP.match(blocks[i + 1]) if imgs and i + 1 < len(blocks) else None
+        if one or cap:
+            im, c = (one.group(1), one.group(2)) if one else (imgs.group(1), cap.group(1))
+            out.append("<figure>%s<figcaption>%s</figcaption></figure>" % (_alt_from(im.strip(), c), c.strip()))
+            i += 1 if one else 2
+            continue
+        alone = _FIG_ALT.match(b)
+        if alone:
+            im, label, rest = alone.groups()
+            alt = _attr(_alt_text(_text_of(label + rest)))
+            out.append("<figure>%s<figcaption><b>%s</b>%s</figcaption></figure>"
+                       % (re.sub(r'\balt="[^"]*"', lambda m: 'alt="%s"' % alt, im, count=1), label, rest))
+            i += 1
+            continue
+        sub = _FIG_SUB.match(b)
+        cap = re.match(_FIG_SUBCAP % sub.group(2), blocks[i + 1], re.S) if sub and i + 1 < len(blocks) else None
+        if cap:
+            out.append("<figure>%s<figcaption>%s</figcaption></figure>" % (_alt_from(sub.group(1), cap.group(1)), cap.group(1).strip()))
+            i += 2
+            continue
+        if b.startswith(("<ul>", "<ol>")):
+            b = re.sub(r"<li>(.*?)</li>", lambda m: "<li>%s</li>" % (
+                _alt_from(m.group(1), re.sub(r"<img [^>]*>", "", m.group(1)))
+                if re.match(_FIG_LABEL, m.group(1)) and m.group(1).count("<img ") == 1 else m.group(1)), b, flags=re.S)
+        out.append(b)
+        i += 1
+    return out
+
+
+# A title's subtitle, as two papers write one: the heading straight under the title and two or more levels
+# below it ("# Title", then "### Subtitle"). As a heading it skips a level of the page's outline, an <h1> and
+# then an <h3>, which Bing's guidelines ask a page not to do ("logical <H1> – <H6> heading hierarchy"), and it
+# heads no section. So the two are set as the title's <hgroup>, the subtitle a paragraph in it keeping its
+# id: the paper's headings still name it, and its contents still link to it
+_SUBTITLE = re.compile(r"\A(\s*<h1\b[^>]*>.*?</h1>)\s*<h([3-6])( id=\"[^\"]*\")?>(.*?)</h\2>", re.S)
+
+
+def _subtitle(html):
+    return _SUBTITLE.sub(lambda m: '<hgroup>%s\n<p class="subtitle"%s>%s</p></hgroup>' % (m.group(1).strip(), m.group(3) or "", m.group(4)),
+                         html, count=1)
 
 
 def md_to_html(text, ctx):
@@ -1466,7 +1586,7 @@ def md_to_html(text, ctx):
         para.append(ln)
         i += 1
     flush()
-    return "\n".join(out), headings
+    return _subtitle("\n".join(_figures(out))), headings
 
 
 def _ledger_figure(name, archive_hint):
@@ -1961,7 +2081,9 @@ def edition_record(rel, spec, path, raw, out_dir=OUT, write=True, log=print, wr=
         raise RuntimeError("pandoc is not on the path, and the edition's renderer needs it to build %s" % spec["short"])
     front_md, pieces = edition_split(text)
     bodies = edition_render([front_md] + [c["md"] for c in pieces], renderer)
-    front = bodies[0]
+    # the title block as the renderer sets it, its subtitle in the title's <hgroup> (_subtitle); its headings
+    # are read from the render itself, so that they name the subtitle as the other papers' headings do
+    front = _subtitle(bodies[0])
     pdir = "%s/%s" % (PAGES_DIR, slug)
     contents, texts, files = [], {}, {}
     part = None
@@ -2018,7 +2140,7 @@ def edition_record(rel, spec, path, raw, out_dir=OUT, write=True, log=print, wr=
     # the guard over the source and over every string the render ships, each with this paper's own terms
     left = sorted(set(unexcused_hits(text, own)).union(*(unexcused_hits(h, own) for h in [front] + list(texts.values()))),
                   key=PRIVATE_PATTERNS.index)
-    h1 = next((h for h in _headings_of(front) if h["level"] == 1), None)
+    h1 = next((h for h in _headings_of(bodies[0]) if h["level"] == 1), None)
     n = collections.Counter(e["kind"] for e in contents)
     return {
         "slug": slug, "short": spec["short"],
@@ -2031,7 +2153,7 @@ def edition_record(rel, spec, path, raw, out_dir=OUT, write=True, log=print, wr=
         "md5_recorded": None,
         "tree": {"path": public_path(rel), "commit": research_commit(rel, wr)},
         "words": len(text.split()),
-        "headings": _headings_of(front),
+        "headings": _headings_of(bodies[0]),
         "figures": [],
         "arxiv": sorted({m.group(1) for m in ARXIV_NEW.finditer(text)} | {m.group(1) for m in ARXIV_OLD.finditer(text)}),
         "doi": sorted({m.group(1).rstrip(".") for m in DOI_RX.finditer(text)}),
@@ -2505,9 +2627,37 @@ def sitemap_urls(papers):
     return out
 
 
+# The sitemap's own head. Bing Webmaster Tools' site scan of 2026-12-22 read sitemap.xml as a page and counted
+# four errors on it: no title, no description, no language, no <h1>. The author's decision the same day,
+# reversing the ruling that left the sitemap as it was: answer them in the sitemap itself. The protocol has room
+# for it -- its schema (sitemap.xsd, 2008-03-26) opens <urlset> with <xsd:any namespace="##other"
+# processContents="strict">, any number of elements of another namespace before the first <url>, which a
+# sitemap reader passes over -- so the head is an XHTML 1.0 <html> standing there: lang and xml:lang, a <title>,
+# a description and the content-language Bing's own help names, and a <body> holding one <h1>. Read as XML it
+# validates against sitemap.xsd with XHTML 1.0 Strict's schema; read as a page, an HTML parser that meets an
+# <html> tag inside <body> copies its attributes to the document's own <html>, so the page has lang="en", and
+# the title, the description and the <h1> are where a checker looks for them. An XSL stylesheet, the usual way
+# to make a sitemap read as a page, would not serve: Chrome 158 (17 November 2026) and Edge 159 (10 December
+# 2026), the browser Bing renders with, no longer apply one.
+XHTML_NS = "http://www.w3.org/1999/xhtml"
+SITEMAP_TITLE = "Sitemap · " + SITE_TITLE
+SITEMAP_H1 = "Sitemap of " + SITE_TITLE
+SITEMAP_DESCRIPTION = ("Every address of The Master Index for a search engine: the explorer, the list of papers, "
+                       "the page and PDF of each paper, and the page of each chapter.")
+
+
+def sitemap_head():
+    """The sitemap's head: an XHTML <html> in the protocol's extension slot, before the first <url>."""
+    return ('<html xmlns="%s" lang="en" xml:lang="en"><head><title>%s</title><meta name="description" content="%s"/>'
+            '<meta http-equiv="content-language" content="en"/></head><body><h1>%s</h1></body></html>\n'
+            % (XHTML_NS, _xml_escape(SITEMAP_TITLE), _xml_escape(SITEMAP_DESCRIPTION), _xml_escape(SITEMAP_H1)))
+
+
 def sitemap_xml(papers):
-    """The sitemap (the sitemaps.org 0.9 protocol): every address of sitemap_urls(), with <lastmod> where it is known."""
+    """The sitemap (the sitemaps.org 0.9 protocol): its head (above), then every address of sitemap_urls(), with
+    <lastmod> where it is known."""
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + sitemap_head()
             + "".join("<url><loc>%s</loc>%s</url>\n" % (_xml_escape(u), "<lastmod>%s</lastmod>" % d if d else "")
                       for u, d in sitemap_urls(papers)) + "</urlset>\n").encode("utf-8")
 
@@ -2518,7 +2668,8 @@ SITEMAP_MAX_URLS, SITEMAP_MAX_BYTES = 50000, 50 * 1024 * 1024
 
 def sitemap_faults(blob):
     """What is wrong with a sitemap by the sitemaps.org 0.9 protocol, [] when nothing is: UTF-8 and well-formed,
-    a <urlset> in the protocol's namespace holding only <url> elements, each with one <loc> that is an absolute
+    a <urlset> in the protocol's namespace holding <url> elements and, before the first of them only, elements of
+    another namespace (the schema's xsd:any ##other); at least one <url>, each with one <loc> that is an absolute
     address under the site's own, written entity-escaped, shorter than 2,048 characters and listed once, and a
     <lastmod> only as a W3C date (YYYY-MM-DD); at most 50,000 addresses and 50 MB."""
     import xml.etree.ElementTree as ET
@@ -2534,13 +2685,19 @@ def sitemap_faults(blob):
         faults.append("no XML declaration naming UTF-8")
     if root.tag != SITEMAP_NS + "urlset":
         faults.append("the root is %s, not a urlset in the 0.9 namespace" % root.tag)
-    if len(root) > SITEMAP_MAX_URLS:
-        faults.append("%d addresses, over the protocol's 50,000" % len(root))
-    seen = set()
+    n_urls = sum(1 for u in root if u.tag == SITEMAP_NS + "url")
+    if not n_urls:
+        faults.append("no <url>, where the protocol asks for one at least")
+    if n_urls > SITEMAP_MAX_URLS:
+        faults.append("%d addresses, over the protocol's 50,000" % n_urls)
+    seen, after = set(), False
     for u in root:
         if u.tag != SITEMAP_NS + "url":
-            faults.append("an element %s where only <url> may stand" % u.tag)
+            # ##other: an element of a namespace that is neither the protocol's nor none, and only before the first <url>
+            if after or not u.tag.startswith("{") or u.tag.startswith(SITEMAP_NS):
+                faults.append("an element %s where only <url> may stand%s" % (u.tag, " (after the first <url>)" if after else ""))
             continue
+        after = True
         locs = [c.text or "" for c in u if c.tag == SITEMAP_NS + "loc"]
         if len(locs) != 1:
             faults.append("a <url> with %d <loc> elements" % len(locs))
@@ -2570,12 +2727,90 @@ def sitemap_coverage(blob, papers):
     that it lacks, those it names that sitemap_urls() does not, and those whose lastmod is not the record's."""
     import xml.etree.ElementTree as ET
     got = {}
-    for u in ET.fromstring(blob):
+    for u in ET.fromstring(blob).findall(SITEMAP_NS + "url"):
         loc = next((c.text for c in u if c.tag == SITEMAP_NS + "loc"), None)
         got[loc] = next((c.text for c in u if c.tag == SITEMAP_NS + "lastmod"), None)
     want = dict(sitemap_urls(papers))
     return (sorted(set(want) - set(got)), sorted(set(got) - set(want)),
             sorted(u for u in set(want) & set(got) if want[u] != got[u]))
+
+
+def sitemap_as_page(blob):
+    """What a checker that reads the sitemap's bytes as a web page finds, as Bing's site scan did on 2026-12-22:
+    (the lang of the first <html> tag, the text of the first <title>, the first description, the number of <h1>)."""
+    from html.parser import HTMLParser
+
+    class Reader(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self.lang = self.title = self.description = None
+            self.h1, self._title = 0, None
+
+        def handle_starttag(self, tag, attrs):
+            a = dict(attrs)
+            if tag == "html" and self.lang is None:
+                self.lang = a.get("lang")
+            elif tag == "title" and self.title is None:
+                self._title = []
+            elif tag == "meta" and (a.get("name") or "").lower() == "description" and self.description is None:
+                self.description = a.get("content")
+            elif tag == "h1":
+                self.h1 += 1
+
+        def handle_endtag(self, tag):
+            if tag == "title" and self._title is not None:
+                self.title, self._title = "".join(self._title).strip(), None
+
+        def handle_data(self, data):
+            if self._title is not None:
+                self._title.append(data)
+
+    r = Reader()
+    r.feed(blob.decode("utf-8"))
+    r.close()
+    return r.lang, r.title, r.description, r.h1
+
+
+def sitemap_head_faults(blob):
+    """What is wrong with the sitemap's head, [] when nothing is. As XML: one XHTML <html> among <urlset>'s
+    children, before the first <url>, with lang and xml:lang "en", a <head> holding a <title> and a description
+    and a <body> holding one <h1>, the one XHTML <h1> in the sitemap. As a page (sitemap_as_page): lang "en",
+    a title, a description of DESCRIPTION_MIN to DESCRIPTION_CHARS characters and exactly one <h1>."""
+    import xml.etree.ElementTree as ET
+    faults, X = [], "{%s}" % XHTML_NS
+    try:
+        root = ET.fromstring(blob)
+    except ET.ParseError as ex:
+        return ["not well-formed XML: %s" % ex]
+    kids = [c.tag for c in root]
+    heads = [i for i, t in enumerate(kids) if t == X + "html"]
+    first_url = kids.index(SITEMAP_NS + "url") if SITEMAP_NS + "url" in kids else len(kids)
+    if len(heads) != 1:
+        faults.append("%d XHTML <html> elements in the urlset, not one" % len(heads))
+    elif heads[0] > first_url:
+        faults.append("the head stands after the first <url>")
+    else:
+        h = root[heads[0]]
+        if h.get("lang") != "en" or h.get("{http://www.w3.org/XML/1998/namespace}lang") != "en":
+            faults.append('the head\'s <html> does not carry lang and xml:lang "en"')
+        if not (h.findtext(X + "head/" + X + "title") or "").strip():
+            faults.append("the head has no <title>")
+        if not any(m.get("name") == "description" for m in h.iterfind(X + "head/" + X + "meta")):
+            faults.append("the head has no description")
+        if len(h.findall(X + "body/" + X + "h1")) != 1:
+            faults.append("the head's <body> holds %d <h1>, not one" % len(h.findall(X + "body/" + X + "h1")))
+    if len(list(root.iter(X + "h1"))) != 1:
+        faults.append("%d XHTML <h1> in the sitemap, not one" % len(list(root.iter(X + "h1"))))
+    lang, title, desc, h1 = sitemap_as_page(blob)
+    if lang != "en":
+        faults.append("read as a page: its <html> carries lang %r, not \"en\"" % lang)
+    if not title:
+        faults.append("read as a page: no <title>")
+    if not DESCRIPTION_MIN <= len(desc or "") <= DESCRIPTION_CHARS:
+        faults.append("read as a page: a description of %d characters, outside %d to %d" % (len(desc or ""), DESCRIPTION_MIN, DESCRIPTION_CHARS))
+    if h1 != 1:
+        faults.append("read as a page: %d <h1>, not one" % h1)
+    return faults
 
 
 def edition_page_faults(p, pages):
@@ -6187,6 +6422,25 @@ def selftest(warp_root=WARP_ROOT):
                                                       sm.replace(b"</loc></url>", b"</loc><lastmod>13/12/2026</lastmod></url>", 1),
                                                       many)]),
                   ([SITE_URL + c12], [True] * 6))
+        # The sitemap's own head (see sitemap_head): what Bing's site scan asked of sitemap.xml read as a page, held
+        # here both ways -- as the XML a sitemap reader parses and as the page a checker reads -- with its controls.
+        check("pages: the sitemap carries its own head before its first <url>, in the protocol's extension slot -- an XHTML <html lang=\"en\"> with a title, "
+              "a description and one <h1> -- and read as a page it has the language, the title, a description of %d to %d characters and the one <h1> Bing's site scan asked of it"
+              % (DESCRIPTION_MIN, DESCRIPTION_CHARS),
+              (sitemap_head_faults(sm), sitemap_as_page(sm), sm.index(b"<html ") < sm.index(b"<url>"), sm.count(sitemap_head().encode("utf-8"))),
+              ([], ("en", SITEMAP_TITLE, SITEMAP_DESCRIPTION, 1), True, 1))
+        hd, one = sitemap_head().encode("utf-8"), re.search(rb"<url>.*?</url>\n", sm).group(0)
+        bare = sm.replace(hd, b"", 1)
+        late = bare.replace(one, one + hd, 1)
+        check("pages: a sitemap whose head is missing, stands after a <url>, is doubled, or loses its language, its title or its description, or carries a second <h1> or a "
+              "description over %d characters, fails; one with no head still holds to the protocol, which does not ask for one, and one with the head after a <url>, an element "
+              "of no namespace or an element of the protocol's own before the first <url>, does not (negative controls)" % DESCRIPTION_CHARS,
+              ([bool(sitemap_head_faults(x)) for x in (bare, late, sm.replace(hd, hd + hd, 1), sm.replace(b' lang="en" xml:lang="en"', b"", 1),
+                                                       re.sub(rb"<title>.*?</title>", b"", sm, count=1), sm.replace(b'<meta name="description"', b'<meta name="summary"', 1),
+                                                       sm.replace(b"</h1>", b"</h1><h1>x</h1>", 1), sm.replace(b'content="Every', b'content="' + b"x" * 20 + b"Every", 1))],
+               sitemap_faults(bare),
+               [bool(sitemap_faults(x)) for x in (late, bare.replace(one, b'<note xmlns="">x</note>\n' + one, 1), bare.replace(one, b"<changefreq>daily</changefreq>\n" + one, 1))]),
+              ([True] * 8, [], [True] * 3))
         # What Bing Webmaster Tools counts as errors on a page (2026-12-22): no <h1>, more than one, and a
         # description outside 25 to 160 characters. Every plain page and the explorer's own page, held to all three.
         desc_of = lambda t: _unescape((re.search(r'<meta name="description" content="([^"]*)">', t) or [None, ""])[1])
@@ -6195,10 +6449,36 @@ def selftest(warp_root=WARP_ROOT):
               ([rel for rel, t in html_pages.items() if len(re.findall(r"<h1\b", t)) != 1],
                [rel for rel, t in html_pages.items() if not DESCRIPTION_MIN <= len(desc_of(t)) <= DESCRIPTION_CHARS], len(html_pages)),
               ([], [], len(chapter_pages) + len(held_papers) + 2))
+        # What Bing's guidelines ask of a page's structure besides (2026-12-22): an outline of headings that skips no level
+        # going down, and alt text on every image, each figure set with its caption. Every page, the explorer's among them
+        def skipped(t):
+            lv = [int(x) for x in re.findall(r"<h([1-6])\b", t[t.find("<body"):])]
+            return [(a, b) for a, b in zip(lv, lv[1:]) if b > a + 1]
+        no_alt = lambda t: re.findall(r'<img\b(?![^>]*\balt="[^"]+")[^>]*>', t)
+        # and an alt that describes the whole figure: never a bare label, and every panel a caption names at the start
+        # of a sentence named in the alt too (Graphify's second review of PR #145: 16 of 18 such figures missed one)
+        mark = re.compile(r"(?:\A|[.!?]\s+)(\([a-h]\)|(?:Centre left|Centre right|Left|Right|Upper|Lower|Top|Bottom|Centre|Inset):|Below,|The inset)")
+        def short_alt(t):
+            out = re.findall(r'\balt="Fig(?:ure|\.)\s*\d+[a-z]?\.?"', t)
+            for f in re.finditer(r"<figure>(.*?)<figcaption>(.*?)</figcaption>", t, re.S):
+                a = _unescape((re.search(r'\balt="([^"]*)"', f.group(1)) or [None, ""])[1])
+                c = re.sub(r"\AFig(?:ure|\.)\s*\d+[a-z]?\.\s*", "", re.sub(r"\s+", " ", _unescape(re.sub(r"<[^>]+>", "", f.group(2)))).strip())
+                ms = mark.findall(c)
+                out += [c[:40]] if len(ms) > 1 and any(x not in a for x in ms) else []
+            return out
+        check("pages: no page skips a heading level going down, every image carries alt text, no alt stops mid-sentence or is a bare label or leaves out a panel its caption names, "
+              "and every figure has its caption; an <h3> under the <h1>, an empty alt, an image with none, a label for an alt and an alt naming one panel of two fail (negative controls)",
+              ([rel for rel, t in html_pages.items() if skipped(t)], [rel for rel, t in html_pages.items() if no_alt(t)]
+               + [rel for rel, t in html_pages.items() if re.search(r'\balt="[^"]*\u2026"', t)]
+               + [(rel, x) for rel, t in html_pages.items() for x in short_alt(t)]
+               + ([] if len(short_alt('<img src="a.png" alt="Figure 1b"><figure><img src="b.png" alt="(a) A."><figcaption>Figure 2. (a) A. (b) B.</figcaption></figure>')) == 2 else ["controls"]),
+               sum(t.count("<figure>") for t in html_pages.values()), sum(t.count("<figcaption>") for t in html_pages.values()),
+               skipped("<body><h1>T</h1><h3>S</h3>"), len(no_alt('<img src="a.png" alt=""><img src="b.png">'))),
+              ([], [], PAGE_FIGURES, PAGE_FIGURES, [(1, 3)], 2))
         check("pages: on disk every plain file is the one data/papers.js makes, byte for byte",
               [rel for rel, b in pages.items() if not (_page_dest(rel, OUT) and os.path.isfile(_page_dest(rel, OUT)) and open(_page_dest(rel, OUT), "rb").read() == b)], [])
-        check("pages: the explorer's own page links the list in its markup, where a crawler that runs no script finds it, names its own address as canonical, and asks for the fonts the plain pages ask for",
-              ('href="%s"' % PAGES_LIST in home, '<link rel="canonical" href="%s">' % SITE_URL in home, SITE_FONTS in home), (True, True, True))
+        check("pages: the explorer's own page links the list in its header, where a crawler that runs no script finds it and not only in a closed dialog, names its own address as canonical, and asks for the fonts the plain pages ask for",
+              (bool(re.search(r'<header id="topbar">(?:(?!</header>).)*<a [^>]*href="%s"' % re.escape(PAGES_LIST), home, re.S)), '<link rel="canonical" href="%s">' % SITE_URL in home, SITE_FONTS in home), (True, True, True))
         check("pages: a paper that prints no date and is not in the table gets none whatever else its text dates, and a description is cut at a word and marked",
               (paper_page_meta({"html": "<h1>T</h1>\n<p><b>%s</b> — Independent</p>\n<hr>\n<p>Received 3 March 2021.</p>" % SITE_AUTHOR_NAME})["date"],
                paper_page_meta({"html": "<h1>T</h1>\n<p><b>%s</b></p>\n<p>%s · 3 March 2021</p>\n<hr>" % ("word " * 80, SITE_AUTHOR_NAME)})),
@@ -6241,6 +6521,42 @@ def selftest(warp_root=WARP_ROOT):
           [[8], [6, 2, 4, 3]])
     check("papers: an identifier inside a link's target is left to the link: one anchor, its URL whole",
           [_md_inline(t, {"img": lambda a, b: ""}).count("<a ") for t in ("[Deser](https://arxiv.org/abs/gr-qc/0411023v3)", "[Deser](https://arxiv.org/abs/gr-qc/0411023)", "see gr-qc/0411023v3", "doi:10.1007/JHEP02(2016)020.", "X ⊆ cl[L](X); cl[b](X) = X")], [1, 1, 1, 1, 0])
+    check("papers: a figure is set as <figure> with its caption, the caption a paragraph of its own or the image's, and an image with no "
+          "alt text, or only a label, takes its caption's first sentence, whole and without its label, and the first sentence of each panel the caption names; a mark inside a sentence names no panel; "
+          "an image with no caption, a caption the paper gives no label, or a paragraph that opens \"Figure 4 shows\" under the image or after it, is left; a caption written as alt text is shown "
+          "and its alt follows the rule, a bare label is not shown; a panel's label takes the paragraph under it that opens with its mark, and no other; a list of figures fills each item's alt; a subtitle two levels under the title is set in its <hgroup>, one level under it is not; ***Label.** text* nests",
+          (_figures(['<p><img src="a.png" alt=""></p>', '<p><b>Figure 1.</b> A cat &amp; a "dog".</p>', '<p>Text.</p>']),
+           _figures(['<p><img src="b.png" alt="B"> <i>Figure 2. A bird.</i></p>']),
+           _figures(['<p><img src="c.png" alt=""></p>', '<p>Text.</p>']),
+           _figures(['<p><img src="d.png" alt=""></p>', '<p><i>(b) The same.</i></p>']),
+           _figures(['<p><img src="f.png" alt="Figure 5. A cow &amp; a calf." loading="lazy"></p>', '<p><img src="g.png" alt="Figure 1b"></p>']),
+           _figures(['<ul><li>Fig. 3 <img src="e.png" alt=""> — a fish.</li><li>plain</li></ul>']),
+           _figures(['<p><img src="h.png" alt=""></p>', '<p>Figure 4 shows the cat.</p>']),
+           _figures(['<p><img src="i.png" alt=""> Figure 4 shows it.</p>']),
+           _figures(['<p><img src="j.png" alt=""></p>', '<p><b>Figure 6.</b> A dog at rest, 2.5 m from Fig. 2. Left: as drawn; right: as measured.</p>']),
+           _figures(['<p><img src="k.png" alt=""></p>', '<p><b>Figure 7.</b> (a) Cats by age. Most are young. (b) Dogs by age, all old. The bars are counts.</p>']),
+           _figures(['<p><img src="l.png" alt=""></p>', '<p><b>Figure 8.</b> The pair (a) and its mirror. Left: the pair. Right: the mirror (b) of it. The inset shows both.</p>']),
+           _figures(['<p><img src="m.png" alt="Figure 2a"></p>', '<p><b>Figure 2.</b> (a) A hen. She sits.</p>']),
+           _figures(['<p><img src="n.png" alt="Figure 9b"></p>', '<p><i>(b) A cat seen from above. It sleeps.</i></p>']),
+           _figures(['<p><img src="o.png" alt="Figure 9b"></p>', '<p><i>(c) Not its caption.</i></p>']),
+           _subtitle('<h1 id="t">T</h1>\n<h3 id="s">S</h3>\n<h2 id="x">X</h2>'), _subtitle('<h1 id="t">T</h1>\n<h2 id="s">S</h2>'),
+           _md_inline("***Figure 1.** (a) The chain.*", {"img": lambda a, b: ""})),
+          (['<figure><img src="a.png" alt="A cat &amp; a &quot;dog&quot;."><figcaption><b>Figure 1.</b> A cat &amp; a "dog".</figcaption></figure>', '<p>Text.</p>'],
+           ['<figure><img src="b.png" alt="B"><figcaption><i>Figure 2. A bird.</i></figcaption></figure>'],
+           ['<p><img src="c.png" alt=""></p>', '<p>Text.</p>'],
+           ['<p><img src="d.png" alt=""></p>', '<p><i>(b) The same.</i></p>'],
+           ['<figure><img src="f.png" alt="A cow &amp; a calf." loading="lazy"><figcaption><b>Figure 5.</b> A cow &amp; a calf.</figcaption></figure>', '<p><img src="g.png" alt="Figure 1b"></p>'],
+           ['<ul><li>Fig. 3 <img src="e.png" alt="a fish."> — a fish.</li><li>plain</li></ul>'],
+           ['<p><img src="h.png" alt=""></p>', '<p>Figure 4 shows the cat.</p>'],
+           ['<p><img src="i.png" alt=""> Figure 4 shows it.</p>'],
+           ['<figure><img src="j.png" alt="A dog at rest, 2.5 m from Fig. 2. Left: as drawn; right: as measured."><figcaption><b>Figure 6.</b> A dog at rest, 2.5 m from Fig. 2. Left: as drawn; right: as measured.</figcaption></figure>'],
+           ['<figure><img src="k.png" alt="(a) Cats by age. (b) Dogs by age, all old."><figcaption><b>Figure 7.</b> (a) Cats by age. Most are young. (b) Dogs by age, all old. The bars are counts.</figcaption></figure>'],
+           ['<figure><img src="l.png" alt="The pair (a) and its mirror. Left: the pair. Right: the mirror (b) of it. The inset shows both."><figcaption><b>Figure 8.</b> The pair (a) and its mirror. Left: the pair. Right: the mirror (b) of it. The inset shows both.</figcaption></figure>'],
+           ['<figure><img src="m.png" alt="A hen."><figcaption><b>Figure 2.</b> (a) A hen. She sits.</figcaption></figure>'],
+           ['<figure><img src="n.png" alt="A cat seen from above."><figcaption><i>(b) A cat seen from above. It sleeps.</i></figcaption></figure>'],
+           ['<p><img src="o.png" alt="Figure 9b"></p>', '<p><i>(c) Not its caption.</i></p>'],
+           '<hgroup><h1 id="t">T</h1>\n<p class="subtitle" id="s">S</p></hgroup>\n<h2 id="x">X</h2>', '<h1 id="t">T</h1>\n<h2 id="s">S</h2>',
+           "<i><b>Figure 1.</b> (a) The chain.</i>"))
     check("papers: a header that is not flat key: value lines is not taken as front matter, and the text renders whole",
           (_front_matter("---\ntitle: x\n- y\n---\nbody\n"), _front_matter("---\ntitle: \"a \\\"b\\\"\"\nauthor: 'c''d'\n---\nbody\n"), _front_matter("no header\n")),
           (({}, "---\ntitle: x\n- y\n---\nbody\n"), ({"title": 'a "b"', "author": "c'd"}, "body\n"), ({}, "no header\n")))
@@ -6781,7 +7097,7 @@ def verify_edition(q, out_dir=OUT):
     with open(src, "rb") as fh:
         front_md, pieces = edition_split(fh.read().decode("utf-8"))
     bodies = edition_render([front_md] + [c["md"] for c in pieces], renderer)
-    drift = [] if bodies[0] == q["html"] else ["the front matter"]
+    drift = [] if _subtitle(bodies[0]) == q["html"] else ["the front matter"]
     ids = [edition_id(c["kind"], c["label"]) for c in pieces]
     if ids != [e["id"] for e, _p, _n in edition_steps(q)]:
         drift.append("the contents")
@@ -6914,9 +7230,10 @@ def verify(out_dir=OUT):
         sm = _page_dest(SITEMAP, out_dir)
         if sm and os.path.isfile(sm):
             with open(sm, "rb") as fh:
-                for f in sitemap_faults(fh.read()):
-                    wrong += 1
-                    print("  SITEMAP %s" % f)
+                smb = fh.read()
+            for f in sitemap_faults(smb) + sitemap_head_faults(smb):
+                wrong += 1
+                print("  SITEMAP %s" % f)
         bad += wrong
         print("plain pages: %d files (a page for each of %d papers, %d chapter pages, the list, the sitemap, the robots file)  wrong: %d"
               % (len(pages), pb["pages"]["count"], pb["pages"].get("chapter_pages", 0), wrong))

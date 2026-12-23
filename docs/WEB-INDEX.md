@@ -1508,22 +1508,124 @@ URL inspection ("Analyze SEO/GEO issues") reported five errors, one instance eac
 sitemap's**: title, meta description, meta language and `<h1>` missing, on a URL served as
 `application/xml`, gzip-encoded to 902 bytes (`gzip -9` of `sitemap.xml` is 906), last modified at
 the 18 December deploy, and `sitemap.xml` is the only XML file the site serves. Those four are page
-checks run on a file that is not a page: a sitemap has no head, no language tag and no heading under
-the sitemaps.org protocol, and adding any would make it invalid. Nothing links the sitemap, it does
-not list itself, and Pages cannot send the `X-Robots-Tag` header that would keep it out of an index,
-so the four stand where Bing applies page checks to it, and the sitemap is left as the protocol has
-it. **The fifth was real**, a description longer than the 25 to 160 characters Bing accepts: the
+checks run on a file that is not a page. Nothing links the sitemap, it does not list itself, and
+Pages cannot send the `X-Robots-Tag` header that would keep it out of an index, so Bing applies page
+checks to it. They were first read as unanswerable, a sitemap having no head, language tag or
+heading under the sitemaps.org protocol and adding any making it invalid, and the sitemap was left
+as it was; that reading was wrong, and the four are answered in the sitemap itself (below,
+"The sitemap's own head"). **The fifth was real**, a description longer than the 25 to 160 characters Bing accepts: the
 explorer's own (184) and every paper's (cut at 300) were longer, and 77 of the 81 pages were over.
 Both are now within it: the explorer's hand-written description is 157 characters, and a paper's
 or a chapter's is cut to 160. The same audit run over every page for what the report counts as an
 error found **49 chapter pages with no `<h1>`**, an error Bing had not yet reached; each now has
 one (above). The selftest holds every page, the explorer's among them, to one `<h1>` and a
-description of 25 to 160 characters. Three things the report counts as warnings or notices are
+description of 25 to 160 characters. Two things the report counts as warnings or notices are
 measured and left, each because changing it changes what a page is: 70 titles over 70 characters
-(a page's title names the paper, and six of the eighteen paper titles are longer than that alone), 35 pages
-over 125 KB of HTML (a paper's or a chapter's text on one page; Appendix B's is 1.95 MB), and 51
-of the 61 figures with an empty `alt` (each captioned in the paragraph after it, which is the
-paper's own text; an `alt` would have to repeat the caption or be written for the site).
+(a page's title names the paper, and six of the eighteen paper titles are longer than that alone) and 35 pages
+over 125 KB of HTML (a paper's or a chapter's text on one page; Appendix B's is 1.95 MB). A third,
+51 of the 61 figures with an empty `alt`, was left that morning as well, and repaired the same day
+when the site was read against Bing's guidelines (below).
+
+**The sitemap's own head, 2026-12-22.** The author's decision the same day reversed the ruling that
+left the sitemap as it was: the four errors Bing's scan counted on it are answered in the sitemap
+itself. The protocol has room for them. Its schema (`sitemap.xsd`, last modified 2008-03-26) opens
+`<urlset>` with `<xsd:any namespace="##other" processContents="strict">`, any number of elements of
+another namespace before the first `<url>`, and a sitemap reader passes over what it does not
+know. The sitemap now opens with an XHTML 1.0 `<html lang="en" xml:lang="en">` there: its `<head>`
+holds a `<title>` ("Sitemap · The Master Index"), a description of 150 characters and the
+`content-language` meta that Bing's own help names, and its `<body>` one `<h1>`; the 96 addresses
+follow it unchanged (`sitemap_head`). **Read as XML** it validates against `sitemap.xsd` with the
+wildcard processed strictly against XHTML 1.0 Strict's schema (`xmllint --schema`; the sitemap
+schema read from sitemaps.org through a web connector, since the proxy refuses the host, and
+XHTML's and the XML namespace's taken from the `xmlschema` 4.3.2 wheel on PyPI), and the same
+validator rejects the head moved after a `<url>`, a head with no `<title>` and an `<h1>` put in
+`<head>`. **Read as a page**, as Bing's scan read it, an HTML parser that meets an `<html>` tag
+inside the body copies its attributes onto the document's own `<html>`, so in Chromium the page has
+`lang="en"`, `document.title` is the title, the description and the one `<h1>` are found, and the
+96 addresses are all still there. One limit is measured and stands: the title sits in the body, so
+a checker that looks for it only inside `<head>` would not find it, and nothing a sitemap can carry
+changes that. The usual way to make a sitemap read as a page, an XSL stylesheet, was set aside:
+Chrome 158 (17 November 2026) and Edge 159 (10 December 2026), the browser Bing renders with, no
+longer apply one. The selftest holds the head both ways (`sitemap_head_faults`, `sitemap_as_page`),
+with controls for the head missing, after a `<url>` or doubled, without its language, title or
+description, with a second `<h1>` or a description over 160 characters; `sitemap_faults` now
+follows the schema's order (an element of another namespace only before the first `<url>`; a
+sitemap with no head still passes, since the protocol asks for none); `--verify` runs both; and
+`sitecheck.mjs` reads the served sitemap as a page and as XML. Whether Bing's next scan counts the
+four answered is Bing's to say, after the author resubmits the sitemap by hand. One cost may come
+with it: Google's sitemap report has been seen to warn "Invalid XML tag" on an extension element it
+does not recognise (a 2014 report, for elements inside `<url>`) while still reading every address,
+so Search Console may count the head as a warning. If Bing's or Google's sitemap report names it,
+the head is one function to drop (`sitemap_head`) with its two checks.
+
+**What Bing's guidelines ask, 2026-12-22.** The Bing Webmaster Guidelines
+(`bing.com/webmasters/help/webmaster-guidelines-30fba23a`) were read against the site the same day,
+one guideline at a time, and the audit run over all 81 plain pages and the explorer's own.
+**Met as the site was built:** the sitemap lists only canonical addresses (every one of the 81 pages
+names itself as canonical, and the 15 PDFs have no other address), every address it lists is reached
+from the explorer by plain `<a href>` links, it dates what the build can date exactly, and Pages
+sends an `ETag` and a `Last-Modified` with every file; no page carries `noindex`, `nosnippet`,
+`noarchive`, `nocache` or `data-nosnippet`; no two pages share a title or a description; every
+page's structured data names an author, a headline and a date its visible text prints; and no
+address has moved, so there is no redirect to make, and one removed would answer 404. **Repaired,
+three faults and one beside them.** (1) *The explorer's only crawlable link to the papers sat in a
+closed dialog*: its header's Papers control was a button, and the one `<a href>` on the page, to
+the plain list, was inside the Papers dialog, which a crawler reads as hidden. The control is now
+that link: a click opens the dialog as before, a click with a modifier key opens the list, and a
+crawler follows it from the header. The selftest now requires the link inside the header.
+(2) *No figure was marked as one*: none of the 61 images on the papers' pages sat in a `<figure>`,
+and 51 had an empty `alt`. The renderer now sets each image with the caption the paper prints under
+it (the paragraph that opens "Figure N." or "Fig. N:", a label followed by a full stop or a colon,
+or the rest of the image's own paragraph) as a `<figure>` and its `<figcaption>`, and an image the
+paper gives no `alt`, or only a label ("Figure 1a"), takes the first sentence of its caption as
+`alt`, whole and without the label the caption under it prints, and of a figure in panels the first
+sentence of each panel its caption names at the start of a sentence besides ("(a)", "Left:",
+"Upper:", "Centre left:", "Below,", "The inset"), the panel's mark kept (`_figures`, `_alt_text`);
+a list of figures, an item each, fills each item's `alt` from its item. Three points of that rule
+came from Graphify's two reviews of the pull request the same day, and each was measured before it
+was repaired: the `alt` had first been the caption
+cut at 160 characters, as a description is, and 46 of the 57 stopped mid-sentence ("Left: as…"),
+where a caption's first sentence is never cut (median 110 characters, longest 293); and a caption
+had first been any paragraph opening "Figure N", so a paragraph of the text opening "Figure 4 shows"
+under an image would have been taken for its caption. None of the 57 was such a paragraph (each
+caption's label is followed by ". "), so the label rule moves nothing on the site today; and the
+first sentence of a caption in panels describes its first panel alone, which 16 of the 18 figures
+naming two or more panels then did (lattice's Figure 5 gave its panel (a) and not the joint rate of
+panel (b)); the other two are the closure-beyond paper's, whose `alt` was its whole caption. The
+selftest now holds all three, with a paragraph of that kind left as text, a mark inside a sentence
+naming no panel, and every page's figures held to an `alt` that names each panel its caption names.
+The closure-beyond paper writes its four captions as the images' `alt` text, as pandoc reads a
+caption (`![**Figure 1.** …](…)` alone in its paragraph): its PDF prints them, and the site had
+shown them to no reader, so they are now each figure's caption too, and each `alt` follows the rule
+above, without the label the caption now prints. The Löwdin paper gives each of its six images a
+bare label as `alt`, "Figure 1a" to "Figure 5", and each is now filled from its caption; its Figure 1
+is two images, the second's caption the paragraph under it opening "(b)", so an image whose `alt` is
+a panel's label now takes the paragraph under it as its caption when that opens with the panel's
+mark, and no other paragraph. On the build before this rule the selftest's page check flags 22
+figures (the 16 and the Löwdin six) and on this one none. Nothing else in the text
+changes: only the elements that carry it. 58 of the 61 images are now figures with their captions,
+the other three items of the three-body paper's list of figures, and every image on every page has
+`alt` text that describes it. (3) *Two pages skipped a
+heading level*: the index paper and the reader's edition both write "# Title" and then "### Subtitle",
+an `<h1>` followed by an `<h3>`. The pair is now the title's `<hgroup>`, the subtitle a paragraph in
+it keeping its id, so the contents still link to it (`_subtitle`); a subtitle one level under its
+title is left as the heading it is. The beside: the Löwdin paper's captions, written `***Figure 1.**
+text*`, rendered as `<b><i>Figure 1.</b> text</i>`, mis-nested; they now nest as GitHub nests them,
+`<i><b>Figure 1.</b> text</i>`. The selftest holds every page to an outline that skips no level, an
+`alt` on every image and a caption on every figure, with negative controls, and the site check
+holds a paper's figures and the index paper's subtitle in a browser. **Not done, and why.**
+*IndexNow* (guidelines 2, 4, 9 and 19), which tells Bing at once when an address is added, changed
+or removed: it needs a key file served from the site and a request to `api.indexnow.org` after each
+deploy, and this session's network refuses both `api.indexnow.org` and `www.bing.com`, so it could
+run only in the Pages workflow or from another machine. It is left for the author to decide; until
+then Bing reads the sitemap's `lastmod`, and Bing Webmaster Tools' URL Submission takes addresses by
+hand. *The explorer's own content is drawn by script* (guideline 8): the element table and the
+indexes are rendered in the browser, and a crawler that runs no script reads the page's controls and
+dialogs. The papers, the site's text, each have their plain page; a page per element would be a new
+part of the site, over a hundred generated pages, which the guidelines' "automatically generated
+content at scale" also weighs against, and it is not built. *Each PDF beside its page* (guideline 6,
+one content at one address): a paper's PDF is the copy the author released, the file a scholarly
+index reads through `citation_pdf_url`, and it stays in the sitemap beside its page.
 
 **Three render defects were found and repaired while these pages were built**, each of which the
 dialog had shown too: a paragraph a paper wraps in `<div class='abstract'>` printed its tags as

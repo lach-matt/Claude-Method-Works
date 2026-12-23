@@ -68,7 +68,7 @@ boot or element load and reports it on the console only, so console errors count
 the harness itself turns away from another host (the fonts). Each scenario has three minutes; one
 that stops responding is reported as failed and the run goes on.
 
-## What it checks — 44 scenarios, 276 checks
+## What it checks — 44 scenarios, 281 checks
 
 Each scenario runs in fresh browser contexts, closed when it ends, so one cannot leak into the next;
 a scenario that throws is reported as a failure and the run goes on.
@@ -151,7 +151,9 @@ a scenario that throws is reported as a failure and the run goes on.
   paper opens from the list at an address of its own, which it names as canonical; its head carries
   the title, the author, the date its byline prints, a description, and its PDF by an absolute
   address in the page's own directory, where it is served whole; its text is the explorer's text
-  word for word; its three figures are served from beside it at the sizes the paper records; its one
+  word for word; its three figures are served from beside it at the sizes the paper records, each set
+as a `<figure>` with its caption and `alt` text, and the index paper's subtitle sits in its title's
+`<hgroup>`, so that its outline skips no level ("What Bing's guidelines ask"); its one
   script element is the JSON-LD block; its links lead to the list, the PDF and itself in the
   explorer; and nothing scrolls sideways, a wide table scrolling in its own frame. The Löwdin
   paper prints no date: its page carries the day it first went onto the site, as its date and as
@@ -163,7 +165,9 @@ a scenario that throws is reported as a failure and the run goes on.
   the explorer links to its plain page and the dialog to the list, with the PDF link still found by
   its exact text; and following those links goes there and back. The sitemap now names every
   chapter's page too (96 addresses), the explorer and the list carry no `lastmod`, and every
-  `lastmod` is a W3C date; the list holds all eighteen. And, with scripting on so that a script
+  `lastmod` is a W3C date; the sitemap read as a page, as Bing's site scan read it, has `lang="en"`,
+  its title, a description of 25 to 160 characters and one `<h1>`, and read as XML it is
+  well-formed with the same title and every address; the list holds all eighteen. And, with scripting on so that a script
   error would count, the reader's edition as plain pages at desktop and phone width: its own page
   names itself as canonical and carries the title, the author, the year (`2026`), no online date
   and its PDF beside it, which is served; its JSON-LD is a ScholarlyArticle of `2026-12`; it runs no

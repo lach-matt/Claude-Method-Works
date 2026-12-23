@@ -4221,7 +4221,9 @@ const WALK_FIELD_LABEL = { hf: 'Hartree–Fock, non-local exchange (the paper\'s
     if (state.index.particles || state.index.particle_index) $('#btn-particles').addEventListener('click', () => { if (!$('#particles-body').innerHTML) renderParticles(); $('#dlg-particles').showModal(); });
     else $('#btn-particles').hidden = true;
     $('#btn-references').addEventListener('click', () => { if (!$('#references-body').innerHTML) renderReferences(); $('#dlg-references').showModal(); });
-    $('#btn-papers').addEventListener('click', () => { if (!$('#papers-body').innerHTML) renderPapers(); $('#dlg-papers').showModal(); if (state.paperSlug) { paperAddress(state.paperSlug); focusPapers(); } });
+    // Papers is a link to the papers' plain list, so that the address a crawler follows from this page stands in its
+    // header and not only in a closed dialog; a click opens the dialog, and a click with a modifier opens the list
+    $('#btn-papers').addEventListener('click', (ev) => { if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return; ev.preventDefault(); if (!$('#papers-body').innerHTML) renderPapers(); $('#dlg-papers').showModal(); if (state.paperSlug) { paperAddress(state.paperSlug); focusPapers(); } });
     // closing the dialog (✕, Escape, the backdrop) gives the explorer its address back, so the same
     // citation followed again reopens the paper. The close event is asynchronous: it acts only while
     // the dialog is still closed and the address is still the one this page wrote
