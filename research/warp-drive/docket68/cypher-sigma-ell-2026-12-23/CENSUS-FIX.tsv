@@ -1,0 +1,37 @@
+cell	observed	decision	binary	basis	votes_exact	votes_all
+0 0 nothing negative		UNDECIDED	None	None		
+0 0 nothing window		UNDECIDED	None	None		
+0 0 nothing above		UNDECIDED	None	None		
+0 0 a field negative	row	CONDITIONAL	True	EXTENSIVITY		
+0 0 a field window	row	CONDITIONAL	True	EXTENSIVITY		algebra,geometry,order
+0 0 a field above	row	CONDITIONAL	True	EXTENSIVITY		
+0 0 tuned masses negative		UNDECIDED	None	None		
+0 0 tuned masses window		UNDECIDED	None	None		
+0 0 tuned masses above		UNDECIDED	None	None		
+0 1 nothing negative		UNDECIDED	None	None		
+0 1 nothing window		UNDECIDED	None	None		
+0 1 nothing above		UNDECIDED	None	None		
+0 1 a field negative		UNDECIDED	None	None		
+0 1 a field window		UNDECIDED	None	None		
+0 1 a field above		UNDECIDED	None	None		
+0 1 tuned masses negative		UNDECIDED	None	None		
+0 1 tuned masses window		UNDECIDED	None	None		
+0 1 tuned masses above		UNDECIDED	None	None		
+1 0 nothing negative	row	CONDITIONAL	True	EXTENSIVITY		
+1 0 nothing window		UNDECIDED	None	None	algebra,geometry,order	algebra,geometry,order
+1 0 nothing above		UNDECIDED	None	None	algebra,geometry,order,statistics	algebra,geometry,order,statistics
+1 0 a field negative	row	CONDITIONAL	True	EXTENSIVITY	algebra,geometry,order,statistics	algebra,geometry,order,statistics
+1 0 a field window		UNDECIDED	None	None	algebra,geometry,order	algebra,geometry,order,statistics
+1 0 a field above	row	CONDITIONAL	True	EXTENSIVITY	algebra,geometry,order,statistics	algebra,geometry,order,statistics
+1 0 tuned masses negative		UNDECIDED	None	None		
+1 0 tuned masses window	row	UNDECIDED	None	None		
+1 0 tuned masses above		UNDECIDED	None	None		algebra,information,order
+1 1 nothing negative	row	CONDITIONAL	True	EXTENSIVITY		
+1 1 nothing window		UNDECIDED	None	None	algebra,geometry,order	algebra,geometry,order
+1 1 nothing above	row	CONDITIONAL	True	EXTENSIVITY		
+1 1 a field negative		UNDECIDED	None	None		
+1 1 a field window		UNDECIDED	None	None		
+1 1 a field above		UNDECIDED	None	None		
+1 1 tuned masses negative		UNDECIDED	None	None		
+1 1 tuned masses window		UNDECIDED	None	None		
+1 1 tuned masses above		UNDECIDED	None	None		

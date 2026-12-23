@@ -1,0 +1,55 @@
+cell	observed	decision	binary	basis	votes_exact	votes_all
+far light neither limit		UNDECIDED	None	None		
+far light neither value	row	CONDITIONAL	True	EXTENSIVITY		
+far light offset limit		UNDECIDED	None	None		
+far light offset value	row	CONDITIONAL	True	EXTENSIVITY		
+far light push limit		UNDECIDED	None	None		
+far light push value		UNDECIDED	None	None		
+far gravity neither limit		UNDECIDED	None	None		
+far gravity neither value	row	CONDITIONAL	True	EXTENSIVITY	algebra,geometry,order	algebra,geometry,order
+far gravity offset limit		UNDECIDED	None	None		
+far gravity offset value		UNDECIDED	None	None	algebra,geometry,order	algebra,geometry,order
+far gravity push limit		UNDECIDED	None	None		
+far gravity push value		UNDECIDED	None	None		
+far waves neither limit		UNDECIDED	None	None		
+far waves neither value	row	CONDITIONAL	True	EXTENSIVITY		
+far waves offset limit		UNDECIDED	None	None		
+far waves offset value		UNDECIDED	None	None	algebra,geometry,order	algebra,geometry,order
+far waves push limit		UNDECIDED	None	None		
+far waves push value		UNDECIDED	None	None		
+near light neither limit		UNDECIDED	None	None		
+near light neither value		UNDECIDED	None	None		
+near light offset limit		UNDECIDED	None	None		
+near light offset value		UNDECIDED	None	None		geometry
+near light push limit		UNDECIDED	None	None	algebra,geometry,order	algebra,geometry,order
+near light push value		UNDECIDED	None	None		algebra,geometry,order
+near gravity neither limit		UNDECIDED	None	None		
+near gravity neither value		UNDECIDED	None	None		
+near gravity offset limit		UNDECIDED	None	None		
+near gravity offset value		UNDECIDED	None	None		geometry
+near gravity push limit	row	CONDITIONAL	True	EXTENSIVITY		algebra,order
+near gravity push value	row	UNDECIDED	None	None		algebra,geometry,order
+near waves neither limit		UNDECIDED	None	None		
+near waves neither value		UNDECIDED	None	None		
+near waves offset limit		UNDECIDED	None	None		
+near waves offset value		UNDECIDED	None	None		geometry
+near waves push limit		UNDECIDED	None	None	algebra,geometry,order	algebra,geometry,order
+near waves push value		UNDECIDED	None	None		algebra,geometry,order
+inside light neither limit		UNDECIDED	None	None		
+inside light neither value		UNDECIDED	None	None		
+inside light offset limit		UNDECIDED	None	None		
+inside light offset value		UNDECIDED	None	None		
+inside light push limit	row	CONDITIONAL	True	EXTENSIVITY		
+inside light push value		UNDECIDED	None	None		algebra,geometry,order,statistics
+inside gravity neither limit		UNDECIDED	None	None		
+inside gravity neither value		UNDECIDED	None	None		
+inside gravity offset limit		UNDECIDED	None	None		
+inside gravity offset value		UNDECIDED	None	None		
+inside gravity push limit		UNDECIDED	None	None	algebra,geometry,information,order	algebra,geometry,information,order
+inside gravity push value		UNDECIDED	None	None		algebra,geometry,information,order
+inside waves neither limit		UNDECIDED	None	None		
+inside waves neither value		UNDECIDED	None	None		
+inside waves offset limit		UNDECIDED	None	None		
+inside waves offset value		UNDECIDED	None	None		
+inside waves push limit	row	CONDITIONAL	True	EXTENSIVITY		
+inside waves push value	row	UNDECIDED	None	None		algebra,order

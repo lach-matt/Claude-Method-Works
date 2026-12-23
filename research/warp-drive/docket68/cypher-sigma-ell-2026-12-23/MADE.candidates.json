@@ -1,0 +1,26 @@
+{
+ "ELL": {
+  "cell": [
+   0,
+   0,
+   14
+  ],
+  "meaning": "ell itself"
+ },
+ "PUSH": {
+  "cell": [
+   7,
+   0,
+   7
+  ],
+  "meaning": "sigma as a length, (hbar c/sigma)^(1/4)"
+ },
+ "BLEND": {
+  "cell": [
+   8,
+   6,
+   0
+  ],
+  "meaning": "l_P^(4/7) L_H^(3/7), the simplest blend of the two that lands in ell's window"
+ }
+}

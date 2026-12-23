@@ -153,7 +153,16 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 646 (two ways to learn σ, with the data of 2025 and 2026).** You asked to chase both routes
+**Where it stands, at item 647 (σ and ℓ, put to the cypher program).** You asked to put σ and ℓ to the collaboration's
+cypher program (M-ASK-SIGMA). No status moves.
+- **It gives neither** (`cypher-sigma-ell-2026-12-23/SIGMA-ELL.md`). Three questions, and nothing demanded beyond the
+  rows. It confirms two patterns: everything measured leaves ℓ out, and every reading that touches σ is only a limit.
+- **From theory, gravity alone has not fixed ℓ.** Gravity with one added bulk field is the only route that needs no scale
+  named and breaks no law of the rows. Three or four of the five languages admit it.
+- **One uncertain result decides it.** If 633's pair of fermions were certain, all five would agree. What is unsure is a
+  constant of the method, 0.022 against a window 0.033 wide.
+
+**Where it stood at item 646 (two ways to learn σ, with the data of 2025 and 2026).** You asked to chase both routes
 to σ, and to look at the redshift, blueshift and background-radiation data of 2025 and 2026 (M-CHASE-SIGMA). No status
 moves.
 - **The window stands** (`CHASE-646.md`, `lemmas/ell_chase.py`). The 2020 balances are still the best, so the top stays
@@ -1593,6 +1602,19 @@ it.
   3e9 GeV at the bottom.
 - **The note (READ; computed).** astro-ph/0005044: 0.62 mHz at the top, 0.74 at 7.43 μm, 78 at the bottom, in LISA's
   band. Inflation's own waves carry no mark of ℓ (hep-th/0511186).
+
+**Item 647: σ and ℓ on the cypher program** (M: "Lets ask the cypher program about σ and ℓ").
+`cypher-sigma-ell-2026-12-23/` (SIGMA-ELL.md; three bindings, traces and a census; `run_sigma_ell.py --check` replays
+them). Carried as M's: M-ASK-SIGMA, a direction. No row rests on it.
+- **Run.** Collaboration main 869e67fa, engine 5dfaaebd, the pinned one. MADE 3 rows, READ 7 and 2 uncertain, FIX 8 and
+  1 uncertain. Every row is computed from, or checked against, the lemma that holds it.
+- **MADE.** ℓ and σ break the known lengths' law (powers of l_P and L_H add to one). The two falses are of the
+  program's empty kind, and it says so.
+- **READ.** No reading gives a value of σ. From the exact rows a far reading gets no language, a near or inside one up
+  to three.
+- **FIX.** Gravity alone breaks the rows' law (its c4 is negative with no scale named). With one added field: 3 to 4
+  languages, 4 to 5 with 633's tuned pair counted. Taken as certain, that pair turns it to yes in the declared
+  direction and leaves it undecided with the gravity label reversed.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

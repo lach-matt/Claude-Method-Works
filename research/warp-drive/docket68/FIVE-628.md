@@ -108,6 +108,10 @@ cell, exactly; what moves between the push and the pull rides on it and does not
 78 mHz, if the source was loud enough. Redshift and background data cannot weigh σ; they do limit the early plasma to
 about 3 to 34 times σ^(1/4).]*
 
+*[Item 647 (`cypher-sigma-ell-2026-12-23/SIGMA-ELL.md`): σ and ℓ put to the cypher program. It gives neither. For
+route A it leaves one way open, gravity with one added bulk field, and points at the constant of 633's method as what to
+settle.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

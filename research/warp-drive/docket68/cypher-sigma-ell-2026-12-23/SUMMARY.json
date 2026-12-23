@@ -1,0 +1,748 @@
+{
+ "what_if_every_uncertain_row_were_exact": {
+  "FIX.FIELD": {
+   "decision": "UNDECIDED",
+   "binary": null,
+   "reason": "The decision depends on the orientation of an orientation-free coordinate.",
+   "by_orientation": [
+    {
+     "reversed": [],
+     "decision": "CONDITIONAL",
+     "binary": true,
+     "basis": "DEMANDED_BY_EXACT_ROWS"
+    },
+    {
+     "reversed": [
+      "scale_named"
+     ],
+     "decision": "CONDITIONAL",
+     "binary": true,
+     "basis": "DEMANDED_BY_EXACT_ROWS"
+    },
+    {
+     "reversed": [
+      "gravity"
+     ],
+     "decision": "UNDECIDED",
+     "binary": null,
+     "basis": null
+    },
+    {
+     "reversed": [
+      "gravity",
+      "scale_named"
+     ],
+     "decision": "UNDECIDED",
+     "binary": null,
+     "basis": null
+    }
+   ]
+  },
+  "FIX.GRAV": {
+   "decision": "UNDECIDED",
+   "binary": null,
+   "reason": "The languages disagree, and they disagree for every completion that keeps the exact rows.",
+   "by_orientation": null
+  },
+  "READ.FAR_LIGHT": {
+   "decision": "UNDECIDED",
+   "binary": null,
+   "reason": "The exact rows do not demand the candidate, but other admissible rows could.",
+   "by_orientation": null
+  },
+  "READ.INSIDE_LIGHT": {
+   "decision": "UNDECIDED",
+   "binary": null,
+   "reason": "Every language admits the candidate, but it breaks an exact invariant of the exact rows. See invariants.",
+   "by_orientation": null
+  }
+ },
+ "engine_checkout": "869e67fa3a69b9d517889143daaffc981b6f2b7e",
+ "engine_sha256": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+ "monotone_pin": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+ "MADE": {
+  "rows": 3,
+  "uncertain": [],
+  "population": 8,
+  "candidates": {
+   "ELL": {
+    "cell": [
+     0,
+     0,
+     14
+    ],
+    "meaning": "ell itself",
+    "exact_rows": [],
+    "all_rows": [],
+    "some_direction": {
+     "exact_rows": [],
+     "all_rows": []
+    },
+    "law_broken": "1*planck + 1*horizon = 14",
+    "counting": {},
+    "dropping": {},
+    "decision": "CONDITIONAL",
+    "binary": false,
+    "basis": "SATURATED_EXCLUSION",
+    "reason": "No language admits the candidate, even from every other admissible position. Its value of bulk occurs in no other admissible position, and every closure stays within the values its input has, so this false says nothing about the law between those values."
+   },
+   "PUSH": {
+    "cell": [
+     7,
+     0,
+     7
+    ],
+    "meaning": "sigma as a length, (hbar c/sigma)^(1/4)",
+    "exact_rows": [],
+    "all_rows": [],
+    "some_direction": {
+     "exact_rows": [],
+     "all_rows": []
+    },
+    "law_broken": "1*planck + 1*horizon = 14",
+    "counting": {},
+    "dropping": {},
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "The exact rows do not demand the candidate, but other admissible rows could."
+   },
+   "BLEND": {
+    "cell": [
+     8,
+     6,
+     0
+    ],
+    "meaning": "l_P^(4/7) L_H^(3/7), the simplest blend of the two that lands in ell's window",
+    "exact_rows": [],
+    "all_rows": [],
+    "some_direction": {
+     "exact_rows": [],
+     "all_rows": []
+    },
+    "law_broken": "The candidate is not in the integer lattice the exact rows generate, so it breaks one of their congruences.",
+    "counting": {},
+    "dropping": {},
+    "decision": "CONDITIONAL",
+    "binary": false,
+    "basis": "SATURATED_EXCLUSION",
+    "reason": "No language admits the candidate, even from every other admissible position. Its value of planck, horizon occurs in no other admissible position, and every closure stays within the values its input has, so this false says nothing about the law between those values."
+   }
+  },
+  "law_broken_scope": "exact rows; checked whatever the vote",
+  "non_row_cells_by_votes": {
+   "exact_rows": {
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "all_rows": {
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   }
+  },
+  "census": {
+   "CONDITIONAL False": 3,
+   "UNDECIDED None": 2,
+   "CONDITIONAL True": 3
+  },
+  "demanded_beyond_rows": []
+ },
+ "READ": {
+  "rows": 7,
+  "uncertain": [
+   "balance_next",
+   "lisa"
+  ],
+  "population": 54,
+  "candidates": {
+   "FAR_LIGHT": {
+    "cell": [
+     "far",
+     "light",
+     "push",
+     "value"
+    ],
+    "meaning": "sigma's value, read far, by light",
+    "exact_rows": [],
+    "all_rows": [],
+    "some_direction": {
+     "exact_rows": [],
+     "all_rows": [
+      "algebra",
+      "order"
+     ]
+    },
+    "law_broken": "The candidate lies outside the convex hull of the exact rows, so it breaks a linear inequality they all satisfy.",
+    "counting": {
+     "balance_next": [],
+     "lisa": []
+    },
+    "dropping": {},
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "The exact rows do not demand the candidate, but other admissible rows could."
+   },
+   "FAR_GRAVITY": {
+    "cell": [
+     "far",
+     "gravity",
+     "push",
+     "value"
+    ],
+    "meaning": "sigma's value, read far, by gravity",
+    "exact_rows": [],
+    "all_rows": [],
+    "some_direction": {
+     "exact_rows": [],
+     "all_rows": [
+      "algebra",
+      "order"
+     ]
+    },
+    "law_broken": "The candidate lies outside the convex hull of the exact rows, so it breaks a linear inequality they all satisfy.",
+    "counting": {
+     "balance_next": [],
+     "lisa": []
+    },
+    "dropping": {},
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "The exact rows do not demand the candidate, but other admissible rows could."
+   },
+   "FAR_WAVES": {
+    "cell": [
+     "far",
+     "waves",
+     "push",
+     "value"
+    ],
+    "meaning": "sigma's value, read far, by waves",
+    "exact_rows": [],
+    "all_rows": [],
+    "some_direction": {
+     "exact_rows": [],
+     "all_rows": [
+      "algebra",
+      "order"
+     ]
+    },
+    "law_broken": "The candidate lies outside the convex hull of the exact rows, so it breaks a linear inequality they all satisfy.",
+    "counting": {
+     "balance_next": [],
+     "lisa": []
+    },
+    "dropping": {},
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "The exact rows do not demand the candidate, but other admissible rows could."
+   },
+   "NEAR_LIGHT": {
+    "cell": [
+     "near",
+     "light",
+     "push",
+     "value"
+    ],
+    "meaning": "sigma's value, read near, by light",
+    "exact_rows": [],
+    "all_rows": [
+     "algebra",
+     "geometry",
+     "order"
+    ],
+    "some_direction": {
+     "exact_rows": [
+      "algebra",
+      "information",
+      "order"
+     ],
+     "all_rows": [
+      "algebra",
+      "geometry",
+      "information",
+      "order"
+     ]
+    },
+    "law_broken": "The candidate lies outside the convex hull of the exact rows, so it breaks a linear inequality they all satisfy.",
+    "counting": {
+     "balance_next": [
+      "algebra",
+      "geometry",
+      "order"
+     ],
+     "lisa": [
+      "algebra",
+      "geometry",
+      "order"
+     ]
+    },
+    "dropping": {},
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "The languages disagree, and they disagree for every completion that keeps the exact rows."
+   },
+   "NEAR_GRAVITY": {
+    "cell": [
+     "near",
+     "gravity",
+     "push",
+     "value"
+    ],
+    "meaning": "sigma's value, read near, by gravity",
+    "exact_rows": [],
+    "all_rows": [
+     "algebra",
+     "geometry",
+     "order"
+    ],
+    "some_direction": {
+     "exact_rows": [
+      "algebra",
+      "information",
+      "order"
+     ],
+     "all_rows": [
+      "algebra",
+      "geometry",
+      "information",
+      "order"
+     ]
+    },
+    "law_broken": "The candidate lies outside the convex hull of the exact rows, so it breaks a linear inequality they all satisfy.",
+    "counting": {
+     "balance_next": [],
+     "lisa": [
+      "algebra",
+      "geometry",
+      "order"
+     ]
+    },
+    "dropping": {},
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "The languages disagree, and they disagree for every completion that keeps the exact rows."
+   },
+   "NEAR_WAVES": {
+    "cell": [
+     "near",
+     "waves",
+     "push",
+     "value"
+    ],
+    "meaning": "sigma's value, read near, by waves",
+    "exact_rows": [],
+    "all_rows": [
+     "algebra",
+     "geometry",
+     "order"
+    ],
+    "some_direction": {
+     "exact_rows": [
+      "algebra",
+      "information",
+      "order"
+     ],
+     "all_rows": [
+      "algebra",
+      "geometry",
+      "information",
+      "order"
+     ]
+    },
+    "law_broken": "The candidate lies outside the convex hull of the exact rows, so it breaks a linear inequality they all satisfy.",
+    "counting": {
+     "balance_next": [
+      "algebra",
+      "geometry",
+      "order"
+     ],
+     "lisa": [
+      "algebra",
+      "geometry",
+      "order"
+     ]
+    },
+    "dropping": {},
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "The languages disagree, and they disagree for every completion that keeps the exact rows."
+   },
+   "INSIDE_LIGHT": {
+    "cell": [
+     "inside",
+     "light",
+     "push",
+     "value"
+    ],
+    "meaning": "sigma's value, read inside, by light",
+    "exact_rows": [],
+    "all_rows": [
+     "algebra",
+     "geometry",
+     "order",
+     "statistics"
+    ],
+    "some_direction": {
+     "exact_rows": [
+      "algebra",
+      "information",
+      "order"
+     ],
+     "all_rows": [
+      "algebra",
+      "geometry",
+      "information",
+      "order",
+      "statistics"
+     ]
+    },
+    "law_broken": "The candidate lies outside the convex hull of the exact rows, so it breaks a linear inequality they all satisfy.",
+    "counting": {
+     "balance_next": [
+      "algebra",
+      "order"
+     ],
+     "lisa": [
+      "algebra",
+      "geometry",
+      "order",
+      "statistics"
+     ]
+    },
+    "dropping": {},
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "Every language admits the candidate only if the uncertain rows are counted."
+   },
+   "INSIDE_GRAVITY": {
+    "cell": [
+     "inside",
+     "gravity",
+     "push",
+     "value"
+    ],
+    "meaning": "sigma's value, read inside, by gravity",
+    "exact_rows": [],
+    "all_rows": [
+     "algebra",
+     "geometry",
+     "information",
+     "order"
+    ],
+    "some_direction": {
+     "exact_rows": [
+      "algebra",
+      "information",
+      "order"
+     ],
+     "all_rows": [
+      "algebra",
+      "geometry",
+      "information",
+      "order"
+     ]
+    },
+    "law_broken": "The candidate lies outside the convex hull of the exact rows, so it breaks a linear inequality they all satisfy.",
+    "counting": {
+     "balance_next": [
+      "algebra",
+      "information",
+      "order"
+     ],
+     "lisa": [
+      "algebra",
+      "geometry",
+      "order"
+     ]
+    },
+    "dropping": {},
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "The languages disagree, and they disagree for every completion that keeps the exact rows."
+   },
+   "INSIDE_WAVES": {
+    "cell": [
+     "inside",
+     "waves",
+     "push",
+     "value"
+    ],
+    "meaning": "sigma's value, read inside, by waves",
+    "exact_rows": [],
+    "all_rows": [
+     "algebra",
+     "order"
+    ],
+    "some_direction": {
+     "exact_rows": [
+      "algebra",
+      "information",
+      "order"
+     ],
+     "all_rows": [
+      "algebra",
+      "information",
+      "order"
+     ]
+    },
+    "law_broken": "The candidate lies outside the convex hull of the exact rows, so it breaks a linear inequality they all satisfy.",
+    "counting": {
+     "balance_next": [
+      "algebra",
+      "order"
+     ],
+     "lisa": []
+    },
+    "dropping": {},
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "The languages disagree, and they disagree for every completion that keeps the exact rows."
+   }
+  },
+  "law_broken_scope": "exact rows; checked whatever the vote",
+  "non_row_cells_by_votes": {
+   "exact_rows": {
+    "0": 42,
+    "1": 0,
+    "2": 0,
+    "3": 4,
+    "4": 1,
+    "5": 0
+   },
+   "all_rows": {
+    "0": 33,
+    "1": 3,
+    "2": 1,
+    "3": 7,
+    "4": 3,
+    "5": 0
+   }
+  },
+  "census": {
+   "UNDECIDED None": 47,
+   "CONDITIONAL True": 7
+  },
+  "demanded_beyond_rows": []
+ },
+ "FIX": {
+  "rows": 8,
+  "uncertain": [
+   "tuned_pair"
+  ],
+  "population": 36,
+  "candidates": {
+   "GRAV": {
+    "cell": [
+     1,
+     0,
+     "nothing",
+     "window"
+    ],
+    "meaning": "ell from gravity alone, no scale named",
+    "exact_rows": [
+     "algebra",
+     "geometry",
+     "order"
+    ],
+    "all_rows": [
+     "algebra",
+     "geometry",
+     "order"
+    ],
+    "some_direction": {
+     "exact_rows": [
+      "algebra",
+      "geometry",
+      "order"
+     ],
+     "all_rows": [
+      "algebra",
+      "geometry",
+      "order"
+     ]
+    },
+    "law_broken": "The candidate lies outside the convex hull of the exact rows, so it breaks a linear inequality they all satisfy.",
+    "counting": {
+     "tuned_pair": [
+      "algebra",
+      "geometry",
+      "order"
+     ]
+    },
+    "dropping": {
+     "graviton_long": [],
+     "graviton_8d": [],
+     "pair": []
+    },
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "The languages disagree, and they disagree for every completion that keeps the exact rows."
+   },
+   "FIELD": {
+    "cell": [
+     1,
+     0,
+     "a field",
+     "window"
+    ],
+    "meaning": "ell from gravity and one added content, nothing tuned",
+    "exact_rows": [
+     "algebra",
+     "geometry",
+     "order"
+    ],
+    "all_rows": [
+     "algebra",
+     "geometry",
+     "order",
+     "statistics"
+    ],
+    "some_direction": {
+     "exact_rows": [
+      "algebra",
+      "geometry",
+      "information",
+      "order"
+     ],
+     "all_rows": [
+      "algebra",
+      "geometry",
+      "information",
+      "order",
+      "statistics"
+     ]
+    },
+    "law_broken": null,
+    "counting": {
+     "tuned_pair": [
+      "algebra",
+      "geometry",
+      "order",
+      "statistics"
+     ]
+    },
+    "dropping": {
+     "pair": []
+    },
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "Every language admits the candidate only if the uncertain rows are counted."
+   },
+   "NAMED": {
+    "cell": [
+     1,
+     1,
+     "nothing",
+     "window"
+    ],
+    "meaning": "ell from gravity alone once a scale is named",
+    "exact_rows": [
+     "algebra",
+     "geometry",
+     "order"
+    ],
+    "all_rows": [
+     "algebra",
+     "geometry",
+     "order"
+    ],
+    "some_direction": {
+     "exact_rows": [
+      "algebra",
+      "geometry",
+      "order"
+     ],
+     "all_rows": [
+      "algebra",
+      "geometry",
+      "order"
+     ]
+    },
+    "law_broken": null,
+    "counting": {
+     "tuned_pair": [
+      "algebra",
+      "geometry",
+      "order"
+     ]
+    },
+    "dropping": {
+     "graviton_short": [],
+     "graviton_long": [],
+     "pair": []
+    },
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "The languages disagree, and they disagree for every completion that keeps the exact rows."
+   },
+   "TUNED": {
+    "cell": [
+     1,
+     0,
+     "tuned masses",
+     "window"
+    ],
+    "meaning": "the tuned pair, its own row left out",
+    "exact_rows": [],
+    "all_rows": [],
+    "some_direction": {
+     "exact_rows": [],
+     "all_rows": []
+    },
+    "law_broken": "The candidate lies outside the convex hull of the exact rows, so it breaks a linear inequality they all satisfy.",
+    "counting": {
+     "tuned_pair": []
+    },
+    "dropping": {},
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "reason": "The exact rows do not demand the candidate, but other admissible rows could."
+   }
+  },
+  "law_broken_scope": "exact rows; checked whatever the vote",
+  "non_row_cells_by_votes": {
+   "exact_rows": {
+    "0": 24,
+    "1": 0,
+    "2": 0,
+    "3": 3,
+    "4": 1,
+    "5": 0
+   },
+   "all_rows": {
+    "0": 23,
+    "1": 0,
+    "2": 0,
+    "3": 3,
+    "4": 2,
+    "5": 0
+   }
+  },
+  "census": {
+   "UNDECIDED None": 28,
+   "CONDITIONAL True": 8
+  },
+  "demanded_beyond_rows": []
+ }
+}

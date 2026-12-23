@@ -1,0 +1,133 @@
+{
+ "schema": "cypher-binding/0.3",
+ "name": "sigma-ell-made-item647",
+ "predicate": "demanded-by-other-rows",
+ "coordinates": [
+  "planck",
+  "horizon",
+  "bulk"
+ ],
+ "value_order": {
+  "planck": [
+   0,
+   6,
+   7,
+   8,
+   14
+  ],
+  "horizon": [
+   0,
+   6,
+   7,
+   8,
+   14
+  ],
+  "bulk": [
+   0,
+   7,
+   14
+  ]
+ },
+ "population": {
+  "cells": [
+   [
+    0,
+    0,
+    14
+   ],
+   [
+    0,
+    7,
+    7
+   ],
+   [
+    0,
+    14,
+    0
+   ],
+   [
+    6,
+    8,
+    0
+   ],
+   [
+    7,
+    0,
+    7
+   ],
+   [
+    7,
+    7,
+    0
+   ],
+   [
+    8,
+    6,
+    0
+   ],
+   [
+    14,
+    0,
+    0
+   ]
+  ],
+  "source": "box"
+ },
+ "rows": [
+  {
+   "cell": [
+    14,
+    0,
+    0
+   ],
+   "source": "planck"
+  },
+  {
+   "cell": [
+    0,
+    14,
+    0
+   ],
+   "source": "horizon"
+  },
+  {
+   "cell": [
+    7,
+    7,
+    0
+   ],
+   "source": "dark_energy"
+  }
+ ],
+ "sources": {
+  "box": {
+   "edition": "this binding, item 647",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact",
+   "locator": "every product of the declared powers that is a length"
+  },
+  "planck": {
+   "edition": "CODATA, the record's l_P",
+   "locator": "sqrt(hbar G/c^3)",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "horizon": {
+   "edition": "Planck 2018, the record's L_H",
+   "locator": "sqrt(3/Lambda)",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "dark_energy": {
+   "edition": "lemmas/ell_de.py D3",
+   "locator": "(hbar c/rho)^(1/4) = 88.1 um; (l_P L_H)^(1/2) times 1.70",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  }
+ },
+ "roster": "33.1",
+ "options": {
+  "statistics_order": 2
+ },
+ "orientation_free": []
+}

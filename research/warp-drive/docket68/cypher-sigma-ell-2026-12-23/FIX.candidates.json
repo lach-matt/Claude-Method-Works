@@ -1,0 +1,38 @@
+{
+ "GRAV": {
+  "cell": [
+   1,
+   0,
+   "nothing",
+   "window"
+  ],
+  "meaning": "ell from gravity alone, no scale named"
+ },
+ "FIELD": {
+  "cell": [
+   1,
+   0,
+   "a field",
+   "window"
+  ],
+  "meaning": "ell from gravity and one added content, nothing tuned"
+ },
+ "NAMED": {
+  "cell": [
+   1,
+   1,
+   "nothing",
+   "window"
+  ],
+  "meaning": "ell from gravity alone once a scale is named"
+ },
+ "TUNED": {
+  "cell": [
+   1,
+   0,
+   "tuned masses",
+   "window"
+  ],
+  "meaning": "the tuned pair, its own row left out"
+ }
+}

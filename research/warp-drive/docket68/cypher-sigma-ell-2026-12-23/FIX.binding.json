@@ -1,0 +1,405 @@
+{
+ "schema": "cypher-binding/0.3",
+ "name": "ell-from-the-theory-item647",
+ "predicate": "demanded-by-other-rows",
+ "coordinates": [
+  "gravity",
+  "scale_named",
+  "added",
+  "lands"
+ ],
+ "value_order": {
+  "gravity": [
+   0,
+   1
+  ],
+  "scale_named": [
+   0,
+   1
+  ],
+  "added": [
+   "nothing",
+   "a field",
+   "tuned masses"
+  ],
+  "lands": [
+   "negative",
+   "window",
+   "above"
+  ]
+ },
+ "population": {
+  "cells": [
+   [
+    0,
+    0,
+    "nothing",
+    "negative"
+   ],
+   [
+    0,
+    0,
+    "nothing",
+    "window"
+   ],
+   [
+    0,
+    0,
+    "nothing",
+    "above"
+   ],
+   [
+    0,
+    0,
+    "a field",
+    "negative"
+   ],
+   [
+    0,
+    0,
+    "a field",
+    "window"
+   ],
+   [
+    0,
+    0,
+    "a field",
+    "above"
+   ],
+   [
+    0,
+    0,
+    "tuned masses",
+    "negative"
+   ],
+   [
+    0,
+    0,
+    "tuned masses",
+    "window"
+   ],
+   [
+    0,
+    0,
+    "tuned masses",
+    "above"
+   ],
+   [
+    0,
+    1,
+    "nothing",
+    "negative"
+   ],
+   [
+    0,
+    1,
+    "nothing",
+    "window"
+   ],
+   [
+    0,
+    1,
+    "nothing",
+    "above"
+   ],
+   [
+    0,
+    1,
+    "a field",
+    "negative"
+   ],
+   [
+    0,
+    1,
+    "a field",
+    "window"
+   ],
+   [
+    0,
+    1,
+    "a field",
+    "above"
+   ],
+   [
+    0,
+    1,
+    "tuned masses",
+    "negative"
+   ],
+   [
+    0,
+    1,
+    "tuned masses",
+    "window"
+   ],
+   [
+    0,
+    1,
+    "tuned masses",
+    "above"
+   ],
+   [
+    1,
+    0,
+    "nothing",
+    "negative"
+   ],
+   [
+    1,
+    0,
+    "nothing",
+    "window"
+   ],
+   [
+    1,
+    0,
+    "nothing",
+    "above"
+   ],
+   [
+    1,
+    0,
+    "a field",
+    "negative"
+   ],
+   [
+    1,
+    0,
+    "a field",
+    "window"
+   ],
+   [
+    1,
+    0,
+    "a field",
+    "above"
+   ],
+   [
+    1,
+    0,
+    "tuned masses",
+    "negative"
+   ],
+   [
+    1,
+    0,
+    "tuned masses",
+    "window"
+   ],
+   [
+    1,
+    0,
+    "tuned masses",
+    "above"
+   ],
+   [
+    1,
+    1,
+    "nothing",
+    "negative"
+   ],
+   [
+    1,
+    1,
+    "nothing",
+    "window"
+   ],
+   [
+    1,
+    1,
+    "nothing",
+    "above"
+   ],
+   [
+    1,
+    1,
+    "a field",
+    "negative"
+   ],
+   [
+    1,
+    1,
+    "a field",
+    "window"
+   ],
+   [
+    1,
+    1,
+    "a field",
+    "above"
+   ],
+   [
+    1,
+    1,
+    "tuned masses",
+    "negative"
+   ],
+   [
+    1,
+    1,
+    "tuned masses",
+    "window"
+   ],
+   [
+    1,
+    1,
+    "tuned masses",
+    "above"
+   ]
+  ],
+  "source": "box"
+ },
+ "rows": [
+  {
+   "cell": [
+    1,
+    1,
+    "nothing",
+    "negative"
+   ],
+   "source": "graviton_short"
+  },
+  {
+   "cell": [
+    1,
+    1,
+    "nothing",
+    "above"
+   ],
+   "source": "graviton_long"
+  },
+  {
+   "cell": [
+    1,
+    0,
+    "nothing",
+    "negative"
+   ],
+   "source": "graviton_8d"
+  },
+  {
+   "cell": [
+    1,
+    0,
+    "a field",
+    "above"
+   ],
+   "source": "one_fermion"
+  },
+  {
+   "cell": [
+    1,
+    0,
+    "a field",
+    "negative"
+   ],
+   "source": "no_running"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    "a field",
+    "window"
+   ],
+   "source": "pair"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    "a field",
+    "above"
+   ],
+   "source": "odd_majorana"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    "a field",
+    "negative"
+   ],
+   "source": "even_scalar"
+  },
+  {
+   "cell": [
+    1,
+    0,
+    "tuned masses",
+    "window"
+   ],
+   "source": "tuned_pair"
+  }
+ ],
+ "sources": {
+  "box": {
+   "edition": "this binding, item 647",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact",
+   "locator": "every combination of the declared values"
+  },
+  "graviton_short": {
+   "edition": "items 629-632",
+   "locator": "c4 at l_P, l5 and ell, and every witness: negative",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "graviton_long": {
+   "edition": "item 630, SCALE-630.md section 3",
+   "locator": "vanishing at 2 ell, L_DE, 1 mm, L_H: 21.8 to 72.8 um",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "graviton_8d": {
+   "edition": "item 638, ell_sigma8.py",
+   "locator": "the running stops at the walls: c4 from -37 to -50",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "one_fermion": {
+   "edition": "item 633, ell_fermion.py F4",
+   "locator": "running cancelled: 21.5 to 29.2 um; two equal 23.3 um",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "no_running": {
+   "edition": "items 632-633",
+   "locator": "three odd scalars -4.75; two equal fermions -0.485; supergravity -0.022",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "pair": {
+   "edition": "Moss, Naylor, Santiago-German, Sasaki, PRD 67, 125010 (2003), Table II; ell_cocycle.py C4",
+   "locator": "even and odd scalar together: 8.24 um, the graviton not counted",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "odd_majorana": {
+   "edition": "Moss, Naylor, Santiago-German, Sasaki, PRD 67, 125010 (2003), Table II; ell_cocycle.py C4",
+   "locator": "odd scalar 14.86 um, Majorana 11.35 um, two 13.50 um; graviton not counted",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "even_scalar": {
+   "edition": "Moss, Naylor, Santiago-German, Sasaki, PRD 67, 125010 (2003), Table II; ell_cocycle.py C4",
+   "locator": "even scalar: negative; graviton not counted",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "tuned_pair": {
+   "edition": "item 633, ell_fermion.py F5",
+   "locator": "two masses set to 0.7 %; the scheme's constant is as uncertain as the window",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "uncertain"
+  }
+ },
+ "roster": "33.1",
+ "options": {
+  "statistics_order": 2
+ },
+ "orientation_free": [
+  "gravity",
+  "scale_named"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "FAR_LIGHT": {
+  "cell": [
+   "far",
+   "light",
+   "push",
+   "value"
+  ],
+  "meaning": "sigma's value, read far, by light"
+ },
+ "FAR_GRAVITY": {
+  "cell": [
+   "far",
+   "gravity",
+   "push",
+   "value"
+  ],
+  "meaning": "sigma's value, read far, by gravity"
+ },
+ "FAR_WAVES": {
+  "cell": [
+   "far",
+   "waves",
+   "push",
+   "value"
+  ],
+  "meaning": "sigma's value, read far, by waves"
+ },
+ "NEAR_LIGHT": {
+  "cell": [
+   "near",
+   "light",
+   "push",
+   "value"
+  ],
+  "meaning": "sigma's value, read near, by light"
+ },
+ "NEAR_GRAVITY": {
+  "cell": [
+   "near",
+   "gravity",
+   "push",
+   "value"
+  ],
+  "meaning": "sigma's value, read near, by gravity"
+ },
+ "NEAR_WAVES": {
+  "cell": [
+   "near",
+   "waves",
+   "push",
+   "value"
+  ],
+  "meaning": "sigma's value, read near, by waves"
+ },
+ "INSIDE_LIGHT": {
+  "cell": [
+   "inside",
+   "light",
+   "push",
+   "value"
+  ],
+  "meaning": "sigma's value, read inside, by light"
+ },
+ "INSIDE_GRAVITY": {
+  "cell": [
+   "inside",
+   "gravity",
+   "push",
+   "value"
+  ],
+  "meaning": "sigma's value, read inside, by gravity"
+ },
+ "INSIDE_WAVES": {
+  "cell": [
+   "inside",
+   "waves",
+   "push",
+   "value"
+  ],
+  "meaning": "sigma's value, read inside, by waves"
+ }
+}

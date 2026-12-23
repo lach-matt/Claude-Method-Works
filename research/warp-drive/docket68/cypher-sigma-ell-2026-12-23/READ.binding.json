@@ -1,0 +1,514 @@
+{
+ "schema": "cypher-binding/0.3",
+ "name": "sigma-readings-item647",
+ "predicate": "demanded-by-other-rows",
+ "coordinates": [
+  "where",
+  "carrier",
+  "fixes",
+  "result"
+ ],
+ "value_order": {
+  "where": [
+   "far",
+   "near",
+   "inside"
+  ],
+  "carrier": [
+   "light",
+   "gravity",
+   "waves"
+  ],
+  "fixes": [
+   "neither",
+   "offset",
+   "push"
+  ],
+  "result": [
+   "limit",
+   "value"
+  ]
+ },
+ "population": {
+  "cells": [
+   [
+    "far",
+    "light",
+    "neither",
+    "limit"
+   ],
+   [
+    "far",
+    "light",
+    "neither",
+    "value"
+   ],
+   [
+    "far",
+    "light",
+    "offset",
+    "limit"
+   ],
+   [
+    "far",
+    "light",
+    "offset",
+    "value"
+   ],
+   [
+    "far",
+    "light",
+    "push",
+    "limit"
+   ],
+   [
+    "far",
+    "light",
+    "push",
+    "value"
+   ],
+   [
+    "far",
+    "gravity",
+    "neither",
+    "limit"
+   ],
+   [
+    "far",
+    "gravity",
+    "neither",
+    "value"
+   ],
+   [
+    "far",
+    "gravity",
+    "offset",
+    "limit"
+   ],
+   [
+    "far",
+    "gravity",
+    "offset",
+    "value"
+   ],
+   [
+    "far",
+    "gravity",
+    "push",
+    "limit"
+   ],
+   [
+    "far",
+    "gravity",
+    "push",
+    "value"
+   ],
+   [
+    "far",
+    "waves",
+    "neither",
+    "limit"
+   ],
+   [
+    "far",
+    "waves",
+    "neither",
+    "value"
+   ],
+   [
+    "far",
+    "waves",
+    "offset",
+    "limit"
+   ],
+   [
+    "far",
+    "waves",
+    "offset",
+    "value"
+   ],
+   [
+    "far",
+    "waves",
+    "push",
+    "limit"
+   ],
+   [
+    "far",
+    "waves",
+    "push",
+    "value"
+   ],
+   [
+    "near",
+    "light",
+    "neither",
+    "limit"
+   ],
+   [
+    "near",
+    "light",
+    "neither",
+    "value"
+   ],
+   [
+    "near",
+    "light",
+    "offset",
+    "limit"
+   ],
+   [
+    "near",
+    "light",
+    "offset",
+    "value"
+   ],
+   [
+    "near",
+    "light",
+    "push",
+    "limit"
+   ],
+   [
+    "near",
+    "light",
+    "push",
+    "value"
+   ],
+   [
+    "near",
+    "gravity",
+    "neither",
+    "limit"
+   ],
+   [
+    "near",
+    "gravity",
+    "neither",
+    "value"
+   ],
+   [
+    "near",
+    "gravity",
+    "offset",
+    "limit"
+   ],
+   [
+    "near",
+    "gravity",
+    "offset",
+    "value"
+   ],
+   [
+    "near",
+    "gravity",
+    "push",
+    "limit"
+   ],
+   [
+    "near",
+    "gravity",
+    "push",
+    "value"
+   ],
+   [
+    "near",
+    "waves",
+    "neither",
+    "limit"
+   ],
+   [
+    "near",
+    "waves",
+    "neither",
+    "value"
+   ],
+   [
+    "near",
+    "waves",
+    "offset",
+    "limit"
+   ],
+   [
+    "near",
+    "waves",
+    "offset",
+    "value"
+   ],
+   [
+    "near",
+    "waves",
+    "push",
+    "limit"
+   ],
+   [
+    "near",
+    "waves",
+    "push",
+    "value"
+   ],
+   [
+    "inside",
+    "light",
+    "neither",
+    "limit"
+   ],
+   [
+    "inside",
+    "light",
+    "neither",
+    "value"
+   ],
+   [
+    "inside",
+    "light",
+    "offset",
+    "limit"
+   ],
+   [
+    "inside",
+    "light",
+    "offset",
+    "value"
+   ],
+   [
+    "inside",
+    "light",
+    "push",
+    "limit"
+   ],
+   [
+    "inside",
+    "light",
+    "push",
+    "value"
+   ],
+   [
+    "inside",
+    "gravity",
+    "neither",
+    "limit"
+   ],
+   [
+    "inside",
+    "gravity",
+    "neither",
+    "value"
+   ],
+   [
+    "inside",
+    "gravity",
+    "offset",
+    "limit"
+   ],
+   [
+    "inside",
+    "gravity",
+    "offset",
+    "value"
+   ],
+   [
+    "inside",
+    "gravity",
+    "push",
+    "limit"
+   ],
+   [
+    "inside",
+    "gravity",
+    "push",
+    "value"
+   ],
+   [
+    "inside",
+    "waves",
+    "neither",
+    "limit"
+   ],
+   [
+    "inside",
+    "waves",
+    "neither",
+    "value"
+   ],
+   [
+    "inside",
+    "waves",
+    "offset",
+    "limit"
+   ],
+   [
+    "inside",
+    "waves",
+    "offset",
+    "value"
+   ],
+   [
+    "inside",
+    "waves",
+    "push",
+    "limit"
+   ],
+   [
+    "inside",
+    "waves",
+    "push",
+    "value"
+   ]
+  ],
+  "source": "box"
+ },
+ "rows": [
+  {
+   "cell": [
+    "far",
+    "light",
+    "neither",
+    "value"
+   ],
+   "source": "clocks_tz"
+  },
+  {
+   "cell": [
+    "far",
+    "gravity",
+    "neither",
+    "value"
+   ],
+   "source": "newton"
+  },
+  {
+   "cell": [
+    "far",
+    "waves",
+    "neither",
+    "value"
+   ],
+   "source": "mergers"
+  },
+  {
+   "cell": [
+    "far",
+    "light",
+    "offset",
+    "value"
+   ],
+   "source": "dark_energy"
+  },
+  {
+   "cell": [
+    "near",
+    "gravity",
+    "push",
+    "limit"
+   ],
+   "source": "hust"
+  },
+  {
+   "cell": [
+    "inside",
+    "light",
+    "push",
+    "limit"
+   ],
+   "source": "heat"
+  },
+  {
+   "cell": [
+    "inside",
+    "waves",
+    "push",
+    "limit"
+   ],
+   "source": "waves_limit"
+  },
+  {
+   "cell": [
+    "near",
+    "gravity",
+    "push",
+    "value"
+   ],
+   "source": "balance_next"
+  },
+  {
+   "cell": [
+    "inside",
+    "waves",
+    "push",
+    "value"
+   ],
+   "source": "lisa"
+  }
+ ],
+ "sources": {
+  "box": {
+   "edition": "this binding, item 647",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact",
+   "locator": "every combination; far: r > 100 ell or rho < 1e-6 sigma; inside: rho > sigma"
+  },
+  "clocks_tz": {
+   "edition": "arXiv:2611.27588; arXiv:2602.22399",
+   "locator": "ground clocks to 4.6e-5; T(0.68) = 4.50 +- 0.17 K",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "newton": {
+   "edition": "CODATA G",
+   "locator": "torsion balances at centimetres and more",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "mergers": {
+   "edition": "arXiv:2608.23477, abstract",
+   "locator": "the merger catalogue GWTC-5.0; horizons of kilometres",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "dark_energy": {
+   "edition": "Planck 2018; DESI DR2",
+   "locator": "the dark energy's density, the offset of 201",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "hust": {
+   "edition": "Tan et al., PRL 124, 051301 (2020)",
+   "locator": "beta_3 <= 7.5e-5 mm^2: ell <= 10.607 um",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "heat": {
+   "edition": "arXiv:2601.22239; arXiv:2503.14454",
+   "locator": "extra radiation; ell_chase X4: T <= 3 to 34 sigma^(1/4)",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "waves_limit": {
+   "edition": "arXiv:2608.23477; arXiv:2612.16093",
+   "locator": "no background at 25 Hz; r < 0.033 (ell_chase X5)",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "exact"
+  },
+  "balance_next": {
+   "edition": "ell_chase X1",
+   "locator": "not made: a balance 2.04 times sharper than HUST's",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "uncertain"
+  },
+  "lisa": {
+   "edition": "Hogan, astro-ph/0005044; ell_chase X7",
+   "locator": "not made: a pitch from 0.62 to 78 mHz",
+   "generator": "board coding, item 647, 2026-12-23",
+   "coding": "uncertain"
+  }
+ },
+ "roster": "33.1",
+ "options": {
+  "statistics_order": 2
+ },
+ "orientation_free": [
+  "carrier",
+  "fixes"
+ ]
+}
