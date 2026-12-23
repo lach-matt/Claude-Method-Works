@@ -153,7 +153,29 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 669 (positive geometry).** You asked what our work in positive geometry says to the open
+**Where it stands, at item 670 (our plane's inside).** You ruled that the other side of our plane is position 2's bulk
+(M-OTHER-SIDE-P2), and asked for our plane's inside (M-PLANE-INSIDE). No status moves.
+- **The inside is worked out** (`INSIDE-670.md`, `lemmas/ell_inside.py`), with our bulk on one side and position 2's,
+  twice the size (B6), on the other. Its shape is exact.
+- **The light field has a definite height,** 0.32 × the swing cubed, if the leak follows the bend exactly. It is above
+  zero. Four fifths of it comes from inside our plane.
+- **The swing sets the rest.** For each swing there is one mean leak and one mass of the separate field for which 654
+  holds. So the swing is the main unknown left between us and ℓ. Where the light field is now matters less.
+- **The six copies need gravity to pass through our plane, both ways.** That goes against your 276 as the record carries
+  it: at 323 it was worked out as "everything on our side is what it would be without position 2". One of the two has to
+  give way.
+- **If gravity passes,** G is two thirds of G₅/ℓ, our plane's push is half the register's, and ℓ is at most 6.1 μm where
+  the record has 10.6. The register keeps G₅ = Gℓ until you rule.
+- **All 95 rows stand.**
+- **A list is started** of your rulings that set the model and are not proved (`RULINGS-TO-DERIVE.md`, M-DERIVE-RULINGS).
+  It is for later, and nothing has been done with it.
+- **Waits on you:** whether 276 is about the passage only, so that gravity at rest passes through our plane into position
+  2's bulk.
+- **Open:** that; what sets the swing; what keeps a lopsided part out of the leak; what makes the separate field end on
+  our plane; a direct push on the light field; what holds the walls' angles; where the light field is now, and its
+  reach; ℓ; the heavy field's strength; the fields' spin; the second wave; and the law of 653, a named reading.
+
+**Where it stood at item 669 (positive geometry).** You asked what our work in positive geometry says to the open
 questions (M-POSITIVE-GEOMETRY). No status moves.
 - **It opens a way through the question of 667** (`POSITIVE-669.md`, `lemmas/ell_positive.py`), and corrects me: 214
   speaks of two bulks, and I had read it as one side.
@@ -2143,6 +2165,29 @@ session.
   plane, and leaves the walls' push the same.
 - **A direct third power (computed)** carries one factor of the bending: 3 × 10⁴ of the dark energy at 8.24 μm if each
   power costs t/ℓ.
+
+**Item 670: our plane's inside, with position 2's bulk on the other side** (M: "Yes, it's position 2's bulk, work out
+our plane's inside. However, keep in mind that at some point we will have to revisit all of my rulings that set our model
+and weren't proven by the math to derive them from the over all model."). `INSIDE-670.md`; `lemmas/ell_inside.py`
+(N0-N10, selftest 11/11, mutants 2/2); `RULINGS-TO-DERIVE.md`. No register row changes. Checked by an agent in this
+session with a solver of its own; it narrowed three claims.
+- **The shape (computed, exact).** A′ = m − s₀ tanh(y/t), s₀ = 3/(4ℓ), so sin u = tanh(y/t), even. With mass² = M²A′² −
+  bA″ on both sides, a choice, the leak has no odd part. An odd part d adds −0.63 A³ d ℓ/t to the height and turns its
+  sign at d = 0.51 t/ℓ.
+- **Gravity (computed; deduced; the record).** With a gravity for each bulk our dark energy is our own three leaks',
+  whose cubic part, 0.24 A³ ℓ/t, is 7 × 10¹³ times too large at A = 0.2. With one gravity G = 2G₅/(ℓ₁ + ℓ₂), σ =
+  3/(4πGℓ₁ℓ₂), and the first departure from Newton's law is ⅔ (ℓ₁³ + ℓ₂³)/((ℓ₁ + ℓ₂) r²). HUST's top, 10.607 μm, is then
+  6.124 μm. General relativity gives one gravity wherever two bulks share one plane; 276 (a), worked at 323
+  (`p2_assume.py`), gives our side its own.
+- **The inside (computed).** Four orders in t/ℓ, from the middle out, in the flat chart; like sides give 657's inside
+  back to 3 parts in 10⁴.
+- **The two demands of 654 (computed)** have one stable solution for each swing A: B̂ from 1.38 to 0.73 and M² from −3.08
+  to −3.35 for A from 0.05 to 0.86, and none past 0.87. The height is 0.32 A³ within 5 percent.
+  The heavy field's own waves are left out: a uniform ±0.5 moves B̂ at A = 0.2 between 1.16 and 1.42, and the height
+  between 0.31 and 0.34 A³.
+- **The edge (deduced).** With one law on both sides and no length of the edge's own, only an edge term of 3/16 passes
+  654; any other leaves a third wave in the logarithm. A witness finer than t finds one more logarithm, μ(3 − μ)m⁴/8 a
+  copy, uniform on our plane.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

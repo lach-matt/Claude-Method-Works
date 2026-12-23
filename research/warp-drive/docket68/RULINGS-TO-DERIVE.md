@@ -1,0 +1,55 @@
+# Rulings to be derived from the model later (started at item 670)
+
+M, 670: "keep in mind that at some point we will have to revisit all of my rulings that set our model and weren't
+proven by the math to derive them from the over all model."
+
+Carried as M-DERIVE-RULINGS, a standing direction for later. This is a first list, made from the headings and texts of
+`M-RULINGS-2026-10-03.md`. **It is not complete, and nothing in it has been derived because of this list.** The
+right-hand column says only what the record holds today. Every ruling stays in force while it waits here.
+
+## The bulk, our plane and its fields
+
+| Item | The ruling | What the record holds today |
+|---|---|---|
+| 201 | our universe is defined by σ and its dark-energy offset | tested as a definition, consistent |
+| 212 | the bulk is everything; the negative is the reflection's appearance | a statement |
+| 328 | one light cone for every front, gravity's included | a reading M confirmed |
+| 606, 607 | ℓ is the pixel for any 4D object or spacetime | a ruling and a working hypothesis |
+| 610, 638 | the bulk is 8D; its shape has three crossing walls | an exact solution exists; that it must be this one is not shown |
+| 639, 643 | the offset keeps each cell to its own four dimensions, and acts as a wave or field | a hypothesis, partly worked |
+| 649 | the primordial field is a separate field beside gravity, and leaks into our own | worked out; not shown to be needed |
+| 650 | each cell has its own leak | strained by 669 and 670 |
+| 653 | the law that every witness sees the same | a named reading, not a proof |
+| 654 | gravity's own plane term is zero | follows from 328 (653) |
+| 656 | the leak and G are the same for gravity | computed |
+| 657 | there are two leaks | one alone does not fit (656) |
+| 660 | our plane is made by the heavy field | an exact solution exists; that it must be this one is not shown |
+| 664 | the fourth field is weak and light | a law is found that allows it (665, 667-670) |
+| 670 | the other side of our plane is position 2's bulk | fits 213, 275 and row B6; the six copies then need gravity to pass through |
+
+## Position 2
+
+| Item | The ruling | What the record holds today |
+|---|---|---|
+| 139 | position 2's plane has a negative push, a quarter of ours; its energy is positive | an answer; 387 gives it its own σ at the destination |
+| 200 | position 2's plane counts once | the ratio of B6 is computed from it |
+| 213, 214 | the two bulks are not mirror images, and each sees its own reflection | statements |
+| 215 | both exist within the everything bulk index | a statement |
+| 226, 387 | each position 2 carries its own universe's values, and its own σ | answers |
+| 240, 285 | the copy is built under position 2's laws, and obeys them | statements |
+| 275 | the two planes coincide everywhere | an answer; one of several cases computed |
+| 270, 276 | the passage is one-way, in all aspects | statements; that this covers gravity is the board's reading, worked at 323, and it goes against 670's six copies |
+| 427 | a destination with any σ can be reached | a ruling |
+
+## The corridor and the README
+
+| Item | The ruling | What the record holds today |
+|---|---|---|
+| 110, 111 | the closing hold's energy goes into position 2 and builds the copy; one energy, read from two sides | answers |
+| 336 | the energy stays in our universe | an answer |
+| 390 | position 2's face closes when the corridor holds nothing | a ruling |
+| 418, 422 | whatever falls in is the README, and the core delivers it to the bounce | rulings; 422 begins "let's assume it does" |
+| 508 | there is always a seed | a ruling; at 527 M asked for its size to be derived and proved |
+
+**When we come to it,** the first step is to finish this list, row by row against the register, and to mark which rows
+rest on each ruling.

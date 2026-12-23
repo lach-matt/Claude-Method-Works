@@ -179,6 +179,11 @@ give five copies. They give six if our plane's two sides are alike and separate,
 *[Item 669 (`POSITIVE-669.md`): if position 2's bulk is on the other side, the limit of 8.8 μm goes. The light field's
 height then comes mostly from inside our plane, which is not worked out.]*
 
+*[Item 670 (`INSIDE-670.md`): the other side is position 2's bulk, by M's ruling, and our plane's inside is worked out.
+The light field's height is 0.32 × the swing cubed if the leak follows the bend, so ℓ now hangs mostly on the swing. If
+gravity passes through our plane, as the six copies need, ℓ is at most 6.1 μm. That goes against 276 as the record
+carries it, and waits on M.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

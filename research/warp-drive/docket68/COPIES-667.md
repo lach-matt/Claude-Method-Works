@@ -144,7 +144,7 @@ So ℓ would lie between 0.667 nm and 8.8 μm, instead of 10.6. **That can be te
 field near the top of its swing, at least 123° from rest.
 
 *[Item 669: this limit holds for two sides of one size. With position 2's bulk on the other side it does not, and the
-window's own top rules.]*
+window's own top rules. Item 670: that top is 6.1 μm if gravity passes through our plane.]*
 
 **Corrected from 665:** I said an ℓ above 8.8 μm would mean exactly five copies. That holds only if each leak is
 carried once. If each of the six is carried twice, the longest ℓ is 10.1 μm. The second way of section 3 carries each

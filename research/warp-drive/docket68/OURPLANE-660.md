@@ -108,5 +108,6 @@ You ruled at 650 that each universe has its own leak. For universes with our ℓ
   strength is one "only if all the math supports it". The math allows it and does not single it out, so it is open.]*
 - Whether the separate field has spin 0.
 - What adds the second wave where position 2's bulk lies on the other side. *[Item 669: it has to make the
-  difference between the two sides' pulls, 1/ℓ² and 1/(2ℓ)².]*
+  difference between the two sides' pulls, 1/ℓ² and 1/(2ℓ)².]* *[Item 670: the other side is position 2's bulk, by M's
+  ruling. The inside of P3's plane is worked out in `INSIDE-670.md`.]*
 - The law of 653 is still a named reading. Neither field is in the register.

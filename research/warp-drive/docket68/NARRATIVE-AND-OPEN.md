@@ -173,7 +173,10 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   literature has the shape and the method, and warns that the angles between the walls are light fields too.]* *[Item
   669 (`POSITIVE-669.md`): positive geometry opens a way through. The other side of our plane can be position 2's bulk,
   and the six copies can still work, as three walls on our side and on position 2's. The price is the limit of 8.8 μm
-  and part of the light field's protection. Which picture holds waits on M.]*
+  and part of the light field's protection. Which picture holds waits on M.]* *[Item 670 (`INSIDE-670.md`): M ruled that
+  it is position 2's bulk. Our plane's inside is worked out, and the light field has a definite height, above zero. The
+  main unknown between us and ℓ is now the swing. The six copies need gravity to pass through our plane, which goes
+  against 276 as the record carries it, and waits on M.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

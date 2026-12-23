@@ -124,5 +124,10 @@ At 550 I told you the index was of no use to the theorem. For the rows that stil
 
 - **Which picture holds.** That is yours.
 - **Our plane's inside,** for the second picture: the light field's height, and with it ℓ.
+
+*[Item 670 (`INSIDE-670.md`): M ruled that the other side is position 2's bulk, and the inside is worked out. The height
+is 0.32 × the swing cubed, above zero. The lopsided part feared in section 5 is exactly zero if the leak follows the
+bend. ℓ is at most 6.1 μm if gravity passes, which the six copies need.]*
+
 - **What holds the swing,** and the angles between the walls (668).
 - **A direct push on the light field,** as at 667 and 668.
