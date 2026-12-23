@@ -153,7 +153,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 640 (can the second bulk constant be derived?).** You said the bulk needs a second constant
+**Where it stands, at item 641 (the multiverse as a closed index, and the bulk's pull).** You said the endless shape is
+the multiverse, and that another force pulls the whole bulk together (M-BULK-IS-MULTIVERSE, M-BULK-PULL). No status
+moves.
+- **The pull is in the shape already** (`PULL-641.md`, `lemmas/ell_pull.py`). It is the 8D bulk's one constant, shared by
+  every cell. Four walls push against it, and the offset is what is left: the last link of a chain of five constants.
+- **The multiverse index is closed** by The Method's own operator when its cells are written as that chain, and open when
+  they are written by their pushes.
+- **Cells hold themselves.** Pull and push cancel at every distance, so 640's missing holder is the pull. The offset's
+  size is still not derived, and σ stays the one free number.
+
+**Where it stood at item 640 (can the second bulk constant be derived?).** You said the bulk needs a second constant
 and asked whether we can derive it from what we have (M-SECOND-CONSTANT). No status moves.
 - **Its form, yes; its size, no** (`SECOND-640.md`, `lemmas/ell_second.py`). Given one new field and your 4+4 swap, the
   constant comes in steps of π divided by the cell's share of the outside space. Nothing we have sets that share.
@@ -1502,6 +1512,19 @@ M-SECOND-CONSTANT. No row rests on it; no status moves.
   neighbours balance only at a maximum.
 - **Named, not proved.** The field is new and its waves are not in c4; the swap as a symmetry; the 1-in-1,300
   cancellation.
+
+**Item 641: the multiverse as a closed index, and the bulk's pull** (M: "The shape you adopted is endless - its the
+multiverse …"). `PULL-641.md`; `lemmas/ell_pull.py` T0-T8, selftest 9/9, mutants 2/2. Carried as M's:
+M-BULK-IS-MULTIVERSE, M-BULK-PULL. No row rests on it; no status moves.
+- **The chain (computed, exact).** K₈ = 1/ℓ² + 3/a², K₇, K₆, K₅ = 1/ℓ², K₄ = −1/L_H²: the shared pull less one push at
+  each step. As accelerations the offset is push² − pull² (gr-qc/9706018).
+- **The closed index (computed).** One bulk's cells, by `tools/cypher.py`: by pushes E = 137 on 25 cells and 547 on 93;
+  by the nested constants, E = 0 on both. M's "transitions" 196 and item 123 are both right, in different coordinates.
+- **No holder needed (computed; READ).** With no offset, a second cell stands at any distance with every tension positive
+  (hep-th/9908186). This corrects 640, which had left the pull out.
+- **Not given.** The cell's share, and the offset's size: K₅/K₈ = 2e-40 and offset/K₅ = 2e-63, two near-balances.
+- **A disagreement in M's works.** `one_way_multiverse_theory_v4.pdf` has dark energy as inflow, which would change with
+  time; 639 has it as a constant.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

@@ -55,6 +55,9 @@ One step then gives the measured offset for **k between 1.77 and 1.91**, at each
 
 ## 5. What we have does not supply a share (computed; READ)
 
+*[Item 641 (`PULL-641.md`): this section left out the bulk's own pull. With it, cells stand at any distance and need no
+holder. The share itself is still not set.]*
+
 - **The adopted shape has none.** Its outside is endless, so a step is spread over endless space and is worth nothing.
   A share needs neighbours.
 - **A neighbour has to be held, or be far away in the depth.** One that is free to move changes gravity (Garriga and

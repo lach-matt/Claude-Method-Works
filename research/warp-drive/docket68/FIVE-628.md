@@ -93,6 +93,10 @@ quantum energy, so route A no longer derives ℓ, and route B, observation, is w
 of the outside space. Its size cannot, because nothing we have sets the share. With the share known, route A would
 open again.]*
 
+*[Item 641 (`PULL-641.md`): the offset is the last link of a chain of five bulk constants, the shared 8D pull less four
+pushes. That gives it a place without a new field. Its size is a near-balance of 2e-63, and ℓ comes from another one, of
+2e-40. Neither is explained.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.
