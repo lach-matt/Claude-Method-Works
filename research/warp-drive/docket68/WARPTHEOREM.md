@@ -169,7 +169,8 @@ status moves.
 - **What is owed now:** where the charges come from and how they arrive (SOURCEs, ARRIVALs, B4ds); how they leave
   (CLOSEs); the little magnetism that may reach position 2 (FACE2s); and what holds a large README's hole at its very
   end, 1.1 ℓ (I3, CLOSE, E1u), which 671 missed. The rest is 671's list.
-- **Waits on you:** whether the register's rows take these words and figures.
+- **Waits on you:** whether to work out a magnetic charge's weight with our plane's real thickness, which decides the hold
+  and the example; and then whether the register's rows take these words and figures.
 
 **Where it stood at item 675 (born magnetic, and a field for the bulk).** You asked whether a mouth could be born with
 magnetism (M-MOUTH-BORN-MAGNETIC), and suggested that if it can we look for a primordial magnetic field for the bulk
