@@ -67,7 +67,8 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"window.{0,12}top.{0,20}13\.964", 624), (r"which the theorem does not\s+describe", 658),
               (r"Its size needs the plane's\s+inside", 658), (r"1\.5×10⁹ GeV if ours", 659),
               (r"Whether our plane is of the register", 660), (r"which is yours to rule", 660),
-              (r"The\s+value the later work uses as its example", 663), (r"A cause for the step, or a measurement", 663))
+              (r"The\s+value the later work uses as its example", 663), (r"A cause for the step, or a measurement", 663),
+              (r"Which kind it is waits on you", 664), (r"If you rule for the constant kind", 664))
 
 
 def words():

@@ -79,6 +79,9 @@ strength one, and by 15 percent at the top.
 | the reach of the other three walls (638) | at least 6 times too heavy. The theorem's smallest hole needs that reach to be very short |
 | gravity itself | with nothing else in the bulk, gravity makes no smooth plane |
 
+*[Item 664 (`LIGHT-664.md`): M's light field stands beside it, as far below the separate field's scale as Planck's energy
+is above it.]*
+
 So it is a new field. If it exists, a collider would see energy going missing above its mass, because the field can
 leave our plane into the bulk. That is a search, not something seen.
 

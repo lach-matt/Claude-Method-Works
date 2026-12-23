@@ -42,6 +42,8 @@ I repeated their calculation. It gives back their three printed constants to fou
 
 *[Item 663 (`FOURTH-663.md`): if offsets come in whole steps, 0, 1, 4, 9 … times ours, then 35 % of observers find ours,
 counting the steps above zero.]*
+*[Item 664 (`LIGHT-664.md`): the offset is a light field's, with no steps. Spread evenly over universes, that gives 11 %
+at 8.24 μm and 15 % at the window's top.]*
 
 So our offset is on the small side but not strange. The alternative is a number 63 decades below its natural size, with
 no reason at all.

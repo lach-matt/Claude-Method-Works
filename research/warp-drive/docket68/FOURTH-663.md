@@ -5,6 +5,9 @@ M, 663: "Yes, look for a cause for the step. All of this suggests yet another fi
 Carried as M-STEP-CAUSE, a direction, and M-ANOTHER-FIELD, a proposal to be tested. Instrument: `lemmas/ell_fourth.py`
 (U0-U9, selftest 9/9, mutants 2/2). No register row changes.
 
+*[Item 664 (`LIGHT-664.md`): M rules that the fourth field is a weak, light one, the kind of section 5, and not the
+constant kind. So sections 3, 4 and 6 are set aside, with the steps and the 117 μm. Sections 1 and 2 stand.]*
+
 **In short.**
 - **Your proposal holds up, and for a reason I had missed.** With only the three fields we have, every universe in our
   bulk would be exactly alike. You ruled at 650 that each has its own number. So something else has to differ between
@@ -102,7 +105,8 @@ Data can tell the two apart. DESI saw signs of change, at 2.8 to 4.2 sigma. In 2
 - one new analysis calls that signal "fragile and specification-dependent" (READ, arXiv:2607.28918, abstract);
 - another finds 2.4 sigma for a change (READ, arXiv:2611.34650, abstract).
 
-So a constant is allowed today. If the change is confirmed, the fourth field is the rolling kind.
+So a constant is allowed today. If the change is confirmed, the fourth field is the rolling kind. *[Item 664: M
+chose this kind, on the energy conditions.]*
 
 ## 6. What it would change in your rulings
 

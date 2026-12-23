@@ -163,7 +163,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   exactly. How much there is, and â„“, are one unknown: find either and the other follows.]* *[Item 663
   (`FOURTH-663.md`): M proposed a fourth field. It is needed, because with three every universe in our bulk would be
   alike. A field that is constant in each universe, and changes in steps at the edges, fits. Our dark energy would be
-  its first step. Whether it is that kind waits on M.]*
+  its first step. Whether it is that kind waits on M.]* *[Item 664
+  (`LIGHT-664.md`): M rules it a light field instead, one that moves. It is still rolling, and our dark energy is what
+  is left of its height. One day it stops pushing and starts to pull.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

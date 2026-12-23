@@ -62,6 +62,7 @@ A push or the pull would have to change. That takes a field that sets them, and 
 light field in the bulk. If DESI's change is confirmed, that field is what to look for, or a drifting share (640).
 *[Item 663 (`FOURTH-663.md`): M proposes a fourth field. If the dark energy is constant it is 639's; if it changes, a
 rolling one.]*
+*[Item 664 (`LIGHT-664.md`): M rules it the light, rolling kind. It is this field between push and pull.]*
 
 ## 6. Limits
 

@@ -153,7 +153,23 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 663 (a cause for the step: a fourth field).** You asked for a cause for the step and proposed
+**Where it stands, at item 664 (the fourth field is a light one).** You ruled that the fourth field is weak and light,
+and asked for the two energy conditions, SEC and WEC, to be considered (M-FOURTH-LIGHT, M-SEC-AND-WEC,
+M-HEAVY-LIGHT-PAIR). No status moves.
+- **The conditions pick your field** (`LIGHT-664.md`, `lemmas/ell_light.py`). A constant energy keeps one and breaks the
+  other, always. A moving field can go between them. 663's constant kind is set aside, with its steps and its 117 μm.
+- **It sets how far our leak is from balance,** so 649, 650 and 657 stand as you ruled them. The step of 662 is there
+  because our light field has not finished rolling. Its lowest point is 29 times our dark energy below zero.
+- **It is weak:** one Planck unit of it moves the leak by at most 1/39 at the window's top and 1/103 at 8.24 μm.
+- **The second leak is now 2.66** at 8.24 μm, with the light field's own waves in the balance.
+- **It predicts change.** For a slope of 1, w is −0.87 today. The light field stops pushing in 14 billion years, and
+  our universe stops growing in 28. DESI's analysis leaves such fields open (READ, 2503.14743).
+- **All 95 rows stand.** Three name the dark energy, and none needs it constant. G does not change.
+- **Open:** ℓ, and the step with it; why the light field is so weak, and where it started; its law has to move the leak
+  and the separate field's mass together; gravity's hold (639) once the offset is negative; the heavy field's
+  strength; both fields' spin; the second wave beside position 2; and the law, a named reading.
+
+**Where it stood at item 663 (a cause for the step: a fourth field).** You asked for a cause for the step and proposed
 another field (M-STEP-CAUSE, M-ANOTHER-FIELD). No status moves.
 - **The proposal holds up** (`FOURTH-663.md`, `lemmas/ell_fourth.py`). Since 660 all three fields have one law for the
   whole bulk, the separate field's leak included. So with them alone every universe in our bulk would be alike, against
@@ -1979,6 +1995,23 @@ M-ANOTHER-FIELD, a proposal. No row changes.
 - **Its waves (computed; READ: hep-th/0010171).** In five dimensions one massless scalar's, which move the leak to 2.669.
 - **Rolling instead (computed; READ: 2607.28918, 2611.34650).** Lighter than 1.4e-33 eV, with a slope of 1.05 in Planck
   units for DESI's w₀. The 2026 papers leave a constant open.
+
+**Item 664: the fourth field is a light one** (M: "Its a weak/light field....consider that we have both SECs and WECs. A
+heavy field suggests that the fourth field is likely a weak field"). `LIGHT-664.md`; `lemmas/ell_light.py` I0-I10,
+selftest 9/9, mutants 2/2. Carried as M's: M-FOURTH-LIGHT, a ruling, with M's "likely"; M-SEC-AND-WEC, a direction;
+and M-HEAVY-LIGHT-PAIR, a reason. No row changes.
+- **The conditions (computed, exact; the record).** A constant r has WEC part r and SEC part −2r. A field with motion K
+  and height U has K + U and 4K − 2U. The heavy field has SEC part −2V/3: it pushes on our plane and pulls in the bulk.
+- **The ladder (computed, exact).** Heavy (3g/8π)^(1/4)√(E_P E), separate E = ħc/ℓ, expansion √(c₄/6π) E²/E_P. The
+  light field's mass is 3e-34 eV at 8.24 μm.
+- **Its height (computed).** c₄ along 649's tie with six massless parts: zero at 2.6685, −0.348 at 3.21. Ours is
+  2.6588.
+- **Its weakness (computed).** 1/39 of the leak per Planck unit at the top, 1/103 at 8.24 μm, falling as ℓ⁴.
+- **Its future (computed).** Slope 1: w₀ −0.874, 10 percent denser at z = 0.4 and 15 at z = 1; push ends in 14 Gyr,
+  height zero in 20, own energy zero in 26, growth ends in 28. Slope 0.6: 37, 45, 54, 54.
+- **The data (READ: 2503.14743).** Better than a constant by 1.6 to 7.1 in χ², worse than a dip below w = −1, "cannot
+  yet be ruled out".
+- **The population (computed).** 11 percent of 642's observers at 8.24 μm see as little as we do, 15 at the top.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

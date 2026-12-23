@@ -165,6 +165,10 @@ are one unknown. Finding a cause for it would be a new way to ℓ. Our plane's t
 The dark energy would then come from it and say nothing about ℓ, so route A would no longer lead to ℓ, and route B or the
 heavy field's mass would. It waits on M's ruling.]*
 
+*[Item 664 (`LIGHT-664.md`): M rules the fourth field a light one. It sets our leak's distance from balance, so the dark
+energy still ties the step to ℓ, and route A stays open. A measured change in the dark energy would give how fast the
+light field rolls, not ℓ.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.
