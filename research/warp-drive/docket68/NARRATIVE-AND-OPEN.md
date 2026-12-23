@@ -111,7 +111,11 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   classical offset" does not fix ℓ by itself; it needs a scale, and σ's freedom becomes that scale's (FIVE-628.md
   section 1).]* *[Item 630: explored in full in `SCALE-630.md`. Read as a resolution cutoff at the pixel itself, the
   graviton gives a positive offset with ℓ = 15.25 μm, 1.44 times the window's top; the window needs the scale within
-  3 % of a definite multiple of the pixel. M's reading is carried as M-OBS-LAW.]*
+  3 % of a definite multiple of the pixel. M's reading is carried as M-OBS-LAW.]* *[Item 631: derived from the pixel
+  (`PIXEL-631.md`): the 4D witness's scale is 2.9 to 6.0 times 1/ℓ, and the offset anti-de Sitter. Under item 630's
+  split no witness on the plane gives a positive offset at any resolution. The 15.25 μm above is a bulk resolution
+  of cells 2.5 to 3.4 pixels across that counts the bulk's terms. So for the story, the dark energy is not yet
+  explained by the graviton alone at one loop.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

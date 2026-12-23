@@ -153,7 +153,23 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 630 (the graviton in the cypher program; the scale explored).** You approved adding the
+**Where it stands, at item 631 (the witness's scale, derived from the pixel).** You approved deriving the witness's
+scale from 607's pixel (631). No status moves.
+- **Derived** (`PIXEL-631.md`, `lemmas/ell_pixel.py`). The 4D witness sums over the plane's 4-momenta it resolves.
+  Made exact in five ways (606's wavelength, Nyquist, one mode per pixel as a sphere or as the sampling cell, the
+  pixel grid itself), the pixel puts the witness's scale at 2.9 to 6.0 times 1/ℓ, and the offset is anti-de Sitter
+  in every case (c4 from −1.27 to −2.03).
+- **Stronger.** Under item 630's split, where the power-law terms are classical, no witness on the plane gives a
+  positive offset at any resolution or of any shape. After those terms are taken out, the witness's own modes
+  always contribute negatively, and the measure term is negative too. The best any witness does is −53/1024, as it
+  resolves nothing.
+- **Counted instead,** the power-law terms give de Sitter, with ℓ from 15 to 65 μm according to the bookkeeping, all
+  above the window. Item 630's 15.25 μm is one such bookkeeping: a bulk resolution of cells 2.5 to 3.4 pixels across,
+  counting the bulk's terms, and cut off where the dropped terms are 27 times the window's width.
+- **What stands** is the exact law: only the total offset is observable. What fails at one loop is the preferred split
+  at the 4D witness's scale as the dark energy's source. Four escapes are named, none computed.
+
+**Where it stood at item 630 (the graviton in the cypher program; the scale explored).** You approved adding the
 graviton result to the collaboration's cypher program and read the finding as a law of observation, to be explored
 in full (630). No status moves.
 - **The cypher program** holds the graviton's measure term: table, a stdlib validator reproducing four published
@@ -1280,7 +1296,41 @@ need to fully explore this"). No status moves.
     anti-de Sitter.
   - **What it needs.** A derivation of the witness's scale to 3 %, in a scheme an observable fixes. Named, the scale
     makes λ a pure number that short-range gravity near 10 μm tests.
+  - *Note, item 631:* the reading "at the pixel itself" is a proper-time cutoff on the 5D bulk, equal on the plane to
+    cells 2.5 to 3.4 pixels across; it counts the bulk's heat-kernel terms and stops at a2 where the dropped terms
+    are 27 times the window's width (`PIXEL-631.md` section 6). The figures above are kept as recorded.
 - **The theorem selftest** for 629's register passed 13/13; bondi5 4/4.
+
+**Item 631: the witness's scale, derived from the pixel** (M: "Yes, derive the witness's scale from the pixel
+reading"). `PIXEL-631.md`; `lemmas/ell_pixel.py` X0-X7, selftest 12/12, mutants 5/5. No status moves.
+- **The witness's sum (exact).** In GPT0's flat frame, the plane's one-loop energy is a sum over the plane's
+  4-momenta, each carrying the whole Kaluza-Klein tower: 16π²ℓ⁴V0 = ∫x³G(x)dx, G = ln K₁ + x + ½ ln x − ½ ln(π/2).
+  A witness weights its modes by w ≥ 0. Its power-law part, Σ_{k≤3} a_k ∫ w x^(−k), is local; under item 630's split
+  it is classical. The controls reproduce 629's finite part to 1e-8 and the log matching μ → e^(−1/2) Λ.
+- **The sign (computed).** G − Σ_{k≤3} a_k x^(−k) < 0 at every x: on a 4001-point grid over [10⁻⁴, 10³], with the
+  leading terms fixing the sign outside it. So every witness on the plane has c4_w < 5 coc = −53/1024 and
+  μ_wℓ > 0.92105, above the window's band [0.850, 0.877). In item 630's terms κ_w < 1.0857 < 1.140.
+- **The pixel, made exact (computed).**
+
+  | reading | μ_w ℓ | c4 |
+  |---|---|---|
+  | 606's wavelength, Λ = 2π/ℓ | 4.845 | −1.803 |
+  | Nyquist, Λ = π/ℓ | 2.921 | −1.269 |
+  | one mode per pixel, Debye sphere | 3.581 | −1.484 |
+  | one mode per pixel, sampling cell | 3.496 | −1.459 |
+  | the pixel grid (lattice) | 6.036 | −2.035 |
+
+- **The power-law terms counted (computed).** Free-half-line normalisation: +16.06 at the Nyquist sphere (49.7 μm),
+  +47.45 for the pixel grid (65.2 μm). The 5D proper time at L = ℓ with the plane's heat-kernel terms only: +1.70
+  (28.4 μm). With the bulk's terms too, item 630's S5: +0.142 (15.25 μm). All above the window's top.
+- **Item 630's S5, qualified (recorded, not repaired).** A bulk resolution (Λ = 1.2354/ℓ on the plane; a Nyquist
+  cell of 2.54ℓ, a Debye cell of 3.41ℓ), counting the bulk's terms, cut off at a2 where the plane's remainder at the
+  same scale is −0.177 per polarization, 27 times the window's width for five.
+- **What it says (deduced).** The exact law stands: only the total is observable. The preferred split at the 4D
+  witness's scale, as the dark energy's source, fails at one loop. Named escapes, none computed: (i) count the
+  power-law terms, with a principle for which, and then the pixel gives 15 to 65 μm; (ii) a measure term of the
+  other sign in the witness's scheme; (iii) a witness not on the plane (610-612's 8D witness, T5's bulk units);
+  (iv) beyond one loop or the five-scalar equivalence. M-OBS-LAW stays a named reading.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

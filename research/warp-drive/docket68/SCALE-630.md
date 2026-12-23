@@ -37,6 +37,9 @@ first part above is that relativity, applied to the offset.
   - the tie sits at κ = 1.14899.
 
   The band is 3.20 % wide. That width is the same in every scheme, because it is set by the logarithm's coefficient.
+
+  *[Item 631 (`PIXEL-631.md` section 3): no witness on the plane realises this band. Under this split every witness
+  that weights its modes positively has κ_w < 1.0857.]*
 - **As a fixed length X.** If the offset vanishes at a fixed length X, then ℓ = X/κ with κ in that band. ℓ is in the
   window exactly for 0.761 nm < X ≤ 12.482 μm.
 
@@ -77,6 +80,11 @@ A witness who resolves down to L sees only modes longer than L. The proper-time 
 - **The window** needs L/ℓ in (0.9451, 0.9568], a resolution 4.3 to 5.5 % finer than the pixel.
 - **Read the pixel as a diffusion length** instead, 2√t = L. Then c4 = −7.58, strongly anti-de Sitter. "Resolution"
   has to be defined to a few per cent before the reading predicts anything.
+
+*[Item 631 (`PIXEL-631.md` section 6): the proper-time cutoff at L = ℓ is a resolution of the 5D bulk; on the plane
+it equals cells 2.5 to 3.4 pixels across, not one. It counts the bulk's heat-kernel terms, which renormalise ℓ and
+G₅, and it stops at a₂ where the dropped terms are 27 times the window's width. The figures in this section are kept
+as recorded; derived from the pixel on the plane, the offset is anti-de Sitter.]*
 
 ## 5. What this says, and what a law would need
 

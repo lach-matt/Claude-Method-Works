@@ -61,6 +61,12 @@ happened, because step 4 assumed the graviton's c4 is a number. It is not.*
 Only the total offset is observable; its split is relative to the witness's scale. Naming the scale turns σ into a
 pure number κ, and the window needs κ within a 3 % band. No scale of the theory the record names falls in it.]*
 
+*[Item 631: the scale derived from 607's pixel (`PIXEL-631.md`). The pixel, made exact in five ways, puts the 4D
+witness's scale at 2.9 to 6.0 times 1/ℓ, and the offset is anti-de Sitter. Under the split above, where the
+power-law terms are classical, no witness on the plane reaches the band at any resolution: its own modes always pull
+the offset down. Route A at one loop therefore needs one of four named escapes, the nearest a witness that is not on
+the plane (610-612).]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.
