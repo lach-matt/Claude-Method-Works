@@ -109,7 +109,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   renormalization scale: at the bulk's own scale it is anti-de Sitter, and ℓ falls in the window only if the
   classical offset vanishes at μℓ between 0.850 and 0.877. No scale the record names does that. So at one loop "no
   classical offset" does not fix ℓ by itself; it needs a scale, and σ's freedom becomes that scale's (FIVE-628.md
-  section 1).]*
+  section 1).]* *[Item 630: explored in full in `SCALE-630.md`. Read as a resolution cutoff at the pixel itself, the
+  graviton gives a positive offset with ℓ = 15.25 μm, 1.44 times the window's top; the window needs the scale within
+  3 % of a definite multiple of the pixel. M's reading is carried as M-OBS-LAW.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

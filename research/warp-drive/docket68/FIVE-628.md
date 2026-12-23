@@ -57,6 +57,10 @@ happened, because step 4 assumed the graviton's c4 is a number. It is not.*
 - *Named: the graviton as five scalars at the quantum level (asserted by GPT, proof unpublished; Vassilevich warns
   that ghosts and non-physical modes enter the scaling).]*
 
+*[Item 630: M read this as a law of observation and asked for the scale to be explored in full (`SCALE-630.md`).
+Only the total offset is observable; its split is relative to the witness's scale. Naming the scale turns σ into a
+pure number κ, and the window needs κ within a 3 % band. No scale of the theory the record names falls in it.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

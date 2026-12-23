@@ -153,7 +153,18 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 629 (four corrections carried; σ begun).** You approved carrying 628's corrections and
+**Where it stands, at item 630 (the graviton in the cypher program; the scale explored).** You approved adding the
+graviton result to the collaboration's cypher program and read the finding as a law of observation, to be explored
+in full (630). No status moves.
+- **The cypher program** holds the graviton's measure term: table, a stdlib validator reproducing four published
+  constants exactly, ten tests, and the four works in the bibliography index and graph (collaboration PR #54).
+- **The scale** (`SCALE-630.md`, `lemmas/ell_scale.py`). Only the total offset is observable; its split is relative
+  to the witness's scale, which is exact. For "no classical offset at the witness's scale" to give a positive dark
+  energy inside the window, that scale must sit within 3 % of a definite multiple of the pixel. No scale of the
+  theory that the record names does. Read as a resolution cutoff at the pixel itself, ℓ = 15.25 μm, 1.44 times the
+  window's top. Your reading is carried as M-OBS-LAW, a named reading.
+
+**Where it stood at item 629 (four corrections carried; σ begun).** You approved carrying 628's corrections and
 starting with σ (629). None moves a status; the counts stand at 95 rows, 66 PROVED, 16 PROVED on QB, 6 DEFINITION, 7
 COMPUTED-THEORIZED.
 - **Theorem M** is PROVED in the N1* session (D632), its repairs read; SOURCE's basis line says so.
@@ -1234,6 +1245,37 @@ survey (`FIVE-628.md`). No status moves.
   - **Named, not proved.** The five-scalar equivalence at the quantum level (asserted by GPT, its proof
     unpublished; Vassilevich notes that ghosts and non-physical modes enter the scaling); one loop; the band's
     place is scheme-dependent. No row changes.
+
+**Item 630: the graviton into the cypher program, and the scale explored** (M: "should I add the graviton result to
+the collaboration's cypher program - yes"; "So "no classical offset" fixes ℓ only once a scale is named - this
+sounds like a law of observation"; "Do you want to name the scale at which "no classical offset" holds - yes, we
+need to fully explore this"). No status moves.
+- **The cypher program (M-CYPHER-GRAVITON).** Collaboration PR #54, `research/graviton-measure-term-2026-12-23`:
+  - `research/cypher-vacuum-energy-graviton.v0.1.json`, the table;
+  - `computational/graviton_measure_term.py`, a stdlib validator and a new acceptance check. It reproduces MNSS's
+    two rows, GPT 2003's minimal row and GPT 2000's graviton constant exactly, checks zeta(0) = −a4, and recomputes
+    the finite part by quadrature (to 1e-9 of a 30-digit evaluation);
+  - ten tests; the four works in the bibliography index and the typed graph, with the calculation and its open
+    hypothesis;
+  - acceptance 34/34, 1,130 tests. The four works' identities were checked at their arXiv listings; three DOIs I had
+    guessed were wrong, and the checked ones are entered.
+- **The scale (M-OBS-LAW, M-SCALE-EXPLORE).** `SCALE-630.md`; `lemmas/ell_scale.py` S0-S7, selftest 8/8, mutants
+  4/4.
+  - **Exact.** ρ_obs = σ_cl(μ) + ρ_q(μ). The graviton's part runs by −135/128 per 16π²ℓ⁴, the tension's runs back,
+    and the total does not run. The split is relative to the witness's scale; only the total is observable.
+  - **Naming the scale.** With μ_w = 1/(κℓ), λ becomes a pure number and σ becomes κ. A positive offset needs
+    κ > 1.14033; the window needs κ in (1.14033, 1.17678], a band 3.2 % wide in every scheme. A fixed length X
+    instead gives ℓ = X/κ, inside the window for 0.761 nm < X ≤ 12.482 μm.
+  - **The named scales.** Ten shorter scales give anti-de Sitter: l_P, the bit cells, l₅, λ_P, 6 l₅, r_h, ℓ/6, ℓ/3
+    and ℓ. Four longer ones put ℓ above the window: 2ℓ 21.80 μm, L_DE 25.78, 1 mm 33.83, the Hubble length 72.79.
+    The window's own top gives 9.14 μm, but it is a bound, not a scale of the theory.
+  - **A physical reading (606, 607).** A witness resolving down to L, as a proper-time cutoff. The heat-kernel
+    coefficients were checked on the S² hemisphere and the unit disk. At the pixel itself, ℓ = 15.25 μm (λ = 0.1731),
+    1.44 times the window's top. The window needs L/ℓ in (0.9451, 0.9568]. Read as a diffusion length, the reading is
+    anti-de Sitter.
+  - **What it needs.** A derivation of the witness's scale to 3 %, in a scheme an observable fixes. Named, the scale
+    makes λ a pure number that short-range gravity near 10 μm tests.
+- **The theorem selftest** for 629's register passed 13/13; bondi5 4/4.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
