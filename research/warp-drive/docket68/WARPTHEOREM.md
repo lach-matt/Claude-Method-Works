@@ -153,7 +153,16 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 654 (the separate field, taken up again).** You kept the one light cone, set gravity's own
+**Where it stands, at item 656 (the leak and the strength of gravity as one constant).** You corrected the board on 587
+(universes may share a Planck length, M-PLANCK-MAY-SHARE) and ruled the leak and G the same (M-LEAK-IS-G). No status
+moves.
+- **For gravity it is exact, and it was here already** (`CONSTANT-656.md`, `lemmas/ell_oneconstant.py`). G = G₅ × (1/ℓ):
+  the strength of our gravity is how much of the bulk's leaks in. Nothing is added to the plane, so the light cone holds.
+- **The separate field's leak is a second number.** With one mass everywhere it could be the same one, but the field
+  would then be unstable in position 2's bulk, whose ℓ is twice ours (B6).
+- **The two leaks are 201's two numbers:** 1/ℓ is σ, and the field's 2.48 is the offset. ℓ is still open.
+
+**Where it stood at item 654 (the separate field, taken up again).** You kept the one light cone, set gravity's own
 leak to zero, and went back to the separate field of 649 as the one that leaks (M-NO-GRAVITY-LEAK). No status moves.
 - **The dictionary is as it was:** G₅ = Gℓ, σGℓ² = 3/(4π), the window's top at 10.607 μm. The leak of 7.4 is set aside.
 - **The field passes** (`RESTORE-654.md`, `lemmas/ell_separate.py`). It keeps to the light cone, and each universe can
@@ -1787,6 +1796,17 @@ changes.
   plane, so a small hole's life goes from 8.57e14 to 8.54e14 clocks. The write, 8.63e14, does not move.
 - **The weak point (computed).** Nine pieces, up to 23, cancel to −1.05 in the running. Cut apart by a factor of 3 they
   move c₄ by up to 65. The relation between M² and b does not depend on that.
+
+**Item 656: the leak and the strength of gravity as one constant** (M: "both, they are the same."). `CONSTANT-656.md`;
+`lemmas/ell_oneconstant.py` S0-S7, selftest 6/6, mutants 2/2. Carried as M's: M-PLANCK-MAY-SHARE, a correction;
+M-LEAK-IS-G, a ruling. No row changes.
+- **Gravity's leak (computed, exact).** Its wave has the share 1/ℓ at our plane, so G = G₅/ℓ, l_P² = l₅³/ℓ and σ =
+  3c⁴/(4πG₅ℓ) are one number. No term of the plane's own, so 653's bending wave is absent.
+- **587 (the record; computed).** 1/ℓ² = K₈ − 3/a² (641), each universe's own walls. ℓ varies, and can be shared.
+- **The separate field (computed; the record).** With one fixed mass the law ties b to ℓ: ℓ = 1.6416 ħ/(mc), and 90 % of
+  observers would find G up to 11 % stronger. At k_R = k_L/2 (B6) its mass² is −10.8/ℓ², under −4. So M² goes with each
+  bulk's own ℓ, and b is a second number.
+- **201 (deduced).** Its two numbers are the two leaks.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

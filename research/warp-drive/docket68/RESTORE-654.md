@@ -48,10 +48,11 @@ is the same kind of explanation that 651 gave for gravity's leak.
 
 ## 4. Each universe its own leak (computed)
 
-The field's mass belongs to the bulk, and every universe shares it. The leak belongs to each plane. With the walls to
-stop the running, a universe's offset passes through zero at a leak just below ours, by 0.0005. Below that point the
-offset is negative. Observers would mostly find a leak within 0.064 above it. So 642's explanation of the offset works
-with this leak too.
+The field's mass belongs to the bulk, and every universe shares it. *[Item 656 (`CONSTANT-656.md`): shared as a number
+of 1/ℓ², each bulk with its own ℓ. One fixed mass would be unstable in position 2's bulk.]* The leak belongs to each
+plane. With the walls to stop the running, a universe's offset passes through zero at a leak just below ours, by
+0.0005. Below that point the offset is negative. Observers would mostly find a leak within 0.064 above it. So 642's
+explanation of the offset works with this leak too.
 
 At 650 I said universes with different leaks could not share one field. That was wrong: they can, and their offsets then
 differ.

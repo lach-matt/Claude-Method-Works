@@ -140,6 +140,9 @@ bulk field, which passes the test and leaves the rows alone.]*
 Its leak and mass follow from two demands, 2.488 and −2.695/ℓ², for a plane with no thickness. Whether that survives a
 real thickness is the next question. ℓ is still open.]*
 
+*[Item 656 (`CONSTANT-656.md`): M rules the leak and G the same. For gravity that is exact: G = G₅ × (1/ℓ), so ℓ is how
+much of the bulk's gravity leaks in. The separate field's leak is a second number, and the two are 201's.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

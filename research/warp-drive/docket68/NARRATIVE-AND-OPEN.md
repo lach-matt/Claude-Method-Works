@@ -148,7 +148,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   would let a ripple of our plane outrun light near small bodies, which M's one light cone forbids. A separate field
   that leaks, as M first ruled at 649, does not. The choice is M's.]* *[Item 654
   (`RESTORE-654.md`): M chose the light cone. The primordial field is again a separate field beside gravity, and our
-  universe's own number is how much of it leaks in. The rows stand.]*
+  universe's own number is how much of it leaks in. The rows stand.]* *[Item 656
+  (`CONSTANT-656.md`): gravity leaks too. The strength of our gravity is how much of the bulk's reaches our plane. So
+  our universe has two leaks, one that makes its gravity and one that makes its dark energy.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.
