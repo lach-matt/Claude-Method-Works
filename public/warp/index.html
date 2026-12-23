@@ -1,14 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="only light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-d5bbuf+Bgrq2vNvb0Rlu93i227vqBfO6YuWxGp/TwmU='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <!-- made by tools/warpmap.py, never by hand: map at commit 61d903e80f11c9c875644a54e2a858fd12703224, 2026-12-23T06:30:45Z, md5 d79b169730ac2c4b527aa3c11bfdfcee -->
 <meta name="description" content="The warp chain from start to finish: what happens at each stage of the trip, what decides it, and what is still open, updated as the research moves.">
 <link rel="canonical" href="https://lach-matt.github.io/Claude-Method-Works/warp/index.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%272%27 y=%272%27 width=%2728%27 height=%2728%27 rx=%273%27 fill=%27%231f4e8c%27/%3E%3Ctext x=%2716%27 y=%2722%27 text-anchor=%27middle%27 font-family=%27Georgia,serif%27 font-size=%2717%27 font-weight=%27600%27 fill=%27%23ffffff%27%3EM%3C/text%3E%3C/svg%3E">
-<style>.mi-bar { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 18px; padding: 10px 20px; font-size: 14px; background: var(--surface, Canvas); border-bottom: 1px solid var(--rule, GrayText); } .mi-bar a { color: var(--ink, CanvasText); } .mi-bar .mi-name { font-weight: 600; text-decoration: none; }</style>
+<script>
+(function () {
+  var root = document.documentElement;
+  function follow() {
+    try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') root.setAttribute('data-theme', t); } catch (e) { /* none */ }
+  }
+  follow();
+  addEventListener('pageshow', function (e) { if (e.persisted) follow(); });      // back to a page the browser kept
+  addEventListener('storage', function (e) { if (e.key === 'theme') follow(); });   // changed in another tab
+  addEventListener('DOMContentLoaded', function () {
+    var b = document.querySelector('.mi-bar .mi-theme');
+    b.hidden = false;
+    b.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) { /* private window */ }
+    });
+  });
+})();
+</script>
+<style>.mi-bar { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 18px; padding: 10px 20px; font-size: 14px; background: var(--surface, Canvas); border-bottom: 1px solid var(--rule, GrayText); } .mi-bar a { color: var(--ink, CanvasText); } .mi-bar .mi-name { font-weight: 600; text-decoration: none; } .mi-bar .mi-tools { display: flex; align-items: center; gap: 10px; } .mi-bar .mi-theme { margin: -8px -10px -8px 0; min-width: 36px; min-height: 36px; padding: 0; border: 0; border-radius: 6px; background: transparent; color: var(--ink, CanvasText); font: inherit; font-size: 21px; line-height: 1; cursor: pointer; } .mi-bar .mi-theme:hover { background: var(--sunk, transparent); }</style>
 <!-- map d79b169730ac2c4b527aa3c11bfdfcee --><title>Warp Chain Map · The Master Index</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -268,7 +289,7 @@ details.rows > summary .rs { font-weight: 700; }
 
 </style></head>
 <body>
-<nav class="mi-bar" aria-label="Site"><a class="mi-name" href="../index.html">The Master Index</a><a href="../index.html">Open the explorer</a></nav>
+<nav class="mi-bar" aria-label="Site"><a class="mi-name" href="../index.html">The Master Index</a><span class="mi-tools"><a href="../index.html">Open the explorer</a><button type="button" class="mi-theme" aria-label="Toggle light or dark theme" title="Toggle theme" hidden>◐</button></span></nav>
 <!-- map d79b169730ac2c4b527aa3c11bfdfcee -->
 <div class="shell">
   <nav class="toc" aria-label="On this page">

@@ -669,11 +669,11 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the Warp page, from its butto
   const w = await p.evaluate(() => { const ids = new Set([...document.querySelectorAll('[id]')].map((x) => x.id)), d = document.querySelector('meta[name=description]').content.length;
     const inner = [...document.querySelectorAll('a[href^="#"]')].map((x) => x.getAttribute('href').slice(1));
     return { url: location.href, lang: document.documentElement.lang, title: document.title, h1: [...document.querySelectorAll('h1')].map((x) => x.textContent), desc: d,
-      canonical: document.querySelector('link[rel=canonical]').href, scripts: document.scripts.length, mode: document.compatMode, robots: !!document.querySelector('meta[name=robots]'),
+      canonical: document.querySelector('link[rel=canonical]').href, scripts: [...document.scripts].map((s) => s.parentElement.tagName + (s.src || '')), mode: document.compatMode, robots: !!document.querySelector('meta[name=robots]'),
       inner: inner.length, broken: inner.filter((x) => !ids.has(x)), wide: document.documentElement.scrollWidth > innerWidth, words: document.body.innerText.length }; });
   ok('it opens the map at an address of its own, which it names as canonical and lets a search engine list', w.url === B + 'warp/index.html' && w.canonical === w.url && !w.robots, w);
   ok('the page has lang "en", its title with the site\'s name, a description of 25 to 160 characters and one <h1>', w.lang === 'en' && / \u00b7 The Master Index$/.test(w.title) && w.desc >= 25 && w.desc <= 160 && w.h1.length === 1 && w.mode === 'CSS1Compat', w);
-  ok('it carries no script, every link within it finds its place, and it is no wider than the screen', w.scripts === 0 && w.inner > 0 && !w.broken.length && !w.wide && w.words > 2000, w);
+  ok('it carries one script, its shell\'s own, every link within it finds its place, and it is no wider than the screen', JSON.stringify(w.scripts) === '["HEAD"]' && w.inner > 0 && !w.broken.length && !w.wide && w.words > 2000, w);
   const heard = p.listeners('console'); p.removeAllListeners('console');   // the refusal below is reported on the console, and is the point
   const ran = await p.evaluate(() => { const s = document.createElement('script'); s.textContent = 'window.__ran = 1'; let refused = false;
     let n = 0; document.addEventListener('securitypolicyviolation', () => { refused = true; n++; }); document.head.appendChild(s);
@@ -684,6 +684,36 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the Warp page, from its butto
   for (const f of heard) p.on('console', f);   // and from here on an error on the console counts again
   await Promise.all([p.waitForNavigation(), p.click('.mi-bar a:text-is("Open the explorer")')]); await W(p, 2500);
   ok('its link back opens the explorer', p.url() === B + 'index.html#/' && await p.evaluate(() => !!document.querySelector('#btn-warp')), p.url());
+});
+
+// its light and dark: light until the reader says otherwise, whatever the device is set to, and one choice with the
+// explorer's. The browser here keeps no page to go back to, so that return is told to the page as a browser tells it
+for (const vp of [DESK, PHONE]) scenario('pages', `the Warp page's light and dark, one choice with the explorer's, at ${vp.width} px`, async ({ open, ok, W }) => {
+  const p = await open(vp, vp === PHONE); await p.emulateMedia({ colorScheme: 'dark' }); await p.goto(B + 'warp/index.html'); await W(p, 600);
+  const tone = () => p.evaluate(() => { const lum = (s) => { const [r, g, b] = s.match(/[\d.]+/g).map(Number); return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255; }, css = (q) => getComputedStyle(document.querySelector(q));
+    const at = [css('body').backgroundColor, (document.querySelector('.mi-bar') ? css('.mi-bar') : css('header')).backgroundColor, css('h1').color].map(lum);
+    return { is: at[0] > 0.85 && at[1] > 0.85 && at[2] < 0.3 ? 'light' : at[0] < 0.2 && at[1] < 0.2 && at[2] > 0.7 ? 'dark' : 'neither', at, saved: localStorage.getItem('theme'), device: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light' }; });
+  const back = (saved) => p.evaluate((t) => { localStorage.setItem('theme', t); dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })); }, saved);
+  const is = (t, want, saved) => t.is === want && t.saved === saved;
+  const first = await tone();
+  ok('it opens light on a device set to dark, with nothing saved', is(first, 'light', null) && first.device === 'dark', first);
+  const b = await p.evaluate(() => { const x = document.querySelector('.mi-theme'), r = x.getBoundingClientRect(), a = document.querySelector('.mi-tools a').getBoundingClientRect();
+    return { name: x.getAttribute('aria-label'), text: x.textContent, w: r.width, h: r.height, seen: r.right <= innerWidth && r.top >= 0, beside: Math.abs((r.top + r.bottom) - (a.top + a.bottom)) < 6 && r.left >= a.right, bar: document.querySelector('.mi-bar').getBoundingClientRect().height, wide: document.documentElement.scrollWidth > innerWidth }; });
+  ok('its bar has the explorer\'s button, named as there, in view beside the link back, big enough to press', b.name === 'Toggle light or dark theme' && b.text === '\u25d0' && b.w >= 32 && b.h >= 32 && b.seen && b.beside && !b.wide, b);
+  await p.click('.mi-theme'); const dark = await tone(); await p.reload(); await W(p, 600); const kept = await tone();
+  ok('pressed, it turns the page dark, and the page opened again is still dark', is(dark, 'dark', 'dark') && is(kept, 'dark', 'dark'), { dark, kept });
+  await Promise.all([p.waitForNavigation(), p.click('.mi-bar a:text-is("Open the explorer")')]); await W(p, 2500);
+  const ex = await tone(); await p.click('#btn-theme'); const ex2 = await tone(); await Promise.all([p.waitForNavigation(), p.click('#btn-warp')]); await W(p, 600); const again = await tone();
+  ok('the explorer opens dark too, and turned light there the Warp page is light', is(ex, 'dark', 'dark') && is(ex2, 'light', 'light') && is(again, 'light', 'light'), { ex, ex2, again });
+  await back('dark'); const w1 = await tone(); await p.goto(B); await W(p, 2500); await back('light'); const e1 = await tone(); await back('dark'); const e2 = await tone();
+  ok('gone back to, a page the browser kept takes up the choice made since: the Warp page and the explorer', is(w1, 'dark', 'dark') && is(e1, 'light', 'light') && is(e2, 'dark', 'dark'), { w1, e1, e2 });
+  const p2 = await p.context().newPage(); await p2.goto(B + 'warp/index.html'); await W(p2, 600);   // a second tab: here the explorer, dark; there the Warp page
+  const theme = (x) => x.evaluate(() => document.documentElement.getAttribute('data-theme')), t0 = [await theme(p), await theme(p2)];
+  await p2.click('.mi-theme'); await W(p, 300); const t1 = [await theme(p), await theme(p2)]; await p.bringToFront(); await p.click('#btn-theme'); await W(p, 300); const t2 = [await theme(p), await theme(p2)]; await p2.close();
+  ok('with the two open in two tabs, a change in either is taken up by the other', JSON.stringify([t0, t1, t2]) === '[["dark","dark"],["light","light"],["dark","dark"]]', { t0, t1, t2 });
+  const q = await open(vp, vp === PHONE, { js: false }); await q.emulateMedia({ colorScheme: 'dark' }); await q.goto(B + 'warp/index.html'); await W(q, 400);
+  const off = await q.evaluate(() => ({ bg: getComputedStyle(document.body).backgroundColor, button: document.querySelector('.mi-theme').getClientRects().length }));
+  ok('with scripting off it is light, and shows no button that would do nothing', off.bg.match(/[\d.]+/g).slice(0, 3).every((x) => x > 200) && off.button === 0, off);
 });
 
 // the reader's edition as plain pages: its own page is the one a scholarly index reads; each chapter's page is a

@@ -4190,6 +4190,10 @@ const WALK_FIELD_LABEL = { hf: 'Hartree–Fock, non-local exchange (the paper\'s
     // the toggle or by the host.
     return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
   }
+  // the reader's saved choice, which the Warp page's own button reads and writes too
+  function followTheme() {
+    try { const t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) { /* none */ }
+  }
   function setupChrome() {
     $('#z-in').addEventListener('click', () => zoomAt(W() / 2, H() / 2, 1.5));
     $('#z-out').addEventListener('click', () => zoomAt(W() / 2, H() / 2, 1 / 1.5));
@@ -4260,6 +4264,10 @@ const WALK_FIELD_LABEL = { hf: 'Hartree–Fock, non-local exchange (the paper\'s
       readColors(); requestDraw();
     });
     sysLight.addEventListener('change', () => { readColors(); requestDraw(); });
+    // the choice may have changed elsewhere: before a return to a page the browser kept, or just now in another tab
+    const retheme = () => { followTheme(); readColors(); requestDraw(); };
+    window.addEventListener('pageshow', (ev) => { if (ev.persisted) retheme(); });
+    window.addEventListener('storage', (ev) => { if (ev.key === 'theme') retheme(); });
     window.addEventListener('hashchange', () => applyHash());
     new ResizeObserver(resize).observe(wrap);
     if ('IntersectionObserver' in window) {
@@ -5166,7 +5174,7 @@ List a blocked or empty route as honestly as an open one; the page counts the op
 
   // ---------------------------------------------------------------- boot
   async function boot() {
-    try { const t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) { /* none */ }
+    followTheme();
     readColors();
     const ix = window.__mi && window.__mi.index;
     if (!ix) {

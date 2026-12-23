@@ -9,10 +9,15 @@ one addition is the site's name at the end of its <title>, which a browser's tab
 itself does not. The page names the commit it was made from and the md5 of the map, so --verify can take the map back
 out of the page, without that addition, and hold it against both.
 
+The page opens light whatever the reader's device is set to, and a button in its bar turns it dark and back, by the
+author's decisions of the same day. The map has both sets of colours and takes the one its page's <html> names in
+data-theme, so the shell names it. The choice is the explorer's own, kept under the same name: made on either, it
+holds on both.
+
 It refuses a map that would be unsafe or broken as a page of this site. The explorer at the same address can hold a
 reader's own API key in the browser's storage, and a script on any page here could read it: so a map with a script,
 a frame, an event handler or a style sheet from anywhere but Google Fonts is refused, and the page's own policy tells
-the browser to run none. That policy is the wall: it stands before anything of the map's, a browser applies it
+the browser to run one script, the button's, which it names by its sha256, and no other. That policy is the wall: it stands before anything of the map's, a browser applies it
 whatever it makes of the markup, and tools/sitecheck.mjs tries it in one. The refusals here are the check before it.
 They read the map twice, as elements and as plain text, because a browser and Python's parser can take odd markup two
 ways. It also refuses a map that already has its outer shell, or has not one title and one <h1>,
@@ -26,6 +31,7 @@ and any map whose page would not pass --verify: such a page is never written.
     python3 tools/warpmap.py --selftest
 """
 import argparse
+import base64
 import contextlib
 import hashlib
 import html
@@ -44,12 +50,40 @@ SUFFIX = " · The Master Index"
 DESCRIPTION = ("The warp chain from start to finish: what happens at each stage of the trip, what decides it, "
                "and what is still open, updated as the research moves.")
 FONTS = ("https://fonts.googleapis.com", "https://fonts.gstatic.com")
-POLICY = ("default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; "
+# the button's: it reads and writes the explorer's 'theme' and nothing else, and is the one script the page may run.
+# Its text is what the policy's sha256 is of, so no other can stand in for it. Without scripting the button stays hidden
+SCRIPT = """
+(function () {
+  var root = document.documentElement;
+  function follow() {
+    try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') root.setAttribute('data-theme', t); } catch (e) { /* none */ }
+  }
+  follow();
+  addEventListener('pageshow', function (e) { if (e.persisted) follow(); });      // back to a page the browser kept
+  addEventListener('storage', function (e) { if (e.key === 'theme') follow(); });   // changed in another tab
+  addEventListener('DOMContentLoaded', function () {
+    var b = document.querySelector('.mi-bar .mi-theme');
+    b.hidden = false;
+    b.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) { /* private window */ }
+    });
+  });
+})();
+"""
+SCRIPT_HASH = "sha256-" + base64.b64encode(hashlib.sha256(SCRIPT.encode("utf-8")).digest()).decode("ascii")
+POLICY = ("default-src 'none'; script-src '" + SCRIPT_HASH + "'; style-src 'unsafe-inline' https://fonts.googleapis.com; "
           "font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'")
 ICON = ("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%272%27 "
         "y=%272%27 width=%2728%27 height=%2728%27 rx=%273%27 fill=%27%231f4e8c%27/%3E%3Ctext x=%2716%27 y=%2722%27 "
         "text-anchor=%27middle%27 font-family=%27Georgia,serif%27 font-size=%2717%27 font-weight=%27600%27 "
         "fill=%27%23ffffff%27%3EM%3C/text%3E%3C/svg%3E")
+
+# light until the reader says otherwise, whatever the device is set to: the first is what the map's own rules look for;
+# the second is for a browser that would darken a light page itself ("only" refuses that). The map's dark rules replace it
+LIGHT = ' data-theme="light"'
+SCHEME = '<meta name="color-scheme" content="only light">\n'
 
 RECORD = "<!-- made by tools/warpmap.py, never by hand: map at commit %s, %s, md5 %s -->\n"
 _RECORD = re.compile(r"<!-- made by tools/warpmap\.py, never by hand: map at commit ([0-9a-f]{40}), "
@@ -60,13 +94,18 @@ _TITLE = re.compile(r"(<title>)(.*?)(</title>)", re.S | re.I)
 # stands before each part of the map. It carries the map's md5, which no map can contain, so no text of a map's is one.
 MARK = "<!-- map %s -->"
 
-# the link back, in the map's own colours; its class names are this program's, so no rule of the map's meets them
+# the link back and the button, in the map's own colours; the class names are this program's, so no rule of the map's
+# meets them
 BAR_STYLE = ("<style>.mi-bar { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; "
              "gap: 4px 18px; padding: 10px 20px; font-size: 14px; background: var(--surface, Canvas); "
              "border-bottom: 1px solid var(--rule, GrayText); } .mi-bar a { color: var(--ink, CanvasText); } "
-             ".mi-bar .mi-name { font-weight: 600; text-decoration: none; }</style>\n")
+             ".mi-bar .mi-name { font-weight: 600; text-decoration: none; } .mi-bar .mi-tools { display: flex; align-items: center; gap: 10px; } "
+             ".mi-bar .mi-theme { margin: -8px -10px -8px 0; min-width: 36px; min-height: 36px; padding: 0; border: 0; border-radius: 6px; "
+             "background: transparent; color: var(--ink, CanvasText); font: inherit; font-size: 21px; line-height: 1; cursor: pointer; } "
+             ".mi-bar .mi-theme:hover { background: var(--sunk, transparent); }</style>\n")
 BAR = ('<nav class="mi-bar" aria-label="Site"><a class="mi-name" href="../index.html">The Master Index</a>'
-       '<a href="../index.html">Open the explorer</a></nav>\n')
+       '<span class="mi-tools"><a href="../index.html">Open the explorer</a><button type="button" class="mi-theme" '
+       'aria-label="Toggle light or dark theme" title="Toggle theme" hidden>◐</button></span></nav>\n')
 FOOT = "</body>\n</html>\n"
 
 
@@ -146,13 +185,13 @@ def wrap(source, commit, date):
     if not _RECORD.fullmatch(record):
         raise ValueError("a commit of 40 hexadecimal digits and a date as 2026-12-23T02:03:30Z, not %r and %r" % (commit, date))
     esc = lambda t: html.escape(t, quote=True)
-    return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
-            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+    return ('<!DOCTYPE html>\n<html lang="en"%s>\n<head>\n<meta charset="utf-8">\n%s' % (LIGHT, SCHEME)
+            + '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             '<meta http-equiv="Content-Security-Policy" content="%s">\n' % POLICY
             + record
             + '<meta name="description" content="%s">\n<link rel="canonical" href="%s">\n<link rel="icon" href="%s">\n'
               % (esc(DESCRIPTION), esc(SITE_URL + PAGE), ICON)
-            + BAR_STYLE
+            + "<script>" + SCRIPT + "</script>\n" + BAR_STYLE
             + mark + _TITLE.sub(lambda m: m.group(1) + m.group(2) + SUFFIX + m.group(3), head, count=1)
             + "</head>\n<body>\n" + BAR + mark + text[len(head):] + FOOT).encode("utf-8")
 
@@ -226,11 +265,19 @@ def selftest():
     names = [x for x, _a in r.tags]
     check("the page has one doctype, <html lang=en>, <head>, <body>, <title> and <h1>",
           [names.count(x) for x in ("!doctype", "html", "head", "body", "title", "h1")] + [dict(dict(r.tags)["html"]).get("lang")], [1] * 6 + ["en"])
+    check("it opens light whatever the reader's device is set to: the map's dark rules and the browser are both told",
+          (dict(dict(r.tags)["html"]).get("data-theme"), [dict(a)["content"] for x, a in r.tags if x == "meta" and dict(a).get("name") == "color-scheme"]), ("light", ["only light"]))
     check("its title is the map's with the site's name", _TITLE.search(t).group(2), "A &amp; B · The Master Index")
     check("its description is 25 to 160 characters", 25 <= len(DESCRIPTION) <= 160, True)
     check("it links back to the site and names its own address", ('href="../index.html"' in t, SITE_URL + PAGE in t), (True, True))
-    check("its policy runs no script and loads no more than Google Fonts",
-          ("default-src 'none'" in t, "script-src" in t, sorted(set(re.findall(r"https?://[^\s;'\"]+", POLICY)))), (True, False, sorted(FONTS)))
+    ran = re.findall(r"<script\b[^>]*>(.*?)</script>", t, re.S)
+    check("its policy runs one script, the button's, by the sha256 of its text, and loads no more than Google Fonts",
+          ("default-src 'none'" in t, re.findall(r"script-src ([^;]*);", t), ran == [SCRIPT], sorted(set(re.findall(r"https?://[^\s;'\"]+", POLICY)))), 
+          (True, ["'sha256-%s'" % base64.b64encode(hashlib.sha256(ran[0].encode("utf-8")).digest()).decode()], True, sorted(FONTS)))
+    check("that script reads and writes the reader's light or dark, and nothing else the browser keeps",
+          (sorted(set(re.findall(r"localStorage\W\w+\('(\w+)'", SCRIPT))), SCRIPT.count("localStorage"), re.findall(r"fetch|XMLHttp|cookie|eval|import|https?:|innerHTML", SCRIPT)), (["theme"], 2, []))
+    check("its bar has the button, named, and hidden until the script that works it has run",
+          re.findall(r'<button [^>]*>', t), ['<button type="button" class="mi-theme" aria-label="Toggle light or dark theme" title="Toggle theme" hidden>'])
     check("a page as made has no fault", page_faults(page), [])
     for what, odd in (("a comment like the page's own markers", src.replace(b"</title>", b"</title>\n<!-- map -->", 1)),
                       ("another page's marker and record", src.replace(b"</title>\n", ("</title>\n" + RECORD % (c, d, "0" * 32) + MARK % ("0" * 32)).encode(), 1)),
@@ -243,6 +290,7 @@ def selftest():
     check("a changed letter is found", page_faults(page.replace(b"One</h1>", b"Two</h1>"))[0][:18], "the map in it has ")
     check("a page that is not UTF-8 is found, and does not stop the check", page_faults(page.replace(b"One</h1>", b"\xff</h1>")), ["not a page this program made"])
     check("a changed shell is found", page_faults(page.replace(b"Open the explorer", b"Open")), ["not a page this program made"])
+    check("a changed script is found", page_faults(page.replace(b"getItem('theme')", b"getItem('other')")), ["not what this program makes of the map in it"])
     check("a changed policy is found", page_faults(page.replace(b"default-src 'none'", b"default-src *")), ["not what this program makes of the map in it"])
     for name, bad, say in (
             ("a script", body + "<script>x()</script>", "<script>"),
