@@ -84,7 +84,8 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"one plane holds only one size", 673), (r"Our plane has one r_c, so it holds one size", 673),
               (r"Whether 654 covers it is yours to say", 673), (r"until a holder is found for every size", 673),
               (r"The small hole still needs a holder</h2>", 674), (r"nothing that does is known \(673\)", 674),
-              (r"can&#x27;t shed is not ruled out", 674))
+              (r"can&#x27;t shed is not ruled out", 674), (r"born with it, and how is open \(674\)", 675),
+              (r"How a mouth could be born with magnetic flux through it</b> \(674\)", 675))
 
 
 def words():

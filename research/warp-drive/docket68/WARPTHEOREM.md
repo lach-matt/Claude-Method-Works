@@ -153,7 +153,24 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 674 (a charge can hold it).** You asked whether a charge could hold the small hole
+**Where it stands, at item 675 (born magnetic, and a field for the bulk).** You asked whether a mouth could be born with
+magnetism (M-MOUTH-BORN-MAGNETIC), and suggested that if it can we look for a primordial magnetic field for the bulk
+(M-BULK-MAGNETIC). No status moves.
+- **On its own a mouth can't be** (`BORN-675.md`, `lemmas/born_magnetic.py`). The record had this at 463 and 494. As one
+  of a matched pair it can, and nature would practically never do it.
+- **A bulk filled with magnetic charge changes that.** It is a superconductor turned round: electricity can't enter it.
+  A magnetic charge on our plane is then a magnetic line running through it, into position 2's bulk. A mouth is born
+  magnetic if enough of them fall in. A 70 kg body needs 1.4 to 3.2 × 10⁸, which weigh next to nothing.
+- **The record needs something of the kind.** It has nothing that keeps light on our plane (639, 659), and the published
+  argument is that this has to be magnetic. Light's strength can follow the heavy field's own wave, with no new number.
+- **328 stands,** since the field is alike everywhere. Magnetic lines running through the bulk would break it.
+- **What it asks:** charges heavier than about 350 to 530 TeV; a heavy field above about 3 TeV; no start hotter than
+  about 10 TeV, or an even one.
+- **Not proved:** that magnetic charge fills a bulk of five or eight dimensions. No magnetic charge has been seen.
+- **Waits on you:** whether the bulk has this field. The rows of 671 have not been rechecked with it.
+- **Open:** how such charges are made, sorted and pressed together; the magnetism at position 2's end; 671's list.
+
+**Where it stood at item 674 (a charge can hold it).** You asked whether a charge could hold the small hole
 (M-CHARGE-HOLDER), and to look to the offset work and the electromagnetic spectrum for it (M-LOOK-OFFSET-EM). No status
 moves.
 - **A charge kept to our plane can hold it** (`CHARGE-674.md`, `lemmas/hold_charge.py`), if it is 0.92 to 2.16 times the
@@ -168,7 +185,8 @@ moves.
 - **The small trip is not restored.** The rows of 671 stand as they were left there. Under about 10¹⁷ bits a charge does
   not settle it.
 - **Open:** how a mouth could be born with flux through it; what the field does to our plane where it is as dense; and
-  671's list.
+  671's list. *[Item 675: the record had worked on the first at 463 and 494. A bulk filled with magnetic charge opens a
+  way.]*
 
 **Where it stood at item 673 (near zero, not zero).** You ruled that gravity is never zero, only near zero
 (M-GRAVITY-NEVER-ZERO), so 654's zero is not exact, asked for 654 to be revisited (M-REVISIT-654), and read its zero as
@@ -2329,6 +2347,24 @@ register row changed. One agent found the results again without seeing them, and
   after.
 - **The small end (estimate; AGENT).** The well is 0.4 of the example README's own heat, and outlasts the write above
   about 10¹⁷ bits.
+
+**Item 675: can a mouth be born with magnetism, and a magnetic field for the bulk** (M: "Yes, work out whether a mouth
+could be born with magnetism,  and if it is i would suggest we look for a primordial magnetic field as well for the
+bulk"). `BORN-675.md`; `lemmas/born_magnetic.py` (B0-B8, selftest 9/9, mutant 1/1). No register row changed. One agent
+tried to break it and corrected two figures; another found the sources.
+- **Alone (read in the record: `magnetic_chain.py` K4, `field_open.py` F2).** Flux through a closed surface is conserved.
+- **As a pair (computed; AGENT).** Both partners in our universe. M c²/8 to pull them apart from touching. The birth goes
+  as e^−(3 × 10³⁸) in a field as strong as the hole's own.
+- **Light as a field of the bulk (computed, exact; READ, Ohta and Sakai, 1004.4078).** With a strength D(y) that falls
+  away from our plane, fields alike at every depth solve it for any bend, in five and in eight dimensions. D = cos² of
+  the heavy field's angle = sech²(y/t).
+- **What lies behind D (READ; deduced).** Condensed magnetic charge in the bulk (Dvali, Nielsen and Tetradis, 0710.5051).
+  Not shown in five dimensions.
+- **A magnetic charge (computed; estimate).** A line through our plane, its energy where light is: ħc/(8αa), 168 TeV for
+  a core as wide as our plane is thick. A body's hole keeps its charge if they weigh over about 350 to 530 TeV.
+- **Tests (computed; READ).** Light's own heavy waves from 9.8 TeV at strength one, and Y = 3.4 × 10⁻⁵ against a limit of
+  3.5 × 10⁻⁴, so the heavy field is above about 3 TeV. A start hotter than 10 TeV makes too many by 10⁹ or more, unless
+  our plane formed evenly.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

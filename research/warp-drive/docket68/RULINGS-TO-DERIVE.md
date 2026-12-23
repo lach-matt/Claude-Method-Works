@@ -26,6 +26,7 @@ right-hand column says only what the record holds today. Every ruling stays in f
 | 657 | there are two leaks | one alone does not fit (656) |
 | 660 | our plane is made by the heavy field | an exact solution exists; that it must be this one is not shown |
 | 664 | the fourth field is weak and light | a law is found that allows it (665, 667-670) |
+| 675 | a primordial magnetic field for the bulk (a suggestion, not yet a ruling) | something has to keep light on our plane, and it has to be magnetic if a flat-space argument carries over; that it fills our bulk is not shown (`BORN-675.md`) |
 | 670 | the other side of our plane is position 2's bulk | fits 213, 275 and row B6; the six copies then need gravity to pass through |
 
 ## Position 2

@@ -184,7 +184,10 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   near zero and never zero, and it is. But it has the sign that pushes a hole off, so 672's holder is withdrawn. What
   holds a small hole is open again.]* *[Item 674 (`CHARGE-674.md`): a charge on the hole can hold it, if the hole keeps
   it. Electric charge is shed. Magnetic charge is kept, and has never been seen. Magnetic flux running through the
-  corridor would do the same with no particle, but a mouth has to be born with it.]*
+  corridor would do the same with no particle, but a mouth has to be born with it.]* *[Item 675 (`BORN-675.md`): on its
+  own a mouth can't be, as 463 had found. If the bulk is filled with magnetic charge, as M suggests, magnetic charges can
+  stand on our plane, and a mouth is born magnetic when enough of them fall in. Such a field would also keep light on our
+  plane. It is not proved, and waits on M.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

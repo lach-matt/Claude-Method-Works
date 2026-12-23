@@ -93,7 +93,9 @@ and Tamvakis, hep-th/0010112).
 
 At 639 I found that the dark energy cannot hold matter, and that "something else has to". This field can. Two limits:
 - It holds matter against the depth. It does not hold it in the three other directions of the 8D bulk.
-- It does not hold light or the other forces. The second paper needs one more field for that.
+- It does not hold light or the other forces. The second paper needs one more field for that. *[Item 675
+  (`BORN-675.md`): a bulk filled with magnetic charge would hold light, its strength following this field's own wave. The
+  heavy field then has to weigh over about 3 TeV.]*
 
 ## 6. Which kind (computed)
 

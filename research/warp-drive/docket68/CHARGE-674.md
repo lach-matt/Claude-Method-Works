@@ -127,10 +127,12 @@ so this work doesn't describe it. A body's README, at 10²⁹ bits, is clear of 
 
 ## 7. What is open
 
-- **How a mouth could be born with flux through it.** This is now the question the holder hangs on.
+- **How a mouth could be born with flux through it.** This is now the question the holder hangs on. *[Item 675
+  (`BORN-675.md`), a correction: the record had worked on this at 463 and 494, and I should have said so here. On its own
+  a mouth can't be. M's suggestion of a magnetic field for the bulk opens a way.]*
 - **What the field does to our plane** where it is as dense as the plane itself.
 - **Whether light's field lines are kept to our plane.** The record takes light as kept to it, and this follows that.
-  What keeps light there is itself unexplained (639, 659).
+  What keeps light there is itself unexplained (639, 659). *[Item 675: a bulk filled with magnetic charge would.]*
 - The record counts 107 kinds of particle in a hole's heat at every size. A body's hole is too cool for the heaviest, so
   its write would be longer than the ten hours used here. That makes the short-reach result stronger.
 
