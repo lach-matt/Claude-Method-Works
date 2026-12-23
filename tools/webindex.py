@@ -1366,12 +1366,19 @@ PROSE_CELL = 40
 # A paper's figure, as the papers write one: an image in a paragraph of its own with its caption the paragraph
 # under it, the one that opens "Figure N" or "Fig. N" (plain, bold, italic or both), or the caption after the
 # image in the image's own paragraph. Set as <figure> with the caption its <figcaption>, which is what it is,
-# and an image the paper gives no alt text takes the first sentence of its caption as alt, whole and without
-# its label, which the caption under it prints: the image and the text that says what it shows, as Bing's
-# guidelines ask ("alt text", "captions", "semantic HTML elements"). A caption's label is followed by a full
+# and an image the paper gives no alt text, or only a label ("Figure 1a"), takes the first sentence of its
+# caption as alt, whole and without its label, which the caption under it prints, and of a figure in panels the
+# first sentence of each panel the caption names besides ("(a)", "Left:", "Upper:", "Below,", "The inset"), so
+# that no panel goes undescribed: the image and the text that says what it shows, as Bing's guidelines ask
+# ("alt text", "captions", "semantic HTML elements"). A caption's label is followed by a full
 # stop or a colon ("Figure 4." or "Fig. 4:"), as all 57 captions of the papers' are, so a paragraph of the text
 # that opens "Figure 4 shows" under an image stays the text's (Graphify's review of PR #145, the same day;
-# until then the alt was the caption cut at 160 characters, and 46 of 57 stopped mid-sentence). Until 2026-12-22 none of the 61 images on the papers' pages sat in a <figure> and 51 had an empty
+# until then the alt was the caption cut at 160 characters, and 46 of 57 stopped mid-sentence; and its second
+# review, of that repair, found the first sentence of a caption in panels describing the first panel alone, which
+# 16 of the 18 figures naming two or more panels did). An image alone in its paragraph whose alt is a panel's label
+# ("Figure 1b") takes the paragraph under it as its caption when that opens with the panel's mark ("(b)"), as
+# the Löwdin paper prints its Figure 1b. A caption the paper writes as alt text takes its alt by the same rule,
+# without the label the caption now prints. Until 2026-12-22 none of the 61 images on the papers' pages sat in a <figure> and 51 had an empty
 # alt. A list of figures, an item each (a label, the image, its caption), fills each image's alt from its item.
 # A paper that writes its caption as the image's alt text, as pandoc reads one (![**Figure 1.** caption](f.png)
 # alone in its paragraph: the closure-beyond paper's four), has that text set as the caption too: its PDF prints
@@ -1383,25 +1390,47 @@ _FIG_IMGS = re.compile(r"\A<p>((?:<img [^>]*>\s*)+)</p>\Z")
 _FIG_CAP = re.compile(r"\A<p>(%s.*)</p>\Z" % _FIG_CAPTION, re.S)
 _FIG_ONE = re.compile(r"\A<p>((?:<img [^>]*>\s*)+)(%s.*)</p>\Z" % _FIG_CAPTION, re.S)
 _FIG_ALT = re.compile(r'\A<p>(<img [^>]*\balt="(Fig(?:ure|\.)\s*\d+[a-z]?\.?)( [^"]*[^"\s][^"]*)"[^>]*>)</p>\Z')
+# an image alone whose alt is a panel's label, and the paragraph under it, which opens with that panel's mark
+_FIG_SUB = re.compile(r'\A<p>(<img [^>]*\balt="Fig(?:ure|\.)\s*\d+([a-h])"[^>]*>)</p>\Z')
+_FIG_SUBCAP = r"\A<p>((?:<[bi]>)*\s*\(%s\)\s.*)</p>\Z"
 # the figures so set over every page, the selftest's count: measured at the build of 2026-12-22
-PAGE_FIGURES = 57
+PAGE_FIGURES = 58
 
 
 # an alt's text: the caption's label taken off ("Figure 1.", "Fig. 3 —"), then its first sentence, whole: the
 # text up to the first full stop, question or exclamation mark followed by a space and a capital, a bracket or
-# a quotation mark, so a decimal, "Fig. 3" or a lower-case word after an abbreviation does not end it
+# a quotation mark, so a decimal, "Fig. 3" or a lower-case word after an abbreviation does not end it. A caption
+# that names panels, each at the start of a sentence, gives the first sentence of its lead, if it has one, and
+# the first sentence of each panel, its mark kept; a lone panel's mark is a label and is taken off with the other
 _ALT_LABEL = re.compile(r"\A\s*Fig(?:ure|\.)\s*\d+[a-z]?\s*(?:[.:]|[\u2014\u2013-])?\s*")
 _SENTENCE_END = re.compile(r"[.!?](?=\s+[A-Z(\"'\u2018\u201c])")
+_PANEL = re.compile(r"\([a-h]\)\s|(?:(?:Centre|Center|Middle) (?:left|right)|Left|Right|Top|Bottom|Upper|Lower|Centre|Center"
+                    r"|Middle|Inset)(?: panel)?:\s|(?:Below|Above),\s|The inset\b")
+_BARE_ALT = re.compile(r'\balt="(?:Fig(?:ure|\.)\s*\d+[a-z]?\.?)?"')
+
+
+def _first_sentence(t):
+    end = _SENTENCE_END.search(t)
+    return t[:end.end()] if end else t
 
 
 def _alt_text(caption):
     body = _ALT_LABEL.sub("", caption, count=1).strip() or caption.strip()
-    end = _SENTENCE_END.search(body)
-    return body[:end.end()] if end else body
+    starts = [0] + [m.end() + len(body[m.end():]) - len(body[m.end():].lstrip()) for m in _SENTENCE_END.finditer(body)]
+    panels = [k for k in starts if _PANEL.match(body, k)]
+    if not panels:
+        return _first_sentence(body)
+    cuts = ([0] if panels[0] else []) + panels
+    parts = [_first_sentence(body[a:b].strip()) for a, b in zip(cuts, cuts[1:] + [len(body)])]
+    if len(parts) == 1:
+        parts = [re.sub(r"\A\([a-h]\)\s+", "", parts[0])]
+    return " ".join(parts)
 
 
 def _alt_from(fragment, caption):
-    return fragment.replace(' alt=""', ' alt="%s"' % _attr(_alt_text(_text_of(caption))))
+    """The fragment with an alt that is empty, or a bare label, filled from the caption; any other alt is the paper's."""
+    alt = _attr(_alt_text(_text_of(caption)))
+    return _BARE_ALT.sub(lambda m: 'alt="%s"' % alt, fragment)
 
 
 def _figures(blocks):
@@ -1418,8 +1447,17 @@ def _figures(blocks):
             continue
         alone = _FIG_ALT.match(b)
         if alone:
-            out.append("<figure>%s<figcaption><b>%s</b>%s</figcaption></figure>" % alone.groups())
+            im, label, rest = alone.groups()
+            alt = _attr(_alt_text(_text_of(label + rest)))
+            out.append("<figure>%s<figcaption><b>%s</b>%s</figcaption></figure>"
+                       % (re.sub(r'\balt="[^"]*"', lambda m: 'alt="%s"' % alt, im, count=1), label, rest))
             i += 1
+            continue
+        sub = _FIG_SUB.match(b)
+        cap = re.match(_FIG_SUBCAP % sub.group(2), blocks[i + 1], re.S) if sub and i + 1 < len(blocks) else None
+        if cap:
+            out.append("<figure>%s<figcaption>%s</figcaption></figure>" % (_alt_from(sub.group(1), cap.group(1)), cap.group(1).strip()))
+            i += 2
             continue
         if b.startswith(("<ul>", "<ol>")):
             b = re.sub(r"<li>(.*?)</li>", lambda m: "<li>%s</li>" % (
@@ -6417,10 +6455,23 @@ def selftest(warp_root=WARP_ROOT):
             lv = [int(x) for x in re.findall(r"<h([1-6])\b", t[t.find("<body"):])]
             return [(a, b) for a, b in zip(lv, lv[1:]) if b > a + 1]
         no_alt = lambda t: re.findall(r'<img\b(?![^>]*\balt="[^"]+")[^>]*>', t)
-        check("pages: no page skips a heading level going down, every image carries alt text, no alt stops mid-sentence, and every figure its caption; "
-              "an <h3> under the <h1>, an empty alt and an image with none fail (negative controls)",
+        # and an alt that describes the whole figure: never a bare label, and every panel a caption names at the start
+        # of a sentence named in the alt too (Graphify's second review of PR #145: 16 of 18 such figures missed one)
+        mark = re.compile(r"(?:\A|[.!?]\s+)(\([a-h]\)|(?:Centre left|Centre right|Left|Right|Upper|Lower|Top|Bottom|Centre|Inset):|Below,|The inset)")
+        def short_alt(t):
+            out = re.findall(r'\balt="Fig(?:ure|\.)\s*\d+[a-z]?\.?"', t)
+            for f in re.finditer(r"<figure>(.*?)<figcaption>(.*?)</figcaption>", t, re.S):
+                a = _unescape((re.search(r'\balt="([^"]*)"', f.group(1)) or [None, ""])[1])
+                c = re.sub(r"\AFig(?:ure|\.)\s*\d+[a-z]?\.\s*", "", re.sub(r"\s+", " ", _unescape(re.sub(r"<[^>]+>", "", f.group(2)))).strip())
+                ms = mark.findall(c)
+                out += [c[:40]] if len(ms) > 1 and any(x not in a for x in ms) else []
+            return out
+        check("pages: no page skips a heading level going down, every image carries alt text, no alt stops mid-sentence or is a bare label or leaves out a panel its caption names, "
+              "and every figure has its caption; an <h3> under the <h1>, an empty alt, an image with none, a label for an alt and an alt naming one panel of two fail (negative controls)",
               ([rel for rel, t in html_pages.items() if skipped(t)], [rel for rel, t in html_pages.items() if no_alt(t)]
-               + [rel for rel, t in html_pages.items() if re.search(r'\balt="[^"]*\u2026"', t)],
+               + [rel for rel, t in html_pages.items() if re.search(r'\balt="[^"]*\u2026"', t)]
+               + [(rel, x) for rel, t in html_pages.items() for x in short_alt(t)]
+               + ([] if len(short_alt('<img src="a.png" alt="Figure 1b"><figure><img src="b.png" alt="(a) A."><figcaption>Figure 2. (a) A. (b) B.</figcaption></figure>')) == 2 else ["controls"]),
                sum(t.count("<figure>") for t in html_pages.values()), sum(t.count("<figcaption>") for t in html_pages.values()),
                skipped("<body><h1>T</h1><h3>S</h3>"), len(no_alt('<img src="a.png" alt=""><img src="b.png">'))),
               ([], [], PAGE_FIGURES, PAGE_FIGURES, [(1, 3)], 2))
@@ -6471,8 +6522,9 @@ def selftest(warp_root=WARP_ROOT):
     check("papers: an identifier inside a link's target is left to the link: one anchor, its URL whole",
           [_md_inline(t, {"img": lambda a, b: ""}).count("<a ") for t in ("[Deser](https://arxiv.org/abs/gr-qc/0411023v3)", "[Deser](https://arxiv.org/abs/gr-qc/0411023)", "see gr-qc/0411023v3", "doi:10.1007/JHEP02(2016)020.", "X ⊆ cl[L](X); cl[b](X) = X")], [1, 1, 1, 1, 0])
     check("papers: a figure is set as <figure> with its caption, the caption a paragraph of its own or the image's, and an image with no "
-          "alt text takes its caption's first sentence, whole and without its label; an image with no caption, a caption the paper gives no label, or a paragraph that opens \"Figure 4 shows\" "
-          "under the image or after it, is left; a caption written as alt text is shown, a bare label is not; a list of figures fills each item's alt; a subtitle two levels under the title is set in its <hgroup>, one level under it is not; ***Label.** text* nests",
+          "alt text, or only a label, takes its caption's first sentence, whole and without its label, and the first sentence of each panel the caption names; a mark inside a sentence names no panel; "
+          "an image with no caption, a caption the paper gives no label, or a paragraph that opens \"Figure 4 shows\" under the image or after it, is left; a caption written as alt text is shown "
+          "and its alt follows the rule, a bare label is not shown; a panel's label takes the paragraph under it that opens with its mark, and no other; a list of figures fills each item's alt; a subtitle two levels under the title is set in its <hgroup>, one level under it is not; ***Label.** text* nests",
           (_figures(['<p><img src="a.png" alt=""></p>', '<p><b>Figure 1.</b> A cat &amp; a "dog".</p>', '<p>Text.</p>']),
            _figures(['<p><img src="b.png" alt="B"> <i>Figure 2. A bird.</i></p>']),
            _figures(['<p><img src="c.png" alt=""></p>', '<p>Text.</p>']),
@@ -6482,17 +6534,27 @@ def selftest(warp_root=WARP_ROOT):
            _figures(['<p><img src="h.png" alt=""></p>', '<p>Figure 4 shows the cat.</p>']),
            _figures(['<p><img src="i.png" alt=""> Figure 4 shows it.</p>']),
            _figures(['<p><img src="j.png" alt=""></p>', '<p><b>Figure 6.</b> A dog at rest, 2.5 m from Fig. 2. Left: as drawn; right: as measured.</p>']),
+           _figures(['<p><img src="k.png" alt=""></p>', '<p><b>Figure 7.</b> (a) Cats by age. Most are young. (b) Dogs by age, all old. The bars are counts.</p>']),
+           _figures(['<p><img src="l.png" alt=""></p>', '<p><b>Figure 8.</b> The pair (a) and its mirror. Left: the pair. Right: the mirror (b) of it. The inset shows both.</p>']),
+           _figures(['<p><img src="m.png" alt="Figure 2a"></p>', '<p><b>Figure 2.</b> (a) A hen. She sits.</p>']),
+           _figures(['<p><img src="n.png" alt="Figure 9b"></p>', '<p><i>(b) A cat seen from above. It sleeps.</i></p>']),
+           _figures(['<p><img src="o.png" alt="Figure 9b"></p>', '<p><i>(c) Not its caption.</i></p>']),
            _subtitle('<h1 id="t">T</h1>\n<h3 id="s">S</h3>\n<h2 id="x">X</h2>'), _subtitle('<h1 id="t">T</h1>\n<h2 id="s">S</h2>'),
            _md_inline("***Figure 1.** (a) The chain.*", {"img": lambda a, b: ""})),
           (['<figure><img src="a.png" alt="A cat &amp; a &quot;dog&quot;."><figcaption><b>Figure 1.</b> A cat &amp; a "dog".</figcaption></figure>', '<p>Text.</p>'],
            ['<figure><img src="b.png" alt="B"><figcaption><i>Figure 2. A bird.</i></figcaption></figure>'],
            ['<p><img src="c.png" alt=""></p>', '<p>Text.</p>'],
            ['<p><img src="d.png" alt=""></p>', '<p><i>(b) The same.</i></p>'],
-           ['<figure><img src="f.png" alt="Figure 5. A cow &amp; a calf." loading="lazy"><figcaption><b>Figure 5.</b> A cow &amp; a calf.</figcaption></figure>', '<p><img src="g.png" alt="Figure 1b"></p>'],
+           ['<figure><img src="f.png" alt="A cow &amp; a calf." loading="lazy"><figcaption><b>Figure 5.</b> A cow &amp; a calf.</figcaption></figure>', '<p><img src="g.png" alt="Figure 1b"></p>'],
            ['<ul><li>Fig. 3 <img src="e.png" alt="a fish."> — a fish.</li><li>plain</li></ul>'],
            ['<p><img src="h.png" alt=""></p>', '<p>Figure 4 shows the cat.</p>'],
            ['<p><img src="i.png" alt=""> Figure 4 shows it.</p>'],
-           ['<figure><img src="j.png" alt="A dog at rest, 2.5 m from Fig. 2."><figcaption><b>Figure 6.</b> A dog at rest, 2.5 m from Fig. 2. Left: as drawn; right: as measured.</figcaption></figure>'],
+           ['<figure><img src="j.png" alt="A dog at rest, 2.5 m from Fig. 2. Left: as drawn; right: as measured."><figcaption><b>Figure 6.</b> A dog at rest, 2.5 m from Fig. 2. Left: as drawn; right: as measured.</figcaption></figure>'],
+           ['<figure><img src="k.png" alt="(a) Cats by age. (b) Dogs by age, all old."><figcaption><b>Figure 7.</b> (a) Cats by age. Most are young. (b) Dogs by age, all old. The bars are counts.</figcaption></figure>'],
+           ['<figure><img src="l.png" alt="The pair (a) and its mirror. Left: the pair. Right: the mirror (b) of it. The inset shows both."><figcaption><b>Figure 8.</b> The pair (a) and its mirror. Left: the pair. Right: the mirror (b) of it. The inset shows both.</figcaption></figure>'],
+           ['<figure><img src="m.png" alt="A hen."><figcaption><b>Figure 2.</b> (a) A hen. She sits.</figcaption></figure>'],
+           ['<figure><img src="n.png" alt="A cat seen from above."><figcaption><i>(b) A cat seen from above. It sleeps.</i></figcaption></figure>'],
+           ['<p><img src="o.png" alt="Figure 9b"></p>', '<p><i>(c) Not its caption.</i></p>'],
            '<hgroup><h1 id="t">T</h1>\n<p class="subtitle" id="s">S</p></hgroup>\n<h2 id="x">X</h2>', '<h1 id="t">T</h1>\n<h2 id="s">S</h2>',
            "<i><b>Figure 1.</b> (a) The chain.</i>"))
     check("papers: a header that is not flat key: value lines is not taken as front matter, and the text renders whole",

@@ -2,8 +2,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  "meta": {
   "title": "The Master Index",
   "subtitle": "Every element on every axis of every index, each value carrying the status the data gives it",
-  "built": "2026-12-22T23:46:44+00:00",
-  "commit": "6aa2c680eb31",
+  "built": "2026-12-23T00:33:20+00:00",
+  "commit": "a0e076cf3288",
   "generator": "tools/webindex.py over tools/populate.py",
   "names_note": "Element names are IUPAC labels for search only; they are not a figure of the index, which carries symbols.",
   "url": "https://lach-matt.github.io/Claude-Method-Works/",
@@ -12,9 +12,9 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "title": "The Master Index",
    "year": 2026,
    "url": "https://lach-matt.github.io/Claude-Method-Works/",
-   "commit": "6aa2c680eb31",
-   "text": "Lach, M. (2026). The Master Index, edition 6aa2c680eb31. https://lach-matt.github.io/Claude-Method-Works/",
-   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 6aa2c680eb31}\n}"
+   "commit": "a0e076cf3288",
+   "text": "Lach, M. (2026). The Master Index, edition a0e076cf3288. https://lach-matt.github.io/Claude-Method-Works/",
+   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition a0e076cf3288}\n}"
   },
   "history": [
    {
@@ -576,13 +576,20 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "files": 3,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/6aa2c680eb31689e281b3231b82711dca2280626",
     "note": null
+   },
+   {
+    "date": "2026-12-22",
+    "commit": "a0e076cf3",
+    "files": 15,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/a0e076cf328886fa7550108cd26f6e86830372cb",
+    "note": null
    }
   ]
  },
  "papers": {
   "file": "data/papers.js",
-  "bytes": 1613909,
-  "md5": "e25e2a4379fd664808480f3570f3b279",
+  "bytes": 1617722,
+  "md5": "0c45cde9916226daceacc419104113fb",
   "protocol": "data/papers.js sets window.__mi.papers, loaded on demand",
   "pages": {
    "list": "data/papers/index.html",
@@ -597,8 +604,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     },
     {
      "file": "data/papers/lowdin/index.html",
-     "bytes": 45149,
-     "md5": "56cc475d2fd39a13018be714e0f719dd"
+     "bytes": 46148,
+     "md5": "47d51fc86d27bff972d3d21ad0d2f97c"
     },
     {
      "file": "data/papers/three-body/index.html",
@@ -622,33 +629,33 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     },
     {
      "file": "data/papers/lattice/index.html",
-     "bytes": 111094,
-     "md5": "f755adae6ee0e1a0bf4ae6f803822271"
+     "bytes": 111664,
+     "md5": "f6ddd13f41233a72c2c51e23963bf292"
     },
     {
      "file": "data/papers/bracket/index.html",
-     "bytes": 79340,
-     "md5": "520b75b9b283df4000369f967c99de52"
+     "bytes": 79415,
+     "md5": "f9cba27795f806d7c19669d08633296a"
     },
     {
      "file": "data/papers/polarisation-ratio/index.html",
-     "bytes": 74834,
-     "md5": "3b314031c29b70d849313a4f849d5db3"
+     "bytes": 75002,
+     "md5": "8227b7e4bb174cb90bb33c7fa94c419b"
     },
     {
      "file": "data/papers/tower/index.html",
-     "bytes": 120559,
-     "md5": "385e7b1e19185d4f2271a92e11085272"
+     "bytes": 120651,
+     "md5": "95bd7c5f4437f35d28b0279651b406bc"
     },
     {
      "file": "data/papers/order-recovery/index.html",
-     "bytes": 114787,
-     "md5": "f32ba089298e1dcd17ff1e646e8a5c57"
+     "bytes": 115918,
+     "md5": "73246dc79e3c57210d745434a0f0e530"
     },
     {
      "file": "data/papers/parent-term-wall/index.html",
-     "bytes": 89201,
-     "md5": "f6e875996e9b678f3296f82ab436ccdd"
+     "bytes": 89784,
+     "md5": "8ce7fb35a15988be162ff339b5e51b81"
     },
     {
      "file": "data/papers/chemical-index/index.html",
@@ -657,13 +664,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     },
     {
      "file": "data/papers/occupation-law/index.html",
-     "bytes": 89082,
-     "md5": "44dcb85872eea72f83734ca00eb6bf68"
+     "bytes": 89297,
+     "md5": "eb16a89ee8866a3c772d384373b88eac"
     },
     {
      "file": "data/papers/closure-beyond/index.html",
-     "bytes": 98722,
-     "md5": "eb9db7c64306c79e846dd74aa9472a4d"
+     "bytes": 98213,
+     "md5": "8259b82a193bee61431fe7a429ab7cd8"
     },
     {
      "file": "data/papers/everything-is-relative/index.html",
@@ -677,8 +684,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     },
     {
      "file": "data/papers/pirm/index.html",
-     "bytes": 92962,
-     "md5": "c34e1cf282cba06f6bbdd5b26ade831f"
+     "bytes": 93452,
+     "md5": "d42d908a565596cc0a8dea8943b1b1c0"
     },
     {
      "file": "data/papers/vaidya/index.html",
@@ -1631,8 +1638,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   },
   {
    "file": "data/papers.js",
-   "bytes": 1613909,
-   "md5": "e25e2a4379fd664808480f3570f3b279",
+   "bytes": 1617722,
+   "md5": "0c45cde9916226daceacc419104113fb",
    "what": "the released papers, rendered"
   },
   {

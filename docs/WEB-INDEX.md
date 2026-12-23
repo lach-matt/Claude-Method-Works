@@ -1577,22 +1577,35 @@ crawler follows it from the header. The selftest now requires the link inside th
 and 51 had an empty `alt`. The renderer now sets each image with the caption the paper prints under
 it (the paragraph that opens "Figure N." or "Fig. N:", a label followed by a full stop or a colon,
 or the rest of the image's own paragraph) as a `<figure>` and its `<figcaption>`, and an image the
-paper gives no `alt` takes the first sentence of its caption as `alt`, whole and without the label
-the caption under it prints (`_figures`, `_alt_text`); a list of figures, an item each, fills each
-item's `alt` from its item. Two points of that rule came from Graphify's review of the pull request
-the same day, and both were measured before they were repaired: the `alt` had first been the caption
+paper gives no `alt`, or only a label ("Figure 1a"), takes the first sentence of its caption as
+`alt`, whole and without the label the caption under it prints, and of a figure in panels the first
+sentence of each panel its caption names at the start of a sentence besides ("(a)", "Left:",
+"Upper:", "Centre left:", "Below,", "The inset"), the panel's mark kept (`_figures`, `_alt_text`);
+a list of figures, an item each, fills each item's `alt` from its item. Three points of that rule
+came from Graphify's two reviews of the pull request the same day, and each was measured before it
+was repaired: the `alt` had first been the caption
 cut at 160 characters, as a description is, and 46 of the 57 stopped mid-sentence ("Left: as…"),
 where a caption's first sentence is never cut (median 110 characters, longest 293); and a caption
 had first been any paragraph opening "Figure N", so a paragraph of the text opening "Figure 4 shows"
 under an image would have been taken for its caption. None of the 57 was such a paragraph (each
-caption's label is followed by ". "), so the label rule moves nothing on the site today; the
-selftest now holds both, with a paragraph of that kind left as text. The closure-beyond paper writes its four captions as the images' `alt`
-text, as pandoc reads a caption (`![**Figure 1.** …](…)` alone in its paragraph): its PDF prints
-them, and the site had shown them to no reader, so they are now each figure's caption too. Nothing
-else in the text changes: only the elements that carry it. 57 of the 61 images are now figures with
-their captions, three more are items of the three-body paper's list of figures, every image on every
-page has `alt` text, and the one left as it was is the Löwdin paper's Figure 1b, whose `alt` is the
-paper's own label and whose caption, under it, opens "(b)". (3) *Two pages skipped a
+caption's label is followed by ". "), so the label rule moves nothing on the site today; and the
+first sentence of a caption in panels describes its first panel alone, which 16 of the 18 figures
+naming two or more panels then did (lattice's Figure 5 gave its panel (a) and not the joint rate of
+panel (b)); the other two are the closure-beyond paper's, whose `alt` was its whole caption. The
+selftest now holds all three, with a paragraph of that kind left as text, a mark inside a sentence
+naming no panel, and every page's figures held to an `alt` that names each panel its caption names.
+The closure-beyond paper writes its four captions as the images' `alt` text, as pandoc reads a
+caption (`![**Figure 1.** …](…)` alone in its paragraph): its PDF prints them, and the site had
+shown them to no reader, so they are now each figure's caption too, and each `alt` follows the rule
+above, without the label the caption now prints. The Löwdin paper gives each of its six images a
+bare label as `alt`, "Figure 1a" to "Figure 5", and each is now filled from its caption; its Figure 1
+is two images, the second's caption the paragraph under it opening "(b)", so an image whose `alt` is
+a panel's label now takes the paragraph under it as its caption when that opens with the panel's
+mark, and no other paragraph. On the build before this rule the selftest's page check flags 22
+figures (the 16 and the Löwdin six) and on this one none. Nothing else in the text
+changes: only the elements that carry it. 58 of the 61 images are now figures with their captions,
+the other three items of the three-body paper's list of figures, and every image on every page has
+`alt` text that describes it. (3) *Two pages skipped a
 heading level*: the index paper and the reader's edition both write "# Title" and then "### Subtitle",
 an `<h1>` followed by an `<h3>`. The pair is now the title's `<hgroup>`, the subtitle a paragraph in
 it keeping its id, so the contents still link to it (`_subtitle`); a subtitle one level under its
