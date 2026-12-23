@@ -1,0 +1,23 @@
+# Says that the research tree's map changed, and does nothing else. When it ends, warp-map.yml starts on main.
+#
+# GitHub reads a push's workflows from the branch pushed to, so whatever a push starts is that branch's own version of
+# the file. This one therefore holds no permission at all, and warp-map.yml, which can write to main, is started by
+# the end of this run and not by the push: GitHub reads a workflow started that way from main alone.
+#
+# It works once the research branch holds this file. Until then warp-map.yml's own timer finds the new map.
+
+name: Warp map changed
+
+on:
+  push:
+    branches: [claude/warp-drive-theory-ditjk4]
+    paths: ["research/warp-drive/docket68/chainmap.html"]
+
+permissions: {}
+
+jobs:
+  changed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo "The map changed. The Warp map workflow takes it from here."
