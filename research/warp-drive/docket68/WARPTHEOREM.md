@@ -156,8 +156,8 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
 **Where it stands, at item 639 (the offset as a constant that holds each cell to four dimensions).** You asked whether
 the offset is the bulk's own primordial constant, one that keeps every cell in its own four dimensions
 (M-OFFSET-CONTAINS). No status moves.
-- **It gives the sign a reason** (`CONTAIN-639.md`, `lemmas/ell_contain.py`). Gravity is held to a cell with a margin only if
-  the offset is positive, and the dark energy is. Items 629 to 638 could not give that sign without a fermion.
+- **It gives the sign a reason** (`CONTAIN-639.md`, `lemmas/ell_contain.py`). Gravity is held to a cell with a margin
+  only if the offset is positive, and the dark energy is. Items 629 to 638 could not give that sign without a fermion.
 - **It is a constant of its own.** The same bulk allows every positive offset, exactly. With ours, the depth belonging
   to a cell ends 0.54 mm away at ℓ = 7.43 μm.
 - **It does not fix the size, or hold matter.** σ stays the one free number, and the tie ℓ = 7.43 μm would no longer
