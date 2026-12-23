@@ -153,7 +153,18 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 652 (the walls' quantum energy, and matter's).** You asked for both to be worked out, the
+**Where it stands, at item 653 (the law, the leak and the one light cone).** You accepted the law as a named reading
+(M-OBS-LAW, restated), approved the leak and a recheck of every row (M-ADOPT-LEAK), and asked for the law to be brought
+as near to a proof as possible with your paper Everything Is Relative (M-PROVE-LAW). No status moves.
+- **The law follows from your paper's own premises** (`LAW-653.md`, `lemmas/ell_onecone.py`): no other scale, no number
+  chosen, and everything beyond the classical law carrying ħ. They are premises, not theorems.
+- **The leak fails your one light cone (328).** With any leak, a ripple of the plane's own bending outruns light near a
+  small body. By the argument that makes α zero, the leak is zero.
+- **The recheck is done, and the leak is not carried.** Of the 95 rows it contradicts 2 and removes what 40 stand on, the
+  small end's five-dimensional hole.
+- **Your separate field of 649 passes** and leaves every row as it is. Which ruling gives way is yours to say.
+
+**Where it stood at item 652 (the walls' quantum energy, and matter's).** You asked for both to be worked out, the
 walls' with no assumptions (M-WALLS-MATTER). No status moves.
 - **The walls' energy is a push, exactly** (`WALLS-652.md`, `lemmas/ell_walls.py`). Each of the shape's 16 parts looks
   the same at every point of itself, so any quantum energy along it is a constant tension. ℓ and a already contain it.
@@ -1735,6 +1746,22 @@ row rests on it.
   Padilla's mechanism (1606.04958, READ) cancels every vacuum energy but would take the remainder too.
 - **The range (computed).** Each of the logarithm's five pieces with its own number: 7.08 to 7.74 (1/3 to 3), 6.75 to
   8.13 (0.1 to 10) at 8.24 μm; 7.15 to 7.94 at 0.667 nm.
+
+**Item 653: the law, the leak and the one light cone** (M: "Yes, I accept the law, adopt the leak and recheck every row,
+but lets get as close to proving it as possible..."). `LAW-653.md`; `lemmas/ell_onecone.py` N0-N9, selftest 9/9, mutants
+2/2. Carried as M's: M-OBS-LAW restated, a named reading; M-ADOPT-LEAK, an approval, not carried because of what follows;
+M-PROVE-LAW, a direction. No row changes.
+- **The plane's bending wave (computed, exact; READ).** [(3 − 2λK)h^ab + 2λK^ab] p_a p_b = 0, λ = qℓ, equal to
+  0905.2359's (37). Outside a body at rest its radial front is faster than light inside 1.40 ℓ at q = 7.4, and close in
+  for any q > 0. For −1/2 < q < 0 there is a growing mode.
+- **So q = 0 under M-ONE-LIGHT-CONE (deduced),** as α = 0 in B8; and σGℓ² = 3/(4π) at no positive leak (computed).
+- **The small end (computed; READ).** With q = 7.4 gravity on the plane is four-dimensional throughout (hep-th/0202037);
+  Tangherlini's flat slice is off by qℓ/r_h = 5e17; fewer than 1.8e21 bits needs a hole under l₅.
+- **The 95 rows (deduced).** Contradicted 2, restated 12, small end 40, figures moved 19, untouched 22.
+- **The law (READ; computed; deduced).** From Lemmas 1, 3 and 4 and premises P1, P2 and P4 of Everything Is Relative:
+  σG₅ℓ/c⁴ is the one number free of ħ, so the push is balanced and what is left carries ħ.
+- **What it asks for (deduced).** One dark energy for every witness needs gravity's running, 135/128, cancelled: 649's
+  separate field, whose leak adds no derivative at the plane and so keeps light's cone.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

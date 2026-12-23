@@ -14,7 +14,8 @@ Instrument: `lemmas/ell_gravleak.py` (J0-J9, selftest 9/9, mutants 2/2). No regi
 - **What it means:** about 94 % of the gravity we feel belongs to our own plane, and 6 % to the bulk.
 - **It rests on the 8D shape you adopted at 638.** Without its walls, the same idea gives no solution.
 - **It would change the theorem's dictionary,** so it needs your decision before it goes further. *[Item 651: M adopts
-  it, once its explanations are complete.]*
+  it, once its explanations are complete.]* *[Item 653 (`LAW-653.md`): not carried. A plane with this
+  leak breaks the one light cone of 328, as α does. Put to M.]*
 
 ## 1. Gravity's own leak (READ; deduced)
 

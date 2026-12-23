@@ -9,7 +9,9 @@ row rests on this, and none changes.
 - **The walls' energy no longer needs an assumption.** It is a push, exactly. That is now shown, not supposed.
 - **Matter's vacuum energy is the same kind of thing:** a constant push on our plane.
 - **Neither has a number of its own.** Only the total push can be seen, and the shape already contains it.
-- **The leak's 7.40 therefore rests on one law, and it is yours (630).** The law is not proved.
+- **The leak's 7.40 therefore rests on one law, and it is yours (630).** The law is not proved. *[Item 653
+  (`LAW-653.md`): M accepts the law as a named reading. It follows from the premises of M's published paper. The leak
+  itself fails the one light cone of 328.]*
 - **The leak is less sharply known than I said:** 7.1 to 7.7, or 6.7 to 8.1 at the widest.
 
 ## 1. Why the walls' energy is a push (computed, exact; deduced)

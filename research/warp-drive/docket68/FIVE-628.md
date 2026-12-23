@@ -132,6 +132,10 @@ energy is our small excess over it. The walls' own quantum energy is next. ℓ i
 So route A now rests on one law, M's of 630: everything uniform on a wall or crossing balances the pull, and the dark
 energy is what is left of gravity's own energy. It is not proved. The leak is 7.1 to 7.7 at 8.24 μm.]*
 
+*[Item 653 (`LAW-653.md`): M accepts the law as a named reading, and it follows from the premises of M's paper. The same
+paper's one light cone rules gravity's leak out, as it rules out α. If that stands, route A goes back to 649: a separate
+bulk field, which passes the test and leaves the rows alone.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.
