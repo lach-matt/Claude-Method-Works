@@ -1651,8 +1651,9 @@ claude.ai link.
 
 **It is not made by `webindex.py`.** `tools/warpmap.py` (standard library, `--selftest`, `--verify`)
 sets the map in a page: the document's head, a description, its canonical address, and a bar that
-links back to the explorer. The map inside is carried byte for byte, and the page names the commit it
-came from and the map's md5, so `--verify` takes the map back out and holds it against both. The page
+links back to the explorer. The map inside is carried byte for byte but for the site's name, added at
+the end of its title, and the page names the commit it came from and the map's md5, so `--verify`
+takes the map back out, without that addition, and holds it against both. The page
 follows the reader's system for light or dark, as the map does; the explorer's own toggle does not
 reach it. `webindex.py` knows the page's address, for the sitemap, and its `--verify` and `--selftest`
 check the page; neither writes it.
@@ -1675,20 +1676,28 @@ would then have run with the write token (found in review of the pull request, a
 page is made afresh on `main` as it stands at each try to push, never merged, so a run says
 "published" only when the page is on `main`.
 **There is no review step**, by the author's decision. A map the checker or `warpmap.py` turns away is
-not published and the last good page stays: the run fails if a push started it, and only warns if the
-timer did. It never publishes a map older than the one on the page.
+not published and the last good page stays: the run fails if a change to the map started it, and only
+warns if the timer did. It never publishes a map older than the one on the page.
 
-**When it runs.** On a push to the research branch that changes the map, once that branch holds the
-workflow file, because GitHub reads a push's workflows from the branch pushed to; and every quarter of
-an hour from `main`, which GitHub may run late. If the research moves to another branch, both places
-that name it in the workflow change.
+**When it runs.** Every quarter of an hour, which GitHub may run late; and within a minute or two of a
+push to the research branch that changes the map, once that branch holds
+**`.github/workflows/warp-map-changed.yml`**. That file holds no permission and only says that the map
+changed; the end of its run starts `warp-map.yml` by `workflow_run`. The step between them is there
+because GitHub reads a push's workflows from the branch pushed to, so a push that started the job
+itself could have brought its own version of the part that can write to `main`, where a workflow
+started by `workflow_run` or the timer is read from `main` alone. It keeps this job from handing its
+token to another branch's code; it is no wall around `main`, which is not protected, so whoever can
+push to the repository can push there too. If the research moves to another branch, the three places
+that name it change: two in `warp-map.yml`, one in `warp-map-changed.yml`.
 
 What was measured before it was relied on, 2026-12-23: the checker passes on a bare checkout of
-`docket68/`, under Python 3.11 and 3.12, for each of the map's thirteen newest versions; and the
-jobs' own steps, run against a stand-in repository in twenty-three cases, publish a newer map (from a
-partial copy, with `main` moving meanwhile, a push refused, a push that landed but reported failure), leave an
-older one alone, keep a checker that plants hooks and rewrites the page maker away from the write
-token, and refuse a map that fails its checker or carries a script, on a push and on the timer. A run on GitHub itself can only follow the merge that puts the workflow on `main`.
+`docket68/`, under Python 3.11 and 3.12, for each of the map's fifteen newest versions; and the
+jobs' own steps, run against a stand-in repository in thirty-five cases, publish a newer map (from a
+partial copy, with `main` moving meanwhile, a push refused, a push that landed but reported failure),
+leave an older one alone, settle two maps saved in the same second the same way every time, keep a
+checker that plants hooks and rewrites the page maker away from the write token, and refuse a map that
+fails its checker or carries a script, however the run was started. A run on GitHub itself can only
+follow the merge that puts the workflow on `main`.
 
 ## Provenance
 

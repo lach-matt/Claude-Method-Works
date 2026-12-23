@@ -7,26 +7,30 @@
 # It publishes with no review step, by the author's decision of 2026-12-23.
 #
 #   * A map its checker fails, or tools/warpmap.py refuses (a script on it, say), is not published: the page stays as
-#     the last good map made it. A run started by a push then fails, so somebody is told. A run started by the timer
-#     only warns, or the same refused map would send an e-mail every quarter of an hour.
+#     the last good map made it. A run started by a change to the map then fails, so somebody is told. A run started
+#     by the timer only warns, or the same refused map would send an e-mail every quarter of an hour.
 #   * It is two jobs, because the checker is the research branch's own code. "check" runs it, on a machine whose token
 #     can only read. "publish" can write to main, runs on another machine, and runs nothing of that branch's: it takes
 #     from "check" a commit and a date, reads the map again as a file, and makes the page with main's own warpmap.py.
 #   * It never goes back: a map whose commit is older than the one on the page is left alone, so a branch that is
-#     deleted, or that cannot be read for a moment, changes nothing.
-#   * A push starts it only when this file is on the branch pushed to: GitHub reads a push's workflows from that
-#     branch. Until the research branch has it, the timer, which runs from main, finds the new map.
+#     deleted, or that cannot be read for a moment, changes nothing. Of two maps saved in the same second, the one on
+#     the branch BRANCHES names first wins, every time.
+#   * No push starts it. GitHub reads a push's workflows from the branch pushed to, so a push could bring its own
+#     version of "publish". A push starts warp-map-changed.yml instead, which holds no permission, and the end of that
+#     run starts this one, which GitHub then reads from main. Until the research branch has that file, the timer,
+#     which also runs from main, finds the new map.
 #   * A commit made with a workflow's own token starts no other workflow, so the deploy is started by name.
 #   * GitHub may run a timer late, and turns timers off in a repository with no activity for 60 days.
 #
-# If the research moves to another branch, name it in BRANCHES and under push, below.
+# If the research moves to another branch, name it in BRANCHES and under workflow_run, below, and in warp-map-changed.yml.
 
 name: Warp map
 
 on:
-  push:
+  workflow_run:
+    workflows: [Warp map changed]
+    types: [completed]
     branches: [claude/warp-drive-theory-ditjk4]
-    paths: ["research/warp-drive/docket68/chainmap.html"]
   schedule:
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
@@ -67,15 +71,19 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           read -r have have_date < <(python3 tools/warpmap.py --recorded) || true
-          sha=""; date="${have_date:-}"
+          newest=""; date=""; unread=""
           for b in $BRANCHES; do
             row=$(gh api -X GET "repos/$GITHUB_REPOSITORY/commits" -f sha="$b" -f path="$MAP" -f per_page=1 \
-                    --jq '.[0] | select(.) | "\(.sha) \(.commit.committer.date)"') || { echo "::notice::$b could not be read"; continue; }
+                    --jq '.[0] | select(.) | "\(.sha) \(.commit.committer.date)"') || { echo "::notice::$b could not be read"; unread=yes; continue; }
             [ -n "$row" ] || continue
             echo "$b: ${row}"
             # dates are UTC to the second, so they sort as text
-            if [[ "${row#* }" > "$date" ]]; then sha="${row%% *}"; date="${row#* }"; fi
+            if [[ "${row#* }" > "$date" ]]; then newest="${row%% *}"; date="${row#* }"; fi
           done
+          sha=""
+          if [[ "$date" > "${have_date:-}" ]]; then sha="$newest"
+          # the same second as the page's map: taken if it is another map, and every branch was there to compare
+          elif [ "$date" = "${have_date:-}" ] && [ "$newest" != "${have:-}" ] && [ -z "$unread" ]; then sha="$newest"; fi
           echo "on the page: ${have:-none} ${have_date:-}"
           { echo "sha=$sha"; echo "date=$date"; } >> "$GITHUB_OUTPUT"
           [ -n "$sha" ] || echo "Nothing newer to publish." | tee -a "$GITHUB_STEP_SUMMARY"
@@ -99,7 +107,7 @@ jobs:
         run: |
           refuse() {
             echo "The map at ${SHA:0:9} was not published: $1 The page keeps the last good map." | tee -a "$GITHUB_STEP_SUMMARY"
-            if [ "$GITHUB_EVENT_NAME" = push ]; then echo "::error::map not published: $1"; exit 1; fi
+            if [ "$GITHUB_EVENT_NAME" = workflow_run ]; then echo "::error::map not published: $1"; exit 1; fi
             echo "::warning::map not published: $1"; exit 0
           }
           python3 tools/warpmap.py "map-source/$MAP" --commit "$SHA" --date "$DATE" --out trial.html || refuse "tools/warpmap.py refused it."
@@ -142,7 +150,7 @@ jobs:
             git checkout -q -f -B main FETCH_HEAD
             read -r have have_date < <(python3 tools/warpmap.py --recorded) || true
             if [ "${have:-}" = "$SHA" ]; then landed=yes; break; fi   # an earlier push that landed and did not say so
-            if [[ ! "$DATE" > "${have_date:-}" ]]; then
+            if [[ "$DATE" < "${have_date:-}" ]]; then
               echo "main already has a newer map." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
             fi
             python3 tools/warpmap.py "$RUNNER_TEMP/map.html" --commit "$SHA" --date "$DATE"

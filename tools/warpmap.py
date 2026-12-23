@@ -4,14 +4,16 @@
 The map is research/warp-drive/docket68/chainmap.html, a page without its outer shell (it begins at its <title>),
 as the research session writes and publishes it. This program sets it in a shell -- the document's head, a
 description, its canonical address, a link back to the site -- and writes public/warp/index.html. The map itself is
-carried byte for byte: nothing in it is added, dropped or reworded, its internal file names and references included,
-by the author's decision of 2026-12-23. The page names the commit it was made from and the md5 of the map, so
---verify can take the map back out of the page and hold it against both.
+carried byte for byte, its internal file names and references included, by the author's decision of 2026-12-23: the
+one addition is the site's name at the end of its <title>, which a browser's tab and a search engine show and the page
+itself does not. The page names the commit it was made from and the md5 of the map, so --verify can take the map back
+out of the page, without that addition, and hold it against both.
 
 It refuses a map that would be unsafe or broken as a page of this site. The explorer at the same address can hold a
 reader's own API key in the browser's storage, and a script on any page here could read it: so a map with a script,
 a frame, an event handler or a style sheet from anywhere but Google Fonts is refused, and the page's own policy tells
-the browser to run none. It also refuses a map that already has its outer shell, or has not one title and one <h1>.
+the browser to run none. It also refuses a map that already has its outer shell, or has not one title and one <h1>,
+and any map whose page would not pass --verify: such a page is never written.
 
 .github/workflows/warp-map.yml runs it whenever the map changes; see "The Warp page" in docs/WEB-INDEX.md.
 
@@ -51,7 +53,9 @@ _RECORD = re.compile(r"<!-- made by tools/warpmap\.py, never by hand: map at com
                      r"(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ), md5 ([0-9a-f]{32}) -->\n")
 # what a map opens with: its title, links, styles and comments, before its first visible element
 _HEAD = re.compile(r"(?:\s*(?:<title>.*?</title>|<link\b[^>]*>|<meta\b[^>]*>|<style\b[^>]*>.*?</style>|<!--.*?-->))+", re.S | re.I)
-_TITLE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
+_TITLE = re.compile(r"(<title>)(.*?)(</title>)", re.S | re.I)
+# stands before each part of the map. It carries the map's md5, which no map can contain, so no text of a map's is one.
+MARK = "<!-- map %s -->"
 
 # the link back, in the map's own colours; its class names are this program's, so no rule of the map's meets them
 BAR_STYLE = ("<style>.mi-bar { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; "
@@ -121,7 +125,8 @@ def wrap(source, commit, date):
     if bad:
         raise ValueError("; ".join(bad))
     head = _HEAD.match(text).group(0)
-    record = RECORD % (commit, date, hashlib.md5(source).hexdigest())
+    md5 = hashlib.md5(source).hexdigest()
+    record, mark = RECORD % (commit, date, md5), MARK % md5
     if not _RECORD.fullmatch(record):
         raise ValueError("a commit of 40 hexadecimal digits and a date as 2026-12-23T02:03:30Z, not %r and %r" % (commit, date))
     esc = lambda t: html.escape(t, quote=True)
@@ -132,19 +137,19 @@ def wrap(source, commit, date):
             + '<meta name="description" content="%s">\n<link rel="canonical" href="%s">\n<link rel="icon" href="%s">\n'
               % (esc(DESCRIPTION), esc(SITE_URL + PAGE), ICON)
             + BAR_STYLE
-            + "<!-- map -->" + _TITLE.sub(lambda m: "<title>%s%s</title>" % (m.group(1), SUFFIX), head, count=1)
-            + "</head>\n<body>\n" + BAR + "<!-- map -->" + text[len(head):] + FOOT).encode("utf-8")
+            + mark + _TITLE.sub(lambda m: m.group(1) + m.group(2) + SUFFIX + m.group(3), head, count=1)
+            + "</head>\n<body>\n" + BAR + mark + text[len(head):] + FOOT).encode("utf-8")
 
 
 def unwrap(page):
     """(the map's bytes, commit, date, md5) back out of a page, or None where it is not one of these."""
     text = page.decode("utf-8")
     rec = _RECORD.search(text)
-    parts = text.split("<!-- map -->", 2)
-    if not rec or len(parts) != 3 or not parts[1].endswith("</head>\n<body>\n" + BAR) or not parts[2].endswith(FOOT):
+    parts = text.split(MARK % rec.group(3), 2) if rec else []
+    if len(parts) != 3 or not parts[1].endswith("</head>\n<body>\n" + BAR) or not parts[2].endswith(FOOT):
         return None
     head = parts[1][:-len("</head>\n<body>\n" + BAR)]
-    head = _TITLE.sub(lambda m: "<title>%s</title>" % m.group(1).removesuffix(SUFFIX), head, count=1)
+    head = _TITLE.sub(lambda m: m.group(1) + m.group(2).removesuffix(SUFFIX) + m.group(3), head, count=1)
     return ((head + parts[2][:-len(FOOT)]).encode("utf-8"),) + rec.groups()
 
 
@@ -202,12 +207,19 @@ def selftest():
     names = [x for x, _a in r.tags]
     check("the page has one doctype, <html lang=en>, <head>, <body>, <title> and <h1>",
           [names.count(x) for x in ("!doctype", "html", "head", "body", "title", "h1")] + [dict(r.tags)["html"].get("lang")], [1] * 6 + ["en"])
-    check("its title is the map's with the site's name", _TITLE.search(t).group(1), "A &amp; B · The Master Index")
+    check("its title is the map's with the site's name", _TITLE.search(t).group(2), "A &amp; B · The Master Index")
     check("its description is 25 to 160 characters", 25 <= len(DESCRIPTION) <= 160, True)
     check("it links back to the site and names its own address", ('href="../index.html"' in t, SITE_URL + PAGE in t), (True, True))
     check("its policy runs no script and loads no more than Google Fonts",
           ("default-src 'none'" in t, "script-src" in t, sorted(set(re.findall(r"https?://[^\s;'\"]+", POLICY)))), (True, False, sorted(FONTS)))
     check("a page as made has no fault", page_faults(page), [])
+    for what, odd in (("a comment like the page's own markers", src.replace(b"</title>", b"</title>\n<!-- map -->", 1)),
+                      ("another page's marker and record", src.replace(b"</title>\n", ("</title>\n" + RECORD % (c, d, "0" * 32) + MARK % ("0" * 32)).encode(), 1)),
+                      ("its title tag in capitals", src.replace(b"<title>", b"<TITLE>").replace(b"</title>", b"</TITLE>")),
+                      ("a title that already ends in the site's name", src.replace(b"</title>", (SUFFIX + "</title>").encode(), 1)),
+                      ("line ends as Windows writes them", src.replace(b"\n", b"\r\n"))):
+        made = wrap(odd, c, d)
+        check("a map with %s comes back out whole" % what, (odd != src, page_faults(made), unwrap(made)[0] == odd), (True, [], True))
     # negative controls: each of these must be refused, or found
     check("a changed letter is found", page_faults(page.replace(b"One</h1>", b"Two</h1>"))[0][:18], "the map in it has ")
     check("a changed shell is found", page_faults(page.replace(b"Open the explorer", b"Open")), ["not a page this program made"])
@@ -246,6 +258,17 @@ def selftest():
         finally:
             os.chdir(here)
     check("a page is written to a bare file name, with no directory in it", (code, wrote == page), (0, True))
+    # GitHub reads a push's workflows from the branch pushed to: a push must never start the job that can write to main
+    flows = os.path.join(REPO, ".github", "workflows")
+    if os.path.isdir(flows):
+        job, says = ("".join(ln for ln in open(os.path.join(flows, f), encoding="utf-8") if not ln.lstrip().startswith("#"))
+                     for f in ("warp-map.yml", "warp-map-changed.yml"))
+        starts = re.findall(r"^  (\w+):", job.split("\non:\n", 1)[1].split("\npermissions:", 1)[0], re.M)
+        check("the job that can write to main is started by no push, only from main's own file",
+              (sorted(starts), "contents: write" in job), (["schedule", "workflow_dispatch", "workflow_run"], True))
+        check("the workflow a push does start holds no permission, and is the one the job waits for",
+              ("\npermissions: {}\n" in says, says.count("permissions"), "write" in says,
+               "workflows: [%s]" % re.search(r"^name: (.+)$", says, re.M).group(1) in job), (True, 1, False, True))
     held = read_page()
     if held is not None:
         check("the page on the site is what this program makes of the map it names", page_faults(held), [])
@@ -278,6 +301,8 @@ def main(argv=None):
         source = fh.read()
     try:
         page = wrap(source, args.commit, args.date)
+        if page_faults(page):
+            raise ValueError("its page would not pass --verify: " + "; ".join(page_faults(page)))
     except (ValueError, UnicodeDecodeError) as ex:
         print("refused: %s" % ex)
         return 1
