@@ -153,7 +153,21 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 661 (our plane, and the separate field).** You ruled that our plane is made by the heavy
+**Where it stands, at item 662 (the step, and the heavy field's strength).** You asked whether the step from the balance
+point to our leak can be derived, for the cypher program perhaps (M-DERIVE-STEP), and ruled the heavy field's strength
+one "only if all the math supports it" (M-STRENGTH-IF). No status moves.
+- **Not from what we have** (`STEP-662.md`, `lemmas/ell_step.py`). Two demands fix the separate field's two numbers at
+  balance, with no dark energy at all, and our plane's thickness only moves the balance. A step needs another cause.
+- **The step and ℓ are one unknown.** The cypher program does not return the step. It names the free direction, step ∝
+  ℓ⁴, and returns the step once ℓ is measured.
+- **The thickness as the cause** would fit in size for ℓ of 12 to 26 nm. The number in front is not fixed, −7.9 to +3.3,
+  and is negative in its simplest forms, so it is no derivation.
+- **Strength one is allowed, and not singled out.** The fair ways of counting it give 7 to 17 TeV at 8.24 μm. The
+  condition is not met, so the strength is not ruled and stays open.
+- **Open:** ℓ, unknown at this time, and the step with it; the heavy field's strength; the separate field's spin; the
+  second wave beside position 2; and the law, a named reading. Neither field is in the register.
+
+**Where it stood at item 661 (our plane, and the separate field).** You ruled that our plane is made by the heavy
 field (M-HEAVY-PLANE), and asked what the separate field is now. No status moves.
 - **The separate field is your primordial field of 649** (`OURPLANE-660.md`, `lemmas/ell_ourplane.py`): the one that
   leaks in and gives the dark energy. It feels the heavy field, through the same single wave, exactly. It is zero
@@ -1919,6 +1933,20 @@ M-HEAVY-PLANE, a ruling; and a question. No row changes.
 - **Position 2 (computed, exact).** A′ from −1/ℓ to 1/2ℓ across one surface: push 3σ/4, and V gains a wave in sin u.
 - **Each universe's leak (computed).** At our ℓ and M² the offset is zero at 0.001 below our leak, positive up to
   2.79, and at most 45 to 50 times ours. This cuts the top of 642's range.
+
+**Item 662: can the step be derived, and is the strength one?** (M: "can it be derived, question for the cypher program
+perhaps"; ℓ is unknown "at this current time"; strength one "only if all the math supports it"). `STEP-662.md`;
+`lemmas/ell_step.py` Q0-Q7, selftest 7/7, mutants 3/3; `cypher-step-2026-12-23/`. Carried as M's: M-DERIVE-STEP, a
+question, and M-STRENGTH-IF, a ruling with a condition. No row changes.
+- **The derived step is zero (computed; deduced).** At first power in t/ℓ the leak moves by −2.1 t/ℓ and the mass² by
+  +0.7 t/ℓ, and nothing is left. The system has determinant −1.37, the same at each power (deduced).
+- **The program (computed).** With the dark energy measured, the step breaks 1·ℓ + 4·c₄ + 4·step = 0, with the strength
+  given or not. With ℓ measured it is returned by all five languages. With the step put down to the thickness, nothing is
+  free and ℓ is a ninth power. The program then refuses the step, and four languages of five agree on ℓ⁹.
+- **The thickness (computed).** ρ = ħc·C(t/ℓ)/(16π²ℓ⁴) goes as ℓ^(−9/2): 12 to 26 nm for C from 1 to 30. C is −2.16,
+  −2.29 or −3.27 in its simplest forms, and −7.9 to +3.3 by how the leak is measured.
+- **The strength (computed; the record).** One is in range for every ℓ in the window, and nothing contradicts it. Other
+  counts set to one give ¼, 2 and 8.4 in 659's. The program returns it only when ℓ and the mass are both known.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

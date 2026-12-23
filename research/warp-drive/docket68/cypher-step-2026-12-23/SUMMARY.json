@@ -1,0 +1,175 @@
+{
+ "engine_checkout": "869e67fa3a69b9d517889143daaffc981b6f2b7e",
+ "engine_sha256": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+ "monotone_pin": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+ "solve": {
+  "HAVE": {
+   "step": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 5,
+    "law_broken": "1*ell + 4*content + 4*step = 0"
+   },
+   "ell": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 0,
+    "law_broken": null
+   },
+   "ell^4 / step": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 3,
+    "law_broken": null
+   },
+   "ell^9": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 0,
+    "law_broken": null
+   }
+  },
+  "ONE": {
+   "step": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 5,
+    "law_broken": "-2*ell + -8*content + -8*step + 1*heavy = 0"
+   },
+   "ell": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 3,
+    "law_broken": null
+   },
+   "ell^4 / step": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 3,
+    "law_broken": null
+   },
+   "ell^9": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 0,
+    "law_broken": null
+   }
+  },
+  "THICK": {
+   "step": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 5,
+    "law_broken": "The candidate is not in the integer lattice the exact rows generate, so it breaks one of their congruences."
+   },
+   "ell": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 4,
+    "law_broken": null
+   },
+   "ell^4 / step": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 4,
+    "law_broken": null
+   },
+   "ell^9": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 4,
+    "law_broken": null
+   }
+  },
+  "LENGTH": {
+   "step": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "ell": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "ell^4 / step": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "ell^9": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   }
+  },
+  "FIELD": {
+   "strength": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 0,
+    "law_broken": null
+   },
+   "heavy": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 3,
+    "law_broken": null
+   }
+  },
+  "FIELD_ELL": {
+   "strength": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 0,
+    "law_broken": null
+   },
+   "heavy": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 3,
+    "law_broken": null
+   }
+  },
+  "FIELD_BOTH": {
+   "strength": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "heavy": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   }
+  }
+ }
+}

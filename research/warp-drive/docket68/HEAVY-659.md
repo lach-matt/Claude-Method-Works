@@ -63,7 +63,8 @@ One pure number is left, the field's strength g = M³/f². It sets the mass: M�
   lighter.
 - **Highest.** Above this the field interacts with itself so strongly that it is no longer a field in any reliable
   sense.
-- **At strength one.** Another way of counting the strength would move this by a factor of about 1.4.
+- **At strength one.** Another way of counting the strength would move this by a factor of about 1.4. *[Item 662
+  (`STEP-662.md`), a correction: by 0.7 to 1.7, over five ways of counting. The mass is then 7 to 17 TeV.]*
 
 Below the highest mass the plane is sound. The field's own quantum ripples change its push by 2 parts in 10,000 at
 strength one, and by 15 percent at the top.
@@ -113,4 +114,5 @@ law above.** The second leak would be 2.58.
 
 What it would leave open is the field's strength. Your paper's fourth premise chooses no pure number, and sets its own
 boundary at one. Taken here, the strength is one, the mass is our plane's push, and the field adds no new scale. That
-matters, because the law of 653 says our plane adds no scale of its own. It is a reading, and yours to make.
+matters, because the law of 653 says our plane adds no scale of its own. It is a reading, and yours to make. *[Item 662:
+M rules it one "only if all the math supports it". The math does not single it out, so the strength stays open.]*

@@ -157,6 +157,10 @@ and its mass. If its strength is one, its mass alone gives ℓ: about 10 TeV for
 any ℓ in the window to within 0.02, and its last digits are the dark energy. What is left is ℓ, the size of the dark
 energy, and the heavy field's strength, which touches neither leak.]*
 
+*[Item 662 (`STEP-662.md`): the dark energy's step cannot be derived from what we have, and it goes as ℓ⁴, so it and ℓ
+are one unknown. Finding a cause for it would be a new way to ℓ. Our plane's thickness was tried: the size fits for 12 to
+26 nm, but not the sign. The strength is not ruled one, since the math does not single it out.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

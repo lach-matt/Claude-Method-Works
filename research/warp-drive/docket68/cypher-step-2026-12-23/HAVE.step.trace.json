@@ -1,0 +1,92 @@
+{
+ "schema": "cypher-binding-result/0.3",
+ "binding": "step-have-item662",
+ "binding_sha256": "ce639a4c89c9aed0c2f48785fa0d8fa8cf5313a61b7c210128b631d7d08c4ae0",
+ "engine_sha256": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+ "predicate": "demanded-by-other-rows",
+ "roster": "33.1",
+ "options": {
+  "statistics_order": 2
+ },
+ "candidate": [
+  0,
+  0,
+  1,
+  0
+ ],
+ "conditions": [
+  "The predicate is closure membership without the candidate's own row.",
+  "A false binary says no other admissible rows can demand the candidate. It does not say the candidate is absent.",
+  "False rests on saturation of the declared population and on the proved monotonicity of the pinned engine. It covers every completion and every removal inside that population, for this edition only.",
+  "True rests on the exact rows, which are taken as correct. Removal witnesses are single rows only and are not exhaustive.",
+  "Uncertain rows never support a true binary and cannot change a false one.",
+  "Every language reads the same rows. Agreement among them is not independent support.",
+  "A true must also satisfy every polynomial equation of the exact rows up to the degree stated in its trace, every integer congruence and every linear inequality, in the declared coordinates. A law of higher degree, or a non-polynomial law, is not checked.",
+  "The direction of each coordinate's declared order is taken as meaningful unless the coordinate is declared orientation-free.",
+  "No binary assesses existence. A true or false states closure membership only."
+ ],
+ "notice_coverage": {
+  "basis": "OFFLINE_MANUAL",
+  "absence_of_notices": "UNVERIFIED",
+  "external_check": "NOT-RUN"
+ },
+ "references": {
+  "monotonicity": "research_log/2026-12-21-periodic-coverage.md#monotonicity"
+ },
+ "existence": "NOT-ASSESSED",
+ "orientation_free": [],
+ "invariant_degree": null,
+ "admits": {
+  "exact_rows": [
+   "algebra",
+   "geometry",
+   "information",
+   "order",
+   "statistics"
+  ],
+  "all_rows": [
+   "algebra",
+   "geometry",
+   "information",
+   "order",
+   "statistics"
+  ],
+  "saturation": null
+ },
+ "rows": {
+  "exact": 9,
+  "uncertain": 0
+ },
+ "saturation_rows": null,
+ "invariants": {
+  "encoding": {
+   "ell": "value",
+   "content": "value",
+   "step": "value",
+   "heavy": "value"
+  },
+  "affine": {
+   "holds": false,
+   "relation": [
+    1,
+    4,
+    4,
+    0
+   ],
+   "constant": "0",
+   "statement": "1*ell + 4*content + 4*step = 0",
+   "candidate_value": "4"
+  },
+  "polynomial": "NOT-RUN",
+  "lattice": "NOT-RUN",
+  "hull": "NOT-RUN"
+ },
+ "decision": "UNDECIDED",
+ "binary": null,
+ "basis": null,
+ "reason": "Every language admits the candidate, but it breaks an exact invariant of the exact rows. See invariants.",
+ "uncertain_sources": [],
+ "robustness": "The relation is a property of the exact rows. A row that breaks it would remove this objection.",
+ "orientations_checked": 1,
+ "binary_meaning": null
+}

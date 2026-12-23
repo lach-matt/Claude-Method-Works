@@ -158,7 +158,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   (`HEAVY-659.md`): that heavier field is defined. It makes our plane's push, it can hold matter to our plane, and it
   would weigh between about 2 and 52 TeV. No known particle is it.]* *[Item 660
   (`OURPLANE-660.md`): M rules that our plane is made by that field. M's primordial field is the other one: it leaks
-  through our plane and gives the dark energy. Every row stands.]*
+  through our plane and gives the dark energy. Every row stands.]* *[Item 662
+  (`STEP-662.md`): why there is any dark energy at all cannot be derived yet. Left to themselves the equations balance
+  exactly. How much there is, and â„“, are one unknown: find either and the other follows.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.
