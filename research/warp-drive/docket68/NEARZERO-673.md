@@ -94,7 +94,8 @@ So this holder is withdrawn for our plane. The fall is as at 671: about 4 × 10�
 - 214's reflection can still be our plane's own faint answer. It is there at every length, each side its own. It just
   doesn't hold the hole.
 - The pull is still G M²/(π r_h²), so a holder still has to be as strong as the README's own ordinary gravity.
-- A charge on the hole still works, if it is of a kind the hole can't shed.
+- A charge on the hole still works, if it is of a kind the hole can't shed. *[Item 674 (`CHARGE-674.md`): the magnetic
+  kind is one.]*
 
 ## 5. What is open
 

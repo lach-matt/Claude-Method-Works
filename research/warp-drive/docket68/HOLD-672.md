@@ -122,6 +122,10 @@ plane, which has a thickness, 328 holds exactly.]*
 | the separate field, which ends on our plane and so sees a true mirror there | no. It acts on the hole only through its quantum energy, which is too weak above about 10¹⁵ bits (estimate) |
 | matter gathered round the hole | no. It would have to be some 10¹⁹ times denser than an atom's nucleus (estimate) |
 
+*[Item 674 (`CHARGE-674.md`): the charges worked out. A magnetic charge holds, and so would magnetic flux running through
+the corridor. A new force that ordinary matter carries is too weak, or the hole forgets it, for a README the size of a
+body.]*
+
 The first of these is a second way for 214 to be true: what we *see* with is light, and light is kept to our plane.
 
 One more limit. The hole has to be wider than our plane is thick. At the heavy field's strength one, that leaves out

@@ -182,7 +182,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   kept 671. Our plane's own faint answer to gravity holds a small hole, but only one size of README. A holder that grows
   with the README is still missing.]* *[Item 673 (`NEARZERO-673.md`): M ruled that gravity's own part on our plane is
   near zero and never zero, and it is. But it has the sign that pushes a hole off, so 672's holder is withdrawn. What
-  holds a small hole is open again.]*
+  holds a small hole is open again.]* *[Item 674 (`CHARGE-674.md`): a charge on the hole can hold it, if the hole keeps
+  it. Electric charge is shed. Magnetic charge is kept, and has never been seen. Magnetic flux running through the
+  corridor would do the same with no particle, but a mouth has to be born with it.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

@@ -34,7 +34,7 @@ right-hand column says only what the record holds today. Every ruling stays in f
 |---|---|---|
 | 139 | position 2's plane has a negative push, a quarter of ours; its energy is positive | an answer; 387 gives it its own σ at the destination |
 | 200 | position 2's plane counts once | the ratio of B6 is computed from it |
-| 213, 214 | the two bulks are not mirror images, and each sees its own reflection | statements; a mirror for each is what holds a small hole (671). At 672 the reflection can be our plane's faint answer to gravity, which holds one size of hole |
+| 213, 214 | the two bulks are not mirror images, and each sees its own reflection | statements; a mirror for each is what holds a small hole (671). At 672 the reflection can be our plane's faint answer to gravity, which holds one size of hole; withdrawn as a holder at 673. At 674 a magnetic charge or flux can hold it (`CHARGE-674.md`) |
 | 215 | both exist within the everything bulk index | a statement |
 | 226, 387 | each position 2 carries its own universe's values, and its own σ | answers |
 | 240, 285 | the copy is built under position 2's laws, and obeys them | statements |

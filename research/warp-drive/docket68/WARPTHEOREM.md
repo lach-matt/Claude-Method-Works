@@ -153,7 +153,24 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 673 (near zero, not zero).** You ruled that gravity is never zero, only near zero
+**Where it stands, at item 674 (a charge can hold it).** You asked whether a charge could hold the small hole
+(M-CHARGE-HOLDER), and to look to the offset work and the electromagnetic spectrum for it (M-LOOK-OFFSET-EM). No status
+moves.
+- **A charge kept to our plane can hold it** (`CHARGE-674.md`, `lemmas/hold_charge.py`), if it is 0.92 to 2.16 times the
+  one that would match the hole's own gravity. Field lines that stand still hold best of all. The offset gives exactly
+  nothing.
+- **The hole has to keep it.** Electric charge is shed in 1 to 100 clocks. A new force that ordinary matter carries is
+  either too weak, by the tests in orbit, or forgotten by the hole, for a README above about 10²⁵ bits.
+- **Magnetic charge is kept.** It comes in whole steps, as the offset work's own field does (639, 640). A 70 kg body's
+  hole needs 1.4 to 3.2 × 10⁸ steps, and its write then takes milliseconds. None has ever been seen.
+- **Or flux through the corridor, with no particle:** 0.6 to 1.3 × 10⁻⁶ Wb for a body. A mouth has to be born with it,
+  since the flux through a mouth never changes.
+- **The small trip is not restored.** The rows of 671 stand as they were left there. Under about 10¹⁷ bits a charge does
+  not settle it.
+- **Open:** how a mouth could be born with flux through it; what the field does to our plane where it is as dense; and
+  671's list.
+
+**Where it stood at item 673 (near zero, not zero).** You ruled that gravity is never zero, only near zero
 (M-GRAVITY-NEVER-ZERO), so 654's zero is not exact, asked for 654 to be revisited (M-REVISIT-654), and read its zero as
 an effect of scaling (M-ZERO-BY-SCALE). No status moves.
 - **It holds, and it is exact** (`NEARZERO-673.md`, `lemmas/near_zero.py`). Our plane's particles take up a share of
@@ -164,7 +181,7 @@ an effect of scaling (M-ZERO-BY-SCALE). No status moves.
 - **672's holder is withdrawn for our plane.** It needs a positive r_c, that is negative energy in the plane's skin.
   Ours is negative and pushes a small hole off.
 - **Open again:** what holds a small hole. Of 672 the reflection stands, and so does the measure of a holder, G M²/(π
-  r_h²).
+  r_h²). *[Item 674: a charge can, and the kind a hole keeps is magnetic.]*
 - **Open:** the size and sign of the particles' share of the steady part, near zero either way; and 671's list.
 
 **Where it stood at item 672 (what holds a small hole).** You kept 671 and left the register as it is, asked what holds
@@ -2293,6 +2310,25 @@ One agent tried to break it.
 - **A correction to 672 (computed; READ).** Its holder needs ⟨y²⟩ ≤ −0.52 r_h². Where one holds a hole, bubbles up to
   1.25 r_h have negative energy (Gregory, Kaloper, Myers and Padilla, 0707.2666, for the kind of trouble). Withdrawn for
   our plane. Our plane's own push is 6 × 10⁻⁹ of 671's pull for a body's hole.
+
+**Item 674: could a charge hold the small hole** (M: "Yes, work out whether a charge could hold it. And look to the
+offset work and the EM spectrum"). `CHARGE-674.md`; `lemmas/hold_charge.py` (C0-C10, selftest 16/16, mutants 2/2). No
+register row changed. One agent found the results again without seeing them, and another found the sources.
+- **The rule for a holder (computed, exact; AGENT).** Stress on our plane pulls the hole back as 4π r_h² ∫(ρ − p_out + 2
+  p_side) dr/r². The offset gives 0, light going in or out 0, a scalar cloud less than 0, light all round 4ρ/3, and still
+  field lines 4u.
+- **A charge (computed; AGENT).** Q/(√(4πε₀G) M) from 0.916 to 2.161. At rest u is 0.51 to 1 of σ at the hole: 7 to 10 ×
+  10²³ T at every size. The two-bulk solver holds a hole 0.48 ℓ wide at 2 : 1 for e = 0.15 to 0.25 (N = 14, 18).
+- **Electric (estimate).** About 136 clocks for the example README, under one for a body.
+- **A new force (computed; READ).** Reach L: lost at c r_h/L² (Mirbabayi and Gruzinov, 1303.2665). A body needs L ≥ 4.7
+  cm. The table-top tests leave 27 to 41 μm. With no end of reach: at most 8 × 10⁻¹² of gravity on baryons (Fayet,
+  2507.02723), against 0.84 at least.
+- **Magnetic (computed; READ).** Kept (Maldacena, 2004.06084). One step holds 2 to 7 × 10¹⁶ bits. The field's lines carry
+  the hole's heat, and a body's write goes from 10.5 hours to 0.5 to 11 ms (estimate).
+- **Flux with no charge (computed; READ, Misner and Wheeler 1957).** Conserved through each mouth, so it can't be added
+  after.
+- **The small end (estimate; AGENT).** The well is 0.4 of the example README's own heat, and outlasts the write above
+  about 10¹⁷ bits.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
