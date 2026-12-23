@@ -153,7 +153,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 647 (σ and ℓ, put to the cypher program).** You asked to put σ and ℓ to the collaboration's
+**Where it stands, at item 648 (ℓ and σ solved as variables).** You asked for ℓ and σ to be solved for as the unknowns
+of equations, with explicit values, and put to the cypher program that way (M-SOLVE). No status moves.
+- **The system solves exactly** (`SOLVE-648.md`, `lemmas/ell_solve.py`). ℓ = (c₄/16π²)^(1/4) × 88.1 μm and σ =
+  3√(ρρ_P/c₄), with c₄ a pure number that counts the bulk's fields.
+- **Explicit values.** One conformal field crossing our plane gives ℓ = 8.24 μm and σ = 4.25e53 J/m³, gravity's own share
+  not counted. Gravity alone gives no real solution. Up to eight such fields give five values, 8.24 to 10.28 μm.
+- **The cypher program agrees.** With the two equations we have it finds ℓ and σ not fixed and names the free direction.
+  With a third (the list of fields, a balance's reading, or ℓ's own tie or note) it says yes.
+- **What is open is the list of the bulk's fields**, and whether gravity's own share counts.
+
+**Where it stood at item 647 (σ and ℓ, put to the cypher program).** You asked to put σ and ℓ to the collaboration's
 cypher program (M-ASK-SIGMA). No status moves.
 - **It gives neither** (`cypher-sigma-ell-2026-12-23/SIGMA-ELL.md`). Three questions, and nothing demanded beyond the
   rows. It confirms two patterns: everything measured leaves ℓ out, and every reading that touches σ is only a limit.
@@ -1615,6 +1625,17 @@ them). Carried as M's: M-ASK-SIGMA, a direction. No row rests on it.
 - **FIX.** Gravity alone breaks the rows' law (its c4 is negative with no scale named). With one added field: 3 to 4
   languages, 4 to 5 with 633's tuned pair counted. Taken as certain, that pair turns it to yes in the declared
   direction and leaves it undecided with the gravity label reversed.
+
+**Item 648: ℓ and σ solved as variables** (M: "We need to treat ℓ and σ as coefficients and evaluate each to explicit
+values …"). `SOLVE-648.md`; `lemmas/ell_solve.py` Y0-Y8, selftest 8/8, mutants 2/2; `cypher-solve-2026-12-23/`
+(`solve_on_cypher.py --check` replays it). Carried as M's: M-SOLVE, a direction. No row rests on it.
+- **The system (computed, exact).** (σ − 2ρ)ℓ² = 3c⁴/(4πG) and 16π²ρℓ⁴ = c₄ħc. With ℓ = A·L_DE and σ = B√(ρρ_P), A²B =
+  3/(4π) for every c₄. This is 379's D4 with λ⁴ = c₄/16π². The free direction of (ℓ, σ, c₄) is (1, −2, 4).
+- **The values (computed).** 31/2560: 8.244 μm, 4.25e53 J/m³. The dark dimension's circle: 7.43 μm, 5.24e53. Gravity
+  with one fermion: 21.5 to 29.2 μm, excluded. The Higgs tie: 0.667 nm, 6.5e61, c₄ = 5.2e-19. The top is c₄ = 0.0332.
+- **On the program.** Main 869e67fa, engine 5dfaaebd. Two equations: ℓ⁴ and c₄ get all five languages and break the
+  exact law ℓ − 2σ + 4c₄ = 0. With a third equation the answer is yes, DEMANDED_BY_EXACT_ROWS.
+- **A test (computed).** β = (2/3)ℓ² = 4.53e-5 mm² at 8.24 μm, 1.66 times under HUST's limit.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

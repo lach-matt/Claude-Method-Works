@@ -1,0 +1,315 @@
+{
+ "engine_checkout": "869e67fa3a69b9d517889143daaffc981b6f2b7e",
+ "engine_sha256": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+ "monotone_pin": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+ "units": {
+  "item648.gravity": "PASS",
+  "item648.vacuum": "PASS",
+  "item648.balance": "PASS",
+  "item648.higgs": "PASS",
+  "item648.solution_ell": "PASS",
+  "item648.solution_sigma": "PASS",
+  "control.wrong_power": "ERROR"
+ },
+ "values": {
+  "contents": [
+   186,
+   225,
+   372,
+   411,
+   558,
+   668,
+   854,
+   893
+  ],
+  "unit": "1/15360",
+  "solved": {
+   "186": [
+    [
+     186,
+     186
+    ]
+   ],
+   "225": [
+    [
+     225,
+     225
+    ]
+   ],
+   "372": [
+    [
+     372,
+     372
+    ]
+   ],
+   "411": [
+    [
+     411,
+     411
+    ]
+   ]
+  },
+  "laws": [
+   "-1*content + 1*ell4 = 0",
+   "-1*content + 1*inverse_sigma2 = 0"
+  ],
+  "one_answer_each": true
+ },
+ "solve": {
+  "TWO": {
+   "ell^4": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 5,
+    "law_broken": "1*ell + -2*sigma + 4*content = 0"
+   },
+   "ell^2": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 4,
+    "law_broken": null
+   },
+   "ell": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 0,
+    "law_broken": null
+   },
+   "sigma^2": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 4,
+    "law_broken": null
+   },
+   "sigma": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 3,
+    "law_broken": null
+   },
+   "content": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 5,
+    "law_broken": "1*ell + -2*sigma + 4*content = 0"
+   },
+   "sigma^2 content": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 0,
+    "law_broken": null
+   }
+  },
+  "FIELDS": {
+   "ell^4": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "ell^2": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 4,
+    "law_broken": null
+   },
+   "ell": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 0,
+    "law_broken": null
+   },
+   "sigma^2": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "sigma": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 4,
+    "law_broken": null
+   },
+   "content": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "sigma^2 content": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   }
+  },
+  "BALANCE": {
+   "ell^4": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "ell^2": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "ell": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 0,
+    "law_broken": null
+   },
+   "sigma^2": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "sigma": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "content": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "sigma^2 content": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   }
+  },
+  "LENGTH": {
+   "ell^4": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "ell^2": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "ell": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "sigma^2": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "sigma": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "content": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   },
+   "sigma^2 content": {
+    "decision": "CONDITIONAL",
+    "binary": true,
+    "basis": "DEMANDED_BY_EXACT_ROWS",
+    "languages": 5,
+    "law_broken": null
+   }
+  },
+  "TWO (wide box)": {
+   "ell^4": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 5,
+    "law_broken": "1*ell + -2*sigma + 4*content = 0"
+   },
+   "ell^2": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 4,
+    "law_broken": null
+   },
+   "ell": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 0,
+    "law_broken": null
+   },
+   "sigma^2": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 4,
+    "law_broken": null
+   },
+   "sigma": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 3,
+    "law_broken": null
+   },
+   "content": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 5,
+    "law_broken": "1*ell + -2*sigma + 4*content = 0"
+   },
+   "sigma^2 content": {
+    "decision": "UNDECIDED",
+    "binary": null,
+    "basis": null,
+    "languages": 3,
+    "law_broken": null
+   }
+  }
+ }
+}

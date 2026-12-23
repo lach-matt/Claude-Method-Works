@@ -1,0 +1,71 @@
+{
+ "schema": "cypher-binding-result/0.3",
+ "binding": "solve-two-item648",
+ "binding_sha256": "3a82f2efd89c4008f9a972154eb4dacf9a7c08f70c68dcc24a894601f489ed7f",
+ "engine_sha256": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
+ "predicate": "demanded-by-other-rows",
+ "roster": "33.1",
+ "options": {
+  "statistics_order": 2
+ },
+ "candidate": [
+  0,
+  1,
+  0
+ ],
+ "conditions": [
+  "The predicate is closure membership without the candidate's own row.",
+  "A false binary says no other admissible rows can demand the candidate. It does not say the candidate is absent.",
+  "False rests on saturation of the declared population and on the proved monotonicity of the pinned engine. It covers every completion and every removal inside that population, for this edition only.",
+  "True rests on the exact rows, which are taken as correct. Removal witnesses are single rows only and are not exhaustive.",
+  "Uncertain rows never support a true binary and cannot change a false one.",
+  "Every language reads the same rows. Agreement among them is not independent support.",
+  "A true must also satisfy every polynomial equation of the exact rows up to the degree stated in its trace, every integer congruence and every linear inequality, in the declared coordinates. A law of higher degree, or a non-polynomial law, is not checked.",
+  "The direction of each coordinate's declared order is taken as meaningful unless the coordinate is declared orientation-free.",
+  "No binary assesses existence. A true or false states closure membership only."
+ ],
+ "notice_coverage": {
+  "basis": "OFFLINE_MANUAL",
+  "absence_of_notices": "UNVERIFIED",
+  "external_check": "NOT-RUN"
+ },
+ "references": {
+  "monotonicity": "research_log/2026-12-21-periodic-coverage.md#monotonicity"
+ },
+ "existence": "NOT-ASSESSED",
+ "orientation_free": [],
+ "invariant_degree": null,
+ "admits": {
+  "exact_rows": [
+   "algebra",
+   "geometry",
+   "order"
+  ],
+  "all_rows": [
+   "algebra",
+   "geometry",
+   "order"
+  ],
+  "saturation": [
+   "algebra",
+   "geometry",
+   "information",
+   "order",
+   "statistics"
+  ]
+ },
+ "rows": {
+  "exact": 11,
+  "uncertain": 0
+ },
+ "saturation_rows": 134,
+ "invariants": null,
+ "decision": "UNDECIDED",
+ "binary": null,
+ "basis": null,
+ "reason": "The languages disagree, and they disagree for every completion that keeps the exact rows.",
+ "uncertain_sources": [],
+ "robustness": "Depends on coverage.",
+ "orientations_checked": 1,
+ "binary_meaning": null
+}

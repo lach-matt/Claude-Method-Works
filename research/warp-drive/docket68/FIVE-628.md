@@ -112,6 +112,10 @@ about 3 to 34 times σ^(1/4).]*
 route A it leaves one way open, gravity with one added bulk field, and points at the constant of 633's method as what to
 settle.]*
 
+*[Item 648 (`SOLVE-648.md`): ℓ and σ solved as the unknowns of two equations, exactly, up to one pure number c₄, the
+count of the bulk's fields. One conformal field crossing our plane gives 8.24 μm and 4.25e53 J/m³, with gravity's own
+share not counted; gravity alone gives no real solution. So route A now waits on the list of the bulk's fields.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.
