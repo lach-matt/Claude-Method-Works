@@ -1252,6 +1252,10 @@ sounds like a law of observation"; "Do you want to name the scale at which "no c
 need to fully explore this"). No status moves.
 - **The cypher program (M-CYPHER-GRAVITON).** Collaboration PR #54, `research/graviton-measure-term-2026-12-23`,
   merged as c4e5629 once CI was green on its head 15340d7 (acceptance 34/34, 1130 tests):
+  - *Note, after the merge:* Graphify's review of PR #54, posted before the merge and not read until after it, found
+    that any boundary label other than D passed as Robin. It reproduced on the two Robin fields and is fixed at the
+    cause in collaboration PR #55 (def60b8; acceptance 34/34, 1131 tests). Its review-pin finding is about how the
+    system is designed and is left to the authors.
   - `research/cypher-vacuum-energy-graviton.v0.1.json`, the table;
   - `computational/graviton_measure_term.py`, a stdlib validator and a new acceptance check. It reproduces MNSS's
     two rows, GPT 2003's minimal row and GPT 2000's graviton constant exactly, checks zeta(0) = −a4, and recomputes
