@@ -116,6 +116,10 @@ settle.]*
 count of the bulk's fields. One conformal field crossing our plane gives 8.24 μm and 4.25e53 J/m³, with gravity's own
 share not counted; gravity alone gives no real solution. So route A now waits on the list of the bulk's fields.]*
 
+*[Item 649 (`LEAK-649.md`): the bulk's fields are named: gravity, and M's separate primordial field, which leaks into our
+universe. With both counted, a scalar with leak b = 2.48 puts ℓ in the window with no scale named. So route A works for
+a definite leak, and what sets the leak is the open question.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

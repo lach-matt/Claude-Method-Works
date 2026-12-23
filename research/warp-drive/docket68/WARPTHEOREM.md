@@ -153,7 +153,16 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 648 (ℓ and σ solved as variables).** You asked for ℓ and σ to be solved for as the unknowns
+**Where it stands, at item 649 (the primordial field that leaks into our universe).** You ruled that the primordial
+field is separate from gravity, lives in the bulk beside it, and leaks into ours, giving our universe its constant
+(M-PRIMORDIAL-SEPARATE, M-PRIMORDIAL-LEAK). No status moves.
+- **It gives a real solution** (`LEAK-649.md`, `lemmas/ell_leak.py`). With gravity and one leaking scalar both counted,
+  no scale has to be named, and ℓ falls inside the window. Gravity alone gave none.
+- **The leak is needed, and it is pinned.** Wide open or shut, there is no solution. Partly open, the leak is b = 2.48
+  and the field's mass M² = −2.69/ℓ², each to within 0.7 % over the whole window.
+- **What sets the leak is open.** ℓ and σ now rest on that one number, and nothing in the theorem gives it.
+
+**Where it stood at item 648 (ℓ and σ solved as variables).** You asked for ℓ and σ to be solved for as the unknowns
 of equations, with explicit values, and put to the cypher program that way (M-SOLVE). No status moves.
 - **The system solves exactly** (`SOLVE-648.md`, `lemmas/ell_solve.py`). ℓ = (c₄/16π²)^(1/4) × 88.1 μm and σ =
   3√(ρρ_P/c₄), with c₄ a pure number that counts the bulk's fields.
@@ -1636,6 +1645,18 @@ values …"). `SOLVE-648.md`; `lemmas/ell_solve.py` Y0-Y8, selftest 8/8, mutants
 - **On the program.** Main 869e67fa, engine 5dfaaebd. Two equations: ℓ⁴ and c₄ get all five languages and break the
   exact law ℓ − 2σ + 4c₄ = 0. With a third equation the answer is yes, DEMANDED_BY_EXACT_ROWS.
 - **A test (computed).** β = (2/3)ℓ² = 4.53e-5 mm² at 8.24 μm, 1.66 times under HUST's limit.
+
+**Item 649: the primordial field that leaks** (M: "a separate field that lives in the bulk alongside gravity and it
+leaks into our own …"). `LEAK-649.md`; `lemmas/ell_leak.py` E0-E9, selftest 9/9, mutants 2/2. Carried as M's:
+M-PRIMORDIAL-SEPARATE and M-PRIMORDIAL-LEAK, rulings. No row rests on them. M named no kind; a scalar is taken.
+- **The running (computed, exact).** For mass M and leak b (z∂φ = bφ at the plane): (16M⁴ − 64M²b² + 128M²b + 24M² + 32b⁴
+  − 192b³ + 192b² + 48b + 27)/128, by two derivations. It has to cancel gravity's 135/128.
+- **Controls (computed).** −0.02771 for gravity per polarization, and −0.11582 for MNSS's even scalar (−593/5120).
+- **The leak is needed (computed, exact).** No solution at b = 0, none for coupling to curvature alone, and c₄ = −2.33
+  with the field shut out.
+- **The solution (computed).** b from 2.4717 to 2.4882 with M² from −2.685 to −2.695 covers the window; ± 0.011 in b
+  from the method's constant (633 F6). Another at b = 6.59 needs 0.04 %.
+- **The field (computed).** Stable (M² above −4, b above 0.86), and felt on our plane as a potential 1/r^5.3.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

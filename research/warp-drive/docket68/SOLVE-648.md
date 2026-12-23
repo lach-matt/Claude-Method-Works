@@ -88,6 +88,10 @@ sharper** than HUST's would test all five values of section 3.
 
 ## 6. What is still open
 
+*[Item 649 (`LEAK-649.md`): you ruled the primordial field separate from gravity, and leaking into our universe. With
+both counted, a scalar gives a real solution inside the window when its leak is b = 2.48. So the first two points below
+are answered for that field; what sets the leak is open.]*
+
 - **Which fields are in the bulk.** The theorem has gravity alone, and that has no solution. So either there is another
   field, or equation (2) is not the whole of the dark energy, as 639 allows.
 - **Gravity's own share.** The graviton is always there. Counted with its scale at the pixel it adds −0.14, which
