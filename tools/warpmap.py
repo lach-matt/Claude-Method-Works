@@ -159,7 +159,10 @@ def wrap(source, commit, date):
 
 def unwrap(page):
     """(the map's bytes, commit, date, md5) back out of a page, or None where it is not one of these."""
-    text = page.decode("utf-8")
+    try:
+        text = page.decode("utf-8")
+    except UnicodeDecodeError:
+        return None
     rec = _RECORD.search(text)
     parts = text.split(MARK % rec.group(3), 2) if rec else []
     if len(parts) != 3 or not parts[1].endswith("</head>\n<body>\n" + BAR) or not parts[2].endswith(FOOT):
@@ -238,6 +241,7 @@ def selftest():
         check("a map with %s comes back out whole" % what, (odd != src, page_faults(made), unwrap(made)[0] == odd), (True, [], True))
     # negative controls: each of these must be refused, or found
     check("a changed letter is found", page_faults(page.replace(b"One</h1>", b"Two</h1>"))[0][:18], "the map in it has ")
+    check("a page that is not UTF-8 is found, and does not stop the check", page_faults(page.replace(b"One</h1>", b"\xff</h1>")), ["not a page this program made"])
     check("a changed shell is found", page_faults(page.replace(b"Open the explorer", b"Open")), ["not a page this program made"])
     check("a changed policy is found", page_faults(page.replace(b"default-src 'none'", b"default-src *")), ["not what this program makes of the map in it"])
     for name, bad, say in (
