@@ -126,7 +126,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   be thin. With three walls crossing at our place they are endless and only appear small to us, as the depth does.]*
   *[Item 638 (`SIGMA-638.md`): that is now our 8D bulk. It keeps every row, and it does not explain the dark energy.]*
   *[Item 639 (`CONTAIN-639.md`): read as a constant whose job is to hold gravity to each cell, the dark energy has to be
-  positive, as it is. Its size is still not explained, and matter is held by something else.]*
+  positive, as it is. Its size is still not explained, and matter is held by something else.]* *[Item 640
+  (`SECOND-640.md`): its size would follow from how much of the outside space belongs to each cell. What sets that share
+  is open.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

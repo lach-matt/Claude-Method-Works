@@ -56,7 +56,8 @@ about 10²⁶ m.
 ## 5. The size stays open (computed)
 
 Holding asks only that (ℓ/L_H)² be above zero. For there to be any four-dimensional range it must also be below one. Ours
-is 2.0 × 10⁻⁶³. Nothing in the reading picks that number.
+is 2.0 × 10⁻⁶³. Nothing in the reading picks that number. *[Item 640 (`SECOND-640.md`): with the field of section 6 it
+becomes an ordinary number, the cell's share of the outside. What sets the share is open.]*
 
 ## 6. A known kind of constant (computed; READ)
 

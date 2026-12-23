@@ -155,6 +155,8 @@ def body_text(page):
     h0 = page.index("<header")
     h1 = page.index("</header>", h0)
     rest = page[:h0] + page[h1:]
+    # [640: styles and scripts are not text; the CSS's "640px" had stood in for item 640]
+    rest = re.sub(r"<(style|script)\b.*?</\1>", " ", rest, flags=re.S)
     return html.unescape(re.sub(r"<[^>]+>", " ", rest))
 
 

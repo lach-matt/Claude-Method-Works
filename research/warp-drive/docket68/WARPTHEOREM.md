@@ -153,7 +153,16 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 639 (the offset as a constant that holds each cell to four dimensions).** You asked whether
+**Where it stands, at item 640 (can the second bulk constant be derived?).** You said the bulk needs a second constant
+and asked whether we can derive it from what we have (M-SECOND-CONSTANT). No status moves.
+- **Its form, yes; its size, no** (`SECOND-640.md`, `lemmas/ell_second.py`). Given one new field and your 4+4 swap, the
+  constant comes in steps of π divided by the cell's share of the outside space. Nothing we have sets that share.
+- **It is now an ordinary number.** The share would be 1.77 to 1.91 pixels wide with 638's quantum energy counted, or
+  117 μm if the constant is all of the dark energy.
+- **Neighbouring cells do not space themselves.** Their push and pull balance only at an unstable distance. So the second
+  constant stands as G does, measured, and σ stays the one free number.
+
+**Where it stood at item 639 (the offset as a constant that holds each cell to four dimensions).** You asked whether
 the offset is the bulk's own primordial constant, one that keeps every cell in its own four dimensions
 (M-OFFSET-CONTAINS). No status moves.
 - **It gives the sign a reason** (`CONTAIN-639.md`, `lemmas/ell_contain.py`). Gravity is held to a cell with a margin
@@ -1479,6 +1488,20 @@ rests on it; no status moves.
   fill the adopted bulk with finite energy, so each cell carries its own.
 - **It replaces "no classical offset",** the assumption of 629 to 638. The constant and the quantum part add, and only
   the sum is seen.
+
+**Item 640: can the second bulk constant be derived?** (M: "We need a second bulk constant. Do you think we can derive it
+from what we have?"). `SECOND-640.md`; `lemmas/ell_second.py` S0-S9, selftest 10/10, mutants 3/3. Carried as M's:
+M-SECOND-CONSTANT. No row rests on it; no status moves.
+- **The form (computed, exact; READ).** For a four-index field in 8D the bending drops out and the strength is a pure
+  number. The 4+4 swap sets it to g² = 2π, and n steps are worth πn²/V, V the cell's share of the outside. It is
+  hep-th/0004134's formula with 8D numbers.
+- **The share (computed).** (117 μm)⁴ if the constant is all of the dark energy. With 638's quantum energy, kℓ wide with
+  k = 1.77 to 1.91; 1 % in k moves ℓ by a factor of 12. One pixel and two pixels both fail.
+- **What we have gives no share (computed; READ).** The adopted outside is endless. A free neighbour in the depth must be
+  5.1 ℓ away or more (hep-th/9911055, with Cassini); an even share puts it at 2.2 or 0.65 ℓ. Push and pull between
+  neighbours balance only at a maximum.
+- **Named, not proved.** The field is new and its waves are not in c4; the swap as a symmetry; the 1-in-1,300
+  cancellation.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

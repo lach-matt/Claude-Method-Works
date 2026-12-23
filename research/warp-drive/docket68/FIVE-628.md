@@ -89,6 +89,10 @@ the window without tuning.]*
 (M-OFFSET-CONTAINS). It gives the offset its positive sign and leaves its size open. Under it the offset is not all
 quantum energy, so route A no longer derives ℓ, and route B, observation, is what is left.]*
 
+*[Item 640 (`SECOND-640.md`): the constant's form can be derived, given one new field: steps of π over the cell's share
+of the outside space. Its size cannot, because nothing we have sets the share. With the share known, route A would
+open again.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.
