@@ -20,7 +20,7 @@ right-hand column says only what the record holds today. Every ruling stays in f
 | 649 | the primordial field is a separate field beside gravity, and leaks into our own | worked out; not shown to be needed |
 | 650 | each cell has its own leak | strained by 669 and 670 |
 | 653 | the law that every witness sees the same | a named reading, not a proof |
-| 654 | gravity's own plane term is zero | follows from 328 (653) |
+| 654 | gravity's own plane term is zero | follows from 328 (653); whether it covers the small term our own particles make is put to M (672) |
 | 656 | the leak and G are the same for gravity | computed |
 | 657 | there are two leaks | one alone does not fit (656) |
 | 660 | our plane is made by the heavy field | an exact solution exists; that it must be this one is not shown |
@@ -33,7 +33,7 @@ right-hand column says only what the record holds today. Every ruling stays in f
 |---|---|---|
 | 139 | position 2's plane has a negative push, a quarter of ours; its energy is positive | an answer; 387 gives it its own σ at the destination |
 | 200 | position 2's plane counts once | the ratio of B6 is computed from it |
-| 213, 214 | the two bulks are not mirror images, and each sees its own reflection | statements; a mirror for each is what holds a small hole (671) |
+| 213, 214 | the two bulks are not mirror images, and each sees its own reflection | statements; a mirror for each is what holds a small hole (671). At 672 the reflection can be our plane's faint answer to gravity, which holds one size of hole |
 | 215 | both exist within the everything bulk index | a statement |
 | 226, 387 | each position 2 carries its own universe's values, and its own σ | answers |
 | 240, 285 | the copy is built under position 2's laws, and obeys them | statements |

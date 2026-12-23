@@ -77,7 +77,10 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"not predicted; most of it comes from inside", 670),
               (r"The hole stays on our plane, because", 671), (r"Whether gravity passes through our plane", 671),
               (r"halve σ", 671), (r"Its dark energy is half ours", 671),
-              (r"no step of the trip changes\.</p>\s+<h3>The two", 671))
+              (r"no step of the trip changes\.</p>\s+<h3>The two", 671),
+              (r"Only a mirror held\s+it there", 672), (r"Which way to go \(671\)", 672),
+              (r"A mirror does, and then each side has its own gravity and the six copies fail", 672),
+              (r"So two of your rulings pull against each other", 672))
 
 
 def words():

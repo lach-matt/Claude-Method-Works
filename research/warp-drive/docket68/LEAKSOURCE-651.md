@@ -47,6 +47,9 @@ far short:
 
 That fits your 587: gravity comes first, and mass is its product.
 
+*[Item 672 (`HOLD-672.md`): far too weak to be the leak, but about as strong as it takes to hold a hole of 10²⁷ bits on
+our plane.]*
+
 ## 3. Why the primordial constants alone do not give the number (READ; computed)
 
 G, ħ and the Planck length make no pure number between them. The collaboration's reconstruction of your constants shows

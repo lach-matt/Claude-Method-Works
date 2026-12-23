@@ -26,6 +26,9 @@ is the one of 649, separate from gravity. Each cell still has its own leak (650)
 Two results from those items do not depend on gravity's leak, and stay: the walls' and matter's energies are push
 (652), and the law follows from your paper's premises (653).
 
+*[Item 672 (`HOLD-672.md`): gravity's zero here is the exact one, for a term put in by hand. The particles of our plane
+make a far smaller one by themselves, about 10⁻²⁷ m long. Whether this ruling covers it is put to M.]*
+
 ## 2. The light cone (computed; deduced)
 
 What failed at 653 was a ripple of the plane's own bending. Without gravity's own term on the plane, there is no such

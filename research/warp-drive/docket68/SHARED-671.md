@@ -124,6 +124,9 @@ bowl gets shallower as the hole shrinks, and at two to one it is gone at about 1
 | two bulks of the same size | no pull, but almost nothing to hold it either |
 | your 214, each bulk with its own reflection | yes. But that is a gravity for each side, and then the six copies fail |
 
+*[Item 672 (`HOLD-672.md`): M kept 671. A sixth idea does hold a small hole: our plane's own particles answering
+gravity, a faint reflection that lets gravity pass. But one plane holds only one size of README.]*
+
 So two of your rulings pull against each other here: 671, one gravity shared, which the light field needs, and 214,
 each sees its own reflection, which the small hole needs.
 
@@ -136,7 +139,7 @@ it. It is recorded here and not yet repaired.
 
 ## 7. What is open
 
-- **What holds a small hole on our plane,** if gravity is shared.
+- **What holds a small hole on our plane,** if gravity is shared. *[Item 672: in part. See `HOLD-672.md`.]*
 - **Where position 2's own face stands.** One shared surface has one outside. The record puts position 2's face in a
   second one.
 - **Whether our hole radiates into position 2,** and with it 336.

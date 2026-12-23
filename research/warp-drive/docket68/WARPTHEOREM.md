@@ -153,7 +153,22 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 671 (one gravity, shared).** You ruled that 276 is about the README's passage only, so gravity
+**Where it stands, at item 672 (what holds a small hole).** You kept 671 and left the register as it is, asked what holds
+the small hole (M-WHAT-HOLDS), and read 214's reflection as something different with a mirror's appearance
+(M-REFLECTION-IS-OTHER). No status moves.
+- **214 can stand beside 671** (`HOLD-672.md`, `lemmas/hold_reflect.py`). Gravity passes, and our plane's own particles
+  answer it with a faint trace: a reflection, each side its own, that needs no likeness between the sides.
+- **That trace holds a small hole, but only of one size.** Its strength r_c must lie between 2.36 and 4.5 r_h²/ℓ. Below,
+  the hole slides off. Above, our plane buckles beside it. One plane has one r_c, so it holds a range of 2.6 in bits.
+- **What a holder has to be** (exact). The pull off our plane is G M²/(π r_h²), the README's own ordinary gravity. So a
+  holder must be about that strong, and grow with the README.
+- **The known particles supply about the right strength** for READMEs of 10²⁷ bits. A 70 kg body needs 12 to 23 times
+  more. The size is an estimate, and its sign is not sure.
+- **The small trip is not restored.** The nine small-end rows of 671 still don't hold as worded.
+- **Waits on you:** whether 654's zero covers a term our own particles make.
+- **Open:** a holder that grows with the README; what a buckled plane does; and 671's list, less the reflection.
+
+**Where it stood at item 671 (one gravity, shared).** You ruled that 276 is about the README's passage only, so gravity
 passes through our plane (M-276-PASSAGE-ONLY, M-GRAVITY-PASSES), and that the corridor itself can be two-way
 (M-CORRIDOR-TWO-WAY). You asked for the rows to be rechecked, and gave the tide as a picture (M-GRAVITY-BREATHES).
 - **The tide is right** (`SHARED-671.md`, `lemmas/ell_shared.py`). What the separate field's copies take in on our side
@@ -2226,6 +2241,26 @@ rows.
   correction at 10 ℓ is 3.0 times the mirrored plane's.
 - **An older slip (computed).** `face2_open.py` and `passage_est.py` carry α = 27Z/(491520π) for 27Z/(122880π): the large
   end's write is 2.72 N clocks, not 10.9 N. Recorded, not yet repaired.
+
+**Item 672: what holds a small hole, and what 214's reflection is** (M: "Yes, keep 671 and search for what holds the
+hole, but consider that 214 may still be true under 671. We would likely need to identify the 214 reflection phenomenon
+as something different with the same appearance"). `HOLD-672.md`; `lemmas/hold_reflect.py` (K0-K12, selftest 15/15,
+mutants 3/3); `lemmas/data/hold_reflect.json`. No register row changed. One agent derived the limits blind; one searched the
+literature.
+- **The holder (computed, exact).** With a term r_c R/(2κ²) of its own, r_c > 0, our plane pulls a displaced small hole
+  back with (16π/5) r_c y/(κ² r_h), and pushes it away as 1/d³ from farther off (Kolanović, hep-th/0203136, READ).
+- **The window (computed; AGENT).** 2.357 ≤ r_c ℓ/r_h² ≤ 4.5, or 3.00 to 5.73 G M/c². The lower limit is 671's pull. At
+  the upper one the plane's sideways tension at the hole, σ(1 − λ), reaches zero, and every ripple short enough grows.
+- **The full solver (computed, numerical).** At 2 : 1 a hole 0.48 ℓ wide is held for r_c from 0.8 to 0.37 ℓ, N = 10 to
+  18.
+- **The strength (computed, exact).** M c²/(4ℓ) = G M²/(π r_h²).
+- **The supply (computed; estimate).** r_c = n l₅/(12π), n = 1 for the known particles (651's count, 49 against 48):
+  3.6 × 10⁻²⁷ m at the top, good for 1.0 to 2.6 × 10²⁷ bits. A 70 kg body needs n = 12 to 23.
+- **The one light cone (computed; READ).** 653's ripple gains at most (r_c/r_h)²/6, 1 part in 10²⁰ for a body. Not
+  carried: 654's zero stands until M rules.
+- **A charge (computed; estimate).** Holds from 0.92 to 2.16 of the charge that matches the hole's gravity, and is shed
+  in under a clock.
+- **Thickness (computed; READ).** −1.45 t²/ℓ, away from our plane. The hole must be wider than about 1.1 t.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
