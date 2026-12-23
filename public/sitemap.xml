@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head><title>Sitemap · The Master Index</title><meta name="description" content="Every address of The Master Index for a search engine: the explorer, the list of papers, the page and PDF of each paper, and the page of each chapter."/><meta http-equiv="content-language" content="en"/></head><body><h1>Sitemap of The Master Index</h1></body></html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head><title>Sitemap · The Master Index</title><meta name="description" content="Every address of The Master Index for a search engine: the explorer, the warp map, the papers, each paper&apos;s page and PDF, and each chapter&apos;s page."/><meta http-equiv="content-language" content="en"/></head><body><h1>Sitemap of The Master Index</h1></body></html>
 <url><loc>https://lach-matt.github.io/Claude-Method-Works/</loc></url>
+<url><loc>https://lach-matt.github.io/Claude-Method-Works/warp/index.html</loc></url>
 <url><loc>https://lach-matt.github.io/Claude-Method-Works/data/papers/index.html</loc></url>
 <url><loc>https://lach-matt.github.io/Claude-Method-Works/data/papers/lowdin/index.html</loc><lastmod>2026-09-24</lastmod></url>
 <url><loc>https://lach-matt.github.io/Claude-Method-Works/data/papers/three-body/index.html</loc><lastmod>2026-09-02</lastmod></url>

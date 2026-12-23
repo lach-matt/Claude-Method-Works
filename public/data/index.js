@@ -2,8 +2,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  "meta": {
   "title": "The Master Index",
   "subtitle": "Every element on every axis of every index, each value carrying the status the data gives it",
-  "built": "2026-12-23T00:33:20+00:00",
-  "commit": "a0e076cf3288",
+  "built": "2026-12-23T02:40:23+00:00",
+  "commit": "5917960784d7",
   "generator": "tools/webindex.py over tools/populate.py",
   "names_note": "Element names are IUPAC labels for search only; they are not a figure of the index, which carries symbols.",
   "url": "https://lach-matt.github.io/Claude-Method-Works/",
@@ -12,9 +12,9 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "title": "The Master Index",
    "year": 2026,
    "url": "https://lach-matt.github.io/Claude-Method-Works/",
-   "commit": "a0e076cf3288",
-   "text": "Lach, M. (2026). The Master Index, edition a0e076cf3288. https://lach-matt.github.io/Claude-Method-Works/",
-   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition a0e076cf3288}\n}"
+   "commit": "5917960784d7",
+   "text": "Lach, M. (2026). The Master Index, edition 5917960784d7. https://lach-matt.github.io/Claude-Method-Works/",
+   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 5917960784d7}\n}"
   },
   "history": [
    {
@@ -583,6 +583,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "files": 15,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/a0e076cf328886fa7550108cd26f6e86830372cb",
     "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "591796078",
+    "files": 13,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/5917960784d7a39f072b3d8d2e1fa4bb690ac83b",
+    "note": null
    }
   ]
  },
@@ -999,8 +1006,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     },
     {
      "file": "sitemap.xml",
-     "bytes": 13832,
-     "md5": "aa60327d5cd891c5df869e438ba705a2"
+     "bytes": 13924,
+     "md5": "e47b256e9860092423d119eb24b5dc97"
     },
     {
      "file": "robots.txt",
