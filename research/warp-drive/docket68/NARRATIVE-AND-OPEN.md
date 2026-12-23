@@ -122,7 +122,8 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   witness's scale. One such fermion makes ℓ too large, 21 μm or more, so ℓ is still not derived.]*
   *[Item 635 (`BULK-635.md`): each side's mass is the other side's motion, exactly, for anything massless in 8D. Other
   universes sharing our gravity would be dark matter to us, and the small-end hole would open into all of them. What
-  holds the three thin directions is open: gravity alone does not.]*
+  holds the three thin directions is open: gravity alone does not.]* *[Item 637 (`PERSPECTIVE-637.md`): they need not
+  be thin. With three walls crossing at our place they are endless and only appear small to us, as the depth does.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

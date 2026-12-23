@@ -153,7 +153,16 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 635 (the 8D bulk as mass, and as universes).** You asked whether the 8D bulk is all mass
+**Where it stands, at item 637 (three directions that appear small to us).** You read the three extra directions as
+small only from our perspective (637). No status moves.
+- **There is a geometry for it** (`PERSPECTIVE-637.md`, `lemmas/ell_perspective.py`). With three walls crossing at our
+  place, all four outside directions are endless. To us the depth appears about ℓ long and the other three about a, and
+  what remains is exactly the theorem's bulk. Your 5+3 and 4+4 both hold in it.
+- **It answers 635's question** of what keeps the three at a small fixed size: the walls.
+- **Its limits.** Endless directions leave traces in gravity. The record's shortest waves would need a near 1.5 l₅, at
+  the edge of classical gravity. The walls are new, and σ is not recomputed.
+
+**Where it stood at item 635 (the 8D bulk as mass, and as universes).** You asked whether the 8D bulk is all mass
 (634), likely as motion in the other directions, and to explore a bulk made of universes too (635). No status moves.
 - **One statement behind both** (`BULK-635.md`, `lemmas/ell_bulkmass.py`): for anything massless in 8D, each side's
   mass is the other side's motion, m² + M² = E².
@@ -1411,6 +1420,18 @@ Carried as M's: M-MASS-IS-MOTION, a named reading; M-BULK-OF-UNIVERSES, explored
   share our gravity are dark matter: 5.4 times our matter, at least 22 of them, each colder than 0.2 of ours.
 - **For the theorem (deduced).** The stack is one plane in 5D, so no row changes. The small-end hole is about 170 times
   wider than the thin directions and meets every universe in the stack.
+
+**Items 636 and 637: three directions that appear small to us** (M: "What do you mean when you describe them as thin?";
+"I think its a question of relativity perspective, they appear small to us"). `PERSPECTIVE-637.md`;
+`lemmas/ell_perspective.py` P0-P8, selftest 9/9, mutants 2/2. Carried as M's: M-APPEAR-SMALL, a named reading. No
+status moves.
+- **The depth already does it (computed).** Endless on our side, with gravity's weight only ℓ/2.
+- **Three more (computed, exact).** g = f⁻² (flat), f = 1 + z/ℓ + Σ|wᵢ|/a, solves 8D gravity with one cosmological
+  constant and three walls of even tension. The weight over the three is (2/15)a³ at every depth, and the crossing is
+  AdS₅ of radius ℓ. Published for equal walls (hep-th/9907209, READ).
+- **The limits (computed; READ).** Traces of up to (a/r)³: 2e-7 at the small-end hole for a = 6 l₅, order one for waves
+  of 6 l₅. At a = 1.5 l₅ they are under 2 %, with the 8D curvature at the Planck length.
+- **What changes (deduced).** Bulk masses are continuous here, so 635's mass gap is for closed directions only.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
