@@ -6,6 +6,9 @@ ends our face when the write is done, and what does ending it cost.  Worked in t
 exact where marked; READ where marked; deduced where marked; not verified by a separate session; not seated);
 2026-10-12.
 
+[M, item 671: 276 is about the README's passage only.  K7's "276's one-way gravity forbids" is superseded; whether our
+face radiates into position 2's fields as well is open (ROWS-671.md).  Kept as written.]
+
   K0 (read) The words the row rests on, verbatim in the rulings file: 109, "A horizon cannot exist without the object of
      which it needs to exist"; 115 (a), "It ends; energy moved"; 136 (2), "released at position two at the closing of
      the horizon"; 136 (3), "It can only facilitate transport, not indefinitely hold something"; 158 (2), "Exactly as

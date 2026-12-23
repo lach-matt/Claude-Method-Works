@@ -184,6 +184,10 @@ The light field's height is 0.32 × the swing cubed if the leak follows the bend
 gravity passes through our plane, as the six copies need, ℓ is at most 6.1 μm. That goes against 276 as the record
 carries it, and waits on M.]*
 
+*[Item 671 (`SHARED-671.md`): M ruled that 276 is about the README's passage only, so gravity passes. G₅ = 1.5 Gℓ, and ℓ
+runs from 0.445 nm to 6.12 μm. Casimir's tie at 7.4 μm is now above the top. The rows were rechecked (`ROWS-671.md`): a
+small hole no longer stays on our plane.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

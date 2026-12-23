@@ -75,6 +75,8 @@ I read all 95 against the ruling. None is contradicted.
 - **The hole stays put.** A plane made by a field runs straight through a hole, unless the hole is extremal (READ:
   Emparan, Gregory and Santos, hep-th/0012100, in four dimensions). Row O2 says ours is not. In five dimensions I find
   the field at the hole's edge to be π/4 of its usual value, so the plane does pass through.
+  *[Item 671 (`SHARED-671.md`), a correction: passing through is not staying. The hole stays because our plane had a
+  mirror. With one gravity shared by two unlike bulks it has none, and a small hole slides off.]*
 
 ## 4. Position 2's plane (computed, exact)
 

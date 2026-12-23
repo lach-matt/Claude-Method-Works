@@ -153,7 +153,25 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 670 (our plane's inside).** You ruled that the other side of our plane is position 2's bulk
+**Where it stands, at item 671 (one gravity, shared).** You ruled that 276 is about the README's passage only, so gravity
+passes through our plane (M-276-PASSAGE-ONLY, M-GRAVITY-PASSES), and that the corridor itself can be two-way
+(M-CORRIDOR-TWO-WAY). You asked for the rows to be rechecked, and gave the tide as a picture (M-GRAVITY-BREATHES).
+- **The tide is right** (`SHARED-671.md`, `lemmas/ell_shared.py`). What the separate field's copies take in on our side
+  they give out on position 2's. The small part left over is the dark energy.
+- **The register has not been changed.** Its statuses are those from before your ruling. Read against it
+  (`ROWS-671.md`), 71 of the 95 rows stand, 13 need an argument the record doesn't have, and 11 don't hold as worded.
+- **A small hole does not stay on our plane** (`lemmas/pair_hole.py`). Shared gravity takes away the mirror that held it,
+  and our bulk pulls harder than position 2's. It is gone in about 10⁷ of its clocks, where the write needs 10¹⁵. This is
+  behind nine of the eleven: M1s, G0s, WRITEs, O3s, O3gs, B2ts, H2tu, Z1ts, Z2rs. It corrects 660.
+- **Large holes stay,** down to about 1.1 ℓ wide. No README of a person makes one that large.
+- **Position 2's matter pulls on us and can't be seen,** so it can be at most the dark matter.
+- **Waits on you:** which way to go. The light field needs one gravity shared. The small hole needs each bulk to have its
+  own reflection (214).
+- **Open:** what could hold a small hole; whether our hole radiates into position 2, and with it 336; where position 2's
+  own face stands; what sets the swing; what keeps a lopsided part out of the leak; what makes the separate field end on
+  our plane; what holds the walls' angles; ℓ; the heavy field's strength; and the law of 653, a named reading.
+
+**Where it stood at item 670 (our plane's inside).** You ruled that the other side of our plane is position 2's bulk
 (M-OTHER-SIDE-P2), and asked for our plane's inside (M-PLANE-INSIDE). No status moves.
 - **The inside is worked out** (`INSIDE-670.md`, `lemmas/ell_inside.py`), with our bulk on one side and position 2's,
   twice the size (B6), on the other. Its shape is exact.
@@ -164,8 +182,8 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
 - **The six copies need gravity to pass through our plane, both ways.** That goes against your 276 as the record carries
   it: at 323 it was worked out as "everything on our side is what it would be without position 2". One of the two has to
   give way.
-- **If gravity passes,** G is two thirds of G₅/ℓ, our plane's push is half the register's, and ℓ is at most 6.1 μm where
-  the record has 10.6. The register keeps G₅ = Gℓ until you rule.
+- **If gravity passes,** G is two thirds of G₅/ℓ, our plane's push is two thirds of the
+  register's, and ℓ is at most 6.1 μm where the record has 10.6. The register keeps G₅ = Gℓ until you rule.
 - **All 95 rows stand.**
 - **A list is started** of your rulings that set the model and are not proved (`RULINGS-TO-DERIVE.md`, M-DERIVE-RULINGS).
   It is for later, and nothing has been done with it.
@@ -2188,6 +2206,26 @@ session with a solver of its own; it narrowed three claims.
 - **The edge (deduced).** With one law on both sides and no length of the edge's own, only an edge term of 3/16 passes
   654; any other leaves a third wave in the logarithm. A witness finer than t finds one more logarithm, μ(3 − μ)m⁴/8 a
   copy, uniform on our plane.
+
+**Item 671: one gravity shared, and the rows rechecked** (M: "Yes, 276 is about the README's passage only, recheck the
+rows. The corridor its self can be two-way...think of the gravity like the tide coming in and out, similar to a breathing
+pattern."). `SHARED-671.md`; `ROWS-671.md`; `lemmas/ell_shared.py` (S0-S10, selftest 11/11, mutants 2/2);
+`lemmas/pair_hole.py` (H0-H8, selftest 8/8, mutants 2/2). No register row changed. Three agents in this session read the
+rows.
+- **The junction (computed, exact).** Flat at the pair's ¾σ, our side carrying σ and position 2's σ/2, as before. Of
+  anything added our side takes ⅔ and position 2's 4/3. G₅ = 1.5 Gℓ, σ = c⁴/(2πGℓ²) for our plane (corrects 670's half).
+  Only d₁ + x is fixed, 5.25 × 10⁻¹⁰ J/m³: 322's x is no longer derived.
+- **The window (computed).** ℓ from 0.445 nm to 6.124 μm. l₅ stays inside its old range at both ends.
+- **The tide (computed, exact).** β_i on our side plus its partner on position 2's is 2B for every turn. From rest to the
+  top at A = 0.2 our side gains 0.490 and position 2's loses 0.488.
+- **The small hole (computed; READ).** The pull is c²/(4ℓ). The plane's answer to a small shift is zero in first order
+  and repels in third, so the one balance, 37 degrees from the axis and 0.60 r_h wide on our plane, is unstable. Flachi,
+  Pujolàs, Sasaki and Tanaka (hep-th/0604139) have the same for planes without a mirror.
+- **The larger holes (computed, numerical).** Two unlike bulks solved together, 1.22 to 20 ℓ wide at 2 : 1. They lean and
+  are held. The family gives way near 1 : 1.3 at 0.48 ℓ, 1 : 1.5 at 0.64 ℓ and 1 : 2 at about 1.1 ℓ. The area's
+  correction at 10 ℓ is 3.0 times the mirrored plane's.
+- **An older slip (computed).** `face2_open.py` and `passage_est.py` carry α = 27Z/(491520π) for 27Z/(122880π): the large
+  end's write is 2.72 N clocks, not 10.9 N. Recorded, not yet repaired.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

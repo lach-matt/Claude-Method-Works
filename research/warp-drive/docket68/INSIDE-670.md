@@ -54,7 +54,7 @@ not part of the trip. That is a reading, and it is yours to give or refuse.
 | | in the record | with gravity passing |
 |---|---|---|
 | the strength of our gravity, G | G₅/ℓ | ⅔ of that |
-| our plane's push, σ | 3c⁴/(4πGℓ²) | half of that |
+| our plane's push, σ | 3c⁴/(4πGℓ²) | ⅔ of that *(corrected at 671: I had said half, which is our plane's and position 2's together)* |
 | the first departure from Newton's law | ⅔ ℓ²/r² | 2 ℓ²/r² |
 | the largest ℓ that HUST's measurement allows | 10.607 μm | **6.12 μm** |
 
@@ -114,14 +114,17 @@ measurement of gravity then bounds the separate field itself. What sets the swin
 
 ## 6. Where this leaves things
 
-- **All 95 rows stand.** If you rule that gravity passes, G₅ = Gℓ becomes 1.5 Gℓ, σ halves, and the window's top drops
-  to 6.1 μm. The rows that use those, and what was worked from 276 for the planes at rest (position 2's offset of 322
-  and row B5a among them), would be rechecked before anything is changed.
+- **All 95 rows stand.** If you rule that gravity passes, G₅ = Gℓ becomes 1.5 Gℓ, σ falls by a third, and the window's
+  top drops to 6.1 μm. The rows that use those, and what was worked from 276 for the planes at rest (position 2's offset
+  of 322 and row B5a among them), would be rechecked before anything is changed.
 - **If you rule that it doesn't,** the rows stay as they are. The six copies then fail with position 2 on the other
   side, and the light field needs another law.
 - **Open:** that; what sets the swing; what keeps a lopsided part out; why the separate field ends on our plane; what
   holds the walls' angles; a direct push on the light field, which the symmetries forbid only to the second power;
   where the light field is now; ℓ; the heavy field's strength; the fields' spin; and the law of 653, a named reading.
+
+*[Item 671 (`SHARED-671.md`): M ruled that gravity passes. The rows were rechecked, and a small hole then no longer stays
+on our plane.]*
 
 ## 7. The rulings to be derived later
 

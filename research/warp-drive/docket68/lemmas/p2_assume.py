@@ -8,6 +8,10 @@ leaned on a board's reading (139 (2)'s "positive" against a negative-mass bulk) 
 instead.  Worked in the conversation (computed with sympy, exact where marked; READ where marked; deduced where marked;
 not verified by a separate session; not seated); 2026-10-12.
 
+[M, item 671: 276 is about the README's passage only, so gravity passes through our plane.  Q1 stands; Q2's split,
+Sigma^- = S1, and Q4 are superseded for gravity, and with them 322's offset (ell_shared.py S1, S4).  Q3's curvatures
+stand.  Kept as written.]
+
   Q0 (read) The words this rests on, verbatim in the rulings file: M's item 323; 276, "The passage is one-way in all
      aspects", and the error 276 recorded, g_coincide's "coincident sheets as one geometry acting both ways"; 275,
      "Coincident everywhere"; 201, M's "σ and its dark-energy offset", carried as "the offset carries the dark energy"

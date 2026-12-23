@@ -6,6 +6,9 @@ the readings M named and from what the record already fixes.  Worked in the conv
 with sympy and a stdlib integrator, exact where marked; deduced where marked; estimates labelled; not verified by a
 separate session; not seated); 2026-10-12.
 
+[M, item 671: 276 is about the README's passage only.  With gravity shared only the two planes' offsets together are
+fixed, d1 + x = 5.25e-10 J/m^3; V5's x+ is no longer derived (ell_shared.py S4).  Kept as written.]
+
   V0 (read) The words this rests on, verbatim in the rulings file: M's item 322; 201, "Our universe is defined by its
      plane's tension and its dark-energy offset"; 226, "its plane's tension and offset among them"; 139 (1)'s "+4/3 and
      -1/3 of the one-plane value"; 136 (2), "activates the higgs field forming the mass defined in the README"; the R5

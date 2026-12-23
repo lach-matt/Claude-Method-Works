@@ -33,12 +33,13 @@ right-hand column says only what the record holds today. Every ruling stays in f
 |---|---|---|
 | 139 | position 2's plane has a negative push, a quarter of ours; its energy is positive | an answer; 387 gives it its own σ at the destination |
 | 200 | position 2's plane counts once | the ratio of B6 is computed from it |
-| 213, 214 | the two bulks are not mirror images, and each sees its own reflection | statements |
+| 213, 214 | the two bulks are not mirror images, and each sees its own reflection | statements; a mirror for each is what holds a small hole (671) |
 | 215 | both exist within the everything bulk index | a statement |
 | 226, 387 | each position 2 carries its own universe's values, and its own σ | answers |
 | 240, 285 | the copy is built under position 2's laws, and obeys them | statements |
 | 275 | the two planes coincide everywhere | an answer; one of several cases computed |
-| 270, 276 | the passage is one-way, in all aspects | statements; that this covers gravity is the board's reading, worked at 323, and it goes against 670's six copies |
+| 270, 276 | the README's passage is one-way, in all aspects | statements; since 671 not said of gravity |
+| 671 | gravity passes through our plane; the corridor itself can be two-way | general relativity gives the first where two bulks share one plane; a small hole then does not stay (`SHARED-671.md`) |
 | 427 | a destination with any σ can be reached | a ruling |
 
 ## The corridor and the README

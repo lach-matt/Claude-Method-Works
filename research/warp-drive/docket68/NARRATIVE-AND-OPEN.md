@@ -176,7 +176,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   and part of the light field's protection. Which picture holds waits on M.]* *[Item 670 (`INSIDE-670.md`): M ruled that
   it is position 2's bulk. Our plane's inside is worked out, and the light field has a definite height, above zero. The
   main unknown between us and ℓ is now the swing. The six copies need gravity to pass through our plane, which goes
-  against 276 as the record carries it, and waits on M.]*
+  against 276 as the record carries it, and waits on M.]* *[Item 671 (`SHARED-671.md`): M ruled that gravity
+  passes. Then a hole as small as a person's README makes does not stay on our plane, and the trip as worked out here
+  does not finish. Holes wider than about 1.1 ℓ do stay. What to do about it waits on M.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

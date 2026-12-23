@@ -13,11 +13,12 @@ Built on ell_positive.py (669), ell_ourplane.py (660) and ell_thick.py (657).  C
      energy would be our own three leaks'.  Their third power does not cancel: at a swing of 0.2 it is about 7e13 times
      too large at 8.24 um and 2e14 at 6.12, and it would move with the light field.  General relativity gives one gravity
      by itself where two bulks share one plane.  But by 276, as worked at 323, "everything on our side is what it would
-     be without position 2".  The two cannot both hold, and which one gives way is M's.
+     be without position 2".  The two cannot both hold.  M, 671: 276 is about the README's passage only.
   N3 (computed) What that does to G and to l.  One gravity over both sides has the strength G = 2 G5/(l + 2 l), two
      thirds of G5/l.  Its force departs from Newton's by 2 l^2/r^2, where like sides give (2/3) l^2/r^2.  So HUST's
-     limit, 10.607 um for like sides (624), is 6.124 um for our l.  Our plane's push is 3/(8 pi G l^2), half the
-     register's.  That is for B6's two to one; with a size sqrt 2 times ours (226) the top is 8.4 um, and with ours 10.6.
+     limit, 10.607 um for like sides (624), is 6.124 um for our l.  The pair's push is 3/(8 pi G l^2), half the
+     register's for ours alone (corrected at 671; ours is 2/3 of it).
+     That is for B6's two to one; with a size sqrt 2 times ours (226) the top is 8.4 um, and with ours 10.6.
   N4 (computed) The inside, order by order.  The four orders are worked out in the flat chart for each half of the plane
      and for a field that passes.  For like sides they give 657's numbers back, to 3 parts in 10,000.
   N5 (computed) The two demands of 654 have one solution for each swing, and it is stable.  At a swing of 0.2 the mean
@@ -39,7 +40,7 @@ Built on ell_positive.py (669), ell_ourplane.py (660) and ell_thick.py (657).  C
      moves the mean leak at a swing of 0.2 between 1.16 and 1.42 and M^2 between -3.37 and -2.95.  The height stays
      between 0.31 and 0.34 A^3.
 Checked by an agent in this session with a solver of its own (AGENT): the numbers of N3 to N8 agree; N1, N2, N8 and the
-claim of N6 were narrowed by it.  No register row changes.  The rows use G5 = G l, which N3 would make 1.5 G l.
+claim of N6 were narrowed by it.  No register row changes.  The rows use G5 = G l, which N3 makes 1.5 G l (671).
 
 python3 ell_inside.py [--selftest | --mutants]
 """
@@ -308,7 +309,7 @@ def checks(o):
     top, root = 10.607 / math.sqrt(two[1]), 10.607 / math.sqrt(other[1])
     push = (1 + 1 / 2) / 2 * two[0]                             # sigma over the register's: the bends, times G l/G5
     r.append(("N3", "computed", "G over G5: %.4f and %.4f for sides l, l and l, 2l; the departure from Newton %.4f and "
-              "%.4f; the top for our l %.3f um, for sides l, 1.41 l %.2f; the push %.3f of the register's" % (
+              "%.4f; the top for our l %.3f um, for sides l, 1.41 l %.2f; the pair's push %.3f of the register's" % (
                   one[0], two[0], one[1], two[1], top, root, push),
               abs(two[0] - 2 / 3) < 1e-12 and abs(two[1] - 3) < 1e-3 and abs(one[1] - 1) < 1e-3
               and abs(top - 6.124) < 2e-3 and abs(root - 8.42) < 0.01 and abs(push - 0.5) < 1e-9))
