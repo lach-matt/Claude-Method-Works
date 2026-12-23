@@ -14,7 +14,8 @@ changes.
   energy is zero. No measured dark energy goes in.
 - **The dark energy is how far above it we sit,** 0.001 at ℓ = 8.24 μm.
 - *[Item 653 (`LAW-653.md`): gravity's leak fails the one light cone of 328, on which B8 rests. It is not carried into
-  the theorem; the choice is put to M.]*
+  the theorem; the choice is put to M.]* *[Item 654 (`RESTORE-654.md`): decided. Gravity's leak is zero, and this page is
+  set aside. Its kind of explanation is carried over to the separate field.]*
 - **It rests on the walls' own quantum energy,** which is next. *[Item 652 (`WALLS-652.md`): that energy is push,
   exactly, and so is matter's. What 7.40 rests on is one law, M's of 630, holding in every universe. The range is wider
   than the table in section 4 says: 7.1 to 7.7 at 8.24 μm.]*

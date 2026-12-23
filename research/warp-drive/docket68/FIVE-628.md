@@ -136,6 +136,10 @@ energy is what is left of gravity's own energy. It is not proved. The leak is 7.
 paper's one light cone rules gravity's leak out, as it rules out α. If that stands, route A goes back to 649: a separate
 bulk field, which passes the test and leaves the rows alone.]*
 
+*[Item 654 (`RESTORE-654.md`): M keeps the one light cone, so gravity's leak is zero and route A is 649's separate field.
+Its leak and mass follow from two demands, 2.488 and −2.695/ℓ², for a plane with no thickness. Whether that survives a
+real thickness is the next question. ℓ is still open.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

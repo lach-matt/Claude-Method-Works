@@ -11,7 +11,8 @@ row rests on this, and none changes.
 - **Neither has a number of its own.** Only the total push can be seen, and the shape already contains it.
 - **The leak's 7.40 therefore rests on one law, and it is yours (630).** The law is not proved. *[Item 653
   (`LAW-653.md`): M accepts the law as a named reading. It follows from the premises of M's published paper. The leak
-  itself fails the one light cone of 328.]*
+  itself fails the one light cone of 328.]* *[Item 654: gravity's leak is zero, so 7.40
+  is set aside. Sections 1 to 4 stand.]*
 - **The leak is less sharply known than I said:** 7.1 to 7.7, or 6.7 to 8.1 at the widest.
 
 ## 1. Why the walls' energy is a push (computed, exact; deduced)

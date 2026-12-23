@@ -153,7 +153,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 653 (the law, the leak and the one light cone).** You accepted the law as a named reading
+**Where it stands, at item 654 (the separate field, taken up again).** You kept the one light cone, set gravity's own
+leak to zero, and went back to the separate field of 649 as the one that leaks (M-NO-GRAVITY-LEAK). No status moves.
+- **The dictionary is as it was:** G₅ = Gℓ, σGℓ² = 3/(4π), the window's top at 10.607 μm. The leak of 7.4 is set aside.
+- **The field passes** (`RESTORE-654.md`, `lemmas/ell_separate.py`). It keeps to the light cone, and each universe can
+  have its own leak in one shared bulk.
+- **Its leak and mass follow from two demands,** 2.488 and −2.695/ℓ², with no measured dark energy put in. That is for a
+  plane with no thickness. With the walls' thickness it is not yet known to hold.
+- **Every row's statement stands.** A small hole's life would be 0.4 % shorter, 8.54e14 clocks, once the field is seated.
+- **Open:** ℓ, the plane's thickness, and the law, which is a named reading.
+
+**Where it stood at item 653 (the law, the leak and the one light cone).** You accepted the law as a named reading
 (M-OBS-LAW, restated), approved the leak and a recheck of every row (M-ADOPT-LEAK), and asked for the law to be brought
 as near to a proof as possible with your paper Everything Is Relative (M-PROVE-LAW). No status moves.
 - **The law follows from your paper's own premises** (`LAW-653.md`, `lemmas/ell_onecone.py`): no other scale, no number
@@ -1762,6 +1772,21 @@ M-PROVE-LAW, a direction. No row changes.
   σG₅ℓ/c⁴ is the one number free of ħ, so the push is balanced and what is left carries ħ.
 - **What it asks for (deduced).** One dark energy for every witness needs gravity's running, 135/128, cancelled: 649's
   separate field, whose leak adds no derivative at the plane and so keeps light's cone.
+
+**Item 654: the separate field, taken up again** (M: "Yes"). `RESTORE-654.md`; `lemmas/ell_separate.py` R0-R7, selftest
+6/6, mutants 2/2. Carried as M's: M-NO-GRAVITY-LEAK, a ruling; M-PRIMORDIAL-SEPARATE and M-PRIMORDIAL-LEAK in force
+again; M-LEAK-IS-GRAVITY set aside; M-ADOPT-LEAK lapsed; M-LEAK-PER-CELL kept, for the separate field. No row's status
+changes.
+- **The cone (computed; deduced).** With no gravity term on the plane the junction allows no bending wave, and no ripple
+  of the field is bound to the plane.
+- **The leak (computed).** Running zero and c₄ zero meet at b = 2.4882, M² = −2.6948. At 8.24 μm ours are 2.4821
+  and −2.6914.
+- **Each cell its own (computed).** At fixed M² the offset is zero 0.0004 to 0.0005 below our b, with the walls stopping
+  the running; 90 % of observers lie within 0.064 above. 650's objection is withdrawn.
+- **The rows (computed; the record).** 267's "if gravity is the only bulk field": the field adds 0.39 of a scalar on the
+  plane, so a small hole's life goes from 8.57e14 to 8.54e14 clocks. The write, 8.63e14, does not move.
+- **The weak point (computed).** Nine pieces, up to 23, cancel to −1.05 in the running. Cut apart by a factor of 3 they
+  move c₄ by up to 65. The relation between M² and b does not depend on that.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

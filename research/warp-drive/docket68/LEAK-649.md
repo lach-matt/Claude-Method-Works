@@ -18,7 +18,9 @@ M-PRIMORDIAL-LEAK, a ruling (it leaks into our universe, and the leak gives our 
 *[Item 650 (`GRAVLEAK-650.md`): M ruled the leak each cell's own number, and read what leaks as gravity itself. That
 works in the shape adopted at 638 with no extra field: our plane's own gravity term, q near 7.4. The scalar below is
 then not needed.]* *[Item 653 (`LAW-653.md`): gravity's leak breaks the one light cone of 328. The field below does not,
-and it leaves every row as it is.]*
+and it leaves every row as it is.]* *[Item 654
+(`RESTORE-654.md`): in force again. Each cell can have its own leak, and the leak's value is explained for a plane with
+no thickness.]*
 
 ## 1. The leak as a number
 

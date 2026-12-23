@@ -146,7 +146,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   law, M's of 630: in every universe the push balances the pull, and dark energy is what gravity itself leaves over.]*
   *[Item 653 (`LAW-653.md`): the law follows from the premises of M's paper Everything Is Relative. But gravity's leak
   would let a ripple of our plane outrun light near small bodies, which M's one light cone forbids. A separate field
-  that leaks, as M first ruled at 649, does not. The choice is M's.]*
+  that leaks, as M first ruled at 649, does not. The choice is M's.]* *[Item 654
+  (`RESTORE-654.md`): M chose the light cone. The primordial field is again a separate field beside gravity, and our
+  universe's own number is how much of it leaks in. The rows stand.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.
