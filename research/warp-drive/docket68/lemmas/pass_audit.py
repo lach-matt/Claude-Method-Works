@@ -222,7 +222,7 @@ def classify(rows):
 def stations():
     """the map's stations: id -> {end: [row names]} from its station lists ('end' spans; shared rows both ends)"""
     s = open(MAP, encoding="utf-8").read()
-    arts = re.findall(r'<article class="station" id="([^"]+)">(.*?)</article>', s, re.S)
+    arts = re.findall(r'<article class="station" id="([^"]+)"[^>]*>(.*?)</article>', s, re.S)
     out = {}
     for sid, body in arts:
         ends = {"small": [], "large": []}

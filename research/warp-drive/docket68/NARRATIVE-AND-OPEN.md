@@ -150,7 +150,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   (`RESTORE-654.md`): M chose the light cone. The primordial field is again a separate field beside gravity, and our
   universe's own number is how much of it leaks in. The rows stand.]* *[Item 656
   (`CONSTANT-656.md`): gravity leaks too. The strength of our gravity is how much of the bulk's reaches our plane. So
-  our universe has two leaks, one that makes its gravity and one that makes its dark energy.]*
+  our universe has two leaks, one that makes its gravity and one that makes its dark energy.]* *[Item 657
+  (`THICKNESS-657.md`): M accepted the two leaks. They hold for a plane with real thickness. How big the second one is
+  depends on what our plane is made of, which the theorem does not say yet.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

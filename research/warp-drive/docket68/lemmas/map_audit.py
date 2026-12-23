@@ -28,6 +28,14 @@ reads the page against the record).  Worked in the conversation; not verified; n
   A12 (computed) Every tally cell is coloured by its row's standing, and the counts the page states -- the tally's
      label, its key, the review panel -- are phase2's; the key's count of notes is the notes on the page.
   A13 (computed) The header's fold of rulings lists every item of the rulings file from 372 to the last.
+  [657: M, "please make sure each section/part of the warp map is updating with the work not just the rulings since last
+  update section.  And set the warp map to standard light/dark mode toggle please."  Three more.]
+  A14 (computed) Every section and every station carries the item whose work last changed it and the item it was last
+     read against; the second is the rulings' last, and the first is cited in that part's own text.
+  A15 (computed) No statement the work has superseded stands as current: the phrases listed in SUPERSEDED are absent
+     outside the folds kept as record or as history, and outside the list of rulings, whose titles are of their time.
+  A16 (computed) The light and dark switch: its button, the system default, both explicit choices, and every colour the
+     dark theme sets also set in the light one.
 
 python3 map_audit.py [--selftest | --mutants]
 """
@@ -51,6 +59,12 @@ COL = {"ok": "green", "def": "def", "read": "amber", "open": "red"}
 RANK = {"ok": 0, "def": 1, "read": 2, "open": 3}
 LMCLS = {"ok": "", "read": " r", "open": " o", "def": " d"}
 CLOSED = ((441, 443), (450, 452))
+PARTS = ("now", "trip", "statement", "open", "explain", "scales", "since", "record", "demand", "supply", "source",
+         "formation", "address", "holding", "crossing", "information", "arrival")
+SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
+              (r"survives the walls.{0,8} thickness is open", 657), (r"waits on your\s+decision", 653),
+              (r"Which\s+ruling gives way is yours", 654), (r"What still needs explaining</a>.{0,40}first", 628),
+              (r"window.{0,12}top.{0,20}13\.964", 624))
 
 
 def words():
@@ -226,7 +240,8 @@ def audit(page, quiet=False):
     ok.append(r); say("A8 %d row chips against phase2's audit of %d rows: %s%s" % (
         len(rows), len(aud), r, (" (wrong %s)" % bad[:6]) if bad else ""))
     bad = []
-    for sid, body in re.findall(r'<article class="station" id="(\w+)">(.*?)</article>', page, re.S):
+    stations = re.findall(r'<article class="station" id="(\w+)"[^>]*>(.*?)</article>', page, re.S)
+    for sid, body in stations:
         rids = [html.unescape(x) for x in re.findall(r'<div class="what"><b>([^<]+)</b>', body)]
         sm = [x for x in rids if end_of(ids, x) in ("small", "both")]
         lg = [x for x in rids if end_of(ids, x) in ("large", "both")]
@@ -248,7 +263,7 @@ def audit(page, quiet=False):
                 and named == need)
         if not good:
             bad.append(sid)
-    r = not bad
+    r = not bad and len(stations) == 9                       # [657: never vacuous]
     ok.append(r); say("A9 every station's dot, strip tags and pills from its rows' standing: %s%s" % (
         r, (" (wrong %s)" % bad) if bad else ""))
     live = unfolded(page)
@@ -285,6 +300,30 @@ def audit(page, quiet=False):
         gap = sorted(k for k in items if lo <= k <= n and k not in cited)
     r = not gap
     ok.append(r); say("A13 the fold of rulings lists every item to %d: %s%s" % (n, r, (" (missing %s)" % gap[:8]) if gap else ""))
+    # [item 657] every part follows the work, nothing superseded reads as current, and the theme switch
+    marks = {}
+    for m in re.finditer(r'<(section|article)\b[^>]*?\bid="(\w+)" data-item="(\d+)" data-checked="(\d+)"', page):
+        end = page.index("</%s>" % m.group(1), m.end())
+        text = html.unescape(re.sub(r"<[^>]+>", " ", page[page.index(">", m.end()) + 1:end]))
+        cited = re.search(r"(?<![\d.,])%s(?!\d)" % m.group(3), text)
+        marks[m.group(2)] = int(m.group(4)) == n and int(m.group(3)) <= n and bool(cited)
+    bad = [k for k in PARTS if not marks.get(k)]
+    r = not bad
+    ok.append(r); say("A14 all %d parts read against item %d, each citing the item that last changed it: %s%s" % (
+        len(PARTS), n, r, (" (wrong %s)" % bad[:6]) if bad else ""))
+    live = re.sub(r'<details class="hist">.*?</details>', "", unfolded(page), flags=re.S)
+    live = html.unescape(re.sub(r'<section[^>]*id="since".*?</section>', "", live, flags=re.S))   # titles of their time
+    old = ["%s (%d)" % (m.group(0), k) for pat, k in SUPERSEDED for m in re.finditer(pat, live, re.S)]
+    r = not old
+    ok.append(r); say("A15 none of the %d superseded phrases reads as current: %s%s" % (
+        len(SUPERSEDED), r, (" (%s)" % old[:4]) if old else ""))
+    css = re.search(r"<style>(.*?)</style>", page, re.S).group(1)
+    light = set(re.findall(r"(--[\w-]+):", (re.search(r"(?m)^:root \{(.*?)\}", css, re.S) or [None, ""])[1]))
+    darks = [set(re.findall(r"(--[\w-]+):", b)) for b in re.findall(
+        r':root(?::not\(\[data-theme="light"\]\)|\[data-theme="dark"\]) \{(.*?)\}', css, re.S)]
+    r = (len(darks) == 2 and darks[0] == darks[1] and bool(darks[0]) and darks[0] <= light
+         and 'id="theme"' in page and "prefers-color-scheme: dark" in css and "localStorage.setItem" in page)
+    ok.append(r); say("A16 the light and dark switch, %d colours in each theme: %s" % (len(darks[0]) if darks else 0, r))
     return ok
 
 
@@ -312,7 +351,7 @@ def mutants():
         # [542: O1a's chip reads "Passes · on QB", so the mutant matches the chip whatever its words]
         "chip_open": re.sub(r'<span class="chip ok">[^<]*</span><div class="what"><b>O1a</b>',
                             '<span class="chip open">Beyond · 273</span><div class="what"><b>O1a</b>', page, count=1),
-        "dot_red": re.sub(r'(<article class="station" id="crossing">\s*<div class="head"><div class="dot )green',
+        "dot_red": re.sub(r'(<article class="station" id="crossing"[^>]*>\s*<div class="head"><div class="dot )green',
                           r"\1red", page, count=1),
         "stale_range": page.replace("446–%d" % n, "446–%d" % (n - 1), 1),
         "leak": page.replace("</h2>", " register' + A + 's</h2>", 1),
@@ -320,6 +359,10 @@ def mutants():
         "fold_gap": page.replace("(437); the delivery", "; the delivery", 1),
         "key_count": re.sub(r'<span class="sw c-ok"></span><b>(\d+)</b>',
                             lambda m_: '<span class="sw c-ok"></span><b>%d</b>' % (int(m_.group(1)) + 1), page, count=1),
+        "part_behind": re.sub(r'(id="holding" data-item="\d+" data-checked=")%d' % n, r"\g<1>%d" % (n - 1), page,
+                              count=1),
+        "superseded": page.replace("</h2>", " the one free number</h2>", 1),
+        "no_switch": page.replace('id="theme"', 'id="thm"', 1),
     }
     caught = 0
     for k, v in cases.items():

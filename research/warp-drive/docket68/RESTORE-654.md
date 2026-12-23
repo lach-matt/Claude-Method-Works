@@ -78,8 +78,12 @@ follow.
 What survives in every case is the exact relation between the field's mass and its leak, because that comes from the
 running alone.
 
+*[Item 657 (`THICKNESS-657.md`): tested. On a smooth plane with real thickness a leak still exists, in 27 of 30 forms.
+The thickness drops out, but the inside of the plane matters: the leak is between 2.03 and 2.77, and 2.488 is the value
+for a sharp plane. The 65 was a worst case that a smooth plane does not reach.]*
+
 ## 7. What is open
 
-- Whether section 3 survives a plane with real thickness.
+- Whether section 3 survives a plane with real thickness. *[Item 657: it does, but the figure needs the plane's inside.]*
 - ℓ itself.
 - The law is still a named reading (653).

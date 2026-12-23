@@ -153,7 +153,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 656 (the leak and the strength of gravity as one constant).** You corrected the board on 587
+**Where it stands, at item 657 (a plane with real thickness).** You accepted the two leaks (M-TWO-LEAKS) and asked for
+the plane's thickness to be tested (M-TEST-THICKNESS). No status moves.
+- **The second leak survives thickness** (`THICKNESS-657.md`, `lemmas/ell_thick.py`). On a smooth plane, in 30 forms, the
+  energies of gravity and the field still cancel in 27. The three that fail all have a hollow middle.
+- **The thickness itself drops out.** The relation between the field's mass and its leak holds for any plane.
+- **The inside of the plane does not drop out.** The leak is between 2.03 and 2.77. The figure 2.488 belongs to a sharp
+  plane.
+- **Open:** what our plane is made of, which would fix the second leak; ℓ, which is the first; and the law, a named
+  reading.
+
+**Where it stood at item 656 (the leak and the strength of gravity as one constant).** You corrected the board on 587
 (universes may share a Planck length, M-PLANCK-MAY-SHARE) and ruled the leak and G the same (M-LEAK-IS-G). No status
 moves.
 - **For gravity it is exact, and it was here already** (`CONSTANT-656.md`, `lemmas/ell_oneconstant.py`). G = G₅ × (1/ℓ):
@@ -1807,6 +1817,24 @@ M-LEAK-IS-G, a ruling. No row changes.
   observers would find G up to 11 % stronger. At k_R = k_L/2 (B6) its mass² is −10.8/ℓ², under −4. So M² goes with each
   bulk's own ℓ, and b is a second number.
 - **201 (deduced).** Its two numbers are the two leaks.
+
+**Item 657: a plane with real thickness** (M: "Yes, I accept two leaks, now test the plane's thickness, …").
+`THICKNESS-657.md`; `lemmas/ell_thick.py` T0-T6, selftest 6/6, mutants 3/3. Carried as M's: M-TWO-LEAKS, a ruling;
+M-TEST-THICKNESS. No row changes.
+- **The test (computed).** The slope of the bulk is g(y/t)/ℓ, with g from 0 to 1. Gravity's five parts at (b, M²) =
+  (0, 0) and the field at (b, M²). ln det expanded in t/ℓ; the first three orders are uniform tensions (653's law), the
+  fourth is c₄. Controls: the conformal field gives 0; the fourth order agrees with direct solutions at finite t/ℓ.
+- **The thickness (computed).** With the mass going as the bending squared, c₄ does not depend on t on 654's relation
+  between M² and b. With the mass constant, a term −(M⁴/8) ln t is left, from the middle of the plane.
+- **The inside (computed).** Kink, bell and hollow profiles, five spreads of the leak, two rules for the mass. 27 of 30
+  meet, at b from 2.03 to 2.77. The hollow ones that fail need c₄ ≥ 0.156, ℓ ≥ 15.6 μm, over the window's top.
+- **G (computed).** 1/G moves by 2 s₀ t/ℓ, 1.39 t/ℓ for the kink. Under 10⁻¹³ for t ≤ 10⁻¹⁹ m.
+- **What is left (deduced).** b needs the plane's inside. Gremm's kink (READ: hep-th/9912060) is one plane made by a
+  field. The record has not said what ours is made of.
+- **The map.** On M-MAP-EVERY-PART every section and station was read against the work through 657 and rewritten where
+  the work had moved it. `lemmas/map_audit.py` now holds that at every render (A14 to A16, 17/17, mutants 15/15): each
+  part names the item that last changed it, superseded wording may not read as current, and the light and dark switch
+  (M-MAP-THEME) is there.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

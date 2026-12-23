@@ -143,6 +143,10 @@ real thickness is the next question. ℓ is still open.]*
 *[Item 656 (`CONSTANT-656.md`): M rules the leak and G the same. For gravity that is exact: G = G₅ × (1/ℓ), so ℓ is how
 much of the bulk's gravity leaks in. The separate field's leak is a second number, and the two are 201's.]*
 
+*[Item 657 (`THICKNESS-657.md`): M accepts the two leaks. On a plane with real thickness the second leak still exists,
+and the thickness drops out. Its size depends on the plane's inside, from 2.03 to 2.77. So
+route A now needs what our plane is made of. ℓ is still open.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

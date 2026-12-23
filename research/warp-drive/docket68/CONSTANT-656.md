@@ -55,6 +55,8 @@ At 201 you ruled that our universe is defined by two numbers, "σ and its dark-e
 | gravity | 1/ℓ | G, our Planck length and σ |
 | the separate field | about 2.48 | the dark-energy offset |
 
+*[Item 657: M accepted the two leaks. With real thickness the second is between 2.03 and 2.77 (`THICKNESS-657.md`).]*
+
 **A correction.** At 655 I said the leak "doesn't create the strength of gravity". That is right for the separate
 field, and wrong for what leaks in as gravity.
 
