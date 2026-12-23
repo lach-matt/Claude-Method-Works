@@ -28,6 +28,9 @@ Two results from those items do not depend on gravity's leak, and stay: the wall
 
 *[Item 672 (`HOLD-672.md`): gravity's zero here is the exact one, for a term put in by hand. The particles of our plane
 make a far smaller one by themselves, about 10⁻²⁷ m long. Whether this ruling covers it is put to M.]*
+*[Item 673 (`NEARZERO-673.md`): M ruled that gravity is never zero, only near zero, and it is so: our plane's own
+thickness gives it a part of about −2 × 10⁻³⁴ m. The one light cone still holds exactly. Nothing else on this page
+moves.]*
 
 ## 2. The light cone (computed; deduced)
 

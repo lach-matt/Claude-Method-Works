@@ -80,7 +80,9 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"no step of the trip changes\.</p>\s+<h3>The two", 671),
               (r"Only a mirror held\s+it there", 672), (r"Which way to go \(671\)", 672),
               (r"A mirror does, and then each side has its own gravity and the six copies fail", 672),
-              (r"So two of your rulings pull against each other", 672))
+              (r"So two of your rulings pull against each other", 672),
+              (r"one plane holds only one size", 673), (r"Our plane has one r_c, so it holds one size", 673),
+              (r"Whether 654 covers it is yours to say", 673), (r"until a holder is found for every size", 673))
 
 
 def words():

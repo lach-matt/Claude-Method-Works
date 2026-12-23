@@ -5,6 +5,11 @@ appearance".  What holds a small hole on our plane when gravity is shared, and w
 Worked in the conversation (computed, numpy + scipy + sympy; READ where marked; deduced where marked); 2026-12-23.  An
 agent in this session derived K1 to K4, K6 and K11 on its own and found the same (AGENT).  Units c = 1.
 
+[Item 673 (near_zero.py), a correction: K7's supply takes our plane to have no thickness. A plane made by the heavy
+field has r_c = -kappa^2 sigma <y^2>, negative, and pushes the hole off. The r_c > 0 of K1 to K5 asks for negative
+energy in the plane's skin and leaves empty space unstable. The mathematics below stands; the holder is withdrawn for
+our plane.]
+
   K0 (read) M's words 672 and 214.
   K1 (computed, exact) A plane that answers gravity holds a hole.  Let our plane have a little gravity of its own, a
      term r_c R/(2 kappa^2), r_c > 0.  Then a small hole moved off by y is pulled back, (16 pi/5) r_c y/(kappa^2 r_h).

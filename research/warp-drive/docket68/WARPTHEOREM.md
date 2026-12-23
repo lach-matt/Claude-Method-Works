@@ -153,7 +153,21 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 672 (what holds a small hole).** You kept 671 and left the register as it is, asked what holds
+**Where it stands, at item 673 (near zero, not zero).** You ruled that gravity is never zero, only near zero
+(M-GRAVITY-NEVER-ZERO), so 654's zero is not exact, asked for 654 to be revisited (M-REVISIT-654), and read its zero as
+an effect of scaling (M-ZERO-BY-SCALE). No status moves.
+- **It holds, and it is exact** (`NEARZERO-673.md`, `lemmas/near_zero.py`). Our plane's particles take up a share of
+  every gravity wave, c (l₅/λ)³. And our plane's thickness gives it a steady part of its own, r_c = −κ²σ⟨y²⟩, about −15
+  Planck lengths. Neither is zero, and against ℓ both vanish.
+- **328 holds exactly beside it.** Our plane is a field in Einstein's gravity, so every front keeps the light cone. B8,
+  B6' and the rest of 653's rows stand.
+- **672's holder is withdrawn for our plane.** It needs a positive r_c, that is negative energy in the plane's skin.
+  Ours is negative and pushes a small hole off.
+- **Open again:** what holds a small hole. Of 672 the reflection stands, and so does the measure of a holder, G M²/(π
+  r_h²).
+- **Open:** the size and sign of the particles' share of the steady part, near zero either way; and 671's list.
+
+**Where it stood at item 672 (what holds a small hole).** You kept 671 and left the register as it is, asked what holds
 the small hole (M-WHAT-HOLDS), and read 214's reflection as something different with a mirror's appearance
 (M-REFLECTION-IS-OTHER). No status moves.
 - **214 can stand beside 671** (`HOLD-672.md`, `lemmas/hold_reflect.py`). Gravity passes, and our plane's own particles
@@ -165,7 +179,8 @@ the small hole (M-WHAT-HOLDS), and read 214's reflection as something different 
 - **The known particles supply about the right strength** for READMEs of 10²⁷ bits. A 70 kg body needs 12 to 23 times
   more. The size is an estimate, and its sign is not sure.
 - **The small trip is not restored.** The nine small-end rows of 671 still don't hold as worded.
-- **Waits on you:** whether 654's zero covers a term our own particles make.
+- **Waited on you:** whether 654's zero covers a term our own particles make. *[Item 673: it is near zero, not zero. And
+  the holder of this block is withdrawn: our plane's own part has the other sign.]*
 - **Open:** a holder that grows with the README; what a buckled plane does; and 671's list, less the reflection.
 
 **Where it stood at item 671 (one gravity, shared).** You ruled that 276 is about the README's passage only, so gravity
@@ -2261,6 +2276,23 @@ literature.
 - **A charge (computed; estimate).** Holds from 0.92 to 2.16 of the charge that matches the hole's gravity, and is shed
   in under a clock.
 - **Thickness (computed; READ).** −1.45 t²/ℓ, away from our plane. The hole must be wider than about 1.1 t.
+
+**Item 673: near zero, not zero** (M: "At 654 you set gravity's own part on our plane to zero. - true, but we need to
+revisit this as gravity can never be 0, only near zero...it can appear to be zero because of scaling", the first sentence
+the board's). `NEARZERO-673.md`; `lemmas/near_zero.py` (Y0-Y8, selftest 10/10, mutants 3/3). No register row changed.
+One agent tried to break it.
+- **The moving part (READ; computed, exact).** Taken up: c κ²ω³/(8π) = c (l₅ω)³, c = (N₀ + 3N½ + 12N₁)/120 = 283/120, as
+  Gubser and Klebanov have it (hep-th/9708005). Light alone keeps it above zero at every length.
+- **The steady part (computed, exact; READ).** A bubble of a plane with energy ε(y) costs 2π²∫(a + y)³ε = 2π²σ(a³ +
+  3a⟨y²⟩), so r_c = −κ²σ⟨y²⟩, as Carter and Gregory have it for their wall (hep-th/9410095). For the heavy field ⟨y²⟩ =
+  π²t²/12: −2.4 × 10⁻³⁴ m at strength one, −6.5 × 10⁻³³ to −9 × 10⁻³⁶ m over its range.
+- **The particles' share (estimate; AGENT).** 0.060 n l₅²/t, sign unknown, at most 5 × 10⁻³⁰ m at strength one: 8 × 10⁻²⁵
+  of ℓ, and at least 1,500 times too weak to hold a 70 kg body's hole.
+- **The one light cone (deduced).** Exact: a scalar field and Einstein's gravity have no front outside it. 653's ripple
+  belongs to a term on a plane with no thickness.
+- **A correction to 672 (computed; READ).** Its holder needs ⟨y²⟩ ≤ −0.52 r_h². Where one holds a hole, bubbles up to
+  1.25 r_h have negative energy (Gregory, Kaloper, Myers and Padilla, 0707.2666, for the kind of trouble). Withdrawn for
+  our plane. Our plane's own push is 6 × 10⁻⁹ of 671's pull for a body's hole.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

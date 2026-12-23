@@ -20,7 +20,8 @@ right-hand column says only what the record holds today. Every ruling stays in f
 | 649 | the primordial field is a separate field beside gravity, and leaks into our own | worked out; not shown to be needed |
 | 650 | each cell has its own leak | strained by 669 and 670 |
 | 653 | the law that every witness sees the same | a named reading, not a proof |
-| 654 | gravity's own plane term is zero | follows from 328 (653); whether it covers the small term our own particles make is put to M (672) |
+| 654 | gravity's own plane term is zero | followed from 328 (653); no longer exact since 673 |
+| 673 | gravity is never zero, only near zero, and can look like zero by scaling | derived, given 660: the share a plane takes up, and its own part −κ²σ⟨y²⟩, are zero only for a plane with no particles and no thickness (`NEARZERO-673.md`) |
 | 656 | the leak and G are the same for gravity | computed |
 | 657 | there are two leaks | one alone does not fit (656) |
 | 660 | our plane is made by the heavy field | an exact solution exists; that it must be this one is not shown |

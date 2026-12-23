@@ -9,6 +9,11 @@ appearance (M-REFLECTION-IS-OTHER). Instrument: `lemmas/hold_reflect.py` (K0-K12
 in this session derived the main results on its own and found the same numbers. A second searched the literature. No
 register row changes.
 
+*[Item 673 (`NEARZERO-673.md`), a correction: the holder found here can't be our plane. Its strength has to be positive,
+and a plane made by the heavy field (660) has a negative one, some 10⁻³⁴ m, which pushes the hole off. A positive one
+would need negative energy in the plane's skin, and would leave empty space unstable. Section 5's estimate took our
+plane to have no thickness. The reflection of section 1, the limits of section 3 as mathematics, and section 4 stand.]*
+
 **In short.**
 - **214 can be true beside 671.** Gravity passes through our plane, and our plane still sends back a faint trace of it.
   Up close that looks like a mirror. From far away it can't be seen.
@@ -102,6 +107,9 @@ smaller. So the question comes back, and it is yours:
   it is not, by far.
 
 I haven't used it anywhere outside this page.
+
+*[Item 673 (`NEARZERO-673.md`): M ruled that gravity's own part is never zero, only near zero. Worked out for our real
+plane, which has a thickness, 328 holds exactly.]*
 
 ## 7. What else I tried
 
