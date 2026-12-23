@@ -18,6 +18,9 @@ verified by a separate session); 2026-12-23.  Built on ell_thick.py (657) and el
      Our plane carries all known particles, so it is thinner than about 1.1e-19 m: 1/R above 1.86 TeV for particles
      spread over a thickness R (READ: Flores et al., 2110.00500).  The maker is then heavier than 1.9 TeV.  If the plane
      is as thin as the bulk's smallest length, l5 = 1.3e-25 m, it is 1.5e9 GeV.  The separate field's mass is 0.04 eV.
+     [Item 659, a correction (ell_heavy.py L3): no field can make a plane as thin as l5.  Its strength would be 7e17
+     times over the limit.  The heaviest maker is 52 TeV at 8.24 um.  The floor holds if the known particles spread
+     across the plane.]
   K4 (computed, exact) One field cannot do both jobs, for the register's kind of plane.  With the plane made by a field
      phi' ~ sech^n, gravity's five parts and that field's own ripples, mixed with gravity, leave a dependence on the
      witness's scale of -n (1 + 2a)/8, a > 0 the thickness.  It is never zero.

@@ -154,7 +154,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   (`THICKNESS-657.md`): M accepted the two leaks. They hold for a plane with real thickness. How big the second one is
   depends on what our plane is made of, which the theorem does not say yet.]* *[Item 658
   (`MAKER-658.md`): the primordial field does not make our plane. A heavier field of its own would. The register has
-  held a plane of that kind since 441, and on it the second leak is 2.58.]*
+  held a plane of that kind since 441, and on it the second leak is 2.58.]* *[Item 659
+  (`HEAVY-659.md`): that heavier field is defined. It makes our plane's push, it can hold matter to our plane, and it
+  would weigh between about 2 and 52 TeV. No known particle is it.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

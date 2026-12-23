@@ -11,7 +11,8 @@ row changes.
 - **The reason is the same thing that makes it leak.** The leak needs its mass² to be negative, and a field with a
   negative mass² never settles there.
 - **Its quantum energy cannot do it either.** That is under 1 percent of our plane's push.
-- **So something else makes our plane: a third field, and a heavy one,** at least 1.9 TeV.
+- **So something else makes our plane: a third field, and a heavy one,** at least 1.9 TeV. *[Item 659 (`HEAVY-659.md`):
+  defined, with a mass between about 2 and 52 TeV at ℓ = 8.24 μm.]*
 - **The register already holds a plane of that kind** (row B5b). On it the second leak is **2.58**, one number instead
   of a range.
 
@@ -56,6 +57,10 @@ The field that makes a plane has to fade within the plane's thickness, so the th
 | as thick as particle colliders allow, 1.1 × 10⁻¹⁹ m | 1.9 TeV |
 | as thin as the bulk's smallest length, 1.3 × 10⁻²⁵ m | 1.5 × 10⁹ GeV |
 
+*[Item 659, a correction: the second line is wrong. A field that strong is no field. The thinnest plane a field can
+make is 3.8 × 10⁻²¹ m, and its maker weighs 52 TeV. The first line holds if the known particles spread across the
+plane.]*
+
 The separate field's own mass is about 0.04 eV. So these are two different fields.
 
 ## 5. What this gives the second leak (computed; deduced)
@@ -86,5 +91,6 @@ balanced. If they were counted as well, the leak would be 2.15.
 ## 7. What is open
 
 - **Whether our plane is the register's kind.** B5b shows that it can be. That it is would be your ruling.
-- The maker's mass. It does not affect the second leak, because the thickness drops out.
+- The maker's mass. It does not affect the second leak, because the thickness drops out. *[Item 659: it does belong to ℓ.
+  σ = 2f²M, so the maker's size and mass set the first leak.]*
 - ℓ, and the law of 653.

@@ -153,7 +153,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 658 (what makes our plane).** You asked whether the separate field makes our plane
+**Where it stands, at item 659 (the heavy field, defined).** You asked for the heavy field to be defined and identified
+before you rule (M-DEFINE-HEAVY). No status moves.
+- **Defined** (`HEAVY-659.md`, `lemmas/ell_heavy.py`): one field of spin 0 in the bulk, zero on our plane, of opposite
+  sign on the two sides, with B5b's energy law. It can be closed, an angle that makes one full turn across our plane.
+- **It is our plane's push:** σ = 2f²M, so 1/ℓ = κ²f²M/3. Finding ℓ and finding this field are the same task.
+- **Its mass** is 1.9 to 52 TeV at ℓ = 8.24 μm, and 10 TeV at strength one. **Corrected:** 658's 1.5e9 GeV is no field.
+- **It is nothing known:** not the Higgs, not the separate field, not the other three walls.
+- **It can hold matter** of spin ½ to our plane against the depth, which 639 left open.
+- **Open:** your ruling on 658; the field's strength; the law, a named reading.
+
+**Where it stood at item 658 (what makes our plane).** You asked whether the separate field makes our plane
 (M-PLANE-MAKER). No status moves.
 - **It does not** (`MAKER-658.md`, `lemmas/ell_maker.py`). A plane's maker has to settle on both sides. The separate
   field's mass² is negative, which the leak needs, and with it every trace of the field grows away from the plane.
@@ -1855,12 +1865,31 @@ M-TEST-THICKNESS. No row changes.
 - **By its quantum energy (computed).** (w/12π)(l₅/t)³ of σ, w = 0.013 − 0.135 per e-fold of cut: under 1 percent for
   t ≥ l₅.
 - **A maker's mass (computed; READ).** M² = q² + 4q/ℓ, q its rate of fading. t < 1.1e-19 m (2110.00500, 1/R > 1.86 TeV)
-  gives M > 1.9 TeV; t = l₅ gives 1.5e9 GeV.
+  gives M > 1.9 TeV; t = l₅ gives 1.5e9 GeV. *[Item 659: t = l₅ is out of any field's reach; at most 52 TeV.]*
 - **The leak on B5b's wall (computed; deduced).** Kink, leak spread as sech²: b = 2.5827 at 8.24 μm, 2.564 to 2.594 over
   the window; 2.395 with the mass constant through the plane. The maker's ripples, balanced by 652, are −0.795 in c₄;
   counted, b = 2.15.
 - **Corrects 657 (the record; computed).** B5b's wall is a smooth plane with an inside, seated since 441. Second leaks:
   21 of 27 forms, 3.06 to 6.04, not five.
+
+**Item 659: the heavy field, defined** (M: "Before I can rule, we need to properly define/identify the heavy field").
+`HEAVY-659.md`; `lemmas/ell_heavy.py` L0-L9, selftest 9/9, mutants 2/2. Carried as M's: M-DEFINE-HEAVY, a direction. No
+row changes.
+- **The field (computed, exact; deduced).** Spin 0, odd across the plane. φ = f gd(y/t), u = φ/f, κ² = 8πG₅/c⁴:
+  V = (3/2κ²tℓ)cos²u − (6/κ²ℓ²)sin²u, f² = 3t/(κ²ℓ), M² = (1 + 4t/ℓ)/t². One harmonic, so it can be closed: one full turn
+  across the plane, the same bulk on both sides. Flatness fixes one of V's three constants.
+- **Its numbers (computed, exact).** σ = 2f²/t = 6/(κ²ℓ). Strength g = M³/f² = 2M⁴/σ, a pure number.
+- **Its mass (computed; READ).** Floor 1.86 TeV (2110.00500, particles spread across the plane). Ceiling g = 24π³:
+  52.5 TeV at 8.24 μm, 46.3 at the top, 5,834 at the bottom. At g = 1: 10.05, 8.86 and 1,117 TeV. Its ripples shift σ by
+  g/(512π²). Corrects 658's t = l₅.
+- **Not known (computed; the record).** Of the 30 fundamental particles only the Higgs has spin 0, and its plane would
+  be 1.6e-18 m thick. The three other walls' reach, under 1,000 l₅ for the theorem's smallest hole, is 6 to 30 times
+  too heavy.
+- **Matter (computed, exact; READ).** One handedness of a spin-½ particle is held, as e^((1/ℓ − 2m)y), for a bulk mass
+  over 0.012 eV (hep-th/9912232, hep-th/0010112). Not against 638's three other directions, and not the forces.
+- **The second leak (computed).** Closed kind 2.58 for every simplest coupling; two valleys 2.66 or 2.45.
+- **The rows (computed).** The plane's inside bends the small end's hole by about 1e-15. Its life may fall by up to
+  another 0.4 percent; the write does not move.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

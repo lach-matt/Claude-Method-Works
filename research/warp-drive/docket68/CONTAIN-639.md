@@ -49,6 +49,8 @@ The margin is 3H/2, or 1.8 × 10⁻³³ eV. It stops leaking only for things lig
 Massive matter that can enter the bulk leaks away whatever this offset does (Dubovsky, Rubakov and Tinyakov, READ). To
 hold even an electron, the offset would need a horizon smaller than 5.8 × 10⁻¹³ m. So something else has to hold matter.
 The crossing walls do not hold a fermion of the 8D bulk (638), so matter has to belong to the crossing from the start.
+*[Item 659 (`HEAVY-659.md`): a field that makes our plane can hold matter of spin ½ against the depth. It does not
+hold it in the three other directions.]*
 
 Near us, the bulk's own curvature does nearly all the holding of gravity too. The offset closes what is left, beyond
 about 10²⁶ m.

@@ -107,8 +107,9 @@ def log4(c):
 
 def fourth(x, b, m2, shape, spread, soft, h=0.0025, far=13.0):
     """x^3 times the fourth order in t/l of ln(smooth plane / sharp plane), at wave number x/t.  soft: the field's mass
-    goes as the bending squared."""
-    g, big, dg, s0 = SHAPES[shape]
+    goes as the bending squared.  A shape may carry a fifth entry, the leak's own spread, where it is not the bend's."""
+    g, big, dg, s0 = SHAPES[shape][:4]
+    leak = SHAPES[shape][4] if len(SHAPES[shape]) > 4 else dg
     p = bends(x, m2)
     far = far / min(spread, 1)
     n = int(round(far / h))
@@ -120,7 +121,7 @@ def fourth(x, b, m2, shape, spread, soft, h=0.0025, far=13.0):
         k = [at(p[i], z) for i in range(1, 4)]
         gs, g1, g2 = float(big(s)), float(g(s)), float(dg(s))
         dq = [x * x * 2 ** m / math.factorial(m) * (gs ** m - z ** m) for m in range(1, 5)]
-        dq[0] = dq[0] + b * spread * float(dg(spread * s)) - two * g2
+        dq[0] = dq[0] + b * spread * float(leak(spread * s)) - two * g2
         dq[1] = dq[1] + (4 + (m2 if soft else 0)) * (g1 * g1 - 1)
         a, c, e = d[0], d[1], d[2]
         return np.array([2 * x * a - dq[0], 2 * x * c + 2 * k[0] * a + a * a - dq[1],
