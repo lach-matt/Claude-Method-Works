@@ -59,7 +59,8 @@ SCRIPT = """
     try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') root.setAttribute('data-theme', t); } catch (e) { /* none */ }
   }
   follow();
-  addEventListener('pageshow', function (e) { if (e.persisted) follow(); });   // back to a page the browser kept
+  addEventListener('pageshow', function (e) { if (e.persisted) follow(); });      // back to a page the browser kept
+  addEventListener('storage', function (e) { if (e.key === 'theme') follow(); });   // changed in another tab
   addEventListener('DOMContentLoaded', function () {
     var b = document.querySelector('.mi-bar .mi-theme');
     b.hidden = false;

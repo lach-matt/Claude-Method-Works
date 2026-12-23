@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="color-scheme" content="only light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-v4jcZCtFr6I3LGtqqXYRlvL4WkGPjrK0QdHcVSrVOr8='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-d5bbuf+Bgrq2vNvb0Rlu93i227vqBfO6YuWxGp/TwmU='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <!-- made by tools/warpmap.py, never by hand: map at commit 61d903e80f11c9c875644a54e2a858fd12703224, 2026-12-23T06:30:45Z, md5 d79b169730ac2c4b527aa3c11bfdfcee -->
 <meta name="description" content="The warp chain from start to finish: what happens at each stage of the trip, what decides it, and what is still open, updated as the research moves.">
 <link rel="canonical" href="https://lach-matt.github.io/Claude-Method-Works/warp/index.html">
@@ -16,7 +16,8 @@
     try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') root.setAttribute('data-theme', t); } catch (e) { /* none */ }
   }
   follow();
-  addEventListener('pageshow', function (e) { if (e.persisted) follow(); });   // back to a page the browser kept
+  addEventListener('pageshow', function (e) { if (e.persisted) follow(); });      // back to a page the browser kept
+  addEventListener('storage', function (e) { if (e.key === 'theme') follow(); });   // changed in another tab
   addEventListener('DOMContentLoaded', function () {
     var b = document.querySelector('.mi-bar .mi-theme');
     b.hidden = false;

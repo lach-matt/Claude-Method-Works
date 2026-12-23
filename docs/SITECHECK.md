@@ -68,7 +68,7 @@ boot or element load and reports it on the console only, so console errors count
 the harness itself turns away from another host (the fonts). Each scenario has three minutes; one
 that stops responding is reported as failed and the run goes on.
 
-## What it checks — 48 scenarios, 305 checks
+## What it checks — 48 scenarios, 307 checks
 
 Each scenario runs in fresh browser contexts, closed when it ends, so one cannot leak into the next;
 a scenario that throws is reported as a failure and the run goes on.
@@ -183,7 +183,7 @@ as a `<figure>` with its caption and `alt` text, and the index paper's subtitle 
   characters and one `<h1>`; it carries one script, its shell's own, and any other put on it is refused by
   the page's own policy; every link within it finds its place; nothing scrolls sideways; and its link back
   opens the explorer. It opens light on a device set to dark; its ◐ button turns it dark, and it is still
-  dark when opened again; the explorer has the same choice, each way, also when gone back to; and with
+  dark when opened again; the explorer has the same choice, each way, also when gone back to and in another tab; and with
   scripting off the page is light and shows no button. The map's own words are not checked, because they
   change between builds.
 

@@ -4264,8 +4264,10 @@ const WALK_FIELD_LABEL = { hf: 'Hartree–Fock, non-local exchange (the paper\'s
       readColors(); requestDraw();
     });
     sysLight.addEventListener('change', () => { readColors(); requestDraw(); });
-    // back to a page the browser kept, from one where the choice may have changed
-    window.addEventListener('pageshow', (ev) => { if (ev.persisted) { followTheme(); readColors(); requestDraw(); } });
+    // the choice may have changed elsewhere: before a return to a page the browser kept, or just now in another tab
+    const retheme = () => { followTheme(); readColors(); requestDraw(); };
+    window.addEventListener('pageshow', (ev) => { if (ev.persisted) retheme(); });
+    window.addEventListener('storage', (ev) => { if (ev.key === 'theme') retheme(); });
     window.addEventListener('hashchange', () => applyHash());
     new ResizeObserver(resize).observe(wrap);
     if ('IntersectionObserver' in window) {

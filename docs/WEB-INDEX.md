@@ -1660,7 +1660,7 @@ page's address, for the sitemap, and its `--verify` and `--selftest` check the p
 2026-12-23. The map has both sets of colours: alone it follows the reader's device, and in a page it takes
 the one named by `data-theme` on `<html>`, so the shell names it and the map is unchanged. The choice is the
 explorer's own, kept in the browser under the same name (`theme`), so a change on either page holds on both,
-also on going back to a page the browser had kept. Until a reader chooses, the page is light whatever the
+also in another tab and on going back to a page the browser had kept. Until a reader chooses, the page is light whatever the
 device is set to, and a `color-scheme` of `only light` keeps a browser from darkening it.
 
 **No script can run on it but that button's.** The explorer, at the same origin, can keep a reader's own
