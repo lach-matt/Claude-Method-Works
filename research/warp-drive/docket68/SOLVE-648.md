@@ -49,6 +49,9 @@ One more equation closes it. Gravity tests limit it already: ℓ below 10.607 μ
 | gravity and one fermion that stops its running | 0.56 to 1.91 | 21.5 to 29.2 μm | 3.4 to 6.2 × 10⁵² | 0.24 to 0.33 | 2.2 to 4.0 | excluded by gravity tests |
 | the Higgs tie | 5.2 × 10⁻¹⁹ | 0.667 nm | 6.5 × 10⁶¹ | 7.6 × 10⁻⁶ | 4.1 × 10⁹ | at the window's lower edge; its c₄ looks like no list of fields |
 
+*[Item 663 (`FOURTH-663.md`), a correction: the crossing field's 31/2560 is for a plane with no thickness. On a smooth
+plane, which ours is since 660, it gives exactly nothing. So 8.24 μm is an example only.]*
+
 **Few fields, few values.** Conformal fields come with fixed numbers: 131/1024 for an odd scalar, −593/5120 for an even
 one, 167/3840 for a Majorana fermion. I tried all 164 lists of up to eight of them. In the window they give only five
 values of ℓ: **8.24, 8.65, 9.80, 10.05 and 10.28 μm**. The single crossing field, an odd and an even scalar together, is

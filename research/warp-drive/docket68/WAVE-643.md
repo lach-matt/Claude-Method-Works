@@ -60,6 +60,8 @@ into Einstein's 1/2 (Garriga and Tanaka, READ). It follows matter, and does not 
 
 A push or the pull would have to change. That takes a field that sets them, and B8 has none: the graviton is the only
 light field in the bulk. If DESI's change is confirmed, that field is what to look for, or a drifting share (640).
+*[Item 663 (`FOURTH-663.md`): M proposes a fourth field. If the dark energy is constant it is 639's; if it changes, a
+rolling one.]*
 
 ## 6. Limits
 

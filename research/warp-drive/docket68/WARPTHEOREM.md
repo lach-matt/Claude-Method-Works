@@ -153,7 +153,24 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 662 (the step, and the heavy field's strength).** You asked whether the step from the balance
+**Where it stands, at item 663 (a cause for the step: a fourth field).** You asked for a cause for the step and proposed
+another field (M-STEP-CAUSE, M-ANOTHER-FIELD). No status moves.
+- **The proposal holds up** (`FOURTH-663.md`, `lemmas/ell_fourth.py`). Since 660 all three fields have one law for the
+  whole bulk, the separate field's leak included. So with them alone every universe in our bulk would be alike, against
+  your 650. Something else has to differ.
+- **An ordinary field is not it.** The balance absorbs whatever joins it: ten additions tried, the leak moves to between
+  2.10 and 3.47, and nothing is left over.
+- **A constant field passes:** the four-index field of 639. It is the same all through a universe and changes in whole
+  steps at the edges. Since the quantum energy cancels (654), its first step can be all of the dark energy.
+- **Its size is not derived.** It is the share of the outside that belongs to our universe, 117 μm each way (640).
+- **The test:** a constant field means a constant dark energy. If DESI's change is confirmed, it is a rolling field.
+- **Corrected:** 648's single crossing field gives nothing on a smooth plane, so 8.24 μm is an example only.
+- **Waits on you:** whether the fourth field is the constant kind. The dark energy would then come from it, and not
+  from the separate field's leak (649, 657).
+- **Open:** ℓ; the share; the heavy field's strength; the separate field's spin; the second wave beside position 2; and
+  the law, a named reading. No field is in the register but gravity.
+
+**Where it stood at item 662 (the step, and the heavy field's strength).** You asked whether the step from the balance
 point to our leak can be derived, for the cypher program perhaps (M-DERIVE-STEP), and ruled the heavy field's strength
 one "only if all the math supports it" (M-STRENGTH-IF). No status moves.
 - **Not from what we have** (`STEP-662.md`, `lemmas/ell_step.py`). Two demands fix the separate field's two numbers at
@@ -1947,6 +1964,21 @@ question, and M-STRENGTH-IF, a ruling with a condition. No row changes.
   −2.29 or −3.27 in its simplest forms, and −7.9 to +3.3 by how the leak is measured.
 - **The strength (computed; the record).** One is in range for every ℓ in the window, and nothing contradicts it. Other
   counts set to one give ¼, 2 and 8.4 in 659's. The program returns it only when ℓ and the mass are both known.
+
+**Item 663: a cause for the step** (M: "Yes, look for a cause for the step. All of this suggests yet another field").
+`FOURTH-663.md`; `lemmas/ell_fourth.py` U0-U9, selftest 9/9, mutants 2/2. Carried as M's: M-STEP-CAUSE, a direction, and
+M-ANOTHER-FIELD, a proposal. No row changes.
+- **One formula (computed, exact).** A field of weight w has b = (3 − w)/2, M² = (w + 1)²/4 − 4, and depends on the
+  witness as −w(w − 2)(w² − 2w − 12)/128. Gravity is w = 3, light in the bulk 1, a field that ignores size 0.
+- **Absorption (computed).** With ten additions, from one massless scalar to twenty, the two demands of 654 are met again
+  at a leak from 2.097 to 3.466. The weight-0 field gives zero on a smooth plane, so 648's 31/2560 does not apply.
+- **One law, one universe (computed at 659; deduced).** The heavy field settles only under its own law, and the leak is
+  in that law since 660. So 650 needs something that differs.
+- **The four-index field (READ: hep-th/0004134; computed).** n²πħc/V, untouched by the balance. V is 117.3 μm each way,
+  and 52 μm in three directions if it is 162ℓ deep. With 642's observers 35 percent find n = 1, or 20 if n = 0 counts.
+- **Its waves (computed; READ: hep-th/0010171).** In five dimensions one massless scalar's, which move the leak to 2.669.
+- **Rolling instead (computed; READ: 2607.28918, 2611.34650).** Lighter than 1.4e-33 eV, with a slope of 1.05 in Planck
+  units for DESI's w₀. The 2026 papers leave a constant open.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

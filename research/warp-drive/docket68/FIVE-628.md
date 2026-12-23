@@ -161,6 +161,10 @@ energy, and the heavy field's strength, which touches neither leak.]*
 are one unknown. Finding a cause for it would be a new way to ℓ. Our plane's thickness was tried: the size fits for 12 to
 26 nm, but not the sign. The strength is not ruled one, since the math does not single it out.]*
 
+*[Item 663 (`FOURTH-663.md`): M proposes a fourth field as the cause of the step. A constant, four-index field passes.
+The dark energy would then come from it and say nothing about ℓ, so route A would no longer lead to ℓ, and route B or the
+heavy field's mass would. It waits on M's ruling.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

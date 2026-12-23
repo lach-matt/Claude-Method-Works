@@ -52,7 +52,8 @@ The field's mass belongs to the bulk, and every universe shares it. *[Item 656 (
 of 1/ℓ², each bulk with its own ℓ. One fixed mass would be unstable in position 2's bulk.]* The leak belongs to each
 plane. With the walls to stop the running, a universe's offset passes through zero at a leak just below ours, by
 0.0005. Below that point the offset is negative. Observers would mostly find a leak within 0.064 above it. So 642's
-explanation of the offset works with this leak too.
+explanation of the offset works with this leak too. *[Item 663: since M ruled our plane is made by the heavy field (660),
+the leak is a number in the bulk's law, not each plane's own.]*
 
 At 650 I said universes with different leaks could not share one field. That was wrong: they can, and their offsets then
 differ.

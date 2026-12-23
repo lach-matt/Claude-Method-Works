@@ -110,7 +110,9 @@ strength *near* one, 7 to 17 TeV here, but not one exactly. You asked for all of
 ## 5. What is open
 
 - **ℓ**, unknown at this time, and the step with it.
-- **What a third demand could be:** something that says what the leak is exactly.
+- **What a third demand could be:** something that says what the leak is exactly. *[Item 663 (`FOURTH-663.md`): M
+  proposes another field as the cause. An ordinary one is swallowed by the balance. A constant, four-index field is
+  not, and its first step can be the dark energy.]*
 - **The heavy field's strength.** A measurement of its mass, with ℓ, would settle it.
 - I set the heavy field's own quantum energy aside, as your law of 653 does for the plane's energy. If it were counted,
   the balance point itself would move (658: 2.15 in place of 2.58), but the count of demands would not.

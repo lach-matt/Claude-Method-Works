@@ -88,6 +88,10 @@ it, for our plane. For the pair, the law needs that addition, and I have not wor
 
 ## 5. Each universe's own leak (computed)
 
+*[Item 663 (`FOURTH-663.md`), a correction: after 660 the leak is a number in the bulk's own law, so with these three
+fields every universe in our bulk would have the same one. For each to have its own number, as at 650, something else
+has to differ. The figures below hold for a leak that could.]*
+
 You ruled at 650 that each universe has its own leak. For universes with our ℓ:
 - the offset is zero at a leak just 0.001 below ours;
 - it is positive up to a leak of 2.79;

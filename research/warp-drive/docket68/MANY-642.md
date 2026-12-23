@@ -40,6 +40,9 @@ I repeated their calculation. It gives back their three printed constants to fou
 | their own choice, 2 Mpc | 19 % | 0.2 to 35 times ours | 5 times ours |
 | 10¹¹ suns | 3.5 % | 1.5 to 283 times ours | 38 times ours |
 
+*[Item 663 (`FOURTH-663.md`): if offsets come in whole steps, 0, 1, 4, 9 … times ours, then 35 % of observers find ours,
+counting the steps above zero.]*
+
 So our offset is on the small side but not strange. The alternative is a number 63 decades below its natural size, with
 no reason at all.
 

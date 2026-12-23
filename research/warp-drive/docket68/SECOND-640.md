@@ -39,6 +39,9 @@ One step then needs V = πL⁴, with L = 88.1 μm the dark energy's length. That
 
 A share of one pixel (607) would need ℓ = 117 μm, and two pixels 59 μm. Both are ruled out, by factors of 11 and 5.5.
 
+*[Item 663 (`FOURTH-663.md`): this is the case that applies now. Since 654 the quantum energy cancels, so section 4's
+large negative part is gone and one step can be all of the dark energy.]*
+
 ## 4. The share, with the quantum part added (computed)
 
 Item 638's quantum energy is negative and larger, so the constant has to outweigh it. For a share kℓ wide:
