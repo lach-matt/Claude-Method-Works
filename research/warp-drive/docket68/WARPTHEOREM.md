@@ -153,7 +153,15 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 637 (three directions that appear small to us).** You read the three extra directions as
+**Where it stands, at item 638 (the 8D bulk adopted; σ recomputed in it).** You adopted 637's shape, our plane and
+three crossing walls, as the 8D bulk (M-CROSSING-WALLS). No row rests on it and no status moves.
+- **It keeps the theorem's bulk** (`SIGMA-638.md`, `lemmas/ell_sigma8.py`). At the scale of ℓ gravity in it is the
+  five-dimensional graviton's to 0.1 %, and the graviton is the only light field, as B8 has it.
+- **σ comes out no better.** c4 is −37 to −50, anti-de Sitter, for every witness. A fermion held at the crossing gives
+  633's answer again: the right sign, and ℓ too large.
+- **σ stays the one free number,** and the walls' reach a is a new length the record does not fix.
+
+**Where it stood at item 637 (three directions that appear small to us).** You read the three extra directions as
 small only from our perspective (637). No status moves.
 - **There is a geometry for it** (`PERSPECTIVE-637.md`, `lemmas/ell_perspective.py`). With three walls crossing at our
   place, all four outside directions are endless. To us the depth appears about ℓ long and the other three about a, and
@@ -1432,6 +1440,18 @@ status moves.
 - **The limits (computed; READ).** Traces of up to (a/r)³: 2e-7 at the small-end hole for a = 6 l₅, order one for waves
   of 6 l₅. At a = 1.5 l₅ they are under 2 %, with the 8D curvature at the Planck length.
 - **What changes (deduced).** Bulk masses are continuous here, so 635's mass gap is for closed directions only.
+
+**Item 638: the crossing walls adopted, and σ recomputed** (M: "Yes, adopt this shape and recompute σ in it").
+`SIGMA-638.md`; `lemmas/ell_sigma8.py` Q0-Q8, selftest 9/9, mutants 3/3. Carried as M's: M-CROSSING-WALLS. No row rests
+on the 8D bulk; no status moves.
+- **The light content (computed; READ).** The graviton solved with our plane and one wall agrees with the 5D one to
+  1e-3, the grid's error. Five polarizations and nothing else light.
+- **σ (computed).** c4 = −0.1385 − (135/128) ln(kℓ/a), k of order one and not computed: −37 to −50 for a = 1.5 to 6 l₅
+  across the window. Positive only for a larger than ℓ.
+- **One condition, four tensions (computed, exact).** Weights a³/15 for our plane and a²ℓ/30 for each wall.
+- **The walls' own quantum energy** is of order ħc/a⁴, 1e65 to 1e79 in c4. Its sign and coefficient are not computed.
+- **The fermion (computed, exact).** A bulk one is not held at the crossing. One that lives on the three walls' crossing
+  is 633's, unchanged.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

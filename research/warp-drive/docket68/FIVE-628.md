@@ -81,6 +81,10 @@ cure is lost. Gravity alone does not hold the three directions thin; what does i
 *[Item 637 (`PERSPECTIVE-637.md`): three crossing walls do. The directions are endless and appear small to us. Bulk
 masses are then continuous, and σ would have to be recomputed.]*
 
+*[Item 638 (`SIGMA-638.md`): that shape adopted and σ recomputed. Still the wrong sign, c4 from −37 to −50, and the
+walls' reach a is a second length the record does not fix. At one loop, no route tried from 629 to 638 gives ℓ inside
+the window without tuning.]*
+
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
 deviation. Not the board's to run; they are the check on route A's ℓ.

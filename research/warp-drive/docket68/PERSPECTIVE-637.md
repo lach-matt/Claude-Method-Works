@@ -46,7 +46,8 @@ the place where gravity is held.
   there the 8D bulk curves on the scale of its own Planck length, the edge of where classical gravity can be trusted.
 - **Bulk masses become continuous from zero.** Item 635's "zero or 10⁹ GeV" was for closed directions. So 633's
   question about a fermion near 1/ℓ opens again, in a different form.
-- **σ is not recomputed.** Items 632 to 635 used closed directions.
+- **σ is not recomputed.** Items 632 to 635 used closed directions. *[Item 638 (`SIGMA-638.md`): recomputed. Still
+  anti-de Sitter, c4 from −37 to −50; the fermion question reopens with the same answer as 633.]*
 - **Three walls are new.** No row has them. Their tensions have to be tuned, as our own plane's is.
 
 ## 5. A picture that comes with it (deduced)

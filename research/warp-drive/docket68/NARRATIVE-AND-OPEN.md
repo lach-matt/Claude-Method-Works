@@ -124,6 +124,7 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   universes sharing our gravity would be dark matter to us, and the small-end hole would open into all of them. What
   holds the three thin directions is open: gravity alone does not.]* *[Item 637 (`PERSPECTIVE-637.md`): they need not
   be thin. With three walls crossing at our place they are endless and only appear small to us, as the depth does.]*
+  *[Item 638 (`SIGMA-638.md`): that is now our 8D bulk. It keeps every row, and it does not explain the dark energy.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.
