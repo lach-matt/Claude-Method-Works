@@ -58,8 +58,10 @@ coefficient is not calculable there" into a calculable coefficient, under condit
    renormalisation; its proposed resolution is to keep to theories whose brane-field divergences vanish at one loop.
 2. The field content. lam^4 is the sum of c4/(16 pi^2) over every bulk field, with sign. The paper computes conformal
    scalars and Majorana fermions only; a mass or a non-conformal coupling changes the numbers but not the form (their
-   conclusion), and the bulk graviton is not computed. If the primordial field is a scalar, as in the primordial
-   scalar wave gravity work, the delta row is the nearest case: a conformal scalar living on both sides of the plane.
+   conclusion), and the bulk graviton is not computed *[item 629:
+   computed at 629 (`lemmas/ell_graviton.py`): its c4 runs with the renormalization scale]*. If the primordial field is
+   a scalar, as in the primordial scalar wave gravity work, the delta row is the nearest case: a conformal scalar living
+   on both sides of the plane.
 3. The delta row's own caution. The authors note that a thin but finite wall would give a vanishing cocycle, unlike
    the delta-function plane, and say the delta-row result "should perhaps be taken with care" until that is resolved.
 4. The record's asymmetric sides. Position 2's side takes its radius from the junction, 2 l at 139 (1)'s quarter and

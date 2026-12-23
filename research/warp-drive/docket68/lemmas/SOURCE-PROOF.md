@@ -189,7 +189,11 @@ r_h/10 in a region of r_h/3. The scales separate (arithmetic).
   twelfth verifier found no major gap and five minor ones, all repaired (D40); a thirteenth found one major gap in a
   repair (Lemma 11.0's energy region), repaired (D44). Those last repairs have not been read by a verifier, so it is
   carried here as deduced and verified with repairs, not as PROVED. Merged to main by PRs #62-#64 and re-run here
-  (544).
+  (544). *[Item 629, carried on M's approval (M-CARRY-628): Theorem M is PROVED in the N1* session (N1STAR-PROOF.md
+  section 11, D632). D44's repairs were read by the fourteenth and fifteenth verifiers (D45, D47) and hold. Two later
+  findings were answered and read: Lemma 11.0's top-order term (workstream B's R6-D, D630) and the factor 1 - pi/2 in
+  (9.10) and (11.3) (D618). The confirming reader of sections 9.5, 9.10 and 11 finished at D632. bondi5 re-run here
+  at 629.]*
 - **Late-time settling** (item 540; M: "for the math to determine"), determined in settle_late S0-S5:
   - if the hole settles, it settles to Tangherlini of the final mass. This is proved: Emparan and Reall's integrability
     with both reflections makes any end state static, and Gibbons, Ida and Shiromizu's uniqueness makes it Tangherlini
@@ -368,8 +372,21 @@ trapped surface on the record's slices at the physical wavelength either (mots54
 | hf_core5's rates | -- | four wavelengths |
 
 **Theorized, named:**
-- (since 544; its reason refined at 545) the passage at the physical wavelength through the seed's interior to x = 1.
-  N1* covers lam <= lam0, with lam0 not controlled. The record's scheme stops at the small end when its core boundary
+- (since 544; its reason refined at 545; named exactly at 629) the passage at the physical wavelength through the
+  seed's interior to x = 1. N1* covers lam <= lam0, with lam0 not controlled. *[Item 629, carried from the N1*
+  session's n1star/CERTIFY-10L5-RESULT.md (2026-11-13, section 0):*
+  *- the second zero is not a second marginally trapped surface: the double-null leaves inside the seed's horizon stay
+  outer trapped (deduced, D1-D2), as 545 found;*
+  *- the data cone's Raychaudhuri constraint holds to a certified (Arb) bound at both seeds, a first step;*
+  *- no existence theorem reaches beyond the region where the solution is the seed. The obstruction is mathematical,
+  not one of precision: the record's formulation has a Jordan block in its principal symbol, so it has no linear
+  estimate with explicit constants in any Sobolev scale, and no residual, however small, closes a Newton-Kantorovich
+  argument;*
+  *- past v of about 1.9 at seed 1 (converged at second order for M >= 32), the computed fields violate the
+  Raychaudhuri constraint by the size of its own terms. They approximate no vacuum solution there; the gauge stays
+  moderate, so it is not a caustic, and Kretschmann blow-up stays undecided.*
+  *So the step needs a different formulation, one with linear estimates, before any computation at the physical
+  wavelength can close it (FIVE-628.md section 3).]* The record's scheme stops at the small end when its core boundary
   turns inflow (copper from v = 1.5625, the example README from 1.5125; at 10 l5 from 1.516 and 1.680). At the large
   end it runs on unconverged past v = 1.84. No inner marginally trapped surface forms before either (mots545). A seed
   of mu0 >= 801.7 l5^2 at lam_P keeps the boundary outflow through the shell (626; 808.5 and v = 1.83 at the old top,
@@ -384,7 +401,8 @@ trapped surface on the record's slices at the physical wavelength either (mots54
 **Proved elsewhere, cited and re-run:** N1* (C5 (i)), with C5 (iii) for lam > 0, the mean-mass rate and, since 540,
 Theorem P. They are proved in the N1* session (seven verifiers for N1*, eleven by Theorem P) and are in the
 repository, merged to main. Their instruments, re-run here at 539 and 540, all pass. They are no longer cited claims.
-Since 544, Theorem M is deduced there and verified with repairs, its last repairs not yet read (C5). Its inputs and
+Since 544, Theorem M is deduced there and verified with repairs, its last repairs not yet read (C5). *[Item 629: since
+D632 Theorem M is PROVED there, its repairs read (the Theorem M entry above); bondi5 re-run here at 629.]* Its inputs and
 the session's other new instruments were re-run here at 544, and all pass: bondi5 4/4, growth5, wavegauge5 5/5
 (mutants 5/5), settle5 6/6 (mutants 6/6), routes5 2/2 (mutants 2/2), response5 R1-R8.
 

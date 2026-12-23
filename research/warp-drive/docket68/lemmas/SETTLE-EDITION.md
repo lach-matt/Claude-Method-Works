@@ -50,6 +50,15 @@ record uses for Hintz's theorem and for Dafermos, Holzegel, Rodnianski and Taylo
    - Lengths are measured with mu0 of order 1 (the edition's numerical point has mu0 = 1, l5 = 1/10), so lambda1 is
      to be read against lambda/sqrt(mu0).
 
+   *[Item 629, on M's approval (M-CARRY-628): the reach restated. The N1* session (on main) certifies the bound the
+   proof's formulas can deliver: with d >= 7.959e15 (LOSS-D LD16, every admissible weight), log10 delta < -7.666629e16
+   and lambda1 < delta (`n1star/checks/deltacap5.py` P2, re-run here at 629; `n1star/CONSTANTS5.md`), and at the
+   counted weights d >= 8.4e15 gives log10 delta < -8.098659e16 (`dweights5.py` W3). The record's wavelengths lie
+   about 1e17 orders of magnitude above, not "more than 11"; 4.5e-13 stands as a weaker true bound. The settling of
+   g_lambda's own data, whose half-order tail (ii)'s class excludes (`n1star/SETTLE-GLAM5.md`), is the edition's
+   Theorem 44.1, in a class wider by half-integer orders, with no gluing and no exceptional set
+   (paper/reader/PAPER.md:1197-1202). No status moves.]*
+
 ## What follows for the register
 
 - **The theorem is no longer open in the field.** The phrase "open in the field" in both rows is stale.

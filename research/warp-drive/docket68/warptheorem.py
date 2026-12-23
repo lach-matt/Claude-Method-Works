@@ -208,6 +208,12 @@ H1: the gravity-first basis -- c = (G hbar/l_P^2)^(1/3) on the plane and (G5 hba
 through G5 = g G ell; a bit takes 4 ln2 cells of the resolution unit at either end, l_P^2 and l5^3; the basis moves no
 figure and prefers no triple (t5_gravity_first.py K0-K8).  An identity, not a named reading; no row rests on it.
 95 rows: 66 PROVED, 16 PROVED on QB, 6 DEFINITION, 7 COMPUTED-THEORIZED.]
+[Item 629: four corrections carried (M: 'Yes, carry the corrections and start with sigma').  Theorem M PROVED in the
+N1* session (D632), its repairs read; the settling threshold certified at log10 delta < -7.666e16 (deltacap5), about
+1e17 orders under the record's wavelengths, g_lambda's own data settling by the edition's Theorem 44.1; SOURCE's
+passage named exactly (CERTIFY-10L5: no existence beyond the seed region, a Jordan block); the island formula
+contested both ways, both sides unitary.  Notes on SOURCEs, SOURCE, SETTLEs, SETTLEa, I3s and I3; four basis lines
+restated.  No status moves; the counts unchanged.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -2286,6 +2292,55 @@ LEMMAS_NOW = _rows_627
 CURRENT_BASIS["H3"] = ("t5_gravity_first K2-K7: c = (G hbar/l_P^2)^(1/3) and (G5 hbar/l5^3)^(1/3), one value "
                        "through G5 = g G ell (exact); the bit's 4 ln2 l_P^2 and 4 ln2 l5^3 (exactE, area_law5 A1); "
                        "the constants paper's Theorem 2 and Proposition 4 (READ) -- an identity, item 627")
+# [Item 629] M: "Yes, carry the corrections and start with sigma" (M-CARRY-628), on 628's survey (FIVE-628.md).  Four
+# corrections carried from the N1* session's results on main and from outside work read at source; no status moves.
+NOTE_629_SOURCE = ("  [Item 629] Carried from the N1* session (re-run here: bondi5): Theorem M is PROVED there (D632), "
+                   "its repairs read by the fourteenth and fifteenth verifiers.  The passage at the physical wavelength "
+                   "is named exactly (n1star/CERTIFY-10L5-RESULT.md): no existence theorem reaches beyond the region "
+                   "where the solution is the seed, because the record's formulation has a Jordan block in its "
+                   "principal symbol and so no linear estimate with explicit constants; past v of about 1.9 the "
+                   "computed fields violate the Raychaudhuri constraint by the size of its own terms and approximate "
+                   "no vacuum solution; the data cone's constraint is certified (Arb), a first step.  The step needs a "
+                   "formulation with linear estimates (FIVE-628.md section 3)")
+NOTE_629_SETTLE = ("  [Item 629] The reach restated: the N1* session certifies log10 delta < -7.666629e16 and lambda1 < "
+                   "delta (n1star/checks/deltacap5.py P2, re-run here; d >= 7.959e15, LOSS-D LD16), so the record's "
+                   "wavelengths lie about 1e17 orders of magnitude above the threshold the proof's formulas deliver, "
+                   "not 'more than 11' (604's 4.5e-13 stands as a weaker true bound).  The settling of g_lambda's own "
+                   "data, whose half-order tail Part VII's class excludes (n1star/SETTLE-GLAM5.md), is the edition's "
+                   "Theorem 44.1, in a class wider by half-integer orders, for every lambda below a threshold "
+                   "(paper/reader/PAPER.md:1197-1202).  No quantitative nonlinear stability threshold exists for "
+                   "Schwarzschild or Kerr either")
+NOTE_629_I3 = ("  [Item 629] The debate since, read at source (I3-PROOF.md section 4): for islands with a massless "
+               "graviton, Krishnan 2007.06551 (the critical Randall-Sundrum II braneworld, our plane's class) and "
+               "Antonini, Chen, Maxfield and Penington 2506.04311; against, Geng et al. 2107.03390, Geng 2509.22775 and "
+               "Geng et al. 2602.06543.  Both sides hold evaporation unitary; they differ on whether the information "
+               "emerges by a Page curve or is always accessible outside.  I3's unitarity holds on either reading; the "
+               "Page curve and the island's place are reading-specific")
+NOTE_629 = {"SOURCEs": NOTE_629_SOURCE, "SOURCE": NOTE_629_SOURCE, "SETTLEs": NOTE_629_SETTLE,
+            "SETTLEa": NOTE_629_SETTLE, "I3s": NOTE_629_I3, "I3": NOTE_629_I3}
+LEMMAS_NOW = [(c, n, s_, t + NOTE_629[n.split()[0]]) if n.split()[0] in NOTE_629 else (c, n, s_, t)
+              for c, n, s_, t in LEMMAS_NOW]
+CURRENT_BASIS["SOURCEs"] = ("SOURCE-PROOF.md: THM-SOURCE parts A-E (the read, the emitter, the high-frequency limit, "
+                            "delivery within half a bit); N1*, Theorem P and Theorem M proved (Theorem M at D632, 629) "
+                            "-- theorized steps named, the passage at the physical wavelength among them: no existence "
+                            "beyond the seed region in the record's formulation (Jordan block; CERTIFY-10L5, 629); one "
+                            "horizon on the record's slices, no inner marginally trapped surface (mots545, 545)")
+CURRENT_BASIS["SETTLEs"] = ("settle_late S0-S5: the end state Tangherlini (proved), linear settling (proved; N1*'s "
+                            "Proposition 10.1, 544), the nonlinear evolution computed; the stability theorem in the "
+                            "class proved by the reader's edition (thm:settling (i), 604; g_lambda's own data, Theorem "
+                            "44.1) for lambda <= lambda1 < delta, log10 delta < -7.666e16 (certified, deltacap5, 629), "
+                            "far below the record's wavelengths -- theorized, the threshold's reach; SETTLE-PROOF.md, "
+                            "SETTLE-EDITION.md")
+CURRENT_BASIS["SETTLEa"] = ("settle_asym A0-A3: the end state's parameters by symmetry (exact), the Myers-Perry "
+                            "family's first law (exact), the inflow's spin moving it by 2.9e-15; Hintz's theorem "
+                            "(READ) at the large end; at the small end the five-dimensional theorem proved by the "
+                            "reader's edition (thm:settling (ii), 604) within delta, log10 delta < -7.666e16 "
+                            "(certified, 629) -- theorized, the threshold's reach; SETTLE-PROOF.md section 6, "
+                            "SETTLE-EDITION.md")
+CURRENT_BASIS["I3s"] = ("i3_info I0-I8: the Page curve after the release, the extremal surface inside the horizon on "
+                        "the classical interior, the end at 176 bits -- theorized, the island formula (Penington, READ);"
+                        "contested both ways with a massless graviton (for: Krishnan, Antonini et al.; against: Geng "
+                        "et al.; READ 629), unitarity common to both; I3-PROOF.md")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [

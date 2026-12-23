@@ -220,5 +220,14 @@ Nash-Moser loss (prop:ec-delta-cap):
 The computation of section 3 runs at lam/sqrt(mu0) = 0.1, and the physical wavelength lies at 0.20 to 0.76. Neither is
 reached.
 
+*[Item 629, on M's approval (M-CARRY-628): the reach restated. The N1* session (on main) certifies the bound the
+proof's formulas can deliver: with d >= 7.959e15 (LOSS-D LD16, every admissible weight), log10 delta < -7.666629e16
+and lambda1 < delta (`n1star/checks/deltacap5.py` P2, re-run here at 629; `n1star/CONSTANTS5.md`), and at the
+counted weights d >= 8.4e15 gives log10 delta < -8.098659e16 (`dweights5.py` W3). The record's wavelengths lie
+about 1e17 orders of magnitude above, not "more than 11"; 4.5e-13 stands as a weaker true bound. The settling of
+g_lambda's own data, whose half-order tail (ii)'s class excludes (`n1star/SETTLE-GLAM5.md`), is the edition's
+Theorem 44.1, in a class wider by half-integer orders, with no gluing and no exceptional set
+(paper/reader/PAPER.md:1197-1202). No status moves.]*
+
 **Theorized, named, from item 604:** the stability threshold reaching the record's wavelengths, in place of the
 theorem itself. SETTLEs and SETTLEa stay COMPUTED-THEORIZED.

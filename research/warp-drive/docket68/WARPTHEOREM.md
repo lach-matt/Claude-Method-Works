@@ -135,7 +135,11 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - the island lies inside our face, on the classical interior, and nothing crosses;
   - the end holds at most its own 176 bits.
 
-  (`i3_info.py`, I3s and I3, COMPUTED-THEORIZED with `lemmas/I3-PROOF.md`; item 542.)
+  (`i3_info.py`, I3s and I3, COMPUTED-THEORIZED with `lemmas/I3-PROOF.md`; item 542.) *[Item 629: the contest is
+  two-sided and current: for islands with a massless graviton, Krishnan 2020 (on the critical Randall-Sundrum II
+  braneworld, the plane's own class) and Antonini, Chen, Maxfield and Penington 2025; against, Geng and co-authors
+  2021-2026. Both sides hold evaporation unitary, so the clause's unitarity stands on either; its Page curve and the
+  island's place are read on the islands side (I3-PROOF.md section 4).]*
 - **(E) Energy.**
   - One exact energy E, the hole's own, holds our face (in the mean through the write, the inflow passing through it as
     its emission) and returns to our universe as radiation over the hole's life (336).
@@ -149,7 +153,22 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 627 (T5's clause carried).** You approved carrying T5 into the register (627). One row, H3,
+**Where it stands, at item 629 (four corrections carried; σ begun).** You approved carrying 628's corrections and
+starting with σ (629). None moves a status; the counts stand at 95 rows, 66 PROVED, 16 PROVED on QB, 6 DEFINITION, 7
+COMPUTED-THEORIZED.
+- **Theorem M** is PROVED in the N1* session (D632), its repairs read; SOURCE's basis line says so.
+- **The settling threshold** is certified below 10^(−7.666e16), about 1e17 orders under the record's wavelengths, not
+  "more than 11"; g_λ's own data settle by the edition's Theorem 44.1.
+- **SOURCE's passage** at the physical wavelength is named exactly: the record's formulation has a Jordan block, so no
+  existence theorem reaches past the seed region, and past v ≈ 1.9 its fields are not vacuum (CERTIFY-10L5).
+- **The island formula** is contested both ways, current to 2026; both sides keep evaporation unitary.
+- **σ, begun.** The bulk graviton's measure term is computed (`lemmas/ell_graviton.py`). It runs with the
+  renormalization scale, so 608's "no classical offset" fixes ℓ only once a scale is named. At the bulk's own
+  scales it is anti-de Sitter. ℓ falls in the window only for μℓ between 0.850 and 0.877, which no named scale gives.
+
+The four theorized steps stand as they were named; what changed is how exactly each is named. Rulings item 629.
+
+**Where it stood at item 627 (T5's clause carried).** You approved carrying T5 into the register (627). One row, H3,
 beside H1: the gravity-first basis, an identity in four and five dimensions (`t5_gravity_first.py`, in T1), and its
 clause in (H) above. No row rests on it and no status moves. 95 rows: 66 PROVED, 16 PROVED on QB, 6 DEFINITION, 7
 COMPUTED-THEORIZED. Since 604 the work has gone into ℓ and the constants (items 605-626: the offset index, the tie's
@@ -166,7 +185,9 @@ the proved set with γ_C ≥ 10⁶. The record's settling is computed at λ/√�
 0.20 to 0.76, more than 11 orders of magnitude above. So, on your approval ("apply the register change"), both rows stay
 COMPUTED-THEORIZED; their theorized step is now the stability threshold's reach to the record's wavelengths, a
 quantitative gap of SOURCE's kind (`lemmas/SETTLE-EDITION.md`; SETTLE-PROOF.md section 7). 94 rows: 65 PROVED, 16
-PROVED on QB, 6 DEFINITION, 7 COMPUTED-THEORIZED. Rulings items 603-604.
+PROVED on QB, 6 DEFINITION, 7 COMPUTED-THEORIZED. Rulings items 603-604. *[Item 629: "more than 11 orders" understated
+the gap. The N1* session certifies log10 δ < −7.666e16 (`n1star/checks/deltacap5.py`, re-run here), about 1e17 orders
+below the record's wavelengths; g_λ's own data settle by the edition's Theorem 44.1. See item 629.]*
 
 **Where it stood at item 549 (noted, not carried).** You report the work continuing in the session "Five-dimensional
 Vaidya black holes reader edition", not yet finished. Noted from main (d3062af0): the reader's edition, final build
@@ -242,7 +263,8 @@ PRs #62-#64 are merged here and that session's new instruments re-run, all passi
 settle5, routes5, response5).
 - **Theorem M:** the solution's Bondi mass at past null infinity follows the five-dimensional mass law, its mean
   mu + (2/9) lam^2 A^2 int env'^2 + O(lam^3) after the shell. It is deduced and verified with repairs, the last repairs
-  not yet read.
+  not yet read. *[Item 629: since read; Theorem M is PROVED in the N1* session (N1STAR-PROOF.md section 11, D632),
+  bondi5 re-run here. SOURCE-PROOF.md carries it.]*
 - **10 l5:** no approximant comes from the record's own scheme at either seed. The interior of the seed's horizon
   untraps from the inside outward in the scheme's gauge while the shell passes, before its peak. The exterior of the
   event horizon is unaffected.
@@ -849,7 +871,9 @@ moves: the theorem holds for every ℓ in the window.
 - **The conditions (deduced).**
   1. No classical offset: all of δσ is the measure term. That is your 608 "likely yes" as a condition. The authors
      note c4 can be absorbed into a finite renormalisation of the tension when brane matter needs one.
-  2. Every bulk field counts, with its sign. The bulk graviton is not computed.
+  2. Every bulk field counts, with its sign. The bulk graviton is not computed. *[Item 629: computed at 629
+     (`lemmas/ell_graviton.py`): its c4 runs with the renormalization scale,
+     so condition 1 needs a scale; see item 629.]*
   3. The delta row needs care, by the authors' own note.
   4. The three thin directions of 612 stay below about 6 l₅.
 - **Integrated into the cypher program (your 614 standing rule).** The binding (version 4) and the paper's table
@@ -1162,6 +1186,54 @@ it difficult to scroll  through and read").
 - **Found stale and repaired.** `SOURCE-PROOF.md` and `SETTLE-PROOF.md` gave 545's seed as 808.5 l₅² after 626's
   rerun at 801.7. `STALE-LEDGER.md` had not been kept since about item 484; S33-S39 enter what this pass confirmed.
   "The work left now (item 331)" carries a note that it is the record.
+
+**Item 629: four corrections carried, and σ begun** (M: "Yes, carry the corrections and start with σ"), on 628's
+survey (`FIVE-628.md`). No status moves.
+- **Theorem M proved (M-CARRY-628).** The N1* session proves it (N1STAR-PROOF.md section 11, D632). The fourteenth
+  and fifteenth verifiers read D44's repairs, and they hold. `bondi5` re-run here. SOURCE-PROOF.md's Theorem M entry
+  and its "Proved elsewhere" paragraph say so; SOURCEs' basis line reads "N1*, Theorem P and Theorem M proved".
+- **The settling reach restated.** 604 put the threshold below 4.5e-13, "more than 11 orders" under the record's
+  wavelengths. The N1* session certifies log₁₀ δ < −7.666629e16 with λ1 < δ, from d ≥ 7.959e15
+  (`n1star/checks/deltacap5.py` P2, re-run here; `n1star/CONSTANTS5.md`), and −8.098659e16 at the counted weights.
+  The gap is about 1e17 orders. g_λ's own data, whose half-order tail (ii)'s class excludes, settle by the
+  edition's Theorem 44.1. SETTLE-EDITION.md, SETTLE-PROOF.md section 7, the 604 paragraph above and the basis lines of
+  SETTLEs and SETTLEa carry it.
+- **CERTIFY-10L5 into SOURCE-PROOF.** SOURCE's theorized passage is named exactly (section 7):
+  - the second zero of the expansion is not a second marginally trapped surface;
+  - the data cone's constraint is certified in interval arithmetic, a first step;
+  - no existence theorem reaches past the seed region, because the record's formulation has a Jordan block and so
+    no linear estimate with explicit constants;
+  - past v ≈ 1.9 the computed fields violate the Raychaudhuri constraint by the size of its own terms.
+  The step needs a formulation with linear estimates.
+- **I3's contested line brought current.** Read at source (I3-PROOF.md section 4).
+  - For islands with a massless graviton: Krishnan 2007.06551 (the critical Randall-Sundrum II braneworld, the
+    plane's class), and Antonini, Chen, Maxfield and Penington 2506.04311.
+  - Against: Geng et al. 2107.03390, Geng 2509.22775, Geng et al. 2602.06543.
+  - Both sides hold evaporation unitary. I3's unitarity stands on either reading; the Page curve and the island's
+    place are the islands side's.
+  - Two stale "2.05 J" figures in I3-PROOF.md are restated at 2.25 J, as `b4d_small` and `i3_info` pin.
+- **σ begun: the bulk graviton's measure term (M-SIGMA-FIRST)** (`lemmas/ell_graviton.py` G0-G7, selftest 8/8,
+  mutants 5/5). B8 leaves the graviton as the one bulk field. Under your 608 its measure term would be all of δσ, and
+  so fix λ and ℓ (route A, `FIVE-628.md` section 1).
+  - **The method, pinned at source.** Each of the graviton's five polarizations is a massless minimal scalar with
+    Neumann conditions at the plane (Garriga, Pujolàs and Tanaka, hep-th/0004109, READ). Its c4 follows from
+    Kirsten's a_5/2 (hep-th/9708081, READ) along their conformal path, plus the flat-frame zeta function. Four
+    controls are reproduced exactly: MNSS's Dirichlet and Robin rows (393/3072 and −1779/15360), GPT 2003's minimal
+    Dirichlet row (−2667/3072, hep-th/0111277) and GPT 2000's graviton constant (53/5120). The finite part agrees
+    across two regularisations to 1e-10.
+  - **The result (computed).** Unlike MNSS's conformal fields, the graviton's zeta(0) on the plane is not zero, 27/128
+    per 16π²ℓ⁴ per polarization. So its c4 carries the renormalization scale μ: for the five, c4 = −0.138498 −
+    (135/128) ln(μℓ), in zeta-function regularisation.
+  - **What it means (deduced).** "No classical offset" fixes λ only together with the scale at which the offset is
+    zero:
+    - at μ = 1/ℓ, λ⁴ = −8.77e-4, an anti-de Sitter shift;
+    - at the bulk's Planck scale, c4 = −41.6 to −48.4 across the window, strongly anti-de Sitter;
+    - at the plane's Hubble scale, ℓ = 72.8 μm, above the window's top;
+    - ℓ lies in the window only for μℓ in [0.850, 0.877), a band 3.2 % wide whose place is the scheme's.
+    At one loop the graviton trades σ for μ, and no scale the record names puts ℓ in the window.
+  - **Named, not proved.** The five-scalar equivalence at the quantum level (asserted by GPT, its proof
+    unpublished; Vassilevich notes that ghosts and non-physical modes enter the scaling); one loop; the band's
+    place is scheme-dependent. No row changes.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
@@ -2936,7 +3008,8 @@ The table is generated from `warptheorem.py`'s `LEMMAS_NOW`: each row's claim, i
 (`RESTS_ON_NOW`) and its one current-basis line (`CURRENT_BASIS`, M-BASIS-LINE, item 542). Each row's full record and
 owners are in the instrument. An "s" on a row's name marks the small end's row, where the two ends differ.
 *[Regenerated at item 627. It had stood at item 491's 82 rows with an owner column; the rows added at 537-548 and
-627 were in the instrument and not here.]*
+627 were in the instrument and not here.]* *[Regenerated again at item 629: four current-basis lines restated
+(SOURCEs, SETTLEs, SETTLEa, I3s).]*
 
 | clause | lemma | status | rests on | current basis |
 |---|---|---|---|---|
@@ -2991,7 +3064,7 @@ owners are in the instrument. An "s" on a row's name marks the small end's row, 
 | B | B7 formation: before the opening the positions are joined through the bulk with no horizons | proved | -- | b7_formation; 282 (2) H-JOIN-NO-HORIZONS, from M's rulings and one READ at both ends |
 | I | I1 the passage is N bits of entanglement | proved | -- | axioms: 137 (1) with H1; at the small end the horizon's 3-sphere (C2) |
 | I | I2 the README's N bits within the capacity bound as READ | proved | -- | i2_capacity: within the capacity bound (READ); no signal faster than light (relativity U5) |
-| I | I3s our universe's information over the hole's life at the small end: after the release the face's fine-grained entropy never exceeds its area's, the information leaving in its radiation; the island inside our face a scrambling time back, on the classical interior; nothing crossing; the end holding at most its own 176 bits (i3_info) | computed-theorized | CLOSEs | i3_info I0-I8: the Page curve after the release, the extremal surface inside the horizon on the classical interior, the end at 176 bits -- theorized, the island formula (Penington, READ; contested, Geng and Karch, READ); I3-PROOF.md |
+| I | I3s our universe's information over the hole's life at the small end: after the release the face's fine-grained entropy never exceeds its area's, the information leaving in its radiation; the island inside our face a scrambling time back, on the classical interior; nothing crossing; the end holding at most its own 176 bits (i3_info) | computed-theorized | CLOSEs | i3_info I0-I8: the Page curve after the release, the extremal surface inside the horizon on the classical interior, the end at 176 bits -- theorized, the island formula (Penington, READ);contested both ways with a massless graviton (for: Krishnan, Antonini et al.; against: Geng et al.; READ 629), unitarity common to both; I3-PROOF.md |
 | I | I3 our universe's information over the hole's life at the large end: the same, E^3 falling linearly, Page at 0.568 tau from a pure start, the surface at most 0.18/N of r0 inside the event horizon; the face shrinking through the middle into I3s's end (i3_info) | computed-theorized | CLOSE GMID | i3_info I9 with I4-I8: E^3 linear, Page at 0.568 tau, shrinking through the middle into I3s's end -- theorized as I3s; I3-PROOF.md |
 | E | E1us within one universe, our E holds our face and returns to our universe as radiation -- no influence back, at the small end | proved | CLOSEs | M-ENERGY-STAYS (336): close_small K5, K9 -- our face closes by Hawking emission over the life, its energy ours |
 | E | E1u within one universe, our E returns to our universe as radiation -- no influence back, at the large end | proved | CLOSE | M-ENERGY-STAYS (336): close_large L3, L5 -- the large hole's life at least 2.417 N clocks, its energy radiated into our universe |
@@ -3025,14 +3098,14 @@ owners are in the instrument. An "s" on a row's name marks the small end's row, 
 | N | ARRIVAL the arrival at the large end: the README's E forms the corridor at the opening, its bits following over the write; the rebuild inside the reconstructible region R5's (198, M's guess; 437 (3); 443 (1)) | proved | -- | arrival_large on M's rulings (384): the README's E forms the corridor at the opening, its bits following over the write |
 | N | G0s the static corridor at the small end is unique, order by order in r_h/ell: Tangherlini's static perturbations of every type and degree l >= 2 have no zero mode regular at the horizon and decaying outward; l = 0 is the mass, fixed by N, and l = 1 normal to the plane the position (g0_small) | proved | -- | g0_small Z0-Z6: positive master potentials, no static zero mode at l >= 2; below l = 2 the mass and rotations; every order fixed (Karasik et al., READ) |
 | N | GMID the static corridor's family through the middle, its radius on the plane from 0.2 to 20 ell: one member for each N, E(N) increasing and fixed by the first law between the two ends' laws, the surface gravity positive, no fold and no zero mode (gmid) | proved | -- | gmid G0-G7: corridor_p2's family at two resolutions, monotone, its ends matched, the first law closing to 2.2e-4; Figueras and Wiseman's no zero modes (READ) |
-| N | SETTLEs the formed hole settles at the small end to Tangherlini of its final mass: the end state proved, linear settling proved with the metric, the nonlinear evolution computed to the scheme's resolution, its proof theorized (settle_late) | computed-theorized | ARRIVALs | settle_late S0-S5: the end state Tangherlini (proved), linear settling (proved; N1*'s Proposition 10.1, 544), the nonlinear evolution computed; the stability theorem in the class proved by the reader's edition (thm:settling (i), 604) for lambda <= lambda1 < 4.5e-13, below the record's wavelengths -- theorized, the threshold's reach; SETTLE-PROOF.md, SETTLE-EDITION.md |
+| N | SETTLEs the formed hole settles at the small end to Tangherlini of its final mass: the end state proved, linear settling proved with the metric, the nonlinear evolution computed to the scheme's resolution, its proof theorized (settle_late) | computed-theorized | ARRIVALs | settle_late S0-S5: the end state Tangherlini (proved), linear settling (proved; N1*'s Proposition 10.1, 544), the nonlinear evolution computed; the stability theorem in the class proved by the reader's edition (thm:settling (i), 604; g_lambda's own data, Theorem 44.1) for lambda <= lambda1 < delta, log10 delta < -7.666e16 (certified, deltacap5, 629), far below the record's wavelengths -- theorized, the threshold's reach; SETTLE-PROOF.md, SETTLE-EDITION.md |
 | N | SETTLE the formed hole settles at the large end, nonlinearly, to Schwarzschild of its final mass, to O((ell/r0)^2): on the plane its data are axisymmetric with zero Komar angular momentum, within Dafermos, Holzegel, Rodnianski and Taylor's corollary (settle_large) | proved | ARRIVAL | settle_large E0-E4: axisymmetric with zero Komar J on the plane (exact); Dafermos, Holzegel, Rodnianski and Taylor's Corollary III.3.1 (READ), to O((ell/r0)^2) |
-| N | SETTLEa the formed hole settles outside the class, under perturbations breaking its symmetry: at the large end to a nearby Kerr hole, within Hintz's theorem, to O((ell/r0)^2); at the small end to a nearby Myers-Perry hole, its linear settling proved (O3gs), its nonlinear proof theorized; for the inflow's own spin the end state within 2.9e-15 of Tangherlini (settle_asym) | computed-theorized | SETTLEs SETTLE | settle_asym A0-A3: the end state's parameters by symmetry (exact), the Myers-Perry family's first law (exact), the inflow's spin moving it by 2.9e-15; Hintz's theorem (READ) at the large end; at the small end the five-dimensional theorem proved by the reader's edition (thm:settling (ii), 604) within delta < 2^(-41) -- theorized, the threshold's reach; SETTLE-PROOF.md section 6, SETTLE-EDITION.md |
+| N | SETTLEa the formed hole settles outside the class, under perturbations breaking its symmetry: at the large end to a nearby Kerr hole, within Hintz's theorem, to O((ell/r0)^2); at the small end to a nearby Myers-Perry hole, its linear settling proved (O3gs), its nonlinear proof theorized; for the inflow's own spin the end state within 2.9e-15 of Tangherlini (settle_asym) | computed-theorized | SETTLEs SETTLE | settle_asym A0-A3: the end state's parameters by symmetry (exact), the Myers-Perry family's first law (exact), the inflow's spin moving it by 2.9e-15; Hintz's theorem (READ) at the large end; at the small end the five-dimensional theorem proved by the reader's edition (thm:settling (ii), 604) within delta, log10 delta < -7.666e16 (certified, 629) -- theorized, the threshold's reach; SETTLE-PROOF.md section 6, SETTLE-EDITION.md |
 | N | CLOSEs the closing at the small end: our face by Hawking emission over the hole's life, the energy ours; position 2's face closing as the README's last part leaves it (390), its holding until then FACE2s's | proved | -- | M-ENERGY-STAYS (336), close_small K1-K9: our face closes by Hawking emission after 8.57e14 clocks; position 2's face at the release (face2_release) |
 | N | FACE2s position 2's face holds through its open period at the small end: the white hole of our hole's mass (bounce_qm's reflected state, transition5q supporting), open while the README is within it (390), the release whole at the write's end (432 (2)), at most 2 r_h/c | proved on qb | QB | face2_release V1-V5: open only for the release, at most 2 r_h/c, and holding (t_q 17.9 times longer; Barcelo et al., READ); the white hole bounce_qm's reflected state -- on QB |
 | N | CLOSE the closing at the large end: our face by Hawking emission; position 2's face closing as the README's last part leaves it (390), its holding until then FACE2's | proved | -- | close_large L1-L5 on M-ENERGY-STAYS: closes by Hawking emission over the large hole's life, at least 2.417 N clocks |
 | N | FACE2 position 2's face holds through its open period at the large end: the white hole of our hole's mass, open while the README is within it (390), the release whole at the write's end (432 (2)), at most 4 clocks of GM/c^3 | proved on qb | QB | face2_release at the large end: open at most 4 clocks of GM/c^3 and holding through it; the white hole bounce_qm's reflected state -- on QB |
-| N | SOURCEs the README's source at the small end: its information as energy alone, delivered onto the README's own five-dimensional hole as the theorem requires (344, 346, 386, 439) | computed-theorized | -- | SOURCE-PROOF.md: THM-SOURCE parts A-E (the read, the emitter, the high-frequency limit, delivery within half a bit); N1* and Theorem P proved, Theorem M deduced -- theorized steps named, the passage at the physical wavelength among them (544); one horizon on the record's slices at the physical wavelength, no inner marginally trapped surface (mots545, 545) |
+| N | SOURCEs the README's source at the small end: its information as energy alone, delivered onto the README's own five-dimensional hole as the theorem requires (344, 346, 386, 439) | computed-theorized | -- | SOURCE-PROOF.md: THM-SOURCE parts A-E (the read, the emitter, the high-frequency limit, delivery within half a bit); N1*, Theorem P and Theorem M proved (Theorem M at D632, 629) -- theorized steps named, the passage at the physical wavelength among them: no existence beyond the seed region in the record's formulation (Jordan block; CERTIFY-10L5, 629); one horizon on the record's slices, no inner marginally trapped surface (mots545, 545) |
 | N | SOURCE the README's source at the large end: its information as energy alone, delivered onto the large hole as the theorem requires (344, 346, 386, 439) | computed-theorized | -- | SOURCE-PROOF.md at the large end, as SOURCEs -- theorized steps named |
 | N | QB the quantum bounce M chose at 273, realized in quantum mechanics: the interior's exact Kantowski-Sachs sector quantised from general relativity's own Hamiltonian, evolving unitarily in the bulk's clock (bounce_qm, bounce_close, bounce_proof) | computed-theorized | -- | BOUNCE-PROOF.md L1-L14 (bounce_qm Q1-Q9, bounce_close C1-C6, bounce_proof P1-P6): unitary reflection at r = 0, two horizons only -- theorized, quantum mechanics at Planckian curvature |
 

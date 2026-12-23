@@ -115,7 +115,8 @@ release, the empty surface's generalized entropy after it is S_init + S_H(t), so
 **P6 (I6; computed exact, proved).** At D14's end, r_h = 72^(1/4) l5 (b4d_small D13): S = 2 pi^2 r_h^3/(4 l5^3) =
 (pi^2/2) 72^(3/4) = 121.97 nats = 175.97 bits, D14's 176.
 - By P5, at the end the radiation's fine-grained entropy equals S_hole <= 176 bits. What completes the end, complete
-  evaporation or a remnant of at most 2.05 J (D14), has at most its own capacity left to purify.
+  evaporation or a remnant of at most 2.25 J (D14; 2.05 J at the old top, restated at 629), has at most its own
+  capacity left to purify.
 - Read semiclassically, without the island, the end would have to purify N ln2 = 1.901e15 nats: 1.56e13 times its
   capacity.
 
@@ -150,6 +151,26 @@ figures above are i3_info's outputs.
   us directly. Laddha, Prabhu, Raju and Shrivastava (2002.02448v2, READ): the fine-grained entropy of a segment of null
   infinity is independent of its end, "very different from the oft-discussed Page curve". On their reading the
   evolution is unitary too, with the information outside throughout and no Page curve.
+  *[Item 629, carried on M's approval (M-CARRY-628): the debate since, each work read at source on 2026-12-22.*
+  *- For islands with a massless graviton. Krishnan, "Critical Islands" (2007.06551v3, READ), works in the critical
+  Randall-Sundrum II braneworld, the class of our plane, where the graviton is massless. He argues islands from black
+  funnels attached to braneworld black holes, checks them in a three-dimensional example, and notes that Geng and
+  Karch's problem "does not arise here". Antonini, Chen, Maxfield and Penington, "An apologia for islands"
+  (2506.04311v1, READ), give islands, and an observable Page curve, with massless gravitons: radiation at null
+  infinity, and radiation inside a gravitating spacetime. Islands, they argue, "reveal the unitarity of black hole
+  evaporation, in any reasonable theory of quantum gravity".*
+  *- Against. Geng, Karch, Perez-Pardavila, Raju, Randall, Riojas and Shashi (2107.03390v2, READ): with long-range
+  gravity the Gauss law makes an island's excitations detectable outside, so islands "might not constitute
+  consistent entanglement wedges in standard theories of massless gravity". Geng, "Making the Case for Massive
+  Islands" (2509.22775v1, READ): the graviton's mass is essential to islands. Geng, Karch, Perez-Pardavila, Raju,
+  Randall and Riojas, "Seeing Page Curves and Islands with Blinders On" (2602.06543v1, READ), answering the
+  apologia: the asymptotic algebra is complete, so information about the interior "is always accessible in the
+  exterior". On their reading the apologia's Page curves come from removing the Hamiltonian from what is measured.*
+  *- What both sides share: black hole evaporation is unitary. They differ on how the information becomes
+  accessible: gradually, by a Page curve (islands), or always, from the asymptotic algebra (holography of
+  information). So I3's unitarity of our universe's evolution holds on either reading. What is reading-specific is
+  the Page curve of the face's fine-grained entropy and the island's place. Re-posing I3 so that each part is
+  computed on both readings is FIVE-628.md section 4's route 2.]*
 - **(T2) Penington's near-horizon treatment carried to our face.** His outgoing modes are a two-dimensional s-wave
   field with evaporation rate c_evap. Carried to a five-dimensional hole radiating on the plane, it can move the
   offsets by order-one factors and the logarithm's argument by c_evap. It does not move P5's bound.
@@ -161,5 +182,5 @@ figures above are i3_info's outputs.
 Clause (I) is expanded, not narrowed. Over the hole's life after the release, our universe's evolution stays unitary
 on the island formula: the face's fine-grained entropy never exceeds its area's, the information leaves in its
 radiation, the island lies inside our face on the classical interior, nothing crosses, and the end holds at most its
-own 176 bits. D14's choice, complete evaporation or a remnant of at most 2.05 J, stays the quantum region's, and either
-is consistent with it.
+own 176 bits. D14's choice, complete evaporation or a remnant of at most 2.25 J, stays the quantum region's, and either
+is consistent with it. *[Restated at 629: it read 2.05 J, the figure at the window's old top; 624 moved it to 2.25 J.]*

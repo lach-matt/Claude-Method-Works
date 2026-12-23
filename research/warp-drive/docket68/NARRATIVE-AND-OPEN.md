@@ -76,6 +76,19 @@ computed · theorized row's complete proof.
 | **I3s, I3**: the island formula in our setting, contested for a massless graviton (Geng and Karch) | I3s, I3 | a Page-curve computation with a massless graviton, or a proof that the islands survive |
 | **SETTLEs, SETTLEa**: the stability threshold reaching the record's wavelengths. The reader's edition proves the settling for λ ≤ λ1 < 4.5e-13; the record works at 0.1 and at 0.20 to 0.76, more than 11 orders above | SETTLEs, SETTLEa (O3s rests on SETTLEs) | a quantitative λ1, or a proof at the record's λ |
 
+*[Item 629, on M's approval (M-CARRY-628): three rows of this table are now named more exactly, as the record carries
+them. None moves a status.*
+- *SOURCE: Theorem M is PROVED (D632), so "Theorem M's last repairs not yet read" is withdrawn, together with
+  "reading Theorem M's repairs" as a way to close it. The passage is named by CERTIFY-10L5: the record's formulation
+  has a Jordan block, so no existence theorem reaches past the seed region, and past v ≈ 1.9 its fields are not
+  vacuum. Closing it needs a formulation with linear estimates, not only a converged run.*
+- *I3: contested both ways, current to 2026. For islands: Krishnan 2020 on the critical Randall-Sundrum II
+  braneworld, and Antonini, Chen, Maxfield and Penington 2025. Against: Geng and co-authors, 2021-2026. Both sides
+  keep evaporation unitary.*
+- *SETTLE: the threshold is certified at log₁₀ δ < −7.666e16 (deltacap5), about 1e17 orders below the record's
+  wavelengths, not "more than 11". g_λ's own data settle by the edition's Theorem 44.1. "A quantitative λ1" is
+  therefore answered: it is far too small, and a proof at the record's λ is the one route left.]*
+
 **The six definitions.** R0, R1, R2, R6, RECON and B6' are M's, shown realizable but not proved true (441 (2)).
 They are where the theorem says what a trip is, rather than proving that one happens.
 
@@ -92,6 +105,11 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   contents. The conditions are not proved: no classical offset, every bulk field counted (the graviton is not
   computed), the delta row, and the thin directions. The cypher program's "true" for it is by extensivity, not
   evidence (CW-124). So 618's question, whether this was answered, is answered "conditionally, not yet".
+  *[Item 629: the graviton is now computed (`lemmas/ell_graviton.py`). Its measure term runs with the
+  renormalization scale: at the bulk's own scale it is anti-de Sitter, and ℓ falls in the window only if the
+  classical offset vanishes at μℓ between 0.850 and 0.877. No scale the record names does that. So at one loop "no
+  classical offset" does not fix ℓ by itself; it needs a scale, and σ's freedom becomes that scale's (FIVE-628.md
+  section 1).]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

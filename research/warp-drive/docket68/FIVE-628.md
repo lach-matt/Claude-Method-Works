@@ -20,7 +20,9 @@ Nothing here moves a row.
 point the way: ℓ is to be fixed by an observable primordial relation, the pixel of a universe and the primordial
 quantum gravity field's wavelength, and the primordial field's vacuum energy is likely the dark energy. Item 614
 made the tie's coefficient calculable from the measure term of the bulk's fields. It did so under four conditions,
-one of them that every bulk field counts. The bulk graviton was not computed.
+one of them that every bulk field counts. The bulk graviton was not computed. *[Item 629: now computed
+(`lemmas/ell_graviton.py`): its c4 runs with the renormalization scale;
+route A's result is below, after its steps.]*
 
 **New since.**
 - The window's top stands. Murata, Fujiie and Suzuki's 2026 review of short-range tests (arXiv:2605.18212v2, READ)
@@ -41,6 +43,19 @@ one of them that every bulk field counts. The bulk graviton was not computed.
 4. Either result is decisive:
    - ℓ inside the window: a derived ℓ, and every second and joule of the trip fixed;
    - ℓ outside: your 608 reading fails at one loop.
+
+*[Item 629, route A run (`lemmas/ell_graviton.py`, selftest 8/8, mutants 5/5). Neither of step 4's two outcomes
+happened, because step 4 assumed the graviton's c4 is a number. It is not.*
+- *Each polarization is a minimal scalar with Neumann conditions (Garriga, Pujolàs and Tanaka, hep-th/0004109,
+  READ). Its zeta(0) on the plane is non-zero, 27/128 per 16π²ℓ⁴, so its c4 carries the renormalization scale μ:
+  c4 = −0.138498 − (135/128) ln(μℓ) for the five, in zeta-function regularisation.*
+- *So "no classical offset" fixes λ only together with the scale at which the offset is zero. At μ = 1/ℓ, λ⁴ =
+  −8.77e-4, an anti-de Sitter shift. At the bulk's Planck scale it is strongly anti-de Sitter. At the plane's Hubble
+  scale ℓ comes out at 72.8 μm, above the window's top. ℓ lies in the window only for μℓ in [0.850, 0.877).*
+- *The method is pinned by four controls read at source: MNSS's two conformal rows, GPT 2003's minimal Dirichlet
+  row and GPT 2000's graviton constant, each reproduced exactly.*
+- *Named: the graviton as five scalars at the quantum level (asserted by GPT, proof unpublished; Vassilevich warns
+  that ghosts and non-physical modes enter the scaling).]*
 
 **Route B, observation.** New experiments at a few microns (Stanford's optomechanical sensor at 6 μm,
 arXiv:2412.13167; microscale torsion resonators, arXiv:2406.13020; both to read) could lower the top or see the
@@ -203,3 +218,6 @@ Laddha, Prabhu, Raju and Shrivastava.
 - I3's contested line brought to the current debate.
 
 Each moves no status.
+
+*[Item 629: carried on M's approval ("Yes, carry the corrections and start with σ"), each into the places the
+record keeps it (WARPTHEOREM.md item 629). No status moved. σ is begun first, as ordered above.]*
