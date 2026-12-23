@@ -21,11 +21,14 @@ the browser to run none. It also refuses a map that already has its outer shell,
     python3 tools/warpmap.py --selftest
 """
 import argparse
+import contextlib
 import hashlib
 import html
+import io
 import os
 import re
 import sys
+import tempfile
 from html.parser import HTMLParser
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -232,6 +235,17 @@ def selftest():
             check("refused: %s" % what, "made", "refused")
         except ValueError:
             check("refused: %s" % what, "refused", "refused")
+    with tempfile.TemporaryDirectory() as tmp, contextlib.redirect_stdout(io.StringIO()):
+        here = os.getcwd()
+        try:
+            os.chdir(tmp)
+            with open("map.html", "wb") as fh:
+                fh.write(src)
+            code = main(["map.html", "--commit", c, "--date", d, "--out", "page.html"])
+            wrote = read_page("page.html")
+        finally:
+            os.chdir(here)
+    check("a page is written to a bare file name, with no directory in it", (code, wrote == page), (0, True))
     held = read_page()
     if held is not None:
         check("the page on the site is what this program makes of the map it names", page_faults(held), [])
@@ -267,7 +281,7 @@ def main(argv=None):
     except (ValueError, UnicodeDecodeError) as ex:
         print("refused: %s" % ex)
         return 1
-    os.makedirs(os.path.dirname(args.out), exist_ok=True)
+    os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     with open(args.out, "wb") as fh:
         fh.write(page)
     print("wrote %s: %d bytes, the map at %s" % (os.path.relpath(args.out, REPO), len(page), args.commit[:9]))

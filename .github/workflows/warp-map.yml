@@ -9,6 +9,9 @@
 #   * A map its checker fails, or tools/warpmap.py refuses (a script on it, say), is not published: the page stays as
 #     the last good map made it. A run started by a push then fails, so somebody is told. A run started by the timer
 #     only warns, or the same refused map would send an e-mail every quarter of an hour.
+#   * It is two jobs, because the checker is the research branch's own code. "check" runs it, on a machine whose token
+#     can only read. "publish" can write to main, runs on another machine, and runs nothing of that branch's: it takes
+#     from "check" a commit and a date, reads the map again as a file, and makes the page with main's own warpmap.py.
 #   * It never goes back: a map whose commit is older than the one on the page is left alone, so a branch that is
 #     deleted, or that cannot be read for a moment, changes nothing.
 #   * A push starts it only when this file is on the branch pushed to: GitHub reads a push's workflows from that
@@ -29,8 +32,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write   # the commit to main
-  actions: write    # starting pages.yml
+  contents: read
 
 concurrency:
   group: warp-map
@@ -41,15 +43,19 @@ env:
   BRANCHES: claude/warp-drive-theory-ditjk4 main
 
 jobs:
-  publish:
+  check:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      sha: ${{ steps.find.outputs.sha }}
+      date: ${{ steps.find.outputs.date }}
+      passed: ${{ steps.check.outputs.passed }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 1
-          persist-credentials: false   # the token is given to the last step alone
+          persist-credentials: false
           sparse-checkout: |
             tools
             public/warp
@@ -84,8 +90,8 @@ jobs:
           sparse-checkout: research/warp-drive/docket68
           sparse-checkout-cone-mode: true
 
-      - name: Check the map and make the page
-        id: make
+      - name: Check the map
+        id: check
         if: steps.find.outputs.sha != ''
         env:
           SHA: ${{ steps.find.outputs.sha }}
@@ -93,35 +99,59 @@ jobs:
         run: |
           refuse() {
             echo "The map at ${SHA:0:9} was not published: $1 The page keeps the last good map." | tee -a "$GITHUB_STEP_SUMMARY"
-            echo "made=no" >> "$GITHUB_OUTPUT"
             if [ "$GITHUB_EVENT_NAME" = push ]; then echo "::error::map not published: $1"; exit 1; fi
             echo "::warning::map not published: $1"; exit 0
           }
-          # the checker is the research tree's own code: no token is within its reach
+          python3 tools/warpmap.py "map-source/$MAP" --commit "$SHA" --date "$DATE" --out trial.html || refuse "tools/warpmap.py refused it."
           env -i PATH="$PATH" HOME="$HOME" timeout 300 python3 -I map-source/research/warp-drive/docket68/lemmas/map_audit.py \
             || refuse "its own checker did not pass it."
-          python3 tools/warpmap.py "map-source/$MAP" --commit "$SHA" --date "$DATE" || refuse "tools/warpmap.py refused it."
-          python3 tools/warpmap.py --verify
-          echo "made=yes" >> "$GITHUB_OUTPUT"
+          echo "passed=yes" >> "$GITHUB_OUTPUT"
 
-      - name: Commit the page to main and start the deploy
-        if: steps.make.outputs.made == 'yes'
+  publish:
+    needs: check
+    if: needs.check.outputs.passed == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write   # the commit to main
+      actions: write    # starting pages.yml
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            tools
+            public/warp
+          sparse-checkout-cone-mode: true
+
+      - name: Make the page, commit it to main and start the deploy
         env:
           GH_TOKEN: ${{ github.token }}
-          SHA: ${{ steps.find.outputs.sha }}
+          SHA: ${{ needs.check.outputs.sha }}
+          DATE: ${{ needs.check.outputs.date }}
         run: |
-          gh auth setup-git   # git pushes with GH_TOKEN, in this step only
           git config user.name  "warp-map[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/warp/index.html
-          git commit -q -m "Warp page: the map at ${SHA:0:9}" -m "Made by .github/workflows/warp-map.yml with tools/warpmap.py."
-          pushed=""
+          gh api -X GET "repos/$GITHUB_REPOSITORY/contents/$MAP" -f ref="$SHA" -H "Accept: application/vnd.github.raw+json" > "$RUNNER_TEMP/map.html"
+          landed=""
           for wait in 0 5 15; do
             sleep "$wait"
-            if git push -q origin HEAD:main; then pushed=yes; break; fi
-            git pull -q --rebase origin main || true   # main moved: put the page on top of it and try again
+            # the page is made on main as it stands now, each time: no merge, so none to go wrong
+            git fetch -q --depth 1 origin main
+            git checkout -q -f -B main FETCH_HEAD
+            read -r have have_date < <(python3 tools/warpmap.py --recorded) || true
+            if [ "${have:-}" = "$SHA" ]; then landed=yes; break; fi   # an earlier push that landed and did not say so
+            if [[ ! "$DATE" > "${have_date:-}" ]]; then
+              echo "main already has a newer map." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
+            fi
+            python3 tools/warpmap.py "$RUNNER_TEMP/map.html" --commit "$SHA" --date "$DATE"
+            python3 tools/warpmap.py --verify
+            git add public/warp/index.html
+            git commit -q -m "Warp page: the map at ${SHA:0:9}" -m "Made by .github/workflows/warp-map.yml with tools/warpmap.py."
+            if git push -q origin HEAD:main; then landed=yes; break; fi
           done
-          [ -n "$pushed" ] || { echo "::error::the page could not be pushed to main"; exit 1; }
+          [ -n "$landed" ] || { echo "::error::the page could not be pushed to main"; exit 1; }
           for wait in 0 5 15; do
             sleep "$wait"
             if gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main; then

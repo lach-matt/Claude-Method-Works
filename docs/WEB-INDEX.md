@@ -1667,6 +1667,13 @@ anywhere but Google Fonts, and the page's own content policy tells the browser t
 map on the research branch or `main`; runs the map's own checker, `map_audit.py`, over it, which
 holds the page to the research record; makes the page; commits that one file to `main`; and starts
 the Pages deploy by name, since a commit made with a workflow's own token starts no other workflow.
+It is two jobs, because the checker is the research branch's own code: the first runs it with a token
+that can only read, and the second, on another machine, holds the token that can write and runs
+nothing of that branch's, reading the map again as a file and making the page with `main`'s own
+`warpmap.py`. In one job the checker could have left a git hook for the commit that followed, which
+would then have run with the write token (found in review of the pull request, and reproduced). The
+page is made afresh on `main` as it stands at each try to push, never merged, so a run says
+"published" only when the page is on `main`.
 **There is no review step**, by the author's decision. A map the checker or `warpmap.py` turns away is
 not published and the last good page stays: the run fails if a push started it, and only warns if the
 timer did. It never publishes a map older than the one on the page.
@@ -1677,10 +1684,11 @@ an hour from `main`, which GitHub may run late. If the research moves to another
 that name it in the workflow change.
 
 What was measured before it was relied on, 2026-12-23: the checker passes on a bare checkout of
-`docket68/`, under Python 3.11 and 3.12, for each of the map's last twelve versions; and the job's own
-steps, run against a stand-in repository, publish a newer map (with `main` moving meanwhile), leave an
-older one alone, and refuse a map that fails its checker or carries a script, on a push and on the
-timer. A run on GitHub itself can only follow the merge that puts the workflow on `main`.
+`docket68/`, under Python 3.11 and 3.12, for each of the map's thirteen newest versions; and the
+jobs' own steps, run against a stand-in repository in twenty-three cases, publish a newer map (from a
+partial copy, with `main` moving meanwhile, a push refused, a push that landed but reported failure), leave an
+older one alone, keep a checker that plants hooks and rewrites the page maker away from the write
+token, and refuse a map that fails its checker or carries a script, on a push and on the timer. A run on GitHub itself can only follow the merge that puts the workflow on `main`.
 
 ## Provenance
 
