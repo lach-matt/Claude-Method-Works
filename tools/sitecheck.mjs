@@ -674,10 +674,11 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the Warp page, from its butto
   ok('it opens the map at an address of its own, which it names as canonical and lets a search engine list', w.url === B + 'warp/index.html' && w.canonical === w.url && !w.robots, w);
   ok('the page has lang "en", its title with the site\'s name, a description of 25 to 160 characters and one <h1>', w.lang === 'en' && / \u00b7 The Master Index$/.test(w.title) && w.desc >= 25 && w.desc <= 160 && w.h1.length === 1 && w.mode === 'CSS1Compat', w);
   ok('it carries no script, every link within it finds its place, and it is no wider than the screen', w.scripts === 0 && w.inner > 0 && !w.broken.length && !w.wide && w.words > 2000, w);
-  p.removeAllListeners('console');   // the refusal below is reported on the console, and is the point
+  const heard = p.listeners('console'); p.removeAllListeners('console');   // the refusal below is reported on the console, and is the point
   const ran = await p.evaluate(() => { const s = document.createElement('script'); s.textContent = 'window.__ran = 1'; let refused = false;
     document.addEventListener('securitypolicyviolation', () => { refused = true; }); document.head.appendChild(s); return new Promise((r) => setTimeout(() => r({ ran: !!window.__ran, refused }), 200)); });
   ok('a script put on the page does not run: the page\'s own policy refuses it', !ran.ran && ran.refused, ran);
+  for (const f of heard) p.on('console', f);   // and from here on an error on the console counts again
   await Promise.all([p.waitForNavigation(), p.click('.mi-bar a:text-is("Open the explorer")')]); await W(p, 2500);
   ok('its link back opens the explorer', p.url() === B + 'index.html#/' && await p.evaluate(() => !!document.querySelector('#btn-warp')), p.url());
 });
