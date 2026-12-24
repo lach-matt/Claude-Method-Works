@@ -48,8 +48,9 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  unitarity forces at r = 0, bounce_qm; its effective geometry transition5q's transition surface),
                  position 2's white-hole face (270,
                  273, 282) -- one-way in every aspect: nothing from position 2 enters it and no influence runs back
-                 (276); its faces begin at the opening, the positions joined before it through the bulk with no
-                 horizons (282 (2)); its horizon is not extremal -- surface gravity c^2/r_h at the small end, 1/(4M)
+                 (276); its faces begin at the opening, the positions joined before it with no horizons:
+                 through the bulk within one universe (282 (2)), by entanglement between universes (686, 689; B7's
+                 words since 701); its horizon is not extremal -- surface gravity c^2/r_h at the small end, 1/(4M)
                  at the large (251, 271) -- our face damping every disturbance (stability S6), Wall E's scalar wave
                  and every gravitational perturbation, the metric included, at both ends (face_grav: O3gs, O3g;
                  542); the static bulk, its
@@ -76,10 +77,12 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  keep null energy (Z3d) (542);
   (B) BULK       the bulk's law is Einstein's exactly, the Gauss-Bonnet coupling zero (C9 verified, 332, under
                  M-ONE-LIGHT-CONE, 328), relativity holding for everything that can exist (324); no bulk is ever
-                 empty (320); our plane and position 2's coincide everywhere (275); the energy positive where it bears
-                 -- the coincident sheets' summed stress (B5a) and position 2's where the README lands (284, 285) --
-                 matter keeping null energy at every point (320); k's ratio k_R = k_L/2 and its scale our plane's
-                 tension and offset (201); position 2's offset 2.625e-10 J/m^3 (322);
+                 empty (320); position n's plane its own, which need not lie on ours (684; 275 taken back; the clause
+                 read "our plane and position 2's coincide everywhere" until 701); the energy positive where it bears
+                 -- on our plane, and on position n's where that holds its own gravity, each by itself (B5a), and
+                 where the README lands (284, 285) -- matter keeping null energy at every point (320); between alike
+                 sides a position's bend its gravity over its bulk's (B6), our own scale our plane's tension and offset
+                 (201); position 2's offset 2.625e-10 J/m^3 (322);
   (I) INFORMATION  the passage is N bits of entanglement, and carries the N-bit README -- written in over the long
                  write by the plane's own radiation at T_H, E/2 in (passage_est Q4), held whole in the corridor with
                  whatever falls in (163, 418) and released whole at the write's end (432 (2)) through the interior's
@@ -2341,6 +2344,55 @@ CURRENT_BASIS["I3s"] = ("i3_info I0-I8: the Page curve after the release, the ex
                         "the classical interior, the end at 176 bits -- theorized, the island formula (Penington, READ);"
                         "contested both ways with a massless graviton (for: Krishnan, Antonini et al.; against: Geng "
                         "et al.; READ 629), unitarity common to both; I3-PROOF.md")
+# [Item 701] M: "Yes" (M-ADOPT-FOUR-WORDINGS), to the four wordings of WORDING-700.md: B4a, B5a, B6 and B7 say what M's
+# 684, 686, 689 and 693 made of them.  The old words are kept here and in the record's register (LEMMAS).
+NAME_701 = {
+    "B4a": ("B4a the global bulk's shape: each position's bulk, both sides of its plane, has one end; two positions in "
+            "one universe are joined through their one bulk with no horizons until the opening"),
+    "B5a": ("B5a positivity on each plane: our plane's stress, and that of any position n's plane that holds its own "
+            "gravity, each meets B5'a's condition by itself"),
+    "B6": ("B6 k's ratio fixed by the work: between alike sides, k_n/k = (G_n/G)/(G5_n/G5); one half for d(n), with "
+           "our G5"),
+    "B7": ("B7 formation: before the opening the positions are joined with no horizons: through the bulk within one "
+           "universe, by entanglement between universes (686, 689)"),
+}
+WAS_701 = {n.split()[0]: n for _, n, _, _ in LEMMAS_NOW if n.split()[0] in NAME_701}
+NOTE_701 = {
+    "B4a": ("one end, as b4_global defines it: everything outside a ball is one piece; for a two-sided bulk by "
+            "lemmas/three_rows.py W4 (exact).  The join within one universe is b7_geometry.py G1-G5: both places are on "
+            "our one plane, so 275 is not needed.  Between universes no still bulk joins two that each keep their own "
+            "gravity (684, alike_sides.py A9; in a moving bulk, 685).  Not claimed any more: that the pair's two ends "
+            "are one between universes, B4a's old answer to CENSOR5D's Theorem W, which is open for planes apart "
+            "(ITEM179-BULK-CORRIDOR.md)"),
+    "B5a": ("a plane between sides that bend by k1 and k2 and shrink away from it carries 3 (k1 + k2)/kappa^2 > 0, and "
+            "a ray crossing it gathers (push + rho) k_y^2 + (rho + p) k_space^2, B5'a's form for one plane "
+            "(lemmas/three_rows.py W1, exact); a plane one of whose sides grows holds no gravity by itself (W2).  The "
+            "coincidence (127, 275) and 139 (1)'s plane drop out, and so does 'one way': 276 is the README's passage's "
+            "(671), carried by O1a"),
+    "B6": ("the law in place of one case: 1/G = (1/G5)(1/k1 + 1/k2)/2, so between alike sides k = G/G5 "
+           "(lemmas/three_rows.py W3, exact); sides k and k/2 give 2/3 of our G.  200's half is d(n)'s (691), whose G "
+           "is half ours; 200's own position had twice our G (COUNT-CYPHER.md)"),
+    "B7": ("within one universe as before (b7_geometry.py G1-G5; both places on our one plane, so 275 is not needed).  "
+           "Between universes (lemmas/b7_join.py): sharing needs no horizon and makes none, and nothing done on one side "
+           "shows on the other (J1, exact); across a horizon the bulk's quiet states share (J2, exact; READ: Verch and "
+           "Werner, Hollands and Sanders), but not every state does (J4; READ: Sanders 2304.03120).  So that ours does "
+           "is a premise, M's 686 with 100 and 140.  STATUS PUT TO M (JOIN-701.md): the board finds "
+           "COMPUTED-THEORIZED, that premise its theorized step; unchanged here until M rules"),
+}
+LEMMAS_NOW = [(c, NAME_701.get(n.split()[0], n), s_, t + ("  [Item 701] M adopted these words; before: '%s'.  %s" % (
+    WAS_701[n.split()[0]].split(" ", 1)[1], NOTE_701[n.split()[0]]) if n.split()[0] in NAME_701 else ""))
+              for c, n, s_, t in LEMMAS_NOW]
+CURRENT_BASIS["B4a"] = ("three_rows W4: outside a ball a two-sided bulk is one piece (exact); b7_geometry G1-G5: two "
+                        "places on one plane joined through the bulk, no trapped surface before the opening (282 (2)); "
+                        "b4_global; the words M's since 701")
+CURRENT_BASIS["B5a"] = ("three_rows W1, W2: the push 3 (k1 + k2)/kappa^2 of a plane both of whose sides shrink away, and "
+                        "what a crossing ray gathers there (exact); the matter's part b5a_residue and pointwise (320); "
+                        "the words M's since 701")
+CURRENT_BASIS["B6"] = ("three_rows W3: k = G/G5 between alike sides (exact), Einstein's law the bulk's exactly (C9); "
+                       "b6_once for 200's half; d(n)'s half eight_positions (691); the words M's since 701")
+CURRENT_BASIS["B7"] = ("b7_geometry G1-G5 within one universe (282 (2)); b7_join J1-J4 between universes: the join needs "
+                       "no horizon (exact), the bulk's quiet states share across one (exact; READ), and that ours does is "
+                       "M's 686, a premise -- its status put to M at 701 (JOIN-701.md)")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [
@@ -2580,7 +2632,9 @@ def lemma_selftests():
               # item 626: H-WGC-CEILING seated, a named reading on which no row rests (T4, item 625)
               "t4_wgc.py",
               # item 627: T5, the gravity-first basis, carried into the register as H3 (M-T5-CLAUSE)
-              "t5_gravity_first.py"):
+              "t5_gravity_first.py",
+              # item 701: the four rows M reworded, and B7's second half
+              "three_rows.py", "b7_join.py", "alike_sides.py"):
         mod = _load(os.path.join(HERE, "lemmas", f), "wt_" + f[:-3])
         with contextlib.redirect_stdout(io.StringIO()):
             out[f] = mod.selftest()

@@ -73,14 +73,15 @@ CLASS = {
     "B3": ("C", "b4d_large K9 reads every cell's row; settle_arrival A4-A6 computed"),
     "B4ds": ("C", "b4d_small D2-D16 computed; M-PLANCK-ENDS M's; settle_arrival A2"),
     "B4d": ("C", "b4d_large K0-K12, settle_arrival A1-A6 computed; Wang-Choptuik READ"),
-    "B5a": ("C", "b5a_oneway, b5a_residue computed, verified 339"),
+    "B5a": ("C", "three_rows W1-W2 computed (701: each plane by itself); b5a_residue, pointwise for the matter"),
     "B5cs": ("C", "e_positive E7 computed"), "B5c": ("C", "m1_large M8, tau_share T4 computed"),
     "B5pu": ("C", "b5p_cypher, pointwise P5 computed"), "B5px": ("C", "theorem_p2 TC, pointwise P6 computed"),
     "B5b": ("C", "b5b_wall W0-W7 computed (441): an exact smooth wall, its null energy a square at every point, the "
                  "matter it carries in D = 5, the crossing share to the thin limit; pointwise P1-P6 computed"),
     # [item 441: B5b was D -- "the wall's tension share TS deduced, no wall profile computed" -- until b5b_wall]
     "B7": ("C", "b7_geometry G0-G6 computed (442 (3)): the vacuum before the opening, strictly stationary, no closed "
-                "trapped surface (Mars-Senovilla, READ), the planes coincident"),
+                "trapped surface (Mars-Senovilla, READ); [701] b7_join J1-J4 computed for the join between universes, "
+                "on 686's premise about the bulk's state, its status put to M"),
     # [item 442: B7 was D -- "b7_formation: a chain of M's rulings (100, 140, 122 (4), 101 (1), 86 (3)) and one READ
     #  source, argued in prose, not machine-checked" -- until b7_geometry]
     "I1": ("C", "i2_capacity I2a: the throat's area entropy N bits computed; 137 (1) M's"),
@@ -118,9 +119,9 @@ RULED = {
     "O1c": (273, 414, 422, 426), "O3s": (158, 334, 336), "O3": (158, 160, 334, 336),
     "Z3bs": (177, 183, 273, 318), "Z3b": (177, 183, 273, 318, 422), "Z3c": (200, 201), "B1": (201, 320),
     "B3s": (162, 273, 336, 353, 386), "B4ds": (162, 273, 336, 353, 386), "B3": (162, 179, 273, 353, 386),
-    "B4d": (162, 179, 273, 353, 386), "B4a": (282,), "B5a": (127, 275, 276, 282, 322), "B5cs": (139, 284, 285),
-    "B5c": (139, 275, 276), "B5pu": (202,), "B5px": (202, 229, 284), "B6": (200,), "B8": (201, 328),
-    "B7": (86, 100, 101, 122, 140, 282), "I1": (137,), "E1us": (336,), "E1u": (336,), "E2us": (110, 111, 240),
+    "B4d": (162, 179, 273, 353, 386), "B4a": (282,), "B5a": (), "B5cs": (139, 284, 285),
+    "B5c": (139, 275, 276), "B5pu": (202,), "B5px": (202, 229, 284), "B6": (226,), "B8": (201, 328),
+    "B7": (86, 100, 101, 122, 140, 282, 686), "I1": (137,), "E1us": (336,), "E1u": (336,), "E2us": (110, 111, 240),
     "E2u": (110, 111, 240), "E1xs": (111, 230, 240, 336), "E1x": (111, 230, 240, 336, 390, 427),
     "E2xs": (110, 111, 240), "E2x": (110, 111, 240), "E3": (110, 111, 155, 239, 240), "R4": (155,),
     "R5": (155, 239, 240), "ENCODE": (131, 136, 146, 147, 148, 437, 438), "M1s": (282,), "M1": (273,),
@@ -188,6 +189,7 @@ def cited_not_in_t1(rows):
     stems = {os.path.basename(p)[:-3] for p in paths}
     words_too = {"bulk", "crossing", "horizon", "opening", "plane", "static", "values", "causal", "escape", "umbilic",
                  "stability", "arrival_cypher", "transition_qt5", "nucleus"}      # [489] FACE2s: "inside a nucleus"
+    words_too |= {"positivity"}          # [701] B5a's old words, quoted in its record
     words_too |= {"hf_mirror5_derive"}   # [534] hf_mirror5's equation generator (no selftest; hf_mirror5 X0-X7 in T1)
     t1 = t1_list() | {"exactE", "passage5d", "coin", "localbulk", "stability"}       # T1's own
     found = set()

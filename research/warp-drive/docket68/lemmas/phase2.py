@@ -75,6 +75,9 @@ REMAINS = {
     "282b": ("COMPUTED", ["b7_geometry.py"], "(2), B7's join through the bulk with no trapped surface before the "
                                              "opening (442 (3)); the event horizon's head start a finding"),
     "200": ("COMPUTED", ["b6_once.py"], "counted once"),
+    "686": ("COMPUTED", ["b7_join.py"], "[701] the join between universes: no horizon needed (J1), shared across one by "
+                                        "the bulk's quiet states (J2; READ), not by every state (J4).  That ours is such "
+                                        "a state is the premise, named; B7's status on it put to M (JOIN-701.md)"),
     "226": ("COMPUTED", ["theorem_p2.py", "p2_combined.py"], "the destinations' own values"),
     "427": ("BOUNDED", ["junction_own.py"], "every sigma > 0 (negative tension contrary, SMS)"),
     "240": ("COMPUTED", ["copy_p2.py"], "as R2"), "285": ("COMPUTED", ["copy_p2.py"], "as R2"),
@@ -239,8 +242,8 @@ def selftest(quiet=False):
     r = words(); ok.append(r); say("Q0 words: %s" % r)
     pa_rd = _load(os.path.join(HERE, "prior_art.py"), "p2_prior").READINGS
     rem = remains()
-    r = set(pa_rd) == set(rem) - {"282b"}; ok.append(r)
-    say("Q1 every reading of prior_art has a remainder (282 split in two): %s" % r)
+    r = set(pa_rd) == set(rem) - {"282b", "686"}; ok.append(r)
+    say("Q1 every reading of prior_art has a remainder (282 split in two; 686 added at 701): %s" % r)
     r = all(v[0] in STATUSES for v in rem.values()) and all(v[1] for v in rem.values() if v[0] == "COMPUTED")
     ok.append(r); say("Q1 every status valid; every COMPUTED names its instruments: %s" % r)
     exists = all(os.path.exists(os.path.join(HERE, f)) or os.path.exists(os.path.join(D68, "bulk", f))

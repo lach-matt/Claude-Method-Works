@@ -83,8 +83,9 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
     r = 0, `bounce_qm`; its effective geometry `transition5q`'s transition surface), and position 2's white-hole face
     (270, 273, 282). *[Named exactly at 534; defined in quantum physics at 536-537.]*
   - It is one-way **in every aspect**. Nothing from position 2 enters it, and no influence runs back (276).
-  - Its faces begin at the opening. Before that, the two positions are joined through the bulk with no horizons
-    (282 (2)).
+  - Its faces begin at the opening. Before that, the two positions are joined with no horizons: through the bulk within
+    one universe (282 (2)), by entanglement between universes (686, 689). *[Item 701: B7's words since M adopted them.
+    It read "the two positions are joined through the bulk with no horizons".]*
   - **Its horizon is not extremal.** Surface gravity is c²/r_h at the small end and 1/(4M) at the large (251, 271).
     Our face damps every disturbance (`bulk/stability.py` S6): Wall E's scalar wave, and every gravitational
     perturbation, the metric included, at both ends (`face_grav.py`: O3gs, O3g; item 542).
@@ -119,10 +120,13 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - **The bulk's law is Einstein's exactly; the Gauss–Bonnet coupling is zero.** C9 is verified (332), under
     M-ONE-LIGHT-CONE (328). Relativity holds for everything that can exist (324).
   - No bulk is ever empty (320).
-  - Our plane and position 2's coincide everywhere (275).
-  - The energy is positive where it bears: in the coincident sheets' summed stress (B5a), and in position 2's plane where
-    the README lands (284, 285). Matter keeps null energy at every point (320).
-  - k's ratio is k_R = k_L/2. Its scale is our plane's tension and offset (201).
+  - Position n has a plane of its own, which need not lie on ours (684). *[Until 701 this read "Our plane and position
+    2's coincide everywhere (275)". M's 684 took that back.]*
+  - The energy is positive where it bears: on our plane, and on position n's where that holds its own gravity, each by
+    itself (B5a), and where the README lands (284, 285). Matter keeps null energy at every point (320).
+  - Between alike sides a position's bend is its gravity over its bulk's (B6). Our own scale is our plane's tension and
+    offset (201). *[Item 701: B5a and B6 in the words M adopted. They read "in the coincident sheets' summed stress" and
+    "k's ratio is k_R = k_L/2".]*
   - Position 2's offset is 2.625e-10 J/m³ (322).
 - **(I) Information.** The passage is N bits of entanglement, and it carries the N-bit README: written in over the
   long write by the plane's own radiation at T_H, E/2 in (`passage_est.py` Q4), held whole in the corridor with whatever
@@ -4736,19 +4740,19 @@ owners are in the instrument. An "s" on a row's name marks the small end's row, 
 | B | B2t its instance beneath the corridor at the large end: the large hole's bulk | proved | M1 | rows_large B2t: Figueras and Wiseman's bulk, Einstein and not a Ricci soliton (READ; m1_large M1-M3), the plane umbilic with the RS kink |
 | B | B3s a complete bulk exists at the small end: the one-way object's spacetime, cell by cell (247) | proved on qb | M1s FARs WRITEs ARRIVALs CLOSEs FACE2s QB | b4d_small D10 (351): every cell a row computed, derived, verified or M's; the interior QB's -- on QB |
 | B | B3 a complete bulk exists at the large end | proved on qb | M1 FAR WRITE ARRIVAL CLOSE FACE2 QB | B4a-B4d's global spacetime cell by cell at the large end (b4d_large); the interior QB's -- on QB |
-| B | B4a the global bulk's shape: the plane's two ends one end of the bulk; the positions joined through the bulk with no horizons until the opening | proved | -- | b4_global 6/6: the positions joined through the bulk with no horizons until the opening (282 (2)) |
+| B | B4a the global bulk's shape: each position's bulk, both sides of its plane, has one end; two positions in one universe are joined through their one bulk with no horizons until the opening | proved | -- | three_rows W4: outside a ball a two-sided bulk is one piece (exact); b7_geometry G1-G5: two places on one plane joined through the bulk, no trapped surface before the opening (282 (2)); b4_global; the words M's since 701 |
 | B | B4ds the opening and closing evolve regularly in five dimensions at the small end, wherever classical GR is kept, and data beyond the opening's causal future join the untouched exterior | proved on qb | M1s FARs WRITEs ARRIVALs CLOSEs QB | b4d_small D0-D18: regular wherever classical GR is kept; five Planck-scale places located and bounded (M-PLANCK-ENDS) -- on QB |
 | B | B4d the opening and closing evolve regularly in five dimensions at the large end | proved on qb | M1 FAR WRITE ARRIVAL CLOSE QB | b4d_large K0-K12: the opening keeps the face's size, the closing by emission; the interior QB's -- on QB |
-| B | B5a positivity at the coincidence (127, 275): the coincident sheets' summed stress meets B5'a's condition, one way | proved | -- | b5a_oneway, b5a_residue A1-A6 (verified 339): the coincident sheets' summed stress meets B5'a one way; x+ = 2.625e-10 J/m^3 (322) |
+| B | B5a positivity on each plane: our plane's stress, and that of any position n's plane that holds its own gravity, each meets B5'a's condition by itself | proved | -- | three_rows W1, W2: the push 3 (k1 + k2)/kappa^2 of a plane both of whose sides shrink away, and what a crossing ray gathers there (exact); the matter's part b5a_residue and pointwise (320); the words M's since 701 |
 | B | B5cs position 2's positivity where it bears: where the README lands and the corridor's rays cross position 2's plane (139 (2); 284 (4), 285), at the small end | proved | -- | e_positive E7: the README carries position 2's plane past sigma/4 within 1.7e-15 m of the face |
 | B | B5c position 2's positivity where it bears, at the large end | proved | -- | m1_large M8: a ray crossing position 2's plane picks up the side total sigma/2 > 0 with no matter (tau_share T4) |
 | B | B5pu within one universe position 2's matter is ours (202) and meets B5'a's condition | proved | -- | b5p_cypher (b1_matter C3, C4); pointwise P5 |
 | B | B5px between universes position 2's matter meets B5'a's condition | proved | -- | theorem_p2 TC (229); pointwise P6, under any of position 2's laws |
 | B | B5b a smooth wall carrying matter keeps null energy at every point (B5'b) | proved | -- | pointwise P1-P6: every kind of matter keeps null energy at every point; b5b_wall W0-W7, an exact smooth wall |
-| B | B6 k's ratio fixed by the work, k_R = k_L/2 (200 (1)) | proved | -- | b6_once, b6_k: k_R = k_L/2, exact as a curvature ratio in Einstein's law (C9) |
+| B | B6 k's ratio fixed by the work: between alike sides, k_n/k = (G_n/G)/(G5_n/G5); one half for d(n), with our G5 | proved | -- | three_rows W3: k = G/G5 between alike sides (exact), Einstein's law the bulk's exactly (C9); b6_once for 200's half; d(n)'s half eight_positions (691); the words M's since 701 |
 | B | B6' k's scale: our universe is defined by its plane's tension and its dark-energy offset (201) | definition | -- | M's definition (201): sigma_defines T1-T4, nature_rows B1-B3; standing as realizable (441 (2)) |
 | B | B8 the bulk's law is Einstein's exactly: the Gauss-Bonnet coupling is zero | proved | -- | gb_cone C7, C10 under M-ONE-LIGHT-CONE (328); gb_alpha B2-B3; relativity U1-U6 (324); C9 verified (332) |
-| B | B7 formation: before the opening the positions are joined through the bulk with no horizons | proved | -- | b7_formation; 282 (2) H-JOIN-NO-HORIZONS, from M's rulings and one READ at both ends |
+| B | B7 formation: before the opening the positions are joined with no horizons: through the bulk within one universe, by entanglement between universes (686, 689) | proved | -- | b7_geometry G1-G5 within one universe (282 (2)); b7_join J1-J4 between universes: the join needs no horizon (exact), the bulk's quiet states share across one (exact; READ), and that ours does is M's 686, a premise -- its status put to M at 701 (JOIN-701.md) |
 | I | I1 the passage is N bits of entanglement | proved | -- | axioms: 137 (1) with H1; at the small end the horizon's 3-sphere (C2) |
 | I | I2 the README's N bits within the capacity bound as READ | proved | -- | i2_capacity: within the capacity bound (READ); no signal faster than light (relativity U5) |
 | I | I3s our universe's information over the hole's life at the small end: after the release the face's fine-grained entropy never exceeds its area's, the information leaving in its radiation; the island inside our face a scrambling time back, on the classical interior; nothing crossing; the end holding at most its own 176 bits (i3_info) | computed-theorized | CLOSEs | i3_info I0-I8: the Page curve after the release, the extremal surface inside the horizon on the classical interior, the end at 176 bits -- theorized, the island formula (Penington, READ);contested both ways with a massless graviton (for: Krishnan, Antonini et al.; against: Geng et al.; READ 629), unitarity common to both; I3-PROOF.md |
