@@ -118,6 +118,8 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"4 to 40 seconds in place of 11 hours", 702), (r"three wait on your words", 701),
               (r"three don&#x27;t hold as worded", 701), (r"91 in 100 say where an atom is", 702),
               (r"the write has to be worked again", 702), (r"All 95 rows pass", 705),
+              (r"Is it part of the last state \(438\), or motion", 706), (r"until you rule on the count", 706),
+              (r"25,000 by the older", 706), (r"Is it state, or motion", 706),
               (r"d\(n\) is the position 2 of your\s+200", 700),
               (r"squeezing them takes about 2×10⁸ J", 697), (r"goes to\s*a second universe \(454\)", 693))
 

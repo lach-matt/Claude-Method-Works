@@ -16,6 +16,8 @@ Worked in `body_bits.py` (`--selftest`: 8 checks, 4 mutants caught, 3 s). Not ve
   hours), 15,200 magnetic charges and not 24,700. The push for the last charge is the same, 205 TeV.
 - **Nine bits in ten say how the body's water is joined at one instant.** That changes about every 10⁻¹² s
   (standard, not read here). Whether it is "state" or "motion" is the one question for M. Without it: 2.9 × 10²⁷.
+  *[Item 706: M ruled that it is part of the last state in 4D, and motion in 8D. So the water is in the README, and
+  the count stands at 2.5 × 10²⁸ (`STATE-706.md`). The time is read at source now: 1.6 to 3.3 × 10⁻¹² s.]*
 - The example README (2,742,570,311,524,972 bits) is another count and doesn't move.
 
 ## What the record already had
@@ -60,6 +62,9 @@ What the record doesn't decide: what a "site" is in matter with no lattice. Here
 - Tested on ice with the ice rules (19.8 bits a molecule) and on networks with bonds switched about and one in
   eight broken, 3.5 bonds a molecule (16.1; 16.9 if switched a lot). **These are model networks, not simulated
   water.** An ordinary entropy coder on the same choices would spend 11.4 (computed; that coder isn't written here).
+  *[Item 706 (`lemmas/water_code.py`): this code refuses a molecule with five bonds, or three taken or given. In
+  simulated water 6 in 100 have five (READ). A code that takes every arrangement is written and read back there. It
+  costs 1 bit a molecule more, 6 parts in 100 of a body.]*
 
 ## What a body is made of (assumed: the reference man; checked against the record's element table)
 | part | kg | units | atoms |
@@ -147,3 +152,5 @@ out needs a rule for how long a thing must stay put, which is a tolerance (146).
 it is also what motion alone makes, and position 2's laws would make a new one at once (147, 148). **Is the
 arrangement of a liquid at one instant part of the README?** If not, N is 2.9 × 10²⁷: energy 0.09 of the map's,
 write 0.008 (12 s to 5 minutes), 7,300 charges.
+
+*[Item 706, M: "yes in 4D" and "yes in 8D". It is in. The device that reads it is looked at in `STATE-706.md`.]*

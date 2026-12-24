@@ -8,6 +8,9 @@ register's (`LEMMAS_NOW` in `warptheorem.py`), read on 2026-12-24 while item 701
 with nothing holding the hole. O3gs's draft matters more now: the field gives the hole a place of rest, and not that
 its swing dies away (`lemmas/FIELD-PROOF.md`, section 5).]*
 
+*[Item 706: a body's count is settled at 2.5 × 10²⁸ bits. Where a draft has 25,000 charges, read about 15,000, with
+0.6 joules of lines and not 1 (`lemmas/body_now.py`).]*
+
 **How many.** `ROWS-684.md` lists 11. Items 694 and 697 add five, which makes the "fifteen or so". Item 698 adds three
 and item 700 adds B5c, so the full list is **20**. I found seven more that no page lists. They are in section 3.
 

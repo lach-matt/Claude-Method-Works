@@ -305,6 +305,9 @@ each carries. For each, what is missing is named, and so is what would supply it
 4. **The read, and the original.** The device is defined, not built (23 orders), and a destroying read is admissible
    (136 (4)).
    *Missing:* the read's effect on the object read, which the narrative needs whichever way 89 is decided.
+   *[Item 706 (`STATE-706.md`): a warm body changes too fast for a read to finish first, so the last state can only be
+   what the read finds (the board's reading). The read very likely ends the original (estimate). Missing now: what
+   could read 7 × 10²⁷ places at once.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

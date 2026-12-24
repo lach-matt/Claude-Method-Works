@@ -24,6 +24,7 @@ water through a parser, so good to a tenth or two); a protein gives up 1.4 kcal/
   B3 (computed on model networks) Code K2, which lies against which: a walk through the network of hydrogen bonds.
      It names no molecule, only kinds and bonds.  Tested on ice (512 molecules, the ice rules), on a network with its
      bonds switched about, and with one bond in eight broken.  NOT simulated water: the cost is the model's.
+     [Item 706: K2 refuses a molecule with more than two bonds given or taken; water_code.py takes any, for 1 bit more.]
      "Squeezed" is what an ordinary entropy coder would spend on the same choices; that coder is not written here.
   B4 (estimate) Count (a): the list of kinds and counts, and the units that are each their own kind (bone mineral's
      foreign atoms, sugar stores' branches, collagen's cross links, marks on DNA).

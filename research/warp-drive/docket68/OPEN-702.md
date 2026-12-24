@@ -196,7 +196,7 @@ Ranked by three things: can it be done now, does it change a figure or a row, an
 | 7 | **Why the separate field ends on our plane.** A lead: 675 has light's strength follow cos² of the heavy field's angle, full in the middle. If the separate field's follows the other half, sin², it is nothing in the middle. Then the field is cut in two there exactly, and the cut brings no length of its own, which is what 670 asked of it (`leads_702` E5, exact for a field at rest) | on the inside with like sides. It would also say what keeps a lopsided part out, and it carries the six copies and ℓ's 8.8 μm |
 | 8 | **What holds the angles between the walls.** By 668's sources a free angle "acts as a Brans-Dicke field". Work out whether ours is light and whether we would feel it. If both, and nothing holds it, the solar system's tests of gravity probably rule out 638's shape as it stands | nothing. It is a risk to the six copies, and no row rests on it |
 | 9 | **The bounce's clock.** Is the bulk's own clock the only one, in an empty interior, that runs without end? If so it is no longer a choice, and QB is lighter by one of its four named steps | nothing. The sixteen rows stay "on QB" either way |
-| 10 | **The read's effect on the object** (need 4). `read_index.py` has the time and the energy for each atom; add what the atom is left with | by 136 (4) it doesn't bear on the trip |
+| 10 | *Done at 706 (`STATE-706.md`).* **The read's effect on the object** (need 4). `read_index.py` has the time and the energy for each atom; add what the atom is left with | by 136 (4) it doesn't bear on the trip |
 | 11 | **What the settling has to do in a finite time** (628 section 5, route 2). O3s would then no longer rest on SETTLEs | the size of the constants; long |
 | 12 | **What the strong and weak forces add to a magnetic charge** (3 to 31 percent) | the example README only |
 
@@ -285,6 +285,8 @@ off), **running**.
 |---|---|---|
 | The words of B4a, B5a and B6 | done (701) | |
 | Where the south charges go | done (694) | |
+| Whether the way a liquid lies is state or motion | done (706): state in 4D, motion in 8D | `STATE-706.md` |
+| That the last state is what the read finds (H-READ-SETTLES) | **M**, a reading of the board's (706) | `STATE-706.md` |
 | Whether the charges are "added matter" | done (491, 694) | |
 | What an address means inside our universe | later (683) | section 3 |
 | The separate field's spin; its copies on the walls | **M** | question 1 |

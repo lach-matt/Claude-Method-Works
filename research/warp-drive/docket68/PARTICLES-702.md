@@ -13,6 +13,9 @@ Nothing in the record is changed. One step is open, and it is marked.
 - **Light adds nothing at all.** With 675's cos² law its three parts cancel exactly.
 - **A body needs 24,000 to 26,500 charges** at 1.088 × 10²⁹ bits, and 14,700 to 16,200 at 2.5 × 10²⁸. The example
   README needs 0.65 to 0.73 and carries 1.
+  *[Item 706: the second count is settled, so 14,700 to 16,200. The run on a tube got as far as two of its three
+  momenta. The third asks for functions too small for the computer's numbers, so it was stopped, and the number is
+  still owed.]*
 - **Open:** one more number, from a tube instead of a sphere, before the +10 percent is final. And how tightly the
   particles are held, which the record doesn't say.
 

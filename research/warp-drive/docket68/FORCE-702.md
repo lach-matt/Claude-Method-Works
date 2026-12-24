@@ -27,6 +27,9 @@ with one charge each. A hole can't have more charge than that, so this gives the
 | the example, 2742570311524972 bits | 2 × 10⁻²⁰ m wide, 1.6 × 10⁻⁸ kg | 1 | **67 times gravity** |
 | a large one near its end, 1.8 × 10³¹ bits | 4 × 10⁻¹⁵ m wide, 540 kg | 110,000 | **6.2 × 10⁻¹⁰** |
 
+*[Item 706 (`lemmas/body_now.py`): for a body's settled count, 2.5 × 10²⁸ bits, the force has to be 8.0 × 10⁻⁸ of
+gravity. The tests allow it for a reach of 8 mm to 800 m. From 10⁸ m on they leave it 9,000 times too weak.]*
+
 - The rule is exact: strength = 128 e/(3π²), e being the field's energy at the hole over our plane's push. For unlike
   sides it was 48 e/π² with e near 0.17, which gives 674's 0.84 again. Only a spin-1 carrier is worked. A force with
   a spin-0 carrier pushes the hole off (674, section 1).

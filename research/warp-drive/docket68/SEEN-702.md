@@ -8,6 +8,9 @@ in (`WRITE-702.md`). `lemmas/trip_702.py` puts the two together. The energy is t
 0.8 to 1.2 of it goes in again through the write. With the magnetic charges a large ℓ asks for, 6 to 11 times goes
 through. What this page finds in kind doesn't change.]*
 
+*[Item 706 (`lemmas/body_now.py`): a body's count is settled. Without shielding half of people die within 1,800 to
+6,700 km, and sickness starts within 4,700 to 12,700 km, to a factor of 3.]*
+
 ## In short
 
 - **The trip at our end is a loan of energy that comes back as hard radiation.** For a 70 kg body, E has to be there

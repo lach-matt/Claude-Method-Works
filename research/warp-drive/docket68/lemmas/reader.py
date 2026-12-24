@@ -33,6 +33,8 @@ estimate (standard values, not READ here), M's.
      T_read < 1/Gamma, Gamma the object's rate of label changes.  In copper (vacancies hopping; standard values,
      not READ) Gamma is 464 per second per cm^3 at 300 K, so the read must finish within 2.2 ms; at 77 K Gamma is
      2.2e-94 per second -- the labels hold for longer than the universe's age.
+     [Item 706, state_706.py: in a warm body T_read < 1/Gamma is 1e-40 to 1e-39 s.  No read meets it, and a cooled body
+     is another body.  The board's reading: the last state is what the read finds, all places at once, H-READ-SETTLES.]
   C. WHAT IS REQUIRED OF ITS FUNCTION
   C1 (computed, exact) Exact (R1, 146: no tolerance).  The device's record of a label must be a pointer state
      orthogonal to the record of every other value.  Helstrom's least error for two records of overlap s is

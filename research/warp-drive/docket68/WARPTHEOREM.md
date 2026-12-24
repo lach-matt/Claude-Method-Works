@@ -157,7 +157,17 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 705 (rows that name their rulings; a start on what is open and on what needs explaining).**
+**Where it stands, at item 706 (a liquid's arrangement; the read of a living body).** You ruled that the way a body's
+water lies at one instant is part of its last state in 4D, and motion in 8D.
+- **The register hasn't moved:** 96 rows, 51 proved, 16 on QB, 9 on MB, 3 on like sides, 11 computed · theorized, 6
+  definitions, none open. Some 27 drafts of words still wait on you (`ROWS-DRAFT-702.md`).
+- **A body stays at 2.5 × 10²⁸ bits,** and the map gives every figure for a person at that count
+  (`lemmas/body_now.py`).
+- **The last state can only be what the read finds,** for a warm body. That is the board's reading, H-READ-SETTLES,
+  and yours to overrule. The read very likely ends the original (`STATE-706.md`).
+- **Open:** as at 705, and what could read 7 × 10²⁷ places at once.
+
+**Where it stood at item 705 (rows that name their rulings; a start on what is open and on what needs explaining).**
 You adopted the four new wordings (701), asked to start on the two lists (702), let the helpers use another model for
 a day (703), asked about phonons (704), and ruled that rows resting on an underived ruling say so (705).
 - **The register: 96 rows,** 51 proved, 16 proved on QB, 9 proved on MB, 3 proved on like sides, 11 computed ·
@@ -2962,7 +2972,7 @@ said "Yes" to drafting it. Drafts only: no row of the register changes until you
 helpers in this session and checked here.
 - **Bits** (`BITS-702.md`, `body_bits.py` 8/8, mutants 4/4). Structure and what lies against what: 2.5 × 10²⁸ bits,
   somewhere between 0.5 and 3 × 10²⁸. Nine in ten say how water is joined at one instant. Yours to rule whether that
-  is state or motion.
+  is state or motion. *[Item 706: both. State in 4D, motion in 8D.]*
 - **The write** (`WRITE-702.md`, `write_massless.py` 46/46; `trip_702.py` 4/4). Only the way in has to be free of rest
   mass. The light is 1.8 to 2.7 times hotter than the hole. The register's 11 hours for a body is too short for any
   carrier.
@@ -3002,6 +3012,21 @@ sides.
 - **O3, WRITE, GMID** proved on like sides.
 - **READ at source:** 0710.5051's caveat. Light kept by magnetic charge becomes confining far away on a surface of two
   directions. For three it argues that this can't happen, and can't rule it out in an endless bulk.
+
+**Item 706: a liquid's arrangement is state in 4D and motion in 8D** (`STATE-706.md`; `lemmas/state_706.py` 8/8,
+mutants 3/3; `water_code.py` 4/4, 1/1; `body_now.py` 8/8, 1/1). A skeptic tried to break it and changed five parts.
+- **The two answers don't clash.** Where a thing lies along our plane and how it moves outside commute (exact). Motion
+  along our plane doesn't commute with the place, and your 147 leaves that out. That matter is motion in 8D is your
+  635, 685 and 686, and isn't derived here.
+- **The record's rule for the read fails for a warm body.** The first of its 2.45 × 10²⁷ hydrogen bonds changes within
+  10⁻³⁹ s, and one atom's record takes 2.5 × 10⁻¹⁷ at the energy the record gives it. To meet both takes more than
+  10¹⁵ trips' worth. A cooled body is another body.
+- **So the last state is what the read finds** (a reading). Places read at once, bonds worked out from them, always
+  one whole arrangement. At least 1 bond in 130,000 gets its value by chance, and N is known only after the read.
+- **The original.** Placing each hydrogen with a photon of 1 Å gives it 0.33 eV: 2 × 10⁸ J for a body at the least, as
+  much as turns it to steam (estimate).
+- **A code for every arrangement.** The code of 702 refused molecules with five bonds. The new one takes any, for 6
+  parts in 100 more.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

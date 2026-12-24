@@ -66,6 +66,7 @@ Your 163 says "at once" means all together and not an instant, so the last state
   arrangement and not vibration (the entropy of melting, standard, not read at source): 5.4 × 10²⁷ bits of the body's.
   By 438 "which site bonded to which" is in the README, and by 147 motion is out. For a crystal the two never meet.
   For the water in a body they do, and the record hasn't said which it is.
+  *[Item 706: it is both, state in 4D and motion in 8D, so it is in the README (`STATE-706.md`).]*
 
 ### (e) The phonon index as a closed index: the part of the motion that needs no bits
 **Closure (read from `predict.py` and `ghosts.py`).** The third table closes once its bound is applied, as Janet's does.

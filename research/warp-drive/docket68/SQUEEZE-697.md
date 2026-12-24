@@ -12,6 +12,8 @@ squeezer that works, and it corrected me in four places. **The register itself h
   The hole's own gravity and the charges' speed do the squeezing.
 - **The first charge falls in by itself.** Each one after it has to be sent in a little faster. A body's hole takes
   about 25,000. The last needs 210 TeV of push, and all of them together 0.3 joules.
+  *[Item 706 (`lemmas/body_now.py`): by the settled count of a body, 15,500. The last needs 214 TeV and all of them
+  0.2 J. An unheld hole stays 7 × 10⁻¹⁴ s.]*
 - **I should have asked this at 684.** The squeeze was needed when a body took 150 million charges in one or two clocks.
   684 cut that to 25,000 and gave 10¹¹ clocks, and I left the question as it was.
 - **Three rows come back:** ARRIVALs, B4ds and B3s. Now 91 stand, 1 needs an argument and 3 don't hold as worded.
