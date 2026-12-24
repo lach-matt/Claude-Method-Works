@@ -44,6 +44,8 @@ right-hand column says only what the record holds today. Every ruling stays in f
 | 671 | gravity passes through our plane; the corridor itself can be two-way | general relativity gives the first where two bulks share one plane; a small hole then does not stay (`SHARED-671.md`). *Item 684: stands. On the board's reading what passes stays in our own bulk, and nothing then pulls a small hole off* |
 | 684 | position 2, or at least position n, need not share our surface or our gravity | derived in part: no still bulk holds two universes that each keep their own gravity (`alike_sides` A9). What is then on the other side of our plane is the board's reading, and M's to rule |
 | 685 | the bulk only appears still; its stillness is the view of the whole, which can only exist as a superposition | derived, if the bulk has nothing outside it (212) and something in it moves (`still_whole` S1-S3). That this superposition also joins us to position n is not derived |
+| 686 | what joins us to position n before the opening is entanglement, by the method equation on a closed index; the 8D is viewed as a closed index | in part: a closed index lets any two cells be entangled with every total kept, by at most log₂ d bits (`entangle_cells` C1-C3, C7). That they are, how much is shared, and how it becomes an opening are not derived |
+| 686 | mass is motion for what is massless in 4D too | derived for light (`condition_ladder` L8) and READ for the proton, about two thirds of it (1808.08677) |
 | 427 | a destination with any σ can be reached | a ruling |
 
 ## The corridor and the README

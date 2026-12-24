@@ -213,6 +213,11 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   exist as a superposition. With nothing outside the bulk that can be proved. And a moving bulk doesn't join two such
   universes either: light meets a horizon first, so the trip can't do without the bounce. A superposition could be what
   joins them. That is not shown.]*
+  *[Item 686 (`CONDITIONS-686.md`): M ruled that it is entanglement, by the method equation on a closed index. Any
+  two cells of a closed index can share as many bits as they differ by, N for a README against a place that holds
+  none of it. How many are shared already, how sharing becomes an opening, and how it lasts through the write are
+  still to be shown. M also asks whether the bulk is made of energy conditions, each cell a universe with its own
+  combination. That holds together if the amounts are counted with the conditions. It is not ruled.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

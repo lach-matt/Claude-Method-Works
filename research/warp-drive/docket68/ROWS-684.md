@@ -8,6 +8,10 @@ own surface, gravity, matter and outside (`OTHERSIDE-684.md`). Two agents in thi
 that got worse myself. The verdicts are also in `lemmas/data/alike_sides.json`. **The register itself has not been
 changed.**
 
+*[Item 686 (`CONDITIONS-686.md`): two verdicts have moved since. B4a doesn't hold as worded for a second universe,
+because it joins the positions by a stretch of bulk and M ruled that the join is entanglement. I1 needs an argument,
+because the shared bits don't last through the write. The tally is now 82, 10 and 3. The table below is 684's.]*
+
 | Verdict | Rows |
 |---|---|
 | Don't hold as worded | 2 |

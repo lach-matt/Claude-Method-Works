@@ -22,6 +22,8 @@ full of motion looks like a mass from outside.
 *[Item 685 (`STILL-685.md`): a limit. This is exact for what is massless in 8D. Our own matter, held to our plane by
 the heavy field, has hidden motion too, and that motion averages to nothing. But its rest mass comes from the Higgs
 and not from that motion.]*
+*[Item 686 (`CONDITIONS-686.md`), a correction by M: for ordinary matter the Higgs gives only 1 to 9 percent. Most of
+its mass is the motion, in our own directions, of gluons and quarks that are massless in 4D or nearly so.]*
 
 ## 2. Option 1: what it does to σ (computed)
 

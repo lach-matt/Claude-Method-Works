@@ -97,7 +97,8 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"The work since 675 brings it closer", 683), (r"no longer a limit", 683),
               (r"[Ww]ith gravity shared", 684), (r"shares our G and", 684), (r"half the\s+energy goes there", 684),
               (r"[Ii]t just misses|example just misses", 684), (r"at least 1\.5 × 10⁸", 684), (r"79 stand, 14", 684),
-              (r"gone in about [47]×10[⁵⁷]", 684), (r"position 2's matter is the dark matter", 684))
+              (r"gone in about [47]×10[⁵⁷]", 684), (r"position 2's matter is the dark matter", 684),
+              (r"mass comes from the Higgs", 686), (r"83 stand, 10", 686), (r"could be the join, and that isn", 686))
 
 
 def words():

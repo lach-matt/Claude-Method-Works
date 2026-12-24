@@ -17,7 +17,8 @@ The bulk is everything (212), so no clock stands outside it, and its state obeys
   S4 (computed, exact) Matter at rest is itself two opposite motions laid on one another.  For anything massless in 8D
      between walls the mean motion is nothing and the mean square of it is the rest mass (635).  For matter that the
      heavy field holds to our plane the first still holds and the second does not: the held state has motion and no rest
-     mass, and our matter's mass comes from the Higgs.  For a wave running round a closed direction neither does.
+     mass.  [Item 686: 1 to 9 percent of it is the Higgs's; most is motion in our own directions.]  For a wave running
+     round a closed direction neither does.
   S5 (computed, exact, for universes that are flat or expanding and alike everywhere; READ 0808.3233 for closed ones of
      any shape) 684's finding does not need the bulk to be still.  A universe holds its own gravity when the bulk beside
      it shrinks as one leaves it.  Light that leaves ours shrinks from the start, and null energy lets it only shrink

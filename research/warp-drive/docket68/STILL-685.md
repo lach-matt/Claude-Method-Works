@@ -64,6 +64,12 @@ at rest is then two opposite motions laid on one another. Their average is nothi
 
 The second row is a limit on 635 that the record hadn't stated.
 
+*[Item 686 (`CONDITIONS-686.md`), a correction by M: mass is motion for what is massless in 4D too, and that covers
+most of our own matter. The Higgs gives only about 1 to 9 percent of a proton's mass. About two thirds of it is the
+energy of gluons, which are massless in 4D, and of quarks, which nearly are. The last quarter is the strong force's
+own quantum binding (READ, 1808.08677). So "Its mass comes from the Higgs" is wrong for ordinary matter. What isn't
+motion in the *outside* directions is mostly motion in ours.]*
+
 ## 4. A moving bulk doesn't help (computed, exact; READ; proved again by an agent)
 
 684 found that no still bulk holds two universes that each keep their own gravity. Since the stillness is only how it
@@ -86,6 +92,9 @@ would have to be growing. **It never gets there. It comes to a horizon first, or
 ## 5. What could join us to position n (deduced; computed)
 
 684 left this open. Your word suggests an answer: the two are parts of one superposed whole.
+
+*[Item 686 (`CONDITIONS-686.md`): you ruled that the join is entanglement. What follows shows that it can be. The
+amount is still not shown.]*
 
 **It can do the job.** Take pairs of like states, one in each universe. That whole is still. Each universe alone is a
 blur. Nothing done in one shows in the other. There is no horizon and no stretch of bulk between them. The published
@@ -126,6 +135,8 @@ in a superposition of values. The record had this in its equations and hadn't sa
 | Van Raamsdonk 2010, 1005.3035 | a state that "clearly represents a quantum superposition of disconnected spacetimes may also be identified with a classically connected spacetime" |
 | Zhao 2026, 2602.05939 | "there is no quantum mechanics of closed universes viewed from outside" |
 
+*[Item 686: you ruled this dispute irrelevant to our work. It stays here as a note on sources only.]*
+
 **The last is a real dispute.** Several papers of 2025 and 2026 find that a closed universe has only one state, so
 from outside there is nothing to superpose (2501.02359, for one). Others say that this only shows what an outsider
 can't reach (2507.10649). Both agree with your 72: the view of the whole belongs to no one. So the safe wording is
@@ -136,5 +147,6 @@ The record had part of this already, in `cmb/UNOBSERVED.md`, for our own univers
 ## 8. What is open
 
 - **What is on the other side of our plane** (684). You didn't say, and the rows and figures rest on it.
-- **Whether the join to position n is that superposition,** and if so how many bits are already shared.
+- **Whether the join to position n is that superposition,** and if so how many bits are already shared. *[Item 686: it
+  is entanglement, by your ruling. How many bits stays open.]*
 - **Whether our bulk is a whole with no edge.** 212 and 641 say so. The proof in section 1 needs it.

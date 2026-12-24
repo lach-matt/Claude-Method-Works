@@ -23,6 +23,9 @@ The leak of 2.66 and section 4's 1/39 and 1/103 were for a single copy.]*
 
 ## 1. What the two conditions say (computed, exact; the record)
 
+*[Item 686 (`CONDITIONS-686.md`): with the null and dominant conditions beside them, the two make one ladder of five
+rungs. The light field stands on the top rung while it turns, and one below as it passes its rest.]*
+
 SEC says that energy pulls. WEC says that energy is never below zero.
 
 | | Weak (WEC) | Strong (SEC) | So it |

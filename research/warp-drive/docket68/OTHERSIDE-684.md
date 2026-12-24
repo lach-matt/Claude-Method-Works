@@ -173,7 +173,7 @@ come from (679), what matter is (680), and that exotic matter is gravity's leak 
 
 - **Whether you rule the other side to be more of our own bulk.** Everything from section 4 on rests on it.
 - **What joins a second universe to ours before the opening,** if anything has to. *[Item 685: a superposition of the
-  whole can. Whether it does isn't settled.]*
+  whole can. Whether it does isn't settled.]* *[Item 686: it is entanglement, by M's ruling (`CONDITIONS-686.md`).]*
 - **The arrival place within our universe,** for the later trip. It is our own corridor now, and that trip needs
   neither a second surface nor a second gravity.
 - **The sign of the known particles' part of our plane's gravity.** It decides whether small holes need any magnetism.

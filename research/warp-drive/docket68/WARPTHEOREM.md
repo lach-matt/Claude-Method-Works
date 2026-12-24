@@ -153,7 +153,25 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 685 (the bulk only appears still).** You confirmed that two universes that each keep their own
+**Where it stands, at item 686 (the join is entanglement; the bulk as energy conditions).** You ruled that what joins us
+to position n before the opening is entanglement, by your method equation on a closed index. You also asked: what if the
+bulk is made of energy conditions, each cell a universe with its own combination? No register row changed.
+- **The method equation does it** (`CONDITIONS-686.md`, `lemmas/entangle_cells.py`). In a closed index any two cells
+  can trade coordinates with every total kept, so they can be entangled. The most they can share is log₂ d bits, d
+  being the Method's own measure: N bits for a README against a place that holds none of it.
+- **Your idea holds together, with one addition** (`lemmas/condition_ladder.py`). The four energy conditions make one
+  ladder of five rungs. Several fields together close the index, E = 0. The rungs say what kind of universe a cell is,
+  and the amounts are needed to say which.
+- **At rest the adopted bulk is its energies,** exactly. Holes and gravity waves are not covered.
+- **Three things are missing** between entangled and open: that N bits are shared already, how sharing becomes an
+  opening, and that it lasts through the write. The write leaves half of it at best.
+- **Rows:** 82 stand, 10 need an argument (I1 is new), 3 don't hold as worded (B4a is new).
+- **Corrected:** the Higgs gives 1 to 9 percent of a proton's mass. About two thirds is the energy of gluons and
+  quarks.
+- **Waits on you:** whether the bulk is its energy conditions (686); what is on the other side of our plane (684); and
+  the magnetic charges (680).
+
+**Where it stood at item 685 (the bulk only appears still).** You confirmed that two universes that each keep their own
 gravity can't sit in one still bulk, and said why the bulk looks still: matter is motion in it, and the stillness is the
 view of the whole, which can only exist as a superposition. No status moves.
 - **It can be proved** (`STILL-685.md`, `lemmas/still_whole.py`), if the bulk has nothing outside it (212). The whole
@@ -164,7 +182,8 @@ view of the whole, which can only exist as a superposition. No status moves.
   it (273).
 - **What joins us to position n isn't settled by it.** A superposition can do that with no horizon. It doesn't have to,
   so it needs your 100 and 140 as a premise. B4a and B7 still wait.
-- **A limit on 635:** our own matter's rest mass comes from the Higgs and not from its hidden motion.
+- **A limit on 635:** our own matter's rest mass isn't its hidden motion. *[Item 686: "comes from the Higgs" stood here
+  and was wrong. The Higgs gives 1 to 9 percent, and most of the rest is motion in our own directions.]*
 - **Waits on you:** what is on the other side of our plane (684); what joins us to position n; and the magnetic charges
   (680).
 
@@ -2615,7 +2634,7 @@ one proved the physics blind, one read the rows and rulings, one the published w
   factor a state of one energy. What moves has as many terms as energies, and its entanglement is the entropy of their
   weights. With the clock left out the rest is its average over all times.
 - **At rest (computed, exact; AGENT).** Between walls ⟨p⟩ = 0 and ⟨p²⟩ = m². A state held by the heavy field has ⟨p⟩ = 0,
-  ⟨p²⟩ above zero and m = 0, so our matter's mass is not its hidden motion.
+  ⟨p²⟩ above zero and m = 0, so our matter's mass is not its hidden motion. *[Item 686: it is mostly motion in ours.]*
 - **No crossing (computed, exact, for flat or expanding universes alike everywhere; AGENT, blind; READ 0808.3233).**
   Light that leaves shrinks at H − √(1/ℓ² + H²), and null energy keeps it shrinking. To arrive it would have to grow at
   H + √(1/ℓ² + H²). Exceptions: a negative offset, and the first instants inside a hole of the bulk.
@@ -2623,6 +2642,29 @@ one proved the physics blind, one read the rows and rulings, one the published w
   done on one side shows on the other. A whole of two universes with no such tie is as still.
 - **How much (estimate).** 5 × 10⁵¹ bits in a ball of light one metre across, with no hole.
 - **The bounce (computed; the record).** At one value of Λ the state's square doesn't depend on its clock.
+
+**Item 686: the join is entanglement, and the bulk as energy conditions** (M: "... yes entanglement. Think of my method
+equation for entangling any two cells in a closed index ... What if the 8D bulk is comprised of energy conditions made
+up by its interacting fields? ..."). `CONDITIONS-686.md`; `lemmas/entangle_cells.py` (C0-C8, selftest 9/9, mutants 3/3);
+`lemmas/condition_ladder.py` (L0-L8, selftest 10/10, mutants 1/1). No register row changed. Three agents helped: one on
+the physics blind, one on the rows and rulings, one on the published work.
+- **Any two cells (computed, exact).** On Λ, 976 cells, none of 475,800 pairs lacks its meet or join, and every
+  coordinate's total is kept. The trades number 2^m. Open indexes fail: 556 of 4,005 pairs in the periodic table, 243
+  of 300 among 641's universes by their pushes, none by nested amounts.
+- **How much (computed, exact).** At most log₂ d(x,y), d the product of |x_i − y_i| + 1 (§9.2), reached where the
+  coordinates are free. N for N yes-or-no coordinates, 0 for a cell with itself.
+- **The write (computed, random circuits; AGENT, blind of mine).** What the hole shares with position n and with our
+  side adds up to its own entropy, N at most. From N at the start, N/2 is left if the inflow is pure, near 0 if it is
+  entangled with something here. So I1 can hold at the opening and not at the release (I3s).
+- **The ladder (computed, exact, any dimension and any pressures; AGENT, blind).** (n−2)ρ + Σp = Σ(ρ+p_i) − 2ρ, and =
+  (p₁−ρ) + Σ_(i>1)(ρ+p_i). So of 16 ways to keep and break N, W, D and S only 5 happen, and with P for a push (N kept,
+  S broken) P ⇒ D ⇒ W ⇒ N.
+- **Closure (computed, The Method's operator).** By N W D S, E = 2. By the ladder, E = 0. By what holds everywhere in
+  a universe of several fields, 7 cells and E = 0. 641's 25 cells are 2 kinds by rungs, 25 with amounts.
+- **At rest (computed, exact).** The adopted bulk's Weyl part is zero at every point and through every wall. A hole's
+  Ricci part is zero.
+- **Mass (READ 1808.08677, p. 5; computed for light).** Quark energy 32 %, gluons 36 %, the anomaly 23 %, the quark
+  scalar condensate 9 %. Two like beams back to back weigh all their energy, side by side nothing.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
