@@ -19,6 +19,10 @@ seeing my answers. The last of those three found two conditions I had missed. No
   as matter that conducts. That comes with three conditions (section 4).
 - **Other sources fail,** each for its own reason (section 6).
 
+*[Item 680 (`MATTER-680.md`): the proposal in section 4, that a little of the README fall in as matter, is withdrawn. It
+goes against your 386 and 491 and SOURCEs' "no rest mass". What squeezes the lines is open. The rest of this page
+stands.]*
+
 ## 1. Your principle, exactly (computed, exact)
 
 A magnetic charge on our plane is one of the bulk's magnetic lines going through it (675, 676). Where a line goes
@@ -106,6 +110,8 @@ Matter that conducts well doesn't let its lines go. It is the diamagnet's twin: 
 conductor keeps the ones it has. When a star collapses it drags its lines down with it, and that is how neutron stars
 get their fields. The README's fall can do the same.
 
+*[Item 680: withdrawn as a way in. The figures below are kept as worked.]*
+
 **It works on three conditions.**
 
 1. **It has to be lopsided.** The norths come from the side where lines go in, and the souths from the side where they
@@ -130,6 +136,8 @@ get their fields. The README's fall can do the same.
 
 **This fits your rulings.** Our plane's matter may help open the mouth (491), and what falls in is part of the README
 (418). But no row of the register has anything falling in along our plane, so it is a proposal and not a result.
+*[Item 680: wrong on both counts. 491 also says that only information passes, and the write has our plane's own glow
+going in.]*
 
 ## 5. Where the south goes, and how it ends
 

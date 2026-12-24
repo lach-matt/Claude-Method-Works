@@ -169,7 +169,10 @@ more.]*
   closes, they could be used again. *[Item 679 (`ORIGIN-679.md`): they come from the bulk's own lines, always as a
   north and a south, and an ordinary magnet's lines squeezed to the hole's width make them on the spot. That gives
   SOURCEs and ARRIVALs an argument. By an estimate the closing hole throws them out (CLOSEs). At position 2 an
-  opposite charge has to stand with any that comes through (FACE2s). No row is changed.]*
+  opposite charge has to stand with any that comes through (FACE2s). No row is changed.]* *[Item 680
+  (`MATTER-680.md`): a magnetic charge has rest mass, which meets SOURCEs' "no rest mass" and your 418. Whether the
+  charges may sit on the hole waits on you. The fast write along the lines runs on electrons, and has to be worked
+  again with carriers that have no rest mass.]*
 - The little magnetism that may reach position 2.
 - Whether the charges leave as the hole closes, and what is left at the end.
 - The example README. It needs the hole and our plane solved together, with our plane's thickness in it.

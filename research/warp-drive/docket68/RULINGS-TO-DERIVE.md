@@ -52,6 +52,7 @@ right-hand column says only what the record holds today. Every ruling stays in f
 | 336 | the energy stays in our universe | an answer |
 | 390 | position 2's face closes when the corridor holds nothing | a ruling |
 | 418, 422 | whatever falls in is the README, and the core delivers it to the bounce | rulings; 422 begins "let's assume it does" |
+| 386, 491, 681 | matter cannot travel, only information can | for an object it follows from the earlier work on wormholes (`MATTER-680.md` section 3); for a loose particle, after 273, it is a ruling |
 | 508 | there is always a seed | a ruling; at 527 M asked for its size to be derived and proved |
 
 **When we come to it,** the first step is to finish this list, row by row against the register, and to mark which rows

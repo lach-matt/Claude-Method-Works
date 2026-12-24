@@ -13,7 +13,8 @@ author's own Lowdin instrument, C10 Madelung's exceptions.
 
 WHAT THIS IS NOT.  C4 and C7 are one-dimensional, along the lines, with no bending of space.  C3's rate is good to its
 exponent, not its front.  What falls in along our plane, and conducts, is not given by any row of the register.  The
-lines close up behind it unless some of it trails (AGENT, blind).
+lines close up behind it unless some of it trails (AGENT, blind).  [Item 680: C7's way in is withdrawn: the README has
+no rest mass.  The figures stand as worked.  matter_in.py]
 
 python3 charge_origin.py [--selftest | --mutants]
 """

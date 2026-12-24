@@ -196,6 +196,11 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   *[Item 679 (`ORIGIN-679.md`): the charges come from the bulk's own lines, always a north and a south together, by M's
   principle. An ordinary magnet's lines squeezed to the hole's width make them on the spot. What squeezes the lines is
   not known. The README's own fall can, if a billionth of it falls along our plane as matter that conducts.]*
+  *[Items 680 to 682 (`MATTER-680.md`): that last proposal is withdrawn, because matter is anything with rest mass and
+  the README has none. M's rule rests on the earlier work: an object can't go through as matter unless exotic matter
+  holds a passage open as wide as itself. In a held corridor magnetism can carry nearly all of that load. In the
+  passage here the bounce does the crossing, and magnetism keeps the hole on our plane. Whether the magnetic charges,
+  which have rest mass, may sit on the hole waits on M.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

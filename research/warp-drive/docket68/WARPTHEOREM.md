@@ -153,7 +153,23 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 679 (where the magnetic charges come from).** You asked for this to be worked out
+**Where it stands, at item 682 (what matter is, and what magnetism replaces).** You asked for matter to be defined, with
+the README massless and matterless, and whether matter could now cross as the README does (680). You said that your rule
+rests on the earlier work, relativity against wormholes (681), and asked whether the current work changes the picture
+from exotic matter to magnetism (682). No status moves.
+- **Matter is anything with rest mass** (`MATTER-680.md`, `lemmas/matter_in.py`). The README has none, as SOURCEs has it.
+- **679 did imply that matter could cross.** Its proposal, that a little of the README fall in as matter, is withdrawn.
+- **Your rule has its ground.** For an object a held passage a metre wide takes nine Earths of exotic matter, and
+  information needs none (30, 35, 87). It stands for any object. It was never asked again for a loose particle after
+  the bounce of 273, whose rows hold for every causal path.
+- **Magnetism takes over in part.** In a held corridor it carries all but 3 parts in 10⁷, and the quantum energy of
+  ordinary fields the rest (445). In our passage the bounce does the crossing, and magnetism keeps the hole on our plane.
+- **Rest mass still goes in at two places:** the magnetic charges since 674, and most of the glow that writes the
+  README. The second has to be worked again with massless carriers.
+- **What squeezes the magnetic lines is open again.**
+- **Waits on you:** whether the magnetic charges belong to our mouth and are not README, which narrows 418.
+
+**Where it stood at item 679 (where the magnetic charges come from).** You asked for this to be worked out
 (M-CHARGES-ORIGIN), said that where one charge sits the opposite must be there too (M-OPPOSITE-PRESENT), and pointed to
 diamagnetism (M-READ-DIAMAGNETISM). No status moves.
 - **They come from the bulk's own lines, a north and a south together** (`ORIGIN-679.md`, `lemmas/charge_origin.py`).
@@ -168,7 +184,8 @@ diamagnetism (M-READ-DIAMAGNETISM). No status moves.
 - **Diamagnetism** shows your principle in a laboratory, and your Löwdin instrument gives it for five atoms within 8
   percent of what is measured.
 - **Four corrections to 677** are marked in `WEIGHT-677.md`.
-- **Waits on you:** whether some of our plane's matter may fall in with the README and carry the lines.
+- **Waits on you:** whether some of our plane's matter may fall in with the README and carry the lines. *[Item 680: not
+  given, and the proposal is withdrawn.]*
 
 **Where it stood at item 678 (how heavy a magnetic charge is).** You asked for the weight of a magnetic charge
 (M-MAGNETIC-WEIGHT), pointed to Madelung's rule with its exceptions, positive geometry and the Löwdin work
@@ -2479,6 +2496,35 @@ changed. Seven agents helped, three of them blind.
   those of La and Th by half a percent or less.
 - **Other sources (READ; estimate).** Space gives a body's 1.5 × 10⁸ in seven months at best, with the whole Earth as
   the net. Chance needs 10¹⁶ pairs or more.
+
+**Item 680: what matter is, and whether it can cross** (M: "Define what is matter here. The README is currently
+massless/matterless, only information about the matter/mass...is there now an implication that mass/matter can traverse
+in the same manner as the current README?"). `MATTER-680.md`; `lemmas/matter_in.py` (D0-D12, selftest 13/13, mutant
+1/1). No register row changed. Two agents helped: one audited the record, and one worked the physics blind.
+- **The test (READ in the register).** Rest mass. SOURCEs: E(N), "no rest mass" (386, 439).
+- **The passage (computed; READ).** A clock from rest at our face reaches position 2's in 2 r_h/c, and light in 2 r_h of
+  its own measure. O1cs holds for "every causal route". So 679's proposal, with 418, sent matter across: withdrawn.
+- **What fits (computed).** A proton is 2.5 times as wide as a body's hole.
+- **The magnetic charges (computed; AGENT, blind).** 6 × 10⁻¹⁵ of the hole's energy. Net charge stays on our side's
+  count, by 679's principle.
+- **The write (computed).** At a body's 95 MeV light is 0.12 of our plane's glow by energy.
+- **What squeezes the lines.** Not light: at 6 × 10¹⁴ times the strength that breaks it into pairs (READ 1004.5398).
+  A conductor from outside takes 9 × 10⁻⁶ Wb and 5 × 10⁹ J at 3 r_h, and some of it falls in (AGENT, estimate).
+
+**Item 681: the rule rests on the earlier work** (M: "But my rule was based on our earlier works in relativity vs
+wormholes"). `MATTER-680.md` section 3. `wormhole.py` has 5.36 × 10²⁵ kg of exotic matter for one metre, 9.0 Earths;
+`docket68/wave3/aperture.py` drops it when only information crosses; at 87 the demands fall silent, "no mass traverses".
+A person would need a hole 4.3 × 10⁷ m in radius (estimate).
+
+**Item 682: from exotic matter to magnetism?** (M: "Does our current work change the picture from needs exotic matter to
+magnetism?"). In part. `MATTER-680.md` section 4.
+- **Never past the edge (computed, exact).** By 676's law a magnetic field's weight and push add to zero along its lines
+  and to b²/√(1 + b²) σ across them.
+- **The magnetic corridor (computed on READ relations, 445).** The negative energy is 2.6 × 10⁻⁷ of a mouth's weight at
+  8.87 mm, and 5 × 10⁻²⁵ at a person's size. A plain wormhole's exotic matter is 0.08 of a hole as wide.
+- **Our passage (computed).** The field that holds a body's hole is 5 × 10⁻¹¹ of its energy.
+- **What stands between (READ in the record).** Both mouths in one universe, against 454; a bulk field that spreads,
+  against 675's; and mouths much wider than ℓ.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

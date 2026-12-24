@@ -147,6 +147,8 @@ came from the last of the three.
 - **662** stays open. A strength near one is favoured here and not singled out.
 - **328** stands: the equations used keep the light cone.
 - **163** gives the filler its place. *[Item 679: that is 418.]*
+- *[Item 680 (`MATTER-680.md`): 454 TeV is rest mass, so by the register's own test a magnetic charge is matter. That
+  meets your 386 and SOURCEs, and this page did not say so.]*
 
 ## 8. What is not settled
 
