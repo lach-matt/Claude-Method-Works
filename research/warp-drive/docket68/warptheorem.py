@@ -2373,8 +2373,8 @@ NOTE_701 = {
            "(lemmas/three_rows.py W3, exact); sides k and k/2 give 2/3 of our G.  200's half is d(n)'s (691), whose G "
            "is half ours; 200's own position had twice our G (COUNT-CYPHER.md)"),
     "B7": ("within one universe as before (b7_geometry.py G1-G5; both places on our one plane, so 275 is not needed).  "
-           "Between universes (lemmas/b7_join.py): sharing needs no horizon and makes none, and nothing done on one side "
-           "shows on the other (J1, exact); across a horizon the bulk's quiet states share (J2, exact; READ: Verch and "
+           "Between universes (lemmas/b7_join.py): sharing needs no horizon and makes none, and nothing done on one "
+           "side shows on the other (J1, exact); across a horizon the bulk's quiet states share (J2, exact; READ: Verch and "
            "Werner, Hollands and Sanders), but not every state does (J4; READ: Sanders 2304.03120).  So that ours does "
            "is a premise, M's 686 with 100 and 140.  STATUS PUT TO M (JOIN-701.md): the board finds "
            "COMPUTED-THEORIZED, that premise its theorized step; unchanged here until M rules"),
@@ -2385,14 +2385,14 @@ LEMMAS_NOW = [(c, NAME_701.get(n.split()[0], n), s_, t + ("  [Item 701] M adopte
 CURRENT_BASIS["B4a"] = ("three_rows W4: outside a ball a two-sided bulk is one piece (exact); b7_geometry G1-G5: two "
                         "places on one plane joined through the bulk, no trapped surface before the opening (282 (2)); "
                         "b4_global; the words M's since 701")
-CURRENT_BASIS["B5a"] = ("three_rows W1, W2: the push 3 (k1 + k2)/kappa^2 of a plane both of whose sides shrink away, and "
-                        "what a crossing ray gathers there (exact); the matter's part b5a_residue and pointwise (320); "
+CURRENT_BASIS["B5a"] = ("three_rows W1, W2: the push 3 (k1 + k2)/kappa^2 of a plane both of whose sides shrink away, "
+                        "and what a crossing ray gathers there (exact); the matter's part b5a_residue and pointwise (320); "
                         "the words M's since 701")
 CURRENT_BASIS["B6"] = ("three_rows W3: k = G/G5 between alike sides (exact), Einstein's law the bulk's exactly (C9); "
                        "b6_once for 200's half; d(n)'s half eight_positions (691); the words M's since 701")
-CURRENT_BASIS["B7"] = ("b7_geometry G1-G5 within one universe (282 (2)); b7_join J1-J4 between universes: the join needs "
-                       "no horizon (exact), the bulk's quiet states share across one (exact; READ), and that ours does is "
-                       "M's 686, a premise -- its status put to M at 701 (JOIN-701.md)")
+CURRENT_BASIS["B7"] = ("b7_geometry G1-G5 within one universe (282 (2)); b7_join J1-J4 between universes: the join "
+                       "needs no horizon (exact), the bulk's quiet states share across one (exact; READ), and that ours "
+                       "does is M's 686, a premise -- its status put to M at 701 (JOIN-701.md)")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [

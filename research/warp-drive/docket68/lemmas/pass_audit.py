@@ -119,9 +119,9 @@ RULED = {
     "O1c": (273, 414, 422, 426), "O3s": (158, 334, 336), "O3": (158, 160, 334, 336),
     "Z3bs": (177, 183, 273, 318), "Z3b": (177, 183, 273, 318, 422), "Z3c": (200, 201), "B1": (201, 320),
     "B3s": (162, 273, 336, 353, 386), "B4ds": (162, 273, 336, 353, 386), "B3": (162, 179, 273, 353, 386),
-    "B4d": (162, 179, 273, 353, 386), "B4a": (282,), "B5a": (), "B5cs": (139, 284, 285),
-    "B5c": (139, 275, 276), "B5pu": (202,), "B5px": (202, 229, 284), "B6": (226,), "B8": (201, 328),
-    "B7": (86, 100, 101, 122, 140, 282, 686), "I1": (137,), "E1us": (336,), "E1u": (336,), "E2us": (110, 111, 240),
+    "B4d": (162, 179, 273, 353, 386), "B4a": (282,), "B5a": (127, 275, 276, 282, 322), "B5cs": (139, 284, 285),
+    "B5c": (139, 275, 276), "B5pu": (202,), "B5px": (202, 229, 284), "B6": (200,), "B8": (201, 328),
+    "B7": (86, 100, 101, 122, 140, 282), "I1": (137,), "E1us": (336,), "E1u": (336,), "E2us": (110, 111, 240),
     "E2u": (110, 111, 240), "E1xs": (111, 230, 240, 336), "E1x": (111, 230, 240, 336, 390, 427),
     "E2xs": (110, 111, 240), "E2x": (110, 111, 240), "E3": (110, 111, 155, 239, 240), "R4": (155,),
     "R5": (155, 239, 240), "ENCODE": (131, 136, 146, 147, 148, 437, 438), "M1s": (282,), "M1": (273,),
@@ -129,6 +129,10 @@ RULED = {
     "WRITEs": (163, 334, 336), "WRITE": (334, 336), "ARRIVALs": (109, 136, 162, 163, 240, 285, 340, 386),
     "ARRIVAL": (162, 198, 386, 432, 437), "CLOSEs": (336,), "CLOSE": (139, 336),
 }
+# [item 701] the rows in the words M adopted: B5a takes each plane by itself (three_rows W1) and no longer rests on the
+# coincidence; B6's law needs only that a position has its own G (226); B7's join between universes is 686's.  RULED
+# above stays the list of 441, which refound.py counts.
+RULED_NOW = dict(RULED, B5a=(), B6=(226,), B7=RULED["B7"] + (686,))
 OFF_FRAMEWORK = ("I2", "R3", "Z3a")                   # physics of our own universe, not set in the bulk or the plane
 DEFINITIONS = ("R0", "R1", "R2", "R6", "RECON", "B6'")
 
@@ -140,8 +144,8 @@ def strict(cls):
         wait = []
         if c not in PASSING:
             wait.append(c)
-        if RULED.get(k):
-            wait.append("rulings " + ", ".join(str(n) for n in RULED[k]))
+        if RULED_NOW.get(k):
+            wait.append("rulings " + ", ".join(str(n) for n in RULED_NOW[k]))
         if k not in OFF_FRAMEWORK and k not in DEFINITIONS and "framework" not in MUT:
             wait.append("B6' (the framework) unproved")
         out[k] = wait

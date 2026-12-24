@@ -1,0 +1,2854 @@
+{
+ "about": "Item 702, brief 2: for each of the register's 95 rows, what its present argument needs, which of that is a ruling of M's or a reading of the board's, how each stands, and whether the row's claim as worded fails when the ruling that is not derived is taken away.  Read 2026-12-24 with item 701 going in.  A draft for M: nothing in the register is changed by it.",
+ "letters": {
+  "d": "derived: computed by the instrument the record names",
+  "o": "established by outside work, read at source by the record",
+  "b": "derived inside a stated bound, and the row stays inside it",
+  "p": "derived in part",
+  "n": "not derived",
+  "r": "the row was re-derived without it",
+  "t": "taken back by M since; the row's present argument does not use it",
+  "q": "273, carried by row QB (computed, theorized)",
+  "-": "a direction or a scope with no content of its own (dropped at 442)",
+  "f": "a definition: stands as realizable, not as proved true (441 (2), 442 (1))"
+ },
+ "without_codes": {
+  "S": "stands",
+  "F": "fails",
+  "E": "fails at the hole's end only",
+  "U": "unproved: its present argument goes, the outcome is not known"
+ },
+ "overrule": {
+  "137": {
+   "how": "p",
+   "why": "phase2 has it COMPUTED by i2_capacity I2a.  I2a computes the throat's area count and nothing about who shares what; axioms.py's I1 check is the same identity.  The area is derived, the sharing is not"
+  },
+  "328": {
+   "how": "p",
+   "why": "phase2 has it COMPUTED by relativity.py.  gb_cone.py's own note of item 332 says U6 proves flat space's one cone and GW170817's near-flat one speed, 'not that a curved background's characteristic cones are g's null cone; that is M's M-ONE-LIGHT-CONE (328), on which C7 rests'"
+  },
+  "686": {
+   "how": "p",
+   "why": "phase2 (701) has it COMPUTED by b7_join with the premise named.  JOIN-701 section 5: that our bulk is in a state that shares is M's ruling and not derived"
+  },
+  "275": {
+   "how": "t",
+   "why": "taken back at 684 as a statement about whole planes"
+  }
+ },
+ "premises": {
+  "MAG": {
+   "items": [
+    676
+   ],
+   "with": [
+    675,
+    694,
+    697
+   ],
+   "what": "the bulk is filled with the magnetic field, so a hole can carry magnetic charge that holds it at the middle of our plane",
+   "status": "n",
+   "source": "BORN-675.md: something has to keep light on our plane, and a published flat-space argument says it has to be magnetic (0710.5051, READ at 675); that it fills our bent bulk is not shown.  Given 676: the well (alike_sides A3), the charges' way in (charges_in), that they are our mouth's (mouth_charge Q1, Q2)",
+   "would_derive": "(1) carry the flat-space argument to a bent bulk of five dimensions with a plane made by the heavy field (660) and light held by 675's cos^2 law; (2) or show that the hold needs nothing added: brief 3 of OPEN-702.md decides between none, 25,000 and 2.5 million charges; (3) failing both it stays a ruling and gets a row of its own"
+  },
+  "ENT": {
+   "items": [
+    686,
+    689
+   ],
+   "with": [
+    100,
+    137,
+    140,
+    693
+   ],
+   "what": "our cell and position n share entanglement before the opening, one bit for each bit of the README, and that sharing is the map by which what falls in here comes out there",
+   "status": "p",
+   "source": "derived: a closed index lets two cells share at most log2 d bits (entangle_cells C1-C3, C7); the join needs no horizon (b7_join J1); a quiet bulk shares across a horizon (b7_join J2; Verch and Werner, Hollands and Sanders, READ); a README needs one shared bit for each of its own and all are there at the bounce if what falls in is shared (bits_shared S1-S4); a still whole with motion in it is a superposition (still_whole S1-S3).  Not derived: that our bulk is in a state that shares (b7_join J4, Sanders READ: not every state does), how much it shares, that what falls in is shared with position n, and that nature uses the sharing as the join (mimic_join J6, J7)",
+   "would_derive": "(1) the sharing theorem for a bulk with a plane in it and for gravity's own waves (JOIN-701 section 4 found nobody who has it); (2) a reason why our bulk is in a quiet state, for instance from 685's still whole; (3) the amount: OPEN-702.md's lead, how many bits two universes that began inside one hole could have exchanged, against N.  Which partner holds which share is closed here and I leave it alone"
+  },
+  "CONE": {
+   "items": [
+    328
+   ],
+   "with": [
+    654
+   ],
+   "what": "one light cone for every front, gravity's own included, on every background that can exist",
+   "status": "p",
+   "source": "observed on our plane for gravity against light to 3e-15 (GW170817, READ); exact in flat space (relativity U2); for a bent background in the bulk it is the board's reading, confirmed by M at 328",
+   "would_derive": "a published causality argument for the bulk's law.  From memory, not read here: a Gauss-Bonnet term lets gravity's waves arrive early unless an endless tower of new particles is added (Camanho, Edelstein, Maldacena and Zhiboedov 2014).  It has to be read at source, and held against a bulk with a plane, before it counts"
+  },
+  "LIKE": {
+   "items": [
+    684,
+    694
+   ],
+   "with": [
+    685,
+    638
+   ],
+   "what": "the two sides of our plane are alike in size, with the leaks' sign turned",
+   "status": "p",
+   "source": "exact given like sides: the pull off our plane is nothing (alike_sides A1); no still bulk holds two universes that each keep their own gravity (A9, confirmed by M at 685).  That the other side is like ours began as the board's reading at 684; M ruled at 694 that a turned sign makes another cell.  It is the mirror symmetry row Z1q states as its own condition",
+   "would_derive": "our plane's inside with like sides (running beside this brief): if the heavy field of 660 is odd across our plane and its law is even, the two sides are mirror images by the solution's own symmetry.  It then hangs on 660 alone, which is a definition of what our plane is"
+  }
+ },
+ "rows": [
+  {
+   "row": "G1",
+   "clause": "G",
+   "status_now": "PROVED",
+   "needs": "the energy from the hole's size at each end and the first law between; one static hole for each N",
+   "rulings": [
+    {
+     "item": 101,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 131,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 132,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 133,
+     "kind": "S",
+     "how": "o"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "middle"
+   ],
+   "label_new": "PROVED",
+   "note": "about a hole sitting at the middle; true of it whether or not anything keeps it there. With charges the opening's energy is set for the README and its charges (694): a figure, not a status"
+  },
+  {
+   "row": "G2",
+   "clause": "G",
+   "status_now": "PROVED",
+   "needs": "E(N) as a formula, machine-checked, under the reading G5 = G ell",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "G3",
+   "clause": "G",
+   "status_now": "PROVED",
+   "needs": "the horizon's count of bits turned into a radius at each end",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "middle"
+   ],
+   "label_new": "PROVED",
+   "note": "about a hole sitting at the middle; true of it whether or not anything keeps it there"
+  },
+  {
+   "row": "H1",
+   "clause": "H",
+   "status_now": "PROVED",
+   "needs": "the area law: a horizon holds its area over 4 ln2 cells in bits (published; computed at both ends)",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "H3",
+   "clause": "H",
+   "status_now": "PROVED",
+   "needs": "an identity between two ways of writing the same constants",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "H2",
+   "clause": "H",
+   "status_now": "PROVED on QB",
+   "needs": "270's one null surface on the one-way object; equal mass of the two faces from the bounce",
+   "rulings": [
+    {
+     "item": 270,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": "written for one G5 on both faces (brief 4)"
+  },
+  {
+   "row": "H2tu",
+   "clause": "H",
+   "status_now": "PROVED",
+   "needs": "the hole cut by our plane through its middle",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "middle"
+   ],
+   "label_new": "PROVED",
+   "note": "about a hole sitting at the middle; true of it whether or not anything keeps it there: a knock y changes the trace by y^2/2 only (684)"
+  },
+  {
+   "row": "H2txs",
+   "clause": "H",
+   "status_now": "PROVED",
+   "needs": "position 2's bit area from its own constants (240), on the one-way object",
+   "rulings": [
+    {
+     "item": 240,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [
+    "ENT"
+   ],
+   "flags": [
+    "far"
+   ],
+   "label_new": "PROVED",
+   "note": "computed on the one-way object, whose far side is position 2 by construction; that this far side is a universe which was there before, and the one chosen (693), is B7's and I1's to carry"
+  },
+  {
+   "row": "H2tx",
+   "clause": "H",
+   "status_now": "PROVED",
+   "needs": "as H2txs, with the large hole's far side (M1P2x)",
+   "rulings": [
+    {
+     "item": 240,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 390,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 427,
+     "kind": "S",
+     "how": "b"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [
+    "ENT"
+   ],
+   "flags": [
+    "far"
+   ],
+   "label_new": "PROVED",
+   "note": "computed on the one-way object, whose far side is position 2 by construction; that this far side is a universe which was there before, and the one chosen (693), is B7's and I1's to carry"
+  },
+  {
+   "row": "O1a",
+   "clause": "O",
+   "status_now": "PROVED on QB",
+   "needs": "the one-way object as built; the bounce's reflection; position 2's face",
+   "rulings": [
+    {
+     "item": 270,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 273,
+     "kind": "S",
+     "how": "q"
+    },
+    {
+     "item": 276,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 277,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 282,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 671,
+     "kind": "new",
+     "how": "p"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "PROVED on QB",
+   "note": "671 keeps 276 for the README's passage only: a word to change (ROWS-DRAFT-702)"
+  },
+  {
+   "row": "O1bs",
+   "clause": "O",
+   "status_now": "PROVED on QB",
+   "needs": "the static hole regular outside; bounded curvature through the bounce",
+   "rulings": [
+    {
+     "item": 259,
+     "kind": "P",
+     "how": "-"
+    },
+    {
+     "item": 282,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": ""
+  },
+  {
+   "row": "O1cs",
+   "clause": "O",
+   "status_now": "PROVED on QB",
+   "needs": "every causal path through the open interiors is complete; the bounce",
+   "rulings": [
+    {
+     "item": 282,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": ""
+  },
+  {
+   "row": "O1b",
+   "clause": "O",
+   "status_now": "PROVED on QB",
+   "needs": "curvature finite along every part before the bounce; the bounce",
+   "rulings": [
+    {
+     "item": 273,
+     "kind": "S",
+     "how": "q"
+    },
+    {
+     "item": 422,
+     "kind": "P",
+     "how": "d"
+    },
+    {
+     "item": 426,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": ""
+  },
+  {
+   "row": "O1c",
+   "clause": "O",
+   "status_now": "PROVED on QB",
+   "needs": "paths complete on the four-dimensional stretch; the bounce; position 2's side by symmetry in time",
+   "rulings": [
+    {
+     "item": 273,
+     "kind": "S",
+     "how": "q"
+    },
+    {
+     "item": 414,
+     "kind": "P",
+     "how": "-"
+    },
+    {
+     "item": 422,
+     "kind": "P",
+     "how": "d"
+    },
+    {
+     "item": 426,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": ""
+  },
+  {
+   "row": "O2",
+   "clause": "O",
+   "status_now": "PROVED",
+   "needs": "the surface gravity of the hole at each end",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "middle"
+   ],
+   "label_new": "PROVED",
+   "note": "about a hole sitting at the middle; true of it whether or not anything keeps it there"
+  },
+  {
+   "row": "O3s",
+   "clause": "O",
+   "status_now": "PROVED",
+   "needs": "the face stands from the opening through the hole's life: decay of every disturbance (published), the settling (SETTLEs), and something that keeps a small hole on our plane",
+   "rulings": [
+    {
+     "item": 158,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 334,
+     "kind": "C",
+     "how": "d"
+    },
+    {
+     "item": 336,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 676,
+     "kind": "new",
+     "how": "n"
+    },
+    {
+     "item": 684,
+     "kind": "new",
+     "how": "p"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "MAG"
+   ],
+   "without": "F",
+   "instead": "for a README under the holding size (4.5e31 bits at the largest ell; a body's below about 46 nm) the hole is off our plane after about 1e11 of its clocks, 2e-13 s for a body, against a write of 3e28 clocks; it then sits in the bulk and its heat goes there and not into our universe",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on MAG and SETTLEs",
+   "note": "it also rests on SETTLEs, which is computed and theorized: by 542 (3) as written it would read 'on SETTLEs' already"
+  },
+  {
+   "row": "O3",
+   "clause": "O",
+   "status_now": "PROVED",
+   "needs": "the face stands through the large hole's write: published stability for motion alike on both sides, and 698's computation for motion opposite on the two sides",
+   "rulings": [
+    {
+     "item": 158,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 160,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 334,
+     "kind": "C",
+     "how": "d"
+    },
+    {
+     "item": 336,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 684,
+     "kind": "new",
+     "how": "p"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "LIKE"
+   ],
+   "without": "U",
+   "instead": "with unlike sides 698's argument goes (its section 6); at 671 the row needed an argument and had none",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": "its hold is the write (158); the end of the hole's life is CLOSE's"
+  },
+  {
+   "row": "O3gs",
+   "clause": "O",
+   "status_now": "PROVED",
+   "needs": "published decay of every type of disturbance on the small hole; for the one motion that takes the hole off our plane, something that holds it",
+   "rulings": [
+    {
+     "item": 676,
+     "kind": "new",
+     "how": "n"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "MAG"
+   ],
+   "without": "F",
+   "instead": "every disturbance still decays but one: the hole's motion off our plane grows, and it is off in about 1e11 clocks",
+   "inherits": [],
+   "flags": [
+    "wording_cures"
+   ],
+   "label_new": "PROVED on MAG",
+   "note": "the draft's words 'motion off our plane ... is not part of this row' take the dependence away; O3s then carries it alone"
+  },
+  {
+   "row": "O3g",
+   "clause": "O",
+   "status_now": "PROVED",
+   "needs": "published linear stability of Schwarzschild; the plane reads it to second order",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "PROVED",
+   "note": "698 computed the opposite motion; a word to add, no ruling needed for the claim as worded"
+  },
+  {
+   "row": "Z1q",
+   "clause": "Z",
+   "status_now": "PROVED",
+   "needs": "Gauss's and Israel's equations for a mirror-symmetric plane, which the row names as its own condition",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": "exact while the hole is at the middle; Einstein's law in the bulk is the frame's (B6')"
+  },
+  {
+   "row": "Z1ts",
+   "clause": "Z",
+   "status_now": "PROVED",
+   "needs": "the small hole's bulk is empty, so no null energy along a radial ray",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "middle"
+   ],
+   "label_new": "PROVED",
+   "note": "about a hole sitting at the middle; true of it whether or not anything keeps it there"
+  },
+  {
+   "row": "Z1t",
+   "clause": "Z",
+   "status_now": "PROVED",
+   "needs": "the large hole's bulk is empty outside the horizon; the plane's reading published",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "Z2rs",
+   "clause": "Z",
+   "status_now": "PROVED",
+   "needs": "both readings are zero at flat order",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "middle"
+   ],
+   "label_new": "PROVED",
+   "note": "about a hole sitting at the middle; true of it whether or not anything keeps it there"
+  },
+  {
+   "row": "Z2r",
+   "clause": "Z",
+   "status_now": "PROVED",
+   "needs": "both readings where the plane reads Schwarzschild",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "Z3a",
+   "clause": "Z",
+   "status_now": "PROVED",
+   "needs": "ordinary matter keeps the null energy condition at every point",
+   "rulings": [],
+   "on_qb": false,
+   "frame": false,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "Z3bs",
+   "clause": "Z",
+   "status_now": "PROVED on QB",
+   "needs": "every classical ray keeps the pair rule; the negative part located on the bounce",
+   "rulings": [
+    {
+     "item": 177,
+     "kind": "N",
+     "how": "r"
+    },
+    {
+     "item": 183,
+     "kind": "N",
+     "how": "r"
+    },
+    {
+     "item": 273,
+     "kind": "S",
+     "how": "q"
+    },
+    {
+     "item": 318,
+     "kind": "P",
+     "how": "-"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": ""
+  },
+  {
+   "row": "Z3b",
+   "clause": "Z",
+   "status_now": "PROVED on QB",
+   "needs": "as Z3bs at the large end",
+   "rulings": [
+    {
+     "item": 177,
+     "kind": "N",
+     "how": "r"
+    },
+    {
+     "item": 183,
+     "kind": "N",
+     "how": "r"
+    },
+    {
+     "item": 273,
+     "kind": "S",
+     "how": "q"
+    },
+    {
+     "item": 318,
+     "kind": "P",
+     "how": "-"
+    },
+    {
+     "item": 422,
+     "kind": "P",
+     "how": "d"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": ""
+  },
+  {
+   "row": "Z3q",
+   "clause": "Z",
+   "status_now": "PROVED on QB",
+   "needs": "where the negative part sits, computed on the bounce's symmetric state",
+   "rulings": [],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": ""
+  },
+  {
+   "row": "Z3c",
+   "clause": "Z",
+   "status_now": "PROVED",
+   "needs": "w >= -1 follows from the null condition for each component and for the whole",
+   "rulings": [
+    {
+     "item": 200,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 201,
+     "kind": "S",
+     "how": "f"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "Z3d",
+   "clause": "Z",
+   "status_now": "PROVED",
+   "needs": "DESI's fits held against Z3c",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "B1",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "Gauss and Codazzi on each plane (published); a bulk always carries at least its quiet state",
+   "rulings": [
+    {
+     "item": 201,
+     "kind": "S",
+     "how": "f"
+    },
+    {
+     "item": 320,
+     "kind": "N",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "B2",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "a local empty bulk exists under any such plane (published)",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "B2ts",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "the small hole's bulk is Tangherlini's, our plane flat through its middle",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "middle"
+   ],
+   "label_new": "PROVED",
+   "note": "about a hole sitting at the middle; true of it whether or not anything keeps it there"
+  },
+  {
+   "row": "B2t",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "the large hole's bulk (published)",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "B3s",
+   "clause": "B",
+   "status_now": "PROVED on QB",
+   "needs": "every cell of the small trip's spacetime is a row: the hold, the write, the arrival, the closing, the bounce",
+   "rulings": [
+    {
+     "item": 162,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 273,
+     "kind": "S",
+     "how": "q"
+    },
+    {
+     "item": 336,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 353,
+     "kind": "C",
+     "how": "o"
+    },
+    {
+     "item": 386,
+     "kind": "S",
+     "how": "o"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [
+    "MAG"
+   ],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": "it is whole only if WRITEs, ARRIVALs and CLOSEs are; those hang on 676"
+  },
+  {
+   "row": "B3",
+   "clause": "B",
+   "status_now": "PROVED on QB",
+   "needs": "as B3s at the large end; each bulk complete by itself before the opening",
+   "rulings": [
+    {
+     "item": 162,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 179,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 273,
+     "kind": "S",
+     "how": "q"
+    },
+    {
+     "item": 353,
+     "kind": "C",
+     "how": "o"
+    },
+    {
+     "item": 386,
+     "kind": "S",
+     "how": "o"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [
+    "MAG"
+   ],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": "through CLOSE, at the hole's end only"
+  },
+  {
+   "row": "B4a",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "outside a ball a two-sided bulk is one piece (exact); two places on one plane joined through the bulk",
+   "rulings": [
+    {
+     "item": 282,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": "between universes it claims nothing since 701; B7 carries that"
+  },
+  {
+   "row": "B4ds",
+   "clause": "B",
+   "status_now": "PROVED on QB",
+   "needs": "regular evolution wherever classical gravity is kept, cell by cell",
+   "rulings": [
+    {
+     "item": 162,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 273,
+     "kind": "S",
+     "how": "q"
+    },
+    {
+     "item": 336,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 353,
+     "kind": "C",
+     "how": "o"
+    },
+    {
+     "item": 386,
+     "kind": "S",
+     "how": "o"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [
+    "MAG"
+   ],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": "through WRITEs, ARRIVALs and CLOSEs"
+  },
+  {
+   "row": "B4d",
+   "clause": "B",
+   "status_now": "PROVED on QB",
+   "needs": "as B4ds at the large end",
+   "rulings": [
+    {
+     "item": 162,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 179,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 273,
+     "kind": "S",
+     "how": "q"
+    },
+    {
+     "item": 353,
+     "kind": "C",
+     "how": "o"
+    },
+    {
+     "item": 386,
+     "kind": "S",
+     "how": "o"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [
+    "MAG"
+   ],
+   "flags": [
+    "word"
+   ],
+   "label_new": "PROVED on QB",
+   "note": "through CLOSE, at the hole's end only; the draft adds 'the hole taking the charges its end needs'"
+  },
+  {
+   "row": "B5a",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "a plane both of whose sides shrink away pushes outward (exact)",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "B5cs",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "position 2's plane stays positive where the README lands",
+   "rulings": [
+    {
+     "item": 139,
+     "kind": "S",
+     "how": "r"
+    },
+    {
+     "item": 284,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 285,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "PROVED",
+   "note": "the ground still cites 139's quarter; three_rows W1 replaces it"
+  },
+  {
+   "row": "B5c",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "a ray crossing position n's plane gathers that plane's own push (three_rows W1, exact)",
+   "rulings": [
+    {
+     "item": 139,
+     "kind": "S",
+     "how": "r"
+    },
+    {
+     "item": 275,
+     "kind": "S",
+     "how": "t"
+    },
+    {
+     "item": 276,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "PROVED",
+   "note": "the ground still cites 275 and 139 (1); the new argument needs neither"
+  },
+  {
+   "row": "B5pu",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "our own matter keeps the condition",
+   "rulings": [
+    {
+     "item": 202,
+     "kind": "N",
+     "how": "r"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "B5px",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "the destination's ordinary matter keeps the condition under its own laws",
+   "rulings": [
+    {
+     "item": 202,
+     "kind": "N",
+     "how": "r"
+    },
+    {
+     "item": 229,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 284,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "far"
+   ],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "B5b",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "an exact smooth wall keeps null energy at every point",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "B6",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "between alike sides a plane's bend is its gravity over its bulk's (exact)",
+   "rulings": [
+    {
+     "item": 226,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 691,
+     "kind": "new",
+     "how": "f"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": "'alike sides' is in the row's own words; d(n) is a position M defined at 691"
+  },
+  {
+   "row": "B6'",
+   "clause": "B",
+   "status_now": "DEFINITION",
+   "needs": "M's definition of our universe, shown realizable and in line with measurement",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "DEFINITION",
+   "note": ""
+  },
+  {
+   "row": "B8",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "with a Gauss-Bonnet term gravity's fronts leave the light cone near a hole (computed); so one light cone for every front makes the term zero",
+   "rulings": [
+    {
+     "item": 201,
+     "kind": "S",
+     "how": "f"
+    },
+    {
+     "item": 328,
+     "kind": "C",
+     "how": "p"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "CONE"
+   ],
+   "without": "F",
+   "instead": "the row falls back on B6', which is written in Einstein's law: true by M's definition, and no longer a result.  As a statement about the bulk the term is then only bounded by measurement; near a small hole gravity's fronts would leave the light cone, and the small end's figures would shift at its order",
+   "inherits": [],
+   "flags": [],
+   "label_new": "COMPUTED-THEORIZED",
+   "note": "B8's own basis line says 'under M-ONE-LIGHT-CONE (328)'.  The other rows take Einstein's law from the frame (B6' is written in it), so only B8 hangs here"
+  },
+  {
+   "row": "B7",
+   "clause": "B",
+   "status_now": "PROVED",
+   "needs": "within one universe: a still bulk with nothing trapped and a path through it.  Between universes: that our cell and position n share entanglement",
+   "rulings": [
+    {
+     "item": 86,
+     "kind": "N",
+     "how": "r"
+    },
+    {
+     "item": 100,
+     "kind": "N",
+     "how": "r"
+    },
+    {
+     "item": 101,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 122,
+     "kind": "N",
+     "how": "r"
+    },
+    {
+     "item": 140,
+     "kind": "N",
+     "how": "r"
+    },
+    {
+     "item": 282,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 686,
+     "kind": "P",
+     "how": "p"
+    },
+    {
+     "item": 689,
+     "kind": "new",
+     "how": "p"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "ENT"
+   ],
+   "without": "F",
+   "instead": "its first half stands.  Its second half has nothing to say: a bulk in a state that shares nothing is an ordinary state (b7_join J4), and then nothing joins the two before the opening",
+   "inherits": [],
+   "flags": [],
+   "label_new": "COMPUTED-THEORIZED",
+   "note": "JOIN-701.md section 5 proposes the same label"
+  },
+  {
+   "row": "I1",
+   "clause": "I",
+   "status_now": "PROVED",
+   "needs": "the throat's area counts N bits (computed, the same identity as H1); and that this many bits are in fact shared between our side and position n",
+   "rulings": [
+    {
+     "item": 137,
+     "kind": "S",
+     "how": "p"
+    },
+    {
+     "item": 686,
+     "kind": "new",
+     "how": "p"
+    },
+    {
+     "item": 689,
+     "kind": "new",
+     "how": "p"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "ENT"
+   ],
+   "without": "F",
+   "instead": "the area still counts N, which is row H1 again.  A hole made from a README that is shared with nothing shares nothing when it opens; as it shines it comes to share with our own glow, at most about N/2, and never with position n.  With plain matter and nothing shared, about 1 bit in all arrives (bits_shared S1)",
+   "inherits": [],
+   "flags": [],
+   "label_new": "COMPUTED-THEORIZED",
+   "note": "its proof computes the area only.  The word 'entanglement' comes from 137 (1) alone"
+  },
+  {
+   "row": "I2",
+   "clause": "I",
+   "status_now": "PROVED",
+   "needs": "three published bounds: the area, what is sent, and the channel",
+   "rulings": [],
+   "on_qb": false,
+   "frame": false,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": "its third check quotes I1's N shared bits, but the row stands without them: with nothing shared N bits need N uses, and the throat holds N"
+  },
+  {
+   "row": "I3s",
+   "clause": "I",
+   "status_now": "COMPUTED-THEORIZED",
+   "needs": "the island formula; a hole that stays on our plane to its end, so that its heat is our universe's",
+   "rulings": [
+    {
+     "item": 676,
+     "kind": "new",
+     "how": "n"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "MAG"
+   ],
+   "without": "F",
+   "instead": "for a README under the holding size (4.5e31 bits at the largest ell; a body's below about 46 nm) the hole is off our plane after about 1e11 of its clocks, 2e-13 s for a body, against a write of 3e28 clocks; it then sits in the bulk and its heat goes there and not into our universe",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "COMPUTED-THEORIZED (676 a second named step)",
+   "note": "already computed and theorized (the island formula); 676 would be a second named step.  Its Page time is for a hole without a charge"
+  },
+  {
+   "row": "I3",
+   "clause": "I",
+   "status_now": "COMPUTED-THEORIZED",
+   "needs": "as I3s, the face shrinking through the middle into I3s's end",
+   "rulings": [
+    {
+     "item": 676,
+     "kind": "new",
+     "how": "n"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "MAG"
+   ],
+   "without": "E",
+   "instead": "the hole holds itself until it has shrunk to 4.5e31 bits; without charges it then leaves our plane with some 9e19 J still in it, about 1 part in 1e19 of a large hole's energy, and that part does not return to our universe",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "COMPUTED-THEORIZED (676 a second named step)",
+   "note": "already computed and theorized"
+  },
+  {
+   "row": "E1us",
+   "clause": "E",
+   "status_now": "PROVED",
+   "needs": "the hole gives its energy back to our universe as heat over its life",
+   "rulings": [
+    {
+     "item": 336,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 676,
+     "kind": "new",
+     "how": "n"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "MAG"
+   ],
+   "without": "F",
+   "instead": "for a README under the holding size (4.5e31 bits at the largest ell; a body's below about 46 nm) the hole is off our plane after about 1e11 of its clocks, 2e-13 s for a body, against a write of 3e28 clocks; it then sits in the bulk and its heat goes there and not into our universe",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on MAG",
+   "note": ""
+  },
+  {
+   "row": "E1u",
+   "clause": "E",
+   "status_now": "PROVED",
+   "needs": "as E1us for the large hole, over a life of at least 2.417 N clocks",
+   "rulings": [
+    {
+     "item": 336,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 676,
+     "kind": "new",
+     "how": "n"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "MAG"
+   ],
+   "without": "E",
+   "instead": "the hole holds itself until it has shrunk to 4.5e31 bits; without charges it then leaves our plane with some 9e19 J still in it, about 1 part in 1e19 of a large hole's energy, and that part does not return to our universe",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "PROVED on MAG",
+   "note": ""
+  },
+  {
+   "row": "E2us",
+   "clause": "E",
+   "status_now": "PROVED",
+   "needs": "position 2's face lets go of its own energy when the README's last part leaves",
+   "rulings": [
+    {
+     "item": 110,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 111,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 240,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [
+    "MAG"
+   ],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": "through CLOSEs: the write has to finish"
+  },
+  {
+   "row": "E2u",
+   "clause": "E",
+   "status_now": "PROVED",
+   "needs": "as E2us at the large end",
+   "rulings": [
+    {
+     "item": 110,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 111,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 240,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "E1xs",
+   "clause": "E",
+   "status_now": "PROVED",
+   "needs": "our energy returns to our universe as heat; the README is what crosses",
+   "rulings": [
+    {
+     "item": 111,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 230,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 240,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 336,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 671,
+     "kind": "new",
+     "how": "p"
+    },
+    {
+     "item": 676,
+     "kind": "new",
+     "how": "n"
+    },
+    {
+     "item": 694,
+     "kind": "new",
+     "how": "f"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "MAG"
+   ],
+   "without": "F",
+   "instead": "for a README under the holding size (4.5e31 bits at the largest ell; a body's below about 46 nm) the hole is off our plane after about 1e11 of its clocks, 2e-13 s for a body, against a write of 3e28 clocks; it then sits in the bulk and its heat goes there and not into our universe",
+   "inherits": [
+    "ENT"
+   ],
+   "flags": [
+    "word",
+    "far"
+   ],
+   "label_new": "PROVED on MAG",
+   "note": "also a word: up to 0.3 percent goes to the cell across our plane (671, 694)"
+  },
+  {
+   "row": "E1x",
+   "clause": "E",
+   "status_now": "PROVED",
+   "needs": "as E1xs at the large end; the bulk's share is bounded",
+   "rulings": [
+    {
+     "item": 111,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 230,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 240,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 336,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 390,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 427,
+     "kind": "S",
+     "how": "b"
+    },
+    {
+     "item": 671,
+     "kind": "new",
+     "how": "p"
+    },
+    {
+     "item": 694,
+     "kind": "new",
+     "how": "f"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [
+    "ENT"
+   ],
+   "flags": [
+    "word",
+    "far"
+   ],
+   "label_new": "PROVED",
+   "note": "its bound on what leaves our plane is not touched by the hole's last 9e19 J"
+  },
+  {
+   "row": "E2xs",
+   "clause": "E",
+   "status_now": "PROVED",
+   "needs": "as E2us, between universes",
+   "rulings": [
+    {
+     "item": 110,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 111,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 240,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [
+    "MAG",
+    "ENT"
+   ],
+   "flags": [
+    "far"
+   ],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "E2x",
+   "clause": "E",
+   "status_now": "PROVED",
+   "needs": "as E2u, between universes",
+   "rulings": [
+    {
+     "item": 110,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 111,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 240,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [
+    "ENT"
+   ],
+   "flags": [
+    "far"
+   ],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "E3",
+   "clause": "E",
+   "status_now": "PROVED",
+   "needs": "the ledger's arithmetic at both ends",
+   "rulings": [
+    {
+     "item": 110,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 111,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 155,
+     "kind": "N",
+     "how": "r"
+    },
+    {
+     "item": 239,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 240,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "E4rs",
+   "clause": "E",
+   "status_now": "PROVED",
+   "needs": "no field energy outside the hole in five dimensions; the plane's reading",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "word",
+    "middle"
+   ],
+   "label_new": "PROVED",
+   "note": "about a hole sitting at the middle; true of it whether or not anything keeps it there; a charged hole's own lines hold about 1 J"
+  },
+  {
+   "row": "E4r",
+   "clause": "E",
+   "status_now": "PROVED",
+   "needs": "no bulk stress outside the horizon; the plane's reading",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "R0",
+   "clause": "R",
+   "status_now": "DEFINITION",
+   "needs": "M's definition of the read",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "DEFINITION",
+   "note": ""
+  },
+  {
+   "row": "R1",
+   "clause": "R",
+   "status_now": "DEFINITION",
+   "needs": "M's definition, realized: held whole, released whole, recovered by inverting the interior's map",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "DEFINITION",
+   "note": ""
+  },
+  {
+   "row": "R2",
+   "clause": "R",
+   "status_now": "DEFINITION",
+   "needs": "M's definition of the build",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "DEFINITION",
+   "note": ""
+  },
+  {
+   "row": "R3",
+   "clause": "R",
+   "status_now": "PROVED",
+   "needs": "exactness at the instant over the mass window",
+   "rulings": [],
+   "on_qb": false,
+   "frame": false,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "R4",
+   "clause": "R",
+   "status_now": "PROVED",
+   "needs": "the corridor's length as a difference of trajectories",
+   "rulings": [
+    {
+     "item": 155,
+     "kind": "N",
+     "how": "r"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "R5",
+   "clause": "R",
+   "status_now": "PROVED",
+   "needs": "what the closing energy activates; the copy under position 2's laws",
+   "rulings": [
+    {
+     "item": 155,
+     "kind": "N",
+     "how": "r"
+    },
+    {
+     "item": 239,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 240,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "R6",
+   "clause": "R",
+   "status_now": "DEFINITION",
+   "needs": "M's definition of the room",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "DEFINITION",
+   "note": ""
+  },
+  {
+   "row": "RECON",
+   "clause": "R",
+   "status_now": "DEFINITION",
+   "needs": "M's definition, bounded to the reconstructible region",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "DEFINITION",
+   "note": ""
+  },
+  {
+   "row": "ENCODE",
+   "clause": "R",
+   "status_now": "PROVED",
+   "needs": "one fixed exact code, the same at every point of the lattice",
+   "rulings": [
+    {
+     "item": 131,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 136,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 146,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 147,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 148,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 437,
+     "kind": "S",
+     "how": "b"
+    },
+    {
+     "item": 438,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "M1s",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "the plane's reading of the small hole at its middle",
+   "rulings": [
+    {
+     "item": 282,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "middle"
+   ],
+   "label_new": "PROVED",
+   "note": "about a hole sitting at the middle; true of it whether or not anything keeps it there"
+  },
+  {
+   "row": "M1",
+   "clause": "N",
+   "status_now": "PROVED on QB",
+   "needs": "the plane's reading of the large hole, through the bounce's map",
+   "rulings": [
+    {
+     "item": 273,
+     "kind": "S",
+     "how": "q"
+    }
+   ],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": ""
+  },
+  {
+   "row": "M1P2xs",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "position n's own outside as the far side of the one-way object",
+   "rulings": [
+    {
+     "item": 275,
+     "kind": "S",
+     "how": "t"
+    },
+    {
+     "item": 282,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [
+    "ENT"
+   ],
+   "flags": [
+    "far"
+   ],
+   "label_new": "PROVED",
+   "note": "computed on the one-way object, whose far side is position 2 by construction; that this far side is a universe which was there before, and the one chosen (693), is B7's and I1's to carry"
+  },
+  {
+   "row": "M1P2x",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "as M1P2xs at the large end, if position n's ell and push are ours",
+   "rulings": [
+    {
+     "item": 390,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 427,
+     "kind": "S",
+     "how": "b"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [
+    "ENT"
+   ],
+   "flags": [
+    "far",
+    "word"
+   ],
+   "label_new": "PROVED",
+   "note": "computed on the one-way object, whose far side is position 2 by construction; that this far side is a universe which was there before, and the one chosen (693), is B7's and I1's to carry"
+  },
+  {
+   "row": "FARs",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "a deep enough far surface on our plane's bulk is untrapped at every ell",
+   "rulings": [
+    {
+     "item": 139,
+     "kind": "S",
+     "how": "r"
+    },
+    {
+     "item": 166,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 226,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 275,
+     "kind": "S",
+     "how": "t"
+    },
+    {
+     "item": 318,
+     "kind": "P",
+     "how": "-"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "PROVED",
+   "note": "'the coincident pair' is a word to change; the surface is untrapped wherever in it the hole sits"
+  },
+  {
+   "row": "FAR",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "as FARs with the large hole; a published far field",
+   "rulings": [
+    {
+     "item": 139,
+     "kind": "S",
+     "how": "r"
+    },
+    {
+     "item": 166,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 226,
+     "kind": "S",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "WRITEs",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "the hole keeps its size while the README is written, which takes 8.63e14 clocks for the example and 3e28 for a body; so something has to keep it on our plane that long",
+   "rulings": [
+    {
+     "item": 163,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 334,
+     "kind": "C",
+     "how": "d"
+    },
+    {
+     "item": 336,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 676,
+     "kind": "new",
+     "how": "n"
+    },
+    {
+     "item": 684,
+     "kind": "new",
+     "how": "p"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "MAG"
+   ],
+   "without": "F",
+   "instead": "for a README under the holding size (4.5e31 bits at the largest ell; a body's below about 46 nm) the hole is off our plane after about 1e11 of its clocks, 2e-13 s for a body, against a write of 3e28 clocks; it then sits in the bulk and its heat goes there and not into our universe",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "PROVED on MAG",
+   "note": "the example with its one charge is just short at the largest ell (30.3 held against 32.5 asked) and level at 8.24 um (alike_sides A8)"
+  },
+  {
+   "row": "WRITE",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "the large hole is static (published); 698's computation for motion opposite on the two sides",
+   "rulings": [
+    {
+     "item": 334,
+     "kind": "C",
+     "how": "d"
+    },
+    {
+     "item": 336,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 684,
+     "kind": "new",
+     "how": "p"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "LIKE"
+   ],
+   "without": "U",
+   "instead": "as O3: with unlike sides the row had no argument at 671",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "ARRIVALs",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "the README's energy forms the face all at once (computed); then its bits follow over the write",
+   "rulings": [
+    {
+     "item": 109,
+     "kind": "N",
+     "how": "r"
+    },
+    {
+     "item": 136,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 162,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 163,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 240,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 285,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 340,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 386,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 676,
+     "kind": "new",
+     "how": "n"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "MAG"
+   ],
+   "without": "F",
+   "instead": "the face forms as before.  The bits do not follow: for a README under the holding size (4.5e31 bits at the largest ell; a body's below about 46 nm) the hole is off our plane after about 1e11 of its clocks, 2e-13 s for a body, against a write of 3e28 clocks; it then sits in the bulk and its heat goes there and not into our universe",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on MAG",
+   "note": "with 676 the charges have to arrive with the energy, aimed to 7e-16 m; the row takes the aim as given (697)"
+  },
+  {
+   "row": "ARRIVAL",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "the README's energy forms the large hole at the opening as a null shell in the bulk",
+   "rulings": [
+    {
+     "item": 162,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 198,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 386,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 432,
+     "kind": "S",
+     "how": "d"
+    },
+    {
+     "item": 437,
+     "kind": "S",
+     "how": "b"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "G0s",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "no static disturbance of the small hole is regular and dies away, order by order",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "middle"
+   ],
+   "label_new": "PROVED",
+   "note": "about a hole sitting at the middle; true of it whether or not anything keeps it there. The draft's words 'held at the middle by its charge' would ADD a dependence on 676 that the row does not have now"
+  },
+  {
+   "row": "GMID",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "the family of static holes between the ends, computed at two resolutions; no mode that stays put",
+   "rulings": [
+    {
+     "item": 684,
+     "kind": "new",
+     "how": "p"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "LIKE"
+   ],
+   "without": "U",
+   "instead": "the family was computed for mirror sides; 'no zero mode opposite on the two sides' is 698's, for like sides only",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "SETTLEs",
+   "clause": "N",
+   "status_now": "COMPUTED-THEORIZED",
+   "needs": "the end state and linear settling proved; the nonlinear proof is the named step",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "COMPUTED-THEORIZED",
+   "note": "it settles in a few clocks, long before anything could move it off the middle"
+  },
+  {
+   "row": "SETTLE",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "published nonlinear stability for data with no spin, to second order in ell/r0",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "PROVED",
+   "note": ""
+  },
+  {
+   "row": "SETTLEa",
+   "clause": "N",
+   "status_now": "COMPUTED-THEORIZED",
+   "needs": "published and named steps outside the symmetry class",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "COMPUTED-THEORIZED",
+   "note": ""
+  },
+  {
+   "row": "CLOSEs",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "the hole shines its energy away into our universe over its life, staying on our plane to the end",
+   "rulings": [
+    {
+     "item": 336,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 676,
+     "kind": "new",
+     "how": "n"
+    },
+    {
+     "item": 694,
+     "kind": "new",
+     "how": "d"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "MAG"
+   ],
+   "without": "F",
+   "instead": "for a README under the holding size (4.5e31 bits at the largest ell; a body's below about 46 nm) the hole is off our plane after about 1e11 of its clocks, 2e-13 s for a body, against a write of 3e28 clocks; it then sits in the bulk and its heat goes there and not into our universe",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on MAG",
+   "note": "given 676 the charge comes back out here before the end (mouth_charge, exact that it must)"
+  },
+  {
+   "row": "FACE2s",
+   "clause": "N",
+   "status_now": "PROVED on QB",
+   "needs": "the white hole as the bounce's reflected state, open only for the release",
+   "rulings": [],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": "'of our hole's mass' holds where the far bulk's gravity is ours (240; brief 4)"
+  },
+  {
+   "row": "CLOSE",
+   "clause": "N",
+   "status_now": "PROVED",
+   "needs": "as CLOSEs for the large hole",
+   "rulings": [
+    {
+     "item": 139,
+     "kind": "S",
+     "how": "r"
+    },
+    {
+     "item": 336,
+     "kind": "S",
+     "how": "o"
+    },
+    {
+     "item": 676,
+     "kind": "new",
+     "how": "n"
+    }
+   ],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [
+    "MAG"
+   ],
+   "without": "E",
+   "instead": "the hole holds itself until it has shrunk to 4.5e31 bits; without charges it then leaves our plane with some 9e19 J still in it, about 1 part in 1e19 of a large hole's energy, and that part does not return to our universe",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "PROVED on MAG",
+   "note": ""
+  },
+  {
+   "row": "FACE2",
+   "clause": "N",
+   "status_now": "PROVED on QB",
+   "needs": "as FACE2s at the large end",
+   "rulings": [],
+   "on_qb": true,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "PROVED on QB",
+   "note": "as FACE2s"
+  },
+  {
+   "row": "SOURCEs",
+   "clause": "N",
+   "status_now": "COMPUTED-THEORIZED",
+   "needs": "the source's proof with its named steps",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "COMPUTED-THEORIZED",
+   "note": "'energy alone' is said of the README; the charges are not README (694)"
+  },
+  {
+   "row": "SOURCE",
+   "clause": "N",
+   "status_now": "COMPUTED-THEORIZED",
+   "needs": "as SOURCEs at the large end",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [
+    "word"
+   ],
+   "label_new": "COMPUTED-THEORIZED",
+   "note": ""
+  },
+  {
+   "row": "QB",
+   "clause": "N",
+   "status_now": "COMPUTED-THEORIZED",
+   "needs": "the interior quantised from general relativity's own Hamiltonian; quantum mechanics at Planck curvature is the named step",
+   "rulings": [],
+   "on_qb": false,
+   "frame": true,
+   "hangs_on": [],
+   "without": "S",
+   "instead": "",
+   "inherits": [],
+   "flags": [],
+   "label_new": "COMPUTED-THEORIZED",
+   "note": ""
+  }
+ ],
+ "summary": {
+  "rows": 95,
+  "claim_fails_without_an_underived_ruling": [
+   "ARRIVALs",
+   "B7",
+   "B8",
+   "CLOSE",
+   "CLOSEs",
+   "E1u",
+   "E1us",
+   "E1xs",
+   "I1",
+   "I3",
+   "I3s",
+   "O3gs",
+   "O3s",
+   "WRITEs"
+  ],
+  "of_those_proved_now": [
+   "ARRIVALs",
+   "B7",
+   "B8",
+   "CLOSE",
+   "CLOSEs",
+   "E1u",
+   "E1us",
+   "E1xs",
+   "I1",
+   "O3gs",
+   "O3s",
+   "WRITEs"
+  ],
+  "argument_goes_outcome_unknown": [
+   "GMID",
+   "O3",
+   "WRITE"
+  ],
+  "by_premise": {
+   "MAG": [
+    "ARRIVALs",
+    "CLOSE",
+    "CLOSEs",
+    "E1u",
+    "E1us",
+    "E1xs",
+    "I3",
+    "I3s",
+    "O3gs",
+    "O3s",
+    "WRITEs"
+   ],
+   "ENT": [
+    "B7",
+    "I1"
+   ],
+   "CONE": [
+    "B8"
+   ],
+   "LIKE": [
+    "GMID",
+    "O3",
+    "WRITE"
+   ]
+  },
+  "lean_through_other_rows": {
+   "MAG": [
+    "B3",
+    "B3s",
+    "B4d",
+    "B4ds",
+    "E2us",
+    "E2xs"
+   ],
+   "ENT": [
+    "E1x",
+    "E1xs",
+    "E2x",
+    "E2xs",
+    "H2tx",
+    "H2txs",
+    "M1P2x",
+    "M1P2xs"
+   ],
+   "CONE": [],
+   "LIKE": []
+  },
+  "status_now": {
+   "PROVED": 66,
+   "PROVED on QB": 16,
+   "COMPUTED-THEORIZED": 7,
+   "DEFINITION": 6
+  },
+  "status_after_with_a_row_for_the_field": {
+   "PROVED": 54,
+   "PROVED on QB": 16,
+   "PROVED on MAG": 9,
+   "DEFINITION": 6,
+   "COMPUTED-THEORIZED": 11
+  },
+  "status_after_without_one": {
+   "PROVED": 54,
+   "PROVED on QB": 16,
+   "DEFINITION": 6,
+   "COMPUTED-THEORIZED": 19
+  },
+  "cured_by_the_draft_wording": [
+   "O3gs"
+  ]
+ }
+}
