@@ -318,6 +318,10 @@ each carries. For each, what is missing is named, and so is what would supply it
    withdrawn. Magnetism at rest harms nothing and reads averages. The corridor is a fluid in what is kept and not as a
    stream. What has no rest mass in a flat bulk obeys Schrödinger's equation here exactly, and that is a fluid's
    equation. It never settles by itself.]*
+   *[Items 715 and 716 (`WHICH-715.md`, `ZEPTO-716.md`): M said yes to the README with its loose parts open, and that
+   the math will tell which it is. The math finds two exact ways and no third: a copy that starts just where the
+   original stopped takes the settled README, and one made as the original would be by then takes the one with its
+   loose parts open. And neighbouring atoms are read at one instant, for certain, within some 320 zeptoseconds.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

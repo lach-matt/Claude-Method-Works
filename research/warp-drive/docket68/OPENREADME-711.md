@@ -102,6 +102,10 @@ helper's guesses):
 
 It isn't free of every fault. A part lets go by chance, not on a stroke, so "still as it was" needs one more rule.
 
+*[Item 715 (`WHICH-715.md`): for an exact README no line has to be drawn. Made as the original would be by then, it
+holds each part for what the body still remembers of it, by the odds. And it goes by what is remembered, not by what
+stays put.]*
+
 **And 146?** What is stated is stated exactly, whole numbers, as in 709. What is open is named as open. Nothing is
 rounded. But where the line runs is a choice, and "no tolerance at all" may not allow one. That is for you.
 
@@ -125,6 +129,8 @@ itself, 2.5 × 10²⁸ bits, never crosses.
 - **For what is loose, no later look could tell it from the original.** Water forgets how it lay within a few billionths
   of a second, in the original too.
 - **What was on its way is not in it:** nerve signals in flight, which channels stood open, the phase of the heartbeat.
+  *[Item 715 (`WHICH-715.md`): too strong. What has moved on and is still remembered, such as the phase of the
+  heartbeat, has to be in it.]*
 - **"Anywhere" must be settled once for the whole body.** If every heart cell were given a moment of its own, the heart
   would be out of step with itself. The simple rule doesn't say that yet. The README of every moment has it built in.
 - **Kept, if shapes are stated finely enough:** who is wired to whom in the brain. Kept by their bonds: the marks on DNA,

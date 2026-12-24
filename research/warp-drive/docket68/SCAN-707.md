@@ -58,6 +58,10 @@ placing of the whole object, so one README. How fast the object changes does not
   reading that tells nuclei from electrons, and neighbouring cells compared.]*
 - **A sharper read helps.** Light takes 3.3 × 10⁻¹⁹ s from one atom to the next. A record as short as that needs
   1.3 × 10¹³ J to be there, 2 × 10⁻⁵ of the trip at the largest ℓ, and a hundredth as many hydrogens cross a wall.
+  *[Item 716 (`ZEPTO-716.md`): how sharp isn't a choice. Two neighbouring atoms are on one surface that no signal runs
+  along if they are read, records and all, within the time light takes from one to the other. For an oxygen and its
+  hydrogen that is 320 × 10⁻²¹ s. The record of 2.5 × 10⁻¹⁷ s above is some 80 times too long for the lemma to hold as
+  it stands. By 709's rule for whole numbers a slower one may do.]*
 - **For a warm body A7 to A9 then read:** every atom has its own part of the device, 6.7 × 10²⁷ of them (A7). The energy
   that has to be there is 1.7 × 10¹¹ J, or the 1.3 × 10¹³ of the sharper read (A8). All is read on one surface, gathered,
   encoded, and N handed on (A9).

@@ -126,6 +126,9 @@ the bits left open in the one and in the other add up to log₂ K at least.
   first line of section 1 would hold through the corridor, and not only beside it.
 - Whether the clock of section 1 is the one at the bounce.
 - What picks the one moment, or the one arrangement, at position n.
+  *[Item 715 (`WHICH-715.md`): exact is either the settled one, if the copy starts where the original stopped, or the
+  one with its loose parts open, if it is made as the original would be by then. Every moment at once is neither, for
+  a warm body.]*
 - Whether a body can be scanned at every moment at once, and whether that could arrive unsettled.
 
 ## 7. Sources, read for this page

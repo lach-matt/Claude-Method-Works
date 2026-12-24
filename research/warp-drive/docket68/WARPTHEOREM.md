@@ -157,7 +157,23 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 714 (the README in superposition).** You kept both READMEs for now, the settled one and one
+**Where it stands, at item 716 (which README it is; one instant).** You said yes to working the README with its loose
+parts left open, with the one of every moment kept beside it, and that the math will tell which of the three it is
+(715). You asked what the zeptosecond can say to the open questions about clocks and time (716).
+- **The register hasn't moved:** 96 rows, none open. The drafts of words still wait on you (`ROWS-DRAFT-702.md`).
+- **A copy of a living body can be exact in two ways, and no third** (`WHICH-715.md`). It starts just where the
+  original stopped: then the README is the settled one, 2.5 × 10²⁸ bits. Or it is made as the original would be by
+  then: then it is the one with its loose parts open, 4.4 to 7.6 × 10²⁵ bits. Every moment at once is neither.
+- **Whether the copy starts where the original stopped is yours.** Your 438, 706 and 170 lean to yes, your 711 and 715
+  to the other.
+- **One instant of the read has a meaning nobody picks** (`ZEPTO-716.md`): neighbouring atoms within the time light
+  takes between them, some 320 zeptoseconds. That is enough, and 709 may allow less.
+- **A time of one's own has a size:** two places one pixel apart in height drift apart by up to 1.2 × 10⁻²¹ seconds a
+  second, in the Earth's pull.
+- **Open:** whether the build can set a whole body moving at once; what moves in a body and is still remembered; a
+  harmless reader; the hole's inside.
+
+**Where it stood at item 714 (the README in superposition).** You kept both READMEs for now, the settled one and one
 that can be in any position of its motion until position n realises it (711). You said to use what already leaks of
 the bulk's magnetism (712), and asked whether the corridor behaves as a fluid (713) and the README as Schrödinger's
 equation has it (714).
@@ -3129,6 +3145,29 @@ mutant 1/1; `lemmas/stays_put.py` 8/8, 1/1; `lemmas/leak_scan.py` 10/10, 2/2). A
   unsettled in flight.
 - **A fluid** (Madelung 1927, READ): pull and pressure add to one energy everywhere in a standing state, and it turns
   in whole steps.
+
+**Item 715: which of the three READMEs it is** (`WHICH-715.md`; `lemmas/which_readme.py` 12/12, mutants 2/2;
+`lemmas/readme_remembers.py` 20/20, 3/3). Worked twice, apart. A skeptic changed six things.
+- **No two ways to lie have the same future** (exact, for a motion without memory: the determinant of the law is exp(t
+  × trace), never nought). So a copy that starts where the original stopped takes the settled README.
+- **As the original would be by then** takes no less than I(X;Y) bits (proved), and on average some 90 more are
+  enough, exactly, with chance shared beforehand (READ: Li and El Gamal). A plain recipe with nothing shared is exact
+  too, given what is stated.
+- **One stair:** 2 bits for each yes-or-no while superposition lasts, 1 when settled, 0 when moved (exact).
+- **In between, and not exact:** start where the original stopped, with the loosest parts drawn at random. For a
+  difference under one bit in all (estimate): 6 × 10²⁷ bits from 3 × 10⁻¹⁰ s on, 4 × 10²⁶ from 7 × 10⁻⁸, 1.5 × 10²⁶
+  from 0.03, 4.4 × 10²⁵ from minutes on.
+- **Copper:** the settled one and the third are the same.
+
+**Item 716: the zeptosecond** (`ZEPTO-716.md`; `lemmas/zepto.py` 11/11, mutant 1/1). A skeptic changed five things.
+- **One instant:** 320 zs from oxygen to hydrogen, 247 across a hydrogen molecule (exact, from 707's lemma). Every
+  read that quick strips the atoms, and near 1 zs it can make new electrons (estimate; READ: Margolus and Levitin).
+  The bill is 1.4 × 10¹³ J.
+- **707's read** of 25,000 zs is some 80 times too long for the lemma as it stands. Light of 13 keV and up is quick
+  enough.
+- **One pixel of height:** g ℓ/c² is 0.00007 to 1.2 zs a second (exact). Clocks have reached 7.6 between two halves of
+  one cloud (READ).
+- **No help** for ℓ, for the clock at the bounce, or for a smallest time.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
