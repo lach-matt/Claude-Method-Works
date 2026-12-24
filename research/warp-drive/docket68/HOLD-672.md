@@ -14,6 +14,10 @@ and a plane made by the heavy field (660) has a negative one, some 10⁻³⁴ m,
 would need negative energy in the plane's skin, and would leave empty space unstable. Section 5's estimate took our
 plane to have no thickness. The reflection of section 1, the limits of section 3 as mathematics, and section 4 stand.]*
 
+*[Item 684 (`OTHERSIDE-684.md`): with the same bulk on both sides there is no pull to hold against. A plane with any
+positive part of its own would then hold every small hole, and not one size. Ours is negative by its thickness, and
+the known particles' part has an unknown sign.]*
+
 **In short.**
 - **214 can be true beside 671.** Gravity passes through our plane, and our plane still sends back a faint trace of it.
   Up close that looks like a mirror. From far away it can't be seen.

@@ -7,6 +7,9 @@ to the offset work and the electromagnetic spectrum for it (M-LOOK-OFFSET-EM). I
 (C0-C10, selftest 16/16, mutants 2/2). An agent in this session worked the main results out again without seeing them.
 It agreed, and corrected three points. A second agent found the sources. No register row changes.
 
+*[Item 684 (`OTHERSIDE-684.md`): with the same bulk on both sides of our plane the least charge is far smaller. A body
+needs about 25,000 magnetic charges, up to 2.5 million at worst.]*
+
 **In short.**
 - **Yes, a charge can hold it.** The charge has to push about as hard as the hole's own gravity pulls, between 0.92 and
   2.16 times the matching amount.

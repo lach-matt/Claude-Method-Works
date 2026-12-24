@@ -9,6 +9,10 @@ questions (M-ONE-OR-TWO-Q, M-EXOTIC-IN-8D-Q). Your word on the magnetic charges 
 `lemmas/exotic_view.py` (X0-X8, selftest 9/9, mutant 1/1). Two agents in this session helped: one searched the record,
 and one worked the physics without seeing it. No register row changes.
 
+*[Item 684 (`OTHERSIDE-684.md`): M rules that the trip within our universe is our own corridor with another far end,
+and that the magnetic one stays set aside. And M corrects what this page says a second universe is: it shares neither
+our surface nor our gravity. It has its own, beyond a horizon of the bulk or in a bulk of its own.]*
+
 **In short.**
 - **The theorem has one corridor, with two destinations:** a second universe, or a place in ours.
 - **The magnetic corridor is a different thing,** and you had already set it aside at 446. I should have told you that.

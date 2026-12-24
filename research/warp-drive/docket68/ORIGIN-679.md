@@ -8,6 +8,10 @@ Instrument: `lemmas/charge_origin.py` (C0-C11, selftest 12/12, mutant 1/1). Seve
 read the record, two read the literature, one ran your own Löwdin instrument, and three worked parts of it without
 seeing my answers. The last of those three found two conditions I had missed. No register row changes.
 
+*[Item 684 (`OTHERSIDE-684.md`): with the same bulk on both sides a body needs about 25,000 charges, and one squeezed
+bundle leaves some 130 million, far more than enough. A hole takes in about 23,000 by itself, which is too close to
+call.]*
+
 **In short.**
 - **They come from the bulk's own magnetic lines, always as a north and a south together.** Your principle is exact
   here, and it is the key to the rest.

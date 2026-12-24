@@ -204,6 +204,11 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   with two destinations, a second universe (454) or a place in ours, and M puts the trip within ours after the current
   one. The magnetic corridor is another object, set aside at 446. Exotic matter is not a thing in the bulk: it is how
   gravity's leak reads from inside our plane, and along every light ray the bulk pays it back exactly.]*
+  *[Item 684 (`OTHERSIDE-684.md`): M doesn't take position 2 to share our surface or our gravity. On the board's reading
+  the other side of our plane is then more of our own bulk. The two sides are alike, and nothing pulls a small hole off
+  our plane any more. A body's needs about 25,000 magnetic charges and not 150 million, and maybe none. 83 of the 95 rows
+  stand. A second universe that keeps its own gravity can't be joined to ours through still bulk, so B4a and B7 need a
+  new argument for one.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.
@@ -233,6 +238,7 @@ The register proves a passage. The travel story around it rests on these, roughl
 each carries. For each, what is missing is named, and so is what would supply it.
 
 1. **Where the traveller arrives, within our own universe.** *[Item 683: M puts this after the current corridor.]*
+   *[Item 684: and it is our own corridor, with another far end.]*
    This carries the most. A trip from Earth to Proxima
    is within one universe. There the 26 constants are the same at both ends, so the lattice gives position 2 the same
    address as position 1. The record puts position 2 where position 1 is while the corridor exists (126, 127).

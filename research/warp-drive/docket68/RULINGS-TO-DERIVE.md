@@ -18,7 +18,7 @@ right-hand column says only what the record holds today. Every ruling stays in f
 | 610, 638 | the bulk is 8D; its shape has three crossing walls | an exact solution exists; that it must be this one is not shown |
 | 639, 643 | the offset keeps each cell to its own four dimensions, and acts as a wave or field | a hypothesis, partly worked |
 | 649 | the primordial field is a separate field beside gravity, and leaks into our own | worked out; not shown to be needed |
-| 650 | each cell has its own leak | strained by 669 and 670 |
+| 650 | each cell has its own leak | strained by 669 and 670. *Item 684: not strained if the other side is more of our own bulk* |
 | 653 | the law that every witness sees the same | a named reading, not a proof |
 | 654 | gravity's own plane term is zero | followed from 328 (653); no longer exact since 673 |
 | 673 | gravity is never zero, only near zero, and can look like zero by scaling | derived, given 660: the share a plane takes up, and its own part −κ²σ⟨y²⟩, are zero only for a plane with no particles and no thickness (`NEARZERO-673.md`) |
@@ -27,21 +27,22 @@ right-hand column says only what the record holds today. Every ruling stays in f
 | 660 | our plane is made by the heavy field | an exact solution exists; that it must be this one is not shown |
 | 664 | the fourth field is weak and light | a law is found that allows it (665, 667-670) |
 | 675, 676 | the bulk is filled with a magnetic field (suggested at 675, ruled at 676) | something has to keep light on our plane, and it has to be magnetic if a flat-space argument carries over; that it fills our bulk is not shown (`BORN-675.md`). With it a small hole stays (`ROWS-676.md`) |
-| 670 | the other side of our plane is position 2's bulk | fits 213, 275 and row B6; the six copies then need gravity to pass through |
+| 670 | the other side of our plane is position 2's bulk | fits 213, 275 and row B6; the six copies then need gravity to pass through. *Item 684: taken back by M for position 2* |
 
 ## Position 2
 
 | Item | The ruling | What the record holds today |
 |---|---|---|
-| 139 | position 2's plane has a negative push, a quarter of ours; its energy is positive | an answer; 387 gives it its own σ at the destination |
+| 139 | position 2's plane has a negative push, a quarter of ours; its energy is positive | an answer; 387 gives it its own σ at the destination. *Item 684: can't describe a position 2 with gravity of its own; its plane has to push outward* |
 | 200 | position 2's plane counts once | the ratio of B6 is computed from it |
 | 213, 214 | the two bulks are not mirror images, and each sees its own reflection | statements; a mirror for each is what holds a small hole (671). At 672 the reflection can be our plane's faint answer to gravity, which holds one size of hole; withdrawn as a holder at 673. At 674 a magnetic charge or flux can hold it (`CHARGE-674.md`) |
 | 215 | both exist within the everything bulk index | a statement |
 | 226, 387 | each position 2 carries its own universe's values, and its own σ | answers |
 | 240, 285 | the copy is built under position 2's laws, and obeys them | statements |
-| 275 | the two planes coincide everywhere | an answer; one of several cases computed |
+| 275 | the two planes coincide everywhere | an answer; one of several cases computed. *Item 684: M doesn't take position 2 to share our surface, so this gives way as a statement about whole planes* |
 | 270, 276 | the README's passage is one-way, in all aspects | statements; since 671 not said of gravity |
-| 671 | gravity passes through our plane; the corridor itself can be two-way | general relativity gives the first where two bulks share one plane; a small hole then does not stay (`SHARED-671.md`) |
+| 671 | gravity passes through our plane; the corridor itself can be two-way | general relativity gives the first where two bulks share one plane; a small hole then does not stay (`SHARED-671.md`). *Item 684: stands. On the board's reading what passes stays in our own bulk, and nothing then pulls a small hole off* |
+| 684 | position 2, or at least position n, need not share our surface or our gravity | derived in part: no still bulk holds two universes that each keep their own gravity (`alike_sides` A9). What is then on the other side of our plane is the board's reading, and M's to rule |
 | 427 | a destination with any σ can be reached | a ruling |
 
 ## The corridor and the README

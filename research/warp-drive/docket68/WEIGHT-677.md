@@ -11,6 +11,10 @@ resources as we can. Background agents are acceptable, only the workflows are bl
 record, one the literature, one the forces at that scale, and two solved the problems without seeing my answers. No
 register row changes.
 
+*[Item 684 (`OTHERSIDE-684.md`): the need for charge drops by some 6,000 times if both sides of our plane are the same
+bulk. The weight of a magnetic charge stays, 454 TeV. The example README, which just missed here, is then level at ℓ =
+8.24 μm and holds at any smaller ℓ.]*
+
 **In short.**
 - **About 454 TeV,** at the largest ℓ, if the heavy field's strength is one. At 676 I had 384. That was the floor, for
   a plane with no thickness. Our plane's real thickness makes it 18 percent heavier.

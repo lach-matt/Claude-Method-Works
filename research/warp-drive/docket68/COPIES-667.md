@@ -6,6 +6,10 @@ Carried as M-DERIVE-COPIES and M-BULK-SYMMETRIES, two directions. Instrument: `l
 11/11, mutants 2/2). One agent in this session tried to break it, and its corrections are in. The outside literature
 is in `LITERATURE-668.md`. No register row changes.
 
+*[Item 684 (`OTHERSIDE-684.md`): section 4's first row, the same bulk again, is the board's reading now that M has
+taken position 2 back from the other side. So six copies work, ℓ is at most 8.8 μm if each leak is carried once, and
+direct pushes are forbidden up to the fifth power.]*
+
 **In short.**
 - **The bulk's symmetries are identified,** and they decide the number.
 - **Five can't come from the bulk.** Nothing in its shape repeats after five steps.

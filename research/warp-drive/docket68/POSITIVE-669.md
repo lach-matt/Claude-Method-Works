@@ -7,6 +7,10 @@ Carried as M-POSITIVE-GEOMETRY, a question and a direction. The work is our inde
 (`paper/pirm/`), put to what 667 and 668 left open. Instrument: `lemmas/ell_positive.py` (P0-P9, selftest 13/13, mutants
 2/2). One agent in this session tried to break it, and its corrections are in. No register row changes.
 
+*[Item 684 (`OTHERSIDE-684.md`): M takes position 2 back from the other side of our plane, so the first column of
+section 5's table is the one now in use. Row B6 and 275 are what give way. The leaks' second way of moving, which
+section 3 finds unsafe, comes back with it.]*
+
 **In short.**
 - **It opens a way through the question I left with you at 667,** and it corrects me. I read your 214 wrongly.
 - **The other side of our plane can be position 2's bulk,** as 275 and row B6 have it, and the six copies can still

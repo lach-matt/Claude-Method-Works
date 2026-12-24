@@ -19,6 +19,9 @@ here.]*
 | 4. stand, with a figure or a word to change | 22 |
 | 5. stand as they are | 39 |
 
+*[Item 684 (`OTHERSIDE-684.md`): read again in `ROWS-684.md` with the same bulk on both sides of our plane and
+position n elsewhere. 83 stand, 10 need an argument, 2 don't hold as worded.]*
+
 ## 1. Rows that do not hold as worded
 
 | Row | What fails |

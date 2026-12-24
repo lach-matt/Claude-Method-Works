@@ -1,0 +1,707 @@
+{
+ "about": "item 684: the example README's hole (2.74e15 bits, one step of magnetic charge) with the same bulk on both sides of our plane and no pull, from magnetic_weight.near at n = 48, nz = 20 less its pull; G5 = G ell, sigma = 3 c^4/(4 pi G ell^2). held: what holds it over its own heat; asks: what its write asks for | rows: the 95 rows with the same bulk on both sides of our plane and position n elsewhere (684)",
+ "example": [
+  {
+   "ell": 1.0607e-05,
+   "held": 30.33,
+   "asks": 32.49
+  },
+  {
+   "ell": 8.8e-06,
+   "held": 31.95,
+   "asks": 32.49
+  },
+  {
+   "ell": 8.24e-06,
+   "held": 32.54,
+   "asks": 32.49
+  },
+  {
+   "ell": 7.4e-06,
+   "held": 33.5,
+   "asks": 32.49
+  },
+  {
+   "ell": 5e-06,
+   "held": 37.39,
+   "asks": 32.49
+  },
+  {
+   "ell": 3e-06,
+   "held": 42.77,
+   "asks": 32.49
+  },
+  {
+   "ell": 1e-06,
+   "held": 56.49,
+   "asks": 32.49
+  }
+ ],
+ "rows": [
+  {
+   "row": "G1",
+   "at671": 2,
+   "at676": "holds again with its charge",
+   "now": "stands, with a new argument",
+   "note": "the middle is the only place where a hole can stay. Any other balance is a rim it falls from"
+  },
+  {
+   "row": "G2",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands as it is",
+   "note": "G5 = G l again"
+  },
+  {
+   "row": "G3",
+   "at671": 2,
+   "at676": "holds again with its charge",
+   "now": "stands as it is",
+   "note": "the two-sided family is the mirrored one"
+  },
+  {
+   "row": "H1",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "H3",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands as it is",
+   "note": "the old figures return"
+  },
+  {
+   "row": "H2",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": "as long as both faces share one G5"
+  },
+  {
+   "row": "H2tu",
+   "at671": 1,
+   "at676": "holds again with its charge",
+   "now": "stands as it is",
+   "note": "cut at the middle, the trace is r_h. A knock y changes it by y^2/2 only. (The older slip, 0.062 for an area and not a radius, remains)"
+  },
+  {
+   "row": "H2txs",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands, with a new argument",
+   "note": "one G5 gives one bulk length and one bit area, whatever position n's l is"
+  },
+  {
+   "row": "H2tx",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "needs an argument the record does not have",
+   "note": "stands if position n's G is ours. If not, the two faces of a large hole do not fit"
+  },
+  {
+   "row": "O1a",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands as it is",
+   "note": "nothing of position n's reaches us, its gravity included"
+  },
+  {
+   "row": "O1bs",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "O1cs",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "O1b",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "O1c",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "O2",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "O3s",
+   "at671": 1,
+   "at676": "holds again with its charge",
+   "now": "stands with a word or figure to change",
+   "note": "add \"held by its charge\" for a body at the largest l"
+  },
+  {
+   "row": "O3",
+   "at671": 2,
+   "at676": "needs an argument",
+   "now": "needs an argument the record does not have",
+   "note": "the gap is smaller: the published stability covers all motion alike on both sides, and motion off our plane is checked only at rest"
+  },
+  {
+   "row": "O3gs",
+   "at671": 1,
+   "at676": "holds again with its charge",
+   "now": "stands with a word or figure to change",
+   "note": "add \"held by its charge\"; it still leaves out motion off our plane"
+  },
+  {
+   "row": "O3g",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands, with a new argument",
+   "note": "motion that is opposite on the two sides leaves our plane's own geometry alone at first order"
+  },
+  {
+   "row": "Z1q",
+   "at671": 3,
+   "at676": "stands with an argument given",
+   "now": "stands, with a new argument",
+   "note": "exact while the hole is at the middle, and a knock adds second-order terms only"
+  },
+  {
+   "row": "Z1ts",
+   "at671": 1,
+   "at676": "holds again with its charge",
+   "now": "stands as it is",
+   "note": "the middle again"
+  },
+  {
+   "row": "Z1t",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "Z2rs",
+   "at671": 1,
+   "at676": "does not hold as worded",
+   "now": "stands as it is",
+   "note": "both readings are zero at the middle, so they are equal. 676 could not repair this one"
+  },
+  {
+   "row": "Z2r",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands as it is",
+   "note": "-0.00643 returns"
+  },
+  {
+   "row": "Z3a",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "Z3bs",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "Z3b",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "Z3q",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "Z3c",
+   "at671": 3,
+   "at676": "stands with an argument given",
+   "now": "stands, with a new argument",
+   "note": "the two sides may differ in dark radiation, and the difference adds a positive term, so null energy is kept"
+  },
+  {
+   "row": "Z3d",
+   "at671": 3,
+   "at676": "stands with an argument given",
+   "now": "stands, with a new argument",
+   "note": "through Z3c"
+  },
+  {
+   "row": "B1",
+   "at671": 3,
+   "at676": "stands with an argument given",
+   "now": "stands as it is",
+   "note": "\"Each plane carries its own matter\" is true as written again"
+  },
+  {
+   "row": "B2",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "B2ts",
+   "at671": 1,
+   "at676": "holds again with its charge",
+   "now": "stands as it is",
+   "note": "our plane has no bend at the middle"
+  },
+  {
+   "row": "B2t",
+   "at671": 3,
+   "at676": "stands with an argument given",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "B3s",
+   "at671": 2,
+   "at676": "needs an argument",
+   "now": "needs an argument the record does not have",
+   "note": "its hold, the charges at its end, and B4a"
+  },
+  {
+   "row": "B3",
+   "at671": 3,
+   "at676": "stands with an argument given",
+   "now": "stands, with a new argument",
+   "note": "each bulk is complete by itself before the opening, so the join is not needed"
+  },
+  {
+   "row": "B4a",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "needs an argument the record does not have",
+   "note": "it joins the two positions through still bulk before the opening. No still bulk holds two universes that each keep their own gravity (A9). It stands for a trip within our universe"
+  },
+  {
+   "row": "B4ds",
+   "at671": 2,
+   "at676": "needs an argument",
+   "now": "needs an argument the record does not have",
+   "note": "the charges in and out, though fewer"
+  },
+  {
+   "row": "B4d",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands with a word or figure to change",
+   "note": "2.25 J returns. The hole needs a charge only near its end, if at all"
+  },
+  {
+   "row": "B5a",
+   "at671": 3,
+   "at676": "stands with an argument given",
+   "now": "does not hold as worded",
+   "note": "it speaks of planes that lie on one another. Each plane's own push is positive all the same"
+  },
+  {
+   "row": "B5cs",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands as it is",
+   "note": "its argument never used planes that lie on one another"
+  },
+  {
+   "row": "B5c",
+   "at671": 3,
+   "at676": "stands with an argument given",
+   "now": "stands, with a new argument",
+   "note": "position n's own push is positive"
+  },
+  {
+   "row": "B5pu",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "B5px",
+   "at671": 3,
+   "at676": "stands with an argument given",
+   "now": "stands, with a new argument",
+   "note": "as B5c"
+  },
+  {
+   "row": "B5b",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "B6",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "does not hold as worded",
+   "note": "it gives position 2's bulk half our bend, from its plane lying on ours. Position n has a bend of its own"
+  },
+  {
+   "row": "B6'",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands with a word or figure to change",
+   "note": "our push returns. Its note that position 2's offset is half ours goes"
+  },
+  {
+   "row": "B8",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "B7",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "needs an argument the record does not have",
+   "note": "M's \"a join, no horizons\" was given while the planes lay on one another. As B4a"
+  },
+  {
+   "row": "I1",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "I2",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "I3s",
+   "at671": 5,
+   "at676": "stands with a word or figure to change",
+   "now": "stands with a word or figure to change",
+   "note": "with a charge, the heat still leaves along its lines, less fast"
+  },
+  {
+   "row": "I3",
+   "at671": 5,
+   "at676": "needs an argument",
+   "now": "stands, with a new argument",
+   "note": "no slide at 1.1 l: the hole keeps its place down to some 4e31 bits"
+  },
+  {
+   "row": "E1us",
+   "at671": 2,
+   "at676": "holds again with its charge",
+   "now": "stands as it is",
+   "note": "no one else's fields on our surface. It rests on WRITEs"
+  },
+  {
+   "row": "E1u",
+   "at671": 2,
+   "at676": "needs an argument",
+   "now": "stands, with a new argument",
+   "note": "as E1us, and its end as I3"
+  },
+  {
+   "row": "E2us",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "E2u",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands with a word or figure to change",
+   "note": "the 2.7e-3 clocks came from position 2's quarter and go. \"At most 4 clocks\" stays"
+  },
+  {
+   "row": "E1xs",
+   "at671": 1,
+   "at676": "holds again with its charge",
+   "now": "stands as it is",
+   "note": "what the bulk takes goes into our own bulk"
+  },
+  {
+   "row": "E1x",
+   "at671": 1,
+   "at676": "does not hold as worded",
+   "now": "stands as it is",
+   "note": "as E1xs. 676 could not repair this one"
+  },
+  {
+   "row": "E2xs",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "E2x",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "E3",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands as it is",
+   "note": "back to 1.404e9 J"
+  },
+  {
+   "row": "E4rs",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands with a word or figure to change",
+   "note": "back to -4.4e14 E. A charged hole's own field is not zero, and far below 676's"
+  },
+  {
+   "row": "E4r",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands as it is",
+   "note": "back to -0.031"
+  },
+  {
+   "row": "R0",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "R1",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "R2",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "R3",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "R4",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "R5",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "R6",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "RECON",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "ENCODE",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "M1s",
+   "at671": 1,
+   "at676": "holds again with its charge",
+   "now": "stands as it is",
+   "note": "read at the middle, where the hole now is"
+  },
+  {
+   "row": "M1",
+   "at671": 3,
+   "at676": "stands with an argument given",
+   "now": "stands, with a new argument",
+   "note": "the solution is the register's own. Position n's own push is positive, in place of position 2's quarter"
+  },
+  {
+   "row": "M1P2xs",
+   "at671": 2,
+   "at676": "needs an argument",
+   "now": "stands, with a new argument",
+   "note": "position n's own outside is the second one it needs"
+  },
+  {
+   "row": "M1P2x",
+   "at671": 2,
+   "at676": "needs an argument",
+   "now": "stands, with a new argument",
+   "note": "the same, if position n's l and push are ours. If not, it needs more"
+  },
+  {
+   "row": "FARs",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands with a word or figure to change",
+   "note": "\"the coincident pair's bulk\" becomes \"our plane's bulk\". The old figures return"
+  },
+  {
+   "row": "FAR",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands with a word or figure to change",
+   "note": "as FARs"
+  },
+  {
+   "row": "WRITEs",
+   "at671": 1,
+   "at676": "holds again with its charge",
+   "now": "stands, with a new argument",
+   "note": "held with a little charge, or with none if l is small"
+  },
+  {
+   "row": "WRITE",
+   "at671": 2,
+   "at676": "needs an argument",
+   "now": "stands, with a new argument",
+   "note": "the published stability covers all motion alike on both sides. For motion off our plane, 671's solver on like sides"
+  },
+  {
+   "row": "ARRIVALs",
+   "at671": 5,
+   "at676": "needs an argument",
+   "now": "needs an argument the record does not have",
+   "note": "the charges still have to come, with far more time to do it"
+  },
+  {
+   "row": "ARRIVAL",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "G0s",
+   "at671": 1,
+   "at676": "holds again with its charge",
+   "now": "stands with a word or figure to change",
+   "note": "say \"the one corridor that is held\""
+  },
+  {
+   "row": "GMID",
+   "at671": 2,
+   "at676": "needs an argument",
+   "now": "stands, with a new argument",
+   "note": "671's solver on like sides"
+  },
+  {
+   "row": "SETTLEs",
+   "at671": 5,
+   "at676": "stands with a word or figure to change",
+   "now": "stands as it is",
+   "note": "it settles at the middle"
+  },
+  {
+   "row": "SETTLE",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands as it is",
+   "note": "back to 2.5e-3"
+  },
+  {
+   "row": "SETTLEa",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": ""
+  },
+  {
+   "row": "CLOSEs",
+   "at671": 2,
+   "at676": "needs an argument",
+   "now": "needs an argument the record does not have",
+   "note": "no half to position 2. Where the charge goes is still owed"
+  },
+  {
+   "row": "FACE2s",
+   "at671": 4,
+   "at676": "needs an argument",
+   "now": "needs an argument the record does not have",
+   "note": "the old figure is back. The magnetism that may come through is at most about 0.2 of one step"
+  },
+  {
+   "row": "CLOSE",
+   "at671": 2,
+   "at676": "needs an argument",
+   "now": "stands, with a new argument",
+   "note": "as E1u"
+  },
+  {
+   "row": "FACE2",
+   "at671": 5,
+   "at676": "stands as it is",
+   "now": "stands as it is",
+   "note": "if position n's l is ours"
+  },
+  {
+   "row": "SOURCEs",
+   "at671": 4,
+   "at676": "needs an argument",
+   "now": "needs an argument the record does not have",
+   "note": "the emitter is in our own bulk. \"Energy alone\" still leaves out the charges"
+  },
+  {
+   "row": "SOURCE",
+   "at671": 4,
+   "at676": "stands with a word or figure to change",
+   "now": "stands with a word or figure to change",
+   "note": "the old seed is back"
+  },
+  {
+   "row": "QB",
+   "at671": 5,
+   "at676": "stands with an argument given",
+   "now": "stands, with a new argument",
+   "note": "676's argument, with a smaller field"
+  }
+ ]
+}

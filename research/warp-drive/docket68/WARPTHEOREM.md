@@ -153,7 +153,22 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 683 (one corridor or two, and exotic matter from the bulk).** You noted that a corridor within
+**Where it stands, at item 684 (what is on the other side of our plane).** You ruled that the trip within our universe is
+our own corridor with another far end, and that the magnetic one stays set aside. And you don't take position 2 to share
+our surface or our gravity, or at least no position n has to. No status moves.
+- **On the board's reading the other side of our plane is more of our own bulk** (`OTHERSIDE-684.md`,
+  `lemmas/alike_sides.py`), the shape you adopted at 638. It is yours to rule. 670 and 275 then give way for position 2.
+  Your 671 stands: gravity passes, and it breathes.
+- **Nothing pulls a small hole off our plane then,** exactly. A little magnetism holds it: about 25,000 charges for a
+  body and not 150 million, up to 2.5 million at worst. If ℓ is below about 50 nm it may need none (estimate).
+- **The register's own figures return:** G₅ = Gℓ, and ℓ from 0.667 nm to 10.6 μm, or to 8.8 with six copies.
+- **The rows** (`ROWS-684.md`): 83 stand, 10 need an argument, and 2 (B5a, B6) don't hold as worded.
+- **Position n is beyond a horizon of the bulk, or in a bulk of its own** (exact: no still bulk holds two universes that
+  each keep their own gravity). So B4a and B7, which join the two before the opening, need a new argument for a second
+  universe. They stand within ours.
+- **Waits on you:** what is on the other side of our plane; and the magnetic charges (680).
+
+**Where it stood at item 683 (one corridor or two, and exotic matter from the bulk).** You noted that a corridor within
 our universe comes after the current one, and asked whether there are one or two, what sets them apart, and what exotic
 matter looks like in and from the 8D bulk. No status moves.
 - **The theorem has one corridor with two destinations** (`CORRIDORS-683.md`, `lemmas/exotic_view.py`): a second universe
@@ -2557,6 +2572,26 @@ helped: one searched the record, and one worked the physics blind.
   "can be the most natural 'matter' supporting wormholes".
 - **The magnetic corridor's figures (computed on READ relations, 445).** At 8.87 mm: 77 m through as seen outside, mouths
   at most 24.5 m apart. For a person: 0.16 s by their own clock and 9,800 years outside.
+
+**Item 684: the other side of our plane** (M: "Yes, our own corridor, leave the magnetic one set aside. And, position 2
+shares our surface and our gravity - i don't think so, or at least position n shouldn't have to share either.").
+`OTHERSIDE-684.md`, `ROWS-684.md`; `lemmas/alike_sides.py` (A0-A11, selftest 12/12, mutants 2/2). No register row
+changed. Four agents helped: two read the rows, one M's rulings, and one worked the physics blind.
+- **No pull (computed, exact; AGENT, blind).** (π/8)(1 − 1/ρ)/(1 + 1/ρ) in 4πσr_h², ρ the ratio of the two sides' ℓ, is
+  nothing at ρ = 1. A hole moved by d is pushed on by (4/15)d³.
+- **The hollow (computed, exact at small e; AGENT, blind).** A field of e σ at r_h pulls it back by (4/5)e d. The hollow
+  is (12π/5)e²σr_h³ deep and √(3e) r_h to each side. Our plane's thickness w takes (w/r_h)² from e.
+- **What a body needs (estimate).** 1.7 × 10⁴ steps of magnetic charge with no part of our plane's own, 2.5 × 10⁴ with
+  its thickness at strength one, 9.3 × 10⁴ at the most of that range, 2.5 × 10⁶ with the known particles' part at worst.
+  A bundle leaves 1.3 × 10⁸. A hole takes in 2.3 × 10⁴ by itself. A write with 2.5 × 10⁴ takes 4 to 40 s.
+- **Holding itself (estimate; AGENT, two).** 671's solver on like sides pulls back by about 0.42 r_h/ℓ a radian, solved
+  from 0.28 to 0.64 ℓ and carried down. With heat counted: from 4 × 10³¹ bits at the largest ℓ, and a body below 46 nm.
+- **How even (estimate).** One part in 10¹² with 3 × 10⁴ steps, one in 2 × 10⁷ with 10⁶.
+- **The example README (computed).** 32.5 against the 32.5 it needs at 8.24 μm, 33.5 at 7.4, 56.5 at 1.
+- **Where position n is (computed, exact).** 1/(the bulk's stretch) is the largest of a set of straight-line functions
+  when every wall pushes outward. It has one lowest place, and gravity is held only there. 274 (`f_slab` F4, F5) names the two
+  homes left.
+
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
 withdraws its own word "free": ℓ is not yet fixed, which is a statement about the board, not the theory. No runs.

@@ -8,6 +8,9 @@ to follow if it can, look for a primordial magnetic field for the bulk (M-BULK-M
 `lemmas/born_magnetic.py` (B0-B8, selftest 9/9, mutant 1/1). One agent in this session tried to break the results and
 corrected two of them. Another found the sources, and I read the main ones myself. No register row changes.
 
+*[Item 684 (`OTHERSIDE-684.md`): where this page says "into position 2's" bulk, read the other side of our plane. With
+the same bulk there, a body's hole needs about 25,000 lines and not 150 million.]*
+
 **In short.**
 - **On its own, no. In two other ways, yes.** A mouth can be born magnetic as one of a matched pair, or if magnetic
   charge falls in with what makes it.

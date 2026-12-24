@@ -7,6 +7,10 @@ index". (Line breaks as sentences; the ruling holds it verbatim.)
 Carried as M-BULK-IS-MULTIVERSE and M-BULK-PULL, named readings. Instrument: `lemmas/ell_pull.py` (T0-T8, selftest 9/9,
 mutants 2/2). No register row rests on this, and none changes.
 
+*[Item 684 (`OTHERSIDE-684.md`): the second cell of section 4, which can stand at any distance, would share our
+gravity. A universe that holds its own can't be in the same still stretch of bulk. It is beyond a horizon, or in a
+bulk of its own.]*
+
 **In short.**
 - **The second force is already in the shape.** It is the 8D bulk's inward bending, one constant shared by every cell.
 - **The offset is what is left over** after four pushes have worked against that pull. It is the last link in a chain of

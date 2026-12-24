@@ -11,6 +11,11 @@ rows (M-RECHECK-ROWS); and a reading, gravity as a tide or a breath (M-GRAVITY-B
 2/2). Three agents in this session read the 95 rows; their verdicts are in `ROWS-671.md`. **The register itself has
 not been changed.**
 
+*[Item 684 (`OTHERSIDE-684.md`): M doesn't take position 2 to share our surface or our gravity. Gravity still passes
+through our plane, and the breath stands, exactly. But on the board's reading it passes into more of our own bulk.
+Then sections 2 and 4 don't apply: G₅ is Gℓ again, the pull off our plane is exactly zero, and nothing is said about
+dark matter or about half our hole's energy.]*
+
 **In short.**
 - **Your tide is right, and it is exact.** What goes in on our side goes out on position 2's. The small part left over
   is the dark energy.

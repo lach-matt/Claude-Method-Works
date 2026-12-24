@@ -8,6 +8,10 @@ recheck the rows with it (M-RECHECK-ROWS-676). Instrument: `lemmas/magnetic_rows
 between them, and two more tested the physics without seeing my results. They corrected me on several points, given
 below. **Nothing in the register has been changed.**
 
+*[Item 684 (`OTHERSIDE-684.md`): read again in `ROWS-684.md` with the same bulk on both sides of our plane. 83 stand,
+10 need an argument, 2 don't hold as worded. Z2rs and E1x stand again. A body's hole then needs about 25,000 magnetic
+charges and not 150 million.]*
+
 **In short.**
 - **The small trip holds again for a body, if its hole carries magnetic charge.** Of the 11 rows that failed at 671, 9
   hold again. 2 still don't. The example README is too small to say.

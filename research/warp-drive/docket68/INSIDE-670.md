@@ -10,6 +10,10 @@ in `RULINGS-TO-DERIVE.md`). Instrument: `lemmas/ell_inside.py` (N0-N10, selftest
 this session tried to break it with a solver of its own. The numbers held, and three of my claims were too strong.
 They are corrected here. No register row changes.
 
+*[Item 684 (`OTHERSIDE-684.md`): M takes position 2 back from the other side of our plane. On the board's reading that
+side is more of our own bulk, and this page's numbers, which are for a bulk of twice our ℓ there, have to be worked
+again for like sides.]*
+
 **In short.**
 - **The inside is worked out,** from the middle of our plane outward, with our bulk on one side and position 2's,
   twice the size, on the other.
