@@ -18,8 +18,10 @@ import sys
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.dirname(HERE), HERE]
-COUNTS = {"PROVED": 44, "PROVED on QB": 10, "PROVED on MB": 6, "PROVED on like sides": 3, "PROVED on RL": 7,
-          "PROVED on QB and RL": 6, "PROVED on MB and RL": 3, "DEFINITION": 6, "COMPUTED-THEORIZED": 12}
+# [item 726] three rows more name RL, since the release lasts as long as the write (RELEASE-ROWS-725.md)
+SINCE_726 = {"O1a", "M1P2xs", "M1P2x"}
+COUNTS = {"PROVED": 42, "PROVED on QB": 9, "PROVED on MB": 6, "PROVED on like sides": 3, "PROVED on RL": 9,
+          "PROVED on QB and RL": 7, "PROVED on MB and RL": 3, "DEFINITION": 6, "COMPUTED-THEORIZED": 12}
 
 
 def page():
@@ -30,11 +32,11 @@ def page():
 def checks(mut=None):
     import warptheorem as w
     now = {n.split()[0]: s for _, n, s, _ in w.LEMMAS_NOW}
-    if mut == "label": now["O1a"] = "PROVED on QB and RL"
+    if mut == "label": now["H2"] = "PROVED on QB and RL"
     if mut == "missing": now["R5"] = "PROVED"
     rows = page()
     if mut == "row": rows = rows[1:]
-    need = {k for k, v in rows if v == "NEEDS IT"}
+    need = {k for k, v in rows if v == "NEEDS IT"} | SINCE_726
     rl = {k for k, s in now.items() if s.endswith("RL")}
     rests = {k: v.split() for k, v in w.RESTS_ON_NOW.items()}
     old = lambda s: "PROVED" if s == "PROVED on RL" else s.replace(" and RL", "")

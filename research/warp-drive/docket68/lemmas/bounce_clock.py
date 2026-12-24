@@ -349,6 +349,10 @@ def run(mut):
     return allok
 
 
+def selftest():
+    return run(False)
+
+
 if __name__ == '__main__':
     if '--mutants' in sys.argv:
         good = run(True)

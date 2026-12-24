@@ -43,7 +43,7 @@ against M's rulings.  432 (2): the passage is held whole through the write and r
      r_h/c and 4 clocks are the time across the inside, not the time to be out.  V4 holds for small faces over all the
      white time too; the largest stays white 250 to 550 clocks among ordinary things (release_proof P3b).]
      [Item 725: on QB's inside the README comes out over as long as it went in (CROSSING-725.md, same_schedule.py), so
-     V2's open period is the write's and not 2 r_h/c, and V3 and V4 don't cover it.  Put to M; no row is changed yet.]
+     V2's open period is the write's and not 2 r_h/c, and V3 and V4 don't cover it.  The rows say so since 726.]
   V6 (deduced) So the math says position 2 needs to be the white hole of our hole's mass that the transition computes.
      Its face opens with the README's release at the end of the write, is open at most 2 r_h/c (4 clocks of GM/c^3 at
      the large end), and closes as the README leaves (390).  Through that period established physics holds it (V3-V4),

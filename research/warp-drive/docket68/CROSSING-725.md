@@ -110,6 +110,9 @@ closed to this session, so I leave it as it stands.
 **So the open question is: what does position n's face become after its 66 clocks, with the README still coming?**
 Nobody has worked that out. It is what M asked at 491: "what does the math say it needs to be?"
 
+*[Item 726 (`FACE-END-726.md`): never black in empty space, in the model. Its light's colours are off by a factor of
+two at 64 clocks, and it burns off in a burst at 120 to 131, with nearly all of the README still inside.]*
+
 ## 5. My slip at 491
 
 At 489 I had the README coming out over the whole write, and position n's face failing. At 490 I called a white hole
@@ -140,6 +143,8 @@ out at position n too. So position n's face would stand as long as ours does. M 
 yet.
 
 ## 6. Proposed, for M
+
+*[Item 726, M: "Yes". These words are in the register.]*
 
 1. **RL's open step** becomes: *position n's face stays white until the README is out, which takes as long as the write
    did.* Its "empty space outside" goes, and the row says that in empty space the step fails.

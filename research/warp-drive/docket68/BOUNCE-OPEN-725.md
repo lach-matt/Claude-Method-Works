@@ -128,6 +128,8 @@ say "no singularity on the passage" mean the first. They should say so.
 
 ## 5. Proposed, for M
 
+*[Item 726, M: "Yes". These words are in the register.]*
+
 1. **QB names a fifth step:** that the whole inside goes over as one. Its step on the clock gets the smaller wording.
 2. **Z3bs, Z3b and Z3q** say that the *mass* comes back in full, and that a ray through the bounce meets less than
    nothing inside it. M sent this to the math at 318, and that is what the math gave, so it is only a slip of words.

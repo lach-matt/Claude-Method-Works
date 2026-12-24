@@ -63,16 +63,19 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  energy staying in our universe (336); position 2's face, the white hole of our hole's mass
                  (bounce_qm's reflected state, transition5q supporting; 542, D3), open while the README is within it
                  (390) -- the release whole at the write's end
-                 (432 (2)), at most 2 r_h/c, 4 clocks of GM/c^3 at the large end -- and holding through it: in
-                 position 2's vacuum t_q = 35.8 clocks (620) is 17.9 (155) times longer, and no perturbation reaches
-                 it (face2_release V1-V5; Barcelo et al., READ);
+                 (432 (2)) by the bounce's own clock, and as long as the write by position 2's (same_schedule; corrected
+                 at 726: it read "at most 2 r_h/c, 4 clocks of GM/c^3 at the large end -- and holding through it"); the
+                 faces' colours the README's direction of travel, our face always black and position 2's always white
+                 (726); that position 2's face lasts so long is RL's, theorized, and with empty space outside it lasts
+                 35.8 clocks (620);
   (Z) NULL ENERGY NEVER VIOLATED   net along each light ray (183): every classical ray keeps it -- the passage's
                  classical segments are Ricci-flat, the README's null energy non-negative, and our face's own Hawking
                  influx, outside the quantum region, is paired on the same rays by the inflow during the write and by
                  the README's E after it (z_hawking H1-H4) -- and the bounce's negative is confined to the quantum
                  region, 177's appearance (318; pair_math P1-P4), on QB located exactly: zero outside the horizon,
                  inside it a positive tail below 1.3 (x/x_b)^2, the mass's drop where QB departs at order one, x >
-                 0.37 x_b, net zero along every ray (Z3q); on the plane's cosmology it bounds every component's true
+                 0.37 x_b, the mass back in full beyond it, a ray through the bounce met by less than nothing in all
+                 (Z3q, 318; corrected at 726); on the plane's cosmology it bounds every component's true
                  w and the whole's dH/dt <= 0, which DESI DR2's preferred backgrounds keep, by components that each
                  keep null energy (Z3d) (542);
   (B) BULK       the bulk's law is Einstein's exactly, the Gauss-Bonnet coupling zero (C9 verified, 332, under
@@ -229,6 +232,13 @@ QB and MB, COMPUTED-THEORIZED with its complete proof (lemmas/RELEASE-PROOF.md);
 on QB and RL; CLOSEs, CLOSE and E1xs PROVED on MB and RL.  No row's words change.  97 rows: 44 PROVED, 10 PROVED on QB, 6
 PROVED on MB, 3 PROVED on like sides, 7 PROVED on RL, 6 PROVED on QB and RL, 3 PROVED on MB and RL, 6 DEFINITION, 12
 COMPUTED-THEORIZED.]
+[Item 726: 725's words for the release and the bounce (M: 'Yes'; CROSSING-725.md, BOUNCE-OPEN-725.md,
+RELEASE-ROWS-725.md).  On QB's inside the README comes out over as long as it went in, so FACE2s and FACE2 lose their
+two short times, RL's step is that position n's face lasts so long, and O1a, M1P2xs and M1P2x name RL.  QB names a
+fifth step, the whole inside as one.  Z3bs, Z3b and Z3q: the mass comes back in full, not the energy along a ray (318).
+O1bs, O1b: of the mean shape.
+The faces' colours are the README's direction (M, 726).  97 rows: 42 PROVED, 9 PROVED on QB, 6 PROVED on MB, 3 PROVED on
+like sides, 9 PROVED on RL, 7 PROVED on QB and RL, 3 PROVED on MB and RL, 6 DEFINITION, 12 COMPUTED-THEORIZED.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -2904,6 +2914,120 @@ CURRENT_BASIS["RL"] = ("RELEASE-PROOF.md parts 1-5 (release_proof P1-P5): the wh
 for _k in WHY_722:
     CURRENT_BASIS[_k] += "; the README's way out of position n's face RL's (722)"
 CURRENT_BASIS["R1"] += "; its release RL's, one step theorized (722)"
+# [Item 726] M: "Yes" (M-WORDS-725), to 725's words for the release and the bounce, and "p1 face is always black and the
+# p2 face is always white" (M-FACE-BY-DIRECTION).  On QB's inside the README comes out over as long as it went in
+# (CROSSING-725.md, same_schedule.py), so the two short times leave FACE2s and FACE2, and RL's step is that position n's
+# face lasts so long.  The colour isn't in question; the lasting is.  Row by row: RELEASE-ROWS-725.md.
+_RELEASE_726 = ("held whole and let go at the write's end by the bounce's own clock (432 (2)), and as long as the write "
+                "by position n's; that the face lasts so long is RL's")
+_RAY_726 = ("the hole's mass back in full beyond the bounce, and a ray that goes through it met by less than nothing in "
+            "all, all of it inside the bounce (318)")
+NAME_726 = {
+    "RL": "RL the README's release at position n that M ruled at 432 (2), as far as it is computed: the README fits "
+          "position n's face exactly; held whole and let go at the write's end by the bounce's own clock, it comes out "
+          "over as long as it went in by position n's (same_schedule); the face it leaves by is white, by the README's "
+          "direction of travel (726); and with empty space outside, its own glow ends such a face after 35.8 clocks of "
+          "r_h/c for the example README, 66 to 67 for a body and 620 clocks of GM/c^3 at the Earth cap, far short of a "
+          "write (release_proof)",
+    "FACE2s": "FACE2s position 2's face holds through its open period at the small end: the white hole of our hole's "
+              "mass "
+              "(bounce_qm's reflected state, transition5q supporting), open while the README is within it (390), the "
+              "release " + _RELEASE_726,
+    "FACE2": "FACE2 position 2's face holds through its open period at the large end: the white hole that holds the "
+             "same "
+             "N bits, of our hole's mass where its gravity is ours (240), open while the README is within it (390), the "
+             "release " + _RELEASE_726,
+    "QB": "QB the quantum bounce M chose at 273, realized in quantum mechanics: the interior's exact Kantowski-Sachs "
+          "sector, taken as one whole, quantised from general relativity's own Hamiltonian, evolving unitarily in the "
+          "clock of one of gravity's own constants (bounce_qm, bounce_close, bounce_proof, bounce_clock)",
+}
+for _k in ("Z3bs", "Z3b", "Z3q"):
+    NAME_726[_k] = next(n for _, n, _, _ in LEMMAS_NOW if n.split()[0] == _k).replace(
+        "net zero along every ray", _RAY_726)
+for _k in ("O1bs", "O1b"):
+    NAME_726[_k] = next(n for _, n, _, _ in LEMMAS_NOW if n.split()[0] == _k) + (
+        ", in the shape the bounce's mean values draw")
+NAME_726["I3s"] = next(n for _, n, _, _ in LEMMAS_NOW if n.split()[0] == "I3s").replace(
+    "after the release the face's", "after the write the face's")
+NOTE_726 = {
+    "RL": "Theorized, named: that position n's face lasts until the README is out, which takes as long as the write "
+          "did.  With empty space outside the face this fails (face2_open W4), by 10^24 to 10^27 times for a body.  It "
+          "replaces 722's step, that the README is out whole before the face stops being white.  Light can carry it at "
+          "that pace, so no unknown carrier is needed.  For light that comes out as a stream, a body's colours are off "
+          "by a factor of two at 64 clocks, and it takes the hole's whole energy at 120 to 131; the face never turns "
+          "black (face_end)",
+    "FACE2s": "At most 2 r_h/c, in the words until now, is the time across the inside: a slip of the board's from 491",
+    "FACE2": "At most 4 clocks of GM/c^3, in the words until now, is the time across the inside",
+    "QB": "Theorem D of BOUNCE-CLOCK-725.md: every clock that belongs to one constant standing by itself in gravity's "
+          "vacuum law forces the reflection.  A fifth theorized step is named: that the whole inside is one cell and "
+          "goes over as one (163).  The curvature that is bounded is that of the mean shape",
+    "Z3bs": "pair_math P1 (318): any ray squeezed on its way in and spread on its way out meets less than nothing in "
+            "all; z3q Q4 measured the mass",
+    "Z3b": "As Z3bs", "Z3q": "As Z3bs",
+    "O1bs": "Averaged over the wave itself 72 mu^2/Y^4 is infinite (bounce_numbers N5)", "O1b": "As O1bs",
+    "I3s": "The release lasts as long as the write by position n's clocks",
+    "O1a": "The white face has to last the whole release, and that is RL's; the colours are the README's direction "
+           "(M, 726)",
+    "M1P2xs": "Its bound on the blueshift at position n's face was for 33.4 clocks (c8_level V5); the release lasts as "
+              "long as the write, so the row needs RL's step",
+    "M1P2x": "Its bound on the blueshift, e (m1p2x_large Y3), was for 4 clocks; as M1P2xs",
+}
+GAINS_RL_726 = {"O1a": "PROVED on QB and RL", "M1P2xs": "PROVED on RL", "M1P2x": "PROVED on RL"}
+STATUS_BEFORE_726 = {n.split()[0]: s_ for _, n, s_, _ in LEMMAS_NOW}
+NAME_BEFORE_726 = {n.split()[0]: n for _, n, _, _ in LEMMAS_NOW}
+LEMMAS_NOW = [(c, NAME_726.get(n.split()[0], n), GAINS_RL_726.get(n.split()[0], s_), t + (
+    "  [Item 726] M: 'Yes'.  %s%s" % (
+        NOTE_726[n.split()[0]], ("; the words before: '%s'" % n.split(" ", 1)[1]) if n.split()[0] in NAME_726 else "")
+    if n.split()[0] in NOTE_726 else "")) for c, n, s_, t in LEMMAS_NOW]
+RESTS_ON_NOW.update({"O1a": RESTS_ON_NOW["O1a"] + " RL", "M1P2xs": "RL", "M1P2x": RESTS_ON_NOW["M1P2x"] + " RL"})
+CURRENT_BASIS["RL"] = ("RELEASE-PROOF.md parts 1-6 (release_proof P1-P6; same_schedule F1-F9): the face's time in empty "
+                       "space ln(2 E/one clock's glow) (face2_open W4, handover C7, C8); the README fits, N ln2 = "
+                       "A/(4 l5^3) exactly (face2_release V5); on QB's inside, the same all along, it comes out over as "
+                       "long as it went in, 4e25 to 9e28 clocks for a body -- theorized: that position n's face lasts "
+                       "until the README is out; with empty space outside it does not")
+CURRENT_BASIS["FACE2s"] = ("face2_release V1, V5: the white hole of our hole's mass, bounce_qm's reflected state, and "
+                           "the "
+                           "README fits it; open as long as the write by position n's clocks (same_schedule); the white "
+                           "colour the README's direction (726) -- on QB; that the face lasts until the README is out "
+                           "RL's (726)")
+CURRENT_BASIS["FACE2"] = ("the white hole of the same N bits at its own size (240; m1p2x_large Y8), bounce_qm's "
+                          "reflected "
+                          "state; open as long as the write by position n's clocks (same_schedule); the white colour "
+                          "the "
+                          "README's direction (726) -- on QB; that the face lasts until the README is out RL's (726)")
+CURRENT_BASIS["QB"] = ("BOUNCE-PROOF.md L1-L19 (bounce_qm Q1-Q9, bounce_close C1-C6, bounce_proof P1-P6), "
+                       "BOUNCE-CLOCK-725.md "
+                       "Theorem D (bounce_clock S1-S8): unitary reflection at r = 0, two horizons only -- theorized: "
+                       "quantum mechanics at Planckian curvature; a hole not quite round (BKL); time going by a "
+                       "constant "
+                       "of gravity's that is itself a quantum thing, and the time-symmetric state (273 (a)); the place "
+                       "well inside; the whole inside as one (163)")
+for _k in ("Z3bs", "Z3b", "Z3q"):
+    CURRENT_BASIS[_k] = CURRENT_BASIS[_k].replace("in and out equal", "the mass in and out equal")
+    CURRENT_BASIS[_k] += "; a ray through the bounce, pair_math P1 (318)"
+CURRENT_BASIS["O1a"] += "; that position n's face lasts as long as the release RL's (726)"
+CURRENT_BASIS["M1P2xs"] += "; that position n's face lasts as long as the release RL's (726)"
+CURRENT_BASIS["M1P2x"] = CURRENT_BASIS["M1P2x"].replace(
+    "its blueshift at most e at its own sigma", "its lasting as long as the release RL's (726)")
+CURRENT_BASIS["E2us"] = CURRENT_BASIS["E2us"].replace(
+    "position 2's face open only for the release, at most 2 r_h/c, and holding (face2_release)",
+    "position 2's face open for the release, as long as the write by its clocks (same_schedule)")
+CURRENT_BASIS["E2u"] = CURRENT_BASIS["E2u"].replace(
+    "close_large L4, L5, at most 4 clocks of its own hole at its own sigma (387); position 2's face holding through the "
+    "release (face2_release)", "close_large L4, L5; position 2's face open for the release, as long as the write by its "
+    "clocks (same_schedule)")
+CURRENT_BASIS["O3"] = CURRENT_BASIS["O3"].replace("position n's face bounded by e at its own sigma",
+                                                  "our face's; position n's is FACE2's and RL's (726)")
+for _k in ("O2", "O3s", "WRITEs", "WRITE"):
+    CURRENT_BASIS[_k] += "; our face's, position n's being FACE2s's, FACE2's and RL's (726)"
+# the grounds of RELEASE-ROWS-725.md, section 3, that M's "Yes" covers and the first carry missed (the skeptic, 726)
+CURRENT_BASIS["B5cs"] = CURRENT_BASIS["B5cs"].split("; e_positive E7")[0] + (
+    " as it comes out (e_positive E7's figure had it all there at once, and is not used)")
+CURRENT_BASIS["E3"] += "; the light the README leaves with and what brings it are both in the sum (CROSSING-725)"
+CURRENT_BASIS["H2txs"] += "; M1P2xs for the size only, and not for how long the face lasts (RELEASE-ROWS-725)"
+CURRENT_BASIS["H2tx"] += "; M1P2x for the size only, and not for how long the face lasts (RELEASE-ROWS-725)"
+assert not [k for k, b in CURRENT_BASIS.items()
+            if any(x in b for x in ("at most 2 r_h/c", "at most 4 clocks", "at most e at"))]
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [
@@ -3151,7 +3275,9 @@ def lemma_selftests():
               # item 722: the release's row; and eight scripts the rows' words cite since 696, 702, 720 and 721, which
               # pass_audit P1 found missing here
               "release_proof.py", "face2_hold.py", "odd_motion.py", "one_g5.py", "trip_702.py", "write_massless.py",
-              "potential.py", "handover.py", "mouth_light.py"):
+              "potential.py", "handover.py", "mouth_light.py",
+              # item 726
+              "same_schedule.py", "bounce_clock.py", "bounce_numbers.py", "one_surface.py", "face_end.py"):
         mod = _load(os.path.join(HERE, "lemmas", f), "wt_" + f[:-3])
         with contextlib.redirect_stdout(io.StringIO()):
             out[f] = mod.selftest()
@@ -3223,7 +3349,7 @@ def report(d):
                                                                      "PROVED on like sides", "PROVED on RL",
                                                                      "PROVED on QB and RL", "PROVED on MB and RL")}
     print("\n%d lemmas: %d PROVED, %d PROVED on QB (542), %d PROVED on MB and %d on like sides (705), %d PROVED on RL, "
-          "%d on QB and RL and %d on MB and RL (722), %d DERIVED from "
+          "%d on QB and RL and %d on MB and RL (722, 726), %d DERIVED from "
           "your more basic rulings, %d PROVED under a "
           "named board READING, %d your DEFINITIONS, %d NATURE, %d COMPUTED-THEORIZED (534, 538), %d OPEN" % (
               len(LEMMAS_NOW), counts["PROVED"], counts["PROVED on QB"], counts["PROVED on MB"],

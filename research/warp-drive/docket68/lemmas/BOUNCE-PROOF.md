@@ -210,8 +210,14 @@ transition5q, the candidate theory's effective geometry, agrees at x_b = 1 (boun
   theorized step.
 - **The minisuperspace off symmetry.** Within spherical symmetry the truncation is exact (L1). Off symmetry, the local
   homogeneity of a generic spacelike singularity is the BKL conjecture (READ through 2409.03006).
-- **The clock and the extension.** The record requires a slow clock (L14). The bulk's clock is one. The family of L5 is
-  a choice among unitary extensions (Gielen and Ried's), and the time-symmetric state is the record's 273 (a).
+- **The clock and the extension.** *[As worded at item 726.]* Time goes by a clock that belongs to one constant standing
+  by itself in gravity's vacuum law, the bulk's or Newton's, and that constant is itself a quantum variable. The
+  extension keeps k², the hole's own scale along z. The state is the time-symmetric one, the record's 273 (a): one real
+  number. Proved: every clock of that kind forces the reflection (`BOUNCE-CLOCK-725.md`, Theorem D). It read: "The
+  record requires a slow clock (L14). The bulk's clock is one. The family of L5 is a choice among unitary extensions."
+- **The whole inside as one.** *[Named at item 726.]* QB is worked for one cell along z, and so has one wave for the
+  whole inside. Near the bounce a body's README lies over some 10⁴² patches that can't signal one another. Each is
+  reflected. That they go over as one is M's 163 and 724, taken as given.
 - **The place.** That it lies well inside the horizon rests on effective field theory's natural coefficients, which
   are unmeasured (bounded only by 1e74).
 

@@ -11,15 +11,16 @@ Labels: proved; computed (exact, or with its model named); READ; assumed; theori
 - Five things are shown: how long position n's face stays white in empty space; that the README fits through it exactly;
   that nothing ordinary disturbs a small face in that time, and a large one only late; that three general limits on bits
   don't forbid the release; and that everything known, together, falls far short of it.
-- **One step isn't shown: that the README is out, whole, before the face stops being white.** No carrier for it is
-  known. No law was found that forbids it for a white hole, though one published bound would for a
-  hole that holds itself together (Part 4).
-- The row doesn't say how long the release takes. It says how long it may.
+- **By position n's clocks the README comes out over as long as it went in** (Part 6, added at item 726).
+- **One step isn't shown: that position n's face lasts that long.** With empty space outside it, it doesn't. *[Item 726,
+  on M's "Yes". From 722 to 726 the step was that the README is out, whole, before the face stops being white. The
+  bullet after it said that the row gives how long the release may take, and not how long it does.]*
 
 ## 1. Hypotheses
 
-- **H1.** Position n has the white hole that the bounce gives: N bits, the energy E(N) of our hole's law, empty space
-  outside. *Standing:* row QB, computed · theorized; M's 273, 447, 270.
+- **H1.** Position n has the white hole that the bounce gives: N bits, the energy E(N) of our hole's law. Parts 1 and 3
+  take empty space outside it, and the row's step can't (726). Its face is white because the README leaves by it, as
+  ours is black because the README goes in there (M's 726). *Standing:* row QB, computed · theorized; M's 273, 447, 270.
 - **H2.** At the small end the hole is five-dimensional and far thinner than ℓ, with the same G₅ as ours (`one_g5.py`).
   At the large end it is a four-dimensional one. *Standing:* the record's two ends.
 - **H3.** The README is held whole through the write and released at its end (M's 432, 163), and the face closes when
@@ -71,15 +72,24 @@ letting everything go doesn't hold itself together. If someone shows that it cov
 **Part 5. Everything known falls short.** In all of Part 1's time every known kind of particle and the bulk's own waves
 together bring out 5 × 10⁻⁶ of a body's README. *Computed (`handover.py` C13).*
 
+**Part 6. How long it takes to come out (item 726).** *Exact for light that rides on QB's inside; `same_schedule.py` F1
+to F5, F9.* Inside the hole every place along the line z is like every other (BOUNCE-PROOF, L1), and z is the outside's
+time carried in. Light keeps v = z + r* on its way in and u = z − r* on its way out, and r* is nothing in the middle. So
+u = v: what goes in a time d later comes out a time d later. What goes in later can't reach what went before it (F3).
+Waves do the same, and nothing lingers past a few clocks (F4). By the bounce's own clock all of the README is inside at
+once and goes over in one moment, held whole through the write and let go at its end (432 (2), 163). By position n's
+clocks it comes out over the write's length: 4 × 10²⁵ to 9 × 10²⁸ clocks for a body.
+
 ## 3. What is theorized, named
 
-**That the README is out of position n's face, whole, before that face stops being white.** Part 4's three limits allow
-it. Part 5 says that nothing known does it. So either there is a carrier nobody has named, or nothing has to be carried,
-and the README becomes the copy where it is. The second is the board's reading of what M's 136 and 240 leave room for. M
-hasn't said it.
+**That position n's face lasts until the README is out, which takes as long as the write did.** By Part 1 a face with
+empty space outside it doesn't: it ends after 66 clocks, 10²⁴ to 10²⁷ times too soon for a body. So something at
+position n, or in the corridor itself, has to keep the glow of that face from piling up. Nothing in the record does yet.
+Light can carry the README at that pace, so Part 5's missing carrier isn't needed.
 
-It would fall if someone showed that a general limit forbids it. It would be proved by a carrier, or by a way for the
-parts to become the copy without one.
+*[Item 726. From 722 the step read: that the README is out of position n's face, whole, before that face stops being
+white. Part 6 shows that this can't be with empty space outside. The colour is M's: position n's face is always white.
+What is theorized is that it lasts.]*
 
 *[Item 723 (`MOTION-723.md`): light in the bulk is a motion and a superposition, and speed is no factor there (M). If
 328, one light cone, holds for the release, the README has a room of 66 hole-radii when the face ends, and free light

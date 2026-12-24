@@ -173,6 +173,10 @@ def report():
     return ck
 
 
+def selftest():
+    return all(report().values())
+
+
 def main():
     if "--mutants" in sys.argv:
         import contextlib, io
