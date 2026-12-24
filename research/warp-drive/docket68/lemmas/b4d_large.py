@@ -146,7 +146,7 @@ CELLS = (("before the opening", "B7", "COMPUTED-THEORIZED"),   # [705: M-FIELD-R
          ("the opening", "ARRIVAL", "PROVED"), ("the hold", "O3", "PROVED on like sides"),   # [705: M-ALIKE-TO-DERIVE]
          ("the write", "WRITE", "PROVED on like sides"),
          ("the interior", "O1c", "PROVED on QB"), ("no singularity on the passage", "O1b", "PROVED on QB"),   # [542]
-         ("position 2's face", "M1P2x", "PROVED"), ("our face's closing", "CLOSE", "PROVED on MB"),   # [705]
+         ("position 2's face", "M1P2x", "PROVED"), ("our face's closing", "CLOSE", "PROVED on MB and RL"),   # [705, 722]
          ("the far boundary", "FAR", "PROVED"), ("the bulk's law", "B8", "COMPUTED-THEORIZED"),
          ("the near bulk", "B2t", "PROVED"))   # [item 478: the rows proved by computation]
 
@@ -313,7 +313,7 @@ def selftest(quiet=False):
     c6 = abs(f1 - 1e-3) < 1e-12 and abs(f2 / 1.71e-9 - 1) < 0.01
     ok.append(c6); say("K6 the life's last part at the small end, 1e-3 and 1.7e-9: %s" % c6)
     cells, b3, b4d = k9()
-    c9 = all(now == st for _, _, st, now in cells) and b3 == b4d == "PROVED on QB"   # [542: M-PROVED-ON-QB]
+    c9 = all(now == st for _, _, st, now in cells) and b3 == b4d == "PROVED on QB and RL"   # [542; 722]
     # [483: PROVED; 439: DERIVED, a READING at 438]
     ok.append(c9); say("K9 every cell's row at its stated status; B3 and B4d DERIVED (439): %s" % c9)
     k = k12()

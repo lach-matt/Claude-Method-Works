@@ -118,6 +118,9 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"4 to 40 seconds in place of 11 hours", 702), (r"three wait on your words", 701),
               (r"three don&#x27;t hold as worded", 701), (r"91 in 100 say where an atom is", 702),
               (r"the write has to be worked again", 702), (r"All 95 rows pass", 705),
+              (r"All 96 rows pass", 722), (r"FACE2s and FACE2 need an argument again", 722),
+              (r"94 stand as worded", 722),
+              (r"Whether the release gets a row of its own", 722), (r"So rows FACE2s and FACE2 have a gap", 722),
               (r"Is it part of the last state \(438\), or motion", 706), (r"until you rule on the count", 706),
               (r"25,000 by the older", 706), (r"Is it state, or motion", 706),
               (r"d\(n\) is the position 2 of your\s+200", 700),
@@ -191,6 +194,10 @@ def waits(aud, rid):
     return sorted(out, key=lambda n: (n != "273", int(n)))
 
 
+RELEASE_CHIPS = {"PROVED on RL": "Passes · on the release", "PROVED on QB and RL": "Passes · on QB and the release",
+                 "PROVED on MB and RL": "Passes · on the field and the release"}
+
+
 def chip(aud, rid, status=None):
     k = klass(aud, rid)
     if k == "ok" and (status or {}).get(rid) == "COMPUTED-THEORIZED":     # [item 534] M: 'label them as computed'
@@ -201,6 +208,8 @@ def chip(aud, rid, status=None):
         return k, "Passes · on the field"
     if k == "ok" and (status or {}).get(rid) == "PROVED on like sides":   # [item 705] M: 'still to derive'
         return k, "Passes · on like sides"
+    if k == "ok" and (status or {}).get(rid) in RELEASE_CHIPS:            # [item 722] M: 'Yes'
+        return k, RELEASE_CHIPS[status[rid]]
     if k == "open" and any("own claim (OPEN)" in x for x in aud[rid]):
         return k, "Open"
     return k, {"ok": "Passes", "def": "Deferred", "open": "Beyond · 273"}.get(k) or \

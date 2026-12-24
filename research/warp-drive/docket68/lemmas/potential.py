@@ -152,6 +152,11 @@ def checks(mut=None):
     return c
 
 
+def selftest():
+    """for the register's own run (722)"""
+    return all(ok for _, ok in checks())
+
+
 def main():
     if "--mutants" in sys.argv:
         ms = [("short", "the course looked at once, late"), ("slow", "an exact place that knows its motion"),

@@ -88,6 +88,8 @@ to warm a copy from rest takes 38 million joules, less than a ten-billionth of t
   since it "cannot exist without the object of which it needs to exist".
 - **"The bulk at position 2"** (240) may be its own stock of matter or the 8D bulk. M said it once. 509 says "its
   matter". No ruling forbids that the README reaches the parts through the bulk.
+  *[Item 722 (`BULKWAY-722.md`): the way through the bulk is worked and doesn't help. It is short and no quicker, and
+  the mouth stays as small. The copy's matter is position n's own by M's 148, 230 and 509.]*
 
 ## 6. What it means for the register
 
@@ -102,6 +104,8 @@ to warm a copy from rest takes 38 million joules, less than a ten-billionth of t
   short. Each has to be read again before any label moves.
 - **The board's proposal,** M's to decide: give the release a row of its own, computed · theorized, with that step
   named, and let the rows that need it say so. That is how M had it with the bounce (542) and the magnetic field (705).
+  *[Item 722: M said yes. The row is RL, computed · theorized, and 16 rows name it (`lemmas/RELEASE-PROOF.md`,
+  `RELEASE-ROWS-722.md`).]*
 
 ## 7. How it was tried
 

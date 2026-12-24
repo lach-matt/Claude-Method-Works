@@ -221,7 +221,7 @@ CELLS = (("before the opening", "B7", "COMPUTED-THEORIZED"),   # [705: M-FIELD-R
          ("the opening", "ARRIVALs", "PROVED on MB"), ("the hold", "O3s", "PROVED on MB"),
          ("the write", "WRITEs", "PROVED on MB"),
          ("the interior", "O1cs", "PROVED on QB"), ("no singularity on the passage", "O1bs", "PROVED on QB"),   # [542]
-         ("our face's closing", "CLOSEs", "PROVED on MB"), ("the far boundary", "FARs", "PROVED"),   # [item 354]
+         ("our face's closing", "CLOSEs", "PROVED on MB and RL"), ("the far boundary", "FARs", "PROVED"),   # [item 354]
          ("the bulk's law", "B8", "COMPUTED-THEORIZED"),
          ("the near bulk", "B2ts", "PROVED"))   # [item 356: split by end; 478: proved]
 
@@ -453,8 +453,9 @@ def checks(o):
     # [item 439: all four DERIVED (settle_arrival A6), the opening's cell ARRIVALs DERIVED; READING before]
     # [item 483: all four PROVED, 273 computed from the five-dimensional quantum dynamics (transition5q)]
     # [item 542: M-PROVED-ON-QB -- the four, the interior and the passage's regularity rest on QB: "PROVED on QB"]
-    add("D10 every cell's row in the register with the status stated; B3, B4d, B3s and B4ds PROVED on QB there (542)",
-        e["ok"] and e["b3"] == e["b4d"] == "PROVED on QB" and e["b3s"] == e["b4ds"] == "PROVED on QB")
+    add("D10 every cell's row in the register with the status stated; B3, B4d, B3s and B4ds PROVED on QB there (542), "
+        "and on RL (722)",
+        e["ok"] and e["b3"] == e["b4d"] == e["b3s"] == e["b4ds"] == "PROVED on QB and RL")
     f = o["d13"]
     add("D13 (item 352) the Vaidya Kretschmann exactly 72 mu^2/r^8, no term in mu'; 72/mu^2 on r^2 = mu; Planckian at "
         "2.91 l5; the core 6.3e-3 of the face at the example", f["exact"] and f["trap"]

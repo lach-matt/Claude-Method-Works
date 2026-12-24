@@ -11,7 +11,7 @@ PREMISES, each named where it is used (none is proved here):
   (F)  the glow has observables of its own that commute with what stays (the radiation's algebra, without the
        Hamiltonian).  Reading A (islands) takes it; reading B (information always outside) grants it for that
        algebra only, and denies it for the full outside (2002.02448, 2602.06543, 2606.09346, READ).
-  (X)  nothing crosses to position 2 after the release (CLOSEs, PROVED; FACE2s, PROVED on QB).
+  (X)  nothing crosses to position 2 after the release (CLOSEs, PROVED; FACE2s, on QB; both on RL too since 722).
   (T)  typicality: the hole stirs what it holds before it radiates (Page's premise).  Used only where marked.
   (P)  the glow that leaves during the write is paired with the hole (I3-PROOF P4, i3_info I4).
 

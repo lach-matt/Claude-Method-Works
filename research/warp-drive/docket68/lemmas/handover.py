@@ -227,6 +227,11 @@ def checks():
     return c
 
 
+def selftest():
+    """for the register's own run (722)"""
+    return all(ok for _, _, ok in checks())
+
+
 def main():
     if "--mutants" in sys.argv:
         ms = [("kinds", "the plane's kinds of the duality counted as no help at all, "

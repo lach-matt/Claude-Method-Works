@@ -298,7 +298,9 @@ def checks(say=print):
     chk("K12 the page: its last table has the %d rows in the register's order; %d lines outside tables"
         % (len(first[start:]), sum(1 for ln in page if not ln.startswith("|"))),
         first[start:] == [k for k, _ in reg] and sum(1 for ln in page if not ln.startswith("|")) <= 185)
-    is_now = {n.split()[0]: s_ for _, n, s_, _ in wt.LEMMAS_NOW}
+    # [item 722] the release's label came later and beside these: 'PROVED on RL' was PROVED, 'PROVED on MB and RL' on MB
+    is_now = {n.split()[0]: "PROVED" if s_ == "PROVED on RL" else s_.replace(" and RL", "")
+              for _, n, s_, _ in wt.LEMMAS_NOW}
     on = {k: sorted(r["row"] for r in rows if k in r["hangs_on"] and r["status_now"] == "PROVED") for k in hang}
     k13 = (sorted(k for k, s_ in is_now.items() if s_ == "PROVED on MB") == on["MAG"]
            and is_now["MB"] == "COMPUTED-THEORIZED"

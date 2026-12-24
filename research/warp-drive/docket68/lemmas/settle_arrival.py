@@ -186,9 +186,8 @@ def _register():
 def a6():
     reg = _register()
     want = "READING" if "status" in MUT else "DERIVED"
-    return {k: reg.get(k) for k in SETTLED}, all(   # [705: on MB]
-        reg.get(k) in ("DERIVED", "PROVED", "PROVED on QB", "PROVED on MB")
-                                                    for k in SETTLED) and \
+    fine = ("DERIVED", "PROVED", "PROVED on QB", "PROVED on MB", "PROVED on QB and RL")   # [705: on MB; 722: and RL]
+    return {k: reg.get(k) for k in SETTLED}, all(reg.get(k) in fine for k in SETTLED) and \
         want == "DERIVED"                                               # [item 478: ARRIVALs, ARRIVAL proved]
 
 

@@ -223,6 +223,12 @@ the bulk's magnetic field of 676, added beside QB, COMPUTED-THEORIZED with its c
 nine rows PROVED on MB (O3s, O3gs, WRITEs, ARRIVALs, CLOSEs, E1us, E1xs, CLOSE, E1u); O3, WRITE and GMID PROVED on
 like sides; B7, I1 and B8 COMPUTED-THEORIZED (lemmas/RULED-PROOF.md).  No row's words change.  96 rows: 51 PROVED, 16
 PROVED on QB, 9 PROVED on MB, 3 PROVED on like sides, 6 DEFINITION, 11 COMPUTED-THEORIZED.]
+[Item 722: the README's release at position n gets a row of its own (M: 'Yes'; HANDOVER-721.md section 6).  RL, beside
+QB and MB, COMPUTED-THEORIZED with its complete proof (lemmas/RELEASE-PROOF.md); the 16 rows that need it say so
+(RELEASE-ROWS-722.md): E1x, E2us, E2u, E2xs, E2x, E3 and R5 PROVED on RL; FACE2s, FACE2, B3s, B3, B4ds and B4d PROVED
+on QB and RL; CLOSEs, CLOSE and E1xs PROVED on MB and RL.  No row's words change.  97 rows: 44 PROVED, 10 PROVED on QB, 6
+PROVED on MB, 3 PROVED on like sides, 7 PROVED on RL, 6 PROVED on QB and RL, 3 PROVED on MB and RL, 6 DEFINITION, 12
+COMPUTED-THEORIZED.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -2820,6 +2826,84 @@ LEMMAS_NOW = [(c, NAME_721.get(n.split()[0], n), s_, t + (
         WAS_721[n.split()[0]].split(" ", 1)[1], NOTE_721[n.split()[0]])
     if n.split()[0] in NAME_721 else "")) for c, n, s_, t in LEMMAS_NOW]
 CURRENT_BASIS.update(BASIS_721)
+# [Item 722] M: "Yes" (M-RELEASE-ROW), to the README's release at position n getting a row of its own,
+# computed-theorized, with the rows that rest on it saying so.  16 rows need it by 702's test, whether the row still
+# stands without it, read row by row (RELEASE-ROWS-722.md).  Nine rested on QB or MB already and now name both.  No
+# row's words are changed.
+RL_ROW = ('N', "RL the README's release at position n that M ruled at 432 (2), as far as it is computed: held whole "
+               "and let go at the write's end, the README fits position n's face exactly; that face stays white in "
+               "empty space for 35.8 clocks of r_h/c for the example README, 66 to 67 for a body and 620 clocks of "
+               "GM/c^3 at the Earth cap; and three general limits on bits do not forbid that it is out by then "
+               "(release_proof)",
+          "COMPUTED-THEORIZED",
+          "item 722 (M: 'Yes').  Complete proof lemmas/RELEASE-PROOF.md (M-CT-PROOF).  Theorized, named: that the "
+          "README is out of position n's face, whole, before that face stops being white.  Nothing known carries it: "
+          "in all the white time every known kind of particle and the bulk's own waves together bring out 5 in a "
+          "million of a body's bits (handover C13).  No law was found that forbids it for a white hole.  One "
+          "published bound would for anything that holds itself together and is as full as it can be, S r_h/c before "
+          "its bits even start to come out, 490 s to 3.4 h for a body (Dvali 2021, READ; orders of magnitude, and "
+          "white holes not named).  The count was 490's (face2_hold K2), withdrawn at 491 for having our energy "
+          "leave there; it does not ask whose energy it is.  Not in the row: how long the release takes, what "
+          "carries it, and how the README gets from the face to the parts of the copy (HANDOVER-721.md, "
+          "BULKWAY-722.md).  The hole at position n is QB's")
+WHY_722 = {
+    "FACE2s": ("The release whole at the write's end: face2_release V5 shows that the README fits, and not that "
+        "anything takes it out.  V1 to V4 stand without RL.  At most 2 r_h/c is the time the README's last part "
+        "takes across the inside; how long it takes to be out is not worked out, and RL gives only how long it may"),
+    "FACE2": ("As FACE2s; its 4 clocks of GM/c^3 are the time across the inside, and the face stays white for "
+        "620"),
+    "B3s": ("A complete bulk has a piece at position n's face (b4d_small D5, D10); with the README not out when "
+        "the white ends, the record has nothing for that piece"),
+    "B3": ("A complete bulk has a piece at position n's face (b4d_large K9), as in B3s"),
+    "B4ds": ("Its closing has position n's face in it, open for a short time and shrinking as it releases "
+        "(b4d_small D5, D16).  With the README not out when the white ends, nothing says that the closing stays "
+        "regular there"),
+    "B4d": ("As B4ds: its closing takes position n's face as open exactly while the README is within it "
+        "(b4d_large K5)"),
+    "CLOSEs": ("Its second half only: position n's face closes as the README's last part leaves it (390).  Our "
+        "face's half stands without RL"),
+    "CLOSE": ("Its second half only, as in CLOSEs"),
+    "E1xs": ("Its last clause only, that the README crosses, whose ground is that it emerges whole there.  That "
+        "nothing of our E crosses stands without RL"),
+    "E1x": ("Its last clause only, as in E1xs"),
+    "E2us": ("At its closing means that the README has left (390); with the README still in it the face ends "
+        "another way, and what becomes of the energy is not worked out"),
+    "E2u": ("As E2us"),
+    "E2xs": ("As E2us, and the build uses that energy"),
+    "E2x": ("As E2xs"),
+    "E3": ("The sums stand; that the closing's energy goes into position n and the build uses it needs the "
+        "closing"),
+    "R5": ("The README's arrival sets the build going (r5_build R5b).  From the face on to the parts of the "
+        "copy is a further step, which RL does not cover and no row has"),
+}
+NOTE_722 = "  [Item 722] %s (M: 'Yes'): the row needs the README out of position n's face, and that is RL's (" \
+           "RELEASE-PROOF.md).  %s"
+STATUS_BEFORE_722 = {n.split()[0]: s_ for _, n, s_, _ in LEMMAS_NOW}
+_rows_722 = []
+for c, n, s_, t in LEMMAS_NOW:
+    k = n.split()[0]
+    if k in WHY_722:
+        s_ = "PROVED on RL" if s_ == "PROVED" else s_ + " and RL"
+        t = t + NOTE_722 % (s_, WHY_722[k])
+    if k == "R1":
+        t = t + ("  [Item 722] M's definition, unchanged.  What realizes it, released whole at the write's end, "
+                 "has RL's named step in it")
+    _rows_722.append((c, n, s_, t))
+    if k == "MB":
+        _rows_722.append(RL_ROW)
+LEMMAS_NOW = _rows_722
+RESTS_ON_NOW.update({k: (RESTS_ON_NOW[k] + " RL") if k in RESTS_ON_NOW else "RL" for k in WHY_722})
+RESTS_ON_NOW["RL"] = "QB"
+CURRENT_BASIS["RL"] = ("RELEASE-PROOF.md parts 1-5 (release_proof P1-P5): the white time ln(2 E/one clock's glow) "
+                       "(face2_open W4, handover C7, C8); the README fits, N ln2 = A/(4 l5^3) exactly (face2_release "
+                       "V5); nothing ordinary turns a small face black meanwhile, and a large one stays white 250 to "
+                       "550 clocks in ordinary surroundings; Bekenstein's limit gives 1.5 N and the covariant one N "
+                       "at r_h, and Bousso's of 2016 (READ), which counts no kinds, asks for 2.67 clocks of r_h/c at "
+                       "the small end and 8 of GM/c^3 at the large, if it holds at such a hole, the board's step -- "
+                       "theorized: that the README is out of the face, whole, before it stops being white")
+for _k in WHY_722:
+    CURRENT_BASIS[_k] += "; the README's way out of position n's face RL's (722)"
+CURRENT_BASIS["R1"] += "; its release RL's, one step theorized (722)"
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [
@@ -3063,7 +3147,11 @@ def lemma_selftests():
               # item 701: the four rows M reworded, and B7's second half
               "three_rows.py", "b7_join.py", "alike_sides.py",
               # item 705: the field's row, the sharing's count, and the holder of a large hole
-              "field_proof.py", "whole_write.py", "i3_free.py", "o3_hold.py", "charges_in.py", "mouth_charge.py"):
+              "field_proof.py", "whole_write.py", "i3_free.py", "o3_hold.py", "charges_in.py", "mouth_charge.py",
+              # item 722: the release's row; and eight scripts the rows' words cite since 696, 702, 720 and 721, which
+              # pass_audit P1 found missing here
+              "release_proof.py", "face2_hold.py", "odd_motion.py", "one_g5.py", "trip_702.py", "write_massless.py",
+              "potential.py", "handover.py", "mouth_light.py"):
         mod = _load(os.path.join(HERE, "lemmas", f), "wt_" + f[:-3])
         with contextlib.redirect_stdout(io.StringIO()):
             out[f] = mod.selftest()
@@ -3132,12 +3220,15 @@ def report(d):
     counts = {k: sum(1 for l in LEMMAS_NOW if l[2] == k) for k in ("DERIVED", "DEFINITION", "PROVED", "READING",
                                                                      "NATURE", "OPEN", "COMPUTED-THEORIZED",
                                                                      "PROVED on QB", "PROVED on MB",
-                                                                     "PROVED on like sides")}
-    print("\n%d lemmas: %d PROVED, %d PROVED on QB (542), %d PROVED on MB and %d on like sides (705), %d DERIVED from "
+                                                                     "PROVED on like sides", "PROVED on RL",
+                                                                     "PROVED on QB and RL", "PROVED on MB and RL")}
+    print("\n%d lemmas: %d PROVED, %d PROVED on QB (542), %d PROVED on MB and %d on like sides (705), %d PROVED on RL, "
+          "%d on QB and RL and %d on MB and RL (722), %d DERIVED from "
           "your more basic rulings, %d PROVED under a "
           "named board READING, %d your DEFINITIONS, %d NATURE, %d COMPUTED-THEORIZED (534, 538), %d OPEN" % (
               len(LEMMAS_NOW), counts["PROVED"], counts["PROVED on QB"], counts["PROVED on MB"],
-              counts["PROVED on like sides"], counts["DERIVED"], counts["READING"],
+              counts["PROVED on like sides"], counts["PROVED on RL"], counts["PROVED on QB and RL"],
+              counts["PROVED on MB and RL"], counts["DERIVED"], counts["READING"],
               counts["DEFINITION"], counts["NATURE"], counts["COMPUTED-THEORIZED"], counts["OPEN"]))
     print("   the record's register through item 247 (LEMMAS, kept): %d rows, %d OPEN; superseded since: %s"
           % (len(LEMMAS), len(d["t2_record"]["open"]), ", ".join(r[1].split()[0] for r in SUPERSEDED_NOW)))

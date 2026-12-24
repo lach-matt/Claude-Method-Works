@@ -338,6 +338,9 @@ each carries. For each, what is missing is named, and so is what would supply it
    *[Item 721 (`HANDOVER-721.md`): nothing known can bring the README out of position n's mouth in the time its face
    lasts. No law was found that forbids it. Rows FACE2s and FACE2 have shown only that it fits. Six more rows say what
    they take as given, or what part of the energy goes into the bulk.]*
+   *[Item 722 (`BULKWAY-722.md`): the README's release at position n has a row of its own, RL, with one step
+   theorized: that it is out before the far face ends. Sixteen rows name it. The way through the bulk is short but not
+   quick, and leaves the mouth as small, so the bulk isn't the missing carrier.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

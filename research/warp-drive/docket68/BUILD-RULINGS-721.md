@@ -197,6 +197,9 @@ open.
 8D bulk? And one more: may the README be taken in first and the copy set going after, as "read first, then executed" has
 it, with "likely instantaneous" said of the setting going?
 
+*[Item 722: not asked. M has answered most of it at 137, 148, 230 and 509: the matter is position n's own
+(`BULKWAY-722.md`, section 7).]*
+
 ## 10. What broke while I checked
 
 - 136 E was in the brief as a ruling on the build. It answered how long the corridor must last.

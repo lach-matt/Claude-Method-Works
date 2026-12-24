@@ -342,6 +342,11 @@ def checks(o):
     return r
 
 
+def selftest():
+    """for the register's own run (722)"""
+    return all(x[3] for x in checks(compute()))
+
+
 def main():
     if "--mutants" in sys.argv:
         good = 0
