@@ -353,6 +353,8 @@ each carries. For each, what is missing is named, and so is what would supply it
    *[Item 726 (`ONE-OBJECT-726.md`): which face is black and which is white is set by the README's direction of
    travel, ours always black and position 2's always white. In empty space position n's face never turns black, in the
    model. It burns off in a burst some 130 clocks after it begins.]*
+   *[Item 727 (`CORRIDOR-8D-727.md`): the corridor in all eight dimensions. For empty space, five-dimensional gravity
+   is an exact piece of the 8D law. Of 84 open points two close and 21 move, and five new ones open.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

@@ -147,7 +147,7 @@ row("G2", "E(N) as a formula, machine-checked, under the reading G5 = G ell")
 row("G3", "the horizon's count of bits turned into a radius at each end", flags=["middle"], note=MID)
 row("H1", "the area law: a horizon holds its area over 4 ln2 cells in bits (published; computed at both ends)")
 row("H3", "an identity between two ways of writing the same constants")
-row("H2", "270's one null surface on the one-way object; equal mass of the two faces from the bounce",
+row("H2", "270's one-way object, its two faces mirrored across the bounce (727); their equal mass from the bounce",
     note="written for one G5 on both faces (brief 4)")
 row("H2tu", "the hole cut by our plane through its middle", flags=["middle"],
     note=MID + ": a knock y changes the trace by y^2/2 only (684)")

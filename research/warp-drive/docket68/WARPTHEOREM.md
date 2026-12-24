@@ -162,7 +162,22 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 726 (one object, black from here and white from there).** You adopted 725's words, sent us
+**Where it stands, at item 727 (the corridor in all eight dimensions).** You adopted H2's words, and asked to see the
+corridor in eight dimensions and which gaps that closes.
+- **It has an exact form there** (`CORRIDOR-8D-727.md`). Set any empty five-dimensional shape at every depth of your
+  three walls (638), and it obeys the classical 8D law. No row's claim changes.
+- **Neither the bulk's pull nor a spinning hole can hold the early corridor,** if the hole closes off along the walls
+  (`HOLD-8D-727.md`). Your 117, 120, 328, 484 and 684 set the conditions. The bounce (273) is the one place on the way
+  where null energy seems to break.
+- **Of 84 open points two close, 21 move and 56 stay** (`GAPS-8D-727.md`). Five are the closed question's. The three
+  walls gather light by themselves, and half of like sides follows. The bounce gets harder: it has to go over as one
+  along the walls' depth too.
+- **It doesn't help the release.** One clock at every depth.
+- **Put to you:** a row for the exact 8D form.
+- **New and open:** what changes our plane into position n's. Ours runs through the hole and out on the far side, and
+  you have position n keep its own gravity (684). And how the hole ends along the walls.
+
+**Where it stood at item 726 (one object, black from here and white from there).** You adopted 725's words, sent us
 back to the early works, and gave the rule for the faces.
 - **Your rule is in clause (O), and it is exact** (`ONE-OBJECT-726.md`). A hole that stands still has no colour of its
   own. The README's direction of travel gives it: position 1's face is always black, position 2's always white.
@@ -3419,6 +3434,17 @@ skeptic changed nine things.
   Einstein-Rosen bridge read one way).
 - **The record's 66 clocks sharpened** (`FACE-END-726.md`): that figure took the README as one lump.
 
+**Item 727: the corridor in all eight dimensions** (`CORRIDOR-8D-727.md`; `corridor_exact8.py` 7/7, mutants 5/5;
+`corridor_8d.py` 13/13, 4/4; `bounce_8d.py` 10/10, 10/10; `hold_8d.py` 19/19, 9/9; `gaps_8d.py` 17/17, 10/10;
+`lit_8d.py` 26/26, 3/3). Five helpers. A skeptic had fourteen things changed.
+- **M-WORDS-H2, M-CORRIDOR-IN-8D.** H2 reads "as the two faces of one object, each the other's mirror across the
+  bounce". 97 rows, no status moved.
+- **The first draft had five gaps closed.** The skeptic showed that two are. The answer on the early corridor hangs on
+  the hole's far edge, and the one on position n's bulk gravity would hand it our plane as well.
+- **A published 8D corridor with positive energy** (`LITERATURE-8D-727.md`; hep-th/9410073) solves the equations. It
+  has no room for bits and no end along the walls, so it isn't ours.
+- **The theorem's paper was read at source** (0808.3233v2, page 2): dimension three and up.
+
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
 withdraws its own word "free": ℓ is not yet fixed, which is a statement about the board, not the theory. No runs.
@@ -5198,7 +5224,7 @@ owners are in the instrument. An "s" on a row's name marks the small end's row, 
 `ROWS-720.md`): 17 rows' words and 27 rows' current basis. No status moved.]* *[And at item 721, with six more
 (M-SIX-ROWS).]* *[And at item 722, with RL and the 16 rows that
 name it (M-RELEASE-ROW).]* *[And at item 726, with M's words for
-the release and the bounce (M-WORDS-725).]*
+the release and the bounce (M-WORDS-725).]* *[And at item 727, with H2's words (M-WORDS-H2).]*
 
 | clause | lemma | status | rests on | current basis |
 |---|---|---|---|---|
@@ -5207,7 +5233,7 @@ the release and the bounce (M-WORDS-725).]*
 | G | G3 the horizon's size is fixed by N: r_h at the small end, r0 = 2m at the large; between them the family's own radius, one member for each N (GMID) | proved | M1s G0s GMID | r_h from C2 R1's count (verified 258), r0 = 2m on C3 (verified 261); the family's radius between them (GMID), unique at the small end (G0s) |
 | H | H1 the horizon holds N bits: 2 pi^2 r_h^3 = 4 N ln2 l5^3 at the small end, 4 pi r0^2 = N A_bit at the large | proved | -- | the area law: hcount_cypher and area_law5 (C2 verified, 258) at the small end, exactE's identity at the large; held in the mean during the write (passage_est Q6) |
 | H | H3 the gravity-first basis: c = (G hbar/l_P^2)^(1/3) on the plane and (G5 hbar/l5^3)^(1/3) in the bulk, one value; a bit takes 4 ln2 cells of the resolution unit at either end, l_P^2 on the plane and l5^3 in the bulk; the basis moves no figure and prefers no triple (t5_gravity_first) | proved | -- | t5_gravity_first K2-K7: c = (G hbar/l_P^2)^(1/3) and (G5 hbar/l5^3)^(1/3), one value through G5 = g G ell (exact); the bit's 4 ln2 l_P^2 and 4 ln2 l5^3 (exactE, area_law5 A1); the constants paper's Theorem 2 and Proposition 4 (READ) -- an identity, item 627 |
-| H | H2 our face and position 2's face hold the README as one null surface | proved on qb | QB | 270 (a): U = 0, our black-hole face and position 2's white-hole face; their equal mass by unitarity with time-reversal symmetry (bounce_qm Q6, bounce_close C3) -- on QB |
+| H | H2 our face and position 2's face hold the README as the two faces of one object, each the other's mirror across the bounce | proved on qb | QB | 270 (a), 273: our black-hole face and position 2's white-hole face, the README's count held on each; time turned round takes the one to the other, QB's mean shape being even in the bounce's own time (one_surface U7); their equal mass, where position n's gravity is ours (240), by unitarity with time-reversal symmetry (bounce_qm Q6, bounce_close C3) -- on QB |
 | H | H2tu within one universe the horizon's trace on each plane is r = r_h | proved | M1s | rows_small H2tu-s (C7 verified); at the large end r = 2m on C3 (verified 261), the horizon's area 0.062 (ell/r0)^2 above 4 pi (2GM/c^2)^2, so its areal radius 0.031 (ell/r0)^2 above 2GM/c^2 (m1_large M4) |
 | H | H2txs between universes position 2's horizon holds the README at its own bit area, at the small end | proved | M1s M1P2xs | copy_p2 C1 (240): position 2's horizon at its own bit area; at the small end the construction's single chart (c7_oneway V12 (Q3)); M1P2xs for the size only, and not for how long the face lasts (RELEASE-ROWS-725) |
 | H | H2tx between universes position 2's horizon holds the README at its own bit area, at the large end | proved | M1P2x | copy_p2 C1 at its own bit area, capacity N in every position 2 (m1p2x_large Y8), on M1P2x; M1P2x for the size only, and not for how long the face lasts (RELEASE-ROWS-725) |

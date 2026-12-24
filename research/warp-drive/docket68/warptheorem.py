@@ -239,6 +239,7 @@ fifth step, the whole inside as one.  Z3bs, Z3b and Z3q: the mass comes back in 
 O1bs, O1b: of the mean shape.
 The faces' colours are the README's direction (M, 726).  97 rows: 42 PROVED, 9 PROVED on QB, 6 PROVED on MB, 3 PROVED on
 like sides, 9 PROVED on RL, 7 PROVED on QB and RL, 3 PROVED on MB and RL, 6 DEFINITION, 12 COMPUTED-THEORIZED.]
+[Item 727: H2's words, the two faces of one object (M: 'Yes'; ONE-OBJECT-726.md).  No status moves.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -3028,6 +3029,19 @@ CURRENT_BASIS["H2txs"] += "; M1P2xs for the size only, and not for how long the 
 CURRENT_BASIS["H2tx"] += "; M1P2x for the size only, and not for how long the face lasts (RELEASE-ROWS-725)"
 assert not [k for k, b in CURRENT_BASIS.items()
             if any(x in b for x in ("at most 2 r_h/c", "at most 4 clocks", "at most e at"))]
+# [Item 727] M: "Yes" (M-WORDS-H2).  On today's corridor the two faces are two surfaces with the bounce between them; one
+# null surface was the still hole's (270 (a)) and the early object's (ONE-OBJECT-726.md, one_surface.py U7).
+NAME_727 = {"H2": "H2 our face and position 2's face hold the README as the two faces of one object, each the other's "
+                  "mirror across the bounce"}
+NAME_BEFORE_727 = {n.split()[0]: n for _, n, _, _ in LEMMAS_NOW}
+LEMMAS_NOW = [(c, NAME_727.get(n.split()[0], n), s_, t + (
+    "  [Item 727] M: 'Yes'.  The faces are two surfaces with the bounce between them; the words before: '%s'" % (
+        n.split(" ", 1)[1]) if n.split()[0] in NAME_727 else "")) for c, n, s_, t in LEMMAS_NOW]
+CURRENT_BASIS["H2"] = ("270 (a), 273: our black-hole face and position 2's white-hole face, the README's count held on "
+                       "each; time turned round takes the one to the other, QB's mean shape being even in the bounce's "
+                       "own time "
+                       "(one_surface U7); their equal mass, where position n's gravity is ours (240), by unitarity "
+                       "with time-reversal symmetry (bounce_qm Q6, bounce_close C3) -- on QB")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [

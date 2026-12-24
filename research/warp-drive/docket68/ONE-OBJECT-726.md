@@ -145,6 +145,7 @@ some 24 to 27 powers of ten. A face that doesn't glow comes close, for the short
   object, and of a still hole without the bounce (270 (a)). On today's corridor they are two surfaces. Better: "our
   face and position 2's face hold the README as the two faces of one object, each the other's mirror across the
   bounce". Its status stays: proved on QB.
+  *[Item 727, M: "Yes". These words are in the register.]*
 - **Not proposed.** Bringing the one surface back as the theorem's corridor. It would undo 232 (2), 251, 273, 282 and
   the closing by glow of 336, and it has no bulk yet.
 - **Owed.** Four scripts still test position n's face for two clocks and not for a write: `stability.py` S6,
@@ -154,7 +155,10 @@ some 24 to 27 powers of ten. A face that doesn't glow comes close, for the short
 
 - **A bulk for the one surface, in all eight dimensions.** Does the bulk's own pull bend light outward around a hole
   this small, as it did in the early work? This decides whether the early object can come back.
+  *[Item 727 (`HOLD-8D-727.md`): no, if the hole closes off along the walls. A bulk that keeps null energy can't hold
+  it, in any number of dimensions.]*
 - **Spin.** Whether a spinning hole could be the one surface, with nothing added. Not worked in five dimensions.
+  *[Item 727 (`HOLD-8D-727.md`): no. Our plane's mirror allows no spin into the depth.]*
 - What makes the throat follow the mouth as the README goes in.
 - What holds our hole during the write, and closes it after, if it doesn't glow.
 - What a white face that glows does after 64 clocks.
