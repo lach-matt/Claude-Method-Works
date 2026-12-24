@@ -93,7 +93,8 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"By your 163 the hole\s+holds whatever falls in", 679), (r"No row says how\.", 679),
               (r"On its plane it has nowhere to come from", 679), (r"and nothing at position 2 accounts for it", 679),
               (r"as matter that conducts, and no row has that yet", 680), (r"so this is a proposal", 680),
-              (r"matter may fall in with the README, which waits", 680))
+              (r"matter may fall in with the README, which waits", 680),
+              (r"The work since 675 brings it closer", 683), (r"no longer a limit", 683))
 
 
 def words():

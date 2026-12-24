@@ -200,7 +200,10 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   the README has none. M's rule rests on the earlier work: an object can't go through as matter unless exotic matter
   holds a passage open as wide as itself. In a held corridor magnetism can carry nearly all of that load. In the
   passage here the bounce does the crossing, and magnetism keeps the hole on our plane. Whether the magnetic charges,
-  which have rest mass, may sit on the hole waits on M.]*
+  which have rest mass, may sit on the hole waits on M.]* *[Item 683 (`CORRIDORS-683.md`): the theorem has one corridor
+  with two destinations, a second universe (454) or a place in ours, and M puts the trip within ours after the current
+  one. The magnetic corridor is another object, set aside at 446. Exotic matter is not a thing in the bulk: it is how
+  gravity's leak reads from inside our plane, and along every light ray the bulk pays it back exactly.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.
@@ -229,7 +232,8 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
 The register proves a passage. The travel story around it rests on these, roughly in order of how much of the story
 each carries. For each, what is missing is named, and so is what would supply it.
 
-1. **Where the traveller arrives, within our own universe.** This carries the most. A trip from Earth to Proxima
+1. **Where the traveller arrives, within our own universe.** *[Item 683: M puts this after the current corridor.]*
+   This carries the most. A trip from Earth to Proxima
    is within one universe. There the 26 constants are the same at both ends, so the lattice gives position 2 the same
    address as position 1. The record puts position 2 where position 1 is while the corridor exists (126, 127).
    Distance is irrelevant (101 (7)), and the address is exact to the user's input (119). Yet no row turns an input
@@ -255,7 +259,8 @@ each carries. For each, what is missing is named, and so is what would supply it
 6. **Is it travel?** What arrives is a copy built to the README (86: "if the original matter did not travel, a copy").
    The identity core is one of five counts (H-WHICH-COUNT). *Missing:* nothing the math can supply. The narrative
    should say plainly that the theorem proves a transmission and a reconstruction.
-7. **The way back.** The corridor is one way in every aspect (276). A return is a second trip from position 2.
+7. **The way back.** The corridor is one way in every aspect (276). *[Item 671: 276 is about the README's passage. The
+   corridor itself can be two-way.]* A return is a second trip from position 2.
    *Missing:* nothing new, but the narrative should state it.
 8. **The quantum step.** The crossing rests on QB, untested physics. *Missing:* nothing computable. The narrative
    should name it as the one place the trip leaves established physics.

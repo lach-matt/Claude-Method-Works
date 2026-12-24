@@ -73,7 +73,7 @@ and I never asked again what your rule needs there.
 |---|---|---|
 | getting across | exotic matter holds the passage open | the quantum bounce (273). No exotic matter, and no magnetism |
 | keeping a small hole on our plane | not seen until 671 | **magnetism** (674 to 679) |
-| holding a corridor open, so it doesn't close | exotic matter | **magnetism, and a sliver of quantum energy** (Maldacena and Milekhin 2020, READ at 445) |
+| holding a corridor open, so it doesn't close. Our passage has no such job | exotic matter | **magnetism, and a sliver of quantum energy** (Maldacena and Milekhin 2020, READ at 445) |
 
 **Magnetism can't be exotic matter by itself** (computed, exact). Exotic means that something's weight and its push
 along a line add up to less than nothing. For a magnetic field they add up to exactly nothing along its lines, however
@@ -90,6 +90,10 @@ fields around the lines.
 
 **You said this early on:** "I seriously believe that what we need doesn't involve exotic matter. It requires
 naturally occurring energies/fields" (`entangle.py`). For this kind of corridor that is right.
+
+*[Item 683 (`CORRIDORS-683.md`) corrects the rest of this section. You had asked this at 493 to 495, and set that
+corridor aside at 446 ("- no"). The field you ruled at 676 keeps light on our plane, which is the opposite of what it
+needs, so the current work does not bring it closer. And more than three things stand in the way.]*
 
 **The current work brings it closer.** At 445 the board listed two things such a corridor needs and the record lacked.
 One was a magnetic field in the bulk, which you ruled at 676. The other was a pair of mouths with opposite charges,

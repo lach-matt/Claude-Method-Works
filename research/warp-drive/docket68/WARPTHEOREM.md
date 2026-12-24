@@ -153,7 +153,23 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 682 (what matter is, and what magnetism replaces).** You asked for matter to be defined, with
+**Where it stands, at item 683 (one corridor or two, and exotic matter from the bulk).** You noted that a corridor within
+our universe comes after the current one, and asked whether there are one or two, what sets them apart, and what exotic
+matter looks like in and from the 8D bulk. No status moves.
+- **The theorem has one corridor with two destinations** (`CORRIDORS-683.md`, `lemmas/exotic_view.py`): a second universe
+  (454), or a place within ours (the "within one universe" rows). They differ only at the far end. Within ours, nothing
+  yet says where you arrive.
+- **The magnetic corridor is another object.** You set it aside at 446, and 494 has it as not the theorem's.
+- **Exotic matter is gravity's leak, read from inside our plane.** A body's hole weighs 19 kg, seems to weigh 2.2 × 10¹¹
+  kg close by, and seems to be wrapped in as much of less than nothing. In the bulk nothing is there.
+- **Your coin (117) and pair (183) are exact:** a beam of light is squeezed from
+  the outside directions by just as much as our plane reads it spread.
+- **682 is corrected:** the current work does not bring the magnetic corridor closer.
+- **Not joined:** what "a second universe" is since 671, when position 2 came to share our surface.
+- **Waits on you:** whether the magnetic charges belong to our mouth and are not README (680); and which in-universe
+  corridor comes next.
+
+**Where it stood at item 682 (what matter is, and what magnetism replaces).** You asked for matter to be defined, with
 the README massless and matterless, and whether matter could now cross as the README does (680). You said that your rule
 rests on the earlier work, relativity against wormholes (681), and asked whether the current work changes the picture
 from exotic matter to magnetism (682). No status moves.
@@ -2524,8 +2540,23 @@ magnetism?"). In part. `MATTER-680.md` section 4.
   8.87 mm, and 5 × 10⁻²⁵ at a person's size. A plain wormhole's exotic matter is 0.08 of a hole as wide.
 - **Our passage (computed).** The field that holds a body's hole is 5 × 10⁻¹¹ of its energy.
 - **What stands between (READ in the record).** Both mouths in one universe, against 454; a bulk field that spreads,
-  against 675's; and mouths much wider than ℓ.
+  against 675's; and mouths much wider than ℓ. *[Item 683: and more, by 446 and 493 to 495, which this item missed.]*
 
+**Item 683: one corridor or two; exotic matter from the bulk** (M: "... But now this begs the questions of 1 or 2
+separate corridors? What sets them apart? And what does exotic matter actually look like in/from our current 8D bulk?").
+`CORRIDORS-683.md`; `lemmas/exotic_view.py` (X0-X8, selftest 9/9, mutant 1/1). No register row changed. Two agents
+helped: one searched the record, and one worked the physics blind.
+- **The reading (computed, exact; AGENT, blind).** With f = 1 − (r_h/r)ⁿ our plane reads a weight −(n−1), a push outward
+  +(n−1) and a push sideways −n(n−1)/2, in (r_h/r)ⁿ/r². n = 1 is no leak, 2 one outside direction, 5 four. Outside the
+  hole it comes to −r_h c²/2G for every n above 1.
+- **The bulk (computed, exact).** In five and in eight dimensions the same hole has nothing round it.
+- **The coin (computed, exact; AGENT, blind).** Along a ray outward or round, the plane's reading and the bulk's squeeze
+  from the outside directions, Σ R(k,n,k,n), add to zero.
+- **Not a prop (computed, exact).** Along the way through the reading is zero, not below.
+- **Published (READ).** hep-th/0003061: a negative tidal reading "is the natural case". gr-qc/0212112: the bulk's bending
+  "can be the most natural 'matter' supporting wormholes".
+- **The magnetic corridor's figures (computed on READ relations, 445).** At 8.87 mm: 77 m through as seen outside, mouths
+  at most 24.5 m apart. For a person: 0.16 s by their own clock and 9,800 years outside.
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
 withdraws its own word "free": ℓ is not yet fixed, which is a statement about the board, not the theory. No runs.
