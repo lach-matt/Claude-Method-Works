@@ -111,7 +111,9 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"another model, \w+, is running", 696),
               (r"88 stand, 4 need", 697), (r"What squeezes them</dt><dd>This is open", 697),
               (r"What squeezes the lines (is|to put them in is) (open|still owed)", 697),
-              (r"which\s+slid off at 1\.1 ℓ before", 697), (r"could be sent with filler\.\s+The", 697))
+              (r"which\s+slid off at 1\.1 ℓ before", 697), (r"could be sent with filler\.\s+The", 697),
+              (r"91 stand, 1 needs", 698), (r"O3, the last row that needs an argument", 698),
+              (r"One still needs an argument, O3", 698))
 
 
 def words():

@@ -25,6 +25,11 @@ bulk takes there goes to that cell.]*
 *[Item 697 (`SQUEEZE-697.md`): how the charges get in is worked out, so ARRIVALs, B4ds and B3s stand, with the aim
 taken as given. The tally is 91, 1 and 3. I3, CLOSE and E1u need the word that a large hole's end takes charges.]*
 
+*[Item 698 (`ROCKING-698.md`): O3 stands. Motion that is opposite on the two sides doesn't grow, and none stays put at
+any size from 0.1 to 20 ℓ. WRITE has the same argument now, which the check at rest here did not give it. The
+published stability covers only the round part of the motion that is alike on both sides, less than the tables here
+say. The tally is 92, 0 and 3.]*
+
 | Verdict | Rows |
 |---|---|
 | Don't hold as worded | 2 |

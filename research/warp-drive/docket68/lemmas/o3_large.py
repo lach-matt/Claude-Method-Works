@@ -31,6 +31,9 @@ What this does not claim: gravitational perturbations beyond Figueras and Wisema
 the bulk scalar wave on their five-dimensional hole beyond S6's damping (Schlue's theorem is for Schwarzschild-
 Tangherlini); the interior (O1b, O1c).
 
+[Item 698: motion off our plane, opposite on the two sides, is worked in odd_motion.py; what is read here covers the
+round part that is alike on both sides.]
+
 Imports o3_hold.py, close_large.py, write_large.py, m1p2x_large.py and bulk/stability.py by path.  Stdlib + sympy.
 python3 o3_large.py [--selftest | --mutants]
 """

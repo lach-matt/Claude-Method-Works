@@ -153,7 +153,21 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 697 (what squeezes the magnetic lines into the hole).** You approved working this out. No
+**Where it stands, at item 699 (a large hole on our plane; X17).** You approved work on O3, and asked whether our work
+touches X17. No register row changed.
+- **A large hole comes back** if it is pushed a little off our plane (`ROCKING-698.md`, `lemmas/odd_motion.py`,
+  `lemmas/brane_modes.py`). Nothing opposite on the two sides grows on a hole 1.13 ℓ wide, and none stays put at any
+  size from 0.1 to 20 ℓ, where growth would have to begin.
+- **Rows:** O3 stands and WRITE has the same argument. 92 stand, none needs an argument, 3 don't hold as worded (B4a,
+  B5a, B6).
+- **Corrected:** WRITE was passed at 684 on a check that was not enough for O3.
+- **X17** (`X17-699.md`, `lemmas/x17_place.py`): not ours. None of our fields weighs anything near 17 MeV, and no row
+  depends on it. In your particle index it would share the cell of the photon and the Z.
+- **Open:** how hard a large hole can be knocked; how the charges are made and aimed; what holds a body's hole up; how
+  the device knows which of our matter is shared with which position; how to have a hole that isn't shared with the
+  others.
+
+**Where it stood at item 697 (what squeezes the magnetic lines into the hole).** You approved working this out. No
 register row changed.
 - **Nothing outside has to squeeze them** (`SQUEEZE-697.md`, `lemmas/charges_in.py`). What goes in is charges, and
   each brings its lines along. The hole's gravity and the charges' speed do the squeezing.
@@ -2852,6 +2866,28 @@ register changes.
   then need 1.1 × 10⁵ charges at the most.
 - **Light can't squeeze them (exact; READ, Brownstein 1986, abstract).** ∫(E² − c²B²)d⁴x = 0 for a free pulse, so
   where one is magnetic it is electric elsewhere.
+
+**Item 698: does a large hole stay on our plane** (`lemmas/odd_motion.py`, selftest 10/10, mutants 3/3;
+`lemmas/brane_modes.py`, 3/3 and 2/2; `ROCKING-698.md`). You said "Yes please" to work on O3. No row of the register
+changes.
+- **The split (computed, exact).** With like sides a small disturbance is alike or opposite on the two sides, and the
+  two never mix. The opposite part leaves our plane's own metric and its law untouched at first order.
+- **Real rates (computed, exact at first order).** The energy of motion is ∫N k_ij k^ij + ∮N κ(∂_nζ)², with κ = +3/ℓ
+  on our side of our plane. So it is never below nothing, and growth can't rock.
+- **No growth at 1.13 ℓ (computed).** With growth put in from 0 to 3 of the hole's own steps, in half steps, the
+  lowest level stays at 3 or more over ℓ². The same at 0.36 and 4.1 ℓ at whole steps.
+- **None at rest at any size (computed; AGENT).** The lowest level is 3/ℓ² from 0.107 to 20 ℓ by two codes, because
+  h_ab = D_aD_b t − t g_ab with □t = 5t/ℓ² has that level exactly. Beyond, the published limit has none that is round
+  (READ, 1104.4489).
+- **Alike on both sides (computed).** None with one or two lobes runs away either, up to 4.1 ℓ. The round part is in
+  print (READ, 1105.2558).
+- **What it is not.** First order. A hard knock is open.
+
+**Item 699: X17** (`lemmas/x17_place.py`, selftest 5/5, mutants 2/2; `X17-699.md`). You asked whether our work touches
+the X17 fifth force. Not directly. Our fields leave the range from 500 eV to 1.9 TeV empty at every ℓ in the window,
+and its reach is 1.2 × 10⁻¹⁴ metres against our ℓ of 0.667 nm or more. In the index of the 30 particles it would be
+the third in the cell of the photon and the Z. A lifetime of 4.9 ps (READ, 2612.11335, abstract) means a coupling of
+5.7 × 10⁻⁵, which FASER excludes for the simplest fifth force (READ, 2611.03904).
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

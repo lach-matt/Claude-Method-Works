@@ -139,6 +139,7 @@ rows already take that as given.
   and falls like anything else. An ordinary magnet pulls on 25,000 charges with 10⁻⁴ newtons a tesla, against 190. So the
   device would have to fall with it, as in orbit, or catch it another way.
 - **O3,** the last row that needs an argument.
+  *[Item 698 (`ROCKING-698.md`): it stands. 92 stand, none needs an argument, 3 don't hold as worded.]*
 
 ## 9. Sources
 

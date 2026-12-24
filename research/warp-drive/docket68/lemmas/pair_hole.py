@@ -23,7 +23,7 @@ Three agents in this session found the smallest hole's fall, each by its own rou
   H6 (computed, numerical; deduced) They are held.  Between bulks almost alike a hole 0.48 l wide leans toward the one
      that pulls harder, and stops: our side holds 0.504 of it at 1 : 1.02, 0.545 at 1 : 1.2.  A hole that leans the
      way it is pulled is one that is held.  No static mode appears along either family, so the 2 : 1 holes are held
-     too.
+     too.  [Item 698: that was read off the families having no turn.  For like sides it is computed, odd_motion.py.]
   H7 (computed, numerical; extrapolated) The least hole that stays.  The more unlike the bulks, the more it gives, and
      then it gives way: near 1 : 1.3 for a hole 0.48 l wide, 1 : 1.5 for 0.64 l, and 1 : 2 for about 1.1 l.  At 1.22 l
      the README is 6.8e59 bits and the energy 4e38 J at the new top, 3.6e51 bits and 3e34 J at the floor.  A 70 kg

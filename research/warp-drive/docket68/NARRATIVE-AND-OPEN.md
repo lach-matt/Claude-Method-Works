@@ -246,6 +246,8 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   first falls in by itself. For a body the last of 25,000 needs a push of 210 TeV, and all of them together 0.3
   joules. How they are made and aimed is open. The rows take the aim as given, as they do for the README's own
   energy.]*
+  *[Item 698 (`ROCKING-698.md`): a large hole comes back if it is pushed a little off our plane. O3 stands, and
+  no row lacks an argument now. How hard a large hole can be knocked is open.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

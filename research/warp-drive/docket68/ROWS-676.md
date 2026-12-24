@@ -179,6 +179,7 @@ more.]*
   again with carriers that have no rest mass.]*
   *[Item 697 (`SQUEEZE-697.md`): how they get in is worked out for like sides. No lines have to be squeezed at the
   hole.]*
+  *[Item 698 (`ROCKING-698.md`): O3 stands for like sides.]*
 - The little magnetism that may reach position 2.
 - Whether the charges leave as the hole closes, and what is left at the end.
 - The example README. It needs the hole and our plane solved together, with our plane's thickness in it.
