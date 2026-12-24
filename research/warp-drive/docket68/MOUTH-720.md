@@ -94,6 +94,8 @@ Today WRITEs, B4ds, B3s and ARRIVALs take the aim as given.
 
 Whether the rows name these is M's.
 
+*[Item 721: M, "Yes". WRITEs, ARRIVALs, B4ds and B3s name what they take as given. No status moves.]*
+
 ## 7. What it leaves open
 
 - **How to focus such light.** Its waves have to meet on a spot the size of the hole. The best planned focus for hard

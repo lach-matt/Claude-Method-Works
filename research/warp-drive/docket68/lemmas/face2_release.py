@@ -37,6 +37,8 @@ against M's rulings.  432 (2): the passage is held whole through the write and r
      covariant entropy bound (Bousso, JHEP 07 (1999) 004, READ) at equality, at any duration.  490's lower bound on the
      white phase (face2_hold K2) priced the README as free radiation carrying our energy out of position 2, which 336
      and 386 exclude: withdrawn.
+     [Item 721: V5 shows that the README fits, not that anything carries it out.  K2's count doesn't ask whose energy
+     it is, so it is open again for the README's way out of this face: HANDOVER-721.md, lemmas/handover.py.]
   V6 (deduced) So the math says position 2 needs to be the white hole of our hole's mass that the transition computes.
      Its face opens with the README's release at the end of the write, is open at most 2 r_h/c (4 clocks of GM/c^3 at
      the large end), and closes as the README leaves (390).  Through that period established physics holds it (V3-V4),

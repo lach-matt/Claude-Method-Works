@@ -2742,6 +2742,84 @@ for c, n, s_, t in LEMMAS_NOW:
     _rows_720.append((c, NAME_720.get(k, n), s_, t))
 LEMMAS_NOW = _rows_720
 CURRENT_BASIS.update(BASIS_720)
+# [Item 721] M: "Yes" (M-SIX-ROWS), to WRITEs, ARRIVALs, B4ds and B3s naming what the aim needs, and to E1us and E1u
+# naming the part of our energy that goes into the bulk (MOUTH-720.md section 6, ROWS-720.md).  No status moves.  A
+# skeptic had 'small' taken out, since for a very cold hole it is not, and the calming of the swings put in.
+NAME_721 = {
+    "WRITEs": ("WRITEs the bulk held through the whole write at the small end, its least time with the face at "
+        "its size the balance write, for the example README 2.1e15 to 2.7e15 clocks of r_h/c with light "
+        "alone, nothing with rest mass travelling (386, 491, 680), where every kind of particle together "
+        "would take 8.63e14 clocks of r_h/c (the energy's delivery 9.49 clocks, 437); taking as given that "
+        "the light is sent from all sides to one point, even to 1 part in 100, where it also holds the "
+        "hole once its swings are calmed (720)"),
+    "ARRIVALs": ("ARRIVALs the arrival at the small end: E(N) forms our face as it arrives, all at once; the "
+        "README's bits follow over the write (passage_est), their rebuild at position 2 R5's and E3's; "
+        "taking as given that the energy closes in within about r_h of the point the writing light is sent "
+        "to, and that the hole starts almost at rest there (720)"),
+    "B4ds": ("B4ds the opening and closing evolve regularly in five dimensions at the small end, wherever "
+        "classical GR is kept, and data beyond the opening's causal future join the untouched exterior; "
+        "taking as given that the energy, the charges and the light that writes are sent to one point, the "
+        "hole starting almost at rest there (697, 720)"),
+    "B3s": ("B3s a complete bulk exists at the small end: the one-way object's spacetime, cell by cell (247); "
+        "taking as given, as B4ds does, that what forms and writes the hole is sent to one point (697, "
+        "720)"),
+    "E1us": ("E1us within one universe, our E holds our face and returns to our universe as radiation, but for "
+        "the part that leaves as the bulk's own gravity waves -- no influence back, at the small end"),
+    "E1u": ("E1u within one universe, our E returns to our universe as radiation, with the charges its end "
+        "needs (697), but for the part that leaves as the bulk's own gravity waves -- no influence back, "
+        "at the large end"),
+}
+BASIS_721 = {
+    "WRITEs": ("write_cypher W5; write_massless W3: the balance write with light alone, 2.1e15 clocks at the "
+        "example from a bath of light and 2.7e15 with nothing bounced off, never under 6.9e14 for any "
+        "carrier (8.63e14 by passage_est Q4 with every kind), less with a charge by an estimate (W5), the "
+        "face at its size in the mean; held on our plane by its magnetic charge, MB's (705); the aim "
+        "MOUTH-720.md section 6: light so sent holds the hole (mouth_light, mouth_held, mouth_lines), by "
+        "itself with its charges, its swings to be calmed where it has none; how to focus it so finely is "
+        "taken as given"),
+    "ARRIVALs": ("arrival_small V0-V14 (verified 348): E(N) forms our face as it arrives, all at once; the bits "
+        "over the write (passage_est); held on our plane by its magnetic charge, MB's (705); the aim "
+        "MOUTH-720.md section 6: the hole has to start slower against the light's point than 2e-6 m/s at "
+        "the smallest ell, or 5e-5 m/s with its charges (mouth_light A12); taken as given, and at the "
+        "smallest ell the opening's own grain is already too coarse, by about 2 (estimate)"),
+    "B4ds": ("b4d_small D0-D18: regular wherever classical GR is kept; five Planck-scale places located and "
+        "bounded (M-PLANCK-ENDS) -- on QB; the aim taken as given, WRITEs' and ARRIVALs' (697, 720)"),
+    "B3s": ("b4d_small D10 (351): every cell a row computed, derived, verified or M's; the interior QB's -- on "
+        "QB; the aim taken as given, B4ds's (697, 720)"),
+    "E1us": ("M-ENERGY-STAYS (336): close_small K5, K9 -- our face closes by Hawking emission over the life, "
+        "its energy ours; held on our plane by its magnetic charge, MB's (705); into the bulk goes 0.6 "
+        "percent of the glow for the example README, 0.7 for a body where our plane holds it by itself, "
+        "2e-5 of it for a body with its charges at the largest ell, and as much as 30 percent for a hole "
+        "so cold that only light goes with it, half to each side of our plane on like sides (rows_figures "
+        "R1)"),
+    "E1u": ("M-ENERGY-STAYS (336): close_large L3, L5 -- the large hole's life at least 2.417 N clocks, its "
+        "energy, but for what E1x's basis counts into the bulk, radiated into our universe; held on our "
+        "plane by its magnetic charge, MB's (705); the part into the bulk E1x's: at most 6.3e-5 of the "
+        "glow while the hole is ten ell wide or more, and more from the last part (close_large L3, an "
+        "estimate; rows_figures R2)"),
+}
+NOTE_721 = {
+    "WRITEs": ("The row took the aim as given and said so only in SQUEEZE-697.md. What it takes is named now. "
+        "With its charges the hole calms by itself; without them something has to do it, about six times a "
+        "second. The figures are for a body's hole: 1 part in 100 moves it by a twentieth of its radius, "
+        "and about 1 in 5 throws it out"),
+    "ARRIVALs": ("The charges go in at the same moment and on the same point (697). At the smallest ell the row "
+        "takes as given a start that an estimate says the opening does not give: its own grain sets the "
+        "hole moving twice as fast as the light can catch (mouth_light A12)"),
+    "B4ds": ("Nothing the row proves changes; it says what it takes"),
+    "B3s": ("Nothing the row proves changes; it says what it takes"),
+    "E1us": ("The clause is E1xs's and E1x's, seen from our side: they name the half that goes to the cell "
+        "across our plane, and this row the whole of it. For a hole so cold that only light goes with it "
+        "that is not small, up to 30 percent"),
+    "E1u": ("As E1us"),
+}
+WAS_721 = {n.split()[0]: n for _, n, _, _ in LEMMAS_NOW if n.split()[0] in NAME_721}
+WAS_BASIS_721 = {k: CURRENT_BASIS[k] for k in BASIS_721}
+LEMMAS_NOW = [(c, NAME_721.get(n.split()[0], n), s_, t + (
+    "  [Item 721] M adopted new words; before: '%s'.  %s" % (
+        WAS_721[n.split()[0]].split(" ", 1)[1], NOTE_721[n.split()[0]])
+    if n.split()[0] in NAME_721 else "")) for c, n, s_, t in LEMMAS_NOW]
+CURRENT_BASIS.update(BASIS_721)
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [

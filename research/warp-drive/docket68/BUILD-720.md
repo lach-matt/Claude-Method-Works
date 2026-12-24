@@ -18,6 +18,10 @@ here replaces M's definitions: position n builds, by its own laws, in the room i
   speed of light.
 - **"What" has no answer yet.** Nothing known can carry the README from the mouth to the parts in that time. If it took
   as long as light needs for it, there would be no sharp shell, and "when" would be open again too.
+  *[Item 721 (`HANDOVER-721.md`): worked further. The whole count is one rule: free particles of a hole's energy in
+  its room hold N to the power ¾ of its N bits. Position n's face can stay white for some 66 clocks, and in that time
+  everything known brings out 5 bits in a million. Rows FACE2s and FACE2 show that the README fits, and not that
+  anything carries it out.]*
 - **The energy has to go by without acting as light does,** and still be felt by each part, to set it going. As light it
   would give every atom of the copy millions of times what a bond holds.
 

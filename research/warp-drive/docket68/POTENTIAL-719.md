@@ -107,6 +107,8 @@ neither, because of this:
   *[Item 720 (`BUILD-720.md`): "when" is answered, if the README is released as fast as FACE2s has it, in under 1.5 ×
   10⁻²⁴ s. Then it runs out as one thin shell of light and is itself the signal. The read has to take the same cone.
   What tells each part what to become is open.]*
+  *[Item 721 (`HANDOVER-721.md`): still open. Only the start has to keep step with the read; the build itself
+  needn't.]*
 
 ## 6. What it changes in the record
 

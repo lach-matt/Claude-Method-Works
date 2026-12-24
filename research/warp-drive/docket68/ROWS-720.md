@@ -24,7 +24,8 @@ A figure or a word that didn't hold was put right first (619). These are the one
 
 **Seen on the way, and not drafted:**
 - **For M:** E1us and E1u say that our E returns to our universe, without E1x's clause. Up to 1 percent of a hot hole's
-  goes into the bulk, and up to 30 of a very cold one's. The new notes say so. The words don't.
+  goes into the bulk, and up to 30 of a very cold one's. The new notes say so. The words don't. *[Item 721: M, "Yes".
+  Now they do.]*
 - WRITEs is proved on MB, and its figure is the example README's, whose hole is narrower than our plane is thick. So the
   figure stands, and MB's proof doesn't cover that hole.
 - The notes of 489 at H1 and I1 still have the old write's flutter and match (`WRITE-702.md`, section 6).

@@ -294,7 +294,8 @@ off), **running**.
 | Which of the READMEs it is, and what a need is | **ruled** (719): all of the last instant, since the README contains the entire potential of the body | `POTENTIAL-719.md` |
 | What a quantum computer could do as the scanner | done in principle (718): ask for what is held, yes; look by light without harm, no | `SPEC-717.md`, section 8 |
 | The odds of a living body with its flows running | open (718) | `SPEC-717.md`, section 6 |
-| What sets each part of a body going at position n | done (720), if the release is as fast as FACE2s has it: the release itself, one thin shell of light. Open: what tells each part what to become, how the energy passes it, and what form the rest of the energy takes | `BUILD-720.md` |
+| What sets each part of a body going at position n | done (720), if the release is as fast as FACE2s has it: the release itself, one thin shell of light | `BUILD-720.md` |
+| What brings the README out of position n's mouth and tells each part what to become | open (721), and sharper: in all the time the face can last, everything known brings out 5 bits in a million. No law was found that forbids it; a carrier is missing. Rows FACE2s and FACE2 need this step named | `HANDOVER-721.md` |
 | What one instant is, for the read | done (716): neighbours within some 320 × 10⁻²¹ s is enough | `ZEPTO-716.md` |
 | Whether the bulk's gravity and magnetism could be the scanner | done (708 to 712): gravity is too weak; magnetism at rest reads averages and harms nothing; hard light can bring the answer out and ends the original | `BULKSCAN-708.md`, `OPENREADME-711.md` |
 | What carries the answer out of the middle of a body | done by counting (712): light at 1 MeV has enough. Whether it can be sorted, and a harmless reader, stay open | `OPENREADME-711.md`, section 6 |
@@ -324,7 +325,7 @@ off), **running**.
 |---|---|---|
 | 1 Where the traveller arrives, in our universe | later (683) | M's one sentence, section 3 |
 | 2 Whose clock | **now**; M has ruled (97, 169, 170) | brief 4 |
-| 3 The build | **now** in part (720): when each part goes is worked. What carries the README from the mouth to the parts, and how the energy passes them, is open | by 280 and 284 the expansion is no new space, so it needs no number. At the small end a body's energy is 27 times its worst nuclear case at the largest ℓ (`leads_702` E8). `r5_build.py` still prints the large end's formula, 3.8 × 10²² J, and should say which end it means |
+| 3 The build | **now** in part (720, 721): when each part goes is worked. How the README gets out of the mouth and to the parts, how the energy passes them, and what form the rest of it takes, are open | by 280 and 284 the expansion is no new space, so it needs no number. At the small end a body's energy is 27 times its worst nuclear case at the largest ℓ (`leads_702` E8). `r5_build.py` still prints the large end's formula, 3.8 × 10²² J, and should say which end it means |
 | 4 The read, and the original | now | section 5, line 10 |
 | 5 The emitter and the energy bill | looks to be running | the write; brief 3 |
 | 6, 7, 8 Is it travel; the way back; the quantum step | done | words only |
