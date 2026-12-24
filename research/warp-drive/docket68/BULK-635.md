@@ -19,6 +19,10 @@ E² = p_ours² + p_outside².
 So m² + M² = E². **Each side's mass is the other side's motion.** This is 611's relativity, and it is why a universe
 full of motion looks like a mass from outside.
 
+*[Item 685 (`STILL-685.md`): a limit. This is exact for what is massless in 8D. Our own matter, held to our plane by
+the heavy field, has hidden motion too, and that motion averages to nothing. But its rest mass comes from the Higgs
+and not from that motion.]*
+
 ## 2. Option 1: what it does to σ (computed)
 
 - **The masses are no longer free.** On flat thin directions of side a, a bulk fermion's mass is exactly zero or at

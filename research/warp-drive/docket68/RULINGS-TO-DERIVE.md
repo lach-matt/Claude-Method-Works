@@ -43,6 +43,7 @@ right-hand column says only what the record holds today. Every ruling stays in f
 | 270, 276 | the README's passage is one-way, in all aspects | statements; since 671 not said of gravity |
 | 671 | gravity passes through our plane; the corridor itself can be two-way | general relativity gives the first where two bulks share one plane; a small hole then does not stay (`SHARED-671.md`). *Item 684: stands. On the board's reading what passes stays in our own bulk, and nothing then pulls a small hole off* |
 | 684 | position 2, or at least position n, need not share our surface or our gravity | derived in part: no still bulk holds two universes that each keep their own gravity (`alike_sides` A9). What is then on the other side of our plane is the board's reading, and M's to rule |
+| 685 | the bulk only appears still; its stillness is the view of the whole, which can only exist as a superposition | derived, if the bulk has nothing outside it (212) and something in it moves (`still_whole` S1-S3). That this superposition also joins us to position n is not derived |
 | 427 | a destination with any σ can be reached | a ruling |
 
 ## The corridor and the README

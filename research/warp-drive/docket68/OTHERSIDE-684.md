@@ -58,6 +58,11 @@ gravity passes.
 is held where the bulk stretches space the most, and there is only one such place, however large the bulk is. I tried
 4,000 pairs of universes, with any ℓ and at any distance. None fitted.
 
+*[Item 685 (`STILL-685.md`): M confirms this. The bulk only appears still, and the result doesn't need it to be. In a
+moving bulk too, light meets a horizon or an end of the bulk before it reaches another universe that keeps its own
+gravity. It holds for universes that are flat or expanding. Two that fall back on themselves can be in one bulk, and
+then share one gravity.]*
+
 That changes how 641 reads. It found that a second cell can stand at any distance from ours, and that is still right.
 But such a cell would share our gravity. It isn't position n.
 
@@ -167,7 +172,8 @@ come from (679), what matter is (680), and that exotic matter is gravity's leak 
 ## 9. What is open
 
 - **Whether you rule the other side to be more of our own bulk.** Everything from section 4 on rests on it.
-- **What joins a second universe to ours before the opening,** if anything has to.
+- **What joins a second universe to ours before the opening,** if anything has to. *[Item 685: a superposition of the
+  whole can. Whether it does isn't settled.]*
 - **The arrival place within our universe,** for the later trip. It is our own corridor now, and that trip needs
   neither a second surface nor a second gravity.
 - **The sign of the known particles' part of our plane's gravity.** It decides whether small holes need any magnetism.

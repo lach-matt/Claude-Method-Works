@@ -209,6 +209,10 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   our plane any more. A body's needs about 25,000 magnetic charges and not 150 million, and maybe none. 83 of the 95 rows
   stand. A second universe that keeps its own gravity can't be joined to ours through still bulk, so B4a and B7 need a
   new argument for one.]*
+  *[Item 685 (`STILL-685.md`): M: the bulk only appears still. Its stillness is the view of the whole, which can only
+  exist as a superposition. With nothing outside the bulk that can be proved. And a moving bulk doesn't join two such
+  universes either: light meets a horizon first, so the trip can't do without the bounce. A superposition could be what
+  joins them. That is not shown.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

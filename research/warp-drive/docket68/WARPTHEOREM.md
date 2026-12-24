@@ -153,7 +153,22 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 684 (what is on the other side of our plane).** You ruled that the trip within our universe is
+**Where it stands, at item 685 (the bulk only appears still).** You confirmed that two universes that each keep their own
+gravity can't sit in one still bulk, and said why the bulk looks still: matter is motion in it, and the stillness is the
+view of the whole, which can only exist as a superposition. No status moves.
+- **It can be proved** (`STILL-685.md`, `lemmas/still_whole.py`), if the bulk has nothing outside it (212). The whole
+  then never changes. If anything in it moves, it has to be a superposition of matched pairs, a clock's reading with a
+  state of the rest.
+- **684's finding holds in a moving bulk too.** Light that leaves a universe that keeps its own gravity meets a horizon,
+  or an end of the bulk, before it reaches another. So the trip needs a step where null energy fails, and the bounce is
+  it (273).
+- **What joins us to position n isn't settled by it.** A superposition can do that with no horizon. It doesn't have to,
+  so it needs your 100 and 140 as a premise. B4a and B7 still wait.
+- **A limit on 635:** our own matter's rest mass comes from the Higgs and not from its hidden motion.
+- **Waits on you:** what is on the other side of our plane (684); what joins us to position n; and the magnetic charges
+  (680).
+
+**Where it stood at item 684 (what is on the other side of our plane).** You ruled that the trip within our universe is
 our own corridor with another far end, and that the magnetic one stays set aside. And you don't take position 2 to share
 our surface or our gravity, or at least no position n has to. No status moves.
 - **On the board's reading the other side of our plane is more of our own bulk** (`OTHERSIDE-684.md`,
@@ -2591,6 +2606,23 @@ changed. Four agents helped: two read the rows, one M's rulings, and one worked 
 - **Where position n is (computed, exact).** 1/(the bulk's stretch) is the largest of a set of straight-line functions
   when every wall pushes outward. It has one lowest place, and gravity is held only there. 274 (`f_slab` F4, F5) names the two
   homes left.
+
+**Item 685: the bulk only appears still** (M: "... It only appears still because we already determined that in an 8D bulk
+matter is motion. So the stillness is the viewing of the bulk as whole where it can only exist as a superposition").
+`STILL-685.md`; `lemmas/still_whole.py` (S0-S8, selftest 9/9, mutants 2/2). No register row changed. Three agents helped:
+one proved the physics blind, one read the rows and rulings, one the published work.
+- **Still, so superposed (computed, exact; AGENT, blind).** With H = H_c + H_s and H|W> = 0, a product state makes each
+  factor a state of one energy. What moves has as many terms as energies, and its entanglement is the entropy of their
+  weights. With the clock left out the rest is its average over all times.
+- **At rest (computed, exact; AGENT).** Between walls ⟨p⟩ = 0 and ⟨p²⟩ = m². A state held by the heavy field has ⟨p⟩ = 0,
+  ⟨p²⟩ above zero and m = 0, so our matter's mass is not its hidden motion.
+- **No crossing (computed, exact, for flat or expanding universes alike everywhere; AGENT, blind; READ 0808.3233).**
+  Light that leaves shrinks at H − √(1/ℓ² + H²), and null energy keeps it shrinking. To arrive it would have to grow at
+  H + √(1/ℓ² + H²). Exceptions: a negative offset, and the first instants inside a hole of the bulk.
+- **What can join (computed, exact).** Σ c_k |k⟩|k⟩ is still under H₁ − H₂, each side is a warm mixture, and nothing
+  done on one side shows on the other. A whole of two universes with no such tie is as still.
+- **How much (estimate).** 5 × 10⁵¹ bits in a ball of light one metre across, with no hole.
+- **The bounce (computed; the record).** At one value of Λ the state's square doesn't depend on its clock.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
