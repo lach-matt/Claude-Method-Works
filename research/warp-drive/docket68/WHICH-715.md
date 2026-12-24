@@ -18,6 +18,8 @@ and a skeptic changed much of the first version (section 9). Not a row.
      in it is rounded.
 - **Every moment at once is neither, for a warm body.** What sets it apart is gone in 10⁻¹³ seconds for each part, and
   in 10⁻¹¹ for the whole body.
+  *[Item 717 (`SPEC-717.md`): for the body as a whole. Its electrons are in superposition for good, and follow the
+  atoms.]*
 - **A copy that starts where the original stopped, with its loose parts drawn at random, is not exact.** It comes very
   close very soon, and never gets there.
 - **So the math has brought it down to one question, and that one is yours:** does the copy start just where the
@@ -28,6 +30,11 @@ and a skeptic changed much of the first version (section 9). Not a row.
 Hold the copy to the strictest test there is. Someone at position n has the original's full record, every atom of it at
 the read, and may do anything they like with the copy. If even they can't tell it from the original, it is exact. That
 is the same as saying that it follows the same law, given what the original was.
+
+*[Item 717 (`SPEC-717.md`, section 3): copies are compared here by how they lie, since motion isn't in the README
+(147). By place and speed together nothing is forgotten, on a motion that can be run backward (exact). Someone who
+could run the whole body backward, shut off from everything, could tell. And two things were left out here without
+saying so: the spins of the nuclei, and that what moves as one, like blood, would need its speed.]*
 
 ## 2. Two ways to pass it
 
@@ -101,6 +108,10 @@ have to be stated too. They cost next to nothing.
   shows in the copy only in the slow patterns of section 4.
 - **If the build can't set all parts moving together,** the first way is lost, and with it the settled README's reason.
 
+*[Item 717 (`SPEC-717.md`): M's answer was neither yes nor no: "I honestly think its all 3 options, and the README is
+constructed to spec based on the informational needs of the body being scanned while in motion". For what stays put
+the two ways are one. The question stays for what moves on, and what a "need" is is M's.]*
+
 ## 6. It turns with the thing
 
 - **Copper.** Nothing in it moves in the time of a trip. The settled README and the third are one and the same, bit for
@@ -123,6 +134,7 @@ have to be stated too. They cost next to nothing.
 - How the build at position n sets a body moving: whether it can do so all at once. The record has no rate for it. You
   called the rebuild "likely instantaneous" (136).
 - What moves in a body and is still remembered: the heartbeat, nerve signals, warmth and salt evening out.
+  *[Item 717: some 10¹⁵ to 2 × 10²² bits (estimate).]*
 - The insides of proteins, which remember for a millionth of a second to a second. The table has only guesses there, and
   below 4 seconds they set the count.
 - A quantum form of the second way for one single thing. The published one is for many copies (READ).

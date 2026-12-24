@@ -157,7 +157,24 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 716 (which README it is; one instant).** You said yes to working the README with its loose
+**Where it stands, at item 718 (one README, built to spec).** To the question whether the copy starts just where the
+original stopped you said that it is all three READMEs, built to spec from what the body needs while it moves (717).
+And that it comes down to the scanner, a quantum computer, since the README is a calculation of probability that
+position n's energy conditions make true (718).
+- **The register hasn't moved:** 96 rows, none open. The drafts of words still wait on you (`ROWS-DRAFT-702.md`).
+- **Part by part a body is all three** (`SPEC-717.md`). What it still holds is settled and has to be stated. Its
+  electrons are in superposition and follow the atoms. How its water lies is loose, and position n draws it.
+- **What a need is is yours:** all of the last instant, 2.5 × 10²⁸ bits, as 706 has it; what the body still holds when
+  the copy stands, 4.4 to 7.6 × 10²⁵; or what its life goes on to depend on, which is less.
+- **Energy conditions and probability rest on one law.** In flat space the null condition, averaged along a ray of
+  light, has been derived from a law about odds (READ). That the conditions make the realisation true is still your
+  reading.
+- **A quantum computer** could ask for just what is held. By light or electrons nothing can look without harm. By
+  magnetism that isn't ruled out.
+- **Open:** a harmless reader; the odds of a living body with its flows running; whether blood may start at rest
+  (147); the insides of proteins; the hole's inside.
+
+**Where it stood at item 716 (which README it is; one instant).** You said yes to working the README with its loose
 parts left open, with the one of every moment kept beside it, and that the math will tell which of the three it is
 (715). You asked what the zeptosecond can say to the open questions about clocks and time (716).
 - **The register hasn't moved:** 96 rows, none open. The drafts of words still wait on you (`ROWS-DRAFT-702.md`).
@@ -3168,6 +3185,23 @@ mutant 1/1; `lemmas/stays_put.py` 8/8, 1/1; `lemmas/leak_scan.py` 10/10, 2/2). A
 - **One pixel of height:** g ℓ/c² is 0.00007 to 1.2 zs a second (exact). Clocks have reached 7.6 between two halves of
   one cloud (READ).
 - **No help** for ℓ, for the clock at the bounce, or for a smallest time.
+
+**Items 717 and 718: one README, built to spec, and its scanner** (`SPEC-717.md`; `lemmas/to_spec.py` 14/14, mutants
+3/3; `lemmas/scanner.py` 14/14, 3/3; `lemmas/spec_needs.py` 24/24, 3/3). Counted twice, apart. A skeptic broke much of
+the first version.
+- **The split** (READ: Koashi and Imoto): a known set of states splits in one way into a part to be read, a part to be
+  moved unread, and a part the far end can make. Which set is the spec. A living body fills the first and the third.
+- **Held and needed differ both ways** (exact, small cases): an ion deep in bone is held and not needed; water is
+  needed and not held.
+- **"Forgotten" is by how the body lies** (147). Places alone hold nothing of the earlier ones, places and speeds hold
+  all (exact, on a motion that can be run backward). What moves as one needs its speed.
+- **The README as odds** (exact, small case): what is held, with position n's energies and warmth, gives the odds of
+  the rest. A living body isn't at balance, by 3 × 10¹⁰ bits for its water and more for its proteins (estimate).
+- **Energy conditions:** the averaged null condition from the monotonicity of relative entropy, in flat space (READ:
+  Faulkner, Leigh, Parrikar and Wang). Relative entropy to a warm state is free energy over kT (READ: Casini). The
+  held bits want 1.3 to 2.3 × 10⁵ J (computed).
+- **The scanner:** two close shades of grey can't be told apart without taking some of the probe up, by any quantum
+  means (READ: Massar, Mitchison and Pironio). A flaw in a diamond has placed 50 atoms by magnetism (READ).
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

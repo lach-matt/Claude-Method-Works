@@ -8,6 +8,9 @@ sources, and a skeptic changed five things (section 6). Not a row. The record ha
 
 ## In short
 
+*[Item 718 (`SPEC-717.md`, section 8): one instant isn't needed for a copy made as the original would be by then, if
+the record says when each part was read. The body's motion then has to be run on from there.]*
+
 - **It gives "one instant" a meaning for the read that nobody has to pick.** At 707 a body was to be read all at once,
   and how sharp that is was a choice of mine. Two neighbouring atoms are read together, for certain, when no signal
   could have gone from the one to the other. In a body that is **some 320 zeptoseconds**, the time light takes from an

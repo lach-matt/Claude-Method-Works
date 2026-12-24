@@ -288,7 +288,9 @@ off), **running**.
 | Whether the way a liquid lies is state or motion | done (706): state in 4D, motion in 8D | `STATE-706.md` |
 | That the last state is what the read finds (H-READ-SETTLES) | **M**, a reading of the board's (706) | `STATE-706.md` |
 | Whether the README carries what the body hasn't settled (438's "potential"), at twice the bits | M kept both, the settled one and one in superposition (711). Which form the second takes, and where its line runs, is **M's** | `OPENREADME-711.md`, `SCHRODINGER-714.md` |
-| Which of the READMEs it is, exactly | done but for one question (715): there are two exact ways, and whether the copy starts just where the original stopped is **M's** | `WHICH-715.md` |
+| Which of the READMEs it is, exactly | all three, part by part, built to spec (717). What a "need" is is **M's**, and 715's question for what moves on | `SPEC-717.md`, sections 1 and 5 |
+| What a quantum computer could do as the scanner | done in principle (718): ask for what is held, yes; look by light without harm, no | `SPEC-717.md`, section 8 |
+| The odds of a living body with its flows running | open (718) | `SPEC-717.md`, section 6 |
 | Whether the build at position n can set a whole body moving within 10⁻¹² s | open (715); the record has no rate for it | `WHICH-715.md`, section 8 |
 | What one instant is, for the read | done (716): neighbours within some 320 × 10⁻²¹ s is enough | `ZEPTO-716.md` |
 | Whether the bulk's gravity and magnetism could be the scanner | done (708 to 712): gravity is too weak; magnetism at rest reads averages and harms nothing; hard light can bring the answer out and ends the original | `BULKSCAN-708.md`, `OPENREADME-711.md` |

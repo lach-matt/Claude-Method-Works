@@ -322,6 +322,11 @@ each carries. For each, what is missing is named, and so is what would supply it
    the math will tell which it is. The math finds two exact ways and no third: a copy that starts just where the
    original stopped takes the settled README, and one made as the original would be by then takes the one with its
    loose parts open. And neighbouring atoms are read at one instant, for certain, within some 320 zeptoseconds.]*
+   *[Items 717 and 718 (`SPEC-717.md`): M said that it is all three, built to spec from what the body needs while it
+   moves, by a scanner that is a quantum computer, and that the README is a calculation of probability made true by
+   position n's energy conditions. Part by part a body is all three, and only what it holds has to be stated. Energy
+   conditions and probability rest on one law, in flat space. That the conditions make the realisation true isn't
+   derived. Left to M: what a need is.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

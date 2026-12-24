@@ -170,5 +170,7 @@ any transfer of every atom's own state. The largest so far moved one shared moti
 - The fixed rule: when two waters are bonded, and what to do with an atom on a wall. With it, how many bonds a hydrogen's
   smear leaves in doubt.
 - What places 7 × 10²⁷ atoms from light that has met each of them, or what a field in place would be made of.
+  *[Item 718 (`SPEC-717.md`, section 8): a quantum computer could ask for just what is held, in principle. By light it
+  can't look without harm, by a proved limit. By magnetism that isn't ruled out.]*
 - What holds the mouth up. A helper noted that in the Earth's pull a free hole falls 3,460 km in 14 minutes. That belongs
   to brief 6 of `OPEN-702.md`.

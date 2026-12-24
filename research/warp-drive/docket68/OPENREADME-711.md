@@ -69,6 +69,9 @@ one instant, is part of its state in 4D: that is the settled README. In 8D the s
 the README: that is the open one. One body seen from two places. 706 and 438's "last state" stand for the settled one.
 The open one stands on your "for now".
 
+*[Item 717 (`SPEC-717.md`): M: "I honestly think its all 3 options", built to spec. The third has all three in it,
+part by part: what is held is stated, the electrons follow, and position n draws the rest.]*
+
 ## 3. Where to draw the line
 
 **By bonds, it fails.** The board first tried: what is bonded to what is stated, and the rest is open. That needs no

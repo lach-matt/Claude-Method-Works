@@ -132,6 +132,10 @@ yet".
 
 ## 4. What entanglement still has to do
 
+*[Item 718 (`SPEC-717.md`, section 7): in flat space the null condition, averaged along a ray of light, has been
+derived from a law about how well states can be told apart (READ). So the conditions and probability rest on one
+law.]*
+
 *[Item 689 (`TABLES-689.md`): M ruled that the entanglement is itself the map. Counted, a README needs one shared bit
 for each of its own, and for matter that is itself shared with position n all of them are there at the bounce.]*
 
