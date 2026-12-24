@@ -233,6 +233,11 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   *[Item 693: M ruled that it isn't. The corridor's other end is whatever we choose to entangle to. The address is
   the device's input (86, 116, 119), and any destination can be reached (427). How the choice is made is not
   worked.]*
+  *[Item 694 (`ATTRACTION-694.md`): two cells that share anything attract, most where they match, and a cell and its
+  mirror image always do. M ruled that a turned sign makes another cell, so the other side of our plane is one. The
+  magnetic charges that hold a small hole are our mouth's and not README: the hole can't carry them out of our
+  universe, and they come back out here before it closes. Item 695: how one side singles out what it is entangled
+  with is still to be calculated.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

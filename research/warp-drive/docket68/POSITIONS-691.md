@@ -181,6 +181,8 @@ don't change.
   *[Item 693: answered, no. The other end is whatever we choose to entangle to. The eight positions are what there is
   to choose from so far.]*
 - **Whether a turned sign makes another cell.** It decides c(n), and the other side of our plane.
+  *[Item 694 (`ATTRACTION-694.md`): ruled, yes. c(n) is a cell of its own. Taken as our mirror image it is also the
+  one that a published theorem says we attract.]*
 
 Not derived anywhere here: why a universe should have half our gravity, or light at 0.2 or 0.31, or an electron of half
 the charge.

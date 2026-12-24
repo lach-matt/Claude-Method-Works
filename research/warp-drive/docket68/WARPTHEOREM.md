@@ -153,7 +153,23 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 693 (the other end is chosen).** Asked whether d(n), with half our gravity, is the
+**Where it stands, at item 695 (the attraction between two cells; a turned sign; the magnetic charges).** You asked
+for the attraction between two cells of the same system, left the magnetic charges to the math and the theorem, and
+ruled that a turned sign makes another cell. No register row changed.
+- **Two cells attract because they share** (`ATTRACTION-694.md`, `lemmas/cell_attraction.py`). The pull is strongest
+  where they match, and every total is kept. A cell and its mirror image always attract, which is a published theorem.
+- **The magnetic charges are our mouth's** (`lemmas/mouth_charge.py`), exactly, given 676. The hole can't carry them
+  out of our universe and can't close with them. They are read from outside, and the README is what the hole hides.
+- **The other side of our plane is another cell,** alike in every condition and in the size of every amount. It shares
+  our plane and our gravity.
+- **Rows:** 88 stand, 4 need an argument, 3 don't hold as worded. CLOSEs, FACE2s and SOURCEs came back.
+- **Corrected:** of the two turned signs counted at 687 only the leaks' is one. The heavy field makes one full turn
+  and arrives where it started.
+- **Open:** what squeezes the magnetic lines into the hole, on which three of the four rows wait; how one side singles
+  out what it is entangled with, which you say has to be calculated (695); and what a cell is that has no gravity of
+  its own.
+
+**Where it stood at item 693 (the other end is chosen).** Asked whether d(n), with half our gravity, is the
 corridor's other end, you said no: "The other end of our corridor is whatever we chose to entangle to". No register
 row changed.
 - **It joins what you had ruled already:** the second position is the device's input (86, 116), the address is exact
@@ -2772,6 +2788,23 @@ helped: one blind on the physics, two on the record, three on published work.
   +0.012 in ħc/16π²ℓ⁴.
 - **The index (computed, tools/cypher.py).** x, y, z: E = 1, asking for 121 to 240 with doubled neutrons. All eight,
   by first, last, neutrons, electrons and gravity: E = 11; the stretches alone E = 0.
+
+**Items 694 and 695: the attraction between two cells, a turned sign, and the magnetic charges** (M: "describe the
+attraction between two cells of the same system"; "the math amd the theorem determine this"; a turned sign makes another
+cell, "yes"). `ATTRACTION-694.md`; `lemmas/cell_attraction.py` (A0-A6, selftest 7/7, mutants 1/1);
+`lemmas/mouth_charge.py` (Q0-Q5, selftest 6/6, mutants 1/1). No register row changed. Three agents helped: one on the
+record, one on published work, one blind on the charges.
+- **Sharing (computed, exact).** For any link between two sets of levels the lowest falls, the highest rises and the
+  sum stays. With link g and mismatch m the gain is √(g² + m²/4) − m/2.
+- **Reflections (READ: Kenneth and Klich; Bachas; computed).** A wall and its mirror image attract, by the heavy field
+  as −32 e^(−a/t) in that field's units and by quantum energy for any leak. Two that turn the same way push apart as
+  +32 e^(−a/t).
+- **The charges (computed, exact; AGENT, blind).** Norths less souths on a plane are fixed, so P stays on ours. P
+  takes log₂(P + 1) bits to say and 155 P² bits of room, at every size.
+- **Shedding (estimate).** The field's own rule gives r_h = λ√(P/4α), 4 × 10⁻¹⁹ m for 25,000 charges, against 3 ×
+  10⁻²² m where the charge alone would stop the hole.
+- **Stopped:** the calculation of how one side singles out its partner. A safeguard ended it at 693. M rules that it
+  must run (695). It isn't run or reworded here.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

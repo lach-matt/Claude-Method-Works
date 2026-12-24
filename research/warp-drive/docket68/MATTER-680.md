@@ -147,6 +147,10 @@ worked again with carriers that have no rest mass.
 - The magnetic charges belong to our mouth. They hold it, they stay here, and they aren't README. This narrows your
   418, so it is yours to accept or refuse.
 
+*[Item 694 (`ATTRACTION-694.md`): M left it to the math and the theorem, and they say mouth. The charge can't leave
+our universe through the hole, exactly, and it can be read from outside, which no bit of the README can. 418 stands:
+anything else a charge brings in is information.]*
+
 ## 8. What is not settled
 
 - Whether the charges may sit on the hole (above), and with them the rows that need a holder.

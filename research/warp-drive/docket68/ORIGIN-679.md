@@ -195,6 +195,9 @@ I should have searched your record further before I wrote 677.
 - **671:** lines that go in on one side and come out on the other are close to your picture of the breath, but that
   was about gravity, so I don't lean on it.
 
+*[Item 694 (`ATTRACTION-694.md`): the charges are our mouth's. That they come back out on our side before the hole
+closes is exact, and CLOSEs stands on it. How they get in is still open.]*
+
 ## 9. What is not settled
 
 - **What squeezes the lines.** Section 4 is one way, and it needs matter to fall along our plane to a point 3 × 10⁻¹⁶

@@ -18,6 +18,10 @@ because the shared bits don't last through the write. The tally is now 82, 10 an
 *[Items 689 to 692 (`TABLES-689.md`, `POSITIONS-691.md`): B7 and I1 stand on M's 689. The tally is 85, 7 and 3. For
 position d(n), half our gravity, B6 holds as worded again.]*
 
+*[Item 694 (`ATTRACTION-694.md`): the magnetic charges are our mouth's, so CLOSEs, FACE2s and SOURCEs stand. The tally
+is 88, 4 and 3. The other side is another cell by M's ruling. E1xs and E1x stand with a word to change, since what the
+bulk takes there goes to that cell.]*
+
 | Verdict | Rows |
 |---|---|
 | Don't hold as worded | 2 |

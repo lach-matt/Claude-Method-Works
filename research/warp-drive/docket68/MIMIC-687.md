@@ -145,6 +145,10 @@ adopted at 638:
 So the question has become a narrow one: does a turned sign make it another cell? If not, the other side is our own
 bulk. If so, it is a mimic of it. You said "Not yet" at 686, and I've left it there.
 
+*[Item 694 (`ATTRACTION-694.md`): ruled. A turned sign makes another cell, so the other side is one. And a correction:
+only the leaks' sign is turned there. The heavy field is an angle that makes one full turn through our plane and
+arrives where it started (659), so what is reversed is the sense of its turn.]*
+
 ## 8. The rows
 
 The register has not been changed.

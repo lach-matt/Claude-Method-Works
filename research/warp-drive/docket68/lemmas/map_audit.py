@@ -104,7 +104,10 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"83 stand, 9 need", 689), (r"Whether the sharing is the join", 689), (r"still needs the amount", 689),
               (r"That nature uses that map waits on you", 689), (r"Two wait on position n", 689),
               (r">nothing we have</text>", 690),
-              (r"hether d\(n\) is the corridor", 693), (r"If d\(n\) is where the corridor goes", 693))
+              (r"hether d\(n\) is the corridor", 693), (r"If d\(n\) is where the corridor goes", 693),
+              (r"85 stand, 7 need", 694), (r"whether it may sit on the hole waits on you", 694),
+              (r"With more of our own bulk", 694), (r"yours to\s+rule \(680\)", 694),
+              (r"question is whether a turned sign", 694))
 
 
 def words():

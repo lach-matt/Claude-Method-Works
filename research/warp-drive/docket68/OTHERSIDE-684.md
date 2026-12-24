@@ -176,6 +176,9 @@ come from (679), what matter is (680), and that exotic matter is gravity's leak 
 ## 9. What is open
 
 - **Whether you rule the other side to be more of our own bulk.** Everything from section 4 on rests on it.
+  *[Item 694 (`ATTRACTION-694.md`): settled. A turned sign makes another cell, so the other side is another cell,
+  alike in every condition and in the size of every amount. What section 4 on needs is only that likeness. The
+  evenness of section 5 rests on the law, which reads the same with the heavy field turned about.]*
 - **What joins a second universe to ours before the opening,** if anything has to. *[Item 685: a superposition of the
   whole can. Whether it does isn't settled.]* *[Item 686: it is entanglement, by M's ruling (`CONDITIONS-686.md`).]*
   *[Item 687: M ruled that a cell is its energy conditions and their amounts. In the shape of 638 the other side has

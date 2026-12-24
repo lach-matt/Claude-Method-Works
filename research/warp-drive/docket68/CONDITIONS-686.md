@@ -123,7 +123,8 @@ matter. So the label belongs to a universe at a time, or to its whole history.
 
 ### What it would mean for your open question
 
-*[Item 687: you ruled it: "Yes, each cell is defined by its energy conditions and their amounts."]*
+*[Item 687: you ruled it: "Yes, each cell is defined by its energy conditions and their amounts." Item 694: signs count
+too. A turned sign makes another cell.]*
 
 If a cell *is* its combination, then two places with the same combination are the same cell. The other side of our
 plane would then be our own bulk exactly when its combination is ours. I've left that with you, since you said "Not
