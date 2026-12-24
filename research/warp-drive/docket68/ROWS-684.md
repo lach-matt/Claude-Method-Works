@@ -33,6 +33,10 @@ say. The tally is 92, 0 and 3.]*
 ruling. FARs, FAR and B5c have a word to change that this page didn't list: they still speak of the coincident pair,
 or rest on your 275.]*
 
+*[Item 701 (`JOIN-701.md`): the new words are in the register, and every row stands as worded. Item 705
+(`RULED-702.md`): fifteen rows name the ruling they rest on. Nine read proved on MB, the magnetic field, O3, WRITE and
+GMID proved on like sides, and B7, I1 and B8 computed · theorized.]*
+
 | Verdict | Rows |
 |---|---|
 | Don't hold as worded | 2 |

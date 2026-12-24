@@ -124,6 +124,9 @@ hollow is (12π/5) e² σ r_h³ deep. For a body, e of a few billionths is enoug
   rest energy, where q reaches 1 at 23,400.]*
 - **The write gets slower again.** With 25,000 charges a body's takes 4 to 40 seconds. With 150 million it was
   milliseconds, and with none 11 hours. (With electrons as the carriers, so 680's question stays.)
+  *[Item 702 (`WRITE-702.md`): the write is worked with light alone. With 25,000 charges a body's takes 2 to 17
+  minutes, and by the new count of a body (`BITS-702.md`) 26 seconds to 3.5 minutes. The limit of 8.8 μm in the table
+  above is 10.7 (`INSIDE-702.md`).]*
 
 **Some holes need nothing added** (estimate, from a long extrapolation; two agents found it and I agree). Our own
 bulk's bend pulls a hole back to the middle, more weakly the smaller it is.

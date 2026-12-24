@@ -250,6 +250,12 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   no row lacks an argument now. How hard a large hole can be knocked is open.]*
   *[Item 700 (`WORDING-700.md`): new words for B4a, B5a and B6 are drafted and wait on your ruling. On the map two
   more things need explaining beside section 3's eight: how the device knows the address, and the mouth at our end.]*
+  *[Items 701 to 705. The four new wordings are in the register, and no row fails as worded (`JOIN-701.md`). M asked
+  at 702 to start on the open list and on what needs explaining: a body is 2.5 × 10²⁸ bits (`BITS-702.md`); light
+  alone writes it (`WRITE-702.md`), and the README stays whole (`lemmas/whole_write.py`); every cell with walls like
+  ours has our G₅, and a return always comes after the start (`CELLS-702.md`); what our end sees and the energy bill
+  (`SEEN-702.md`); our plane's inside (`INSIDE-702.md`); a new force (`FORCE-702.md`); phonons (`PHONONS-704.md`). At
+  705 the rows that rest on an underived ruling say so (`RULED-702.md`). The plan for what is left is `OPEN-702.md`.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

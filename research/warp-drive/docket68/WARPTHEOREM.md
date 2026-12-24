@@ -157,7 +157,31 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 700 (new wording for three rows; the map, section by section).** You approved drafting new
+**Where it stands, at item 705 (rows that name their rulings; a start on what is open and on what needs explaining).**
+You adopted the four new wordings (701), asked to start on the two lists (702), let the helpers use another model for
+a day (703), asked about phonons (704), and ruled that rows resting on an underived ruling say so (705).
+- **The register: 96 rows,** 51 proved, 16 proved on QB, 9 proved on MB, 3 proved on like sides, 11 computed ·
+  theorized, 6 definitions, none open. MB is new, the bulk's magnetic field of 676. All rows stand as worded. Some 27
+  have a figure or a phrase to add, with drafts (`ROWS-DRAFT-702.md`).
+- **A body is 2.5 × 10²⁸ bits,** by your 131, 146 and 438, where the record had 1.088 × 10²⁹ (`BITS-702.md`). Its
+  energy is 6.1 × 10¹⁷ to 1.5 × 10¹⁹ J.
+- **Light alone writes the README** (`WRITE-702.md`, `lemmas/trip_702.py`): a body takes 10 minutes to 18 hours, 26
+  seconds to 3.5 minutes with the magnetic charges a large ℓ asks for. The README stays whole however long it takes,
+  if what falls in is shared (`lemmas/whole_write.py`).
+- **One gravity for the bulk,** and nobody comes back before they left (`CELLS-702.md`). A small hole's two faces are
+  alike wherever it opens to.
+- **What our end sees** is a loan of energy that comes back as hard radiation (`SEEN-702.md`). Nothing in the record
+  supplies it.
+- **The known particles hardly matter** to our plane's own gravity (`PARTICLES-702.md`). A body needs 15,000 to 16,000
+  magnetic charges, and neither none nor millions. One number is owed.
+- **Corrected:** six copies allow ℓ up to 10.7 μm and not 8.8 (`INSIDE-702.md`); 667 and 684 had counted gravity's
+  waves on one side of our plane.
+- **Phonons** (`PHONONS-704.md`): looked at three times before, and no row uses them.
+- **Open:** that a hole held by the field stays held through the write, which nine rows need and MB names; deriving
+  the field, the sharing, like sides and the one light cone; what supplies the energy; what knocks the hole about and
+  whether the aim can follow. How we choose the far end is left alone.
+
+**Where it stood at item 700 (new wording for three rows; the map, section by section).** You approved drafting new
 wording, and asked for every section of the map to be brought up to date, with "Where it stands" after the nine
 stations. No register row changed.
 - **Drafts for B4a, B5a and B6, and a phrase of B7, wait on your ruling** (`WORDING-700.md`, `lemmas/three_rows.py`).
@@ -2926,6 +2950,59 @@ said "Yes" to drafting it. Drafts only: no row of the register changes until you
 - **What it is not.** That entanglement is the join is your ruling (686, 689) and isn't derived. That a position's
   bulk can have a G₅ of its own is the board's reading of your 226.
 
+**Item 701: the four wordings adopted** (`lemmas/b7_join.py`, selftest 5/5, mutants 3/3; `JOIN-701.md`). You said
+"Yes". B4a, B5a, B6 and B7 have their new words in the register, and three clauses of the statement follow them.
+- **B7's first half is proved** without 275: within one universe a still bulk has nothing trapped in it, and a path
+  joins the two places (READ: Mars and Senovilla).
+- **Its second half rests on a premise.** Sharing needs no horizon (exact), and a quiet bulk does share across one
+  (READ: Verch and Werner; Hollands and Sanders). Not every state does (READ: Sanders 2023). That ours does is your
+  686.
+
+**Item 702: a start on what is open and what needs explaining** (`OPEN-702.md` is the plan). Ten pages, most by
+helpers in this session and checked here.
+- **Bits** (`BITS-702.md`, `body_bits.py` 8/8, mutants 4/4). Structure and what lies against what: 2.5 × 10²⁸ bits,
+  somewhere between 0.5 and 3 × 10²⁸. Nine in ten say how water is joined at one instant. Yours to rule whether that
+  is state or motion.
+- **The write** (`WRITE-702.md`, `write_massless.py` 46/46; `trip_702.py` 4/4). Only the way in has to be free of rest
+  mass. The light is 1.8 to 2.7 times hotter than the hole. The register's 11 hours for a body is too short for any
+  carrier.
+- **Does the README stay whole** (`ISLANDS-702.md`, `i3_free.py`, mutants 5/5; `whole_write.py` 5/5, 2/2). If what
+  falls in were shared with nobody, the hole alone would hold nothing of it after one life (Holevo). If it is shared
+  with position n, the glow is paired with position n's share and tells nothing, for any length (exact).
+- **The hole's information without the islands** (`ISLANDS-702.md`). Two of the four claims of I3s and I3, and the
+  latest moment for the information to leave, follow by count. A split of the rows is drafted.
+- **Our plane's inside** (`INSIDE-702.md`, `inside_alike.py` 14/14, 4/4). For like sides it adds nothing to the light
+  field's height. The longest ℓ is 10.7 μm. The leaks' second way of moving has a floor below nothing, and your turned
+  sign as a law at every moment would rule it out.
+- **Cells** (`CELLS-702.md`, `one_g5.py` 7/7, 3/3; `arrival_clock.py` 4/4, 1/1). G₅ = G₈/((2/15) a₁a₂a₃): cells with
+  like walls have our G₅, others less, none more. Your 97 keeps every return after the start.
+- **What our end sees** (`SEEN-702.md`, `energy_bill.py` 13/13, 2/2). About half neutrinos; deadly without shielding
+  within thousands of kilometres.
+- **A new force** (`FORCE-702.md`, `force_alike.py` 17/17, 2/2). 3 × 10⁻⁸ of gravity would hold a body, and the tests
+  allow it for reaches of 3 cm to 8 km. Your 680 rules out the carrier.
+- **The known particles** (`PARTICLES-702.md`, `particle_part.py` 14/14, 5/5). The large term goes with the bulk's own
+  bend, which is nothing round a hole (exact). What is left is about a tenth of the thickness's. Owed: the same sum on
+  a tube.
+- **Which rows stand on a ruling** (`RULED-702.md`, `rulings_audit.py` 13/13, 6/6): fifteen.
+
+**Item 704: phonons** (`PHONONS-704.md`, `phonons_704.py` 17/17, 5/5). Yes, three times, and no row uses them. A
+body's vibration, 2.2 × 10²⁸ bits, stays out by your 147. The phonon index gives the copy's kinds of vibration for no
+bits. Sound horizons show pairs across a horizon at the predicted strength, and noise undoing the sharing.
+
+**Item 705: rows that rest on an underived ruling say so** (`lemmas/FIELD-PROOF.md`, `field_proof.py` 14/14, 5/5;
+`lemmas/RULED-PROOF.md`; `RULED-702.md`). You said "Yes" to a row for 676's field, and "still to derive" of like
+sides.
+- **MB** (THM-MB). Proved on its hypotheses: what a holder must be; field lines at rest pull the hole back, for any
+  number of charges above a least one, with no most; a charge stays on our plane and goes only in whole steps; light
+  is kept.
+- **What it does not give** is how long. That a hole stays held through the write and its life is an estimate, so MB
+  names it as a second theorized step beside the field itself.
+- **B7, I1, B8** computed · theorized. The steps they name: the sharing (B7, I1) and one light cone in the bulk too
+  (B8).
+- **O3, WRITE, GMID** proved on like sides.
+- **READ at source:** 0710.5051's caveat. Light kept by magnetic charge becomes confining far away on a surface of two
+  directions. For three it argues that this can't happen, and can't rule it out in an endless bulk.
+
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
 withdraws its own word "free": ℓ is not yet fixed, which is a statement about the board, not the theory. No runs.
@@ -4700,7 +4777,7 @@ The table is generated from `warptheorem.py`'s `LEMMAS_NOW`: each row's claim, i
 owners are in the instrument. An "s" on a row's name marks the small end's row, where the two ends differ.
 *[Regenerated at item 627. It had stood at item 491's 82 rows with an owner column; the rows added at 537-548 and
 627 were in the instrument and not here.]* *[Regenerated again at item 629: four current-basis lines restated
-(SOURCEs, SETTLEs, SETTLEa, I3s).]*
+(SOURCEs, SETTLEs, SETTLEa, I3s).]* *[Regenerated at item 705.]*
 
 | clause | lemma | status | rests on | current basis |
 |---|---|---|---|---|
@@ -4719,9 +4796,9 @@ owners are in the instrument. An "s" on a row's name marks the small end's row, 
 | O | O1b no curvature singularity on the passage at the large end | proved on qb | M1 QB | focusing_parts F1-F6: curvature finite before the bounce along every part; the core QB's -- on QB |
 | O | O1c every causal route of the passage complete at the large end | proved on qb | M1 QB | focusing_parts F1-F3 on the four-dimensional stretch, the transition and the core QB's; position 2's side by time symmetry -- on QB |
 | O | O2 the horizon is not extremal: surface gravity c^2/r_h at the small end, 1/(4M) at the large | proved | M1s | kappa = c^2/r_h (rows_small O2s, C7 verified) and 1/(4M) (C3 F5, verified 261); stability S6 |
-| O | O3s the corridor survives its hold at the small end, for Wall E's scalar wave and every gravitational perturbation, the metric included (O3gs), the formed hole settling to it (SETTLEs): the face standing from the opening through the hole's life (334, 336) | proved | WRITEs SETTLEs | o3_hold O3e: the face standing through the hole's life (334, 336), the write within it; Wall E's scalar wave (Schlue, READ) and every gravitational perturbation (O3gs); the formed hole settling (SETTLEs) |
-| O | O3 the corridor survives its hold at the large end, under every gravitational perturbation (O3g), the formed hole settling to it (SETTLE) (158 (2); 160) | proved | WRITE SETTLE | o3_large Q1-Q4: the face standing through the large hole's life (close_large L3); every gravitational perturbation (O3g); the formed hole settling (SETTLE) |
-| O | O3gs our face under every gravitational perturbation at the small end: the master quantities of every type decay, the metric with them, the vector type ringing down at omega r_h = 1.134 - 0.328 i; below l = 2 the mass, or with the inflow's spin the member of that spin (face_grav) | proved | -- | face_grav W0-W4, W6: Hung, Keller and Wang's decay of every type (READ); the reconstruction regular for every type; the vector ringdown computed |
+| O | O3s the corridor survives its hold at the small end, for Wall E's scalar wave and every gravitational perturbation, the metric included (O3gs), the formed hole settling to it (SETTLEs): the face standing from the opening through the hole's life (334, 336) | proved on mb | WRITEs SETTLEs MB | o3_hold O3e: the face standing through the hole's life (334, 336), the write within it; Wall E's scalar wave (Schlue, READ) and every gravitational perturbation (O3gs); the formed hole settling (SETTLEs); held on our plane by its magnetic charge, MB's (705) |
+| O | O3 the corridor survives its hold at the large end, under every gravitational perturbation (O3g), the formed hole settling to it (SETTLE) (158 (2); 160) | proved on like sides | WRITE SETTLE | o3_hold (698): a large hole pushed off our plane comes back, on like sides (684, 694), still to derive (705); o3_large Q1-Q4: the face standing through the large hole's life (close_large L3); every gravitational perturbation (O3g); the formed hole settling (SETTLE) |
+| O | O3gs our face under every gravitational perturbation at the small end: the master quantities of every type decay, the metric with them, the vector type ringing down at omega r_h = 1.134 - 0.328 i; below l = 2 the mass, or with the inflow's spin the member of that spin (face_grav) | proved on mb | MB | face_grav W0-W4, W6: Hung, Keller and Wang's decay of every type (READ); the reconstruction regular for every type; the vector ringdown computed; held on our plane by its magnetic charge, MB's (705) |
 | O | O3g our face under every gravitational perturbation at the large end: linearised gravity around Schwarzschild stays bounded and decays to a linearised Kerr metric, at J = 0 a change of mass (face_grav) | proved | -- | face_grav W5: Dafermos, Holzegel and Rodnianski's linear stability of Schwarzschild (READ); the plane reads Schwarzschild to O((ell/r0)^2) |
 | Z | Z1q for a Z2-symmetric plane of tension q sigma_RS bounding the vacuum bulk, q 8 pi G tau(k,k) + kappa5^4 pi(k,k) = R4(k,k) + R5(n,k,n,k); R5(k,k) = 0 in the vacuum bulk; our plane is q = 1 | proved | -- | f1_audit B5, B6: Gauss and Israel's Z2 junction; the bulk's law Einstein's exactly (C9, 332) |
 | Z | Z1ts along the mouth's radial ray, our leg: the five-dimensional null energy zero, and the plane's reading, at the small end | proved | M1s | rows_small Z1t-s: Ricci-flat, zero on every radial null ray; the tangential reading the bulk's Weyl term (C1 verifier, 254) |
@@ -4751,17 +4828,17 @@ owners are in the instrument. An "s" on a row's name marks the small end's row, 
 | B | B5b a smooth wall carrying matter keeps null energy at every point (B5'b) | proved | -- | pointwise P1-P6: every kind of matter keeps null energy at every point; b5b_wall W0-W7, an exact smooth wall |
 | B | B6 k's ratio fixed by the work: between alike sides, k_n/k = (G_n/G)/(G5_n/G5); one half for d(n), with our G5 | proved | -- | three_rows W3: k = G/G5 between alike sides (exact), Einstein's law the bulk's exactly (C9); b6_once for 200's half; d(n)'s half eight_positions (691); the words M's since 701 |
 | B | B6' k's scale: our universe is defined by its plane's tension and its dark-energy offset (201) | definition | -- | M's definition (201): sigma_defines T1-T4, nature_rows B1-B3; standing as realizable (441 (2)) |
-| B | B8 the bulk's law is Einstein's exactly: the Gauss-Bonnet coupling is zero | proved | -- | gb_cone C7, C10 under M-ONE-LIGHT-CONE (328); gb_alpha B2-B3; relativity U1-U6 (324); C9 verified (332) |
-| B | B7 formation: before the opening the positions are joined with no horizons: through the bulk within one universe, by entanglement between universes (686, 689) | proved | -- | b7_geometry G1-G5 within one universe (282 (2)); b7_join J1-J4 between universes: the join needs no horizon (exact), the bulk's quiet states share across one (exact; READ), and that ours does is M's 686, a premise -- its status put to M at 701 (JOIN-701.md) |
-| I | I1 the passage is N bits of entanglement | proved | -- | axioms: 137 (1) with H1; at the small end the horizon's 3-sphere (C2) |
+| B | B8 the bulk's law is Einstein's exactly: the Gauss-Bonnet coupling is zero | computed-theorized | -- | RULED-PROOF.md section 3: gb_cone C2-C5, a Gauss-Bonnet term puts one of gravity's fronts off the light cone whichever its sign; gb_alpha B2-B3 -- theorized: one light cone in the bulk too, M's 328 |
+| B | B7 formation: before the opening the positions are joined with no horizons: through the bulk within one universe, by entanglement between universes (686, 689) | computed-theorized | -- | RULED-PROOF.md section 1: b7_geometry G1-G5 within one universe (282 (2)); b7_join J1-J4 between universes, where the join needs no horizon (exact) and the bulk's quiet states share across one (exact; READ) -- theorized: that ours is in such a state, M's 686 |
+| I | I1 the passage is N bits of entanglement | computed-theorized | -- | RULED-PROOF.md section 2: axioms and i2_capacity I2a with H1 for the most the throat can share; whole_write W1 for the N bits it does share -- theorized: that what falls in is shared beforehand (137, 100, 140, 689) |
 | I | I2 the README's N bits within the capacity bound as READ | proved | -- | i2_capacity: within the capacity bound (READ); no signal faster than light (relativity U5) |
-| I | I3s our universe's information over the hole's life at the small end: after the release the face's fine-grained entropy never exceeds its area's, the information leaving in its radiation; the island inside our face a scrambling time back, on the classical interior; nothing crossing; the end holding at most its own 176 bits (i3_info) | computed-theorized | CLOSEs | i3_info I0-I8: the Page curve after the release, the extremal surface inside the horizon on the classical interior, the end at 176 bits -- theorized, the island formula (Penington, READ);contested both ways with a massless graviton (for: Krishnan, Antonini et al.; against: Geng et al.; READ 629), unitarity common to both; I3-PROOF.md |
-| I | I3 our universe's information over the hole's life at the large end: the same, E^3 falling linearly, Page at 0.568 tau from a pure start, the surface at most 0.18/N of r0 inside the event horizon; the face shrinking through the middle into I3s's end (i3_info) | computed-theorized | CLOSE GMID | i3_info I9 with I4-I8: E^3 linear, Page at 0.568 tau, shrinking through the middle into I3s's end -- theorized as I3s; I3-PROOF.md |
-| E | E1us within one universe, our E holds our face and returns to our universe as radiation -- no influence back, at the small end | proved | CLOSEs | M-ENERGY-STAYS (336): close_small K5, K9 -- our face closes by Hawking emission over the life, its energy ours |
-| E | E1u within one universe, our E returns to our universe as radiation -- no influence back, at the large end | proved | CLOSE | M-ENERGY-STAYS (336): close_large L3, L5 -- the large hole's life at least 2.417 N clocks, its energy radiated into our universe |
+| I | I3s our universe's information over the hole's life at the small end: after the release the face's fine-grained entropy never exceeds its area's, the information leaving in its radiation; the island inside our face a scrambling time back, on the classical interior; nothing crossing; the end holding at most its own 176 bits (i3_info) | computed-theorized | CLOSEs MB | i3_info I0-I8: the Page curve after the release, the extremal surface inside the horizon on the classical interior, the end at 176 bits -- theorized, the island formula (Penington, READ);contested both ways with a massless graviton (for: Krishnan, Antonini et al.; against: Geng et al.; READ 629), unitarity common to both; I3-PROOF.md |
+| I | I3 our universe's information over the hole's life at the large end: the same, E^3 falling linearly, Page at 0.568 tau from a pure start, the surface at most 0.18/N of r0 inside the event horizon; the face shrinking through the middle into I3s's end (i3_info) | computed-theorized | CLOSE GMID MB | i3_info I9 with I4-I8: E^3 linear, Page at 0.568 tau, shrinking through the middle into I3s's end -- theorized as I3s; I3-PROOF.md |
+| E | E1us within one universe, our E holds our face and returns to our universe as radiation -- no influence back, at the small end | proved on mb | CLOSEs MB | M-ENERGY-STAYS (336): close_small K5, K9 -- our face closes by Hawking emission over the life, its energy ours; held on our plane by its magnetic charge, MB's (705) |
+| E | E1u within one universe, our E returns to our universe as radiation -- no influence back, at the large end | proved on mb | CLOSE MB | M-ENERGY-STAYS (336): close_large L3, L5 -- the large hole's life at least 2.417 N clocks, its energy radiated into our universe; held on our plane by its magnetic charge, MB's (705) |
 | E | E2us within one universe, position 2's face releases its own energy at its closing, at the small end | proved | CLOSEs FACE2s | 110, 111 (a), 240; close_small K9; position 2's face open only for the release, at most 2 r_h/c, and holding (face2_release) |
 | E | E2u within one universe, position 2's face releases its own energy at its closing, at the large end | proved | CLOSE FACE2 | 110, 111 (a), 240; close_large L4, L5; position 2's face holding through the release (face2_release) |
-| E | E1xs between universes, nothing of our E crosses: our E stays ours, position 2's energy its own; the README crosses, at the small end | proved | CLOSEs FACE2s | M-ENERGY-STAYS (336), 240, 111 (b): nothing of our E crosses, the README does, emerging whole at position 2 (face2_release) |
+| E | E1xs between universes, nothing of our E crosses: our E stays ours, position 2's energy its own; the README crosses, at the small end | proved on mb | CLOSEs FACE2s MB | M-ENERGY-STAYS (336), 240, 111 (b): nothing of our E crosses, the README does, emerging whole at position 2 (face2_release); held on our plane by its magnetic charge, MB's (705) |
 | E | E1x between universes, nothing of our E crosses; the README crosses, at the large end | proved | CLOSE FACE2 | M-ENERGY-STAYS with close_large L3; the README's crossing M's (111 (b), 230, 240), emerging whole (face2_release) |
 | E | E2xs between universes, position 2's face releases position 2's own energy at its closing, which the build uses, at the small end | proved | CLOSEs FACE2s | 110, 111 (a), 240: position 2's own closing energy, which the build uses; close_small K9; face2_release |
 | E | E2x between universes, position 2's face releases its own energy at its closing, at the large end | proved | CLOSE FACE2 | 110, 111 (a), 240; close_large L4, L5; face2_release |
@@ -4783,25 +4860,28 @@ owners are in the instrument. An "s" on a row's name marks the small end's row, 
 | N | M1P2x position 2's side reads eq. (17)'s other leg at the large end | proved | M1 | m1p2x_large Y1-Y9: the glued object's isometry, position 2's face's junction, its blueshift bounded |
 | N | FARs a far boundary at the small end: on the coincident pair's two-sided bulk, a far surface enclosing the README's hole, strictly untrapped at every ell through the write, the arrival and the hole's life | proved | -- | far_small F0-F11 (347-355; verified 355): every far surface at least as deep as it is wide strictly untrapped at every ell |
 | N | FAR a far boundary at the large end: on the coincident pair's two-sided bulk with the record's four-dimensional hole, a far surface enclosing it, strictly untrapped at every ell | proved | -- | far_large L0-L11 (350-355; verified 355) with Garriga and Tanaka's far field (READ): a deep enough far surface strictly untrapped |
-| N | WRITEs the bulk held through the whole write at the small end, its least time with the face at its size the balance write, 8.63e14 clocks of r_h/c (the energy's delivery 9.49 clocks, 437) | proved | -- | write_cypher W5; passage_est Q4: the balance write, 8.63e14 clocks at the example, the face at its size in the mean |
-| N | WRITE the static bulk held through the whole write at the large end, its least time with the face at its size the balance write, 3 N ln2/(32 pi alpha) clocks of GM/c^3 (the energy's delivery 28.48 clocks) | proved | -- | write_large X1-X3: the large brane hole static (Figueras and Wiseman, READ); the balance write 3 N ln2/(32 pi alpha) clocks of GM/c^3 |
-| N | ARRIVALs the arrival at the small end: E(N) forms our face as it arrives, all at once; the README's bits follow over the write (passage_est), their rebuild at position 2 R5's and E3's | proved | -- | arrival_small V0-V14 (verified 348): E(N) forms our face as it arrives, all at once; the bits over the write (passage_est) |
+| N | WRITEs the bulk held through the whole write at the small end, its least time with the face at its size the balance write, 8.63e14 clocks of r_h/c (the energy's delivery 9.49 clocks, 437) | proved on mb | MB | write_cypher W5; passage_est Q4: the balance write, 8.63e14 clocks at the example, the face at its size in the mean; held on our plane by its magnetic charge, MB's (705) |
+| N | WRITE the static bulk held through the whole write at the large end, its least time with the face at its size the balance write, 3 N ln2/(32 pi alpha) clocks of GM/c^3 (the energy's delivery 28.48 clocks) | proved on like sides | -- | write_large X1-X3: the large brane hole static (Figueras and Wiseman, READ); the balance write 3 N ln2/(32 pi alpha) clocks of GM/c^3; on like sides (684, 694), still to derive (705) |
+| N | ARRIVALs the arrival at the small end: E(N) forms our face as it arrives, all at once; the README's bits follow over the write (passage_est), their rebuild at position 2 R5's and E3's | proved on mb | MB | arrival_small V0-V14 (verified 348): E(N) forms our face as it arrives, all at once; the bits over the write (passage_est); held on our plane by its magnetic charge, MB's (705) |
 | N | ARRIVAL the arrival at the large end: the README's E forms the corridor at the opening, its bits following over the write; the rebuild inside the reconstructible region R5's (198, M's guess; 437 (3); 443 (1)) | proved | -- | arrival_large on M's rulings (384): the README's E forms the corridor at the opening, its bits following over the write |
 | N | G0s the static corridor at the small end is unique, order by order in r_h/ell: Tangherlini's static perturbations of every type and degree l >= 2 have no zero mode regular at the horizon and decaying outward; l = 0 is the mass, fixed by N, and l = 1 normal to the plane the position (g0_small) | proved | -- | g0_small Z0-Z6: positive master potentials, no static zero mode at l >= 2; below l = 2 the mass and rotations; every order fixed (Karasik et al., READ) |
-| N | GMID the static corridor's family through the middle, its radius on the plane from 0.2 to 20 ell: one member for each N, E(N) increasing and fixed by the first law between the two ends' laws, the surface gravity positive, no fold and no zero mode (gmid) | proved | -- | gmid G0-G7: corridor_p2's family at two resolutions, monotone, its ends matched, the first law closing to 2.2e-4; Figueras and Wiseman's no zero modes (READ) |
+| N | GMID the static corridor's family through the middle, its radius on the plane from 0.2 to 20 ell: one member for each N, E(N) increasing and fixed by the first law between the two ends' laws, the surface gravity positive, no fold and no zero mode (gmid) | proved on like sides | -- | gmid G0-G7: corridor_p2's family at two resolutions, monotone, its ends matched, the first law closing to 2.2e-4; Figueras and Wiseman's no zero modes (READ); on like sides (684, 694), still to derive (705) |
 | N | SETTLEs the formed hole settles at the small end to Tangherlini of its final mass: the end state proved, linear settling proved with the metric, the nonlinear evolution computed to the scheme's resolution, its proof theorized (settle_late) | computed-theorized | ARRIVALs | settle_late S0-S5: the end state Tangherlini (proved), linear settling (proved; N1*'s Proposition 10.1, 544), the nonlinear evolution computed; the stability theorem in the class proved by the reader's edition (thm:settling (i), 604; g_lambda's own data, Theorem 44.1) for lambda <= lambda1 < delta, log10 delta < -7.666e16 (certified, deltacap5, 629), far below the record's wavelengths -- theorized, the threshold's reach; SETTLE-PROOF.md, SETTLE-EDITION.md |
 | N | SETTLE the formed hole settles at the large end, nonlinearly, to Schwarzschild of its final mass, to O((ell/r0)^2): on the plane its data are axisymmetric with zero Komar angular momentum, within Dafermos, Holzegel, Rodnianski and Taylor's corollary (settle_large) | proved | ARRIVAL | settle_large E0-E4: axisymmetric with zero Komar J on the plane (exact); Dafermos, Holzegel, Rodnianski and Taylor's Corollary III.3.1 (READ), to O((ell/r0)^2) |
 | N | SETTLEa the formed hole settles outside the class, under perturbations breaking its symmetry: at the large end to a nearby Kerr hole, within Hintz's theorem, to O((ell/r0)^2); at the small end to a nearby Myers-Perry hole, its linear settling proved (O3gs), its nonlinear proof theorized; for the inflow's own spin the end state within 2.9e-15 of Tangherlini (settle_asym) | computed-theorized | SETTLEs SETTLE | settle_asym A0-A3: the end state's parameters by symmetry (exact), the Myers-Perry family's first law (exact), the inflow's spin moving it by 2.9e-15; Hintz's theorem (READ) at the large end; at the small end the five-dimensional theorem proved by the reader's edition (thm:settling (ii), 604) within delta, log10 delta < -7.666e16 (certified, 629) -- theorized, the threshold's reach; SETTLE-PROOF.md section 6, SETTLE-EDITION.md |
-| N | CLOSEs the closing at the small end: our face by Hawking emission over the hole's life, the energy ours; position 2's face closing as the README's last part leaves it (390), its holding until then FACE2s's | proved | -- | M-ENERGY-STAYS (336), close_small K1-K9: our face closes by Hawking emission after 8.57e14 clocks; position 2's face at the release (face2_release) |
+| N | CLOSEs the closing at the small end: our face by Hawking emission over the hole's life, the energy ours; position 2's face closing as the README's last part leaves it (390), its holding until then FACE2s's | proved on mb | MB | M-ENERGY-STAYS (336), close_small K1-K9: our face closes by Hawking emission after 8.57e14 clocks; position 2's face at the release (face2_release); held on our plane by its magnetic charge, MB's (705) |
 | N | FACE2s position 2's face holds through its open period at the small end: the white hole of our hole's mass (bounce_qm's reflected state, transition5q supporting), open while the README is within it (390), the release whole at the write's end (432 (2)), at most 2 r_h/c | proved on qb | QB | face2_release V1-V5: open only for the release, at most 2 r_h/c, and holding (t_q 17.9 times longer; Barcelo et al., READ); the white hole bounce_qm's reflected state -- on QB |
-| N | CLOSE the closing at the large end: our face by Hawking emission; position 2's face closing as the README's last part leaves it (390), its holding until then FACE2's | proved | -- | close_large L1-L5 on M-ENERGY-STAYS: closes by Hawking emission over the large hole's life, at least 2.417 N clocks |
+| N | CLOSE the closing at the large end: our face by Hawking emission; position 2's face closing as the README's last part leaves it (390), its holding until then FACE2's | proved on mb | MB | close_large L1-L5 on M-ENERGY-STAYS: closes by Hawking emission over the large hole's life, at least 2.417 N clocks; held on our plane by its magnetic charge, MB's (705) |
 | N | FACE2 position 2's face holds through its open period at the large end: the white hole of our hole's mass, open while the README is within it (390), the release whole at the write's end (432 (2)), at most 4 clocks of GM/c^3 | proved on qb | QB | face2_release at the large end: open at most 4 clocks of GM/c^3 and holding through it; the white hole bounce_qm's reflected state -- on QB |
 | N | SOURCEs the README's source at the small end: its information as energy alone, delivered onto the README's own five-dimensional hole as the theorem requires (344, 346, 386, 439) | computed-theorized | -- | SOURCE-PROOF.md: THM-SOURCE parts A-E (the read, the emitter, the high-frequency limit, delivery within half a bit); N1*, Theorem P and Theorem M proved (Theorem M at D632, 629) -- theorized steps named, the passage at the physical wavelength among them: no existence beyond the seed region in the record's formulation (Jordan block; CERTIFY-10L5, 629); one horizon on the record's slices, no inner marginally trapped surface (mots545, 545) |
 | N | SOURCE the README's source at the large end: its information as energy alone, delivered onto the large hole as the theorem requires (344, 346, 386, 439) | computed-theorized | -- | SOURCE-PROOF.md at the large end, as SOURCEs -- theorized steps named |
 | N | QB the quantum bounce M chose at 273, realized in quantum mechanics: the interior's exact Kantowski-Sachs sector quantised from general relativity's own Hamiltonian, evolving unitarily in the bulk's clock (bounce_qm, bounce_close, bounce_proof) | computed-theorized | -- | BOUNCE-PROOF.md L1-L14 (bounce_qm Q1-Q9, bounce_close C1-C6, bounce_proof P1-P6): unitary reflection at r = 0, two horizons only -- theorized, quantum mechanics at Planckian curvature |
+| N | MB the bulk's magnetic field M ruled at 676, realized as light's strength following the heavy field's own wave across our plane: light and electric charge kept to our plane; a magnetic charge a line through our plane, that cannot leave it and that a hole loses only in whole steps; and a hole far thinner than ell and wider than our plane is thick drawn back to the middle by any count of charges above a least one that our plane's own part of gravity sets, with no most (field_proof) | computed-theorized | -- | FIELD-PROOF.md THM-MB, parts 1-5 (field_proof F1-F9): the rule for a holder, the sign of the pull and that more never lets go, the charge kept in whole steps, light kept -- theorized: the field itself (676), and that the hole stays held through the write and its life |
 
-95 rows, 73 lemmas and 22 inputs: 66 PROVED, 16 PROVED on QB, 6 DEFINITION, 7 COMPUTED-THEORIZED. *[Item 627: H3
-added beside H1, the gravity-first basis (M-T5-CLAUSE).]*
+96 rows, 73 lemmas and 23 inputs: 51 PROVED, 16 PROVED on QB, 9 PROVED on MB, 3 PROVED on like sides, 6 DEFINITION,
+11 COMPUTED-THEORIZED. *[Item 705: MB added beside QB, the bulk's magnetic field, and fifteen rows name the ruling they
+rest on (M-FIELD-ROW, M-ALIKE-TO-DERIVE; `RULED-702.md`). It read 95 rows and 22 inputs, 66 PROVED and 7
+COMPUTED-THEORIZED before.]* *[Item 627: H3 added beside H1, the gravity-first basis (M-T5-CLAUSE).]*
 
 *The count as it stood at item 491, with its notes, kept as the record:* 82 rows, 66 lemmas and 16 inputs: 74 proved, 6 definitions, 2 OPEN *[Item 491: FACE2s and FACE2 proved on 432 (2)
 (face2_release.py), the eight on them back to proved, R1 back to your definition (r1_exact.py); SOURCEs and SOURCE stay

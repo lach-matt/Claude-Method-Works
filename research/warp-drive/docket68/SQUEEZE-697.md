@@ -140,6 +140,8 @@ rows already take that as given.
   device would have to fall with it, as in orbit, or catch it another way.
 - **O3,** the last row that needs an argument.
   *[Item 698 (`ROCKING-698.md`): it stands. 92 stand, none needs an argument, 3 don't hold as worded.]*
+  *[Item 701: no row is left that doesn't hold as worded (`JOIN-701.md`). Item 702: a body's count is a quarter of the
+  one used here, so it takes about 15,000 charges (`BITS-702.md`).]*
 
 ## 9. Sources
 

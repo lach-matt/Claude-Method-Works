@@ -6,6 +6,13 @@ ruling isn't a proof. This is the first step of 670's list, row by row.
 **A draft for M. Nothing in the register has been changed.** The table is `rulings_audit.json`. Its check is
 `rulings_audit.py` (12 checks, 6 mutants, one second). `rulings_table.py` holds the verdicts and wrote the table.
 
+*[Item 705, the same day. M answered both questions of section 9: "Yes" to the first, and to the second, of like sides,
+"still to derive". So the labels below are in the register. The field's row is MB, with its complete proof in
+`lemmas/FIELD-PROOF.md`. O3, WRITE and GMID read "proved on like sides". The proofs of B7, I1 and B8 are in
+`lemmas/RULED-PROOF.md`. The counts are now 51 proved, 16 on QB, 9 on MB, 3 on like sides, 11 computed · theorized and 6
+definitions, 96 rows. One thing the field's proof found: it gives a hole a place of rest, and not that it stays there
+through the write and its life. MB names that as a second theorized step, since the nine rows need it.]*
+
 ## 1. In short
 
 - **14 of the 95 rows make a claim that fails when a ruling the math hasn't derived is taken away.** Twelve of them

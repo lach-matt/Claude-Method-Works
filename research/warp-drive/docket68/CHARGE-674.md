@@ -15,6 +15,8 @@ needs about 25,000 magnetic charges, up to 2.5 million at worst.]*
   2.16 times the matching amount.
 - **The hole has to keep the charge for the whole write.** Electric charge fails that test, and so does any new force
   that ordinary matter carries, for anything as big as a body.
+  *[Item 702 (`FORCE-702.md`): with like sides (684) a force 3 × 10⁻⁸ as strong as gravity would hold a body, and the
+  tests allow it for a reach of 3 cm to 8 km. Nothing may carry the charge in (680), so magnetism stays the holder.]*
 - **Magnetic charge passes it.** It is the one known kind of charge that a hole can't shed. No one has ever seen one.
 - **The offset can't hold the hole itself.** It gives exactly nothing. But it points to the answer: the offset work's
   own field comes in whole steps that can't leak away, and magnetism has a field of just that kind.

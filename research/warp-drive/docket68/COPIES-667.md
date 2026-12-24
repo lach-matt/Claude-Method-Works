@@ -17,6 +17,8 @@ direct pushes are forbidden up to the fifth power.]*
 - **Six does, if our plane's two sides are alike and are separate places:** three walls times two sides.
 - **Your rulings pull both ways on that condition** (section 4). It is the one thing I need from you.
 - **With six, ℓ is at most 8.8 μm,** if each leak is carried once.
+  *[Item 702 (`INSIDE-702.md`): 10.7 μm. This page counted gravity's waves on one side of our plane only. With both
+  counted six copies allow every ℓ in the window.]*
 - **One objection is still not settled:** gravity itself may push the light field directly (section 6).
 
 ## 1. The symmetries of the bulk (computed, exact; READ)

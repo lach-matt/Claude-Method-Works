@@ -14,6 +14,8 @@ They are corrected here. No register row changes.
 side is more of our own bulk, and this page's numbers, which are for a bulk of twice our ℓ there, have to be worked
 again for like sides.]*
 
+*[Item 702 (`INSIDE-702.md`): done. For like sides the inside adds nothing to the light field's height.]*
+
 **In short.**
 - **The inside is worked out,** from the middle of our plane outward, with our bulk on one side and position 2's,
   twice the size, on the other.

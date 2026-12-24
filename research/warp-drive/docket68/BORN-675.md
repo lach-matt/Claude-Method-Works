@@ -58,6 +58,11 @@ electricity can't enter. It is the same everywhere, so it picks out no direction
 (639, 659, 674). For a thin surface in flat space, Dvali, Nielsen and Tetradis argue that nothing else can: what
 surrounds it "must be of the magnetic type" (READ, 0710.5051). Bent space alone doesn't do it.
 
+*[Item 705: the same paper has a caveat this page left out (READ again at source). On a surface with two directions,
+light kept this way becomes confining over exponentially large distances, since the bulk's magnetic charges tunnel
+through. For three directions, as ours has, it argues that this can't happen, and can't rule it out if the bulk is
+endless with no gap. See `lemmas/FIELD-PROOF.md`, section 6.]*
+
 **It fits the heavy field** (computed, exact). Suppose light's strength at each depth follows cos² of the heavy field's
 angle. That is the one wave the heavy field's own energy already has (659). Then:
 - light is full strength in the middle of our plane, and gone where the heavy field has settled;

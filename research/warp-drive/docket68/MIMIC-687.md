@@ -188,6 +188,8 @@ with the antimatter elements, c(n).]*
 - **Whether the sharing is the join** (section 5): waits on you.
 - **How many bits are shared already,** and how all N are there at the bounce.
 - **A bounce between two unlike worlds, worked in full.**
+  *[Item 702 (`CELLS-702.md`): not needed for anything as small as a person. Every cell with walls like ours has our
+  G₅, so a small hole's two faces are alike. For a large README it stays open.]*
 - **The trip within our own universe,** where both places are in one cell (section 4).
 - **The other side of our plane** (684): not ruled.
 - **The blanks in the spectra index.** Recorded, not repaired.

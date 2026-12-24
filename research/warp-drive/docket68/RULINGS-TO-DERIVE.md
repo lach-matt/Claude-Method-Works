@@ -7,6 +7,13 @@ Carried as M-DERIVE-RULINGS, a standing direction for later. This is a first lis
 `M-RULINGS-2026-10-03.md`. **It is not complete, and nothing in it has been derived because of this list.** The
 right-hand column says only what the record holds today. Every ruling stays in force while it waits here.
 
+*[Item 702 (`RULED-702.md`): the first step is done. Every row was read for the rulings its argument needs. Item 705:
+the rows now say so, and M added one ruling to this list by name.]* **Four show in the register:** the magnetic field
+that fills the bulk (675, 676), which nine rows stand on; the sharing with position n (686, 689, with 100, 137 and
+140), rows B7 and I1; one light cone in the bulk too (328), row B8; and **like sides (684, 694), "still to derive"
+(705),** rows O3, WRITE and GMID. A lead for the last: if the law of the heavy field (660) reads the same for either
+sign, its two resting values have one energy, and the bulk bends the same on both sides.
+
 ## The bulk, our plane and its fields
 
 | Item | The ruling | What the record holds today |

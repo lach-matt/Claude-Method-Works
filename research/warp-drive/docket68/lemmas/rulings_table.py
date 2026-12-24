@@ -364,8 +364,11 @@ def build(write=True):
     p2 = load("lemmas/phase2.py", "ra_p2")
     pr = load("lemmas/prior_art.py", "ra_pr")
     rows = []
-    for clause, name, status, _ in wt.LEMMAS_NOW:
+    for clause, name, _, _ in wt.LEMMAS_NOW:                      # the statuses as they stood before 705 carried this in
         key = name.split()[0]
+        if key not in wt.STATUS_BEFORE_705:
+            continue                                               # MB, the row 705 added
+        status = wt.STATUS_BEFORE_705[key]
         r = R[key]
         rul = old_letters(key, pa, p2, pr)
         seen = {x["item"] for x in rul}

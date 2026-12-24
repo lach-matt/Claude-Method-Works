@@ -129,6 +129,8 @@ have rest mass. At 386 the board had found that light-like carriers alone would 
 Later items went back to counting everything, and 676's fast write runs on electrons along the lines. That has to be
 worked again with carriers that have no rest mass.
 
+*[Item 702 (`WRITE-702.md`): done. Light alone does it.]*
+
 ## 6. What this corrects
 
 - **679's proposal is withdrawn,** and so is its question to you. What squeezes the lines is open again. Light can't,

@@ -113,7 +113,12 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"What squeezes the lines (is|to put them in is) (open|still owed)", 697),
               (r"which\s+slid off at 1\.1 ℓ before", 697), (r"could be sent with filler\.\s+The", 697),
               (r"91 stand, 1 needs", 698), (r"O3, the last row that needs an argument", 698),
-              (r"One still needs an argument, O3", 698), (r"d\(n\) is the position 2 of your\s+200", 700),
+              (r"One still needs an argument, O3", 698),
+              (r"at most <b>8\.8 μm", 702), (r"or to 8\.8 μm with six copies", 702), (r"or 8\.8 if the separate field", 702),
+              (r"4 to 40 seconds in place of 11 hours", 702), (r"three wait on your words", 701),
+              (r"three don&#x27;t hold as worded", 701), (r"91 in 100 say where an atom is", 702),
+              (r"the write has to be worked again", 702), (r"All 95 rows pass", 705),
+              (r"d\(n\) is the position 2 of your\s+200", 700),
               (r"squeezing them takes about 2×10⁸ J", 697), (r"goes to\s*a second universe \(454\)", 693))
 
 
@@ -190,6 +195,10 @@ def chip(aud, rid, status=None):
         return k, "Computed · theorized"
     if k == "ok" and (status or {}).get(rid) == "PROVED on QB":           # [item 542] M: 'PROVED on QB'
         return k, "Passes · on QB"
+    if k == "ok" and (status or {}).get(rid) == "PROVED on MB":           # [item 705] M: 'Yes'
+        return k, "Passes · on the field"
+    if k == "ok" and (status or {}).get(rid) == "PROVED on like sides":   # [item 705] M: 'still to derive'
+        return k, "Passes · on like sides"
     if k == "open" and any("own claim (OPEN)" in x for x in aud[rid]):
         return k, "Open"
     return k, {"ok": "Passes", "def": "Deferred", "open": "Beyond · 273"}.get(k) or \

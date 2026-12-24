@@ -6,6 +6,9 @@ wording for the three rows that don't hold as worded.
 **These are drafts for you to rule on. The register has not been changed.** Instrument: `lemmas/three_rows.py` (7
 checks, 3 mutants).
 
+*[Item 701: M adopted all four ("Yes"). They are in the register (`JOIN-701.md`). Item 705: B7 is computed ·
+theorized.]*
+
 My first drafts were wrong. A helper told to break them did, and I checked each fault at its source. It then found no
 fault in the wording of the second set, and eleven in what I said about it. Those are mended here too, and one of them
 led me to a simpler wording for B4a and B7.

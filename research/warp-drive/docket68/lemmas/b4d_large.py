@@ -141,11 +141,14 @@ LEAST_WRITE_M = 28.4777                     # encode_read E5, clocks of m/c (4D)
 LEAST_WRITE_RH = 9.4926                     # encode_read E5, clocks of r_h/c (5D)
 V11_RAMP, V11_FLOOR = 5.39, 66980           # arrival_small V11 (b)
 ELL, EARTH_R0 = 10.607e-6, 8.870e-3         # earth_cap K3; close_large / bearing26
-CELLS = (("before the opening", "B7", "PROVED"), ("the global shape", "B4a", "PROVED"),
-         ("the opening", "ARRIVAL", "PROVED"), ("the hold", "O3", "PROVED"), ("the write", "WRITE", "PROVED"),
+CELLS = (("before the opening", "B7", "COMPUTED-THEORIZED"),   # [705: M-FIELD-ROW]
+         ("the global shape", "B4a", "PROVED"),
+         ("the opening", "ARRIVAL", "PROVED"), ("the hold", "O3", "PROVED on like sides"),   # [705: M-ALIKE-TO-DERIVE]
+         ("the write", "WRITE", "PROVED on like sides"),
          ("the interior", "O1c", "PROVED on QB"), ("no singularity on the passage", "O1b", "PROVED on QB"),   # [542]
-         ("position 2's face", "M1P2x", "PROVED"), ("our face's closing", "CLOSE", "PROVED"),
-         ("the far boundary", "FAR", "PROVED"), ("the bulk's law", "B8", "PROVED"), ("the near bulk", "B2t", "PROVED"))   # [item 478: the rows proved by computation]
+         ("position 2's face", "M1P2x", "PROVED"), ("our face's closing", "CLOSE", "PROVED on MB"),   # [705]
+         ("the far boundary", "FAR", "PROVED"), ("the bulk's law", "B8", "COMPUTED-THEORIZED"),
+         ("the near bulk", "B2t", "PROVED"))   # [item 478: the rows proved by computation]
 
 
 def _item(n):

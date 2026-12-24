@@ -217,6 +217,12 @@ N1* session (D632), its repairs read; the settling threshold certified at log10 
 passage named exactly (CERTIFY-10L5: no existence beyond the seed region, a Jordan block); the island formula
 contested both ways, both sides unitary.  Notes on SOURCEs, SOURCE, SETTLEs, SETTLEa, I3s and I3; four basis lines
 restated.  No status moves; the counts unchanged.]
+[Item 701: B4a, B5a, B6 and B7 in the words M adopted (JOIN-701.md), and three clauses of the statement with them.]
+[Item 705: rows that rest on a ruling the math hasn't derived say so (M: 'Yes'; 'still to derive'; RULED-702.md).  MB,
+the bulk's magnetic field of 676, added beside QB, COMPUTED-THEORIZED with its complete proof (lemmas/FIELD-PROOF.md);
+nine rows PROVED on MB (O3s, O3gs, WRITEs, ARRIVALs, CLOSEs, E1us, E1xs, CLOSE, E1u); O3, WRITE and GMID PROVED on
+like sides; B7, I1 and B8 COMPUTED-THEORIZED (lemmas/RULED-PROOF.md).  No row's words change.  96 rows: 51 PROVED, 16
+PROVED on QB, 9 PROVED on MB, 3 PROVED on like sides, 6 DEFINITION, 11 COMPUTED-THEORIZED.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -259,7 +265,9 @@ QB').  So the theorem is proved on QB and on SOURCE's named theorized steps.  It
 more named theorized steps, each COMPUTED-THEORIZED with its complete proof -- the island formula (I3s, I3;
 lemmas/I3-PROOF.md) and the formed hole's nonlinear settling at the small end (SETTLEs; lemmas/SETTLE-PROOF.md).  So
 the theorem is proved on QB, on SOURCE's, I3's and SETTLEs's named theorized steps.  Item 548: one more, the small
-end's nonlinear settling without the class's symmetry (SETTLEa; SETTLE-PROOF.md section 6).]
+end's nonlinear settling without the class's symmetry (SETTLEa; SETTLE-PROOF.md section 6).  Item 705: three more,
+the bulk's magnetic field (MB), the sharing with position n (B7, I1) and one light cone in the bulk too (B8), and one
+ruling still to derive, like sides (O3, WRITE, GMID).]
 
   T1  the PROVED lemmas are re-run: exactE.py's identities (z3), passage5d.py's identity and Q, localbulk.py's Gauss
       condition, stability.py's surface gravity, coin.py's passage reading.  [Item 331: stability.py's S1 re-run is
@@ -2374,10 +2382,10 @@ NOTE_701 = {
            "is half ours; 200's own position had twice our G (COUNT-CYPHER.md)"),
     "B7": ("within one universe as before (b7_geometry.py G1-G5; both places on our one plane, so 275 is not needed).  "
            "Between universes (lemmas/b7_join.py): sharing needs no horizon and makes none, and nothing done on one "
-           "side shows on the other (J1, exact); across a horizon the bulk's quiet states share (J2, exact; READ: Verch and "
-           "Werner, Hollands and Sanders), but not every state does (J4; READ: Sanders 2304.03120).  So that ours does "
-           "is a premise, M's 686 with 100 and 140.  STATUS PUT TO M (JOIN-701.md): the board finds "
-           "COMPUTED-THEORIZED, that premise its theorized step; unchanged here until M rules"),
+           "side shows on the other (J1, exact); across a horizon the bulk's quiet states share (J2, exact; READ: "
+           "Verch and Werner, Hollands and Sanders), but not every state does (J4; READ: Sanders 2304.03120).  "
+           "So that ours does "
+           "is a premise, M's 686 with 100 and 140.  Its status was put to M (JOIN-701.md) and ruled at 705"),
 }
 LEMMAS_NOW = [(c, NAME_701.get(n.split()[0], n), s_, t + ("  [Item 701] M adopted these words; before: '%s'.  %s" % (
     WAS_701[n.split()[0]].split(" ", 1)[1], NOTE_701[n.split()[0]]) if n.split()[0] in NAME_701 else ""))
@@ -2393,6 +2401,86 @@ CURRENT_BASIS["B6"] = ("three_rows W3: k = G/G5 between alike sides (exact), Ein
 CURRENT_BASIS["B7"] = ("b7_geometry G1-G5 within one universe (282 (2)); b7_join J1-J4 between universes: the join "
                        "needs no horizon (exact), the bulk's quiet states share across one (exact; READ), and that ours "
                        "does is M's 686, a premise -- its status put to M at 701 (JOIN-701.md)")
+# [Item 705] M: "Yes", to 676's field getting a row of its own, computed-theorized, with nine rows proved on it, and to
+# B7, I1 and B8 becoming computed-theorized (M-FIELD-ROW); "still to derive", of like sides (M-ALIKE-TO-DERIVE), so
+# that O3, WRITE and GMID read "PROVED on like sides" (RULED-702.md sections 6 and 9).  No row's words are changed.
+MB_ROW = ('N', "MB the bulk's magnetic field M ruled at 676, realized as light's strength following the heavy "
+               "field's own "
+               "wave across our plane: light and electric charge kept to our plane; a magnetic charge a line through "
+               "our plane, that cannot leave it and that a hole loses only in whole steps; and a hole far thinner than "
+               "ell and wider than our plane is thick drawn back to the middle by any count of charges above a least "
+               "one that our plane's own part of gravity sets, with no most (field_proof)", "COMPUTED-THEORIZED",
+          "item 705 (M: 'Yes').  Complete proof lemmas/FIELD-PROOF.md (THM-MB, parts 1-5; M-CT-PROOF).  Theorized, "
+          "named: (1) that the bulk on both sides of our plane is filled with condensed magnetic charge, and light's "
+          "strength follows cos^2 of the heavy field's angle (676 on 675; argued in print for flat space, 0710.5051, "
+          "not derived for a bent bulk); (2) that a hole so held stays held against its own heat, and keeps its "
+          "charges, through the write and its life, which the nine rows on this one need and which is an estimate "
+          "(alike_sides, charges_in, mouth_charge).  Not in the row: any count of charges, any time, any holding "
+          "size.  The example README's hole is narrower than our plane is thick and lies outside the proof")
+ON_FIELD = ("O3s", "O3gs", "WRITEs", "ARRIVALs", "CLOSEs", "E1us", "E1xs", "CLOSE", "E1u")
+ON_ALIKE = ("O3", "WRITE", "GMID")
+CT_705 = {
+    "B7": ("that the bulk is in a state that shares between our cell and position n's (M's 686, with 100 and 140).  "
+           "Its first half, within one universe, needs no such step"),
+    "I1": ("that what forms the hole and what falls into it is shared one for one with position n beforehand (M's 137 "
+           "with 100, 140 and 689).  On it the hole shares exactly N bits with position n at the write's end, the most "
+           "its area allows, for a write of any length (lemmas/whole_write.py W1); without it the row says no more "
+           "than H1"),
+    "B8": ("that every front keeps one light cone in the bulk too, near a hole and across a gravity wave (M's 328); it "
+           "is measured in nearly flat space only"),
+}
+NOTE_705_FIELD = ("  [Item 705] PROVED on MB (M: 'nine rows proved on it ... - Yes'): the row's argument needs the hole "
+                  "kept on our plane by its magnetic charge, and that is the input row MB (COMPUTED-THEORIZED; complete "
+                  "proof FIELD-PROOF.md, whose section 5 says row by row what the theorem gives and what is the named "
+                  "step).  Without the field the hole drifts off our plane (RULED-702.md section 5)")
+NOTE_705_ALIKE = ("  [Item 705] PROVED on like sides: the row's argument needs the bulk to bend alike on the "
+                  "two sides of "
+                  "our plane (684, 694), which M ruled is not part of the definition of our universe and is 'still to "
+                  "derive'.  Nobody has found the row false without it; it would have no argument (RULED-702.md)")
+STATUS_BEFORE_705 = {n.split()[0]: s_ for _, n, s_, _ in LEMMAS_NOW}
+_rows_705 = []
+for c, n, s_, t in LEMMAS_NOW:
+    k = n.split()[0]
+    if k in ON_FIELD:
+        s_, t = "PROVED on MB", t + NOTE_705_FIELD
+    if k in ON_ALIKE:
+        s_, t = "PROVED on like sides", t + NOTE_705_ALIKE
+    if k in CT_705:
+        s_, t = "COMPUTED-THEORIZED", t + ("  [Item 705] COMPUTED-THEORIZED (M: 'Yes').  Complete proof "
+                                           "lemmas/RULED-PROOF.md.  Theorized, named: " + CT_705[k])
+    if k in ("I3s", "I3"):
+        t = t + ("  [Item 705] Its end needs the charges of MB as well, a second named step.  Two of its "
+                 "claims, that the "
+                 "face's entropy never exceeds its area's and that the end owes at most its own bits, and the latest "
+                 "moment by which information has to be leaving, follow by count without the island formula "
+                 "(lemmas/i3_free.py; ISLANDS-702.md, which drafts the split)")
+    _rows_705.append((c, n, s_, t))
+    if k == "QB":
+        _rows_705.append(MB_ROW)
+LEMMAS_NOW = _rows_705
+RESTS_ON_NOW.update({k: (RESTS_ON_NOW[k] + " MB") if k in RESTS_ON_NOW else "MB" for k in ON_FIELD + ("I3s", "I3")})
+CURRENT_BASIS["MB"] = ("FIELD-PROOF.md THM-MB, parts 1-5 (field_proof F1-F9): the rule for a holder, the sign "
+                       "of the pull "
+                       "and that more never lets go, the charge kept in whole steps, light kept -- theorized: the "
+                       "field itself (676), and that the hole stays held through the write and its life")
+for _k in ON_FIELD:
+    CURRENT_BASIS[_k] += "; held on our plane by its magnetic charge, MB's (705)"
+for _k in ON_ALIKE:
+    CURRENT_BASIS[_k] += "; on like sides (684, 694), still to derive (705)"
+CURRENT_BASIS["O3"] = ("o3_hold (698): a large hole pushed off our plane comes back, on like sides (684, 694), still to "
+                       "derive (705); " + CURRENT_BASIS["O3"].replace("; on like sides (684, 694), still to "
+                                                                      "derive (705)", ""))
+CURRENT_BASIS["B7"] = ("RULED-PROOF.md section 1: b7_geometry G1-G5 within one universe (282 (2)); b7_join "
+                       "J1-J4 between "
+                       "universes, where the join needs no horizon (exact) and the bulk's quiet states share across one "
+                       "(exact; READ) -- theorized: that ours is in such a state, M's 686")
+CURRENT_BASIS["I1"] = ("RULED-PROOF.md section 2: axioms and i2_capacity I2a with H1 for the most the throat can share; "
+                       "whole_write W1 for the N bits it does share -- theorized: that what falls in is shared "
+                       "beforehand (137, 100, 140, 689)")
+CURRENT_BASIS["B8"] = ("RULED-PROOF.md section 3: gb_cone C2-C5, a Gauss-Bonnet term puts one of gravity's "
+                       "fronts off the "
+                       "light cone whichever its sign; gb_alpha B2-B3 -- theorized: one light cone in the bulk too, "
+                       "M's 328")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [
@@ -2634,7 +2722,9 @@ def lemma_selftests():
               # item 627: T5, the gravity-first basis, carried into the register as H3 (M-T5-CLAUSE)
               "t5_gravity_first.py",
               # item 701: the four rows M reworded, and B7's second half
-              "three_rows.py", "b7_join.py", "alike_sides.py"):
+              "three_rows.py", "b7_join.py", "alike_sides.py",
+              # item 705: the field's row, the sharing's count, and the holder of a large hole
+              "field_proof.py", "whole_write.py", "i3_free.py", "o3_hold.py", "charges_in.py", "mouth_charge.py"):
         mod = _load(os.path.join(HERE, "lemmas", f), "wt_" + f[:-3])
         with contextlib.redirect_stdout(io.StringIO()):
             out[f] = mod.selftest()
@@ -2702,10 +2792,13 @@ def report(d):
     a, b, c = d["t1"], d["t2"], d["t3"]
     counts = {k: sum(1 for l in LEMMAS_NOW if l[2] == k) for k in ("DERIVED", "DEFINITION", "PROVED", "READING",
                                                                      "NATURE", "OPEN", "COMPUTED-THEORIZED",
-                                                                     "PROVED on QB")}
-    print("\n%d lemmas: %d PROVED, %d PROVED on QB (542), %d DERIVED from your more basic rulings, %d PROVED under a "
+                                                                     "PROVED on QB", "PROVED on MB",
+                                                                     "PROVED on like sides")}
+    print("\n%d lemmas: %d PROVED, %d PROVED on QB (542), %d PROVED on MB and %d on like sides (705), %d DERIVED from "
+          "your more basic rulings, %d PROVED under a "
           "named board READING, %d your DEFINITIONS, %d NATURE, %d COMPUTED-THEORIZED (534, 538), %d OPEN" % (
-              len(LEMMAS_NOW), counts["PROVED"], counts["PROVED on QB"], counts["DERIVED"], counts["READING"],
+              len(LEMMAS_NOW), counts["PROVED"], counts["PROVED on QB"], counts["PROVED on MB"],
+              counts["PROVED on like sides"], counts["DERIVED"], counts["READING"],
               counts["DEFINITION"], counts["NATURE"], counts["COMPUTED-THEORIZED"], counts["OPEN"]))
     print("   the record's register through item 247 (LEMMAS, kept): %d rows, %d OPEN; superseded since: %s"
           % (len(LEMMAS), len(d["t2_record"]["open"]), ", ".join(r[1].split()[0] for r in SUPERSEDED_NOW)))

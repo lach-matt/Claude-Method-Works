@@ -152,9 +152,15 @@ def end_share():
     return e_min, LEFT_AT_END / e_min
 
 
+def before_705(wt):
+    """the register as this audit read it: 705 has since carried the audit's labels in (K13)"""
+    old = wt.STATUS_BEFORE_705
+    return [(c, n, old[n.split()[0]], t) for c, n, _, t in wt.LEMMAS_NOW if n.split()[0] in old]
+
+
 def relabelled(wt, doc, extra_row=True):
     new = {r["row"]: r["label_new"] for r in doc["rows"]}
-    rows = [(c, n, new.get(n.split()[0], s).split(" (")[0], t) for c, n, s, t in wt.LEMMAS_NOW]
+    rows = [(c, n, new.get(n.split()[0], s).split(" (")[0], t) for c, n, s, t in before_705(wt)]
     if extra_row:
         rows.append(("N", "MAG the bulk's magnetic field (676)", "COMPUTED-THEORIZED", "a row M would have to add"))
     return rows
@@ -174,7 +180,7 @@ def checks(say=print):
     pa = load("lemmas/pass_audit.py", "ra_pa")
     p2 = load("lemmas/phase2.py", "ra_p2")
     txt = open(RULINGS, encoding="utf-8").read()
-    reg = [(n.split()[0], s) for _, n, s, _ in wt.LEMMAS_NOW]
+    reg = [(n.split()[0], s) for _, n, s, _ in before_705(wt)]
 
     chk("K1 %d register rows; the table has each once, in order, with its status" % len(reg),
         len(reg) == 95 and [(r["row"], r["status_now"]) for r in rows] == reg)
@@ -205,8 +211,9 @@ def checks(say=print):
     k5 = (p2.REMAINS["137"][0] == "COMPUTED" and "i2_capacity.py" in p2.REMAINS["137"][1]
           and 'd["bits"] - sp.Symbol("N"' in i1_body and not re.search(r"entangle|entropy|state", i1_body)
           and p2.REMAINS["328"][0] == "COMPUTED" and "that is M's M-ONE-LIGHT-CONE (328), on which C7 rests" in gb
-          and "under M-ONE-LIGHT-CONE (328)" in wt.CURRENT_BASIS["B8"]
-          and "leans on the same ruling" in join and "M's 686, a premise" in wt.CURRENT_BASIS["B7"]
+          and "M's 328" in wt.CURRENT_BASIS["B8"]
+          and "leans on the same ruling" in join
+          and "theorized: that ours is in such a state, M's 686" in wt.CURRENT_BASIS["B7"]
           and by["I1"]["hangs_on"] == ["ENT"] and by["B8"]["hangs_on"] == ["CONE"] and by["B7"]["hangs_on"] == ["ENT"])
     chk("K5 the record's audit passes 137 and 328 as computed; I1's own check is the area identity and nothing else; "
         "gb_cone's note and B8's basis name 328; JOIN-701 says I1 leans on 686", k5)
@@ -290,7 +297,16 @@ def checks(say=print):
     start = first.index("G1")
     chk("K12 the page: its last table has the %d rows in the register's order; %d lines outside tables"
         % (len(first[start:]), sum(1 for ln in page if not ln.startswith("|"))),
-        first[start:] == [k for k, _ in reg] and sum(1 for ln in page if not ln.startswith("|")) <= 170)
+        first[start:] == [k for k, _ in reg] and sum(1 for ln in page if not ln.startswith("|")) <= 185)
+    is_now = {n.split()[0]: s_ for _, n, s_, _ in wt.LEMMAS_NOW}
+    on = {k: sorted(r["row"] for r in rows if k in r["hangs_on"] and r["status_now"] == "PROVED") for k in hang}
+    k13 = (sorted(k for k, s_ in is_now.items() if s_ == "PROVED on MB") == on["MAG"]
+           and is_now["MB"] == "COMPUTED-THEORIZED"
+           and sorted(k for k, s_ in is_now.items() if s_ == "PROVED on like sides") == on["LIKE"]
+           and all(is_now[k] == "COMPUTED-THEORIZED" for k in on["ENT"] + on["CONE"])
+           and all(is_now[r["row"]] == r["status_now"] for r in rows if r["without"] == "S"))
+    chk("K13 since 705 the register carries these labels: %d rows on the field, %d on like sides, %s computed-theorized"
+        % (len(on["MAG"]), len(on["LIKE"]), ", ".join(on["ENT"] + on["CONE"])), k13)
     return all(ok), len(ok), sum(ok)
 
 
