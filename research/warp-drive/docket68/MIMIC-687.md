@@ -176,6 +176,11 @@ and one bend. For a position n with its own, section 5 says that a join exists, 
 
 ## 10. What is open
 
+*[Items 689 to 692: the first is ruled ("the entanglement is itself the map"). The second is counted in
+`TABLES-689.md`. For the third, a bounce between us and a universe with half our gravity needs no new work at the
+small end, where the two faces are alike (`POSITIONS-691.md`). The other side of our plane now shares its question
+with the antimatter elements, c(n).]*
+
 - **Whether the sharing is the join** (section 5): waits on you.
 - **How many bits are shared already,** and how all N are there at the bounce.
 - **A bounce between two unlike worlds, worked in full.**

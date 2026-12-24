@@ -100,7 +100,10 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"gone in about [47]×10[⁵⁷]", 684), (r"position 2's matter is the dark matter", 684),
               (r"mass comes from the Higgs", 686), (r"83 stand, 10", 686), (r"could be the join, and that isn", 686),
               (r"82 stand, 10", 687), (r"One tie is left", 687), (r"idea, being\s+worked", 687),
-              (r"hether the bulk is its energy conditions", 687), (r"with one tie", 687))
+              (r"hether the bulk is its energy conditions", 687), (r"with one tie", 687),
+              (r"83 stand, 9 need", 689), (r"Whether the sharing is the join", 689), (r"still needs the amount", 689),
+              (r"That nature uses that map waits on you", 689), (r"Two wait on position n", 689),
+              (r">nothing we have</text>", 690))
 
 
 def words():

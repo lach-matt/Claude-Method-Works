@@ -62,6 +62,10 @@ plane is that kind, so it is 2.58.]*
 **A correction.** At 655 I said the leak "doesn't create the strength of gravity". That is right for the separate
 field, and wrong for what leaks in as gravity.
 
+*[Item 691 (`POSITIONS-691.md`): M named position d(n), where the value is half of ours. By M-LEAK-IS-G that is G, so
+ℓ is twice ours there: the k_R = k_L/2 of item 200 and row B6. Halving the separate field's leak instead leaves no
+universe that lasts.]*
+
 ## 5. What is open
 
 - ℓ, which is now also "how much of the bulk's gravity leaks in". Nothing yet fixes it.

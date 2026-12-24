@@ -31,6 +31,9 @@ dominant D (nothing flows faster than light) and strong S (gravity pulls).
      matter, at redshift 0.63.
   L8 (computed, exact) Mass and motion, M's correction: things with no rest mass in 4D have one together, and it is their
      energy of motion.  Two like beams of light back to back weigh all of it; two side by side weigh nothing.
+  L9 (computed, exact; added at 690) Rung 2 is not empty.  Going out of our plane the heavy field's height falls below
+     zero before its energy does, because its bending still counts.  In between it stands on rung 2, whatever the
+     numbers: a skin at our plane's edge, ln(2)/2 = 0.35 of the plane's half-thickness wide when the plane is thin.
 
 WHAT THIS IS NOT.  L1 is for stresses with a rest frame; light in one beam is their edge, rung 3.  Gravity's own waves
 have no local energy, so no rung.  That the bulk is made of these conditions is M's idea, being worked and not ruled.
@@ -119,6 +122,7 @@ def stands():
     return {"the 8D bulk's pull": RUNG[kept(-1, [1] * 7)], "a wall that pushes": RUNG[kept(1, [0] + [-1] * 6)],
             "three walls and our plane together": RUNG[kept(4, [-3] * 4 + [-4] * 3)],
             "the heavy field, inside our plane": RUNG[kept(*field(0, 1, 1))],
+            "the heavy field, at our plane's edge": RUNG[kept(*field(0, -1, 3))],
             "the heavy field, out in the bulk": RUNG[kept(*field(0, -1))],
             "the light field turning, as now": RUNG[kept(*field(0.05, 1, n=3))],
             "the light field passing its rest": RUNG[kept(*field(1, 0, n=3))],
@@ -201,6 +205,18 @@ def turned(matter=0.315):
     return z, rung(z + 0.01), rung(z - 0.01)
 
 
+def skin(thin=1e-12, d=8):
+    """L9: a plane A' = -s tanh(y/t) in d dimensions, made by one field: its rungs from the middle outward, and the
+    width of rung 2 in units of t.  phi'^2 = -(d-2)A'', V = -(d-1)(d-2)/2 A'^2 - (d-2)/2 A''; thin = s t"""
+    out, y = [], 0.0
+    edge = [math.asinh(math.sqrt(k / ((d - 1) * thin))) for k in (1, 2)]
+    for y in (0.0, edge[0] - 0.01, edge[0] + 0.01, edge[1] - 0.01, edge[1] + 0.01):
+        bend, slope = thin / math.cosh(y) ** 2, (thin * math.tanh(y)) ** 2      # both times t^2
+        g, u = (d - 2) * bend / 2, (d - 2) / 2 * (bend - (d - 1) * slope)
+        out.append(RUNG[kept((g + u) / thin, [(g - u) / thin] + [-(g + u) / thin] * (d - 2))])
+    return out, edge[1] - edge[0]
+
+
 def beams():
     """L8: the rest mass of two beams of light of energy 1, back to back and side by side; and of 6 at random"""
     def mass(ps):
@@ -216,7 +232,8 @@ def compute():
             "everywhere": everywhere(c), "stands": stands(),
             "adding": adding(), "weyl": [bending(8, [Fr(0)] * 4 + [Fr(1), Fr(3), Fr(3), Fr(3)], Fr(0)),
                                          bending(8, [Fr(0)] * 4 + [Fr(1), Fr(3), Fr(3), Fr(3)], Fr(-1, 50))],
-            "hole": hole(), "kinds": kinds(), "turned": turned(), "beams": beams(), "pull": ep.index(6, 3, 3, c)}
+            "hole": hole(), "kinds": kinds(), "turned": turned(), "beams": beams(), "skin": skin(),
+            "pull": ep.index(6, 3, 3, c)}
 
 
 def checks(o):
@@ -253,6 +270,8 @@ def checks(o):
     r.append(("L8", "computed, exact", "two beams of light of energy 1 weigh %g back to back and %g side by side"
               % o["beams"],
               o["beams"] == (2.0, 0.0)))
+    r.append(("L9", "computed, exact", "the heavy field from our plane's middle outward stands on rungs %s; rung 2 is "
+              "%.3f wide" % o["skin"], o["skin"][0] == [4, 4, 2, 2, 1] and abs(o["skin"][1] - math.log(2) / 2) < 1e-3))
     return r
 
 

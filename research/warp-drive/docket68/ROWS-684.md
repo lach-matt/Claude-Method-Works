@@ -15,6 +15,9 @@ because the shared bits don't last through the write. The tally is now 82, 10 an
 *[Item 687 (`MIMIC-687.md`): H2tx stands again, with a new argument, since each face holds N bits at its own size
 (240, 338). The tally is now 83, 9 and 3.]*
 
+*[Items 689 to 692 (`TABLES-689.md`, `POSITIONS-691.md`): B7 and I1 stand on M's 689. The tally is 85, 7 and 3. For
+position d(n), half our gravity, B6 holds as worded again.]*
+
 | Verdict | Rows |
 |---|---|
 | Don't hold as worded | 2 |

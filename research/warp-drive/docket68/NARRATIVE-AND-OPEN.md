@@ -224,6 +224,12 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   levels match. The record's bounce can join two unlike worlds in the same way, by a map between their states, and a
   fully shared state is exactly such a map. That nature uses it is not derived. How much is shared, and that all of
   it is there at the bounce, are still to be shown.]*
+  *[Items 689 to 692 (`TABLES-689.md`, `POSITIONS-691.md`): M ruled that the entanglement between our cell and
+  position n is itself the map, and named eight positions. A README needs one shared bit for each of its own. If
+  what falls in is itself shared with position n, all of them are there at the bounce, in what came through together
+  with its partners. Of the positions, d(n), with half our gravity, has our atoms, takes our README as it is
+  written, and has a mouth of the same size and energy as ours at a person's README. Whether it is the corridor's
+  other end is M's to rule.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

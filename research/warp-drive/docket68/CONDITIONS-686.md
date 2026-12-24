@@ -75,7 +75,7 @@ There are 16 ways to keep or break the null, weak, dominant and strong condition
 |---|---|---|
 | 4 | **pushes** | our plane and the walls; dark energy; the light field while it turns; the heavy field inside our plane |
 | 3 | ordinary | matter, light, a magnetic field; the light field as it passes its rest |
-| 2 | stiffer than light allows | nothing we have |
+| 2 | stiffer than light allows | nothing we have *[Item 690: wrong. The heavy field stands here in a skin at our plane's edge]* |
 | 1 | **pulls**, with energy below zero | the 8D bulk's own pull; the heavy field out in the bulk |
 | 0 | breaks the null condition | only the squeezed nothing between two plates |
 
@@ -131,6 +131,9 @@ yet".
 
 ## 4. What entanglement still has to do
 
+*[Item 689 (`TABLES-689.md`): M ruled that the entanglement is itself the map. Counted, a README needs one shared bit
+for each of its own, and for matter that is itself shared with position n all of them are there at the bounce.]*
+
 *[Item 687 (`MIMIC-687.md`): the third line of the table has a way now. The bounce can join two unlike worlds by a map
 between their states, and a fully shared state is such a map. And the sharing isn't lost in the write. It moves out of
 the hole into the light it gives off, while our side as a whole keeps all of it.]*
@@ -162,7 +165,8 @@ The register itself has not been changed.
 
 **82 rows stand, 10 need an argument, 3 don't hold as worded** (B4a, B5a and B6). At 684 it was 83, 10 and 2.
 
-*[Item 687: H2tx stands again. 83, 9 and 3.]*
+*[Item 687: H2tx stands again. 83, 9 and 3. Items 689 and 690: B7 and I1 stand on M's ruling that the entanglement
+is the map. 85, 7 and 3.]*
 
 ## 6. Mass is motion: a correction to me (READ)
 

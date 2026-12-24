@@ -153,7 +153,30 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 688 (what a cell is; how sharing opens; Janet's 120).** You ruled that each cell is a universe
+**Where it stands, at item 692 (the entanglement is the map; eight positions).** You ruled that the entanglement between
+our cell and position n is itself the map. You named our universe x(n) and seven more, y(n), z(n), a(n), b(n), c(n), d(n)
+and e(n), each with a periodic table of its own. No register row changed.
+- **How many bits have to be shared: one for each bit of the README** (`TABLES-689.md`, `lemmas/bits_shared.py`). If
+  what falls in is itself shared with position n, as your map has it, all of them are there at the bounce, with room
+  for twice as many. They sit in what came through together with its partners, and in neither alone.
+- **What makes each position stable** (`lemmas/three_tables.py`, `lemmas/eight_positions.py`). No energy condition
+  changes in any of them, only amounts: light at 0.31 for y(n) and e(n) and 0.20 for b(n); the weak force off and
+  spare neutrons at 0.77 for z(n); an electron of half the charge for a(n); the bulk's bend at half for d(n); nothing
+  but a sign for c(n).
+- **d(n), half our gravity, is the position 2 of your item 200** (`POSITIONS-691.md`): k_R = k_L/2. Its atoms are
+  ours, our README can be written there as it is, and for a small README the mouth has one size and one energy on both
+  sides. Row B6 holds as worded for it.
+- **y(n) and e(n) are one cell,** since one amount of light keeps both. c(n) has our conditions and our amounts, so it
+  is ours too unless a turned sign counts.
+- **The tables carry the names of the elements and not their places.** An atom of a README takes 1.42 bits for what it
+  is and 14.79 for where it is.
+- **Rows:** 85 stand, 7 need an argument, 3 don't hold as worded. B7 and I1 stand on your ruling of 689.
+- **Corrected:** rung 2 of the ladder of 686 is not empty. The heavy field stands on it in a skin at our plane's edge
+  (`condition_ladder` L9).
+- **Waits on you:** whether d(n) is the corridor's other end; whether a turned sign makes another cell, which decides
+  c(n) and the other side of our plane (684); and the magnetic charges (680).
+
+**Where it stood at item 688 (what a cell is; how sharing opens; Janet's 120).** You ruled that each cell is a universe
 defined by its energy conditions and their amounts. You pointed to elements 119 to 122, said that entanglement is between
 two different geometries that mimic each other, and asked why Janet stopped at 120. No register row changed.
 - **The atom shows how sharing opens** (`MIMIC-687.md`, `lemmas/orbit_opening.py`). Through element 122 the 5g orbit
@@ -2708,6 +2731,35 @@ helped: one blind on the physics, one on the record and the rows, two on publish
 - **Janet (READ, 1928, p. 26; computed).** First turns 1, 3, 7, 13, 21, 31, 43 = k² − k + 1. New kinds start at 5, 21,
   57 and 121, after 4, 20, 56 and 120 = C(2k+2, 3). Missing cells, drawn his way: 2, 1, 0, 31, 30 at 118 to 122.
 
+**Items 689 to 692: the shared bits, and eight positions** (M: "the entanglement is itself the map, but we're going to
+strengthen it by determining how many bits are already shared, and whether they are all there at the bounce"; positions
+y(n), z(n), a(n), b(n), c(n), d(n), e(n)). `TABLES-689.md`, `POSITIONS-691.md`; `lemmas/three_tables.py` (T0-T9, selftest
+10/10, mutants 1/1); `lemmas/bits_shared.py` (S0-S7, selftest 8/8, mutants 1/1); `lemmas/eight_positions.py` (P0-P12,
+selftest 14/14, mutants 2/2); `lemmas/condition_ladder.py` L9 (selftest 11/11). No register row changed. Six agents
+helped: one blind on the physics, two on the record, three on published work.
+- **The drop (computed; READ, AME2020).** Six numbers fitted to 2484 measured masses, 2.78 MeV rms. By it the last
+  element to keep ten billion years is 90. All of 121 to 240 resist splitting as lead-208 does (fissility 0.634) at
+  light 0.31 or less, all of 241 to 360 at 0.20, all of 3 to 120 at 0.655. [AGENT, blind, two other formulas: 0.306
+  and 0.325 for 121 to 240; alpha decay alone 0.58 to 0.61; electrons 0.57 to 0.73.]
+- **Light's strength in the model (deduced).** α = g₅²/(8πt) for the profile of 659: 0.31 is a plane 3.2 times as
+  thick, or a bulk coupling 0.31 as strong. The heavy field keeps its rungs.
+- **Shells (computed, local exchange, light 0.3 and 0.2).** 121 to 240 and 241 to 360 fill in the plain rule's order
+  but for 8 and 6 of 120 places. No new kind of orbit begins in 241 to 360; the next is at 365.
+- **Doubled neutrons (READ, AME2020; computed).** 18 of the first 20 double-neutron nuclei are listed, and none leaks.
+  In heavy ones an excess may cost at most 0.77 of ours (least at 120). Fissility at most 0.543 against lead's 0.634;
+  no alpha energy.
+- **Doubled electrons (READ; computed, exact).** N = 2Z is within Lieb's bound and outside Nam's from Z = 8. With
+  charge −e/2 the pull is Z/2, the push 1/4 and the nuclei's push ZW, which are element 2Z's at α/4: sizes × 4,
+  energies / 16.
+- **The bits (computed, exact ranks; AGENT, blind, the same).** Of a README of K plain bits, min(K, s) arrive with s
+  shared; min(K, N + s) if the carriers are shared; none if they are tied to something here. Short by about one bit at
+  every size.
+- **The other side at half G (computed, exact).** G = G₅/ℓ, so ℓ × 2 at one G₅. r_h ~ l₅ and E ~ r_h²/G₅ do not move;
+  a large hole goes as 0.71 in size and 1.41 in energy. The separate field's leak at half would give −26.9 against
+  +0.012 in ħc/16π²ℓ⁴.
+- **The index (computed, tools/cypher.py).** x, y, z: E = 1, asking for 121 to 240 with doubled neutrons. All eight,
+  by first, last, neutrons, electrons and gravity: E = 11; the stretches alone E = 0.
+
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
 withdraws its own word "free": ℓ is not yet fixed, which is a statement about the board, not the theory. No runs.
@@ -4779,7 +4831,8 @@ OPEN has since passed (534, 537-548). What is open now is in `NARRATIVE-AND-OPEN
   Reece and Rudelius) with our α and electron mass (`lemmas/t4_wgc.py` K0-K7). A conjecture, so a named reading under
   441: no register row rests on it. With 237's floor (`wbound`) it holds position 2's G within 99.70 doublings, and it
   binds under the relative reading only.
-
+  *[Item 691: that floor was withdrawn at 239 with the need it rested on, so a position's G can lie below ours. d(n)'s
+  is half.]*
 **The board's, to be overruled by you at any point:**
 - ~~H-HOLD-IS-THE-FACE~~ (331), confirmed by you as M-HOLD-IS-THE-FACE (334).
 - ~~**318's reading.**~~ 183 governs every classical ray, and the passage's negative inside the quantum region is

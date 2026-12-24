@@ -86,3 +86,7 @@ new one that still looks like hydrogen.
 
 - I couldn't get his papers of April 1928, 1929 and 1930. The words "one of the reasons" mean he had others in mind,
   and we don't know them.
+
+*[Items 689 to 692: elements 121 to 240, 241 to 360 and 1 to 240 are built as positions y(n), b(n) and e(n). Drawn his
+way none of them is closed. With weaker light they fill in his order again but for a few places (`TABLES-689.md`,
+`POSITIONS-691.md`).]*
