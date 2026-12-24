@@ -26,6 +26,8 @@ again from scratch) and `bulkway_lit.py`. Labels: exact, computed, estimate, REA
 - **So the bulk isn't the missing carrier.** No row falls. The release's row, RL, keeps its one open step.
   *[Item 723: nothing has to be carried, if the release can be one step from the hole into light all through the
   body's room. That goes against 328, one light cone. Put to M.]*
+  *[Item 724 (`TWO-PLACES-724.md`): the README never lands in the bulk (M). It is here or at position n. This page's
+  routes are about getting it into the copy afterwards.]*
 
 ## 1. The way itself
 

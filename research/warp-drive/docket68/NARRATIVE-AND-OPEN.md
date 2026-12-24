@@ -344,6 +344,9 @@ each carries. For each, what is missing is named, and so is what would supply it
    *[Item 723 (`MOTION-723.md`): M: speed is not a factor through the bulk. For light as a whole that is exact. The
    mouth still is what stops the README, with no journey in the argument. If the release is outside 328, one light
    cone, it could be one step with nothing carried. That is put to M.]*
+   *[Item 724 (`TWO-PLACES-724.md`): M: the README never lands in the bulk; it is a superposition of its state in one
+   of two positions. The bounce has just that shape, and 22 and 106 had it already. 328 stands. Open: from position
+   n's horizon into the copy, with 106 as a lead.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

@@ -49,6 +49,10 @@ light doesn't enter it.
 
 ## 3. Where 328 and 723 meet
 
+*[Item 724 (`TWO-PLACES-724.md`): M: "The README never lands in the bulk, it moves through it as a superposition of
+its state in one of two positions." So the second way below, light all through the body's room, was the board's and is
+withdrawn, and the question whether 328 holds for the release with it.]*
+
 **With 328.** When the far face ends, everything that has left the mouth is within 66 hole-radii of it. In that room
 free light, on all the hole's energy, holds 5 parts in 100,000 of the README (L9). That is 722's shortfall again, to
 within a factor of ten, with the way left out: it is the room that is too small. To mend it something would have to hold

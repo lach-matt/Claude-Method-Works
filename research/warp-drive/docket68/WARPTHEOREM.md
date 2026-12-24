@@ -157,7 +157,18 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 723 (no speed in the bulk).** You said that light in the bulk is a motion, a superposition,
+**Where it stands, at item 724 (here or there).** You said that the README never lands in the bulk: it moves through
+it as a superposition of its state in one of two positions.
+- **The bounce has just that shape** (`TWO-PLACES-724.md`): a share falling in here and a share rising at position n,
+  together all of it at every moment (proved on QB). You had said it at 22, and at 106 as three holds in one wave.
+- **Nothing in the crossing goes against 328.** The clash was about light spread through the body's room, the board's
+  idea at 723. It is withdrawn, and the question with it.
+- **It goes as one whole, once, and stays** (163, 432, 276), and nobody outside can look while both horizons hold it.
+- **No row changes.** QB has the crossing already.
+- **Open:** RL's step, from position n's horizon into the copy. Your 106 has the copy built while both horizons hold
+  the bits, where the register builds it after the release. That is the lead, and it isn't worked.
+
+**Where it stood at item 723 (no speed in the bulk).** You said that light in the bulk is a motion, a superposition,
 so speed is not a factor there. You had ruled it at 57, 94, 101 and 139, and the board had timed the way at 722 all
 the same.
 - **For light as a whole that is exact** (`MOTION-723.md`). A light of one definite motion is at the mouth and at
@@ -3337,6 +3348,13 @@ seven things.
 - **One step of the whole** needs 10⁻⁵³ to 10⁻⁵² s at the least on the hole's energy, and N such steps 9.5 clocks of
   the face's 66 (READ: Margolus and Levitin).
 - **A wave the same everywhere** touches all parts at once, and holds some 240 bits at the most.
+
+**Item 724: the README in one of two positions** (`TWO-PLACES-724.md`; `lemmas/here_or_there.py` 7/7, mutants 5/5). A
+skeptic changed nine things.
+- **Both horizons hold it** for some 10⁻³⁴ to 10⁻³³ seconds on 415's place for the bounce (computed).
+- **Bit by bit it would be torn:** halfway, a body's bits would never be found all in one place (exact).
+- **Published beside it:** Rovelli and Vidotto 2018 (READ), a hole black or white and a superposition of the two, at
+  one place.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

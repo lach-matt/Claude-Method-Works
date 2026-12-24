@@ -86,6 +86,11 @@ parts to become the copy without one.
 holds 5 parts in 100,000 of it there. If it doesn't, the step below could be one step of the whole. Quantum mechanics
 and the energy allow it, and no known force makes it.]*
 
+*[Item 724 (`TWO-PLACES-724.md`): 328 stands, and the one step into light all through the body's room is withdrawn. M:
+the README is a superposition of its state in one of two positions, and never lands in the bulk. The step below is
+about what comes after, from position n's horizon into the copy. A lead: M's 106 has the copy built while both
+horizons hold the bits.]*
+
 ## 4. What the rows take from it
 
 - **FACE2s and FACE2** need the named step for "the release whole at the write's end". Their "at most 2 r_h/c" and "at
