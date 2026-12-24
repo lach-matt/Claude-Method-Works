@@ -114,3 +114,7 @@ units the face depends only on N, sigma and the cosmological constant (`address2
 - **Y4 (deduced).** Spent bit by bit, the entanglement would shrink the area during the write, against 162. Held whole
   and released at the end, the faces close as 390 says. **This reading is put to M.**
 - **What is left to SOURCE, now exact:** our side's E(N), whole, at the opening (the device's input, 130 (2)).
+
+*[Item 687 (`MIMIC-687.md`, `lemmas/mimic_join.py`): what this left open, how the join comes about, has a way now. The
+bounce joins what falls in one world to what rises in another by a one-to-one map between their states, whatever their
+gravity and size. That is 141's "two rubiks cubes solving so that their facing sides match".]*

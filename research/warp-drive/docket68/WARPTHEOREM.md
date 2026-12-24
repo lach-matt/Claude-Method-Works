@@ -153,7 +153,25 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 686 (the join is entanglement; the bulk as energy conditions).** You ruled that what joins us
+**Where it stands, at item 688 (what a cell is; how sharing opens; Janet's 120).** You ruled that each cell is a universe
+defined by its energy conditions and their amounts. You pointed to elements 119 to 122, said that entanglement is between
+two different geometries that mimic each other, and asked why Janet stopped at 120. No register row changed.
+- **The atom shows how sharing opens** (`MIMIC-687.md`, `lemmas/orbit_opening.py`). Through element 122 the 5g orbit
+  is hydrogen's own, and then it drops into a quite different hollow inside. It does so where the two levels match:
+  half in each seen still, all the way across when it moves.
+- **The bounce does the same between two unlike worlds** (`lemmas/mimic_join.py`). It asks for as many states coming
+  out as falling in, and nothing about gravity, bend or size. The join is a one-to-one map, and a fully shared state
+  is exactly such a map.
+- **Not derived:** that nature uses the shared map as the join. Any one-to-one map would keep what falls in.
+- **Withdrawn:** the tie of 684, that both faces are of one size. By 240 each holds N bits at its own size.
+- **The hydrogen-like rows of 119 and 120 in the spectra index are blanks.** Recorded, not repaired.
+- **Janet** (`JANET-688.md`): he completed four pairs of rows and stopped where his rule of primes failed, at turn 21.
+  That is by chance, and it is also where a fifth kind of orbit has to begin.
+- **Rows:** 83 stand, 9 need an argument, 3 don't hold as worded. H2tx stands again.
+- **Waits on you:** whether the sharing is the join (687); what is on the other side of our plane (684), which now
+  comes down to whether a turned sign makes another cell; and the magnetic charges (680).
+
+**Where it stood at item 686 (the join is entanglement; the bulk as energy conditions).** You ruled that what joins us
 to position n before the opening is entanglement, by your method equation on a closed index. You also asked: what if the
 bulk is made of energy conditions, each cell a universe with its own combination? No register row changed.
 - **The method equation does it** (`CONDITIONS-686.md`, `lemmas/entangle_cells.py`). In a closed index any two cells
@@ -2665,6 +2683,30 @@ the physics blind, one on the rows and rulings, one on the published work.
   Ricci part is zero.
 - **Mass (READ 1808.08677, p. 5; computed for light).** Quark energy 32 %, gluons 36 %, the anomaly 23 %, the quark
   scalar condensate 9 %. Two like beams back to back weigh all their energy, side by side nothing.
+
+**Items 687 and 688: two geometries that mimic each other, and Janet's 120** (M: "Yes, each cell is defined by its energy
+conditions and their amounts ... Entanglement happens not between the same geometry in two positions, but two different
+geometries that mimic each other"; "also look at why Janet claimed 120 elements and not more"). `MIMIC-687.md`,
+`JANET-688.md`; `lemmas/orbit_opening.py` (O0-O8, selftest 9/9, mutants 1/1); `lemmas/mimic_join.py` (J0-J9, selftest
+10/10, mutants 3/3); `lemmas/janet_120.py` (N0-N7, selftest 8/8, mutants 1/1). No register row changed. Four agents
+helped: one blind on the physics, one on the record and the rows, two on published work.
+- **The orbit (computed, local exchange, c = 137.036).** 5g at 119 to 122: −0.0201 to −0.0204 hartree, 27.3 to 26.3
+  wide; at 123: −0.175, 0.8 wide. The outer hollow has its bottom at 19.3, 0.025 deep, hydrogen's; the inner at 0.32,
+  8.7 deep.
+- **The match (computed).** Between charge 122 and 123 the inner level meets hydrogen's 8, 7, 6 and 5, the last at
+  122.68, the two states 0.0005 apart. The outer levels are the same after as before, each one name up.
+- **Sharing across (computed, exact).** With half gap g and mismatch m the far side's most is g²/(g² + m²).
+- **What must match (computed, exact; AGENT, blind).** One list of weights (Schmidt); in a still whole, a E = b E'.
+  Different geometries can match in every level: two flat boxes in four dimensions.
+- **The bounce between two worlds (computed, exact).** A falling world alone has deficiency numbers (1, 0). Falling
+  and rising together have (n, m), and a join exists if and only if n = m. Each is a unitary map, the same thing as a
+  fully entangled state.
+- **Two holes of one N (computed, exact).** S = c G^(1/2) E^(3/2): one rate (G₁/G₂)^(1/3) carries one curve onto the
+  other, and the sizes go as G^(1/3).
+- **No link, no crossing (computed; AGENT, blind).** A push on one of two fully shared sides moves the other by
+  nothing until something acts on both.
+- **Janet (READ, 1928, p. 26; computed).** First turns 1, 3, 7, 13, 21, 31, 43 = k² − k + 1. New kinds start at 5, 21,
+  57 and 121, after 4, 20, 56 and 120 = C(2k+2, 3). Missing cells, drawn his way: 2, 1, 0, 31, 30 at 118 to 122.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

@@ -46,6 +46,8 @@ right-hand column says only what the record holds today. Every ruling stays in f
 | 685 | the bulk only appears still; its stillness is the view of the whole, which can only exist as a superposition | derived, if the bulk has nothing outside it (212) and something in it moves (`still_whole` S1-S3). That this superposition also joins us to position n is not derived |
 | 686 | what joins us to position n before the opening is entanglement, by the method equation on a closed index; the 8D is viewed as a closed index | in part: a closed index lets any two cells be entangled with every total kept, by at most log₂ d bits (`entangle_cells` C1-C3, C7). That they are, how much is shared, and how it becomes an opening are not derived |
 | 686 | mass is motion for what is massless in 4D too | derived for light (`condition_ladder` L8) and READ for the proton, about two thirds of it (1808.08677) |
+| 687 | each cell is a universe defined by its energy conditions and their amounts | a definition. It makes 641's cells one of a kind only with the amounts (`condition_ladder` L6) |
+| 687 | entanglement is between two different geometries that mimic each other | between cells, derived: a cell shares nothing with itself (`entangle_cells` C7), and what is shared has one list of weights and, in a still whole, matching levels (`mimic_join` J1, J2). Inside one universe alike things can be entangled too. That the sharing is the join is not derived (J6, J7) |
 | 427 | a destination with any σ can be reached | a ruling |
 
 ## The corridor and the README

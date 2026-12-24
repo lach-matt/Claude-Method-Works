@@ -90,6 +90,9 @@ defect test that compared the channel equation with itself; all are corrected, a
   - That is the sharpest finding here. In the index, your target would be indistinguishable from our two lightest
     elements.
   - Recorded, not repaired.
+  - *[Item 687 (`MIMIC-687.md`): these zeros are blanks. No equation was run for the rows of 119 and 120. The record's
+    own channel equation gives 119 the shifts 6.04, 5.68, 4.83 and 3.66 for s, p, d and f. Only from g on is the zero
+    real.]*
 - **Against the index's own computed rows, the test cannot decide.**
   - Z = 109–118 have 6 to 15 computed look-alikes.
   - Our own elements, each tested against the others, have a median of 14 (range 1 to 27).

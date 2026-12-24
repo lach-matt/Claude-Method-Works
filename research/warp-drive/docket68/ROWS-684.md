@@ -12,6 +12,9 @@ changed.**
 because it joins the positions by a stretch of bulk and M ruled that the join is entanglement. I1 needs an argument,
 because the shared bits don't last through the write. The tally is now 82, 10 and 3. The table below is 684's.]*
 
+*[Item 687 (`MIMIC-687.md`): H2tx stands again, with a new argument, since each face holds N bits at its own size
+(240, 338). The tally is now 83, 9 and 3.]*
+
 | Verdict | Rows |
 |---|---|
 | Don't hold as worded | 2 |

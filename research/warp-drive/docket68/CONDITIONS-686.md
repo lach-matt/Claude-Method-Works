@@ -123,11 +123,17 @@ matter. So the label belongs to a universe at a time, or to its whole history.
 
 ### What it would mean for your open question
 
+*[Item 687: you ruled it: "Yes, each cell is defined by its energy conditions and their amounts."]*
+
 If a cell *is* its combination, then two places with the same combination are the same cell. The other side of our
 plane would then be our own bulk exactly when its combination is ours. I've left that with you, since you said "Not
 yet".
 
 ## 4. What entanglement still has to do
+
+*[Item 687 (`MIMIC-687.md`): the third line of the table has a way now. The bounce can join two unlike worlds by a map
+between their states, and a fully shared state is such a map. And the sharing isn't lost in the write. It moves out of
+the hole into the light it gives off, while our side as a whole keeps all of it.]*
 
 | | Where it stands |
 |---|---|
@@ -155,6 +161,8 @@ The register itself has not been changed.
 | O1a | stands | stands, new argument | the join runs both ways, but it carries no signal |
 
 **82 rows stand, 10 need an argument, 3 don't hold as worded** (B4a, B5a and B6). At 684 it was 83, 10 and 2.
+
+*[Item 687: H2tx stands again. 83, 9 and 3.]*
 
 ## 6. Mass is motion: a correction to me (READ)
 

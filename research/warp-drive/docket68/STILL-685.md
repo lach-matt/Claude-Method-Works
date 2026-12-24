@@ -126,6 +126,9 @@ The equation of the bounce has the same form as section 1's. At one exact value 
 doesn't change with its clock at all, and it is half falling in and half coming out. The fall and the bounce show only
 in a superposition of values. The record had this in its equations and hadn't said it.
 
+*[Item 687 (`MIMIC-687.md`): so sharing and opening are one state seen two ways. At one value of the constant it is
+half here and half there, and over a spread of values it goes across.]*
+
 ## 7. What others say (READ)
 
 | | |

@@ -1,0 +1,19 @@
+{
+ "about": "item 687: the 5g level (hartree) past the walk table's last element, tools/lowdin_walk.py's Hartree-Fock field at c = 137.035999 on a grid of step 0.01; ion configurations [Og]8s2 with nothing more at 121, 8p1 at 122, 8p1 7d1 at 123, 8p1 6f2 at 124; 60 sweeps, the field not settled to 1e-7; the added electron started in the outer hollow. 'started inside': the added electron begun in the inner hollow and carried to its own settled state, [level, mean width]; 22 sweeps",
+ "5g": {
+  "121": -0.020001,
+  "122": -0.020007,
+  "123": -0.020005,
+  "124": -0.020006
+ },
+ "started inside": {
+  "122": [
+   -0.020007,
+   27.473
+  ],
+  "124": [
+   -0.020006,
+   27.473
+  ]
+ }
+}

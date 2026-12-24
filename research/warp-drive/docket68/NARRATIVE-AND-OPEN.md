@@ -218,6 +218,12 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   none of it. How many are shared already, how sharing becomes an opening, and how it lasts through the write are
   still to be shown. M also asks whether the bulk is made of energy conditions, each cell a universe with its own
   combination. That holds together if the amounts are counted with the conditions. It is not ruled.]*
+  *[Item 687 (`MIMIC-687.md`): M ruled that each cell is a universe defined by its energy conditions and their
+  amounts, and said that entanglement is between two different geometries that mimic each other. In elements 119 to
+  122 an orbit that is hydrogen's own is about to open into a quite different one, and it does so where the two
+  levels match. The record's bounce can join two unlike worlds in the same way, by a map between their states, and a
+  fully shared state is exactly such a map. That nature uses it is not derived. How much is shared, and that all of
+  it is there at the bounce, are still to be shown.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

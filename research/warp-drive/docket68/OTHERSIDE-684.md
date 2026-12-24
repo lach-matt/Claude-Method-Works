@@ -75,6 +75,10 @@ out into position n's own outside. Two rows (M1P2xs and M1P2x) had lacked exactl
 of G and ℓ, which must be the same there as here (deduced). So a universe where ℓ is twice ours has half our G. For a
 README as large as a planet both have to match ours. For a person nothing more is asked.
 
+*[Item 687 (`MIMIC-687.md`): the tie above is withdrawn. The record had settled it at 338, on 240: each face holds the
+README's N bits at its own size, so the two faces may differ in size and position n's gravity is wholly its own. They
+only have to mimic each other.]*
+
 **The price is the join.** B4a and B7 say that before the opening the two positions are joined through the bulk with
 no horizon. That came free while the planes lay on one another. For a second universe with its own gravity no still
 bulk can do it, and nobody has worked out one that isn't still. For a trip within our own universe both rows stand.
@@ -174,6 +178,9 @@ come from (679), what matter is (680), and that exotic matter is gravity's leak 
 - **Whether you rule the other side to be more of our own bulk.** Everything from section 4 on rests on it.
 - **What joins a second universe to ours before the opening,** if anything has to. *[Item 685: a superposition of the
   whole can. Whether it does isn't settled.]* *[Item 686: it is entanglement, by M's ruling (`CONDITIONS-686.md`).]*
+  *[Item 687: M ruled that a cell is its energy conditions and their amounts. In the shape of 638 the other side has
+  our conditions and, at rest, amounts of our size, with two signs turned: the heavy field's and each leak's. Whether
+  a turned sign makes another cell is not ruled.]*
 - **The arrival place within our universe,** for the later trip. It is our own corridor now, and that trip needs
   neither a second surface nor a second gravity.
 - **The sign of the known particles' part of our plane's gravity.** It decides whether small holes need any magnetism.
