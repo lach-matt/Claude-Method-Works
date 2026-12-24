@@ -81,6 +81,11 @@ hasn't said it.
 It would fall if someone showed that a general limit forbids it. It would be proved by a carrier, or by a way for the
 parts to become the copy without one.
 
+*[Item 723 (`MOTION-723.md`): light in the bulk is a motion and a superposition, and speed is no factor there (M). If
+328, one light cone, holds for the release, the README has a room of 66 hole-radii when the face ends, and free light
+holds 5 parts in 100,000 of it there. If it doesn't, the step below could be one step of the whole. Quantum mechanics
+and the energy allow it, and no known force makes it.]*
+
 ## 4. What the rows take from it
 
 - **FACE2s and FACE2** need the named step for "the release whole at the write's end". Their "at most 2 r_h/c" and "at

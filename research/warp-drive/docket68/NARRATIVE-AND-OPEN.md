@@ -341,6 +341,9 @@ each carries. For each, what is missing is named, and so is what would supply it
    *[Item 722 (`BULKWAY-722.md`): the README's release at position n has a row of its own, RL, with one step
    theorized: that it is out before the far face ends. Sixteen rows name it. The way through the bulk is short but not
    quick, and leaves the mouth as small, so the bulk isn't the missing carrier.]*
+   *[Item 723 (`MOTION-723.md`): M: speed is not a factor through the bulk. For light as a whole that is exact. The
+   mouth still is what stops the README, with no journey in the argument. If the release is outside 328, one light
+   cone, it could be one step with nothing carried. That is put to M.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

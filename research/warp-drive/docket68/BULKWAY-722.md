@@ -16,13 +16,20 @@ again from scratch) and `bulkway_lit.py`. Labels: exact, computed, estimate, REA
   rest mass, and a second or wider mouth.
 - **The bulk is a short way, but not a quick one.** Two places 0.9 m apart in position n are 28 nm or a quarter of a
   millimetre apart through its bulk. Light still needs the full 3 ns.
+  *[Item 723 (`MOTION-723.md`): M: light in the bulk "is a motion, a superposition, so speed is not a factor through
+  the bulk". That was ruled at 57, 94, 101 and 139 already, and this line and section 1 timed the way all the same.
+  For light as a whole M is right, exactly. The finding below needs no journey.]*
 - **And the way was never the trouble. The mouth is.** Anything that flies free from one mouth meets the same count: too
   many bits, too small a door, too little time. The bulk makes the door no larger.
 - **What goes out as a hole, or a piece of one, doesn't meet that count, and falls to something else:** one mouth of one
   size (162), nothing left behind (109), too thin to be a hole at all, or like sides.
 - **So the bulk isn't the missing carrier.** No row falls. The release's row, RL, keeps its one open step.
+  *[Item 723: nothing has to be carried, if the release can be one step from the hole into light all through the
+  body's room. That goes against 328, one light cone. Put to M.]*
 
 ## 1. The way itself
+
+*[Item 723: this section asks what M has ruled isn't the question. It is kept as worked.]*
 
 | | |
 |---|---|

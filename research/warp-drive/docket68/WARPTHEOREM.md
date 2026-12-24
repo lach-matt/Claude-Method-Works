@@ -157,7 +157,22 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 722 (the release has a row; the way through the bulk).** You said yes to a row of its own
+**Where it stands, at item 723 (no speed in the bulk).** You said that light in the bulk is a motion, a superposition,
+so speed is not a factor there. You had ruled it at 57, 94, 101 and 139, and the board had timed the way at 722 all
+the same.
+- **For light as a whole that is exact** (`MOTION-723.md`). A light of one definite motion is at the mouth and at
+  every part at once, and never arrives.
+- **A change made at the mouth keeps a front,** and superposition doesn't move it. That is your 328. Both hold, of two
+  different things.
+- **722's finding needs no journey.** The wider the light, the less each wave of it touches so small a mouth.
+- **The two meet at the release.** If 328 holds there, the README has only a room of 66 hole-radii when the far face
+  ends, and free light holds 5 parts in 100,000 of it there. If the release is outside 328, it could be one step, from
+  the hole into light all through the body's room. Quantum mechanics and the energy allow it, and no known force makes
+  it. Which it is, is put to you.
+- **No row changes.** FACE2s and FACE2 can now drop their times altogether: words drafted, and yours.
+- **Open:** as at 722.
+
+**Where it stood at item 722 (the release has a row; the way through the bulk).** You said yes to a row of its own
 for the README's release at position n, and asked for the next task, the way through the bulk.
 - **RL is in the register,** computed · theorized, with its complete proof (`lemmas/RELEASE-PROOF.md`). Its one
   theorized step: that the README is out of position n's face, whole, before that face stops being white. 97 rows,
@@ -3316,6 +3331,12 @@ seven things.
 - **The largest far face** stays white for 250 to 550 clocks among ordinary things, and 620 only in empty space.
 - **A slip of mine since 720:** `pass_audit.py --selftest` failed its first check, eight scripts that rows cite
   missing from the register's own run. They are in it now.
+
+**Item 723: light in the bulk as a motion** (`MOTION-723.md`; `lemmas/bulk_motion.py` 9/9, mutants 5/5).
+- **In the body's own room the README fits** on a few millionths of the hole's energy, or less.
+- **One step of the whole** needs 10⁻⁵³ to 10⁻⁵² s at the least on the hole's energy, and N such steps 9.5 clocks of
+  the face's 66 (READ: Margolus and Levitin).
+- **A wave the same everywhere** touches all parts at once, and holds some 240 bits at the most.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
