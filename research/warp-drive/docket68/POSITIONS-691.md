@@ -169,12 +169,17 @@ section 4).
 The register has not been changed, and neither has the tally of `TABLES-689.md`: **85 stand, 7 need an argument, 3
 don't hold as worded.**
 
+*[Item 693: M ruled that it isn't fixed: "The other end of our corridor is whatever we chose to entangle to". So B6,
+which gives position 2 one bend for good, holds only when the position we choose has that bend, as d(n) does.]*
+
 If d(n) is where the corridor goes, row B6 holds as worded again. It would be 86, 7 and 2. The other two, B4a and B5a,
 don't change.
 
 ## 9. What waits on you
 
 - **Whether d(n) is the corridor's other end.** It fits every ruling I could find: your 146, 200, 285, 587, 656 and 687.
+  *[Item 693: answered, no. The other end is whatever we choose to entangle to. The eight positions are what there is
+  to choose from so far.]*
 - **Whether a turned sign makes another cell.** It decides c(n), and the other side of our plane.
 
 Not derived anywhere here: why a universe should have half our gravity, or light at 0.2 or 0.31, or an electron of half

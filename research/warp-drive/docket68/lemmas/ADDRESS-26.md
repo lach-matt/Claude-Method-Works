@@ -153,3 +153,6 @@ is excluded only in windows (PDG 2024, READ); quantum gravity's ban on global sy
 "unnatural", not impossible (READ); and the axion's gauge couplings keep the one light cone (computed: the Bianchi
 identity leaves the principal part Maxwell's), so 328 excludes only axions with a gravitational Chern-Simons coupling.
 The angle is conditional; **the lattice has 26 coordinates**, and our own position is known to 185 bits.]*
+
+*[Item 693: M ruled that the other end of our corridor is whatever we choose to entangle to. So the address is an
+input still (86, 116, 119), and entangling is how it is given.]*

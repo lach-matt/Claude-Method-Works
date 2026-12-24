@@ -153,7 +153,20 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 692 (the entanglement is the map; eight positions).** You ruled that the entanglement between
+**Where it stands, at item 693 (the other end is chosen).** Asked whether d(n), with half our gravity, is the
+corridor's other end, you said no: "The other end of our corridor is whatever we chose to entangle to". No register
+row changed.
+- **It joins what you had ruled already:** the second position is the device's input (86, 116), the address is exact
+  to that input (119), and any destination can be reached (427).
+- **The eight positions are what there is to choose from so far** (`POSITIONS-691.md`). d(n) is one of them and not
+  the end.
+- **Row B6** gives position 2 one bend for good. With the end chosen, it holds only when the position we choose has
+  that bend. The tally is the same: 85, 7 and 3.
+- **Open:** how the choice is made. It isn't worked.
+- **Waits on you:** whether a turned sign makes another cell, which decides c(n) and the other side of our plane
+  (684); and the magnetic charges (680).
+
+**Where it stood at item 692 (the entanglement is the map; eight positions).** You ruled that the entanglement between
 our cell and position n is itself the map. You named our universe x(n) and seven more, y(n), z(n), a(n), b(n), c(n), d(n)
 and e(n), each with a periodic table of its own. No register row changed.
 - **How many bits have to be shared: one for each bit of the README** (`TABLES-689.md`, `lemmas/bits_shared.py`). If

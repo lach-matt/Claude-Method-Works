@@ -230,6 +230,9 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   with its partners. Of the positions, d(n), with half our gravity, has our atoms, takes our README as it is
   written, and has a mouth of the same size and energy as ours at a person's README. Whether it is the corridor's
   other end is M's to rule.]*
+  *[Item 693: M ruled that it isn't. The corridor's other end is whatever we choose to entangle to. The address is
+  the device's input (86, 116, 119), and any destination can be reached (427). How the choice is made is not
+  worked.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

@@ -50,6 +50,7 @@ right-hand column says only what the record holds today. Every ruling stays in f
 | 687 | entanglement is between two different geometries that mimic each other | between cells, derived: a cell shares nothing with itself (`entangle_cells` C7), and what is shared has one list of weights and, in a still whole, matching levels (`mimic_join` J1, J2). Inside one universe alike things can be entangled too. That the sharing is the join is not derived (J6, J7) |
 | 689 | the entanglement between our cell and position n is itself the map: what falls in here comes out there | a ruling. What follows is counted: one shared bit for each README bit, all of them there at the bounce if what falls in is itself shared (`bits_shared` S1-S4). That it is shared, and that nature uses this map, are not derived |
 | 691 | position c(n), elements −120 to −1, is a position of its own | open against 687: it has our conditions and our amounts, with one sign turned (`eight_positions` P6). It stands or falls with whether a turned sign makes another cell |
+| 693 | the other end of our corridor is whatever we choose to entangle to | a ruling, with 86, 116, 119 and 427. How the choice is made is not derived |
 | 427 | a destination with any σ can be reached | a ruling |
 
 ## The corridor and the README
