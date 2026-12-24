@@ -312,6 +312,12 @@ each carries. For each, what is missing is named, and so is what would supply it
    so it needn't hold still. What is read is whole numbers, so the read can be exact with an instrument that isn't. On
    paper whole magnetic charges sent through a body do it better than light. Either way the original ends. Missing:
    what carries the answer out.]*
+   *[Items 711 to 714 (`OPENREADME-711.md`, `FLOW-713.md`, `SCHRODINGER-714.md`): M kept two READMEs, the settled one
+   and one that can be in any position of its motion until position n realises it. With its loose parts open a body's
+   takes some 600 times fewer bits. Hard light can bring the answer out, and that magnetic charges do it better is
+   withdrawn. Magnetism at rest harms nothing and reads averages. The corridor is a fluid in what is kept and not as a
+   stream. What has no rest mass in a flat bulk obeys Schrödinger's equation here exactly, and that is a fluid's
+   equation. It never settles by itself.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

@@ -44,6 +44,9 @@ Each pair is one reading of the clock with one state of the rest. All of them to
 who reads the clock, sees one after another, and that is motion. **So "matter is motion" and "the whole is still" can
 only both be true in a superposition.** That is your sentence.
 
+*[Item 714 (`SCHRODINGER-714.md`): the same construction, made for one body, is a README of every moment, each tied to
+a clock. It stands still, and position n gets one moment.]*
+
 It has been shown in a laboratory with two photons, one used as a clock for the other. Someone who uses the clock sees
 change. A test of the pair as a whole finds none (Moreva and others 2014, 1310.4691).
 

@@ -287,9 +287,11 @@ off), **running**.
 | Where the south charges go | done (694) | |
 | Whether the way a liquid lies is state or motion | done (706): state in 4D, motion in 8D | `STATE-706.md` |
 | That the last state is what the read finds (H-READ-SETTLES) | **M**, a reading of the board's (706) | `STATE-706.md` |
-| Whether the README carries what the body hasn't settled (438's "potential"), at twice the bits | **M** (707) | `SCAN-707.md`, section 5 |
-| Whether the bulk's gravity and magnetism could be the scanner | done (708, 709): gravity is too weak; whole magnetic charges sent through a body do better than light, on paper | `BULKSCAN-708.md` |
-| What carries the answer out of the middle of a body | now (707 to 710) | the same gap for light and for charges |
+| Whether the README carries what the body hasn't settled (438's "potential"), at twice the bits | M kept both, the settled one and one in superposition (711). Which form the second takes, and where its line runs, is **M's** | `OPENREADME-711.md`, `SCHRODINGER-714.md` |
+| Whether the bulk's gravity and magnetism could be the scanner | done (708 to 712): gravity is too weak; magnetism at rest reads averages and harms nothing; hard light can bring the answer out and ends the original | `BULKSCAN-708.md`, `OPENREADME-711.md` |
+| What carries the answer out of the middle of a body | done by counting (712): light at 1 MeV has enough. Whether it can be sorted, and a harmless reader, stay open | `OPENREADME-711.md`, section 6 |
+| Whether the corridor is a fluid | done (713): in what is kept yes, as a stream no. Open: the hole's inside | `FLOW-713.md` |
+| Whether a README in superposition could reach position n unsettled, and whether a body can be scanned at every moment at once | open (714) | `SCHRODINGER-714.md`, sections 3 and 5 |
 | Whether the charges are "added matter" | done (491, 694) | |
 | What an address means inside our universe | later (683) | section 3 |
 | The separate field's spin; its copies on the walls | **M** | question 1 |

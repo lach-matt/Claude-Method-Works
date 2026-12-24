@@ -101,6 +101,10 @@ placing of the whole object, so one README. How fast the object changes does not
 - **But 438 may mean more than we took it to.** "Potential to be other states is carried as part of the README." We read
   that as what a label carries at no cost: an atom's kind already allows all of its states. It could also mean that what
   the body hasn't settled goes along unsettled. That is the moved-over README, at twice the bits.
+  *[Item 711 (`OPENREADME-711.md`): M kept two READMEs for now, the settled one and one in superposition, "a 4D that
+  can be un any position of motion until it is realize in position n". For a body that can be every moment of it at
+  once, which is of the moved-over kind, or only its loose parts left open, which takes some 600 times fewer bits than
+  the settled one.]*
 
 ## 6. The push and pull as the corridor opens
 
@@ -125,6 +129,7 @@ placing of the whole object, so one README. How fast the object changes does not
   miss none takes 64 times as much.
 - That leaves 4 × 10¹⁵ J in the body, 0.6 percent of the trip at the largest ℓ. So a read by light ends the original for
   certain. At 706 I had "very likely".
+  *[Item 712: that counts the near side. The light thins on its way, so missing nothing takes several times as much.]*
 - One quantum in a hundred comes through 25 cm, so it has to come from all sides. The 1 Å light of 706 stops within 4
   millimetres.
 - Nobody has read every atom of anything this size.

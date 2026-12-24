@@ -21,6 +21,8 @@ Worked in `lemmas/state_706.py` (8 checks, 3 mutants caught), `lemmas/water_code
   of a body at one instant, and then nothing has to hold still. A copy in superposition gives the same README. By
   light the read ends the original for certain. And chance does more than this page says: every bond whose line
   crosses a hydrogen's own smear gets its value from the read, some in a hundred perhaps.]*
+  *[Item 711 (`OPENREADME-711.md`): with the README that leaves the loose parts open, the water's arrangement isn't in
+  it at all. By M's 706 it is motion in 8D, and by 147 motion isn't in the README.]*
 
 ## What the record already had
 

@@ -157,7 +157,27 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 710 (scanning a body).** You asked whether a field can scan a body at one instant or as a
+**Where it stands, at item 714 (the README in superposition).** You kept both READMEs for now, the settled one and one
+that can be in any position of its motion until position n realises it (711). You said to use what already leaks of
+the bulk's magnetism (712), and asked whether the corridor behaves as a fluid (713) and the README as Schrödinger's
+equation has it (714).
+- **The register hasn't moved:** 96 rows, none open. The drafts of words still wait on you (`ROWS-DRAFT-702.md`).
+- **All positions together don't move,** exactly. For a body it can mean every whole moment at once, each tied to a
+  clock, at twice the settled README's bits. Or only what is stated, with the loose parts open: about 4 × 10²⁵ bits
+  (1.3 to 8), some 600 times fewer, and some 70 times less energy (`OPENREADME-711.md`). Which one is yours.
+- **The smaller one needs a line** between stated and open. By bonds it fails. The trip could set it by itself: what
+  will have moved anyway before the write is done stays open.
+- **Reading a body.** Hard light can bring the answer out, and ends the original. Magnetism at rest harms nothing, but
+  reads only averages, coarsely and slowly. That whole magnetic charges scan better than light is withdrawn.
+- **The corridor** is a fluid in what is kept: gravity's lines, the lines of magnetic charge and the tide. The README
+  goes in as a drip, about one bit a clock. It is the drop and not the jet, which would break (`FLOW-713.md`).
+- **What has no rest mass in a flat bulk obeys Schrödinger's equation** exactly, seen without one light-like direction
+  (`SCHRODINGER-714.md`). It is a fluid's equation too. Nothing in it settles on one position. Whether a superposition
+  of a body could reach position n unsettled is open.
+- **Open:** a harmless reader for what a README states; how the loose parts are settled once for the whole body; the
+  hole's inside while the mouth is held.
+
+**Where it stood at item 710 (scanning a body).** You asked whether a field can scan a body at one instant or as a
 superposition (707), and whether gravity and magnetism could be the scanner (708). You called whole charges the key
 (709), and said that one pole tells both (710).
 - **The register hasn't moved:** 96 rows, none open. The drafts of words still wait on you, now with one more ground,
@@ -3074,6 +3094,41 @@ mutants 4/4). Both, in principle. A skeptic broke five parts of the first versio
   largest ℓ at rest, 1 part in 1,400 of their energy lost on the way, 1.5 × 10¹² J left in the body (estimate).
 - **710.** The electrons fix every nucleus (READ: Hohenberg and Kohn's theorem). Passes until no hydrogen is in doubt:
   64 with no rule, 10 in ice, 31 to 44 in warm water (computed on models).
+
+**Items 711 and 712: the open README, and reading with what leaks** (`OPENREADME-711.md`; `lemmas/open_readme.py` 9/9,
+mutant 1/1; `lemmas/stays_put.py` 8/8, 1/1; `lemmas/leak_scan.py` 10/10, 2/2). A skeptic changed six things.
+- **A swing, all positions together:** the same after any time, one energy, found at each position by the share of
+  time spent there (exact). An uneven swing never quite has one energy.
+- **A body's count by time:** 2.6 × 10²⁸ bits at once, 4.4 × 10²⁵ past a second, 4.3 × 10²⁵ past an hour (estimates
+  and guesses). Foreign ions in bone lead.
+- **The line the trip sets by itself:** 0.06 to 5 s, 4.4 to 8.2 × 10²⁵ bits (computed on those guesses).
+- **Counting what comes out** (the bound is exact): 214 bits for a magnetic charge, 148 for an electron at 1 GeV, 118
+  for light at 1 MeV. 30 in 100 quanta of that light leave 25 cm having met just one atom.
+- **Magnetism at rest** reads the average of 10⁷ arrangements (READ: Modig and Halle). At the most some 10¹⁷ bits an
+  hour (estimate).
+
+**Item 713: does the corridor behave as a fluid** (`FLOW-713.md`; `lemmas/corridor_flow.py` 7/7, mutant 1/1;
+`lemmas/corridor_sheet.py` 22/22, 4/4). Two calculations made apart agree.
+- **Kept:** the lines of gravity and of magnetic charge, and the tide. The shared bits can be drawn so (max flow is
+  the narrowest cut), by a rule proved for another kind of bulk.
+- **Not kept:** falling space. Its flow grows as r^((D−1)/2).
+- **The mouth's surface** obeys a viscous fluid's equation at any size (READ). Its Reynolds number is a few at the
+  most. Struck, it keeps 0.22 of its swing after one turn.
+- **The stream is a drip:** about one bit for each r_h/c with light alone (estimate).
+- **A tube would break** beyond 3.6 widths in five dimensions and 1.7 in eight (computed from the linearised
+  equations; the thresholds are published).
+
+**Item 714: the README and Schrödinger's equation** (`SCHRODINGER-714.md`; `lemmas/readme_wave.py` 8/8, mutants 2/2;
+`lemmas/readme_level.py` 18/18, 4/4). Two calculations made apart agree.
+- **Massless in the bulk, slow here** (exact; READ: Duval, Gibbons and Horváthy; Son): with one light-like direction
+  left out, whose motion is the mass. With an ordinary one it is relativity's law.
+- **Position or level, not both:** the bits left open in the two add up to log₂ K at least (exact). One level of a
+  body takes as many bits as its arrangement.
+- **Every moment tied to a clock** is one state that doesn't move (exact on a small case, after `STILL-685.md`). In
+  superposition it takes twice the settled README's bits. A skeptic changed five things, among them that it stays
+  unsettled in flight.
+- **A fluid** (Madelung 1927, READ): pull and pressure add to one energy everywhere in a standing state, and it turns
+  in whole steps.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

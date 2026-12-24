@@ -59,7 +59,7 @@ COL = {"ok": "green", "def": "def", "read": "amber", "open": "red"}
 RANK = {"ok": 0, "def": 1, "read": 2, "open": 3}
 LMCLS = {"ok": "", "read": " r", "open": " o", "def": " d"}
 CLOSED = ((441, 443), (450, 452))
-PARTS = ("now", "trip", "statement", "open", "explain", "ends", "keeping", "bulk", "scales", "since", "record",
+PARTS = ("now", "trip", "statement", "open", "explain", "readme", "ends", "keeping", "bulk", "scales", "since", "record",
          "demand", "supply", "source", "formation", "address", "holding", "crossing", "information", "arrival")
 SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"survives the walls.{0,8} thickness is open", 657), (r"waits on your\s+decision", 653),

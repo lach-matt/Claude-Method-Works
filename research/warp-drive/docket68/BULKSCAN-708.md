@@ -18,6 +18,10 @@ place every atom of a warm body as nearly at one instant as can be. Not a row.
 - **Gravity can't do the reading.** It is too weak, with as much mass standing by as the room could hold.
 - **Magnetism can, on paper.** Standing still, the bulk's magnetism is too stiff. But whole magnetic charges sent
   *through* a body have what light lacks: they cast no shadow, and pass for pass they leave a fortieth of its heat.
+  *[Item 712 (`OPENREADME-711.md`, sections 6 and 7): withdrawn as a scanner better than light. It rested on the heat
+  alone. One charge can bring out 214 bits at the most, so the README takes 10²⁶ of them, and the passes counted here
+  hold 10²¹. What they knock loose would have to bring the answer out, and that isn't worked. 709 and 710 stand. What
+  709 counts is electric charge, which comes in whole steps already.]*
 - **710 is right in a single chain, and partly right in a body.** The electrons alone fix every nucleus, which is a
   theorem. In a chain of waters one bond gives all the others. In warm water's network it halves the work at best.
 - **What it doesn't give.** Nobody has made one such charge. The scan still ends the original. What carries the answer
@@ -110,6 +114,8 @@ atom sends no lines out, and neighbouring cells have to be compared. This is for
 ## 5. What stays open
 
 - What carries the answer away, and what reads it. That is the same gap as in 707.
+  *[Item 712: hard light can, as far as counting goes. 30 in 100 quanta at 1 MeV come out of 25 cm having met just one
+  atom. It ends the original.]*
 - How such charges are made. A body's hole asks for 15,500 of them, and this for 10¹⁵ times as many or more.
 - How surely one meets a hydrogen, and what light running ahead spoils.
 - Everything the bulk's magnetic field itself leaves open: it is theorized (row MB).
