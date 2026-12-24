@@ -11,8 +11,9 @@ one read M's rulings, and one worked the physics without seeing my results. **Th
 changed.**
 
 **In short.**
-- **You're right that position 2 doesn't have to share either.** Nothing in the theorem asks for it. It came in at 670
-  and 671, when position 2's bulk was put on the other side of our plane.
+- **Position 2 doesn't have to share either.** The trip doesn't need it to. The shared surface came from 275, and the
+  shared gravity from 670 and 671, when position 2's bulk was put on the other side of our plane. Only two rows are
+  worded with it, B5a and B6.
 - **What is on the other side then? On the board's reading, more of our own bulk.** It is the shape you adopted at
   638, endless on both sides, and it is the first of the three choices listed at 667. It is a reading, and yours to
   rule.
