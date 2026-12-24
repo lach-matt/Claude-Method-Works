@@ -153,7 +153,22 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 696 (how the other end is chosen).** You said that the calculation of how one side singles
+**Where it stands, at item 697 (what squeezes the magnetic lines into the hole).** You approved working this out. No
+register row changed.
+- **Nothing outside has to squeeze them** (`SQUEEZE-697.md`, `lemmas/charges_in.py`). What goes in is charges, and
+  each brings its lines along. The hole's gravity and the charges' speed do the squeezing.
+- **The law is exact.** The next charge needs √(1 + q²) times its own rest energy, where q is the push of those inside
+  over the pull of the hole. The first falls in by itself.
+- **For a body,** 25,000 charges: the last at 210 TeV of push, all of them 0.3 joules, within 2 × 10⁻¹³ seconds.
+- **Rows:** ARRIVALs, B4ds and B3s came back, with the charges' aim taken as given, as the README's own is. 91 stand,
+  1 needs an argument (O3), 3 don't hold as worded.
+- **Corrected:** a large README's hole does need charges at its end (684 said not). A README can't be sent with filler
+  (677), by your 101 and 162.
+- **Open:** how the charges are made, and how they are aimed; O3; what holds a body's hole up, since it weighs 19 kg;
+  how the device knows which of our matter is shared with which position; how to have a hole that isn't shared with
+  the others.
+
+**Where it stood at item 696 (how the other end is chosen).** You said that the calculation of how one side singles
 out what it is entangled with has to run, and had another model run it. It ran. No register row changed.
 - **Choosing is sorting, not making** (`CHOOSING-696.md`, AGENT). Nothing done on our side alone makes sharing. One
   operation there sorts out each position's part, exactly when the positions don't share those parts among themselves.
@@ -2822,6 +2837,21 @@ record, one on published work, one blind on the charges.
 - **Then run (AGENT, another model, 696; `CHOOSING-696.md`).** A local unitary V = ⊗ψⱼ·M⁺ takes our side to one part
   for each position if and only if ρ(D₁…Dₘ) = ⊗ρ(Dⱼ). ρ_A is the same for either partner. The hole's reading goes as
   its sharing with the chosen one less that with the rest.
+
+**Item 697: how the magnetic charges get into the hole** (`lemmas/charges_in.py`, selftest 11/11, mutants 2/2;
+`SQUEEZE-697.md`). You said "Yes" to working out what squeezes the magnetic lines into the hole. No row of the
+register changes.
+- **The hill (computed, exact).** Outside a five-dimensional hole on our plane a charge at rest at x = r/r_h has √(1 −
+  1/x²) + q/x of its rest energy, q = P ħc/(4α M r_h). Its top is √(1 + q²), at x² = 1 + 1/q². The same search round
+  an ordinary hole gives the formula in print, q + 1/(4q) (READ, 2407.12314).
+- **The bill (computed).** For a body, 17,000, 25,000 and 93,000 charges: the last at 107, 210 and 1,406 TeV above
+  rest; all of them 0.1, 0.3 and 8.9 J above rest. As one shell √(1 + q²/4) each. An agent that had not seen this
+  found the same.
+- **The target (computed).** r_h/(2q) to each side for slow ones while q is small, and 2 r_h for fast ones.
+- **Large holes (estimate).** With nothing added they hold themselves down to 4.5 × 10³¹ bits at the largest ℓ, and
+  then need 1.1 × 10⁵ charges at the most.
+- **Light can't squeeze them (exact; READ, Brownstein 1986, abstract).** ∫(E² − c²B²)d⁴x = 0 for a free pulse, so
+  where one is magnetic it is electric elsewhere.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

@@ -9,7 +9,8 @@ plane pushes it on by (4/15) of the cube of how far it has moved (A2), and our p
 more, so a body's hole is off in 1e10 to 1e11 of its clocks (A4).  But a little magnetic charge makes a well there,
 (12 pi/5) e^2 sigma r_h^3 deep (A3).  A body needs some 2e4 steps of it where the lopsided plane asked for 1.5e8; up to
 2.5e6 if the known particles' part is as bad as it can be, and none if that part has the other sign (A5).  A bundle of
-a magnet's lines presses in 1.3e8 (679), and a hole takes in about 2e4 by itself (A6).  The bulk's own bend can hold a
+a magnet's lines presses in 1.3e8 (679), and a hole takes in about 2e4 by itself (A6).  [Item 697: it
+takes one by itself, and the next always needs a push, charges_in.py.]  The bulk's own bend can hold a
 hole with nothing added: from 4e31 bits up at the largest ell, and a body's if ell is below 50 nm or so, unless the
 particles' part is bad (A10, a long extrapolation).  The example README goes from just short to level at the board's
 8.24 um, and holds at any smaller ell (A8).

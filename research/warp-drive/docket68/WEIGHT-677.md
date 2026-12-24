@@ -109,6 +109,7 @@ Its hole is half as wide as our plane is thick, so I solved the two together.
   whatever falls in, so a small README could be sent with filler. The hole's energy would be about 30 percent higher.
   *[Item 679: whatever falls in is your 418. 163 is that the README is held whole. And 30 against 32.5 is closer than
   these figures can settle, which is the record's own caution at 222.]*
+  *[Item 697: the filler is withdrawn. M's 101 says "no more and no less", and 162 "only the size that is needed".]*
 - **676 said 10¹⁸ bits was the least that is settled.** Now it is about 4 × 10¹⁵.
 
 ## 5. What each of your three leads gave

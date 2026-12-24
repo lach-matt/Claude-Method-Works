@@ -242,6 +242,10 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   side does it, if the positions don't share those parts among themselves. Our own matter can't tell which part is
   whose, so that has to be given, as the address. What the hole shares with other positions works against the chosen
   one.]*
+  *[Item 697 (`SQUEEZE-697.md`): how the magnetic charges get into the hole. Nothing has to squeeze lines there. The
+  first falls in by itself. For a body the last of 25,000 needs a push of 210 TeV, and all of them together 0.3
+  joules. How they are made and aimed is open. The rows take the aim as given, as they do for the README's own
+  energy.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

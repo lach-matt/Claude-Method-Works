@@ -27,6 +27,10 @@ call.]*
 goes against your 386 and 491 and SOURCEs' "no rest mass". What squeezes the lines is open. The rest of this page
 stands.]*
 
+*[Item 697 (`SQUEEZE-697.md`): since 684 nothing has to squeeze them at the hole. The charges can be made and parted
+beforehand and sent in, and the hole's gravity and their own speed do the squeezing. The figures here for a squeezed
+bundle stand. The refusals in section 6 of storing and aiming were for 150 million charges in a clock or two.]*
+
 ## 1. Your principle, exactly (computed, exact)
 
 A magnetic charge on our plane is one of the bulk's magnetic lines going through it (675, 676). Where a line goes

@@ -108,7 +108,10 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"85 stand, 7 need", 694), (r"whether it may sit on the hole waits on you", 694),
               (r"With more of our own bulk", 694), (r"yours to\s+rule \(680\)", 694),
               (r"question is whether a turned sign", 694), (r"How the choice is made</dt><dd>Not work", 696),
-              (r"another model, \w+, is running", 696))
+              (r"another model, \w+, is running", 696),
+              (r"88 stand, 4 need", 697), (r"What squeezes them</dt><dd>This is open", 697),
+              (r"What squeezes the lines (is|to put them in is) (open|still owed)", 697),
+              (r"which\s+slid off at 1\.1 ℓ before", 697), (r"could be sent with filler\.\s+The", 697))
 
 
 def words():

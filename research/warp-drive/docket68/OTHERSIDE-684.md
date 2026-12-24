@@ -120,6 +120,8 @@ hollow is (12π/5) e² σ r_h³ deep. For a body, e of a few billionths is enoug
 - **One squeezed bundle of a magnet's lines (679) leaves about 130 million.** That is more than enough in every case.
 - **A hole takes in about 23,000 by itself,** before its own field turns the next one back. That is too close to
   25,000 to call.
+  *[Item 697: too generous. Only the first goes in with no push at all. The next always needs √(1 + q²) times its own
+  rest energy, where q reaches 1 at 23,400.]*
 - **The write gets slower again.** With 25,000 charges a body's takes 4 to 40 seconds. With 150 million it was
   milliseconds, and with none 11 hours. (With electrons as the carriers, so 680's question stays.)
 
@@ -127,6 +129,8 @@ hollow is (12π/5) e² σ r_h³ deep. For a body, e of a few billionths is enoug
 bulk's bend pulls a hole back to the middle, more weakly the smaller it is.
 - At the largest ℓ it holds every README above about 4 × 10³¹ bits. That also cures the end of a large README's hole,
   which slid off at 1.1 ℓ before.
+  *[Item 697 (`SQUEEZE-697.md`): not cured. It would slide off when it has shrunk to 4.5 × 10³¹ bits. It needs charges
+  by then, 110,000 at the most, and there is time to put them in.]*
 - **If ℓ is below about 50 nanometres, it holds a body's.** Then no magnetic charge is needed at all, and the question
   I put to you at 680 falls away for a person.
 - Both fail if the known particles' part is as bad as it can be. Its sign isn't known.

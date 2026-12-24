@@ -134,6 +134,7 @@ worked again with carriers that have no rest mass.
 - **679's proposal is withdrawn,** and so is its question to you. What squeezes the lines is open again. Light can't,
   because light that strong breaks up into electrons first (READ, 1004.5398). A conductor can from outside, but some
   of it would fall in (AGENT, estimate).
+  *[Item 697 (`SQUEEZE-697.md`): nothing has to squeeze them any more.]*
 - **679 used half of your 491.** You wrote that matter may open the mouth, and in the same sentence that only
   information passes.
 - **It is the third time.** At 385 I called the source a gas, and at 490 I opened the face with our matter. You

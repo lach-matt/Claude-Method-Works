@@ -160,6 +160,7 @@ Section 2 answers your new question, what the attraction is and how strong. It d
 ## 8. What else is open
 
 - **What squeezes the magnetic lines into the hole.** Three of the four rows that still need an argument wait on it.
+  *[Item 697 (`SQUEEZE-697.md`): nothing outside has to. The three rows stand, with the charges' aim taken as given.]*
 - **A cell without a gravity of its own.** 687 makes every cell a universe. The one across our plane shares ours, and
   the record has no account yet of what that makes it.
 - **The mirror theorem in a bent bulk,** and with gravity itself moving. We found nobody who has done it.

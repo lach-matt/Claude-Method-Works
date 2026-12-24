@@ -22,6 +22,9 @@ position d(n), half our gravity, B6 holds as worded again.]*
 is 88, 4 and 3. The other side is another cell by M's ruling. E1xs and E1x stand with a word to change, since what the
 bulk takes there goes to that cell.]*
 
+*[Item 697 (`SQUEEZE-697.md`): how the charges get in is worked out, so ARRIVALs, B4ds and B3s stand, with the aim
+taken as given. The tally is 91, 1 and 3. I3, CLOSE and E1u need the word that a large hole's end takes charges.]*
+
 | Verdict | Rows |
 |---|---|
 | Don't hold as worded | 2 |

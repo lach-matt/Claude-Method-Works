@@ -177,6 +177,8 @@ more.]*
   (`MATTER-680.md`): a magnetic charge has rest mass, which meets SOURCEs' "no rest mass" and your 418. Whether the
   charges may sit on the hole waits on you. The fast write along the lines runs on electrons, and has to be worked
   again with carriers that have no rest mass.]*
+  *[Item 697 (`SQUEEZE-697.md`): how they get in is worked out for like sides. No lines have to be squeezed at the
+  hole.]*
 - The little magnetism that may reach position 2.
 - Whether the charges leave as the hole closes, and what is left at the end.
 - The example README. It needs the hole and our plane solved together, with our plane's thickness in it.
