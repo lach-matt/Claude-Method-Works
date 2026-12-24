@@ -286,12 +286,12 @@ off), **running**.
 | The words of B4a, B5a and B6 | done (701) | |
 | Where the south charges go | done (694) | |
 | Whether the way a liquid lies is state or motion | done (706): state in 4D, motion in 8D | `STATE-706.md` |
-| That the last state is what the read finds (H-READ-SETTLES) | **M**, a reading of the board's (706) | `STATE-706.md` |
+| When the last state is settled (H-READ-SETTLES until 719) | **ruled** (719): position n determines it, as the corridor is formed. No test there can tell the difference | `POTENTIAL-719.md`, section 4 |
 | Whether the README carries what the body hasn't settled (438's "potential"), at twice the bits | M kept both, the settled one and one in superposition (711). Which form the second takes, and where its line runs, is **M's** | `OPENREADME-711.md`, `SCHRODINGER-714.md` |
-| Which of the READMEs it is, exactly | all three, part by part, built to spec (717). What a "need" is is **M's**, and 715's question for what moves on | `SPEC-717.md`, sections 1 and 5 |
+| Which of the READMEs it is, and what a need is | **ruled** (719): all of the last instant, since the README contains the entire potential of the body | `POTENTIAL-719.md` |
 | What a quantum computer could do as the scanner | done in principle (718): ask for what is held, yes; look by light without harm, no | `SPEC-717.md`, section 8 |
 | The odds of a living body with its flows running | open (718) | `SPEC-717.md`, section 6 |
-| Whether the build at position n can set a whole body moving within 10⁻¹² s | open (715); the record has no rate for it | `WHICH-715.md`, section 8 |
+| What sets each part of a body going at position n, along the very front it was read | open (715, 719). It needn't be all at once; the record has nothing for it | `POTENTIAL-719.md`, section 5 |
 | What one instant is, for the read | done (716): neighbours within some 320 × 10⁻²¹ s is enough | `ZEPTO-716.md` |
 | Whether the bulk's gravity and magnetism could be the scanner | done (708 to 712): gravity is too weak; magnetism at rest reads averages and harms nothing; hard light can bring the answer out and ends the original | `BULKSCAN-708.md`, `OPENREADME-711.md` |
 | What carries the answer out of the middle of a body | done by counting (712): light at 1 MeV has enough. Whether it can be sorted, and a harmless reader, stay open | `OPENREADME-711.md`, section 6 |

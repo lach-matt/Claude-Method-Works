@@ -37,6 +37,7 @@ estimate (standard values, not READ here), M's.
      is another body.  The board's reading: the last state is what the read finds, all places at once, H-READ-SETTLES.]
      [Item 707, scan_707.py: read all at once, on one surface no signal runs along, nothing has to keep still.  The rule
      above is for a read that goes from atom to atom.]
+     [Item 719, potential.py: M puts the settling at position n. No test there can tell when a copied README settled.]
   C. WHAT IS REQUIRED OF ITS FUNCTION
   C1 (computed, exact) Exact (R1, 146: no tolerance).  The device's record of a label must be a pointer state
      orthogonal to the record of every other value.  Helstrom's least error for two records of overlap s is

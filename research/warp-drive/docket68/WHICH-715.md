@@ -24,6 +24,8 @@ and a skeptic changed much of the first version (section 9). Not a row.
   close very soon, and never gets there.
 - **So the math has brought it down to one question, and that one is yours:** does the copy start just where the
   original stopped?
+  *[Item 719 (`POTENTIAL-719.md`): it does. M ruled that a need is all of the last instant, since the README contains
+  the entire potential of the body.]*
 
 ## 1. The test
 
@@ -133,6 +135,9 @@ the two ways are one. The question stays for what moves on, and what a "need" is
 
 - How the build at position n sets a body moving: whether it can do so all at once. The record has no rate for it. You
   called the rebuild "likely instantaneous" (136).
+  *[Item 719: it needn't be all at once, if it runs along the very front the read did. But the two have to keep step
+  exactly. The 10⁻¹² s of section 5 is too loose: such a slip changes a quarter to nearly a half of the water's bonds
+  (estimate).]*
 - What moves in a body and is still remembered: the heartbeat, nerve signals, warmth and salt evening out.
   *[Item 717: some 10¹⁵ to 2 × 10²² bits (estimate).]*
 - The insides of proteins, which remember for a millionth of a second to a second. The table has only guesses there, and

@@ -135,3 +135,5 @@ liquid at one instant. The search was short.
 - What reads 7 × 10²⁷ places at once. The record defines such a device and nobody can build it. The shortest X-ray
   flashes are 4 times longer than one record, and take a pattern, not each place.
 - H-READ-SETTLES itself, which is a reading. M may rule it out.
+  *[Item 719 (`POTENTIAL-719.md`): replaced. M puts the settling at position n. No test there can tell the difference,
+  so nothing on this page moves.]*

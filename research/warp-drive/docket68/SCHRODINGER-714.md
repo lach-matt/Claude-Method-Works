@@ -129,6 +129,8 @@ the bits left open in the one and in the other add up to log₂ K at least.
   *[Item 715 (`WHICH-715.md`): exact is either the settled one, if the copy starts where the original stopped, or the
   one with its loose parts open, if it is made as the original would be by then. Every moment at once is neither, for
   a warm body.]*
+  *[Item 719 (`POTENTIAL-719.md`): M: "position n determines the final state of the body upon realization in position
+  n".]*
 - Whether a body can be scanned at every moment at once, and whether that could arrive unsettled.
 
 ## 7. Sources, read for this page

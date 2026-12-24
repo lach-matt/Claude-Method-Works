@@ -157,7 +157,20 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 718 (one README, built to spec).** To the question whether the copy starts just where the
+**Where it stands, at item 719 (the entire potential).** You ruled that what a body needs is all of its last instant,
+because the README contains the entire potential of the body until position n determines its final state.
+- **The register hasn't moved:** 96 rows, none open. The drafts of words still wait on you (`ROWS-DRAFT-702.md`). No
+  figure for a person moves: 2.5 × 10²⁸ bits.
+- **Your reason holds up** (`POTENTIAL-719.md`). Read as the odds of every later course from the way a body lies, the
+  potential takes all of the last instant (proved, for a motion without memory). A shorter code for it may be found,
+  down to a fifth. The copy starts just where the original stopped, which was 715's question.
+- **Position n settles how every part moves,** some 1.7 × 10²⁸ bits (estimate), and which of the futures comes.
+- **When it is settled can't be told at position n.** So your ruling takes the place of the board's reading of 706,
+  that the read settles it.
+- **Open:** what sets each part going at position n, along the very front it was read; a harmless reader; the hole's
+  inside.
+
+**Where it stood at item 718 (one README, built to spec).** To the question whether the copy starts just where the
 original stopped you said that it is all three READMEs, built to spec from what the body needs while it moves (717).
 And that it comes down to the scanner, a quantum computer, since the README is a calculation of probability that
 position n's energy conditions make true (718).
@@ -3202,6 +3215,19 @@ the first version.
   held bits want 1.3 to 2.3 × 10⁵ J (computed).
 - **The scanner:** two close shades of grey can't be told apart without taking some of the probe up, by any quantum
   means (READ: Massar, Mitchison and Pironio). A flaw in a diamond has placed 50 atoms by magnetism (READ).
+
+**Item 719: the entire potential** (`POTENTIAL-719.md`; `lemmas/potential.py` 9/9, mutants 4/4). A skeptic changed
+seven things.
+- **The least README for all later courses** has as many bits as the last instant itself (proved: the course just
+  after the start shows the start), for a motion without memory.
+- **No test at position n** tells when a copied README was settled (exact, small case). Its length, some 50 bits, has
+  to be settled at the opening (707, 162).
+- **Read and build along one front:** the same course in 400 of 400 drawn cases. Read at one instant and built
+  outward: 185 (exact on a small chain).
+- **Left to position n:** how every part moves, some 1.7 × 10²⁸ bits (estimate). How warm the body is stays in the
+  README, some 45 bits.
+- **715's "within 10⁻¹² s"** was too loose: such a slip changes a quarter to nearly a half of the water's bonds
+  (estimate).
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

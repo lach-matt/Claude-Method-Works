@@ -115,6 +115,10 @@ alive forgets how it lay. That is what makes its README short.
 At 108 you were asked which README crosses, and said "Whatever is needed". At 717 it is "the informational needs of the
 body being scanned while in motion". Neither says what counts as a need. There are three ways to take it.
 
+*[Item 719 (`POTENTIAL-719.md`): M ruled the first, all of the last instant, "simply because of potential". The
+board's lean below is set aside. With it go this page's shorter README for a person, the slower read, and the longer
+README of a frozen body.]*
+
 | | What has to be stated | For a person | What it sets aside |
 |---|---|---|---|
 | **all of its last instant** | how everything lay at the read | 2.5 × 10²⁸ bits | "to spec", and your 715. It is 706 and 438 as they stand |
@@ -216,6 +220,7 @@ degrees above absolute zero, it works inside its own crystal, and it sees only n
 ## 9. What stays open
 
 - What a need is (section 5): M's. And 715's question, for what moves on.
+  *[Item 719: ruled.]*
 - Whether what moves as one, like blood, may start at rest (147), and whether spins count.
 - A reader that takes nothing up, sees every kind of atom, and works in a warm body.
 - The odds of a living body with its flows running.

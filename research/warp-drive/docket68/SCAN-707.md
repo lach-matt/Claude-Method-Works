@@ -56,6 +56,7 @@ placing of the whole object, so one README. How fast the object changes does not
   Off by 0.04 of a unit in each cell, not one count in the body comes out wrong. And an atom that crosses a wall
   during the record goes to the cell with the greater share, since the two shares always add up to one. That needs a
   reading that tells nuclei from electrons, and neighbouring cells compared.]*
+  *[Item 719: now it rests on this: position n has the same odds whenever a copied README is settled.]*
 - **A sharper read helps.** Light takes 3.3 × 10⁻¹⁹ s from one atom to the next. A record as short as that needs
   1.3 × 10¹³ J to be there, 2 × 10⁻⁵ of the trip at the largest ℓ, and a hundredth as many hydrogens cross a wall.
   *[Item 716 (`ZEPTO-716.md`): how sharp isn't a choice. Two neighbouring atoms are on one surface that no signal runs
@@ -167,6 +168,8 @@ any transfer of every atom's own state. The largest so far moved one shared moti
 ## 10. What stays open
 
 - Which README it is (section 5), and H-READ-SETTLES. Both are M's.
+  *[Item 719 (`POTENTIAL-719.md`): both ruled. All of the last instant, which position n settles. It is the "copied"
+  row of section 4.]*
 - The fixed rule: when two waters are bonded, and what to do with an atom on a wall. With it, how many bonds a hydrogen's
   smear leaves in doubt.
 - What places 7 × 10²⁷ atoms from light that has met each of them, or what a field in place would be made of.

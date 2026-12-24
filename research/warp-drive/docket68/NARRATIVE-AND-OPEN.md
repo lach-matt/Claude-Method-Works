@@ -327,6 +327,10 @@ each carries. For each, what is missing is named, and so is what would supply it
    position n's energy conditions. Part by part a body is all three, and only what it holds has to be stated. Energy
    conditions and probability rest on one law, in flat space. That the conditions make the realisation true isn't
    derived. Left to M: what a need is.]*
+   *[Item 719 (`POTENTIAL-719.md`): M ruled that a need is all of the last instant, because the README contains the
+   entire potential of the body until position n determines its final state. No README that holds the odds of every
+   later course from the way a body lies can be smaller than the last instant (proved, for a motion without memory).
+   How every part moves is left to position n.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the
