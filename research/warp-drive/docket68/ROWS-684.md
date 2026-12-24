@@ -29,6 +29,9 @@ taken as given. The tally is 91, 1 and 3. I3, CLOSE and E1u need the word that a
 any size from 0.1 to 20 ℓ. WRITE has the same argument now, which the check at rest here did not give it. The
 published stability covers only the round part of the motion that is alike on both sides, less than the tables here
 say. The tally is 92, 0 and 3.]*
+*[Item 700 (`WORDING-700.md`): new words for B4a, B5a and B6 are drafted, with a phrase of B7, and wait on your
+ruling. FARs, FAR and B5c have a word to change that this page didn't list: they still speak of the coincident pair,
+or rest on your 275.]*
 
 | Verdict | Rows |
 |---|---|

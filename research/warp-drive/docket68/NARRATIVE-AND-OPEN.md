@@ -248,6 +248,8 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   energy.]*
   *[Item 698 (`ROCKING-698.md`): a large hole comes back if it is pushed a little off our plane. O3 stands, and
   no row lacks an argument now. How hard a large hole can be knocked is open.]*
+  *[Item 700 (`WORDING-700.md`): new words for B4a, B5a and B6 are drafted and wait on your ruling. On the map two
+  more things need explaining beside section 3's eight: how the device knows the address, and the mouth at our end.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

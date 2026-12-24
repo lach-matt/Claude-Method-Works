@@ -59,8 +59,8 @@ COL = {"ok": "green", "def": "def", "read": "amber", "open": "red"}
 RANK = {"ok": 0, "def": 1, "read": 2, "open": 3}
 LMCLS = {"ok": "", "read": " r", "open": " o", "def": " d"}
 CLOSED = ((441, 443), (450, 452))
-PARTS = ("now", "trip", "statement", "open", "explain", "scales", "since", "record", "demand", "supply", "source",
-         "formation", "address", "holding", "crossing", "information", "arrival")
+PARTS = ("now", "trip", "statement", "open", "explain", "ends", "keeping", "bulk", "scales", "since", "record",
+         "demand", "supply", "source", "formation", "address", "holding", "crossing", "information", "arrival")
 SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"survives the walls.{0,8} thickness is open", 657), (r"waits on your\s+decision", 653),
               (r"Which\s+ruling gives way is yours", 654), (r"What still needs explaining</a>.{0,40}first", 628),
@@ -113,7 +113,8 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"What squeezes the lines (is|to put them in is) (open|still owed)", 697),
               (r"which\s+slid off at 1\.1 ℓ before", 697), (r"could be sent with filler\.\s+The", 697),
               (r"91 stand, 1 needs", 698), (r"O3, the last row that needs an argument", 698),
-              (r"One still needs an argument, O3", 698))
+              (r"One still needs an argument, O3", 698), (r"d\(n\) is the position 2 of your\s+200", 700),
+              (r"squeezing them takes about 2×10⁸ J", 697), (r"goes to\s*a second universe \(454\)", 693))
 
 
 def words():

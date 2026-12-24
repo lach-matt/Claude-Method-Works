@@ -153,7 +153,25 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 699 (a large hole on our plane; X17).** You approved work on O3, and asked whether our work
+**Where it stands, at item 700 (new wording for three rows; the map, section by section).** You approved drafting new
+wording, and asked for every section of the map to be brought up to date, with "Where it stands" after the nine
+stations. No register row changed.
+- **Drafts for B4a, B5a and B6, and a phrase of B7, wait on your ruling** (`WORDING-700.md`, `lemmas/three_rows.py`).
+  B4a: each position's bulk has one end, and two positions in one universe are joined through their one bulk. B5a:
+  each plane that holds its own gravity has positive push by itself. B6: the bend goes as gravity over the bulk's
+  gravity. B7: joined through the bulk within one universe, by entanglement between universes.
+- **What they would give up:** your 152 and 282 between universes; the position of your 200 and the one of your 139
+  (1) as cases of a row; and B4a's answer to CENSOR5D's Theorem W between universes, where it is open whether that
+  theorem applies.
+- **Rows:** 92 stand, none needs an argument, 3 don't hold as worded. Some fifteen of the 92 have a word or a figure
+  to add.
+- **Corrected:** d(n) isn't the position 2 of your 200, as 691 had it. It has the same bend, and half our gravity
+  where that one had twice.
+- **The map:** every section read against the record, some 200 passages brought to the present answer, and the part on
+  the two numbers cut into four.
+- **Open:** as at 699, and whether every cell has our G₅, as your 656 suggests.
+
+**Where it stood at item 699 (a large hole on our plane; X17).** You approved work on O3, and asked whether our work
 touches X17. No register row changed.
 - **A large hole comes back** if it is pushed a little off our plane (`ROCKING-698.md`, `lemmas/odd_motion.py`,
   `lemmas/brane_modes.py`). Nothing opposite on the two sides grows on a hole 1.13 ℓ wide, and none stays put at any
@@ -237,7 +255,8 @@ and e(n), each with a periodic table of its own. No register row changed.
   but a sign for c(n).
 - **d(n), half our gravity, is the position 2 of your item 200** (`POSITIONS-691.md`): k_R = k_L/2. Its atoms are
   ours, our README can be written there as it is, and for a small README the mouth has one size and one energy on both
-  sides. Row B6 holds as worded for it.
+  sides. Row B6 holds as worded for it. *[Item 700: it has the bend of 200 and not its gravity. Position 2 had twice our
+  G there, and d(n) has half.]*
 - **y(n) and e(n) are one cell,** since one amount of light keeps both. c(n) has our conditions and our amounts, so it
   is ours too unless a turned sign counts.
 - **The tables carry the names of the elements and not their places.** An atom of a README takes 1.42 bits for what it
@@ -2888,6 +2907,20 @@ the X17 fifth force. Not directly. Our fields leave the range from 500 eV to 1.9
 and its reach is 1.2 × 10⁻¹⁴ metres against our ℓ of 0.667 nm or more. In the index of the 30 particles it would be
 the third in the cell of the photon and the Z. A lifetime of 4.9 ps (READ, 2612.11335, abstract) means a coupling of
 5.7 × 10⁻⁵, which FASER excludes for the simplest fifth force (READ, 2611.03904).
+
+**Item 700: new wording for three rows** (`lemmas/three_rows.py`, selftest 7/7, mutants 3/3; `WORDING-700.md`). You
+said "Yes" to drafting it. Drafts only: no row of the register changes until you rule.
+- **B5a (computed, exact).** A plane between sides that bend by k₁ and k₂ and shrink away from it carries 3(k₁ +
+  k₂)/κ², above nothing, and a crossing ray gathers B5'a's own form there. If one side grows, the bulk's weighed
+  volume is endless and the push can have either sign.
+- **B6 (computed, exact).** Between alike sides k = G/G₅. With sides k and k/2 the gravity is ⅔ of ours, so the words
+  need "alike sides". "One half" fits none of the record's twelve worked universes, and of your eight only d(n).
+- **B4a (computed, exact).** Outside a ball a two-sided bulk is one piece. "No horizons" is said of the join, as your
+  282 has it. With dark energy a bulk has a horizon of its own, 0.77 mm from our plane at the largest ℓ.
+- **AGENT.** A sceptic refuted my first drafts and then eleven points in the page and its tests. Each was checked at
+  its source and mended.
+- **What it is not.** That entanglement is the join is your ruling (686, 689) and isn't derived. That a position's
+  bulk can have a G₅ of its own is the board's reading of your 226.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

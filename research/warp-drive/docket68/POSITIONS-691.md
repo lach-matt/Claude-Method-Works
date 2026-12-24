@@ -21,6 +21,8 @@ work. The first three positions, x(n), y(n) and z(n), are in `TABLES-689.md`.
 
 - **No energy condition changes in any of them.** Only amounts do, and in c(n) not even an amount.
 - **d(n) is the position 2 this record has carried since your 200.** Row B6 holds for it exactly.
+  *[Item 700: too much. d(n) has the bend of 200, half of ours, and B6's words fit it. At 200 position 2 also had twice
+  our gravity, and d(n) has half (`WORDING-700.md`).]*
 - **c(n) asks the question you left open at 684:** does a turned sign make another cell?
 - **y(n) and e(n) are one cell.** e(n) is the larger index, and x(n)'s names and y(n)'s are its two halves.
 
