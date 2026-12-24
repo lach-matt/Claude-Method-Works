@@ -30,7 +30,7 @@ five-dimensional Tangherlini with our plane through its equator.
 | its energy E | 3.53e10 to 1.40e9 J | 4.11e19 to 1.63e18 J (6.5 to 0.26 × the body's m c²) |
 | the write, in the hole's clocks r_h/c | 8.63e14 | 3.42e28 |
 | the write, in seconds | 1.17e-15 to 2.94e-14 s | 1,582 s (26 min) to 39,786 s (11.05 h) |
-| the crossing, 2 r_h/c | 2.7e-30 to 6.8e-29 s | 9.2e-26 to 2.3e-24 s |
+| the crossing, 2 r_h/c *(725: the time across the inside; 5.7e-26 to 1.4e-24 s by the count of 702)* | 2.7e-30 to 6.8e-29 s | 9.2e-26 to 2.3e-24 s |
 | our face's life after the write | about one write again (1/(1 + b), b = 0.0062) | the same |
 
 ℓ_H is the Higgs tie (0.667 nm), and the top is the window's top (10.607 μm). The dark-energy tie (7.43 μm) sits
@@ -71,7 +71,7 @@ computed · theorized row's complete proof.
 
 | What is theorized | Rows | What would close it |
 |---|---|---|
-| **QB**: quantum mechanics at Planckian curvature, at least 2.79 orders above anything tested wherever the vacuum is metastable; the minisuperspace off symmetry (BKL); the clock and the unitary extension; the place's naturalness (`BOUNCE-PROOF.md` section 4) | QB, and the 16 rows PROVED on QB: H2, O1a, O1bs, O1cs, O1b, O1c, Z3bs, Z3b, Z3q, B3s, B3, B4ds, B4d, M1, FACE2s, FACE2 | a tested quantum theory of gravity at that curvature; nothing the board can compute |
+| **QB**: quantum mechanics at Planckian curvature, at least 2.79 orders above anything tested wherever the vacuum is metastable; the minisuperspace off symmetry (BKL); the clock and the unitary extension; the place's naturalness (`BOUNCE-PROOF.md` section 4) | QB, and the 16 rows PROVED on QB: H2, O1a, O1bs, O1cs, O1b, O1c, Z3bs, Z3b, Z3q, B3s, B3, B4ds, B4d, M1, FACE2s, FACE2 | a tested quantum theory of gravity at that curvature; nothing the board can compute *(725: wrong; see `BOUNCE-OPEN-725.md`)* |
 | **SOURCEs, SOURCE**: the passage at the physical wavelength through the seed's interior (the record's scheme stops at the small end when its core boundary turns inflow, and runs on unconverged past v = 1.84 at the large); the floor's constant (the hoop criterion); linear adiabatic scattering in the seed phase; the second order taken monochromatic; copper rates not READ; Theorem M's last repairs not yet read (`SOURCE-PROOF.md` section 7) | SOURCEs, SOURCE (no row rests on them) | a converged evolution through the seed's interior at λ_P; reading Theorem M's repairs |
 | **I3s, I3**: the island formula in our setting, contested for a massless graviton (Geng and Karch) | I3s, I3 | a Page-curve computation with a massless graviton, or a proof that the islands survive |
 | **SETTLEs, SETTLEa**: the stability threshold reaching the record's wavelengths. The reader's edition proves the settling for λ ≤ λ1 < 4.5e-13; the record works at 0.1 and at 0.20 to 0.76, more than 11 orders above | SETTLEs, SETTLEa (O3s rests on SETTLEs) | a quantitative λ1, or a proof at the record's λ |
@@ -347,6 +347,9 @@ each carries. For each, what is missing is named, and so is what would supply it
    *[Item 724 (`TWO-PLACES-724.md`): M: the README never lands in the bulk; it is a superposition of its state in one
    of two positions. The bounce has just that shape, and 22 and 106 had it already. 328 stands. Open: from position
    n's horizon into the copy, with 106 as a lead.]*
+   *[Item 725 (`CROSSING-725.md`): on our bounce the README comes out over as long as it went in, so position n's face
+   would have to stay white for a whole write. In empty space it lasts 66 clocks. 106 has the far mouth built in the
+   crossing, and the copy as the corridor closes.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

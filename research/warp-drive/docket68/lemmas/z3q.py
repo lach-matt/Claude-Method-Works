@@ -16,6 +16,8 @@ unless marked numerical), READ, deduced, M's.
   Q4 (computed, numerical; bounce_close C3) Net zero on every ray.  Every causal curve inside the horizon reaches the
      bounce (two horizons only, QB part 3), and m_eff returns to mu after it (in and out equal, the state
      time-symmetric): what the drop takes the far side gives back, 273 (c)'s pairing under 183.
+     [Item 725: it is the mass that comes back in full.  The null energy a ray meets on its way through is below zero in
+     all, whatever makes the bounce: pair_math P1 (318), and on QB's own metric in bounce_numbers N3.]
   Q5 (computed) At the horizon the tail is (x_h/x_b)^2 of order: 2.6e-18 at the small end (x_h = 1.6e-9, QB), 1.4e-80
      at the large (x_h = 1.2e-40).
   Q6 (deduced) So on QB the rows' words hold, made exact: the passage's negative -- the mass's drop -- sits where QB

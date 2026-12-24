@@ -91,6 +91,11 @@ the README is a superposition of its state in one of two positions, and never la
 about what comes after, from position n's horizon into the copy. A lead: M's 106 has the copy built while both
 horizons hold the bits.]*
 
+*[Item 725 (`CROSSING-725.md`; `lemmas/same_schedule.py`): on QB's inside the README comes out over as long as it went
+in, 10²⁴ to 10²⁷ times longer than Part 1's 66 clocks. So with H1's empty space outside, the step above fails. It
+could hold only if something at position n keeps the face white that long. Nothing in the record does. New words for
+this row are put to M, and none is changed yet.]*
+
 ## 4. What the rows take from it
 
 - **FACE2s and FACE2** need the named step for "the release whole at the write's end". Their "at most 2 r_h/c" and "at

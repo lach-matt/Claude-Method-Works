@@ -12,6 +12,8 @@ here replaces M's definitions: position n builds, by its own laws, in the room i
 - **"When" has an answer, if the README is released as fast as the register has it** (FACE2s). Then the release itself
   is the signal. It leaves the mouth in under 1.5 × 10⁻²⁴ s, so it runs out as one thin shell at the speed of light.
   Each part goes when the shell reaches it.
+  *[Item 725 (`CROSSING-725.md`): the README itself comes out over as long as it went in, and not in one shell. What
+  can still go as one shell is the energy the closing lets go (110, 111), if it is let go at once.]*
 - **It keeps step far better than a body needs.** The shell is 6 million to 220,000 times sharper than the time light
   takes from an oxygen to its hydrogen.
 - **The read has to take the same shape:** a cone. Each part is read at its distance from one point, divided by the

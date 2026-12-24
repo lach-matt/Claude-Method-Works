@@ -60,6 +60,8 @@ root of N, whatever ℓ is (C):
   when its object has gone.
 - **The mirror of our write won't do either.** Run backwards it would take 26 s to 10 h with the face open and white.
   That is 10²⁵ times longer than such a face lasts, or more.
+  *[Item 725 (`CROSSING-725.md`): on our bounce it isn't one way among others. What went in over 26 s comes out over
+  26 s.]*
 
 ## 4. The routes tried
 

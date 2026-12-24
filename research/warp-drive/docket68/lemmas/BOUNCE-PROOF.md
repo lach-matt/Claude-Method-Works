@@ -215,6 +215,22 @@ transition5q, the candidate theory's effective geometry, agrees at x_b = 1 (boun
 - **The place.** That it lies well inside the horizon rests on effective field theory's natural coefficients, which
   are unmeasured (bounded only by 1e74).
 
+*[Item 725 (`BOUNCE-OPEN-725.md`). The clock and the extension: the bulk's clock isn't the only one, and it needn't
+be. Every clock that belongs to one constant standing by itself in gravity's vacuum law forces the reflection
+(`BOUNCE-CLOCK-725.md`, Theorem D). L5's family is the joints that keep k², the hole's own scale along z. One number
+is left, the time-symmetric state (273 (a)).]*
+
+*[Item 725. Off symmetry: in five dimensions no Kasner end is stable, and a twist grows fastest. A settled hole has
+1/400 of the twist that would spoil the bounce, and the README's energy is 2 × 10⁻²⁰ of the vacuum's there
+(`BOUNCE-INSIDE-725.md`, `BOUNCE-LITERATURE-725.md`; estimates).]*
+
+*[Item 725. Not named above, and theorized: that the whole inside is one cell, and so goes over as one wave. Near the
+bounce it is some 10⁴² patches that can't signal one another. And "the curvature is bounded" (part 4) is said of the
+metric made from the mean values. Averaged over the wave itself, 72 mu²/Y⁴ is infinite.]*
+
+*[Item 725, figures: ell_H is 0.667 nm since 620 and not 0.611, and the bounce is 5.01 orders beyond any test inside
+ell's window, not 4.97. L8's 3e-6 mu is a test state's. The example README's is 4e-5 and a body's 2e-9.]*
+
 Every computation above is proved or exactly checked, apart from three numbers that are computed rather than derived:
 the constants 0.7424 and 0.25-0.3 and the 1e-4 grid agreement. None of these bears on 1-7 qualitatively.
 

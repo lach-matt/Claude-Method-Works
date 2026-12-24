@@ -42,6 +42,10 @@ after 5, and nothing to speak of after 10, where l₅ is the shortest length gra
 10⁻³³ seconds. Either horizon is 1.5 thousand million times farther off than light gets in l₅/c. So nobody outside, on
 either side, can look while both hold it (H5, computed for a small hole; the time is the classical formula's).
 
+*[Item 725 (`BOUNCE-OPEN-725.md`): by the hole's own shape at the bounce it is about half as long, and it is the time
+at one place along the inside only. How long both horizons hold the *whole* README isn't fixed by the bounce
+(`CROSSING-725.md`, section 2).]*
+
 Every README of one size has the same hole, because the hole's size hangs on N alone. So none crosses more surely than
 another (H6).
 
@@ -67,6 +71,10 @@ it out.
   other way round. It lets the README out first, and builds after. If the build belongs to the crossing, nothing would
   have to come out of the mouth afterwards. What the math says to that isn't worked. One hard point can be seen already:
   on QB both hold it for 10⁻³⁴ to 10⁻³³ seconds, and position n's parts are 0.9 m apart.
+  *[Item 725 (`CROSSING-725.md`): this reading of 106 was the board's, and it is wrong. "Position 2" there is the far
+  mouth, which the corridor makes at the README's size. The copy is built by position 2, on what the closing gives
+  (91, 110, 111), and the register has it in that order. And on this bounce the README comes out over as long as it
+  went in.]*
 - **That "there" is position n** and no other place. Any one-to-one map keeps what falls in (687). That this one leads to
   position n is M's 273 and 689.
 

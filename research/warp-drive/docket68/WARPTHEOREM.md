@@ -157,7 +157,22 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 724 (here or there).** You said that the README never lands in the bulk: it moves through
+**Where it stands, at item 725 (the crossing, with the build in it).** You said yes to working out the build as part
+of the crossing, and asked for whatever else is open about the bounce.
+- **Your 106 has the far mouth built in the crossing, and not the copy** (`CROSSING-725.md`). The board had that wrong
+  at 724. The copy begins as the corridor closes (110, 111), and the register has it so.
+- **The README comes out over as long as it went in** (exact, for light that rides on our bounce). By the bounce's own
+  clock it still goes over as one whole (163, 432).
+- **So RL's step fails if position n's face has empty space outside it.** The face stays white for 66 clocks there,
+  and the release takes 10²⁴ to 10²⁷ times as long. Sixteen rows name RL. The two short times in FACE2s and FACE2 are
+  a slip of the board's, from 491.
+- **The bounce stands, on less** (`BOUNCE-OPEN-725.md`). Every clock that belongs to one of the constants in gravity's
+  law forces it, and the README doesn't upset it. That the whole inside goes over as one wave was taken as given and
+  not named.
+- **No row has changed.** New words are put to you.
+- **Open:** what position n's face becomes when its white ends, with the README still coming.
+
+**Where it stood at item 724 (here or there).** You said that the README never lands in the bulk: it moves through
 it as a superposition of its state in one of two positions.
 - **The bounce has just that shape** (`TWO-PLACES-724.md`): a share falling in here and a share rising at position n,
   together all of it at every moment (proved on QB). You had said it at 22, and at 106 as three holds in one wave.
@@ -3355,6 +3370,17 @@ skeptic changed nine things.
 - **Bit by bit it would be torn:** halfway, a body's bits would never be found all in one place (exact).
 - **Published beside it:** Rovelli and Vidotto 2018 (READ), a hole black or white and a superposition of the two, at
   one place.
+
+**Item 725: the crossing and the bounce** (`CROSSING-725.md`, `BOUNCE-OPEN-725.md`; `same_schedule.py` 9/9, mutants
+8/8; `bounce_clock.py` 8/8, 8/8; `bounce_inside.py` 8/8, 10/10; `bounce_numbers.py` 8/8, 4/4; `bounce_lit.py` 12/12,
+5/5). Five helpers. A skeptic changed sixteen things.
+- **25 open points about QB** listed with file and line (`BOUNCE-LEDGER-725.md`). Six are closed or carried further,
+  and eleven stay.
+- **31 papers read** (`BOUNCE-LITERATURE-725.md`). None finds a mistake in this kind of bounce. For a hole that glows,
+  QB's own authors expect the white hole on the same side, and haven't computed it.
+- **"Net zero along every ray"** (Z3bs, Z3b, Z3q) is wrong for a ray that goes through. The mass comes back in full.
+  The energy a ray meets is below nothing in all (318).
+- **Every row that used a short release** was read again (`RELEASE-ROWS-725.md`).
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

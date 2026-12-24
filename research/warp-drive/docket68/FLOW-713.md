@@ -96,6 +96,8 @@ never worked it as fluid mechanics.
 
 - **The inside.** While the mouth is held, the inside of the hole grows long and thin, about a width for each clock
   (estimate). Whether that part breaks up, and what the bounce does with it, isn't worked.
+  *[Item 725 (`BOUNCE-INSIDE-725.md`): it doesn't break up, by our estimate, since nothing in there stands still. The
+  bounce lets out what lies along it at the pace it went in (`CROSSING-725.md`).]*
 - The mouth with 15,500 magnetic charges on it: how its surface moves then.
 - If the three thin directions are endless and only look thin (637), the drop would be a sheet, and it could bunch.
 - The README's own wave obeys a fluid's equation too. That is item 714.
