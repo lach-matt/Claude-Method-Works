@@ -2481,6 +2481,267 @@ CURRENT_BASIS["B8"] = ("RULED-PROOF.md section 3: gb_cone C2-C5, a Gauss-Bonnet 
                        "fronts off the "
                        "light cone whichever its sign; gb_alpha B2-B3 -- theorized: one light cone in the bulk too, "
                        "M's 328")
+# [Item 720] M: "Shall I put the drafted words of the 27 or so rows into the register? - yes" (M-DRAFTS-ADOPTED), to
+# ROWS-DRAFT-702.md.  Each draft was worked again first (ROWS-720.md, lemmas/rows_figures.py), and where a figure or a
+# word did not hold it went in corrected, with the reason in its note.  17 rows have new words and 27 a new ground; no
+# status moves.  G0s stays as it was (705).  The old words are kept here, in the notes and in LEMMAS.
+NAME_720 = {
+    "O3s": ("O3s the corridor survives its hold at the small end, for Wall E's scalar wave and every "
+        "gravitational perturbation, the metric included (O3gs), the formed hole settling to it (SETTLEs): "
+        "the face standing from the opening through the hole's life (334, 336), held on our plane by its "
+        "magnetic charge (MB) wherever our plane does not hold it by itself (684, 697)"),
+    "O3gs": ("O3gs our face under every gravitational perturbation at the small end: the master quantities of "
+        "every type decay, the metric with them, the vector type ringing down at omega r_h = 1.134 - 0.328 "
+        "i; below l = 2 the mass, or with the inflow's spin the member of that spin (face_grav); the hole's "
+        "own motion off our plane, which face_grav leaves out, drawn back to the middle by its magnetic "
+        "charge (MB), a swing that does not grow and is not shown to die away"),
+    "B4d": ("B4d the opening and closing evolve regularly in five dimensions at the large end, the closing "
+        "CLOSE's, with the charges the hole's end needs (697, MB)"),
+    "I3s": ("I3s our universe's information over the hole's life at the small end: after the release the face's "
+        "fine-grained entropy never exceeds its area's, the information leaving in its radiation; the island "
+        "inside our face a scrambling time back, on the classical interior; nothing crossing; the end "
+        "holding at most its own 176 bits, its charge out before it (694) (i3_info)"),
+    "I3": ("I3 our universe's information over the hole's life at the large end: the same, E^3 falling "
+        "linearly, Page at 0.568 tau from a pure start, the surface at most 0.18/N of r0 inside the event "
+        "horizon; the face shrinking through the middle into I3s's end, with the charges that end needs "
+        "(697) (i3_info)"),
+    "CLOSE": ("CLOSE the closing at the large end: our face by Hawking emission, with the charges its end needs "
+        "(697); position 2's face closing as the README's last part leaves it (390), its holding until then "
+        "FACE2's"),
+    "E1u": ("E1u within one universe, our E returns to our universe as radiation, with the charges its end needs "
+        "(697) -- no influence back, at the large end"),
+    "E1xs": ("E1xs between universes, nothing of our E crosses to position n: our E stays ours, but for the part "
+        "that leaves as the bulk's own gravity waves on the far side of our plane, a cell of its own (694); "
+        "position n's energy its own; the README crosses, at the small end"),
+    "E1x": ("E1x between universes, nothing of our E crosses to position n, the cell across our plane taking "
+        "only what leaves on its side as the bulk's own gravity waves (694); the README crosses, at the "
+        "large end"),
+    "FARs": ("FARs a far boundary at the small end: on our plane's two-sided bulk, a far surface enclosing the "
+        "README's hole, strictly untrapped at every ell through the write, the arrival and the hole's life"),
+    "FAR": ("FAR a far boundary at the large end: on our plane's two-sided bulk with the record's "
+        "four-dimensional hole, a far surface enclosing it, strictly untrapped at every ell"),
+    "O3g": ("O3g our face under every gravitational perturbation at the large end: linearised gravity around "
+        "Schwarzschild stays bounded and decays to a linearised Kerr metric, at J = 0 a change of mass "
+        "(face_grav); and, on like sides (684, 694), no motion opposite on the two sides of our plane stays "
+        "put, and none was found that grows (odd_motion)"),
+    "GMID": ("GMID the static corridor's family through the middle, its radius on the plane from 0.2 to 20 ell: "
+        "one member for each N, E(N) increasing and fixed by the first law between the two ends' laws, the "
+        "surface gravity positive, no fold and no zero mode, alike or opposite on the two sides (gmid, "
+        "odd_motion)"),
+    "SETTLE": ("SETTLE the formed hole settles at the large end, nonlinearly, to Schwarzschild of its final mass, "
+        "from a formation alike on both sides of our plane (the class's own reflection), to O((ell/r0)^2): "
+        "on the plane its data are axisymmetric with zero Komar angular momentum, within Dafermos, Holzegel, "
+        "Rodnianski and Taylor's corollary (settle_large)"),
+    "O1a": ("O1a the README's passage is one way in every aspect, 1 -> 2: the one object -- our black-hole face, "
+        "273's quantum bounce (the reflection unitarity forces at r = 0, bounce_qm; its effective geometry "
+        "transition5q's transition surface), position 2's white-hole face"),
+    "FACE2": ("FACE2 position 2's face holds through its open period at the large end: the white hole that holds "
+        "the same N bits, of our hole's mass where its gravity is ours (240), open while the README is "
+        "within it (390), the release whole at the write's end (432 (2)), at most 4 clocks of GM/c^3"),
+    "WRITEs": ("WRITEs the bulk held through the whole write at the small end, its least time with the face at its "
+        "size the balance write, for the example README 2.1e15 to 2.7e15 clocks of r_h/c with light alone, "
+        "nothing with rest mass travelling (386, 491, 680), where every kind of particle together would take "
+        "8.63e14 clocks of r_h/c (the energy's delivery 9.49 clocks, 437)"),
+}
+BASIS_720 = {
+    "O3s": ("o3_hold O3e: the face standing through the hole's life (334, 336), the inflow holding it through "
+        "the write, 2.4 to 3.2 lives long with light alone (write_massless W3); Wall E's scalar wave "
+        "(Schlue, READ) and every gravitational perturbation (O3gs); the formed hole settling (SETTLEs); "
+        "held on our plane by its magnetic charge, MB's (705)"),
+    "O3gs": ("face_grav W0-W4, W6: Hung, Keller and Wang's decay of every type (READ); the reconstruction regular "
+        "for every type; the vector ringdown computed; held on our plane by its magnetic charge, MB's (705); "
+        "that gives a place of rest to first order, and not that the swing dies away (FIELD-PROOF.md section "
+        "5)"),
+    "B4d": ("b4d_large K0-K12: the opening keeps the face's size, the closing by emission, CLOSE's, which rests "
+        "on MB for its last part; the interior QB's -- on QB"),
+    "I3s": ("i3_info I0-I8: the Page curve after the release, the extremal surface inside the horizon on the "
+        "classical interior, the end at 176 bits once every charge is out, as each must be for the hole to "
+        "close (MB, Part 4); by count alone the information has to be leaving from the release on, or from a "
+        "pure start by 0.526 of the life without a charge and by 0.418 with a body's 15,500 charges, kept in "
+        "to near the end (694's estimate; i3_free F3, F5) -- theorized, the island formula (Penington, "
+        "READ); contested both ways with a massless graviton (for: Krishnan, Antonini et al.; against: Geng "
+        "et al.; READ 629), unitarity common to both; I3-PROOF.md"),
+    "I3": ("i3_info I9 with I4-I8: E^3 linear, Page at 0.568 tau, shrinking through the middle into I3s's end, "
+        "with the charges that end needs (697, MB) -- theorized as I3s; I3-PROOF.md"),
+    "CLOSE": ("close_large L1-L5 on M-ENERGY-STAYS: closes by Hawking emission over the large hole's life, at "
+        "least 2.417 N clocks (108.75 kinds, more than so cold a hole gives out; about 491 N with light and "
+        "gravity's waves alone, at write_massless W1's rates); held on our plane by its magnetic charge, "
+        "MB's (705)"),
+    "E1u": ("M-ENERGY-STAYS (336): close_large L3, L5 -- the large hole's life at least 2.417 N clocks, its "
+        "energy, but for what E1x's basis counts into the bulk, radiated into our universe; held on our "
+        "plane by its magnetic charge, MB's (705)"),
+    "E1xs": ("M-ENERGY-STAYS (336), 240, 111 (b): nothing of our E crosses to position n, the README does, "
+        "emerging whole there (face2_release); the far side's part is half of what goes into the bulk, on "
+        "like sides: 0.3 percent of the glow for the example README, 0.4 for a body where our plane holds it "
+        "by itself, under 1e-5 for a body with its charges at the largest ell, and as much as 15 percent for "
+        "a hole so cold that only light goes with it (write_massless's glow, worked at 720); held on our "
+        "plane by its magnetic charge, MB's (705)"),
+    "E1x": ("M-ENERGY-STAYS with close_large L3; the README's crossing M's (111 (b), 230, 240), emerging whole "
+        "(face2_release); into the bulk goes at most 6.3e-5 of the glow while the hole is ten ell wide or "
+        "more, half of it to the far side on like sides (close_large L3, an estimate), and more from the "
+        "last part, when the hole is narrower than ell"),
+    "B6'": ("M's definition (201): sigma_defines T1-T4, nature_rows B1-B3; position n's tension and offset its "
+        "own (226, 387, 684); standing as realizable (441 (2))"),
+    "E2u": ("110, 111 (a), 240; close_large L4, L5, at most 4 clocks of its own hole at its own sigma (387); "
+        "position 2's face holding through the release (face2_release)"),
+    "E4rs": ("rows_small E4r-s: zero in five dimensions; the plane's four-dimensional reading -4.4e14 E at the "
+        "example; with a charge on the hole the charge's own lines beside it, on MB: 0.6 J for a body's "
+        "15,500 at the largest ell, 1 part in 1e18 of its E (charges_in I2, body_now N2; the count an "
+        "estimate)"),
+    "FARs": ("far_small F0-F11 (347-355; verified 355): every far surface at least as deep as it is wide strictly "
+        "untrapped at every ell; so on both sides of our plane, ell the same on each (684, 694)"),
+    "FAR": ("far_large L0-L11 (350-355; verified 355) with Garriga and Tanaka's far field (READ): a deep enough "
+        "far surface strictly untrapped at every ell, so on both sides of our plane, ell the same on each "
+        "(684, 694)"),
+    "SOURCEs": ("SOURCE-PROOF.md: THM-SOURCE parts A-E (the read, the emitter, the high-frequency limit, delivery "
+        "within half a bit); N1*, Theorem P and Theorem M proved (Theorem M at D632, 629) -- theorized steps "
+        "named, the passage at the physical wavelength among them: no existence beyond the seed region in "
+        "the record's formulation (Jordan block; CERTIFY-10L5, 629); one horizon on the record's slices, no "
+        "inner marginally trapped surface (mots545, 545); the read either within the object's label lifetime "
+        "or of the whole object at once, on one surface that no signal runs along (SCAN-707.md)"),
+    "SOURCE": ("SOURCE-PROOF.md at the large end, as SOURCEs -- theorized steps named; N alone reaches the emitter "
+        "by gravity's own waves, since light does not enter the bulk (676, MB); the README is written on our "
+        "plane by light and gravity's waves, which are nearly all that a hole so cold gives out at the "
+        "largest ell (write_massless W8); the read either within the object's label lifetime or of the whole "
+        "object at once, on one surface that no signal runs along (SCAN-707.md)"),
+    "O3g": ("face_grav W5: Dafermos, Holzegel and Rodnianski's linear stability of Schwarzschild (READ); the "
+        "plane reads Schwarzschild to O((ell/r0)^2); the opposite kind odd_motion D0-D8, on like sides, "
+        "still to derive (705)"),
+    "GMID": ("gmid G0-G7: corridor_p2's family at two resolutions, monotone, its ends matched, the first law "
+        "closing to 2.2e-4; Figueras and Wiseman's no zero modes (READ), and none opposite on the two sides "
+        "(odd_motion D4, D7); on like sides (684, 694), still to derive (705)"),
+    "SETTLE": ("settle_large E0-E4: axisymmetric with zero Komar J on the plane, the fixed set of the class's "
+        "reflection (exact), so that no opposite part is left to settle; Dafermos, Holzegel, Rodnianski and "
+        "Taylor's Corollary III.3.1 (READ), to O((ell/r0)^2)"),
+    "B5c": ("three_rows W1 (exact): a ray crossing position n's plane gathers that plane's own push, 3 (k1 + "
+        "k2)/kappa^2 > 0 where both its sides shrink away, as they do for a plane that holds its own gravity "
+        "(684; W2), with no matter needed"),
+    "O1a": ("M's 270, 276 (of the README's passage only, 671), 277; c1_oneway (verified 304); the bounce QB's "
+        "reflection at r = 0; position 2's face FACE2s and FACE2 -- on QB"),
+    "FACE2": ("face2_release at the large end: open at most 4 clocks of GM/c^3 of its own hole and holding through "
+        "it; the white hole of the same N bits at its own size (240; m1p2x_large Y8), bounce_qm's reflected "
+        "state -- on QB"),
+    "H2tu": ("rows_small H2tu-s (C7 verified); at the large end r = 2m on C3 (verified 261), the horizon's area "
+        "0.062 (ell/r0)^2 above 4 pi (2GM/c^2)^2, so its areal radius 0.031 (ell/r0)^2 above 2GM/c^2 "
+        "(m1_large M4)"),
+    "M1P2x": ("m1p2x_large Y1-Y9: the glued object's isometry, position 2's face's junction, its blueshift at most "
+        "e at its own sigma; for a position n with our ell and our push, another's own leg not worked (684)"),
+    "O3": ("o3_hold (698): a large hole pushed off our plane comes back, on like sides (684, 694), still to "
+        "derive (705); o3_large Q1-Q4: the face standing through the large hole's life (close_large L3), "
+        "position n's face bounded by e at its own sigma; every gravitational perturbation (O3g); the formed "
+        "hole settling (SETTLE)"),
+    "B5cs": ("three_rows W1 (exact): position n's plane has a push of its own above nothing (684), and the README "
+        "adds to it; e_positive E7: past sigma/4 within 1.7e-15 m of the face, as 139 (1)'s quarter asked"),
+    "WRITEs": ("write_cypher W5; write_massless W3: the balance write with light alone, 2.1e15 clocks at the "
+        "example from a bath of light and 2.7e15 with nothing bounced off, never under 6.9e14 for any "
+        "carrier (8.63e14 by passage_est Q4 with every kind), less with a charge by an estimate (W5), the "
+        "face at its size in the mean; held on our plane by its magnetic charge, MB's (705)"),
+}
+NOTE_720 = {
+    "O3s": ("'The write within it' in the basis is put right: with nothing but light bringing the README in, the "
+        "write of the example is 2.1e15 to 2.7e15 clocks against a life of 8.57e14, and the inflow holds the "
+        "face through it (write_massless W3); that the hole stays held through both is MB's second theorized "
+        "step, not a result"),
+    "O3gs": ("The draft of 702 said that motion off our plane 'is not part of this row'; under 542 the row is "
+        "completed in its place with what MB gives (Parts 2 and 3), and with what it does not give"),
+    "B4d": ("By an estimate at the largest ell our plane holds a large hole by itself down to 4.5e31 bits, and "
+        "from there on the hole needs charges, 110,000 at the most (alike_sides A10, charges_in I7): a long "
+        "extrapolation, so neither figure is in the row's words. The write's 2.2e56 s in the note of 489 "
+        "reads at least 5.5e55 s by the right rate for 108.75 kinds, and about 1.0e58 s with the light and "
+        "gravity waves so cold a hole gives out (671; write_massless W8)"),
+    "I3s": ("Page's time again, from a pure start: 0.526 of the life without a charge; 0.418 for a body at the "
+        "largest ell, whose 15,500 charges stay in until near the end (694's estimate) and carry nearly all "
+        "the heat (2,000 to 24,000 times the rest), so that E^2 still falls in a straight line and the glow "
+        "carries twice the entropy the hole loses; 676's 0.237 had the count fall with the hole's area, "
+        "which a charge that leaves only in whole steps at the end does not do. The kinds of particle are "
+        "held fixed in all three. One charge alone needs 155 bits, under the end's 176"),
+    "I3": ("The charges its end needs, 110,000 at the most at the largest ell, are an estimate (charges_in I7), "
+        "and so is the size at which it begins to need them"),
+    "CLOSE": ("Struck from the ground: '<= 2.7e-3 clocks at r0 = 10 ell on 139 (1)'s quarter' (387, 684); 'at most "
+        "4 clocks' at position n's own sigma stays. The write's 2.2e56 s at the Earth cap reads at least "
+        "5.5e55 s by the right rate for 108.75 kinds (671), and about 1.0e58 s with the light and gravity "
+        "waves so cold a hole gives out (write_massless W8)"),
+    "E1u": ("Without charges the last 9e19 J, 1 part in 1e19 of the smallest large hole's energy, would slip off "
+        "our plane (697, an estimate). What leaves as the bulk's own gravity waves is counted under E1x"),
+    "E1xs": ("The far side of our plane is another cell (694, M's ruling), and gravity passes our plane (671). "
+        "671's 0.3 percent is the example README's and any hole's hot enough to give out every known kind; "
+        "it is not a most for the whole small end, so no figure is in the row's words. E1us's radiation "
+        "returns but for twice this part"),
+    "E1x": ("(ell/(4 pi r0))^2 is 6.3e-5 at r0 = 10 ell, and half of it, 3.2e-5, goes to the far side, by the "
+        "mirror of like sides (684, 694). That bounds the glow while the hole is wide, and not the whole "
+        "life: the last part, from r_h = ell down, may add up to 4e-4 of E at the widest hole and a few "
+        "percent at ten ell wide (worked at 720 with the small end's energy law and a cold hole's glow; an "
+        "upper estimate)"),
+    "B6'": ("Struck from the ground: 'position 2's offset x+ = 2.625e-10 J/m^3 (322)', which came from its plane "
+        "lying on ours; position n's offset is its own (226, 387, 684)"),
+    "E2u": ("Struck from the ground: '<= 2.7e-3 clocks at r0 = 10 ell on 139 (1)'s quarter' (387, 684); '<= 4 "
+        "clocks at its own sigma' stays"),
+    "E4rs": ("'Zero in five dimensions' is said of a hole without a charge. The lines of the charges MB needs "
+        "hold P^2 hbar c/(8 alpha r_h) outside it: 0.61 J for a body's 15,500, against E = 6.1e17 J; 1 J for "
+        "the 25,000 of the older count; 5e-5 J for the example README's one charge, 4e-14 of its E"),
+    "FARs": ("No two planes coincide since 684. F2's other radii for position 2's side, 2 ell and ell/6 to ell/3, "
+        "and 166 under 275 drop out; F3 holds at every ell, so nothing in the row leans on like sides"),
+    "FAR": ("No two planes coincide since 684; the row's argument holds at every ell and does not lean on like "
+        "sides"),
+    "SOURCEs": ("The read (reader B2, SOURCE-PROOF A3) ends 'within the object's label lifetime', or takes the whole "
+        "object at once, on one surface that no signal runs along: proved for a sharp surface, a limit for a "
+        "real record, whose neighbouring atoms have to be read within the time light takes between them "
+        "(SCAN-707.md; ZEPTO-716.md); what the object had not settled is position n's to settle (719). N "
+        "alone, the emitter's 141 bits for the copper piece, reaches the bulk by gravity's own waves, since "
+        "light does not enter the bulk (676, MB; deduced). The README is not in it: it is written on our "
+        "plane by light, at 2.7 times T_H, 6.4 bits per quantum, over 2.4 to 3.2 lives, 1.2 to 1.6 E5(N) "
+        "sent in (write_massless W3), in place of the 5.20 bits, the (1 + b) of the life and the E5(N)/2 "
+        "noted above"),
+    "SOURCE": ("'Hands N up from our plane into the bulk (rays leave the plane ...)' reads: N, a count of some "
+        "hundred bits, goes by gravity's own waves (676, MB; deduced). This is no carrier for the README, "
+        "which light brings in on our plane (386, 491; write_massless). The read is as in SOURCEs"),
+    "O3g": ("The opposite kind (698): no mode that stays put at any size from 0.1 to 20 ell and none that grows "
+        "at the rates tried (odd_motion, computed, numerical), larger holes by a published result (READ); no "
+        "motion was followed in time. The clause names its own condition, like sides, so the row's label "
+        "does not move"),
+    "GMID": ("No zero mode opposite on the two sides at any size from 0.1 to 20 ell (odd_motion; 698), on like "
+        "sides"),
+    "SETTLE": ("The words name what settle_large E1 already takes: the formation's class has a reflection across "
+        "our plane (settle5 T1), so nothing is taken from the row; a formation that breaks it is SETTLEa's"),
+    "B5c": ("The side total sigma/2 (tau_share T4) came from 275, 276 and 139 (1), which position n no longer "
+        "has (684); its own push takes that place"),
+    "O1a": ("M, 671: '276 is about the README's passage only ... The corridor its self can be two-way'; 'in "
+        "every aspect' is kept, since 276 says it of the passage"),
+    "FACE2": ("M, 240: 'The mass on position 2's side is not equal to ours'; at the large end the same N bits have "
+        "the mass M (G/G_n)^(1/2). FACE2s stands, one G5 making the two small faces alike (one_g5). The "
+        "write's 2.2e56 s at the Earth cap reads at least 5.5e55 s, and about 1.0e58 s with light and "
+        "gravity's waves alone (671; write_massless W8)"),
+    "H2tu": ("0.062 (ell/r0)^2 is F(1)/6, the area's excess; the radius's is F(1)/12 = 0.031 (m1_large M4, exact "
+        "at this order)"),
+    "M1P2x": ("Struck from the ground: 1.0007 and 2.7e-3 clocks on 139 (1)'s quarter (387, 684). The emergence is "
+        "met by identity at every sigma (428) and does not turn on this. The write's 2.2e56 s at the Earth "
+        "cap reads at least 5.5e55 s, and about 1.0e58 s with light and gravity's waves alone (671; "
+        "write_massless W8)"),
+    "O3": ("Struck from the ground: '1.0007 (139 (1)'s quarter)' (387, 684); 'bounded by e (own sigma)' stays. "
+        "The write's 2.2e56 s at the Earth cap used a rate four times too small (671): at least 5.5e55 s, "
+        "2.72 N clocks, for 108.75 kinds, and about 1.0e58 s, 496 N clocks, with the light and gravity waves "
+        "so cold a hole gives out (write_massless W8)"),
+    "B5cs": ("139 (1)'s negative quarter was what the README had to outweigh; position n's own push is positive "
+        "by itself (three_rows W1), so E7 is no longer needed and is kept"),
+    "WRITEs": ("The figure is the example README's, whose hole is narrower than our plane is thick and so outside "
+        "MB's proof; the time does not need MB, its hold does. It grows nearly as N: 0.76 to 0.99 clocks a "
+        "bit there, and for a body of 2.5e28 bits 10 to 14 minutes at the smallest ell (trip_702). A charge "
+        "lets the heat out along its lines and so shortens the write (estimate): 13 to 18 hours become 26 s "
+        "to 3.5 minutes for a body with 15,500 at the largest ell, and the example's one charge takes 2 to "
+        "18 percent off. Gravity's own waves have no rest mass either: they would save 10 to 17 percent, and "
+        "need a sender in the bulk, which the emitter of SOURCEs is not (WRITE-702.md)"),
+}
+WAS_720 = {n.split()[0]: n for _, n, _, _ in LEMMAS_NOW if n.split()[0] in NAME_720}
+WAS_BASIS_720 = {k: CURRENT_BASIS[k] for k in BASIS_720}
+_rows_720 = []
+for c, n, s_, t in LEMMAS_NOW:
+    k = n.split()[0]
+    if k in BASIS_720:
+        was = "M adopted new words; before: '%s'.  " % WAS_720[k].split(" ", 1)[1] if k in NAME_720 else ""
+        t += "  [Item 720] " + (was or "M adopted a new ground.  ") + NOTE_720[k]
+    _rows_720.append((c, NAME_720.get(k, n), s_, t))
+LEMMAS_NOW = _rows_720
+CURRENT_BASIS.update(BASIS_720)
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [

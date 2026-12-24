@@ -104,6 +104,9 @@ neither, because of this:
 - **They have to keep step exactly.** A slip of 10⁻¹² seconds, which 715 allowed, changes a quarter to nearly a half of
   the water's bonds (the skeptic's estimate).
 - **Open:** what sets each part going when the front reaches it. The record has nothing for it.
+  *[Item 720 (`BUILD-720.md`): "when" is answered, if the README is released as fast as FACE2s has it, in under 1.5 ×
+  10⁻²⁴ s. Then it runs out as one thin shell of light and is itself the signal. The read has to take the same cone.
+  What tells each part what to become is open.]*
 
 ## 6. What it changes in the record
 
@@ -113,6 +116,7 @@ neither, because of this:
   711's small trip for the open README.
 - 711 kept two versions "for now". I take 719 to close that: one README, all of the last instant, unsettled until
   position n. The others stay as history. Say if you want them kept in play.
+  *[Item 720: M, "yes". It is one README.]*
 
 ## 7. What the skeptic changed
 

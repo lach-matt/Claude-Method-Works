@@ -138,6 +138,8 @@ the two ways are one. The question stays for what moves on, and what a "need" is
   *[Item 719: it needn't be all at once, if it runs along the very front the read did. But the two have to keep step
   exactly. The 10⁻¹² s of section 5 is too loose: such a slip changes a quarter to nearly a half of the water's bonds
   (estimate).]*
+  *[Item 720 (`BUILD-720.md`): the release sets each part going, 220,000 to 6 million times sharper than the step the
+  read has to keep.]*
 - What moves in a body and is still remembered: the heartbeat, nerve signals, warmth and salt evening out.
   *[Item 717: some 10¹⁵ to 2 × 10²² bits (estimate).]*
 - The insides of proteins, which remember for a millionth of a second to a second. The table has only guesses there, and

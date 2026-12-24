@@ -136,6 +136,8 @@ rows already take that as given.
   don't readily do it either: by then it is smaller than the charge (READ, 2109.00039).
 - **How they are aimed.** The narrowest beam so far is 41 billionths of a metre (READ, 2506.12361). A body's hole is a
   target 1.4 × 10⁻¹⁵ metres across, 30 million times narrower.
+  *[Item 720 (`MOUTH-720.md`): for the README's own light it is worked. Once the light meets on a point as wide as the
+  hole, the hole is drawn back to that point. How to focus light so finely is open.]*
 - **The example README's one charge.** It is as wide as its hole, so the figures for it are only a guide.
 - **What holds the hole up.** The blind agent noticed this, and the record has nothing on it. A body's hole weighs 19 kg
   and falls like anything else. An ordinary magnet pulls on 25,000 charges with 10⁻⁴ newtons a tesla, against 190. So the

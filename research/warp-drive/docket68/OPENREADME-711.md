@@ -208,6 +208,7 @@ than long waves allow.
 - Yours: **which of the two you mean**, and for the smaller one where the line runs. And whether a copy without what was
   on its way is a faithful one (87).
   *[Item 719 (`POTENTIAL-719.md`): one README. All of the last instant, not settled until position n determines it.]*
+  *[Item 720: M closed this page's question with that.]*
 - A harmless reader for what is stated. Or a README for which magnetism at rest is enough.
 - How "anywhere" is settled once for the whole body. How finely shapes and salts have to be stated.
 - Whether light that met one atom can be sorted from light that met several.

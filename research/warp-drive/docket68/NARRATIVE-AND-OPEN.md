@@ -331,6 +331,10 @@ each carries. For each, what is missing is named, and so is what would supply it
    entire potential of the body until position n determines its final state. No README that holds the odds of every
    later course from the way a body lies can be smaller than the last instant (proved, for a motion without memory).
    How every part moves is left to position n.]*
+   *[Item 720 (`MOUTH-720.md`, `BUILD-720.md`, `ROWS-720.md`): the light that writes a README also holds our mouth at
+   the point it is sent to, and carries it. At position n the release itself can set each part of the copy going, as
+   one thin shell of light. What tells each part what to become is open, and so is how light is focused so finely. The
+   words drafted for 27 rows are in the register.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

@@ -119,6 +119,8 @@ our face as radiation", and no row gives it power.
   wholly into energy, which only antimatter does.
 - **The delivery is harder than the amount.** E has to arrive all at once as a round shell in the bulk. The write
   has to be heat at 0.09 to 2.3 GeV, aimed at a target smaller than a proton, steady to 1 part in 10²⁹.
+  *[Item 720 (`MOUTH-720.md`): that evenness is for a hole nothing holds. The light holds it, and then 1 part in 100
+  will do for the write. After the write nothing holds it, as said here.]*
 
 ## 4. Where a trip could be made, and the traveller
 

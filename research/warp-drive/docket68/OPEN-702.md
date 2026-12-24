@@ -9,6 +9,9 @@ each is a first look, for a helper to break. The rows' drafts are in `ROWS-DRAFT
 mass is `WRITE-702.md`, our plane's inside is `INSIDE-702.md`, what position 1 sees and the energy bill are
 `SEEN-702.md`, and the new force is `FORCE-702.md`. Briefs 3 and 5 are with helpers. Brief 6 hasn't been started.]*
 
+*[Item 720: brief 6 is done (`MOUTH-720.md`), and question 2 of section 3 is answered: the drafted words are in the
+register (`ROWS-720.md`).]*
+
 ## 1. In short
 
 - **About a dozen entries can come off,** because M has answered them already (section 2).
@@ -233,7 +236,7 @@ off), **running**.
 | Entry | Kind | Hangs with | First step, and what settles it |
 |---|---|---|---|
 | How the charges are made | not us | no row | none; no field that strong exists |
-| How they are aimed; what holds the hole up | **now** | WRITEs, ARRIVALs, B4ds, B3s | brief 6 |
+| How they are aimed; what holds the hole up | done for the light (720): the light that writes holds the hole at the point it is sent to, and carries it. Open: how to focus it, the charges' aim, the first moment | WRITEs, ARRIVALs, B4ds, B3s | `MOUTH-720.md` |
 | When they come back out | now | CLOSEs | the estimate of 694 worked as 677 did for the charge's weight. No row waits on the time |
 | The example README's one charge | now | the example only | section 5, line 12 |
 | Whether the known particles help or hurt | **now** | nine row drafts, the glow | brief 3 |
@@ -287,11 +290,11 @@ off), **running**.
 | Where the south charges go | done (694) | |
 | Whether the way a liquid lies is state or motion | done (706): state in 4D, motion in 8D | `STATE-706.md` |
 | When the last state is settled (H-READ-SETTLES until 719) | **ruled** (719): position n determines it, as the corridor is formed. No test there can tell the difference | `POTENTIAL-719.md`, section 4 |
-| Whether the README carries what the body hasn't settled (438's "potential"), at twice the bits | M kept both, the settled one and one in superposition (711). Which form the second takes, and where its line runs, is **M's** | `OPENREADME-711.md`, `SCHRODINGER-714.md` |
+| Whether the README carries what the body hasn't settled (438's "potential") | **ruled** (720): one README, all of the last instant, unsettled until position n | `POTENTIAL-719.md` |
 | Which of the READMEs it is, and what a need is | **ruled** (719): all of the last instant, since the README contains the entire potential of the body | `POTENTIAL-719.md` |
 | What a quantum computer could do as the scanner | done in principle (718): ask for what is held, yes; look by light without harm, no | `SPEC-717.md`, section 8 |
 | The odds of a living body with its flows running | open (718) | `SPEC-717.md`, section 6 |
-| What sets each part of a body going at position n, along the very front it was read | open (715, 719). It needn't be all at once; the record has nothing for it | `POTENTIAL-719.md`, section 5 |
+| What sets each part of a body going at position n | done (720), if the release is as fast as FACE2s has it: the release itself, one thin shell of light. Open: what tells each part what to become, how the energy passes it, and what form the rest of the energy takes | `BUILD-720.md` |
 | What one instant is, for the read | done (716): neighbours within some 320 × 10⁻²¹ s is enough | `ZEPTO-716.md` |
 | Whether the bulk's gravity and magnetism could be the scanner | done (708 to 712): gravity is too weak; magnetism at rest reads averages and harms nothing; hard light can bring the answer out and ends the original | `BULKSCAN-708.md`, `OPENREADME-711.md` |
 | What carries the answer out of the middle of a body | done by counting (712): light at 1 MeV has enough. Whether it can be sorted, and a harmless reader, stay open | `OPENREADME-711.md`, section 6 |
@@ -321,12 +324,12 @@ off), **running**.
 |---|---|---|
 | 1 Where the traveller arrives, in our universe | later (683) | M's one sentence, section 3 |
 | 2 Whose clock | **now**; M has ruled (97, 169, 170) | brief 4 |
-| 3 The build | done but for one number | the expansion's size (155). At the small end a body's energy is 27 times its worst nuclear case at the largest ℓ (`leads_702` E8). `r5_build.py` still prints the large end's formula, 3.8 × 10²² J, and should say which end it means |
+| 3 The build | **now** in part (720): when each part goes is worked. What carries the README from the mouth to the parts, and how the energy passes them, is open | by 280 and 284 the expansion is no new space, so it needs no number. At the small end a body's energy is 27 times its worst nuclear case at the largest ℓ (`leads_702` E8). `r5_build.py` still prints the large end's formula, 3.8 × 10²² J, and should say which end it means |
 | 4 The read, and the original | now | section 5, line 10 |
 | 5 The emitter and the energy bill | looks to be running | the write; brief 3 |
 | 6, 7, 8 Is it travel; the way back; the quantum step | done | words only |
 | 9 How the device knows the address | closed | |
-| 10 The mouth at our end | **now** in part | brief 6. Making the charges is not us |
+| 10 The mouth at our end | done but for the focus (720). Making the charges is not us | `MOUTH-720.md` |
 
 ## 8. How far to trust this
 

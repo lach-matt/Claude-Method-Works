@@ -1,5 +1,8 @@
 # The rows with a word or a figure to change (item 702, a draft for M)
 
+*[Item 720: M said yes, and they are in the register. What went in, and where it isn't what stands here, is in
+`ROWS-720.md`.]*
+
 **These are drafts. Nothing in the register has been changed, and no status moves by them.** The present words are the
 register's (`LEMMAS_NOW` in `warptheorem.py`), read on 2026-12-24 while item 701 was going in. The verdicts are those of
 `ROWS-684.md` and the pages after it.
