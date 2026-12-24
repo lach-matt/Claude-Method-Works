@@ -308,6 +308,10 @@ each carries. For each, what is missing is named, and so is what would supply it
    *[Item 706 (`STATE-706.md`): a warm body changes too fast for a read to finish first, so the last state can only be
    what the read finds (the board's reading). The read very likely ends the original (estimate). Missing now: what
    could read 7 × 10²⁷ places at once.]*
+   *[Items 707 to 710 (`SCAN-707.md`, `BULKSCAN-708.md`): a field can read a whole body at one instant, in principle,
+   so it needn't hold still. What is read is whole numbers, so the read can be exact with an instrument that isn't. On
+   paper whole magnetic charges sent through a body do it better than light. Either way the original ends. Missing:
+   what carries the answer out.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

@@ -50,6 +50,13 @@ takes the size that holds the README). The order is: choice (130), read, opening
 Gamma the object's rate of label changes. Copper's Gamma (464 per s per cm^3 at 300 K, 2.2e-94 per s at 77 K) uses
 standard vacancy values, not READ: an estimate. The requirement itself is deduced.
 
+*[Item 707 (`SCAN-707.md`, section 2): there are two ways to read. This is one, atom after atom while nothing changes.
+It holds for copper and not for a warm body, whose first label changes within 10⁻³⁹ s (`STATE-706.md`). The other is
+to read all of the object on one surface that no signal runs along. Then 1/Gamma doesn't enter. It is proved for a
+sharp surface and is a limit for a real record. For a warm body A7 then asks a part of the device for every atom,
+6.7e27 of them, A8 an energy of 1.7e11 J that has to be there and is not spent, and A9 runs: read, gather, encode,
+hand N on. THM-SOURCE for copper stands on A3 as before.]*
+
 **A4 (exact; proved).** Helstrom's least error for discriminating two pure records of overlap s is
 (1 - sqrt(1 - s^2))/2 (a theorem of quantum detection). It is zero if and only if s = 0. R1 and 146 allow no error, so
 every label's records must be orthogonal: a projective measurement. Quantum mechanics admits one for each label used:

@@ -287,6 +287,9 @@ off), **running**.
 | Where the south charges go | done (694) | |
 | Whether the way a liquid lies is state or motion | done (706): state in 4D, motion in 8D | `STATE-706.md` |
 | That the last state is what the read finds (H-READ-SETTLES) | **M**, a reading of the board's (706) | `STATE-706.md` |
+| Whether the README carries what the body hasn't settled (438's "potential"), at twice the bits | **M** (707) | `SCAN-707.md`, section 5 |
+| Whether the bulk's gravity and magnetism could be the scanner | done (708, 709): gravity is too weak; whole magnetic charges sent through a body do better than light, on paper | `BULKSCAN-708.md` |
+| What carries the answer out of the middle of a body | now (707 to 710) | the same gap for light and for charges |
 | Whether the charges are "added matter" | done (491, 694) | |
 | What an address means inside our universe | later (683) | section 3 |
 | The separate field's spin; its copies on the walls | **M** | question 1 |

@@ -17,6 +17,10 @@ Worked in `lemmas/state_706.py` (8 checks, 3 mutants caught), `lemmas/water_code
   it. It fits 438 and 136 (4). It makes a small part of the README a matter of chance.
 - **The original very likely does not survive the read.** Placing each atom kicks it, and all the kicks together would
   turn a body to steam (estimate). The record had this down as missing.
+  *[Item 707 (`SCAN-707.md`): the rule that fails here is for a read that goes from atom to atom. A field can read all
+  of a body at one instant, and then nothing has to hold still. A copy in superposition gives the same README. By
+  light the read ends the original for certain. And chance does more than this page says: every bond whose line
+  crosses a hydrogen's own smear gets its value from the read, some in a hundred perhaps.]*
 
 ## What the record already had
 

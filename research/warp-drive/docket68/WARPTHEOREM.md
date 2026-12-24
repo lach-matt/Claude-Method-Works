@@ -157,7 +157,25 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 706 (a liquid's arrangement; the read of a living body).** You ruled that the way a body's
+**Where it stands, at item 710 (scanning a body).** You asked whether a field can scan a body at one instant or as a
+superposition (707), and whether gravity and magnetism could be the scanner (708). You called whole charges the key
+(709), and said that one pole tells both (710).
+- **The register hasn't moved:** 96 rows, none open. The drafts of words still wait on you, now with one more ground,
+  for SOURCEs and SOURCE (`ROWS-DRAFT-702.md`).
+- **A body needn't hold still.** The rule that failed at 706 is for a read that goes from atom to atom. A field can
+  take the whole body at one instant (`SCAN-707.md`; proved for a sharp instant, a limit for a real one).
+- **As a superposition too.** Copied, the README is the same to position n. Moved over, it needs a hole of twice the
+  bits. Which it is, is yours: your 87 set the moved one aside, and your 438 may mean more than we took it to.
+- **The mouth is no scanner,** and hardly touches the body as it opens. The order is read, gather, open.
+- **The README can be read exactly,** because it is whole numbers. A reading may be off by 0.04 of a unit in each
+  cell, and not one count in a body comes out wrong (709, `BULKSCAN-708.md`).
+- **Whole magnetic charges sent through a body** cast no shadow and leave a fortieth of light's heat, pass for pass.
+  On paper they are the best scanner so far. Nobody has made one. Gravity is too weak (708).
+- **One pole tells both** in a single chain. In a body's network it halves the read at best (710).
+- **Open:** as at 706, the fixed rule that says when two waters are bonded, and what carries the answer out of the
+  middle of a body.
+
+**Where it stood at item 706 (a liquid's arrangement; the read of a living body).** You ruled that the way a body's
 water lies at one instant is part of its last state in 4D, and motion in 8D.
 - **The register hasn't moved:** 96 rows, 51 proved, 16 on QB, 9 on MB, 3 on like sides, 11 computed · theorized, 6
   definitions, none open. Some 27 drafts of words still wait on you (`ROWS-DRAFT-702.md`).
@@ -3027,6 +3045,35 @@ mutants 3/3; `water_code.py` 4/4, 1/1; `body_now.py` 8/8, 1/1). A skeptic tried 
   much as turns it to steam (estimate).
 - **A code for every arrangement.** The code of 702 refused molecules with five bonds. The new one takes any, for 6
   parts in 100 more.
+
+**Item 707: can a field scan a body at once, or as a superposition** (`SCAN-707.md`; `lemmas/scan_707.py` 10/10,
+mutants 4/4). Both, in principle. A skeptic broke five parts of the first version.
+- **One surface.** The numbers of atoms of each kind, in cells that don't overlap, all commute on one surface that no
+  signal runs along. So one record of them has one outcome, one whole arrangement, whatever the object's rate of
+  change. It stands beside A3 of SOURCE's proof, which still carries copper.
+- **A real record takes time.** In 2.5 × 10⁻¹⁷ s some 10²⁵ hydrogens cross from one cell to the next (estimate). The
+  code's rule has to say what to do with them.
+- **Superposition.** Copied: the same README by every test position n can make alone (exact). Moved over: 2N bits of
+  hole, 1.6 times the energy (exact, by the record's passage).
+- **Push and pull.** Under a millionth of a newton at 1 m. A horizon reads nearby charges (READ: Danielson,
+  Satishchandran, Wald), but this one only from within some 3 Å.
+- **By light** the read leaves 4 × 10¹⁵ J in the body, 0.6 percent of the trip, and ends the original.
+- **706 stands, and chance does more than it said:** every bond whose line crosses a hydrogen's smear of 0.17 Å gets
+  its value from the read.
+
+**Items 708, 709 and 710: scanning with gravity and magnetism** (`BULKSCAN-708.md`; `lemmas/bulk_scan.py` 7/7, mutant
+1/1; `lemmas/whole_charge.py` 9/9, 3/3). Two skeptics changed seven things, the first answer to 708 among them.
+- **Gravity:** with all the mass the room could hold, 9 × 10⁻¹¹ s for one hydrogen, 40 times as long as a bond lasts
+  (estimate).
+- **The bulk's magnetism at rest** comes onto our plane in whole charges of about 454 TeV. One parked beside each
+  water molecule is 170,000 trips' worth or more (estimate, on the model of 675 to 677).
+- **709, whole numbers.** Noise under 0.043 of a unit leaves no wrong count in 5.6 × 10²⁹ cells (computed). An atom
+  that crosses a wall during the read goes to the cell with the greater share, since the shares always add up to one
+  (exact for a bare charge).
+- **709, charges sent through.** One for each square ångström: 3 × 10¹⁹ of them, 0.3 percent of the trip at the
+  largest ℓ at rest, 1 part in 1,400 of their energy lost on the way, 1.5 × 10¹² J left in the body (estimate).
+- **710.** The electrons fix every nucleus (READ: Hohenberg and Kohn's theorem). Passes until no hydrogen is in doubt:
+  64 with no rule, 10 in ice, 31 to 44 in warm water (computed on models).
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

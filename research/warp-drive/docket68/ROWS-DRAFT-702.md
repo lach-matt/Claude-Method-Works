@@ -11,6 +11,9 @@ its swing dies away (`lemmas/FIELD-PROOF.md`, section 5).]*
 *[Item 706: a body's count is settled at 2.5 × 10²⁸ bits. Where a draft has 25,000 charges, read about 15,000, with
 0.6 joules of lines and not 1 (`lemmas/body_now.py`).]*
 
+*[Item 707: one more ground to draft, for SOURCEs and SOURCE. It says the read ends "within the object's label
+lifetime". Add: **or takes the whole object at once, on one surface that no signal runs along (`SCAN-707.md`)**.]*
+
 **How many.** `ROWS-684.md` lists 11. Items 694 and 697 add five, which makes the "fifteen or so". Item 698 adds three
 and item 700 adds B5c, so the full list is **20**. I found seven more that no page lists. They are in section 3.
 
