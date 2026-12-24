@@ -238,6 +238,10 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with â„
   magnetic charges that hold a small hole are our mouth's and not README: the hole can't carry them out of our
   universe, and they come back out here before it closes. Item 695: how one side singles out what it is entangled
   with is still to be calculated.]*
+  *[Item 696 (`CHOOSING-696.md`): calculated. Choosing is sorting out what is shared already. One operation on our
+  side does it, if the positions don't share those parts among themselves. Our own matter can't tell which part is
+  whose, so that has to be given, as the address. What the hole shares with other positions works against the chosen
+  one.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.

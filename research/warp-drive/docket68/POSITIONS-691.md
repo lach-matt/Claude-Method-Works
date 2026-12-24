@@ -180,6 +180,7 @@ don't change.
 - **Whether d(n) is the corridor's other end.** It fits every ruling I could find: your 146, 200, 285, 587, 656 and 687.
   *[Item 693: answered, no. The other end is whatever we choose to entangle to. The eight positions are what there is
   to choose from so far.]*
+  *[Item 696 (`CHOOSING-696.md`): how the choice is made is calculated.]*
 - **Whether a turned sign makes another cell.** It decides c(n), and the other side of our plane.
   *[Item 694 (`ATTRACTION-694.md`): ruled, yes. c(n) is a cell of its own. Taken as our mirror image it is also the
   one that a published theorem says we attract.]*

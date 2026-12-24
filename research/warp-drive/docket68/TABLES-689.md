@@ -129,6 +129,10 @@ matter 1 of 8.
 hole starts out partly shared with our own side, plain matter needs more than one for one. The blind agent found the
 same counts by its own program.
 
+*[Item 696 (`CHOOSING-696.md`): and a third. What the hole shares with other positions counts against the chosen one,
+for shared matter too. The hole has to share more with the chosen position than with all the others together, or
+nothing with any.]*
+
 ## 5. The two tables as parts of one index
 
 **One to one they share 6.91 bits for each atom.** That is log₂ 120. Naming the elements of a body takes 1.42 bits an

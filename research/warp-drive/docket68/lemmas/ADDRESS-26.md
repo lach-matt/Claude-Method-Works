@@ -155,4 +155,6 @@ identity leaves the principal part Maxwell's), so 328 excludes only axions with 
 The angle is conditional; **the lattice has 26 coordinates**, and our own position is known to 185 bits.]*
 
 *[Item 693: M ruled that the other end of our corridor is whatever we choose to entangle to. So the address is an
-input still (86, 116, 119), and entangling is how it is given.]*
+input still (86, 116, 119), and entangling is how it is given. Item 696
+(`CHOOSING-696.md`): it has to be an input, because nothing in our own matter tells which position a piece of it is
+shared with.]*

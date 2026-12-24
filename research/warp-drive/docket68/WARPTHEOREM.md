@@ -153,7 +153,21 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 695 (the attraction between two cells; a turned sign; the magnetic charges).** You asked
+**Where it stands, at item 696 (how the other end is chosen).** You said that the calculation of how one side singles
+out what it is entangled with has to run, and had another model run it. It ran. No register row changed.
+- **Choosing is sorting, not making** (`CHOOSING-696.md`, AGENT). Nothing done on our side alone makes sharing. One
+  operation there sorts out each position's part, exactly when the positions don't share those parts among themselves.
+- **The address has to be an input,** as you ruled at 86, 116 and 119. Our own matter is in the same state whichever
+  position it is shared with, so it can't tell us.
+- **Levels can pick** a position out, if only that position has them.
+- **A README on shared matter can be read at the chosen position and nowhere else.** So your 693 holds together, given
+  your 100, 140 and 689.
+- **New:** what the hole shares with other positions works against the chosen one.
+- **Rows:** 88 stand, 4 need an argument, 3 don't hold as worded, as at 694.
+- **Open:** how the device knows which of our matter is shared with which position; how to have a hole that isn't
+  shared with the others; and what squeezes the magnetic lines into the hole, on which three rows wait.
+
+**Where it stood at item 695 (the attraction between two cells; a turned sign; the magnetic charges).** You asked
 for the attraction between two cells of the same system, left the magnetic charges to the math and the theorem, and
 ruled that a turned sign makes another cell. No register row changed.
 - **Two cells attract because they share** (`ATTRACTION-694.md`, `lemmas/cell_attraction.py`). The pull is strongest
@@ -2805,6 +2819,9 @@ record, one on published work, one blind on the charges.
   10⁻²² m where the charge alone would stop the hole.
 - **Stopped:** the calculation of how one side singles out its partner. A safeguard ended it at 693. M rules that it
   must run (695). It isn't run or reworded here.
+- **Then run (AGENT, another model, 696; `CHOOSING-696.md`).** A local unitary V = ⊗ψⱼ·M⁺ takes our side to one part
+  for each position if and only if ρ(D₁…Dₘ) = ⊗ρ(Dⱼ). ρ_A is the same for either partner. The hole's reading goes as
+  its sharing with the chosen one less that with the rest.
 
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and

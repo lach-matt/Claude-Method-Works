@@ -20,6 +20,7 @@ me: one read the record, one read published work, and one worked the charges wit
 - **Three rows come back:** CLOSEs, FACE2s and SOURCEs. Now 88 stand, 4 need an argument and 3 don't hold as worded.
 - **The other side of our plane is another cell,** by your ruling. It shares our plane and our gravity.
 - **How one side singles out its partner is still open.** That is the stopped calculation, and nothing here replaces it.
+  *[Item 696: it has been run since (`CHOOSING-696.md`).]*
 
 ## 2. The attraction
 
@@ -151,7 +152,8 @@ to be set for the README and its charges together. Both are known exactly.
 reformed. A safeguard stopped it at 693, and I won't reword a stopped question to get it through. The notice names two
 ways that are open to you: a new session, or another model. Until then 693's "how the choice is made" stays open.
 
-*[Item 696: M asked for it to be run in Fable, another model. It was given the same question in the same words.]*
+*[Item 696 (`CHOOSING-696.md`): at M's word another model was given the same question in the same words, and it ran.
+Choosing is sorting what is shared already, not making it.]*
 
 Section 2 answers your new question, what the attraction is and how strong. It doesn't answer that one.
 

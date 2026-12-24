@@ -107,7 +107,8 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"hether d\(n\) is the corridor", 693), (r"If d\(n\) is where the corridor goes", 693),
               (r"85 stand, 7 need", 694), (r"whether it may sit on the hole waits on you", 694),
               (r"With more of our own bulk", 694), (r"yours to\s+rule \(680\)", 694),
-              (r"question is whether a turned sign", 694))
+              (r"question is whether a turned sign", 694), (r"How the choice is made</dt><dd>Not work", 696),
+              (r"another model, \w+, is running", 696))
 
 
 def words():
