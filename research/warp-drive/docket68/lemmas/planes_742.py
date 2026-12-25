@@ -113,15 +113,15 @@ def p7(mut=False):
 
 def p8(mut=False):
     g = lambda l: (-1 + math.sqrt(1 + 4 * l * (l + 2))) / 2
-    under = lambda l: 1 + 4 * l * (l + 2 if not mut else l + 1)                    # with l(l + 1), as in four dimensions
+    under = lambda l: 1 + 4 * l * (l + 2 if not mut else l + 1)                    # with l(l + 1), the cold charged hole in four
     whole = [l for l in range(1, 2001) if math.isqrt(under(l)) ** 2 == under(l)]
     x, k, l = sp.symbols("x k l", positive=True); law = sp.simplify(1 + 4 * l * (l + 2) - (4 * (l + 1) ** 2 - 3)) == 0
     # the field's equation (f R3 psi')' = l(l + 2) R psi in our shape, with psi = x^k: what stands before x^k at the face
     f, size = x ** 2 / (x ** 2 + 1), sp.sqrt(x ** 2 + 1)
     left = sp.expand(sp.simplify(sp.diff(f * size ** 3 * k * x ** (k - 1), x) / x ** k)).subs(x, 0)
     near = sp.simplify(left - k * (k + 1)) == 0
-    return not whole and law and near, "powers %.3f, %.3f, %.3f for l = 1, 2, 3, and never whole.  In four dimensions " \
-        "l itself: whole" % (g(1), g(2), g(3))
+    return not whole and law and near, "powers %.3f, %.3f, %.3f for l = 1, 2, 3, and never whole.  (The cold " \
+        "charged hole of four dimensions has l itself.)" % (g(1), g(2), g(3))
 
 
 CHECKS = [("P%d" % i, fn) for i, fn in enumerate((p1, p2, p3, p4, p5, p6, p7, p8), 1)]
