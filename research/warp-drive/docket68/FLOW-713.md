@@ -37,6 +37,10 @@ never worked it as fluid mechanics.
 - **The river.** A hole can be drawn as space falling in like a river. At the mouth it falls at the speed of light, and
   inside faster, so nothing comes back. That is 276's one-way passage. But the river isn't conserved, so it is a way of
   drawing and not a substance. At 115 the inflow is the README. That is the light that rides the river, not the river.
+  *[Item 738 (`HOLDING-738.md`, 3): the same river runs through a corridor with a throat, in at our side and out at
+  position n's (Ellis 1973, READ in pages). In that form the corridor's formula is a warp drive's, as every still
+  hole's is. Along it space closes in, turns at the throat and opens again. It doesn't carry the README, which is
+  light.]*
 
 ## 2. The surface
 

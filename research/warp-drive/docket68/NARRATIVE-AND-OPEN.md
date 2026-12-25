@@ -376,6 +376,12 @@ each carries. For each, what is missing is named, and so is what would supply it
    *[Item 735 (`WORMHOLE-LASTS-735.md`): asked as a wormhole, it ends as one, at its throat. No wormhole we know lasts
    a write. Only one with its throat at the README's full size might, and nothing we know holds it there. A hand-over
    between two holes lasts, and has no wormhole in it. Which way to go on is M's.]*
+   *[Items 736 to 740 (`THREE-VIEWS-736.md`, `HOLDING-738.md`): M chose the wormhole. A black hole, a white hole and a
+   wormhole are one formula, for a hole that stands still and always has. M's cause and effect: the sharing builds,
+   that is the tension, the corridor forms, momentum builds and bounces, and the README, here and there at once, is
+   settled when it witnesses itself. The mathematics goes part of the way. Missing: what makes the sharing build, how
+   it opens a way through, and what carries the README's state over. A rule of 2010 stands against any passage between
+   two universes.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

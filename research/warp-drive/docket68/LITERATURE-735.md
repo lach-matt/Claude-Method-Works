@@ -139,6 +139,8 @@ on ghost-held ones (`field_open.py`). White holes that last M⁴ because of what
   by sizes:* with our hundred or so kinds, about ten Planck lengths. He points to very *short* throats as the next thing
   to try: "their extreme aspect ratios leave them open to the method of attack described in the introduction". **Not
   found:** anyone who did it. Our corridor is of that kind.
+  *[Item 736 (`HOLD-736.md`, 0): two papers of 2026 did, in four dimensions and at the throat only (2603.01003 and
+  2606.01980), and a thin one was worked in 2010 (1003.0344). Nobody was found who did five dimensions or our shape.]*
 
 ## 4. A white hole as one mouth (d)
 

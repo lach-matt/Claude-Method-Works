@@ -33,6 +33,9 @@ labels are the record's: exact, computed, estimate, deduced, assumed.
 
 - **A still hole has no colour of its own (exact; U1).** The same outside fits a black hole and a white one. The board
   had written this in October (`copy/CURRENT.md` X7: the direction "comes from which surface is crossed").
+  *[Item 736 (`THREE-VIEWS-736.md`): carried further. For a still, empty hole the black hole, the white hole and the
+  wormhole are one formula (exact). In it the white face comes before the black one, and nothing gets across. The one
+  surface is another shape.]*
 - **The colour is one thing: which way the surface is crossed.** In and never back is black. Out and never back is
   white. Published work says the same (Gaur and Visser 2023; Hayward 1998).
 - **On today's corridor the two faces are each other's mirror** (exact, for the shape the bounce's mean values draw;

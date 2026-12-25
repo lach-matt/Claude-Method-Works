@@ -163,7 +163,26 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 735 (how long the wormhole lasts, and the bounce as a hand-over).** You said yes to the
+**Where it stands, at items 736 to 740 (one object seen three ways, and what holds it open).** You chose the wormhole
+with its throat at the README's full size (736), had us look at every known and theorized black hole, white hole and
+wormhole (`THREE-VIEWS-736.md`), and gave the order in which the corridor opens (`HOLDING-738.md`).
+- **One object, three views: yes, as a formula.** For an empty hole that stands still and always has, a black hole, a
+  white hole and a wormhole are one formula (exact). 69 of the 76 formulas for holes in our lists hold all three. A
+  hole that was made has only the black view.
+- **It isn't our corridor.** In that object the white face comes first, and nothing gets across. You set that bridge
+  aside at 282. The shape nearest to your words is a throat of just the README's size that is one surface, black from
+  here and white from there.
+- **What could hold that open for a write isn't found.** We went through some 23 things. The nearest is gravity's own
+  leak out of the bulk: all of it on our plane, and a bulk that breaks off beside the throat.
+- **Your cause and effect** (738 to 740) goes part of the way in the mathematics. The throat asks for a tension. The
+  corridor has a warp drive's form. Space closes in and turns at the throat. What makes the sharing build, how it
+  opens a way through, and what carries the README's state over are missing.
+- **Your 740 and your 162 pull apart.** We lean to this: the sharing builds first, and when it is full the corridor
+  opens, at its full size at once. That bends 740. Which gives way is yours.
+- **If it holds, a published rule shuts every passage between two universes,** today's bounce included (Wall 2010). QB
+  doesn't name it. That is put to you.
+
+**Where it stood at item 735 (how long the wormhole lasts, and the bounce as a hand-over).** You said yes to the
 corrections of 734 and to starting on the hand-over, and asked us to think of the white hole as a mouth of a wormhole
 (`WORMHOLE-LASTS-735.md`).
 - **The corrections are in.** QB says that it is worked for an empty hole and that a white hole lasting through the
@@ -3582,6 +3601,29 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Items 736 to 740: one object seen three ways, and what holds it open** (`THREE-VIEWS-736.md`, `HOLDING-738.md`;
+`three_views.py` 10/10, mutants 10/10; `catalogue_736.py` 4/4, 4/4; `momentum_738.py` 13/13, 13/13; `building_740.py`
+6/6, 6/6; `black_736.py` passes, 11 mutants; `white_736.py` 26 checks, 7; `worm_736.py` 69, 6; `hold_736.py` 17/17,
+16/16; `lit_738.py` 13/13, 13/13; `check_736.py` 13/13, 13/13). Six helpers and a new skeptic.
+- **M-WORMHOLE-FULL-SIZE, M-ALL-THREE-KINDS, M-ONE-OBJECT-THREE-VIEWS (736); M-HELPERS-MODEL (737);
+  M-ENTANGLEMENT-HOLDS, M-CORRIDOR-IS-A-BUBBLE, M-HOLD-IS-MOMENTUM (738); M-TENSION-OPENS (739);
+  M-TENSION-IS-SHARING-BUILDING, M-FORMS-AS-IT-BUILDS, M-CORRIDOR-IS-A-SUPERPOSITION, M-COLLAPSE-BY-SELF-WITNESS
+  (740).**
+- **Two throats as wide as the mouth, and not one.** The empty hole's bridge glows, has white first, and lets nothing
+  through. The one surface has no glow, and light goes through it one way. In the family R² = x² + a² the width sets
+  the order of the faces (exact).
+- **The form of a warp drive.** −f dt² + dx²/f = −dT² + (dx + v dT)², v² = 1 − f. Space closes in by 2x/R³ and turns
+  at the throat.
+- **The pull along a throat of full size** is 2κE in every number of dimensions, κ the empty hole's, for one who
+  stands still.
+- **The still bridge's room is the shared bits** (READ for another kind of bulk). So (width)³ = shared/N, and it stops
+  at 1.
+- **Corrections the helpers and the skeptic made:** the ratio of tension to energy at a narrow throat was upside down;
+  "whole, once, in a clock" fails for light, which would weigh 2 × 10⁹ E; the pull was said to turn the README round,
+  and it isn't shown; the two ways of 735 were said to come together, and they don't.
+- **Wall 2010** (READ in pages, twice): no passage between two far regions if horizon room plus outside bits never
+  falls. It reaches the bounce of 273.
 
 **Item 735: how long the wormhole lasts, and the bounce as a hand-over** (`WORMHOLE-LASTS-735.md`; `throat_width.py`
 11/11, mutants 11/11; `handover_735.py` 12/12, 9/9; `lit_735.py` passes; `check_735.py` 10/10, 5/5, a second hand on

@@ -133,6 +133,10 @@ it: time, a sphere and a saddle of one radius rho. The equations are checked aga
 For the plane the figure was 11.28 clocks (`b4_static.py`). **In 8D it is a hundred-thousandth of one clock.** The
 steep walls make it worse, not better.
 
+*[Item 736 (`HOLD-736.md`, 0 and 2): those 11.28 clocks count light's time across half the mouth. In this page's
+clocks they are 5.6. And the hundred-thousandth is for a throat that is round in all five dimensions, not for one that
+is round on our plane only.]*
+
 **So the numbers agree with the theorem.** Near our place a bulk exists for any metric. Kept still, it ends before
 the hole's own rim, long before one part of the README is through (3.5 clocks).
 

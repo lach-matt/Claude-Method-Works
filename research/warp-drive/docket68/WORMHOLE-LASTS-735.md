@@ -49,6 +49,10 @@ bits. A *life* is how long a hole lasts if nothing feeds it.
 **Left alone.** An empty wormhole opens to the mouths' size and pinches shut again: 2 clocks in five dimensions (exact).
 Light doesn't get through.
 
+*[Item 736 (`THREE-VIEWS-736.md`, 5): 2 clocks is what the middle itself lives. By the clocks of those outside, the
+same throat stands as long as the mouths do, as wide as they are, and needs nothing to hold it. Nothing gets through
+it.]*
+
 **Held open by a field.** The ones that are worked out stand like a pencil on its point. One quantum of the README going
 in would upset them, and they are gone some 38 clocks later (computed from READ figures). Either they shut, and then both
 mouths are black. Or they blow up.
@@ -82,6 +86,8 @@ mouths are black. Or they blow up.
 **What stands in its way.**
 - *Nothing we know holds it.* It takes negative energy, −3.1 E on the README's way through (exact). 727 looked for a
   holder in all eight dimensions and found none but a quantum place.
+  *[Item 736 (`HOLD-736.md`): some 23 holders worked through. Still nothing for a write. The nearest is gravity's own
+  leak out of the bulk.]*
 - *The README's own light upsets it.* That light stays on our side as energy (336). Then our mouth outgrows the throat,
   or glows it off again. With a throat of one size (162) it settles where it glows, however slow the write, and there
   the far mouth lasts 70 to 350 clocks (computed, W9).
@@ -168,6 +174,7 @@ and what makes the far hole. Whether a hole is N bits and no more. How heat from
 **Which way to go on.**
 - **The wormhole, with its throat at the README's full size.** It keeps your words. A yes means that we look for what
   holds it there, and work the write and the closing again without a glow. Nothing says yet that it can be done.
+  *[Item 736: M chose this one.]*
 - **The hand-over, two holes and a map.** It lasts. A yes means: a hole is N bits and no more; no tunnel, so 725's and
   732's work and 733's sentence on the masses fall; a far hole made within seconds by something not known; the README
   out as heat; and the clashes of section 4.
