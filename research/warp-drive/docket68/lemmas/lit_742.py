@@ -47,7 +47,19 @@ def L6_warp():
     +-1/ell in each gap. Two planes: start s, need s, s-2, s-4 all in {1,-1}"""
     return [s for s in (1,-1) if s-2 in (1,-1) and s-4 in (1,-1)], [s for s in (1,-1) if s-2 in (1,-1)]
 
+def L8_cold(mut=False):
+    """2608.02908 eq (21), 4D: f = 1 - 2M r^2/(r^3 + 32 M^3/27) has a double zero at 4M/3 for EVERY M.  By us, 5D:
+    f = 1 - m r^2/(r^4 + m^2/4) = (r^2 - m/2)^2/(r^4 + m^2/4), cold at r^2 = m/2 for every m, and pulls as m far off"""
+    r,M,m=sp.symbols('r M m',positive=True); c=sp.Rational(32,27) if not mut else 1
+    f4=1-2*M*r**2/(r**3+c*M**3); f5=1-m*r**2/(r**4+m**2/4)
+    cold=lambda f,at: sp.simplify(f.subs(r,at))==0 and sp.simplify(sp.diff(f,r).subs(r,at))==0
+    far=sp.limit((1-f5)*r**2,r,sp.oo)==m and sp.limit((1-f4)*r,r,sp.oo)==2*M
+    sq=sp.simplify(f5-(r**2-m/2)**2/(r**4+m**2/4))==0
+    return bool(cold(f4,4*M/3) and cold(f5,sp.sqrt(m/2)) and far and sq)
+
 def main():
+    print("L8 a mouth with no glow at every weight, 4D and 5D:",L8_cold(),"; its room against an empty hole's:",
+          round((2/3)**2,3),round(2**-1.5,3))
     print("L1 law check:",L1_check())
     for M,ell in ((2,8.24e-6),(52,8.24e-6),(2,0.667e-9)):
         t=1.97327e-19/M; print(f"L1 M={M} TeV ell={ell:g}: t={t:.2e} m, L={L1_wall(t,ell):.1e}")
@@ -65,11 +77,11 @@ def selftest():
     mu,Rs=L3_adm(); rh,a,R=sp.symbols('r_h a R',positive=True)
     assert sp.simplify(mu-rh**2-a**2)==0 and sp.simplify(Rs-6*a**2*rh**2/R**6)==0
     ok,p,q=L4_cool(); assert ok and p==sp.Rational(-2,3) and q==-1
-    assert L6_warp()==([],[1])
+    assert L6_warp()==([],[1]); assert L8_cold() and not L8_cold(True)
     # mutants that must fail
     bad=0
     if abs(L2_exponent(2,5,'ours')-1)>1e-3: bad+=1                 # ours read as a charged hole
     if sp.simplify(mu-rh**2)!=0: bad+=1                            # weight taken as pull
     if [s for s in (1,-1) if s-2 in (1,-1) and s in (1,-1)]!=[]: bad+=1   # second plane forgotten
-    assert bad==3; print("selftest ok, 3 mutants caught")
+    assert bad==3; print("selftest ok, 4 mutants caught")
 if __name__=='__main__': (selftest if '--selftest' in sys.argv else main)()

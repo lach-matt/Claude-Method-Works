@@ -1,7 +1,7 @@
 # Sheets that meet, round or not, smooth or not, and which of the two (item 742)
 It reads. It decides nothing. **Marks.** READ (whole / pages / extract / abstract). **By us** = our own step.
 **[rec]** = already named in the record. The rest is new to it. Quotes were copied by hand from the readers' text. They
-are exact but for symbols and line breaks. No machine checked them. Sums: `lemmas/lit_742.py` (L1 to L7, 3 mutants, all
+are exact but for symbols and line breaks. No machine checked them. Sums: `lemmas/lit_742.py` (L1 to L8, 4 mutants, all
 caught). *Mirror planes* = two walls whose field turns opposite ways. *Alike* = the same way. *Cold* = no glow.
 
 ## In short
@@ -197,6 +197,27 @@ caught). *Mirror planes* = two walls whose field turns opposite ways. *Alike* = 
 - **What the reading says to M's question.** The mathematics in print sorts them by one number and doesn't choose. What
   chooses is what one holds to: one exact energy, a round mouth, an inside (432): the bounce. No glow, one surface: the
   one face, at twice the energy (exact), with bits in doubt (0.4), and touchy about lumps (C).
+
+## E. A law that keeps a mouth cold (added by the board while the pages of 742 were checked)
+- **In print there is one.** Borissova, *Formation of extremal regular black holes*, Aug 2026, 2608.02908 (v2), READ (17
+  of 34 pages, by extract). In four dimensions, under a law of gravity with no length of its own, a hole has *no glow at
+  any weight*: "extremality of the resulting solutions is achieved as a generic feature of a given theory rather than at
+  isolated points of the solution space". The shape is f = 1 − 2M r²/(r³ + 32 M³/27), with a double nought at 4M/3 for
+  every M (its eq. 21; L8, exact).
+- **It answers a question of `WHICH-742.md`:** can anything take a mouth's pull to nought for *every* size of README? A
+  law can, if it brings no length with it.
+- **And it forms all at once, or never quite.** When M grows from nought "the extremal horizon emerges instantaneously
+  from the core". With a length put in, it is only neared. No energy below nought is used: the law bends light out.
+- **What it isn't.** (1) *No way through.* Behind the face lies a small round space with a middle, and not position n.
+  (2) Four dimensions. *By us (L8, exact as a shape):* in five f = (r² − m/2)²/(r⁴ + m²/4) does the same, and pulls as E.
+  (3) Its law is known only in two directions, has two branches, and one of its functions has no bound at the face.
+  (4) The face is smaller than an empty hole's of the same pull: room for 0.44 of the bits in four dimensions, 0.35 in
+  five (L8). (5) Such faces "are expected to suffer from the classical Aretakis instability". (6) *By us:* a law with no
+  length would change the holes in the sky as much as ours.
+- **Cold faces with an inside.** Faces where the curve of time crosses flat, a triple nought, are in print as *inner*
+  faces (the same paper; 2404.07058 [rec]). A bounce with such faces on the *outside*, our cold bounce, we didn't find.
+  That was a short search, two queries. 2502.00502, READ (17 pages), has bounces with many faces and speaks of no cold
+  one.
 
 ## Not found, not read, what broke
 - **Not found:** two weighty sheets that meet and end as one joined sheet; a tube between two *alike* planes; a still,
