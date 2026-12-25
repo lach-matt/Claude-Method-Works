@@ -27,6 +27,8 @@ felt far off, *weight* the whole energy. *E* is the empty hole's energy for that
   smooth space. It is shown only for the bridge that you set aside at 282.
 - **It goes against your 273.** The one face has no bounce in it, and no inside. The register's corridor is the bounce.
   The two are two objects, and rows QB, RL and O1a rest on the bounce. Which one is the corridor is yours to say.
+  *[Item 742 (`PLANES-MEET-742.md`, 2): M left it to the math which one it is. The math asks for a mouth with no glow,
+  and rules out row QB's bounce as the way out. A cold bounce, with an inside and no glow, is exact as a shape.]*
 - **The strongest thing against it is Wall's rule,** now in row QB. It is against the bounce just as much. And the
   README's own light can spoil its way out (`OPENING-741.md`, 1).
 
@@ -64,6 +66,9 @@ E, and we don't know yet what brings it (`OPENING-741.md`, 1). With that weight 
 | fewer than N | two faces, black here and white there, and an inside between them, like today's bounce | some |
 | **all N** | **one face, black from here and white from there** | **none** |
 
+*[Item 742 (`WHICH-742.md`): with fewer shared the table has two faces that glow. They needn't glow. And the rule for
+shared bits isn't shown at a bounce's turn, which is least in time and not in space.]*
+
 More than N can't be, since N bits can't share more than N (exact). The table is plain algebra once the guess is made.
 All that is new is in the guess.
 
@@ -90,9 +95,13 @@ All that is new is in the guess.
    something outside the surface.
 3. **On the surface there is always the same (E2):** a density of 3/(8π G₅ r_h²), and a pull along the way of that size.
    That holds for every holder.
+   *[Item 742 (`ROUND-742.md`, 3): that figure is for a round face. The face can have any closed shape, and the
+   density follows from it.]*
 4. **It weighs more than the README (E4).** Weight = E + what is outside. The two shapes we have in five dimensions weigh
    2E and 4E/3. With nothing of negative density outside, it is always above E. *This goes against your 133, one exact
    energy.* We see no way round it.
+   *[Item 742 (`WHICH-742.md`, 0): corrected. One shape weighs just E, with some density below nought outside it
+   (computed). So 133 can be met.]*
 5. **Its whole pull comes from outside the surface (E5).** The surface itself gives none.
 6. **The price is the same for all (E6).** Light that goes in closing up and comes out opening has been bent outward, by
    an amount that doesn't depend on the shape. In energy that is −3.1 to −4 E, by where it sits and how one counts.

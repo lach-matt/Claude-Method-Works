@@ -27,6 +27,11 @@ Units: the mouth's radius 1 and light's speed 1, where not said.
      push on every ray that gets away to us.  Two things of ours have that sign: our plane's own small gravity (673,
      734: r_c up to 1.36 times 400 Planck lengths, below nought) and the quantum energy of a narrow gap (a hundred light
      fields, 2.5e-3 hbar c/D^4 each).
+  P11 (exact) A TWIST ON THE WAY INTO A BOUNCE.  Myers and Perry's hole with one spin a: a circle along the spin against
+     one across it is sqrt(1 + a2/r2 + a2/r4), r_h = 1.  So at the turn a counts 1/r2 = 5e8 times over, and the turn is
+     round to a tenth only for a below 8.5e-10: 2.3e18 hbar for a body's README, 1 part in 4e8 of its quanta.  A small
+     README's turn is shallower, and its limit wider.
+  P12 (exact) A COLD ROOM.  f = y2/(1 + y + y2): slope nought at both faces, nowhere below nought between them, pull E.
 ASSUMED: P1, P2 the heavy field as ruled at 660; thin planes in P3, P4; P8 a test field without spin.
 Run: python3 planes_742.py [--selftest | --mutants]                                         (some seconds; numpy, sympy)
 """
@@ -154,7 +159,30 @@ def p10(mut=False):
         "%.0e and %.0e" % (out[0][0], out[1][0], out[0][1], out[1][1])
 
 
-CHECKS = [("P%d" % i, fn) for i, fn in enumerate((p1, p2, p3, p4, p5, p6, p7, p8, p9, p10), 1)]
+def p11(mut=False):
+    r, a, th = sp.symbols("r a theta", positive=True); s2, c2 = sp.sin(th) ** 2, sp.cos(th) ** 2
+    along = ((r ** 2 + a ** 2) * s2 + a ** 2 * s2 ** 2 / (r ** 2 + a ** 2 * c2)).subs(th, sp.pi / 2); across = r ** 2
+    ok = sp.simplify(along / across - (1 + a ** 2 / r ** 2 + a ** 2 / r ** (4 if not mut else 3))) == 0
+    turn = 4.3e-5; most = math.sqrt(1.1 ** 2 - 1) * turn ** 2
+    spin = [2 / 3 * e / 2.998e8 * rh / 1.0546e-34 * most for rh, e in ((8.5e-18, 1.54e19), (2.1e-16, 6.1e17))]
+    # the example README, 2.74e15 bits: the turn goes as N^(-1/6), and its light's random spin is 7.6e-8 (settle_asym A3)
+    small = turn * (2.5e28 / 2.7426e15) ** (1 / 6); room = most / turn ** 2 * small ** 2 / 7.6e-8
+    quanta = 9.4e26                                                        # CHECK-742.md part C: a body's light
+    ok = ok and 8e-10 < most < 9e-10 and all(2e18 < v < 2.6e18 for v in spin) and room > 100
+    return bool(ok), "round to a tenth below a = %.1e, that is %.1e and %.1e hbar, one part in %.0e.  The example " \
+        "README's spin is %.0f times below its own limit" % (
+            most, *spin, quanta / spin[0], room)
+
+
+def p12(mut=False):
+    x, w = sp.symbols("x w", positive=True); y = x ** 2 + w ** 2 - 1; f = y ** (2 if not mut else 3) / (1 + y + y ** 2)
+    edge = sp.sqrt(1 - w ** 2); cold = sp.simplify(sp.diff(f, x).subs(x, edge)) == 0
+    still = all(f.subs(w, sp.Rational(3, 5)).subs(x, sp.Rational(k, 10)) > 0 for k in (0, 2, 4, 6, 7, 9, 12, 30))
+    pull = sp.limit((1 - f) * (x ** 2 + w ** 2), x, sp.oo) == 1
+    return bool(cold and still and pull), "two faces with no glow, and a still place between"
+
+
+CHECKS = [("P%d" % i, fn) for i, fn in enumerate((p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12), 1)]
 
 
 def selftest():

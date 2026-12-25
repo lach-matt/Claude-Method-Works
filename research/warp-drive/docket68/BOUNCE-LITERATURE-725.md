@@ -169,9 +169,14 @@ curvature. The record knows this (`bounce_close.py` C6) and fixes the place by c
   what spin is, grows as 1 over the time left. From the horizon to the record's bounce that is a factor of 10⁹. So a
   twist of 3 × 10⁻⁵ at the horizon wins. By the published rule the inside then goes to (0, 1, 0, 0): an inner horizon
   and no bounce. That is what a hole that spins both ways it can has.
+  *[Item 742 (`ROUND-742.md`, 2): its push does, and its size doesn't. At the turn a squash is as large as on the
+  mouth, or some 12 times larger if it rings.]*
 - **Our hole is well below it.** The record's settled hole has a spin of 8 × 10⁻⁸ (548). That is 400 times too little,
   and its share at the bounce is 6 × 10⁻⁶. **So QB's round inside stands on this count.** Not worked: the unevenness of
   the light still coming in during the write.
+  *[Item 742 (`ROUND-742.md`, 2; `planes_742.py`, P11): the limit used here is for no inner horizon. For a narrow
+  place that is round to a tenth the spin must be lower: below 2 × 10⁻⁵ for the example README, whose spin this is,
+  and below 8.5 × 10⁻¹⁰ for a body, whose light at random gives 10⁻¹⁴. Both are met.]*
 - **Our inside in quantum terms** has been written down for any number of dimensions (Kan, Aoyama and Shiraishi 2023,
   2209.14527, READ, whole): the equation "is independent of the spacetime dimensions up to the power" of the hole's size.
   Its waves can be read as ending in nothing in mid-hole, or as running on to the singularity. The wave doesn't choose.

@@ -79,9 +79,11 @@ mouths are black. Or they blow up.
   than that, and still not within any write.
 - **The second column is the harder one.** The far mouth's own glow spoils it (726). The glow is gone only when throat
   and mouth are one size, to 1 part in 10⁴⁸ or better.
-- **So in these two families a one-way wormhole lasts at one exact width only (deduced).** One-way asks a throat no wider
-  than the mouths. Lasting asks one no narrower, if nothing falls in at the far side. It is 726's "one surface". Whether
-  that one is steady by itself isn't worked.
+- **So in these two families a one-way wormhole lasts at one exact width only (deduced).** One-way asks a throat no
+  wider than the mouths. Lasting asks one no narrower, if nothing falls in at the far side. It is 726's "one surface".
+  Whether that one is steady by itself isn't worked. *[Item 742 (`WHICH-742.md`): true in these two families, and not
+  beyond them. What decides is the glow. A narrower throat with cold faces can last too, as a shape: a cold room, or a
+  cold bounce with a slow inside.]*
 
 **What stands in its way.**
 - *Nothing we know holds it.* It takes negative energy, −3.1 E on the README's way through (exact). 727 looked for a

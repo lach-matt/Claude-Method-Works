@@ -24,6 +24,8 @@ the README's radius. A *bad place* is one where space and time have no proper fo
   once, and be one joined sheet from then on. They stay slower than light, and nothing goes bad in the bulk. That is
   near to your 739, tension between planes. What would move the sheets so isn't worked. Without it, only a quantum law
   of gravity could make the leap, and nobody has one that does.
+  *[Item 742 (`PLANES-MEET-742.md`): with their weight counted, two planes that each keep their own gravity can't. So
+  the leap has to cut the bulk itself.]*
 - **What the leap has to do can be said exactly.** It balances out to nought. It leaves a small closed piece of space
   behind. Empty, that is gone in half a clock.
 - **So no opening we worked holds up by itself yet.** That is the first thing to know. What we have is its shape and its
@@ -79,6 +81,7 @@ the README's radius. A *bad place* is one where space and time have no proper fo
   They can come together on it smoothly, and a closed piece is still left over (exact as a shape, `CHECK-741.md` 2). It
   isn't worked for sheets that have weight. And by your 684 position n may lie beyond a horizon of the bulk, or in a
   bulk of its own.
+  *[Item 742 (`PLANES-MEET-742.md`, 1): worked with weight. They can't, if each keeps its own gravity.]*
 
 ## 3. The other ways, and your rulings
 

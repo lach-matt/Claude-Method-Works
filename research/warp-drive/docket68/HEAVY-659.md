@@ -97,6 +97,11 @@ A particle of spin ½ that feels this field is held to our plane. Only one hande
 act on one handedness only. This way of holding matter is known (READ: Bajc and Gabadadze, hep-th/9912232; Kehagias
 and Tamvakis, hep-th/0010112).
 
+*[Item 742 (`FIELD-742.md`, 0.5; `CHECK-742.md`, part C, 2): this and section 1 don't agree. If the field arrives
+where it started, a mass with one value at each angle holds as many of either hand. Three ways out: the hand goes; or
+there are two rest places; or the turn ends in the same place seen in a mirror, which keeps both (deduced, not
+worked).]*
+
 At 639 I found that the dark energy cannot hold matter, and that "something else has to". This field can. Two limits:
 - It holds matter against the depth. It does not hold it in the three other directions of the 8D bulk.
 - It does not hold light or the other forces. The second paper needs one more field for that. *[Item 675

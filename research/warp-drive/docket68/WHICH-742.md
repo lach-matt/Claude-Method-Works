@@ -1,7 +1,8 @@
 # Is the corridor the bounce or the one face? (item 742)
 
 Script: `which_742.py` (20 checks, 20 mutants, all caught; 6 s each). Own code; nothing of the record is imported. No
-literature was searched. Labels: exact, computed, estimate, READ, recalled, assumed, deduced. No row is changed.
+literature was searched. Labels: exact, computed, estimate, READ, recalled, assumed, deduced. No row is changed. A
+second hand went over it (`CHECK-742.md`, part B), and what it found is in the text.
 
 **Words.** The *mouth's* radius is r_h. A *clock* is r_h/c. *w* is the least sphere against the mouth, a/r_h. *k* is the
 pull at the face, in units where an empty hole has 1: a face glows as k. *Cold* means k = 0. *E* is the README's energy,
@@ -11,15 +12,18 @@ pull at the face, in units where an empty hole has 1: a face glows as k. *Cold* 
 ## 0. The verdict, and what goes against us
 1. **Of the two, it isn't the bounce of row QB.** With nothing round it, its faces have k = 1, always (exact). Then what
    leaves late waits closer to the far face by a factor e each clock (exact). Empty space alone doubles its colours
-   after 64 clocks (computed). A write is 24 to 27 powers of ten longer. The natural one also stirs up 4e-8 E a clock.
+   after 64 clocks (computed). A write is 24 to 27 powers of ten longer. The natural one also stirs up 4e-8 E a clock,
+   and that light's partners spoil the way out after some 18 clocks (`CHECK-742.md`, part B).
 2. **So of the two, the one face is what is left. But nothing shows that it exists.** It can't stand in empty space
    (exact). It needs light bent outward, 4 E at the least (exact). Nothing we know gives that for a write (READ, 736).
 3. **What the README's energy makes and what the README can leave by are not the same object.** Gathered in empty space
    it makes a hole with k = 1, with a turn deep inside if QB holds. The way out needs k below 1e-25 to 1e-29.
 4. **No w passes every condition.** Not one. Section 2 has the map.
 5. **And the choice isn't only between these two (new here, exact as a shape).** The record has "an inside" and "a glow"
-   go together. They needn't. There is a *cold bounce*: two faces, an inside, a turn, and no glow (section 2). So the
-   math asks for **cold faces**. It doesn't by itself ask that the inside be gone. Your 131, 162 and 741 ask that.
+   go together. They needn't. There is a *cold bounce*: two faces, an inside, a turn, and no glow (section 2). *The
+   second hand (`CHECK-742.md`, part B): it lasts a write only if w is above 0.95 or its inside is slow. And there is a
+   fourth, the cold room.* So the math asks for **cold faces**. It doesn't by itself ask that the inside be gone. Your
+   131, 162 and 741 ask that.
 6. **Wall's rule, if it holds, shuts all of them,** at every w above nought (section 1, row 14).
 
 **Where the record needs mending.**
@@ -29,7 +33,9 @@ pull at the face, in units where an empty hole has 1: a face glows as k. *Cold* 
   as E (W2). The price is some density below nought outside, between 1.1 and 1.4 mouths. *133 can be met.*
 - `EXISTENCE-741.md` 8 and `HOLD-736.md`: 432 (2) fails for want of an inside. Only in its strong sense (row 9).
 - `EXISTENCE-741.md` 2: fewer bits shared, two faces. The rule for the shared bits wants a sphere that is least in space
-  and greatest in time (recalled). At a bounce's turn it is least in *time* (exact, W18). So that line has no ground.
+  and greatest in time (recalled). At a bounce's turn it is least in *time* (exact, W18). So that line is unproven. (I
+  had said groundless. The rule's first form asks only that light neither opens nor closes there, and at the turn it
+  doesn't: `CHECK-742.md`, part B.)
 - `WORMHOLE-LASTS-735.md` 2: "lasts at one exact width only". True in its two families, and not beyond them.
 - 726's slack for the width, 1e-48 to 1e-55, counted one clock of glow. All of it counted, it is 3e-50 to 1e-58.
 - `SIGNS-741.md` 0.1: 15 E of blue light fits. By my count 4.5 E (large l) or 5.4 E (small l) would do. Still not E.
@@ -41,7 +47,7 @@ pull at the face, in units where an empty hole has 1: a face glows as k. *Cold* 
 | 2 | light gets through at all | w > 0 | exact | |
 | 3 | what QB's law gives | 4.4e-5 to 6.1e-5, both l | computed | QB, and natural numbers (0.27 to 1) |
 | 4 | the glow lets it last a write | 1 - w below 3e-50, 7e-57, 1e-58; or cold faces | estimate; k exact | empty sky at n; field theory near a face |
-| 5 | what the turn stirs up lets it last | glowing: w above 0.36, 0.76, 0.83. Cold: 0.30, 0.52, 0.58 | computed | light on our plane; one cold shape |
+| 5 | what the turn stirs up lets it last | glowing: w above 0.36, 0.76, 0.83. Cold: 0.952, 0.957, 0.958 (`CHECK-742.md`, part B; I had 0.30, 0.52, 0.58, from when the stirred light has used up E, and left out its partners) | computed | light on our plane; one cold shape |
 | 6 | the README's own light turned back lets it last | none at W = E. Cold: W of 4.5 to 5.4 E | estimate | the hill at n; no lanes by charges |
 | 7 | something can hold it | w below about 1e-4 | estimate | no holder known at w = 1, but for 4 clocks |
 | 8 | one way only | w ≤ 1; for a write, w - 1 below 1e-50 to 2e-57 | exact | 276 |
@@ -88,7 +94,7 @@ quantum on the far face (1/128, computed in two dimensions). That ends it after 
 quantum does it after 5e13. A slow opening might avoid it. I haven't worked one.
 
 ## 2. The map
-| | QB's bounce, w = 5e-5 | glowing, w = 0.9 | cold bounce, w = 0.6 to 1 | the one face |
+| | QB's bounce, w = 5e-5 | glowing, w = 0.9 | cold bounce, w = 0.96 to 1, or a slow inside | the one face |
 |---|---|---|---|---|
 | its own way out lasts | **no**: 64 clocks | **no**: 149 | yes | yes |
 | with W = E going through | no | no | no: 2e12 | no: 4e10 |
@@ -101,9 +107,11 @@ quantum does it after 5e13. A slow opening might avoid it. I haven't worked one.
 | size of the faces (162) | right | right | right | right |
 | size of the throat (131, 741) | no | no | no | yes |
 
-**The exact core.** *An empty outside means k = 1, at every w. A way out that lasts means k all but nought.* So no
-corridor with empty space round it lets a README out, whatever happens inside. What decides isn't w. It is what stands
-round our mouth.
+**The core.** *An empty outside means k = 1, at every w, for a mouth that is still (exact). A way out that lasts means k
+all but nought (estimate).* A still mouth that isn't round can't be cold in empty space either (exact, `CHECK-742.md`,
+part B). One that spins can, at 1.59 E, with one of its two spins across our plane; it sheds its cold within some 10¹²
+clocks (estimate). So no corridor with empty space round it lets a README out, whatever happens inside. What decides
+isn't w. It is what stands round our mouth.
 
 **What kills the bounce** is row 4, and row 5 for the natural place. It rests on: an empty, cold sky at n; the README as
 light along the line (picture B of 734; on A there is no line, and no wormhole); field theory near the face. One state
@@ -118,6 +126,13 @@ README's size, black here and white there, it pulls as E far off, and k = 0 at b
 - *What it costs.* Two things have to be exact at each face, and not one. Empty space is quite at rest only on a face of
   the one face's kind: the stress goes as p(p - 2), and that is p = 2 (exact in two dimensions). On the cold bounce, p =
   3, it shifts the light by 2e-15 in the longest write. So that isn't what sinks it.
+- *It weighs (1 + w²) E,* 1.4 to 2 E, though it pulls as E (exact, `CHECK-742.md`, part B). So it doesn't meet 133.
+- *It has to have a slow inside, or a throat nearly as wide as its mouth.* Light stirred up at the turn has partners
+  that hug the second face from within, and all later light goes through them. As printed, at w = 0.6, the way out ends
+  after 5e11 clocks. With f = y³/((1 + y)(160 + y²)) nothing to speak of is stirred at w = 0.6 (computed,
+  `CHECK-742.md`, part B).
+- *The cold room,* found by the second hand: f = y²/(1 + y + y²). Two cold faces, and between them a still place with no
+  turn. Nothing is stirred in it at any w (exact as a shape).
 - *It is a shape, and I know of no holder for it either.* One family was worked. The least w hangs on the family.
 
 ## 3. First the one and then the other?
@@ -134,10 +149,10 @@ README's size, black here and white there, it pulls as E far off, and k = 0 at b
   doesn't: from a natural bounce it widens 16,000 to 23,000 times. **The cost** goes from 8e-9 E to 4 E on each ray, all
   from the holder.
 
-**Falling from 1.** Feed the one face at a fixed throat and it does so by itself (row 11).
-**Growing to 1.** A bounce left alone does that too. Its glow makes it lighter, and w rises. By QB's law it gets there
-at 176 to 1,250 bits, 3 to 6 smallest lengths in radius. *So a natural bounce would end its life as a one face, if the
-law holds so far down.* The README has glowed away by then.
+**Falling from 1.** Feed the one face at a fixed throat and it does so by itself (row 11). **Growing to 1.** A bounce
+left alone does that too. Its glow makes it lighter, and w rises. By QB's law it gets there at 176 to 1,250 bits, 3 to 6
+smallest lengths in radius. *So a natural bounce would near a one face at the end of its life, and never quite be one,
+if the law holds so far down* (`CHECK-742.md`, part B). The README has glowed away by then.
 
 ## 4. What would decide it
 **One fact: does anything stand round our mouth that takes its pull to nought, for every size of README?** If not, k =

@@ -41,6 +41,8 @@ ways to pair four ends are right. What it leans on, and the page doesn't say or 
   stay slower than light all along, and the bulk has no bad place anywhere. A closed piece is still left over in the
   second case. This is shape only: what would make sheets do it, and their own weight, isn't worked. 282 says "joined
   through the bulk", so this third reading belongs beside the two under "what we can't tell" in OPENING 3.
+  *[Item 742 (`PLANES-MEET-742.md`, 1): K21 leaves the sheets' weight out. With it, two planes that each keep their
+  own gravity can't meet so.]*
 - **"The left-over is always closed" needs a middle in each space** (exact, K8). If either already has a hole with a
   bridge to somewhere else, the left-over is open: another throat, between two other outsides.
 - **"No middle but an endless throat" isn't covered.** The assumption "a middle is smooth" leaves out a space that runs

@@ -27,6 +27,8 @@ With e > 0 the light loses, and it is trapped when e >= R^2 - mu_P (Eardley). W4
 **Two things in W4 change** (computed).
 - W4 put delta = e^(-t). The exact ray gives R^2 - mu = (4/e^2) e^(-t), with t counted from when the first light and the
   first inflow meet at r = 1.5 r_h. That takes 0.6 clock off.
+  *[Item 742 (`CHECK-742.md`, part B, 5): the light and the glow meet at 1.2 mouths and not at 1.5. That moves 1.4
+  clocks.]*
 - W4 took the README as one lump of about E/2. On the same law that gives 65.0 clocks, which is the record's 66. But by
   725 the README is a thin stream, p = 10^-29 to 4 x 10^-25 of E per clock. That changes what happens at 66 (section 2).
 

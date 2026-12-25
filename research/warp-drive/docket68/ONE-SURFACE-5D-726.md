@@ -159,6 +159,8 @@ the same size, no sideways pressure. In our units that is 3.0e86 and 3.0e79 J/m^
   x_b far above x_h. Here x_b = x_h = 3.7e-18, where natural coefficients give 0.27 or more. That is unnatural by
   7e16, though measurement allows it (section 4's "the place": the bound is 1e74). And the outside stays Tangherlini,
   so kappa stays 1/r_h and the white side its 66 clocks.
+  *[Item 742 (`WHICH-742.md`, 0): not so. QB's own mean shape isn't empty at the mouth. Pushed out to it, it ends with
+  no glow, and weighs E (computed).]*
 
 **Allowed:** a degenerate outside by charge or spin; a bounce at the horizon as far as any test goes. **Not allowed by
 anything in today's model:** the turn without negative null energy of about -3 to -4 E; kappa = 0 with a round empty

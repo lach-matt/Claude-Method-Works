@@ -163,7 +163,30 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 741 (how the corridor opens, and what kind of thing it is).** You put Wall's rule in row
+**Where it stands, at item 742 (the planes, the bounce or the one face, and the shape of a mouth).** You asked whether
+our plane and position n's can meet in the bulk, left it to the math which of the two the corridor is, and asked
+whether the mouths need to be round or smooth.
+- **The planes can't make the leap by a smooth meeting in the bulk,** if each keeps its own gravity (684, 685, 693). A
+  plane that holds its own gravity shrinks the space beside it, so light from the one can't come out on the other.
+  That is partly exact and partly deduced. And planes that met would make a plain two-way passage, with no black face
+  and no white one. So it is the space they lie in that has to be cut and joined.
+- **The bounce or the one face: the math decides, by your ruling, and it hasn't chosen yet.** A still mouth in empty
+  space always glows, round or not and whatever is inside (exact), and that spoils the way out within some 64 clocks.
+  So today's bounce doesn't let the README out, and nothing inside can mend that. The one face fails too with the
+  README's own light at just its energy, after some 4 × 10¹⁰ clocks (estimate). A write takes 4 × 10²⁵ or more.
+- **The math asks for a mouth with no glow, and stops there.** The one face is one. Two others have an inside: a cold
+  bounce and a cold room, exact as shapes and new to us. Your 273 and 432 ask for an inside. Your 131, 162 and 741 ask
+  for none, if "throat" means the narrowest place, which is our reading.
+- **Nothing known makes a mouth cold for every size of README.** A law of gravity in print would, but there is no way
+  through behind its face (`LITERATURE-742.md`, E). That is the next thing to work.
+- **Round and smooth.** A mouth needn't be round to be there. An empty hole's makes itself round, and for that one
+  your 133 and 162 together pick the round one. If there is a bounce inside, a twist must stay below 1 part in a
+  thousand million for the narrow place to be round. The one face can have any shape. As it opens a mouth has a sharp
+  seam, and later a rough one does no harm.
+- **Your 133 can be met by one shape** (computed), with matter below nought round the mouth. At 741 the board had said
+  that none does.
+
+**Where it stood, at item 741 (how the corridor opens, and what kind of thing it is).** You put Wall's rule in row
 QB, ruled that the sharing builds first and the corridor opens at full size once it is full, and asked whether ours is
 another kind of object, with a theory of existence.
 - **Wall's rule is in row QB.** If it always holds, nothing passes between two universes, by the bounce or otherwise.
@@ -3623,6 +3646,36 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Item 742: can the planes meet; the bounce or the one face; round or smooth** (`PLANES-MEET-742.md`; `planes_742.py`
+12/12, mutants 12/12; `meet_742.py` 16/16, 16/16; `field_742.py` 12/12, 12/12; `which_742.py` 20/20, 20/20;
+`round_742.py` 19/19, 19/19; `lit_742.py`; `noway_742.py` 14/14; `whichcheck_742.py` 16/16; `roundcheck_742.py` 14/14,
+14/14):
+- **M-PLANES-MEET, M-MATH-TELLS-WHICH, M-ROUND-SMOOTH-Q (742).** Carried as M's. No row and no status changes. 99
+  rows, 44 proved.
+- **No meeting for two planes with a gravity of their own** (C1 to C5 of `meet_742.py`; proved again by another route
+  in `noway_742.py`): two flat or growing planes with like sides have no least stretch between them in empty bulk
+  (exact); and light sent from a whole quiet plane is closing in from the start, so by the focusing law it can't be
+  the first light anywhere on the other plane (deduced). Every ray that gets away would have to meet −σ/2. What the
+  model has of that sign gives 3 × 10⁻⁶ of it at the most.
+- **Which planes could be joined** (exact): only those whose field turns the opposite way, as one's own plane does
+  when it is turned over. Near to 141.
+- **The neck** stands only at 0.381 of the gap, and on a hilltop (three ways: thin sheet, field, and a sum).
+- **Empty outside means the full glow** at every w (exact), and for a still mouth of any shape: the pull times the
+  area is one number. A spinning one can be cold, at 1.59 E and with a spin across our plane. **The cold bounce** f =
+  y³/((1 + y)(1 + y²)), y = R² − 1, R² = x² + w² (exact, P9): two faces, an inside, a turn, no glow, pull E. It lasts
+  only with a slow inside or w above 0.95. **The cold room** f = y²/(1 + y + y²) (exact, P12): two cold faces with a
+  still place between.
+- **QB's mean shape at w = 1** is cold and weighs E (computed), against `ONE-SURFACE-5D-726.md` 4 and
+  `EXISTENCE-741.md` 3.4. Both have notes.
+- **Round** (exact): a null face with a double nought may have any closed shape; with an even holder it is a round
+  sphere or one folded on itself. A twist grows as 1/r² toward the turn, 5 × 10⁸ times, so the turn is round to a
+  tenth only for a below 8.5 × 10⁻¹⁰ (P11).
+- **In print** (READ in part): 2608.02908, a law with no length of its own whose holes don't glow at any weight, four
+  dimensions. By us (exact): f = (r² − m/2)²/(r⁴ + m²/4) in five.
+- **What the skeptic and the second hand corrected:** the two objects were tested unevenly; a reading of "throat" was
+  put as M's; the no-meeting proof had a gap at the neck's rim, now closed; the cold bounce as printed doesn't last;
+  the twist's limit was 23,000 times too loose for a round turn; `HEAVY-659.md` 1 and 5 clash, with three ways out.
 
 **Item 741: Wall's rule in row QB; the opening in time; what kind of thing it is** (`OPENING-741.md`,
 `EXISTENCE-741.md`; `opening_741.py` 10/10, mutants 10/10; `existence_741.py` 10/10, 10/10; `hole_index.py` 7/7, 7/7;

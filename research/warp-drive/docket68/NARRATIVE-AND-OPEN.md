@@ -387,6 +387,14 @@ each carries. For each, what is missing is named, and so is what would supply it
    entanglement (686), and no smooth motion of our space by itself can begin a way through (exact). Two sheets that
    meet in a larger bulk can, as a shape. What the leap takes and leaves is exact; its cause is missing. Ours is a
    kind that no list of holes has a class for. A theory of its existence has a frame, and it isn't shown to exist.]*
+   *[Item 742 (`PLANES-MEET-742.md`): M asked whether the planes can meet in the bulk, left it to the math which of
+   the two the corridor is, and asked whether the mouths need to be round or smooth. Two planes that each keep their
+   own gravity can't meet smoothly so that light gets across (partly deduced), so the bulk itself has to be cut. The
+   math hasn't chosen between the bounce and the one face. A still mouth in empty space glows, whatever is inside
+   (exact), so today's bounce doesn't let the README out. A mouth with no glow is asked for: the one face is one, and
+   a cold bounce and a cold room, new to the record, are others. Nothing known makes a mouth cold for every size of
+   README; a law in print would, without a way through. A mouth needn't be round to be there; an empty hole's makes
+   itself round, and only a bounce asks for it, to a number.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

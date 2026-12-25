@@ -5,7 +5,7 @@ tell is which it is. And, does or do the mouths need to be round and or smooth?"
 
 The long workings: `MEET-742.md` (planes with weight and tension), `FIELD-742.md` (the field that makes our plane),
 `WHICH-742.md` (the bounce or the one face), `ROUND-742.md` (round and smooth), `LITERATURE-742.md`, and `CHECK-742.md`
-(a second hand on all of it). The board's own short routes are in `lemmas/planes_742.py` (10 checks, 10 mutants). A
+(a second hand on all of it). The board's own short routes are in `lemmas/planes_742.py` (12 checks, 12 mutants). A
 skeptic had this page rewritten: the first draft tested the bounce and the one face unevenly, and leaned on a reading of
 ours as if it were your ruling. Labels: exact, computed, estimate, READ, assumed, deduced. No row is changed by this
 page.
@@ -24,19 +24,21 @@ across the mouth's radius. *E* is the README's energy. A *write* takes 4 × 10²
 - **And if they could, it wouldn't be our corridor.** Two planes joined by a tube make a plain two-way passage, with no
   black face and no white one. So it isn't the two planes that must join. It is the space they lie in.
 - **The bounce or the one face? The math hasn't chosen yet.** It is clear about today's bounce, the one in row QB: its
-  mouth glows, and the glow spoils the way out after some 64 clocks. *New is that no change of the inside can mend
-  that.* A still, round mouth in empty space always glows (exact).
+  mouth glows, and that spoils the way out within some 64 clocks. *New is that no change of the inside can mend that.* A
+  still mouth in empty space always glows, round or not (exact).
 - **The one face fails too, only much later.** With the README's own light going through at just the energy E, some of
   that light spoils its way out after some 4 × 10¹⁰ clocks (estimate). With light of about 5 E it wouldn't.
-- **So the math asks for a mouth that doesn't glow, and stops there.** The one face is such a mouth. So is a third shape,
-  new to us: a cold bounce, with an inside and a turn, and no glow. Your rulings pull both ways. 273 and 432 ask for an
-  inside. 131, 162 and 741 ask for none, if "throat" means the narrowest place.
+- **So the math asks for a mouth that doesn't glow, and stops there.** The one face is such a mouth. So are two other
+  shapes, new to us. A *cold bounce* has an inside and a turn, and no glow. A *cold room* has two such faces with a
+  still place between them. If the math leans, it is to the one face, which asks for the fewest exact things and stirs
+  up nothing. That is a judgement and not a proof. Your rulings pull both ways. 273 and 432 ask for an inside. 131, 162
+  and 741 ask for none, if "throat" means the narrowest place.
 - **None of the cold ones is shown to exist.** A mouth in empty space always glows. To stop that, something has to
   surround it, and we know of nothing that does. A law of gravity in print would, but there is no way through in it.
 - **Must a mouth be round? Not to be there.** An empty hole's mouth makes itself round, as a drop does. For an empty
   hole your 133 and 162 together pick the round one, since it is the lightest for its bits. If there is a bounce inside,
-  a slight twist does the harm, and there is a number for it. The one face can have any shape. It is round if what holds
-  it presses evenly.
+  the slightest twist does the harm, and there is a number for it. The one face can have any shape. It is round if what
+  holds it presses evenly.
 - **Must it be smooth? As it opens it has a sharp seam. Later a rough mouth does no harm.** In a bounce the narrow place
   inside has to be smooth.
 
@@ -79,41 +81,49 @@ across the mouth's radius. *E* is the README's energy. A *write* takes 4 × 10²
 **They are one family with one number,** the throat's width against the mouth's, *w* (exact). At w near nought it is the
 bounce, at w = 1 the one face. In that family the inside and the glow shrink together, and both are gone at 1.
 
-**What decides is the glow, and not w.** In empty space a still, round mouth has its full glow, whatever is inside
-(exact). Then light that leaves late waits ever closer to the far face, and its colours are doubled after some 64 clocks
-(computed). Row RL has said so for our bounce since 722. New is that nothing inside can change it. Something outside the
-mouth has to.
+**What decides is the glow, and not w.** In empty space a still mouth has its full glow, whatever is inside and whatever
+its shape (exact). Then light that leaves late waits ever closer to the far face, and its colours are doubled after some
+64 clocks (computed). The light that the bounce's own turn stirs up may do it after 18 (computed, by one hand). Row RL
+has said so for our bounce since 722. New is that nothing inside can change it. Something outside the mouth has to. *A
+mouth that spins fast enough can be cold in empty space.* But then it has to turn across our plane too, it weighs 1.59
+E, and it spins down within some 10¹² clocks (estimate).
 
 *This is for a README that goes through as light strung along the inside, and an empty sky at position n.* That is one of
 the two pictures of 734. On the other a hole has N bits and no inside line, and the README comes out as heat over minutes
 to hours. That is 735's hand-over, and no wormhole.
 
-**The same tests for all three.**
+**The same tests for all of them** (`CHECK-742.md`, part B, has been over the table).
 
-| | today's bounce (row QB) | a cold bounce | the one face (741) |
-|---|---|---|---|
-| black here, white there | yes | yes | yes |
-| an inside, and a turn (273, 432) | yes | **yes** | no |
-| glow | yes | none | none |
-| the way out, left alone | **64 clocks** | no end from a glow | no end from a glow |
-| the way out, with the README's own light at energy E | the same | 2 × 10¹² | 4 × 10¹⁰ |
-| *what a write needs* | *4 × 10²⁵ or more* | *the same* | *the same* |
-| with light of about 5 E | the same | lasts | lasts |
-| narrowest place as large as the README (131, 162, 741, as we read them) | no, 4 × 10⁻⁵ of it | no | yes |
-| can stand in empty space | outside, yes | no (exact) | no (exact) |
-| something makes it | QB, if its law holds | nothing known | nothing known in nature; a law in print comes near |
+| | today's bounce (row QB) | a cold bounce | a cold room | the one face (741) |
+|---|---|---|---|---|
+| black here, white there | yes | yes | yes | yes |
+| an inside | yes, with a turn (273) | yes, with a turn | yes, a still place, no turn | no |
+| glow | yes | none | none | none |
+| the way out, left alone | **18 to 64 clocks** | lasts only if its inside is slow, or its throat is above 0.95 of its mouth | no end known | no end known |
+| the way out, with the README's own light at energy E | the same | 2 × 10¹² | not worked | 4 × 10¹⁰ |
+| *what a write needs* | *4 × 10²⁵ or more* | *the same* | *the same* | *the same* |
+| with light of about 5 E | the same | lasts, if it lasts alone | not worked | lasts |
+| narrowest place as large as the README (131, 162, 741, as we read them) | no, 4 × 10⁻⁵ of it | no | no | yes |
+| weighs | E | 1.4 to 2 E | 1 to 2 E | 2 E, 4/3 E, or just E in one shape |
+| things that have to be exact | none | two at each face | one at each face | one |
+| can stand in empty space | outside, yes | no (exact) | no (exact) | no (exact) |
+| something makes it | QB, if its law holds | nothing known | nothing known | nothing known in nature; a law in print comes near |
 
-- **The README's own light.** Some of it is turned back at position n and falls on the white face. Bluer light isn't. But
-  then position n pays for 5 E, and its side has to have that much beforehand (741).
-- **The cold bounce** is exact as a shape. It pulls as E from far off. We found it because the plan was to prove that an
-  inside always glows, and the proof failed. A cold mouth with a narrower throat was in 741's list already, for a charged
-  hole. New to us is one with an inside that nothing can leave backward.
+- **The README's own light.** Some of it is turned back at position n and falls on the white face. Bluer light isn't.
+  But then position n pays for some 5 E, or 16 E for the fastest write, and its side has to have that much beforehand
+  (741).
+- **The cold bounce** is exact as a shape. We found it because the plan was to prove that an inside always glows, and
+  the proof failed. But light that is stirred up at its turn piles up at the second face from within, and the README has
+  to go through it. So it lasts only with a slow inside, or with a throat above 0.95 of its mouth.
+- **The cold room** is exact as a shape too. The second hand found it. Nothing is stirred up in it. A README could be
+  held there whole, as your 432 asks, if something held it: light by itself goes straight through. It has no turn. A
+  charged hole at its cold end, in 741's list, is of that kind.
 - **An end shape of QB is the one face.** Push QB's turn out until its throat is as wide as its mouth, and it ends cold
-  and weighs E, no more (computed). It takes some matter below nought round the mouth. So your 133 can be met, at that
-  price. `EXISTENCE-741.md` had said that it can't.
+  and weighs E, no more (computed, twice). It takes some matter below nought round the mouth, and QB's proof doesn't
+  reach that far. So one shape can meet your 133, at that price. `EXISTENCE-741.md` had said that none can.
 - **The natural turn is far too deep.** By any law with one length in it, w falls as the README grows. For a body it is
   5 × 10⁻⁵. Only for a README of some 200 to 1,000 bits would the bounce itself be the one face (computed).
-- **Wall's rule stands against all three alike.**
+- **Wall's rule stands against all of them alike.**
 
 **What would settle it** is one fact: does anything surround our mouth that stops its glow, for every size of README? Two
 leads can be worked now.
@@ -132,15 +142,19 @@ leads can be worked now.
 |---|---|---|
 | **an empty hole's mouth, forming** | needn't be. A lump of a tenth is down to a thousandth in 18 clocks (computed) | no: it has an edge or a point while it grows |
 | **the same, still** | yes, by itself (exact), but for some 10⁻⁹ to 10⁻¹² that our own plane adds (computed) | yes, but for a soft ridge where our plane cuts it |
-| **if there is a bounce inside** | yes, to a number. A twist grows 5 × 10⁸ times on the way in, and must be below 4 × 10⁻⁵. So no more than 1 part in 8,000 of the README's light may turn to one side over the other | the faces needn't be. The narrow place has to be |
+| **if there is a bounce inside** | yes, to a number. A twist grows 5 × 10⁸ times on the way in (exact). For a narrow place that is round to a tenth it must be below 10⁻⁹, and so no more than 1 part in 400 million of the README's light may turn to one side over the other. Below 4 × 10⁻⁵, 1 part in 8,000, there is at least no Cauchy horizon | the faces needn't be. The narrow place has to be (deduced) |
 | **the one face** | no: egg, ring, doughnut, all pass (exact). It is round if what holds it presses evenly (exact) | not at the leap (exact, in our own space). Later it needn't be: light passes a rough spot with a finite push (computed) |
 
 - **For an empty hole your rulings pick the round one (deduced; it needs a published theorem, READ in part).** For a
   given room the round empty hole is the lightest, and only it is so light. 162 fixes the room and 133 the energy. An
-  egg shape would cost more, by about half the square of how far it is off. *The theorem wants ordinary matter outside.
-  The one face has other matter there, so for it this isn't shown.*
-- **"Any shape" has a rider.** What holds the one face has to follow its shape. If it doesn't, lumps must stay below
-  10⁻²⁴ (estimate).
+  egg shape would cost more, by about half the square of how far it is off. *The theorem wants ordinary matter outside,
+  and space that is flat far off. Ours is bent far off, so the lightest is round but for some 10⁻⁸ to 10⁻¹¹ (deduced).
+  The one face has other matter outside, so for it this isn't shown.*
+- **"Any shape" has riders.** It is shown for smooth shapes. And what holds the one face has to follow its shape. If it
+  doesn't, lumps must stay below 10⁻²⁴ (estimate).
+- **The README's light in a bounce.** If it turns at random, it is safe by far: 10⁻¹⁴ against 10⁻⁹. If it all turns one
+  way, it is far over the limit (computed). A small README has a shallower narrow place and a wider limit. The example
+  README's spin of 725 is 200 times below its own.
 - **The README's own shape doesn't matter.** Its body is 10¹⁵ times wider than its mouth. Only its bits go in.
 - **What the one face can't bear is a change.** Anything that falls in on position n's side ends its white face. So it
   asks for quiet more than for shape.
@@ -149,9 +163,9 @@ leads can be worked now.
 
 | ruling | what this page finds |
 |---|---|
-| 273, a quantum bounce to position 2 | today's bounce doesn't let the README out. A cold bounce would keep your 273. The one face wouldn't |
-| 432 (2), held whole, released at the end | asks for an inside: today's bounce or a cold one |
-| 131, 162, 741, the README's size | the faces have it in all three. The narrowest place has it only in the one face |
+| 273, a quantum bounce to position 2 | today's bounce doesn't let the README out. A cold bounce would keep your 273. The one face and the cold room wouldn't |
+| 432 (2), held whole, released at the end | asks for an inside: a bounce, or a cold room |
+| 131, 162, 741, the README's size | the faces have it in all of them. The narrowest place has it only in the one face |
 | 133, one exact energy | can be met by one shape, with matter below nought round it. For an empty hole it picks the round one |
 | 130, no added matter | goes against every cold mouth, if you mean the bulk too. None can stand in empty space (exact) |
 | 126, 127, position 2 realised in the place of position 1, the planes in one place | two planes that each keep their own gravity can't lie together in one bulk. Only a cut of the bulk itself could give that, and only at the throat |
@@ -170,14 +184,17 @@ leads can be worked now.
   the figure on the surface is for a round face.
 - `ONE-SURFACE-5D-726.md` 4: QB's shape pushed to the mouth ends cold.
 - `WORMHOLE-LASTS-735.md` 2: "one exact width only" holds in its two families.
-- `BOUNCE-LITERATURE-725.md`: a squash's push dies away inside, and its size doesn't.
-- `HEAVY-659.md` 1 and 5 don't agree on whether the field has the same value on both sides (`FIELD-742.md`, 0.5).
+- `BOUNCE-LITERATURE-725.md`: a squash's push dies away inside, and its size doesn't. And a spin that brings no inner
+  horizon can still leave the narrow place far from round.
+- `FACE-END-726.md` 1: its light and glow meet at 1.2 mouths and not 1.5. That moves 1.4 clocks.
+- `HEAVY-659.md` 1 and 5 don't agree on whether the field has the same value on both sides. There are three ways out,
+  and one keeps both: the turn ends in the same place seen in a mirror (`CHECK-742.md`, part C, 2).
 
 ## 6. Settled, and not
 
 **Settled.** Which planes could be joined, and that ours can't be by a smooth meeting, as far as the proof goes. That a
-still, round mouth in empty space glows, always. That a cold mouth can have an inside. That the one face can have any
+still mouth in empty space glows, always. That a cold mouth can have an inside. That the one face can have any smooth
 shape.
 
-**Not settled.** Which of the two it is. What cuts the bulk. What could surround the mouth and stop its glow. How the
+**Not settled.** Which of them it is. What cuts the bulk. What could surround the mouth and stop its glow. How the
 README's own light gets away at position n. What closes a cold corridor. What makes the sharing build. Wall's rule.

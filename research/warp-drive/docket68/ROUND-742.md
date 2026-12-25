@@ -46,8 +46,9 @@ It holds some 0.45 % of E, 7 × 10¹⁶ or 3 × 10¹⁵ J. That runs off as grav
 
 **Room and energy.** For a given room no still start with ordinary matter weighs less than the round empty hole, and only
 that one weighs as little (Penrose's inequality; Bray and Lee 2009, up to seven space dimensions, recalled).
-- *So your 133 and 162 pick the round one:* 162 fixes the room, and exactly E belongs to the round mouth alone (deduced,
-  for a still moment with ordinary matter).
+- *So your 133 and 162 pick the round one (the theorem is for a space that is flat far off; ours isn't, by some r_h/l,
+  and our plane squashes it by as much, `CHECK-742.md`, part C):* 162 fixes the room, and exactly E belongs to the round
+  mouth alone (deduced, for a still moment with ordinary matter).
 - **A squashed one weighs more, by E × (dR/R)² × (d² + 2d − 3)/(d² + 2d + 3),** d the degree: 5/11 for an egg, near 1
   for fine lumps (exact to second order, for one plain family of starts, R3).
 - **The README's own shape doesn't matter** (deduced). A body is 10¹⁵ to 10¹⁷ times wider than its mouth. Only its bits
@@ -63,16 +64,21 @@ that one weighs as little (Penrose's inequality; Bray and Lee 2009, up to seven 
 |---|---|---|
 | **squash, still** | keeps its size; for an egg, long and short change places (exact, R13, R14) | as below |
 | **squash, ringing** | 11 to 13 times larger at the turn, by a logarithm only (computed) | some 10 %; 1 % if the turn is to be round to 10 % |
-| **twist** | its share grows as 1/r², **5 × 10⁸ times** (exact for spin; finer twists carry in only 0.1 to 0.4 as well) | **below 4 × 10⁻⁵** (the record had 3 × 10⁻⁵) |
-| **two squashes, crossed** | make a twist of about their product (estimate) | below 7 × 10⁻³ each |
+| **twist** | its share grows as 1/r², **5 × 10⁸ times** (exact for spin; finer twists carry in only 0.1 to 0.4 as well) | **below 4 × 10⁻⁵** for no inner horizon (the record had 3 × 10⁻⁵). **Below 8.5 × 10⁻¹⁰** if the turn is to be round to a tenth (exact, `CHECK-742.md`, part C) |
+| **two squashes, crossed** | make a twist of about their product (estimate) | below 3 × 10⁻⁵ each, for a round turn (`CHECK-742.md`, part C; I had 7 × 10⁻³, for no inner horizon) |
 
 - Above the twist's limit the inside goes to an inner horizon and no bounce (READ, 725), against your 484. In four
   dimensions a twist grows by the same 1/r² (exact, Kerr).
-- **A mouth that begins 10 % out of round** is below all these after some 24 clocks (computed). What went in before lies
-  in a spoiled stretch. If the whole inside goes over as one wave (163, 724), that is part of it. Not worked.
+- **A mouth that begins 10 % out of round** is below all these after some 24 clocks, or 57 for a twist and a round turn
+  (computed; estimate, `CHECK-742.md`, part C). What went in before lies in a spoiled stretch. If the whole inside goes
+  over as one wave (163, 724), that is part of it. Not worked.
 - **The README's own light** (computed for a body, R16). *Turning at random:* a share of 7 × 10⁻²⁰ at the turn. Safe.
   *All turning one way, one ħ each:* 8,000 times too much. **Its net turning must stay below 1.2 × 10²³ ħ, one part in
   8,000.** Spin doesn't die away, so it adds up over the whole write. *Uneven arrival:* 10⁻²⁶, nothing.
+- **For a round turn the README's net turning must stay below 2.3 × 10¹⁸ ħ, one part in 4 × 10⁸** (exact rule,
+  `CHECK-742.md`, part C, and the board's own route in `planes_742.py`, P11). I had counted only the spin's share of the
+  falling speed. The shape goes by its square root, a r_h/r². QB is worked for a round inside, so this is the figure for
+  QB.
 - **So QB's round inside stands with lumps this small in it.** In the record's class (both mirrors) there is no twist at
   all (exact). That the quantum turn itself carries lumps over isn't shown: `STIRRED-734.md` has light growing 4 ×
   10⁸-fold there.
@@ -112,7 +118,8 @@ units.
 
 **Smooth?** Still lumps are rough at the face (exact, R10, R11): γ(γ+1) = d(d+2)/(1 + P), P = 8πG₅ r_h² × the holder's
 sideways pressure. The brief's rule is BB's, P = 0. It holds for test waves, *and for gravity's own even squashes with
-an even holder*. Lumps that move the holder itself aren't worked.
+an even holder*. For a true egg the holder must be told more: with a push along that stays minus the density, 2.70 takes
+the place of 2.37 (`CHECK-742.md`, part C). Lumps that move the holder itself aren't worked.
 
 | degree | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
@@ -145,7 +152,7 @@ an even holder*. Lumps that move the holder itself aren't worked.
 |---|---|---|
 | **today's mouth,** as it forms | no: a lump is gone in 20 to 120 clocks (computed) | no: it has a crease or a point (recalled) |
 | after | yes, by itself (exact), but for some 10⁻⁹ to 10⁻¹² (computed) | yes (recalled), but for a soft ridge (computed) |
-| **the bounce,** as it forms and after | **yes, to a number:** twist below 4 × 10⁻⁵, squash below 1 to 10 % (computed). White face: nothing may fall in (estimate) | faces as above; the turn yes (deduced) |
+| **the bounce,** as it forms and after | **yes, to a number:** twist below 10⁻⁹ for a round turn, 4 × 10⁻⁵ for no inner horizon; squash below 1 to 10 % (computed). White face: nothing may fall in (estimate) | faces as above; the turn yes (deduced) |
 | **the one face,** as it opens and after | **no** (exact). An even holder makes it so (exact). At position n nothing may fall in (estimate) | at the cut it can't be (exact); after, **no**: rough lumps and seams let light through with a finite push (computed) |
 
 A twist has a factor of 1 to grow by at the one face, and 5 × 10⁸ in the bounce. The one face asks for a holder and
@@ -156,10 +163,10 @@ quiet.
 faster than anything we could time. Only our own plane keeps it from being perfect: it leaves a faint ridge round the
 middle. Your two rulings, one exact energy and only the size needed, pick the round one, since it is the lightest for
 its bits. If the corridor is the bounce, round matters. An egg shape does little harm. But a slight twist gains weight
-five hundred million times over on the way to the narrow place, so no more than one part in 8,000 of the README's light
-may turn to one side over the other. If the corridor is the one face, it may have any shape, even a ring, and it is
-round only if what holds it presses evenly. Smooth isn't needed for either face. What the one face needs is stillness:
-nothing at all may fall in at position n's side.*
+five hundred million times over on the way to the narrow place, so no more than one part in four hundred million of the
+README's light may turn to one side over the other, if the narrow place is to stay round. If the corridor is the one
+face, it may have any shape, even a ring, and it is round only if what holds it presses evenly. Smooth isn't needed for
+either face. What the one face needs is stillness: nothing at all may fall in at position n's side.*
 
 ## 7. Settled, not settled, what broke
 - **Not settled:** what holds the one face, and lumps that move it; lumps through QB's quantum turn; how lumpy a leap is;

@@ -22,9 +22,11 @@ one sheet. *a* is its radius, *D* the gap, *t* a wall's thickness, a *clock* r_h
    position n with its own gravity isn't in our still bulk. So a neck fits a trip within our universe better.
 5. **659 disagrees with itself (exact).** Section 1 there: a closed angle, all rest places one point. Section 5: the
    field holds one handedness, by a mass that is minus on one side and plus on the other. A mass with one value at each
-   angle ends a full turn where it began, and then it holds as many of either hand. One of the two has to go. If the
-   handedness stays, the two sides are two different rest places. 694 section 5 ("its value is the same on both
-   sides") then falls too. *The rule of section 1 below holds either way.*
+   angle ends a full turn where it began, and then it holds as many of either hand. As written they clash (exact). *The
+   second hand (`CHECK-742.md`, part C, 2) finds three ways out:* the hand goes; or there are two rest places; or the
+   turn ends in the same place seen in a mirror, which keeps both (deduced, not worked). If the handedness stays, the
+   two sides are two different rest places. 694 section 5 ("its value is the same on both sides") then falls too. *The
+   rule of section 1 below holds either way.*
 6. **The runs are not our size.** Their radii go up to 24 t. Ours are 86 to 55,000 t. The threshold was carried up.
 
 ## 1. Kind: who can be joined to whom
@@ -124,7 +126,8 @@ With only the lower patch sent up, and no mirror put in, it hands its motion on 
 | 2.62 r_h, the widest a still sheet can reach | 19.4 sigma r_h^3 | 5 x 10^-8 | 8 x 10^-11 |
 | wider: a tube drawn out (estimate) | 4 pi r_h^2 D sigma | 2.55 E x D/l | 2.55 E x D/l |
 
-- **So the README's energy could do it** over any gap up to 0.39 l. The energy isn't the trouble. Holding it is.
+- **So the README's energy could do it** over any gap up to 0.39 l, for a tube that shuts at once. For a join that stays
+  it reaches 860 or 7,500 r_h (`CHECK-742.md`, part C). The energy isn't the trouble. Holding it is.
 - The closed piece weighs 2 x 10^-8 or 3 x 10^-11 of E. The ringing ball weighs 3 x 10^-12 E at the most.
 
 ## 5. Settled, open, and what broke

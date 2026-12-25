@@ -196,7 +196,9 @@ caught). *Mirror planes* = two walls whose field turns opposite ways. *Alike* = 
   Sep 2026, 2609.01733, READ (abstract)), to follow the core "due to the backreaction of matter". No solution yet.
 - **What the reading says to M's question.** The mathematics in print sorts them by one number and doesn't choose. What
   chooses is what one holds to: one exact energy, a round mouth, an inside (432): the bounce. No glow, one surface: the
-  one face, at twice the energy (exact), with bits in doubt (0.4), and touchy about lumps (C).
+  one face, at twice the energy (exact), with bits in doubt (0.4), and touchy about lumps (C). *[The board, after
+  `WHICH-742.md`: twice the energy is for one shape. Another weighs just E, with matter below nought round it. And
+  neither is chosen yet: `PLANES-MEET-742.md`, 2.]*
 
 ## E. A law that keeps a mouth cold (added by the board while the pages of 742 were checked)
 - **In print there is one.** Borissova, *Formation of extremal regular black holes*, Aug 2026, 2608.02908 (v2), READ (17
