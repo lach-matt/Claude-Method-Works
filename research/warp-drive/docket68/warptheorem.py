@@ -245,6 +245,8 @@ like sides, 9 PROVED on RL, 7 PROVED on QB and RL, 3 PROVED on MB and RL, 6 DEFI
 moves.]
 [Item 730: B10 joins, a law in which each cell has its own push (M: 'Yes'; TWO-GRAVITIES-729.md), with words in the
 grounds of QB, E1xs and E1x.  99 rows: 44 PROVED, the rest as at 726.]
+[Item 733: three sentences in the ground of QB (M: 'Yes, add all three sentences to row QB'; QUBITS-AND-BIRTH-730.md and
+BOTH-ENDS-732.md).  No status moves.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -3090,6 +3092,15 @@ CURRENT_BASIS["QB"] += (".  As proved, both its sides have one law and one const
 for _k in ("E1xs", "E1x"):
     assert CURRENT_BASIS[_k].count("in the record's law (728)") == 1
     CURRENT_BASIS[_k] = CURRENT_BASIS[_k].replace("in the record's law (728)", "in 659's law (728)")
+# [Item 733] M: "Yes, add all three sentences to row QB" (M-WORDS-732): one of 730 and two of 732
+# (QUBITS-AND-BIRTH-730.md; BOTH-ENDS-732.md section 7; common_middle.py, both_ends.py, clock_field.py).
+CURRENT_BASIS["QB"] += (".  That one push belongs to the push's own clock: if the bulk's own gravity is a quantum number "
+                        "and is the clock (assumed), the bounce holds with a push put in on each side (732).  A bounce "
+                        "that loses nothing doesn't make the two outsides share more.  It carries: half of a pair that "
+                        "goes through still shares with the half that stayed, one bit a carrier at most, the glow left "
+                        "out (730).  Light that goes straight through, by the face found at 725, makes position n's hole "
+                        "lighter by what ours gains, the glow and what the bounce stirs up left out, so the two masses "
+                        "keep one sum; what sets it isn't derived (732)")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [
@@ -3343,7 +3354,9 @@ def lemma_selftests():
               # item 728
               "corridor_exact8.py",
               # item 730
-              "push_law.py", "two_gravities.py"):
+              "push_law.py", "two_gravities.py",
+              # item 733
+              "common_middle.py", "both_ends.py", "clock_field.py"):
         mod = _load(os.path.join(HERE, "lemmas", f), "wt_" + f[:-3])
         with contextlib.redirect_stdout(io.StringIO()):
             out[f] = mod.selftest()

@@ -184,6 +184,10 @@ def s7(mut=False):
 CHECKS = [("S1", s1), ("S2", s2), ("S3", s3), ("S4", s4), ("S5", s5), ("S6", s6), ("S7", s7)]
 
 
+def selftest():
+    return all(fn()[0] for _, fn in CHECKS)
+
+
 def main():
     if "--mutants" in sys.argv:
         got = [(n, not fn(True)[0]) for n, fn in CHECKS]

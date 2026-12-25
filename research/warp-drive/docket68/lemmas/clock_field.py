@@ -400,6 +400,10 @@ MUTANTS = [("the law in q and not its square", lambda: k1(power=1)),
            ("the clock's spread twice as wide", lambda: k10(coef_mut=2.0))]
 
 
+def selftest():
+    return all(fn()[0] for _, fn in CHECKS)
+
+
 def main():
     if "--mutants" in sys.argv:
         caught = 0
