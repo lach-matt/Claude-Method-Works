@@ -21,6 +21,9 @@ one side's horizon. N is the bits a face holds, its area over 4 G5. *The least w
   ell (estimate). For light on our plane it isn't worked out.
 - **Route B isn't in QB as proved.** QB's two sides have one law, with the bulk's constant kept. B joins two worlds and
   shifts that constant. Losing nothing allows it. Nothing here selects it.
+  *[Item 732 (`CLOCK-732.md`, 2 and 3): that holds on the clock of the bulk's constant. There a shift reads the clock,
+  as the charge of a wall met at the middle would. On the clock of the bulk's own gravity each side may have its own
+  push, if that gravity is a quantum number. Still nothing selects it but 689.]*
 - The wall is thin and round. The README's reflection is worked for a plain wave, not for light on our plane.
 - The plane's meeting with the wall is worked locally, as in flat space.
 - The route B sums are for one mass at a time, as QB's are (READ, 273 and QB's five theorized steps).

@@ -172,6 +172,8 @@ under time reversal, and conjugate to a constant of the vacuum action.
   xi0_out = chi'(k) - xi0_in. In mass: **mu_out = k^2 chi'(k)/9 - mu_in.** Each member has a pivot mass
   k^2 chi'(k)/18 and reflects masses about it. No member keeps the mass of every state. The member
   chi(k) = -18 mu/k keeps the mass mu at every k.
+  *[Item 732 (`TIE-732.md`, 1): no extension of any kind keeps the mass of every state, not only none of this
+  family.]*
 - **So.** Parts 3, 4 and 5 hold for every member with beta replaced by \<chi'\>, on the state that is
   time-symmetric for that member. Part 2 needs one real number of the member: chi'(k_c) = 18 mu/k_c^2. That
   number is the same statement as "the state is time-symmetric" (L8). It is 273 (a) read as a condition on the
@@ -209,8 +211,11 @@ family" as a choice. What stays: that time is of that kind at all, and the one n
 - The quantum theory in York time K. Only the classical facts and the two turns through the bounce are here.
 - For extensions outside L5's family, that every state ends wholly white. The norm formula gives it whenever the
   extension's spectrum is purely the continuous one of L4; that was not proved for a general U.
+  *[Item 732 (`CLOCK-732.md`, 5): it holds for every one of them. The inside is one unbroken line.]*
 - Whether (i) can be derived. Theorem C says what would have to be shown: that Lambda is a quantum variable.
 - Parts 3 to 5 in the Newton clock: Theorem D gives the reflection and the least sphere there, not \<xi\>.
+  *[Item 732 (`CLOCK-732.md`, 3): part 3, two horizons only, holds in it, if each side has one exact mass, and for
+  unlike pushes as well. Parts 4 and 5 aren't worked with numbers.]*
 - Gotay and Demaret's paper was not read. Their definitions are recalled.
 
 **What each finding would change in the register.** Nothing changes status. QB stays COMPUTED-THEORIZED and the

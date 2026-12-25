@@ -40,6 +40,8 @@ hole. *d(n)* is your place with half our G.
    universes born in pairs.
 2. **The hand-over isn't what our quantum bounce was proved to do.** As proved, both its sides have one law and one push.
    A join to a side with another push is allowed, and nothing selects it but 689.
+   *[Item 732 (`BOTH-ENDS-732.md`): the limit to one push belongs to one of the bounce's two clocks. With the bulk's
+   own gravity as the clock, assumed a quantum number, the bounce holds with a push of its own on each side.]*
 3. **Whole steps aren't derived.** That all steps are alike needs one kind of wall, which is an assumption.
 4. **The law is finely tuned, for every push at once.** One ordinary extra term would spoil every flat plane.
 5. **The reach has a ceiling.** A push can be at most 9 times ours, if our heavy field's strength is one (estimate).

@@ -129,6 +129,10 @@ Y^2 = (2k/3)(T0 - T).
   the boundary condition gives xi0(-k) + xi0(k) = chi'(k). So xi0_out = chi'(k) - xi0_in, and the mass is kept if and
   only if xi0_in = chi'(k_c)/2 -- the time-symmetric state of (H5). An asymmetric state changes it (bounce_qm Q6;
   bounce_close C3: 70 in, 130 out, made at the bounce), which 386 (only information crosses) and 183 exclude.
+  *[Item 732 (`BOTH-ENDS-732.md`, section 4): the 130 isn't made at the bounce. The rule keeps the two masses' sum,
+  200 here, and light that goes straight through does the same: our hole gains what position n's gives up. Then each
+  universe keeps its own total, and nothing here goes against 386. The glow is left out. What sets the sum isn't
+  derived; (H5) sets it to twice ours.]*
 - *No net energy.* <Y>'(0) = 0 by evenness, so m_eff(0) = <Y>(0), about 3e-6 mu: the quantum region carries the whole
   mass as negative effective energy and returns it in full -- 273 (c)'s pairing.
 
@@ -215,6 +219,10 @@ transition5q, the candidate theory's effective geometry, agrees at x_b = 1 (boun
   extension keeps k², the hole's own scale along z. The state is the time-symmetric one, the record's 273 (a): one real
   number. Proved: every clock of that kind forces the reflection (`BOUNCE-CLOCK-725.md`, Theorem D). It read: "The
   record requires a slow clock (L14). The bulk's clock is one. The family of L5 is a choice among unitary extensions."
+  *[Item 732 (`CLOCK-732.md`): of the two, the bulk's gravity (Newton's constant there) is the one that lets the two
+  sides have a push of their own. On the bulk's constant, which the push sets, both sides have one. And every
+  extension, not only those that keep k², takes a state from wholly here to wholly there, with nothing that stays at
+  the middle.]*
 - **The whole inside as one.** *[Named at item 726.]* QB is worked for one cell along z, and so has one wave for the
   whole inside. Near the bounce a body's README lies over some 10⁴² patches that can't signal one another. Each is
   reflected. That they go over as one is M's 163 and 724, taken as given.

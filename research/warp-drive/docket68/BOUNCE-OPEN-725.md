@@ -104,13 +104,13 @@ say "no singularity on the passage" mean the first. They should say so.
 | | What | What it needs |
 |---|---|---|
 | 1 | quantum mechanics where nothing has been tested | nature's. Two new papers reach the same bounce by other ways |
-| 2 | the white hole's mass equal to ours | a proof in place of 273's mirror |
-| 3 | the README as one wave, or patch by patch | a sum with places along the line in it. Nobody has one |
+| 2 | the white hole's mass equal to ours | a proof in place of 273's mirror *[Item 732 (`BOTH-ENDS-732.md`): nothing in the bounce asks for equal masses. With light going straight through it keeps their sum. So the question is what sets the sum.]* |
+| 3 | the README as one wave, or patch by patch | a sum with places along the line in it. Nobody has one *[Item 732 (`CLOCK-732.md`): the patches share one number and one clock. That is a first step to "as one". They needn't share one k.]* |
 | 4 | which outside, once the hole glows | a sum with the glow in it. Nobody has one |
 | 5 | what sets the place of the bounce | a number no test bounds. No row needs it |
 | 6 | the README's map, run at a body's size | it was run on another theory's inside, for much smaller holes. A long sum |
 | 7 | what is left here afterwards | on QB whatever falls in later goes over too. The closing rows keep it here. They clash |
-| 8 | the energy on both sides | that our energy stays (336) and position n has its own (240), shown on QB's sums |
+| 8 | the energy on both sides | that our energy stays (336) and position n has its own (240), shown on QB's sums *[Item 732: half answered, on QB's sums and without the glow. Each universe keeps its own total; ours gains what fell in, and position n's hole pays for what comes out.]* |
 | 9 | the large hole | its inside was never computed, and its two faces may be unlike |
 | 10 | the magnetic charges | two estimates say that they don't upset the bounce (`ROWS-676.md`, 5; a skeptic's, 5 parts in 10¹⁰). No proof |
 | 11 | QB has had no outside reader | one full check by somebody who didn't write it |

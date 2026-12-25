@@ -365,6 +365,10 @@ each carries. For each, what is missing is named, and so is what would supply it
    far too little where a body is, and the corridor itself, which carries. No wave that travels gets over a horizon,
    of light or of sound. By a first count, a hole with room for about four READMEs would need nothing shared
    beforehand.]*
+   *[Item 732 (`BOTH-ENDS-732.md`): two things belong to both positions in the bounce. The bulk's own gravity: the
+   sharper its value, the more the bounce is here and there at once, and with it as the clock the two sides may have
+   unlike pushes. And the sum of the two holes' masses: what ours gains, position n's gives up. Neither holds the
+   README.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

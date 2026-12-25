@@ -162,7 +162,23 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 731 (how two qubits come to share; two universes born inside one hole; travelling and
+**Where it stands, at item 732 (what ties both positions together in the bounce).** You asked to look at the QB again,
+for something that sits at both positions, or ties them together, in a superposition (`BOTH-ENDS-732.md`).
+- **Two things belong to both at once.** Neither is an object at the middle. That they are what you had in mind is the
+  board's guess.
+- **The bulk's own gravity.** The sharper its value, the more the bounce is here and there at once, half and half. A
+  spread of values lets it go over. With it as the bounce's clock each side may have its own push, so 729's limit is
+  lifted, if that gravity is a quantum number (assumed).
+- **The sum of the two holes' masses.** Light that goes straight through adds to our hole what it takes from position
+  n's. So each universe keeps its own total, and nothing in the bounce asks for equal masses. The glow is left out.
+- **Your 111 has "one energy read from two sides".** It may be that sum. The record has it as the README since 240.
+- **One moment runs from us, through the bounce, to position n.** On it our part still falls while theirs already
+  rises. So the bounce is also a place, and not only a time.
+- **One clash is sharper:** position n's hole pays for the light that comes out, and 111 wants its energy for the
+  build.
+- **Put to you:** two sentences for QB, beside the one of 730.
+
+**Where it stood at item 731 (how two qubits come to share; two universes born inside one hole; travelling and
 standing waves).** You said yes to 729's words and to working out the birth, asked for a look at how a quantum
 computer lately entangled two qubits, and then asked whether sound can touch two positions at once if light can't.
 - **Row B10 is in,** the law in which each cell has its own push, with the words for QB, E1xs and E1x. 99 rows, 44
@@ -3526,6 +3542,22 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Item 732: what ties both positions together in the bounce** (`BOTH-ENDS-732.md`; `both_ends.py` 7/7, mutants 7/7;
+`bounce_tie.py` 11/11, 11/11; `clock_field.py` 12/12, 12/12; `lit_732.py` 16/16, 10/10). Three helpers. A skeptic read
+it twice.
+- **M-QB-AGAIN, M-SOMETHING-TIES-BOTH.** The board's first answer was one mass seen at both ends (Kuchar 1994, READ,
+  carried to five dimensions exactly). That is right for a moment that doesn't go through the bounce. Through it, with
+  light going straight on, the sum is kept and not each mass.
+- **No rule on the inside alone keeps every hole's mass** (exact, `TIE-732.md`). No such proof was found in print.
+- **The joint can be written away.** Every self-adjoint extension is one unbroken line, with no state at the middle
+  (exact, `CLOCK-732.md`). This closes a point left at 725.
+- **B10's field is Henneaux and Teitelboim's clock in an empty bulk** (exact). Near our plane, in a small hole, most
+  of it is the plane's (estimate).
+- **Read at source for it:** 19 papers by a helper, and Kuchar, Harlow and Jafferis, Hajicek and Kiefer, Bodendorfer
+  and others, Cramer and others, MacLean and others by the board.
+- **The skeptic's largest finds:** M's 111 (b) had been left out, the sum rule stands on the face of 725, and QB
+  allows many rules of which light picks one kind.
 
 **Items 730 and 731: how two qubits come to share; two universes born inside one hole; sound and light**
 (`QUBITS-AND-BIRTH-730.md`, `SOUND-731.md`; `common_middle.py` 12/12, mutants 5/5; `qubit_share.py` 15/15, 5/5;
