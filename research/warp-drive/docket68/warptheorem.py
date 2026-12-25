@@ -249,6 +249,8 @@ grounds of QB, E1xs and E1x.  99 rows: 44 PROVED, the rest as at 726.]
 BOTH-ENDS-732.md).  No status moves.]
 [Item 735: QB says what it leaves out, I1 how many bits have to be shared, and H1, I1 and clause (H) the flutter with
 light alone (M: 'Yes, add those corrections'; TWO-PICTURES-734.md section 6).  No status moves.]
+[Item 741: QB names a published rule the bounce has to get past (M: 'Yes, add Wall's rule to QB'; HOLDING-738.md
+section 1).  No status moves.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -3111,6 +3113,12 @@ CURRENT_BASIS["QB"] += (".  QB is worked for an empty hole.  What its turn stirs
                         "white hole that lasts through the README's release isn't shown (734)")
 CURRENT_BASIS["I1"] += (".  With light alone, and the hole at the README's size, the bits that have to be shared "
                         "beforehand are as many as the glow's, 1.9 to 4.0 N, and not N (734)")
+# [Item 741] M: "Yes, add Wall's rule to QB" (M-WALL-IN-QB): HOLDING-738.md section 1, WORM-736.md; Wall 2010
+# (1010.5513, READ).
+CURRENT_BASIS["QB"] += (".  A published rule, widely believed and not proved in general, says that a horizon's room and "
+                        "the bits outside it, taken together, never fall.  If it holds, there is no passage between two "
+                        "universes, this one included (Wall 2010).  So the bounce has to get past it, by quantum "
+                        "gravity beyond small corrections, and that isn't shown (736, 741)")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [
