@@ -3115,10 +3115,11 @@ CURRENT_BASIS["I1"] += (".  With light alone, and the hole at the README's size,
                         "beforehand are as many as the glow's, 1.9 to 4.0 N, and not N (734)")
 # [Item 741] M: "Yes, add Wall's rule to QB" (M-WALL-IN-QB): HOLDING-738.md section 1, WORM-736.md; Wall 2010
 # (1010.5513, READ).
-CURRENT_BASIS["QB"] += (".  A published rule, widely believed and not proved in general, says that a horizon's room and "
-                        "the bits outside it, taken together, never fall.  If it holds, there is no passage between two "
-                        "universes, this one included (Wall 2010).  So the bounce has to get past it, by quantum "
-                        "gravity beyond small corrections, and that isn't shown (736, 741)")
+CURRENT_BASIS["QB"] += (".  A published rule, widely believed and not proved in general, says that a horizon's room "
+                        "and the bits outside it, taken together, never fall, for the horizon of anyone far away too.  "
+                        "If it always holds, nothing passes between two universes, by this bounce or otherwise (Wall "
+                        "2010).  So the bounce has to get past it: the rule itself would have to fail, and a quantum "
+                        "place inside the hole isn't enough by itself.  That isn't shown (736, 741)")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [

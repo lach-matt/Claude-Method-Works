@@ -106,6 +106,8 @@ There are two exact families of it (`ONE-SURFACE-5D-726.md`). One is the early e
   to grow with it. Held fixed, it would last 5 x 10^10 clocks.
 - **Without glow, two other things need a new answer.** Today the glow holds our hole at its size while light is fed
   in, and afterwards the glow closes our face (336).
+  *[Item 741 (`OPENING-741.md`, 5): how the one face closes is still not worked. A cut run backwards needs a closed
+  piece of space at hand.]*
 
 **There is a second published form (new to the record).** The first Einstein-Rosen bridge, read one way, is also a
 single surface, black from one side and white from the other. It keeps the glow. So its white side is wrecked as soon

@@ -110,6 +110,8 @@ where the record has 66; T21 to T23).
   pull (section 5), so r_h grows. With a held fixed the white side ends after about 5e10 clocks (some 5e10 bits out;
   estimate, inside the family). That is better than 66 clocks by nine powers and short of the write by 15 to 18.
 - What a does while the README passes is set by the throat's matter. Nothing in the record says. OPEN.
+  *[Item 741 (`OPENING-741.md`, 4): if it stays the same, no energy goes through in sum (exact). Then as much energy
+  below nought has to go with the README's light.]*
 
 ## 4. The price
 

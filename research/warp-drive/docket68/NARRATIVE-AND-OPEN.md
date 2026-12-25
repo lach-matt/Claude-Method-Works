@@ -382,6 +382,11 @@ each carries. For each, what is missing is named, and so is what would supply it
    settled when it witnesses itself. The mathematics goes part of the way. Missing: what makes the sharing build, how
    it opens a way through, and what carries the README's state over. A rule of 2010 stands against any passage between
    two universes.]*
+   *[Item 741 (`OPENING-741.md`, `EXISTENCE-741.md`): Wall's rule is in row QB. The sharing builds first, and the
+   corridor opens at full size once it is full. What fits most of M's rulings is a leap: what joins us before is
+   entanglement (686), and no smooth motion of our space by itself can begin a way through (exact). Two sheets that
+   meet in a larger bulk can, as a shape. What the leap takes and leaves is exact; its cause is missing. Ours is a
+   kind that no list of holes has a class for. A theory of its existence has a frame, and it isn't shown to exist.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

@@ -74,10 +74,14 @@ link; B1, B2):
   282, which has no faces. When the sharing is full, the corridor opens, whole. That fits 162 and 282. It bends 740,
   since nothing forms until the building is over, and the tension that a throat asks for comes only once there is a
   throat. Which gives way is yours.
+  *[Item 741 (`OPENING-741.md`): M ruled it so, the sharing first and then the opening at full size. With 686 what
+  fits is a leap: no smooth motion of our space by itself can begin a way through (exact).]*
 - **What opens then has to be the one surface, and not the still bridge,** if anything is to go through. Nothing here
   makes the step from one to the other. They are two shapes, one with a glow and one without.
 - **Row I1 has a write use up 1.9 to 4.0 N shared bits.** So N at the opening isn't enough. The rest has to be at hand
   outside the hole, or be made while the write goes on.
+  *[Item 741 (`OPENING-741.md`, 5): that many go to make up for the glow. One cold face has none. So there N is
+  enough, as long as it stays cold.]*
 
 ## 3. The corridor as a warp bubble (exact, P1 to P3)
 
@@ -167,6 +171,7 @@ with q going from nought to a right angle.
   makes it, and when it is full the one surface opens at the README's size and closes after the README. That it is full
   first, and that it is the one surface, are ours. The one surface goes against your 432 (2), since it has no inside to
   hold the README whole. None of it is worked in time yet.
+  *[Item 741: worked, as far as geometry goes, in `OPENING-741.md`.]*
 - **What could hold the one surface while the README goes through** is still open (`THREE-VIEWS-736.md`, 5). By 738 it is
   the sharing. In amounts the nearest is gravity's own leak out of the bulk. What the two have to do with one another
   isn't known.
