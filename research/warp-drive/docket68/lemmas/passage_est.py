@@ -55,6 +55,7 @@ propagation of a quantum field on a globally hyperbolic background.
   Q6 (computed; estimate in its quantum count; worded at 489, F8) The face's size at balance holds in the mean, not at
      every instant: it fluctuates by about sqrt(n) quanta's worth, 1.3e8 bits of 2.74e15 at the example README (4.6e-8),
      and the inflow must match P_H to 1/N (3.6e-16) for the drift over the write to stay below one bit.
+     [Item 735: with light alone it is 2.7e8 bits (write_massless W6; SMALL-734.md 4).]
      [Item 542, D5: the balance is an unstable equilibrium -- P_H goes as 1/M in five dimensions, so a departure grows
      at P/M, one e-fold per two lives.  Over the write, (1 + b) lives, x = (1 + b)/2 = 0.503: a constant mismatch drifts
      (e^x - 1)/x = 1.30 times what the count above gives, and the random walk's spread sqrt((e^2x - 1)/(2x)) = 1.31

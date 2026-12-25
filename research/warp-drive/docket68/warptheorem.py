@@ -42,8 +42,8 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  wavelength it settles to that member -- proved at the large end (SETTLE), at the small computed with
                  its proof theorized (SETTLEs) (542, M-GAPS-EXPAND);
   (H) HOLDING    its horizon holds the README: 2 pi^2 r_h^3 = 4 N ln2 l5^3 at the small end (C2 verified), 4 pi r0^2 =
-                 N A_bit at the large -- exactly once written, in the mean during the write (1.3e8 bits of 2.74e15,
-                 passage_est Q6);
+                 N A_bit at the large -- exactly once written, in the mean during the write (2.7e8 bits of 2.74e15
+                 with light alone, write_massless W6; it read 1.3e8, passage_est Q6, till 735);
   (O) ONE WAY    the passage is one object -- our black-hole face, 273's quantum bounce (the reflection
                  unitarity forces at r = 0, bounce_qm; its effective geometry transition5q's transition surface),
                  position 2's white-hole face (270,
@@ -247,6 +247,8 @@ moves.]
 grounds of QB, E1xs and E1x.  99 rows: 44 PROVED, the rest as at 726.]
 [Item 733: three sentences in the ground of QB (M: 'Yes, add all three sentences to row QB'; QUBITS-AND-BIRTH-730.md and
 BOTH-ENDS-732.md).  No status moves.]
+[Item 735: QB says what it leaves out, I1 how many bits have to be shared, and H1, I1 and clause (H) the flutter with
+light alone (M: 'Yes, add those corrections'; TWO-PICTURES-734.md section 6).  No status moves.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -1145,9 +1147,9 @@ NOTE_489_F6 = ("  [Item 489, F6] The two faces' equal mass, which this row uses,
                "sectors of the transition (415's P1-P3, effective field theory's premises, with P4, M's 405) -- a "
                "computed solution consistent with established physics (441 (1)), not derived as nature's: with a "
                "relative coefficient pair m_WH/m_BH = l_c^2/l_b^4 (transition5r R5)")
-NOTE_489_F8 = ("  [Item 489, F8] During the write the face holds its size in the mean: it fluctuates by 1.3e8 bits of "
-               "2.74e15 (4.6e-8) and the inflow must match P_H to 1/N = 3.6e-16 (passage_est Q6); exactly once the "
-               "write is done")
+NOTE_489_F8 = ("  [Item 489, F8] During the write the face holds its size in the mean: it fluctuates by 2.7e8 bits of "
+               "2.74e15 (9.8e-8) in a write with light alone (write_massless W6; item 735: it read 1.3e8, passage_est "
+               "Q6), and the inflow has to match P_H (SMALL-734.md, 4); exactly once the write is done")
 NOTE_489_F9 = ("  [Item 489, F9] Exactly one static (J = 0) corridor: the round delivery carries no angular momentum "
                "and the inflow's random spin is a/r_h = 7.6e-8; at one N a spinning hole carries more energy, 1.021 "
                "to 4.061 E at a/R = 0.25 to 2, without bound (scope C1; Gibbons-Ida-Shiromizu, READ)")
@@ -3101,6 +3103,14 @@ CURRENT_BASIS["QB"] += (".  That one push belongs to the push's own clock: if th
                         "out (730).  Light that goes straight through, by the face found at 725, makes position n's hole "
                         "lighter by what ours gains, the glow and what the bounce stirs up left out, so the two masses "
                         "keep one sum; what sets it isn't derived (732)")
+# [Item 735] M: "Yes, add those corrections" (M-WORDS-734): TWO-PICTURES-734.md section 6, 1 to 3
+# (stirred.py, check_stir.py; wide_room.py; small_owed.py).
+CURRENT_BASIS["QB"] += (".  QB is worked for an empty hole.  What its turn stirs up in light and the other fields is "
+                        "left out.  On its mean shape, and counting only light well below the bulk's Planck energy, "
+                        "position n's hole would lose 2 parts in 100 million of its energy to it in each clock.  So a "
+                        "white hole that lasts through the README's release isn't shown (734)")
+CURRENT_BASIS["I1"] += (".  With light alone, and the hole at the README's size, the bits that have to be shared "
+                        "beforehand are as many as the glow's, 1.9 to 4.0 N, and not N (734)")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [
@@ -3356,7 +3366,9 @@ def lemma_selftests():
               # item 730
               "push_law.py", "two_gravities.py",
               # item 733
-              "common_middle.py", "both_ends.py", "clock_field.py"):
+              "common_middle.py", "both_ends.py", "clock_field.py",
+              # item 735
+              "stirred.py", "wide_room.py", "small_owed.py"):
         mod = _load(os.path.join(HERE, "lemmas", f), "wt_" + f[:-3])
         with contextlib.redirect_stdout(io.StringIO()):
             out[f] = mod.selftest()
