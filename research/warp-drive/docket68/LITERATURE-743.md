@@ -134,6 +134,31 @@ shape function, and that "precludes the description of wormholes" (2608.02771).
 - For the hole at the large ℓ (0.15 GeV hot) only light, electrons and neutrinos are sure: then gravity waves carry 6 %,
   by number 2 to 3 %. With mirrored sides about half [rec]. No table was found for a cold or a law-held hole.
 
+## F. The two weights of a way through that gravity alone holds
+Searched by the board after `LAW-743.md` came up with its rule (N₁ dE₁ + N₂ dE₂ = 0). *Nobody states the rule in general
+as far as I found. Every worked case obeys it* (own check: `lemmas/both_weights_743.py`).
+- **Opposite, exactly.** Dotti, Oliva and Troncoso 2006, hep-th/0607062, READ (whole): a still, smooth way through held
+  by a law of gravity in five dimensions and nothing else. Eq. 8 gives the two weights as ± the same number. "the mass
+  of the wormhole appears to be positive for observers located at ρ₊, and negative for the ones at ρ₋, such that the
+  total mass always vanishes". It has no flat outside. Correa and others 2008, 0805.1513, READ (extract), say the same
+  of the whole family.
+- **Fixed by the law.** Gravanis and Willison 2007, gr-qc/0701152, READ (most): "shells of nothingness". There both
+  weights can be above nought, but m₊ + m₋ = 2 in units of the law's own number. So one side gains what the other loses.
+  The size is free. Their own word for the law: "is not a physical theory".
+- **Equal on both sides, and still no way round it.** Alonso-Bardaji, Brizuela and Vera, 2112.12110, READ (whole): a
+  bounce with "two asymptotically flat exterior regions of equal mass", held by a law with no matter, black here and
+  white there. It is the nearest thing in print to row QB's bounce as one law. *By us (exact):* on the common clock the
+  law counts +m on one side and −m on the other. Ordinary light laid down on the far side makes the weight felt there
+  *less*. In the paper before it (2106.07595, READ (extract)) the turn "can be understood as a time-reversal surface".
+- **With a field of its own.** The ghost's wormholes: "the two masses have opposite signs" (0906.0420, READ (extract)).
+  A field tied to the bend can give two weights above nought (Sushkov and Korolev 2011, 1111.3415, READ (extract)).
+  There the field's far values differ on the two sides, and that is a charge that runs through: the way out that the
+  rule names.
+- **And matter brings the bad place back.** Bojowald, Duque and Hartmann, 2412.18054, READ (extract): in the laws of
+  that bounce "generic collapse in this setting is shown to imply a physical singularity that removes the bouncing
+  behavior seen in vacuum". *Against QB:* its bounce asks for an empty inside, and here is a worked law in which matter
+  undoes it.
+
 ## Not found, not read, what broke
 - **Not found:** a law cold at every weight with a second outside; the lumps of 2608.02908's law; a cold white hole's
   end; the glow at a triple nought; one light cone together with a stopped pile-up. *Not found is no proof.* Some 50
