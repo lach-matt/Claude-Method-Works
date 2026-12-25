@@ -38,15 +38,19 @@ matter*: what light feels as less than nought. *S* = 1.7e28.
 | planes with a negative offset (Karch and Randall) | in part | light passes, D fixed. Not ours: our offset is positive | recalled; READ 685 |
 | a bulk of its own | yes | **no. There is nothing for the sheets to move in** | exact |
 
-**Why, in plain steps (C2).** Beside a plane that holds its own gravity, space shrinks both ways. So a flash sent from
-all of plane n closes in from the start. Ordinary matter only helps it close. By depth l at the latest each ray is
-overtaken by others, and is no longer the first light anywhere (exact). Now suppose all ways to us led through one
+**Why, in plain steps (C2; mended by the second hand, `CHECK-742.md` part A).** Beside a plane that holds its own
+gravity, space shrinks both ways. So a flash sent from all of plane n closes in from the start. Ordinary matter only
+helps it close. Before its own length reaches l each ray is overtaken by others, and is no longer the first light
+anywhere (exact). If a neck was always there, plane n has a rim at its foot, and light from a rim doesn't close in. Then
+one puts a shallow cap over the foot, and the capped plane does (computed). Now suppose all ways to us led through one
 bounded place, a neck or two fingertips. Then the first light at a far spot of ours would have come along our plane, for
-as long a way as our plane goes, and would still have to be the first. It can't be. So none gets out to us (deduced;
-assumed: far away the planes are quiet and apart, and one moment settles the next).
+as long a way as our plane goes, and would still have to be the first. It can't be. So none gets away to us (deduced;
+assumed: far away the planes are quiet and apart, and one moment settles the next). What is shut is the place and not
+the neck: two such planes can't be near each other at all, outside a hole of the bulk.
 
-**What it would take (exact, C5).** Every ray across must meet odd matter adding up to -sigma or less: one whole plane's
-push, turned round. That is why the bounce or the one face needs its own price in the bulk (741's -pi E).
+**What it would take (exact, C5).** Every ray that gets away to us must meet odd matter adding up to -sigma/2 or less,
+half a plane's push turned round. One that lands square on our quiet plane, in the colour it left with, must meet -sigma
+(`CHECK-742.md`, N8). That is why the bounce or the one face needs its own price in the bulk (741's -pi E).
 
 **How far off n is.** If the planes are to miss each other over the whole sky, D is at least 0.11 um / 1.5 mm (163 / 143
 l) with no hole, and 59 nm / 0.83 mm with the largest hole the sky allows. The face is then 23 s / 48 min away for light
@@ -76,8 +80,8 @@ columns are one finger, D deep, with straight walls, an upper figure: (8/pi)(1 -
 
 | D | 0.1 r_h | 1 r_h | 2.62 r_h | 1000 r_h | 0.50 l | very long |
 |---|---|---|---|---|---|---|
-| cost / E, l = 0.667 nm | 6.0e-10 | 1.3e-8 | 5.0e-8 | 3.2e-5 | 1 | 2.5 |
-| cost / E, l = 10.607 um | 9.3e-13 | 2.0e-11 | 7.8e-11 | 5.0e-8 | 1 | 2.5 |
+| cost / E, l = 0.667 nm | 8.1e-11 | 8.0e-9 | 5.0e-8 | 3.2e-5 | 1 | 2.5 |
+| cost / E, l = 10.607 um | 1.3e-13 | 1.2e-11 | 7.8e-11 | 5.0e-8 | 1 | 2.5 |
 
 So nearby, cost is no obstacle: E has 10^7 to 10^10 times what is needed. The place is the obstacle, not the price.
 
@@ -148,10 +152,13 @@ together. The still neck, its cost, its fall, its field-held twin, the leap's nu
 
 **Not settled.**
 - The bulk's own cut: what makes it, and its action. This is now the whole question.
-- Quantum odd matter in the bulk between: how near -sigma it can come at such distances.
-- Planes with a gravity term of their own (673), and other laws of gravity in the bulk. C2 isn't shown there.
+- Quantum odd matter in the bulk between is settled since: at D = r_h it gives 6e-21 / 4e-18 of sigma at the most
+  (`CHECK-742.md`, N9).
+- Other laws of gravity in the bulk. C2 isn't shown there. (A gravity term of the plane's own, 673, is too small by 800
+  times or more, `CHECK-742.md`, N13.)
 - The field-held neck: known particles in 1e24 to 1e28 T, and whether it can form.
-- The proof of C2 for any shape is mine and new to the record. It wants a second hand.
+- The proof of C2 for any shape is new. A second hand proved it by another route, with the assumptions named. Nobody
+  outside has read it.
 
 **What broke.** I first had 685's rule as enough for fingers: it isn't, a fingertip doesn't close light in, and the
 proof had to start from a whole quiet plane. I first took the neck to be flatly impossible to hold: a field holds it. I

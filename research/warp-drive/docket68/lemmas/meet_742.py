@@ -11,7 +11,8 @@ COMPUTED HERE (own code; no script of the record is imported)
       Light that comes to us through ONE bounded place would have to stay on the front for as far as our plane goes.
   C3  (exact) two quiet like planes in an empty bulk cut each other on a sphere l sqrt(e^(D/l) - 1) from the near place
   C4  (computed) planes that shrink can meet inside a common hole, only faster than c/l; ours, that grow, can't
-  C5  (exact) what light would need between them: null energy of -sigma or less along every ray
+  C5  (exact) what light needs between them to land square on ours: null energy of -sigma or less.  To get away along
+      our plane -sigma/2 is enough (noway_742.py N8)
   C6  (exact) in a still bulk a second plane of positive push has another bend behind it: no neck fits
   C7  (exact, test sheet) a finger as wide as the README: (8/pi) E (1 - e^(-D/l)); shallow ones by the least sheet
   C8  (exact) the still neck: a = 0.3814 D, 10.98 sigma a^3 above two flat sheets
@@ -163,8 +164,8 @@ def c5(mut=False):
     # 6/(k5 l) is sigma: k5 = 8 pi G l/c^4
     l = CASES[0][1]; ok = ok and abs(6 / (8 * math.pi * G * l / C ** 4 * l) / sigma(l) - 1) < 1e-12
     patch = [4 * math.pi / 3 * r ** 3 * sigma(l) for _, l, r in CASES]
-    return bool(ok), "for light to cross, every ray must meet -sigma or less (%s J/m^3): one plane's push turned " \
-        "round " \
+    return bool(ok), "light that lands square on a quiet plane must meet -sigma or less (%s J/m^3): a plane's push " \
+        "turned round " \
         "(least here %.2f of 6); over a README-wide patch -%.1e / -%.1e J" % (
             two(lambda l, r: -sigma(l)), -max(vals), *patch)
 
@@ -182,7 +183,7 @@ def c6(mut=False):
 # ---------------------------------------------------------------- cost and neck
 # two fingers with a flat tip of radius a, together D deep: least sheet
 def dimple(D, a=1.0):
-    h = lambda c: c * quad(lambda u: 2 * u / math.sqrt(max(((a + u * u) / c) ** 4 - 1, 1e-300)), 0, np.inf)[0]
+    h = lambda c: quad(lambda u: 2 * u / math.sqrt(max(((a + u * u) / c) ** 4 - 1, 1e-300)), 0, np.inf)[0]
     c = brentq(lambda q: 2 * h(q) - D, 1e-6, a * (1 - 1e-12)) if D < 2 * I3 * a * (1 - 1e-9) else a
     def g(u):
         r = a + u * u; q = math.sqrt(max(1 - (c / r) ** 4, 1e-300))
@@ -196,6 +197,7 @@ def c7(mut=False):
     tube = sp.integrate(4 * sp.pi * r ** 2 * sig * sp.exp(-y / l), (y, 0, D))
     ok = sp.simplify(tube / E - (8 / sp.pi if not mut else 4 / sp.pi) * (1 - sp.exp(-D / l))) == 0
     full = dimple(2 * I3); half = dimple(1.0); quarter = dimple(0.1)
+    ok = ok and abs(dimple(0.01) / (math.pi * 0.01 ** 2) - 1) < 0.01                 # shallow: pi sigma r_h D^2
     ok = ok and abs(full - 8 * math.pi * (I3 + 1) / 3) < 1e-5 and quarter < half < full < 4 * math.pi * 2 * I3
     far = -math.log(1 - math.pi / 8)
     rows = ["%s: %s" % (n, ", ".join("%.1e" % (q * sigma(L) * R ** 3 / energy(L, R)) for q in (quarter, half, full)))

@@ -23,9 +23,10 @@ Units: the mouth's radius 1 and light's speed 1, where not said.
      4(l + 1)^2 - 3 is no square for l above 0.  So only the round one is smooth without end.
   P9 (exact) A THIRD SHAPE BETWEEN THE TWO.  f = y3/((1 + y)(1 + y2)), y = R2 - 1, R2 = x2 + w2: two faces, an inside and
      a turn, as the bounce has.  And no glow, as the one face has.  It pulls as E.  So an inside doesn't need a glow.
-  P10 (estimate) COULD WE SUPPLY WHAT A MEETING NEEDS?  MEET-742.md asks for matter below nought worth a plane's whole
-     push on every ray across.  Two things of ours have that sign: our plane's own small gravity (673, r_c up to 400
-     Planck lengths, below nought) and a narrow gap's quantum energy (a hundred light fields, 2.5e-3 hbar c/D^4 each).
+  P10 (estimate) COULD WE SUPPLY WHAT A MEETING NEEDS?  MEET-742.md asks for matter below nought worth half a plane's
+     push on every ray that gets away to us.  Two things of ours have that sign: our plane's own small gravity (673,
+     734: r_c up to 1.36 times 400 Planck lengths, below nought) and the quantum energy of a narrow gap (a hundred light
+     fields, 2.5e-3 hbar c/D^4 each).
 ASSUMED: P1, P2 the heavy field as ruled at 660; thin planes in P3, P4; P8 a test field without spin.
 Run: python3 planes_742.py [--selftest | --mutants]                                         (some seconds; numpy, sympy)
 """
@@ -147,8 +148,8 @@ def p10(mut=False):
     out = []
     for ell, a in ((.667e-9, 8.5e-18), (10.607e-6, 2.1e-16)):
         push = 3 * c4g / (4 * math.pi * ell ** 2); gap = 2.62 * a        # the widest gap for a neck this size
-        own = 400 * lp * (4 / a ** 2 if not mut else 4 / (a * lp)) / (6 / ell)       # its bend at the neck against 6/l
-        out.append((own, 100 * each * hc / gap ** 4 / push))
+        own = 544 * lp * (4 / a ** 2 if not mut else 4 / (a * lp)) / (3 / ell)       # its bend at the neck, half a push
+        out.append((own, 100 * each * hc / gap ** 4 / (push / 2)))
     return all(max(o) < 1e-4 for o in out), "own gravity gives at most %.0e and %.0e of what is needed, the gap " \
         "%.0e and %.0e" % (out[0][0], out[1][0], out[0][1], out[1][1])
 
