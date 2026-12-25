@@ -153,6 +153,10 @@ some 24 to 27 powers of ten. A face that doesn't glow comes close, for the short
 
 ## 6. Open
 
+*[Item 735 (`WORMHOLE-LASTS-735.md`, 2): on the one surface nothing is stirred up either, once it stands still
+(exact). In the two families worked here it is the only one-way wormhole that could last. Held at one size while the
+README's light goes in, it doesn't: it settles where it glows, and the far mouth lasts 70 to 350 clocks (computed).]*
+
 - **A bulk for the one surface, in all eight dimensions.** Does the bulk's own pull bend light outward around a hole
   this small, as it did in the early work? This decides whether the early object can come back.
   *[Item 727 (`HOLD-8D-727.md`): no, if the hole closes off along the walls. A bulk that keeps null energy can't hold

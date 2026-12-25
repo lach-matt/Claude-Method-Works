@@ -101,6 +101,11 @@ such a map from a law. Which picture holds, or how the two fit together. Everyth
 **What the board would try next:** the bounce as a hand-over, state for state (687, 729), worked from a law and with the
 light in it, to see whether anything is stirred up there.
 
+*[Item 735 (`HANDOVER-735.md`, `WORMHOLE-LASTS-735.md`): done, in amounts. On A: no turn is needed, and what is
+stirred up is at most a thousandth of E, once (estimate). Position n's own hole pays, and it has to be there first.
+That far hole then lasts one life, and the README is out by then (by count). But no law for it is found, there is no
+wormhole in it, and it goes against several rulings.]*
+
 ## 6. Proposed, for M
 
 1. **Row QB** names one more step that it leaves out: "QB is worked for an empty hole. What its turn stirs up in light

@@ -18,6 +18,9 @@ takes across the hole. *The mean shape* is QB's shape averaged over its own stat
   hold. Twice as many already outweighs the hole. The record had 1 to 8. That was for round waves of the bulk, and not
   for light on our plane, which is what the README is written in since 702.
 - **So the far side isn't the white hole that QB draws.** What it is instead isn't worked.
+  *[Item 735 (`WORMHOLE-LASTS-735.md`, 2): it is the narrow pinch that stirs it up. With a throat as wide as the
+  mouths nothing is stirred at all once it has stood still (exact), and from nine tenths of the width on it no longer
+  matters (computed). M's 131, 132 and 162 have the throat at the README's size.]*
 - **It has been seen before.** Zel'dovich, Novikov and Starobinskii found in 1974 that a large white hole made in such a
   jolt loses nearly all its mass at once, and that what should come out later never does (READ in a damaged copy; its
   formulas derived again).
@@ -75,6 +78,10 @@ The first row is the one to go by. Every row is far more than position n's hole 
   from it.
 - It starts from empty space on our side. Inside a hole that glows, waves about as long as the hole is wide aren't quite
   empty. That changes the second row by a small factor, and the others hardly.
+  *[Item 735 (`LITERATURE-735.md`, 0): a paper is against this page. Bronnikov, Bolokhov and Skvortsova (2019,
+  1909.06888) find what a bounce makes out of empty space "negligibly small as compared to vacuum polarization". They
+  put one quantum in each wave at the most, and look only close to the turn. The kick on each wave, worked out here,
+  is far larger. The board holds to this page.]*
 - The white side has not been seen in any sum with gravity's own answer in it, ours or theirs, for a hole in five
   dimensions with our plane in it.
 

@@ -163,7 +163,25 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 734 (what the bounce leaves out, and two pictures of the hole).** You said yes to three
+**Where it stands, at item 735 (how long the wormhole lasts, and the bounce as a hand-over).** You said yes to the
+corrections of 734 and to starting on the hand-over, and asked us to think of the white hole as a mouth of a wormhole
+(`WORMHOLE-LASTS-735.md`).
+- **The corrections are in.** QB says that it is worked for an empty hole and that a white hole lasting through the
+  release isn't shown. I1 has 1.9 to 4.0 N shared bits with light alone. H1, I1 and clause (H) have the flutter at 2.7
+  × 10⁸ bits. 99 rows, 44 proved.
+- **A wormhole ends as one thing, at its throat.** So yours was the right question. The white mouth has no life of its
+  own.
+- **The stirred light comes from a narrow throat.** The bounce as we drew it pinches to 1/23,000 of the mouth. By your
+  131, 132 and 162 the throat is the README's size. At that size nothing is stirred up, once it has stood still
+  (exact).
+- **No wormhole we know lasts a write.** The far mouth's glow ends it in tens to thousands of clocks at any smaller
+  width. At just the full width it might last, and nothing we know holds it there.
+- **The hand-over lasts, and there is no wormhole in it.** Two holes, and a map from one to the other. The far hole
+  lives 4.5 minutes or some 3 hours, and the README is out by then. It goes against your 109, 132, 136, 328 and 432 as
+  we read them.
+- **Put to you:** which of the two to go on with. We lean to the wormhole with its throat at the README's full size.
+
+**Where it stood at item 734 (what the bounce leaves out, and two pictures of the hole).** You said yes to three
 sentences for row QB (733), and asked to keep working the open items (`TWO-PICTURES-734.md`).
 - **The bounce leaves out what its own turn stirs up, and that is large** (`STIRRED-734.md`). QB is worked for an
   empty hole. On its mean shape, counting only light well under the bulk's Planck energy, position n's hole would lose
@@ -3564,6 +3582,20 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Item 735: how long the wormhole lasts, and the bounce as a hand-over** (`WORMHOLE-LASTS-735.md`; `throat_width.py`
+11/11, mutants 11/11; `handover_735.py` 12/12, 9/9; `lit_735.py` passes; `check_735.py` 10/10, 5/5, a second hand on
+most of the figures). Four helpers and a skeptic.
+- **M-WORDS-734, M-WHITE-IS-A-MOUTH.** The corrections are in QB, I1, H1 and clause (H).
+- **Light between two faces.** ψ'' + (w² + l(l+1)|f|/R²) ψ = 0. As the throat nears the mouths' size this becomes a
+  hill that sends nothing back, for every whole l (exact). What is stirred at w = κ falls as κ⁴ (computed).
+- **The one-way wormhole that lasts** has throat and mouth of one size, to 1 part in 10⁴⁸ or better, in the two
+  families worked.
+- **The books of a hand-over.** If each universe keeps its own energy, the state goes over and the energy doesn't, and
+  it is an exchange (exact, on the N-bit picture). "Keeps the total energy, so makes no light" is false.
+- **A body's hole at the larger ℓ lives some 3 hours** (2.7 to 6.4, by where quarks run free) and not 7.8, since it
+  gets hot enough to give off quarks.
+- **The skeptic's largest find:** the first draft gave the hand-over as the wormhole's answer and explained 109 away.
 
 **Items 733 and 734: three sentences in QB, and the open items worked** (`TWO-PICTURES-734.md`; `stirred.py` 9/9,
 mutants 9/9; `far_bill.py` 6/6, 6/6; `wide_room.py` 36/36; `gravity_field.py` 13/13, 13/13; `small_owed.py` 14/14,

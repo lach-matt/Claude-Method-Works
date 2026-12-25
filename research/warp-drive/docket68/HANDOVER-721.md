@@ -55,6 +55,9 @@ root of N, whatever ℓ is (C):
 - **What comes after that the record's law doesn't say.** If something falls in, the face turns black (R, Eardley). If
   it is then a hole with the whole README and the energy of ours, it lasts 272 s or 7.8 h and gives everything out as
   heat (C on that assumption, **A**).
+  *[Item 735 (`HANDOVER-735.md`, 6): 7.8 h is too long. The hole gets hot enough to give off quarks on the way, and it
+  lasts some 3 h (2.7 to 6.4, by where quarks run free). The README is all out after 85 to 88 percent of its life, if
+  the glow is as mixed as its heat allows.]*
 - **That can't simply be taken as the answer.** M has a black hole in and a white hole out (132, 270). A hole that
   empties bit by bit goes against "held whole ... and released" (432, 163). And at 109 M ruled out a hole that stays
   when its object has gone.

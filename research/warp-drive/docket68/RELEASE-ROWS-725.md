@@ -119,6 +119,9 @@ write our hole lives on, 272 s or 7.8 h for a body, and takes in the negative ha
 QB's inside that comes out as well, at the same pace. So position n's face stands as long as ours does. By QB's part 2
 the mass is the same at both ends, place by place, so its energy goes slowly too, as ours does, and not all at once.
 
+*[Item 735: at the larger ℓ the life is some 3 h and not 7.8 (`HANDOVER-735.md`, 6). How long the two mouths last as
+one thing still isn't worked on this picture (`WORMHOLE-LASTS-735.md`, 5).]*
+
 **The register has it otherwise, and by rulings.** `b4d_small.py` D15: "none of it crosses ... the core keeps what
 enters" (336, 240, 162). 390 has the face close "when there is nothing contained within the corridor", and 418 has it
 that "if anything falls in it is still only every part of the one README".
