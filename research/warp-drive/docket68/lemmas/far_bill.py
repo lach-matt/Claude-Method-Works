@@ -8,15 +8,17 @@ Words.  Our hole is *held* when the light falling in just makes good the glow (4
 *white* for longer than some 64 clocks only if the net stress falling in at that face is nought (FACE-END-726.md,
 section 6; row RL's open step).  kappa is a face's surface gravity: the glow's heat is kappa/2 pi.  P is a power.
   B1 (exact) One kind of light in the two directions "in and out" and time: the empty state's own stress near a hole,
-     p(r) = -(1/12 pi)(f'^2/16 - f f''/8), keeps the conservation law with any light added, and is -kappa^2/48 pi at the face.
-  B2 (exact) What goes in at our time v comes out at position n's time u = v (same_schedule.py F1).  So the light comes
-     out with the power it went in with, and with nothing added.  Any other schedule g(v) would add its Schwarzian.
-  B3 (exact) Held here: the net stress falling through our face is nought.  It goes along the line to position n's face, so
-     nothing net comes out *at the face* there either.  Far out the light still has its whole power.
+     p(r) = -(1/12 pi)(f'^2/16 - f f''/8), keeps the conservation law with any light added, and is -kappa^2/48 pi at
+     the face.
+  B2 (exact) What goes in at our time v comes out at position n's time u = v (same_schedule.py F1).  So the light
+     comes out with the power it went in with, and with nothing added.  Any other schedule g(v) would add its
+     Schwarzian.
+  B3 (exact) Held here: the net stress falling through our face is nought.  It goes along the line to position n's
+     face, so nothing net comes out *at the face* there either.  Far out the light still has its whole power.
   B4 (exact) White there: something falls in from position n's own sky with the power of the glow.  Then what falls in
      there is just what the light carries off, and position n's hole keeps its mass.  With an empty sky it doesn't.
-  B5 (exact, any number of dimensions) The same without B1: a shape that stands still outside, with nothing net through a
-     surface just outside the face, has as much coming in far away as going out.
+  B5 (exact, any number of dimensions) The same without B1: a shape that stands still outside, with nothing net
+     through a surface just outside the face, has as much coming in far away as going out.
   B6 (computed) The bill in joules, and what unlike gravities would add.
 What this does not claim: that anything does fall in there.  That is RL's step, and it stays open.
 READ (the record): the light carries 1.2 to 1.5 (0.667 nm), 0.8 to 1.1 (10.607 um) or 6 to 15 (with charges) times the
@@ -95,7 +97,8 @@ def b6(mut=False):
     ok = abs(out["0.667 nm"][0] / 1.848e19 - 1) < 1e-9 and drift < 1e-15
     if mut:
         ok = ok and drift > 1e-3
-    return ok, "; ".join("%s: %.1e to %.1e J" % ((n,) + v) for n, v in out.items()) + "; unlike gravities %.0e of it" % drift
+    note = "; ".join("%s: %.1e to %.1e J" % ((n,) + v) for n, v in out.items())
+    return ok, note + "; unlike gravities %.0e of it" % drift
 
 
 CHECKS = [("B1", b1), ("B2", b2), ("B3", b3), ("B4", b4), ("B5", b5), ("B6", b6)]

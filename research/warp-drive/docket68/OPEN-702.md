@@ -9,6 +9,9 @@ each is a first look, for a helper to break. The rows' drafts are in `ROWS-DRAFT
 mass is `WRITE-702.md`, our plane's inside is `INSIDE-702.md`, what position 1 sees and the energy bill are
 `SEEN-702.md`, and the new force is `FORCE-702.md`. Briefs 3 and 5 are with helpers. Brief 6 hasn't been started.]*
 
+*[Item 734 (`SMALL-734.md`, 6): briefs 3 and 5 are done (`PARTICLES-702.md`, `ISLANDS-702.md`). Ten lines below had
+been answered, two of them in part, and still read as open. Each now says where. An eleventh had a fact wrong.]*
+
 *[Item 720: brief 6 is done (`MOUTH-720.md`), and question 2 of section 3 is answered: the drafted words are in the
 register (`ROWS-720.md`).]*
 
@@ -215,7 +218,7 @@ off), **running**.
 |---|---|---|---|
 | QB, the bounce | not us; the clock is done (725) | 16 rows | `BOUNCE-OPEN-725.md`, section 3 |
 | SOURCEs, SOURCE | now, but long, and the other session's (540, 544) | no row | a formulation with linear estimates. Leave it there |
-| I3s, I3 | **now** | these two rows | brief 5 |
+| I3s, I3 | **now** | these two rows | brief 5 *[Item 734: the split is drafted, `ISLANDS-702.md`. It waits on M.]* |
 | SETTLEs, SETTLEa | not us for the full proof; a finite time is now | O3s | section 5, line 11 |
 | The six definitions | done (441, 443) | | none |
 | 1/ℓ | not us | every second and joule | a gravity balance 2.04 times sharper than the best decides 7.43 μm (646) |
@@ -239,7 +242,7 @@ off), **running**.
 | How they are aimed; what holds the hole up | done for the light (720): the light that writes holds the hole at the point it is sent to, and carries it. Open: how to focus it, the charges' aim, the first moment | WRITEs, ARRIVALs, B4ds, B3s | `MOUTH-720.md` |
 | When they come back out | now | CLOSEs | the estimate of 694 worked as 677 did for the charge's weight. No row waits on the time |
 | The example README's one charge | now | the example only | section 5, line 12 |
-| Whether the known particles help or hurt | **now** | nine row drafts, the glow | brief 3 |
+| Whether the known particles help or hurt | **now** | nine row drafts, the glow | brief 3 *[Item 734: answered, `PARTICLES-702.md` and `SMALL-734.md`, 2.]* |
 | A hard knock | now | no row | with 698's solver, the energy of a large hole held off our plane by a given distance. If it rises without end, no knock throws the hole off |
 | Why magnetic charge fills the bulk | read | 676 and all the small-end rows | is the flat-space argument (0710.5051) carried to a bent bulk of five dimensions anywhere? If not, it stays a ruling |
 
@@ -247,8 +250,8 @@ off), **running**.
 
 | Entry | Kind | Hangs with | First step, and what settles it |
 |---|---|---|---|
-| The write without rest mass | running | WRITEs, needs 2 and 5 | |
-| A bounce between two unlike worlds | done at the small end (`one_g5.py`); now, at the large | FACE2, H2, QB at the large end | in `bounce_qm.py`, the same N on both sides with a different G: size and mass by the root of G_n/G, and nothing lost |
+| The write without rest mass | running | WRITEs, needs 2 and 5 | *[Item 734: done, `WRITE-702.md`.]* |
+| A bounce between two unlike worlds | done at the small end (`one_g5.py`); now, at the large | FACE2, H2, QB at the large end | in `bounce_qm.py`, the same N on both sides with a different G: size and mass by the root of G_n/G, and nothing lost *[Item 734: unlike pushes are no bar if the bulk's gravity is a quantum number (`CLOCK-732.md`, 3). A large hole's inside is still open.]* |
 | How position n reads what arrives | closed | R1 | none here |
 | The places | done (438) | brief 1 | brief 1 |
 | What makes the atoms of the other positions, and why such amounts | not us | none | 437: whether position 2 can rebuild was "previously ruled irrelevant" |
@@ -258,9 +261,9 @@ off), **running**.
 | Entry | Kind | Hangs with | First step, and what settles it |
 |---|---|---|---|
 | How far the leaks swing, and what holds that | now, after the inside | ℓ | put the swing into 665's and the new inside's law. Is there one swing where our plane's own energy is lowest? If the energy is flat, only measurement gives it |
-| Our plane's inside, like sides | running | ℓ, the next two | |
+| Our plane's inside, like sides | running | ℓ, the next two | *[Item 734: done, `INSIDE-702.md`.]* |
 | What keeps the leaks out of the second way | now, after the inside | the six copies | the height of the second way at each swing. A floor anywhere closes it. No floor means the six copies fail |
-| What keeps a lopsided part out | now | the height's sign | section 5, line 7. Like sides leave no reason for one (684) |
+| What keeps a lopsided part out | now | the height's sign | section 5, line 7. Like sides leave no reason for one (684) *[Item 734: answered, `INSIDE-702.md`: exactly zero.]* |
 | What makes the separate field end on our plane | **now** | the six copies, 8.8 μm | section 5, line 7 |
 | Whether gravity pushes the light field | read, then now | the light field's lightness | gravity's own push for a bulk bent at ℓ, where our gravity isn't four-dimensional. Under 10⁻⁶³ of our plane's push at the sixth power it is harmless (667) |
 | What holds the walls' angles | **now** | 638's shape | section 5, line 8 |
@@ -269,7 +272,7 @@ off), **running**.
 | What holds the other forces to our plane | read, then now | section 5, line 12 | does one cos² law serve all three forces? |
 | How far the three walls reach | not us | G₅ | 637 leaves 1.5 to 6 l₅. Cells with three like walls share this length (`leads_702` E7) |
 | None of the new fields is in the register | **M** | question 1 | brief 2 first |
-| How loud the early waves are | now | no row | is our plane free to settle at different depths in different places, in 638's shape? If not, there is nothing for LISA to hear |
+| How loud the early waves are | now | no row | is our plane free to settle at different depths in different places, in 638's shape? If not, there is nothing for LISA to hear *[Item 734: answered. Not from our plane's depth (`SMALL-734.md`, 3).]* |
 | The method's constant for fermions | done | | |
 
 ### What the bulk and its cells are
@@ -280,7 +283,7 @@ off), **running**.
 | What the energy conditions don't cover | now | 687's definition | for two fields with one shared energy, which totals does a trade keep? On `entangle_cells.py`: only the whole, or each field's as well |
 | Whether every cell has the same G₅ | done (`one_g5.py`) | B6, FACE2s | add the walls' reach to it (section 2) |
 | Whether our bulk has an edge | done (212, 686) | the proof of 685 | |
-| The attraction of mirror images in a bent bulk | now | no row | for a wave without a scale the bent bulk is flat space drawn at another size, so the published theorem should carry over. Show it, then try the bulk's gravity |
+| The attraction of mirror images in a bent bulk | now | no row | for a wave without a scale the bent bulk is flat space drawn at another size, so the published theorem should carry over. Show it, then try the bulk's gravity *[Item 734: done at 727 for any field on the still shape (`GAPS-8D-727.md`). Gravity itself, moving, is open.]* |
 
 ### Yours to rule
 
@@ -313,10 +316,10 @@ off), **running**.
 | H-WGC-CEILING | not us | leave it as a named conjecture; no row rests on it |
 | The vacuum energy as the dark energy (608) | done since 665 | it is one with the second leak above |
 | The offset's size; the multiverse; the original; the swap | done | section 2 |
-| A clock in every witness cell | now | brief 4 |
+| A clock in every witness cell | now | brief 4 *[Item 734: done at 727 for our own bulk's cells (`GAPS-8D-727.md`).]* |
 | `derived_go` at 20 ℓ; the scheme at 10 l₅; 545's seed threshold | the other session's | they belong with SOURCE, and no row rests on them |
 | The second leak's 30 forms | done (660) | |
-| Elements 119 and 120 in the spectra index | now, small | `lemmas/data/orbit_hf_687.json` has their orbits. The seated table is never edited, so the values would stand beside it |
+| Elements 119 and 120 in the spectra index | now, small | `lemmas/data/orbit_hf_687.json` has their orbits. The seated table is never edited, so the values would stand beside it *[Item 734: that file doesn't have them. It has 5g for elements 121 to 124. `LOWDIN-WALK.tsv` has one outer level each for 119 and 120, reconstructed, and that isn't enough for the index (`SMALL-734.md`, 6).]* |
 | The solver in time that failed its test | done (698) | 698's argument stands in its place |
 
 ## 7. The ten needs
@@ -327,7 +330,7 @@ off), **running**.
 | 2 Whose clock | **now**; M has ruled (97, 169, 170) | brief 4 |
 | 3 The build | **now** in part (720 to 722): when each part goes is worked, and the way through the bulk, which doesn't help. How the README gets out of the mouth, what takes it in at the parts, how the energy passes them, and what form the rest of it takes, are open | by 280 and 284 the expansion is no new space, so it needs no number. At the small end a body's energy is 27 times its worst nuclear case at the largest ℓ (`leads_702` E8). `r5_build.py` still prints the large end's formula, 3.8 × 10²² J, and should say which end it means |
 | 4 The read, and the original | now | section 5, line 10 |
-| 5 The emitter and the energy bill | looks to be running | the write; brief 3 |
+| 5 The emitter and the energy bill | looks to be running | the write; brief 3 *[Item 734: done, `SEEN-702.md`.]* |
 | 6, 7, 8 Is it travel; the way back; the quantum step | done | words only |
 | 9 How the device knows the address | closed | |
 | 10 The mouth at our end | done but for the focus (720). Making the charges is not us | `MOUTH-720.md` |

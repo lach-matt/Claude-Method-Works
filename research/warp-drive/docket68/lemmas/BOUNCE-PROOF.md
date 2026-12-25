@@ -23,6 +23,8 @@ constants).
 1. the evolution is unitary and no state reaches the singularity: every state is reflected at r = 0 from the black
    hole's branch into the white hole's;
 2. the white hole has the black hole's mass, and the quantum region makes no net energy;
+   *[Item 734 (`STIRRED-734.md`): true of the empty hole of (H2). What the turn stirs up in light and the other fields
+   is left out. On the mean shape it is more than position n's hole can give over a write (computed).]*
 3. there are exactly two horizons, the black hole's and the white hole's, and no inner or Cauchy horizon;
 4. the curvature is bounded;
 5. the proper time across is finite, 2 r_h to within 0.3 Y_min/r_h^2 plus 3 (sigma_k/k_c)^2;
@@ -228,6 +230,9 @@ transition5q, the candidate theory's effective geometry, agrees at x_b = 1 (boun
   reflected. That they go over as one is M's 163 and 724, taken as given.
 - **The place.** That it lies well inside the horizon rests on effective field theory's natural coefficients, which
   are unmeasured (bounded only by 1e74).
+  *[Item 734 (`STIRRED-734.md`). Not named above: **the fields inside.** QB says nothing of what light does at the
+  middle. On its own state the mean of the kick that light gets there is endless (exact). A rule has to be added. With
+  the gentlest one tried, position n's hole is still gone in 3 × 10¹⁰ clocks, long before any write is over.]*
 
 *[Item 725 (`BOUNCE-OPEN-725.md`). The clock and the extension: the bulk's clock isn't the only one, and it needn't
 be. Every clock that belongs to one constant standing by itself in gravity's vacuum law forces the reflection

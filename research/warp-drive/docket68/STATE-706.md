@@ -51,7 +51,7 @@ Worked in `lemmas/state_706.py` (8 checks, 3 mutants caught), `lemmas/water_code
 | its weight, and its heat | 171 kg, 3.7 GeV | 6.8 kg, 147 MeV |
 | the energy | 1.5 × 10¹⁹ J | 6.1 × 10¹⁷ J |
 | the write with light (702) | 10 to 14 minutes | 26 s to 3.5 minutes with charges, 13 to 18 hours without |
-| magnetic charges | none (it holds by itself) | 15,500 (14,700 to 16,200; 10,500 to 57,000 at the ends of the range) |
+| magnetic charges | none (it holds by itself) | 15,500 (14,700 to 16,200; 10,500 to 57,000 at the ends of the range) *[Item 734: 15,800 (15,200 to 16,400).]* |
 | the push for the last one, and for all | | 214 TeV, 0.2 J |
 | how long an unheld hole stays | | 7 × 10⁻¹⁴ s |
 | all that comes out | 3.3 × 10¹⁹ J | 1.1 × 10¹⁸ J, or 7 × 10¹⁸ with charges |

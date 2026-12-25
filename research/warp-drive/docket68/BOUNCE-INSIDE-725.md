@@ -62,6 +62,7 @@ With matter, H = N(−(2/3)π_ξ π_Y − 6 + 2ΛY + 16πG₅ Y ρ) (deduced fro
 - The README's energy would change the Hamiltonian only below 10⁻⁵ l₅. That is under the bulk's smallest length and
   far under the bounce. A hole spun by the random turning of 10²⁷ quanta gives 3.5 × 10⁻⁵ l₅, the same within a factor 10
   (estimate, a second way).
+  *[Item 734 (`STIRRED-734.md`): true going in. On the way out what the turn stirred up grows against the hole.]*
 - The field's own zero-point motion is of the same size as one quantum per clock. So the README adds about as much
   as the vacuum already has (deduced).
 
@@ -172,6 +173,8 @@ of a wave in time outside, and the round hole outside is stable (recalled: Ishib
 - D₀'s size at r near r_h is an order of magnitude, not a computed coupling. Gravity's own l ≥ 1 waves are taken by
   their exponent, not solved.
 - After the turn, whether the growing part comes back down as it went up. By time symmetry it should (assumed).
+  *[Item 734 (`STIRRED-734.md`): it doesn't. On the mean shape a wave of the README's light comes out some 10⁸ times
+  stronger (computed).]*
 - The Hawking partners inside: the mean flux is zero (Q3), and I used the size of one clock's inflow for both signs.
 - If the mouth carries the 15,500 magnetic charges of FLOW-713, the hole is charged, and section 1's r⁻² growth then
   starts from a large number. That case has an inner horizon classically. It is outside H2 and I did not work it.

@@ -36,6 +36,9 @@ on. *The push* is a plane's tension.
   an assumption, of the same standing as the one QB already makes about its clock.
 - **Everything else hangs on that number too.** A spread of the bulk's gravity is a spread of gravity on Earth. The
   spread needed is tiny (section 3), but how it looks from outside isn't worked.
+  *[Item 734 (`LAW-734.md`): a spread of the bulk's gravity is a spread of the dark energy as well, unless the bulk's
+  own ripples keep our plane flat. And by two estimates the world has settled the value far more sharply than a write
+  needs.]*
 - **The two unlike pushes are put in,** each on its side. Nothing in the bounce changes one into the other.
 - **The second finding stands on which face the light leaves by.** It holds for the one found at 725, where light keeps
   its way along the line (`CROSSING-725.md`, F9). By the white hole's other face the two masses would keep their
@@ -43,6 +46,9 @@ on. *The push* is a plane's tension.
 - **It makes one clash worse.** Position n's hole pays for the light that comes out. So it has to be there before any
   light comes, and to weigh at least as much as all that light. The record has the light at 0.8 to 1.5 times the hole's
   energy, and your 111 wants the hole's energy for the build (`CROSSING-725.md`, 4).
+  *[Item 734 (`BILL-734.md`): as much has to come in at position n as the light carries off, if its hole is to stay as
+  it is. That is the open step of row RL, and not a second problem. The light that the turn stirs up isn't paid for by
+  it (`STIRRED-734.md`).]*
 - **It isn't quite your 111 (b).** There both sides read the one energy. In the sum each reads a share of it (section 4).
 - **What sets the sum isn't derived.** QB still has one number for each README there (273 (a), the board's reading).
 - The sums are for an empty, round inside, with light added as thin flashes. The hole's glow is left out, and so is the
@@ -165,6 +171,9 @@ way at both ends.
   plane's part of it is far larger and runs the other way (estimate).
 
 ## 6. Settled, and not
+
+*[Item 734 (`TWO-PICTURES-734.md`): the sum is worked with light that runs along a line inside the hole. The rows on
+sharing count the hole as N bits. The record uses the two side by side, and nobody has shown how they fit.]*
 
 | | |
 |---|---|

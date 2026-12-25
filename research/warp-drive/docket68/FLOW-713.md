@@ -100,6 +100,8 @@ never worked it as fluid mechanics.
   bounce lets out what lies along it at the pace it went in (`CROSSING-725.md`).]*
 - The mouth with 15,500 magnetic charges on it: how its surface moves then.
 - If the three thin directions are endless and only look thin (637), the drop would be a sheet, and it could bunch.
+  *[Item 727 (`SHAPE-8D-727.md`), noted at 734: it could only where it is thinner than the smallest length. So it
+  never gets to.]*
 - The README's own wave obeys a fluid's equation too. That is item 714.
 
 ## 7. Sources, read for this page

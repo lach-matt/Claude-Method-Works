@@ -185,6 +185,10 @@ for a write of one life. It took the size as fixed by your 162. But your words t
 to hold the object once and at once". If a long write needs four times the room, that may *be* the size needed. That is
 yours to say, and the count has to be done properly first.
 
+*[Item 734 (`ROOM-734.md`): the count, done properly. It takes room for 2.9 to 5 READMEs without charges, and for 23
+to 56 with a body's charges. There is a cheaper way: light 2.6 to 2.7 times stronger than the glow, into a hole that
+grows while it is written. Sharing N bits wouldn't be enough either, with light alone. It takes 1.9 to 4.0 N.]*
+
 ## What broke
 
 - **"Handing over makes N shared bits by itself."** Only for halves of pairs. The skeptic found it.

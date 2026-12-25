@@ -25,6 +25,10 @@ own page.
 **Theorem.** On H1 and that step, at the write's end the hole shares exactly N bits with position n. That is the most
 its area allows. It holds for a write of any length and for any stirring.
 
+*[Item 734 (`ROOM-734.md`): "one for one" is an assumption that light alone doesn't meet. A hole that takes in light
+and gives out every kind of particle needs 1.9 to 4.0 N bits shared, and 17 to 40 N with a body's charges
+(estimate).]*
+
 **Proof.**
 1. *The ceiling.* The throat's area is 4 ln 2 · N Planck areas (`i2_capacity.py` I2a, exact; at the small end the
    horizon's 3-sphere, C2). A hole of that area has 2^N states of its own (H1). A system of 2^N states shares at most

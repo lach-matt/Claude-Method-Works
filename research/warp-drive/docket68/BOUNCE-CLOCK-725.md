@@ -216,6 +216,8 @@ family" as a choice. What stays: that time is of that kind at all, and the one n
 - Parts 3 to 5 in the Newton clock: Theorem D gives the reflection and the least sphere there, not \<xi\>.
   *[Item 732 (`CLOCK-732.md`, 3): part 3, two horizons only, holds in it, if each side has one exact mass, and for
   unlike pushes as well. Parts 4 and 5 aren't worked with numbers.]*
+  *[Item 734 (`LAW-734.md`, 3): parts 4 and 5 now have numbers on that clock. The curvature stays bounded, at most
+  0.36 of the sharp shape's, and the way across takes 2 r_h/c.]*
 - Gotay and Demaret's paper was not read. Their definitions are recalled.
 
 **What each finding would change in the register.** Nothing changes status. QB stays COMPUTED-THEORIZED and the

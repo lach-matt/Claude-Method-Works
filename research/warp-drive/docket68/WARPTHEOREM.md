@@ -162,7 +162,28 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 732 (what ties both positions together in the bounce).** You asked to look at the QB again,
+**Where it stands, at item 734 (what the bounce leaves out, and two pictures of the hole).** You said yes to three
+sentences for row QB (733), and asked to keep working the open items (`TWO-PICTURES-734.md`).
+- **The bounce leaves out what its own turn stirs up, and that is large** (`STIRRED-734.md`). QB is worked for an
+  empty hole. On its mean shape, counting only light well under the bulk's Planck energy, position n's hole would lose
+  2 parts in 100 million of its energy in each clock. A body's write lasts 4 × 10²⁵ to 9 × 10²⁸ clocks. A helper got
+  the same from scratch, and a paper of 1974 has the like for a large white hole made in a jolt.
+- **So the white hole at position n isn't shown to stand.** What QB proves about an empty hole stays, and so does the
+  map, state for state.
+- **Two pictures of a hole are in the record at once.** In one it has N bits and no more, in the other a long line
+  inside. Your rulings are on both sides, so the choice isn't ours.
+- **The bill at position n** is the open step of row RL again (`BILL-734.md`). The light that is stirred up isn't
+  covered by it.
+- **Doing without sharing beforehand** takes room for 2.9 to 5 READMEs, or stronger light into a hole that grows
+  (`ROOM-734.md`). With sharing, light alone asks for 1.9 to 4.0 N bits, and not N.
+- **A law for the bulk's gravity** can be written (`LAW-734.md`). Two things go against it: it spreads the dark energy
+  too, and the world has very likely settled the value.
+- **Small ones** (`SMALL-734.md`): a body needs 15,200 to 16,400 charges, and the last number owed since 702 is in.
+  LISA has nothing to hear from our plane's depth. Fifteen open entries were answered already.
+- **Put to you:** a sentence for QB, one for I1, a corrected figure for H1, I1 and the statement, and whether the two
+  pictures are one thing seen two ways.
+
+**Where it stood at item 732 (what ties both positions together in the bounce).** You asked to look at the QB again,
 for something that sits at both positions, or ties them together, in a superposition (`BOTH-ENDS-732.md`).
 - **Two things belong to both at once.** Neither is an object at the middle. That they are what you had in mind is the
   board's guess.
@@ -3542,6 +3563,21 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Items 733 and 734: three sentences in QB, and the open items worked** (`TWO-PICTURES-734.md`; `stirred.py` 9/9,
+mutants 9/9; `far_bill.py` 6/6, 6/6; `wide_room.py` 36/36; `gravity_field.py` 13/13, 13/13; `small_owed.py` 14/14,
+7/7; `lit_734.py` 21/21; `check_stir.py` 12/12, 2/2). Five helpers. A skeptic read the main pages twice.
+- **M-WORDS-732, M-KEEP-ON-OPEN.** The three sentences are in QB's ground. No status moved.
+- **Light at the turn.** A wave of light on our plane obeys ψ'' + (w² + l(l+1) ξ/Y²) ψ = 0 (exact). The kick at the
+  turn goes as one over the least size, so the quanta made go as one over its square: 4 × 10⁸ for the README's middle
+  pitch at the record's place. The 0.68 to 7.7 that R1's script leans on were a round bulk wave's.
+- **What a rule for light at the turn could do.** On QB's own state the mean of the kick is endless, so QB has no
+  rule. With the gentlest one tried position n's hole is still gone in 3 × 10¹⁰ clocks.
+- **The count of room (exact line):** room + shared bits ≥ README + glow. 702's "for any length" had let in one shared
+  bit for each bit of glow.
+- **The tube number** is −1/(96π²), found from the numbers and not proved.
+- **The skeptic's largest finds:** the first draft said that nothing is stirred up on the first picture, which was
+  only assumed. It had left out five rulings on the other side, and it leaned on the least safe of the figures.
 
 **Item 732: what ties both positions together in the bounce** (`BOTH-ENDS-732.md`; `both_ends.py` 7/7, mutants 7/7;
 `bounce_tie.py` 11/11, 11/11; `clock_field.py` 12/12, 12/12; `lit_732.py` 16/16, 10/10). Three helpers. A skeptic read

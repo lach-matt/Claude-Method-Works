@@ -92,6 +92,10 @@ violent at that moment. Hogan needs space to have been uneven by 1 part in 1000 
 outcome" if our plane was free to settle at different depths in different places. Whether it is free in the shape
 adopted at 638 is not worked out.
 
+*[Item 734 (`SMALL-734.md`, 3): it isn't free. An uneven depth has no ripple of its own (exact, to first order), as
+`WAVE-643.md` had. So from that LISA would hear nothing. What is left is whether the angles between the walls were
+uneven by about a degree.]*
+
 **Inflation's own waves will not do.** They are at most 5 × 10⁻¹⁷, too quiet for LISA. And the plane's two effects on
 them cancel, so they carry no mark of ℓ (Kobayashi and Tanaka, hep-th/0511186).
 

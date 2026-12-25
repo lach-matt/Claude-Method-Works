@@ -100,6 +100,9 @@ What the copy is laid out on, and what makes a part become what it is told, stay
   energy can't be ours (336). It can't come out of position n's hole either, and leave that whole for the build (111).
   *[Item 732 (`BOTH-ENDS-732.md`): on QB's sums it does come out of position n's hole, so that hole has to weigh at
   least as much as all the light that goes through. The clash with 111 is sharper for it, and open.]*
+  *[Item 734 (`STIRRED-734.md`, `BILL-734.md`): "stirs in more" was far too mild. On QB's mean shape the README's
+  light would come out some 10⁸ times over, and empty space gives more than position n's hole can bear. The README's
+  own light would be paid for by whatever keeps the face white. The stirred light wouldn't.]*
 
 **The one state known to do both is ruled out, as far as the record goes.** It is the exact mirror of our own side
 (`face2_open.py`, W5). Here light goes in and the hole glows, and the two balance. There light would come out and a glow

@@ -298,6 +298,7 @@ each carries. For each, what is missing is named, and so is what would supply it
    no travel through time alone (169). The board's reading H-NOW-IN-P2-FRAME was offered and not seated. No row says
    when the copy exists at position 2 against the departure. *Missing:* the arrival event computed in both frames,
    with the write's 26 minutes to 11 hours for a body, and the chronology check for a return.
+   *[Item 734: the arrival is worked in `CELLS-702.md`, part 2.]*
 3. **The build.** R2, R6 and RECON are definitions. R5 names the mechanism, what position 2's closing energy
    activates, and there is no computation of assembling a body's 6.7e27 atoms exactly. *Missing:* the build's
    physics: its energy against the assembly ceiling (1.19e10 J for the body's atoms at 11.11 eV), its rate, and its
@@ -369,10 +370,14 @@ each carries. For each, what is missing is named, and so is what would supply it
    sharper its value, the more the bounce is here and there at once, and with it as the clock the two sides may have
    unlike pushes. And the sum of the two holes' masses: what ours gains, position n's gives up. Neither holds the
    README.]*
+   *[Item 734 (`TWO-PICTURES-734.md`): QB is worked for an empty hole. Its turn stirs up light, and on its mean shape
+   far more than a white hole of the README's size can give. So the white hole at position n isn't shown to stand. The
+   record has also been using two pictures of a hole at once, one with N bits and one with a long line inside.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the
    emitter's E5(N) comes from.
+   *[Item 734: worked in `SEEN-702.md`.]*
 6. **Is it travel?** What arrives is a copy built to the README (86: "if the original matter did not travel, a copy").
    The identity core is one of five counts (H-WHICH-COUNT). *Missing:* nothing the math can supply. The narrative
    should say plainly that the theorem proves a transmission and a reconstruction.
@@ -384,3 +389,5 @@ each carries. For each, what is missing is named, and so is what would supply it
 
 Items 1 to 3 need M's definitions before the board can compute. Items 4 and 5 can be computed now from the record's own
 rows (hold_small's emission, passage_est, source_spec). Items 6 to 8 need only words.
+
+*[Item 734: M gave those for 2 and 3 at 702 (`OPEN-702.md`).]*

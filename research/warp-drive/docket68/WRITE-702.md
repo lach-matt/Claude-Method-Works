@@ -135,6 +135,8 @@ that.
   *[The same day: answered, on M's 100, 140 and 689. If what falls in is shared with position n, the glow is paired
   with position n's share and not with the hole, for a write of any length, and the README stays whole
   (`lemmas/whole_write.py`; `ISLANDS-702.md`). Without the sharing it does not.]*
+  *[Item 734 (`ROOM-734.md`): "any length" holds if as much shared falls in as glows out. Light alone brings in one
+  bit for 1.9 to 4.0 bits of glow. So that many times N has to be shared, and not N.]*
 - **The smallest READMEs crowd their light.** For the example some 20,000 quanta are within a femtometre of the hole
   at once, and 500,000 at the smallest ℓ. My rough estimate gives each a chance of 0.1, or over 1, to turn into
   quarks there. For a body the chance is under 1 in 10,000.

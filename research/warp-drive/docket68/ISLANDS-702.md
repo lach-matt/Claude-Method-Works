@@ -23,6 +23,9 @@ and in neither alone (W2; `bits_shared.py` S4 had it for one life). For a body's
 however many lives the write lasts. So the README stays whole on the same one step that rows B7 and I1 name, and
 light's longer write costs nothing here. Without that sharing, section 6 stands as written.]*
 
+*[Item 734 (`ROOM-734.md`): that count let in one shared bit for each bit of glow. Light alone brings in one for 1.9
+to 4.0. So what has to be shared beforehand is as much as glows out, and more than N.]*
+
 ## 2. The premises, and what the record already had
 
 | | Premise | Who carries it |

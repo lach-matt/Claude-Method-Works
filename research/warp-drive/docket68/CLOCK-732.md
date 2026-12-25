@@ -29,6 +29,9 @@ record has x_b = 1.
 4. **The rest of the world hangs on the same number.** One G5, or one q, serves every place in the bulk. Anything with
    weight feels its spread at once: the Earth in 10^-43 s for q, 10^-19 s for G5 (estimate). So "here" and "there" can
    only mean: at a given reading of the outside's own clocks. I haven't worked that.
+   *[Item 734 (`LAW-734.md`, `LITERATURE-734.md`): "feels" is the wrong word. The Earth feels nothing. It keeps a
+   record: with the light it throws back it tells apart values of G5 that differ by 1 part in 10⁵⁵ or less
+   (estimates). A write needs a spread of 1 part in 10⁴⁸.]*
 5. **It is not entanglement.** What I find is one state on one line. The two positions are its two halves.
 6. **The mass is still not explained.** Neither clock sets the pivot mass, the board's point 1.
 
@@ -131,6 +134,9 @@ gravity action swept so far, edge term included.
 
 **What it costs.** G5 has to be a quantum number, with a field that keeps it steady. The spread needed is tiny: section
 4. A spread of G5 is a spread of our G, and of every cell's.
+
+*[Item 734 (`LAW-734.md`): such a law can be written, with one number in front of the bulk's whole law and a second
+field to keep it. It gives this clock, edge term included. Nothing in the record asks for it.]*
 
 **Is this "what both have in common"?**
 - Exact: with both pushes sharp, G_1 and G_2 have a spread and their ratio has none. They are sigma_1 to sigma_2. The

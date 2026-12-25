@@ -10,14 +10,19 @@ Nothing in the record is changed. One step is open, and it is marked.
   But the term drops out for a different reason, the one above, which needs neither.
 - **What is left is small at strength one.** The part that doesn't depend on the cut moves the thickness's
   −15 Planck lengths by about +10 percent, the same way as the thickness. I can stand behind −10 to +30 percent.
+  *[Item 734 (`SMALL-734.md`, 2): the tube is worked. It is +18 percent, and 3 to 36 over the range of how firmly the
+  particles are held.]*
 - **Light adds nothing at all.** With 675's cos² law its three parts cancel exactly.
 - **A body needs 24,000 to 26,500 charges** at 1.088 × 10²⁹ bits, and 14,700 to 16,200 at 2.5 × 10²⁸. The example
   README needs 0.65 to 0.73 and carries 1.
   *[Item 706: the second count is settled, so 14,700 to 16,200. The run on a tube got as far as two of its three
   momenta. The third asks for functions too small for the computer's numbers, so it was stopped, and the number is
   still owed.]*
+  *[Item 734 (`SMALL-734.md`, 2): the number is in, by another way. A body needs 15,200 to 16,400 charges, 15,800 in
+  the middle.]*
 - **Open:** one more number, from a tube instead of a sphere, before the +10 percent is final. And how tightly the
   particles are held, which the record doesn't say.
+  *[Item 734: the first is answered (−1/(96π²), computed). The second is open.]*
 
 ## 2. Where the large figure comes from (computed; READ)
 
