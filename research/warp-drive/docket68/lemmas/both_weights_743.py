@@ -16,7 +16,7 @@ W8  if on the far side the sign of EVERYTHING is turned, light included: at a fa
 W7  hep-th/0607062 (READ, its eq. 8): +6 s k sinh(rho0) on one side, -6 s k sinh(rho0) on the other.  Only quoted.
 COMPUTED HERE: W1 to W6 and W8.  READ: the three papers' equations.  ASSUMED: a law that comes from an action, nothing singular
 on the way, no charge that runs through.
-Run: python3 both_weights_743.py [--selftest | --mutants]                                             (sympy; seconds)
+Run: python3 both_weights_743.py [--selftest | --mutants]                 (sympy; seconds)
 """
 import random
 import sys

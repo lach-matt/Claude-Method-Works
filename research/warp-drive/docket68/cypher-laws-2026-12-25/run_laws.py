@@ -23,8 +23,13 @@ in, that random rows demand many cells.  So a demand counts for something only i
 (2) ONE LAW LESS: does the demand stand when any single law is left out?
   telling  strong, made by chance in fewer than one in five, and standing when any one law is left out.
 A demand is a question and not a proof: it says nothing of whether the law exists.
+TWO SORTINGS (added when the laws were in hand, before any answer was seen).  A second reader, who saw only each law's
+sentence, sorted all the laws again (second.json).  They agree on place for every law, on layer, time and subject for 68
+to 70 of 75, but on whole cells much less.  So the question is asked of each sorting by itself, and a cell COUNTS only if
+it is telling in both.
 
-Usage: python3 -B run_laws.py ENGINE_CHECKOUT [--check]      writes SUMMARY.json and CENSUS.tsv; --check replays
+Usage: python3 -B run_laws.py ENGINE_CHECKOUT [--second] [--check]
+   writes SUMMARY.json and CENSUS.tsv (with --second: SUMMARY-2.json, CENSUS-2.tsv); --check replays
 Under a minute on three processes.  Stdlib only.
 """
 import itertools
@@ -169,16 +174,21 @@ def study(laws):
 
 def main():
     laws = json.load(open(os.path.join(HERE, "laws.json"), encoding="utf-8"))
+    tag = "-2" if "--second" in sys.argv else ""
+    if tag:
+        other = json.load(open(os.path.join(HERE, "second.json"), encoding="utf-8"))
+        for x in laws:
+            x["cells"] = other[x["id"]]
     rep = study(laws)
     head = subprocess.run(["git", "-C", ROOT, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     rep["engine_checkout"] = head
     text = json.dumps(rep, indent=1, ensure_ascii=False) + "\n"
     if "--check" in sys.argv:
-        old = json.load(open(os.path.join(HERE, "SUMMARY.json"), encoding="utf-8")); new = json.loads(text)
+        old = json.load(open(os.path.join(HERE, "SUMMARY%s.json" % tag), encoding="utf-8")); new = json.loads(text)
         old.pop("engine_checkout"); new.pop("engine_checkout")
         print("replay", "identical" if old == new else "DIFFERS"); return 0 if old == new else 1
-    open(os.path.join(HERE, "SUMMARY.json"), "w", encoding="utf-8").write(text)
-    with open(os.path.join(HERE, "CENSUS.tsv"), "w", encoding="utf-8") as f:
+    open(os.path.join(HERE, "SUMMARY%s.json" % tag), "w", encoding="utf-8").write(text)
+    with open(os.path.join(HERE, "CENSUS%s.tsv" % tag), "w", encoding="utf-8") as f:
         f.write("place\tlayer\ttime\tabout\trow\tlaws\torders_demanding\tlanguages_least\tlanguages_most\tchance\n")
         rows = rows_of(laws)
         for c in BOX:

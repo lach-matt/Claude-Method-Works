@@ -1,0 +1,3602 @@
+{
+ "alone": {
+  "L01": {
+   "C02": "ruled",
+   "C03": "not known"
+  },
+  "L02": {
+   "C01": "ruled",
+   "C04": "ruled",
+   "C05": "shown",
+   "C06": "ruled"
+  },
+  "L03": {
+   "C01": "ruled",
+   "C53": "ruled"
+  },
+  "L04": {
+   "C01": "ruled"
+  },
+  "L05": {
+   "C01": "ruled",
+   "C54": "ruled",
+   "C57": "shown"
+  },
+  "L06": {
+   "C01": "ruled",
+   "C54": "ruled",
+   "C55": "ruled",
+   "C47": "asked for, nothing gives it"
+  },
+  "L07": {
+   "C54": "ruled",
+   "not C55": "against a ruling"
+  },
+  "L08": {
+   "C01": "ruled",
+   "C73": "shown"
+  },
+  "L09": {
+   "C01": "ruled",
+   "C47": "asked for, nothing gives it"
+  },
+  "L10": {
+   "C01": "ruled",
+   "C49": "not known"
+  },
+  "L11": {
+   "C01": "ruled",
+   "C47": "asked for, nothing gives it",
+   "C51": "asked for, nothing gives it"
+  },
+  "L12": {
+   "C76": "not known"
+  },
+  "L13": {
+   "C02": "ruled",
+   "C74": "shown",
+   "C75": "ruled"
+  },
+  "L14": {
+   "C71": "not known",
+   "C72": "not known",
+   "C54": "ruled"
+  },
+  "L15": {
+   "C01": "ruled",
+   "C41": "shown",
+   "C42": "ruled"
+  },
+  "L16": {
+   "C01": "ruled",
+   "C41": "shown",
+   "C42": "ruled",
+   "C44": "shown"
+  },
+  "L17": {
+   "C01": "ruled",
+   "C41": "shown",
+   "C42": "ruled",
+   "C45": "shown",
+   "C59": "shown",
+   "C61": "not known",
+   "C62": "shown"
+  },
+  "L18": {
+   "C01": "ruled",
+   "C58": "shown",
+   "C59": "shown"
+  },
+  "L19": {
+   "C54": "ruled",
+   "C60": "not known",
+   "not C46": "against a ruling",
+   "C43": "false here"
+  },
+  "L20": {
+   "C43": "false here",
+   "C60": "not known"
+  },
+  "L21": {
+   "C63": "ruled",
+   "C14": "ruled"
+  },
+  "L22": {
+   "C01": "ruled",
+   "C64": "asked for, nothing gives it"
+  },
+  "L23": {
+   "C01": "ruled",
+   "C06": "ruled",
+   "C98": "ruled",
+   "C97": "not known"
+  },
+  "L24": {
+   "C01": "ruled",
+   "C06": "ruled",
+   "C08": "shown",
+   "C78": "shown"
+  },
+  "L25": {
+   "C01": "ruled",
+   "C06": "ruled",
+   "C08": "shown"
+  },
+  "L26": {
+   "C01": "ruled",
+   "C07": "not known",
+   "C09": "not known"
+  },
+  "L27": {
+   "C10": "shown",
+   "C111": "not known"
+  },
+  "L28": {
+   "not C10": "false here"
+  },
+  "L29": {
+   "C01": "ruled",
+   "C06": "ruled"
+  },
+  "L30": {
+   "C01": "ruled",
+   "C06": "ruled",
+   "C79": "ruled",
+   "C80": "ruled",
+   "C81": "shown"
+  },
+  "L31": {
+   "C13": "ruled"
+  },
+  "L32": {
+   "C13": "ruled",
+   "not C12": "against a ruling"
+  },
+  "L33": {
+   "C01": "ruled",
+   "C13": "ruled",
+   "not C12": "against a ruling"
+  },
+  "L34": {
+   "C01": "ruled",
+   "C13": "ruled",
+   "not C12": "against a ruling",
+   "C81": "shown"
+  },
+  "L35": {
+   "C01": "ruled",
+   "C13": "ruled",
+   "not C12": "against a ruling",
+   "C83": "not known"
+  },
+  "L36": {
+   "C01": "ruled",
+   "C12": "ruled",
+   "C107": "ruled",
+   "not C13": "against a ruling",
+   "not C10": "false here",
+   "not C11": "false here",
+   "C104": "asked for, nothing gives it"
+  },
+  "L37": {
+   "not C01": "against a ruling",
+   "C95": "not known",
+   "C96": "shown"
+  },
+  "L38": {
+   "not C01": "against a ruling",
+   "C95": "not known"
+  },
+  "L39": {
+   "C01": "ruled",
+   "C14": "ruled"
+  },
+  "L40": {},
+  "L41": {
+   "C01": "ruled",
+   "C14": "ruled",
+   "C20": "ruled"
+  },
+  "L42": {
+   "C14": "ruled",
+   "C106": "shown"
+  },
+  "L43": {
+   "C08": "shown",
+   "C14": "ruled"
+  },
+  "L44": {
+   "C02": "ruled",
+   "C14": "ruled",
+   "C26": "ruled",
+   "C28": "shown"
+  },
+  "L45": {
+   "C26": "ruled",
+   "C78": "shown",
+   "C79": "ruled"
+  },
+  "L46": {
+   "C02": "ruled",
+   "C11": "shown",
+   "C26": "ruled",
+   "C109": "shown",
+   "C120": "not known"
+  },
+  "L47": {
+   "not C30": "not known"
+  },
+  "L48": {
+   "C14": "ruled",
+   "C27": "ruled"
+  },
+  "L49": {
+   "C01": "ruled",
+   "C31": "not known",
+   "C32": "not known",
+   "C33": "false here"
+  },
+  "L50": {
+   "C01": "ruled",
+   "C06": "ruled",
+   "C31": "not known",
+   "C32": "not known",
+   "C33": "false here",
+   "C34": "ruled",
+   "C35": "ruled",
+   "C36": "not known",
+   "not C13": "against a ruling"
+  },
+  "L51": {
+   "C94": "not known",
+   "C14": "ruled"
+  },
+  "L52": {
+   "C107": "ruled",
+   "not C13": "against a ruling",
+   "not C104": "not known"
+  },
+  "L53": {
+   "C01": "ruled",
+   "C12": "ruled",
+   "not C13": "against a ruling",
+   "C37": "not known"
+  },
+  "L54": {
+   "C14": "ruled",
+   "not C39": "against a ruling"
+  },
+  "L55": {
+   "C110": "shown",
+   "C26": "ruled",
+   "C69": "not known",
+   "C97": "not known"
+  },
+  "L56": {
+   "C110": "shown",
+   "C69": "not known",
+   "C70": "not known"
+  },
+  "L57": {
+   "C110": "shown",
+   "C78": "shown",
+   "C101": "shown"
+  },
+  "L58": {
+   "C23": "asked for, nothing gives it",
+   "C29": "asked for, nothing gives it",
+   "C40": "not known"
+  },
+  "L59": {
+   "C54": "ruled",
+   "C66": "ruled"
+  },
+  "L60": {
+   "C66": "ruled"
+  },
+  "L61": {
+   "C01": "ruled",
+   "C05": "shown",
+   "C53": "ruled",
+   "C54": "ruled",
+   "C66": "ruled",
+   "C68": "not known"
+  },
+  "L62": {
+   "C01": "ruled",
+   "C53": "ruled",
+   "not C05": "false here"
+  },
+  "L63": {
+   "C78": "shown"
+  },
+  "L64": {
+   "C86": "ruled"
+  },
+  "L65": {
+   "C44": "shown",
+   "C92": "ruled"
+  },
+  "L66": {
+   "C78": "shown",
+   "C85": "ruled",
+   "C90": "shown"
+  },
+  "L67": {
+   "C88": "ruled",
+   "C89": "ruled"
+  },
+  "L68": {
+   "C80": "ruled",
+   "C85": "ruled",
+   "C90": "shown"
+  },
+  "L69": {
+   "C91": "not known"
+  },
+  "L70": {
+   "C07": "not known",
+   "C11": "shown"
+  },
+  "L71": {
+   "C110": "shown",
+   "not C11": "false here",
+   "C14": "ruled"
+  },
+  "L72": {
+   "not C10": "false here"
+  },
+  "L73": {
+   "C08": "shown",
+   "C09": "not known",
+   "C14": "ruled",
+   "C113": "not known",
+   "C114": "ruled"
+  },
+  "L74": {
+   "C95": "not known",
+   "C14": "ruled"
+  },
+  "L75": {
+   "C95": "not known"
+  },
+  "L76": {
+   "not C11": "false here"
+  }
+ },
+ "own_contradiction": [],
+ "clashes": [
+  {
+   "laws": [
+    "L01",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L01",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L02",
+    "L33"
+   ],
+   "over": [
+    "C06"
+   ]
+  },
+  {
+   "laws": [
+    "L02",
+    "L36"
+   ],
+   "over": [
+    "C06"
+   ]
+  },
+  {
+   "laws": [
+    "L02",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L02",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L02",
+    "L62"
+   ],
+   "over": [
+    "C05"
+   ]
+  },
+  {
+   "laws": [
+    "L03",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L03",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L04",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L04",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L05",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L05",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L06",
+    "L07"
+   ],
+   "over": [
+    "C55"
+   ]
+  },
+  {
+   "laws": [
+    "L06",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L06",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L08",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L08",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L09",
+    "L19"
+   ],
+   "over": [
+    "C46"
+   ]
+  },
+  {
+   "laws": [
+    "L09",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L09",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L09",
+    "L51"
+   ],
+   "over": [
+    "C46"
+   ]
+  },
+  {
+   "laws": [
+    "L10",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L10",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L11",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L11",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L15",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L15",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L16",
+    "L19"
+   ],
+   "over": [
+    "not C43"
+   ]
+  },
+  {
+   "laws": [
+    "L16",
+    "L20"
+   ],
+   "over": [
+    "not C43"
+   ]
+  },
+  {
+   "laws": [
+    "L16",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L16",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L17",
+    "L19"
+   ],
+   "over": [
+    "not C43"
+   ]
+  },
+  {
+   "laws": [
+    "L17",
+    "L20"
+   ],
+   "over": [
+    "not C43"
+   ]
+  },
+  {
+   "laws": [
+    "L17",
+    "L21"
+   ],
+   "over": [
+    "C61"
+   ]
+  },
+  {
+   "laws": [
+    "L17",
+    "L22"
+   ],
+   "over": [
+    "C61"
+   ]
+  },
+  {
+   "laws": [
+    "L17",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L17",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L18",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L18",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L20",
+    "L41"
+   ],
+   "over": [
+    "not C20"
+   ]
+  },
+  {
+   "laws": [
+    "L20",
+    "L42"
+   ],
+   "over": [
+    "not C15"
+   ]
+  },
+  {
+   "laws": [
+    "L20",
+    "L55"
+   ],
+   "over": [
+    "not C20"
+   ]
+  },
+  {
+   "laws": [
+    "L21",
+    "L69"
+   ],
+   "over": [
+    "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L22",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L22",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L23",
+    "L28"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L23",
+    "L32"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L23",
+    "L33"
+   ],
+   "over": [
+    "C06"
+   ]
+  },
+  {
+   "laws": [
+    "L23",
+    "L34"
+   ],
+   "over": [
+    "C80"
+   ]
+  },
+  {
+   "laws": [
+    "L23",
+    "L36"
+   ],
+   "over": [
+    "C06",
+    "C10",
+    "C80"
+   ]
+  },
+  {
+   "laws": [
+    "L23",
+    "L37"
+   ],
+   "over": [
+    "C01",
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L23",
+    "L38"
+   ],
+   "over": [
+    "C01",
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L23",
+    "L68"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L23",
+    "L72"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L24",
+    "L33"
+   ],
+   "over": [
+    "C06"
+   ]
+  },
+  {
+   "laws": [
+    "L24",
+    "L34"
+   ],
+   "over": [
+    "C80"
+   ]
+  },
+  {
+   "laws": [
+    "L24",
+    "L36"
+   ],
+   "over": [
+    "C06",
+    "C80"
+   ]
+  },
+  {
+   "laws": [
+    "L24",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L24",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L24",
+    "L75"
+   ],
+   "over": [
+    "C78"
+   ]
+  },
+  {
+   "laws": [
+    "L25",
+    "L28"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L25",
+    "L32"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L25",
+    "L33"
+   ],
+   "over": [
+    "C06"
+   ]
+  },
+  {
+   "laws": [
+    "L25",
+    "L36"
+   ],
+   "over": [
+    "C06",
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L25",
+    "L37"
+   ],
+   "over": [
+    "C01",
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L25",
+    "L38"
+   ],
+   "over": [
+    "C01",
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L25",
+    "L68"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L25",
+    "L72"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L26",
+    "L32"
+   ],
+   "over": [
+    "C11"
+   ]
+  },
+  {
+   "laws": [
+    "L26",
+    "L33"
+   ],
+   "over": [
+    "C07"
+   ]
+  },
+  {
+   "laws": [
+    "L26",
+    "L36"
+   ],
+   "over": [
+    "C07",
+    "C11"
+   ]
+  },
+  {
+   "laws": [
+    "L26",
+    "L37"
+   ],
+   "over": [
+    "C01",
+    "C11"
+   ]
+  },
+  {
+   "laws": [
+    "L26",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L26",
+    "L68"
+   ],
+   "over": [
+    "C11"
+   ]
+  },
+  {
+   "laws": [
+    "L26",
+    "L71"
+   ],
+   "over": [
+    "C11"
+   ]
+  },
+  {
+   "laws": [
+    "L26",
+    "L76"
+   ],
+   "over": [
+    "C11"
+   ]
+  },
+  {
+   "laws": [
+    "L27",
+    "L28"
+   ],
+   "over": [
+    "C10",
+    "C110"
+   ]
+  },
+  {
+   "laws": [
+    "L27",
+    "L32"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L27",
+    "L36"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L27",
+    "L37"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L27",
+    "L38"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L27",
+    "L68"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L27",
+    "L72"
+   ],
+   "over": [
+    "C10"
+   ]
+  },
+  {
+   "laws": [
+    "L28",
+    "L55"
+   ],
+   "over": [
+    "not C110"
+   ]
+  },
+  {
+   "laws": [
+    "L28",
+    "L56"
+   ],
+   "over": [
+    "not C110"
+   ]
+  },
+  {
+   "laws": [
+    "L28",
+    "L57"
+   ],
+   "over": [
+    "not C110"
+   ]
+  },
+  {
+   "laws": [
+    "L28",
+    "L71"
+   ],
+   "over": [
+    "not C110"
+   ]
+  },
+  {
+   "laws": [
+    "L29",
+    "L33"
+   ],
+   "over": [
+    "C06"
+   ]
+  },
+  {
+   "laws": [
+    "L29",
+    "L36"
+   ],
+   "over": [
+    "C06"
+   ]
+  },
+  {
+   "laws": [
+    "L29",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L29",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L30",
+    "L33"
+   ],
+   "over": [
+    "C06"
+   ]
+  },
+  {
+   "laws": [
+    "L30",
+    "L34"
+   ],
+   "over": [
+    "C80"
+   ]
+  },
+  {
+   "laws": [
+    "L30",
+    "L36"
+   ],
+   "over": [
+    "C06",
+    "C80"
+   ]
+  },
+  {
+   "laws": [
+    "L30",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L30",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L31",
+    "L36"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L31",
+    "L49"
+   ],
+   "over": [
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L31",
+    "L50"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L31",
+    "L52"
+   ],
+   "over": [
+    "C13"
+   ]
+  },
+  {
+   "laws": [
+    "L31",
+    "L53"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L32",
+    "L36"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L32",
+    "L46"
+   ],
+   "over": [
+    "not C11"
+   ]
+  },
+  {
+   "laws": [
+    "L32",
+    "L49"
+   ],
+   "over": [
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L32",
+    "L50"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L32",
+    "L52"
+   ],
+   "over": [
+    "C13"
+   ]
+  },
+  {
+   "laws": [
+    "L32",
+    "L53"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L32",
+    "L70"
+   ],
+   "over": [
+    "not C11"
+   ]
+  },
+  {
+   "laws": [
+    "L33",
+    "L36"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L33",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L33",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L33",
+    "L49"
+   ],
+   "over": [
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L33",
+    "L50"
+   ],
+   "over": [
+    "C13",
+    "not C06",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L33",
+    "L52"
+   ],
+   "over": [
+    "C13"
+   ]
+  },
+  {
+   "laws": [
+    "L33",
+    "L53"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L33",
+    "L70"
+   ],
+   "over": [
+    "not C07"
+   ]
+  },
+  {
+   "laws": [
+    "L34",
+    "L36"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L34",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L34",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L34",
+    "L49"
+   ],
+   "over": [
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L34",
+    "L50"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L34",
+    "L52"
+   ],
+   "over": [
+    "C13"
+   ]
+  },
+  {
+   "laws": [
+    "L34",
+    "L53"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L34",
+    "L68"
+   ],
+   "over": [
+    "not C80"
+   ]
+  },
+  {
+   "laws": [
+    "L35",
+    "L36"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L35",
+    "L37"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L35",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L35",
+    "L49"
+   ],
+   "over": [
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L35",
+    "L50"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L35",
+    "L52"
+   ],
+   "over": [
+    "C13"
+   ]
+  },
+  {
+   "laws": [
+    "L35",
+    "L53"
+   ],
+   "over": [
+    "C13",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L36",
+    "L37"
+   ],
+   "over": [
+    "C01",
+    "C12",
+    "not C13"
+   ]
+  },
+  {
+   "laws": [
+    "L36",
+    "L38"
+   ],
+   "over": [
+    "C01"
+   ]
+  },
+  {
+   "laws": [
+    "L36",
+    "L46"
+   ],
+   "over": [
+    "not C11"
+   ]
+  },
+  {
+   "laws": [
+    "L36",
+    "L50"
+   ],
+   "over": [
+    "not C06"
+   ]
+  },
+  {
+   "laws": [
+    "L36",
+    "L52"
+   ],
+   "over": [
+    "C104"
+   ]
+  },
+  {
+   "laws": [
+    "L36",
+    "L68"
+   ],
+   "over": [
+    "C12",
+    "not C13",
+    "not C80"
+   ]
+  },
+  {
+   "laws": [
+    "L36",
+    "L70"
+   ],
+   "over": [
+    "not C07",
+    "not C11"
+   ]
+  },
+  {
+   "laws": [
+    "L37",
+    "L39"
+   ],
+   "over": [
+    "not C01"
+   ]
+  },
+  {
+   "laws": [
+    "L37",
+    "L41"
+   ],
+   "over": [
+    "not C01"
+   ]
+  },
+  {
+   "laws": [
+    "L37",
+    "L46"
+   ],
+   "over": [
+    "not C11"
+   ]
+  },
+  {
+   "laws": [
+    "L37",
+    "L49"
+   ],
+   "over": [
+    "not C01",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L37",
+    "L50"
+   ],
+   "over": [
+    "C13",
+    "not C01",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L37",
+    "L52"
+   ],
+   "over": [
+    "C13"
+   ]
+  },
+  {
+   "laws": [
+    "L37",
+    "L53"
+   ],
+   "over": [
+    "C13",
+    "not C01",
+    "not C12"
+   ]
+  },
+  {
+   "laws": [
+    "L37",
+    "L61"
+   ],
+   "over": [
+    "not C01"
+   ]
+  },
+  {
+   "laws": [
+    "L37",
+    "L62"
+   ],
+   "over": [
+    "not C01"
+   ]
+  },
+  {
+   "laws": [
+    "L37",
+    "L69"
+   ],
+   "over": [
+    "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L37",
+    "L70"
+   ],
+   "over": [
+    "not C11"
+   ]
+  },
+  {
+   "laws": [
+    "L38",
+    "L39"
+   ],
+   "over": [
+    "not C01"
+   ]
+  },
+  {
+   "laws": [
+    "L38",
+    "L41"
+   ],
+   "over": [
+    "not C01"
+   ]
+  },
+  {
+   "laws": [
+    "L38",
+    "L49"
+   ],
+   "over": [
+    "not C01"
+   ]
+  },
+  {
+   "laws": [
+    "L38",
+    "L50"
+   ],
+   "over": [
+    "not C01",
+    "not C38"
+   ]
+  },
+  {
+   "laws": [
+    "L38",
+    "L53"
+   ],
+   "over": [
+    "not C01"
+   ]
+  },
+  {
+   "laws": [
+    "L38",
+    "L61"
+   ],
+   "over": [
+    "not C01"
+   ]
+  },
+  {
+   "laws": [
+    "L38",
+    "L62"
+   ],
+   "over": [
+    "not C01"
+   ]
+  },
+  {
+   "laws": [
+    "L39",
+    "L69"
+   ],
+   "over": [
+    "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L41",
+    "L58"
+   ],
+   "over": [
+    "not C25"
+   ]
+  },
+  {
+   "laws": [
+    "L41",
+    "L69"
+   ],
+   "over": [
+    "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L42",
+    "L69"
+   ],
+   "over": [
+    "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L43",
+    "L69"
+   ],
+   "over": [
+    "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L44",
+    "L69"
+   ],
+   "over": [
+    "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L45",
+    "L75"
+   ],
+   "over": [
+    "C78"
+   ]
+  },
+  {
+   "laws": [
+    "L46",
+    "L58"
+   ],
+   "over": [
+    "not C29"
+   ]
+  },
+  {
+   "laws": [
+    "L46",
+    "L68"
+   ],
+   "over": [
+    "C11"
+   ]
+  },
+  {
+   "laws": [
+    "L46",
+    "L71"
+   ],
+   "over": [
+    "C11"
+   ]
+  },
+  {
+   "laws": [
+    "L46",
+    "L76"
+   ],
+   "over": [
+    "C11"
+   ]
+  },
+  {
+   "laws": [
+    "L47",
+    "L58"
+   ],
+   "over": [
+    "not C29"
+   ]
+  },
+  {
+   "laws": [
+    "L48",
+    "L69"
+   ],
+   "over": [
+    "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L49",
+    "L52"
+   ],
+   "over": [
+    "C33"
+   ]
+  },
+  {
+   "laws": [
+    "L49",
+    "L68"
+   ],
+   "over": [
+    "C12"
+   ]
+  },
+  {
+   "laws": [
+    "L49",
+    "L69"
+   ],
+   "over": [
+    "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L50",
+    "L52"
+   ],
+   "over": [
+    "C33"
+   ]
+  },
+  {
+   "laws": [
+    "L50",
+    "L54"
+   ],
+   "over": [
+    "C38"
+   ]
+  },
+  {
+   "laws": [
+    "L50",
+    "L68"
+   ],
+   "over": [
+    "C12",
+    "not C13"
+   ]
+  },
+  {
+   "laws": [
+    "L50",
+    "L69"
+   ],
+   "over": [
+    "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L51",
+    "L69"
+   ],
+   "over": [
+    "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L52",
+    "L58"
+   ],
+   "over": [
+    "not C29"
+   ]
+  },
+  {
+   "laws": [
+    "L52",
+    "L68"
+   ],
+   "over": [
+    "not C13"
+   ]
+  },
+  {
+   "laws": [
+    "L53",
+    "L68"
+   ],
+   "over": [
+    "C12",
+    "not C13"
+   ]
+  },
+  {
+   "laws": [
+    "L54",
+    "L56"
+   ],
+   "over": [
+    "not C39"
+   ]
+  },
+  {
+   "laws": [
+    "L54",
+    "L58"
+   ],
+   "over": [
+    "not C39"
+   ]
+  },
+  {
+   "laws": [
+    "L54",
+    "L69"
+   ],
+   "over": [
+    "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L57",
+    "L75"
+   ],
+   "over": [
+    "C78"
+   ]
+  },
+  {
+   "laws": [
+    "L58",
+    "L71"
+   ],
+   "over": [
+    "C29"
+   ]
+  },
+  {
+   "laws": [
+    "L61",
+    "L62"
+   ],
+   "over": [
+    "C05"
+   ]
+  },
+  {
+   "laws": [
+    "L63",
+    "L75"
+   ],
+   "over": [
+    "C78"
+   ]
+  },
+  {
+   "laws": [
+    "L66",
+    "L75"
+   ],
+   "over": [
+    "C78"
+   ]
+  },
+  {
+   "laws": [
+    "L68",
+    "L70"
+   ],
+   "over": [
+    "not C11"
+   ]
+  },
+  {
+   "laws": [
+    "L69",
+    "L71"
+   ],
+   "over": [
+    "not C14"
+   ]
+  },
+  {
+   "laws": [
+    "L69",
+    "L73"
+   ],
+   "over": [
+    "not C14"
+   ]
+  },
+  {
+   "laws": [
+    "L69",
+    "L74"
+   ],
+   "over": [
+    "not C14"
+   ]
+  },
+  {
+   "laws": [
+    "L70",
+    "L71"
+   ],
+   "over": [
+    "C11"
+   ]
+  },
+  {
+   "laws": [
+    "L70",
+    "L76"
+   ],
+   "over": [
+    "C11"
+   ]
+  }
+ ],
+ "clash_free_laws": [
+  "L12",
+  "L13",
+  "L14",
+  "L40",
+  "L59",
+  "L60",
+  "L64",
+  "L65",
+  "L67"
+ ],
+ "conditions_clashed_over": [
+  {
+   "condition": "C01",
+   "words": "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
+   "pairs": 64
+  },
+  {
+   "condition": "C13",
+   "words": "The narrowest place on the way is as wide as the mouths.",
+   "pairs": 28
+  },
+  {
+   "condition": "C12",
+   "words": "Between the two mouths lies an inside, where things are trapped or can wait.",
+   "pairs": 28
+  },
+  {
+   "condition": "C10",
+   "words": "Our mouth has the full pull of an empty hole.",
+   "pairs": 21
+  },
+  {
+   "condition": "C11",
+   "words": "Position n's mouth has the full pull of an empty hole.",
+   "pairs": 18
+  },
+  {
+   "condition": "C14",
+   "words": "Light that goes in at our mouth comes out at position n.",
+   "pairs": 15
+  },
+  {
+   "condition": "C06",
+   "words": "The space round our mouth is empty: nothing of its own stands there.",
+   "pairs": 14
+  },
+  {
+   "condition": "C80",
+   "words": "What stands at our mouth weighs exactly the README's energy E.",
+   "pairs": 8
+  },
+  {
+   "condition": "C78",
+   "words": "A mouth has room for just as many bits as a quarter of its area counts.",
+   "pairs": 5
+  },
+  {
+   "condition": "C110",
+   "words": "Our mouth sends out heat, as a black hole does.",
+   "pairs": 5
+  },
+  {
+   "condition": "C43",
+   "words": "Our plane and position n's lie in one smooth stretch of bulk, with no horizon and no cut between them.",
+   "pairs": 4
+  },
+  {
+   "condition": "C07",
+   "words": "The space round position n's mouth is empty.",
+   "pairs": 4
+  },
+  {
+   "condition": "C29",
+   "words": "Position n's mouth stays white until the README is out.",
+   "pairs": 4
+  },
+  {
+   "condition": "C05",
+   "words": "A mouth is so much smaller than the bulk's bend length that the bend can be left out beside it.",
+   "pairs": 2
+  },
+  {
+   "condition": "C46",
+   "words": "Position n's plane has a push of its own, which may be unlike ours.",
+   "pairs": 2
+  },
+  {
+   "condition": "C61",
+   "words": "The bulk and our space are smooth everywhere: nothing is cut and no bad place forms.",
+   "pairs": 2
+  },
+  {
+   "condition": "C20",
+   "words": "The mouth and the throat keep one size while the README goes through.",
+   "pairs": 2
+  },
+  {
+   "condition": "C38",
+   "words": "Nowhere on the corridor is there a surface past which the start no longer settles what happens.",
+   "pairs": 2
+  },
+  {
+   "condition": "C33",
+   "words": "The inside holds no light and no other field that counts.",
+   "pairs": 2
+  },
+  {
+   "condition": "C39",
+   "words": "The corridor doesn't stand for good: its mouths close when the trip is over.",
+   "pairs": 2
+  },
+  {
+   "condition": "C55",
+   "words": "Across our plane the heavy field makes one full turn and ends in the very place where it began.",
+   "pairs": 1
+  },
+  {
+   "condition": "C15",
+   "words": "Nothing comes back from position n to us through the corridor.",
+   "pairs": 1
+  },
+  {
+   "condition": "C104",
+   "words": "The inside is slow, or its throat is above 0.95 of its mouth.",
+   "pairs": 1
+  },
+  {
+   "condition": "C25",
+   "words": "The whole energy E of position n's mouth goes, at its closing, into building the copy.",
+   "pairs": 1
+  }
+ ],
+ "largest_sets": [
+  {
+   "size": 52,
+   "left_out": [
+    "L07",
+    "L17",
+    "L19",
+    "L20",
+    "L28",
+    "L31",
+    "L32",
+    "L33",
+    "L34",
+    "L35",
+    "L36",
+    "L37",
+    "L38",
+    "L51",
+    "L52",
+    "L54",
+    "L58",
+    "L62",
+    "L68",
+    "L69",
+    "L71",
+    "L72",
+    "L75",
+    "L76"
+   ],
+   "missing": [
+    "C03",
+    "C07",
+    "C09",
+    "C111",
+    "C113",
+    "C120",
+    "C31",
+    "C32",
+    "C33",
+    "C36",
+    "C37",
+    "C47",
+    "C49",
+    "C51",
+    "C68",
+    "C69",
+    "C71",
+    "C72",
+    "C76",
+    "C95",
+    "C97",
+    "not C13"
+   ],
+   "missing_words": [
+    "The bulk's law of gravity is local, of second order, and loses nothing.",
+    "The space round position n's mouth is empty.",
+    "Position n's mouth stands still.",
+    "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
+    "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
+    "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
+    "The inside holds no light and no other field that counts.",
+    "The narrow place inside is round.",
+    "No more than 1 part in 400 million of the README's light turns to one side over the other.",
+    "The bulk's law is finely tuned so that a plane lies flat at every push.",
+    "Every cell wall pushes at least as hard as the least push that lets it stand still.",
+    "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
+    "Our mouth carries more magnetic charges than a least number.",
+    "Our mouth stays on our plane from the opening to its end.",
+    "The separate field comes in at least five exactly equal copies.",
+    "Nothing else in the bulk moves the light field.",
+    "Empty space looks the same at every point of a wall.",
+    "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
+    "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: The narrowest place on the way is as wide as the mouths."
+   ],
+   "rests_on_rulings": [
+    "C01",
+    "C02",
+    "C04",
+    "C06",
+    "C114",
+    "C12",
+    "C14",
+    "C20",
+    "C26",
+    "C27",
+    "C34",
+    "C35",
+    "C42",
+    "C53",
+    "C54",
+    "C55",
+    "C63",
+    "C64",
+    "C66",
+    "C70",
+    "C75",
+    "C79",
+    "C80",
+    "C85",
+    "C86",
+    "C88",
+    "C89",
+    "C92",
+    "C98",
+    "not C30"
+   ]
+  },
+  {
+   "size": 52,
+   "left_out": [
+    "L07",
+    "L09",
+    "L17",
+    "L19",
+    "L20",
+    "L28",
+    "L31",
+    "L32",
+    "L33",
+    "L34",
+    "L35",
+    "L36",
+    "L37",
+    "L38",
+    "L52",
+    "L54",
+    "L58",
+    "L62",
+    "L68",
+    "L69",
+    "L71",
+    "L72",
+    "L75",
+    "L76"
+   ],
+   "missing": [
+    "C03",
+    "C07",
+    "C09",
+    "C111",
+    "C113",
+    "C120",
+    "C31",
+    "C32",
+    "C33",
+    "C36",
+    "C37",
+    "C47",
+    "C49",
+    "C51",
+    "C68",
+    "C69",
+    "C71",
+    "C72",
+    "C76",
+    "C94",
+    "C95",
+    "C97",
+    "not C13"
+   ],
+   "missing_words": [
+    "The bulk's law of gravity is local, of second order, and loses nothing.",
+    "The space round position n's mouth is empty.",
+    "Position n's mouth stands still.",
+    "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
+    "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
+    "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
+    "The inside holds no light and no other field that counts.",
+    "The narrow place inside is round.",
+    "No more than 1 part in 400 million of the README's light turns to one side over the other.",
+    "The bulk's law is finely tuned so that a plane lies flat at every push.",
+    "Every cell wall pushes at least as hard as the least push that lets it stand still.",
+    "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
+    "Our mouth carries more magnetic charges than a least number.",
+    "Our mouth stays on our plane from the opening to its end.",
+    "The separate field comes in at least five exactly equal copies.",
+    "Nothing else in the bulk moves the light field.",
+    "Empty space looks the same at every point of a wall.",
+    "The bounce's clock is the bulk's constant, which a side's push sets.",
+    "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
+    "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: The narrowest place on the way is as wide as the mouths."
+   ],
+   "rests_on_rulings": [
+    "C01",
+    "C02",
+    "C04",
+    "C06",
+    "C114",
+    "C12",
+    "C14",
+    "C20",
+    "C26",
+    "C27",
+    "C34",
+    "C35",
+    "C42",
+    "C53",
+    "C54",
+    "C55",
+    "C63",
+    "C64",
+    "C66",
+    "C70",
+    "C75",
+    "C79",
+    "C80",
+    "C85",
+    "C86",
+    "C88",
+    "C89",
+    "C92",
+    "C98",
+    "not C30"
+   ]
+  },
+  {
+   "size": 52,
+   "left_out": [
+    "L07",
+    "L09",
+    "L16",
+    "L17",
+    "L20",
+    "L28",
+    "L31",
+    "L32",
+    "L33",
+    "L34",
+    "L35",
+    "L36",
+    "L37",
+    "L38",
+    "L52",
+    "L54",
+    "L58",
+    "L62",
+    "L68",
+    "L69",
+    "L71",
+    "L72",
+    "L75",
+    "L76"
+   ],
+   "missing": [
+    "C03",
+    "C07",
+    "C09",
+    "C111",
+    "C113",
+    "C120",
+    "C31",
+    "C32",
+    "C33",
+    "C36",
+    "C37",
+    "C43",
+    "C47",
+    "C49",
+    "C51",
+    "C60",
+    "C68",
+    "C69",
+    "C71",
+    "C72",
+    "C76",
+    "C94",
+    "C95",
+    "C97",
+    "not C13",
+    "not C46"
+   ],
+   "missing_words": [
+    "The bulk's law of gravity is local, of second order, and loses nothing.",
+    "The space round position n's mouth is empty.",
+    "Position n's mouth stands still.",
+    "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
+    "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
+    "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
+    "The inside holds no light and no other field that counts.",
+    "The narrow place inside is round.",
+    "No more than 1 part in 400 million of the README's light turns to one side over the other.",
+    "Our plane and position n's lie in one smooth stretch of bulk, with no horizon and no cut between them.",
+    "The bulk's law is finely tuned so that a plane lies flat at every push.",
+    "Every cell wall pushes at least as hard as the least push that lets it stand still.",
+    "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
+    "Position n's plane shows ours the side that ours shows it, so that the turns undo each other.",
+    "Our mouth carries more magnetic charges than a least number.",
+    "Our mouth stays on our plane from the opening to its end.",
+    "The separate field comes in at least five exactly equal copies.",
+    "Nothing else in the bulk moves the light field.",
+    "Empty space looks the same at every point of a wall.",
+    "The bounce's clock is the bulk's constant, which a side's push sets.",
+    "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
+    "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Position n's plane has a push of its own, which may be unlike ours."
+   ],
+   "rests_on_rulings": [
+    "C01",
+    "C02",
+    "C04",
+    "C06",
+    "C114",
+    "C12",
+    "C14",
+    "C20",
+    "C26",
+    "C27",
+    "C34",
+    "C35",
+    "C42",
+    "C53",
+    "C54",
+    "C55",
+    "C63",
+    "C64",
+    "C66",
+    "C70",
+    "C75",
+    "C79",
+    "C80",
+    "C85",
+    "C86",
+    "C88",
+    "C89",
+    "C92",
+    "C98",
+    "not C30"
+   ]
+  },
+  {
+   "size": 52,
+   "left_out": [
+    "L06",
+    "L17",
+    "L19",
+    "L20",
+    "L28",
+    "L31",
+    "L32",
+    "L33",
+    "L34",
+    "L35",
+    "L36",
+    "L37",
+    "L38",
+    "L51",
+    "L52",
+    "L54",
+    "L58",
+    "L62",
+    "L68",
+    "L69",
+    "L71",
+    "L72",
+    "L75",
+    "L76"
+   ],
+   "missing": [
+    "C03",
+    "C07",
+    "C09",
+    "C111",
+    "C113",
+    "C120",
+    "C31",
+    "C32",
+    "C33",
+    "C36",
+    "C37",
+    "C47",
+    "C49",
+    "C51",
+    "C68",
+    "C69",
+    "C71",
+    "C72",
+    "C76",
+    "C95",
+    "C97",
+    "not C13",
+    "not C55"
+   ],
+   "missing_words": [
+    "The bulk's law of gravity is local, of second order, and loses nothing.",
+    "The space round position n's mouth is empty.",
+    "Position n's mouth stands still.",
+    "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
+    "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
+    "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
+    "The inside holds no light and no other field that counts.",
+    "The narrow place inside is round.",
+    "No more than 1 part in 400 million of the README's light turns to one side over the other.",
+    "The bulk's law is finely tuned so that a plane lies flat at every push.",
+    "Every cell wall pushes at least as hard as the least push that lets it stand still.",
+    "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
+    "Our mouth carries more magnetic charges than a least number.",
+    "Our mouth stays on our plane from the opening to its end.",
+    "The separate field comes in at least five exactly equal copies.",
+    "Nothing else in the bulk moves the light field.",
+    "Empty space looks the same at every point of a wall.",
+    "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
+    "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Across our plane the heavy field makes one full turn and ends in the very place where it began."
+   ],
+   "rests_on_rulings": [
+    "C01",
+    "C02",
+    "C04",
+    "C06",
+    "C114",
+    "C12",
+    "C14",
+    "C20",
+    "C26",
+    "C27",
+    "C34",
+    "C35",
+    "C42",
+    "C53",
+    "C54",
+    "C63",
+    "C64",
+    "C66",
+    "C70",
+    "C75",
+    "C79",
+    "C80",
+    "C85",
+    "C86",
+    "C88",
+    "C89",
+    "C92",
+    "C98",
+    "not C30"
+   ]
+  },
+  {
+   "size": 52,
+   "left_out": [
+    "L06",
+    "L09",
+    "L17",
+    "L19",
+    "L20",
+    "L28",
+    "L31",
+    "L32",
+    "L33",
+    "L34",
+    "L35",
+    "L36",
+    "L37",
+    "L38",
+    "L52",
+    "L54",
+    "L58",
+    "L62",
+    "L68",
+    "L69",
+    "L71",
+    "L72",
+    "L75",
+    "L76"
+   ],
+   "missing": [
+    "C03",
+    "C07",
+    "C09",
+    "C111",
+    "C113",
+    "C120",
+    "C31",
+    "C32",
+    "C33",
+    "C36",
+    "C37",
+    "C47",
+    "C49",
+    "C51",
+    "C68",
+    "C69",
+    "C71",
+    "C72",
+    "C76",
+    "C94",
+    "C95",
+    "C97",
+    "not C13",
+    "not C55"
+   ],
+   "missing_words": [
+    "The bulk's law of gravity is local, of second order, and loses nothing.",
+    "The space round position n's mouth is empty.",
+    "Position n's mouth stands still.",
+    "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
+    "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
+    "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
+    "The inside holds no light and no other field that counts.",
+    "The narrow place inside is round.",
+    "No more than 1 part in 400 million of the README's light turns to one side over the other.",
+    "The bulk's law is finely tuned so that a plane lies flat at every push.",
+    "Every cell wall pushes at least as hard as the least push that lets it stand still.",
+    "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
+    "Our mouth carries more magnetic charges than a least number.",
+    "Our mouth stays on our plane from the opening to its end.",
+    "The separate field comes in at least five exactly equal copies.",
+    "Nothing else in the bulk moves the light field.",
+    "Empty space looks the same at every point of a wall.",
+    "The bounce's clock is the bulk's constant, which a side's push sets.",
+    "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
+    "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Across our plane the heavy field makes one full turn and ends in the very place where it began."
+   ],
+   "rests_on_rulings": [
+    "C01",
+    "C02",
+    "C04",
+    "C06",
+    "C114",
+    "C12",
+    "C14",
+    "C20",
+    "C26",
+    "C27",
+    "C34",
+    "C35",
+    "C42",
+    "C53",
+    "C54",
+    "C63",
+    "C64",
+    "C66",
+    "C70",
+    "C75",
+    "C79",
+    "C80",
+    "C85",
+    "C86",
+    "C88",
+    "C89",
+    "C92",
+    "C98",
+    "not C30"
+   ]
+  },
+  {
+   "size": 52,
+   "left_out": [
+    "L06",
+    "L09",
+    "L16",
+    "L17",
+    "L20",
+    "L28",
+    "L31",
+    "L32",
+    "L33",
+    "L34",
+    "L35",
+    "L36",
+    "L37",
+    "L38",
+    "L52",
+    "L54",
+    "L58",
+    "L62",
+    "L68",
+    "L69",
+    "L71",
+    "L72",
+    "L75",
+    "L76"
+   ],
+   "missing": [
+    "C03",
+    "C07",
+    "C09",
+    "C111",
+    "C113",
+    "C120",
+    "C31",
+    "C32",
+    "C33",
+    "C36",
+    "C37",
+    "C43",
+    "C47",
+    "C49",
+    "C51",
+    "C60",
+    "C68",
+    "C69",
+    "C71",
+    "C72",
+    "C76",
+    "C94",
+    "C95",
+    "C97",
+    "not C13",
+    "not C46",
+    "not C55"
+   ],
+   "missing_words": [
+    "The bulk's law of gravity is local, of second order, and loses nothing.",
+    "The space round position n's mouth is empty.",
+    "Position n's mouth stands still.",
+    "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
+    "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
+    "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
+    "The inside holds no light and no other field that counts.",
+    "The narrow place inside is round.",
+    "No more than 1 part in 400 million of the README's light turns to one side over the other.",
+    "Our plane and position n's lie in one smooth stretch of bulk, with no horizon and no cut between them.",
+    "The bulk's law is finely tuned so that a plane lies flat at every push.",
+    "Every cell wall pushes at least as hard as the least push that lets it stand still.",
+    "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
+    "Position n's plane shows ours the side that ours shows it, so that the turns undo each other.",
+    "Our mouth carries more magnetic charges than a least number.",
+    "Our mouth stays on our plane from the opening to its end.",
+    "The separate field comes in at least five exactly equal copies.",
+    "Nothing else in the bulk moves the light field.",
+    "Empty space looks the same at every point of a wall.",
+    "The bounce's clock is the bulk's constant, which a side's push sets.",
+    "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
+    "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Position n's plane has a push of its own, which may be unlike ours.",
+    "not: Across our plane the heavy field makes one full turn and ends in the very place where it began."
+   ],
+   "rests_on_rulings": [
+    "C01",
+    "C02",
+    "C04",
+    "C06",
+    "C114",
+    "C12",
+    "C14",
+    "C20",
+    "C26",
+    "C27",
+    "C34",
+    "C35",
+    "C42",
+    "C53",
+    "C54",
+    "C63",
+    "C64",
+    "C66",
+    "C70",
+    "C75",
+    "C79",
+    "C80",
+    "C85",
+    "C86",
+    "C88",
+    "C89",
+    "C92",
+    "C98",
+    "not C30"
+   ]
+  },
+  {
+   "size": 51,
+   "left_out": [
+    "L07",
+    "L19",
+    "L20",
+    "L21",
+    "L22",
+    "L28",
+    "L31",
+    "L32",
+    "L33",
+    "L34",
+    "L35",
+    "L36",
+    "L37",
+    "L38",
+    "L51",
+    "L52",
+    "L54",
+    "L58",
+    "L62",
+    "L68",
+    "L69",
+    "L71",
+    "L72",
+    "L75",
+    "L76"
+   ],
+   "missing": [
+    "C03",
+    "C07",
+    "C09",
+    "C111",
+    "C113",
+    "C120",
+    "C31",
+    "C32",
+    "C33",
+    "C36",
+    "C37",
+    "C47",
+    "C49",
+    "C51",
+    "C61",
+    "C68",
+    "C69",
+    "C71",
+    "C72",
+    "C76",
+    "C95",
+    "C97",
+    "not C13"
+   ],
+   "missing_words": [
+    "The bulk's law of gravity is local, of second order, and loses nothing.",
+    "The space round position n's mouth is empty.",
+    "Position n's mouth stands still.",
+    "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
+    "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
+    "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
+    "The inside holds no light and no other field that counts.",
+    "The narrow place inside is round.",
+    "No more than 1 part in 400 million of the README's light turns to one side over the other.",
+    "The bulk's law is finely tuned so that a plane lies flat at every push.",
+    "Every cell wall pushes at least as hard as the least push that lets it stand still.",
+    "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
+    "The bulk and our space are smooth everywhere: nothing is cut and no bad place forms.",
+    "Our mouth carries more magnetic charges than a least number.",
+    "Our mouth stays on our plane from the opening to its end.",
+    "The separate field comes in at least five exactly equal copies.",
+    "Nothing else in the bulk moves the light field.",
+    "Empty space looks the same at every point of a wall.",
+    "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
+    "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: The narrowest place on the way is as wide as the mouths."
+   ],
+   "rests_on_rulings": [
+    "C01",
+    "C02",
+    "C04",
+    "C06",
+    "C114",
+    "C12",
+    "C14",
+    "C20",
+    "C26",
+    "C27",
+    "C34",
+    "C35",
+    "C42",
+    "C53",
+    "C54",
+    "C55",
+    "C66",
+    "C70",
+    "C75",
+    "C79",
+    "C80",
+    "C85",
+    "C86",
+    "C88",
+    "C89",
+    "C92",
+    "C98",
+    "not C30"
+   ]
+  },
+  {
+   "size": 51,
+   "left_out": [
+    "L07",
+    "L17",
+    "L19",
+    "L20",
+    "L28",
+    "L32",
+    "L33",
+    "L34",
+    "L36",
+    "L37",
+    "L38",
+    "L49",
+    "L50",
+    "L51",
+    "L52",
+    "L53",
+    "L56",
+    "L58",
+    "L62",
+    "L68",
+    "L69",
+    "L71",
+    "L72",
+    "L75",
+    "L76"
+   ],
+   "missing": [
+    "C03",
+    "C07",
+    "C09",
+    "C111",
+    "C113",
+    "C120",
+    "C47",
+    "C49",
+    "C51",
+    "C68",
+    "C69",
+    "C71",
+    "C72",
+    "C76",
+    "C83",
+    "C95",
+    "C97",
+    "not C39"
+   ],
+   "missing_words": [
+    "The bulk's law of gravity is local, of second order, and loses nothing.",
+    "The space round position n's mouth is empty.",
+    "Position n's mouth stands still.",
+    "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
+    "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "The bulk's law is finely tuned so that a plane lies flat at every push.",
+    "Every cell wall pushes at least as hard as the least push that lets it stand still.",
+    "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
+    "Our mouth carries more magnetic charges than a least number.",
+    "Our mouth stays on our plane from the opening to its end.",
+    "The separate field comes in at least five exactly equal copies.",
+    "Nothing else in the bulk moves the light field.",
+    "Empty space looks the same at every point of a wall.",
+    "What holds the mouth presses evenly along it, and clocks run alike all over it.",
+    "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
+    "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: The corridor doesn't stand for good: its mouths close when the trip is over."
+   ],
+   "rests_on_rulings": [
+    "C01",
+    "C02",
+    "C04",
+    "C06",
+    "C114",
+    "C13",
+    "C14",
+    "C20",
+    "C26",
+    "C27",
+    "C42",
+    "C53",
+    "C54",
+    "C55",
+    "C63",
+    "C64",
+    "C66",
+    "C75",
+    "C79",
+    "C80",
+    "C85",
+    "C86",
+    "C88",
+    "C89",
+    "C92",
+    "C98",
+    "not C12",
+    "not C30"
+   ]
+  },
+  {
+   "size": 51,
+   "left_out": [
+    "L07",
+    "L17",
+    "L19",
+    "L20",
+    "L28",
+    "L32",
+    "L33",
+    "L34",
+    "L36",
+    "L37",
+    "L38",
+    "L49",
+    "L50",
+    "L51",
+    "L52",
+    "L53",
+    "L54",
+    "L58",
+    "L62",
+    "L68",
+    "L69",
+    "L71",
+    "L72",
+    "L75",
+    "L76"
+   ],
+   "missing": [
+    "C03",
+    "C07",
+    "C09",
+    "C111",
+    "C113",
+    "C120",
+    "C47",
+    "C49",
+    "C51",
+    "C68",
+    "C69",
+    "C71",
+    "C72",
+    "C76",
+    "C83",
+    "C95",
+    "C97"
+   ],
+   "missing_words": [
+    "The bulk's law of gravity is local, of second order, and loses nothing.",
+    "The space round position n's mouth is empty.",
+    "Position n's mouth stands still.",
+    "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
+    "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "The bulk's law is finely tuned so that a plane lies flat at every push.",
+    "Every cell wall pushes at least as hard as the least push that lets it stand still.",
+    "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
+    "Our mouth carries more magnetic charges than a least number.",
+    "Our mouth stays on our plane from the opening to its end.",
+    "The separate field comes in at least five exactly equal copies.",
+    "Nothing else in the bulk moves the light field.",
+    "Empty space looks the same at every point of a wall.",
+    "What holds the mouth presses evenly along it, and clocks run alike all over it.",
+    "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
+    "The writing light is sent from all sides to one point, as narrow as the mouth."
+   ],
+   "rests_on_rulings": [
+    "C01",
+    "C02",
+    "C04",
+    "C06",
+    "C114",
+    "C13",
+    "C14",
+    "C20",
+    "C26",
+    "C27",
+    "C42",
+    "C53",
+    "C54",
+    "C55",
+    "C63",
+    "C64",
+    "C66",
+    "C70",
+    "C75",
+    "C79",
+    "C80",
+    "C85",
+    "C86",
+    "C88",
+    "C89",
+    "C92",
+    "C98",
+    "not C12",
+    "not C30"
+   ]
+  },
+  {
+   "size": 51,
+   "left_out": [
+    "L07",
+    "L17",
+    "L19",
+    "L20",
+    "L28",
+    "L31",
+    "L32",
+    "L33",
+    "L34",
+    "L35",
+    "L36",
+    "L37",
+    "L38",
+    "L50",
+    "L51",
+    "L52",
+    "L56",
+    "L58",
+    "L62",
+    "L68",
+    "L69",
+    "L71",
+    "L72",
+    "L75",
+    "L76"
+   ],
+   "missing": [
+    "C03",
+    "C07",
+    "C09",
+    "C111",
+    "C113",
+    "C120",
+    "C31",
+    "C32",
+    "C33",
+    "C37",
+    "C47",
+    "C49",
+    "C51",
+    "C68",
+    "C69",
+    "C71",
+    "C72",
+    "C76",
+    "C95",
+    "C97",
+    "not C13",
+    "not C39"
+   ],
+   "missing_words": [
+    "The bulk's law of gravity is local, of second order, and loses nothing.",
+    "The space round position n's mouth is empty.",
+    "Position n's mouth stands still.",
+    "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
+    "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
+    "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
+    "The inside holds no light and no other field that counts.",
+    "No more than 1 part in 400 million of the README's light turns to one side over the other.",
+    "The bulk's law is finely tuned so that a plane lies flat at every push.",
+    "Every cell wall pushes at least as hard as the least push that lets it stand still.",
+    "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
+    "Our mouth carries more magnetic charges than a least number.",
+    "Our mouth stays on our plane from the opening to its end.",
+    "The separate field comes in at least five exactly equal copies.",
+    "Nothing else in the bulk moves the light field.",
+    "Empty space looks the same at every point of a wall.",
+    "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
+    "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: The narrowest place on the way is as wide as the mouths.",
+    "not: The corridor doesn't stand for good: its mouths close when the trip is over."
+   ],
+   "rests_on_rulings": [
+    "C01",
+    "C02",
+    "C04",
+    "C06",
+    "C114",
+    "C12",
+    "C14",
+    "C20",
+    "C26",
+    "C27",
+    "C42",
+    "C53",
+    "C54",
+    "C55",
+    "C63",
+    "C64",
+    "C66",
+    "C75",
+    "C79",
+    "C80",
+    "C85",
+    "C86",
+    "C88",
+    "C89",
+    "C92",
+    "C98",
+    "not C30"
+   ]
+  },
+  {
+   "size": 51,
+   "left_out": [
+    "L07",
+    "L17",
+    "L19",
+    "L20",
+    "L28",
+    "L31",
+    "L32",
+    "L33",
+    "L34",
+    "L35",
+    "L36",
+    "L37",
+    "L38",
+    "L49",
+    "L50",
+    "L51",
+    "L56",
+    "L58",
+    "L62",
+    "L68",
+    "L69",
+    "L71",
+    "L72",
+    "L75",
+    "L76"
+   ],
+   "missing": [
+    "C03",
+    "C07",
+    "C09",
+    "C111",
+    "C113",
+    "C120",
+    "C37",
+    "C47",
+    "C49",
+    "C51",
+    "C68",
+    "C69",
+    "C71",
+    "C72",
+    "C76",
+    "C95",
+    "C97",
+    "not C104",
+    "not C13",
+    "not C39"
+   ],
+   "missing_words": [
+    "The bulk's law of gravity is local, of second order, and loses nothing.",
+    "The space round position n's mouth is empty.",
+    "Position n's mouth stands still.",
+    "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
+    "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "No more than 1 part in 400 million of the README's light turns to one side over the other.",
+    "The bulk's law is finely tuned so that a plane lies flat at every push.",
+    "Every cell wall pushes at least as hard as the least push that lets it stand still.",
+    "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
+    "Our mouth carries more magnetic charges than a least number.",
+    "Our mouth stays on our plane from the opening to its end.",
+    "The separate field comes in at least five exactly equal copies.",
+    "Nothing else in the bulk moves the light field.",
+    "Empty space looks the same at every point of a wall.",
+    "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
+    "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: The inside is slow, or its throat is above 0.95 of its mouth.",
+    "not: The narrowest place on the way is as wide as the mouths.",
+    "not: The corridor doesn't stand for good: its mouths close when the trip is over."
+   ],
+   "rests_on_rulings": [
+    "C01",
+    "C02",
+    "C04",
+    "C06",
+    "C107",
+    "C114",
+    "C12",
+    "C14",
+    "C20",
+    "C26",
+    "C27",
+    "C42",
+    "C53",
+    "C54",
+    "C55",
+    "C63",
+    "C64",
+    "C66",
+    "C75",
+    "C79",
+    "C80",
+    "C85",
+    "C86",
+    "C88",
+    "C89",
+    "C92",
+    "C98",
+    "not C30"
+   ]
+  },
+  {
+   "size": 51,
+   "left_out": [
+    "L07",
+    "L17",
+    "L19",
+    "L20",
+    "L28",
+    "L31",
+    "L32",
+    "L33",
+    "L34",
+    "L35",
+    "L36",
+    "L37",
+    "L38",
+    "L49",
+    "L50",
+    "L51",
+    "L54",
+    "L58",
+    "L62",
+    "L68",
+    "L69",
+    "L71",
+    "L72",
+    "L75",
+    "L76"
+   ],
+   "missing": [
+    "C03",
+    "C07",
+    "C09",
+    "C111",
+    "C113",
+    "C120",
+    "C37",
+    "C47",
+    "C49",
+    "C51",
+    "C68",
+    "C69",
+    "C71",
+    "C72",
+    "C76",
+    "C95",
+    "C97",
+    "not C104",
+    "not C13"
+   ],
+   "missing_words": [
+    "The bulk's law of gravity is local, of second order, and loses nothing.",
+    "The space round position n's mouth is empty.",
+    "Position n's mouth stands still.",
+    "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
+    "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "No more than 1 part in 400 million of the README's light turns to one side over the other.",
+    "The bulk's law is finely tuned so that a plane lies flat at every push.",
+    "Every cell wall pushes at least as hard as the least push that lets it stand still.",
+    "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
+    "Our mouth carries more magnetic charges than a least number.",
+    "Our mouth stays on our plane from the opening to its end.",
+    "The separate field comes in at least five exactly equal copies.",
+    "Nothing else in the bulk moves the light field.",
+    "Empty space looks the same at every point of a wall.",
+    "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
+    "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: The inside is slow, or its throat is above 0.95 of its mouth.",
+    "not: The narrowest place on the way is as wide as the mouths."
+   ],
+   "rests_on_rulings": [
+    "C01",
+    "C02",
+    "C04",
+    "C06",
+    "C107",
+    "C114",
+    "C12",
+    "C14",
+    "C20",
+    "C26",
+    "C27",
+    "C42",
+    "C53",
+    "C54",
+    "C55",
+    "C63",
+    "C64",
+    "C66",
+    "C70",
+    "C75",
+    "C79",
+    "C80",
+    "C85",
+    "C86",
+    "C88",
+    "C89",
+    "C92",
+    "C98",
+    "not C30"
+   ]
+  }
+ ],
+ "number_of_largest_sets": 6674
+}

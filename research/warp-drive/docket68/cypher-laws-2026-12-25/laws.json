@@ -1,0 +1,4027 @@
+[
+ {
+  "id": "L01",
+  "name": "The bulk's gravity is Einstein's",
+  "law": "If every front keeps one light cone in the bulk too, the bulk's law of gravity is Einstein's exactly, with no extra term.",
+  "places": [
+   "our space",
+   "our mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "everywhere": true,
+  "needs": [
+   "C02",
+   "C03"
+  ],
+  "gives": [
+   "C01"
+  ],
+  "asks": [],
+  "status": "ruled",
+  "source": "lemmas/RULED-PROOF.md 3",
+  "rows": [
+   "B8",
+   "B6'"
+  ],
+  "note": "Worked beside a hole and across a gravity wave. Exact once 328 is given."
+ },
+ {
+  "id": "L02",
+  "name": "Five dimensions sit in eight",
+  "law": "Any empty five-dimensional shape, set at every depth of 638's three walls, obeys the law of the bulk of eight, and a still hole's pull is the same at every depth.",
+  "places": [
+   "our mouth",
+   "the inside or throat",
+   "position n's mouth",
+   "our space"
+  ],
+  "layer": [
+   "bulk of eight"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of eight",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of eight",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's mouth",
+    "bulk of eight",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our space",
+    "bulk of eight",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C04",
+   "C05",
+   "C06"
+  ],
+  "gives": [],
+  "asks": [],
+  "status": "exact",
+  "source": "row B9; CORRIDOR-8D-727.md 1",
+  "rows": [
+   "B9"
+  ],
+  "note": "Gives no condition of the list: it carries every empty shape of five dimensions over to eight. How the hole ends along the walls, matter, and the bounce's own turn aren't covered."
+ },
+ {
+  "id": "L03",
+  "name": "A plane's gravity follows its bend",
+  "law": "Between like sides a plane's gravity is the bulk's gravity over the bend length, so a plane with another push has another gravity.",
+  "places": [
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's space",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C53"
+  ],
+  "gives": [
+   "C41"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "row B6 (three_rows W3)",
+  "rows": [
+   "B6",
+   "H2tx"
+  ],
+  "note": "For position n it was worked for d(n), half our gravity. The bulk's own gravity is one for every cell with walls like ours (CELLS-702)."
+ },
+ {
+  "id": "L04",
+  "name": "Every plane has its bulk",
+  "law": "Beside any plane whose matter fits its bend there is one empty bulk, near it, and only one.",
+  "places": [
+   "our space",
+   "our mouth"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01"
+  ],
+  "gives": [],
+  "asks": [],
+  "status": "exact",
+  "source": "rows B1, B2, B2ts, B2t",
+  "rows": [
+   "B1",
+   "B2",
+   "B2ts",
+   "B2t"
+  ],
+  "note": "Needs a plane that is smooth in the strict sense (analytic). It is a local statement."
+ },
+ {
+  "id": "L05",
+  "name": "Our plane always feels gravity",
+  "law": "A plane with some thickness and with matter on it always takes up a little gravity, and has a small part of its own, which pushes a small hole off.",
+  "places": [
+   "our space",
+   "our mouth"
+  ],
+  "layer": [
+   "our plane"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our space",
+    "our plane",
+    "while something goes through",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C54",
+   "C57"
+  ],
+  "gives": [],
+  "asks": [],
+  "status": "exact",
+  "source": "NEARZERO-673.md 1, 2",
+  "rows": [
+   "O3s",
+   "MB"
+  ],
+  "note": "Exact in form. It works against C69 for a small mouth without charges. The particles' share is thought small."
+ },
+ {
+  "id": "L06",
+  "name": "The heavy field makes a plane",
+  "law": "One closed field of no spin that makes one full turn makes a flat plane, with a push above nought and some thickness, and null energy is kept at every point of it.",
+  "places": [
+   "our space"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "a field that holds or makes a plane",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C54",
+   "C55",
+   "C47"
+  ],
+  "gives": [
+   "C57",
+   "C58"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "HEAVY-659.md 1, 2; row B5b",
+  "rows": [
+   "B5b",
+   "B6'"
+  ],
+  "note": "The tuning is asked for one push only here. In the law of B10 it is asked at every push."
+ },
+ {
+  "id": "L07",
+  "name": "Holding matter takes unlike sides",
+  "law": "The heavy field holds matter of one hand to our plane only if its hold has opposite signs on the two sides, and then it can't end in the very place where it began.",
+  "places": [
+   "our space"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "C54",
+   "not C55"
+  ],
+  "gives": [
+   "C56"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "HEAVY-659.md 5; CHECK-742.md C 2",
+  "rows": [],
+  "note": "A third way is deduced and not worked: the turn ends in the same place seen in a mirror."
+ },
+ {
+  "id": "L08",
+  "name": "Dark energy's sign lets gravity stay",
+  "law": "Gravity stays bound to a plane only if its dark energy isn't below nought.",
+  "places": [
+   "our space"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C73"
+  ],
+  "gives": [
+   "C41"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "CONTAIN-639.md 2",
+  "rows": [],
+  "note": "Solved in five dimensions; READ too."
+ },
+ {
+  "id": "L09",
+  "name": "Each cell keeps its own push",
+  "law": "A law can be written in which each cell of the bulk has a push of its own, which can't change by itself but only at a wall.",
+  "places": [
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five",
+   "bulk of eight"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "our space",
+    "bulk of eight",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C47"
+  ],
+  "gives": [
+   "C46"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LAW-729.md 1; row B10",
+  "rows": [
+   "B10"
+  ],
+  "note": "Flat planes, thin walls, no quantum. Whole steps need C48 as well, and that is put in by hand. In eight the bulk's constant steps from cell to cell."
+ },
+ {
+  "id": "L10",
+  "name": "A cell falls by light walls",
+  "law": "A cell can fall to a stronger push only through a wall lighter than the least, and never to a weaker push.",
+  "places": [
+   "our space"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C49"
+  ],
+  "gives": [
+   "C50"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LAW-729.md 6",
+  "rows": [
+   "B10"
+  ],
+  "note": "With a wall of just the least push our gravity could slide. With a heavier one there is no still, flat wall."
+ },
+ {
+  "id": "L11",
+  "name": "The bulk's gravity as a number",
+  "law": "A law can be written that keeps the bulk's gravity as one number for all cells, with our plane flat at every value, so that it can be the bounce's clock.",
+  "places": [
+   "our space",
+   "position n's space",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "a field that holds or makes a plane",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C47",
+   "C51"
+  ],
+  "gives": [
+   "C52"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LAW-734.md 1, 2, 5",
+  "rows": [
+   "QB"
+  ],
+  "note": "Exact before quantum ripples. C51 is the point that it stands or falls on."
+ },
+ {
+  "id": "L12",
+  "name": "Only the whole push counts",
+  "law": "Whatever quantum energy sits evenly on a wall, an edge or a crossing is a push, and only the total can be seen.",
+  "places": [
+   "our space"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of eight"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "our space",
+    "bulk of eight",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C76"
+  ],
+  "gives": [
+   "C74"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "WALLS-652.md 1, 2",
+  "rows": []
+ },
+ {
+  "id": "L13",
+  "name": "Push and pull balance",
+  "law": "In every universe all that is even on a wall balances the bulk's pull, and the dark energy is what is left over.",
+  "places": [
+   "our space"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C02",
+   "C74",
+   "C75"
+  ],
+  "gives": [
+   "C77"
+  ],
+  "asks": [],
+  "status": "ruled",
+  "source": "LAW-653.md 4; WALLS-652.md 5",
+  "rows": [],
+  "note": "M's law of 630 and 653, a named reading. It says every universe, but it was worked for ours only."
+ },
+ {
+  "id": "L14",
+  "name": "Five copies hide the light field",
+  "law": "If the separate field comes in five or more equal copies, each a step further round the turn, our plane's own energy doesn't feel the light field, which swings and never falls below nought.",
+  "places": [
+   "our space"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "a field that holds or makes a plane",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C71",
+   "C72",
+   "C54"
+  ],
+  "gives": [
+   "C102",
+   "C103",
+   "C73"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LIGHTLAW-665.md 2, 7",
+  "rows": []
+ },
+ {
+  "id": "L15",
+  "name": "A plane shrinks the space beside",
+  "law": "A plane that holds a gravity of its own has a push above nought, and the space beside it shrinks away from it on both sides.",
+  "places": [
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's space",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C41",
+   "C42"
+  ],
+  "gives": [
+   "C58",
+   "C59"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "row B5a; MEET-742.md 1",
+  "rows": [
+   "B5a",
+   "B5cs",
+   "B5c"
+  ]
+ },
+ {
+  "id": "L16",
+  "name": "One still bulk holds one gravity",
+  "law": "One still stretch of bulk holds gravity at one place only, so two planes that each hold their own can't both lie in it.",
+  "places": [
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five",
+   "bulk of eight"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our space",
+    "bulk of eight",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's space",
+    "bulk of eight",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C41",
+   "C42",
+   "C44"
+  ],
+  "gives": [
+   "not C43"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "MEET-742.md C1; rulings 684, 685",
+  "rows": [
+   "B4a",
+   "B7"
+  ],
+  "note": "In eight for the shape of 638."
+ },
+ {
+  "id": "L17",
+  "name": "No smooth meeting of the planes",
+  "law": "Two planes that each keep their own gravity can't meet smoothly in the bulk so that light gets away from one to the other.",
+  "places": [
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at rest",
+   "at the opening or the end",
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "light and what it carries"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "light and what it carries"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   [
+    "our space",
+    "our plane",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C41",
+   "C42",
+   "C45",
+   "C59",
+   "C61",
+   "C62"
+  ],
+  "gives": [
+   "not C43"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "PLANES-MEET-742.md 1; CHECK-742.md A",
+  "rows": [],
+  "note": "Partly exact, partly deduced, done by two hands. Not for a leap, nor for a trip within our own universe."
+ },
+ {
+  "id": "L18",
+  "name": "Like planes push each other away",
+  "law": "In an empty bulk two planes like ours push each other away, so their own tension doesn't draw them together.",
+  "places": [
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C58",
+   "C59"
+  ],
+  "gives": [],
+  "asks": [],
+  "status": "exact",
+  "source": "MEET-742.md 2; P10",
+  "rows": [],
+  "note": "So C87 and C64 don't come from the planes' own tension (against one reading of 739)."
+ },
+ {
+  "id": "L19",
+  "name": "Only facing planes can be joined",
+  "law": "A tube of plane can join two planes only if the heavy field turns opposite ways through them and their pushes are equal.",
+  "places": [
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at the opening or the end"
+  ],
+  "about": [
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at the opening or the end",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at the opening or the end",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "C54",
+   "C60",
+   "not C46",
+   "C43"
+  ],
+  "gives": [],
+  "asks": [],
+  "status": "exact",
+  "source": "FIELD-742.md 1; CHECK-742.md C 2",
+  "rows": [],
+  "note": "Flat space, no weight. Another push calls for a skin across the tube."
+ },
+ {
+  "id": "L20",
+  "name": "A tube of plane doesn't stand",
+  "law": "A tube that joins two planes shuts, or grows for good; it never keeps its size, and it is open both ways.",
+  "places": [
+   "our space",
+   "position n's space",
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane"
+  ],
+  "time": [
+   "at the opening or the end",
+   "while something goes through"
+  ],
+  "about": [
+   "the shape of space",
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   [
+    "position n's space",
+    "our plane",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "C43",
+   "C60"
+  ],
+  "gives": [
+   "not C20",
+   "not C15"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "FIELD-742.md 3; MEET-742.md 3, 4",
+  "rows": [],
+  "note": "Weight left out. A strong magnetic field through it could hold it."
+ },
+ {
+  "id": "L21",
+  "name": "No way through begins smoothly",
+  "law": "A way through that wasn't there before can begin only at a bad place, by a cut of space.",
+  "places": [
+   "our space",
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at the opening or the end"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C63",
+   "C14"
+  ],
+  "gives": [
+   "not C61",
+   "C64"
+  ],
+  "asks": [
+   "C64"
+  ],
+  "status": "exact",
+  "source": "OPENING-741.md 3; WAYS-741.md 1",
+  "rows": [],
+  "note": "Round shapes. C64 is asked for by this law and not supplied."
+ },
+ {
+  "id": "L22",
+  "name": "What a cut takes and leaves",
+  "law": "A cut on a whole sphere, out of empty space, balances out in energy, leaves a small closed piece of space behind, and can't change what is felt far off, so position n's side must have its pull beforehand.",
+  "places": [
+   "the inside or throat",
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at the opening or the end"
+  ],
+  "about": [
+   "the shape of space",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at the opening or the end",
+    "energy and weight"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at the opening or the end",
+    "energy and weight"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at the opening or the end",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C64"
+  ],
+  "gives": [
+   "C65",
+   "not C61",
+   "C23"
+  ],
+  "asks": [
+   "C23"
+  ],
+  "status": "exact",
+  "source": "OPENING-741.md 1 (3), 2 (O3 to O5)",
+  "rows": [],
+  "note": "Takes 4 E at the seam of the throat, gives 4 E at the seam of the piece. C23 is asked for, not supplied."
+ },
+ {
+  "id": "L23",
+  "name": "Gathered energy makes our mouth",
+  "law": "The energy E, gathered from all sides within a mouth's radius of one point, makes our mouth at once: round when it has settled, empty round it, and with its full pull.",
+  "places": [
+   "our mouth"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at the opening or the end"
+  ],
+  "about": [
+   "the shape of space",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "energy and weight"
+   ],
+   [
+    "our mouth",
+    "our plane",
+    "at the opening or the end",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C06",
+   "C98",
+   "C97"
+  ],
+  "gives": [
+   "C08",
+   "C10",
+   "C79",
+   "C80"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "rows ARRIVALs, SETTLEs; WHICH-742.md 0 (3)",
+  "rows": [
+   "ARRIVALs",
+   "ARRIVAL",
+   "B3s",
+   "B3",
+   "B4ds",
+   "B4d",
+   "SETTLEs",
+   "SETTLE"
+  ],
+  "note": "The settling is computed and its proof isn't complete."
+ },
+ {
+  "id": "L24",
+  "name": "Bits set size and energy",
+  "law": "A mouth with room for N bits has one exact size, and with empty space round it one exact energy.",
+  "places": [
+   "our mouth",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "bits and sharing",
+   "energy and weight",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C06",
+   "C08",
+   "C78"
+  ],
+  "gives": [
+   "C79",
+   "C80"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "rows H1, G1, G3, GMID",
+  "rows": [
+   "G1",
+   "G2",
+   "G3",
+   "H1",
+   "H3",
+   "H2",
+   "H2tu",
+   "H2txs",
+   "H2tx",
+   "GMID",
+   "G0s",
+   "E4rs",
+   "E4r",
+   "M1s",
+   "M1",
+   "M1P2xs",
+   "M1P2x"
+  ],
+  "note": "At position n shown for the room and not for the weight's source."
+ },
+ {
+  "id": "L25",
+  "name": "Our still mouth keeps full pull",
+  "law": "A still mouth with empty space round it always has its full pull, round or not, whatever is inside.",
+  "places": [
+   "our mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C06",
+   "C08"
+  ],
+  "gives": [
+   "C10"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "PLANES-MEET-742.md 2; WHICH-742.md rows 4, 13",
+  "rows": [
+   "O2"
+  ],
+  "note": "742 says glow. Exact is only the pull; the glow is the next law. By CHECK-742 B 1 not for a mouth that spins fast, partly across our plane, which is cold at 1.59 E."
+ },
+ {
+  "id": "L26",
+  "name": "Position n's still mouth keeps pull",
+  "law": "The same law at position n's mouth: still, with empty space round it, it has its full pull.",
+  "places": [
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C07",
+   "C09"
+  ],
+  "gives": [
+   "C11"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "PLANES-MEET-742.md 2; WHICH-742.md rows 4, 13",
+  "rows": [
+   "RL"
+  ],
+  "note": "The same law, kept apart because each mouth's surroundings are a condition of their own.",
+  "same_law_as": "L25"
+ },
+ {
+  "id": "L27",
+  "name": "A pull makes our mouth glow",
+  "law": "A black mouth with a pull stretches what leaves it by the same factor in each clock, and so it sends out heat.",
+  "places": [
+   "our mouth"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "light and what it carries"
+   ],
+   [
+    "our mouth",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "our mouth",
+    "our plane",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "C10",
+   "C111"
+  ],
+  "gives": [
+   "C110"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "rows CLOSEs, WRITEs; WRITE-702.md; item 743",
+  "rows": [
+   "CLOSEs",
+   "WRITEs"
+  ],
+  "note": "Hawking's result, READ. Untested where the waves are shorter than the smallest length."
+ },
+ {
+  "id": "L28",
+  "name": "No pull, no glow",
+  "law": "A mouth without a pull sends out no heat.",
+  "places": [
+   "our mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "light and what it carries",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "light and what it carries"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "not C10"
+  ],
+  "gives": [
+   "not C110"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "EXISTENCE-741.md 3 (E1); WHICH-742.md 2",
+  "rows": [],
+  "note": "While nothing falls in: fed, it gets a little pull (WHICH-742 row 11)."
+ },
+ {
+  "id": "L29",
+  "name": "An empty mouth rounds itself",
+  "law": "A lump on an empty hole's mouth dies away, and the mouth settles to the round one of its weight.",
+  "places": [
+   "our mouth"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at rest",
+   "at the opening or the end"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C06"
+  ],
+  "gives": [
+   "C82",
+   "C08"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "ROUND-742.md 1; row O3gs",
+  "rows": [
+   "O3gs",
+   "O3g",
+   "SETTLEs",
+   "SETTLE",
+   "SETTLEa",
+   "O3s",
+   "G0s"
+  ],
+  "note": "The slow swing off our plane is another matter."
+ },
+ {
+  "id": "L30",
+  "name": "The round mouth is the lightest",
+  "law": "For a given room the round, still, empty mouth weighs least, and only it weighs so little.",
+  "places": [
+   "our mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C06",
+   "C79",
+   "C80",
+   "C81"
+  ],
+  "gives": [
+   "C82"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "ROUND-742.md 1; CHECK-742.md C 0 (2)",
+  "rows": [
+   "G1"
+  ],
+  "note": "The theorem (READ in part) wants space that is flat far off. Ours is bent, so round but for 1e-8 to 1e-11 (deduced)."
+ },
+ {
+  "id": "L31",
+  "name": "A wide throat leaves no inside",
+  "law": "The bounce and the one face are one family: the wider the throat, the less inside, and at the mouth's full width there is none.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C13"
+  ],
+  "gives": [
+   "not C12"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "PLANES-MEET-742.md 2; EXISTENCE-741.md 1",
+  "rows": [],
+  "note": "741 (O9) has the other side of it: full weight on a narrower throat, in empty space, makes two glowing faces."
+ },
+ {
+  "id": "L32",
+  "name": "One face has no glow",
+  "law": "A smooth way with one single face, and nothing trapped behind it, has no pull and no glow, from either side.",
+  "places": [
+   "our mouth",
+   "position n's mouth",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C13",
+   "not C12"
+  ],
+  "gives": [
+   "not C10",
+   "not C11"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "EXISTENCE-741.md 3 (E1)",
+  "rows": [],
+  "note": "A matter of shape alone, whatever the law of gravity."
+ },
+ {
+  "id": "L33",
+  "name": "One face isn't in empty space",
+  "law": "On the one face there is always a density, set by the face's own shape, and a pull along the way of the same size, so it can't stand in empty space.",
+  "places": [
+   "our mouth",
+   "position n's mouth",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C13",
+   "not C12"
+  ],
+  "gives": [
+   "not C06",
+   "not C07"
+  ],
+  "asks": [
+   "not C06",
+   "not C07"
+  ],
+  "status": "exact",
+  "source": "EXISTENCE-741.md 3 (E2, E3); ROUND-742.md 3",
+  "rows": [],
+  "note": "It must be there. Nothing known supplies it. By Einstein's law; the law of 743 is meant to get round it."
+ },
+ {
+  "id": "L34",
+  "name": "One face outweighs E",
+  "law": "With no density below nought round it the one face weighs more than E.",
+  "places": [
+   "our mouth",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C13",
+   "not C12",
+   "C81"
+  ],
+  "gives": [
+   "not C80"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "EXISTENCE-741.md 3 (E4); WHICH-742.md 0",
+  "rows": [],
+  "note": "2 E and 4/3 E in two shapes. One shape weighs just E, with some density below nought outside (computed)."
+ },
+ {
+  "id": "L35",
+  "name": "An even holder makes faces round",
+  "law": "If what holds the one face presses evenly along it, and clocks run alike all over it, the face is round.",
+  "places": [
+   "our mouth",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C13",
+   "not C12",
+   "C83"
+  ],
+  "gives": [
+   "C82"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "ROUND-742.md 3; CHECK-742.md C 1",
+  "rows": [],
+  "note": "Without that any smooth closed shape will do. Our own plane adds a faint ridge."
+ },
+ {
+  "id": "L36",
+  "name": "Cold mouths can have an inside",
+  "law": "A mouth can be without a pull and still have an inside with a turn, if something stands round it; that shape weighs 1.4 to 2 E.",
+  "places": [
+   "our mouth",
+   "position n's mouth",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C12",
+   "C107",
+   "not C13",
+   "not C10",
+   "not C11",
+   "C104"
+  ],
+  "gives": [
+   "not C06",
+   "not C07",
+   "not C80"
+  ],
+  "asks": [
+   "not C06",
+   "not C07"
+  ],
+  "status": "exact",
+  "source": "WHICH-742.md 2; CHECK-742.md B 2, 3",
+  "rows": [],
+  "note": "Exact as a shape. The cold room, with no turn, is like it and doesn't need C104."
+ },
+ {
+  "id": "L37",
+  "name": "A gravity of cold mouths can be written",
+  "law": "For any shapes that come in one size, the one face among them, a law of gravity can be written that has them as its empty space, with light getting through.",
+  "places": [
+   "our mouth",
+   "position n's mouth",
+   "the inside or throat",
+   "our space"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "not C01",
+   "C95",
+   "C96"
+  ],
+  "gives": [
+   "not C10",
+   "not C11",
+   "C13",
+   "not C12",
+   "C105",
+   "C14",
+   "C112"
+  ],
+  "asks": [
+   "C112"
+  ],
+  "status": "exact",
+  "source": "LAW-743.md 2, 3, 5",
+  "rows": [],
+  "note": "Being worked in this same session. I list it as I was told to, and have not seen its page."
+ },
+ {
+  "id": "L38",
+  "name": "The cold mouth in print has an edge",
+  "law": "Under the law in print a hole has no pull at its face, at any weight; behind the face lies a small still room, and the way out of that crosses an edge past which the start no longer settles what happens.",
+  "places": [
+   "our mouth",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "not C01",
+   "C95"
+  ],
+  "gives": [
+   "not C10",
+   "not C38"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LAW-743.md 1",
+  "rows": [],
+  "note": "In print for four dimensions (2608.02908). In five it is ours, exact as a shape only."
+ },
+ {
+  "id": "L39",
+  "name": "Light turned outward has a price",
+  "law": "Light that goes in closing up and comes out opening has met energy below nought on the way, by an amount that the throat's width sets, and there is a tension along the throat.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "energy and weight",
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C14"
+  ],
+  "gives": [
+   "not C16",
+   "not C17",
+   "C19",
+   "C100"
+  ],
+  "asks": [
+   "C19",
+   "C100"
+  ],
+  "status": "exact",
+  "source": "WHICH-742.md rows 1, 6, 7; EXISTENCE-741.md 3 (6); HOLDING-738.md 4",
+  "rows": [
+   "Z3q",
+   "Z3bs",
+   "Z3b"
+  ],
+  "note": "At least 4 E at full width, 8e-9 E for the natural bounce. A bill, and not a supply."
+ },
+ {
+  "id": "L40",
+  "name": "What we know keeps null energy",
+  "law": "Every kind of matter and field the record holds has nought or more energy as light meets it, at every point.",
+  "places": [
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "position n's space",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "everywhere": true,
+  "needs": [],
+  "gives": [
+   "C18"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "rows B5b, Z3a, B5pu, B5px, Z3c",
+  "rows": [
+   "B5b",
+   "Z3a",
+   "B5pu",
+   "B5px",
+   "Z3c",
+   "Z3d",
+   "Z1ts",
+   "Z1t",
+   "Z2rs",
+   "Z2r",
+   "Z1q"
+  ],
+  "note": "Before quantum energy is counted. So nothing in it can pay the price of light turned outward."
+ },
+ {
+  "id": "L41",
+  "name": "A steady throat passes no energy",
+  "law": "Through a throat of constant size the flow of energy is nought in sum, so the README's energy stays on our side and position n pays for the light that comes out.",
+  "places": [
+   "the inside or throat",
+   "our mouth",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C14",
+   "C20"
+  ],
+  "gives": [
+   "C21",
+   "C22",
+   "C24",
+   "C23",
+   "not C25"
+  ],
+  "asks": [
+   "C21",
+   "C23"
+  ],
+  "status": "exact",
+  "source": "OPENING-741.md 4 (O1, O2, O8)",
+  "rows": [
+   "QB",
+   "E1xs",
+   "E1x"
+  ],
+  "note": "In any number of dimensions. On the bounce the like of it is the kept sum of the two masses (732). That C25 falls is deduced (732): what paid for the light can't build the copy too."
+ },
+ {
+  "id": "L42",
+  "name": "One-way needs a narrow enough throat",
+  "law": "The way is one-way only if the throat is no wider than the mouth; a wider one is open both ways.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through",
+   "at rest"
+  ],
+  "about": [
+   "light and what it carries",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C14",
+   "C106"
+  ],
+  "gives": [
+   "C15"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "WHICH-742.md row 8; ROUND-742.md 3",
+  "rows": [
+   "O1a"
+  ],
+  "note": "Exact for still shapes. For a whole write it has to be no wider to 1 part in 1e50 or better, if it is as wide."
+ },
+ {
+  "id": "L43",
+  "name": "Space closes in, turns and opens",
+  "law": "Any still way through can be written as space that flows: it closes in, turns at the throat, and opens again.",
+  "places": [
+   "the inside or throat",
+   "our mouth",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C08",
+   "C14"
+  ],
+  "gives": [
+   "C99"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "HOLDING-738.md 3, 4 (P1 to P5)",
+  "rows": [],
+  "note": "Every still hole has this form, so the form alone doesn't make a warp drive."
+ },
+ {
+  "id": "L44",
+  "name": "Out as slowly as in",
+  "law": "What goes in a time later comes out the same time later, so by position n's clocks the README takes as long to come out as it took to go in.",
+  "places": [
+   "the inside or throat",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "C02",
+   "C14",
+   "C26",
+   "C28"
+  ],
+  "gives": [
+   "C109"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "lemmas/RELEASE-PROOF.md part 6",
+  "rows": [
+   "RL",
+   "FACE2s"
+  ],
+  "note": "Shown on the bounce's inside and on the one face."
+ },
+ {
+  "id": "L45",
+  "name": "N bits need a write",
+  "law": "N bits can go through a mouth of the README's size as light only over a whole write; within 64 clocks it would take 1e6 to 1e9 times E, and such light shuts itself in.",
+  "places": [
+   "our mouth"
+  ],
+  "layer": [
+   "our plane"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries",
+   "bits and sharing"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "our plane",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "our mouth",
+    "our plane",
+    "while something goes through",
+    "bits and sharing"
+   ]
+  ],
+  "needs": [
+   "C26",
+   "C78",
+   "C79"
+  ],
+  "gives": [
+   "C28"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "HOLDING-738.md 4; row WRITEs; FAR-MOUTH-743.md 4",
+  "rows": [
+   "WRITEs",
+   "WRITE",
+   "I2"
+  ],
+  "note": "All at once it would weigh some two billion E (estimate)."
+ },
+ {
+  "id": "L46",
+  "name": "A far mouth's pull spoils light",
+  "law": "At a white mouth with a pull, light that leaves late waits ever closer to the face and has to pass whatever waits there, so its colours are doubled after some 64 clocks.",
+  "places": [
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C02",
+   "C11",
+   "C26",
+   "C109",
+   "C120"
+  ],
+  "gives": [
+   "not C29"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "FAR-MOUTH-743.md 1, 2; CHECK-743.md B",
+  "rows": [
+   "RL",
+   "FACE2s",
+   "FACE2"
+  ],
+  "note": "Exact in a model with round waves only. Pages of 743, not yet checked, find that no other sky helps. How to keep a glowing face quiet is closed here and left out."
+ },
+ {
+  "id": "L47",
+  "name": "What falls in ends white mouths",
+  "law": "A white mouth ends when anything falls in on it, one quantum being enough in time.",
+  "places": [
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "not C30"
+  ],
+  "gives": [
+   "not C29"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "ROUND-742.md 2, 5; RELEASE-PROOF.md part 3",
+  "rows": [
+   "RL"
+  ],
+  "note": "6 clocks for a lump of a tenth, 64 for one quantum, some 1e14 for one quantum on a cold face (estimates)."
+ },
+ {
+  "id": "L48",
+  "name": "The README's own light falls back",
+  "law": "With just the energy E, some of the README's light is turned back at position n and falls on the white mouth.",
+  "places": [
+   "position n's mouth",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "position n's space",
+    "our plane",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "C14",
+   "C27"
+  ],
+  "gives": [
+   "not C30"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "OPENING-741.md 1 (4); WHICH-742.md row 6",
+  "rows": [],
+  "note": "Estimate, without charges. Light of about 5 E isn't turned back."
+ },
+ {
+  "id": "L49",
+  "name": "A constant's clock forces the turn",
+  "law": "If time inside goes by a constant of gravity's own law, and nothing is lost, every inside turns from black to white.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C31",
+   "C32",
+   "C33"
+  ],
+  "gives": [
+   "C12",
+   "C14",
+   "C107"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "BOUNCE-CLOCK-725.md 3 (Theorem D); BOUNCE-PROOF.md",
+  "rows": [
+   "QB"
+  ],
+  "note": "Exact once its needs are given. Other clocks force nothing."
+ },
+ {
+  "id": "L50",
+  "name": "The quantum bounce of 273",
+  "law": "The empty, round inside of our hole goes over as one into the white hole of the same mass, with two faces only and no Cauchy horizon.",
+  "places": [
+   "the inside or throat",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through",
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "bits and sharing"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "bits and sharing"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C06",
+   "C31",
+   "C32",
+   "C33",
+   "C34",
+   "C35",
+   "C36",
+   "not C13"
+  ],
+  "gives": [
+   "C12",
+   "C14",
+   "C107",
+   "C106",
+   "C38",
+   "C40",
+   "C93"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "lemmas/BOUNCE-PROOF.md 1, 4; row QB",
+  "rows": [
+   "QB",
+   "O1a",
+   "O1bs",
+   "O1cs",
+   "O1b",
+   "O1c",
+   "H2",
+   "M1",
+   "Z3q",
+   "FACE2s",
+   "FACE2",
+   "R1"
+  ],
+  "note": "Computed, with five steps named as not shown. Worked for an empty hole."
+ },
+ {
+  "id": "L51",
+  "name": "The push's clock keeps one push",
+  "law": "If the bounce's clock is the bulk's constant, both its sides have one push, so what comes out has ours.",
+  "places": [
+   "the inside or throat",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through",
+   "at rest"
+  ],
+  "about": [
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "C94",
+   "C14"
+  ],
+  "gives": [
+   "not C46"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "TWO-GRAVITIES-729.md 1 (2); row QB",
+  "rows": [
+   "QB",
+   "E1xs",
+   "E1x"
+  ],
+  "note": "With the bulk's gravity as the clock (C52) each side may have its own push."
+ },
+ {
+  "id": "L52",
+  "name": "A narrow turn stirs up light",
+  "law": "A turn much narrower than the mouth makes light out of empty space, and makes light that is there far more.",
+  "places": [
+   "the inside or throat",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C107",
+   "not C13",
+   "not C104"
+  ],
+  "gives": [
+   "not C33",
+   "not C29"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "STIRRED-734.md 1, 2",
+  "rows": [
+   "QB",
+   "RL"
+  ],
+  "note": "2 parts in 100 million of the hole's energy a clock. At the full width nothing is stirred, once it has stood still (exact)."
+ },
+ {
+  "id": "L53",
+  "name": "A twist grows going in",
+  "law": "A twist on the mouth grows 5e8 times on the way to the narrow place, so the README's light may hardly turn to one side if that place is to be round.",
+  "places": [
+   "the inside or throat",
+   "our mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "the shape of space",
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C12",
+   "not C13",
+   "C37"
+  ],
+  "gives": [
+   "C36"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "ROUND-742.md 2; CHECK-742.md C 0 (1)",
+  "rows": [
+   "QB"
+  ],
+  "note": "Without C37 the narrow place isn't round. Above 4e-5 of twist there is an inner horizon as well."
+ },
+ {
+  "id": "L54",
+  "name": "What stands for good has edges",
+  "law": "A way through that stands for good has a Cauchy horizon at position n, though none on the README's way.",
+  "places": [
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C14",
+   "not C39"
+  ],
+  "gives": [
+   "not C38"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "EXISTENCE-741.md 3 (7); WHICH-742.md row 10",
+  "rows": [],
+  "note": "So the corridor has to end."
+ },
+ {
+  "id": "L55",
+  "name": "The glow balances the write",
+  "law": "While light falls in as fast as the mouth glows, our mouth keeps its size, and a write then takes 4e25 clocks or more.",
+  "places": [
+   "our mouth"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "energy and weight",
+   "light and what it carries",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "our plane",
+    "while something goes through",
+    "energy and weight"
+   ],
+   [
+    "our mouth",
+    "our plane",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C110",
+   "C26",
+   "C69",
+   "C97"
+  ],
+  "gives": [
+   "C20",
+   "C21",
+   "C28"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "rows WRITEs, WRITE, O3s",
+  "rows": [
+   "WRITEs",
+   "WRITE",
+   "O3s",
+   "O3"
+  ],
+  "note": "It speaks of our mouth. At a mouth without glow nothing gives the README's energy back."
+ },
+ {
+  "id": "L56",
+  "name": "A glowing mouth closes by itself",
+  "law": "A mouth of ours that is left alone gives its energy back to our universe as heat, and closes.",
+  "places": [
+   "our mouth",
+   "our space"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at the opening or the end"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "energy and weight"
+   ],
+   [
+    "our mouth",
+    "our plane",
+    "at the opening or the end",
+    "energy and weight"
+   ],
+   [
+    "our space",
+    "our plane",
+    "at the opening or the end",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "C110",
+   "C69",
+   "C70"
+  ],
+  "gives": [
+   "C22",
+   "C39"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "rows CLOSEs, E1us, E1xs",
+  "rows": [
+   "CLOSEs",
+   "CLOSE",
+   "E1us",
+   "E1u",
+   "E1xs",
+   "E1x"
+  ],
+  "note": "A small part leaves into the bulk as gravity's waves. It says nothing of n's mouth."
+ },
+ {
+  "id": "L57",
+  "name": "A shrinking mouth gives bits back",
+  "law": "As our mouth shrinks it can't hold more bits than its room, so the rest leaves with its glow.",
+  "places": [
+   "our mouth",
+   "our space"
+  ],
+  "layer": [
+   "our plane"
+  ],
+  "time": [
+   "at the opening or the end"
+  ],
+  "about": [
+   "bits and sharing"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "our plane",
+    "at the opening or the end",
+    "bits and sharing"
+   ],
+   [
+    "our space",
+    "our plane",
+    "at the opening or the end",
+    "bits and sharing"
+   ]
+  ],
+  "needs": [
+   "C110",
+   "C78",
+   "C101"
+  ],
+  "gives": [],
+  "asks": [],
+  "status": "named, not shown",
+  "source": "rows I3s, I3",
+  "rows": [
+   "I3s",
+   "I3"
+  ],
+  "note": "The count is exact; when and how it comes out rests on the island formula, which is contested."
+ },
+ {
+  "id": "L58",
+  "name": "Position n's closing builds the copy",
+  "law": "When the README has left, position n's mouth closes and gives its own energy to position n, and the copy is built with it.",
+  "places": [
+   "position n's mouth",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at the opening or the end"
+  ],
+  "about": [
+   "energy and weight",
+   "bits and sharing"
+  ],
+  "cells": [
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "energy and weight"
+   ],
+   [
+    "position n's space",
+    "our plane",
+    "at the opening or the end",
+    "energy and weight"
+   ],
+   [
+    "position n's space",
+    "our plane",
+    "at the opening or the end",
+    "bits and sharing"
+   ]
+  ],
+  "needs": [
+   "C23",
+   "C29",
+   "C40"
+  ],
+  "gives": [
+   "C25",
+   "C39"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "rows E2xs, E3, R5",
+  "rows": [
+   "E2us",
+   "E2u",
+   "E2xs",
+   "E2x",
+   "E3",
+   "R5"
+  ],
+  "note": "Rests on the step of row RL."
+ },
+ {
+  "id": "L59",
+  "name": "Light is kept on our plane",
+  "law": "If light's strength falls off on both sides as the heavy field turns, light and electric charge are kept on our plane.",
+  "places": [
+   "our space"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "light and what it carries",
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "light and what it carries"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "C54",
+   "C66"
+  ],
+  "gives": [
+   "C67"
+  ],
+  "asks": [],
+  "status": "ruled",
+  "source": "lemmas/FIELD-PROOF.md part 5",
+  "rows": [
+   "MB",
+   "SOURCE"
+  ]
+ },
+ {
+  "id": "L60",
+  "name": "Magnetic charge stays on our plane",
+  "law": "A magnetic charge is a line through our plane: it can't go into the bulk or to position n, a mouth loses it only whole, and can't close while it has any.",
+  "places": [
+   "our mouth",
+   "our space",
+   "position n's mouth"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest",
+   "at the opening or the end"
+  ],
+  "about": [
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "our mouth",
+    "our plane",
+    "at the opening or the end",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "C66"
+  ],
+  "gives": [
+   "C70"
+  ],
+  "asks": [
+   "C70"
+  ],
+  "status": "exact",
+  "source": "lemmas/FIELD-PROOF.md part 4",
+  "rows": [
+   "MB",
+   "CLOSEs"
+  ],
+  "note": "So before the end the charges must be out."
+ },
+ {
+  "id": "L61",
+  "name": "Charges draw a small mouth back",
+  "law": "A mouth far thinner than the bend length and wider than our plane is thick, with more than a least count of charges, is drawn back to the middle of our plane.",
+  "places": [
+   "our mouth"
+  ],
+  "layer": [
+   "our plane"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C05",
+   "C53",
+   "C54",
+   "C66",
+   "C68"
+  ],
+  "gives": [
+   "C69"
+  ],
+  "asks": [],
+  "status": "ruled",
+  "source": "lemmas/FIELD-PROOF.md parts 1 to 3",
+  "rows": [
+   "MB",
+   "O3s",
+   "O3gs",
+   "WRITEs",
+   "ARRIVALs",
+   "CLOSEs",
+   "E1us",
+   "E1xs",
+   "CLOSE",
+   "E1u"
+  ],
+  "note": "A place of rest, on 676. That the mouth stays there through a write is an estimate."
+ },
+ {
+  "id": "L62",
+  "name": "Wide mouths come back by themselves",
+  "law": "A mouth wider than the bend length that is pushed a little off our plane comes back, if the two sides are alike.",
+  "places": [
+   "our mouth"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C01",
+   "C53",
+   "not C05"
+  ],
+  "gives": [
+   "C69"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "row O3 (o3_hold, 698); rows O3g, GMID",
+  "rows": [
+   "O3",
+   "O3g",
+   "GMID"
+  ],
+  "note": "Large end only."
+ },
+ {
+  "id": "L63",
+  "name": "Room is the most that's shared",
+  "law": "No more bits can be shared through a mouth than it has room for, so N bits never share more than N.",
+  "places": [
+   "the inside or throat",
+   "our mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "bits and sharing"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ]
+  ],
+  "needs": [
+   "C78"
+  ],
+  "gives": [
+   "C90"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "RULED-PROOF.md 2; HOLDING-738.md 2; row I2",
+  "rows": [
+   "I1",
+   "I2"
+  ]
+ },
+ {
+  "id": "L64",
+  "name": "Sharing doesn't grow by itself",
+  "law": "What is done to one of two shared things never shows at the other, and two things come to share more only if something reaches both.",
+  "places": [
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest",
+   "at the opening or the end"
+  ],
+  "about": [
+   "bits and sharing"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at the opening or the end",
+    "bits and sharing"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at the opening or the end",
+    "bits and sharing"
+   ]
+  ],
+  "everywhere": true,
+  "needs": [
+   "C86"
+  ],
+  "gives": [
+   "C87"
+  ],
+  "asks": [
+   "C87"
+  ],
+  "status": "exact",
+  "source": "RULED-PROOF.md 1 (2); HOLDING-738.md 1 (1, 2)",
+  "rows": [
+   "B7",
+   "QB"
+  ],
+  "note": "C87 is asked for by this law and not supplied."
+ },
+ {
+  "id": "L65",
+  "name": "A quiet bulk shares",
+  "law": "In a bulk in a quiet state any two places set apart share some bits, also across a horizon, and the sharing makes no horizon.",
+  "places": [
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "bits and sharing"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ]
+  ],
+  "needs": [
+   "C44",
+   "C92"
+  ],
+  "gives": [
+   "C84",
+   "C63"
+  ],
+  "asks": [],
+  "status": "ruled",
+  "source": "RULED-PROOF.md 1; JOIN-701.md 4",
+  "rows": [
+   "B7",
+   "B4a"
+  ],
+  "note": "Not every state shares. How much a body's place shares this way is a few billion bits, and not N (730)."
+ },
+ {
+  "id": "L66",
+  "name": "The passage is N shared bits",
+  "law": "If all that forms the mouth and falls into it is shared beforehand, the full mouth shares exactly N bits with position n.",
+  "places": [
+   "our mouth",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "bits and sharing"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "while something goes through",
+    "bits and sharing"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "bits and sharing"
+   ]
+  ],
+  "needs": [
+   "C78",
+   "C85",
+   "C90"
+  ],
+  "gives": [
+   "C108"
+  ],
+  "asks": [],
+  "status": "ruled",
+  "source": "lemmas/RULED-PROOF.md 2; row I1",
+  "rows": [
+   "I1"
+  ],
+  "note": "Whose share is whose is closed here and left out."
+ },
+ {
+  "id": "L67",
+  "name": "Unlike gravities can share fully",
+  "law": "Two places with unlike gravities can share all their bits, if each has as many states as the other and the clocks keep one beat.",
+  "places": [
+   "our space",
+   "position n's space",
+   "our mouth",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "bits and sharing"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ]
+  ],
+  "needs": [
+   "C88",
+   "C89"
+  ],
+  "gives": [],
+  "asks": [],
+  "status": "exact",
+  "source": "TWO-GRAVITIES-729.md 3",
+  "rows": [
+   "H2tx",
+   "H2txs"
+  ],
+  "note": "It says that they can, and not that they do."
+ },
+ {
+  "id": "L68",
+  "name": "The throat fits what is shared",
+  "law": "The throat has room for just the bits that are shared, so when all N are shared there is one face, black here and white there, with no pull.",
+  "places": [
+   "the inside or throat",
+   "our mouth",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at the opening or the end"
+  ],
+  "about": [
+   "bits and sharing",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at the opening or the end",
+    "bits and sharing"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "C80",
+   "C85",
+   "C90"
+  ],
+  "gives": [
+   "C13",
+   "not C12",
+   "not C10",
+   "not C11"
+  ],
+  "asks": [],
+  "status": "named, not shown",
+  "source": "EXISTENCE-741.md 2",
+  "rows": [],
+  "note": "Our guess for M's 738 to 741. A conjecture in print, shown only for a bridge that nothing gets through."
+ },
+ {
+  "id": "L69",
+  "name": "Room and bits never fall",
+  "law": "If a horizon's room and the bits outside it, taken together, never fall, nothing passes between two universes.",
+  "places": [
+   "our space",
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "bits and sharing",
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "while something goes through",
+    "bits and sharing"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "while something goes through",
+    "bits and sharing"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "bits and sharing"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "C91"
+  ],
+  "gives": [
+   "not C14"
+  ],
+  "asks": [],
+  "status": "named, not shown",
+  "source": "HOLDING-738.md 1 (3); row QB (Wall 2010)",
+  "rows": [
+   "QB"
+  ],
+  "note": "Widely believed, not proved in general. Stands against every shape of the corridor alike."
+ },
+ {
+  "id": "L70",
+  "name": "An empty sky leaves a debt",
+  "law": "A white mouth with a pull needs light coming in from its sky; an empty sky sends none, and what is missing waits at the face as energy below nought, beside whatever else waits there.",
+  "places": [
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "while something goes through",
+   "at rest"
+  ],
+  "about": [
+   "energy and weight",
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ],
+   [
+    "position n's mouth",
+    "our plane",
+    "at rest",
+    "light and what it carries"
+   ]
+  ],
+  "everywhere": false,
+  "needs": [
+   "C07",
+   "C11"
+  ],
+  "gives": [
+   "C116"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "GLOW-743.md 2",
+  "rows": [
+   "RL"
+  ],
+  "note": ""
+ },
+ {
+  "id": "L71",
+  "name": "Our glow ends a cold far mouth",
+  "law": "If our mouth glows and position n's has no pull, half of each pair of our glow runs through and gathers at position n's face, and ends the way out after 6e9 clocks. This is for a way with two faces.",
+  "places": [
+   "the inside or throat",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "everywhere": false,
+  "needs": [
+   "C110",
+   "not C11",
+   "C14"
+  ],
+  "gives": [
+   "not C29"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "FAR-MOUTH-743.md 0 (5)",
+  "rows": [],
+  "note": ""
+ },
+ {
+  "id": "L72",
+  "name": "A cold mouth keeps its energy",
+  "law": "A mouth without a pull gives nothing back by itself, so what fell in stays, and something else has to close it.",
+  "places": [
+   "our mouth",
+   "our space"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at the opening or the end"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "energy and weight"
+   ],
+   [
+    "our space",
+    "our plane",
+    "at the opening or the end",
+    "energy and weight"
+   ]
+  ],
+  "everywhere": false,
+  "needs": [
+   "not C10"
+  ],
+  "gives": [
+   "C117"
+  ],
+  "asks": [
+   "C117"
+  ],
+  "status": "computed",
+  "source": "OUR-MOUTH-743.md 0 (4), 6",
+  "rows": [],
+  "note": ""
+ },
+ {
+  "id": "L73",
+  "name": "Gravity alone can't pull as E twice",
+  "law": "A still way through that nothing but a law of gravity holds can't gain weight on both sides as it is made bigger, so it can pull as E on both for every README only if gravity's sign is turned at position n.",
+  "places": [
+   "our mouth",
+   "the inside or throat",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "everywhere": false,
+  "needs": [
+   "C08",
+   "C09",
+   "C14",
+   "C113",
+   "C114"
+  ],
+  "gives": [
+   "C115"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LAW-743.md 2 B; CHECK-743.md A; lemmas/both_weights_743.py",
+  "rows": [],
+  "note": ""
+ },
+ {
+  "id": "L74",
+  "name": "The law breaks at a cold face",
+  "law": "A law of gravity that has a cold face at every size and lets light through it has a strength without end at that face; without that, gravity's own waves would lose their light cone beside it.",
+  "places": [
+   "our mouth",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "everywhere": false,
+  "needs": [
+   "C95",
+   "C14"
+  ],
+  "gives": [
+   "C118"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LAW-743.md 2 A; LITERATURE-743.md A",
+  "rows": [],
+  "note": ""
+ },
+ {
+  "id": "L75",
+  "name": "Cold at every weight counts no bits",
+  "law": "If a law gives mouths no pull at any weight, no finite number of bits belongs to a mouth's size; only the full pull counts N.",
+  "places": [
+   "our mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "bits and sharing"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ]
+  ],
+  "everywhere": false,
+  "needs": [
+   "C95"
+  ],
+  "gives": [
+   "not C78"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LAW-743.md 0 (4), 7",
+  "rows": [],
+  "note": ""
+ },
+ {
+  "id": "L76",
+  "name": "A cold far mouth keeps its weight",
+  "law": "Position n's mouth has a weight of its own, and without a pull nothing known takes it away when the trip is over.",
+  "places": [
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at the opening or the end"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "energy and weight"
+   ]
+  ],
+  "everywhere": false,
+  "needs": [
+   "not C11"
+  ],
+  "gives": [
+   "C121"
+  ],
+  "asks": [
+   "C121"
+  ],
+  "status": "computed",
+  "source": "CHECK-743.md B, j",
+  "rows": [],
+  "note": ""
+ }
+]

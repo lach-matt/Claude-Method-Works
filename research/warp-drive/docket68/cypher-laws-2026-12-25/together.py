@@ -12,6 +12,8 @@ A law APPLIES when all it needs is so.  A law that doesn't apply is still true, 
              all of them), each with the conditions that part it from the others.
   MISSING    for each largest set: what it needs that nothing in it gives, and that isn't shown.  Laws are chained: one
              whose needs are met hands on what it gives.
+WHAT CAME OF IT (added after): the largest sets are far too many to help (6,674), since most laws that clash belong to
+different corridors.  consistent.py asks the better question.  This one is kept for the list of clashes between laws.
 Usage: python3 -B together.py [--selftest]      writes TOGETHER.json.  Stdlib only; some seconds.
 """
 import itertools

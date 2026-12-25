@@ -1,0 +1,226 @@
+place	layer	time	about	row	laws	orders_demanding	languages_least	languages_most	chance
+our space	our plane	at rest	light and what it carries	uncertain	L59	0	4	4	0.0
+our space	our plane	at rest	the shape of space	exact	L03 L04 L05 L37				
+our space	our plane	at rest	energy and weight	exact	L06 L08 L12 L13 L14 L15 L40				
+our space	our plane	at rest	a field that holds or makes a plane	exact	L06 L07 L14 L60				
+our space	our plane	at rest	bits and sharing			0	4	4	0.0
+our space	our plane	while something goes through	light and what it carries	exact	L17				
+our space	our plane	while something goes through	the shape of space	exact	L05				
+our space	our plane	while something goes through	energy and weight			34	4	5	0.273
+our space	our plane	while something goes through	a field that holds or makes a plane			22	4	5	0.227
+our space	our plane	while something goes through	bits and sharing	uncertain	L69	0	4	4	0.22
+our space	our plane	at the opening or the end	light and what it carries			0	0	4	0.0
+our space	our plane	at the opening or the end	the shape of space	exact	L20 L21				
+our space	our plane	at the opening or the end	energy and weight	exact	L56 L72				
+our space	our plane	at the opening or the end	a field that holds or makes a plane			20	4	5	0.314
+our space	our plane	at the opening or the end	bits and sharing	uncertain	L57	0	4	4	0.319
+our space	bulk of five	at rest	light and what it carries	exact	L17				
+our space	bulk of five	at rest	the shape of space	exact	L01 L03 L04 L08 L15 L16 L18				
+our space	bulk of five	at rest	energy and weight	exact	L13 L18 L40				
+our space	bulk of five	at rest	a field that holds or makes a plane	exact	L06 L07 L09 L10 L11 L14 L59				
+our space	bulk of five	at rest	bits and sharing	exact	L64 L65 L67				
+our space	bulk of five	while something goes through	light and what it carries			36	5	5	0.103
+our space	bulk of five	while something goes through	the shape of space			60	5	5	0.631
+our space	bulk of five	while something goes through	energy and weight			34	4	5	0.876
+our space	bulk of five	while something goes through	a field that holds or makes a plane			22	4	5	0.722
+our space	bulk of five	while something goes through	bits and sharing	uncertain	L69	28	4	5	0.735
+our space	bulk of five	at the opening or the end	light and what it carries			0	0	4	0.147
+our space	bulk of five	at the opening or the end	the shape of space	exact	L17				
+our space	bulk of five	at the opening or the end	energy and weight	exact	L22				
+our space	bulk of five	at the opening or the end	a field that holds or makes a plane	exact	L19				
+our space	bulk of five	at the opening or the end	bits and sharing	exact	L64				
+our space	bulk of eight	at rest	light and what it carries			0	0	4	0.0
+our space	bulk of eight	at rest	the shape of space	exact	L02 L16				
+our space	bulk of eight	at rest	energy and weight	exact	L12				
+our space	bulk of eight	at rest	a field that holds or makes a plane	exact	L09				
+our space	bulk of eight	at rest	bits and sharing			0	0	4	0.235
+our space	bulk of eight	while something goes through	light and what it carries			0	0	3	0.027
+our space	bulk of eight	while something goes through	the shape of space			0	3	3	0.25
+our space	bulk of eight	while something goes through	energy and weight			0	2	3	0.42
+our space	bulk of eight	while something goes through	a field that holds or makes a plane			0	2	3	0.263
+our space	bulk of eight	while something goes through	bits and sharing			0	0	3	0.303
+our space	bulk of eight	at the opening or the end	light and what it carries			0	0	3	0.066
+our space	bulk of eight	at the opening or the end	the shape of space			0	3	3	0.404
+our space	bulk of eight	at the opening or the end	energy and weight			0	3	3	0.489
+our space	bulk of eight	at the opening or the end	a field that holds or makes a plane			0	3	3	0.351
+our space	bulk of eight	at the opening or the end	bits and sharing			0	0	3	0.407
+our mouth	our plane	at rest	light and what it carries			0	4	4	0.0
+our mouth	our plane	at rest	the shape of space	exact	L05 L29 L61 L62				
+our mouth	our plane	at rest	energy and weight	exact	L27				
+our mouth	our plane	at rest	a field that holds or makes a plane	exact	L60 L61				
+our mouth	our plane	at rest	bits and sharing			0	4	4	0.3
+our mouth	our plane	while something goes through	light and what it carries	exact	L27 L45 L55				
+our mouth	our plane	while something goes through	the shape of space			60	5	5	0.477
+our mouth	our plane	while something goes through	energy and weight	exact	L55				
+our mouth	our plane	while something goes through	a field that holds or makes a plane			36	4	5	0.494
+our mouth	our plane	while something goes through	bits and sharing	exact	L45				
+our mouth	our plane	at the opening or the end	light and what it carries			0	0	4	0.072
+our mouth	our plane	at the opening or the end	the shape of space			60	5	5	0.59
+our mouth	our plane	at the opening or the end	energy and weight	exact	L23 L56				
+our mouth	our plane	at the opening or the end	a field that holds or makes a plane	exact	L60				
+our mouth	our plane	at the opening or the end	bits and sharing	uncertain	L57	30	4	5	0.675
+our mouth	bulk of five	at rest	light and what it carries	exact	L27 L28				
+our mouth	bulk of five	at rest	the shape of space	exact	L01 L04 L24 L25 L29 L30 L32 L35 L36 L37 L38 L43 L53 L62 L74				
+our mouth	bulk of five	at rest	energy and weight	exact	L24 L25 L28 L30 L32 L33 L34 L35 L36 L73				
+our mouth	bulk of five	at rest	a field that holds or makes a plane			60	5	5	0.77
+our mouth	bulk of five	at rest	bits and sharing	exact	L24 L63 L67 L75				
+our mouth	bulk of five	while something goes through	light and what it carries			36	5	5	0.414
+our mouth	bulk of five	while something goes through	the shape of space	exact	L55				
+our mouth	bulk of five	while something goes through	energy and weight	exact	L41				
+our mouth	bulk of five	while something goes through	a field that holds or makes a plane			36	4	5	0.87
+our mouth	bulk of five	while something goes through	bits and sharing	uncertain	L66	60	5	5	0.866
+our mouth	bulk of five	at the opening or the end	light and what it carries			0	0	4	0.528
+our mouth	bulk of five	at the opening or the end	the shape of space	exact	L23 L29 L68				
+our mouth	bulk of five	at the opening or the end	energy and weight	exact	L23 L56 L72				
+our mouth	bulk of five	at the opening or the end	a field that holds or makes a plane			60	5	5	0.878
+our mouth	bulk of five	at the opening or the end	bits and sharing			60	5	5	0.878
+our mouth	bulk of eight	at rest	light and what it carries			0	0	4	0.062
+our mouth	bulk of eight	at rest	the shape of space	exact	L02				
+our mouth	bulk of eight	at rest	energy and weight			20	5	5	0.479
+our mouth	bulk of eight	at rest	a field that holds or makes a plane			20	5	5	0.322
+our mouth	bulk of eight	at rest	bits and sharing			0	0	4	0.383
+our mouth	bulk of eight	while something goes through	light and what it carries			0	0	3	0.139
+our mouth	bulk of eight	while something goes through	the shape of space			0	3	3	0.475
+our mouth	bulk of eight	while something goes through	energy and weight			0	3	3	0.525
+our mouth	bulk of eight	while something goes through	a field that holds or makes a plane			0	2	3	0.404
+our mouth	bulk of eight	while something goes through	bits and sharing			0	0	3	0.388
+our mouth	bulk of eight	at the opening or the end	light and what it carries			0	0	3	0.181
+our mouth	bulk of eight	at the opening or the end	the shape of space			0	3	3	0.569
+our mouth	bulk of eight	at the opening or the end	energy and weight			0	3	3	0.593
+our mouth	bulk of eight	at the opening or the end	a field that holds or makes a plane			0	3	3	0.418
+our mouth	bulk of eight	at the opening or the end	bits and sharing			0	0	3	0.411
+the inside or throat	our plane	at rest	light and what it carries			0	4	4	0.0
+the inside or throat	our plane	at rest	the shape of space			0	4	4	0.228
+the inside or throat	our plane	at rest	energy and weight			0	4	4	0.496
+the inside or throat	our plane	at rest	a field that holds or makes a plane			0	4	4	0.301
+the inside or throat	our plane	at rest	bits and sharing			0	4	4	0.35
+the inside or throat	our plane	while something goes through	light and what it carries	exact	L20				
+the inside or throat	our plane	while something goes through	the shape of space			33	4	5	0.399
+the inside or throat	our plane	while something goes through	energy and weight			27	4	5	0.654
+the inside or throat	our plane	while something goes through	a field that holds or makes a plane			15	4	5	0.506
+the inside or throat	our plane	while something goes through	bits and sharing			15	4	5	0.546
+the inside or throat	our plane	at the opening or the end	light and what it carries			0	0	4	0.087
+the inside or throat	our plane	at the opening or the end	the shape of space			33	4	5	0.595
+the inside or throat	our plane	at the opening or the end	energy and weight			27	4	5	0.816
+the inside or throat	our plane	at the opening or the end	a field that holds or makes a plane			13	4	5	0.647
+the inside or throat	our plane	at the opening or the end	bits and sharing			13	4	5	0.626
+the inside or throat	bulk of five	at rest	light and what it carries			48	4	5	0.202
+the inside or throat	bulk of five	at rest	the shape of space	exact	L31 L32 L35 L36 L37 L38 L42 L43 L53 L74				
+the inside or throat	bulk of five	at rest	energy and weight	exact	L33 L73				
+the inside or throat	bulk of five	at rest	a field that holds or makes a plane			34	4	5	0.762
+the inside or throat	bulk of five	at rest	bits and sharing	exact	L63				
+the inside or throat	bulk of five	while something goes through	light and what it carries	exact	L39 L42 L44 L52 L53 L69 L71				
+the inside or throat	bulk of five	while something goes through	the shape of space	exact	L11 L49 L50				
+the inside or throat	bulk of five	while something goes through	energy and weight	exact	L39 L41				
+the inside or throat	bulk of five	while something goes through	a field that holds or makes a plane	exact	L51				
+the inside or throat	bulk of five	while something goes through	bits and sharing	exact	L50 L66 L69				
+the inside or throat	bulk of five	at the opening or the end	light and what it carries			0	0	4	0.533
+the inside or throat	bulk of five	at the opening or the end	the shape of space	exact	L21 L22 L68				
+the inside or throat	bulk of five	at the opening or the end	energy and weight	exact	L22				
+the inside or throat	bulk of five	at the opening or the end	a field that holds or makes a plane			60	5	5	0.728
+the inside or throat	bulk of five	at the opening or the end	bits and sharing	uncertain	L68	60	5	5	0.713
+the inside or throat	bulk of eight	at rest	light and what it carries			0	0	4	0.059
+the inside or throat	bulk of eight	at rest	the shape of space	exact	L02				
+the inside or throat	bulk of eight	at rest	energy and weight			14	5	5	0.544
+the inside or throat	bulk of eight	at rest	a field that holds or makes a plane			14	4	5	0.304
+the inside or throat	bulk of eight	at rest	bits and sharing			0	0	4	0.337
+the inside or throat	bulk of eight	while something goes through	light and what it carries			0	0	3	0.151
+the inside or throat	bulk of eight	while something goes through	the shape of space			0	3	3	0.459
+the inside or throat	bulk of eight	while something goes through	energy and weight			0	3	3	0.532
+the inside or throat	bulk of eight	while something goes through	a field that holds or makes a plane			0	3	3	0.286
+the inside or throat	bulk of eight	while something goes through	bits and sharing			0	0	3	0.314
+the inside or throat	bulk of eight	at the opening or the end	light and what it carries			0	0	3	0.196
+the inside or throat	bulk of eight	at the opening or the end	the shape of space			0	3	3	0.543
+the inside or throat	bulk of eight	at the opening or the end	energy and weight			0	3	3	0.547
+the inside or throat	bulk of eight	at the opening or the end	a field that holds or makes a plane			0	3	3	0.312
+the inside or throat	bulk of eight	at the opening or the end	bits and sharing			0	0	3	0.316
+position n's mouth	our plane	at rest	light and what it carries	exact	L70				
+position n's mouth	our plane	at rest	the shape of space			33	4	5	0.186
+position n's mouth	our plane	at rest	energy and weight			27	4	5	0.385
+position n's mouth	our plane	at rest	a field that holds or makes a plane			15	4	5	0.325
+position n's mouth	our plane	at rest	bits and sharing			0	4	4	0.333
+position n's mouth	our plane	while something goes through	light and what it carries			60	5	5	0.082
+position n's mouth	our plane	while something goes through	the shape of space			33	4	5	0.38
+position n's mouth	our plane	while something goes through	energy and weight			27	4	5	0.629
+position n's mouth	our plane	while something goes through	a field that holds or makes a plane			15	4	5	0.514
+position n's mouth	our plane	while something goes through	bits and sharing			15	4	5	0.511
+position n's mouth	our plane	at the opening or the end	light and what it carries			0	0	4	0.118
+position n's mouth	our plane	at the opening or the end	the shape of space			33	4	5	0.613
+position n's mouth	our plane	at the opening or the end	energy and weight			27	4	5	0.826
+position n's mouth	our plane	at the opening or the end	a field that holds or makes a plane			13	4	5	0.669
+position n's mouth	our plane	at the opening or the end	bits and sharing			13	4	5	0.619
+position n's mouth	bulk of five	at rest	light and what it carries			60	5	5	0.223
+position n's mouth	bulk of five	at rest	the shape of space	exact	L26 L32 L36 L37 L43 L50 L54				
+position n's mouth	bulk of five	at rest	energy and weight	exact	L26 L32 L33 L34 L73				
+position n's mouth	bulk of five	at rest	a field that holds or makes a plane	exact	L60				
+position n's mouth	bulk of five	at rest	bits and sharing	exact	L24 L67				
+position n's mouth	bulk of five	while something goes through	light and what it carries	exact	L44 L46 L47 L48 L71				
+position n's mouth	bulk of five	while something goes through	the shape of space	exact	L46 L47				
+position n's mouth	bulk of five	while something goes through	energy and weight	exact	L41 L52 L70				
+position n's mouth	bulk of five	while something goes through	a field that holds or makes a plane			60	5	5	0.688
+position n's mouth	bulk of five	while something goes through	bits and sharing			60	5	5	0.612
+position n's mouth	bulk of five	at the opening or the end	light and what it carries			0	0	4	0.567
+position n's mouth	bulk of five	at the opening or the end	the shape of space	uncertain	L68	60	5	5	0.958
+position n's mouth	bulk of five	at the opening or the end	energy and weight	exact	L58 L76				
+position n's mouth	bulk of five	at the opening or the end	a field that holds or makes a plane			60	5	5	0.717
+position n's mouth	bulk of five	at the opening or the end	bits and sharing			60	5	5	0.665
+position n's mouth	bulk of eight	at rest	light and what it carries			0	0	4	0.085
+position n's mouth	bulk of eight	at rest	the shape of space	exact	L02				
+position n's mouth	bulk of eight	at rest	energy and weight			2	5	5	0.451
+position n's mouth	bulk of eight	at rest	a field that holds or makes a plane			2	5	5	0.271
+position n's mouth	bulk of eight	at rest	bits and sharing			0	0	4	0.306
+position n's mouth	bulk of eight	while something goes through	light and what it carries			0	0	3	0.2
+position n's mouth	bulk of eight	while something goes through	the shape of space			0	3	3	0.461
+position n's mouth	bulk of eight	while something goes through	energy and weight			0	3	3	0.408
+position n's mouth	bulk of eight	while something goes through	a field that holds or makes a plane			0	3	3	0.259
+position n's mouth	bulk of eight	while something goes through	bits and sharing			0	0	3	0.262
+position n's mouth	bulk of eight	at the opening or the end	light and what it carries			0	0	3	0.283
+position n's mouth	bulk of eight	at the opening or the end	the shape of space			0	3	3	0.494
+position n's mouth	bulk of eight	at the opening or the end	energy and weight			0	3	3	0.462
+position n's mouth	bulk of eight	at the opening or the end	a field that holds or makes a plane			0	3	3	0.286
+position n's mouth	bulk of eight	at the opening or the end	bits and sharing			0	0	3	0.293
+position n's space	our plane	at rest	light and what it carries			20	4	5	0.0
+position n's space	our plane	at rest	the shape of space	exact	L03				
+position n's space	our plane	at rest	energy and weight	exact	L15 L40				
+position n's space	our plane	at rest	a field that holds or makes a plane			20	4	5	0.613
+position n's space	our plane	at rest	bits and sharing			0	4	4	0.607
+position n's space	our plane	while something goes through	light and what it carries	exact	L48				
+position n's space	our plane	while something goes through	the shape of space			60	5	5	0.667
+position n's space	our plane	while something goes through	energy and weight			60	5	5	0.871
+position n's space	our plane	while something goes through	a field that holds or makes a plane			30	4	5	0.814
+position n's space	our plane	while something goes through	bits and sharing			30	4	5	0.756
+position n's space	our plane	at the opening or the end	light and what it carries			0	0	4	0.155
+position n's space	our plane	at the opening or the end	the shape of space	exact	L20				
+position n's space	our plane	at the opening or the end	energy and weight	exact	L58				
+position n's space	our plane	at the opening or the end	a field that holds or makes a plane			30	4	5	0.879
+position n's space	our plane	at the opening or the end	bits and sharing	exact	L58				
+position n's space	bulk of five	at rest	light and what it carries	exact	L17				
+position n's space	bulk of five	at rest	the shape of space	exact	L03 L15 L16 L18				
+position n's space	bulk of five	at rest	energy and weight	exact	L18				
+position n's space	bulk of five	at rest	a field that holds or makes a plane	exact	L09 L11 L51				
+position n's space	bulk of five	at rest	bits and sharing	exact	L64 L65 L67				
+position n's space	bulk of five	while something goes through	light and what it carries			36	5	5	0.553
+position n's space	bulk of five	while something goes through	the shape of space			60	5	5	0.98
+position n's space	bulk of five	while something goes through	energy and weight			60	5	5	0.953
+position n's space	bulk of five	while something goes through	a field that holds or makes a plane			60	5	5	0.851
+position n's space	bulk of five	while something goes through	bits and sharing			60	5	5	0.799
+position n's space	bulk of five	at the opening or the end	light and what it carries			0	0	4	0.728
+position n's space	bulk of five	at the opening or the end	the shape of space	exact	L17				
+position n's space	bulk of five	at the opening or the end	energy and weight	exact	L22				
+position n's space	bulk of five	at the opening or the end	a field that holds or makes a plane	exact	L19				
+position n's space	bulk of five	at the opening or the end	bits and sharing	exact	L64				
+position n's space	bulk of eight	at rest	light and what it carries			0	0	4	0.153
+position n's space	bulk of eight	at rest	the shape of space	exact	L16				
+position n's space	bulk of eight	at rest	energy and weight			0	5	5	0.643
+position n's space	bulk of eight	at rest	a field that holds or makes a plane			0	5	5	0.443
+position n's space	bulk of eight	at rest	bits and sharing			0	0	4	0.473
+position n's space	bulk of eight	while something goes through	light and what it carries			0	0	3	0.287
+position n's space	bulk of eight	while something goes through	the shape of space			0	3	3	0.624
+position n's space	bulk of eight	while something goes through	energy and weight			0	3	3	0.564
+position n's space	bulk of eight	while something goes through	a field that holds or makes a plane			0	3	3	0.378
+position n's space	bulk of eight	while something goes through	bits and sharing			0	0	3	0.388
+position n's space	bulk of eight	at the opening or the end	light and what it carries			0	0	3	0.439
+position n's space	bulk of eight	at the opening or the end	the shape of space			0	3	3	0.703
+position n's space	bulk of eight	at the opening or the end	energy and weight			0	3	3	0.611
+position n's space	bulk of eight	at the opening or the end	a field that holds or makes a plane			0	3	3	0.403
+position n's space	bulk of eight	at the opening or the end	bits and sharing			0	0	3	0.414

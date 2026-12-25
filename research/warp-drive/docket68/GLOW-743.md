@@ -1,26 +1,33 @@
 # What "the glow" is, part by part (item 743)
 
 Script: `glow_743.py` (14 checks, 8 mutants, all caught; 2 s). Own code, nothing of the record imported, no literature
-searched, no second hand yet. Labels: exact, computed, estimate, READ, recalled, assumed, deduced. No row is changed.
-Two figures are for the holes of 3.7 GeV (l = 0.667 nm) and 0.15 GeV (l = 10.607 μm).
+searched. A second hand went over it (`CHECK-743.md`, part C), and what it found is in the text. Labels: exact,
+computed, estimate, READ, recalled, assumed, deduced. No row is changed. Two figures are for the holes of 3.7 GeV (l =
+0.667 nm) and 0.15 GeV (l = 10.607 μm).
 
 **Words.** A *clock* is r_h/c. *E* is the README's hole's energy. *k* is the pull at a face (1 for an empty hole). A
 *kind* is a kind of particle. *The hill* is the wall round a hole that turns slow waves back.
 ## 0. What goes against us, first
 1. **The suspicion is right. One word stands for five things,** and two of them aren't light (section 1).
-2. **What ends position n's face isn't a glow. It is a debt.** Nothing has to shine there. An empty sky fails to send
-   in what a face with pull needs. So the aim isn't "stop its glow". It is: no pull, or a sky that isn't empty.
-3. **The debt is surer than the glow.** It comes from the pull and the empty sky alone, and needs nothing below l5 to
-   be there (deduced). So doubts about the glow don't help our far face.
+2. **What ends position n's face isn't a glow. It is the pull, with whatever waits there.** Nothing has to shine. An
+   empty sky fails to send in what a face with pull needs, and that *debt* is enough. **In today's bounce something else
+   comes first** (second hand): the light that its narrow turn stirs up. It waits at that face too, outweighs the debt,
+   and ends the face after some 18 clocks (`CHECK-742.md`). So the aim isn't "stop its glow". It is: no pull.
+3. **The debt is surer than the glow.** It comes from the pull and the empty sky alone, and needs nothing below l5 to be
+   there (deduced). So doubts about the glow don't help our far face, up to 42 clocks. After that the debt's harm too
+   asks for something below l5.
 4. **Without the debt the pull still ends that face.** It stretches whatever waits there by e each clock (exact, G12).
    One stray quantum does as well.
 5. **On a wormhole that stands still, some of our glow does get to position n** (deduced; G10). Our hill turns it back,
-   it falls in and comes out there: 0.42 of our glow's power. `SEEN-702.md`:135 has "none".
+   it falls in and comes out there. With the full pull and no mixing inside it would be 0.42 of our glow's power. *No
+   mouth in the record is like that (second hand):* where the pull is full, the turn is narrow and stirs up far more
+   light than that; where nothing is stirred, there is no pull. `SEEN-702.md`:135 has "none".
 6. **"A still mouth in empty space always glows (exact)"** (`PLANES-MEET-742.md`:28). Exact is only that it has *pull*.
    The glow asks for more: quantum light, and a face that formed from ordinary things.
 7. **Two amounts are off.** `FACE-END-726.md`'s 6.4e-29 E a clock counts all 107 kinds. By heat it is **5.1e-29**, and
    **1.2 to 3.6e-29**. The who's-who in `SEEN-702.md` and `WRITE-702.md` is for a body's old size, 2.3 and 0.09 GeV.
-8. **"A face glows as k"** (`WHICH-742.md`:8) is loose. Heat goes as k, debt as k², glow as k⁴ or steeper (deduced).
+8. **"A face glows as k"** (`WHICH-742.md`:8) is loose. Heat goes as k. In the straight sum glow and debt both go as k²;
+   round a hole with its hill both go as k⁴ or steeper (second hand).
 ## 1. The uses, sorted
 Eleven pages of 702 to 742, 120 lines with "glow" in them, each sorted by hand:
 - **What comes out of our black face (61).** WRITE-702, SEEN-702, TWO-PICTURES-734: all 38. STIRRED-734: 79.
@@ -55,9 +62,10 @@ the need.*
 
 **The chain.**
 - Pull → *stretch* (exact; no light needed). Pull + quantum light → *heat*, T = ħck/(2πk_B r_h), and *the need*.
-- The need + a black face formed from ordinary things → *glow*. Glow + energy kept → *our debt*. The *partners* are
-  that debt, counted one by one.
-- The need + a white face + an empty sky → *the far debt*. There is no glow in this line.
+- The need + a black face formed from ordinary things → *glow*. Glow + energy kept → *our debt*. Our debt is the
+  *partners* and the glow that is turned back, taken together (second hand).
+- The need + a white face + an empty sky → *the far debt*. There is no glow in this line. *What waits at that face isn't
+  only this:* in today's bounce the stirred light comes on top and is the larger.
 - The *stir* asks for a turn inside and not for pull: the cold bounce has it, the cold room hasn't. The *echo*, the
   README's own light turned back, asks for light and a hill at position n, and not for pull.
 
@@ -65,7 +73,7 @@ the need.*
 position n's mouth shine?** In the straight sum, not at all: each ray comes out a fixed time after it went in (exact).
 With hills, 0.42 of ours, and that *is* ours, turned back and gone through. `CHECK-735.md` A3's third column takes it
 to be "like a hole's". That is up to 2.3 times too much, and close to right near the full width. The debt there is then
-1.42 times our glow. (Assumed: a still passage, k = 1, no mixing inside.)
+1.42 times our glow. (Assumed: a still passage, k = 1, no mixing inside. No mouth in the record has all three.)
 ## 3. The black mouth's glow: who is in it, and how much (computed)
 Percent of the energy, before decays. Kinds are solved with their rest mass. The hill comes out as the record has it.
 
@@ -120,12 +128,12 @@ Percent of the energy, before decays. Kinds are solved with their rest mass. The
 | part | what it is | 3.7 GeV; 0.15 GeV | pull? | empty sky? | below l5? | how sure |
 |---|---|---|---|---|---|---|
 | pull | the slope at a face | 1; 1 | is it | it makes k = 1 | no | exact |
-| stretch | what waits at a face grows | e a clock; cold: t² | yes | no | no | exact |
+| stretch | what waits at a face grows | e a clock; cold: t² or t^1.5 | yes | no | no | exact |
 | heat | the pull as a temperature | 3.7; 0.15 GeV | yes | no | no | exact, free fields |
 | **glow** | what a black mouth gives off | 5.1e-29; 1.2 to 3.6e-29 E a clock | yes | no | after 21 clocks | computed |
 | our debt | falls in, lightens our hole | the same, sign turned | yes | yes | no | exact |
-| **far debt** | waits at n's face | 1.42 times our glow | yes | **yes** | harm: after 42 | 2D exact; deduced |
-| partners | the inner half of each pair | 0.4; 0.1 to 0.3 a clock | as the pair | no | no | exact |
+| **far debt** | waits at n's face | 1.42 times our glow, if nothing is stirred | yes | **yes** | harm: after 42 | 2D exact; deduced |
+| partners | the inner half of each pair | 0.4; 0.1 to 0.3 a clock | as the pair | no | no | computed |
 | stir | what a bounce's turn makes | 2e-8 E a clock (READ); none at w = 1 | no | no | counted without | computed |
 | echo | the README's light turned back | 0.19; 0.20 to 0.26 of it | no | no | no | estimate |
 
@@ -135,8 +143,9 @@ colours are off twofold after 64 to 66 clocks. At a cold face there is no debt, 
 **Pull:** how steep a face is. *Cold* means no pull. Say "a face with pull", never "a glowing face", at position n.
 **Heat:** the pull as a temperature. **Glow:** only what comes out of *our black* mouth. **Debt:** what an empty sky
 leaves short at a face; *our debt* falls in, *the far debt* waits. **Stretch:** the nearly threefold growth a clock.
-**Stir:** what a turn makes. **Echo:** the README's own light turned back. **Partner:** the half that stays inside.
-*For row RL, as a proposal:* "with empty space outside, the far debt ends such a face", for "its own glow ends".
+**Stir:** what a turn makes. **Echo:** the README's own light turned back. **Partner:** the half that stays inside. *For
+row RL, as a proposal:* "with empty space outside, its own pull ends such a face", for "its own glow ends". (I had "the
+far debt". In today's bounce the stirred light comes first. "Pull" is right in every case.)
 ## 8. Settled, not settled, what broke
 **Settled.** One word, five things. Glow and far debt have one cause. The who's-who at 3.7 GeV. The amounts by heat.
 **Not settled.** Quarks at 0.15 GeV. The far debt when the inside mixes waves, as QB's does. Spin. Unknown kinds.
@@ -145,6 +154,7 @@ turns back would halve the 64 clocks; they arrive warm, so no. One mutant of G7 
 bend drops out. The record's rule for heavy kinds has bottom quarks 8 percent too high.
 
 **For M, in plain words.** The glow is what our black mouth gives off: a fine rain of ordinary particles, mostly quarks
-for a small l, with little light in it. Its cause is the pull at the mouth's edge. We had been using the same word for
-a second thing at position n's mouth, and that one isn't light. It is a shortage. A mouth with pull needs something
-coming in from its sky, and an empty sky sends nothing. That shortage, and not a glow, is what ends the far mouth.
+for a small l, with little light in it. Its cause is the pull at the mouth's edge. We had been using the same word for a
+second thing at position n's mouth, and that one isn't light. It is a shortage. A mouth with pull needs something coming
+in from its sky, and an empty sky sends nothing. The pull lets that shortage, or anything else that waits at that mouth,
+grow until it ends it. In today's bounce the first thing that waits there is light that the bounce itself stirs up.

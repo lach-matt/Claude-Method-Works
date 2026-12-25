@@ -1,7 +1,8 @@
 # Does the glow apply to our mouth, and why? (item 743, our side)
 
-Script: `our_mouth_743.py` (16 checks H1 to H16, 16 mutants, all caught; some 8 s). Own code. No literature searched, no
-second hand. Labels: exact, computed, estimate, READ, recalled, assumed, deduced. No row is changed.
+Script: `our_mouth_743.py` (16 checks H1 to H16, 16 mutants, all caught; some 8 s). Own code. No literature searched. A
+second hand went over it (`CHECK-743.md`, part B), and what it found is in the text. Labels: exact, computed, estimate,
+READ, recalled, assumed, deduced. No row is changed.
 
 **Words.** A *clock* is r_h/c. *k* is the face's pull (1 for an empty hole). *E* is the hole's energy, *N* its bits. *l5*
 is the bulk's smallest length. A *kind* is one kind of wave that runs straight out. A *write* is 4e25 to 9e28 clocks.
@@ -10,10 +11,10 @@ is the bulk's smallest length. A *kind* is one kind of wave that runs straight o
 1. **Nearly all of our hole's glow lies where nobody has tested the theory.** Traced back, a wave of the glow gets e
    times shorter each clock. After **21 clocks** it is shorter than l5 to someone who falls in. After **43** (the
    record's 42) it is within l5 of the face for someone who hovers there (computed, H1). A write is 1e24 times that.
-2. **The good and the bad news hang on that same step.** If short waves at the face weren't empty, the glow would stop
-   after 21 to 43 clocks. Then our face wouldn't close (336), and the write's power and times (WRITE) would go. But the
-   reason why position n's face ends after 64 clocks would go too (not the bounce's 18). We can't keep only one
-   (deduced).
+2. **We could lose the good news and keep the bad.** If short waves at the face weren't empty, the glow would stop after
+   21 to 43 clocks. Then our face wouldn't close (336), and the write's power and times (WRITE) would go. Position n's
+   face would still end after some 64 clocks: that asks only for its pull and one speck, and for how strongly *two*
+   waves meet (`FAR-MOUTH-743.md`). *I had first written that the two fall together. The second hand found that wrong.*
 3. **No mouth here does both things we want.** To close by its glow within a write, a mouth needs k of 0.2 to 0.6 at the
    least (estimate, H13). To leave a way out it needs k below 2e-25 (READ, `WHICH-742.md`).
 4. **A cold mouth never gives E back.** What stays behind is a hole of 171 kg (small l) or 6.8 kg (large l) that never
@@ -67,10 +68,11 @@ is the bulk's smallest length. A *kind* is one kind of wave that runs straight o
 - **Does it drown it? In light alone, yes.** The aimed light that misses outshines the glow's own light 27 to 1 (small l)
   and some 3,000 to 55,000 to 1 (large l, with charges). In all kinds together the glow wins, 2 to 1 and 10 to 1. It is
   mostly not light (estimate on READ shares).
-- **Is a fed hole still glowing? Yes.** I had feared the grains. One grain of feed shifts the face by 1 part in 4e27, and
-  a ray that waits 60 clocks blows that up by 1e26. But the face is where the late rays end up *after* all the feeding,
-  so the shift doesn't grow: grains of 1/1000 of the hole move late rays by 0.016 at the most (computed, H5). What a fed
-  hole loses is only the *getting lighter*.
+- **Is a fed hole still glowing? Yes.** I had feared the grains. One grain of feed shifts the face by 1 part in 4e27,
+  and a ray that waits 60 clocks blows that up by 1e26. But the face is where the late rays end up *after* all the
+  feeding, so the shift doesn't grow: grains of 1/1000 of the hole move late rays by 0.016 clocks in my run, and by 0.1
+  to 0.3 in the second hand's (computed, H5). What is left is the hole's size wandering. What a fed hole loses is only
+  the *getting lighter*.
 - **What was there before doesn't matter.** The gathered light's own quanta, if as blue as the feed, count for 3 clocks.
   After 65 clocks a quantum that could change the glow would have had to weigh more than the hole (computed, H4). *So a
   hole made of a finite energy has to glow, if short waves behave.*
@@ -105,7 +107,7 @@ is the bulk's smallest length. A *kind* is one kind of wave that runs straight o
 
 | what happens | given off on our side | against E |
 |---|---|---|
-| made at one moment (H11) | 0.003 to 0.015 quantum a kind, once; one face 1/128 (742) | 4e-30; with charges 7e-25 |
+| made at one moment (H11) | 0.003 to 0.015 quantum a kind, once; one face 1/128 (742), or 1/256 to 1/64 by how it is cut | 4e-30 a kind; with charges 7e-25 |
 | stands only a while | about as much again at its end (estimate) | the same |
 | slightly warm (H12) | under one quantum a kind if k is below 1e-29 to 3e-26 | next to nothing |
 | moves out at a rate s (H12) | glows as k = √(2as), a being the face's bend (exact near it) | |
@@ -125,9 +127,13 @@ is the bulk's smallest length. A *kind* is one kind of wave that runs straight o
 | (c) | **no.** The glow gives back what the README's light left there, and stops at the throat's size. E stays |
 | (d) | **no**, never. Even the README's own energy stays |
 
-**One way to keep both (deduced, not worked):** cold while it is held, and then let go. Once nothing stands round it, the
-outside is empty again, k is 1, and it glows itself away in one life. The README is out by then. It needs a holder, and
-nothing known is one. By 390 position n's face closes at that moment too, so its own end after 64 clocks does no harm.
+**One way to keep both (deduced, not worked):** cold while it is held, and then let go. Once nothing stands round it,
+the outside is empty again, k is 1, and it glows itself away in one life. The README is out by then. It needs a holder,
+and nothing known is one. *On our side this hangs together (second hand).* **At position n it doesn't yet.** Its mouth
+has a weight E of its own, and nothing known takes that away at the letting go. 390 says when it closes, and not how.
+Either E goes off there as a flash, just where the README is built, or an empty mouth stays and turns black at the first
+thing that falls in. The holder has two more jobs too: to hold *both* mouths, and to send as much below nought along as
+the README's light brings.
 
 ## 7. Settled, not settled, what broke
 **Settled, for free waves on a round mouth, kind by kind.** Which figure is which: 21, 43 and 64 clocks. The feed adds
@@ -141,9 +147,9 @@ weight delay the glow by 43 clocks; seen from outside it is 21. I took "at once"
 ## For M, in plain words
 Yes, the glow applies to the hole as we have it, and also to a mouth that is there all at once, as long as it pulls like
 an ordinary empty hole. It needs only about three moments to start, and it doesn't care how the mouth began, whether it
-is being fed, or that it will end. One step nobody has ever tested, and almost all of the glow rests on it: what the very
-shortest waves do right at the face. The cold mouths don't glow. That is what makes them good for getting the README out,
-and it is also why they would never close by themselves, as you asked at 336. Feeding the README into one warms it a
-little at once, unless something takes that energy along. The one way I see to have both is a mouth that is held cold
-while the README goes through and is then let go: it would start to glow and be gone within seconds to hours. Nobody
-knows what could hold it.
+is being fed, or that it will end. One step nobody has ever tested, and almost all of the glow rests on it: what the
+very shortest waves do right at the face. The cold mouths don't glow. That is what makes them good for getting the
+README out, and it is also why they would never close by themselves, as you asked at 336. Feeding the README into one
+warms it a little at once, unless something takes that energy along. The one way I see to have both is a mouth that is
+held cold while the README goes through and is then let go: ours would start to glow and be gone within seconds to
+hours. Nobody knows what could hold it, or how position n's mouth would then lose its own weight.
