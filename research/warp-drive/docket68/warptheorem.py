@@ -241,6 +241,8 @@ The faces' colours are the README's direction (M, 726).  97 rows: 42 PROVED, 9 P
 like sides, 9 PROVED on RL, 7 PROVED on QB and RL, 3 PROVED on MB and RL, 6 DEFINITION, 12 COMPUTED-THEORIZED.]
 [Item 727: H2's words, the two faces of one object (M: 'Yes'; ONE-OBJECT-726.md).  No status moves.]
 [Item 728: B9 joins, the exact 8D form (M: 'Yes'; CORRIDOR-8D-727.md).  98 rows: 43 PROVED, the rest as at 726.]
+[Item 729: words in the grounds of FACE2s, E1xs, E1x, H2txs and H2tx (M: 'Yes'; PLANE-AND-POLES-728.md).  No status
+moves.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -3058,6 +3060,15 @@ B9_ROW = ('B', "B9 any empty five-dimensional shape, set at every depth of 638's
 LEMMAS_NOW = [r for c, n, s_, t in LEMMAS_NOW
               for r in (((c, n, s_, t), B9_ROW) if n.split()[0] == "B8" else ((c, n, s_, t),))]
 CURRENT_BASIS["B9"] = "corridor_exact8 L1-L4, exact; M's shape of 638; the far end, ell's real size and matter left out"
+# [Item 729] M: "Yes please" (M-WORDS-728), to the words of PLANE-AND-POLES-728.md, section 6, for five rows' grounds.
+CURRENT_BASIS["FACE2s"] += ".  Of a body's magnetic charges, position n's face reads none (709, 728)"
+for _k, _w in (("E1xs", "emerging whole there (face2_release)"), ("E1x", "emerging whole (face2_release)")):
+    assert CURRENT_BASIS[_k].count(_w) == 1
+    CURRENT_BASIS[_k] = CURRENT_BASIS[_k].replace(
+        _w, _w + ", for a position n with our push; another push has no way there in the record's law (728)")
+for _k in ("H2txs", "H2tx"):
+    CURRENT_BASIS[_k] += ("; the size only: whether a position n with another push is at this hole's far end is open "
+                          "(728)")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [

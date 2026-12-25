@@ -163,8 +163,12 @@ tilt which way a wall forms. That might bear on which way a plane faces (by us).
 ## 7. Still open
 
 - A law for the heavy field in which each cell's push is its own amount. This is where the gap now sits.
+  *[Item 729 (`LAW-729.md`): there is one, in print since 2000 (hep-th/0007044). At a fixed push it is 659's. Whole
+  steps in it are assumed.]*
 - How two planes with unlike pushes join in the corridor, and what crossing the join does to the README. Your 146 allows
   no loss.
+  *[Item 729 (`TWO-GRAVITIES-729.md`): they needn't. If the bounce hands over state for state, as 687 has it by M's
+  689, each side keeps its own plane. Allowed, not proved.]*
 - Which way the plane faces where the README comes out, and what three or five planes do afterwards.
 - How strongly the heavy field feels the bend of space, and what its quantum swings do at the bounce.
 - Whether a mouth can be born with threading lines (674).

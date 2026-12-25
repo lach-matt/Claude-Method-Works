@@ -124,6 +124,9 @@ joining happens in the bounce, where the classical rule doesn't hold.
 That nature takes the map given by the sharing is a reading, and it is yours to rule. It also rests on 273, as the
 bounce does.
 
+*[Item 729 (`JOIN-729.md`): this map also answers 728's gap, how two planes with unlike pushes meet. They don't. The
+masses then differ by about a part in 10¹⁶, for the same N on each face.]*
+
 ## 6. Two corrections to me
 
 - **The two faces needn't be the same size.** At 684 I said that they must be, and that this ties position n's gravity

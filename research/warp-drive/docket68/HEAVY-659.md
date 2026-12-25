@@ -42,6 +42,9 @@ Two things stand out:
 *[Item 728 (`PLANE-AND-POLES-728.md`): this law has one push built in, against M's 387 and 427. It has to be widened
 before position n can have a push of its own.]*
 
+*[Item 729 (`LAW-729.md`): widened. The push is a number that belongs to the cell, held by a four-index field. At a
+fixed push it is the law below, word for word.]*
+
 ## 2. It is our plane's push (computed, exact)
 
 Two numbers are left, its size f and its mass M, and together they are the push:

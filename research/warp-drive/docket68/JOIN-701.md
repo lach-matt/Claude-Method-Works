@@ -57,6 +57,10 @@ One exception was known already: the event horizon of any collapse starts a litt
 waves there. With gravity itself quantised, even what counts as "two regions" is disputed. Two bulks with no connection
 at all aren't covered either. By your 212 there is one bulk, and our universe is a cell of it.
 
+*[Item 729 (`BOND-729.md`, `LITERATURE-729.md`): for a plain field a published theorem covers a bulk with our plane in
+it, since our plane has a thickness (math-ph/0202003, READ). For gravity's own waves it is argued now, with one step
+to write out. None of it reaches position n.]*
+
 **A caution on "no horizons".** Position n, with a gravity of its own, lies beyond a horizon of the bulk (684, 685). So
 there is a horizon between us and it. The row says that the *join* has none, and that is right: the sharing doesn't
 pass through anything.

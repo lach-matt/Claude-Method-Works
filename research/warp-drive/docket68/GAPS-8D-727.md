@@ -332,6 +332,8 @@ sources has one line.
   *[Item 728 (`PLANE-AND-POLES-728.md`): the gap is in the heavy field's law, whose push is a constant. If each cell's
   push were its own amount, two unlike planes would still have to join in the corridor, which isn't worked out.
   Melting isn't a way.]*
+  *[Item 729 (`TWO-GRAVITIES-729.md`): a law in which each cell has its own push exists, and by 689 the two planes
+  needn't meet. What picks the hand-over is open.]*
 - **89.** The last hole (new). **NEW GAP**: I3s ends at 2.91 l5 with 176 bits. There the hole is only 0.5 to 1.9 times
   as wide as a. By the bulk's own smallest length it is 120 to 940 bits (computed).
 
