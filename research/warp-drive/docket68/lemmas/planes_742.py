@@ -21,6 +21,8 @@ Units: the mouth's radius 1 and light's speed 1, where not said.
      glow is nought, if the lumps don't change to first order there.
   P8 (exact) LUMPS NEAR THE ONE FACE go as x to the power g, g(g + 1) = l(l + 2).  That is never a whole number, since
      4(l + 1)^2 - 3 is no square for l above 0.  So only the round one is smooth without end.
+  P9 (exact) A THIRD SHAPE BETWEEN THE TWO.  f = y3/((1 + y)(1 + y2)), y = R2 - 1, R2 = x2 + w2: two faces, an inside and
+     a turn, as the bounce has.  And no glow, as the one face has.  It pulls as E.  So an inside doesn't need a glow.
 ASSUMED: P1, P2 the heavy field as ruled at 660; thin planes in P3, P4; P8 a test field without spin.
 Run: python3 planes_742.py [--selftest | --mutants]                                         (some seconds; numpy, sympy)
 """
@@ -125,7 +127,18 @@ def p8(mut=False):
         "charged hole of four dimensions has l itself.)" % (g(1), g(2), g(3))
 
 
-CHECKS = [("P%d" % i, fn) for i, fn in enumerate((p1, p2, p3, p4, p5, p6, p7, p8), 1)]
+def p9(mut=False):
+    x, w = sp.symbols("x w", positive=True); y = x ** 2 + w ** 2 - 1
+    f = y ** (3 if not mut else 1) / ((1 + y) * (1 + y ** 2) if not mut else (1 + y)); edge = sp.sqrt(1 - w ** 2)
+    cold = sp.simplify(sp.diff(f, x).subs(x, edge)) == 0 and sp.simplify(f.subs(x, edge)) == 0
+    val = lambda a, b: f.subs(w, b).subs(x, a)
+    inside = all(val(sp.Rational(1, 10) * k, sp.Rational(3, 5)) < 0 for k in range(1, 8))      # up to 0.8 the time runs
+    out = all(val(sp.Rational(1, 10) * k, sp.Rational(3, 5)) > 0 for k in range(9, 40))        # inward: trapped
+    pull = sp.limit((1 - f) * (x ** 2 + w ** 2), x, sp.oo) == 1
+    return bool(cold and inside and out and pull), "slope nought at both faces, trapped between them, pull E"
+
+
+CHECKS = [("P%d" % i, fn) for i, fn in enumerate((p1, p2, p3, p4, p5, p6, p7, p8, p9), 1)]
 
 
 def selftest():
