@@ -100,6 +100,9 @@ depend on how the coordinates are chosen. It doesn't touch the join to position 
 10²² shared bits where a body is, and 10¹⁰² to 10¹⁰⁴ in all the sky we see (estimate). N is 2.5 × 10²⁸. So the amount
 isn't short. The reach is: the waves that carry it are as long as from here to the Sun, or longer.
 
+*[Item 730 (`BIRTH-730.md`): where a body is it is a few billion bits, and not 10²⁰ to 10²². So the amount is short
+there. The totals fall by a third with the limit READ now.]*
+
 **What sets the hole's size.** The README sets N. The bulk's gravity sets how big a hole that takes, since the face is
 measured in the bulk's own unit of area. A body's hole is far smaller than ℓ, so it is the bulk's gravity that makes it,
 and not ours. A hole of the same energy made by our gravity alone would hold 4 ×
@@ -123,6 +126,8 @@ I looked for something that *makes* the sharing, so that it wouldn't have to res
 3. **Being born together: the one lead.** If our universe and position n began inside one hole of the bulk, their
    gravities were once in touch, and would still share (685's lead). This is the one way I found in which the bulk's
    gravity would really *provide* it. How waves so long would help a README isn't clear.
+   *[Item 730 (`QUBITS-AND-BIRTH-730.md`): followed. It can be so in the model, and it gives far too little where a
+   body is.]*
 
 ## 5. How two unlike planes meet in the corridor
 

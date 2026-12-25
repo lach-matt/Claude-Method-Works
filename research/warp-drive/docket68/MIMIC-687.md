@@ -104,6 +104,9 @@ asks for one thing only: **as many states coming out as falling in.** That is N 
 **The join is a map, state for state.** And a state of N fully shared bits is the same thing as such a map: each gives
 the other, exactly. So the sharing already holds what the join needs.
 
+*[Items 730 and 731 (`QUBITS-730.md`, `SOUND-731.md`): the same list of numbers, and not the same tool: sharing by
+itself carries nothing, and the bounce does the carrying.]*
+
 **Shared and open are the same state seen two ways.** At one value of the bulk's constant, the joined state is half
 falling here and half rising there, for ever. That is your stillness of 685. Over a spread of values it goes from
 wholly here to wholly there. That is the opening. It is just what the electron does.

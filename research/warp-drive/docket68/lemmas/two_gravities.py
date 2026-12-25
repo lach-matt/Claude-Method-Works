@@ -91,8 +91,12 @@ def t4(neutrinos=0.3):
         x = 8 * math.pi * GN / (3 * CC ** 4) * rho * ell ** 2
         out.append(0.07 * x ** 0.75 / (4 * LP2 * ell * math.log(2)))
     short = [bits_of_hole() / o for o in out]
-    return 1e20 < out[0] < 2e20 and 1.4e22 < out[1] < 2e22 and min(short) > 1e6, \
-        "where a body is: %.1e to %.1e bits, short of N = %.2e by %.0e to %.0e" % (*out, bits_of_hole(), *short)
+    # [item 730] that count is the heat's, and holds only in places larger than its waves.  In a ball the size of a body
+    # it is energy times size: 8 pi^2/15 x energy density x R^4 / (hbar c) (birth_hole.py H8, common_middle.py M10)
+    ball = 8 * math.pi ** 2 / 15 * rho * (3 * 0.07 / (4 * math.pi)) ** (4 / 3) / (HB * CC * math.log(2))
+    return 1e20 < out[0] < 2e20 and 1.4e22 < out[1] < 2e22 and min(short) > 1e6 and 1e9 < ball < 1e11, \
+        "in a body's volume, counted as heat: %.1e to %.1e bits, short of N = %.2e by %.0e to %.0e.  Since 730: that " \
+        "count isn't allowed there, and energy times size gives %.1e" % (*out, bits_of_hole(), *short, ball)
 
 
 def t5(power=1):

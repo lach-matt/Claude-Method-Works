@@ -228,7 +228,7 @@ off), **running**.
 | Entry | Kind | Hangs with | First step, and what settles it |
 |---|---|---|---|
 | Whose share is whose; a hole that shares most with the chosen place; whether the positions share our part; two positions with like atoms | closed | need 9, B7, I1 | none here |
-| That what falls in is shared with position n (689) | now, the lead of 685 only | B7, I1 | two universes that began inside one hole: how many bits could have passed between them before the horizon, against a README's N. Too few closes the lead |
+| That what falls in is shared with position n (689) | now, the lead of 685 only | B7, I1 | two universes that began inside one hole: how many bits could have passed between them before the horizon, against a README's N. Too few closes the lead. *[Item 730 (`BIRTH-730.md`): in all the sky far more than enough; where a body is, 19 orders too few. It closes as what a README rides on, and stays as a reason why the two would share at all.]* |
 | The trip within our own universe (687) | done for now (683) | need 1 | later |
 
 ### The hole and its charges

@@ -14,6 +14,8 @@ Instrument: `phonons_704.py` (17 checks, 5 mutants killed). Nothing in the repos
   strength. Noise undoes the sharing at long wavelengths. The step you ruled stays a ruling.
 - **Bodies one can see do share.** Two diamonds of 3 mm have. Light put the sharing in, and no matter moved.
 - **Two leads bring little.** The gravity of sound touches no row. Limits on our plane's ripples are 29 times too weak.
+  *[Item 731 (`SOUND-731.md`): sound also entangles. Two ions that never touch are made to share by one swing that
+  belongs to both, even a warm one.]*
 
 ## 1. What the project already has
 | File | What it has and found |

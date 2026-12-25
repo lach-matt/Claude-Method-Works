@@ -20,8 +20,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.dirname(HERE), HERE]
 # [item 726] three rows more name RL, since the release lasts as long as the write (RELEASE-ROWS-725.md)
 SINCE_726 = {"O1a", "M1P2xs", "M1P2x"}
-JOINED = {"RL", "B9"}                                                # rows that joined at 722 and 728
-COUNTS = {"PROVED": 43, "PROVED on QB": 9, "PROVED on MB": 6, "PROVED on like sides": 3, "PROVED on RL": 9,
+JOINED = {"RL", "B9", "B10"}                                         # rows that joined at 722, 728 and 730
+COUNTS = {"PROVED": 44, "PROVED on QB": 9, "PROVED on MB": 6, "PROVED on like sides": 3, "PROVED on RL": 9,
           "PROVED on QB and RL": 7, "PROVED on MB and RL": 3, "DEFINITION": 6, "COMPUTED-THEORIZED": 12}
 
 

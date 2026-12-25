@@ -360,6 +360,11 @@ each carries. For each, what is missing is named, and so is what would supply it
    law has to be widened.]*
    *[Item 729 (`TWO-GRAVITIES-729.md`): there is a law in which each cell has its own push, in print since 2000. The
    bulk's gravity makes the room for the entanglement. What puts it there is still M's 100, 140 and 689.]*
+   *[Items 730 and 731 (`QUBITS-AND-BIRTH-730.md`, `SOUND-731.md`): two things can't come to share more unless
+   something reaches both. For us and position n there are two such places: a hole that both were born in, which gives
+   far too little where a body is, and the corridor itself, which carries. No wave that travels gets over a horizon,
+   of light or of sound. By a first count, a hole with room for about four READMEs would need nothing shared
+   beforehand.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

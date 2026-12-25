@@ -92,6 +92,9 @@ would have to be growing. **It never gets there. It comes to a horizon first, or
   *[Item 729 (`BOND-729.md`): what such a hole of the bulk could still hold is capped by the sky's heat: 10²⁰ to 10²²
   bits where a body is, and far more than a README in all the sky (estimate), in waves as long as from here to the Sun
   or longer.]*
+  *[Item 730 (`BIRTH-730.md`): worked out, in a model. Light passed between the two until each crossed the hole's
+  face, and never after. The rule above holds from that moment on. Where a body is they'd share a few billion bits,
+  and not 10²⁰ to 10²².]*
 
 **So the README can cross only by a step where that rule fails, and the bounce is that step (273).**
 

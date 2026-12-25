@@ -175,6 +175,10 @@ If the sky allows 0.3 of one more kind of neutrino (assumed), then at most:
 | heat of the pairing, as we'd see it | 9 x 10^-18 eV | 7 x 10^-20 eV |
 | wavelength of the waves that carry it | 1.4 x 10^11 m | 1.7 x 10^13 m |
 
+*[Item 730 (`BIRTH-730.md`): the row "where a body is" is a wrong count. The waves are far longer than a body, so a
+body's volume holds only about as much as its energy times its size allows: a few 10^9 bits, for any ell (estimate).
+The sky's limit is now READ, at 0.17 of a kind of neutrino (2503.14454). With it the totals fall by a third.]*
+
 So a bulk hole could give the sharing, in gravity's own very long waves, and it leaves a trace we can look for. It
 is a premise. Nothing here shows that there is one.
 
@@ -247,7 +251,7 @@ what fell in.]*
 
 **Is N there already?** Possible, yes, by 94 orders. There, no: not shown. Between us and position n the waves give
 nought across a flat plane's horizon, nought across ours, and at most 10^20 to 10^22 where a body is through a bulk
-hole. N is there when the hole is, which is the opening.
+hole *[a few 10^9 since 730]*. N is there when the hole is, which is the opening.
 
 **What the math adds to 100 and 140** (M's statements, not derivations):
 - "always entangled in some way" is a theorem inside one stretch of bulk, plane and gravity's waves included, in the

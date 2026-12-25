@@ -243,6 +243,8 @@ like sides, 9 PROVED on RL, 7 PROVED on QB and RL, 3 PROVED on MB and RL, 6 DEFI
 [Item 728: B9 joins, the exact 8D form (M: 'Yes'; CORRIDOR-8D-727.md).  98 rows: 43 PROVED, the rest as at 726.]
 [Item 729: words in the grounds of FACE2s, E1xs, E1x, H2txs and H2tx (M: 'Yes'; PLANE-AND-POLES-728.md).  No status
 moves.]
+[Item 730: B10 joins, a law in which each cell has its own push (M: 'Yes'; TWO-GRAVITIES-729.md), with words in the
+grounds of QB, E1xs and E1x.  99 rows: 44 PROVED, the rest as at 726.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -3069,6 +3071,25 @@ for _k, _w in (("E1xs", "emerging whole there (face2_release)"), ("E1x", "emergi
 for _k in ("H2txs", "H2tx"):
     CURRENT_BASIS[_k] += ("; the size only: whether a position n with another push is at this hole's far end is open "
                           "(728)")
+# [Item 730] M: "Yes" (M-WORDS-729), to a row for the law in which each cell has its own push, and to words for QB,
+# E1xs and E1x (TWO-GRAVITIES-729.md section 6; push_law.py, two_gravities.py).
+B10_ROW = ('B', "B10 a law exists in which each cell has its own push, held by a four-index field; at a fixed push it "
+                "is 659's.  For flat planes and thin walls, classical, and finely tuned; whole steps aren't in it",
+           "PROVED",
+           "item 730 (M: 'Yes').  lemmas/push_law.py L1-L8 and two_gravities.py T1 (exact): V = q^2 V0(u) with the term "
+           "q F5, whose only work is dq = 0, and charged walls; at a fixed q the flat plane of 659 with G as q and ell "
+           "as 1/q, G5 shared; no motion of the wrong sign.  Published in a near form (hep-th/0007044, READ).  Not "
+           "covered: curved planes, matter, a heavier wall, why steps would be whole, what keeps them together")
+LEMMAS_NOW = [r for c, n, s_, t in LEMMAS_NOW
+              for r in (((c, n, s_, t), B10_ROW) if n.split()[0] == "B9" else ((c, n, s_, t),))]
+CURRENT_BASIS["B10"] = ("push_law L1-L8, two_gravities T1, exact; hep-th/0007044; flat planes, thin walls, classical, "
+                        "finely tuned; whole steps left out")
+CURRENT_BASIS["QB"] += (".  As proved, both its sides have one law and one constant of the bulk, and so one push.  A "
+                        "join to a side with another push loses nothing either, so it is allowed, and isn't selected "
+                        "(729)")
+for _k in ("E1xs", "E1x"):
+    assert CURRENT_BASIS[_k].count("in the record's law (728)") == 1
+    CURRENT_BASIS[_k] = CURRENT_BASIS[_k].replace("in the record's law (728)", "in 659's law (728)")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [
@@ -3320,7 +3341,9 @@ def lemma_selftests():
               # item 726
               "same_schedule.py", "bounce_clock.py", "bounce_numbers.py", "one_surface.py", "face_end.py",
               # item 728
-              "corridor_exact8.py"):
+              "corridor_exact8.py",
+              # item 730
+              "push_law.py", "two_gravities.py"):
         mod = _load(os.path.join(HERE, "lemmas", f), "wt_" + f[:-3])
         with contextlib.redirect_stdout(io.StringIO()):
             out[f] = mod.selftest()

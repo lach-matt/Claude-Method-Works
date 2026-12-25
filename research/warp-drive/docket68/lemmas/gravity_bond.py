@@ -18,7 +18,8 @@ COMPUTED here (exact = sympy or closed form; computed = numbers):
   B12 computed  unlike gravities: equal counts for d(n); a shared state is a map; it stands still only if levels
                 match up to one ratio of clocks
   B13 estimate  a hole of the bulk between us and position n: the most it can share, from the sky's limit on
-                'dark radiation' (the plane-and-hole law is from memory, not READ)
+                'dark radiation' (the plane-and-hole law is from memory, not READ).  [Item 730: the figure for a body's
+                volume is the heat's count, not allowed in a place smaller than its waves; there it is a few 1e9]
 READ / from the record: ell window 0.667 nm .. 10.607 um, r_h = 1.52e9 l5, N = 2.5e28 bits (WARPTHEOREM), G5 = G ell,
   d(n) = half our G, twice our ell (691), L_H from H0 = 67.4, Omega_L = 0.685 (assumed here).
 ASSUMED: free (linear) waves on a fixed shape; one bulk field, gravity, with 5 polarisations (B8 of the register).
