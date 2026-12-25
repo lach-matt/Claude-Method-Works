@@ -8,28 +8,29 @@ The long workings: `LAW-743.md` (the law), `GLOW-743.md` (what the glow is), `OU
 own short routes are in `lemmas/glow_law_743.py` and `lemmas/both_weights_743.py`. Labels: exact, computed, estimate,
 READ, assumed, deduced. No row is changed by this page.
 
-**Words.** A *clock* is light's time across the mouth's radius. *E* is the README's energy, *N* its bits. A *write* takes
-4 × 10²⁵ clocks or more. *Pull*, *glow* and *debt* are what section 2 is about. *Cold* means no pull.
+**Words.** A *clock* is light's time across the mouth's radius. *E* is the README's energy, *N* its bits. A *write*
+takes 4 × 10²⁵ clocks or more. *Pull*, *glow* and *debt* are what section 2 is about. *Pull* here is always the pull at
+a mouth's own edge. What is felt far off we call its *weight*. *Cold* means no pull.
 
 ## In short
 
-- **Can that law be given a way through? On paper yes, and too easily to help.** Behind the cold mouth of the law in
-  print there is a second outside after all, but the way there crosses an edge that your 471 and 484 bar. A relative of
-  that law has a plain way through. But for almost any shape that comes in one size you can write such a law, so having
-  one proves nothing.
+- **Can that law be given a way through? On paper yes. But you can write such a law for almost any shape, so it proves
+  nothing.** Behind the cold mouth of the law in print there is a second outside after all, but the way there crosses an
+  edge that your 471 and 484 bar. A relative of that law has a plain way through.
 - **And there is a rule that every such law obeys** (exact, on the conditions in section 1). If gravity alone holds a
-  still way open, it can pull as E on our side and on position n's, for every README, only if *gravity's sign is turned
-  on position n's side*. Then nothing has to sit at the face. But ordinary things laid down over there would push and not
-  pull. If things pull on both sides, something has to sit at the face and push.
+  still way open, it can weigh E, as felt from far off, on our side and on position n's, for every README, only if
+  *gravity's sign is turned on position n's side*. Then nothing has to sit at the face. But ordinary things laid down
+  over there would push each other away. If things attract on both sides, something has to sit at the face and push.
 - **What is the glow? We had been using one word for several things.** The *pull* is how steep a mouth's edge is. It is
   the cause. The *glow* is what our black mouth gives off because of it: a fine rain of ordinary particles, mostly quarks
   and gluons for the hotter hole, with very little light in it. The *debt* is different. A white mouth with a pull needs
   light coming in from its sky. An empty sky sends none, and what is missing waits at its edge.
-- **Does it apply to the mouths we need? To ours, yes, as the register has it. To position n's, no.** A white mouth gives
-  off no glow of its own. What spoils the way out there is its *pull*. Whatever drifts up to that mouth can't get in and
-  can't get off, and the README has to come out through it, nearly three times harder each clock. In today's bounce that
-  is first the light its own narrow turn stirs up, and it takes some 18 clocks. Without that, the debt does it in 64. One
-  speck of light would do it too.
+- **Does it apply to the mouths we need? To ours, yes, as the register has it. To position n's, no.** A white mouth
+  gives off no glow of its own. What spoils the way out there is its *pull*. Whatever drifts up to that mouth can't get
+  in and can't get off, and the README has to come out through it, nearly three times harder each clock. In today's
+  bounce that is first the light its own narrow turn stirs up, and it takes some 18 clocks. Without that, the debt does
+  it in 64. One speck of light would do it too. (Both figures take the README as light strung out along the inside. That
+  is one of the two pictures of a hole that we put to you at 734.)
 - **So the corridor is asked for two opposite things.** Our mouth needs a pull, to take the write and to close itself.
   Position n's needs none, or nothing gets out. And if ours glows while n's is cold, the other half of our glow ends n's
   mouth after some 6 × 10⁹ clocks (estimate). That is far too short. So both have to be cold while the README goes
@@ -52,15 +53,15 @@ READ, assumed, deduced. No row is changed by this page.
 | Does it count N bits? | no. With no pull at any weight, no finite number of bits belongs to a size | exact |
 
 **The general rule, in plain words.** Take a still way through that only gravity holds, and make it a little wider. If
-it pulls more on both sides, it weighs more, and nothing pays for that. So it can stand only if what one side gains the
-other loses, in what the law counts: N₁ dE₁ + N₂ dE₂ = 0, with N how fast each side's clocks run.
+it weighs more on both sides, nothing pays for that. So it can stand only if what one side gains the other loses, in
+what the law counts: N₁ dE₁ + N₂ dE₂ = 0, with N how fast each side's clocks run.
 - *It asks for:* a law that comes from an action, no bad place on the way, no matter, no spin, and no charge that runs
   through. A face on the way changes nothing.
 - *In print* I found nobody who states it. But every worked case obeys it. In one the two weights are exactly opposite.
   In another their sum is fixed by the law and not by the size (`LITERATURE-743.md` F).
-- *The sharpest test* is a bounce in print, black here and white there, that pulls the same on both sides with nothing
-  added. It isn't an exception. There the law counts the far side with its sign turned, and what falls in on the far side
-  makes that mouth *lighter* (computed twice).
+- *The sharpest test* is a bounce in print, black here and white there, that weighs the same on both sides with nothing
+  added. It isn't an exception. There the law counts the far side with its sign turned, and what falls in on the far
+  side makes that mouth *lighter* (computed twice).
 - **The doors that stay open:** gravity turned round at position n; something at the face; a charge that runs through; a
   way that never stands still; or a number that each README brings with it.
 - *Row QB's bounce has that last one,* as the record has read it since 732, so the rule doesn't end it. It does say that
@@ -90,9 +91,9 @@ other loses, in what the law counts: N₁ dE₁ + N₂ dE₂ = 0, with N how fas
 | gravity's waves into the bulk | 0.7 | 1 | 3 |
 | how much, in E a clock | 5.1 × 10⁻²⁹ | 3.6 × 10⁻²⁹ | 1.2 × 10⁻²⁹ |
 
-- For the larger ℓ the hole is just about as hot as where quarks come free, so which column holds isn't settled. With the
-  body's 15,100 magnetic charges it glows some thousand times stronger, nearly all of it as electrons and muons along the
-  charges' lines (computed, one hand).
+- For the larger ℓ the hole is just about as hot as where quarks come free, so which column holds isn't settled. With
+  the body's magnetic charges, some 15,800 of them (734), it glows some thousand times stronger, nearly all of it as
+  electrons and muons along the charges' lines (computed, one hand).
 - By the hole's own clock it is a drop now and then: one particle every 3 to 11 clocks. By ours it is 10²³ or more a
   second.
 - For a mouth made by light that falls in, it is there at full strength after about 5 clocks (exact in two directions).
@@ -126,8 +127,8 @@ close by itself (336). Position n's trouble would stay, since it needs only the 
 - **All at once doesn't help either.** To get N bits out before 64 clocks takes 10⁶ to 10⁹ times E, and shuts itself in.
 - **A cold mouth has costs:** something must hold it, it weighs more than E in most shapes, it doesn't close, and in the
   best-known laws of gravity it breaks the light cone.
-- **A cold mouth may not be cold enough.** The quantum floor on a pull is near 10⁻²⁶ (order only), and the longest writes
-  ask for less.
+- **A cold mouth may not be cold enough.** The quantum floor on a pull is some 2 × 10⁻²⁷ to 10⁻²⁶ (order only), and the
+  longest writes ask for less.
 - **Matter spoils the kind of bounce that is in print** (READ, 2412.18054). In that law's own collapse the bad place that
   the bounce had removed comes back. Row QB's bounce asks for an empty inside too.
 
@@ -137,32 +138,35 @@ close by itself (336). Position n's trouble would stay, since it needs only the 
 |---|---|
 | 328, one light cone | the 64 clocks need it. Any law with cold mouths strains it |
 | 336, our energy stays and our mouth closes itself | needs a pull at our mouth. A cold one can't |
+| 139 (2) and 284, positive energy at n, and the copy stays there | against turning gravity round there |
 | 390, n's mouth closes when nothing is left inside | says when, and we don't know how, if that mouth is cold |
 | 130, no added matter | against anything at the face, unless gravity's sign is turned at n |
 | 133, exactly E | can be met on both sides only by the rule in section 1 |
 | 162, one size | a throat of one size passes no energy in sum, so n pays for the light, under these laws as well |
 | 471 and 484, no Cauchy horizons | bar the second outside of the law in print |
-| 551, a smallest length | *a question for you, below* |
+| 551, a smallest length | fits, if it is what two things can show each other. See below |
 | 694, a turned sign makes another cell | that was the leaks' sign. Whether gravity's own sign could be turned at n is new |
 
 ## 6. Settled, and not
 
 **Settled.** What the words mean. That the pull is the cause, and that position n's mouth has no glow of its own. That a
-law by itself won't give us the corridor as long as things pull on both sides. **Not settled.** What could hold two
+law by itself won't give us the corridor as long as things attract on both sides. **Not settled.** What could hold two
 mouths cold, and what takes n's weight away at the end. Whether the shortest waves behave. Quarks at 0.15 GeV.
 
-**Two questions for you, when you like.** (1) At 551 you gave the bulk a smallest length. Is it the smallest for
-everyone, or only the smallest that two things can show each other? The first bends the light cone, against 328. The
-second doesn't. (2) Could gravity work the other way round at position n? It would open the way with nothing added. But
-ordinary things there would drift apart, and no sun or planet could form.
+**One reading to correct if it is wrong.** At 551 you called the Planck length the smallest *resolution* unit of a given
+universe. We read that as the smallest that two things can show each other, and not as a length that is the smallest for
+everyone. The second would bend the light cone, against your 328. **One question, when you like.** Could gravity work
+the other way round at position n? It would open the way with nothing added. But ordinary things there would drift
+apart, and no sun or planet could form. Your 139 (2) has the energy there positive, and your 284 has the README's
+content stay there. We don't see how a copy would last.
 
 **Words to mend in the record.** Where a page says "the far mouth's glow", read *pull*. Dated notes are set at each
 place. *For row RL, as a proposal:* "with empty space outside, its own pull ends such a face", for "its own glow ends
 such a face".
 
 **For M, in plain words.** The law can be given a way through, but only on paper, and it doesn't save us: gravity by
-itself can't hold the way open unless it is turned round on the far side. The glow is what our own mouth gives off, and
-it is only one thing that comes from the mouth's pull. Position n's mouth doesn't glow. Its pull makes trouble all the
-same, because whatever comes near its door stays there and the README has to push through it. We need a pull at our end
-to write and to close, and none at the other end. The best idea we have is to hold both ends cold while the README
-passes and let go after. Nobody knows yet what could do that.
+itself can't hold the way open unless it works backwards on the far side, and we don't see how anything could last
+there. The glow is what our own mouth gives off, and it is only one thing that comes from the mouth's pull. Position n's
+mouth doesn't glow. Its pull makes trouble all the same, because whatever comes near its door stays there and the README
+has to push through it. We need a pull at our end to write and to close, and none at the other end. The best idea we
+have is to hold both ends cold while the README passes and let go after. Nobody knows yet what could do that.

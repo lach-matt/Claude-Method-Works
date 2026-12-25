@@ -1872,7 +1872,7 @@
  {
   "id": "L36",
   "name": "Cold mouths can have an inside",
-  "law": "A mouth can be without a pull and still have an inside with a turn, if something stands round it; that shape weighs 1.4 to 2 E.",
+  "law": "A mouth can be without a pull and still have an inside with a turn, if something stands round it. The one family worked weighs 1.4 to 2 E.",
   "places": [
    "our mouth",
    "position n's mouth",
@@ -1925,8 +1925,7 @@
   ],
   "gives": [
    "not C06",
-   "not C07",
-   "not C80"
+   "not C07"
   ],
   "asks": [
    "not C06",
@@ -2204,7 +2203,6 @@
    ]
   ],
   "needs": [
-   "C01",
    "C14",
    "C20"
   ],
@@ -2220,7 +2218,7 @@
    "C23"
   ],
   "status": "exact",
-  "source": "OPENING-741.md 4 (O1, O2, O8)",
+  "source": "OPENING-741.md 4 (O1, O2, O8); LAW-743.md 6 (under other laws too)",
   "rows": [
    "QB",
    "E1xs",
@@ -2415,7 +2413,7 @@
    "C28"
   ],
   "asks": [],
-  "status": "computed",
+  "status": "estimate",
   "source": "HOLDING-738.md 4; row WRITEs; FAR-MOUTH-743.md 4",
   "rows": [
    "WRITEs",
@@ -2513,7 +2511,7 @@
    "not C29"
   ],
   "asks": [],
-  "status": "computed",
+  "status": "estimate",
   "source": "ROUND-742.md 2, 5; RELEASE-PROOF.md part 3",
   "rows": [
    "RL"
@@ -2554,13 +2552,14 @@
   ],
   "needs": [
    "C14",
-   "C27"
+   "C27",
+   "C122"
   ],
   "gives": [
    "not C30"
   ],
   "asks": [],
-  "status": "computed",
+  "status": "estimate",
   "source": "OPENING-741.md 1 (4); WHICH-742.md row 6",
   "rows": [],
   "note": "Estimate, without charges. Light of about 5 E isn't turned back."
@@ -3796,7 +3795,7 @@
    "not C29"
   ],
   "asks": [],
-  "status": "computed",
+  "status": "estimate",
   "source": "FAR-MOUTH-743.md 0 (5)",
   "rows": [],
   "note": ""
@@ -4021,6 +4020,45 @@
   ],
   "status": "computed",
   "source": "CHECK-743.md B, j",
+  "rows": [],
+  "note": ""
+ },
+ {
+  "id": "L77",
+  "name": "Light above E outweighs n's mouth",
+  "law": "If the README's light carries more than E, position n has to give more than E for it, so its side can't weigh just E.",
+  "places": [
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ]
+  ],
+  "everywhere": false,
+  "needs": [
+   "C14",
+   "C20",
+   "not C27"
+  ],
+  "gives": [
+   "not C114"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "WHICH-742.md row 6; row L41",
   "rows": [],
   "note": ""
  }

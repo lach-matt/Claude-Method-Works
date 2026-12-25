@@ -133,6 +133,9 @@ our face as radiation", and no row gives it power.
   the body's own mass for E, which destroys it. Otherwise it has to be thousands of km off, or shielded, before the
   write is well under way. A destroying read is allowed (136 (4)), so this breaks no ruling.
 - **The copy is not touched by our glow.** None of it goes to position 2. Position 2's own closing energy is need 3.
+  *[Item 743 (`GLOW-743.md`, 0; `CHECK-743.md`, C): on a wormhole that stands still a part of it does: our hill turns
+  some of the glow back, and it falls in and comes out there. With the full pull and nothing stirred it would be 0.42
+  of the glow's power. No mouth in the record is like that.]*
 
 ## 5. What needs a word in the record
 

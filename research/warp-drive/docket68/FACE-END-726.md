@@ -25,6 +25,10 @@ So with e < 0 the light gains, the ingoing shell goes more negative by the same 
 With e > 0 the light loses, and it is trapped when e >= R^2 - mu_P (Eardley). W4's mass between is confirmed.
 
 **Two things in W4 change** (computed).
+
+*[Item 743 (`GLOW-743.md`): what this page calls the face's glow is a debt: what an empty sky leaves short at a face
+with a pull. Its times stand. The amount 6.4e-29 E a clock counts all 107 kinds of particle; by heat it is 5.1e-29 at
+the smallest ell and 1.2 to 3.6e-29 at the largest.]*
 - W4 put delta = e^(-t). The exact ray gives R^2 - mu = (4/e^2) e^(-t), with t counted from when the first light and the
   first inflow meet at r = 1.5 r_h. That takes 0.6 clock off.
   *[Item 742 (`CHECK-742.md`, part B, 5): the light and the glow meet at 1.2 mouths and not at 1.5. That moves 1.4

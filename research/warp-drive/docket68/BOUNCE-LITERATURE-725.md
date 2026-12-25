@@ -35,6 +35,10 @@ crossings, the volume inside, and anything on five dimensions' insides or their 
 "QB" is Theorem QB with its five conditions, H1 to H5. None of the papers finds a mistake in it. Seven things read go
 against how it is used or worded.
 
+*[Item 743 (`LITERATURE-743.md`, F): two more go against its use. In the loop laws a bounce that is there in empty
+space goes when matter falls in (Bojowald and others, 2412.18054). And a bounce held by one law, with the same pull on
+both sides, has gravity's sign turned on the far side (2112.12110; our own check).]*
+
 **1. QB's own authors expect the white hole on the same side.** For a hole that glows away, Gielen and Ried write: "it
 seems likely that this is done by gluing a time reversal of the evaporating black hole to the spacetime. This would again
 result in a black-to-white-hole transition, but with a single exterior region" (2509.18273, READ, 8 of 12). It is an

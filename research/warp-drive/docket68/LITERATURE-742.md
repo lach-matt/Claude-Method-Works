@@ -216,6 +216,9 @@ caught). *Mirror planes* = two walls whose field turns opposite ways. *Alike* = 
   (4) The face is smaller than an empty hole's of the same pull: room for 0.44 of the bits in four dimensions, 0.35 in
   five (L8). (5) Such faces "are expected to suffer from the classical Aretakis instability". (6) *By us:* a law with no
   length would change the holes in the sky as much as ours.
+  *[Item 743 (`LAW-743.md`, 1): corrected. Behind that small round space there is a second outside, past an edge that
+  471 and 484 bar (exact, as a shape). A relative of the law in five dimensions has a plain way through, and it
+  doesn't help (`LAW-743.md`, 0 and 2).]*
 - **Cold faces with an inside.** Faces where the curve of time crosses flat, a triple nought, are in print as *inner*
   faces (the same paper; 2404.07058 [rec]). A bounce with such faces on the *outside*, our cold bounce, we didn't find.
   That was a short search, two queries. 2502.00502, READ (17 pages), has bounces with many faces and speaks of no cold

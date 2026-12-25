@@ -71,9 +71,10 @@ the need.*
 
 **So the pull is the cause. Glow and debt are two consequences,** and neither one makes the other at position n. **Does
 position n's mouth shine?** In the straight sum, not at all: each ray comes out a fixed time after it went in (exact).
-With hills, 0.42 of ours, and that *is* ours, turned back and gone through. `CHECK-735.md` A3's third column takes it
-to be "like a hole's". That is up to 2.3 times too much, and close to right near the full width. The debt there is then
-1.42 times our glow. (Assumed: a still passage, k = 1, no mixing inside. No mouth in the record has all three.)
+With hills, the full pull and nothing stirred, 0.42 of ours, and that *is* ours, turned back and gone through.
+`CHECK-735.md` A3's third column takes it to be "like a hole's". That is up to 2.3 times too much, and close to right
+near the full width. The debt there is then 1.42 times our glow. (Assumed: a still passage, k = 1, no mixing inside. No
+mouth in the record has all three.)
 ## 3. The black mouth's glow: who is in it, and how much (computed)
 Percent of the energy, before decays. Kinds are solved with their rest mass. The hill comes out as the record has it.
 
@@ -110,8 +111,9 @@ Percent of the energy, before decays. Kinds are solved with their rest mass. The
   3/r⁴ − 2/r⁶ of the full glow: half 1.8 clocks after the shell is seen at two mouths, 99 percent after 5. The hill
   adds a few clocks (estimate). In all, 1.8 clocks' worth is missing, some 1e-28 E.
 - **The far debt needs no growing.** It is there with the face, since nothing had to be sent.
-- **Over a write with light alone:** 1.16 E at 3.7 GeV, in 11 minutes. At 0.15 GeV 0.80 E in 13 hours (bound), or 1.06
-  E in 6 (free). READ, with the sharper light: up to 1.5 E, and 6 to 15 E with charges. The closing is one E more.
+- **Over a write with light alone:** at least 1.16 E at 3.7 GeV, in 11 minutes. At 0.15 GeV 0.80 E in 13 hours (bound),
+  or 1.06 E in 6 (free). READ, with the sharper light: up to 1.5 E, and 6 to 15 E with charges. The closing is one E
+  more.
 ## 5. How sure
 - **Derived from** quantum light and matter on a given shape, an empty sky, and nothing odd for one who falls in. *Not*
   from a law of quantum gravity. The light's own weight on the shape comes in only through the books of energy.
@@ -137,8 +139,9 @@ Percent of the energy, before decays. Kinds are solved with their rest mass. The
 | stir | what a bounce's turn makes | 2e-8 E a clock (READ); none at w = 1 | no | no | counted without | computed |
 | echo | the README's light turned back | 0.19; 0.20 to 0.26 of it | no | no | no | estimate |
 
-The echo is above nought and the debt below. At a face with pull the debt wins, −1.2 against our glow's 1 (estimate):
-colours are off twofold after 64 to 66 clocks. At a cold face there is no debt, and the echo is what is left.
+The echo is above nought and the debt below. If nothing is stirred, at a face with pull the debt wins, −1.2 against our
+glow's 1 (estimate); in today's bounce the stirred light outweighs both: colours are off twofold after 64 to 66 clocks.
+At a cold face there is no debt, and the echo is what is left.
 ## 7. The words to use from now on
 **Pull:** how steep a face is. *Cold* means no pull. Say "a face with pull", never "a glowing face", at position n.
 **Heat:** the pull as a temperature. **Glow:** only what comes out of *our black* mouth. **Debt:** what an empty sky

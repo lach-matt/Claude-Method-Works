@@ -15,6 +15,10 @@ page.
 place is our reading (735). The *glow* is a hole's own faint heat, and *cold* means none. A *clock* is light's time
 across the mouth's radius. *E* is the README's energy. A *write* takes 4 × 10²⁵ clocks or more.
 
+*[Item 743 (`GLOW-AND-LAW-743.md`): this page says "glow" for three things. Where it speaks of what a mouth has, and
+of what decides, read *pull*. Only our black mouth glows. What ends position n's is its pull, with whatever waits
+there. And both mouths have to be without a pull, not only ours.]*
+
 ## In short
 
 - **Can the two planes meet in the bulk? Not by any smooth meeting, if each keeps its own gravity** (partly exact,
@@ -26,6 +30,9 @@ across the mouth's radius. *E* is the README's energy. A *write* takes 4 × 10²
 - **The bounce or the one face? The math hasn't chosen yet.** It is clear about today's bounce, the one in row QB: its
   mouth glows, and that spoils the way out within some 64 clocks. *New is that no change of the inside can mend that.* A
   still mouth in empty space always glows, round or not (exact).
+  *[Item 743: it is the far mouth's pull. What always holds is that a still mouth in empty space has its full pull. A
+  black one glows by it, a white one doesn't. In today's bounce the light its turn stirs up ends the way out first,
+  after some 18 clocks.]*
 - **The one face fails too, only much later.** With the README's own light going through at just the energy E, some of
   that light spoils its way out after some 4 × 10¹⁰ clocks (estimate). With light of about 5 E it wouldn't.
 - **So the math asks for a mouth that doesn't glow, and stops there.** The one face is such a mouth. So are two other

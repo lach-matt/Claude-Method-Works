@@ -5,25 +5,25 @@
    "C03": "not known"
   },
   "L02": {
-   "C01": "ruled",
+   "C01": "not known",
    "C04": "ruled",
    "C05": "shown",
    "C06": "ruled"
   },
   "L03": {
-   "C01": "ruled",
+   "C01": "not known",
    "C53": "ruled"
   },
   "L04": {
-   "C01": "ruled"
+   "C01": "not known"
   },
   "L05": {
-   "C01": "ruled",
+   "C01": "not known",
    "C54": "ruled",
    "C57": "shown"
   },
   "L06": {
-   "C01": "ruled",
+   "C01": "not known",
    "C54": "ruled",
    "C55": "ruled",
    "C47": "asked for, nothing gives it"
@@ -33,19 +33,19 @@
    "not C55": "against a ruling"
   },
   "L08": {
-   "C01": "ruled",
+   "C01": "not known",
    "C73": "shown"
   },
   "L09": {
-   "C01": "ruled",
+   "C01": "not known",
    "C47": "asked for, nothing gives it"
   },
   "L10": {
-   "C01": "ruled",
+   "C01": "not known",
    "C49": "not known"
   },
   "L11": {
-   "C01": "ruled",
+   "C01": "not known",
    "C47": "asked for, nothing gives it",
    "C51": "asked for, nothing gives it"
   },
@@ -63,18 +63,18 @@
    "C54": "ruled"
   },
   "L15": {
-   "C01": "ruled",
+   "C01": "not known",
    "C41": "shown",
    "C42": "ruled"
   },
   "L16": {
-   "C01": "ruled",
+   "C01": "not known",
    "C41": "shown",
    "C42": "ruled",
    "C44": "shown"
   },
   "L17": {
-   "C01": "ruled",
+   "C01": "not known",
    "C41": "shown",
    "C42": "ruled",
    "C45": "shown",
@@ -83,7 +83,7 @@
    "C62": "shown"
   },
   "L18": {
-   "C01": "ruled",
+   "C01": "not known",
    "C58": "shown",
    "C59": "shown"
   },
@@ -102,28 +102,28 @@
    "C14": "ruled"
   },
   "L22": {
-   "C01": "ruled",
+   "C01": "not known",
    "C64": "asked for, nothing gives it"
   },
   "L23": {
-   "C01": "ruled",
+   "C01": "not known",
    "C06": "ruled",
    "C98": "ruled",
    "C97": "not known"
   },
   "L24": {
-   "C01": "ruled",
+   "C01": "not known",
    "C06": "ruled",
    "C08": "shown",
    "C78": "shown"
   },
   "L25": {
-   "C01": "ruled",
+   "C01": "not known",
    "C06": "ruled",
    "C08": "shown"
   },
   "L26": {
-   "C01": "ruled",
+   "C01": "not known",
    "C07": "not known",
    "C09": "not known"
   },
@@ -135,15 +135,15 @@
    "not C10": "false here"
   },
   "L29": {
-   "C01": "ruled",
+   "C01": "not known",
    "C06": "ruled"
   },
   "L30": {
-   "C01": "ruled",
+   "C01": "not known",
    "C06": "ruled",
    "C79": "ruled",
    "C80": "ruled",
-   "C81": "shown"
+   "C81": "not known"
   },
   "L31": {
    "C13": "ruled"
@@ -153,24 +153,24 @@
    "not C12": "against a ruling"
   },
   "L33": {
-   "C01": "ruled",
+   "C01": "not known",
    "C13": "ruled",
    "not C12": "against a ruling"
   },
   "L34": {
-   "C01": "ruled",
+   "C01": "not known",
    "C13": "ruled",
    "not C12": "against a ruling",
-   "C81": "shown"
+   "C81": "not known"
   },
   "L35": {
-   "C01": "ruled",
+   "C01": "not known",
    "C13": "ruled",
    "not C12": "against a ruling",
    "C83": "not known"
   },
   "L36": {
-   "C01": "ruled",
+   "C01": "not known",
    "C12": "ruled",
    "C107": "ruled",
    "not C13": "against a ruling",
@@ -179,21 +179,20 @@
    "C104": "asked for, nothing gives it"
   },
   "L37": {
-   "not C01": "against a ruling",
+   "not C01": "not known",
    "C95": "not known",
    "C96": "shown"
   },
   "L38": {
-   "not C01": "against a ruling",
+   "not C01": "not known",
    "C95": "not known"
   },
   "L39": {
-   "C01": "ruled",
+   "C01": "not known",
    "C14": "ruled"
   },
   "L40": {},
   "L41": {
-   "C01": "ruled",
    "C14": "ruled",
    "C20": "ruled"
   },
@@ -228,16 +227,17 @@
   },
   "L48": {
    "C14": "ruled",
-   "C27": "ruled"
+   "C27": "ruled",
+   "C122": "not known"
   },
   "L49": {
-   "C01": "ruled",
+   "C01": "not known",
    "C31": "not known",
    "C32": "not known",
    "C33": "false here"
   },
   "L50": {
-   "C01": "ruled",
+   "C01": "not known",
    "C06": "ruled",
    "C31": "not known",
    "C32": "not known",
@@ -257,7 +257,7 @@
    "not C104": "not known"
   },
   "L53": {
-   "C01": "ruled",
+   "C01": "not known",
    "C12": "ruled",
    "not C13": "against a ruling",
    "C37": "not known"
@@ -295,7 +295,7 @@
    "C66": "ruled"
   },
   "L61": {
-   "C01": "ruled",
+   "C01": "not known",
    "C05": "shown",
    "C53": "ruled",
    "C54": "ruled",
@@ -303,7 +303,7 @@
    "C68": "not known"
   },
   "L62": {
-   "C01": "ruled",
+   "C01": "not known",
    "C53": "ruled",
    "not C05": "false here"
   },
@@ -351,7 +351,7 @@
    "C09": "not known",
    "C14": "ruled",
    "C113": "not known",
-   "C114": "ruled"
+   "C114": "not known"
   },
   "L74": {
    "C95": "not known",
@@ -362,6 +362,11 @@
   },
   "L76": {
    "not C11": "false here"
+  },
+  "L77": {
+   "C14": "ruled",
+   "C20": "ruled",
+   "not C27": "against a ruling"
   }
  },
  "own_contradiction": [],
@@ -755,6 +760,15 @@
   },
   {
    "laws": [
+    "L20",
+    "L77"
+   ],
+   "over": [
+    "not C20"
+   ]
+  },
+  {
+   "laws": [
     "L21",
     "L69"
    ],
@@ -823,8 +837,7 @@
    ],
    "over": [
     "C06",
-    "C10",
-    "C80"
+    "C10"
    ]
   },
   {
@@ -889,8 +902,7 @@
     "L36"
    ],
    "over": [
-    "C06",
-    "C80"
+    "C06"
    ]
   },
   {
@@ -1229,8 +1241,7 @@
     "L36"
    ],
    "over": [
-    "C06",
-    "C80"
+    "C06"
    ]
   },
   {
@@ -1636,8 +1647,7 @@
    ],
    "over": [
     "C12",
-    "not C13",
-    "not C80"
+    "not C13"
    ]
   },
   {
@@ -1654,15 +1664,6 @@
    "laws": [
     "L37",
     "L39"
-   ],
-   "over": [
-    "not C01"
-   ]
-  },
-  {
-   "laws": [
-    "L37",
-    "L41"
    ],
    "over": [
     "not C01"
@@ -1758,15 +1759,6 @@
    "laws": [
     "L38",
     "L39"
-   ],
-   "over": [
-    "not C01"
-   ]
-  },
-  {
-   "laws": [
-    "L38",
-    "L41"
    ],
    "over": [
     "not C01"
@@ -1933,6 +1925,15 @@
    ],
    "over": [
     "C14"
+   ]
+  },
+  {
+   "laws": [
+    "L48",
+    "L77"
+   ],
+   "over": [
+    "C27"
    ]
   },
   {
@@ -2146,6 +2147,15 @@
   },
   {
    "laws": [
+    "L69",
+    "L77"
+   ],
+   "over": [
+    "not C14"
+   ]
+  },
+  {
+   "laws": [
     "L70",
     "L71"
    ],
@@ -2160,6 +2170,15 @@
    ],
    "over": [
     "C11"
+   ]
+  },
+  {
+   "laws": [
+    "L73",
+    "L77"
+   ],
+   "over": [
+    "C114"
    ]
   }
  ],
@@ -2178,7 +2197,7 @@
   {
    "condition": "C01",
    "words": "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
-   "pairs": 64
+   "pairs": 62
   },
   {
    "condition": "C13",
@@ -2203,17 +2222,12 @@
   {
    "condition": "C14",
    "words": "Light that goes in at our mouth comes out at position n.",
-   "pairs": 15
+   "pairs": 16
   },
   {
    "condition": "C06",
    "words": "The space round our mouth is empty: nothing of its own stands there.",
    "pairs": 14
-  },
-  {
-   "condition": "C80",
-   "words": "What stands at our mouth weighs exactly the README's energy E.",
-   "pairs": 8
   },
   {
    "condition": "C78",
@@ -2231,6 +2245,11 @@
    "pairs": 4
   },
   {
+   "condition": "C80",
+   "words": "What stands at our mouth weighs exactly the README's energy E.",
+   "pairs": 4
+  },
+  {
    "condition": "C07",
    "words": "The space round position n's mouth is empty.",
    "pairs": 4
@@ -2239,6 +2258,11 @@
    "condition": "C29",
    "words": "Position n's mouth stays white until the README is out.",
    "pairs": 4
+  },
+  {
+   "condition": "C20",
+   "words": "The mouth and the throat keep one size while the README goes through.",
+   "pairs": 3
   },
   {
    "condition": "C05",
@@ -2253,11 +2277,6 @@
   {
    "condition": "C61",
    "words": "The bulk and our space are smooth everywhere: nothing is cut and no bad place forms.",
-   "pairs": 2
-  },
-  {
-   "condition": "C20",
-   "words": "The mouth and the throat keep one size while the README goes through.",
    "pairs": 2
   },
   {
@@ -2294,6 +2313,16 @@
    "condition": "C25",
    "words": "The whole energy E of position n's mouth goes, at its closing, into building the copy.",
    "pairs": 1
+  },
+  {
+   "condition": "C27",
+   "words": "The light that carries the README has in all just the README's energy E.",
+   "pairs": 1
+  },
+  {
+   "condition": "C114",
+   "words": "The way through weighs E on position n's side just as on ours.",
+   "pairs": 1
   }
  ],
  "largest_sets": [
@@ -2323,15 +2352,19 @@
     "L71",
     "L72",
     "L75",
-    "L76"
+    "L76",
+    "L77"
    ],
    "missing": [
+    "C01",
     "C03",
     "C07",
     "C09",
     "C111",
     "C113",
+    "C114",
     "C120",
+    "C122",
     "C31",
     "C32",
     "C33",
@@ -2345,17 +2378,22 @@
     "C71",
     "C72",
     "C76",
+    "C81",
     "C95",
     "C97",
-    "not C13"
+    "not C13",
+    "not C30"
    ],
    "missing_words": [
+    "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
     "The bulk's law of gravity is local, of second order, and loses nothing.",
     "The space round position n's mouth is empty.",
     "Position n's mouth stands still.",
     "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
     "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "The way through weighs E on position n's side just as on ours.",
     "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "At position n's mouth the README's light has to climb the hill that turns some of it back.",
     "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
     "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
     "The inside holds no light and no other field that counts.",
@@ -2369,16 +2407,16 @@
     "The separate field comes in at least five exactly equal copies.",
     "Nothing else in the bulk moves the light field.",
     "Empty space looks the same at every point of a wall.",
+    "No density below nought stands round our mouth.",
     "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
     "The writing light is sent from all sides to one point, as narrow as the mouth.",
-    "not: The narrowest place on the way is as wide as the mouths."
+    "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Nothing at all falls in on position n's white mouth while the README comes out."
    ],
    "rests_on_rulings": [
-    "C01",
     "C02",
     "C04",
     "C06",
-    "C114",
     "C12",
     "C14",
     "C20",
@@ -2402,8 +2440,7 @@
     "C88",
     "C89",
     "C92",
-    "C98",
-    "not C30"
+    "C98"
    ]
   },
   {
@@ -2432,15 +2469,19 @@
     "L71",
     "L72",
     "L75",
-    "L76"
+    "L76",
+    "L77"
    ],
    "missing": [
+    "C01",
     "C03",
     "C07",
     "C09",
     "C111",
     "C113",
+    "C114",
     "C120",
+    "C122",
     "C31",
     "C32",
     "C33",
@@ -2454,18 +2495,23 @@
     "C71",
     "C72",
     "C76",
+    "C81",
     "C94",
     "C95",
     "C97",
-    "not C13"
+    "not C13",
+    "not C30"
    ],
    "missing_words": [
+    "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
     "The bulk's law of gravity is local, of second order, and loses nothing.",
     "The space round position n's mouth is empty.",
     "Position n's mouth stands still.",
     "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
     "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "The way through weighs E on position n's side just as on ours.",
     "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "At position n's mouth the README's light has to climb the hill that turns some of it back.",
     "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
     "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
     "The inside holds no light and no other field that counts.",
@@ -2479,17 +2525,17 @@
     "The separate field comes in at least five exactly equal copies.",
     "Nothing else in the bulk moves the light field.",
     "Empty space looks the same at every point of a wall.",
+    "No density below nought stands round our mouth.",
     "The bounce's clock is the bulk's constant, which a side's push sets.",
     "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
     "The writing light is sent from all sides to one point, as narrow as the mouth.",
-    "not: The narrowest place on the way is as wide as the mouths."
+    "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Nothing at all falls in on position n's white mouth while the README comes out."
    ],
    "rests_on_rulings": [
-    "C01",
     "C02",
     "C04",
     "C06",
-    "C114",
     "C12",
     "C14",
     "C20",
@@ -2513,8 +2559,7 @@
     "C88",
     "C89",
     "C92",
-    "C98",
-    "not C30"
+    "C98"
    ]
   },
   {
@@ -2543,15 +2588,19 @@
     "L71",
     "L72",
     "L75",
-    "L76"
+    "L76",
+    "L77"
    ],
    "missing": [
+    "C01",
     "C03",
     "C07",
     "C09",
     "C111",
     "C113",
+    "C114",
     "C120",
+    "C122",
     "C31",
     "C32",
     "C33",
@@ -2567,19 +2616,24 @@
     "C71",
     "C72",
     "C76",
+    "C81",
     "C94",
     "C95",
     "C97",
     "not C13",
+    "not C30",
     "not C46"
    ],
    "missing_words": [
+    "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
     "The bulk's law of gravity is local, of second order, and loses nothing.",
     "The space round position n's mouth is empty.",
     "Position n's mouth stands still.",
     "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
     "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "The way through weighs E on position n's side just as on ours.",
     "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "At position n's mouth the README's light has to climb the hill that turns some of it back.",
     "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
     "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
     "The inside holds no light and no other field that counts.",
@@ -2595,18 +2649,18 @@
     "The separate field comes in at least five exactly equal copies.",
     "Nothing else in the bulk moves the light field.",
     "Empty space looks the same at every point of a wall.",
+    "No density below nought stands round our mouth.",
     "The bounce's clock is the bulk's constant, which a side's push sets.",
     "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
     "The writing light is sent from all sides to one point, as narrow as the mouth.",
     "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Nothing at all falls in on position n's white mouth while the README comes out.",
     "not: Position n's plane has a push of its own, which may be unlike ours."
    ],
    "rests_on_rulings": [
-    "C01",
     "C02",
     "C04",
     "C06",
-    "C114",
     "C12",
     "C14",
     "C20",
@@ -2630,8 +2684,7 @@
     "C88",
     "C89",
     "C92",
-    "C98",
-    "not C30"
+    "C98"
    ]
   },
   {
@@ -2660,15 +2713,19 @@
     "L71",
     "L72",
     "L75",
-    "L76"
+    "L76",
+    "L77"
    ],
    "missing": [
+    "C01",
     "C03",
     "C07",
     "C09",
     "C111",
     "C113",
+    "C114",
     "C120",
+    "C122",
     "C31",
     "C32",
     "C33",
@@ -2682,18 +2739,23 @@
     "C71",
     "C72",
     "C76",
+    "C81",
     "C95",
     "C97",
     "not C13",
+    "not C30",
     "not C55"
    ],
    "missing_words": [
+    "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
     "The bulk's law of gravity is local, of second order, and loses nothing.",
     "The space round position n's mouth is empty.",
     "Position n's mouth stands still.",
     "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
     "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "The way through weighs E on position n's side just as on ours.",
     "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "At position n's mouth the README's light has to climb the hill that turns some of it back.",
     "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
     "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
     "The inside holds no light and no other field that counts.",
@@ -2707,17 +2769,17 @@
     "The separate field comes in at least five exactly equal copies.",
     "Nothing else in the bulk moves the light field.",
     "Empty space looks the same at every point of a wall.",
+    "No density below nought stands round our mouth.",
     "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
     "The writing light is sent from all sides to one point, as narrow as the mouth.",
     "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Nothing at all falls in on position n's white mouth while the README comes out.",
     "not: Across our plane the heavy field makes one full turn and ends in the very place where it began."
    ],
    "rests_on_rulings": [
-    "C01",
     "C02",
     "C04",
     "C06",
-    "C114",
     "C12",
     "C14",
     "C20",
@@ -2740,8 +2802,7 @@
     "C88",
     "C89",
     "C92",
-    "C98",
-    "not C30"
+    "C98"
    ]
   },
   {
@@ -2770,15 +2831,19 @@
     "L71",
     "L72",
     "L75",
-    "L76"
+    "L76",
+    "L77"
    ],
    "missing": [
+    "C01",
     "C03",
     "C07",
     "C09",
     "C111",
     "C113",
+    "C114",
     "C120",
+    "C122",
     "C31",
     "C32",
     "C33",
@@ -2792,19 +2857,24 @@
     "C71",
     "C72",
     "C76",
+    "C81",
     "C94",
     "C95",
     "C97",
     "not C13",
+    "not C30",
     "not C55"
    ],
    "missing_words": [
+    "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
     "The bulk's law of gravity is local, of second order, and loses nothing.",
     "The space round position n's mouth is empty.",
     "Position n's mouth stands still.",
     "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
     "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "The way through weighs E on position n's side just as on ours.",
     "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "At position n's mouth the README's light has to climb the hill that turns some of it back.",
     "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
     "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
     "The inside holds no light and no other field that counts.",
@@ -2818,18 +2888,18 @@
     "The separate field comes in at least five exactly equal copies.",
     "Nothing else in the bulk moves the light field.",
     "Empty space looks the same at every point of a wall.",
+    "No density below nought stands round our mouth.",
     "The bounce's clock is the bulk's constant, which a side's push sets.",
     "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
     "The writing light is sent from all sides to one point, as narrow as the mouth.",
     "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Nothing at all falls in on position n's white mouth while the README comes out.",
     "not: Across our plane the heavy field makes one full turn and ends in the very place where it began."
    ],
    "rests_on_rulings": [
-    "C01",
     "C02",
     "C04",
     "C06",
-    "C114",
     "C12",
     "C14",
     "C20",
@@ -2852,8 +2922,7 @@
     "C88",
     "C89",
     "C92",
-    "C98",
-    "not C30"
+    "C98"
    ]
   },
   {
@@ -2882,15 +2951,19 @@
     "L71",
     "L72",
     "L75",
-    "L76"
+    "L76",
+    "L77"
    ],
    "missing": [
+    "C01",
     "C03",
     "C07",
     "C09",
     "C111",
     "C113",
+    "C114",
     "C120",
+    "C122",
     "C31",
     "C32",
     "C33",
@@ -2906,20 +2979,25 @@
     "C71",
     "C72",
     "C76",
+    "C81",
     "C94",
     "C95",
     "C97",
     "not C13",
+    "not C30",
     "not C46",
     "not C55"
    ],
    "missing_words": [
+    "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
     "The bulk's law of gravity is local, of second order, and loses nothing.",
     "The space round position n's mouth is empty.",
     "Position n's mouth stands still.",
     "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
     "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "The way through weighs E on position n's side just as on ours.",
     "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "At position n's mouth the README's light has to climb the hill that turns some of it back.",
     "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
     "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
     "The inside holds no light and no other field that counts.",
@@ -2935,19 +3013,19 @@
     "The separate field comes in at least five exactly equal copies.",
     "Nothing else in the bulk moves the light field.",
     "Empty space looks the same at every point of a wall.",
+    "No density below nought stands round our mouth.",
     "The bounce's clock is the bulk's constant, which a side's push sets.",
     "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
     "The writing light is sent from all sides to one point, as narrow as the mouth.",
     "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Nothing at all falls in on position n's white mouth while the README comes out.",
     "not: Position n's plane has a push of its own, which may be unlike ours.",
     "not: Across our plane the heavy field makes one full turn and ends in the very place where it began."
    ],
    "rests_on_rulings": [
-    "C01",
     "C02",
     "C04",
     "C06",
-    "C114",
     "C12",
     "C14",
     "C20",
@@ -2970,8 +3048,7 @@
     "C88",
     "C89",
     "C92",
-    "C98",
-    "not C30"
+    "C98"
    ]
   },
   {
@@ -3001,15 +3078,19 @@
     "L71",
     "L72",
     "L75",
-    "L76"
+    "L76",
+    "L77"
    ],
    "missing": [
+    "C01",
     "C03",
     "C07",
     "C09",
     "C111",
     "C113",
+    "C114",
     "C120",
+    "C122",
     "C31",
     "C32",
     "C33",
@@ -3024,17 +3105,22 @@
     "C71",
     "C72",
     "C76",
+    "C81",
     "C95",
     "C97",
-    "not C13"
+    "not C13",
+    "not C30"
    ],
    "missing_words": [
+    "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
     "The bulk's law of gravity is local, of second order, and loses nothing.",
     "The space round position n's mouth is empty.",
     "Position n's mouth stands still.",
     "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
     "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "The way through weighs E on position n's side just as on ours.",
     "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "At position n's mouth the README's light has to climb the hill that turns some of it back.",
     "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
     "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
     "The inside holds no light and no other field that counts.",
@@ -3049,16 +3135,16 @@
     "The separate field comes in at least five exactly equal copies.",
     "Nothing else in the bulk moves the light field.",
     "Empty space looks the same at every point of a wall.",
+    "No density below nought stands round our mouth.",
     "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
     "The writing light is sent from all sides to one point, as narrow as the mouth.",
-    "not: The narrowest place on the way is as wide as the mouths."
+    "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Nothing at all falls in on position n's white mouth while the README comes out."
    ],
    "rests_on_rulings": [
-    "C01",
     "C02",
     "C04",
     "C06",
-    "C114",
     "C12",
     "C14",
     "C20",
@@ -3080,8 +3166,7 @@
     "C88",
     "C89",
     "C92",
-    "C98",
-    "not C30"
+    "C98"
    ]
   },
   {
@@ -3111,15 +3196,19 @@
     "L71",
     "L72",
     "L75",
-    "L76"
+    "L76",
+    "L77"
    ],
    "missing": [
+    "C01",
     "C03",
     "C07",
     "C09",
     "C111",
     "C113",
+    "C114",
     "C120",
+    "C122",
     "C47",
     "C49",
     "C51",
@@ -3128,18 +3217,23 @@
     "C71",
     "C72",
     "C76",
+    "C81",
     "C83",
     "C95",
     "C97",
+    "not C30",
     "not C39"
    ],
    "missing_words": [
+    "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
     "The bulk's law of gravity is local, of second order, and loses nothing.",
     "The space round position n's mouth is empty.",
     "Position n's mouth stands still.",
     "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
     "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "The way through weighs E on position n's side just as on ours.",
     "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "At position n's mouth the README's light has to climb the hill that turns some of it back.",
     "The bulk's law is finely tuned so that a plane lies flat at every push.",
     "Every cell wall pushes at least as hard as the least push that lets it stand still.",
     "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
@@ -3148,17 +3242,17 @@
     "The separate field comes in at least five exactly equal copies.",
     "Nothing else in the bulk moves the light field.",
     "Empty space looks the same at every point of a wall.",
+    "No density below nought stands round our mouth.",
     "What holds the mouth presses evenly along it, and clocks run alike all over it.",
     "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
     "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: Nothing at all falls in on position n's white mouth while the README comes out.",
     "not: The corridor doesn't stand for good: its mouths close when the trip is over."
    ],
    "rests_on_rulings": [
-    "C01",
     "C02",
     "C04",
     "C06",
-    "C114",
     "C13",
     "C14",
     "C20",
@@ -3180,8 +3274,7 @@
     "C89",
     "C92",
     "C98",
-    "not C12",
-    "not C30"
+    "not C12"
    ]
   },
   {
@@ -3211,15 +3304,19 @@
     "L71",
     "L72",
     "L75",
-    "L76"
+    "L76",
+    "L77"
    ],
    "missing": [
+    "C01",
     "C03",
     "C07",
     "C09",
     "C111",
     "C113",
+    "C114",
     "C120",
+    "C122",
     "C47",
     "C49",
     "C51",
@@ -3228,17 +3325,22 @@
     "C71",
     "C72",
     "C76",
+    "C81",
     "C83",
     "C95",
-    "C97"
+    "C97",
+    "not C30"
    ],
    "missing_words": [
+    "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
     "The bulk's law of gravity is local, of second order, and loses nothing.",
     "The space round position n's mouth is empty.",
     "Position n's mouth stands still.",
     "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
     "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "The way through weighs E on position n's side just as on ours.",
     "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "At position n's mouth the README's light has to climb the hill that turns some of it back.",
     "The bulk's law is finely tuned so that a plane lies flat at every push.",
     "Every cell wall pushes at least as hard as the least push that lets it stand still.",
     "The heavy field's own quantum ripples leave a plane flat at every strength of the bulk's gravity.",
@@ -3247,16 +3349,16 @@
     "The separate field comes in at least five exactly equal copies.",
     "Nothing else in the bulk moves the light field.",
     "Empty space looks the same at every point of a wall.",
+    "No density below nought stands round our mouth.",
     "What holds the mouth presses evenly along it, and clocks run alike all over it.",
     "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
-    "The writing light is sent from all sides to one point, as narrow as the mouth."
+    "The writing light is sent from all sides to one point, as narrow as the mouth.",
+    "not: Nothing at all falls in on position n's white mouth while the README comes out."
    ],
    "rests_on_rulings": [
-    "C01",
     "C02",
     "C04",
     "C06",
-    "C114",
     "C13",
     "C14",
     "C20",
@@ -3279,8 +3381,7 @@
     "C89",
     "C92",
     "C98",
-    "not C12",
-    "not C30"
+    "not C12"
    ]
   },
   {
@@ -3310,15 +3411,19 @@
     "L71",
     "L72",
     "L75",
-    "L76"
+    "L76",
+    "L77"
    ],
    "missing": [
+    "C01",
     "C03",
     "C07",
     "C09",
     "C111",
     "C113",
+    "C114",
     "C120",
+    "C122",
     "C31",
     "C32",
     "C33",
@@ -3331,18 +3436,23 @@
     "C71",
     "C72",
     "C76",
+    "C81",
     "C95",
     "C97",
     "not C13",
+    "not C30",
     "not C39"
    ],
    "missing_words": [
+    "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
     "The bulk's law of gravity is local, of second order, and loses nothing.",
     "The space round position n's mouth is empty.",
     "Position n's mouth stands still.",
     "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
     "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "The way through weighs E on position n's side just as on ours.",
     "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "At position n's mouth the README's light has to climb the hill that turns some of it back.",
     "The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing.",
     "Time inside goes by a constant of gravity's law that is itself a quantum thing.",
     "The inside holds no light and no other field that counts.",
@@ -3355,17 +3465,17 @@
     "The separate field comes in at least five exactly equal copies.",
     "Nothing else in the bulk moves the light field.",
     "Empty space looks the same at every point of a wall.",
+    "No density below nought stands round our mouth.",
     "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
     "The writing light is sent from all sides to one point, as narrow as the mouth.",
     "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Nothing at all falls in on position n's white mouth while the README comes out.",
     "not: The corridor doesn't stand for good: its mouths close when the trip is over."
    ],
    "rests_on_rulings": [
-    "C01",
     "C02",
     "C04",
     "C06",
-    "C114",
     "C12",
     "C14",
     "C20",
@@ -3386,8 +3496,7 @@
     "C88",
     "C89",
     "C92",
-    "C98",
-    "not C30"
+    "C98"
    ]
   },
   {
@@ -3417,15 +3526,19 @@
     "L71",
     "L72",
     "L75",
-    "L76"
+    "L76",
+    "L77"
    ],
    "missing": [
+    "C01",
     "C03",
     "C07",
     "C09",
     "C111",
     "C113",
+    "C114",
     "C120",
+    "C122",
     "C37",
     "C47",
     "C49",
@@ -3435,19 +3548,24 @@
     "C71",
     "C72",
     "C76",
+    "C81",
     "C95",
     "C97",
     "not C104",
     "not C13",
+    "not C30",
     "not C39"
    ],
    "missing_words": [
+    "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
     "The bulk's law of gravity is local, of second order, and loses nothing.",
     "The space round position n's mouth is empty.",
     "Position n's mouth stands still.",
     "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
     "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "The way through weighs E on position n's side just as on ours.",
     "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "At position n's mouth the README's light has to climb the hill that turns some of it back.",
     "No more than 1 part in 400 million of the README's light turns to one side over the other.",
     "The bulk's law is finely tuned so that a plane lies flat at every push.",
     "Every cell wall pushes at least as hard as the least push that lets it stand still.",
@@ -3457,19 +3575,19 @@
     "The separate field comes in at least five exactly equal copies.",
     "Nothing else in the bulk moves the light field.",
     "Empty space looks the same at every point of a wall.",
+    "No density below nought stands round our mouth.",
     "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
     "The writing light is sent from all sides to one point, as narrow as the mouth.",
     "not: The inside is slow, or its throat is above 0.95 of its mouth.",
     "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Nothing at all falls in on position n's white mouth while the README comes out.",
     "not: The corridor doesn't stand for good: its mouths close when the trip is over."
    ],
    "rests_on_rulings": [
-    "C01",
     "C02",
     "C04",
     "C06",
     "C107",
-    "C114",
     "C12",
     "C14",
     "C20",
@@ -3490,8 +3608,7 @@
     "C88",
     "C89",
     "C92",
-    "C98",
-    "not C30"
+    "C98"
    ]
   },
   {
@@ -3521,15 +3638,19 @@
     "L71",
     "L72",
     "L75",
-    "L76"
+    "L76",
+    "L77"
    ],
    "missing": [
+    "C01",
     "C03",
     "C07",
     "C09",
     "C111",
     "C113",
+    "C114",
     "C120",
+    "C122",
     "C37",
     "C47",
     "C49",
@@ -3539,18 +3660,23 @@
     "C71",
     "C72",
     "C76",
+    "C81",
     "C95",
     "C97",
     "not C104",
-    "not C13"
+    "not C13",
+    "not C30"
    ],
    "missing_words": [
+    "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
     "The bulk's law of gravity is local, of second order, and loses nothing.",
     "The space round position n's mouth is empty.",
     "Position n's mouth stands still.",
     "At a mouth, waves far shorter than the bulk's smallest length still behave as light does.",
     "Nothing but a law of gravity holds the way through: no matter, no sheet and no charge that runs through.",
+    "The way through weighs E on position n's side just as on ours.",
     "No law forbids two waves to have more energy together than the smallest length allows for one.",
+    "At position n's mouth the README's light has to climb the hill that turns some of it back.",
     "No more than 1 part in 400 million of the README's light turns to one side over the other.",
     "The bulk's law is finely tuned so that a plane lies flat at every push.",
     "Every cell wall pushes at least as hard as the least push that lets it stand still.",
@@ -3560,18 +3686,18 @@
     "The separate field comes in at least five exactly equal copies.",
     "Nothing else in the bulk moves the light field.",
     "Empty space looks the same at every point of a wall.",
+    "No density below nought stands round our mouth.",
     "Near a mouth gravity has no size of its own, and its empty space has a cold mouth at every weight.",
     "The writing light is sent from all sides to one point, as narrow as the mouth.",
     "not: The inside is slow, or its throat is above 0.95 of its mouth.",
-    "not: The narrowest place on the way is as wide as the mouths."
+    "not: The narrowest place on the way is as wide as the mouths.",
+    "not: Nothing at all falls in on position n's white mouth while the README comes out."
    ],
    "rests_on_rulings": [
-    "C01",
     "C02",
     "C04",
     "C06",
     "C107",
-    "C114",
     "C12",
     "C14",
     "C20",
@@ -3593,10 +3719,9 @@
     "C88",
     "C89",
     "C92",
-    "C98",
-    "not C30"
+    "C98"
    ]
   }
  ],
- "number_of_largest_sets": 6674
+ "number_of_largest_sets": 10026
 }

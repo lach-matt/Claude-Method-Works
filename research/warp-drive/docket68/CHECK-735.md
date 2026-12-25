@@ -43,6 +43,9 @@ percent. With l(l+1) + ½ in place of l(l+1) it fails, as it should.
 | 0.9 | 10³¹ | 1.1 × 10³¹ | 2.4 × 10³² |
 | 0.99 | 3 × 10³⁷ (page) | 3.1 × 10³⁷ | **4 × 10³⁶** |
 
+*[Item 743 (`GLOW-743.md`, 2): the last column takes a white mouth to glow as a hole does. It has no glow of its own.
+The column is up to 2.3 times too large, and close to right near the full width.]*
+
 - *Which is right for energy that leaves:* the one with the hill, Γ.
 - *The other helper's 2 × 10²⁶ and 7 × 10²⁸* (`LITERATURE-735.md`, 5). Without the hill each l adds about c/l, with c
   = 0.44 at a = 0.5 and 0.0024 at 0.9. So the sum has no end. Theirs is cut at l = 10⁹. At 0.9 that cut sets the figure.

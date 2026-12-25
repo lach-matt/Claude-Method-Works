@@ -163,7 +163,33 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 742 (the planes, the bounce or the one face, and the shape of a mouth).** You asked whether
+**Where it stands, at item 744 (what the glow is, the law with a way through, and the laws as one statement).** You
+asked whether the law that keeps mouths cold can have a way through, what exactly the glow is and whether it applies
+to the mouths we need. And you asked us to put our laws to the cypher program as one statement.
+- **What the glow is.** It is what our own black mouth gives off because of its *pull*, which is how steep its edge
+  is. It is a rain of ordinary particles, with very little light in it. We had been using the word for other things
+  too. Position n's mouth has no glow of its own. What spoils the way out there is its pull: whatever drifts up to it
+  waits at the door, and the README has to push out through it.
+- **So we need opposite things at the two ends.** Ours needs a pull, to take the write and to close itself (336).
+  Position n's needs none while the README goes through. If only ours has one, the other half of our glow ends the way
+  out after some 6 × 10⁹ clocks (estimate), and a write takes 4 × 10²⁵ or more. The best idea is to hold both without
+  a pull while the README passes and then let go. It hangs together on our side, not yet at position n's, and nothing
+  known could do the holding.
+- **The law with a way through.** It can be written on paper, and so can one for almost any shape, so it proves
+  nothing. If gravity alone holds a still way open, both ends can pull as the README does, for every README, only if
+  gravity's sign is turned at position n (exact, on its conditions). Then ordinary things over there would push each
+  other away.
+- **The laws as one statement.** 77 laws, each with what it applies to. The cypher program can only hint at what is
+  missing: we have written little about what the two planes themselves do at the mouths and in the throat. Read for
+  what they say, our laws don't contradict each other. Beside your rulings there are six small knots, and each has in
+  it something that we had read into your words.
+- **If we give up those five readings, one corridor is left: the cold bounce of 742.** It has an inside whose turn is
+  slow, or a throat nearly as wide as its mouths, and no pull at either mouth. The light carries more than E. It still
+  has to weigh just E (133), and our mouth to close by its glow once it is let go (336). It asks for what stands round
+  both mouths, what bends the light in the throat, a weight at position n beforehand, what cuts the bulk, what makes
+  the sharing grow, and what closes both mouths. Nothing known gives those.
+
+**Where it stood, at item 742 (the planes, the bounce or the one face, and the shape of a mouth).** You asked whether
 our plane and position n's can meet in the bulk, left it to the math which of the two the corridor is, and asked
 whether the mouths need to be round or smooth.
 - **The planes can't make the leap by a smooth meeting in the bulk,** if each keeps its own gravity (684, 685, 693). A
@@ -3646,6 +3672,36 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Items 743 and 744: the law with a way through; what the glow is; the laws put to the cypher program**
+(`GLOW-AND-LAW-743.md`, `CYPHER-LAWS-744.md`; `glow_law_743.py` 7/7, mutants 7/7; `both_weights_743.py` 7/7, 7/7;
+`law_743.py` 18/18, 18/18; `glow_743.py` 14/14, 8/8; `our_mouth_743.py` 16/16, 16/16; `far_mouth_743.py` 18/18, 18/18;
+`lit_743.py` 12/12, 8/8; `lawcheck_743.py` 13/13, 13/13; `mouthscheck_743.py` 15/15, 15/15; `glowcheck_743.py` 9/9,
+7/7; `consistent.py` and `together.py` selftests, `run_both.py --check`):
+- **M-LAW-WAY-THROUGH, M-DEFINE-GLOW, M-GLOW-APPLIES (743), M-LAWS-AS-STATEMENT, M-CYPHER-WHATS-MISSING (744).**
+  Carried as M's. No row and no status changes. 99 rows, 44 proved.
+- **The first law of a way through** (exact, on its conditions; three routes, and every worked case found in print):
+  for a still way through held by a law from an action, with no matter and no charge that runs through, N₁ dE₁ + N₂
+  dE₂ = 0, E being what the law counts. Equal pulls on both sides at every size need the law's sign turned on one of
+  them. The bounce of 2112.12110 is such a law. Row QB isn't held by one law for all READMEs (732).
+- **The board's law of 742 E, in five dimensions,** is Einstein's law for a second metric. Its empty space has the one
+  face at every weight. To turn outward it needs a sheet with push times area 4E/3 at the face, or the turned sign.
+  Correction to `LITERATURE-742.md` E: the law in print does have a second outside, past a Cauchy edge.
+- **One rule for glow and debt** (exact in two directions): a family of light that runs along a face with pull k must
+  carry k²/(48π) there. At a black face that is the glow far off. At a white face under an empty sky it is what is
+  missing.
+- **The amounts:** 5.1 × 10⁻²⁹ E a clock at 3.7 GeV and 1.2 to 3.6 × 10⁻²⁹ at 0.15 GeV, not 6.4 × 10⁻²⁹, which counted
+  all 107 kinds. One particle every 3 to 11 clocks.
+- **Against us, and new:** if our mouth has a pull and position n's none, ours still ends the way out (estimate). A
+  cold mouth never gives E back by itself, and nothing known takes the weight of position n's. The pile-up past 42
+  clocks needs one light cone (328) and no limit to two waves' joint energy. In the best-known laws a cold face costs
+  gravity its light cone (READ).
+- **The program's question.** Strictly, with 200 random indexes beside it and two sortings, no cell counts, and the
+  test is nearly blind (1 of 72 hidden laws, 1 of 53). Loosely, both sortings call for nine empty cells of 128 and for
+  19 of 39 hidden ones; a rule that only counts how often values are used finds 26 of 39.
+- **The logic beside it:** the shown laws as "if, then", the trip as given, 37 rulings as wishes, four common
+  assumptions named. Six smallest knots, eight ways out, one of them by readings alone (C06, C13, C17, C25, C27). With
+  none of the assumptions three knots are left.
 
 **Item 742: can the planes meet; the bounce or the one face; round or smooth** (`PLANES-MEET-742.md`; `planes_742.py`
 12/12, mutants 12/12; `meet_742.py` 16/16, 16/16; `field_742.py` 12/12, 12/12; `which_742.py` 20/20, 20/20;

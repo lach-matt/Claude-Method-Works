@@ -74,6 +74,9 @@ yours to overrule.**
 | energy sent in, times the README's own | 1.2 to 1.6 (was 0.5) | 1.2 to 1.5 | 0.8 to 1.1 |
 | light over the least for any carrier | 3.1 to 3.9 | 2.8 to 3.7 | 1.9 to 2.7 |
 
+*[Item 743 (`CHECK-743.md`, B): the heats of a body are for the older count of its bits, 1.1 × 10²⁹. At 2.5 × 10²⁸
+(706) they are 3.7 and 0.15 GeV. The who's-who at those heats is in `GLOW-743.md`, 3.]*
+
 **Which limit rules.** The number of bits that light can hold at a given power (its entropy). Bekenstein's limit on
 energy and size isn't the one that bites. **There is a floor under all of it.** At a fixed size the hole's own
 entropy stands still. So by the second law what falls in can't hold more than what comes out, whatever it is made of.

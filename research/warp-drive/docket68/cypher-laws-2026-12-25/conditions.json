@@ -3,7 +3,7 @@
   "id": "C01",
   "short": "Einstein's law in the bulk",
   "words": "Gravity in the bulk obeys Einstein's law exactly, near a mouth too.",
-  "state": "holds by ruling (328)",
+  "state": "follows from a ruling (328), if the law is local (C03)",
   "source": "row B8; lemmas/RULED-PROOF.md 3",
   "cells": [
    [
@@ -129,7 +129,8 @@
     "the shape of space"
    ]
   ],
-  "note": "If 130 is meant for the bulk too, which is asked and not answered. In a write the light that falls in is about 1e-25 of E or less in each clock."
+  "note": "If 130 is meant for the bulk too, which is asked and not answered. In a write the light that falls in is about 1e-25 of E or less in each clock.",
+  "reading": "our reading of 130; asked at 742 and not answered"
  },
  {
   "id": "C07",
@@ -263,7 +264,8 @@
     "the shape of space"
    ]
   ],
-  "note": "That throat means the narrowest place is our reading. In today's bounce it is 4 to 6 parts in 100,000 of the mouth, so there it is false."
+  "note": "That throat means the narrowest place is our reading. In today's bounce it is 4 to 6 parts in 100,000 of the mouth, so there it is false.",
+  "reading": "our reading of 131, 162 and 741"
  },
  {
   "id": "C14",
@@ -332,7 +334,8 @@
     "energy and weight"
    ]
   ],
-  "note": "Since 726 rows Z3q and Z3bs say the opposite for a ray that goes through: less than nothing in all."
+  "note": "Since 726 rows Z3q and Z3bs say the opposite for a ray that goes through: less than nothing in all.",
+  "reading": "our reading of 183, for rays that go through; M was asked about rays along the face, and there it is met"
  },
  {
   "id": "C18",
@@ -502,7 +505,8 @@
     "at the opening or the end",
     "energy and weight"
    ]
-  ]
+  ],
+  "reading": "our reading of 110 and 111: that the closing gives the whole E"
  },
  {
   "id": "C26",
@@ -539,7 +543,8 @@
     "energy and weight"
    ]
   ],
-  "note": "The board's reading. Light of about 5 E would pass better, 16 E for the fastest write."
+  "note": "The board's reading. Light of about 5 E would pass better, 16 E for the fastest write.",
+  "reading": "our reading of 133, for the light"
  },
  {
   "id": "C28",
@@ -1518,7 +1523,7 @@
   "id": "C81",
   "short": "nothing below nought round our mouth",
   "words": "No density below nought stands round our mouth.",
-  "state": "holds, shown",
+  "state": "not known",
   "source": "rows Z1ts, Z3q",
   "cells": [
    [
@@ -1528,7 +1533,7 @@
     "energy and weight"
    ]
   ],
-  "note": "Shown for the empty mouth."
+  "note": "Shown for the empty mouth only. A one face that weighs just E has some."
  },
  {
   "id": "C82",
@@ -2138,8 +2143,8 @@
   "id": "C114",
   "short": "both sides weigh E",
   "words": "The way through weighs E on position n's side just as on ours.",
-  "state": "holds by ruling (110, 133)",
-  "source": "items 110, 133; row QB",
+  "state": "not known",
+  "source": "row QB has it; item 240 speaks against it",
   "cells": [
    [
     "position n's mouth",
@@ -2154,7 +2159,7 @@
     "energy and weight"
    ]
   ],
-  "note": ""
+  "note": "240: \"The mass on position 2's side is not equal to ours.\""
  },
  {
   "id": "C115",
@@ -2279,5 +2284,21 @@
    ]
   ],
   "note": ""
+ },
+ {
+  "id": "C122",
+  "short": "the light has to climb a hill at n",
+  "words": "At position n's mouth the README's light has to climb the hill that turns some of it back.",
+  "state": "not known",
+  "source": "WHICH-742.md row 6; CHECK-743.md B",
+  "cells": [
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "note": "So without magnetic charges. With them there may be lanes without a hill."
  }
 ]

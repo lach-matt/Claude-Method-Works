@@ -395,6 +395,14 @@ each carries. For each, what is missing is named, and so is what would supply it
    a cold bounce and a cold room, new to the record, are others. Nothing known makes a mouth cold for every size of
    README; a law in print would, without a way through. A mouth needn't be round to be there; an empty hole's makes
    itself round, and only a bounce asks for it, to a number.]*
+   *[Item 743 (`GLOW-AND-LAW-743.md`) and item 744 (`CYPHER-LAWS-744.md`): the glow is what our own black mouth gives
+   off because of its *pull*. Position n's mouth has none of its own; its pull, with whatever waits there, is what
+   spoils the way out. So we need a pull at our end, to write and to close, and none at the other while the README
+   goes through. A law of gravity alone can hold a still way open for every README only if gravity's sign is turned at
+   position n. The laws are written as one statement, 77 of them. The cypher program can only hint at what is missing:
+   laws for what the two planes themselves do at the mouths. Read for what they say the laws don't contradict each
+   other. Beside M's rulings there are six knots, and each has a reading of the board's in it. Giving up those five
+   readings leaves the cold bounce of 742. What could hold it isn't known.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

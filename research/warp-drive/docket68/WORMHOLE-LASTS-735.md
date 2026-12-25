@@ -13,6 +13,9 @@ them. A *clock* is the time light takes across the mouth's radius. A body's *wri
 *E* is the energy of a hole that holds the README. The *glow* is a hole's own faint heat. *N* is the README's number of
 bits. A *life* is how long a hole lasts if nothing feeds it.
 
+*[Item 743 (`GLOW-AND-LAW-743.md`): where this page says that the far mouth's glow ends it, read its *pull*. That
+mouth has no glow of its own.]*
+
 ## In short
 
 - **Asking about the wormhole was the right question.** Wherever we read of two mouths that are one object, it ends as

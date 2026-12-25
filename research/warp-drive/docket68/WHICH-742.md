@@ -9,6 +9,9 @@ pull at the face, in units where an empty hole has 1: a face glows as k. *Cold* 
 *N* its bits, *W* the energy of its light. A *write* is 3.7e25 clocks (large l, with charges), 2.2e28 (small l) or
 9.3e28 (large l). In clocks nothing else tells the two l apart (exact): natural w and E/(ħc/r_h) hang on N alone.
 
+*[Item 743 (`GLOW-743.md`): "a face glows as k" is loose. The heat goes as k. Glow and debt go as k² in the straight
+sum, and as k⁴ or steeper round a hole with its hill. At the white face there is no glow but a debt.]*
+
 ## 0. The verdict, and what goes against us
 1. **Of the two, it isn't the bounce of row QB.** With nothing round it, its faces have k = 1, always (exact). Then what
    leaves late waits closer to the far face by a factor e each clock (exact). Empty space alone doubles its colours

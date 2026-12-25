@@ -1,0 +1,113 @@
+{
+ "sure_in_both": 39,
+ "hidden_and_called_for": 19,
+ "empty_in_both": 128,
+ "empty_and_called_for": 9,
+ "strict_finds": [
+  [
+   1,
+   72
+  ],
+  [
+   1,
+   53
+  ]
+ ],
+ "worth": 6.93,
+ "marginals": {
+  "hidden_and_called_for": 26,
+  "worth": 9.48
+ },
+ "hints": [
+  {
+   "cell": [
+    "our mouth",
+    "our plane",
+    "while something goes through",
+    "the shape of space"
+   ],
+   "orders": 46,
+   "of": 60
+  },
+  {
+   "cell": [
+    "our mouth",
+    "our plane",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   "orders": 46,
+   "of": 60
+  },
+  {
+   "cell": [
+    "our mouth",
+    "bulk of eight",
+    "at rest",
+    "energy and weight"
+   ],
+   "orders": 60,
+   "of": 60
+  },
+  {
+   "cell": [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "the shape of space"
+   ],
+   "orders": 33,
+   "of": 60
+  },
+  {
+   "cell": [
+    "the inside or throat",
+    "our plane",
+    "at the opening or the end",
+    "energy and weight"
+   ],
+   "orders": 27,
+   "of": 60
+  },
+  {
+   "cell": [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   "orders": 34,
+   "of": 60
+  },
+  {
+   "cell": [
+    "position n's mouth",
+    "our plane",
+    "while something goes through",
+    "the shape of space"
+   ],
+   "orders": 33,
+   "of": 60
+  },
+  {
+   "cell": [
+    "position n's mouth",
+    "our plane",
+    "while something goes through",
+    "energy and weight"
+   ],
+   "orders": 27,
+   "of": 60
+  },
+  {
+   "cell": [
+    "position n's mouth",
+    "our plane",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   "orders": 33,
+   "of": 60
+  }
+ ]
+}

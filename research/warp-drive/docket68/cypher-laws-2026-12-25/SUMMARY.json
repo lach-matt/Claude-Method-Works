@@ -1,7 +1,7 @@
 {
- "laws": 76,
+ "laws": 77,
  "cells_with_a_law": 82,
- "exact_rows": 74,
+ "exact_rows": 72,
  "box": 225,
  "orders": 60,
  "telling": [],
@@ -10,24 +10,16 @@
   "our mouth | our plane | while something goes through | the shape of space",
   "our mouth | our plane | at the opening or the end | the shape of space",
   "our mouth | bulk of five | at rest | a field that holds or makes a plane",
-  "our mouth | bulk of five | while something goes through | bits and sharing",
   "our mouth | bulk of five | at the opening or the end | a field that holds or makes a plane",
   "our mouth | bulk of five | at the opening or the end | bits and sharing",
   "the inside or throat | bulk of five | at the opening or the end | a field that holds or makes a plane",
   "the inside or throat | bulk of five | at the opening or the end | bits and sharing",
-  "position n's mouth | our plane | while something goes through | light and what it carries",
   "position n's mouth | bulk of five | at rest | light and what it carries",
   "position n's mouth | bulk of five | while something goes through | a field that holds or makes a plane",
   "position n's mouth | bulk of five | while something goes through | bits and sharing",
   "position n's mouth | bulk of five | at the opening or the end | the shape of space",
   "position n's mouth | bulk of five | at the opening or the end | a field that holds or makes a plane",
-  "position n's mouth | bulk of five | at the opening or the end | bits and sharing",
-  "position n's space | our plane | while something goes through | the shape of space",
-  "position n's space | our plane | while something goes through | energy and weight",
-  "position n's space | bulk of five | while something goes through | the shape of space",
-  "position n's space | bulk of five | while something goes through | energy and weight",
-  "position n's space | bulk of five | while something goes through | a field that holds or makes a plane",
-  "position n's space | bulk of five | while something goes through | bits and sharing"
+  "position n's mouth | bulk of five | at the opening or the end | bits and sharing"
  ],
  "weak": [
   "our space | our plane | while something goes through | energy and weight",
@@ -38,19 +30,17 @@
   "our space | bulk of five | while something goes through | a field that holds or makes a plane",
   "our space | bulk of five | while something goes through | bits and sharing",
   "our mouth | our plane | while something goes through | a field that holds or makes a plane",
-  "our mouth | our plane | at the opening or the end | bits and sharing",
   "our mouth | bulk of five | while something goes through | light and what it carries",
   "our mouth | bulk of five | while something goes through | a field that holds or makes a plane",
+  "our mouth | bulk of five | while something goes through | bits and sharing",
   "our mouth | bulk of eight | at rest | energy and weight",
   "our mouth | bulk of eight | at rest | a field that holds or makes a plane",
   "the inside or throat | our plane | while something goes through | the shape of space",
   "the inside or throat | our plane | while something goes through | energy and weight",
   "the inside or throat | our plane | while something goes through | a field that holds or makes a plane",
-  "the inside or throat | our plane | while something goes through | bits and sharing",
   "the inside or throat | our plane | at the opening or the end | the shape of space",
   "the inside or throat | our plane | at the opening or the end | energy and weight",
   "the inside or throat | our plane | at the opening or the end | a field that holds or makes a plane",
-  "the inside or throat | our plane | at the opening or the end | bits and sharing",
   "the inside or throat | bulk of five | at rest | light and what it carries",
   "the inside or throat | bulk of five | at rest | a field that holds or makes a plane",
   "the inside or throat | bulk of eight | at rest | energy and weight",
@@ -58,22 +48,18 @@
   "position n's mouth | our plane | at rest | the shape of space",
   "position n's mouth | our plane | at rest | energy and weight",
   "position n's mouth | our plane | at rest | a field that holds or makes a plane",
+  "position n's mouth | our plane | while something goes through | light and what it carries",
   "position n's mouth | our plane | while something goes through | the shape of space",
   "position n's mouth | our plane | while something goes through | energy and weight",
   "position n's mouth | our plane | while something goes through | a field that holds or makes a plane",
-  "position n's mouth | our plane | while something goes through | bits and sharing",
   "position n's mouth | our plane | at the opening or the end | the shape of space",
   "position n's mouth | our plane | at the opening or the end | energy and weight",
   "position n's mouth | our plane | at the opening or the end | a field that holds or makes a plane",
-  "position n's mouth | our plane | at the opening or the end | bits and sharing",
   "position n's mouth | bulk of eight | at rest | energy and weight",
   "position n's mouth | bulk of eight | at rest | a field that holds or makes a plane",
   "position n's space | our plane | at rest | light and what it carries",
   "position n's space | our plane | at rest | a field that holds or makes a plane",
-  "position n's space | our plane | while something goes through | a field that holds or makes a plane",
-  "position n's space | our plane | while something goes through | bits and sharing",
-  "position n's space | our plane | at the opening or the end | a field that holds or makes a plane",
-  "position n's space | bulk of five | while something goes through | light and what it carries"
+  "position n's space | our plane | at the opening or the end | a field that holds or makes a plane"
  ],
  "strong_only_if_the_uncertain_count": [
   "our space | bulk of five | while something goes through | light and what it carries",
@@ -81,18 +67,25 @@
   "our mouth | bulk of eight | at rest | energy and weight",
   "our mouth | bulk of eight | at rest | a field that holds or makes a plane",
   "the inside or throat | bulk of eight | at rest | energy and weight",
+  "position n's mouth | our plane | while something goes through | light and what it carries",
   "position n's mouth | bulk of eight | at rest | energy and weight",
   "position n's mouth | bulk of eight | at rest | a field that holds or makes a plane",
+  "position n's space | our plane | while something goes through | the shape of space",
+  "position n's space | our plane | while something goes through | energy and weight",
   "position n's space | bulk of five | while something goes through | light and what it carries",
+  "position n's space | bulk of five | while something goes through | the shape of space",
+  "position n's space | bulk of five | while something goes through | energy and weight",
+  "position n's space | bulk of five | while something goes through | a field that holds or makes a plane",
+  "position n's space | bulk of five | while something goes through | bits and sharing",
   "position n's space | bulk of eight | at rest | energy and weight",
   "position n's space | bulk of eight | at rest | a field that holds or makes a plane"
  ],
  "control": {
-  "ours_one_order": 66,
-  "random_mean": 76.94,
-  "random_least": 44,
-  "random_most": 108,
-  "random_at_least_ours": 166
+  "ours_one_order": 52,
+  "random_mean": 73.975,
+  "random_least": 36,
+  "random_most": 127,
+  "random_at_least_ours": 189
  },
  "engine_sha256": "5dfaaebd16fdb780b1c847db62933ec817712e4d7668e45b5d5dab22f3fefa5b",
  "cells": {
@@ -143,7 +136,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.273,
+   "chance": 0.255,
    "falls_without": null
   },
   "our space | our plane | while something goes through | a field that holds or makes a plane": {
@@ -159,7 +152,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.227,
+   "chance": 0.169,
    "falls_without": null
   },
   "our space | our plane | while something goes through | bits and sharing": {
@@ -177,7 +170,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.22,
+   "chance": 0.18,
    "falls_without": null
   },
   "our space | our plane | at the opening or the end | light and what it carries": {
@@ -204,7 +197,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.314,
+   "chance": 0.319,
    "falls_without": null
   },
   "our space | our plane | at the opening or the end | bits and sharing": {
@@ -222,7 +215,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.319,
+   "chance": 0.252,
    "falls_without": null
   },
   "our space | bulk of five | while something goes through | light and what it carries": {
@@ -239,7 +232,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.103,
+   "chance": 0.09,
    "falls_without": null
   },
   "our space | bulk of five | while something goes through | the shape of space": {
@@ -256,7 +249,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.631,
+   "chance": 0.575,
    "falls_without": []
   },
   "our space | bulk of five | while something goes through | energy and weight": {
@@ -272,7 +265,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.876,
+   "chance": 0.847,
    "falls_without": null
   },
   "our space | bulk of five | while something goes through | a field that holds or makes a plane": {
@@ -288,7 +281,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.722,
+   "chance": 0.685,
    "falls_without": null
   },
   "our space | bulk of five | while something goes through | bits and sharing": {
@@ -306,7 +299,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.735,
+   "chance": 0.686,
    "falls_without": null
   },
   "our space | bulk of five | at the opening or the end | light and what it carries": {
@@ -317,7 +310,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.147,
+   "chance": 0.126,
    "falls_without": null
   },
   "our space | bulk of eight | at rest | light and what it carries": {
@@ -339,7 +332,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.235,
+   "chance": 0.256,
    "falls_without": null
   },
   "our space | bulk of eight | while something goes through | light and what it carries": {
@@ -350,7 +343,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.027,
+   "chance": 0.032,
    "falls_without": null
   },
   "our space | bulk of eight | while something goes through | the shape of space": {
@@ -365,7 +358,7 @@
     "information",
     "order"
    ],
-   "chance": 0.25,
+   "chance": 0.244,
    "falls_without": null
   },
   "our space | bulk of eight | while something goes through | energy and weight": {
@@ -379,7 +372,7 @@
     "algebra",
     "order"
    ],
-   "chance": 0.42,
+   "chance": 0.451,
    "falls_without": null
   },
   "our space | bulk of eight | while something goes through | a field that holds or makes a plane": {
@@ -393,7 +386,7 @@
     "algebra",
     "order"
    ],
-   "chance": 0.263,
+   "chance": 0.28,
    "falls_without": null
   },
   "our space | bulk of eight | while something goes through | bits and sharing": {
@@ -404,7 +397,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.303,
+   "chance": 0.33,
    "falls_without": null
   },
   "our space | bulk of eight | at the opening or the end | light and what it carries": {
@@ -415,7 +408,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.066,
+   "chance": 0.047,
    "falls_without": null
   },
   "our space | bulk of eight | at the opening or the end | the shape of space": {
@@ -430,7 +423,7 @@
     "information",
     "order"
    ],
-   "chance": 0.404,
+   "chance": 0.412,
    "falls_without": null
   },
   "our space | bulk of eight | at the opening or the end | energy and weight": {
@@ -445,7 +438,7 @@
     "information",
     "order"
    ],
-   "chance": 0.489,
+   "chance": 0.576,
    "falls_without": null
   },
   "our space | bulk of eight | at the opening or the end | a field that holds or makes a plane": {
@@ -460,7 +453,7 @@
     "information",
     "order"
    ],
-   "chance": 0.351,
+   "chance": 0.39,
    "falls_without": null
   },
   "our space | bulk of eight | at the opening or the end | bits and sharing": {
@@ -471,7 +464,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.407,
+   "chance": 0.403,
    "falls_without": null
   },
   "our mouth | our plane | at rest | light and what it carries": {
@@ -503,7 +496,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.3,
+   "chance": 0.209,
    "falls_without": null
   },
   "our mouth | our plane | while something goes through | the shape of space": {
@@ -520,13 +513,13 @@
     "order",
     "statistics"
    ],
-   "chance": 0.477,
+   "chance": 0.313,
    "falls_without": []
   },
   "our mouth | our plane | while something goes through | a field that holds or makes a plane": {
    "row": null,
    "laws": [],
-   "orders_demanding": 36,
+   "orders_demanding": 30,
    "orders_demanding_with_uncertain": 36,
    "languages_least": 4,
    "languages_most": 5,
@@ -536,7 +529,25 @@
     "order",
     "statistics"
    ],
-   "chance": 0.494,
+   "chance": 0.46,
+   "falls_without": null
+  },
+  "our mouth | our plane | while something goes through | bits and sharing": {
+   "row": "uncertain",
+   "laws": [
+    "L45"
+   ],
+   "orders_demanding": 0,
+   "orders_demanding_with_uncertain": 60,
+   "languages_least": 4,
+   "languages_most": 4,
+   "always": [
+    "algebra",
+    "geometry",
+    "order",
+    "statistics"
+   ],
+   "chance": 0.385,
    "falls_without": null
   },
   "our mouth | our plane | at the opening or the end | light and what it carries": {
@@ -547,7 +558,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.072,
+   "chance": 0.088,
    "falls_without": null
   },
   "our mouth | our plane | at the opening or the end | the shape of space": {
@@ -564,7 +575,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.59,
+   "chance": 0.545,
    "falls_without": []
   },
   "our mouth | our plane | at the opening or the end | bits and sharing": {
@@ -572,17 +583,17 @@
    "laws": [
     "L57"
    ],
-   "orders_demanding": 30,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 60,
    "languages_least": 4,
-   "languages_most": 5,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
     "order",
     "statistics"
    ],
-   "chance": 0.675,
+   "chance": 0.539,
    "falls_without": null
   },
   "our mouth | bulk of five | at rest | a field that holds or makes a plane": {
@@ -599,7 +610,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.77,
+   "chance": 0.779,
    "falls_without": [
     "L60"
    ]
@@ -618,13 +629,13 @@
     "order",
     "statistics"
    ],
-   "chance": 0.414,
+   "chance": 0.359,
    "falls_without": null
   },
   "our mouth | bulk of five | while something goes through | a field that holds or makes a plane": {
    "row": null,
    "laws": [],
-   "orders_demanding": 36,
+   "orders_demanding": 30,
    "orders_demanding_with_uncertain": 36,
    "languages_least": 4,
    "languages_most": 5,
@@ -634,7 +645,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.87,
+   "chance": 0.794,
    "falls_without": null
   },
   "our mouth | bulk of five | while something goes through | bits and sharing": {
@@ -642,19 +653,18 @@
    "laws": [
     "L66"
    ],
-   "orders_demanding": 60,
+   "orders_demanding": 36,
    "orders_demanding_with_uncertain": 60,
-   "languages_least": 5,
+   "languages_least": 4,
    "languages_most": 5,
    "always": [
     "algebra",
     "geometry",
-    "information",
     "order",
     "statistics"
    ],
-   "chance": 0.866,
-   "falls_without": []
+   "chance": 0.658,
+   "falls_without": null
   },
   "our mouth | bulk of five | at the opening or the end | light and what it carries": {
    "row": null,
@@ -664,7 +674,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.528,
+   "chance": 0.444,
    "falls_without": null
   },
   "our mouth | bulk of five | at the opening or the end | a field that holds or makes a plane": {
@@ -700,7 +710,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.878,
+   "chance": 0.752,
    "falls_without": []
   },
   "our mouth | bulk of eight | at rest | light and what it carries": {
@@ -711,7 +721,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.062,
+   "chance": 0.056,
    "falls_without": null
   },
   "our mouth | bulk of eight | at rest | energy and weight": {
@@ -728,7 +738,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.479,
+   "chance": 0.509,
    "falls_without": null
   },
   "our mouth | bulk of eight | at rest | a field that holds or makes a plane": {
@@ -745,7 +755,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.322,
+   "chance": 0.374,
    "falls_without": null
   },
   "our mouth | bulk of eight | at rest | bits and sharing": {
@@ -756,7 +766,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.383,
+   "chance": 0.387,
    "falls_without": null
   },
   "our mouth | bulk of eight | while something goes through | light and what it carries": {
@@ -767,7 +777,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.139,
+   "chance": 0.09,
    "falls_without": null
   },
   "our mouth | bulk of eight | while something goes through | the shape of space": {
@@ -782,7 +792,7 @@
     "information",
     "order"
    ],
-   "chance": 0.475,
+   "chance": 0.452,
    "falls_without": null
   },
   "our mouth | bulk of eight | while something goes through | energy and weight": {
@@ -797,7 +807,7 @@
     "information",
     "order"
    ],
-   "chance": 0.525,
+   "chance": 0.53,
    "falls_without": null
   },
   "our mouth | bulk of eight | while something goes through | a field that holds or makes a plane": {
@@ -811,7 +821,7 @@
     "algebra",
     "order"
    ],
-   "chance": 0.404,
+   "chance": 0.328,
    "falls_without": null
   },
   "our mouth | bulk of eight | while something goes through | bits and sharing": {
@@ -822,7 +832,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.388,
+   "chance": 0.333,
    "falls_without": null
   },
   "our mouth | bulk of eight | at the opening or the end | light and what it carries": {
@@ -833,7 +843,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.181,
+   "chance": 0.158,
    "falls_without": null
   },
   "our mouth | bulk of eight | at the opening or the end | the shape of space": {
@@ -848,7 +858,7 @@
     "information",
     "order"
    ],
-   "chance": 0.569,
+   "chance": 0.567,
    "falls_without": null
   },
   "our mouth | bulk of eight | at the opening or the end | energy and weight": {
@@ -863,7 +873,7 @@
     "information",
     "order"
    ],
-   "chance": 0.593,
+   "chance": 0.601,
    "falls_without": null
   },
   "our mouth | bulk of eight | at the opening or the end | a field that holds or makes a plane": {
@@ -878,7 +888,7 @@
     "information",
     "order"
    ],
-   "chance": 0.418,
+   "chance": 0.444,
    "falls_without": null
   },
   "our mouth | bulk of eight | at the opening or the end | bits and sharing": {
@@ -889,7 +899,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.411,
+   "chance": 0.384,
    "falls_without": null
   },
   "the inside or throat | our plane | at rest | light and what it carries": {
@@ -921,7 +931,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.228,
+   "chance": 0.145,
    "falls_without": null
   },
   "the inside or throat | our plane | at rest | energy and weight": {
@@ -937,7 +947,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.496,
+   "chance": 0.466,
    "falls_without": null
   },
   "the inside or throat | our plane | at rest | a field that holds or makes a plane": {
@@ -953,7 +963,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.301,
+   "chance": 0.409,
    "falls_without": null
   },
   "the inside or throat | our plane | at rest | bits and sharing": {
@@ -969,7 +979,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.35,
+   "chance": 0.269,
    "falls_without": null
   },
   "the inside or throat | our plane | while something goes through | the shape of space": {
@@ -985,7 +995,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.399,
+   "chance": 0.408,
    "falls_without": null
   },
   "the inside or throat | our plane | while something goes through | energy and weight": {
@@ -1001,7 +1011,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.654,
+   "chance": 0.679,
    "falls_without": null
   },
   "the inside or throat | our plane | while something goes through | a field that holds or makes a plane": {
@@ -1017,23 +1027,23 @@
     "order",
     "statistics"
    ],
-   "chance": 0.506,
+   "chance": 0.519,
    "falls_without": null
   },
   "the inside or throat | our plane | while something goes through | bits and sharing": {
    "row": null,
    "laws": [],
-   "orders_demanding": 15,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 21,
    "languages_least": 4,
-   "languages_most": 5,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
     "order",
     "statistics"
    ],
-   "chance": 0.546,
+   "chance": 0.472,
    "falls_without": null
   },
   "the inside or throat | our plane | at the opening or the end | light and what it carries": {
@@ -1044,7 +1054,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.087,
+   "chance": 0.084,
    "falls_without": null
   },
   "the inside or throat | our plane | at the opening or the end | the shape of space": {
@@ -1060,7 +1070,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.595,
+   "chance": 0.611,
    "falls_without": null
   },
   "the inside or throat | our plane | at the opening or the end | energy and weight": {
@@ -1076,7 +1086,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.816,
+   "chance": 0.847,
    "falls_without": null
   },
   "the inside or throat | our plane | at the opening or the end | a field that holds or makes a plane": {
@@ -1092,23 +1102,23 @@
     "order",
     "statistics"
    ],
-   "chance": 0.647,
+   "chance": 0.672,
    "falls_without": null
   },
   "the inside or throat | our plane | at the opening or the end | bits and sharing": {
    "row": null,
    "laws": [],
-   "orders_demanding": 13,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 21,
    "languages_least": 4,
-   "languages_most": 5,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
     "order",
     "statistics"
    ],
-   "chance": 0.626,
+   "chance": 0.595,
    "falls_without": null
   },
   "the inside or throat | bulk of five | at rest | light and what it carries": {
@@ -1124,7 +1134,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.202,
+   "chance": 0.174,
    "falls_without": null
   },
   "the inside or throat | bulk of five | at rest | a field that holds or makes a plane": {
@@ -1140,7 +1150,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.762,
+   "chance": 0.733,
    "falls_without": null
   },
   "the inside or throat | bulk of five | at the opening or the end | light and what it carries": {
@@ -1151,7 +1161,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.533,
+   "chance": 0.546,
    "falls_without": null
   },
   "the inside or throat | bulk of five | at the opening or the end | a field that holds or makes a plane": {
@@ -1168,7 +1178,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.728,
+   "chance": 0.755,
    "falls_without": [
     "L51"
    ]
@@ -1189,7 +1199,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.713,
+   "chance": 0.718,
    "falls_without": []
   },
   "the inside or throat | bulk of eight | at rest | light and what it carries": {
@@ -1200,7 +1210,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.059,
+   "chance": 0.085,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | at rest | energy and weight": {
@@ -1217,7 +1227,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.544,
+   "chance": 0.512,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | at rest | a field that holds or makes a plane": {
@@ -1233,7 +1243,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.304,
+   "chance": 0.337,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | at rest | bits and sharing": {
@@ -1244,7 +1254,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.337,
+   "chance": 0.346,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | while something goes through | light and what it carries": {
@@ -1255,7 +1265,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.151,
+   "chance": 0.113,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | while something goes through | the shape of space": {
@@ -1270,7 +1280,7 @@
     "information",
     "order"
    ],
-   "chance": 0.459,
+   "chance": 0.497,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | while something goes through | energy and weight": {
@@ -1285,7 +1295,7 @@
     "information",
     "order"
    ],
-   "chance": 0.532,
+   "chance": 0.505,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | while something goes through | a field that holds or makes a plane": {
@@ -1300,7 +1310,7 @@
     "information",
     "order"
    ],
-   "chance": 0.286,
+   "chance": 0.277,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | while something goes through | bits and sharing": {
@@ -1311,7 +1321,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.314,
+   "chance": 0.254,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | at the opening or the end | light and what it carries": {
@@ -1322,7 +1332,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.196,
+   "chance": 0.178,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | at the opening or the end | the shape of space": {
@@ -1337,7 +1347,7 @@
     "information",
     "order"
    ],
-   "chance": 0.543,
+   "chance": 0.612,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | at the opening or the end | energy and weight": {
@@ -1352,7 +1362,7 @@
     "information",
     "order"
    ],
-   "chance": 0.547,
+   "chance": 0.585,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | at the opening or the end | a field that holds or makes a plane": {
@@ -1367,7 +1377,7 @@
     "information",
     "order"
    ],
-   "chance": 0.312,
+   "chance": 0.344,
    "falls_without": null
   },
   "the inside or throat | bulk of eight | at the opening or the end | bits and sharing": {
@@ -1378,7 +1388,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.316,
+   "chance": 0.299,
    "falls_without": null
   },
   "position n's mouth | our plane | at rest | the shape of space": {
@@ -1394,7 +1404,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.186,
+   "chance": 0.187,
    "falls_without": null
   },
   "position n's mouth | our plane | at rest | energy and weight": {
@@ -1410,7 +1420,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.385,
+   "chance": 0.523,
    "falls_without": null
   },
   "position n's mouth | our plane | at rest | a field that holds or makes a plane": {
@@ -1426,7 +1436,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.325,
+   "chance": 0.404,
    "falls_without": null
   },
   "position n's mouth | our plane | at rest | bits and sharing": {
@@ -1442,13 +1452,13 @@
     "order",
     "statistics"
    ],
-   "chance": 0.333,
+   "chance": 0.325,
    "falls_without": null
   },
   "position n's mouth | our plane | while something goes through | light and what it carries": {
    "row": null,
    "laws": [],
-   "orders_demanding": 60,
+   "orders_demanding": 30,
    "orders_demanding_with_uncertain": 60,
    "languages_least": 5,
    "languages_most": 5,
@@ -1459,10 +1469,8 @@
     "order",
     "statistics"
    ],
-   "chance": 0.082,
-   "falls_without": [
-    "L70"
-   ]
+   "chance": 0.075,
+   "falls_without": null
   },
   "position n's mouth | our plane | while something goes through | the shape of space": {
    "row": null,
@@ -1477,7 +1485,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.38,
+   "chance": 0.408,
    "falls_without": null
   },
   "position n's mouth | our plane | while something goes through | energy and weight": {
@@ -1493,7 +1501,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.629,
+   "chance": 0.69,
    "falls_without": null
   },
   "position n's mouth | our plane | while something goes through | a field that holds or makes a plane": {
@@ -1509,23 +1517,23 @@
     "order",
     "statistics"
    ],
-   "chance": 0.514,
+   "chance": 0.475,
    "falls_without": null
   },
   "position n's mouth | our plane | while something goes through | bits and sharing": {
    "row": null,
    "laws": [],
-   "orders_demanding": 15,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 21,
    "languages_least": 4,
-   "languages_most": 5,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
     "order",
     "statistics"
    ],
-   "chance": 0.511,
+   "chance": 0.421,
    "falls_without": null
   },
   "position n's mouth | our plane | at the opening or the end | light and what it carries": {
@@ -1536,7 +1544,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.118,
+   "chance": 0.088,
    "falls_without": null
   },
   "position n's mouth | our plane | at the opening or the end | the shape of space": {
@@ -1552,7 +1560,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.613,
+   "chance": 0.595,
    "falls_without": null
   },
   "position n's mouth | our plane | at the opening or the end | energy and weight": {
@@ -1568,7 +1576,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.826,
+   "chance": 0.831,
    "falls_without": null
   },
   "position n's mouth | our plane | at the opening or the end | a field that holds or makes a plane": {
@@ -1584,23 +1592,23 @@
     "order",
     "statistics"
    ],
-   "chance": 0.669,
+   "chance": 0.616,
    "falls_without": null
   },
   "position n's mouth | our plane | at the opening or the end | bits and sharing": {
    "row": null,
    "laws": [],
-   "orders_demanding": 13,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 21,
    "languages_least": 4,
-   "languages_most": 5,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
     "order",
     "statistics"
    ],
-   "chance": 0.619,
+   "chance": 0.545,
    "falls_without": null
   },
   "position n's mouth | bulk of five | at rest | light and what it carries": {
@@ -1617,7 +1625,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.223,
+   "chance": 0.203,
    "falls_without": [
     "L70"
    ]
@@ -1636,7 +1644,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.688,
+   "chance": 0.592,
    "falls_without": [
     "L51",
     "L60"
@@ -1656,8 +1664,10 @@
     "order",
     "statistics"
    ],
-   "chance": 0.612,
-   "falls_without": []
+   "chance": 0.527,
+   "falls_without": [
+    "L50"
+   ]
   },
   "position n's mouth | bulk of five | at the opening or the end | light and what it carries": {
    "row": null,
@@ -1667,7 +1677,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.567,
+   "chance": 0.579,
    "falls_without": null
   },
   "position n's mouth | bulk of five | at the opening or the end | the shape of space": {
@@ -1686,7 +1696,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.958,
+   "chance": 0.918,
    "falls_without": []
   },
   "position n's mouth | bulk of five | at the opening or the end | a field that holds or makes a plane": {
@@ -1703,7 +1713,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.717,
+   "chance": 0.651,
    "falls_without": [
     "L60"
    ]
@@ -1722,7 +1732,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.665,
+   "chance": 0.593,
    "falls_without": []
   },
   "position n's mouth | bulk of eight | at rest | light and what it carries": {
@@ -1733,7 +1743,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.085,
+   "chance": 0.058,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | at rest | energy and weight": {
@@ -1750,7 +1760,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.451,
+   "chance": 0.5,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | at rest | a field that holds or makes a plane": {
@@ -1767,7 +1777,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.271,
+   "chance": 0.315,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | at rest | bits and sharing": {
@@ -1778,7 +1788,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.306,
+   "chance": 0.247,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | while something goes through | light and what it carries": {
@@ -1789,7 +1799,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.2,
+   "chance": 0.108,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | while something goes through | the shape of space": {
@@ -1804,7 +1814,7 @@
     "information",
     "order"
    ],
-   "chance": 0.461,
+   "chance": 0.478,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | while something goes through | energy and weight": {
@@ -1819,7 +1829,7 @@
     "information",
     "order"
    ],
-   "chance": 0.408,
+   "chance": 0.445,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | while something goes through | a field that holds or makes a plane": {
@@ -1834,7 +1844,7 @@
     "information",
     "order"
    ],
-   "chance": 0.259,
+   "chance": 0.244,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | while something goes through | bits and sharing": {
@@ -1845,7 +1855,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.262,
+   "chance": 0.19,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | at the opening or the end | light and what it carries": {
@@ -1856,7 +1866,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.283,
+   "chance": 0.218,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | at the opening or the end | the shape of space": {
@@ -1871,7 +1881,7 @@
     "information",
     "order"
    ],
-   "chance": 0.494,
+   "chance": 0.568,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | at the opening or the end | energy and weight": {
@@ -1886,7 +1896,7 @@
     "information",
     "order"
    ],
-   "chance": 0.462,
+   "chance": 0.527,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | at the opening or the end | a field that holds or makes a plane": {
@@ -1901,7 +1911,7 @@
     "information",
     "order"
    ],
-   "chance": 0.286,
+   "chance": 0.327,
    "falls_without": null
   },
   "position n's mouth | bulk of eight | at the opening or the end | bits and sharing": {
@@ -1912,7 +1922,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.293,
+   "chance": 0.25,
    "falls_without": null
   },
   "position n's space | our plane | at rest | light and what it carries": {
@@ -1944,7 +1954,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.613,
+   "chance": 0.591,
    "falls_without": null
   },
   "position n's space | our plane | at rest | bits and sharing": {
@@ -1960,77 +1970,86 @@
     "order",
     "statistics"
    ],
-   "chance": 0.607,
+   "chance": 0.493,
+   "falls_without": null
+  },
+  "position n's space | our plane | while something goes through | light and what it carries": {
+   "row": "uncertain",
+   "laws": [
+    "L48"
+   ],
+   "orders_demanding": 0,
+   "orders_demanding_with_uncertain": 60,
+   "languages_least": 3,
+   "languages_most": 4,
+   "always": [
+    "algebra",
+    "geometry",
+    "order"
+   ],
+   "chance": 0.059,
    "falls_without": null
   },
   "position n's space | our plane | while something goes through | the shape of space": {
    "row": null,
    "laws": [],
-   "orders_demanding": 60,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 60,
-   "languages_least": 5,
-   "languages_most": 5,
+   "languages_least": 4,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
     "information",
-    "order",
-    "statistics"
+    "order"
    ],
-   "chance": 0.667,
-   "falls_without": [
-    "L48"
-   ]
+   "chance": 0.56,
+   "falls_without": null
   },
   "position n's space | our plane | while something goes through | energy and weight": {
    "row": null,
    "laws": [],
-   "orders_demanding": 60,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 60,
-   "languages_least": 5,
-   "languages_most": 5,
+   "languages_least": 4,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
     "information",
-    "order",
-    "statistics"
+    "order"
    ],
-   "chance": 0.871,
-   "falls_without": [
-    "L48"
-   ]
+   "chance": 0.8,
+   "falls_without": null
   },
   "position n's space | our plane | while something goes through | a field that holds or makes a plane": {
    "row": null,
    "laws": [],
-   "orders_demanding": 30,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 30,
-   "languages_least": 4,
-   "languages_most": 5,
+   "languages_least": 3,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
-    "order",
-    "statistics"
+    "order"
    ],
-   "chance": 0.814,
+   "chance": 0.621,
    "falls_without": null
   },
   "position n's space | our plane | while something goes through | bits and sharing": {
    "row": null,
    "laws": [],
-   "orders_demanding": 30,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 36,
-   "languages_least": 4,
-   "languages_most": 5,
+   "languages_least": 3,
+   "languages_most": 3,
    "always": [
     "algebra",
     "geometry",
-    "order",
-    "statistics"
+    "order"
    ],
-   "chance": 0.756,
+   "chance": 0.622,
    "falls_without": null
   },
   "position n's space | our plane | at the opening or the end | light and what it carries": {
@@ -2041,7 +2060,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.155,
+   "chance": 0.126,
    "falls_without": null
   },
   "position n's space | our plane | at the opening or the end | a field that holds or makes a plane": {
@@ -2057,102 +2076,88 @@
     "order",
     "statistics"
    ],
-   "chance": 0.879,
+   "chance": 0.818,
    "falls_without": null
   },
   "position n's space | bulk of five | while something goes through | light and what it carries": {
    "row": null,
    "laws": [],
-   "orders_demanding": 36,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 60,
-   "languages_least": 5,
-   "languages_most": 5,
+   "languages_least": 4,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
     "information",
-    "order",
-    "statistics"
+    "order"
    ],
-   "chance": 0.553,
+   "chance": 0.484,
    "falls_without": null
   },
   "position n's space | bulk of five | while something goes through | the shape of space": {
    "row": null,
    "laws": [],
-   "orders_demanding": 60,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 60,
-   "languages_least": 5,
-   "languages_most": 5,
+   "languages_least": 4,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
     "information",
-    "order",
-    "statistics"
+    "order"
    ],
-   "chance": 0.98,
-   "falls_without": [
-    "L48"
-   ]
+   "chance": 0.917,
+   "falls_without": null
   },
   "position n's space | bulk of five | while something goes through | energy and weight": {
    "row": null,
    "laws": [],
-   "orders_demanding": 60,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 60,
-   "languages_least": 5,
-   "languages_most": 5,
+   "languages_least": 4,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
     "information",
-    "order",
-    "statistics"
+    "order"
    ],
-   "chance": 0.953,
-   "falls_without": [
-    "L48"
-   ]
+   "chance": 0.927,
+   "falls_without": null
   },
   "position n's space | bulk of five | while something goes through | a field that holds or makes a plane": {
    "row": null,
    "laws": [],
-   "orders_demanding": 60,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 60,
-   "languages_least": 5,
-   "languages_most": 5,
+   "languages_least": 4,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
     "information",
-    "order",
-    "statistics"
+    "order"
    ],
-   "chance": 0.851,
-   "falls_without": [
-    "L48",
-    "L51"
-   ]
+   "chance": 0.731,
+   "falls_without": null
   },
   "position n's space | bulk of five | while something goes through | bits and sharing": {
    "row": null,
    "laws": [],
-   "orders_demanding": 60,
+   "orders_demanding": 0,
    "orders_demanding_with_uncertain": 60,
-   "languages_least": 5,
-   "languages_most": 5,
+   "languages_least": 4,
+   "languages_most": 4,
    "always": [
     "algebra",
     "geometry",
     "information",
-    "order",
-    "statistics"
+    "order"
    ],
-   "chance": 0.799,
-   "falls_without": [
-    "L48"
-   ]
+   "chance": 0.677,
+   "falls_without": null
   },
   "position n's space | bulk of five | at the opening or the end | light and what it carries": {
    "row": null,
@@ -2162,7 +2167,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.728,
+   "chance": 0.743,
    "falls_without": null
   },
   "position n's space | bulk of eight | at rest | light and what it carries": {
@@ -2173,7 +2178,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.153,
+   "chance": 0.131,
    "falls_without": null
   },
   "position n's space | bulk of eight | at rest | energy and weight": {
@@ -2190,7 +2195,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.643,
+   "chance": 0.644,
    "falls_without": null
   },
   "position n's space | bulk of eight | at rest | a field that holds or makes a plane": {
@@ -2207,7 +2212,7 @@
     "order",
     "statistics"
    ],
-   "chance": 0.443,
+   "chance": 0.412,
    "falls_without": null
   },
   "position n's space | bulk of eight | at rest | bits and sharing": {
@@ -2218,7 +2223,7 @@
    "languages_least": 0,
    "languages_most": 4,
    "always": [],
-   "chance": 0.473,
+   "chance": 0.416,
    "falls_without": null
   },
   "position n's space | bulk of eight | while something goes through | light and what it carries": {
@@ -2229,7 +2234,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.287,
+   "chance": 0.218,
    "falls_without": null
   },
   "position n's space | bulk of eight | while something goes through | the shape of space": {
@@ -2244,7 +2249,7 @@
     "information",
     "order"
    ],
-   "chance": 0.624,
+   "chance": 0.594,
    "falls_without": null
   },
   "position n's space | bulk of eight | while something goes through | energy and weight": {
@@ -2259,7 +2264,7 @@
     "information",
     "order"
    ],
-   "chance": 0.564,
+   "chance": 0.563,
    "falls_without": null
   },
   "position n's space | bulk of eight | while something goes through | a field that holds or makes a plane": {
@@ -2274,7 +2279,7 @@
     "information",
     "order"
    ],
-   "chance": 0.378,
+   "chance": 0.296,
    "falls_without": null
   },
   "position n's space | bulk of eight | while something goes through | bits and sharing": {
@@ -2285,7 +2290,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.388,
+   "chance": 0.304,
    "falls_without": null
   },
   "position n's space | bulk of eight | at the opening or the end | light and what it carries": {
@@ -2296,7 +2301,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.439,
+   "chance": 0.405,
    "falls_without": null
   },
   "position n's space | bulk of eight | at the opening or the end | the shape of space": {
@@ -2311,7 +2316,7 @@
     "information",
     "order"
    ],
-   "chance": 0.703,
+   "chance": 0.689,
    "falls_without": null
   },
   "position n's space | bulk of eight | at the opening or the end | energy and weight": {
@@ -2326,7 +2331,7 @@
     "information",
     "order"
    ],
-   "chance": 0.611,
+   "chance": 0.629,
    "falls_without": null
   },
   "position n's space | bulk of eight | at the opening or the end | a field that holds or makes a plane": {
@@ -2341,7 +2346,7 @@
     "information",
     "order"
    ],
-   "chance": 0.403,
+   "chance": 0.377,
    "falls_without": null
   },
   "position n's space | bulk of eight | at the opening or the end | bits and sharing": {
@@ -2352,7 +2357,7 @@
    "languages_least": 0,
    "languages_most": 3,
    "always": [],
-   "chance": 0.414,
+   "chance": 0.363,
    "falls_without": null
   }
  },
