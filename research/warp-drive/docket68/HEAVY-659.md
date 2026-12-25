@@ -39,6 +39,9 @@ Two things stand out:
 - **Nothing is loose in it.** The law has three constants, and our plane being flat fixes one. Move that one by
   1 percent and the field no longer settles.
 
+*[Item 728 (`PLANE-AND-POLES-728.md`): this law has one push built in, against M's 387 and 427. It has to be widened
+before position n can have a push of its own.]*
+
 ## 2. It is our plane's push (computed, exact)
 
 Two numbers are left, its size f and its mass M, and together they are the push:

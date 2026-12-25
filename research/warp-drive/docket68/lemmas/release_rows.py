@@ -20,7 +20,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.dirname(HERE), HERE]
 # [item 726] three rows more name RL, since the release lasts as long as the write (RELEASE-ROWS-725.md)
 SINCE_726 = {"O1a", "M1P2xs", "M1P2x"}
-COUNTS = {"PROVED": 42, "PROVED on QB": 9, "PROVED on MB": 6, "PROVED on like sides": 3, "PROVED on RL": 9,
+JOINED = {"RL", "B9"}                                                # rows that joined at 722 and 728
+COUNTS = {"PROVED": 43, "PROVED on QB": 9, "PROVED on MB": 6, "PROVED on like sides": 3, "PROVED on RL": 9,
           "PROVED on QB and RL": 7, "PROVED on MB and RL": 3, "DEFINITION": 6, "COMPUTED-THEORIZED": 12}
 
 
@@ -42,7 +43,7 @@ def checks(mut=None):
     old = lambda s: "PROVED" if s == "PROVED on RL" else s.replace(" and RL", "")
     count = dict(collections.Counter(now.values()))
     return [
-        ("Q1 %d rows read, one verdict each" % len(rows), sorted(k for k, _ in rows) == sorted(set(now) - {"RL"})),
+        ("Q1 %d rows read, one verdict each" % len(rows), sorted(k for k, _ in rows) == sorted(set(now) - JOINED)),
         ("Q2 %d rows carry RL's label: %s; and the definition %s keeps its own" % (
             len(rl), ", ".join(sorted(rl)), ", ".join(sorted(need - rl))),
          rl == {k for k in need if now[k] != "DEFINITION"} and need - rl == {"R1"}),
@@ -50,7 +51,7 @@ def checks(mut=None):
          {k for k, v in rests.items() if "RL" in v} == rl and rests["RL"] == ["QB"]),
         ("Q4 the older label kept: %s" % ", ".join("%s %d" % kv for kv in sorted(
             collections.Counter(old(now[k]) for k in rl).items())),
-         all(old(now[k]) == w.STATUS_BEFORE_722[k] for k in now if k != "RL")),
+         all(old(now[k]) == w.STATUS_BEFORE_722[k] for k in now if k not in JOINED)),
         ("Q5 %d rows: %s" % (len(now), ", ".join("%d %s" % (v, k) for k, v in COUNTS.items())), count == COUNTS)]
 
 

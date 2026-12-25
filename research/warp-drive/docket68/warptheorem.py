@@ -240,6 +240,7 @@ O1bs, O1b: of the mean shape.
 The faces' colours are the README's direction (M, 726).  97 rows: 42 PROVED, 9 PROVED on QB, 6 PROVED on MB, 3 PROVED on
 like sides, 9 PROVED on RL, 7 PROVED on QB and RL, 3 PROVED on MB and RL, 6 DEFINITION, 12 COMPUTED-THEORIZED.]
 [Item 727: H2's words, the two faces of one object (M: 'Yes'; ONE-OBJECT-726.md).  No status moves.]
+[Item 728: B9 joins, the exact 8D form (M: 'Yes'; CORRIDOR-8D-727.md).  98 rows: 43 PROVED, the rest as at 726.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -3042,6 +3043,21 @@ CURRENT_BASIS["H2"] = ("270 (a), 273: our black-hole face and position 2's white
                        "own time "
                        "(one_surface U7); their equal mass, where position n's gravity is ours (240), by unitarity "
                        "with time-reversal symmetry (bounce_qm Q6, bounce_close C3) -- on QB")
+# [Item 728] M: "Yes" (M-ROW-8D), to a row for the corridor's exact form in all eight dimensions, the shape of 638
+# (CORRIDOR-8D-727.md, corridor_exact8.py).
+B9_ROW = ('B', "B9 any empty five-dimensional shape, set at every depth of 638's three walls, solves the classical law "
+               "of the 8D bulk, the depth ell taken as endless; its action and its area are the five-dimensional ones "
+               "times one number, (2/15) a^3; a still hole's surface gravity is the same at every depth; how the hole "
+               "ends along the walls is not covered",
+          "PROVED",
+          "item 728 (M: 'Yes').  lemmas/corridor_exact8.py L1-L4 (exact): the rule for a change of scale; Omega = 1 + "
+          "sum |w|/a linear, so its second derivatives vanish off the walls; the bulk, its constant, the walls' bends "
+          "and their pushes add up to (2/15) a^3 sqrt(g5) R5 for any g5.  Published for walls like these "
+          "(hep-th/0002076, READ).  Not covered besides the far end: ell at its real size (r_h/ell, 2e-11 to 1e-8 for a "
+          "body), our plane with matter and light on it, and the quantum step")
+LEMMAS_NOW = [r for c, n, s_, t in LEMMAS_NOW
+              for r in (((c, n, s_, t), B9_ROW) if n.split()[0] == "B8" else ((c, n, s_, t),))]
+CURRENT_BASIS["B9"] = "corridor_exact8 L1-L4, exact; M's shape of 638; the far end, ell's real size and matter left out"
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [
@@ -3291,7 +3307,9 @@ def lemma_selftests():
               "release_proof.py", "face2_hold.py", "odd_motion.py", "one_g5.py", "trip_702.py", "write_massless.py",
               "potential.py", "handover.py", "mouth_light.py",
               # item 726
-              "same_schedule.py", "bounce_clock.py", "bounce_numbers.py", "one_surface.py", "face_end.py"):
+              "same_schedule.py", "bounce_clock.py", "bounce_numbers.py", "one_surface.py", "face_end.py",
+              # item 728
+              "corridor_exact8.py"):
         mod = _load(os.path.join(HERE, "lemmas", f), "wt_" + f[:-3])
         with contextlib.redirect_stdout(io.StringIO()):
             out[f] = mod.selftest()

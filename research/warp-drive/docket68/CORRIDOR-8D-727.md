@@ -152,6 +152,8 @@ All 89, old and new, are in `GAPS-8D-727.md`, one line each.
 ## 6. Open
 
 - What changes our plane into position n's at the bounce.
+  *[Item 728 (`PLANE-AND-POLES-728.md`): by the heavy field's law as written, nothing does. Planes with our own push
+  come out. The question is now a law in which each cell's push is its own.]*
 - How the hole ends along the walls. Section 2 and two of the new gaps hang on it.
 - What the walls are made of, and whether the crossing is steady.
 - Whether the bounce itself carries over to eight dimensions, where its turn pushes on the three directions.

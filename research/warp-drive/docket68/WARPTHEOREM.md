@@ -162,7 +162,23 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 727 (the corridor in all eight dimensions).** You adopted H2's words, and asked to see the
+**Where it stands, at item 728 (our plane through the bounce; magnetic poles under two gravities).** You said yes to a
+row for the exact 8D form, and asked whether two gravities can flip a magnetic pole.
+- **Row B9 is in** (M-ROW-8D). 98 rows: 43 proved, the rest as at 726.
+- **Our plane doesn't become position n's at the bounce** (`PLANE-AND-POLES-728.md`). Planes with our own push come
+  out, with our ℓ and our G. That goes against your 226, 387, 427 and 687. The fault is in the law I wrote for the
+  heavy field at 659, which has one push for the whole bulk.
+- **What the law needs is a push that is each cell's own amount.** Whole steps would do for the law, as magnetic
+  charge has (709). They are assumed. How two unlike planes join in the corridor isn't worked out: a wall between them
+  doesn't stand still.
+- **The plane the README comes out on may face the other way,** if the field runs straight on through the bounce.
+- **No gravity changes the sign of a magnetic charge,** from one direction or two. One gravity or two can turn a whole
+  magnet over in space (`POLES-728.md`).
+- **Position n reads the opposite pole of a line that threads the corridor,** and none of the charges that fell in.
+  679 and 710 hold exactly.
+- **Put to you:** words for FACE2s, E1xs, E1x, H2txs and H2tx.
+
+**Where it stood at item 727 (the corridor in all eight dimensions).** You adopted H2's words, and asked to see the
 corridor in eight dimensions and which gaps that closes.
 - **It has an exact form there** (`CORRIDOR-8D-727.md`). Set any empty five-dimensional shape at every depth of your
   three walls (638), and it obeys the classical 8D law. No row's claim changes.
@@ -3445,6 +3461,19 @@ skeptic changed nine things.
   has no room for bits and no end along the walls, so it isn't ours.
 - **The theorem's paper was read at source** (0808.3233v2, page 2): dimension three and up.
 
+**Item 728: our plane through the bounce, and magnetic poles under two gravities** (`PLANE-AND-POLES-728.md`;
+`push_steps.py` 8/8, mutants 5/5; `plane_change.py` 11/11, 6/6; `poles.py` 32/32, 4/4; `lit_728.py` 21/21, 4/4). Three
+helpers. A skeptic read it twice.
+- **M-ROW-8D, M-PLANE-CHANGE, M-POLES-Q.** B9 joins, PROVED. No other row moved.
+- **The first draft had the join solved:** a wall across the corridor that "stays put". That was shown only for a wall
+  with no push between two like bulks. The real one is pressed along the line, and reaches the least sphere at 0.98
+  (smallest ℓ) or 0.008 (largest) of light's speed.
+- **It also had the same plane return, "as you have it at 273".** That is the board's reading (273 (a)), and the rule
+  that brings the README out (725) is the other case.
+- **The plane page had used 426's reading,** that planes with another push aren't reached. M ruled it wrong at 427.
+- **In print:** nobody has followed a wall inside a hole to its end, and no paper gives a hole's far side another
+  plane (`LITERATURE-728.md`).
+
 **Item 380: no free variables** (`lemmas/ell_fix.py` X0–X7, selftest 9/9, mutants 4/4). You said "I don't believe in
 free variables". The board reads it with your 140 ("k is dependent on our work") and 326 (find the fixing object), and
 withdraws its own word "free": ℓ is not yet fixed, which is a statement about the board, not the theory. No runs.
@@ -5224,7 +5253,8 @@ owners are in the instrument. An "s" on a row's name marks the small end's row, 
 `ROWS-720.md`): 17 rows' words and 27 rows' current basis. No status moved.]* *[And at item 721, with six more
 (M-SIX-ROWS).]* *[And at item 722, with RL and the 16 rows that
 name it (M-RELEASE-ROW).]* *[And at item 726, with M's words for
-the release and the bounce (M-WORDS-725).]* *[And at item 727, with H2's words (M-WORDS-H2).]*
+the release and the bounce (M-WORDS-725).]* *[And at item 727, with H2's words (M-WORDS-H2).]* *[And at item 728,
+with B9, the exact 8D form (M-ROW-8D).]*
 
 | clause | lemma | status | rests on | current basis |
 |---|---|---|---|---|
@@ -5276,6 +5306,7 @@ the release and the bounce (M-WORDS-725).]* *[And at item 727, with H2's words (
 | B | B6 k's ratio fixed by the work: between alike sides, k_n/k = (G_n/G)/(G5_n/G5); one half for d(n), with our G5 | proved | -- | three_rows W3: k = G/G5 between alike sides (exact), Einstein's law the bulk's exactly (C9); b6_once for 200's half; d(n)'s half eight_positions (691); the words M's since 701 |
 | B | B6' k's scale: our universe is defined by its plane's tension and its dark-energy offset (201) | definition | -- | M's definition (201): sigma_defines T1-T4, nature_rows B1-B3; position n's tension and offset its own (226, 387, 684); standing as realizable (441 (2)) |
 | B | B8 the bulk's law is Einstein's exactly: the Gauss-Bonnet coupling is zero | computed-theorized | -- | RULED-PROOF.md section 3: gb_cone C2-C5, a Gauss-Bonnet term puts one of gravity's fronts off the light cone whichever its sign; gb_alpha B2-B3 -- theorized: one light cone in the bulk too, M's 328 |
+| B | B9 any empty five-dimensional shape, set at every depth of 638's three walls, solves the classical law of the 8D bulk, the depth ell taken as endless; its action and its area are the five-dimensional ones times one number, (2/15) a^3; a still hole's surface gravity is the same at every depth; how the hole ends along the walls is not covered | proved | -- | corridor_exact8 L1-L4, exact; M's shape of 638; the far end, ell's real size and matter left out |
 | B | B7 formation: before the opening the positions are joined with no horizons: through the bulk within one universe, by entanglement between universes (686, 689) | computed-theorized | -- | RULED-PROOF.md section 1: b7_geometry G1-G5 within one universe (282 (2)); b7_join J1-J4 between universes, where the join needs no horizon (exact) and the bulk's quiet states share across one (exact; READ) -- theorized: that ours is in such a state, M's 686 |
 | I | I1 the passage is N bits of entanglement | computed-theorized | -- | RULED-PROOF.md section 2: axioms and i2_capacity I2a with H1 for the most the throat can share; whole_write W1 for the N bits it does share -- theorized: that what falls in is shared beforehand (137, 100, 140, 689) |
 | I | I2 the README's N bits within the capacity bound as READ | proved | -- | i2_capacity: within the capacity bound (READ); no signal faster than light (relativity U5) |

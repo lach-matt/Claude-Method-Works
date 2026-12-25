@@ -329,6 +329,9 @@ sources has one line.
 - **88.** What changes our plane into position n's (new). **NEW GAP**: a plane's push is constant along it, and our
   plane runs through the hole. So beyond the bounce the shape has our ℓ and our G. M's 226, 387 and 684 want position
   n's own (2 (b)).
+  *[Item 728 (`PLANE-AND-POLES-728.md`): the gap is in the heavy field's law, whose push is a constant. If each cell's
+  push were its own amount, two unlike planes would still have to join in the corridor, which isn't worked out.
+  Melting isn't a way.]*
 - **89.** The last hole (new). **NEW GAP**: I3s ends at 2.91 l5 with 176 bits. There the hole is only 0.5 to 1.9 times
   as wide as a. By the bulk's own smallest length it is 120 to 940 bits (computed).
 

@@ -40,6 +40,9 @@ doubles, from 8.24 to 16.5 μm. That is k_R = k_L/2, which is what you chose at 
 Since 684 the row hadn't held as worded, because position n needn't share anything with us. **For d(n) it holds again,
 as written.**
 
+*[Item 728 (`PLANE-CHANGE-728.md`): in the heavy field's law this is the whole law times a quarter: the field half as
+heavy, the plane twice as thick, its strength an eighth. The law as written doesn't give it.]*
+
 **The mouth doesn't notice (computed, exact).** A person's README makes a hole far smaller than ℓ. Its size and its
 energy go by the bulk's gravity alone, so they are the same on both sides. At 239 the cypher program chose the case
 where one README has one energy on both sides, and took that to need our G. At the small end it needs only our bulk's.
