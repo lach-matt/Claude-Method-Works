@@ -12,7 +12,8 @@ is STROKE-755.md.  Own code.  Units: hbar = c = 1; n = 4.14e27 quanta (752); a c
      behind.  So for n of them d has to be under 1e-14.  Out of step by D, the most that gets over is g^2/(g^2 + D^2/4).
   K3 (exact, checked by running it) A SWEPT PASSAGE.  The step between the two places is swept from one side to the
      other while the tie rises and fades: 1 - T = sech^2(pi B tau/2), at B = 2 g.  It asks for no fine timing.  To have
-     not one quantum left behind takes B tau of 21, some ten times the time of the half-turn.
+     not one quantum left behind takes B tau of 22.1 for a chance of 99 in 100 (at 21 it is only 69), some ten times
+     the time of the half-turn.  [Item 757: the collaboration worked this chance; our first word was "21".]
   K4 (exact, by running it) INSIDE A HOLE THE WAY THROUGH IS A MOMENT.  A wave whose beat changes in time in any way
      keeps |over|^2 - |stirred up|^2 = 1.  Nothing of it can be turned back.  It can only be added to.
   K5 (computed) M'S NUMBERS AS A TENSION BETWEEN TWO PLANES.  The corridor needs the pull 3/(8 pi G5 r^2) for each area.
@@ -68,9 +69,10 @@ def k3(mut):
         want = 1 / math.cosh(math.pi * Bt / 2) ** 2 if mut != "K3" else 1 / math.cosh(math.pi * Bt) ** 2
         ok = ok and abs(left - want) < 1e-6 + 1e-3 * want; rows.append("%g: %.1e" % (Bt, left))
     rough = two(lambda t: 1.1 * 2.0 / math.cosh(t), lambda t: 4 * math.tanh(t), -22, 22)
-    Bt = math.log(4 * N) / math.pi
-    return ok and 20 < Bt < 22 and rough < 5e-3, "left behind at B tau = %s; a tie ten in 100 too strong leaves %.0e; "\
-        "for n quanta B tau = %.1f" % ("; ".join(rows), rough, Bt)
+    whole = lambda x: math.exp(N * math.log1p(-1 / math.cosh(math.pi * x / 2) ** 2))
+    Bt = math.log(4 * N / -math.log(0.99)) / math.pi
+    return ok and abs(whole(Bt) - 0.99) < 1e-6 and abs(whole(21) - 0.69135) < 1e-5 and rough < 5e-3, "left behind "\
+        "at B tau = %s; a tie ten in 100 too strong leaves %.0e; all n over: %.0f in 100 at B tau = 21, 99 in 100 at %.1f" % ("; ".join(rows), rough, 100 * whole(21), Bt)
 
 
 def k4(mut):
