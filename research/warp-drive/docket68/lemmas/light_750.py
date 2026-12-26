@@ -15,13 +15,16 @@ Units: c = hbar = 1, the throat's radius w = 1, energies in E = 3 pi w^2/(8 G5),
      nought on balance.  For all of E in a write k is about 1: the pull of an empty hole.
   L4 (exact) THE THROAT'S TENSION.  Where a round way is least wide something runs along it with 2 E/r of tension,
      whatever the clocks do there: the same sum as at a cold face.
-  L5 (exact, first look) THE LOCK.  A throat of fixed width with our mouth weightless and theirs at E.  Light goes in,
-     ours grows and theirs shrinks.  No face until the last of it is in.  The two clock rates at the throat add up to
-     the same always, so theirs ends at nought just when ours is at E.  What is below nought at the throat stays -2 E.
+  L5 (exact, first look) THE LOCK.  A throat of fixed width with our mouth weightless and theirs just short of E.  Light
+     goes in, ours grows and theirs shrinks, and neither has a face.  The two clock rates at the throat add up to the
+     same always, so theirs ends at nought just when ours has got what theirs had.  Below nought at the throat: -2 E or
+     a little more, kept all the way.  If theirs were at E in full, its first quantum would stand still at the throat.
   L6 (exact) WHAT THE LOCK DOES TO COLOUR.  Each quantum comes out with its colour times (their rate)/(our rate): from
      nought to without end.  A wider throat is gentler and costs more.
   L7 (computed) THE LAST QUANTUM'S DELAY: sums over the ray, against a write; and how near to the end the throat's own
      push stays under one per l5.
+  L8 (exact) THE THROAT'S OWN PUSH, that keeps its width, has to follow the README: it goes as rate1 + 1/rate1 on each
+     side, least half way, without end at the ends.
 """
 import argparse
 import math
@@ -124,17 +127,29 @@ def l5():
     same = sp.simplify(weighs + 2 * (q1 + q2)) == 0
     #  light goes by the shell without touching it: one energy e in the shell's own clock, so ds1 = e q1, ds2 = -e q2
     keeps = sp.simplify(sp.diff(weighs, s1) * q1 - sp.diff(weighs, s2) * q2) == 0
-    #  quantum by quantum
-    n, u1, u2, got = 200000, 0., 1., 0.
+    #  quantum by quantum, d short of full at either end
+    n, d = 200000, 1e-3
+    u1, u2, got = 0., 1. - d, 0.
+    C = 1 + math.sqrt(d)
+    e_in, off, faces = (1. - d) / n, 0., 0
     for i in range(n):
-        e_in = 1. / n
-        p1 = math.sqrt(1 - u1 - e_in / 2)
-        p2 = 1 - p1 if MUT != "colour" else 1.
-        e_out = e_in * p2 / p1
+        e_out = e_in * math.sqrt(1 - u2 + e_in / 2) / math.sqrt(1 - u1 - e_in / 2)
+        if MUT == "colour":
+            e_out = e_in
         u1, u2, got = u1 + e_in, u2 - e_out, got + e_out
-    ok = empty and same and keeps and abs(u1 - 1) < 1e-9 and abs(u2) < 5e-3 and abs(got - 1) < 5e-3
-    return ok, "empty outside both; at the throat %s E, kept as light goes by; ours 0 to %.3f E, theirs 1 to %.3f E," \
-        " %.3f E came out" % ("-2 (rate1 + rate2)", u1, u2, got)
+        off = max(off, abs(math.sqrt(1 - u1) + math.sqrt(1 - u2) - C))
+        faces += u1 >= 1 or u2 >= 1
+    ok = empty and same and keeps and off < 2e-3 and not faces and abs(u2) < 3e-3 and abs(got - (1 - d)) < 3e-3
+    #  light leaves theirs at dr/dt = 1 - m/r^2, m all that theirs weighs before it goes: where it is after 30 clocks
+    far = []
+    for m in (1., 1 - d):
+        r_, h = 1., 1e-3
+        for _ in range(30000):
+            r_ += h * (1 - m / r_**2)
+        far.append(r_)
+    ok = ok and far[0] == 1 and far[1] > 20
+    return ok, "empty outside both; at the throat -2 (rate1 + rate2) E, kept as light goes by; ours 0 to" \
+        " %.3f E, theirs %.3f to %.3f E, %.3f E came out, no face at any time" % (u1, 1 - d, u2, got)
 
 
 def l6():
@@ -177,9 +192,26 @@ def l7():
         " push stays under one per l5 until %.0e of E is missing" % (late, smooth, least)
 
 
-CHECKS = [("L1", l1), ("L2", l2), ("L3", l3), ("L4", l4), ("L5", l5), ("L6", l6), ("L7", l7)]
+def l8():
+    r, q = sp.symbols("r q", positive=True)
+    f = 1 - (1 - q**2) / r**2
+    push = 2 * sp.sqrt(f) / r + sp.diff(f, r) / (2 * sp.sqrt(f))     # 8 pi G5 w times the push of one side
+    if MUT == "push":
+        push = 2 * sp.sqrt(f) / r
+    side = sp.simplify(push.subs(r, 1))
+    # the same from work done: d(energy) = -push d(room)
+    s0 = -3 * sp.sqrt(f) / r
+    book = sp.simplify((-sp.diff(s0 * r**3, r) / (3 * r**2)).subs(r, 1))
+    ok = sp.simplify(side - q - 1 / q) == 0 and sp.simplify(book - side) == 0
+    total = lambda q1: 1 + 1 / q1 + 1 / (1 - q1)
+    ok = ok and total(.5) == 5 and total(.5) < total(.4) and total(.01) > 100
+    return ok, "push of a side %s; both together %.0f half way, %.0f with a tenth of the rate left, %.0f with a" \
+        " hundredth" % (side, total(.5), total(.1), total(.01))
+
+
+CHECKS = [("L1", l1), ("L2", l2), ("L3", l3), ("L4", l4), ("L5", l5), ("L6", l6), ("L7", l7), ("L8", l8)]
 MUTANTS = [("dip", "L1"), ("free", "L2"), ("glow", "L3"), ("throat", "L4"), ("colour", "L5"), ("gentle", "L6"),
-           ("slow", "L7")]
+           ("slow", "L7"), ("push", "L8")]
 
 
 def run():

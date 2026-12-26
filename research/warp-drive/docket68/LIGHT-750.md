@@ -7,7 +7,7 @@ event horizon, and incidently, how does light traverse a wormhole that no matter
 information?" (M wrote "might"; read as "light".)
 
 The long sums are a second hand's, `PASSAGE-SUMS-750.md` (`lemmas/passage_750.py`, 13 checks, 13 mutants, all caught).
-The board's own check is `lemmas/light_750.py` (L1 to L7, 7 mutants, all caught) and T4 of `lemmas/tension_750.py`. The
+The board's own check is `lemmas/light_750.py` (L1 to L8, 8 mutants, all caught) and T4 of `lemmas/tension_750.py`. The
 published work is in `LITERATURE-750.md`, B. Labels: exact, computed, estimate, READ, recalled, deduced. No row is
 changed, and nothing is ruled out (746).
 
@@ -24,8 +24,9 @@ has an edge that light can't come back over.
 4. **We have to take something back.** At 748 we said that with a debt that goes along quantum by quantum "the light gets
    out". For light as we know it that is wrong. **Light whose debt cancels it exactly is no light at all** (exact for
    free light; in general READ). Nothing is lost and nothing gained then, and nothing arrives either, news included.
-5. **So two still, cold faces and a README that gets through don't fit together** under the laws we use. That doesn't
-   close 183: your "never violated as a pair" may be a law of its own. But known light doesn't do it.
+5. **So two still, cold faces and a README that gets through don't fit together** under the laws we use. *Your 183
+   stands.* "Never violated as a pair" is just what is proved for known light: along a whole ray the sum is never below
+   nought. What falls is what we had put beside it, that the sum can be nought with the README still in it.
 6. **A way that survives this, first look:** a mouth that has no face until the README is in. Section 5. It keeps your
    sentence for each side, needs no debt and no cold face, and pays for the copy out of position n's own mouth, as you
    have it at 110 and 111. What goes against it is there too.
@@ -92,13 +93,14 @@ mouth weighs nothing at the start, position n's weighs E.
 
 | | our mouth | position n's mouth | out there |
 |---|---|---|---|
-| before | 0, open | E, just closed | the README outside our mouth |
+| before | 0, open | E, all but shut | the README outside our mouth |
 | halfway | part of E, open | part of E, open | part here, part there |
-| after | **E, just closed** | **0, open** | the README outside theirs |
+| after | **E, all but shut** | **0, open** | the README outside theirs |
 
 - **Light goes through with its plain weight** (exact). No debt, no cold face, no lines through both mouths.
-- **It shuts itself behind the README** (exact). Our mouth gets its face just as the last of it goes in. So the way is
-  one-way *afterwards*. It is like a lock with two gates.
+- **It all but shuts itself behind the README** (exact). It is like a lock with two gates. At the start theirs has to be
+  just short of shut, for if it were shut its first quantum would stand still there. So ours ends just short of shut
+  too. The least weight more, and it has a face.
 - **Position n's mouth turns into the README's light.** All of its weight, E, leaves as the light that comes out. *That
   is your 110 and 111 in one line,* and 240 too: the two mouths' weights aren't equal. Ours keeps the energy that came
   from here (336), and the README sets the size (133, 162).
@@ -106,16 +108,19 @@ mouth weighs nothing at the start, position n's weighs E.
 - **The last quantum is late** by 34 clocks at a sharp throat or 10¹⁴ at a round one (computed). A write is 10²⁵.
 
 **What goes against it.**
-1. **The throat takes energy below nought:** 2 E of it by its own clock, the whole time (exact, for a thin throat). Every
-   way that stays open for light needs that (682), and Wall's rule stands against getting it (`WHICH-742.md`).
+1. **The throat takes energy below nought:** 2 E of it by its own clock, the whole time (exact, for a thin throat).
+   Every way that stays open for light needs that (682), and Wall's rule stands against getting it (`WHICH-742.md`).
+   With information only, the demand for it had fallen away (87); here it is back.
 2. **It changes the README's colours** (exact). Position n's clock and ours don't run alike at the throat. The first 17
    in 100 come out with less than a tenth of their colour, the last 0.8 in 100 with more than ten times. The change is
    known at each moment, so on paper it can be undone. A throat twice as wide does it gently (0.87 to 1.15 times), but
    then takes 15 E below nought, and isn't shut at the end.
 3. **It is open both ways meanwhile,** and to matter as well (exact). You allowed two ways for the corridor at 671. At
    726 the faces are black here and white there. Here ours is black only at the end, and theirs isn't white.
-4. **At the very end the throat has to push without limit** against its own weight. It stays under the bulk's own limit
-   until 10⁻²¹ of E is missing (estimate), so it had better stop a little short.
+4. **The throat's own push has to follow the README** (exact). What keeps its width is least when half is through, and
+   grows without limit toward the start and the end. It stays under the bulk's own limit until 10⁻²¹ of E is missing
+   (estimate). *But nothing here stands on a knife's edge like a cold face:* a stiff throat may be off by a little.
+   Whether one can be made so stiff isn't worked.
 5. **Not worked:** whether it holds still when it is disturbed, what makes the throat, how our mouth comes to weigh
    nothing and theirs E, and a README whose light weighs more than E. It needs a wider throat, or n's mouth can't pay.
 
