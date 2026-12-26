@@ -4,7 +4,7 @@
 M, 750: "Continue, and work out where the tension comes from"; "in a one way corridor, nothing from position n should
 be lost, and we should gain nothing other than quantum field information that adjusts for the potential absence of the
 geometry leaving our spacetime"; and how light passes a black mouth, and a wormhole that no matter can.  The page is
-TENSION-750.md.  Own code; the rule at a face is cold_748.py C1.
+TENSION-750.md, and for T4 LIGHT-750.md.  Own code; the rule at a face is cold_748.py C1.
 
 Units: hbar = c = 1; r the mouth's radius; five dimensions.  E(r) = 3 pi r^2/(8 G5), S(r) = 2 pi^2 r^3/(4 G5), the heat
 of an empty mouth T0 = 1/(2 pi r).
@@ -18,6 +18,7 @@ of an empty mouth T0 = 1/(2 pi r).
   T4 (exact) THE BOOKS OF EACH UNIVERSE.  A quantum W goes from outside our mouth into it, and out of theirs.  What each
      universe weighs from far off stays: it is the mouth's weight that shifts.  With a debt made here and sent along,
      W stays here outside, both mouths keep their weight, and what comes out there weighs nought on balance.
+     (With ordinary light that is no light at all: light_750.py, L1.)
 """
 import argparse
 import math
