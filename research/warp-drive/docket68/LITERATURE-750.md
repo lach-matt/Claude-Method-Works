@@ -19,6 +19,8 @@ mouth's radius. *Heat* of a face = ħc·k/(2πr), k its pull, 1 for an empty hol
   all (Witten, for the whole energy). *By us (S9):* at a face that is still and cold **for ever**, light with its full
   debt is no light. Doors left: a face that lasts only a while (B2); a mouth that starts below its cold weight [rec];
   sides that touch (closed here); another law, such as M's "never violated as a pair".
+  *[The board: the sum of exactly nought was in the board's question at 183. At 318 M left it "For the math", and the
+  record has it since as never below nought on every classical ray (`LIGHT-750.md`, 0.6).]*
 - **0.5. No energy, no message, but for one way.** Bousso 2016: the news is "at most of order EΔt/ħ". From his eq. 19
   with E = 0 (by us, S8): at most as much as the words have *less* sharing with the rest than emptiness has. *A
   weightless message has to be written in the sharing, and uses it up.* Over a whole ray even that is nought.

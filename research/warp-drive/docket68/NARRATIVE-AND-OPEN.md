@@ -418,6 +418,17 @@ each carries. For each, what is missing is named, and so is what would supply it
    What keeps them cold while the README goes through is a debt that goes along, as much below nought with each
    quantum of light: M's pair of 183. Zeno describes how a mouth looks from outside and breaks by the runner's own
    clock; a cold mouth is his slowest race.]*
+
+   *[Item 750 (`TENSION-750.md`, `LIGHT-750.md`): every still, round opening has the same sum to fill, twice the
+   README's energy for each mouth radius. At a cold edge or a throat a tension has to fill it, and the best thing for
+   that is M's own: opposite charges with one line between them, there from the start (679, 709, 710). At an empty
+   hole nothing draws, and heat times shared bits stands in its place, which is the nearest to M's 740. M is right
+   about the two sides: each universe keeps its weight, and only the mouths' shifts. One step of 748 is taken back:
+   for light as we know it a debt that cancels the light exactly leaves no light at all (and M's 190 says as much:
+   "Information is energy"), so two still, cold faces and a README that gets through don't fit together. A mouth with
+   no face until the README is in needs no such debt, but it needs energy below nought at an ordinary throat, where
+   only the bounce of 273 has a place for that (318), and a thin throat runs off in a clock unless something steers
+   it.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

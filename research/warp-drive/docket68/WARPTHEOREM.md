@@ -163,7 +163,31 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 749 (the glow and the horizon, one face or two, what keeps both faces cold, Zeno, the side
+**Where it stands, at item 750 (where the tension comes from, nothing lost and nothing gained, how light gets
+through).** You asked us to work out where the tension comes from. You corrected us: nothing from position n is lost,
+and we gain nothing but quantum field information. And you asked how light passes a horizon, and a wormhole that no
+matter can.
+- **Every round opening needs the same pull along it,** twice the README's energy for each mouth radius. An empty hole
+  is the one that doesn't: there heat times shared bits stands in the place of the pull. That is the nearest we get to
+  your 740.
+- **What pulls at a cold mouth or a throat is best had from your own 679, 709 and 710:** opposite charges, always in
+  pairs, with one line between them, there from the start. The sharing goes with the line. By the laws we have it
+  isn't what pulls. And we have far too few such lines.
+- **Nothing is lost there and nothing gained here.** You were right, and it is exact for each universe as a whole.
+  Only the two mouths' weights shift.
+- **A horizon bars only the way out.** So light goes in freely. But no shape we have bars matter. The difference is
+  the price: matter costs its rest energy at least, and light has no least price. "No matter" stays your rule about
+  the README.
+- **One step of 748 is taken back.** Light whose debt cancels it exactly is no light, for light as we know it, and
+  brings no news. Your 190 says as much: "Information is energy". So that doesn't get the README through two still,
+  cold faces. Your 183 stands as the math settled it at 318: on every ordinary ray the sum is never below nought, and
+  what is below nought sits only where the bounce turns.
+- **A mouth with no edge until the README is in, first look.** It needs no debt and no cold face, and the books come
+  out. But it needs energy below nought at an ordinary throat, against your 183, and only your bounce has a place for
+  that. And the throat runs off in a clock unless something steers it. It stays on the table, no better placed than
+  the others.
+
+**Where it stood, at item 749 (the glow and the horizon, one face or two, what keeps both faces cold, Zeno, the side
 and the whole).** You asked whether the glow can be the event horizon, or particles deflecting off a dense stream of
 mass there. And you ruled that the five readings and the cold bounce stay on the table, and nothing is ruled out yet.
 The one face seems to you to be it, and to be two faces that look like one. You asked what keeps both faces cold, to
@@ -3706,6 +3730,26 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Item 750: where the tension comes from; nothing lost and nothing gained; how light gets through** (`TENSION-750.md`,
+`LIGHT-750.md`; `tension_750.py` 4/4, mutants 4/4; `light_750.py` 10/10, 10/10; `tension_sums_750.py` 13, 13 mutants;
+`passage_750.py` 13, 13; `lit_750.py` 9, 9; `check_750.py` 9, 9):
+- **M-TENSION-SOURCE, M-NOTHING-LOST-NOTHING-GAINED, M-HOW-LIGHT-PASSES-Q (750).** Carried as M's. No row and no
+  status changes. 99 rows, 44 proved.
+- **The sum to fill** (exact, round, still, Einstein's law): F + T dS/dx = dE/dr = 2 E/r = 3π r c⁴/(4G₅) at an edge.
+  The draw at any still round sphere is F = (2 E/r)(1 − R′² − r R′A′): all of it at a throat, none round an empty
+  hole.
+- **For each shared bit** 3 ln2/(2π) = 0.331 ħc/r² (exact), and no bit has a pull of its own: F goes as r, the bits as
+  r³.
+- **The magnetic charges that would make a mouth cold:** 1.4 × 10¹⁷ or 3.6 × 10¹⁸ with 676's own law, and not 3.4 ×
+  10¹³. Their lines weigh 2 × 10⁴ or 6 × 10⁵ E outside. The law gives out before that (estimate).
+- **A full debt is nothing** (exact for free light at a still, cold face; for light that interacts proved in flat
+  space, READ, and deduced here): a state that surely holds a quantum weighs at least its energy. All N bits cost 0.12
+  to 0.37 E at the least with the tracks there are (the bound recalled).
+- **A throat with no face** (thin shell, first look): √(1 − s₁) + √(1 − s₂) stays the same while light goes by, s
+  being the mouths' weights in E, so (0, 1) goes to (1, 0), just short at either end; −2 E at the shell by its own
+  clock; colour out over colour in is the ratio of the two rates (exact). Along each ray the sum is −3 ∫(R′/R)²
+  (exact). At light's own stiffness it runs off e-fold in 0.71 clocks (computed).
 
 **Items 745 to 749: is the glow the event horizon; what is on the table; one face or two; what keeps both faces cold;
 Zeno; the side and the whole** (`HORIZON-GLOW-745.md`, `ON-THE-TABLE-746.md`, `TWO-FACES-747.md`, `COLD-748.md`,

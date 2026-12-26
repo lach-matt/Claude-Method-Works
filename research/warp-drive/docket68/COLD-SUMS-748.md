@@ -20,6 +20,8 @@ clocks a pull does no harm while kT is under some 64 (READ, `WHICH-742.md`): k b
 4. **The amounts are huge.** Magnetic lines on our plane, the best holder: 3.4 × 10¹³ Dirac steps. In the record a
    magnetic pole weighs 454 TeV (READ, `WEIGHT-677.md`). This field tears such poles out of nothing in pairs, without
    any wait, and the lines snap (estimate). They would have to weigh 3.5 × 10⁹ GeV (small) or 1.4 × 10⁸ GeV (large).
+   *[Item 750 (`TENSION-SUMS-750.md`, 0.4): 3.4 × 10¹³ takes our plane as stiff. By `lemmas/FIELD-PROOF.md`, P3, it is
+   1.4 × 10¹⁷ or 3.6 × 10¹⁸, with 2 × 10⁴ or 6 × 10⁵ E outside (computed), and the law gives out before that.]*
 5. **By itself a mouth with lines gets cold on our side only.** With real electrons it stops 20 to 23 powers of ten too
    warm (estimate). Position n's mouth sends out no glow, so nothing cools it (deduced).
 6. **What makes a face cold doesn't hold a throat.** Lines and strings add nought along the README's rays (exact). The
@@ -98,6 +100,7 @@ Energy above cold is cEk²: c = 1/4 for lines in the bulk, 1 for strings (exact)
   turned at n would fit, but then both mouths grow, and the pile sits inside our face (deduced).
 - **(iii)** The net weight on its way may average 10⁻⁵⁵ to 10⁻⁴⁸ E at the most, far under one quantum (computed). So it
   has to go along quantum by quantum. *Which state of light does that: closed here, not read.*
+  *[Item 750 (`LIGHT-750.md`, 4): with ordinary light a net weight of nought means that nothing went through.]*
 - **(iv)** if each mouth has its own size (assumed). Theirs is at nought just as E is out, as 390 asks. *Flatter faces*
   would bear the move, but only if flat to some 27 to 34 orders (estimate).
 

@@ -135,6 +135,9 @@ empty hole of that size. Twice that for one who rides along. Times one beat of t
 - *That is a likeness of sizes, and no more.* We had first written that it is just what turns the README round. It isn't
   shown. The README's light goes the same way along the corridor before and after. What turns is whether its spheres
   shrink or grow.
+  *[Item 750 (`TENSION-750.md`, 1): it is the same sum at every still round opening, a throat or an edge: 2 E for each
+  mouth radius. At an empty hole nothing draws, and heat times shared bits stands in its place. That is the nearest to
+  your 740.]*
 - *It isn't the planes' own tension* (740, and the numbers say so too; P8). Across so small a hole the plane's own is
   2 × 10⁻⁸ of it at the smallest ℓ, and 3 × 10⁻¹¹ at the largest.
 - *In print there is one case of tension that turns into motion,* without gravity: two planes joined by a wide neck

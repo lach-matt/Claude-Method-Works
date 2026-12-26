@@ -94,6 +94,8 @@ field on the face, squared and summed (R = 2 against 3: 3.7e-4 g^2 for l = 0, 1.
   is 1.2e-14 and the far face lasts 3e15 clocks; it may lag 3e-24 clocks, 4e-15 l5 (estimate). It has to be one with the
   light: a law, or something in the same light, share for share, as charge can be (recalled; not worked here). *Not
   looks, and not the face's own cooling. Not a holder that depends on where the README is:* it would be a watcher.
+  *[Item 750 (`PASSAGE-SUMS-750.md`, 0.5): 3e-24 clocks is for lags that all go one way. If they even out, a face
+  stands far more.]*
 
 **For M, in plain words.** Zeno is right by the far clock, wrong by the runner's. At a cold face each half takes longer
 than the last, and that is what the README needs. Watching won't make a face cold, for looking warms it. But turn his

@@ -60,6 +60,8 @@ You're right that this isn't a bare rule, and I shouldn't have called it one.
 - **You then changed what travels.** At 30, "Information only". At 35, "We assumed 1 meter, but that was for moving
   matter instead of information". With no mass crossing, the demands for exotic matter fell away (87).
 - **So the rule is a result.** A body's README makes a hole of 3 × 10⁻¹⁶ metres that weighs 19 kg.
+  *[Item 750 (`LIGHT-750.md`, 3): still so. No shape found bars matter by itself. It costs at least its rest energy,
+  and light has no least price.]*
 
 **It still stands for any object** (computed; estimate).
 - Not even a proton fits. It is two and a half times as wide as that hole.

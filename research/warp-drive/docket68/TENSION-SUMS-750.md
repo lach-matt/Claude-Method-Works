@@ -27,7 +27,9 @@ hold, its area over 4G₅. *l5* is the bulk's least length. Pairs of figures are
 - **Empty hole:** heat × room gives all. **At k** it gives the part k, and matter 1 − k. **Cold:** matter gives all.
 - **At a throat,** a least sphere, the room gains nothing. There matter gives all, warm or cold. (An empty
   bridge's throat is the face itself, and falls under the line above.)
-- *So your 740 is right for the still bridge of 282, to the last figure.* But nothing gets through that one.
+- *So your 740 is right for the still bridge of 282, to the last figure.* But nothing gets through that one. *[The board:
+  too strong. At an empty hole nothing draws. Heat times room stands in the place of the tension, which is near to 740
+  and no proof of it (`CHECK-750.md`, 6).]*
 ## 2. How much for each bit (T2 to T4)
 - 2 E/r_h over 2.5 × 10²⁸ bits is **3 ln2/(2π) = 0.331 ħc/r_h² a bit** (exact, at every size).
 - **No bit has a tension of its own** (exact). Tension goes as r_h and bits as r_h³. Twice the bits need 1.26 times the

@@ -31,6 +31,9 @@ of force.
    holder is. **That is your 183.** The board had shown then that a mouth of fixed size takes in no energy on balance,
    so the README's light has to be cancelled ray by ray, and asked whether your "never violated" (117, 120) allows such
    a pair. You said: "Yes: never violated as a pair". This page comes to the same place by another road.
+   *[Item 750 (`LIGHT-750.md`, 4): "and the light gets out" is wrong for light as we know it. Light whose debt cancels
+   it exactly is no light at all, and nothing arrives. The record had this at 188. That nothing changes at either
+   mouth is right. Your 183 stands as the math settled it at 318: never below nought on any ordinary ray.]*
 6. **Side and whole (749).** 10²⁸ is one side's room for bits. 10⁴⁷ is how finely the balance has to be set. Those are
    two kinds of number, and we had mixed them up. Section 4.
 
@@ -70,6 +73,10 @@ as ρ, warm or cold.
 
 - **What the holders weigh goes against your 133.** A mouth held cold by lines weighs and pulls as 2 E, not E (exact).
   Strings weigh 2 E for each mouth radius they run.
+  *[Item 750 (`TENSION-750.md`, 3): the count of magnetic charges in the table took our plane as stiff. By the law of
+  676 it is 1.4 × 10¹⁷ or 3.6 × 10¹⁸, those lines weigh 2 × 10⁴ or 6 × 10⁵ E outside, and that law gives out before
+  then (estimate). How strong the electric strings of your bulk are is worked now: 4 × 10¹⁷ or 3 × 10¹³ newtons
+  each.]*
 - **In print the only way found to keep two mouths cold is the first one:** the same magnetic lines through both (READ:
   Maldacena, Milekhin and Popov 2018). There too one quantum with a wave of the mouth's size "is expected to turn the
   wormhole into two black holes" (READ: Mondal and Sadhukhan 2025).
@@ -85,7 +92,7 @@ as ρ, warm or cold.
 | nothing else changes | gets a pull: 0.5 after 1 E | no face from the first quantum on | for 4 × 10⁹ to 6 × 10¹⁰ clocks |
 | the holder grows in step | it can't, unless what brings the new lines brings the same debt (exact, for lines). And a face that moves has a pull | shrinks; at 2 E there's nothing left of it | 10⁻¹³ to 10⁻¹¹ of it |
 | a law that is cold at every weight | grows, the same | shrinks to nought at 1 E | the same |
-| **as much below nought goes with it** | **nothing changes** | **nothing changes** | **yes** |
+| **as much below nought goes with it** | **nothing changes** | **nothing changes** | yes *[item 750: no, for light as we know it]* |
 | our mouth starts *below* its cold weight, with no face at all, and fills up | no pull, and not black until the end | not worked | on paper yes. **Not worked** |
 
 - **The rays always get through, in order and colour** (exact, round). What ends the way out is what piles up at a face
@@ -93,7 +100,9 @@ as ρ, warm or cold.
 - **The last row is the way in print** (`LITERATURE-748.md`, A2). A mouth below its cold weight has no face, so nothing
   piles up, and light goes through with its weight until the margin is used up. For us the margin would be all of E.
   *Against it:* it takes energy below nought inside, our mouth isn't black until the end, and the way is open both ways
-  meanwhile. At 671 you allowed that for the corridor.
+  meanwhile. At 671 you allowed that for the corridor. *[Item 750 (`LIGHT-750.md`, 4 and 5): in the fourth row "yes" is
+  wrong for light as we know it. The last row has had a first look. The books come out, but it needs energy below nought
+  at an ordinary throat, and a thin throat runs off in a clock unless something steers it.]*
 - **Other ways round were tried and don't work** (the skeptic): charge or spin that goes along, pieces with long rests
   between them, a face let go and taken up again, light let in from close to the face.
 - **The net weight on its way may be no more than 10⁻⁴⁸ to 10⁻⁵⁵ of E.** That is far under one quantum. So it can't be
@@ -135,3 +144,6 @@ can pull like that is item 750.) Lines of force are the right kind of thing, and
 have. To *keep* both faces cold while the README goes through, the README mustn't weigh anything on balance. Every
 quantum of it has to go in with its own debt. You allowed that pair at 183. And at 750 you said the same from the other
 side: nothing is lost there, and nothing is gained here.
+
+*[Item 750: the debt doesn't do it with light as we know it. What the tension is and who pays it is in
+`TENSION-750.md`, how light gets through in `LIGHT-750.md`.]*

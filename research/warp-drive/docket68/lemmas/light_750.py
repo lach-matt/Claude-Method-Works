@@ -10,11 +10,13 @@ Units: c = hbar = 1, the throat's radius w = 1, energies in E = 3 pi w^2/(8 G5),
   L1 (exact) A SUM OF NOUGHT IS NOTHING.  Free light: whatever goes along, a state in which one quantum of energy e is
      surely there weighs e or more, and the chance of finding it is at most (weight on balance)/e.  Random states and
      one squeezed one, whose light is below nought in places and above it on balance.
-  L2 (the bound recalled) WHAT N BITS COST at the least in a write, against what a cold face stands.
+  L2 (both bounds recalled) WHAT N BITS COST at the least in a write, with as many tracks as bits and with the tracks
+     there are, against what a cold face stands.
   L3 (exact sum, the glow recalled) THE PULL THAT PAYS.  An edge of pull k lets k^2/(48 pi) a clock and track go by at
      nought on balance.  For all of E in a write k is about 1: the pull of an empty hole.
-  L4 (exact) THE THROAT'S TENSION.  Where a round way is least wide something runs along it with 2 E/r of tension,
-     whatever the clocks do there: the same sum as at a cold face.
+  L4 (exact) THE DRAW ALONG THE WAY at any still round sphere is (2 E/r)(1 - R'^2 - r R' A'), R' how fast the way
+     widens, A the clocks.  At a throat it is 2 E/r, whatever the clocks do.  At an empty hole it is nought everywhere,
+     its edge too: there heat times room fills the sum, and nothing draws.
   L5 (exact, first look) THE LOCK.  A throat of fixed width with our mouth weightless and theirs just short of E.  Light
      goes in, ours grows and theirs shrinks, and neither has a face.  The two clock rates at the throat add up to the
      same always, so theirs ends at nought just when ours has got what theirs had.  Below nought at the throat: -2 E or
@@ -25,6 +27,12 @@ Units: c = hbar = 1, the throat's radius w = 1, energies in E = 3 pi w^2/(8 G5),
      push stays under one per l5.
   L8 (exact) THE THROAT'S OWN PUSH, that keeps its width, has to follow the README: it goes as rate1 + 1/rate1 on each
      side, least half way, without end at the ends.
+  L9 (exact, linear, thin and round) IT DOESN'T STAY PUT.  A little off, the throat runs away unless its push answers by
+     more than 7/3 times its density's change.  With light's own stiffness, 1, it runs off e-fold in 0.71 clocks.
+     Checked by running the shell's own equation of motion.
+  L10 (exact; the record's own since 318, pair_math.py P1) ITS RAYS ARE BELOW NOUGHT. Light that goes in closing up
+     and comes out opening: what it meets adds up to -3 times the sum of (R'/R)^2 along the ray, below nought whatever
+     the shape. Tried on two shapes, against Einstein's tensor.
 """
 import argparse
 import math
@@ -74,8 +82,10 @@ def l2():
     if MUT == "free":
         cost = [c * 1e-30 for c in cost]
     short = [c / (s * E) for c, s in zip(cost, STANDS)]
-    return min(short) > 1e20, "all N bits cost %s hbar c/r_h; a cold face stands that / %s" % (
-        ", ".join("%.2g" % c for c in cost), ", ".join("%.0e" % s for s in short))
+    have = [3 / PI * (N * math.log(2))**2 / (T * n) / E for T, n in zip(WRITES, (15800, 18, 2))]
+    return min(short) > 1e20 and 0.1 < min(have) < max(have) < 0.4, "all N bits cost %s hbar c/r_h; a cold face stands" \
+        " that / %s; with the tracks there are, %s of E" % (", ".join("%.2g" % c for c in cost), ", ".join(
+            "%.0e" % s for s in short), ", ".join("%.2f" % h for h in have))
 
 
 def l3():
@@ -110,7 +120,13 @@ def l4():
     want = 2 * (3 * sp.pi * r**2 / (8 * G5)) / r
     if MUT == "throat":
         want = want / 2
-    return sp.simplify(tension - want) == 0, "along a still throat: %s = 2 E/r, whatever the clocks do" % tension
+    ok = sp.simplify(tension - want) == 0
+    anywhere = sp.simplify(-Gxx * R**2 / 3 - (1 - sp.diff(R, x)**2 - R * sp.diff(R, x) * sp.diff(A, x))) == 0
+    m = sp.symbols("m", positive=True)
+    f = 1 - m**2 / r**2
+    hole = sp.simplify(1 - f - r * sp.sqrt(f) * sp.diff(f, r) / (2 * sp.sqrt(f)))
+    return ok and anywhere and hole == 0, "along a still throat: %s = 2 E/r, whatever the clocks do; at an empty hole" \
+        " %s at every sphere" % (tension, hole)
 
 
 def l5():
@@ -209,9 +225,59 @@ def l8():
         " hundredth" % (side, total(.5), total(.1), total(.01))
 
 
-CHECKS = [("L1", l1), ("L2", l2), ("L3", l3), ("L4", l4), ("L5", l5), ("L6", l6), ("L7", l7), ("L8", l8)]
+def l9():
+    def grow2(q1, q2, eta):                                          # from the junction, sigma' = -3 (sigma + p)/r
+        C, Q = q1 + q2, 1 / q1 + 1 / q2
+        bend = sum(-3 * (1 - q * q) / q - (1 - q * q)**2 / q**3 for q in (q1, q2))
+        return (-(Q - 2 * C) * (2 + 3 * eta) - bend) / Q
+
+    def run(q, eta, off=1e-7, h=1e-4):                               # like sides, 2 sqrt(f + v^2) = -(8 pi G/3) sigma r
+        s0, p0, w = -6 * q, 2 * (q + 1 / q), 1 - q * q               # 8 pi G sigma, 8 pi G p at rest
+        r, v, sg = 1 + off, 0., s0 - 3 * (s0 + p0) * off
+        T, seen = 0., []
+        while T < 6:
+            acc = lambda r, sg: ((-sg * r / 3) * (2 * sg + 3 * (p0 + eta * (sg - s0))) / 3 / 2 - 2 * w / r**3) / 2
+            a = acc(r, sg)
+            r2, v2 = r + h * v / 2, v + h * a / 2
+            sg2 = sg - 3 * (sg + p0 + eta * (sg - s0)) / r * v * h / 2
+            r, v, sg = r + h * v2, v + h * acc(r2, sg2), sg - 3 * (sg2 + p0 + eta * (sg2 - s0)) / r2 * v2 * h
+            T += h
+            seen.append(abs(r - 1))
+        n = len(seen)
+        return math.log(seen[-1] / seen[n // 2]) / (h * (n - 1 - n // 2))
+    g = math.sqrt(grow2(.5, .5, 1.))
+    ran = run(.5, 1.)
+    need = 7 / 3
+    if MUT == "steady":
+        need = 1.
+    ok = abs(g - math.sqrt(2)) < 1e-12 and abs(ran / g - 1) < 0.02 and abs(grow2(.5, .5, need)) < 1e-12
+    return ok, "a ripple grows e-fold in %.2f clocks at light's stiffness (a run: %.2f); it holds only over %.2f" % (
+        1 / g, 1 / ran, need)
+
+
+def l10():
+    x = sp.symbols("x", real=True)
+    out = []
+    for R in (sp.sqrt(x**2 + 1), sp.Rational(1, 2) + sp.sqrt(x**2 + sp.Rational(1, 4))):
+        met = -3 * sp.diff(R, x, 2) / R                              # what a radial ray meets, clocks alike
+        a = quad(sp.lambdify(x, met), -np.inf, np.inf)[0]
+        b = -3 * quad(sp.lambdify(x, (sp.diff(R, x) / R)**2), -np.inf, np.inf)[0]
+        t, u, v, w = sp.symbols("t u v w")
+        g = sp.diag(-1, 1, R**2, R**2 * sp.sin(u)**2, R**2 * sp.sin(u)**2 * sp.sin(v)**2)
+        Rc = ricci(g, (t, x, u, v, w))
+        same = sp.simplify(Rc[0, 0] + Rc[1, 1] - met) == 0
+        out.append((a, b, same))
+    if MUT == "above":
+        out = [(-a, b, c) for a, b, c in out]
+    ok = all(abs(a - b) < 1e-6 and a < 0 and c for a, b, c in out)
+    return ok, "what a ray meets adds up to %.2f and %.2f on two shapes, below nought" % (out[0][0], out[1][0])
+
+
+CHECKS = [("L1", l1), ("L2", l2), ("L3", l3), ("L4", l4), ("L5", l5), ("L6", l6), ("L7", l7), ("L8", l8), ("L9", l9),
+          ("L10", l10)]
 MUTANTS = [("dip", "L1"), ("free", "L2"), ("glow", "L3"), ("throat", "L4"), ("colour", "L5"), ("gentle", "L6"),
-           ("slow", "L7"), ("push", "L8")]
+           ("slow", "L7"), ("push", "L8"), ("steady", "L9"),
+           ("above", "L10")]
 
 
 def run():

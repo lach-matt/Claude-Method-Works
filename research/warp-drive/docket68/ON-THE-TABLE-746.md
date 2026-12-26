@@ -81,6 +81,8 @@ A draft of the definition, with one blank. Each part is a ruling of yours, or wo
    that it is.
 3. **Is there something at our mouth?** If so, the cold bounce, the cold room and the one face are all open. Item 748
    finds that it has to run *through* the mouths, and not stand round them.
+   *[Item 750 (`TENSION-750.md`, `LIGHT-750.md`): what runs through can make the mouths cold. With known light nothing
+   then gets the README through still, cold faces. So cold faces ask for one thing more.]*
 4. **May two waves have more energy together than the smallest length allows for one?** If not, a pull does no harm from
    some 42 clocks on.
 
