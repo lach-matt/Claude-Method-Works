@@ -29,6 +29,9 @@ E = 4.14e27.  k is the pull of a face, 1 for an empty hole; cold is k = 0.  l5^3
   C8 (exact near the face) A FLATTER FACE TAKES A QUANTUM BETTER.  Where f goes as the p-th power of the width, a share D
      gives k = (p/2) D^(1 - 1/p).  For p = 2 one quantum is far too much.  From p = 9 it does no harm in the shortest
      write; in the longest no p is enough.  The whole README, D about 1, is too much for any p.
+  C9 (exact near the face) A MOUTH THAT GROWS ISN'T COLD EITHER.  A face of the p-th power, a x^p/2 near it, that moves
+     out at the rate s parts light as if it had the pull p s/x0, x0 = (2 s/a)^(1/p).  For p = 2 that is sqrt(2 a s) (743,
+     H12).  Growing by 0.22 of its radius over a write (1 E, strings) it spoils the way out unless p is some 26 to 32 or more.
   Z1 (exact) ZENO AT A FACE WITH A PULL.  By our clock the way left shrinks by the same share each clock, without end.
      By the traveller's own the steps add up to a finite time: Zeno's sum.
   Z2 (exact) ZENO AT A COLD FACE.  By our clock the way left goes as 1/t.  By a ruler the face is endlessly far.  One who
@@ -153,6 +156,23 @@ def c8():
         first[4e25], first[9e28])
 
 
+def c9():
+    rate = lambda p, s, a=2.0: p * s / (2 * s / a) ** (1 / p) if MUT != "still" else 0.0
+    a, s, p = 4.0, 1e-4, 2                                          # against a run: two rays beside the balance point
+    x0 = (2 * s / a) ** 0.5
+    d, h = 1e-9, 0.05
+    for _ in range(4000):
+        q = x0 + d
+        d += h * (a * q * q / 2 - s)
+    run_ = math.log(d / 1e-9) / 200
+    ok = abs(run_ / rate(p, s, a) - 1) < 0.01
+    need = [next((p for p in range(2, 200) if rate(p, 0.22 / T) * T < 60), 0) for T in (4e25, 9e28)]
+    two = [rate(2, 0.22 / T) for T in (4e25, 9e28)]
+    ok = ok and 20 <= need[0] <= 40 and all(k * T > 1e10 for k, T in zip(two, (4e25, 9e28)))
+    return ok, "growing: k = %.0e to %.0e at p = 2; flat enough from p = %s (shortest), %s (longest write)" % (
+        two[1], two[0], need[0], need[1] or "none")
+
+
 def fall(kind, e, t_end, n=40000):
     """steps of a runner going in at x > 0 to the face, by the far clock: place and own time"""
     w2 = 1.0 if kind == "cold" else 0.0
@@ -230,9 +250,9 @@ def z4():
 
 
 CHECKS = [("C1", c1), ("C2", c2), ("C3", c3), ("C4", c4), ("C5", c5), ("C6", c6),
-          ("C7", c7), ("C8", c8), ("Z1", z1), ("Z2", z2), ("Z3", z3), ("Z4", z4)]
+          ("C7", c7), ("C8", c8), ("C9", c9), ("Z1", z1), ("Z2", z2), ("Z3", z3), ("Z4", z4)]
 MUTANTS = [("count", "C1"), ("area", "C2"), ("shell", "C3"), ("need", "C4"), ("light", "C5"),
-           ("coldglow", "C6"), ("pieces", "C7"), ("steep", "C8"), ("slow", "Z1"),
+           ("coldglow", "C6"), ("pieces", "C7"), ("steep", "C8"), ("still", "C9"), ("slow", "Z1"),
            ("arrives", "Z2"), ("tenths", "Z3"), ("blind", "Z4")]
 
 

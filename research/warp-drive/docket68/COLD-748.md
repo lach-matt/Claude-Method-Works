@@ -50,11 +50,13 @@ with ρ the energy on the face for each volume, and R′ how fast the way widens
 - **It can't be fed and keep its size** (exact, where no energy is below nought). Today's write works because the glow gives back what the light brings, and that takes the full pull. A cold face has no glow.
 - **Whole pieces are too coarse.** Between one piece and the next the balance is off by one part in their number, and k is the root of that.
 
+- **A mouth that grows isn't cold either** (exact near the face; for the one face known since 743). While it moves outward it parts light as if it had a pull: 10⁻¹³ to 10⁻¹⁵ for a mouth that grows through one write, and a write allows 10⁻²⁴ to 10⁻²⁹. Only a very flat face, of about the 26th power or more, could grow slowly enough.
+
 **So there are three ways, and each has its price.**
 
 | way | what it needs | against what |
 |---|---|---|
-| the mouth grows with the README, and stays cold at every size | a law of gravity whose empty mouths are cold at every weight, or a hold that grows by itself | one size (162); one light cone (328) for the laws we know |
+| the mouth grows with the README, and stays cold at every size | a law or a hold that is cold at every weight, *and* a very flat face | one size (162); one light cone (328) for the laws we know |
 | as much energy below nought goes in with the light, ray by ray | something that sends it. This is your "paired per ray" of 183 | nothing known gives it steadily; one way to do it is closed here, not read |
 | the faces keep their pull, and it does no harm | short light that runs slower, or a limit to two waves' energy | 328, or an open question of 746 |
 

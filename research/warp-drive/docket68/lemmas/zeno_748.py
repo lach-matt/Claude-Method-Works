@@ -388,7 +388,8 @@ def z12(mut=False):
     slowly = grav(E) * s1 * T ** (-2 * p[("room", 1)])
     blind = [(PI / (grav(E) * s * T)) ** (1 / (2 * q + 1)) for s, q in zip((s1, s2), near)]
     return ok, "places R = 2 and 3, field sum on the face %.2e (l = 0; %.2e at the room), %.2e (l from 1), %.2e "\
-        "(l from 2); a scalar charge g in the shortest write: pull 1 %.1e g^2, cold room %.2f g^2; at a cold face the l > 0 field " \
+        "(l from 2); a scalar charge g in the shortest write: pull 1 %.1e g^2, cold room %.2f g^2; at a " \
+        "cold face the l > 0 field " \
         "dies as gap^%.2f (one face), ^%.2f and ^%.2f (room, l = 1, 2), at the bounce faster than any power; held at " \
         "pull 1, gravity: the whole README %.0e soft quanta a clock, one quantum %.0e to %.0e in a write; the whole " \
         "README moved over the shortest write past the cold room: about %.0e in all; near cold the field on the face "\
