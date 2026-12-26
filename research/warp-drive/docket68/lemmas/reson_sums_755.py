@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""reson_sums_755.py -- item 755, M's last paragraph: how and why position n's mouth lets the README out; hills, tune, pull.
+"""reson_sums_755.py -- item 755, M's last paragraph: how and why position n's mouth lets the README out; hills,
+tune, pull.
 
-Own code; nothing of the record is imported.  The page is RESONANCE-SUMS-755.md.  Units: r_h = c = hbar = 1; a clock = r_h/c; a
+Own code; nothing of the record is imported.  The page is RESONANCE-SUMS-755.md.  Units: r_h = c = hbar = 1; a clock
+= r_h/c; a
 colour or energy in hbar c/r_h (23.2 GeV at the small mouth, 0.94 at the large); s is light's own length.  R is the
 share that a hill turns back, G = 1 - R.  EPS = 1/4e27: one quantum of the README.
 
