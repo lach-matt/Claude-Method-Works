@@ -8,8 +8,8 @@ is STROKE-755.md.  Own code.  Units: hbar = c = 1; n = 4.14e27 quanta (752); a c
   K1 (exact) ALL OVER WITH NO BOND.  Quanta that each go over with the chance T are all over with T^n.  That is nought
      for any plain hill, and it is one when T is one.  How near to one it has to be: 1 - T under 1/n.
   K2 (exact) A TIMED HALF-TURN in step.  Two places of one energy, tied with strength g for the time pi/(2 g): each
-     quantum is over for certain, whoever the others are.  Off by a part d in time or strength, (pi d/2)^2 stays behind.  So
-     for n of them d has to be under 1e-14.  Out of step by D, the most that gets over is g^2/(g^2 + D^2/4).
+     quantum is over for certain, whoever the others are.  Off by a part d in time or strength, (pi d/2)^2 stays
+     behind.  So for n of them d has to be under 1e-14.  Out of step by D, the most that gets over is g^2/(g^2 + D^2/4).
   K3 (exact, checked by running it) A SWEPT PASSAGE.  The step between the two places is swept from one side to the
      other while the tie rises and fades: 1 - T = sech^2(pi B tau/2), at B = 2 g.  It asks for no fine timing.  To have
      not one quantum left behind takes B tau of 21, some ten times the time of the half-turn.
