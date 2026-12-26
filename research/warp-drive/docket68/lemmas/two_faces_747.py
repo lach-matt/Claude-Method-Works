@@ -15,7 +15,7 @@ b = sqrt(1 - w^2).  The plain family (738, 742): f = 1 - 1/R^2.  Two faces at x 
      nothing below l5 (551, 745), l5 = 6.7e-10 mouths.  So from b = 3.7e-5 down no one can tell the widths apart.
   F4 (exact, a fixed throat) THE README OPENS THEM.  Light of the share D of E in it moves the faces to
      x^2 = (1+D)^2 - 1 on this shape's own rule (R_h = 1 + D/2 for small D): the pull is sqrt(D) for small D.  One
-     quantum of light, D = 2.4e-28, gives 1.6e-14.  A write asks for less than 1e-25 to 1e-29.
+     quantum of light, D = 2.4e-28, gives 1.6e-14.  A write asks for less than 1e-24 to 1e-29.
   F5 (exact, 744's logic with one law read again) TWO KNOTS OPEN.  "A throat as wide as the mouth leaves no inside" is
      so at w = 1 and nowhere else.  With it read so, the wide throat stands beside an inside and a turn.  Four knots
      are left of six, and all five readings can stand with an inside and a turn.

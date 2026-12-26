@@ -9,8 +9,9 @@ E = 3 pi r_h^2/(8 G5), area 2 pi^2 r_h^3, N = area/(4 G5) (natural units; bits a
 The pull k is 1 for an empty hole, and the heat is T = k/(2 pi).
   E1 (exact) THE EDGE WITHOUT A GLOW.  Along the corridor R^2 = x^2 + a^2 (throat a) the stream runs at v = 1/R.  Its top
      speed is 1/a and the pull at a face is sqrt(1 - a^2).  At a = 1 it just reaches light's speed: an edge, no pull.
-  E2 (exact, a still round empty hole) THE STREAM CARRIES THE HOLE'S WEIGHT, AND NOTHING IS IN IT.  v^2 R^2 = 8 G5 E/(3 pi), at every R.  The space it
-     runs through is flat, and the density of matter that whoever rides it reads is nought.
+  E2 (exact, a still round empty hole) THE STREAM CARRIES THE HOLE'S WEIGHT, AND NOTHING IS IN IT.  v^2 R^2 = 8 G5 E/
+     (3 pi), at every R.  The space it runs through is flat, and the density of matter that whoever rides it reads is
+     nought.
   E3 (exact, straight sum, one kind) WHERE THE GLOW IS.  The part that runs out is f^2 (3 - 2 f) of its far value: nought
      at the edge, half at R = sqrt 2, nine tenths at 2.26.  At the edge there is only a flow inward, below nought.
      The net flow is the same everywhere.
