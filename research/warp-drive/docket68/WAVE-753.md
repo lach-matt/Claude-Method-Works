@@ -19,7 +19,8 @@ record calls the same thing its push, for what it does to space beside it.
    itself. What stirs it is all the motion there is, its own included. Besides that there is the pull of our plane and
    the walls, the bulk's constant, and any field at rest.
 2. **"The bulk is the motion of all matter" has an exact form too.** If what moves there has no rest mass in eight
-   dimensions (your 635), the motion makes the shape, the shape steers the motion, and the equations close.
+   dimensions (your 635), the motion makes the shape, the shape steers the motion, and once the start is given the
+   equations close.
 3. **There is a still shape, and there are waves on it.** How the still shape is spread over the outside directions sets
    the strength of our gravity. That is gravity's own leak, G, of 656 and 657, now in all eight dimensions.
 4. **Hidden motion is mass** (exact). A gravity wave that also runs in the outside directions looks to us like something
@@ -98,12 +99,15 @@ holds across the walls and our plane as well as between them (exact; the skeptic
 
 - **m² is never below nought** (exact, W5). It is nought only where ψ lies in the outside directions as Ω⁻³. Above it the
   masses start at once, without a gap.
-- **That holds for all 20 kinds, walls and all** (computed, by the second hand). For each of them m² is a sum of squares,
-  even if the walls may bend. So no small shaking of gravity and the walls grows. *This closes a point left open at 727:
-  right angles between the walls are a valley.* It takes thin walls that pull evenly, small shakings, and nothing on the
-  edges where walls meet.
-- **Only one of all these waves is held at our place,** and that is our own gravity. Any other runs off through the bulk
-  at light's speed (computed; deduced for spin 1 and 0).
+- **That holds for all 20 kinds, walls and all** (computed by the second hand, and again by the skeptic). For each of
+  them m² is a sum of squares, even if the walls may bend. So no small shaking of gravity and the walls grows.
+- **The right angles between the walls stay** (the same sums). No small shaking of them grows, and no other angle stands
+  still. That was left open at 727. It takes four things: thin walls that pull evenly, edges with no pull of their own, a
+  flat universe, and shakings that stay smooth where walls meet. Nothing gives an angle a mass of its own, and quantum
+  physics may give an edge some energy.
+- **Only one wave without mass is held at our place,** and that is our own gravity. We know of none with a mass that is.
+  Heavy ones can't be, above some 5.2 ħ/(ac), and light ones aren't excluded. All others run off through the bulk at
+  light's speed.
 - **That pattern, Ω⁻³, is how our own gravity lies in the bulk.** Its share at our place, squared and over the whole sum,
   gives our strength of gravity: **G = G₈ × 15/(2ℓa³)** (exact, W6).
 - For it the equation is Einstein's in our own four dimensions, □₄ h_μν = −16π G (T_μν − η_μν T/2). The second term
@@ -154,9 +158,9 @@ Ripples on the still shape come in two kinds, and the shape itself is a third th
 ## 3. Mass as hidden motion, in these equations
 - **A crowd of such waves that runs every way alike** pushes with 1/7 of its energy in each direction. To us it lies
   between dust (0) and light (1/3), and 4/7 of its energy squared is rest mass (exact, W7). That is for a bulk that
-  stands still. In a universe that grows by moving through the bulk, such waves thin out as light does and not as dust,
-  however slow they look (computed). At 643 the record said that a standing wave gathers like matter. This shape holds
-  none.
+  stands still. In a universe that grows slowly by moving through the bulk, free waves thin out as light does and not as
+  dust, however slow they look (computed). At 643 the record said that a standing wave gathers like matter. We know of
+  none with a mass in this shape.
 - **Along any light ray it never carries less than nought** (exact, on the mean).
 - **What gravity's waves can look like to us:** when they have mass, one kind of spin 2, three of spin 1 and six of
   spin 0 (exact, W8).
@@ -185,6 +189,7 @@ Ripples on the still shape come in two kinds, and the shape itself is a third th
   all shapes *is* that assumption. Your 685 leans that way, if the bulk's shape is part of the whole you meant. In
   nature nobody has measured it.
 - **In these equations the README** is a source without rest mass (386, 491, 680): one more motion in f.
+- **The walls' angles** (668, 727) are off the list of dangers, as long as nothing sits on the edges where walls meet.
 - **The step that is missing at the bounce** (752) is what takes the whole README over at one stroke. (6) is the equation
   that would have to show it: there the hole's size moves as one number. *Not worked here.*
 
@@ -194,13 +199,14 @@ on crossing walls; hidden motion as mass, for gravity in a bulk. *We found nobod
 dimensions with four walls,* or who takes the bulk to be all motion.
 
 **Settled** (two hands, the same numbers): (1) and (2) for the shape of 638. (3) for the case where all is motion. (4)
-and (5) for waves across our own directions. How our gravity lies in the bulk, and G from it. By one hand: the other
-kinds. **Not settled:** what makes the walls. Whether the ground motion of all fields makes the still shape. What
-carries spin ½ in the bulk. How the record's fields lie along the walls. Whether a wave with a mass can be held here.
-The quantum terms across the walls. (6) for this shape. Whether any part of the wave is free.
+and (5) for waves across our own directions. How our gravity lies in the bulk, and G from it. That no small shaking
+grows, and the walls' right angles stay. **Not settled:** what makes the walls. Whether the ground motion of all fields
+makes the still shape. What carries spin ½ in the bulk. How the record's fields lie along the walls. Whether a wave with
+a mass can be held here. The quantum terms across the walls. (6) for this shape. Whether any part of the wave is free.
 
 **For M, in plain words.** Yes. Gravity in the bulk can be written, exactly, as a wave in eight dimensions that acts on
-itself, and what stirs it is all the motion there is. Under the waves lies a still shape, there when nothing moves, and
-how it is spread sets the strength of our gravity. Whatever runs in the directions we can't see looks to us like
-something with mass. Two things don't fit yet. Gravity's own waves can't be electrons or quarks. And plain motion only
-pushes, while the walls that hold the bulk's shape pull, so something else has to make the walls.
+itself, and what stirs it is all the motion there is, and the pull of the walls. Under the waves lies a still shape,
+there when nothing moves, and how it is spread sets the strength of our gravity. Whatever runs in the directions we
+can't see looks to us like something with mass. Two things don't fit yet. Gravity's own waves can't be electrons or
+quarks. And plain motion only pushes, while the walls that hold the bulk's shape pull, so something else has to make the
+walls. Your two ideas on that, of item 754, are worked in `MAGNET-754.md`.

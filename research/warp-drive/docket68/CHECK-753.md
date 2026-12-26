@@ -80,3 +80,55 @@ aside.
 `LAW-752.md` 0.7 still says that 685 "takes one for each branch (deduced)", and that it decides whether the README's
 weight shuts the way. `BOTH-752.md` has it right: 685 leans that way, and on the way out the weight shuts a cold mouth
 in every branch.
+
+## The third round
+*[The board: all four points are carried. Page references are to the page before them.]*
+
+Script: `lemmas/check2_753.py` (6 checks, 6 mutants, all caught; 2 s), beside `lemmas/check_753.py`. Own code and own
+curvature; the rest by hand. No second hand yet. S1 to S6 are its checks.
+
+### Wrong, or wider than the sums
+**1. MUST FIX. "Only one of all these waves is held at our place" (5), "This shape holds none" (3).** The second hand
+leaves it open whether a held wave *with a mass* hides among the others, and WAVE-753 6 says so too. Shown: only one
+held wave *without* mass. I can add a bound, for spin 2 (by hand; the two identities checked by numbers, S4): a held
+wave with a mass would need m² under 9 (1/ℓ² + 3/a²), so m under some 5.2/a. Below that it stays open. *Write:* "Only
+one without mass is held at our place, our own gravity. We know of none with a mass, and heavy ones can't be. The light
+ones aren't excluded."
+**2. SHOULD FIX. "Right angles are a valley", "closes a point left open at 727" (5).** What is shown is that no small
+shaking grows, and that no other angle stands still. That isn't a bowl with a steepness: the masses start at nought, and
+nothing gives the angle a mass of its own. *Write:* "Right angles stay: no small shaking of them grows, and no other
+angle stands still." It needs four things: thin walls that pull evenly, edges with no pull of their own, a flat
+universe, and shakings that stay smooth where walls meet. The last two aren't said. And quantum physics may well give an
+edge some energy (652 has the right angles only if it has none).
+**3. SHOULD FIX. Last lines for M: "what stirs it is all the motion there is".** 0.1 has it right. *Add* "and the pull
+of the walls". In 0.2, "the equations close" wants "once the start is given": the free part comes with it.
+**4. SHOULD FIX. "Thin out as light does ... (computed)" (3).** The check puts in that energy and both motions fall
+alike. That is right, since momentum along the flat coordinates stays (S6). It holds for waves that run free, and for
+growth slow against a wall's reach: a bounce off a wall that moves changes them by about its speed. *Add* "for free
+waves, and slow growth".
+
+### The four claims
+**(a) Sums of squares: holds.** I got the spin-0 equations from my own curvature, and the squares off the walls (S1).
+*The wall's own term has the right sign:* with gravity let go it is just a skin's, m² = q², with weight above nought
+(S2). *The edges give nothing* (by hand, S3): what could be left is the wall's shift times u, taken on both sides of the
+other wall. On the edge u is just the change of the angle, and the same on both sides. So it cancels even when the angle
+changes, which the second hand's upright coordinates at one wall can't show. *Where three or four walls cross* the same
+holds, if nothing blows up there. Spin 1: no flow through a wall.
+**(b) The angles: holds, and fits print.** Kaloper has the angles "fixed once the tensions are assigned". Fitzpatrick
+and Randall speak of *any given* angle, and that takes a pull on the edge. With one, other angles stand still too (S5).
+With bare edges the sides differ by 4AB cos θ. So 668's worry falls only if the edges are bare.
+**(c) Only one held:** see 1.
+**(d) Thinning: holds.** It doesn't clash with W7's 1/7, which is one moment in a still bulk. Against 643 as the page
+says: its "gathers like matter" needs a held wave with a mass, and none is known. 643's own C/a⁴ agrees.
+
+### 656 with 657
+You are right, and my point 2 was too strong there: I had missed 657. "Gravity's for G" is M's, accepted. What stands of
+it: G is the height squared over the whole sum, and the page has that now.
+
+### Read through
+The rest is no plainer than the sums allow. The three readings of "primordial", the trace in (5), section 6 and the
+table of T are fair.
+
+### Not tested
+E3h, E5 and E7 of the second hand. Large shakings. What the other fields do to the angles. Embedded waves of spin 1 and
+0.
