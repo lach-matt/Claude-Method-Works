@@ -57,7 +57,7 @@ as ρ, warm or cold.
 
 | what runs through | right kind? | how much of the need |
 |---|---|---|
-| magnetic lines on our plane | **yes** | 3.4 × 10¹³ whole charges would do, with 3.3 E in their lines outside. We have 15,800. In so strong a field poles of 454 TeV (677) would be torn out of nothing in pairs, and the lines would snap. They would have to weigh 10⁸ GeV or more (estimate) |
+| magnetic lines on our plane | **yes** | 3.4 × 10¹³ whole charges would do, with 3.3 E in their lines outside. We have 15,800. In so strong a field poles of 454 TeV (677) would be torn out of nothing in pairs, and the lines would snap. They would have to weigh 10⁸ to 3 × 10⁹ GeV (estimate) |
 | strings in the bulk | **yes** | 3.6 × 10⁹ of natural strength, or 2.4 for each l5 in the mouth's radius. It would be a new field. In your bulk of 676 electric lines are squeezed into strings (`BORN-675.md`). Nobody has worked how strong they are |
 | our own plane | pulls, but planes alone leave no still outside | 2 × 10⁻⁸ or 3 × 10⁻¹¹ |
 | a field off its lowest energy, as in our plane | no (exact) | enough of it, but the wrong kind |
@@ -77,7 +77,7 @@ as ρ, warm or cold.
 
 | if | our mouth | position n's | does the README get out? |
 |---|---|---|---|
-| nothing else changes | gets a pull: 0.5 after 1 E | no face from the first quantum on | for 10¹⁵ clocks |
+| nothing else changes | gets a pull: 0.5 after 1 E | no face from the first quantum on | for 4 × 10⁹ to 6 × 10¹⁰ clocks |
 | the holder grows in step | grows, and a face that moves has a pull | shrinks; at 2 E there's nothing left of it | 10⁻¹³ to 10⁻¹¹ of it |
 | a law that is cold at every weight | grows, the same | shrinks to nought at 1 E | the same |
 | **as much below nought goes with it** | **nothing changes** | **nothing changes** | **yes** |

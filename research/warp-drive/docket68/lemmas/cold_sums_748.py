@@ -13,7 +13,8 @@ ASSUMED: Einstein's equations in five dimensions; light in the mouth's shape as 
 a small pull with c between 1/4 (lines in the bulk) and 1 (strings), also for lines on the plane.
 Units: hbar = c = 1, the mouth's radius r_h = 1, k in c^2/r_h, energies in hbar c/r_h.
 Run: python3 cold_sums_748.py            the numbers
-     python3 cold_sums_748.py --selftest the checks and the mutants (each mutant changes the math and must make its check fail;
+     python3 cold_sums_748.py --selftest the checks and the mutants (each mutant changes the math and must make its
+     check fail;
                                 a mutant that crashes counts as NOT caught)
 """
 import math
@@ -499,6 +500,11 @@ def moving(T, w, f2=8.0, chi=.5):
     return k, k * T, 64 / (k * T)
 
 
+def fed_until(T, w):
+    """Clocks until 64 e-folds when k = 2 sqrt(w t/T) grows with the feed (lines in the bulk, nothing else changed)."""
+    return (48 * math.sqrt(T / w))**(2 / 3)
+
+
 def flat_order(T):
     """Least order p of a face y^p whose moving pull p s^((p-1)/p), s = 1/(4T), stays within 64 e-folds."""
     for p in range(2, 200):
@@ -591,6 +597,7 @@ def report():
             for w in (1, 5):
                 print("     W = %d E: moving face k, e-folds, share out: lines %s; strings %s; no length %s" % (
                     w, *["%.2g %.2g %.2g" % moving(T, w, *q) for q in ((8., .5), (2., .5), (8., 1.))]))
+            print("     nothing else changes, W = E: 64 e-folds after %.2g clocks" % fed_until(T, 1))
             print("     net weight allowed on average, in E and in quanta: %.2g %.2g" % (
                 (64 / T)**2 / 4, (64 / T)**2 / 4 * E0))
             print("     steady k if the lines' weightless charges carry off the feed: %.2g" %
@@ -609,8 +616,9 @@ def report():
     print("one quantum on a cold face: lines %.3g, strings %.3g" % (2 / math.sqrt(E0), 1 / math.sqrt(E0)))
     for w in (1, 2, 3, 5):
         print("W = %d E: fixed lines k1 = %.3f, n's least f = %.2f; in step: ours %.3f, n's %s; "
-              "no length: ours %.3f, n's %s" % (w, *feed(w), math.sqrt(1 + w / 2), "%.3f" % math.sqrt(1 - w / 2) if w <= 2 else "none",
-                 math.sqrt(1 + w), "%.3f" % math.sqrt(1 - w) if w <= 1 else "none"))
+              "no length: ours %.3f, n's %s" % (
+                  w, *feed(w), math.sqrt(1 + w / 2), "%.3f" % math.sqrt(1 - w / 2) if w <= 2 else "none",
+                  math.sqrt(1 + w), "%.3f" % math.sqrt(1 - w) if w <= 1 else "none"))
 
 
 if __name__ == "__main__":
