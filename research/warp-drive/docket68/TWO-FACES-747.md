@@ -16,15 +16,16 @@ radii. The *pull* is how steep a mouth's edge is. *Cold* means no pull. *l5* is 
    is one surface* (exact), black from here and white from there.
 2. **The room doesn't shrink as they come to look alike. It grows.** By the clock of one who drifts from face to face it
    is 2 clocks deep for a narrow throat, and π clocks, 3.14, for one all but as wide as the mouth (exact).
-3. **The soundest form of your idea is a pair of *cold* faces** (second hand). A pair with a pull has to be equal to 48
-   digits or more to let the README out. A cold pair needs no such luck, and it too looks like one when the throat is
-   wide. That is the cold bounce of 742.
+3. **The soundest form of your idea is a pair of *cold* faces** (second hand). A pair with a pull has to be equal in its
+   widths to 48 digits or more to let the README out. A cold pair is free in its widths, and it too looks like one when
+   the throat is wide. That is the cold bounce of 742. But it has to be just as exact in what stands on its faces, to
+   one part in 10²⁴ to 10²⁹.
 4. **It has been said in print,** for holes with a charge: "even in the limit where the radii of the horizons become
    coincident, Region II between them does not vanish; the inner and outer event horizons remain a constant physical
    distance apart" (READ: Carroll, Johnson and Randall 2009).
 5. **No one could tell by the widths.** From one part in 1.5 billion on, the throat and the mouth differ by less than
-   l5. By your 551 nothing can show that difference.
-6. **It undoes two of the six knots of 744, the two that were exact.** A throat as wide as the mouth (131, 162, 741) and
+   l5. By your 551 no width can show that difference. Waiting can.
+6. **It undoes two of the six knots of 744, if you read them so.** A throat as wide as the mouth (131, 162, 741) and
    an inside with a turn (273, 432) can stand together after all.
 7. **What it doesn't do.** It doesn't keep the faces cold, and the README pulls them apart.
 
@@ -75,8 +76,8 @@ So all the corridors that could let the README out in this family look like one 
 
 | knot of 744 | now |
 |---|---|
-| an inside, and a throat as wide as the mouth | **undone** (exact). "As wide as" has to mean: to within what two things can show each other |
-| a turn, and a throat as wide as the mouth | **undone** the same way |
+| an inside, and a throat as wide as the mouth | **undone, if "as wide as" means as far as two things can show each other.** The sum behind it stands: at exactly equal widths there is no inside |
+| a turn, and a throat as wide as the mouth | **undone** on the same reading |
 | the light has just E | stays (estimate) |
 | one light cone, and empty bulk round our mouth | stays |
 | one light cone, and never below nought on rays that go through | stays |

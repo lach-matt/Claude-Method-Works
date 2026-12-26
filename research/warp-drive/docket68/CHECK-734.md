@@ -111,6 +111,7 @@ Planck's. Those are the README's own waves. On any smooth mean shape with this l
   clocks, against 2 × 10²⁸.
 - **RL**: "its own glow ends such a face after ... 66 to 67 for a body". Stirred light doesn't beat 66 clocks in the
   harsh count (6 × 10⁷). It does if everything counts. It makes RL's open step harder in any case.
+  *[Item 745: the row now reads "its own pull".]*
 - **R1** (there is no row R1s): it leans on `r1_exact.py`, "On passage_est's computed |beta|^2 (0.68 to 7.7 ...)".
   That number is a round bulk wave's. The map still runs backward exactly. By one face alone nearly half of each
   wave's quanta are missing.

@@ -1,5 +1,5 @@
 # Zeno's paradox and the corridor's two faces (item 748, for the board)
-Script: `zeno_748.py` (13 checks, 13 mutants, all caught; 4 s). Own code, no literature searched. READ: read in the record.
+Script: `zeno_748.py` (13 checks, 13 mutants, all caught; 4 s). Own code, no literature searched. READ: from the record.
 **Words.** A *clock* is r_h/c. The *pull* k is 1 for an empty hole; *cold* is k = 0. The *gap* s is the way left to the
 face, in mouth radii. The *far clock* is a far-off person's. l5 = r_h/1.5e9. A *write* is 3.7e25 to 9.3e28 clocks (READ).
 *Room* and *bounce* are the two cold faces, at throat 0.6. The *one face* is the plain family at throat 1.

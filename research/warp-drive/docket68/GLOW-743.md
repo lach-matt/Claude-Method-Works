@@ -42,6 +42,7 @@ Eleven pages of 702 to 742, 120 lines with "glow" in them, each sorted by hand:
 - **Elsewhere** (the telling ones, of some 900 lines). *The debt:* `CROSSING-725.md`:96 has it outright, "In empty
   space that is a debt of energy". At our face: `BILL-734.md`:34, `HOLD-736.md`:86, 87, 108, `warptheorem.py`:72, 874,
   1158 ("Hawking influx"). **Row RL has it too** (:2941): "its own glow ends such a face".
+  *[Item 745: M approved the new words. Row RL reads "its own pull ends such a face".]*
 - *The pull:* `BLACK-736.md`:80 ("κ the glow"), `HOLDING-738.md`:133, `hole_index.py`:103. *The stretch:*
   `WHITE-736.md`:39 to 41, 113. *A bath:* `CROSSING-725.md`:108 to 111, twelve lines after the debt.
 - The stir and the light turned back have words of their own already. *Another kappa:* `BIRTH-730.md`:18, the pull of
@@ -149,6 +150,8 @@ leaves short at a face; *our debt* falls in, *the far debt* waits. **Stretch:** 
 **Stir:** what a turn makes. **Echo:** the README's own light turned back. **Partner:** the half that stays inside. *For
 row RL, as a proposal:* "with empty space outside, its own pull ends such a face", for "its own glow ends". (I had "the
 far debt". In today's bounce the stirred light comes first. "Pull" is right in every case.)
+
+*[Item 745: adopted for row RL.]*
 ## 8. Settled, not settled, what broke
 **Settled.** One word, five things. Glow and far debt have one cause. The who's-who at 3.7 GeV. The amounts by heat.
 **Not settled.** Quarks at 0.15 GeV. The far debt when the inside mixes waves, as QB's does. Spin. Unknown kinds.

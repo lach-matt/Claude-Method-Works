@@ -153,6 +153,7 @@ unless they start with `../`.
   long is RL's”. PROVED on QB and RL. **FACE2** the same.
 - **RL** “its own glow ends such a face after 35.8 clocks of r_h/c for the example README, 66 to 67 for a body”, “that
   position n's face lasts until the README is out; with empty space outside it does not”. COMPUTED-THEORIZED.
+  *[Item 745: the row now reads "its own pull".]*
 - **QB** “So a white hole that lasts through the README's release isn't shown (734)”. COMPUTED-THEORIZED.
 - **O1a** “that position n's face lasts as long as the release RL's (726)”. PROVED on QB and RL.
 - **E1us** “our E holds our face and returns to our universe as radiation”. PROVED on MB. **E1u** alike.

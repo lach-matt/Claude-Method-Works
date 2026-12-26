@@ -52,10 +52,13 @@ A draft of the definition, with one blank. Each part is a ruling of yours, or wo
 | what gives that | nothing known | nothing known | nothing known | nothing known | nothing known |
 
 - **"At the least and at the most"** (`CHECK-745.md`, 13). The least is with the hill at position n and one size for the
-  mouth (162). The most is with both let go. Only the one face under another law can keep all five.
+  mouth (162). The most is with both let go. Only the one face under another law can keep all five, or a pair of faces
+  that looks like it (747).
 - **Also on the table:** the *cold room* of 742, whose stream slows down inside, so that it has an inside and no turn. A
   bounce *with* its pull and a slow turn, if two waves can't have more energy together than l5 allows. And a mouth that
   *spins*: it can be cold in empty space, at 1.59 E, for some 10¹² clocks (estimate, `CHECK-742.md`).
+  *[Item 747 (`TWO-FACES-747.md`): the one face and a cold bounce whose throat is as wide as its mouths can't be told
+  apart. They may be one candidate.]*
 - **Over all of them stands Wall's rule** (`WHICH-742.md`, row 14). If it always holds, nothing passes between two
   universes. It isn't proved.
 

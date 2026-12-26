@@ -163,7 +163,40 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 744 (what the glow is, the law with a way through, and the laws as one statement).** You
+**Where it stands, at item 749 (the glow and the horizon, one face or two, what keeps both faces cold, Zeno, the side
+and the whole).** You asked whether the glow can be the event horizon, or particles deflecting off a dense stream of
+mass there. And you ruled that the five readings and the cold bounce stay on the table, and nothing is ruled out yet.
+The one face seems to you to be it, and to be two faces that look like one. You asked what keeps both faces cold, to
+look at Zeno, and whether 10²⁸ is per side and 10⁴⁷ for the whole.
+- **The glow isn't the event horizon.** None of it is there. It comes up a little way outside, and half of it only
+  shows at 1.4 mouth radii. A mouth without a pull has an edge and no glow. But over its life our mouth does go into
+  its glow, and that is your 336.
+- **Your stream is right, and it isn't dense.** The edge is where space, falling in, reaches the speed of light. For
+  an empty hole, how fast it falls says all about its mass, near to your "mass is motion". Nothing is in it. But a
+  cold mouth, the kind we need, does have something real at its edge, and there your "dense" fits.
+- **It isn't a deflection, but nearly.** A mirror that runs away faster and faster throws empty space back as just
+  this glow. One that stands still throws back nothing. So the running away makes the glow, and for a mouth that is
+  its pull. What does deflect at our mouth is the README's own light: about one quantum in ten is thrown aside by the
+  glow that comes out, at the large ℓ with charges (estimate).
+- **Nothing is off the table (746).** Keep all five readings of ours and the corridor is a single face with no inside.
+  Give up all five and it is a bounce with two cold mouths. There are others in between. All of them share one
+  definition but for one line: what the stream does between the mouths.
+- **Your idea of 747 holds: the one face only looks like one.** There are two faces with a room between them, for
+  every throat but one of exactly the mouth's width. At exactly that width it is one surface, black from here and
+  white from there. The best form of the idea is a pair of cold faces. So your wide throat and your bounce with its
+  inside can be one thing, and two of the six knots are undone, if you read them so. What keeps the two faces without
+  a pull while the README goes through is still missing.
+- **What keeps both faces cold (748): two things.** To make them cold something has to run *through* the corridor and
+  pull along it, twice the README's energy for each mouth radius, the same at both ends. That is near to your tension
+  of 739. Lines of force are the right kind of thing, and we have far too few. To keep them cold while the README goes
+  through, each quantum of its light has to go in with as much below nought. That is your pair of 183. What gives
+  either isn't known.
+- **The two numbers (749).** 10²⁸ bits is one side's room. 10⁴⁷ is how finely the balance has to be set. They are two
+  kinds of number, and we had mixed them up.
+- **Zeno (748).** Seen from here nothing ever quite gets into a mouth. For whoever goes in the halves add up, and they
+  are through. A cold mouth is his slowest race, and that is why we want one at position n.
+
+**Where it stood, at item 744 (what the glow is, the law with a way through, and the laws as one statement).** You
 asked whether the law that keeps mouths cold can have a way through, what exactly the glow is and whether it applies
 to the mouths we need. And you asked us to put our laws to the cypher program as one statement.
 - **What the glow is.** It is what our own black mouth gives off because of its *pull*, which is how steep its edge
@@ -188,6 +221,7 @@ to the mouths we need. And you asked us to put our laws to the cypher program as
   has to weigh just E (133), and our mouth to close by its glow once it is let go (336). It asks for what stands round
   both mouths, what bends the light in the throat, a weight at position n beforehand, what cuts the bulk, what makes
   the sharing grow, and what closes both mouths. Nothing known gives those.
+  *[Item 746: both ends stay on the table, the five readings and the cold bounce.]*
 
 **Where it stood, at item 742 (the planes, the bounce or the one face, and the shape of a mouth).** You asked whether
 our plane and position n's can meet in the bulk, left it to the math which of the two the corridor is, and asked
@@ -3672,6 +3706,32 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Items 745 to 749: is the glow the event horizon; what is on the table; one face or two; what keeps both faces cold;
+Zeno; the side and the whole** (`HORIZON-GLOW-745.md`, `ON-THE-TABLE-746.md`, `TWO-FACES-747.md`, `COLD-748.md`,
+`ZENO-748.md`; `horizon_glow_745.py` 11/11, mutants 11/11; `edge_745.py` 35 checks, 6 mutants; `table_746.py` 7/7,
+7/7; `two_faces_747.py` 8/8, 8/8; `two_faces_check_747.py` 13, 14 mutants; `cold_748.py` 13/13, 13/13;
+`cold_sums_748.py` 13, 14 mutants; `zeno_748.py` 13/13, 13/13; `lit_748.py`; `check_745.py`, `check_748.py`):
+- **M-RL-OWN-PULL, M-551-BETWEEN-TWO, M-GLOW-IS-HORIZON-Q, M-GLOW-DEFLECTS-Q (745); M-KEEP-FIVE-READINGS,
+  M-KEEP-COLD-BOUNCE, M-RULE-NOTHING-OUT-YET (746); M-ONE-FACE-SEEMS, M-ONE-FACE-IS-TWO (747); M-WHAT-KEEPS-COLD,
+  M-ZENO (748); M-SIDE-AND-WHOLE-COUNT-Q (749).** Carried as M's. Row RL's words change: "its own pull ends such a
+  face". No status changes. 99 rows, 44 proved.
+- **Where the glow is** (exact, one kind, straight sum): the share f²(3 − 2f) of the outward flow, nought at the edge,
+  a half at √2 r_h. A hot layer at the edge down to l5 would hold 0.17 percent of the bits (estimate).
+- **The stream** (exact, a still round empty hole): v² R² = 8 G₅ E/(3π), on flat space, with no matter in it. A still
+  thin shell with pressure no more than its energy can stand no nearer than √(16/15) r_h.
+- **The mirror** (exact, straight sum): only one that runs away with e-fold dimming each clock gives k²/(48π). In a
+  hole that forms, the middle of what falls plays it.
+- **The table** (744's logic, asked what each candidate keeps): with the four assumptions no way out keeps all five
+  readings. Without Einstein's law to the last digit and without the hill at position n, one does: the one face, with
+  a mouth that changes size.
+- **One face or two** (exact, for R² = x² + w², f = 1 − 1/R²): the longest time from face to face is 2 E(√(1 − w²)), 2
+  to π clocks. With "as wide as" read by 551, law L31 bars nothing but exact equality: six knots become four.
+- **A cold face** (exact, round, Einstein's law): k r_h R′ = 1 − ρ/ρ_c by the face's own clock, ρ_c = 3/(8π G₅ r_h²),
+  the pull along the corridor being ρ on every still face. In all 2 E/r_h. Magnetic lines: 3.4 × 10¹³ charges.
+  Strings: 2.4 for each l5 in r_h.
+- **While light goes in** (exact, at each mouth by itself): what falls in, as light meets it, has to be nought on
+  balance, to 10⁻⁴⁸ to 10⁻⁵⁵ of E. For light that is its weight.
 
 **Items 743 and 744: the law with a way through; what the glow is; the laws put to the cypher program**
 (`GLOW-AND-LAW-743.md`, `CYPHER-LAWS-744.md`; `glow_law_743.py` 7/7, mutants 7/7; `both_weights_743.py` 7/7, 7/7;

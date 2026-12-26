@@ -157,6 +157,10 @@ left alone does that too. Its glow makes it lighter, and w rises. By QB's law it
 smallest lengths in radius. *So a natural bounce would near a one face at the end of its life, and never quite be one,
 if the law holds so far down* (`CHECK-742.md`, part B). The README has glowed away by then.
 
+*[Item 747 (`TWO-FACES-747.md`): between two faces that draw together the room doesn't close. By the clock of one who
+drifts it is π clocks deep just short of w = 1, and there is none only at exactly 1. An inside with a turn and a
+throat as wide as the mouth can stand together.]*
+
 ## 4. What would decide it
 **One fact: does anything stand round our mouth that takes its pull to nought, for every size of README?** If not, k =
 1, and neither object lets the README out. If so, the corridor is cold, and QB's bounce isn't it.
@@ -167,6 +171,8 @@ if the law holds so far down* (`CHECK-742.md`, part B). The README has glowed aw
 - *The computation.* The bulk behind the leak breaks off 1.2 to 1.5 mouths from our plane (READ, 736). Put such a
   surface, a closed sphere, where it breaks. Ask whether the empty bulk round it then stands still with k = 0 at our
   mouth, and with how strong a surface. One number, the same for all READMEs.
+  *[Item 748 (`COLD-748.md`, 1): for a round mouth the answer is no, unless the surface touches the face. What makes a
+  face cold has to stand on it and run through it.]*
 - *Can it be done now?* The still, empty part, yes: two directions, one unknown number, with the bulk solver we have.
   Not whether nature has such a surface, nor whether it keeps still.
 - *Between the cold bounce and the one face* the fact is what sets the least sphere: all bits shared, or something else.

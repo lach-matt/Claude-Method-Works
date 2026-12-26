@@ -29,6 +29,7 @@ the bulk's smallest length, and r_h = 1.5e9 l5. A *write* is 4e25 to 9e28 clocks
    debt does no harm. But the light that bounce stirs up still takes all of E in 5e7 clocks (READ, 734).
 7. **Your 551 and 328 may pull apart here.** A length that is the smallest for *everyone* bends the light cone. One that
    is the smallest two things can show *each other* doesn't. Only the second fits 328 (deduced). *A question to M.*
+   *[Item 745: M confirmed the second. So 551 and 328 agree, and no single wave is too short.]*
 
 ## 1. What it is that spoils the way out
 
@@ -148,6 +149,8 @@ between far passes, yes (deduced). Nobody has tested either. What 551 means for 
 could take the pull from both mouths. **What broke.** I set out to show that the claim ends at 42 clocks, and it
 doesn't. I had thought that without the debt the bounce might stand. *Weakest:* the recalled result on far passes; the
 2.5 in 100; sums in two directions.
+
+*[Item 745: what 551 means for 328 is settled: they agree. Whether two waves' joint energy has a limit isn't.]*
 
 **For M, in plain words.** Does the glow apply to the mouth we need? What spoils the way does, but "glow" was the wrong
 word. Position n's white mouth doesn't shine by itself. It has a pull, as every still mouth in empty space has. The way

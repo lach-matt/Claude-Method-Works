@@ -153,6 +153,9 @@ close by itself (336). Position n's trouble would stay, since it needs only the 
 law by itself won't give us the corridor as long as things attract on both sides. **Not settled.** What could hold two
 mouths cold, and what takes n's weight away at the end. Whether the shortest waves behave. Quarks at 0.15 GeV.
 
+*[Item 748 (`COLD-748.md`): what could hold two mouths cold is narrowed. Something that runs through both, and with
+the README's light as much below nought (183).]*
+
 **One reading to correct if it is wrong.** At 551 you called the Planck length the smallest *resolution* unit of a given
 universe. We read that as the smallest that two things can show each other, and not as a length that is the smallest for
 everyone. The second would bend the light cone, against your 328. **One question, when you like.** Could gravity work
@@ -160,9 +163,14 @@ the other way round at position n? It would open the way with nothing added. But
 apart, and no sun or planet could form. Your 139 (2) has the energy there positive, and your 284 has the README's
 content stay there. We don't see how a copy would last.
 
+*[Item 745: M confirmed it. 551's is the smallest length that two things can show each other (`HORIZON-GLOW-745.md`,
+6).]*
+
 **Words to mend in the record.** Where a page says "the far mouth's glow", read *pull*. Dated notes are set at each
 place. *For row RL, as a proposal:* "with empty space outside, its own pull ends such a face", for "its own glow ends
 such a face".
+
+*[Item 745: M said yes. Row RL has the new words.]*
 
 **For M, in plain words.** The law can be given a way through, but only on paper, and it doesn't save us: gravity by
 itself can't hold the way open unless it works backwards on the far side, and we don't see how anything could last

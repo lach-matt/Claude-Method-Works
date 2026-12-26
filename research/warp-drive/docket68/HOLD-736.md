@@ -13,6 +13,9 @@ Every field and wall of ours gives exactly nought on the ray, or the wrong sign.
 without matter: **gravity's own leak, as our plane reads it.** But the empty bulk behind it breaks off 1.2 to 1.5 r_h
 from our plane, and I can vouch for it for 3.8 clocks only. What would have to sit at that break is a quantum place.
 
+*[Item 748 (`COLD-748.md`): there are two bills. What makes the faces cold is a pull of 2 E for each mouth radius
+along the corridor. The energy below nought on this page, 4 E at full width, is for the throat and comes on top.]*
+
 ## 0. What goes against us, first
 
 1. **A theorem covers quantum fields as well, and it counts against our corridor as such, the bounce of 273 included**

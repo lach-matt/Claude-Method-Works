@@ -17,10 +17,11 @@ mouth's radius. *Our clock* is a far-off one. *l5* is the bulk's smallest length
 3. **A cold mouth is the slowest race there is.** At a mouth with a pull each half takes as long as the last. At a cold
    one each half takes longer than the last: twice, or four times (exact). That slowness is just what the README needs
    at position n.
-4. **The halving stops.** After 30.5 halves what is left is l5, and by your 551 no two things can show each other less.
+4. **The halving stops.** After 30.5 halves what is left, in width, is l5, and by your 551 no two things can show each
+   other less.
 5. **The watched arrow gives us something new.** A mouth with a pull is a watcher: it learns where things are. A cold
-   mouth hardly looks. The README has to be in two positions at once (724, 740), and a mouth that watches would spoil
-   that.
+   mouth hardly looks. The README is to be in two positions at once (724, 740). So this may be a second reason to want
+   cold mouths. It isn't shown.
 6. **Watching doesn't keep a mouth cold.** Each look brings energy in, and energy warms it.
 
 ## 1. Achilles at a mouth
@@ -43,8 +44,9 @@ mouth's radius. *Our clock* is a far-off one. *l5* is the bulk's smallest length
   there are many of them.**
 
 ## 2. Where the halves stop
-- From the mouth's radius down to l5 there are 30.5 halves. After that no two things can show each other that anything
-  is left (551). So the race in *places* ends there.
+- From the mouth's radius down to l5 there are 30.5 halves, counted in width. After that no two things can show each
+  other that anything is left (551). So the race in *places* ends there. (By a ruler 55,000 l5 are left then, and l5
+  only after 62 halves. At a cold mouth a ruler never gets there.)
 - **The race in *colours* doesn't.** What waits and what comes out pass a mouth's width apart. They never show each
   other anything as short as l5. With one light cone (328) nothing stops the squeezing (deduced). So your 551 answers
   Zeno, and by itself it doesn't save a mouth with a pull.
@@ -78,16 +80,18 @@ mouth learns where it is (READ: Danielson, Satishchandran and Wald 2022).
 | the mouth | how much it learns in a time T |
 |---|---|
 | with a pull k | as k T: more every clock (exact for long times) |
-| cold | as the logarithm of T. For light and gravity hardly anything (exact; "the decoherence vanishes entirely", READ: Gralla and Wei 2023) |
+| cold | as the logarithm of T (exact for a simple field). For light and gravity hardly anything (computed with a simple field in their place; for light "the decoherence vanishes entirely", READ: Gralla and Wei 2023) |
 
 *In amounts (estimate, by gravity alone).* At a mouth with its full pull the place of one README quantum stays unknown
 for a whole write. The place of the whole README taken as one would be told at once. At a cold mouth the whole README
 could go by over a write, and next to nothing would be told.
 
-**So your rulings ask for cold mouths a second time.** At 724 the README moves through the bulk "as a superposition of
-its state in one of two positions", and at 740 that collapses only when it witnesses itself in position n. A mouth with
-a pull would witness it first. A cold one leaves it alone. (Deduced. Both places were taken on our side of the mouth;
-one on each side isn't worked.) *How any of it is told at the other end: closed here, not read.*
+**This may be a second reason for cold mouths.** At 724 the README moves through the bulk "as a superposition of its
+state in one of two positions", and at 740 that collapses once it witnesses itself in position n. A mouth with a pull
+may learn where it is before that, if its weight counts as one thing. *It isn't shown.* The README weighs as much as the
+mouth, and the sum holds the mouth fixed. Both places were taken on our side. And in today's write the README goes in
+quantum by quantum, and one quantum by itself stays unknown. *How any of it is told at the other end: closed here, not
+read.*
 
 ## 5. The list
 **He describes:** the race as we see it from outside; the endless ruler to a cold mouth; what drifts up to a white one;
@@ -97,12 +101,14 @@ runs one way.
 
 ## 6. What it suggests for the cold faces
 - **What holds them can't come one step behind the light.** One README quantum late, and the mouth has a pull. It has to
-  act with the light at every instant (estimate). That fits `COLD-748.md`, 3: a law, or a field without steps.
+  act with the light at every instant (estimate). That fits `COLD-748.md`, 3 and 4: a debt in the same light, a law, or
+  pieces that go one for one with it.
 - **And it mustn't depend on where the README is.** Else it would be a watcher itself. How much, yes. Where, no
   (deduced).
 
 **For M, in plain words.** Zeno is right by our clock and wrong by the runner's. Seen from here nothing ever quite gets
 into a mouth. For whoever goes in, the halves add up and they're through. A cold mouth is his slowest race, and that is
 why we want one: over there things pile up so slowly that the README is out before it matters. His arrow breaks on what
-you said at 706, that the motion is in the state. And turned round it helps us. A mouth with a pull keeps looking at
-what goes by, and a README that is in two places at once can't bear to be looked at. A cold mouth looks away.
+you said at 706, that the motion is in the state. And turned round it may help us. A mouth with a pull keeps looking at
+what goes by, and something that is in two places at once can't bear to be looked at. A cold mouth looks away. Whether
+that touches our README isn't shown yet.

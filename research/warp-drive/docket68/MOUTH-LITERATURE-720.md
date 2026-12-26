@@ -104,6 +104,8 @@ glow pushing plates, not about pushing the hole.
 - A feed placed within a tenth of the hole's radius needs far more energy still (about 68 kT), by the uncertainty
   rule.
 - They fear the outgoing glow scatters an intense feed. For 1 attometre and hotter; not worked out for ours.
+  *[Item 745 (`HORIZON-GLOW-745.md`, 3): estimated for ours. At the large ℓ with charges about one quantum of our feed
+  in ten is thrown aside by the glow (`CHECK-745.md`, 1).]*
 
 **Loeb 2024**, "Quantum-mechanical suppression of accretion by primordial black holes", arXiv 2409.09081. READ
 (whole). "it is difficult to fit a plump prisoner into a prison that is much smaller than the prisoner's body size."

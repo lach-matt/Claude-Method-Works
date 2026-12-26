@@ -41,6 +41,9 @@ never worked it as fluid mechanics.
   position n's (Ellis 1973, READ in pages). In that form the corridor's formula is a warp drive's, as every still
   hole's is. Along it space closes in, turns at the throat and opens again. It doesn't carry the README, which is
   light.]*
+  *[Item 745 (`HORIZON-GLOW-745.md`, 2): for a still, round, empty hole all that its mass does outside follows from
+  the river's speed: v² R² = 8 G₅ E/(3π), with no matter anywhere in it (exact). How fast it still speeds up at the
+  mouth is the pull, and that makes the glow.]*
 
 ## 2. The surface
 

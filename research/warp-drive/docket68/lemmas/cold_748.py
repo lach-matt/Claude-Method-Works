@@ -23,11 +23,11 @@ E = 4.14e27.  k is the pull of a face, 1 for an empty hole; cold is k = 0.  l5^3
   C6 (exact, where no energy is below nought) A COLD FACE CAN'T TAKE ENERGY IN AND KEEP ITS SIZE.  What it takes in stays
      as weight, and only a face with a pull gives any back, as glow.  At the balance of today's write that pull is 1.
      So with the README going through, either the mouth grows, or as much energy below nought goes in with the light.
-  C7 (computed; the pace an estimate) SIDE AND WHOLE (749).  The balance has to be right to a share (60/T)^2 of E.  In
-     equal steps that is 4e47 to 2e54 of them.  One face has room for 2.5e28 bits, but that is no cap on what a holder
-     is made of: it needn't live on the face.  Pairs with one bit from each side there are 6e56, and at any time only
-     2.5e28 of them.  Smallest cells of space and time in the room of 747: 1.3e47.  What rules pieces out is the pace.  A
-     step that small takes 1e20 clocks or more to tell, and the README brings its quanta at a dozen a clock to one in 15.
+  C7 (exact; the pace an estimate) THE TWO NUMBERS OF 749.  The balance has to be right to a share (60/T)^2 of E, one
+     part in 4e47 to 2e54.  A face has room for 2.5e28 yes-or-no's.  Those are two kinds of number: to be as fine as
+     that takes 158 to 181 of them.  A holder that has to find out what came in needs 1e20 clocks or more for a step so
+     small, and the README brings its quanta at a dozen a clock to one in 15.  Pieces that go one for one with the
+     quanta needn't find anything out, and there are 6e27 quanta at the most.  [The skeptic's, check_748.py B1 to B3.]
   C8 (exact near the face) A FLATTER FACE TAKES A QUANTUM BETTER.  Where f goes as the p-th power of the width, a share D
      gives k = (p/2) D^(1 - 1/p).  For p = 2 one quantum is far too much.  From p = 9 it does no harm in the shortest
      write; in the longest no p is enough.  The whole README, D about 1, is too much for any p.
@@ -141,16 +141,16 @@ def c6():
 
 
 def c7():
-    N, q = 2.5e28, 1.52034e9                                        # bits of a face; the mouth in l5
     Ts = (3.7e25, 9.3e28)
     n = [(T / 60.0) ** 2 for T in Ts]
-    pairs, cells = N * N, math.pi**2 / 2 * q**5 * math.pi           # a ball of the mouth's size, for pi clocks
-    tell = [k / E_NAT if MUT != "pace" else 1e-3 for k in n]        # a step of energy E/n takes n/E clocks to tell
+    digits = [math.log2(q) if MUT != "pace" else q for q in n]
+    tell = [k / E_NAT for k in n]                                   # a step of energy E/n takes n/E clocks to tell
     comes = [T / E_NAT * (0.65 * 13 if T == Ts[0] else 0.65) for T in Ts]                # clocks from quantum to quantum
-    ok = n[0] > 1e47 and n[1] < pairs and 1e47 < cells < 2e47 and all(t > 1e15 * c for t, c in zip(tell, comes))
-    say = "steps %.0e to %.0e; pairs %.0e; cells %.1e; to tell a step %.0e to %.0e clocks, a quantum every %.2f to %.0f"
-    return ok, say % (
-        n[0], n[1], pairs, cells, tell[0], tell[1], comes[0], comes[1])
+    quanta = E_NAT / 0.65
+    ok = 155 < digits[0] < 162 and 178 < digits[1] < 184 and all(t > 1e15 * c for t, c in zip(tell, comes))
+    say = ("one part in %.0e to %.0e, or %.0f to %.0f bits; to find out a step %.0e clocks or more; "
+           "quanta %.0e at the most")
+    return ok and quanta < 2.5e28, say % (n[0], n[1], digits[0], digits[1], tell[0], quanta)
 
 
 def c8():

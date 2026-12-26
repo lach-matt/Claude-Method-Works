@@ -124,6 +124,8 @@ said: "The mass on position 2's side is not equal to ours."
 | the magnetic charges get out of our mouth before it ends | not known |
 
 **In the one that keeps your words, the cold bounce, also:**
+
+*[Item 746: the one face keeps all five readings, and gives up an inside and a turn.]*
 - an inside whose turn is slow, or a throat above 0.95 of its mouth;
 - something that stands round both mouths and takes their pull away, and that lets go or closes them at the end;
 - something in the throat that bends the light outward for a write, with a tension along it;
@@ -151,3 +153,7 @@ fight with your rulings, it is each time over something that we had read into yo
 the corridor that is left is a bounce whose turn is slow, or whose throat is nearly as wide as its mouths, and whose
 mouths don't pull. It has two things still to meet: it must weigh just what the README's energy is, and our mouth must
 close by itself at the end. Nobody knows yet what could hold it.
+
+*[Item 746 (`ON-THE-TABLE-746.md`): M keeps the five readings and the cold bounce both on the table. Giving the
+readings up is one end of it. Keeping all five is the other, and leaves the one face, if two of the four common
+assumptions fail.]*

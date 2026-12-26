@@ -403,6 +403,21 @@ each carries. For each, what is missing is named, and so is what would supply it
    laws for what the two planes themselves do at the mouths. Read for what they say the laws don't contradict each
    other. Beside M's rulings there are six knots, and each has a reading of the board's in it. Giving up those five
    readings leaves the cold bounce of 742. What could hold it isn't known.]*
+
+   *[Item 745 (`HORIZON-GLOW-745.md`) and item 746 (`ON-THE-TABLE-746.md`): the glow isn't the event horizon. It comes
+   up outside it, and there are edges with no glow. The edge is a place in a stream of space, where the stream reaches
+   the speed of light. An empty hole has nothing there; a cold mouth has something real. What makes the glow is that
+   the stream is still speeding up as it goes over. And M keeps all five readings and the cold bounce on the table.
+   Keep all five and the corridor is the one face, if gravity in the bulk isn't exactly Einstein's and the README's
+   light has no hill to climb at position n. Give up all five and it is the cold bounce. All the candidates share one
+   definition but for one line: what the stream does between the two mouths. Item 747 (`TWO-FACES-747.md`): M thinks
+   that the one face may only look like one and be two. For every throat but one of exactly the mouth's width it is so
+   (exact), and a pair of cold faces is its soundest form. So a throat as wide as the mouth and an inside with a turn
+   can stand together, and two of 744's six knots are undone. Items 748 and 749 (`COLD-748.md`, `ZENO-748.md`): what
+   makes both faces cold is a tension that runs through the corridor, twice the README's energy for each mouth radius.
+   What keeps them cold while the README goes through is a debt that goes along, as much below nought with each
+   quantum of light: M's pair of 183. Zeno describes how a mouth looks from outside and breaks by the runner's own
+   clock; a cold mouth is his slowest race.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the
