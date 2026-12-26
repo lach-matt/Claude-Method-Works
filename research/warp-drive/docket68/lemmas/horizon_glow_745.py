@@ -9,7 +9,7 @@ E = 3 pi r_h^2/(8 G5), area 2 pi^2 r_h^3, N = area/(4 G5) (natural units; bits a
 The pull k is 1 for an empty hole, and the heat is T = k/(2 pi).
   E1 (exact) THE EDGE WITHOUT A GLOW.  Along the corridor R^2 = x^2 + a^2 (throat a) the stream runs at v = 1/R.  Its top
      speed is 1/a and the pull at a face is sqrt(1 - a^2).  At a = 1 it just reaches light's speed: an edge, no pull.
-  E2 (exact) THE STREAM IS THE HOLE'S WEIGHT, AND NOTHING IS IN IT.  v^2 R^2 = 8 G5 E/(3 pi), at every R.  The space it
+  E2 (exact, a still round empty hole) THE STREAM CARRIES THE HOLE'S WEIGHT, AND NOTHING IS IN IT.  v^2 R^2 = 8 G5 E/(3 pi), at every R.  The space it
      runs through is flat, and the density of matter that whoever rides it reads is nought.
   E3 (exact, straight sum, one kind) WHERE THE GLOW IS.  The part that runs out is f^2 (3 - 2 f) of its far value: nought
      at the edge, half at R = sqrt 2, nine tenths at 2.26.  At the edge there is only a flow inward, below nought.
@@ -22,17 +22,22 @@ The pull k is 1 for an empty hole, and the heat is T = k/(2 pi).
      part of that mirror is played by the centre of what fell, not by the edge.
   E6 (computed) THE GAIN.  Of such a deflected wave the share that comes out is more than what went in, by n.  For the
      runaway mirror the two amplitudes stand as e^(pi w/k), which is the heat T = k/2 pi.
-  E7 (exact) NOTHING DENSE CAN STAND AT THE EDGE.  A still shell with the whole mass, whose pressure is no more than its
-     energy, can stand no nearer than R = sqrt(16/15) = 1.033 (4D: 25/24, known).  Made of light, no nearer than 1.155.
+  E7 (exact) NOTHING CAN STAND STILL JUST OUTSIDE AN EMPTY HOLE'S EDGE.  A still shell with the whole mass, whose
+     pressure is no more than its energy, can stand no nearer than R = sqrt(16/15) = 1.033 (4D: 25/24, known).  Made of
+     light, no nearer than 1.155.
   E8 (exact) WHAT ONE MEETS WHO FALLS THROUGH: a stretch of 3 along the way and a squeeze of 1 in each of three
      directions, per r_h^2, adding to nought.
   E9 (estimate, an old argument) 551 AS M CONFIRMED IT.  Two waves that meet head on with the joint energy w show each
-     other 1/w, until the hole they make is wider.  The least of it is 0.95 l5.  So the smallest length between two
-     things comes out of gravity itself, and a single wave needs no limit.
-  E10 (estimate, order only) WHAT REALLY STREAMS AT OUR MOUTH, AND WHAT DEFLECTS OFF IT.  The README's light goes in
-     against the glow that comes out.  At 3.7 GeV without charges one of its quanta in 100 to 10,000 is knocked aside.
-     At 0.15 GeV 15,100 lines of charge send out 530 to 6,200 charged particles a clock, and one quantum in 40 to 500
-     is.  The lines' own strength is what lets the rest by: without it, one in 10 to two in 3.
+     other 1/w, until the hole they make is wider.  The least of it is about one l5 (0.75 to 1.75, by what one calls a
+     wave's length).  So the smallest length between two things comes out of gravity itself, and a single wave needs no
+     limit.
+  E10 (estimate, to a factor of 2 or so) WHAT REALLY STREAMS AT OUR MOUTH, AND WHAT DEFLECTS OFF IT.  The README's
+     light goes in against the glow that comes out.  At 0.15 GeV 15,100 lines of charge send out some 530 electrons a
+     clock.  The lines hold one stiffly inside some 50 mouth radii.  Where they let go, at s = 2 q B, it swallows light
+     sharply, and each README quantum crosses that place once: about one in 20 for one kind at one energy, one in 9 to 12
+     with muons and the spread of colours (check_745.py S2; the peak is the skeptic's, and I had missed it).
+  E11 (exact) A COLD MOUTH ISN'T EMPTY AT ITS EDGE.  What makes it cold is an energy of 3/(8 pi G5 r_h^2) for each volume
+     on the face (cold_748.py C1).  That is half the hole's weight spread evenly.
 Assumed: fields that don't feel each other, the plain five-dimensional hole, an empty sky.  Not covered: what the bulk's
 own quantum law does within l5 of the edge.
 """
@@ -229,41 +234,43 @@ def e9():
 
 
 def e10():
-    alpha, me, gev2 = 1 / 137.036, 0.511e-3, 0.3894e-31              # 1/GeV^2 in m^2
-    kn = lambda s: 2 * math.pi * alpha**2 / s * (math.log(s / me**2) + 0.5)          # Compton, high energy, 1/GeV^2
-    # (a) 3.7 GeV: 0.39 quanta a clock, some 0.7 charged; light at 10 heats against 13 GeV
-    r = 8.5e-18
-    col = lambda nu, rh, r0: 2 * nu / (4 * math.pi * rh**2 * r0)                    # head on, from r0 (in r_h) outward
-    near = col(0.39 * 0.7, r, 1.0) * kn(4 * 13 * 10 * 3.7 / 3) * gev2 / 3
-    far = col(0.39 * 8, r, 13 / 0.2 * 0.2e-15 * 5 / r) * 1.15e-32 * 2 / 3                # showers, past some 60 fm
-    # (b) 0.15 GeV with charges: each line and kind sends T ln2/pi particles a clock, 1/(48 pi) of energy
-    rh = 2.1e-16
-    inv = 0.19733e-15 / rh                                          # 1/r_h in GeV
-    T = inv / (2 * math.pi)
-    per = math.log(2) / (2 * math.pi**2)
-    lo = 15100 * per
-    hi = lo * 1163 / (15100 / (48 * math.pi))
+    alpha = 1 / 137.036
+    T = 1 / (2 * math.pi)
+    per = math.log(2) / (2 * math.pi**2)                             # quanta a clock, for each line, of one kind
+    n = 15100
     Ee = math.pi**2 / 12 / math.log(2) * T
-    out = {}
-    for name, nu, w in (("low", lo, 13 * 3 * T), ("high", hi, 25 * 3 * T)):
-        s = 4 * Ee * w
-        eB = 15100 / 2 * inv**2                                      # at the mouth; falls as 1/R^2
-        Rc = math.sqrt(2 * eB / s) if MUT != "lines" else 1.0
-        # past Rc the plain rule; inside it the lines hold the electron and the rate goes as (s/2eB)^2
-        out[name] = (2 * nu / (4 * math.pi) * kn(s) * inv**2 / Rc * (1 + (1 - Rc**-3) / 3),
-                     2 * nu / (4 * math.pi) * kn(s) * inv**2, Rc)
-    a, b = out["low"], out["high"]
-    ok = 500 < lo < 560 and 5500 < hi < 6500 and 1e-5 < near < 1e-3 and 1e-3 < far < 3e-2
-    ok = ok and 1e-3 < a[0] < 5e-3 and 1e-2 < b[0] < 5e-2
-    return ok, ("3.7 GeV: %.0e near, %.0e by showers; 0.15 GeV, %.0f to %.0f a clock: %.4f to %.3f, and without the "
-                "lines' strength %.2f to %.2f (it lets go at %.0f to %.0f r_h)" % (
-                    near, far, lo, hi, a[0], b[0], a[1], b[1], a[2], b[2]))
+    s = 4 * Ee * 13 * 2.7 * T                                       # head on, light at 13 heats
+    Rc = math.sqrt(n / s)                                           # there 2 q B = n/R^2 is s
+    area = 4 * math.pi**2 * alpha                                   # under the peak, over s
+    # added up along the way with a narrow peak, and in closed form
+    tot, wide, r = 0.0, 0.01 * s, Rc * 0.5
+    h = Rc * 1e-4
+    while r < Rc * 3:
+        m = n / r**2
+        peak = area * (wide / (2 * math.pi)) / ((s - m) ** 2 + wide**2 / 4)
+        tot += 2 * n * per / (4 * math.pi * r * r) * peak * h
+        r += h
+    closed = math.pi * alpha * per * Rc
+    if MUT == "nopeak":
+        tot = 0.0
+    return 500 < n * per < 560 and abs(tot / closed - 1) < 0.03 and 0.04 < tot < 0.06, (
+        "%.0f a clock; let go at %.0f r_h; chance %.3f by adding up, %.3f in closed form: one in %.0f" % (
+            n * per, Rc, tot, closed, 1 / closed))
+
+
+def e11():
+    G, r = sp.symbols("G r", positive=True)
+    face = 3 / (8 * sp.pi * G * r**2)
+    ball = sp.pi**2 * r**4 / 2 if MUT != "ball" else 4 * sp.pi * r**3 / 3
+    ratio = sp.simplify(face / (3 * sp.pi * r**2 / (8 * G) / ball))
+    return ratio == sp.Rational(1, 2), "on a cold face: %s of the hole's weight spread evenly" % ratio
 
 
 CHECKS = [("E1", e1), ("E2", e2), ("E3", e3), ("E4", e4), ("E5", e5), ("E6", e6), ("E7", e7), ("E8", e8), ("E9", e9),
-          ("E10", e10)]
+          ("E10", e10), ("E11", e11)]
 MUTANTS = [("speed", "E1"), ("weight", "E2"), ("need", "E3"), ("gas", "E4"), ("mirror", "E5"), ("heat", "E6"),
-           ("shell", "E7"), ("tide", "E8"), ("nohole", "E9"), ("lines", "E10")]
+           ("shell", "E7"), ("tide", "E8"), ("nohole", "E9"), ("nopeak", "E10"),
+           ("ball", "E11")]
 
 
 def run(show=True):

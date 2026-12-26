@@ -70,9 +70,9 @@ So all the corridors that could let the README out in this family look like one 
 
 **And the two ends of the table move together** (`ON-THE-TABLE-746.md`). The one face had to give up the inside and the
 turn. The cold bounce had to give up the wide throat. Read as you read it they are one kind of thing: *a bounce whose
-throat is as wide as its mouths, as far as anyone can tell.* With the bulk's law not local and no hill at position n,
-all five of our readings can then stand together with your inside and your turn. All that goes is that the mouth keeps
-one size while the README passes.
+throat is as wide as its mouths, as far as anyone can tell.* If gravity in the bulk isn't exactly Einstein's and the
+README's light has no hill to climb at position n, all five of our readings can then stand together with your inside and
+your turn. What goes is that the mouth keeps one size while the README passes (162).
 
 ## 4. What goes against it
 - **The README pulls the faces apart, and then they have a pull.** At a fixed throat one quantum of its light gives a
