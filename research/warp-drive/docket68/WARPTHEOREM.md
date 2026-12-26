@@ -163,7 +163,23 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 750 (where the tension comes from, nothing lost and nothing gained, how light gets
+**Where it stands, at item 751 (the hill at position n, what else climbs it, what behaves like light).** You said yes
+to working the hill at position n, and asked us to look not only at light but at whatever else can and may climb it,
+and which of those behaves like light.
+- **Position n does have a hill, and light always has to climb it,** at every round mouth. With just E it can't quite.
+  It takes 1.05 to 11 E, and 1 to 9 in 100 of the light is thrown back.
+- **What climbs best is what your rule keeps out.** Heavy things have no hill at all, and neutrinos and electrons a
+  lower one than light. They have rest mass.
+- **What has no hill runs along something.** Charge on a magnetic line has none, if it has no rest mass, and close to
+  a strongly magnetic mouth the known charged things have none. We'd need more lines than we have: 71,000 at the large
+  mouth to cover the hill's top, and some 10 million at the small one for it to help.
+- **What behaves like light:** gravity's waves, your separate field's waves, and the wiggle of a string. The wiggle
+  has the low hill, and would bring the README over it for half of E. But the strings of 750 draw each other and bunch
+  up in some ten clocks, and we have none.
+- **The hill isn't what decides.** What shuts the far mouth first is its pull (745), or at a cold one the README's own
+  weight (748, 750). Where there is no face the hill does no harm.
+
+**Where it stood, at item 750 (where the tension comes from, nothing lost and nothing gained, how light gets
 through).** You asked us to work out where the tension comes from. You corrected us: nothing from position n is lost,
 and we gain nothing but quantum field information. And you asked how light passes a horizon, and a wormhole that no
 matter can.
@@ -3730,6 +3746,22 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Item 751: the hill at position n, what else climbs it, and what behaves like light** (`HILL-751.md`; `hill_751.py`
+9/9, mutants 9/9; `hill_sums_751.py` 16, 16 mutants; `line_sums_751.py` 14, 14; `lit_751.py` 18, 19; `check_751.py` 7,
+7):
+- **M-HILL-AT-N, M-WHAT-ELSE-CLIMBS, M-WHAT-BEHAVES-LIKE-LIGHT-Q (751).** Carried as M's. No row and no status
+  changes. 99 rows, 44 proved.
+- **Light's wall** (exact, still round mouths): l(l + 1) f/R², l from 1, so never without a top. Straight-out spin-0
+  waves and a string's wiggle: R″/R in light's own distance. At an empty mouth the tops are 0.707 and 0.544 ħc/r_h.
+  Summed over all colours, ln(1/share that gets by) is π/2 times the wall's area.
+- **On a magnetic line** (exact): the lowest state of a charged spin-½ thing doesn't turn, and has no wall for any f
+  and R. With rest mass m its wall is m²f. A pattern of any form in angle and time runs out along the lines with no
+  force on its charge, whose flow is at light's speed.
+- **Where the Higgs value is nought** (the rule READ): out to √(q/2) ħ/(m_H c) for q lines.
+- **Strings in their own shape,** f = (1 − r_h/r)²: the wiggle's hill is 1/(4√2), light's twice that (exact). Side by
+  side such strings draw each other by 2(D − 4)/(D − 2), nought in four dimensions and ⅔ in five (exact), and bunch up
+  e-fold in 7 clocks (computed).
 
 **Item 750: where the tension comes from; nothing lost and nothing gained; how light gets through** (`TENSION-750.md`,
 `LIGHT-750.md`; `tension_750.py` 4/4, mutants 4/4; `light_750.py` 10/10, 10/10; `tension_sums_750.py` 13, 13 mutants;

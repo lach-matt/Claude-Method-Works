@@ -101,6 +101,7 @@ meets only the tide: a stretch of 3 along the way and a squeeze of 1 on each of 
   spare. That is of the size of what is turned back at position n, 2.5 in 100 at the least and 27 in 100 at the usual
   colour (`FAR-MOUTH-743.md`). It touches no row. The published worry that a hole's glow scatters its feed was noted at
   720 and never worked for ours.
+  *[Item 751 (`HILL-751.md`): 5 to 9 in 100 at the least, without charges.]*
 
 ## 4. At position n
 There the stream runs *outward*. In a tank of water that is a place "that waves cannot enter" (READ: Rousseaux and

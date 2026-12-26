@@ -19,6 +19,9 @@ spin.
    Not in the record before. *[A second hand (`CHECK-741.md`, claim 8): with W = E the light can't all be that blue. In
    the longest write 2.5 percent or more is turned back, and the white face ends after some 3 x 10^10 clocks
    (estimate).]*
+   *[Item 751 (`HILL-751.md`): worked with every wave. At E light can't bring all the bits over the hill at the one
+   face. It takes 1.05 E in the longest write, with 6 in 100 thrown back. The floor of 2.5 percent here was too low.
+   That lanes along magnetic charges have no hill is exact, for things with no rest mass.]*
 2. **"Weighs 2E" isn't a safe mark.** (a) An open wormhole of the TF kind can weigh 2E too (exact), so the number alone
    doesn't name the shape. (b) It holds only as far as the odd stress goes on. Beyond that, if space is round and empty,
    pull and weight are one number again (exact, Birkhoff). And beyond l nobody has worked the shape.

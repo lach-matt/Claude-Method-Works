@@ -76,6 +76,9 @@ A draft of the definition, with one blank. Each part is a ruling of yours, or wo
 1. **Does the README's light have to climb a hill at position n?** If not, the light can have just E. The magnetic lines
    may give half of it lanes without a hill. But that is the half that can break into pairs of heavier electrons in so
    strong a field (`CHECK-745.md`, 5).
+   *[Item 751 (`HILL-751.md`): yes, at every round mouth (exact). So sent as light the README can't have just E and
+   nothing thrown back, and each candidate keeps one reading fewer than at the most. What runs along lines could give
+   that one back.]*
 2. **Is gravity in the bulk exactly Einstein's?** If it is, and light keeps one cone, no mouth with empty space round it
    lets the README out, unless it spins, as far as we can follow the sum (743). Your 328 with the usual assumptions says
    that it is.

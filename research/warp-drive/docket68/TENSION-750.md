@@ -78,6 +78,9 @@ none at all round an empty hole.
   record's laws): 4 × 10¹⁷ or 3 × 10¹³ newtons for each charge. As they stand they are a fog and no threads, they don't
   fit in the mouth, and they snap unless there is charged matter in the bulk heavier than 3,500 or 27 TeV (estimate).
 - *Strings of the bulk's natural strength* would do, 3.6 × 10⁹ of them, and they fit. They'd be a new field.
+  *[Item 751 (`HILL-751.md`, 4): they don't stay put. Strings as heavy as they pull draw each other in five
+  dimensions, and a bundle bunches up e-fold in 7 clocks (computed). Lines of force push each other apart sideways,
+  and don't.]*
 - *Tubes between two planes* are your 739 as a kind of thing: a plus end here, a minus end there, and a steady draw
   between. In print, planes that pass each other do make strings between them, and those draw the planes *together*
   (READ). No throat comes of it there.

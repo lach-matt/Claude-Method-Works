@@ -25,7 +25,12 @@ mouth in five dimensions, f = 1 - 1/r^2, our plane through its middle.  A wave o
   H7 (computed) GETTING THE REST MASS BACK far out turns next to nothing back.
   H8 (exact hill; the cost an estimate) THE WIGGLE IN THE SHAPE THAT STRINGS MAKE THEMSELVES, f = (1 - 1/r)^2: the hill
      is 1/(4 sqrt 2) = 0.177 units, a quarter of light's.  What it costs to bring the README out on 3.6e9 strings, three
-     ways to swing each, with less than one quantum turned back.
+     ways to swing each, with less than one quantum turned back.  In that same shape light's own hill is twice the
+     wiggle's.
+  H9 (exact pull; the pace computed) SUCH STRINGS DON'T STAY PUT.  Two strings side by side, as heavy as they pull, draw
+     each other by 2(D - 4)/(D - 2): not at all in four dimensions, by 2/3 in five.  A bundle spread evenly, in the shape
+     it makes, bunches up: for patterns finer than the mouth the wall is f f'/r - (2/3) 3 f/r^3, below nought
+     everywhere.  Its lowest state gives the pace.  (Lines of force push each other apart sideways, and don't.)
 """
 import argparse
 import math
@@ -239,14 +244,42 @@ def h8():
             p = quanta / places
             quanta = .5 * quanta + .5 * N / max(math.log2(math.e / p) if p < 1 else 1, 1e-9)
         out.append(quanta * (c + width / 2) / E)
-    ok = sp.simplify(hill - 1 / (4 * sp.sqrt(2))) == 0 and .3 < out[1] < out[0] < .8
+    light = sp.sqrt(max(sp.simplify((2 * u**2 * (1 - u)**2).subs(u, r)) for r in sp.solve(
+        sp.diff(2 * u**2 * (1 - u)**2, u), u)))
+    ok = sp.simplify(hill - 1 / (4 * sp.sqrt(2))) == 0 and .3 < out[1] < out[0] < .8 and light == 2 * hill
     return ok, "hill %s = %.3f units; the README costs about %.2f E in the shortest write, %.2f in the longest" % (
         hill, float(hill), out[0], out[1])
 
 
-CHECKS = [("H1", h1), ("H2", h2), ("H3", h3), ("H4", h4), ("H5", h5), ("H6", h6), ("H7", h7), ("H8", h8)]
+def h9():
+    D = sp.symbols("D")
+    # source: density rho, tension rho along z.  Pull on what stands still: ((D-3) rho + sum of p)/(D-2);
+    # a string beside it feels it through its weight and, by the boost along z, once more through its tension
+    pull = 2 * ((D - 3) - 1) / (D - 2)
+    ok = pull.subs(D, 4) == 0 and pull.subs(D, 5) == sp.Rational(2, 3)
+    share = 2 / 3 if MUT != "apart" else -2 / 3
+    # lowest state of -psi'' + V psi in light's own distance x = r + 2 ln(r - 1) - 1/(r - 1)
+    n, a, b = 6000, -260., 260.
+    xs = np.linspace(a, b, n)
+    y = np.linspace(-9, 6, 400000)
+    r = 1 + np.exp(y)
+    x_of = r + 2 * y - np.exp(-y)
+    rr = np.interp(xs, x_of, r)
+    f = (1 - 1 / rr)**2
+    V = f * 2 * (1 - 1 / rr) / rr**2 / rr - share * 3 * f / rr**3
+    h = xs[1] - xs[0]
+    from scipy.linalg import eigh_tridiagonal
+    low = eigh_tridiagonal(2 / h**2 + V, -np.ones(n - 1) / h**2, select="i", select_range=(0, 0))[0][0]
+    pace = 1 / math.sqrt(-low) if low < 0 else math.inf
+    ok = ok and np.all(V <= 1e-12) and 3 < pace < 20
+    return ok, "strings side by side draw each other by %s in 5D and %s in 4D; a bundle bunches e-fold in %.1f" \
+        " clocks" % (pull.subs(D, 5), pull.subs(D, 4), pace)
+
+
+CHECKS = [("H1", h1), ("H2", h2), ("H3", h3), ("H4", h4), ("H5", h5), ("H6", h6), ("H7", h7), ("H8", h8),
+          ("H9", h9)]
 MUTANTS = [("flat", "H1"), ("slack", "H2"), ("turns", "H3"), ("both", "H4"), ("tracks", "H5"), ("weak", "H6"),
-           ("sharp", "H7"), ("one way", "H8")]
+           ("sharp", "H7"), ("one way", "H8"), ("apart", "H9")]
 
 
 def run():

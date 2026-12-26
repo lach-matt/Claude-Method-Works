@@ -91,6 +91,9 @@ bounce.
 wall for half of the light, the half whose electric field runs along them. That opens 15 channels beside the electrons'
 25,000 and saves half a minute at most.
 
+*[Item 751 (`HILL-751.md`, 3): beside many lines light and the charge on them make two joint waves. One has a higher
+hill, the other none, and 35 ways of that one are more light than charge.]*
+
 **What the lines do is let the heat out.** Electrons still leave along them, with 3,500 to 43,000 times the power of the
 plain glow. So light can pour in at that power, at 13 to 25 times the hole's heat.
 

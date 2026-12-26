@@ -42,6 +42,9 @@ uses this test. SOURCEs says that the README has to come in as energy with "no r
 **Matterless isn't weightless.** Energy held in one place has weight, even if nothing in it could stand still. A
 body's hole weighs 19 kg with no matter in it. That is your 130: "in my model a black hole is not matter".
 
+*[Item 751 (`HILL-751.md`, 2): close to a strongly magnetic mouth the known charged things have no rest mass (READ).
+Whether such a thing may carry the README, when it gets its rest mass back further out, waits on M.]*
+
 ## 2. Did 679 imply that matter can cross? Yes
 
 I had a billionth of the README fall in along our plane as matter. By your 418 whatever falls in is README, and the

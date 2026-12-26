@@ -429,6 +429,14 @@ each carries. For each, what is missing is named, and so is what would supply it
    no face until the README is in needs no such debt, but it needs energy below nought at an ordinary throat, where
    only the bounce of 273 has a place for that (318), and a thin throat runs off in a clock unless something steers
    it.]*
+
+   *[Item 751 (`HILL-751.md`): position n has a hill, and light always has to climb it, at every round mouth (exact).
+   With just E it can't quite, and what it throws back harms a far mouth that has a face. What climbs best has rest
+   mass. Three things have next to no hill, or none, and all three run along something: charge on a magnetic line
+   where the field has put out its rest mass, a wave that light and such charge make together, and the wiggle of a
+   string. The wiggle comes nearest to light and would bring the README over the hill for half of E, but the strings
+   of 750 draw each other and bunch up in some ten clocks, and we have none. And the hill isn't what decides: what
+   shuts the far mouth first is its pull, or the README's own weight.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

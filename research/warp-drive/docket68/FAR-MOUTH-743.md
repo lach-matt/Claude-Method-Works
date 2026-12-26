@@ -51,6 +51,8 @@ the bulk's smallest length, and r_h = 1.5e9 l5. A *write* is 4e25 to 9e28 clocks
   least; at its usual colour it is 27 in 100. So the first such quantum shuts the face after some 63, 76 or 118 clocks
   (charges, small l, large l; second hand). *With charges it beats the debt ten to one, so there the face goes black at
   62, and not blue at 64* (estimate, F18; new).
+  *[Item 751 (`HILL-751.md`): 2.5 in 100 is too low. At E light can't bring the README over the hill whole, and at the
+  least that does it 6 to 9 in 100 come back in the longest write.]*
 - **The sky is never quite still.** The debt of a clock jitters by a third to a half of itself (computed, F4). So past
   64 clocks the shift isn't a known one that could be undone.
 - **The debt is laid down in ordinary space,** 99 in 100 of it when still 0.03 r_h away, after 2 clocks (computed, F8).
