@@ -72,7 +72,8 @@ def k3(mut):
     whole = lambda x: math.exp(N * math.log1p(-1 / math.cosh(math.pi * x / 2) ** 2))
     Bt = math.log(4 * N / -math.log(0.99)) / math.pi
     return ok and abs(whole(Bt) - 0.99) < 1e-6 and abs(whole(21) - 0.69135) < 1e-5 and rough < 5e-3, "left behind "\
-        "at B tau = %s; a tie ten in 100 too strong leaves %.0e; all n over: %.0f in 100 at B tau = 21, 99 in 100 at %.1f" % ("; ".join(rows), rough, 100 * whole(21), Bt)
+        "at B tau = %s; a tie ten in 100 too strong leaves %.0e; all n over: %.0f in 100 at B tau = 21, "\
+        "99 in 100 at %.1f" % ("; ".join(rows), rough, 100 * whole(21), Bt)
 
 
 def k4(mut):
