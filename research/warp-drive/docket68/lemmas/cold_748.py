@@ -23,15 +23,18 @@ E = 4.14e27.  k is the pull of a face, 1 for an empty hole; cold is k = 0.  l5^3
   C6 (exact, where no energy is below nought) A COLD FACE CAN'T TAKE ENERGY IN AND KEEP ITS SIZE.  What it takes in stays
      as weight, and only a face with a pull gives any back, as glow.  At the balance of today's write that pull is 1.
      So with the README going through, either the mouth grows, or as much energy below nought goes in with the light.
-  C7 (computed) NOTHING MADE OF WHOLE PIECES CAN FOLLOW THE README CLOSELY ENOUGH.  If the hold grows in n whole steps
-     it is off by up to 1/n of E between two of them, and k = sqrt(1/n).  A write asks for n above 4e47.  The hole has
-     2.5e28 bits in all.
+  C7 (computed; the pace an estimate) SIDE AND WHOLE (749).  The balance has to be right to a share (60/T)^2 of E.  In
+     equal steps that is 4e47 to 2e54 of them.  One face has room for 2.5e28 bits, but that is no cap on what a holder
+     is made of: it needn't live on the face.  Pairs with one bit from each side there are 6e56, and at any time only
+     2.5e28 of them.  Smallest cells of space and time in the room of 747: 1.3e47.  What rules pieces out is the pace.  A
+     step that small takes 1e20 clocks or more to tell, and the README brings its quanta at a dozen a clock to one in 15.
   C8 (exact near the face) A FLATTER FACE TAKES A QUANTUM BETTER.  Where f goes as the p-th power of the width, a share D
      gives k = (p/2) D^(1 - 1/p).  For p = 2 one quantum is far too much.  From p = 9 it does no harm in the shortest
      write; in the longest no p is enough.  The whole README, D about 1, is too much for any p.
   C9 (exact near the face) A MOUTH THAT GROWS ISN'T COLD EITHER.  A face of the p-th power, a x^p/2 near it, that moves
      out at the rate s parts light as if it had the pull p s/x0, x0 = (2 s/a)^(1/p).  For p = 2 that is sqrt(2 a s) (743,
-     H12).  Growing by 0.22 of its radius over a write (1 E, strings) it spoils the way out unless p is some 26 to 32 or more.
+     H12).  Growing by 0.22 of its radius over a write (1 E, strings) it spoils the way out unless p is some 26 to 32
+     or more.
   Z1 (exact) ZENO AT A FACE WITH A PULL.  By our clock the way left shrinks by the same share each clock, without end.
      By the traveller's own the steps add up to a finite time: Zeno's sum.
   Z2 (exact) ZENO AT A COLD FACE.  By our clock the way left goes as 1/t.  By a ruler the face is endlessly far.  One who
@@ -138,9 +141,16 @@ def c6():
 
 
 def c7():
-    n = [(T / 60.0) ** 2 for T in (4e25, 9e28)]
-    bits = 2.5e28 if MUT != "pieces" else 2.5e58
-    return all(q > bits for q in n), "steps asked for: %.0e to %.0e; bits in the hole %.1e" % (n[0], n[1], bits)
+    N, q = 2.5e28, 1.52034e9                                        # bits of a face; the mouth in l5
+    Ts = (3.7e25, 9.3e28)
+    n = [(T / 60.0) ** 2 for T in Ts]
+    pairs, cells = N * N, math.pi**2 / 2 * q**5 * math.pi           # a ball of the mouth's size, for pi clocks
+    tell = [k / E_NAT if MUT != "pace" else 1e-3 for k in n]        # a step of energy E/n takes n/E clocks to tell
+    comes = [T / E_NAT * (0.65 * 13 if T == Ts[0] else 0.65) for T in Ts]                # clocks from quantum to quantum
+    ok = n[0] > 1e47 and n[1] < pairs and 1e47 < cells < 2e47 and all(t > 1e15 * c for t, c in zip(tell, comes))
+    say = "steps %.0e to %.0e; pairs %.0e; cells %.1e; to tell a step %.0e to %.0e clocks, a quantum every %.2f to %.0f"
+    return ok, say % (
+        n[0], n[1], pairs, cells, tell[0], tell[1], comes[0], comes[1])
 
 
 def c8():
@@ -157,7 +167,7 @@ def c8():
 
 
 def c9():
-    rate = lambda p, s, a=2.0: p * s / (2 * s / a) ** (1 / p) if MUT != "still" else 0.0
+    rate = lambda p, s, a=2.0: p * s / (2 * s / a) ** (1 / p) if MUT != "still" else p * s
     a, s, p = 4.0, 1e-4, 2                                          # against a run: two rays beside the balance point
     x0 = (2 * s / a) ** 0.5
     d, h = 1e-9, 0.05
@@ -252,7 +262,7 @@ def z4():
 CHECKS = [("C1", c1), ("C2", c2), ("C3", c3), ("C4", c4), ("C5", c5), ("C6", c6),
           ("C7", c7), ("C8", c8), ("C9", c9), ("Z1", z1), ("Z2", z2), ("Z3", z3), ("Z4", z4)]
 MUTANTS = [("count", "C1"), ("area", "C2"), ("shell", "C3"), ("need", "C4"), ("light", "C5"),
-           ("coldglow", "C6"), ("pieces", "C7"), ("steep", "C8"), ("still", "C9"), ("slow", "Z1"),
+           ("coldglow", "C6"), ("pace", "C7"), ("steep", "C8"), ("still", "C9"), ("slow", "Z1"),
            ("arrives", "Z2"), ("tenths", "Z3"), ("blind", "Z4")]
 
 

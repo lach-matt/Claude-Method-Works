@@ -1,68 +1,130 @@
-# What keeps both faces cold? (item 748)
+# What keeps both faces cold? (items 748 and 749)
 
-M, 748: "Continue, and work out what keeps both faces cold."
+M, 748: "Continue, and work out what keeps both faces cold." M, 749, on the board's own words that a holder made of
+whole pieces would need at least 10⁴⁷ of them and that the hole has room for about 10²⁸ bits: "10²⁸ per side, and 10⁴⁷
+for the whole?"
 
-Script: `lemmas/cold_748.py` (12 checks, 12 mutants, all caught; 5 s), C1 to C8. @@HANDS@@ Labels: exact, computed, estimate, READ, recalled, deduced. No row is changed, and nothing is ruled out (746).
+The long sums are a second hand's, `COLD-SUMS-748.md` (`lemmas/cold_sums_748.py`, 13 checks, 14 mutants, all caught).
+The board's own check is C1 to C9 of `lemmas/cold_748.py` (13 checks, 13 mutants, all caught; 5 s). The published work
+is in `LITERATURE-748.md`, A. @@SKEPTIC@@ Labels: exact, computed, estimate, READ, recalled, deduced. No row is changed,
+and nothing is ruled out (746).
 
-**Words.** The *pull* k is how steep a mouth's edge is, 1 for an empty hole. *Cold* means none. A *clock* is light's time for the mouth's radius. *E* is the README's energy. A *write* is 4 × 10²⁵ clocks or more. *l5* is the bulk's smallest length. A *string* is a line of force drawn thin: it pulls along its length with as much force as it has energy for each length.
+**Words.** The *pull* k is how steep a mouth's edge is, 1 for an empty hole. *Cold* means none. A *clock* is light's
+time for the mouth's radius. *E* is the README's energy, *W* that of its light. A *write* is 4 × 10²⁵ to 9 × 10²⁸
+clocks. *l5* is the bulk's smallest length. A *string* pulls along its length as hard as it weighs, and so does a line
+of force.
 
 ## 0. In short
-1. **What keeps a face cold has to stand on it and run through it** (exact, round, Einstein's law). Whatever stands round a mouth, with empty space between, can't do it. We had been looking for something *round* the mouths since 742. That was the wrong place.
-2. **It is a tension along the corridor: twice the README's energy for each mouth radius,** 4 × 10³⁶ or 6 × 10³³ newtons (exact). It is the same at both faces and for every throat. So one thing that runs through can keep both cold.
-3. **It isn't exotic.** It has ordinary energy, above nought, and pulls as hard as it has energy. Lines of force do that, and strings, and a plane's own tension. It is the kind of thing you named at 739 and 740: a tension that opens the corridor and holds it.
-4. **The hard part is the README.** A cold face can't take energy in and keep its size (exact). It gives nothing back, since it has no glow. So while the README goes through, either the mouth has to grow, or as much energy *below* nought has to go in with the light.
-5. **And no holder made of whole pieces can follow the README closely enough** (computed). It would need 10⁴⁷ pieces or more, and the hole has 10²⁸ bits. So what keeps the faces cold *during the write* is a law, or a field without steps, and not a count of things.
+1. **What makes a face cold has to stand on it and run through it** (exact, under Einstein's law). Whatever stands off a
+   mouth, with empty space between, can't do it. Since 742 we had been looking for something *round* the mouths. That
+   was the wrong place.
+2. **It is a tension along the corridor: twice the README's energy for each mouth radius,** 4 × 10³⁶ or 6 × 10³³ newtons
+   (exact). It is the same at both faces, so one thing that runs through can make both cold. That is the kind of thing
+   you named at 739 and 740.
+3. **It isn't exotic.** It has ordinary energy and pulls as hard as it weighs. Lines of force and strings do that.
+4. **But a holder only makes two faces cold. It can't keep them so while anything goes through** (exact, for like
+   gravity on both sides). The light adds its weight to our mouth and takes it from theirs. One quantum is enough: ours
+   gets a pull, and theirs has no face at all any more.
+5. **What keeps them cold is a net weight of nought.** With each quantum of the README's light as much *below* nought
+   has to go in, at the same moment. Then nothing changes at either mouth, and the light gets out (exact), whatever the
+   holder is. **That is your 183.** The board had shown then that a mouth of fixed size takes in no energy on balance,
+   so the README's light has to be cancelled ray by ray, and asked whether your "never violated" (117, 120) allows such
+   a pair. You said: "Yes: never violated as a pair". This page comes to the same place by another road.
+6. **Side and whole (749).** You were right to part the two. 10²⁸ is one side's room, and it is no cap on what a holder
+   is made of. Section 4.
 
 ## 1. The rule at a face (exact)
-For any round corridor in five dimensions, at a face where time stands still,
+For a round corridor in five dimensions, at a still face where the way widens,
 
-> k r_h R′ = 1 − (8π G₅/3) ρ r_h²,
+> k = (1/r_h R′)(1 − ρ/ρ_c), with ρ_c = 3/(8π G₅ r_h²) = E/(π² r_h⁴),
 
-with ρ the energy on the face for each volume, and R′ how fast the way widens there. The push along the corridor is −ρ on every still face: a pull, as strong as the energy.
+ρ being the energy on the face for each volume. On *every* still face there is a pull along the corridor just as strong
+as ρ, warm or cold.
+- **So k is nought just when ρ = ρ_c.** That is half as dense as the hole's weight spread evenly. Neither the throat nor
+  what lies further off comes in.
+- **At a single face right at the throat** this energy is there anyway, and the rule decides nothing. A single face is
+  cold because there is an outside on both sides of it: a smooth curve that touches nought and doesn't cross it lies
+  flat (exact). The question there is what keeps it one.
+- **The pull sets the mouth's size** (exact): r_h = 4G₅F/(3π), F the whole pull. So one bundle of strings gives both
+  mouths one size by itself. That is your 162.
+- **Nothing off the face makes it cold** (exact, and for mouths that aren't round too, if they don't spin). A still
+  shell slows the pull less than 4 times. Thick matter can slow it more, but then the README's light weighs more by the
+  same factor.
+- *In print* (READ, `LITERATURE-748.md`): gravity alone can't hold a still mouth cold, in any number of dimensions
+  (Khuri and Woolgar 2017).
 
-- **So where the way still widens at the face, as with a pair of faces, k is nought just when ρ = 3/(8π G₅ r_h²).** Nothing else about the corridor comes in: not the throat, not what lies further off.
-- **At a single face, right at the throat, R′ is nought.** There this energy stands on the face whatever the pull is, and the rule by itself decides nothing (found by the literature helper). What makes a single face cold is that there is an outside on both sides of it: time runs forward on both, and stands still only there. A smooth curve that touches nought and doesn't cross it lies flat (exact). *So one face is cold by its nature, for as long as it is one.* The question there is what keeps it one.
-- That is half as dense as the hole's weight spread evenly.
-- Over the whole face it adds up to a pull of 2 E/r_h.
-- *How special is it?* What it needs is energy above nought. It doesn't break the rule on null energy at the face itself: there energy and pull just balance. The *way through* asks for something below nought beside it (742, 744), and that is another bill.
+## 2. What could make them cold, in amounts
 
-**Nothing round the mouth will do** (exact, for a still, thin, round shell whose push is no more than its energy). With empty space at the face, k is 1 by the face's own clock. A shell outside can only slow that clock as we see it, by less than 4 times. A write asks for 10²⁴ times.
-*[`WHICH-742.md`, 4 had such a surface as the thing to compute, "a closed sphere, where it breaks". For a round mouth this answers it: not unless it touches the face.]*
-
-## 2. What could run through, in amounts
-
-| what | how much of the need it gives | how many would do |
+| what runs through | right kind? | how much of the need |
 |---|---|---|
-| our own plane, whose tension runs through the mouth | 2 × 10⁻⁸ (small ℓ), 3 × 10⁻¹¹ (large ℓ) | some 10⁸ to 10¹⁰ planes |
-| magnetic lines on our plane, in whole charges | the 15,800 we have give 5 × 10⁻¹⁹ | 2.2 × 10¹³ charges, with 2 E in their lines outside |
-| strings of natural strength in the bulk, one energy of l5 for each l5 | one gives 3 × 10⁻¹⁰ | **2.4 for each l5 in the mouth's radius,** 3.5 × 10⁹ |
-@@ROWS@@
+| magnetic lines on our plane | **yes** | 3.4 × 10¹³ whole charges would do, with 3.3 E in their lines outside. We have 15,800. In so strong a field poles of 454 TeV (677) would be torn out of nothing in pairs, and the lines would snap. They would have to weigh 10⁸ GeV or more (estimate) |
+| strings in the bulk | **yes** | 3.6 × 10⁹ of natural strength, or 2.4 for each l5 in the mouth's radius. It would be a new field. In your bulk of 676 electric lines are squeezed into strings (`BORN-675.md`). Nobody has worked how strong they are |
+| our own plane | pulls, but planes alone leave no still outside | 2 × 10⁻⁸ or 3 × 10⁻¹¹ |
+| a field off its lowest energy, as in our plane | no (exact) | enough of it, but the wrong kind |
+| the empty bulk's quantum stress | either sign | 27 powers of ten short |
+| gravity's leak, the bulk's own bend | wrong sign | next to nothing |
+| a law of gravity with no length in it | needs nothing on the face | section 3 all the same |
 
-- **The right kind of thing is there. The amount isn't.** Our plane and the magnetic lines pull the right way. They are 8 to 19 powers of ten too weak.
-- **The strings are worth a look.** Their number goes as the mouth's radius, so one rule would serve every README: so many for each smallest length across. In your bulk of 676, filled with magnetic charge, *electric* lines are squeezed into strings (`BORN-675.md`). Nobody has worked how strong they are.
-- **They would run from us to position n** and come out there with the other sign: a line that goes in here as one pole reads as the opposite pole there (709, 710). So such a corridor would have a pole at each end.
-
-@@SELF@@
+- **In print the only way found to keep two mouths cold is the first one:** the same magnetic lines through both (READ:
+  Maldacena, Milekhin and Popov 2018). There too one quantum with a wave of the mouth's size "is expected to turn the
+  wormhole into two black holes" (READ: Mondal and Sadhukhan 2025).
+- **Can a mouth cool itself?** One with lines through it glows until it is cold, and stops there. With real electrons it
+  sticks at 10⁻⁴ to 10⁻⁶, 20 powers of ten too warm. And position n's mouth has no glow, so nothing cools it (deduced).
+- **What makes a face cold doesn't hold the throat open.** The energy below nought for that (4 E at full width) is a
+  second bill (exact).
 
 ## 3. While the README goes through
-- **One quantum of its light is enough to warm a face** that is held by a fixed amount: k = 1.6 × 10⁻¹⁴, and a write allows 10⁻²⁴ (exact, 747).
-- **A flatter face takes it better** (exact near the face). The one face is of the second power, k = √D. For the ninth power and up a single quantum does no harm in the shortest write. In the longest no flatness is enough. And the whole README is too much for any.
-- **It can't be fed and keep its size** (exact, where no energy is below nought). Today's write works because the glow gives back what the light brings, and that takes the full pull. A cold face has no glow.
-- **Whole pieces are too coarse.** Between one piece and the next the balance is off by one part in their number, and k is the root of that.
 
-- **A mouth that grows isn't cold either** (exact near the face; for the one face known since 743). While it moves outward it parts light as if it had a pull: 10⁻¹³ to 10⁻¹⁵ for a mouth that grows through one write, and a write allows 10⁻²⁴ to 10⁻²⁹. Only a very flat face, of about the 26th power or more, could grow slowly enough.
+| if | our mouth | position n's | does the README get out? |
+|---|---|---|---|
+| nothing else changes | gets a pull: 0.5 after 1 E | no face from the first quantum on | for 10¹⁵ clocks |
+| the holder grows in step | grows, and a face that moves has a pull | shrinks; at 2 E there's nothing left of it | 10⁻¹³ to 10⁻¹¹ of it |
+| a law that is cold at every weight | grows, the same | shrinks to nought at 1 E | the same |
+| **as much below nought goes with it** | **nothing changes** | **nothing changes** | **yes** |
 
-**So there are three ways, and each has its price.**
+- **The rays always get through, in order and colour** (exact, round). What ends the way out is what piles up at a face
+  with a pull.
+- **The net weight on its way may be no more than 10⁻⁴⁸ to 10⁻⁵⁵ of E.** That is far under one quantum. So it can't be
+  evened out afterwards. It has to go quantum by quantum (estimate).
+- *What state of light does that is closed here, not read.*
+- **Flat faces stand more.** A face flat to some 27 to 34 orders could grow slowly enough (estimate). The one face is
+  flat to the second order, and the cold bounce to the third.
 
-| way | what it needs | against what |
+## 4. 10²⁸ per side, and 10⁴⁷ for the whole? (749)
+**What the two numbers are.** *10²⁸* (2.5 × 10²⁸) is how many bits one face has room for. *10⁴⁷* is how finely the
+balance has to be set: to one part in 4 × 10⁴⁷ in the shortest write, and in 2 × 10⁵⁴ in the longest. The board set the
+one against the other and concluded that a holder can't be a count of things. **That step was wrong.** A holder needn't
+live on the face, so a face's room is no cap on it.
+
+**How much room does the whole have?**
+
+| counted as | how many | against 10⁴⁷ to 10⁵⁴ |
 |---|---|---|
-| the mouth grows with the README, and stays cold at every size | a law or a hold that is cold at every weight, *and* a very flat face | one size (162); one light cone (328) for the laws we know |
-| as much energy below nought goes in with the light, ray by ray | something that sends it. This is your "paired per ray" of 183 | nothing known gives it steadily; one way to do it is closed here, not read |
-| the faces keep their pull, and it does no harm | short light that runs slower, or a limit to two waves' energy | 328, or an open question of 746 |
+| bits, both sides together | 5 × 10²⁸ at the most | too few |
+| bits of the whole, if all is shared | none: each side is a blur, the whole is one state (685) | |
+| pairs, one bit from each side, by your method equation | 6 × 10⁵⁶ | **enough** for every write |
+| pairs at any one time | 2.5 × 10²⁸, since a bit fully shared with one is shared with no other (exact) | too few |
+| smallest cells of space *and time* in the room between the two faces of 747 | 1.3 × 10⁴⁷ | the size of the shortest write's number |
 
-@@BEST@@
+- **The last line comes close, and I don't trust it yet.** The two numbers go differently with the README's size, so
+  they meet by chance at a body's size (deduced). For the longest write the room is 10⁷ times too small.
+- **What does rule out whole pieces is their pace** (estimate). A step so small takes 10²⁰ clocks or more before
+  anything can tell that it was taken. The README brings its quanta at a dozen a clock, or one in 15. *So no count of
+  equal steps keeps up, however large.* It has to be something in the same light, or a law.
+- **And side against whole is the right way to see it.** For the *whole* nothing happens at all when a quantum goes
+  through: our side gains what theirs loses, and the sum stays (exact). Only each *side* is thrown off. So the balance
+  is there already, in the whole. What is missing is what makes it good on each side by itself, and that is the pair of
+  183.
 
-## 4. Settled, and not
-**Settled** (round, under Einstein's law). The place: on the face and through it. The amount: 2 E for each mouth radius. The kind: ordinary energy that pulls. That one thing can serve both faces. That a cold face can't be fed at one size. **Not settled.** What it is. Mouths that aren't round. What the bulk's quantum law does within l5 of the face.
+## 5. Settled, and not
+**Settled** (round, under Einstein's law). Where it has to stand, how much it is, what kind it is, and that one thing
+can make both faces cold. That none can keep them so with a net weight going through. **Not settled.** What the holder
+is. What sends the pair. Whether a cold face stands being disturbed: in print they are on a knife's edge (READ). What
+quantum gravity leaves of "cold": some 10⁻²⁸ at the least (recalled).
 
-@@PLAIN@@
+**For M, in plain words.** Two things are needed, and we had taken them for one. To *make* both faces cold, something
+has to run through the corridor and pull along it, the same at both ends: your tension. Lines of force are the right
+kind of thing, and we'd need far more of them than we have. To *keep* both faces cold while the README goes through, the
+README mustn't weigh anything on balance. Every quantum of it has to go in with its own debt. You said that at 183. And
+your question about the side and the whole points at the same thing. For the whole the README's passing changes nothing.
+It is only each side by itself that feels it.
