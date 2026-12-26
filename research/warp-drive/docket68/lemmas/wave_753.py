@@ -30,11 +30,13 @@ Omega = 1 + |z|/ell + (|w1| + |w2| + |w3|)/a.  Units: c = 1, 8 pi G8 kept.
      directions.  At each place 27 ways to change the shape count plus and one, the size, counts minus.
   W11 (exact) An empty whole that only stretches, each direction its own way, is a light-like motion in that space.
   W12 (exact) What all runs one way obeys the small wave's equation at any strength, walls and all: it doesn't feel
-     itself.  g = Omega^-2 (flat + H du^2) solves Einstein's law whenever H solves lap H - 6 dOmega.dH/Omega = 0.
+     itself.  g = Omega^-2 (flat + H du^2) solves Einstein's law whenever H solves lap H - 6 dOmega.dH/Omega = 0.  Our
+     plane and the walls keep their pull, if H has no slope into them.
   W13 (exact) Massless motion, laid over itself in any way, pushes: no direction ever gets less than nought.  A wall
      pulls as hard as it weighs.  So the walls aren't such motion, unless it is the ground motion of quantum fields.
   W14 (estimate) Where the classical law is at its edge.  With G8 = (2/15) a^3 G5 the smallest length of the eight is
-     l8 = (2 a^3/15)^(1/6) in l5.  The first quantum term there, four bends, against the law itself: (3 l8^2/a^2)^3.
+     l8 = (2 a^3/15)^(1/6) in l5.  The first quantum term there, four bends, against the law itself: (3 l8^2/a^2)^3,
+     by the plainest count.
 Not here: what goes against each (the page); the split into a still part and a moving one is a choice.
 Run: python3 wave_753.py   |   --selftest   |   --mutants          (some seconds; sympy, numpy)
 """
@@ -286,10 +288,19 @@ def w12(mut):
         ddH[i] = ddH[i] + c * lead; ddH[:, i] = ddH[:, i] + c * lead
         for j in (1, 2, 4, 5, 6, 7):
             v = F(rnd.randint(-9, 9), 3); ddH[i][j] = ddH[i][j] + v; ddH[j][i] = ddH[j][i] + v
-    got = ricci(*shape_jet(O, k, None, 1, S, H, dH, ddH)) + 7 * kap2 * O ** -2 * (ETA + H * S)
+    free = ricci(*shape_jet(O, k, None, 1, S, H, dH, ddH)); g = O ** -2 * (ETA + H * S)
+    got = free + 7 * kap2 * g
+    ok = True
+    for q in (4, 6):                                                                    # on our plane, and on a wall
+        flat = dH.copy(); flat[q] = F(0)                                                # H has no slope into it
+        bend = np.array([[F(0)] * D for _ in range(D)], dtype=object); bend[q][q] = F(1)
+        r1 = ricci(*shape_jet(O, k, bend, 1, S, H, flat, ddH)) - ricci(*shape_jet(O, k, None, 1, S, H, flat, ddH))
+        gi = inverse(g); ein = r1 - g * sum(gi[i][j] * r1[i][j] for i in range(D) for j in range(D)) / 2
+        want = -6 * O * g; want[q][q] = F(0)                                            # the same pull along the wall
+        ok = ok and zero(ein - want)
     across = sum(ddH[i][i] for i in (1, 2, 4, 5, 6, 7)) - 6 * sum(k[i] * dH[i] for i in range(4, D)) / O
-    return zero(got + across / 2 * S), "at any strength R_uu + 7 (...) g_uu = -(1/2)(lap H - 6 dOmega.dH/Omega), all "\
-        "else nought: exactly linear"
+    return ok and zero(got + across / 2 * S), ("at any strength R_uu + 7 (...) g_uu = -(1/2)(lap H - 6 dOmega.dH/Omega),"
+                                                      " all else nought: exactly linear, and the walls keep their pull")
 
 
 def w13(mut):
