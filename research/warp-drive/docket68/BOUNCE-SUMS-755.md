@@ -124,15 +124,18 @@ crosses the turn unstirred, and 751 had already that it meets no hill. Your 752 
 | **the one pitch that turns falling into rising by itself** | twice the hole's own, 2E/ħ (exact, D2) |
 
 - **So there is a resonance, and it is out of reach.** It is the pitch at which light makes a pair, here a black hole
-  and a white one: 3 × 10⁵³ or 10⁵² a second. One quantum of it weighs two holes. For one patch alone it is 6 × 10⁵
-  swings in l₅/c, far past any pitch the bulk has (computed). Many softer quanta do it ever more rarely (recalled).
+  and a white one: 3 × 10⁵³ or 10⁵² a second. One quantum of it weighs two holes. Two waves against each other need half
+  the pitch each, and must still pay for both holes. For one patch alone it is 6 × 10⁵ swings in l₅/c, far past any
+  pitch the bulk has (computed). Many softer quanta do it ever more rarely (recalled).
 - **Between "here" and "there" the best pitch is nought** (exact, D3). Resonance means that the pitch matches a
   difference in weight, and all here and all there weigh the same (752). So a still tie, kept on for half a turn, would
   do it, with 10⁻⁵³ to 10⁻⁵⁷ of E over a write. A note puts it off.
-- **A note can't keep the places in step. It puts them out of step** (exact, D3). Inside, the outside's time runs along
-  the line. A pitch outside becomes a pattern along the line, and places half a wave apart feel it with opposite sign.
-  Only what has no pitch is alike at every place. *A steady magnetic flux is just such a thing. If your "magnetic
-  frequency" has a home here, it is the frequency nought.*
+- **A note's own field puts the places out of step** (exact, D3). Inside, the outside's time runs along the line. A
+  pitch outside becomes a pattern along the line, and places half a wave apart feel it with opposite sign. A steady
+  magnetic flux has no pitch and is alike at every place. So is the beat of two waves against each other, at twice their
+  pitch, and the inside's bend makes the second out of the first (exact; a second reader's point, `BEAT-755.md`). *If
+  your "magnetic frequency" has a home here, it is one of these two.* The beat moves nothing: it hangs on size only, and
+  at the turn it stands still.
 - **Nothing swings at the turn,** so nothing can be pushed in time with it. No state waits there (exact, READ, 732).
 - **Who could send it?** Only our side, within a clock of each place's falling in (725). And it is stirred up like any
   light: 10¹⁹ quanta would come out as heavy as the hole (computed).
@@ -163,8 +166,8 @@ size or the local bend, down the walls. A rule for light at the middle (734). Th
 **Least sure:** the ripples' size; that the rule holds so close to l₅; the three counts of the charges' bend; that an
 uneven patch comes back with the rates it had, which is a choice of joint. **What broke.** I expected the shared clock
 to tie the places. It ties their sum, and that turned out to be better. I looked for a mover, and at the turn the
-question goes away. I hoped for a magnetic trigger, and tried seven drives, a flux and the walls. *No second reader
-yet.*
+question goes away. I hoped for a magnetic trigger, and tried seven drives, a flux and the walls. *A second reader
+outside the board found that I had left out the beat of two waves (section 4). No result moved.*
 
 **For M, in plain words.**
 At the turn nothing has to take the README over. Every part of it goes, because the way over is a moment and not a hill.
