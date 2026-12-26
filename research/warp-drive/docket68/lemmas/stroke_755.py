@@ -7,17 +7,17 @@ is STROKE-755.md.  Own code.  Units: hbar = c = 1; n = 4.14e27 quanta (752); a c
 
   K1 (exact) ALL OVER WITH NO BOND.  Quanta that each go over with the chance T are all over with T^n.  That is nought
      for any plain hill, and it is one when T is one.  How near to one it has to be: 1 - T under 1/n.
-  K2 (exact) A TIMED HALF-TURN in step.  Two places of one energy, tied with strength g for the time pi/(2 g): each quantum
-     is over for certain, whoever the others are.  Off by a part d in time or strength, (pi d/2)^2 stays behind.  So for
-     n of them d has to be under 1e-14.  Out of step by D, the most that gets over is g^2/(g^2 + D^2/4).
+  K2 (exact) A TIMED HALF-TURN in step.  Two places of one energy, tied with strength g for the time pi/(2 g): each
+     quantum is over for certain, whoever the others are.  Off by a part d in time or strength, (pi d/2)^2 stays behind.  So
+     for n of them d has to be under 1e-14.  Out of step by D, the most that gets over is g^2/(g^2 + D^2/4).
   K3 (exact, checked by running it) A SWEPT PASSAGE.  The step between the two places is swept from one side to the
-     other while the tie rises and fades: 1 - T = sech^2(pi B tau/2), at B = 2 g.  It asks for no fine timing.  To have not
-     one quantum left behind takes B tau of 21, some ten times the time of the half-turn.
-  K4 (exact, by running it) INSIDE A HOLE THE WAY THROUGH IS A MOMENT.  A wave whose beat changes in time in any way keeps
-     |over|^2 - |stirred up|^2 = 1.  Nothing of it can be turned back.  It can only be added to.
+     other while the tie rises and fades: 1 - T = sech^2(pi B tau/2), at B = 2 g.  It asks for no fine timing.  To have
+     not one quantum left behind takes B tau of 21, some ten times the time of the half-turn.
+  K4 (exact, by running it) INSIDE A HOLE THE WAY THROUGH IS A MOMENT.  A wave whose beat changes in time in any way
+     keeps |over|^2 - |stirred up|^2 = 1.  Nothing of it can be turned back.  It can only be added to.
   K5 (computed) M'S NUMBERS AS A TENSION BETWEEN TWO PLANES.  The corridor needs the pull 3/(8 pi G5 r^2) for each area.
-     A field that gives it is 4 to 22 times heavier than our plane's at strength one, not 10^4 to 10^5.  The walls' number
-     is that of a corridor about one smallest length wide.
+     A field that gives it is 4 to 22 times heavier than our plane's at strength one, not 10^4 to 10^5.  The walls'
+     number is that of a corridor about one smallest length wide.
 Run: python3 stroke_755.py   |   --selftest   |   --mutants          (some seconds; numpy, scipy)
 """
 import math
@@ -85,8 +85,8 @@ def k4(mut):
         u, v = y[0] + 1j * y[1], y[2] + 1j * y[3]
         al = math.sqrt(b / 2) * (u + 1j * v / b); be = math.sqrt(b / 2) * (u - 1j * v / b)
         out.append((abs(al) ** 2, abs(be) ** 2))
-    return all(abs(x - y - 1) < 1e-6 for x, y in out) and max(y for _, y in out) > 1e-3, "three beats that change in time: "\
-        "over %s, stirred up %s; the difference is 1 each time" % (", ".join("%.4f" % x for x, _ in out),
+    return all(abs(x - y - 1) < 1e-6 for x, y in out) and max(y for _, y in out) > 1e-3, "three beats that change in "\
+        "time: over %s, stirred up %s; the difference is 1 each time" % (", ".join("%.4f" % x for x, _ in out),
                                                                    ", ".join("%.4f" % y for _, y in out))
 
 
