@@ -9,7 +9,9 @@ ds^2 = -f e^(2h) dt^2 + dx^2/f + R(x)^2 dOmega_3.  E = 3 pi/(8 G5), the hole tha
 E = 4.14e27.  k is the pull of a face, 1 for an empty hole; cold is k = 0.  l5^3 = G5, the mouth 1.5e9 l5.
   C1 (exact) WHAT STANDS ON THE FACE DECIDES.  k R R' = 1 - (8 pi G5/3) rho R^2 there, rho the energy density on the
      face (h set to nought on it).  And the push along the corridor is -rho there: a pull as strong as the energy.  So a
-     face is cold just when rho = 3/(8 pi G5 r_h^2).  That is energy above nought.
+     face where the way still widens (R' not 0, a pair of faces) is cold just when rho = 3/(8 pi G5 r_h^2).  That is
+     energy above nought.  Right at a throat R' = 0: that energy is there whatever the pull is.  A single face with an
+     outside on both sides is cold because f touches nought and doesn't cross it.
   C2 (exact) IN ALL IT IS A PULL OF 2 E FOR EACH MOUTH RADIUS along the corridor, the same at both faces and for every
      throat.
   C3 (exact) NOTHING ROUND THE FACE DOES IT.  With empty space at the face, k = 1 by its own clock.  A thin still shell
@@ -18,6 +20,15 @@ E = 4.14e27.  k is the pull of a face, 1 for an empty hole; cold is k = 0.  l5^3
      Whole magnetic charges with their lines through it: 2.2e13.  Strings of the pull 1/l5^2: 2.4 for each l5 in the
      mouth's radius, 3.5e9 in all.
   C5 (exact, at a fixed throat) ONE QUANTUM OF LIGHT WARMS IT: k = sqrt(D) for the share D of E.
+  C6 (exact, where no energy is below nought) A COLD FACE CAN'T TAKE ENERGY IN AND KEEP ITS SIZE.  What it takes in stays
+     as weight, and only a face with a pull gives any back, as glow.  At the balance of today's write that pull is 1.
+     So with the README going through, either the mouth grows, or as much energy below nought goes in with the light.
+  C7 (computed) NOTHING MADE OF WHOLE PIECES CAN FOLLOW THE README CLOSELY ENOUGH.  If the hold grows in n whole steps
+     it is off by up to 1/n of E between two of them, and k = sqrt(1/n).  A write asks for n above 4e47.  The hole has
+     2.5e28 bits in all.
+  C8 (exact near the face) A FLATTER FACE TAKES A QUANTUM BETTER.  Where f goes as the p-th power of the width, a share D
+     gives k = (p/2) D^(1 - 1/p).  For p = 2 one quantum is far too much.  From p = 9 it does no harm in the shortest
+     write; in the longest no p is enough.  The whole README, D about 1, is too much for any p.
   Z1 (exact) ZENO AT A FACE WITH A PULL.  By our clock the way left shrinks by the same share each clock, without end.
      By the traveller's own the steps add up to a finite time: Zeno's sum.
   Z2 (exact) ZENO AT A COLD FACE.  By our clock the way left goes as 1/t.  By a ruler the face is endlessly far.  One who
@@ -85,7 +96,7 @@ def c3():
     # 8 pi G5 R s = 3 (si - so); 8 pi G5 R p = -2 (si - so) + (1 - so^2)/so - (1 - si^2)/si
     lean = 2 if MUT != "shell" else 1
     ratio = sp.simplify((-lean * (si - so) + (1 - so**2) / so - (1 - si**2) / si) / (3 * (si - so)))
-    ok = sp.simplify(ratio - (1 / (so * si) - 1) / 3) == 0          # p <= s: so si >= 1/4, so so/si >= 1/4 at the least
+    ok = sp.simplify(ratio - (1 / (so * si) - 1) / 3) == 0          # p <= s: so si >= 1/4, and so/si >= 1/4
     worst = min(max(0.25 / q, 1e-9) / q for q in [i / 1000 for i in range(501, 1001)])
     return ok and abs(worst - 0.25) < 1e-9, "p/s = (1/(s_out s_in) - 1)/3; the pull is slowed %.2f times at the most" % (
         1 / worst)
@@ -100,8 +111,8 @@ def c4():
     strings = 3 * math.pi / 4 / L5
     plane = [4 / math.pi * 8.5e-18 / 0.667e-9, 4 / math.pi * 2.1e-16 / 10.607e-6]
     ok = 2.1e13 < n < 2.3e13 and 3.4e9 < strings < 3.7e9 and abs(need * L5**2 / strings - 1) < 0.1
-    return ok, "plane %.1e and %.1e of it; %.1e magnetic charges; %.1e strings, %.2f for each l5" % (
-        plane[0], plane[1], n, strings, 3 * math.pi / 4)
+    say = "plane %.1e and %.1e of it; %.1e magnetic charges; %.1e strings, %.2f for each l5"
+    return ok, say % (plane[0], plane[1], n, strings, 3 * math.pi / 4)
 
 
 def c5():
@@ -110,6 +121,36 @@ def c5():
     f = 1 - m / (x**2 + 1)
     k = sp.simplify((sp.diff(f, x) / 2).subs(x, sp.sqrt(m - 1)))
     return sp.limit(k / sp.sqrt(D), D, 0) == 1, "k = sqrt(D) for small D; one quantum %.1e" % math.sqrt(1 / E_NAT)
+
+
+def c6():
+    """the balance: what comes in at the rate P stays unless glow takes it out, dD/dt = P - g k^4, k^2 = D near cold"""
+    P, g = 1e-3, 1e-2
+    D = 0.0
+    glow = (lambda k: g * k**4) if MUT != "coldglow" else (lambda k: P)
+    for _ in range(200000):
+        D += 0.05 * (P - glow(math.sqrt(D)))
+    k = math.sqrt(D)
+    return abs(k / (P / g) ** 0.25 - 1) < 1e-2, "fed steadily, it warms till its glow is the feed: k = %.3f here" % k
+
+
+def c7():
+    n = [(T / 60.0) ** 2 for T in (4e25, 9e28)]
+    bits = 2.5e28 if MUT != "pieces" else 2.5e58
+    return all(q > bits for q in n), "steps asked for: %.0e to %.0e; bits in the hole %.1e" % (n[0], n[1], bits)
+
+
+def c8():
+    D = 1 / E_NAT
+    k = lambda p: p / 2 * D ** (1 - 1 / p) if MUT != "steep" else p / 2 * D ** (1 / p)
+    first = {T: next((p for p in range(2, 4000) if k(p) * T < 60), None) for T in (4e25, 9e28)}
+    # the rule against a sum: f = u^p - D
+    p, d = 5, 1e-6
+    u = d ** (1 / p)
+    ok = abs((p * u ** (p - 1) / 2) / (p / 2 * d ** (1 - 1 / p)) - 1) < 1e-12
+    ok = ok and first[4e25] == 9 and first[9e28] is None
+    return ok, "first p that takes one quantum: %s in the shortest write, %s in the longest" % (
+        first[4e25], first[9e28])
 
 
 def fall(kind, e, t_end, n=40000):
@@ -188,8 +229,10 @@ def z4():
     return few < 0.2 and many > 0.5, "turned back: %.2f with 16 looks, %.2f with 1600" % (few, many)
 
 
-CHECKS = [("C1", c1), ("C2", c2), ("C3", c3), ("C4", c4), ("C5", c5), ("Z1", z1), ("Z2", z2), ("Z3", z3), ("Z4", z4)]
-MUTANTS = [("count", "C1"), ("area", "C2"), ("shell", "C3"), ("need", "C4"), ("light", "C5"), ("slow", "Z1"),
+CHECKS = [("C1", c1), ("C2", c2), ("C3", c3), ("C4", c4), ("C5", c5), ("C6", c6),
+          ("C7", c7), ("C8", c8), ("Z1", z1), ("Z2", z2), ("Z3", z3), ("Z4", z4)]
+MUTANTS = [("count", "C1"), ("area", "C2"), ("shell", "C3"), ("need", "C4"), ("light", "C5"),
+           ("coldglow", "C6"), ("pieces", "C7"), ("steep", "C8"), ("slow", "Z1"),
            ("arrives", "Z2"), ("tenths", "Z3"), ("blind", "Z4")]
 
 

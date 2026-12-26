@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """two_faces_check_747.py -- item 747: "the one face only looks like one face; it is in fact two".  Tested, and broken
 where
-it breaks.  The page is two_faces_calc.md.  Own code; nothing of the record is imported.
+it breaks.  The page is TWO-FACES-CHECK-747.md.  Own code; nothing of the record is imported.
 
 Shapes: ds2 = -f dt2 + dx2/f + R2 dOmega_3, R2 = x2 + w2, mouth radius 1, c = 1, a clock = mouth radius / c, y = R2 - 1.
 A: f = 1 - 1/R2.  B (cold bounce): f = y3/((1+y)(1+y2)).  C (cold room): f = y2/(1+y+y2).
