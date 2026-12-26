@@ -130,9 +130,12 @@ through our plane (675).
   the wall is as thick as its reach. *So the walls can't be made by the heavy field itself.* It takes a new one, of the
   bulk's own scale.
 - **The thickness** (computed). At strength one a wall is 0.4 to 0.8 of its reach thick on each side. One such smooth
-  wall is still an exact shape. Three that cross are not: the misfit goes as the thickness over the reach. *So the shape
-  of 638 is exact for thin walls put in by hand. For walls made of a field it is right from far off, and only rough near
-  the crossing, where we are.* That is new, and it bears on row B9, whose words name that shape. Nothing is changed.
+  wall is still an exact shape. Three that cross are not: the misfit goes as the thickness over the reach. *[Item 757
+  (`CROSSING-757.md`): that holds for three fields that don't feel each other. With fields that do, there is an exact
+  thick crossing, and it holds still when shaken. The matter is read off the shape, and the angles are still put in by
+  hand.]* *So the shape of 638 is exact for thin walls put in by hand. For walls made of a field it is right from far
+  off, and only rough near the crossing, where we are.* That is new, and it bears on row B9, whose words name that
+  shape. Nothing is changed.
 - **It takes a field for each wall** (computed). With one pair of fillings the edges pull, and the crossing comes apart.
   With three pairs that don't feel each other the edges are bare and the crossing stays (exact without gravity, G9). That
   is what 753 needs. But gravity makes them feel each other, by the thickness over the reach.

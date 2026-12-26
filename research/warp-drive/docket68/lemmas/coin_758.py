@@ -60,8 +60,8 @@ def c2(mut):
 def c3(mut):
     f0 = sp.Rational(1, 4) if not mut else sp.Rational(1, 2); E = 1; a2 = E / f0
     before = a2 * (1 - f0); ours = before + E; theirs = before - 3 * E
-    return (a2, before, ours, theirs) == (4, 3, 4, 0), "a^2 = %s E, so a = %.2f radii of a hole of E; before %s E a side, "\
-        "after %s and %s E" % (a2, math.sqrt(a2), before, ours, theirs)
+    return (a2, before, ours, theirs) == (4, 3, 4, 0), "a^2 = %s E, so a = %.2f radii of a hole of E; before "\
+        "%s E a side, after %s and %s E" % (a2, math.sqrt(a2), before, ours, theirs)
 
 
 def c4(mut):

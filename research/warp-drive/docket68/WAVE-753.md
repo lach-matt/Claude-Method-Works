@@ -32,7 +32,8 @@ record calls the same thing its push, for what it does to space beside it.
      the ground motion that quantum physics gives every field. That isn't derived.
    - Your magnetic field (676) and the other fields of the bulk aren't such motion when they are at rest. So the form of
      0.2 isn't all of our bulk.
-   - Waves that run in the outside directions go bad far down the bulk (READ).
+   - Waves that run in the outside directions go bad far down the bulk (READ). *(Item 757: so does an even wave that
+     never ends. Pulses don't, `CROSSING-757.md`.)*
    - In the wall directions Einstein's equations are near their limit. The bulk is bent there almost as tightly as its
      smallest length allows. By the plainest count the first quantum term is between a sixtieth and about all of the law
      itself. With the factor that such terms usually carry it is a few thousandths at most (recalled).
@@ -88,8 +89,10 @@ with Ω = 1 + |z|/ℓ + (|w₁| + |w₂| + |w₃|)/a.
 holds across the walls and our plane as well as between them (exact; the skeptic checked that too).
 - **For waves that all run one way this is exact at any strength,** walls and all (W12; for one wall in print since
   1999). Such a wave doesn't feel itself. So these are true solutions of Einstein's law in all eight dimensions.
-- *Against it:* if they also run in the outside directions, they go bad far down the bulk. What they do to a falling body
-  grows there without end (READ).
+- *Against it:* if they also run in the outside directions, they go bad far down the bulk. What they do to a falling
+  body grows there without end (READ). *[Item 757 (`CROSSING-757.md`, 6): an even wave that never ends goes bad there as
+  well (exact). So a held wave has to come as pulses, or its tide has to fall as the fourth power of the distance. Found
+  by a reader outside the board.]*
 - **The ripples of spin 1 and spin 0 obey equations of their own,** the same operator with terms that tie them to the
   slope of the shape (`WAVE-SUMS-753.md`, 3; exact). They keep the same light cone.
 

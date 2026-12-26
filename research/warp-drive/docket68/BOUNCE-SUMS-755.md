@@ -32,7 +32,7 @@ horizon. *Pitch* is frequency.
 | two claims in one | what it says | how it stands |
 |---|---|---|
 | (a) the shape | every place along the line turns round | proved for a round place, if nothing is lost there (725) |
-| (b) the README | all its quanta get over | **exact, if (a) holds. Nothing takes them as one, or has to** |
+| (b) the README | all its quanta get over | **exact, if (a) holds. Nothing takes them as one, or has to.** 752 had granted this half (`CHECK-755.md`, 1) |
 
 **(b) is the larger part of the gap, and it closes** (exact on a given shape, B1). A hill in space can turn a quantum
 back. Inside a hole the way over is a moment, and nothing can stay behind in a moment. It is one equation read two ways:

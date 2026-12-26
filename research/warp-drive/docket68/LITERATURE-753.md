@@ -44,11 +44,12 @@ of spacetime can be covered by harmonic coordinates" (p. 59 of 1403.7377). In ge
 (p. 8 of 1410.3490).
 
 **1.6. Waves with hidden motion go bad at the far end of the bulk.** Exact, in any number of dimensions: they "generate
-'pp curvature' singularities in the bulk located where the horizon of AdS would ordinarily be" (p. 1 of
-hep-th/9909130). In 8D the tide on a falling body grows about as depth to the 6.5 (B5). The even wave has none of this.
-The authors think that what comes back is too red-shifted to matter here (p. 4). Hawking and others don't accept that:
-"we regard singularities as a pathology" (p. 7 of hep-th/9909205). *We found no still bulk full of free waves in
-print.*
+'pp curvature' singularities in the bulk located where the horizon of AdS would ordinarily be" (p. 1 of hep-th/9909130).
+In 8D the tide on a falling body grows about as depth to the 6.5 (B5). The even wave has none of this. *[Item 757
+(`CROSSING-757.md`, 6): wrong for a wave that never ends. The even wave's own tide doesn't die off along the fall, so it
+goes bad too. A wave that comes as a pulse doesn't. Our check had looked at the hidden slopes only.]* The authors think
+that what comes back is too red-shifted to matter here (p. 4). Hawking and others don't accept that: "we regard
+singularities as a pathology" (p. 7 of hep-th/9909205). *We found no still bulk full of free waves in print.*
 
 **1.7. Matter isn't gravity's wave.**
 - A gravity wave in 8D looks to us like spins 2, 1 and 0, and never one half (C1). Electrons, quarks and neutrinos have

@@ -133,16 +133,18 @@ bluer by write/n (exact, [16]). So a mouth buys time only with energy, or with r
 
 | way | time | bill |
 |---|---|---|
-| 1. the edge sweeps in at gravity's best speed | 0.41 of a write | – |
+| 1. the edge sweeps in at gravity's best speed | 0.50 of a write (0.41 had √2 straight in; it has light's speed there) | – |
 | 2. an empty round mouth withdraws | never: it can't stir | – |
 | 3. the mouth grows to a 64th of a write | 64 of *its* clocks | 3 × 10⁴⁷ to 2 × 10⁵⁴ E, none below nought |
 | **4. the corridor widens everywhere at once** | n clocks | 2E × write/n, **none below nought** |
 | 5. a whole ball of room changes places | one stroke | a ball of 5 × 10⁹ r [21], and a bad place at its rim |
 
 - **Way 4 is the best I found, and it is your 739 in one line** (exact, [15]): *r × (how fast the widening quickens) =
-  draw/(2E/r) − 1 − (speed of widening)².* Once a corridor is widening, a draw above 2E/r keeps it so, all along its
-  length in the same moment, and no edge comes. Nothing outruns light, since no place has to tell another. So it doesn't
-  need the narrowed ruling. A plain field wound round the corridor does it. For n = 64 it costs 10²⁴ to 3 × 10²⁷ E.
+  draw/(2E/r) − 1 − (speed of widening)².* Once a corridor is widening, a draw as large as its weight keeps it so, all
+  along its length in the same moment, and no edge comes. *[Skeptic, `CHECK-755.md` 3: to start it from rest, or to
+  quicken it, needs null energy below nought; and the bill below holds only if the README is made n times bluer first.]*
+  Nothing outruns light, since no place has to tell another. So it doesn't need the narrowed ruling. A plain field wound
+  round the corridor does it. For n = 64 it costs 10²⁴ to 3 × 10²⁷ E.
 - *Against it:* the first turn, from closing to widening, still asks for a draw stronger than its own weight: 273's
   quantum place. The README then lies in new room. 139 (3) has "an expansion of that universe", but 284 (2) has "no new
   space". Its size isn't 162's, and the bill is far over 133.
