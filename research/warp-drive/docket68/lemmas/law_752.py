@@ -51,8 +51,8 @@ def l2():
     num = [abs(direct.subs({r: 1, a: v}).evalf()) for v in (sp.Rational(1, 10), sp.Rational(3, 2), 40)]
     ok = first == 0 and plain == 0 and sp.simplify(k - want) == 0 and max(num) < 1e-9
     need = 0.25 * (1 / 1e-3 - 1) * RATIO**2                          # for a pull of a thousandth, in l5^2
-    return ok and need > 1e20, "pull r^2/(r^2 + 4a), nought for no a; a thousandth of an empty hole's asks a = %.0e l5^2" % (
-        need)
+    return ok and need > 1e20, ("pull r^2/(r^2 + 4a), nought for no a; a thousandth of an empty hole's asks "
+                                "a = %.0e l5^2" % need)
 
 
 def l3():
