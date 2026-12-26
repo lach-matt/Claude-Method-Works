@@ -23,6 +23,9 @@ mouth in five dimensions, f = 1 - 1/r^2, our plane through its middle.  A wave o
      light's strength.  Where e B is over the Higgs' mass squared its value is nought.  How far that reaches, and how
      many lines it takes to cover the hill.
   H7 (computed) GETTING THE REST MASS BACK far out turns next to nothing back.
+  H8 (exact hill; the cost an estimate) THE WIGGLE IN THE SHAPE THAT STRINGS MAKE THEMSELVES, f = (1 - 1/r)^2: the hill
+     is 1/(4 sqrt 2) = 0.177 units, a quarter of light's.  What it costs to bring the README out on 3.6e9 strings, three
+     ways to swing each, with less than one quantum turned back.
 """
 import argparse
 import math
@@ -218,9 +221,32 @@ def h7():
         "%.0e" % max(o, 1e-20) for o in out)
 
 
-CHECKS = [("H1", h1), ("H2", h2), ("H3", h3), ("H4", h4), ("H5", h5), ("H6", h6), ("H7", h7)]
+def h8():
+    u = sp.symbols("u", positive=True)                               # u = 1/r: V = f f'/r
+    V = 2 * (1 - u)**3 * u**3
+    top = [V.subs(u, r) for r in sp.solve(sp.diff(V, u), u) if 0 < r < 1][0]
+    hill = sp.sqrt(top)
+    tracks, out = 3 * 3.6e9, []
+    if MUT == "one way":
+        tracks = 1.
+    for T in (3.7e25, 9.3e28):
+        # quanta thinly spread over the places at colours just over c: each brings log2(e/p) bits, p its odds
+        c, quanta = 1., 1e27
+        for _ in range(200):
+            c = math.log(quanta) / 25                                # what comes back falls as e^(-25 w) (LINE-SUMS-751)
+            width = .15
+            places = tracks * T * width / (2 * PI)
+            p = quanta / places
+            quanta = .5 * quanta + .5 * N / max(math.log2(math.e / p) if p < 1 else 1, 1e-9)
+        out.append(quanta * (c + width / 2) / E)
+    ok = sp.simplify(hill - 1 / (4 * sp.sqrt(2))) == 0 and .3 < out[1] < out[0] < .8
+    return ok, "hill %s = %.3f units; the README costs about %.2f E in the shortest write, %.2f in the longest" % (
+        hill, float(hill), out[0], out[1])
+
+
+CHECKS = [("H1", h1), ("H2", h2), ("H3", h3), ("H4", h4), ("H5", h5), ("H6", h6), ("H7", h7), ("H8", h8)]
 MUTANTS = [("flat", "H1"), ("slack", "H2"), ("turns", "H3"), ("both", "H4"), ("tracks", "H5"), ("weak", "H6"),
-           ("sharp", "H7")]
+           ("sharp", "H7"), ("one way", "H8")]
 
 
 def run():

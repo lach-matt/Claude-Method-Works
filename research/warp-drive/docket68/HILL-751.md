@@ -1,0 +1,127 @@
+# The hill at position n: what can climb it, and what behaves like light (item 751)
+
+M, 751: "Yes, work out the hill at position n. But look not only at light but whatever else can and may climb that hill.
+And what of those behaves like light".
+
+The long sums are two second hands': `HILL-SUMS-751.md` (`lemmas/hill_sums_751.py`, 16 checks, 16 mutants, all caught)
+for everything that spreads freely, and `LINE-SUMS-751.md` (`lemmas/line_sums_751.py`, 14 and 14) for what runs along
+lines and strings. The board's own check is `lemmas/hill_751.py` (H1 to H8, 8 mutants, all caught). The published work is
+in `LITERATURE-751.md`. Labels: exact, computed, estimate, READ, recalled, deduced. No row is changed, and nothing is
+ruled out (746).
+
+**Words.** The *hill* is the wall round a mouth that turns slow waves back. Blue waves get over it, red ones don't. GeV
+come in pairs, for the small and the large mouth. *E* is the README's energy. A *write* is the time the README takes. A
+*face* is a mouth's edge.
+
+## 0. In short
+1. **Light always has a hill at position n, whatever the shape of the mouth** (exact). Its top is at 16.4 or 0.66 GeV.
+2. **With just E of light the README doesn't get over it whole,** except at a cold mouth in the longest write (computed).
+   It takes 1.05 to 11 E. And 5 to 9 in 100 of that light is thrown back, which shuts a far mouth that has a face long
+   before the README is through.
+3. **What climbs best is what your rule keeps out.** Heavy things have no hill at all. Neutrinos and electrons have a
+   lower one than light. All of them have rest mass.
+4. **Three things have next to no hill, or none.** All three run *along* something:
+   - a **charged thing with no rest mass** on a magnetic line: none, at any shape (exact);
+   - **a wave that light and the charge on many lines make together:** none (exact, if the charge has no rest mass);
+   - **the wiggle of a string** that runs through both mouths: a low one, and a quarter of light's height in the shape
+     that such strings give a mouth themselves (exact).
+5. **The wiggle is the best of them.** It has no rest mass, runs at light's speed and can swing three ways. On the
+   strings that would keep both mouths cold, the README would get out for **0.4 to 0.6 E, with not one quantum thrown
+   back** (computed). So just E would be enough, as you have it at 133. *The strings that pull (750) would be the road
+   too.* We don't have such strings.
+6. **It cures the hill, and only the hill.** A mouth with a pull still shuts by its pull (745). And whatever comes out
+   still has to be paid by position n's own mouth (750), on lines as anywhere.
+
+## 1. The hill, kind by kind
+
+| what | rest mass | top of its hill, GeV | thrown back at 10; 15; 23 GeV, small mouth | may it cross? |
+|---|---|---|---|---|
+| light | none | 16.4; 0.66 | 88; 42; 3 in 100 | yes |
+| gravity's waves in the bulk | none | 23 to 37; 0.9 to 1.5 | nearly all; 99; 41 and more | yes |
+| your separate field, in the bulk | none we know | 16.5; 0.67 | 79; 36; 4 | not barred |
+| neutrinos | hardly any | 14.2; 0.58 | 60; 19; 1.6 | no (680) |
+| electrons, muons | yes | 14.2; 0.58 | 60; 19; 1.6 | no |
+| W, Z, Higgs, top | heavy | none | next to nothing | no |
+| charged, no rest mass, on a magnetic line | none | **none** | nothing | see 2 |
+| the wiggle of a string | none | 12.6; 0.51, or **4.1; 0.16** in its own shape | 35; 10; 1, or nothing over some 30 GeV | yes |
+
+- **Why light has one** (exact). Light can't leave a round mouth straight out: its field lies across its way, so it
+  always swings round a little. That swing is what the hill turns back. No shape is free of it.
+- **At our own end there is the same hill, and there it does no harm.** What it throws back goes off into our own sky.
+- **What the hill costs light:** at least 1.05 E in the longest write, 1.5 E at the small mouth, 11 E in the shortest
+  write, with 5 to 9, 5 to 7 and 1 in 100 thrown back (computed). To have not one quantum thrown back takes 4.3 to 6 E,
+  or 16 to 18. *Two figures of the record were too kind:* 2.5 in 100 at E (741), and 0.8 to 1.5 E (702), which had
+  counted our hill and not theirs.
+- **What is thrown back does harm only where there is a face.** There it waits at the edge and shuts the way out after 68
+  clocks at a mouth with a pull, or some 10¹⁰ to 10¹² at a cold one (estimate). A write is 10²⁵ and more.
+
+## 2. On magnetic lines: charged things
+- **No hill, at any mouth shape** (exact; in print since 1991, READ). One state on each line doesn't swing at all.
+- **But the charged things we know have rest mass.** An electron is thrown back 6 times in 10 million at the large mouth.
+  That is still 10²¹ quanta, and one is enough to harm a white face (computed; READ).
+- **Close to a strongly magnetic mouth they have none** (READ: Maldacena 2020, and others). A strong enough field puts
+  out the Higgs field, and with it the rest mass of electrons and quarks. *There they run just as light does.* Further
+  out they get it back.
+- **How far that reaches** (computed; the rule READ): to cover the top of the hill takes 116 lines at the small mouth,
+  and 71,000 to 73,000 at the large, where we have 15,800. But if the zone ends close by, the mass comes back so sharply
+  that *more* is thrown back than without it (estimate). It only helps when it reaches far: some 10 million lines at the
+  small mouth. At the large one the lines would snap first.
+- **And your rule?** Both sides, and you decide. *For:* by 680 matter is what can stand still, and nowhere between the
+  inside of the mouth and the far side of the hill can such a thing stand still. *Against:* what arrives in position n's
+  sky is an electron, and our matter doesn't travel (386, 491).
+
+## 3. Light and charge as one wave
+- Near many lines, light whose field runs along them and the charge on them move as one. That makes two waves: one with a
+  higher hill, and **one with none** (exact for charge with no rest mass). At the large mouth 35 ways of it are more
+  light than charge.
+- **In a strong form it is exact:** any pattern in angle and time runs out along the lines at light's speed, and nothing
+  comes back (H4; in print 2013, READ). It needs charge that itself runs at light's speed.
+- *With real electrons* it breaks up far out, 5 to 45 times in 100, into an electron and its opposite. Those are matter.
+- *With 8 billion lines at the small mouth* it would be nearly pure light, in 180,000 lanes, for half of E (estimate).
+
+## 4. On strings: the wiggle
+- **What it is.** Pluck a string that runs through both mouths, and the pluck runs along it at light's speed. It has no
+  rest mass, whatever the string weighs (exact).
+- **Its hill** is that of a wave with no swing, lower than light's: 12.6 or 0.51 GeV at an empty mouth. **In the shape
+  that the strings give the mouth themselves it is 4.1 or 0.16 GeV,** a quarter of light's (exact, H8).
+- **What it could carry** (computed; the board's own estimate agrees): on the 3.6 × 10⁹ strings that would keep both
+  mouths cold, all of the README for 0.61 E in the shortest write and 0.42 E in the longest, with not one quantum thrown
+  back.
+- **That ties three of your ideas together** (deduced): the tension that opens the corridor (739), the line between two
+  opposite charges (709, 710), and the road for the README. One and the same thing would do all three.
+- **What goes against it.** The strings are a new field, and nobody has seen one. They'd have to be there from the first
+  moment, and if they ran out to ℓ they'd weigh 10⁸ E or more (READ). The wiggle can't leave its string, so at position
+  n something has to take it up. And it doesn't cure what the README's own weight does to the mouths (748, 750).
+- *Your magnetic lines, when there are enough of them, turn into such strings* (deduced, by the law of 676). With 15,800
+  we are at 2 parts in 100 million of that.
+
+## 5. What of those behaves like light?
+
+| | no rest mass | no least price | light's speed | no hill | runs free |
+|---|---|---|---|---|---|
+| **light** | yes | yes | yes | no | yes |
+| **gravity's waves** | yes | yes | yes | no, a higher one | yes, but position n's plane hardly takes them up |
+| **the wiggle of a string** | yes | yes | yes | a low one | no, only along its string |
+| **light and charge as one** | nearly | nearly | nearly | yes | only along the lines |
+| a charged thing, close to a strongly magnetic mouth | yes, there | yes, there | yes, there | yes | no, and further out it is matter |
+| an electron on a line | no | no | all but | nearly | only along the line |
+| a neutrino | hardly any | hardly any | all but | no, a lower one | yes |
+| sound, and "light-like" things in crystals | the thing itself, yes | yes | no, far slower | – | only inside the matter |
+
+- **So two behave just like light, and one of them has the lower hill:** gravity's waves and the wiggle of a string.
+- **They carry as much news too.** At the same power every one-way lane carries the same number of bits at the most,
+  whoever runs on it (READ; tested for heat, not found tested for bits).
+
+## 6. Settled, and not
+**Settled** (round, still shapes, thin waves): that light always has a hill; that a charged thing without rest mass on a
+magnetic line has none; the wiggle's hill; what the hill costs light. **Not settled:** whether there are such strings,
+and what puts them there. How sharply the rest mass comes back round a magnetic mouth. How a face stands what is thrown
+back. Whether your rule lets by a thing that has no rest mass where it crosses and gets one further out. *How anyone
+reads what comes out is closed here, not read.*
+
+**For M, in plain words.** Position n does have a hill, and light always has to climb it. With just the README's own
+energy it can't quite, and what slips back shuts the far mouth. Heavy things climb it easily, but they are matter. What
+has no trouble is what runs along something. The best of those is a wiggle on a string that runs through both mouths: it
+behaves like light in all but one thing, that it can't leave its string. And if such strings were what holds the
+corridor, the README could go out along them for about half of its own energy. We don't have the strings. The magnetic
+lines you have pointed to are the nearest thing to them.
