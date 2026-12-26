@@ -437,6 +437,25 @@ each carries. For each, what is missing is named, and so is what would supply it
    string. The wiggle comes nearest to light and would bring the README over the hill for half of E, but the strings
    of 750 draw each other and bunch up in some ten clocks, and we have none. And the hill isn't what decides: what
    shuts the far mouth first is its pull, or the README's own weight.]*
+
+   *[Items 752 and 753 (`LAW-752.md`, `BOTH-752.md`, `WAVE-753.md`): M rules that something may carry the README if it
+   has no rest mass where it crosses, even if it gets some farther out, and corrects the board: the README in the
+   corridor is a superposition to which both mouths contribute, over the hill and not over it. For each quantum that
+   is exact. If the README goes over as one whole, its own weight isn't in the way of that, where each branch has its
+   own shape of space (neither is shown). It still has to come out, and as light with E it is as long as a write, so
+   the coming out is as hard as before. The bulk's law is exactly Einstein's in five dimensions and in eight on two
+   conditions, 328 and that gravity is the shape of space alone in the plainest form, and nothing settles the second.
+   In nature it is off by a part in 10²⁰ or less at a mouth, which is too much for a cold one to be set by the law.
+   And Einstein's equations in all eight dimensions can be written exactly as a wave that acts on itself, stirred by
+   all motion, its own included, and by the pull of our plane and the walls. It runs on a still shape, and how that is
+   spread gives G (gravity's leak, 656 and 657). Hidden motion is rest mass (635). Gravity's own waves can't be
+   electrons or quarks, and plain motion can't make the walls. M's two ideas on that, item 754 (`MAGNET-754.md`):
+   magnetism is the known way to make half spin out of whole, and gravity's own pole does it with nothing but gravity,
+   but only round a hidden direction that closes on itself, and ours are endless. And it pushes the wave off. An
+   ordinary magnetic field can't be a wall by itself. The slope of a one-number field across it can, and our plane is
+   already so (659, an angle). Where two unlike magnetic fillings meet, equally deep, the border is a wall of that
+   kind. The three walls would need such a field each, at strength one 10⁴ to 10⁵ times heavier than our plane's, and
+   would then be about as thick as they reach, while the shape of 638 takes thin ones.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

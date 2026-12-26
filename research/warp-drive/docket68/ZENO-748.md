@@ -86,6 +86,9 @@ mouth learns where it is (READ: Danielson, Satishchandran and Wald 2022).
 for a whole write. The place of the whole README taken as one would be told at once. At a cold mouth the whole README
 could go by over a write, and next to nothing would be told.
 
+*[Item 752 (`BOTH-752.md`, 4): too kind to a cold mouth. This held the mouth's weight fixed. A whole README adds to
+it, warms it, and is found out by our mouth's heat after some 43 clocks (estimate).]*
+
 **This may be a second reason for cold mouths.** At 724 the README moves through the bulk "as a superposition of its
 state in one of two positions", and at 740 that collapses once it witnesses itself in position n. A mouth with a pull
 may learn where it is before that, if its weight counts as one thing. *It isn't shown.* The README weighs as much as the

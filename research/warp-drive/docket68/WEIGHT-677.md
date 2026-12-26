@@ -133,6 +133,9 @@ So a filled shell and a magnetic charge are one shape. But the shape's form has 
 can't say how heavy the charge is. No one seems to have joined positive geometry to magnetic charge before (three
 searches, none found).
 
+*[Item 754 (`MAGNET-754.md`): for one step that count is two states, and that is spin ½. So a charge of whole spin
+beside the least pole has half spin.]*
+
 **Is that the setting you had in mind?** In part. The segment holds the count, Madelung's order is how the count is
 filled, and Löwdin's way is what puts energies on it. That is a sound frame for magnetic fields. The weight itself
 came from the last of the three.

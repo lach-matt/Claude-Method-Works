@@ -163,7 +163,32 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at item 751 (the hill at position n, what else climbs it, what behaves like light).** You said yes
+**Where it stands, at items 752 to 754 (over the hill and not over it, whether the bulk's law is Einstein's, gravity
+in the bulk as a wave, magnetism for the spin and the walls).** You ruled that something may carry the README if it
+has no rest mass where it crosses. You corrected us on the hill. And you asked whether gravity in the bulk is exactly
+Einstein's, and whether it can be described as a primordial wave. On what doesn't fit there you had two ideas, both of
+magnetism.
+- **Can gravity in the bulk be written as a wave? Yes, exactly.** Einstein's equations in all eight dimensions are the
+  equation of a wave that acts on itself. What stirs it is all the motion there is, its own included, and besides that
+  the pull of our plane and the walls. It runs on a still shape, and how that is spread sets the strength of our
+  gravity, which is gravity's own leak of 656 and 657.
+- **Hidden motion is rest mass** (635), and never below nought. But gravity's own waves can't be electrons or quarks.
+  And plain motion only pushes, while the walls pull.
+- **Your two ideas on what doesn't fit** (754). Magnetism is the right kind of answer for the missing spin: a charge
+  beside a pole has half a turn, and gravity's own pole does it too. But gravity's pole needs a hidden direction that
+  closes on itself, and ours don't. A wall can't be an ordinary magnetic field. It can be an angle that turns across
+  it, as our own plane is, or the border between two unlike magnetic fillings. For the three walls it takes a far
+  stronger field.
+- **Is the bulk's law exactly Einstein's?** As a law yes, on your one light cone and on one more condition that
+  nothing settles: gravity is the shape of space and nothing else. In nature it is off by a part in 10²⁰ or less at
+  our mouth. Only a cold mouth would notice, and it can't be set by any law.
+- **You corrected us: both mouths contribute, and the README is over the hill and not over it.** For each grain of
+  light that is exact. If the README goes over as one whole, its own weight isn't in the way of that. What we don't
+  have is what moves all of it at one stroke.
+- **The coming out is as hard as before.** As light with E the README is as long as a write, and position n's mouth
+  has to last that long.
+
+**Where it stood, at item 751 (the hill at position n, what else climbs it, what behaves like light).** You said yes
 to working the hill at position n, and asked us to look not only at light but at whatever else can and may climb it,
 and which of those behaves like light.
 - **Position n does have a hill, and light always has to climb it,** at every round mouth. With just E it can't quite.
@@ -3746,6 +3771,63 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Item 754: magnetic gravity for the missing spin, and magnetic walls** (`MAGNET-754.md`; `magnet_754.py` 10/10,
+mutants 10/10; `magnet_sums_754.py` 33, 33 mutants; `lit_754.py` 17, 17 mutants; `check_754.py` 9, 9 mutants):
+- **M-MAGNETIC-GRAVITY and M-WALLS-MAGNETIC (two ideas) (754).** Carried as M's. No row and no status changes.
+- **Spin from magnetism** (exact): e g/4π at any distance, ½ for the least pole. A pair with no net pole has half spin
+  when its charge is odd. By electric charge that fails for neutrinos, the up quark and the W. By B − L there is a
+  pole, with colour in it, beside which a lepton counts −1 and a quark −1, 1, 1 by colour: ½ for every known kind of
+  matter, and whole turns for gluons. The least pole, 0, 0, 1, fails for quarks.
+- **Gravity's own pole** (exact): V(space) + (dχ + 2m cos θ dφ)²/V, V = 1 + 2m/r, with even clocks, is empty in five
+  dimensions. A wave with one unit of motion round χ has j(j + 1) = ¾. It needs χ closed, and the pole pushes the wave
+  off. The shape of 638 has only the ten motions of our own spacetime.
+- **Which field strength makes a wall** (exact, all ways to lay its legs in eight dimensions): one leg, across the
+  wall, or its seven-legged twin along it. Ordinary lines, tangled and at rest across, pull half their weight, and 5/6
+  with a filling to hold them.
+- **Two unlike fillings:** U = λ(A² + B² − v²)² + κA²B². For stiff λ the border is an angle in the wave sin²2α, with
+  the pull v³√(κ/2) and nothing across it (exact). Three such borders of three fields cross at right angles with bare
+  edges (exact without gravity).
+- **How strong** (computed): 12 l₈/(8πa) = 0.28 to 0.14 of the bulk's own unit, so at strength one 0.8 of its scale: 6
+  × 10⁸ to 3 × 10¹⁰ GeV. The half thickness is then 0.4 to 0.8 a.
+
+**Item 753: gravity in the bulk as one wave, and its field equations in eight dimensions** (`WAVE-753.md`;
+`wave_753.py` 14/14, mutants 14/14; `wave_sums_753.py` 33, 33 mutants; `lit_753.py` 15, 15 mutants; `check_753.py` 8,
+8, with `check2_753.py` 6, 6):
+- **M-PRIMORDIAL-WAVE-Q (a question, answered yes) and M-FIELD-EQUATIONS-8D (a direction) (753).** Carried as M's. No
+  row and no status changes.
+- **The law** (exact): R_AB = 8πG₈(T_AB − g_AB T/6) − 7(1/ℓ² + 3/a²) g_AB. In wave coordinates g^CD ∂_C∂_D g_AB =
+  −2R_AB + first slopes, for all 36 parts alike. 8 of the 36 hold no second rate of change, and 20 kinds are free.
+- **Small waves** (exact to first order; at any strength if they all run one way): with ψ = Ω⁻³h, (□₄ + ∇² − V)ψ =
+  −16πG₈Ω⁻³T, V = 12|∇Ω|²/Ω² − 3∇²Ω/Ω. −∇² + V is a sum of squares, so m² is never below nought, and nought only for
+  Ω⁻³.
+- **How our gravity lies in the bulk** (exact): as Ω⁻³. Its weight is (2/15)ℓa³ and G = G₈ × 15/(2ℓa³).
+- **A crowd of massless motion** (exact): 1/7 of its energy as push each way; seen by us, 4/7 of its energy squared is
+  rest mass; the bulk's mean bend is the same number wherever only such motion is. It never pulls, and a wall pulls as
+  hard as it weighs.
+- **What gravity's waves show us** (exact count): with mass, spin 2 once, spin 1 three times, spin 0 six times. Never
+  ½.
+- **The space of shapes** (exact): 27 plus and one minus at each place, the minus being the size. An empty whole with
+  no walls and no constant, that only stretches, moves in it as light does.
+
+**Item 752: is the bulk's law Einstein's; over the hill and not over it; no rest mass where it crosses**
+(`LAW-752.md`, `BOTH-752.md`; `law_752.py` 3/3, mutants 3/3; `both_752.py` 5/5, 5/5; `law_sums_752.py` 16, 16 mutants;
+`both_sums_752.py` 13, 13; `lit_752.py` 18, 18; `check_752.py` 9, 9):
+- **M-NO-REST-MASS-WHERE-IT-CROSSES (a ruling), M-IS-IT-EINSTEINS, M-BOTH-MOUTHS-CONTRIBUTE,
+  M-OVER-AND-NOT-UNTIL-OBSERVED (752).** Carried as M's. No row and no status changes. 99 rows, 44 proved.
+- **In eight dimensions** (exact, first order): the two extra Lovelock terms fold to α₅ = 10(α₈ + 54β₈/a²). A wave of
+  gravity ends α₈ on 328, a hole drawn out through the depth ends β₈: v² = (1 + 216b)/(1 − 72b).
+- **One cone and not Einstein's** (exact): F(φ)R, with F above nought and an ordinary field. In stretched lengths
+  light meets T/F + (4/3)(F′/F)², never below nought, so a sphere of light that closes never comes out into a far sky
+  (round).
+- **A small share s left out of a cold mouth's balance** gives the pull 2√s (exact for lines of force).
+- **A way through with gravity's sign turned at the throat** (exact, five dimensions): (a + bX)^(4/3) times a plain
+  throat, F = 1 − φ². Its own round wave grows e-fold in 1.4 clocks or more.
+- **One wave, two pasts** (exact): the pattern in position n's sky is G from the corridor and 1 − G from that sky.
+  Free quanta are all over with the chance Gⁿ. The states here, inside and there weigh the same in each universe from
+  far off.
+- **A whole with a shape for each branch** isn't shut out by its own weight in going over. In coming out as light with
+  E it is a train of 4 × 10²⁴ clocks or more, so there it is.
 
 **Item 751: the hill at position n, what else climbs it, and what behaves like light** (`HILL-751.md`; `hill_751.py`
 9/9, mutants 9/9; `hill_sums_751.py` 16, 16 mutants; `line_sums_751.py` 14, 14; `lit_751.py` 18, 19; `check_751.py` 7,

@@ -43,6 +43,8 @@ bounce starts from that sum. A second reader got the same by two other routes.
 
 **What "exact" leaves out.**
 - The depth. It is taken as endless here. For a body that is off by 2 parts in 10^11 to 1 in 10^8.
+  *[Item 754 (`MAGNET-754.md`): and the walls, taken as thin. A wall made of a field is about as thick as it reaches,
+  and then this form is right from far off and only rough near the crossing.]*
 - Our own plane, matter and light. The magnetic charges' field changes by up to 2 parts in 100.
 - The bounce's own turn. It isn't an empty shape, so there the three walls' directions are pushed on. That the bounce
   itself carries over is assumed.
@@ -120,6 +122,8 @@ far edge is also a quantum place, about one clock from here. Nobody has shown th
   same on both sides of our plane.
 - *The angles between the walls.* At right angles they pull on nothing here, so they make no fifth force. Whether they
   stay at right angles is open.
+  *[Item 753 (`WAVE-753.md`, 1): they stay at right angles, for thin walls that pull evenly with nothing on their
+  edges.]*
 - *Where position n is.* Past the still bulk's first horizon there is more of our own bulk, which 684 rules out for it.
   Past the last one the start settles nothing (484). What is left is a bulk of its own, reached through the corridor's
   hole. That is yours to confirm.

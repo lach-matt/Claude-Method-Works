@@ -97,6 +97,9 @@ as ρ, warm or cold.
 
 - **The rays always get through, in order and colour** (exact, round). What ends the way out is what piles up at a face
   with a pull.
+  *[Item 752 (`BOTH-752.md`, 3): this table counts the README going piece by piece. Going over as one whole, with a
+  shape of space for each branch, its own weight isn't in the way (neither is shown). Coming out as light with E, it
+  goes piece by piece again.]*
 - **The last row is the way in print** (`LITERATURE-748.md`, A2). A mouth below its cold weight has no face, so nothing
   piles up, and light goes through with its weight until the margin is used up. For us the margin would be all of E.
   *Against it:* it takes energy below nought inside, our mouth isn't black until the end, and the way is open both ways

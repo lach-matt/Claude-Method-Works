@@ -25,6 +25,9 @@ each unit of depth. So G = G₅ × (1/ℓ). The same one number gives:
 This is the leak in its safe form. At 650 I gave our plane an extra gravity term of its own, and that is what broke
 the light cone at 653. Here nothing is added. Gravity simply reaches us from the bulk, and the light cone is kept.
 
+*[Item 753 (`WAVE-753.md`): the same in all eight dimensions. Our gravity lies in the bulk as Ω⁻³, and its share at
+our place gives G = G₈ × 15/(2ℓa³) (exact).]*
+
 Your reading at 650 holds in this form too. At ℓ = 8.24 μm, one pixel of the bulk holds bending worth 2.6 × 10²¹ kg,
 and one smallest cell holds 6 × 10⁻⁴¹ of its own Planck energy.
 

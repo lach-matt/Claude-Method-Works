@@ -26,8 +26,8 @@ record calls the same thing its push, for what it does to space beside it.
 4. **Hidden motion is mass** (exact). A gravity wave that also runs in the outside directions looks to us like something
    with rest mass. Its mass is never below nought, so the shape doesn't fall apart by such waves.
 5. **What goes against it, first of all:**
-   - Gravity's own waves can't be all matter. They show us spin 0, 1 and 2, and never the spin ½ of electrons and
-     quarks.
+   - Gravity's own waves can't be all matter. They show us spin 0, 1 and 2, and not the spin ½ of electrons and
+     quarks. *(Item 754: beside gravity's own pole they can, but that takes a closed hidden direction.)*
    - Motion without rest mass only pushes. The walls pull. So the still shape isn't made of such motion, unless it is
      the ground motion that quantum physics gives every field. That isn't derived.
    - Your magnetic field (676) and the other fields of the bulk aren't such motion when they are at rest. So the form of

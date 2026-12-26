@@ -19,6 +19,8 @@ come in pairs, for the small and the large mouth. *E* is the README's energy. A 
 2. **With just E of light the README doesn't get over it whole,** except at a cold mouth in the longest write (computed).
    It takes 1.05 to 11 E. And 1 to 9 in 100 of that light is thrown back, which shuts a far mouth that has a face long
    before the README is through.
+   *[Item 752 (`BOTH-752.md`): this counts light quantum by quantum. Until a face can tell, each quantum is over and
+   not over at once.]*
 3. **What climbs best is what your rule keeps out.** Heavy things have no hill at all. Neutrinos and electrons have a
    lower one than light. All of them have rest mass.
 4. **Three things have next to no hill, or none.** All three run *along* something:
@@ -32,6 +34,8 @@ come in pairs, for the small and the large mouth. *E* is the README's energy. A 
 6. **The hill isn't what decides.** Where a far mouth has a pull, its pull shuts it (745). Where it is cold, the README's
    own weight shuts it first (748, 750). Where it has no face, the hill does no harm. So climbing the hill better opens
    no way that is shut now. What it can do is lower the price, to E or less, as you have it at 133.
+   *[Item 752 (`BOTH-752.md`): if the README goes over as one whole, and each branch has its own shape of space, its
+   own weight isn't in the way of that. For the coming out this stands: as light with E it is as long as a write.]*
 
 ## 1. The hill, kind by kind
 
@@ -74,6 +78,8 @@ come in pairs, for the small and the large mouth. *E* is the README's energy. A 
   inside of the mouth and the far side of the hill can such a thing stand still. *Against:* what arrives in position n's
   sky is an electron, its charge has come across with it, and at 491 it is "only information passing through". A like
   question has waited since 680 and 683: whether the magnetic charges that go in count as README (418).
+  *[Item 752: M rules yes. Something may carry the README if it has no rest mass all the way through the corridor and
+  over the hill, even though it gets rest mass farther out.]*
 - **A road without a hill runs both ways** (exact). A stray charge in position n's sky that meets a line is led straight
   onto the far mouth, and what falls in is README by your 418.
 

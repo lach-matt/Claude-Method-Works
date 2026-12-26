@@ -10,6 +10,9 @@ The page is MAGNET-754.md.  Own code.  Units: hbar = c = 1; e an electric charge
   G2 (exact, counting) A pair (e1, g), (e2, -g) shows no magnetism and holds (e1 + e2) g/(4 pi).  So with the least pole
      the spin is a half when the pair's charge is odd, and whole when it is even.  Electrons fit.  Neutrinos (no charge,
      one half) and the W (one charge, whole) don't.
+     With three times B - L in the charge's place (quarks 1, leptons -3) odd and even fit every known kind.  And
+     with colour in the pole there is one beside which a lepton counts -1 and a quark -1, 1, 1: a half for each, whole
+     turns for gluons.  Light's charge has none.
   G3 (exact) Gravity's own pole along a closed hidden direction is empty space, bent, in five dimensions: Ricci = 0.
   G4 (exact) A plain wave with one unit of motion round that direction has its lowest state at total spin 1/2 there: the
      pattern exp(i chi/2) cos(theta/2) turns with j(j + 1) = 3/4.  So gravity alone can make a half, where a hidden
@@ -22,7 +25,7 @@ The page is MAGNET-754.md.  Own code.  Units: hbar = c = 1; e an electric charge
   G7 (exact) An ordinary magnetic field (two legs), tangled evenly in a wall and at rest across it, pulls half as hard as
      it weighs.  A wall that looks the same to everybody moving along it has to pull just as hard as it weighs.
   G8 (exact) Two unlike fillings, equally deep: U = lam (A^2 + B^2 - v^2)^2 + kap A^2 B^2.  For stiff lam the border is
-     an angle in one wave, sin^2(2 al), the same law as the heavy field's (659).  Its pull is v^3 sqrt(kap/2).  It pulls
+     an angle in one wave, sin^2(2 al), the form of the heavy field's law (659).  Its pull is v^3 sqrt(kap/2).  It pulls
      as it weighs, with nothing across.
   G9 (exact, no gravity) Three such borders, each of its own field, cross at right angles with nothing on the edges.
   G10 (computed) How strong: a wall's pull is (12/a)/(8 pi G8), 0.28 to 0.14 in units of the smallest length of the
@@ -66,8 +69,19 @@ def g2(mut):
     fit = {k: (q % 2 == s2 % 2) for k, (q, s2) in known.items()}
     ok = all(v == {abs(q) % 2} for q, v in half.items())
     want = {"electron": True, "muon": True, "photon": True, "neutrino": False, "W": False, "Higgs": True}
-    return ok and fit == want, "spin is a half just when the net charge is odd; fits: %s; doesn't: %s" % (
-        ", ".join(k for k in fit if fit[k]), ", ".join(k for k in fit if not fit[k]))
+    # three times (B - L), and twice the spin: every kind the standard model has, with a right-handed neutrino or not
+    kinds = {"quark": (1, 1), "antiquark": (-1, 1), "charged lepton": (-3, 1), "neutrino": (-3, 1), "photon": (0, 2),
+             "gluon": (0, 2), "W": (0, 2), "Z": (0, 2), "Higgs": (0, 0), "graviton": (0, 4)}
+    rest = all(q % 2 == s2 % 2 for q, s2 in kinds.values())
+    # poles with colour: whole counts n_i for a quark's three colours, their sum fixes the lepton's count
+    good = [q for q in itertools.product(range(-3, 4), repeat=3) if q == tuple(sorted(q)) and abs(sum(q)) == 1
+            and all(abs(n) == 1 for n in q)]
+    light = [(y, u) for y in range(-3, 4) for u in itertools.product(range(-4, 5), repeat=3)               # e: -y, W: y
+             if abs(y) == 1 and sum(u) == 2 * y and all(abs(n) == 1 and abs(n - y) == 1 for n in u)]        # d = u - y
+    rest = rest and good == [(-1, -1, 1), (-1, 1, 1)] and not light
+    return ok and fit == want and rest, "spin is a half just when the charge is odd; by electric charge it fits %s, "\
+        "not %s; by three times B - L all %d kinds" % (", ".join(k for k in fit if fit[k]), ", ".join(
+            k for k in fit if not fit[k]), len(kinds))
 
 
 def ricci(g, X):

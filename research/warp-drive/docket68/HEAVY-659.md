@@ -36,6 +36,8 @@ This is row B5b's own field, written out. I checked every one of its equations a
 Two things stand out:
 - **It can be closed.** Its energy law repeats, with a single wave, so the field can be an angle. Going through our
   plane it makes exactly one full turn and arrives where it started. The bulk is then one and the same on both sides.
+  *[Item 754 (`MAGNET-754.md`): a border between two unlike magnetic fillings, equally deep, has a law of this form
+  (exact, in a simple model).]*
 - **Nothing is loose in it.** The law has three constants, and our plane being flat fixes one. Move that one by
   1 percent and the field no longer settles.
 

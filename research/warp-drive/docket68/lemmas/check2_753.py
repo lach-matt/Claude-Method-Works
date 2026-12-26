@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """check2_753.py -- a skeptic's third round on item 753: four claims of the second hand (WAVE-SUMS-753.md).
 
-Shape: g = O^-2 flat, O = 1 + k.|x|, four outside directions, k = (1/ell, 1/a, 1/a, 1/a).  Curvature: my own, check_753.py.
+Shape: g = O^-2 flat, O = 1 + k.|x|, four outside directions, k = (1/ell, 1/a, 1/a, 1/a).
+Curvature: my own, check_753.py.
   S1  Spin 0: from my curvature the two wave equations, and m^2 (S^2 + 2 N^2) = T^2/2 + 3 Q^2 + a flow, at a random
       point.
   S2  The wall's own term, 12 c u^2 - 48 c m^2 zeta^2 with u_l = 2 d_l zeta - S_0l: with gravity let go (S = 0) it must

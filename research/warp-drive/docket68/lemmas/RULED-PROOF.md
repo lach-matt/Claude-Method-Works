@@ -69,3 +69,7 @@ A second route has the same end: a plane gravity wave gives five shifts that add
 **Not claimed.** That a front off the cone would break causality. That needs α much greater than the bulk's smallest
 length squared (READ: Camanho and others), and α could be as small as that length. **What would derive the step** is
 an argument that reaches down to there. Until then B8 agrees with definition B6', which is written in Einstein's law.
+
+*[Item 752 (`LAW-752.md`): the row leans on a second condition beside 328, that the law is about the shape of space
+alone and of second order. M's paper names it, and the row doesn't. On both, 328 used in eight dimensions ends both
+extra terms that eight allow. Proposed for the row's words, not carried.]*

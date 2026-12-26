@@ -65,6 +65,9 @@ endless with no gap. See `lemmas/FIELD-PROOF.md`, section 6.]*
 
 **It fits the heavy field** (computed, exact). Suppose light's strength at each depth follows cos² of the heavy field's
 angle. That is the one wave the heavy field's own energy already has (659). Then:
+
+*[Item 754 (`MAGNET-754.md`): this magnetism can't be what gives matter its half spin. By electric charge the pattern
+comes out wrong for neutrinos, the up quark and the W.]*
 - light is full strength in the middle of our plane, and gone where the heavy field has settled;
 - light on our plane is ordinary light, with one speed and one unit of charge for everything. The same works in the 8D
   bulk, so one field can keep light in all four outside directions;

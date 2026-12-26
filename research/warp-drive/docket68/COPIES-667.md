@@ -164,3 +164,5 @@ four times, and then the window's own top rules.
 - **The sixth power, the swing, and what carries the light field.** It has to change sign from one side of our plane to
   the other.
 - **The angles between the walls** (668). They are light fields too, unless something holds them.
+  *[Item 753 (`WAVE-753.md`, 1): with the walls' pull fixed and bare edges only right angles stand still, and no small
+  shaking of them grows. The published worry speaks of any given angle, and that takes a pull on the edge.]*

@@ -53,6 +53,10 @@ change. A test of the pair as a whole finds none (Moreva and others 2014, 1310.4
 **What the whole shows of any one part is a blur.** Leave the clock out, and the rest is exactly the average of all
 its moments, as a statistical mixture. At 230 you called the bulk "the statistical possibility of all matter".
 
+*[Item 753 (`WAVE-753.md`, equation 6): the rule for the whole in eight dimensions. It is a wave equation over all
+shapes, with one minus sign at each place, for the size. It holds if gravity is quantum. Whether M's whole takes in
+the bulk's shape waits on M.]*
+
 ## 3. Matter that stands still (computed, exact)
 
 The same thing holds for a single particle. At 635 rest mass was read as motion in the outside directions. A particle

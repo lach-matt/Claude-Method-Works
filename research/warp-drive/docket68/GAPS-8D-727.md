@@ -320,6 +320,8 @@ sources has one line.
 
 - **85.** What the three walls are made of (new). **NEW GAP**: nothing in the record makes them. A field at strength
   one makes a wall 0.77 to 0.43 of a thick, so not a thin one (computed).
+  *[Item 754 (`MAGNET-754.md`): narrowed. Among fields of lines only the slope of a one-number field across the wall,
+  an angle say, can make one, or its twin. The strength it takes is close to the bulk's smallest length.]*
 - **86.** The corridor's far edge (new). **NEW GAP**: it ends some 11 to 21 a deep. There N = A/4 is open by some 255
   to 15,000 bits, for every README alike. And it glows into the walls: 2 parts in 10⁶ of the glow, or 2 in 1,000 if
   the edge is three times as far (estimate).
@@ -351,6 +353,9 @@ sources has one line.
 - The shape of the corridor's far edge, and with it 86 and 87. It decides whether they matter.
 - What the walls are made of, and whether the crossing is steady. The bounce page found nothing on that in the record.
 - Whether right angles between the walls are a valley.
+  *[Item 753 (`WAVE-753.md`, 1): they stay (two hands). No small shaking of gravity and the walls grows, the walls'
+  own bending included, and no other angle stands still. It takes thin walls that pull evenly, nothing on the edges
+  where they meet, and a flat universe.]*
 - How our plane becomes position n's own.
 - Whether a stays under 6 l5 once SOURCE's waves are left out.
 

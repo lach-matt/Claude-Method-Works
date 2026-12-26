@@ -18,6 +18,9 @@ Put three walls through the 8D bulk, crossing at our place, with one cosmologica
 ds² = [dx² + dz² + dw₁² + dw₂² + dw₃²] / (1 + z/ℓ + (|w₁| + |w₂| + |w₃|)/a)².
 
 - **It solves 8D gravity**, and each wall needs only an even tension.
+  *[Item 753 (`WAVE-753.md`): the waves on this shape. Those across our own directions obey one equation, and their
+  mass² is never below nought (exact). What the walls are made of stays open: plain motion only pushes, and a wall
+  pulls.]*
 - **Every one of the four outside directions is endless.** To the 8D witness all four are large: 4+4.
 - **To us three of them appear small.** Gravity's weight over the three adds up to (2/15)a³, a size of about a/2 each,
   and it is the same at every depth.
@@ -52,6 +55,10 @@ the place where gravity is held.
   *[Item 727 (`CORRIDOR-8D-727.md`): a hole in this shape has an exact form: any empty five-dimensional shape, set at
   every depth of the walls. It has been in print since 2000 (hep-th/0002076, READ). The upper end of a, 6 l₅, is
   SOURCE's need and not the corridor's. What the walls are made of is open.]*
+  *[Item 754 (`MAGNET-754.md`): what could make them. No ordinary magnetic field can by itself. The slope of an angle
+  across the wall can, one field for each wall, as the heavy field makes our plane. At strength one it would have to
+  be 10⁴ to 10⁵ times heavier. A wall so made is 0.4 to 0.8 a thick on each side, and near the crossing three such fit
+  the shape above only roughly. It is exact for thin walls.]*
 - *[Item 668 (`LITERATURE-668.md`): the angles between the walls are light fields too (READ, hep-th/0512247, pp. 5-6;
   hep-th/0403208, p. 20). Something has to hold them. Not worked out.]*
 

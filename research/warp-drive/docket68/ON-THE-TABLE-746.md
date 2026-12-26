@@ -82,6 +82,10 @@ A draft of the definition, with one blank. Each part is a ruling of yours, or wo
 2. **Is gravity in the bulk exactly Einstein's?** If it is, and light keeps one cone, no mouth with empty space round it
    lets the README out, unless it spins, as far as we can follow the sum (743). Your 328 with the usual assumptions says
    that it is.
+   *[Item 752 (`LAW-752.md`): as a law yes, on your 328 and on one more condition that nothing settles, that gravity
+   is the shape of space alone. Without that one, a law with one more field keeps your cone, and opens nothing either.
+   In nature the law is off by a part in 10²⁰ or less at a mouth, and that is too much for a cold mouth to be set by
+   it.]*
 3. **Is there something at our mouth?** If so, the cold bounce, the cold room and the one face are all open. Item 748
    finds that it has to run *through* the mouths, and not stand round them.
    *[Item 750 (`TENSION-750.md`, `LIGHT-750.md`): what runs through can make the mouths cold. With known light nothing

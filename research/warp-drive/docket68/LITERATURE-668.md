@@ -37,6 +37,8 @@ interactions between the branes … This is also an issue for the codimension-1 
 "the shape moduli could roll" (checked, p. 20), though he also says they "are fixed once the tensions are assigned".
 - For us: item 652 found that the walls cross at right angles only if the edges carry no push of their own. This is the
   other half of it. Something has to hold the angles, or our G would drift.
+  *[Item 753 (`WAVE-753.md`, 1): with bare edges the angles are held. No small shaking of them grows, and no other
+  angle stands still (two hands).]*
 - Could such an angle be your light field? No. An angle between two walls changes sign when either wall is mirrored, and
   the light field of 667 may not (deduced).
 
