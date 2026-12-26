@@ -3120,6 +3120,14 @@ CURRENT_BASIS["QB"] += (".  A published rule, widely believed and not proved in 
                         "If it always holds, nothing passes between two universes, by this bounce or otherwise (Wall "
                         "2010).  So the bounce has to get past it: the rule itself would have to fail, and a quantum "
                         "place inside the hole isn't enough by itself.  That isn't shown (736, 741)")
+# [Item 745] M: "yes to both" (M-RL-OWN-PULL): what ends position n's face is its pull, with whatever waits there.  A
+# white mouth gives off no glow of its own (GLOW-743.md sections 0 and 2).
+NAME_745 = {"RL": next(n for _, n, _, _ in LEMMAS_NOW if n.split()[0] == "RL").replace(
+    "its own glow ends such a face", "its own pull ends such a face")}
+assert "its own pull ends such a face" in NAME_745["RL"] and "own glow" not in NAME_745["RL"]
+LEMMAS_NOW = [(c, NAME_745.get(n.split()[0], n), s_, t + (
+    "  [Item 745] M: 'yes to both'.  Its own pull ends the face, in place of 'its own glow'"
+    if n.split()[0] in NAME_745 else "")) for c, n, s_, t in LEMMAS_NOW]
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [
