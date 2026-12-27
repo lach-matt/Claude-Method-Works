@@ -23,7 +23,8 @@ also rests on a reading of M's words that M hasn't confirmed. *A sound shape on 
    nought. A holder that pulls the sheets together with 2 pushes per ℓ, 1e-7 or 1.5e-10 of a push over the gap, cancels
    the bulk's own push. Then the strip isn't bent although its constant is ours. So the holder of the gap could do both
    jobs, with no second kind of bulk. The page's two fields, one pulling and one pushing, could settle there by
-   themselves if the pull is a little more than that (deduced, not worked).
+   themselves if the pull is a little more than that and the turned field is strong enough (deduced here, worked in
+   `GAP-769.md`, 1).
 3. **It came back by the board's reading, not by M's words.** At 685 M said "correct" to "two universes that each keep
    their own gravity can't sit in the same still bulk". 771 says each has its own. Both to the letter shut the neck.
    Only the board's reading of 771 (own strength, one gravity) opens it. *M should be asked.*

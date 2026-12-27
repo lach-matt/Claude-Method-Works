@@ -4,10 +4,10 @@ M, 760: "Yes, look for what holds the coin's throat open and steady". At 767, of
 below nought: "I have been building to this, this is my hypothesis." At 768: "we need to examine the exact center of a
 magnetic between its poles". At 769: "not a place, but a lack of a place".
 
-This page puts the work together. The sums are in the pages it names, each with a script, and each but two has had a
+This page puts the work together. The sums are in the pages it names, each with a script, and each but three has had a
 second reader (`CHECK-760-WIDTH.md`, `CHECK-760-AMOUNT.md`, `CHECK-760-STEADY.md`, `CHECK-761.md`, `CHECK-769.md`,
-`CHECK-772.md`). The two without: `OPEN-NUMERICS-761.md` and `STUDIED-767.md`. No row of the register is changed. Nothing
-is ruled out (746), and no ruling is a proof (441). Labels as in the record.
+`CHECK-772.md`). The three without: `GAP-769.md`, `OPEN-NUMERICS-761.md` and `STUDIED-767.md`. No row of the register is
+changed. Nothing is ruled out (746), and no ruling is a proof (441). Labels as in the record.
 
 **Words.** *E*: the README's energy, *r_h* its own size. A *clock*: r_h/c. A *write*: 4e25 to 9e28 clocks. *Gate*: how
 fast clocks run at the throat. *Lines*: magnetic lines through it. *Coin*: 758's, a cut and a join, with a holder.
@@ -18,9 +18,13 @@ fast clocks run at the throat. *Lines*: magnetic lines through it. *Coin*: 758's
 2. **The nearest is the neck** (`LACK-769.md`). Our own plane's magnetism, 676's, holds it open. It needs no energy below
    nought, weighs a ten-millionth of E, and stands under every small shake we tried. It is your 769 on our own plane: at
    the throat our space stops, on a small sphere with nothing of ours inside, and goes on as position n's.
-3. **What the neck owes:** what keeps the two planes a few radii apart; why the bulk between them isn't bent; how it
-   opens; how it shuts, since its lines can't leave while it stands; what makes it one-way (772); and what keeps charged
-   matter from running through along the lines (386).
+3. **What the neck owes:** what keeps the two planes a few radii apart and the bulk between them unbent; how it opens;
+   how it shuts, since its lines can't leave while it stands; what makes it one-way (772); and what keeps charged matter
+   from running through along the lines (386). The first two are one thing (exact, `GAP-769.md`). A field with opposite
+   values on the two planes does it, steadily. On the smallest sphere of the throat its value then has to turn its sign,
+   which costs next to nothing. No field in the record does it. **Against it above all:** position n's plane would lie
+   beside ours always and everywhere, and always the same one. You have the far end in the same place only "while the
+   corridor exists" (126), and as whatever we choose to entangle to (693).
 4. **Your hypothesis (767) isn't shown and isn't shut.** For the coin a thin skin with a bend of its own has just the
    strength that quantum gravity would give by nature, 1 to 16 of the bulk's smallest lengths. No law we have gives it
    the right sign. And what looks like energy below nought from our plane can be gravity's own bend (212, 683): in the
@@ -86,7 +90,8 @@ by you already or since, 11 stand as they were, 1 fell away, and 11 are yours to
 on unlike pushes, with a note.
 
 ## 6. Next
-1. One holder for the neck's gap and its unbent strip (in work).
+1. Whether the two planes can come together only at the corridor and only while it exists, as you have it at 126, and
+   not lie side by side everywhere.
 2. The throat's laws as one statement for the cypher program (764; in work).
 3. How the neck opens, and how it shuts.
 4. Where the leak and the bulk's smallest length would meet (`PRIMORDIAL-767.md`), for your 767.

@@ -97,8 +97,10 @@ shortest. Every known charged particle has a track without lobes too (`CHECK-769
   3e10 clocks at the soonest* (estimate, if they throw gravity's waves back whole; ours hardly do).
 - **What could hold it** (exact, H1). A field that a plane pins to one value pulls the planes together. One whose value
   turns its sign when the plane is turned over pushes them apart. Together they hold. *Our light field is of the first
-  kind. Of the second we have none.* A field tied to 694's turned leaks would do (a lead). A whole turn of an angle
-  can't: the plane is one sheet, and the turn would tear at the throat (exact). The neck's lines fade far off.
+  kind. Of the second we have none.* A field tied to 694's turned leaks wouldn't do: their sign goes with the side, and
+  both sheets show the strip the same side. A turned field needs an edge on the throat, where its value turns its sign
+  (exact, `GAP-769.md`). A whole turn of an angle can't: the plane is one sheet, and the turn would tear at the throat
+  (exact). The neck's lines fade far off.
 - *Free, the gap is a second gravity,* and light would bend wrongly (recalled). Held, its reach must be under 5e-5 m. It
   is the same everywhere but for a dimple that fades as 1/r (exact). **Would we notice their matter?** It would weigh at
   the same place and give no light. Inside the Sun "no more than 2-5%" (READ, 1306.5534, p. 6), within Saturn's path
@@ -154,8 +156,10 @@ shortest. Every known charged particle has a track without lobes too (`CHECK-769
   What flows needs an even part too. Its chance to be found on the neck is 1e-25 or less: 752.
 - *The sum that decides:* two like sheets, unbent strip, lined neck, section 4's two holding fields, all with weight.
   The second reader's lead: a holder that pulls the sheets together with 2 pushes per ℓ (1e-7 or 1.5e-10 of a push over
-  the gap) cancels the bulk's own push, so that the strip isn't bent although its constant is ours. One holder might do
-  both jobs. *What broke:* my first 1.65; missing lines don't help light. Ten papers opened by number, no search.
+  the gap) cancels the bulk's own push, so that the strip isn't bent although its constant is ours. *Worked since
+  (`GAP-769.md`):* one holder does both jobs if its value is opposite on the two sheets. One with the same value on both
+  stands on a hilltop. The second plane then lies beside ours always, everywhere, and is always the same one: against
+  126 and 693. *What broke:* my first 1.65; missing lines don't help light. Ten papers opened by number, no search.
 
 **For M, in plain words.** (*Put right after the second reading.*) Your lack of a place works best on our own plane. At
 the throat our space stops, on a small sphere with nothing of ours inside, and goes on as position n's. Magnetic lines
