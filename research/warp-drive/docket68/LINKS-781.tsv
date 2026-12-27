@@ -1,0 +1,19 @@
+link	law in D	sign	pull of one, hbar c/a^2 (small; large l)	needed (small; large l)	tracks	weighs, E (small; large l)	stays?	is it in the record?	label	check
+weight on both planes, ring at 3.2 a, rest gap 8.4	E m m' a^2/D^3; grows as weight squared	pulls	4e-6; 1e-7 a bit	1e26; 4e24 bits of the README's kind on each plane	one a bit	4.3e-3; 1.7e-4 on each plane	no: runs off though held; let go, in the throat after 180; 900 clocks	law yes, stuff no	exact law, computed	L8, L10, L16
+weight on both planes, ring at 1.7 a, rest gap 8.4	the same	pulls	-	4e25; 1e24 bits	one a bit	1.6e-3; 6.3e-5 on each plane	no: runs off; let go, 70; 360 clocks	law yes, stuff no	computed	L8, L10
+weight on both planes, rest gap 5.2 to 5.9	the same	pulls	-	need 17 to 22 half pushes x a^2	one a bit	2.3e-3; 9.2e-5 on each plane	steady in the round if held in place; slides off sideways	law yes, stuff and holder no	computed	L16
+small holes, one ring on each plane	the same	pulls	-	as above	none	as above	last 600; 0.04 shortest writes; drawn in	no	estimate	L11
+light every way on both planes	twice that of weight at rest	pulls, doesn't push	-	half the energy squared	-	0.7 of weight's	off in a clock	yes, nothing holds it	exact factor	L9
+the README's own stream	six times weight at rest, face to face	pulls	-	E over in 3e3; 7e4 clocks	-	5e-33; 6e-33 of the need in the shortest write	while it runs	yes	computed	L12
+one boson on both planes, even	1.144 (hbar c)^2/(energy D^3) at the most	pulls	0.02 to 0.03	1e22; 1e19 to 2e19	1 (38; 33 bits in all) or one each	2e-6; 3e-9	not drawn in, not held: a cloud 27 a wide; too steep, gap^-3	no: reach 1.2 a, 19; 0.8 GeV	exact law, computed on the neck	L1, L2, L3, L16
+the same, softer hold k0 D = 0.2	softer than gap^-0.64	pulls	4e-4 or less	75 times more	the same	75 times more	steady in the round if held	no	computed	L16
+the same, odd	the same with minus; only if k0 D > 1	pushes	-	-	-	-	-	-	exact	L1
+matter's tails, heavy light, heavy field's waves	e^-(2e5); e^-(4e4)	-	nought	-	-	-	-	yes	computed	L4
+copies of the separate field	(gap/l)^3 and less	pulls	-	2e42; 7e47	-	3e14; 1e20	-	yes	estimate	L4
+gravity's own bound wave	none	nought	0	-	-	-	-	yes	exact	-
+spin one half on the neck's two planes, kept by a rest mass that turns its sign	m e^(-kappa D)	pushes	-	-	-	-	-	-	exact	L4
+opposite electric charges	e sqrt(push) x D a line; more cross as D falls: gap^-1.2 or steeper	pulls once lines cross	7e8; 3e7 a pair	1.2e12; 4.5e10 charges on each plane, the first 6.3e11; 2.4e10 idle	one a charge	-	too steep, and lines snap at once	kind yes, 15,800 charges	exact draw, estimate	L5, L6
+magnetic poles, one here one there	none: lines free in the strip	nought	0	-	-	-	-	yes	exact on 676	-
+sharing that sews space (area law)	none in an unbent strip	nought	0	-	-	-	-	yes	exact	L13
+several small necks	each its own, 20 half pushes x a^2	pulls	-	1.3 to 3.5 of the README's size	-	1e-7; 2e-10 each	can't leave its throat, but run together in 8 clocks	kind yes	estimate	L15
+levels that match, atoms	link of gravity across the strip; the match has no D	pulls when even	3e-51; 4e-47 N an atom	7e79; 1e70 atoms	-	-	level 1e30 times wider than the link or more	yes	estimate	L14

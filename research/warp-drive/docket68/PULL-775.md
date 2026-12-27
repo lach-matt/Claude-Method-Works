@@ -16,10 +16,10 @@ that feels both planes and has less energy the nearer they are. Then the weight 
 in 3 billion, of the README's own N would do. But each bit needs a track of its own, 6e21 or 9e18 in all, and the README
 we have has 1 to 1,900. What is lacking is the something, and what keeps it round the throat. Empty space's own sharing
 would take 8e22 or 1e20 kinds of field (we know 11), and it pulls all over the sky. Loose bonds slide into the throat,
-in some 4 clocks. **A wider throat does without the pull, against 162.** It is `LACK-769.md`'s neck: its width goes with
-the gap, and is one for the whole sky. The neck draws the planes together itself, with 18 to 22 half pushes × a², and
-that pull can't leave the throat. A throat 1.9 times as wide stands between planes that rest 8.4 r_h apart, with no
-other pull at all.
+in some 4 clocks. **A wider throat does without the pull, against 162.** *[Item 781: M allows it, `WIDTH-781.md`.]* It
+is `LACK-769.md`'s neck: its width goes with the gap, and is one for the whole sky. The neck draws the planes together
+itself, with 18 to 22 half pushes × a², and that pull can't leave the throat. A throat 1.9 times as wide stands between
+planes that rest 8.4 r_h apart, with no other pull at all.
 
 ## 0. What goes against us, first
 1. **The same one bit pulls, pushes or does nothing** (exact, P1). So 740's "tension is the entanglement building"
@@ -30,11 +30,16 @@ other pull at all.
    something else. `CHECK-GAP-769.md` put that in by hand.
 3. **It has to be broad, too** (computed, P4). If the pull is spread by less than a quarter of its distance from the
    middle, 0.8 a here, the neck slides off sideways, e-fold in some 13 clocks (estimate). The 76 was worked at 0.84 a,
-   just inside.
+   just inside. *[Item 781: it holds only by what reaches in to the waist. A ring or shell that is nought there lets the
+   neck slide off sideways, however broad (exact for weak pulls, computed for strong ones: `CHECK-EVEN-781.md`, 0.2;
+   `CHECK-LINKS-781.md`, 1a). A little steady pull at the waist itself cures it.]*
 4. **A README at rest at the mouth pushes the planes apart,** by 4.9 for each E (3e-19 while it goes over), and so does
-   all that rests whole (section 4).
+   all that rests whole on one plane (section 4). *[Item 781: weights on both planes draw each other, below.]*
 5. **The README can't do it while it goes over** (deduced). What pulls over a gap weighs pull × gap or more, 4e-7 or
    6e-10 E, unless it is below nought. Of the README at most 7e-20 E is there at once.
+6. *[Item 781.]* **The pull may hardly grow as the planes near** (computed): in the round no faster than gap^(−0.2 to
+   −0.7) at a rest gap of 8.4 a, −0.5 to −1.8 at 6 a. Bonds at ħc/gap² each fail beyond rest gaps of 4.7 to 5.8 a
+   (`CHECK-LINKS-781.md`, 1).
 
 ## 1. What entanglement alone can do (P1, P2)
 **Proof of nought (exact).** Let the two sides have energies H₁ and H₂, and let the distance D stand in neither. The
@@ -104,15 +109,17 @@ need goes from 76 to 81.
 | strings along the plane | 9.9 apart | exact |
 | the stiffest gas allowed, not counting its walls | 9.9 **together** | exact; with its walls 4.9 apart |
 
-- **So a whole thing at rest pulls only if it is below nought, and it takes 5 to 15 E of it.** 15 is twice the worst
-  coin of 760.
+- **So a whole thing at rest on one plane pulls only if it is below nought, and it takes 5 to 15 E of it.** 15 is twice
+  the worst coin of 760. *[Item 781:* **two weights, one on each plane, draw each other,** by E₁E₂a²/(E D³) (exact at
+  first order, three hands). 1.6e-3 to 4.2e-3 E, or 6e-5 to 1.7e-4 E, on each is the need, at rest gaps under 5 to 6 a
+  (`EVEN-781.md`, 5; `LINKS-781.md`, 3). *This page had left it out.]*
 - *Lines, bonds and the dimple weigh 1e-6 E or less.* Their own push is 5e-6 of a half push × a². It doesn't count.
 
 ## 5. Whatever else in the record runs from plane to plane
 | | how much | does it stay? |
 |---|---|---|
 | **the neck itself** | 18 to 22, beside the 76 | **yes:** it is the throat |
-| 676's lines through the strip | 6e11 or 2e10 charges at their ends; we have 15,800 | no; see below |
+| 676's lines through the strip | 1.2e12 or 4.5e10 charges on each plane, half of them idle *[781]*; we have 15,800 | no; see below |
 | 729's field; the alike holder at the need | 1e7 or 6e9 times too weak | a stronger patch's edge runs in (deduced) |
 
 **Ways not to slide.** Bonds of a new kind would weigh 4e-7 or 6e-10 E.
@@ -131,10 +138,10 @@ need goes from 76 to 81.
 that is 4.5. So planes that rest 8.4 r_h apart fit a throat **1.86 r_h** wide, with 3.5 times the lines, at b = 1.4,
 where lines begin to snap (2.0 at 1.25, up to 2.3 with a holder's edge), for 6e-7 or 1e-9 E. The holder of the gap and
 the edge are still owed, and the other plane still rests close by, always. *The pull buys three things:* a throat of
-r_h's own width, one for each README, and planes that may rest farther apart. Against going without: 162, and 760 has it
-wider only "if the math demands it". Here the math offers a choice. **And "far" can't be far.** From a wide gap a dimple
-costs some 0.8 to 1 half push × gap³. With all of E the planes could rest at most some 1,000 or 8,000 r_h apart, 8e-15
-or 2e-12 m. Whatever pulls, 126 is met only within that.
+r_h's own width, one for each README, and planes that may rest farther apart. Against going without *[allowed by M at
+781]*: 162, and 760 has it wider only "if the math demands it". Here the math offers a choice. **And "far" can't be
+far.** From a wide gap a dimple costs some 0.8 to 1 half push × gap³. With all of E the planes could rest at most some
+1,000 or 8,000 r_h apart, 8e-15 or 2e-12 m. Whatever pulls, 126 is met only within that.
 
 ## 6. How the dimple forms (P14)
 - **By itself, yes.** Once the pull is on nothing stands in its way. It is down in 6 to 8 clocks, once light has crossed
@@ -157,8 +164,9 @@ or 2e-12 m. Whatever pulls, 126 is met only within that.
 when something is on both planes at once, evenly, and has it easier the nearer they are, as in a chemical bond. That is
 close to your "superposition of position 1 and position n". If the README's shared bits sat on such bonds, one in
 millions would be strong enough, but each needs a way of its own across, and we know of far too few. But nothing in the
-record makes such bonds, and loose ones slide into the throat and are gone. Weight doesn't help: it pushes the planes
-apart. The good news is that the tube pulls the planes together by itself, just there and only while it stands, which is
-near to your 126. The price is a throat nearly twice as wide as the README, set by how far the planes are apart and not
-by the README, and position n's plane still rests always close by. *For you to say:* may the throat be that much wider
-than the README, or must it be the README's own size?
+record makes such bonds, and loose ones slide into the throat and are gone. Weight on one plane doesn't help: it pushes
+the planes apart. *[Item 781: weight on both does. They draw each other.]* The good news is that the tube pulls the
+planes together by itself, just there and only while it stands, which is near to your 126. The price is a throat nearly
+twice as wide as the README, set by how far the planes are apart and not by the README, and position n's plane still
+rests always close by. *For you to say:* may the throat be that much wider than the README, or must it be the README's
+own size? *[Item 781: "yes", the distance between the planes may set it.]*
