@@ -187,7 +187,34 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 781 and 782 (what pulls the planes together, how wide the throat is, and the ring street).**
+**Where it stands, at items 784 to 792 (what centres the tube, what is open, and the tube as one object with the coin).**
+You had everything open looked at again, and ruled on nine things while the helpers worked.
+- **One object (789).** The coin is the tube seen from the side: at the waist the sheet stands square on our plane
+  (exact). The board had cut the bulk, and held two gravities apart. From the cut came the holder below nought, the
+  gates and the greater width; from the other "position n pays" (`COIN-789.md`, `CHECK-COIN-789.md`).
+- **The energy (785 to 787).** The README's own energy goes over, one amount. It reads √(G/Gₙ) times as much there. All
+  gravity is the bulk's, so position n needn't pay. 336 stands for the rows' hole only; E1xs and E1x want a word, which
+  is yours (`ENERGY-785.md`, `CHECK-OPEN3-784.md`).
+- **The middle (784, 788, 792).** Lines frozen into the weight outside, or one stiff ball of weight, centre the tube
+  (`CENTER-784.md`). Both are matter, against 788. By 792 the weight is gravity itself, black and white at once at the
+  exact centre. Such a place exists (exact). What fits it best is one hole that both planes run into, with our lines in
+  and theirs out: it draws the planes with 0.7 to 2.4 s c², is held midway, needs no ring, and weighs E if the planes
+  rest within 2.0 c. By our clocks nothing comes out at its far side: that is what is missing. A smaller body in the open
+  tube lets the README by; it pushes the planes apart by itself, draws weights on them, centres the tube for rings from
+  3 a out, and nothing at rest holds it (`CORE-792.md`, `CHECK-CORE-792.md`, `WEIGHT-784.md`).
+- **Open and shut (784).** Pressed over a spot 0.7 a wide by 14 to 18 half pushes the planes join, if what is pressed
+  parts off whole (`OPEN-HOLDER-784.md`, `CHECK-CENTER-784.md`). Weights that are let go stretch the tube until its lines
+  snap, in 110 to 310 clocks or five times that (three hands; `CHECK-OPEN2-784.md`, `CHECK-WEIGHT-784.md`).
+- **The bridge (788, 790).** Push, light's strength and sign can go over in the tube; gravity's strength only to 1.1e-7
+  or 1.8e-10. The sign turns exactly on the waist, and lines at rest don't turn it (`BRIDGE-790.md`, `TURN-788.md`).
+- **Against it (784).** Any second plane near ours spoils the dark energy's law by 1e10 times at the least. It mends if
+  the leaks' swing goes by the sign of the field that holds the gap; that asks for leaks alike to 1 or 2 in 10,000,
+  against 650 (`OPEN-FIELDS-784.md`, `CHECK-OPEN1-784.md`, `CHECK-BRIDGE-790.md`).
+- **Next to us (788).** Eight places lie one step off in 638's four directions; the shape as adopted has none of them
+  yet (`NEIGHBOURS-788.md`). **Intact (788):** nothing on the way may take note of the README; spare light makes good
+  what is lost (`INTACT-788.md`, `CHECK-NEAR-788.md`). No row moved.
+
+**Where it stood, at items 781 and 782 (what pulls the planes together, how wide the throat is, and the ring street).**
 You had us look for what could make the shared bits pull, and ruled that the planes' distance may set the throat's width.
 - **What pulls (781).** Weight on both planes: the two draw each other by E₁E₂a²/(E D³), the bulk's plain gravity (exact
   at first order, three hands). 1.6e-3 to 4.2e-3 E, or 6e-5 to 1.7e-4 E, on each plane is the need, at rest gaps under 5

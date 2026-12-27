@@ -505,6 +505,13 @@ each carries. For each, what is missing is named, and so is what would supply it
    charges cut the light off. The thread's sums for two such rings are right. On our planes the two are pushed apart, 12
    to 37 times as hard as they draw each other, and the gap hardly feels it. The price is 140 times the README's energy
    or more.]*
+
+   *[Items 784 to 792 (`CENTER-784.md`, `WEIGHT-784.md`, `COIN-789.md`, `BRIDGE-790.md`, `CORE-792.md` and the pages
+   beside them): everything open was looked at again. M rules that the coin is the tube seen from the side, that all
+   gravity comes from the bulk, that the README's energy goes over, and that no mass can sit in the corridor. The tube
+   takes no quantum step. What isn't known stands round it: what draws the two planes together and keeps the tube in its
+   middle, which M has as gravity itself at the exact centre; what keeps the planes apart; how it opens; what holds the
+   mouth; and how the dark energy comes out right with a second plane near.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

@@ -63,7 +63,11 @@ PARTS = ("now", "trip", "statement", "open", "explain", "readme", "ends", "betwe
          "scales", "since", "record",       # [756: the corridor's section is three now: ends, between, cross]
          "holder", "studied",               # [774: what holds it open; what was studied, and why it is or isn't used]
          "demand", "supply", "source", "formation", "address", "holding", "crossing", "information", "arrival")
-SUPERSEDED = ((r"weighs some 60 times the README", 782), (r"weigh 60 E and more", 782), (r"so 60 times in all", 782),
+SUPERSEDED = ((r"Their side opens as ours closes in", 789), (r"A holder for the coin", 789),
+              (r"What the neck still owes", 784), (r"Which of the two holds here is yours to say", 785),
+              (r"the README&#x27;s energy stays on our side, as you said", 785),
+              (r"There can be two such neighbours at the most", 788), (r"what keeps charged matter out of it", 788),
+              (r"weighs some 60 times the README", 782), (r"weigh 60 E and more", 782), (r"so 60 times in all", 782),
               (r"nothing we know draws the far plane near for it", 781),
               (r"twice as sharp as today&#x27;s would (decide|test)", 778), (r"weighs about 454 TeV", 778),
               (r"with them in it, it can&#x27;t shut", 775), (r"at 3 to 13 TeV", 778),

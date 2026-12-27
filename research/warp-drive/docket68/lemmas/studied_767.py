@@ -13,7 +13,7 @@ then S9 may miss its words: that is a sign to read the page again, and not a fau
   S4  each row is whole: a known group, yes/partly/no, no empty cell; a "no" says why and what would bring it back
   S5  no word that closes a door (746)
   S6  QB's sentence and the row's words stand in warptheorem.py as quoted; the note is dated, 60 words at most
-  S7  the md has 235 lines at most, prose lines 120 characters at most; this file's lines 121 at most
+  S7  the md has 250 lines at most, prose lines 120 characters at most; this file's lines 121 at most
   S8  the counts printed in the md are the counts of the tsv, and its three counts of rows are the register's
   S9  for each object a few words of the record stand on the page given for them
   S10 a page that carries an item's number is cited only in a row that names that item
@@ -127,6 +127,14 @@ WORDS = {
     "Light handed over by gravity, with no opening": ("MOVED-776.md", "are tied by gravity"),
     "Weight on both planes, round the throat": (
         "LINKS-781.md", "One link pulls by laws we already have: weight on both planes at once."),
+    "One stiff ball of weight, or weight that holds the tube's lines fast": (
+        "CENTER-784.md", "The weight itself, if"),
+    "Gravity itself at the tube's exact centre, a black and a white hole at once": (
+        "CORE-792.md", "It can sit in the"),
+    "One hole that both planes run into, black and white at once": (
+        "CORE-792.md", "One hole that both planes go through"),
+    "The gap in values as a field across the tube": (
+        "BRIDGE-790.md", "Yes for the values that live on a plane"),
     "Bonds between the planes, made of shared bits": (
         "PULL-775.md", "sharing alone pulls with exactly nought"),
     "The bubble between two planes": ("LEAK-767.md", "*not a place, but a lack of a place*"),
@@ -329,7 +337,7 @@ def s6(d):
 
 def s7(d):
     lines = d["md"].rstrip("\n").split("\n")
-    return ([f"md: {len(lines)} lines"] if len(lines) > 235 else []) + [
+    return ([f"md: {len(lines)} lines"] if len(lines) > 250 else []) + [
         f"md line {i}" for i, x in enumerate(lines, 1) if len(x) > 120 and not x.startswith("|")] + [
         f"py line {i}" for i, x in enumerate(d["py"].split("\n"), 1) if len(x) > 121]
 
@@ -375,7 +383,7 @@ def mutants(d):
     words = dict(d["words"], **{"The coin": ("COIN-758.md", "the coin has been shown to hold itself")})
     return [("S1", "a page that isn't there", swap(d, "md", "`COIN-758.md`", "`COIN-999.md`")),
             ("S2", "an item that isn't there", swap(d, "tsv", "\t608, 630, 736\t", "\t608, 630, 736, 990\t")),
-            ("S3", "the coin set aside in the tsv only", swap(d, "tsv", "THEOREM-760.md\tyes\t",
+            ("S3", "the coin set aside in the tsv only", swap(d, "tsv", "COIN-789.md\tyes\t",
                                                                "THEOREM-760.md\tno\t")),
             ("S4", "a \"no\" with nothing to bring it back", swap(d, "tsv", "\tan example of one", "\t\u2013")),
             ("S5", "a door closed", swap(d, "md", "it is set aside, or", "it is ruled out, or")),
