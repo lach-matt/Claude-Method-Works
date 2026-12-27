@@ -121,7 +121,8 @@ that converge.
 **O118, elements 119 and 120: ANSWERED** (computed, N7). The channel equation gives back all 100,041 computed rows up to
 Z = 118 to the digits printed. Run for 119 and 120 it fills the 3,504 rows: 1,744 get a shift, and 1,760 are a true 0,
 mostly g and beyond. `OPEN-NUMERICS-O118-761.tsv` has them, with their bounds. 119's first ones: 6.04, 5.68, 4.83, 3.66.
-All are extrapolated (Z > 103). The store is untouched; seating them is M's.
+All are extrapolated (Z > 103). The store is untouched; seating them is M's. *[Item 775: M had them put in.
+`tools/fill119.py` fills the index's rows from the same equation; the file on Drive is unchanged.]*
 
 **O119, a hole's motion in time: NARROWED.** (a) *A solver that passes its test:* light directions as coordinates, a
 struck hole rings at −0.356 + 1.501i against the known −0.3575 + 1.5106i and goes quiet. It is for shapes of one kind,

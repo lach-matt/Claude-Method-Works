@@ -74,7 +74,8 @@ hole, `WORM-736.tsv` DEFECT). This is the nearest thing in print to your 769, "n
 - Against it: the length must be nought *exactly*. At any other length, however small, the whole bill is back.
 - And the law doesn't say who goes over. Left to itself, light heads on into the part that was left out (P6). In the
   form that needs no matter nothing is carried from sheet to sheet (`CHECK-772.md`, F11). Someone has to write in that
-  it goes on. That is the kick again, unpaid.
+  it goes on. That is the kick again, unpaid. *[Item 775: M rules that light never crossed. Then this isn't held
+  against the shape, and it costs nothing; but it carries nothing either, the README included (`LIGHT-775.md`).]*
 - The record already has the critics' finding on Klinkhamer's hole, a "thin shell" below nought (2308.16624).
 
 *My reading:* these don't remove the need; they hide it at a place where the law can't be asked. The neck of 769 is

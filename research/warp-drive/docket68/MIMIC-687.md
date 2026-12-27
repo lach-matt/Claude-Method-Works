@@ -27,6 +27,7 @@ rows, two on published work.
 
 ## 2. Elements 119 to 122
 
+*[Item 775: these rows are filled now, by the index's own equation (`tools/fill119.py`).]*
 **The hydrogen-like rows are blanks (read; computed).** In the spectra index all 3,504 rows of elements 119 and 120
 read a shift of 0 and a bound of 0, the same as hydrogen's. No equation was run for them. The record's own equation
 gives element 119 the shifts 6.04, 5.68, 4.83 and 3.66 for s, p, d and f. The docket met those rows at 142 and didn't
