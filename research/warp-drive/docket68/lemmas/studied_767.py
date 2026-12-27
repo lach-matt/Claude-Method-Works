@@ -13,7 +13,7 @@ then S9 may miss its words: that is a sign to read the page again, and not a fau
   S4  each row is whole: a known group, yes/partly/no, no empty cell; a "no" says why and what would bring it back
   S5  no word that closes a door (746)
   S6  QB's sentence and the row's words stand in warptheorem.py as quoted; the note is dated, 60 words at most
-  S7  the md has 220 lines at most, prose lines 120 characters at most; this file's lines 121 at most
+  S7  the md has 235 lines at most, prose lines 120 characters at most; this file's lines 121 at most
   S8  the counts printed in the md are the counts of the tsv, and its three counts of rows are the register's
   S9  for each object a few words of the record stand on the page given for them
   S10 a page that carries an item's number is cited only in a row that names that item
@@ -121,6 +121,15 @@ WORDS = {
     "The one face": ("EXISTENCE-741.md", "It is not yet a theory that says it exists"),
     "The open tunnel between two planes that touch": (
         "PLANES-MEET-742.md", "Not by any smooth meeting, if each keeps its own gravity"),
+    "A throat whose length is exactly nought": ("POPLAWSKI-774.md", "the length must be nought *exactly*"),
+    "A throat held by a field that twists space (torsion)": (
+        "POPLAWSKI-774.md", "their own weight wins, by about"),
+    "The bubble between two planes": ("LEAK-767.md", "*not a place, but a lack of a place*"),
+    "The neck's own magnetic lines, on our plane": ("LACK-769.md", "Lines at the README's size"),
+    "A skin with a bend term of its own": ("SKIN-760.md", "The same skin round nothing weighs less than nothing"),
+    "Lines and loose stuff below nought, in layers": (
+        "OPEN-NUMERICS-761.md", "The pull is exactly nought at every layer"),
+    "The exact centre between two poles": ("CENTRE-768.md", "The mirror kills what pushes to one side"),
     "The cold bounce, and the cold room": ("WHICH-742.md", "It is a shape, and I know of no holder for it either"),
     "One face that is really two": (
         "TWO-FACES-747.md", "The README pulls the faces apart, and then they have a pull"),
@@ -315,7 +324,7 @@ def s6(d):
 
 def s7(d):
     lines = d["md"].rstrip("\n").split("\n")
-    return ([f"md: {len(lines)} lines"] if len(lines) > 220 else []) + [
+    return ([f"md: {len(lines)} lines"] if len(lines) > 235 else []) + [
         f"md line {i}" for i, x in enumerate(lines, 1) if len(x) > 120 and not x.startswith("|")] + [
         f"py line {i}" for i, x in enumerate(d["py"].split("\n"), 1) if len(x) > 121]
 

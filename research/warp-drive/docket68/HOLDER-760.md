@@ -1,0 +1,92 @@
+# What holds the corridor's throat open and still (items 760 to 774)
+
+M, 760: "Yes, look for what holds the coin's throat open and steady". At 767, of quantum gravity supplying the energy
+below nought: "I have been building to this, this is my hypothesis." At 768: "we need to examine the exact center of a
+magnetic between its poles". At 769: "not a place, but a lack of a place".
+
+This page puts the work together. The sums are in the pages it names, each with a script, and each but two has had a
+second reader (`CHECK-760-WIDTH.md`, `CHECK-760-AMOUNT.md`, `CHECK-760-STEADY.md`, `CHECK-761.md`, `CHECK-769.md`,
+`CHECK-772.md`). The two without: `OPEN-NUMERICS-761.md` and `STUDIED-767.md`. No row of the register is changed. Nothing
+is ruled out (746), and no ruling is a proof (441). Labels as in the record.
+
+**Words.** *E*: the README's energy, *r_h* its own size. A *clock*: r_h/c. A *write*: 4e25 to 9e28 clocks. *Gate*: how
+fast clocks run at the throat. *Lines*: magnetic lines through it. *Coin*: 758's, a cut and a join, with a holder.
+*Neck*: our plane runs on through a tube as position n's. *Bubble*: the bulk between two planes ends in the middle.
+
+## 0. In short
+1. **Nothing yet does all of it.** Each way we know lacks something, and what is lacking differs.
+2. **The nearest is the neck** (`LACK-769.md`). Our own plane's magnetism, 676's, holds it open. It needs no energy below
+   nought, weighs a ten-millionth of E, and stands under every small shake we tried. It is your 769 on our own plane: at
+   the throat our space stops, on a small sphere with nothing of ours inside, and goes on as position n's.
+3. **What the neck owes:** what keeps the two planes a few radii apart; why the bulk between them isn't bent; how it
+   opens; how it shuts, since its lines can't leave while it stands; what makes it one-way (772); and what keeps charged
+   matter from running through along the lines (386).
+4. **Your hypothesis (767) isn't shown and isn't shut.** For the coin a thin skin with a bend of its own has just the
+   strength that quantum gravity would give by nature, 1 to 16 of the bulk's smallest lengths. No law we have gives it
+   the right sign. And what looks like energy below nought from our plane can be gravity's own bend (212, 683): in the
+   bubble and the neck it is that and nothing else.
+5. **The exact centre between the poles (768)** takes away every push to one side, and not a pull that is alike both
+   ways. What has no pull at all is a place that isn't there. That is your 769, and there the nought is exact.
+
+## 1. The ways, side by side
+
+| | the coin, gates wide | the coin, nearly shut | the bubble with lines | **the neck** |
+|---|---|---|---|---|
+| energy below nought | 4 to 7 E | 2e-9 to 2e-8 E | none | **none** |
+| what holds it | a holder nobody knows, and lines | the same | gravity's bend and lines | **our plane's pull and its lines** |
+| the lines are | electric, through the bulk | the same | a new field, free in the bulk | **676's, on our plane** |
+| how many | 1e18 times ours | the same | weigh 5e7 E and more | **1.4e9 to 2e9, or 5.4e7 to 7.6e7** |
+| shaken round | steady | steady | steady for gates under 0.71 | **steady** |
+| dented | runs off in 2 to 20 clocks | outlasts a write for gates under 5e-4 to 1e-3 | steady | **steady** |
+| the README's own size (162) | yes, in four turns with light back between | yes | yes | **yes, one gap for sizes within 1.5 times in E** |
+| light sent back | none, or in turns | as much as goes over | none | **none** |
+| who stands beforehand | E at position n | 2 E at each mouth | nobody | **nobody** |
+| measured gravity | kept | kept | broken, unless the gap is ℓ/2 | **kept** |
+| one-way (772) | no | no, and it asks for light in at n | no | **no** |
+
+*Also worked:* a thick holder, of lines and loose stuff below nought, has no pull at any layer, and rings louder when
+dented (`OPEN-NUMERICS-761.md`). A skin runs off while the gates are wide (`SKIN-760.md`). Gravity turned round at n
+holds a round coin with no holder, against 139 and 284 (`OPEN-LAW-761.md`). Popławski's bridge is one-way, and its turn
+costs 4 E below nought (`POPLAWSKI-774.md`).
+
+## 2. Your rulings of this stretch, and what the sums say
+- **760, wider only if the math demands it.** It doesn't, if the README goes over in four turns with as much light back
+  between them, or by the neck. In one go through a thin coin it takes 1.16 to 1.23 r_h (`CHECK-760-WIDTH.md`). We had
+  told you that the math demands it; that was too strong.
+- **760, magnetism is part of the corridor.** In the neck it is what holds it open.
+- **765, 766, the throat sits in the bulk, and a second way round can only be the bulk.** With a quicker way round
+  through the bulk the two hardest laws against a holder no longer bind (`AMOUNT-760.md`).
+- **767, one line's two readings are a turned sign.** The bubble's two mirrors meet only in the throat.
+- **770, the README behaves as light would, and isn't light.** In the neck ordinary light is kept out in part: green
+  light can't get in, but light bluer than the mouth is wide could.
+- **771, each universe's own gravity comes from the bulk.** *The board's reading, not confirmed:* each may draw on the
+  bulk's one gravity in its own strength. If that counts as having its own, the neck is allowed. At 685 you confirmed
+  that two universes that each keep their own can't sit in one still bulk, and to the letter that shuts it.
+- **772, nothing looks back.** No open and still corridor without a face meets it (exact). The neck would, if it shut,
+  or if a share of the lanes ran home through the bulk (a lead, `CHECK-772.md`).
+- **773, the return.** Turn the lines, or write the README in the other hand, and it runs home (exact). Both signs of
+  charge have to go along in balance.
+- **774.** The paper has your one-way object, black here and white there, and gives us its price.
+
+## 3. What our earlier words get put right
+- "A wider throat is demanded" and "gravity in more directions passes no light": both hold only as worded above. With two
+  hidden directions and a pole, light with hidden motion does pass, and pays with tracks into its own past (484).
+- "The README travels as light": it behaves as light would (770).
+- "A one-way corridor needs the energy below nought as much as a two-way one" (our first answer on 774): the neck needs
+  none. It is the one-face bridge that does.
+- "After it the neck can shut": not while its lines run through it.
+
+## 4. The open questions (761)
+All 119 of the map's were given to helpers, but for 5 that are closed here. 13 are answered, 65 narrowed, 13 were ruled
+by you already or since, 11 stand as they were, 1 fell away, and 11 are yours to rule. They are in the pages
+`OPEN-…-761.md`, with `CHECK-761-VERDICTS.tsv`, and on the map.
+
+## 5. What was studied, and why it isn't used (767)
+`STUDIED-767.md` has every object, with why it is or isn't used and what would bring it back. Row QB keeps its sentence
+on unlike pushes, with a note.
+
+## 6. Next
+1. One holder for the neck's gap and its unbent strip (in work).
+2. The throat's laws as one statement for the cypher program (764; in work).
+3. How the neck opens, and how it shuts.
+4. Where the leak and the bulk's smallest length would meet (`PRIMORDIAL-767.md`), for your 767.
