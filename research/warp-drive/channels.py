@@ -33,7 +33,7 @@ Pauli bound, a multiplicity, a quantum defect, and two provenance columns.
     ions.py did: a new member set, not a new arrangement.
 
 ===============================================================================
-1. THE INDEX: 209 CHANNEL SHAPES
+1. THE INDEX: 191 CHANNEL SHAPES
 ===============================================================================
 
 A row names a channel of a particular element.  What the corpus's own channel
@@ -42,22 +42,30 @@ equation (register 1205) turns on is the channel's SHAPE:
         (l, B, mult)      angular momentum, the Pauli bound of register 1141,
                           and the multiplicity
 
-    **209 DISTINCT SHAPES over 104,807 usable rows**, between 3 and 3,124 rows
-    apiece.  The index is the 209.  Reporting 104,832 would be counting
+    **191 DISTINCT SHAPES over 104,807 usable rows**, between 1 and 3,124 rows
+    apiece.  The index is the 191.  Reporting 104,832 would be counting
     observations and calling them channels -- the same error ions.py refuses
     over its 5,778 stage rows.
 
-        209 cells, K0 -- closes NOTHING, cell (0, 16, 24)
+        191 cells, K0 -- closes NOTHING, cell (0, 15, 21)
 
-    [2026-12-27, item 775.  The 3,504 rows of elements 119 and 120 were a bare 0
-    in the table as built, in B as in delta, and have since been filled by the
-    index's own equation (tools/fill119.py).  TWENTY OF THE 209 SHAPES EXISTED
-    ONLY AS THOSE BLANKS: an s channel with a bound of nought and three to eight
-    spins unpaired, and the like.  On the filled rows the index has 191 shapes,
-    K0, cell (0, 15, 21).  This file still reads the table AS BUILT, because the
-    209 is what the register, the counts of ghosts.py and predict.py and a
-    released paper hold; `filled_index()` is the other.  Which one is seated is
-    M's to say.]
+IT WAS 209 UNTIL 2026-12-27, AND TWENTY OF THOSE WERE BLANKS.  The table was
+built with a bare 0 in every one of the 3,504 rows of elements 119 and 120, in
+B as in delta.  Read as bounds those noughts made shapes no atom has: an s
+channel under no filled shell with three to eight spins unpaired, and the like.
+The rows are filled now by the index's own equation (tools/fill119.py, item
+775), two shapes at B = 8 are new, and M ruled the 191 seated (item 777).  What
+the blanks had broken, and what the selftest now holds:
+
+        B IS ONE NUMBER FOR EACH CORE, AND NEVER FALLS AS THE CORE GROWS.
+        As built it failed at 388 places; filled, at none.
+
+        AND THE INDEX HAS NO GAP BELOW ITS TOP.  Of the 367 cells the old
+        index demanded, 28 lay under a bound already reached -- false gaps.
+        Of the 409 this one demands, none does: 13 lie at the top and 396
+        above it.  Every one asks for a heavier core than 119.
+
+`as_built_index()` keeps the old one.
 
 ===============================================================================
 2. TWENTY-FIVE ROWS CARRY A DECIMAL WHERE AN INTEGER BELONGS
@@ -121,7 +129,7 @@ KNOWN instead -- `(l, grade, witness)` -- and 21 cells close in
     what it should be.  They are dropped from the index, counted, and described.
 
     TO CALL 104,832 THE SIZE OF ANYTHING.  It is the row count.  The index is
-    209 shapes.
+    191 shapes.
 
     TO TREAT `delta` AS A COORDINATE.  The quantum defect is the quantity the
     channel equation PREDICTS; putting it on an axis of the index that is meant
@@ -160,14 +168,35 @@ _ROWS = {}
 def _spectra():
     global _SP
     if _SP is None:
-        _SP = _pop.Spectra(_pop.DEFAULT_SPECTRA, filled=None)     # as built: see section 1's note
+        _SP = _pop.Spectra(_pop.DEFAULT_SPECTRA)
     return _SP
 
 
-def filled_index():
-    """The channel shapes with the rows of elements 119 and 120 filled (item 775)."""
-    return frozenset((_int(r["l"]), _int(r["B"]), _int(r["mult"]))
-                     for r in _pop.Spectra(_pop.DEFAULT_SPECTRA).rows if _int(r["B"]) is not None)
+def as_built():
+    """The rows before elements 119 and 120 were filled: a bare 0 in all 3,504."""
+    return [r for r in _pop.Spectra(_pop.DEFAULT_SPECTRA, filled=None).rows if _int(r["B"]) is not None]
+
+
+def as_built_index():
+    """The 209 shapes seated until 2026-12-27; twenty of them exist only as those blanks."""
+    return frozenset((_int(r["l"]), _int(r["B"]), _int(r["mult"])) for r in as_built())
+
+
+def falls(rs):
+    """(cores with two bounds for one l, places where the bound falls as the core grows) over the rows given."""
+    by = {}
+    for r in rs:
+        by.setdefault((_int(r["l"]), _int(r["Z"]) - _int(r["charge"])), set()).add(_int(r["B"]))
+    two = sum(1 for v in by.values() if len(v) > 1)
+    down = sum(1 for (l, c), v in by.items() if (l, c - 1) in by and min(v) < max(by[l, c - 1]))
+    return two, down
+
+
+def demanded_against_the_top(X):
+    """(below, at, above): the cells the join closure asks for, against the largest bound each l has reached"""
+    top = {l: max(b for ll, b, _m in X if ll == l) for l in {x[0] for x in X}}
+    D = hlaw.closures(frozenset(X))[0]["information"] - frozenset(X)
+    return (sum(b < top[l] for l, b, _m in D), sum(b == top[l] for l, b, _m in D), sum(b > top[l] for l, b, _m in D))
 
 
 def _int(v):
@@ -195,7 +224,7 @@ def usable():
 
 
 def index():
-    """The 209 distinct channel shapes (l, B, mult)."""
+    """The 191 distinct channel shapes (l, B, mult)."""
     return frozenset((_int(r["l"]), _int(r["B"]), _int(r["mult"]))
                      for r in usable())
 
@@ -257,7 +286,7 @@ def rows_per_shape():
 def report():
     X = index()
     print("=" * 74)
-    print("THE CHANNEL INDEX -- 209 shapes out of the corpus's largest table")
+    print("THE CHANNEL INDEX -- 191 shapes out of the corpus's largest table")
     print("=" * 74)
     print()
     g, w = counts()
@@ -344,20 +373,24 @@ def selftest():
     # ---- the source
     chk("rows banked in COORDINATES-2.13", len(rows()), 104832)
     chk("rows with an integer B", len(usable()), 104807)
-    chk("channel shapes -- THE INDEX", len(X), 209)
-    chk("rows behind a shape, fewest and most", rows_per_shape(), (3, 3124))
+    chk("channel shapes -- THE INDEX", len(X), 191)
+    chk("rows behind a shape, fewest and most", rows_per_shape(), (1, 3124))
 
     # ---- the index
     chk("it closes NOTHING", closers(X), [])
     chk("which is K0", mi.K(X), 0)
-    chk("its cell on the admissible chart", mi.cell(X), (0, 16, 24))
+    chk("its cell on the admissible chart", mi.cell(X), (0, 15, 21))
     chk("Dilworth holds", len(X) <= mi.height(X) * mi.width(X), True)
 
-    # ---- the same index once elements 119 and 120 are filled (item 775)
-    F = filled_index()
-    chk("filled: shapes, channel, cell", (len(F), mi.K(F), mi.cell(F)), (191, 0, (0, 15, 21)))
-    chk("filled: shapes that were only blanks, and new ones", (len(X - F), len(F - X)), (20, 2))
-    chk("filled: every shape lost has a bound of nought", {b for _l, b, _m in X - F}, {0})
+    # ---- what stood here until elements 119 and 120 were filled (items 775, 777)
+    F = as_built_index()
+    chk("as built: shapes, channel, cell", (len(F), mi.K(F), mi.cell(F)), (209, 0, (0, 16, 24)))
+    chk("shapes that were only blanks, and new ones", (len(F - X), len(X - F)), (20, 2))
+    chk("every shape lost had a bound of nought", {b for _l, b, _m in F - X}, {0})
+    chk("the bound: two for one core, falling as the core grows", falls(usable()), (0, 0))
+    chk("and as built it did both at 388 places", falls(as_built()), (388, 388))
+    chk("demanded cells below, at and above the top", demanded_against_the_top(X), (0, 13, 396))
+    chk("and as built 28 lay below: false gaps", demanded_against_the_top(F), (28, 6, 333))
 
     # ---- THE DATA FAULT, and it is in the best rows
     bad = malformed()

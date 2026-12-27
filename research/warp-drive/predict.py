@@ -22,7 +22,7 @@ that sentence -- "small enough to close (gravity, at 914 cells, is not)" -- is
 WITHDRAWN, with the exclusion it excused; gravity closes in about 16 seconds and
 its 1,550 are seated in the table below.  See TOO_LARGE.
 
-    gravity 1550   baryons 1012   readrezayi 678  channels 367  ions 296
+    gravity 1550   baryons 1012   readrezayi 678  channels 409  ions 296
     laws 254       fibred 140     probability 112 phonondex 111 terms 98
     fqh 71         observed 56    fundamental 46  kpointdex 45  inversion 24
     madrule 18     mesons 15      nucshell 14     nucbands 5    corepdex 4
@@ -151,7 +151,7 @@ import registry
 # runs in seconds rather than re-closing twenty-two indexes.  The selftest
 # RE-MEASURES a sample rather than trusting the table.
 E_BY_INDEX = {
-    "baryons.index": 1012, "readrezayi.index": 678, "channels.index": 367,
+    "baryons.index": 1012, "readrezayi.index": 678, "channels.index": 409,
     "ions.index": 296, "laws.index": 254, "fibred.index": 140,
     "probability.index": 112, "terms.index": 98, "fqh.index": 71,
     "observed.index": 56, "fundamental.index": 46, "inversion.index": 24,
@@ -271,7 +271,8 @@ def selftest():
     # newest rows are IN the sample, because a row that has never been
     # re-measured is a row nobody has checked twice.
     for nm in ("mesons.index", "nucbands.index", "spin4.index",
-               "phonondex.index", "kpointdex.index", "corepdex.index"):
+               "phonondex.index", "kpointdex.index", "corepdex.index",
+               "channels.index"):
         X = frozenset(registry.index_of(nm))
         chk("re-measured E(%s)" % nm, demand.E(X), E_BY_INDEX[nm])
 
@@ -292,13 +293,16 @@ def selftest():
     #   +   160   DOCKET 50's phonon chain: phonondex 111 + kpointdex 45
     #             + corepdex 4, measured in above.
     #   = 4,919
+    #   +    42   the channel index on the filled rows of elements 119 and 120
+    #             (209 shapes and 367 before; 191 and 409 now; items 775, 777).
+    #   = 4,961
     #
     # The intermediate 4,759 is therefore a REAL figure and not a typo -- it
     # is the correct total for the 24-row table, and the paper prints it.  See
     # the note beside TOO_LARGE, and PAPER IMPACT in this pass's report.
-    chk("the register demands 4,919 cells it does not hold", total(), 4919)
-    chk("and that total decomposes 3,209 + 1,550 gravity + 160 phonon chain",
-        (total() - 1550 - 111 - 45 - 4, 1550, 111 + 45 + 4), (3209, 1550, 160))
+    chk("the register demands 4,961 cells it does not hold", total(), 4961)
+    chk("and that total decomposes 3,209 + 1,550 gravity + 160 phonon chain + 42 channels",
+        (total() - 1550 - 111 - 45 - 4 - 42, 1550, 111 + 45 + 4), (3209, 1550, 160))
 
     # THE LEDGER GUARD.  An audit pointed out that nothing tied this table back
     # to the registry: a 25th seated index with E > 0 would pass every fixture

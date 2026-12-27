@@ -146,11 +146,11 @@ ul.refuse li b{color:var(--ink)}
 <header class="mast">
   <p class="eyebrow">Research plate · an index of the periodic elements</p>
   <h1>The Channel&nbsp;Index</h1>
-  <p class="dek">Two hundred and nine spectroscopic channel shapes — what an
+  <p class="dek">One hundred and ninety-one spectroscopic channel shapes — what an
   angular momentum, a Pauli bound and a multiplicity allow.</p>
   <div class="stamp"><span>instrument <b>channels.py</b></span>
-  <span>members <b>209 channel shapes</b></span><span>arity <b>3</b></span>
-  <span>cells <b>209</b></span><span>cell <b>(0,&nbsp;16,&nbsp;24)</b></span></div>
+  <span>members <b>191 channel shapes</b></span><span>arity <b>3</b></span>
+  <span>cells <b>191</b></span><span>cell <b>(0,&nbsp;15,&nbsp;21)</b></span></div>
 </header>
 <div class="note warn" style="margin-top:26px">
   <span class="lab">This index was reseated, and the older plate names the older module</span>
@@ -158,9 +158,10 @@ ul.refuse li b{color:var(--ink)}
   <span class="mono">channels.py</span>. It was extracted from
   <span class="mono">spectra.py</span>, which still exists and still answers the
   question it was written for; <span class="mono">render/spectra-plate.html</span>
-  renders the same 209 shapes under that older attribution and is kept rather
-  than deleted. This plate is built from the module the registry actually
-  seats.</p>
+  renders the 209 shapes seated until 27 December 2026 under that older
+  attribution and is kept rather than deleted. Twenty of those existed only
+  because the rows of elements 119 and 120 were blank; the rows are filled now.
+  This plate is built from the module the registry actually seats.</p>
 </div>
 <section>
   <div class="shead"><span class="snum">01</span><h2>A member is a channel
@@ -171,19 +172,19 @@ ul.refuse li b{color:var(--ink)}
 </section>
 <section>
   <div class="shead"><span class="snum">02</span><h2>The three coordinates</h2></div>
-  <div class="tablewrap"><table><thead><tr><th>slot</th><th>what it measures</th><th>alphabet</th><th class="num">values</th><th class="num">distinct/cells</th><th>verdict</th></tr></thead><tbody><tr><td class="name mono">l</td><td>orbital angular momentum</td><td class="mono sm">0, 1, 2, 3, 4, 5, 6, 7</td><td class="num">8</td><td class="num">0.038</td><td>measurement</td></tr><tr><td class="name mono">B</td><td>the Pauli bound</td><td class="mono sm">0, 1, 2, 3, 4, 5, 6, 7</td><td class="num">8</td><td class="num">0.038</td><td>measurement</td></tr><tr><td class="name mono">mult</td><td>multiplicity</td><td class="mono sm">1, 2, 3, 4, 5, 6, 7, 8, 9</td><td class="num">9</td><td class="num">0.043</td><td>measurement</td></tr></tbody></table><caption>A coordinate separating 90% or more of the members is a row label, not a measurement. None here is.</caption></div>
+  <div class="tablewrap"><table><thead><tr><th>slot</th><th>what it measures</th><th>alphabet</th><th class="num">values</th><th class="num">distinct/cells</th><th>verdict</th></tr></thead><tbody><tr><td class="name mono">l</td><td>orbital angular momentum</td><td class="mono sm">0, 1, 2, 3, 4, 5, 6, 7</td><td class="num">8</td><td class="num">0.042</td><td>measurement</td></tr><tr><td class="name mono">B</td><td>the Pauli bound</td><td class="mono sm">0, 1, 2, 3, 4, 5, 6, 7, 8</td><td class="num">9</td><td class="num">0.047</td><td>measurement</td></tr><tr><td class="name mono">mult</td><td>multiplicity</td><td class="mono sm">1, 2, 3, 4, 5, 6, 7, 8, 9</td><td class="num">9</td><td class="num">0.047</td><td>measurement</td></tr></tbody></table><caption>A coordinate separating 90% or more of the members is a row label, not a measurement. None here is.</caption></div>
 </section>
 <section>
   <div class="shead"><span class="snum">03</span><h2>The index, plotted exactly</h2></div>
   <p class="sub">One point per channel shape, at its own coordinates.</p>
   <figure class="plate">
-    <div class="v3d"><canvas id="ch3d" aria-label="the channel index: 209 shapes at Pauli bound, multiplicity and l"></canvas></div>
+    <div class="v3d"><canvas id="ch3d" aria-label="the channel index: 191 shapes at Pauli bound, multiplicity and l"></canvas></div>
     <div class="v3dbar">
       <button id="ch3d-spin" type="button">pause rotation</button>
       <span class="hint">drag to rotate</span>
       <span class="v3dkey"><span><i style="background:var(--statistics)"></i>l = 0  (s)</span><span><i style="background:var(--geometry)"></i>l = 1  (p)</span><span><i style="background:var(--information)"></i>l = 2  (d)</span><span><i style="background:var(--algebra)"></i>l = 3  (f)</span><span><i style="background:var(--order)"></i>l = 4  (g)</span><span><i style="background:var(--accent)"></i>l = 5  (h)</span><span><i style="background:var(--hue7)"></i>l = 6  (i)</span><span><i style="background:var(--hue8)"></i>l = 7  (k)</span></span>
     </div>
-    <figcaption><b>This view is the index itself, not a projection of it.</b> The chart has three coordinates and they are the three axes, so every one of the 209 cells is its own point and nothing is collapsed, summarised or dropped. Colour is ℓ, which is also the vertical axis, so the view separates into one sheet per subshell type and the Pauli bound's growth with ℓ is the staircase between them.</figcaption>
+    <figcaption><b>This view is the index itself, not a projection of it.</b> The chart has three coordinates and they are the three axes, so every one of the 191 cells is its own point and nothing is collapsed, summarised or dropped. Colour is ℓ, which is also the vertical axis, so the view separates into one sheet per subshell type and the Pauli bound's growth with ℓ is the staircase between them.</figcaption>
   </figure>
   <script>/* A small 3-D scatter on a 2-D canvas. No library: the artifact CSP admits
    cdnjs, but a hand-rolled projector is ~120 lines and cannot fail to load. */
@@ -381,7 +382,7 @@ function scatter3d(opts){
 
 (function(){
 const T=["--accent", "--algebra", "--geometry", "--hue7", "--hue8", "--information", "--order", "--statistics"];
-const RAW=[[0,1,0,7,0],[0,2,0,7,0],[0,3,0,7,0],[0,4,0,7,0],[0,5,0,7,0],[0,6,0,7,0],[0,7,0,7,0],[0,8,0,7,0],[0,9,0,7,0],[1,1,0,7,0],[1,2,0,7,0],[1,3,0,7,0],[2,1,0,7,0],[2,2,0,7,0],[2,3,0,7,0],[2,4,0,7,0],[2,5,0,7,0],[3,1,0,7,0],[3,2,0,7,0],[3,3,0,7,0],[3,4,0,7,0],[3,5,0,7,0],[4,1,0,7,0],[4,2,0,7,0],[4,3,0,7,0],[4,4,0,7,0],[4,5,0,7,0],[4,6,0,7,0],[4,7,0,7,0],[5,1,0,7,0],[5,2,0,7,0],[5,3,0,7,0],[5,4,0,7,0],[5,5,0,7,0],[5,6,0,7,0],[5,7,0,7,0],[6,1,0,7,0],[6,2,0,7,0],[6,3,0,7,0],[6,4,0,7,0],[6,5,0,7,0],[6,6,0,7,0],[6,7,0,7,0],[6,8,0,7,0],[6,9,0,7,0],[7,1,0,7,0],[7,2,0,7,0],[7,3,0,7,0],[7,4,0,7,0],[7,5,0,7,0],[7,6,0,7,0],[7,7,0,7,0],[7,8,0,7,0],[7,9,0,7,0],[0,1,1,2,0],[0,2,1,2,0],[0,3,1,2,0],[0,4,1,2,0],[0,5,1,2,0],[0,6,1,2,0],[0,7,1,2,0],[0,8,1,2,0],[0,9,1,2,0],[1,1,1,2,0],[1,2,1,2,0],[1,3,1,2,0],[1,4,1,2,0],[1,5,1,2,0],[2,1,1,2,0],[2,2,1,2,0],[2,3,1,2,0],[2,4,1,2,0],[2,5,1,2,0],[2,6,1,2,0],[2,7,1,2,0],[3,1,1,2,0],[3,2,1,2,0],[3,3,1,2,0],[3,4,1,2,0],[3,5,1,2,0],[3,6,1,2,0],[3,7,1,2,0],[4,1,1,2,0],[4,2,1,2,0],[4,3,1,2,0],[4,4,1,2,0],[4,5,1,2,0],[4,6,1,2,0],[4,7,1,2,0],[4,8,1,2,0],[4,9,1,2,0],[5,1,1,2,0],[5,2,1,2,0],[5,3,1,2,0],[5,4,1,2,0],[5,5,1,2,0],[5,6,1,2,0],[5,7,1,2,0],[5,8,1,2,0],[5,9,1,2,0],[6,1,1,2,0],[6,2,1,2,0],[6,3,1,2,0],[6,4,1,2,0],[6,5,1,2,0],[0,1,2,5,0],[0,2,2,5,0],[0,3,2,5,0],[0,4,2,5,0],[0,5,2,5,0],[0,6,2,5,0],[0,7,2,5,0],[0,8,2,5,0],[0,9,2,5,0],[1,1,2,5,0],[1,2,2,5,0],[1,3,2,5,0],[1,4,2,5,0],[1,5,2,5,0],[1,6,2,5,0],[1,7,2,5,0],[2,1,2,5,0],[2,2,2,5,0],[2,3,2,5,0],[2,4,2,5,0],[2,5,2,5,0],[2,6,2,5,0],[2,7,2,5,0],[2,8,2,5,0],[2,9,2,5,0],[3,1,2,5,0],[3,2,2,5,0],[3,3,2,5,0],[3,4,2,5,0],[3,5,2,5,0],[3,6,2,5,0],[3,7,2,5,0],[3,8,2,5,0],[3,9,2,5,0],[4,1,2,5,0],[4,2,2,5,0],[4,3,2,5,0],[4,4,2,5,0],[4,5,2,5,0],[4,6,2,5,0],[4,7,2,5,0],[0,1,3,1,0],[0,2,3,1,0],[0,3,3,1,0],[0,4,3,1,0],[0,5,3,1,0],[0,6,3,1,0],[0,7,3,1,0],[0,8,3,1,0],[0,9,3,1,0],[1,1,3,1,0],[1,2,3,1,0],[1,3,3,1,0],[1,4,3,1,0],[1,5,3,1,0],[1,6,3,1,0],[1,7,3,1,0],[1,8,3,1,0],[1,9,3,1,0],[2,1,3,1,0],[2,2,3,1,0],[2,3,3,1,0],[2,4,3,1,0],[2,5,3,1,0],[2,6,3,1,0],[2,7,3,1,0],[2,8,3,1,0],[2,9,3,1,0],[0,1,4,6,0],[0,2,4,6,0],[0,3,4,6,0],[0,4,4,6,0],[0,5,4,6,0],[0,6,4,6,0],[0,7,4,6,0],[0,8,4,6,0],[0,9,4,6,0],[0,1,5,0,0],[0,2,5,0,0],[0,3,5,0,0],[0,4,5,0,0],[0,5,5,0,0],[0,6,5,0,0],[0,7,5,0,0],[0,8,5,0,0],[0,9,5,0,0],[0,1,6,3,0],[0,2,6,3,0],[0,3,6,3,0],[0,4,6,3,0],[0,5,6,3,0],[0,6,6,3,0],[0,7,6,3,0],[0,8,6,3,0],[0,9,6,3,0],[0,1,7,4,0],[0,2,7,4,0],[0,3,7,4,0],[0,4,7,4,0],[0,5,7,4,0],[0,6,7,4,0],[0,7,7,4,0],[0,8,7,4,0],[0,9,7,4,0]];
+const RAW=[[0,2,0,7,0],[1,1,0,7,0],[1,2,0,7,0],[1,3,0,7,0],[2,1,0,7,0],[2,2,0,7,0],[2,3,0,7,0],[2,4,0,7,0],[2,5,0,7,0],[3,1,0,7,0],[3,2,0,7,0],[3,3,0,7,0],[3,4,0,7,0],[3,5,0,7,0],[4,1,0,7,0],[4,2,0,7,0],[4,3,0,7,0],[4,4,0,7,0],[4,5,0,7,0],[4,6,0,7,0],[4,7,0,7,0],[5,1,0,7,0],[5,2,0,7,0],[5,3,0,7,0],[5,4,0,7,0],[5,5,0,7,0],[5,6,0,7,0],[5,7,0,7,0],[6,1,0,7,0],[6,2,0,7,0],[6,3,0,7,0],[6,4,0,7,0],[6,5,0,7,0],[6,6,0,7,0],[6,7,0,7,0],[6,8,0,7,0],[6,9,0,7,0],[7,1,0,7,0],[7,2,0,7,0],[7,3,0,7,0],[7,4,0,7,0],[7,5,0,7,0],[7,6,0,7,0],[7,7,0,7,0],[7,8,0,7,0],[7,9,0,7,0],[8,1,0,7,0],[8,3,0,7,0],[0,1,1,2,0],[0,2,1,2,0],[0,3,1,2,0],[1,1,1,2,0],[1,2,1,2,0],[1,3,1,2,0],[1,4,1,2,0],[1,5,1,2,0],[2,1,1,2,0],[2,2,1,2,0],[2,3,1,2,0],[2,4,1,2,0],[2,5,1,2,0],[2,6,1,2,0],[2,7,1,2,0],[3,1,1,2,0],[3,2,1,2,0],[3,3,1,2,0],[3,4,1,2,0],[3,5,1,2,0],[3,6,1,2,0],[3,7,1,2,0],[4,1,1,2,0],[4,2,1,2,0],[4,3,1,2,0],[4,4,1,2,0],[4,5,1,2,0],[4,6,1,2,0],[4,7,1,2,0],[4,8,1,2,0],[4,9,1,2,0],[5,1,1,2,0],[5,2,1,2,0],[5,3,1,2,0],[5,4,1,2,0],[5,5,1,2,0],[5,6,1,2,0],[5,7,1,2,0],[5,8,1,2,0],[5,9,1,2,0],[6,1,1,2,0],[6,2,1,2,0],[6,3,1,2,0],[6,4,1,2,0],[6,5,1,2,0],[0,1,2,5,0],[0,2,2,5,0],[0,3,2,5,0],[0,4,2,5,0],[0,5,2,5,0],[1,1,2,5,0],[1,2,2,5,0],[1,3,2,5,0],[1,4,2,5,0],[1,5,2,5,0],[1,6,2,5,0],[1,7,2,5,0],[2,1,2,5,0],[2,2,2,5,0],[2,3,2,5,0],[2,4,2,5,0],[2,5,2,5,0],[2,6,2,5,0],[2,7,2,5,0],[2,8,2,5,0],[2,9,2,5,0],[3,1,2,5,0],[3,2,2,5,0],[3,3,2,5,0],[3,4,2,5,0],[3,5,2,5,0],[3,6,2,5,0],[3,7,2,5,0],[3,8,2,5,0],[3,9,2,5,0],[4,1,2,5,0],[4,2,2,5,0],[4,3,2,5,0],[4,4,2,5,0],[4,5,2,5,0],[4,6,2,5,0],[4,7,2,5,0],[0,1,3,1,0],[0,2,3,1,0],[0,3,3,1,0],[0,4,3,1,0],[0,5,3,1,0],[0,6,3,1,0],[0,7,3,1,0],[1,1,3,1,0],[1,2,3,1,0],[1,3,3,1,0],[1,4,3,1,0],[1,5,3,1,0],[1,6,3,1,0],[1,7,3,1,0],[1,8,3,1,0],[1,9,3,1,0],[2,1,3,1,0],[2,2,3,1,0],[2,3,3,1,0],[2,4,3,1,0],[2,5,3,1,0],[2,6,3,1,0],[2,7,3,1,0],[2,8,3,1,0],[2,9,3,1,0],[0,1,4,6,0],[0,2,4,6,0],[0,3,4,6,0],[0,4,4,6,0],[0,5,4,6,0],[0,6,4,6,0],[0,7,4,6,0],[0,8,4,6,0],[0,9,4,6,0],[0,1,5,0,0],[0,2,5,0,0],[0,3,5,0,0],[0,4,5,0,0],[0,5,5,0,0],[0,6,5,0,0],[0,7,5,0,0],[0,8,5,0,0],[0,9,5,0,0],[0,1,6,3,0],[0,2,6,3,0],[0,3,6,3,0],[0,4,6,3,0],[0,5,6,3,0],[0,6,6,3,0],[0,7,6,3,0],[0,8,6,3,0],[0,9,6,3,0],[0,1,7,4,0],[0,2,7,4,0],[0,3,7,4,0],[0,4,7,4,0],[0,5,7,4,0],[0,6,7,4,0],[0,7,7,4,0],[0,8,7,4,0],[0,9,7,4,0]];
 const PTS=RAW.map(a=>({x:a[0],y:a[1],z:a[2],c:T[a[3]],hollow:a[4]||0,n:a[5]}));
 scatter3d({id:'ch3d',points:PTS,xlab:"B  Pauli bound",ylab:"mult  multiplicity",zlab:"l  angular momentum",
   az:0.78,el:0.62,scale:0.24,height:510,r:4.2,
@@ -393,8 +394,8 @@ scatter3d({id:'ch3d',points:PTS,xlab:"B  Pauli bound",ylab:"mult  multiplicity",
 
 <section>
   <div class="shead"><span class="snum">04</span><h2>What it measures</h2></div>
-  <div class="kv"><div><dt>cells</dt><dd>209</dd></div><div><dt>box</dt><dd>576<small>what charting cost tracks</small></dd></div><div><dt>cell</dt><dd>(0, 16, 24)<small>K, height, width</small></dd></div></div>
-  <div class="tablewrap"><table><thead><tr><th>language</th><th class="num">admits</th><th class="num">E</th><th>verdict</th></tr></thead><tbody><tr><td class="name">order</td><td class="num">576</td><td class="num">367</td><td><span class="no">does not close</span></td></tr><tr><td class="name">algebra</td><td class="num">576</td><td class="num">367</td><td><span class="no">does not close</span></td></tr><tr><td class="name">geometry</td><td class="num">324</td><td class="num">115</td><td><span class="no">does not close</span></td></tr><tr><td class="name">information</td><td class="num">576</td><td class="num">367</td><td><span class="no">does not close</span></td></tr><tr><td class="name">statistics</td><td class="num">243</td><td class="num">34</td><td><span class="no">does not close</span></td></tr></tbody></table><caption>Against 209 cells held.</caption></div>
+  <div class="kv"><div><dt>cells</dt><dd>191</dd></div><div><dt>box</dt><dd>648<small>what charting cost tracks</small></dd></div><div><dt>cell</dt><dd>(0, 15, 21)<small>K, height, width</small></dd></div></div>
+  <div class="tablewrap"><table><thead><tr><th>language</th><th class="num">admits</th><th class="num">E</th><th>verdict</th></tr></thead><tbody><tr><td class="name">order</td><td class="num">648</td><td class="num">457</td><td><span class="no">does not close</span></td></tr><tr><td class="name">algebra</td><td class="num">648</td><td class="num">457</td><td><span class="no">does not close</span></td></tr><tr><td class="name">geometry</td><td class="num">327</td><td class="num">136</td><td><span class="no">does not close</span></td></tr><tr><td class="name">information</td><td class="num">600</td><td class="num">409</td><td><span class="no">does not close</span></td></tr><tr><td class="name">statistics</td><td class="num">245</td><td class="num">54</td><td><span class="no">does not close</span></td></tr></tbody></table><caption>Against 191 cells held.</caption></div>
 </section>
-<div class="foot"><p>Every figure on this plate is read from the instrument at build time, not retyped. Re-verify with:</p><p><code>python3 research/warp-drive/channels.py --selftest</code> — 22 fixtures<br><code>python3 research/warp-drive/channels.py</code> — the reading<br><code>python3 research/warp-drive/render/build_index_plates.py channels</code> — this plate</p></div>
+<div class="foot"><p>Every figure on this plate is read from the instrument at build time, not retyped. Re-verify with:</p><p><code>python3 research/warp-drive/channels.py --selftest</code> — 29 fixtures<br><code>python3 research/warp-drive/channels.py</code> — the reading<br><code>python3 research/warp-drive/render/build_index_plates.py channels</code> — this plate</p></div>
 </div>

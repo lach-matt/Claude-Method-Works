@@ -64,7 +64,7 @@ essentially filling in the rest of the space in the master index."
     fibred        170 electrons          n, l, k
     madelung      the same 170           n+l, l, k
     ions          98 transitions         charge, electron count
-    channels      209 channel shapes     l, Pauli bound, multiplicity
+    channels      191 channel shapes     l, Pauli bound, multiplicity
     laws          584 series             n range, l, quantum defect
     probability   25 subshells           n, l
     inversion     20 inversions          pairs of (n, l)
@@ -123,7 +123,7 @@ REGISTERED = (
      "the same 170 electrons, MADELUNG-PREDICTED", "n+l, l, k"),
     ("ions", "index", "TABLE", "98 Lambda-8 transitions",
      "charge, electron count"),
-    ("channels", "index", "TABLE", "209 spectroscopic channel shapes",
+    ("channels", "index", "TABLE", "191 spectroscopic channel shapes",
      "l, Pauli bound, multiplicity"),
     ("laws", "index", "RESIDUAL", "584 series against Rydberg-Ritz",
      "n range, l, quantum defect"),
@@ -771,7 +771,7 @@ def selftest():
     chk("fibred seats 170 electrons", sz["fibred.index"], 170)
     chk("madelung seats the same 170", sz["madelung.janet"], 170)
     chk("ions seats 98 transitions", sz["ions.index"], 98)
-    chk("channels seats 209 shapes", sz["channels.index"], 209)
+    chk("channels seats 191 shapes", sz["channels.index"], 191)
     chk("probability seats 25 subshells", sz["probability.index"], 25)
     chk("inversion seats 17 distinct cells", sz["inversion.index"], 17)
     chk("gravity seats 914 distinct cells", sz["gravity.index"], 914)

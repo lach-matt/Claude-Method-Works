@@ -7,7 +7,7 @@ r"""ghosts.py -- THE ADJUDICATION OF E.  DOCKET 39.
 M: "Do the bound per index and separate UNPLACED from OPEN.  Derive all you
 can, including proofs, theorems, and laws."
 
-`predict.py` measured E for every seated index -- 4,919 cells the register's own
+`predict.py` measured E for every seated index -- 4,961 cells the register's own
 closure demands and no member occupies -- named three bins for them, and left
 both halves of the adjudication undone.  This file does both, and in doing the
 first half it finds that most of it CANNOT BE DONE, for a reason that is a
@@ -158,7 +158,7 @@ Every law below is proved, and then measured on the live tree.
         THIS CORRECTS DOCKET 38.  `predict.py` section 2 cites the element
         layer's "E = 36, split 25 forbidden and 11 deferred" as the precedent for
         adjudicating the seated indexes' E, without saying that the 36 is an
-        ORDER deficit and the 4,919 are JOIN deficits.  `tools/cypher.py`'s own
+        ORDER deficit and the 4,961 are JOIN deficits.  `tools/cypher.py`'s own
         fixture says so -- ("periodic table 2-D", {"order": 36}).  The three bins
         survive the correction intact; the precedent is re-attributed, and Law 3
         explains why it could never have transferred.
@@ -262,7 +262,7 @@ Rows below the strength are counted apart and never used.
     gravity     1550     1080         0      470   source gapless
     baryons     1012      894         8      110   14 with no P (Xi, Omega)
     readrezayi   678        0         0      678   source gapless
-    channels     367        0        23      344   25 with a non-integer B
+    channels     409        0        29      380   25 with a non-integer B
     ions         296        0         0      296   source gapless
     laws         254        0         0      254   13 dropped, none pins a cell
     fibred       140        0         0      140   source gapless
@@ -281,7 +281,7 @@ Rows below the strength are counted apart and never used.
     corepdex       4        4         0        0   source gapless
     deformedbnds   3        0         0        3   56 levels with no parity
 
-    TOTAL      4,919    2,045        36    2,740   and 98 UNDECIDED
+    TOTAL      4,961    2,045        42    2,776   and 98 UNDECIDED
 
     TERMS IS THE ONE REFUSAL AND ITS REASON IS EXACT.  4,033 of 16,624 NIST rows
     carry a bracketed jK, jj or Racah label, which supplies neither `mult` nor
@@ -401,7 +401,7 @@ star, which is a fact about the geometry and not a row the module refused.
 5. WHAT THIS FILE REFUSES
 ===============================================================================
 
-    TO CALL 2,740 A COUNT OF UNDISCOVERED OBJECTS.  It is the count of demanded
+    TO CALL 2,776 A COUNT OF UNDISCOVERED OBJECTS.  It is the count of demanded
     cells that no bound derivable here forbids and no source row explains.  For
     the eleven indexes with a derived bound the OPEN figure is FINAL AGAINST
     EVERY MONOTONE BOUND, by Law 3 -- that is a proof, not a survey.  For the
@@ -1344,7 +1344,10 @@ TABLE = {
     # Gell-Mann--Nishijima's 593, which it strictly contains.
     "baryons.index": (1012, 894, 8, 110, 0),
     "readrezayi.index": (678, 0, 0, 678, 0),
-    "channels.index": (367, 0, 23, 344, 0),
+    # Items 775 and 777: (367, 0, 23, 344, 0) until the rows of elements 119
+    # and 120 were filled.  28 of the 367 lay under a bound already reached,
+    # false gaps made by the blanks; of the 409 none does (channels.py).
+    "channels.index": (409, 0, 29, 380, 0),
     "ions.index": (296, 0, 0, 296, 0),
     "laws.index": (254, 0, 0, 254, 0),
     "fibred.index": (140, 0, 0, 140, 0),
@@ -1372,7 +1375,10 @@ TABLE = {
 # RE-PINNED, DOCKET 51: was (4759, 1974, 36, 2651, 98) over 21 rows.  The three
 # crystallographic indexes add 160 demanded cells, of which 71 are FORBIDDEN and
 # 89 OPEN; nothing else moved, and no earlier row changed by a cell.
-TOTALS = (4919, 2045, 36, 2740, 98)
+#
+# RE-PINNED, ITEM 777: was (4919, 2045, 36, 2740, 98).  Only the channel index
+# moved, 367 to 409, once its blank rows were filled.
+TOTALS = (4961, 2045, 42, 2776, 98)
 
 
 def totals():

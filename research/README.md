@@ -12593,6 +12593,9 @@ that survived the criterion would earn no position. **14 fixtures, stdlib only.*
 
 ### `predict.py` — DOCKET 38: E per seated index, and why E is an upper bound
 
+*[2026-12-27, item 777: the channel index's 367 is 409 since the blank rows of elements 119 and 120 were filled and
+its 209 shapes became 191. The figures below are as they were measured.]*
+
 §25.6 says the number of predictions an index can make is E(X). `demand.py` computed E for the
 *figure*; it had never been computed for the seated indexes. Measured over all twenty-two that close
 (`gravity`, at 914 cells, does not and is named rather than dropped): **3,206 cells the register's own

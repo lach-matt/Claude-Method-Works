@@ -22,10 +22,11 @@ file on Drive and still holds the zeros; its md5 is in `drive/MANIFEST.tsv`. `po
 `ROWS.csv` over it when it reads the index, and marks those rows `filled`. For the whole index with the
 rows in place, ready to put on Drive, run `python3 tools/fill119.py --full OUT.csv`.
 
-**What the zeros had fed.** The research tree's index of channel shapes counts 209 shapes. Twenty of them
-exist only as these blanks. With the rows filled there are 191 (`research/warp-drive/channels.py`, section
-1). That index still reads the table as it was built, because the 209 is in the tree's register and in a
-released paper. Which one is seated is the author's decision.
+**What the zeros had fed.** The research tree's index of channel shapes counted 209 shapes, and twenty of
+them existed only as these blanks. On the filled rows it counts **191**, seated on the author's ruling the
+same day (item 777). It helps the rule behind the bound: as built, one core could have two bounds and the
+bound fell as the core grew, at 388 places; filled, at none. And of the cells the index asks for, 28 of 367
+used to lie under a bound already reached; now none of 409 does (`research/warp-drive/channels.py`).
 
 ```sh
 python3 tools/fill119.py              # write ROWS.csv

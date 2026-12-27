@@ -953,12 +953,16 @@ nuclides open in the nest even when elements open as lattice slabs, because the 
 ionisation stage and ℓ and a nuclide has neither. Nothing about stability, spin, parity or
 half-life is drawn: the table does not print it.
 
-**The predictions block** at 27dd39c spans 27 indexes: **4,919** demanded, **2,045** forbidden by
+**The predictions block** spans 27 indexes: **4,961** demanded, **2,045** forbidden by
 five non-monotone bounds (the three-quark flavour bound, the gravity image, and one each for the
 phonon chain: a mode budget antitone in the site-symmetry order forbidding 29 of 111, a sum-of-squares
 rule forbidding 38 of 45, and Herring's criterion forbidding all 4 of the corepresentation index's
-demand, the first index in the register to close at zero open), 36 unplaced, 2,740 open, 98
-undecided; law L4 now names the non-monotone bounds from the instrument's own table.
+demand, the first index in the register to close at zero open), 42 unplaced, 2,776 open, 98
+undecided; law L4 now names the non-monotone bounds from the instrument's own table. Until
+2026-12-27 it read 4,919 demanded, 36 unplaced and 2,740 open: the index of channel shapes then
+counted 209 shapes, twenty of them only the blank rows of elements 119 and 120. On the filled rows it
+counts 191 and demands 409 cells where it had demanded 367, and none of the 409 lies under a bound
+already reached, where 28 of the 367 did (`research/warp-drive/channels.py`, on the author's ruling).
 
 **`data/nuclides.js`** (`nuclides_block`) carries what the two new solver modes compute over: the
 3,558 nuclides with mass excess and quality flag (the file's md5 against the ledger's), the
@@ -1752,8 +1756,10 @@ build exits 0 without any of them:
   outside. On the author's decision of 2026-12-18 the build pins nine itself, the whole site was
   rebuilt to carry it, and a selftest check forces `core.abbrev` to 7 and requires nine from both
   places the build asks git for a hash, with git's bare `%h` giving 7 as its negative control.
-- **The research tree at its pinned commit.** The particle indexes and the two papers read from
-  that tree are stamped `27dd39c`, so the build is run with
+- **The research tree.** *Since 2026-12-27 the build reads the repository's own tree*, with
+  `--warp-commit` naming the commit it is at, because the author's ruling on the channel index moved
+  that tree; the rest of this point is how it was built before. The particle indexes and the two
+  papers read from that tree were stamped `27dd39c`, so the build was run with
   `--warp-root <checkout of 27dd39c>/research/warp-drive --warp-commit 27dd39c`.
   `git worktree add --detach <dir> 27dd39c` makes the checkout, 1.4 GB; a clone at `main` already
   holds nearly all of its blobs and fetches the rest as it checks out. It has to be the whole tree:

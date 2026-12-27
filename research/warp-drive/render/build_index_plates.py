@@ -548,10 +548,10 @@ def build_channels():
     h.append('''<header class="mast">
   <p class="eyebrow">Research plate · an index of the periodic elements</p>
   <h1>The Channel&nbsp;Index</h1>
-  <p class="dek">Two hundred and nine spectroscopic channel shapes — what an
+  <p class="dek">One hundred and ninety-one spectroscopic channel shapes — what an
   angular momentum, a Pauli bound and a multiplicity allow.</p>
   <div class="stamp"><span>instrument <b>channels.py</b></span>
-  <span>members <b>209 channel shapes</b></span><span>arity <b>3</b></span>
+  <span>members <b>191 channel shapes</b></span><span>arity <b>3</b></span>
   <span>cells <b>%d</b></span><span>cell <b>(%d,&nbsp;%d,&nbsp;%d)</b></span></div>
 </header>''' % (m["cells"], *m["cell"]))
     h.append('''<div class="note warn" style="margin-top:26px">
@@ -560,9 +560,10 @@ def build_channels():
   <span class="mono">channels.py</span>. It was extracted from
   <span class="mono">spectra.py</span>, which still exists and still answers the
   question it was written for; <span class="mono">render/spectra-plate.html</span>
-  renders the same 209 shapes under that older attribution and is kept rather
-  than deleted. This plate is built from the module the registry actually
-  seats.</p>
+  renders the 209 shapes seated until 27 December 2026 under that older
+  attribution and is kept rather than deleted. Twenty of those existed only
+  because the rows of elements 119 and 120 were blank; the rows are filled now.
+  This plate is built from the module the registry actually seats.</p>
 </div>''')
     h.append('''<section>
   <div class="shead"><span class="snum">01</span><h2>A member is a channel

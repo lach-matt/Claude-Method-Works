@@ -3032,11 +3032,14 @@ def warp_modules(root):
         except Exception as e:  # noqa: BLE001 -- DOCKET 33-39, 36b and 49 may not be in an older tree
             mods[extra] = None
             mods[extra + "_error"] = repr(e)
-    # The tree's index of channel shapes is seated on the spectra index as built, its rows of Z = 119 and 120 a
-    # bare 0; the tree borrows this process's populate, whose reader now fills them, so it is handed the file as
-    # built. Twenty of its 209 shapes exist only as those blanks, and re-seating it is the author's decision.
+    # Until 2026-12-27 the tree's index of channel shapes was seated on the spectra index as built, its rows of
+    # Z = 119 and 120 a bare 0: 209 shapes, twenty of them only those blanks. The author ruled the 191 of the filled
+    # rows seated. A tree older than that ruling borrows this process's populate, whose reader fills the rows, so it
+    # is handed the file as built and keeps the figures its own register states.
     try:
-        importlib.import_module("channels")._SP = populate.Spectra(populate.DEFAULT_SPECTRA, filled=None)
+        ch = importlib.import_module("channels")
+        if not hasattr(ch, "as_built_index"):
+            ch._SP = populate.Spectra(populate.DEFAULT_SPECTRA, filled=None)
     except Exception as e:  # noqa: BLE001 -- an older tree may not have the module
         mods["channels_error"] = repr(e)
     mods["root"] = root
@@ -5966,9 +5969,9 @@ def selftest(warp_root=WARP_ROOT):
                 check("deformed index: the member count is the row count", len(di["rows"]), di["members"])
         pr = pfull.get("predictions")
         if pr and not pr.get("absent"):
-            check("predictions: 4,919 demanded cells over 27 indexes, 21 predicting and 6 complete, none too large", (pr["total_E"], len(pr["E_by_index"]), pr["partition"]["predicting"], pr["partition"]["complete"], pr["too_large"]), (4919, 27, 21, 6, []))
+            check("predictions: 4,961 demanded cells over 27 indexes, 21 predicting and 6 complete, none too large", (pr["total_E"], len(pr["E_by_index"]), pr["partition"]["predicting"], pr["partition"]["complete"], pr["too_large"]), (4961, 27, 21, 6, []))
             check("predictions: the partition is exact, E = 0 iff the index closes under information", (pr["partition"]["zero_close_information"], pr["partition"]["positive_do_not"]), (True, True))
-            check("predictions: adjudicated 2,045 forbidden by the non-monotone bounds, 36 unplaced, 2,740 open, 98 undecided", pr["adjudication"]["totals"], {"E": 4919, "forbidden": 2045, "unplaced": 36, "open": 2740, "undecided": 98})
+            check("predictions: adjudicated 2,045 forbidden by the non-monotone bounds, 42 unplaced, 2,776 open, 98 undecided", pr["adjudication"]["totals"], {"E": 4961, "forbidden": 2045, "unplaced": 42, "open": 2776, "undecided": 98})
             check("predictions: five bounds are non-monotone and only those forbid", (sorted(b["index"] for b in pr["bounds"] if not b["monotone"]), all(b["forbidden"] == 0 for b in pr["bounds"] if b["monotone"])), (["baryons", "corepdex", "gravity", "kpointdex", "phonondex"], True))
             check("predictions: the phonon chain adjudicated, 29 of 111, 38 of 45 and 4 of 4 forbidden, the last closing at zero open", [[pr["by_index"][k][j] for j in ("E", "forbidden", "unplaced", "open")] for k in ("phonons", "kpoints", "coreps")], [[111, 29, 0, 82], [45, 38, 0, 7], [4, 4, 0, 0]])
             check("predictions: the gravity index's 1,550 are 1,080 forbidden by the image bound, 0 unplaced, 470 open, cell by cell", [pr["by_index"]["gravity"][k] for k in ("E", "forbidden", "unplaced", "open")], [1550, 1080, 0, 470])
