@@ -114,9 +114,11 @@ Per track, on the README's rays, by the affine weighting. "Nearly cold" takes 3.
   count of 676 gets there, for the longest write.
 - *Light-like charge can't use it:* 676 keeps it on our plane. (Along our plane an electron's weight wants the way back
   under 4e-13 m, T5.) If our plane doesn't run through the throat it isn't in there either, *nor is the README's light.*
-- *Gravity's waves can't:* all turn round the sphere, and die off along a cold throat as q³. *A bulk field that is one
-  number can,* with one track, short by 1e19. *Ripples on strings can,* 1e10 tracks, short by 2e9. In open bulk, with
-  nothing to lead them, such long waves miss a mouth so small, and it counts as (b) (estimate).
+- *Gravity's waves can't:* all turn round the sphere, and die off along a cold throat as q³. *[Item 767,
+  `QUANTUM-767.md` 2: not all. If the lines are a bulk field, nine egg-shaped ones run in the tube as if they had no
+  weight. The mouths' hills turn them back, so no verdict changes.]* *A bulk field that is one number can,* with one
+  track, short by 1e19. *Ripples on strings can,* 1e10 tracks, short by 2e9. In open bulk, with nothing to lead them,
+  such long waves miss a mouth so small, and it counts as (b) (estimate).
 
 ## 4. The laws against it, and the premise each would lose
 - **"Light on the quickest way never meets less than nought on the whole."** It takes (i) a ray that is the quickest,
