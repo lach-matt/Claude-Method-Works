@@ -24,6 +24,9 @@ proof.* What holds the shape can be movement in two other ways: a turn across th
 5. *"All motion" as "every speed alike" is my reading,* and it speaks of the mean, not of one arrangement. *(N)* An
    equal sum over all speeds can't even be made (exact): speeds have no end. So "alike for all who move" is a condition
    laid on the whole. And r = 0 at every depth is also what a bulk has in which nothing moves.
+   *[Item 822, 2026-12-27: M rules it so: "yes", though "this question can only ever apply to an observer in 8D". So
+   the reading is M's own, and with it 814 follows from 817 in each connected bulk. That the whole is so stays a
+   ruling and no proof (441).]*
 6. *(N)* **Our plane's field has one settled value, the same on both sides** (READ, `ATTRACTION-694.md`): the fields
    alone tell apart 16 to 54 of the 81; the sides differ by the leaks' sign.
 ## 1. What leaned on "at rest"

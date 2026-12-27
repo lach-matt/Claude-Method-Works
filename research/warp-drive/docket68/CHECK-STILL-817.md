@@ -66,6 +66,8 @@ things taken, and holds in one connected bulk. Four cells of section 1 fall as w
   how: the way a thing lies in 4D is motion in 8D. So For M's "Against it" is only for walls and constant.
 - **One is worth asking, for step a hangs on it:** *"By 'all motion', do you mean every speed alike, so that the bulk as
   a whole looks the same to everyone, however fast they go?"* A yes settles M's meaning. It wouldn't prove b (441).
+  *[Item 822, 2026-12-27: asked and answered: "yes", for an observer in 8D only. Step a is M's ruling now; step b
+  stays taken.]*
 - *Surest:* Q3 to Q9, Q12. *Least sure:* that a mean obeys Einstein's law; b.
 
 **For M, in plain words.** Your two sentences fit together, and the laws behind the page are right. One Planck beat for
