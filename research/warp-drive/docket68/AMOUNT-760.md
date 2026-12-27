@@ -1,6 +1,7 @@
 # How much energy below nought does the coin's throat take, and what could give it? (item 760, the amount)
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-760-AMOUNT.md`): which source meets which bill,
+the floor, the books, the words on the bounce.]*
 
 Script: `lemmas/amount_760.py` (17 checks, 17 mutants, all caught; some 15 s), own code. I made my sums before I
 compared them with another helper's. Labels: exact, computed, estimate, READ, recalled, assumed, deduced. "Exact" is for
@@ -11,8 +12,9 @@ round shapes under Einstein's law and a holder that light passes without touchin
 *Cold*: q nearly nought. *The breath* is claim D: for each quantum that goes over, as much plain light comes back.
 
 ## 0. What goes against us
-1. **Claim D's 1e-13 E is wrong. The floor is 2e-9 to 2e-8 E** (computed; exact in the cold limit). In a nearly shut
-   throat light is slow, so very many quanta are on their way at once, and their weight sets the floor.
+1. **Claim D's 1e-13 E is wrong. For two still streams the floor is 2e-9 to 2e-8 E** (exact in the cold limit, for a
+   holder whose push isn't above its density). By turns it is 7 or 8 in 100 less. In a nearly shut throat light is slow,
+   so very many quanta are on their way at once, and their weight sets the floor.
 2. **At that floor the README's light is as blue in the throat as the bulk's smallest length allows** (computed): 0.2,
    1.6 and 2.6 of that limit for the three writes. No law we have is tested there.
 3. **On each ray, in far colours, nothing gets cheaper:** 4 E for a cold throat, 6 E at the floor (exact).
@@ -21,8 +23,8 @@ round shapes under Einstein's law and a holder that light passes without touchin
 5. **The two lights hit each other** (estimate). With nothing to shelter it each quantum of the README would be lost to
    W pairs, 8 to 12,000 times over. Lines on our plane, that strong, may shelter it. Not worked.
 6. **Charge that runs on the lines gives nothing between two skies** (exact, cold). It needs a quick way back.
-7. **The return light must keep step to within 5e-16 to 2e-14 s** (computed). A signal through the throat takes about as
-   long, so nobody can put a slip right on the way. If it slips, one gate shuts.
+7. **The return light must keep step to within 5e-16 to 2e-14 s** (computed). That is for an empty throat. At the floor
+   it bears no slip at all; 5 in 100 above, it steadies itself against small ones. If it slips, one gate shuts.
 
 ## 1. The two ways of counting
 One need, told by three clocks (exact, A1): *own* is 2a²(q₁ + q₂) E; by a far sky's clocks it is own × gate; on each
@@ -42,8 +44,10 @@ ray, in far colours, it is own ÷ gate, for in the throat the ray is bluer by 1/
 | the bounce's rule, 0 and E, a = 1 | 3.4 to 4.5 | not worked | 4.6 to 5.7 |
 
 **Which must a real source meet?** All three say the same (exact). They fall on different sources. *A thing that stands
-in the throat* with a strength of its own (a wall, a vacuum) meets the *own* bill, and a cold throat is cheaper. *A
-stream sent in from a far sky* meets the bill *on each ray*, and nothing is saved.
+in the throat* with a strength of its own (a wall, charge on closed lines; not the bulk's vacuum, which dies with the
+gate) meets the *own* bill, and a cold throat is cheaper. *A stream sent in from a far sky* meets the bill *by the far
+clocks*, the smallest, and has to be renewed each passage: 4g³/π E a clock each way, and what the README's light weighs
+on top. Nobody pays the bill on each ray; it is the condition.
 
 **The smooth holder** (exact, A4). Your −4.1 E is my own sum if each side weighs 1.04 E. *With the breath it falls just
 as the thin one does,* and the dust then fills only a thin layer at the throat.
@@ -55,9 +59,9 @@ as the thin one does,* and the dust then fills only a thin layer at the throat.
 - *Against the dust:* its layers shake at different rates, 2a²/r³ (exact), so once shaken they cross (deduced).
 
 ## 2. Claim D, the breath
-**The books close** (exact, A2): any grain, both mouths, both skies, sides that don't weigh alike. The match: what goes
-back weighs *over there* just what came out there. That is your 750 for weight. As *things* it isn't so: their plain
-light ends in our sky.
+**The books close** (exact, A2) if the holder is back in step for each quantum: any grain, both mouths, both skies,
+sides that don't weigh alike. The match: what goes back weighs *over there* just what came out there. That is your 750
+for weight. As *things* it isn't so: their plain light ends in our sky.
 
 **Two streams that cross** (exact, A3). Where they meet, the one going in gains uw/(r²f), the other loses as much. Far
 colours come out as they went in. But each weighs on the other's rays. For two still streams (B1):
@@ -72,8 +76,9 @@ colours come out as they went in. But each weighs on the other's rays. For two s
 
 *The other helper's floor agrees* (gate² of (π/2T)^(2/3)); mine is half as much again, for the light presses too.
 
-- **How even?** If D is over and not matched, own ≥ 2.8 √D E (exact). Quantum by quantum that is 4e-14 E, under the
-  floor, so it buys nothing. *Purely by chance:* 4e-7 E. No return: 2.8 E. **A match to 1 part in 3e18 will do.**
+- **How even?** If D is over and not matched, own is 4 √D E from like gates, and 2 √D E at the least (exact). Quantum by
+  quantum that is 6e-14 E, under the floor, so it buys nothing. *Purely by chance:* 4e-7 E. No return: 2 E at the least.
+  **A match to 1 part in 3e18 will do.**
 - **Who sends it?** Something at n, with E of light on hand, aimed at a mouth 1e-17 to 2e-16 m wide, by a time-table
   fixed beforehand. Its energy ends in our sky, the README's stays there. I know of nothing that does it. Today theirs
   has to weigh E. With the breath it is 2 E in the mouth and E of light. *Less would do* if the README's own energy went
@@ -99,7 +104,8 @@ Per track, on the README's rays, by the affine weighting. "Nearly cold" takes 3.
 - **(b) gives 9e-10 of the need at the most** from 1.2 r_h off, at any gate. So it holds and bears nothing. To meet the
   need the two charges would have to sit nearer to the middle than the bulk's smallest length.
 - **(c) is below nought only if the way back is quicker,** x < 1. Of two ways the quicker never gains. Both together get
-  −(3/12q)(1 − s)²/(1 + s), s their ratio. *So the quicker corridor has to be held by something else.*
+  −(3/12q)(1 − s)²/(1 + s), s their ratio. *So the quicker corridor has to be held by something else.* (By 766 there is
+  one corridor, so here the second way can only be open bulk.)
 - **Where I part from the other helper:** only for charges near the throat in (b), and for one slower way in (c).
 
 **A way back through the bulk** (your 765; its length L taken as given; T6). The law is the same:
@@ -128,9 +134,10 @@ Per track, on the README's rays, by the affine weighting. "Nearly cold" takes 3.
   turn (deduced).
 - *With a cold throat and the breath it gains nothing* (computed). Its turn is always as wide as its own blur. Its own
   bill stays 1.5 to 2.8 E, not 1e-9, and its number stays 7e16 off nature's. It needs no lines, and E at each mouth.
-- **So at the README's size it is a wish and no holder.** *Where it might be more:* at a natural number its throat is
-  4e-5 to 6e-5 r_h wide and asks 1e-8 to 2e-8 E. With the breath the README needn't fit in at once. *Against it:* only
-  light 16,000 units blue gets through, 2e4 E of it (133), and the throat isn't the README's size (162, 131, 741).
+- **So at the README's size it is a candidate, and not found: what it gives is read off its shape.** *Where it might be
+  more:* at a natural number its throat is 4e-5 to 6e-5 r_h wide and asks 1e-8 to 2e-8 E. With the breath the README
+  needn't fit in at once. *Against it:* only light 16,000 units blue gets through, 2e4 E of it (133), and the throat
+  isn't the README's size (162, 131, 741).
 
 ## 5. The other holders against the new need
 - **The nearest: a wall with its push turned round** (computed, H1). At 736 it took 4e7 to 3e10 times our plane's push,
@@ -144,8 +151,8 @@ Per track, on the README's rays, by the affine weighting. "Nearly cold" takes 3.
 light passes; light on light among lines; tracks counted as if spread round the sphere, though they lie on our plane.
 
 **For M, in plain words.** Your breath works in the books: README over, plain light back, nobody poorer. It makes the
-holder far cheaper, some hundred-millionths of the README's energy. It can't be cheaper still: light crawls through a
-nearly shut throat and piles up. Your word that the corridor sits in the bulk matters too: with a quicker way round
-through the bulk, the two hardest laws no longer forbid it. But what we know that could use such a way is far too
-little. The nearest holder is a wall like our plane with its push turned round. Its stuff, and who sends the light back,
-we don't know.
+holder far cheaper, some hundred-millionths of the README's energy. With even streams it can't be much cheaper: light
+crawls through a nearly shut throat and piles up. Your word that the corridor sits in the bulk matters too: with a
+quicker way round through the bulk, the two hardest laws no longer forbid it. But what we know that could use such a way
+is far too little. The nearest holder is a wall like our plane with its push turned round. Its stuff, and who sends the
+light back, we don't know.

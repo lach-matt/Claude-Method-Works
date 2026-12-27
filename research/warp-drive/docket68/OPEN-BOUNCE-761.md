@@ -1,6 +1,7 @@
 # The quantum bounce, and whether its turn could sit at the coin's throat (item 761, lot "bounce")
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-760-AMOUNT.md`): what the rule gives is read off
+the shape.]*
 
 O001, O012, O018, O020, O025, O027, with an eye to 760. Script: `lemmas/open_bounce_761.py` (14 checks Q1 to Q14, 14
 mutants, all caught; some 40 s on a busy machine, 15 s of work). Labels: exact, computed, estimate, READ, recalled,
@@ -28,7 +29,7 @@ the bulk's gravity's.
 5. **By 734's own estimate QB's narrow turn is in doubt.** The world has settled the bulk's gravity so sharply that the
    turn would lie outside the mouth, at some 3 or 6 mouth radii (estimate, Q6). Row QB needs it deep inside. (734 has a
    way out: hole and world together may stay unsettled, though neither part is by itself.)
-6. **Wall's rule bars this throat as it bars every other** (READ, 736).
+6. **Wall's rule goes against this throat, as against all with no quicker way round** (READ, 736).
 
 ## 1. For 760: a quantum place at the throat. On what law, and how much?
 **How much the bounce gives where it is.** At its turn, 4.4 × 10⁻⁵ wide, light meets some 8 × 10⁻⁹ E below nought,
@@ -42,7 +43,7 @@ times more.
 | any law of the bend, natural strength | 4 × 10⁻¹⁹ of the need; at most 7 × 10⁻¹⁰ if l5 thick | deduced, Q8 |
 | the plainest of those, strength free | all, at −7 × 10¹⁷ l5²; fits one size of README | exact, Q8; READ, 736 |
 | QB with its turn at the natural place | nothing to speak of at a = 1 | computed |
-| **QB, its turn moved out to the throat** | **all: 4.6 a² E; 5.7 a² E (4√2) on the other clock** | Q1, mean shape |
+| **QB, its turn moved out to the throat** | **the shape asks for 4.6 a² E; 5.7 a² E (4√2) on the other clock, and the rule is taken to pay it** | Q1, mean shape |
 | effects that pile up with time | could reach full strength after 1.5 × 10⁹ clocks | estimate, Q9; idea READ |
 
 **QB moved out.** At 742 the board pushed QB's turn out as far as the mouth. Go on past it, and give the two sides
@@ -89,9 +90,10 @@ ways.** It is a law on which a gentle place becomes quantum. But it is long befo
 of ours, held by whatever holder, can be trusted to stay as drawn. 277 had set this aside, as belonging to a corridor
 open both ways. The coin is open both ways while it stands, and since 671 that is allowed. So it is back on the table.
 
-**The verdict for 760.** A quantum place at the throat is possible on QB's rule, and there it gives all that is needed,
-at the README's own size. It isn't demanded, it isn't sharp, and whether it is steady isn't known. *To settle it:* the
-same sum with slopes along the line, so that the throat can move in time. Nobody has one.
+**The verdict for 760.** A quantum place at the throat is possible on QB's rule, and there it draws an open shape that
+asks for 4.6 to 5.7 E. The amount is read off the shape; that a quantum place supplies it is assumed. That is at the
+README's own size. It isn't demanded, it isn't sharp, and whether it is steady isn't known. *To settle it:* the same sum
+with slopes along the line, so that the throat can move in time. Nobody has one.
 
 ## 2. The items
 
@@ -110,7 +112,7 @@ same sum with slopes along the line, so that the throat can move in time. Nobody
 
 *The clock:* said so, QB no longer has to shut out empty space by hand, as its fifth condition does. At the middle the
 clock is a time only where the weight is above nought (exact, Q7).
-*Would close O001:* what the item says itself. Nothing on paper can.
+*Would close O001:* what the item says itself. We know of nothing on paper that does.
 
 **O012, does the inside turn at every place with nothing lost, and at once? NARROWED.** The skeptic of 755 was right
 that 10⁴² places may each lose something. But they aren't 10⁴² separate chances. Take two things: *nothing is lost in

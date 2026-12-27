@@ -1,6 +1,7 @@
 # The ends: what lets the README out, who pays, and what shuts the coin (item 761, lot "ends")
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-760-AMOUNT.md`): how the coin falls shut, what
+stands behind the face, three verdicts.]*
 
 Items O009, O011, O014 to O017, O021, O023 and O092. Worked for the coin of 758 first, for the bounce second. Script:
 `lemmas/open_ends_761.py` (13 checks, 13 mutants, all caught; under a minute). Labels: exact, computed, estimate, READ,
@@ -23,12 +24,15 @@ strength. The *breath* is light that comes back the other way while the README g
    that meets light in the throat costs up to 23 in 100 of it at 1.41 wide, and up to 65 in 100 on claim C's coin. In
    the longer writes it's 1 in 1,000 or less. A breath ten times bluer meets ten times fewer and hits ten times less.
 4. **What steadies the throat also keeps it from shutting.** A coin with lines doesn't fall in by itself. If we fill
-   ours up, a face comes, and the throat goes on standing behind it, inside an inner edge, against your 484. From here
-   we can end only our own lines. Theirs stay, with a bare end (exact, E12).
+   ours up, a face comes. On claim C's coin the throat sits at that face and has no place of rest after. On the coin of
+   Q = 2.8 it goes on standing behind it, inside an inner edge, against your 484 (deduced). From here we can end only
+   our own lines. Theirs stay, with a bare end (exact, E12).
 5. **Claim C's coin turns the first light back** (computed, E7): 86 in 100 of light's easiest wave at the README's
    colour, 29 in 100 half way, 2 at the end. The coin of 758, 1.41 wide, has 16 at first and 1.5 at the end.
 6. **Claim C holds only for a soft holder** (computed, E9): up to a stiffness of 0.47 through the whole README, 0.63 at
    the start. The range from 0 to 1 of claim B isn't this coin's.
+7. **The coin without lines ends in a bare pinch at theirs,** against 484 as well (deduced). A last flash of plain light
+   from their sky, some 2e-9 E, hides it.
 
 ## 1. What 760 can use
 **(a) What makes E stand over there: E of theirs that fell in and rests in the throat** (exact, E3).
@@ -42,7 +46,8 @@ strength. The *breath* is light that comes back the other way while the README g
 
 **(b) The breath works in the books, quantum by quantum** (computed, E4; claim D).
 - For each quantum over, as much light as came out goes back in. Theirs is then even. Ours ends about *one quantum*
-  heavier after all 4 × 10²⁷ of them (0.6 to 1.1). The gates, and so the colours, stay as they were.
+  heavier, at open gates (1/gate² quanta in a cold throat, if the holder settles in between), after all 4 × 10²⁷ of them
+  (0.6 to 1.1). The gates, and so the colours, stay as they were.
 - It needn't keep time. On a coin that bears the README's whole weight (claim C) the breath may come any time in the
   write, or **before it: a breath in, then a breath out.** Then E stands over there in between, as in (a), even if what
   rests in the throat came from here.
@@ -57,17 +62,17 @@ strength. The *breath* is light that comes back the other way while the README g
   with the lines that let it stand still, about 2a²E. The breath doesn't take that away: it is never spent, but it has
   to be there.
 - *And light is slow at a gate that is nearly shut.* What is on its way weighs, and shuts the gate. The least gates are
-  4 × 10⁻⁹, 5 × 10⁻¹⁰ and 3 × 10⁻¹⁰, so the holder needs 2 × 10⁻⁸, 2 × 10⁻⁹ and 1 × 10⁻⁹ E for the three writes. (These
-  are the doors "open by a hair" of `WHITE-756.md`.) In the two longer writes the light in the throat is then bluer
-  than the bulk bears, 1.5 × 10⁹ units a grain. The need on each ray stays 4a² E (736).
+  4 × 10⁻⁹, 5 × 10⁻¹⁰ and 3 × 10⁻¹⁰, so the holder needs 2.1 × 10⁻⁸, 2.5 × 10⁻⁹ and 1.5 × 10⁻⁹ E (`AMOUNT-760.md`) for
+  the three writes. (These are the doors "open by a hair" of `WHITE-756.md`.) In the two longer writes the light in the
+  throat is then bluer than the bulk bears, 1.5 × 10⁹ units a grain. The need on each ray stays 4a² E (736).
 
 **(d) What lets go at the right moment.**
 
 | what lets go | when | what it leaves | against it |
 |---|---|---|---|
-| 1. the hand that steers it (no lines) | 51 to 65 clocks later (E11) | a plain hole here, nothing there | steering |
+| 1. the hand that steers it (no lines) | 16 to 65 clocks later, in or out, unless a last flash pushes it in | a plain hole here, nothing there | steering |
 | 2. the README's own weight (E10) | with its last quantum | our face | the throat stands on behind it |
-| 3. plain light sent after it | claim C: after 0.37 E | the same | theirs pays, −0.91 E |
+| 3. plain light sent after it | claim C: after 0.37 E | our face, at the throat itself; no rest after | theirs pays, −1.0 E |
 | 4. the breath stops, near a shut gate | with the next light | our face | heavy mouths, (c) |
 | 5. charges we drop in end our lines | claim C: after 19 in 100 | an ordinary hole here | their count; their lines |
 
@@ -95,13 +100,13 @@ steady for a write. We propose no words for RL.
 
 **O011, what shuts the coin.** *The record:* it ends when what holds it lets go. *New:* the table in 1 (d). Without
 lines nobody has to shut it: once it isn't steered it falls in after some 60 clocks. With lines it has to be shut on
-purpose. **ANSWERED** for a coin without lines. **Left:** a coin with lines that shuts with no inner edge (484) and
-leaves nothing at theirs.
+purpose. **NARROWED:** without lines it runs off by itself. That it falls in, and with no bare pinch, takes a last flash
+from their sky. **Left:** also a coin with lines that shuts with no inner edge (484) and leaves nothing at theirs.
 
 **O014, what keeps position n's face.** *The record:* its pull ends it after 64 clocks, and nothing in empty space keeps
 it (726, 743, 748). *New:* on the coin the question falls away, for there is no face there while the README goes over.
 What would keep the bounce's face is as much falling in there as comes out (734), in a state of light that is closed
-here. **ANSWERED** for the coin (there is nothing to keep), closed here for the bounce.
+here. **FALLS AWAY** on the coin (nothing to keep), closed here for the bounce.
 
 **O015, what brings it out for just E.** *The record:* light can't, because of the hill, and lines could (751). That was
 for a mouth with a face. *New:* **on the coin light itself does it.** What the hill turns back comes home, gives its
@@ -111,17 +116,17 @@ open.
 
 **O016, light that carries more than E.** *The record:* theirs has to hold as much beforehand. *New:* with the breath it
 doesn't (computed, E4). Theirs has to *send* as much meanwhile, and nothing is spent. Then the light can be as blue as
-it likes. *But a thin throat has a corner, and a corner turns some of every colour back,* falling only as the sixth
-power of the colour (computed, E8). For less than one quantum back it takes some 4 × 10⁴ units (a unit is 23 or 0.94
-GeV) and as many E. A smooth throat, as long as it is wide, needs some 16 (estimate), which is the record's 16 to 18 E.
-**ANSWERED** in the books. **Left:** who sends it.
+the bulk's least length lets it. *But a thin throat has a corner, and a corner turns some of every colour back,* falling
+only as the sixth power of the colour (computed, E8). For less than one quantum back it takes some 4 × 10⁴ units (a unit
+is 23 or 0.94 GeV) and as many E. A smooth throat, as long as it is wide, needs some 16 (estimate), which is the
+record's 16 to 18 E. **ANSWERED** in the books. **Left:** who sends it.
 
 **O017, when position n's side closes.** *New, on the coin:* not when the README has left, but when the throat goes,
 some 51 to 65 clocks later without lines. That is under 5 × 10⁻²³ seconds. It is as near to your 390 as it gets. With
 lines it doesn't close by itself. On a throat with lines filled up from our side, theirs still stands open and leads
-into our hole. **ANSWERED** for the coin without lines. The bounce is as at 725: its far face stands as long as ours
-does, against 390. **STILL OPEN** there: it would take something that ends our hole's inside with the README's last
-part.
+into our hole. **NARROWED:** without lines it runs off by itself. That it falls in, and with no bare pinch, takes a last
+flash from their sky. The bounce is as at 725: its far face stands as long as ours does, against 390. **STILL OPEN**
+there: it would take something that ends our hole's inside with the README's last part.
 
 **O021, what closes a corridor whose mouths have no pull.** *New* (exact, by counting lines). Such mouths are cold
 because of lines, and lines can't just stop. Our mouth goes back to an ordinary hole, which glows away (336), only if
@@ -132,7 +137,9 @@ to who ends position n's lines.
 **O023, what stands at the throat with the README's whole weight when the face comes.** *New:* on the coin no face
 comes, and still there is an answer (exact, E3): E of theirs, resting in the throat from before. It is read over there
 first and over here afterwards. *It fits your 432, "the energy is there at the opening".* It isn't the README's light.
-**ANSWERED** for the coin. For the one face and the bounce it stays open, as at 741.
+**NARROWED** for the coin: in the books it is answered. What stops it there isn't worked. Whether it has crossed,
+resting there, is M's to say (386; 760 settles only magnetism). For the one face and the bounce it stays open, as at
+741.
 
 **O092, may position n's mouth pay?** **FOR M.** What the math says:
 - *Yes:* then the coin 1.41 wide works as it stands. Their mouth gives E and ends at nothing. Their universe loses
@@ -162,8 +169,9 @@ README's own size). A thick throat worked with lines and the breath. What the br
 Position n's mouth needs the README's energy on its own side, and we can't send it there. But it needn't be anything
 special. If something of theirs with that weight has fallen in and rests in the throat, their side weighs what it
 should. And when the README has gone through, the same thing in the throat is read on our side. That is very near to
-your one energy read from two sides. Your breath is the other way: for all the light that goes over, as much plain
-light comes back, before it or with it. Then no mouth and no universe loses anything, and still the README arrives.
-Somebody over there would have to breathe, though, and we don't know who. As for the closing: a throat that has to be
-steered falls shut by itself, some 60 heartbeats of light after the last of the README, once the hand lets go. A
-throat held steady by lines doesn't, and there we'd have to cut the lines at our end, and position n at theirs.
+your one energy read from two sides. Your breath is the other way: for all the light that goes over, as much plain light
+comes back, before it or with it. Then no mouth and no universe loses anything, and still the README arrives. Somebody
+over there would have to breathe, though, and we don't know who. As for the closing: a throat that has to be steered
+runs off by itself within some 60 heartbeats of light after the last of the README, once the hand lets go, and shuts for
+sure only if a last flash of plain light comes from their side. A throat held steady by lines doesn't, and there we'd
+have to cut the lines at our end, and position n at theirs.
