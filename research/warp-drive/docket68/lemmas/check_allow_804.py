@@ -246,14 +246,16 @@ def n10():
         p = sp.diff(L, a) / (3 * n * a**2)
         out.append(sp.simplify((p / rho).subs(u, n)))
     return out == [-1, -k**2], (
-        "push over weight: %s if their rest keeps length 1 by the bulk's shape (a plain push, still at every k), %s if it "
+        "push over weight: %s if their rest keeps length 1 by the bulk's shape (a plain push, still at every k), %s "
+        "if it "
         "is held fast from outside. ALLOW's A16 is the second only" % tuple(out))
 
 
 def n11():
     """a(n): pure numbers for nucleus, electron: charges in coulombs, h, c, k = 1/(4 pi e0), one shared line"""
     def pure(qe, qn, h, c, k):
-        return tuple(round(v, 9) for v in (k * qn * qn / h / c, k * qn * qe / h / c, k * qe * qe / h / c, 1 / h / c, qe / h))
+        return tuple(round(v, 9) for v in (k * qn * qn / h / c, k * qn * qe / h / c, k * qe * qe / h / c,
+                                              1 / h / c, qe / h))
     one = pure(0.5, 1, 0.5, 1, 1)
     coul = pure(0.5, 1, 1, 0.5, 1)
     pull = pure(1, 2, 1, 0.5, 0.25) if not mu("N11") else pure(1, 1, 1, 0.5, 0.25)
@@ -266,7 +268,8 @@ def n12():
     """own drop model, usual five terms (recalled), alpha decay by a plain barrier; life over 1e9 years"""
     def bind(z, a, q):
         pair = 12 / math.sqrt(a) * (1 if z % 2 == a % 2 == 0 else -1 if z % 2 and (a - z) % 2 else 0)
-        return 15.75 * a - 17.8 * a ** (2 / 3) - 0.711 * q * z * (z - 1) / a ** (1 / 3) - 23.7 * (a - 2 * z) ** 2 / a + pair
+        return 15.75 * a - 17.8 * a ** (2 / 3) - 0.711 * q * z * (z - 1) / a ** (1 / 3) \
+            - 23.7 * (a - 2 * z) ** 2 / a + pair
 
     def life(z, a, q):
         Q = bind(z - 2, a - 4, q) + 28.3 - 0.9 * (q - 1) - bind(z, a, q)
@@ -282,11 +285,13 @@ def n12():
         for z in range(3, 121):
             for a in range(z + 1, 3 * z + 3):
                 here = bind(z, a, q)
-                if bind(z + 1, a, q) - here + 0.782 <= 0 and bind(z - 1, a, q) - here - 0.782 <= 0 and life(z, a, q) > 3e16:
+                if bind(z + 1, a, q) - here + 0.782 <= 0 and bind(z - 1, a, q) - here - 0.782 <= 0 \
+                        and life(z, a, q) > 3e16:
                     top = z
         return top
     ours, theirs = last(1.0), last(2.0 if not mu("N12") else 1.0)
-    return 86 <= ours <= 98 and 20 <= theirs <= 30, "last element that keeps 1e9 years: ours %d, theirs %d" % (ours, theirs)
+    return 86 <= ours <= 98 and 20 <= theirs <= 30, "last element that keeps 1e9 years: ours %d, theirs %d" % (
+        ours, theirs)
 
 
 def n13():
@@ -297,9 +302,11 @@ def n13():
     Gn = sp.simplify(cn**3 * l**2 / h) if not mu("N13") else cn**2
     root = sp.Rational(1, 2)
     half_g = [float(x) for x in (sp.Rational(1, 2) ** sp.Rational(1, 3), 1)]
-    ok = sp.simplify(Gn - w**3 * c**3 * l**2 / h) == 0 and near(0.5, half_g[0] ** 3) and near(0.5, half_g[1] ** 3 * float(
+    ok = sp.simplify(Gn - w**3 * c**3 * l**2 / h) == 0 and near(0.5, half_g[0] ** 3) \
+        and near(0.5, half_g[1] ** 3 * float(
         root))
-    return ok, ("c_n = w c whatever the length; G_n = w^3 c^3 l^2/h. Half our G is w = %.3f with our length, or w = %.0f "
+    return ok, ("c_n = w c whatever the length; G_n = w^3 c^3 l^2/h. Half our G is w = %.3f with our length, or w = "
+    "%.0f "
                 "with 0.707 of it: length and time shrink together only for w = 1" % tuple(half_g))
 
 
@@ -313,7 +320,8 @@ def n14():
     shift = [s * 0.75 / 2 for s in share]                              # their light at half
     room = 3e-15 / 0.375
     return max(shift) < 3e-15 / 1e4, (
-        "share by thickness %.0e, %.0e, by particles at most %.0e, %.0e: their light at half ours shifts our wave by %.0e, "
+        "share by thickness %.0e, %.0e, by particles at most %.0e, %.0e: their light at half ours shifts our wave by "
+        "%.0e, "
         "%.0e, and the limit is 3e-15. A plane with a large part of its own: at most %.0e of our wave" % (
             *wall_, *parts, *shift, room))
 
