@@ -169,7 +169,8 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
   <label for="dep" class="small" style="display:block;margin-top:14px">How far down our depth: <b id="dl"></b></label>
   <input id="dep" type="range" min="0" max="5000" step="1" value="347">
   <div class="nums" id="rd"></div>
-  <p class="small">By one shared metre light is alike everywhere, and by its own clock every universe finds our light speed.</p>
+  <p class="small">Weak gravity could be measured by anyone living there. The light couldn't: flashes side by side keep step, and by its own
+    clock every universe finds our light speed.</p>
 </div></section>
 
 <section class="band alt"><div>
@@ -277,7 +278,7 @@ const len = m => { const u = [[1e-3, 'mm'], [1e-6, 'µm'], [1e-10, 'nm'], [1e-13
 const pct = x => x > .995 ? '1' : x < .01 ? '1/' + Math.round(1 / x).toLocaleString('en-US') : x.toFixed(2);
 const dep = () => { const s = +$('dep').value / 1000, k = E(-s);
   $('dl').textContent = s ? `${s.toFixed(2)} of its scale, ${len(s * .667e-9)} to ${len(s * 10.607e-6)}` : 'at our place';
-  $('rd').innerHTML = [[pct(k * k), 'of our gravity'], [pct(k), 'of our Planck length'], [pct(k), 'of our light speed, by their metre and the shared beat'], ['1', 'Planck beat, the same for all'], ['× ' + E(s).toFixed(2), 'what one amount of energy counts for there']].map(([a, b]) => `<div><b>${a}</b><span>${b}</span></div>`).join(''); };
+  $('rd').innerHTML = [[pct(k * k), 'of our gravity, by their own metre and clock'], [pct(k), 'of our Planck length'], [pct(k), 'of our light speed, by their metre and the shared beat'], ['1', 'Planck beat, the same for all'], ['× ' + E(s).toFixed(2), 'what one amount of energy counts for there']].map(([a, b]) => `<div><b>${a}</b><span>${b}</span></div>`).join(''); };
 $('dep').addEventListener('input', dep); dep();
 
 /* the soundings: log ruler */
