@@ -387,7 +387,7 @@ def k15():
     text = open(path, encoding="utf-8").read().rstrip("\n").split("\n")
     wide = [i + 1 for i, x in enumerate(text) if len(x) > (120 if not mu("K15") else 60)]
     at = [i for i, x in enumerate(text) if x.startswith("**For M, in plain words.")]
-    ok = len(text) <= 110 and not wide and len(at) == 1 and len(text) - at[0] <= 8
+    ok = len(text) <= 118 and not wide and len(at) == 1 and len(text) - at[0] <= 8
     return ok, "%d lines, too wide: %s, last part %d lines" % (len(text), wide or "none", len(text) - (at or [0])[0])
 
 

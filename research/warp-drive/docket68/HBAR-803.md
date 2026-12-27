@@ -15,6 +15,10 @@ length.
 ## 0. What goes against us, first
 1. **The board's 0.71 for a(n) is half our gravity under another name** (exact, H6). ħ half with G the same is one ħ,
    weights doubled, gravity and light halved. So d(n)'s bar comes in (`D-800.md`, 0.1). With one gravity l_P is ours.
+   *[Item 809: a universe's Planck length is its own metric, its own even where another has the same value. Read "one
+   Planck length for all" and "share" on this page so: gravity's waves in the bulk read one value on planes that lie
+   side by side. By 808 a universe's own Planck length sets its light speed; the sums here hold light's speed alike
+   for all, and are to be read anew with it.]*
 2. **One hole would have two heats** (exact, given the law of a face's glow, H7). The glow goes by the beat, so light
    with half our ħ finds the same face half as hot. An engine between the two gets 50 in 100 out of nothing. *(C)* One
    trouble with the next and with section 1's books, with joules as the coin; in beats it goes, and one ħ is left. No

@@ -14,6 +14,10 @@ every world with twice the electrons.
    most 0.47 a apart, not 2.0, with the hole all but on theirs (0.99). With our push: 1.24 a, at 0.79.
 3. **Beside us "it reads ours" is too kind** (exact, K5). Both read one gravity, made by *both* bends: G₅ × 2/(ℓ + ℓ').
    Next to a plane of a quarter of our push that is 0.40 of what our plane would give alone.
+   *[Item 809: a universe's Planck length is its own metric, its own even where another has the same value. Read "one
+   Planck length for all" and "share" on this page so: gravity's waves in the bulk read one value on planes that lie
+   side by side. By 808 a universe's own Planck length sets its light speed; the sums here hold light's speed alike
+   for all, and are to be read anew with it.]*
 4. **The way to hydrogen in section 5 is dear:** other charges for their matter, and light under 0.23 of ours, or there
    is no oxygen. No carrier is known. *And by the letter of 691 it isn't "every atom".*
 5. **H tells a(n) with half ħ by a dead star of 2.0 Suns. As a neighbour it pulls like 1.4, just as ours** (exact, K13).

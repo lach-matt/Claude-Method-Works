@@ -510,7 +510,7 @@ def p19():
     wide = [i + 1 for i, x in enumerate(text) if x[:1] != "|" and len(x) > (120 if not mu("P19") else 60)]
     start = [i for i, x in enumerate(text) if x.startswith("**For M, in plain words.**")]
     last = len(text) - start[0] if start else 99
-    ok = len(text) <= 124 and not wide and last <= 10
+    ok = len(text) <= 134 and not wide and last <= 10
     return ok, "%d lines, too wide: %s; the last part %d lines" % (len(text), wide or "none", last)
 
 

@@ -16,6 +16,10 @@ electron has one step, their proton two, their light is a quarter of ours. No hy
    ℓ') (exact, P7; C; if all fields' turns, gravity's too, add up on one clock). What an unlike ħ changes is gravity by
    own measure: Gₙ = G ħ/ħₙ. So "a difference in Planck length" and "one hole for both, side by side" shut each other
    out.
+   *[Item 809: a universe's Planck length is its own metric, its own even where another has the same value. Read "one
+   Planck length for all" and "share" on this page so: gravity's waves in the bulk read one value on planes that lie
+   side by side. By 808 a universe's own Planck length sets its light speed; the sums here hold light's speed alike
+   for all, and are to be read anew with it.]*
 2. **The rule and the Planck length come apart both ways** (exact, P2, P6). d(n) has another l_P, and its lines were
    always whole. a(n) with half of ħ beside us has whole lines and our l_P.
 3. **The second rule is a count, and no unit reaches it** (exact, P10). One electron makes whole only a nucleus of half
