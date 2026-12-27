@@ -58,8 +58,9 @@ law that has failed at those energies, and "goes against us" is too strong.
 - *What the record takes for granted:* the bulk's own law of light is the plain one. A term in E·B needs a bulk whose
   law has it, or loops, as the known charges give.
 - **`MOVED-776.md`** uses the slowed swing alone. There E·B is nought, so both laws give the same pace, stress and tie
-  (exact, flat street). The README's colour lies 10⁴ times or more under the limit above. In a round bundle a small part
-  of the light's electric side lies along the lines, and there the two laws differ (deduced; not worked).
+  (exact, flat street). The README's colour lies 10⁴ times or more under the limit above. In a round bundle a quarter of
+  the light's electric side lies along the lines, and there the two laws differ. *[Corrected the same day: this said "a
+  small part" (`RETURN-776.md`, R9).]*
 ## 2. The pole's weight, and the pages that use it (computed, K4)
 - 671's push on our surface, 3c⁴/(8πGℓ²) at 6.12 μm, gives M = 11.66 TeV and 677's 384. 684's gives 10.53 and 347. So
   454 is **410** at the top, and 57,000 is **51,700** at the foot. *`WEIGHT-677.md`'s note "stays, 454 TeV" is wrong.*

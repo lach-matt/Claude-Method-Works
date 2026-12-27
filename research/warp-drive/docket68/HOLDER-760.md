@@ -89,8 +89,8 @@ costs 4 E below nought (`POPLAWSKI-774.md`).
 - **775, the pull.** Sharing alone gives none (exact). It takes 23 to 76 half pushes × r_h² by where it sits, and a
   track for each bit that pulls (`PULL-775.md`).
 - **775, one way.** The neck shuts by itself when the pull ends, and can shut behind the README (`ONEWAY-775.md`).
-- **776, only gravity and magnetism move light.** Together they hand it over with no opening, at some 60 E of lines and
-  holder (`MOVED-776.md`).
+- **776, only gravity and magnetism move light.** Together they hand it over with no opening, at some 140 E or more of
+  lines and holder (`MOVED-776.md`, `CHECK-RETURN-776.md`).
 
 ## 3. What our earlier words get put right
 - "A wider throat is demanded" and "gravity in more directions passes no light": both hold only as worded above. With two

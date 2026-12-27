@@ -51,8 +51,9 @@ crossed" is too kind. A sound effect. Not yet a cheaper corridor than the neck.
 - **Does light shake its own sheet?** On the neck 29 in 100 went so, for there the sheet is bent as sharply as the light
   is long. Here the bend is 1/(2ℓ). That tie is b³/(2√u ℓ), a twentieth of gravity's (N11). It would still count over
   so long a way if it kept step, but the known charges slow light and not the shakes. Lost that way: under 1e-11.
-- **A narrow street holds light and sheds nothing** (exact for a straight one). Light it holds runs slower than free
-  light, so it can shed neither light sideways nor gravity into the bulk. *Not worked:* bends, rough lines.
+- **A narrow street holds light and sheds nothing** (exact for a straight one whose lines don't turn). Light it holds
+  runs slower than free light, so it can shed neither light sideways nor gravity into the bulk. *Not worked:* bends,
+  rough lines.
 - **A cut end** loses about the in-between share, 1e-7 or less (deduced from M4). *One length for all colours* isn't
   exact in a narrow street: 1.07 and 0.98 of it for a colour 10 in 100 less and more.
 - **The bundle's own weight** (computed, N14): no hole. It stretches space at its rim by 3e-9 or 4e-12. It pulls the
@@ -68,7 +69,8 @@ crossed" is too kind. A sound effect. Not yet a cheaper corridor than the neck.
   ours (recalled mixing). At a sharp entrance 22 in 100 would go into another kind (deduced). 676's law hasn't been
   worked for it. *The neck, with stronger lines, meets the same.*
 - *Outside the bundle the lines turn round.* Where they lie along light's electric side they short it out. Whether that
-  presses the light in (good) or cuts it off (bad) isn't worked.
+  presses the light in (good) or cuts it off (bad) isn't worked. *[Since: in a narrow round street that cuts it off
+  (`CHECK-RETURN-776.md`).]*
 
 ## 3. Claim by claim
 | claim | verdict | why |

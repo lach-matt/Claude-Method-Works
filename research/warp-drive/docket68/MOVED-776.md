@@ -17,15 +17,16 @@ the most our plane's own law lets a field count for (676's law, Born and Infeld'
 (exact). In a street the light on our sheet and the light on theirs are tied by gravity. The light here fades and light
 there grows, until all of it is there. After 1.05 ℓ/b of street, times e^(D b × colour), nothing is left here. No tube,
 no face, nothing below nought. But the lines have to be held, and the gap. In between it is hardly ever found: some 1e-7
-or 1e-10 of it at a time. **Light never crosses: ours goes out and theirs comes on.** The lines weigh some 15 E inside
-the street, 30 with what runs back outside, and what holds them as much again. They are used again for every quantum.
-*Against it:* **that weight, some 60 E, where the neck asks a ten-millionth of E or less;** the README's energy goes
-over too, it runs both ways alike, and the two planes still have to lie near each other.
+or 1e-10 of it at a time. **Light never crosses: ours goes out and theirs comes on.** The lines weigh some 70 or 80 E in
+a ring, and what holds them as much again or more. They are used again for every quantum. *Against it:* **that weight,
+140 E and more, where the neck asks a ten-millionth of E or less;** the README's energy goes over too, it runs both ways
+alike, and the two planes still have to lie near each other.
 
 *[Later the same day, `RETURN-776.md`: **the round street as drawn here doesn't hold its light.** Outside, its lines
 turn round, and a quarter of the light's electric side lies along them. The known charges short that out, and the light
-is gone in some 16 clocks. A ring street, whose lines close inside it, holds, and weighs some 160 E with its holder,
-not 60. The tie itself stands. No second reader has gone over this yet.]*
+is gone in some 16 clocks. A ring street, whose lines close inside it, holds, and weighs 140 to 270 E with its holder,
+not 60. A wide, soft round one holds for 300 or 510. The tie itself stands (`CHECK-RETURN-776.md`). The figures of 60,
+30 and 15 E below are without the known charges.]*
 
 ## 0. What goes against us, first
 1. **The energy goes along** (exact). What fades here weighs less here, and what grows there weighs more there. So it is
@@ -42,7 +43,7 @@ not 60. The tie itself stands. No second reader has gone over this yet.]*
    across it, as hard as they weigh. Let go, they are gone in 2e-25 or 4e-24 s. Light needs 2e-17 or 4e-13 s for the
    street, and E needs minutes to hours. A holder at rest weighs at least as much as they do (assumed: nothing pulls
    harder than it weighs).
-7. **The street weighs 1e9 or 4e11 times what the neck does,** and takes 3e8 or 2e11 times as many lines.
+7. **The street weighs 2e9 or 1e12 times what the neck does,** and takes 3e8 or 2e11 times as many lines.
 8. **The lines must be alike on the two sheets** to 1 part in 2e7 or 1e10 (computed). Otherwise half of the light or
    less goes over.
 9. *Not worked:* the ends of a street, its poles, its lines' spread outside; more than first order; 638's walls.
@@ -107,8 +108,8 @@ of the plane's push behind it, the greatest field B* and ℓ fix gravity's stren
 | 100 | 4 times bluer | 0.002 | far longer than 8e-7; 1e-2 m | 4,300 E |
 
 - **What comes on top** (exact, `CHECK-776.md`, 0.2). Lines run back outside the street and weigh as much there again.
-  The holder weighs as much as both. So 15 E is **60 E at the least.** If mirror walls keep the light inside the lines,
-  the 15 is 3.3.
+  The holder weighs as much as both. So 15 E is **60 E at the least.** *[That is without the known charges.]* If mirror
+  walls keep the light inside the lines, the 15 is 3.3.
 - **The known charges slow light too** (READ for one kind, the sum deduced). They make b² into b² + 0.006. For the
   README's own colour that is 1 in 10 more length. For bluer light it is most of the slowing, and a wide gap gets a
   street without end. *At the neck's gap no street gets under 2.2 E, however blue the light.*
@@ -143,7 +144,7 @@ of the plane's push behind it, the greatest field B* and ℓ fix gravity's stren
 | 336, 750, 775 in the books | **against** | against |
 | 772, nothing looks back | only when it is dark | only after it shuts |
 | below nought | none | none |
-| weighs | **60 E and more** | 1e-7 or 2e-10 E |
+| weighs | **140 E and more** | 1e-7 or 2e-10 E |
 | owed | nearness, the holder's field, the lines and what holds them, one-way | the same, and opening, pull, edge, shutting |
 
 - *Matter:* each sheet keeps its own charge while nothing joins them, and gravity's wave has none. So no charge can be

@@ -488,7 +488,7 @@ each carries. For each, what is missing is named, and so is what would supply it
    is owed still. The neck does shut by itself once the pull ends, and it can shut behind the README, so that nothing
    looks back. And there is a second way, with no opening: magnetic lines across the light's way on both planes, and
    gravity between them, hand light over from ours to theirs. It lets no matter through and needs nothing below nought,
-   but its lines and what holds them weigh some 60 times the README's energy.]*
+   but its lines and what holds them weigh 140 times the README's energy or more (60 stood here till 782).]*
 
    *[Items 778 to 780 (`FIELD-ELL-778.md`, `AMATERASU-779.md`): the strongest magnetism our plane can bear and ℓ are
    one task. Gravity on a table top is far the nearest to it, and it has to become four to ten times as sharp. The

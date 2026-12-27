@@ -1,9 +1,10 @@
 # Light's own mode in a street whose lines run back outside (thread entry 8125676395)
 
-*[Seated 2026-12-27 beside `MOVED-776.md`.]* A helper's page, no second reader yet. The thread is asked to check 0.1.
-Script: `lemmas/return_776.py` (R1 to R13, 13 mutants, all caught, 35 s and 41 s; own code). Labels: exact, computed,
-estimate, READ, recalled, assumed, deduced. Pairs: smallest and largest ℓ. No searches; READ means read in the record.
-Nothing is ruled out (746); no ruling is a proof (441).
+*[Seated 2026-12-27 beside `MOVED-776.md`.]* A helper's page. *[Corrected the same day by its second reader,
+`CHECK-RETURN-776.md`, and the thread, entry 8126533146: the round street fails as drawn, but a wide one with a soft rim
+holds; the ring's 160 E is a floor.]* Script: `lemmas/return_776.py` (R1 to R13, 13 mutants, all caught, 35 s and 41 s;
+own code). Labels: exact, computed, estimate, READ, recalled, assumed, deduced. Pairs: smallest and largest ℓ. No
+searches; READ means read in the record. Nothing is ruled out (746); no ruling is a proof (441).
 
 **Words** as in `MOVED-776.md`. *Core*: inside the rim, radius a. *Return field*: the lines outside it. *Swing*: the way
 light's electric side points. *The law*: 676's, E² − B² alone.
@@ -11,22 +12,25 @@ light's electric side points. *The law*: 676's, E² − B² alone.
 **The answer.** *By 676's law alone the return field changes next to nothing:* the light is still held, a little more
 firmly, and the best street has 30.6 E of lines where the record has 30. **But the lines turn round where half of the
 light runs, and there a quarter of it has its electric side along them. The known charges short that out. Then a round
-street holds no light at all:** it is gone in some 16 clocks, and the street takes 2e9 or 1.4e12. A *ring* street, whose
-lines close inside it, has neither trouble, and weighs 2.7 times as much.
+street this narrow holds no light:** it is gone in some 16 clocks, and the street takes 2e9 or 1.4e12. *A wide one with
+a soft rim does hold it, for some 300 or 510 E with its holder.* A *ring* street, whose lines close inside it, has
+neither trouble, and weighs 2.7 times as much.
 
 ## 0. What goes against us, first
 1. **With the known charges in, the round street fails** (computed, R9; that they short light out is READ in
-   `CHECK-776.md`, 2, how far out is recalled). At b = 0.29, a = 5, 22 in 100 of the electric side lies along the
-   lines, at the best street 26. Lines this strong short it out as far as 880 or 170 a, so wherever there is light. What
-   is left must follow the turning lines. It runs off sideways and along them in 16 clocks (17 on a finer grid). A wider
-   core helps slowly: 88 clocks at a = 10, 730 at 20. To last the street it would weigh millions of E (estimate,
-   stretched far). So the lines outside *cut the light off*, which `CHECK-776.md`, 2, had left open. `CHECK-778.md`
-   called this part of the light small. It isn't.
-2. **The cure costs 160 E** (computed, R10; section 5), against 60 E as drawn, and next to nothing for the neck.
-3. **No shape of currents gets by with less holder** (exact but for one assumption, R11). In a still street all pushes
-   along the way add up to nought over every cross-cut. Lines across the way push along it with 1 − 1/√(1 + b²) for each
-   bit of area, 0.98 of what they weigh. A holder must pull back as hard, so it weighs that much (assumed: nothing pulls
-   harder than it weighs). Lines laid *along* the way could pull too, but weigh as much. That saves 3 in 100 at most.
+   `CHECK-776.md`, 2, how far out is recalled). At b = 0.29, a = 5, 22 in 100 of the electric side lies along the lines,
+   at the best street 26. Lines this strong short it out as far as 880 or 170 a, so wherever there is light. What is
+   left must follow the turning lines. It runs off sideways and along them in 16 clocks (17 on a finer grid). A wider
+   core helps slowly: 88 clocks at a = 10, 730 at 20. With so sharp a rim it would have to weigh millions of E. With a
+   soft one 150 or 260 E of lines do (estimate). So the lines outside *cut the light off*, which `CHECK-776.md`, 2, had
+   left open. `CHECK-778.md` called this part of the light small. It isn't.
+2. **The cure costs some 140 E at the least, 270 if two walls alone hold it** (computed, R10 and the second reader's C8,
+   C9; section 5), against 60 E as drawn, and next to nothing for the neck.
+3. **No shape of currents gets by with less holder** (exact for a still, straight street, alike all along, and one
+   assumption, R11). In a still street all pushes along the way add up to nought over every cross-cut. Lines across the
+   way push along it with 1 − 1/√(1 + b²) for each bit of area, 0.98 of what they weigh. A holder must pull back as
+   hard, so it weighs that much (assumed: nothing pulls harder than it weighs). Lines laid *along* the way could pull
+   too, but weigh as much. That saves 3 in 100 at most.
 4. **The law isn't shown to be ours there** (READ, `MOVED-776.md`, 5). The core has 1.6e27 or 1.0e23 T, and the field is
    over 2.7e20 T out to 2,400 or 19 a. All of the light runs in that, as another mix than ours, and 676's law hasn't
    been worked for it. This page is "if the law holds".
@@ -71,7 +75,7 @@ lines close inside it, has neither trouble, and weighs 2.7 times as much.
   where the lines leave to the sides where they don't. A thin skin can't hold that. It takes thickness, or struts
   through the light. Summed, it is in along the lines and out across them, half of the lines' weight each.
 - **Each ramp is pushed outward with the lines' whole weight for each length:** 2e28 or 6e22 N.
-- *Where weight can be saved* (deduced): a core long along its lines has less outside. It doesn't cure 0.1.
+- *Where weight can be saved* (deduced): a core long along its lines has less outside. Wide and soft, it cures 0.1.
 
 ## 5. The way round: a ring street (computed, R10)
 - **Let the lines run in circles between two walls,** 7.2 and 16.6 r_h from the middle, with b = 0.31 at the inner wall,
@@ -79,13 +83,16 @@ lines close inside it, has neither trouble, and weighs 2.7 times as much.
 - **Light whose electric side points outward all round never lies along a line** (exact while it is round). So the known
   charges don't short it. It is held, n_eff 1.005, and a whole passage takes 30 ℓ.
 - **It weighs 81 E, 160 with the holder.** A bundle swung outward puts 98 in 100 in. Its walls are pushed straight in
-  and out, which a skin can bear (deduced). *Not worked:* how round it must be; a lump turns light along the lines.
+  and out, and the inner one buckles unless it is braced. Lumps with 8 to 17 waves round the ring must stay under 2e-6
+  or 1e-7 of its radius. *And 1/r isn't 676's own field:* wall currents alone keep r × H, not r × B (the thread, exact).
+  Then n_eff is 1.0044, a passage 31.8 ℓ, the lines 81.6 E.
 - *Another way:* mirror walls at the rim, some 13 E all told (deduced from the record's 3.3). No such mirror is known.
 
 **For M, in plain words.** The thread asked whether light still runs in our magnetic street when the lines run back
 outside, as they must. By our plane's own law it does, and the bill stays about sixty times the README's energy. But
 outside, the lines turn round, and there they lie along the light's own swing. Electrons and their like then short the
 light out, long before gravity can carry it over. So the round street as we drew it doesn't work. A hollow ring does,
-for its lines close within it, but it weighs about a hundred and sixty times the README. No shape of the magnets makes
-the holder cheaper than its lines, as long as nothing pulls harder than it weighs. And we still don't know that our
-plane's law holds in lines so strong. What gravity and magnetism do together stands. Its price has gone up.
+for its lines close within it, but it weighs a hundred and forty to two hundred and seventy times the README. A round
+one far wider and soft at its edge works too, for three to five hundred. No shape of the magnets makes the holder
+cheaper than its lines, as long as nothing pulls harder than it weighs. And we still don't know that our plane's law
+holds in lines so strong. What gravity and magnetism do together stands. Its price has gone up.

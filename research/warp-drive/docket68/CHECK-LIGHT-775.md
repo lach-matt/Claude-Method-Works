@@ -51,7 +51,7 @@ sums Q1 to Q7 hold.** What is laid on them is too strong in seven places, and 77
 | bridge never opened / no length | yes / yes | what is seen is theirs | no / not from here alone | none |
 | one surface / coin 1.41 wide | no | **yes** | yes | 4 E / 6.8 E |
 | neck, bubble | no | no | yes | none |
-| 776's street | **yes** | **no:** E goes over as gravity's flow | yes | none; weighs 60 E |
+| 776's street | **yes** | **no:** E goes over as gravity's flow | yes | none; weighs 140 E and more (60 till 782) |
 | wake message on an open way | no, its front goes first | in part | a few bits | the way's |
 ## 4. Words to change (old → new)
 - *In short, 3:* "No measurement of the light can contradict you" → "No measurement of the light alone, at one side, can

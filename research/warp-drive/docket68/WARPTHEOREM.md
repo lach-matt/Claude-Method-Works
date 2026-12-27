@@ -196,7 +196,8 @@ that light never crosses, and said that only gravity and magnetism can move it.
   the README is out. While it stands it is two-way.
 - **Light handed over (776).** Magnetic lines across the light's way on both planes, and gravity between them: ours
   fades, theirs grows, with no opening, nothing below nought and no charge over (exact). The lines and what holds them
-  weigh 60 E and more, they must be alike to 1 part in 2e7 or 1e10, and it runs both ways (`MOVED-776.md`).
+  weigh 140 E and more, for they have to close in a ring or the known charges cut the light off
+  (`CHECK-RETURN-776.md`); 60 stood here. They must be alike to 1 part in 2e7 or 1e10, and it runs both ways.
 - **The indexes (775, 777).** Elements 119 and 120 are filled, and the index of channel shapes stands at 191.
 - **The strongest field and ℓ (778).** One task: B*ℓ = 6.026e18 T m if all of our plane's push answers, which rests on
   675's way of fading. Measured: ℓ under 10.6 μm by gravity, and under some 2 to 3 mm by light. A balance has to be 4
@@ -3866,8 +3867,9 @@ helpers. A skeptic read it twice.
 `check_776.py` 14, `force_776.py` 11):
 - **M-GRAVITY-AND-MAGNETISM-MOVE-PHOTONS, M-LOOK-AT-TODAYS-WORK (776).** Slowed light can't shed gravity's waves, so it
   is tied to the light on a plane within gravity's reach: L = π ℓ u e^(b colour D)/(b(1 + u + u²)), u = 1 + b² (exact
-  at first order, endless width). The bill is 60 E and more, where the neck asks 1e-7 or 1e-10. The thread's G = 3
-  μ₀c⁴/(4π B*²ℓ²) is checked: it ties three numbers and derives none.
+  at first order, endless width). The bill is 140 E and more with the known charges in (60 without,
+  `CHECK-RETURN-776.md`), where the neck asks 1e-7 or 1e-10. The thread's G = 3 μ₀c⁴/(4π B*²ℓ²) is checked: it ties
+  three numbers and derives none.
 
 **Item 775: light never crossed; 119 and 120; the pull; one way** (`LIGHT-775.md`, `CHECK-LIGHT-775.md`, `PULL-775.md`,
 `CHECK-PULL-775.md`, `ONEWAY-775.md`, `CHECK-ONEWAY-775.md`; `light_775.py` 7, `check_light_775.py` 9, `pull_775.py`
