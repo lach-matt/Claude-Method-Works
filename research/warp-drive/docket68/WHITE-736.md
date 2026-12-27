@@ -118,6 +118,7 @@ Without glow, points 3 and 4 fall away, or grow mild (record, 726: the square of
 - **Cold one-way wormhole** (T31): mouth and throat are one surface. "a one-way wormhole with a null throat".
 - **The first Einstein-Rosen bridge** (T32, 0902.1994): "a black hole and white hole" connected at the "common event
   horizon". Needs −4M there (record).
+  *[Item 774, 2026-12-27: read whole; `POPLAWSKI-774.md`. One way, black here, white there, as in 772.]*
 - **Dust with a neck** (T13, Hellaby 1987, pages): "The topology of the neck always requires paired white and black
   holes". "where there is a white hole, there must later be a black hole". No exotic matter. Lasts 2πM. A 2004 paper
   puts one of 2 Suns in the middle of a galaxy, and nothing outside would tell. *It is the plainest printed answer to M's

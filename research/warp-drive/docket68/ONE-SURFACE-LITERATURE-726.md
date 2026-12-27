@@ -99,6 +99,7 @@ are not told apart by glow at all.* Only the direction is left. This is deduced;
 - **Popławski 2010, 0902.1994.** READ: extract. Two outsides joined at the horizon. What falls in enters a region
   "regular and physically equivalent to the asymptotically flat exterior of a white hole". "for distant observers, both
   solutions are indistinguishable".
+  *[Item 774, 2026-12-27: now read whole; see `POPLAWSKI-774.md`. Its turn at the surface is a kick, and costs −4 E.]*
 - **Guendelman and others, 0904.3198, 0904.0401, 1512.08029.** READ: extract. "Future horizon in region I is identified
   with past horizon in region II." It holds only with a light-like shell in the throat. Its tension is negative. Such
   shells are written for any dimension.
