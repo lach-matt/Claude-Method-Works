@@ -456,6 +456,21 @@ each carries. For each, what is missing is named, and so is what would supply it
    already so (659, an angle). Where two unlike magnetic fillings meet, equally deep, the border is a wall of that
    kind. The three walls would need such a field each, at strength one 10⁴ to 10⁵ times heavier than our plane's, and
    would then be about as thick as they reach, while the shape of 638 takes thin ones.]*
+
+   *[Items 755 to 759 (`STROKE-755.md`, `WHITE-756.md`, `CROSSING-757.md`, `COIN-758.md`, `TENSION-759.md`): M points
+   to position n's mouth for how and why the README gets out, pursues gravity as the shape of space, and narrows the
+   light cone of 328 to the README. In the bounce nothing has to carry the README, if the inside turns round at every
+   place with nothing lost; that is assumed. A tune that slides takes every quantum over, but only where both sides
+   have a room that rings. White holes were then studied by themselves, and one that stands alone is ended by what
+   waits at its door. M corrects that: our black face and position n's white one are the two sides of one coin, and
+   the coin is the corridor. Worked so, position n's side opens as ours closes in. One coin is the same on both sides:
+   ours starts with no weight and theirs with E, and it ends the other way round, with just E in and just E out. At
+   just the README's own size it can't start, since its first light comes out with no colour left. Some 1.4 times as
+   wide it can, and then neither side ever has a face while the README goes over. So nothing waits at a door, and what
+   ended the other shapes doesn't end this one. What is missing above all is what holds its throat open, with some 7 E
+   of energy below nought, and still, since a thin one runs off within a clock or so. Beside this, our plane and three
+   thick walls can cross in an exact shape that holds still, and in the shape of 638 matter needs no tension of its
+   own along the hidden directions.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

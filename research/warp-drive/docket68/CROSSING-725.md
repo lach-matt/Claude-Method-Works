@@ -95,6 +95,7 @@ What the copy is laid out on, and what makes a part become what it is told, stay
 - **Nothing ordinary is in the way.** In a cold empty place not one quantum of the sky's light hits a small face in all
   that time (F8). What ends it is the face's own glow. In empty space that is a debt of energy, and it grows nearly
   threefold every clock.
+  *[Items 743, 745 and 756: read "its pull" for "the face's own glow". A white face has no glow of its own.]*
 - **It also has to be paid for.** What comes out has the colours of what went in, by the same rule. So the light carries
   0.8 to 1.5 times the hole's energy, and 6 to 15 times with charges (`WRITE-702.md`). The bounce stirs in more. That
   energy can't be ours (336). It can't come out of position n's hole either, and leave that whole for the build (111).

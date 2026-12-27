@@ -13,6 +13,10 @@ a sum, the page says so, and the candidate stays.
 through the corridor (`HORIZON-GLOW-745.md`). The *throat* is its narrowest place. *The hill* is the wall outside a
 mouth that turns slow light back.
 
+*[Item 758 (`COIN-758.md`): one more stands on the table, and it leads: the two mouths as the two sides of one coin.
+Position n's side opens as ours closes in, and if the throat is some 1.4 times as wide as the README's own size,
+neither ever has an edge. What is missing above all is what holds that throat, open and still.]*
+
 ## 0. In short
 1. **The five readings and the cold bounce are the two ends of one table.** Keep all five and one object is left. Keep
    all your other rulings and the four common assumptions, and another is left.

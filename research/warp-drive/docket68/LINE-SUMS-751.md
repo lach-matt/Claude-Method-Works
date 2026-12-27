@@ -10,6 +10,8 @@ however many lanes it has (exact), so its quanta have some 0.6 units each: 7e27 
    one. At the large mouth 6 quanta in 10 million are turned back. That sounds like nothing, but it is 4e21 quanta
    (computed), and one is enough to spoil a white face (READ, `FAR-MOUTH-743.md`).
 2. **Asked that not one quantum is turned back,** electrons on our 15,800 lines need 1.6 to 7 E, not E (computed).
+   *[Item 756 (`WHITE-LEDGER-756.md`): our 15,800 lines stand at our mouth. At position n's they stand only if as many
+   run through both mouths, and whether charges may cross waits on M.]*
 3. **No hill cures one of two troubles.** The pull's own debt still ends a white face with a pull after some 60 clocks
    (READ, 743). And a still, cold face lets nothing out that isn't paid for, on lanes as anywhere (READ, `LIGHT-750.md`).
 4. **A lane without a hill runs both ways.** Every line has a lane inward too. A stray charge in n's sky that meets a

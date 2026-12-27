@@ -19,6 +19,10 @@ E² = p_ours² + p_outside².
 So m² + M² = E². **Each side's mass is the other side's motion.** This is 611's relativity, and it is why a universe
 full of motion looks like a mass from outside.
 
+*[Item 759 (`TENSION-759.md`): in hidden directions that are flat and closed, matter that is all hidden motion would
+bend light by half of what is seen. In the shape of 638 it bends it rightly far off, if something holds that motion at
+our place.]*
+
 *[Item 753 (`WAVE-753.md`): Einstein's equations written with this. What moves without rest mass in eight dimensions
 is the source of the bulk's gravity, and gravity's own waves count with it. They show us spin 0, 1 and 2, and never ½,
 so they can't be all matter.]*

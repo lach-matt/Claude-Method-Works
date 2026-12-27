@@ -10,8 +10,9 @@ empty hole of weight m has the radius sqrt(m).  Units: a = 1 unless said; an ene
      the junction rule calls the holder's own energy, and light that only passes leaves that alone.
   C2 (exact) OUR SIDE SHUTS AS THEIRS OPENS.  Start both sides alike, f0.  f1 falls to nought, and just then f2 = 4 f0.
      By then f0 a^2 has gone in and 3 f0 a^2 has come out: three times as much, at any start.  Position n's mouth pays.
-  C3 (exact) THE LEAST COIN.  f2 can't pass 1, so f0 is 1/4 at the most.  For a README of energy E: a^2 = 4 E, twice the
-     radius of a hole of E.  Each side weighs 3 E before.  After it ours weighs 4 E and has just shut; theirs weighs 0.
+  C3 (exact) THE LEAST COIN OF LIKE SIDES THAT SHUTS. f2 can't pass 1, so f0 is 1/4 at the most. For a README of energy
+     E: a^2 = 4 E, twice the radius of a hole of E. Each side weighs 3 E before. After it ours weighs 4 E and has just
+     shut; theirs weighs 0.
   C4 (exact) NO FACE BEFORE THE END.  Up to then f1 and f2 are above nought: neither side has a door, so nothing waits.
   C5 (exact) PUSH AND PULL.  Each part comes out bluer than the one before: sqrt(f2/f1) goes from 1 up without end.
      Half of what goes in is over when the colour is up by (4 - sqrt 2)/sqrt 2 = 1.83.
@@ -29,6 +30,12 @@ empty hole of weight m has the radius sqrt(m).  Units: a = 1 unless said; an ene
      from nought up without end, unchanged at s = 3/4.  Theirs bears a stray d once s^2/4 > d; the README's own echo
      can't shut it, since that weight came from there.  If each grain has to be as blue as one same height on both
      sides, E sent in the best colours is half as many grains as at that height.  The holder's own energy is -2 E.
+     [A skeptic, CHECK-758.md M1: this one CAN'T START.  Its first light comes out with no colour left (as s/2), their
+     hill throws it back, and theirs is shut as before.  And a holder can't stand where a clock stops.  Hence C11.]
+  C11 (exact) THE SAME COIN AT ANY WIDTH.  Ours weighs nothing before and theirs E.  At every a: just E comes out, ours
+     weighs E after and theirs nothing, turned over it is the same coin, and for a > 1 neither side ever has a face.
+     Colours from q to 1/q, q = sqrt(1 - 1/a^2).  The holder: -2a^2(1 + q) E in all, and its push over its density
+     [2(1 + q) + 1/(a^2 q)]/(3(1 + q)) at both ends.  a = sqrt 2: 0.71 to 1.41 times, -6.8 E, 0.80.
 Run: python3 coin_758.py   |   --selftest   |   --mutants          (a second; sympy)
 """
 import math
@@ -140,8 +147,23 @@ def c10(mut):
     return ok, note % (whole, grains, small)
 
 
+def c11(mut):
+    rows = []; ok = True
+    for a in (1.05, 1.25, math.sqrt(2), 1.6):
+        q = math.sqrt(1 - 1 / a ** 2); s1, m1, m2, out, low = 1 + q, 0.0, 1.0, 0.0, 1.0
+        n = 20000
+        for k in range(n):                                                    # quantum by quantum
+            w = 1.0 / n; x = math.sqrt((1 - m2 / a ** 2) / (1 - (m1 + w / 2) / a ** 2)); first = x if k == 0 else first
+            m1 += w; m2 -= w * (x if not mut else 1 / x); out += w * x; low = min(low, 1 - m1 / a ** 2, 1 - m2 / a ** 2)
+        push = (2 * s1 + 1 / (a * a * q)) / (3 * s1); own = -2 * a * a * s1
+        ok = ok and abs(out - 1) < 2e-3 and abs(m2) < 2e-3 and low > 0
+        ok = ok and abs(first - q) < 1e-3 and abs(x - 1 / q) < 1e-2
+        rows.append("a %.2f: %.2f to %.2f, %.1f E, push %.2f" % (a, q, 1 / q, own, push))
+    return ok, "; ".join(rows)
+
+
 CHECKS = [("C1", c1), ("C2", c2), ("C3", c3), ("C4", c4), ("C5", c5), ("C6", c6), ("C7", c7), ("C8", c8), ("C9", c9),
-          ("C10", c10)]
+          ("C10", c10), ("C11", c11)]
 
 
 def main():

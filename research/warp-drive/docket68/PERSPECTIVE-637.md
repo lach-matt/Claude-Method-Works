@@ -21,6 +21,9 @@ ds² = [dx² + dz² + dw₁² + dw₂² + dw₃²] / (1 + z/ℓ + (|w₁| + |w�
   *[Item 753 (`WAVE-753.md`): the waves on this shape. Those across our own directions obey one equation, and their
   mass² is never below nought (exact). What the walls are made of stays open: plain motion only pushes, and a wall
   pulls.]*
+  *[Items 757 and 759 (`CROSSING-757.md`, `TENSION-759.md`): thick walls cross in an exact shape too, and it holds
+  still. And matter at our place gives ordinary gravity far off in this shape, with no tension of its own along the
+  hidden directions, 635's hidden motion included.]*
 - **Every one of the four outside directions is endless.** To the 8D witness all four are large: 4+4.
 - **To us three of them appear small.** Gravity's weight over the three adds up to (2/15)a³, a size of about a/2 each,
   and it is the same at every depth.

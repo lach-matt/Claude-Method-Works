@@ -1,5 +1,7 @@
 # The corridor as one coin: our black side and position n's white side together (item 758)
 
+*[Put right after a skeptic's pass, `CHECK-758.md`, at the places marked †. The board's page is `COIN-758.md`.]*
+
 M, 758: "Think of two sides of the same coin where the coin is our warp corridor wormhole". My page of 756 worked the
 white side as a hole that stands alone. That was the wrong object. This page does it over.
 
@@ -22,17 +24,18 @@ touching. *Soft:* a smooth middle that takes energy from light and hands it back
 3. **It costs 8 to 16 E of light bent outward,** and we know nothing that gives it (READ, 736).
 4. **It doesn't hold still.** A thin throat runs off in about a clock unless something steers it (exact for thin; READ,
    750). A write is 1e25 clocks and more. *This is the hardest thing against the coin, and I have no answer to it.*
-5. **From two sides that weigh alike, theirs can't pay** (exact for the thin holder, C5): the light comes out bluer than
-   it went in. Theirs must weigh more than ours at the start, 1.83 E at a = 1.41 and 1.17 E at a = 2. With a soft one,
-   equal sides will do.
+5. **From two sides that weigh E each, theirs can't pay** (exact for the thin holder, C5): the light comes out bluer than
+   it went in. If they weigh more they can: 1.67 E each at a = 1.73, 1.22 to 3 E each at a = 2.† If ours weighs E,
+   theirs must weigh more, 1.83 E at a = 1.41 and 1.17 E at a = 2. With a soft holder equal sides will do.
 6. **Three things I wrote at 756 are wrong for the coin** (section 6).
 
 ## 1. What the two sides do to each other
 - **Faces come in pairs** (exact, C1). Far off on both sides light can go either way. So wherever an edge of the one kind
   stands, one of the other kind stands with it. *There is a white face if and only if there is a black one.* They are the
   two edges of one strip, the strip where space runs toward position n faster than light. That is your coin, as a law.
-- **The strip lies on the heavier side** (exact for both holders). The README's weight goes over to ours. So the strip
-  comes, or grows, on *our* side of the throat. Position n's white face is then at the throat, or a little on our side.
+- **The strip lies on the heavier side** (exact for a soft holder. A thin one can't stand still once a face is there.†)
+  The README's weight goes over to ours. So the strip comes, or grows, on *our* side of the throat. Position n's white
+  face is then at the throat, or a little on our side.
 - **"Their side opens as ours closes": exact for the two gates, not for the faces.** The gate is how fast clocks run at
   the throat. Thin holder: the two rates keep one sum, so what ours loses theirs gains. Soft: the squares do. But while a
   face stands on ours, a white one stands too, and strays wait at it.
@@ -48,7 +51,8 @@ touching. *Soft:* a smooth middle that takes energy from light and hands it back
   in 100 over. What is over is safe, and the rest stays with us in an ordinary black mouth.
 - **The coin turned over** (750's lock). Let ours weigh nothing before and theirs all but E. Then a is just r_h, *the
   README's own size* (131, 162). Theirs starts all but shut and opens. Ours starts open and is black at the very last
-  quantum. It is the prettiest fit to your words. Its colours are the worst: from far too red to far too blue.
+  quantum. It is the prettiest fit to your words. But it can't start: its first light comes out with no colour left, and
+  their hill throws it back.† With the same weights and a throat some 1.4 times as wide it can.
 
 ## 2. The strays on the coin
 **What a stray does** (exact, C6, C7). It falls in on their side and adds to their weight. It meets no shut door, so it
@@ -64,7 +68,8 @@ coin's two sides. It can't turn the way black for the README.
 
 - **How much harm?** Only at the end, when our gate is nearly shut. With a throat of just that width, colours are off by
   over 1 in 100 in the last 15 clocks (computed, C8): some 20 bits, or 1e4 in the shortest write. In a smooth, long
-  middle strays linger. There a² wants to be wider by 2e-17 or less (READ, 756). A wider throat has no trouble.
+  middle strays linger. There a² wants to be wider by at least 2e-17 in the shortest write and 4e-19 in the longest
+  (READ, 756).† A wider throat has no trouble.
 
 | | lasts |
 |---|---|
@@ -87,9 +92,9 @@ coin's two sides. It can't turn the way black for the README.
 - **How does theirs stay on its plane then?** On a thin coin the two planes meet on one circle round the throat, since
   the README's light goes from the one to the other (deduced). So the coin can't slip off the one plane and stay on the
   other. *Holding our side holds theirs.* The lines on ours then have to beat the push of two planes: some **22,000 to
-  32,000** charges for a body at the large mouth, where a lone mouth takes 15,800 (estimate; their plane taken like
-  ours). The small mouth holds by itself (READ). *That answers point 1 of the ledger for an open, thin coin.* With a
-  strip between the faces nothing from their side reaches ours, and it isn't shown.
+  32,000** charges for a body at the large mouth with a of 1 to 1.41 (45,000 at 2†), where a lone mouth takes 15,800
+  (estimate; their plane taken like ours). The small mouth holds by itself (READ). *That answers point 1 of the ledger
+  for an open, thin coin.* With a strip between the faces nothing from their side reaches ours, and it isn't shown.
 - **Your rule on rest mass** (386, 680, 752). A charge that stops in the throat hasn't crossed. One that comes out has,
   and 752 doesn't help, for it weighs 454 TeV. So the rule allows this hold only if something stops the charges in the
   throat, and the holder would have to do that. *Whether "in the throat" counts as crossed is yours to say.* So is the
@@ -142,8 +147,8 @@ open as a face opens; the pair law forbids it. I expected half of the lines on e
 equal sides, which only a soft holder gives. No second reader yet.
 
 **For M, in plain words.** You were right, and it changes the answer. Taken alone, a white hole dies because what drifts
-up waits at the door. On a coin the door has our side behind it. Make the throat wide enough, about one and a half to two
-times the README's own mouth, and there is no door at all while the README goes over. What drifts in at position n runs
-through and comes home to us, and spoils nothing. Then the last of the README goes in, our side turns black, and that is
-the end. White and black always come together, as two edges of one thing. What the coin lacks is what keeps the throat
-open and still. It would fall in or run off within a clock by itself, and nothing we know can hold it.
+up waits at the door. On a coin the door has our side behind it. Make the throat wide enough, about one and a half to
+two times the README's own mouth, and there is no door at all while the README goes over. What drifts in at position n
+runs through and comes home to us, and spoils next to nothing.† Then the last of the README goes in, our side turns
+black, and that is the end. White and black always come together, as two edges of one thing. What the coin lacks is what
+keeps the throat open and still. It would fall in or run off within a clock by itself, and nothing we know can hold it.

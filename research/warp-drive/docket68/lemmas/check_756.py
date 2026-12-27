@@ -7,12 +7,13 @@ electric rate of WHITE-KINDS W18.  ASSUMED: round thin shells, the crossing rule
 Run: python3 check_756.py | --selftest | --mutants"""
 import csv
 import math
+import os
 import sys
 import numpy as np
 from scipy.integrate import quad, solve_ivp
 from scipy.optimize import brentq
 
-D68 = "/home/user/Claude-Method-Works/research/warp-drive/docket68/"
+D68 = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "")
 NQ, RL5 = 4.0e27, 1.5e9
 WRITE = {"large, charges": (3.7e25, 0.01), "small": (2.2e28, 0.06), "large": (9.3e28, 0.075)}       # clocks, share back
 MUT, OUT = None, {}

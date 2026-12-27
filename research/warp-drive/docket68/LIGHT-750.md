@@ -141,6 +141,11 @@ mouth weighs nothing at the start, position n's nearly E.
 
 So it stays on the table (746), and it is no better placed than the others.
 
+*[Item 758 (`COIN-758.md`): this is the coin of M's 758 with a throat of the README's own size. At just that size it
+can't start, as point 3 and the line above the list already hint. With the same weights and a throat some 1.4 times as
+wide it can, neither side ever has a face, and it is the best placed of the shapes. What holds and steers its throat
+stays open.]*
+
 ## 6. Settled, and not
 **Settled:** the books of each side. How light passes a horizon. That the shapes don't bar matter. That free light with
 an exact debt is no light, at a still, cold face. **Not settled:** the same for light that interacts, at a curved face.

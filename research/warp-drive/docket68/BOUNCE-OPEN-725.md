@@ -75,6 +75,10 @@ them bounce together. **It is M's ruling, and an assumption of the proof. It sho
 four.** If each patch bounced by itself the README would still get across whole, if both of the white hole's
 faces open into position n (3, below). It would only not be "all here or all there" on the way.
 
+*[Item 755 (`STROKE-755.md`, 2): the sum over the places comes out the same whether they are tied together or not. If
+each place turns round with nothing lost, the README goes with it, and nothing has to carry it over as one. That each
+turns so is assumed, and no more certain than QB itself. So "that is certain" below is too strong.]*
+
 **2. "There" is position n (273, 687).** The mathematics gives another outside, and doesn't say whose.
 - For a hole that never glows it is a separate outside. That fits position n.
 - For a hole that glows away, as ours does, the authors of QB's own source *expect* one outside: the white hole would

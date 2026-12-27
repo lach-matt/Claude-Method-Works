@@ -163,7 +163,31 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at items 752 to 754 (over the hill and not over it, whether the bulk's law is Einstein's, gravity
+**Where it stands, at items 755 to 759 (what lets the README out at position n, white holes, the corridor as one coin
+with two sides, thick walls that cross).** You asked how and why position n's mouth lets the README out, took gravity
+as the shape of space, kept the light cone for the README only, asked for the map to be audited and white holes to be
+studied like black ones, and then put us right: our black mouth and their white one are the two sides of one coin.
+- **You put us right on white holes: the two mouths are the two sides of one coin, and the coin is the corridor**
+  (758). As the README goes through, its weight moves from position n's side to ours, so theirs opens as ours closes
+  in. One coin is the same on both sides: ours starts with no weight and theirs with E, and it ends the other way
+  round.
+- **It has to be some 1.4 times as wide as the README's own size.** At just that size it can't start. At that width
+  neither side ever has a face while the README goes over, so nothing waits at a door, and what drifts in runs through
+  to our sky. That is what ended every other shape.
+- **The hardest thing left is what holds its throat open and still** for a whole write. It takes energy below nought,
+  some 7 times the README's, and it has to be steered. Nothing we know does either. And their side has to weigh E
+  beforehand.
+- **A white hole that stands alone** (756) pulls as a black one does, lets nothing in, can only shrink, and is ended
+  by what waits at its door.
+- **The lock is at position n's mouth, where you pointed** (755). In the bounce nothing has to carry the README, if
+  the inside turns round at every place, which is assumed. A tune that slides takes it over only where both sides have
+  a room that rings.
+- **Gravity as the shape of space, and the light cone for the README only** (755). That frees gravity's own waves and
+  nothing else. No row fails. By your 201 the bulk's law is Einstein's again, if it has only one extra number.
+- **Thick walls can cross in an exact shape that holds still** (757), and in the shape of 638 matter needs no tension
+  of its own along the hidden directions (759).
+
+**Where it stood, at items 752 to 754 (over the hill and not over it, whether the bulk's law is Einstein's, gravity
 in the bulk as a wave, magnetism for the spin and the walls).** You ruled that something may carry the README if it
 has no rest mass where it crosses. You corrected us on the hill. And you asked whether gravity in the bulk is exactly
 Einstein's, and whether it can be described as a primordial wave. On what doesn't fit there you had two ideas, both of
@@ -3771,6 +3795,67 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Item 759: does the shape of 638 ask matter for a tension along the hidden directions** (`TENSION-759.md`;
+`tension_759.py` 9/9, mutants 9/9):
+- **A condition found by the collaboration and passed on by M (759).** Information and no ruling. No row and no status
+  changes.
+- **Flat closed directions, any number n** (exact): b = −(ρ − 3p)/2, and γ = 1/(n + 1) without it.
+- **In the shape of 638** (exact in form): γ = 1 far off with no hidden stress, G = G₈ × 15/(2ℓa³), and γ = 1 − (ℓ² +
+  3a²)/(3r²) at the next order. The shape's own answer, averaged, is just that tension. Close by γ goes to ½ and then
+  to 1/5.
+
+**Item 758: the corridor as one coin with two sides** (`COIN-758.md`; `coin_758.py` 11/11, mutants 11/11;
+`coin_sums_758.py` 13/13, 13/13; `check_758.py` 12/12, 12/12):
+- **M-TWO-SIDES-OF-ONE-COIN (a correction by M) (758).** Carried as M's. No row and no status changes. RL names a face
+  that has to last. On the coin there is none, and what has to last is the throat. No words proposed.
+- **The books** (exact, thin throat of radius a, fᵢ = 1 − mᵢ/a²): light comes out times √(f₂/f₁), and √f₁ + √f₂ never
+  changes. It is the holder's own energy, −2a²(√f₁ + √f₂) in E.
+- **m₁ = 0 and m₂ = E before gives m₁ = E and m₂ = 0 after, at every a** (exact). Colours run from q to 1/q, q = √(1 −
+  1/a²). At a = √2: 0.71 to 1.41, −6.8 E, a push of 0.8 of the density, 6 in 100 home. At a = 1 it can't start.
+- **Who can pay** (exact): theirs ≥ a²[1 − (1 + √(1 − (m₁ + W)/a²) − √(1 − m₁/a²))²], and m₁ + W ≤ a².
+- **Faces pair** (exact): the zeros of F on a still slice with F above nought at both ends. A thin holder can stand
+  only where both gates are open.
+- **It runs off** at 0.9 to 1.4 e-folds a clock and more for a holder as stiff as light (exact, thin). Between two
+  places in one universe the far clocks drift apart by 4 to 45 in 100 of a write.
+
+**Item 757: what the collaboration sent, checked** (`CROSSING-757.md`; `cross_757.py` 15/15, mutants 15/15;
+`beat_755.py`):
+- **M-ISSUE7-WATCH (560) back in force (757).** Four posts answered, each claim worked again first.
+- **An exact crossing of thick walls:** for any Ω(kᵢyᵢ) with H = 6 Ωᵢⱼ/Ω and U = 3ΩΣkᵢ²Ωᵢᵢ − 21Σkᵢ²Ωᵢ² all 36 parts
+  hold (exact). It holds still: m² is a sum of squares over a sum of squares, for every valley Ω. The matter is read
+  off the shape, and six numbers put the angles in.
+- **The far edge:** the tide along a faller must fall as L⁻⁴. An everlasting even wave doesn't, a pulse and the whole
+  field of a small lump do. The record had it wrong at 753.
+
+**Item 756: the map's audit, and white holes studied like black ones** (`WHITE-756.md`; `white_ours_756.py` 16/16,
+`white_kinds_756.py` 21/21, `white_ledger_756.py` 15/15, `lit_756.py`, `check_756.py` 12/12, each with its mutants):
+- **M-MAP-FULL-AUDIT and M-STUDY-WHITE-HOLES (two directions) (756).** Carried as M's. No row and no status changes.
+- **What waits at a white face gains e for each unit of c dt over the present radius** (exact for round shells, by
+  f_left f_right = f_past f_future), whatever the README's leaving does to the size. The share that is lost is the
+  waiting weight over r²f.
+- **A roof** (exact, if a stray weighs at the face what it weighs in empty space and starts no farther out than an
+  empty mouth's hill): (2/3)(r₀³ − 1) clocks over the stray's share.
+- **A white face can't grow** if only ordinary energy crosses it (exact). The hill rises as a mouth lightens: 3 in 100
+  thrown back at one size, a third and more if it pays with all of itself.
+
+**Item 755: what takes the README across, and how position n's mouth lets it out** (`STROKE-755.md`; `stroke_755.py`
+5/5, mutants 5/5; `bounce_sums_755.py` 18, `reson_sums_755.py` 14, `law_sums_755.py` 24, `beat_755.py` 9, `lit_755.py`
+19, `check_755.py` 11, each with as many mutants):
+- **M-LOOK-FOR-THE-STROKE, M-GRAVITY-IS-SHAPE, M-CONE-IS-THE-READMES (a ruling, which narrows 328),
+  M-NUMBERS-ARE-BETWEEN-PLANES, M-RESONANCE-AT-N (755).** Carried as M's. No row and no status changes. 99 rows, 44
+  proved.
+- **A turn in time isn't a hill in space** (exact): with the same barrier read in time, |α|² − |β|² = 1, so nothing is
+  turned back and quanta can only be added.
+- **The places need no bond:** the wave of QB hangs on the sum of what each place has still to fall (exact with the
+  slopes along the line left out).
+- **A tune swept past two levels** takes over 1 − e^(−2πB), so 22.1 in the exponent for all 4 × 10²⁷ with a chance of
+  99 in 100 (exact, as a law). It needs levels, and a mouth with a face has none.
+- **Off the cone** (exact, five dimensions, one extra number): gravity outruns light by √2 at the most, and only
+  sideways round an empty mouth. A round still throat needs the draw 2E/r for every α.
+- **The numbers of 754 between planes:** what bends space at a wall is the pull along it less the pull across it
+  (exact), so a draw across counts the wrong way. For the corridor's draw the field is 4 or 22 times the heavy field,
+  at strength one.
 
 **Item 754: magnetic gravity for the missing spin, and magnetic walls** (`MAGNET-754.md`; `magnet_754.py` 10/10,
 mutants 10/10; `magnet_sums_754.py` 33, 33 mutants; `lit_754.py` 17, 17 mutants; `check_754.py` 9, 9 mutants):

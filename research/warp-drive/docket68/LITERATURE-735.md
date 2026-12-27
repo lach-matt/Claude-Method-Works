@@ -109,6 +109,8 @@ on ghost-held ones (`field_open.py`). White holes that last M⁴ because of what
     e-folds of the still one. The runs end there, "so they bound growth only over that span; a slower mode could still
     emerge later". (727: our plane's mirror allows no such spin.)
   - *A phantom field alone.* 2611.08322: no slowing. The rate stays 0.101/M from both sides, 4.9 clocks an e-fold.
+    *[Item 756 (`LITERATURE-756.md`): one exception in print, 1205.2224, a shape whose face sits just at its narrowest
+    place. It is black, glows and has four dimensions.]*
 - **One stable case, December 2026. Bronnikov and Ibadov, 2612.20890, READ (extract).** A field that is a ghost only
   near the throat. For most sizes no nudge grows in all parts at once. **That holds with the throat exactly at the
   horizon:** "There is thus no global growing mode" ..., "and the black throat is stable in the same sense as its

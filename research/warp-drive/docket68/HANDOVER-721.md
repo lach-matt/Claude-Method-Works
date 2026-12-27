@@ -52,6 +52,8 @@ root of N, whatever ℓ is (C):
 
 - **A white face doesn't last.** In empty space at position n its own glow breaks it after some 66 clocks for a body, 2
   × 10⁻²⁴ to 5 × 10⁻²³ s (C, by `face2_open.py` W4; its 35.8 clocks are the example README's).
+  *[Items 743, 745 and 756: not a glow of its own. A white face has none. Its pull does it, with what an empty sky
+  leaves short.]*
 - **What comes after that the record's law doesn't say.** If something falls in, the face turns black (R, Eardley). If
   it is then a hole with the whole README and the energy of ours, it lasts 272 s or 7.8 h and gives everything out as
   heat (C on that assumption, **A**).

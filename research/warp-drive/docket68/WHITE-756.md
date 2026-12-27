@@ -140,10 +140,10 @@ times. *It is a lead and no more.*
 ## 7. What 758 changes here
 | said of a lone white hole | of the far side of our coin |
 |---|---|
-| what waits at its door ends it, after 64 or 10¹⁰ clocks | on a throat wide enough there is no door till the end. Strays run through and come home to us |
+| what waits at its door ends it, after 64 or 10¹⁰ clocks | on a throat wide enough there is no door at all. Strays run through and come out in our sky |
 | it shrinks as it empties | its *weight* falls. The throat keeps its size |
 | the hill rises without end | it stops rising at the throat's width |
-| after: nothing, or a black mouth with the README in it | theirs is widest open at the end. Ours is the one that shuts |
+| after: nothing, or a black mouth with the README in it | theirs weighs nothing and stands open. The README has left. Ours weighs E, and neither has shut |
 | nothing holds it | on a thin coin, what holds our side holds theirs too (deduced) |
 
 What stays as it is: it pulls like any weight, its weight has to be there before, it recoils, and what comes out is a

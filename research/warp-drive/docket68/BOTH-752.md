@@ -31,6 +31,9 @@ mouth has no pull at its face.
 6. **And something has to take the README over as one.** Free light doesn't go so. Its quanta each meet the hill by
    themselves, and the chance that all of them are over is about 1 in 10^(10²⁶). In the record it is the last step of the
    bounce, assumed and not derived.
+   *[Item 755 (`STROKE-755.md`): that holds for one try at one hill. At a turn that is a moment nothing stays behind,
+   so nothing has to take the README over there; and an open corridor whose other end is shut lets all of it over in
+   many goes.]*
 7. **What ends "both at once" isn't somebody looking.** It is enough that a face *could* tell. For one quantum none can.
    For the whole README our own mouth can, by its heat, within some 20 to 40 clocks.
 

@@ -59,7 +59,8 @@ COL = {"ok": "green", "def": "def", "read": "amber", "open": "red"}
 RANK = {"ok": 0, "def": 1, "read": 2, "open": 3}
 LMCLS = {"ok": "", "read": " r", "open": " o", "def": " d"}
 CLOSED = ((441, 443), (450, 452))
-PARTS = ("now", "trip", "statement", "open", "explain", "readme", "ends", "keeping", "bulk", "scales", "since", "record",
+PARTS = ("now", "trip", "statement", "open", "explain", "readme", "ends", "between", "cross", "keeping", "bulk",
+         "scales", "since", "record",       # [756: the corridor's section is three now: ends, between, cross]
          "demand", "supply", "source", "formation", "address", "holding", "crossing", "information", "arrival")
 SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"survives the walls.{0,8} thickness is open", 657), (r"waits on your\s+decision", 653),
@@ -126,7 +127,10 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"Is it part of the last state \(438\), or motion", 706), (r"until you rule on the count", 706),
               (r"25,000 by the older", 706), (r"Is it state, or motion", 706),
               (r"d\(n\) is the position 2 of your\s+200", 700),
-              (r"squeezing them takes about 2×10⁸ J", 697), (r"goes to\s*a second universe \(454\)", 693))
+              (r"squeezing them takes about 2×10⁸ J", 697), (r"goes to\s*a second universe \(454\)", 693),
+              (r"What takes the whole README over at one stroke</b>", 755),
+              (r"What would take it over as one whole isn", 755),
+              (r"no better placed than the others\. It is", 758), (r"how this mouth stays open is the largest", 758))
 
 
 def words():
@@ -425,7 +429,8 @@ def mutants():
                             '<span class="chip open">Beyond · 273</span><div class="what"><b>O1a</b>', page, count=1),
         "dot_red": re.sub(r'(<article class="station" id="crossing"[^>]*>\s*<div class="head"><div class="dot )green',
                           r"\1red", page, count=1),
-        "stale_range": page.replace("446–%d" % n, "446–%d" % (n - 1), 1),
+        # [759: the page has no open range left since the audit of 756, so the mutant puts a stale one in]
+        "stale_range": page.replace("</h2>", " (446–%d)</h2>" % (n - 1), 1),
         "leak": page.replace("</h2>", " register' + A + 's</h2>", 1),
         "tally_recolour": page.replace('<span class="cell c-ok" title="M1"></span>', '<span class="cell c-open" title="M1"></span>', 1),
         "fold_gap": page.replace("(437); the delivery", "; the delivery", 1),

@@ -63,6 +63,8 @@ else:
 The left side is what a wave equation has. Q holds first slopes only: it is the wave acting on itself. It needs
 coordinates that are waves too, and these can always be chosen, for a while.
 - **All 36 parts run on the same light cone.** That is your 328 and row B8, read straight off the equation.
+  *[Item 755 (`LAW-SUMS-755.md`): M narrows 328 to the README. Einstein's law keeps gravity's waves on the cone all
+  the same; 328 no longer asks it.]*
 - **8 of the 36 equations aren't waves.** They are rules that the start has to obey, and the others then keep them. What
   is free to run is 20 kinds of wave.
 
