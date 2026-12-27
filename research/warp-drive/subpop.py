@@ -665,8 +665,9 @@ def selftest():
     # sweep grew from 203 tested sub-populations to 366 and contributed not one
     # new sublattice, which is a fact about the deformed chart and is recorded
     # here rather than absorbed.
-    chk("and twenty are NOT, so 'sublattice of the index' is ill-posed "
-        "for them", sum(1 for _n, _c, isl in L if isl is False), 20)
+    # 20 at 24 indexes, 23 at 27: DOCKETS 49 to 51 seated three more, none a lattice
+    chk("and twenty-three are NOT, so 'sublattice of the index' is ill-posed "
+        "for them", sum(1 for _n, _c, isl in L if isl is False), 23)
 
     tot, pairs, longest = family_nesting()
     chk("within the family: 203 CLOSED SETS, 10 containments, chain 2 -- "
@@ -687,9 +688,10 @@ def selftest():
     chk("a chain cannot exceed |L|+1, so the two maximal ones are settled",
         [ch <= c + 1 for _n, c, ch, _b, _e, _m in Rc], [True, True, True])
     E = exhaustive()
-    chk("four indexes are small enough to enumerate exhaustively", len(E), 4)
+    chk("five indexes are small enough to enumerate exhaustively -- corepdex the "
+        "fifth, at 27 indexes", len(E), 5)
     chk("and the exhaustive chains of CLOSED SETS are far deeper than the "
-        "family's 2", [ch for _n, _c, _ns, ch in E], [5, 7, 6, 14])
+        "family's 2", [ch for _n, _c, _ns, ch in E], [5, 7, 6, 8, 14])
     chk("bosonqp agrees with the peel -- 5 non-empty, 6 with the empty set",
         [ch for nm, _c, _ns, ch in E if nm == "bosonqp.index"], [5])
     chk("one sixteen-cell chart alone holds more sublattices than the whole "
