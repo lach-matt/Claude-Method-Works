@@ -82,10 +82,11 @@ neither trouble, and weighs 2.7 times as much.
   falling as 1/r. One wall carries the current out, the other brings it back. There are no lines outside.
 - **Light whose electric side points outward all round never lies along a line** (exact while it is round). So the known
   charges don't short it. It is held, n_eff 1.005, and a whole passage takes 30 ℓ.
-- **It weighs 81 E, 160 with the holder.** A bundle swung outward puts 98 in 100 in. Its walls are pushed straight in
-  and out, and the inner one buckles unless it is braced. Lumps with 8 to 17 waves round the ring must stay under 2e-6
-  or 1e-7 of its radius. *And 1/r isn't 676's own field:* wall currents alone keep r × H, not r × B (the thread, exact).
-  Then n_eff is 1.0044, a passage 31.8 ℓ, the lines 81.6 E.
+- **It weighs 81 E, 160 with a holder whose struts run through the light, 224 without** (`GUIDES-782.md`, 0.2). A bundle
+  swung outward puts 98 in 100 in. Its walls are pushed straight in and out, and the inner one buckles unless it is
+  braced. Lumps with 8 to 17 waves round the ring must stay under 2e-6 or 1e-7 of its radius. *And 1/r isn't 676's own
+  field:* wall currents alone keep r × H, not r × B (the thread, exact). Then n_eff is 1.0044, a passage 31.8 ℓ, the
+  lines 81.6 E.
 - *Another way:* mirror walls at the rim, some 13 E all told (deduced from the record's 3.3). No such mirror is known.
 
 **For M, in plain words.** The thread asked whether light still runs in our magnetic street when the lines run back

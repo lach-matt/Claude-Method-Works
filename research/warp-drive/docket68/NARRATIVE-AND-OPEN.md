@@ -493,6 +493,17 @@ each carries. For each, what is missing is named, and so is what would supply it
    *[Items 778 to 780 (`FIELD-ELL-778.md`, `AMATERASU-779.md`): the strongest magnetism our plane can bear and ℓ are
    one task. Gravity on a table top is far the nearest to it, and it has to become four to ten times as sharp. The
    Amaterasu particle is most likely an atom's core and not our magnetic charge.]*
+
+   *[Item 781 (`EVEN-781.md`, `LINKS-781.md`, `WIDTH-781.md`): what could pull the planes together is found, a little
+   weight on both of them, by the bulk's plain gravity. It is the weight that pulls and not the sharing. What holds
+   the weight isn't known, and by it alone the tube slides off to one side; a small steady pull at the narrowest place
+   would cure that. M rules that the distance between the planes may set the throat's width. One tube then serves every
+   README up to its size, and the nearer the planes rest the weaker the pull may be.]*
+
+   *[Item 782 (`GUIDES-782.md`, `CHECK-RETURN-776.md`): the lines of the hand-over have to close in a ring, or the known
+   charges cut the light off. The thread's sums for two such rings are right. On our planes the two are pushed apart, 12
+   to 37 times as hard as they draw each other, and the gap hardly feels it. The price is 140 times the README's energy
+   or more.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

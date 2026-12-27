@@ -57,7 +57,9 @@ crossed" is too kind. A sound effect. Not yet a cheaper corridor than the neck.
 - **A cut end** loses about the in-between share, 1e-7 or less (deduced from M4). *One length for all colours* isn't
   exact in a narrow street: 1.07 and 0.98 of it for a colour 10 in 100 less and more.
 - **The bundle's own weight** (computed, N14): no hole. It stretches space at its rim by 3e-9 or 4e-12. It pulls the
-  sheets together with 0.6 in 100 of the holder's need at b = 0.3, but with 0.75 of it at b = 1. So row 1 isn't settled.
+  sheets together with 0.6 in 100 of the holder's need at b = 0.3, but with 0.37 of it at b = 1 *[0.75 stood here]*. So
+  row 1 isn't settled. *[Item 782: that is for the lines alone. Held lines weigh, and the planes push them apart, at b =
+  0.3 as well (`GUIDES-782.md`, 1).]*
 
 ## 2. The known particles in 1.6e27 or 1e23 T
 - **The right swing is the page's** (READ, hep-th/0307214). The one with its electric side along the lines is slowed

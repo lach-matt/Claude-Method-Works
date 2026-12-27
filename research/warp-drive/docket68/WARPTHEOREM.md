@@ -185,7 +185,24 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 775 to 780 (what draws the planes, how the neck shuts, and light handed over).** You ruled
+**Where it stands, at items 781 and 782 (what pulls the planes together, how wide the throat is, and the ring street).**
+You had us look for what could make the shared bits pull, and ruled that the planes' distance may set the throat's width.
+- **What pulls (781).** Weight on both planes: the two draw each other by E₁E₂a²/(E D³), the bulk's plain gravity (exact
+  at first order, three hands). 1.6e-3 to 4.2e-3 E, or 6e-5 to 1.7e-4 E, on each plane is the need, at rest gaps under 5
+  to 6 throats. It is the weight that pulls and not the sharing, and a README that is one whole (163, 432) has no such
+  pull on itself. Of the other links none does it (`LINKS-781.md`, `EVEN-781.md`).
+- **What goes against it (781).** No ring of pull keeps the neck in the middle: it slides off sideways, unless a little
+  steady pull, 1 or 2 in 100 of the whole, sits at the waist. No pull may grow much as the planes near. What the weight
+  is and what holds it isn't known (`CHECK-LINKS-781.md`, `CHECK-EVEN-781.md`).
+- **How wide (781).** The gap over 3.7 to 4.5 with no pull; then nothing shuts it. With planes 5.3 to 5.7 throats apart 8
+  to 11 half pushes × r_h² hold it in place of 26, and it shuts when they end. To open it takes some 50, and it has to
+  start at more than half its width (`WIDTH-781.md`, `CHECK-WIDTH-781.md`). No row sizes the throat, so none changes.
+- **The ring street (782).** The thread's figures hold: 95.88 in 100, a draw of 8.13 s r_h²/ℓ between its two rings. But
+  the planes push held weight apart with (E₁ + E₂)/(2ℓ) on each, 12 to 37 times the draw (exact). The gap grows by 8e-7
+  or 2e-9 r_h, so nothing runs off. With no planes the pair would fall together. The lines weigh 81.6 E, with a holder
+  137 to 272 (`GUIDES-782.md`, `CHECK-RETURN-776.md`). Such rings can't be 781's pull: the wrong way, and 1e8 times too weak.
+
+**Where it stood, at items 775 to 780 (what draws the planes, how the neck shuts, and light handed over).** You ruled
 that light never crosses, and said that only gravity and magnetism can move it.
 - **The pull (775).** Sharing alone pulls with exactly nought. Shared bits pull if they sit on something that has less
   energy the nearer the planes are, and one in millions of the README's own would be strong enough. But each needs a

@@ -1,4 +1,4 @@
-# What holds the corridor's throat open and still (items 760 to 777)
+# What holds the corridor's throat open and still (items 760 to 782)
 
 M, 760: "Yes, look for what holds the coin's throat open and steady". At 767, of quantum gravity supplying the energy
 below nought: "I have been building to this, this is my hypothesis." At 768: "we need to examine the exact center of a
@@ -28,13 +28,17 @@ fast clocks run at the throat. *Lines*: magnetic lines through it. *Coin*: 758's
    and be drawn to us only at the corridor, "while the corridor exists" (126). Two planes each whole, as we took ours to
    be, can't. **What it takes is a pull between the two that stays round the throat,** 2e29 or 4e23 N, and nothing we
    know gives it. That is close to your 739 and 740: "Tension between planes opens the corridor", and that tension "is
-   the entanglement building". The sums say how strong it has to be, and not that it is entanglement.
-   *[Item 775, `PULL-775.md` and its check: the need is 23 to 76 half pushes × r_h², by where the pull sits. Sharing
-   alone pulls with exactly nought. Shared bits that sit on something with less energy the nearer the planes are do
-   pull, and one in millions of the README's own would weigh enough, but each needs a track of its own, 6e21 or 9e18 of
-   them. How the neck shuts is found: let the planes go and it shuts in some 3.3 clocks (`ONEWAY-775.md`). Item 776
-   adds a way with no opening at all, `MOVED-776.md`: it hands light over by gravity, and its lines weigh far more than
-   the neck.]*
+   the entanglement building". The sums say how strong it has to be, and not that it is entanglement. *[Item 775,
+   `PULL-775.md` and its check: the need is 23 to 76 half pushes × r_h², by where the pull sits. Sharing alone pulls
+   with exactly nought. Shared bits that sit on something with less energy the nearer the planes are do pull, and one in
+   millions of the README's own would weigh enough, but each needs a track of its own, 6e21 or 9e18 of them. How the
+   neck shuts is found: let the planes go and it shuts in some 3.3 clocks (`ONEWAY-775.md`). Item 776 adds a way with no
+   opening at all, `MOVED-776.md`: it hands light over by gravity, and its lines weigh far more than the neck.]* *[Item
+   781, `EVEN-781.md`, `LINKS-781.md`, `WIDTH-781.md`, each with its check: weight on both planes draws them together,
+   by the bulk's plain gravity. 1.6e-3 to 4.2e-3 E or 6e-5 to 1.7e-4 E on each would do, at rest gaps under 5 to 6 a. It
+   is the weight that pulls and not the sharing. No ring of pull keeps the neck in the middle, unless a little steady
+   pull, 1 or 2 in 100, sits at the waist. What holds the weights isn't known. M lets the planes' distance set the
+   throat's width: with planes 5.3 to 5.7 throats apart 8 to 11 half pushes hold the neck, and some 50 open it.]*
 4. **Your hypothesis (767) isn't shown and isn't shut.** For the coin a thin skin with a bend of its own has just the
    strength that quantum gravity would give by nature, 1 to 16 of the bulk's smallest lengths. No law we have gives it
    the right sign. And what looks like energy below nought from our plane can be gravity's own bend (212, 683): in the
@@ -89,6 +93,11 @@ costs 4 E below nought (`POPLAWSKI-774.md`).
 - **775, the pull.** Sharing alone gives none (exact). It takes 23 to 76 half pushes × r_h² by where it sits, and a
   track for each bit that pulls (`PULL-775.md`).
 - **775, one way.** The neck shuts by itself when the pull ends, and can shut behind the README (`ONEWAY-775.md`).
+- **781, what pulls.** Weight on both planes, by gravity. It lets the neck slide off sideways, unless something small
+  pulls at the waist (`LINKS-781.md`, `CHECK-LINKS-781.md`).
+- **781, the planes' distance may set the width.** One throat then serves every README up to its size. Bare it stands
+  and nothing shuts it; with planes 5.3 to 5.7 throats apart a weak pull holds it, and it shuts when that ends
+  (`WIDTH-781.md`).
 - **776, only gravity and magnetism move light.** Together they hand it over with no opening, at some 140 E or more of
   lines and holder (`MOVED-776.md`, `CHECK-RETURN-776.md`).
 
@@ -127,7 +136,8 @@ that we lack, and as at 744 its silence says next to nothing. Plain logic says m
    and what the dimple weighs. *Whether they can was asked first, and answered:* two half planes can, two whole ones
    can't (`CHECK-GAP-769.md`, 1).
    *At 775:* not the sharing alone. A law that gives shared bits less energy the nearer the planes are is owed, with
-   tracks enough for them.
+   tracks enough for them. *At 781:* weight on both planes does it. Owed now: what the weight is, what holds it,
+   and what keeps the neck in the middle.
 2. What lets a still, open way pass things one way only, without a face (772). By `THROAT-LAWS-764.md` it is the one law
    that would settle most.
 3. How the neck opens. *How it shuts was worked at 775:* by itself, once the pull ends.

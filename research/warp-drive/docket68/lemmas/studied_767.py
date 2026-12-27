@@ -125,6 +125,8 @@ WORDS = {
     "A throat held by a field that twists space (torsion)": (
         "POPLAWSKI-774.md", "their own weight wins, by about"),
     "Light handed over by gravity, with no opening": ("MOVED-776.md", "are tied by gravity"),
+    "Weight on both planes, round the throat": (
+        "LINKS-781.md", "One link pulls by laws we already have: weight on both planes at once."),
     "Bonds between the planes, made of shared bits": (
         "PULL-775.md", "sharing alone pulls with exactly nought"),
     "The bubble between two planes": ("LEAK-767.md", "*not a place, but a lack of a place*"),

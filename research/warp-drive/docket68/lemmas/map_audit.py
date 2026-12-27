@@ -63,7 +63,9 @@ PARTS = ("now", "trip", "statement", "open", "explain", "readme", "ends", "betwe
          "scales", "since", "record",       # [756: the corridor's section is three now: ends, between, cross]
          "holder", "studied",               # [774: what holds it open; what was studied, and why it is or isn't used]
          "demand", "supply", "source", "formation", "address", "holding", "crossing", "information", "arrival")
-SUPERSEDED = ((r"twice as sharp as today&#x27;s would (decide|test)", 778), (r"weighs about 454 TeV", 778),
+SUPERSEDED = ((r"weighs some 60 times the README", 782), (r"weigh 60 E and more", 782), (r"so 60 times in all", 782),
+              (r"nothing we know draws the far plane near for it", 781),
+              (r"twice as sharp as today&#x27;s would (decide|test)", 778), (r"weighs about 454 TeV", 778),
               (r"with them in it, it can&#x27;t shut", 775), (r"at 3 to 13 TeV", 778),
               (r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"survives the walls.{0,8} thickness is open", 657), (r"waits on your\s+decision", 653),

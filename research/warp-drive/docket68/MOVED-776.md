@@ -116,8 +116,10 @@ of the plane's push behind it, the greatest field B* and ℓ fix gravity's stren
 - **No exact gap, no pull, no edge.** Every gap up to some 8 radii does, with its own lines. The pair of
   `CHECK-GAP-769.md` at rest, 8.4 radii apart, needn't be drawn together at all. What holds it is `GAP-769.md`'s easy
   holder, a field with opposite values on the two sheets. Its one trouble was that a tube had to join what it holds.
-  *Here nothing is joined.* At b = 1 the lines pull the sheets together themselves, with 0.75 of what the holder can
-  bear, so the first row isn't settled.
+  *Here nothing is joined.* At b = 1 the lines pull the sheets together themselves, with 0.37 of what the holder can
+  bear *[0.75 stood here, the weak-field rule]*, so the first row isn't settled. *[Item 782, `GUIDES-782.md`: with their
+  holder they push the sheets apart, with 0.41 at b = 1. A ring street is parted too, and the gap changes by less than a
+  millionth of itself.]*
 - **The lines weigh, but they aren't used up.** It is a price to have, and not one to pay for each quantum.
 - *Time:* a street is run through in 2e-17 or 4e-13 s. With one quantum to each swing E is over in 11 minutes or some 5
   hours by one street. Many can lie side by side.
