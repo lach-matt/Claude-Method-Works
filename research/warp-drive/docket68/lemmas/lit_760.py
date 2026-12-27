@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""lit_760.py: item 760, literature. Checks the table LITERATURE-760.tsv and recomputes the sums of ours that LITERATURE-760.md sets beside print.
+"""lit_760.py: item 760, literature. Checks the table LITERATURE-760.tsv and
+  recomputes the sums of ours that LITERATURE-760.md sets beside print.
 
 COMPUTED here: the round shake of a thin holder in five dimensions with lines through it (alike sides in closed form,
   unlike sides by finite differences); light's rings; the band of Q; the printed sums we lean on, done again.
-READ (from print, see LITERATURE-760.tsv): 1411.5454 eq. 3.26 (window 1/2 < q < q_c), 2502.07848 eqs 19-24, 1704.02747 p. 23
+READ (from print, see LITERATURE-760.tsv): 1411.5454 eq. 3.26 (window 1/2 < q < q_c), 2502.07848 eqs 19-24,
+  1704.02747 p. 23
   (0.0785026 M_w), 1807.04726 p. 15 (binding), 2008.06618 (5e9 kg).
 ASSUMED: general relativity in the space round the holder; an infinitely thin round holder with dp = eta dsigma; the same
   lines on both sides; nothing here tests shakes that are not round, or quantum laws.
@@ -293,7 +295,7 @@ def c12_page(bad=False):
     unused = sorted(ids - set(used))
     ok = len(lines) <= 150 and max(map(len, lines)) <= 120 and not strange and not missing and not unused
     ok &= not any(re.search(r'\b' + re.escape(n[::-1]), md.lower()) for n in NAMES)
-    return ok, 'LITERATURE-760.md: %d lines, longest %d, %d quotes all found in the table; odd %s; missing %s; unused %s' % (
+    return ok, 'LITERATURE-760.md: %d lines, longest %d, %d quotes all in the table; odd %s; missing %s; unused %s' % (
         len(lines), max(map(len, lines)), len(quotes), strange[:2], missing[:3], unused[:9])
 
 

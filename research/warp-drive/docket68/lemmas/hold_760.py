@@ -139,8 +139,12 @@ def h5(mut):
         r = passage(1 + Q - g1 * k, 1 + Q - g2 * k, Q, 1 / 3, W=W, n=20)
         cost.append(max(2 * x[2] * x[6] for x in r) if r and min(x[5] for x in r) > 0 else 0)
     law = [c / math.sqrt(W) for c, W in zip(cost, (1.0, 0.1, 0.01, 1e-4))]
-    return max(law) / max(min(law), 1e-9) < 1.05, "holder's energy %s E for 1, 0.1, 0.01, 0.0001 of E over at a time; one "\
-        "quantum in 4e27: %.0e E" % (", ".join("%.3g" % c for c in cost), cost[0] * math.sqrt(1 / 4e27))
+    # [Item 760, 2026-12-27: the figure for one quantum is the bare root law carried on to 1 in 4e27.  It is NOT reached:
+    #  light takes ever longer through a nearly cold throat, so many quanta are inside at once, and three helpers find
+    #  1e-9 to 4e-8 E instead (OPEN-INFO-761.md 1.3).]
+    return max(law) / max(min(law), 1e-9) < 1.05, "holder's energy %s E for 1, 0.1, 0.01, 0.0001 of E over at a "\
+        "time; the bare root law at 1 in 4e27 (not reached): %.0e E" % (
+            ", ".join("%.3g" % c for c in cost), cost[0] * math.sqrt(1 / 4e27))
 
 
 def h6(mut):
