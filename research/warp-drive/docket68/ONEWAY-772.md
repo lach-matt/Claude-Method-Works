@@ -54,6 +54,8 @@ shuts is owed, as how it opens is. It has no bar against someone who sends.
 - *Afterwards:* bare, it shuts in 1 to 4 clocks (READ, LACK-769), for its own bill at most, 1e-7 or 2e-10 E. But its
   lines can't leave while it stands, and with them it can't shut at any gap (exact, `CHECK-772.md`, F6). Planes drawn
   some 1.5 times as far apart would make them snap (estimate). Nothing we know does it.
+  *[Item 775: true for a neck at rest. A neck whose planes were drawn together, and are let go, shuts by itself in some
+  3.3 clocks (`ONEWAY-775.md`). If our side lets go as the README's last part passes, it shuts behind it.]*
 - *Meanwhile:* the time to look back is the write, less two crossings, 2e-25 of it or less. So the end of 772 then rests
   on "nothing is sent", and not on the corridor.
 - **The neck's own lines shorten the write** (deduced from `LINE-SUMS-751.md`, 5; O9). They are 1.4e9 to 2.1e9 or 5.4e7

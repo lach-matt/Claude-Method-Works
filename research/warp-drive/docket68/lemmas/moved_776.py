@@ -21,6 +21,9 @@ Own code. READ from the record: l and r_h at the two ends, the push, E in units 
   M10 the thread's own answer of the gap (8124303548), solved again, and at a slowed light's pace: it is M3's tie
   M11 the thread's question: a magnet that varies along the sheet as the light does still drives gravity straight across
 
+  Second reader (CHECK-776.md, lemmas/check_776.py): M9 holds only in a space without charges, and the weights in M6
+  are for a street of endless width. The page carries the corrected numbers.
+
   python3 moved_776.py --selftest | --mutants
 """
 import math

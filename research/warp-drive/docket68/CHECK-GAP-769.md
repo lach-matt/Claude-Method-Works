@@ -56,6 +56,9 @@ two laws for nearly shut gates don't, and its table leaves out a faster ripple.*
 - **So the least extra thing is a pull between the sheets that stays round the throat.** What gives it isn't known. Loose
   threads from sheet to sheet would pull, but they'd slide into the throat and be gone (deduced). *Not in it:* weight,
   the edge, how the dimple forms.
+  *[Item 775, `PULL-775.md`: sharing alone gives no pull. The 76 is for a ring 3.16 radii out; one at 1.7 to 2.2 needs 23
+  to 41. The pull has to be spread by a quarter of its distance or more, and whatever pulls is itself drawn inward. A
+  throat 1.86 radii wide stands at that gap with no pull, against 162.]*
 ## 2. GAP-769, claim by claim
 | claim | verdict | why |
 |---|---|---|

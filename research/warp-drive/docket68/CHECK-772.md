@@ -57,6 +57,9 @@ unless a pole goes through"; ONEWAY's own section 4 says the same. LACK-769's 1 
 them the push at waist nought is still outward at every gap. Planes drawn apart only narrow it. Planes nearer than 3.71
 waists open it, without end. *A lead:* planes drawn 1.40 to 1.46 times as far apart bring b to 4. There lines snap in
 about a clock (READ, 761), and the bare neck shuts. What would draw them isn't known: it is the same lack as the gap's.
+*[Item 775: that is for a neck at rest. If planes drawn together at the corridor are let go, it does shut, in some 3.3
+clocks as its lines snap, and in 4.1 even if none snaps, for gaps at rest of 7.6 radii or more (`ONEWAY-775.md`,
+`CHECK-ONEWAY-775.md`).]*
 **Hidden cost of the short write:** none found. 7e-20 and 3e-21 E on the neck, 1e-12 and 3e-11 of its bill. In balance
 there is no net current, and with no face no heat. *Not on the page:* in the zone the other hand is half neutrinos (READ,
 LINE-SUMS 6), so a return README is written in other carriers.

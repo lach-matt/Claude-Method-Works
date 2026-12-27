@@ -29,6 +29,12 @@ fast clocks run at the throat. *Lines*: magnetic lines through it. *Coin*: 758's
    be, can't. **What it takes is a pull between the two that stays round the throat,** 2e29 or 4e23 N, and nothing we
    know gives it. That is close to your 739 and 740: "Tension between planes opens the corridor", and that tension "is
    the entanglement building". The sums say how strong it has to be, and not that it is entanglement.
+   *[Item 775, `PULL-775.md` and its check: the need is 23 to 76 half pushes × r_h², by where the pull sits. Sharing
+   alone pulls with exactly nought. Shared bits that sit on something with less energy the nearer the planes are do
+   pull, and one in millions of the README's own would weigh enough, but each needs a track of its own, 6e21 or 9e18 of
+   them. How the neck shuts is found: let the planes go and it shuts in some 3.3 clocks (`ONEWAY-775.md`). Item 776
+   adds a way with no opening at all, `MOVED-776.md`: it hands light over by gravity, and its lines weigh far more than
+   the neck.]*
 4. **Your hypothesis (767) isn't shown and isn't shut.** For the coin a thin skin with a bend of its own has just the
    strength that quantum gravity would give by nature, 1 to 16 of the bulk's smallest lengths. No law we have gives it
    the right sign. And what looks like energy below nought from our plane can be gravity's own bend (212, 683): in the
