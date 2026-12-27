@@ -545,7 +545,9 @@ scenario('caveats', 'the caveats carry their state, and each repair shows on its
   await p.goto(B + '#/Rf'); await W(p, 3500); t = await plate(p);
   ok('Rf: the ground level is NIST\'s lone level, its ionisation energy ab initio', /NIST holds the ground level of Rf I and no excited level/.test(t) && /ab initio/.test(t), t.match(/what it rests on.{0,160}/));
   await p.goto(B + '#/Uue/XI/s'); await W(p, 3500); t = await plate(p);
-  ok('Z = 119: the csv\'s B is named a bare 0, not a bound', /0, not a bound/.test(t), t.slice(0, 500));
+  ok('Z = 119: the filled rows carry the index\'s own bound and say they are filled', /7, filled/.test(t) && !/0, not a bound/.test(t), t.slice(0, 700));
+  await p.goto(B + '#/Uue/I/s/2'); await W(p, 3000); t = await plate(p);
+  ok('Z = 119, the first cell: δ filled, 6.03693, RECOVERED, and the plate says what the row was', /δ, filled\s*6\.03693\s*RECOVERED/.test(t) && /This row was a bare 0 in the file as built; filled on 2026-12-27/.test(t) && /no nuclide of this element has been made/.test(t), t.slice(0, 900));
   await p.goto(B + '#/Fe/I/s'); await W(p, 3000); t = await plate(p);
   ok('Fe I s: n₀ is RECOVERED', /n₀\s*\d+\s*RECOVERED/.test(t), t.match(/n₀.{0,40}/));
   await p.goto(B + '#/Fe'); await W(p, 3500); t = await plate(p);

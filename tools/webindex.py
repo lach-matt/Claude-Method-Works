@@ -528,8 +528,7 @@ def b_and_domain(spectra):
             "bound": "the Pauli bound on the aufbau table (n\u2080 the first entirely unoccupied n)",
             "range": "the range, max \u2212 min, of the series' quantum defects; delta is their median",
             "zero": "0 in every row of Z = 119 and 120, the bound on neither configuration table",
-            "filled": "the rows of Z = 119 and 120, a bare 0 in the file as built, filled on 2026-12-27 by "
-                      "the index's own equation and bound (tools/fill119.py)"},
+            "filled": FILLED_ROW},
         "range_recomputed": {
             "rows": ssum["rows"], "delta_is_median": ssum["delta_is_median"],
             "B_is_range": ssum["B_is_range"], "delta_with_R_inf": ssum["delta_with_R_inf"],
@@ -3033,6 +3032,13 @@ def warp_modules(root):
         except Exception as e:  # noqa: BLE001 -- DOCKET 33-39, 36b and 49 may not be in an older tree
             mods[extra] = None
             mods[extra + "_error"] = repr(e)
+    # The tree's index of channel shapes is seated on the spectra index as built, its rows of Z = 119 and 120 a
+    # bare 0; the tree borrows this process's populate, whose reader now fills them, so it is handed the file as
+    # built. Twenty of its 209 shapes exist only as those blanks, and re-seating it is the author's decision.
+    try:
+        importlib.import_module("channels")._SP = populate.Spectra(populate.DEFAULT_SPECTRA, filled=None)
+    except Exception as e:  # noqa: BLE001 -- an older tree may not have the module
+        mods["channels_error"] = repr(e)
     mods["root"] = root
     _WARP[root] = mods
     return mods
@@ -5499,7 +5505,7 @@ def unwrap(text, Z=None):
     return text[len(prefix):-len(WRAP_SUFFIX)]
 
 
-# What a filled row of Z = 119 or 120 says of itself on its plate.
+# What the filled rows of Z = 119 and 120 say of themselves on their plates.
 FILLED_ROW = ("a bare 0 in the file as built; filled on 2026-12-27, on the author's decision, by the index's own "
               "channel equation and bound on the aufbau table, which give back every computed row up to Z = 118. "
               "Extrapolated: no nuclide of this element has been made")
@@ -5530,7 +5536,6 @@ def _csv_only_element(Z, spectra):
             "B_csv_range": populate.csv_B_range(r), "B_agrees": None,
             "B_csv_is_not_a_bound": cb is None and r.get("B", "") != "",
             "floor_le_B": None, "residual": None,
-            **({"filled": FILLED_ROW} if r.get("filled") else {}),
         })
     return {
         "Z": Z, "symbol": SYMBOLS_ABOVE_108[Z], "shells_as_printed": None,
@@ -6734,9 +6739,9 @@ def selftest(warp_root=WARP_ROOT):
     uue = element_record(119, spectra)
     zrows = [m for ch in uue["channels"] for m in ch["measured"]]
     check("Z = 119: every row is a filled one, says so, and holds the equation's shift and bound",
-          ({m["B_csv_reading"] for m in zrows}, {m.get("filled") for m in zrows},
-           [(m["delta"], m["B_csv"]) for m in zrows[:4]]),
-          ({"filled"}, {FILLED_ROW}, [(6.03693, 7), (5.6763, 6), (4.82728, 4), (3.65947, 2)]))
+          ({m["B_csv_reading"] for m in zrows}, [(m["delta"], m["B_csv"]) for m in zrows[:4]],
+           index["b_column"]["meaning"]["filled"]),
+          ({"filled"}, [(6.03693, 7), (5.6763, 6), (4.82728, 4), (3.65947, 2)], FILLED_ROW))
     bare = populate.Spectra(populate.DEFAULT_SPECTRA, filled=None)
     check("Z = 119 as the file was built: every B a bare 0, named as a zero and not read as a bound",
           {(populate.csv_B_reading(r), populate.csv_bound(r), r["B"]) for r in bare.channels(119)}, {("zero", None, "0")})
