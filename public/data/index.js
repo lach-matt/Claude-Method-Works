@@ -2,8 +2,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  "meta": {
   "title": "The Master Index",
   "subtitle": "Every element on every axis of every index, each value carrying the status the data gives it",
-  "built": "2026-12-23T02:40:23+00:00",
-  "commit": "5917960784d7",
+  "built": "2026-12-27T17:02:37+00:00",
+  "commit": "d58b9ea23b1c",
   "generator": "tools/webindex.py over tools/populate.py",
   "names_note": "Element names are IUPAC labels for search only; they are not a figure of the index, which carries symbols.",
   "url": "https://lach-matt.github.io/Claude-Method-Works/",
@@ -12,9 +12,9 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "title": "The Master Index",
    "year": 2026,
    "url": "https://lach-matt.github.io/Claude-Method-Works/",
-   "commit": "5917960784d7",
-   "text": "Lach, M. (2026). The Master Index, edition 5917960784d7. https://lach-matt.github.io/Claude-Method-Works/",
-   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 5917960784d7}\n}"
+   "commit": "d58b9ea23b1c",
+   "text": "Lach, M. (2026). The Master Index, edition d58b9ea23b1c. https://lach-matt.github.io/Claude-Method-Works/",
+   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition d58b9ea23b1c}\n}"
   },
   "history": [
    {
@@ -590,13 +590,538 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "files": 13,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/5917960784d7a39f072b3d8d2e1fa4bb690ac83b",
     "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "3feb55977",
+    "files": 6,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/3feb5597700cda0f60ff0ce1bae9dc27e4b99876",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "e6910c4d2",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/e6910c4d2f327bc90ee98726b2848264796d16ba",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "1b0520766",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/1b0520766edfb1732ebd1c5018c7caeb263ac3b8",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "0d42ea97f",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/0d42ea97f68ed538be0df8374f37efa6fb5dd373",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "921b3a164",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/921b3a16464577b7d8fbdeb0d83c2d8e0cf1a58a",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "628e44f04",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/628e44f044ebcee5b7c07ec0ba1666e2261d5b76",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "2895fe2f1",
+    "files": 2,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/2895fe2f16028ccc5fd01ce730c534a02533a3ec",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "9444e6f1f",
+    "files": 2,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/9444e6f1fd79c78f5bca3ac3bed728e95de9859b",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "47eaf75be",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/47eaf75beec2f40df17f89fd942920283299756e",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "9782d5beb",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/9782d5bebec31e2063ee551c7e49fc21d63c21bb",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "81bc5e89e",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/81bc5e89e4b147ab71706834c2232d9f2b000286",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "3661ea1f1",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/3661ea1f18e8157bda7df65f888e1e97c0ee2f3c",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "35436d853",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/35436d853272296d7adb333cf57f3c9b3e913a97",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "e37363a3d",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/e37363a3d9289e1536d4dc5545b1857a959863af",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "5120d11a9",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/5120d11a94ad4a2e6e072eeaad3713d2b4588cbf",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "beeec6459",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/beeec64593d4ebe7a8f1e1fd0dd3d2ddedd96e75",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "ac20b0d89",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/ac20b0d89e2e2576f668150315e41a49d4c5cfd6",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "dc62ea081",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/dc62ea08139b8653217e58786a1631bc9ec3d841",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "8c37c2081",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/8c37c2081a4cbc5a5df9d6e23edd0ef07cc19f51",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "c3be801ab",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/c3be801abe7dfb63d205f5201f6295a1839b5d11",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "4e0a610f0",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/4e0a610f0c6f7be150a5d22870a217553367b11d",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "a3d41aeed",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/a3d41aeed5393f22f302f5debaea643ca3940fc6",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "0a6fc7bd5",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/0a6fc7bd50091bee9023c28a44231a3a29c220de",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "31c8d9931",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/31c8d99313a70f2652efd6b48ebed93c3b982ec0",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "ede7705a9",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/ede7705a95b0fce049da9fa4f053f84ff300d02c",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "4d4fd6268",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/4d4fd6268ea9650a342e28127f902172b165e6f0",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "617d42cf4",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/617d42cf40feffd030e9d0c87d813efb2ab5cf82",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "3942c98dc",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/3942c98dcfa041325e851dcc3d3f262422227870",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "2d0e546b8",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/2d0e546b8ee136579e8f1545363053ce4e23f8b5",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "bcab9969d",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/bcab9969d799e84d13f0a506395b045ef57d3ea9",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "c8c09104f",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/c8c09104f3923e0813bbdc66c79ed033c1547baf",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "7f197f106",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/7f197f1060a447b56bcd5aab1676eda74e27884b",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "341f1505b",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/341f1505bb501eb2be67bdb53a5a0cd3b36f23e1",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "83e591be3",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/83e591be3b0eac7aadb6ec63784014199de249f0",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "af4375ab5",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/af4375ab55499ddb500dda4c23f9c139f811395c",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "6dee90112",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/6dee90112dee3c980413d908da64c2873c2c4381",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "aeea6ac25",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/aeea6ac25b571ba17605a7eba4e81622db0caa8a",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "5ff8055cc",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/5ff8055cc9ad807d9a62cc4abc48e53ad3b2f15f",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "647969000",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/647969000fa3b3d6d7368e04691bdc978f036c7e",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "21c823b47",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/21c823b47c077623039cc66cc8fc9f1d59c47c9f",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "6d1cd69ef",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/6d1cd69ef0c5e5f35182413268a604c77bf596de",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "df58b6c89",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/df58b6c894c0daa3ea02d323418307d64e71ec35",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "2c4b88ed7",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/2c4b88ed7bf41c6dd1eac612405e144247894c98",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "6c8bb40ad",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/6c8bb40ad20fb2e4e3050e6faa27a3953a978b17",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "0379e65aa",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/0379e65aa1f544e3d9eed4bd6f809128569c704a",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "b3a2249d2",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/b3a2249d237d15fa1030f351297441dc7ca6a87b",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "4f11c8c7b",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/4f11c8c7b7a166ed5134da5fae39208ff10613af",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "e7fdee185",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/e7fdee185117f81adf5fcfd0377ce2a6e9296446",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "39613204e",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/39613204e3f82db74d6825f2f9d6de472275be2b",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "283d25a99",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/283d25a99234c85a3bb430abc0b5b684ec6308f9",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "0a9f393fe",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/0a9f393fe34667663b97075c0c386236e76e2774",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "c2505c02a",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/c2505c02a428d79eb316b2a83bd285f41418c20b",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "11168ad9d",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/11168ad9d8c899c5ad9c023322edd6e251ca2ce7",
+    "note": null
+   },
+   {
+    "date": "2026-12-24",
+    "commit": "e4776f4fb",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/e4776f4fb90d722aa6034ef07228406ba2147ba2",
+    "note": null
+   },
+   {
+    "date": "2026-12-25",
+    "commit": "7ae538146",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/7ae5381464569801873ac21867569bd3026bd764",
+    "note": null
+   },
+   {
+    "date": "2026-12-25",
+    "commit": "e459c4c9f",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/e459c4c9f28d021e853095a48acf0b4fbefad2df",
+    "note": null
+   },
+   {
+    "date": "2026-12-25",
+    "commit": "70a398205",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/70a3982053e47d907c0fb7bfef4a56c5b4e9c450",
+    "note": null
+   },
+   {
+    "date": "2026-12-25",
+    "commit": "d8b086076",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/d8b0860761408f9bdc25d3952687b543637d93a9",
+    "note": null
+   },
+   {
+    "date": "2026-12-25",
+    "commit": "9ca0c7f69",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/9ca0c7f69c580a831aa40ae0c7fdadf2bf525445",
+    "note": null
+   },
+   {
+    "date": "2026-12-25",
+    "commit": "71050adc1",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/71050adc10984a7995ee3c500fd696ee126025f7",
+    "note": null
+   },
+   {
+    "date": "2026-12-25",
+    "commit": "7da034b51",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/7da034b512d357d6b0cffa9280f6406cb927a6ca",
+    "note": null
+   },
+   {
+    "date": "2026-12-25",
+    "commit": "8d2126d79",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/8d2126d795c13c7e5d5860c7d13fa41daac1eab9",
+    "note": null
+   },
+   {
+    "date": "2026-12-25",
+    "commit": "484affc9c",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/484affc9ceb95c842ab679562da17b6e2b8ee777",
+    "note": null
+   },
+   {
+    "date": "2026-12-25",
+    "commit": "901479df0",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/901479df069cf0ab61d2e60d29bd9bf710176384",
+    "note": null
+   },
+   {
+    "date": "2026-12-26",
+    "commit": "8ce7212f1",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/8ce7212f1ece8448d8d8f1b055a59928f77d8e49",
+    "note": null
+   },
+   {
+    "date": "2026-12-26",
+    "commit": "61d34fe2f",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/61d34fe2f5f5f68a12f0f99cb38971ebf909451d",
+    "note": null
+   },
+   {
+    "date": "2026-12-26",
+    "commit": "c2b92d4a8",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/c2b92d4a8a33f7cc43ad0b7d3bd155a173c96da6",
+    "note": null
+   },
+   {
+    "date": "2026-12-26",
+    "commit": "002faaf56",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/002faaf56137f0886efc5dacca3207bb93a7f8e2",
+    "note": null
+   },
+   {
+    "date": "2026-12-27",
+    "commit": "8aa2f65eb",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/8aa2f65eb2ad040e892f88d663abf600082ec032",
+    "note": null
+   },
+   {
+    "date": "2026-12-27",
+    "commit": "943308572",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/9433085723cb4d96168f14ce9bf792883acc0da1",
+    "note": null
+   },
+   {
+    "date": "2026-12-27",
+    "commit": "00390c070",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/00390c070d2b0efd7e62ecb5d7ab9b3ff7f09545",
+    "note": null
+   },
+   {
+    "date": "2026-12-27",
+    "commit": "82139693e",
+    "files": 2,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/82139693ef0b52c9501268d319027588c72bc6df",
+    "note": null
+   },
+   {
+    "date": "2026-12-27",
+    "commit": "16782acc3",
+    "files": 2,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/16782acc3408193b57511d5673dde88a818f1eb5",
+    "note": null
+   },
+   {
+    "date": "2026-12-27",
+    "commit": "a76878c82",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/a76878c825e1c9026e22d8cbf7fb8be08cc2405c",
+    "note": null
+   },
+   {
+    "date": "2026-12-27",
+    "commit": "d58b9ea23",
+    "files": 1,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/d58b9ea23b1c2579fd450b161ca305c5c6b6b9c7",
+    "note": null
    }
   ]
  },
  "papers": {
   "file": "data/papers.js",
-  "bytes": 1617722,
-  "md5": "0c45cde9916226daceacc419104113fb",
+  "bytes": 1618335,
+  "md5": "1be2a4d6ae43b54473b5ba9830f1fd1b",
   "protocol": "data/papers.js sets window.__mi.papers, loaded on demand",
   "pages": {
    "list": "data/papers/index.html",
@@ -621,13 +1146,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     },
     {
      "file": "data/papers/languages/index.html",
-     "bytes": 89843,
-     "md5": "6367ce2bcfaea3915df06a58d3173247"
+     "bytes": 89845,
+     "md5": "f45a0e1839468952fa91f00636be001c"
     },
     {
      "file": "data/papers/indexes/index.html",
-     "bytes": 94756,
-     "md5": "300429aa170d6c8abcf589a8d528c026"
+     "bytes": 95364,
+     "md5": "2440d2eaaaca4b8e03794ccd6ae3165b"
     },
     {
      "file": "data/papers/closure-law/index.html",
@@ -1007,7 +1532,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     {
      "file": "sitemap.xml",
      "bytes": 13924,
-     "md5": "e47b256e9860092423d119eb24b5dc97"
+     "md5": "992b3a1d5e150336915cdc41c3fcd8c6"
     },
     {
      "file": "robots.txt",
@@ -1075,13 +1600,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "note": "the paper as the author wrote it, from the repository's research tree rather than the store: no ledger row records its md5, so the md5 is measured at build and the file's last commit is recorded beside it; nothing in it is edited for the site",
     "tree": {
      "path": "research/paper/THE-HIERARCHY-LAW.md",
-     "commit": "27dd39c"
+     "commit": "2b37387e6"
     },
     "pdf": {
      "file": "papers/languages/THE-HIERARCHY-LAW.pdf",
      "bytes": 1021231,
      "md5": "1ea3368e06a444b6acdd78eaa3397b31",
-     "commit": "27dd39c"
+     "commit": "2b37387e6"
     },
     "pdf_note": null,
     "masked": [],
@@ -1098,14 +1623,14 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "author": "Lach, M.",
     "held": true,
     "page": "papers/indexes/index.html",
-    "bytes": 76627,
-    "md5": "d1961364f10d665f843bf219db1c4915",
+    "bytes": 77201,
+    "md5": "379b4e118849fd800acf61f3b254cfab",
     "md5_recorded": null,
-    "words": 14051,
+    "words": 14157,
     "note": "the paper as the author wrote it, from the repository's research tree, its md5 measured at build on the text as written and its last commit recorded; 8 citations of unpublished material are masked at build, each with a visible mark, because the site cites nothing from the books, and nothing else in it is edited",
     "tree": {
      "path": "research/paper/THE-INDEX-OF-FIRST-ORDER-INDEXES.md",
-     "commit": "27dd39c"
+     "commit": "86a1b1793"
     },
     "pdf": null,
     "pdf_note": "the PDF is the paper as written and carries the citations masked above, so it is not carried until the author reissues it",
@@ -1645,15 +2170,15 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   },
   {
    "file": "data/papers.js",
-   "bytes": 1617722,
-   "md5": "0c45cde9916226daceacc419104113fb",
+   "bytes": 1618335,
+   "md5": "1be2a4d6ae43b54473b5ba9830f1fd1b",
    "what": "the released papers, rendered"
   },
   {
    "file": "data/papers/languages/THE-HIERARCHY-LAW.pdf",
    "bytes": 1021231,
    "md5": "1ea3368e06a444b6acdd78eaa3397b31",
-   "what": "The Hierarchy Law of Mathematical Languages, as a PDF; md5 measured at build, commit 27dd39c"
+   "what": "The Hierarchy Law of Mathematical Languages, as a PDF; md5 measured at build, commit 2b37387e6"
   },
   {
    "file": "data/papers/closure-law/01-closure-law.pdf",
@@ -1745,8 +2270,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   },
   {
    "file": "data/particles.js",
-   "bytes": 5274584,
-   "md5": "5d68f98671cd526d6f78d205f64d3d8c",
+   "bytes": 5274912,
+   "md5": "0d333abf6c0cd8b0d23c835edca18210",
    "what": "the particle indexes: 572 members of the PDG 2026 table with their coordinates and statuses, the nuclear band levels, the gravity index and the register"
   },
   {
@@ -1829,6 +2354,13 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "md5_recorded": "906d08be19630b6f824ec0164de11773",
    "md5_measured": "906d08be19630b6f824ec0164de11773",
    "drive_modified": "2026-08-24T00:13:30.694Z",
+   "ok": true
+  },
+  {
+   "file": "the rows of elements 119 and 120, filled",
+   "role": "the 3,504 rows the spectra index was built with a bare 0 in, filled by its own equation and bound on 2026-12-27; the recorded md5 is of what the equation gives at build",
+   "md5_recorded": "03b77530a70173ed7ec8c50f20d74b68",
+   "md5_measured": "03b77530a70173ed7ec8c50f20d74b68",
    "ok": true
   },
   {
@@ -11043,8 +11575,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  "particles": null,
  "particle_index": {
   "file": "data/particles.js",
-  "bytes": 5274584,
-  "md5": "5d68f98671cd526d6f78d205f64d3d8c",
+  "bytes": 5274912,
+  "md5": "0d333abf6c0cd8b0d23c835edca18210",
   "protocol": "data/particles.js sets window.__mi.particle_index, loaded on demand",
   "status_note": "four indexes of the particles that are not periodic atoms, read from the other session's instruments at build; every member carries its coordinates with their statuses, and every refused coordinate carries the measurement that refuses it",
   "source": {
@@ -11102,8 +11634,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    ],
    "tree": {
     "root": "the research tree",
-    "commit": "27dd39c",
-    "state_commit": "90f059bddcc5",
+    "commit": "d58b9ea23b1c2579fd450b161ca305c5c6b6b9c7",
+    "state_commit": "98b1b7a0e5f9",
     "instruments": [
      "pdgcapture.py",
      "fundamental.py",
@@ -11303,7 +11835,7 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     7
    ],
    "all_occupied": true,
-   "state_commit": "90f059bddcc5"
+   "state_commit": "98b1b7a0e5f9"
   },
   "phonons": {
    "members": 1120,
@@ -11367,20 +11899,20 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "source_ok": true
   },
   "predictions": {
-   "total_E": 4919,
+   "total_E": 4961,
    "predicting": 21,
    "complete": 6,
    "totals": {
-    "E": 4919,
+    "E": 4961,
     "forbidden": 2045,
-    "unplaced": 36,
-    "open": 2740,
+    "unplaced": 42,
+    "open": 2776,
     "undecided": 98
    },
    "site_ghosts": 3540
   },
   "subpop": {
-   "tested": 366,
+   "tested": 367,
    "closed_sets": 203,
    "hits": 2,
    "exhaustive_chains": [
@@ -12768,56 +13300,56 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   "channel_delta": {
    "python": "def channel_delta(Z, charge, l, table=\"observed\"):\n    \"\"\"(docstring withheld on the public site: it cites the author's unpublished notes)\"\"\"\n    Ne = Z - charge + 1\n    c = charge\n    if Ne < 1 or c < 1:\n        return None\n    core = Ne - 1\n    p = core_p(core, l, table) if core >= 1 else 0\n    if p is None:\n        return None\n    charge_factor = math.log(c + 1) / c\n    if p > 0:\n        e = E0 - E1 * math.log(Ne)\n        return A_COEFF * (p ** e) * (Ne ** K_COEFF) * charge_factor\n    return (H_COEFF * collapse_C(Z, l) * ((Ne - 1) / Ne)\n            * (Ne ** K_COEFF) * charge_factor)\n",
    "file": "tools/populate.py",
-   "line": 353,
+   "line": 357,
    "status": "PINNED",
    "source": "the channel equation, final form; its p = 0 branch carries the RECOVERED collapse ramp C(Z)"
   },
   "collapse_C": {
    "python": "def collapse_C(Z, l):\n    \"\"\"(docstring withheld on the public site: it cites the author's unpublished notes)\"\"\"\n    z0 = COLLAPSE_Z.get(l)\n    if z0 is None:\n        return 0.0\n    return min(1.0, max(0.0, 0.5 + (Z - z0) / COLLAPSE_WIDTH))\n",
    "file": "tools/populate.py",
-   "line": 324,
+   "line": 328,
    "status": "RECOVERED",
    "source": "C(Z, l), the collapse coordinate, inverted out of COORDINATES-2.13's computed column; no source states its form"
   },
   "pauli_bound": {
    "python": "def pauli_bound(Z, charge, l, config=None):\n    \"\"\"(docstring withheld on the public site: it cites the author's unpublished notes)\"\"\"\n    core = Z - charge\n    if core < 1:\n        return 0\n    if config is not None:\n        occ = {(n, ll): o for n, ll, o in config}\n        p = sum(1 for n, ll, o in config if ll == l and o > 0)\n        n = l + 1\n        while occ.get((n, l), 0) > 0:\n            n += 1\n    else:\n        p = core_p(core, l)\n        n = n0_of(core, l)\n        if p is None or n is None:\n            return None\n    return max(0, min(p, n - l - 1))\n",
    "file": "tools/populate.py",
-   "line": 287,
+   "line": 291,
    "status": "PINNED",
    "source": "B = min(p, n0 - l - 1), the Pauli bound"
   },
   "core_p": {
    "python": "def core_p(core_Ne, l, table=\"observed\"):\n    \"\"\"(docstring withheld on the public site: it cites the author's unpublished notes)\"\"\"\n    cfg = config_of(core_Ne, table)\n    if cfg is None:\n        return None\n    return sum(1 for _n, ll, o in cfg if ll == l and o > 0)\n",
    "file": "tools/populate.py",
-   "line": 255,
+   "line": 259,
    "status": "PINNED",
    "source": "p, the core's orbital count at this l, from the observed ground configuration of the core"
   },
   "n0_of": {
    "python": "def n0_of(core_Ne, l, table=\"observed\"):\n    \"\"\"(docstring withheld on the public site: it cites the author's unpublished notes)\"\"\"\n    cfg = config_of(core_Ne, table)\n    if cfg is None:\n        return None\n    occ = {(n, ll): o for n, ll, o in cfg}\n    n = l + 1\n    while occ.get((n, l), 0) > 0:\n        n += 1\n    return n\n",
    "file": "tools/populate.py",
-   "line": 264,
+   "line": 268,
    "status": "RECOVERED",
    "source": "n0, the first entirely unoccupied n at this l; the source names the term but not the reading, and the reading reproduces every integer B of the spectra index on the table it was built on"
   },
   "lambda_constraints": {
    "python": "def lambda_constraints(cell):\n    \"\"\"(docstring withheld on the public site: it cites the author's unpublished notes)\"\"\"\n    n, l, k, q, e, f, g, S2 = cell\n    return [\n        (\"l <= n-1\", l <= n - 1, \"hydrogenic radial solution\"),\n        (\"k <= 2(2l+1)\", k <= 2 * (2 * l + 1), \"Pauli exclusion\"),\n        (\"q <= k\", q <= k, \"counting\"),\n        (\"f <= e-1\", f <= e - 1, \"hydrogenic radial solution\"),\n        (\"g <= 2(2f+1)\", g <= 2 * (2 * f + 1), \"Pauli exclusion\"),\n        (\"g <= q\", g <= q, \"counting\"),\n        (\"2S <= k\", S2 <= k, \"vector coupling (an envelope)\"),\n    ]\n",
    "file": "tools/populate.py",
-   "line": 568,
+   "line": 596,
    "status": "PINNED",
    "source": "the seven constraints on Lambda_8, of four origins"
   },
   "caps_needed": {
    "python": "def caps_needed(cell):\n    n, l, k, q, e, f, g, _S2 = cell\n    return dict(n=n, e=e, l=l, f=f, k=k)\n",
    "file": "tools/populate.py",
-   "line": 582,
+   "line": 610,
    "status": "PINNED",
    "source": "the caps a Lambda_8 cell needs, read against the standing (n, e, l, k, f) = (3, 3, 1, 3, 1); the cell it is applied to is the RECONSTRUCTED ionisation-ladder mapping and carries its own status"
   },
   "within_caps": {
    "python": "def within_caps(cell, caps=CAPS):\n    need = caps_needed(cell)\n    return {ax: need[ax] <= caps[ax] for ax in caps}\n",
    "file": "tools/populate.py",
-   "line": 587,
+   "line": 615,
    "status": "PINNED",
    "source": "the standing caps; a cell outside them is reported OUTSIDE, never truncated"
   },
@@ -20647,21 +21179,27 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   "readings": {
    "bound": 101303,
    "range": 25,
-   "zero": 3504
+   "filled": 3504
   },
   "integer_rows": 101303,
   "aufbau_reproduces": 101303,
   "observed_compared": 99687,
   "observed_differs": 1104,
+  "filled": {
+   "rows": 3504,
+   "with_a_shift": 1744
+  },
   "status": {
    "bound": "READ",
    "range": "RECOVERED",
-   "zero": "READ"
+   "zero": "READ",
+   "filled": "RECOVERED"
   },
   "meaning": {
    "bound": "the Pauli bound on the aufbau table (n₀ the first entirely unoccupied n)",
    "range": "the range, max − min, of the series' quantum defects; delta is their median",
-   "zero": "0 in every row of Z = 119 and 120, the bound on neither configuration table"
+   "zero": "0 in every row of Z = 119 and 120, the bound on neither configuration table",
+   "filled": "a bare 0 in the file as built; filled on 2026-12-27, on the author's decision, by the index's own channel equation and bound on the aufbau table, which give back every computed row up to Z = 118. Extrapolated: no nuclide of this element has been made"
   },
   "range_recomputed": {
    "rows": 25,
@@ -24242,8 +24780,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   {
    "id": "above-108",
    "state": "repaired",
-   "reviewed": "2026-10-17",
-   "text": "Elements above Z = 108 are not populated. The ground-configuration table the site reads stops at hassium because NIST's compilation of neutral ground levels does: its neutral rows end at Hs I, and meitnerium and darmstadtium appear only as ions (checked 2026-10-17). It does not stop where measurement stops; that is earlier, as the next caveat says. COORDINATES-2.13 carries rows to Z = 120, and those are shown READ from the CSV with no configuration, equation or derived value behind them; its B column holds 0 in every one of them, which is not a bound.",
+   "reviewed": "2026-12-27",
+   "text": "Elements above Z = 108 are not populated. The ground-configuration table the site reads stops at hassium because NIST's compilation of neutral ground levels does: its neutral rows end at Hs I, and meitnerium and darmstadtium appear only as ions (checked 2026-10-17). It does not stop where measurement stops; that is earlier, as the next caveat says. COORDINATES-2.13 carries rows to Z = 120, and those are shown READ, with no configuration or derived value of this site's own behind them. The rows of Z = 119 and 120 were a bare 0 in the file as built. They were filled on 2026-12-27, on the author's decision, by the index's own channel equation and bound, and are extrapolated: no nuclide of either element has been made.",
    "was": "The observed configurations stop at 108 because measurement does."
   },
   {
@@ -24262,8 +24800,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   {
    "id": "b-overloaded",
    "state": "repaired",
-   "reviewed": "2026-10-17",
-   "text": "The B column holds something other than the Pauli bound in 3,529 rows, and the site names each for what it is. In 25 measured rows from one NIST fetch (2026-08-14) it is the range, max − min, of the series' quantum defects. Recomputed from NIST's levels, with the printed limit in cm⁻¹ and the reduced-mass Rydberg, the row's delta is the median defect and B the range in all 25 rows (RECOVERED). In all 3,504 rows of Z = 119 and 120 it is 0, the bound on neither configuration table. Neither is compared with a bound.",
+   "reviewed": "2026-12-27",
+   "text": "The B column was built with something other than the Pauli bound in 3,529 rows, and the site names each for what it is. In 25 measured rows from one NIST fetch (2026-08-14) it is the range, max − min, of the series' quantum defects. Recomputed from NIST's levels, with the printed limit in cm⁻¹ and the reduced-mass Rydberg, the row's delta is the median defect and B the range in all 25 rows (RECOVERED), and it is not compared with a bound. In all 3,504 rows of Z = 119 and 120 the file holds 0, the bound on neither configuration table. Since 2026-12-27 those rows are filled by the index's own equation and bound, which give back every computed row up to Z = 118; the file itself is not edited.",
    "was": "25 measured rows carry a float in the B column: a dispersion of the median defect, not a bound."
   },
   {
@@ -30132,18 +30670,18 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   {
    "Z": 119,
    "file": "elements/119.js",
-   "bytes": 887772,
-   "md5": "3228bbfb9b22cf499daa398588157e75",
-   "payload_bytes": 887690,
-   "payload_md5": "5243afc903db20f9a606dcda02c7a640"
+   "bytes": 891168,
+   "md5": "9bae84b89dc59d0930b9871375917897",
+   "payload_bytes": 891086,
+   "payload_md5": "51c9332b18dcf5be50e8095ac3f6793d"
   },
   {
    "Z": 120,
    "file": "elements/120.js",
-   "bytes": 934504,
-   "md5": "b4a6d7df32b8cb0995aeeb9e2be660c0",
-   "payload_bytes": 934422,
-   "payload_md5": "fa905abe8139bbb36f959bd769e048c7"
+   "bytes": 937933,
+   "md5": "06d559c2fbe4314fd6048f208673b0ca",
+   "payload_bytes": 937851,
+   "payload_md5": "73c9e6fbbb336982d176b7a91633f4fd"
   }
  ],
  "protocol": {
