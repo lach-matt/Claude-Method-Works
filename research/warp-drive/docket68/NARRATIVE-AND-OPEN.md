@@ -512,6 +512,14 @@ each carries. For each, what is missing is named, and so is what would supply it
    takes no quantum step. What isn't known stands round it: what draws the two planes together and keeps the tube in its
    middle, which M has as gravity itself at the exact centre; what keeps the planes apart; how it opens; what holds the
    mouth; and how the dark energy comes out right with a second plane near.]*
+
+   *[Items 793 to 810 (`QB-793.md`, `ONE-798.md`, `places800/`, `FIELD-804.md` and the pages beside them): M rules that
+   the place where the black and the white face meet is the bounce, and that corridor, wormhole, bridge, black hole and
+   white hole are one object. How the README gets over there is worked out, and three things are owed for it: what turns
+   the light, what turns the clocks, and what holds the place. What comes out is the same at every position. By M's
+   later rulings each universe has its own light speed as it has its own gravity, and its own Planck length, its own
+   metric, sets both. The bulk has a face of its own, black and white, one for all universes, and nothing of ours
+   reaches the place where its halves meet. The corridors run nearest to its surface in the open tube.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

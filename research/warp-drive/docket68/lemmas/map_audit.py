@@ -63,7 +63,12 @@ PARTS = ("now", "trip", "statement", "open", "explain", "readme", "ends", "betwe
          "scales", "since", "record",       # [756: the corridor's section is three now: ends, between, cross]
          "holder", "studied",               # [774: what holds it open; what was studied, and why it is or isn't used]
          "demand", "supply", "source", "formation", "address", "holding", "crossing", "information", "arrival")
-SUPERSEDED = ((r"Their side opens as ours closes in", 789), (r"A holder for the coin", 789),
+SUPERSEDED = ((r"universes share one Planck length", 809), (r"side by side in one bulk share it", 809),
+              (r"We haven&#x27;t worked a face that opens and shuts in time", 793),
+              (r"What is missing is how the README comes out at its far side \(", 793),
+              (r"How it changes the place is not worked out", 802),
+              (r"The best match is d\(n\), with half our gravity", 800),
+              (r"Their side opens as ours closes in", 789), (r"A holder for the coin", 789),
               (r"What the neck still owes", 784), (r"Which of the two holds here is yours to say", 785),
               (r"the README&#x27;s energy stays on our side, as you said", 785),
               (r"There can be two such neighbours at the most", 788), (r"what keeps charged matter out of it", 788),

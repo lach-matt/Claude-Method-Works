@@ -124,6 +124,15 @@ WORDS = {
     "A throat whose length is exactly nought": ("POPLAWSKI-774.md", "the length must be nought *exactly*"),
     "A throat held by a field that twists space (torsion)": (
         "POPLAWSKI-774.md", "their own weight wins, by about"),
+    "The turn a hair outside the one hole's edge": (
+        "NEAR-793.md",
+        "If the README turns one least length above the face, it is through in 44 clocks"),
+    "The door with a rim, where space flows as fast as light": (
+        "FACE-793.md",
+        "B shows how one thing can look black from here and white from there"),
+    "Two holes with one shared face, both in our universe": (
+        "KINDS-802.md",
+        "It needn't be another kind."),
     "Light handed over by gravity, with no opening": ("MOVED-776.md", "are tied by gravity"),
     "Weight on both planes, round the throat": (
         "LINKS-781.md", "One link pulls by laws we already have: weight on both planes at once."),
@@ -133,6 +142,9 @@ WORDS = {
         "CORE-792.md", "It can sit in the"),
     "One hole that both planes run into, black and white at once": (
         "CORE-792.md", "One hole that both planes go through"),
+    "The nought force: a place packed full of shared bits": (
+        "SKIN-797.md",
+        "no patch of the seam can be made to hold fewer bits"),
     "The gap in values as a field across the tube": (
         "BRIDGE-790.md", "Yes for the values that live on a plane"),
     "Bonds between the planes, made of shared bits": (
@@ -184,6 +196,15 @@ WORDS = {
     "Position c(n)": ("POSITIONS-691.md", "These are antimatter (deduced)"),
     "Position d(n)": (
         "M-RULINGS-2026-10-03.md", "No. The other end of our corridor is whatever we chose to entangle to"),
+    "A universe with a light speed of its own": (
+        "CHECK-FIELD-804.md",
+        "each universe its own"),
+    "The bulk itself as a hole of its own class": (
+        "BULK-805.md",
+        "one spot for all places of a bulk"),
+    "The bulk's own far face as a road": (
+        "EDGE-806.md",
+        "but it is an end and not a road"),
     "Our plane, the walls and the fields we have": (
         "HOLD-736.md", "Every field and wall of ours gives exactly nought on the ray, or the wrong sign"),
     "A wall with its push turned round": ("AMOUNT-760.md", "The nearest: a wall with its push turned round"),

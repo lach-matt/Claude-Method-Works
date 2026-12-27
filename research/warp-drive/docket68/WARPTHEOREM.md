@@ -187,7 +187,49 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 784 to 792 (what centres the tube, what is open, and the tube as one object with the coin).**
+**Where it stands, at items 793 to 810 (the way out of the one hole, all ten places compared, light's speed in the field
+equations, and the bulk as a hole).**
+- **The way out of the hole (793, 794).** The meeting place of the black and the white face is the bounce, by your
+  ruling, and it is the exact centre of the bounce's own turning. An empty hole has no way out there. With opposite
+  points of the face one, and the turn a hair outside the face (or 42 clocks long), the README is through in 28 to 47
+  clocks, in order. Owed: 4 E below nought on each ray to turn the light, something that turns the clocks, something
+  that holds the place, and what shuts the way back against 772 (`QB-793.md`, `NEAR-793.md`, `FACE-793.md`, `LIT-793.md`
+  and their checks). If time ran against ours on their side nothing would be owed; 97, 170 and 446 have it run with
+  ours.
+- **The nought force (797).** A seam packed so full of bits that no patch can hold fewer does no work and bears any
+  load. It turns the clocks, not the light; with 760's skin the still sum closes for every size (exact). The two sides'
+  lean spoils it before a write ends (`SKIN-797.md`, `CHECK-SKIN-797.md`). Black and white at once: bits and colour are
+  partners, and a sharp count is half and half (`BOTH-797.md`, `CHECK-BOTH-797.md`).
+- **One object (798, 802).** Bridge, white hole, black hole and wormhole are one thing, exactly, and our corridor has
+  its place in it. The sum of black and white gives the colours and not the passage (`ONE-798.md`, `CHECK-ONE-798.md`).
+  With both ends in our universe it needn't be another kind; none of 29 kinds in print fits by itself, and there the
+  README's energy stays in our mouth (`KINDS-802.md`, `CHECK-KINDS-802.md`).
+- **From position n (795, 796, 800).** What comes out is the same at all ten places, and coming out needs no cause
+  there. A place reaches the hole at rest through its push and what our lines weigh there. What can be built differs; no
+  universe can lie beside us as warm as we are (`CASE-795.md`, `CLOCKS-795.md`, `MIRROR-795.md`, `places800/`).
+- **The Planck length (803).** l_P² = 2 G e g/c⁴, exact. Side by side in one bulk all planes share it. What mends a(n)'s
+  half line is a count: electron one step, proton two, light a quarter as strong. No hydrogen there, by counting
+  (`PLANCK-803.md`, `HBAR-803.md`, `CHECK-PLANCK-803.md`).
+- **Light's speed (804, 807 to 810).** In the bulk's shape alone every quiet universe's light keeps step with ours to 1
+  in 1e27 after its first second; what slows it lasts ℓ/(c√δ). The equations are written with c in them for eight
+  dimensions and for a plane, and for a speed of each universe's own: c_n = k_n c N/A, matter on q + (1 − k²) u u, and a
+  clock of its own with a law for its rest, or the first beam breaks them (`CHECK-FIELD-804.md`, 3; `ALLOW-804.md`,
+  `CONES-804.md`, `LIT-804.md`). You ruled that each universe has its own light speed as it has its own gravity, that
+  its own Planck length sets it, and that this length is its own metric, whatever its value. The board's first sum, not
+  yet checked: l_n t_n = ħG/c⁴ is the bulk's, so c_n = c (l_n/l_P)², and gravity at rest goes the same way. Against it:
+  the growing sky reads G/k.
+- **The bulk as a hole (805).** Its still, empty shape ends in a cold face, black ahead and white behind, one for all
+  rooms, without bits for a patch; 484 bars what lies beyond. With dark energy the halves meet in one point a side, with
+  638's walls in one closed surface round our place, equally far from every place and moment of ours; nothing from a
+  plane gets there. By 785 (1) all universes may look down on one face. One bit makes any number of universes one, if
+  there are two ways; that builds no corridor (`BULK-805.md`, `THREADS-805.md`, `LIT-805.md`, `CHECK-805.md`).
+- **Along the edge (806).** The open tube comes nearest: one sheet all the way, through the bulk. The light hand-over
+  does the opposite, all of E passes through the bulk as gravity. The bulk's deep face has no length along it and is no
+  road. The bill for turning light grows as width² or faster. A way with no opening weighs some 2 E at best
+  (`EDGE-806.md`, `CHECK-EDGE-806.md`).
+- **No row moved.** Row QB's words and 282 are touched by 793 and are yours to settle.
+
+**Where it stood, at items 784 to 792 (what centres the tube, what is open, and the tube as one object with the coin).**
 You had everything open looked at again, and ruled on nine things while the helpers worked.
 - **One object (789).** The coin is the tube seen from the side: at the waist the sheet stands square on our plane
   (exact). The board had cut the bulk, and held two gravities apart. From the cut came the holder below nought, the
