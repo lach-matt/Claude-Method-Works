@@ -79,6 +79,13 @@ of the plane's push behind it, the greatest field B* and ℓ fix gravity's stren
 - *How much is ever in between:* 1.5/(b × colour × ℓ) of it, 7e-8 or 1e-10, at moments 3.5 times that (computed). *All
   of E passes there,* as gravity's flow, a little at a time: your 724, but not "nothing crossed".
 - **Lines that read the other way over there turn the sign of what arrives** (exact, M8): your 767 and 694.
+- **The thread got the tie by its own road** (entry 8125552635, read 2026-12-27) and has an end for the street. If the
+  tie fades in and out and the two paces are swept past each other, 99.8 in 100 go over in 20 lengths, even when the
+  sheets are out of step by twice the tie. My own steps give the same number, 0.998235. *Against it:* 20 lengths of
+  lines weigh 20 times as much, and the sweep has to be steered to 1 part in 1e7 or 1e10. No lines that could do it are
+  known.
+- *A launch from inside the lines alone* gets at most 29 in 100 over, since half of the light runs beside them (the
+  same entry; checked).
 
 ## 3. The amounts (computed on the shape)
 
