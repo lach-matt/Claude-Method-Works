@@ -153,6 +153,8 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
 - **(E) Energy.**
   - One exact energy E, the hole's own, holds our face (in the mean through the write, the inflow passing through it as
     its emission) and returns to our universe as radiation over the hole's life (336).
+    *[Item 785: on the rows' black hole. In an open corridor E goes over to position n (`ENERGY-785.md`). The row's
+    words are M's to change.]*
   - Position 2's face, as it closes, releases position 2's own energy into position 2, and the build uses exactly it
     (110, 111 (a), 240). The build's need is what that energy activates (239). *[OPEN at 489 on FACE2s/FACE2; proved
     again at 491.]*
@@ -357,6 +359,7 @@ to the mouths we need. And you asked us to put our laws to the cypher program as
   out after some 6 × 10⁹ clocks (estimate), and a write takes 4 × 10²⁵ or more. The best idea is to hold both without
   a pull while the README passes and then let go. It hangs together on our side, not yet at position n's, and nothing
   known could do the holding.
+  *[Item 785: an open corridor needn't close by its glow. What shuts it is a pull that ends (775).]*
 - **The law with a way through.** It can be written on paper, and so can one for almost any shape, so it proves
   nothing. If gravity alone holds a still way open, both ends can pull as the README does, for every README, only if
   gravity's sign is turned at position n (exact, on its conditions). Then ordinary things over there would push each
@@ -409,6 +412,8 @@ another kind of object, with a theory of existence.
 - **What crosses.** A throat that keeps its size passes no energy in sum (exact), as at your 183. So the README's
   energy stays on our side (336), and position n pays for the light it gets. Its side needs a pull of its own before
   the opening.
+  *[Item 789, with 785: this was summed for two gravities held apart. Ours aren't (785 (1), 766): the README's energy
+  goes over, and position n needn't pay (`COIN-789.md`, `CHECK-OPEN3-784.md`, 1).]*
 - **What kind of thing it is.** One face, black from here and white from there, with nothing trapped behind it. The
   shape is in print, and no list of kinds has a class for it. In an index of all the holes, the cell of one that
   begins and ends is empty.

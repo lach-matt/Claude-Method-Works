@@ -84,6 +84,8 @@ coin):
 
 - *For it:* 336 (our energy comes home), 750 (nothing lost, nothing gained), 110 and 111 (the closing's energy goes
   into position n), and one sharp start (720). Lines have a lane each way for it.
+  *[Item 785: light sent back that brings E home goes against M's word now. Without it E comes out there, as rays: a
+  copy that takes up 2e-17 or 6e-16 of E dies (estimate, `CHECK-OPEN3-784.md`, 1).]*
 - *Against it:* position n has to send E back in step, and nothing we know does. E let go at the end still has to pass
   without harm to the copy (720). At 109 no mouth stays there. With E before and after, the coin must stay wider than
   1.

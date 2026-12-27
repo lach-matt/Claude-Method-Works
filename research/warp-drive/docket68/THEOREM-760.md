@@ -119,6 +119,7 @@ reads one.
 - **336 and 390,** the closing. No mouth *vanishes* while a magnetic line runs through it (exact, by count). The way
   through can still shut: with Q under 1 a mouth can get a face with the lines in it. In one way 760 helps with 390:
   magnetism is then not something "contained within the corridor".
+  *[Item 785: 336's glow isn't asked of an open corridor. 390 is.]*
 - **None with 129, 710 or 750:** each universe's own count stays what it was (exact, 728).
 
 ## 4. If the coin became the corridor (for you to rule on later)

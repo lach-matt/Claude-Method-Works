@@ -124,6 +124,8 @@ faces come, all at once (exact, O9). Nothing in it goes bad.
   holds the throat on our side. What comes out at position n is paid for there.** So its side must hold at least W
   beforehand, or it ends below nought. 735 had the same: its hole "has to be there before anything of ours comes over".
 - **That is your 336,** the energy stays in our universe, out of your 162 and 183.
+  *[Item 789, with 785: this was summed for two gravities held apart. Ours aren't (785 (1), 766): the README's energy
+  goes over, and position n needn't pay (`COIN-789.md`, `CHECK-OPEN3-784.md`, 1).]*
 - **It goes against your 190, as the board has read it:** where the README's information crosses, its energy crosses. The
   light that comes out at position n does carry energy, as much as went in. But it is position n's.
 

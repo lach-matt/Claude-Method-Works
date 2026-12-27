@@ -45,6 +45,7 @@ sums Q1 to Q7 hold.** What is laid on them is too strong in seven places, and 77
 - *In print* (READ, gr-qc/9305017, Th. 1, p. 3): if the sum along every full ray is nought or more, no light gets from
   one outside to another. That is about ways light *could* run, as on the page. It gives no amount. The neck escapes it.
 - **No shape on the table keeps all three things M asks** (deduced):
+  *[Item 785: the column "their side pays" is no longer asked. 776's hand-over keeps the rest.]*
 
 | | no light goes through | their side pays | the order gets over | below nought |
 |---|---|---|---|---|

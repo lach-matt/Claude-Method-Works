@@ -58,6 +58,7 @@ near the top. ℓ is not yet fixed (380): a trip's time moves by a factor of 25 
 7. **Afterwards.** Our face closes by Hawking emission over the hole's life, and E returns to our universe as
    radiation (336, CLOSE). For the example that is 1.4e9 to 3.5e10 J in about 3e-14 to 1e-15 s. For the body it is
    1.6e18 to 4.1e19 J over 11 hours to 26 minutes.
+   *[Item 785: on the rows' black hole. In an open corridor E goes over.]*
 8. **Where position 2 is** (Address). Position 2's address is its point on the lattice of the 26 constants (429-435).
    Rows are carried within one universe, where the constants are ours (the "u" rows, 202), and between universes (the
    "x" rows). Distance is irrelevant (101 (7)), and position 2 is realized where position 1 is while the corridor
@@ -509,6 +510,7 @@ each carries. For each, what is missing is named, and so is what would supply it
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the
    emitter's E5(N) comes from.
    *[Item 734: worked in `SEEN-702.md`.]*
+   *[Item 785: on the rows' black hole. In an open corridor E is spent here and comes out there (`ENERGY-785.md`).]*
 6. **Is it travel?** What arrives is a copy built to the README (86: "if the original matter did not travel, a copy").
    The identity core is one of five counts (H-WHICH-COUNT). *Missing:* nothing the math can supply. The narrative
    should say plainly that the theorem proves a transmission and a reconstruction.

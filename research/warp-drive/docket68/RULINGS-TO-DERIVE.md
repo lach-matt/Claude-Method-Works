@@ -73,5 +73,9 @@ sign, its two resting values have one energy, and the bulk bends the same on bot
 | 386, 491, 681 | matter cannot travel, only information can | for an object it follows from the earlier work on wormholes (`MATTER-680.md` section 3); for a loose particle, after 273, it is a ruling |
 | 508 | there is always a seed | a ruling; at 527 M asked for its size to be derived and proved |
 
+*[Item 785 to 787: 785 (2) replaces 336 for an open corridor (the README's rest energy goes over). 785 (1): all
+gravity comes from the bulk, in each universe's own strength. 786, 787: one and the same amount of energy may read
+differently in another universe.]*
+
 **When we come to it,** the first step is to finish this list, row by row against the register, and to mark which rows
 rest on each ruling.

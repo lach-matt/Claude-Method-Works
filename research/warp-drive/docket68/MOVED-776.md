@@ -31,6 +31,7 @@ not 60. A wide, soft round one holds for 300 or 510. The tie itself stands (`CHE
 ## 0. What goes against us, first
 1. **The energy goes along** (exact). What fades here weighs less here, and what grows there weighs more there. So it is
    theirs in kind, a wave of their own plane, but our E pays. That goes against 336, and against 775 (1) in the books.
+   *[Item 785: that is what M rules (785 (2), 787). This against falls.]*
 2. **It is two-way** (exact, M8). Light of theirs that enters the street comes to us as well as ours to them. 772 isn't
    met by the street itself. It is met before and after, since without lines there is no street.
 3. **The sheets have to be near, always and everywhere,** as in `GAP-769.md`: 684, 693 and 126 stand against that as they
@@ -148,6 +149,9 @@ of the plane's push behind it, the greatest field B* and ℓ fix gravity's stren
 | below nought | none | none |
 | weighs | **140 E and more** | 1e-7 or 2e-10 E |
 | owed | nearness, the holder's field, the lines and what holds them, one-way | the same, and opening, pull, edge, shutting |
+
+*[Item 785: with 785 (2) in place of 336 the line of the books reads *with*, *with*. Ours loses E, theirs loses
+nothing, and we gain nothing (750). In a street, or on the neck, the far side needn't pay.]*
 
 - *Matter:* each sheet keeps its own charge while nothing joins them, and gravity's wave has none. So no charge can be
   swapped, nor anything of half spin (exact). *The neck can't say that.*

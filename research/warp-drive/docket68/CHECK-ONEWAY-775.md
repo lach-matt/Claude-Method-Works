@@ -78,6 +78,7 @@ the neck, for they run off the sheet. "3 is odd" costs the neck nothing: its two
 **With 775 (1) and 336.** *C needs neither light that crosses nor E that leaves our side.* It is pull, sheets and lines,
 and "late" is said of whatever runs along the plane as light would. The times for "just E" and the README's push do take
 E as going over. 336 has "nothing of E crosses", so they stand or fall with that.
+*[Item 785: they stand.]*
 ## 3. Exact words to change in ONEWAY-775.md
 - *The answer.* Old: "Light farther than 2.65 radii from the middle when the pull ends is too late," New: "Light farther
   than 1.9 radii from the middle when the pull ends is too late,".

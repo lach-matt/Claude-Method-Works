@@ -104,6 +104,7 @@ What the copy is laid out on, and what makes a part become what it is told, stay
   *[Item 734 (`STIRRED-734.md`, `BILL-734.md`): "stirs in more" was far too mild. On QB's mean shape the README's
   light would come out some 10⁸ times over, and empty space gives more than position n's hole can bear. The README's
   own light would be paid for by whatever keeps the face white. The stirred light wouldn't.]*
+  *[Item 785: it may be ours, where the corridor lets energy over.]*
 
 **The one state known to do both is ruled out, as far as the record goes.** It is the exact mirror of our own side
 (`face2_open.py`, W5). Here light goes in and the hole glows, and the two balance. There light would come out and a glow

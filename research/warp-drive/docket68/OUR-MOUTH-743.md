@@ -19,6 +19,7 @@ is the bulk's smallest length. A *kind* is one kind of wave that runs straight o
    least (estimate, H13). To leave a way out it needs k below 2e-25 (READ, `WHICH-742.md`).
 4. **A cold mouth never gives E back.** What stays behind is a hole of 171 kg (small l) or 6.8 kg (large l) that never
    goes away by itself. That is against 336 (deduced).
+   *[Item 785: no longer asked of an open corridor. That nothing closes a cold mouth stays.]*
 5. **A cold face doesn't stay cold when the README goes in.** At a fixed throat one quantum of README makes k = 2e-14
    (exact form, H12). That is far from quiet over a write. The record has the end of it (`WHICH-742.md`, row 11).
 6. **"The whole mouth at once" can't be quite at once.** An opening quicker than 1e-7 of a clock, some 100 l5/c, stirs up

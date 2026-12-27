@@ -147,6 +147,8 @@ close by itself (336). Position n's trouble would stay, since it needs only the 
 | 551, a smallest length | fits, if it is what two things can show each other. See below |
 | 694, a turned sign makes another cell | that was the leaks' sign. Whether gravity's own sign could be turned at n is new |
 
+*[Item 785: 336's line is no longer asked of an open corridor. What closes a cold mouth is still owed.]*
+
 ## 6. Settled, and not
 
 **Settled.** What the words mean. That the pull is the cause, and that position n's mouth has no glow of its own. That a

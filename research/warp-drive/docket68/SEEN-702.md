@@ -16,10 +16,13 @@ through. What this page finds in kind doesn't change.]*
 - **The trip at our end is a loan of energy that comes back as hard radiation.** For a 70 kg body, E has to be there
   at the opening: 1.6 × 10¹⁸ J at the top of the window for ℓ, 4.1 × 10¹⁹ J at the bottom. That is 390 to 9,800
   megatons, or 18 to 457 kg turned wholly into energy.
+  *[Item 785: this is the rows' black hole. In an open corridor the README's energy goes over and is spent here
+  (`ENERGY-785.md`).]*
 - **The write costs half as much again, and it is not kept.** The inflow has to match the glow all through the write.
   So E/2 goes in as ordered radiation and comes out as heat at the same moment. The whole bill is 1.5 E.
 - **All of it returns to our universe, and about half can never be caught.** About half leaves as neutrinos. Up to
   0.3 percent goes to the other cell across our plane (694). None goes to position 2 (336).
+  *[Item 785: on the rows' hole. In an open corridor it goes to position n.]*
 - **The whole event takes two lives of the hole and not one.** The write comes first and the closing follows it: 53
   minutes to 22 hours by the record's count. The map's "11 hours to 26 minutes" is one of the two.
 - **It can't be done on a planet, or near anyone.** In empty space the glow is as bright as sunlight 35 to 870 km

@@ -239,6 +239,7 @@ So nobody showed that the early object is wrong. Its rows O2 and O1c are proved 
 4. **The write works without the glow.** Today what falls in is matched by what glows off, and so the size holds (H1,
    `WRITE-702.md`). With no glow the hole would grow, or the README's light goes straight through with all its energy.
    162 forbids the one and 336 the other (deduced).
+   *[Item 785: the second is no longer forbidden.]*
 5. **The closing works without the glow.** 336 has our face close by it. The early object never glows, so by itself it
    never closes.
 6. **It stands a long write.** The growth of S4 comes to 10²⁵ to 2 × 10²⁸ times its natural size over a body's write.

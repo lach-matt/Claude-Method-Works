@@ -46,6 +46,7 @@ Every quote was checked against the file by program. By 441 no ruling counts as 
   activates. So M has two things that set it off: the README (139), and the energy (110, 136 (2), 239). By 136 G they
   are one, "the README is the energy". Since 336 and 240 the board books them apart: the README comes from us, the
   energy is position n's own (B).
+  *[Item 785: in an open corridor they come together again, as at 136 G. The matter alone is position n's.]*
 - **"Released whole"** (432 (2) Y): the question was "whether the passage is held whole through the write and released at
   the end", and M said yes. "At once" was the board's word beside it (`sync_face.py` Y4).
 - **"Instantaneous"**: section 4.

@@ -23,6 +23,7 @@ keeps its own total energy (READ: 240, 336, 732).
   `CHECK-735.md`, B1, has a law with 2 bits over and 1 back.) So 276's one way can only come from the state: if their
   hole is blank, nothing is told to us. Your 671 leaves the corridor itself two-way, so this fits.
 - **432 (1) is strained.** You said that the energy "is the README itself". Here the README goes and the energy stays.
+  *[Item 785: M has both go, so in an open corridor 432 (1) isn't strained.]*
 - **The glow spoils a slow hand-over (exact in a model where each quantum stirs the hole it leaves, C7).** The first
   quantum of glow to leave either hole during a whole exchange lowers the chance that the README arrives exactly right
   by a quarter on average. More of them lower it by about half. So it has to be over in far less than a clock. A face is

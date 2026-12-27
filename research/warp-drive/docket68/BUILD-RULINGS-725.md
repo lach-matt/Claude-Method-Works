@@ -99,6 +99,8 @@ The reading of 106 as the mouth is the one the board has taken.]*
 | 239 | "The need isn't T3's ceiling" | the need is what the closing's energy activates | O | yes |
 | 336 | "I think it is B" | our energy stays in our universe | G, seated | yes |
 
+*[Item 785: in an open corridor 115 (a), "energy moved", holds again.]*
+
 ### 2c. What builds, and out of what
 
 | Item | M's exact words | What it fixes | Mark | Keep |

@@ -132,6 +132,8 @@ so it needs W at the least to begin with. Nothing ties the two: position n pays 
   n, its pull has to be there beforehand.
 - The README's light hands its energy to the holder on the way in, and gets it back on the way out. So "the energy
   stays in our universe" (336) follows from "the throat doesn't change size" (162), for the one surface (exact).
+  *[Item 789, with 785: this was summed for two gravities held apart. Ours aren't (785 (1), 766): the README's energy
+  goes over, and position n needn't pay (`COIN-789.md`, `CHECK-OPEN3-784.md`, 1).]*
 
 ## 5. The closing
 - **(b) backwards** leaves an open tunnel. From pulls 0 and 2E, both mouths end pulling as E and weighing 2E. No hole.

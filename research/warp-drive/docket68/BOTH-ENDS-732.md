@@ -116,6 +116,7 @@ has just left it. So the two masses added together stay the same, however much g
 - **Each universe keeps its own total.** Ours has what fell in. Theirs has paid for what came out. That agrees with your
   336, where you took the choice that our energy stays in our universe, and with your 240, that the mass over there is
   position n's own. 336 is about the glow, which is left out here. So line 8 of `BOUNCE-OPEN-725.md` is half answered.
+  *[Item 785: 336 is replaced for an open corridor. There the README's energy goes over.]*
 - **It is known for wormholes.** READ, Cramer, Forward, Morris, Visser, Benford and Landis 1994 (astro-ph/9409051, page
   1): "the entrance mouth will gain mass while the exit mouth will lose mass by the same amount". We haven't found it
   said of a bounce.

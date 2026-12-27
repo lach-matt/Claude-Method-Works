@@ -172,6 +172,8 @@ Deduced, exact for any still two-sided object, the one-surface one and today's a
 - Each side keeps its own book. Light of energy W going in raises the pull seen from side 1 by W, for good. Light of
   energy W coming out lowers the pull seen from side n by W. **Our energy stays here (336) to the letter. Position n
   pays for the light it gets, out of its own face.**
+  *[Item 789, with 785: this was summed for two gravities held apart. Ours aren't (785 (1), 766): the README's energy
+  goes over, and position n needn't pay (`COIN-789.md`, `CHECK-OPEN3-784.md`, 1).]*
 - **With no glow, nothing balances the write.** Today our face glows what it takes in, and stays at E. At kappa = 0 it
   glows nothing. So over the write side 1's pull goes from E to E + W, with W = 0.8 to 1.5 E (6 to 15 with charges).
   Then either the throat grows with it, against 162's fixed size, or the horizon moves off the throat and the object

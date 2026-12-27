@@ -18,6 +18,8 @@ the README's energy. *Never-opened bridge*: the empty hole's own bridge between 
    What I had against it was that the law doesn't say how light goes on. If no light goes, there is nothing to say.
 2. **It fits what you ruled before, and the record already leans on it:** 1 and 5 ("from the seat"), 110, 111 (a), 336
    (our energy stays here) and 750. Position n's light, and what is built there, are its own.
+   *[Item 785: our energy goes over in an open corridor. The light and the matter there are its own still
+   (`ENERGY-785.md`).]*
 3. **No measurement of the light alone, at one side, can contradict you, or bear you out** (exact, Q6). A quantum that
    came over and one made there in the same state are the same state. They carry no label. **On an opened bridge or a
    coin the weights agree with you** (section 2).
@@ -52,6 +54,7 @@ the README's energy. *Never-opened bridge*: the empty hole's own bridge between 
 - **The neck and the bubble differ.** Their mouths weigh the same before and after, so nothing there pays. The README's E
   leaves our sheet and is on theirs afterwards (`ONEWAY-772.md`, 5). As they stand they go against 775 (1), as they do
   against 336. On the neck nobody far off would notice, since the two sheets share one gravity.
+  *[Item 785: against 336 no longer. With 775 (1): their kind of light, our amount of energy (787).]*
 - **What position n pays,** for a person's body (`BILL-734.md`): 1.8e19 to 2.3e19 J at the smallest ℓ, 5e17 to 7e17 J at
   the largest. That is 2.9 to 3.7, or 0.08 to 0.11, times the rest energy of 70 kg (Q7). It has to be in their mouth
   beforehand.
@@ -62,6 +65,7 @@ the README's energy. *Never-opened bridge*: the empty hole's own bridge between 
   there.
 - **Taken together your rulings ask for one thing:** the order goes over, no light goes, nothing that weighs goes (336,
   680), and position n supplies the energy (111, 775). By 190 the information is still energy, but theirs.
+  *[Item 785: the README's energy goes over; position n supplies the matter.]*
 - **There is such a thing in print,** and the record has met it once (`LIGHT-750.md`, 3): a message in which "no energy
   is transmitted from the sender to the receiver. Instead, the receiver has to supply" it (READ: Jonsson,
   Martín-Martínez and Kempf 2014). It is what a wave leaves behind it after its front has gone by. *Against it:* it
