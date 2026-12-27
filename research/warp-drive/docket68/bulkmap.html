@@ -1,0 +1,281 @@
+<title>Map of the bulk</title>
+<meta name="claude:search" content="A map of the eight-dimensional bulk of the warp-drive research: its 81 regions in 8 kinds, how each differs from its neighbours and why, and where our universe sits. You can tap any region, move down the depth with a slider, and count how many regions a bulk with more planes has. Charts, a 9 by 9 grid and a depth chart.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root { color-scheme: light; --bg: #f3f5f8; --surface: #ffffff; --sunk: #e6ebf3; --ink: #18202e; --muted: #55607a;
+  --rule: #cfd7e4; --line: #2f4f86; --us: #c2410c; --us-ink: #ffffff; --n: #1d7a5a; --deep: #14264a; --deep-ink: #eef3fb;
+  --h0: #12305f; --h1: #2f5a9c; --h2: #6f93c6; --h3: #a9c0df; --h4: #d5e0ef; --t0: #ffffff; --t3: #18202e; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg: #0f141d;
+  --surface: #161d29; --sunk: #1d2637; --ink: #e6eaf1; --muted: #a3aec1; --rule: #2f3a4e; --line: #8fb0e6; --us: #f08a4b;
+  --us-ink: #1a1008; --n: #5cc79e; --deep: #0a1020; --deep-ink: #e6eaf1; --h0: #b9d0f3; --h1: #86a9dc; --h2: #5579b0;
+  --h3: #344f7c; --h4: #223350; --t0: #0f1a2e; --t3: #e6eaf1; } }
+:root[data-theme="dark"] { color-scheme: dark; --bg: #0f141d;
+  --surface: #161d29; --sunk: #1d2637; --ink: #e6eaf1; --muted: #a3aec1; --rule: #2f3a4e; --line: #8fb0e6; --us: #f08a4b;
+  --us-ink: #1a1008; --n: #5cc79e; --deep: #0a1020; --deep-ink: #e6eaf1; --h0: #b9d0f3; --h1: #86a9dc; --h2: #5579b0;
+  --h3: #344f7c; --h4: #223350; --t0: #0f1a2e; --t3: #e6eaf1; }
+* { box-sizing: border-box; min-width: 0; }
+body { background: var(--bg); color: var(--ink); margin: 0; overflow-x: clip;
+  font: 16px/1.6 "IBM Plex Sans", "Segoe UI", Roboto, sans-serif; }
+.band { padding-block: clamp(26px, 4vw, 52px); padding-left: max(5vw, 16px, env(safe-area-inset-left, 0px));
+  padding-right: max(5vw, 16px, env(safe-area-inset-right, 0px)); }
+.band > * { max-width: 1120px; margin-inline: auto; }
+.alt { background: var(--surface); border-block: 1px solid var(--rule); }
+h1, h2, h3 { font-family: Archivo, "Helvetica Neue", Arial, sans-serif; line-height: 1.12; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(32px, 5vw, 50px); font-weight: 800; letter-spacing: -.015em; }
+h2 { font-size: clamp(23px, 3vw, 31px); font-weight: 800; }
+h3 { font-size: 18px; font-weight: 700; }
+p { margin: 10px 0 0; max-width: 68ch; }
+.lede { font-size: 18px; }
+.small { font-size: 14px; color: var(--muted); }
+.two { display: grid; gap: 28px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 900px) { .two { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 44px; } }
+.two.top { align-items: center; }
+svg { display: block; width: 100%; height: auto; }
+svg text { font-family: "IBM Plex Sans", "Segoe UI", sans-serif; fill: var(--ink); }
+.nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 18px 26px; margin-top: 22px; }
+.nums b { display: block; font: 800 34px/1.05 Archivo, Arial, sans-serif; font-variant-numeric: tabular-nums; }
+.nums span { font-size: 14px; color: var(--muted); display: block; line-height: 1.4; margin-top: 3px; }
+.us b { color: var(--us); }
+
+.gridwrap { max-width: 620px; }
+.g81 { display: grid; gap: 8px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 6px; }
+.blk { display: grid; gap: 2px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.blk button { aspect-ratio: 1; border: 0; padding: 0; border-radius: 3px; font: 600 14px/1 "IBM Plex Sans", sans-serif;
+  cursor: pointer; color: var(--t3); background: var(--h4); font-variant-numeric: tabular-nums; }
+.blk .d4 { background: var(--us); color: var(--us-ink); font-weight: 700; }
+.blk .d5 { background: var(--h0); color: var(--t0); } .blk .d6 { background: var(--h1); color: var(--t0); }
+.blk .d7 { background: var(--h3); } .blk .d8 { background: var(--h4); }
+.blk button.on { outline: 3px solid var(--ink); outline-offset: 1px; position: relative; z-index: 1; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--n); outline-offset: 2px; }
+.colh { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; font-size: 13px; color: var(--muted);
+  text-align: center; margin-top: 14px; }
+.rowh { font-size: 13px; color: var(--muted); grid-column: 1 / -1; margin: 4px 0 -4px; }
+.key { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; margin: 14px 0 0; padding: 0; list-style: none; }
+.key i { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 6px; }
+.card { background: var(--sunk); border-radius: 10px; padding: 18px 20px; }
+.card dl { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 5px 12px; margin: 12px 0 0; font-size: 15px; }
+.card dt { color: var(--muted); } .card dd { margin: 0; font-weight: 600; }
+
+table { border-collapse: collapse; width: 100%; font-size: 15px; margin-top: 16px; }
+th, td { text-align: left; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-size: 14px; color: var(--muted); font-weight: 600; }
+td { font-variant-numeric: tabular-nums; }
+tr.me td { color: var(--us); font-weight: 600; } tr.pn td { color: var(--n); font-weight: 600; }
+@media (max-width: 640px) { .stack thead { display: none; } .stack tr { display: grid; padding-block: 9px;
+  border-bottom: 1px solid var(--rule); } .stack td { border: 0; padding: 2px 0 2px 8.5em; position: relative; }
+  .stack td::before { content: attr(data-l); position: absolute; left: 0; width: 8em; color: var(--muted); font-weight: 400; } }
+
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 16px; }
+.steps label { font-size: 14px; color: var(--muted); display: block; }
+.steps input { width: 100%; font: 600 18px "IBM Plex Sans", sans-serif; padding: 9px 10px; border: 1px solid var(--rule);
+  border-radius: 8px; background: var(--bg); color: var(--ink); min-height: 44px; margin-top: 4px; }
+input[type=range] { width: 100%; accent-color: var(--us); height: 44px; }
+
+.sound { display: grid; grid-template-columns: 74px repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
+.lane { position: relative; height: 900px; border-radius: 8px; overflow: hidden; background: var(--surface); border: 1px solid var(--rule); }
+.lane div { position: absolute; left: 0; right: 0; padding: 2px 10px; font-size: 14px; line-height: 1.3; overflow: hidden; }
+.lane b { display: block; font-weight: 600; } .lane span { font-size: 13px; }
+.ruler { position: relative; height: 900px; font-size: 13px; color: var(--muted); }
+.ruler span { position: absolute; right: 0; transform: translateY(-50%); text-align: right; line-height: 1.15; }
+.lh { font-size: 14px; font-weight: 600; }
+@media (min-width: 760px) { .sound { grid-template-columns: 150px repeat(2, minmax(0, 1fr)); gap: 14px; } }
+ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain li { margin: 7px 0; }
+</style>
+
+<section class="band"><div class="two top">
+  <div>
+    <h1>Map of the bulk</h1>
+    <p class="lede">The bulk has four sheets that cross: our plane and three walls. A region is told by which of them hold
+      it. We sit where all four hold, at the top of the hill. Every way out from here is down.</p>
+    <div class="nums">
+      <div><b>81</b><span>regions round one universe, in 8 kinds</span></div>
+      <div class="us"><b>1</b><span>of our kind: us. All the other 80 touch it</span></div>
+      <div><b>135</b><span>regions once position n's plane is there, as the corridor needs</span></div>
+      <div><b>16</b><span>regions each further universe brings, in a bulk without end</span></div>
+    </div>
+    <p class="small">A first map, for understanding. A second reader is checking it now.</p>
+  </div>
+  <figure style="margin:0">
+    <svg id="hill" viewBox="0 0 520 540" role="img" aria-label="Strength of gravity round our place, seen in two of the four hidden directions. It is strongest where our plane and a wall cross, and falls off every way."></svg>
+    <figcaption class="small">Two of the four hidden directions, drawn by a ruler. The lines join places where gravity is
+      a half, a quarter, a tenth and a hundredth of ours. Down the page: the depth, in steps of 0.67 nm to 10.6 µm. Across:
+      along a wall, in steps of 10⁻²⁶ to 10⁻²⁴ m, some 16 to 19 powers of ten shorter.</figcaption>
+  </figure>
+</div></section>
+
+<section class="band alt"><div>
+  <h2>What makes one region differ from the next</h2>
+  <p>The bulk pulls inward everywhere by the same amount. Each sheet pushes back, and cancels just the part of that pull
+    that lies along its own direction. It also shuts that direction. So with each sheet that holds a region, one direction
+    closes and one part of the pull goes. Where all four hold, only the dark energy is left.</p>
+  <p>Tap a region. The number is how many directions are open in it.</p>
+  <div class="two" style="margin-top:20px">
+    <div class="gridwrap">
+      <div class="colh"><span>one side of wall 2</span><span>on wall 2</span><span>other side of wall 2</span></div>
+      <div class="g81" id="g81"></div>
+      <p class="small">In each block of nine, up and down goes across wall 1, left and right across wall 3.</p>
+      <ul class="key">
+        <li><i style="background:var(--us)"></i>4: our universe</li><li><i style="background:var(--h0)"></i>5</li>
+        <li><i style="background:var(--h1)"></i>6</li><li><i style="background:var(--h3)"></i>7</li>
+        <li><i style="background:var(--h4);border:1px solid var(--rule)"></i>8: the open rooms</li>
+      </ul>
+    </div>
+    <div class="card" id="info" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="band"><div>
+  <h2>The eight kinds</h2>
+  <table class="stack" id="kinds"><thead><tr><th>Held by</th><th>Open directions</th><th>How many</th><th>What it is</th></tr></thead><tbody></tbody></table>
+  <p>The regions form a closed index: four coordinates, three values each, all 81 filled and none missing. Each region
+    outside ours still runs on without end.</p>
+</div></section>
+
+<section class="band alt"><div class="two">
+  <div>
+    <h2>How many should there be?</h2>
+    <p>81 is the least that a universe like ours can have: four hidden directions, and one sheet to hold each. That is the
+      shape as you adopted it, and ours is the only universe in it.</p>
+    <p>Your rulings ask for more. A second plane exists, and position n is on it. That makes at least 135.</p>
+    <p>Closing the bulk on all sides turns it inside out. Sixteen rooms round one universe become sixteen universes round one
+      room, and the count stays 81. Flat sheets that all push outward probably can't stand like that, so it is only a count.</p>
+  </div>
+  <div class="card">
+    <h3>Count it for any bulk</h3>
+    <div class="steps">
+      <label for="n1">Planes like ours<input id="n1" type="number" min="1" max="99" value="2"></label>
+      <label for="n2">Walls, first direction<input id="n2" type="number" min="1" max="99" value="1"></label>
+      <label for="n3">Walls, second<input id="n3" type="number" min="1" max="99" value="1"></label>
+      <label for="n4">Walls, third<input id="n4" type="number" min="1" max="99" value="1"></label>
+    </div>
+    <div class="nums"><div><b id="oreg">135</b><span>regions</span></div><div class="us"><b id="opl">2</b><span>places for a universe</span></div>
+      <div><b id="orm">24</b><span>open rooms</span></div></div>
+    <p class="small">1, 1, 1, 1 is the shape as adopted. 3, 3, 3, 3 has a neighbour on every side: 2,401 regions and 81 places.</p>
+  </div>
+</div></section>
+
+<section class="band"><div>
+  <h2>What changes as you go down</h2>
+  <p>Inside a region only one number changes. By their own metre, a universe further down has weaker gravity, a shorter
+    Planck length and slower light. The Planck beat stays the same, counted by the clock that the whole bulk shares.</p>
+  <label for="dep" class="small" style="display:block;margin-top:14px">How far down our depth: <b id="dl"></b></label>
+  <input id="dep" type="range" min="0" max="5000" step="1" value="347">
+  <div class="nums" id="rd"></div>
+  <p class="small">By one shared metre light is alike everywhere, and by its own clock every universe finds our light speed.</p>
+</div></section>
+
+<section class="band alt"><div>
+  <h2>The depth, sounded</h2>
+  <p>The region the corridor lies in, from our plane down to the bulk's own face. We know its scale only to lie between two
+    ends, so there are two soundings. Each step down the ruler is a power of ten.</p>
+  <div class="sound">
+    <div class="lh"></div><div class="lh">Smallest: 0.67 nm</div><div class="lh">Largest: 10.6 µm</div>
+    <div class="ruler" id="ruler"></div><div class="lane" id="l0"></div><div class="lane" id="l1"></div>
+  </div>
+  <p class="small">The thin band above the corridor's stretch is the walls' reach, where gravity runs in all eight directions.
+    The foot lies between 29 and 55 nm, or between 0.41 and 0.77 mm: nearest with the most heat the sky allows the bulk,
+    farthest with dark energy alone. We calculate nothing past it, as you ruled.</p>
+</div></section>
+
+<section class="band"><div class="two">
+  <div>
+    <h2>Where your places sit</h2>
+    <table class="stack" id="pl"><thead><tr><th>Place</th><th>Where on the map</th></tr></thead><tbody></tbody></table>
+  </div>
+  <div>
+    <h2>What goes against it</h2>
+    <ul class="plain">
+      <li>The shape as adopted holds one universe, ours. Every other place needs a further sheet, and we don't know what
+        makes or holds one.</li>
+      <li>The 16 open rooms hold the same energy. By your rule that a cell is its energy conditions they are one kind, not
+        sixteen. They differ only in side, half of them as mirror images.</li>
+      <li>Along the walls half of gravity goes within about one of the bulk's own grains, so borders there are smeared.</li>
+      <li>That there are three walls, at right angles, in a still bulk, is taken from the shape, not shown.</li>
+      <li>Blank so far: what holds a second sheet, how the leak fields lie along the walls, and what is past the foot.</li>
+    </ul>
+  </div>
+</div></section>
+
+<script>{
+const $ = i => document.getElementById(i), sup = n => String(n).replace(/./g, c => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c] || '⁻');
+const E = Math.exp, L = Math.log;
+/* the hill: contour of gravity g is e^s + e^t = 1 + g^(-1/2), s and t by ruler in reaches */
+{ const W = 520, X = 260, Y = 262, U = 98, R = 2.45, B = [[.01, 'var(--h3)'], [.1, 'var(--h2)'], [.25, 'var(--h1)'], [.5, 'var(--h0)']];
+  const path = g => { const m = L(1 / Math.sqrt(g)), q = []; const N = 40;
+    for (let i = 0; i <= N; i++) { const s = m * Math.sin(Math.PI / 2 * i / N); q.push([s, L(1 + 1 / Math.sqrt(g) - E(s))]); }
+    const all = [...q, ...q.slice(0, -1).reverse().map(([a, b]) => [a, -b]), ...q.slice(1).map(([a, b]) => [-a, -b]), ...q.slice(0, -1).reverse().map(([a, b]) => [-a, b])];
+    return 'M' + all.map(([a, b]) => (X + a * U).toFixed(1) + ' ' + (Y + b * U).toFixed(1)).join('L') + 'Z'; };
+  const r = R * U, m = g => L(1 / Math.sqrt(g)) * U;
+  let h = `<rect x="${X - r}" y="${Y - r}" width="${2 * r}" height="${2 * r}" rx="10" fill="var(--h4)"/>`;
+  for (const [g, c] of B) h += `<path d="${path(g)}" fill="${c}" stroke="var(--bg)" stroke-width="1.5"/>`;
+  h += `<path d="M${X - r} ${Y}H${X + r}" stroke="var(--us)" stroke-width="3"/><path d="M${X} ${Y - r}V${Y + r}" stroke="var(--ink)" stroke-width="3" opacity=".75"/>`;
+  h += `<circle cx="${X}" cy="${Y}" r="11" fill="var(--us)" stroke="var(--bg)" stroke-width="3"/>`;
+  const t = (x, y, s, a = 'start', f = 'var(--ink)', w = 600, z = 14) => `<text x="${x}" y="${y}" text-anchor="${a}" style="fill:${f};font-weight:${w};font-size:${z}px">${s}</text>`;
+  h += t(X - 15, Y + 27, 'us', 'end', 'var(--t0)', 700, 17);
+  h += t(X - r + 8, Y - 8, 'our plane', 'start', 'var(--t3)') + t(X + 8, Y - r + 20, 'a wall', 'start', 'var(--t3)');
+  for (const [g, s, f] of [[.5, '½', 't0'], [.25, '¼', 't0'], [.1, '1/10', 't0'], [.01, '1/100', 't3']]) h += t(X + m(g) - 5, Y - 8, s, 'end', 'var(--' + f + ')');
+  const dy = Y + .3466 * U; h += `<path d="M${X + 5} ${dy + 3}L${X + 126} ${Y + 1.68 * U}" stroke="var(--t3)" stroke-width="1.2"/><circle cx="${X}" cy="${dy}" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>`;
+  h += t(X + 232, Y + 1.68 * U + 17, 'half our gravity:', 'end', 'var(--t3)') + t(X + 232, Y + 1.68 * U + 34, 'd(n) could lie here', 'end', 'var(--t3)', 400);
+  h += `<path d="M${X - 9} ${Y - 9}L${X - 126} ${Y - 1.66 * U}" stroke="var(--t3)" stroke-width="1.2"/>`;
+  h += t(X - 232, Y - 1.66 * U - 24, "position n's plane:", 'start', 'var(--t3)') + t(X - 232, Y - 1.66 * U - 7, 'too near to draw', 'start', 'var(--t3)', 400);
+  for (const [a, b] of [[-1, 1], [1, -1], [-1, -1], [1, 1]]) h += t(X + a * (r - 10), Y + b * (r - 12) + (b < 0 ? 10 : 0), 'open room', a < 0 ? 'start' : 'end', 'var(--t3)', 400, 13);
+  $('hill').innerHTML = h; }
+
+/* the 81 regions */
+const nm = ['our plane', 'wall 1', 'wall 2', 'wall 3'], side = v => v < 0 ? 'one side' : 'the other side';
+const kind = p => { const off = p[0] ? 1 : 0, k = p.slice(1).filter(x => x).length; return [off, k]; };
+const KN = { '00': 'our universe', '10': 'the depth: the corridor\'s region', '01': 'our plane, out along one wall\'s direction', '02': 'our plane, off two walls', '11': 'the depth, off one wall', '03': 'our plane, off all three walls', '12': 'off our plane and two walls', '13': 'an open room, held by nothing' };
+const CT = { '00': 1, '10': 2, '01': 6, '02': 12, '11': 12, '03': 8, '12': 24, '13': 16 };
+const show = (p, el) => { document.querySelectorAll('.blk .on').forEach(b => b.classList.remove('on')); el.classList.add('on');
+  const [o, k] = kind(p), key = '' + o + k, held = nm.filter((_, i) => !p[i]), off = nm.map((n, i) => p[i] ? side(p[i]) + ' of ' + n : '').filter(Boolean);
+  const bend = [o ? '1/ℓ²' : '', k ? (k > 1 ? k : 1) + '/a²' : ''].filter(Boolean).join(' + ');
+  const mir = o + k === 4 ? (p.filter(x => x < 0).length % 2 ? 'a mirror image of our reference room' : 'the same hand as our reference room') : '';
+  const rows = [['Held by', held.join(', ') || 'no sheet'], ['It lies', off.join('; ') || 'on all four'], ['Open directions', 4 + o + k],
+    ['Its own inward bend', bend || 'nought, but for dark energy'], ['Regions of its kind', CT[key]], ['Next to it', (2 * (4 - o - k) + o + k) + ' regions one step away'], ...(mir ? [['Hand', mir]] : [])];
+  $('info').innerHTML = `<h3>${KN[key][0].toUpperCase() + KN[key].slice(1)}</h3><dl>` + rows.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('') + '</dl><p class="small">ℓ is the depth of our plane\'s hold, a the reach of a wall. A step goes on to one sheet or off one.</p>'; };
+const G = $('g81'), V = [-1, 0, 1], rn = ['One side of our plane', 'On our plane', 'The other side of our plane'];
+for (const d of V) { const h = document.createElement('div'); h.className = 'rowh'; h.textContent = rn[d + 1]; G.append(h);
+  for (const w2 of V) { const b = document.createElement('div'); b.className = 'blk';
+    for (const w1 of V) for (const w3 of V) { const p = [d, w1, w2, w3], [o, k] = kind(p), e = document.createElement('button');
+      e.type = 'button'; e.className = 'd' + (4 + o + k); e.textContent = o + k ? 4 + o + k : 'us'; e.setAttribute('aria-label', KN['' + o + k] + ', ' + (4 + o + k) + ' open directions');
+      e.onclick = () => show(p, e); b.append(e); if (!o && !k) queueMicrotask(() => show(p, e)); }
+    G.append(b); } }
+
+const fill = (id, rows, cls) => { const hd = [...$(id).tHead.rows[0].cells].map(c => c.textContent);
+  $(id).tBodies[0].innerHTML = rows.map(r => `<tr class="${r.c || ''}">` + r.d.map((x, i) => `<td data-l="${hd[i]}">${x}</td>`).join('') + '</tr>').join(''); };
+fill('kinds', [
+  { c: 'me', d: ['our plane and 3 walls', 4, 1, 'our universe, the summit'] },
+  { c: 'pn', d: ['3 walls', 5, 2, 'the depth, one way and the other: the corridor runs here'] },
+  { d: ['our plane and 2 walls', 5, 6, 'our own plane, out along a wall\'s direction'] },
+  { d: ['our plane and 1 wall', 6, 12, 'our plane, off two walls'] },
+  { d: ['2 walls', 6, 12, 'the depth, off one wall'] },
+  { d: ['our plane alone', 7, 8, 'our plane, off all walls'] },
+  { d: ['1 wall', 7, 24, 'the depth, off two walls'] },
+  { d: ['no sheet', 8, 16, 'the open rooms: 8 of one hand, 8 mirror images'] }]);
+fill('pl', [
+  { c: 'me', d: ['x(n), ours', 'the summit, where all four sheets cross'] },
+  { c: 'pn', d: ['c(n), or any position n for the corridor', 'one step into the depth and on to the next plane, 1.7 × 10⁻¹⁷ to 4.2 × 10⁻¹⁶ m away at most. Gravity, Planck length and light are ours there'] },
+  { d: ['d(n), half our gravity', '0.35 of the way into the depth (0.23 nm to 3.7 µm), or about one grain along a wall. Its Planck length and light are 0.71 of ours'] },
+  { d: ['y(n), e(n), b(n)', 'weak light isn\'t a matter of depth. They need planes with a push of their own'] },
+  { d: ['a(n), z(n)', 'nothing in a region fixes them, so any place would do'] }]);
+
+const cnt = () => { const n = [1, 2, 3, 4].map(i => Math.max(1, Math.min(99, Math.round(+$('n' + i).value) || 1))), f = g => n.reduce((a, x) => a * g(x), 1).toLocaleString('en-US');
+  $('oreg').textContent = f(x => 2 * x + 1); $('opl').textContent = f(x => x); $('orm').textContent = f(x => x + 1); };
+[1, 2, 3, 4].forEach(i => $('n' + i).addEventListener('input', cnt)); cnt();
+
+const len = m => { const u = [[1e-3, 'mm'], [1e-6, 'µm'], [1e-10, 'nm'], [1e-13, 'pm']]; for (const [k, n] of u) if (m >= k * .995) return +(m / (n === 'nm' ? 1e-9 : n === 'pm' ? 1e-12 : k)).toPrecision(2) + ' ' + n; return m ? m.toExponential(1) : '0'; };
+const pct = x => x > .995 ? '1' : x < .01 ? '1/' + Math.round(1 / x).toLocaleString('en-US') : x.toFixed(2);
+const dep = () => { const s = +$('dep').value / 1000, k = E(-s);
+  $('dl').textContent = s ? `${s.toFixed(2)} of its scale, ${len(s * .667e-9)} to ${len(s * 10.607e-6)}` : 'at our place';
+  $('rd').innerHTML = [[pct(k * k), 'of our gravity'], [pct(k), 'of our Planck length'], [pct(k), 'of our light speed, by their metre and the shared beat'], ['1', 'Planck beat, the same for all'], ['× ' + E(s).toFixed(2), 'what one amount of energy counts for there']].map(([a, b]) => `<div><b>${a}</b><span>${b}</span></div>`).join(''); };
+$('dep').addEventListener('input', dep); dep();
+
+/* the soundings: log ruler */
+const T = -27, Bm = -2.1, H = 900, y = m => (Math.log10(m) - T) / (Bm - T) * H;
+const Z = [[[1e-27, 4.9e-27, '', '', 'h4', 't3'], [4.9e-27, 1e-26, '', '', 'h3', 't3'], [1e-26, 1.7e-17, 'The corridor\'s stretch', 'gravity as ours; the hole and position n\'s plane lie within 1.7 × 10⁻¹⁷ m', 'n', 't0'], [1.7e-17, 6.67e-10, 'The upper slope', 'gravity falls from ours to a seventh; half of it is at 0.23 nm', 'h1', 't0'], [6.67e-10, 2.9e-8, 'The lower slope', 'to nought', 'h0', 't0'], [2.9e-8, 5.5e-8, '', '', 'deep', 'deep-ink'], [5.5e-8, 8e-3, '', 'The dark line is the foot: the bulk\'s own face, one for all places. Past it nothing is drawn.', 'surface', 'muted']],
+  [[1e-27, 1.2e-25, 'Under the bulk\'s grain', '', 'h4', 't3'], [1.2e-25, 4e-25, '', '', 'h3', 't3'], [4e-25, 4.2e-16, 'The corridor\'s stretch', 'gravity as ours; the hole and position n\'s plane lie within 4.2 × 10⁻¹⁶ m', 'n', 't0'], [4.2e-16, 1.06e-5, 'The upper slope', 'gravity falls from ours to a seventh; half of it is at 3.7 µm', 'h1', 't0'], [1.06e-5, 4.1e-4, 'The lower slope', 'to nought', 'h0', 't0'], [4.1e-4, 7.7e-4, '', '', 'deep', 'deep-ink'], [7.7e-4, 8e-3, '', 'The dark line is the foot.', 'surface', 'muted']]];
+Z.forEach((z, i) => $('l' + i).innerHTML = z.map(([a, b, n, s, c, f]) => `<div style="top:${y(a).toFixed(1)}px;height:${(y(b) - y(a) - 1).toFixed(1)}px;background:var(--${c});color:var(--${c === 'n' ? 'us-ink' : f})">${n ? `<b>${n}</b>` : ''}${s ? `<span>${s}</span>` : ''}</div>`).join(''));
+$('ruler').innerHTML = [[-26, ''], [-24, ''], [-22, ''], [-20, ''], [-18, ''], [-16, ''], [-15, 'a proton'], [-12, ''], [-10, 'an atom'], [-8, ''], [-7, 'a virus'], [-4, 'a hair'], [-3, '1 mm']].map(([e, n]) => `<span style="top:${y(10 ** e).toFixed(1)}px">${n ? n + (e === -3 ? '' : ',<br>') : ''}${e === -3 ? '' : '10' + sup(e) + ' m'}</span>`).join('');
+}</script>
