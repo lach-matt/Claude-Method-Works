@@ -4,12 +4,14 @@ Script: `lemmas/kinds_802.py` (12 checks, 12 mutants, all caught, 1 s). Table: `
 papers opened. *Coupled sides, reading, quiet states: closed here.* **Words.** *Hole*: radius a, 8.5e-18 or 2.1e-16 m;
 it weighs E, 172 or 6.6 kg. *Clock*: 2.8e-26 or 7.0e-25 s. *Depth*: the bulk off our plane, squeezed e-fold for each l.
 *Face*: a one-way edge. *Bridge*: two holes of the bulk, at P1 and Pn, whose faces are one. *Shift*: how many clocks
-later it lets things out. READ: in the record or the paper named. **The answer.** *It needn't be another kind.* The
-bridge black at P1 and white at Pn (774) can have both ends in our universe, at any distance, and as an object it is the
-one of 798. *One plane makes four things easier:* one bulk is enough, no loops in time, no gap in values, books that
-close. *It makes three harder:* the 4 E below nought are owed in full, the ends can't share one weight, and a mouth of
-weight E has to wait at Pn. *(C1)* **No kind in print fits by itself.** The one-way bridge and the door come nearest:
-they lack one size that fits the books, a holder, a side that stays clear for a write.
+later it lets things out. READ: in the record or the paper named.
+
+**The answer.** *It needn't be another kind.* The bridge black at P1 and white at Pn (774) can have both ends in our
+universe, at any distance, and as an object it is the one of 798. *One plane makes four things easier:* one bulk is
+enough, no loops in time, no gap in values, books that close. *It makes three harder:* the 4 E below nought are owed in
+full, the ends can't share one weight, and a mouth of weight E has to wait at Pn. *(C1)* **No kind in print fits by
+itself.** The one-way bridge and the door come nearest: they lack one size that fits the books, a holder, a side that
+stays clear for a write.
 ## 0. What goes against us, first
 1. **Time can't be turned at the join** (exact, K4, K10). Both ends keep our one clock. Turned, both would swallow by
    it, nothing would come out, and the universe would have no before and after. *So the bill is −4 E.*

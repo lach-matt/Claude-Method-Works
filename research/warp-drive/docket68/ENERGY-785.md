@@ -21,6 +21,9 @@ seen from the side (789) and both skies share one gravity.** Only the rows' hole
 ## 0. What goes against us, first
 1. **The copy doesn't need E for its rest energy** (exact by count, B8). Position n's 4.2e28 nucleons bring it. That
    goes against the reason you gave at 785 (2), and not against the ruling.
+   *[Item 798: in the one object of `CORE-792.md`, 4.3, the hole weighs E once and stands midway; where E comes to on
+   their side while the README is still on its way is the gap the pages of 793 to 798 end on (`ONE-798.md`,
+   `CHECK-ONE-798.md`).]*
 2. **All but a trace of E is left over at position n, beside the copy** (computed, B9, B14): 1.5e19 or 6.1e17 J, 3,700
    or 146 megatons. One degree of warmth in the copy takes 1.6e-14 or 4e-13 of it. *The danger moves to their end.*
 3. **E is no longer a loan.** On the rows' hole it comes back as glow. Now it is spent, and nothing in the record

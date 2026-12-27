@@ -52,6 +52,9 @@ hole. It has no README, no bulk and no entanglement in it.
 - For the light that crosses, the kick counts as −4 M c² in four dimensions, and as **−4 E** in the bulk. That isn't a
   weight read from afar: each mouth still weighs +E there. A rounded join never costs less: over a tenth of the README's
   size some −4.5 E, over a thousandth −4.004 E (`CHECK-772.md`, F10).
+  *[Items 793 to 795: if both skies' clocks count up at one rate. If time turns at the join, as M has it at 793, the
+  join is empty and owes nothing; then the README comes out by their clock and the last part comes first
+  (`CHECK-LIT-793.md`, 2; `CLOCKS-795.md`).]*
 - That is the record's own bill (741's one face; `WORM-736.tsv` ER-NULL). So the paper doesn't give us the missing
   piece. It shows where the piece sits. A bridge with one face needs it. The neck of `LACK-769.md` needs nothing below
   nought, but it is open both ways.
@@ -64,6 +67,8 @@ below it, the still shape has no source at the surface, in the bulk too (exact, 
 back. But the README's light doesn't meet the surface at any finite time by that clock (P7), and there its sphere still
 has to turn. So the bill isn't gone; it is out of that picture's sight. The paper itself calls what it finds "strange":
 from outside, a body falling here and its opposite, "an antiparticle", falling there, both reach the surface together.
+*[Item 793: read the last part so: the shape is free of the bill; it is what a passage costs whoever's own clock runs
+on (`CHECK-LIT-793.md`, C8).]*
 
 **A place that isn't there** (Horowitz, hep-th/9109030, READ whole; Dimaschko, 2606.08022, READ, pp. 1 to 9; Klinkhamer's
 hole, `WORM-736.tsv` DEFECT). This is the nearest thing in print to your 769, "not a place, but a lack of a place".

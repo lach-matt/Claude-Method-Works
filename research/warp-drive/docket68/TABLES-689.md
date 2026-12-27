@@ -40,6 +40,10 @@ well as lead does and doesn't decay in ten billion years.
 | 0.4 | the first 68 |
 | **0.31** | **all 120** |
 
+*[Item 800: `three_tables.py`, `steady`, adds light's part of neutron less proton with the wrong sign (three readers;
+`CHECK-PLANCK-803.md`). Turned right, the counts above read 18, 54, 66 and 117, and all 120 last at 0.305. At 0.31
+only 237, 239 and 240 fail. The script stays as it was run.]*
+
 Splitting decides it. Alpha decay alone would allow 0.6, and the electrons 0.7. The agent that hadn't seen my work got
 0.306 and 0.325 from two other formulas. If it's enough that an element outlives ten billion years without being as
 firm as lead, about 0.41 would do, but that figure is rough.

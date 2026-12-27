@@ -63,6 +63,9 @@ colour and isotope is the same. Our README can be written there letter for lette
 **What is different is the sky (READ by an agent; my arithmetic).** A star like the Sun would be about 16 times dimmer
 and last about 16 times as long. The heaviest dead star would be 4 Suns and not 1.4. The same planet would pull half as
 hard. And the Big Bang would leave about 19 percent helium and not 25.
+*[Item 800: this d(n) lies in a bulk of its own, or along a wall. Side by side with us in one bulk both planes read
+one gravity, so half of ours can't be had there. If all matter there weighs 0.71 of ours, it is d(n) again, right
+beside us (`places800/compare/COMPARE-800.md`, 1).]*
 
 **One condition.** The separate field's mass has to go with d(n)'s own ℓ. With our mass it would run away there
 (656, section 3).
@@ -86,6 +89,8 @@ balance together", which "often ... appear as reflections of each other".
 amounts. So either c(n) is our own cell, and holds our own antimatter, or a turned sign counts. That is the same
 question as the other side of our plane, where two signs are turned and nothing else (684, 687). Whichever way you
 rule, it settles both.
+*[Settled at 694: a turned sign makes another cell, so c(n) is a cell of its own. What its people see when a README
+arrives: `CASE-795.md`.]*
 
 **The README** needs one change: every element's number turned. The program that writes it takes no number below nought
 today. The body it makes is the same in every way, as long as it never meets ours. To match exactly it has to be made
@@ -102,6 +107,9 @@ as its mirror image too, left for right.
 **So the electron's charge has to be half (computed, exact).** Then every atom is neutral again, and it's one we know:
 **element n of a(n) is our element 2n**, made with light a quarter as strong. Every pull and push agrees, so its
 molecules are those of element 2n as well, four times the size and bound a sixteenth as firmly.
+*[Items 800 and 803: our magnetic line is then half a line for that electron, which isn't allowed. It mends if the
+electron keeps our one step, the proton has two, and light is a quarter as strong: every pull is the same, to the
+digit. Hydrogen is missing because every atom was doubled (`places800/a/A-800.md`, `CHECK-PLANCK-803.md`, 5).]*
 
 **What that loses.** a(n) has the even elements only. Element 1 behaves as helium, 6 as magnesium, 7 as silicon and 8
 as sulphur. No atom has an odd electron, so nothing in it does what hydrogen does. Of a body's atoms 64 in 100 have an
@@ -114,6 +122,7 @@ part in 10²¹.
 ## 5. b(n): elements 241 to 360
 
 - **Light at 0.20 of ours keeps all 120.** Splitting decides it again.
+  *[Item 800: with the sign in `three_tables.py` turned right, 0.195 to 0.198. See `TABLES-689.md`, 2.]*
 - **It's the first stretch of 120 with no new kind of orbit.** Ours begins four kinds, y(n) two, b(n) none. The next
   would begin at 365.
 - **Its shells fill by the plain rule** but for 6 of the 120 places: the end of 6h, then 7g, 8f, 9d, 10p, 11s, 7h, 8g,
@@ -127,6 +136,8 @@ part in 10²¹.
 **This is the larger index you spoke of at 689.** Light at 0.31 keeps all of them (computed). That is y(n)'s own amount,
 and nothing that keeps 121 to 240 lets go of 1 to 120. So by 687 y(n) isn't a universe beside e(n). It is e(n)'s second
 half.
+*[Item 800: 0.305, with the sign in `three_tables.py` turned right. Beside us, with one gravity, it would be some 1.3
+billion years old by its own slow beats (`places800/compare/COMPARE-800.md`).]*
 
 **It can hold our README as written.** It has our elements 1 to 120 under their own names. With weaker light an atom
 keeps its shape and changes its size. Hogan (READ) says of DNA that it "would remain almost the same, it would just

@@ -122,6 +122,8 @@ is one exact pairing. In print that pairing is the rare case and has to be kept.
   more: "then all the universes must have the same speed of light." [2601.21206] *By us:* that last line is your 328,
   one light cone. It doesn't break 684's exact part. Their pieces meet at one sheet and share what gravity it has.
   None holds a gravity of its own by bending away from it.
+  *[Item 804: the paper asks that only *if* the speeds at the join must agree. Its case is waves on strings of unlike
+  make, tied at a knot, in one direction of space, and it leaves the other case open (`CHECK-LIT-804.md`, C8).]*
 - *Not found:* two disjoint universes with different G or ℓ and the shared part worked out.
 
 **Born in pairs: the plainest way in print for gravity to make the sharing. (new)** Treat the equation of a whole

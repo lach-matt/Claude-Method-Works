@@ -28,6 +28,8 @@ neither does the README get through the face.
 5. **It isn't a diamagnet** (C3, C10). Only a *cold* hole shuts lines out. The tube's lines could keep cold a hole of
    1e-8 or 2e-11 a, 21 or 0.03 smallest lengths. One of 0.3 a is as warm as if it had none.
 6. **At the face the README stops** (exact). By our clocks it never gets there. By its own it goes in and ends inside.
+   *[Items 793 to 802: what it would take to come out is worked in `QB-793.md`, `NEAR-793.md`, `FACE-793.md`,
+   `SKIN-797.md` and `ONE-798.md`: a turn just outside the face that also turns the clocks, or 4 E below nought.]*
 7. **An everlasting hole has no beginning.** A made one has matter in it and no white face (READ, 736).
 ## 1. Black and white at once: where, and what is nought there (exact, C1)
 | | meeting sphere, warm | exactly cold | Popławski's surface (READ, 774) |
