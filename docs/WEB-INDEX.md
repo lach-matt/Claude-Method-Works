@@ -238,7 +238,9 @@ what it said before as `was`, which the root plate and Help print under it.
   - the Z > 108 boundary, which is where NIST's neutral ground levels stop, not "where measurement
     does";
   - the B column's overloads: the 25 floats are the range of each series' quantum defects
-    (`tools/seriesdefect.py`, 25 of 25), and the 3,504 rows at Z = 119–120 hold a bare 0;
+    (`tools/seriesdefect.py`, 25 of 25), and the 3,504 rows at Z = 119–120, a bare 0 in the file as
+    built, are filled since 2026-12-27 by the index's own equation (`tools/fill119.py`), each row's
+    plate saying so;
   - the equation's domain, which is now stated on every channel and plate (`domain`, `DERIVED`) and
     reproduces registers 1192–1193;
   - the limit kind, whose printed limits are now shown in cm⁻¹;

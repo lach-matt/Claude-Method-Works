@@ -49,6 +49,16 @@ equation (register 1205) turns on is the channel's SHAPE:
 
         209 cells, K0 -- closes NOTHING, cell (0, 16, 24)
 
+    [2026-12-27, item 775.  The 3,504 rows of elements 119 and 120 were a bare 0
+    in the table as built, in B as in delta, and have since been filled by the
+    index's own equation (tools/fill119.py).  TWENTY OF THE 209 SHAPES EXISTED
+    ONLY AS THOSE BLANKS: an s channel with a bound of nought and three to eight
+    spins unpaired, and the like.  On the filled rows the index has 191 shapes,
+    K0, cell (0, 15, 21).  This file still reads the table AS BUILT, because the
+    209 is what the register, the counts of ghosts.py and predict.py and a
+    released paper hold; `filled_index()` is the other.  Which one is seated is
+    M's to say.]
+
 ===============================================================================
 2. TWENTY-FIVE ROWS CARRY A DECIMAL WHERE AN INTEGER BELONGS
 ===============================================================================
@@ -150,8 +160,14 @@ _ROWS = {}
 def _spectra():
     global _SP
     if _SP is None:
-        _SP = _pop.Spectra(_pop.DEFAULT_SPECTRA)
+        _SP = _pop.Spectra(_pop.DEFAULT_SPECTRA, filled=None)     # as built: see section 1's note
     return _SP
+
+
+def filled_index():
+    """The channel shapes with the rows of elements 119 and 120 filled (item 775)."""
+    return frozenset((_int(r["l"]), _int(r["B"]), _int(r["mult"]))
+                     for r in _pop.Spectra(_pop.DEFAULT_SPECTRA).rows if _int(r["B"]) is not None)
 
 
 def _int(v):
@@ -336,6 +352,12 @@ def selftest():
     chk("which is K0", mi.K(X), 0)
     chk("its cell on the admissible chart", mi.cell(X), (0, 16, 24))
     chk("Dilworth holds", len(X) <= mi.height(X) * mi.width(X), True)
+
+    # ---- the same index once elements 119 and 120 are filled (item 775)
+    F = filled_index()
+    chk("filled: shapes, channel, cell", (len(F), mi.K(F), mi.cell(F)), (191, 0, (0, 15, 21)))
+    chk("filled: shapes that were only blanks, and new ones", (len(X - F), len(F - X)), (20, 2))
+    chk("filled: every shape lost has a bound of nought", {b for _l, b, _m in X - F}, {0})
 
     # ---- THE DATA FAULT, and it is in the best rows
     bad = malformed()

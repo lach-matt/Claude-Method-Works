@@ -194,7 +194,8 @@ the site shows that B with the CSV's beside it, every disagreement (1,104 rows) 
 | --- | ---: | --- | --- |
 | `bound` | 101,303 | the Pauli bound on the aufbau table | `READ` |
 | `range` | 25 | the **range** (max − min) of the series' quantum defects, whose median is the row's δ | `RECOVERED` |
-| `zero` | 3,504 | 0 in every row of Z = 119 and 120: the bound on neither table | `READ` |
+| `zero` | 3,504 | 0 in every row of Z = 119 and 120 of the Drive mirror: the bound on neither table | `READ` |
+| `filled` | the same 3,504 | those rows since 2026-12-27: the index's own equation and bound (`tools/fill119.py`) | `RECOVERED` |
 
 The 25 are the measured rows of the 2026-08-14 NIST fetch. Until 2026-10-17 they were described as
 "a dispersion of the median defect", which was never measured. `tools/seriesdefect.py` measures it.
@@ -279,7 +280,8 @@ the recovered ramp at all three ℓ; the hydrogenic channel returning **exactly*
 bound at He I and Be I; §7.1's seven constraints firing and failing where they should; and the
 equation reproducing the computed column under both configuration tables. Since 2026-10-17 also:
 n₀'s reading reproducing all 101,303 integer B values on the aufbau table, with the other reading
-held below 90 %; the B column's three readings counted (101,303 / 25 / 3,504); the nine neutral
+held below 90 %; the B column's readings counted (101,303 / 25 / 3,504, the last a bare 0 in the mirror and `filled`
+in the index as read); the nine neutral
 limits held against the CSV's notes; the deficit refused at every stage that is not one-electron;
 the ground basis of Lr to Hs; and the domain census against registers 1192 and 1193. Since
 2026-10-18, the record's element cells against registers 529, 628 and 629.

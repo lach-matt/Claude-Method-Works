@@ -13,7 +13,7 @@ and each repaired entry keeps, as `was`, what it said before.
 | `above-108` | repaired | the table stops where NIST's neutral ground levels stop, not where measurement does |
 | `ground-103-108` | measured (new) | Lr to Hs: NIST holds the ground level alone; calculated ionisation energies from Rf on |
 | `b-aufbau` | measured | the B column is plain aufbau, 101,303 of 101,303; it differs from the observed table at 1,104 rows |
-| `b-overloaded` | repaired | the 25 floats are the range of each series' defects (25 of 25); Z = 119–120 hold a bare 0 |
+| `b-overloaded` | repaired | the 25 floats are the range of each series' defects (25 of 25); Z = 119–120 held a bare 0, filled 2026-12-27 |
 | `lambda8-mapping` | repaired (2026-10-18) | the book's own mapping: every transition among an element's occupied subshells; 4,325 cells, every figure the record prints reproduced |
 | `equation-domain` | repaired | every channel now says validated or extrapolated, by the record's rule, reproducing its figures |
 | `relativistic-recovered` | repaired (renamed from `relativistic-not-held`) | the construction is recovered and run; its displaced set is the site's |
@@ -87,6 +87,13 @@ carry B = 0**, which is the bound on neither table. `--check-B` had been reporti
 "neither table reproduces". `populate.csv_B_reading()` now names each row `bound`, `range` or `zero`.
 `csv_bound()` returns a bound only for the first. The site shows a range as a range (`RECOVERED`) and
 a zero as "0, not a bound".
+
+**Filled on 2026-12-27, on the author's decision.** The rows of Z = 119 and 120 were blank in δ as
+well, although their source says "the channel equation". `tools/fill119.py` ran that equation and the
+bound for them and wrote `tables/spectra-119-120/ROWS.csv`. `populate.Spectra` lays the rows over the
+Drive mirror, which is unchanged, and `csv_B_reading()` names them `filled`. The same call gives back
+all 100,041 computed rows up to Z = 118 digit for digit. Every filled row is extrapolated. See
+`tables/spectra-119-120/README.md`.
 
 ## `lambda8-mapping` — repaired on 2026-10-18, from the book
 

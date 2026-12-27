@@ -327,14 +327,16 @@ STATUS_LEGEND = {
 # it measured and how to re-run it); "was" keeps what a repaired caveat said before, so a reader of
 # an older page can see what changed.
 CAVEATS = [
-    {"id": "above-108", "state": "repaired", "reviewed": "2026-10-17",
+    {"id": "above-108", "state": "repaired", "reviewed": "2026-12-27",
      "text": "Elements above Z = 108 are not populated. The ground-configuration table the site "
              "reads stops at hassium because NIST's compilation of neutral ground levels does: its "
              "neutral rows end at Hs I, and meitnerium and darmstadtium appear only as ions "
              "(checked 2026-10-17). It does not stop where measurement stops; that is earlier, as "
              "the next caveat says. COORDINATES-2.13 carries rows to Z = 120, and those are shown "
-             "READ from the CSV with no configuration, equation or derived value behind them; its B "
-             "column holds 0 in every one of them, which is not a bound.",
+             "READ, with no configuration or derived value of this site's own behind them. The rows of "
+             "Z = 119 and 120 were a bare 0 in the file as built. They were filled on 2026-12-27, on the "
+             "author's decision, by the index's own channel equation and bound, and are extrapolated: "
+             "no nuclide of either element has been made.",
      "was": "The observed configurations stop at 108 because measurement does."},
     {"id": "ground-103-108", "state": "measured", "reviewed": "2026-10-17",
      "text": "From lawrencium to hassium the ground levels shown are not observed spectra. For each "
@@ -354,14 +356,16 @@ CAVEATS = [
              "marked. The CSV itself is not edited.",
      "was": "The spectra index's B column was built on a withdrawn configuration table (aufbau, "
             "patched by hand)."},
-    {"id": "b-overloaded", "state": "repaired", "reviewed": "2026-10-17",
-     "text": "The B column holds something other than the Pauli bound in 3,529 rows, and the site "
+    {"id": "b-overloaded", "state": "repaired", "reviewed": "2026-12-27",
+     "text": "The B column was built with something other than the Pauli bound in 3,529 rows, and the site "
              "names each for what it is. In 25 measured rows from one NIST fetch (2026-08-14) it is "
              "the range, max \u2212 min, of the series' quantum defects. Recomputed from NIST's "
              "levels, with the printed limit in cm\u207b\u00b9 and the reduced-mass Rydberg, the "
-             "row's delta is the median defect and B the range in all 25 rows (RECOVERED). In all "
-             "3,504 rows of Z = 119 and 120 it is 0, the bound on neither configuration table. "
-             "Neither is compared with a bound.",
+             "row's delta is the median defect and B the range in all 25 rows (RECOVERED), and it is "
+             "not compared with a bound. In all 3,504 rows of Z = 119 and 120 the file holds 0, the "
+             "bound on neither configuration table. Since 2026-12-27 those rows are filled by the "
+             "index's own equation and bound, which give back every computed row up to Z = 118; the "
+             "file itself is not edited.",
      "was": "25 measured rows carry a float in the B column: a dispersion of the median defect, "
             "not a bound."},
     {"id": "lambda8-mapping", "state": "repaired", "reviewed": "2026-10-18",
@@ -518,11 +522,14 @@ def b_and_domain(spectra):
     sres = sd.recompute()
     ssum = sd.summary(sres)
     b_column = dict(bc, **{
-        "status": {"bound": populate.READ, "range": populate.RECOVERED, "zero": populate.READ},
+        "status": {"bound": populate.READ, "range": populate.RECOVERED, "zero": populate.READ,
+                   "filled": populate.RECOVERED},
         "meaning": {
             "bound": "the Pauli bound on the aufbau table (n\u2080 the first entirely unoccupied n)",
             "range": "the range, max \u2212 min, of the series' quantum defects; delta is their median",
-            "zero": "0 in every row of Z = 119 and 120, the bound on neither configuration table"},
+            "zero": "0 in every row of Z = 119 and 120, the bound on neither configuration table",
+            "filled": "the rows of Z = 119 and 120, a bare 0 in the file as built, filled on 2026-12-27 by "
+                      "the index's own equation and bound (tools/fill119.py)"},
         "range_recomputed": {
             "rows": ssum["rows"], "delta_is_median": ssum["delta_is_median"],
             "B_is_range": ssum["B_is_range"], "delta_with_R_inf": ssum["delta_with_R_inf"],
@@ -4622,6 +4629,12 @@ def _git_head():
         return None
 
 
+def _filled_rows_md5():
+    """The md5 of the 3,504 rows as the equation gives them now, for the file on disk to match."""
+    F = _tool_module("fill119", os.path.join(TOOLS, "fill119.py"))
+    return hashlib.md5(F.text(F.filled(F.mirror()[1])).encode("utf-8")).hexdigest()
+
+
 def sources():
     """Every file a number on the site comes from, with the md5 the store
     records for it and the md5 measured now. A mismatch is reported, not
@@ -4647,6 +4660,13 @@ def sources():
         "md5_measured": (_md5(populate.DEFAULT_SPECTRA)
                          if os.path.exists(populate.DEFAULT_SPECTRA) else None),
         "drive_modified": row["drive_modified"] if row else None,
+    })
+    out.append({
+        "file": "the rows of elements 119 and 120, filled",
+        "role": "the 3,504 rows the spectra index was built with a bare 0 in, filled by its own equation and "
+                "bound on 2026-12-27; the recorded md5 is of what the equation gives at build",
+        "md5_recorded": _filled_rows_md5(),
+        "md5_measured": _md5(populate.FILLED_119_120) if os.path.exists(populate.FILLED_119_120) else None,
     })
     # the record's own configuration table, which an element's Lambda cells are built on
     rel = os.path.relpath(populate.RECORD_CONFIGS, REPO)
@@ -5479,6 +5499,12 @@ def unwrap(text, Z=None):
     return text[len(prefix):-len(WRAP_SUFFIX)]
 
 
+# What a filled row of Z = 119 or 120 says of itself on its plate.
+FILLED_ROW = ("a bare 0 in the file as built; filled on 2026-12-27, on the author's decision, by the index's own "
+              "channel equation and bound on the aufbau table, which give back every computed row up to Z = 118. "
+              "Extrapolated: no nuclide of this element has been made")
+
+
 def _csv_only_element(Z, spectra):
     """Z = 109 to 120: rows READ from COORDINATES-2.13 and nothing else."""
     chans = {}
@@ -5504,6 +5530,7 @@ def _csv_only_element(Z, spectra):
             "B_csv_range": populate.csv_B_range(r), "B_agrees": None,
             "B_csv_is_not_a_bound": cb is None and r.get("B", "") != "",
             "floor_le_B": None, "residual": None,
+            **({"filled": FILLED_ROW} if r.get("filled") else {}),
         })
     return {
         "Z": Z, "symbol": SYMBOLS_ABOVE_108[Z], "shells_as_printed": None,
@@ -6706,8 +6733,15 @@ def selftest(warp_root=WARP_ROOT):
     check("Og: period 7 group 18", (og["period"], og["group"]), (7, 18))
     uue = element_record(119, spectra)
     zrows = [m for ch in uue["channels"] for m in ch["measured"]]
-    check("Z = 119: every row's B is 0, named as a zero and not read as a bound",
-          {(m["B_csv_reading"], m["B_csv"], m["B_csv_raw"]) for m in zrows}, {("zero", None, "0")})
+    check("Z = 119: every row is a filled one, says so, and holds the equation's shift and bound",
+          ({m["B_csv_reading"] for m in zrows}, {m.get("filled") for m in zrows},
+           [(m["delta"], m["B_csv"]) for m in zrows[:4]]),
+          ({"filled"}, {FILLED_ROW}, [(6.03693, 7), (5.6763, 6), (4.82728, 4), (3.65947, 2)]))
+    bare = populate.Spectra(populate.DEFAULT_SPECTRA, filled=None)
+    check("Z = 119 as the file was built: every B a bare 0, named as a zero and not read as a bound",
+          {(populate.csv_B_reading(r), populate.csv_bound(r), r["B"]) for r in bare.channels(119)}, {("zero", None, "0")})
+    check("only the rows of Z = 119 and 120 are filled",
+          {int(r["Z"]) for r in spectra.rows if r.get("filled")}, {119, 120})
     check("Z = 119: every channel is outside the equation's domain (Z > 103)",
           all(ch["domain"]["validated"] is False for ch in uue["channels"]), True)
     na = element_record(11, spectra)
@@ -6938,9 +6972,9 @@ def selftest(warp_root=WARP_ROOT):
     check("caveats: the stale claim that measurement stops at 108 is gone from the text",
           "because measurement does" in cv["above-108"]["text"], False)
     bc = index["b_column"]
-    check("B column: 101,303 bounds, 25 ranges, 3,504 zeros; aufbau reproduces every bound",
+    check("B column: 101,303 bounds, 25 ranges, 3,504 filled; aufbau reproduces every bound",
           (bc["readings"], bc["aufbau_reproduces"], bc["integer_rows"]),
-          ({"bound": 101303, "range": 25, "zero": 3504}, 101303, 101303))
+          ({"bound": 101303, "range": 25, "filled": 3504}, 101303, 101303))
     check("B column: on the observed table 1,104 of 99,687 rows differ",
           (bc["observed_differs"], bc["observed_compared"]), (1104, 99687))
     rr = bc["range_recomputed"]

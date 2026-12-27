@@ -2316,6 +2316,7 @@ const WALK_FIELD_LABEL = { hf: 'Hartree–Fock, non-local exchange (the paper\'s
       ${row('agree', m.B_agrees === null ? '—' : m.B_agrees ? '<span class="ok">yes</span>' : '<span class="bad">no — both shown, neither repaired</span>', m.B_agrees === null ? null : 'DERIVED', 'equality of the two')}
     </div>
     ${m.B_csv_is_not_a_bound ? `<div class="callout is-finding">${esc(caveat('b-overloaded'))}</div>` : ''}
+    ${m.filled ? `<div class="callout is-finding">This row was ${esc(m.filled)}.</div>` : ''}
     ${m.B_agrees === false ? `<div class="callout is-finding">${esc(caveat('b-aufbau'))}</div>` : ''}`);
     html += section('Witness', `<div class="fields">
       ${axRow('witness', esc(m.witness), 'witness', true)}

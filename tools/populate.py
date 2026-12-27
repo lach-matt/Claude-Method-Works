@@ -71,6 +71,10 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MEMBERS = os.path.join(REPO, "method", "members")
 DEFAULT_SPECTRA = os.path.join(REPO, "drive", "The Method Materials",
                                "COORDINATES-2_13.csv")
+# The 3,504 rows of elements 119 and 120, which COORDINATES-2.13 left at a bare 0,
+# filled by the index's own equation and bound on the author's ruling of
+# 2026-12-27. Written by tools/fill119.py; the mirror of Drive is not touched.
+FILLED_119_120 = os.path.join(REPO, "tables", "spectra-119-120", "ROWS.csv")
 
 READ, PINNED, DERIVED, RECON = "READ", "PINNED", "DERIVED", "RECONSTRUCTED"
 # RECOVERED — not stated in any member, but recovered by measurement from the
@@ -495,18 +499,35 @@ def domain_census(spectra):
 # ---------------------------------------------------------------------------
 
 class Spectra:
-    """COORDINATES-2.13, the spectra index: (Z, charge, l, mult) -> a channel."""
+    """COORDINATES-2.13, the spectra index: (Z, charge, l, mult) -> a channel.
 
-    def __init__(self, path):
+    The mirror's rows of Z = 119 and 120 are a bare 0 in every row. Where
+    FILLED_119_120 is there, those rows are read from it instead and marked
+    `filled` (tools/fill119.py). A file handed in by path that has them filled
+    already is read as it stands."""
+
+    def __init__(self, path, filled=FILLED_119_120):
         self.path = path
         self.rows = []
         self.by_z = {}
         if not path or not os.path.exists(path):
             return
         with open(path, encoding="utf-8-sig", newline="") as fh:
-            for r in csv.DictReader(fh):
-                self.rows.append(r)
-                self.by_z.setdefault(int(r["Z"]), []).append(r)
+            self.rows = list(csv.DictReader(fh))
+        above = [r for r in self.rows if int(r["Z"]) > 118]
+        if any(float(r["delta"]) for r in above):
+            for r in above:
+                r["filled"] = True
+        elif above and filled and os.path.exists(filled):
+            with open(filled, encoding="utf-8", newline="") as fh:
+                have = {tuple(r[k] for k in ("Z", "charge", "l", "mult")): r
+                        for r in csv.DictReader(fh)}
+            for r in above:
+                f = have.get(tuple(r[k] for k in ("Z", "charge", "l", "mult")))
+                if f:
+                    r.update(f, filled=True)
+        for r in self.rows:
+            self.by_z.setdefault(int(r["Z"]), []).append(r)
 
     @property
     def present(self):
@@ -527,23 +548,30 @@ def csv_B_reading(r):
     'range'  the RANGE (max - min) of the series' quantum defects: the 25
              measured rows of the 2026-08-14 NIST fetch, recomputed from NIST's
              levels 25 of 25 by tools/seriesdefect.py (RECOVERED);
-    'zero'   Z = 119 and 120: 0 in all 3,504 rows, which is the bound on
-             neither configuration table."""
+    'zero'   Z = 119 and 120 in the Drive mirror: 0 in all 3,504 rows, which is
+             the bound on neither configuration table;
+    'filled' the same 3,504 rows once tools/fill119.py has filled them (Spectra
+             marks them): the bound on the aufbau table, as the column holds it
+             up to Z = 118. Kept apart from 'bound', since the index as built
+             never held them."""
     v = r.get("B", "")
     if not v.lstrip("-").isdigit():
         return "range"
-    return "zero" if int(r["Z"]) > 118 else "bound"
+    if int(r["Z"]) <= 118:
+        return "bound"
+    return "filled" if r.get("filled") else "zero"
 
 
 def csv_bound(r):
     """The CSV's B column, as the Pauli bound -- or None where it is not one.
 
     The column is OVERLOADED: it holds the bound in 101,303 rows, the range of
-    a series' defects in 25 and a bare 0 in the 3,504 rows of Z = 119 and 120
-    (csv_B_reading). Reading either of the last two as a bound is wrong, so
-    this returns None there and the report names what the value is rather than
-    comparing it with a bound."""
-    return int(r["B"]) if csv_B_reading(r) == "bound" else None
+    a series' defects in 25 and, in the Drive mirror, a bare 0 in the 3,504
+    rows of Z = 119 and 120 (csv_B_reading). Reading either of the last two as
+    a bound is wrong, so this returns None there and the report names what the
+    value is rather than comparing it with a bound. Once filled, the 3,504 hold
+    the bound too (tools/fill119.py)."""
+    return int(r["B"]) if csv_B_reading(r) in ("bound", "filled") else None
 
 
 def csv_B_range(r):
@@ -1267,15 +1295,17 @@ def equation_report(spectra, grades=("measured",), table="observed"):
 
 
 def b_column_census(spectra):
-    """The B column's readings and how each configuration table reproduces it, as numbers."""
+    """The B column's readings and how each configuration table reproduces it, as numbers. The two
+    comparisons are over the rows the index was built with a bound in, Z <= 118; the rows filled
+    since are counted apart, because the equation and the bound put them there."""
     readings = {}
     for r in spectra.rows:
         readings[csv_B_reading(r)] = readings.get(csv_B_reading(r), 0) + 1
     auf = n_int = obs_n = obs_same = 0
     for r in spectra.rows:
-        b = csv_bound(r)
-        if b is None:
+        if csv_B_reading(r) != "bound":
             continue
+        b = csv_bound(r)
         Z, c, l = int(r["Z"]), int(r["charge"]), int(r["l"])
         n_int += 1
         auf += pauli_bound(Z, c, l, config=aufbau_config(Z - c) if Z - c >= 1 else []) == b
@@ -1283,7 +1313,10 @@ def b_column_census(spectra):
             obs_n += 1
             obs_same += pauli_bound(Z, c, l) == b
     return {"readings": readings, "integer_rows": n_int, "aufbau_reproduces": auf,
-            "observed_compared": obs_n, "observed_differs": obs_n - obs_same}
+            "observed_compared": obs_n, "observed_differs": obs_n - obs_same,
+            "filled": {"rows": sum(1 for r in spectra.rows if r.get("filled")),
+                       "with_a_shift": sum(1 for r in spectra.rows if r.get("filled")
+                                           and float(r["delta"]))}}
 
 
 def check_B(spectra):
@@ -1310,7 +1343,7 @@ def check_B(spectra):
     cores = {}
     for r in spectra.rows:
         b = csv_bound(r)
-        if b is None:
+        if b is None or r.get("filled"):
             continue
         Z, c, l = int(r["Z"]), int(r["charge"]), int(r["l"])
         core = Z - c
@@ -1348,14 +1381,14 @@ def check_B(spectra):
     print("  rows neither table reproduces: %d" % len(both_wrong))
     for x in both_wrong[:5]:
         print("    Z=%d charge=%d l=%d  observed %s  aufbau %s  column %s" % x)
-    # Over every integer row with Z <= 118 (cores the observed table does not
+    # Over every row that holds a bound (cores the observed table does not
     # hold included), aufbau with n0 as the first entirely unoccupied n.
     whole = sum(1 for r in spectra.rows if csv_bound(r) is not None)
     whole_auf = sum(1 for r in spectra.rows if csv_bound(r) is not None
                     and csv_bound(r) == pauli_bound(int(r["Z"]), int(r["charge"]), int(r["l"]),
                                                     config=aufbau(int(r["Z"]) - int(r["charge"]))))
     print()
-    print("  every integer row with Z <= 118: %d; aufbau reproduces %d" % (whole, whole_auf))
+    print("  every row that holds a bound: %d; aufbau reproduces %d" % (whole, whole_auf))
     readings = {}
     for r in spectra.rows:
         k = csv_B_reading(r)
@@ -1365,8 +1398,14 @@ def check_B(spectra):
     print("    %5d rows carry a NON-INTEGER B: the range of the series' quantum"
           % readings.get("range", 0))
     print("          defects (tools/seriesdefect.py), not a bound")
-    print("    %5d rows of Z = 119 and 120 carry B = 0, the bound on neither table"
-          % readings.get("zero", 0))
+    if readings.get("zero", 0):
+        print("    %5d rows of Z = 119 and 120 carry B = 0, the bound on neither table"
+              % readings["zero"])
+    n = sum(1 for r in spectra.rows if r.get("filled"))
+    if n:
+        print("  %d rows of Z = 119 and 120 were a bare 0 in the index as built, and are"
+              % n)
+        print("  filled by its own equation and bound (tools/fill119.py)")
     return 0
 
 
@@ -1530,20 +1569,35 @@ def selftest(spectra):
         check(bool(k1), "no K I channels in the spectra index")
         # The B column is overloaded: the bound in 101,303 rows, the range of
         # a series' defects in the 25 rows of the 2026-08-14 NIST fetch, and a
-        # bare 0 in every row of Z = 119 and 120.
-        readings = {}
-        for r in spectra.rows:
-            readings[csv_B_reading(r)] = readings.get(csv_B_reading(r), 0) + 1
-        check(readings == {"bound": 101303, "range": 25, "zero": 3504},
-              "the B column's readings are %r" % readings)
+        # bare 0 in every row of Z = 119 and 120 of the Drive mirror. Those
+        # 3,504 are filled by tools/fill119.py and then hold the bound.
+        def _readings(sp):
+            out = {}
+            for r in sp.rows:
+                out[csv_B_reading(r)] = out.get(csv_B_reading(r), 0) + 1
+            return out
+        mirror = Spectra(spectra.path, filled=None)
+        nfilled = sum(1 for r in spectra.rows if r.get("filled"))
+        if not any(r.get("filled") for r in mirror.rows):
+            check(_readings(mirror) == {"bound": 101303, "range": 25, "zero": 3504},
+                  "the mirror's B column's readings are %r" % _readings(mirror))
+            check(all(csv_bound(r) is None for r in mirror.rows if int(r["Z"]) > 118),
+                  "a Z = 119-120 row's bare B = 0 is read as a bound")
+        check(nfilled == 3504, "filled rows of Z = 119 and 120: %d, expected 3,504" % nfilled)
+        check(_readings(spectra) == {"bound": 101303, "range": 25, "filled": 3504},
+              "the filled index's B readings are %r" % _readings(spectra))
+        above = [r for r in spectra.rows if int(r["Z"]) > 118]
+        check(all(r["delta"] == str(round(channel_delta(
+                  int(r["Z"]), int(r["charge"]), int(r["l"]), "aufbau"), 5)) for r in above),
+              "a filled row's delta is not the channel equation's")
+        check(sum(1 for r in above if float(r["delta"])) == 1744,
+              "filled rows with a shift, expected 1,744")
         floats = [r for r in spectra.rows if csv_B_reading(r) == "range"]
         check(all(r["grade"] == "measured" for r in floats),
               "a non-measured row carries a non-integer B")
-        check(all(csv_bound(r) is None for r in spectra.rows if int(r["Z"]) > 118),
-              "a Z = 119-120 row's B = 0 is read as a bound")
         # n0's reading, RECOVERED: on the aufbau table the column was built on,
-        # "first entirely unoccupied n" reproduces every integer B with
-        # Z <= 118 and "first n with room" does not.
+        # "first entirely unoccupied n" reproduces every B that is a bound
+        # and "first n with room" does not.
         def _room(cfg, l):
             occ = {(n, ll): o for n, ll, o in cfg}
             pp = sum(1 for _n, ll, o in cfg if ll == l and o > 0)
@@ -1561,7 +1615,7 @@ def selftest(spectra):
             n_int += 1
             n_empty += pauli_bound(Z, c, l, config=cfg) == b
             n_room += (_room(cfg, l) if cfg else 0) == b
-        check((n_int, n_empty) == (101303, 101303),
+        check((n_int, n_empty) == (104807, 104807),
               "n0 as the first entirely unoccupied n reproduces %d of %d integer B"
               % (n_empty, n_int))
         check(n_room < 0.9 * n_int,
