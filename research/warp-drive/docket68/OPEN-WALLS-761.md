@@ -1,6 +1,7 @@
 # The walls: eight open items, and what they hold for the coin's throat (item 761, lot "walls")
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): steady means undented; energy below
+nought beforehand; two questions that were ruled.]*
 
 Items O074, O075, O081, O082, O086, O088, O103, O104. Script: `lemmas/open_walls_761.py` (W1 to W14, 14 mutants, all
 caught, 7 s). Read first: `WAVE-753.md`, `MAGNET-754.md`, `CROSSING-757.md`, `TENSION-759.md`, `COIN-758.md`,
@@ -47,8 +48,9 @@ order (exact, W6; 671 had it). For a *throat* they don't.
 | lines, and gate 1 × gate 2 is over some 0.8 Q | holds it | a swing in up to 10⁷ clocks |
 | lines, and less than that (760's own coin) | **sheds it** | e-fold in 10⁴ to 10⁶ clocks |
 
-So more lines isn't better. They steady the size and loosen the place. **Coins that keep both,** at the README's own
-size, all through the passage, with the size free to move (computed, W7):
+So more lines isn't better. They steady the size and loosen the place. **Coins that keep both, undented, with 0.3 to 0.4
+E below nought in our sphere before,** at the README's own size, all through the passage, with the size free to move
+(computed, W7):
 
 | stiffness | Q | ours and theirs before | the holder's own energy | the size moves by | colours |
 |---|---|---|---|---|---|
@@ -140,7 +142,7 @@ early growth that the sky allows it leans the walls by 0.0001 of a degree, and L
 is 10⁻⁸ of what is needed. At the pace that goes with ℓ it is under 10⁻²⁴ of a degree. *Left:* unevenness from how the
 walls were made, and that waits on O082. No sound from there would be no surprise.
 
-**O103, may one hidden direction close on itself? FOR M.**
+**O103, may one hidden direction close on itself? RULED (no: 123, 128, 136 (9), 638, 641).**
 
 - *If yes, the gain:* gravity gets lines and poles of its own. A wave with one step of motion has half spin beside
   such a pole (754). The ring can stand in place of one wall: G = G₈ × 15/(2ℓa²L), L being its length (exact, W10).
@@ -153,7 +155,7 @@ walls were made, and that waits on O082. No sound from there would be no surpris
   a throat** (computed, W5). So a ring buys nothing for the corridor.
 - *If no:* all stays as in 638. Half spin has to be put in, or come from B − L's pole.
 
-**O104, what "primordial" names. FOR M.**
+**O104, what "primordial" names. RULED (656, 657, 649; 767).**
 
 - *Gravity's still shape* (587, 656): it isn't a wave, and how it is spread sets G (exact, 753). *For 760:* nought on
   the README's rays (exact).

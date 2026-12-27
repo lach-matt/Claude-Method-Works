@@ -1,6 +1,7 @@
 # Item 761, lot "sharing": the coin's far side, and the sharing (13 open items)
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): lanes between two skies, the hold on the
+planes, the clocks, two questions that were ruled.]*
 
 Script: `lemmas/open_sharing_761.py` (11 checks, 11 mutants, all caught; under 30 s). READ at source: arXiv:2409.01406
 (pp. 12, 20), 1011.5120 (pp. 1, 23), 2602.15680 (p. 1). No second reader. Nothing in the record is changed, and nothing
@@ -55,7 +56,7 @@ image. *Four of the 8 also turn the depth about. They need the light field to ru
 |---|---|---|
 | read from ours, and from there | north, south | north, north |
 | charges that have to rest there | **none** | all of them |
-| can the lines be lost? | **never** (exact) | yes, when a charge falls out on either side |
+| can the lines be lost? | only by a slip, e^(−5 × 10⁵) or less | yes, when a charge falls out on either side |
 | the gates, by lines squared (exact) | the same | the same |
 | lines to hold both planes, a = 1.41 (estimate) | **22,300** | 31,600 all to our side; 44,700 half and half |
 | lanes for charged light things of one hand (recalled) | run straight through | stop in the throat |
@@ -64,15 +65,14 @@ image. *Four of the 8 also turn the depth about. They need the light field to ru
   amount goes as the square. What helps is that such lines have no end. They fit M's word at 760, magnetism as a part
   of the corridor, and touch neither 386 nor 680.
 - **The lanes run through only if plane and lines both carry straight on,** or both are turned (exact, S4). By the
-  first point they do. Such lanes are the one thing in print that puts energy below nought along lines (recalled).
-  Between two universes those lines don't close into a ring, and the record has it at 10⁻²⁴ of the need (736).
+  first point they do. Between two skies such lanes give more than nought (exact, `AMOUNT-760.md` 3).
 - *If the holder of 760 uses lines at Q near 1,* they are some 10⁹ times more than keep the coin on its planes (748's
-  count). So the hold on the planes would come free.
+  count). Round lines push the plane off, though; a cold throat needs 6 × 10⁷ to 1.6 × 10⁹ lines on it (`SKIN-760.md` 6).
 
 **O034: ANSWERED for the coin.** It faces as ours does. For the bounce nothing changes. *Tried to break it:* a sudden
 opening could begin with a turned plane. It would need the wall above.
 
-**O099, an opposite reading of one line: FOR M.** What the math says for each answer:
+**O099, an opposite reading of one line: RULED (767: yes, a turned sign).** What the math says for each answer:
 - *If it counts as a turned sign,* the coin always leads to "another cell", even with every amount alike. In a trip
   within our own universe the far end would be another cell and our own at once. And one place would count as both, by
   which mouth one reads. So it would say something of a mouth and not of a cell.
@@ -129,10 +129,11 @@ build: one bit a carrier, N in a write (730). But it has to be open first.
 - *Within our own universe* all of this holds by itself. So the coin is cheapest for 684's later trip.
 - What picks the end stays M's 689 and 693. How that is done is closed here.
 
-**O041, the hand-over, and what makes the far hole: STILL OPEN.** M chose the wormhole at 736, so it waits. What
-carries over: on the coin theirs has to weigh E beforehand at *every* width, if ours weighs nothing (exact, S11). With
-the breath of 671 and 750, as much light back for each part that goes, it has to weigh only the part that is over at
-one time (exact books). *Then no hole of weight E has to be made there.* That is claim D of 760, seen from this item.
+**O041, the hand-over, and what makes the far hole: STILL OPEN.** M chose the wormhole at 736, so it waits. What carries
+over: on the coin theirs has to weigh E beforehand at *every* width, if ours weighs nothing (exact, S11). With the
+breath of 671 and 750, as much light back for each part that goes, it has to weigh only the part that is over at one
+time (exact books). But a cold throat has 2 E at each mouth (`AMOUNT-760.md`). That is claim D of 760, seen from this
+item.
 
 ## 4. Whole steps, and the bulk's gravity (O040, O043, O055)
 **O040: NARROWED.** Two things together give whole steps, and 729's "point in time" isn't needed.
@@ -159,8 +160,9 @@ one time (exact books). *Then no hole of weight E has to be made there.* That is
   estimate, 10⁷ times more finely than a write allows.
 - **The coin needs none of it.** It has no turn, so it needs no clock for a turn (deduced).
 
-**O055, QB's sentence: FOR M.** It reads: "if the bulk's own gravity is a quantum number and is the clock (assumed),
-the bounce holds with a push put in on each side (732)".
+**O055, QB's sentence: RULED (767: it stays, and the reader is told why it is no longer used).** It reads: "if the
+bulk's own gravity is a quantum number and is the clock (assumed), the bounce holds with a push put in on each side
+(732)".
 - *Kept,* it stays true, since it says "if" and "assumed".
 - *Kept with a clause,* it also says what was found since: "By an estimate of 734 the world has settled that number
   too finely for one write."
@@ -170,10 +172,10 @@ the bounce holds with a push put in on each side (732)".
 ## 5. Clocks (O114)
 **ANSWERED for rates between cells. A row would be M's.**
 - *A cell with a plane has a clock:* the time along the path of anything that rests there (exact).
-- *Between two cells that light joins, one clock's rate against the other's can be worked out.* In our own still bulk
-  it is 1/Ω (727). **On the coin it is the ratio of the gates** (exact for the thin coin, S11). At a = 1.41 theirs
-  runs 1.41 times as fast as ours at first and 0.71 at the end. Theirs is ahead by 10 in 100 of the write half way,
-  and by 2 at the end.
+- *Between two cells that light joins, one clock's rate against the other's can be worked out.* In our own still bulk it
+  is 1/Ω (727). **On the coin it is the ratio of the gates** (exact for the thin coin, S11). At a = 1.41 theirs runs
+  1.41 times as fast as ours at first and 0.71 at the end. Theirs is ahead by 11 in 100 of the write half way, and by 4
+  at the end.
 - **So on the coin M's 97, one shared beat, needn't be ruled.** The one clock always rises with the other.
 - *With the breath, and two sides that weigh alike,* the two keep the same time and never drift. That takes away 758's
   danger within our own universe, of being back before leaving (exact on the thin coin).

@@ -1,6 +1,7 @@
 # The opening, the planes at the mouths, the lines from the first moment, and Wall's rule (item 761, lot "opening")
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): the sum of the two weights; O102 is
+ruled.]*
 
 O026, O030 to O033, O035, O042, O076, O102. Script: `lemmas/open_opening_761.py` (17 checks and mutants, all caught, 15
 s). Labels as in the record. "Exact" is for round shapes under Einstein's law, with a thin holder that light passes. One
@@ -173,17 +174,17 @@ On our side that is a sphere closing on our mouth. Its room falls by N(r³ − a
   nearly every reach of the walls quantum gravity gets there first, some 21 a deep. *For the coin it does no harm:* no
   face is there to be turned black, and that edge holds 6 × 10⁻²⁵ E at the most, far below any slack.
 - **O042, what sets the sum of the two weights. ANSWERED for a corridor that opens by a cut** (exact, P12): each mouth
-  weighs what stood at that place before, so the sum is a start and no law. *Limits:* with lines and no face, between
-  2Q a² and 2(1 + Q) a² E. A thin holder then keeps the sum of the *gates*, not of the weights (758). *For today's
-  bounce it stays open.*
+  weighs what stood at that place before, so the sum is a start and no law. *Limits:* with lines and no face, between 2Q
+  a² and 2(1 + Q) a² E (above Q = 1: 4√Q a² E). A thin holder then keeps the sum of the *gates*, not of the weights
+  (758). *For today's bounce it stays open.*
 - **O076, one shape of space or one for each branch. STILL OPEN.** I found no measurement up to December 2026, only
   proposals (READ, abstracts: 1906.04513, "we still do not know the answer"; 2611.08313). One of this month says that
   even a plain gravity could give the sign that people look for (2612.39828). *760 doesn't need it:* on a coin the
   light goes quantum by quantum, and one quantum is 2 × 10⁻²⁸ E against a slack of 10⁻¹ (wide) or 10⁻¹⁷ E (brink).
-- **O102, is the bulk's shape part of 685's whole? FOR M.** *If yes:* "here" and "there" each have their own shape, and
-  a README that goes over as one whole isn't stopped by its own weight (752). *If no:* one shape for the mean, and that
-  way is shut long before the end. *Either way* a coin gives the same sums to a quantum, and Wall's rule bites the
-  branch in which the README has got away. So 760 doesn't wait for it.
+- **O102, is the bulk's shape part of 685's whole? RULED, by three rulings taken together (685, 740, 755): yes.** *If
+  yes:* "here" and "there" each have their own shape, and a README that goes over as one whole isn't stopped by its own
+  weight (752). *If no:* one shape for the mean, and that way is shut long before the end. *Either way* a coin gives the
+  same sums to a quantum, and Wall's rule bites the branch in which the README has got away. So 760 doesn't wait for it.
 
 ## 6. Settled, not settled, what broke
 **Settled** (one hand): the rule of the cut for charges and weights. What of theirs can pay. The premise. **Not

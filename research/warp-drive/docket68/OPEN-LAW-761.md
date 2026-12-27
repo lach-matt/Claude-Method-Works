@@ -1,6 +1,7 @@
 # Gravity's law: is it Einstein's, and could another one hold the coin? (item 761, lot "law")
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): half an E below nought beforehand; the
+row O103 and like sides are not questions any more.]*
 
 Items O007, O008, O028, O054, O056, O073, O111. Script: `lemmas/open_law_761.py` (19 checks, 19 mutants, all caught;
 half a minute; `--sweep` for the long search). Labels: exact, computed, estimate, READ, recalled, assumed, deduced.
@@ -14,10 +15,10 @@ ordinary things apart. *g* is how strong position n's gravity is, over ours. An 
 *uneven* one also bends the throat out of round. *l₅* is the bulk's smallest length; *a* is 1.5 × 10⁹ of it.
 
 ## 0. What goes against us, first
-1. **A law of shape alone can't spare us the energy below nought and stay sound** (exact, [2]). For any α, and with one
-   more term too, a still throat has none only if gravity is *turned inside the throat*. Lines through it change nothing
-   here: their own part is nought. In print for α: "The null energy condition is violated at the wormhole throat" on the
-   plain branch (READ, 0803.1704, Prop. 2, p. 5).
+1. **A law of shape alone can't spare a coin (bulk on both sides) the energy below nought and stay sound** (exact, [2]).
+   For any α, and with one more term too, a still throat has none only if gravity is *turned inside the throat*. Lines
+   through it change nothing here: their own part is nought. In print for α: "The null energy condition is violated at
+   the wormhole throat" on the plain branch (READ, 0803.1704, Prop. 2, p. 5).
 2. **There is a throat of lines and α alone, with no stuff at all, and it fails** (exact, [3] to [5]). Where it comes
    back from round shakes, the law breaks off just outside it. Where its outside is whole, it runs off. And gravity's
    short waves on it have no real speed, ever.
@@ -49,7 +50,8 @@ ordinary things apart. *g* is how strong position n's gravity is, over ours. An 
 
 **(b) Gravity turned at position n, with lines through** (exact, [8]; new to the record; not found in print, not looked
 for hard). Let n's gravity be turned and g times ours, g above 1, and Q = 1 − 1/g on our side. Then:
-- *No holder.* Nothing sits at the throat, and nothing weighs below nought but n's gravity itself.
+- *No holder.* Nothing sits at the throat, and nothing weighs below nought but n's gravity, once it stands; ours at 0
+  has −Q a² E inside our sphere before.
 - *It stands,* and comes back when it is squeezed or blown up round.
 - *It keeps its size* while any README goes through: a⁴ = c·g/(g − 1), c the lines' strength. So a = 1 will do, your
   162.
@@ -120,10 +122,11 @@ and σ = 3c⁴/(4πGℓ₁ℓ₂) (702). Two reasons that could give it, both ne
 size, with nothing below nought but n's gravity. That goes beyond 752's way, which fell apart round. *Left:* the uneven
 shakes, sliding and twisting ones (not worked), and your 139 and 284.
 
-**O054, B8's words. FOR M.** Proposed, and nothing more: "*B8 the bulk's law is Einstein's exactly, for gravity that is
-the shape of space alone and has the plainest form: the Gauss-Bonnet coupling is zero.*" The named step would then read
-"*that every edge hides the same number of bits for its area (137)*", if you say so, or else "*201's number, with like
-sides (684, 694), for a law with one extra number*". 328 leaves the row's ground either way (755).
+**O054, B8's words. FOR M (the words; its ground is ruled, 755).** Proposed, and nothing more: "*B8 the bulk's law is
+Einstein's exactly, for gravity that is the shape of space alone and has the plainest form: the Gauss-Bonnet coupling is
+zero.*" The named step would then read "*that every edge hides the same number of bits for its area (137)*", if you say
+so, or else "*201's number, with like sides (684, 694), for a law with one extra number*". 328 leaves the row's ground
+either way (755).
 
 **O056, B9's words. ANSWERED:** the row holds for thick walls too, exactly (computed, [18]). An empty hole set under
 *any* smooth depth, 757's thick crossing among them, solves all 36 parts of the 8D law. Only the number changes:
@@ -137,8 +140,8 @@ depth).
 **O111, how strong position 2's gravity may be. NARROWED.** Record: 4 × 10⁴² times ours, by a conjecture; four
 conditions open. New: *with no conjecture,* with our electron it stays below 6 × 10⁴⁴, or an electron over there is a
 hole itself (estimate). *On the coin* the colours set a far lower one (exact, [19]): 3 times ours if they may shift
-twofold, 24 if tenfold, at a = 1 and Q = 1. No such limit if as much light comes back as goes (671, 750). The four
-conditions themselves are as open as they were.
+twofold, 24 if tenfold, at a = 1 and Q = 1. That is for ours at 0, with −1 E inside our sphere. No such limit if as much
+light comes back as goes (671, 750). The four conditions themselves are as open as they were.
 
 ## 3. How sure, and what broke
 - **Tried to break.** *O056:* one shape of depth, one point, all 36 parts, miss 10⁻¹⁶; lines break it, as they should.
@@ -151,12 +154,12 @@ conditions themselves are as open as they were.
 - **Not worked:** spin; thick turned joins; whether a throat under α keeps its shape against uneven shakes.
 
 ## For M, in plain words
-We asked whether another law of gravity could hold the coin open for less. If gravity is only the shape of space, no: it
-can make the bill smaller, but it reaches nothing only where gravity itself turns round inside the throat, and there it
-goes wild. If gravity is turned round over there, in the whole of position n, the coin holds itself: no holder, any
-size, the README's own too, as long as lines run through it. It then stands like a cup in its saucer against even
-squeezing. It still wobbles out of round within ten or twenty moments, so it needs a hand. And things over there would
-push each other apart, which your 139 and 284 speak against. A third door is a law with one more field in it. On paper
-that one has a throat without these faults, and your ruling of 755 is what lets it back in. *Two questions for you.*
-Does your "N bits are an area" (137) hold for every edge, everywhere, with the same number? If yes, Einstein's law
-follows from it. And is 201's ℓ our own side's? If yes too, both sides of our plane are alike.
+We asked whether another law of gravity could hold the coin open for less. If gravity is only the shape of space, not
+for a coin: it can make the bill smaller, but it reaches nothing only where gravity itself turns round inside the
+throat, and there it goes wild. If gravity is turned round over there, in the whole of position n, the coin holds
+itself: no holder, any size, the README's own too, as long as lines run through it. It then stands like a cup in its
+saucer against even squeezing. It still wobbles out of round within ten or twenty moments, so it needs a hand. And
+things over there would push each other apart, which your 139 and 284 speak against. A third door is a law with one more
+field in it. On paper that one has a throat without these faults, and your ruling of 755 is what lets it back in. *One
+question for you, when you like.* Does your "N bits are an area" (137) hold for every edge, everywhere, with the same
+number? If yes, Einstein's law follows from it. (Whether both sides of our plane are alike you left to be derived, 705.)

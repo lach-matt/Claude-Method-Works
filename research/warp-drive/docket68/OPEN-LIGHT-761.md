@@ -1,6 +1,7 @@
 # Light: how it goes in, what it holds, and what it costs, for the hole and for the coin (item 761, lot "light")
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): steady means round; the floor; what the
+README loses.]*
 
 O002, O044, O057, O066, O067, O068. Script: `lemmas/open_light_761.py` (16 checks L1 to L16, 16 mutants, all caught;
 half a minute). Labels: exact, computed, estimate, READ, recalled, assumed, deduced. No row is changed, no ruling is
@@ -26,7 +27,7 @@ own size, Q = 1, each side weighing a little less than 2 E, and as much light ba
    that follows it from 10 m at the small mouth, 6e-4 E at the large. Claims C and D have it.
 4. **Claim D's bill can't fall to 1e-13 E** (exact in form, L10). In a cold throat light is held up for π/(2q) clocks.
    All that is under way counts. So q³ has to be above 1.6 over the write's length in clocks: q at least 3e-10 to 1e-8,
-   and the holder's own energy 1e-9 to 4e-8 E.
+   and the holder's own energy 2e-9 to 6e-8 E (`AMOUNT-760.md`'s law).
 5. **The light that comes back needs the same fine focus, over there.** So O066 stands twice. A plain bath of light
    round their mouth won't do: with its lamps 1 m off, one part in 1e30 to 1e33 would go in (estimate).
 6. **Nobody can focus the README's light yet.** The spot has to be one wave wide, 6e-17 or 1.6e-15 m. The best lens on
@@ -38,7 +39,7 @@ own size, Q = 1, each side weighing a little less than 2 E, and as much light ba
 | | with lines, a = 1, Q = 1, each side 1.96 E |
 |---|---|
 | the holder's own energy | −0.8 E at a gate of 0.2. In turns some −4 to −6 √(turn ÷ write) E (exact in form) |
-| is it steady? | yes, for stiffness 0 to 1; its beat is about 2 for each clock of its own (computed) |
+| is it steady? | against round shakes, for stiffness 0 to 1; its beat is about 2 for each clock of its own (computed) |
 | just E over, the light going one way | 23 min small, 10 h large; twice that in turns (computed) |
 | 8 E over and 8 E back | 42 s large, twice that in turns; 0.8 in 100 lost (computed) |
 | what comes home | 5 in 100, for waves of which more than half goes through (computed) |

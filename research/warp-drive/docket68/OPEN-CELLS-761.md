@@ -1,6 +1,7 @@
 # What the bulk and its cells are, and what that gives the holder (item 761, lot "cells"; redone after 765 and 766)
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): what no cell can hold is a coin; lines
+snap; six questions were ruled already.]*
 
 Script: `lemmas/open_cells_761.py` (17 checks, A1 to A17, 17 mutants, all caught; 5 s). Rulings:
 `OPEN-CELLS-RULINGS-761.tsv` (63 rows). Verdicts: `OPEN-CELLS-761.tsv`. Labels as in the brief. No row is changed,
@@ -18,7 +19,8 @@ C).
    light-like charge on our plane's magnetic lines gets by whole, and 676 keeps that on our plane.
 3. **Where all of it works, the corridor is never quicker than light outside** (exact, and READ), and the two mouths
    fall together some 10¹⁰ times sooner than a README is through (estimate).
-4. **No cell of the bulk whose fields keep the null condition can hold a throat, whatever the amounts** (exact, A1).
+4. **No cell of the bulk whose fields keep the null condition can hold a throat that is a sphere of the bulk with bulk
+   on both sides** (exact, A1). Where the bulk ends at the throat it can (`LEAK-767.md`).
 5. **"One corridor at a time" follows for one README, and not for any two positions** (section 2).
 6. The coin breaks two of 744's five readings (O109). Ten rulings aren't derived, five have sums against them (O110).
 
@@ -28,7 +30,7 @@ all four of 686's. Its thin holder stands on rung 0 of 686's ladder, its lines o
 
 | yardstick | plain coin, 1.41 wide | the board's coin, 0.99 wide |
 |---|---|---|
-| on each ray, by far clocks | 8 E | 4 E |
+| on each ray, half way | 8 E | 4 E |
 | the holder's own energy | -6.8 to -6.9 E | -3.5 to -3.7 E |
 | the null sum sideways, as a part of its density | a fifth | seven tenths |
 | its density against the bulk's own natural one | 1 in 10¹⁰ | 1 in 7 × 10⁹ |
@@ -82,8 +84,9 @@ can be that (702), a bulk of its own could. Against it: 139 (2), 284.
 
 **What is left is charge on our plane's lines** (estimate, A5, A6; in four dimensions READ, 1807.04726 eq. 5.44). It
 needs 1.4 × 10¹⁷ or 3.6 × 10¹⁸ lines (750; we have 15,800). Its own energy is only 10⁻²¹ to 10⁻¹⁸ E, since clocks in so
-long a throat are slow, and each ray's bill of 4 E is still paid. It rests at a least energy, so its length doesn't run
-off. It bears 10⁻¹⁹ E of light at a time, if as much comes back as goes.
+long a throat are slow, and each ray's bill of 4 E is still paid. Lines snap long before that: 1.2 × 10⁸ to 2.9 × 10⁹
+last a write (`OPEN-CHARGES-761.md`). It rests at a least energy, so its length doesn't run off. It bears 10⁻¹⁹ E of
+light at a time, if as much comes back as goes.
 
 | the large mouth, with the mouths apart by | 1 nm or less | 0.1 μm | 1 μm | 1 mm | 1 m |
 |---|---|---|---|---|---|
@@ -120,24 +123,25 @@ new clash (deduced): R1 says "held whole ... and released whole at the write's e
 hundred quanta at the most are inside at a time (of 4 × 10²⁷). If the coin is the corridor, those words go. B6' has
 gained: with it Einstein's law follows, for gravity as shape alone with one extra number (755).
 
-**O063, both places in our universe: FOR M.** What it allows is in section 1. *Where does the copy stand?*
-*At the place that was put in:* then the far mouth has to be there already, or be carried there no faster than light; a
-still plane has no short cut through the bulk (722, A14). *Where position 1 was* (126): then the way back is as short as
-can be, the best case for a holder, but the trip goes nowhere.
+**O063, both places in our universe: RULED (119, 128; 126 while it is open).** What it allows is in section 1. *Where
+does the copy stand?* *At the place that was put in:* then the far mouth has to be there already, or be carried there no
+faster than light; a still plane has no short cut through the bulk (722, A14). *Where position 1 was* (126): then the
+way back is as short as can be, the best case for a holder, but the trip goes nowhere.
 
-**O089, a cell with no gravity of its own: FOR M.** *Exact:* waves that are alike on both sides of our plane have one
-that is held there, our gravity. Waves that are opposite have none (A11). So the cell across has our G, ℓ, clock and
-matter, and of its own only waves that vanish at our plane. If a turned sign makes a cell across a wall too, 16 cells
-share our place and one gravity. *Either* a universe is all the cells that share one held gravity, and ours is 2 cells
-or 16. *Or* each cell is a universe, as 687 stands, and some differ only by a sign. For 760: nothing.
+**O089, a cell with no gravity of its own: RULED (687 with 686, 694, 656, 771).** *Exact:* waves that are alike on both
+sides of our plane have one that is held there, our gravity. Waves that are opposite have none (A11). So the cell across
+has our G, ℓ, clock and matter, and of its own only waves that vanish at our plane. If a turned sign makes a cell across
+a wall too, 16 cells share our place and one gravity. *Either* a universe is all the cells that share one held gravity,
+and ours is 2 cells or 16. *Or* each cell is a universe, as 687 stands, and some differ only by a sign. For 760:
+nothing.
 
 **O090, what the conditions don't cover: ANSWERED.** *Holes and waves:* energy fixes 36 of the 336 numbers of the bend
 at a place, and 300 are free (753). Those keep a rule of their own in any number of dimensions: their "super-energy" is
 never below nought, and is nought only where they are absent (READ, gr-qc/9912050 p. 3). They can only close a beam
-(exact, A9), so they never hold a throat. *A trade between two cells* keeps each field's own total. An energy that mixes
-two fields is off by the product of the two steps, times the strength (exact, A10). Counted in the notes that don't mix
-all is kept, if the energy goes as squares. In print, two fields that act on each other keep only their sum, where space
-has a symmetry (READ, p. 9).
+(exact, A9), if it is a whole beam of the bulk; on our plane alone their pull opens light: the leak. *A trade between
+two cells* keeps each field's own total. An energy that mixes two fields is off by the product of the two steps, times
+the strength (exact, A10). Counted in the notes that don't mix all is kept, if the energy goes as squares. In print, two
+fields that act on each other keep only their sum, where space has a symmetry (READ, p. 9).
 
 **O091, mirror images with gravity moving: NARROWED.** *New:* to first order gravity between a body and its mirror image
 always draws, moving or not, in any dimension from four up (exact, A12: a sum of squares). By 727's argument that holds
@@ -159,15 +163,16 @@ both are such a pair, and "would fall into each other if released at rest" (READ
 a size set by the bits, and one passage. A name for that fits whatever shape it turns out to be: *one-README corridor*,
 or your word, *the coin*.
 
-**O100, where position n is: FOR M.** *Another crossing in our own still bulk* (641): allowed, with a way back, and it
-shares our gravity; 684 says that n *need not*. *Past a horizon of our bulk:* past the first is our own bulk again, past
-the last nothing settles it (484). *A bulk of its own:* what is left (727). There is no way back, and its G₅ and even
-gravity's sign are free.
+**O100, where position n is: RULED (693, 684, 685, 454, 771).** *Another crossing in our own still bulk* (641): allowed,
+with a way back, and it shares our gravity; 684 says that n *need not*. *Past a horizon of our bulk:* past the first is
+our own bulk again, past the last nothing settles it (484). *A bulk of its own:* what is left (727). There is no way
+back, and its G₅ and even gravity's sign are free.
 
-**O109, five readings: FOR M.** On the coin (deduced): *Empty round the mouth* (130): kept without lines, gone with
-them. *As wide as the mouth* (131, 162): since 760 open if the math asks. *Never below nought on a ray that goes
-through* (183): can't hold at any still throat (A1). *The closing gives the whole E* (110, 111): can't hold, since all
-of n's mouth comes out as the README's light. *The light has just E* (133): kept, 6 in 100 going twice (758).
+**O109, five readings: RULED (746: all stay on the table; 760).** On the coin (deduced): *Empty round the mouth* (130):
+kept without lines, gone with them. *As wide as the mouth* (131, 162): since 760 open if the math asks. *Never below
+nought on a ray that goes through* (183): no still coin keeps it (A1). *The closing gives the whole E* (110, 111): can't
+hold, since all of n's mouth comes out as the README's light. *The light has just E* (133): kept, 6 in 100 going twice
+(758).
 
 **O110, the rulings to derive: NARROWED.** All 53 items of the list, and those since, are in
 `OPEN-CELLS-RULINGS-761.tsv` with a reason each. Of 63 rows 10 follow, 20 follow if another ruling is given, 8 are

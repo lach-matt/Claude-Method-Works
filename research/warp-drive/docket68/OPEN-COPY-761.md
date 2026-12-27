@@ -1,6 +1,7 @@
 # The copy, the read and the README's charge: O019, O046 to O050, O105, O106, O108, and M's 764 (item 761, lot "copy")
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): two answers narrowed, two questions that
+were ruled.]*
 
 Script: `lemmas/open_copy_761.py` (12 checks, 12 mutants, all caught, some 20 s). Labels: exact, computed, estimate,
 READ, recalled, assumed, deduced. No row is changed, and nothing is ruled out (746). **Words.** *E* is the README's
@@ -92,8 +93,8 @@ charge). 133: E pays for the trip, and no more than a trace of it can stay. A po
 another (recalled), which would spoil the pattern. *How anything is read out there is closed here.*
 
 ## 2. O019: could a README in superposition reach position n unsettled?
-**Verdict: ANSWERED, for the coin.** Yes: nothing on the way has to settle it, and nothing on the way needs to witness
-it.
+**Verdict: NARROWED, for the coin.** Yes, if spare light goes with it as a code: nothing on the way has to settle it,
+and nothing on the way needs to witness it.
 - **Why nothing needs to** (exact). Every step of the books holds for each branch by itself. There is no face, so there
   is no "could a face tell".
 - **Of 714's three, two fall away.** *The hot mouth:* the coin has no face, so no glow (exact for a still shape). A
@@ -109,7 +110,8 @@ it.
 - *Against it:* a holder made of matter could keep a record (READ, the same page, on bodies with parts of their own).
 
 ## 3. O047: what settles it, once for the whole body?
-**Verdict: ANSWERED but for one thing that is all of physics'.**
+**Verdict: NARROWED.** The heart is in step; what settles it the math leaves open, and M has it at 719 (3) and 740 (4):
+the README witnesses itself in position n.
 - **The heart is in step already** (exact). Since 719 the README is one instant, read on one surface. The trouble was
   the loose-parts README's: ten cells left loose would beat in step with odds of 10⁻²⁷. That README was set aside at
   720.

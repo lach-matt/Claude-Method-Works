@@ -1,6 +1,7 @@
 # The magnetic charges, and what magnetism can do for the throat (item 761, lot "charges")
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): when the charges leave, one filling for
+three forces, lines for a cold throat.]*
 
 O005, O064, O065, O069 to O072, and what they hold for 760. Script: `lemmas/open_charges_761.py` (16 checks K1 to K16,
 16 mutants, all caught, 30 to 40 s). Labels: exact, computed, estimate, READ, recalled, assumed, deduced. "Exact" is for
@@ -131,19 +132,20 @@ a spot of the hole's size with a spread of 2 millionths of a radian, so its own 
 instrument. It is 50 million times past the narrowest beam. The light's point holds the hole (720), so one focus might
 serve both (deduced).
 
-**O069, when they come back out: ANSWERED,** as an estimate on better footing (K12). 15,800 begin to leave when the
-hole's radius is 2.2 × 10⁻¹⁸ m, a hundredth of what it was, some 60 millionths of a second before the end. Then the
-count falls as the hole's surface on our plane: 1,000 left at 5 × 10⁻¹⁹ m, 100 at 1.6 × 10⁻¹⁹, 10 at 5 × 10⁻²⁰. A
-millionth of the README's bits are left when it begins. The record had 4 × 10⁻¹⁹ m, and a helper four times that. The
-helper was nearer. *Not covered:* the last few, when the hole is as small as our plane is thick.
+**O069, when they come back out: NARROWED,** an estimate on better footing, for the largest ℓ only (K12). 15,800 begin
+to leave when the hole's radius is 2.2 × 10⁻¹⁸ m, a hundredth of what it was, at most 0.2 millionths of a second before
+the end. Then the count falls as the hole's surface on our plane: 1,000 left at 5 × 10⁻¹⁹ m, 100 at 1.6 × 10⁻¹⁹, 10 at 5
+× 10⁻²⁰. A millionth of the README's bits are left when it begins. The record had 4 × 10⁻¹⁹ m, and a helper four times
+that. The helper was nearer. *Not covered:* the last few, when the hole is as small as our plane is thick.
 
-**O070, the example README's charge: NARROWED.** The 3 to 31 in 100 is settled, if one filling keeps all three forces to
-our plane (660, 676). Then their fields stand under one root (exact, K13), and it is **3.5 in 100**. The 31 needs a
-plane's push of its own for each force. *Left:* the hole is about as wide as the charge, and nobody has solved the two
-with our plane and the hole's space both free to give.
+**O070, the example README's charge: NARROWED.** The 3 to 31 in 100 would be settled, if one filling keeps all three
+forces to our plane (660, 676). Then their fields stand under one root (exact, K13), and it is **3.5 in 100**. The 31
+needs a plane's push of its own for each force. *Left:* the hole is about as wide as the charge, and nobody has solved
+the two with our plane and the hole's space both free to give.
 
-**O071, how tightly each known particle is held: NARROWED, and FOR M.** Light's own wave across our plane is sech(My).
-Matter whose mass follows the heavy field's own wave has just that shape at ν = 1 and at no other (exact, K16).
+**O071, how tightly each known particle is held: NARROWED (nature's, and not a thing to rule; 662).** Light's own wave
+across our plane is sech(My). Matter whose mass follows the heavy field's own wave has just that shape at ν = 1 and at
+no other (exact, K16).
 - *If matter is held as light is, by the one wave,* ν = 1 and a body needs **15,800** charges.
 - *If each kind may have its own,* the range stays 15,200 to 16,400. Nothing in the record picks it, since the unit of
   charge comes out alike for any ν.
@@ -174,4 +176,4 @@ of the pull that the throat of a person's README needs, or far less, and then th
 lines of another kind, that fill the whole round opening and not just our plane in it. Electric lines do that, and there
 your filling does have work: it squeezes them into threads. They would snap too, unless nothing light and charged lives
 in the bulk. What our magnetism can do is hold the corridor to both planes. For that a few tens of thousands of lines
-are enough.
+are enough on a wide coin; a cold throat takes 6 × 10⁷ to 1.6 × 10⁹.

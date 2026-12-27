@@ -1,6 +1,7 @@
 # The fields of the bulk: the lot "fields" of item 761, and what they give the holder of 760
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): what no field of spin 0 can do; the
+three forces; the push on the light field.]*
 
 O052, O077 to O080, O083 to O085, O087, O112. Script: `lemmas/open_fields_761.py` (25 checks, 25 mutants, all caught;
 some 15 s each). Labels: exact, computed, estimate, READ, recalled, assumed, deduced. Read on 2026-12-27: 1807.04726,
@@ -15,7 +16,7 @@ light field's wave; six waves are its full turn. *Reach* is in Planck units (red
 1. **No vacuum of ours holds the throat, at any depth** (computed). Known kinds push the wrong way, or give 1e-31.
 2. **Making the throat colder doesn't help the bulk's fields** (exact at the cold end), and it hurts the kinds that
    run along magnetic lines: on a coin between two universes they push it shut, the harder the colder (exact).
-3. **No field of spin 0 can hold it, however it is tied to the bend** (exact), if gravity keeps its sign on the way.
+3. **No field of spin 0 can hold it, if it only rescales gravity** (exact), if gravity keeps its sign on the way.
 4. **Our plane's own energy drives the swing outward** (exact in the plain count). It holds nothing.
 5. **Our bulk doesn't weaken gravity's push on the light field** (exact in form). By that estimate the field can't be.
 6. **ℓ stays unknown.** Nothing here derives it.
@@ -59,8 +60,8 @@ The small gates are good to about a fifth. The shape is a stand-in with a cold h
 **Laws for the holder** (exact, thin and round, both sides alike; W1). Let its push be w times its density, n = 2 +
 3w, and q the gate. It stands at Q = 1 + (n−1)q², each side weighing 2 + (n−2)q², in units of a² E, and
 > **it is steady while 4q²(n−1)(n−2) is under 8.** Near cold every such holder is.
-- *That is for round shaking only.* In a cold throat lobed ripples run off for any w above nought (`SKIN-760.md`, 3). So a
-  gas of vacuum's kind (w = ⅓) isn't a holder after all. Dust passes, and so does any w below nought.
+- *That is for round shaking only.* In a cold throat lobed ripples run off for any w above nought (`SKIN-760.md`, 3). So
+  a gas of vacuum's kind (w = ⅓) isn't a holder after all. Dust passes, and so does any w below nought.
 - **w = −⅓ is special: Q = 1 for any weights, and the width never changes while the README goes over.** A *skin*
   across the throat with nothing but its own bend term is just that, with no stuff below nought. It is the best thing
   this lot found, and has a page of its own, `SKIN-760.md`, with what goes against it.
@@ -153,7 +154,8 @@ fast it changes, would give both.
 under some 3. At 8.24 μm that is *0.008 to 3, or 3 to 13 TeV* (deduced). Nothing singles one out. A measured mass
 would.
 
-**O085, the strong and weak forces. Depth: ANSWERED as light is, exact on 675's law. Matter: NARROWED.**
+**O085, the strong and weak forces: NARROWED. Depth as light is, exact on 675's law, which is still a "suppose", and one
+filling grips 10 of the 12.**
 - *Forces.* If the law that fades light by cos² u fades all three, each has a massless field with the same strength at
   every depth, so one charge for everything (exact, B1). It is in print for any number of dimensions, crossing walls
   too: "The universality of non-Abelian gauge charges holds" (READ, 1801.02498, p. 1). *Not shown:* what happens where
