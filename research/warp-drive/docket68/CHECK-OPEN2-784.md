@@ -49,8 +49,8 @@ mutants, all caught, 35 s each; own code). Labels as in the record; pairs: small
 ## 2. The entries, in full
 - **B06.** <b>What shuts the corridor when the README is out</b> (784). Let the weight go that draws the planes
   together. It slides in, stretches the tube thin, the lines snap, and all is shut in far less than a billionth of a
-  billionth of a second (round tubes only). No weight gets to the middle. Let down slowly, it would open it.
-  <i>Left:</i> what lets go in time, where the weight goes, and whether the walls part where they meet.
+  billionth of a second (round tubes only). No weight gets to the middle. Let down slowly, it would end in the tube's
+  middle. <i>Left:</i> what lets go in time, where the weight goes, and whether the walls part where they meet.
 - **B10, answered.** <li>Who ends position n's lines (761, 775, 784): nobody has to. They tear in the tube, for both
   sides at once. Some loose ends meet and vanish, the rest fly off (an estimate).</li>
 - **N1.** <b>What keeps the tube in its place</b> (784). It weighs next to nothing. Left alone it is out of the README's

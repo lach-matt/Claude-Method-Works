@@ -32,8 +32,9 @@ whether we'd feel position n's mass (785). N3, N5 and N6 may turn up in other lo
 **What goes against us.** `ONEWAY-775.md` has the neck shut when the pull ends within 2 to 18 clocks. `LINKS-781.md` and
 `EVEN-781.md` have weight as the pull. *Put together they don't fit, unless the weight leaves at light's pace.* **[C2,
 computed in time by two codes: they do fit. Let go, the weights come in faster than they sink, stretch the tube thin,
-and it snaps shut after 110 to 310 clocks, five times that at the large mouth, with no weight in the middle. Only let
-down slowly do they open it. What follows was read off still shapes and is wrong where it says "opens".]**
+and it snaps shut after 110 to 310 clocks, five times that at the large mouth, with no weight in the middle. Let down
+slowly they end in the tube's middle (`CHECK-WEIGHT-784.md`). What follows was read off still shapes and is wrong where
+it says "opens".]**
 - **Let go, the weight slides in** (READ: half at the throat after 184 or 928 clocks). I set a thin shell of weight on
   each plane, where the neck is steady in the round, and moved it inward, lines kept (computed, W2). After 0.2 to
   3.4 in 100 of its distance **no still neck is left, and the pull is over the need at every width.** That takes some 50
@@ -89,5 +90,5 @@ down slowly do they open it. What follows was read off still shapes and is wrong
 of these questions. Your new rulings clear two things out of the tube's way: whose gravity it is, and that the energy
 goes over. They bring one in: a whole universe with mass, right beside us, ought to be felt. Two finds are new. If a
 weight on both planes holds the tube, it can be let go at the end: it slides in, stretches the tube thin, and the tube
-snaps shut *(C2)*. Let down slowly it would open the tube. And the README's own light knocks the tube out of its way, so
-something has to hold it, though very softly. Nothing here waits on a word from you.
+snaps shut *(C2)*. Let down slowly it would end in the tube's middle (`CHECK-WEIGHT-784.md`). And the README's own light
+knocks the tube out of its way, so something has to hold it, though very softly. Nothing here waits on a word from you.
