@@ -2,8 +2,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
  "meta": {
   "title": "The Master Index",
   "subtitle": "Every element on every axis of every index, each value carrying the status the data gives it",
-  "built": "2026-12-18T15:29:39+00:00",
-  "commit": "04d393ac7e05",
+  "built": "2026-12-23T02:40:23+00:00",
+  "commit": "5917960784d7",
   "generator": "tools/webindex.py over tools/populate.py",
   "names_note": "Element names are IUPAC labels for search only; they are not a figure of the index, which carries symbols.",
   "url": "https://lach-matt.github.io/Claude-Method-Works/",
@@ -12,9 +12,9 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "title": "The Master Index",
    "year": 2026,
    "url": "https://lach-matt.github.io/Claude-Method-Works/",
-   "commit": "04d393ac7e05",
-   "text": "Lach, M. (2026). The Master Index, edition 04d393ac7e05. https://lach-matt.github.io/Claude-Method-Works/",
-   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 04d393ac7e05}\n}"
+   "commit": "5917960784d7",
+   "text": "Lach, M. (2026). The Master Index, edition 5917960784d7. https://lach-matt.github.io/Claude-Method-Works/",
+   "bibtex": "@misc{lach2026_method_index,\n  author = {Lach, M.},\n  title = {The Master Index},\n  year = {2026},\n  howpublished = {\\url{https://lach-matt.github.io/Claude-Method-Works/}},\n  note = {edition 5917960784d7}\n}"
   },
   "history": [
    {
@@ -548,13 +548,55 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     "files": 1,
     "url": "https://github.com/lach-matt/Claude-Method-Works/commit/d1db1aca2d8100a45571c4a9aedf9ca378fa37a9",
     "note": null
+   },
+   {
+    "date": "2026-12-18",
+    "commit": "d69ec2a7a",
+    "files": 78,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/d69ec2a7ad7c30b0d187db7c26e7d3dce465a4d5",
+    "note": null
+   },
+   {
+    "date": "2026-12-22",
+    "commit": "d4243b248",
+    "files": 83,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/d4243b2482b4ba25f677bbfc8f88ebfb4ed162be",
+    "note": null
+   },
+   {
+    "date": "2026-12-22",
+    "commit": "b623a402f",
+    "files": 22,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/b623a402fd186dc05d8237de3ccf45ffc8a6d57b",
+    "note": null
+   },
+   {
+    "date": "2026-12-22",
+    "commit": "6aa2c680e",
+    "files": 3,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/6aa2c680eb31689e281b3231b82711dca2280626",
+    "note": null
+   },
+   {
+    "date": "2026-12-22",
+    "commit": "a0e076cf3",
+    "files": 15,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/a0e076cf328886fa7550108cd26f6e86830372cb",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "commit": "591796078",
+    "files": 13,
+    "url": "https://github.com/lach-matt/Claude-Method-Works/commit/5917960784d7a39f072b3d8d2e1fa4bb690ac83b",
+    "note": null
    }
   ]
  },
  "papers": {
   "file": "data/papers.js",
-  "bytes": 1604991,
-  "md5": "4261e797e862cc09c738112c22209f7e",
+  "bytes": 1617722,
+  "md5": "0c45cde9916226daceacc419104113fb",
   "protocol": "data/papers.js sets window.__mi.papers, loaded on demand",
   "pages": {
    "list": "data/papers/index.html",
@@ -564,18 +606,18 @@ window.__mi = window.__mi || {}; window.__mi.index = {
    "files": [
     {
      "file": "data/papers/index.html",
-     "bytes": 12201,
-     "md5": "7624126904ca78e7911f0bfed457a73c"
+     "bytes": 9893,
+     "md5": "bba67c8f67b90b28e6a5a09a6434c781"
     },
     {
      "file": "data/papers/lowdin/index.html",
-     "bytes": 45443,
-     "md5": "7322f632a1a5ebcfc02988923f20ec4a"
+     "bytes": 46148,
+     "md5": "47d51fc86d27bff972d3d21ad0d2f97c"
     },
     {
      "file": "data/papers/three-body/index.html",
-     "bytes": 28796,
-     "md5": "65844c8b69be9fe35b5b584c926a71cb"
+     "bytes": 28590,
+     "md5": "5186f41189789e7485e7b7a82f520b0b"
     },
     {
      "file": "data/papers/languages/index.html",
@@ -584,388 +626,388 @@ window.__mi = window.__mi || {}; window.__mi.index = {
     },
     {
      "file": "data/papers/indexes/index.html",
-     "bytes": 95156,
-     "md5": "78c8f4bc580d0128725b29ae4b6d6f60"
+     "bytes": 94756,
+     "md5": "300429aa170d6c8abcf589a8d528c026"
     },
     {
      "file": "data/papers/closure-law/index.html",
-     "bytes": 96683,
-     "md5": "f10c0dddbe5267741e2da9c974b0f4b7"
+     "bytes": 97085,
+     "md5": "bcc810685088b3ba3d049cf8277b742b"
     },
     {
      "file": "data/papers/lattice/index.html",
-     "bytes": 110298,
-     "md5": "354b2b1fcfa20af289551b985d841ea8"
+     "bytes": 111664,
+     "md5": "f6ddd13f41233a72c2c51e23963bf292"
     },
     {
      "file": "data/papers/bracket/index.html",
-     "bytes": 79150,
-     "md5": "4973eb23372b0f9d9d1cef77d4c68de6"
+     "bytes": 79415,
+     "md5": "f9cba27795f806d7c19669d08633296a"
     },
     {
      "file": "data/papers/polarisation-ratio/index.html",
-     "bytes": 74791,
-     "md5": "6b8f1f8fee22609a30a2ad7e38fef07e"
+     "bytes": 75002,
+     "md5": "8227b7e4bb174cb90bb33c7fa94c419b"
     },
     {
      "file": "data/papers/tower/index.html",
-     "bytes": 120421,
-     "md5": "e64ffbf91884bd486ebc830c6811662c"
+     "bytes": 120651,
+     "md5": "95bd7c5f4437f35d28b0279651b406bc"
     },
     {
      "file": "data/papers/order-recovery/index.html",
-     "bytes": 114517,
-     "md5": "e9c16022641638b824b278acfa1201ae"
+     "bytes": 115918,
+     "md5": "73246dc79e3c57210d745434a0f0e530"
     },
     {
      "file": "data/papers/parent-term-wall/index.html",
-     "bytes": 89016,
-     "md5": "770e34c1f8bd82029156f510b98e1071"
+     "bytes": 89784,
+     "md5": "8ce7fb35a15988be162ff339b5e51b81"
     },
     {
      "file": "data/papers/chemical-index/index.html",
-     "bytes": 110005,
-     "md5": "18f827a39232a2a9783c5fa72d327652"
+     "bytes": 110400,
+     "md5": "60a8f1373df818f493c051f60ce60ec9"
     },
     {
      "file": "data/papers/occupation-law/index.html",
-     "bytes": 88979,
-     "md5": "e782d8f256f5959ccfd5e5efda54c2fb"
+     "bytes": 89297,
+     "md5": "eb16a89ee8866a3c772d384373b88eac"
     },
     {
      "file": "data/papers/closure-beyond/index.html",
-     "bytes": 97651,
-     "md5": "05af94cf642edff9591870180e449420"
+     "bytes": 98213,
+     "md5": "8259b82a193bee61431fe7a429ab7cd8"
     },
     {
      "file": "data/papers/everything-is-relative/index.html",
-     "bytes": 62810,
-     "md5": "c4efb367ba8f19a8c168317871fd5ff2"
+     "bytes": 62597,
+     "md5": "b7c2b110c094b95c35ea350778b98e78"
     },
     {
      "file": "data/papers/constants/index.html",
-     "bytes": 148464,
-     "md5": "2b1bb592c9eeb7de69d6222fdad90c81"
+     "bytes": 148369,
+     "md5": "ee22c0895e443bd82c9a2e782c6483a4"
     },
     {
      "file": "data/papers/pirm/index.html",
-     "bytes": 92948,
-     "md5": "27f5ce17b6eea6c1ea671f5461a16afe"
+     "bytes": 93452,
+     "md5": "d42d908a565596cc0a8dea8943b1b1c0"
     },
     {
      "file": "data/papers/vaidya/index.html",
-     "bytes": 17153,
-     "md5": "250fcf0ee3c95b0646faf73ac66c601d"
+     "bytes": 16765,
+     "md5": "92b6e0a0a325c13a8cba2210cfa123e7"
     },
     {
      "file": "data/papers/vaidya/chapter-1/index.html",
-     "bytes": 21535,
-     "md5": "5d532c6bbce2bdab5792d831e497bb13"
+     "bytes": 21332,
+     "md5": "df4d18ce130c8e395bf8cdedd5b2127a"
     },
     {
      "file": "data/papers/vaidya/chapter-2/index.html",
-     "bytes": 53266,
-     "md5": "1cca08aa00b200c8e447fec04f211db5"
+     "bytes": 53373,
+     "md5": "23f920f77c55012671b67ffe600fc5f6"
     },
     {
      "file": "data/papers/vaidya/chapter-3/index.html",
-     "bytes": 40703,
-     "md5": "b7fd7e7a36cd79e89a23f6d9917f77b8"
+     "bytes": 40530,
+     "md5": "1578c942f81b01fdc555d5428a2c974d"
     },
     {
      "file": "data/papers/vaidya/chapter-4/index.html",
-     "bytes": 43914,
-     "md5": "ee5fca9a5a5c415476641047ec8bfe51"
+     "bytes": 43725,
+     "md5": "e14a3fe82327614be080fdb8fa47e62a"
     },
     {
      "file": "data/papers/vaidya/chapter-5/index.html",
-     "bytes": 18284,
-     "md5": "08b2ba8b2aa50ec3b61b219f53c57d20"
+     "bytes": 18117,
+     "md5": "ede23112ce498a16ff46167b5c73d4de"
     },
     {
      "file": "data/papers/vaidya/chapter-6/index.html",
-     "bytes": 45477,
-     "md5": "3e3a6a391fc2d5224ac42f5613a85662"
+     "bytes": 45288,
+     "md5": "442030970c43a152d90a342e1cccf230"
     },
     {
      "file": "data/papers/vaidya/chapter-7/index.html",
-     "bytes": 53568,
-     "md5": "ce19dda9fa81dfc24e694454616209a2"
+     "bytes": 53391,
+     "md5": "1817602ce6d57de495a53e8a25a11647"
     },
     {
      "file": "data/papers/vaidya/chapter-8/index.html",
-     "bytes": 49958,
-     "md5": "ca8231192809a9558e5edf8fc617f5e0"
+     "bytes": 49757,
+     "md5": "151147d3e4793e44966a58b44a88f1fa"
     },
     {
      "file": "data/papers/vaidya/chapter-9/index.html",
-     "bytes": 74719,
-     "md5": "8771e94ef5f591d7e577aca39fb6ea30"
+     "bytes": 74522,
+     "md5": "fcf0324bab14b90d2281ab13413d5ebd"
     },
     {
      "file": "data/papers/vaidya/chapter-10/index.html",
-     "bytes": 81301,
-     "md5": "5f2f1a5cf5355b0611d09299b16aa3e7"
+     "bytes": 81130,
+     "md5": "0757ed1dc71ce9d753610d2fc40a9588"
     },
     {
      "file": "data/papers/vaidya/chapter-11/index.html",
-     "bytes": 165092,
-     "md5": "926e077e215840adc58db4c63c4fe46b"
+     "bytes": 164917,
+     "md5": "207344518676763586d8739348e46c53"
     },
     {
      "file": "data/papers/vaidya/chapter-12/index.html",
-     "bytes": 179511,
-     "md5": "dc2829afa442ccc547e09c2b6b9c4e68"
+     "bytes": 179358,
+     "md5": "8e1060b1138e23adaa43ed691ed60ffb"
     },
     {
      "file": "data/papers/vaidya/chapter-13/index.html",
-     "bytes": 145381,
-     "md5": "9507c8c732bf411e45e944dd10cd238b"
+     "bytes": 145188,
+     "md5": "ff085e8eae4baf656bc66796ad7a3642"
     },
     {
      "file": "data/papers/vaidya/chapter-14/index.html",
-     "bytes": 281311,
-     "md5": "5f653cdff4a1c1d821c0c38674731daf"
+     "bytes": 281116,
+     "md5": "7bb6102bf1a5974e94b19c4e67a758b6"
     },
     {
      "file": "data/papers/vaidya/chapter-15/index.html",
-     "bytes": 170632,
-     "md5": "09d605b8c12b9bc8503d2b9626f21e34"
+     "bytes": 170453,
+     "md5": "bb236c5ecd9d06bb0b9eef625a957c6c"
     },
     {
      "file": "data/papers/vaidya/chapter-16/index.html",
-     "bytes": 176833,
-     "md5": "0a031be36a84d54bd375d37b8defe291"
+     "bytes": 176666,
+     "md5": "bbe53f245f7011eac742e6c07ccd7abd"
     },
     {
      "file": "data/papers/vaidya/chapter-17/index.html",
-     "bytes": 137253,
-     "md5": "7d872af0b12d2996b2e96609e8f23219"
+     "bytes": 137082,
+     "md5": "1079a960d20586729e88673915cbd089"
     },
     {
      "file": "data/papers/vaidya/chapter-18/index.html",
-     "bytes": 180308,
-     "md5": "bce587d4558a083700eb9baf0a9f3252"
+     "bytes": 180131,
+     "md5": "04195ecf45a7141ac2d3536c4ab61f6d"
     },
     {
      "file": "data/papers/vaidya/chapter-19/index.html",
-     "bytes": 174189,
-     "md5": "861b5234471a12b6067ac943d9f99331"
+     "bytes": 173996,
+     "md5": "5dec9b778322776ccf11c4939956ae22"
     },
     {
      "file": "data/papers/vaidya/chapter-20/index.html",
-     "bytes": 145989,
-     "md5": "24e75f1305273387c2df9aa2ace0bb84"
+     "bytes": 145818,
+     "md5": "35c186583b1eea72b9a1cefc041480bb"
     },
     {
      "file": "data/papers/vaidya/chapter-21/index.html",
-     "bytes": 202598,
-     "md5": "e8e621c735bfedc951b40d32282dfb3f"
+     "bytes": 202589,
+     "md5": "efd162d74383ec73d9861acd489f5d70"
     },
     {
      "file": "data/papers/vaidya/chapter-22/index.html",
-     "bytes": 112089,
-     "md5": "156c73fcfd6fe6c4a1ee46362366e933"
+     "bytes": 111902,
+     "md5": "4a5ae92079eeeef23fedf86c6116fa76"
     },
     {
      "file": "data/papers/vaidya/chapter-23/index.html",
-     "bytes": 222087,
-     "md5": "ad3e4c6acf5d2f6f5fa74c3eade4f94f"
+     "bytes": 221886,
+     "md5": "e37e996441f9b4d6e4c9483df15ba777"
     },
     {
      "file": "data/papers/vaidya/chapter-24/index.html",
-     "bytes": 440234,
-     "md5": "98d7da8f8d9706a0072d39a92ee5c0fb"
+     "bytes": 440047,
+     "md5": "c23f2f7a0d5da9680c65661c2bba59a1"
     },
     {
      "file": "data/papers/vaidya/chapter-25/index.html",
-     "bytes": 200036,
-     "md5": "addd9542e78192a0fe8ed4be87c4575a"
+     "bytes": 199857,
+     "md5": "ad173c5ee623f92ac943d34ace0d9eef"
     },
     {
      "file": "data/papers/vaidya/chapter-26/index.html",
-     "bytes": 168836,
-     "md5": "0b430f66e603b9c9ea0a8d78e48381c1"
+     "bytes": 168647,
+     "md5": "d5bea1f7b0efb721dc0afc43498c39a8"
     },
     {
      "file": "data/papers/vaidya/chapter-27/index.html",
-     "bytes": 193126,
-     "md5": "fb560b60ebe8a87f1bbfdbe9cbef5dac"
+     "bytes": 193159,
+     "md5": "26eaacad2767dbf13a11d48c85fe8391"
     },
     {
      "file": "data/papers/vaidya/chapter-28/index.html",
-     "bytes": 105880,
-     "md5": "acb2745218fa1ea86a0f7f9a7e30ce62"
+     "bytes": 105683,
+     "md5": "2ba2c6e16438ed980016d9ff23fca104"
     },
     {
      "file": "data/papers/vaidya/chapter-29/index.html",
-     "bytes": 167992,
-     "md5": "33bbb9ea2fd10e94c45d13ad2f14354c"
+     "bytes": 167783,
+     "md5": "3e136a4a3eb2269ac7b1df6691227899"
     },
     {
      "file": "data/papers/vaidya/chapter-30/index.html",
-     "bytes": 23094,
-     "md5": "9c69cac6a76556d2d795947f84c04714"
+     "bytes": 22901,
+     "md5": "af4639409274df3ff9615bf91b403860"
     },
     {
      "file": "data/papers/vaidya/chapter-31/index.html",
-     "bytes": 136052,
-     "md5": "7a6681be33eac51aed41eb0a4b25c79b"
+     "bytes": 135873,
+     "md5": "1dd323eb621f73f4aede5a4121d4a3ef"
     },
     {
      "file": "data/papers/vaidya/chapter-32/index.html",
-     "bytes": 180394,
-     "md5": "6da95717f1987ed24712daa33be00be4"
+     "bytes": 180223,
+     "md5": "3be73f30dced5be9eff6570e4311a7c6"
     },
     {
      "file": "data/papers/vaidya/chapter-33/index.html",
-     "bytes": 184533,
-     "md5": "e8b23b60f7ccd76a7eb7af309a6521da"
+     "bytes": 184344,
+     "md5": "fb4367a1dd703066266d392235eca8ae"
     },
     {
      "file": "data/papers/vaidya/chapter-34/index.html",
-     "bytes": 105507,
-     "md5": "d02084de7ea48ec1bbc9a9bb33eb6f38"
+     "bytes": 105558,
+     "md5": "481942482f207fd3e9ac48e2b9020e69"
     },
     {
      "file": "data/papers/vaidya/chapter-35/index.html",
-     "bytes": 105740,
-     "md5": "b813958a4cafaadeeea8fa6b5e699ce2"
+     "bytes": 105553,
+     "md5": "47249557ca0a705bc041191510510296"
     },
     {
      "file": "data/papers/vaidya/chapter-36/index.html",
-     "bytes": 77788,
-     "md5": "0035c9f279976fb6835ff24c2fbcc5e6"
+     "bytes": 77601,
+     "md5": "4e76de17c010035bf946c66bb5b41ace"
     },
     {
      "file": "data/papers/vaidya/chapter-37/index.html",
-     "bytes": 181177,
-     "md5": "68490fc3beac42fddf5f5cdaa74c5b25"
+     "bytes": 180994,
+     "md5": "956fbe15e2a2af05fdfe33a7f78b1032"
     },
     {
      "file": "data/papers/vaidya/chapter-38/index.html",
-     "bytes": 214568,
-     "md5": "4476a435690fa041a4cec1576f50240c"
+     "bytes": 214375,
+     "md5": "6b0d5e6561ff3b943cd6cbeb3509a664"
     },
     {
      "file": "data/papers/vaidya/chapter-39/index.html",
-     "bytes": 82198,
-     "md5": "6c851d5c557e5b465661f8e763e9027b"
+     "bytes": 81975,
+     "md5": "601234518b907f34d4c10c692e78319d"
     },
     {
      "file": "data/papers/vaidya/chapter-40/index.html",
-     "bytes": 76952,
-     "md5": "d3db0403a5d04c3839fa24678387e580"
+     "bytes": 76771,
+     "md5": "6ab01b0fcd46f35f6146fa7bdf23ff62"
     },
     {
      "file": "data/papers/vaidya/chapter-41/index.html",
-     "bytes": 33511,
-     "md5": "3ec341def2ba08bd94340b611cf7fc5d"
+     "bytes": 33332,
+     "md5": "942bf578cea1acc3e51d6240799ac6ef"
     },
     {
      "file": "data/papers/vaidya/chapter-42/index.html",
-     "bytes": 68298,
-     "md5": "2f37387b036774238ad82552a54aab6b"
+     "bytes": 68123,
+     "md5": "bbda189092ee206a557bf18ccdb21189"
     },
     {
      "file": "data/papers/vaidya/chapter-43/index.html",
-     "bytes": 59948,
-     "md5": "60db152764d7060c57ffdb3670715c5d"
+     "bytes": 59783,
+     "md5": "3f8eeffd0f8f7dd597d1a2db7536ff63"
     },
     {
      "file": "data/papers/vaidya/chapter-44/index.html",
-     "bytes": 210533,
-     "md5": "11ebd25be5b055d3edfea85871b2140d"
+     "bytes": 210376,
+     "md5": "b961c8c2924fbcc190c53337b287cfb1"
     },
     {
      "file": "data/papers/vaidya/chapter-45/index.html",
-     "bytes": 114915,
-     "md5": "43b60bcd4b1f61bdd7bb28ee81b798ff"
+     "bytes": 114740,
+     "md5": "869c134170dcc2d20c79f0a7cecb506a"
     },
     {
      "file": "data/papers/vaidya/chapter-46/index.html",
-     "bytes": 115368,
-     "md5": "46a8bbb86644aa3f88d9abc13741e43b"
+     "bytes": 115197,
+     "md5": "e3a2d9f05253924a1f34c902a81cf773"
     },
     {
      "file": "data/papers/vaidya/chapter-47/index.html",
-     "bytes": 111951,
-     "md5": "e930d82a4c8f459377ba60a179eec185"
+     "bytes": 111774,
+     "md5": "a909e03822ff537958aef1892d7116fb"
     },
     {
      "file": "data/papers/vaidya/chapter-48/index.html",
-     "bytes": 199223,
-     "md5": "8cdf925ba14005e287834cae53fda794"
+     "bytes": 199074,
+     "md5": "cb4ba4403934d42155878011ea970983"
     },
     {
      "file": "data/papers/vaidya/chapter-49/index.html",
-     "bytes": 673287,
-     "md5": "325c0d74437b1e78d0b377c0bfc3a361"
+     "bytes": 673122,
+     "md5": "77159c1539e5aee06c89142dd5c0ce6a"
     },
     {
      "file": "data/papers/vaidya/chapter-50/index.html",
-     "bytes": 132971,
-     "md5": "d71696dfd80511ccff23439659571229"
+     "bytes": 132786,
+     "md5": "6b45d20a1dd0d69fd9a99db85133d97a"
     },
     {
      "file": "data/papers/vaidya/chapter-51/index.html",
-     "bytes": 262562,
-     "md5": "c4492f441c9af3b5669eca1d8ddad395"
+     "bytes": 262379,
+     "md5": "83494483accd99d3dfe1774861ad412f"
     },
     {
      "file": "data/papers/vaidya/chapter-52/index.html",
-     "bytes": 247069,
-     "md5": "5b730823fd9f5f445fb99f0a54dbc9f6"
+     "bytes": 246898,
+     "md5": "a6fe743c76bdf97997879ad9d3fe3781"
     },
     {
      "file": "data/papers/vaidya/chapter-53/index.html",
-     "bytes": 815587,
-     "md5": "eba8515bb7b62b695deeb5a9a57e0ebc"
+     "bytes": 815416,
+     "md5": "3146d591ffb86b9ed0632d17740ee13c"
     },
     {
      "file": "data/papers/vaidya/chapter-54/index.html",
-     "bytes": 130012,
-     "md5": "d99385f57ee99e424069a604464424b4"
+     "bytes": 129829,
+     "md5": "db11a659775f0d82452359cc116ffb9f"
     },
     {
      "file": "data/papers/vaidya/chapter-55/index.html",
-     "bytes": 200728,
-     "md5": "2a0d9b2576c92603255bbd1f13c6c843"
+     "bytes": 200525,
+     "md5": "b554d1a26f4be6babf7a324759e486f1"
     },
     {
      "file": "data/papers/vaidya/chapter-56/index.html",
-     "bytes": 29818,
-     "md5": "091813f6a6417f1c496cc4339c749164"
+     "bytes": 29617,
+     "md5": "4553ed99c25798a0cb137a70b75ba808"
     },
     {
      "file": "data/papers/vaidya/chapter-57/index.html",
-     "bytes": 1258528,
-     "md5": "c2fe2b40078352c8a85d3dad9bb74e53"
+     "bytes": 1258345,
+     "md5": "d629864c621b3b384bdceb6a0ae41997"
     },
     {
      "file": "data/papers/vaidya/chapter-58/index.html",
-     "bytes": 29618,
-     "md5": "a49d518ecc90d87459ef87594113d4c0"
+     "bytes": 29577,
+     "md5": "74ef7267c2072d9f75fa82e4d534503e"
     },
     {
      "file": "data/papers/vaidya/appendix-a/index.html",
-     "bytes": 138168,
-     "md5": "bc37a9badbd347febf5acf19e097f3b6"
+     "bytes": 137993,
+     "md5": "88769732c247d93b5aa88bf186963ba5"
     },
     {
      "file": "data/papers/vaidya/appendix-b/index.html",
-     "bytes": 1953072,
-     "md5": "a7da87e21ffedc73ed1c90b9026d973b"
+     "bytes": 1953105,
+     "md5": "126666e81b34ac915dd33da0d9e49fda"
     },
     {
      "file": "data/papers/vaidya/references/index.html",
-     "bytes": 21574,
-     "md5": "adfc517dd2fb037a32b4765ed6cfe215"
+     "bytes": 21681,
+     "md5": "56ea28d64740a222f0fe08210da04280"
     },
     {
      "file": "sitemap.xml",
-     "bytes": 13416,
-     "md5": "dda174a5e18f05238d48a0c623649a8f"
+     "bytes": 13924,
+     "md5": "e47b256e9860092423d119eb24b5dc97"
     },
     {
      "file": "robots.txt",
@@ -1603,8 +1645,8 @@ window.__mi = window.__mi || {}; window.__mi.index = {
   },
   {
    "file": "data/papers.js",
-   "bytes": 1604991,
-   "md5": "4261e797e862cc09c738112c22209f7e",
+   "bytes": 1617722,
+   "md5": "0c45cde9916226daceacc419104113fb",
    "what": "the released papers, rendered"
   },
   {

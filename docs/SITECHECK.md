@@ -68,7 +68,7 @@ boot or element load and reports it on the console only, so console errors count
 the harness itself turns away from another host (the fonts). Each scenario has three minutes; one
 that stops responding is reported as failed and the run goes on.
 
-## What it checks — 44 scenarios, 274 checks
+## What it checks — 48 scenarios, 309 checks
 
 Each scenario runs in fresh browser contexts, closed when it ends, so one cannot leak into the next;
 a scenario that throws is reported as a failure and the run goes on.
@@ -151,27 +151,41 @@ a scenario that throws is reported as a failure and the run goes on.
   paper opens from the list at an address of its own, which it names as canonical; its head carries
   the title, the author, the date its byline prints, a description, and its PDF by an absolute
   address in the page's own directory, where it is served whole; its text is the explorer's text
-  word for word; its three figures are served from beside it at the sizes the paper records; its one
+  word for word; its three figures are served from beside it at the sizes the paper records, each set
+as a `<figure>` with its caption and `alt` text, and the index paper's subtitle sits in its title's
+`<hgroup>`, so that its outline skips no level ("What Bing's guidelines ask"); its one
   script element is the JSON-LD block; its links lead to the list, the PDF and itself in the
   explorer; and nothing scrolls sideways, a wide table scrolling in its own frame. The Löwdin
   paper prints no date: its page carries the day it first went onto the site, as its date and as
   the date it went online, with a footer that says that is what the date is, and no PDF, because it
   has none; the index paper's says its PDF is withheld and what was masked, and carries its own day. With scripting on: the sitemap names the explorer,
-  the list, every page and every PDF, in that order and nothing else, and each address is served;
+  the Warp page, the list, every page and every PDF, in that order and nothing else, and each address is served;
   the ownership file Google gave the author is served at the root as given; the robots file names
   the sitemap; the explorer names its own address as canonical; a paper in
   the explorer links to its plain page and the dialog to the list, with the PDF link still found by
   its exact text; and following those links goes there and back. The sitemap now names every
-  chapter's page too (96 addresses), the explorer and the list carry no `lastmod`, and every
-  `lastmod` is a W3C date; the list holds all eighteen. And, with scripting on so that a script
+  chapter's page too (97 addresses), the explorer, the Warp page and the list carry no `lastmod`, and every
+  `lastmod` is a W3C date; the sitemap read as a page, as Bing's site scan read it, has `lang="en"`,
+  its title, a description of 25 to 160 characters and one `<h1>`, and read as XML it is
+  well-formed with the same title and every address; the list holds all eighteen. And, with scripting on so that a script
   error would count, the reader's edition as plain pages at desktop and phone width: its own page
   names itself as canonical and carries the title, the author, the year (`2026`), no online date
   and its PDF beside it, which is served; its JSON-LD is a ScholarlyArticle of `2026-12`; it runs no
   script; its body is the title block, the abstract and the contents, all 73 entries linked to the
   61 pages, each served; Chapter 12 opens from the contents at an address of its own, canonical to
   itself, with no `citation_*` tag and no script element at all, its links up, back to Chapter 11
-  and on to Chapter 13 served; nothing scrolls sideways; its next link opens Chapter 13, and its
-  link to the explorer opens the paper there on the same chapter.
+  and on to Chapter 13 served; it carries one `<h1>`, the masthead naming the paper, and a
+  description of 25 to 160 characters, the two things Bing's report counted as errors on a page
+  (docs/WEB-INDEX.md, "What Bing's report found"); nothing scrolls sideways; its next link opens Chapter 13, and its
+  link to the explorer opens the paper there on the same chapter. The Warp page at desktop and phone
+  width: its button reads "Warp", stands right after Indexes and is in view; it opens an address of its
+  own, canonical to itself, with `lang="en"`, a title naming the site, a description of 25 to 160
+  characters and one `<h1>`; it runs one script, its shell's own, and any other put on it is refused by
+  the page's own policy; every link within it finds its place; nothing scrolls sideways; and its link back
+  opens the explorer. It opens light on a device set to dark; its ◐ button is the one such switch in view,
+  and turns it dark, and it is still dark when opened again; the explorer has the same choice, each way,
+  also when gone back to and in another tab; and with scripting off the page is light and shows no button.
+  The map's own words are not checked, because they change between builds.
 
 - **`caveats`** — the caveats as reviewed on 2026-10-17 (docs/CAVEATS.md). The root plate lists
   eleven, each with its state, and every repaired one prints what it read before. The Z > 108 caveat

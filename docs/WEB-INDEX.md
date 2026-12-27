@@ -1045,7 +1045,12 @@ which the page, the cite line and the console footer read from `meta`), by the a
 research tree is named for is published. So the tree's own name is a private pattern in the guard
 (`(?i)\bwarp\b`, `warp-drive`), every path the site prints from that tree is rewritten by
 `public_path()` to `research/…`, its root is printed as "the research tree", and the selftest walks
-every paper's non-body fields as well as the index and the particle file for it.
+every paper's non-body fields as well as the index and the particle file for it. **One exception, by
+the author's decision of 2026-12-23**: the "Warp" button and the page it opens, which carries the
+research tree's map in full, its internal file names and references included ("The Warp page"), with
+the sitemap's two mentions of that page, its address and its place in the description. The rule stands
+everywhere else: the guard still walks everything under `data/`, and the selftest fails on a third
+mention in the sitemap or one on any other plain page.
 
 
 The books the index is drawn from are unpublished and not peer reviewed, and the author's ruling
@@ -1419,7 +1424,8 @@ head carries
 - `citation_pdf_url`, for the fifteen that carry a PDF — not for the two that have none, and not
   for the index paper, whose PDF is withheld, which the page's footer says with what was masked;
 - a description (the paper's standfirst, else the first paragraph of its abstract, cut at a word
-  to 300 characters with the cut marked), Open Graph tags, a canonical link naming the page's own
+  to 160 characters with the cut marked, the mark counted; 300 until 2026-12-22, when Bing's report
+  counted a longer one as an error), Open Graph tags, a canonical link naming the page's own
   address, and one JSON-LD `ScholarlyArticle` block, which is data for an indexer and the only
   `script` element on the page.
 
@@ -1429,18 +1435,22 @@ it, and a body of the title block, the abstract and the contents, every entry li
 chapters, appendices and the references has a page of its own, `data/papers/vaidya/<id>/index.html`
 (61 pages): its text as the explorer shows it, a canonical link naming itself, a link up to the
 paper's page and links to the pages before and after it (`rel="up"`, `"prev"`, `"next"`, above and
-below the text), Open Graph tags and a description, and **no `citation_*` tag and no script at all**,
+below the text), a masthead naming the paper above them, Open Graph tags and a description, and
+**exactly one `<h1>`**: the text is set as the paper sets it, a Part's heading an `<h1>` and a
+chapter's an `<h2>`, so the twelve chapters that open a Part carry the Part's and the masthead is a
+paragraph set the same way, and on the other 49 pages, which carry none, the masthead is the `<h1>`
+— nothing in the text is changed for it. And **no `citation_*` tag and no script at all**,
 not even JSON-LD — the paper is one article, and a chapter's page is a page a reader lands on, not a
 second article for an index to list. Its footer names the paper it belongs to, the renderer and
 pandoc's version, and the source's and the file's md5. The largest is Appendix B's, 1,952,783 bytes;
-every plain file must be under 10 MB (asserted). `edition_page_faults` holds all of it, and the
-selftest's negative controls give it a chapter page carrying a citation tag, one carrying a script,
-and one missing.
+every plain file must be under 10 MB (asserted). `edition_page_faults` holds all of it, the one
+`<h1>` included, and the selftest's negative controls give it a chapter page carrying a citation
+tag, one carrying a script, and one missing.
 
 **Three more files make them reachable.** `data/papers/index.html` lists all eighteen with
 byline, description and plain links. `sitemap.xml`, at the site's root, names the explorer, the
-list, every page, every PDF and every chapter's page — 96 addresses (33 before the reader's
-edition). `robots.txt` names the sitemap; **it is inert where the
+Warp page, the list, every page, every PDF and every chapter's page — 97 addresses (33 before the
+reader's edition, 96 before the Warp page). `robots.txt` names the sitemap; **it is inert where the
 site is served today**, because a crawler reads that file only at the root of a host and
 `lach-matt.github.io/Claude-Method-Works/` is not one. It says so in its own comment and takes
 effect when the site has a domain of its own. `index.html` links the list in its markup (the
@@ -1459,7 +1469,8 @@ its last commit or never committed; and a last commit that is a **shallow clone'
 in `.git/shallow` (read at build, not hard-coded), since such a commit appears to add every file it
 holds and its date is the clone's horizon, not the file's. **The explorer and the list carry none**:
 each is made from every paper's record, the hand-written page and the generator, and no single
-commit dates what a reader is served at either. The dates are kept in each record (`lastmod`:
+commit dates what a reader is served at either. **Nor does the Warp page**, which changes between
+builds, so a date written at a build would soon be false. The dates are kept in each record (`lastmod`:
 `page`, `text`, `pdf`), so the sitemap stays a function of `data/papers.js`. Built in this
 session's shallow clone, 67 addresses carry one: the reader's edition's page, PDF and 61 chapter
 pages (2026-12-13), and the twenty-six constants and positive-geometry papers' pages and PDFs
@@ -1498,6 +1509,130 @@ as given. It is neither hand-written site nor generated data, no build writes or
 PDFs' own metadata (no author field, a title with line breaks) can change only at a next release,
 since a released PDF is never re-rendered; a DOI is a deposit the author decides on.
 
+**What Bing's report found, 2026-12-22.** With the site registered in Bing Webmaster Tools, its
+URL inspection ("Analyze SEO/GEO issues") reported five errors, one instance each. **Four were the
+sitemap's**: title, meta description, meta language and `<h1>` missing, on a URL served as
+`application/xml`, gzip-encoded to 902 bytes (`gzip -9` of `sitemap.xml` is 906), last modified at
+the 18 December deploy, and `sitemap.xml` is the only XML file the site serves. Those four are page
+checks run on a file that is not a page. Nothing links the sitemap, it does not list itself, and
+Pages cannot send the `X-Robots-Tag` header that would keep it out of an index, so Bing applies page
+checks to it. They were first read as unanswerable, a sitemap having no head, language tag or
+heading under the sitemaps.org protocol and adding any making it invalid, and the sitemap was left
+as it was; that reading was wrong, and the four are answered in the sitemap itself (below,
+"The sitemap's own head"). **The fifth was real**, a description longer than the 25 to 160 characters Bing accepts: the
+explorer's own (184) and every paper's (cut at 300) were longer, and 77 of the 81 pages were over.
+Both are now within it: the explorer's hand-written description is 157 characters, and a paper's
+or a chapter's is cut to 160. The same audit run over every page for what the report counts as an
+error found **49 chapter pages with no `<h1>`**, an error Bing had not yet reached; each now has
+one (above). The selftest holds every page, the explorer's among them, to one `<h1>` and a
+description of 25 to 160 characters. Two things the report counts as warnings or notices are
+measured and left, each because changing it changes what a page is: 70 titles over 70 characters
+(a page's title names the paper, and six of the eighteen paper titles are longer than that alone) and 35 pages
+over 125 KB of HTML (a paper's or a chapter's text on one page; Appendix B's is 1.95 MB). A third,
+51 of the 61 figures with an empty `alt`, was left that morning as well, and repaired the same day
+when the site was read against Bing's guidelines (below).
+
+**The sitemap's own head, 2026-12-22.** The author's decision the same day reversed the ruling that
+left the sitemap as it was: the four errors Bing's scan counted on it are answered in the sitemap
+itself. The protocol has room for them. Its schema (`sitemap.xsd`, last modified 2008-03-26) opens
+`<urlset>` with `<xsd:any namespace="##other" processContents="strict">`, any number of elements of
+another namespace before the first `<url>`, and a sitemap reader passes over what it does not
+know. The sitemap now opens with an XHTML 1.0 `<html lang="en" xml:lang="en">` there: its `<head>`
+holds a `<title>` ("Sitemap · The Master Index"), a description of 146 characters and the
+`content-language` meta that Bing's own help names, and its `<body>` one `<h1>`; the addresses, 96
+that day, follow it unchanged (`sitemap_head`). **Read as XML** it validates against `sitemap.xsd` with the
+wildcard processed strictly against XHTML 1.0 Strict's schema (`xmllint --schema`; the sitemap
+schema read from sitemaps.org through a web connector, since the proxy refuses the host, and
+XHTML's and the XML namespace's taken from the `xmlschema` 4.3.2 wheel on PyPI), and the same
+validator rejects the head moved after a `<url>`, a head with no `<title>` and an `<h1>` put in
+`<head>`. **Read as a page**, as Bing's scan read it, an HTML parser that meets an `<html>` tag
+inside the body copies its attributes onto the document's own `<html>`, so in Chromium the page has
+`lang="en"`, `document.title` is the title, the description and the one `<h1>` are found, and the
+96 addresses are all still there. One limit is measured and stands: the title sits in the body, so
+a checker that looks for it only inside `<head>` would not find it, and nothing a sitemap can carry
+changes that. The usual way to make a sitemap read as a page, an XSL stylesheet, was set aside:
+Chrome 158 (17 November 2026) and Edge 159 (10 December 2026), the browser Bing renders with, no
+longer apply one. The selftest holds the head both ways (`sitemap_head_faults`, `sitemap_as_page`),
+with controls for the head missing, after a `<url>` or doubled, without its language, title or
+description, with a second `<h1>` or a description over 160 characters; `sitemap_faults` now
+follows the schema's order (an element of another namespace only before the first `<url>`; a
+sitemap with no head still passes, since the protocol asks for none); `--verify` runs both; and
+`sitecheck.mjs` reads the served sitemap as a page and as XML. Whether Bing's next scan counts the
+four answered is Bing's to say, after the author resubmits the sitemap by hand. One cost may come
+with it: Google's sitemap report has been seen to warn "Invalid XML tag" on an extension element it
+does not recognise (a 2014 report, for elements inside `<url>`) while still reading every address,
+so Search Console may count the head as a warning. If Bing's or Google's sitemap report names it,
+the head is one function to drop (`sitemap_head`) with its two checks.
+
+**What Bing's guidelines ask, 2026-12-22.** The Bing Webmaster Guidelines
+(`bing.com/webmasters/help/webmaster-guidelines-30fba23a`) were read against the site the same day,
+one guideline at a time, and the audit run over all 81 plain pages and the explorer's own.
+**Met as the site was built:** the sitemap lists only canonical addresses (every one of the 81 pages
+names itself as canonical, and the 15 PDFs have no other address), every address it lists is reached
+from the explorer by plain `<a href>` links, it dates what the build can date exactly, and Pages
+sends an `ETag` and a `Last-Modified` with every file; no page carries `noindex`, `nosnippet`,
+`noarchive`, `nocache` or `data-nosnippet`; no two pages share a title or a description; every
+page's structured data names an author, a headline and a date its visible text prints; and no
+address has moved, so there is no redirect to make, and one removed would answer 404. **Repaired,
+three faults and one beside them.** (1) *The explorer's only crawlable link to the papers sat in a
+closed dialog*: its header's Papers control was a button, and the one `<a href>` on the page, to
+the plain list, was inside the Papers dialog, which a crawler reads as hidden. The control is now
+that link: a click opens the dialog as before, a click with a modifier key opens the list, and a
+crawler follows it from the header. The selftest now requires the link inside the header.
+(2) *No figure was marked as one*: none of the 61 images on the papers' pages sat in a `<figure>`,
+and 51 had an empty `alt`. The renderer now sets each image with the caption the paper prints under
+it (the paragraph that opens "Figure N." or "Fig. N:", a label followed by a full stop or a colon,
+or the rest of the image's own paragraph) as a `<figure>` and its `<figcaption>`, and an image the
+paper gives no `alt`, or only a label ("Figure 1a"), takes the first sentence of its caption as
+`alt`, whole and without the label the caption under it prints, and of a figure in panels the first
+sentence of each panel its caption names at the start of a sentence besides ("(a)", "Left:",
+"Upper:", "Centre left:", "Below,", "The inset"), the panel's mark kept (`_figures`, `_alt_text`);
+a list of figures, an item each, fills each item's `alt` from its item. Three points of that rule
+came from Graphify's two reviews of the pull request the same day, and each was measured before it
+was repaired: the `alt` had first been the caption
+cut at 160 characters, as a description is, and 46 of the 57 stopped mid-sentence ("Left: as…"),
+where a caption's first sentence is never cut (median 110 characters, longest 293); and a caption
+had first been any paragraph opening "Figure N", so a paragraph of the text opening "Figure 4 shows"
+under an image would have been taken for its caption. None of the 57 was such a paragraph (each
+caption's label is followed by ". "), so the label rule moves nothing on the site today; and the
+first sentence of a caption in panels describes its first panel alone, which 16 of the 18 figures
+naming two or more panels then did (lattice's Figure 5 gave its panel (a) and not the joint rate of
+panel (b)); the other two are the closure-beyond paper's, whose `alt` was its whole caption. The
+selftest now holds all three, with a paragraph of that kind left as text, a mark inside a sentence
+naming no panel, and every page's figures held to an `alt` that names each panel its caption names.
+The closure-beyond paper writes its four captions as the images' `alt` text, as pandoc reads a
+caption (`![**Figure 1.** …](…)` alone in its paragraph): its PDF prints them, and the site had
+shown them to no reader, so they are now each figure's caption too, and each `alt` follows the rule
+above, without the label the caption now prints. The Löwdin paper gives each of its six images a
+bare label as `alt`, "Figure 1a" to "Figure 5", and each is now filled from its caption; its Figure 1
+is two images, the second's caption the paragraph under it opening "(b)", so an image whose `alt` is
+a panel's label now takes the paragraph under it as its caption when that opens with the panel's
+mark, and no other paragraph. On the build before this rule the selftest's page check flags 22
+figures (the 16 and the Löwdin six) and on this one none. Nothing else in the text
+changes: only the elements that carry it. 58 of the 61 images are now figures with their captions,
+the other three items of the three-body paper's list of figures, and every image on every page has
+`alt` text that describes it. (3) *Two pages skipped a
+heading level*: the index paper and the reader's edition both write "# Title" and then "### Subtitle",
+an `<h1>` followed by an `<h3>`. The pair is now the title's `<hgroup>`, the subtitle a paragraph in
+it keeping its id, so the contents still link to it (`_subtitle`); a subtitle one level under its
+title is left as the heading it is. The beside: the Löwdin paper's captions, written `***Figure 1.**
+text*`, rendered as `<b><i>Figure 1.</b> text</i>`, mis-nested; they now nest as GitHub nests them,
+`<i><b>Figure 1.</b> text</i>`. The selftest holds every page to an outline that skips no level, an
+`alt` on every image and a caption on every figure, with negative controls, and the site check
+holds a paper's figures and the index paper's subtitle in a browser. **Not done, and why.**
+*IndexNow* (guidelines 2, 4, 9 and 19), which tells Bing at once when an address is added, changed
+or removed: it needs a key file served from the site and a request to `api.indexnow.org` after each
+deploy, and this session's network refuses both `api.indexnow.org` and `www.bing.com`, so it could
+run only in the Pages workflow or from another machine. It is left for the author to decide; until
+then Bing reads the sitemap's `lastmod`, and Bing Webmaster Tools' URL Submission takes addresses by
+hand. *The explorer's own content is drawn by script* (guideline 8): the element table and the
+indexes are rendered in the browser, and a crawler that runs no script reads the page's controls and
+dialogs. The papers, the site's text, each have their plain page; a page per element would be a new
+part of the site, over a hundred generated pages, which the guidelines' "automatically generated
+content at scale" also weighs against, and it is not built. *Each PDF beside its page* (guideline 6,
+one content at one address): a paper's PDF is the copy the author released, the file a scholarly
+index reads through `citation_pdf_url`, and it stays in the sitemap beside its page.
+
 **Three render defects were found and repaired while these pages were built**, each of which the
 dialog had shown too: a paragraph a paper wraps in `<div class='abstract'>` printed its tags as
 text (the three-body paper's abstract; now `<p class="abstract">`), `<sup>`/`<sub>`/`<b>`/`<i>`
@@ -1505,6 +1640,79 @@ written as HTML in a paper's text printed as text (the lattice paper's z<sup>q</
 markup where bare and balanced, a code span and any other angle bracket staying text), and a
 card's byline was taken from the first bold paragraph that printed a middle dot, which for the
 occupation-law paper is its standfirst (now the name in bold and then the dot).
+
+## The Warp page
+
+`public/warp/index.html` is the research tree's own map — `chainmap.html`, the chain from start to
+finish with every row's standing — at an address of its own, opened by the **Warp** button after
+Indexes. The author asked for it on 2026-12-23: the name is "Warp", the map is shown complete, it
+always follows its newest version, and a search engine can list it, which it could not do for a
+claude.ai link.
+
+**It is not made by `webindex.py`.** `tools/warpmap.py` (standard library, `--selftest`, `--verify`)
+sets the map in a page: the document's head, a description, its canonical address, and a bar that
+links back to the explorer. The map inside is carried byte for byte but for the site's name, added at
+the end of its title, and the page names the commit it came from and the map's md5, so `--verify`
+takes the map back out, without that addition, and holds it against both. `webindex.py` knows the
+page's address, for the sitemap, and its `--verify` and `--selftest` check the page; neither writes it.
+
+**It opens light, and the ◐ button in its bar turns it dark and back**, by the author's decisions of
+2026-12-23. The map has both sets of colours: alone it follows the reader's device, and in a page it takes
+the one named by `data-theme` on `<html>`, so the shell names it and the map is unchanged. The choice is the
+explorer's own, kept in the browser under the same name (`theme`), so a change on either page holds on both,
+also in another tab and on going back to a page the browser had kept. Until a reader chooses, the page is light whatever the
+device is set to, and a `color-scheme` of `only light` keeps a browser from darkening it.
+
+**The map's own switch is set aside here.** Since item 657 (2026-12-23) the map has a light and dark switch of
+its own, for where it stands alone; it needs two scripts, and keeps its choice under another name. On the
+site those scripts, a plain `<script>` that names `data-theme`, are carried as escaped text under a type no
+browser runs, and the map's button is hidden, since the bar has one. `--verify` still gives the map back
+byte for byte. The first map with the switch was refused, and the page kept the map before it until this.
+
+**No script can run on it but that button's.** The explorer, at the same origin, can keep a reader's own
+API key in the browser's storage, and a script on any page of the site could read it. So `warpmap.py`
+refuses a map that carries any other script, a frame, a form, an event handler, a script address or a style sheet from
+anywhere but Google Fonts, and the page's own content policy tells the browser to run one script, named by
+the sha256 of its text, and no other. That script is `SCRIPT` in `warpmap.py`: it reads and writes the
+light or dark choice and nothing else, and without it the button stays hidden. The policy is the wall,
+since it holds whatever a browser makes of odd markup, and `sitecheck.mjs` proves it by trying four routes: an element, a handler, a handler hidden in a drawing's style, and a link with two
+addresses. With the policy taken out, that check fails. The refusals come before it, and read the map
+both as elements and as plain text.
+
+**It is kept current by `.github/workflows/warp-map.yml`.** The job finds the newest version of the
+map on the research branch or `main`; runs the map's own checker, `map_audit.py`, over it, which
+holds the page to the research record; makes the page; commits that one file to `main`; and starts
+the Pages deploy by name, since a commit made with a workflow's own token starts no other workflow.
+It is two jobs, because the checker is the research branch's own code: the first runs it with a token
+that can only read, and the second, on another machine, holds the token that can write and runs
+nothing of that branch's, reading the map again as a file and making the page with `main`'s own
+`warpmap.py`. In one job the checker could have left a git hook for the commit that followed, which
+would then have run with the write token (found in review of the pull request, and reproduced). The
+page is made afresh on `main` as it stands at each try to push, never merged, so a run says
+"published" only when the page is on `main`.
+**There is no review step**, by the author's decision. A map the checker or `warpmap.py` turns away is
+not published and the last good page stays: the run fails if a change to the map started it, and only
+warns if the timer did. It never publishes a map older than the one on the page.
+
+**When it runs.** Every quarter of an hour, which GitHub may run late; and within a minute or two of a
+push to the research branch that changes the map, once that branch holds
+**`.github/workflows/warp-map-changed.yml`**. That file holds no permission and only says that the map
+changed; the end of its run starts `warp-map.yml` by `workflow_run`. The step between them is there
+because GitHub reads a push's workflows from the branch pushed to, so a push that started the job
+itself could have brought its own version of the part that can write to `main`, where a workflow
+started by `workflow_run` or the timer is read from `main` alone. It keeps this job from handing its
+token to another branch's code; it is no wall around `main`, which is not protected, so whoever can
+push to the repository can push there too. If the research moves to another branch, the three places
+that name it change: two in `warp-map.yml`, one in `warp-map-changed.yml`.
+
+What was measured before it was relied on, 2026-12-23: the checker passes on a bare checkout of
+`docket68/`, under Python 3.11 and 3.12, for each of the map's fifteen newest versions; and the
+jobs' own steps, run against a stand-in repository in thirty-five cases, publish a newer map (from a
+partial copy, with `main` moving meanwhile, a push refused, a push that landed but reported failure),
+leave an older one alone, settle two maps saved in the same second the same way every time, keep a
+checker that plants hooks and rewrites the page maker away from the write token, and refuse a map that
+fails its checker or carries a script, however the run was started. A run on GitHub itself can only
+follow the merge that puts the workflow on `main`.
 
 ## Provenance
 
@@ -1549,7 +1757,9 @@ build exits 0 without any of them:
   holds nearly all of its blobs and fetches the rest as it checks out. It has to be the whole tree:
   the instruments read `recovered/` and `extracted/` beside their own directory. A build from this
   checkout's own tree instead gives the same `particles.js` but for that one stamp, so the option
-  keeps a record, not a result.
+  keeps a record, not a result. The selftest takes the same two options and needs them: run against this
+  checkout's tree on 2026-12-22 it failed one check of 440, the page md5s the index records, at the
+  two papers read from the pinned tree (`indexes`, `languages`), and passed all 440 against it.
 - **pandoc 3.1.3 on the path**, for the reader's edition, whose renderer runs it. Without it a build
   stops on that paper. `--verify` renders the paper again from its source and compares it with the
   chapter files byte for byte only where the pandoc on the path is the version the record names;
@@ -1665,5 +1875,6 @@ all: `public/` copied to a phone and `index.html` opened from the file system is
 It is not a member, a Register entry, or mirrored content, and it writes to none of them.
 `public/data/` is derived from `method/members/LW1-ground.py`, `method/members/tower-2.py`,
 `tools/cypher.py`'s ℛ and `drive/The Method Materials/COORDINATES-2_13.csv`, through
-`tools/populate.py` alone. It replaces an earlier `public/index.html` and
+`tools/populate.py` alone; the Warp page beside it is made by `tools/warpmap.py` from the research
+tree's map. It replaces an earlier `public/index.html` and
 `tools/export_web_index.py` whose figures were invented rather than read; that pair is gone.

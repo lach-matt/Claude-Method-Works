@@ -36,7 +36,7 @@ const RAW = 'https://raw.githubusercontent.com/lach-matt/Claude-Method-Works/';
 // the files held against GitHub's copy before a commit's bytes are served
 const KEY_FILES = ['index.html', 'script.js', 'style.css', 'data/index.js', 'data/papers.js',
   'data/papers/everything-is-relative/EVERYTHING-IS-RELATIVE.pdf', 'data/papers/constants/HIERARCHY-OF-THE-26-CONSTANTS.pdf',
-  'data/papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf', 'data/papers/index.html', 'data/papers/pirm/index.html', 'sitemap.xml'];
+  'data/papers/pirm/INDEX-AND-LEDGER-OF-POSITIVE-GEOMETRIES.pdf', 'data/papers/index.html', 'data/papers/pirm/index.html', 'warp/index.html', 'sitemap.xml'];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.pdf': 'application/pdf', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.tsv': 'text/tab-separated-values; charset=utf-8',
   '.json': 'application/json', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8' };
@@ -595,6 +595,14 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the papers as plain pages, sc
   ok('that PDF is served whole from beside the page', r.pdf && r.pdf[0] === 200 && r.pdf[1] === held.pdf[1], { pdf: r.pdf, want: held.pdf[1] });
   ok('the text is the explorer\'s text, word for word, under the same title', r.h1 === held.title && r.text === held.text, { h1: r.h1, chars: [r.text.length, held.text.length] });
   ok('its three figures are served whole from beside the page, each at the size the paper records', r.figs.length === 3 && r.figs.every((f, k) => f[0] === 200 && f[1] === held.figs[k]), { figs: r.figs, want: held.figs });
+  // what Bing's guidelines ask of a page's images and headings (2026-12-22): each figure set as one, with its caption and
+  // alt text; a title's subtitle set in the title's <hgroup>, so that the outline skips no level
+  const fg = await p.evaluate(() => [...document.querySelectorAll('article.paper img')].map((i) => { const f = i.closest('figure'); return [!!f, !!(f && f.querySelector('figcaption')), (i.getAttribute('alt') || '').length]; }));
+  ok('each of its figures is set as a figure, with its caption and alt text', fg.length === 3 && fg.every(([f, c, a]) => f && c && a > 0), { fg });
+  const o = await p.evaluate(async () => { const d = new DOMParser().parseFromString(await (await fetch('../indexes/index.html')).text(), 'text/html');
+    const lv = [...d.querySelectorAll('h1,h2,h3,h4,h5,h6')].map((h) => +h.tagName[1]);
+    return { skips: lv.filter((b, k) => k && b > lv[k - 1] + 1).length, sub: (d.querySelector('hgroup > h1 + p.subtitle') || {}).textContent || null }; });
+  ok('a paper with a subtitle under its title sets the two as one <hgroup>, and its outline skips no level', o.skips === 0 && /admissible chart/.test(o.sub || ''), o);
   ok('the page runs no script: its one script element is data for an indexer, naming the paper, its author and its date',
     r.scripts === 0 && JSON.stringify(r.ld) === JSON.stringify([['ScholarlyArticle', held.title, '2026-12-04', 'Matthew Lach']]), { scripts: r.scripts, ld: r.ld });
   ok('it leads back by plain links: to the list, to its PDF, and to itself in the explorer',
@@ -616,18 +624,25 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the papers as plain pages, sc
 scenario('pages', 'the sitemap, and the way between the explorer and the plain pages', async ({ open, ok, W }) => {
   const p = await open(DESK); await p.goto(B + '#paper=pirm'); await W(p, 3000);
   const s = await p.evaluate(async (base) => { const xml = await fetch('sitemap.xml').then((r) => r.text()), robots = await fetch('robots.txt').then((r) => r.text());
-    const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), want = [base, base + 'data/papers/index.html'];
+    const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), want = [base, base + 'warp/index.html', base + 'data/papers/index.html'];
     for (const x of window.__mi.papers.filter((y) => y.held)) { want.push(base + 'data/' + x.page); if (x.pdf) want.push(base + 'data/' + x.pdf.file); for (const e of (x.contents || []).filter((c) => c.kind !== 'part')) want.push(base + 'data/' + e.page); }
     const plain = [...document.querySelectorAll('.paper-toc a')].find((x) => x.textContent === 'plain page'), pages = document.querySelector('#dlg-papers .dlg-pages');
     const own = await fetch('google0ea082f8acaf644f.html').then(async (r) => [r.status, await r.text()]);
     const dates = [...xml.matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?<\/url>/g)].map((m) => [m[1], m[2] || null]);
-    return { own, locs: locs.length, same: JSON.stringify(locs) === JSON.stringify(want), xml: xml.startsWith('<?xml'), status: await Promise.all(locs.map((u) => fetch(u, { method: 'HEAD' }).then((r) => r.status))),
-      undated: dates.slice(0, 2).map((d) => d[1]), lastmod: dates.filter((d) => d[1]).every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d[1])), every: dates.length === locs.length,
+    // the sitemap read as a page, as Bing's site scan read it, and as the XML a sitemap reader parses
+    const hp = new DOMParser().parseFromString(xml, 'text/html'), xp = new DOMParser().parseFromString(xml, 'application/xml'), dm = hp.querySelector('meta[name=description]');
+    const asPage = { lang: hp.documentElement.lang, title: hp.title, desc: dm ? dm.content.length : 0, h1: hp.querySelectorAll('h1').length };
+    const asXml = { err: !!xp.querySelector('parsererror'), title: xp.title, urls: xp.getElementsByTagNameNS('http://www.sitemaps.org/schemas/sitemap/0.9', 'url').length };
+    return { own, asPage, asXml, locs: locs.length, same: JSON.stringify(locs) === JSON.stringify(want), xml: xml.startsWith('<?xml'), status: await Promise.all(locs.map((u) => fetch(u, { method: 'HEAD' }).then((r) => r.status))),
+      undated: dates.slice(0, 3).map((d) => d[1]), lastmod: dates.filter((d) => d[1]).every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d[1])), every: dates.length === locs.length,
       robots: (/^Sitemap: (.+)$/m.exec(robots) || [])[1], plain: plain && plain.href, pages: pages && pages.href, pdf: [...document.querySelectorAll('.paper-toc a')].filter((x) => x.textContent === 'PDF').length,
       canonical: (document.querySelector('link[rel=canonical]') || {}).href }; }, B);
-  ok('the sitemap names the explorer, the list, every paper\'s page, every PDF and every chapter\'s page, in that order and nothing else, and each address is served',
-    s.xml && s.same && s.locs === 96 && s.status.every((x) => x === 200), { xml: s.xml, same: s.same, locs: s.locs, bad: s.status.filter((x) => x !== 200) });
-  ok('the explorer and the list carry no lastmod, and every lastmod is a W3C date', s.every && JSON.stringify(s.undated) === '[null,null]' && s.lastmod, { every: s.every, undated: s.undated, lastmod: s.lastmod });
+  ok('the sitemap names the explorer, the Warp page, the list, every paper\'s page, every PDF and every chapter\'s page, in that order and nothing else, and each address is served',
+    s.xml && s.same && s.locs === 97 && s.status.every((x) => x === 200), { xml: s.xml, same: s.same, locs: s.locs, bad: s.status.filter((x) => x !== 200) });
+  ok('the explorer, the Warp page and the list carry no lastmod, and every lastmod is a W3C date', s.every && JSON.stringify(s.undated) === '[null,null,null]' && s.lastmod, { every: s.every, undated: s.undated, lastmod: s.lastmod });
+  ok('the sitemap, read as a page, has lang "en", its title, a description of 25 to 160 characters and one <h1>; read as XML it is well-formed, with the same title and every address',
+    s.asPage.lang === 'en' && s.asPage.title === 'Sitemap \u00b7 The Master Index' && s.asPage.desc >= 25 && s.asPage.desc <= 160 && s.asPage.h1 === 1
+    && !s.asXml.err && s.asXml.title === s.asPage.title && s.asXml.urls === 97, { asPage: s.asPage, asXml: s.asXml });
   // Search Console reads this file at the site's root for as long as the site stays verified: removing it un-verifies the site
   ok('the ownership file Google gave the author is served at the site\'s root, as given', s.own[0] === 200 && s.own[1] === 'google-site-verification: google0ea082f8acaf644f.html', s.own);
   ok('the robots file names the sitemap at its address, and the explorer names its own address as canonical', s.robots === B + 'sitemap.xml' && s.canonical === B, { robots: s.robots, canonical: s.canonical });
@@ -641,6 +656,65 @@ scenario('pages', 'the sitemap, and the way between the explorer and the plain p
   await Promise.all([p.waitForNavigation(), p.click('#dlg-papers .dlg-pages')]); await W(p, 800);
   const c = await p.evaluate(() => ({ url: location.href, n: document.querySelectorAll('.plain-list > li').length }));
   ok('the dialog\'s link opens the list of all eighteen', c.url === B + 'data/papers/index.html' && c.n === 18, c);
+});
+
+// the Warp page: the research tree's map as tools/warpmap.py sets it, opened from the explorer's bar. The map changes
+// between builds, so what is held here is the page's shape and never the map's words
+for (const vp of [DESK, PHONE]) scenario('pages', `the Warp page, from its button and back, at ${vp.width} px`, async ({ open, ok, W }) => {
+  const p = await open(vp, vp === PHONE); await p.goto(B); await W(p, 2500);
+  const bar = await p.evaluate(() => { const a = document.querySelector('#btn-warp'), r = a.getBoundingClientRect();
+    return { text: a.textContent, after: a.previousElementSibling.id, seen: r.width > 0 && r.left >= 0 && r.right <= innerWidth, wide: document.documentElement.scrollWidth > innerWidth }; });
+  ok('the bar has a button reading "Warp" right after Indexes, in view, and the page is no wider than the screen', bar.text === 'Warp' && bar.after === 'btn-particles' && bar.seen && !bar.wide, bar);
+  await Promise.all([p.waitForNavigation(), p.click('#btn-warp')]); await W(p, 800);
+  const w = await p.evaluate(() => { const ids = new Set([...document.querySelectorAll('[id]')].map((x) => x.id)), d = document.querySelector('meta[name=description]').content.length;
+    const inner = [...document.querySelectorAll('a[href^="#"]')].map((x) => x.getAttribute('href').slice(1));
+    return { url: location.href, lang: document.documentElement.lang, title: document.title, h1: [...document.querySelectorAll('h1')].map((x) => x.textContent), desc: d,
+      canonical: document.querySelector('link[rel=canonical]').href, scripts: [...document.scripts].filter((s) => s.type !== 'text/plain').map((s) => s.parentElement.tagName + (s.src || '')), mode: document.compatMode, robots: !!document.querySelector('meta[name=robots]'),
+      inner: inner.length, broken: inner.filter((x) => !ids.has(x)), wide: document.documentElement.scrollWidth > innerWidth, words: document.body.innerText.length }; });
+  ok('it opens the map at an address of its own, which it names as canonical and lets a search engine list', w.url === B + 'warp/index.html' && w.canonical === w.url && !w.robots, w);
+  ok('the page has lang "en", its title with the site\'s name, a description of 25 to 160 characters and one <h1>', w.lang === 'en' && / \u00b7 The Master Index$/.test(w.title) && w.desc >= 25 && w.desc <= 160 && w.h1.length === 1 && w.mode === 'CSS1Compat', w);
+  ok('it runs one script, its shell\'s own, every link within it finds its place, and it is no wider than the screen', JSON.stringify(w.scripts) === '["HEAD"]' && w.inner > 0 && !w.broken.length && !w.wide && w.words > 2000, w);
+  const heard = p.listeners('console'); p.removeAllListeners('console');   // the refusal below is reported on the console, and is the point
+  const ran = await p.evaluate(() => { const s = document.createElement('script'); s.textContent = 'window.__ran = 1'; let refused = false;
+    let n = 0; document.addEventListener('securitypolicyviolation', () => { refused = true; n++; }); document.head.appendChild(s);
+    // a handler, one hidden in a drawing's style, and a link whose first address is a script, with a second one after it
+    const d = document.createElement('div'); d.innerHTML = '<img src="data:," onerror="window.__ran = 2"><svg><style><img src="data:," onerror="window.__ran = 3"></style></svg><a href="javascript:window.__ran = 4" href="#top">x</a>';
+    document.body.appendChild(d); d.querySelector('a').click(); return new Promise((r) => setTimeout(() => { d.remove(); r({ ran: window.__ran || 0, refused, n }); }, 300)); });
+  ok('no script put on the page runs, as an element, a handler, one inside a drawing, or a link\'s first address: the page\'s own policy refuses all four', !ran.ran && ran.refused && ran.n === 4, ran);
+  for (const f of heard) p.on('console', f);   // and from here on an error on the console counts again
+  await Promise.all([p.waitForNavigation(), p.click('.mi-bar a:text-is("Open the explorer")')]); await W(p, 2500);
+  ok('its link back opens the explorer', p.url() === B + 'index.html#/' && await p.evaluate(() => !!document.querySelector('#btn-warp')), p.url());
+});
+
+// its light and dark: light until the reader says otherwise, whatever the device is set to, and one choice with the
+// explorer's. The browser here keeps no page to go back to, so that return is told to the page as a browser tells it
+for (const vp of [DESK, PHONE]) scenario('pages', `the Warp page's light and dark, one choice with the explorer's, at ${vp.width} px`, async ({ open, ok, W }) => {
+  const p = await open(vp, vp === PHONE); await p.emulateMedia({ colorScheme: 'dark' }); await p.goto(B + 'warp/index.html'); await W(p, 600);
+  const tone = () => p.evaluate(() => { const lum = (s) => { const [r, g, b] = s.match(/[\d.]+/g).map(Number); return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255; }, css = (q) => getComputedStyle(document.querySelector(q));
+    const at = [css('body').backgroundColor, (document.querySelector('.mi-bar') ? css('.mi-bar') : css('header')).backgroundColor, css('h1').color].map(lum);
+    return { is: at[0] > 0.85 && at[1] > 0.85 && at[2] < 0.3 ? 'light' : at[0] < 0.2 && at[1] < 0.2 && at[2] > 0.7 ? 'dark' : 'neither', at, saved: localStorage.getItem('theme'), device: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light' }; });
+  const back = (saved) => p.evaluate((t) => { localStorage.setItem('theme', t); dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })); }, saved);
+  const is = (t, want, saved) => t.is === want && t.saved === saved;
+  const first = await tone();
+  ok('it opens light on a device set to dark, with nothing saved', is(first, 'light', null) && first.device === 'dark', first);
+  const b = await p.evaluate(() => { const x = document.querySelector('.mi-theme'), r = x.getBoundingClientRect(), a = document.querySelector('.mi-tools a').getBoundingClientRect();
+    return { name: x.getAttribute('aria-label'), text: x.textContent, w: r.width, h: r.height, seen: r.right <= innerWidth && r.top >= 0, beside: Math.abs((r.top + r.bottom) - (a.top + a.bottom)) < 6 && r.left >= a.right, bar: document.querySelector('.mi-bar').getBoundingClientRect().height, switches: [...document.querySelectorAll('button')].filter((y) => y.getClientRects().length && /light|dark/i.test((y.getAttribute('aria-label') || '') + y.textContent)).length, wide: document.documentElement.scrollWidth > innerWidth }; });
+  ok('its bar has the explorer\'s button, named as there, in view beside the link back, big enough to press', b.name === 'Toggle light or dark theme' && b.text === '\u25d0' && b.w >= 32 && b.h >= 32 && b.seen && b.beside && !b.wide, b);
+  ok('it is the one light and dark switch in view: one the map brings for itself is put away', b.switches === 1, b);
+  await p.click('.mi-theme'); const dark = await tone(); await p.reload(); await W(p, 600); const kept = await tone();
+  ok('pressed, it turns the page dark, and the page opened again is still dark', is(dark, 'dark', 'dark') && is(kept, 'dark', 'dark'), { dark, kept });
+  await Promise.all([p.waitForNavigation(), p.click('.mi-bar a:text-is("Open the explorer")')]); await W(p, 2500);
+  const ex = await tone(); await p.click('#btn-theme'); const ex2 = await tone(); await Promise.all([p.waitForNavigation(), p.click('#btn-warp')]); await W(p, 600); const again = await tone();
+  ok('the explorer opens dark too, and turned light there the Warp page is light', is(ex, 'dark', 'dark') && is(ex2, 'light', 'light') && is(again, 'light', 'light'), { ex, ex2, again });
+  await back('dark'); const w1 = await tone(); await p.goto(B); await W(p, 2500); await back('light'); const e1 = await tone(); await back('dark'); const e2 = await tone();
+  ok('gone back to, a page the browser kept takes up the choice made since: the Warp page and the explorer', is(w1, 'dark', 'dark') && is(e1, 'light', 'light') && is(e2, 'dark', 'dark'), { w1, e1, e2 });
+  const p2 = await p.context().newPage(); await p2.goto(B + 'warp/index.html'); await W(p2, 600);   // a second tab: here the explorer, dark; there the Warp page
+  const theme = (x) => x.evaluate(() => document.documentElement.getAttribute('data-theme')), t0 = [await theme(p), await theme(p2)];
+  await p2.click('.mi-theme'); await W(p, 300); const t1 = [await theme(p), await theme(p2)]; await p.bringToFront(); await p.click('#btn-theme'); await W(p, 300); const t2 = [await theme(p), await theme(p2)]; await p2.close();
+  ok('with the two open in two tabs, a change in either is taken up by the other', JSON.stringify([t0, t1, t2]) === '[["dark","dark"],["light","light"],["dark","dark"]]', { t0, t1, t2 });
+  const q = await open(vp, vp === PHONE, { js: false }); await q.emulateMedia({ colorScheme: 'dark' }); await q.goto(B + 'warp/index.html'); await W(q, 400);
+  const off = await q.evaluate(() => ({ bg: getComputedStyle(document.body).backgroundColor, button: document.querySelector('.mi-theme').getClientRects().length }));
+  ok('with scripting off it is light, and shows no button that would do nothing', off.bg.match(/[\d.]+/g).slice(0, 3).every((x) => x > 200) && off.button === 0, off);
 });
 
 // the reader's edition as plain pages: its own page is the one a scholarly index reads; each chapter's page is a
@@ -667,12 +741,14 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the reader's edition as plain
   const c = await p.evaluate(async () => { const a = document.querySelector('article'), lk = (rel) => [...document.querySelectorAll(`a[rel="${rel}"]`)].map((x) => x.getAttribute('href'));
     return { url: location.href, canonical: [...document.querySelectorAll('link[rel=canonical]')].map((x) => x.href), cites: document.querySelectorAll('meta[name^="citation_"]').length,
       scripts: document.scripts.length, h2: (a.querySelector('h2') || {}).textContent, up: lk('up'), prev: lk('prev'), next: lk('next'),
+      h1: [...document.querySelectorAll('h1')].map((x) => x.textContent), desc: ((document.querySelector('meta[name="description"]') || {}).content || '').length,
       served: await Promise.all([...new Set([...lk('prev'), ...lk('next'), ...lk('up')])].map((h) => fetch(h, { method: 'HEAD' }).then((x) => x.status))),
       explorer: ([...document.querySelectorAll('.plain-head nav a')].find((x) => x.textContent === 'Open in the explorer') || {}).href,
       wide: [...a.querySelectorAll('pre, table')].filter((x) => x.getBoundingClientRect().right > document.documentElement.clientWidth + 1).length,
       hscroll: document.documentElement.scrollWidth > document.documentElement.clientWidth }; });
   ok('a chapter opens from the contents at an address of its own, which it names as canonical', c.url === here + 'chapter-12/index.html' && JSON.stringify(c.canonical) === JSON.stringify([c.url]) && /^12\. The spectral family/.test(c.h2 || ''), c);
   ok('it carries no bibliographic tag and no script at all: the paper is one article, and its page is the one an index reads', c.cites === 0 && c.scripts === 0, { cites: c.cites, scripts: c.scripts });
+  ok('it carries one <h1>, the masthead naming the paper, and a description of 25 to 160 characters: what Bing counts as errors on a page', c.h1.length === 1 && c.h1[0] === VD && c.desc >= 25 && c.desc <= 160, { h1: c.h1, desc: c.desc });
   ok('it links up to the paper\'s page, back to Chapter 11 and on to Chapter 13, each served', c.up.every((h) => h === '../index.html') && c.up.length >= 1 && c.prev.every((h) => h === '../chapter-11/index.html') && c.next.every((h) => h === '../chapter-13/index.html')
     && c.prev.length >= 1 && c.next.length >= 1 && c.served.every((x) => x === 200), c);
   ok('no horizontal scroll: a display block or table wider than the text scrolls in its own frame', !c.hscroll && c.wide === 0, { hscroll: c.hscroll, wide: c.wide });
