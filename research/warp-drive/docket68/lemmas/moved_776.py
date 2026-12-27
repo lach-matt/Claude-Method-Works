@@ -18,6 +18,8 @@ Own code. READ from the record: l and r_h at the two ends, the push, E in units 
   M7  sure for every one of 1e28 quanta: the lines tapered, so that the exact length doesn't matter
   M8  it runs both ways alike, and lines that read the other way over there turn the sign of what arrives
   M9  weak lines: any gap under l will do, and what those lines weigh
+  M10 the thread's own answer of the gap (8124303548), solved again, and at a slowed light's pace: it is M3's tie
+  M11 the thread's question: a magnet that varies along the sheet as the light does still drives gravity straight across
 
   python3 moved_776.py --selftest | --mutants
 """
@@ -217,6 +219,37 @@ def m9():
     return out
 
 
+def m10():
+    """h(D)/J for a wave of depth number p, with the bulk's reach l outside: the thread's formula, and my own solving"""
+    import mpmath as mp
+    out = []
+    for p, l in ((mp.mpc(0.7), 10), (mp.mpc(0, 0.26), 10), (mp.mpc(0, 0.26), mp.mpf(1e8))):
+        q, D = mp.im(p), mp.mpf(3.8)
+        if q:
+            x = q * l
+            y = -q * (1 - 3 / (2 * x) if x > 1e4 else mp.besselk(1, x) / mp.besselk(2, x))
+        else:
+            y = p * mp.hankel1(1, p * l) / mp.hankel1(2, p * l)
+        theirs = 1 / ((p - y ** 2 / p) * mp.sin(p * D) + 2 * y * mp.cos(p * D))
+        c, s = mp.cos(p * D), mp.sin(p * D)
+        r = -y if MUT.get("M10") else y
+        v = mp.lu_solve(mp.matrix([[r, p], [r * c + p * s, r * s - p * c]]), mp.matrix([1, 0]))
+        out.append((abs(v[0] * c + v[1] * s - theirs), abs(theirs * 2 * q * mp.e ** (q * D)) if q else None))
+    return float(max(v[0] for v in out)), float(out[2][1])
+
+
+def m11():
+    """lines along z varying as cos(Kx), light along x with its magnetic side along z: the stress left with no push
+    along the sheet at K = k, its trace taken out, and the push on the magnet's currents"""
+    x, t, k, K, B, b = sp.symbols("x t k K B b", positive=True)
+    f = B * sp.cos(K * x) * b * sp.cos(k * (x - t))
+    push = sp.simplify(-(sp.diff(f, t) + sp.diff(f, x)))
+    mean = sp.simplify(sp.integrate(sp.expand_trig(f.subs(K, k)), (x, 0, 2 * sp.pi / k)) * k / (2 * sp.pi))
+    one = sp.simplify(mean / (B * b * sp.cos(k * t)))
+    s = [one, one, one if MUT.get("M11") else -one]              # lines pull along themselves and push across
+    return [sp.simplify(v - sum(s) / 3) for v in s], sp.simplify(push - B * K * b * sp.sin(K * x) * sp.cos(k * (t - x)))
+
+
 def checks():
     o = []
     bl, a = m1()
@@ -246,6 +279,13 @@ def checks():
     q = m9()
     o.append(("M9", "; ".join("b %.0e, %.1e m long, %.0e m wide, %.0e E" % v[:4] for v in q) + "; out of step by %.2f" % q[0][4],
               q[0][4] < 0.6 and q[0][3] > 1e5))
+    d, tie = m10()
+    o.append(("M10", "the thread's gap answer against my own: %.0e; at a slowed light's pace it is e^(-qD)/2q to %.0e" % (
+        d, abs(tie - 1)), d < 1e-12 and abs(tie - 1) < 1e-6))
+    s, push = m11()
+    o.append(("M11", "magnet that varies with the light: stress across the sheet without trace %s; push on its currents "
+              "as expected: %s" % (s, push == 0), s == [sp.Rational(1, 3), sp.Rational(1, 3), -sp.Rational(2, 3)]
+              and push == 0))
     return o
 
 

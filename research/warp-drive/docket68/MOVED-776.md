@@ -3,9 +3,10 @@
 M, 776: "So something still has to bring the README's order over. - yes, the only things that can move the photons that
 carry light, gravity and magnetism."
 
-*[Seated 2026-12-27. A second reader is on it.]* Script: `lemmas/moved_776.py` (M1 to M9, 9 mutants, all caught, 10 s and
-50 s; own code). Labels: exact, computed, estimate, READ, recalled, deduced, assumed. "Exact" is for the straight, still
-shape below, to first order in the light. Nothing is ruled out (746); no ruling is a proof (441). No row is changed.
+*[Seated 2026-12-27. A second reader is on it.]* Script: `lemmas/moved_776.py` (M1 to M11, 11 mutants, all caught, 10 s
+and a minute; own code). Labels: exact, computed, estimate, READ, recalled, deduced, assumed. "Exact" is for the
+straight, still shape below, to first order in the light. Nothing is ruled out (746); no ruling is a proof (441). No row
+is changed.
 
 **Words.** *Sheets*: the two planes, half a lone plane's push each, a gap D apart, with nothing joined (`GAP-769.md`).
 *Street*: a stretch where magnetic lines lie across the light's way, on both sheets. *b*: their strength, in units of
@@ -55,6 +56,12 @@ of the plane's push behind it, the greatest field B* and ℓ fix gravity's stren
   light.
 - **The length for a whole passage** (exact to 6 in 100,000, M3), with u = 1 + b²:
   **L = π ℓ u e^(b × colour × D) / (b (1 + u + u²))**, or 1.05 ℓ/b when both are small.
+- **The thread has the same tie by its own road** (entry 8124303548, exact, M10). It worked out how gravity answers
+  across the gap with the bulk's reach ℓ outside. Its formula and my own solving agree, and at a slowed light's pace it
+  gives this section's tie to 6 parts in 100 million.
+- *It asked whether a magnet that varies along the sheet,* in step with the light, still drives gravity straight across.
+  Yes (exact, M11): the stress left has the shape (1, 1, −2)/3 of field × light, with the push on the magnet's currents
+  counted. Such a wave runs off on both sides. So that way at most part arrives, and the slowed light's way is whole.
 - *One length serves all colours,* as long as D is well within the depth.
 - *Followed step by step* (computed, M4): 99.2 in 100 arrive, at 1.01 of that length, with ℓ taken far too small so that
   it can be followed. The rest was lost at the sharp start of the street.
