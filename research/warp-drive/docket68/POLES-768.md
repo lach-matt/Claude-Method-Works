@@ -1,6 +1,7 @@
 # The exact centre between two opposite poles (item 768, poles)
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-760-STEADY.md`), and the corrections are
+in the text.]*
 
 Script: `lemmas/poles_768.py` (13 checks P1 to P13, 13 mutants, all caught, some 25 s), own code. Labels: exact /
 computed / estimate / READ / recalled / assumed / deduced. "Exact" is for the shape or law named. Nothing is ruled out

@@ -434,9 +434,9 @@ def s5(mut):
     ok &= lin == [1, -4, -11]
     grow = [1 / (3 * o / 2) for o in OWN.values()]
     return bool(ok), "ripples, rate^2 = 4 - w l(l+2): lines-only skin (w = 1) l = 1, 2, 3: %s; Einstein skin " \
-        "(w = -1/3) l = 2, 3: %.1f, %.1f, but its ripples weigh below nought and grow by sending waves off, in some " \
-        "%.0e to %.0e own clocks; with an ordinary light term u0 rate^2 = 4 + (2u0/s - 1) l(l+2)" % (
-            lin, *ein, min(grow), max(grow))
+        "(w = -1/3) l = 2, 3: %.1f, %.1f; its ripples weigh below nought.  If waves could get away they would grow in " \
+        "%.0e to %.0e own clocks; in a cold throat they are shut in and none grows to first order (check_760_steady.py, " \
+        "E5); with an ordinary light term u0 rate^2 = 4 + (2u0/s - 1) l(l+2)" % (lin, *ein, min(grow), max(grow))
 
 
 def s6(mut):

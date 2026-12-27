@@ -1,6 +1,7 @@
 # The exact centre between two opposite poles, and the skin's tension (item 768)
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-760-STEADY.md`), and the corrections are
+in the text.]*
 
 Script: `lemmas/centre_768.py` (16 checks, 16 mutants, all
 caught, 7 s). Labels: exact, computed, estimate, READ, recalled, assumed, deduced. Nothing is ruled out (746).
@@ -13,14 +14,15 @@ cold mouth. *Even*: the same after the sides change places. *Odd*: turns its sig
 ## 0. What goes against us, first (all of it against a skin)
 1. **The centre doesn't make a plain tension nought** (exact, C2). The mirror kills what pushes to one side. A tension
    pulls alike to both sides, so it passes the mirror untouched. So does the bend term.
-2. **A layer of ordinary fields can never be the holder** (exact, C7). Between lines that pull on it, a layer that may
-   settle its own thickness has T0 = s u + the sum of its slopes squared. So T0 + T2 X² is never below nought.
+2. **A layer of ordinary fields doesn't hold it by itself, as long as its slopes cost energy** (exact, C7). Between
+   lines that pull on it, a layer that may settle its own thickness has T0 = s u + the sum of its slopes squared. So T0
+   + T2 X² is never below nought.
 3. **A lines' skin with T0 = 0 multiplies** (exact sum, C14). Empty space is quiet. But each one more, closed round a
    cold mouth, lowers its weight, by up to 0.37 (s/r_h) E. Nothing says why there should be only one.
 4. **Without the breath it lets a whole README by only from 1.97 r_h on**, a = 15^(1/4) r_h (exact, C5).
-5. **The best symmetry in print forbids the coin itself** (READ and computed, C8). Exact supersymmetry can make T0
-   nought. It also says that no mouth weighs less than its lines ask. Of 320,000 open, steady coins not one has even one
-   mouth that heavy. The way out: lines of a kind that it doesn't count.
+5. **The best symmetry in print leaves no room for this coin where it is exact; in nature it is broken** (READ and
+   computed, C8). Exact supersymmetry can make T0 nought. It also says that no mouth weighs less than its lines ask. Of
+   320,000 open, steady coins not one has even one mouth that heavy. The way out: lines of a kind that it doesn't count.
 6. *The bubble sum is right* (exact, C1): -(2aL + L²). But a tension L/b² quiets the bubbles *larger* than b, not the
    smaller ones. In print such a skin is called a wormhole itself, with a ghost (READ, 0707.2666, pdf p. 3, 26).
 ## 1. What is exactly nought at the centre
@@ -69,7 +71,7 @@ back:* one bead for each line. A bead may weigh 37 or 420 GeV at the most (compu
 **So a turned sign of the leaks makes a tension, it doesn't kill one.** In print the wall between two such sides has
 2|ΔW| (READ, hep-th/9201007, p. 18, eq. 3.12). In one example it is 4W, just where W "passes through zero" (p. 20).
 **But look at its size** (computed, C11): t = 2/ell, the pull of our own plane. For the largest ell that is at most 0.06
-of what the cold coin allows, for the smallest 2.4 to 39 times too much. *So T0 needn't be nought. At the upper end a
+of what the cold coin allows, for the smallest some 20 times too much. *So T0 needn't be nought. At the upper end a
 skin that pulls no harder than our plane will do.* What keeps our plane's pull so small nobody knows either.
 ## 3. The larger symmetries ("the work" is L or s)
 - **A field that is odd at the centre** kills only the part linear in it, of T0 and of the work alike (exact). The plain
@@ -91,7 +93,8 @@ skin that pulls no harder than our plane will do.* What keeps our plane's pull s
   But its work falls as (l5/a)³ and is 2e17 times too weak, and loops break it.
 - **Only a seam, no wall:** T0 and the work are both nought, by 2 (a).
 
-**The pattern: whatever kills T0 kills the work too, or forbids the coin, or is broken.** The one that picks rightly, 't
+**The pattern, for all but one: whatever kills T0 kills the work too, or forbids the coin, or is broken.** Linde's keeps
+the work, but ties two whole histories together, and nobody has worked it for a coin. The one that picks rightly, 't
 Hooft and Nobbenhuis', can't stand beside the leak.
 ## 4. Can it adjust itself?
 - **The lines: no** (exact, C12, C13). They balance any pull, with Q - 1 = t a q for like gates. But the size needs L =
@@ -114,7 +117,8 @@ Hooft and Nobbenhuis', can't stand beside the leak.
 *As a mass, that last T0 is (22 TeV)⁴ or (530 TeV)⁴ for 1 l5.* That is above anything ever measured. And T0 just *under*
 s u would even be better than nought: it keeps the further skins of 0.3 away.
 ## 6. No skin at all: "a lack of a place" (M, 769)
-The shape is the leak helper's, not worked again here: the bulk between our plane and theirs ends smoothly at r = a.
+**It doesn't stand still:** bare it runs off e-fold in 1.14 clocks (`LEAK-767.md`, 0.1; `CHECK-760-STEADY.md`, E12). The
+shape is the leak helper's, not worked again here: the bulk between our plane and theirs ends smoothly at r = a.
 - **(a) The nought is then exact, because nothing is there that could pull.** It is case 2 (a), but with a hole in place
   of the skin, so the work isn't lost: the bulk's bend does it, R_kk = -a/r³ on our plane (C16). *0.1, 0.2, 0.3 and 0.4
   no longer apply.* Smoothness replaces the tuning: a = d/2π, d being the way between the planes through the bulk. For a
@@ -144,8 +148,9 @@ outside the throat. 0.2 holds for all fields whose slopes cost energy. It is the
 
 **For M, in plain words.** You sent us to the exact middle between the poles. What pushes to one side is exactly nought
 there, because it can't choose a side. The skin's own pull isn't: it pulls alike both ways, as a drum skin does. In a
-real magnet the wall between two domains is even strongest at its middle. We tried every symmetry we know. Each one that
-takes the pull away also takes away the work, or forbids the corridor, or is broken in nature. So a skin would need
-luck: its pull can't be more than that of our own plane, which is itself unexplained. Your new word, a lack of a place,
-does what none of them could. Where there is nothing, nothing can pull, and that nought is exact. And your two turned
-signs meet just there, in the throat. What is left to ask is what holds the two planes at the right distance.
+real magnet the wall between two domains is even strongest at its middle. We tried every symmetry we know. Nearly each
+one that takes the pull away also takes away the work, or forbids the corridor, or is broken in nature. So a skin would
+need luck: its pull can't be more than that of our own plane, which is itself unexplained. Your new word, a lack of a
+place, does what none of them could. Where there is nothing, nothing can pull, and that nought is exact. And your two
+turned signs meet just there, in the throat. What is left to ask is what holds the two planes at the right distance. And
+bare, that shape opens or shuts in a clock.

@@ -1,6 +1,7 @@
 # Does the coin's throat stand still? (item 760, claims A, B and C)
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-760-STEADY.md`), and the corrections are
+in the text.]*
 
 Script: `lemmas/steady_760.py` (11 checks, 11 mutants, all caught, 30 s); section 3's equations come from
 `lemmas/steady_760_equations/`, (`derive.py`, `first.py`, `shell.py`). Labels: exact, computed, estimate, READ, assumed,
@@ -15,8 +16,9 @@ the README's radius. A *write* is 3.7 × 10²⁵ to 9.3 × 10²⁸ clocks. A *lo
 1. **Claims B and C hold for round shakes only. Pushed off centre or dented, the throat runs away** (computed, section
    3). At the board's coin (a = 1, Q = 1.01, 0.655 and 1.655 E) the fastest ripple grows e-fold in 2 to 4 clocks. The
    README's own unevenness, 5 parts in a million, is full-sized in 30 to 55 clocks, a single quantum's in 150 to 300.
-2. **Why** (deduced). The holder weighs less than nothing. When it rings it gives off waves, and that makes it ring
-   louder. A helper's sums for a smooth holder and mine for a thin one agree on the sign.
+2. **Why** (deduced). The holder weighs less than nothing. It trades with waves that weigh above nought, so both can
+   grow for nothing. They grow with a mirror close by as well (`CHECK-760-STEADY.md`, E4). A helper's sums for a smooth
+   holder and mine for a thin one agree on the sign.
 3. **Claim C isn't good for every stiffness** (computed). The board's own example gets through up to 0.46.
 4. **The lines of the sums aren't ours** (exact). A field through the round three-sphere is *electric* in five
    dimensions. Magnetic lines lie on our plane. With those the steady region is smaller, and with the law of 676 the
@@ -34,7 +36,8 @@ the README's radius. A *write* is 3.7 × 10²⁵ to 9.3 × 10²⁸ clocks. A *lo
   1/3 < Q < 1.707. The map, each of two like sides in a²E: 1.07 to 1.39 at Q = 0.5, 1.50 to 2.00 (cold) at Q = 1,
   2.07 to 2.43 at Q = 1.5.
 - **At Q = 1 the rule is short, for any two sides:** the product of the two gates under 2/(1+3η).
-- **The holder's push** is (1 + (1−Q)/(q₁q₂))/3 of its density. Below nought (Q > 1 + q₁q₂) short ripples run wild.
+- **The holder's push** is (1 + (1−Q)/(q₁q₂))/3 of its density. Its push is above nought and its density below: +⅓ here
+  is −⅓ in `SKIN-760.md`. Below nought (Q > 1 + q₁q₂) short ripples run wild.
 
 ## 2. The whole passage, size free to move
 - **At Q = 1 the size doesn't move at all** (exact), whatever the weights or the holder. That is 162 kept. At Q = 1.1
@@ -71,9 +74,10 @@ way), or a solid with some sideways stiffness.
 
 - **I found no steady one:** 60 round-steady throats drawn at random (Q 0.47 to 2.45) all grow, by 0.02 to 2 a clock.
 - **In the plane or out of it is the same ripple** (exact) when the lines go through the round three-sphere.
-- **Near cold it nearly stops** (computed down to a gate of 0.05, then an estimate). At Q = 1 with like gates the
-  growth falls as the ninth power of the gate. At 0.01 it is e-fold in some 10¹⁷ clocks, still faster than a write.
-  **Under a gate of 1.1 × 10⁻³ or 4.8 × 10⁻⁴ it is slower than the shortest or the longest write.**
+- **Near cold it nearly stops** (computed down to a gate of 0.05, then an estimate). At Q = 1 with like gates the growth
+  falls as the ninth power of the gate by the far clock, the eighth by the holder's. At 0.01 it is e-fold in some 10¹⁷
+  clocks, still faster than a write. **Under a gate of 1.1 × 10⁻³ or 4.8 × 10⁻⁴ it is slower than the shortest or the
+  longest write.**
   - A second kind of ripple grows by up to 0.15 at gates of 0.07 to 0.4 (stiffness 1/3). With stiffness up to 1/3 none
     was left at gates of 0.02 and less, up to ten lobes. At stiffness 1/2 one still grew at 0.03.
   - *What that allows:* 10⁻⁷ to 10⁻⁶ E over at any one time. So the steadiness is real only with claim D, weight going
@@ -130,7 +134,7 @@ throat, half to each side (exact). It matters if all of them go to *our* side, a
 
 ## 7. What is steady against what
 
-| shake | thin, gates open | thin, gates under 10⁻³ | smooth dust |
+| shake | thin, gates open | thin, stiffness to ⅓, gates under 10⁻³ | smooth dust |
 |---|---|---|---|
 | round | **yes** (exact) | **yes** | **yes** |
 | off centre, off our plane | grows, 0.03 to 0.13 | slower than a write | not tested by anyone |
@@ -146,7 +150,7 @@ and depth both hold at a = 1 only for Q of 0.7 to 1.3 and a stiffness up to 0.2,
 ## For M, in plain words
 Lines that run right through the throat do steady it, but only against swelling and shrinking. There your 162 holds to
 the letter: with the right pull the throat keeps the README's own size all through. Dent it, or push it to one side, and
-the dent grows within a few clocks. The holder weighs less than nothing, so every wave it gives off makes it ring
-louder. That stops only when both gates are nearly shut, under a thousandth, and then the README can go over only if as
+the dent grows within a few clocks. The holder weighs less than nothing, so it and the waves round it can both grow for
+nothing. That stops only when both gates are nearly shut, under a thousandth, and then the README can go over only if as
 much weight comes back at the same time. The lines have to be there on both sides, and most of them have to run through.
 Your magnetic lines on our plane are too few, and they snap long before they pull hard enough.

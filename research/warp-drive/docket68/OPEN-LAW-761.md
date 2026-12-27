@@ -61,7 +61,7 @@ for hard). Let n's gravity be turned and g times ours, g above 1, and Q = 1 − 
   out. q₁q₂ falls from 3 to 1. No mouth ever weighs less than nothing.
 - *The gates have to stay wide:* q₁q₂ above ½ all the while. Below that, waves are caught between the throat and the
   hill, and the shortest grow fastest, without limit. Above it no short one grows (computed, [11]). For the README's own
-  size that asks g above 1.5, or as much light back as goes.
+  size that asks g above 1.5, or as much light back as goes (but 772).
 - *Uneven shakes grow* at each of 24 settings (computed, [13]). With wide gates e-fold in 6 to 24 clocks; the slowest at
   g = 1.2, both gates near 1; in the example, 6 to 10. Only the broad ones matter: a shake with 30 waves round it takes
   400 clocks ([14]). A hand would have to hold some two thousand shapes, each of them slow. *A thin coin without lines,

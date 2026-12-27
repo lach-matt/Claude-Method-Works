@@ -1,6 +1,7 @@
 # How much energy below nought can quantum gravity itself give at the coin's throat? (item 767, the quantum part)
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-760-STEADY.md`), and the corrections are
+in the text.]*
 
 Script: `lemmas/quantum_767.py` (16 checks, 16 mutants, all caught; 5 s each), own code. Labels: exact, computed,
 estimate, READ, recalled, assumed, deduced. Six searches, nine papers opened. Nothing is ruled out (746). No second
@@ -12,8 +13,9 @@ whose lines run through the three-sphere, strength c/a⁴ = Q. *Skin*: an l5 thi
 lines' strength at it. *σ(X)*: its energy per area, against the lines alone. *Kind*: one massless field.
 ## 0. What goes against us
 1. **σ(X) is the null energy that light meets on the skin** (exact, flat skin). So a skin below nought is no way round
-   the need, it is the need. For every known kind of stuff, loops included, the sum is never below nought in flat space:
-   "It has recently been proven in general flat space theories" (READ, 1807.04726, p. 3).
+   the need, it is the need. In flat space, on a ray that no quicker way passes by, it is proven never below nought for
+   fields in print. Bent space, a quicker way round and gravity itself lie outside that proof: "It has recently been
+   proven in general flat space theories" (READ, 1807.04726, p. 3).
 2. **The skin with an Einstein term makes empty space unstable** (exact). Closed round *nothing* it weighs −(2aL + L²) E
    (a, L in r_h), at every size. To quiet bubbles down to l5 takes a tension 2e18 times what the throat bears.
 3. **The skin that answers only to the lines crumples** (exact for small gates): ripples l = 2, 3 and shorter run away
@@ -66,14 +68,15 @@ with nothing there, has no such term: all it has goes with the kink (exact to th
   it with rate 2 (own clock).
 - **(v) Ripples** (exact for small gates; w is push over density): rate² = 4 − w l(l+2). Lines-only, w = 1: +1, −4, −11
   for l = 1, 2, 3. With u₀ it is 4 + (2u₀/s − 1)l(l+2), steady from u₀ = s/2. Einstein skin, w = −1/3: 6.7 and 9.0,
-  steady. But both skins' ripples weigh less than nought, so they grow by sending waves off, in 3e7 to 4e8 own clocks
-  (estimate). *The README's light* isn't the lines' field: the term touches it only by weight (deduced).
+  steady. But both skins' ripples weigh less than nought, but in a cold throat the waves are shut in, and to first order
+  none grows (`CHECK-760-STEADY.md`, E5). *The README's light* isn't the lines' field: the term touches it only by
+  weight (deduced).
 - **(vi, f) Magnetism on our plane** (676). Counted as if spread round the sphere (assumed), the skin's sums carry over.
   But there the lines are the README's own field, so *its* light feels the term, (e) included. Without a skin, known
   charges are too light to act as a small term there. They run on the lines, and for two skies that is above nought.
 
 **What is left for T0 = 0:** by 0.1 only something that vanishes when gravity is switched off. s = 1 to 16 l5 is of that
-kind. *So by elimination a skin that holds has to be gravity's own quantum part.* Wall's rule still bars it between two
+kind. *So gravity's own quantum part is the candidate left on these premises.* Wall's rule still bars it between two
 skies with no quicker way round.
 ## 2. Empty space's own energy in a nearly cold throat
 **In the tube** (exact, one plain field, a = r_h; my mode sum agrees to 1 in 1,000): density −1/(20π³) = −1.6e-3, push
@@ -142,12 +145,12 @@ lie on our plane; gravity's own σ at l5. **What broke:** the lines-only skin by
 more push".
 
 **The plainest true sentence:** *quantum gravity has the right size for the holder, 1 to 16 of its own least lengths,
-and of all these it alone is forbidden by no proof I know, if the bulk is a quicker way round (766); but nothing we know
-gives it the right sign.*
+and no proof I know forbids it if the bulk is a quicker way round (766); the proof against ordinary fields stops there
+too; but nothing we know gives it the right sign.*
 ## For M, in plain words
 Your hypothesis is that quantum gravity itself holds the throat open. Empty space can't: in a long cold throat its
 energy is below nought, but light going through never feels it. A thin skin across the throat can, and the strength it
-needs is just what quantum gravity would give by nature. That is the best news here. The trouble is the sign. For all
-known stuff such a skin always weighs above nought to light, however the magnetism is arranged. If it is only the place
-between the poles, and nothing when the lines are off, it is a billion times too weak. So, of all I tried, only quantum
-gravity doing what no known stuff can would hold it. That points at your hypothesis. It doesn't prove it.
+needs is just what quantum gravity would give by nature. That is the best news here. The trouble is the sign. In flat
+space such a skin of known stuff never weighs below nought to light, however the magnetism is arranged. If it is only
+the place between the poles, and nothing when the lines are off, it is a billion times too weak. So, of all I tried,
+only quantum gravity doing what no known stuff can would hold it. That points at your hypothesis. It doesn't prove it.

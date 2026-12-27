@@ -17,7 +17,8 @@ cross. An angle *winds* through the corridor if it ends a full turn away from wh
 ## 0. What goes against us, first
 1. **760's own coin slides off our plane** (computed two ways, W6). Its lines are taken as round. Round lines push our
    plane away from the throat. With Q = 1.01 and weights 0.655 and 1.655 E the slip grows e-fold in 1.4 × 10⁴ to 1.3 ×
-   10⁶ clocks. A write is 10²⁵ and more. *Lines that lie on our plane would hold it instead* (deduced, not worked).
+   10⁶ clocks. A write is 10²⁵ and more. *Lines that lie on our plane would hold it instead* (worked since:
+   `SKIN-760.md`, 6; a third to a half of its push).
 2. **A winding doesn't help the throat,** of the heavy field, of a wall's angle or of any other (sections 1.3, 1.4).
 3. **A loose holder doesn't stay where the walls cross** (exact, W8). 760's own is pushed off at 2c²/a, and is a whole
    reach away after some 10⁻⁹ of a clock. So the holder has to be tied to our place by its nature, as our light is.

@@ -1,11 +1,12 @@
 # A skin that carries its own gravity, as the holder of a nearly cold coin (items 760, 767 and 768)
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-760-STEADY.md`), and the corrections are
+in the text.]*
 
 M, 767: quantum gravity itself supplies the energy below nought that holds the corridor open, "this is my hypothesis".
 This page tries one form of it. Script: `lemmas/skin_760.py` (10 checks, 10 mutants, all caught, some 7 s); the skin's
-law for any width is in `lemmas/open_fields_761.py` (W1, K1 to K3). One hand; the coordinator did K1 again by hand. Labels as in the
-record. No ruling and no hypothesis counts as a proof (441), and nothing is ruled out (746).
+law for any width is in `lemmas/open_fields_761.py` (W1, K1 to K3). One hand; the coordinator did K1 again by hand.
+Labels as in the record. No ruling and no hypothesis counts as a proof (441), and nothing is ruled out (746).
 
 **Words.** *The skin*: a closed sheet across the throat, a three-sphere of width a. It has no matter. It has only its
 own bend term, as our four-dimensional gravity has one. *L* is that term's strength, a length. *l5* is the bulk's
@@ -14,6 +15,8 @@ it, 1 for a cold mouth. *T*: a write in clocks. *A beat*: light's time over the 
 swellings round.
 
 ## 0. What goes against us, first
+0. **With wide gates its ripples run off,** e-fold in 2 to 20 clocks (`CHECK-760-STEADY.md`, E6). What follows is the
+   nearly shut coin. It needs as much plain light back as goes over, and 772 speaks against that.
 1. **The same skin round nothing weighs less than nothing, at every size** (exact, S0; found by the helper on the
    quantum part): M = −(2aL + L²) E, a and L in r_h. So empty space would fill with such bubbles and gain by it. In
    print: "the five-dimensional energy is unbounded from below" (READ, 0707.2666, p. 1). *So the plain skin can't be a
@@ -23,8 +26,8 @@ swellings round.
    whatever holds it. Lines on our plane can stop it (section 6).
 3. **The skin's tension has to be nought to 6e-20 or 8e-19 of a natural one** (exact form, S4). I found no reason for
    it.
-4. **Its lobed ripples weigh below nought** (computed, S3). None runs off by itself. But at second order they can feed
-   waves that weigh above nought (estimate, section 3).
+4. **Its lobed ripples weigh below nought** (computed, S3). In the nearly shut coin none runs off by itself. But at
+   second order they can feed waves that weigh above nought (estimate, section 3).
 5. **The sign of the bend term isn't given** (estimate, S5). The known kinds nearly cancel.
 6. **Smooth quantum gravity doesn't make it** (deduced). Space at the throat is bent to 1e-18 of the bulk's limit, and
    so small is what quantum gravity adds there. A term of size L needs a real thing sitting at the seam.
@@ -51,15 +54,19 @@ swellings round.
 
 ## 3. Ripples and the ghost
 **A rule for every thin holder in a cold throat** (exact in that limit, S3). Let w be its push over its density:
+
 > a ripple with l lobes has rate² = 4 − w l(l + 2).
+
+This is the sheet's sway. A holder's inner waves have their own rule (`STEADY-760.md`, 3).
 - **So w must not be above nought.** A gas of light (⅓) runs off at three lobes, a stiffer thing sooner. *That marks
-  down my own "holder of vacuum's kind" in `OPEN-FIELDS-761.md`:* it is steady only while it stays round. Dust (0) rings at 2
-  in every lobe. The skin (−⅓) rings at 2.24, 2.58 and 3.00 for one, two and three, and no wave of the throat is in
-  tune with it (the waves' rates are recalled).
+  down my own "holder of vacuum's kind" in `OPEN-FIELDS-761.md`:* it is steady only while it stays round. Dust (0) rings
+  at 2 in every lobe. The skin (−⅓) rings at 2.24, 2.58 and 3.00 for one, two and three, and no wave of the throat of
+  the odd kind is in tune with it. An even one is, at three lobes: both ring at 3. With like gates they don't mix; with
+  unlike ones they stay a gate apart (the waves' rates are recalled).
 - **Do they grow by giving off gravity's waves, as a thick dust's do (e-fold in 33 and 4 clocks)?** *In the cold coin,
   no* (estimate): the waves are shut in with them, out of tune, and what leaks out is under 1e-27 of a beat, against
-  1e17 to 1e19 beats in a write. *In the wide coin nothing shuts them in. I'd expect the skin's to grow as the dust's
-  do, and didn't work it.*
+  1e17 to 1e19 beats in a write. *In the wide coin nothing shuts them in. They do grow: 0.05, 0.18, 0.41 and 0.45 a
+  clock for 1 to 4 lobes at gates of 1.05 and 0.32 (`CHECK-760-STEADY.md`, E6).*
 
 **Which side is the good one?** (exact for round shaking, S6)
 - Round shaking weighs *above* nought as long as q₁q₂ is under ½. The cold coin has some 1e-18 there, deep on the good
@@ -103,10 +110,11 @@ swellings round.
   slower slide of the whole throat is left, 1e4 to 1e6 clocks (`OPEN-WALLS-761.md`).
 - **What doesn't tie it:** the plane's own pull (it is what slides), nor fastening it to the skin (it slips on either
   side).
-- **What does: lines that lie on our plane and run through both mouths,** if they weigh over a third of the plane's
-  push at the throat (exact bound, thin plane). *Small mouth: 1.6e9 lines. Large mouth: 6.2e7.* The strongest field
-  that lasts a write has 2.9e9 and 1.2e8 (`OPEN-CHARGES-761.md`). **So it fits at both, by 1.8 and 1.9 times.** A body
-  has 15,800. *My count takes our plane as stiff, and by 676's law it may be more, so the fit is close.*
+- **What does: lines that lie on our plane and run through both mouths,** if they weigh over a third of the plane's push
+  by the plain law, a half by 676's at the throat (exact bound, thin plane). *Small mouth: 1.6e9 to 2.0e9 lines. Large
+  mouth: 6.2e7 to 7.7e7.* The strongest field that lasts a write has 2.9e9 and 1.2e8 (`OPEN-CHARGES-761.md`). **So it
+  fits at both, by 1.5 to 1.9 times.** A body has 15,800. *My count takes our plane as stiff, and by 676's law it may be
+  more, so the fit is close.*
 - *They don't upset the size sum:* they pull some 1e-8 or 1e-11 of what Q = 1 pulls, and the width makes that up
   (estimate).
 - **The exact centre between the poles.** With such lines our mouth is one pole and position n's the other, and the
@@ -124,11 +132,11 @@ swellings round.
 
 ## For M, in plain words
 Your hypothesis has a form that works on paper, as far as size goes. Put a sheet across the throat that has no matter,
-only a bend term of its own, as our own gravity has. Then the throat stands still at the README's own size, and
-doesn't change while the README goes over. The strength it needs is about the bulk's own smallest length, which is
-what one would guess. Three things stand against it. The same sheet round nothing would weigh less than nothing, so it
-can't be a law by itself: something has to forbid it where no throat is. Its pull has to be almost exactly nought, and
-we have no reason for that yet. Its small ripples weigh less than nothing. A fourth trouble has an answer, and it is
-the meeting you asked us to look at. Our plane would slide off such a long, cold throat. At the exact middle between
-the two poles its magnetic lines can hold it there, once they weigh a third of the plane's own pull. That many lines
-is just within what the plane can bear.
+only a bend term of its own, as our own gravity has. Then the throat stands still at the README's own size, and doesn't
+change while the README goes over. The strength it needs is about the bulk's own smallest length, which is what one
+would guess. Three things stand against it. The same sheet round nothing would weigh less than nothing, so it can't be a
+law by itself: something has to forbid it where no throat is. Its pull has to be almost exactly nought, and we have no
+reason for that yet. Its small ripples weigh less than nothing. A fourth trouble has an answer, and it is the meeting
+you asked us to look at. Our plane would slide off such a long, cold throat. At the exact middle between the two poles
+its magnetic lines can hold it there, once they weigh a third to a half of the plane's own pull. It still loses its
+roundness unless both gates are nearly shut. That many lines is just within what the plane can bear.

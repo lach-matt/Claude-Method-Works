@@ -1,6 +1,7 @@
 # What the primordial gravity work has already built, and what of it stands below nought (item 767, the record)
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-760-STEADY.md`), and the corrections are
+in the text.]*
 
 M, 767: "I have been building to this, this is my hypothesis. Hence all of the primordial gravity work in both 4D and
 8D". Script: `lemmas/primordial_767.py` (12 checks, 12 mutants, all caught, some 10 s), own code. Labels: exact,
@@ -17,9 +18,10 @@ own, 7.4 (650, 651; set aside at 654); the separate field's 2.58 (649, 660). Her
 1. **The leak gives the whole need, but it isn't quantum** (exact on our plane, C4). It has no ħ in it. What is quantum
    in the record is too weak: the bounce at its natural place gives 8e-9 E (READ, 742, 761), all else 1e-31 to 2e-21 of
    the bend. So no one piece of the work is both. They could meet at one place (4).
-2. **All the vacuum-energy work of 605 to 665 gives light exactly nought** (exact, C2). The measure term, the offset,
-   the walls' energy and the dark energy are alike everywhere, so they pull along themselves just as hard as they weigh.
-   Light can't feel that, whatever its sign or size.
+2. **All the vacuum-energy work of 605 to 665 gives the README's light, which runs along our plane, exactly nought**
+   (exact, C2). The measure term, the offset, the walls' energy and the dark energy are alike everywhere, so they pull
+   along themselves just as hard as they weigh. Light along the plane can't feel that, whatever its sign or size. Across
+   a wall it meets energy above nought.
 3. **The field of your paper can't hold a throat** (exact for round shapes, C5; in print, 2 b). With your 586 and a Φ
    above nought, no sphere of light that closes ever opens again, however strong the field is linked.
 4. **The bulk's own law keeps light from going below nought** (exact, C12). In the field equations of 753 every plain
