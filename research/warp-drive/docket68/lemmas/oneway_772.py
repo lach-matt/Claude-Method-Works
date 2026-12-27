@@ -10,6 +10,8 @@ Units: hbar = c = 1, the README's radius r_h = 1, a clock r_h/c, weights in E = 
   quantum, reach of the lines, W zone), COIN-758, AMOUNT-760, CHECK-760-WIDTH; print: 0902.1994, 1804.00235, 1912.02823.
   recalled: light on light to pairs and to W's, charges of the known kinds, the sky's gamma light (upper figure).
   assumed: thin round sheets, Einstein's law, still shapes where said, free lanes.
+  [2026-12-27, second reader, CHECK-772.md: O3 holds for a timetable that repeats; O9's stray charges are at most 1e-4
+  and 3e-3 a write (slow charges are held farther out); the README's charges have to be in balance to a few tens.]
 Run: python3 oneway_772.py [--selftest | --mutants]     (some 10 s and 15 s; numpy, scipy, sympy)
 """
 import math

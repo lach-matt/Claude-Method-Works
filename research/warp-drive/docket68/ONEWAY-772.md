@@ -1,6 +1,7 @@
 # What makes the corridor one way, and what turns it round (items 772 to 774)
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-772.md`), and the corrections are in the
+text.]*
 
 Script: `lemmas/oneway_772.py` (17 checks, 17 mutants, all caught, 5 s each), own code. Labels: exact / computed /
 estimate / READ / recalled / assumed / deduced. Nothing is ruled out (746); no ruling is a proof (441). Pairs: small,
@@ -10,13 +11,15 @@ large mouth.
 theirs. *Back*: theirs to ours. *Lane*: one way for a wave to run in or out. *Hand*: the sense in which a particle turns
 about its way. *Clock*: r_h/c. *Look back*: whatever goes in at n's mouth and comes out at ours.
 
-**The answer.** The neck by itself is two-way, and no magnetism, spin or flow changes that. But it has three one-way
-senses for next to nothing. A README written in one hand on the lines can't turn round. After it the neck can shut. In
-an empty sky nothing comes to go back. What it lacks is a bar against someone who sends on purpose while it is open.
+**The answer.** The neck by itself is two-way, and no magnetism, spin or flow changes that. But a README written in one
+hand of the lines, with both signs of charge in balance, goes over and can't turn round while nothing gives it rest
+mass. In an empty sky next to nothing comes to go back. The neck can't shut while its lines run through it, so how it
+shuts is owed, as how it opens is. It has no bar against someone who sends.
 ## 0. What goes against us, first
-1. **A still corridor with no face lets as much back as over** (exact, O2). Lines, spin and a flow under light's speed
-   only change *which* lanes. So 772 (1), as "nothing *can* look back", isn't met by the neck, the bubble or the coin
-   while they stand open. In print: a two-ended thing can be one way "only if it is lossy" (READ, A p. 9).
+1. **A still corridor with no face, that swallows nothing, lets as much back as over** (exact, O2). Lines, spin and a
+   flow under light's speed only change *which* lanes. So 772 (1), as "nothing *can* look back", isn't met by the neck,
+   the bubble or the coin while they stand open. In print: a two-ended thing can be one way "only if it is lossy" (READ,
+   A p. 9).
 2. **Opening and shutting gives the neck no direction** (exact). It is its own mirror: if it opens and shuts evenly it
    lets back just what it lets over. Shut, it is shut both ways.
 3. **What gets over best is worst for a one-way sense** (exact). A thing without charge, hand or rest mass feels nothing
@@ -39,7 +42,7 @@ an empty sky nothing comes to go back. What it lacks is a bar against someone wh
 |---|---|---|
 | a face | what comes back waits at the door for good | **one way** |
 | a doorway that runs along with the README | what comes back is thrown out, bluer (O5) | **one way** |
-| two doors that open and shut in place | any timetable: as much back as over (exact, O3) | two-way |
+| two doors that open and shut in place | a timetable that repeats: as much back as over (exact, O3); a single opening can shut in what comes back, and it waits there | two-way in the end |
 | lines, for light alone | nothing (exact, O6): 76 to 99 in 100 by its one swing, 26 by the other | two-way |
 | lines, for charge without rest mass | each hand runs one way (O6) | two-way, 12 lanes a line each way |
 | an angle that steps along the way | turns light's plane the same way round, over and back (O7) | two-way |
@@ -48,22 +51,29 @@ an empty sky nothing comes to go back. What it lacks is a bar against someone wh
 | the README's own light, where it is dense | what comes back is broken on it (O10) | **one way** |
 ## 2. The breakers on the neck, in amounts
 - **(a) Time.** Light needs 3.2 to 3.8 clocks from 2a to 2a (computed, O4).
-- *Afterwards:* without its lines it shuts in 1 to 4 clocks (READ, LACK-769), for its own bill at most, 1e-7 or 2e-10 E.
+- *Afterwards:* bare, it shuts in 1 to 4 clocks (READ, LACK-769), for its own bill at most, 1e-7 or 2e-10 E. But its
+  lines can't leave while it stands, and with them it can't shut at any gap (exact, `CHECK-772.md`, F6). Planes drawn
+  some 1.5 times as far apart would make them snap (estimate). Nothing we know does it.
 - *Meanwhile:* the time to look back is the write, less two crossings, 2e-25 of it or less. So the end of 772 then rests
   on "nothing is sent", and not on the corridor.
 - **The neck's own lines shorten the write** (deduced from `LINE-SUMS-751.md`, 5; O9). They are 1.4e9 to 2.1e9 or 5.4e7
   to 8.1e7 lanes over. Just E is over in **1 microsecond (small) or 0.6 to 0.9 milliseconds (large)**, not in 26 s to 18
   h, with 7e-20 E on the neck at once. Nothing has rest mass there, out to 4,900 or 38 radii, so your 752 (1) is met.
-  *Against it:* the carriers are electrons and their opposites, and at the large mouth some are turned back (READ).
+  *Against it:* the carriers are electrons and their opposites. They have to be in balance to a few tens at every
+  moment, or their own charge stops them (exact, `CHECK-772.md`, F4). Where their rest mass comes back some turn round
+  and run home: 1e-5 (small) or 3e-4 (large) of the README's own spread of colours, 6e-14 or 9e-8 if it is written in
+  colours over 0.1 units (estimate, F5).
 - *Who looks back by nature* (estimate, O9, O16): in a sky like ours, under 1e-25 quanta of gamma light in a write, and
-  5e-27 or 7e-23 stray charges. **So in an empty sky, nobody.** In rock, thousands of charges would.
+  at most 1e-4 or 3e-3 stray electrons, in a sky like that between our planets (`CHECK-772.md`, F7). **So in an empty
+  sky, nobody.** In rock, thousands of charges would.
 - *A doorway that runs with the README* would bar everybody. It has to be shorter than two crossings, 7 clocks: 4e18 or
   1e20 openings even in the short write, and each would have to give its bill back.
 - **(b) Magnetism.** *For a README in one hand, yes, a one-way street* (exact without rest mass; a charge in one hand,
   its opposite in the other). In print each hand "has an associated direction" (READ, B p. 31).
-- *For the corridor, no.* The other hand's lanes run from n to us, as many as over, because all charges add up to
-  nought, which gravity on our plane demands (count exact, O6; law recalled). *Does "nothing goes in at n" hold?* As a
-  law, no. As what happens under an empty sky, yes.
+- *For the corridor, no.* The other hand's lanes run from n to us, as many as over, because all known charges add up to
+  nought (a count, exact, O6). Gravity demands that of a plane by itself (recalled). Beside a bulk there could be a
+  rest, and its lanes would run home through the bulk (not worked; a lead for 772). *Does "nothing goes in at n" hold?*
+  As a law, no. As what happens under an empty sky, yes.
 - *One-way glass:* light's plane has to turn by 45°. One full turn of an angle gives 0.42° (computed; READ, C p. 5). So
   it takes 108 turns, or 108 odd charges on each line, and those run off in a few clocks. But the heavy field doesn't
   step along the neck at all (742), and no law in the record ties its angle to light's plane (755). *The glass must also
@@ -119,9 +129,9 @@ an empty sky nothing comes to go back. What it lacks is a bar against someone wh
 - *Gravity's own breath:* its waves carry weight, but they die off in a cold throat (760), and go in at n too.
 ## 6. Position n's own corridors, and clocks
 - **The condition** (exact, O13). For each corridor take the far clock at the exit less the near clock at the entry, and
-  add light's time between mouths. *Round every ring the sum has to stay above nought.* That is so if and only if one
-  shared time rises along every corridor: your 97. A ring can fail "even if its individual components are perfectly well
-  behaved" (READ, D p. 3). With no ring there is no condition.
+  add light's time between mouths. *Round every ring the sum has to stay above nought.* For a finite net at rest with
+  like clocks that is so if and only if one shared time rises along every corridor: your 97. A ring can fail "even if
+  its individual components are perfectly well behaved" (READ, D p. 3). With no ring there is no condition.
 - **Necks and bubbles meet it by themselves** (exact): all lie in one bulk with one still clock. *The coin doesn't,* its
   shift is free. If clocks run unlike round a ring, home = ρt + c, there is always one moment, t = c/(1 − ρ), when
   nothing is gained (O14). It has to lie outside the time that the ring is open.
@@ -132,7 +142,7 @@ an empty sky nothing comes to go back. What it lacks is a bar against someone wh
 | shape | the README | gravity at rest | what would look back | what makes it so | missing |
 |---|---|---|---|---|---|
 | **neck, open** | in one hand: one way | two-way, by the bulk | gets by; empty sky: none | lanes | a bar; the gap |
-| **neck, shut after** | is over | two-way | barred, both ways | time | how it opens |
+| **neck, shut after** | is over | two-way | barred, both ways | time | how it opens, and how its lines leave so that it can shut |
 | bubble, bare | two-way | two-way | gets by | its own mirror | it runs off |
 | bubble, lines, cold | one way | two-way | light is broken, gravity not | the stream | the field; 5e7 E |
 | coin, wide | two-way | two-way | gets by | still, no face | its holder |
@@ -147,7 +157,9 @@ allowed). **Print** (READ, 4 searches): A 1804.00235v3, B 2606.12528v2, C 1912.0
 But each hand of charge can use only one side. So a README written in one hand on your lines goes over and can't turn
 round. Turn the lines, or write it in the other hand, and it goes home. That is your return trip, and it costs next to
 nothing. The other side of the street stays open meanwhile, and under an empty sky nobody walks there. When the README
-is over, the tube shuts and nothing looks back any more. Popławski's bridge does bar the other side, because time is
-turned over at its middle. It pays four times the README's energy below nought for that. The tube can't have such a
-middle, because its clocks run evenly all the way. *For you to say:* is it enough for 772 that nothing does look back,
-or must it be that nothing can?
+is over, the tube would have to shut, and we don't know yet how: the lines that hold it open can't leave while it
+stands. Until then someone over there could send something back, though nothing does by itself but a few of the README's
+own carriers that turn round far out. Popławski's bridge does bar the other side, because time is turned over at its
+middle. It pays four times the README's energy below nought for that. The tube can't have such a middle, because its
+clocks run evenly all the way. You ruled that nothing can look back. An open tube doesn't meet that yet. A tube that
+shuts would, and so would one that is one-way while it is open. Neither is worked out.

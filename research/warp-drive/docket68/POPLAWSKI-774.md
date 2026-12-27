@@ -1,5 +1,7 @@
 # Popławski's paper read whole: falling into an Einstein-Rosen bridge (item 774)
 
+*[2026-12-27: a second reader has gone over it (`CHECK-772.md`), and the corrections are in the text.]*
+
 Script: `lemmas/poplawski_774.py` (9 checks, 9 mutants, all caught, 2 s). The paper: N. J. Popławski, "Radial motion
 into an Einstein-Rosen bridge", Phys. Lett. B 687, 110 (2010), arXiv:0902.1994v3. **READ**: whole, all 7 pages. Before
 today the record had only an extract of it (`ONE-SURFACE-LITERATURE-726.md` 2a, `WHITE-736.tsv` WH-T32 and WH-T39,
@@ -9,9 +11,9 @@ today the record had only an extract of it (`ONE-SURFACE-LITERATURE-726.md` 2a, 
 a throat the sphere of light stops shrinking and starts to grow. *A kick*: a turn all at one place, at one instant.
 
 **The answer.** The paper has the corridor you describe, drawn in full: black from this side, white on that side, one
-surface shared by both. What goes in can't come back, and nothing over there can look in. It fits your 726, 770, 772
-and 773 closely. But it does not say what makes the sphere of light turn round. It turns by a kick, and in the README's
-bulk that kick costs exactly the −4 E we have been looking for all along.
+surface shared by both. What goes in can't come back, and nothing over there can look in. It fits your 726, 770, 772 and
+773 closely. But it does not say what makes the sphere of light turn round. It turns by a kick, and as the README's
+light counts it, that kick is 4 E below nought, the bill we have had all along.
 
 ## 1. What the paper says (READ)
 - The space outside a hole is written so that the inside of the surface is a mirror picture of the outside. The paper
@@ -47,10 +49,14 @@ hole. It has no README, no bulk and no entanglement in it.
 ## 3. What the turn costs (exact, P4 and P5)
 - By the traveller's own clock the radius shrinks at the speed of light on this side of the surface. On that side it
   grows at the speed of light. Between them there is no room at all: the change is a kick.
-- On a sphere of light a kick like that weighs −4 M c² in our four dimensions. In the bulk, for a README of any size, it
-  weighs **−4 E**. A join rounded over a tenth of the README's size costs −4.55 E, over a thousandth −4.004 E.
+- For the light that crosses, the kick counts as −4 M c² in four dimensions, and as **−4 E** in the bulk. That isn't a
+  weight read from afar: each mouth still weighs +E there. A rounded join never costs less: over a tenth of the README's
+  size some −4.5 E, over a thousandth −4.004 E (`CHECK-772.md`, F10).
 - That is the record's own bill (741's one face; `WORM-736.tsv` ER-NULL). So the paper doesn't give us the missing
-  piece. It shows where the piece sits, and that a one-way corridor needs it as much as a two-way one.
+  piece. It shows where the piece sits. A bridge with one face needs it. The neck of `LACK-769.md` needs nothing below
+  nought, but it is open both ways.
+- The paper follows one body. It doesn't work out light sent from over there. That light never gets in, but it piles up
+  at the surface and ends the bridge after some 64 clocks (record, 756).
 
 ## 4. The two ways round the bill that its line of papers offers
 **A clock that turns round** (Katanaev, 1310.7390, READ whole, 6 pages). If the clock rate is let go through nought to
@@ -66,8 +72,9 @@ hole, `WORM-736.tsv` DEFECT). This is the nearest thing in print to your 769, "n
 - Horowitz shows that with such places one space may split in two, or two join, with nothing torn and nothing without
   end. That speaks to how the neck of `LACK-769.md` could open, which it still owes.
 - Against it: the length must be nought *exactly*. At any other length, however small, the whole bill is back.
-- And the law is silent on going over. Left to itself, light heads on into the part that was left out, and its road
-  simply stops (P6). Someone has to write in that it goes on to the other sheet. That is the kick again, unpaid.
+- And the law doesn't say who goes over. Left to itself, light heads on into the part that was left out (P6). In the
+  form that needs no matter nothing is carried from sheet to sheet (`CHECK-772.md`, F11). Someone has to write in that
+  it goes on. That is the kick again, unpaid.
 - The record already has the critics' finding on Klinkhamer's hole, a "thin shell" below nought (2308.16624).
 
 *My reading:* these don't remove the need; they hide it at a place where the law can't be asked. The neck of 769 is
@@ -78,11 +85,12 @@ In Einstein and Cartan's law, matter that spins twists space, and close-packed s
 for energy below nought (767, 768). I checked both forms of it.
 - **Spins themselves** (estimate, T2). To hold a throat they must be packed so close that their own weight wins, by about
   4e12 on our plane. By lengths alone it wins by 8e6 in the bulk, and by 3e3 in a layer one smallest length thick.
-- **A field that twists space** (Bronnikov and Galiakhmetov, 1508.01114, READ whole: "wormholes without exotic
-  matter"). In its hole the twist is without end at the throat. Put gravity's strength on one level and the throat has
-  no size at all: two worlds, each ending at a point (exact, T1). The paper's own cure for the endless twist gives
-  gravity the wrong sign at the throat (exact, T1). That is the scalar law's old trouble (`PRIMORDIAL-767.md`).
-So as printed neither one holds our throat. A twist in the *bulk's* gravity hasn't been worked, and it stays open.
+- **A field that twists space** (Bronnikov and Galiakhmetov, 1508.01114, READ whole: "wormholes without exotic matter").
+  In its hole the twist is without end at the throat. Put gravity's strength on one level and the throat has no size at
+  all: two worlds, each ending at a point (exact, T1). The paper's own cure for the endless twist gives gravity the
+  wrong sign there, and the twist is without end again beside it (exact, T1; `CHECK-772.md`, F12). That is the scalar
+  law's old trouble (`PRIMORDIAL-767.md`). So as printed neither one holds our throat. A twist in the *bulk's* gravity
+  hasn't been worked, and it stays open.
 
 ## 6. Also met
 - Gaztañaga, Kumar and Marto, "A new understanding of Einstein-Rosen bridges", 2512.20691 (READ, parts). They say the
