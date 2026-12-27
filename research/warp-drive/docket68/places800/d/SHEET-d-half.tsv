@@ -1,0 +1,17 @@
+line	key	answer	number_small_l	number_large_l	verdict	label	source
+1	differs	Gravity half and light half. One number does both: a bulk bent half as sharply makes the plane twice as thick, and that halves light.	G 0.5; light 0.5; l 1.33 nm	G 0.5; light 0.5; l 21.2 um	by itself	exact, READ	D8; OPEN-COPY-761, C9
+2	carried	Bulk: its bend. Their plane: its push and thickness, so light's strength too. Whether the strong force thins along isn't known.	strong force's scale 1, or 1e-4	strong force's scale 1, or 1e-4	not known	exact, estimate	D8
+3	before	As with our light: a weight and no body, half our pull far off, a dark spot. Each line weighs twice as much.	171 kg; 5.7e-9 m/s2 at 1 m; spot 1.7e-17 m	6.8 kg; 2.3e-10 m/s2 at 1 m; spot 4.3e-16 m	by itself	computed	D2, D6, D15
+4	lines	Still one whole line each: their charge is 0.71 of ours, their line 1.41. Their plane bears half as many, so little room is left.	8.4e8 to 9.8e8 lines	3.3e7 to 3.9e7 lines	by itself	exact, computed	D5, D6
+5	light	Light, half as strong as ours. Where the strength steps sharply on the way, 11 in 100 turn back; over a broad step hardly any.	24 GeV; 623 s; 2.5e16 W	0.95 GeV; 18.4 h; 9.3e12 W	needs a change	computed	D13, D15; BRIDGE-790, 2
+6	not_theirs	An old small hole of theirs at its end, as with our light. What kills it: dark the day before, when it would have weighed	18 E	3.0 E	no difference	READ, computed	CASE-795, D3
+7	chance	That a hole throws out just this: one in two to the power of its bits. Light's strength isn't in it.	10^-(7.5e27)	10^-(7.5e27)	no difference	exact	D12
+8	must_be	Outside their sky a weight and as many lines went in; both came out here, at a moment that nothing of theirs chose.	-	-	no difference	deduced	CASE-795, 3
+9	flip	The pole: matters not. Both their differences are amounts, and a flip turns signs only. Left and right must arrive kept.	2 of 4 ways out	2 of 4 ways out	no difference	exact, READ	D7; MIRROR-795, 5
+10	names	As written. And all 120 last there, if nuclei hold as ours do. With light like ours only the first 90 do.	118 of 118 as firm as lead (our light: 80)	118 of 118 as firm as lead (our light: 80)	by itself	computed, assumed	D8
+11	body	Same chemistry, twice the size, bonds a quarter as firm, alive at 78 K, four times slower. Bones bear a quarter as well as ours.	70 kg; 78 K	70 kg; 78 K	needs a change	estimate	D9
+12	rest	One amount, counted as here. The body's own rest energy changes by under 1 in 1,000 with light's strength.	E over the body's m c2: 2.45	E over the body's m c2: 0.097	by itself	exact, READ	D14; ENERGY-785, 1
+13	place	Beside ours it reads our strength, not half. The hole is held for few counts of lines only, the planes within 1.42 c.	hole 0.02 to 0.32 c nearer them	hole 0.02 to 0.32 c nearer them	needs a change	exact, computed	D4, D5
+14	stay	Worse than here: it takes 1.7 km of water to stop it, 56 times as thick, and the bonds of a body could take up	2e-10 E	5e-9 E	needs a change	estimate	D10
+15	bar	If the thicker plane thins the strong force as it thins light, no nucleus is left. The law of the other sheet stands besides.	strong force's scale 1e-4	strong force's scale 1e-4	not known	estimate, assumed	D8
+16	story	A spot that only weighed lit up, gave out harder light than anything we own, and went dark. None of us had made it. It came from outside our sky, along lines that begin nowhere.	-	-	not known	deduced	D-800.md, 2

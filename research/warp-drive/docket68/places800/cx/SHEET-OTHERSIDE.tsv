@@ -1,0 +1,17 @@
+line	key	answer	number at the small l	number at the large l	verdict	label	source
+1	differs	The leaks swing the other way, and lines read as the opposite pole. Plane, gravity, clock, light and matter are ours.	0	0	no difference	exact	ATTRACTION-694 5; OPEN-CELLS-761 O089
+2	carried	The swing lives on our plane's other face, the pole in our lines. All its own are waves that are nought at our plane.	-	-	by itself	exact	OPEN-CELLS-761 A11; X8
+3	before	What we'd measure ourselves, on the same scales: weight, spot, pole. There is no other ground to stand on.	172 kg; 1.7e-17 m	6.8 kg; 4.3e-16 m	no difference	exact	X1; OTHERSIDE-684
+4	lines	The very same lines, all whole. What is a north from here is a south from there.	8e8 to 1.7e9 lines	3e7 to 7e7 lines	no difference	exact	ATTRACTION-694 5
+5	light	No light: it is held in our plane. Only gravity's and the leaks' waves enter that room, as much there as here.	under 0.3 in 100 of a hole's heat	under 0.3 in 100 of a hole's heat	barred	exact	X8; ATTRACTION-694 6 (READ)
+6	not_theirs	That a black hole swallowed something, and no more. Nothing kills it: one round hole has one colour all round.	-	-	barred	exact	FACE-793 0.3
+7	chance	As small as anywhere. But here nothing came out, so there is nothing to explain.	1 in 10^(7.6e27)	1 in 10^(7.5e27)	no difference	exact	X1
+8	must_be	That the other side of our plane receives nothing. It is our own place, seen from behind.	-	-	barred	deduced	X8; ATTRACTION-694 5
+9	flip	The half turn through the hole's middle lays our plane on itself. The README would come out here, two radii away.	1.7e-17 m from where it went in	4.3e-16 m from where it went in	barred	exact	X8; QB-793 2
+10	names	As written, in our own table: the only matter there is ours.	0	0	no difference	deduced	OPEN-CELLS-761 O089
+11	body	None in that room: a charge off our plane is pulled straight back. On our plane it's our own body.	no farther off than 9e-27 m	no farther off than 5e-24 m	barred	READ	OPEN-COPY-761 1
+12	rest	E reads the same: one gravity, one clock. What leaves as waves of the bulk is lost to both sides.	same	same	no difference	exact	ENERGY-785 1; OPEN-CELLS-761 O089
+13	place	It has no plane to run into the hole. Of the two-universe object neither the second plane nor the second clock is kept.	one plane; 25,000 charges hold a body's hole	the same	barred	exact	OTHERSIDE-684 5 (READ); item 802
+14	stay	No. Nothing there takes up E: its own waves don't touch our matter, and they run off down the bulk.	0	0	barred	exact	X8
+15	bar	A law, if this side is our own plane (684): black here, white there needs time turned across it, and it has one clock.	-	-	barred	deduced	FACE-793 0.3; CHECK-LIT-793 2; item 802
+16	story	Nothing came. The hole swallowed on our side as on yours, at one moment. We have no light, no ground and no matter but yours, so there is nobody here to receive.	-	-	barred	deduced	above

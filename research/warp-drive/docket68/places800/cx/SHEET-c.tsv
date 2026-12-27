@@ -1,0 +1,17 @@
+line	key	answer	number at the small l	number at the large l	verdict	label	source
+1	differs	One sign: the senders' nuclei and electrons have the opposite charges, left and right with them. No amount differs.	0	0	by itself	READ	POSITIONS-691 3; ATTRACTION-694 5; X13
+2	carried	The sign sits in the matter on the plane. The bulk carries pole and hand over; nothing known there sets the charge of matter.	-	-	not known	deduced	MIRROR-795 1; TURN-788 2; X2, X3
+3	before	A weight with nothing there, a dark spot, a lone pole. And the pull of our whole Earth, with no Earth in sight.	172 kg; 1.7e-17 m; 9.8 m/s2	6.8 kg; 4.3e-16 m; 9.8 m/s2	by itself	exact	CASE-795 1; WHITE-OURS-756 1; X1, X6
+4	lines	The same count, every line whole: the smallest charge is as large. By own names it's the opposite of the pole the senders see.	8e8 to 1.7e9 lines	3e7 to 7e7 lines	no difference	exact	CORE-792 4.3; X1, X2
+5	light	It's light, its own opposite: same field, strength, colours. Hard rays, as bright as sunlight 1,200 or 23 km away.	1.5e19 J; 2.5e16 W; 10 min; 24 GeV; 4e27 grains	6.1e17 J; 9.2e12 W; 18 h; 0.95 GeV; 4e27 grains	no difference	computed	X1; writes READ, WHITE-OURS-756
+6	not_theirs	A small old hole at its end. What kills it: the day before it would have weighed far more than E, and shone.	18 E the day before	3.0 E the day before	no difference	computed	CASE-795 2; X1
+7	chance	As small as anywhere: two to the minus the hole's bits. But a README that fills its hole looks like noise.	1 in 10^(7.6e27)	1 in 10^(7.5e27)	no difference	exact	CASE-795 2; X1
+8	must_be	Something that shares our gravity and our magnetic lines, but not our light, let a weight go over to us at one spot.	-	-	by itself	deduced	CASE-795
+9	flip	It turns the pole, as told by each. Its hand, turned or kept, hangs on the order and the spot: two ways of four suit.	2 of 4 ways	2 of 4 ways	by itself	exact	MIRROR-795 5; X3
+10	names	As written. No charge is in the README, and a name counts one's own nucleus: 6 is carbon to both sides.	0 of 2.5e28 bits	0 of 2.5e28 bits	by itself	deduced	MIRROR-795 4; X13; against POSITIONS-691 3
+11	body	The same body in our own matter: 70 kg, holds, lives at 310 K if its hand is ours. It must never meet the sender.	1.3e19 J if they met, 0.81 E	1.3e19 J if they met, 21 E	by itself	deduced	POSITIONS-691 3; X10
+12	rest	All of E, reading the same: clocks and gravity are alike. The body's own rest energy comes with our matter.	same to 1e-7; E is 2.4 bodies	same to 2e-10; E is 0.097 bodies	no difference	exact	ENERGY-785 1, 2; X1
+13	place	Straight across in the depth, with a push like ours: midway holds. But it can't be as full and warm as our universe.	2.0 a = 1.7e-17 m; at most 1/4 as full (estimate), 0.33 to 0.45 as warm	4.3e-16 m; the same	needs a change	computed	CORE-792 4.3; NEIGHBOURS-788 3, 5; X12
+14	stay	Not by itself. Bonds in our matter hold a millionth of E at most; the rest flies off or heats. The lines' ends stay.	1e-6 E; 8e8 to 1.7e9 poles	1e-6 E; 3e7 to 7e7 poles	needs a change	estimate	OPEN-COPY-761 0, 1
+15	bar	A gap: nothing found makes the far plane's matter the opposite of ours. The hole turns pole and hand, and c(n) is our choice.	-	-	not known	deduced	MIRROR-795 0, 5; TURN-788 0
+16	story	A weight nobody could see, with a pole and no partner, shone for minutes or hours and was gone. Nothing of ours made it. It came by what we share, gravity and lines. We gave it matter.	-	-	by itself	deduced	CASE-795; X4
