@@ -12,6 +12,7 @@ half of it: off the middle the neck slides away.** And section 2's "same at ever
    slides off in all, though the round shake stands, e-fold in 240 to 840, or 1,200 to 4,200 clocks (ring at 3.16 a).
    As it leans, the weights on that side pull harder. The page had this as "not worked".
 2. **Nor does any dead pull that is nought at the waist** (exact for weak pulls, computed for strong ones, K5): 1a.
+   *[Item 784: a pull that answers does: lines frozen in the weight, or one stiff ball (`CENTER-784.md`).]*
 3. **"The same at every D, so not steep" is wrong for opposite charges** (computed, K7). One line draws alike at every
    D, but *how many cross* answers to the gap: gap^(−1.2) at 3.16 a, gap^(−2.1) at 1.7 a, where 0.5 is allowed.
 4. **"5e11 or 2e10 pairs would do" is short by half** (K7). The first 6.3e11 or 2.4e10 charges on each plane keep their

@@ -70,6 +70,8 @@ crossed" is too kind. A sound effect. Not yet a cheaper corridor than the neck.
   magnetic field B cannot be defined" (p. 2). What runs in such lines is the hypercharge kind of light, 78 in 100 of
   ours (recalled mixing). At a sharp entrance 22 in 100 would go into another kind (deduced). 676's law hasn't been
   worked for it. *The neck, with stronger lines, meets the same.*
+  *[Item 784: at a gentle entrance too. By 676's law counted for all light as one, at most 0.59 of the README's light
+  gets over in the light hand-over at one go (`OPEN-HOLDER-784.md`, 2; checked in `CHECK-CENTER-784.md`).]*
 - *Outside the bundle the lines turn round.* Where they lie along light's electric side they short it out. Whether that
   presses the light in (good) or cuts it off (bad) isn't worked. *[Since: in a narrow round street that cuts it off
   (`CHECK-RETURN-776.md`).]*

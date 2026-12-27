@@ -36,6 +36,8 @@ also rests on a reading of M's words that M hasn't confirmed. *A sound shape on 
    comes back, rest mass and all. A lone charge must bring 0.22 or 0.009 GeV for its own field (estimate), a neutral
    pair nothing. `OPEN-CHARGES-761.md`, K9, has these tracks, 54 a line. **Against 386, 491, 680, 752.** The page looks
    at light only.
+   *[Item 784: too much. In such lines empty space's own charges answer, and a lone charge pays 7 or 36 eV, by another
+   count some 85 (`OPEN-HOLDER-784.md`, 3; `CHECK-CENTER-784.md`, 1). It can run through.]*
 6. **"Without lobes" doesn't carry N bits** (exact, K8). Such a thing has one track. With E it brings at most
    ½√(clocks/N) of the N. All of it takes 4 N = 7e28 clocks. Past the neck's hill: 2, 34, 52 in 100 in writes of
    3.7e25, 2.2e28, 9.3e28 clocks. The shortest write asks for 1,900 such fields or more.

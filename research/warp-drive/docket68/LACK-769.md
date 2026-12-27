@@ -59,6 +59,8 @@ apply:** it starts from planes beside which space shrinks on *both* sides. Here 
   1.5 on, and with half a push from about 1.4 (`CHECK-769.md`, 0.8). *So b from 1 to 1.4 is open.* Lines and gap set the
   width. **One gap serves the whole sky,** so it fits READMEs within some 1.5 times in energy, and the gap must be 3.7
   to 4.5 radii. *[Item 781: at their own size. Since M's yes any smaller README may use it too, `WIDTH-781.md`.]*
+  *[Item 784: in lines this strong three quarters of light is held, so it takes 1.14 times as many: 1.6e9 to 2.3e9, or
+  6.2e7 to 8.7e7 (`OPEN-HOLDER-784.md`, 2).]*
 - **Shakes: round, off centre, and up to 8 lobes, with the lines answering: none grows,** by either law. A neck moved
   bodily costs nought, as it must. `STEADY-760.md`'s runaway needs a holder below nought, and here is none (deduced).
 - *At the edge* the shape meets its unsteady twin. With fewer lines round shakes run off in 2 to 4 clocks. With a

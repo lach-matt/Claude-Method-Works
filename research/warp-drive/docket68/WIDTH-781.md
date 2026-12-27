@@ -13,6 +13,8 @@ little ordinary light.** *There is a middle way, and it doesn't come from the wi
 throat of 1.2 or 1.5 r_h asks for about as much pull as one of 1. **What makes the pull weak is planes that rest
 nearer:** 5.3 to 5.7 throats in place of 8.4 take 8 to 11 in place of 26. *That is to stand. To open it the same ring
 needs some 50.* The neck then still shuts by itself when the pull ends, and the pull may be some 6 in 100 too weak, not
+*[Item 784: that is the ring alone. Pressed in the middle, over a spot 0.7 a wide, 14 to 18 half pushes open it, with
+the ring left as it holds (`OPEN-HOLDER-784.md`, 1; `CHECK-CENTER-784.md`).]*
 2. It can be one gap, one width and one pull for everybody. What pulls is owed still.
 
 ## 0. What goes against us, first
@@ -31,6 +33,7 @@ needs some 50.* The neck then still shuts by itself when the pull ends, and the 
    near always and everywhere:* the yes doesn't touch 126, 684, 685 or 693.
 4. **Charged matter gets by more easily the wider it is** (estimate). Each kind has a track for each line, so they go as
    a², and what a lone charge has to bring goes as 1/a: 220 or 9 MeV at r_h. That goes harder against 386.
+   *[Item 784: 7 or 36 eV, not 220 or 9 MeV (`OPEN-HOLDER-784.md`, 3).]*
 5. *Assumed:* a pull that keeps its place and strength. What gives it is as open as at 775.
 
 ## 1. The neck with no pull

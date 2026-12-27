@@ -39,6 +39,7 @@ fast clocks run at the throat. *Lines*: magnetic lines through it. *Coin*: 758's
    is the weight that pulls and not the sharing. No ring of pull keeps the neck in the middle, unless a little steady
    pull, 1 or 2 in 100, sits at the waist. What holds the weights isn't known. M lets the planes' distance set the
    throat's width: with planes 5.3 to 5.7 throats apart 8 to 11 half pushes hold the neck, and some 50 open it.]*
+   *[Item 784: "some 50" is for the ring alone. Pressed in the middle 14 to 18 do (`OPEN-HOLDER-784.md`, 1).]*
 4. **Your hypothesis (767) isn't shown and isn't shut.** For the coin a thin skin with a bend of its own has just the
    strength that quantum gravity would give by nature, 1 to 16 of the bulk's smallest lengths. No law we have gives it
    the right sign. And what looks like energy below nought from our plane can be gravity's own bend (212, 683): in the
