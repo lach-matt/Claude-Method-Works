@@ -27,8 +27,8 @@ waist:* 1.5 in 100 of the whole in the one case run.
 5. *Off the middle no ring of weights keeps the neck,* at any gap from 4.6 to 5.5 a (`CHECK-LINKS-781.md`, 0.1). It runs
    off in the round e-fold in some 3 clocks if the pull weighs nothing, 220 or 1,100 and more with the weights' own (the
    same). *Not worked:* how anything is brought there.
-   *[Item 784: unless the weight is one stiff body, or holds the neck's own lines fast (`CENTER-784.md`, `CHECK-
-   CENTER-784.md`).]*
+   *[Item 784: unless the weight is one stiff body, or holds the neck's own lines fast (`CENTER-784.md`,
+   `CHECK-CENTER-784.md`).]*
 
 ## 1. One thing that belongs to both planes (L1 to L4)
 **The law, exactly.** Let a plane hold a particle whose wave dies off as e^(−k₀y) beside it. Two such planes have an

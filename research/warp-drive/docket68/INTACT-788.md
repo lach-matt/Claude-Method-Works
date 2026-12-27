@@ -14,8 +14,9 @@ refused here): the codes' limits are recalled, and tried on small cases (J4).
    What arrives is right to the last bit, but for a chance as small as we like where light is spoilt unseen *(C5)*; that
    it arrives has a chance beside it too (section 3).
 3. **Nothing holds the mouth yet, and no code makes that good.** Loose, it is out of the light after 3e-9 or 5e-12 of
-   the write (READ, `OPEN-WAY-784.md`, 2). *That page's hold, 2e-11 or 5e-10 half pushes × a, is too soft:* it beats
-   the light's push and not its kicks' heat. That takes 2e-10 or 1e-4 (estimate, J7).
+   the write (READ, `OPEN-WAY-784.md`, 2). *That page's hold, 2e-11 or 5e-10 half pushes × a, is too soft:* it beats the
+   light's push and not its kicks' heat. That takes 2e-10 or 1e-4 (estimate, J7). *[`CHECK-OPEN2-784.md`, 0.3: too much.
+   What leaves over there takes the tube's own motion along; 2e-10 or 5e-9 will do at the most.]*
 4. **A push of 3e9 or 2e5 J within a few clocks opens the neck for good** (READ, `CHECK-769.md`, K3; b = 1.25), and a
    pull that errs does the same. Then nothing more goes over, spare light or not.
 5. **The hill costs time.** `WIDTH-781.md`, 1, has 33 minutes and 13 hours for all bits with just E on one track, at the
