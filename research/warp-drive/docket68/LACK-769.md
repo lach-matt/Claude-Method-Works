@@ -135,6 +135,9 @@ lobes too (`CHECK-769.md`, K8, K9).
 | 104, 273, the bounce; 141, moves only in the plane | not used here; still against any finger or touch |
 | 126, "realized in the same place"; 275 | **fits in place:** 4 r_h apart is one place to every measurement. But 126 says "while the corridor exists", and this plane is always there. It can be near only at the corridor if something pulls there (`CHECK-GAP-769.md`) |
 
+*[Item 790: one sheet has one push unless a skin closes the tube's hole. With one, 387's own push can go over
+(`BRIDGE-790.md`, 2).]*
+
 | | coin (760) | bubble, bare | bubble, lines | **neck, lines** |
 |---|---|---|---|---|
 | below nought | 2e-9 to 7 E | none | none | **none** |

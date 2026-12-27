@@ -55,6 +55,8 @@ all of them agree. The count forbids it.
   the bend. What is above the one and below the other must be one region. So their pushes must be equal. If not, every
   way through the neck crosses a cell wall: a skin of tension at least half the difference of the pushes. That law lets
   light through it (deduced). 728 found the same for the bounce: it brings out planes with our own push.
+  *[Item 788: that is the bound for two whole planes. A neck at rest asks for more than the whole difference (exact,
+  `CHECK-NEAR-788.md`, 0.2; `BRIDGE-790.md`, 2).]*
 - Both turns are good planes in one cell, with the same positive push (exact, by 729's equations).
 
 ## 2. Orientation and kind (694)

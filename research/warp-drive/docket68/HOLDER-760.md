@@ -130,6 +130,7 @@ that we lack, and as at 744 its silence says next to nothing. Plain logic says m
   gravity *has* to hold the throat, since we know of nothing else. If the two draw on one gravity, it isn't needed there.
 - **Two of your older words meet the neck and weren't named on its page:** 427 (every push reachable), since one sheet
   has one push, and "held whole" (163, 432), which the board reads by your 724, 740 and 752: whole as one superposition.
+  *[Item 790: 427 can be met on the neck if a skin closes its hole (`BRIDGE-790.md`, 2).]*
 
 ## 7. Next
 1. What gives the pull that draws the two planes together only at the corridor and only while it exists (126, 739, 740),
