@@ -19,6 +19,10 @@ across the mouth's radius. *E* is the README's energy. A *write* takes 4 × 10²
 of what decides, read *pull*. Only our black mouth glows. What ends position n's is its pull, with whatever waits
 there. And both mouths have to be without a pull, not only ours.]*
 
+*[Items 769 and 771, 2026-12-27: the planes' own gravities were what kept them from meeting here. M, 771: "each
+universe does have its own gravity which comes from the bulk". Read so, two like planes near each other can run into
+one another, and the neck of `MEET-742.md`, 3, is weighed again with 676's lines on it: `LACK-769.md`.]*
+
 ## In short
 
 - **Can the two planes meet in the bulk? Not by any smooth meeting, if each keeps its own gravity** (partly exact,

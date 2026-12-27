@@ -116,6 +116,9 @@ need.
 - It is already spent: the README's own energy balances it, and that is what holds the face (702).
 
 **The leak (L1, L3).**
+*[Item 767, 2026-12-27: L1 has a second hand now and holds (`PRIMORDIAL-767.md`). The break is a sheet over the
+throat, and it is gone when the mouths weigh nothing. The bubble of `LEAK-767.md` is what is left then. Its bulk is
+whole.]*
 - *On our plane (exact).* With our hole's own pull there is a one-surface shape with no matter on our plane at all:
   g_RR = 1/((1 - r_h²/R²)(1 - 1/sqrt(2R²/r_h² - 1))). The bulk's bend gives all of the need. This is 683 in amounts,
   and the hole being smaller than the leak's reach is no hindrance: the leak is of full size there.

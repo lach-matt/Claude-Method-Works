@@ -53,6 +53,8 @@ just shrinks.
 - *New:* "a cold mouth *with nothing trapped behind its face* ... opens by itself (exact, on a stand-in). In a bounce it
   doesn't: the face moves in, gets a pull, and is shut long before the README is out."
 
+*[Item 764, 2026-12-27: on M6 below, M has since ruled for the README's own charge: it may come out at position n.]*
+
 **M6. "By your rule none of them comes out over there"** (W:38; L:14, L:197). M hasn't ruled that. 386 asks how a gas can
 be, if only information travels. 491 is about our plane's matter. At 680 "the ruling the board asked for is not given",
 and 684 lists the charges as "not ruled". At 694 M left them to the math and the theorem. 752 is about what may *carry

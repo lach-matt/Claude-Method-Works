@@ -13,6 +13,10 @@ and one worked the physics without seeing it. No register row changes.
 and that the magnetic one stays set aside. And M corrects what this page says a second universe is: it shares neither
 our surface nor our gravity. It has its own, beyond a horizon of the bulk or in a bulk of its own.]*
 
+*[Items 765 to 767, 2026-12-27: the throat sits in the bulk, also when both mouths are on our plane, and a second way
+round can only be the bulk (765, 766). Two places hold one corridor at a time (766, 773). And one line that reads as
+the opposite pole at the far mouth is a turned sign (767).]*
+
 **In short.**
 - **The theorem has one corridor, with two destinations:** a second universe, or a place in ours.
 - **The magnetic corridor is a different thing,** and you had already set it aside at 446. I should have told you that.

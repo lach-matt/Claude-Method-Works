@@ -29,6 +29,9 @@ size.
    drifts in at position n runs through and comes out in our sky. That is what ended every other shape we worked.
 5. **The hardest thing left is what holds the throat open and still.** It takes energy below nought, some 7 E of it at
    that width, and it has to be steered: a thin throat runs off within a clock or so. We know of nothing that does that.
+   *[Items 760 to 774, 2026-12-27: worked since. In four turns, with light back between them, the README's own size is
+   wide enough. With lines through it the coin can be steady while it is round, and dented it still runs off in a few
+   clocks (`THEOREM-760.md`, `STEADY-760.md`, `CHECK-760-WIDTH.md`).]*
 6. **Besides that:** their side has to weigh E beforehand, and nothing says from what. The way doesn't shut by itself
    afterwards. And Wall's rule (736, 741) bars it, if it always holds, as it bars every way between two universes.
 

@@ -9,6 +9,9 @@ is in `LITERATURE-750.md`, A. A skeptic went over the page, and what they found 
 exact, computed, estimate, READ, recalled, deduced. "Exact" is for round, still ways under Einstein's law. No row is
 changed, and nothing is ruled out (746).
 
+*[Items 760 to 774, 2026-12-27: M rules that magnetism in the corridor is a part of it (760). What the lines can and
+can't hold is worked further in `THEOREM-760.md`, `STEADY-760.md` and `LACK-769.md`.]*
+
 **Words.** The *pull* of a mouth is how steep its edge is: 1 for an empty hole, none for a *cold* one. Its *heat* goes
 with its pull. *Room* is how many bits a face can hold. *E* is the README's energy. A *string* or a *line* draws along
 its length.

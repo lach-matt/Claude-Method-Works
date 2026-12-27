@@ -199,6 +199,9 @@ I should have searched your record further before I wrote 677.
 - **671:** lines that go in on one side and come out on the other are close to your picture of the breath, but that
   was about gravity, so I don't lean on it.
 
+*[Items 760 and 767, 2026-12-27: magnetism in the corridor is "an active part of the corridor", not something that
+crosses (760), and the two readings of one line count as a turned sign (767).]*
+
 *[Item 694 (`ATTRACTION-694.md`): the charges are our mouth's. That they come back out on our side before the hole
 closes is exact, and CLOSEs stands on it. How they get in is still open.]*
 

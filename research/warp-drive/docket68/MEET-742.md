@@ -87,6 +87,7 @@ So nearby, cost is no obstacle: E has 10^7 to 10^10 times what is needed. The pl
 
 ## 3. The joining (thin sheets, flat bulk, weight left out; that is right to about r_h/l = 1e-8 / 2e-11)
 *This section and 4 and 5 say what would happen if two sheets were near each other. Section 1 says ours can't be.*
+*[Items 769 and 771, 2026-12-27: taken up again in `LACK-769.md`, with the lines by 676's law and with weight.]*
 - **All at once on a sphere:** yes as a shape. But two sheets touch first at one point unless they are even to v times
   the time allowed. Within a hundredth of a clock at near light speed, that is a hundredth of r_h (estimate).
 - **The still neck (exact, C8):** a = 0.3814 D, 10.98 sigma a^3 above two flat sheets. At a = r_h: D = 2.2e-17 / 5.5e-16

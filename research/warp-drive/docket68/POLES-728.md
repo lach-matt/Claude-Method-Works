@@ -170,6 +170,8 @@ and the force law, keep their form. The script's first mutant (magnetic charge e
   charges (709). So the count that reaches position n is none. What 676 bounds is field strength at the bounce.
 - **If one charge did cross,** position n would have a loose north, and its face would read one south: the charge's
   own line, still coming out on our side. Position n's total stays zero (exact). That is M's 679 to the letter.
+*[Items 764 and 767, 2026-12-27: M rules that the README's own charge may come out at position n (764), and that the
+opposite reading of one line is a turned sign, as in 694 (767). The heavy magnetic charges still can't cross.]*
 
 **(b) Flux that threads the hole from birth** (674; Misner and Wheeler's "charge without charge").
 - **What is kept** (exact; A2). The same whole number of lines passes every sphere, at every depth and at every time.
