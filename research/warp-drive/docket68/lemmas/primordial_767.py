@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""primordial_767.py -- item 767, the record: what the primordial gravity work has built, tried against the energy below nought.
+"""primordial_767.py -- item 767, the record: what the primordial gravity work has built, against the energy below
+nought.
 
-The page is PRIMORDIAL-767.md.  Units: c = 1 where not said; E = (3 pi/8) r_h^2 c^4/G5 is the README's energy, G5 = G ell, l5
-the bulk's least length, r_h the mouth's radius.  "On light" means T_AB k^A k^B along the README's ray, k its direction.
+The page is PRIMORDIAL-767.md.  Units: c = 1 where not said; E = (3 pi/8) r_h^2 c^4/G5 is the README's energy, G5 = G ell,
+l5 the bulk's least length, r_h the mouth's radius.  "On light" means T_AB k^A k^B along the README's ray, k its direction.
   computed, exact: C1 (the need, two readings), C2 (what is alike everywhere gives light nought), C3 (the leak round
      a hole and M's coin, own curvature, 5 and 8 dimensions), C4 (the leak's own shape on our plane), C5, C6 (the
      scalar of M's paper), C7 (its pixel term), C12 (the plane's reading from the bulk's law).
