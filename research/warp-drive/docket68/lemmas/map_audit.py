@@ -63,7 +63,9 @@ PARTS = ("now", "trip", "statement", "open", "explain", "readme", "ends", "betwe
          "scales", "since", "record",       # [756: the corridor's section is three now: ends, between, cross]
          "holder", "studied",               # [774: what holds it open; what was studied, and why it is or isn't used]
          "demand", "supply", "source", "formation", "address", "holding", "crossing", "information", "arrival")
-SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
+SUPERSEDED = ((r"twice as sharp as today&#x27;s would (decide|test)", 778), (r"weighs about 454 TeV", 778),
+              (r"with them in it, it can&#x27;t shut", 775), (r"at 3 to 13 TeV", 778),
+              (r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"survives the walls.{0,8} thickness is open", 657), (r"waits on your\s+decision", 653),
               (r"Which\s+ruling gives way is yours", 654), (r"What still needs explaining</a>.{0,40}first", 628),
               (r"window.{0,12}top.{0,20}13\.964", 624), (r"which the theorem does not\s+describe", 658),

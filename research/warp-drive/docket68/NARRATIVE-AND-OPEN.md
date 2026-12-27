@@ -489,6 +489,10 @@ each carries. For each, what is missing is named, and so is what would supply it
    looks back. And there is a second way, with no opening: magnetic lines across the light's way on both planes, and
    gravity between them, hand light over from ours to theirs. It lets no matter through and needs nothing below nought,
    but its lines and what holds them weigh some 60 times the README's energy.]*
+
+   *[Items 778 to 780 (`FIELD-ELL-778.md`, `AMATERASU-779.md`): the strongest magnetism our plane can bear and ℓ are
+   one task. Gravity on a table top is far the nearest to it, and it has to become four to ten times as sharp. The
+   Amaterasu particle is most likely an atom's core and not our magnetic charge.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

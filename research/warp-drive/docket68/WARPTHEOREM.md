@@ -185,7 +185,7 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 775 to 777 (what draws the planes, how the neck shuts, and light handed over).** You ruled
+**Where it stands, at items 775 to 780 (what draws the planes, how the neck shuts, and light handed over).** You ruled
 that light never crosses, and said that only gravity and magnetism can move it.
 - **The pull (775).** Sharing alone pulls with exactly nought. Shared bits pull if they sit on something that has less
   energy the nearer the planes are, and one in millions of the README's own would be strong enough. But each needs a
@@ -198,6 +198,12 @@ that light never crosses, and said that only gravity and magnetism can move it.
   fades, theirs grows, with no opening, nothing below nought and no charge over (exact). The lines and what holds them
   weigh 60 E and more, they must be alike to 1 part in 2e7 or 1e10, and it runs both ways (`MOVED-776.md`).
 - **The indexes (775, 777).** Elements 119 and 120 are filled, and the index of channel shapes stands at 191.
+- **The strongest field and ℓ (778).** One task: B*ℓ = 6.026e18 T m if all of our plane's push answers, which rests on
+  675's way of fading. Measured: ℓ under 10.6 μm by gravity, and under some 2 to 3 mm by light. A balance has to be 4
+  times as sharp to shut 7.43 μm out and 10 times to see it. A magnetic charge weighs 410 TeV at today's top
+  (`FIELD-ELL-778.md`).
+- **The Amaterasu particle (779).** Most likely an atom's core. It bends by the electron's law. It isn't our magnetic
+  charge by the laws we have (`AMATERASU-779.md`).
 
 **Where it stood, at items 755 to 759 (what lets the README out at position n, white holes, the corridor as one coin
 with two sides, thick walls that cross).** You asked how and why position n's mouth lets the README out, took gravity
@@ -3835,6 +3841,20 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Items 779 and 780: the Amaterasu particle** (`AMATERASU-779.md`, `CHECK-779.md`; `amaterasu_779.py` 20,
+`check_779.py` 16):
+- **M-LOOK-AT-AMATERASU (779), M-AMATERASU-SUMMARY (780).** 2.44e20 eV. A proton of it bends as far as an electron,
+  iron 30 times as far; an electron would have shone it away 1e13 times as fast. The Galaxy's lines give a pole 1.9e20
+  eV per kpc, so ours would have the energy; it would leave 1e-6 to 5e-6 of what was seen. Matter doesn't outrun light
+  or gravity (328, one side only).
+
+**Item 778: can the strongest field and ℓ be taken on** (`FIELD-ELL-778.md`, `CHECK-778.md`; `field_ell_778.py` 14,
+`check_778.py` 10):
+- **M-TAKE-ON-FIELD-AND-ELL (778).** The tie holds if light's strength follows cos² of the heavy field's angle (675).
+  676's wall gives E² − B² alone, so only the swing with its magnetic side along the lines is slowed (exact);
+  `MOVED-776.md` uses that one. No derivation of ℓ. Put right: "2.04 times sharper decides 7.43 μm" (646), the pole's
+  weight (454 is 410, 57,000 is 51,700), 675's floor of 3 TeV (0 to 1.8).
 
 **Item 777: the index of channel shapes at 191** (`../channels.py`; the paper
 `../paper/THE-INDEX-OF-FIRST-ORDER-INDEXES.md`):
