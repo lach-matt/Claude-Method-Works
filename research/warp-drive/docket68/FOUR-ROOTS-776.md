@@ -1,6 +1,11 @@
 # The thread's four-root warp: well made, but its two numbers don't come out (entry 8125552635, on 8124188876)
 
 *[A helper's page, seated 2026-12-27. One hand. The thread has it, with the two tests of section 1.]*
+*[The thread's answer, 2026-12-27, entry 8126533146: settled.* Its 33 were a plain projection of an operator that isn't
+its own mirror image, with gravity's rules not kept point by point, so no bound held for it and it could lie below. It
+gives the set. With 12 functions more its pair moves to -0.00294188 and +0.02380004, next to ours, and its quadratic test
+gives -0.00338113 and +0.02377596. It withdraws the 33 values as masses. So the two are -0.00295 and +0.02380 (two hands,
+to 1e-5), and both signs stand. *We took its numbers from the entry and didn't rerun its projection.]*
 Script `lemmas/four_roots_776.py`: 9 checks, 9 mutants caught, about 50 s each way, own code. Labels: exact, computed,
 deduced, READ, once (computed, not in the script). Assumed: Einstein's law, first order, no quantum terms. Units: R = 1.
 **Verdict.** F is well made. **The two numbers aren't this warp's.** Both signs are right, and the claim stands on them.
