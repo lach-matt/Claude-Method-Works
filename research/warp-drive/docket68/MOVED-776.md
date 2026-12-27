@@ -22,6 +22,11 @@ the street, 30 with what runs back outside, and what holds them as much again. T
 *Against it:* **that weight, some 60 E, where the neck asks a ten-millionth of E or less;** the README's energy goes
 over too, it runs both ways alike, and the two planes still have to lie near each other.
 
+*[Later the same day, `RETURN-776.md`: **the round street as drawn here doesn't hold its light.** Outside, its lines
+turn round, and a quarter of the light's electric side lies along them. The known charges short that out, and the light
+is gone in some 16 clocks. A ring street, whose lines close inside it, holds, and weighs some 160 E with its holder,
+not 60. The tie itself stands. No second reader has gone over this yet.]*
+
 ## 0. What goes against us, first
 1. **The energy goes along** (exact). What fades here weighs less here, and what grows there weighs more there. So it is
    theirs in kind, a wave of their own plane, but our E pays. That goes against 336, and against 775 (1) in the books.
