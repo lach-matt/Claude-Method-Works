@@ -61,6 +61,10 @@ towards 1/5.
   = ¼.
 - Our variant keeps ℓ² and puts 2.8a² to 3.0a² in place of 3a² (computed, T9). No tension is asked for there either.
 
+*[2026-12-27, `SPIN0-759.md`: the reader sent a proof that no spin-0 wave without mass is coupled at a thick crossing. It
+holds, with one step mended, and the thin case can be closed the same way (deduced). Far off γ = 1 − 24.8 a²/r² at d = ¼
+and ℓ = 10a.]*
+
 ## 5. Not worked
 The spin-0 waves of the thin crossing itself, number by number: there we have the argument and the round valley. Fast or
 heavy bodies. What holds a body at our place. Quantum terms, which are large there.
