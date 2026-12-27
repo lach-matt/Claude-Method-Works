@@ -500,6 +500,8 @@ each carries. For each, what is missing is named, and so is what would supply it
    the weight isn't known, and by it alone the tube slides off to one side; a small steady pull at the narrowest place
    would cure that. M rules that the distance between the planes may set the throat's width. One tube then serves every
    README up to its size, and the nearer the planes rest the weaker the pull may be.]*
+*[Item 813, 2026-12-27: the small steady pull cures that only if it is strongest at the waist and falls off outward.
+The amount depends on how near the edge it falls (`WAIST-813.md`).]*
 
    *[Item 782 (`GUIDES-782.md`, `CHECK-RETURN-776.md`): the lines of the hand-over have to close in a ring, or the known
    charges cut the light off. The thread's sums for two such rings are right. On our planes the two are pushed apart, 12

@@ -61,6 +61,10 @@ road, the throat moved at fixed lines, agrees to 5 in 100), for b = 1.11, 1.25, 
   the missing hold. (c) *The mouth as a magnetic pole:* outer magnets at rest can't, for their three holds add up to
   nought (exact for weak lines). Opposite poles spread evenly within 2 a can, 7 in 100 of the neck's lines for the shell
   2 to 4.3 (estimate); so could a hold that follows the mouth faster than the e-fold (deduced).
+  *[Item 813, 2026-12-27: (a) is true for a pull even through the waist that falls round 1.2 a. The share alone
+  settles nothing: 2 in 1,000 that rises outward over the first hundredths of a throws the neck off, sideways and in
+  the round. The falls less the rises, each times r²/√(r⁴ − 1), must come out over nought. The e-folds in the table
+  should read 2.0, 8.3, 13, 26, 76: the lines had a wrong inertia in the script (`WAIST-813.md`).]*
 
 ## 2. Claim by claim
 | claim | verdict | why |

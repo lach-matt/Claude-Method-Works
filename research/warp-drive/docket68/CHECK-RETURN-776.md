@@ -58,6 +58,8 @@ its floor as drawn and not its price: held by its two walls alone it weighs some
 - *Ring 1.005095, 30.214 ℓ, 81.38 E; with r × H kept 1.004420, 31.799 ℓ, 81.56 E:* **right, every figure.**
 - *Inner hoop pressed; steady if d(pull)/dr > 0.04823:* **right,** it is √(1 + b²) − 1. That is for round shifts only.
 - *Walls take 0.004174 g:* **right.** *g under 4.1e-10 or 6.3e-13:* 25 times too strict. I get 1.0e-8 or 1.6e-11.
+  *[Item 813, 2026-12-27: that is one length with no other loss. For the street's fifteen, with its losses, the
+  thread's 4.1e-10 and 6.3e-13 are right; 25 is 15 × 1.66 (`WAIST-813.md`).]*
 - *8.90e5, 3.42e4, 943 a, 185 a:* **right** for b = 0.29 and one kind. The page's 880 and 170 are for b = 0.25.
 - *16 clocks don't show that no held shape exists:* **right as logic.** At radius 5 there is none, at 10 a leaky one.
 - *Ellipse, outside over inside b/A:* **right** (exact). *Only an endless slab is free of the turn:* **right, but it

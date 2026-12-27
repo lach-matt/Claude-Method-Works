@@ -15,6 +15,8 @@ know could sit there, and it draws itself in.** *And a new demand on every link:
 must not grow steeply, or the neck runs off. This link's is too steep at a rest gap of 8.4 a, and stands *in the round*
 at 5 to 6 a (4.6 to 5.1 for a ring at 1.7 a). *Sideways the neck slides off, unless a little steady pull sits at the
 waist:* 1.5 in 100 of the whole in the one case run.
+*[Item 813, 2026-12-27: if it is strongest at the waist and falls off outward. The amount depends on how near the edge
+it falls (`WAIST-813.md`).]*
 
 ## 0. What goes against us, first
 1. **Steep pulls run off, even if they are held in place** (computed, L16, two roads). The record tried a *dead load*,

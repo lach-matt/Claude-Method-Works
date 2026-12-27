@@ -87,6 +87,9 @@ From where the neck shuts by itself once let go (`WIDTH-781.md`, 2) to where it 
 - **What rides along with the neck gives no hold** (exact): the edge on the smallest sphere, the holder's field, light
   held in the lines there. A hold has to reach from the neck *to what pulls*.
 - *A steady pull at the waist:* 3e-4 to 2e-3 of the whole does (C14). The README's light is 2e5 times too weak or worse.
+  *[Item 813, 2026-12-27: for a pull even through the waist that falls round 1.2 a. The share alone settles nothing:
+  one that rises outward over the first hundredths of a throws the neck off. The falls less the rises, each times
+  r²/√(r⁴ − 1), must come out over nought (`WAIST-813.md`).]*
 - *Spin* (exact, C12): three directions, each a hilltop, and no steady spin holds an odd count. *Two lumps that whirl*
   at 0.7 c or more would hold it, as a turned saddle holds a marble, but by the gravity they shed they are spent in 2e4
   or 4e5 clocks (estimate). A write is 4e19 or more.

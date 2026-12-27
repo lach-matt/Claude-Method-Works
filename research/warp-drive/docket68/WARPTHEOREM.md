@@ -265,6 +265,8 @@ You had us look for what could make the shared bits pull, and ruled that the pla
 - **What goes against it (781).** No ring of pull keeps the neck in the middle: it slides off sideways, unless a little
   steady pull, 1 or 2 in 100 of the whole, sits at the waist. No pull may grow much as the planes near. What the weight
   is and what holds it isn't known (`CHECK-LINKS-781.md`, `CHECK-EVEN-781.md`).
+  *[Item 813, 2026-12-27: if it is strongest at the waist and falls off outward. The amount depends on how near the
+  edge it falls (`WAIST-813.md`).]*
 - **How wide (781).** The gap over 3.7 to 4.5 with no pull; then nothing shuts it. With planes 5.3 to 5.7 throats apart 8
   to 11 half pushes × r_h² hold it in place of 26, and it shuts when they end. To open it takes some 50, and it has to
   start at more than half its width (`WIDTH-781.md`, `CHECK-WIDTH-781.md`). No row sizes the throat, so none changes.

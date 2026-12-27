@@ -33,6 +33,8 @@ planes that rest 8.4 r_h apart, with no other pull at all.
    just inside. *[Item 781: it holds only by what reaches in to the waist. A ring or shell that is nought there lets the
    neck slide off sideways, however broad (exact for weak pulls, computed for strong ones: `CHECK-EVEN-781.md`, 0.2;
    `CHECK-LINKS-781.md`, 1a). A little steady pull at the waist itself cures it.]*
+   *[Item 813, 2026-12-27: if it is strongest at the waist and falls off outward. The amount depends on how near the
+   edge it falls (`WAIST-813.md`).]*
 4. **A README at rest at the mouth pushes the planes apart,** by 4.9 for each E (3e-19 while it goes over), and so does
    all that rests whole on one plane (section 4). *[Item 781: weights on both planes draw each other, below.]*
 5. **The README can't do it while it goes over** (deduced). What pulls over a gap weighs pull × gap or more, 4e-7 or
