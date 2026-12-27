@@ -563,7 +563,7 @@ def l20(mut=False):
     md = os.path.join(D68, "PASS-807.md")
     page = open(md, encoding="utf-8").read().split("\n") if os.path.isfile(md) else [""]
     long = [i + 1 for i, v in enumerate(page) if len(v) > 121 and not v.startswith("|")]
-    ok = not bad and len(page) <= 135 and not long
+    ok = not bad and len(page) <= 142 and not long   # 135, and a dated note for items 818 and 819
     return ok, "%d sentences quoted from %d files, all found: %s; the page has %d lines, too long: %s" % (
         n, len(files), bad or "yes", len(page) - 1, long or "none")
 

@@ -5,6 +5,8 @@
 the bulk's own Planck length, a *grain*. *Full wave*: gravity's massless wave, summed over the hidden room. *Pace* N,
 *ruler* A: clocks and metres at a place, by marks that all planes have. k: light there over ours, by them. *Pull*:
 gravity of still things; *motion*: of what moves.
+*[Items 814 to 819: by its own metre and the shared beat a universe's light goes as its Planck length, not as the
+square of it (`BEAT-814.md`). The square holds for light that falls behind by everybody's clock.]*
 
 **The answer.** *811 and 812 hold for gravity in any still shape* (exact): l_n is l8 over the root of the number of
 grains that the full wave fills. **One full wave does give both, for it has two counts, one for its pull and one for its
@@ -78,8 +80,9 @@ way to it at half light.*
 | free; put in | l_n; a clock | l_n; clock, λ, α | **l_n; the stiffness** | two and the tie's; 808 |
 | beside us | no, it runs away | k over 0.95 *(0.89 at half the weight)* | 1 − k under 3e-15, *at any depth (F, C1)* | if the tie reaches over 1.6 light years |
 - **(a).** Too soft a clock runs away: stepped for waves of 2c/H, it grows at 0.9 of λ = (2/3)(1/k² − 1), not at 1.1
-  (a trial of the helper's, not kept here; `CHECK-LIT-807.md`, k6, has it exact: small α, two k, one gas, one universe alone; so R35, R36). *Beside us there is one growth for both, and
-  that λ leaves our own sky a quarter of G at half light* (O8; helium allows a tenth, recalled).
+  (a trial of the helper's, not kept here; `CHECK-LIT-807.md`, k6, has it exact: small α, two k, one gas, one universe
+  alone; so R35, R36). *Beside us there is one growth for both, and that λ leaves our own sky a quarter of G at half
+  light* (O8; helium allows a tenth, recalled).
 - **(a′) in one line** (exact, O4; q̂ their metric, K_n = 8πG₈/(c⁴V_n) the bulk's leak at their plane): **S_n =
   (1/2k_nK_n) ∫√−q̂ R(q̂) + S_matter[q̂], k_n = (l_n/l_P)², q̂ = q + (1 − k_n²) u u.** *The pull is the bulk's, only the
   motion is their own:* what the leak gives, and a stiffness (1/k² − 1) in motion. **For waves longer than ℓ neither the

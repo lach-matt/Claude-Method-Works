@@ -56,6 +56,11 @@ lags in a race the beat must be another clock's, and our own sky, or 2017, won't
   anyone could read:** by the marks gravity and light are both one for all; by its own metre each universe has its own
   of both. All at once: 587 (gravity's wave crosses l_n in t_P), 656 (leak *is* strength), 786, 808 (length sets light,
   as itself and not as its square), 809 (l_n/l_P *is* its metre), 811, 812.
+  *[Items 818, 819 and 822: M takes the first reading. "It is enough that it covers fewer of its own metres, yes"
+  (818), and that it falls behind is the same thing seen by other observers (819). So 0.7 is settled: 807 and 814
+  stand together, by its own metre and the shared beat. By 822 all motion is every speed alike, for an observer in 8D;
+  with it the one beat follows from 817 in each connected bulk (`STILL-817.md`). The stronger reading stays on the
+  table (746).]*
 - **It doesn't give** a flash that lags, or a new term in the equations. By their own clocks all find c.
 - **R47, one greatest power** (exact). ħ over the beat squared is c⁵/G: with one ħ it is 814 said without ħ, *3.6e52 W
   by the bulk's clock for all.* The greatest *force*, c⁴/G, is one by the marks anyway. *No new law.*

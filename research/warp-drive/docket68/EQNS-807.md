@@ -5,6 +5,9 @@ Pairs: smallest, largest ℓ; 746, 441 hold. *How a side reads its share: closed
 = V_P/V_n: the full wave's differential at their plane over ours. θ: their clock; *rest*: its direction. λ, α: its
 stiffness against swelling and against being pushed. G_still, G_sky: gravity as they read it from still things, from
 their growing sky.
+*[Items 814 to 819: what M takes in the end is one shared Planck beat and light by each universe's own metre,
+`BEAT-814.md`'s first reading. That needs none of the terms here; the equations of 753 do it as they stand. What this
+page works out is light that falls behind by everybody's clock, and it stays on the table (746).]*
 
 **The answer.** **(a) The plane's shape and a clock closes, and is sound, with one new amount, k or l_n.** α has to be
 nought, Z and V aren't needed. In a sky of their own k sets λ; in ours λ has to be small. **(b) A full metric of their

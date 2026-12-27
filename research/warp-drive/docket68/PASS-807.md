@@ -99,6 +99,12 @@ sign, *and half our gravity with it.* The hand-over is lost. d(n) can lie beside
 - **79 rows stand, 15 want a word, 5 want a new sum.** *Word:* H3 ("one value" is gravity's), B8, B6, B1, H2tx, H2txs,
   I2, E3, E2xs, E2x, ARRIVALs, ARRIVAL, M1P2xs, M1P2x, FACE2s ("by position n's" → by the *shared* clock). *Sum:* FACE2
   (its mass), RL (what ends the face is carried by *their* light), B5a, B5b, B5px (matter and the rest together).
+  *[Items 818 and 819: since M takes `BEAT-814.md`'s first reading, light over there keeps to the one cone that all
+  share, so B8 and I2 stand as they are, and k by the marks is 1 in every row here. The words proposed for B8, I2, H3,
+  H2tx, H2txs, B1, B6 and the five sums hold only for light that truly falls behind, which nothing asks for now. What
+  is left is small: where a row counts by position n's own seconds or joules (FACE2s, FACE2, RL, E2xs, E2x, E3, the
+  two arrivals), a universe down the depth reads a times the seconds and 1/a times the joules, 0.71 and 1.41 at half
+  our gravity. No row is false as worded for that, and nothing is put to M.]*
 - **811 is held already** by B6 (the ratio of two bends *is* it), B10, B9, B6′, Z1q, B5a, and by H1, H3 with a word.
 - *(D9)* The least change of distance that two things can show each other hangs on how wide they are: about l₈ if they
   are that small, less if they are wider, and l_n once they are as wide as ℓ; never less (estimate). So 551 and 745 are
