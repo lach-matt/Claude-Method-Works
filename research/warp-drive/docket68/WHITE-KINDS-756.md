@@ -1,4 +1,7 @@
-# White holes as such: what they are, their laws, and why they are said not to last (item 756, a helper's page)
+# White holes that stand alone: what they are, their laws, and why they are said not to last (item 756)
+
+*A helper's page. By M's 758 our own white face doesn't stand alone: it is the far side of our corridor. For that one
+read `COIN-758.md`.*
 
 Script: `lemmas/white_kinds_756.py` (21 checks, W1 to W21, 21 mutants, all caught; 5 s). From first principles; no
 outside source was read. Labels: exact, computed, estimate, READ (in the record), recalled, assumed, deduced. "Exact" is

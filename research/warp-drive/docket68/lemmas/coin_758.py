@@ -17,6 +17,18 @@ empty hole of weight m has the radius sqrt(m).  Units: a = 1 unless said; an ene
      Half of what goes in is over when the colour is up by (4 - sqrt 2)/sqrt 2 = 1.83.
   C6 (exact) THE PRICE.  The holder's own energy is -2 a^2 (sqrt f1 + sqrt f2): -8 E at the least coin.
   C7 (computed) A coin that starts as wide as its mouths (f0 near nought) shuts at once: what fits through is f0 a^2.
+  C8 (exact) THE WHOLE FAMILY.  Let the sides weigh unlike.  Ours comes to its face just as the last of a README of E
+     goes in, if ours weighs a^2 - 1 before (a in radii of a hole of E, weights in E).  Position n's can pay if and only
+     if it weighs 2a - 1 or more before.  So a = 1: ours 0, theirs 1.  a = sqrt 2: ours 1, theirs 1.83.  a = 2: 3 and 3,
+     the least coin whose sides weigh alike and which shuts at the end.
+  C9 (exact) WHITE AND BLACK COME IN PAIRS.  Between two far skies where light goes both ways, the places where the
+     stream of space passes light's pace begin and end: as many edges of the one kind as of the other.
+  C10 (exact) THE COIN OF THE README'S OWN SIZE, a = 1.  Ours weighs nothing before and theirs E.  When the share s has
+     gone in, sqrt(f1) = sqrt(1 - s) and sqrt(f2) = 1 - sqrt(1 - s): theirs opens from shut as ours shuts from open, and
+     run backwards with the sides changed over it is the same coin.  Just E comes out.  Colours: times 1/sqrt(1 - s) - 1,
+     from nought up without end, unchanged at s = 3/4.  Theirs bears a stray d once s^2/4 > d; the README's own echo
+     can't shut it, since that weight came from there.  If each grain has to be as blue as one same height on both
+     sides, E sent in the best colours is half as many grains as at that height.  The holder's own energy is -2 E.
 Run: python3 coin_758.py   |   --selftest   |   --mutants          (a second; sympy)
 """
 import math
@@ -91,7 +103,45 @@ def c7(mut):
         "%g" % b for _, b in fit)
 
 
-CHECKS = [("C1", c1), ("C2", c2), ("C3", c3), ("C4", c4), ("C5", c5), ("C6", c6), ("C7", c7)]
+def c8(mut):
+    rows = []; ok = True
+    for a in (1.0, math.sqrt(2), 2.0, 3.0):
+        m1 = a * a - 1; m2 = 2 * a - 1 if not mut else a * a - 1
+        q1, q2 = math.sqrt(1 - m1 / a ** 2), math.sqrt(max(1 - m2 / a ** 2, 0.0))
+        out = a * a * ((q1 + q2) ** 2 - q2 ** 2)                               # all of ours goes to nought: q1 -> 0
+        ok = ok and abs(out - m2) < 1e-9; rows.append("a %.2f: %.2f, %.2f" % (a, m1, m2))
+    n = 40000; a = math.sqrt(2); m1, m2, out = 1.0, 2 * a - 1, 0.0              # the same, quantum by quantum
+    for _ in range(n):
+        w = 1.0 / n; w2 = w * math.sqrt((1 - m2 / a ** 2) / (1 - (m1 + w / 2) / a ** 2)); m1 += w; m2 -= w2; out += w2
+    return ok and abs(m2) < 0.03, "ours and theirs before: %s; stepped, %.3f of theirs is left" % ("; ".join(rows), m2)
+
+
+def c9(mut):
+    import random
+    rng = random.Random(9); worst = 0; seen = 0
+    for _ in range(400):
+        c = [(rng.uniform(-8, 8), rng.uniform(0.3, 2), rng.uniform(-1.5, 1.5)) for _ in range(4)]
+        f = lambda x: (1 if not mut or x < 0 else -1) - sum(b * math.exp(-((x - p) / w) ** 2) for p, w, b in c)
+        xs = [-30 + 60 * k / 6000 + 1e-7 for k in range(6001)]; s = [f(x) > 0 for x in xs]
+        black = sum(p and not q for p, q in zip(s, s[1:])); white = sum(q and not p for p, q in zip(s, s[1:]))
+        worst = max(worst, abs(black - white)); seen += black > 0
+    return worst == 0 and seen > 100, "400 random corridors, %d with a face: as many white edges as black in each" % seen
+
+
+def c10(mut):
+    s = sp.symbols("s", positive=True); q1 = sp.sqrt(1 - s); q2 = 1 - q1; r = q2 / q1
+    out = sp.simplify(sp.integrate(sp.simplify(r), (s, 0, s)) - q2 ** 2)       # what came out is what theirs lost
+    whole = sp.integrate(r, (s, 0, 1)) if not mut else sp.integrate(r, (s, 0, sp.Rational(1, 2)))
+    same = sp.solve(sp.Eq(r, 1), s) == [sp.Rational(3, 4)]
+    grains = sp.integrate(r, (s, 0, sp.Rational(3, 4))) + sp.Rational(1, 4)    # grains at height 1: min(1, r) per ds
+    small = sp.series(q2 ** 2, s, 0, 3).removeO() == s ** 2 / 4
+    ok = out == 0 and whole == 1 and same and grains == sp.Rational(1, 2) and small
+    note = "out in all %s E; colour unchanged at 3/4; grains %s; their gate starts as s^2/4: %s"
+    return ok, note % (whole, grains, small)
+
+
+CHECKS = [("C1", c1), ("C2", c2), ("C3", c3), ("C4", c4), ("C5", c5), ("C6", c6), ("C7", c7), ("C8", c8), ("C9", c9),
+          ("C10", c10)]
 
 
 def main():

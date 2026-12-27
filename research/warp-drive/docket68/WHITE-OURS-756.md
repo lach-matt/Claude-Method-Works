@@ -1,5 +1,10 @@
 # Our own white mouth at position n, from birth to end (item 756)
 
+*[After M's 758: this page takes position n's white face by itself. It is the far side of one coin, and `COIN-758.md`
+works both sides together; its last section says which results below hold for it. A skeptic's pass, `CHECK-756.md`:
+point 0.3 needs "if only ordinary energy crosses the face", and by 162 it holds for our side too, so the sentences
+"ours could be fed up from small" don't fit it; in a bounce a cold face doesn't open.]*
+
 A helper's page. Script: `lemmas/white_ours_756.py` (16 checks, 16 mutants, all caught; some 5 s for all). No outside
 source was read. Labels: exact, computed, estimate, READ (in the record), recalled, assumed, deduced. No row is changed,
 nothing is ruled out (746). Taken as given: a round mouth in five dimensions, one light cone, thin round shells of

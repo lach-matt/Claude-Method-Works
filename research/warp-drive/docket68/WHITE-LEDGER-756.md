@@ -11,7 +11,9 @@ for the small and the large mouth, with ℓ, how far gravity reaches into the bu
 1. **By the record's own count nothing holds position n's mouth on its plane, at the large mouth.** Ours is held by some
    15,800 magnetic charges that fell in. Theirs shows none, as long as none crosses (`POLES-728.md`:166). Unheld it is
    off in some 1e11 clocks (estimate, by the record's rule for ours). The shortest write is 4e14 times longer.
-2. **"None crosses" is your rule (386, 680), and not a sum.** By 725's rule whatever falls in comes out there a few
+2. *[Put right after a skeptic's pass: M has ruled that nothing with rest mass crosses, but not on the charges by name;
+   418 points the other way, and 694 left them to the math. So this waits on M.]* **"None crosses" is your rule (386,
+   680), and not a sum.** By 725's rule whatever falls in comes out there a few
    clocks later (the pull of its line not counted). If the charges did too, their lines would run through both mouths
    and hold both. Nobody has asked whether that rule holds for them.
 3. **The record has lent their mouth our charges,** in seven lines of five pages (section 5).
