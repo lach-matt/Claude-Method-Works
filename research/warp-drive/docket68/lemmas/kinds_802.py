@@ -33,7 +33,7 @@ LY = 9.4607e15
 D = (("1 mm", 1e-3), ("1 m", 1.0), ("the Moon", 3.844e8), ("1 light year", LY))
 WRITE = ((2.2e28 * A[0] / C,), (3.7e25 * A[1] / C, 9.3e28 * A[1] / C))  # s
 LINES = (1.9e9, 7.7e7)
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def near(x, y, e=1e-2):

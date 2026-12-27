@@ -31,7 +31,7 @@ L, A = (0.667e-9, 10.607e-6), (8.5e-18, 2.1e-16)
 L5 = 1 / 1.52e9                                                      # in a
 MOON, LY, YEAR = 3.844e8, 9.4607e15, 3.15576e7
 WRITES = ((2.2e28 * A[0] / C,), (3.7e25 * A[1] / C, 9.3e28 * A[1] / C))
-TSV = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "kinds", "KINDS-802.tsv")
+TSV = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "KINDS-802.tsv")
 
 
 def near(x, y, e=1e-2):
