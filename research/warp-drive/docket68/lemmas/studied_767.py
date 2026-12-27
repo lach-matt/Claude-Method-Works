@@ -124,6 +124,9 @@ WORDS = {
     "A throat whose length is exactly nought": ("POPLAWSKI-774.md", "the length must be nought *exactly*"),
     "A throat held by a field that twists space (torsion)": (
         "POPLAWSKI-774.md", "their own weight wins, by about"),
+    "Light handed over by gravity, with no opening": ("MOVED-776.md", "are tied by gravity"),
+    "Bonds between the planes, made of shared bits": (
+        "PULL-775.md", "sharing alone pulls with exactly nought"),
     "The bubble between two planes": ("LEAK-767.md", "*not a place, but a lack of a place*"),
     "The neck's own magnetic lines, on our plane": ("LACK-769.md", "Lines at the README's size"),
     "A skin with a bend term of its own": ("SKIN-760.md", "The same skin round nothing weighs less than nothing"),

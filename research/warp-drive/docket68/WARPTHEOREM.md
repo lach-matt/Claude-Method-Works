@@ -185,6 +185,20 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
+**Where it stands, at items 775 to 777 (what draws the planes, how the neck shuts, and light handed over).** You ruled
+that light never crosses, and said that only gravity and magnetism can move it.
+- **The pull (775).** Sharing alone pulls with exactly nought. Shared bits pull if they sit on something that has less
+  energy the nearer the planes are, and one in millions of the README's own would be strong enough. But each needs a
+  track of its own, 6e21 or 9e18 of them, and whatever pulls slides inward. So the pull is owed still, 23 to 76 half
+  pushes × r_h² (`PULL-775.md`).
+- **How the neck shuts (775).** By itself, in some 3.3 clocks, once that pull ends. If our side lets go as the README's
+  last part passes, it shuts behind it, and nobody over there can answer (`ONEWAY-775.md`). That meets 772 and 390 once
+  the README is out. While it stands it is two-way.
+- **Light handed over (776).** Magnetic lines across the light's way on both planes, and gravity between them: ours
+  fades, theirs grows, with no opening, nothing below nought and no charge over (exact). The lines and what holds them
+  weigh 60 E and more, they must be alike to 1 part in 2e7 or 1e10, and it runs both ways (`MOVED-776.md`).
+- **The indexes (775, 777).** Elements 119 and 120 are filled, and the index of channel shapes stands at 191.
+
 **Where it stood, at items 755 to 759 (what lets the README out at position n, white holes, the corridor as one coin
 with two sides, thick walls that cross).** You asked how and why position n's mouth lets the README out, took gravity
 as the shape of space, kept the light cone for the README only, asked for the map to be audited and white holes to be
@@ -3817,6 +3831,30 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Item 777: the index of channel shapes at 191** (`../channels.py`; the paper
+`../paper/THE-INDEX-OF-FIRST-ORDER-INDEXES.md`):
+- **M-CHANNELS-191, M-DOES-191-HELP (777).** It helps: the bound had two values for one core, or fell as the core grew,
+  at 388 places, and with the rows filled at none. Demanded cells below a bound already reached: 28 of 367 before, 0 of
+  409 now.
+
+**Item 776: gravity and magnetism move the light** (`MOVED-776.md`, `CHECK-776.md`, `FORCE-776.md`; `moved_776.py` 11,
+`check_776.py` 14, `force_776.py` 11):
+- **M-GRAVITY-AND-MAGNETISM-MOVE-PHOTONS, M-LOOK-AT-TODAYS-WORK (776).** Slowed light can't shed gravity's waves, so it
+  is tied to the light on a plane within gravity's reach: L = π ℓ u e^(b colour D)/(b(1 + u + u²)), u = 1 + b² (exact
+  at first order, endless width). The bill is 60 E and more, where the neck asks 1e-7 or 1e-10. The thread's G = 3
+  μ₀c⁴/(4π B*²ℓ²) is checked: it ties three numbers and derives none.
+
+**Item 775: light never crossed; 119 and 120; the pull; one way** (`LIGHT-775.md`, `PULL-775.md`, `CHECK-PULL-775.md`,
+`ONEWAY-775.md`, `CHECK-ONEWAY-775.md`; `light_775.py` 7, `pull_775.py` 15, `check_pull_775.py` 15, `oneway_775.py` 15,
+`check_oneway_775.py` 16; `tools/fill119.py`):
+- **M-LIGHT-NEVER-CROSSED (775).** No measurement of light can speak against it (exact). A way that light can't run
+  through costs nothing below nought and carries nothing. On a bridge and a coin the weights agree with it; in the
+  neck, the bubble and the hand-over E really goes over.
+- **M-FILL-119-120 (775).** 3,504 rows, all extrapolated, by the index's own equation, which gives back all 100,041
+  older rows.
+- **M-PULL-AND-ONE-WAY (775).** Sharing alone gives no force (exact: the distance stands in neither side's energy). The
+  neck shuts when its pull ends.
 
 **Item 774: the paper on falling into an Einstein-Rosen bridge** (`POPLAWSKI-774.md`; `poplawski_774.py` 9):
 - **M-READ-POPLAWSKI (774).** Read whole. The far side is the near side's picture under r → r_g²/16r (exact). The turn

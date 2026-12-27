@@ -482,6 +482,13 @@ each carries. For each, what is missing is named, and so is what would supply it
    and what keeps charged matter out. And what draws position n's plane to ours only while the corridor exists (126):
    two halves of one pair allow it, if something pulls there, and two whole planes don't. It rests on a reading of
    771 that M hasn't confirmed. All 119 open questions of the map were given to helpers.]*
+
+   *[Items 775 to 777 (`PULL-775.md`, `ONEWAY-775.md`, `LIGHT-775.md`, `MOVED-776.md`): M rules that light never
+   crosses, and that only gravity and magnetism can move it. Sharing alone doesn't draw the planes together; that pull
+   is owed still. The neck does shut by itself once the pull ends, and it can shut behind the README, so that nothing
+   looks back. And there is a second way, with no opening: magnetic lines across the light's way on both planes, and
+   gravity between them, hand light over from ours to theirs. It lets no matter through and needs nothing below nought,
+   but its lines and what holds them weigh some 60 times the README's energy.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

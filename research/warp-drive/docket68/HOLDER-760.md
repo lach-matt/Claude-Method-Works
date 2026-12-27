@@ -1,4 +1,4 @@
-# What holds the corridor's throat open and still (items 760 to 774)
+# What holds the corridor's throat open and still (items 760 to 777)
 
 M, 760: "Yes, look for what holds the coin's throat open and steady". At 767, of quantum gravity supplying the energy
 below nought: "I have been building to this, this is my hypothesis." At 768: "we need to examine the exact center of a
@@ -81,6 +81,13 @@ costs 4 E below nought (`POPLAWSKI-774.md`).
 - **773, the return.** Turn the lines, or write the README in the other hand, and it runs home (exact). Both signs of
   charge have to go along in balance.
 - **774.** The paper has your one-way object, black here and white there, and gives us its price.
+- **775, light never crossed.** No measurement of light can speak against it. A way shut to light has no bill below
+  nought, and then something else has to bring the README's order over (`LIGHT-775.md`).
+- **775, the pull.** Sharing alone gives none (exact). It takes 23 to 76 half pushes × r_h² by where it sits, and a
+  track for each bit that pulls (`PULL-775.md`).
+- **775, one way.** The neck shuts by itself when the pull ends, and can shut behind the README (`ONEWAY-775.md`).
+- **776, only gravity and magnetism move light.** Together they hand it over with no opening, at some 60 E of lines and
+  holder (`MOVED-776.md`).
 
 ## 3. What our earlier words get put right
 - "A wider throat is demanded" and "gravity in more directions passes no light": both hold only as worded above. With two
@@ -88,7 +95,8 @@ costs 4 E below nought (`POPLAWSKI-774.md`).
 - "The README travels as light": it behaves as light would (770).
 - "A one-way corridor needs the energy below nought as much as a two-way one" (our first answer on 774): the neck needs
   none. It is the one-face bridge that does.
-- "After it the neck can shut": not while its lines run through it.
+- "After it the neck can shut": not while its lines run through it and its planes are
+  held near. Let the planes go, and it shuts in some 3.3 clocks (775).
 
 ## 4. The open questions (761)
 All 119 of the map's were given to helpers, but for 5 that are closed here. 13 are answered, 65 narrowed, 13 were ruled
@@ -115,7 +123,10 @@ that we lack, and as at 744 its silence says next to nothing. Plain logic says m
 1. What gives the pull that draws the two planes together only at the corridor and only while it exists (126, 739, 740),
    and what the dimple weighs. *Whether they can was asked first, and answered:* two half planes can, two whole ones
    can't (`CHECK-GAP-769.md`, 1).
+   *At 775:* not the sharing alone. A law that gives shared bits less energy the nearer the planes are is owed, with
+   tracks enough for them.
 2. What lets a still, open way pass things one way only, without a face (772). By `THROAT-LAWS-764.md` it is the one law
    that would settle most.
-3. How the neck opens, and how it shuts.
+3. How the neck opens. *How it shuts was worked at 775:* by itself, once the pull ends.
 4. Where the leak and the bulk's smallest length would meet (`PRIMORDIAL-767.md`), for your 767.
+5. What could hold the lines of 776's hand-over for less than they weigh, and what would make it one-way.
