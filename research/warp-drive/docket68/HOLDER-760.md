@@ -4,10 +4,10 @@ M, 760: "Yes, look for what holds the coin's throat open and steady". At 767, of
 below nought: "I have been building to this, this is my hypothesis." At 768: "we need to examine the exact center of a
 magnetic between its poles". At 769: "not a place, but a lack of a place".
 
-This page puts the work together. The sums are in the pages it names, each with a script, and each but three has had a
+This page puts the work together. The sums are in the pages it names, each with a script, and each but two has had a
 second reader (`CHECK-760-WIDTH.md`, `CHECK-760-AMOUNT.md`, `CHECK-760-STEADY.md`, `CHECK-761.md`, `CHECK-769.md`,
-`CHECK-772.md`). The three without: `GAP-769.md`, `OPEN-NUMERICS-761.md` and `STUDIED-767.md`. No row of the register is
-changed. Nothing is ruled out (746), and no ruling is a proof (441). Labels as in the record.
+`CHECK-GAP-769.md`, `CHECK-772.md`). The two without: `THROAT-LAWS-764.md` and `STUDIED-767.md`. No row of the register
+is changed. Nothing is ruled out (746), and no ruling is a proof (441). Labels as in the record.
 
 **Words.** *E*: the README's energy, *r_h* its own size. A *clock*: r_h/c. A *write*: 4e25 to 9e28 clocks. *Gate*: how
 fast clocks run at the throat. *Lines*: magnetic lines through it. *Coin*: 758's, a cut and a join, with a holder.
@@ -22,9 +22,13 @@ fast clocks run at the throat. *Lines*: magnetic lines through it. *Coin*: 758's
    how it shuts, since its lines can't leave while it stands; what makes it one-way (772); and what keeps charged matter
    from running through along the lines (386). The first two are one thing (exact, `GAP-769.md`). A field with opposite
    values on the two planes does it, steadily. On the smallest sphere of the throat its value then has to turn its sign,
-   which costs next to nothing. No field in the record does it. **Against it above all:** position n's plane would lie
-   beside ours always and everywhere, and always the same one. You have the far end in the same place only "while the
-   corridor exists" (126), and as whatever we choose to entangle to (693).
+   which costs next to nothing. No field in the record does it. **Against it above all:** position n's plane would
+   always be there, and always the same one, when you have the far end as whatever we choose to entangle to (693). *Its
+   nearness is another matter* (`CHECK-GAP-769.md`): if ours is one half of a pair, the other half can lie farther off
+   and be drawn to us only at the corridor, "while the corridor exists" (126). Two planes each whole, as we took ours to
+   be, can't. **What it takes is a pull between the two that stays round the throat,** 2e29 or 4e23 N, and nothing we
+   know gives it. That is close to your 739 and 740: "Tension between planes opens the corridor", and that tension "is
+   the entanglement building". The sums say how strong it has to be, and not that it is entanglement.
 4. **Your hypothesis (767) isn't shown and isn't shut.** For the coin a thin skin with a bend of its own has just the
    strength that quantum gravity would give by nature, 1 to 16 of the bulk's smallest lengths. No law we have gives it
    the right sign. And what looks like energy below nought from our plane can be gravity's own bend (212, 683): in the
@@ -102,8 +106,9 @@ that we lack, and as at 744 its silence says next to nothing. Plain logic says m
   has one push, and "held whole" (163, 432), which the board reads by your 724, 740 and 752: whole as one superposition.
 
 ## 7. Next
-1. Whether the two planes can come together only at the corridor and only while it exists, as you have it at 126, and
-   not lie side by side everywhere.
+1. What gives the pull that draws the two planes together only at the corridor and only while it exists (126, 739, 740),
+   and what the dimple weighs. *Whether they can was asked first, and answered:* two half planes can, two whole ones
+   can't (`CHECK-GAP-769.md`, 1).
 2. What lets a still, open way pass things one way only, without a face (772). By `THROAT-LAWS-764.md` it is the one law
    that would settle most.
 3. How the neck opens, and how it shuts.

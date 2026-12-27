@@ -1,6 +1,7 @@
 # The lot "numerics": O004, O115 to O119, and a solver in time for the throat (item 761, for 760)
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-GAP-769.md`), and the corrections are in
+the text.]*
 
 Script: `lemmas/open_numerics_761.py` (9 checks, 9 mutants, all caught, 13 s and 38 s). Longer runs and their results
 are in `lemmas/open_numerics_761_work/`, called `work/` below (some name the repository REPO; put its path in to run
@@ -22,8 +23,8 @@ th. A *lobe* is a bump of a ripple round the throat. A *write* is 4 × 10²⁵ t
    and ½; READ in four dimensions).
 5. **O004 stays open,** and of the five others three are narrowed, one is open and one is answered.
 6. **I told the board two numbers that are a little changed here:** the two-lobed growth when nearly shut is 33 th⁹ and
-   not 25, the one-lobed 0.13 th⁷ and not 0.14. And with an edge to the dust the one-lobed ripple grows as well,
-   slowly.
+   not 25, the one-lobed 0.13 th⁷ and not 0.14. *Both hold only down to some 5°; for what comes below, see section 3.*
+   And with an edge to the dust the one-lobed ripple grows as well, slowly.
 
 ## 1. A thick holder that stands still (exact, N1)
 > clocks run evenly all through it; r'² = 1 − a⁴/r⁴; lines c = a⁴; dust κρ = −6a⁴/r⁶; a side weighs M = 2a²/r_edge².
@@ -63,7 +64,7 @@ three digits when the start is moved ten times farther out.
 | gates open by | 89° | 60° | 40° | 30° | 25° | 20° | 16° | 12° | 10° | 8° |
 |---|---|---|---|---|---|---|---|---|---|---|
 | three lobes | 0.254 | 0.258 | 0.243 | 0.177 | 0.081 | dies out | dies out | dies out | dies out | dies out |
-| two lobes | 0.031 | 0.051 | 0.017 | 0.016 | 0.009 | 0.0022 | 3.6e-4 | 2.6e-5 | 4.9e-6 | 6.5e-7 |
+| two lobes | 0.031 | 0.051 | 0.054 | 0.104 | 0.063 | 0.0022 | 3.6e-4 | 2.6e-5 | 4.9e-6 | 6.5e-7 |
 | one lobe | – | 0.0036 | 0.0016 | 5e-4 | 2e-4 | 5.7e-5 | 1.5e-5 | 2.3e-6 | 6.7e-7 | 1.3e-7 |
 
 - **Checks.** Two different choices of coordinates, derived apart, give 0.25360 + 1.80117i for three lobes. A mere
@@ -75,18 +76,19 @@ three digits when the start is moved ten times farther out.
   lobes sit on a hill (exact). The tensor type is a plain wave (recalled).
 - **Why they grow** (deduced). The dust weighs less than nothing. When it rings it sends off waves that weigh
   something, so it rings louder. Nearly shut, slow clocks make the waves long, and next to nothing gets out.
-- **The law when nearly shut** (computed from 5° or 8° to 12°, *carried on* below that): two lobes 33 th⁹, one lobe
-  0.13 th⁷ per clock of the holder. Seen from far off it is th times less.
+- **The law when nearly shut** (computed from 5° or 8° to 12°, *carried on* below that): two lobes 33 th⁹ down to 5° and
+  2.0 th⁸ below, one lobe 0.13 th⁷ down to 6° and toward 45 th⁹ below, per clock of the holder (put right by the second
+  reader, down to ¼° and ½°). Seen from far off it is th times less.
 
-**So one e-fold in a whole write asks for** (estimate, a = 1; the one-lobed ripple decides):
+**So one e-fold in a whole write asks for** (estimate, a = 1; the two-lobed ripple decides):
 
 | | shortest write | longest |
 |---|---|---|
-| gates open by at most | 8 × 10⁻⁴ | 3 × 10⁻⁴ |
+| gates open by at most | 1.3 × 10⁻³ | 6 × 10⁻⁴ |
 | each side weighs | 2 E | 2 E |
-| dust's own energy | −0.0033 E | −0.0012 E |
-| the two ways matched, at every moment, within | 7 × 10⁻⁷ E | 1 × 10⁻⁷ E |
-| time to see a lean and put it right | 3 × 10¹⁹ clocks | 9 × 10²¹ |
+| dust's own energy | −0.0053 E | −0.0022 E |
+| the two ways matched, at every moment, within | 2 × 10⁻⁶ E | 3 × 10⁻⁷ E |
+| time to see a lean and put it right | 7 × 10¹⁹ clocks | 3 × 10²² |
 
 This is claim D of `HOLDER.md`, made thick. *Not tried:* big ripples, dust that pushes, sides of unlike weight.
 

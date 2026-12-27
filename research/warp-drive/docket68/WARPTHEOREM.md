@@ -171,8 +171,10 @@ far: not a place, but a lack of a place.
   small shake grows. A second reader confirmed that.
 - **What it owes:** a field that keeps the two planes apart and the bulk between them unbent, how it opens, how it
   shuts while its lines are in it, what makes it one-way (772), and what keeps charged matter from running through
-  (386). Above all, position n's plane would lie beside ours always, where you have it so only while the corridor
-  exists (126), and as whatever we choose (693).
+  (386). Above all, what draws position n's plane to ours only at the corridor and only while it exists (126). Two
+  whole planes can't do that. Two halves of one pair can, if something pulls there, 2e29 or 4e23 N, and nothing we
+  know does (`CHECK-GAP-769.md`). That is close to your 739 and 740. The far half is still always there and always the
+  same one, against 693.
 - **It rests on a reading of yours that you haven't confirmed:** that two universes may each draw on the bulk's one
   gravity and still count as each having its own (771, beside 685).
 - **The coin** (758) needs no wider throat than the README, if it goes over in turns (760, 162). Round it can be
@@ -3840,7 +3842,9 @@ helpers. A skeptic read it twice.
 - **Against it:** one bulk constant on both sides gives pushes 2 and 0 and no still pair (exact); one gap serves
   READMEs within some 1.5 times in energy; tracks without lobes let rest mass through (exact on Dirac's law); a rim of
   10.98 (b − 1)³. The gap and the unbent strip are one condition; a field at −v and +v on the two sheets meets it,
-  with e^(4A) = cos(wy) and w² = 8κ²V₀/3 (exact, `gap_769.py` 12), and its value turns on the throat.
+  with e^(4A) = cos(wy) and w² = 8κ²V₀/3 (exact, `gap_769.py` 12), and its value turns on the throat. A second reader
+  confirmed it (`CHECK-GAP-769.md`, `check_gap_769.py` 13) and found that two half planes can be drawn together only
+  at the corridor, by a pull of 2e29 or 4e23 N that nothing known gives, and that two whole planes can't.
 
 **Item 767: the turned sign, the studied objects, and quantum gravity as the holder** (`PRIMORDIAL-767.md`,
 `QUANTUM-767.md`, `LEAK-767.md`, `DIMS-767.md`, `STUDIED-767.md`; `primordial_767.py` 12, `quantum_767.py` 16,

@@ -6,12 +6,13 @@
 bulk between unbent are one thing, and a field with opposite values on the two planes does both steadily. So 0.5's "1
 part in 1e40" is off the neck, and in its place stands one new field that nobody knows. (2) The neck has a debt that
 isn't counted here: its second plane would lie beside ours always, where 126 has it so only "while the corridor exists",
-and 693 has the far end as whatever we choose. Section 6 has 126 on the neck's side; that is half right. (3) On "held
-whole": M, 724: the README "moves through it as a superposition of its state in one of two positions"; 740: it
-"collapses once the README witnesses itself in position n"; 752: "it is and it isn't over the hill until it is observe
-at either face". The board reads these as the answer: whole as one superposition, with nothing that has to hold it
-inside. If M says otherwise, section 5's question stands. (4) On the turns of the thin coin: by 773 each turn could be a
-corridor of its own, with the direction turned, and then 772 doesn't take them away.]*
+and 693 has the far end as whatever we choose. Section 6 has 126 on the neck's side; that is half right. (Since then
+`CHECK-GAP-769.md`: the second plane is always there, but two half planes can be near only at the corridor, if something
+pulls there.) (3) On "held whole": M, 724: the README "moves through it as a superposition of its state in one of two
+positions"; 740: it "collapses once the README witnesses itself in position n"; 752: "it is and it isn't over the hill
+until it is observe at either face". The board reads these as the answer: whole as one superposition, with nothing that
+has to hold it inside. If M says otherwise, section 5's question stands. (4) On the turns of the thin coin: by 773 each
+turn could be a corridor of its own, with the direction turned, and then 772 doesn't take them away.]*
 
 M, 764: "Yes, put the throat's laws to the cypher program". This follows 744. The statement is `LAWS.md` (from
 `laws.json`, `conditions.json`, `rulings.json`): 60 laws, each with where it applies, what it needs, gives and asks for,

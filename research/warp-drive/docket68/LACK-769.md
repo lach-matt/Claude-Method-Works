@@ -130,7 +130,7 @@ shortest. Every known charged particle has a track without lobes too (`CHECK-769
 | 162, a bare neck changes size | with lines it doesn't. Settled |
 | 226, 387, 684: n's own push, gravity | 771 settles gravity. One sheet has one push: 387 stands against it |
 | 104, 273, the bounce; 141, moves only in the plane | not used here; still against any finger or touch |
-| 126, "realized in the same place"; 275 | **fits in place:** 4 r_h apart is one place to every measurement. But 126 says "while the corridor exists", and this plane lies beside ours always |
+| 126, "realized in the same place"; 275 | **fits in place:** 4 r_h apart is one place to every measurement. But 126 says "while the corridor exists", and this plane is always there. It can be near only at the corridor if something pulls there (`CHECK-GAP-769.md`) |
 
 | | coin (760) | bubble, bare | bubble, lines | **neck, lines** |
 |---|---|---|---|---|
@@ -158,8 +158,9 @@ shortest. Every known charged particle has a track without lobes too (`CHECK-769
   The second reader's lead: a holder that pulls the sheets together with 2 pushes per ℓ (1e-7 or 1.5e-10 of a push over
   the gap) cancels the bulk's own push, so that the strip isn't bent although its constant is ours. *Worked since
   (`GAP-769.md`):* one holder does both jobs if its value is opposite on the two sheets. One with the same value on both
-  stands on a hilltop. The second plane then lies beside ours always, everywhere, and is always the same one: against
-  126 and 693. *What broke:* my first 1.65; missing lines don't help light. Ten papers opened by number, no search.
+  stands on a hilltop. The second plane is then there always, everywhere, and is always the same one (its nearness can
+  come and go if something pulls at the corridor, `CHECK-GAP-769.md`): against 126 and 693. *What broke:* my first 1.65;
+  missing lines don't help light. Ten papers opened by number, no search.
 
 **For M, in plain words.** (*Put right after the second reading.*) Your lack of a place works best on our own plane. At
 the throat our space stops, on a small sphere with nothing of ours inside, and goes on as position n's. Magnetic lines

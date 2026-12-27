@@ -479,9 +479,9 @@ each carries. For each, what is missing is named, and so is what would supply it
    known law gives the sign. At 769 M's "not a place, but a lack of a place" leads to the nearest shape so far, the
    neck: our plane runs on through a tube as position n's, held open by 676's lines, with nothing below nought, and
    steady against every small shake. Owed: a field that holds the gap, how it opens and shuts, what makes it one-way,
-   and what keeps charged matter out. And position n's plane would lie beside ours always, where 126 has it only while
-   the corridor exists. It rests on a reading of 771 that M hasn't confirmed. All 119 open questions of the map were
-   given to helpers.]*
+   and what keeps charged matter out. And what draws position n's plane to ours only while the corridor exists (126):
+   two halves of one pair allow it, if something pulls there, and two whole planes don't. It rests on a reading of
+   771 that M hasn't confirmed. All 119 open questions of the map were given to helpers.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the
