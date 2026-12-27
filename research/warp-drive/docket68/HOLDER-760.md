@@ -81,8 +81,9 @@ costs 4 E below nought (`POPLAWSKI-774.md`).
 - **773, the return.** Turn the lines, or write the README in the other hand, and it runs home (exact). Both signs of
   charge have to go along in balance.
 - **774.** The paper has your one-way object, black here and white there, and gives us its price.
-- **775, light never crossed.** No measurement of light can speak against it. A way shut to light has no bill below
-  nought, and then something else has to bring the README's order over (`LIGHT-775.md`).
+- **775, light never crossed.** Nobody who only looks at the light can tell. A round way shut to light needs nothing
+  below nought. Something else has to bring the README's order over, and gravity can, beside the corridor
+  (`LIGHT-775.md`, `MOVED-776.md`).
 - **775, the pull.** Sharing alone gives none (exact). It takes 23 to 76 half pushes × r_h² by where it sits, and a
   track for each bit that pulls (`PULL-775.md`).
 - **775, one way.** The neck shuts by itself when the pull ends, and can shut behind the README (`ONEWAY-775.md`).

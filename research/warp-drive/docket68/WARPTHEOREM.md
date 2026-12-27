@@ -3845,12 +3845,13 @@ helpers. A skeptic read it twice.
   at first order, endless width). The bill is 60 E and more, where the neck asks 1e-7 or 1e-10. The thread's G = 3
   μ₀c⁴/(4π B*²ℓ²) is checked: it ties three numbers and derives none.
 
-**Item 775: light never crossed; 119 and 120; the pull; one way** (`LIGHT-775.md`, `PULL-775.md`, `CHECK-PULL-775.md`,
-`ONEWAY-775.md`, `CHECK-ONEWAY-775.md`; `light_775.py` 7, `pull_775.py` 15, `check_pull_775.py` 15, `oneway_775.py` 15,
-`check_oneway_775.py` 16; `tools/fill119.py`):
-- **M-LIGHT-NEVER-CROSSED (775).** No measurement of light can speak against it (exact). A way that light can't run
-  through costs nothing below nought and carries nothing. On a bridge and a coin the weights agree with it; in the
-  neck, the bubble and the hand-over E really goes over.
+**Item 775: light never crossed; 119 and 120; the pull; one way** (`LIGHT-775.md`, `CHECK-LIGHT-775.md`, `PULL-775.md`,
+`CHECK-PULL-775.md`, `ONEWAY-775.md`, `CHECK-ONEWAY-775.md`; `light_775.py` 7, `check_light_775.py` 9, `pull_775.py`
+15, `check_pull_775.py` 15, `oneway_775.py` 15, `check_oneway_775.py` 16; `tools/fill119.py`):
+- **M-LIGHT-NEVER-CROSSED (775).** No measurement of the light alone, at one side, speaks against it or for it (exact).
+  The never-opened bridge and the way of no length ask nothing below nought and carry nothing sent from here alone. On
+  an opened bridge and a coin the weights agree with it; in the neck, the bubble and the hand-over E really goes over.
+  No shape keeps all three: no light through, position n pays, the order arrives.
 - **M-FILL-119-120 (775).** 3,504 rows, all extrapolated, by the index's own equation, which gives back all 100,041
   older rows.
 - **M-PULL-AND-ONE-WAY (775).** Sharing alone gives no force (exact: the distance stands in neither side's energy). The
