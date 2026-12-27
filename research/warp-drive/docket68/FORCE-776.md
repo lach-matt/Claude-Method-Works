@@ -15,10 +15,12 @@ Load: how strongly a body stirs a wave. b: the push along each hidden direction.
    phi = const. At fixed y it misses rho xi'.dlnF. That is second order, the same order as p' itself.
 2. **A piece is missing if rho and p are counted per volume of the whole eight-dimensional space** (exact, K8). Then
    (N V p)' = -rho V N', V the hidden room per sheet, which changes with r. Third order. Counted per sheet it's right.
-3. **The two new numbers can't be checked.** The entry doesn't give the warp "with the four roots", and the record's
-   `size_mode_759.py` takes radial warps only. The radial pair is right, -0.002618 and +0.026714 (both solvers). For
-   the earlier quadratic warp with 0.01 on one axis I get **-0.003429 and +0.023776** (computed, K6), and not -0.003062
-   and +0.023666. The second lies below mine, so by point 4 it's another warp, or gravity's rules aren't kept exactly.
+3. *[Checked since, `FOUR-ROOTS-776.md`: the warp is given now. Both signs hold; the numbers come out as −0.0029510 and
+   +0.0238035, not as printed.]* **The two new numbers can't be checked.** The entry doesn't give the warp "with the
+   four roots", and the record's `size_mode_759.py` takes radial warps only. The radial pair is right, -0.002618 and
+   +0.026714 (both solvers). For the earlier quadratic warp with 0.01 on one axis I get **-0.003429 and +0.023776**
+   (computed, K6), and not -0.003062 and +0.023666. The second lies below mine, so by point 4 it's another warp, or
+   gravity's rules aren't kept exactly.
 4. **A projection only bounds the lowest m^2 from above** (deduced, if it keeps gravity's rules exactly). So a minus
    sign is safe and a plus sign isn't. A = 1 rests on convergence. For the two warps above mine is settled to 3e-6.
 5. **"The remainder needs -2 D4 in total" is too weak.** The fixed lift needs -D4/2 in *each* direction. With all
