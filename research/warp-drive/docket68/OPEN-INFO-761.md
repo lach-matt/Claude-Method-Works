@@ -1,6 +1,6 @@
 # The hole's information, and what the coin needs of it (item 761, lot "info")
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-760-WIDTH.md`): the time, the turns, 491.]*
 
 Items O003, O022, O036, O039, O053, O097, O098, O107. Script: `lemmas/open_info_761.py` (14 checks, 14 mutants, all
 caught, some 10 s). Six searches, five papers opened. Amounts only: nothing here finds, sorts or reads a share. No
@@ -13,10 +13,11 @@ the throat. *Q* is the strength of the lines through it: Q = 1 is a cold mouth. 
 more. *Picture B:* it has a long line inside. *Room* is how many bits a surface counts.
 
 ## 0. What goes against us, first
-1. **With just E of light the README takes at least 8 × 10²⁸ clocks** through a coin 1.41 wide, and 1.6 × 10²⁹ through
-   one 0.99 wide with lines (computed, for light as plain heat). That is 37 and 74 minutes at the small mouth, 15 and 31
-   hours at the large one. `COIN-758.md` lets just E go in and also counts writes from 4 × 10²⁵ clocks. The two don't go
-   together: that shortest write takes some 12 E of light.
+1. **With just E of light the README, as heat light sent once, takes some 8 × 10²⁸ clocks** (3 to 4 × 10²⁸ if what comes
+   home is sent again) through a coin 1.41 wide, and 1.6 × 10²⁹ through one 0.99 wide with lines (computed, for light as
+   plain heat). That is 37 and 74 minutes at the small mouth, 15 and 31 hours at the large one. `COIN-758.md` lets just
+   E go in and also counts writes from 4 × 10²⁵ clocks. The two don't go together: that shortest write takes some 12 E
+   of light.
 2. **Claim D's 10⁻¹³ E doesn't stand** (computed, section 1.3). It becomes 10⁻⁹ to 4 × 10⁻⁸ E, and the two streams of
    light have to take turns.
 3. **Light on light was counted too low** (`CHECK-758.md`, 3). It left out hadrons, which are 100 times the rest at the
@@ -46,7 +47,8 @@ more. *Picture B:* it has a long line inside. *Room* is how many bits a surface 
 | in it at one time, W = E (computed) | 1 or 2 bits | not worked | some 3 bits | not worked |
 
 - **So the bits don't demand a wider throat** (deduced). By your 760 (2) that reason doesn't open 162. What asked for
-  1.41 was the light's colours (758), and lines may take that away (claim C).
+  1.41 was the light's colours (758), and light that comes back in turns takes that away; lines do so only with energy
+  below nought beforehand (`THEOREM-760.md`, 2).
 - For a *hole* with nothing shared the least room is 2.9 to 5 N, so a = 1.43 to 1.71 (READ, 734). The coin's 1.41 is
   near it by chance.
 - **What the bits do set is the time.** Time × W³ is fixed by the width. Three times the light, 1/31 of the time.
@@ -55,7 +57,7 @@ more. *Picture B:* it has a long line inside. *Room* is how many bits a surface 
 - **Why 10⁻¹³ fails.** At a small gate the holder's push stays under its density only if the lines are cold (Q within q²
   of 1; at Q = 0.9 and q = 0.03 it is 37 times the density). A cold gate takes 0.79 a/q clocks to cross on each side. At
   q = 1.5 × 10⁻¹⁴ some 5 × 10¹² quanta are then on their way at once, and not one.
-- **The rule** (computed with the light's own weight, round streams): **q³ > W/(T × 0.28 a),** W in E, T the write in
+- **The rule** (computed with the light's own weight, round streams): **q³ > W/(T × 0.19 a),** W in E, T the write in
   clocks. The holder's own energy is −4 a² q E. If it is less, the light itself makes a face just outside the throat.
 
 | light each way | the write, clocks | least gate | holder's own energy |
@@ -69,15 +71,16 @@ more. *Picture B:* it has a long line inside. *Room* is how many bits a surface 
   held* (the last two rows, by scaling). Nobody loses anything, since as much plain light comes back.
 - **It stands still** (computed): near the cold end, for every stiffness from 0 to 1, with a push a third of its
   density.
-- **They must take turns.** Both at once, each quantum meets hundreds of millions of others at the least gate, and is
-  hit. (At the small mouth 1 in 140 is hit even with the gates open.) *In turns* they hardly meet. A turn has to be
-  longer than the crossing, which is 10⁸ to 10¹⁰ clocks in the first two rows. The least gate stays
-  about the same (estimate). That is your breath of 671 (deduced).
+- **They must take turns, short ones.** Both at once, each quantum meets hundreds of millions of others at the least
+  gate, and is hit. (At the small mouth 1 in 140 is hit even with the gates open.) In long turns what their hill turns
+  back still meets the README. In bursts much shorter than the crossing, one each way, it doesn't (estimate). The
+  crossing is 10⁸ to 10¹⁰ clocks in the first two rows. The least gate stays about the same (estimate). It is like your
+  breath of 671, which you said of gravity.
 - **A limit of another kind.** At a gate of 7 × 10⁻¹⁰ the README's light is as short as the bulk's smallest length. It
   is the same size as the least gate, and no accident: both go as one over the third root of N (deduced). So the first
   row is past the edge of known physics. The others, whose light is bluer, clear it by only 1 to 6 times.
-- **What it needs:** lines that make it cold. The record has that at 2 × 10¹³ charges' worth, where we have 15,800
-  (READ, `OUR-MOUTH-743.md`). *D doesn't change that.*
+- **What it needs:** lines that make it cold. The record has 1.4 × 10¹⁷ or 3.6 × 10¹⁸ charges for that (READ,
+  `TENSION-750.md`, which corrects 748), where we have 15,800. *D doesn't change that.*
 
 ### 1.4 Lines, and the shutting
 - **Exact:** a side with gate open and no face has M < 2√c if Q ≥ 1. A face needs 2√c or more. For claim C's coin ours
@@ -121,7 +124,7 @@ more. *Picture B:* it has a long line inside. *Room* is how many bits a surface 
 - **It comes back** if the gate is made as small as D's least (1.3), and when ours has shut and is to glow (336).
 - *New in print:* Jacobson, Sep 2026, 2609.03071 (READ, pp. 2 to 4, 14 to 17): waves going out and in pull on each other
   strongly near a face, and that may wipe out the shortest ones: "How valid it is remains to be seen". The glow might
-  still come from the mixing: "not implausible". So a likely way out has a name, and no proof.
+  still come from the mixing: "not implausible". So one possible way out has a name, and no proof.
 - *What would close it:* a law for gravity at the smallest length, or a hole's glow seen. No sum of ours can.
 
 ## 6. O053: can rows I3s and I3 be split? ANSWERED: yes
@@ -151,11 +154,12 @@ written before the words of 720 and 726. The new one is on today's words.
 ## 8. O097: two questions. FOR M
 **Are the two pictures one thing seen two ways?** *If yes:* there is a worked model of just that (section 2). Bits are
 then counted by A, so a *hole* needs sharing or room. *If A alone:* the same count, and no line inside. *If B alone:* no
-sharing needed, and I3s and I3 lose their ground. *On the coin all three give the same,* so it can wait.
-**Did 491 mean the waves themselves, or only waves whose partners are thrown away?** *If only the partners:* the open
-coin has no such fault. Its clocks hardly change, so no wave is made stronger and no partner is made (1.1). *If the
-waves themselves:* then the coin falls too, since light going through *is* the README's way there. What would be left
-is a map from state to state with no light through (735), and there you chose the wormhole (736).
+sharing needed, and I3s and I3 lose their ground. *On the coin all three give the same,* so it can wait. **Did 491 mean
+the waves themselves, or only waves whose partners are thrown away?** *If only the partners:* the open coin has no such
+fault. Its clocks hardly change, so no wave is made stronger and no partner is made (1.1). *If the waves themselves:*
+then 491 would go against the coin. But your 752 (1), later, lets what has no rest mass carry the README, so we read it
+as let through. What would be left is a map from state to state with no light through (735), and there you chose the
+wormhole (736).
 
 ## 9. O098: is the "one energy read from two sides" of 111 the sum, or the README? FOR M
 - **On the coin of 758 it is both** (exact). Before, the two weights add to 0 + E. After, E + 0. The README is E. *One
@@ -180,4 +184,4 @@ light goes faster, if as much plain light comes back in turn, like your breath. 
 though more than the board had thought. Two things go against it. The coin never holds the README whole. And if strong
 lines run through it, our side can't close by itself. Three things are yours when you like: the new words for the two
 rows, what you meant at 491, and what you meant at 111. Only the second matters to the coin: if you meant the light
-waves themselves, it falls.
+waves themselves, 491 goes against it, though your later 752 lets light carry the README.

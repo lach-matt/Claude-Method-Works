@@ -323,12 +323,14 @@ def t15(mut):
     cause = [r["row"] for r in rows if r["cause"] == "width"]; bad = [r for r in rows if r["cause"] == "width"
                                                                        and r["verdict"] == "fails"]
     more = [r["row"] for r in rows if r["with_lines_through"].startswith("fails") and r["verdict"] != "fails"]
-    ok = ok and len(mb) == 11 and v == Counter({"stands": 38, "needs a word": 28, "fails": 23, "not shown": 10})
-    ok = ok and cause == ["G1", "H1", "I1", "G0s", "GMID"] and len(bad) == (0 if not mut else 1) and len(more) == 17
+    ok = ok and len(mb) == 11 and v == Counter({"stands": 35, "needs a word": 32, "fails": 22, "not shown": 10})
+    ok = ok and cause == ["G1", "H1", "I1", "G0s", "GMID"] and len(bad) == (0 if not mut else 1) and len(more) == 8
     vs = Counter(r["verdict"] for r in size)
     why = Counter((r["verdict"], r["cause"]) for r in rows if r["cause"] != "-")
-    lined = Counter("fails" if r["with_lines_through"].startswith("fails") else r["verdict"] for r in rows)
-    ok = ok and lined["fails"] == 40 and [r["row"] for r in rows if "139 (2)" in r["own_size_below_nought"]] == ["Z3a"]
+    said = lambda r: next((w for w in ("fails", "not shown", "needs a word", "stands")
+                           if r["with_lines_through"].startswith(w)), r["verdict"])
+    lined = Counter(said(r) for r in rows)
+    ok = ok and lined["fails"] == 28 and [r["row"] for r in rows if "139 (2)" in r["own_size_below_nought"]] == ["Z3a"]
     return ok, "99 rows: %s; %d name a size: %s; the width alone asks a word of %s and fails none; by cause %s; lines "\
         "through fail %d more: %s; on MB: %s" % (dict(v), len(size), dict(vs), ", ".join(cause), dict(why), len(more),
                                                  ", ".join(more), ", ".join(mb))
