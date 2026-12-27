@@ -4,9 +4,11 @@
 
 **Matthew Lach** - Independent Researcher, with a computing collaborator, under the protocols of The Method v1.6
 
+> **Edition note, 27 December 2026.** The index of channel shapes has 191 cells here where earlier copies print 209. Its source table left the rows of elements 119 and 120 blank, and 20 of the 209 shapes were only those blanks. The rows are now filled by the index's own equation and bound, extrapolated. The figures that rest on that index are changed with it: its cell, its demand, the four totals of section 8, two counts of section 6, and the height row and demand of the second-order object. Its row in section 5.1 now names the table it reads. Nothing else is changed.
+
 ---
 
-**Abstract.** A first-order index is a finite set of cells obtained by charting a body of atomic, nuclear or particle data on a fixed list of coordinates, subject to one gate: every member must carry quantum numbers of its own. Five closure operators act on such a set, and which of them close it is a property of the set. We prove that only 8 of the 32 subsets of the five can occur, characterise them as the down-sets of a seven-relation law, and use the resulting triple (channel, height, width) as an admissible chart. Charting every index this project seats gives a second-order object of 24 vertices on 24 distinct cells, and ALL EIGHT CHANNELS ARE OCCUPIED BY CHARTS OF REAL DATA, so the bound is tight from nature and not only by construction. We prove that 2-determinacy is vacuous at arity 2 and derive that an arity-2 chart cannot occupy the two lowest channels, which accounts for the difficulty of the channel that was last reached. Its occupant is arity 3, where 2-determinacy is not vacuous and statistics must be EARNED; that is a measured fact about the occupant and not a consequence of the corollary, which does not reach that channel. We then take the register's own DEMAND -- the cells its join-closure requires and no member occupies, 4,759 of them -- and adjudicate it. Three theorems decide most of that adjudication before any physics is brought: the demand invents no coordinate value; a bound monotone in the coordinates can never forbid a demanded cell; and the quark model forbids no cell of the meson chart. TWO of the eight derived bounds are non-monotone and only those two forbid anything, exactly as the theorem requires; between them they empty 1,974 of the 4,759 demanded cells. The strongest of the two is not a physical bound at all but a statement about the chart: its coordinates are FUNCTIONS of a nuclide, an ionisation stage and an angular momentum, so the coordinate map has an IMAGE, and a demanded cell outside it cannot be occupied by construction. That argument has no hypotheses to attack, and its one free parameter is removed by saturation. The remainder splits 36 UNPLACED, 2,651 OPEN and 98 UNDECIDED by a source-completeness rule, and the bins are not interchangeable: they separate what nature forbids from what a source failed to record from what is genuinely predicted -- and for one index every OPEN cell is exhibited with a construction that realises it, so OPEN there means BUILT and not merely unforbidden. THE CLASSIFICATION, THE INVARIANT AND THE TWO VACUITY THEOREMS ARE THE CONTRIBUTION AND THE REGISTER IS AN EXHIBIT OF THEM. In particular: whether a physical constraint can rule anything out of a table is decidable FROM THE SHAPE OF THE CONSTRAINT ALONE, before any data is gathered, and for most constraints the answer is no. Every figure here is read from a runnable instrument at build time and no figure is typed.
+**Abstract.** A first-order index is a finite set of cells obtained by charting a body of atomic, nuclear or particle data on a fixed list of coordinates, subject to one gate: every member must carry quantum numbers of its own. Five closure operators act on such a set, and which of them close it is a property of the set. We prove that only 8 of the 32 subsets of the five can occur, characterise them as the down-sets of a seven-relation law, and use the resulting triple (channel, height, width) as an admissible chart. Charting every index this project seats gives a second-order object of 24 vertices on 24 distinct cells, and ALL EIGHT CHANNELS ARE OCCUPIED BY CHARTS OF REAL DATA, so the bound is tight from nature and not only by construction. We prove that 2-determinacy is vacuous at arity 2 and derive that an arity-2 chart cannot occupy the two lowest channels, which accounts for the difficulty of the channel that was last reached. Its occupant is arity 3, where 2-determinacy is not vacuous and statistics must be EARNED; that is a measured fact about the occupant and not a consequence of the corollary, which does not reach that channel. We then take the register's own DEMAND -- the cells its join-closure requires and no member occupies, 4,801 of them -- and adjudicate it. Three theorems decide most of that adjudication before any physics is brought: the demand invents no coordinate value; a bound monotone in the coordinates can never forbid a demanded cell; and the quark model forbids no cell of the meson chart. TWO of the eight derived bounds are non-monotone and only those two forbid anything, exactly as the theorem requires; between them they empty 1,974 of the 4,801 demanded cells. The strongest of the two is not a physical bound at all but a statement about the chart: its coordinates are FUNCTIONS of a nuclide, an ionisation stage and an angular momentum, so the coordinate map has an IMAGE, and a demanded cell outside it cannot be occupied by construction. That argument has no hypotheses to attack, and its one free parameter is removed by saturation. The remainder splits 42 UNPLACED, 2,687 OPEN and 98 UNDECIDED by a source-completeness rule, and the bins are not interchangeable: they separate what nature forbids from what a source failed to record from what is genuinely predicted -- and for one index every OPEN cell is exhibited with a construction that realises it, so OPEN there means BUILT and not merely unforbidden. THE CLASSIFICATION, THE INVARIANT AND THE TWO VACUITY THEOREMS ARE THE CONTRIBUTION AND THE REGISTER IS AN EXHIBIT OF THEM. In particular: whether a physical constraint can rule anything out of a table is decidable FROM THE SHAPE OF THE CONSTRAINT ALONE, before any data is gathered, and for most constraints the answer is no. Every figure here is read from a runnable instrument at build time and no figure is typed.
 
 ---
 
@@ -187,12 +189,12 @@ Applying the chart to the object it produces is a test that object can fail. A c
 | axis | distinct | of | ratio | verdict |
 |---|---|---|---|---|
 | K | 8 | 24 | 0.3333 | measurement |
-| height | 17 | 24 | 0.7083 | measurement |
+| height | 16 | 24 | 0.6667 | measurement |
 | width | 17 | 24 | 0.7083 | measurement |
 
 No axis is a row label. At eleven vertices two of the three were row labels - height at 0.909 and width perfectly injective at 1.000 - and the reading filed with that finding was that each index brings its own height and width, so the two approach injectivity by construction as the object grows. THAT READING IS REFUTED by the table above: the object grew and the labels became measurements. The prediction failed because a COARSENING of a seated index does not bring a new height and width; it lands in the part of the poset its parent already occupies.
 
-The second-order object has 24 vertices on 24 distinct cells - no two seated indexes share a cell - it closes in nothing, its demand E is 512, and its own cell is (0, 5, 11), which no member occupies.
+The second-order object has 24 vertices on 24 distinct cells - no two seated indexes share a cell - it closes in nothing, its demand E is 505, and its own cell is (0, 5, 11), which no member occupies.
 
 ## 5. The register - every seated index
 
@@ -203,7 +205,7 @@ The second-order object has 24 vertices on 24 distinct cells - no two seated ind
 | fibred | FIBRATION | 170 electrons, MADELUNG-PREDICTED | n, l, k | 170 | (3, 26, 17) | 3 |
 | madelung | FIBRATION | the same 170 electrons, MADELUNG-PREDICTED | n+l, l, k | 170 | (7, 30, 12) | 3 |
 | ions | TABLE | 98 Lambda-8 transitions | charge, electron count | 98 | (0, 18, 16) | 7 |
-| channels | TABLE | 209 spectroscopic channel shapes | l, Pauli bound, multiplicity | 209 | (0, 16, 24) | 3 |
+| channels | TABLE | 191 spectroscopic channel shapes | l, Pauli bound, multiplicity | 191 | (0, 15, 21) | 3 |
 | laws | RESIDUAL | 584 series against Rydberg-Ritz | n range, l, quantum defect | 54 | (0, 25, 7) | 3 |
 | probability | TABLE | 25 subshells | n, l | 25 | (2, 8, 9) | 3 |
 | inversion | TABLE | 20 fill-order/shell-order inversions | pairs of (n, l) | 17 | (2, 6, 5) | 3 |
@@ -233,7 +235,7 @@ Declared as SOURCE beside the code that reads it, resolved against the repositor
 |---|---|---|
 | baryons | "Review of Particle Physics", Particle Data Group, Int. J. Mod. Phys. A 41, 2630011 (2026), via ... | 1 |
 | bosonqp | COMPUTED by three rules and nothing else.  COMPOSITION: charge adds and spin combines by angular... | COMPUTED |
-| channels | INLINE in this file: spectroscopic channel shapes transcribed from NIST ASD captures, each row c... | COMPUTED |
+| channels | The spectra table COORDINATES-2.13, read through populate.Spectra, with the rows of elements 119 and ... | 2 |
 | deformedbands | Charted from deformed.entries(), which segments captures/arxiv-2508.05447.txt -- Pinky, Kumar, S... | 3 |
 | fibred | COMPUTED from the Madelung rule through shells.py; no table is read.  The reach Z <= 108 is LW1-... | COMPUTED |
 | fqh | COMPUTED from the Laughlin wavefunction's closed form -- R. B. Laughlin, Phys. Rev. Lett. 50, 13... | COMPUTED |
@@ -291,7 +293,7 @@ Measured over every coordinate subset of every seated index the sweep reaches - 
 
 > **Corollary 6.1.** An arity-2 chart cannot occupy K0 or K1.
 
-PROOF. Its channel contains statistics by Theorem 2, and neither K0 nor K1 does. [] Measured over the same sub-charts, the arity-2 channels observed are K2 (38), K3 (27), K4 (4), K5 (4), K6 (3), K7 (50) - K0 and K1 occur zero times, as the corollary requires.
+PROOF. Its channel contains statistics by Theorem 2, and neither K0 nor K1 does. [] Measured over the same sub-charts, the arity-2 channels observed are K2 (39), K3 (27), K4 (4), K5 (4), K6 (3), K7 (49) - K0 and K1 occur zero times, as the corollary requires.
 
 > **Note.** THIS IS WHAT MADE K4 THE HARD CHANNEL, and the difficulty was structural. The law protects K5 and K6 from the free pass, because geometry closing forces statistics and so does the order/algebra block; at those channels the statistics bit is earned by law whatever the arity. K4 = {information, statistics} has neither protection - nothing forces statistics from information - so it is the only channel above K1 whose extra content is exactly the bit an arity-2 chart is given for free. For a long stretch the only charts reaching K4 were arity 2, and a census over 232 modules found no chart of any arity reaching it.
 
@@ -332,14 +334,14 @@ PROOF. A coarsening is a chart of the SAME member set on a subset of the coordin
 
 ## 8. The demand, and what an empty cell means
 
-E(X) = |J(X) \ X| is the number of cells an index's own join-closure requires and no member occupies. Measured over every seated index small enough to close - , at 914 cells, is not, and is NAMED HERE rather than dropped, so the 18 rows below and the 6 complete indexes and it account for all 24 seated - the register demands 4,759 cells it does not hold.
+E(X) = |J(X) \ X| is the number of cells an index's own join-closure requires and no member occupies. Measured over every seated index small enough to close - , at 914 cells, is not, and is NAMED HERE rather than dropped, so the 18 rows below and the 6 complete indexes and it account for all 24 seated - the register demands 4,801 cells it does not hold.
 
 | index | E |
 |---|---|
 | gravity | 1550 |
 | baryons | 1012 |
 | readrezayi | 678 |
-| channels | 367 |
+| channels | 409 |
 | ions | 296 |
 | laws | 254 |
 | fibred | 140 |
@@ -429,7 +431,7 @@ The strength condition is the whole rule. A source row missing one coordinate na
 | gravity | 1550 | 1080 | 0 | 470 | 0 |
 | baryons | 1012 | 894 | 8 | 110 | 0 |
 | readrezayi | 678 | 0 | 0 | 678 | 0 |
-| channels | 367 | 0 | 23 | 344 | 0 |
+| channels | 409 | 0 | 29 | 380 | 0 |
 | ions | 296 | 0 | 0 | 296 | 0 |
 | laws | 254 | 0 | 0 | 254 | 0 |
 | fibred | 140 | 0 | 0 | 140 | 0 |
@@ -444,9 +446,9 @@ The strength condition is the whole rule. A source row missing one coordinate na
 | nucshell | 14 | 0 | 0 | 14 | 0 |
 | nucbands | 5 | 0 | 2 | 3 | 0 |
 | deformedbands | 3 | 0 | 0 | 3 | 0 |
-| TOTAL | 4759 | 1974 | 36 | 2651 | 98 |
+| TOTAL | 4801 | 1974 | 42 | 2687 | 98 |
 
-1,974 cells are FORBIDDEN and every one is a baryon cell. 36 are UNPLACED, in four charts, and the count of CELLS is deliberately kept apart from the count of OBJECTS: in one chart 3 cells are pinned by 2 objects, because a state lacking only its parity pins both parities and will fill exactly one. 2,651 are OPEN. 98 are UNDECIDED, and the reason is exact rather than a shrug - the loader of that chart discards a refused row without banking its term key, so the tree cannot ask whether any term lost ALL of its levels, and such a term would pin a cell at precisely the required strength. Banking those keys would settle it.
+1,974 cells are FORBIDDEN and every one is a baryon cell. 42 are UNPLACED, in four charts, and the count of CELLS is deliberately kept apart from the count of OBJECTS: in one chart 3 cells are pinned by 2 objects, because a state lacking only its parity pins both parities and will fill exactly one. 2,687 are OPEN. 98 are UNDECIDED, and the reason is exact rather than a shrug - the loader of that chart discards a refused row without banking its term key, so the tree cannot ask whether any term lost ALL of its levels, and such a term would pin a cell at precisely the required strength. Banking those keys would settle it.
 
 > **Note.** WHAT THE OPEN COLUMN IS AND IS NOT. For the 8 indexes carrying a derived bound it is FINAL AGAINST EVERY MONOTONE BOUND, by Theorem 4 - a proof and not a survey. For the 9 carrying none it is open against nothing at all, and a bound found tomorrow may empty any of them. The two situations are different and are not summed into one adjective. NEITHER IS A COUNT OF UNDISCOVERED OBJECTS.
 
@@ -496,7 +498,7 @@ Neither branch requires the data. A physicist holding a bound and a coordinate l
 
 E(X) = |J(X) \ X| is a computable functional on indexes, and the adjudication partitions it into three classes that are provably not interchangeable. FORBIDDEN is a theorem about nature. UNPLACED is a statement about a compilation. OPEN is a prediction. No field currently marks which of the three a gap in its tables is, and the three have entirely different consequences: a forbidden cell closes a question, an unplaced cell is work for the compiler of the source, and only an open cell is a place to look.
 
-The separator is a rule with a proof obligation rather than an editorial judgement - a source row must supply all but one coordinate to pin a cell, because a row missing one names a line and a row missing two names a plane. The register's 4,759 demanded cells adjudicate 1,974 FORBIDDEN, 36 UNPLACED, 2,651 OPEN and 98 UNDECIDED, and the UNDECIDED are undecided for a stated reason with a stated remedy.
+The separator is a rule with a proof obligation rather than an editorial judgement - a source row must supply all but one coordinate to pin a cell, because a row missing one names a line and a row missing two names a plane. The register's 4,801 demanded cells adjudicate 1,974 FORBIDDEN, 42 UNPLACED, 2,687 OPEN and 98 UNDECIDED, and the UNDECIDED are undecided for a stated reason with a stated remedy.
 
 THE CONSEQUENCE FOR A DATA COMPILATION IS THAT IT ACQUIRES A BOUNDED PREDICTION COUNT. Not a heuristic estimate of how much is missing, but a number its own closure computes, with the part that is forbidden subtracted by theorem and the part that is the compilation's own fault separated out. A table that can say how many of its gaps are genuinely open is a different kind of object from one that cannot.
 

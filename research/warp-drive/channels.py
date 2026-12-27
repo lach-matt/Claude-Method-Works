@@ -152,8 +152,11 @@ import populate as _pop          # noqa: E402  -- the seated member, imported
 # path exists and hashes it, and state.py writes the result into STATE.json --
 # so provenance is a checked fact in the tree and not a sentence in a chat.
 SOURCE = (
-    'INLINE in this file: spectroscopic channel shapes transcribed from NIST ASD captures, each row carrying its own grade and witness.',
-    (),
+    "The spectra table COORDINATES-2.13, read through populate.Spectra, with the rows of elements 119 and 120 filled.",
+    (
+        'drive/The Method Materials/COORDINATES-2_13.csv',
+        'tables/spectra-119-120/ROWS.csv',
+    ),
 )
 
 

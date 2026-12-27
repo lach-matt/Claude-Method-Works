@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "commit": "90f059bddcc5",
+ "commit": "98b1b7a0e5f9",
  "regenerate": "python3 research/warp-drive/state.py --json",
  "complete": false,
  "registry": {
-  "rows": 24,
+  "rows": 27,
   "indexes": [
    {
     "name": "fibred.index",
@@ -87,20 +87,37 @@
     "accessor": "index",
     "method": "TABLE",
     "label": "channels",
-    "members": "209 spectroscopic channel shapes",
+    "members": "191 spectroscopic channel shapes",
     "quantum": "l, Pauli bound, multiplicity",
-    "cells": 209,
+    "cells": 191,
     "cell": [
      0,
-     16,
-     24
+     15,
+     21
     ],
     "channel": 0,
     "languages": [],
     "seated_by_overlap_ruling": false,
     "source": {
-     "why": "INLINE in this file: spectroscopic channel shapes transcribed from NIST ASD captures, each row carrying its own grade and witness.",
-     "paths": []
+     "why": "The spectra table COORDINATES-2.13, read through populate.Spectra, with the rows of elements 119 and 120 filled.",
+     "paths": [
+      {
+       "path": "drive/The Method Materials/COORDINATES-2_13.csv",
+       "kind": "file",
+       "exists": true,
+       "bytes": 10912381,
+       "files": 1,
+       "md5": "906d08be19630b6f824ec0164de11773"
+      },
+      {
+       "path": "tables/spectra-119-120/ROWS.csv",
+       "kind": "file",
+       "exists": true,
+       "bytes": 582004,
+       "files": 1,
+       "md5": "03b77530a70173ed7ec8c50f20d74b68"
+      }
+     ]
     }
    },
    {
@@ -188,7 +205,7 @@
     "accessor": "index",
     "method": "TABLE",
     "label": "gravity",
-    "members": "3,394 nuclide-charge states x 8 dimensions",
+    "members": "3,663 nuclide-charge states x 8 dimensions",
     "quantum": "Z, N, A, q, Ne, 2J, level status",
     "cells": 914,
     "cell": [
@@ -356,7 +373,7 @@
     "accessor": "gravity_bound",
     "method": "TABLE",
     "label": "gravity_bound",
-    "members": "the same 3,394 nuclide-charge states, on the bound structure alone",
+    "members": "the same 3,663 nuclide-charge states, on the bound structure alone",
     "quantum": "horizon-bound class, forced angular momentum, spin-decade rank",
     "cells": 26,
     "cell": [
@@ -683,7 +700,7 @@
     "accessor": "index",
     "method": "TABLE",
     "label": "deformedbands",
-    "members": "1,904 excited states in two-quasiparticle rotational bands of deformed odd-odd nuclei, 156 <= A <= 168; 59 levels refused for carrying a spin and no parity",
+    "members": "1,907 excited states in two-quasiparticle rotational bands of deformed odd-odd nuclei, Z 67-71 and A 156-174 -- the source's TITLE says 156 <= A <= 168 and its table does not, 132 levels sitting above 168; 56 levels refused for carrying a spin and no parity",
     "quantum": "2I, parity",
     "cells": 96,
     "cell": [
@@ -725,20 +742,161 @@
       }
      ]
     }
+   },
+   {
+    "name": "phonondex.index",
+    "module": "phonondex",
+    "accessor": "index",
+    "method": "TABLE",
+    "label": "phonondex",
+    "members": "1,120 site-symmetry types over all 230 space groups -- the Gamma-point phonon symmetry content of every distinct crystallographic site, from which any material's content follows by addition",
+    "quantum": "site-symmetry order, number of distinct irreps, maximum irrep dimension (the mode's degeneracy)",
+    "cells": 90,
+    "cell": [
+     0,
+     12,
+     16
+    ],
+    "channel": 0,
+    "languages": [],
+    "seated_by_overlap_ruling": false,
+    "source": {
+     "why": "COMPUTED end to end from the 230 crystallographic space groups: spglib supplies the operations, they are transformed to the primitive basis, and the character tables come from Burnside's class-algebra method. No textbook character table and no Wyckoff table is read. The derivation is banked beside the capture and re-runnable with --derive.",
+     "paths": [
+      {
+       "path": "research/warp-drive/captures/PHONON-SITES.tsv",
+       "kind": "file",
+       "exists": true,
+       "bytes": 54564,
+       "files": 1,
+       "md5": "e33586ef720dda216357085a8ae5f470"
+      },
+      {
+       "path": "research/warp-drive/captures/phonon_derive.py",
+       "kind": "file",
+       "exists": true,
+       "bytes": 10789,
+       "files": 1,
+       "md5": "a95d4a4e1275e9da593b746e1cb5bb85"
+      }
+     ]
+    }
+   },
+   {
+    "name": "kpointdex.index",
+    "module": "kpointdex",
+    "accessor": "index",
+    "method": "TABLE",
+    "label": "kpointdex",
+    "members": "870 isolated high-symmetry k-point types over the 162 space groups that have any -- the small representations available at each, computed through their projective factor system",
+    "quantum": "crystal momentum k (as the star), little-group order, factor-system order, maximum small-representation dimension (the mode's degeneracy)",
+    "cells": 21,
+    "cell": [
+     0,
+     7,
+     5
+    ],
+    "channel": 0,
+    "languages": [],
+    "seated_by_overlap_ruling": false,
+    "source": {
+     "why": "COMPUTED end to end from the 230 crystallographic space groups. The high-symmetry k-points are enumerated GRID-FREE as the 0-dimensional strata of the stabiliser stratification of the Brillouin torus, exactly by Hermite normal form; the little groups' PROJECTIVE small representations come from a central extension whose ordinary character table is built by Burnside's class-algebra method, and whether each multiplier is a coboundary is DECIDED by z3. No k-point table and no representation table is read. Setyawan & Curtarolo (2010) is used to check and never to build.",
+     "paths": [
+      {
+       "path": "research/warp-drive/captures/KPOINTS-HIGHSYM.tsv",
+       "kind": "file",
+       "exists": true,
+       "bytes": 47774,
+       "files": 1,
+       "md5": "6bba9109e340810130101a9b614f8c23"
+      },
+      {
+       "path": "research/warp-drive/captures/KPOINTS-CHECK.tsv",
+       "kind": "file",
+       "exists": true,
+       "bytes": 739,
+       "files": 1,
+       "md5": "8027524e737e4485bc787b2b9e92b976"
+      },
+      {
+       "path": "research/warp-drive/captures/KPOINTS-GRID.tsv",
+       "kind": "file",
+       "exists": true,
+       "bytes": 504,
+       "files": 1,
+       "md5": "8dcf1a5e2eec3f7748483ee94337be3a"
+      },
+      {
+       "path": "research/warp-drive/captures/KPOINTS-ADDITIVITY.tsv",
+       "kind": "file",
+       "exists": true,
+       "bytes": 2858,
+       "files": 1,
+       "md5": "8b8e38b4ef6790e91060bcf1ef282d27"
+      },
+      {
+       "path": "research/warp-drive/captures/kpoint_derive.py",
+       "kind": "file",
+       "exists": true,
+       "bytes": 29272,
+       "files": 1,
+       "md5": "fcb40eb3b3b57937fb004ed106786a91"
+      }
+     ]
+    }
+   },
+   {
+    "name": "corepdex.index",
+    "module": "corepdex",
+    "accessor": "index",
+    "method": "TABLE",
+    "label": "corepdex",
+    "members": "3,529 corepresentations over the 870 isolated high-symmetry k-stars -- the physically irreducible phonon levels once TIME REVERSAL is admitted, 309 of them doubled by it and invisible to the unitary calculation; spinless (T^2 = +1) and nonmagnetic, and refusing both extensions",
+    "quantum": "crystal momentum k (as the star, and for type (x) the conjugate pair of stars), the DEGENERACY time reversal forces, the small-representation dimension under it, and how many symmetry species the level contains",
+    "cells": 13,
+    "cell": [
+     0,
+     6,
+     3
+    ],
+    "channel": 0,
+    "languages": [],
+    "seated_by_overlap_ruling": false,
+    "source": {
+     "why": "COMPUTED end to end from the 230 crystallographic space groups. Herring's criterion is evaluated on the SMALL REPRESENTATIONS of each isolated high-symmetry k-star, whose projective character tables come from a central extension built by Burnside's class-algebra method; the k-stars are kpointdex's own, proved identical as SETS to its grid-free Hermite-normal-form enumeration on 230 of 230 space groups. No representation table, no corepresentation table and no k-point table is read. Bradley & Cracknell, Bilbao and the published phonon literature are used to CHECK and never to build.",
+     "paths": [
+      {
+       "path": "research/warp-drive/captures/COREPS-HIGHSYM.tsv",
+       "kind": "file",
+       "exists": true,
+       "bytes": 169270,
+       "files": 1,
+       "md5": "be42882230ff86577acd08e41e29323a"
+      },
+      {
+       "path": "research/warp-drive/captures/corep_derive.py",
+       "kind": "file",
+       "exists": true,
+       "bytes": 37169,
+       "files": 1,
+       "md5": "51d8dc6986d512fecd66bc4a47755eba"
+      }
+     ]
+    }
    }
   ]
  },
  "figure": {
-  "vertices": 24,
-  "distinct_cells": 24,
+  "vertices": 27,
+  "distinct_cells": 27,
   "closers": [],
   "own_cell": [
    0,
-   5,
+   7,
    11
   ],
   "own_cell_occupied_by": [],
-  "E": 512,
+  "E": 532,
   "channels_occupied": [
    0,
    1,
@@ -753,20 +911,20 @@
   "resolution": {
    "K": {
     "distinct": 8,
-    "of": 24,
-    "ratio": 0.3333,
+    "of": 27,
+    "ratio": 0.2963,
     "verdict": "measurement"
    },
    "height": {
     "distinct": 17,
-    "of": 24,
-    "ratio": 0.7083,
+    "of": 27,
+    "ratio": 0.6296,
     "verdict": "measurement"
    },
    "width": {
     "distinct": 17,
-    "of": 24,
-    "ratio": 0.7083,
+    "of": 27,
+    "ratio": 0.6296,
     "verdict": "measurement"
    }
   },
@@ -836,7 +994,7 @@
    "K6": 2,
    "K7": 8
   },
-  "K4_reached_by": "nothing in the tree -- 0 of 44 charts over 231 modules",
+  "K4_reached_by": "WITHDRAWN -- true at the census, false now: spin4 is seated at K4",
   "K5_reached_by": "exactly one chart, overlaprule.nucshell_lsigma, which DOCKET 22 retracted",
   "artifacts_of_the_census": [
    "madelung.k6_chart is listed unseated but IS the seated madelung_slot under its other accessor name -- the census keys on (module, accessor) and double-counts it",
