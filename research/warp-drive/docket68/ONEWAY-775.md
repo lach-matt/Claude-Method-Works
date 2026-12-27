@@ -100,7 +100,8 @@ after 3.26 clocks,** 9e-26 or 2e-24 s. It can't run open: without lines it is at
 | 5.0; 4.7 or less | 3 | 10.5; still open, thinner and ringing, after 30 | – |
 
 - *To shut within some 10 clocks the gap at rest has to be 5 radii or more,* 1.3 times what this neck has by itself.
-  1.46 isn't needed.
+  1.46 isn't needed. *[Item 781: that is at b = 1.11; 5.3 at 1.25, 5.6 at 1.4, and 4.6 to 5.8 as lines hold half or
+  twice as well (`WIDTH-781.md`, 2; `CHECK-WIDTH-781.md`, 0.5).]*
 - *If no line snapped,* the waist would still run to nought, after 4.1 clocks, for gaps of 7.6 radii or more. Under that
   the snapping is what shuts it. One sheet let go, the other later or never: 3.6 to 3.7 clocks.
 - *How slowly may the pull fade?* It always shuts; the lines snap at b = 2.8, 2.1, 1.5 for fades of 1e3, 1e10, 5e22

@@ -68,8 +68,9 @@ horizon (484). It lifts to eight dimensions, as every empty shape does (READ, 72
   **exactly nought,** on both planes. Colours are kept exactly.
 - *While E goes over:* about 1e-25 E is on the way at once. The size moves by that much (estimate). *After:* the mouths
   are as before. No weight piles up, so the books need no breath and no weight on theirs beforehand.
-- *133, 162:* bare, the distance sets a, not the README. So both fail. With lines, the lines set it: a² (1 − q²) =
-  ⅔κ²P², P their strength. Then a README can bring its own size (162). 133 fails: it weighs (8/3)(3 − 2q²)/q E.
+- *133, 162:* bare, the distance sets a, not the README. So both fail. *[Item 781: 162 no longer asks it; 133 fails
+  still.]* With lines, the lines set it: a² (1 − q²) = ⅔κ²P², P their strength. Then a README can bring its own size
+  (162). 133 fails: it weighs (8/3)(3 − 2q²)/q E.
 - **(5) How it fails, and what steadies it.**
 - It stands on the *top of a hill* in energy (exact, X3). Smaller shuts, larger opens without end. The README's light
   pushes it shut (computed, spread over the strip), and light that comes back does too. *The breath doesn't help here.*

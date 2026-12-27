@@ -22,7 +22,9 @@ throat. "The amount is no obstacle" holds for weight, not tracks. The 76, 0.8 a 
    could sit side by side and escape this. They are the "something" that is owed.
 3. **The 76 isn't the least** (computed, C5). It is what a ring 3.16 a out needs. A ring at 2.2 a, spread by 0.7, needs
    41. One at 1.7 a, spread by 0.5, needs 23 to 26. All stand, up to 5 lobes. So the need is **23 to 76**, or 5 to 15 E
-   below nought.
+       below nought. *[Item 781: 10 with a ring at 1.2 a, spread by 0.36; 8 to 11 with planes that rest 5.3 to 5.7 a
+       apart (`WIDTH-781.md`). That is to stand; to open it the same ring needs some 50. And they stand up to 5 lobes
+       only because the bell reaches in to the waist (`CHECK-EVEN-781.md`, 0.2).]*
 4. **Loose bonds do more harm than the page says** (computed, planes and neck following at once, C8). A ring of them, as
    it nears the throat, draws harder than the neck bears. After some 2 clocks, with the bonds still at 2.1 to 2.5 a, no
    still neck is left. The page's runs held the neck's shape fixed, so they can't show it. And once the bonds are gone,
@@ -52,7 +54,7 @@ throat. "The amount is no obstacle" holds for weight, not tracks. The 76, 0.8 a 
   much: 3.6e-7 to 7.2e-7, or 5.6e-10 to 1.1e-9 E (C5).
 - **Against 162 and 760.** 162 has "only the size that is needed to hold the object". 760 lets it be wider "if the
   math/physics demand it, and it doesn't break the theorem". No theorem is broken. But the math doesn't demand it, for a
-  pull would do too. *So 162 stands against the wide throat, unless M allows it.*
+  pull would do too. *So 162 stands against the wide throat, unless M allows it.* *[Item 781: M allows it.]*
 
 ## 2. Claim by claim
 | claim | verdict | why |

@@ -52,7 +52,7 @@ fast clocks run at the throat. *Lines*: magnetic lines through it. *Coin*: 758's
 | how many | 1e18 times ours | the same | weigh 5e7 E and more | **1.4e9 to 2e9, or 5.4e7 to 7.6e7** |
 | shaken round | steady | steady | steady for gates under 0.71 | **steady** |
 | dented | runs off in 2 to 20 clocks | outlasts a write for gates under 5e-4 to 1e-3 | steady | **steady** |
-| the README's own size (162) | yes, in four turns with light back between | yes | yes | **yes, one gap for sizes within 1.5 times in E** |
+| the README's own size (162) | yes, in four turns with light back between | yes | yes | **yes, one gap for sizes within 1.5 times in E; as wide as the gap says, for every smaller one too (781)** |
 | light sent back | none, or in turns | as much as goes over | none | **none** |
 | who stands beforehand | E at position n | 2 E at each mouth | nobody | **nobody** |
 | measured gravity | kept | kept | broken, unless the gap is ℓ/2 | **kept** |
@@ -72,7 +72,9 @@ costs 4 E below nought (`POPLAWSKI-774.md`).
   through the bulk the two hardest laws against a holder no longer bind (`AMOUNT-760.md`).
 - **767, one line's two readings are a turned sign.** The bubble's two mirrors meet only in the throat.
 - **770, the README behaves as light would, and isn't light.** In the neck ordinary light is kept out in part: green
-  light can't get in, but light bluer than the mouth is wide could.
+  light can't get in, but light bluer than the mouth is wide could. *[Item 781: that is for a mouth held so stiffly that
+  it swings faster than the light. One that nothing holds is shaken, and theirs gives off about a quarter of what falls
+  on ours (`WIDTH-781.md`).]*
 - **771, each universe's own gravity comes from the bulk.** *The board's reading, not confirmed:* each may draw on the
   bulk's one gravity in its own strength. If that counts as having its own, the neck is allowed. At 685 you confirmed
   that two universes that each keep their own can't sit in one still bulk, and to the letter that shuts it.

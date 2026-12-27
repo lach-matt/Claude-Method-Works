@@ -28,8 +28,9 @@ also rests on a reading of M's words that M hasn't confirmed. *A sound shape on 
 3. **It came back by the board's reading, not by M's words.** At 685 M said "correct" to "two universes that each keep
    their own gravity can't sit in the same still bulk". 771 says each has its own. Both to the letter shut the neck.
    Only the board's reading of 771 (own strength, one gravity) opens it. *M should be asked.*
-4. **One gap serves the whole sky** (K6). It must be 3.7 to 4.7 radii. So READMEs whose energies differ by more than
-   1.6 times don't find a neck of their own size (162). A smaller one could use too wide a neck (760 (2)).
+4. **One gap serves the whole sky** (K6). It must be 3.7 to 4.7 radii. So READMEs whose energies differ by more than 1.6
+   times don't find a neck of their own size (162). A smaller one could use too wide a neck (760 (2)). *[Item 781: M
+   allows it. One width then serves every README up to about that size, `WIDTH-781.md`.]*
 5. **Rest mass runs through** (exact on Dirac's law, K9; the tracks READ, 1807.04726, pp. 3, 7). For each kind of
    charged particle n lines hold n tracks without lobes. On them the neck's size drops out of the equation: nothing
    comes back, rest mass and all. A lone charge must bring 0.22 or 0.009 GeV for its own field (estimate), a neutral
@@ -105,6 +106,9 @@ also rests on a reading of M's words that M hasn't confirmed. *A sound shape on 
 | 772 (1), nothing looks back | against, exactly: alike both ways | against | against |
 | 772 (2), n's own corridors | open: each more plane, new strips | open | fits |
 | 773, one at a time, return turned | against: any number fit side by side; no direction | the same | open |
+
+*[Item 781: long waves belong in the first row too, if nothing holds the mouth. Half of the light shakes it, theirs
+shakes with it, and 22 to 28 in 100 of what falls on the face is given off over there (`WIDTH-781.md`, 0.1).]*
 
 ## 5. The words to change, old and new
 **LACK-769.md**

@@ -58,7 +58,7 @@ apply:** it starts from planes beside which space shrinks on *both* sides. Here 
 - **Lines at the README's size:** 1.4e9 to 2.1e9, or 5.4e7 to 8.1e7. By `OPEN-CHARGES-761.md` lines snap from b of about
   1.5 on, and with half a push from about 1.4 (`CHECK-769.md`, 0.8). *So b from 1 to 1.4 is open.* Lines and gap set the
   width. **One gap serves the whole sky,** so it fits READMEs within some 1.5 times in energy, and the gap must be 3.7
-  to 4.5 radii.
+  to 4.5 radii. *[Item 781: at their own size. Since M's yes any smaller README may use it too, `WIDTH-781.md`.]*
 - **Shakes: round, off centre, and up to 8 lobes, with the lines answering: none grows,** by either law. A neck moved
   bodily costs nought, as it must. `STEADY-760.md`'s runaway needs a holder below nought, and here is none (deduced).
 - *At the edge* the shape meets its unsteady twin. With fewer lines round shakes run off in 2 to 4 clocks. With a
@@ -83,13 +83,16 @@ apply:** it starts from planes beside which space shrinks on *both* sides. Here 
   (estimate). **133 is kept,** to a ten-millionth.
 
 **770 (1): what keeps light itself out?** *Its length:* of green light on the mouth's face 1 part in 1e41 or 3e35 gets
-in (computed). *The lines:* every wave of light has a lobe, so it runs a little across them. Strong lines make pairs of
-the first kind and act on it as a weight, up to some 2,000 or 400 times the README's colour (estimate, recalled). The
-second kind is scrambled in part. *What runs exactly along a line meets nothing* (exact): one who runs with it sees no
-colour left. *Still open:* light bluer than that, and part of the second kind. **A thing without charge, rest mass or
-lobes, that moves as light does, meets neither.** The README could be that. What it is, isn't said. *It has one track.*
-With just E it brings 2, 34 or 52 in 100 of the N bits in the record's writes. Many such fields would do, 1,900 in the
-shortest. Every known charged particle has a track without lobes too (`CHECK-769.md`, K8, K9).
+in (computed). *[Item 781: of the half that doesn't shake the mouth. The other half shakes a mouth that nothing holds,
+and 22 to 28 in 100 of all light on the face is given off over there, at every colour much longer than the mouth is wide
+(exact, `WIDTH-781.md`, 0.1). By 775 that is light supplied over there.]* *The lines:* every wave of light has a lobe,
+so it runs a little across them. Strong lines make pairs of the first kind and act on it as a weight, up to some 2,000
+or 400 times the README's colour (estimate, recalled). The second kind is scrambled in part. *What runs exactly along a
+line meets nothing* (exact): one who runs with it sees no colour left. *Still open:* light bluer than that, and part of
+the second kind. **A thing without charge, rest mass or lobes, that moves as light does, meets neither.** The README
+could be that. What it is, isn't said. *It has one track.* With just E it brings 2, 34 or 52 in 100 of the N bits in the
+record's writes. Many such fields would do, 1,900 in the shortest. Every known charged particle has a track without
+lobes too (`CHECK-769.md`, K8, K9).
 
 ## 4. The gap
 - *Empty space pulls* such planes together ("an attractive Casimir force", READ, hep-th/0002073, abstract): 7e-25 or

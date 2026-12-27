@@ -47,7 +47,7 @@ colours take *twice* the README's size, not 1.41 (exact).
 | your rulings on size | a wider throat |
 |---|---|
 | 93 it grows with the README; 131 it need only carry the bits | kept |
-| 101 (6) no more, no less; 162 "only the size that is needed" | kept, if the width is the least that does it |
+| 101 (6) no more, no less; 162 "only the size that is needed" | kept, if the width is the least that does it *[781: on the neck the gap may set it]* |
 | 133 one exact energy | kept (exact). The board's "above-the-floor members are ruled out" needs a note |
 | 240 "its throat holds exactly the README" | the board's words, not yours: need a note |
 | 736, 741 at full size | opened by 760 together with 162 (deduced) |
