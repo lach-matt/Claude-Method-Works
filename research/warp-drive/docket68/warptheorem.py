@@ -3120,6 +3120,12 @@ CURRENT_BASIS["QB"] += (".  A published rule, widely believed and not proved in 
                         "If it always holds, nothing passes between two universes, by this bounce or otherwise (Wall "
                         "2010).  So the bounce has to get past it: the rule itself would have to fail, and a quantum "
                         "place inside the hole isn't enough by itself.  That isn't shown (736, 741)")
+# [Item 767] M: "keep it because it at one point was relevant to the work, and readers will want to understand why it is
+# no longer being used" (M-KEEP-AND-SAY-WHY), of the sentence on unlike pushes of item 733 (STUDIED-767.md; 734).
+CURRENT_BASIS["QB"] += (".  [Item 767, 2026-12-27: the sentence of 732 on unlike pushes is kept on M's word, and the "
+                        "present work doesn't use it.  It takes the bulk's gravity to be a quantum number, spread over "
+                        "many values.  By two estimates the world has settled that number too sharply for a write "
+                        "(734).  The coin of 758 doesn't bounce, so it needs no clock for a turn]")
 # [Item 745] M: "yes to both" (M-RL-OWN-PULL): what ends position n's face is its pull, with whatever waits there.  A
 # white mouth gives off no glow of its own (GLOW-743.md sections 0 and 2).
 NAME_745 = {"RL": next(n for _, n, _, _ in LEMMAS_NOW if n.split()[0] == "RL").replace(
