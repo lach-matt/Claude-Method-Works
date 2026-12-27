@@ -61,6 +61,7 @@ LMCLS = {"ok": "", "read": " r", "open": " o", "def": " d"}
 CLOSED = ((441, 443), (450, 452))
 PARTS = ("now", "trip", "statement", "open", "explain", "readme", "ends", "between", "cross", "keeping", "bulk",
          "scales", "since", "record",       # [756: the corridor's section is three now: ends, between, cross]
+         "holder", "studied",               # [774: what holds it open; what was studied, and why it is or isn't used]
          "demand", "supply", "source", "formation", "address", "holding", "crossing", "information", "arrival")
 SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"survives the walls.{0,8} thickness is open", 657), (r"waits on your\s+decision", 653),
@@ -130,7 +131,12 @@ SUPERSEDED = ((r"one free number", 657), (r"is fixed by nothing yet", 657),
               (r"squeezing them takes about 2×10⁸ J", 697), (r"goes to\s*a second universe \(454\)", 693),
               (r"What takes the whole README over at one stroke</b>", 755),
               (r"What would take it over as one whole isn", 755),
-              (r"no better placed than the others\. It is", 758), (r"how this mouth stays open is the largest", 758))
+              (r"no better placed than the others\. It is", 758), (r"how this mouth stays open is the largest", 758),
+              (r"What holds the corridor open and still isn.t found", 769),
+              (r"it is the one thing that counts most", 769),
+              (r"What holds its throat isn.t known", 769), (r"what is missing is what holds its throat", 769),
+              (r"This is the hardest thing left", 769), (r"at just its size the coin can.t start\. It takes", 760),
+              (r"Whether the throat may be wider than the README</b>", 760))
 
 
 def words():

@@ -1,0 +1,55 @@
+{
+ "where": {
+  "in the throat": {
+   "hidden": 13,
+   "found": 7,
+   "empty": 18,
+   "called for": 0
+  },
+  "elsewhere": {
+   "hidden": 6,
+   "found": 1,
+   "empty": 141,
+   "called for": 1
+  }
+ },
+ "nine": {
+  "the writer's sorting": {
+   "the program's nine": [
+    2,
+    9
+   ],
+   "the plain count's nine": [
+    3,
+    9
+   ],
+   "the other empty places": [
+    9,
+    112
+   ],
+   "which of the program's": [
+    "the inside or throat | our plane | while something goes through | the shape of space",
+    "the inside or throat | bulk of five | at rest | a field that holds or makes a plane"
+   ]
+  },
+  "the sorting by words": {
+   "the program's nine": [
+    2,
+    9
+   ],
+   "the plain count's nine": [
+    4,
+    9
+   ],
+   "the other empty places": [
+    8,
+    112
+   ],
+   "which of the program's": [
+    "the inside or throat | our plane | at the opening or the end | energy and weight",
+    "the inside or throat | bulk of five | at rest | a field that holds or makes a plane"
+   ]
+  },
+  "both lists of nine share": 2
+ }
+}

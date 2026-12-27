@@ -1,0 +1,33 @@
+{
+ "sure_in_both": 19,
+ "hidden_and_called_for": 8,
+ "empty_in_both": 159,
+ "empty_and_called_for": 1,
+ "strict_finds": [
+  [
+   0,
+   44
+  ],
+  [
+   0,
+   35
+  ]
+ ],
+ "worth": 66.95,
+ "marginals": {
+  "hidden_and_called_for": 7,
+  "worth": 58.58
+ },
+ "hints": [
+  {
+   "cell": [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   "orders": 60,
+   "of": 60
+  }
+ ]
+}

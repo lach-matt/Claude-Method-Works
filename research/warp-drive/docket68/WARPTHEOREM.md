@@ -163,7 +163,27 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at items 755 to 759 (what lets the README out at position n, white holes, the corridor as one coin
+**Where it stands, at items 760 to 774 (what holds the corridor's throat open and still).** You asked what holds the
+coin's throat, had every open question of the map worked at once, and gave the picture that led to the best shape so
+far: not a place, but a lack of a place.
+- **The neck** (769): our plane doesn't end at the throat. It bends round and runs on as position n's, and the bulk's
+  own magnetic lines hold it open. Nothing in it is below nought, it weighs a ten-millionth of the README, and no
+  small shake grows. A second reader confirmed that.
+- **What it owes:** a field that keeps the two planes apart and the bulk between them unbent, how it opens, how it
+  shuts while its lines are in it, what makes it one-way (772), and what keeps charged matter from running through
+  (386). Above all, position n's plane would lie beside ours always, where you have it so only while the corridor
+  exists (126), and as whatever we choose (693).
+- **It rests on a reading of yours that you haven't confirmed:** that two universes may each draw on the bulk's one
+  gravity and still count as each having its own (771, beside 685).
+- **The coin** (758) needs no wider throat than the README, if it goes over in turns (760, 162). Round it can be
+  steady, and dented it runs off unless it is nearly shut.
+- **Your hypothesis, that quantum gravity supplies it** (767), has the right size and nobody has the right sign. It
+  isn't shut.
+- **The return** (773) is there in the sums: turn the lines, or write the README in the other hand.
+- **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
+  22 rows would need other words (`THEOREM-760.md`).
+
+**Where it stood, at items 755 to 759 (what lets the README out at position n, white holes, the corridor as one coin
 with two sides, thick walls that cross).** You asked how and why position n's mouth lets the README out, took gravity
 as the shape of space, kept the light cone for the README only, asked for the map to be audited and white holes to be
 studied like black ones, and then put us right: our black mouth and their white one are the two sides of one coin.
@@ -3795,6 +3815,67 @@ helpers. A skeptic read it twice.
   source.
 - **728's gap was answered in part at 687** (J6, J7): the bounce joins two worlds whatever their gravity, bend or
   size, by a map of their states. That map is M's 689.
+
+**Item 774: the paper on falling into an Einstein-Rosen bridge** (`POPLAWSKI-774.md`; `poplawski_774.py` 9):
+- **M-READ-POPLAWSKI (774).** Read whole. The far side is the near side's picture under r → r_g²/16r (exact). The turn
+  is a kick, −4 M c² in four dimensions and −4 E in five on the README's ray (exact). A clock that turns round and a
+  join of no length take the source away and leave the turn unexplained.
+
+**Items 772 and 773: nothing looks back; the return with the direction turned** (`ONEWAY-772.md`, `CHECK-772.md`;
+`oneway_772.py` 17, `check_772.py` 12):
+- **M-NOTHING-LOOKS-BACK, M-N-HAS-ITS-OWN (772), M-RETURN-TURNS-THE-DIRECTION (773).**
+  Carried as M's.
+- **Still, no face, nothing swallowed: all shares over add up to all shares back** (exact). A README in one hand of
+  the lines, with both signs of charge in balance, can't turn round where it has no rest mass (exact).
+- **A finite net of corridors at rest with like clocks is safe if and only if one shared time rises along each**
+  (exact): 97.
+
+**Items 768 to 771: the centre between the poles, and a lack of a place** (`POLES-768.md`, `CENTRE-768.md`,
+`LACK-769.md`, `CHECK-769.md`; `poles_768.py` 13, `centre_768.py` 16, `lack_769.py` 17, `check_769.py` 16):
+- **M-CENTRE-BETWEEN-POLES, M-AXIS-FROM-BOTH (768), M-LACK-OF-A-PLACE (769), M-AS-LIGHT-NOT-LIGHT,
+  M-STRETCH-IS-PROBABILITY, M-ANTIPLACE (770), M-OWN-GRAVITY-FROM-THE-BULK (771).** Carried as M's.
+- **The neck with lines by 676's law:** still from b = 1 up to some 1.4, gap 3.7 to 4.5 radii, bill 10.98 (1 + 3b²) in
+  push × a³ (exact form), every ray nought or more (exact). Two like sheets with an unbent strip stand still at any
+  gap (exact).
+- **Against it:** one bulk constant on both sides gives pushes 2 and 0 and no still pair (exact); one gap serves
+  READMEs within some 1.5 times in energy; tracks without lobes let rest mass through (exact on Dirac's law); a rim of
+  10.98 (b − 1)³. The gap and the unbent strip are one condition; a field at −v and +v on the two sheets meets it,
+  with e^(4A) = cos(wy) and w² = 8κ²V₀/3 (exact, `gap_769.py` 12), and its value turns on the throat.
+
+**Item 767: the turned sign, the studied objects, and quantum gravity as the holder** (`PRIMORDIAL-767.md`,
+`QUANTUM-767.md`, `LEAK-767.md`, `DIMS-767.md`, `STUDIED-767.md`; `primordial_767.py` 12, `quantum_767.py` 16,
+`leak_767.py` 16, `dims_767.py` 21, `studied_767.py` 10):
+- **M-LINE-READS-TURNED, M-KEEP-AND-SAY-WHY, M-PRIMORDIAL-HOLDS (a hypothesis) (767).**
+  Carried as M's. QB keeps its sentence, with a dated note.
+- **A skin with its own bend term L** (exact): a = L/(q₁ + q₂), rate² = 4/(1 − 2q₁q₂), L of 1 to 16 smallest lengths.
+  Round nothing it weighs −(2aL + L²) E.
+- **The bubble** (exact): ds² = −dt² + f dχ² + dr²/f + r²dΩ₂, f = 1 − a/r, planes 2πa apart, bulk empty, light on the
+  plane at −a/r³. Bare, e-fold in 1.14 clocks.
+- **Gravity alone passes no light** of ours through a round, empty, untwisted throat (exact, two proofs with their
+  premises).
+
+**Items 764 to 766: the charge at position n, the throat in the bulk, one corridor at a time** (`CHECK-772.md`,
+`AMOUNT-760.md`):
+- **M-THROAT-TO-CYPHER, M-CHARGE-MAY-COME-OUT (764), M-CORRIDOR-IS-IN-THE-BULK (765), M-SECOND-WAY-IS-THE-BULK,
+  M-ONE-CORRIDOR-PER-PAIR (766).** Carried as M's. The throat's laws as one statement: `THROAT-LAWS-764.md` (60 laws, 75
+  conditions, eleven shapes; the cypher program unchanged, replayed). If position n's gravity is held apart and the
+  bulk's law is Einstein's, nothing known but 767's quantum part can hold a throat (logic over the laws listed).
+
+**Item 761: the 119 open questions** (thirteen pages `OPEN-...-761.md` with `open_*_761.py`; `CHECK-761.md`,
+`check_761.py` 19):
+- **M-ALL-OPEN-TO-AGENTS (a direction) (761).** 13 answered, 65 narrowed, 13 ruled, 11 open, 11 M's, 1 fallen
+  away, 5 closed here. No row changes.
+
+**Item 760: what holds the throat; wider only if demanded** (`HOLDER-760.md`; `steady_760.py` 11, `theorem_760.py` 15,
+`amount_760.py` 17, `skin_760.py` 10, `check_760_width.py` 12, `check_760_amount.py` 13, `check_760_steady.py` 19,
+each with as many mutants):
+- **M-LOOK-FOR-THE-HOLDER, M-THROAT-WIDER-IF-DEMANDED, M-MAGNETISM-IS-THE-CORRIDORS (760).** Carried as M's. No row
+  and no status changes. 99 rows, 44 proved.
+- **A thin round holder** (exact): at rest its push is a third of its density without lines, and never steady for a
+  stiffness from 0 to 1. With lines Q it is steady round. With l = 1 to 4 dents it grows by 0.05 to 0.45 a clock while
+  the gates are open (computed twice), as the ninth power of the gate by the far clock.
+- **Two bills:** the holder's own, −2a²(q₁ + q₂) E, and the one on each ray, 4a² E. The first falls to 2e-9 to 2e-8 E
+  with the breath, the second doesn't fall (exact).
 
 **Item 759: does the shape of 638 ask matter for a tension along the hidden directions** (`TENSION-759.md`;
 `tension_759.py` 9/9, mutants 9/9):

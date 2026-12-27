@@ -1,0 +1,1577 @@
+{
+ "shapes": {
+  "thin coin, lines": {
+   "stand": {
+    "SIZE": "holds",
+    "D33": "holds",
+    "D22": "needs D41+D88",
+    "D50": "fails",
+    "D51": "holds",
+    "D53": "holds",
+    "D54": "holds",
+    "D62": "holds",
+    "D64": "holds",
+    "D66": "not worked",
+    "D70": "needs D72",
+    "D71": "holds",
+    "D73": "holds",
+    "D74": "needs D79",
+    "D75": "not worked",
+    "D76": "fails",
+    "D78": "needs D93",
+    "D81": "needs D82",
+    "D83": "holds",
+    "D84": "fails"
+   },
+   "needed_anyway": [
+    [
+     "D30",
+     "D36",
+     "D52",
+     "D80",
+     "D89"
+    ]
+   ],
+   "bills": [
+    {
+     "fails": [
+      "D50",
+      "D76",
+      "D84"
+     ],
+     "finds": [
+      "D36",
+      "D41",
+      "D52",
+      "D67",
+      "D72",
+      "D79",
+      "D80",
+      "D82",
+      "D88",
+      "D89",
+      "D93"
+     ],
+     "not_worked": [
+      "D66",
+      "D75"
+     ],
+     "profile": [
+      0,
+      3,
+      3,
+      3,
+      5,
+      2
+     ]
+    },
+    {
+     "fails": [
+      "D22",
+      "D50",
+      "D76",
+      "D84"
+     ],
+     "finds": [
+      "D30",
+      "D36",
+      "D52",
+      "D72",
+      "D79",
+      "D80",
+      "D82",
+      "D89",
+      "D93"
+     ],
+     "not_worked": [
+      "D66",
+      "D75"
+     ],
+     "profile": [
+      0,
+      4,
+      2,
+      2,
+      5,
+      2
+     ]
+    }
+   ],
+   "laws_that_apply": 14,
+   "laws_that_dont": 38
+  },
+  "nearly shut coin": {
+   "stand": {
+    "SIZE": "holds",
+    "D33": "holds",
+    "D22": "needs D88",
+    "D50": "fails",
+    "D51": "holds",
+    "D53": "holds",
+    "D54": "fails",
+    "D62": "holds",
+    "D64": "holds",
+    "D66": "not worked",
+    "D70": "fails",
+    "D71": "fails",
+    "D73": "needs D92",
+    "D74": "needs D79",
+    "D75": "not worked",
+    "D76": "fails",
+    "D78": "needs D93",
+    "D81": "needs D82",
+    "D83": "holds",
+    "D84": "fails"
+   },
+   "needed_anyway": [
+    [
+     "D30",
+     "D36",
+     "D42",
+     "D46",
+     "D52",
+     "D80",
+     "D86",
+     "D94"
+    ],
+    [
+     "D30",
+     "D36",
+     "D42",
+     "D52",
+     "D80",
+     "D86",
+     "D89",
+     "D94"
+    ],
+    [
+     "D36",
+     "D42",
+     "D46",
+     "D52",
+     "D80",
+     "D86",
+     "D88",
+     "D94"
+    ],
+    [
+     "D36",
+     "D42",
+     "D52",
+     "D80",
+     "D86",
+     "D88",
+     "D89",
+     "D94"
+    ]
+   ],
+   "bills": [
+    {
+     "fails": [
+      "D50",
+      "D54",
+      "D70",
+      "D71",
+      "D76",
+      "D84"
+     ],
+     "finds": [
+      "D36",
+      "D42",
+      "D46",
+      "D52",
+      "D79",
+      "D80",
+      "D82",
+      "D86",
+      "D88",
+      "D92",
+      "D93",
+      "D94"
+     ],
+     "not_worked": [
+      "D66",
+      "D75"
+     ],
+     "profile": [
+      1,
+      5,
+      1,
+      1,
+      10,
+      2
+     ]
+    }
+   ],
+   "laws_that_apply": 17,
+   "laws_that_dont": 35
+  },
+  "thick holder": {
+   "stand": {
+    "SIZE": "holds",
+    "D33": "holds",
+    "D22": "needs D41+D88",
+    "D50": "fails",
+    "D51": "holds",
+    "D53": "holds",
+    "D54": "holds",
+    "D62": "holds",
+    "D64": "holds",
+    "D66": "not worked",
+    "D70": "needs D72",
+    "D71": "holds",
+    "D73": "holds",
+    "D74": "needs D79",
+    "D75": "not worked",
+    "D76": "fails",
+    "D78": "needs D93",
+    "D81": "needs D82",
+    "D83": "holds",
+    "D84": "fails"
+   },
+   "needed_anyway": [
+    [
+     "D30",
+     "D36",
+     "D52",
+     "D80",
+     "D89"
+    ]
+   ],
+   "bills": [
+    {
+     "fails": [
+      "D50",
+      "D76",
+      "D84"
+     ],
+     "finds": [
+      "D36",
+      "D41",
+      "D52",
+      "D67",
+      "D72",
+      "D79",
+      "D80",
+      "D82",
+      "D88",
+      "D89",
+      "D93"
+     ],
+     "not_worked": [
+      "D66",
+      "D75"
+     ],
+     "profile": [
+      0,
+      3,
+      3,
+      3,
+      5,
+      2
+     ]
+    },
+    {
+     "fails": [
+      "D22",
+      "D50",
+      "D76",
+      "D84"
+     ],
+     "finds": [
+      "D30",
+      "D36",
+      "D52",
+      "D72",
+      "D79",
+      "D80",
+      "D82",
+      "D89",
+      "D93"
+     ],
+     "not_worked": [
+      "D66",
+      "D75"
+     ],
+     "profile": [
+      0,
+      4,
+      2,
+      2,
+      5,
+      2
+     ]
+    }
+   ],
+   "laws_that_apply": 14,
+   "laws_that_dont": 38
+  },
+  "skin, open": {
+   "stand": {
+    "SIZE": "holds",
+    "D33": "holds",
+    "D22": "holds",
+    "D50": "fails",
+    "D51": "holds",
+    "D53": "holds",
+    "D54": "holds",
+    "D62": "holds",
+    "D64": "holds",
+    "D66": "needs D67",
+    "D70": "needs D72",
+    "D71": "holds",
+    "D73": "holds",
+    "D74": "needs D79",
+    "D75": "not worked",
+    "D76": "fails",
+    "D78": "needs D93",
+    "D81": "needs D82",
+    "D83": "holds",
+    "D84": "fails"
+   },
+   "needed_anyway": [
+    [
+     "D36",
+     "D38",
+     "D39",
+     "D41",
+     "D52",
+     "D80",
+     "D88",
+     "D89"
+    ]
+   ],
+   "bills": [
+    {
+     "fails": [
+      "D50",
+      "D76",
+      "D84"
+     ],
+     "finds": [
+      "D36",
+      "D38",
+      "D39",
+      "D41",
+      "D52",
+      "D67",
+      "D72",
+      "D79",
+      "D80",
+      "D82",
+      "D88",
+      "D89",
+      "D93"
+     ],
+     "not_worked": [
+      "D75"
+     ],
+     "profile": [
+      0,
+      3,
+      5,
+      3,
+      5,
+      1
+     ]
+    }
+   ],
+   "laws_that_apply": 18,
+   "laws_that_dont": 35
+  },
+  "skin, nearly shut": {
+   "stand": {
+    "SIZE": "holds",
+    "D33": "holds",
+    "D22": "holds",
+    "D50": "fails",
+    "D51": "holds",
+    "D53": "holds",
+    "D54": "fails",
+    "D62": "holds",
+    "D64": "holds",
+    "D66": "not worked",
+    "D70": "fails",
+    "D71": "fails",
+    "D73": "needs D92",
+    "D74": "needs D79",
+    "D75": "not worked",
+    "D76": "fails",
+    "D78": "needs D93",
+    "D81": "needs D82",
+    "D83": "holds",
+    "D84": "fails"
+   },
+   "needed_anyway": [
+    [
+     "D36",
+     "D38",
+     "D39",
+     "D42",
+     "D46",
+     "D52",
+     "D80",
+     "D86",
+     "D88",
+     "D94"
+    ],
+    [
+     "D36",
+     "D38",
+     "D39",
+     "D42",
+     "D52",
+     "D80",
+     "D86",
+     "D88",
+     "D89",
+     "D94"
+    ]
+   ],
+   "bills": [
+    {
+     "fails": [
+      "D50",
+      "D54",
+      "D70",
+      "D71",
+      "D76",
+      "D84"
+     ],
+     "finds": [
+      "D36",
+      "D38",
+      "D39",
+      "D42",
+      "D46",
+      "D52",
+      "D79",
+      "D80",
+      "D82",
+      "D86",
+      "D88",
+      "D92",
+      "D93",
+      "D94"
+     ],
+     "not_worked": [
+      "D66",
+      "D75"
+     ],
+     "profile": [
+      1,
+      5,
+      3,
+      1,
+      10,
+      2
+     ]
+    }
+   ],
+   "laws_that_apply": 20,
+   "laws_that_dont": 32
+  },
+  "bubble, bare": {
+   "stand": {
+    "SIZE": "fails",
+    "D33": "fails",
+    "D22": "holds",
+    "D50": "fails",
+    "D51": "holds",
+    "D53": "holds",
+    "D54": "holds",
+    "D62": "needs D61",
+    "D64": "needs D95",
+    "D66": "fails",
+    "D70": "needs D72",
+    "D71": "holds",
+    "D73": "holds",
+    "D74": "needs D79",
+    "D75": "not worked",
+    "D76": "holds",
+    "D78": "needs D93",
+    "D81": "not worked",
+    "D83": "holds",
+    "D84": "fails"
+   },
+   "needed_anyway": [
+    [
+     "D43",
+     "D48",
+     "D80",
+     "D89"
+    ]
+   ],
+   "bills": [
+    {
+     "fails": [
+      "SIZE",
+      "D33",
+      "D50",
+      "D66",
+      "D84"
+     ],
+     "finds": [
+      "D43",
+      "D48",
+      "D61",
+      "D72",
+      "D79",
+      "D80",
+      "D89",
+      "D93",
+      "D95"
+     ],
+     "not_worked": [
+      "D75",
+      "D81"
+     ],
+     "profile": [
+      3,
+      3,
+      1,
+      2,
+      5,
+      2
+     ]
+    }
+   ],
+   "laws_that_apply": 11,
+   "laws_that_dont": 43
+  },
+  "bubble, lines": {
+   "stand": {
+    "SIZE": "holds",
+    "D33": "holds",
+    "D22": "holds",
+    "D50": "fails",
+    "D51": "holds",
+    "D53": "holds",
+    "D54": "holds",
+    "D62": "needs D61",
+    "D64": "needs D95",
+    "D66": "holds",
+    "D70": "needs D72",
+    "D71": "holds",
+    "D73": "holds",
+    "D74": "needs D79",
+    "D75": "not worked",
+    "D76": "holds",
+    "D78": "needs D93",
+    "D81": "needs D82",
+    "D83": "holds",
+    "D84": "fails"
+   },
+   "needed_anyway": [
+    [
+     "D36",
+     "D43",
+     "D48",
+     "D80"
+    ]
+   ],
+   "bills": [
+    {
+     "fails": [
+      "D50",
+      "D84"
+     ],
+     "finds": [
+      "D36",
+      "D43",
+      "D48",
+      "D61",
+      "D72",
+      "D79",
+      "D80",
+      "D82",
+      "D93",
+      "D95"
+     ],
+     "not_worked": [
+      "D75"
+     ],
+     "profile": [
+      0,
+      3,
+      0,
+      3,
+      6,
+      1
+     ]
+    }
+   ],
+   "laws_that_apply": 13,
+   "laws_that_dont": 40
+  },
+  "neck, 676's lines": {
+   "stand": {
+    "SIZE": "holds",
+    "D33": "holds",
+    "D22": "holds",
+    "D50": "holds",
+    "D51": "holds",
+    "D53": "holds",
+    "D54": "holds",
+    "D62": "needs D61",
+    "D64": "needs D95",
+    "D66": "needs D67",
+    "D70": "needs D72",
+    "D71": "holds",
+    "D73": "needs D92",
+    "D74": "needs D79",
+    "D75": "holds",
+    "D76": "holds",
+    "D78": "needs D93",
+    "D81": "needs D82",
+    "D83": "holds",
+    "D84": "fails"
+   },
+   "needed_anyway": [
+    [
+     "D42",
+     "D43",
+     "D44",
+     "D45",
+     "D80"
+    ]
+   ],
+   "bills": [
+    {
+     "fails": [
+      "D84"
+     ],
+     "finds": [
+      "D42",
+      "D43",
+      "D44",
+      "D45",
+      "D61",
+      "D67",
+      "D72",
+      "D79",
+      "D80",
+      "D82",
+      "D92",
+      "D93",
+      "D95"
+     ],
+     "not_worked": [],
+     "profile": [
+      0,
+      2,
+      1,
+      3,
+      8,
+      0
+     ]
+    }
+   ],
+   "laws_that_apply": 16,
+   "laws_that_dont": 34
+  },
+  "one-face bridge": {
+   "stand": {
+    "SIZE": "holds",
+    "D33": "fails",
+    "D22": "needs D41+D88",
+    "D50": "holds",
+    "D51": "holds",
+    "D53": "holds",
+    "D54": "holds",
+    "D62": "holds",
+    "D64": "holds",
+    "D66": "not worked",
+    "D70": "holds",
+    "D71": "holds",
+    "D73": "holds",
+    "D74": "needs D79",
+    "D75": "holds",
+    "D76": "holds",
+    "D78": "needs D93",
+    "D81": "holds",
+    "D83": "not worked",
+    "D84": "fails"
+   },
+   "needed_anyway": [
+    [
+     "D30",
+     "D52",
+     "D80",
+     "D90"
+    ]
+   ],
+   "bills": [
+    {
+     "fails": [
+      "D33",
+      "D84"
+     ],
+     "finds": [
+      "D41",
+      "D52",
+      "D67",
+      "D79",
+      "D80",
+      "D88",
+      "D90",
+      "D93"
+     ],
+     "not_worked": [
+      "D66",
+      "D83"
+     ],
+     "profile": [
+      1,
+      1,
+      3,
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "fails": [
+      "D33",
+      "D22",
+      "D84"
+     ],
+     "finds": [
+      "D30",
+      "D52",
+      "D79",
+      "D80",
+      "D90",
+      "D93"
+     ],
+     "not_worked": [
+      "D66",
+      "D83"
+     ],
+     "profile": [
+      1,
+      2,
+      2,
+      0,
+      4,
+      2
+     ]
+    }
+   ],
+   "laws_that_apply": 11,
+   "laws_that_dont": 43
+  },
+  "bounce moved out": {
+   "stand": {
+    "SIZE": "holds",
+    "D33": "holds",
+    "D22": "holds",
+    "D50": "holds",
+    "D51": "holds",
+    "D53": "holds",
+    "D54": "holds",
+    "D62": "holds",
+    "D64": "holds",
+    "D66": "needs D67",
+    "D70": "needs D72",
+    "D71": "holds",
+    "D73": "holds",
+    "D74": "needs D79",
+    "D75": "not worked",
+    "D76": "not worked",
+    "D78": "needs D93",
+    "D81": "not worked",
+    "D83": "holds",
+    "D84": "fails"
+   },
+   "needed_anyway": [
+    [
+     "D41",
+     "D47",
+     "D49",
+     "D52",
+     "D80"
+    ]
+   ],
+   "bills": [
+    {
+     "fails": [
+      "D84"
+     ],
+     "finds": [
+      "D41",
+      "D47",
+      "D49",
+      "D52",
+      "D67",
+      "D72",
+      "D79",
+      "D80",
+      "D93"
+     ],
+     "not_worked": [
+      "D75",
+      "D76",
+      "D81"
+     ],
+     "profile": [
+      0,
+      1,
+      2,
+      2,
+      5,
+      3
+     ]
+    }
+   ],
+   "laws_that_apply": 10,
+   "laws_that_dont": 43
+  },
+  "gravity turned at n": {
+   "stand": {
+    "SIZE": "holds",
+    "D33": "holds",
+    "D22": "holds",
+    "D50": "fails",
+    "D51": "fails",
+    "D53": "fails",
+    "D54": "holds",
+    "D62": "holds",
+    "D64": "holds",
+    "D66": "not worked",
+    "D70": "needs D72",
+    "D71": "holds",
+    "D73": "holds",
+    "D74": "needs D79",
+    "D75": "not worked",
+    "D76": "not worked",
+    "D78": "needs D93",
+    "D81": "needs D82",
+    "D83": "holds",
+    "D84": "fails"
+   },
+   "needed_anyway": [
+    [
+     "D36",
+     "D52",
+     "D80",
+     "D89"
+    ]
+   ],
+   "bills": [
+    {
+     "fails": [
+      "D50",
+      "D51",
+      "D53",
+      "D84"
+     ],
+     "finds": [
+      "D36",
+      "D52",
+      "D72",
+      "D79",
+      "D80",
+      "D82",
+      "D89",
+      "D93"
+     ],
+     "not_worked": [
+      "D66",
+      "D75",
+      "D76"
+     ],
+     "profile": [
+      0,
+      4,
+      1,
+      2,
+      5,
+      3
+     ]
+    }
+   ],
+   "laws_that_apply": 12,
+   "laws_that_dont": 40
+  }
+ },
+ "knob": {
+  "h=1, unworked=0": {
+   "one-face bridge": 9.0,
+   "bounce moved out": 10.0,
+   "bubble, lines": 12.0,
+   "gravity turned at n": 12.0,
+   "thin coin, lines": 13.0
+  },
+  "h=1, unworked=1": {
+   "one-face bridge": 11.0,
+   "bubble, lines": 13.0,
+   "bounce moved out": 13.0,
+   "neck, 676's lines": 14.0,
+   "thin coin, lines": 15.0
+  },
+  "h=1, unworked=h": {
+   "one-face bridge": 11.0,
+   "bubble, lines": 13.0,
+   "bounce moved out": 13.0,
+   "neck, 676's lines": 14.0,
+   "thin coin, lines": 15.0
+  },
+  "h=2, unworked=0": {
+   "one-face bridge": 13.0,
+   "bounce moved out": 13.5,
+   "bubble, lines": 15.0,
+   "gravity turned at n": 16.0,
+   "neck, 676's lines": 17.5
+  },
+  "h=2, unworked=1": {
+   "one-face bridge": 15.0,
+   "bubble, lines": 16.0,
+   "bounce moved out": 16.5,
+   "neck, 676's lines": 17.5,
+   "gravity turned at n": 19.0
+  },
+  "h=2, unworked=h": {
+   "bubble, lines": 17.0,
+   "one-face bridge": 17.0,
+   "neck, 676's lines": 17.5,
+   "bounce moved out": 19.5,
+   "thin coin, lines": 22.0
+  },
+  "h=3, unworked=0": {
+   "one-face bridge": 17.0,
+   "bounce moved out": 17.0,
+   "bubble, lines": 18.0,
+   "gravity turned at n": 20.0,
+   "neck, 676's lines": 21.0
+  },
+  "h=3, unworked=1": {
+   "bubble, lines": 19.0,
+   "one-face bridge": 19.0,
+   "bounce moved out": 20.0,
+   "neck, 676's lines": 21.0,
+   "gravity turned at n": 23.0
+  },
+  "h=3, unworked=h": {
+   "bubble, lines": 21.0,
+   "neck, 676's lines": 21.0,
+   "one-face bridge": 23.0,
+   "bounce moved out": 26.0,
+   "thin coin, lines": 29.0
+  },
+  "h=4, unworked=0": {
+   "bounce moved out": 20.5,
+   "bubble, lines": 21.0,
+   "one-face bridge": 21.0,
+   "gravity turned at n": 24.0,
+   "neck, 676's lines": 24.5
+  },
+  "h=4, unworked=1": {
+   "bubble, lines": 22.0,
+   "one-face bridge": 23.0,
+   "bounce moved out": 23.5,
+   "neck, 676's lines": 24.5,
+   "gravity turned at n": 27.0
+  },
+  "h=4, unworked=h": {
+   "neck, 676's lines": 24.5,
+   "bubble, lines": 25.0,
+   "one-face bridge": 29.0,
+   "bounce moved out": 32.5,
+   "thin coin, lines": 36.0
+  },
+  "h=6, unworked=0": {
+   "bubble, lines": 27.0,
+   "bounce moved out": 27.5,
+   "one-face bridge": 29.0,
+   "neck, 676's lines": 31.5,
+   "gravity turned at n": 32.0
+  },
+  "h=6, unworked=1": {
+   "bubble, lines": 28.0,
+   "bounce moved out": 30.5,
+   "one-face bridge": 31.0,
+   "neck, 676's lines": 31.5,
+   "gravity turned at n": 35.0
+  },
+  "h=6, unworked=h": {
+   "neck, 676's lines": 31.5,
+   "bubble, lines": 33.0,
+   "one-face bridge": 41.0,
+   "bounce moved out": 45.5,
+   "thin coin, lines": 50.0
+  },
+  "h=10, unworked=0": {
+   "bubble, lines": 39.0,
+   "bounce moved out": 41.5,
+   "one-face bridge": 45.0,
+   "neck, 676's lines": 45.5,
+   "gravity turned at n": 48.0
+  },
+  "h=10, unworked=1": {
+   "bubble, lines": 40.0,
+   "bounce moved out": 44.5,
+   "neck, 676's lines": 45.5,
+   "one-face bridge": 47.0,
+   "gravity turned at n": 51.0
+  },
+  "h=10, unworked=h": {
+   "neck, 676's lines": 45.5,
+   "bubble, lines": 49.0,
+   "one-face bridge": 65.0,
+   "bounce moved out": 71.5,
+   "thin coin, lines": 78.0
+  }
+ },
+ "miss": {
+  "neck, 676's lines": [
+   5,
+   "15,800 lines where 5e7 to 2e9 are asked",
+   "LACK-769.md 2; HOLD-736.md 2"
+  ],
+  "bubble, lines": [
+   10,
+   "at measured gravity it weighs 5e7 or 3e10 E",
+   "LEAK-767.md 0.6"
+  ],
+  "bounce moved out": [
+   17,
+   "its place is 7e16 off natural",
+   "QUANTUM-767.md 6"
+  ],
+  "nearly shut coin": [
+   19,
+   "our lines are 2e-19 of what it asks",
+   "THEOREM-760.md 0.4"
+  ],
+  "skin, nearly shut": [
+   19,
+   "its pull has to be 6e-20 to 8e-19 of a natural one",
+   "SKIN-760.md 0.3"
+  ],
+  "one-face bridge": [
+   24,
+   "its white door lasts 64 clocks",
+   "ONEWAY-772.md 3"
+  ],
+  "gravity turned at n": [
+   24,
+   "dented, it runs off in 6 to 10 clocks",
+   "CHECK-760-STEADY.md 2 g"
+  ],
+  "thin coin, lines": [
+   25,
+   "dented, it runs off in 2 to 4 clocks",
+   "STEADY-760.md 0.1"
+  ],
+  "thick holder": [
+   25,
+   "dented, it runs off in some 4 clocks",
+   "STEADY-760.md 4"
+  ],
+  "skin, open": [
+   25,
+   "dented, it runs off in 2 to 20 clocks",
+   "CHECK-760-STEADY.md 1.1"
+  ],
+  "bubble, bare": [
+   25,
+   "it runs off in 1.14 clocks",
+   "LEAK-767.md 0.1"
+  ]
+ },
+ "neck_left_free": [
+  40,
+  "the strip's bend, if nothing sees to it, has to be nought to 1 part in 1e40 or 1e48",
+  "CHECK-769 0.1"
+ ],
+ "jiggle": {
+  "one-face bridge": 0.58,
+  "bubble, lines": 0.23,
+  "neck, 676's lines": 0.11,
+  "bounce moved out": 0.08,
+  "gravity turned at n": 0.0
+ },
+ "touch": {
+  "D30": {},
+  "D38": {
+   "skin, open": "can't stand",
+   "skin, nearly shut": "can't stand"
+  },
+  "D39": {
+   "skin, open": "can't stand",
+   "skin, nearly shut": "can't stand"
+  },
+  "D41": {
+   "thin coin, lines": "loses D22",
+   "thick holder": "loses D22",
+   "skin, open": "can't stand",
+   "one-face bridge": "loses D22",
+   "bounce moved out": "can't stand"
+  },
+  "D44": {
+   "neck, 676's lines": "can't stand"
+  },
+  "D47": {
+   "bounce moved out": "can't stand"
+  },
+  "D88": {
+   "thin coin, lines": "loses D22",
+   "nearly shut coin": "loses D22",
+   "thick holder": "loses D22",
+   "skin, open": "can't stand",
+   "skin, nearly shut": "can't stand",
+   "one-face bridge": "loses D22"
+  },
+  "D89": {
+   "thin coin, lines": "can't stand",
+   "thick holder": "can't stand",
+   "skin, open": "can't stand",
+   "bubble, bare": "can't stand",
+   "gravity turned at n": "can't stand"
+  },
+  "D90": {
+   "one-face bridge": "can't stand"
+  },
+  "D36": {
+   "thin coin, lines": "can't stand",
+   "nearly shut coin": "can't stand",
+   "thick holder": "can't stand",
+   "skin, open": "can't stand",
+   "skin, nearly shut": "can't stand",
+   "bubble, lines": "can't stand",
+   "gravity turned at n": "can't stand"
+  },
+  "D43": {
+   "bubble, bare": "can't stand",
+   "bubble, lines": "can't stand",
+   "neck, 676's lines": "can't stand"
+  },
+  "D67": {
+   "thin coin, lines": "loses a bill of quantum gravity's (767)",
+   "thick holder": "loses a bill of quantum gravity's (767)",
+   "skin, open": "loses D66",
+   "neck, 676's lines": "loses D66",
+   "one-face bridge": "loses a bill of quantum gravity's (767)",
+   "bounce moved out": "loses D66"
+  },
+  "D72": {
+   "thin coin, lines": "loses D70",
+   "thick holder": "loses D70",
+   "skin, open": "loses D70",
+   "bubble, bare": "loses D70",
+   "bubble, lines": "loses D70",
+   "neck, 676's lines": "loses D70",
+   "bounce moved out": "loses D70",
+   "gravity turned at n": "loses D70"
+  },
+  "D42": {
+   "nearly shut coin": "can't stand",
+   "skin, nearly shut": "can't stand",
+   "neck, 676's lines": "can't stand"
+  },
+  "D45": {
+   "neck, 676's lines": "can't stand"
+  },
+  "D46": {
+   "nearly shut coin": "loses a bill of quantum gravity's (767)",
+   "skin, nearly shut": "loses a bill of quantum gravity's (767)"
+  },
+  "D48": {
+   "bubble, bare": "can't stand",
+   "bubble, lines": "can't stand"
+  },
+  "D49": {
+   "bounce moved out": "can't stand"
+  },
+  "D52": {
+   "thin coin, lines": "can't stand",
+   "nearly shut coin": "can't stand",
+   "thick holder": "can't stand",
+   "skin, open": "can't stand",
+   "skin, nearly shut": "can't stand",
+   "one-face bridge": "can't stand",
+   "bounce moved out": "can't stand",
+   "gravity turned at n": "can't stand"
+  },
+  "D79": {
+   "thin coin, lines": "loses D74",
+   "nearly shut coin": "loses D74",
+   "thick holder": "loses D74",
+   "skin, open": "loses D74",
+   "skin, nearly shut": "loses D74",
+   "bubble, bare": "loses D74",
+   "bubble, lines": "loses D74",
+   "neck, 676's lines": "loses D74",
+   "one-face bridge": "loses D74",
+   "bounce moved out": "loses D74",
+   "gravity turned at n": "loses D74"
+  },
+  "D80": {
+   "thin coin, lines": "can't stand",
+   "nearly shut coin": "can't stand",
+   "thick holder": "can't stand",
+   "skin, open": "can't stand",
+   "skin, nearly shut": "can't stand",
+   "bubble, bare": "can't stand",
+   "bubble, lines": "can't stand",
+   "neck, 676's lines": "can't stand",
+   "one-face bridge": "can't stand",
+   "bounce moved out": "can't stand",
+   "gravity turned at n": "can't stand"
+  },
+  "D82": {
+   "thin coin, lines": "loses D81",
+   "nearly shut coin": "loses D81",
+   "thick holder": "loses D81",
+   "skin, open": "loses D81",
+   "skin, nearly shut": "loses D81",
+   "bubble, lines": "loses D81",
+   "neck, 676's lines": "loses D81",
+   "gravity turned at n": "loses D81"
+  },
+  "D86": {
+   "nearly shut coin": "can't stand",
+   "skin, nearly shut": "can't stand"
+  },
+  "D92": {
+   "nearly shut coin": "loses D73",
+   "skin, nearly shut": "loses D73",
+   "neck, 676's lines": "loses D73"
+  },
+  "D93": {
+   "thin coin, lines": "loses D78",
+   "nearly shut coin": "loses D78",
+   "thick holder": "loses D78",
+   "skin, open": "loses D78",
+   "skin, nearly shut": "loses D78",
+   "bubble, bare": "loses D78",
+   "bubble, lines": "loses D78",
+   "neck, 676's lines": "loses D78",
+   "one-face bridge": "loses D78",
+   "bounce moved out": "loses D78",
+   "gravity turned at n": "loses D78"
+  },
+  "D94": {
+   "nearly shut coin": "can't stand",
+   "skin, nearly shut": "can't stand"
+  },
+  "D95": {
+   "bubble, bare": "loses D64",
+   "bubble, lines": "loses D64",
+   "neck, 676's lines": "loses D64"
+  },
+  "D61": {
+   "bubble, bare": "loses D62",
+   "bubble, lines": "loses D62",
+   "neck, 676's lines": "loses D62"
+  }
+ },
+ "knots": [
+  {
+   "kind": "any throat",
+   "wants": [
+    "D84"
+   ],
+   "untied_by": [
+    "nothing"
+   ]
+  },
+  {
+   "kind": "any throat",
+   "wants": [
+    "D33",
+    "D50",
+    "D60"
+   ],
+   "untied_by": [
+    "D41",
+    "D47",
+    "D49",
+    "D88 or D47"
+   ]
+  },
+  {
+   "kind": "any throat",
+   "wants": [
+    "D33",
+    "D50",
+    "D66"
+   ],
+   "untied_by": [
+    "D67"
+   ]
+  },
+  {
+   "kind": "any throat",
+   "wants": [
+    "D33",
+    "D70"
+   ],
+   "untied_by": [
+    "D72"
+   ]
+  },
+  {
+   "kind": "any throat",
+   "wants": [
+    "D60"
+   ],
+   "untied_by": [
+    "D52"
+   ]
+  },
+  {
+   "kind": "any throat",
+   "wants": [
+    "D74"
+   ],
+   "untied_by": [
+    "D79"
+   ]
+  },
+  {
+   "kind": "any throat",
+   "wants": [],
+   "untied_by": [
+    "D80"
+   ]
+  },
+  {
+   "kind": "any throat",
+   "wants": [
+    "D78"
+   ],
+   "untied_by": [
+    "D93"
+   ]
+  },
+  {
+   "kind": "any throat",
+   "wants": [
+    "D22",
+    "D53",
+    "D60"
+   ],
+   "untied_by": [
+    "D88 or D47"
+   ]
+  },
+  {
+   "kind": "any throat",
+   "wants": [
+    "D22",
+    "D33",
+    "D51",
+    "D60"
+   ],
+   "untied_by": [
+    "D88 or D47"
+   ]
+  },
+  {
+   "kind": "two far ends",
+   "wants": [
+    "D84"
+   ],
+   "untied_by": [
+    "nothing"
+   ]
+  },
+  {
+   "kind": "two far ends",
+   "wants": [
+    "D33",
+    "D50"
+   ],
+   "untied_by": [
+    "D41",
+    "D47",
+    "D49",
+    "D88 or D47"
+   ]
+  },
+  {
+   "kind": "two far ends",
+   "wants": [
+    "D33",
+    "D50",
+    "D66"
+   ],
+   "untied_by": [
+    "D67"
+   ]
+  },
+  {
+   "kind": "two far ends",
+   "wants": [
+    "D33",
+    "D70"
+   ],
+   "untied_by": [
+    "D72"
+   ]
+  },
+  {
+   "kind": "two far ends",
+   "wants": [],
+   "untied_by": [
+    "D52",
+    "D80"
+   ]
+  },
+  {
+   "kind": "two far ends",
+   "wants": [
+    "D74"
+   ],
+   "untied_by": [
+    "D79"
+   ]
+  },
+  {
+   "kind": "two far ends",
+   "wants": [
+    "D78"
+   ],
+   "untied_by": [
+    "D93"
+   ]
+  },
+  {
+   "kind": "two far ends",
+   "wants": [
+    "D22",
+    "D53"
+   ],
+   "untied_by": [
+    "D88 or D47"
+   ]
+  },
+  {
+   "kind": "two far ends",
+   "wants": [
+    "D22",
+    "D33",
+    "D51"
+   ],
+   "untied_by": [
+    "D88 or D47"
+   ]
+  },
+  {
+   "kind": "two planes in one strip",
+   "wants": [
+    "D84"
+   ],
+   "untied_by": [
+    "nothing"
+   ]
+  },
+  {
+   "kind": "two planes in one strip",
+   "wants": [
+    "D50"
+   ],
+   "untied_by": [
+    "D44"
+   ]
+  },
+  {
+   "kind": "two planes in one strip",
+   "wants": [],
+   "untied_by": [
+    "D43",
+    "D80"
+   ]
+  },
+  {
+   "kind": "two planes in one strip",
+   "wants": [
+    "D33",
+    "D50",
+    "D66"
+   ],
+   "untied_by": [
+    "D67"
+   ]
+  },
+  {
+   "kind": "two planes in one strip",
+   "wants": [
+    "D70"
+   ],
+   "untied_by": [
+    "D72"
+   ]
+  },
+  {
+   "kind": "two planes in one strip",
+   "wants": [
+    "D33",
+    "D50"
+   ],
+   "untied_by": [
+    "D42",
+    "D45"
+   ]
+  },
+  {
+   "kind": "two planes in one strip",
+   "wants": [
+    "D74"
+   ],
+   "untied_by": [
+    "D79"
+   ]
+  },
+  {
+   "kind": "two planes in one strip",
+   "wants": [
+    "D33",
+    "D81"
+   ],
+   "untied_by": [
+    "D82"
+   ]
+  },
+  {
+   "kind": "two planes in one strip",
+   "wants": [
+    "D33",
+    "D50",
+    "D73"
+   ],
+   "untied_by": [
+    "D92"
+   ]
+  },
+  {
+   "kind": "two planes in one strip",
+   "wants": [
+    "D78"
+   ],
+   "untied_by": [
+    "D93"
+   ]
+  },
+  {
+   "kind": "two planes in one strip",
+   "wants": [
+    "D64"
+   ],
+   "untied_by": [
+    "D95"
+   ]
+  },
+  {
+   "kind": "two planes in one strip",
+   "wants": [
+    "D62"
+   ],
+   "untied_by": [
+    "D61"
+   ]
+  }
+ ]
+}

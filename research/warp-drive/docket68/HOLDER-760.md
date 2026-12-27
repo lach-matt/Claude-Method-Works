@@ -89,9 +89,22 @@ by you already or since, 11 stand as they were, 1 fell away, and 11 are yours to
 `STUDIED-767.md` has every object, with why it is or isn't used and what would bring it back. Row QB keeps its sentence
 on unlike pushes, with a note.
 
-## 6. Next
+## 6. The throat's laws, put to the cypher program (764)
+`THROAT-LAWS-764.md`, with `throat-laws-2026-12-27/`: 60 laws, 75 conditions, eleven shapes. The program finds no law
+that we lack, and as at 744 its silence says next to nothing. Plain logic says more:
+- **No shape meets every word of yours.** All eleven owe what opens the way, what tells the README from light itself,
+  and a reason in the law for one corridor at a time.
+- **By a count of debts the one-face bridge of 774 asks least. By how far off the debts are, the neck does.** I'd trust
+  the amounts more: the bridge's door would have to stand 1e24 times longer than we can make it.
+- **Where your 767 belongs.** If position n's gravity is held apart from ours, and the bulk's law is Einstein's, quantum
+  gravity *has* to hold the throat, since we know of nothing else. If the two draw on one gravity, it isn't needed there.
+- **Two of your older words meet the neck and weren't named on its page:** 427 (every push reachable), since one sheet
+  has one push, and "held whole" (163, 432), which the board reads by your 724, 740 and 752: whole as one superposition.
+
+## 7. Next
 1. Whether the two planes can come together only at the corridor and only while it exists, as you have it at 126, and
    not lie side by side everywhere.
-2. The throat's laws as one statement for the cypher program (764; in work).
+2. What lets a still, open way pass things one way only, without a face (772). By `THROAT-LAWS-764.md` it is the one law
+   that would settle most.
 3. How the neck opens, and how it shuts.
 4. Where the leak and the bulk's smallest length would meet (`PRIMORDIAL-767.md`), for your 767.

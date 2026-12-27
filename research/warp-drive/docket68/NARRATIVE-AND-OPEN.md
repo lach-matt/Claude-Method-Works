@@ -471,6 +471,17 @@ each carries. For each, what is missing is named, and so is what would supply it
    of energy below nought, and still, since a thin one runs off within a clock or so. Beside this, our plane and three
    thick walls can cross in an exact shape that holds still, and in the shape of 638 matter needs no tension of its
    own along the hidden directions.]*
+
+   *[Items 760 to 774 (`HOLDER-760.md` and the pages it names): M asks what holds the coin's throat open and still.
+   The throat may be wider only if the math demands it, and it doesn't. Magnetism is a part of the corridor, the
+   throat sits in the bulk, two places hold one corridor at a time, and nothing looks back from position n. M's
+   hypothesis is that quantum gravity supplies the energy below nought: the size it would take is natural, and no
+   known law gives the sign. At 769 M's "not a place, but a lack of a place" leads to the nearest shape so far, the
+   neck: our plane runs on through a tube as position n's, held open by 676's lines, with nothing below nought, and
+   steady against every small shake. Owed: a field that holds the gap, how it opens and shuts, what makes it one-way,
+   and what keeps charged matter out. And position n's plane would lie beside ours always, where 126 has it only while
+   the corridor exists. It rests on a reading of 771 that M hasn't confirmed. All 119 open questions of the map were
+   given to helpers.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

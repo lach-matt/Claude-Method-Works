@@ -1,0 +1,2772 @@
+[
+ {
+  "id": "H01",
+  "name": "A throat of the bulk has a bill",
+  "law": "Light that passes a sphere of the bulk with bulk on both sides goes in closing up and comes out opening, so on its way it has met energy below nought, at least 4 E for the README's size.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through",
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D20",
+   "D53"
+  ],
+  "gives": [
+   "D21"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "HOLD-736.md 1; CHECK-761.md 1.1",
+  "note": "Round, under Einstein's law. For other shapes deduced (W8)."
+ },
+ {
+  "id": "H02",
+  "name": "Three clocks tell one need",
+  "law": "By the throat's own clocks a nearly shut throat needs energy below nought only as its gate, by far clocks as the gate squared, and on each ray no less than before.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D13"
+  ],
+  "gives": [],
+  "asks": [],
+  "status": "exact",
+  "source": "AMOUNT-760.md 1; CHECK-760-AMOUNT.md 1",
+  "note": "What stands there pays the first bill, 2e-9 to 2e-8 E at the least."
+ },
+ {
+  "id": "H03",
+  "name": "The two gates keep one sum",
+  "law": "While the README goes over, its weight moves from position n's mouth to ours, and the two gates add up to the same: so position n's mouth has to have its weight beforehand.",
+  "places": [
+   "our mouth",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through",
+   "at the opening or the end"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D20"
+  ],
+  "gives": [
+   "D52"
+  ],
+  "asks": [
+   "D52"
+  ],
+  "status": "exact",
+  "source": "COIN-758.md 0.1, 0.6; AMOUNT-760.md 0.4",
+  "note": "Thin throat. With the breath it is 2 E at each mouth and E of light on hand."
+ },
+ {
+  "id": "H04",
+  "name": "Even energies pull no light",
+  "law": "Vacuum energy, dark energy, the measure term and a plane's push weigh as much as they pull along themselves, so light that runs along our plane gets exactly nothing from them.",
+  "places": [
+   "the inside or throat",
+   "our space"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through",
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "our space",
+    "our plane",
+    "while something goes through",
+    "energy and weight"
+   ]
+  ],
+  "needs": [],
+  "gives": [],
+  "asks": [],
+  "status": "exact",
+  "source": "PRIMORDIAL-767.md 0.2; HOLD-736.md 2; QUANTUM-767.md 0.5",
+  "note": "Empty space in a long cold throat gives light nothing either, and at the mouths the wrong sign (computed, QUANTUM-767.md 2)."
+ },
+ {
+  "id": "H05",
+  "name": "A quicker way frees the proofs",
+  "law": "If the bulk is a quicker way from mouth to mouth, the two hardest laws against a holder no longer bind, for quantum gravity or for other fields.",
+  "places": [
+   "our space",
+   "position n's space",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D87"
+  ],
+  "gives": [],
+  "asks": [],
+  "status": "estimate",
+  "source": "AMOUNT-760.md 4; CHECK-760-STEADY.md 1.7",
+  "note": "Deduced."
+ },
+ {
+  "id": "H06",
+  "name": "Wall's rule",
+  "law": "The last light's area and the bits outside it, added, never fall.",
+  "places": [
+   "our space",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "bits and sharing",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "while something goes through",
+    "bits and sharing"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D20",
+   "not D87"
+  ],
+  "gives": [],
+  "asks": [],
+  "status": "named, not shown",
+  "source": "HOLD-736.md 4; AMOUNT-760.md 4",
+  "note": "If it always holds, no README crosses between two far ends by any tunnel with no quicker way round."
+ },
+ {
+  "id": "H07",
+  "name": "Natural numbers are too small",
+  "law": "In a throat with wide gates quantum gravity at its natural strength is 1e17 to 1e18 times too weak to hold it; in a nearly shut one a skin of 1 to 16 of the bulk's least lengths would do.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D88",
+   "not D13"
+  ],
+  "gives": [
+   "D41"
+  ],
+  "asks": [
+   "D41"
+  ],
+  "status": "estimate",
+  "source": "QUANTUM-767.md 1, 5, 6; SKIN-760.md 1, 5"
+ },
+ {
+  "id": "H08",
+  "name": "Without lines no throat stands",
+  "law": "With no lines through it a throat falls in or flies open within a clock or two: a thin holder at every width, the bubble, the neck.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "D20",
+   "not D11",
+   "not D04",
+   "not D09"
+  ],
+  "gives": [
+   "not D31",
+   "not D33"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "STEADY-760.md 1 (claim A); LEAK-767.md 0.1; LACK-769.md 2",
+  "note": "0.7 to 0.9 clocks, 1.14 and 0.88. Exact for the thin holder; for a skin READ."
+ },
+ {
+  "id": "H09",
+  "name": "Lines steady a round throat",
+  "law": "With enough lines through both mouths a held throat comes back when it is swelled or shrunk, and keeps its size while anything light goes through.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "a field that holds or makes a plane",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D06",
+   "D11"
+  ],
+  "gives": [
+   "D31",
+   "D33"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "STEADY-760.md 1, 2, 4",
+  "note": "Q of 1/3 to 1.7; at Q = 1 the size doesn't move at all. At least a third of the lines have to run right through (computed)."
+ },
+ {
+  "id": "H10",
+  "name": "Dented, an open coin runs off",
+  "law": "With wide gates a coin is run off by its dents: a holder below nought, thin or thick, in a few clocks to some tens, a skin in 2 to 20.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "not D13",
+   "not D09",
+   "not D10",
+   "not D04"
+  ],
+  "gives": [
+   "not D32"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "STEADY-760.md 3, 4; CHECK-760-STEADY.md 1.1, 2 a",
+  "note": "Thick: two and three lobes, a helper's sum."
+ },
+ {
+  "id": "H11",
+  "name": "Nearly shut, dents outlast a write",
+  "law": "With both gates under a thousandth dents grow more slowly than a write lasts, for a skin and for a holder that isn't too stiff, unless ripples feed each other.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D11",
+   "D13",
+   "D46"
+  ],
+  "gives": [
+   "D32"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "STEADY-760.md 3; CHECK-760-STEADY.md 1.4, 1.5; SKIN-760.md 3",
+  "note": "To first order; lobes to ten, stiffness to a third."
+ },
+ {
+  "id": "H12",
+  "name": "In one go it must be wider",
+  "law": "If all of E goes over in one go through a thin holder, with nothing below nought beforehand and colours within a factor 2, the throat is at least 1.155 times the README's size.",
+  "places": [
+   "the inside or throat",
+   "our mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through",
+   "at the opening or the end"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ],
+   [
+    "our mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D07",
+   "D51",
+   "not D09",
+   "not D10",
+   "not D13",
+   "not D15"
+  ],
+  "gives": [
+   "not D34",
+   "D35"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "THEOREM-760.md 2; CHECK-760-WIDTH.md 1",
+  "note": "1.225 for a holder of any stiffness to light's; 1.33 and 2.81 at the large end."
+ },
+ {
+  "id": "H13",
+  "name": "In turns its own size will do",
+  "law": "In four turns, with plain light back between them, the README's own size is enough and nothing below nought is needed beforehand.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "the shape of space",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D07",
+   "D11",
+   "D15",
+   "not D13"
+  ],
+  "gives": [
+   "D34"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "CHECK-760-WIDTH.md 1.1",
+  "note": "The holder is -2.0 E."
+ },
+ {
+  "id": "H14",
+  "name": "A thick holder keeps the size",
+  "law": "A cloud of lines and loose stuff below nought holds a round throat at the README's own size in one go, with ordinary weights before.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D06",
+   "not D07",
+   "D11"
+  ],
+  "gives": [
+   "D34",
+   "D51"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "STEADY-760.md 4",
+  "note": "Its layers cross in 1e4 to 1e13 clocks; not settled."
+ },
+ {
+  "id": "H15",
+  "name": "A narrow gate bears little",
+  "law": "Through a nearly shut throat of the README's size no more than a millionth of E may be over at one time, so as much has to come back as goes over.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "energy and weight",
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D13",
+   "D20",
+   "D34"
+  ],
+  "gives": [
+   "D15"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "AMOUNT-760.md 2; STEADY-760.md 3",
+  "note": "Without a return it takes a throat 400 to 1,100 times as wide."
+ },
+ {
+  "id": "H16",
+  "name": "Light that comes back is sent in",
+  "law": "The light that comes back is sent in at position n's mouth, by a time-table, and ends in our sky.",
+  "places": [
+   "position n's space",
+   "position n's mouth",
+   "our space"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "position n's space",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D15"
+  ],
+  "gives": [
+   "D94",
+   "not D54",
+   "not D70",
+   "not D71"
+  ],
+  "asks": [
+   "D94"
+  ],
+  "status": "exact",
+  "source": "AMOUNT-760.md 2; CHECK-760-STEADY.md 1.2",
+  "note": "As weight the books close; as things they don't."
+ },
+ {
+  "id": "H17",
+  "name": "Light hits light",
+  "law": "In a nearly shut throat each quantum of the README meets the light that comes back, and would be lost many times over with nothing to shelter it.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "D13",
+   "D15"
+  ],
+  "gives": [
+   "D86"
+  ],
+  "asks": [
+   "D86"
+  ],
+  "status": "estimate",
+  "source": "AMOUNT-760.md 0.5"
+ },
+ {
+  "id": "H18",
+  "name": "Lines weigh",
+  "law": "A coin with lines through it has a mouth heavier than E: 2 E at each one when nearly shut.",
+  "places": [
+   "our mouth",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D11",
+   "not D09"
+  ],
+  "gives": [
+   "not D50"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "AMOUNT-760.md 0.4; TENSION-750.md 4; THEOREM-760.md 2",
+  "note": "Wide gates: 1.7 E and more on position n's side."
+ },
+ {
+  "id": "H19",
+  "name": "Our lines can't do a coin's work",
+  "law": "A coin or a bubble asks for lines of the bulk, and our plane's magnetic ones are 1e18 times too few or weigh nothing there: another field is needed.",
+  "places": [
+   "the inside or throat",
+   "our space"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "D11",
+   "not D03"
+  ],
+  "gives": [
+   "D36"
+  ],
+  "asks": [
+   "D36"
+  ],
+  "status": "estimate",
+  "source": "THEOREM-760.md 0.4; STEADY-760.md 5; LACK-769.md 7"
+ },
+ {
+  "id": "H20",
+  "name": "A long cold throat sheds our plane",
+  "law": "Our plane slips off a nearly shut throat of the bulk in some fifty clocks, whatever holds it, unless lines that weigh a third to a half of its push lie on it and run through both mouths.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D13",
+   "D20"
+  ],
+  "gives": [
+   "D42"
+  ],
+  "asks": [
+   "D42"
+  ],
+  "status": "computed",
+  "source": "SKIN-760.md 0.2, 6; CHECK-760-STEADY.md 1.8",
+  "note": "6e7 (large mouth) to 2e9 lines; our plane taken as stiff."
+ },
+ {
+  "id": "H21",
+  "name": "Lines lead charged matter through",
+  "law": "Along magnetic lines on our plane that run through both mouths every charged particle has a lane, and nothing turns it back, rest mass and all.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries",
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "D20",
+   "D42",
+   "D73"
+  ],
+  "gives": [
+   "D92"
+  ],
+  "asks": [
+   "D92"
+  ],
+  "status": "exact",
+  "source": "CHECK-769.md 0.5 (K9)",
+  "note": "Exact on Dirac's law, worked for the neck. For the cold coin deduced."
+ },
+ {
+  "id": "H22",
+  "name": "The skin's law",
+  "law": "A skin with a bend term of its own and lines through it holds a throat of any weights still against round shakes, and keeps its size.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D08",
+   "D11"
+  ],
+  "gives": [
+   "D31",
+   "D33"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "SKIN-760.md 1, 2"
+ },
+ {
+  "id": "H23",
+  "name": "The skin's pull has to be nought",
+  "law": "The gates are never below nought, so the skin's own pull has to stay under its bend term over the throat's width, 1e-18 of a natural pull.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D08"
+  ],
+  "gives": [
+   "D38"
+  ],
+  "asks": [
+   "D38"
+  ],
+  "status": "exact",
+  "source": "SKIN-760.md 4; POLES-768.md 0.2"
+ },
+ {
+  "id": "H24",
+  "name": "The skin would fill empty space",
+  "law": "Closed round nothing the same skin weighs less than nothing at every size, so empty space would fill with such bubbles.",
+  "places": [
+   "our space",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D08"
+  ],
+  "gives": [
+   "D39"
+  ],
+  "asks": [
+   "D39"
+  ],
+  "status": "exact",
+  "source": "SKIN-760.md 0.1"
+ },
+ {
+  "id": "H25",
+  "name": "No known stuff makes the skin",
+  "law": "A skin's energy, set against the lines, is just what light meets on it, and for known fields in flat space that is never below nought: only gravity's own quantum part is left.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight",
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "D08"
+  ],
+  "gives": [
+   "D88"
+  ],
+  "asks": [
+   "D88"
+  ],
+  "status": "exact",
+  "source": "QUANTUM-767.md 0.1, 1",
+  "note": "Not with a quicker way round (H05)."
+ },
+ {
+  "id": "H26",
+  "name": "The centre stops pushes, not pulls",
+  "law": "At the exact centre between the two poles all that pushes to one side is nought; a pull alike to both sides is not.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight",
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [],
+  "gives": [],
+  "asks": [],
+  "status": "exact",
+  "source": "CENTRE-768.md 0.1, 1; POLES-768.md 0.1",
+  "note": "M's 768, worked. Light that runs along the lines on that axis meets nothing of them (exact, POLES-768.md 3); the README's own is too red for it."
+ },
+ {
+  "id": "H27",
+  "name": "One number, one size",
+  "law": "A fixed number, of the law or of the state, holds a throat of one size only: a skin with wide gates, the bounce's turn, a term that joins gravity's bend to the lines.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "D41",
+   "D66"
+  ],
+  "gives": [
+   "D67"
+  ],
+  "asks": [
+   "D67"
+  ],
+  "status": "exact",
+  "source": "HOLD-736.md 2; POLES-768.md 0.5, 4; QUANTUM-767.md 6",
+  "note": "A skin in a nearly shut throat serves every README (SKIN-760.md 1)."
+ },
+ {
+  "id": "H28",
+  "name": "Gravity by itself lets no light by",
+  "law": "A throat held by gravity in more directions alone, or by a field that only changes gravity's strength and never turns it over, lets none of our light through.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of eight"
+  ],
+  "time": [
+   "while something goes through",
+   "at rest"
+  ],
+  "about": [
+   "light and what it carries",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of eight",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "the inside or throat",
+    "bulk of eight",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D17"
+  ],
+  "gives": [
+   "not D20"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "DIMS-767.md 0.4, 1 (proof A); PRIMORDIAL-767.md 0.3 (C5); CHECK-769.md 3",
+  "note": "No hidden size nought on the way. With two and a pole, light with hidden motion passes, and time closes (484)."
+ },
+ {
+  "id": "H29",
+  "name": "Where the bulk ends, nothing is owed",
+  "law": "If the bulk between two planes ends smoothly at the throat, light goes through and nothing anywhere is below nought: our plane reads a need, and the bend gives it.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "energy and weight",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D02",
+   "D20"
+  ],
+  "gives": [
+   "not D21",
+   "D51"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LEAK-767.md 1",
+  "note": "Print has the shape since 2000."
+ },
+ {
+  "id": "H30",
+  "name": "Lines steady the bubble",
+  "law": "With lines through it that weigh in the bulk the bubble stands for every gate under 0.71, keeps its size, and takes the size that a README brings.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "a field that holds or makes a plane",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D02",
+   "D11",
+   "D36"
+  ],
+  "gives": [
+   "D31",
+   "D32",
+   "D33",
+   "D34",
+   "D66"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "LEAK-767.md 2 (4), (5)",
+  "note": "Dents: READ for all but those along the depth."
+ },
+ {
+  "id": "H31",
+  "name": "The gap sets the bubble",
+  "law": "The planes are everywhere as far apart as the bubble is wide, by 2 pi over its gate: at the README's size and wide gates measured gravity would be 1e6 to 1e9 times too strong.",
+  "places": [
+   "our space"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D02",
+   "D34",
+   "not D13"
+  ],
+  "gives": [
+   "not D63"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LEAK-767.md 0.3, 2 (2)"
+ },
+ {
+  "id": "H32",
+  "name": "The bubble outweighs E",
+  "law": "The bare bubble weighs 2.7 E, the lined one 7.5 E and more; at measured gravity it weighs 5e7 to 3e10 E, in a shape that nobody has worked.",
+  "places": [
+   "our mouth",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D02"
+  ],
+  "gives": [
+   "not D50",
+   "D48"
+  ],
+  "asks": [
+   "D48"
+  ],
+  "status": "exact",
+  "source": "LEAK-767.md 0.6, 2 (4)"
+ },
+ {
+  "id": "H33",
+  "name": "One still stretch holds one gravity",
+  "law": "Two planes in one still stretch of bulk share one gravity beyond the distance between them, each in its own strength.",
+  "places": [
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our space",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D16"
+  ],
+  "gives": [
+   "not D60"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LEAK-767.md 0.2; LACK-769.md 1",
+  "note": "M's 685."
+ },
+ {
+  "id": "H34",
+  "name": "Nothing holds the planes apart",
+  "law": "Two planes a few throat widths apart close or fly apart far sooner than a write lasts, unless something holds the gap.",
+  "places": [
+   "our space",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "D16"
+  ],
+  "gives": [
+   "D43"
+  ],
+  "asks": [
+   "D43"
+  ],
+  "status": "estimate",
+  "source": "LACK-769.md 4; LEAK-767.md 2 (2), (3)"
+ },
+ {
+  "id": "H35",
+  "name": "The bulk between mustn't be bent",
+  "law": "The neck stands only if the bulk between the two planes isn't bent, though the bulk outside them is.",
+  "places": [
+   "our space",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D03"
+  ],
+  "gives": [
+   "D44"
+  ],
+  "asks": [
+   "D44"
+  ],
+  "status": "exact",
+  "source": "CHECK-769.md 0.1 (K4)",
+  "note": "It takes a second kind of empty bulk, or a holder that pulls with 2 pushes for each reach."
+ },
+ {
+  "id": "H36",
+  "name": "One sheet has one push",
+  "law": "What lies above the one plane and below the other is one region through the tube, so their pushes are equal, unless a wall parts them.",
+  "places": [
+   "position n's space",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D16",
+   "D64"
+  ],
+  "gives": [
+   "D95"
+  ],
+  "asks": [
+   "D95"
+  ],
+  "status": "exact",
+  "source": "FIELD-742.md 1; LACK-769.md 6",
+  "note": "For the bubble deduced."
+ },
+ {
+  "id": "H37",
+  "name": "Many tubes fit side by side",
+  "law": "Nothing in the shape of any way through forbids a second one beside it.",
+  "places": [
+   "the inside or throat",
+   "position n's space"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "bits and sharing",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "bits and sharing"
+   ],
+   [
+    "position n's space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D20",
+   "D78"
+  ],
+  "gives": [
+   "D93"
+  ],
+  "asks": [
+   "D93"
+  ],
+  "status": "estimate",
+  "source": "CHECK-769.md 4; M-RULINGS 766",
+  "note": "Shown for the neck and the bubble, not worked for the rest."
+ },
+ {
+  "id": "H38",
+  "name": "The neck needs nothing below nought",
+  "law": "Where our plane runs on as theirs through a tube, held open by 676's lines, every ray meets nought or more, and the whole weighs a ten-millionth of E or less.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D03",
+   "D11",
+   "D12"
+  ],
+  "gives": [
+   "not D21",
+   "D50",
+   "D51",
+   "D34"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LACK-769.md 2, 5; CHECK-769.md 1.6",
+  "note": "The need read on our plane is only the sheet's bend."
+ },
+ {
+  "id": "H39",
+  "name": "The lined neck stands",
+  "law": "With enough of 676's lines the neck stands under every small shake, round, off centre or dented, and keeps its size.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "the shape of space",
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D03",
+   "D11",
+   "D12",
+   "D42",
+   "D43",
+   "D44"
+  ],
+  "gives": [
+   "D31",
+   "D32",
+   "D33"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "LACK-769.md 2; CHECK-769.md 1.2 (K2)",
+  "note": "Lines of 1 to 1.4 times the plane's own scale. The gap, the bulk between and the lines are taken as given."
+ },
+ {
+  "id": "H40",
+  "name": "Lines of our plane are asked for",
+  "law": "The neck's lines are 5e7 (large mouth) to 2e9 (small), there from the start, with as many opposite poles in each sky.",
+  "places": [
+   "our mouth",
+   "position n's mouth",
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "position n's mouth",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "D03",
+   "D11",
+   "D12"
+  ],
+  "gives": [
+   "D42"
+  ],
+  "asks": [
+   "D42"
+  ],
+  "status": "computed",
+  "source": "LACK-769.md 2, 6",
+  "note": "Under the strength at which they snap."
+ },
+ {
+  "id": "H41",
+  "name": "The neck has a low rim",
+  "law": "A push of less than 2e-9 E opens the lined neck for good, and then it eats both planes.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "our plane",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D03",
+   "D11"
+  ],
+  "gives": [
+   "D45"
+  ],
+  "asks": [
+   "D45"
+  ],
+  "status": "exact",
+  "source": "CHECK-769.md 0.7 (K3)"
+ },
+ {
+  "id": "H42",
+  "name": "One gap, one size",
+  "law": "One gap between the planes serves the whole sky, so it fits READMEs within some 1.5 times in energy and no others.",
+  "places": [
+   "our space",
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D03",
+   "D11",
+   "D66"
+  ],
+  "gives": [
+   "D67"
+  ],
+  "asks": [
+   "D67"
+  ],
+  "status": "exact",
+  "source": "LACK-769.md 2; CHECK-769.md 0.4"
+ },
+ {
+  "id": "H43",
+  "name": "On lines a README is over quickly",
+  "law": "Written in charges of one hand with both signs in balance the README goes over the neck with just E in a millionth to a thousandth of a second.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries",
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "D03",
+   "D12",
+   "D42"
+  ],
+  "gives": [
+   "D25"
+  ],
+  "asks": [],
+  "status": "estimate",
+  "source": "ONEWAY-772.md 2 (a); CHECK-772.md 2",
+  "note": "No rest mass there out to 4,900 or 38 radii (752)."
+ },
+ {
+  "id": "H44",
+  "name": "Turn the hand and it runs home",
+  "law": "A README in one hand of the lines goes one way; with the lines or the hand turned it goes the other way.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane"
+  ],
+  "time": [
+   "while something goes through",
+   "at the opening or the end"
+  ],
+  "about": [
+   "a field that holds or makes a plane",
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "at the opening or the end",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "D12",
+   "D42"
+  ],
+  "gives": [
+   "D75"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "ONEWAY-772.md 4",
+  "note": "Lines can't be turned while the neck stands."
+ },
+ {
+  "id": "H45",
+  "name": "Still, open and faceless: two-way",
+  "law": "A still way with no face that swallows nothing lets as much back as over.",
+  "places": [
+   "the inside or throat",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "D05",
+   "D20",
+   "not D04",
+   "D70"
+  ],
+  "gives": [
+   "D72"
+  ],
+  "asks": [
+   "D72"
+  ],
+  "status": "exact",
+  "source": "ONEWAY-772.md 0.1, 1; CHECK-772.md 1"
+ },
+ {
+  "id": "H46",
+  "name": "A face bars the way back",
+  "law": "Where time is turned over at a face, what goes in can't come back, and what is sent from over there never gets in.",
+  "places": [
+   "the inside or throat",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "D04"
+  ],
+  "gives": [
+   "D70",
+   "D71",
+   "D75"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "ONEWAY-772.md 3; POPLAWSKI-774.md 1",
+  "note": "For rays."
+ },
+ {
+  "id": "H47",
+  "name": "A face's turn is a kick",
+  "law": "On a bridge with one face the sphere of light turns round by a kick that counts 4 E below nought, and no rounding makes it cheaper.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through",
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D04",
+   "D20"
+  ],
+  "gives": [
+   "D21",
+   "D34",
+   "D50",
+   "D51"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "POPLAWSKI-774.md 3; CHECK-772.md 2 (F10)",
+  "note": "Each mouth weighs E from afar."
+ },
+ {
+  "id": "H48",
+  "name": "What waits at the white door ends it",
+  "law": "What drifts up to position n's face, the README's own light turned back at the hill first, waits there and ends it after some 64 clocks, or 1e10 at a cold one.",
+  "places": [
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through",
+   "at the opening or the end"
+  ],
+  "about": [
+   "light and what it carries",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "position n's mouth",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D04",
+   "D20",
+   "D85"
+  ],
+  "gives": [
+   "D90"
+  ],
+  "asks": [
+   "D90"
+  ],
+  "status": "estimate",
+  "source": "ONEWAY-772.md 3; COIN-758.md 3",
+  "note": "A write is 4e25 clocks and more."
+ },
+ {
+  "id": "H49",
+  "name": "A face grows with what falls in",
+  "law": "What goes in adds to our face, so it doesn't keep its size unless as much below nought goes along.",
+  "places": [
+   "our mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D04",
+   "D20"
+  ],
+  "gives": [
+   "not D33"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "HOLD-736.md 1; M-RULINGS 183, 746",
+  "note": "The write puts 0.8 to 1.5 E into our mouth."
+ },
+ {
+  "id": "H50",
+  "name": "An open mouth lets short waves in",
+  "law": "A way wide enough for the README lets in everything that moves as light does and has a shorter wave, light itself too.",
+  "places": [
+   "our mouth",
+   "position n's mouth",
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "light and what it carries"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "our plane",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "position n's mouth",
+    "our plane",
+    "while something goes through",
+    "light and what it carries"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "light and what it carries"
+   ]
+  ],
+  "needs": [
+   "D20",
+   "D74"
+  ],
+  "gives": [
+   "D79"
+  ],
+  "asks": [
+   "D79"
+  ],
+  "status": "exact",
+  "source": "LACK-769.md 3; M-RULINGS 770, reading",
+  "note": "Green light: 1 part in 1e35 to 1e41."
+ },
+ {
+  "id": "H51",
+  "name": "The bounce's rule can turn there",
+  "law": "With its turn moved out to the throat the bounce's rule draws an open way of the README's own size, whose size and colours don't change, for E in all.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest",
+   "while something goes through"
+  ],
+  "about": [
+   "the shape of space",
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D09"
+  ],
+  "gives": [
+   "D22",
+   "D33",
+   "D34",
+   "D50",
+   "D51",
+   "D47"
+  ],
+  "asks": [
+   "D47"
+  ],
+  "status": "exact",
+  "source": "CHECK-760-AMOUNT.md 9 and (f); AMOUNT-760.md 4",
+  "note": "Exact on its mean shape. What pays the 4.6 to 5.7 E is read off the shape: the rule is taken to pay it."
+ },
+ {
+  "id": "H52",
+  "name": "Its place is far from natural",
+  "law": "That turn sits 7e16 times off its natural bend and fits one size of README, and its sum, which holds still by the way it is set up, can't say whether it stands a knock.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D09"
+  ],
+  "gives": [
+   "D41",
+   "D49"
+  ],
+  "asks": [
+   "D41",
+   "D49"
+  ],
+  "status": "computed",
+  "source": "QUANTUM-767.md 6; CHECK-760-AMOUNT.md (f); AMOUNT-760.md 4"
+ },
+ {
+  "id": "H53",
+  "name": "Turned gravity holds a round throat",
+  "law": "If gravity is turned and stronger at position n, lines alone hold a throat of the README's size, with no holder, and it comes back from round shakes.",
+  "places": [
+   "the inside or throat",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space",
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "D01",
+   "D10",
+   "D11"
+  ],
+  "gives": [
+   "not D21",
+   "D31",
+   "D33",
+   "D34",
+   "not D51"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "CHECK-760-STEADY.md 2 g; CHECK-761.md 1.4",
+  "note": "Our side has up to half an E below nought beforehand."
+ },
+ {
+  "id": "H54",
+  "name": "Its dents grow",
+  "law": "Dented, the throat with turned gravity runs off e-fold in 6 to 10 clocks.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D10"
+  ],
+  "gives": [
+   "not D32"
+  ],
+  "asks": [],
+  "status": "computed",
+  "source": "CHECK-760-STEADY.md 2 g"
+ },
+ {
+  "id": "H55",
+  "name": "Every still opening has a price",
+  "law": "What draws along any still round opening, and its heat times room, add up to 2 E for each mouth radius; at a throat something has to draw.",
+  "places": [
+   "our mouth",
+   "the inside or throat",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "energy and weight"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at rest",
+    "energy and weight"
+   ]
+  ],
+  "needs": [],
+  "gives": [],
+  "asks": [],
+  "status": "exact",
+  "source": "TENSION-750.md 1",
+  "note": "Sharing alone draws nothing."
+ },
+ {
+  "id": "H56",
+  "name": "A line's count can't change",
+  "law": "While a way stands, the count of lines through it can't change, so with its lines in it a neck can't shut and no mouth can vanish.",
+  "places": [
+   "the inside or throat",
+   "position n's mouth"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at the opening or the end"
+  ],
+  "about": [
+   "a field that holds or makes a plane",
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at the opening or the end",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "at the opening or the end",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "position n's mouth",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D11",
+   "D81"
+  ],
+  "gives": [
+   "D82"
+  ],
+  "asks": [
+   "D82"
+  ],
+  "status": "exact",
+  "source": "ONEWAY-772.md 2 (a); CHECK-772.md 2 (F6); THEOREM-760.md 3",
+  "note": "A coin's way can pinch off with the lines left in the mouths."
+ },
+ {
+  "id": "H57",
+  "name": "Without an inside, nothing is held whole",
+  "law": "In a still open throat there is no inside: the README runs through, and can't be held whole and let go at the end.",
+  "places": [
+   "the inside or throat"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "while something goes through"
+  ],
+  "about": [
+   "bits and sharing"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "while something goes through",
+    "bits and sharing"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "while something goes through",
+    "bits and sharing"
+   ]
+  ],
+  "needs": [
+   "D05",
+   "D20"
+  ],
+  "gives": [
+   "not D84"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "HOLD-736.md 0.3; THEOREM-760.md 1",
+  "note": "Exact for one surface; for the other open ways deduced."
+ },
+ {
+  "id": "H58",
+  "name": "A way through doesn't begin by itself",
+  "law": "A way through where there was none begins only by a cut of space or a touch of planes at the bulk's limit.",
+  "places": [
+   "the inside or throat",
+   "our space"
+  ],
+  "layer": [
+   "bulk of five",
+   "our plane"
+  ],
+  "time": [
+   "at the opening or the end"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   [
+    "the inside or throat",
+    "our plane",
+    "at the opening or the end",
+    "the shape of space"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at the opening or the end",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D20"
+  ],
+  "gives": [
+   "D80"
+  ],
+  "asks": [
+   "D80"
+  ],
+  "status": "exact",
+  "source": "LACK-769.md 6; LEAK-767.md 2 (6)",
+  "note": "For round shapes. By a leap the odds are under e^(-4e18)."
+ },
+ {
+  "id": "H59",
+  "name": "A line's two ends read opposite",
+  "law": "One line through the throat goes in at one mouth and out at the other: it reads as opposite poles.",
+  "places": [
+   "our mouth",
+   "position n's mouth",
+   "the inside or throat"
+  ],
+  "layer": [
+   "our plane",
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "a field that holds or makes a plane"
+  ],
+  "cells": [
+   [
+    "our mouth",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "position n's mouth",
+    "our plane",
+    "at rest",
+    "a field that holds or makes a plane"
+   ],
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "a field that holds or makes a plane"
+   ]
+  ],
+  "needs": [
+   "D11"
+  ],
+  "gives": [
+   "D77"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "CENTRE-768.md 1; LACK-769.md 2"
+ },
+ {
+  "id": "H60",
+  "name": "Still, with no face: nothing unsettled",
+  "law": "While a still way with no face stands, light gets from everywhere to everywhere in it, and what comes next is settled by what was.",
+  "places": [
+   "the inside or throat",
+   "our space"
+  ],
+  "layer": [
+   "bulk of five"
+  ],
+  "time": [
+   "at rest"
+  ],
+  "about": [
+   "the shape of space"
+  ],
+  "cells": [
+   [
+    "the inside or throat",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ],
+   [
+    "our space",
+    "bulk of five",
+    "at rest",
+    "the shape of space"
+   ]
+  ],
+  "needs": [
+   "D05",
+   "D20",
+   "not D04"
+  ],
+  "gives": [
+   "D83"
+  ],
+  "asks": [],
+  "status": "exact",
+  "source": "LEAK-767.md 1; ONEWAY-772.md 6; CHECK-760-AMOUNT.md 5, 6",
+  "note": "How it ends is another thing: a coin can end in a bare pinch or at an inner edge, against 484."
+ }
+]
