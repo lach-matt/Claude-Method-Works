@@ -15,6 +15,11 @@ register row changes.
 bulk. The weight of a magnetic charge stays, 454 TeV. The example README, which just missed here, is then level at ℓ =
 8.24 μm and holds at any smaller ℓ.]*
 
+*[Item 778 (`CHECK-778.md`, 2): the weight didn't stay. 677 took 671's push, and 684 brought back a push 1.5 times
+smaller at the top. The weight goes as its fourth root: **410 TeV** at the largest ℓ, 347 for a plane with no
+thickness, and 51,700 TeV at the smallest where the record has 57,000. The hold of a hole is a pure number, and the
+counts of charges come from the push itself, so neither changes.]*
+
 **In short.**
 - **About 454 TeV,** at the largest ℓ, if the heavy field's strength is one. At 676 I had 384. That was the floor, for
   a plane with no thickness. Our plane's real thickness makes it 18 percent heavier.

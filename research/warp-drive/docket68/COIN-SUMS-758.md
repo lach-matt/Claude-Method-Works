@@ -84,7 +84,8 @@ coin's two sides. It can't turn the way black for the README.
 
 ## 3. The hold
 - **Where does a charge sit?** On an open coin there is no deep inside. Let go, it falls through and comes out over
-  there. To stay it has to give up its fall, 133 of its 454 TeV at 1.41 mouths. Then it rests in the throat, the lowest
+  there. To stay it has to give up its fall, 133 of its 454 TeV at 1.41 mouths
+  *[Item 778: 120 of 410]*. Then it rests in the throat, the lowest
   place.
 - **Its lines don't go half and half. They all go to our side** (exact, C10). A sphere round position n's mouth had none
   before, and its count changes only if a charge crosses it. Only when the charge is *out over there* do its lines run

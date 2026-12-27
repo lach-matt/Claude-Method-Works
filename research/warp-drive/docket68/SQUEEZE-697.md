@@ -44,6 +44,7 @@ of that hill, counted in the charge's own rest energy, is
 - With nothing in the hole, q is nought and there is no hill. The first charge falls in by itself.
 - For a body's hole q reaches 1 at 23,400 charges. That was 684's "takes in about 23,000 by itself". It was too generous:
   only the first goes in with no push at all, though for the early ones the push is tiny.
+  *[Item 778: 21,100, since a charge weighs 410 TeV at today's top (`CHECK-778.md`, 2). Still over 15,800.]*
 - I followed the paths directly as well, and they go in just above that height and turn back just below it.
 - For an ordinary black hole the same sum is in print (READ, 2407.12314). My method gives their formula.
 

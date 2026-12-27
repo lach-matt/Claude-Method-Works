@@ -56,7 +56,8 @@ of the plane's push behind it, the greatest field B* and ℓ fix gravity's stren
   (READ in part, 2606.09969, V.D).
 
 ## 2. How it goes
-- **Lines slow light** (exact, M2). By 676's law light across them runs at 1/√(1 + b²), both swings alike.
+- **Lines slow light** (exact, M2). By 676's law light across them, with its magnetic side along them, runs at 1/√(1 +
+  b²). The other swing isn't slowed by our plane (`CHECK-778.md`, F3; we had "both swings alike").
 - **Slowed light can't shed gravity's waves** (exact; M5). They run faster than it does. So gravity only stands round
   the sheet, to a depth of 1/(b × colour), and dies off. *Nothing leaks into the bulk.* The same light unslowed would
   leak: after a like stretch a third is gone.

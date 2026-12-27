@@ -1,0 +1,28 @@
+side	what	value	units	l_um	stands on	status	link
+field	CMS-TOTEM: light on light, tagged protons, 95 %	z1 0.073, z2 0.15	TeV^-4	1.66e+03 (Born-Infeld); 1.78e+03 (the wall)	light alone	READ	https://arxiv.org/abs/2311.02725
+field	the same as a Born-Infeld scale	beta > 0.71	TeV^2	1.66e+03	light alone	READ	https://arxiv.org/abs/2604.07300
+field	ATLAS Pb-Pb read as Born-Infeld	M > 0.1	TeV	1.18e+05	light alone	READ	https://arxiv.org/abs/1703.08450
+field	atoms, electron and muon	M > 1e-4 (questioned)	TeV	1.18e+11	light alone	READ in	https://arxiv.org/abs/1703.08450
+field	PVLAS: two swings in 2.5 T	(12 +- 17)e-23		7.36e+13 (the wall; none for Born-Infeld)	light alone	READ	https://arxiv.org/abs/2005.12913
+field	poles not seen	over 3.6	TeV	9.86e+04	a pole made as a point is	recalled	https://arxiv.org/abs/2308.04835
+field	the muon's magnet, known to 1e-10	M > 0.0016	TeV	4.6e+08	(a/pi)^2 (m/M)^4	estimate	own sum
+field	a magnetar's field, 1e11 T, slows light	1.5e-26 at the top		none	nothing sees so little	estimate	own sum
+field	gluons to light, ATLAS 36.7 /fb	M > 1.04	TeV	1.09e+03	gluons share the push	READ	https://arxiv.org/abs/1802.02416
+field	light's heavy waves, Y < 3.5e-4	mass > 3.04	TeV	90.1	strength 1, matter in the middle	READ in the record	BORN-675.md, 6
+field	known particles spread through the plane	mass > 1.9	TeV	231	strength 1	READ in the record	HEAVY-659.md, 3; https://arxiv.org/abs/2110.00500
+field	dilepton peaks, 13 and 13.6 TeV	Z' > 5.5	TeV	none	the wall's heavy waves have no peak	READ	https://arxiv.org/abs/2607.28334
+field	dijets, T T exchange, CMS 138 /fb	Lambda_T > 13.4	TeV	46.5	all matter answers as light does	READ	https://arxiv.org/abs/2603.25458
+gravity	HUST 2020, power law, 68 %	beta_3 < 7.5e-5		10.607	a warped bulk	READ in the record	624
+gravity	review of 2026: nothing newer	Lambda < 11	um	13.5	the same data, read more roughly	READ	https://arxiv.org/abs/2605.18212
+gravity	supernova 1987A, one flat direction	R < 230 (38 to 540)	m	1.4e+09	G5 = G l = 2 pi R G	READ	https://arxiv.org/abs/2510.18975
+gravity	old neutron stars, new spin-0 forces	g < 5e-14		none	not for gravity's own waves	READ	https://arxiv.org/abs/2506.19906
+gravity	old black hole in RZ2109	l < 3, worst case 10	um	3 (10)	that large holes leak fast; still holes are known	READ	https://arxiv.org/abs/0906.5351
+gravity	the foot: the Higgs tie	0.667 (0.017 to 14)	nm	0.000667	a reading, not a measurement	READ in the record	620
+field, next	HL-LHC, tagged protons, 6 /ab	z1 1.43e-3	TeV^-4	234	light alone	READ	https://arxiv.org/abs/2612.09099
+field, next	CLIC at 3 TeV	M 2.8	TeV	150	light alone	READ	https://arxiv.org/abs/2203.17111
+field, next	FCC-hh, 85 TeV, 30 /ab	z1 2.71e-6	TeV^-4	10.2; 11	light alone, law good to 17 TeV	READ	https://arxiv.org/abs/2612.09099
+field, next	gluons to light, 100 TeV, 20 /ab, 3 sigma	M 13	TeV	6.97	gluons share the push	READ	https://arxiv.org/abs/1802.02416
+field, next	light's heavy waves, HL-LHC	Y 0.00012		30.9	strength 1, matter in the middle	READ	https://arxiv.org/abs/1609.08157
+field, next	light's heavy waves, e+e- at 500 GeV	Y 2e-05		5.15	strength 1, matter in the middle	READ	https://arxiv.org/abs/1609.08157
+field, next	light's heavy waves, 100 TeV, 10 /ab	Y 6e-06		1.55	strength 1, matter in the middle	READ	https://arxiv.org/abs/1609.08157
+gravity, next	cold microscale resonator, 0.1 K	alpha 1 at 10 um		2 to 5 (estimate)	it works as proposed	READ	https://arxiv.org/abs/2406.13020

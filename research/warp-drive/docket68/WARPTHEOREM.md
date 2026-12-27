@@ -996,6 +996,7 @@ diamagnetism (M-READ-DIAMAGNETISM). No status moves.
 for the core resources to be used fully, with background agents and no workflows (M-USE-CORE-RESOURCES). No status moves.
 - **It weighs about 454 TeV** at the largest ℓ, at strength one (`WEIGHT-677.md`, `lemmas/magnetic_weight.py`). 676 had
   384, which is the exact floor for a plane with no thickness. A blind agent got the same.
+  *[Item 778: that was with 671's push. With 684's it is 410 at today's top, and 347 for no thickness.]*
 - **A body's hole keeps its charge.** 113 stands in the way of losing it, and a write asks for 69 to 87. With no
   thickness it is 74, a near tie.
 - **The method is the Löwdin work's:** solve the field with the newcomer in it, twice, with one constant changed. Here
@@ -1040,6 +1041,8 @@ magnetism (M-MOUTH-BORN-MAGNETIC), and suggested that if it can we look for a pr
 - **328 stands,** since the field is alike everywhere. Magnetic lines running through the bulk would break it.
 - **What it asks:** charges heavier than about 350 to 530 TeV; a heavy field above about 3 TeV; no start hotter than
   about 10 TeV, or an even one.
+  *[Item 778: the 3 TeV holds only for matter in the plane's very middle. By 702's hold it is 0 to 1.8 TeV, and 659's
+  1.9 is what is left.]*
 - **Not proved:** that magnetic charge fills a bulk of five or eight dimensions. No magnetic charge has been seen.
 - **Waits on you:** whether the bulk has this field. The rows of 671 have not been rechecked with it. *[Item 676: you
   ruled that it has, and the rows are rechecked.]*
@@ -1381,6 +1384,7 @@ to σ, and to look at the redshift, blueshift and background-radiation data of 2
 moves.
 - **The window stands** (`CHASE-646.md`, `lemmas/ell_chase.py`). The 2020 balances are still the best, so the top stays
   at 10.607 μm. One 2.04 times sharper than HUST's would decide the tie at 7.43 μm.
+  *[Item 778: no. 4 times sharper shuts it out at 95 %, 10 times shows it.]*
 - **Light cannot weigh σ, only the offset.** σ's part in the expansion was 1.4e-28 when helium formed. Surveys of 2026
   prefer a changing dark energy at 2 to 3.2σ. That tests the offset as a constant (201), and it is not settled.
 - **One trace of σ in the background light.** The 2026 limit on extra radiation keeps the early plasma below about 3 to

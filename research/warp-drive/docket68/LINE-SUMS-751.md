@@ -118,6 +118,7 @@ clocks = 6.9e28.
   snap. They'd weigh under 1e-6 E, a ten-millionth of the cold count's number. There the joint wave has 180,000 lanes
   with under 1 in 100 charge: nearly pure light, 0.47 E. *But* they don't make the mouth cold, and nothing we know puts
   them there. At the large mouth lines snap from 3e8 on, before the edge is gentle enough.
+  *[Item 778: from 2.4e8 on, for a charge of 410 TeV.]*
 - **(c) M's rule, both sides.** *It may pass:* 680's test is "can it stand still?", and nowhere from inside the mouth to
   past the hill can it. Its rest mass is no part of what crosses. *It may not:* 386 and 491 say our matter doesn't
   travel. An electron is matter here, what arrives in n's sky is an electron that can stand still, and its charge has

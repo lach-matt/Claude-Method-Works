@@ -97,6 +97,10 @@ once: holding a coordinate constant leaves an EFFECTIVE ARITY of 2, where
     containment structure did not move: 14 containments and a longest chain of
     2, exactly as before.  The figure is a function of the register, and that
     is a property of the measurement rather than a drift in it.
+    *[2026-12-27: 10 containments now, the chain still 2 and the closed sets
+    still 203.  The channel index went from 209 shapes to 191 when the blank
+    rows of elements 119 and 120 were filled, and four of the 14 stood on
+    those blanks.]*
 
     THE RECURSION QUESTION IS STRICTLY WELL-POSED ONLY FOR THE THREE.  Peeling
     one element at a time, testing closure DIRECTLY at every step and
@@ -622,7 +626,7 @@ def selftest():
     # seated indexes, so a new index legitimately extends it: 143 -> 203.
     # WHAT DID NOT MOVE IS THE FINDING -- still exactly two sub-populations
     # reach an unoccupied channel, still madrule at l_d=0 and the spin-4
-    # mesons, and the containment structure below is untouched at 14 and 2.
+    # mesons, and the containment structure below was untouched at 14 and 2.
     chk("203 of them are sublattices -- 143 before DOCKET 35 seated nucbands, "
         "and UNMOVED by DOCKET 36b's seating", sl, 203)
     chk("and exactly two reach a channel the index lacks", un, 2)
@@ -656,7 +660,8 @@ def selftest():
         ["bosonqp.index", "madelung.janet", "overlaprule.madelung_slot"])
     # DOCKET 36b seated deformedbands and it is a CHART, not a lattice, so this
     # count moves 19 -> 20.  NOTHING ELSE IN THIS FILE MOVED: 203 sublattices,
-    # 14 containments, chain 2, and the same two unoccupied-channel hits.  The
+    # 14 containments (10 since the channel index went to 191, 2026-12-27),
+    # chain 2, and the same two unoccupied-channel hits.  The
     # sweep grew from 203 tested sub-populations to 366 and contributed not one
     # new sublattice, which is a fact about the deformed chart and is recorded
     # here rather than absorbed.
@@ -664,9 +669,9 @@ def selftest():
         "for them", sum(1 for _n, _c, isl in L if isl is False), 20)
 
     tot, pairs, longest = family_nesting()
-    chk("within the family: 203 CLOSED SETS, 14 containments, chain 2 -- "
-        "the sets grew, the CONTAINMENT STRUCTURE did not",
-        (tot, pairs, longest), (203, 14, 2))
+    chk("within the family: 203 CLOSED SETS, 10 containments, chain 2 -- "
+        "14 until the channel index lost its blank rows, 209 to 191",
+        (tot, pairs, longest), (203, 10, 2))
 
     # the recursion, done properly on the three that admit the question
     Rc = recursion()

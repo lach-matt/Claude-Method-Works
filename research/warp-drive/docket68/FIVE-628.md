@@ -107,6 +107,7 @@ cell, exactly; what moves between the push and the pull rides on it and does not
 2.04 times sharper than HUST's would decide 7.43 μm; LISA could read any ℓ in the window from a pitch between 0.62 and
 78 mHz, if the source was loud enough. Redshift and background data cannot weigh σ; they do limit the early plasma to
 about 3 to 34 times σ^(1/4).]*
+*[Item 778: 2.04 times decides nothing. It takes 4 times to shut 7.43 μm out, and 10 to see it (`CHECK-778.md`).]*
 
 *[Item 647 (`cypher-sigma-ell-2026-12-23/SIGMA-ELL.md`): σ and ℓ put to the cypher program. It gives neither. For
 route A it leaves one way open, gravity with one added bulk field, and points at the constant of 633's method as what to

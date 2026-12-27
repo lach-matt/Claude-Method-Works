@@ -16,6 +16,8 @@ register row rests on this, and none changes. σ is our plane's push; ℓ is the
 - **Two measurements could give σ.** A gravity balance twice as sharp as today's best would decide ℓ = 7.43 μm. And
   gravitational waves from the moment our universe was one ℓ across would arrive in the band of LISA, for every ℓ in
   the window.
+  *[Item 778 (`CHECK-778.md`): wrong. HUST's limit is one error wide, so 2.04 times sharper makes 7.43 μm one error and
+  decides nothing. It takes 4 times to shut it out at 95 %, and 10 times to see it.]*
 
 ## 1. Gravity at very short range (READ; computed)
 
@@ -107,6 +109,7 @@ formed at once, r would be below 10⁻¹⁸ everywhere in the window.
 ## 5. What to watch for
 
 1. A torsion balance or resonator that reaches half of HUST's limit: it decides the tie at 7.43 μm.
+   *[Item 778: a quarter of HUST's limit shuts 7.43 μm out, a tenth would show it (`CHECK-778.md`).]*
 2. LISA: a background with a peak between 0.6 and 78 mHz that no star or black hole explains. Its frequency gives ℓ.
 3. A measured extra radiation, however small: it would say the early plasma was hotter than σ^(1/4).
 4. LEMAITRE's unblinding, for the offset.

@@ -109,6 +109,7 @@ At 639 I found that the dark energy cannot hold matter, and that "something else
 - It does not hold light or the other forces. The second paper needs one more field for that. *[Item 675
   (`BORN-675.md`): a bulk filled with magnetic charge would hold light, its strength following this field's own wave. The
   heavy field then has to weigh over about 3 TeV.]*
+  *[Item 778: only if matter sits in the plane's very middle; by 702's hold 0 to 1.8 TeV (`CHECK-778.md`, 0.7).]*
 
 ## 6. Which kind (computed)
 

@@ -112,6 +112,7 @@ worked out with our plane's thickness it is about 454 TeV, and that is enough.]*
 - **Colliders.** If light is kept this way, it has heavy waves of its own, starting at the heavy field's mass. Present
   measurements then ask for a heavy field above about 3 TeV. At strength one it is 9.8, so it passes. The bottom of
   659's range, 1.9 TeV, doesn't.
+  *[Item 778: with matter spread as 702 has it the floor is 0 to 1.8 TeV, and then 1.9 passes (`CHECK-778.md`, 0.7).]*
 - **A hot start.** If our universe was ever hotter than about 10 TeV, it could have made far too many magnetic
   charges, by a factor of a billion or more. It passes if it stayed cooler, or if our plane formed evenly.
 - **Magnetism in empty space.** There is evidence for a very weak field between the galaxies, of at least about

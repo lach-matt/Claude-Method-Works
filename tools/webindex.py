@@ -4276,6 +4276,8 @@ def _register_path(p):
         return "a store instrument [path withheld on this site]"
     if p.startswith("recovered"):
         return "the level-capture directory [path withheld on this site]"
+    if p.startswith("drive/"):
+        return "the spectra table [path withheld on this site]"
     return public_path(p)
 
 
@@ -6075,7 +6077,7 @@ def selftest(warp_root=WARP_ROOT):
             check("sub-population sweep: %s closed sets, 2 reaching an unoccupied channel" % ("more than 143 once the band index is seated" if grown else "143"), (sp["census"]["closed_sets"] > 143 if grown else sp["census"]["closed_sets"], sp["census"]["reaching_an_unoccupied_channel"]), (True if grown else 143, 2))
             check("sub-population sweep: both hits at K4, one at effective arity 2 and one at 3", sorted((h["channel"], h["effective_arity"]) for h in sp["hits"]), [(4, 2), (4, 3)])
             check("sub-population sweep: under the mass reach the spin-4 population never reaches K4", 4 in {c["channel"] for c in sp["spin4_under_mass"]["cuts"]}, False)
-            check("sub-population sweep: three lattices, and the family's chain is 2 over 14 containments", (sp["lattices"]["count"], sp["family"]["containments"], sp["family"]["longest_chain"]), (3, 14, 2))
+            check("sub-population sweep: three lattices, and the family's chain is 2 over 10 containments", (sp["lattices"]["count"], sp["family"]["containments"], sp["family"]["longest_chain"]), (3, 10, 2))
             check("sub-population sweep: the not-lattices and the one too large to test are counted apart", (sp["lattices"]["not"] >= 18, sp["lattices"]["undetermined"] <= 1), (True, True))
             check("sub-population sweep: the exhaustive chains are 5, 7, 6, 8, 14 once the corepresentation index is small enough to enumerate", [e["longest_chain"] for e in sp["exhaustive"]], [5, 7, 6, 8, 14])
             check("sub-population sweep: two lattices peel to empty, exact", sorted(r["lattice"] for r in sp["recursion"] if r["maximal"]), ["bosonqp.index", "overlaprule.madelung_slot"])

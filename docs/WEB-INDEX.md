@@ -640,7 +640,7 @@ population under the parent's mass reach (K5 at every cut, never K4 — the refu
 answered on a different reach; both statements stand), which indexes are lattices at all (three of
 twenty-three, nineteen not and one too large to test; for the rest the sweep tests closure in the
 ambient box, and the block says so), the recursion
-determination (within the family, chain 2 over 14 containments; the three lattices peeled one
+determination (within the family, chain 2 over 14 containments, 10 since the channel index went to 191 on 2026-12-27; the three lattices peeled one
 element at a time with every intermediate re-checked, two exact and one a verified lower bound;
 exhaustively over every subset of the five indexes small enough, chains 5, 7, 6, 8 and 14, the corepresentation index the fifth at 27dd39c), the
 indexes too large to determine, named, and the candidates run and not seated — the chiral

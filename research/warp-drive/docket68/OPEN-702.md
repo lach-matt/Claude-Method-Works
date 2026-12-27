@@ -221,7 +221,7 @@ off), **running**.
 | I3s, I3 | **now** | these two rows | brief 5 *[Item 734: the split is drafted, `ISLANDS-702.md`. It waits on M.]* |
 | SETTLEs, SETTLEa | not us for the full proof; a finite time is now | O3s | section 5, line 11 |
 | The six definitions | done (441, 443) | | none |
-| 1/ℓ | not us | every second and joule | a gravity balance 2.04 times sharper than the best decides 7.43 μm (646) |
+| 1/ℓ | not us | every second and joule | a gravity balance 2.04 times sharper than the best decides 7.43 μm (646) *[778: 4 times shuts it out, 10 times shows it]* |
 | The dark energy, the second leak | not us; it is measured | ℓ, as ℓ⁴ (662) | with the swing, below |
 | The law of 653 | read | both numbers | M asked for it "as close to proving it as possible" (653). Is there a published way to make every constant push drop out and leave the part we need? 652 found half of one |
 | Three rows whose words no longer fit | done (701) | | |

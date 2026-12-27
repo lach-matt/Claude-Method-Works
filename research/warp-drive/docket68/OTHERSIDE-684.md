@@ -122,6 +122,7 @@ hollow is (12π/5) e² σ r_h³ deep. For a body, e of a few billionths is enoug
   25,000 to call.
   *[Item 697: too generous. Only the first goes in with no push at all. The next always needs √(1 + q²) times its own
   rest energy, where q reaches 1 at 23,400.]*
+  *[Item 778: at 21,100, since a charge weighs 410 TeV and not 454. Still over 15,800.]*
 - **The write gets slower again.** With 25,000 charges a body's takes 4 to 40 seconds. With 150 million it was
   milliseconds, and with none 11 hours. (With electrons as the carriers, so 680's question stays.)
   *[Item 702 (`WRITE-702.md`): the write is worked with light alone. With 25,000 charges a body's takes 2 to 17

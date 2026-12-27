@@ -168,7 +168,7 @@ proof.
 
 | Source | Why it fails |
 |---|---|
-| catching them from space | with the whole Earth as the net it takes at least seven months, and they come far too fast to stop |
+| catching them from space | with the whole Earth as the net it takes at least seven months, and they come far too fast to stop *[779: that was for 150 million; 15,800 take hours at the same rate]* |
 | colliders | a pair needs 908 TeV. The best make 14 |
 | a hot spot | it makes both kinds alike. A chance surplus big enough needs 10¹⁶ pairs or more |
 | storing one kind | a closed superconductor can't hold one kind alone. With both inside they meet and vanish |

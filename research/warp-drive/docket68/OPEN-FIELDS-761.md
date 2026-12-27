@@ -153,6 +153,8 @@ fast it changes, would give both.
 **O084, the heavy field's strength. NARROWED.** From below 675 asks for over 3 TeV, from above 702 for a strength
 under some 3. At 8.24 μm that is *0.008 to 3, or 3 to 13 TeV* (deduced). Nothing singles one out. A measured mass
 would.
+*[Item 778: 675's 3 TeV asks for matter in the plane's very middle. With 659's 1.9 it is 0.0013 to 3, or 1.9 to 13
+TeV.]*
 
 **O085, the strong and weak forces: NARROWED. Depth as light is, exact on 675's law, which is still a "suppose", and one
 filling grips 10 of the 12.**
