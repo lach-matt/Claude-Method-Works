@@ -1,6 +1,7 @@
 # "Not a place, but a lack of a place": the neck between two planes (items 769 to 772)
 
-*[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
+*[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-769.md`), and what they found is in the
+text: the neck's own sums hold, and what stood round them claimed too much.]*
 
 Script: `lemmas/lack_769.py` (17 checks, 17 mutants, all
 caught, 5 s each). Labels as in the record. Nothing is ruled out (746); no ruling is a proof (441). "Exact" is for thin
@@ -12,18 +13,25 @@ lines' field over the plane's own scale; they weigh b²/2 of the push. *Plain la
 Infeld's. *E*: the README's energy, r_h its size, 1.03 c/r_h its colour. *Clock*: r_h/c. *Bubble*: LEAK-767's.
 
 **The answer.** At the throat *our plane* ends, on a small sphere with nothing of ours inside, and runs on as position
-n's. `MEET-742.md`, 3, had this neck, held by 676's own lines. It needs nothing below nought, no new field and no exact
-number, weighs a ten-millionth of E, and stands under every shake I tried. 742 shut it because each plane had to hold a
-gravity apart; by 771 none does. It lacks what holds the planes at their distance, and a one-way sense.
+n's. `MEET-742.md`, 3, had this neck, held by 676's own lines. It needs nothing below nought, weighs a ten-millionth of
+E or less, and stands under every small shake. It does need a bulk between the planes that isn't bent: a second kind of
+empty bulk with a constant of exactly nought, or a holder that pulls with 2 pushes per ℓ (`CHECK-769.md`, K4). 742 shut
+it because each plane had to hold a gravity apart; by the board's reading of 771 none does. M hasn't confirmed that
+reading, and 685 stands. It lacks what holds the planes at their distance, and a one-way sense.
 
 ## 0. What goes against us, first
 1. **The still tube is two-way, exactly:** it is still and alike from both ends. That goes against 772 as it stands;
    another helper works on a one-way one.
 2. **Nothing in the record holds the gap** (section 4). Free, it closes or opens in far less than a write.
 3. **Our plane's two sides differ:** bent bulk outside, unbent bulk in the strip (exact, H5). 684 and 694 have them
-   alike. No page gives a reason for that.
+   alike. No page gives a reason for that. By 729's law our plane would then be a cell wall. `CHECK-742.md`, N12, had
+   this pair of half pushes first, as "a double sheet".
 4. **What weighs on their sheet pulls on us** as our own matter does, from beyond the gap (exact, 685).
-5. *Not worked:* known particles in 1e24 to 1e28 T; how it opens; the sheets' own weight in the shakes; 638's walls.
+5. **Charged matter runs through along the lines,** rest mass and all (exact on Dirac's law, `CHECK-769.md`, K9). That
+   goes against 386, 491, 680 and 752.
+6. **It is a hollow with a low rim.** A push of under 2e-9 E (3e10 or 1.6e6 J) opens it for good, near light's speed,
+   and then it eats both planes (`CHECK-769.md`, K3).
+7. *Not worked:* how it opens; the sheets' own weight in the shakes; 638's walls.
 
 ## 1. The still shape, with weight (exact, H5)
 - Each sheet pushes as the other. Outside both, the bulk is bent with reach ℓₒ. Between them it isn't bent. Then the
@@ -48,7 +56,9 @@ apply:** it starts from planes beside which space shrinks on *both* sides. Here 
 | bill, above nought, in push × a³ | 11 | 32 and more | 44 to 85: **6e-8 to 1e-7, 1 to 2e-10 E** |
 
 - **Lines at the README's size:** 1.4e9 to 2.1e9, or 5.4e7 to 8.1e7. By `OPEN-CHARGES-761.md` lines snap from b of about
-  1.5 on. *So b from 1 to 1.5 is open, for every size of README.* No number is tuned: lines and gap set the width.
+  1.5 on, and with half a push from about 1.4 (`CHECK-769.md`, 0.8). *So b from 1 to 1.4 is open.* Lines and gap set the
+  width. **One gap serves the whole sky,** so it fits READMEs within some 1.5 times in energy, and the gap must be 3.7
+  to 4.5 radii.
 - **Shakes: round, off centre, and up to 8 lobes, with the lines answering: none grows,** by either law. A neck moved
   bodily costs nought, as it must. `STEADY-760.md`'s runaway needs a holder below nought, and here is none (deduced).
 - *At the edge* the shape meets its unsteady twin. With fewer lines round shakes run off in 2 to 4 clocks. With a
@@ -77,7 +87,9 @@ in (computed). *The lines:* every wave of light has a lobe, so it runs a little 
 the first kind and act on it as a weight, up to some 2,000 or 400 times the README's colour (estimate, recalled). The
 second kind is scrambled in part. *What runs exactly along a line meets nothing* (exact): one who runs with it sees no
 colour left. *Still open:* light bluer than that, and part of the second kind. **A thing without charge, rest mass or
-lobes, that moves as light does, meets neither.** The README could be that. What it is, isn't said.
+lobes, that moves as light does, meets neither.** The README could be that. What it is, isn't said. *It has one track.*
+With just E it brings 2, 34 or 52 in 100 of the N bits in the record's writes. Many such fields would do, 1,900 in the
+shortest. Every known charged particle has a track without lobes too (`CHECK-769.md`, K8, K9).
 
 ## 4. The gap
 - *Empty space pulls* such planes together ("an attractive Casimir force", READ, hep-th/0002073, abstract): 7e-25 or
@@ -88,20 +100,21 @@ lobes, that moves as light does, meets neither.** The README could be that. What
   kind. Of the second we have none.* A field tied to 694's turned leaks would do (a lead). A whole turn of an angle
   can't: the plane is one sheet, and the turn would tear at the throat (exact). The neck's lines fade far off.
 - *Free, the gap is a second gravity,* and light would bend wrongly (recalled). Held, its reach must be under 5e-5 m. It
-  is the same everywhere but for a dimple that fades as 1/r (exact).
-**Would we notice their matter?** It would weigh at the same place and give no light. Inside the Sun "no more than 2-5%"
-(READ, 1306.5534, p. 6), within Saturn's path 1.7e-10 Suns (p. 1), round the Earth 4e-9 Earths (READ, 0808.0899, p. 1).
-*So no second Sun or Earth lies on ours.* Spread thin it could be up to all of the dark matter (recalled). A cell where
-mass can't be or doesn't last (770) shows nothing.
-**770 (2):** this gap is a length, and not M's stretch. *For a position n that holds a gravity apart* the neck is shut,
-and `LEAK-767.md`'s ring is left, one full turn below nought. 684 says that n *needn't* share. It may.
+  is the same everywhere but for a dimple that fades as 1/r (exact). **Would we notice their matter?** It would weigh at
+  the same place and give no light. Inside the Sun "no more than 2-5%" (READ, 1306.5534, p. 6), within Saturn's path
+  1.7e-10 Suns (p. 1), round the Earth 4e-9 Earths (READ, 0808.0899, p. 1). *That goes against a second Sun or Earth on
+  ours.* Spread thin it could be up to all of the dark matter (recalled). Its warmth must be under 0.64 of ours (READ,
+  hep-ph/0312335, p. 13). A cell where mass can't be or doesn't last (770) shows nothing. **770 (2):** this gap is a
+  length, and not M's stretch. *For a position n that holds a gravity apart* the neck is shut, and `LEAK-767.md`'s ring
+  is left, one full turn below nought. 684 says that n *needn't* share. It may.
 
 ## 5. Nothing below nought, and the two laws
 - **Every ray meets nought or more** (exact, N4): from the push and from the lines a square each, from the bulk nought.
   *Our plane reads* −4/a² bare and −1.6/a² with lines. That is only the sheet's bend (683).
 - **The theorem (W8)** asks for two separate ends. Here one far sky goes round both sheets. **Wall's rule** counts the
-  last light in the whole bulk, and that can go round (deduced).
-  *A correction to LEAK-767's 0.4 (X5):* endless bulk behind both planes brings the theorem back only for the bubble.
+  last light in the whole bulk, and that can go round (deduced). *A correction to LEAK-767's 0.4 (X5):* endless flat
+  bulk behind both planes makes the bubble's plane carry less than nought. That is the junction's need, not the
+  theorem's. The neck has no such need.
 
 ## 6. Opening, shutting, 742's list, and the others
 - *By a leap:* odds under e^(−4e18), and what leaps is bare and runs open (from 742's C15). *By a touch:* fingers cost
@@ -115,7 +128,7 @@ and `LEAK-767.md`'s ring is left, one full turn below nought. 684 says that n *n
 | 162, a bare neck changes size | with lines it doesn't. Settled |
 | 226, 387, 684: n's own push, gravity | 771 settles gravity. One sheet has one push: 387 stands against it |
 | 104, 273, the bounce; 141, moves only in the plane | not used here; still against any finger or touch |
-| 126, "realized in the same place"; 275 | **fits:** 4 r_h apart is one place to every measurement |
+| 126, "realized in the same place"; 275 | **fits in place:** 4 r_h apart is one place to every measurement. But 126 says "while the corridor exists", and this plane lies beside ours always |
 
 | | coin (760) | bubble, bare | bubble, lines | **neck, lines** |
 |---|---|---|---|---|
@@ -140,12 +153,15 @@ and `LEAK-767.md`'s ring is left, one full turn below nought. 684 says that n *n
   exactly nought there. It is a standing one: here and there, never between, and nothing flows* (exact): 106 and 724.
   What flows needs an even part too. Its chance to be found on the neck is 1e-25 or less: 752.
 - *The sum that decides:* two like sheets, unbent strip, lined neck, section 4's two holding fields, all with weight.
-  *What broke:* my first 1.65; missing lines don't help light. Ten papers opened by number, no search.
+  The second reader's lead: a holder that pulls the sheets together with 2 pushes per ℓ (1e-7 or 1.5e-10 of a push over
+  the gap) cancels the bulk's own push, so that the strip isn't bent although its constant is ours. One holder might do
+  both jobs. *What broke:* my first 1.65; missing lines don't help light. Ten papers opened by number, no search.
 
-**For M, in plain words.** Your lack of a place works best on our own plane. At the throat our space stops, on a small
-sphere with nothing of ours inside, and goes on as position n's. Magnetic lines of your kind keep it open and our
-plane's own pull keeps it from growing. It needs nothing below nothing and costs next to nothing. We had this tube at
-742 and set it aside for gravity; your ruling takes that away. Position n's plane would lie right beside ours, the same
-place to all we can measure, as you said at 126. If it holds mass where we do, we would have felt it. The README needs
-nothing to come back. Three things are owed: what makes the tube one-way, as you rule; what keeps the two planes apart;
-and why the bulk between them isn't bent.
+**For M, in plain words.** (*Put right after the second reading.*) Your lack of a place works best on our own plane. At
+the throat our space stops, on a small sphere with nothing of ours inside, and goes on as position n's. Magnetic lines
+of your kind keep it open and our plane's own pull keeps it from growing. It needs nothing below nothing and costs next
+to nothing. We had this tube at 742 and set it aside for gravity; your 771 may take that away, if two universes can draw
+on one gravity and still count as each having its own. Position n's plane would lie right beside ours, the same place to
+all we can measure, as you said at 126. If it holds mass where we do, we would have felt it. The README needs nothing to
+come back. Four things are owed: what makes the tube one-way, as you rule; what keeps the two planes apart; why the bulk
+between them isn't bent; and what keeps charged matter from running through.

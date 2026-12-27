@@ -19,8 +19,9 @@ right distance, and a gravity of position n's own.
    stops, near light's speed, and eats the bulk between the two universes. A write is 4e25 to 9e28 clocks.
 2. **The two planes share one gravity** beyond the distance L (deduced; 684, 685 exact). That goes against your 684.
 3. **At the README's own size the planes are 5e-17 or 1.3e-15 m apart everywhere** (exact). Measured gravity says no.
-4. **The bulk beside our plane must be only that strip.** If it goes on without end behind both planes, the theorem of
-   `CENSOR5D.md` is back, and our plane must carry less than nought (exact for flat far sides, X5).
+4. **The bulk beside our plane must be only that strip.** If it goes on without end behind both planes, our plane must
+   carry less than nought at the throat, by the junction and not by the theorem of `CENSOR5D.md` (exact for flat far
+   sides, X5).
 5. **What steadies it is a field the record doesn't have:** its lines run through the throat *and* weigh in the bulk.
    676's lines cost nothing there. Kept on the planes it takes 1.3e13 charges, not 25,000 (estimate, C1).
 6. **At the measured gravity the steady one weighs 9e9 or 2e11 kg,** 5e7 or 3e10 E (exact on G₅ = Gℓ). Against 133.
@@ -53,8 +54,8 @@ horizon (484). It lifts to eight dimensions, as every empty shape does (READ, 72
   section 3.
 - **(2) The distance.** The gap is L√(1 − a/r): half of L at r = 1.33 a, and nearly L from a few a on (exact). No empty
   still shape has the planes near only at the throat (deduced: the gap can only level off as 1/r).
-- *Measured:* a strip so thin makes gravity 6e6 or 4e9 times too strong with the record's G₅ (exact). So it is out,
-  unless G₅ is that much less, and then every size in the record moves.
+- *Measured:* a strip so thin makes gravity 6e6 or 4e9 times too strong with the record's G₅ (exact). That goes against
+  it, unless G₅ is that much less, and then every size in the record moves.
 - *What fits:* **L = ℓ/2.** Then our bulk isn't endless, it ends at position n's plane, 3e-10 to 5e-6 m off. Gravity has
   the right strength, and 624's test is met with room (estimate). Bare, that throat is 5e-11 to 8e-7 m wide, not ours.
   With lines L = 2πa/q, so the README's own size fits **with a gate of 1.6e-7 or 2.5e-10.**

@@ -15,7 +15,7 @@ one. A *clock* is the throat's radius over c. *S²*, *S³*: round in our three d
 3. **They aren't steady.** What print called steady in 1993 rested on a flaw (READ, below). By my sums the simplest goes
    e-fold in 1 to 2 clocks, and faster ways to fall have no end.
 4. **A field that only changes gravity's strength can't do it** unless that strength turns over on the way (exact, five
-   dimensions too, S1). So 585 with 586 can't. In print: gr-qc/0612032, p. 3.
+   dimensions too, S1). That goes against 585 with 586. In print: gr-qc/0612032, p. 3.
 5. **The best thing found, section 2, needs the bulk's magnetic lines** and nothing below nought. So it holds a throat
    without your hypothesis, not by it.
 
@@ -31,7 +31,8 @@ one. A *clock* is the throat's radius over c. *S²*, *S³*: round in our three d
 - **Far off** (exact, G10), r_h wide: no weight and a hidden charge of 1.73 E; or E here, −E there (139, 284), 2 E.
 - **The README's light as a wave** (G7): of 100 quanta 101.2 come back. What comes out there isn't the README's.
 
-**Proof A: light without hidden motion never passes** (exact; ordinary matter allowed, the throat may move; no twist).
+**Proof A: light without hidden motion never passes** (exact; ordinary matter allowed, the throat may move; no twist; no
+hidden size nought on the way).
 1. Light can't run at right angles to a direction that is time. So all along its way every hidden y is one of space.
 2. Take the front made of the sphere and all of y; the light runs at right angles to it. By the law of light rays, with
    null energy nowhere below nought, a root of the front's size only bends inward along the way.
@@ -48,7 +49,8 @@ one. A *clock* is the throat's radius over c. *S²*, *S³*: round in our three d
    light has no part along the corner: u u' = Re(z z').
 4. As x runs, z turns one way and z' the other, and z z' stays |z||z'| e^(iD). In a full turn there is a place where
    both Re z² = |z|²|cos D| and Re z'² = |z'|²|cos D|. There u²u'² > |z|²|z'|² cos² D = (Re z z')² = u²u'². That can't
-   be. ∎ *A hard search found none either (G5). With 0.6 of the turn it finds some at once.*
+   be. If cos D = 0, u' = 0, so z' = 0: no light. ∎ *A hard search found none either (G5). With 0.6 of the turn it finds
+   some at once.*
 
 **With only charges,** any number of hidden directions and any Sⁿ, the table without its corner has one pair, and β² ≥
 2n/(n−1). Light would need cos(βx − d) above nought over more than half a turn. ∎ (G4) Print had asked for open ones

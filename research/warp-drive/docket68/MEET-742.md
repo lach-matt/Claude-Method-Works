@@ -110,8 +110,9 @@ So nearby, cost is no obstacle: E has 10^7 to 10^10 times what is needed. The pl
    second still width, and that one holds. We pushed it 3 and 5 percent for 30 clocks and it only swung. The field has
    to pull about as hard as the push: 1.3e28 / 8.0e23 T, or 0.53 to 1 times 2.8e9 / 1.1e8 magnetic charges, with D at
    least 3.4 a. It costs about 1e-7 / 1e-10 of E. This is Maxwell's law. By Born and Infeld's it holds too. What the
-   known particles do in such a field isn't worked. The README's light in it at any one time is under 1e-15 of the
-   neck's energy. Each end looks like a magnetic pole, and the way is two-way.
+   known particles do in such a field isn't worked. *[769, 2026-12-27: charged ones run along the lines and through;
+   `CHECK-769.md`, K9.]* The README's light in it at any one time is under 1e-15 of the neck's energy. Each end looks
+   like a magnetic pole, and the way is two-way.
 3. *With E at the throat:* only a pull along it of the size that 738 found, about 2E/r_h. The sheet's own is 1e8 to 1e11
    times too weak.
 
