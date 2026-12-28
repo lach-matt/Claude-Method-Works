@@ -1,4 +1,4 @@
-# `tables/nist-levels/` — the neutral energy levels behind 25 rows of the spectra index
+# `tables/nist-levels/` — the neutral energy levels behind 25 rows of the spectra index, and two more
 
 Nine listings from the NIST Atomic Spectra Database (ASD), cut to the rows `tools/seriesdefect.py`
 needs to recompute the 25 rows of COORDINATES-2.13 whose `B` column is not an integer. Those rows
@@ -19,6 +19,17 @@ defects, and `B` is their **range** (max − min). See `docs/CAVEATS.md`.
 | `TlI_levels.csv` | Tl I | 42 + limit | `8c65923776228901aa18e1e26525db45` |
 | `FrI_levels.csv` | Fr I | 72 + limit | `261b4204c6971fdedc86b1f9930f602c` |
 
+**Two more, for another purpose: sulphur and chlorine** (fetched 2026-12-28 on the author's word). They
+stand behind no row of the index. They complete row 3 of the table: where the empty 3d and the 4s lie in
+each of sodium to argon, for `research/warp-drive/docket68/CELLS-864.md`. Their electrons share an open
+shell, so these two files keep **every** row below the first limit, parent terms and all, and that limit.
+`tools/seriesdefect.py` doesn't read them.
+
+| file | spectrum | rows kept | md5 |
+| --- | --- | --- | --- |
+| `SI_levels.csv` | S I | 179 + limit | `662fb60969088663f3121d22885be71f` |
+| `ClI_levels.csv` | Cl I | 256 + limit | `1a9432170b83466aab475e03a0efd3b6` |
+
 The first line of each file is NIST's CSV header and the second a `#` comment saying which rows were
 kept. The levels are in cm⁻¹, and the prefixes, suffixes and uncertainties are as NIST printed them.
 
@@ -32,8 +43,11 @@ https://physics.nist.gov/cgi-bin/ASD/energy1.pl?de=0&spectrum=Na+I&units=0&forma
   &biblio=on&temp=
 ```
 
+The two of 2026-12-28 came the same way, with `spectrum=S+I` and `spectrum=Cl+I`, each served whole and
+fresh (382 and 379 rows).
+
 `units=0` is cm⁻¹. NIST's CSV wraps every field as `="…"`; that wrapping is removed and nothing else
-is changed. Each file keeps the single-valence rows below the first limit (no parenthesised parent
+is changed. Each of the nine files keeps the single-valence rows below the first limit (no parenthesised parent
 term), which are the only rows a one-electron series can be drawn from, and that limit row. The nine
 limit rows are the ionisation energies NIST's ionisation-energy service (`ie.pl`) returned the same
 day; `tools/seriesdefect.py` holds those as `NIST_IE_CM1`, and its selftest checks each against the

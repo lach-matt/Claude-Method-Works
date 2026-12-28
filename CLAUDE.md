@@ -87,7 +87,8 @@ no isotope is typed. **Regenerate, never hand-edit**; `--verify` and `--selftest
 `tables/ciaaw/README.md` and `docs/ATOMIC-WEIGHTS.md`. **`tables/nist-levels/`** is nine NIST ASD
 neutral level listings (B, Na, Al, Ga, In, Cs, Lu, Tl, Fr I), fetched 2026-10-17 through a web-fetch
 connector because the proxy refuses physics.nist.gov, cut to the single-valence rows below the first
-limit. It is not regenerable here, so never hand-edit it. **`tools/seriesdefect.py`** reads it to settle
+limit; and two more, S I and Cl I, fetched 2026-12-28 the same way on the author's word, every row below
+the first limit. It is not regenerable here, so never hand-edit it. **`tools/seriesdefect.py`** reads the nine to settle
 what the 25 non-integer values in COORDINATES-2.13's B column are: the **range** (max − min) of each
 series' quantum defects, whose median is the row's δ. That reproduces 25 of 25, with the printed limit
 in cm⁻¹ (NIST's neutral ionisation energy) and R reduced by the standard atomic weight. See
