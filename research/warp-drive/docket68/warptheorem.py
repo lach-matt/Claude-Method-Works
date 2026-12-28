@@ -28,7 +28,8 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  alpha_s 0.1180), its band 0.017 to 14 nm across alpha_s's 1 sigma, 0.035 to 8.8 nm across m_t's
                  (620, M-FLOOR-EDITION; 0.611 nm at 539's inputs of three epochs); it no longer holds, for our plane's
                  own thickness ends that sum 4.5 to 5.2 powers of ten too early; the figures at ell_H are kept as
-                 those of one example); the top Tan
+                 those of one example; the theorem's own least ell is 22.4 l_P = 3.6e-34 m (M1), and a body's README
+                 is at the small end for ell over 3.0e-20 m, the example for ell over 1.0e-26 m); the top Tan
                  et al. 2020's 68 % bound at k = 3, |beta_3| <= 7.5e-5, through Maartens-Koyama (41) (restated at
                  624, M-TOP-HUST; 13.964 um at Adelberger et al. 2007's 1.3e-4, kept on record as superseded).  At
                  the example README: 4.06417e-22 m and 3.53036e10 J at ell_H (r_h/ell = 6.1e-13); 9.07553e-21 m and
@@ -1903,7 +1904,8 @@ ROWS_542 = {
                "so one rotation survives, and the other reflection makes the Komar angular momentum vanish "
                "identically (E1, exact; normalised on slowly rotating Kerr); Corollary III.3.1 (2104.08222v1 p. 16, "
                "READ); the data's distance from Schwarzschild O((ell/r0)^2), 2.5e-3 at r0 = 20 ell, and the "
-               "formation's roundness 10 l5/r0, at most 4.2e-18 (E3, at ell_H of 620).  The corollary's threshold "
+               "formation's roundness 10 l5/r0, 4.2e-18 at ell = 0.667 nm, and at most 3.2e-3 for a README of 7.12e9 "
+               "bits or more at any ell from 22.4 l_P up (E3; 898).  The corollary's threshold "
                "is not quantified in the paper; both margins fall with N, so it holds for every N above a finite "
                "value"),
     "O3gs": ('O', "O3gs our face under every gravitational perturbation at the small end: the master quantities of "
@@ -2229,7 +2231,8 @@ CURRENT_BASIS = {
     "ENCODE": "encode_labels C0-C7: the last state's labels in one fixed gamma-coded encoding, canonical, exact, the "
               "same at every lattice point (439)",
     "M1s": "m1_small (C4 verified, 269); c4_oneway (C4 one-way verified, 310)",
-    "M1": "m1_large M0-M10 on C3's large brane hole (Figueras and Wiseman, READ), through the bounce's map QB -- on QB",
+    "M1": "m1_large M0-M10 on C3's large brane hole (Figueras and Wiseman, READ), for ell of 22.4 l_P or more (M5), "
+        "through the bounce's map QB -- on QB",
     "M1P2xs": "c8_level V0-V10 (verified 341): position 2's side at the small end, on the one-way object",
     "M1P2x": "m1p2x_large Y1-Y9: the glued object's isometry, position 2's face's junction, its blueshift bounded",
     "FARs": "far_small F0-F11 (347-355; verified 355): every far surface at least as deep as it is wide strictly "
@@ -2636,8 +2639,9 @@ BASIS_720 = {
         "or of the whole object at once, on one surface that no signal runs along (SCAN-707.md)"),
     "SOURCE": ("SOURCE-PROOF.md at the large end, as SOURCEs -- theorized steps named; N alone reaches the emitter "
         "by gravity's own waves, since light does not enter the bulk (676, MB); the README is written on our "
-        "plane by light and gravity's waves, which are nearly all that a hole so cold gives out at the "
-        "largest ell (write_massless W8); the read either within the object's label lifetime or of the whole "
+        "plane by light and gravity's waves, which are nearly all that a hole so cold gives out at the largest ell "
+        "(write_massless W8); at a smaller ell neutrinos join, which isn't worked (WRITE-702, 6); the read either "
+        "within the object's label lifetime or of the whole "
         "object at once, on one surface that no signal runs along (SCAN-707.md)"),
     "O3g": ("face_grav W5: Dafermos, Holzegel and Rodnianski's linear stability of Schwarzschild (READ); the "
         "plane reads Schwarzschild to O((ell/r0)^2); the opposite kind odd_motion D0-D8, on like sides, "
@@ -2760,7 +2764,8 @@ NOTE_720 = {
         "by itself (three_rows W1), so E7 is no longer needed and is kept"),
     "WRITEs": ("The figure is the example README's, whose hole is narrower than our plane is thick and so outside "
         "MB's proof; the time does not need MB, its hold does. It grows nearly as N: 0.76 to 0.99 clocks a "
-        "bit there, and for a body of 2.5e28 bits 10 to 14 minutes at the smallest ell (trip_702). A charge "
+        "bit there, and for a body of 2.5e28 bits 10 to 14 minutes at ell = 0.667 nm, less below it, as ell^(1/3) "
+        "(trip_702). A charge "
         "lets the heat out along its lines and so shortens the write (estimate): 13 to 18 hours become 26 s "
         "to 3.5 minutes for a body with 15,500 at the largest ell, and the example's one charge takes 2 to "
         "18 percent off. Gravity's own waves have no rest mass either: they would save 10 to 17 percent, and "
@@ -2814,9 +2819,9 @@ BASIS_721 = {
         "taken as given"),
     "ARRIVALs": ("arrival_small V0-V14 (verified 348): E(N) forms our face as it arrives, all at once; the bits "
         "over the write (passage_est); held on our plane by its magnetic charge, MB's (705); the aim "
-        "MOUTH-720.md section 6: the hole has to start slower against the light's point than 2e-6 m/s at "
-        "the smallest ell, or 5e-5 m/s with its charges (mouth_light A12); taken as given, and at the "
-        "smallest ell the opening's own grain is already too coarse, by about 2 (estimate)"),
+        "MOUTH-720.md section 6: the hole has to start slower against the light's point than 2e-6 m/s at ell = 0.667 "
+        "nm and below, or 5e-5 m/s with its charges (mouth_light A12); taken as given, and there the opening's own "
+        "grain is already too coarse, by about 2 (estimate)"),
     "B4ds": ("b4d_small D0-D18: regular wherever classical GR is kept; five Planck-scale places located and "
         "bounded (M-PLANCK-ENDS) -- on QB; the aim taken as given, WRITEs' and ARRIVALs' (697, 720)"),
     "B3s": ("b4d_small D10 (351): every cell a row computed, derived, verified or M's; the interior QB's -- on "
@@ -2838,8 +2843,8 @@ NOTE_721 = {
         "With its charges the hole calms by itself; without them something has to do it, about six times a "
         "second. The figures are for a body's hole: 1 part in 100 moves it by a twentieth of its radius, "
         "and about 1 in 5 throws it out"),
-    "ARRIVALs": ("The charges go in at the same moment and on the same point (697). At the smallest ell the row "
-        "takes as given a start that an estimate says the opening does not give: its own grain sets the "
+    "ARRIVALs": ("The charges go in at the same moment and on the same point (697). At ell = 0.667 nm and below the "
+        "row takes as given a start that an estimate says the opening does not give: its own grain sets the "
         "hole moving twice as fast as the light can catch (mouth_light A12)"),
     "B4ds": ("Nothing the row proves changes; it says what it takes"),
     "B3s": ("Nothing the row proves changes; it says what it takes"),
@@ -2870,7 +2875,8 @@ RL_ROW = ('N', "RL the README's release at position n that M ruled at 432 (2), a
           "in all the white time every known kind of particle and the bulk's own waves together bring out 5 in a "
           "million of a body's bits (handover C13).  No law was found that forbids it for a white hole.  One "
           "published bound would for anything that holds itself together and is as full as it can be, S r_h/c before "
-          "its bits even start to come out, 490 s to 3.4 h for a body (Dvali 2021, READ; orders of magnitude, and "
+          "its bits even start to come out, for a body 490 s at ell = 0.667 nm and 3.4 h at the largest, as "
+          "ell^(1/3) (Dvali 2021, READ; orders of magnitude, and "
           "white holes not named).  The count was 490's (face2_hold K2), withdrawn at 491 for having our energy "
           "leave there; it does not ask whose energy it is.  Not in the row: how long the release takes, what "
           "carries it, and how the README gets from the face to the parts of the copy (HANDOVER-721.md, "
@@ -3070,8 +3076,9 @@ B9_ROW = ('B', "B9 any empty five-dimensional shape, set at every depth of 638's
           "item 728 (M: 'Yes').  lemmas/corridor_exact8.py L1-L4 (exact): the rule for a change of scale; Omega = 1 + "
           "sum |w|/a linear, so its second derivatives vanish off the walls; the bulk, its constant, the walls' bends "
           "and their pushes add up to (2/15) a^3 sqrt(g5) R5 for any g5.  Published for walls like these "
-          "(hep-th/0002076, READ).  Not covered besides the far end: ell at its real size (r_h/ell, 2e-11 to 1e-8 for a "
-          "body), our plane with matter and light on it, and the quantum step")
+          "(hep-th/0002076, READ).  Not covered besides the far end: ell at its real size (r_h/ell, for a body 2e-11 "
+          "at the largest ell, 1e-8 at 0.667 nm, 0.1 at 3.0e-20 m), our plane with matter and light on it, and the "
+          "quantum step")
 LEMMAS_NOW = [r for c, n, s_, t in LEMMAS_NOW
               for r in (((c, n, s_, t), B9_ROW) if n.split()[0] == "B8" else ((c, n, s_, t),))]
 CURRENT_BASIS["B9"] = "corridor_exact8 L1-L4, exact; M's shape of 638; the far end, ell's real size and matter left out"

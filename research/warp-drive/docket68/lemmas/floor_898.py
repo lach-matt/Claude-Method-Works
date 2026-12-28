@@ -212,6 +212,7 @@ NOTE = {
 }
 NAMES_END = {"G1", "G3", "H3", "SETTLE", "QB"}                # rows whose text has ell_H, 0.667 or 0.611
 SAYS_SMALLEST = {"WRITEs", "ARRIVALs"}                        # rows whose text says "the smallest ell"
+NAMED_906 = NAMES_END | {"ARRIVALs", "B9", "RL", "WRITEs"}   # since item 906: 0.667 nm named there as one example
 MIDDLE_TOO = {"G1", "G2", "G3", "H1", "O2"}                   # rows that GMID carries through the middle
 
 
@@ -483,7 +484,7 @@ def checks():
     count = {}
     for k in keys:
         count[CLASS.get(k)] = count.get(CLASS.get(k), 0) + 1
-    r.append(("c15", len(keys) == 99 and set(keys) == set(CLASS) and ends == NAMES_END and small == SAYS_SMALLEST
+    r.append(("c15", len(keys) == 99 and set(keys) == set(CLASS) and (ends, small) in ((NAMES_END, SAYS_SMALLEST), (NAMED_906, set()))
               and st["PROVED on RL"] == 9 and set(NOTE) <= set(keys),
               "%d rows: %s; the old end is named in %s, 'the smallest ell' in %s; statuses %s" % (
                   len(keys), ", ".join("%d %s" % (v, k) for k, v in count.items()), " ".join(sorted(ends)),
