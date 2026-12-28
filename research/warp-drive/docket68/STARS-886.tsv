@@ -1,0 +1,59 @@
+id	authors	year	claim	how read
+s41586-026-10579-4 (also 2508.21748)	Juodzbalis and others	2026	Weighed dot A2744-QSO1, z 7.04: gas turns as round a point, 5e7 suns; at least 10^(6.75+-0.15); star cluster would need under 0.2 pc; glow 0.01 to 0.02 of the limit; scattering ruler nearly 100 times too light	READ
+2611.37914	Zou and others	2026	Same dot, new spectra: weight by lines 10^6.7 to 10^7.3, by turning 10^(7.7+-0.3); widths follow gravity; metals 0.2 to 3 percent of the sun's; no change over 2.8 years	READ
+2612.38301	Singha, Nakazato, Combes, Tee	2026	CAPERS-COS 105080, z 5.58: broad red line rose 16-fold 2023 to 2025, faded within 55 days, 35,000 km/s; 1e9 to 10^9.5 suns, nine times its stars	READ
+2503.16595	Rusakov and others	2025 (Nature 2026)	12 dots and a stack: line wings exponential, so light scattered by electrons; 1e5 to 1e7 suns, 100 times under earlier weights; 0.7 to 4.2e24 electrons a square cm	READ
+2609.09274	Sun and others	2026	117 dots, host taken off: 4,200 to 4,800 K, 700 to 2,000 au; four rulers give 1e4 to 1e5 suns, glow some 50 limits	READ
+2609.09265	Curtis and others	2026	5 dots: wraps of 700 to 15,000 suns, hole under a third, 87 to 299 limits (cross-check, not cited in the page)	READ
+2611.24217	Wang	2026	29 dots: line width near 1,760 km/s, scatter 0.054 dex; 23 to 28 percent of the broad light above escape speed at a light-borne face	READ
+2511.21820	de Graaff and others	2025	146 dots, z 2.0 to 9.3: one warmth about 5,000 K over 2 dex, tail to 2,000 K; gas 1e9 to 1e11 a cubic cm, 1e24 to 1e26 a square cm	READ
+2503.16596	Naidu and others	2025 (Nature 2026)	MoM-BH*-1, z 7.7569: break 7.7 (+2.3, -1.4), stars at most 3, pure A stars under 5; names the 'black hole star'	READ
+2503.16600	de Graaff and others	2025	The Cliff, z 3.55: break 6.9 (+2.8, -1.5); stars and dust fail; no hot dust	READ
+2606.06575	Gentile and others	2026	Quasi-star fits: 5,000 K, 10^44.4 erg/s, 1500 au, whole 2e6 suns; lacks broad helium, hot dust, high ions	READ
+2603.02317	Liu and others	2026	Atmosphere library; the local dot 'Egg': 4,500 K, 1e-11 g a cubic cm at the face; under 1e4 suns if round, 1e6 if a disc	READ
+2512.03130	Inayoshi and Ho	2025	Review: 6e-5 a cubic Mpc at z 4 to 8, 1 percent of big halos at a time; dust under 1e6 suns; X-rays, radio weak	READ
+2608.01647	Stone and others	2026	17 dots: continuum changes under 3 percent, red line under 4; ordinary fed holes about 6	extract
+2512.05180	Zhang and others	2025	Lensed dot R2211-RX1, z 4.3 (from colours): four images 80 to 130 years apart (our time) differ by up to 0.7 mag; glow goes as warmth^(4.9+-1.0)	READ
+2512.17997	Cantiello and others	2025	Quasi-stars cooler than 5,000 to 5,200 K pulse; periods 20 to 180 years; hotter ones are still	READ
+2611.26685	Ma and others	2026	Dots at z 2.1 to 2.55: nearly 35 times fewer than at z 4 to 8 (abstract); says the J1030 field is the richest of its set (text)	READ
+2606.30253	Loiacono and others	2026	One field, five dots: no drop in number from z 4.5 to 2.4	extract
+2611.00195	Tanaka and others	2026	Candidate dot at z 10.361	extract
+2507.10659	Lin and others	2025	Three dots at z 0.1 to 0.2	extract
+2601.09778	Hviding and others	2026	X-ray dot, z 3.28: 6,400 K red light and 10^44.18 erg/s in X-rays through about 1e22 a square cm	READ
+2512.02096	Fu and others	2025	Two dots at z 2.87 and 2.93 with X-rays, radio and infrared: on the way to quasars	READ
+2612.04417	Urrutia and others	2026	Dots are galaxies pressed by mergers; a wrap forms above 1.2 to 2.9 limits	extract
+2612.35148	Urrutia, Fairbairn, Vaskonen, Ellis	2026	Light seeds, fed in wraps, make both dots and quasars; 500 to 1 over rare heavy seeds; hole in 90 percent of halos over 3e10; direct collapse 3 to 5 times too rare	READ
+2609.22507	Lu	2026	Very heavy stars with no hole: right brightness, life about 1 million years, no model for the broad lines	READ
+2606.02539	Ilie	2026	Dark stars of 2.6e6 suns fall in, leave quasi-stars with a hole of a tenth	READ
+0711.4078	Begelman, Rossi, Armitage	2008	Quasi-stars: fed at the limit of the whole; least warmth about 4,000 K; below it the wrap blows off	READ
+2405.00084	Coughlin and Begelman	2024	Boiling at full speed inside: hole up to 0.62 of the whole, in 23 to 46 million years; density r^-1/2, pressure r^-3/2; older end 0.017	READ
+2507.09085	Begelman and Dexter	2025	Dots are late quasi-stars; growth t/(39 to 77 Myr); gas bears 0.003 of the pressure; most or all great holes pass through	READ
+2505.06965	Kido and others	2025	Least wrap 2 L r/v^3 (70 suns at 1e16 cm); face 5,000 to 7,000 K; sheds 0.3 suns a year at 1e4 K; bare it would throw out 1e58 erg against 1e56	READ
+2603.21714	Roman-Garza and others	2026	Feeding = (1-e)/e 4 pi G M_whole/(kappa c); star falls in at 3.5 to 6.6e4 suns; metals don't matter; up to 1e7 to 1e8 years	READ
+2611.03819	Hassan and others	2026	Newest quasi-star model: no limit on the hole's share, to nearly the whole; continuum fits, strong lines don't; 1e5 to 1e7 suns	READ
+2610.20709	Wang and Inayoshi	2026	A wrap that starves shrinks, warms, turns blue in 5 to 50 million years	extract (sections II, III READ)
+2605.21589	Takasao and Inayoshi	2026	Magnetic wrap: 21 gauss at the face, taken as in giant stars; no measurement	READ
+2601.11203	Kuze and others	2026	Neutrinos from jets inside wraps: at best 30 percent of the sky's, TeV to PeV	READ
+1708.05292	Li, Fuller, Kishimoto	2017	A star of 5e4 to 5e5 suns falling in sheds several percent of its mass as neutrinos; heavier ones aren't hot enough	extract
+2107.01761	Nagele and others	2021	The same with real transport, about 1e4 suns: much less	extract
+2609.12049	Whalen and others	2026	Dots are direct-collapse holes still in their disc; numbers said to match	READ
+2610.23806	Hutsi	2026	Dots cluster 3 to 8 times as matter does; rare old holes would once; disfavours them unless tied to big halos	READ
+2612.23169	Haehnelt	2026	Old holes of 1e3 to 1e4 suns as seeds: 0.3 to 30e-12 of the dark matter over the share that is seen (sum s10)	READ
+1005.2942	Sethi, Haiman, Pandey	2010	Old magnetism over 3.6 nG keeps gas at 1e4 K; the sky allows about 2	extract
+1901.01434	Pandey, Sethi, Ratra	2019	Old magnetism of 0.1 nG takes away the gas's spin	extract
+2608.11400	Diaz and others	2026	Fields of 1e-14, 1e-10, 1e-8 G at the start all end at 1e-2 G; little say in the fall	READ
+2608.29727	Fakhry	2026	Gravity with one more field: 7 to 13 percent more seeds	extract
+2601.22991	Das, Kalita, Kakati	2026	Brane and other cosmologies can't be told apart by the seeds	extract
+2609.20021	Rong and others	2026	Dark matter that bounces feeds a hole to 1.4e6 suns at 1 cm2/g and 30 km/s	READ
+2606.02726	Cantiello and others	2026	A small hole of 1e-16 suns or more eats a sun within the age of the universe; pairs play no part	READ
+2606.02700	Gottlieb and others	2026	Stars that catch small holes: some burst, some go quietly (cross-check, not cited in the page)	READ
+2312.06782	Bellinger and others	2023	The sun could hide 1e-11 suns from birth, not 1e-10 (cross-check, not cited in the page)	READ
+2612.16062	Esser	2026	Thesis: holes near 1e19 g not over 78 percent of the dark matter, 3 sigma, from faint dwarf galaxies	READ
+2310.12668	Arrechea, Barcelo, Carballo-Rubio, Garay	2023	Stars past the usual limit held up by the vacuum, with mass below nought near the middle	extract
+2508.02100	Brustein, Medved, Simhon	2025	Frozen stars, strings with pressure as far below nought as can be, form by tunnelling	extract
+gr-qc/0109035	Mazur and Mottola	2001	Gravastar: vacuum inside, a thin stiff shell	extract
+1401.6562	Rovelli and Vidotto	2014	Planck star: bounces, quick inside, very long outside	extract
+2509.23490	Adler	2025	Claims the dots are gravastars with energy density below nought, red by depth; gives no brightness	READ
+2605.25709	Villani	2026	A hole of a moon's weight turning white: a fireball with a face, 0.5 to 1 MeV, over 1e43 erg	READ
+2610.08964	Gomez Gomez and others	2026	Waves from a small hole falling in: 0.16 to 230 radians off in a quasi-star at z 0.05, upper limits; only light holes near by	READ
+BORN-675.md	the record	2026	At least 2e-17 gauss between galaxies (used in s11)	record

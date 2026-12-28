@@ -129,6 +129,9 @@ makes it do so. *Who:* a sum. *M:* "Into position 2" (110). "no, but the README 
 times as wide as the hole, so the parts can't take it up at its edge (`CHECK-FLIP-841.md`, 2). A place that waits is
 owed. *Who:* a sum. *M:* "so that the README lands and sticks at position n" (764). "the bits are absorbed by position
 2, and rebuild is likely instantaneous" (136). "Position 2's expansion" (155).
+*[886 (`CHECK-886.md`): the README isn't the first thing out at n. Glow worth 0.236 of its energy, on top of it, meets
+their matter first, and the README then does 1.4 times as much to it. So loose atoms wait there when the build starts.
+Can the build start from loose atoms? If so the first glow is no debt.]*
 ### 11. Is enough of their matter at the spot, and what says "now" to all its parts?
 *Where:* the build. *We have:* a front at light's pace sets matter off, and that is known and used (`BUILD-720.md`).
 *Against it:* matter of theirs so near ours would have been felt; 70 kg of it fill a ball of 6 km at the least

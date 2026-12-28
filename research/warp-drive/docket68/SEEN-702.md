@@ -139,6 +139,7 @@ our face as radiation", and no row gives it power.
   *[Item 743 (`GLOW-743.md`, 0; `CHECK-743.md`, C): on a wormhole that stands still a part of it does: our hill turns
   some of the glow back, and it falls in and comes out there. With the full pull and nothing stirred it would be 0.42
   of the glow's power. No mouth in the record is like that.]*
+  *[Items 850, 886: on the one hole half of the glow comes out there, 0.24 E at the least, before the README.]*
 
 ## 5. What needs a word in the record
 
