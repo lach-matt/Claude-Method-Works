@@ -1,0 +1,169 @@
+part	table	what	answer
+m1	all	about	the tables, against the numbers in the coders' own pages
+m1	A1		(4, 63, 19)
+m1	A2		(4, 95, 39)
+m1	B1		(3, 38, 21)
+m1	B2		(3, 199, 65)
+m1	all	B2 both	((4, 1, 1, 0, 1, 0),)
+m3	all	about	the measured cells alone: strict asks, loose asks, empty cells within the values seen, half cells among them
+m3	A1	E	(1, 0, 1, 1, 0)
+m3	A1	strict	0
+m3	A1	loose	20
+m3	A1	empty	20
+m3	A1	turnings	16
+m3	A1	half_entries	(5, 7, 8)
+m3	A1	away	0
+m3	A2	E	(3, 1, 1, 3, 0)
+m3	A2	strict	0
+m3	A2	loose	12
+m3	A2	empty	12
+m3	A2	turnings	8
+m3	A2	half_entries	(4, 5, 8)
+m3	A2	away	0
+m3	B1	E	(0, 0, 0, 0, 0)
+m3	B1	strict	0
+m3	B1	loose	3
+m3	B1	empty	3
+m3	B1	turnings	4
+m3	B1	half_entries	()
+m3	B1	away	0
+m3	B2	E	(5, 1, 2, 5, 0)
+m3	B2	strict	0
+m3	B2	loose	21
+m3	B2	empty	21
+m3	B2	turnings	16
+m3	B2	half_entries	(4, 5, 7, 8)
+m3	B2	away	0
+m4	all	about	no language in any turning asks for a value that no row has
+m4	all	tried	4506
+m4	all	asked	0
+m5	all	about	hide each measured entry: its cell alone, then its cell and every trace; strict and loose
+m5	A1	1	(0, 16, False)
+m5	A1	2	(4, 16, False)
+m5	A1	3	(0, 4, False)
+m5	A1	9	(0, 8, False)
+m5	A2	1	(0, 8, False)
+m5	A2	2	(0, 4, False)
+m5	A2	3	(0, 8, False)
+m5	A2	9	(0, 8, False)
+m5	B1	1	(0, 4, False)
+m5	B1	2	(0, 4, False)
+m5	B1	3	(0, 2, False)
+m5	B2	1	(0, 16, False)
+m5	B2	2	(0, 8, False)
+m5	B2	3	(0, 4, False)
+m5	A1	2 and 9	0
+m6	all	about	the possible cells counted as rows too: hidden cells asked back; forbidden cells asked for all the same
+m6	A1	electron	2
+m6	A1	no_trace	0
+m6	A1	others	{1: 0, 2: 3, 9: 5}
+m6	A1	forbidden	(1, 19)
+m6	A2	electron	5
+m6	A2	no_trace	0
+m6	A2	others	{1: 5, 2: 5, 9: 5}
+m6	A2	forbidden	(19, 39)
+m6	B1	electron	0
+m6	B1	no_trace	0
+m6	B1	others	{1: 3, 2: 4}
+m6	B1	forbidden	(1, 21)
+m6	B2	electron	0
+m6	B2	no_trace	0
+m6	B2	others	{1: 3, 2: 5}
+m6	B2	forbidden	(13, 65)
+m7	all	about	votes for each entry, against a plain count of the other entries that lie in the same place
+m7	A1	votes	{4: 0.0, 5: 5.0, 6: 4.5, 7: 5.0, 8: 5.0, 10: 5.0, 12: 4.0, 13: 0.0, 14: 4.0, 15: 0.0, 16: 5.0}
+m7	A1	plain	{4: 0, 5: 6, 6: 2, 7: 4, 8: 6, 10: 3, 12: 2, 13: 0, 14: 0, 15: 0, 16: 3}
+m7	A1	r	0.93
+m7	A2	votes	{4: 5.0, 5: 5.0, 6: 4.75, 7: 5.0, 8: 5.0, 10: 4.0, 12: 5.0, 13: 1.0, 14: 4.0, 15: 0.0, 16: 0.0}
+m7	A2	plain	{4: 4, 5: 8, 6: 2, 7: 1, 8: 5, 10: 0, 12: 2, 13: 0, 14: 0, 15: 0, 16: 0}
+m7	A2	r	0.86
+m7	B1	votes	{4: 5.0, 5: 5.0, 6: 4.5, 7: 5.0, 8: 5.0, 9: 3.0, 10: 5.0, 12: 5.0, 13: 0.0, 14: 3.0, 15: 0.0, 16: 5.0}
+m7	B1	plain	{4: 3, 5: 3, 6: 2, 7: 3, 8: 3, 9: 0, 10: 1, 12: 2, 13: 0, 14: 0, 15: 0, 16: 1}
+m7	B1	r	0.82
+m7	B2	votes	{4: 5.0, 5: 5.0, 6: 5.0, 7: 5.0, 8: 5.0, 10: 3.0, 12: 1.67, 13: 3.0, 14: 4.5, 15: 0.0, 16: 5.0}
+m7	B2	plain	{4: 6, 5: 6, 6: 2, 7: 6, 8: 6, 10: 1, 12: 2, 13: 0, 14: 1, 15: 0, 16: 1}
+m7	B2	r	0.72
+m8	all	about	is the turned cell asked for more than the unturned one? (same, more, less)
+m8	A1		(24, 1, 1)
+m8	A2		(36, 0, 2)
+m8	B1		(13, 0, 1)
+m8	B2		(67, 4, 12)
+m9	all	about	shuffled tables: how often the electron's cell is there, or asked for by all five, all the same
+m9	A1		1
+m9	A2		97
+m9	B1		0
+m9	B2		90
+m10	all	about	the kinder way: which cell, put in, leaves the index least open? known charges first, then the half
+m10	A1	3	(1, 3, 9)
+m10	A1	1	(1, 1, 9)
+m10	A1	half	(7, 8)
+m10	A1	nearest	(5, 7, 8)
+m10	A2	3	(1, 1, 13)
+m10	A2	1	(1, 1, 11)
+m10	A2	half	(4, 5, 8)
+m10	A2	nearest	(4, 5, 8)
+m10	B1	3	(1, 1, 6)
+m10	B1	1	(1, 1, 6)
+m10	B1	half	(4, 5, 7, 8)
+m10	B1	nearest	(4, 5, 7, 8)
+m10	B2	3	(17, 5, 31)
+m10	B2	1	(9, 1, 31)
+m10	B2	half	(4, 5, 7, 8)
+m10	B2	nearest	(4, 5, 7, 8)
+m11	all	about	the count's axis dropped, or shuffled: is the order of the entries the same as before? (rank correlation)
+m11	A1		(0.9, 0.96)
+m11	A2		(0.96, 0.94)
+m11	B1		(0.94, 0.93)
+m11	B2		(0.73, 0.78)
+m12	all	about	who could hold the half alone; who is needed; for the light kept to our sheet, and running in the bulk
+m12	kept	bounds alone	(4, 5, 7, 8, 10)
+m12	kept	bounds needed	()
+m12	kept	no bounds alone	(4, 5, 7, 8, 9, 10)
+m12	kept	no bounds needed	()
+m12	bulk	bounds alone	(4, 5, 6, 7, 8, 10, 12, 13, 14, 15)
+m12	bulk	bounds needed	()
+m12	bulk	no bounds alone	(4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15)
+m12	bulk	no bounds needed	()
+m12	all	the half	-7/10
+m12	all	charge, electron hidden amount	-53/10
+m12	all	charge, electron hidden where	our sheet
+m12	all	charge, electron hidden may_hold	(10,)
+m12	all	count, neutron hidden	0
+m13	all	about	amounts
+m13	all	neutron_share	0.117
+m13	all	sharper	714285714.2857143
+m13	all	beside_like_us	(0.22, 0.43)
+m13	all	all_neutrinos	8.555555555555555e-11
+m13	all	hot_rule	16.9
+m14	all	about	does each asked number follow from the equations? plain elimination; m2 asks the program the same
+m14	all	electrons, nothing else may hold charge	True
+m14	all	electrons, charge may lie past our light too	False
+m14	all	the half, taken in one lump	True
+m14	all	kept: at home unseen	False
+m14	all	kept: past our light	False
+m14	all	bulk: at home	False
+m14	all	bulk: in the bulk	False
+m14	all	bulk: on other sheets	False
+m14	all	bulk, home read by its lines: on other sheets	False
+m14	all	bulk, home read by its lines: all that is away	True
+m15	all	about	a fifth table, my own and NOT blind, made to help the program: charge; light 0, heavy 1; where (0 seen, 1 unseen at home, 2 the bulk, 3 another sheet); the count that is over. The opposites and the neutrino go in as kinds that are known, with nothing over.
+m15	all	electron asked by	0
+m15	all	an electron with nothing over, by	3
+m15	all	strict	0
+m15	all	loose	18
+m15	all	with it back, away	0
+m15	all	home unseen, below nought, by	3
+m15	all	loose, with it back	29
+m16	all	about	without the bounds: whose votes change; how like the order stays; the electron's own votes then
+m16	A1	changed	(4, 6)
+m16	A1	r	0.93
+m16	A1	electron	4
+m16	A2	changed	(6,)
+m16	A2	r	0.96
+m16	A2	electron	5
+m16	B1	changed	()
+m16	B1	r	1.0
+m16	B1	electron	0
+m16	B2	changed	(12,)
+m16	B2	r	0.93
+m16	B2	electron	5

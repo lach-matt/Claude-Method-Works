@@ -201,7 +201,7 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 828 to 881 (the one hole that is the README, the whole chain as one statement, the eleven
+**Where it stands, at items 828 to 882 (the one hole that is the README, the whole chain as one statement, the eleven
 open questions, the bulk's map out to its edges).**
 - **The one hole (828 to 834).** You said what sits in the middle: a hole, and it is the README itself. Our plane and
   position n's both run into it, 0.5 to 2 radii apart. Its own magnetic lines hold it midway, 1 to 1.9e9 at the
@@ -290,6 +290,11 @@ open questions, the bulk's map out to its edges).**
   none, c(n) matches that one number and needn't match anything else. Nobody can show that a half is missing, nor what
   sorted it, and as full as we are it can't have lain beside us ever since (`OTHERHALF-881.md`, `PRINT-881.md`,
   `CHECK-881.md`).
+- **Where the missing half could be (882).** The cypher program can't say where. Asked what could carry it, it names
+  the neutrino's other hand, which nobody has seen; that is a hint. If the count of matter has a light of its own, its
+  sums ask for that hand too (exact). It is the same missing piece that z(n), a(n) and c(n) asked for (866, 869, 876,
+  881). If that light keeps to our plane the half is at home; if it runs in a closed bulk, c(n) can be it, beside nine
+  other places (`MISSING-882.md`, `CHECK-MISSING-882.md`).
 - **No row's status moved.** The rows speak of a hole on our own plane, a bounce and a white face. Which of their words
   the one hole would change is listed for you.
 

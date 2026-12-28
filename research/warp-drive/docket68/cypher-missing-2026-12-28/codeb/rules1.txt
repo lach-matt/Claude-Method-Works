@@ -1,0 +1,23 @@
+RULES, CODING 1 (gap, door, tie, Q, C). "=>" reads "then". Law letters are the sheet's.
+A. Rules on single cells
+ 1. Place table: only these (gap,door,tie) exist. P0 0,3,2 | P1 0,3,1 | P2 0,2,0 | P3 0,2,1 | P4 1,3,1 | P5 2,1,0-1 |
+    P6 3,0-1,1 | P7 4,1,0 | P8 4,0,0 | P9 0,2,0. Any other triple has no place on the sheet (not listed, not shut).
+ 2. gap=2 => Q=0. (law c; and "0 for our light")
+ 3. gap=1 => Q=0 and C=0. (the other face has no ground of its own)
+ 4. gap=0 and tie=2 and Q=0 => C>=0. (entry 10's bound: no islands of opposites within the visible sky)
+B. Rules on passing from place to place
+ 5. door=0 => nothing there came from us. door=1 => what came from us had Q=0. (law c)
+ 6. So Q not 0 at gap 3 or 4 is home-grown there. It is allowed, but it never left our sheet.
+ 7. A parcel that crosses keeps its Q and C: what one ground loses the other gains. (law d)
+ 8. Law d on H and L: no rule here. Their exchange leaves Q and C, and so the cell, unchanged.
+C. Rules on sums (they need the amounts, which these coordinates do not carry)
+ 9. Law a for Q: on each closed ground taken by itself, the sum of Q x amount is 0. Our ground is gap 0 and 1 together.
+    A filled Q=+1 cell therefore calls for a filled Q=-1 cell on the same ground. Measured on ours to 1e-26 a heavy.
+10. Law a for C depends on law b, which the sheet leaves open. Three cases:
+    b0. C has no light of its own: no rule on the sum of C.
+    b1. C's light is kept to one sheet: the sum of C x amount is 0 on each closed sheet by itself.
+        Entries 1 to 3 give +5.3 +0.7 -5.3 = +0.7e-10 a grain, if what we see stands for the whole sheet. The rest of
+        gap 0 must then hold -0.7e-10 a grain, with Q=0 in sum, as Q is already even. Other gaps cannot help.
+    b2. C's light runs in the bulk: if the bulk is closed, the sum over all gaps together is 0 and no one sheet need be
+        even. If the bulk is open, no rule. Lines then cross gap 2, and entry 12's bound (3e-76) applies to them.
+11. Law a speaks of a closed space. The sheet does not say whether any of the grounds is closed; rules 9, 10 rest on it.

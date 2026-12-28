@@ -1,0 +1,119 @@
+entry	state	q	c	h	s	t	reason
+1	occupied	1	1	1	0	0	measured, over, 5.3e-10 per grain of light
+2	occupied	0	1	1	0	0	measured, over, 0.7e-10 per grain of light
+3	occupied	-1	-1	0	0	0	measured, over, as many as the protons
+4	possible	0	-1	0	0	1	surplus unknown, either sign or none; read only by the first elements
+4	possible	0	0	0	0	1	surplus unknown, either sign or none; read only by the first elements
+4	possible	0	1	0	0	1	surplus unknown, either sign or none; read only by the first elements
+5	possible	0	-1	0	0	2	surplus unknown; weight unknown, so pull or no tie now
+5	possible	0	-1	0	0	3	surplus unknown; weight unknown, so pull or no tie now
+5	possible	0	0	0	0	2	surplus unknown; weight unknown, so pull or no tie now
+5	possible	0	0	0	0	3	surplus unknown; weight unknown, so pull or no tie now
+5	possible	0	1	0	0	2	surplus unknown; weight unknown, so pull or no tie now
+5	possible	0	1	0	0	3	surplus unknown; weight unknown, so pull or no tie now
+6	possible	0	-1	0	1	2	no charge, so free to be in the bulk; surplus and weight unknown
+6	possible	0	-1	0	1	3	no charge, so free to be in the bulk; surplus and weight unknown
+6	possible	0	0	0	1	2	no charge, so free to be in the bulk; surplus and weight unknown
+6	possible	0	0	0	1	3	no charge, so free to be in the bulk; surplus and weight unknown
+6	possible	0	1	0	1	2	no charge, so free to be in the bulk; surplus and weight unknown
+6	possible	0	1	0	1	3	no charge, so free to be in the bulk; surplus and weight unknown
+7	possible	0	-1	-1	0	2	weight only is known; H and L unknown
+7	possible	0	-1	0	0	2	weight only is known; H and L unknown
+7	possible	0	-1	1	0	2	weight only is known; H and L unknown
+7	possible	0	0	-1	0	2	weight only is known; H and L unknown
+7	possible	0	0	0	0	2	weight only is known; H and L unknown
+7	possible	0	0	1	0	2	weight only is known; H and L unknown
+7	possible	0	1	-1	0	2	weight only is known; H and L unknown
+7	possible	0	1	0	0	2	weight only is known; H and L unknown
+7	possible	0	1	1	0	2	weight only is known; H and L unknown
+7	shut	1	1	1	0	1	proton: a charged thing on our sheet gives light, so it is not among the unseen
+7	shut	1	1	1	0	2	proton: a charged thing on our sheet gives light, so it is not among the unseen
+7	shut	-1	-1	0	0	1	electron: a charged thing on our sheet gives light, so it is not among the unseen
+7	shut	-1	-1	0	0	2	electron: a charged thing on our sheet gives light, so it is not among the unseen
+7	shut	-1	-1	-1	0	1	opposite of the proton: a charged thing on our sheet gives light, so it is not among the unseen
+7	shut	-1	-1	-1	0	2	opposite of the proton: a charged thing on our sheet gives light, so it is not among the unseen
+7	shut	1	1	0	0	1	opposite of the electron: a charged thing on our sheet gives light, so it is not among the unseen
+7	shut	1	1	0	0	2	opposite of the electron: a charged thing on our sheet gives light, so it is not among the unseen
+8	possible	0	-1	-1	0	2	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	-1	-1	0	3	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	-1	0	0	2	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	-1	0	0	3	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	-1	1	0	2	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	-1	1	0	3	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	0	-1	0	2	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	0	-1	0	3	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	0	0	0	2	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	0	0	0	3	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	0	1	0	2	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	0	1	0	3	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	1	-1	0	2	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	1	-1	0	3	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	1	0	0	2	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	1	0	0	3	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	1	1	0	2	H and L free; weight little (pull) or none (no tie now)
+8	possible	0	1	1	0	3	H and L free; weight little (pull) or none (no tie now)
+9	occupied	0	1	1	0	2	seen to fall in as ours: H over, neutrons leave C over; not readable now
+9	possible	0	0	1	0	2	if only protons with their electrons fell in, H is over and C is nought
+10	possible	1	1	1	0	3	proton: matter or opposites, beyond our farthest light
+10	possible	0	1	1	0	3	neutron: matter or opposites, beyond our farthest light
+10	possible	-1	-1	0	0	3	electron: matter or opposites, beyond our farthest light
+10	possible	0	-1	0	0	3	neutrino: matter or opposites, beyond our farthest light
+10	possible	-1	-1	-1	0	3	opposite of the proton: matter or opposites, beyond our farthest light
+10	possible	0	-1	-1	0	3	opposite of the neutron: matter or opposites, beyond our farthest light
+10	possible	1	1	0	0	3	opposite of the electron: matter or opposites, beyond our farthest light
+10	possible	0	1	0	0	3	opposite of the neutrino: matter or opposites, beyond our farthest light
+10	possible	0	0	0	0	3	nothing over there on either side
+10	shut	-1	-1	-1	0	0	opposite of the proton: no islands of opposites nearer than about the visible sky
+10	shut	0	-1	-1	0	0	opposite of the neutron: no islands of opposites nearer than about the visible sky
+10	shut	1	1	0	0	0	opposite of the electron: no islands of opposites nearer than about the visible sky
+11	possible	0	0	0	0	2	bears nothing: it has no ground of its own, so this is its only cell
+12	possible	0	-1	-1	1	2	H and L free, nought for our light; bounded by the weight of its lines
+12	possible	0	-1	0	1	2	H and L free, nought for our light; bounded by the weight of its lines
+12	possible	0	-1	1	1	2	H and L free, nought for our light; bounded by the weight of its lines
+12	possible	0	0	-1	1	2	H and L free, nought for our light; bounded by the weight of its lines
+12	possible	0	0	0	1	2	H and L free, nought for our light; bounded by the weight of its lines
+12	possible	0	0	1	1	2	H and L free, nought for our light; bounded by the weight of its lines
+12	possible	0	1	-1	1	2	H and L free, nought for our light; bounded by the weight of its lines
+12	possible	0	1	0	1	2	H and L free, nought for our light; bounded by the weight of its lines
+12	possible	0	1	1	1	2	H and L free, nought for our light; bounded by the weight of its lines
+12	shut	1	1	1	1	2	proton: charged things do not leave their sheet (law c)
+12	shut	1	1	1	1	3	proton: charged things do not leave their sheet (law c)
+12	shut	-1	-1	0	1	2	electron: charged things do not leave their sheet (law c)
+12	shut	-1	-1	0	1	3	electron: charged things do not leave their sheet (law c)
+12	shut	-1	-1	-1	1	2	opposite of the proton: charged things do not leave their sheet (law c)
+12	shut	-1	-1	-1	1	3	opposite of the proton: charged things do not leave their sheet (law c)
+12	shut	1	1	0	1	2	opposite of the electron: charged things do not leave their sheet (law c)
+12	shut	1	1	0	1	3	opposite of the electron: charged things do not leave their sheet (law c)
+13	possible	1	1	1	2	2	proton: a sheet beside ours, pulls on us
+13	possible	0	1	1	2	2	neutron: a sheet beside ours, pulls on us
+13	possible	-1	-1	0	2	2	electron: a sheet beside ours, pulls on us
+13	possible	0	-1	0	2	2	neutrino: a sheet beside ours, pulls on us
+13	possible	-1	-1	-1	2	2	opposite of the proton: a sheet beside ours, pulls on us
+13	possible	0	-1	-1	2	2	opposite of the neutron: a sheet beside ours, pulls on us
+13	possible	1	1	0	2	2	opposite of the electron: a sheet beside ours, pulls on us
+13	possible	0	1	0	2	2	opposite of the neutrino: a sheet beside ours, pulls on us
+13	possible	0	0	0	2	2	nothing over on either side; a sheet beside ours, pulls on us
+14	possible	1	1	1	2	3	proton: a sheet apart, one start with ours
+14	possible	0	1	1	2	3	neutron: a sheet apart, one start with ours
+14	possible	-1	-1	0	2	3	electron: a sheet apart, one start with ours
+14	possible	0	-1	0	2	3	neutrino: a sheet apart, one start with ours
+14	possible	-1	-1	-1	2	3	opposite of the proton: a sheet apart, one start with ours
+14	possible	0	-1	-1	2	3	opposite of the neutron: a sheet apart, one start with ours
+14	possible	1	1	0	2	3	opposite of the electron: a sheet apart, one start with ours
+14	possible	0	1	0	2	3	opposite of the neutrino: a sheet apart, one start with ours
+14	possible	0	0	0	2	3	nothing over on either side; a sheet apart, one start with ours
+15	possible	1	1	1	2	4	proton: a sheet apart, a start of its own
+15	possible	0	1	1	2	4	neutron: a sheet apart, a start of its own
+15	possible	-1	-1	0	2	4	electron: a sheet apart, a start of its own
+15	possible	0	-1	0	2	4	neutrino: a sheet apart, a start of its own
+15	possible	-1	-1	-1	2	4	opposite of the proton: a sheet apart, a start of its own
+15	possible	0	-1	-1	2	4	opposite of the neutron: a sheet apart, a start of its own
+15	possible	1	1	0	2	4	opposite of the electron: a sheet apart, a start of its own
+15	possible	0	1	0	2	4	opposite of the neutrino: a sheet apart, a start of its own
+15	possible	0	0	0	2	4	nothing over on either side; a sheet apart, a start of its own
+16	possible	-1	-1	-1	0	3	opposite of the proton: before our start, turned as we reckon time
+16	possible	0	-1	-1	0	3	opposite of the neutron: before our start, turned as we reckon time
+16	possible	1	1	0	0	3	opposite of the electron: before our start, turned as we reckon time
+16	possible	0	1	0	0	3	opposite of the neutrino: before our start, turned as we reckon time
+16	possible	0	0	0	0	3	nothing over before our start
+17	possible	0	0	0	1	2	bears none of the three counts; none seen

@@ -1,0 +1,26 @@
+RULES, CODING 2 (kin, room, much, Q, H, L). "=>" reads "then". Law letters are the sheet's.
+A. Rules on single cells
+ 1. Place table: only these (kin,room) exist. P0 and P1 4,1 | P2 and P3 3,1 | P4 4,0 | P5 2,2 | P6 2,1 | P7 and P9 1,1 |
+    P8 0,1. Any other pair has no place on the sheet (not listed, not shut).
+ 2. room=2 => Q=0. (law c)
+ 3. room=0 => much=Q=H=L=0. (the other face has no ground of its own)
+ 4. kin=4, room=1: (Q,H,L) = (-1,-1,0) and (1,0,-1) are shut at every much. (entry 10's bound)
+    (0,-1,0) is not shut as a cell: something unseen, entry 7 or 8, could hold the same counts.
+ 5. kin=3, room=1, Q=0, H=L=1 => much=0. (entry 9: under 1e-12)
+ 6. kin=2, room=1, H not 0 => much<=2. (entry 13's weight bound, if its heavies weigh as ours do)
+    The same holds there for lights with Q not 0, as rule 9 ties them to the heavies.
+B. Rules on change
+ 7. Law d: in great heat a cell may pass to another with the same kin, room, Q and H-L. A step moves H and L together.
+    Neither H nor L is kept by itself. Q and H-L are.
+ 8. What moves between kin 4 and another ground has Q=0 (law c), and nothing at all moves between kin 4 and kin 0.
+C. Rules on sums (much gives the size to a power of ten only)
+ 9. Law a for Q: on each closed ground, the sum of Q x amount is 0. Kin 3 and 4 are one ground and are summed together.
+    P7 and P9 are two grounds though they share a pair. So Q=+1 and Q=-1 come in equal amounts on each ground.
+10. Law a for C=H-L depends on law b, which the sheet leaves open. Three cases:
+    b0. No light of its own: no rule on the sum of H-L.
+    b1. Light kept to one sheet: the sum of (H-L) x amount is 0 on each closed sheet. Entries 1 to 3 give +0.7e-10,
+        if what we see stands for the whole sheet, so the rest of kin 3 and 4 must hold -0.7e-10. That needs much>=1
+        with H-L<0 in a single entry, or several entries at much=0. Entry 9 (much=0) cannot do it alone.
+    b2. Light running in the bulk: if the bulk is closed, the sum over all kin and rooms is 0 and no one sheet need be
+        even. If it is open, there is no rule. Lines then cross room 2, and entry 12's bound (3e-76) applies to them.
+11. Law a speaks of a closed space. The sheet does not say whether any of the grounds is closed; rules 9, 10 rest on it.

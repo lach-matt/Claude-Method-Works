@@ -1,0 +1,21 @@
+RULES FOR CODING 1. Coordinates q c h s t (see CODING.md). "=>" reads "then". Every R rule is tested against every row.
+CELL RULES (a cell that breaks one is shut)
+R1  s=1 => q=0                      law c: charged things don't leave their sheet, so none is in the bulk
+R2  s>=1 => t>=2                    our light and the weak tie stay on our sheet
+R3  t=4 => s=2                      only a sheet with its own start has no tie at all with us
+R4  s=0 and t=1 or 2 => q=0         on our sheet a charged thing gives light (t=0); what fell into holes is
+                                    taken as one lot, with Q nought
+R5  t=0 => h>=0; t=0 and q=+1 => h=+1   no islands of opposites inside the visible sky (entry 10)
+R6  q=+1 => c=+1; q=-1 => c=-1      a READING of the carriers named, not a law given in the sheet
+SUM RULES (they bind a whole sheet, so they shut no single cell)
+S1  law a, for Q: on every closed sheet the lots sum to q=0. Entries 1 and 3 already do so on ours (better
+    than 1e-26 a heavy), so whatever else lies on our sheet must sum to q=0 by itself.
+S2  law a, for C, if C has a field kept to one sheet: on every closed sheet the lots sum to c=0. On ours entries 1 to 3
+    leave 5.3e-10 + 0.7e-10 - 5.3e-10 = +0.7e-10. So the rest of s=0 (t>=1) must sum to -0.7e-10: at least one cell with
+    s=0, t>=1, c=-1 must be filled. Entry 9 can't help: it adds to c=+1. Sheets at s=2 must each sum to c=0 alone.
+S3  law a, for C, if its field runs in the bulk: the sum is over s=0, 1 and 2 together. At least one cell with c=-1 and
+    t>=1 must be filled, at any s. A sheet alone need not sum to nought.
+S4  if C has no field: S2 and S3 fall away, and nothing is asked of any cell.
+MOVING RULES (what may turn into or cross to what)
+M1  a lot may change s only with q=0 (law c). A filled cell with q not 0 at s=2 was born there.
+M2  in great heat h may change while q and c stay (law d). So h now is not a count kept since the start; q and c are.

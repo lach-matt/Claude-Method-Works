@@ -1,0 +1,88 @@
+entry	state	gap	door	tie	Q	C	reason
+1	occupied	0	3	2	1	1	measured, 5.3e-10
+2	occupied	0	3	2	0	1	measured, 0.7e-10
+3	occupied	0	3	2	-1	-1	measured, 5.3e-10; L=+1 so C=-1
+4	possible	0	3	1	0	-1	carrier exists, surplus unknown either way; one of the three is filled
+4	possible	0	3	1	0	0	carrier exists, surplus unknown either way; one of the three is filled
+4	possible	0	3	1	0	1	carrier exists, surplus unknown either way; one of the three is filled
+5	possible	0	3	1	0	-1	unseen; surplus unknown
+5	possible	0	3	1	0	0	unseen; surplus unknown
+5	possible	0	3	1	0	1	unseen; surplus unknown
+6	possible	2	1	0	0	-1	unseen; weight unknown so tie 0 or 1; surplus unknown
+6	possible	2	1	0	0	0	unseen; weight unknown so tie 0 or 1; surplus unknown
+6	possible	2	1	0	0	1	unseen; weight unknown so tie 0 or 1; surplus unknown
+6	possible	2	1	1	0	-1	unseen; weight unknown so tie 0 or 1; surplus unknown
+6	possible	2	1	1	0	0	unseen; weight unknown so tie 0 or 1; surplus unknown
+6	possible	2	1	1	0	1	unseen; weight unknown so tie 0 or 1; surplus unknown
+6	shut	2	1	0	-1	-1	law c: charged things do not leave their sheet; sheet says no charged things there
+6	shut	2	1	0	-1	0	law c: charged things do not leave their sheet; sheet says no charged things there
+6	shut	2	1	0	-1	1	law c: charged things do not leave their sheet; sheet says no charged things there
+6	shut	2	1	0	1	-1	law c: charged things do not leave their sheet; sheet says no charged things there
+6	shut	2	1	0	1	0	law c: charged things do not leave their sheet; sheet says no charged things there
+6	shut	2	1	0	1	1	law c: charged things do not leave their sheet; sheet says no charged things there
+6	shut	2	1	1	-1	-1	law c: charged things do not leave their sheet; sheet says no charged things there
+6	shut	2	1	1	-1	0	law c: charged things do not leave their sheet; sheet says no charged things there
+6	shut	2	1	1	-1	1	law c: charged things do not leave their sheet; sheet says no charged things there
+6	shut	2	1	1	1	-1	law c: charged things do not leave their sheet; sheet says no charged things there
+6	shut	2	1	1	1	0	law c: charged things do not leave their sheet; sheet says no charged things there
+6	shut	2	1	1	1	1	law c: charged things do not leave their sheet; sheet says no charged things there
+7	possible	0	3	1	0	-1	weight measured, H and L unknown; one of the three is filled
+7	possible	0	3	1	0	0	weight measured, H and L unknown; one of the three is filled
+7	possible	0	3	1	0	1	weight measured, H and L unknown; one of the three is filled
+8	possible	0	3	1	0	-1	free
+8	possible	0	3	1	0	0	free
+8	possible	0	3	1	0	1	free
+9	possible	0	2	1	0	1	heavies and lights fell in as neutral matter, neutrons left over; count cannot be read
+9	possible	0	2	1	0	0	if only as many heavies as lights fell in; count cannot be read
+9	possible	0	2	1	0	-1	only if lights fell in beyond the heavies; count cannot be read
+10	possible	0	2	0	1	1	protons or turned electrons; beyond the farthest light
+10	possible	0	2	0	-1	-1	electrons or turned protons; beyond the farthest light
+10	possible	0	2	0	0	1	neutrons or turned neutrinos; beyond the farthest light
+10	possible	0	2	0	0	-1	neutrinos or turned neutrons; beyond the farthest light
+10	possible	0	2	0	0	0	no surplus; beyond the farthest light
+10	shut	0	3	2	0	-1	entry 10's bound read at P0: no islands of opposites nearer than about the visible sky
+11	shut	1	3	1	-1	-1	the other face has no ground of its own, so no surplus can stand there
+11	shut	1	3	1	-1	0	the other face has no ground of its own, so no surplus can stand there
+11	shut	1	3	1	-1	1	the other face has no ground of its own, so no surplus can stand there
+11	shut	1	3	1	0	-1	the other face has no ground of its own, so no surplus can stand there
+11	possible	1	3	1	0	0	no surplus of its own
+11	shut	1	3	1	0	1	the other face has no ground of its own, so no surplus can stand there
+11	shut	1	3	1	1	-1	the other face has no ground of its own, so no surplus can stand there
+11	shut	1	3	1	1	0	the other face has no ground of its own, so no surplus can stand there
+11	shut	1	3	1	1	1	the other face has no ground of its own, so no surplus can stand there
+12	possible	2	1	0	0	-1	free for counts other than Q; weighs in the bulk only, so tie 0
+12	possible	2	1	0	0	0	free for counts other than Q; weighs in the bulk only, so tie 0
+12	possible	2	1	0	0	1	free for counts other than Q; weighs in the bulk only, so tie 0
+12	shut	2	1	0	-1	-1	law c, and the sheet gives 0 for our light
+12	shut	2	1	0	-1	0	law c, and the sheet gives 0 for our light
+12	shut	2	1	0	-1	1	law c, and the sheet gives 0 for our light
+12	shut	2	1	0	1	-1	law c, and the sheet gives 0 for our light
+12	shut	2	1	0	1	0	law c, and the sheet gives 0 for our light
+12	shut	2	1	0	1	1	law c, and the sheet gives 0 for our light
+13	possible	3	0	1	1	1	protons or turned electrons; sheets never touched
+13	possible	3	0	1	-1	-1	electrons or turned protons; sheets never touched
+13	possible	3	0	1	0	1	neutrons or turned neutrinos; sheets never touched
+13	possible	3	0	1	0	-1	neutrinos or turned neutrons; sheets never touched
+13	possible	3	0	1	0	0	no surplus; sheets never touched
+13	possible	3	1	1	1	1	protons or turned electrons; sheets once touched
+13	possible	3	1	1	-1	-1	electrons or turned protons; sheets once touched
+13	possible	3	1	1	0	1	neutrons or turned neutrinos; sheets once touched
+13	possible	3	1	1	0	-1	neutrinos or turned neutrons; sheets once touched
+13	possible	3	1	1	0	0	no surplus; sheets once touched
+14	possible	4	1	0	1	1	protons or turned electrons; one start with ours
+14	possible	4	1	0	-1	-1	electrons or turned protons; one start with ours
+14	possible	4	1	0	0	1	neutrons or turned neutrinos; one start with ours
+14	possible	4	1	0	0	-1	neutrinos or turned neutrons; one start with ours
+14	possible	4	1	0	0	0	no surplus; one start with ours
+15	possible	4	0	0	1	1	protons or turned electrons; a start of its own
+15	possible	4	0	0	-1	-1	electrons or turned protons; a start of its own
+15	possible	4	0	0	0	1	neutrons or turned neutrinos; a start of its own
+15	possible	4	0	0	0	-1	neutrinos or turned neutrons; a start of its own
+15	possible	4	0	0	0	0	no surplus; a start of its own
+16	possible	0	2	0	1	1	protons or turned electrons; sheet says turned, which Q and C signs alone do not show
+16	possible	0	2	0	-1	-1	electrons or turned protons; sheet says turned, which Q and C signs alone do not show
+16	possible	0	2	0	0	1	neutrons or turned neutrinos; sheet says turned, which Q and C signs alone do not show
+16	possible	0	2	0	0	-1	neutrinos or turned neutrons; sheet says turned, which Q and C signs alone do not show
+16	possible	0	2	0	0	0	no surplus; sheet says turned, which Q and C signs alone do not show
+17	possible	2	1	0	0	0	none seen; bears neither Q nor C; weighs much, reach to us not stated
+17	possible	2	1	1	0	0	none seen; bears neither Q nor C; weighs much, reach to us not stated
