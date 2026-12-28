@@ -1,0 +1,38 @@
+# region_869.tsv -- item 869, 2: the main figures of REGION-869.md with their checks (2026-12-28)
+what	smallest l	largest l	unit	label	check or source	note
+the README's hole's radius	8.5e-18	2.1e-16	m	READ (from N)	BULKMAP-815, 5	
+hand's rest energy on both sides of n's plane, full tie, 33 MeV	1269	50.4	GeV	computed	g5	633; 25 in AXIS-866 counts one side
+our distance from n's edge, planes 1.2; 2.0; 3.7 radii apart	65; 109; 201	65; 109; 201	lengths	exact as a law	g5	the same at any l
+lengths asked so that our 0.05 eV isn't outweighed (board)	20.3	20.3	lengths	computed	g5	134; 5 GeV alone
+lengths asked so that our light neutrino doesn't empty z(n)	23.6	23.6	lengths	computed	g5	ten billion years against 1 ms
+room the edge needs round n's plane	3.7e-18	9.2e-17	m	computed	g5	
+neutrinos without weight: one hand, two planes	1	1	-	exact	g1, g2	tower of states included
+fewest hands: by weights; by the count's sums; n's face turned	5; 6; 3	5; 6; 3	-	exact	g4	sums out by -3 a plane without
+two sets, one tie each: ours; theirs	0.0503 eV; 33.00 MeV	0.0503 eV; 33.00 MeV	-	computed	g3	each set turned over at one plane
+one tie for all, no tail: most that a region gives	8.4	1.7	MeV	computed	g6	hand as heavy as the bulk's grain
+the same, stretch one l long	5.0	0.27	keV	estimate	g6	hand's unrest under the bend
+unrest of one hand over the bulk's own bend	1.2e-5	4.8	-	estimate	g7	three hands: 3.6e-5; 14
+hand whose unrest equals the bend	1.22e4	36.8	GeV	estimate	g7	
+(a) 649's field: change from us to n, 3.7 radii	180	0.011	GeV	computed	g8	u 0.1, coupling one at the bulk's scale
+(a) hand's width; n's neutrino; with unrest under the bend	5.9e-18 m; 4.0; 0.17	3.7e-15 m; 0.8; 0.018	m; MeV; MeV	computed	g8	too gentle
+(b) heavy field: strength asked, of its natural one	1.2e-3	5.7e-3	-	computed	g9	every plane alike
+(b) its skin	1.8e-22	2.2e-20	m	computed	g9	a tail inside asks 24 times its strength
+(c) 729's own number	no	no	-	deduced	LAW-729	it sets push and gravity, z(n)'s are ours
+(c) a second number, one step at n's plane	does it	does it	-	law READ	hep-ph/0001072 p. 7; hep-th/0103184 p. 5	new to the record
+(d) light field: how even down the depth	5e-71	1e-62	-	computed	g9	its wall is 1e26 m thick
+(e) bend: ours; theirs, times 1/l	4; 4e9	7e4; 3e12	-	computed	g9	depth alone changes nothing (exact)
+(f) second crossing one reach off, over the bulk's scale	4 to 15	4 to 17	-	computed	g9	
+edge's weight over our push: least; most	5e-15; 3e-5	3e-12; 2e-2	-	estimate	g12	on n's plane
+bringing it along over the hole: least; most	9e-4; 5e6	3e-5; 2e5	J	estimate	g12	E is 1.5e19; 6.1e17 J
+the same over a body's room, least	2e27	1e23	E	estimate	g12	
+three hands, border between us and n: ours; theirs	0.046 eV; 33.0 MeV	0.046 eV; 33.0 MeV	-	computed	g11	border 29 lengths off us, 36 off n
+the same: how unlike our two sides bend	2e-3	7e2	of the bend	estimate	g11	667, 705 want them alike
+our own hand turned over at n too, 1.3 keV: unrest over dark energy	5e34	7e31	-	computed	g10	3.7 radii
+our own hand: least rest energy then, 3.7; 1.2 radii	390; 1250	14; 44	GeV	computed	g10	
+our neutrinos if that hand lets go	2e-6 or 0	2e-6 or 0	eV	computed	g10	0.05 before
+planes at no distance: light mixture	1/2; 1/2	1/2; 1/2	ours; theirs	exact	g13	both spoilt
+Sun's neutrinos through the hole's width	1e-19	9e-17	a second	computed	g13	3e14 through half a square metre
+if n's hand ties to us as well: share of each neutrino	3e-10	2e-7	-	computed	g2, g14	
+the same: seen in 6e12 Z decays	-	4e4	decays	estimate	g14; reach READ 2503.19464 p. 20	l over 1.8 um
+the same: hottest our sky may have been	76	3	GeV	estimate	g14	730's lead: 6 TeV or more
+a plane's own tie instead, hands on the planes: there; here	1.9e-4; 2.9e-13	1.9e-4; 2.9e-13	-	computed	g5	needs less
