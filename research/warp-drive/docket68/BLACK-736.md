@@ -64,8 +64,9 @@ dimensions; an echo after a merger. (Horizons for sound, water waves and light h
 and their glow measured: T87 to T89.) Claims that didn't hold or don't stand alone:
 
 - *Primordial.* One merger with a part lighter than the sun, a false alarm in 4 years (C02). Twelve flashes toward
-  Andromeda, of which a second team finds ten to be pulsing stars (C03). One flash of an hour (C04). They could still be
-  all of the dark matter from about 10¹⁷ to 10²² grams (C01).
+  Andromeda, of which a second team finds ten to be pulsing stars (C03). One flash of an hour is by now "an ordinary
+  variable star" (C04; READ, 2606.19442). *(887)* They could still be all of the dark matter from about 10¹⁷ to 10²³
+  grams (C01) *(887)*.
 - *Evaporating.* No last flash is seen: fewer than 181 a year in a cubic parsec (C05). The great neutrino of 2023 as such
   a flash is "strongly" disfavoured (C06).
 

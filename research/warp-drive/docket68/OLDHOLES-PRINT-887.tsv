@@ -1,0 +1,88 @@
+id	authors	year	claim	how	record
+2601.06024	Carr, Iovino, Perna, Vaskonen, Veermae	2026	review: all bounds by weight (fig. 4); open 1e-17 to 1e-10 suns, "the only unconstrained region" (V); white dwarf bounds withdrawn; list of claimed signs	READ (passages)	rec, as extract
+2612.19331	Leane, Sundaresan	2026	red light of gas in the dwarf galaxy Leo T: holes below 1.1e17 g can't be all of the dark matter; strongest from 1e15 to 1e17 g	READ (passages)	new
+2609.12044	Koechler, De la Torre Luque	2026	20 years of hard X-rays: competitive bounds on evaporating holes	extract (abstract)	new
+2612.41266	Santra, Mitra	2026	cool hearts of galaxy clusters: at 1e15 g at most 1.1e-5; weaker than the Galaxy's	extract (abstract)	new
+2505.24586 (PRL, LHAASO)	LHAASO	2025	no last flash: under 181 in a cubic parsec a year (99%)	extract (abstract)	rec
+2512.08778	Profumo, Wen	2025	39 short bursts, none runs backwards as an old hole's end would	extract (abstract)	new
+2612.16062	Esser (thesis)	2026	stars of three faint dwarfs: holes of about 1e19 g at most 78 in 100 of the dark matter (3 sd)	READ (passages)	new
+2612.13834	Esser, Tinyakov	2026	a star that catches such a hole is eaten in the plain (Bondi) time, spin or not	extract (abstract)	new
+2606.02700	Gottlieb, Cantiello, Norton, Van Tilburg, Kleban	2026	stars that catch old holes: quietly eaten or blown apart; leaves holes of 0.01 to 1 suns	extract (abstract)	new
+2611.38983	Choheili, Ray, Bramante	2026	far-ultraviolet lensing: archive gives no bound yet (100 times too weak); a telescope could	extract (abstract)	new
+2409.12904	Anchordoqui, Antoniadis, Lust, Castillo	2024	X-ray lensing of pulsars could find holes hidden in the depth	extract (abstract)	new
+2609.05610	Rubin, Szapudi	2026	JWST looks at Andromeda each 21.5 s: no bound yet	extract (abstract)	new
+2612.34368	Rubin, Szapudi	2026	Roman's 28 hours on the Large Cloud: eight candidates that fit badly; else at most 0.76 in 100 at 1.35e-9 suns	extract (abstract)	rec
+2610.30510	Morales-Zapien, Brown, Profumo	2026	the 20-year lensing bound softens by up to 6 with other halos	extract (abstract)	new
+2602.05840	Sugiyama, Takada, Yasuda, Tominaga	2026	Andromeda: 12 flashes, 1e-7 to 1e-6 suns, a tenth of the dark matter	extract (abstract)	rec
+2604.00111	Mroz, Udalski	2026	ten of the twelve are pulsing stars, none a lens	extract (abstract)	rec
+2606.19442	Udalski, Mroz	2026	the hour-long flash toward the Large Cloud ("Phoebe") is an ordinary variable star: three brightenings	extract (abstract)	new; corrects BLACK-736 C04
+2610.19329	Kacanja, Soni, Nitz	2026	no merger lighter than the sun in runs O1 to O4b: at 0.8 suns at most 0.6 in 100	READ (passages)	new
+2603.25795	Haque, Iocco, Visinelli	2026	S251112cm as two old holes: allowed, not shown	extract (abstract)	rec
+2602.21295	Magaraggia, Cappelluti	2026	if real, old holes are over 4 in 100 in their model	extract (abstract)	new
+2605.10940	Hall and others	2026	a supernova two days before S251112cm at the same place; chance 2 to 9 in 100	extract (abstract)	new
+2612.24744	Thakur	2026	neutron stars or old holes: the strain can tell for light pairs; method published before the data	extract (abstract)	new
+PRL 2026 (pmid 42139472)	Ivanov, Trifinopoulos	2026	gas between galaxies: strongest over 1e9 suns	extract (abstract)	new
+2508.08238	Gerlach, Gouttenoire, Iovino, Leister	2026	over 1e11 suns shut by the oldest light	extract (abstract)	new
+2502.08173	KM3NeT	2025	the 220 PeV neutrino; 2.5 to 3 sd at odds with IceCube	extract (abstract)	rec
+2605.00565	Perez-Gonzalez	2026	a plain old hole as its source strongly disfavoured	extract (abstract)	rec
+2505.22722	Baker, Iguaz Juan, Symons, Thamm	2026	holes near full of a dark charge fit it, and could be all the dark matter	extract (abstract)	new
+2505.23414	Anchordoqui, Halzen, Lust	2025	holes in the depth give only gravity and hands: hidden, and fit the 220 PeV neutrino	extract (abstract)	new
+2603.05191	Zhao, Wang, Zhu, Zhang	2026	the hum of pulsars from bumps makes too many old holes; third order eases it	extract (abstract)	new
+2511.04210	Kobayashi, Kohri	2026	seeds of 1 to 1e3 suns, 1e-14 to 1e-12 of the dark matter, fit the hum	extract (abstract)	new
+2601.05069	Hong, Pi, Wang, Zhang	2026	LISA can test the whole open window by the bumps' waves	extract (abstract)	new
+2206.07071	Anchordoqui, Antoniadis, Lust	2022	dark dimension: all the dark matter from 1e14 g	extract (abstract)	new
+2403.19604	Anchordoqui, Antoniadis, Lust	2024	on the plane 1e15 to 1e21 g; in the depth 1e11 to 1e21	extract (abstract)	new
+2407.21031	Anchordoqui, Antoniadis, Lust, Castillo	2024	a hole's own glow kicks it off the plane "almost immediately" (eqs. 27 to 31)	READ (passages)	new
+2401.09087	Anchordoqui, Antoniadis, Lust	2024	near full charge: from 1e7 g times a small root	extract (abstract)	new
+2512.10381	Leontaris, Prampromis	2025	spinning: alive from 1e10 g; burden adds	extract (abstract)	new
+2506.14874	Anchordoqui, Bedroya, Lust	2025	holes made at the start of a dark dimension are five-dimensional	extract (abstract)	new
+2612.04496	Anchordoqui, Lust	2026	holes' weight falls as the root of a growing depth (eq. 31): fading dark matter for DESI	READ (passages)	new
+2612.18703	Ahmed, Leontaris	2026	review with table of windows; "lifetime survival should not be read as an allowed all-dark-matter window"	READ (passages)	rec, as extract
+2610.15209	Anchordoqui, Vafa	2026	holes in the depth give hands over 100 GeV that fall apart here: could be the halo's 21 GeV glow; "speculative"	READ (passages)	rec for other claims
+astro-ph/0205149	Guedens, Clancy, Liddle	2002	endless bent depth: holes smaller than l live longer	extract (listing)	new
+astro-ph/0208299	Guedens, Clancy, Liddle	2002	they feed in the first heat; share left free	extract (listing)	new
+2509.13409	Aldecoa-Tamayo, Byrnes, Seery	2026	our kind of bulk: 1e9 g lives at 1 um; all the dark matter for l from 1e-11 to 1e-6 m; held by the plane's push	READ (passages)	rec
+2605.30446	Aldecoa-Tamayo, Byrnes, Seery	2026	feeding done in full: weight grows as t^1.31 (eq. 5.18); from 1e-11 g to 1e11 g	READ (whole sections 5 to 7)	rec, as abstract
+2610.26482	Aldecoa Tamayo (thesis)	2026	the same with bounds: X-rays count most at large l; small ones make no lens signal	READ (passages)	rec
+1409.0884	Fraser, Eardley	2015	with a mirror a small hole is bound to a plane that pushes, by 0.26 of its weight; without one it can leave	READ (passages)	new
+hep-th/0506145	Flachi, Tanaka	2005	a kicked hole leaves a plane in its own width over its speed	extract	rec
+2402.17823	Thoss, Burkert, Kohri	2024	burden of memory: new window below 1e10 g	extract (abstract)	new
+2405.13117	Dvali, Valbuena-Bermudez, Zantedeschi	2024	"Information loaded in a system resists its decay"; left life R S^(1+k)	READ (passages)	rec, by 2006.00011
+2503.21005	Montefalcone, Hooper, Freese, Kelso, Kuhnel, Sandick	2026	only if the change is "practically instantaneous"; else under 4e16 g stays shut	extract (abstract)	new
+2506.13861	Dondarini, Marino, Panci, Zantedeschi	2025	two burdened holes that merge glow anew: seen or shut	extract (abstract)	new
+2506.20717	Chaudhuri, Kohri, Thoss	2025	light elements: only 1 to 100 g is free (k = 2)	extract (abstract)	new
+2610.18997	Ong	2026	a conditional no-go: small unlinked records can't hold a hole	extract (abstract)	new
+2603.15764	Ettengruber, Kuhnel	2026	very small holes in extra dimensions: old neutron stars bound them best	extract (abstract)	new
+2610.19440	Vachaspati, Wachowitz	2026	walls that sweep up poles and fall in: holes over 1e15 g with magnetic charge 1e8 (some 1e7 poles, eq. 47), alive today	READ (passages)	new
+2512.01898	Coviello, Gregory	2026	holes full of charge are unlikely to last	extract (abstract)	rec
+2606.12775	Profumo	2026	old holes from falling walls are as natural as the usual particles; from bumps they are finely tuned	extract (abstract)	new
+2009.04361	Dolgov, Pozdnyakov	2020	holes take more antimatter than matter; the count isn't broken	READ (passages)	new
+2107.08231	Dolgov, Pozdnyakov	2021	"excessive antibaryons are hidden inside black holes"	READ (passages)	new
+2609.33031	Abu-Ajamieh, Huo	2026	the same reaches the full surplus with twin particles; holes of 6e5 g	READ (passages)	new
+1604.00468	Semiz	2016	holes that swallow blindly leave a random surplus	extract (abstract)	new
+2609.01717	Manno, Ghoshal	2026	count kept, half in the hands, old holes feed it; heat 0.06 to 0.284 kinds	READ (passages)	rec
+1404.0113	Hook	2014	uneven glow if the sky's growth sorts the count	extract (abstract)	new
+2508.21011	Iguaz Juan, Perez-Gonzalez, Turner	2025	uneven glow, worked in full; count broken	extract (abstract)	new
+2603.29024	Klipfel, Vanvlasselaer, Trifinopoulos, Kaiser	2026	old holes' last blasts make shocks that sort matter	extract (abstract)	new
+2602.21296	Dutta, Mukhopadhyay, Jha, Pathak, Das	2026	a hole's bend splits neutrinos from their opposites; 1e12 g, spin 0.01	extract (abstract)	new
+1910.07864	Lunardini, Perez-Gonzalez	2020	neutrinos with a second hand: holes give both alike; 0.2 to 0.37 kinds	READ (passages)	new
+1905.01301	Hooper, Krnjaic, McDermott	2019	a sky once ruled by holes: 0.03 to 0.2 kinds for each light unseen thing	extract (abstract)	new
+hep-ph/9904221	Dvali, Gabadadze	1999	bits of plane break off and carry count into the depth; the other plane holds the exact deficit	READ earlier (881)	rec
+1512.01819	Garriga, Vilenkin, Zhang	2016	holes over a critical weight hold a growing universe; the way in shuts after 2GM/c3	READ (passages)	rec, as abstract
+1612.03753	Deng, Garriga, Vilenkin	2016	the same with walls, worked by program	extract (listing)	new
+2501.11040	Hashino, Kanemura, Takahashi, Tanaka, Yoo	2025	late boiling of the young sky makes them too	extract (abstract)	new
+2611.26620	Barroso Varela, Freese, Kleban, Norton, Sfakianakis	2026	the little red dots as such bubbles: 1e6 to 1e8 suns, width of a few in 100 (sect. D: "large supercritical regime")	READ (passages)	new
+2509.11468	Poplawski	2025	every hole's inside turns round and becomes a closed universe	extract (abstract)	rec (774, other papers)
+2609.38226	Azreg-Ainou	2026	drawn proof: a whole smooth universe can't lie inside its own hole	extract (abstract)	new
+2505.09680	Bueno, Cano, Hennigar, Murcia, Vicente-Cano	2026	five dimensions and up: dust turns and comes out of a white hole in another universe; has an inner edge	extract (abstract)	new
+2602.17702	(names not noted)	2026	old holes may be left over from before a bounce	extract (listing)	new
+1804.04147	Rovelli, Vidotto	2018	leftovers are white holes with a wide inside	extract (listing)	rec
+2610.31226	Barrau and others	2026	leftovers that live as M^5 would shine as much as the stars	extract (abstract)	rec
+2605.03922	Bianchi, Brandsema, Czuprynski, Paraizo	2026	a hole's leftover must last M^4 at least, or e^(M^2); it is a white hole	extract (abstract)	rec
+2603.22516	Ewasiuk, Profumo	2026	old holes turning white don't make the radio bursts	extract (abstract)	rec
+2612.23169	Haehnelt	2026	seeds of 1e3 to 1e4 suns start 1e8 years early	READ (passages)	new
+2512.19666	De Luca and others	2026	straight made at full weight: shut by the oldest light; by feeding: possible	extract (abstract)	new
+2611.12861	Balaji and others	2026	uneven bumps get round that	extract (abstract)	new
+2612.13562	Iovino, Perna, Urrutia	2026	holes made a little later (z over 200) as seeds: shut	extract (abstract)	new
+2612.27207	Bhatt and others	2026	to tell seeds apart: count the faint ones at z over 7.5	extract (abstract)	new
+2612.04417	Urrutia, Fairbairn, Vaskonen, Ellis	2026	the dots need no old seeds: merged galaxies, wrapped holes of 3e5 to 5e6 suns	extract (abstract)	new

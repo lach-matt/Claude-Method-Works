@@ -69,7 +69,7 @@ broken on our plane only. **B: broken in the whole bulk, by threes or more.**
 | z(n), a(n) (866, 879) | asks a count kept | – | yes | by threes or more | – | by threes or more | exact |
 | "no kept count without a field"; least strength | **asks for it** | – | yes, 5e7 wide | yes | yes | yes | print's belief |
 | strength, room and home together | one more of the kin | feeble ones | unlike the three, by 1e31 | **yes** | yes | yes | habit: three cases, perhaps one *(Q2)* |
-| heat of the first sky | – | strong ones | yes | in doubt | no, after a hot start | only if its quantum is over 27; 30 times the first heat | computed | *(Q2)*
+| heat of the first sky | – | strong ones | yes | in doubt | no, after a hot start | only if its quantum is over 27; 30 times the first heat | computed *(Q2)* |
 - **L falls, where 866 and C let it stand** (estimate, f12). They ask for a quantum over 0.44 GeV. But the bulk's waves
   come at every weight: young stars would lose 5e11; 1e13 times too much into a whole one (C: 6e10; 2e12). A value on
   our plane alone would have to be 5e6; 2e6 GeV, **4; 230 times our plane's own scale.** *A near miss at the smallest.*

@@ -133,6 +133,9 @@ page says on other grounds. Summit or slope it doesn't tell.
   they last far longer than M⁵. **Stands, hurt:** the cocoons that flow both ways (they pass if their strength differs
   from galaxy to galaxy, and if point 4 of section 0 falls); the bulk's bend. **Nearly gone:** one edge; a stream from
   the middle; the bulk's face.
+  *[2026-12-28, item 887: a fall can't make the mothers of these leftovers either (530; 2,900 times our plane's push
+  in heat, where `CHASE-646.md` allows 83 at most); they need another birth, walls for instance.
+  `CHECK-OLDHOLES-887.md`, 2.]*
 - **The one test that data in hand could decide: does light feel a halo as much as stars do?** One, if the halo is
   anything slow and cold. 0.87 in speed if it is the bulk's face or streams at light's speed. *We did the simplest form,
   from two printed tables:* **0.97 ± 0.03 for disc galaxies, 0.99 ± 0.02 for all,** and ± 0.06 for how heavy stars are.
