@@ -73,11 +73,13 @@ home.
   2e-18; 4e-14 s, time enough. *But that way is shut for all that has charge.*
 - **So the hands do it, and hardly anything needs parting** (computed, h7). One hand in 5e7 sorted is enough. The hot
   rule sees no hand (exact): each must be made with a seen light, unevenly, and our neutrinos' tie makes 3e5 to 1e8
-  times too few (estimate) *(Q2)*. All the rest burns at home, on either side.
+  times too few by one wave (estimate) *(Q2)*; by all its waves 1e5; 5e4 times enough, but even *(884)*. All the rest
+  burns at home, on either side.
 - **Can they part and never meet again? Yes, exactly, in the model:** nothing that leaves us past the hole's face
   reaches them. Nor do hand and neutrino even out: their tie is 3e-13, up to 1e-7 would do (estimate).
 - **What sorts? Not chance,** short by 2e36 times (estimate). It takes a sign of a whole plane (694, 767); then all our
-  sky has one sort of matter, as we see. *No law of ours ties it to the hands.*
+  sky has one sort of matter, as we see. *A phase between c(n)'s ties and ours does, if the gap is shut
+  (`CHECK-HAND-884.md`, 1) (884).*
 - **A better riddle?** For more matter than opposites print asks three things (recalled): a count that breaks, a law
   that treats the two unlike, a time out of balance. Here no count breaks, and the law may be fair if one swaps the
   planes too. *Cleaner as a law, dearer as a story.*
@@ -120,7 +122,8 @@ home.
 isn't the electron's. What never breaks is a count: heavy particles less light ones. If it's kept and the start had
 none, c(n) holds as many opposites, and nothing else has to match: no mirror images, as you said. A charge never leaves
 its plane. A neutron could cross only in the first heat, or where planes touch. Against it: nobody can show that a half
-is missing, for our own neutrinos could hold it. And nothing we know did the sorting. Is c(n) right beside us? Its place
-can be. But had it always been there, as full as we are, we'd have felt its weight. That fits your rule: it's here only
-with the corridor. One hole at the start, with us and c(n) on its two sides, isn't shown, and speaks against "no
-horizons" (282). For the trip it gives no pattern. A little extra heat in the oldest light could test it.
+is missing, for our own neutrinos could hold it. What did the sorting isn't shown; hands between the two planes could
+have, if they were shut in *(884)*. Is c(n) right beside us? Its place can be. But had it always been there, as full as
+we are, we'd have felt its weight. That fits your rule: it's here only with the corridor. One hole at the start, with us
+and c(n) on its two sides, isn't shown, and speaks against "no horizons" (282). For the trip it gives no pattern. A
+little extra heat in the oldest light could test it.

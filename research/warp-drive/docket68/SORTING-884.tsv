@@ -1,0 +1,76 @@
+what	smallest l	largest l	unit	how sure	check
+a plane's sense, charge and mirror both turned	1	1	kept	exact	b1
+net count through a door between two rooms in balance	0	0		exact	b2
+hands over, a heavy	2.82	2.82		exact on the hot rule (recalled)	b3
+seen neutrinos over, a heavy	-2.7	-2.7		the same	b3
+count asked, over disorder	2.45e-10	2.45e-10		computed	b3
+parent of 1,040 TeV, fall over growth 0.1, share to hands 0.5: unevenness asked	0.00818			computed	b4
+parent of 1,040 TeV, fall over growth 0.1, share to hands 0.5: hands' sea; extra heat 0.009 kinds	0.23		of full	computed	b4
+parent of 1,040 TeV, fall over growth 1, share to hands 0.5: unevenness asked	0.00146			computed	b4
+parent of 1,040 TeV, fall over growth 1, share to hands 0.5: hands' sea; extra heat 0.0303 kinds	0.926		of full	computed	b4
+parent of 1,040 TeV, fall over growth 10, share to hands 0.01: unevenness asked	0.000265			computed	b4
+parent of 1,040 TeV, fall over growth 10, share to hands 0.01: hands' sea; extra heat 0.0156 kinds	0.407		of full	computed	b4
+parent of 1,040 TeV, fall over growth 1000, share to hands 0.01: unevenness asked	3.13e-05			computed	b4
+parent of 1,040 TeV, fall over growth 1000, share to hands 0.01: hands' sea; extra heat 0.0236 kinds	1		of full	computed	b4
+parent of 8.3 TeV, fall over growth 0.1, share to hands 0.5: unevenness asked		0.4		computed	b4
+parent of 8.3 TeV, fall over growth 0.1, share to hands 0.5: hands' sea; extra heat 0.009 kinds		0.23	of full	computed	b4
+parent of 8.3 TeV, fall over growth 1, share to hands 0.5: unevenness asked		0.0631		computed	b4
+parent of 8.3 TeV, fall over growth 1, share to hands 0.5: hands' sea; extra heat 0.0303 kinds		0.926	of full	computed	b4
+parent of 8.3 TeV, fall over growth 10, share to hands 0.01: unevenness asked		0.0101		computed	b4
+parent of 8.3 TeV, fall over growth 10, share to hands 0.01: hands' sea; extra heat 0.0156 kinds		0.407	of full	computed	b4
+parent of 8.3 TeV, fall over growth 1000, share to hands 0.01: unevenness asked		0.000401		computed	b4
+parent of 8.3 TeV, fall over growth 1000, share to hands 0.01: hands' sea; extra heat 0.0236 kinds		1	of full	computed	b4
+parent of 1e10 GeV, fall over growth 0.1, share to hands 0.5: unevenness asked	1.05e-05	1.05e-05		computed	b4
+parent of 1e10 GeV, fall over growth 0.1, share to hands 0.5: hands' sea; extra heat 0.00948 kinds	0.236	0.236	of full	computed	b4
+parent of 1e10 GeV, fall over growth 1, share to hands 0.5: unevenness asked	3.64e-06	3.64e-06		computed	b4
+parent of 1e10 GeV, fall over growth 1, share to hands 0.5: hands' sea; extra heat 0.0315 kinds	0.944	0.944	of full	computed	b4
+parent of 1e10 GeV, fall over growth 10, share to hands 0.01: unevenness asked	9.56e-07	9.56e-07		computed	b4
+parent of 1e10 GeV, fall over growth 10, share to hands 0.01: hands' sea; extra heat 0.0157 kinds	0.408	0.408	of full	computed	b4
+parent of 1e10 GeV, fall over growth 1000, share to hands 0.01: unevenness asked	1.39e-05	1.39e-05		computed	b4
+parent of 1e10 GeV, fall over growth 1000, share to hands 0.01: hands' sea; extra heat 0.0236 kinds	1	1	of full	computed	b4
+two parents three times apart: least weight	3.16e+09	3.16e+09	GeV	estimate	b4
+two parents as heavy as our plane bears: apart by at most	0.00128	2.03e-06	of their weight	estimate	b4
+tie that keeps hand and neutrino apart to 130 GeV	1.35e-07	1.35e-07		estimate, rate recalled	b5
+our tie	2.89e-13	2.89e-13		exact, by the plain law	b5
+count that slips off again	0.00361	0.00167	of all	estimate	b5
+bulk hands made, each growth by e, at 1.3 keV	0.00151	0.00151	of one full sea, one sign	computed	b6
+the same, in all, over what is asked	1.08e+05	5e+04	times	computed	b6
+c(n) beside, 1.2 radii apart, turned to us: count that comes over what is asked	2.21e+03		times, other hand 0.01 heavier	computed	b8
+c(n) beside, 1.2 radii apart, turned to us: lighter hand at most	60		keV (0: none over 1.3)	computed	b8
+c(n) beside, 1.2 radii apart, facing as we do: count that comes over what is asked	3.79		times, other hand 30 heavier	computed	b8
+c(n) beside, 1.2 radii apart, facing as we do: lighter hand at most	14		keV (0: none over 1.3)	computed	b8
+c(n) beside, 3.7 radii apart, turned to us: count that comes over what is asked	1.15e+03		times, other hand 0.03 heavier	computed	b8
+c(n) beside, 3.7 radii apart, turned to us: lighter hand at most	40		keV (0: none over 1.3)	computed	b8
+c(n) beside, 3.7 radii apart, facing as we do: count that comes over what is asked	1.26		times, other hand 30 heavier	computed	b8
+c(n) beside, 3.7 radii apart, facing as we do: lighter hand at most	2		keV (0: none over 1.3)	computed	b8
+c(n) beside, 1.2 radii apart, turned to us: count that comes over what is asked		1.44	times, other hand 0.003 heavier	computed	b8
+c(n) beside, 1.2 radii apart, turned to us: lighter hand at most		1.3	keV (0: none over 1.3)	computed	b8
+c(n) beside, 1.2 radii apart, facing as we do: count that comes over what is asked		0.0392	times, other hand 30 heavier	computed	b8
+c(n) beside, 1.2 radii apart, facing as we do: lighter hand at most		0	keV (0: none over 1.3)	computed	b8
+c(n) beside, 3.7 radii apart, turned to us: count that comes over what is asked		0.457	times, other hand 0.01 heavier	computed	b8
+c(n) beside, 3.7 radii apart, turned to us: lighter hand at most		0	keV (0: none over 1.3)	computed	b8
+c(n) beside, 3.7 radii apart, facing as we do: count that comes over what is asked		0.0127	times, other hand 30 heavier	computed	b8
+c(n) beside, 3.7 radii apart, facing as we do: lighter hand at most		0	keV (0: none over 1.3)	computed	b8
+c(n) at 1 of our warmth: ours; theirs	1.15e+03		times what is asked; theirs 1.15e+03	computed	b8
+c(n) at 0.8 of our warmth: ours; theirs	409		times what is asked; theirs 1.54e+03	computed	b8
+c(n) at 0.6 of our warmth: ours; theirs	77.8		times what is asked; theirs 1.81e+03	computed	b8
+c(n) at 0.44 of our warmth: ours; theirs	10.2		times what is asked; theirs 1.91e+03	computed	b8
+the same, equally warm, start of 100000 GeV	145		times	computed	b8
+the same, equally warm, start of 10000 GeV	14.9		times	computed	b8
+the same, equally warm, start of 3000 GeV	2.41		times	computed	b8
+the same, equally warm, start of 1000 GeV	0.192		times	computed	b8
+coldest c(n) that still gives our matter	0.271		of our warmth; 0.0155 kinds	computed	b8
+largest l that gives our matter, 3.7 radii apart: equally warm	4.53e-06		m	computed	b8
+largest l that gives our matter, 3.7 radii apart: equally warm, then warmed 11.7-fold	2.29e-07		m	computed	b8
+largest l that gives our matter, 3.7 radii apart: c(n) at 0.44 of our warmth	2.46e-08		m	computed	b8
+a second plane as warm as ours, parted: extra heat	2.86	2.86	kinds	exact, if none is lost	b9
+the same, still beside us	7.45	7.45	kinds	exact	b9
+its warmth allowed, parted	0.44	0.44	of ours	computed on 0.107 (READ)	b9
+later warming that cures it	11.7	11.7	times the disorder	computed	b9
+common hole, our ties: short by	2.9e+10	3.59e+12	times	computed	b10
+common hole, any tie: short by	9.53e+04	1.21e+07	times	estimate	b10
+born from a wall: turn of phase asked	2.85e+07	3.57e+09	radians	computed	b11
+heavy field as parent: short by	1.2e+07	1.2e+07	times	estimate	b12
+hands over today	0.71	0.71	1/m3	computed	b13
+their warmth, if held	0.905	0.905	K	computed	b13
+loose ones: depth by a ruler today	5.5e-08	0.000772	m	computed	b13

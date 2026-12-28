@@ -9,8 +9,8 @@ that our own sky holds any.** *What falls is SUM's step from hands to our matter
 1. **Sorted hands make no heavies** (exact, k3). The hot rule acts on seen halves only: "sphaleron processes do not
    directly affect right-handed particles" (READ, hep-ph/9907562, p. 1). In SUM hand and neutrino stay apart, so what
    comes over stays a hand. *It would take* hands made with a seen light, unevenly. Our neutrinos' tie makes 3e5 to 1e8
-   times too few before the planes part (estimate, k6); it asks one 540 to 10,600 times as strong. *A bulk hand's many
-   waves:* not worked.
+   times too few before the planes part (estimate, k6); it asks one 540 to 10,600 times as strong. *By all its waves*
+   1e5; 5e4 times enough, but even (884) *(884)*.
 2. **Full seas of hands are too warm** (computed, k6): 0.047 kinds of extra heat each, 0.14 for three; 0.107 is the most.
    SUM's "one hand in 5e7" counts on full seas. *Few, nearly all sorted, pass.*
 3. **At the common hole's face our plane holds 13 to 36 times its own push in energy** (computed, k5). `BIRTH-730.md`,
@@ -102,9 +102,10 @@ count (p. 4), and our hands do.*". *In both:* the last part → the one below. *
 
 **For M, in plain words.** Yes, c(n) can be the other half of our line. But the line isn't the electron's. What never
 breaks is a count: heavy particles less light ones. If it's kept and the start had none, c(n) holds as many opposites,
-and nothing else has to match: no mirror images, as you said. A charge never leaves its plane. A neutron could cross only
-in the first heat, or where planes touch. Against it: nobody can show that a half is missing, for our own neutrinos could
-hold it. And nothing we know did the sorting. Is c(n) right beside us? Its place can be. But had it always been there, as
-full as we are, we'd have felt its weight. That fits your rule: it's here only with the corridor. One hole at the start,
-with us and c(n) on its two sides, isn't shown, and speaks against "no horizons" (282). For the trip it gives no pattern.
-A little extra heat in the oldest light could test it.
+and nothing else has to match: no mirror images, as you said. A charge never leaves its plane. A neutron could cross
+only in the first heat, or where planes touch. Against it: nobody can show that a half is missing, for our own neutrinos
+could hold it. What did the sorting isn't shown; hands between the two planes could have, if they were shut in *(884)*.
+Is c(n) right beside us? Its place can be. But had it always been there, as full as we are, we'd have felt its weight.
+That fits your rule: it's here only with the corridor. One hole at the start, with us and c(n) on its two sides, isn't
+shown, and speaks against "no horizons" (282). For the trip it gives no pattern. A little extra heat in the oldest light
+could test it.

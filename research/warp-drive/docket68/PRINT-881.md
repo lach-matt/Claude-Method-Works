@@ -111,7 +111,8 @@ nobody has it all (one search); Goldhaber, Zeldovich at second hand. *Not opened
 isn't the electron's. What never breaks is a count: heavy particles less light ones. If it's kept and the start had
 none, c(n) holds as many opposites, and nothing else has to match: no mirror images, as you said. A charge never leaves
 its plane. A neutron could cross only in the first heat, or where planes touch. Against it: nobody can show that a half
-is missing, for our own neutrinos could hold it. And nothing we know did the sorting. Is c(n) right beside us? Its place
-can be. But had it always been there, as full as we are, we'd have felt its weight. That fits your rule: it's here only
-with the corridor. One hole at the start, with us and c(n) on its two sides, isn't shown, and speaks against "no
-horizons" (282). For the trip it gives no pattern. A little extra heat in the oldest light could test it.
+is missing, for our own neutrinos could hold it. What did the sorting isn't shown; hands between the two planes could
+have, if they were shut in *(884)*. Is c(n) right beside us? Its place can be. But had it always been there, as full as
+we are, we'd have felt its weight. That fits your rule: it's here only with the corridor. One hole at the start, with us
+and c(n) on its two sides, isn't shown, and speaks against "no horizons" (282). For the trip it gives no pattern. A
+little extra heat in the oldest light could test it.
