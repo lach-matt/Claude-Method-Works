@@ -46,13 +46,15 @@ doesn't say how such a superposition is made. And by known law any trace tells: 
 plane would do. *M (861):* the glow is no witness, "because it is part of the corridor and the corridor is the
 superposition". By the plain law that is just so: what touches a superposition joins it (exact). Left to settle: does
 the trip need the two states to meet again? If it does, a glow that has gone so far bars it; if it only needs the state
-in which position n is here, the sharing has to make that state all but sure. *We have:* two half planes can rest
-farther apart and be drawn together at the corridor (`CHECK-GAP-769.md`, 1), from 8e-15; 2e-12 m at the most
-(`PULL-775.md`, 5). *Against it:* a tube or a hole reaches only the plane that lies next to ours (`OPEN-SHARED-784.md`,
-2). Whole planes that are pulled together cut each other. Nobody has followed it with the one hole between them. *Who:*
-a sum. *M:* "The second position isn't built far away, it is realized in the same place the position 1 occupies while
-the corridor exists" (126). "the superposition collapses once the README witnesses itself in position n" (740). "The
-other end of our corridor is whatever we chose to entangle to" (693).
+in which position n is here, the sharing has to make that state all but sure. *[M, 870: "it is not required for our
+purposes, but is possible." So the glow bars nothing. What is owed is that the sharing makes the state in which position
+n is here all but sure.]* *We have:* two half planes can rest farther apart and be drawn together at the corridor
+(`CHECK-GAP-769.md`, 1), from 8e-15; 2e-12 m at the most (`PULL-775.md`, 5). *Against it:* a tube or a hole reaches only
+the plane that lies next to ours (`OPEN-SHARED-784.md`, 2). Whole planes that are pulled together cut each other. Nobody
+has followed it with the one hole between them. *Who:* a sum. *M:* "The second position isn't built far away, it is
+realized in the same place the position 1 occupies while the corridor exists" (126). "the superposition collapses once
+the README witnesses itself in position n" (740). "The other end of our corridor is whatever we chose to entangle to"
+(693).
 ### 5. How alike are the two sides of our own plane?
 *Where:* the one hole stands on both planes only if ours isn't on a slope. *We have:* it holds for a write if the two
 sides are alike to 0.48, 0.67, 0.91, with the planes 0.5, 1.0, 1.6 r apart (`CHECK-SLOPE-839.md`, 4). Today's data on
