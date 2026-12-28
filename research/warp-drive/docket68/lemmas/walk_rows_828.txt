@@ -1,0 +1,112 @@
+R0 | 0 | the read, any shape | the README, N bits | N, and the README as inflow | WORD | it says 'at the opening'; on the tube the README runs in over the write | 'over the write' | H2
+R1 | 0 | hole, bounce, white face | a README held whole | the README recovered exactly | ANEW | nothing holds it inside and no interior's map is inverted; M's definition itself (one, exact) stays | its ground: spare light keeps it whole here, then whole there (INTACT-788, 3) | H3
+R2 | 0 | the copy | the README | the copy, by n's laws | TRUE | no corridor in it | - | -
+R6 | 0 | the copy | the copy | its room at n | TRUE | no corridor in it | - | -
+RECON | 0 | the copy | any README | what can be rebuilt | TRUE | no corridor in it | - | -
+B6' | 0 | one lone plane | push, dark energy | our universe's scale | WORD | the two planes have our push together, half each; n's own push (387) is lost unless a skin spans the hole (790) | 'the pair's push', or M's word | Q3
+B1 | 1 | any plane | each plane's matter | the bulk's edge law | TRUE | holds for the bent sheet too | - | -
+Z1q | 1 | a plane alike on both sides, push 1 | plane's matter | null energy on a ray | WORD | each sheet has half the push, bent bulk outside and unbent between: not alike on its two sides (LACK-769, 0.3, 1) | the law for a sheet with two unlike sides | Q3
+Z1ts | 1 | a hole our plane cuts through | the hole's field | nought on the ray; the plane's reading | WORD | nought along the lines still holds (exact, READ LACK-769, 5); the reading is now the tube's bend | the tube's own reading | -
+Z2rs | 1 | a hole our plane cuts through | Z1ts | both sums nought | WORD | our plane's sum is no longer nought, for it is bent | a new number | -
+Z3a | 1 | far from the corridor | matter | null energy kept | TRUE | holds; the field that keeps the gap has to keep it too, and isn't known | - | Q3
+Z3bs | 1 | hole and bounce | rays through the passage | the minus inside the bounce | ANEW | easier: no ray on the tube meets less than nought (exact, thin; CHECK-TURN-823, c3) | 'nothing below nought on any ray' | -
+Z3q | 1 | the bounce | QB | where the minus sits | SILENT | no bounce on the way | - | -
+Z3c | 1 | our sky | null energy | w at least -1 | TRUE | the bound stands; the amount fails beside a second plane, and no row holds the amount | - | H5
+Z3d | 1 | our sky | Z3c | fits to DESI | TRUE | as Z3c | - | H5
+E4rs | 1 | round a hole's neck | M1s | no field energy outside | WORD | the tube's lines weigh there: 1e-7 to 1e-10 E (READ LACK-769, 2) | a new number | -
+M1s | 1 | a hole our plane cuts through | the hole | the plane's reading of the mouth | ANEW | our plane doesn't touch the hole; it reads its own bend and a weight off the plane | the reading of a waist with a hole behind it | -
+Z1t | 1L | large hole on our plane | the hole's field | as Z1ts | WORD | as Z1ts; the tube isn't worked wider than l | as Z1ts | H1
+Z2r | 1L | large hole on our plane | Z1t | as Z2rs | WORD | as Z2rs; not worked | as Z2rs | H1
+Z3b | 1L | large hole, bounce | rays through the passage | as Z3bs | ANEW | as Z3bs; not worked | as Z3bs | H1
+E4r | 1L | large hole's neck | M1 | as E4rs | WORD | as E4rs; not worked | as E4rs | H1
+M1 | 1L | large hole, bounce | the hole | as M1s | ANEW | as M1s; not worked | as M1s | H1
+G2 | 2 | a hole of N bits | N | E as a number | TRUE | the number stands; on the tube the bits set no such floor (OPEN-BODY-784, 3) | - | Q1
+H1 | 2 | an edge | N | area, 4 ln2 cells a bit | HOLE | a law of the hole at the centre; the README isn't in it | 'the hole's edge has room for N' | Q1
+H3 | 2 | units | - | the size of a bit | TRUE | an identity | - | -
+G0s | 2 | a small hole at rest | H1 | one shape for each weight | HOLE | one shape for the hole; the tube round it has a gap, lines and a width besides | 'the hole at the centre' | Q1
+G3 | 2 | a hole | N | r_h | HOLE | sizes the hole; the waist is 1.5 to 1.7 of it by gap and lines (CHECK-TURN-823, 2) | 'the hole at the centre' | Q1
+G1 | 2 | the corridor as a hole | N | one energy, one corridor | ANEW | the gap and the lines set the width, one width serves every smaller README (781), and E is there twice | a rule for the width, and which energy is counted | Q1
+B6 | 2 | planes alike on both sides | both gravities | n's bend | WORD | holds for the two planes taken as one; n's gravity comes out as ours to 1e-7 or 2e-10 | 'of the pair' | Q6
+B5a | 2 | any plane | the plane's push | null energy above nought | TRUE | half a push is above nought too; the ground (both sides shrink away) changes | - | -
+B5b | 2 | a smooth wall | a field | null energy kept | TRUE | our plane's inside; nothing in the tube breaks it | - | -
+E1us | 2 | the rows' hole | E in our face | E back as our glow | ANEW | E goes over (785); the hole at the centre is off our plane, so its glow is gravity's waves in the bulk and doesn't come home | where the hole's E goes | Q8
+E1xs | 2 | the rows' hole | E in our face | nothing of E over there | ANEW | 785 (2): it goes over | M's word on the row waits (785) | -
+GMID | 2L | holes on our plane, 0.2 to 20 l | N | one member for each N | SILENT | a family of holes that our plane cuts through | - | H1
+E1u | 2L | large hole on our plane | E | as E1us | ANEW | as E1us; not worked | as E1us | H1
+E1x | 2L | large hole on our plane | E | as E1xs | ANEW | as E1xs; not worked | as E1xs | H1
+SOURCEs | 3 | a shell onto a hole on our plane | the read | E in a hole, half a bit exact | ANEW | the README isn't laid into a hole; it has to run along our plane to a waist. Its shell is the one thing in the register that could make the hole at the centre | what writes the README for the tube; the shell's new aim | Q7
+SOURCE | 3L | the same, large | the read | as SOURCEs | ANEW | as SOURCEs; not worked | as SOURCEs | H1
+B2 | 4 | under any plane | B1 | a bulk close by | TRUE | local | - | -
+B7 | 4 | before the opening | sharing | two places joined, no edges | WORD | n's plane now rests in our own bulk, so both cases are joined through it; no sum on the tube uses the sharing; 'no horizons' fails if the hole is there first | 'through the bulk' for both; when the hole comes | H4
+B8 | 4 | the bulk | one light cone | Einstein's law | TRUE | the tube's sums use it | - | H7
+B9 | 4 | empty five-dimensional shapes | a 5D shape | the 8D shape | TRUE | covers the hole and the empty bulk; the sheets with their lines aren't covered | - | -
+B10 | 4 | flat planes with a push each | a four-index field | cells with own push | TRUE | an unbent strip between two planes asks for just such a step (deduced, LACK-769, 1) | - | Q3
+FARs | 4 | our two-sided bulk, far out | the weight | nothing trapped far out | TRUE | from far the pair is one plane and the weight a few E (deduced) | - | -
+B2ts | 4 | a hole our plane cuts through | B2 | the hole's bulk, plane unbent | WORD | the bulk round the hole is that one; our plane runs round it, bent | 'our plane runs round it' | -
+B4a | 4 | each position with its own bulk | the bulk | one end; no edges till the opening | WORD | both planes lie in one bulk (785); the open tube joins the two outer sides | words for one bulk, two planes | Q3
+ARRIVALs | 4 | a face on our plane | the shell's E | our face, all at once | ANEW | no face forms on our plane | how tube and hole come to be | Q4
+SETTLEs | 4 | a new small hole | ARRIVALs | a round hole at rest | HOLE | good for the hole at the centre, if it is made by a shell | 'the hole at the centre' | Q4
+SETTLEa | 4 | a new hole, struck | SETTLEs | a hole that turns a little | HOLE | as SETTLEs | as SETTLEs | Q4
+B4ds | 4 | hole and bounce in time | the shell; the write | opening and closing without a break | ANEW | the tube opens by pressing and parting and shuts by snapping (784, 775) | the tube in time, with the hole in it | Q4
+B3s | 4 | hole and bounce, whole | all cells | the whole spacetime | ANEW | cells for bounce and white face; none for tube, strip, second plane | the tube cell by cell | Q4
+FAR | 4L | the same, large | the weight | as FARs | TRUE | as FARs | - | -
+B2t | 4L | large hole on our plane | B2 | the large hole's bulk | WORD | as B2ts; not worked | as B2ts | H1
+ARRIVAL | 4L | large face | E | as ARRIVALs | ANEW | as ARRIVALs; not worked | as ARRIVALs | H1
+SETTLE | 4L | a new large hole | ARRIVAL | round, at rest | HOLE | as SETTLEs; its ground has our plane through the hole | as SETTLEs | H1
+B4d | 4L | large hole and bounce in time | as B4ds | as B4ds | ANEW | as B4ds; not worked | as B4ds | H1
+B3 | 4L | the same, whole | all cells | as B3s | ANEW | as B3s; not worked | as B3s | H1
+R4 | 5 | any corridor | both addresses | a length in bits | TRUE | a count, no geometry; fits 789 (no length in our plane) | - | -
+M1P2xs | 5 | n's white face | the bounce | n's side of the mouth | ANEW | n's side is our own turned over: a waist, no face | as M1s, seen from n | -
+M1P2x | 5L | n's large white face | the bounce | as M1P2xs | ANEW | as M1P2xs; not worked | as M1P2xs | H1
+MB | 6 | our plane's field; a hole on our plane | 676's field | light and charge kept here; a hole held | WORD | the tube's lines are this field's; its last part holds a hole on our plane, and ours is off it | the tube's 5e9 or 2e8 lines, near the strongest field there is | H6
+O2 | 6 | a hole's edge | M1s | the edge has a pull | HOLE | right for the hole at the centre: warm, so no diamagnet | 'the hole at the centre' | -
+O3gs | 6 | a hole's edge | MB | shakes die away | HOLE | the hole's own shakes; not its place, nor the tube's | 'the hole at the centre' | Q1
+WRITEs | 6 | a face fed as it glows | E in the face | the least time of a write | ANEW | nothing glows on the way and nothing has to be fed | the least time by what the README is written in | H2
+H2 | 6 | two faces, one bounce | N | N held on both | ANEW | nothing holds the README; it is through in some 10 clocks | 'two mouths of one tube' | Q1
+H2tu | 6 | faces on our plane | M1s | the face is r_h wide | ANEW | our plane never touches the hole's edge | 'the waist is 1.5 to 1.7 r_h' | Q1
+H2txs | 6 | n's face | M1P2xs | N held at n | ANEW | n's plane has no edge | as H2 | Q1
+O3s | 6 | a face kept through the write | WRITEs, SETTLEs | the corridor lasts | ANEW | what has to last is the waist, the hole's place, the ring, the gap | a row for each holder | Q2
+O3g | 6L | large hole's edge | - | shakes die away | HOLE | as O3gs | as O3gs | H1
+WRITE | 6L | a large face fed | E | as WRITEs | ANEW | as WRITEs; not worked | as WRITEs | H1
+H2tx | 6L | n's large face | M1P2x | N held at n | ANEW | as H2txs | as H2 | H1
+O3 | 6L | a large face kept | WRITE, SETTLE | the corridor lasts | ANEW | as O3s; not worked | as O3s | H1
+QB | 7 | the bounce | an empty hole's inside | black turned to white | SILENT | no turn on the way; nothing on the tube is bent beyond measure (TURN-823, 4) | - | -
+RL | 7 | n's white face | QB | the README let go whole | ANEW | no face has to stay white; the tube has to stay | 'the tube stands till the README is out' | Q2
+O1bs | 7 | the bounce's shape | QB | no break on the way | WORD | easier: bend 4e-18 of the bulk's limit, exact (TURN-823, T15) | 'on our plane round the hole' | -
+O1cs | 7 | the bounce's shape | QB | every way complete | WORD | true along our plane while it stands; what strays off it into the hole ends there | 'on our plane, while it stands' | -
+CLOSEs | 7 | a face that glows away | the face, E | both faces gone, E home | ANEW | no face; the tube has to shut with a hole in it | how it shuts and what is left | Q8
+FACE2s | 7 | n's white face | QB, RL | the README out at n | ANEW | n's mouth is an open waist | as RL | Q2
+O1a | 7 | hole, bounce, white face | the README | one way, 1 to 2 | ANEW | no black face, bounce or white face; at rest it lets as much back (exact) | 'the README arrives whole' in place of 'nothing comes back' (788) | -
+O1b | 7L | the bounce's shape | QB | as O1bs | WORD | as O1bs; not worked | as O1bs | H1
+O1c | 7L | the bounce's shape | QB | as O1cs | WORD | as O1cs; not worked | as O1cs | H1
+CLOSE | 7L | a large face | as CLOSEs | as CLOSEs | ANEW | as CLOSEs; not worked | as CLOSEs | H1
+FACE2 | 7L | n's large white face | as FACE2s | as FACE2s | ANEW | as FACE2s; not worked | as FACE2s | H1
+I1 | 8 | a throat full of shared bits | N | N shared bits | WORD | M's rule stays (137, 689); no sum on the tube counts them, and there is room for a fifth of them (OPEN-HOLDER-784, H12) | what the sharing does | H4
+I2 | 8 | a throat that holds N | N | N is within the bound | WORD | nothing is held; the bound to meet is how many bits E carries in the time of the write | the bound for a stream | H2
+I3s | 8 | our hole after the write | the README in the hole | it leaves in the glow | SILENT | no README falls into a hole of ours | - | -
+I3 | 8L | the same, large | as I3s | as I3s | SILENT | as I3s | - | -
+ENCODE | 9 | the read | the object | N bits, one fixed code | TRUE | no corridor in it; the hand of a molecule is in since 828 | - | -
+R3 | 9 | the copy | the README | exact at the instant | TRUE | no corridor in it | - | -
+B5cs | 9 | n's plane | n's push | positive where the README lands | TRUE | half a push is enough | - | -
+B5pu | 9 | n's matter, in our universe | matter | positive | TRUE | no corridor in it | - | -
+B5px | 9 | n's matter, in another universe | matter | positive | TRUE | no corridor in it | - | -
+E2us | 9 | n's face as it closes | the closing | n's own energy let go | ANEW | n's mouth has no energy of its own to let go; ours lands (785) | the E that lands | Q9
+E2xs | 9 | n's face as it closes | the closing | n's own energy, to the build | ANEW | as E2us | as E2us | Q9
+E3 | 9 | n's closing | E2xs | the books close | ANEW | the books close another way: less E here, more there (ENERGY-785, 3) | the tube's books, the hole's E in them | Q9
+R5 | 9 | n's closing | E3 | the build set going | ANEW | no closing energy; what gives the 'now' is a guess (the burst as the tube shuts) | what sets the build going | H9
+B5c | 9L | n's plane | n's push | as B5cs | TRUE | as B5cs | - | -
+E2u | 9L | n's large face | the closing | as E2us | ANEW | as E2us; not worked | as E2us | H1
+E2x | 9L | n's large face | the closing | as E2xs | ANEW | as E2xs; not worked | as E2xs | H1
+=====
+the README's energy is supplied | 2 | a body, 70 kg | E = 1.5e19 or 6.1e17 J (twice, if the hole weighs E) | nothing in the record gives it | open | ENERGY-785, 0.3 | Q1
+n's plane rests 6 to 10 hole radii from ours, the bulk between unbent | 1 | two planes, half a push each | a gap | a field with opposite values on the two; none known | exact as a shape; the field assumed | GAP-769; CHECK-GAP-769 | Q3
+the chosen universe is the one that rests there | 5 | an address | a neighbour | none; the tube comes out right opposite, on the plane next to ours | open | NEIGHBOURS-788; OPEN-WAY-784, N5 | Q6
+the lines are packed, on both planes | 4 | magnets cut (679) | 5e9 to 6e9 or 2e8 poles a plane | gravity and aim; nobody can make one | estimate | OPEN-HOLDER-784; walk_f2_828.py J1 | Q5
+the planes are pressed and part | 4 | lines, two pressing weights | a tube at 0.7 of its width | 14 to 18 half pushes over a spot (computed, round only, empty middle) | computed; the parting assumed | OPEN-HOLDER-784, 1 | Q4
+a hole of gravity stands in the tube's middle | 4 | E | a hole of radius r_h off both planes | not worked: from what, when, by whom | open | TURN-823, 4 (7); CORE-792 | Q4
+a ring of weight on each plane | 6 | 9 to 15 g, or 0.7 mg, a plane | the tube kept from sliding | the bulk's gravity, drawn by the hole (computed) | computed; its holder open | CHECK-TURN-823, 2 | Q2
+the hole, the ring and the waist keep their places for a write | 6 | all three | a tube that stands 4e19 clocks or more | nothing found; let go it is off in 9 to 20 clocks | computed | CHECK-TURN-823, 2 | Q2
+the README is written in what the lines carry | 3 | N bits | charges of both signs on lines, or a wave with its electric side along them | no step turns the read into it | READ; the turning open | INTACT-788, 2; OPEN-BODY-784 | Q7
+the README runs round the hole | 7 | a stream, E in a write | the same stream at n, its own colours | our plane's bend turns it; 75 to 100 in 100 at one go, the rest goes again | computed (thin; ring's effect on light not worked) | CHECK-TURN-823, 2 | H8
+70 kg of their matter and E meet at n's mouth | 9 | E; thin matter, 70 kg in a ball of 6 km or more | the copy, and all but a trace of E beside it | by the books (exact) | exact as an amount; its form open | ENERGY-785, 0.2; OPEN-SHARED-784 | Q9
+the tube shuts with the hole in it | 7 | tube, hole, lines, ring | two closed planes and a hole of E | not worked; the runs had an empty middle | open | WEIGHT-784; ONEWAY-775 | Q8
