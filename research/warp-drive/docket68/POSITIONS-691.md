@@ -126,6 +126,10 @@ digit. Hydrogen is missing because every atom was doubled (`places800/a/A-800.md
 **What that loses.** a(n) has the even elements only. Element 1 behaves as helium, 6 as magnesium, 7 as silicon and 8
 as sulphur. No atom has an odd electron, so nothing in it does what hydrogen does. Of a body's atoms 64 in 100 have an
 odd number and no partner.
+*[876 (`HALF-876.md`, `CHECK-HALF-876.md`): there may be something that would give the odd elements back. When the
+electron's charge is halved other particles pay, and in some of the ways a second particle of minus a half is left.
+Heavy, and kept from turning into an electron, it makes a core of plus a half on a proton. No charge of the known law
+keeps it.]*
 
 **Can a charge be halved?** In the known laws an electron's charge can be shifted that way without a contradiction
 (READ by an agent). It then strains against what neutrinos are seen to do. In our universe the two charges cancel to 1

@@ -1,0 +1,45 @@
+part	what	charge	lasts_from_MeV	lasts_to_MeV	what_ends_it	how_sure	check
+core-maker	electron's neutrino, its opposite, on a proton	-1/2	-	1.804 (0.782 with an electron by it)	swallowed: neutron and opposite electron; under 9 MeV it also runs to the next nucleus	exact in kind	c3 c4 c5
+core-maker	the same on N, Na, P, Cl, K's nuclei	-1/2	10	4.8 (nuclei that last here); 15.2 (others)	swallowed	computed	c10
+nucleus	electron's neutrino by itself	+1/2	any; joins hold 0.82 of the well at 100, 0.70 at 33; behind a hill minutes at 106	106.2 (pion 140.1)	electron, opposite muon, muon's neutrino	exact in kind	c3 c7 c9
+core-maker	tau's neutrino, tau -3/2	-1/2	10	1777 + the other's weight	tau and what W makes; or mixing with the electron	computed; mixing estimate	c3 c5 c14
+core-maker	muon's neutrino, muon -3/2	-1/2	10	106.2 + the other's weight	the same with the muon	computed	c3 c5
+core-maker	muon, tau -2	-1/2	10	its neutrinos' weight + 1.29	neutron and its neutrino; mixing	computed	c5 c16
+time	2 MeV, -1/2 on a proton	-1/2	stays 5.2e-14 s	electron's kind swallowed in 1.3e+08 s	core 27.1 pm wide	estimate; computed	c4 c5 c6
+time	3 MeV, -1/2 on a proton	-1/2	stays 8.9e-10 s	electron's kind swallowed in 4.8e+06 s	core 18.1 pm wide	estimate; computed	c4 c5 c6
+time	5 MeV, -1/2 on a proton	-1/2	stays 5.1e-01 s	electron's kind swallowed in 2.1e+05 s	core 10.9 pm wide	estimate; computed	c4 c5 c6
+time	6 MeV, -1/2 on a proton	-1/2	stays 1.8e+04 s	electron's kind swallowed in 7.6e+04 s	core 9.07 pm wide	estimate; computed	c4 c5 c6
+time	7 MeV, -1/2 on a proton	-1/2	stays 3.3e+08 s	electron's kind swallowed in 3.3e+04 s	core 7.78 pm wide	estimate; computed	c4 c5 c6
+time	8 MeV, -1/2 on a proton	-1/2	stays 5.1e+12 s	electron's kind swallowed in 1.6e+04 s	core 6.82 pm wide	estimate; computed	c4 c5 c6
+time	10 MeV, -1/2 on a proton	-1/2	stays 3.5e+20 s	electron's kind swallowed in 4.9e+03 s	core 5.47 pm wide	estimate; computed	c4 c5 c6
+time	12 MeV, -1/2 on a proton	-1/2	stays 5.4e+27 s	electron's kind swallowed in 1.9e+03 s	core 4.56 pm wide	estimate; computed	c4 c5 c6
+time	15 MeV, -1/2 on a proton	-1/2	stays 2.6e+37 s	electron's kind swallowed in 5.9e+02 s	core 3.66 pm wide	estimate; computed	c4 c5 c6
+time	20 MeV, -1/2 on a proton	-1/2	stays 1.1e+51 s	electron's kind swallowed in 1.4e+02 s	core 2.76 pm wide	estimate; computed	c4 c5 c6
+time	33 MeV, -1/2 on a proton	-1/2	stays 9.2e+76 s	electron's kind swallowed in 1.1e+01 s	core 1.7 pm wide	estimate; computed	c4 c5 c6
+time	50 MeV, -1/2 on a proton	-1/2	stays 1.1e+99 s	electron's kind swallowed in 1.5e+00 s	core 1.14 pm wide	estimate; computed	c4 c5 c6
+time	100 MeV, -1/2 on a proton	-1/2	stays 7.4e+133 s	electron's kind swallowed in 5.4e-02 s	core 0.598 pm wide	estimate; computed	c4 c5 c6
+time	300 MeV, -1/2 on a proton	-1/2	stays 6.9e+181 s	electron's kind swallowed in 4.4e-04 s	core 0.238 pm wide	estimate; computed	c4 c5 c6
+time	1000 MeV, -1/2 on a proton	-1/2	stays 8.5e+242 s	electron's kind swallowed in 5.7e-06 s	core 0.112 pm wide	estimate; computed	c4 c5 c6
+atom of the body	H	core 1/2	nucleus H with one -1/2	62.2331 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	O	core 8/2	nucleus Be	24.0858 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	C	core 6/2	nucleus Li	11.9379 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	N	core 7/2	nucleus Be with one -1/2	1.1516 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	P	core 15/2	nucleus O with one -1/2	0.2257 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	Ca	core 20/2	nucleus Ne	0.2236 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	S	core 16/2	nucleus O	0.0391 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	Na	core 11/2	nucleus C with one -1/2	0.0390 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	K	core 19/2	nucleus Ne with one -1/2	0.0321 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	Cl	core 17/2	nucleus F with one -1/2	0.0240 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	Mg	core 12/2	nucleus C	0.0070 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	Fe	core 26/2	nucleus Al	0.0007 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	Zn	core 30/2	nucleus P	0.0003 in 100 atoms	-	exact; counts from the record	c12 c13
+atom of the body	Li	core 3/2	nucleus He with one -1/2	0.0000 in 100 atoms	-	exact; counts from the record	c12 c13
+board's first sum	0.85 eV, 4 times as wide, core under some pm	-	-	right	-	computed	c6
+board's first sum	its opposite on a proton lasts under 106 to 140 MeV	-	-	wrong: 1.80 (0.78); at 33 MeV it lasts 11 s, at 100 0.05 s	-	computed	c3 c4
+board's first sum	106 to 140 for the neutrino itself	-	-	right: 106.2, 140.1	-	exact in kind	c3
+board's first sum	from 33 MeV every neutron stays	-	-	right, but not with it on a proton	-	record, 866	c4
+board's first sum	a heavy electron that lasts would do too	-	-	right, if its neutrinos weigh as much	-	computed	c16
+board's first sum	64 in 100 atoms	-	-	right: 63.7	-	computed	c12
+board's first sum	they may move over to heavier nuclei	-	-	not from some 10 MeV on	-	estimate	c5
+board's first sum	a second amount changed	-	-	the charge is one number; the weights are more	-	exact; deduced	c1 c17
+board's first sum	our neutrinos' charge under 1e-10	-	-	far too mild: 1e-21 from neutral matter	-	READ hep-ph/9209259 p. 13	-
