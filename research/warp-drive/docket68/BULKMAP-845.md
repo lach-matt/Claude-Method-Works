@@ -195,7 +195,9 @@ words.
   lines open no shut place; they change who comes next.* Gravity's: 8 on at rest, 28 nought until something crosses.
 - *From:* `CELLS-864.md`, `PARTS-864.md` and their second readers; numbers by `lemmas/thirtysix_864.py` (t1 to t7, 7
   broken copies, all caught) from `lemmas/data/cells_864.json` and `parts_864.json`. The sentences are the board's own.
-- *Its choices:* for other universes the same thing happens at the square of light's strength in lines (exact law); which
+  Second reader: `CHECK-MAP36-864.md`, its 36 changes worked in (10 of 10; 10 broken copies, all caught).
+- *Its choices:* for other universes the same thing happens at the square of light's strength in lines, and for the
+  ten's six and four at its fourth power (exact laws); which
   of the ten goes with which level at no lines is followed down from strong ones; over 1,000 tesla of ours the picture of
   the ten stops.
 ## 8. What isn't known

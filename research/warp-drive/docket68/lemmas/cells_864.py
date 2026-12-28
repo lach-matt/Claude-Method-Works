@@ -714,7 +714,8 @@ def rulers(o):
     return [{k: v.format(**f) if k == "state" else v for k, v in r.items()} for r in RULERS]
 
 
-# (Q2) what a picture with a slider of lines needs; the closed form and hydrogen's depths are the second reader's
+# (Q2) what a picture with a slider of lines needs; the closed form and hydrogen's depths are the second reader's,
+# the last two of 2s from CHECK-MAP36-864.md
 LINES = dict(
     tesla=[1e-4, 1e6],
     ten_cm1="-z/4 + x j +- sqrt(x^2 + 2 x j z + 6.25 z^2)/2; one level at each end of j",
@@ -734,8 +735,8 @@ LINES = dict(
                            [7.05e3, 14.01, 4.15, 2.46, 1.88, 3.73], [1.41e4, 14.40, 4.77, 3.10, 2.46, 3.91],
                            [2.87e4, 15.17, 5.80, 4.05, 3.31, 4.05], [4.70e4, 16.07, 6.82, 4.93, 4.08, 4.05],
                            [9.40e4, 18.08, 8.74, 6.56, 5.50, 4.06], [1.67e5, 20.65, 10.88, 8.33, 7.05, 4.21],
-                           [2.25e5, 22.34, 12.21, 9.43, 8.01, 4.33], [5.06e5, 28.47, 16.80, 13.22, 11.32, 4.59],
-                           [7.05e5, 31.69, 19.14, 15.16, 13.01, 4.53]]))
+                           [2.25e5, 22.34, 12.21, 9.43, 8.01, 4.33], [5.06e5, 28.47, 16.80, 13.22, 11.32, 4.78],
+                           [7.05e5, 31.69, 19.14, 15.16, 13.01, 4.97]]))
 
 
 def write(o):
