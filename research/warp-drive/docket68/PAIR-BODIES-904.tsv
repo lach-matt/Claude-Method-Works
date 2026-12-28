@@ -1,0 +1,91 @@
+# 1. cases and numbers
+what	value	unit	how sure
+gold balls that all but touch: gravity's own swing, one turn	63.76	minutes	exact law
+  osmium; water	58.9; 280	minutes	exact law
+  bits at rest, along, own swing 1.0001 times gravity's	2.521	bits	exact
+  bits at rest, along, own swing 1.01 times gravity's	0.9275	bits	exact
+  bits at rest, along, own swing 1.1 times gravity's	0.2842	bits	exact
+  bits at rest, along, own swing 2 times gravity's	0.01428	bits	exact
+  bits at rest, along, own swing 10 times gravity's	3.27e-05	bits	exact
+  bits at rest, along, own swing 100 times gravity's	5.316e-09	bits	exact
+  two balls, own swing 1 times gravity's: at most one jolt in	40.59	minutes	exact
+  two balls, own swing 10 times gravity's: at most one jolt in	405.9	minutes	exact
+  the same with all three ways, at 10 times	5.037e-05	bits	exact
+gold: warmest at which the slowest swing shares	5.229e-15	K	exact
+  own swing 0.000288 a second: warmest; bits when cold	5.4e-15; 0.28	K; bits	exact
+  own swing 0.00261 a second: warmest; bits when cold	1.9e-14; 3.3e-05	K; bits	exact
+  own swing 1 a second: warmest; bits when cold	2.6e-12; 4e-15	K; bits	exact
+  own swing 1e+03 a second: warmest; bits when cold	1.5e-09; 6.9e-27	K; bits	exact
+tie K over G rho m: balls that touch; best discs; bound for two apart; balls in one place; bound there	1.047; 2.09; 6.283; 4.189; 12.57	-	exact; discs computed
+short of a share, powers of ten, best shape: free metal cubes in space, 1.928 kg each, 2018	9.222	powers of ten	computed from READ
+short of a share, powers of ten, best shape: hung mirrors, 10 kg in effect, 11 quanta, 2021	11.1	powers of ten	computed from READ
+short of a share, powers of ten, best shape: 1-mg bar on a thread, 7.3 nHz loss, 295 K, 2026	12.58	powers of ten	computed from READ
+short of a share, powers of ten, best shape: 0.43-mg grain held by magnets, 27 swings a second, 2023	14.95	powers of ten	computed from READ
+short of a share, powers of ten, best shape: hovering grain, 69 nHz loss, 300 K, 2024	13.57	powers of ten	computed from READ
+short of a share, powers of ten, best shape: 1.3 mg of gold on a skin, 0.37 K, 2026	14.44	powers of ten	computed from READ
+short of a share, powers of ten, best shape: 90-mg gold ball on a thread, 2021	16.65	powers of ten	computed from READ
+  the free cubes at the distance that they had, 0.376 m	12.46	powers of ten	computed from READ
+own warmth: loss a second x warmth must stay under, gold, best shape	3.091e-17	K/s	exact
+  the same for two balls that touch	5.152e-18	K/s	exact
+two 1-kg gold balls in empty space: gas and glow jolt this much of what is allowed	0.02558	-	estimate
+  cosmic rays alone, at least	40.48	-	estimate, flux recalled
+bodies under this weight: one spare charge on each outweighs gravity	1.859	ug	exact
+gold, let go unshared, own swing 1.1 times gravity's: top of the rise; back to nought after	0.791; 70	bits; minutes	exact
+gold, let go unshared, own swing 2 times gravity's: top of the rise; back to nought after	0.0468; 18	bits; minutes	exact
+released, 100 ug of osmium each, 0.3 mm apart, after 0.8 s: log-negativity	0.01152	-	READ formula, computed
+one quantum, gold, own swing 10 times gravity's: half over, 1 bit, after; whole over after	5.3; 10.6	hours	exact
+two like bodies bound by a pull 1/r: least share, middle a bell; the same by purity	0.388; 0.1124	bits, at least	computed, check_pair_904.py
+  electron and nucleus of hydrogen, by purity, lowest of five tries	0.0004001	bits	computed
+  hydrogen, its middle spread over a micrometre	44.3	bits	exact in that limit
+  each tenfold of the middle's spread adds, in three ways	9.966	bits	exact in that limit
+grains whose own gravity's first ring is as wide as they: radius; weight	56; 1.4e-17	nm; kg	exact
+  their hold; as warmth	6.1e-38; 4.4e-15	J; K	exact
+  two neutrons: the ring's width	7.497e+06	light years	exact
+Earth and Moon: sunlight's jolts over the line	493.3	times what is allowed	estimate, sizes recalled
+  falling dust's	1.595e+22	times what is allowed	estimate, sizes recalled
+two old neutron stars, 2.45 hours round: their own light's	0.001257	times what is allowed	estimate, sizes recalled
+  their gravity waves'	7.664e-14	times what is allowed	estimate, sizes recalled
+  gas between the stars, one atom a cubic centimetre	1.022e+04	times what is allowed	estimate, sizes recalled
+  coldness their swing asks	2.351e-15	K	exact
+neutron over the Earth: first step of gravity	1.407	peV	exact; READ 1.4
+  neutron and Earth share, if sunlight pins the Earth	1.074e-42	bits	estimate
+moves of a pair that swings in a plane, two ways each: all; of one body; that mix the two	36; 10 and 10; 16	moves	exact, by rank; the table's 36
+moves of a pair on a line: like bodies, only what acts on both alike; own amounts apart	6; 10 of 10	moves	exact, by rank
+moves of two bodies with three ways each: all; of one body; that mix the two	78; 21 and 21; 36	moves	exact, by rank
+two like balls on two planes side by side, gold: one swing; coldness	32; 1.0e-14	minutes; K	exact for even balls, small swings
+two like balls on two planes side by side, a body like ours, 1000 kg a cubic metre: one swing; coldness	140; 2.4e-15	minutes; K	exact for even balls, small swings
+  bits along one way if each also has a hollow of that same swing	0.06399	bits	exact
+two READMEs' whole weights on planes 1.2; 2.0 r apart: one sideways swing; the share's rise and fall	6.4; 17.8, and 3.2; 8.9	clocks	estimate, weak pull
+  one way, places spread over the whole r at the start; 93.2 at most	91.12	bits, of 2.5e28	estimate
+1-kg gold balls at rest: dragging over still pull	9.636e-55	-	estimate
+  how late gravity comes, in parts of their swing	2.534e-13	-	exact
+
+# 2. sources (opened by me on 2026-12-28 at the place named, or an extract only)
+work	who	where	what it says	how	section
+2512.24312	Tokarska, Dragan 2025	eq. 2, 3, 22, 23, 53; sect. III, VI	two in like hollows: a warmest, T = hbar w/(k ln(d^3 w^2/Gm)), near linear in the swing; share rises and falls as |sin wt|; at most 2Gm/(d^3 w^2) of itself; the still pull's second slope does it	READ	1, 2, 3
+1906.08808	Krisnanda, Tham, Paternostro, Paterek 2020	eq. 3, 4, 6; discussion; supplement C, D	figure 2Gm/(w^2 L^3), no size in it; released: grows as t^6 in sigma; an even field makes no share; balls 1 kg: 5 s by gas and 4 K glow, 170 s and 1e6 s in space	READ	1, 2
+1901.05827	Miao, Martynov, Yang, Datta 2020	eq. A8 to A14; app. B	loss x kT <= hbar G rho, for hollows or free, for any start; T/Q <= 3e-18 K at half a swing a second; form number 2.0 for discs	READ	2
+2411.12631	four from Beijing 2024 (v4)	Theorem 1; fig. 1; Lemma 1	form number over all shapes at most 2 pi, never beaten, reached only in the limit; 6.0 found; endless plates give nought	READ	2
+2511.09169	Shiomatsu, Kaku, Matsumura, Fujita 2025	eq. 5, 20, 38; conclusion	springs shaken in step: share grows by e-folds; jolts must still be under gravity's tie	READ	1, 2
+1311.4558	Kafri, Taylor 2013	abstract; theorem, eq. 22	a pull that can't make shares must jolt the two pushes by 2 K hbar in all; so quietness by itself is a test	READ	2, 3
+2302.03075	Lami, Pedernales, Plenio 2024	abstract; sect. IV.2, Theorem 11	pairs swinging as plain waves: a test in which nothing is ever shared	READ	3
+2611.21546	Panwar, Chaturvedi 2026	abstract	above a line of noise set by the weights and distance, plain signals can copy gravity's leading pull	abstract only	2
+2206.00558	Fragkos, Kopp, Pikovski 2022	abstract; sect. I	a share seen says nothing sure of a carrier; "inherently ambiguous"; still a new regime	READ	3
+2601.03214	Mitrakos and others 2026 (v2)	abstract; sect. I	through the still pull alone: no word on gravity's quanta; only its delay would speak	READ	3
+2510.19714; 2510.19969	Aziz, Howl 2025; a group in Oxford	as in PRINT36-902.tsv	a plain gravity could; no, a direct tie was put in	READ there	3
+en.baqis.ac.cn, 2026-11-23 (Phys. Rev. D, 20 Nov 2026)	a group in Beijing	news text	for bodies that stay apart that road is weaker by e-folds and can't be seen	extract only	3
+2612.39828	Layton, Panella 2026	as in PRINT36-902.tsv; extract	plates that interleave: a plain gravity with joint noise shares at sqrt 2 - 1 of the full rate at most	READ there	3
+1903.04896	Yang 2019	abstract; sect. III	the lowest state of two bodies bound by gravity is shared (by numbers); asks if it can ever be unshared	READ	1
+quant-ph/9709052	Tommasini, Timmermans, de Toledo Piza 1997	eq. 20 to 23	hydrogen: electron and nucleus share, exactly solved, middle an even wave	READ	1
+hep-ph/0306198	Nesvizhevsky and others 2003	sect. I, II, VI	neutrons over a mirror: gravity's lowest step seen; 1.4, 2.5, 3.3, 4.1 peV	READ	1
+PRL 120, 061101	Armano and others 2018	abstract; text by extract	free cubes in space, 1.928 kg, 46 mm, 376 mm apart: 1.74 fm/s^2 a root hertz between them above 2 mHz, from gas	abstract READ, rest extract	2
+2102.12665	Whittle and others 2021	end; methods	hung mirrors, 10 kg in effect: 10.8 quanta, 77 nK; loss of order 2 pi x 10 a second; trapped at 148 a second	READ	2
+2611.03159	a group in Austria 2026	sect. 2 to 4	1-mg bar on a thread: loss 2 pi x 7.3 nHz; 140 nK inferred; purity 5.8e-4	READ	2
+2408.09445	a group in Austria 2024	introduction; setup	the same, stiffer: 240 uK, purity 1.4e-6	READ	2
+2303.03545	Fuchs and others 2023	sect. 2; supplement	0.43-mg grain held by magnets, 26.7 a second, Q 9e6: 0.5 fN a root hertz	READ	2
+2304.02408	Dania and others 2024	abstract	hovering grain of glass: loss 2 pi x 69 nHz, Q above 1e10, room warmth	READ	2
+2611.08619	Herbst and others 2026	abstract; characterization	1.3 mg of gold on a skin feels 87 mg; 2139 a second, loss 2 pi x 3.67 mHz, 367 mK	READ	2
+2009.09546	Westphal and others 2021	experiment	two gold balls of 90 mg: their pull measured; 3.59 mHz, Q 4.9	READ	2
+s41467-026-78187-4	a group in China, 7 Oct 2026	abstract	two wafers of silicon, 7.6 mg each, 0.65 to 1.55 mm: their pull measured	abstract only	2
+2601.11366	Manley and others 2026	sect. II	87 g on a thin skin: 5.6 mHz; Q near 1e6 hoped, not measured	READ	2
+2606.31678; 2606.12901; 1607.05785	as in PRINT36-902.tsv	4; 6	dragging; waves about 1e-55; ten moves of two pairs are those of a bulk of four	READ there	4
