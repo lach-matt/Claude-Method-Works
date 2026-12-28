@@ -122,6 +122,12 @@ whole; `SHARE-873.md`, `CHECK-SHARE-873.md`). S01.N3 and S06.N8 stay open, 60, 0
 words: "The two positions share all of it first. Then what is shared makes the hole lead to n." And ?sharing_used: "a
 law of our bulk by which a hole that is full of bits shared with n, in the right pattern and its glow counted in,
 leads there at its full size, and one with none leads nowhere".]*
+*[877 (`CHECK-WRITE-877.md`, 6): S03.N2, N4 and N5 stay open, 60, 0, 27. For the next edition, S03.N2's words:
+"Something lays the README's joins out as steps, shared by both positions, and brings them all to the hole; one pole
+then sets them off." S03.N4: "Near the hole the lines turn back what is over of one sign, if nothing there has rest
+mass and the lanes home are open. From afar the charges set out level." S03.N5: "Whatever brings the README in ends
+the same for every README, with the same current in every direction; hole and glow count as inside (861)." If the
+write is one act with the opening, N2 goes with S01.N3 and S06.N7.]*
 ## 4. What the machine says of each shape
 | shape | holds, clash, open | ends at | clashes |
 |---|---|---|---|

@@ -2,7 +2,7 @@
 """check_write_877.py: the second reader's own sums for WRITE-877 and PRINT-877 (page: CHECK-WRITE-877.md).
 Own code, numpy only; nothing of write_877.py or print_877.py is imported.  Pairs: smallest; largest ell.
 Said plainly: print_877.py was opened before this was written, write_877.py only afterwards.
-  exact     k2 (poles, joints), k3 (which bits stay shared), k4 (chemistry's joins are no list of like and unlike; the map),
+  exact     k2 (poles, joints), k3 (which bits stay shared), k4 (joins are no list of like and unlike; the map),
             k5 (spin in the lowest state, with rest mass), k9 (what can be guessed isn't shared), k13 (level by line)
   computed  k1 (hole, stream), k6 (what a surplus does), k7 (paces), k8 (speed limit), k10 (N smaller), k11 (one act)
   estimate  k12 (bits of water, fat and protein by the heat of melting)
@@ -79,7 +79,8 @@ def k2(bad=False):
         ok &= len(seen) == 2 ** (n - pieces + (1 if bad else 0)) == 2 ** rank2([1 << i | 1 << j for i, j in bonds])
         ok &= all(len(v) == 2**pieces for v in seen.values())
     loop = [s for s in itertools.product((0, 1), repeat=3) if s[0] ^ s[1] and s[1] ^ s[2] and s[2] ^ s[0]]
-    return ok and not loop, "60 nets: poles less pieces bits in the joints, 1 pole a piece; three all unlike in a ring: no way"
+    return ok and not loop, "60 nets: poles less pieces bits in the joints, 1 pole a piece; three all unlike " \
+        "in a ring: no way"
 
 
 def ent(psi, keep, n):
@@ -348,7 +349,8 @@ def k14(bad=False):
     with open(os.path.join(HERE, "..", "CHECK-WRITE-877.md"), encoding="utf-8") as h:
         lines = h.read().split("\n")
     ok = len(got) == 19 and not wrong and all(len(x) <= 121 for x in lines)
-    return ok, "%d old words, all changed in the seated pages (two kept with a sentence more); wrong: %s" % (len(got), wrong[:4])
+    return ok, "%d old words, all changed in the seated pages (two kept with a sentence more); wrong: %s" % (
+        len(got), wrong[:4])
 
 
 ALL = [k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14]

@@ -43,6 +43,15 @@ geometric definition, within and under the constraints of each universe it is ob
 to be written: which element, which joins, which hand. Size, weight and warmth are the position's.]*
 *[M's answer to this question, 877: "the laws of magnetism, one pole shows every pole in a chain, so one magnetic
 charge or pole sets all the rest". It is being worked.]*
+*[Worked (`WRITE-877.md`, `PRINT-877.md`, `CHECK-WRITE-877.md`). **M's answer is a good part of it.** *The README is
+how the chain is joined; both positions share that beforehand (842, 875); then one pole sets the whole chain at one
+stroke, and adds one bit* (exact, once the joins are laid out as steps, like or unlike). So nothing has to write it
+bit by bit. Near the hole the lines set every charge's spin and turn back what is too much of one sign. *Still open:*
+what lays the joins out, shared by both; what brings them all within r, which asks more than question 6 (E with both
+planes in it, and the list too), or else the charges and 0.47 E; and that nothing outside learns the list. *Found on
+the way:* the list is up to five times longer than it need be (5 to 7e27 bits; an estimate, inside the range of
+`BITS-702.md`). A hole made for the long one never fills, so the list has to be squeezed before. M asked for the
+shortest at 131.]*
 ### 3. What rests the two planes apart, and leaves our dark energy right?
 *Where:* their plane lies one or two r from ours before the way opens. *We have:* a field with opposite values on the
 two planes does it, exactly (`GAP-769.md`). *Against it:* we don't have that field, and M's own of 649 can't be it

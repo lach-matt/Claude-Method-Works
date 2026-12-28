@@ -201,7 +201,7 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 828 to 874 (the one hole that is the README, the whole chain as one statement, the eleven
+**Where it stands, at items 828 to 877 (the one hole that is the README, the whole chain as one statement, the eleven
 open questions, the bulk's map out to its edges).**
 - **The one hole (828 to 834).** You said what sits in the middle: a hole, and it is the README itself. Our plane and
   position n's both run into it, 0.5 to 2 radii apart. Its own magnetic lines hold it midway, 1 to 1.9e9 at the
@@ -274,6 +274,11 @@ open questions, the bulk's map out to its edges).**
 - **z(n) keeps its weak force (866, 869).** All its neutrinos are over 33 MeV, so every neutron stays that the strong
   force holds. What could make them so is an edge for the neutrino's unseen half, and by 687 and 851 that is z(n)'s
   own place (`NEUTRON-866.md`, `REGION-869.md`, `CHECK-REGION-869.md`).
+- **The definition, and what writes it (875, 877).** An object has one geometric definition at every position; how it
+  looks is each universe's. So our README goes to c(n) as it is written. One pole sets all the rest of a chain (yours, at
+  877): the README is how the chain is joined, both positions share that beforehand, and one pole sets it off at one
+  stroke. What lays the joins and brings them into the hole is open, and our code for the README is up to five times
+  longer than it need be (`WRITE-877.md`, `PRINT-877.md`, `CHECK-WRITE-877.md`).
 - **No row's status moved.** The rows speak of a hole on our own plane, a bounce and a white face. Which of their words
   the one hole would change is listed for you.
 
