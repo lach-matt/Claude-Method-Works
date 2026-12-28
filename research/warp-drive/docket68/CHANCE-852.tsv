@@ -1,0 +1,11 @@
+place	own gravity over ours	chance of a quantum of gravity in one grain there (smallest l; largest l)	minus ln of the chance of a sheet there, balance with +S (one more plane against none)	neighbour's chance per step of stretch, over that beside us (DeWitt's rule)	remark
+x(n), our place	1	2.7e-18 to 1.1e-17; 4.3e-21 to 1.7e-20	0	-	we are here: given
+the other side of our plane	1	2.7e-18 to 1.1e-17; 4.3e-21 to 1.7e-20	0	1	like sides: a mirror, the same chance (exact)
+c(n) beside us, a whole plane like ours	1	2.7e-18 to 1.1e-17; 4.3e-21 to 1.7e-20	1.1e+122	1	s = 2/3 taken as at d(n)
+d(n) by depth, 0.35 l down	0.5	1.4e-18 to 5.5e-18; 2.2e-21 to 8.6e-21	5.5e+121	0.5	s = 2/3, READ DEPTH-823
+half our gravity along a wall, 0.35 a	0.5	1.4e-18 to 5.5e-18; 2.2e-21 to 8.6e-21	5.5e+121	0.5	same law for a wall's s
+a tenth, 1.15 l or 1.15 a	0.1	2.7e-19 to 1.1e-18; 4.3e-22 to 1.7e-21	1.1e+121	0.1	
+a hundredth, 2.3 l or 2.3 a	0.01	2.7e-20 to 1.1e-19; 4.3e-23 to 1.7e-22	1.1e+120	0.01	
+last clumps that make stars	1e-05	2.7e-23 to 1.1e-22; 4.3e-26 to 1.7e-25	1.1e+117	1e-5	5.8 l down, or a universe by itself
+the foot (cold)	0	0	0	0	exactly nought; an end
+the strongest (a shape of its own)	1.1e+16 to 4.5e+16; 7.1e+18 to 2.8e+19	3.1e-02 to 4.9e-01; 3.1e-02 to 4.9e-01	-	-	greatest chance per grain; S at our misfit 1e72 to 1e74, not nought
