@@ -333,7 +333,8 @@ def places():
     mag = lambda k: r4(poles(LIGHT[k]) / poles(1))
     weak = lambda k: (dict(light=LIGHT[k], mag=mag(k)), dict(push=LIGHT[k], g=LIGHT[k]))
     tie = "Light is %s as strong as ours. If the law of 729 ties them, push and gravity are %s too."
-    brief = "As built, nothing, for want of time. If its push fits, as ours."
+    brief = ("As built it is a short one: hydrogen's electron would go round not once; 400 times. "
+             "If its push fits, as ours.")
     over = "Nothing round us is stronger than a top. It needs an arrangement of its own, or we lean on it."
     fits, behind = ["if its push fits", "stronger"], ["as built, with our push", "behind"]
     P = [                                               # id, sign, name, v, alt, what differs, what lasts, marks, known
@@ -652,7 +653,7 @@ def said(d):
             "%.2f nm to %.1f µm" % (d["depth"]["half"] * ELLS[0] * 1e9, d["depth"]["half"] * ELLS[1] * 1e6),
             "last %.0f billion years in all" % d["consts"]["crunch"][0],
             "From %.1f times on" % d["consts"]["none_from"],
-            "%s regions and %d places" % (format(d["regions"]["every"][0], ","), d["regions"]["every"][1])]
+            "%s places, %d of them where four sheets cross" % (format(d["regions"]["every"][0], ","), d["regions"]["every"][1])]
 
 
 def bill():

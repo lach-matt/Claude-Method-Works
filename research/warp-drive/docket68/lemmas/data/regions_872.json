@@ -1,0 +1,2153 @@
+{
+ "item": 872,
+ "counts": {
+  "ways to be held: walls alike, told apart": [
+   80,
+   256
+  ],
+  "of four directions": [
+   30,
+   81
+  ],
+  "skies; histories of conditions": [
+   16,
+   6
+  ],
+  "held x push": [
+   238,
+   766
+  ],
+  "+ jump": [
+   397,
+   1277
+  ],
+  "+ sign": [
+   794,
+   2554
+  ],
+  "(a) whole: with the sky": [
+   3970,
+   12770
+  ],
+  "(a), four directions": [
+   1500,
+   4050
+  ],
+  "(a), with width": [
+   160,
+   320
+  ],
+  "(b) alone": [
+   624,
+   464
+  ],
+  "(a) and (b)": [
+   1275370,
+   3876050
+  ],
+  "(a) and (b), four directions": [
+   842400,
+   2274480
+  ]
+ },
+ "held": {
+  "order": [
+   "open",
+   "borrowed",
+   "shared",
+   "own"
+  ],
+  "s": [
+   "-1",
+   "-1 to 0",
+   "0",
+   "0 to 1"
+  ]
+ },
+ "skies": [
+  {
+   "push": "short",
+   "stuff": false,
+   "curve": null,
+   "fate": "stands, bent inward",
+   "rungs": [
+    1
+   ]
+  },
+  {
+   "push": "short",
+   "stuff": true,
+   "curve": "open",
+   "fate": "falls in",
+   "rungs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "push": "short",
+   "stuff": true,
+   "curve": "flat",
+   "fate": "falls in",
+   "rungs": [
+    2,
+    3
+   ]
+  },
+  {
+   "push": "short",
+   "stuff": true,
+   "curve": "closed",
+   "fate": "falls in",
+   "rungs": [
+    2,
+    3
+   ]
+  },
+  {
+   "push": "short",
+   "stuff": true,
+   "curve": "closed",
+   "fate": "falls in",
+   "rungs": [
+    3
+   ]
+  },
+  {
+   "push": "fits",
+   "stuff": false,
+   "curve": null,
+   "fate": "stands",
+   "rungs": [
+    3
+   ]
+  },
+  {
+   "push": "fits",
+   "stuff": true,
+   "curve": "open",
+   "fate": "for ever",
+   "rungs": [
+    3
+   ]
+  },
+  {
+   "push": "fits",
+   "stuff": true,
+   "curve": "flat",
+   "fate": "for ever",
+   "rungs": [
+    3
+   ]
+  },
+  {
+   "push": "fits",
+   "stuff": true,
+   "curve": "closed",
+   "fate": "falls in",
+   "rungs": [
+    3
+   ]
+  },
+  {
+   "push": "over",
+   "stuff": false,
+   "curve": null,
+   "fate": "for ever",
+   "rungs": [
+    4
+   ]
+  },
+  {
+   "push": "over",
+   "stuff": true,
+   "curve": "open",
+   "fate": "for ever",
+   "rungs": [
+    3,
+    4
+   ]
+  },
+  {
+   "push": "over",
+   "stuff": true,
+   "curve": "flat",
+   "fate": "for ever",
+   "rungs": [
+    3,
+    4
+   ]
+  },
+  {
+   "push": "over",
+   "stuff": true,
+   "curve": "closed",
+   "fate": "falls in",
+   "rungs": [
+    3
+   ]
+  },
+  {
+   "push": "over",
+   "stuff": true,
+   "curve": "closed",
+   "fate": "for ever",
+   "rungs": [
+    3,
+    4
+   ]
+  },
+  {
+   "push": "over",
+   "stuff": true,
+   "curve": "closed",
+   "fate": "on the brink",
+   "rungs": [
+    3
+   ]
+  },
+  {
+   "push": "over",
+   "stuff": true,
+   "curve": "closed",
+   "fate": "turns back",
+   "rungs": [
+    4
+   ]
+  }
+ ],
+ "frame": [
+  {
+   "plane": "open",
+   "walls": [
+    "open",
+    "open",
+    "open"
+   ],
+   "directions": 8,
+   "in_638": 16,
+   "in_638_with_n": 24,
+   "in_3_3_3_3": 256
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "open",
+    "open",
+    "borrowed"
+   ],
+   "directions": 7,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 384
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "open",
+    "open",
+    "shared"
+   ],
+   "directions": 7,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "open",
+    "open",
+    "own"
+   ],
+   "directions": 7,
+   "in_638": 24,
+   "in_638_with_n": 36,
+   "in_3_3_3_3": 192
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "open",
+    "borrowed",
+    "borrowed"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 192
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "open",
+    "borrowed",
+    "shared"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "open",
+    "borrowed",
+    "own"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 192
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "open",
+    "shared",
+    "shared"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "open",
+    "shared",
+    "own"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "open",
+    "own",
+    "own"
+   ],
+   "directions": 6,
+   "in_638": 12,
+   "in_638_with_n": 18,
+   "in_3_3_3_3": 48
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "borrowed",
+    "borrowed",
+    "borrowed"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 32
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "borrowed",
+    "borrowed",
+    "shared"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "borrowed",
+    "borrowed",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 48
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "borrowed",
+    "shared",
+    "shared"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "borrowed",
+    "shared",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "borrowed",
+    "own",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 24
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "shared",
+    "shared",
+    "shared"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "shared",
+    "shared",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "shared",
+    "own",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "open",
+   "walls": [
+    "own",
+    "own",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 2,
+   "in_638_with_n": 3,
+   "in_3_3_3_3": 4
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "open",
+    "open",
+    "open"
+   ],
+   "directions": 7,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 128
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "open",
+    "open",
+    "borrowed"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 192
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "open",
+    "open",
+    "shared"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "open",
+    "open",
+    "own"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 96
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "open",
+    "borrowed",
+    "borrowed"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 96
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "open",
+    "borrowed",
+    "shared"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "open",
+    "borrowed",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 96
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "open",
+    "shared",
+    "shared"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "open",
+    "shared",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "open",
+    "own",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 24
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "borrowed",
+    "borrowed",
+    "borrowed"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 16
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "borrowed",
+    "borrowed",
+    "shared"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "borrowed",
+    "borrowed",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 24
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "borrowed",
+    "shared",
+    "shared"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "borrowed",
+    "shared",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "borrowed",
+    "own",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 12
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "shared",
+    "shared",
+    "shared"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "shared",
+    "shared",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "shared",
+    "own",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "borrowed",
+   "walls": [
+    "own",
+    "own",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 2
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "open",
+    "open",
+    "open"
+   ],
+   "directions": 7,
+   "in_638": 0,
+   "in_638_with_n": 16,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "open",
+    "open",
+    "borrowed"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "open",
+    "open",
+    "shared"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "open",
+    "open",
+    "own"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 24,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "open",
+    "borrowed",
+    "borrowed"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "open",
+    "borrowed",
+    "shared"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "open",
+    "borrowed",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "open",
+    "shared",
+    "shared"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "open",
+    "shared",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "open",
+    "own",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 12,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "borrowed",
+    "borrowed",
+    "borrowed"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "borrowed",
+    "borrowed",
+    "shared"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "borrowed",
+    "borrowed",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "borrowed",
+    "shared",
+    "shared"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "borrowed",
+    "shared",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "borrowed",
+    "own",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "shared",
+    "shared",
+    "shared"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "shared",
+    "shared",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "shared",
+    "own",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "shared",
+   "walls": [
+    "own",
+    "own",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 2,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "open",
+    "open",
+    "open"
+   ],
+   "directions": 7,
+   "in_638": 8,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 64
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "open",
+    "open",
+    "borrowed"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 96
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "open",
+    "open",
+    "shared"
+   ],
+   "directions": 6,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "open",
+    "open",
+    "own"
+   ],
+   "directions": 6,
+   "in_638": 12,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 48
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "open",
+    "borrowed",
+    "borrowed"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 48
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "open",
+    "borrowed",
+    "shared"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "open",
+    "borrowed",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 48
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "open",
+    "shared",
+    "shared"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "open",
+    "shared",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "open",
+    "own",
+    "own"
+   ],
+   "directions": 5,
+   "in_638": 6,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 12
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "borrowed",
+    "borrowed",
+    "borrowed"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 8
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "borrowed",
+    "borrowed",
+    "shared"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "borrowed",
+    "borrowed",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 12
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "borrowed",
+    "shared",
+    "shared"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "borrowed",
+    "shared",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "borrowed",
+    "own",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 6
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "shared",
+    "shared",
+    "shared"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "shared",
+    "shared",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "shared",
+    "own",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 0,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 0
+  },
+  {
+   "plane": "own",
+   "walls": [
+    "own",
+    "own",
+    "own"
+   ],
+   "directions": 4,
+   "in_638": 1,
+   "in_638_with_n": 0,
+   "in_3_3_3_3": 1
+  }
+ ],
+ "inside": {
+  "light": [
+   "free",
+   "shut in"
+  ],
+  "electron's rest energy": [
+   "some",
+   "none"
+  ],
+  "electron's step against the proton's": [
+   "the same",
+   "another"
+  ],
+  "who lasts alone": [
+   "the proton",
+   "both",
+   "the neutron"
+  ],
+  "in nuclei": [
+   "some neutrons or protons go over",
+   "all stay"
+  ],
+  "nuclei of more than one": [
+   "none",
+   "but none of two",
+   "a proton with a neutron holds",
+   "two alike hold as well"
+  ],
+  "families": [
+   "one or two",
+   "three to eight",
+   "nine or more, all light"
+  ],
+  "the mirror (a pole's angle)": [
+   "kept",
+   "broken"
+  ],
+  "lines through its sky": [
+   "none",
+   "some"
+  ],
+  "shells": [
+   "with exceptions, as ours",
+   "by the plain rule"
+  ]
+ },
+ "studied": {
+  "x(n), ours": {
+   "held": [
+    "own",
+    "own",
+    "own",
+    "own"
+   ],
+   "sky": [
+    1,
+    1,
+    0,
+    "for ever"
+   ],
+   "jump": true,
+   "sign": 0,
+   "inside": {
+    "light": 0,
+    "electron's rest energy": 0,
+    "electron's step against the proton's": 0,
+    "who lasts alone": 0,
+    "in nuclei": 0,
+    "nuclei of more than one": 2,
+    "families": 1,
+    "the mirror (a pole's angle)": 0,
+    "lines through its sky": 0,
+    "shells": 0
+   }
+  },
+  "y(n)": {
+   "held": [
+    "own",
+    "own",
+    "own",
+    "own"
+   ],
+   "sky": [
+    1,
+    1,
+    0,
+    "for ever"
+   ],
+   "jump": true,
+   "sign": 0,
+   "inside": {
+    "light": 0,
+    "electron's rest energy": 0,
+    "electron's step against the proton's": 0,
+    "who lasts alone": 0,
+    "in nuclei": 0,
+    "nuclei of more than one": 2,
+    "families": 1,
+    "the mirror (a pole's angle)": 0,
+    "lines through its sky": 0,
+    "shells": 0
+   }
+  },
+  "e(n)": {
+   "held": [
+    "own",
+    "own",
+    "own",
+    "own"
+   ],
+   "sky": [
+    1,
+    1,
+    0,
+    "for ever"
+   ],
+   "jump": true,
+   "sign": 0,
+   "inside": {
+    "light": 0,
+    "electron's rest energy": 0,
+    "electron's step against the proton's": 0,
+    "who lasts alone": 0,
+    "in nuclei": 0,
+    "nuclei of more than one": 2,
+    "families": 1,
+    "the mirror (a pole's angle)": 0,
+    "lines through its sky": 0,
+    "shells": 0
+   }
+  },
+  "b(n)": {
+   "held": [
+    "own",
+    "own",
+    "own",
+    "own"
+   ],
+   "sky": [
+    1,
+    1,
+    0,
+    "for ever"
+   ],
+   "jump": true,
+   "sign": 0,
+   "inside": {
+    "light": 0,
+    "electron's rest energy": 0,
+    "electron's step against the proton's": 0,
+    "who lasts alone": 0,
+    "in nuclei": 0,
+    "nuclei of more than one": 2,
+    "families": 1,
+    "the mirror (a pole's angle)": 0,
+    "lines through its sky": 0,
+    "shells": 0
+   }
+  },
+  "z(n)": {
+   "held": [
+    "own",
+    "own",
+    "own",
+    "own"
+   ],
+   "sky": [
+    1,
+    1,
+    0,
+    "for ever"
+   ],
+   "jump": true,
+   "sign": 0,
+   "inside": {
+    "light": 0,
+    "electron's rest energy": 0,
+    "electron's step against the proton's": 0,
+    "who lasts alone": 1,
+    "in nuclei": 1,
+    "nuclei of more than one": 2,
+    "families": 1,
+    "the mirror (a pole's angle)": 0,
+    "lines through its sky": 0,
+    "shells": 0
+   }
+  },
+  "a(n)": {
+   "held": [
+    "own",
+    "own",
+    "own",
+    "own"
+   ],
+   "sky": [
+    1,
+    1,
+    0,
+    "for ever"
+   ],
+   "jump": true,
+   "sign": 0,
+   "inside": {
+    "light": 0,
+    "electron's rest energy": 0,
+    "electron's step against the proton's": 1,
+    "who lasts alone": 0,
+    "in nuclei": 0,
+    "nuclei of more than one": 2,
+    "families": 1,
+    "the mirror (a pole's angle)": 0,
+    "lines through its sky": 0,
+    "shells": 0
+   }
+  },
+  "c(n)": {
+   "held": [
+    "own",
+    "own",
+    "own",
+    "own"
+   ],
+   "sky": [
+    1,
+    1,
+    0,
+    "for ever"
+   ],
+   "jump": true,
+   "sign": 1,
+   "inside": {
+    "light": 0,
+    "electron's rest energy": 0,
+    "electron's step against the proton's": 0,
+    "who lasts alone": 0,
+    "in nuclei": 0,
+    "nuclei of more than one": 2,
+    "families": 1,
+    "the mirror (a pole's angle)": 0,
+    "lines through its sky": 0,
+    "shells": 0
+   }
+  },
+  "d(n), a bend of its own": {
+   "held": [
+    "own",
+    "own",
+    "own",
+    "own"
+   ],
+   "sky": [
+    0,
+    1,
+    0,
+    "for ever"
+   ],
+   "jump": true,
+   "sign": 0,
+   "inside": {
+    "light": 0,
+    "electron's rest energy": 0,
+    "electron's step against the proton's": 0,
+    "who lasts alone": 0,
+    "in nuclei": 0,
+    "nuclei of more than one": 2,
+    "families": 1,
+    "the mirror (a pole's angle)": 0,
+    "lines through its sky": 0,
+    "shells": 0
+   }
+  },
+  "2b as built": {
+   "held": [
+    "own",
+    "own",
+    "own",
+    "own"
+   ],
+   "sky": [
+    -1,
+    1,
+    0,
+    "falls in"
+   ],
+   "jump": true,
+   "sign": 0,
+   "inside": {
+    "light": 0,
+    "electron's rest energy": 0,
+    "electron's step against the proton's": 0,
+    "who lasts alone": 0,
+    "in nuclei": 0,
+    "nuclei of more than one": 2,
+    "families": 1,
+    "the mirror (a pole's angle)": 0,
+    "lines through its sky": 0,
+    "shells": 0
+   }
+  },
+  "2c as built": {
+   "held": [
+    "own",
+    "own",
+    "own",
+    "own"
+   ],
+   "sky": [
+    -1,
+    1,
+    0,
+    "falls in"
+   ],
+   "jump": true,
+   "sign": 0,
+   "inside": {
+    "light": 0,
+    "electron's rest energy": 0,
+    "electron's step against the proton's": 0,
+    "who lasts alone": 0,
+    "in nuclei": 0,
+    "nuclei of more than one": 2,
+    "families": 1,
+    "the mirror (a pole's angle)": 0,
+    "lines through its sky": 0,
+    "shells": 1
+   }
+  },
+  "2P as built": {
+   "held": [
+    "own",
+    "own",
+    "own",
+    "own"
+   ],
+   "sky": [
+    -1,
+    1,
+    0,
+    "falls in"
+   ],
+   "jump": true,
+   "sign": 0,
+   "inside": {
+    "light": 0,
+    "electron's rest energy": 0,
+    "electron's step against the proton's": 0,
+    "who lasts alone": 0,
+    "in nuclei": 0,
+    "nuclei of more than one": 2,
+    "families": 1,
+    "the mirror (a pole's angle)": 0,
+    "lines through its sky": 0,
+    "shells": 0
+   }
+  }
+ },
+ "untouched": {
+  "the plane's direction": [
+   "open",
+   "borrowed",
+   "shared"
+  ],
+  "the walls' directions": [
+   "open",
+   "borrowed",
+   "shared"
+  ],
+  "sky": [
+   [
+    -1,
+    0,
+    null,
+    "stands, bent inward"
+   ],
+   [
+    -1,
+    1,
+    -1,
+    "falls in"
+   ],
+   [
+    -1,
+    1,
+    1,
+    "falls in"
+   ],
+   [
+    -1,
+    1,
+    1,
+    "falls in"
+   ],
+   [
+    0,
+    0,
+    null,
+    "stands"
+   ],
+   [
+    0,
+    1,
+    -1,
+    "for ever"
+   ],
+   [
+    0,
+    1,
+    1,
+    "falls in"
+   ],
+   [
+    1,
+    0,
+    null,
+    "for ever"
+   ],
+   [
+    1,
+    1,
+    -1,
+    "for ever"
+   ],
+   [
+    1,
+    1,
+    1,
+    "falls in"
+   ],
+   [
+    1,
+    1,
+    1,
+    "for ever"
+   ],
+   [
+    1,
+    1,
+    1,
+    "on the brink"
+   ],
+   [
+    1,
+    1,
+    1,
+    "turns back"
+   ]
+  ],
+  "jump": [
+   "can't"
+  ],
+  "light": [
+   "shut in"
+  ],
+  "electron's rest energy": [
+   "none"
+  ],
+  "electron's step against the proton's": [],
+  "who lasts alone": [
+   "the neutron"
+  ],
+  "in nuclei": [],
+  "nuclei of more than one": [
+   "none",
+   "but none of two",
+   "two alike hold as well"
+  ],
+  "families": [
+   "one or two",
+   "nine or more, all light"
+  ],
+  "the mirror (a pole's angle)": [
+   "broken"
+  ],
+  "lines through its sky": [
+   "some"
+  ],
+  "shells": []
+ },
+ "farthest_steps": 24,
+ "five": [
+  {
+   "name": "the open rooms: eight directions, no sheet",
+   "steps_to_the_nearest_studied": 14,
+   "words": "plane open, walls open, open, open; short empty stands, bent inward; can jump; sign +"
+  },
+  {
+   "name": "five directions that fly apart: walls and no plane",
+   "steps_to_the_nearest_studied": 4,
+   "words": "plane open, walls own, own, own; over open for ever; can jump; sign -"
+  },
+  {
+   "name": "the borrower that turns back: no beginning",
+   "steps_to_the_nearest_studied": 13,
+   "words": "plane borrowed, walls borrowed, borrowed, borrowed; over closed turns back; can jump; sign -; light: free; electron's rest energy: some; electron's step against the proton's: the same; who lasts alone: the proton; in nuclei: some neutrons or protons go over; nuclei of more than one: but none of two; families: one or two; the mirror (a pole's angle): broken; lines through its sky: none; shells: with exceptions, as ours"
+  },
+  {
+   "name": "the neutron world",
+   "steps_to_the_nearest_studied": 9,
+   "words": "plane shared, walls own, own, own; fits closed falls in; can't jump; sign +; light: free; electron's rest energy: some; who lasts alone: the neutron; nuclei of more than one: none; families: one or two; the mirror (a pole's angle): broken; lines through its sky: none"
+  },
+  {
+   "name": "light shut in, colour loose",
+   "steps_to_the_nearest_studied": 13,
+   "words": "plane shared, walls borrowed, borrowed, own; fits open for ever; can't jump; sign -; light: shut in; electron's rest energy: none; families: nine or more, all light; the mirror (a pole's angle): broken; lines through its sky: some"
+  }
+ ],
+ "beside_ours": [
+  "fits flat for ever",
+  "over empty for ever",
+  "sign -",
+  "over closed for ever",
+  "over open for ever",
+  "plane shared, walls own, own, own",
+  "plane own, walls shared, own, own",
+  "families: nine or more, all light",
+  "nuclei of more than one: but none of two",
+  "families: one or two",
+  "shells: by the plain rule",
+  "lines through its sky: some",
+  "the mirror (a pole's angle): broken",
+  "nuclei of more than one: two alike hold as well",
+  "who lasts alone: both",
+  "electron's step against the proton's: another",
+  "light: shut in"
+ ],
+ "rulers": [
+  {
+   "ruler": "how its plane holds gravity, s",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "-1 (no push, no plane) to 1 (sides alike)",
+   "cuts_and_what_changes": "-1 open | -1..0 borrowed | 0 shared with an equal | 0..1 own",
+   "sort": "a",
+   "law": "bends either side of a sheet",
+   "how_sure": "exact",
+   "where_the_eleven_lie": "own; d(n) by depth borrowed; c(n) beside us and we with it shared",
+   "source": "EDGES-845 8; SLOPE-839; BULKMAP-845 4"
+  },
+  {
+   "ruler": "the same for each of three walls, s1 s2 s3",
+   "whose": "its own",
+   "smooth_or_steps": "smooth, three",
+   "range_to_both_edges": "-1 to 1 each",
+   "cuts_and_what_changes": "the same four stretches",
+   "sort": "a",
+   "law": "the same",
+   "how_sure": "exact; that a leaning wall stands when shaken isn't worked",
+   "where_the_eleven_lie": "own",
+   "source": "NEIGHBOURS-788; MAPAUDIT-845 2"
+  },
+  {
+   "ruler": "its push over the fit, h",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "-1 (no push) to the bulk's grain",
+   "cuts_and_what_changes": "<0 short | 0 fits | >0 over",
+   "sort": "a",
+   "law": "four pushes squared against the bulk's constant",
+   "how_sure": "exact",
+   "where_the_eleven_lie": "x, y, e, z, a, b, c over by a hair; d fits; 2b 2c 2P short",
+   "source": "EDGES-845 5; CHECK-FLUX-839 1"
+  },
+  {
+   "ruler": "its space's own curve",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "closed as small as the grain, to open",
+   "cuts_and_what_changes": "closed | flat | open",
+   "sort": "a",
+   "law": "Einstein's law for an even sky",
+   "how_sure": "exact; ours flat to some 2 in 1,000 (recalled)",
+   "where_the_eleven_lie": "taken flat",
+   "source": "NOT ON THE MAP; here"
+  },
+  {
+   "ruler": "how much stuff: matter, light, heat",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "none to the grain's worth",
+   "cuts_and_what_changes": "none | some; in a closed sky with a push over: falls or turns back | brink | for ever",
+   "sort": "a",
+   "law": "the same; brink at 0.385 (cold) of (its sky)^3",
+   "how_sure": "exact",
+   "where_the_eleven_lie": "some",
+   "source": "BULKMAP-845 1 names it without a line"
+  },
+  {
+   "ruler": "energy conditions met in its life",
+   "whose": "tied",
+   "smooth_or_steps": "steps",
+   "range_to_both_edges": "rungs 0 to 4",
+   "cuts_and_what_changes": "follow from push, stuff, curve",
+   "sort": "a",
+   "law": "the ladder of 686",
+   "how_sure": "exact: no ruler more",
+   "where_the_eleven_lie": "3 then 4; short: 3 then 2",
+   "source": "CONDITIONS-686; here"
+  },
+  {
+   "ruler": "can it jump",
+   "whose": "its own field, or the bulk's lightest wall",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "lightest wall over 3e-10; 6e-12 of the least",
+   "cuts_and_what_changes": "under the least: can | from it on: can't; over the fit always",
+   "sort": "a",
+   "law": "bubbles with gravity (729)",
+   "how_sure": "exact for thin walls; over the fit recalled",
+   "where_the_eleven_lie": "taken: all can",
+   "source": "LAW-729 6; CHECK-EDGES-845 1; AXIS-866 2"
+  },
+  {
+   "ruler": "sign",
+   "whose": "its own",
+   "smooth_or_steps": "two",
+   "range_to_both_edges": "two",
+   "cuts_and_what_changes": "each a cell of its own",
+   "sort": "a",
+   "law": "M, 694",
+   "how_sure": "M's ruling",
+   "where_the_eleven_lie": "c turned, the rest ours",
+   "source": "694"
+  },
+  {
+   "ruler": "own gravity, g (with it Planck length, light by the beat, what energy counts, depth)",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "nought (open) to 1.1e16..4.5e16; 7e18..2.8e19",
+   "cuts_and_what_changes": "none between the edges",
+   "sort": "a: edges only",
+   "law": "product of four bends",
+   "how_sure": "exact",
+   "where_the_eleven_lie": "1; d half; 2b 2c 2P twice",
+   "source": "EDGES-845 4, 5"
+  },
+  {
+   "ruler": "reach against the bulk's grain",
+   "whose": "tied to g",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "2 grains to no end",
+   "cuts_and_what_changes": "some 10 grains: a sharp shape | a blur",
+   "sort": "a, washed",
+   "law": "gravity's own unrest",
+   "how_sure": "READ, a choice where",
+   "where_the_eleven_lie": "sharp",
+   "source": "BULKMAP-845 2, 9"
+  },
+  {
+   "ruler": "reach against its sky",
+   "whose": "tied to h",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "any",
+   "cuts_and_what_changes": "h = 0.414: gravity settles to four directions | doesn't",
+   "sort": "a, washed",
+   "law": "reach = c over growth",
+   "how_sure": "exact number, a choice as a cut",
+   "where_the_eleven_lie": "settles",
+   "source": "EDGES-845.tsv; here"
+  },
+  {
+   "ruler": "which sheet pushes hardest",
+   "whose": "tied to g",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "a wall 2e16 to 5e19 times as hard, to the plane harder",
+   "cuts_and_what_changes": "all four alike: gravity opens by five directions first | by eight at once | by seven",
+   "sort": "a, washed",
+   "law": "order of the reaches",
+   "how_sure": "exact at equality, a choice as a cut",
+   "where_the_eleven_lie": "walls harder",
+   "source": "CHECK-CHANCE-852 3"
+  },
+  {
+   "ruler": "life against its own size",
+   "whose": "tied to h",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "pi with hardly any stuff, 2.1 with cold stuff, 1.6 with light; a closed sky any",
+   "cuts_and_what_changes": "none",
+   "sort": "none",
+   "law": "a falling sky",
+   "how_sure": "exact",
+   "where_the_eleven_lie": "-",
+   "source": "here"
+  },
+  {
+   "ruler": "bulk's constant",
+   "whose": "the bulk's, one for all",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "over nought here; nought or under it: another bulk",
+   "cuts_and_what_changes": "sign",
+   "sort": "another bulk",
+   "law": "641, 702",
+   "how_sure": "exact",
+   "where_the_eleven_lie": "one",
+   "source": "PULL-641; CELLS-702"
+  },
+  {
+   "ruler": "bulk's gravity, light speed, Planck's constant, beat, number of directions",
+   "whose": "the bulk's, one for all",
+   "smooth_or_steps": "-",
+   "range_to_both_edges": "one",
+   "cuts_and_what_changes": "-",
+   "sort": "another bulk",
+   "law": "702, 803, 814",
+   "how_sure": "exact for a bulk at rest",
+   "where_the_eleven_lie": "one",
+   "source": "HBAR-803; BEAT-814"
+  },
+  {
+   "ruler": "bulk's magnetic filling, x",
+   "whose": "the bulk's, one for all",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "-1 (gravity nought) up",
+   "cuts_and_what_changes": "none; moves g",
+   "sort": "another bulk",
+   "law": "g = root of 1 + x",
+   "how_sure": "exact, no figure for ours",
+   "where_the_eleven_lie": "one",
+   "source": "CHECK-EDGES-845 4; FLUX-839"
+  },
+  {
+   "ruler": "kinds of force, and kinds of pole",
+   "whose": "the bulk's, one for all",
+   "smooth_or_steps": "steps",
+   "range_to_both_edges": "ours three",
+   "cuts_and_what_changes": "-",
+   "sort": "another bulk",
+   "law": "843",
+   "how_sure": "READ",
+   "where_the_eleven_lie": "one",
+   "source": "AXIS-866 3"
+  },
+  {
+   "ruler": "729's whole number",
+   "whose": "steps the bulk's constant",
+   "smooth_or_steps": "steps",
+   "range_to_both_edges": "1 to 9 times ours over N",
+   "cuts_and_what_changes": "none: each step another cell of one kind",
+   "sort": "none",
+   "law": "729: ties push, gravity, light",
+   "how_sure": "assumed whole",
+   "where_the_eleven_lie": "-",
+   "source": "LAW-729 1, 4"
+  },
+  {
+   "ruler": "light's strength",
+   "whose": "its own, or by 729",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "nought to 9 times ours (READ)",
+   "cuts_and_what_changes": "some 11 times ours at the grain, if poles are light: free | shut in",
+   "sort": "b",
+   "law": "poles fill space",
+   "how_sure": "READ hep-lat/0503024 p. 8, on a grid; past our bulk's top",
+   "where_the_eleven_lie": "0.2 to 1: free, all one kind",
+   "source": "FLUX-839; here"
+  },
+  {
+   "ruler": "Higgs's value: electron's rest energy",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "nought up",
+   "cuts_and_what_changes": "nought: no atoms, forces of the weak kind long",
+   "sort": "b",
+   "law": "size of an orbit goes as 1 over it",
+   "how_sure": "exact",
+   "where_the_eleven_lie": "some",
+   "source": "AXIS-866 2, 4; CHECK-AXIS-866 0.4"
+  },
+  {
+   "ruler": "electron's step against the proton's",
+   "whose": "its own",
+   "smooth_or_steps": "steps",
+   "range_to_both_edges": "any simple part",
+   "cuts_and_what_changes": "the same: hydrogen | another: none",
+   "sort": "b",
+   "law": "a whole atom has no charge",
+   "how_sure": "exact",
+   "where_the_eleven_lie": "a another",
+   "source": "POSITIONS-691 4; HBAR-803 0.6"
+  },
+  {
+   "ruler": "neutron less proton, against electron and neutrino",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "1.293 MeV here; either way",
+   "cuts_and_what_changes": "over e + nu: proton alone lasts | between: both | under e - nu: neutron lasts, hydrogen goes",
+   "sort": "b",
+   "law": "a decay must pay for what it sends out",
+   "how_sure": "exact; READ 0712.2968 p. 15, astro-ph/9909295 p. 16",
+   "where_the_eleven_lie": "z both; the rest the proton",
+   "source": "NEUTRON-866; here"
+  },
+  {
+   "ruler": "neutrinos' weight",
+   "whose": "its own, by a tie or an edge",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "under 4.5e-7 MeV to 33 and on",
+   "cuts_and_what_changes": "33 MeV: all neutrons and protons stay in nuclei",
+   "sort": "b",
+   "law": "the same",
+   "how_sure": "computed; other half not seen",
+   "where_the_eleven_lie": "z over",
+   "source": "NEUTRON-866; REGION-869"
+  },
+  {
+   "ruler": "strong force with the light quarks: nuclei",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "0.9 to 1.06 is where the cuts lie",
+   "cuts_and_what_changes": "0.90: none | 0.95: none of two | a proton with a neutron | 1.06: two alike",
+   "sort": "b",
+   "law": "a pair is held or not",
+   "how_sure": "estimate; READ 0712.2968 pp. 11, 18",
+   "where_the_eleven_lie": "a proton with a neutron",
+   "source": "AXIS-866 7; REGION-869"
+  },
+  {
+   "ruler": "do orbits stand: planets, electrons",
+   "whose": "tied to how many directions",
+   "smooth_or_steps": "steps",
+   "range_to_both_edges": "4 to 8 directions",
+   "cuts_and_what_changes": "four: yes | more: none",
+   "sort": "b",
+   "law": "a small shake of a round orbit, pull as 1 over r^(directions - 2)",
+   "how_sure": "exact",
+   "where_the_eleven_lie": "yes",
+   "source": "here; an old result"
+  },
+  {
+   "ruler": "families",
+   "whose": "its own? the bulk's?",
+   "smooth_or_steps": "steps",
+   "range_to_both_edges": "1 up",
+   "cuts_and_what_changes": "1, 2 | 3 to 8 | 9 light ones: colour no longer shut in",
+   "sort": "b",
+   "law": "11 - 2/3 x kinds of quark; (f-1)(f-2)/2 turns",
+   "how_sure": "exact at one round; the turns exact",
+   "where_the_eleven_lie": "three",
+   "source": "here"
+  },
+  {
+   "ruler": "a pole's angle",
+   "whose": "its own",
+   "smooth_or_steps": "smooth, closed",
+   "range_to_both_edges": "one turn",
+   "cuts_and_what_changes": "nought or half: mirror kept | else broken",
+   "sort": "b",
+   "law": "mirror",
+   "how_sure": "exact",
+   "where_the_eleven_lie": "not known",
+   "source": "CHECK-EDGES-845 4; TURN-788"
+  },
+  {
+   "ruler": "lines through its own sky",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "none to 3e42; 2e38 a square metre",
+   "cuts_and_what_changes": "none | some: one way singled out",
+   "sort": "b",
+   "law": "lines weigh and point",
+   "how_sure": "exact",
+   "where_the_eleven_lie": "none",
+   "source": "CHECK-EDGES-845 4"
+  },
+  {
+   "ruler": "law of shells",
+   "whose": "its own",
+   "smooth_or_steps": "two",
+   "range_to_both_edges": "two",
+   "cuts_and_what_changes": "exceptions | none",
+   "sort": "b",
+   "law": "219",
+   "how_sure": "M's",
+   "where_the_eleven_lie": "2c none",
+   "source": "219 to 229"
+  },
+  {
+   "ruler": "gravity against light and heat: stars",
+   "whose": "tied to g",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "g 1e-5 to 40 or 120",
+   "cuts_and_what_changes": "too weak | burn | none",
+   "sort": "b, washed",
+   "law": "heat of a clump",
+   "how_sure": "estimate, READ",
+   "where_the_eleven_lie": "burn, if they last",
+   "source": "EDGES-845 10"
+  },
+  {
+   "ruler": "how many elements last",
+   "whose": "tied to light and the strong force",
+   "smooth_or_steps": "steps",
+   "range_to_both_edges": "360 at 0.2, 120 at 0.65, 82 of 90 here",
+   "cuts_and_what_changes": "none: one more or less is no new kind",
+   "sort": "none",
+   "law": "drop law",
+   "how_sure": "computed",
+   "where_the_eleven_lie": "82 to 360",
+   "source": "TABLES-689"
+  },
+  {
+   "ruler": "the Higgs's own pull, the top quark",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "-",
+   "cuts_and_what_changes": "gives the jump of its own",
+   "sort": "a, by the jump",
+   "law": "how long empty space lasts",
+   "how_sure": "READ 1707.08124",
+   "where_the_eleven_lie": "ours can",
+   "source": "AXIS-866 2"
+  },
+  {
+   "ruler": "fourteen more of the 26: heavy kinds, angles",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "-",
+   "cuts_and_what_changes": "none known",
+   "sort": "none",
+   "law": "-",
+   "how_sure": "recalled",
+   "where_the_eleven_lie": "ours",
+   "source": "AXIS-866 2"
+  },
+  {
+   "ruler": "sides alike to 0.91, 0.67, 0.48",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "-",
+   "cuts_and_what_changes": "the one hole stays between the planes",
+   "sort": "c",
+   "law": "830 to 832",
+   "how_sure": "computed",
+   "where_the_eleven_lie": "-",
+   "source": "BULKMAP-845 4"
+  },
+  {
+   "ruler": "a plane like ours to 1 in 1e11; 1e14",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "-",
+   "cuts_and_what_changes": "our dark energy isn't upset",
+   "sort": "c",
+   "law": "769",
+   "how_sure": "exact",
+   "where_the_eleven_lie": "c",
+   "source": "BULKMAP-815 0.6"
+  },
+  {
+   "ruler": "hydrogen, 82 elements, warmth, names",
+   "whose": "its own",
+   "smooth_or_steps": "-",
+   "range_to_both_edges": "-",
+   "cuts_and_what_changes": "a body can be built as written",
+   "sort": "c",
+   "law": "438, 691",
+   "how_sure": "computed",
+   "where_the_eleven_lie": "x, d, c turned",
+   "source": "POSITIONS-691 7"
+  },
+  {
+   "ruler": "galaxies: under 100 times our dark energy; stars and chemistry",
+   "whose": "its own",
+   "smooth_or_steps": "smooth",
+   "range_to_both_edges": "-",
+   "cuts_and_what_changes": "someone could ask",
+   "sort": "c",
+   "law": "642, 643",
+   "how_sure": "READ",
+   "where_the_eleven_lie": "-",
+   "source": "BULKMAP-845 5"
+  }
+ ]
+}

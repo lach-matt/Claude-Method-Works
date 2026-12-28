@@ -1,0 +1,39 @@
+# REGIONS-872.tsv -- item 872: every ruler, its cuts, the law, how sure (sort a: the universe itself; b: what is in it; c: only our README; washed: a border without a sharp line)
+ruler	whose	smooth_or_steps	range_to_both_edges	cuts_and_what_changes	sort	law	how_sure	where_the_eleven_lie	source
+how its plane holds gravity, s	its own	smooth	-1 (no push, no plane) to 1 (sides alike)	-1 open | -1..0 borrowed | 0 shared with an equal | 0..1 own	a	bends either side of a sheet	exact	own; d(n) by depth borrowed; c(n) beside us and we with it shared	EDGES-845 8; SLOPE-839; BULKMAP-845 4
+the same for each of three walls, s1 s2 s3	its own	smooth, three	-1 to 1 each	the same four stretches	a	the same	exact; that a leaning wall stands when shaken isn't worked	own	NEIGHBOURS-788; MAPAUDIT-845 2
+its push over the fit, h	its own	smooth	-1 (no push) to the bulk's grain	<0 short | 0 fits | >0 over	a	four pushes squared against the bulk's constant	exact	x, y, e, z, a, b, c over by a hair; d fits; 2b 2c 2P short	EDGES-845 5; CHECK-FLUX-839 1
+its space's own curve	its own	smooth	closed as small as the grain, to open	closed | flat | open	a	Einstein's law for an even sky	exact; ours flat to some 2 in 1,000 (recalled)	taken flat	NOT ON THE MAP; here
+how much stuff: matter, light, heat	its own	smooth	none to the grain's worth	none | some; in a closed sky with a push over: falls or turns back | brink | for ever	a	the same; brink at 0.385 (cold) of (its sky)^3	exact	some	BULKMAP-845 1 names it without a line
+energy conditions met in its life	tied	steps	rungs 0 to 4	follow from push, stuff, curve	a	the ladder of 686	exact: no ruler more	3 then 4; short: 3 then 2	CONDITIONS-686; here
+can it jump	its own field, or the bulk's lightest wall	smooth	lightest wall over 3e-10; 6e-12 of the least	under the least: can | from it on: can't; over the fit always	a	bubbles with gravity (729)	exact for thin walls; over the fit recalled	taken: all can	LAW-729 6; CHECK-EDGES-845 1; AXIS-866 2
+sign	its own	two	two	each a cell of its own	a	M, 694	M's ruling	c turned, the rest ours	694
+own gravity, g (with it Planck length, light by the beat, what energy counts, depth)	its own	smooth	nought (open) to 1.1e16..4.5e16; 7e18..2.8e19	none between the edges	a: edges only	product of four bends	exact	1; d half; 2b 2c 2P twice	EDGES-845 4, 5
+reach against the bulk's grain	tied to g	smooth	2 grains to no end	some 10 grains: a sharp shape | a blur	a, washed	gravity's own unrest	READ, a choice where	sharp	BULKMAP-845 2, 9
+reach against its sky	tied to h	smooth	any	h = 0.414: gravity settles to four directions | doesn't	a, washed	reach = c over growth	exact number, a choice as a cut	settles	EDGES-845.tsv; here
+which sheet pushes hardest	tied to g	smooth	a wall 2e16 to 5e19 times as hard, to the plane harder	all four alike: gravity opens by five directions first | by eight at once | by seven	a, washed	order of the reaches	exact at equality, a choice as a cut	walls harder	CHECK-CHANCE-852 3
+life against its own size	tied to h	smooth	pi with hardly any stuff, 2.1 with cold stuff, 1.6 with light; a closed sky any	none	none	a falling sky	exact	-	here
+bulk's constant	the bulk's, one for all	smooth	over nought here; nought or under it: another bulk	sign	another bulk	641, 702	exact	one	PULL-641; CELLS-702
+bulk's gravity, light speed, Planck's constant, beat, number of directions	the bulk's, one for all	-	one	-	another bulk	702, 803, 814	exact for a bulk at rest	one	HBAR-803; BEAT-814
+bulk's magnetic filling, x	the bulk's, one for all	smooth	-1 (gravity nought) up	none; moves g	another bulk	g = root of 1 + x	exact, no figure for ours	one	CHECK-EDGES-845 4; FLUX-839
+kinds of force, and kinds of pole	the bulk's, one for all	steps	ours three	-	another bulk	843	READ	one	AXIS-866 3
+729's whole number	steps the bulk's constant	steps	1 to 9 times ours over N	none: each step another cell of one kind	none	729: ties push, gravity, light	assumed whole	-	LAW-729 1, 4
+light's strength	its own, or by 729	smooth	nought to 9 times ours (READ)	some 11 times ours at the grain, if poles are light: free | shut in	b	poles fill space	READ hep-lat/0503024 p. 8, on a grid; past our bulk's top	0.2 to 1: free, all one kind	FLUX-839; here
+Higgs's value: electron's rest energy	its own	smooth	nought up	nought: no atoms, forces of the weak kind long	b	size of an orbit goes as 1 over it	exact	some	AXIS-866 2, 4; CHECK-AXIS-866 0.4
+electron's step against the proton's	its own	steps	any simple part	the same: hydrogen | another: none	b	a whole atom has no charge	exact	a another	POSITIONS-691 4; HBAR-803 0.6
+neutron less proton, against electron and neutrino	its own	smooth	1.293 MeV here; either way	over e + nu: proton alone lasts | between: both | under e - nu: neutron lasts, hydrogen goes	b	a decay must pay for what it sends out	exact; READ 0712.2968 p. 15, astro-ph/9909295 p. 16	z both; the rest the proton	NEUTRON-866; here
+neutrinos' weight	its own, by a tie or an edge	smooth	under 4.5e-7 MeV to 33 and on	33 MeV: all neutrons and protons stay in nuclei	b	the same	computed; other half not seen	z over	NEUTRON-866; REGION-869
+strong force with the light quarks: nuclei	its own	smooth	0.9 to 1.06 is where the cuts lie	0.90: none | 0.95: none of two | a proton with a neutron | 1.06: two alike	b	a pair is held or not	estimate; READ 0712.2968 pp. 11, 18	a proton with a neutron	AXIS-866 7; REGION-869
+do orbits stand: planets, electrons	tied to how many directions	steps	4 to 8 directions	four: yes | more: none	b	a small shake of a round orbit, pull as 1 over r^(directions - 2)	exact	yes	here; an old result
+families	its own? the bulk's?	steps	1 up	1, 2 | 3 to 8 | 9 light ones: colour no longer shut in	b	11 - 2/3 x kinds of quark; (f-1)(f-2)/2 turns	exact at one round; the turns exact	three	here
+a pole's angle	its own	smooth, closed	one turn	nought or half: mirror kept | else broken	b	mirror	exact	not known	CHECK-EDGES-845 4; TURN-788
+lines through its own sky	its own	smooth	none to 3e42; 2e38 a square metre	none | some: one way singled out	b	lines weigh and point	exact	none	CHECK-EDGES-845 4
+law of shells	its own	two	two	exceptions | none	b	219	M's	2c none	219 to 229
+gravity against light and heat: stars	tied to g	smooth	g 1e-5 to 40 or 120	too weak | burn | none	b, washed	heat of a clump	estimate, READ	burn, if they last	EDGES-845 10
+how many elements last	tied to light and the strong force	steps	360 at 0.2, 120 at 0.65, 82 of 90 here	none: one more or less is no new kind	none	drop law	computed	82 to 360	TABLES-689
+the Higgs's own pull, the top quark	its own	smooth	-	gives the jump of its own	a, by the jump	how long empty space lasts	READ 1707.08124	ours can	AXIS-866 2
+fourteen more of the 26: heavy kinds, angles	its own	smooth	-	none known	none	-	recalled	ours	AXIS-866 2
+sides alike to 0.91, 0.67, 0.48	its own	smooth	-	the one hole stays between the planes	c	830 to 832	computed	-	BULKMAP-845 4
+a plane like ours to 1 in 1e11; 1e14	its own	smooth	-	our dark energy isn't upset	c	769	exact	c	BULKMAP-815 0.6
+hydrogen, 82 elements, warmth, names	its own	-	-	a body can be built as written	c	438, 691	computed	x, d, c turned	POSITIONS-691 7
+galaxies: under 100 times our dark energy; stars and chemistry	its own	smooth	-	someone could ask	c	642, 643	READ	-	BULKMAP-845 5

@@ -123,7 +123,7 @@ an edge, not a place OVER THE FIT     no end, but for print's jump: at most e^(Ï
 | d(n), a bend of its own | 0.5 | 10^(4e49); 10^(9e57) | a jump | estimate |
 | **ours** | 1 | **10^(5e48); 10^(1e57)** | a jump | estimate |
 | ours, no light wall, at rest | 1 | **for ever** | fits | exact, thin walls |
-| ours, dark energy's sign turned | 1 | 37 billion years in all *(E2; 55 for an empty sky)* | falls in | exact |
+| ours, dark energy's sign turned | 1 | 37 billion years in all *(E2; 55 with hardly any matter)* | falls in | exact |
 | next step of two; 729's ceiling | 1.5; 9 | 10^(1e48), 10^(6e45); 10^(3e56), 10^(2e54) | a jump | estimate |
 | twice ours, our push | 2 | 4e-18; 6e-14 s | falls in | exact |
 | last with chemistry (print) | 120 | 10^(3e42); 10^(7e50) | a jump | bound READ |

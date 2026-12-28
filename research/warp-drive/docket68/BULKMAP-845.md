@@ -11,8 +11,8 @@ push that keeps its sky flat. *Top*: a plane from which gravity falls off to bot
 (`CHECK-EDGES-845.md`). If every push falls short by a like part, a strong universe is gone sooner and a weak one later,
 as 1/g (exact). **Existence ends** where all four sheets push alike: the bulk has no more gravity to give. **It goes on
 for ever** where push and pull fit to the last digit, or where the push is a hair over, as ours is. Every place is a
-universe or could be one (851). By 856 a universe is where the chance is best: for gravity's chance here, if our plane is
-a top.
+universe or could be one (851), with or without atoms, stars or our README (872). By 856 a universe is where the chance
+is best: for gravity's chance here, if our plane is a top.
 ## 0. What goes against it, first
 1. **Jumps lean the other way** (computed): with M's one constant and a wall light enough, the weaker go first. No such
    wall is known.
@@ -25,11 +25,13 @@ a top.
    For a whole universe published work has two rules, and they disagree (`CHANCE-852.md`).
 5. **One arrangement has never more than one top** (exact, nothing below nought). If only a top counts, endless universes
    need endless arrangements; 820 has them.
-6. **The shape as adopted has one universe in it, ours.** Each other place asks for at least one more sheet, and what
-   makes one isn't known.
-**The bulk in one sentence more** (862, in the words M approved): *"Between our four directions and the outside four,
-gravity has sixteen parts. At rest they are nought. What switches one on is what crosses there: energy, or a push."*
-(exact, by 753; `CHECK-CELLS-857.md`, 6)
+6. **The shape as adopted has one universe seated in it, ours.** Its 80 other places are potential ones, in 7 regions by
+   their amounts (851, 872). For gravity of its own each asks for at least one more sheet, and what makes one isn't
+   known.
+
+**The bulk in one sentence more** (862, in the words M approved): *"Between our four directions and the
+outside four, gravity has sixteen parts. At rest they are nought. What switches one on is what crosses there: energy, or
+a push."* (exact, by 753; `CHECK-CELLS-857.md`, 6)
 ## 1. Picture A: the board of rulers (846)
 *Upright rulers, ours level across at 1, one scale for all that have numbers (how many times ours). Each studied universe
 is a line that leaves ours only where it differs.* **Why they differ is M's answer** (827): each is its own energy
@@ -51,10 +53,10 @@ place (815, 816). The bulk's fields are common to all, the leak is each one's ow
 - *Along with gravity, on its ruler:* the leak (656); Planck length and light by the shared beat, √g; what an energy
   counts, 1/√g; the depth; the value of 649's field, 1.30 to 1.41 at half ours (computed).
 - *Without a line:* what it starts with. Matter makes a falling sky fall sooner: 37 billion years for ours with the sign
-  turned, 55 with no matter (exact). *Alike for all:* the beat, c by one's own clock, the bulk's gravity and its
-  constant, Planck's constant. They set the edges.
+  turned, 55 with hardly any (exact; with none it stands, bent inward). *Alike for all:* the beat, c by one's own clock,
+  the bulk's gravity and its constant, Planck's constant. They set the edges.
 
-| universe | leaves our line at | what lasts there | life |
+| universe | leaves our line at | what is in it | life |
 |---|---|---|---|
 | **x(n)** | nothing | 82 of the first 90 elements | no end: a hair over the fit |
 | y(n), e(n) | light 0.31, poles' pull 10.8; push and gravity 0.31 if tied by 729 | 121 to 240; 1 to 240 | as ours |
@@ -63,7 +65,7 @@ place (815, 816). The bulk's fields are common to all, the leak is each one's ow
 | b(n) | light 0.20, poles' pull 25; push and gravity 0.20 if tied | 1 to 360 | as ours |
 | c(n) | the sign | antimatter | as ours |
 | **d(n)** | gravity ½, push ½ | our elements | fits: no end. By depth: our beats |
-| 2b, 2c; 2P | gravity 2; 2c shells; 2P push ¼ | as built nothing; else as ours | as built 4e-18; 6e-14 s. At 2 no end |
+| 2b, 2c; 2P | gravity 2; 2c shells; 2P push ¼ | as built hydrogen's electron goes round not once; 400 times; else as ours | as built 4e-18; 6e-14 s. At 2 no end |
 
 **Magnetism's own ruler, five scales** (`CHECK-EDGES-845.md`, 1.4):
 | scale | ours | others | its own? |
@@ -128,10 +130,10 @@ words.
 | 0 | two universes equal | 0 of its own | 0 | 0.39 |
 | −0.41 | leans on one twice as strong | borrowed | 0 | 0.95 |
 
-- *What each allows:* gravity's tests all of it; the trip 1 down to 0.91, 0.67, 0.48 with the planes 1.6, 1.0, 0.5 radii
-  apart (side by side the pair's outer sides count, deduced); our dark energy as made now only 1; one constant, a flat
-  sky and nothing in the bulk, with sheets at right angles, give just 1 (exact). **We are drawn at 1 with a question
-  mark** (705).
+- *What each allows:* gravity's tests all of it; the trip, which decides nothing about a universe, 1 down to 0.91, 0.67,
+  0.48 with the planes 1.6, 1.0, 0.5 radii apart (side by side the pair's outer sides count, deduced); our dark energy
+  as made now only 1; one constant, a flat sky and nothing in the bulk, with sheets at right angles, give just 1
+  (exact). **We are drawn at 1 with a question mark** (705).
 - *Long, not wide:* the push must fit as sharply at every t. What makes the stable place wide is weak gravity, 1/g²
   (exact, as a part of its own push); even where stars can just be 1 part in 1e60; 3e51.
 - *If we leaned on one and it went,* our sky would fall in within some 1e-18; 1e-14 s. *Can today's data tell?* (853:
@@ -161,7 +163,8 @@ words.
 | Planck length, light by the beat; what an energy counts for | 1; 1 | 0.71; 1.41 | 0.32; 3.16 | 0.02; 55 | nought; – |
 | dark energy per own m³; e-fold in own billion years | 1; 17.5 | 4; 12 | 100; 5.5 | 9e6; 0.32 | – |
 
-*Beats at any depth: as many as ours (exact). Galaxies could form to about 1.15 ℓ (limit READ, 642).*
+*Beats at any depth: as many as ours (exact). Galaxies could form to about 1.15 ℓ (limit READ, 642): what can be in it,
+not whether it is one.*
 ## 6. The regions round us, how they vary, and how many
 - **Kept from 815:** the grid of 81, its kinds (12 with 694's sign), M's cubes, the hill, the counter (135 with position
   n's plane), the soundings, all with `MAPAUDIT-845.md`'s words.
@@ -171,11 +174,12 @@ words.
 - **How they vary:** inside a region by the depth factor; from region to region the bend steps; from universe to universe
   the walls push less, by 1 part in 1e33 to 1e40 for twice our gravity, and the plane's own push has to go up as gravity
   does (exact). No law we have makes it.
-- **How many:** 81 as adopted. *With one constant there is no last number* (exact, flat sky; `CHECK-EDGES-845.md`, 4):
-  past each plane the depth bends more and the walls push a hair less. With our dark energy some 1e19; 5e21 grains fit in
-  down to the foot. At most two planes are as strong as the top. *An example, steps of 0.6 ℓ (our choice):* past the next
-  plane the depth bends 2 times as much as today, it has 0.30 of our gravity, and the walls push 8e-35 to 1e-33; 2e-40 to
-  3e-39 less. One more: 3 times, 0.027, 2e-34 to 3e-33; 5e-40 to 8e-39.
+- **How many:** 8 regions by amounts, 12 with the sign, at 81 places as adopted; some thousands could be
+  (`REGIONS-872.md`). *With one constant places have no last number* (exact, flat sky; `CHECK-EDGES-845.md`, 4): past
+  each plane the depth bends more and the walls push a hair less. With our dark energy some 1e19; 5e21 grains fit in
+  down to the foot. At most two planes are as strong as the top. *An example, steps of 0.6 ℓ (our choice):* past the
+  next plane the depth bends 2 times as much as today, it has 0.30 of our gravity, and the walls push 8e-35 to 1e-33;
+  2e-40 to 3e-39 less. One more: 3 times, 0.027, 2e-34 to 3e-33; 5e-40 to 8e-39.
 ## 7. The corridors
 - **Position n isn't built far away: it is realized here, while the corridor exists** (126, 859). The law for that is by
   M the one that describes a superposition (860); not worked yet.

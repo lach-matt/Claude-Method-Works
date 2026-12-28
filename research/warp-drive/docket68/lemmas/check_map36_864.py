@@ -116,7 +116,7 @@ CHANGES = [
     ('Neither is worked.</li>',                        # 869 has since given the line before it other words
      'What lets light go down while the strong force stays, as y(n), e(n), b(n) need (866).</li>'),
     ('CELLS-864 and PARTS-864,',
-     'CELLS-864, PARTS-864, NEUTRON-866 and AXIS-866,'),
+     'CELLS-864, PARTS-864, NEUTRON-866, AXIS-866, REGION-869,'),
 ]
 
 

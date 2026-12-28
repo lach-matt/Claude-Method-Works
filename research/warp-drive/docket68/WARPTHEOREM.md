@@ -201,7 +201,7 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 828 to 868 (the one hole that is the README, the whole chain as one statement, the eleven
+**Where it stands, at items 828 to 872 (the one hole that is the README, the whole chain as one statement, the eleven
 open questions, the bulk's map out to its edges).**
 - **The one hole (828 to 834).** You said what sits in the middle: a hole, and it is the README itself. Our plane and
   position n's both run into it, 0.5 to 2 radii apart. Its own magnetic lines hold it midway, 1 to 1.9e9 at the
@@ -236,6 +236,14 @@ open questions, the bulk's map out to its edges).**
 - **The two 36s (856, 857).** Gravity in eight dimensions has 36 parts; sixteen join our directions to the outside
   ones, and what crosses there switches one on: energy, or a push. That sentence is in (B) since your yes at 862. The
   table's 36, where the work began, are another 36 (`CELLS36-856.md`, `CHECK-CELLS-857.md`).
+- **The two 36s are linked by their laws, and not by their places (870, 871).** Fifteen moves turn hydrogen's places
+  into one another, and the same fifteen are what your three walls leave of the bulk. One counting law with one number
+  to set gives an atom's places (0) and the ways light (1) and gravity (2) can swing on a closed sky. All tables are
+  one table read at different sizes, for slow electrons. The two 36s aren't one set of moves (`LINK-870.md`,
+  `CHECK-LINK-870.md`).
+- **The bulk counted by amounts (872).** In one arrangement, as we built it, 8 regions at 81 places, 12 with your
+  turned sign. Some thousands could be, by our cuts. Of universes there is no last number (246). None of it asks for
+  atoms, stars or our README (`REGIONS-872.md`, `CELLS-872.md`, `CHECK-COUNTS-872.md`).
 - **The valleys (857).** Beside a universe like ours there mostly is none. A lowest place between two universes owes
   something below nought, unless a hole's face sits there or the bulk itself ends there (exact for skies that don't
   fall back; `VALLEY-857.md`, `CHECK-VALLEY-857.md`).
@@ -255,9 +263,12 @@ open questions, the bulk's map out to its edges).**
 - **Why it is the neutron that asks (866).** Neither field that leaks counts neutrons. The weak force does, and z(n)
   needn't lose it: where all three neutrinos weigh over some 33 MeV every neutron that the strong force holds stays
   (computed by two hands). How heavy they are is a ruler that the map lacks. By 843 the bulk's fields are one for all,
-  so it takes a tie of each plane's own, or a region of the bulk; neither is worked. y(n), e(n) and b(n) ask that the
-  strong force stays while light goes down, and no law of ours does that yet (`NEUTRON-866.md`, `AXIS-866.md` and their
-  checks).
+  so it takes a tie of each plane's own, or a region of the bulk; 869 works both. y(n), e(n) and b(n) ask that the
+  strong force stays while light goes down, and no law of ours does that yet (`NEUTRON-866.md`, `AXIS-866.md` and
+  their checks).
+- **z(n) keeps its weak force (866, 869).** All its neutrinos are over 33 MeV, so every neutron stays that the strong
+  force holds. What could make them so is an edge for the neutrino's unseen half, and by 687 and 851 that is z(n)'s
+  own place (`NEUTRON-866.md`, `REGION-869.md`, `CHECK-REGION-869.md`).
 - **No row's status moved.** The rows speak of a hole on our own plane, a bounce and a white face. Which of their words
   the one hole would change is listed for you.
 

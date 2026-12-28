@@ -1,0 +1,39 @@
+what	smallest_l	largest_l	how_sure	it_takes
+smooth ruler, any one amount	no last number	no last number	exact	nothing
+bits of a sky like ours, at most	4.8e+122	4.8e+122	exact on print's rule	dark energy stays
+log10 of the cells with a sky like ours, every filling a cell	1.4e+122	1.4e+122	exact on print's rule	one bit for each 4 ln 2 least areas
+the same with our dark energy's sign turned (37e9 years), bits	5.2e+122 to 2.8e+123	5.2e+122 to 2.8e+123	computed	from start to end
+twice our gravity, our push (4e-18; 6e-14 s), bits	2.8e+51 to 1.5e+52	7.1e+59 to 3.8e+60	computed	life READ EDGES-845
+strongest, push far off (9 to 71 beats), bits	92 to 30722	the same	computed	life READ CHECK-EDGES-845
+one beat, bits	1.1e+00 to 6.1e+00	the same	computed	
+sky that stands still or comes to rest	no last number	no last number	exact	no edge
+values told apart per e-fold: gravity by depth, by the grain	3.4e+16 to 6.8e+16	2.2e+19 to 4.3e+19	computed	
+the same by the plane's own blur over our whole sky	2.2e+61	2.2e+61	computed	push at the fit
+the same with the whole sky as one measure	3.3e+122	3.3e+122	estimate	
+log10 of the cells by their amounts, 30 smooth rulers: by the grain; by the blur; by the whole sky	547; 1891; 3745	the same	estimate	30 rulers, 50 to 200 e-folds
+depth to the foot, in l	82	73	exact	today's bend
+planes on one side, a grain apart, next to no push	9.8e+18	5.5e+21	computed	
+the same, a plane's skin apart	3e+14	3.5e+16	computed	skin READ
+planes on one side that push as ours does, a grain apart	3.1e+09	7.4e+10	computed	
+the same, a skin apart	1.7e+07	1.9e+08	computed	
+of these, with at least half our gravity	1.1e+06	1.3e+07	computed	
+push that the walls can give up, in planes like ours, one side	1.7e+16 to 6.9e+16	1.1e+19 to 4.4e+19	exact	
+further walls on one side, a grain apart, next to no push	2.1e+02 to 4.1e+02	2.0e+02 to 4.0e+02	computed	
+the same, pushing as ours do	1.4e+01 to 2.0e+01	1.4e+01 to 2.0e+01	computed	
+our gravity with a plane like ours close by on one side	1.50	the same	exact	bend past it 3/l
+grains of the whole hidden room, to the foot	1.5e+20 to 5.9e+20	8.2e+22 to 3.3e+23	computed	most places in one arrangement
+gravity's chance in the best grain	2.7e-18 to 1.1e-17	4.3e-21 to 1.7e-20	exact	
+grains that carry it, 1/sum p^2	6.4e+17 to 2.6e+18	4.1e+20 to 1.6e+21	exact	7 (grain/own least length)^2
+the same by e^entropy	1.2e+18 to 4.8e+18	7.5e+20 to 3.0e+21	exact	13.0 (grain/own least length)^2
+grains that hold half of it; part of all	2.4e+17; 1.6e-03	1.5e+20; 1.8e-03	computed	gravity over a tenth of ours
+grains that hold nine tenths; part of all	1.2e+18; 8.4e-03	7.8e+20; 9.5e-03	computed	
+log10 of the arrangements: each grain of the depth a plane or none	5.9e+18	3.3e+21	computed	
+log10, only planes as thick and hard as ours, as many as fit	2.7e+08	3.3e+09	estimate	
+log10, each grain any kind	7.4e+22	4.1e+25	estimate	
+arrangements that carry the chance, either printed rule	1	1	exact on the rules	cost over 1 a plane
+our gravity with one more plane at half ours, past it 3 times the bend	1.200	the same	exact	one side
+depth past which an unlike plane leaves our dark energy alone, in l	11	0.85	estimate	coefficient 1
+studied universes; as amounts; if each push fits	11; 10; 9	the same	exact	y(n) = e(n); 2b = 2P
+gravity's ruler in powers of ten; part the eleven span	87.4; 0.0069	81.8; 0.0074	computed	
+share, log ruler: stars, by gravity	0.081	0.086	guess	ranges chosen
+share, even ruler: stars, by gravity	2.7e-15	4.2e-18	guess	ranges chosen
