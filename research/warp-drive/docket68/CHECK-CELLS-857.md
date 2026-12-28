@@ -96,7 +96,7 @@ For each outside direction the four are one arrow, the same for whoever moves on
 | the write | **time × depth** | 2e-20; 6e-22. A quarter of it one radius off |
 | the flip | none in the law: what flips is gravity (0, 3) | if all goes at one stroke: 1; a quarter |
 | going out, on the lines | **time × depth** | 2e-19; 5e-21. A quarter |
-| lines that slant | outward × depth: a push, no passage | up to half the lines' weight |
+| lines that slant | outward × depth: a push, no passage | up to all of the lines' weight, at 45 degrees (exact; `CHECK-PARTS-864.md`, 3; it said half) |
 - **Four of the 16 can be on in the trip, all with the depth.** The twelve with the walls stay nought by the walls'
   mirrors (exact). If n lies along a wall (788), read that wall for the depth.
 - **Strength × clocks is about one, whatever the shape:** faint for long, or full for an instant.
