@@ -5,6 +5,10 @@ versions, all caught; 10 s each; own code). It goes on from `RIM-869.md`, 5. No 
 rates in c/L, light at w = 10.3 (5.11 keV), Bc = 4.414e9 T, b the field in Bc. *q* = k² − w², over nought for a held
 wave. *Loss*: share of the power, per metre. *Pace*: how fast the electrons drift along the guide. *475, 1000*: the
 thread's two walls.
+*[Corrected by `GRIP-869.md`, 5: the even wall at 475 can't exist, for it needs fewer positives than none at one
+place, so its rows fall. The greatest pushes are 2.93 and 12.96 N. The knocks were taken 35 and 7 times too few, and
+the losses at a given rate 2 to 5 times too small. The walls turn the light back only if the positives are held
+stiffly.]*
 
 **The answer.** *As metal modes, no.* In this guide the light's electric field stands across the lines everywhere, and
 electrons in their lowest level answer as a metal only along the lines. **But a held wave is left, of another kind: q =
