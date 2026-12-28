@@ -1,0 +1,132 @@
+result	kind	label now	on the slope	what changes (numbers for R = 2, bends as today: the room grows)	with every reach shrunk till the room is today's (C16)
+G1	row	PROVED	wants new work	both ends' laws hold with the room V for l; its middle goes with GMID	the same verdict
+G2	row	PROVED	holds, number or ground changes	E(N) at the small end by V^(-1/3): 0.72 of the figure	holds as is
+G3	row	PROVED	wants new work	r_h by V^(1/3), 1.39 times; r0 as is; the family between goes with GMID	the same verdict
+H1	row	PROVED	holds as is	G5 is still one, and a wide hole's area counts with our G (exact at leading order)	the same verdict
+H3	row	PROVED	holds, number or ground changes	l5 = (V l_P^2)^(1/3), 1.39 times	holds as is
+H2	row	PROVED on QB	holds as is	nothing	the same verdict
+H2tu	row	PROVED	holds, number or ground changes	the hole sits off the middle: trace 0.27 to 0.97 r_h for 1 to 12 times the least charge	the same verdict
+H2txs	row	PROVED	holds as is	one G5	the same verdict
+H2tx	row	PROVED	wants new work	a hole wider than the way to the summit lies in both universes	the same verdict
+O1a	row	PROVED on QB and RL	holds as is	nothing	the same verdict
+O1bs	row	PROVED on QB	holds as is	nothing	the same verdict
+O1cs	row	PROVED on QB	holds as is	nothing	the same verdict
+O1b	row	PROVED on QB	holds as is	nothing	the same verdict
+O1c	row	PROVED on QB	holds as is	nothing	the same verdict
+O2	row	PROVED	holds, number or ground changes	surface gravity c^2/r_h: 0.72 at the small end	holds as is
+O3s	row	PROVED on MB	holds, number or ground changes	held only by charges: 2e9; 7e7 for a body, not none; 16,000	the same verdict
+O3	row	PROVED on like sides	wants new work	one of the three on like sides: its argument goes	the same verdict
+O3gs	row	PROVED on MB	holds, number or ground changes	but for the hole's own slide, which now has a steady pull, 0.95	the same verdict
+O3g	row	PROVED	wants new work	its clause on opposite motion is for like sides	the same verdict
+Z1q	row	PROVED	falls as worded	'our plane is q = 1' fails; the law is K tau = -(1/k1 - 1/k2)/2 R4 + R5'/(2 k2) - R5''/(2 k1), (k,k): the sign of R4 is turned	the same verdict
+Z1ts	row	PROVED	holds, number or ground changes	the bulk's zero holds; our plane's own reading isn't zero off the middle	the same verdict
+Z1t	row	PROVED	wants new work	with B2t	the same verdict
+Z2rs	row	PROVED	falls as worded	the two readings differ, as at 676	the same verdict
+Z2r	row	PROVED	wants new work	with M1	the same verdict
+Z3a	row	PROVED	holds as is	nothing	the same verdict
+Z3bs	row	PROVED on QB	holds as is	r_h and clocks 1.39 times	the same verdict
+Z3b	row	PROVED on QB	holds as is	nothing	the same verdict
+Z3q	row	PROVED on QB	holds as is	nothing	the same verdict
+Z3c	row	PROVED	holds, number or ground changes	needs the way to the summit held, and their matter ordinary	the same verdict
+Z3d	row	PROVED	holds as is	it reads the sum	the same verdict
+B1	row	PROVED	holds, number or ground changes	side by side, each with its own bend	the same verdict
+B2	row	PROVED	holds as is	one side at a time	the same verdict
+B2ts	row	PROVED	falls as worded	Tangherlini holds; 'the plane totally geodesic' doesn't	the same verdict
+B2t	row	PROVED	wants new work	a wide hole's bulk with a second plane in it	the same verdict
+B3s	row	PROVED on QB and RL	holds, number or ground changes	with the charges	the same verdict
+B3	row	PROVED on QB and RL	wants new work	with B2t	the same verdict
+B4a	row	PROVED	holds as is	two sides, one end each; the summit's sky is in our bulk with one gravity	the same verdict
+B4ds	row	PROVED on QB and RL	holds, number or ground changes	with the charges	the same verdict
+B4d	row	PROVED on QB and RL	wants new work	with B2t	the same verdict
+B5a	row	PROVED	holds, number or ground changes	our push 3(k2 - k1)/K is above nought; 0.11 of the figure; 'holds its own gravity' is no longer true of us	the same verdict
+B5cs	row	PROVED	holds as is	position n's	the same verdict
+B5c	row	PROVED	holds as is	position n's	the same verdict
+B5pu	row	PROVED	holds as is	nothing	the same verdict
+B5px	row	PROVED	holds as is	nothing	the same verdict
+B5b	row	PROVED	holds as is	a smooth plane on a slope keeps it at every point (exact)	the same verdict
+B6	row	PROVED	falls as worded	our sides aren't alike: 1/G = V/G5 in its place; leaks k2 and -k1	the same verdict
+B6'	row	DEFINITION	wants new work	push and offset no longer fix our universe, the push gives k2 - k1 only; a definition, so M's to word	the same verdict
+B8	row	COMPUTED-THEORIZED	holds as is	nothing	the same verdict
+B9	row	PROVED	holds, number or ground changes	each stretch by itself; in way (iii) a steps by 1e-35 to 1e-40	the same verdict
+B10	row	PROVED	holds as is	it is the law of way (i)	the same verdict
+B7	row	COMPUTED-THEORIZED	holds as is	nothing	the same verdict
+I1	row	COMPUTED-THEORIZED	holds as is	nothing	the same verdict
+I2	row	PROVED	holds as is	nothing	the same verdict
+I3s	row	COMPUTED-THEORIZED	holds, number or ground changes	with the charges	the same verdict
+I3	row	COMPUTED-THEORIZED	wants new work	with CLOSE and GMID	the same verdict
+E1us	row	PROVED on MB	holds, number or ground changes	with the charges; the share to the bulk to be run again	the same verdict
+E1u	row	PROVED on MB	falls as worded	a hole wider than the way to the summit shines into their light too, half if they have as many kinds	the same verdict
+E2us	row	PROVED on RL	holds as is	nothing	the same verdict
+E2u	row	PROVED on RL	holds as is	nothing	the same verdict
+E1xs	row	PROVED on MB and RL	holds, number or ground changes	with the charges; the far side takes another share	the same verdict
+E1x	row	PROVED on RL	falls as worded	as E1u	the same verdict
+E2xs	row	PROVED on RL	holds as is	nothing	the same verdict
+E2x	row	PROVED on RL	holds as is	nothing	the same verdict
+E3	row	PROVED on RL	holds, number or ground changes	0.72 of the figure: under the ceiling	holds as is
+E4rs	row	PROVED	holds, number or ground changes	our plane's reading, to be run again	the same verdict
+E4r	row	PROVED	wants new work	with M1	the same verdict
+R0	row	DEFINITION	holds as is	nothing	the same verdict
+R1	row	DEFINITION	holds as is	nothing	the same verdict
+R2	row	DEFINITION	holds as is	nothing	the same verdict
+R3	row	PROVED	holds as is	nothing	the same verdict
+R4	row	PROVED	holds as is	nothing	the same verdict
+R5	row	PROVED on RL	holds as is	nothing	the same verdict
+R6	row	DEFINITION	holds as is	nothing	the same verdict
+RECON	row	DEFINITION	holds as is	nothing	the same verdict
+ENCODE	row	PROVED	holds as is	nothing	the same verdict
+M1s	row	PROVED	holds, number or ground changes	read off the middle	the same verdict
+M1	row	PROVED on QB	wants new work	eq. (17) with a summit in reach	the same verdict
+M1P2xs	row	PROVED on RL	holds as is	position n's own outside	the same verdict
+M1P2x	row	PROVED on RL	wants new work	with M1	the same verdict
+FARs	row	PROVED	wants new work	a surface round the hole now has to close over the summit	the same verdict
+FAR	row	PROVED	wants new work	the same	the same verdict
+WRITEs	row	PROVED on MB	holds, number or ground changes	with the charges; clocks 1.39 times	the same verdict
+WRITE	row	PROVED on like sides	wants new work	one of the three on like sides	the same verdict
+ARRIVALs	row	PROVED on MB	holds, number or ground changes	the charges have to be in within 1e4; 3e5 clocks	the same verdict
+ARRIVAL	row	PROVED	holds as is	nothing	the same verdict
+G0s	row	PROVED	falls as worded	without a charge there is no still small corridor on a slope	the same verdict
+GMID	row	PROVED on like sides	wants new work	one of the three on like sides	the same verdict
+SETTLEs	row	COMPUTED-THEORIZED	holds, number or ground changes	it settles off the middle	the same verdict
+SETTLE	row	PROVED	wants new work	asks a formation alike on both sides	the same verdict
+SETTLEa	row	COMPUTED-THEORIZED	wants new work	its large end with SETTLE	the same verdict
+CLOSEs	row	PROVED on MB and RL	holds, number or ground changes	with the charges; life in clocks as is, clocks 1.39 times	the same verdict
+FACE2s	row	PROVED on QB and RL	holds, number or ground changes	energy 0.72	holds as is
+CLOSE	row	PROVED on MB and RL	falls as worded	as E1u: a shorter life	the same verdict
+FACE2	row	PROVED on QB and RL	holds as is	nothing	the same verdict
+SOURCEs	row	COMPUTED-THEORIZED	holds, number or ground changes	aim at a point 1.39 times wider	holds as is
+SOURCE	row	COMPUTED-THEORIZED	holds, number or ground changes	the seed to be run again	the same verdict
+QB	row	COMPUTED-THEORIZED	holds as is	nothing	the same verdict
+MB	row	COMPUTED-THEORIZED	holds, number or ground changes	the least charge is no longer that of our plane's own part: 2e9; 7e7 for a body; rest off the middle	the same verdict
+RL	row	COMPUTED-THEORIZED	holds as is	nothing	the same verdict
+HEAVY-659, OURPLANE-660	page or ruling		falls as worded	the wave of the field across our plane is the same (exact); 'closed, one full turn, one bulk both sides' isn't: its two rest places lie at unlike heights. Second leak 2.58 to be run again	the same verdict
+656, 785 (rulings)	page or ruling		holds as is	what leaks in is our gravity: 1/G = V/G5	the same verdict
+GRAVLEAK-650, CELLS-702 (k_n/k = G_n/G)	page or ruling		falls as worded	two leaks a plane; 'twice our G has half our l' isn't so in one bulk	the same verdict
+CELLS-702, one G5	page or ruling		holds as is	exact; in way (iii) to 1 part in 1e34 or better	the same verdict
+QUIET-654, ZERO-665, COPIES-667 (six copies)	page or ruling		wants new work	the mirror in the depth goes: only the first two pushes stay forbidden (669), and the near side ends at the summit	the same verdict
+INSIDE-702 (l up to 10.7 um by dark energy)	page or ruling		falls as worded	needs like sides; 670's way, height 0.32 swing^3, is for 2 to 1	the same verdict
+SHARED-671, INSIDE-670	page or ruling		holds, number or ground changes	come back, with their signs turned on the near side	the same verdict
+OTHERSIDE-684 (pull nought, 25,000 charges)	page or ruling		falls as worded	pull 0.95; 2e9; 7e7 charges	the same verdict
+ROCKING-698	page or ruling		falls as worded	all of it needs like sides, by its own words	the same verdict
+694: the board's 'alike in the size of every amount'	page or ruling		falls as worded	they differ in amount; M's 'a turned sign makes another cell' stands	the same verdict
+BULKMAP-815 (we are the summit)	page or ruling		falls as worded	one way leads up; two planes make 135 regions, the count is exact	the same verdict
+BULKMAP-815, the bends and slopes	page or ruling		holds, number or ground changes	off our plane down the bend is k2, up it is k1	the same verdict
+NEIGHBOURS-788 (ours is the strongest)	page or ruling		falls as worded	along a wall it still is; in the depth not	the same verdict
+OPEN-SHARED-784, H11	page or ruling		holds, number or ground changes	one summit, exact; 'alike sides put it at ours' is the part that goes	the same verdict
+BEAT-814	page or ruling		holds as is	their Planck length and light by the shared beat: root of R; one beat (exact)	the same verdict
+ENERGY-785, 787 (what E counts for)	page or ruling		holds as is	it counts root of R times as much at the summit	the same verdict
+DEPTH-823 (what holds a plane)	page or ruling		holds, number or ground changes	same law with the summit as the strong one; a holder is needed all the more	the same verdict
+VALUE-823 (value sets gravity)	page or ruling		wants new work	on the gentler way up M's own field is under its floor if k1 < 0.79 to 0.86 k2 (C15); above that its run is steeper there	the same verdict
+ORIGIN-807 (1/V = (15/512) x all four)	page or ruling		falls as worded	says so itself: 'not with unlike sides'	the same verdict
+LAW-729, 1 to 4	page or ruling		holds as is	way (i)	the same verdict
+LAW-729, 5, 'keep K8 and let a step'	page or ruling		holds, number or ground changes	exact, but our plane leans (C4)	the same verdict
+MAGNET-754, 3 ('such a border wouldn't stay still')	page or ruling		falls as worded	on a slope a border of two unlike fillings does stand (C1)	the same verdict
+FORCE-702 (a new force of 3e-8 holds a body)	page or ruling		falls as worded	back to 674: it can't	the same verdict
+PULL-641 (one K5 = 1/l^2)	page or ruling		holds, number or ground changes	two of them, one a side; the 8D constant moves by 1e-35 to 1e-40 or not at all	the same verdict
+LACK-769, GAP-769, BRIDGE-790 (the tube beside us)	page or ruling		wants new work	the strip between two like planes bends by (k1 + k2)/2; over a tube that is 1e-8; 2e-11	the same verdict
+CENTRE-768 (the turn at the exact centre)	page or ruling		holds as is	weights don't touch it; what they leave to be run again	the same verdict
+TURN-823, 836 (the bill)	page or ruling		holds, number or ground changes	4 E at the place; E 0.72; root of R as read from here	the same verdict
+GLOW-743, ROWS (half the bulk's glow each side)	page or ruling		wants new work	not half and half	the same verdict
+WRITE-702	page or ruling		holds, number or ground changes	more charges, a faster write; clocks 1.39 times	the same verdict
+STILL-685, 817	page or ruling		holds as is	nothing	the same verdict
+ALLOW-804, FIELD-804 (one light on every plane)	page or ruling		holds as is	'like or unlike sides' is in its words	the same verdict
+219 to 230 (2b, 2c: twice our gravity)	page or ruling		holds as is	gains: the slope is a place for them in our own bulk	the same verdict
