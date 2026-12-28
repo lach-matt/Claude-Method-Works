@@ -37,6 +37,8 @@ bits. *Shared bits* are entanglement. *Passed bits* are what one plane could hav
    by e would leave no trace and about 10⁻⁷⁸ of the bits per cubic metre. The record has no ruling on such a stretch.
 7. **282 (2) reads against it.** It says that before the opening the positions are joined "with no horizons". A hole
    in common is a join with two. 684's page already marks 282 (2) "in question for a second universe".
+   *[2026-12-28, item 895, M: "Yes, 282 may give way for a universe born with ours". So this no longer speaks against
+   a common birth.]*
 8. **Unlike pushes ask for more than one hole, or for a wall we would have seen come out** (section 2).
 9. **638's shape does not take a hole by a plain cut** (section 2).
 

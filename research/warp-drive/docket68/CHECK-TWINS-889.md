@@ -93,6 +93,7 @@ find is right as print, but its step to c(n) fails in that paper's own example.
   fears:* 97 is about the corridor's ends, and a twin by birth doesn't choose them (693).
 - **M's to rule: one thing** (459; `OTHERSIDE-684.md` has it "in question"): *may 282 (2), "no horizons" before the
   opening, give way for a universe with its own gravity, born with ours?*
+  *[Item 895, M: "Yes, 282 may give way for a universe born with ours".]*
 - **To question 3:** (1) c(n) is the neighbour that pushes, by field and by bulk; what rests it must pull as hard. (2)
   x(n) is drawn to us and joins by a plain neck; c(n) asks for an edge on the throat.
 ## 8. Words to change (each old one stands once)

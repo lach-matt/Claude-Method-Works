@@ -110,6 +110,8 @@ what lands on our plane or leaves it. *Far enough* is one's own outside; down ou
   since; the corridor realizes it here), 851, 213, 214, 684, 685, 785, 814. *Against:* 282 (2), two faces between; 638,
   no plain cut (READ, 730). *Not hit:* 97 (only a sharing from birth would tie early to late), 693 (a twin by birth
   isn't the corridor's end) *(Q2)*.
+  *[Item 895: M has let 282 (2) give way for a universe born with ours, so it falls out of this list, here and in
+  section 0. 638 stays.]*
 ## 8. Beside `TWINS-PRINT-889.md` (read after 1 to 5)
 - **Agree:** size is place; 4e-20; 6e-16 s; heat gone down stays, one for one at least (exact in our bulk). *But* one
   room gives c(n) too, if the field goes right round (t7).

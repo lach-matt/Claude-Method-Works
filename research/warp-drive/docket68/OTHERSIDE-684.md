@@ -34,7 +34,7 @@ changed.**
 | 671 | gravity passes through our plane | stands. What it passes into is our own bulk |
 | 671 | gravity breathes, in on one copy and out on another | stands, exactly. The six copies are all ours |
 | 139 (1) | position 2's plane counts as minus a quarter of ours | can't describe a position 2 with its own gravity. Such a plane has to push outward, as ours does |
-| 282 (2) | before the opening, the two are joined through the bulk with no horizon | in question for a second universe (section 3). It stands within ours |
+| 282 (2) | before the opening, the two are joined through the bulk with no horizon | in question for a second universe (section 3). It stands within ours. *[Item 895: it may give way for a universe born with ours; for any other it stands]* |
 | 213, 226, 230, 330, 454, 650 | each universe has its own values, matter, gravity and place | stand, and fit better than before |
 
 Your 671 also says that the corridor itself can be two-way. It still can. But nothing uses that now, since the tide
