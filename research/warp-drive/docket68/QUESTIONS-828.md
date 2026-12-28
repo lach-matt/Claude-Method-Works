@@ -38,6 +38,9 @@ final state of the body upon realization in position n" (719).
 *[873: the README's bits have to be the shared bits, one N and not two, for a list that is settled takes room and
 shares nothing (exact, on that rule). So "unsettled till n" is a must, as M has it at 719, 740 and 850. The hole's
 glow has to count as part of the corridor (861), or too little stays shared with n.]*
+*[M, 875: "yes, and this means that no matter how different an object looks at any position, it contains the same
+geometric definition, within and under the constraints of each universe it is observed in." So only the definition has
+to be written: which element, which joins, which hand. Size, weight and warmth are the position's.]*
 ### 3. What rests the two planes apart, and leaves our dark energy right?
 *Where:* their plane lies one or two r from ours before the way opens. *We have:* a field with opposite values on the
 two planes does it, exactly (`GAP-769.md`). *Against it:* we don't have that field, and M's own of 649 can't be it

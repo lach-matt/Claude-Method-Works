@@ -99,6 +99,9 @@ arrives: `CASE-795.md`.]*
 **The README** needs one change: every element's number turned. The program that writes it takes no number below nought
 today. The body it makes is the same in every way, as long as it never meets ours. To match exactly it has to be made
 as its mirror image too, left for right.
+*[Item 875: by M the object's definition is the same at every position, and what differs is how it looks under that
+universe's constraints. On the board's reading the turned numbers are then c(n)'s way of showing it, and our README
+goes there as written. The hand is still to be settled.]*
 
 ## 4. a(n): twice as many electrons
 
