@@ -404,7 +404,7 @@ KINDS = {
     'ow': ('passage of push, wall', 'a push of ours carried along a wall\'s direction', 'nought', 'not measured',
            'a push along ours that goes that way'),
     'dd': ("the depth's size", 'how far a step down is; how far apart two planes are',
-           '1 by a ruler; it holds for 0.67 nm to 10.6 um', 'a limit only', 'a push or a pull along the depth'),
+           '1 by a ruler; worked at 0.67 nm and at 10.6 um', 'a limit only', 'a push or a pull along the depth'),
     'ww=': ("a wall's size", 'how far a step off that wall is', '1 by a ruler', 'not measured',
             'a push or a pull along it'),
     'dw': ('lean, our plane and a wall', 'the angle between our plane and a wall', 'nought (a right angle)',

@@ -23,8 +23,8 @@ numerical), READ, deduced, M's.
   E3 (computed, exact) The data's distance from Schwarzschild at the large end.  The plane reads the large hole as
      four-dimensional Schwarzschild to O((ell/r0)^2) (C3, verified 261; m1_large): 2.5e-3 at r0 = 20 ell, falling as
      1/N.  The formation's departure from roundness is of order its wavelength over r0, 10 l5/r0, with l5/ell =
-     (l_P/ell)^(2/3): at most 4.2e-18 at ell_H (4.4e-18 at 0.611 nm before 620) and 6.6e-21 at the window's top
-     (5.5e-21 before 624), from r0 = 20 ell on.
+     (l_P/ell)^(2/3): 4.2e-18 at 0.667 nm, one example since 898 (4.4e-18 at 0.611 nm before 620), and 6.6e-21 at
+     the window's top (5.5e-21 before 624), from r0 = 20 ell on.
   E4 (deduced) So at the large end the formed hole settles, nonlinearly, to Schwarzschild of its final mass, to
      O((ell/r0)^2): its data are axisymmetric with zero Komar J (E1), within the corollary's class (E2), and close to
      Schwarzschild by E3's margins once the corollary's threshold (unquantified in the paper) is met, which holds for

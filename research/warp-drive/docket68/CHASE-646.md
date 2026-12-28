@@ -86,7 +86,7 @@ measures how hot the early universe was. Next-generation surveys aim at 0.03 of 
 
 The whole window falls in LISA's band, 0.1 mHz to 1 Hz. LISA is due to launch in the 2030s. The detectors we have
 now listen elsewhere: LIGO's limit of August 2026 (2608.23477, at 25 Hz) would mean ℓ = 6 × 10⁻¹⁵ m, and pulsar timing
-would mean ℓ = 4 km. Both lie outside the window.
+would mean ℓ = 4 km. Both lie outside the window. *[Item 898: LIGO's now lies inside it.]*
 
 **The loudness is not predicted.** The extra-radiation limit allows a share of up to 7 × 10⁻⁷ of the critical density,
 and LISA should hear 2 × 10⁻¹³ (1307.4116). So there is room, by more than a million. But a sound needs something

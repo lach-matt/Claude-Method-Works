@@ -37,8 +37,9 @@ the write and goes out again (738).
 | matter at rest, a bit a grain | – | 3e10 E, to squeeze it | exact, free grains |
 | empty space's own unrest, across a sphere r | N, if counted down to 0.3 least lengths | nought | estimate |
 | **a hole's own face** | **all** | **E × w^(2/3), at r × w^(1/3)** | exact, on the room |
-- *Far apart it costs nothing beyond what carries it:* all N in light within a metre, 7e11 J, 8 grams; one bit a hydrogen
-  atom, 0.24; 6.1 E, but metres wide. Empty space shares only with what lies next to it, not with n.
+- *Far apart it costs nothing beyond what carries it:* all N in light within a metre, 7e11 J, 8 milligrams *(903; it
+  read "grams")*; one bit a hydrogen atom, 0.24; 6.1 E, but metres wide. Empty space shares only with what lies next to
+  it, not with n.
 - **Where the weight makes a hole by itself,** light with w N shared, squeezed from outside:
 
 | w | all | 1/10 | 1/1000 | 5e-8 | a few bits |

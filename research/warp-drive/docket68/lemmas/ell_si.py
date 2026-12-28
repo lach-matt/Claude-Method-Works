@@ -27,7 +27,7 @@ M, 542, to "The SI figures in the statement use ell = 13.964 um without saying w
      the one-plane law (b6p_scale S4, READ there).  ell is not yet
      fixed (380: not free), M chose to fix it by an equality from relativity through the Higgs tie (381), and 384
      withdrew asymptotic safety as that equality's object, leaving ell >= ell_H standing as a bound (ell_higgs;
-     WARPTHEOREM items 382-384).  So the statement gave one end of the window as if it were the value.  Corrected:
+     WARPTHEOREM items 382-384).  [Item 898: that bound is withdrawn; the window is ell <= 10.607 um.]  So the statement gave one end of the window as if it were the value.  Corrected:
      the small end's figures at both ends of the window, ell_H <= ell <= 10.607 um, with the dark-energy tie inside it,
      and the scalings.
   L4 (computed, exact) The computed domain N >= 7.12e9 is r_h >= 1000 l5, ell's free; the large end's start N_L, where

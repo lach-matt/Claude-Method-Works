@@ -8,7 +8,7 @@ over it.
 
 **The answer.** *98 roads to ℓ were found, on 17 roots. One of them is a measurement, and it is a roof: gravity between
 small plates says ℓ is under 10.6 μm (68 in 100), 14.6 (95).* **Nothing measured gives a floor, and nothing measured
-gives ℓ.** Each other road has an "if". Most of the "ifs" lean to the small end, and they don't all agree.
+gives ℓ.** Every other road that comes under a metre has an "if" *(898)*. Most of the "ifs" lean to the small end, and they don't all agree.
 ## 1. Where ℓ comes from
 - *In the bulk's terms* it is what is left of the bulk's pull when the three walls have pushed back: one part in some
   1e34; 1e39 (exact in 638's shape). Nobody has a law for why so little is left. *That is the equation we lack.*
@@ -16,9 +16,7 @@ gives ℓ.** Each other road has an "if". Most of the "ifs" lean to the small en
 - *In M's words* it is a pixel: a qubit (606), a whole spacetime (607, 612). As a whole spacetime that is G = G₅/ℓ, true
   at every ℓ (exact), so it names ℓ and doesn't choose one.
 - **The foot of our window has gone.** 0.667 nm was the Higgs tie. That sum runs up to a scale that our own plane's
-  thickness cuts off long before (4.5 to 5.2 powers of ten). *Two rough sums say: no foot at all if only the forces are
-  spread through our plane's thickness; every ℓ shut if the top quark is spread too.* The second would be a clash inside
-  our own model. **It is the first sum to do.**
+  thickness cuts off long before (4.5 to 5.2 powers of ten). *Done since (`FOOT-890.md`, `CHECK-FLOOR-898.md`): no foot at any ℓ. If the top quark is held as loosely as 702 guessed and nothing is added, our vacuum would be gone at every ℓ alike (one loop), so that guess can hardly stand. A top quark held twice as firmly, or a Higgs held by the heavy field, mends it.*
 ## 2. The roads, each root once
 | root | what is seen or assumed | ℓ | kind |
 |---|---|---|---|
@@ -37,13 +35,11 @@ gives ℓ.** Each other road has an "if". Most of the "ifs" lean to the small en
 | walls of our heavy field that fell in as the seeds of black hole stars (891) | seeds of 1e3 to 1e4 suns | 0.06 to 0.3 μm | a guess, three ifs |
 | two planes side by side at the start | sorting by touch | dead: it asks a small and a large ℓ at once | – |
 ## 3. Laid over one another
-- **Two can't both hold:** faded neutrinos (under 0.64 nm) and the count's light (over 0.74 nm), unless the star of 1987
-  is misread by 2.4 times or more.
-- *If all the others held,* ℓ would lie between 0.74 and some 45 nm (j2). The dark energy's own old marks, 7.43 and 8.24
+- **Two can't both hold:** faded neutrinos (under 0.64 nm) and the count's light (over 0.74 nm), unless the star of 1987 is misread by 2.4 times (1.3 with its line unbent), or the other usual count holds, 0.15 nm *(898)*.
+- *The others can't all hold either.* With jets, old holes and the light field ℓ would be 0.74 to 45 nm (j2); with kaons to 7, with 850 as we wrote it to 1 (0.2 to 3), and then the step and the colour are out *(898)*. The dark energy's own old marks, 7.43 and 8.24
   μm, would be out.
-- **Four marks lie near 10 to 26 nm:** the step, the hum of walls, the ultraviolet, the copy's energy. The first two are
-  one root. *Three marks that wide fall together by chance in some 4 of 100* (computed, j3; mine, unread). *Against
-  making much of it:* we picked these three out of a dozen, the step's sign came out wrong, and the ultraviolet was put
+- **Three marks lie near 10 to 26 nm:** the step, the hum of walls, the ultraviolet. The first two are one root. The copy's energy ends there too, but as a roof or a floor *(898)*. *Two marks that wide touch by chance in some 26 of 100 of the old window; with no foot such a sum has no value of its own. The page's first sum, 4, took the copy as a third, and all three as named beforehand* (computed, `FOOT-890.md`, 5) *(898)*. *Against
+  making much of it:* we picked these out of a dozen (any three of six such marks meet in 50 of 100), *(898)* the step's sign came out wrong, and the ultraviolet was put
   in by hand. Nothing to build on, but it is the stretch to watch.
 ## 4. What would give ℓ outright
 1. **A small hole:** its weight and its warmth (exact). Nobody has seen one. *It can be ours:* ℓ = 3ħ²c⁴/(32πG M (kT)²).
@@ -54,13 +50,13 @@ How heavy our hole is, how it glows, how fast the README has to be written (exac
 depth, and whether weights can be depths. *Not* what opens the way, what turns the README, or who c(n) is. **M's 850
 doesn't ask for a small ℓ;** only our way of writing it does. If ℓ is larger we must write it better.
 ## 6. Owed
-The Higgs in our own plane (1). A law for the walls' miss.
-*For M to decide:* whether the window's words in `WARPTHEOREM.md` change from "0.667 nm ≤ ℓ ≤ 10.607 μm" to a roof only.
+A law for the walls' miss. What holds the Higgs *(898)*.
+*Decided since (898):* the window in `WARPTHEOREM.md` is a roof only, ℓ ≤ 10.607 μm.
 
 **For M, in plain words.** We traced ℓ from every side: 98 ways back to it, standing on 17 feet. Only one is a
 measurement. Weighing gravity between small plates says ℓ is under about a hundredth of a millimetre. Nothing measured
 says how small it may be. The lower end that we kept quoting came from the Higgs, and in our own model that sum doesn't
-hold any more. Every other way has an "if". Most of them lean to the small end, and two of those can't both be right.
-Four marks fall together near ten to twenty-six billionths of a metre, but that can easily be chance. The source of ℓ is
+hold any more. Every other way that comes under a metre has an "if" *(898)*. Most of them lean to the small end, and two of those can't both be right.
+Three marks fall together near *(898)* ten to twenty-six billionths of a metre, but that can easily be chance. The source of ℓ is
 what is left when the bulk's pull and its three walls nearly cancel, and nobody knows why so little is left. One thing
 would tell us ℓ at once: a small hole, by its weight and its warmth. The one we mean to make would do.

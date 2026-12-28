@@ -1,0 +1,23 @@
+l, m	heavy weight, TeV	pull at it	(a) least pull	(b) nought, heavy weights	(b) pull at 15	no nought from hold	outlives the sky from hold
+1e-10	2885	0.029	0.028	4.7	-0.072	2.69	1.40
+6.67e-10	1117	0.034	0.032	4.9	-0.078	2.57	1.41
+1e-08	288.5	0.042	0.040	5.2	-0.088	2.43	1.44
+1e-06	28.85	0.059	0.056	5.5	-0.111	2.25	1.48
+1.06e-05	8.858	0.070	0.066	5.6	-0.127	2.17	1.50
+check	ok	what came out
+f1	True	heavy weight 1117; 8.86 TeV; bulk's own scale 3.2e+04; 1.6e+05 of them; push's heat 0.489 of one at every l (as strength^-1/4)
+f2	True	nought at 2.5e+10 GeV (record, three loops, 3.5e10); top quark -+0.6 GeV 2.5e+11, 4.6e+09; strong force +-0.0018 3.2e+11, 4.2e+09; the pull at the heavy weight, l 1e-10 m, 0.667 nm, 10 nm, 1 um, 10.607 um: 0.029, 0.034, 0.042, 0.059, 0.070
+f3	True	strength in the middle at 0.7, 3, 9 M: 1.221 1.221 1.221; 3.162 3.162 3.154; 9.055 9.055 8.837; light at rest, next wave at 1.028 M, none between; a hand of hold 2.5 has two heavy partners under its gap (2.5): 2.00, 2.45
+f4	True	a flat closed depth, first step 1 TeV: nought at 4.4, 5.0, 5.3 steps for a Higgs of 122, 125, 127 GeV (print: 3 to 6)
+f5	True	top quark's part of the Higgs's pull, matrix and Riccati: -1.226 -1.226; -0.001874 -0.001867; -0.01409 -0.01408
+f6	True	least pull 0.028, 0.032, 0.040, 0.056, 0.066 at 1.9 to 2.5 M; never nought; top quark and strong force two errors the bad way together 0.028; heavy waves may start as late as 3.3e+10 GeV: l over 8e-19 m at strength one (5 times the weight: 2e-17; top quark two errors: 3e-17, 6e-21)
+f7	True	hold 1.2, Higgs twice as tight as light: nought at 4.7, 4.9, 5.2, 5.5, 5.6 M; at 15 M already -0.07, -0.08, -0.09, -0.11, -0.13; top quark's loops at 30 M are 0.8 to 0.9 of the thing itself
+f8	True	the potential itself, 0.667 nm: hold 1.2: nought at a field of 10.1 M (there the top quark weighs 4.4), hold 3.0: none to 22 M (0.020 there); 10.607 um: hold 1.2: nought at a field of 10.3 M (there the top quark weighs 5.2), hold 3.0: none to 22 M (0.041 there)
+f9	True	no nought from a hold of 2.69, 2.57, 2.43, 2.25, 2.17 (l 1e-10 m, 0.667 nm, 10 nm, 1 um, 10.607 um); outlives the sky from 1.40, 1.41, 1.44, 1.48, 1.50; two errors the bad, the good way: 3.3, 2.1; 2.4, 2.0; at 0.667 nm with a Higgs 1.3 and 5 times as tight as light: 2.2, 2.9
+f10	True	strength under which the hands' part stays under the whole push, all 45 hands alike, or the top quark's nine alone: hold 1.5: 0.6, 3; hold 2.0: 0.14, 0.71; hold 2.4: 0.057, 0.29; hold 3.0: 0.019, 0.094; the least strength that machines leave (3 TeV, matter in the middle) 5e-11; 1e-02
+f11	True	at 15 M: pull -0.077; -0.127, bounce 340; 208 where 452; 432 are needed; a region the size of light's way ends in 4e+04; 3e-08 s, with all to 30 M 1e-14; 3e-19 s (known law alone: 1e161 years, READ in the record)
+f12	True	nought moves: foot: bad 4.1, good 5.8, forces 4.9, thin5 4.5, thick 5.2, wide 6.0, narrow 3.1, strong force counted 0.7 times 4.0, 1.3 times 6.5; top: bad 5.2, good 6.0, forces 5.5, thin5 5.5, thick 5.6, wide 7.0, narrow 3.3, strong force counted 0.7 times 4.1, 1.3 times 8.9; at 1.3 times the least pull is -0.055; -0.051, and the bounce 20; 73 more than asked
+f13	True	a Higgs held by the heavy field starts over M with a pull larger by 0.28, 0.92, 5.74 times the strength (Higgs 1.3, 2, 4 times as tight as sech); needed at hold 1.2: 0.095; 0.125, so a strength over 0.10; 0.14; at strength one the pull never falls under 0.074; 0.124 and is too strong to sum (4) from 12; 11 M
+f14	True	(c) weight 67, 121 TeV; 0.53, 0.96 TeV, left hand of the top quark at 3.8, right at 1.2, 1.8, 2.4: least pull -0.102, -0.007, 0.010, -0.097, -0.007, 0.009, -0.164, 0.008, 0.037, -0.154, 0.005, 0.032; (d) in the middle, weak sheet 4, 10 times thinner, strong 4 thinner, 4 thicker, weak 4 thicker: 0.028, 0.027, 0.032, 0.035, 0.039, 0.060, 0.059, 0.064, 0.074, 0.077; hold 1.2 with the weak sheet 3 times thicker, the strong 4, both: 0.036, 0.025, 0.038, 0.051, 0.062, 0.076
+f15	True	a hole gets as warm as 5 heavy weights when it weighs under 8e-08; 8e-08 g; the hardest ray, 677 TeV, is 0.6; 76 of them; at a pull of -0.05 heat's own way has e^-132; a small hole takes at most 0.47 off the exponent (READ 2608.10833)
+f16	True	the page's three: 0.041; with 9 nm's own width, 2 to 43, 0.086; with no foot 0.0068; the step and the colour alone 0.26; any three of six such marks 0.50, of a dozen 1.00; roofs with kaons, 850 and the copy: 0.74 to 3 nm

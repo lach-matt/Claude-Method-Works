@@ -36,8 +36,9 @@ five-dimensional Tangherlini with our plane through its equator.
 | the crossing, 2 r_h/c *(725: the time across the inside; 5.7e-26 to 1.4e-24 s by the count of 702)* | 2.7e-30 to 6.8e-29 s | 9.2e-26 to 2.3e-24 s |
 | our face's life after the write | about one write again (1/(1 + b), b = 0.0062) | the same |
 
-ℓ_H is the Higgs tie (0.667 nm), and the top is the window's top (10.607 μm). The dark-energy tie (7.43 μm) sits
-near the top. ℓ is not yet fixed (380): a trip's time moves by a factor of 25 across the window, and its energy by 25.
+ℓ_H is 0.667 nm, one example (the Higgs tie, no end since 898), and the top is the window's top (10.607 μm). The
+dark-energy tie (7.43 μm) sits near the top. ℓ is not yet fixed (380): between those two a trip's time moves by a
+factor of 25, and its energy by 25; for a smaller ℓ by more *(898)*.
 
 *[Since 830, step by step.  (1) We come to share as many bits with position n as the README has, by a quantum computer
 on the bulk's own fields (842, 843). (2) The object is read, once. (3) The README's one energy is at hand, and half as

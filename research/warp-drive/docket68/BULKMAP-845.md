@@ -78,7 +78,7 @@ place (815, 816). The bulk's fields are common to all, the leak is each one's ow
 ## 2. Picture B: life against one ruler at a time
 *Up:* powers of ten of a second from 1e-45; then of the power, 10^(10^n); then the strip "for ever" in two lanes, *stands
 still* and *thins out*. *Across:* a ruler that the reader picks. *Switches:* the push (misses by a hair, fits, left at
-ours); how alike the sides are; a lighter wall; close to us only. A band runs from the smallest to the largest ℓ.
+ours); how alike the sides are; a lighter wall; close to us only. A band runs from 0.667 nm to the largest ℓ.
 *Seconds are each universe's own;* in them a beat is √g longer, so the beat's line rises. A slider reads off any place in
 words.
 | ruler | push misses by a hair | push fits | push left at ours |

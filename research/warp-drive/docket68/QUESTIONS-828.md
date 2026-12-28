@@ -167,7 +167,8 @@ rearrange to accommodate the README" (148).
 5. Derive why our plane's two sides are alike, or how far (705). *The data on gravity that exist have been read (853).*
 6. M and the board go through the eight leads in `FLIP-841.md`, 5; then the likeliest is followed in time.
 7. Look for one law behind the five things put in by hand, and see whether its 4 E come with it.
-8. Work the law of 850 between the two ends of ℓ: from which ℓ on does it fall short?
+8. The law of 850, as we wrote it, holds for ℓ up to some 1 nm (0.2 to 3; 890). Can it be written so that it holds
+   above?
 9. Follow in time what happens if our plane comes off first.
 10. Work a white place at n that waits with E in it, and where E goes from there.
 11. Read off the data that exist how much weight we can't see may lie by the ground (`WEIGHT-853.md` has the sky's side).

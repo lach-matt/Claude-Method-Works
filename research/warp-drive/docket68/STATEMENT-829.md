@@ -110,8 +110,9 @@ A joint asks for it, S17.N4. *It says nothing on the body that was read:* whethe
 and doesn't matter to the trip (136); its matter stays here (137). *Against us:* if the list can't be copied, the body
 can't keep its last instant, and no joint says so. **(c)** *Lines weaker than b = 1:* how far out charge has no rest
 mass goes as the root of their number (G61, by O9's own sum). So M's shape can stand inside the window, no longer on its
-edge. **(d)** *S12.N8 is no joint any more:* it tried a law of ours, and now it is the test S12.T1, told at each end of
-ℓ. **(e)** *?hole_ended* is asked for only where a hole may be left, S13.N4. **(f)** *?chosen_here and ?drawn_here* were
+edge. **(d)** *S12.N8 is no joint any more:* it tried a law of ours, and now it is the test S12.T1, told at 0.667 nm and
+at the largest ℓ. **(e)** *?hole_ended* is asked for only where a hole may be left, S13.N4. **(f)** *?chosen_here and
+?drawn_here* were
 called "near": nothing has to be brought near; what is owed is a law, by 860 one for both (859 to 861).
 
 *What holds it (S08):* the hole's own lines, midway between the planes. By 833 the sharing is the hold. A second reader

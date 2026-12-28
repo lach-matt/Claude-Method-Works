@@ -4662,6 +4662,8 @@ It cannot be proved in the theorem as it stands, because its premise is gone. Wh
   of the deeper vacuum. That bubble changes our plane's offset, one of the two numbers that define our universe (201),
   by more than eighty orders. A corridor that ends our universe is not the theorem's.
   - So the theorem requires E_I ≥ E₅, i.e. ℓ ≥ ℓ_H. Under your 380, nothing may be added in between to save the vacuum.
+    *[Item 898: no longer. Our plane's own thickness ends that sum long before it gets there, and in our own plane the
+    Higgs sets no lower end (`FOOT-890.md`), so no row asks for ℓ ≥ ℓ_H.]*
   - This excludes item 380's reduced-Planck value (12.28 l_P) and the integer kind's floor. It keeps 0.59 nm to
     13.964 μm, the dark dimension's band included.
   - The tunnelling action is the papers' value for their tidal brane holes; it is not yet computed for the theorem's own
@@ -4691,7 +4693,8 @@ own math. Its answers, and the first step in the order.
 - **Asymptotic safety (decided by B8, proved).** The bulk's law is Einstein's exactly; the theorem holds no running of
   couplings and no quantum fixed point. Asymptotic safety is not among its objects, and your 384 forbids putting
   another's model in its place, so it is withdrawn as the equality's object. λ(E₅) = 0 has no object in the theorem
-  yet. The bound ℓ ≥ ℓ_H stands on the decay rate for the theorem's own holes, to be computed when it is needed.
+  yet. The bound ℓ ≥ ℓ_H stands on the decay rate for the theorem's own holes, to be computed when it is needed. *[Item
+  898: withdrawn as an end, as at 382.]*
 - **ARRIVAL at the large end, from your rulings** (`lemmas/arrival_large.py` A0–A6, selftest 6/6, mutants 2/2; no
   tests run).
   - **Flux and one E (computed, exact).** On the plane's ingoing form the only Einstein component is G_vv = 2m′/r². An
@@ -6453,8 +6456,8 @@ three grounds (M-WORDS-729).]* *[And at item 733, three sentences in QB's ground
 | N | MB the bulk's magnetic field M ruled at 676, realized as light's strength following the heavy field's own wave across our plane: light and electric charge kept to our plane; a magnetic charge a line through our plane, that cannot leave it and that a hole loses only in whole steps; and a hole far thinner than ell and wider than our plane is thick drawn back to the middle by any count of charges above a least one that our plane's own part of gravity sets, with no most (field_proof) | computed-theorized | -- | FIELD-PROOF.md THM-MB, parts 1-5 (field_proof F1-F9): the rule for a holder, the sign of the pull and that more never lets go, the charge kept in whole steps, light kept -- theorized: the field itself (676), and that the hole stays held through the write and its life |
 | N | RL the README's release at position n that M ruled at 432 (2), as far as it is computed: the README fits position n's face exactly; held whole and let go at the write's end by the bounce's own clock, it comes out over as long as it went in by position n's (same_schedule); the face it leaves by is white, by the README's direction of travel (726); and with empty space outside, its own pull ends such a face after 35.8 clocks of r_h/c for the example README, 66 to 67 for a body and 620 clocks of GM/c^3 at the Earth cap, far short of a write (release_proof) | computed-theorized | QB | RELEASE-PROOF.md parts 1-6 (release_proof P1-P6; same_schedule F1-F9): the face's time in empty space ln(2 E/one clock's glow) (face2_open W4, handover C7, C8); the README fits, N ln2 = A/(4 l5^3) exactly (face2_release V5); on QB's inside, the same all along, it comes out over as long as it went in, 4e25 to 9e28 clocks for a body -- theorized: that position n's face lasts until the README is out; with empty space outside it does not |
 
-97 rows, 73 lemmas and 24 inputs: 44 PROVED, 10 PROVED on QB, 6 PROVED on MB, 3 PROVED on like sides, 7 PROVED on RL,
-6 PROVED on QB and RL, 3 PROVED on MB and RL, 6 DEFINITION, 12 COMPUTED-THEORIZED. *[Item 722: RL added beside MB, the
+99 rows, 75 lemmas and 24 inputs: 44 PROVED, 9 PROVED on QB, 6 PROVED on MB, 3 PROVED on like sides, 9 PROVED on RL, 7
+PROVED on QB and RL, 3 PROVED on MB and RL, 6 DEFINITION, 12 COMPUTED-THEORIZED. *[Item 722: RL added beside MB, the
 README's release at position n, and the 16 rows that need it name it (M-RELEASE-ROW; `RELEASE-ROWS-722.md`). It read 96
 rows and 23 inputs, 51 PROVED, 16 on QB, 9 on MB and 11 COMPUTED-THEORIZED before.]*
 *[Item 705: MB added beside QB, the bulk's magnetic field, and fifteen rows name the ruling they
