@@ -49,7 +49,9 @@ never worked it as fluid mechanics.
 
 - Seen from outside, the mouth's surface obeys "the Navier-Stokes equation", the equation of a viscous fluid. That is
   exact, at any size (READ: Parikh and Wilczek). It isn't special to a mouth: a flash of light in empty space obeys it
-  too (READ). No fluid is known that is thinner for its disorder.
+  too (READ). No fluid that has been measured is thinner for its disorder. *[Item 892 (`FLOWHEAT-PRINT-892.md`, 2): the
+  hot matter of colliding nuclei comes nearest, about 0.1 against the mouth's 0.08. On paper thinner ones are allowed:
+  with gravity's square term 0.64 of the mouth's in five directions, 0.42 in eight, and in some cases with no floor.]*
 - **But it can't flow.** A fluid needs room: many of its own heat's wavelengths. The mouth is smaller than one, for
   every README and every ℓ (computed). A published paper says it of round holes in general: "hydrodynamics is not an
   appropriate effective description" (READ: Eling and Oz).

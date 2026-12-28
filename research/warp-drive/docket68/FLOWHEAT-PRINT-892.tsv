@@ -1,0 +1,54 @@
+id	authors	year	claim	how	section
+gr-qc/9504004	Jacobson	1995	gravity's law as heat's law at every point; G = 1/(4 hbar eta), constant free (eq. 6)	READ whole	1
+1505.04753	Jacobson	2015	small ball's sharing at its most gives gravity's law, any D, first order (eqs 5, 16, 26, 27); stiffness p. 4; limits p. 5	READ whole	0, 1
+2611.11006	Tung	2026	the heat road with its six inputs listed (p. 3), Th. 2; no final quiet cut; not a microscopic derivation	READ most pages	0, 1, 7
+2510.24491	Leipzig group	2025	semiclassical law from relative entropy ~ area, free scalar field (eqs 23 to 28)	READ passages	1
+2511.17098	Sun Yat-sen, Ningbo	2025	first law of entanglement along time, weak-field gravity	extract	1
+2207.04390	Wang, Braunstein	2022	first law holds on horizons, nearly on stretched ones, fails on ordinary surfaces	READ passages	0
+hep-th/0612144	Cai, Cao	2006	rim of a sky on a plane: disorder = area in the bulk, any n (eqs 82 to 85)	READ passages	1; p10
+hep-th/9907209	Arkani-Hamed, Dimopoulos, Dvali, Kaloper	1999	crossing sheets in a bent bulk	in the record; sum redone (p2)	1
+hep-th/0402204	Navarro, Santiago	2004	planes at crossings of codimension 1 and 2 sheets; crossing's own energy needs Lovelock terms	READ passages	7
+0803.2526	Bhattacharyya and others	2008	rim's area growth is the edge fluid's growth of disorder	READ pages	2
+0809.4272	Bhattacharyya, Loganayagam, Mandal, Minwalla, Sharma	2008	edge fluid of a bent bulk in any d; eq. 3, table 4.2	READ passages	2; p5c
+1103.3022	Compere and others	2011	fluid dual to empty unbent space, any d; no rest energy	READ passages	2
+0910.1601	Emparan, Harmark, Niarchos, Obers	2009	black sheets as fluids; P = -eps/(n+1); beading = sound below nought (2.19 to 2.21, 8.14 to 8.17)	READ passages	2; p4
+0911.4257	Buchel and others	2009	least eta/s with Gauss-Bonnet term in any D (eqs 95, 120), least near 9.2	READ passages	2; p5
+1407.5597	Camanho, Edelstein, Maldacena, Zhiboedov	2014	that term alone is acausal (eq. 2.19)	READ passage	2
+2509.06178	review	2025	where 1/4 pi fails; floors; measured values (3, 4)	READ passages	2
+2507.15250	Rikkyo, Tokyo	2025	edge fluid with an end sheet in the bulk; taut sheet only for d = 2 (5, 6)	READ passages	0
+1309.7940	Green, Carrasco, Lehner	2013	rough flow of 4D black branes goes to the large; 5 and higher to the small (V.3)	READ passage	2
+1707.08973	Rozali, Sabag, Yarom	2017	many-dimensional gravity, flows in 2 and 3 directions	READ most pages	2
+1006.1902	Bredberg, Keeler, Lysov, Strominger	2010	eta/s same at every cut; sound endless at the rim	extract	not used
+1508.04060	Chakraborty, Padmanabhan	2015	any null surface: Navier-Stokes, TdS = dE + PdV, and its change, also with higher terms	extract	not used
+2512.00449	Ho, Clark, Armua, Yang, Brener, Berera	2025	rough flow by computer in 3 to 6 directions; no chaos in 6 up to Re 40	READ whole	3
+2105.15163	Clark, Armua, Ho, Berera	2021	closure model: chaos ends at d = 5.88	READ passages	3
+PhysRevE.110.035102	Verma	2024	critical dimension 6 for rough flow	extract	3
+1201.5914	Khesin	2012	whirl cores of codimension 2 in any n; their law of motion (Th. 3.2, eq. 11)	READ passages	3
+2411.07943	Middleton-Spencer, McCanna, Proment, Price	2024, v. 2026	whirl surfaces in 4 directions cross stably without reconnecting	READ passages	3, 6
+2607.19185	one-barrier theory of hard spheres	2026	melting of hard balls in 3 to 10 directions, table 2 (7: 0.0963)	READ passages	3; p7
+0907.3100	van Meel, Charbonneau, Fortini, Charbonneau	2009	hard balls crystallise more rarely in more directions	READ passage	not used
+2404.05700	Duminil-Copin, Panis	2024	simplest exponents from four directions on, for magnets	extract	3
+quant-ph/0510002	Cardoso, de Castro	2005	glow laws in D directions	extract; sum redone (p3)	3
+quant-ph/0506131	Alnes, Ravndal, Wehus	2005	glow with extra dimensions	extract	3
+1011.3951	Chauhan, Bisht, Negi	2010	cross product only in 3 and 7 directions	extract; p8	script
+2602.13387	Nomura, Ugajin	2026	closed whole: one state; outcomes and arrow from partial view	READ passages	4
+2610.10667	Geng	2026	closed universe on a plane in a bent bulk: the onlooker as sharing with an outside	extract	not used
+2507.10649	Antonini and others	2025	one state as a limit of what an outsider can know	extract	0
+2610.18553	Igelspacher, Tumulka	2026	closed pure whole: counted disorder grows in models (eqs 1, 9)	READ passages	4
+2405.03418	Al-Khalili, Chen	2024	Entanglement Past Hypothesis	READ passages	4
+2601.14134	Rubin	2026	arrow from growth of extra directions	READ passages	4
+1203.5774	Robles-Perez	2012	pair of universes in one state; sharing falls as they grow (eqs 17 to 22)	READ passages	4
+quant-ph/0503039	Kibler	2004-05	36 bilinear forms of Sp(8,R), 15 of them SU(2,2), behind the periodic table (3.3)	READ passages	5; p6
+2607.08105	Varlamov	2026	table on so(4,4): 28 generators, R^(4,4)	READ passages	0, 5
+2108.04900	Launey, Dytrych, Sargsyan, Baker, Draayer	2021	Sp(3,R) in nuclei: all linear canonical moves; shape, turning, energy of motion; 60 to 80%	READ passages	5; p6
+math-ph/9909031	Rosensteel, Troupe	1999	drops with straight-line flow (Riemann ellipsoids): GL(3), whirl group, irrotational flow	extract	5
+Quantum Reports 2026	Esquivel and others	2026	elements as a helix in Shannon, Fisher, disequilibrium space	extract	5
+Zenodo 2025	Fathi	2025	filling order from information capacity (unreviewed)	extract	5
+e28030277	Poddar, Chattaraj	2026	information measures least at noble gases	extract	5
+2509.08054	LIGO, Virgo, KAGRA	2025	area law with GW250114	READ passage	6
+2610.36162	Cambridge	2026	area tests assume holes; boson lumps pass at 80 to 92%; quotes 4.4 sigma	READ passage	6
+2603.26075	Fabiano, Fujita, Matsumura, Carney	2026	least noise of gravity not made of quanta, 1e-18 at 1 mm	READ passages	6; p11
+2502.17575	Carney and others	2025	Newton's law from free energy of qubits; noise eq. 51	READ passages	6; p11
+adf8459	Bouhiron and others	2024	quantum Hall system in four directions, two made up	extract	6
+s41467-024-54085-5	Redon and others	2024	entanglement Hamiltonian made with cold atoms	extract	6
+2609.28331	review	2026	entropy in cosmology; reference list only seen	not usable	not used
