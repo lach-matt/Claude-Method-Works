@@ -1,9 +1,9 @@
 # What print has on flow and heat in many directions, and on the 36 (item 892, print)
-*[A helper's page, 2026-12-28. Second reader: `CHECK-FLOW-A-892.md`; its corrections are worked in and marked Q2.]*
-Script: `lemmas/flowheat_print_892.py` (p1 to p11, 23 checks; 18 broken copies, all caught). Sources:
-`FLOWHEAT-PRINT-892.tsv`. **READ**: opened by me, whole or in passages; *(x)*: extract only; [rec]: the record had it.
-Pairs: smallest; largest l. 441, 459, 746 hold; M decides. **Words.** *Rim*: the face light can't cross back. *Sheet*: a
-wall or our plane. *Bead*: break up as a jet does.
+*[A helper's page, 2026-12-28. Second reader: `CHECK-FLOW-A-892.md`; its corrections are worked in and marked Q2. Of
+part 5: `CHECK-36-892.md`.]* Script: `lemmas/flowheat_print_892.py` (p1 to p11, 23 checks; 18 broken copies, all
+caught). Sources: `FLOWHEAT-PRINT-892.tsv`. **READ**: opened by me, whole or in passages; *(x)*: extract only; [rec]:
+the record had it. Pairs: smallest; largest l. 441, 459, 746 hold; M decides. **Words.** *Rim*: the face light can't
+cross back. *Sheet*: a wall or our plane. *Bead*: break up as a jet does.
 
 **The answer.** *Gravity from heat's law goes through in eight directions, and sheet by sheet with planes in the bulk*
 (exact, on its assumptions; the sheets are my own sum, p2). It assumes a lot, and shows that the two laws fit, not why.
@@ -84,12 +84,14 @@ ties the parts of an eight-directional metric to it.**
 - **Several universes:** a pair born in one state; each looks warm by itself; what happens inside each can't raise what
   they share, and that falls as they grow (READ, 1203.5774, eq. 17 to 22). *One model, two universes.*
 ## 5. The 36
-- **In print since 2004:** "36 possible bilinear forms" of four places and four pushes, "among which 15" are hydrogen's
-  set (READ, quant-ph/0503039, 3.3; 870 had a later one). One tie, two springs that beat alike, cuts 36 to 15 (p6).
+- **In print since 2005:** *(892)* "36 possible bilinear forms" of four places and four pushes, "among which 15" are
+  hydrogen's set (READ, quant-ph/0503039, 3.3; 870 had a later one). One tie, two springs that beat alike, cuts 36 to 15
+  (p6).
 - **In nuclei they are motions of a drop.** The same moves for three directions, 21: shape, turning, energy of motion;
   light nuclei keep to them to 60 to 80 % (READ, 2108.04900); nine of them are a drop's flow (*(x)* math-ph/9909031).
-  ***My count for four (p6):* 10 of shape, 16 of stream (stretch, turn), 10 of push; for free lumps each is the rate in
-  time of the one before.** *A fluid's own 10, 16, 10, but by places and pushes, not by ours and outside.*
+  ***My count for four (p6):* 10 of shape, 16 of stream (stretch, turn), 10 of push; for free lumps a shape's rate is a
+  stretch, a stretch's rate a push; the six turns are nobody's rate.** *(892)* *A cut like a fluid's 10, 16, 10, but of
+  other things: all 36 of a fluid's books are push × push.* *(892)*
 - **From information,** *(x)*: the elements as one coiled path by three measures of spread (2026); the filling order
   from information capacity (2025, unreviewed); spread at its least for each noble gas (2026).
 - **Not found,** in six searches: the table from heat's laws; the shells as a flow without squeeze; parts of an

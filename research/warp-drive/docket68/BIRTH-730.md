@@ -40,7 +40,8 @@ bits. *Shared bits* are entanglement. *Passed bits* are what one plane could hav
    *[2026-12-28, item 895, M: "Yes, 282 may give way for a universe born with ours". So this no longer speaks against
    a common birth.]*
 8. **Unlike pushes ask for more than one hole, or for a wall we would have seen come out** (section 2).
-9. **638's shape does not take a hole by a plain cut** (section 2).
+9. **638's shape does not take a hole by a plain cut** (section 2). *[Item 896: it takes one of another shape, its three
+   walls exactly, our own plane all but (`BIRTHS-896.md`, 3). So this no longer speaks against a common birth.]*
 
 ## 1. The plane's motion, and when it was inside
 
@@ -122,10 +123,11 @@ Each e is +1 if that side shrinks away from the wall. A wall never turns round i
 
 **638's three walls (exact for a stand-in, H10; deduced).** The hole has to lie on the deep side, where the bulk
 shrinks, and that is the one direction made of z and all three w. So it would cross all three walls at a slant. A
-slanted wall of plain push fits an empty bulk at every angle. In a bulk with a hole it doesn't: the misfit is
-3 m mu z⁴/2 for slant m and hole weight mu in my four-dimensional stand-in. **There is room, since the deep
-direction is endless, but the shape is not a solution by a plain cut.** The walls would have to bend or move. The
-dark radiation's law in that shape isn't known. Not worked out.
+slanted wall of plain push fits an empty bulk at every angle. In a bulk with a hole it doesn't: the misfit is 3 m mu
+z⁴/2 for slant m and hole weight mu in my four-dimensional stand-in. **There is room, since the deep direction is
+endless, but the shape is not a solution by a plain cut.** The walls would have to bend or move. The dark radiation's
+law in that shape isn't known. Not worked out. *[Item 896: a hole of five directions set on a round sphere, over 638's
+own factor, meets the walls at right angles, and they needn't bend.]*
 
 ## 3. Did light pass between them?
 
@@ -248,7 +250,8 @@ fixed sum, which is 729's "one ratio of clocks" with the ratio −1. But the one
 **Not settled.**
 - Whether there is a C from the start. What sets the state at the past end.
 - Whether a thin plane holds at five times its own push.
-- The hole in 638's shape. Whether case B's wall stays clear of plane 1 for all its rise (one example only).
+- The hole in 638's shape *(896: done for the walls; left is our own plane far down them)*. Whether case B's wall stays
+  clear of plane 1 for all its rise (one example only).
 - How much of its heat a plane sheds into the bulk (from memory). The published Delta N limits (from memory).
 - Whether the record wants a stretch of fast growth, which would end this lead.
 - How a long-wave share could reach a body. No way found.

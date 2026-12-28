@@ -1,0 +1,38 @@
+kind of pair	its law	the two 36s	how sure	check
+particle and opposite	alike in all, sign turned, sum nought	no: 20 and 14 don't come round	exact	q1
+electric and magnetic, by arrows	long for short, strength over	yes for arrows, not for the fifteen	exact	q6 q7 q8
+the same, with what is like time	which moves come round	no: asks for five and four, we have seven and two	exact	q9 q10 q12
+electric and magnetic, by the dial	a quarter turn	yes, inside the 120: keeps the fifteen, turns the 18	exact	q3 q4 q5
+whole turning and half	piles up, shuts out	yes in build and finite sets, not for our two times	exact	q14 q17 q18 q12
+two born of one	a parent; one tells the other	the 120 no; nine by eight yes, for sets of states	exact; theorem	q2 q3 q15
+a couple that acts as one	bond	each 36 is the couples the other can't see	exact	q16
+q1	the two 36s: (14, 22) and (20, 16) as words of nine directions; both close; 15 in common; on the eight letters the atom's keep the pairing of places and pushes	((14, 22), (20, 16))	ok	
+q2	the 120 is all pairs (36) and all threes (84) of the nine; beyond the two 36s 63: threes with one wall way (45), with two (18)	{2: 18, 1: 45}	ok	
+q3	what leaves the atom's 36 alone: the walls' three turns; the bulk's 36: nothing; the fifteen: those three and the dial		ok	
+q4	the dial is the three wall ways together; a quarter turn of it leaves the 15 and the 3, and takes each of the 18 moves off a wall to the same with the sheet of the other two	e.g. depth x wall 1 -> depth x (walls 2, 3)	ok	
+q5	that needs just three walls: with 0 to 4 the smallest set that holds both is 36, 63, 120, 120, 496	[36, 63, 120, 120, 496]	ok	
+q6	the trade: 32 arrows to 32, long for short; each arrow's strength times its partner's is 1		ok	
+q7	it loses the walls' fifteen, but carries over the twelve of the known forces; not rare: 116 of 164 closed parts, 22 of 25 with eight arrows	(116, 164, 22, 25)	ok	
+q8	Dirac's rule: the least poles of a force with the bulk's set are eight, the atom's letters; and round	8	ok	
+q9	of all nine-direction sets only five and four have the atom's 20 and 16, and its four knobs that can all stretch		ok	
+q10	those are ours with the three wall ways counted like time: eight directions, four and four; the 15 and the walls' 3 stay as they are, only the 18 change	(20, 16)	ok	
+q11	but then the dial is a stretch and no turn, and the atom's set isn't among the threes any more: (16, 20)	(16, 20)	ok	
+q12	the atom's states, whole dial and half, go with nine directions of five and four, four and five or six and three; never with seven and two; one in each family of five, as the theorem says	([(5, 4), (4, 5)], [(6, 3), (5, 4)])	ok	
+q13	"nothing moves" in our bulk goes with a set that starts at five halves in each knob, the atom's at one half		ok	
+q14	one larger set has the atom's 36 as its even part and the eight letters as moves between whole and half dial; its arrows are those of both 36s together	(36, 8, 36)	ok	
+q15	another has both 36s side by side and 72 moves between the sorts, nine directions by eight letters: 72 - 72 = 0	(72, 72)	ok	
+q16	in it each 36 is the couples that the other can't see: one bond of two directions, one of two letters		ok	
+q17	sets of states of finite size match one to one: 9, 44, 156, ... and 9, 36, 84, 126	[(9, 9, 9, 9), (44, 44, 36, 36), (156, 156, 84, 84), (450, 450, 126, 126), (1122, 1122, 126, 126)]	ok	
+q18	with half-dial states counted below nought, all states of the oscillators times the sixteen of a half-turn thing make 1		ok	
+q19	in the all-round form the sixteen carry the charges of one family's left hands and their opposites, no other	{'1': 1, '0': 2, '2/3': 3, '-1/3': 3, '1/3': 3, '-2/3': 3, '-1': 1}	ok	
+q20	pull and dial are one number; a quarter turn of both bodies, electric for magnetic, changes neither, nor the push; the dial squared is the two strengths multiplied	('-26', '-3/2')	ok	
+q21	strengths: a charge against a least pole 1/137 and 34.26, product 1/4 = one half squared; alike at 1/2	34.259	ok	
+q22	weights, if print's trade held: a charged partner at 6.0 TeV; 750 TeV; were it the W, the pole 5.5 TeV and the reach 59 mm; were it the electron, the pole 35 MeV	['5.984', '754.6', '5.509', '0.05875', '3.501e-05']	ok	
+q23	the bulk's 36 are the moves of an atom with six open directions and a pull like ours; the plain atom's are the fifteen; its lowest seat 0.16 as deep	((15, 8), (36, 14))	ok	
+q24	a thing and its magnetic partner are of one kind only in 2p + 4 directions: points in 4, sheets of two in 8; and half-turn numbers are as many as directions only in 8	([(4, 0), (6, 1), (8, 2)], [8])	ok	
+q25	like counts for any number of knobs, 3, 10, 21, 36, 55; four and four only with three walls; and then the directions are the letters and one, as the theorem asks		ok	
+q26	half a turn, the trade done twice, gives every charge and every line its opposite; in the bulk it mirrors all three wall ways at once		ok	
+q27	light whose plane has turned by an angle has had its dial turned by it; 0.342 degrees is 0.0038 of the whole trade		ok	
+q28	of the 120, 56 don't come round, as many as 28 electric and 28 magnetic charges; the dial leaves 64 alone, and half of these don't come round: so it isn't the turn that print uses for holes, whose 64 all do	(32, 32)	ok	
+q29	the joining X = J S of 899 is another map: gravity's parts to the atom's moves, long to long; the trade takes long to short. The dial's quarter turn keeps J, and turns both sides alike		ok	
+q30	magnetic lines alone pair six of the eight directions at most; the pair with time is electric	(6, 8)	ok	

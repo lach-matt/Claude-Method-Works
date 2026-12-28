@@ -1,0 +1,49 @@
+what	smallest l; largest l (or one value)	how sure	check
+bulk beside each m^3 of ours, over l a^3	0.0444 (2/45)	exact	b1
+part of the depth that our plane's skin takes	4e-13; 3.1e-15	computed	b1
+bits of the birth hole a m^3 of our sky, 0.107 kinds	8.7e+20; 1.1e+23	on the rule	b4
+the same in all the sky we see	3.1e+101; 3.9e+103	on the rule	b4
+ways the hole has, log10: all our sky	9.3e+100; 1.2e+103	on the rule	b4
+ways the hole has, log10: a m^3 of our sky	2.6e+20; 3.3e+22	on the rule	b4
+the hole's warmth here today, K	8.2e-14; 6.5e-16	exact law	b4
+spread of the hole's weight from arrangement to arrangement, all sky	5e-51; 4.4e-52	exact for the smooth state	b5
+the same, a m^3 of our sky	9.4e-11; 8.4e-12	exact for the smooth state	b5
+the hole's heat over ours, if every way had an even chance	1.8e+52; 4.5e+60	computed	b6
+the hole's heat over ours, at most, by the sky	0.0145	READ (0.107)	b6
+ln of the field's hold between walls 3.7 radii apart	-318; -8007	estimate	b7
+ring of 2: arrangements half and half, of all; sums if the field makes no net turn	2 of 4; [2]	exact	b8
+ring of 4: arrangements half and half, of all; sums if the field makes no net turn	6 of 16; [0, 4]	exact	b8
+ring of 6: arrangements half and half, of all; sums if the field makes no net turn	20 of 64; [2, 6]	exact	b8
+ring of 8: arrangements half and half, of all; sums if the field makes no net turn	70 of 256; [0, 4, 8]	exact	b8
+ring of 10: arrangements half and half, of all; sums if the field makes no net turn	252 of 1024; [2, 6, 10]	exact	b8
+open skies: outsides of one hole; rooms (twelve-sided) in each sky	2; 16	exact	b10
+open skies: outsides of one hole; rooms (twelve-sided) in each sky	4; 16	exact	b10
+open skies: outsides of one hole; rooms (twelve-sided) in each sky	8; 16	exact	b10
+open skies: outsides of one hole; rooms (twelve-sided) in each sky	16; 16	exact	b10
+open skies: outsides of one hole; rooms (twelve-sided) in each sky	32; 16	exact	b10
+fast growth asked for by that hole, in factors of e	41; 36	estimate	b12
+heat at the face without it, GeV	3.6e+23; 2.3e+19	estimate	b12
+638 with a hole of weight: misfit of the law in eight dimensions	1e-15	exact	b13
+our plane's lean where our gravity sits, a/l (walls of 1.5 to 6 l5)	1.3e-17 to 5.0e-17; 2.0e-20 to 7.9e-20	computed	b13
+two planes in 638, second begun ln 1 l down: angle at the seam, degrees	0	exact	b14
+two planes in 638, second begun ln 1.5 l down: angle at the seam, degrees	71	exact	b14
+two planes in 638, second begun ln 2 l down: angle at the seam, degrees	90	exact	b14
+two planes in 638, second begun ln 5 l down: angle at the seam, degrees	127	exact	b14
+share of our gravity past the seam (begun ln 2 l down)	2e-50 to 1e-48; 8e-59 to 5e-57	computed	b14
+extra heat of a sibling as warm as we on our side, kinds	2.858; with a whole push 5.72	exact law	b15
+all siblings on our side together: heat over ours; warmth of one; of ten	0.0374; 0.44; 0.25	computed	b15
+a hole that sheds: its number N; one plane costs e^(-N) at best	5.2e+25; 8.2e+29	estimate	b16
+ln of all tries in our sky so far	329; 290	estimate	b16
+touch along a ring: size at sending over the face's, one, two, three planes on	0.082; 0.00025; 3.2e-10	computed	b17
+heat then, GeV, 1 on (the bulk's own scale: 1.2e+10; 4.8e+08)	1.3e+07; 1e+05	computed	b17
+heat then, GeV, 2 on (the bulk's own scale: 1.2e+10; 4.8e+08)	4.3e+09; 3.4e+07	computed	b17
+heat then, GeV, 3 on (the bulk's own scale: 1.2e+10; 4.8e+08)	3.3e+15; 2.6e+13	computed	b17
+born with us? x(n)	yes: the field turns back	deduced	its hole: none needed
+born with us? c(n)	yes: the field turns on	deduced	its hole: none needed
+born with us? y(n), e(n)	no, by one law: light 0.31	deduced	its hole: the law steps (729), a wall between, or a hole of their own
+born with us? b(n)	no, by one law: light 0.20	deduced	its hole: the same
+born with us? z(n)	no: our birth is hot, z(n) can't have begun hot (READ 866)	deduced	its hole: a cool start of its own
+born with us? a(n)	no: the electron's charge halved, or light 1/4	deduced	its hole: another law for the charge, or as y(n)
+born with us? d(n) in its own bend	no: half a push	deduced	its hole: a second hole, or a wall heavier than the least (READ 730, 2)
+born with us? d(n) by depth	a place on our own slope, no birth of its own	deduced	its hole: none
+born with us? 2b, 2c, 2P	no: twice our gravity	deduced	its hole: as d(n) in its own bend; 2c another law of shells

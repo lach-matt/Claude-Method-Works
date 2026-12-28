@@ -24,8 +24,9 @@ home.
    end (exact, h2). Holes forget a count that has no light of its own (READ, `NEUTRON-866.md`, 2).
 3. **Beside us in one gravity it is all but shut out,** by heat, weight and stars (section 3, second row).
 4. **Fast growth after the parting,** which print likes (recalled), thins all to 1e-78 at 60 folds (exact, h14).
-5. **Four things are put in:** a second plane, hands, a common hole (against 282 (2), 97 and 638's shape, READ,
-   `BIRTH-730.md`, 0) *(Q2)* and what sorts. *And 6 of matter to 1e10 of light still come from nowhere.*
+5. **Four things are put in:** a second plane, hands, a common hole (against 97, READ, `BIRTH-730.md`, 0; 282 (2) gave
+   way at 895, 638's shape takes it by 896) *(Q2)* and what sorts. *And 6 of matter to 1e10 of light still come from
+   nowhere.*
 ## 1. Which line runs on? (h1, h2, h4)
 | law | kept for good (exact) | separate lines |
 |---|---|---|

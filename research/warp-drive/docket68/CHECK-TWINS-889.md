@@ -89,8 +89,9 @@ find is right as print, but its step to c(n) fails in that paper's own example.
 ## 7. M's words, and what is handed on
 - **For:** 889; 126, 859 (out of reach since); 684, 685, 785 (own gravity, no common still bulk); 213, 214 (an opposite,
   no copy of our history); 799 (one object, two outsides); 851, 872; 676 (no charge crosses). *72 isn't touched.*
-  **Against: 282 (2),** two faces between; **638,** no plain cut (rec); 660 by a word. *97 and 693 aren't hit, as own
-  fears:* 97 is about the corridor's ends, and a twin by birth doesn't choose them (693).
+  **Against: 282 (2),** two faces between; **638,** no plain cut (rec) *[896: another shape of hole fits its walls
+  exactly, our plane all but]*; 660 by a word. *97 and 693 aren't hit, as own fears:* 97 is about the corridor's ends,
+  and a twin by birth doesn't choose them (693).
 - **M's to rule: one thing** (459; `OTHERSIDE-684.md` has it "in question"): *may 282 (2), "no horizons" before the
   opening, give way for a universe with its own gravity, born with ours?*
   *[Item 895, M: "Yes, 282 may give way for a universe born with ours".]*

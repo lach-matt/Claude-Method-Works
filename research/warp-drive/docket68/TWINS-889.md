@@ -21,7 +21,8 @@ at home here sorts just the other way there (exact, if law and start are fair). 
    only "one full turn" (660) becomes half of the circle that matter sees *(Q2)*. With one plain one no wall is c(n)
    *(Q2)*, but no hand is held either (exact, t7).
 3. **Put in:** the hole, the turn, a tie that follows it. At the parting a plane holds 13 times its push in heat, and is
-   doubtful past once (READ, `BIRTH-730.md`, 0.5). *282 (2) and 638 speak against the hole* (7) *(Q2)*.
+   doubtful past once (READ, `BIRTH-730.md`, 0.5). *282 (2) gave way (895); 638 takes the hole but for our own plane,
+   which misses by next to nothing (896).*
 4. **Our own plane could have formed in patches of both sorts** (deduced, if something lies behind the angle), 6e8
    *(Q2)*; 8e10 m wide today (estimate). None is seen, so it formed evenly, or fast growth stretched one patch.
 ## 1. Growing is going outward (exact, t1)
@@ -109,10 +110,10 @@ what lands on our plane or leaves it. *Far enough* is one's own outside; down ou
   In print, hands of some GeV that drift out of step (`CHECK-HAND-884.md`, 0.3); owed here.
 - **c(n) today:** behind the hole's face, by a ruler at least 59 nm; 0.84 mm off. *Fits* 126, 859 (nothing of it here
   since; the corridor realizes it here), 851, 213, 214, 684, 685, 785, 814. *Against:* 282 (2), two faces between; 638,
-  no plain cut (READ, 730). *Not hit:* 97 (only a sharing from birth would tie early to late), 693 (a twin by birth
-  isn't the corridor's end) *(Q2)*.
-  *[Item 895: M has let 282 (2) give way for a universe born with ours, so it falls out of this list, here and in
-  section 0. 638 stays.]*
+  no plain cut (READ, 730; by 896 another shape of hole fits its three walls exactly). *Not hit:* 97 (only a sharing
+  from birth would tie early to late), 693 (a twin by birth isn't the corridor's end) *(Q2)*. *[Item 895: M has let 282
+  (2) give way for a universe born with ours, so it falls out of this list, here and in section 0. By 896 of 638 only
+  our own plane far down the walls stays.]*
 ## 8. Beside `TWINS-PRINT-889.md` (read after 1 to 5)
 - **Agree:** size is place; 4e-20; 6e-16 s; heat gone down stays, one for one at least (exact in our bulk). *But* one
   room gives c(n) too, if the field goes right round (t7).
