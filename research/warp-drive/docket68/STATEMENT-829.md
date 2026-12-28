@@ -141,7 +141,7 @@ the board to go through together. None has been started here.*
 | 1 | How does what is shared open the way? | S01.N3, S06.N8 | ?reaches_both ?sharing_used |
 | 2 | What writes the README on the lines, in one quick stroke? | S03.N2, 4, 5 | ?writer ?balanced ?unsettled |
 | 3 | What rests the two planes apart, with the dark energy right? | S04.N2, 4 | ?gap_held, leak |
-| 4 | What brings the chosen one near, here only and then only? | S04.N1, 5 | ?chosen_near ?drawn_near |
+| 4 | By what law is the chosen one realized here, and only then (126, 859)? | S04.N1, 5 | ?chosen_near ?drawn_near |
 | 5 | How alike are our own plane's two sides? | S04.N6 | t |
 | 6 | How does it begin, with both planes in it? (841) | S05.N2, S06.N5, 7 | ?stroke ?ends_ready |
 | 7 | What law makes all the bits pass, and who pays its 4 E? | S11.N5, 6, S12.N2, 3 | ?let_out ?throat_open |

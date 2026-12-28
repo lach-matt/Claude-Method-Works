@@ -36,12 +36,14 @@ the two leaks turn their sign with it. Then they must be alike to 2; 1 in 10,000
 (`CHECK-BRIDGE-790.md`, 0). *Who:* a sum for the field; a measurement for the match. *M:* "All gravity is derived from
 the bulk in whatever strength that universe naturally contains, via the leak in from the bulk" (785). "the leak is not
 what's common" (843).
-### 4. What brings the chosen universe near, only here, and only while the corridor exists?
-*Where:* at the same step. *We have:* two half planes can rest farther apart and be drawn together at the corridor
-(`CHECK-GAP-769.md`, 1), from 8e-15; 2e-12 m at the most (`PULL-775.md`, 5). *Against it:* a tube or a hole reaches only
-the plane that lies next to ours (`OPEN-SHARED-784.md`, 2). Whole planes that are pulled together cut each other. Nobody
-has followed it with the one hole between them. *Who:* a sum. *M:* "it is realized in the same place the position 1
-occupies while the corridor exists" (126). "The other end of our corridor is whatever we chose to entangle to" (693).
+### 4. By what law is position n realized here, beside us, and only while the corridor exists?
+*Where:* at the same step. *That it is realized here, and not built far away, is M's (126, 127, 859); no distance has to
+be crossed first. What is owed is the law, and why only then.* *We have:* two half planes can rest farther apart and be
+drawn together at the corridor (`CHECK-GAP-769.md`, 1), from 8e-15; 2e-12 m at the most (`PULL-775.md`, 5). *Against
+it:* a tube or a hole reaches only the plane that lies next to ours (`OPEN-SHARED-784.md`, 2). Whole planes that are
+pulled together cut each other. Nobody has followed it with the one hole between them. *Who:* a sum. *M:* "The second
+position isn't built far away, it is realized in the same place the position 1 occupies while the corridor exists"
+(126). "The other end of our corridor is whatever we chose to entangle to" (693).
 ### 5. How alike are the two sides of our own plane?
 *Where:* the one hole stands on both planes only if ours isn't on a slope. *We have:* it holds for a write if the two
 sides are alike to 0.48, 0.67, 0.91, with the planes 0.5, 1.0, 1.6 r apart (`CHECK-SLOPE-839.md`, 4). Today's data on
