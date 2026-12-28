@@ -38,12 +38,18 @@ the bulk in whatever strength that universe naturally contains, via the leak in 
 what's common" (843).
 ### 4. By what law is position n realized here, beside us, and only while the corridor exists?
 *Where:* at the same step. *That it is realized here, and not built far away, is M's (126, 127, 859); no distance has to
-be crossed first. What is owed is the law, and why only then.* *We have:* two half planes can rest farther apart and be
-drawn together at the corridor (`CHECK-GAP-769.md`, 1), from 8e-15; 2e-12 m at the most (`PULL-775.md`, 5). *Against
-it:* a tube or a hole reaches only the plane that lies next to ours (`OPEN-SHARED-784.md`, 2). Whole planes that are
-pulled together cut each other. Nobody has followed it with the one hole between them. *Who:* a sum. *M:* "The second
-position isn't built far away, it is realized in the same place the position 1 occupies while the corridor exists"
-(126). "The other end of our corridor is whatever we chose to entangle to" (693).
+be crossed first. What is owed is the law, and why only then.* **M's answer (860): the law is "the law describing a
+superposition".** By the plain form of that law a superposition of two states of one energy stands until something
+witnesses it, and one energy is what M has (111, 133). So "only for that long" would be 740's witness. Then questions 1
+and 4 are one: the sharing makes it, the README's own witness ends it. *Against it (first sums, unchecked):* that law
+doesn't say how such a superposition is made. And by known law any trace tells: one quantum of the hole's glow on their
+plane would do. *We have:* two half planes can rest farther apart and be drawn together at the corridor
+(`CHECK-GAP-769.md`, 1), from 8e-15; 2e-12 m at the most (`PULL-775.md`, 5). *Against it:* a tube or a hole reaches only
+the plane that lies next to ours (`OPEN-SHARED-784.md`, 2). Whole planes that are pulled together cut each other. Nobody
+has followed it with the one hole between them. *Who:* a sum. *M:* "The second position isn't built far away, it is
+realized in the same place the position 1 occupies while the corridor exists" (126). "the superposition collapses once
+the README witnesses itself in position n" (740). "The other end of our corridor is whatever we chose to entangle to"
+(693).
 ### 5. How alike are the two sides of our own plane?
 *Where:* the one hole stands on both planes only if ours isn't on a slope. *We have:* it holds for a write if the two
 sides are alike to 0.48, 0.67, 0.91, with the planes 0.5, 1.0, 1.6 r apart (`CHECK-SLOPE-839.md`, 4). Today's data on
