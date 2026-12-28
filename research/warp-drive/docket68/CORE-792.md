@@ -105,6 +105,9 @@ body as such turns neither the holder nor the leaks' swing.** *Two ways let both
    waist. **But the lines snap unless the planes lie within 1.2 to 2.0 c.** At 4.2 a it weighs 4.4 to 12 E *(C9)*. Warm,
    with c = a, it lasts 1e8 or 5e6 shortest writes (estimate, C9). *With c = a it weighs just E, as 133 and 162 ask, if
    the planes rest that near.*
+   *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): the lines were left out of this glow by mistake. Along them the
+   hole is empty in 0.2 to 0.6 μs; ms unless it is fed. A write of 2.1 shortest writes on all lanes feeds it by
+   itself; no slow one does.]*
 4. *In the hole of the tube, or the tube itself?* In the hole nothing of ours touches it, and it is alike from both
    planes. **M's words are exact for 3, sewn:** there the face is what our plane shows from the side (789). For the open
    tube they say the README's direction (`COIN-789.md`, 1).

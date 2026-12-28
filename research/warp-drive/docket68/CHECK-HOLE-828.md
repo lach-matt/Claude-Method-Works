@@ -59,6 +59,8 @@ other words: 162, "grows from nought", and "nothing at rest".
 | README in and out; the turn | **no door** (0.1); free for what goes round | both planes touch the face; owed |
 - **It holds for a whole write on the lines:** it lasts 1e8; 5e6 shortest writes. *As light it doesn't:* gone after 0.2;
   0.04 of the longest. And it glows: 4e-9; 1e-7 of E in the shortest write (estimates), beside 788's "intact".
+  *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): it holds if the write feeds it, as one of 2.1 shortest writes on
+  all lanes does; 0.47 E then glows out, half on each plane. For the longest it would take 1e9; 1e8 E.]*
 - **"Held by its own lines" is true for the depth only.** Sideways nothing pushes and nothing holds. Knocks let it stray
   2.7e-12; 1.7e-9 m in the shortest write (estimate, k12). The page leaves this out. *Better than it says:* with E in it
   2e-17; 1e-14 s c keeps it within c/10, where a bare tube asks 2e-10; 1e-4.
@@ -70,6 +72,7 @@ other words: 162, "grows from nought", and "nothing at rest".
   wide. *New against the rows:* our plane is one of two sheets with half a push each.
 - **It shuts by itself** (computed; the snapping an estimate). As E leaves, the lines crowd: 1.9 at 0.64 E, 3.3 at 0.36
   E, and they snap from 1.4 to 2. That is 390. An open tube stays open when E goes (READ, `RING-828.md`, R14).
+  *[Item 834 (`ONEHOLE-834.md`): if E takes ten or twenty clocks or more to go; some of E then stays behind.]*
 - **It lacks:** the turn (QB); a soft hold sideways, or an aim that follows it; how it begins with both planes in it.
 ## 4. Words to put in
 - **HOLE-828.md.** *Answer:* "Gathered whole … for the whole write" → *"By 163 and 432 all of E is there from the

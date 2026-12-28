@@ -54,6 +54,8 @@ E (computed), its glow takes 2e-3; 5e-5 (estimate). In the shortest write they'd
   a whole write" has to go: the instant is the flip's (832), not the hole's. *Best lead* (READ, `CORE-792.md`, 4.3): one
   hole that both planes run into weighs just E, is held midway by its own lines, needs no ring, lasts 1e8; 5e6 shortest
   writes, if the planes rest within 1.2 to 2.0 c. Missing there: dents, and the README's way out.
+  *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): it is kept full by a write of 2.1 shortest writes, and by no slow
+  one; in a second the glow would take 1e6; 1e3 E.]*
 - **Clash 2, the flip.** A still turn at a narrowest sphere costs 4 E below nought (READ, `TURN-823.md`); M would have
   quantum gravity pay (767 (3), a hypothesis). It is QB's and RL's step, taken as given.
 - **Clash 3, one stroke.** The energy can go in one; of the bits, as light, 5e-8 fit into the hole's width and 1e-7 get

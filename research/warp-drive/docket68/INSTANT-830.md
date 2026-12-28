@@ -66,10 +66,14 @@ exists there, but that turn sits inside, and not at 794's place.
   place:* `CORE-792.md`, 4.3, one hole that both planes run into, midway by its lines, if they rest within 1.2 to 2.0 c
   (READ). *833:* lines packed to the last place would be a floor, no more, and that is a law to assume (READ,
   `SKIN-797.md`). By themselves they pull on nothing (775, 781). Their own energy: another helper's.
+  *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): itself, while it is fed: along its lines the glow takes 1.2 to 2.4;
+  0.7 to 1.3 E in the shortest write.]*
 - **The shortest writes aren't this case's.** In 4e19; 9e20 clocks the lines bring a second E along
   (`CHECK-WALKS-828.md`). Under E/100 takes 3e21; 9e22: 9e-5; 0.06 s. In one second it is 2e-5; 2e-3 E (READ, there), in
   an hour or more 7e-6; 2e-4 *(I2)*. In the longest writes the glow takes 6; 4 E, to be fed in again *(I2)*. *So cheaply
   only lines shared with somebody outside go in; for others the glow pays* (deduced; `WRITE-702.md`, 4).
+  *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): turned round: only the shortest are this case's. Under E/100 takes
+  0.06 s, but then 90 to 180; 70 to 130 E glow away; in the longest 6e9; 1e8 E.]*
 
 | the stroke itself, at least | clocks | label |
 |---|---|---|
@@ -147,6 +151,8 @@ place must be there:* b wide it owes 4 E (b/c)² below nought, whoever goes thro
 | after | going out on n's side; **at the middle nought** | the same | **all E stays, minutes to hours** |
 - **Exact:** inside a round skin that goes out no weight is left (P17). A sharp burst leaves nothing in 3 and 7
   directions; in 5D's 4 a tail, 3e-14 of it after 20 clocks (P18). *So 109 and 390 hold, given the flip.*
+  *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): left black, the hole gives its E away in under a μs; ms, not in
+  minutes to hours.]*
 ## 6. What it changes for the trip
 | | | why |
 |---|---|---|
@@ -161,6 +167,8 @@ place must be there:* b wide it owes 4 E (b/c)² below nought, whoever goes thro
 
 **Still to be held, and for how long.** *A:* the hole in its place, the planes near, 3e21; 9e22 to 9e28 clocks; then the
 turning place, 3e19 or more. *B:* tube and mouth, 4e19; 9e20 or more. **Owed:** *a law by which a full hole lets go.*
+*[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): some 1e19; 5e20 clocks, and half an E that runs through; it keeps its
+size itself while it is fed.]*
 ## 7. How sure
 *Guessed:* that being full lets it go; that it comes out over there. **Least sure:** P5, a plain wave for gravity's, and
 its 0.6 to 0.8, which hangs on the grid. **What broke:** a slow write priced without the electrons' rest mass.

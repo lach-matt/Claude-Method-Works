@@ -29,6 +29,8 @@ alone don't change that. Lines and a hand together do.
    1.6 c on, and still opens at 1.2 c and nearer)*. The tube is three radii wide after 2.4 to 4.4 clocks, runs at
    0.89 of light's speed or more, and eats both planes. Against 390, 109 and 162.
 4. **Nothing holds it sideways** (section 1, b). Its own glow alone puts it 17; 1,800 c off in the shortest write.
+   *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): without its lines. With them its glow and the write's stream shove
+   it 2e4; 7e5 c in the quick write, 2e5; 3e6 c in the shortest.]*
 5. **So near a second plane costs the dark energy** 5e17; 2e23 times ours at 1.6 c, 7 times worse than at 4.2 (o7).
 6. *Until it is let go nothing gets over* (exact, READ, `CORE-792.md`, 5). A bare narrowest sphere owes 4 E, whatever
    passes (READ, 836). Charge on the lines owes only the throat's room, 3e-5; 1e-3 E.

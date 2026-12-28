@@ -14,6 +14,7 @@ print says of the moment, mostly against us; the record's own "one moment for th
    "our quantum theory does not yield black-hole-like objects with their observed properties" (0507017, PDF p. 33). So
    it backs "an instant" and not "held whole, then let go" (432).
 4. **"One E, needed once" is for short writes.** In the longest the glow takes 6; 4 E, to be fed in again (s13).
+   *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): along its lines 6e9; 1e8 E: no long write on this hole.]*
 5. **Turning a whole face from black to white has no price on the page** (`FACE-793.md`, 4: "not worked").
 ## 1. The paper that "says M's sentence" (section 4)
 - *Right:* "the quantum shell bounces and re-expands" (0107102, p. 4); "the horizon becomes a superposition of 'black

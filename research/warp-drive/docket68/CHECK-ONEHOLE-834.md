@@ -78,6 +78,8 @@ to 5; 1.3 to 2.6 times over, and evenly: at 1.6 c, lines 1.0, the first line tea
 comes off at 0.55 E (at 2.0 c at 0.85). *Letting go needs no stroke:* stop the feed, and the slow case runs by itself in
 under a μs; ms, the rest on one plane, so 390 and 109 come out. But it is heat, and half of it on ours, unless ours comes
 off first. Its kicks: 7e4; 3e6 c sideways (estimates, k14).
+  *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): checked and it holds, but kept full it needs only 1.2 to 2.4; 0.7
+  to 1.3 E, and a write of 2.1 shortest writes brings that by itself.]*
 ## 6. Words to put in
 - *Answer:* "The second is the right case … any faster" → **"E can go faster, but sweeps the planes along and is mostly
   lost in shaking them. On the lines, and one way, it needs 2e9; 2e12 clocks."**

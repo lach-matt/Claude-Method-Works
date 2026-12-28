@@ -16,6 +16,7 @@ gravity at rest holds it every way (computed; for a light one exact). **What doe
 waist.** One on every line of the tube is enough from a waist of 2.4 holes out, for b from 1.25. *They come by 676's own
 law, if the hole has electric charge.* But they snap at once, unless charge in the bulk weighs three times what the
 record gives it.
+*[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): for a whole write that is quick enough to feed it.]*
 ## 0. What goes against us, first
 1. **With the record's own numbers each thread snaps** 8e3; 2e2 times a clock (estimate, h9). To last a write on the
    lines, all that is charged has to weigh 3,200; 25 TeV in the bulk. The record *assumes* 1,100; 9 (`LINKS-781.md`):

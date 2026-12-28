@@ -74,6 +74,8 @@ planes' distances from 0.5 to 2.0 c** (thin planes, held far off; the hole's own
   **The way in:** what brings E into one radius at a stroke, midway between the planes?
 - **The dark energy** at 1.2 to 2.0 c: 3e17 to 1e18; 1e23 to 4e23 times ours, 20 to 60 times worse than at 9 c.
 - **Its glow** (estimate): it lasts 2e8; 9e6 writes on the lines, but 0.4; 0.09 of a write as light.
+  *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): along its lines it is empty in 0.2 to 0.6 μs; ms unless the write
+  feeds it.]*
 ## 7. Words to put in
 - *The answer:* "20 times lighter … let go" → **"20 times lighter, but then the tube opens for good when E is let go;
   from 1.6e-5; 2.5e-8 E on it shuts"**. "can't give it, and what circles can't (exact, both)" → **"can't give it, and

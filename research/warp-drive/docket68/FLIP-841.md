@@ -24,6 +24,8 @@ rows for what is left: QB and RL.*
 3. **The leaving is slower than the flip** *(P2)*. Order and energy leave together, for N bits fit within c only with
    all of E; if E goes first, the README is lost. With ten; six kinds of charge on the lines that takes 0.1 to 0.2 μs;
    0.1 to 0.2 ms, and a white face with a pull ends after 64 clocks.
+   *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): 0.15 to 0.35 μs; ms; a white face ends after 44; 48 clocks on this
+   hole's lines.]*
 4. **At the hole's full width the place owes 4 E, for charge on the lines too** (`INSTANT-830.md`, 4). The small bill,
    3e-5; 1e-3 E, is for a narrow place in the middle.
 5. *The turn that is free (834) turns the signs. It doesn't bring the README out.*

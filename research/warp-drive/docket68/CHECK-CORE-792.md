@@ -60,6 +60,8 @@ the question to M, which M has answered.
 - **How long does the one hole last?** Warm, with c = a: 1e8 or 5e6 shortest writes, 0.18 or 0.04 of the longest
   (estimate). Cold it would last, but that takes 1e8 or 7e10 times the lines. *The README has no way past it:* the
   two planes don't meet outside it. Its steadiness against dents isn't worked.
+  *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): not so: its own lines empty it in 0.2 to 0.6 μs; ms unless it is
+  fed. A write of 2.1 shortest writes on all lanes feeds it by itself.]*
 - **Rindler:** recalled, his rule (1965, not 1957) turns time and depth and leaves the ball's points in place. Opposite
   points came later (Gibbons 1986; 't Hooft 2016). `POPLAWSKI-774.md` has "opposite points … after Rindler". Look it up.
 ## 2. CORE-PIECES-792
