@@ -1,0 +1,80 @@
+database	id	date	claim	how
+INSPIRE (q: t neutrinoless double beta, de>=2026-06)	16 records	2026-12-28	none claims the decay; theory, detectors, two reviews	READ (list)
+INSPIRE (q: nine double-beta collaborations, de>=2026-01)	22 records	2026-12-28	no new result on the decay but one side search (2607.08039)	READ (list)
+INSPIRE (q: ATLAS, CMS, LHCb on heavy or own-opposite neutrinos, like sign, right-handed, de>=2025-09)	15 records	2026-12-28	none claims a breaking	READ (list)
+INSPIRE (q: titles with lepton or baryon number broken, collaborations, de>=2025-06)	6 records	2026-12-28	LHCb, four of BESIII, NUMEN; none a claim	READ (list)
+INSPIRE (q: titles with evidence, hint, indication, observation of the same, de>=2007)	6 records	2026-12-28	the only claim among them is the old germanium one (2008)	READ (list)
+INSPIRE (q: pseudo- or quasi-Dirac neutrinos, de>=2025-06)	12 records	2026-12-28	used for section 3	READ (list)
+INSPIRE (q: refersto 1986733, CMS or ATLAS)	8 records	2026-12-28	who looked again at the CMS surplus of 2021	READ (list)
+HEPData, by INSPIRE's own index of it	20; 7; 1 records	2026-12-28	majorana; "lepton number"; neutrinoless: all searches with limits	READ (list)
+CERN repository (repository.cern)	36; 4 records	2026-12-28	titles with lepton number, majorana or neutrinoless; neutrinoless alone	READ (totals, newest)
+CERN repository (repository.cern)	akr5m-wh206	2026-12-16	joint summary plot of ATLAS, CMS, LHCb on heavy neutral leptons: limits only	READ (record)
+CERN document server (cds.cern.ch)	-	2026-12-28	did not answer: a check against robots; not pushed past	-
+HEPData's own page (hepdata.net)	-	2026-12-28	did not answer (403); not pushed past	-
+CERN Open Data	0; 0; 0; 0 records	2026-12-28	majorana; neutrinoless; "heavy neutrino"; "same-sign"	READ (list)
+Particle Data Group 2026	list, double beta decay	2026-06-01	every search a limit; left out of the summary table; best 3.8e26 yr (xenon 136)	READ (pp. 1 to 3)
+Particle Data Group 2026	review, conservation laws	2026-06-01	the count is kept by accident in the standard rules; K, D, B, tau, muon limits; "no positive signal" for broken heavies	READ (sec. 6, pp. 14 to 16)
+Particle Data Group 2026	list, proton	2026-06-01	e+ pi0 over 2.4e34 yr; n to e- pi+ over 6.5e31; p to mu- pi+ K+ over 2.45e32	READ (passages)
+arXiv	hep-ph/0201231	2002-01-24	claim 1: 2.2 to 3.1 sd, 14.8 events, 1.5e25 yr, 0.39 eV	READ (passages)
+arXiv	hep-ph/0404088	2004-04-08	claim 2: 28.75 +- 6.86 events in 71.7 kg yr, 4.2 sd, 1.19e25 yr, 0.44 eV	READ (passages, table 2)
+INSPIRE	1249435 (1006.2423)	2010-06-11	claim repeated: 6.4 sd, 2.2e25 yr, 0.22 eV at least	abstract
+arXiv	hep-ex/0202018	2002-02-07	comment by 26: no test without a line, three bigger lines unexplained, false bismuth lines	READ (passages)
+arXiv	hep-ex/0309016	2003-09-03	the Moscow half: line only in two crystals and runs with faint pulses, 30% of data; "cannot be considered as any evidence"	READ (passages)
+arXiv	1210.7432	2012-10-28	claim 3 of 2006 (6.5 sd, 2.23e25): error too small by 2, true 5 sd, efficiency of 100% wrong	READ (sec. 5.1)
+arXiv	1006.2025	2010-06-10	line taken apart in three; the middle one may still be the decay, 1.8e25 yr	READ (passages)
+arXiv	1307.4720	2013-07-17	GERDA I: 5.9 asked, 2.0 background, 3 seen, none in the middle; Bayes 0.024, joint 2e-4	READ (passages, table 1)
+arXiv	1211.3863	2012-11-16	xenon refutes the claim at over 97.5% for all nuclear sums; false line of silver 110m	READ (passages)
+arXiv	2009.06079	2020-09-13	GERDA, last: 127.2 kg yr, best fit nought, over 1.8e26 yr	READ (whole)
+arXiv	2207.07638	2022-07-15	MAJORANA, last: 1 seen, 1.52 expected; over 8.3e25 yr	READ (passages, table 1)
+arXiv	2505.10440	2025-05-15	LEGEND-200: 61 kg yr, 11 events in 240 keV, joint germanium over 1.9e26 yr, chance 0.29	READ (pp. 1 to 6)
+Conference (ICHEP)	LEGEND talk	2026-07-30	second reading of the first data over 0.6e26; 27.2 kg yr more taken by January 2026, not opened	extract
+arXiv	2202.01787	2022-02-03	review: claim "ultimately ruled out"; inverted order's least 18.4 +- 1.3 meV; normal has none	READ (passages)
+arXiv	2504.17591	2025-04	fast neutrons on enriched germanium make lines at 2033.1, 2035.5, 2040.2 keV	READ (passages)
+arXiv	1405.4703	2014	claim 4: tellurium, line at 2523.5 keV, some 2 sd, (5.7 +- 2.3)e23 yr	READ (passages)
+arXiv	1104.2714	2011-04-14	history: "positive" results in tin 1949, molybdenum, calcium, zirconium, all disproved	READ (passages)
+arXiv	2406.11438	2024-06-17	KamLAND-Zen: 2,097 kg yr, 59 seen, best fit nought, over 3.8e26 yr, 28 to 122 meV	READ (whole)
+arXiv	2404.04453	2025-10-17 (v2)	CUORE: 567 kg yr, best rate 5.5 (+7.3 -5.5)e-27 a year, over 3.5e25 yr	READ (passages)
+arXiv	1402.6956	2014-02-27	EXO-200, first: 39 seen, 31.1 expected, 1.2 sd	READ (passages)
+arXiv	1906.02723	2019-06-06	EXO-200, last: 39 on 32.3 and 26 on 30.9; over 3.5e25 yr	READ (table 2)
+arXiv	2604.13696	2026-04-15	review: table of limits, plans	READ (passages, table 3)
+Conference (NNN)	overview talk	2026-10-28	newest standing table; CUORE ended June 2026, 3.37 t yr taken, 2 opened; plans to 1.6e28 yr	READ (whole text)
+Conference (Physics in Collision)	overview talk	2026-10-08	SNO+ late 2027; AMoRE-II early 2027; NEXT-100 and SuperNEMO running	READ (passages)
+Conference (Neutrino 2026)	KamLAND2-Zen poster	2026-06	first light early 2028, the search early 2029	extract
+arXiv	2612.24755	2026-12-15	review: "As the decay has not been observed yet"	READ (whole)
+arXiv	2612.04528	2026-12-02	review: goal 1e28 yr; the order at 3 sd in some five years	READ (passages)
+arXiv	1407.3683	2014-07-14	CMS: 14 seen, 4 expected, 2.8 sd; one of 14 of like sign	READ (sec. 0.6)
+arXiv	2112.03949	2021-12-07	CMS: 2.95 sd, 2.78 after looking everywhere, ee, (6.0, 0.8) TeV; signs not asked	READ (passages)
+arXiv	2307.06959	2023-07-13	CMS: 3.32 sd, 2.28 after looking everywhere, ee, (4.6, 0.1) TeV; both signs taken	READ (passages)
+arXiv	2304.09553	2023-04-19	ATLAS: right-handed W shut to 6.4 TeV for N under 1 TeV; 39 like-sign ee on 24.0 +- 2.4, wrong shape	READ (passages)
+Conference (Durham)	ATLAS talk	2025-04-10	"Does not see the same ~3 sigma local excess" of CMS	extract
+Eur. Phys. J. C	s10052-025-15191-w	2026-02-14	ATLAS, like-sign light leptons from W: 44 seen, 30 +- 5 expected, 1.7 sd	READ (passages)
+arXiv	2611.04904	2026-11-03	CMS, like-sign pairs in top decays, N of 20 to 100 GeV: none	READ (passages)
+arXiv	2607.27307	2026-07-29	ATLAS, like-sign pairs with tau, N to 6.5 TeV: 887 on 886, 579 on 579, 270 on 264	READ (passages)
+arXiv	2610.40911	2026-10-29	CMS, long-lived N of 1 to 5 GeV: none	abstract
+INSPIRE	3186740 (CMS-PAS-EXO-24-024)	2026-08	CMS, right-handed W to tau and N: none	abstract
+INSPIRE	3093236 (2512.14551)	2025-12-16	LHCb, N in B decays, both signs: none	abstract
+arXiv	2206.08956	2022-06-17	CMS: own-opposite weight for two muons under 10.8 GeV	READ (passages)
+arXiv	2403.15016	2024-03	ATLAS: under 24 GeV for ee, 12 GeV for e mu	READ (passages)
+arXiv	2601.07657	2026-01-12	LHCb: B to D+ and two like muons, 9.0 +- 5.3 events; under 3.8e-8	READ (passages)
+arXiv	1905.07770; 2202.00331; INSPIRE 2062034	2019 to 2022	NA62: K+ to pi- with two like opposites under 4.2e-11, 5.3e-11, 4.2e-11	abstract
+arXiv	2511.15394; 2509.21921	2025	BESIII: under 2.0e-5; 4.6e-6	abstract
+arXiv	2402.18461	2024-02-28	CMS, broken heavies in top quarks: none	abstract
+arXiv	2602.12442	2026-02-12	muon into opposite electron: under 1.7e-12 (titanium); up to 1e4 better to come	READ (sec. 4.3)
+arXiv	2612.04125	2026-12-02	Mu2e: first run late 2027	READ (passages)
+arXiv	2012.02607	2020-12-04	neutron into its opposite: 11 seen, 9.3 expected; over 4.7e8 s	abstract
+J. Phys. Soc. Jpn. Conf. Proc.	10.7566/jpscp.46.011001	2026-12-03	NNBAR, proposed: a thousand times further	abstract
+INSPIRE	3198033, 3144060, 3075195, 2935570	2025 to 2026	Super-Kamiokande, newest nucleon decays: none	abstract
+arXiv	2609.10048	2026-09-09	PandaX-4T: four electrons, no neutrino, over 6.01e24 yr	READ (passages)
+arXiv	2108.08527; 2012.03807; 1909.02422	2019 to 2021	Sun's neutrinos into opposites: under 3.5e-5; 4.7e-4; 7.2e-5	abstract
+arXiv	1902.10052	2019-02-26	the rumour of 1957 at the reactor, and how the events vanished	READ (passages)
+arXiv	2105.12736	2021-05-26	star of 1987: near twins liked by 2.9 in chi squared, detectors at odds	READ (passages, table 1)
+arXiv	2211.09105	2022-11-16	Sun: a twin split of 1 to 2e-11 eV2 fits as well as none	READ (passages)
+arXiv	2609.38233	2026-09-28	the first kind's twin shut from 5.9e-13 to 1e-11 eV2	READ (passages)
+arXiv	2503.19960	2025-03-25	far neutrinos: no significant liking for near twins	READ (passages, table 2)
+arXiv	2609.37895	2026-09-29	JUNO, 207 days: normal order by 2.1 sd at least	abstract
+arXiv	2612.27390	2026-12-16	global fit: normal by 2.1, 5.0 or 14.2 in chi squared, by the air's data used; own-opposite weight 0 to 0.40 eV	READ (passages, table 2)
+arXiv	2612.34662	2026-12-21	global fit: normal by 3.9 sd	abstract
+arXiv	2612.31721	2026-12-18	not seeing the decay doesn't prove the neutrino has an opposite	READ (passages)
+arXiv	2606.17132	2026-06-15, withdrawn 2026-11	a new way to decide it, taken back by its authors	READ (notice)
+arXiv	2612.14439	2026-12-09	an argument from simplicity for a neutrino with an opposite; no data	READ (passages)
+arXiv	2606.09288	2026-06-08	none of the next searches covers the reversed order alone; four nuclei together can	abstract
