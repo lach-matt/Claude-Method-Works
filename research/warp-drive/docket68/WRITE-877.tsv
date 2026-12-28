@@ -1,0 +1,95 @@
+what	smallest l	largest l	unit	how sure
+dark energy a plane so near costs, at 5e27, over that at 2.5e28	2.924	2.924	times	exact, on ONEHOLE-834's law (READ)
+radius, old grid	1.386e-17	3.486e-16	m	exact, N 1.09e+29
+energy, old grid	4.107e+19	1.633e+18	J	exact
+clock, old grid	4.623e-26	1.163e-24	s	exact
+radius, the record's code	8.489e-18	2.135e-16	m	exact, N 2.5e+28
+energy, the record's code	1.541e+19	6.126e+17	J	exact
+clock, the record's code	2.832e-26	7.121e-25	s	exact
+radius, the same, squeezed	7.747e-18	1.948e-16	m	exact, N 1.9e+28
+energy, the same, squeezed	1.283e+19	5.102e+17	J	exact
+clock, the same, squeezed	2.584e-26	6.499e-25	s	exact
+radius, last instant, upper	5.554e-18	1.397e-16	m	exact, N 7e+27
+energy, last instant, upper	6.594e+18	2.622e+17	J	exact
+clock, last instant, upper	1.853e-26	4.659e-25	s	exact
+radius, last instant, lower	4.965e-18	1.248e-16	m	exact, N 5e+27
+energy, last instant, lower	5.269e+18	2.095e+17	J	exact
+clock, last instant, lower	1.656e-26	4.164e-25	s	exact
+radius, kinds only	9.929e-19	2.497e-17	m	exact, N 4e+25
+energy, kinds only	2.108e+17	8.381e+15	J	exact
+clock, kinds only	3.312e-27	8.329e-26	s	exact
+bits an atom: the record's code	3.66	3.66	bits	computed on READ
+bits an atom: last instant's own count	0.7321	1.025	bits	computed on READ (range)
+share of the 2.5e28 places that can be shared, at most	0.76	0.76		exact, on READ
+the same by the last instant's own count	0.2	0.28		exact, on READ (range)
+bits one pole can hold, if it may be any whole number up to all lines	30.82	26.18	bits	exact, on READ lines
+bits if every line could run either way, of N	7.6e-20	3.04e-21		exact, on READ lines
+links a pole is felt along, bits as strong as the hole's own	1.353	1.353		computed
+strength a join needs so that none of N slips, of what a bit has in the hole	62.89	62.89		computed
+bits of all hydrogen poles, water	2.457e+27	2.457e+27	bits	computed
+of them left once the rule two in, two out is used	1.097e+27	1.097e+27	bits	estimate (Pauling's count)
+stroke, s, N 2.5e28	2.74e-07 to 5.42e-07	0.000276 to 0.000551	s	exact law, READ lines
+stroke, lines, N 2.5e28	1.9e+09 to 9.6e+08	7.6e+07 to 3.8e+07		exact law, READ lines
+stroke, lanes, N 2.5e28	1.52e+10 to 7.68e+09	3.8e+08 to 1.9e+08		exact law, READ lines
+stroke, quanta, N 2.5e28	7.3e+27 to 7.3e+27	7.3e+27 to 7.3e+27		exact law, READ lines
+stroke, coulomb, N 2.5e28	3.9e+08 to 3.9e+08	3.9e+08 to 3.9e+08	C of each sign	exact law, READ lines
+stroke, ampere, N 2.5e28	1.42e+15 to 7.19e+14	1.42e+12 to 7.08e+11	A of each sign	exact law, READ lines
+stroke, joule, N 2.5e28	7.26e+18 to 7.26e+18	2.89e+17 to 2.89e+17	J	exact law, READ lines
+stroke, watt, N 2.5e28	2.65e+25 to 1.34e+25	1.05e+21 to 5.24e+20	W	exact law, READ lines
+stroke, newton, N 2.5e28	8.84e+16 to 4.47e+16	3.5e+12 to 1.75e+12	N	exact law, READ lines
+stroke, push, N 2.5e28	2.42e+10 to 2.42e+10	9.63e+08 to 9.63e+08	N s	exact law, READ lines
+stroke, heat, N 2.5e28	5.23 to 5.23	0.208 to 0.208	GeV	exact law, READ lines
+stroke, s, N 1.9e28	2.28e-07 to 4.52e-07	0.000229 to 0.000459	s	exact law, READ lines
+stroke, lines, N 1.9e28	1.58e+09 to 7.99e+08	6.33e+07 to 3.16e+07		exact law, READ lines
+stroke, lanes, N 1.9e28	1.27e+10 to 6.4e+09	3.16e+08 to 1.58e+08		exact law, READ lines
+stroke, quanta, N 1.9e28	5.55e+27 to 5.55e+27	5.55e+27 to 5.55e+27		exact law, READ lines
+stroke, coulomb, N 1.9e28	2.96e+08 to 2.96e+08	2.96e+08 to 2.96e+08	C of each sign	exact law, READ lines
+stroke, ampere, N 1.9e28	1.3e+15 to 6.56e+14	1.29e+12 to 6.46e+11	A of each sign	exact law, READ lines
+stroke, joule, N 1.9e28	6.05e+18 to 6.05e+18	2.41e+17 to 2.41e+17	J	exact law, READ lines
+stroke, watt, N 1.9e28	2.65e+25 to 1.34e+25	1.05e+21 to 5.24e+20	W	exact law, READ lines
+stroke, newton, N 1.9e28	8.84e+16 to 4.47e+16	3.5e+12 to 1.75e+12	N	exact law, READ lines
+stroke, push, N 1.9e28	2.02e+10 to 2.02e+10	8.02e+08 to 8.02e+08	N s	exact law, READ lines
+stroke, heat, N 1.9e28	5.73 to 5.73	0.228 to 0.228	GeV	exact law, READ lines
+stroke, s, N 5e27	9.37e-08 to 1.85e-07	9.42e-05 to 0.000188	s	exact law, READ lines
+stroke, lines, N 5e27	6.5e+08 to 3.28e+08	2.6e+07 to 1.3e+07		exact law, READ lines
+stroke, lanes, N 5e27	5.2e+09 to 2.63e+09	1.3e+08 to 6.5e+07		exact law, READ lines
+stroke, quanta, N 5e27	1.46e+27 to 1.46e+27	1.46e+27 to 1.46e+27		exact law, READ lines
+stroke, coulomb, N 5e27	7.8e+07 to 7.8e+07	7.8e+07 to 7.8e+07	C of each sign	exact law, READ lines
+stroke, ampere, N 5e27	8.33e+14 to 4.21e+14	8.28e+11 to 4.14e+11	A of each sign	exact law, READ lines
+stroke, joule, N 5e27	2.48e+18 to 2.48e+18	9.88e+16 to 9.88e+16	J	exact law, READ lines
+stroke, watt, N 5e27	2.65e+25 to 1.34e+25	1.05e+21 to 5.24e+20	W	exact law, READ lines
+stroke, newton, N 5e27	8.84e+16 to 4.47e+16	3.5e+12 to 1.75e+12	N	exact law, READ lines
+stroke, push, N 5e27	8.28e+09 to 8.28e+09	3.29e+08 to 3.29e+08	N s	exact law, READ lines
+stroke, heat, N 5e27	8.95 to 8.95	0.356 to 0.356	GeV	exact law, READ lines
+stroke with plus and minus by turns	3.87e-07 to 7.67e-07	0.00039 to 0.000779	s	deduced
+time within which both of a pair must cross	2.385e-06	9.538e-05	clocks	exact, odds
+charge over that stops a mean quantum	34.19	13.98	charges (hole; neck)	computed
+charge over, if the stream feels its own pull and is at rest with it	5.368	3.433	charges (hole; neck)	computed
+charge over in a clock, each made alone	2.747e+04	4344	charges	exact, odds
+glow in a write by electrons and muons alone	2.828	2.236	N	exact on the lanes' law
+its time	5.48e-07 to 1.08e-06	0.000436 to 0.000871	s	exact on the lanes' law
+energy it brings	0.9428	0.7454	E	exact on the lanes' law
+one pole sets all, the energy's limit	2.688e-25	6.76e-24	s	exact, on a recalled law
+all N in one file, a link a least length	4.658e-07	1.171e-05	s	exact, READ length
+a front half round the face	8.896e-26	2.237e-24	s	exact
+length of the file on a lane, quickest stroke	82.12	8.261e+04	m	exact law, READ lines
+light quanta given off by each charge, sped up alone	1.792	1.257		estimate, recalled law
+field at the edge	8.676e+27	5.488e+23	T	exact, READ lines
+the same as an energy	716.4	5.698	TeV	exact, READ lines
+next state on a line, over the stream's heat	1.937e+05	3.873e+04	times	exact
+push along a line that would drive the stroke	3.626	0.1442	GV	exact, one sign at a time
+energy a bit	1.813	0.0721	GeV	exact law
+push back, as a pace of 1 to 7 tonnes	3.5e+06 to 2.4e+07	1.4e+05 to 9.6e+05	m/s	exact law
+the stroke in beams of the big collider	2.017e+10	8.022e+08		recalled beam
+a body's rest energy	0.4084	10.27	E	exact
+energy asked, two acts; one act	1.471	1	E	exact law
+hole's bits shared with n at the end, two acts; one act	0.2929	1	N	exact, on the room
+life of a hole nobody feeds	2.91e-07 to 5.75e-07	0.000292 to 0.000585	s	exact law, READ lines
+share of N that a birth of one clock can put on the lines	2.193e-19	5.482e-21		computed
+each bit a line of its own, all one way	5.194e+30	5.41e+30	E	exact square, READ weight
+the same, in and out by turns	1.164e+17	1.213e+17	E	estimate
+chance stream levelled at the hole: charge over	4.5 to 2.8e+02	4.5 to 1.1e+02	charges	estimate
+share of it sent home by that	0.0014 to 0.089	0.0036 to 0.089		estimate
+aim a far writer needs along the line, from 10 T	5.541e-09	1.393e-07	rad	exact, recalled law
+where all else is turned back	1.386e-12	6.969e-12	m	exact, recalled law
+width of all lines in a magnet of 10 T	0.0008864	0.0001773	m	exact, READ lines
