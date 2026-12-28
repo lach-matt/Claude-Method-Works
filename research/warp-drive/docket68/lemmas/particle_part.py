@@ -54,6 +54,9 @@ hole feels -cB alone.  For the thickness and for any local energy cA = -cB and n
 at nu near 1 the second number, cA + cB from a tube S1 x R3, is not finished (work/cyl.py passes its first checks).
 Until it is, d is known to the size of the particles' share of the push, and Q11 also gives d = -0.1 and +0.3.
 
+[Item 823: at an ell below the largest, the part of our plane taken here as ell^(1/3) is the same at every ell, by
+659's law: own_part_823.py has the figures.  At the largest ell nothing changes.]
+
 python3 particle_part.py [--selftest | --mutants | --build NAME]
 """
 import json

@@ -15,6 +15,7 @@ and one worked the physics without seeing it. No register row changes.
 *[Item 684 (`OTHERSIDE-684.md`): if ℓ is below about 50 nanometres, a body's hole may need no magnetic charge at all,
 and then the question of whether the charges are README falls away for a person. That is an estimate, and it hangs on
 the sign of the known particles' part of our plane's gravity.]*
+*[Item 823: the 50 nanometres are 27, and 6 with 706's count of a body (`lemmas/own_part_823.py`).]*
 
 **In short.**
 - **Matter is anything with rest mass: anything that can stand still.** The README has none.

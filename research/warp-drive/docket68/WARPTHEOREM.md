@@ -1065,6 +1065,7 @@ our surface or our gravity, or at least no position n has to. No status moves.
   Your 671 stands: gravity passes, and it breathes.
 - **Nothing pulls a small hole off our plane then,** exactly. A little magnetism holds it: about 25,000 charges for a
   body and not 150 million, up to 2.5 million at worst. If ℓ is below about 50 nm it may need none (estimate).
+  *[Item 823: 27 nm, and 6 with 706's count of a body (`lemmas/own_part_823.py`).]*
 - **The register's own figures return:** G₅ = Gℓ, and ℓ from 0.667 nm to 10.6 μm, or to 8.8 with six copies.
 - **The rows** (`ROWS-684.md`): 83 stand, 10 need an argument, and 2 (B5a, B6) don't hold as worded.
 - **Position n is beyond a horizon of the bulk, or in a bulk of its own** (exact: no still bulk holds two universes that

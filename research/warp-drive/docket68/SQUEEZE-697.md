@@ -78,6 +78,9 @@ opening...such as with a horizon". The hole draws the first charge in by itself,
 These are for the largest ℓ. If ℓ is smaller the last line starts lower: at 2 tonnes for 1 micrometre, and at about a
 body for 50 nanometres. All of it is an estimate, on 684's figures. If the known particles' part of our plane's gravity
 is as bad as it can be, a body needs 2.5 million, and the last one 48,000 TeV.
+*[Item 823 (`lemmas/own_part_823.py`), a correction: our plane's own part of gravity was taken here to shrink with ℓ.
+By 659's law it is the same 15 Planck lengths at every ℓ. The 2 tonnes are 2.8, and the 50 nanometres are 27, or 6
+with 706's count of a body.]*
 
 **The large ones need theirs later (estimate).** Their hole holds itself until it has shrunk to 4.5 × 10³¹ bits. From
 there it needs charges, 110,000 at the most. **684 said that its end was cured without them, and that was wrong.** With

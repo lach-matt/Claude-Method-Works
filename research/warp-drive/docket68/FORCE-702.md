@@ -35,6 +35,9 @@ gravity. The tests allow it for a reach of 8 mm to 800 m. From 10⁸ m on they l
   a spin-0 carrier pushes the hole off (674, section 1).
 - Across the window for ℓ a body needs 3 × 10⁻⁸ at 10.6 μm, 1 × 10⁻⁸ at 1 μm, 2 × 10⁻¹⁰ at 50 nm, and nothing below
   about 46 nm, where 684 has the hole hold itself. The example needs 67 at the top of the window and 0.1 at the bottom.
+  *[Item 823 (`lemmas/own_part_823.py`), a correction: our plane's own part of gravity was taken here to shrink with
+  ℓ. By 659's law it is the same 15 Planck lengths at every ℓ. At 1 μm it is half as much again, at 50 nm some ten
+  times, and nothing below 27 nm and not 46, or below 6 with 706's count of a body.]*
 
 ## 2. How long the hole keeps the charge (computed)
 

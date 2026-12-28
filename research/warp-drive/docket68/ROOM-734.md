@@ -116,6 +116,8 @@ So the least that holds the hole is best for room and energy. More is best for t
 charge up to ℓ = 11 nm. With four times the room it does up to 43 nm. Between those two a wider hole saves the charges.
 **And one bad:** the example README's hole stays with one charge at the largest ℓ (it asks for 0.7). With the room it
 asks for 1.1 to 1.2, so a second one.
+*[Item 823 (`lemmas/own_part_823.py`), a correction: our plane's own part of gravity was taken here to shrink with ℓ.
+By 659's law it is the same 15 Planck lengths at every ℓ. Read 6 nm for 11, and 24 for 43.]*
 
 ## 5. Is the hole's room the right limit at all?
 

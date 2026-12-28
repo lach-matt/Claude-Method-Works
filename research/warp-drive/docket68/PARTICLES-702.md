@@ -132,6 +132,10 @@ more push than the field supplies.
 - Over the window for ℓ, at strength one, for d from its least to its most: 24,700 to 26,300 at 10.607 μm; 25,200 to
   26,800 at 8.24 μm; 31,000 to 32,300 at 1 μm; 45,500 to 46,400 at 50 nm; 87,900 to 88,400 at 0.667 nm.
 - A body's hole is held with nothing added below 45 to 46 nm, whatever d is in this range. 684 had about 50.
+  *[Item 823 (`lemmas/own_part_823.py`), a correction: our plane's own part of gravity was taken here to shrink with
+  ℓ. By 659's law it is the same 15 Planck lengths at every ℓ. At 10.607 μm nothing changes. Below that the charges
+  are more: with the bulk's bend counted a body of 2.5 × 10²⁸ bits asks for 15,800 at 8.24 μm, 22,400 at 1 μm, 31,000
+  at 121 nm, 34,600 at 50 nm, 30,000 at 10 nm, and none below 6 nm.]*
 - The example's hole is narrower than our plane is thick, so r_c is a rough guide there (672 K10).
 
 ## 8. What is assumed

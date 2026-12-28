@@ -13,7 +13,8 @@ a magnet's lines presses in 1.3e8 (679), and a hole takes in about 2e4 by itself
 takes one by itself, and the next always needs a push, charges_in.py.]  The bulk's own bend can hold a
 hole with nothing added: from 4e31 bits up at the largest ell, and a body's if ell is below 50 nm or so, unless the
 particles' part is bad (A10, a long extrapolation).  The example README goes from just short to level at the board's
-8.24 um, and holds at any smaller ell (A8).
+8.24 um, and holds at any smaller ell (A8).  [Item 823: A10 lets our plane's part shrink as ell^(1/3); by 659's law
+it doesn't.  Read 27 nm for 50, and 6 with 706's count of a body: own_part_823.py.]
 
 AGENT: a check in this session that had not seen these results found the same nothing for the pull, 4/15, 12 pi/5, the
 same push from the thickness and 1.9e4 steps.  Two more found A10 while reading the register's rows.

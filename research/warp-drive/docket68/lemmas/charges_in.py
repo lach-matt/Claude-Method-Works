@@ -32,6 +32,9 @@ WHAT THIS IS NOT.  The charges in the hole are too few to change its shape.  The
 as its hole, so I4 and I8 are a guide there and no more.  I4 stands on 684's A4 and A5, which take our plane as thin.
 How the pairs are made, and how the aim is taken, are not worked here.
 
+[Item 823: at an ell below the largest, the part of our plane taken here as ell^(1/3) is the same at every ell, by
+659's law: own_part_823.py has the figures.  At the largest ell nothing changes.]
+
 python3 charges_in.py [--selftest | --mutants]
 """
 import math

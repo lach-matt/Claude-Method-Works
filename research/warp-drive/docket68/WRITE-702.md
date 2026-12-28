@@ -29,6 +29,8 @@ README's write, worked again with nothing that has rest mass going in (680, sect
 
 In each pair the first figure is a bath of light from all sides. The second lets nothing of the README bounce off the
 hole. Above about 50 nm a body's hole needs charges to stay (684), so the fifth row is there for comparison.
+*[Item 823: above 27 nm, or 6 with 706's count of a body (`lemmas/own_part_823.py`). So the row at 50 nm wants charges
+too.]*
 
 ## 2. What the write is, and which flow has to be massless
 

@@ -132,6 +132,7 @@ Heat, an empty sky and friction have an arrow. That is why the (b) ones fail.
   worked). But one face has no inside, so there a charge that falls in comes out at n, against your rule (deduced).
 - **Ways round it:** ℓ below some 50 nm, where the bulk's own bend holds a body's mouth (READ, 684). Or lines through
   both mouths from the start, for then theirs shows as many as ours (exact, 728).
+  *[Item 823: below 6 nm for a body by 706's count (`lemmas/own_part_823.py`).]*
 - **Such threads meet four wants at once** (deduced). They hold both mouths on their planes, give charge a way out with
   no hill (751) and cross the turn unkicked (755). 15,800 is under the 41,000 where a second face might come first (755).
   *Against it:* nothing known puts them there from the start, and they don't steer the mouth along its plane.

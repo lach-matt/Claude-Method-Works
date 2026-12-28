@@ -137,6 +137,9 @@ bulk's bend pulls a hole back to the middle, more weakly the smaller it is.
   by then, 110,000 at the most, and there is time to put them in.]*
 - **If ℓ is below about 50 nanometres, it holds a body's.** Then no magnetic charge is needed at all, and the question
   I put to you at 680 falls away for a person.
+  *[Item 823 (`lemmas/own_part_823.py`), a correction: our plane's own part of gravity was taken here to shrink with
+  ℓ. By 659's law it is the same 15 Planck lengths at every ℓ. So the 50 nanometres are 27, and with 706's count of a
+  body 6 (5 to 10, as well as the bend is known).]*
 - Both fail if the known particles' part is as bad as it can be. Its sign isn't known.
 
 **The two sides have to be very even.** With 30,000 charges they may differ by one part in 10¹², with a million by one
