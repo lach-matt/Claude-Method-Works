@@ -22,11 +22,13 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  plane's tension (B6').  Static: at one N a spinning hole carries more energy, 1.021 to 4.061 E at a/R
                  = 0.25 to 2, without bound, and the static hole is unique (Gibbons-Ida-Shiromizu, READ; scope C1).
                  At the small end r_h = (2 N ln2/pi^2)^(1/3) l5 and E = 3 pi c^4 r_h^2/(8 G5), so r_h goes as
-                 ell^(1/3) and E as ell^(-1/3).  ell is not yet fixed (380); it lies between the Higgs tie's bound
-                 and the window's top, the largest observation allows: ell_H = 0.667 nm <= ell <= 10.607 um, ell_H
-                 the Higgs tie at one edition, PDG 2026 (m_H 125.13, m_t 172.60, m_W 80.362 GeV, alpha_s 0.1180),
-                 known only to its band: 0.017 to 14 nm across alpha_s's 1 sigma, 0.035 to 8.8 nm across m_t's
-                 (restated at 620, M-FLOOR-EDITION; it read 0.611 nm at 539's inputs of three epochs); the top Tan
+                 ell^(1/3) and E as ell^(-1/3).  ell is not yet fixed (380); the window is a top only,
+                 the largest observation allows: ell <= 10.607 um (restated at 898, M-WINDOW-TOP-ONLY: it had a lower
+                 end, ell_H = 0.667 nm, the Higgs tie at one edition, PDG 2026 (m_H 125.13, m_t 172.60, m_W 80.362 GeV,
+                 alpha_s 0.1180), its band 0.017 to 14 nm across alpha_s's 1 sigma, 0.035 to 8.8 nm across m_t's
+                 (620, M-FLOOR-EDITION; 0.611 nm at 539's inputs of three epochs); it no longer holds, for our plane's
+                 own thickness ends that sum 4.5 to 5.2 powers of ten too early; the figures at ell_H are kept as
+                 those of one example); the top Tan
                  et al. 2020's 68 % bound at k = 3, |beta_3| <= 7.5e-5, through Maartens-Koyama (41) (restated at
                  624, M-TOP-HUST; 13.964 um at Adelberger et al. 2007's 1.3e-4, kept on record as superseded).  At
                  the example README: 4.06417e-22 m and 3.53036e10 J at ell_H (r_h/ell = 6.1e-13); 9.07553e-21 m and
@@ -193,7 +195,7 @@ added: G0s (the small end's uniqueness), GMID (the family through the middle), I
 information over the life, COMPUTED-THEORIZED), O3gs and O3g (our face under every gravitational perturbation), Z3q
 (the negative's place on QB), Z3d (the measured dark energy), SETTLEs (COMPUTED-THEORIZED) and SETTLE (the formed hole
 settles); G1, G3, O3s, O3, Z3bs, Z3b and Z3c strengthened, none narrowed.  The fifteen rows resting on QB, and Z3q,
-labelled PROVED on QB (M).  The SI figures name their ell: ell_H <= ell <= 13.964 um, the figures at both ends and
+labelled PROVED on QB (M).  The SI figures name their ell: ell_H <= ell <= 13.964 um (since 898 ell <= 10.607 um only), the figures at both ends and
 the dark-energy tie (ell_si; M: 'address and correct this').  Every row carries one current-basis line (M: 'yes').
 541's corrections D1-D5 applied (M: 'approved').  93 rows: 65 PROVED, 16 PROVED on QB, 6 DEFINITION, 6
 COMPUTED-THEORIZED (BOUNCE-RESEARCH 66).]
@@ -1976,7 +1978,8 @@ GROW_542 = {
 NOTE_542_GROW = ("  [Item 542, M-WEAK-STRENGTHEN] Strengthened, not narrowed: the claim now carries what its new "
                  "support lemma gives (named in it); the name read before '%s'")
 NOTE_542_ELL = ("  [Item 542, M-ELL-SI] At the small end r_h goes as ell^(1/3) and E as ell^(-1/3); the figures quoted "
-                "are at the window's top, 10.607 um, one end of ell_H = 0.667 nm <= ell <= 10.607 um: 1.02198e-20 m "
+                "are at the window's top, ell <= 10.607 um (898: a top only; ell_H = 0.667 nm, the Higgs tie, was its "
+                "lower end and is one example now): 1.02198e-20 m "
                 "and 1.40394e9 J there, 9.07553e-21 m and 1.58096e9 J at the dark-energy tie, 4.06417e-22 m and "
                 "3.53036e10 J at ell_H (ell_si L1-L4; ell_H at one edition, PDG 2026, with its band, 620; the top Tan "
                 "et al. 2020's, 624).  The large end is free of ell")

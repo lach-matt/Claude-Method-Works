@@ -36,11 +36,13 @@ far apart the planes are and how many lines hold it count too. The words are M's
     above that N, up to the Earth's crossover N* = 1.3651 × 10⁶⁶, the largest corridor the theorem must prove (372).
   - ℓ is set by our plane's tension (B6').
   - At the small end r_h = (2N ln2/π²)^(1/3) l₅ and **E = 3πc⁴r_h²/(8G₅)**, so r_h goes as ℓ^(1/3) and E as ℓ^(-1/3).
-    ℓ is not yet fixed (380). It lies between the Higgs tie's bound and the window's top, the largest observation
-    allows: ℓ_H = 0.667 nm ≤ ℓ ≤ 10.607 μm. ℓ_H is the Higgs tie at one edition, PDG 2026 (m_H 125.13, m_t 172.60,
-    m_W 80.362 GeV, α_s 0.1180), known only to its band: 0.017 to 14 nm across α_s's 1σ, 0.035 to 8.8 nm across m_t's.
-    The top is Tan et al. 2020's 68 % bound on a power law at k = 3, |β₃| ≤ 7.5e-5 (HUST), through Maartens–Koyama
-    eq. (41). At the example README:
+    ℓ is not yet fixed (380). The window is a top only: **ℓ ≤ 10.607 μm,** the largest observation allows. It is Tan et
+    al. 2020's 68 % bound on a power law at k = 3, |β₃| ≤ 7.5e-5 (HUST), through Maartens–Koyama eq. (41). *[Item 898, on
+    your yes: the window had a lower end too, ℓ_H = 0.667 nm, which came from the Higgs (the tie at one edition, PDG
+    2026: m_H 125.13, m_t 172.60, m_W 80.362 GeV, α_s 0.1180; its band 0.017 to 14 nm across α_s's 1σ, 0.035 to 8.8 nm
+    across m_t's). It no longer holds: our plane's own thickness ends that sum 4.5 to 5.2 powers of ten before it gets
+    there (`CHECK-ELL-A-890.md`, 2). Nothing measured gives a lower end (`ELL-JOINT-890.md`). The figures at ℓ_H below,
+    and everywhere in the record, are those of one example.]* At the example README:
     - **4.06417e-22 m and 3.53036e10 J** at ℓ_H (r_h/ℓ = 6.1e-13);
     - **9.07553e-21 m and 1.58096e9 J** at the dark-energy tie, 7.43 μm at the dark dimension's Casimir coefficient
       λ_C = (3ζ(5)/(2π)⁶)^(1/4) = 0.0843 (`ell_de.py` D3);
