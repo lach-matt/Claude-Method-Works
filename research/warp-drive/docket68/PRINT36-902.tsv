@@ -1,0 +1,71 @@
+work	who	where	what it says	bears on	READ or abstract only	section
+1102.0440	Casini, Huerta, Myers 2011	p. 6 (half space); p. 7 to 9 (ball); p. 19	flat space, vacuum: a half shares by the boost, any quantum theory; a ball only if the theory has no scale; in a bent bulk the ball is a hole's face, T = 1/(2 pi R)	E	READ	1
+hep-th/9905178	Buchholz, Florig, Summers 1999	p. 1, 2, 5	bent bulk of n >= 3 directions, moves SO(2, n-1): a vacuum that gives no work is warm, 1/(2 pi), along each boost; model independent; the only such state	E	READ	1
+hep-th/0111255	Bros, Epstein, Moschella 2002	p. 1, 3, 4, 28, 29 (Theorem 7.1), 34	the same for interacting fields, bulk of d directions; only tracks accelerated above 1/l are warm; a flat plane in the bulk carries a good flat field	E	READ	1
+gr-qc/9803036	Borchers, Buchholz 1998	eq. 3.4, 3.5	the outward bent space, any size: vacuum warm along each cut's boost, one warmth	E	READ	1
+2603.26390	Morinelli, Neeb, Olafsson 2026 (v2, 18 Dec 2026)	p. 3, 5; Theorem 3.10 (p. 22), Remarks 3.12 (p. 24), 3.14; Tables 1, 2 (p. 47, 48)	sharing by a move, proved from order, sameness, positive energy, twisted independence, for a list of sets of moves; so(2,7) and sp(8,R) are both on the list	E, O	READ	1, 6
+2511.09360	Neeb 2025	sect. 3.1 (eq. 63 to 66, Def. 11); part on Mp(2n,R)	a cut is where a move runs forward in time; the springs' moves treated the same way	E, O	READ	1, 6
+1309.4523	Jensen, O'Bannon 2013	sect. 2, eq. 2.7 to 2.11	with a flat wall or plane in a space without a scale: ball round a spot of the plane still shares by its boost	E	READ	1
+2512.04659	2025	abstract	massive field on a half line with a wall, by computer	E	abstract only	1
+2306.00057	Joshi and others 2023	results, fig. 1, 2	51 ions, pieces up to 20: hottest at the cut, cooler with the distance, as the theorem says; flat in stirred states	E	READ	1
+2307.06251	Redon and others 2024	main text; also s41467-024-54085-5, eq. 6	cold dysprosium: the cut's own law built and compared; fidelity 98(1) % from an extract of the printed form	E	READ	1
+s41467-025-60177-7	Mueller and others 2025	extract	ions: a warmth-by-distance form used as a trial form	E	abstract only	1
+2403.18937	Sorce 2024	sect. 3.1 (Theorem 3.1, eq. 32), 3.2	if sharing is a motion from spot to spot at all, it is a move that keeps light's paths, and runs forward; most spaces have none	E	READ	0, 1
+2502.02633	Caminiti, Capeccia, Ciambelli, Myers 2025	eq. 8; sect. 5	most cuts, even in the vacuum, share by no motion; near the cut it always looks like a boost	E	READ	0, 1
+2501.02998	Lu, Wang 2025	abstract; eq. 6, 52	bend the cut: straight, always a move; squared, only for weightless fields; cubed and on, never	E, N	READ	0
+2611.21739	2026	abstract; fig. 1, 3	a field with weight, a finite piece: no motion, it spreads	E	READ	0
+2612.09766	Abate, Casini, Huerta, Martinek 2026	abstract; eq. 1.1, 2.26 to 2.30	light and a ball: a move only in four directions; else an extra part that goes as (d - 4)	E	READ	0
+2205.06037	Morinelli, Neeb 2022	introduction; eq. 3.17	worked examples in which the 36's like doesn't rule the sharing though all other rules hold	E	READ	0
+2607.20678	2026	abstract	one-moment motions are few	E	abstract only	0
+1606.03307	de Boer, Haehl, Heller, Myers 2016	eq. 7 to 20, 47	space of all balls = SO(2,d)/(SO(1,d-1) x SO(1,1)), 2d numbers, ruler of signs (d, d); small changes of sharing run as a wave in it	N, O	READ	2
+2305.16384	Czech, de Boer, Espindola, Najian, van der Heijden, Zukowski 2023	sect. 4.2.2, eq. 147 to 153	the turn that sharing gets round a loop is made by the sharing's own move; it pairs the directions of the space of cuts; any d	O	READ	2
+2003.12252	Huang, Ma 2020	eq. 31 to 50	turn of sharing = bend of the space of cuts, any d	N, O	READ	2
+1712.07123	Czech, Lamprou, McCandlish, Sully 2017	abstract	the first: sharing carried about	N, O	abstract only	2
+1807.04276	Czech, Lamprou, Susskind 2018	sect. 5, eq. 5.10	in a bent bulk the turn comes from the bulk's bend, one turn for the whole cut. Its section 3: closed here	N, O	READ	2
+1903.04493	Czech, de Boer, Ge, Lamprou 2019	eq. 3.13 to 3.19; sect. 3.4	the turn is the bulk's bend near the cut, if that bend is large beside the cut's own	N, O	READ	2
+2211.15684	Chen, Czech, de Boer, Lamprou, Wang 2022	introduction, eq. 1, 2; eq. 19, 54, 64	sharing's own carrying and the plain one along a bulk track together lead with no turn left over: "GPS-like"; bulk of three	N, O	READ	2
+2406.05176	2024	abstract	the same with islands	N	abstract only	2
+2505.04682	de Boer, Najian, van der Heijden, Zukowski 2025	eq. 150, 151, 181	sharing's turn at nought means shifts and boosts as in flat space	O	READ	2
+2612.15705	Chen, Czech, Espindola, Zhang 2026	abstract; part 1	a space of cuts for a hole with two sides	N	READ	2
+2202.11717	Banerjee, Dorband, Erdmenger, Meyer, Weigel 2022	sect. 3; conclusion	two sides that share have a phase that one alone has not: the pair can't be split	E	READ	2
+2611.07600	2026	abstract; fig. 4	turn of mixed states measured on a light chip; not of a cut in space	N	READ	2
+1810.05151	Chapman and others 2018	eq. 123 to 132; appendix F named	quiet states: the way from rest is one steady move, proved for any number of pairs, for one cost	N	READ	3
+2610.18827	Mishra, Wilde 2026	sect. 4.2, Theorems 4.3, 4.5	shortest ways between tables of spreads stay allowed; nearest state that shares nothing is one and only	N, E	READ	3
+2104.03332	Eisert 2021	Theorem 1, eq. 20 to 23	sharing made is a floor under the length of the way, for quiet states too	N, O	READ	3
+2609.17574	Kerskens 2026	Theorem 6.4, eq. 44	no fixed cost of moves gives the ruler of the states	N	READ	3
+2606.02817	Rios Ribeiro, Trancanelli 2026	eq. 2.35; sect. 2	cost factors put in by hand, and the shortest ways shift with them	N	READ	3
+2609.20987	Liu, Zheng 2026	Theorem 1.1, Lemma 2.12	all factors alike: the only ruler that all moves keep	N	READ	3
+1710.03145	Buchmann, Moelmer, Petrosyan 2017	eq. 2, 25	the chain's few joint pushes build every move of the table's kind	N	READ	3
+1409.3204	Brody, Meier 2014	eq. 1, 15	"navigation" in print: least time to a move with a wind that can't be stilled	N	READ	3
+2201.03583	Bose, Mazumdar, Schut, Toros 2022	eq. 23, 40; end	time x time, time x way, way x way: each makes two bodies share if the field is quantum	E	READ	4
+2606.31678	Wakakuwa and others 2026	eq. 31, 32	dragging: 4 pi G J m/(hbar R c^2)	E	READ	4
+2606.09991	Biswas, Bose, Mazumdar, Toros 2026	abstract; conclusion	a weight and light share as light bends	E	READ	4
+2606.12901	Trenggana, Zen 2026	conclusion	waves: share about 1e-55, after a delay	E	READ	4
+2605.00749	Zhong, Sui, Yang 2026	eq. 5 to 7, 40	a bent depth adds 2 l^2/(3 r^2) to the pull and three times that to the share's phase	E	READ	4
+2611.21546	Panwar, Chaturvedi 2026	eq. 1, 2, 4; Theorem S1	most shared pairs a second that the still pull can make, proved	E	READ	4
+2610.07422	Bose and others 2026	abstract; eq. 1, 8	what an experiment needs: 1e-15 to 1e-14 kg, 30 to 50 um, 0.1 to 1 s	E	READ	4
+s42005-026-02514-w	Agafonova and others 2026	extract	1 mg on a thread cooled to 240 uK, purity 1.4e-6	E	abstract only	4
+physics.aps.org v19/18	Ball 2026	extract	"more than ten years"	E	abstract only	4
+2510.19714	Aziz, Howl 2025	sect. 4, 5; eq. 5, 85	gravity as a plain field, with matter as a field: two bodies share	E	READ	4
+2510.19969	a group in Oxford 2025	eq. 1, 2	against it: a direct tie was put in	E	READ	4
+2511.02683	2025, new form Sept 2026	abstract; Theorem 1; summary	which field carries the share depends on marks	E	READ	0, 4
+2611.38148	Braccini, Panella, Serafini, Bose, Oppenheim 2026	abstract; Corollaries 1, 2 (eq. 22)	a plain gravity can't make bodies share that a plane can part, unless its pull is weaker by 84 %	E	READ	4
+2612.39828	Layton, Panella 2026	eq. 17 to 24	a plain gravity can for plates that interleave	E	READ	4
+2511.19242	2025	abstract	against 2510.19714	E	abstract only	4
+2606.09969	Benakli 2026	abstract; sect. IX	between two planes: closed here	E	READ	4
+2104.14942	Colas, Grain, Vennin 2021	after eq. 2.6; 3.11 to 3.13	two pairs: ten moves, four mix them, and only they	E	READ	5
+quant-ph/0206171	Wolf, Eisert, Plenio 2002	Proposition 1, eq. 4	joint turns share only from an uneven start: the two least spreads multiplied below 1	E	READ	5
+quant-ph/0209026	Botero, Reznik 2002	Theorem 1, eq. 2, 3	two against two: at most two shared couples, each with one number	E	READ	5
+quant-ph/0204052	Eisert, Scheel, Plenio 2002	Theorem	by moves of this kind on each side a weak share can't be made a strong one	E	READ	5
+quant-ph/0109047	Bartlett, Sanders, Braunstein, Nemoto 2001	Theorem 2	all these moves can be followed by a plain computer	E, N	READ	5
+quant-ph/9810082	Lloyd, Braunstein 1998	text round H^2	one move of higher order added gives them all	N	READ	5
+quant-ph/0009118	Werner, Wolf 2000	abstract; sect. IV, eq. 9	two against two is the first place where a share can hide	E	READ	5
+1710.08244	Sorokin, Tsulaia 2017	eq. 2.8, 2.34 to 2.39	sp(8): 10 shifts, 16, 10, on a room of ten: our four and six more; all weightless fields of all own turnings	N, O	READ	5, 6
+1607.05785	Baskal, Kim, Noz 2016	eq. 38 to 42, 94 to 97	two pairs' ten moves are those of three ways and two times (Dirac 1963); a boost there is the squeeze that shares	O	READ	6
+2311.04281	Engelhardt, Liu 2023	introduction, fig. 1; items I, II	sharing with no way between: below a certain warmth the two sides share and are parted	E	READ	0
+2607.09823	Jaksland 2026	sect. 8	more than sharing is needed for bend, for gravity's law, and for a way	E	READ	0
+2403.17483	Myers, Ruan, Ugajin 2024	part on phases; eq. 80, 102 to 104	two universes on planes that share: joined by a bridge only above a certain warmth; bulk of three	E	READ	0, 2
+2504.21856	Geng, Randall 2025	abstract; eq. 5.24	two planes in a bent bulk can share more by the way through it	E	READ	0, 2
+2609.28621	Perche, Ribes-Metidieri 2026	fig. 2, 4	vacuum, two balls apart: share falls exponentially; 2.2e-3 at a gap of half a radius	E	READ	0
+2206.10780	Chandrasekaran, Longo, Penington, Witten 2022	introduction	with gravity on, in a closed universe the moves change nothing: they are bookkeeping; one needs somebody's clock	E, N	READ	0
+2611.21750	2026	abstract; end	what a warm state's partner is: cases	E	READ	2

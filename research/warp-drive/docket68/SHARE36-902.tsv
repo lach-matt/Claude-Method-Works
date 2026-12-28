@@ -1,0 +1,29 @@
+what	smallest l (or first)	largest l (or second)	unit	how sure
+two of 70 kg, a metre apart: their time to fall together	1.035e+04	1.035e+04	s	exact law
+  shared by then, cold and left alone	1.337	1.337	bit, one couple	computed
+README and README at the planes' gap, 1.2; 2.0 r: time to fall together	0.8314	2.309	clocks	computed
+  two single lanes there, in one clock	5.68e-54	9.844e-56	bits	estimate
+two READMEs' energies kept at the gap for the whole write: bits by their pull	9.986e+04	9.986e+04	bits	estimate
+a trade over a step of 1: bits made; asked, log2 d	1	1	bits	exact
+a trade over a step of 2: bits made; asked, log2 d	1.5	1.585	bits	exact
+a trade over a step of 3: bits made; asked, log2 d	1.811	2	bits	exact
+a trade over a step of 10: bits made; asked, log2 d	2.706	3.459	bits	exact
+a trade over a step of 100: bits made; asked, log2 d	4.369	6.658	bits	exact
+one lane, one clock: net crossing k	5e-21	1.5e-22	-	estimate of its spread
+  bits it makes between ours and outside	3.408e-39	3.295e-42	bits	exact on k
+all lanes, each a clock	6.948e-12	6.717e-15	bits	the same
+  the write asks for more, times	3.598e+39	3.722e+42		the same
+k that a lane needs, over three couples; over one	6.241	1808	-	exact
+a lane would have to stay in the crossing, clocks	1.248e+21	4.161e+22	clocks	exact on k
+  that is	3.535e-05	0.02963	s	the same
+if every lane stayed for the whole write	4.849e+25	6.616e+25	bits	the same
+most bits in one couple of amounts, the whole README's action in it for the whole write	156.3	161.6	bits	computed
+  couples of amounts that the write then needs at least	1.6e+26	1.547e+26		computed
+table's moves, two pairs against two: directions that share from rest; from some state	8	16	of 36	exact
+gravity's parts, ours against outside: from rest; from some state	16	16	of 36	exact
+ceiling, two of 70 kg a metre apart, each free in 0.3 m	1.668e+27	1.668e+27	bits a second	READ law, computed
+ceiling, all lanes crossing, a clock each	3.898e+07	1.17e+06	bits	the same
+  the write asks for more, times	6.413e+20	2.138e+22		the same
+ceiling, if all lanes stayed for the whole write	3.772e+26	4.526e+26	bits	the same
+ceiling, README against README at the gap 1.2; 2.0 r: bits a clock	1.01e+27	2.472e+26	bits	estimate
+  clocks for all N at that ceiling	24.76	101.1	clocks	estimate
