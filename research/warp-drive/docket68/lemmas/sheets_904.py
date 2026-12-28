@@ -311,7 +311,7 @@ def s8():
         dif = max(abs(cross[i, j] - want[i, j]) for i in range(n) for j in range(n))
         ok = ok and sym < 1e-30 and dif < 1e-20 and min(mp.eigsy((push + push.T) / 2, eigvals_only=True)[i] for i in
                                                         range(n)) < 0 < -max(mp.eigsy((push + push.T) / 2,
-                                                                                      eigvals_only=True)) + mp.mpf("1e-30")
+                                                            eigvals_only=True)) + mp.mpf("1e-30")
     mp.mp.dps = 15
     return bool(ok)
 
@@ -319,7 +319,8 @@ def s8():
 def s9():
     """by hand, tried on a grid: the hold between.  (1 - 3/(2 k ell)) W0^2 <= W^2 <= (1 + 15/(4 k^2 ell^2))
     W0^2, W0 the level
-    depth, ruled exactly by the boost.  Reason: psi(0)^2 <= |psi| |psi'| <= (|psi'|^2 + k^2 |psi|^2)/2k.  One plane or two"""
+    depth, ruled exactly by the boost.  Reason: psi(0)^2 <= |psi| |psi'| <= (|psi'|^2 + k^2 |psi|^2)/2k. 
+    One plane or two"""
     ok = True
     for kl in (4.0, 10.0, 100.0):
         for d in (None, 0.7):
@@ -472,7 +473,8 @@ def s16():
 def s17():
     """exact counts: waves down the depth in eight: 20 = 5 (ours by ours) + 9 (ours by wall) + 5 (wall by wall)
     + 1; held at the
-    walls: just the five.  The face of a cut across the depth holds six sizes, ours 3 and walls' 3; no other of the 36 moves its
+    walls: just the five.  The face of a cut across the depth holds six sizes, ours 3 and walls' 3;
+    no other of the 36 moves its
     size at first order"""
     n, w = 3, 3
     kinds = (n * (n + 1) // 2 - 1, n * w, w * (w + 1) // 2 - 1, 1)
