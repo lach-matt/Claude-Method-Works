@@ -331,7 +331,7 @@ M830f	S12.N5	Out on their side	All of it goes to n, and none of it home. As ligh
 M830f	S12.N6	Out on their side	Nothing stays behind: what is left in the hole when the first plane comes off gets to n as well. By itself it falls to the plane that still holds, and that is ours if all of E runs to n.		holds		holds	holds	holds	silent	holds	silent	4		
 M830f	S12.N7	Out on their side	Its energy stays with its order until all of it is out: so many bits have room in so small a place only with all of E.		clash		silent	silent	clash	clash	clash	silent	3		
 M830f	S13.N1	The shutting	All of the README is over.		holds		holds	holds	holds	holds	holds	silent	5		
-M830f	S13.N2	The shutting	The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.		clash		clash	clash	clash	silent	clash	silent	4		
+M830f	S13.N2	The shutting	The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.		open	an amount: shuts	silent	silent	open	silent	open	silent	2		
 M830f	S13.N3	The shutting	The middle is empty, as in all the runs.		holds		holds	holds	holds	silent	holds	silent	4		
 M830f	S13.N4	The shutting	If a hole is still there, something ends it and gives its energy to n.		holds		holds	holds	holds	silent	holds	silent	4		
 M830f	S14.N1	What is left	No hole is left.		holds		holds	holds	holds	silent	holds	silent	4		

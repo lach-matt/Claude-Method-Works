@@ -1,5 +1,5 @@
 {
-"md5": "41433ffd3ae94af2f3de5cfd2f0a02a3",
+"md5": "72112b28a84a289ae0cb753b5223caf2",
 "rows": [
 {
 "shape": "M830",
@@ -7185,17 +7185,19 @@
 "words": "The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.",
 "expr": "shuts",
 "read_off": false,
-"z3": "clash",
-"owes": [],
+"z3": "open",
+"owes": [
+"an amount: shuts"
+],
 "got": {
-"order": "clash",
-"algebra": "clash",
-"geometry": "clash",
+"order": "silent",
+"algebra": "silent",
+"geometry": "open",
 "information": "silent",
-"statistics": "clash",
+"statistics": "open",
 "Lean": "silent"
 },
-"spoke": 4,
+"spoke": 2,
 "differ": [],
 "lacks": {}
 },
@@ -18842,7 +18844,7 @@
 "S10.N5": "none"
 }
 },
-"seconds": 46,
+"seconds": 49,
 "main": "M830",
 "chain": [
 "S00",
@@ -18863,31 +18865,34 @@
 "S17"
 ],
 "needed": {
-"S06.N3": [
-"S00"
-],
-"S17.N3": [
-"S00"
-],
 "S14.N2": [
 "S00",
 "S07"
 ],
-"S01.N1": [
+"S17.N3": [
 "S00"
-],
-"S11.N3": [
-"S00"
-],
-"S12.N4": [
-"S00",
-"S11"
 ],
 "S02.N1": [
 "S00"
 ],
 "S05.N1": [
 "S00"
+],
+"S11.N3": [
+"S00"
+],
+"S01.N1": [
+"S00"
+],
+"S12.N4": [
+"S00",
+"S11"
+],
+"S06.N3": [
+"S00"
+],
+"S03.N1": [
+"S01"
 ],
 "S11.N8": [
 "S01",
@@ -18897,6 +18902,13 @@
 "S06",
 "S09",
 "S10"
+],
+"S15.N1": [
+"S01",
+"S03",
+"S09",
+"S10",
+"S12"
 ],
 "S17.N1": [
 "S01",
@@ -18908,16 +18920,6 @@
 "S16"
 ],
 "S06.N8": [
-"S01"
-],
-"S15.N1": [
-"S01",
-"S03",
-"S09",
-"S10",
-"S12"
-],
-"S03.N1": [
 "S01"
 ],
 "S17.N4": [

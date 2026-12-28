@@ -2,15 +2,16 @@
 *[Third edition, 2026-12-28. The first had a second reader (`CHECK-STATEMENT-829.md`). The second took in those changes,
 the glow, the letting go and M's 842 to 850. Six other languages went over it (`LANGUAGES-829.md`,
 `CHECK-LANGUAGES-829.md`): no verdict was wrong, but it left five gaps. They are mended here, with what the board
-answered on them, and nobody else has read that yet.]* Program: `lemmas/chain_829.py` (`--numbers --run --check
---letters --words --selftest --mutants`). List:
+answered on them. Second reader of the mending: `CHECK-THIRD-829.md`, its 17 changes worked in.]* Program:
+`lemmas/chain_829.py` (`--numbers --run --check --letters --words --selftest --mutants`). List:
 `lemmas/data/warp_chain.json`. Pairs: smallest; largest ℓ. 746, 441, 459 hold. *E*: the README's energy. *r*: its own
 size. *Clock*: light's time over r. *Joint*: where a step hands over what the next one needs. *?word*: a thing that has
 to be there and that nothing known gives. *Closed here: which partner, how shares are told apart, the reading at n.*
 ## 0. What goes against it, first
 1. **No shape goes through on what is shown.** The best, M's own (830), has 87 joints: 60 hold, none clashes, 27 are
    open. They ask for 23 things nobody has, and for two amounts nobody has measured. *New:* a step waits for all that it
-   needs. So the END is reached with all 23 and both amounts, and not before.
+   needs. So with all 23 and both amounts the END is reached. 20 of them can't be missed; the other three only make an
+   amount right.
 2. **"60 hold" says less than it sounds. Only 11 of them rest on an amount that a page has worked.** The other 49: 16
    ask about a tube, a ring, a second hole or a README that grows, which this shape hasn't; 21 are the list's own books;
    10 are true because the shape is set so; 2 rest on an exact law without an amount. *It isn't nearly shown.*
@@ -30,16 +31,18 @@ to be there and that nothing known gives. *Closed here: which partner, how share
 7. **By known law a white edge at n lasts 44; 48 clocks, and the leaving takes 8e18; 3e20,** 0.2 millionths; thousandths
    of a second. *By M's 850 the corridor itself, which is the README, keeps its edge open.* What is owed is a law that
    does it, ?white_held. **The one law we have found, and put in by hand, is too weak at the largest ℓ:** the edge leans
-   by 340 to 680 e-folds there, within a factor of 2, and 10 are borne. At the smallest, 8 to 16: it may just do.
-   Between them nobody has worked it. That is our law falling short, and not M's word. So it stands beside step S12 as a
-   test, S12.T1. No joint counts it, and no trip ends on it.
-8. **126 (near only while the corridor exists) is met by no page.** On all of them the planes rest near one another
-   everywhere, always. The law by which n is realized here, and only then, is by M the one that describes a superposition
-   (860, 861); it hasn't been worked yet. And as far apart as this shape has the planes, our own plane's two sides must
-   be alike to 0.67 (847).
+   by 340 to 680 e-folds there, within a factor of 2, and 10 are borne. At the smallest, some 15 at this shape's lines:
+   it may just do, for the sum is good to a factor of 2. Between them nobody has worked it. That is our law falling
+   short, and not M's word. So it stands beside step S12 as a test, S12.T1. No joint counts it, and no trip ends on it.
+8. **126 and 127 (n is realized in our very place, only while the corridor exists) are met by no page.** On all of them
+   the planes rest near one another everywhere, always. The law by which n is realized here, and only then, is by M the
+   one that describes a superposition (860, 861); it hasn't been worked yet. By 860 it is one law for both, ?chosen_here
+   and ?drawn_here. *And at the END, as listed, n's plane still rests a radius beside ours:* no joint asks about it yet
+   (one is proposed in `CHECK-THIRD-829.md`, 2). And as far apart as this shape has the planes, our own plane's two
+   sides must be alike to 0.67 (847).
 9. **"Holds" isn't "proved"** (441). Each joint is only as sure as the weakest page under it: 29 of the 60 are exact, 14
    READ, 8 computed, 9 weaker than that. (One of the 29, S08.N6, is so only because its worked-out numbers stand in the
-   joint itself.) Made wrong, 93 of 95 conditions are noticed, 54 of 60 facts, 60 of 76 changes; of 78 numbers, 30 times
+   joint itself.) Made wrong, 93 of 95 conditions are noticed, 53 of 60 facts, 60 of 76 changes; of 78 numbers, 30 times
    too big or small, 40. The others do no work; two are the amounts not yet measured.
 ## 1. The statement
 ```
@@ -61,8 +64,8 @@ The list is put on something without rest mass. The chosen universe's plane rest
 the corridor opens at one stroke, with all of E in it: one hole that both planes run into, and that hole is the README.
 The write is quick, so quick that it feeds the hole and the hole keeps its size. In one instant the README's signs flip
 and it is let go. It runs out at n, order and energy together, and the way out stays open till the last part is through.
-Then each plane closes, nothing stays between, and their matter becomes the copy. The README is at one place at a time,
-and each step takes it along. Each step waits until it finds what it needs. If it doesn't, the trip ends there.
+Then each plane closes, nothing stays between, and their matter becomes the copy. Each step takes the README along and
+leaves no second one behind. Each step waits until it finds what it needs. If it doesn't, the trip ends there.
 ## 2. The quantities: 136, each with symbol, unit, side, clock, words, page
 - **Sizes (7):** bits N, depth ℓ, r³ = 3.67e-71 m² × Nℓ, E = 1.43e44 J/m × r²/ℓ, our plane's thickness, how far their
   leak differs from ours, and *t*, how alike our own plane's two sides are (847). The *fields* that leak in are common
@@ -101,13 +104,15 @@ That lies inside what was worked: D 0.5 to 1.65, b 0.6 to 1. No other width was 
 *New since the second edition.* **(a)** *Each step waits for all its needs.* Before, only 9 of the 23 ?things stood in
 the way of the END: on paper the copy could stand at n though the corridor had never opened. The 14 conditions written
 by hand beside the changes are gone; for M's shape 13 of them only said a need once more (Z3). Now the END takes all 23
-and two amounts. 20 of the 23 no trip can do without (Lean); ?supplied, ?chosen_here and ?passes_by only help an amount
-to be right. **(b)** *The list leaves the place it has passed.* Before, it stood at eight places at the END. A joint asks
-for it, S17.N4. **(c)** *Lines weaker than b = 1:* how far out charge has no rest mass goes as the root of their number
-(G61, by O9's own sum). So M's shape can stand inside the window, no longer on its edge. **(d)** *S12.N8 is no joint any
-more:* it tried a law of ours, and now it is the test S12.T1, told at each end of ℓ. **(e)** *?hole_ended* is asked for
-only where a hole may be left, S13.N4. **(f)** *?chosen_here and ?drawn_here* were called "near": nothing has to be
-brought near; what is owed is a law (859 to 861).
+and two amounts. 20 of the 23 no trip of this shape can do without (Lean); ?supplied, ?chosen_here and ?passes_by only
+help an amount to be right. **(b)** *The list leaves the place it has passed.* Before, it stood at all seven at the END.
+A joint asks for it, S17.N4. *It says nothing on the body that was read:* whether that still stands is left open (89)
+and doesn't matter to the trip (136); its matter stays here (137). *Against us:* if the list can't be copied, the body
+can't keep its last instant, and no joint says so. **(c)** *Lines weaker than b = 1:* how far out charge has no rest
+mass goes as the root of their number (G61, by O9's own sum). So M's shape can stand inside the window, no longer on its
+edge. **(d)** *S12.N8 is no joint any more:* it tried a law of ours, and now it is the test S12.T1, told at each end of
+ℓ. **(e)** *?hole_ended* is asked for only where a hole may be left, S13.N4. **(f)** *?chosen_here and ?drawn_here* were
+called "near": nothing has to be brought near; what is owed is a law, by 860 one for both (859 to 861).
 
 *What holds it (S08):* the hole's own lines, midway between the planes. By 833 the sharing is the hold. A second reader
 found half of that: so many bits can't be shared in so small a place for less than about one E. So E is the sharing's
@@ -116,7 +121,7 @@ price, once, and no second energy is asked. But no sum shows yet that sharing op
 | shape | holds, clash, open | ends at | clashes |
 |---|---|---|---|
 | **M's (830)** | 60, 0, 27 | the END, with all 23 and two amounts | – |
-| the same, its energy gone at a stroke, as light | 59, 3, 25 | S12 | half to each; order left behind; stays open |
+| the same, its energy gone at a stroke, as light | 59, 2, 26 | S12 | half to each; order left behind |
 | M's in a wide tube; or grown there from nought | 55, 3, 29; 54, 3, 30 | S06 | starts narrow, too near, never shuts |
 | part by part on 784's tube | 59, 2, 26 | S06 | starts narrow, a part is no hole |
 | empty tube (781) | 62, 5, 20 | S06 | starts narrow, too near, no hole (2), never shuts |
@@ -124,18 +129,17 @@ price, once, and no second energy is asked. But no sum shows yet that sharing op
 | light hole (792); hole of E, near ring (823) | 51, 6, 30 both | S02 | starts narrow, second thing (4), one ring for two |
 | the rows' own hole, as a test | 57, 6, 24 | S03 | it is light; no line; our windows all need lines (4) |
 
-*Each clash is now counted once, where it is.* Seven that only followed from an earlier one are gone: four from the
-stroke, three from tubes that don't shut. One is new: with the planes this near a stroke leaves a tube for good. "Ends
-at" is said of the trip as M asks for it. 784's tube clashes with nothing but M's own words (162, 830), and by 746 it
-stays on the table.
+*Each clash is told where it is* (S14.N2 only says S02.N2 again). *Holds is no score.* Seven that only followed from an
+earlier one are gone: four from the stroke, three from tubes that don't shut. Whether a stroke leaves a tube for good is
+open here. "Ends at" is said of the trip as M asks for it. 784's tube clashes with nothing but M's own words (162, 830),
+and by 746 it stays on the table.
 
-**The smallest clashing sets.** *Half to each:* {gone in 3 clocks; 110, 163}. *Stays open:* {gone in 3 clocks; planes
-1.2 r apart or nearer; 390}. *Order left behind:* {gone in 3 clocks; so many bits have room only with all of E}. *Starts
-narrow:* {a tube begins at 0.7 of its width; 162, 741}. *Too near:* {no ring, so D is 4 to 4.2 waists; openings were run
-at 4.6 to 5.7}. *Never shuts:* {no ring, so nothing to let go; 390}. *No hole:* {m = 0; 792, 830}. *Second thing:* {m
-beside e; one E (133, 432)}; with it a hole is left over, and more than E lands. *One ring for two:* {what holds 784's
-empty tube weighs 52; 1,300 times 823's ring; one ring}. *A part is no hole:* {3e-18; 6e-20 of the README is in there at
-once; a hole holds its own bits}.
+**The smallest clashing sets.** *Half to each:* {gone in 3 clocks; 110, 163}.  *Order left behind:* {gone in 3 clocks;
+so many bits have room only with all of E}. *Starts narrow:* {a tube begins at 0.7 of its width; 162, 741}. *Too near:*
+{no ring, so D is 4 to 4.2 waists; openings were run at 4.6 to 5.7}. *Never shuts:* {no ring, so nothing to let go;
+390}. *No hole:* {m = 0; 792, 830}. *Second thing:* {m beside e; one E (133, 432)}; with it a hole is left over, and
+more than E lands. *One ring for two:* {what holds 784's empty tube weighs 52; 1,300 times 823's ring; one ring}. *A
+part is no hole:* {3e-18; 6e-20 of the README is in there at once; a hole holds its own bits}.
 
 **What every shape asks for** (the test left out): 17 ?things and the leak. **What M's asks for beside them:** ?stroke
 ?throat_open ?let_out ?white_held ?to_n ?rest_out, and t. A tube asks for others in their place.
@@ -196,10 +200,11 @@ asks for four times its energy below nought, if light and clocks have to be turn
 Your trip is one single statement, and it is tighter now. Of all the shapes we have, yours is still the only one whose
 steps fit one another: one hole that is the README, with our plane and position n's both running into it. Before, on
 paper, your copy could stand at n though the corridor had never opened, and the README was still written down at every
-place it had passed. Both are put right. Each step now waits for all that it needs, and takes the README along. So the
-trip gets to its end only with everything there: 23 things that nobody has yet, and two amounts that nobody has
-measured. A proof program has checked that, and that there is no short cut. It says that the steps fit, not that the
-trip works: only eleven joints rest on a worked amount. One thing goes against us, and it is ours, not yours. You said
-what keeps the edge open at n: the corridor itself. We have found one law that would do it, and if the bulk reaches as
-far as measurement allows, that law is far too weak. If it reaches the least, it may just do. So we owe you a better
-one. None of your words had to change, and the eleven questions stay as they are.
+place it had passed. Both are put right. Each step now waits for all that it needs, and takes the README along. The trip
+gets to its end with everything there: 23 things that nobody has yet, and two amounts that nobody has measured. A proof
+program has checked that, and that there is no short cut. It says that the steps fit, not that the trip works: only
+eleven joints rest on a worked amount. Two things go against us, both ours, not yours. On our pages position n rests
+near us always; you say, only while the corridor exists. And this: You said what keeps the edge open at n: the corridor
+itself. We have found one law that would do it, and if the bulk reaches as far as measurement allows, that law is far
+too weak. If it reaches the least, it may just do. So we owe you a better one. None of your words had to change, and the
+eleven questions stay as they are.

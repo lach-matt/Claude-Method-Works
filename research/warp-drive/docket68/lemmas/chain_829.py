@@ -22,7 +22,7 @@ This program knows nothing about the chain but what that file says.  It
 Words.  holds: NEED follows, and is no surer than the weakest fact it leans on (the least sure of a smallest set of
 facts that will do, sure ones taken first).  clash: NEED can't be met; a smallest set that clashes is named.  open:
 neither; then the ?things that would close it are named, or the letters it hangs on.  A joint is asked by itself: the
-steps before it are taken as gone through (else all would hang on S01), so each clash is counted once, where it is.  What
+steps before it are taken as gone through (else all would hang on S01), so each clash is told where it is.  What
 the whole owes is in --check's last lines.  It sees whether the steps fit as written.
 It can't see a step or a debt that nobody wrote down, nor how good a page is that a number was read from.
 exact: the logic, on the statement as written.  Not more: an estimate in the file stays one (M 441).
@@ -891,7 +891,7 @@ def selftest(chain, num):
     miss = [w for w in want if st[w[0]].judge(*where[w[1]])["verdict"] != "clash"]
     test("it can fail: clashes that are known are found", not miss, str(miss) if miss else
          ", ".join(" ".join(w) for w in want))
-    near = Statement(chain, num, "bits_body", {**chain["shapes"]["M830f"]["set"], "d": "1"})
+    near = Statement(chain, num, "bits_body", {**chain["shapes"]["M830f"]["set"], "d": "1", "b": "1.2"})
     test("a stroke with the planes near leaves a tube for good", near.judge(*where["S13.N2"])["verdict"] == "clash")
     far = Statement(chain, num, "bits_body", {**chain["shapes"]["M830f"]["set"], "d": "K_into"})
     test("and with the planes at the window's far edge it doesn't", far.judge(*where["S13.N2"])["verdict"] == "holds")

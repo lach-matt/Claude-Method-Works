@@ -222,11 +222,11 @@ open questions, the bulk's map out to its edges).**
 - **Position n is realized here (859 to 861).** No distance has to be crossed first (126, 127). You name the law: the
   one that describes a superposition. The hole's glow is no witness to it, for it is part of the corridor. First sums,
   to be worked when we go through the questions (858).
-- **The chain as one statement (829).** Sixteen steps, 87 joints: 60 hold, none clashes, 27 are
-  open. Only 11 of the 60 rest on an amount that has been worked. Each step waits for all that it needs, so the end
-  takes 23 things that nobody has and two amounts that nobody has measured. Six other languages agree at every joint
-  (`LANGUAGES-829.md`). The five other shapes clash at 3 to 6 joints (`STATEMENT-829.md`). What is
-  open is eleven questions, in the order of the trip (`QUESTIONS-828.md`).
+- **The chain as one statement (829).** Sixteen steps, 87 joints: 60 hold, none clashes, 27 are open. Only 11 of the 60
+  rest on an amount that has been worked. Each step waits for all that it needs. With 23 things that nobody has, and
+  two amounts that nobody has measured, the trip gets to its end; three of the 23 only make an amount right. Six other
+  languages agree at every joint (`LANGUAGES-829.md`, `CHECK-THIRD-829.md`). The five other shapes clash at 2 to 6
+  joints (`STATEMENT-829.md`). What is open is eleven questions, in the order of the trip (`QUESTIONS-828.md`).
 - **The bulk's map (838 to 840, 845 to 848, 851, 852, 856).** Out to its two edges. Summit or slope is one scale, how
   alike our plane's two sides are; the one hole needs 0.48, 0.67 or 0.91 of it, by the planes' distance. A universe is
   where the chance is best (`EDGES-845.md`, `SLOPE-839.md`, `CHECK-SLOPE-839.md`, `CHANCE-852.md`).

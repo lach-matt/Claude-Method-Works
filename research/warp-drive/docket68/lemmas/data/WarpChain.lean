@@ -1,4 +1,4 @@
-/- WarpChain.lean -- made by lang_829.py from warp_chain.json (md5 41433ffd3ae94af2f3de5cfd2f0a02a3); don't edit it,
+/- WarpChain.lean -- made by lang_829.py from warp_chain.json (md5 72112b28a84a289ae0cb753b5223caf2); don't edit it,
     run the program again.
 The warp chain (item 829) for Lean 4, core only: the state is a record, each step a function on it, the numbers are
 fractions, each fact a line of `Facts`, each shape a line of settings, each need a `def`, each joint a theorem.
@@ -250,7 +250,7 @@ structure Facts (t : Things) (x : Amounts R) : Prop where
       x.tracks))) ∨ (x.e_first ∧ ¬ (x.charge ∧ x.into) ∧ ((((x.glow * 2) * K_life) * x.bits) = x.T)))
   G56 : ((¬ (x.into ∧ x.charge ∧ (K_swept < x.leave)) ∧ (x.rest = 0)) ∨ (x.into ∧ x.charge ∧ (K_swept < x.leave) ∧
       (K_rest_lo ≤ x.rest)))
-  G59 : (¬ (x.into ∧ (x.leave < K_tear) ∧ (x.d ≤ K_near)) ∨ ¬ x.shuts)
+  G59 : (¬ (x.into ∧ (x.leave < K_tear) ∧ (x.d ≤ K_near) ∧ ((6 / 5) ≤ x.b)) ∨ ¬ x.shuts)
   G60 : ((¬ (x.depth = depth_lo) ∨ (K_folds_lo ≤ x.folds)) ∧ (¬ (x.depth = depth_hi) ∨ (K_folds_hi ≤ x.folds)))
 
 /-! ## The steps: what is named gets its new value, all else stays as it was -/
