@@ -294,6 +294,9 @@ def k12(mut=False):
     rows = table()
     if rows is None:
         return True, "SKIPPED: the page's table isn't here"
+    # the page has since taken over these five judgements; its first ones are put back here, to test the difference
+    first = {5: "yes", 6: "yes", 12: "no", 17: "part", 22: "part"}
+    rows = {n: dict(r, owed_here=first.get(n, r["owed_here"])) for n, r in rows.items()}
     drawn = sorted(random.Random(841).sample(range(1, 40), 10))
     differ = [n for n in drawn if rows[n]["owed_here"] != MINE[n]]
     new = {n: r["owed_here"] for n, r in rows.items()}

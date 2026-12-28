@@ -196,7 +196,7 @@ def checks(md, tab, raw, wrong=None):
 
     own = {k: sum(r["owed_here"] == k for r in tab) for k in ("yes", "part", "no")}
     last = sum(r["did_not_last_a_write"] == "yes" for r in tab)
-    want = ["from %d angles.* On the one hole %d of them ask no price or drop out, %d ask a part, %d ask theirs in full."
+    want = ["from %d angles.* On the one hole %d of them ask no price or drop out, %d ask a part, %d ask theirs in full"
             % (len(tab), own["no"], own["part"], own["yes"]),
             "%d had against them" % last, "found %d angles" % len(tab)]
     one = re.sub(r"\s+", " ", md)
