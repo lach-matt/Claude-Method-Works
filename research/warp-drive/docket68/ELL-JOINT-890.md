@@ -34,6 +34,7 @@ gives ℓ.** Each other road has an "if". Most of the "ifs" lean to the small en
 | the bulk's light is extreme ultraviolet | 823, with 606 | 10 to 121 nm | the length is put in |
 | the copy is made of the README's own energy | 785 | 9.8 nm; 31 if all that is written counts | an if, and a ruling |
 | the corridor holds its own edge | 850, *as we wrote it* | up to some 1 nm (0.2 to 3) | our way of writing, not M's words |
+| walls of our heavy field that fell in as the seeds of black hole stars (891) | seeds of 1e3 to 1e4 suns | 0.06 to 0.3 μm | a guess, three ifs |
 | two planes side by side at the start | sorting by touch | dead: it asks a small and a large ℓ at once | – |
 ## 3. Laid over one another
 - **Two can't both hold:** faded neutrinos (under 0.64 nm) and the count's light (over 0.74 nm), unless the star of 1987

@@ -86,8 +86,9 @@ what lands on our plane or leaves it. *Far enough* is one's own outside; down ou
   enough *(Q2)*. At γ of 2 it is 2.86 again, unless each plane later warms 12-fold by itself or grows fast by 0.8 of an
   e; from rest, 3.7 radii apart, 6e7; 4e10. *That puts numbers to "unless the parting uses it up" (`CHECK-HAND-884.md`,
   1).*
-- **A trace?** 0.04 to 0.107 kinds in all, waves and hands under way counted in. If the parting was uneven, waves near
-  0.5 Hz; 4 mHz today (estimate; loudness not worked).
+- **A trace?** 0.04 to 0.107 kinds in all, waves and hands under way counted in. *Today the count leans the other way
+  (2.990 ± 0.070 in all, 2.81 ± 0.12 by the oldest light); if 2.81 stays, by 2034 the trace is ended
+  (`CHECK-HEATS-891.md`).* If the parting was uneven, waves near 0.5 Hz; 4 mHz today (estimate; loudness not worked).
 ## 6. The board's link: one field for phase, shut-in hands and push? (t16, t17)
 - **By a field that is nought between: two of three** (computed). Phase, yes. Shut in, yes, if it gives the hand 10 to
   15; 30 TeV outside (asked, READ). But then it must jump at the planes and weigh as much itself, and no push is left:

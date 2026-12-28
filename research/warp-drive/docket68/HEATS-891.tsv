@@ -1,0 +1,65 @@
+what	smallest l	largest l	unit	how sure	check
+one kind of extra heat, over the oldest light's energy	0.227	0.227	1	exact, warmths recalled	h1
+spectrum no longer mended after	69	69	days	computed	h1
+oldest light sets out	3.71e+05	3.71e+05	years	computed	h1
+dots seen, from z 8 to 4	898	898	million years	computed	h1
+light of all black hole stars, z 8 to 4, over the oldest light's energy	5.49e-06	5.49e-06	1	computed, READ inputs	h2
+the same as if it were kinds	2.42e-05	2.42e-05	kinds	computed	h2
+the same in today's near infrared sky	0.00547	0.00547	nW/m2/sr, of some 10	computed	h2
+bend of the spectrum if all of it went into gas	1.37e-06	1.37e-06	1	estimate, at most	h2
+light of all holes ever, over the oldest light's energy	0.00216	0.00324	1 (low; high)	computed, weight recalled	h3
+the same as if it were kinds	0.0095	0.0143	kinds (low; high)	computed	h3
+old holes as all the dark matter (window's foot): heat put into the spectrum	4.24e-12	4.31e-12	of the oldest light	computed, READ foot	h4
+seeds, at their limit from two months to 370,000 years	8.12e-14	8.12e-14	of the oldest light	computed, at most	h4
+gravity's waves out of a small hole of our bulk, over one plain field on our plane	0.581	0.581	1	computed; print .61	h5
+weight of a hole that ends at: 0.05 s	2.47e+03	18.4	g (plain 4.9e+08)	computed	h6
+weight of a hole that ends at: one second	1.06e+04	81.3	g (plain 1.3e+09)	computed	h6
+weight of a hole that ends at: three minutes	1.39e+05	1e+03	g (plain 7.6e+09)	computed	h6
+weight of a hole that ends at: a thousand seconds	3.28e+05	2.29e+03	g (plain 1.3e+10)	computed	h6
+weight of a hole that ends at: two months	2.26e+07	8.83e+04	g (plain 2.4e+11)	computed	h6
+weight of a hole that ends at: the oldest light	1.33e+10	1.02e+08	g (plain 2.7e+13)	computed	h6
+weight of a hole that ends at: today	2.49e+12	1.76e+10	g (plain 5.3e+14)	computed	h6
+share of a small hole's glow in gravity's waves	0.00624	0.00717	1 (plain 9.1e-04)	computed	h7
+the same with three hands held at our plane	0.0592	0.0674	1 (plain 0.056)	computed	h7
+extra heat if such holes were the whole sky when they ended: waves alone, early to late	0.017 to 0.039	0.020 to 0.044	kinds (plain 0.0026 to 0.0056)	computed	h7
+the same with three hands	0.17 to 0.39	0.20 to 0.44	kinds (plain 0.17 to 0.36)	computed	h7
+share of the sky that gives 0.107; 0.04 kinds, ended at 0.05 s, three hands	0.29; 0.11	0.25; 0.10	1	computed	h7
+seen light that comes with 0.04 kinds of dark heat, over the oldest light	0.154	0.135	1	computed	h7
+share of the sky that gives 0.04 kinds, ended while all kinds are about	0.233	0.205	1	computed	h7
+a straight spread (p 1/2) through the seeds: too many holes ending now, by	1e+07 to 4e+09	6e+07 to 2e+10	times	computed on READ bounds	h8
+the same with our bulk's own slope under l, no meal (a meal makes it worse)	2e+04 to 5e+06	3e+02 to 9e+04	times	computed on READ bounds	h8
+steepest straight spread allowed, p	0.20; 0.11	0.20; 0.12	1 (3e-13; 3e-11)	computed	h8
+extra heat it gives	7.23e-14	1.98e-13	kinds, at most	computed	h8
+weight in each step of size goes as M^-p for an even share: plain | ours, no meal | ours, full meal	0.500 | 0.125 | 2.25	same	p	exact law	h9
+the hump that gives 0.04 kinds, had it lasted, over the dark matter	7.22e+05	6.34e+05	times	computed	h10
+how steeply it must fall to spare the first elements, p, ended at 0.05 s; at 1e-11 s	4.5; 2.1	4.5; 2.1	p	estimate, bound recalled	h10
+a straight line from that hump to the seeds would have p	0.56; 0.48	0.52; 0.45	p (3e-13; 3e-11)	computed	h10
+weight of a hole that ends at 1e-11 s	0.0363	0.000288	g	computed	h10
+heaviest hole that both planes can be in, by a fall before they part	3.27e+20	5.21e+24	g	estimate, at most	h11
+the same in suns	1.65e-13	2.62e-09	suns	estimate, at most	h11
+a seed of 1e3 suns is heavier by	6.07e+15	3.82e+11	times	estimate	h11
+depth of the bulk that a shared seed of 1e3 suns would ask	4.05e+06	4.05e+06	m, at least	estimate	h11
+a gram eaten there gives here along lines, at most power; at no loss	0.16; 0.42	same	of its rest energy	exact, Einstein's law	h12
+most of a hole's weight that is spin	0.293	0.293	1	exact	h12
+a shared hole's limit, over one of ours alone	1.1	1.27	times (0.1; 0.27 more food)	computed	h13
+the same by lines too: most power; roof	1.16 to 1.43	2.1	times	computed	h13
+light for each gram it gains, over the usual	0.909	0.787	times	exact, given the food	h13
+asked by the light rulers	50	299	times the limit	READ, STARS-886	h13
+weighed dot: weight its glow of today would have built since the start	0.176	0.352	of its weight (low; high glow)	computed, READ inputs	h14
+own glow of a hole of 1e4 suns over its limit	6.13e-72	6.13e-72	1	computed	h15
+c(n) 0.44 as warm: a shared hole of weight 1 that eats 3 here gives back here	2.06	2.06	of weight at birth	exact in the mean, meals taken	h15
+our own hole: put in | out at n | out here	1.471 | 1.236 | 0.236	same	E	exact books	h16
+100 to 5e7 suns at the limit: ours alone | fed on both sides alike	561 | 281	same	million years	computed	h17
+seeds of 1e3; 1e4 suns are born at	0.0246	0.246	s after the start (1e3; 1e4 suns)	computed	h18
+their share of the sky then	3.19e-20	1.01e-17	1 (1e3; 1e4 suns)	computed	h18
+bend of the spectrum by bumps that make seeds of 1e3; 1e4 suns	2.31e-07	0.000586	1 (limit 9e-5)	estimate, law recalled	h18
+extra heat in the hum of such bumps	0.000286	0.000286	kinds	estimate, recalled	h18
+heat asked for a fall into holes that end in the first second, no meal	107	658	times the push's heat (allowed 83)	estimate	h19
+extra heat of a c(n) as warm as we are, one gravity	2.86	2.86	kinds	exact, kinds recalled	h20
+speed factor of the parting that leaves 0.107; 0.04 kinds	27.7	72.4	1 (0.107; 0.04)	exact law, READ	h20
+holes that reach down to the common start's face today, from	4.24e+06	5.65e+08	suns (good to some 3 times)	estimate	h20
+the same at z 7	5.27e+05	7.02e+07	suns (good to some 3 times)	estimate	h20
+dark heat such a hole drinks at z 7, over its glow	5.34e-17	5.34e-17	1	estimate	h20
+given off by one dot in 20; 46 million years	8.87e+04	2.04e+05	suns of pure energy (20; 46)	computed, READ inputs	h21
+a hole of 1e4; 1e5 suns doubles at that glow in	0.25	2.5	million years (1e4; 1e5 suns)	computed	h21
+all the spin a hole of 1e5 suns can hold, over what is given off	0.33	0.144	1 (20; 46)	computed	h21
