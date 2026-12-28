@@ -1,9 +1,10 @@
 # The grip on the positives, the knocks, and positives that move (issue #7, entry 8157843999)
-*[A helper's page, 2026-12-28; one hand. Sent to the thread's other side to read (entry 8158629298).]* Script:
-`lemmas/grip_869.py` (G1 to G11; 7 wrong versions, all caught; own code). It goes on from `METAL-869.md`. **Words.** *L*
-= 3.977e-10 m, rates in c/L, light at w = 10.3 (5.11 keV). *475, 1000*: the thread's two walls. *Pace*: how fast the
-electrons drift, in c. *q* = k² − w². *Spring*: on each positive, from outside. *Width*: share of a swing lost per L/c.
-*With, against* the inner wall's current. Computed unless marked.
+*[A helper's page, 2026-12-28; one hand. Sent to the thread's other side to read (entry 8158629298). Two slips, mended
+in `GRIP-906.md`, 4: what bears the stiff spring wasn't said, and the electrons' weight was left out, q up by 0.0003 and
+0.0002.]* Script: `lemmas/grip_869.py` (G1 to G11; 7 wrong versions, all caught; own code). It goes on from
+`METAL-869.md`. **Words.** *L* = 3.977e-10 m, rates in c/L, light at w = 10.3 (5.11 keV). *475, 1000*: the thread's two
+walls. *Pace*: how fast the electrons drift, in c. *q* = k² − w². *Spring*: on each positive, from outside. *Width*:
+share of a swing lost per L/c. *With, against* the inner wall's current. Computed unless marked.
 
 **The answer.** *They are right on the charge, and we slipped: the even wall at 475 can't be.* 1000 stands. On the weak
 spring (6.5e10 N/m) **no wave is held:** the walls draw the light in. On a stiff one (over 6.3e11 for protons) it lives.
