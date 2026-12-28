@@ -251,6 +251,8 @@ BOTH-ENDS-732.md).  No status moves.]
 light alone (M: 'Yes, add those corrections'; TWO-PICTURES-734.md section 6).  No status moves.]
 [Item 741: QB names a published rule the bounce has to get past (M: 'Yes, add Wall's rule to QB'; HOLDING-738.md
 section 1).  No status moves.]
+[Item 823: QB says that the bounce is the place where the two faces meet, by M's ruling of 793, and that its proof is
+for a turn well inside the hole (QB-793.md).  No status moves.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -3126,6 +3128,13 @@ CURRENT_BASIS["QB"] += (".  [Item 767, 2026-12-27: the sentence of 732 on unlike
                         "present work doesn't use it.  It takes the bulk's gravity to be a quantum number, spread over "
                         "many values.  By two estimates the world has settled that number too sharply for a write "
                         "(734).  The coin of 758 doesn't bounce, so it needs no clock for a turn]")
+# [Item 823] M: "yes" to a sentence saying that the bounce is the place where the two faces meet (M-QB-SAYS-THE-MEETING-
+# PLACE; 793; QB-793.md, 0.3).
+CURRENT_BASIS["QB"] += (".  By M's ruling the bounce is the one place where our black face and position n's "
+                        "white face meet, and not a stage deeper in (793, 823).  QB's proof is for a turn well "
+                        "inside the hole.  For a turn at that place it isn't shown, so the rows that rest on QB"
+                        " stand on the turn inside, and each would need a proof of its own at the meeting place"
+                        " (793)")
 # [Item 745] M: "yes to both" (M-RL-OWN-PULL): what ends position n's face is its pull, with whatever waits there.  A
 # white mouth gives off no glow of its own (GLOW-743.md sections 0 and 2).
 NAME_745 = {"RL": next(n for _, n, _, _ in LEMMAS_NOW if n.split()[0] == "RL").replace(
