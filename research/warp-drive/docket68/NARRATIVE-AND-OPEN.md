@@ -530,6 +530,13 @@ The amount depends on how near the edge it falls (`WAIST-813.md`).]*
    is still only as a whole, all motion at once, and its arrangements lie to one another as those of a Rubik's cube do.
    The corridor's two ends are the first and the last hair: with time as the hair that is exact for every clock, and it
    opens nothing by itself.]*
+*[Items 823 to 827 (`LIGHT-823.md`, `DEPTH-823.md`, `VALUE-823.md`, `TURN-823.md`, `CLAIM-824.md`, `CHAINS-826.md`,
+`GAPS-824.md` and their checks): the light within the bulk is the trembling that no field can lose, gravity's first.
+If our plane runs round the hole at the tube's centre and on as position n's, its own bend turns the README's light. A
+universe is kept at its depth by M's own field of 649, which runs through the bulk and which each universe reads where
+it lies; why the values differ is answered (827). And light can be stated as the whole's rest state seen from within:
+what a lamp gives off is that state's unrest, read along the path of the lamp's charges. That it is gravity's own rest
+state isn't shown.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the

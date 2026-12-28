@@ -187,7 +187,36 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 807 to 822 (each universe's own light speed and Planck length, the map of the bulk, its
+**Where it stands, at items 823 to 827 (the light within the bulk, what turns the light and holds a plane, light as the
+rest state seen, and the sign between two).**
+- **The light within the bulk (823).** The unrest of the bulk's fields, gravity's first (587, 753, 785). Of all waves
+  only an unrest looks alike at every speed (822, exact for free waves along us). No one colour, nearly all its weight
+  at the bulk's grain; it doesn't shine and carries no README. Extreme ultraviolet by 606 if ℓ is 10 to 121 nm
+  (`LIGHT-823.md`, `LIGHTREC-823.md`, `LIT-823.md` and checks).
+- **What turns the light (823).** Nothing at the meeting place itself: 4 E below nought, exact in 4, 5 and 8
+  dimensions. Our plane as a collar round the hole of 792, the hole grown to E, turns light and clocks with nothing
+  owed. At a waist of 1.5 to 1.7 hole radii it stands in the round and slides sideways in 9 to 15 clocks; a ring of
+  1e-7 to 9e-5 E close by stops that. Owed: what holds ring and hole, planes 6 to 10 radii apart, one way (772), the
+  energy twice (133) (`TURN-823.md`, `CHECK-TURN-823.md`).
+- **What holds a plane at its depth (823).** A plane has none of its own (exact). M's field of 649, a field of the
+  whole bulk with a value of its own on each plane, holds it within one arrangement, and the dark energy still comes
+  out; value, depth and gravity are one fact (827, exact). Half worked: how that field mixes with gravity
+  (`DEPTH-823.md`, `VALUE-823.md` and checks).
+- **Light as the whole's rest state, seen (824, 825).** Exact: what light a charge gives off, however it moves, is the
+  rest state's unrest read along its path, for gravity's waves too. Exact before quanta: gravity's law at every place,
+  in its plainest form, gives light gravity's pace. Exact in five dimensions: what stirs in the empty bulk shows on
+  our bare plane without trace, as light does. Not shown: that light's rest state is gravity's, and an end as light as
+  an electron (1e14 or more off). Row B8 is eased and not closed (`CLAIM-824.md` and its two checks, `LIT-824.md`,
+  `GAPS-824.md`).
+- **The sign, and magnetism in matter (826).** The sign belongs to the pair, for charges, poles and magnets (exact).
+  No known particle is without a moment or an answer to a field (`CHAINS-826.md`, `CHECK-CHAINS-826.md`).
+- **Two faults found in the record.** Row ENCODE's code doesn't state the hand of a molecule; the repair is one sign
+  for each atom of four bonds and each stiff bond, no figure moves, and the row's words wait on M. And 684's rule for
+  our plane's own part of gravity below the largest ℓ: a body's hole needs no charge below 6 nm and not 11
+  (`lemmas/own_part_823.py`).
+- **No row's status moved.** Row QB has the sentence of 823.
+
+**Where it stood, at items 807 to 822 (each universe's own light speed and Planck length, the map of the bulk, its
 stillness as all motion, the cube, and the hairy ball).**
 - **A universe's own light speed (807 to 819).** By your 814, 818 and 819: one Planck beat for all, and light that
   covers fewer of its own metres in it. In the bulk at rest that is exact, with no law added. By its own metre a

@@ -46,6 +46,8 @@ constant and the waves apart.
 
 With motion as mass (635), a standing wave in the outside directions gathers like matter. It belongs with 635's dark
 matter.
+*[Item 824 (`CHECK-CLAIM-824A.md`, 2): not on a bare plane of ours. Motion down the depth counts there as light, with
+no trace; along the walls it can count as rest mass.]*
 
 ## 4. The field that is really there (READ; computed)
 
