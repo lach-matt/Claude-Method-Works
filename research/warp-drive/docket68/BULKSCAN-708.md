@@ -24,6 +24,8 @@ place every atom of a warm body as nearly at one instant as can be. Not a row.
   709 counts is electric charge, which comes in whole steps already.]*
 - **710 is right in a single chain, and partly right in a body.** The electrons alone fix every nucleus, which is a
   theorem. In a chain of waters one bond gives all the others. In warm water's network it halves the work at best.
+  *[Item 826 (`CHAINS-826.md`, 3): exact for any network whose bonds are known as like or unlike: one reading for each
+  piece, and not past a shut pair of electrons.]*
 - **What it doesn't give.** Nobody has made one such charge. The scan still ends the original. What carries the answer
   out of the middle of a body is open.
 

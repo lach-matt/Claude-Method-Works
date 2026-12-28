@@ -111,6 +111,10 @@ What the record doesn't decide: what a "site" is in matter with no lattice. Here
   in, as who neighbours whom. A membrane's voltage is in, as which ions sit on which side. Motion is out, as M
   ruled (147): speeds, vibration, a nerve signal's rate of change. Position 2's laws start those again (148).
   Isotopes are out (438), and so is which state each electron shell is in beyond its element.
+  *[Item 826 (`CHAINS-826.md`, 5; `CHECK-CHAINS-826.md`, 6): one thing is left out. The code writes elements and
+  bonds, and not whether a molecule is its left-hand or its right-hand form, nor which side is which at a stiff bond.
+  One sign for each atom of four bonds and one for each stiff bond mends it. No figure moves. Row ENCODE's words are
+  M's to change.]*
 - **Are water molecules told apart only by kind?** Yes, under both, and the body is the same body. Identical
   molecules can't be told apart in physics either. What (b) keeps and (a) drops is the arrangement.
 

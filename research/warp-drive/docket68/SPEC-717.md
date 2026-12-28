@@ -90,6 +90,8 @@ things follow, and 715 didn't say them.
   going again.
 - **Three lines are drawn already, then.** Which kind of nucleus each atom has is out (438). Speeds are out (147). And
   which way the nuclei point, their spins, nobody has ruled on.
+  *[Item 826 (`CHECK-CHAINS-826.md`, 6): 438 (4) has it. M ruled out which kind of nucleus each atom has, and a spin
+  can't be stated without that. So the spins are out.]*
 
 **The spins.** 715 left them out without saying so. In living brain they hold for about a tenth of a second (READ).
 Water's are forgotten sooner: after a twentieth of a second a water is one of some 10¹⁵ alike that have wandered through

@@ -17,6 +17,8 @@ standard (not READ here), M's.  Worked in the conversation; not verified; not se
      least code over every ordering an individualization-refinement search admits, so it does not depend on the order
      the atoms are listed (checked under random relabellings), and decoding returns the same graph exactly (checked).
      It separates structures with the same formula -- ethanol and dimethyl ether, C2H6O, read differently.
+     [Item 826: it doesn't separate a molecule from its mirror image.  One sign for each atom of four bonds and one
+     for each stiff bond would: check_chains_826.py, C10.  The row's words wait on M.]
   C3 (computed; standard values, not READ) A crystal: its Bravais lattice (one of 14), its basis (Z and the site as
      integer fractions), its size as whole numbers of cells, and its defects as (cell, site, new Z or a vacancy).  One
      cubic centimetre of copper, a perfect fcc block of 27,662,517 cells a side (a = 3.615 A), is 174 bits; its energy at
