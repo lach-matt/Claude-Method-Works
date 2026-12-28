@@ -101,7 +101,7 @@ through none of our four, or through all four:* 32 kinds of 256.
 **The most R may be in A** (no bend over 1/ℓ; the heavy field at 1.9 TeV or more; computed, C7):
 | ℓ | heavy field at strength one | at its strongest | what stops it |
 |---|---|---|---|
-| 0.667 nm | 2e10 | 2e12 | our push; the star of 1987 (V under 1.4 km) |
+| 0.667 nm | 2e10 | 2e12 | our push; the star of 1987 (V under 1.0 km, item 890) |
 | 1 µm | 9,000 | 7e6 | our push (tests under 5 µm aren't in our record) |
 | 10.607 µm | **81** *(S9: a collider's floor, not a test of gravity; 13 with 675's)* | **6,100** | our push; the balance |
 - *The law (exact):* in A our push is at best (3 − 2√2)/R = 0.17/R of the record's. None reaches 626's 2^141.6.

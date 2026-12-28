@@ -81,9 +81,9 @@ of ℓ's window, 10.607 μm and 0.667 nm. *Strength*: the heavy field's (659).
 - **One limit in print is lower, and I wouldn't take it.** An old black hole of about 10 suns in a globular cluster
   gives "L ≲ 0.003 mm", at worst 0.01 (0906.5351, READ). It rests on large holes leaking fast on such a plane. Still
   large holes were found by numbers in 2011 (READ in the record). If the leak were real, ℓ < 3 μm and M > 20 TeV.
-- **Stars:** the supernova of 1987 gives 1.4 km (2510.18975, READ: for one direction "weaker than those from
-  laboratory searches"). `CHASE-646.md` left a limit from cooling neutron stars unread. It is on a new spin-0 force
-  (2506.19906) and says nothing of ℓ.
+- **Stars:** the supernova of 1987 gives 1.0 km, 0.16 to 2.0 *[890: 1.4 took pions alone]* (2510.18975, READ: for one
+  direction "weaker than those from laboratory searches"). `CHASE-646.md` left a limit from cooling neutron stars
+  unread. It is on a new spin-0 force (2506.19906) and says nothing of ℓ.
 - **LHC's 4 μm** in the review is for two flat directions, and not for ours (deduced).
 - **The foot doesn't move:** no measurement bears on it.
 
@@ -91,7 +91,7 @@ of ℓ's window, 10.607 μm and 0.667 nm. *Strength*: the heavy field's (659).
 
 | Next | Its number | sees ℓ down to | if |
 |---|---|---|---|
-| **a balance 3.2, 4.0 times sharper than HUST (95 %); 8.3, 10.2 times (5σ)** | gravity up by 7, 6 % at 25 μm | **8.2, 7.4 μm** | nothing more |
+| **a balance 3.2, 4.0 times sharper than HUST (95 %); 8.3, 10.2 times (5σ)** | gravity up by 5.0, 4.2 % at 25 μm (13, 11 in force) *[2026-12-28, item 890: 7, 6 was the far law, too near]* | **8.2, 7.4 μm** | nothing more |
 | a cold micro-resonator, proposed (2406.13020) | equal to gravity at 10 μm | 2 to 5 μm (estimate) | it works as drawn |
 | HL-LHC, light on light (2612.09099) | M 2.2 TeV | 235 μm | - |
 | CLIC, 3 TeV (2203.17111) | M 2.8 TeV | 150 μm | - |

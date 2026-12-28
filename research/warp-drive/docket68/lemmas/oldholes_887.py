@@ -487,7 +487,8 @@ def p8(mut=False):
     return got[0][1] < 1 and got[2][1] < 5e4 and got[1][1] < 1e-10 * want[0] * 1e3, \
         "pole over heat %.0f and %.0f; left over by chance %.0e; %.0e at one push, %.0e; %.0e at 4.76; wanted %.0e; " \
         "%.0e; at " \
-        "most %.0e; %.0e of them in our sky; free poles left at 4.76, if none met again: %.0e; %.0e of the dark matter" % (
+        "most %.0e; %.0e of them in our sky; free poles left at 4.76, if none met again: %.0e; %.0e of the dark " \
+            "matter" % (
             got[0][0], got[1][0], got[0][1], got[2][1], got[1][1], got[3][1], *want, *sky_p, got[1][2], got[3][2])
 
 

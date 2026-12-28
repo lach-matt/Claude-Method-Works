@@ -1,0 +1,67 @@
+block	name	seen or assumed	law that ties it to l (power)	l or value	honest error	kind	leans on	sharper by, when	label and source
+road	ages of known holes	old holes of 4.5 to 10 suns are still there	life = 120 y M^3 (1 mm/l)^2; l as age^(-1/2)	would be 3e-6 m (10 suns), 1e-6 m or more (4.5 suns or more)	to 3 times	D: static wide holes solved 2011, 2012; made by a fall 2016; turning 2021	the guess that the bulk acts as (l/l_P)^2 free kinds of light	nothing	READ hep-th/0212132 eq. 8, 0906.5351, 1604.04832, 2108.00016, 2107.14244 note 1; extract 1909.04050, hep-th/0608208; h9
+road	pairs of holes merge at all	loss must be under 1e-11 (careful) or 1e-15 (bold) suns a year	loss = 2.8e-3 l_mm^2/M^2; l as loss^(1/2)	would be 1.8e-6 m or 1.8e-8 m	100 times, by the start distance	D: the same root as the ages	the same guess	nothing	READ 2107.14244 eq. 9; h9
+road	revival: a colder horizon in the depth	the bulk's great face, if dark heat is at 0.107 kinds	face's depth l ln(z/l), z^4 = 3 l^2 c^4/(8 pi G rho)	none	to twice in the touching	D as a road: holes wide enough to touch are colder than it	730; solved droplets	dark heat measured	READ 2301.02587; record 730, 853; h11
+road	shadow of our galaxy's hole	4.3 to 5.5 GM/c^2	wider by (2/27)(l c^2/GM)^2; l as error^(1/2)	under 2.4e9 to 5.7e9 m	68 in 100	B, upper	gravity's first term in the depth	never enough: 3 suns differ by 2e-27; 4e-19	READ 2407.04609 eq. 14 to 16; h10
+road	ringing of GW250114	main note within +0.7 (-2.3, +2.4) in 100	the same term, note taken as 1/shadow	under some 6e4 m	to 3 times	B, upper	the same term	never enough	extract 2610.09503; estimate h10
+road	tidal charge	not below -0.38 M^2 (GW150914; ten ringings)	none: a free number in print; the depth's first term is l^2/r^3	-	-	D as a road	a shape with no bulk known for it	-	READ 2311.03556, 2407.04609 eq. 2
+road	weight and warmth of one small hole	one is seen	l = 3 hbar^2 c^4/(32 pi G M (kT)^2); -1 in weight, -2 in warmth	gives l	14 in 100 for 10 and 5	I: one is seen	a hole in five dimensions	chance	exact; h4
+road	the last flash	an end is seen, with its distance	glow as (l t)^(-1/2), warmth as (l t)^(-1/4)	gives l	as above	I: one is seen, and it stays on our plane	the same law; the hold of 684	2e-9 a year within reach at most	h5, h6, h7; READ 2505.24586; extract 2603.16508, 2610.14058, 2512.08778
+road	where a bare one goes dark	a glow that breaks off	warmth as l^(-2/3)	gives l	to twice	I (887)	the hold of 684, whose sign isn't summed (CHECK-OLDHOLES-887)	that sum first	record 887; h5
+road	the bend in the summed glow	old holes of all weights	bend at some 5 times 982 to 93 keV, l as bend^(-4); above it one power steeper than plain	gives l	four times the bend's	I: such holes are, and outshine the rest	the same law	MeV telescopes, 2027 on (recalled)	h21
+road	a dark passer-by	weight felt by the planets, warmth or none seen	as weight and warmth	over 1.6e-9 m for 1e18 g colder than 1 keV	as the weight's	I: one is seen	the same law	once in 3e3; 3e5 years so near	h12; READ 2605.26204
+road	old small holes as the dark matter	all of it, by a plain fall, no hotter than one push	weight at least 0.2 c^2 l/G; l as weight	under 4e-7 m	5e-8 to 1.1e-5	I, three ifs	lensing's top 1e23 to 2e23 g	lensing now; with the hum of their birth, LISA in the 2030s	record, CHECK-OLDHOLES-887, 1
+road	cosmic rays, small holes and the Higgs	our vacuum still stands	bulk's scale as l^(-1/3); over 10^18.8 eV	would be under 1.0e-7 m	-	C with the foot: needs the Higgs to turn below the bulk's scale, never so above the foot	the Higgs tie	the top quark's weight	READ 1809.05089 eq. 9, 16; record 382; h18
+road	850's law holds to the end	the README leaves before the edge leans away	e-folds as l^(1/3)	up to 1.2e-9 m (6e-10 with eight lanes a line)	to 4 times	I: the law as put in by hand	lanes, 10 e-folds borne	a sum	record 850; h15
+road	our own hole: energy against bits	a known number of bits, and the energy at which the hole appears	l = k bits^2/energy^3	gives l	3 times the energy's error	M, once built	bits fill the hole's room	the machine	exact; h3, h14
+road	our own hole: energy against fineness	a packet of known width turns into a hole	energy = 3 pi c^4 w^2/(8 G l); -1	gives l	the energy's, and twice the width's	M, once built	five-dimensional gravity	the machine	exact; h14
+number	weight c^2 l/G, kg			9.0e+17; 1.4e+22					exact
+number	hole 0.42 l wide: weight, kg; warmth, eV			1.2e+17; 1.9e+21 | 78; 4.9e-03					computed on READ data
+number	hole l wide: weight, kg; warmth, K			3.8e+17; 6.1e+21 | 3.2e+05; 20					computed on READ data
+number	README's hole: width, m; weight, kg; warmth, GeV			8.5e-18; 2.1e-16 | 171; 6.8 | 3.70; 0.147					exact on 2.5e28 bits
+number	the same, bare: life			272 s; 3.9 h					computed
+number	weight x (kT)^2 x l, for any small hole, kg J^2 m			4.017e-26					exact
+number	end of a hole, l = 6.67e-10 m			1 s left: 11 kg, 15 GeV; 1 year left: 0.22 GeV; bare it leaves our plane with 42 kg at 7.5 GeV, 16 s left					computed; the leaving: estimate on READ
+number	end of a hole, l = 1e-08 m			1 s left: 2.7 kg, 7.6 GeV; 1 year left: 0.13 GeV; bare it leaves our plane with 102 kg at 1.2 GeV, 1.5e+03 s left					computed; the leaving: estimate on READ
+number	end of a hole, l = 1e-07 m			1 s left: 0.85 kg, 4.3 GeV; 1 year left: 0.084 GeV; bare it leaves our plane with 218 kg at 0.27 GeV, 8.5e+04 s left					computed; the leaving: estimate on READ
+number	end of a hole, l = 1e-06 m			1 s left: 0.27 kg, 2.4 GeV; 1 year left: 0.048 GeV; bare it leaves our plane with 465 kg at 0.058 GeV, 1.5e+07 s left					computed; the leaving: estimate on READ
+number	end of a hole, l = 1.06e-05 m			1 s left: 0.081 kg, 1.3 GeV; 1 year left: 0.028 GeV; bare it leaves our plane with 1011 kg at 0.012 GeV, 1.1e+09 s left					computed; the leaving: estimate on READ
+number	an end seen from, AU, l = 6.67e-10 m: space telescope at 0.1 GeV | LHAASO			86 | 3.8					estimate
+number	an end seen from, AU, l = 1e-08 m: space telescope at 0.1 GeV | LHAASO			50 | 0.97					estimate
+number	an end seen from, AU, l = 1e-07 m: space telescope at 0.1 GeV | LHAASO			31 | 0.31					estimate
+number	an end seen from, AU, l = 1e-06 m: space telescope at 0.1 GeV | LHAASO			19 | 0.097					estimate
+number	an end seen from, AU, l = 1.06e-05 m: space telescope at 0.1 GeV | LHAASO			11 | 0.03					estimate
+number	ends near us at most, a cubic parsec and year; within reach, a year			7e+00 to 2e+03; 2e-09 to 2e-09					estimate
+number	l over which a bare hole as heavy as the README's has left our plane, m			5.6e-09					estimate on READ (684, 887)
+number	dead road, l from ages: 8.5 suns, 11 million y | 10 suns, 1e10 y | 4.53 suns, 1.15e10 y, m			8.2e-05 | 3.5e-06 | 9.8e-07					their law, READ
+number	dead road, l from pairs of 30 suns that merge at all: careful | bold, m			1.8e-06 | 1.8e-08					their laws, READ
+number	l from shape: Sgr A* shadow | ringing of GW250114, m			6e+09, 3e+09 | 6e+04					B, upper; estimate
+number	what our l does to the shadow of 3 suns			2e-27; 4e-19					computed
+number	reach into the depth: 3 | 4e10 suns, m			2.1e-08; 2.3e-04 | 3.6e-08; 4.8e-04					computed on READ
+number	the bulk's great face, if dark heat is at its most: warmth, K; how far down, m; holes that touch it from, suns			8e-14; 6e-16 | 2.9e-08; 4.2e-04 | 1e+06; 1e+08					computed; touching: estimate
+number	passer-by of 1e18 g: seen from, AU; so near once in, years			3e-02; 3e-03 | 3e+03; 3e+05					estimate
+number	passer-by of 1e+17 g: warmth in plain gravity | ours, keV			106 | 4.84; 0.038					computed
+number	passer-by of 1e+18 g: warmth in plain gravity | ours, keV			10.6 | 1.53; 0.012					computed
+number	passer-by of 1e+19 g: warmth in plain gravity | ours, keV			1.06 | 0.484; 0.0038					computed
+number	passer-by of 1e18 g with no glow over 1 keV of warmth: l is over, m			1.6e-09					I: computed
+number	least hole with one whole line: energy, J (any l) | bits			5.5e+09 | 1.7e+14; 2.1e+16					exact | exact
+number	its weight, mg; width, m			0.061 | 1.6e-22; 2.0e-20					exact
+number	README of 1,000 bits: energy, J; width, m			180; 7.2 | 3e-26; 7e-25					exact
+number	a machine as fine as 1e-19 m: energy for a hole, J; its bits			2e+15; 1e+11 | 4e+22; 3e+18					exact
+number	850's law holds till all is out for l up to, m			1.2e-09 at best; 6.2e-10 with eight lanes a line					estimate on READ (850)
+number	share of the README out before its edge leans away, l = 1 nm, 0.03, 1, 10 um			1.00, 0.72, 0.29, 0.09 at best; 0.81, 0.36, 0.12, 0.04 at worst					estimate on READ
+number	quarks run free round the README's hole for l under, m			9.1e-06					computed; 0.155 GeV recalled
+number	the 220 PeV neutrino as an old hole's end: how near, m			2e+03; 1e+01					estimate
+number	top on l if cosmic rays' small holes would have ended our vacuum, m			1.0e-07, only if the Higgs turns under 7e+18 eV; it turns at 3.5e+19					I; READ and computed
+number	the bulk's own scale, eV			3.5e+19; 1.4e+18					exact
+number	our hole, l = 1e-09 m: kg, m, GeV, first glow J, bare life s, quickest write s			150, 9.7e-18, 3.23, 3.2e+18, 311, 3e-07					exact, computed; write READ
+number	the same: near plane costs dark energy | least old hole here, g, keV | bare ones go dark at, GeV			9e+17 | 2.0e+12, 888 | 5.71					READ, by powers | computed | estimate
+number	our hole, l = 3e-08 m: kg, m, GeV, first glow J, bare life s, quickest write s			48, 3.0e-17, 1.04, 1.0e+18, 1018, 3e-06					exact, computed; write READ
+number	the same: near plane costs dark energy | least old hole here, g, keV | bare ones go dark at, GeV			8e+19 | 3.6e+11, 380 | 0.596					READ, by powers | computed | estimate
+number	our hole, l = 1e-06 m: kg, m, GeV, first glow J, bare life s, quickest write s			15, 9.7e-17, 0.32, 3.2e+17, 3884, 4e-05					exact, computed; write READ
+number	the same: near plane costs dark energy | least old hole here, g, keV | bare ones go dark at, GeV			9e+21 | 6.0e+10, 161 | 0.058					READ, by powers | computed | estimate
+number	our hole, l = 1e-05 m: kg, m, GeV, first glow J, bare life s, quickest write s			7, 2.1e-16, 0.15, 1.5e+17, 11001, 2e-04					exact, computed; write READ
+number	the same: near plane costs dark energy | least old hole here, g, keV | bare ones go dark at, GeV			2e+23 | 1.8e+10, 94 | 0.0126					READ, by powers | computed | estimate
+number	a hole 0.42 l wide lasts, years			1e+26; 5e+38					computed
+number	in the Sun's heart | in rock only holes under this weight feel l, g			1e+15; 2e+19 | 1e+11; 2e+15					estimate
+number	warmth of the holes that end today, keV, l = 0.667 nm, 10 nm, 0.1, 1, 10.6 um			982, 499, 282, 161, 93					computed

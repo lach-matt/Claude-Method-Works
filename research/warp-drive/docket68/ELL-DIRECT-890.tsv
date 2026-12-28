@@ -1,0 +1,51 @@
+id	authors	year	distance or energy	limit	l for our law	kind	root	READ or extract	link
+wuhan2020	Tan and others	2020	gaps 210 to 1095 um	term r^-3 under 7.5e-5 (1 mm), 68 %	10.61 um (68); 14.5 um (95, record)	B	torsion balance	READ in the record (624, 853)	PRL 124, 051301
+seattle2020	Lee and others	2020	gaps 52 um to 3 mm	strength 1 out over 38.6 um, 95 %; r^-3 under 2.5e-4, 68 %	19.4 um (68); 28 um (95, record)	B	torsion balance	READ in the record (623, 853)	2002.11761
+both	the record's own fit of the two	2026	52 um to 3 mm	-	14.6 um (95); 14.0 to 14.5 by the second reader	B	the two rows above	READ in the record (853)	GRAVITY-853.md
+seattle2007	Kapner; Adelberger and others	2007	gaps 55 um to 9.5 mm	r^-3 under 1.3e-4, 68 %	13.96 um (68)	B	torsion balance	READ in the record	hep-ph/0611184
+review2026	Murata, Fujiie, Suzuki	2026	1e-12 m to planets	the two 2020 balances lead from 1 um to 1 mm; two flat depths under 11 um	none new	-	review	READ (v2, 8 Sept.)	2605.18212
+species2025	Ewasiuk, Profumo	2025	Wuhan's data	light kinds under 1.1e62 (scalars)	the same 10.6 um in other words	C	Wuhan 2020	READ	2509.02801
+mg2026	An and others	2026	plates 0.654 to 1.554 mm apart, 7.6 mg	G to 5.3 % (one error)	some 0.23 mm (estimate)	B	torsion balance	READ (parts)	s41467-026-78187-4
+aalto2026	Herbst, Rej, Depellette and others	2026	gap over 270 um, centres over 1.54 mm	pull falls as distance^-3 as expected	not worked: no percent figure read	B	cold membrane	READ (parts)	2611.08619
+cantilever2008	Geraci and others	2008	range 10 um	strength under 1.4e4	0.12 m	B	cantilever	READ in the record	0802.2350
+spheres2026	Venugopalan and others	2026	gap 6 um	under 1e7 at 5 um, 1.5e6 at 10 um, 95 %	13 to 43 m	B	floating sphere	READ	2412.13167
+casimir2011	Sushkov and others	2011	range 1 um	under 2e9	1734 m; up to 1000 times less by the one below	B	Casimir pendulum	READ in the record	1108.2547
+casimir2016	Chen and others	2016	30 to 8000 nm	up to 1000 times better than before, 95 %	some 2 m or more (estimate; its curve is a figure)	B	Casimir, taken away	READ	1410.7267
+bounce2015	neutrons over a mirror	2015	range 5.6 um	under 2.4e11	1.2e+06 m	B	bouncing neutrons	READ in the record	1512.09134
+neutron2021	Heacock and others	2021	0.1 to 0.3 nm	scattering in silicon as known, to some 1e-4	3e+13 m (estimate)	B	neutrons in a crystal	READ (parts)	2103.05428
+molecules2015	Salumbides and others	2015	0.1 nm	D2, HD+ levels	2e18 m (their sum, our law)	B	molecules	READ	1502.02838
+muonic2025	Matias, Lemos	2025	under 1e-12 m	Yukawa limits only	not worked; looser than molecules	B	muonic atoms	extract	2511.00719
+grace2012	Iorio	2012	satellites, 6.8e6 m	5 m by their sum	5 m (their sum, k = 1/2)	B	GRACE range	READ	1112.3517
+lageos2018	Iorio, Ruggiero	2018	satellites, 1.2e7 m	K3 under 4.1e12 (tight), 1.4 to 3.7e14 m^5/s^2 (loose)	0.12 m; 0.73 to 1.18 m	B	laser ranging	READ	1807.11807
+moon2012	Iorio	2012	3.8e8 m	turn of the near point to 0.1 mas a year	654 m (own sum); 524 to 741 theirs	B	laser ranging	READ	1112.3517
+mercury2012	Iorio	2012	5.8e10 m	ranging	13 to 48 km (theirs)	B	planets	READ	1112.3517
+sn1987a	Hardy, Sokolov, Stubbs	2025	30 to 50 MeV	one flat ring: radius under 38 to 780 m	0.16 to 2.0 km	B	star cooling	READ (table 5)	2510.18975
+oldns	the same	2025	keV	radius under 1.5 km, 95 %	9.4 km	B	star cooling	READ (table 4)	2510.18975
+redgiant	the same	2025	10 keV	radius under 1.0 to 1.1e4 m	63 to 69 km	B	star cooling	READ (table 2)	2510.18975
+sun	own sum on the Sun's plain shining, 1.3e8 W	2026	some 4 keV	under 2 % of its light	1e+07 m (estimate)	B	star cooling	READ in 2610.30984; sum own	2610.30984
+oldns-scalar	Fiorillo and others	2025	um to pm	a new spin-0 pull	none: not gravity's own waves	-	star cooling	extract; READ in the record	2506.19906
+gwtc4	LIGO, Virgo, KAGRA	2026	two holes of 15 suns, some 100 km	2PN number to -0.03 +0.16 -0.15, 90 %	7.8 km (estimate)	B	gravity's waves	READ (table 2)	2603.19020
+gwtc5	LIGO, Virgo, KAGRA	2026	168 events	1.7 to 2.6 times finer, led by heavier holes	some 5 to 8 km (estimate)	B	gravity's waves	READ	2607.19293
+doublepulsar	Kramer and others; Iorio	2012, 2021	8.8e8 m	turn as known, to some 1e-4	22 km (own sum); 80 to 112 theirs	B	pulsar timing	READ (1112.3517); 1e-4 as cited in 2603.19020	1112.3517
+gw170817	Visinelli, Bolis, Vagnozzi	2018	40 Mpc	short cut through the depth	0.535 Mpc (theirs)	B	gravity's waves	READ	1711.06628
+darksirens	Chen, Zhang	2026	Gpc	dimensions 4.38 +1.91 -1.01, 68 %	none: ours keeps 4 at every such distance (exact)	-	gravity's waves	extract	2606.14549
+ringdown	Mishra, Carullo, Chakraborty	2023	holes of some 60 suns	tidal charge	none: a free number, not tied to l	-	gravity's waves	READ (parts)	2311.03556
+shadow	Lemos, Campos, Brito	2024	1e10 m	size of the Galaxy's own hole	6.4e+09 m (theirs, 95 %, our law)	B	radio picture	READ	2407.04609
+s2	GRAVITY; own sum	2025	some 220 AU	turn as known, to some 14 % (recalled)	1.4 AU (estimate)	B	star orbit	extract; error recalled	2504.02908
+cms2024	CMS	2024	over 1 TeV	one bent depth with an end: M5 over 8.0 TeV	2.3e+09 m if it carried over; it doesn't quite	B	colliders	READ	2405.09320
+atlas2021	ATLAS; own step from two depths to one	2021	some 2.5 TeV	two depths: 11.2 TeV; one: some 16 TeV	1.8e+09 m (estimate)	B	colliders	READ in 2605.18212	2605.18212
+lep	Giudice, Plehn, Strumia	2004	0.2 TeV	one depth: over 2.4 TeV	5.3e+11 m	B	colliders	READ	hep-ph/0408320
+xraybinaries	several	2009 to 2014	holes of 3 to 10 suns	3 to 161 um	none: needs big holes to leak fast	D	holes' leak	READ in the record	0906.5351; 0812.0809
+ripple	Perivolaropoulos; Krishak, Desai	2016 to 2020	Seattle 2007	a ripple 0.1 mm long: 2 errors, or 'strong', by the count used	none: our pull has one sign and no ripple (exact)	-	Seattle 2007	extract (3)	1611.07293; 1904.09462; 2003.10127
+dd-review	Vafa	2026	one flat depth	0.1 to 10 um asked for	not ours	I	dark energy	READ	2610.04909
+dd-cascade	Lee, Randall, Riojas	2026	the same	its dark matter as first drawn is ruled out	not ours	-	gravity's heavy copies	READ (parts)	2609.36234
+dd-gamma	Langhoff	2026	the same	radius under 0.2 um	not ours: loose waves don't stay (deduced)	-	gamma rays, first elements	READ (parts)	2610.01825
+dd-icecube	IceCube	2026	0.5 to 100 TeV	radius under 0.17 um if the neutrino's other hand lives there	not ours as it stands	I	neutrinos	extract	2608.29746
+next-seattle	Apple, Gundlach, Paulson, Ross	2026	gap 20 um, being tried out	none given	some 11 to 18 um; 5 to 9 at best (estimate)	next	torsion balance	READ (report of 1 April 2026)	CENPA Annual Report 2025, 5.2
+next-wuhan	Wuhan, drawn 2022	2022	ranges 40 to 800 um	ten times finer at 300 um	4.6 um	next	torsion balance	READ in the record (853)	CQG 39, ac647a
+next-resonator	Manley and others	2024	gaps from 25 um	drawn	8.7 to 9 um	next	cold ribbon	READ in the record (853)	2406.13020
+next-mini	An and others	2026	gap 15 um	drawn	26 um if known to 4 %; 1.4 by noise alone (estimate)	next	torsion balance	READ (supplement 5)	s41467-026-78187-4
+next-float	Amaral and others	2026	2 to 4 mm	1e-5 at 2 mm, five years to build	3.7 um at best (estimate)	next	floating magnet	READ (parts)	2506.17385
+next-tweezers	Galanis, Geraci	2026	0.9 um	one ring: 18 um radius in its last stage, one error	113 um	next	cold atoms	READ	2610.38660
+next-humboldt	Hoyle's group	2026	under 50 um	still being cleaned up	none given	next	torsion balance	READ (abstracts, Oct. 2026)	APS Far West 2026
+next-et	Torri	2026	two neutron stars	loudness 1000	12 m (theirs, our law)	next	gravity's waves	READ	2611.31279

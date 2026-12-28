@@ -13,7 +13,7 @@ Tanaka, hep-th/0511186 (a); [YE] Yeh and others, 2601.22239; [AC] ACT DR6, 2503.
   X1 (READ; computed) Short-range gravity.  A 2026 review [MU] still has the 2020 torsion balances as the best limits
      from 1 um to 1 mm, so the window's top stays at 10.607 um.  A balance 2.04 times sharper than HUST's would decide
      the dark-energy tie at 7.43 um.  At the 25 um separation proposed in [MR] gravity would be 12 % stronger at the
-     top, 5.9 % at 7.43 um and 0.1 % at 1 um.  Reaching 1 um covers a quarter of the window, in powers of ten.
+     top, 5.9 % at 7.43 um and 0.1 % at 1 um by the far law; by the full law 7.4 and 4.2 (item 890).  Reaching 1 um covers a quarter of the window, in powers of ten.
   X2 (computed) Why light that reaches us cannot weigh sigma.  Sigma enters the expansion only as rho/(2 sigma): 1.4e-28
      when helium formed (1 MeV) and 2e-55 when the background light was released, at the window's top.  It enters clocks
      as 2 l^2/(3 r^2): 1.8e-24 at the Earth's surface, against the 4.6e-5 of the best ground test of redshift [PT].

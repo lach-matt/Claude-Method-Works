@@ -70,8 +70,9 @@ the plane pulls the field to itself. That field would live on our plane and leak
 
 - **It is stable.** M² is negative, but the bulk's bending allows that down to −4. And the plane holds the field back
   enough: b would have to fall below 0.86 for it to run away.
-- **We would hardly feel it.** It has no smallest mass, so on our plane its pull falls as 1/r^5.3 in the potential, where
-  gravity falls as 1/r. At one millimetre and equal strength that is under 10⁻⁸ of gravity.
+- **We would hardly feel it.** It has no smallest mass, so on our plane its pull falls as 1/r^5.3 in the potential,
+  where gravity falls as 1/r. At one millimetre and equal strength that is some 10⁻⁷ of gravity at the most
+  *[2026-12-28, item 890: the far law has a factor of some 30]*.
 
 ## 5. What this does and does not settle
 

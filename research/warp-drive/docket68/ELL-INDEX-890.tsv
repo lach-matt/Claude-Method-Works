@@ -1,0 +1,110 @@
+name	form	power	at_foot	at_top	page	seen	kind	l	root	group	ends
+bulk's gravity G5	G l	1	4.45e-20 m4/kg/s2	7.08e-16	CONSTANT-656	no	-	-	-	gravity	one or both mine, by the law
+our plane's push (tension)	3c^4/(4 pi G l^2)	-2	6.5e61 J/m3	2.57e53	SOLVE-648; WARPTHEOREM 624	bounded	B	under 10.6 um	A	gravity	record's
+fourth root of the push	(push)^(1/4)	-1/2	1330 TeV	10.5	FIELD-ELL-778	bounded	B	under 1.7 mm by light	C	gravity	record's
+bulk's least length l5	(l_P^2 l)^(1/3)	1/3	5.58e-27 m	1.40e-25	WARPTHEOREM 378	no	-	-	D	gravity	one or both mine, by the law
+bulk's own scale E5	h-bar c/l5	-1/3	3.53e10 GeV	1.40e9	ell_higgs H3; 620	could be	I	0.667 nm if the Higgs tie	D	gravity	record's
+the same by the reduced count	E5/(8 pi)^(1/3)	-1/3	1.2e10 GeV	4.8e8	COUNTLIGHT-884	no	-	-	D	gravity	record's
+bulk's own constant	-6/l^2	-2	1.35e19 per m2 (below nought)	5.33e10	WARPTHEOREM 378	no	-	-	A	gravity	one or both mine, by the law
+standing pull at our plane	c^2/l	-1	1.35e26 m/s2	8.5e21	BULK-805	no	-	-	-	gravity	record's
+extra pull at 25 um	2 l^2/(3 r^2) of Newton's	2	4.7e-10	0.12	CHASE-646; GRAVITY-853	bounded	B	10.6 um at 68; 14.6 at 95	A	gravity	record's
+extra pull at 52 um	the same	2	1.1e-10	0.0277	ell_fix X6	bounded	B	the same datum	A	gravity	one or both mine, by the law
+extra pull close by, at 1 nm	4 l/(3 pi r) of Newton's	1	0.283	4500	GRAVITY-853	no	-	too weak to feel	A	gravity	one or both mine, by the law
+power-law strength beta	(2/3) l^2	2	2.97e-13 mm2	7.5e-5	SOLVE-648	bounded	B	10.6 um	A	gravity	one or both mine, by the law
+clock on the ground	2 l^2/(3 R^2)	2	7.3e-33	1.8e-24	CHASE-646	no	-	tested to 4.6e-5	A	gravity	one or both mine, by the law
+our plane's dent at the Sun's edge	G M l/(3 r c^2)	1	4.7e-16 m	7.5e-12	WAVE-643	no	-	-	A	gravity	one or both mine, by the law
+planets' and pulsars' orbits	l^2/r^2	2	1.3e-41 at the Earth's orbit	3.4e-33	GRAVITY-853; WARPTHEOREM 378	bounded	B	some 5 m	L	gravity	one or both mine, by the law
+gravity's wave ahead of light, 40 Mpc	l^2 over distance^2	2	-	-	GRAVITY-853; residue/OUTSIDE	bounded	B	0.5 to 2 Mpc	L	gravity	no numbers
+heat that 1987's star loses to the depth, over the most allowed	l/1.4 km	1	4.8e-13	7.6e-9	FIELD-ELL-778	bounded	B	1.4 km	I	gravity	one or both mine, by the law
+energy a hard hit loses to the depth, at 13.6 TeV	(E/E5)^3	1	1.5e-18	2.3e-14	new here (law: 649, 853)	no	-	too small	O	gravity	one or both mine, by the law
+time a loose wave of gravity stays	some 0.6 l/c	1	1.3e-18 s	2.1e-14	FIELD-855	no	-	-	-	gravity	record's
+mass that ties two bodies in 1 s at a gap of l	(3 pi h-bar l/4G)^(1/2)	1/2	5.0e-17 kg	6.3e-15	BOND-729	could be	M	as the balances	A	gravity	record's
+count of the twin theory (rank)	(pi/2)^(1/2) l/l_P	1	5.2e25	8.2e29	WARPTHEOREM 378; ell_fix X6	no	I	a whole number would fix l; 28 to 72 gives 22 to 57 l_P	F	gravity	one or both mine, by the law
+bits where the two ends of the corridor meet	(pi^2/2 ln2)(l/l_P)^2	2	1.21e52	3.07e60	WARPTHEOREM 378, 624	no	I	0.584 nm if it is the Earth's README	G	gravity	one or both mine, by the law
+Planck span of a hole's inside	(l/l_P)^(8/3)	8/3	2.0e68	3.3e79	WARPTHEOREM 378	no	-	-	F	gravity	one or both mine, by the law
+the bulk's face under our sky	82; 73 l	~1	5.5e-8 m	7.7e-4	VALLEY-857; VALUE-823	no	-	-	H	gravity	record's
+where a neighbour has half our gravity, d(n)	0.35 l	1	2.3e-10 m	3.7e-6	BEAT-814; VALUE-823	no	-	-	A	gravity	record's
+where light would be half ours	43.7; 38.9 l	~1	2.9e-8 m	4.1e-4	CHECK-ALLOW-804	no	-	-	-	gravity	record's
+farthest a neighbour's weight stays plain	57; 47 l	~1	3.8e-8 m	5.0e-4	HALO-854	no	-	-	-	gravity	one or both mine, by the law
+greatest magnetism our plane bears	(mu0 x push)^(1/2)	-1	9.0e27 T	5.7e23	FIELD-ELL-778; MOVED-776	bounded	B	1.7 mm	C	light and fields	record's
+light on light at 10 TeV	E^6/push^2	4	7e-17 fb	4.5	FIELD-ELL-778 F7	bounded	B	1.7 mm	C	light and fields	one or both mine, by the law
+light slowed by a magnetar	B^2/push	2	6e-35	1.5e-26	FIELD-ELL-778	no	-	nothing sees it	C	light and fields	one or both mine, by the law
+two swings of light in 2.5 T	B^2/push	2	4e-56	1e-47	FIELD-ELL-778	bounded	B	51,000 km	C	light and fields	one or both mine, by the law
+turn of light on the street	(B/B*)(length/l) 3^(1/2)	-	-	-	MOVED-776	no	-	-	C	light and fields	no numbers
+weight of our magnetic pole	39 x (push)^(1/4)	-1/2	51700 TeV	410	HALO-854 h19; WEIGHT-677; 778	bounded	B	10 cm	C	light and fields	record's
+heavy field's weight at strength one	(push/2)^(1/4)	-1/2	1117 TeV	8.86	HEAVY-659	bounded	B	230 um	C	light and fields	record's
+the most it may weigh	5.2 times that	-1/2	5834 TeV	46.3	HEAVY-659	no	-	-	C	light and fields	record's
+our plane's thickness at strength one	h-bar/(M c)	1/2	1.8e-22 m	2.2e-20	HEAVY-659; HAND-884	bounded	B	the same datum	C	light and fields	record's
+pull of light's heavy waves on all matter, Y	1/M^2	1	2.6e-9	4.1e-5	BORN-675; FIELD-ELL-778	bounded	I	90 um if matter sits in the middle	C	light and fields	one or both mine, by the law
+wave as long as l, its energy	2 pi h-bar c/l	-1	1860 eV	0.117	M 606; LIGHT-823; VALUE-823	could be	I	10 to 121 nm if it is extreme ultraviolet	J	light and fields	one or both mine, by the law
+leak's own energy	h-bar c/l	-1	296 eV	0.0186	X17-699; LIGHT-664	no	-	-	-	light and fields	one or both mine, by the law
+separate field's weight in the bulk	1.65 h-bar c/l	-1	489 eV	0.0308	OURPLANE-660	no	-	no smallest weight on our plane	E	light and fields	one or both mine, by the law
+separate field's own pull at 25 um, if as strong	(l/r)^4.3	4.3	2.4e-20	0.025	LEAK-649, 4	could be	M	untried	A	light and fields	one or both mine, by the law
+dark energy for a content of one	h-bar c/(16 pi^2 l^4)	-4	1.0e9 J/m3	1.6e-8	DEPTH-823; SOLVE-648	seen	I	one l for each content	E	light and fields	record's
+content that the dark energy asks	16 pi^2 rho l^4/(h-bar c)	4	5.2e-19	0.0332	SOLVE-648	no	I	the same	E	light and fields	record's
+light field's hold on the leak, for a Planck unit	l^4	4	4e-19	0.0256	LIGHT-664	no	-	-	E	light and fields	one or both mine, by the law
+swing of the six leaks that gives our dark energy	by 665's law	-	0.003	1.37	VALUE-823; LIGHTLAW-665	could be	I	8.8 um at the most; 7.4 a quarter out	E	light and fields	record's
+count's light if its strength goes by the bend	(h-bar c/l)^2/M_P^2 over gravity	-2	2.0e-13	8.0e-22	COUNTLIGHT-884 L9	bounded	I	over 0.74 to 0.76 nm	M	light and fields	record's
+count's light at the bulk's own scale	(E5/M_P)^2 over gravity	-2/3	3e20	5e17	COUNTLIGHT-884	bounded	D	out at every l	M	light and fields	record's
+light that is only held by the bend	l/(pi r) too strong in an atom	1	4.8	7.6e4	CROSSING-757	bounded	D	under 3e-21 m by stars	C	light and fields	one or both mine, by the law
+light's cone bent by the bulk's grain, second power	(E/E5)^2	2/3	8.0e-14 at 1e4 GeV	5.1e-11	new here; AMATERASU-779 has the like	bounded	D	under 9e-14 m: no such grid	O	light and fields	one or both mine, by the law
+hand held as our matter is, rest energy	as the heavy field	-1/2	1.1e6 GeV	8.9e3	HAND-884	no	-	-	I	matter	record's
+hand held as close as z(n) asks	(tie one, 0.05 eV) goes as 1/l5	-1/3	1270 GeV	50.5	HAND-884	no	-	-	I	matter	record's
+its tie, for a rest energy of 1.3 keV	(weight^2/(M l5))^(1/2)	-1/6	4.8e-5	9.7e-6	HAND-884	no	-	one product of three unknowns	I	matter	record's
+life of the heaviest neutrino, hand of 1.21 keV	exp(2 M l ln(2 M/m))	-	1e9 years	endless	HAND-884 t16; CHECK-HAND-884, 4	could be	I	under 0.46 to 2.0 nm if they are gone	I	matter	record's
+life of a neutrino whose partner is as loose as gravity	1/(m l)^2, for each eV	~-2	1e-2 s	7e-11	CHECK-NEUTRON-866, 2	bounded	D	under 2.4 nm by the Sun; the star goes below the foot	I	matter	record's
+neutrino's weight by the bulk's scale, no count kept	v^2/E5	1/3	858 eV	2.16e4	HAND-884 t4	seen	D	1.3e-22 m	I	matter	one or both mine, by the law
+proton's life by the bulk's scale, no law	E5^4	-4/3	1e12 years	2.5e6	COUNTLIGHT-884; CHECK-879, 4	bounded	D	under 1e-26 m (new): so a law keeps the count	O	matter	record's
+gravity's part of an atom's inner pull	G5, less where the atom is under l	~0.92	3e-38	2.3e-34	CELLS-864	no	-	-	A	matter	record's
+grain's part in our plane's own gravity	14 to 15 Planck lengths	0	2.4e-34 m	2.4e-34	CHECK-VALUE-823; 659	no	-	it doesn't hang on l	C	matter	record's
+radius of the README's hole (a body)	(2 N ln2/pi^2)^(1/3) l5	1/3	8.5e-18 m	2.14e-16	BITS-702; ONEHOLE-834	could be	C	N given	G	the trip	record's
+its energy E	3 pi c^4 r^2/(8 G l)	-1/3	1.54e19 J	6.1e17	BITS-702; ENERGY-785	could be	I	9.8 nm where E is the body's own rest energy	G	the trip	record's
+its clock	r/c	1/3	2.8e-26 s	7.1e-25	EDGE-850	no	-	-	G	the trip	record's
+its warmth	h-bar c/(2 pi r)	-1/3	3.70 GeV	0.147	BOND-729	could be	C	N given	G	the trip	record's
+example README's hole	the same law, 2.74e15 bits	1/3	4.06e-22 m	1.02e-20	WARPTHEOREM, statement	could be	C	N given	G	the trip	record's
+example README's energy	the same	-1/3	3.53e10 J	1.40e9	WARPTHEOREM, statement	could be	C	N given	G	the trip	record's
+hole's width over the depth	r/l	-2/3	1.27e-8	2.0e-11	BOND-729	no	-	-	G	the trip	record's
+energy for each atom	E/atoms	-1/3	14 GeV	0.57	BUILD-720	could be	C	N given	G	the trip	record's
+E over the body's m c^2	E/(m c^2)	-1/3	2.4	0.097	ENERGY-785, 4	could be	I	9.8 nm, from both sides	G	the trip	record's
+lines through the hole	some push^(1/2) r^2	-1/3	1.4e9	5.5e7	EDGE-850	no	C	N given	G	the trip	one or both mine, by the law
+time the README takes to leave	N r/(c x lines x lanes)	~0.72	1.7e-7 s	1.8e-4	EDGE-850	could be	C	N given	G	the trip	one or both mine, by the law
+write without lines	N r/c x light's number	1/3	228 s	5723	BITS-702	no	-	superseded by the lines	G	the trip	record's
+power through that write	1/r^2	-2/3	1.3e16 W	2.1e13	SEEN-702	could be	C	N given	G	the trip	record's
+warmth's wave that carries it	2 pi r	1/3	5.3e-17 m	1.34e-15	LIGHT-823; MOVED-776	no	-	-	G	the trip	one or both mine, by the law
+gap between the two planes, 3.7 radii	r	1/3	3.1e-17 m	7.9e-16	NEIGHBOURS-788	no	-	-	G	the trip	one or both mine, by the law
+what the empty sky leaves short on n's lines	some r^-1	~-0.38	2.2e-20	5.5e-22	EDGE-850	no	-	-	G	the trip	one or both mine, by the law
+charges it needs so as not to slide off	holds itself at small l	-	0	15800	VALUE-823, 6; RULED-702	could be	I	none needed under some 6 nm	G	the trip	record's
+the lone hole's life, bare	r^4/l^... with kinds counted	~0.39	274 s	11710	OLDHOLES-887 p1	could be	C	N given	G	the trip	record's
+width of an old hole of 1e17 g	(8 G l W/3 pi c^2)^(1/2)	1/2	6.49e-12 m	8.18e-10	OLDHOLES-887, 1	could be	M	weight and warmth together	N	holes	one or both mine, by the law
+warmth of the same hole	h-bar c/(2 pi r)	-1/2	4.8 keV	0.038	OLDHOLES-887, 1	could be	M	l = 3 h-bar^2 c^4/(32 pi G W (kT)^2)	N	holes	one or both mine, by the law
+largest hole that is small	0.42 c^2 l/G	1	1.9e20 g	3.0e24	OLDHOLES-887	could be	-	-	N	holes	record's
+least old hole still here	weight^2 x l	~-1/2	2.5e12 g	1.8e10	OLDHOLES-887	could be	M	untried: see the next	N	holes	record's
+warmth of holes that end now	the same, by the law of life	~-1/4	971 keV	92	OLDHOLES-887	could be	M	untried	N	holes	record's
+least weight that may be all dark matter	the same	~-1/2	6.1e15 g	4.8e13	HALO-854; OLDHOLES-887	bounded	-	a mark on weight, not on l	N	holes	record's
+hole that falls in at one push	0.2 c^2 l/G	1	2e20 g	3e24	OLDHOLES-887; CHECK-OLDHOLES-887, 1	could be	I	a roof: 0.4 um (0.05 to 11) by 887's reader; 0.03 on the page	H	holes	record's
+width at which a bare one slips off	bend against own part	2/3	4.2e-18 m	2.6e-15	OLDHOLES-887 p6	no	-	-	N	holes	record's
+warmth where its glow breaks off	h-bar c/(2 pi r)	-2/3	7.5 GeV	0.012	OLDHOLES-887	could be	M	untried; hangs on 684	N	holes	record's
+weight one second before the end, if it stays	(t/l)^(1/2)	~-1/2	10.6 kg	0.081	OLDHOLES-887 p14	could be	M	untried; it slips first	N	holes	record's
+least hole that lines put out	0.39 l wide	1	1.6e20 g	2.6e24	OLDHOLES-887 p7	no	-	-	N	holes	record's
+e-fold of an old hole in the Sun's heart	3 v/(8 G l d)	-1	8.9e11 years	5.6e7	WRAPPED-886 w15	could be	I	over 4 um a Sun born with one is gone (mine); 0.5 um by 887's reader	N	holes	record's
+part of its weight eaten in one pass of a neutron star	8 G l d L/(3 c^2)	1	1.8e-14	3.0e-10	CHECK-HALO-854 c9; new form	could be	I	untried; needs holes under 4e15 g	N	holes	one or both mine, by the law
+departure of a 3-sun hole from plain gravity	(l/r)^2	2	5.7e-27	1.4e-18	WARPTHEOREM M1; HOLE rows	no	-	-	L	holes	one or both mine, by the law
+depth that a 3-sun hole reaches	l ln(r/l)	~0.96	2.0e-8 m	2.2e-4	WRAPPED-886 w17	no	-	-	L	holes	record's
+old leak of large holes	weight^3/l^2	-	-	-	GRAVITY-853, 4; residue/OUTSIDE	seen	D	under 3, 8, 13, 80, 161 um	B	holes	no numbers
+heat of the first plasma at one push	(push)^(1/4)	-1/2	546 TeV	4.3	OLDHOLES-887	could be	-	needs a thermometer	H	the sky	record's
+heat on leaving a common hole	the same at 4.76 pushes	-1/2	806 TeV	6.4	BIRTH-730	could be	-	needs a thermometer	H	the sky	record's
+its age then	some l/c	1	1.1e-19 s	1.7e-15	BIRTH-730	no	-	-	H	the sky	record's
+growth of the sky then	5.76 c/l	-1	2.6e18 per s	1.6e14	BIRTH-730	no	-	-	H	the sky	record's
+most heat that the oldest light allows	3 to 34 (push)^(1/4)	-1/2	3900 TeV and up	31	CHASE-646, 3	bounded	-	a ratio, no l	H	the sky	record's
+pitch of waves made when the sky was l wide	c/l, stretched	-1/2	78 mHz	0.62	CHASE-646, 4	could be	M	every l is in LISA's band	K	the sky	record's
+the most that inflation may weigh	by r under 0.033	~-0.35	3e9 GeV	1e8	CHASE-646, 4	no	-	-	H	the sky	record's
+plane's own weight over its push at 1 MeV	rho/(2 push)	2	5.5e-37	1.4e-28	CHASE-646	bounded	B	under 9e7 m (new, for 1 in 100)	H	the sky	one or both mine, by the law
+extra heat from the hot start	hangs on the heat over the push	0	0.04 kinds	0.04	BIRTH-730; 853	bounded	-	no l in it (exact in form)	H	the sky	record's
+c(n)'s half over what is asked, side by side	hands' part in a gap	~-0.76	2200	1.4	SORTING-884; CHECK-HAND-884	could be	I	under some 4 um; 0.5 once thinned (889); 0.2 or 0.02 by heat	H	the sky	record's
+how deep the first hands now lie	exact in a bulk at rest	1	5.4e-8 m	7.6e-4	HAND-884 t10	no	-	-	I	the sky	record's
+hands made, over what is asked	one number in form	~-0.08	1.1e5	5e4	SORTING-884 b6	no	-	no l in it	I	the sky	record's
+our heat for a tide that weighs as matter	l^(-1/3)	~-1/3	38 GeV	1.4	FIELD-855, 4	could be	I	needs that heat	N	the sky	record's
+bits shared at one birth, a cubic metre	by the face's area	1/2	1.9e21	2.4e23	BIRTH-730; BOND-729	no	-	-	H	the sky	record's
+their waves today	the same	1/2	1.4e11 m	1.7e13	BOND-729	no	-	-	H	the sky	record's
+second light angle as dark matter, its part	l^-4	-4	2e-4	3.1e-21	FIELD-855	bounded	I	0.08 nm if it is all of it	N	the sky	one or both mine, by the law
+pitch of the hum of the bumps that made old holes, at one push	stretched light's reach	-1/2	20 mHz	0.16	CHECK-OLDHOLES-887, 1 (c6)	could be	I	with the holes' weight it gives l	H	holes	record's

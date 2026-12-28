@@ -26,8 +26,8 @@ The best limits from 1 μm to 1 mm are still the two torsion balances of 2020, a
 
 | ℓ | Extra strength of gravity at 25 μm | What it would take |
 |---|---|---|
-| 10.607 μm (top) | 12 % | today's limit |
-| 7.43 μm (the dark-energy tie) | 5.9 % | 2.04 times sharper than HUST |
+| 10.607 μm (top) | 7.4 % *[2026-12-28, item 890: 12 was the far law, used too near; in force 19]* | today's limit |
+| 7.43 μm (the dark-energy tie) | 4.2 % *[890: 5.9 likewise; in force 11]* | 2.04 times sharper than HUST |
 | 1 μm | 0.11 % | 112 times sharper |
 | 0.667 nm (bottom) | 5 in 10¹⁰ | out of reach |
 
