@@ -1,0 +1,24 @@
+experiment	year	source	distance	published	points or limits	excess or lack	used here	how known
+Seattle balance, 18 and 120 holes	2020	PRL 124, 101101 (2002.11761); dissertation J. G. Lee, Univ. of Washington 2020	gaps 52 um to 3.0 mm	strength 1 out over 38.6 um (95 %); strength and error at 66 ranges	POINTS: 95 runs, 3 torques each (app. A)	none; best extra pull at 7.1 um gains 3.3 in chi^2, under 2 sigma	refitted: r^-3 term (1.2 +- 1.8)e-4; room 28 um (t 1) at 95 %	READ
+the same, power laws	2021	CQG 38, 085020 (accepted manuscript)	the same	r^-3 term under 2.5e-4 (68 %)	limits	none at 2 sigma	my refit gives 2.2e-4	READ
+Seattle, first of that kind	2013	named in 2002.11761 (thesis T. S. Cook)	gaps 57 um to 2.0 mm	42 um for strength 1 (as quoted in 2406.13020)	not published as a result	held back: "hints of a subtle systematic effect"	not used	READ (in the 2020 paper)
+Seattle balance, 42 holes	2007	PRL 98, 021101 (hep-ph/0611184); PRL 98, 131104	gaps 55 um to 9.53 mm	strength 1 out over 56 um (95 %); r^-3 term under 1.3e-4 (68 %)	points in figures only; 87 read off by another author (1611.07293, table II)	best -0.0037 at 2 mm, 3.5 in chi^2, under 2 sigma; 1611.07293 reads a ripple of 0.1 mm: 10 % of chance runs do as well	used once, taken as centred on nought: 14.6 um becomes 13.7	READ
+Wuhan balance	2012	PRL 108, 081101	gaps from 0.4 mm	strongest of its day at 0.7 to 5 mm	limits	none (95 %)	not used	READ (abstract)
+Wuhan balance	2016	PRL 116, 131101	gaps from 295 um	strength 1 out over 59 um (95 %)	limits	none (95 %)	taken over by 2020	READ (abstract)
+Wuhan balance	2020	PRL 124, 051301; its torques in 2212.06032, app. C	gaps 210, 230, 295, 1095 um	strength 1 out over 48 um (95 %); r^-3 term under 7.5e-5 (68 %)	POINTS: four means, 0.5, -0.6, -0.5, -0.8 e-17 N m, each +- about 1	none; all within 1 sigma of nought	refitted: room 14.5 um (t 1) at 95 %	READ
+Wuhan, two measurements of G	2021	PRL 126, 211101	5 to 500 mm	strongest there, 1e-4 at best	limits	none	too far out	READ (abstract)
+Wuhan, next design	2022	CQG 39 (ac647a)	ranges 40 to 800 um	on paper: ten times better at 300 um	design	-	what comes next far out	READ (abstract)
+gold spheres, Vienna	2021	Nature 591, 225	millimetres	gravity of 90 mg seen, to some 10 %	points in figures	none	too coarse	recalled; figure from 2605.18212
+atoms beside a mass, Berkeley	2024	Nature 631, 515	millimetres	33.3 +- 5.6 +- 2.7 nm/s^2, as Newton	value	none	too coarse	READ (abstract)
+milligram balance	2026	Nature Communications, s41467-026-78187-4	gaps 0.654 to 1.554 mm	G to 5 %	points in figures	none	too coarse; at 15 um, on paper, of use	READ (abstract, parts)
+cold cantilever, Stanford	2008	PRD 78, 022002 (0802.2350)	ranges 4 to 66 um	strength 14,000 out at 10 um (95 %)	limits and mean values (table 5)	all means above nought, laid to noise	a room of 14.6 um is 4e-4 of its limit	READ (table)
+levitated spheres, Stanford	2021, 2026	PRD 104, L061101; Sci. Rep. 16, 5180 (2412.13167)	gap 6 um	strength 1e7 out at 5 um, 1e6 over 10 um (95 %)	limits; data on request	power above noise, but not of the shape sought: stray light	2e6 times too weak	READ
+Casimir pendulum, Yale	2011	PRL 107, 171101 (1108.2547)	gaps 0.7 to 7 um	best then for 0.4 to 4 um; 2e9 at 1 um	limits	none	far too weak	READ; the number from 1408.3588
+Casimir, Tokyo	2009	PRL 102, 171101 (0904.1834)	gaps 0.48 to 6.5 um	3e10 at 1 um	limits	none	far too weak	READ; the number from 1408.3588
+without Casimir's force, Indiana	2016	PRL 116, 221102	ranges 30 to 8000 nm	up to 1000 times better	limits	none	far too weak	READ (abstract)
+neutrons over a mirror	2015	1512.09134	range 5.6 um	strength 2.4e11 out (95 %)	limits	none	far too weak	READ
+review	2026	2605.18212 (Sept.)	1 pm to planets	the two 2020 balances still lead from 1 um to 1 mm	curves	names none	the list checked against it	READ
+micro-resonator	2024	PRD (2406.13020)	gaps 25 to 75 um	on paper, at 0.1 K: strength 1 at 10 um (2 sigma)	design; a first device hums 100 times too loud	-	like sides seen from 9 um up (estimate)	READ
+SKY: holes with a star	2009, 2014	0906.5351; MNRAS 438, L21; others	holes of 3 to 10 suns	l under 161, 80, 18, 3 um	limits	the orbits shrank faster than gravity's waves ask	rests on a leak that isn't believed any more	READ (parts)
+SKY: the same, new timing	2025	ApJ, 10.3847/1538-4357/add925	A0620-00, J1118+480	-1.1 +- 1.3 and -2 +- 11, 1e-12	values	no shrinking seen	8 um by the old leak (estimate); not counted	READ (table)
+SKY: gravity's wave of 2017	2018	1711.06628	40 Mpc	l under 0.535 Mpc	limit	none	says nothing of t	READ (abstract)

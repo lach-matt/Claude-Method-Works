@@ -101,6 +101,9 @@ of ℓ's window, 10.607 μm and 0.667 nm. *Strength*: the heavy field's (659).
 | light's heavy waves: HL-LHC; 100 TeV (1609.08157) | 5.2; 23 TeV | 31; 1.6 μm | strength one, matter in the middle |
 | light on light at 10 TeV itself, 1 per ab | M 16 TeV | 4 μm (estimate) | such a machine; none READ |
 
+*[Item 853 (`GRAVITY-853.md`, `CHECK-GRAVITY-853.md`): 9 μm at two errors, 4 with scale and gap known (estimate), and
+not 2 to 5.]*
+
 - **FCC-hh's light just touches today's top.** At the top it would make 2 to 3 such pairs in its whole life by the plain
   law, some 20 at strength one, under 1 at a tenth (computed). A 5σ finding by the plain law needs ℓ over 14 μm, and
   gravity has shut that at 68 %, not at 95.

@@ -90,6 +90,9 @@ and a holder for the way. **So all of t is open to gravity, about ½ to 1 to our
   drifts. Nothing measured so far decides, and I don't rule.
 **Its words for M.** *Too strong:* the charges; "our gravity would go too"; "we aren't on the slope of one". *Too weak:*
 what the lost hold costs. *Left out:* M's one hole; their matter; the scale. *Right:* the constant, "both ways".
+  *[Item 853 (`GRAVITY-853.md`, `CHECK-GRAVITY-853.md`): too strong. It would show a neighbour, above or below, or a
+  side whose bend steepens. It doesn't tell a summit from a slope. The rooms here are at 68 in 100; at 95 they are 65,
+  45 and 14.6 to 7.3.]*
 
 **For M, in plain words (in place of the page's).** Yes, we could lean on a stronger universe, and your constant can
 stay. Walls that push a hair less on our far side would do it, and magnetism may be what makes them. All that is measured

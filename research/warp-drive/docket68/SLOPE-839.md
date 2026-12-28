@@ -159,3 +159,6 @@ off, and no amount of magnetism holds it long enough, for the lines tear. The on
 our two sides at least about half alike. If we do lean, that other universe has stood as long as ours, for if it went
 our whole sky would fall in at once. And its matter would weigh on us without being seen. That is one place to look;
 measuring gravity at two very short distances is the other.
+*[Item 853 (`GRAVITY-853.md`, `CHECK-GRAVITY-853.md`): gravity at two very short distances would show that another
+universe is near, not whether it is the stronger one. The rooms on this page are at 68 in 100; at 95 they grow 1.37
+times (65, 45; 14.6 to 7.3).]*
