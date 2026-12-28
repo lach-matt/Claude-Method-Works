@@ -26,7 +26,7 @@ the difference to the bulk.
 **The 25.** An orbit that turns l times needs shell l + 1 at least (exact). The chart asks for less.
 | cells | kind | steps short | another pull (computed) | who takes its turn in strong lines *(Q2)* |
 |---|---|---|---|---|
-| 17 to 26 | 2d | 1 | **opens:** level with 2s if it grows as the distance | 17 goes under 2s at 2.9e4 T |
+| 17 to 26 | 2d | 1 | **opens:** level with 2s if it grows as the distance | hydrogen's 3d goes under 2s at 2.9e4 T |
 | 12 to 16 | 1p | 1 | never as low as the first s | 12 taken at 1.7e5 T, in helium |
 | 2 to 11 | 1d | 2 | never | 2 taken at 5.1e5 T, in lithium |
 - **So 1d is more shut than 2d,** by two steps against one. 1p has one step, but no pull toward the middle mends it: the
@@ -121,9 +121,9 @@ The record's rule says 2.5 to 3.6. From 3.1 on scandium's electron would skip 3d
 |---|---|---|---|
 | 7e-4; 0.11 | 1.8e11; 2.6e13 | all ten apart; four and six gone | 0.025, 0.005; 2e-3, 4e-4 |
 | **1.4e4** *(Q2)* | 3.4e18 | **the ten begin to fill of themselves** *(c)* | 5.7e-6; 1.1e-6 |
-| 2.9e4 | 6.9e18 | 2d's first seat goes under 2s, in hydrogen | 4e-6; 8e-7 |
-| **1.7e5** | 4.0e19 | **helium's seat empties, 1p's first seat fills** (READ) | 1.7e-6; 3e-7 |
-| 5.1e5 | 1.2e20 | that orbit is full in lithium, next to the first s (READ) | 1e-6; 2e-7 |
+| 2.9e4 | 6.9e18 | hydrogen's 3d goes under its 2s *(Q2)* | 4e-6; 8e-7 |
+| **1.7e5** | 4.0e19 | **helium's seat empties, its own 2p fills** (READ; Q2) | 1.7e-6; 3e-7 |
+| 5.1e5 | 1.2e20 | lithium's own 3d fills (READ; Q2) | 1e-6; 2e-7 |
 - *(c)* Calcium's outer electron leaves 4s for 3d (READ, PMC12573758; Q2). *Ours: near nought; the map's ruler goes to
   3e42; 2e38 per m².* In e(n) each takes 0.093 of the lines (exact).
 - **Dead stars have such lines** *(READ, Q2)*: white dwarfs up to 1e5 T, neutron stars to 1e9. *So does the corridor's

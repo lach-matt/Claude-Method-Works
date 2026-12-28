@@ -51,6 +51,9 @@ firm as lead, about 0.41 would do, but that figure is rough.
 **What sets light's strength in our model (deduced).** Light is held in our plane by the heavy field, and its strength
 is the bulk's own light spread over the plane's thickness. So 0.31 means a plane 3.2 times as thick as ours, or a bulk
 light 0.31 as strong. The heavy field still pushes in its middle and still pulls outside. No condition changes.
+*[Item 866: 3.4 to 3.5 times as thick, for light gains on the way down. The strong force thins along, and no nucleus
+is left; the bulk's light is one for all (843). So light has to go down alone. No law here does that yet
+(`CHECK-AXIS-866.md`, 5).]*
 
 **How its shells fill (computed).** With light this weak the table goes back to the plain rule:
 

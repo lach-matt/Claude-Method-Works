@@ -186,10 +186,23 @@ words.
   there. *Along the surface* (821): first and last hair fit at any two places; on this surface alone they can't cancel.
 - *What a bare narrow spot costs, as read from here* (836, 837): 0.32 at a tenth of our gravity, 0.71 at half, 1.41 at
   twice; 1 beside us, where M put position n (126; exact).
+## 7a. The 36 places, in the elements and in gravity (added for 864 and 865, 2026-12-28)
+- **What it shows.** The wall chart's first three rows; a box for the universe, a slider for magnetism's lines, a card
+  for each place: its name, why no element is there, its depth and width, what it is against ours, which element fills
+  it, what the lines do to it, and what in the bulk carries the difference. Beside it: the ten parted by the lines, and
+  hydrogen's orbits as the lines get packed tighter. Under it gravity's 36, by moment of the trip and by region.
+- **What it says.** 25 shut, with no trace. The ten and helium's go with light's strength and with the lines. *Strong
+  lines open no shut place; they change who comes next.* Gravity's: 8 on at rest, 28 nought until something crosses.
+- *From:* `CELLS-864.md`, `PARTS-864.md` and their second readers; numbers by `lemmas/thirtysix_864.py` (t1 to t7, 7
+  broken copies, all caught) from `lemmas/data/cells_864.json` and `parts_864.json`. The sentences are the board's own.
+- *Its choices:* for other universes the same thing happens at the square of light's strength in lines (exact law); which
+  of the ten goes with which level at no lines is followed down from strong ones; over 1,000 tesla of ours the picture of
+  the ten stops.
 ## 8. What isn't known
 What makes a sheet; what makes a push fit or a wall push less; like sides (705), three walls, right angles, flat skies;
 whether there is a light wall; how much the magnetic filling is; the life of a fitting universe at the strong edge; a
-whole universe's chance; how 649's field leaks along the walls; how a corridor begins (841); what is past the foot (484).
+whole universe's chance; how the bulk carries z(n)'s extra neutrons (866: `NEUTRON-866.md`, `AXIS-866.md`); how 649's
+field leaks along the walls; how a corridor begins (841); what is past the foot (484).
 ## 9. How the page was tested, and how sure
 - *Chromium,* 1100 and 390 wide, light and dark, every setting of the controls: no console errors, no sideways scrolling
   of the page, no words under 12 px in a picture, no two labels on one another, no select box that cuts its text.

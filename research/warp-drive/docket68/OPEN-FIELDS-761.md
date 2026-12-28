@@ -165,6 +165,8 @@ filling grips 10 of the 12.**
 - *What fills the bulk.* The least pole the known particles allow carries colour and the weak charge as well (677).
   One filling of it holds 10 of the 12 force fields, two hold all 12 (computed, taking a filling to work as a
   superconductor does with the forces turned about). So 676's one filling isn't quite enough.
+  *[Item 866: at rest one filling holds 8 or 7 of the 12, light not among them; two hold all 12 (exact for a filling
+  as one field, two hands: `AXIS-866.md`, 3; `CHECK-AXIS-866.md`, 1). So one isn't enough at all.]*
 - *Matter.* It stays at our place if its mass turns sign across each of the four walls: 4 states in all, and one hand
   only with one more condition (exact, B3, flat walls). The heavy field does it for the depth. For three walls new
   fields are needed, as 754 wants for other reasons. *Against it:* 742 has a closed heavy field hold both hands alike.

@@ -248,6 +248,8 @@ O3gs's draft takes the off-plane motion out of its "every disturbance".]*
 1. **That the bulk on both sides is filled with condensed magnetic charge, and that light's strength across our
    plane follows cos² of the heavy field's angle** (H6; M's 676 on 675). No magnetic charge has been seen. The field
    is outside the known particles and the 26 constants.
+   *[Item 866: one filling of the least pole, taken as one field at rest, doesn't keep light; two do. MB takes light's
+   law as given, so no word moves.]*
 2. If M wants the nine rows to rest on MB alone: **that a hole in its well stays there against its own heat, and
    keeps its charges, through the write and its life** (the estimates of section 4).
 

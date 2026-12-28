@@ -19,6 +19,10 @@ work. The first three positions, x(n), y(n) and z(n), are in `TABLES-689.md`.
 | **d(n)**, half our gravity | the bulk's bend, to half | **exactly** |
 | **e(n)**, 1 to 240 together | light, to 0.31 of ours | yes, at another size |
 
+*[Item 866, for b(n) and e(n): if light is weak because the plane is thicker, the strong force thins along, and no
+nucleus is left; the bulk's light is one for all (843). So light has to go down alone. No law here does that yet
+(`CHECK-AXIS-866.md`, 5).]*
+
 - **No energy condition changes in any of them.** Only amounts do, and in c(n) not even an amount.
 - **d(n) is the position 2 this record has carried since your 200.** Row B6 holds for it exactly.
   *[Item 700: too much. d(n) has the bend of 200, half of ours, and B6's words fit it. At 200 position 2 also had twice
