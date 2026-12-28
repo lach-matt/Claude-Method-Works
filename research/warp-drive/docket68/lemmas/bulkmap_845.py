@@ -362,7 +362,7 @@ def places():
          [["with a bend of its own", "weaker"], ["0.35 of ℓ down our own depth", "depth"]],
          "In our bulk its place is a potential one: 0.35 of ℓ down."],
         ["e", "e(n)", "", *weak("y"),
-         tie % ("0.31", "0.31") + " One cell with y(n).",
+         tie % ("0.31", "0.31") + " Alike with y(n) in every amount.",
          "Elements 1 to 240.", [["", "ye"]], ""],
         ["2b", "2b", "", dict(g=2), dict(push=2),
          "Twice our gravity. As it was built it has our push. To stand it needs twice ours.",

@@ -195,7 +195,7 @@ WORDS = {
     "The bulk as everything, each universe a cell": ("CONDITIONS-686.md", "energy conditions"),
     "The bulk with one depth (five dimensions)": (
         "CORRIDOR-8D-727.md", "Empty five-dimensional gravity is a true piece of the classical 8D theory"),
-    "The map of the bulk, 81 regions": (
+    "The map of the bulk, 81 places": (
         "BULKMAP-815.md",
         "81 regions"),
     "The chart of universes, out to the two edges": (
