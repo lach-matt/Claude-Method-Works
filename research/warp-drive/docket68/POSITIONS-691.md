@@ -130,6 +130,9 @@ odd number and no partner.
 electron's charge is halved other particles pay, and in some of the ways a second particle of minus a half is left.
 Heavy, and kept from turning into an electron, it makes a core of plus a half on a proton. No charge of the known law
 keeps it.]*
+*[879 (`CHECK-879.md`): print has a law that would keep it, a rule of even and odd for families; it would have to be
+put in. Two other pieces are kept by charge itself: one of −3/2 on a helium nucleus, or two of −¼ on a proton. Nothing
+shows that a(n) has any of them.]*
 
 **Can a charge be halved?** In the known laws an electron's charge can be shifted that way without a contradiction
 (READ by an agent). It then strains against what neutrinos are seen to do. In our universe the two charges cancel to 1

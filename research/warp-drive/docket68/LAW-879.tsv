@@ -1,0 +1,47 @@
+id	authors	year	what_it_says	how_read	used_for
+2610.11839	Calibbi, Fuyuto, Heinz, Zupan	2026	bounds in one table: mu to e light 1.5e-13, to three e 1.0e-12, at gold 7e-13; known law 1e-55	READ; Table 3 p. 7, Eq. 3 p. 3	witness
+2504.15711	MEG II	2025	the newest search for mu to e and light; known law about 1e-54; earlier bound 3.1e-13	READ; introduction (the new number from 2610.11839)	witness
+2608.23009	Belle II	2026	tau to mu and light under 9.5e-8 (90%) with 428 fb-1	READ; Eq. 10	witness
+2103.12994	Belle	2021	tau to mu and light under 4.2e-8, to e and light under 5.6e-8	READ; Eqs. 11, 12	witness
+2609.32531	Prasad, for Belle II	2026	lepton flavour accidentally conserved; three light ones from tau under 1.3e-8 to 2.5e-8	READ; p. 2, 5, 6	witness, habit
+2612.04125	Girotti, for Mu2e	2026	Mu2e still being built; aims four orders lower	extract; abstract	witness
+1909.02021	Altmannshofer, Davighi, Nardecchia	2019	family numbers as habits, or as what is left of a gauged charge; three second hands make nearly any mix lawful	READ; abstract, 1	habit, a charge of its own
+hep-ph/9903387	Frampton, Hung, Sher	1999	a stable fourth lepton would sit on protons as heavy hydrogen; for kinds at unlike weak places the Z changes family at first order; mixing m_W/m_Planck gives 10 to 100 years	READ; IV, IV.1.1	why the habit fails
+Mod. Phys. Lett. A6, 527	Foot	1991	family differences are free of contradiction; may enter the charge	extract; cited in 2504.20044, hep-ph/9209259	a charge of its own
+Phys. Rev. D43, R22	He, Joshi, Lew, Volkas	1991	each of e - mu, e - tau, mu - tau may be a force of its own	extract; abstract	a charge of its own
+Phys. Rev. D44, 2118	He, Joshi, Lew, Volkas	1991	the same: the simplest new force	extract; abstract	a charge of its own
+1107.5238	Heeck, Rodejohann	2011	muon less tau as a force, broken at the weak scale; what then changes family	READ; V, VI	a charge of its own
+hep-ph/9709474	Ma	1997	heavies less 3 tau is lawful with one second hand; Eqs. 4 and 5	READ; Eqs. 1 to 5	a charge of its own
+1803.00591	Wise, Zhang	2018	e - mu, e - tau as weak long forces; family change only by neutrino weights	READ; I, II, Eq. 6	a charge of its own, bounds
+hep-ph/0610263	Bandyopadhyay, Dighe, Joshipura	2006	strength of a long e - tau force under 2.5e-53 (3 sigma), from the Sun's neutrinos; mixing with light gives a long force too	READ; Eq. 37, end	bounds
+2009.14220	Coloma, Gonzalez-Garcia, Maltoni	2020	how bounds from oscillations, fifth force and unequal fall are turned into one another	READ; appendix, Eqs. 43 to 53	bounds
+hep-ph/9209259	Foot, Lew, Volkas	1992	charge = ours + eps (L_i - L_j)/2 is allowed unless neutrinos mix; muon less tau leaves matter neutral	READ; Eqs. 26, 30, 31, section 7	the hair
+hep-ph/9208260	Babu, Volkas	1992	the same; muon less tau allows up to 1e-14 with us if neutrinos weigh nothing	READ; Eqs. 8 to 11; abstract	the hair
+2504.20044	Jana, Klasen, Vishnu P. K.	2025	charges with L_i - L_j are shut out with us because neutrinos mix; charged neutrinos can't be their own opposites	READ; abstract, Table 1	the hair, the other way round
+2005.12304	Das, Ghosh, Giunti, Thalapillil	2020	a neutrino's charge has to be over 1e-28 for 0.1 eV, if the weakness rule holds	READ; Eqs. 64, 65	the hair, lower end
+Phys. Rev. Lett. 62, 1221	Krauss, Wilczek	1989	a sign can be what is left of a force, and is then exact	extract; in hep-th/9109045	leftover sign
+Phys. Lett. B260, 291	Ibanez, Ross	1991	sums that such signs have to meet	extract; in hep-th/9109045	leftover sign
+hep-th/9109045	Banks, Dine	1991	leftover signs are immune to wormholes; the test is the instanton's	READ; 1, 3, 5	leftover sign
+hep-th/9201059	Coleman, Preskill, Wilczek	1992	a leftover charge can be read from outside and cannot disappear, a bare one can	READ; notes at the end, 4	leftover sign
+1106.4169	Berasaluce-Gonzalez, Ibanez, Soler, Uranga	2011	a heavy light leaves an exact Z_n; without it instantons break the rule by e^-S	READ; 2.2, 2.3	leftover sign
+2202.05275	Davighi, Greljo, Thomsen	2022	leftover Z_9 or Z_18 of a family charge makes the proton last for good; with us it can't tell families apart	READ; p. 1 to 4	leftover sign; why not with us
+2611.28223	Echeverria-Puentes and others	2026	mu + tau as a force, broken by two units, leaves a sign; the lightest odd thing lasts	READ; I, II	law 1
+1502.02200	Ma	2015	the sign of the lepton number keeps dark matter	READ; introduction	leftover sign
+1006.3524	Ma	2010	triality: e, mu, tau as 1, w^2, w; only some changes allowed	READ; Eqs. 1, 2, 17	left as 3
+2505.24350	Calibbi, Hagedorn, Schmidt, Vandeleur	2025	which changes each leftover Z_N allows; any that tells e from mu bars mu to e	READ; 3.1, 3.2, summary	left as N
+1306.0580	Heeck, Rodejohann	2013	the count broken by four only: no neutrino is its own opposite	READ; II	the count
+hep-ph/0504287	Glashow	2005	heavy leptons last because B-L less its heavy twin is required	READ; 2	law put in
+0710.2189	Khlopov, Kouvaris	2007	charge -2 leptons last if no mixing with ours; own number broken by sphalerons only	READ; II	law put in
+1302.5471	Shiu, Soler, Ye	2013	odd charges by mixing need two lights without weight; one light: whole fractions only	READ; abstract, Eqs. 16 to 18, end	two lights
+Phys. Lett. B166, 196	Holdom	1986	two lights that mix give small charges	extract; cited in 1302.5471	two lights
+2610.07150	Craig, Sehayek	2026	poles break B and L by threes at first order	READ; abstract, I, VI	a pole's field
+2611.17253	Khoze	2026	a kind that meets a pole flips its hand or breaks B + L	extract; abstract	a pole's field
+hep-ph/9903417	Arkani-Hamed, Schmaltz	1999	kinds at different depths: overlap e^(-mu^2 r^2/2); mu r = 7: 1e-11, 10: 1e-33	READ; Eqs. 13 to 18, 24	depth
+hep-ph/0104312	Barenboim, Branco, de Gouvea, Rebelo	2001	with depths the charged kinds hardly mix; the neutrinos have to	READ; 1, 2	depth
+1610.07962	Giudice, McCullough	2016	many steps give 1/q^N out of plain numbers	READ; abstract, 1	small steps
+hep-ph/0003129	Gherghetta, Pomarol	2000	kinds in a warped depth	recalled; passage opened doesn't show the couplings	warped depth
+1011.5120	Banks, Seiberg	2010	no global symmetries; all charges whole; charges 1 and root 2 would hide a bare rule	READ; abstract, 1, 2.1	gravity
+1810.05338	Harlow, Ooguri	2018	the same, shown for one kind of space; for the rest plausible	READ; 1, 6	gravity
+hep-th/9502069	Kallosh, Linde, Linde, Susskind	1995	break by e^-S; S about 10 in Einstein's theory, strings e^(-8 pi^2/g^2)	READ; abstract, 1	gravity
+1909.02002	Fichet, Saraswat	2019	how exact a bare rule may be; depths and steps pass their test	READ; abstract, 1	gravity
+hep-th/0601001	Arkani-Hamed, Motl, Nicolis, Vafa	2006	a force has to be stronger than gravity; new things from sqrt(alpha/G) on	READ; 1, 2.1	weakness rule

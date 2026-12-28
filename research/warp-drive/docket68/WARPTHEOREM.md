@@ -201,7 +201,7 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 828 to 877 (the one hole that is the README, the whole chain as one statement, the eleven
+**Where it stands, at items 828 to 879 (the one hole that is the README, the whole chain as one statement, the eleven
 open questions, the bulk's map out to its edges).**
 - **The one hole (828 to 834).** You said what sits in the middle: a hole, and it is the README itself. Our plane and
   position n's both run into it, 0.5 to 2 radii apart. Its own magnetic lines hold it midway, 1 to 1.9e9 at the
@@ -279,6 +279,12 @@ open questions, the bulk's map out to its edges).**
   877): the README is how the chain is joined, both positions share that beforehand, and one pole sets it off at one
   stroke. What lays the joins and brings them into the hole is open, and our code for the README is up to five times
   longer than it need be (`WRITE-877.md`, `PRINT-877.md`, `CHECK-WRITE-877.md`).
+- **What a(n) may hold (876, 879).** a(n) is a real position at which the README can't be realized, as things are
+  known. There may be something not yet accounted for: when the electron has half its charge, other families pay, and one
+  of their neutrinos can sit on a nucleus and leave a core of plus a half. Charge itself keeps one of −3/2 on helium (but
+  for a new force) and two of −¼ on a proton (for good); a plain half needs a rule of even and odd that print has and
+  a(n) isn't known to have (`HALF-876.md`, `LAW-879.md`, `PARTICLE-879.md`, `OWN-879.md`, `CHECK-HALF-876.md`,
+  `CHECK-879.md`).
 - **No row's status moved.** The rows speak of a hole on our own plane, a bounce and a white face. Which of their words
   the one hole would change is listed for you.
 

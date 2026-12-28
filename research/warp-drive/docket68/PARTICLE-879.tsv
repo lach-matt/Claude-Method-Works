@@ -1,0 +1,50 @@
+id	authors	year	kind	charge	weight	how_it_lasts	on_a_nucleus	what_it_says	label
+hep-ph/9209259	Foot, Lew, Volkas	1992	the known leptons, charges shifted	ours + eps/2 x (one family's kind less another's)	neutrinos weigh nothing	not asked	-	eqs. 24 to 26, p. 9: the only three ways without second hands; any eps; with us under 1e-17 to 1e-21 (p. 13)	READ whole
+hep-ph/9208260	Babu, Volkas	1992	the same	ours + eps x (difference)	a small shared weight possible (p. 9)	light forbids mixing of families (p. 10)	-	p. 10: the electron's neutrino may still go over into the OPPOSITE of the muon's or tau's, with light	READ whole
+hep-ph/9808388	Foot, Volkas	1998	the same	the same	-	family counts, if kept	-	once two family counts are broken as ours are, charge can't be shifted this way (eq. 6)	READ passages
+2504.20044	Jana, Klasen, Vishnu	2025	the same	table I, row 3: electron's neutrino +eps, tau's -eps	Dirac only	different charges forbid mixing (p. 3)	-	newest; all bounds; always tiny charges; no word on heavy ones or on a half	READ whole
+2004.06005	Loi, Nam, Tan, Dong	2020	a second charge made from the shift	any delta	-	a remnant sign, and charge	-	takes the shifted charge as a second, dark one	READ passages
+1203.4951	Araki, Heeck, Kubo	2012	gauged family differences	-	-	-	-	with three second hands every mix of family differences passes the sums	extract
+1510.00302	Hue, Ninh	2015	lepton E in one triple with the electron and its neutrino; also spinless and spin-1 kinds	-1/2	free	charge alone: 'one of them must be stable'	not said	eqs. 6, 7, 111; stable spinless +-1/2 thought safer for the sky	READ passages
+1907.02613	Barreto, Abad	2019	lepton, the same family of models	-2/3	500 GeV	little room to decay: 1e-8 s	-	sister with charges in thirds	READ passages
+2503.18321	Kephart, Shafi	2025	lepton from 4-2-2 unity	+-1/2	TeV or more	charge alone: 'the lightest ... must be stable'	a -1/3 on a proton: hybrid hydrogen	sect. V: +1/2 with one electron = hydrogen, 1/4 as deep: a core of just a half, in print	READ passages
+1107.3131	Langacker, Steigman	2011	lepton without weak partner	0.01 to 2	1 to 300 GeV	charge alone: 'absolutely stable'	on a proton: core 1 - Q, 25 Q^2 keV; on helium 2 - Q, 400 Q^2 keV	p. 8: later moves over to helium; with us shut out from 0.01 up if it was ever hot enough	READ pages 1-3, 6-10
+hep-ph/9603272	Chang, Coriano, Faraggi	1996	string theory's leftovers	broken, +-1/2 among them	to 1e5 GeV or more	charge; or a new light; or a sign left of it	-	'fractionally charged states are stable'; must be thinned out	READ passages
+2406.17850	Koren, Martin	2024	lepton without weak partner	sixths	over 610 GeV at 1/2 (spinless 340)	charge alone	-	with us it asks for a start colder than 1/65 of its weight	READ passages
+2507.16900	Koren, Martin	2025	two such kinds	1/6, 1/3	90 to 1100 GeV	charge alone; the heavier falls into the lighter	-	bounds move a lot with a second kind	READ passages
+Phys. Rev. Lett. 1982; SU(9) paper 1982	Frampton, Kephart; Dong, Zhou, Xue	1982	colourless broken charges in unity groups	thirds and others	-	charge	-	first models of the kind	extract
+hep-ph/0504287	Glashow	2005	heavy electron of a second set	-1	over 100 GeV	a kept difference of counts, F = (B-L) - (B'-L')	on a proton 25 keV; hands over to its own cores	first dark atoms	READ passages
+hep-ph/0507087	Fargion, Khlopov	2005	the same	-1	TeV	the same	helium takes nearly all and shuts them in: core +1 (eq. 22)	opposites can't reach them any more; far too much odd hydrogen with us	READ passages
+astro-ph/0511789	Fargion, Khlopov, Stephan	2005	heavy leptons A, C	-2, +2	TeV	a new strict light (sect. II); without it 'higher order effects cannot be excluded'	A on helium: no charge left	the plainest print on why a law is wanted	READ passages
+1012.5756	Khlopov	2010	dark atoms, review	-2 only	TeV	by model: new light, kept counts	O-helium	'stable particles with charge -1 ... should be absent' with us	READ passages
+2512.09438; 2410.13424	Khlopov and others	2025, 2024	dark atoms, newest	-2n	TeV	as above	odd isotopes worked out	open troubles of the idea	extract
+hep-ph/0605215	Pospelov	2006	any heavy -1	-1	0.1 to 1 TeV	weak ties or little room (eq. 12)	table I: 25 keV proton, 350 helium, 1350-1600 beryllium	makes lithium-6 1e8 times faster; at most 3e-7 a nucleon with us (eq. 10)	READ whole
+1008.3425	Flambaum, McManus, Porsev	2010	any heavy -1	-1	heavy	-	eq. 14: 1.8 Z/A^(1/3) MeV less a bit	makes heavy nuclei split less	READ whole
+Science 1981, Chemical signatures	Cahn, Glashow	1981	any heavy +-1	+-1	10 to 1e5 GeV	not said	nucleus Z acts as Z - 1	the first; names the elements to look in	extract
+Nature 1981, Negative exotic particles	Jorgensen	1981	the same	-1	100 to 1e6	-	with a proton: no charge left	low-heat fusion and where they'd lie in rocks	extract
+PRD 30, 1876; PRL 58, 1403; PRD 39, 2499	Turkevich; Norman; Norman	1984-1989	the same	-1	to 1e5	-	carbon as boron, iron as manganese, lead as thallium	none: under 2e-15 a nucleon in carbon, 1.5e-13 in lead	extract
+10.1103/PhysRevD.28.1671	Lackner, Zweig	1983	any heavy thing with a broken charge, 'leptons' named (p. 1672)	thirds	any over some MeV	not asked	core Z +- 1/3, 2/3	chemistry read off between neighbours of equal electrons; hydrogen on 2/3 acts like potassium, on 1/3 beyond francium (table VI)	READ, most of it
+Phys. Rev. A 1971, Quark-Molecule Calculations	Goto, Matsuoka, Kunii	1971	quark molecules	any charge	-	-	-	treats the charge as sliding; two-electron joins	extract
+J. Braz. Chem. Soc. 2008	Pavao, Bastos, Ferreira	2008	quark atoms	thirds	-	-	H, Li, Na, P, Ca	lines to look for	extract
+10.1088/0953-4075/25/20/006	Ackermann, Hogreve	1992	two like cores of any charge, two electrons	core 0.40 to 2.3	-	-	-	join holds from about 1/2 up to 1.71; a trapped state to 2.21	READ passages
+10.1080/00268970009483354	Shi, Kais	2000	two like cores, one electron	core	-	-	-	join only below 1.228	extract
+10.1126/science.1199421	Fleming and others	2011	helium with a muon on it	-1 on +2	105.7 MeV	2.2e-6 s	core of +1	'the heaviest isotope of the hydrogen atom'; its rate with hydrogen gas, 295 to 500 K, as computed	extract
+J. Phys. Chem. B 2016 (methane); PCCP 2014 Goli, Shahbazian	Arseneau, Fleming and others	2014-2016	the same	-1 on +2	105.7 MeV	2.2e-6 s	core of +1	takes hydrogen off methane at 500 K as computed; its joins are hydrogen's	extract
+2109.13960	Akhmedov	2021	spinless -2	-2	heavy	long	two nuclei on one: fusion at rest	a muon stuck on helium leaves a positive core that 'cannot catalyze further'	READ passages
+hep-ph/0607256; 1202.2669	authors recalled: Hamaguchi, Hatsuda, Yanagida	2006, 2012	heavy tau of supersymmetry	-1	100 GeV	weak ties	fusion helper	like a muon that lasts	extract
+Science 1978; Nature 1969; Nature 1970	Zweig; Libby, Thomas; Salpeter	1969-1978	quarks as fusion helpers	-1/3, -2/3, -4/3	-	-	two nuclei on one quark	Salpeter: heavier nuclei take the quarks out of the game	extract
+hep-ph/0001179	Davidson, Hannestad, Raffelt	2000	broken charges, bounds	under 1	all	-	-	Z's unseen width: over 0.24 shut for all weights under 45 GeV	READ passages
+2402.09932	CMS	2024	broken charges	1/3 to 0.9	50 to 640 GeV	crosses the detector	-	none	READ passages
+2506.02251	milliQan	2025	small charges	under 0.24	over 0.45 GeV	the same	-	none; 2 seen, 0.9 expected	READ passages
+2311.02185; 2026 report	MoEDAL-MAPP	2023, 2026	small charges	down to 1e-3	0.2 to 130 GeV	the same	-	still what it will be able to see, no result	extract
+2612.02514	IceCube	2026	broken charges from the sky	1/3 to 2/3	-	lasting	-	under some 1e-15 per cm2, s, sr	extract
+2602.20519	DAMPE	2026	the same, light	2/3	0.2 to 1 MeV	lasting	-	none	extract
+PRL 99, 161804	Kim and others	2007	broken charges in matter	0.25 or more from whole	any	lasting	any core	none: under 1.9e-23 a nucleon in oil, 1.3e-21 in a meteorite	READ passages
+PRD 66, 012002	Lee and others	2002	the same	0.18 to 0.82	any	lasting	any core	none in 70 mg of oil	READ passages
+2607.09845	Ebadi and others	2026	heavy relics in the ground	+-1	1 to 1e12 TeV	lasting	as an odd isotope	newest plan; lists all older searches	READ, pages chosen
+2612.41153	Abu-Ajamieh, Mahmoud	2026	small charges, review	small	all	a kept hidden charge	sign matters for sitting on nuclei	newest review; where a small charge can come from (sect. 3)	READ, pages chosen
+2407.07142	LANSCE-mQ and others	2024	small and broken charges	small	-	-	-	planned beam search	extract
+0809.4772	Kamimura, Kino, Hiyama	2008	any heavy -1	-1	heavy	-	on a proton no charge is left: goes over to helium at once	table II: 8,400 barn at 10 eV; no hill in the way, 'like a neutron'	READ passages
+hep-ph/0703096	Bird, Koopmans, Pospelov	2007	heavy -1 with a light partner of no charge	-1	TeV	little room, or weak ties	swallowed: beryllium-7 to lithium-7, 1e-6 eV (eqs. 3.28, 3.29)	1e15 times faster than an electron is	READ passages
+Phys. Rev. A 1988; 1997, muon transfer	Jacot-Guillarmod and others	1988, 1997	muon on a proton	-1	105.7 MeV	2.2e-6 s	goes over to argon 1.4e11 a second, to helium 0.9e8 (liquid density)	the running over, measured	extract
+Phys. Rev. D 2007, long lived stau	Jittoh, Kohri, Koike and others	2007	heavy tau of supersymmetry	-1	100 GeV	little room	swallowed by lithium and beryllium	the same swallowing, worked out	extract
