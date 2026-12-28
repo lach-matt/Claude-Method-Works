@@ -87,6 +87,10 @@ They hold, and then they decay in milliseconds, because the weak force turns the
 | the weak force | off, or some ten billion times weaker | it is the only thing that spoils the light ones |
 | what spare neutrons cost | down to 0.77 of ours, for the heaviest | without it iron, tin and lead would drip neutrons |
 
+*[Item 866, 2026-12-28: only with so light a neutrino as ours. Where all three neutrinos weigh over some 33 MeV the
+spare neutrons stay with the weak force on (computed, two hands: `NEUTRON-866.md`, `CHECK-NEUTRON-866.md`). Which of
+the two z(n) has is M's to say.]*
+
 After that every one of the 120 splits less easily than lead, and none has alpha decay. Twice the neutrons is a cure
 for what ails our own heavy elements.
 

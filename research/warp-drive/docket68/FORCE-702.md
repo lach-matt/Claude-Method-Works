@@ -124,3 +124,4 @@ force is a second unseen thing and breaks 680. No ruling is a proof (441).
   below 5 μm are not read as numbers. The 8 km edge rests on my flat-ground conversion.
 - **Assumed:** the new force's lines stay on our plane as light's do. The hole keeps its full size through the write.
 - **Open:** a carrier that spreads into the bulk. A force on baryons less leptons (in orbit 200 times tighter).
+  *[Item 866: 52 times by the final figures, 1.6e-13 against 8.1e-12 of gravity (READ, 2507.02723).]*

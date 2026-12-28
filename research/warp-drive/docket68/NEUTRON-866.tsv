@@ -1,0 +1,145 @@
+part	item	a	b	c	d	label
+charges	proton	light 1	Z 1/2-0.4774	heavies less lights 1	isospin's third part 1/2	exact; s2 = 0.2387
+charges	neutron	light 0	Z -1/2+0.0000	heavies less lights 1	isospin's third part -1/2	exact; s2 = 0.2387
+charges	electron	light -1	Z -1/2+0.4774	heavies less lights -1	isospin's third part -1/2	exact; s2 = 0.2387
+charges	up	light 2/3	Z 1/2-0.3183	heavies less lights 1/3	isospin's third part 1/2	exact; s2 = 0.2387
+charges	down	light -1/3	Z -1/2+0.1591	heavies less lights 1/3	isospin's third part -1/2	exact; s2 = 0.2387
+charges	neutrino	light 0	Z 1/2+0.0000	heavies less lights -1	isospin's third part 1/2	exact; s2 = 0.2387
+charges	light	light 0	Z 0+0.0000	heavies less lights 0	isospin's third part 0	exact; s2 = 0.2387
+charges	gluon	light 0	Z 0+0.0000	heavies less lights 0	isospin's third part 0	exact; s2 = 0.2387
+sums	heavies	partner True	0 3 -3/2 0 0 0	doesn't		exact
+sums	heavies	partner False	0 3 -3/2 0 0 0	doesn't		exact
+sums	lights	partner True	0 3 -3/2 0 0 0	doesn't		exact
+sums	lights	partner False	0 3 -3/2 0 3 3	doesn't		exact
+sums	heavies - lights	partner True	0 0 0 0 0 0	fits		exact
+sums	heavies - lights	partner False	0 0 0 0 -3 -3	doesn't		exact
+sums	heavies - 3 electron kind	partner True	0 0 0 0 0 0	fits		exact
+sums	heavies - 3 electron kind	partner False	0 0 0 0 -27 -3	doesn't		exact
+sums	electron kind - muon kind	partner True	0 0 0 0 0 0	fits		exact
+sums	electron kind - muon kind	partner False	0 0 0 0 0 0	fits		exact
+sums	isospin, right hands	partner True	0 0 0 0 0 0	fits		exact
+sums	isospin, right hands	partner False	0 0 0 0 3/8 3/2	doesn't		exact
+light nuclei	Z 1 N 0	loosest split MeV None	beta MeV None	life s None	window up to MeV None	READ
+light nuclei	Z 2 N 4	loosest split MeV 0.98	beta MeV 3.51	life s 0.807	window up to MeV 24.29	READ
+light nuclei	Z 3 N 8	loosest split MeV 0.37	beta MeV 20.55	life s 0.00875	window up to MeV None	READ
+light nuclei	Z 4 N 10	loosest split MeV 1.27	beta MeV 16.29	life s 0.00453	window up to MeV None	READ
+light nuclei	Z 5 N 12	loosest split MeV 1.38	beta MeV 22.69	life s 0.00508	window up to MeV None	READ
+light nuclei	Z 6 N 12	loosest split MeV 4.18	beta MeV 11.81	life s 0.092	window up to MeV 26.87	READ
+light nuclei	Z 7 N 14	loosest split MeV 4.61	beta MeV 17.17	life s 0.085	window up to MeV 20.41	READ
+light nuclei	Z 8 N 16	loosest split MeV 4.19	beta MeV 10.96	life s 0.0774	window up to MeV 28.44	READ
+light nuclei	Z 9 N 20	loosest split MeV 1.12	beta MeV 21.75	life s 0.0025	window up to MeV None	READ
+light nuclei	Z 10 N 20	loosest split MeV 3.19	beta MeV 14.81	life s 0.00722	window up to MeV 25.68	READ
+light nuclei	Z 11 N 24	loosest split MeV 1.92	beta MeV 22.19	life s 0.0015	window up to MeV None	READ, estimated weight
+light nuclei	Z 12 N 24	loosest split MeV 3.33	beta MeV 14.43	life s 0.0039	window up to MeV 25.52	READ
+light nuclei	Z 13 N 28	loosest split MeV 2.30	beta MeV 21.39	life s 0.006	window up to MeV 23.51	READ, estimated weight
+light nuclei	Z 14 N 28	loosest split MeV 4.43	beta MeV 15.75	life s 0.0125	window up to MeV 25.15	READ, estimated weight
+light nuclei	Z 15 N 32	loosest split MeV 2.10	beta MeV 21.61	life s 0.004	window up to MeV None	READ, estimated weight
+light nuclei	Z 16 N 32	loosest split MeV 2.88	beta MeV 16.67	life s 0.01	window up to MeV None	READ, estimated weight
+light nuclei	Z 19 N 40	loosest split MeV 1.25	beta MeV 22.94	life s 0.001	window up to MeV None	READ, estimated weight
+light nuclei	Z 20 N 40	loosest split MeV 2.88	beta MeV 15.55	life s 0.002	window up to MeV None	READ, estimated weight
+heavy nuclei	Z 21 N 48	excess may cost 0.971	pull up by 0.0037	loosest neutron at ours MeV -0.77	beta MeV 24.9; 25.8	computed, drop
+heavy nuclei	Z 22 N 52	excess may cost 0.942	pull up by 0.0078	loosest neutron at ours MeV -1.62	beta MeV 22.3; 24.3	computed, drop
+heavy nuclei	Z 23 N 56	excess may cost 0.919	pull up by 0.0111	loosest neutron at ours MeV -2.33	beta MeV 25.4; 28.3	computed, drop
+heavy nuclei	Z 24 N 56	excess may cost 0.952	pull up by 0.0063	loosest neutron at ours MeV -1.33	beta MeV 22.2; 23.8	computed, drop
+heavy nuclei	Z 25 N 60	excess may cost 0.930	pull up by 0.0095	loosest neutron at ours MeV -2.01	beta MeV 25.1; 27.6	computed, drop
+heavy nuclei	Z 26 N 60	excess may cost 0.962	pull up by 0.0050	loosest neutron at ours MeV -1.06	beta MeV 22.0; 23.3	computed, drop
+heavy nuclei	Z 27 N 64	excess may cost 0.940	pull up by 0.0081	loosest neutron at ours MeV -1.72	beta MeV 24.9; 26.9	computed, drop
+heavy nuclei	Z 28 N 60	excess may cost 1.000	pull up by 0.0000	loosest neutron at ours MeV 0.86	beta MeV 20.1; 20.1	computed, drop
+heavy nuclei	Z 29 N 68	excess may cost 0.949	pull up by 0.0069	loosest neutron at ours MeV -1.46	beta MeV 24.6; 26.3	computed, drop
+heavy nuclei	Z 30 N 68	excess may cost 0.978	pull up by 0.0029	loosest neutron at ours MeV -0.62	beta MeV 21.6; 22.4	computed, drop
+heavy nuclei	Z 31 N 76	excess may cost 0.914	pull up by 0.0120	loosest neutron at ours MeV -2.56	beta MeV 24.9; 28.0	computed, drop
+heavy nuclei	Z 32 N 84	excess may cost 0.867	pull up by 0.0195	loosest neutron at ours MeV -4.16	beta MeV 23.3; 28.5	computed, drop
+heavy nuclei	Z 33 N 84	excess may cost 0.887	pull up by 0.0162	loosest neutron at ours MeV -3.45	beta MeV 25.1; 29.4	computed, drop
+heavy nuclei	Z 34 N 92	excess may cost 0.849	pull up by 0.0226	loosest neutron at ours MeV -4.85	beta MeV 23.5; 29.6	computed, drop
+heavy nuclei	Z 35 N 88	excess may cost 0.896	pull up by 0.0148	loosest neutron at ours MeV -3.17	beta MeV 24.8; 28.7	computed, drop
+heavy nuclei	Z 36 N 96	excess may cost 0.858	pull up by 0.0212	loosest neutron at ours MeV -4.54	beta MeV 23.2; 28.9	computed, drop
+heavy nuclei	Z 37 N 96	excess may cost 0.875	pull up by 0.0182	loosest neutron at ours MeV -3.91	beta MeV 25.0; 29.8	computed, drop
+heavy nuclei	Z 38 N 100	excess may cost 0.866	pull up by 0.0198	loosest neutron at ours MeV -4.25	beta MeV 22.9; 28.3	computed, drop
+heavy nuclei	Z 39 N 100	excess may cost 0.883	pull up by 0.0170	loosest neutron at ours MeV -3.65	beta MeV 24.6; 29.2	computed, drop
+heavy nuclei	Z 40 N 100	excess may cost 0.900	pull up by 0.0142	loosest neutron at ours MeV -3.06	beta MeV 22.2; 26.0	computed, drop
+heavy nuclei	Z 41 N 104	excess may cost 0.891	pull up by 0.0158	loosest neutron at ours MeV -3.40	beta MeV 24.3; 28.5	computed, drop
+heavy nuclei	Z 42 N 112	excess may cost 0.859	pull up by 0.0211	loosest neutron at ours MeV -4.56	beta MeV 22.8; 28.5	computed, drop
+heavy nuclei	Z 43 N 112	excess may cost 0.874	pull up by 0.0186	loosest neutron at ours MeV -4.02	beta MeV 24.4; 29.4	computed, drop
+heavy nuclei	Z 44 N 116	excess may cost 0.866	pull up by 0.0199	loosest neutron at ours MeV -4.30	beta MeV 22.5; 27.9	computed, drop
+heavy nuclei	Z 45 N 116	excess may cost 0.881	pull up by 0.0175	loosest neutron at ours MeV -3.78	beta MeV 24.1; 28.8	computed, drop
+heavy nuclei	Z 46 N 120	excess may cost 0.873	pull up by 0.0188	loosest neutron at ours MeV -4.06	beta MeV 22.2; 27.3	computed, drop
+heavy nuclei	Z 47 N 120	excess may cost 0.887	pull up by 0.0164	loosest neutron at ours MeV -3.55	beta MeV 23.8; 28.2	computed, drop
+heavy nuclei	Z 48 N 132	excess may cost 0.842	pull up by 0.0242	loosest neutron at ours MeV -5.26	beta MeV 22.7; 29.4	computed, drop
+heavy nuclei	Z 49 N 132	excess may cost 0.854	pull up by 0.0221	loosest neutron at ours MeV -4.79	beta MeV 24.2; 30.3	computed, drop
+heavy nuclei	Z 50 N 140	excess may cost 0.833	pull up by 0.0260	loosest neutron at ours MeV -5.66	beta MeV 22.8; 30.0	computed, drop
+heavy nuclei	Z 51 N 140	excess may cost 0.844	pull up by 0.0240	loosest neutron at ours MeV -5.22	beta MeV 24.2; 30.8	computed, drop
+heavy nuclei	Z 52 N 156	excess may cost 0.799	pull up by 0.0326	loosest neutron at ours MeV -7.11	beta MeV 23.5; 32.7	computed, drop
+heavy nuclei	Z 53 N 148	excess may cost 0.835	pull up by 0.0257	loosest neutron at ours MeV -5.60	beta MeV 24.2; 31.4	computed, drop
+heavy nuclei	Z 54 N 156	excess may cost 0.817	pull up by 0.0290	loosest neutron at ours MeV -6.33	beta MeV 22.8; 31.0	computed, drop
+heavy nuclei	Z 55 N 156	excess may cost 0.827	pull up by 0.0272	loosest neutron at ours MeV -5.94	beta MeV 24.2; 31.8	computed, drop
+heavy nuclei	Z 56 N 164	excess may cost 0.811	pull up by 0.0303	loosest neutron at ours MeV -6.62	beta MeV 22.8; 31.4	computed, drop
+heavy nuclei	Z 57 N 164	excess may cost 0.820	pull up by 0.0286	loosest neutron at ours MeV -6.24	beta MeV 24.2; 32.2	computed, drop
+heavy nuclei	Z 58 N 164	excess may cost 0.829	pull up by 0.0269	loosest neutron at ours MeV -5.87	beta MeV 22.2; 29.7	computed, drop
+heavy nuclei	Z 59 N 164	excess may cost 0.838	pull up by 0.0251	loosest neutron at ours MeV -5.50	beta MeV 23.6; 30.6	computed, drop
+heavy nuclei	Z 60 N 164	excess may cost 0.848	pull up by 0.0234	loosest neutron at ours MeV -5.12	beta MeV 21.6; 28.1	computed, drop
+heavy nuclei	Z 61 N 172	excess may cost 0.831	pull up by 0.0265	loosest neutron at ours MeV -5.81	beta MeV 23.5; 31.0	computed, drop
+heavy nuclei	Z 62 N 180	excess may cost 0.816	pull up by 0.0294	loosest neutron at ours MeV -6.44	beta MeV 22.2; 30.5	computed, drop
+heavy nuclei	Z 63 N 180	excess may cost 0.825	pull up by 0.0278	loosest neutron at ours MeV -6.09	beta MeV 23.5; 31.3	computed, drop
+heavy nuclei	Z 64 N 188	excess may cost 0.811	pull up by 0.0305	loosest neutron at ours MeV -6.69	beta MeV 22.2; 30.8	computed, drop
+heavy nuclei	Z 65 N 188	excess may cost 0.819	pull up by 0.0290	loosest neutron at ours MeV -6.36	beta MeV 23.4; 31.6	computed, drop
+heavy nuclei	Z 66 N 196	excess may cost 0.806	pull up by 0.0315	loosest neutron at ours MeV -6.92	beta MeV 22.1; 31.1	computed, drop
+heavy nuclei	Z 67 N 196	excess may cost 0.813	pull up by 0.0300	loosest neutron at ours MeV -6.60	beta MeV 23.4; 31.9	computed, drop
+heavy nuclei	Z 68 N 196	excess may cost 0.821	pull up by 0.0286	loosest neutron at ours MeV -6.28	beta MeV 21.6; 29.7	computed, drop
+heavy nuclei	Z 69 N 200	excess may cost 0.818	pull up by 0.0291	loosest neutron at ours MeV -6.40	beta MeV 23.1; 31.3	computed, drop
+heavy nuclei	Z 70 N 208	excess may cost 0.806	pull up by 0.0315	loosest neutron at ours MeV -6.93	beta MeV 21.8; 30.8	computed, drop
+heavy nuclei	Z 71 N 208	excess may cost 0.813	pull up by 0.0301	loosest neutron at ours MeV -6.62	beta MeV 23.0; 31.6	computed, drop
+heavy nuclei	Z 72 N 216	excess may cost 0.802	pull up by 0.0323	loosest neutron at ours MeV -7.12	beta MeV 21.7; 31.0	computed, drop
+heavy nuclei	Z 73 N 216	excess may cost 0.809	pull up by 0.0310	loosest neutron at ours MeV -6.83	beta MeV 22.9; 31.8	computed, drop
+heavy nuclei	Z 74 N 220	excess may cost 0.807	pull up by 0.0314	loosest neutron at ours MeV -6.93	beta MeV 21.4; 30.5	computed, drop
+heavy nuclei	Z 75 N 224	excess may cost 0.805	pull up by 0.0318	loosest neutron at ours MeV -7.03	beta MeV 22.8; 32.0	computed, drop
+heavy nuclei	Z 76 N 232	excess may cost 0.795	pull up by 0.0339	loosest neutron at ours MeV -7.48	beta MeV 21.6; 31.4	computed, drop
+heavy nuclei	Z 77 N 232	excess may cost 0.801	pull up by 0.0326	loosest neutron at ours MeV -7.21	beta MeV 22.7; 32.1	computed, drop
+heavy nuclei	Z 78 N 234	excess may cost 0.803	pull up by 0.0322	loosest neutron at ours MeV -7.12	beta MeV 21.2; 30.5	computed, drop
+heavy nuclei	Z 79 N 236	excess may cost 0.805	pull up by 0.0318	loosest neutron at ours MeV -7.03	beta MeV 22.4; 31.6	computed, drop
+heavy nuclei	Z 80 N 244	excess may cost 0.796	pull up by 0.0337	loosest neutron at ours MeV -7.46	beta MeV 21.2; 31.0	computed, drop
+heavy nuclei	Z 81 N 248	excess may cost 0.795	pull up by 0.0340	loosest neutron at ours MeV -7.53	beta MeV 22.5; 32.4	computed, drop
+heavy nuclei	Z 82 N 252	excess may cost 0.793	pull up by 0.0344	loosest neutron at ours MeV -7.61	beta MeV 21.2; 31.1	computed, drop
+heavy nuclei	Z 83 N 252	excess may cost 0.799	pull up by 0.0332	loosest neutron at ours MeV -7.36	beta MeV 22.2; 31.9	computed, drop
+heavy nuclei	Z 84 N 248	excess may cost 0.812	pull up by 0.0306	loosest neutron at ours MeV -6.77	beta MeV 20.5; 29.2	computed, drop
+heavy nuclei	Z 85 N 256	excess may cost 0.803	pull up by 0.0325	loosest neutron at ours MeV -7.19	beta MeV 21.9; 31.3	computed, drop
+heavy nuclei	Z 86 N 256	excess may cost 0.808	pull up by 0.0313	loosest neutron at ours MeV -6.94	beta MeV 20.4; 29.4	computed, drop
+heavy nuclei	Z 87 N 264	excess may cost 0.800	pull up by 0.0331	loosest neutron at ours MeV -7.34	beta MeV 21.8; 31.4	computed, drop
+heavy nuclei	Z 88 N 264	excess may cost 0.805	pull up by 0.0320	loosest neutron at ours MeV -7.10	beta MeV 20.3; 29.6	computed, drop
+heavy nuclei	Z 89 N 272	excess may cost 0.797	pull up by 0.0337	loosest neutron at ours MeV -7.48	beta MeV 21.7; 31.6	computed, drop
+heavy nuclei	Z 90 N 284	excess may cost 0.783	pull up by 0.0366	loosest neutron at ours MeV -8.13	beta MeV 20.8; 31.5	computed, drop
+heavy nuclei	Z 91 N 280	excess may cost 0.794	pull up by 0.0343	loosest neutron at ours MeV -7.62	beta MeV 21.6; 31.6	computed, drop
+heavy nuclei	Z 92 N 292	excess may cost 0.781	pull up by 0.0371	loosest neutron at ours MeV -8.25	beta MeV 20.7; 31.6	computed, drop
+heavy nuclei	Z 93 N 288	excess may cost 0.792	pull up by 0.0349	loosest neutron at ours MeV -7.75	beta MeV 21.5; 31.7	computed, drop
+heavy nuclei	Z 94 N 288	excess may cost 0.796	pull up by 0.0339	loosest neutron at ours MeV -7.53	beta MeV 20.0; 29.9	computed, drop
+heavy nuclei	Z 95 N 296	excess may cost 0.789	pull up by 0.0354	loosest neutron at ours MeV -7.87	beta MeV 21.4; 31.8	computed, drop
+heavy nuclei	Z 96 N 296	excess may cost 0.794	pull up by 0.0344	loosest neutron at ours MeV -7.65	beta MeV 20.0; 30.0	computed, drop
+heavy nuclei	Z 97 N 304	excess may cost 0.787	pull up by 0.0359	loosest neutron at ours MeV -7.98	beta MeV 21.3; 31.8	computed, drop
+heavy nuclei	Z 98 N 304	excess may cost 0.792	pull up by 0.0349	loosest neutron at ours MeV -7.77	beta MeV 19.9; 30.1	computed, drop
+heavy nuclei	Z 99 N 312	excess may cost 0.785	pull up by 0.0363	loosest neutron at ours MeV -8.09	beta MeV 21.2; 31.9	computed, drop
+heavy nuclei	Z 100 N 312	excess may cost 0.789	pull up by 0.0354	loosest neutron at ours MeV -7.88	beta MeV 19.8; 30.1	computed, drop
+heavy nuclei	Z 101 N 320	excess may cost 0.783	pull up by 0.0368	loosest neutron at ours MeV -8.19	beta MeV 21.1; 31.9	computed, drop
+heavy nuclei	Z 102 N 320	excess may cost 0.787	pull up by 0.0359	loosest neutron at ours MeV -7.99	beta MeV 19.7; 30.2	computed, drop
+heavy nuclei	Z 103 N 328	excess may cost 0.781	pull up by 0.0372	loosest neutron at ours MeV -8.29	beta MeV 20.9; 31.9	computed, drop
+heavy nuclei	Z 104 N 328	excess may cost 0.785	pull up by 0.0363	loosest neutron at ours MeV -8.09	beta MeV 19.5; 30.2	computed, drop
+heavy nuclei	Z 105 N 336	excess may cost 0.780	pull up by 0.0376	loosest neutron at ours MeV -8.38	beta MeV 20.8; 31.9	computed, drop
+heavy nuclei	Z 106 N 336	excess may cost 0.784	pull up by 0.0367	loosest neutron at ours MeV -8.19	beta MeV 19.4; 30.3	computed, drop
+heavy nuclei	Z 107 N 344	excess may cost 0.778	pull up by 0.0380	loosest neutron at ours MeV -8.47	beta MeV 20.7; 31.9	computed, drop
+heavy nuclei	Z 108 N 344	excess may cost 0.782	pull up by 0.0371	loosest neutron at ours MeV -8.28	beta MeV 19.3; 30.3	computed, drop
+heavy nuclei	Z 109 N 352	excess may cost 0.776	pull up by 0.0383	loosest neutron at ours MeV -8.55	beta MeV 20.6; 31.9	computed, drop
+heavy nuclei	Z 110 N 352	excess may cost 0.780	pull up by 0.0375	loosest neutron at ours MeV -8.37	beta MeV 19.2; 30.3	computed, drop
+heavy nuclei	Z 111 N 360	excess may cost 0.775	pull up by 0.0387	loosest neutron at ours MeV -8.63	beta MeV 20.4; 31.9	computed, drop
+heavy nuclei	Z 112 N 360	excess may cost 0.779	pull up by 0.0379	loosest neutron at ours MeV -8.45	beta MeV 19.1; 30.3	computed, drop
+heavy nuclei	Z 113 N 368	excess may cost 0.774	pull up by 0.0390	loosest neutron at ours MeV -8.71	beta MeV 20.3; 31.9	computed, drop
+heavy nuclei	Z 114 N 368	excess may cost 0.777	pull up by 0.0382	loosest neutron at ours MeV -8.53	beta MeV 19.0; 30.3	computed, drop
+heavy nuclei	Z 115 N 376	excess may cost 0.772	pull up by 0.0393	loosest neutron at ours MeV -8.78	beta MeV 20.2; 31.9	computed, drop
+heavy nuclei	Z 116 N 376	excess may cost 0.776	pull up by 0.0385	loosest neutron at ours MeV -8.61	beta MeV 18.9; 30.3	computed, drop
+heavy nuclei	Z 117 N 384	excess may cost 0.771	pull up by 0.0396	loosest neutron at ours MeV -8.85	beta MeV 20.1; 31.9	computed, drop
+heavy nuclei	Z 118 N 388	excess may cost 0.771	pull up by 0.0397	loosest neutron at ours MeV -8.89	beta MeV 18.9; 30.8	computed, drop
+heavy nuclei	Z 119 N 392	excess may cost 0.770	pull up by 0.0398	loosest neutron at ours MeV -8.92	beta MeV 19.9; 31.8	computed, drop
+heavy nuclei	Z 120 N 396	excess may cost 0.770	pull up by 0.0400	loosest neutron at ours MeV -8.95	beta MeV 18.8; 30.8	computed, drop
+limits	20,000 km and more	g < 1.07e-25	1.57e-13 of gravity	MICROSCOPE, by 2507.02723, READ		computed on READ
+limits	2,000 km	g < 2.01e-25	5.52e-13 of gravity	the same		computed on READ
+limits	200 km	g < 3.6e-24	1.77e-10 of gravity	the same		computed on READ
+limits	a hand's breadth up	g < 1e-22	1.37e-07 of gravity	torsion balance, as 2606.20393 gives it, READ		computed on READ
+limits	2 pm to micrometres	g < 5e-13	3.42e+12 of gravity	young neutron stars, 2012.05427, READ (abstract)		computed on READ
+limits	0.45 fm to 200 fm	g < 2.5e-12	8.54e+13 of gravity	small supernovae, 2610.35379, READ; shut from there to 5.7e-6		computed on READ
