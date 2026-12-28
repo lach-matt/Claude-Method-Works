@@ -63,7 +63,13 @@ PARTS = ("now", "trip", "statement", "open", "explain", "readme", "ends", "betwe
          "scales", "since", "record",       # [756: the corridor's section is three now: ends, between, cross]
          "holder", "studied",               # [774: what holds it open; what was studied, and why it is or isn't used]
          "demand", "supply", "source", "formation", "address", "holding", "crossing", "information", "arrival")
-SUPERSEDED = ((r"nothing we know sets any of them", 827), (r"is held to a window and derived by nothing", 827),
+SUPERSEDED = ((r"81 and no more", 845), (r"would last through a short write", 850),
+              (r"what counts most now is what the tube still owes", 830), (r"The coin leads, worked as", 830),
+              (r"[Yy]our 162 would hold it too", 828), (r"[Ww]hat brings the chosen (one|universe) near", 859),
+              (r"We sit at the summit, the one place", 847), (r"against your 772", 788),
+              (r"None is chosen \(815\)", 830), (r"What makes the sharing (grow|build).{0,60}isn.t known", 842),
+              (r"or lean on one of the rare ones", 847),
+              (r"nothing we know sets any of them", 827), (r"is held to a window and derived by nothing", 827),
               (r"below about 11 nm", 823), (r"and we know of nothing that does", 823),
               (r"what holds a plane there. Left alone it drifts", 823), (r"universes share one Planck length", 809), (r"side by side in one bulk share it", 809),
               (r"We haven&#x27;t worked a face that opens and shuts in time", 793),

@@ -82,6 +82,12 @@ WORDS = {
     "White edges in water, glass and cold gas": (
         "WHITE-756.md", "It stands still because water keeps coming from behind"),
     "White holes claimed in the sky": ("WHITE-736.md", "No white hole has ever been seen"),
+    "A halo of dark matter as one white edge": (
+        "HALO-854.md",
+        "As one edge in our own sky, no: a factor of two million."),
+    "A cloud of tiny things, each black and white at once, as the dark matter": (
+        "HALO-854.md",
+        "What fits best is a cloud of countless tiny things, each black and white at once"),
     "The still bridge (Einstein and Rosen)": ("THREE-VIEWS-736.md", "Nothing crosses the empty one (exact)"),
     "The same bridge, read one way": (
         "ONE-OBJECT-726.md", "It keeps the glow. So its white side is wrecked as soon as today's"),
@@ -146,12 +152,21 @@ WORDS = {
     "Our plane as a collar round the hole at the tube's centre": (
         "TURN-823.md",
         "The collar"),
+    "Threads of electric field from the hole to the tube": (
+        "HOLE-828.md",
+        "With the record's own numbers each thread snaps"),
     "A room with a middle, filled with something alike at every speed": (
         "TURN-823.md",
         "It stands nowhere"),
     "The nought force: a place packed full of shared bits": (
         "SKIN-797.md",
         "no patch of the seam can be made to hold fewer bits"),
+    "The README's bits that pass from black to white at the flip": (
+        "FLIP-841.md",
+        "That the passing pays for the turn takes five things put in by hand"),
+    "A skin made of the README's own bits, that keeps its edge open": (
+        "EDGE-850.md",
+        "and can't be pressed smaller than they ask"),
     "The gap in values as a field across the tube": (
         "BRIDGE-790.md", "Yes for the values that live on a plane"),
     "Bonds between the planes, made of shared bits": (
@@ -183,6 +198,33 @@ WORDS = {
     "The map of the bulk, 81 regions": (
         "BULKMAP-815.md",
         "81 regions"),
+    "The chart of universes, out to the two edges": (
+        "EDGES-845.md",
+        "M's map holds, and the fit carries it."),
+    "A universe with stronger gravity than ours": (
+        "FLUX-839.md",
+        "Nothing we know makes it do so."),
+    "Us on the slope of a stronger universe": (
+        "SLOPE-839.md",
+        "It is no either-or but a scale"),
+    "A place's chance of holding a universe": (
+        "CHANCE-852.md",
+        "For the chance of a whole universe print has two rules, and they disagree."),
+    "A stronger neighbour's matter as the dark matter": (
+        "WEIGHT-853.md",
+        "Any stronger universe is emptier than ours, by its own measure; that part is exact."),
+    "The bulk's own bend as the dark matter": (
+        "FIELD-855.md",
+        "So gravity's curvature can't be it, as our bulk stands."),
+    "A field held at our depth that swings, as the dark matter": (
+        "FIELD-855.md",
+        "A held field that swings does all that is asked, and we lack what holds it."),
+    "A field that sets gravity's strength, with our plane held to one value of it": (
+        "FIELD-855.md",
+        "By our sums, though, it makes no halos"),
+    "The 36 parts of gravity, 2 and 10 and 24": (
+        "CELLS36-856.md",
+        "But they don't mean what the paper says."),
     "The bulk as a Rubik's cube": (
         "RUBIK-818.md",
         "The 81 are three such cubes"),
@@ -261,6 +303,9 @@ WORDS = {
     "A field that winds through the corridor": ("OPEN-WALLS-761.md", "It never steadies a throat"),
     "Sound and ringing": ("STROKE-755.md", "No sound sets off the bounce"),
     "The gate of a quantum computer": ("QUBITS-AND-BIRTH-730.md", "unless something reaches both (exact)"),
+    "A quantum computer that works on the bulk's own fields": (
+        "M-RULINGS-2026-10-03.md",
+        "it is the fields of the bulk leaking in that are common"),
     "Our plane's faint reflection": ("NEARZERO-673.md", "The holder I reported there can't be our plane"),
     "Electric charge, or a new force, to hold the hole": ("FORCE-702.md", "But nothing may carry the charge in"),
     "The primordial gravity field": (
@@ -283,6 +328,9 @@ WORDS = {
     "The README as potential, a calculation of odds": ("POTENTIAL-719.md", "Your reason holds up"),
     "Here or there": ("ON-THE-TABLE-746.md", "in the bulk it is in a superposition of its two positions"),
     "The README as light": ("COIN-758.md", "light of the colour we have for the README (23 or 0.94 GeV)"),
+    "The README as charge on the magnetic lines": (
+        "ONEHOLE-834.md",
+        "Charges in one hand, their opposites in the other,"),
 }
 
 
@@ -441,7 +489,7 @@ def mutants(d):
             ("S5", "a door closed", swap(d, "md", "it is set aside, or", "it is ruled out, or")),
             ("S6", "the if made a claim", swap(d, "md", "clock: if the bulk's", "clock: as the bulk's")),
             ("S7", "a prose line too long", swap(d, "md", "**Used now?**", "**Used now?**" + " and so on" * 9)),
-            ("S8", "a count off by one", swap(d, "md", "; H 15: ", "; H 16: ")),
+            ("S8", "a count off by one", swap(d, "md", "; H 16: ", "; H 17: ")),
             ("S9", "words no page has", dict(d, words=words)),
             ("S10", "a page whose item is left out", swap(d, "tsv", "\t608, 630, 736\t", "\t608, 736\t"))]
 
