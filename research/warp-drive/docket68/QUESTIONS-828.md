@@ -20,6 +20,13 @@ Something has to reach both sides first (exact, `QUBITS-AND-BIRTH-730.md`), and 
 by itself, sharing pulls on nothing (`PULL-775.md`), and no sum shows it opening or holding a way. *Who can answer:* a
 sum. The machine waits. *M:* "yes, first we need to entangle the two positions" (842). "entanglement itself is the hold
 and must have an energy of its own to do so" (833). "it is the fields of the bulk leaking in that are common" (843).
+*[Worked at 873 (`SHARE-873.md`, `PRINT-873.md`, `CHECK-SHARE-873.md`). **The answer is M's own, at 833, whole:** "So
+entagling two positions is creating the corridor between them, thus entanglement itself is the hold and must have an
+energy of its own to do so". By the sums the README's energy makes the hole, and entangling the two positions makes
+that hole the corridor: with nothing shared it has only our side. Full sharing also holds the hole's size and keeps it
+in one piece, but not the far edge open. *It rests on a rule shown only for another kind of bulk: that a hole's room
+is what it shares.* Still open: what reaches both sides first, and whether the corridor is there at once when all is
+shared, or by a chance that grows until it is sure.]*
 ### 2. What writes the README on the lines, all of it in one quick stroke?
 *Where:* the list has been read and has to go in. *We have:* what it is written in, charge on the lines; it gets over
 (`INTACT-788.md`, 2) and finds its aim by itself (`CHECK-ONEHOLE-834.md`, 4). And how long: 0.2 to 0.5 millionths;
@@ -28,6 +35,9 @@ does it. Both signs must balance to a few tens at every moment (`CHECK-772.md`),
 opposite the other, on half the kinds of charge or more. And nothing known keeps the list unsettled till n. *Who:* a
 sum. *M:* "yes, the charge of the README" (764). "it behaves as light would behave" (770). "position n determines the
 final state of the body upon realization in position n" (719).
+*[873: the README's bits have to be the shared bits, one N and not two, for a list that is settled takes room and
+shares nothing (exact, on that rule). So "unsettled till n" is a must, as M has it at 719, 740 and 850. The hole's
+glow has to count as part of the corridor (861), or too little stays shared with n.]*
 ### 3. What rests the two planes apart, and leaves our dark energy right?
 *Where:* their plane lies one or two r from ours before the way opens. *We have:* a field with opposite values on the
 two planes does it, exactly (`GAP-769.md`). *Against it:* we don't have that field, and M's own of 649 can't be it

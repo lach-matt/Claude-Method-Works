@@ -1,0 +1,22 @@
+{
+ "S06.N8": {
+  "id": "S06.N8",
+  "kind": "sum",
+  "expr": "shared == 1",
+  "status": "exact",
+  "words": "The sharing comes first: all the bits are shared between the two positions before the corridor opens.",
+  "source": "M 738, 740, 741, 833, 842",
+  "fails": "M's own reason for the opening would have no part in the sums",
+  "asks": "Q1 (842)"
+ },
+ "S11.N9": {
+  "id": "S11.N9",
+  "kind": "thing",
+  "expr": "not gather or (shared == 1 and sharing_used)",
+  "status": "yours",
+  "words": "All that is shared lies in the hole now, and the hole's room is what is shared: it holds the size and the whole, and leads to n.",
+  "source": "M 738, 740, 741, 833, 842",
+  "fails": "M's own reason for the opening would have no part in the sums",
+  "asks": "Q1 (842)"
+ }
+}

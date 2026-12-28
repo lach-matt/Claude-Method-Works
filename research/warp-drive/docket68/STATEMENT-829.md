@@ -117,6 +117,11 @@ called "near": nothing has to be brought near; what is owed is a law, by 860 one
 *What holds it (S08):* the hole's own lines, midway between the planes. By 833 the sharing is the hold. A second reader
 found half of that: so many bits can't be shared in so small a place for less than about one E. So E is the sharing's
 price, once, and no second energy is asked. But no sum shows yet that sharing opens or holds a way (?sharing_used).
+*[873: the README's energy makes the hole, and entangling the two positions makes that hole the corridor (M's 833,
+whole; `SHARE-873.md`, `CHECK-SHARE-873.md`). S01.N3 and S06.N8 stay open, 60, 0, 27. For the next edition, S06.N8's
+words: "The two positions share all of it first. Then what is shared makes the hole lead to n." And ?sharing_used: "a
+law of our bulk by which a hole that is full of bits shared with n, in the right pattern and its glow counted in,
+leads there at its full size, and one with none leads nowhere".]*
 ## 4. What the machine says of each shape
 | shape | holds, clash, open | ends at | clashes |
 |---|---|---|---|

@@ -201,7 +201,7 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 828 to 872 (the one hole that is the README, the whole chain as one statement, the eleven
+**Where it stands, at items 828 to 874 (the one hole that is the README, the whole chain as one statement, the eleven
 open questions, the bulk's map out to its edges).**
 - **The one hole (828 to 834).** You said what sits in the middle: a hole, and it is the README itself. Our plane and
   position n's both run into it, 0.5 to 2 radii apart. Its own magnetic lines hold it midway, 1 to 1.9e9 at the
@@ -219,6 +219,11 @@ open questions, the bulk's map out to its edges).**
 - **The sharing first (833, 842 to 844).** By a quantum computer, working on the bulk's own fields, which both places
   have in common. So many bits can't be shared in so small a place for less than about one E, and that is the README's
   own E (`CHECK-SHARING-833.md`).
+- **What the sharing does to the way (873, the first of the eleven questions).** Your 833 answers it, and the sums
+  agree: the README's energy makes the hole, and entangling the two positions makes that hole the corridor between
+  them. Full sharing holds its size and keeps it whole, and not the far edge open. It rests on a rule shown only for
+  another kind of bulk. Whether the corridor is there at once when all is shared, or by a chance that grows until it
+  is sure, is open (`SHARE-873.md`, `PRINT-873.md`, `CHECK-SHARE-873.md`).
 - **Position n is realized here (859 to 861).** No distance has to be crossed first (126, 127). You name the law: the
   one that describes a superposition. The hole's glow is no witness to it, for it is part of the corridor. First sums,
   to be worked when we go through the questions (858).
