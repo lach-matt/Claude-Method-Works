@@ -126,6 +126,10 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - **The bulk's law is Einstein's exactly; the Gauss–Bonnet coupling is zero.** C9 is verified (332), under
     M-ONE-LIGHT-CONE (328). Relativity holds for everything that can exist (324).
   - No bulk is ever empty (320).
+  - Between our four directions and the outside four, gravity has sixteen parts. At rest they are nought. What switches
+    one on is what crosses there: energy, or a push. *[Item 862: put in at M's word, as worded. By 753's law, exact;
+    gravity's own energy isn't counted in it. Which of the sixteen is on at each step of the trip, and how strongly:
+    `CHECK-CELLS-857.md`, 6.]*
   - Position n has a plane of its own, which need not lie on ours (684). *[Until 701 this read "Our plane and position
     2's coincide everywhere (275)". M's 684 took that back.]*
   - The energy is positive where it bears: on our plane, and on position n's where that holds its own gravity, each by

@@ -147,3 +147,5 @@ They join our directions to the outside ones, and at rest they are empty. One co
 a push. On your trip it is the one between time and the depth: faint and long while the README is written and leaves,
 full if all goes at one stroke. At the flip it keeps its sign, so the README goes on and doesn't come back. Not shown:
 that the two 36s are one thing. And gravity's own energy, your hole's too, doesn't show in them. Shall we build it in?
+*[Item 862: M, "yes", to the first of the three proposals, in its own words. It stands in `WARPTHEOREM.md`, (B). The
+second is the note now at `CELLS36-856.md`. The third, the row, isn't put in: it wasn't asked.]*

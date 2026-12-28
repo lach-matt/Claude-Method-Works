@@ -7,6 +7,8 @@ smallest, largest ℓ. 746, 441 hold; nothing is summed past the bulk's face (48
 of the three walls. *Off* a sheet: to one side of it. *Reach*: ℓ (0.67 nm, 10.6 µm) for our plane; a (9e-27 to 3e-26 m,
 2e-25 to 8e-25 m) for a wall. *Ω*: the depth factor, 1 at our place and growing every way out. *By a ruler*: as measured
 on the way. *Beat*: Planck time by the clock that the whole bulk shares.
+*[Item 845: the map is rebuilt, with every amount a universe has and both edges (`BULKMAP-845.md`). The page
+`bulkmap.html` is the new one; the old one is kept at `lemmas/data/bulkmap_v5_815.html`.]*
 
 **The answer.** *What sets a region is which of the four sheets hold it, and on which side of the others it lies.* Each
 sheet closes one hidden direction and takes away one part of the bulk's inward pull. Four sheets, and for each "this
