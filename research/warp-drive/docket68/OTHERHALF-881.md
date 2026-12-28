@@ -98,8 +98,8 @@ home.
 - **Ends "exactly equal":** two neutrons that decay with no neutrino; a neutron that turns into its opposite. **Ends
   (a):** extra heat shown to be under 0.04; fast growth after it. *It bends 693:* one partner is given.
 - **What it has that x(n) hasn't:** the sum with ours is nought (with x(n) twice ours, so the count must break or the
-  start had some); the start's own swap gives its sign; the dark energy's match; mirror pairs with turned charge always
-  attract (READ, `ATTRACTION-694.md`, 3). *What x(n) has:* it asks for nothing, and touching it is safe.
+  start had some); the start's own swap gives its sign; the dark energy's match; *not* the pull of mirror pairs, that is
+  x(n)'s (889). *What x(n) has:* it asks for nothing, and touching it is safe.
 ## 7. What can be tested with present data
 1. **Extra heat in the oldest light:** (a) asks for 0.04 to 0.107 kinds. A hot plane gives some 0.03 by itself (READ,
    730). *The sharpest test.* 2. **Two neutrons, no neutrino:** looked for, not seen (recalled). 3. **Beside us:** codes

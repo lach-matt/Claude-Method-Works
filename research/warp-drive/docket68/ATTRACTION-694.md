@@ -70,9 +70,10 @@ together", which "often ... appear as reflections of each other".
 **So a turned sign alone isn't the rule. The reflection is.** Turn a sign without the mirror and the force can go the
 other way.
 
-**What it says of your positions (deduced).** c(n), antimatter, taken as our mirror image, is the one the second theorem
-speaks of. d(n) has the same atoms and a different bend, so it isn't our reflection, and the theorem says nothing of it.
-The theorem is for the quantum force in one vacuum. Nobody has carried it to a bent bulk.
+**What it says of your positions (deduced).** The one the second theorem speaks of is our plane after half a turn, x(n)
+(889). c(n), our law with its sign turned, is the wall that turns on, and that one pushes. d(n) has the same atoms and a
+different bend, so it isn't our reflection, and the theorem says nothing of it. The theorem is for the quantum force in
+one vacuum. Nobody has carried it to a bent bulk.
 
 ## 4. The magnetic charges are our mouth's
 

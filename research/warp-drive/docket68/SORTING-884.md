@@ -19,7 +19,9 @@ image with our charge hasn't *(Q2)*. The amount is enough up to an ℓ of some 4
 warm as we were leaves 27 times too much heat; mending that takes an ℓ under some 0.2 μm.
 ## 0. What goes against it, first
 1. **The way out does no sorting by itself** (exact for a thin gas, b2). A door between two rooms, each in its own
-   balance, lets out as many opposites as hands, however unlike their warmth. *So "it never comes back" isn't enough.*
+   balance, lets out as many opposites as hands, however unlike their warmth, to second order in the tie (so too
+   1105.3728, 4). *For our hands the first that is left is the fourth, a second passage (889).* *So "it never comes
+   back" isn't enough.*
 2. **Nor does a plane's face** (exact, b1). Charge turns it, a mirror turns it, both together leave it as it was: it
    treats a hand and its mirrored opposite alike. *Something with a phase has to be put in, on every road.*
 3. **Side by side and equally warm: 2.86 kinds of extra heat** if c(n) then goes down the depth (exact, if none is lost),
@@ -47,8 +49,8 @@ warm as we were leaves 27 times too much heat; mending that takes an ℓ under s
   times too few". By all its waves, at 1.3 keV, 1.5 in 1,000 of a sea are made for each e the heat falls, at any ℓ: in
   all 1e5; 5e4 times what is asked. *Enough, but even.*
 ## 2. With the bulk
-**A third exact rule** (b7): *two rooms never sort in one passage, three can (Q2).* Here: our plane, theirs, and the
-hands under way.
+**A third exact rule** (b7): *two rooms never sort in one passage, to second order in the tie; three can (Q2, 889).*
+Here: our plane, theirs, and the hands under way.
 - **It needs** two kinds of hand of unlike rest energy, a phase, and hands not yet all back; once all are back the
   surplus is nought (exact). **Ours comes only from hands made on *their* plane.**
 - **x(n) beside us** has our ties; by symmetry it gets what we get, and here that is nought. **c(n)'s** ties are ours
@@ -67,16 +69,16 @@ hands under way.
   kinds. Ours still comes out right, but c(n) gets 1,900 to 190 times our number, and hands down the depth hold the rest.
 
 **(a) A common hole at the start: too few by far** (b10). A hand passes once and is seldom caught: short by 3e10; 4e12,
-and by 1e5; 1e7 for any tie that doesn't drain our heat. *881's shape stands; the sorting isn't done there.*
-**(c) Born from a wall** (b11). If the ties' phase turned as the plane came up, it would have to go round 5e6; 6e8 times.
-*But walls are born in pairs, side by side, turned to each other and equally warm:* just the start that (b) asks. A mere
-pair is x(n), though; the phase must turn too.
+and by 1e5; 1e7 for any tie that doesn't drain our heat. *881's shape stands; the sorting isn't done there.* **(c) Born
+from a wall** (b11). If the ties' phase turned as the plane came up, it would have to go round 5e6; 6e8 times. *But
+walls are born in pairs, side by side, turned to each other and equally warm:* just the start that (b) asks. A mere pair
+is x(n), though; c(n) is the wall that goes on round the field's circle (`TWINS-889.md`, 3).
 ## 3. Where is the other half then, and what is put in? (*units*: 1e-10 for each grain of old light; the half is −16.9)
 | way | where, how much, how warm | there today? | c(n) of 691? | put in | against it |
 |---|---|---|---|---|---|
 | home, hands held | our sky: 0.71 hands a m³ over, 0.9 K, 0.5 in 100 of light's speed | yes | not needed | two like parents, a phase | a very hot start |
 | home, hands of the bulk | the same number, down the depth; nearly none stays held | going for good, 55 nm; 0.8 mm off by a ruler | not needed | the same | the same |
-| **side by side, equally warm** | **c(n):** −6.0 units in heavies, −10.9 by its lights; as warm as we | yes, on its plane | **yes, exactly** | c(n) near for 1e-11 s, then gone; the phase; two unlike hands | 27 times too warm; to mend it, ℓ under 0.2 μm |
+| **side by side, equally warm** | **c(n):** −6.0 units in heavies, −10.9 by its lights; as warm as we | yes, on its plane | **yes, exactly** | c(n) near for 1e-11 s, then gone (in one gravity it falls back within ms; each with its own, they part after 4e-20; 6e-16 s: 889); the phase; two unlike hands | 27 times too warm; to mend it, ℓ under 0.2 μm |
 | side by side, c(n) cooler | c(n) far more than the half; hands take the rest off | yes | turned, but fuller | the same | ℓ under 0.02 μm |
 - **As much matter of opposites as we have matter? In the third row, yes:** the hot rule runs there too. *A c(n) that
   never touched us* gets the same number by itself, if its law is ours with the phase turned (exact). But then our half
@@ -113,6 +115,5 @@ the bulk, in hands that left us. Or it's c(n), with exactly our number turned. W
 home. The way that gives c(n) is yours: it lay beside us as both formed, and hands went to and fro. In the sum it works
 because c(n) has our law with its sign turned, and isn't a mere mirror image. Against it: our planes let such hands
 through, so something must have shut the gap, and we don't know what. Two hands must weigh nearly the same. And c(n)'s
-warmth would leave us 27 times too much heat, perhaps even if each has its own gravity since, unless the parting used it
-up. So it's a strong lead, not yet an answer. Watch for a little extra heat in the oldest light, and for first neutrinos
-gone missing.
+warmth would leave us 27 times too much heat, even if each has had its own gravity since (889). So it's a strong lead,
+not yet an answer. Watch for a little extra heat in the oldest light, and for first neutrinos gone missing.

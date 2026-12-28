@@ -57,14 +57,15 @@ turned.
 - **Further out than we are: nought,** for a body weighs only on what lies further out (exact); but we weigh on it.
 - **Each with its own gravity before the first elements:** c(n)'s own heat is off the bill. *Not what lies between.* Two
   like planes, near and still, have a weight between them (730's C) equal to both heats together, and no bend there
-  (exact, thin planes, empty gap). Once they part, half of it counts for each: *2.86 again* (deduced), unless the parting
-  uses it up. Only then are gravity's waves left, some 0.03 (rec), and 1e-3 from hands. *With our bend in the gap from
-  the start* it weighs 1.6e14; 6e5 times our heat: so it isn't 730's common hole.
+  (exact, thin planes, empty gap). Once they part, half of it counts for each: *2.86 again* (deduced); no parting from
+  under 7 to 13 pushes of heat uses it up (889). Only then are gravity's waves left, some 0.03 (rec), and 1e-3 from
+  hands. *With our bend in the gap from the start* it weighs 1.6e14; 6e5 times our heat: so it isn't 730's common hole.
 - **The later warming** (12-fold; shut gap, ℓ up to 0.9; 0.2 μm at 1.2; 3.7 radii) must be over by 0.1 s and needs a
   heavy thing that lives long; the record has none. *So "no new heavy thing" holds only for a cooler c(n).*
 ## 2. The doors
-- **"A one-way door doesn't sort": exact** for one passage, whatever the warmth. *I broke it at the second:* rooms of
-  unlike warmth first part the *families*, nought in sum; families that leak unlike then leave a net count (c1).
+- **"A one-way door doesn't sort": exact** for one passage, whatever the warmth, to second order in the tie (so too
+  READ, 1105.3728, 4; ties of two sorts can sort in the third, 889). *I broke it at the second:* rooms of unlike warmth
+  first part the *families*, nought in sum; families that leak unlike then leave a net count (c1).
 - **"A plane's sense doesn't": exact;** I couldn't break it. *But the sense decides which hand lives there.*
 ## 3. HAND's fork
 - **It stands.** *The drain:* mine is 1.5 in 1,000 of a sea for each e, SORTING's; HAND's 1 in 1,000 agrees. PRINT's is
@@ -115,5 +116,5 @@ it's c(n), with exactly our number turned. What did the sorting? Print knows way
 yours: it lay beside us as both formed, and hands went to and fro. In the sum it works because c(n) has our law with its
 sign turned, and isn't a mere mirror image. Against it: our planes let such hands through, so something must have shut
 the gap, and we don't know what. Two hands must weigh nearly the same. And c(n)'s warmth would leave us 27 times too much
-heat, perhaps even if each has its own gravity since, unless the parting used it up. So it's a strong lead, not yet an
+heat, even if each has had its own gravity since (889). So it's a strong lead, not yet an
 answer. Watch for a little extra heat in the oldest light, and for first neutrinos gone missing.

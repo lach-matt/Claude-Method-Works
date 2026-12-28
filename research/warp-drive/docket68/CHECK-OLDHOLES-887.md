@@ -71,9 +71,10 @@ for what a hole has *eaten*. (3) A whole, weak light isn't hurt.
 - **Fairly told** (READ): a growing universe behind a neck that shuts after 2GM/c³; for the red dots "the large
   supercritical regime", weights alike to 4 in 100. *That a universe is inside is deduced there, as print says.*
 - **For 889, and print misses it:** the same paper has round *walls*, where "matter is created both inside and outside
-  the domain wall". Two skies, equally warm, side by side, then parted for good by a neck. Across such a wall the heavy
-  field's sign turns (660): if our phase hangs on that sign, the inside is a c(n) (a guess). *Against:* it lies in one
-  space with ours, not on a plane of its own, and leaves us a heavy hole.
+  the domain wall". Two skies, equally warm, side by side, then parted for good by a neck. If the heavy field's
+  up-and-down part, in our plane's middle, turns across such a wall, the inside is a c(n) by law (exact, 889); that it
+  does is a guess. 660's sign on our two sides doesn't turn there. *Against:* it lies in one space with ours, not on a
+  plane of its own, and leaves us a heavy hole.
 ## 6. The open list
 | thing | what old holes do |
 |---|---|
@@ -82,8 +83,9 @@ for what a hole has *eaten*. (3) A whole, weak light isn't hurt.
 | the half | eaten: shut. Leftovers, slipped ones, lines that run through: open, each with a debt |
 | the sorter; a whole, weak light | **faces no, lines yes;** not hurt |
 | questions 3, 6 to 11 | left alone |
-**Worth following:** holes born with both planes in them at 889's start, with the count's lines through them. *First the
-sum of 2: the bend's sign.* **Surest:** the law in 1, c12, the books. **Least sure:** how much falls in; that sign.
+**Worth following:** holes born with both planes in them at 889's start, with the count's lines through them (not
+through the birth hole itself: by plain law it then gets an inner face, 484) *(889)*. *First the sum of 2: the bend's
+sign.* **Surest:** the law in 1, c12, the books. **Least sure:** how much falls in; that sign.
 ## 7. Words to change («old» → «new»; each old one stands once; lines to be wrapped anew)
 | where | words |
 |---|---|

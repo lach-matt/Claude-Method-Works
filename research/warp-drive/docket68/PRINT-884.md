@@ -111,6 +111,5 @@ the bulk, in hands that left us. Or it's c(n), with exactly our number turned. W
 home. The way that gives c(n) is yours: it lay beside us as both formed, and hands went to and fro. In the sum it works
 because c(n) has our law with its sign turned, and isn't a mere mirror image. Against it: our planes let such hands
 through, so something must have shut the gap, and we don't know what. Two hands must weigh nearly the same. And c(n)'s
-warmth would leave us 27 times too much heat, perhaps even if each has its own gravity since, unless the parting used it
-up. So it's a strong lead, not yet an answer. Watch for a little extra heat in the oldest light, and for first neutrinos
-gone missing.
+warmth would leave us 27 times too much heat, even if each has had its own gravity since (889). So it's a strong lead,
+not yet an answer. Watch for a little extra heat in the oldest light, and for first neutrinos gone missing.
