@@ -102,6 +102,7 @@ as its mirror image too, left for right.
 *[Item 875: by M the object's definition is the same at every position, and what differs is how it looks under that
 universe's constraints. On the board's reading the turned numbers are then c(n)'s way of showing it, and our README
 goes there as written. The hand is still to be settled.]*
+*[M, 877: "you are correct". So the README goes to c(n) as it is written.]*
 
 ## 4. a(n): twice as many electrons
 
