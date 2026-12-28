@@ -115,6 +115,7 @@ What the record doesn't decide: what a "site" is in matter with no lattice. Here
   bonds, and not whether a molecule is its left-hand or its right-hand form, nor which side is which at a stiff bond.
   One sign for each atom of four bonds and one for each stiff bond mends it. No figure moves. Row ENCODE's words are
   M's to change.]*
+  *[Item 828: M, "Yes, add it". Row ENCODE says it now, and `lemmas/encode_labels.py`, C8, writes it.]*
 - **Are water molecules told apart only by kind?** Yes, under both, and the body is the same body. Identical
   molecules can't be told apart in physics either. What (b) keeps and (a) drops is the arrangement.
 

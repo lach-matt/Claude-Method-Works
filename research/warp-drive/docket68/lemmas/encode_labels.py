@@ -17,8 +17,7 @@ standard (not READ here), M's.  Worked in the conversation; not verified; not se
      least code over every ordering an individualization-refinement search admits, so it does not depend on the order
      the atoms are listed (checked under random relabellings), and decoding returns the same graph exactly (checked).
      It separates structures with the same formula -- ethanol and dimethyl ether, C2H6O, read differently.
-     [Item 826: it doesn't separate a molecule from its mirror image.  One sign for each atom of four bonds and one
-     for each stiff bond would: check_chains_826.py, C10.  The row's words wait on M.]
+     [Item 826: this part doesn't separate a molecule from its mirror image.  C8 does.]
   C3 (computed; standard values, not READ) A crystal: its Bravais lattice (one of 14), its basis (Z and the site as
      integer fractions), its size as whole numbers of cells, and its defects as (cell, site, new Z or a vacancy).  One
      cubic centimetre of copper, a perfect fcc block of 27,662,517 cells a side (a = 3.615 A), is 174 bits; its energy at
@@ -46,13 +45,22 @@ standard (not READ here), M's.  Worked in the conversation; not verified; not se
      nanoparticle -- "3D coordinates (+-22 pm precision) and chemical species (99% accuracy)" (Zhou, Yang, Ercius and
      Miao's review, READ) -- the place within half a spacing already, the species not yet without error, at 1e4 atoms
      against a body's 1e23.  Requirement 14 (exact, read errors dissolved) stays SOURCE's.
+  C8 (item 828, M: "Yes, add it"; computed) The hand.  Many molecules come in two forms, like a left and a right glove,
+     and C2 reads both alike.  So after C2's code, unchanged, come: for each atom of four bonds one bit, the sense in
+     which its neighbours lie, taken in the code's own order; for each atom of three, flat, left or right; for each bond
+     that could turn, free, same side, opposite side, or twisted left or right.  An atom of more bonds has the sense of
+     each three of them.  Integers only, canonical, decoded exactly.  Alanine's two hands, tartaric acid's three forms
+     and butene's two sides read differently, and dichloroallene's two twists; methane, glycine and allene, which have
+     no hand, have one code each.  A straight chain of stiff bonds counts as one bond.  The bits: 1 for a whole body and
+     its mirror image at the least, under 1e11 by kinds of molecule, and no figure of the record moves
+     (CHECK-CHAINS-826.md, 6; water's own hands, at most 5 in 100, lie inside the count's range).
   So ENCODE, as a row of the theorem -- how a geometric object becomes binary information, one fixed exact encoding
   reading the same at every point of the lattice -- is DERIVED from M's rulings and computed results; the device that
   performs the read is SOURCE's, as M placed it at 399.
 
 python3 encode_labels.py [--selftest | --mutants]
 """
-import importlib.util, math, os, random, re, sys
+import importlib.util, itertools, math, os, random, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 D68 = os.path.dirname(HERE)
@@ -164,6 +172,168 @@ def decode_body(bits):
     return Z, bonds
 
 
+# ------------------------------------------------------------------ C8 the hand (item 828)
+def _odd(seq):
+    """1 if putting seq in rising order takes an odd number of swaps"""
+    s = list(seq)
+    return sum(s[i] > s[j] for i in range(len(s)) for j in range(i + 1, len(s))) % 2
+
+
+def _turning(adj, order):
+    """the bonds that could turn, in the code's order, as (a, m, k, b): both ends have another neighbour, and three at
+    most; m is the next atom from a and k from b.  A chain of atoms with two neighbours, between two with three, counts
+    as one bond; a plain bond has m = b and k = a"""
+    pos = {v: k for k, v in enumerate(order)}
+    out = []
+    for a in range(len(adj)):
+        for m in adj[a]:
+            if 2 <= len(adj[a]) <= 3 and 2 <= len(adj[m]) <= 3 and pos[a] < pos[m]:
+                out.append((a, m, a, m))
+            if len(adj[a]) == 3 and len(adj[m]) == 2:
+                last, b = a, m
+                while len(adj[b]) == 2 and b != a:
+                    last, b = b, next(u for u in adj[b] if u != last)
+                if len(adj[b]) == 3 and pos[a] < pos[b]:
+                    out.append((a, m, last, b))
+    return sorted(out, key=lambda q: (pos[q[0]], pos[q[3]], pos[q[1]], pos[q[2]]))
+
+
+def _hand_bits(adj, order, sense, setting):
+    """sense[v]: for four neighbours, the four in a right-handed order; for any other count, {three of them: 0 flat, 1
+    right, 2 left}.  setting[a, m, k, b]: (x, y, s), x beside a and y beside b, s = 0 free, 1 same side, 2 opposite, 3
+    or 4 twisted right or left.  What isn't given is flat, or free"""
+    pos = {v: k for k, v in enumerate(order)}
+    out = ""
+    for v in order:
+        near = sorted(adj[v], key=pos.get)
+        if len(near) == 4:
+            if v not in sense:
+                raise ValueError("an atom of four bonds without its sense")
+            out += "0" if "no_hand" in MUT else str(_odd([pos[u] for u in sense[v]]))
+        elif len(near) >= 3:
+            for tri in itertools.combinations(near, 3):
+                s = 0
+                for given, val in sense.get(v, {}).items():
+                    if set(given) == set(tri):
+                        s = val if not val or _odd([pos[u] for u in given]) == 0 else 3 - val
+                out += gamma(s)
+    for a, m, k, b in _turning(adj, order):
+        x, y, s = setting.get((a, m, k, b)) or (lambda q: (q[1], q[0], q[2]))(setting.get((b, k, m, a), (None, None, 0)))
+        if s:                                                       # told by the first neighbour at each end; the
+            for end, other, given in ((a, m, x), (b, k, y)):        # second lies half a turn on
+                if min(adj[end] - {other}, key=pos.get) != given:
+                    s = (0, 2, 1, 4, 3)[s]
+        out += gamma(0 if "no_side" in MUT else s)
+    return out
+
+
+def encode_handed(Z, bonds, sense=None, setting=None):
+    """C2's code, and after it the hand: the least over the same orderings"""
+    n = len(Z)
+    adj = [set() for _ in range(n)]
+    for a, b in bonds:
+        adj[a].add(b); adj[b].add(a)
+    best = None
+    for leaf in _leaves(Z, adj, list(Z)):
+        order = sorted(range(n), key=lambda v: leaf[v])
+        c = (_code_for(Z, adj, order), _hand_bits(adj, order, sense or {}, setting or {}))
+        if best is None or c < best:
+            best = c
+    return best[0] + best[1]
+
+
+def decode_handed(bits):
+    """Z, bonds, sense and setting, in the code's own order"""
+    Z, bonds = decode_body(bits)
+    n = len(Z)
+    adj = [set() for _ in range(n)]
+    for a, b in bonds:
+        adj[a].add(b); adj[b].add(a)
+    i = len(_code_for(Z, adj, list(range(n))))
+    sense, setting = {}, {}
+    for v in range(n):
+        near = sorted(adj[v])
+        if len(near) == 4:
+            sense[v] = tuple(near) if bits[i] == "0" else (near[1], near[0], near[2], near[3])
+            i += 1
+        elif len(near) >= 3:
+            sense[v] = {}
+            for tri in itertools.combinations(near, 3):
+                sense[v][tri], i = ungamma(bits, i)
+    for a, m, k, b in _turning(adj, list(range(n))):
+        s, i = ungamma(bits, i)
+        setting[a, m, k, b] = (min(adj[a] - {m}), min(adj[b] - {k}), s)
+    return Z, bonds, sense, setting, i == len(bits)
+
+
+def flip(sense, setting):
+    """the mirror image: every sense and every twist turned over, sides as they were"""
+    return ({v: (s[1], s[0], s[2], s[3]) if isinstance(s, tuple) else {k: (0, 2, 1)[x] for k, x in s.items()}
+             for v, s in sense.items()},
+            {k: (x, y, (0, 1, 2, 4, 3)[s]) for k, (x, y, s) in setting.items()})
+
+
+def move(sense, setting, p):
+    return ({p[v]: tuple(p[u] for u in s) if isinstance(s, tuple) else {tuple(p[u] for u in k): x for k, x in s.items()}
+             for v, s in sense.items()},
+            {tuple(p[u] for u in k): (p[x], p[y], s) for k, (x, y, s) in setting.items()})
+
+
+# name: Z, bonds, sense, setting.  Butene's double bond is 1-2, with a CH3 at each end; amines and their like left flat
+HANDED = {
+    "alanine": ([7, 6, 6, 8, 8, 6] + [1] * 7, [(0, 1), (1, 2), (2, 3), (2, 4), (1, 5), (0, 6), (0, 7), (1, 8), (4, 9),
+                                               (5, 10), (5, 11), (5, 12)],
+                {1: (0, 2, 5, 8), 5: (1, 10, 11, 12)}, {}),
+    "glycine": ([7, 6, 6, 8, 8] + [1] * 5, [(0, 1), (1, 2), (2, 3), (2, 4), (0, 5), (0, 6), (1, 7), (1, 8), (4, 9)],
+                {1: (0, 2, 7, 8)}, {}),
+    "methane": ([6, 1, 1, 1, 1], [(0, 1), (0, 2), (0, 3), (0, 4)], {0: (1, 2, 3, 4)}, {}),
+    "tartaric acid": ([6] * 4 + [8] * 6 + [1] * 6,
+                      [(0, 1), (1, 2), (2, 3), (0, 4), (0, 5), (1, 6), (2, 7), (3, 8), (3, 9), (1, 10), (2, 11), (5, 12),
+                       (6, 13), (7, 14), (9, 15)], {1: (0, 2, 6, 10), 2: (3, 1, 7, 11)}, {}),
+    "tartaric acid, unlike halves": ([6] * 4 + [8] * 6 + [1] * 6,
+                                     [(0, 1), (1, 2), (2, 3), (0, 4), (0, 5), (1, 6), (2, 7), (3, 8), (3, 9), (1, 10),
+                                      (2, 11), (5, 12), (6, 13), (7, 14), (9, 15)],
+                                     {1: (0, 2, 6, 10), 2: (1, 3, 7, 11)}, {}),
+    "butene, same side": ([6, 6, 6, 6] + [1] * 8, [(0, 1), (1, 2), (2, 3), (0, 4), (0, 5), (0, 6), (1, 7), (2, 8),
+                                                   (3, 9), (3, 10), (3, 11)],
+                          {0: (1, 4, 5, 6), 3: (2, 9, 10, 11)}, {(1, 2, 1, 2): (0, 3, 1)}),
+    "butene, opposite sides": ([6, 6, 6, 6] + [1] * 8, [(0, 1), (1, 2), (2, 3), (0, 4), (0, 5), (0, 6), (1, 7), (2, 8),
+                                                        (3, 9), (3, 10), (3, 11)],
+                               {0: (1, 4, 5, 6), 3: (2, 9, 10, 11)}, {(1, 2, 1, 2): (0, 3, 2)}),
+    "hydrogen peroxide, twisted": ([8, 8, 1, 1], [(0, 1), (0, 2), (1, 3)], {}, {(0, 1, 0, 1): (2, 3, 3)}),
+    "butadiene, twisted": ([6] * 4 + [1] * 6, [(0, 1), (1, 2), (2, 3), (0, 4), (0, 5), (1, 6), (2, 7), (3, 8),
+                                            (3, 9)],
+                           {}, {(0, 1, 0, 1): (4, 2, 1), (1, 2, 1, 2): (0, 3, 3), (2, 3, 2, 3): (1, 8, 1)}),
+    "allene": ([6, 6, 6, 1, 1, 1, 1], [(0, 1), (1, 2), (0, 3), (0, 4), (2, 5), (2, 6)], {}, {(0, 1, 1, 2): (3, 5, 3)}),
+    "dichloroallene": ([6, 6, 6, 17, 1, 17, 1], [(0, 1), (1, 2), (0, 3), (0, 4), (2, 5), (2, 6)], {},
+                       {(0, 1, 1, 2): (3, 5, 3)}),
+}
+TWO_FORMS = {"alanine", "tartaric acid", "hydrogen peroxide, twisted", "butadiene, twisted", "dichloroallene"}
+
+
+def c8():
+    """each one's code: canonical, back exactly; the mirror image's code another just where there are two forms"""
+    rng, codes = random.Random(828), {}
+    for name, (Z, b, sn, st) in HANDED.items():
+        c = encode_handed(Z, b, sn, st)
+        for _ in range(4):
+            p = list(range(len(Z))); rng.shuffle(p)
+            Zp = [0] * len(Z)
+            for v, z in enumerate(Z):
+                Zp[p[v]] = z
+            if encode_handed(Zp, [(p[x], p[y]) for x, y in b], *move(sn, st, p)) != c:
+                return False, codes
+        *back, whole = decode_handed(c)
+        if not whole or encode_handed(*back) != c or not c.startswith(encode_body(Z, b)):
+            return False, codes
+        m = encode_handed(Z, b, *flip(sn, st))
+        codes[name] = (len(encode_body(Z, b)), len(c), c, m)
+        if (m != c) != (name in TWO_FORMS):
+            return False, codes
+    every = [x for v in codes.values() for x in set(v[2:])]
+    return len(set(every)) == len(every), codes
+
+
 MOLECULES = {
     "water": ([8, 1, 1], [(0, 1), (0, 2)]),
     "methane": ([6, 1, 1, 1, 1], [(0, 1), (0, 2), (0, 3), (0, 4)]),
@@ -250,6 +420,8 @@ def report():
     for name, (Z, b) in MOLECULES.items():
         c = encode_body(Z, b)
         print("C2 %-18s %3d bits  %s" % (name, len(c), c))
+    for name, (a, b, _, _) in c8()[1].items():
+        print("C8 %-28s %3d bits of C2, %d with its hand" % (name, a, b))
     n, c = copper_block()
     print("C3 1 cm^3 copper, fcc, %d cells a side: %d bits; E5 = %.3g J" % (n, len(c), e_small(len(c))))
     d, per, N, E, mc2 = real_piece()
@@ -294,11 +466,16 @@ def selftest(quiet=False):
         reals_refused = True
     c5 = ints and reals_refused
     ok.append(c5); say("C5 the README holds integers only; a real coordinate is refused by the encoder: %s" % c5)
+    c_8, codes = c8()
+    c_8 = c_8 and "Yes, add it" in _item(828)
+    ok.append(c_8); say("C8 the hand: canonical, back exactly, two codes for a thing with two forms and one for a thing "
+                        "without; %d structures, %d codes, C2's part as it was: %s" % (
+                            len(HANDED), len({x for v in codes.values() for x in v[2:]}), c_8))
     return all(ok)
 
 
 def mutants():
-    names = ["no_canon", "float_coord", "drop_z", "iso_in"]
+    names = ["no_canon", "float_coord", "drop_z", "iso_in", "no_hand", "no_side"]
     caught = 0
     for m in names:
         MUT.clear(); MUT.add(m)

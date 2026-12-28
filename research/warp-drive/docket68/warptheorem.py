@@ -253,6 +253,8 @@ light alone (M: 'Yes, add those corrections'; TWO-PICTURES-734.md section 6).  N
 section 1).  No status moves.]
 [Item 823: QB says that the bounce is the place where the two faces meet, by M's ruling of 793, and that its proof is
 for a turn well inside the hole (QB-793.md).  No status moves.]
+[Item 828: ENCODE says which hand each molecule has, and which side is which at each stiff bond (M: 'Yes, add it';
+CHECK-CHAINS-826.md, 6; encode_labels C8).  No status moves.]
 
 THE WARP THEOREM AS FIRST STATED (item 150; kept as the record -- 251 dropped (O)'s "extremal", 256 made (G) and (H)
 one family with two ends, and 270-330 re-read the rest, as stated above).
@@ -3143,6 +3145,16 @@ assert "its own pull ends such a face" in NAME_745["RL"] and "own glow" not in N
 LEMMAS_NOW = [(c, NAME_745.get(n.split()[0], n), s_, t + (
     "  [Item 745] M: 'yes to both'.  Its own pull ends the face, in place of 'its own glow'"
     if n.split()[0] in NAME_745 else "")) for c, n, s_, t in LEMMAS_NOW]
+# [Item 828] M: "Yes, add it" (M-ENCODE-STATES-THE-HAND): the hand of each molecule, found missing at 826
+# (CHECK-CHAINS-826.md, 6; encode_labels C8).
+NAME_828 = {"ENCODE": next(n for _, n, _, _ in LEMMAS_NOW if n.split()[0] == "ENCODE") + (
+    "; and it states which hand each molecule has, and which side is which at each stiff bond")}
+LEMMAS_NOW = [(c, NAME_828.get(n.split()[0], n), s_, t + (
+    "  [Item 828] M: 'Yes, add it'.  The words from 'and it states' on; the code before told a molecule and its mirror "
+    "image alike" if n.split()[0] in NAME_828 else "")) for c, n, s_, t in LEMMAS_NOW]
+assert CURRENT_BASIS["ENCODE"].startswith("encode_labels C0-C7: ")
+CURRENT_BASIS["ENCODE"] = CURRENT_BASIS["ENCODE"].replace("C0-C7: ", "C0-C8: ") + (
+    "; the hand of each molecule and the sides of each stiff bond stated too, by C8 (828)")
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [

@@ -211,7 +211,7 @@ rest state seen, and the sign between two).**
 - **The sign, and magnetism in matter (826).** The sign belongs to the pair, for charges, poles and magnets (exact).
   No known particle is without a moment or an answer to a field (`CHAINS-826.md`, `CHECK-CHAINS-826.md`).
 - **Two faults found in the record.** Row ENCODE's code doesn't state the hand of a molecule; the repair is one sign
-  for each atom of four bonds and each stiff bond, no figure moves, and the row's words wait on M. And 684's rule for
+  for each atom of four bonds and each stiff bond, no figure moves; the row says so since 828. And 684's rule for
   our plane's own part of gravity below the largest ℓ: a body's hole needs no charge below 6 nm and not 11
   (`lemmas/own_part_823.py`).
 - **No row's status moved.** Row QB has the sentence of 823.
@@ -6314,7 +6314,7 @@ three grounds (M-WORDS-729).]* *[And at item 733, three sentences in QB's ground
 | R | R5 the build's mechanism: what the closing energy activates (239), the copy under position 2's laws (240) | proved on rl | FACE2s FACE2 RL | r5_build, copy_p2: what the closing energy activates (239), the copy under position 2's laws (240); face2_release; the README's way out of position n's face RL's (722) |
 | R | R6 the room: the copy takes room by displacing what is there and stays as the new whole of position 2 | definition | -- | M's definition (284 (2)-(3), 285); standing as realizable (441 (2)) |
 | R | RECON any information is reconstructed to obey the 26 of any position 2 inside the reconstructible region (M-RECON-ALWAYS, 437; bounded at 443 (1)) | definition | -- | M's definition (437), bounded to the reconstructible region (443 (1)); standing as realizable |
-| R | ENCODE the read: how a geometric object becomes binary information, in one fixed exact encoding that reads the same at every point of the 26-lattice | proved | -- | encode_labels C0-C7: the last state's labels in one fixed gamma-coded encoding, canonical, exact, the same at every lattice point (439) |
+| R | ENCODE the read: how a geometric object becomes binary information, in one fixed exact encoding that reads the same at every point of the 26-lattice; and it states which hand each molecule has, and which side is which at each stiff bond | proved | -- | encode_labels C0-C8: the last state's labels in one fixed gamma-coded encoding, canonical, exact, the same at every lattice point (439); the hand of each molecule and the sides of each stiff bond stated too, by C8 (828) |
 | N | M1s the plane's reading of the corridor's mouth at the small end | proved | -- | m1_small (C4 verified, 269); c4_oneway (C4 one-way verified, 310) |
 | N | M1 the plane's reading of the corridor's mouth at the large end (PROVED since item 478) | proved on qb | QB | m1_large M0-M10 on C3's large brane hole (Figueras and Wiseman, READ), through the bounce's map QB -- on QB |
 | N | M1P2xs position 2's side at the small end, on the one-way object | proved on rl | RL | c8_level V0-V10 (verified 341): position 2's side at the small end, on the one-way object; that position n's face lasts as long as the release RL's (726) |
