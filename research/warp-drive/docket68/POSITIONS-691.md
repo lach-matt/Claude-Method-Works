@@ -103,6 +103,10 @@ as its mirror image too, left for right.
 universe's constraints. On the board's reading the turned numbers are then c(n)'s way of showing it, and our README
 goes there as written. The hand is still to be settled.]*
 *[M, 877: "you are correct". So the README goes to c(n) as it is written.]*
+*[The hand had been worked already, in `MIRROR-795.md`, 4 and 5: it is one thing for the whole body, left or right. A
+body there with the hand of ours differs from the exact match, our mirror image, by some 1e-18 of a bond at the most,
+and no body would feel it. Only the food there may have the other hand, and which hand their life has is its history
+and no law. If it comes out the wrong way round, the README is sent as its own mirror image.]*
 
 ## 4. a(n): twice as many electrons
 
