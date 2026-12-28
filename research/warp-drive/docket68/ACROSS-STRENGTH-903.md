@@ -9,13 +9,14 @@ the one has and the other hasn't. *Level*: of like energy. *Clock*: light's time
 README's energy and its 2.5e28 bits. *n*: position n.
 
 **The answer.** *The strength asked is tiny: 1.7e-27; 5.5e-31 J, a hundred-millionth of an eV or less.* **Along a level
-row of near arrangements nothing is wanting (estimate): it is the plain motion of a hole of 167; 6.8 kg, no work of
-gravity's push (Q2). For one leap of a whole README it is short by 9e25 powers of ten or more, and no strength mends
-that.** What decides is how unlike the two are: a leap may cross 85; 95 quanta, and the README's hole, set from our
-plane to n's, has 4e26 to 9e26. *What would have to be so: "here" and "at n" lie near.* M has said it: one place (126,
-127), one energy (111, 133), the bulk's fields in common (843; *an n with a gravity of its own, which 684 leaves open,
-is shut out, Q2*) *(Q2)*. Then one bit is left between them, if the list is *set* in both and lies within r (877; what
-does that is owed, Q2), and it is enough *(Q2)*. *Not covered: a hole that springs open.*
+row of near arrangements nothing is wanting (estimate) but a start with a pace, or ends that hold the hole loosely
+(907): it is the plain motion of a hole of 167; 6.8 kg, no work of gravity's push (Q2). For one leap of a whole README
+it is short by 9e25 powers of ten or more, and no strength mends that.** What decides is how unlike the two are: a leap
+may cross 85; 95 quanta, and the README's hole, set from our plane to n's, has 4e26 to 9e26. *What would have to be so:
+"here" and "at n" lie near.* M has said it: one place (126, 127), one energy (111, 133), the bulk's fields in common
+(843; *an n with a gravity wholly its own is shut out; by 785 and 843 none has one, Q2, 907*) *(Q2)*. Then one bit is
+left between them, if the list is *set* in both and lies within r (877; what does that is owed, Q2), and it is enough
+*(Q2)*. *Not covered: a hole that springs open.*
 ## 0. What goes against it, first
 1. **Nobody has gravity's quantum law in full.** The strengths within r are estimates, just where that law is least sure.
 2. **At the hole my count uses the weak-field law at its edge,** and may be low: for a hole from none it gives 9e26, the
@@ -107,8 +108,9 @@ is weakened by e^(−Q/2), up to a power of Q.* Gravity's push is one. A cloud o
   apart. By M's 126, 133, 843 and 877 that row has one step, of one bit.
 - **What still stands against it:** an opening at full size by a leap (`OPENING-741.md`). In one given way it is 4e27
   powers short. *Open: into all the hole's ways at once,* M's 820. Step by step E may gather, but not at a stroke.
-- **What would show it wrong.** (1) A small case, 10 to 100 quanta, followed in full: a leap must fall as e^(−Q/2), a row
-  must not. (2) Planes too far apart for one hole to touch both. (3) A gravity for each plane. (4) Unlike levels.
+- **What would show it wrong.** (1) A small case, 10 to 100 quanta, followed in full: a leap must fall as e^(−Q/2), a
+  row must not. *Done, and so it came (`SUMS-907.md`, 3).* (2) Planes too far apart for one hole to touch both. (3) A
+  gravity for each plane. (4) Unlike levels.
 - *Mended:* `SHARE-873.md`, 1, now has light of 7e11 J as 8 milligrams *(Q2)*.
 
 **For M, in plain words** *(Q2, one text for the three pages)*. There is such a law, and it is gravity's own. Of your 36
@@ -117,5 +119,6 @@ are gravity's share of it. Light and the heavy field bring their own. The bulk's
 it never joins us to a whole universe that exists only in another arrangement. It can join "README here" to "README at
 n", if both planes are there in both. But that is plain motion, in very many steps, and a hill stands between the planes
 unless the hole touches both from the start. One line I had to weaken: "at n" need not be there whenever "here" is. So
-your law of the superposition is half found. Still owed: what gathers the README and sets its list on both sides. Nobody
-has tested this. For you: may section 7's sentence go on the map?
+your law of the superposition is half found. Still owed: what gathers the README and sets its list on both sides. We
+have since tested it in small sums of our own, and it came out so. Data fit its Einstein half, with one hint against it;
+none yet shows its quantum half acting *(907)*. *The text for the map is in `CHECK-TESTS-907.md`, 4.*

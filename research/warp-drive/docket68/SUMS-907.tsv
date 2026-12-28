@@ -1,0 +1,168 @@
+check	case	what	came	law or second number	third	fourth
+a1	leap: piece over wave 0.01, quanta 10	exponent	5	5		
+a1	leap: piece over wave 0.01, quanta 20	exponent	10	10		
+a1	leap: piece over wave 0.01, quanta 40	exponent	20	20		
+a1	leap: piece over wave 0.01, quanta 60	exponent	30	30		
+a1	leap: piece over wave 0.01, quanta 100	exponent	50	50		
+a1	leap: piece over wave 0.1, quanta 10	exponent	4.9974	5		
+a1	leap: piece over wave 0.1, quanta 20	exponent	9.9982	10		
+a1	leap: piece over wave 0.1, quanta 40	exponent	19.999	20		
+a1	leap: piece over wave 0.1, quanta 60	exponent	29.999	30		
+a1	leap: piece over wave 0.1, quanta 100	exponent	49.999	50		
+a1	leap: piece over wave 1, quanta 10	exponent	4.7492	5		
+a1	leap: piece over wave 1, quanta 20	exponent	9.8256	10		
+a1	leap: piece over wave 1, quanta 40	exponent	19.894	20		
+a1	leap: piece over wave 1, quanta 60	exponent	29.922	30		
+a1	leap: piece over wave 1, quanta 100	exponent	49.948	50		
+a1	leap: piece over wave 3, quanta 10	exponent	3.5745	5		
+a1	leap: piece over wave 3, quanta 20	exponent	8.5788	10		
+a1	leap: piece over wave 3, quanta 40	exponent	19.08	20		
+a1	leap: piece over wave 3, quanta 60	exponent	29.316	30		
+a1	leap: piece over wave 3, quanta 100	exponent	49.539	50		
+a2	leap: piece 0.25 of Q/2 waves	exponent over Q/2, Q endless	0.8413	0.83928		
+a2	leap: piece 0.5 of Q/2 waves	exponent over Q/2, Q endless	0.53799	0.53679		
+a2	leap: piece 0.75 of Q/2 waves	exponent over Q/2, Q endless	0.22216	0.21404		
+a3	leap, waves and quanta [(1.0, 12.0)]	exponent	5.9994	6		
+a3	leap, waves and quanta [(1.0, 6.0), (1.7, 6.0)]	exponent	5.9997	6		
+a3	leap, waves and quanta [(1.0, 2.0), (2.3, 10.0)]	exponent	5.9999	6		
+a3	leap, waves and quanta [(1.0, 4.0), (1.7, 4.0), (2.9, 4.0)]	exponent	5.9998	6		
+a3	leap, waves and quanta [(1.0, 10.0), (1.7, 10.0)]	exponent	9.9998	10		
+a4	row: 10 quanta in 3 steps, 3 waves	time over plain row	1.7563	1.7429		
+a4	row: 10 quanta in 10 steps, 3 waves	time over plain row	1.052	1.0513		
+a4	row: 20 quanta in 2 steps, 1 waves	time over plain row	11.849	12.182		
+a4	row: 20 quanta in 4 steps, 3 waves	time over plain row	1.8714	1.8682		
+a4	row: 40 quanta in 5 steps, 3 waves	time over plain row	2.2315	2.2255		
+a4	row: 40 quanta in 10 steps, 3 waves	time over plain row	1.2222	1.2214		
+a4	row: 100 quanta in 4 steps, 1 waves	time over plain row	22.411	22.76		
+a4	row: 100 quanta in 10 steps, 3 waves	time over plain row	1.6531	1.6487		
+a4	row: 100 quanta in 25 steps, 3 waves	time over plain row	1.0829	1.0833		
+a5	row: 10 quanta in 3 steps, standing frame	time over plain row	1.7397	1.7429		
+a6	pace: 20 quanta, 4 steps, band over quantum 21.41	time over law; height; part with field at rest	0.49366	0.38997	4.9263e-09	
+a6	pace: 20 quanta, 4 steps, band over quantum 7.14	time over law; height; part with field at rest	1.8826	0.45557	0.3391	
+a6	pace: 20 quanta, 4 steps, band over quantum 2.14	time over law; height; part with field at rest	1.2208	0.56925	0.88463	
+a6	pace: 20 quanta, 4 steps, band over quantum 0.71	time over law; height; part with field at rest	1.0861	0.90151	0.9964	
+a6	pace: 20 quanta, 4 steps, band over quantum 0.43	time over law; height; part with field at rest	1.0113	0.95196	0.99772	
+a6	pace: 20 quanta, 4 steps, band over quantum 0.21	time over law; height; part with field at rest	0.998	0.99013	0.99947	
+a6	pace: 20 quanta, 4 steps, band over quantum 0.07	time over law; height; part with field at rest	0.998	0.99894	0.99996	
+a6	pace: 20 quanta, 8 steps, band over quantum 34.21	time over law; height; part with field at rest	0.8499	0.39128	6.6882e-09	
+a6	pace: 20 quanta, 8 steps, band over quantum 11.40	time over law; height; part with field at rest	1.8746	0.59155	0.53742	
+a6	pace: 20 quanta, 8 steps, band over quantum 3.42	time over law; height; part with field at rest	1.533	0.6886	0.85291	
+a6	pace: 20 quanta, 8 steps, band over quantum 1.14	time over law; height; part with field at rest	1.0127	0.9418	0.99647	
+a6	pace: 20 quanta, 8 steps, band over quantum 0.68	time over law; height; part with field at rest	1.002	0.98101	0.99977	
+a6	pace: 20 quanta, 8 steps, band over quantum 0.34	time over law; height; part with field at rest	1.0007	0.99406	0.99973	
+a6	pace: 20 quanta, 8 steps, band over quantum 0.11	time over law; height; part with field at rest	0.99933	0.99954	0.99997	
+a6	pace: 40 quanta, 8 steps, band over quantum 29.26	time over law; height; part with field at rest	1.996	0.18892	3.6146e-08	
+a6	pace: 40 quanta, 8 steps, band over quantum 9.75	time over law; height; part with field at rest	2	0.40823	0.21725	
+a6	pace: 40 quanta, 8 steps, band over quantum 2.93	time over law; height; part with field at rest	1.6558	0.72009	0.79633	
+a6	pace: 40 quanta, 8 steps, band over quantum 0.98	time over law; height; part with field at rest	1.0314	0.89618	0.98997	
+a6	pace: 40 quanta, 8 steps, band over quantum 0.59	time over law; height; part with field at rest	1.0087	0.95956	0.99871	
+a6	pace: 40 quanta, 8 steps, band over quantum 0.29	time over law; height; part with field at rest	1.002	0.99007	0.99993	
+a6	pace: 40 quanta, 8 steps, band over quantum 0.10	time over law; height; part with field at rest	1.0007	0.99884	1	
+a7	dragged weight: 0.02 quanta a step, wave over piece 0.1	weight over bare	1.8075	1.8101		
+a7	dragged weight: 0.02 quanta a step, wave over piece 1	weight over bare	1.0897	1.0901		
+a7	dragged weight: 0.02 quanta a step, wave over piece 100	weight over bare	1.0109	1.0109		
+a7	dragged weight: 0.1 quanta a step, wave over piece 0.1	weight over bare	5.0229	5.0513		
+a7	dragged weight: 0.1 quanta a step, wave over piece 1	weight over bare	1.4436	1.4513		
+a7	dragged weight: 0.1 quanta a step, wave over piece 100	weight over bare	1.0552	1.0553		
+a7	dragged weight: 0.5 quanta a step, wave over piece 0.1	weight over bare	21.058	21.284		
+a7	dragged weight: 0.5 quanta a step, wave over piece 1	weight over bare	3.1679	3.284		
+a7	dragged weight: 0.5 quanta a step, wave over piece 100	weight over bare	1.3018	1.304		
+a7	dragged weight: 2 quanta a step, wave over piece 0.1	weight over bare	81.246	82.718		
+a7	dragged weight: 2 quanta a step, wave over piece 1	weight over bare	9.5663	10.718		
+a7	dragged weight: 2 quanta a step, wave over piece 100	weight over bare	2.7714	2.7983		
+a7	the README's hole, its field's drag	of its own weight	0.13425	0.10874		
+a8	sharp start: on the last step at once, 4e13 and 7e13 steps	chance	6.2329e-09	4.292e-09		
+a9	a wave that acts on itself, free, 10 quanta	exponent over Q/2	1.0035	1		
+a9	a wave that acts on itself, free, 20 quanta	exponent over Q/2	0.99855	1		
+a9	a wave that acts on itself, free, 40 quanta	exponent over Q/2	0.99902	1		
+a9	a wave that acts on itself, stiff, 10 quanta	exponent over Q/2	1.375	1		
+a9	a wave that acts on itself, stiff, 20 quanta	exponent over Q/2	1.5157	1		
+a9	a wave that acts on itself, stiff, 40 quanta	exponent over Q/2	1.7823	1		
+a9	a wave that acts on itself, soft, 10 quanta	exponent over Q/2	0.97492	1		
+a9	a wave that acts on itself, soft, 20 quanta	exponent over Q/2	0.95734	1		
+a9	a wave that acts on itself, soft, 40 quanta	exponent over Q/2	0.93243	1		
+b1	3 ways, 3 spots, number 0.5000	ties a wave; with their heirs; clashing	4	4	0	
+b1	3 ways, 3 spots, number 0.5500	ties a wave; with their heirs; clashing	4	5	2	
+b1	3 ways, 3 spots, number 0.4500	ties a wave; with their heirs; clashing	4	5	2	
+b1	3 ways, 3 spots, number 0.0000	ties a wave; with their heirs; clashing	4	5	2	
+b1	3 ways, 5 spots, number 0.5000	ties a wave; with their heirs; clashing	4	4	0	
+b1	3 ways, 5 spots, number 0.5500	ties a wave; with their heirs; clashing	4	5	2	
+b1	3 ways, 5 spots, number 0.4500	ties a wave; with their heirs; clashing	4	5	2	
+b1	3 ways, 5 spots, number 0.0000	ties a wave; with their heirs; clashing	4	5	2	
+b1	7 ways, 3 spots, number 0.1667	ties a wave; with their heirs; clashing	8	8	0	
+b1	7 ways, 3 spots, number 0.1833	ties a wave; with their heirs; clashing	8	9	2	
+b1	7 ways, 3 spots, number 0.1500	ties a wave; with their heirs; clashing	8	9	2	
+b1	7 ways, 3 spots, number 0.0000	ties a wave; with their heirs; clashing	8	9	2	
+b1	7 ways, 5 spots, number 0.1667	ties a wave; with their heirs; clashing	8	8	0	
+b1	7 ways, 5 spots, number 0.1833	ties a wave; with their heirs; clashing	8	9	2	
+b1	7 ways, 5 spots, number 0.1500	ties a wave; with their heirs; clashing	8	9	2	
+b1	7 ways, 5 spots, number 0.0000	ties a wave; with their heirs; clashing	8	9	2	
+b2	3 ways, number 0.5000	waves left; their pace over light's	2	1		
+b2	3 ways, number 0.5500	waves left; their pace over light's	2	1		
+b2	3 ways, number 0.0000	waves left; their pace over light's	2	1		
+b2	7 ways, number 0.1667	waves left; their pace over light's	20	1		
+b2	7 ways, number 0.1833	waves left; their pace over light's	20	1		
+b2	7 ways, number 0.0000	waves left; their pace over light's	20	1		
+b3	3 ways, right number, action 10	off plain path; off Einstein	0.0011316	0.032326		
+b3	3 ways, right number, action 40	off plain path; off Einstein	0.00013452	0.00012022		
+b3	3 ways, right number, action 160	off plain path; off Einstein	2.4383e-05	4.1771e-05		
+b3	3 ways, number 5 in 100 up; down, action 40	off Einstein	0.4188	3.1192		
+b3	3 ways, number 5 in 100 up; down, action 160	off Einstein	0.41876	3.1145		
+b3	7 ways, right number, action 10	off plain path; off Einstein	0.0010821	0.030536		
+b3	7 ways, right number, action 40	off plain path; off Einstein	0.00014053	0.0001522		
+b3	7 ways, right number, action 160	off plain path; off Einstein	2.702e-05	4.3423e-05		
+b3	7 ways, number 5 in 100 up; down, action 40	off Einstein	0.50892	17.667		
+b3	7 ways, number 5 in 100 up; down, action 160	off Einstein	0.50886	17.623		
+b4	3 ways, push 0.5 hbar	backward over onward	0.076918	0.076912		
+b4	3 ways, push 1 hbar	backward over onward	0.0059174	0.0059154		
+b4	3 ways, push 2 hbar	backward over onward	3.5139e-05	3.4992e-05		
+b4	7 ways, push 0.5 hbar	backward over onward	0.054563	0.054555		
+b4	7 ways, push 1 hbar	backward over onward	0.0029782	0.0029762		
+b4	7 ways, push 2 hbar	backward over onward	8.9617e-06	8.8579e-06		
+b5	size on by one, 32 spots of shape	size with minus; plus	0.64067	1.7213		
+b5	size on by one, 64 spots of shape	size with minus; plus	0.64067	16.123		
+b5	size on by one, 128 spots of shape	size with minus; plus	0.64067	1.0715e+15		
+b6	one direction, signs (1,)	miss of the ties at wave 2; 3; 4	0.5	2	5	
+b6	one direction, signs (-1,)	miss of the ties at wave 2; 3; 4	-0.5	-2	-5	
+b6	one direction, signs (1, -1)	miss of the ties at wave 2; 3; 4	0	0	0	
+b6	one direction, signs (1, 1, -1)	miss of the ties at wave 2; 3; 4	0.5	2	5	
+b6	one direction, signs (1, 1, 1, -1)	miss of the ties at wave 2; 3; 4	1	4	10	
+b7	3 ways, number 1/2	growth squared over Einstein's, like matter	1			
+b7	3 ways, number 21/40	growth squared over Einstein's, like matter	1.15			
+b7	7 ways, number 1/6	growth squared over Einstein's, like matter	1			
+b7	7 ways, number 7/40	growth squared over Einstein's, like matter	1.35			
+c1	2 places	strength: whole sky; one README (its bare piece 0.15)	0.13086	0.15		
+c1	4 places	strength: whole sky; one README (its bare piece 0.15)	0.012908	0.14934		
+c1	6 places	strength: whole sky; one README (its bare piece 0.15)	0.0016294	0.14922		
+c1	8 places	strength: whole sky; one README (its bare piece 0.15)	0.0002224	0.1492		
+c1	10 places	strength: whole sky; one README (its bare piece 0.15)	3.1568e-05	0.1492		
+c1	12 places	strength: whole sky; one README (its bare piece 0.15)	4.588e-06	0.1492		
+c2	1 places, piece 0.25	time to go over; share that does	6.2832	1		
+c2	2 places, piece 0.25	time to go over; share that does	51.039	0.99947		
+c2	4 places, piece 0.25	time to go over; share that does	1315.9	0.99882		
+c2	8 places, piece 0.25	time to go over; share that does	5.0477e+05	0.98356		
+c3	8 places untied, 5 in 100 unlike in pace	all over at one time, at best	0.95901			
+c3	64 places untied, 5 in 100 unlike in pace	all over at one time, at best	0.67853			
+c3	1024 places untied, 5 in 100 unlike in pace	all over at one time, at best	0.0014037			
+c3	1000000 places untied, 5 in 100 unlike in pace	all over at one time, at best	0			
+c3	a sky and itself a tenth of a turn later, 1; 100; 10,000 places	how alike	0.99003	0.36727	3.1476e-44	
+c4	8^3 spots	quanta: one set over; one heavier; all unlike	7.2421	7.1983	3708	
+c4	16^3 spots	quanta: one set over; one heavier; all unlike	9.2868	16.376	38039	
+c4	32^3 spots	quanta: one set over; one heavier; all unlike	9.8193	26.688	3.2176e+05	
+c4	64^3 spots	quanta: one set over; one heavier; all unlike	9.9535	37.294	2.6092e+06	
+c4	96^3 spots	quanta: one set over; one heavier; all unlike	9.9783	43.538	8.8282e+06	
+d1	hill, planes 1.5 r apart, A (12, 20, 28, 36)	slope against the plain sum	1.0038	1.0013	1.0004	
+d1	hill, planes 2.0 r apart, A (8, 12, 16, 20)	slope against the plain sum	1.0005	1.0002	0.99985	
+d2	hill at 1.2 r, from our plane to midway, A 60 to 150	slope of the leak against twice the sum	1.027	1.0098	1.0053	
+d2	midway is the low place up to a gap of	r	1.2166			
+d3	the README's hole: A	-	4.3012e+23	1.7103e+22		
+d3	chance through the whole hill, planes 1.2 r apart: exponent	-	1.2019e+23	4.7791e+21		
+d3	chance through the whole hill, planes 1.5 r apart: exponent	-	5.3224e+23	2.1164e+22		
+d3	chance through the whole hill, planes 2.0 r apart: exponent	-	9.7191e+23	3.8646e+22		
+d3	  from our plane to midway only, 1.2 r	-	6.0095e+22	2.3896e+21		
+d3	gap over 1.0 r at which the strength is e^-85	r	1.2703e-11	6.3702e-11		
+d3	midway lower than on our plane, gap 1.2 r	J	1.9977e+09	1.2562e+05		
+d3	row of 10 steps with a hill, 0 quanta between the ends	gap of levels; plain row with the steps weakened	0.0014395	0.0014395		
+d3	row of 10 steps with a hill, 20 quanta between the ends	gap of levels; plain row with the steps weakened	0.00075287	0.0007393		
+d3	row of 10 steps with a hill, 60 quanta between the ends	gap of levels; plain row with the steps weakened	0.00020625	0.00019484		
+d3	row of 10 steps with a hill, 120 quanta between the ends	gap of levels; plain row with the steps weakened	2.8271e-05	2.5638e-05		

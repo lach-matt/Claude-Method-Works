@@ -70,8 +70,9 @@ P_s across. *Only pushes join.* **It assumes** quantum gravity; Einstein's law, 
 ## 3. Joined, and never joined (J)
 **Four rules.** *(i) One kind of space:* the even way from one shape to another never leaves the shapes (proved, z3, any
 number of ways, a7), so small pushes lead from any to any. *(ii) Unlike totals: never,* by any number of steps (Lean
-`never`; c8). *(iii) Unlike without end: never* (c2). *(iv) Unlike at k spots: k steps or more.* **Not proved:** that the
-ways never cancel out; with pieces of one sign they can't (c1).
+`never`; c8). *(iii) Unlike without end: never, unless the one is what the other becomes by itself, as our sky's later
+times are* (c2; 907). *(iv) Unlike at k spots: k steps or more.* **Not proved:** that the ways never cancel out; with
+pieces of one sign they can't (c1).
 | what differs | joined? | by what, or kept by what |
 |---|---|---|
 | a wave more or less | **yes, one step** | its own push (exact, c7). The energy tie makes something else pay |
@@ -108,13 +109,15 @@ ways never cancel out; with pieces of one sign they can't (c1).
 - **Three brakes** (exact): the steps; what is unlike round them, c^k; the hill, where there is one. *It exists, and for
   whole planes it is hopeless.* **For it not to be:** few spots unlike, like levels, no hill.
 - **Wrong if** two masses never share by gravity though they should; if its waves have more kinds than 20 (in our four:
-  two); if the size's 1/6 (in our four 1/2) isn't so; if a total is lost. *M's part falls if a move changes an amount.*
+  two; *this tests the ties, not the 1/6, 907*); if the size's 1/6 (in our four 1/2) isn't so; if a total is lost. *M's
+  part falls if a move changes an amount.*
 ## 6. For M, and what a proof has to show
 - **To choose: nothing (Q2).** *May the law tear space, so that a hole gets a second outside?* 746 keeps it open; 246,
   820, 897 say what the whole holds, not what the law joins. *The README's row doesn't need it.*
 - **Any piece added has to** (1) be blind to marks: one that goes by marks doesn't close with the ties and leaves no
-  still whole at all (exact, small model, d5); (2) keep the ten totals; (3) touch one spot at a time, or say why not; (4)
-  give a strength. *Status:* the form forced; as quantum law untested; strong enough for the README: owed.
+  still whole at all (exact, small model, d5); (2) keep the ten totals; (3) touch one spot at a time, or say why not;
+  (4) give a strength. *Status:* the form forced; as quantum law tested in small sums of our own only (`SUMS-907.md`);
+  strong enough for the README: owed.
 
 **For M, in plain words** *(Q2, one text for the three pages)*. There is such a law, and it is gravity's own. Of your 36
 parts, 28 have a push that leads one shape of the bulk on into the next, and eight are ties. So you're half right: they
@@ -122,5 +125,6 @@ are gravity's share of it. Light and the heavy field bring their own. The bulk's
 it never joins us to a whole universe that exists only in another arrangement. It can join "README here" to "README at
 n", if both planes are there in both. But that is plain motion, in very many steps, and a hill stands between the planes
 unless the hole touches both from the start. One line I had to weaken: "at n" need not be there whenever "here" is. So
-your law of the superposition is half found. Still owed: what gathers the README and sets its list on both sides. Nobody
-has tested this. For you: may section 7's sentence go on the map?
+your law of the superposition is half found. Still owed: what gathers the README and sets its list on both sides. We
+have since tested it in small sums of our own, and it came out so. Data fit its Einstein half, with one hint against it;
+none yet shows its quantum half acting *(907)*. *The text for the map is in `CHECK-TESTS-907.md`, 4.*

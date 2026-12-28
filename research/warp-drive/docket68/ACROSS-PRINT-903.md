@@ -7,7 +7,8 @@ shape's rate. *Tie*: what must hold at each spot. *Piece*: what in a law takes o
 *Closed whole*: no edge, no end. *Leap*: a going over that the plain law forbids. *Wall*: a sheet with one sort of bulk
 on each side. *Constant*: how empty bulk bends by itself; ours is under nought.
 
-**The answer.** *Yes, there are even four, and not one has been tested.*
+**The answer.** *Yes, there are even four. Of the first, the half that it shares with Einstein's law is tested, and the
+rest in small sums of our own only (907).*
 1. **The law of shapes** (Wheeler, DeWitt, 1967). One space, one shape into the next, by the 28 pushes. *The only one
    whose form is a theorem, on stated assumptions, and the only one that 638 can take, spot by spot.*
 2. **The law of splitting** (Giddings, Strominger, 1989; for bulks bent as ours, August 2026). One universe into two, and
@@ -101,7 +102,7 @@ seven a spot (`WAVE-SUMS-753.md`, 6). The first term is the piece. All the rest 
 ## 6. Is there a law already? Whose, how sure, does it fit 638?
 | law | how sure | fits 638? | what is missing |
 |---|---|---|---|
-| **1, shapes** | form a theorem (section 1); as a quantum law believed, unproved, untested | **yes, spot by spot** (753, 6) | the four sheets' own places; the far face; trust at 1 to 2 least lengths, where our bulk bends |
+| **1, shapes** | form a theorem (section 1); as a quantum law believed, unproved; small cases followed whole at 907 | **yes, spot by spot** (753, 6) | the four sheets' own places; the far face; trust at 1 to 2 least lengths, where our bulk bends |
 | 2, splitting | solved in two directions; a sketch above three | nothing against | the piece in eight; a use, if one state is all (0.5) |
 | 3, walls | a guess with many tests, all in string theory | *our sheets are such walls*; to another constant only downward | the push; that there is a second bulk |
 | 4, direct tie | assumed | against 0.2, unless one gravity is shared | a reason |
@@ -117,5 +118,6 @@ are gravity's share of it. Light and the heavy field bring their own. The bulk's
 it never joins us to a whole universe that exists only in another arrangement. It can join "README here" to "README at
 n", if both planes are there in both. But that is plain motion, in very many steps, and a hill stands between the planes
 unless the hole touches both from the start. One line I had to weaken: "at n" need not be there whenever "here" is. So
-your law of the superposition is half found. Still owed: what gathers the README and sets its list on both sides. Nobody
-has tested this. For you: may section 7's sentence go on the map?
+your law of the superposition is half found. Still owed: what gathers the README and sets its list on both sides. We
+have since tested it in small sums of our own, and it came out so. Data fit its Einstein half, with one hint against it;
+none yet shows its quantum half acting *(907)*. *The text for the map is in `CHECK-TESTS-907.md`, 4.*

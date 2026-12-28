@@ -66,9 +66,9 @@ of a heavy hole on a level row, and at the record's own gap the row isn't level.
 | c(n) and signs | right for a real field with two rest values; the whole of a plane never (iii). *It is the heavy field's push, not one of the 28* |
 | light's strength; d(n); a wave; a line's number; a neck | right |
 - **"Universes unlike all over an endless sky are never joined": exact?** For spots that don't lean on one another, yes
-  (c2 there). For a field's value through all of space it is in print as "superselection sectors", with "localized
-  regions" free (READ, 1909.10355, 1). *Then a sum of such universes is as good as a list* (known): nothing seen in one
-  tells of it. **M's 740 doesn't ask for more;** 903's own words do.
+  (c2 there), *but for what a sky becomes by itself (907)*. For a field's value through all of space it is in print as
+  "superselection sectors", with "localized regions" free (READ, 1909.10355, 1). *Then a sum of such universes is as
+  good as a list* (known): nothing seen in one tells of it. **M's 740 doesn't ask for more;** 903's own words do.
 ## 4. The still whole, and 860
 - **Is it M's 860? By half.** The tie does say which sums may stand, not that n is in, how much, for how long. It holds
   *every* arrangement that is joined, the README on Mars too: that is M's **820,** everything at once. 860 asks for n
@@ -92,12 +92,15 @@ of a heavy hole on a level row, and at the record's own gap the row isn't level.
   method"). `WAYS36-902.md`, 0.6, has "no law here turns one arrangement into another": now one does, though never for
   whole universes.
 - **M's hypothesis in one sentence:** *half right: gravity's 36 parts are gravity's share of the law that leads from one
-  arrangement on into the next, the empty bulk's 36 moves are not, and neither leads to a whole universe unlike ours.*
+  arrangement on into the next, the empty bulk's 36 moves are not, and neither turns our whole sky into another
+  universe's (907).*
 ## 7. What M may be told, and what is M's to rule
 - **For the map** (60 words)**:** *"The law across. Gravity's own quantum law leads from one shape of the bulk on into
-  the next: 28 of its 36 parts have a push, eight are ties. It can join README here to README at n, step by step, if both
-  planes are there. It never joins us to a whole universe unlike ours. Nobody has tested it."* **How sure:** form exact;
-  as a quantum law believed, untested; README row deduced; "never" exact in a model and in print for fields.
+  the next: 28 of its 36 parts have a push, eight are ties. It can join README here to README at n, step by step, if
+  both planes are there. It never joins us to a whole universe unlike ours. Nobody has tested it."* *(M, 907: too
+  ambiguous, and we can test it ourselves. The text now: `CHECK-TESTS-907.md`, 4.)* **How sure:** form exact; as a
+  quantum law believed, tested in small sums of our own only (907); README row deduced; "never" exact in a model and in
+  print for fields.
 - **M's to rule: that sentence.** "May the law tear space?" needn't be asked: 746 keeps it open (459).
 ## 8. Words to change (each old one stands once)
 | page | old → new |
@@ -112,5 +115,6 @@ the heavy field bring their own. The bulk's 36 moves aren't it. Against it, firs
 that exists only in another arrangement. It can join "README here" to "README at n", if both planes are there in both.
 But that is plain motion, in very many steps, and a hill stands between the planes unless the hole touches both from the
 start. One line I had to weaken: "at n" need not be there whenever "here" is. So your law of the superposition is half
-found. Still owed: what gathers the README and sets its list on both sides. Nobody has tested this. For you: may section
-7's sentence go on the map?
+found. Still owed: what gathers the README and sets its list on both sides. We have since tested it in small sums of our
+own, and it came out so. Data fit its Einstein half, with one hint against it; none yet shows its quantum half acting
+*(907)*. *The text for the map is in `CHECK-TESTS-907.md`, 4.*
