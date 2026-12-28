@@ -105,6 +105,8 @@ neighbour asks for a further sheet.
 - **What the sky allows** (estimate, K13). In the depth 3e11 or 1e10 planes fit in 10.6 μm (784's 2e12 or 6e10 are for
   5e-5 m). Their matter counts, not their number: 5.4 times ours in all, each at most a quarter as full. For 2, 8, 24,
   80 that is 0.25, 0.25, 0.23, 0.07 of ours each, at 0.54, 0.38, 0.29, 0.21 of our warmth or less.
+  *[Item 853 (`WEIGHT-853.md`, `CHECK-WEIGHT-853.md`): by the 1999 line; for d(n) it is 0.35 as full, which weighs
+  0.09 of our matter here.]*
 - *Least sure:* that more sheets exist; what light does; the step along a wall, so near the least length.
 ## For M, in plain words
 Our "two at the most" was too narrow. Your bulk has four directions beside us, so eight places can lie one step away.

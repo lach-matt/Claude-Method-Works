@@ -72,6 +72,9 @@ today's numbers it needs:
 - 5.4 times our ordinary matter in total (Planck 2018);
 - at least 22 other universes, because each must be no more than a quarter as dense as ours, or its matter would
   collapse into stars and discs instead of halos (their estimate);
+  *[Item 853 (`WEIGHT-853.md`, `CHECK-WEIGHT-853.md`): for neighbours of our strength, by one line of 1999, no bound;
+  small early halos cool at a quarter as well. At R times our gravity a full room weighs R² here. And the warmth:
+  0.16.]*
 - each colder than about 0.2 of our temperature, or its light would show in the early universe.
 
 So the neighbours cannot be exact copies of ours.

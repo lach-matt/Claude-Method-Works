@@ -12,6 +12,8 @@ marks, two "facts that kill", the last step of 3 (a). PRINT's quotations stand; 
 2. **Then c(n) as built can't be the plane beside ours** (READ limits, k4). It has our warmth and our amounts. A
    neighbour that shares our gravity may have 0.64 of our warmth and a quarter of our matter. `BULK-635.md`, 3: "the
    neighbours cannot be exact copies of ours". *There measurements have answered.* The page misses it.
+   *[Item 853 (`WEIGHT-853.md`, `CHECK-WEIGHT-853.md`): 0.35, not 0.64; and the quarter is one line of 1999, no
+   bound.]*
 3. **None of the three marks points out of their space by itself.** *A weight with no body:* we have five times our own
    matter of that, and don't take it for a universe. *A pole with no partner:* "as many opposite poles in each sky"
    (`CHECK-769.md`, 1.4), so it may be in theirs. *A light with no maker:* by 0.2 their own beginning may have made it.

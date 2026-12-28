@@ -35,6 +35,8 @@ is a scale without a jump. Gravity's tests allow all of it; the trip needs sides
    what keeps it there.
 6. **Left out: their matter weighs on us** (exact). A piece there counts √R, a room as full as ours R². So all of it is
    rarer than our dark matter over R², or it is part of our dark matter. The page says this of their push only.
+   *[Item 853 (`WEIGHT-853.md`, `CHECK-WEIGHT-853.md`): right, and far rarer if like ours. *Exact:* every stronger
+   universe is emptier than ours, by its own metre.]*
 7. **The most R, "81", is no measurement of gravity.** It is a collider's floor for the heavy field, 1.9 TeV, at strength
    one. With 675's 3.0 TeV it is 13; by the balance alone 6,300. The 2e10 is the same floor; 2e12 is the star of 1987.
 8. **Way (ii) keeps the constant in name only where the filling is even** (its first row, and 676's): inside, nobody can

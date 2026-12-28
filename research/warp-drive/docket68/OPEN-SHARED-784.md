@@ -66,6 +66,7 @@ in 100 of the dark matter, where `LACK-769.md`, 4, has "up to all". Colder than 
 than 4e-9 Earths. *So the README would come out where 70 kg of theirs fill a ball of 6 km radius,* 29,000 km if they are
 spread as the dark matter is (estimate, H10). A lump of up to 2e16 kg could be there unfelt, *but not near the ground:
 1.6 m/s² at 1 km (C3)*.
+*[Item 853 (`WEIGHT-853.md`, `CHECK-WEIGHT-853.md`): 0.35, not 0.64.]*
 
 ## 3. Shorter work
 - **B23.** 2212.08623, *Microscopic origin of the entropy of astrophysical black holes*, counts states in ordinary flat

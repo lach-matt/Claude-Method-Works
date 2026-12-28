@@ -114,6 +114,8 @@ lobes too (`CHECK-769.md`, K8, K9).
   hep-ph/0312335, p. 13). A cell where mass can't be or doesn't last (770) shows nothing. **770 (2):** this gap is a
   length, and not M's stretch. *For a position n that holds a gravity apart* the neck is shut, and `LEAK-767.md`'s ring
   is left, one full turn below nought. 684 says that n *needn't* share. It may.
+  *[Item 853 (`WEIGHT-853.md`, `CHECK-WEIGHT-853.md`): not if made like ours and under some 1e5 times our strength.
+  Warmth under 0.35, not 0.64.]*
 
 ## 5. Nothing below nought, and the two laws
 - **Every ray meets nought or more** (exact, N4): from the push and from the lines a square each, from the bulk nought.
