@@ -186,5 +186,7 @@ You say a universe is where the chance is best. For gravity's chance that comes 
 a summit of its own. In our bulk that is one place out of eighty-one: ours, if our two sides are alike. An equal right
 beside us, like c(n), shares it. All other places are potential ones. Each arrangement has only one such top, so other
 universes need arrangements of their own. And it is the plane that makes the top, so this can't tell us where planes are.
+*[881: this asks for c(n)'s push, gravity and sign, and not how full it is. As full as we are, it can't have been
+beside us since the start (`CHECK-881.md`, 2).]*
 
 For the chance of a whole universe print has two rules, and they disagree. Nothing we have chooses between them.

@@ -107,6 +107,8 @@ goes there as written. The hand is still to be settled.]*
 body there with the hand of ours differs from the exact match, our mirror image, by some 1e-18 of a bond at the most,
 and no body would feel it. Only the food there may have the other hand, and which hand their life has is its history
 and no law. If it comes out the wrong way round, the README is sent as its own mirror image.]*
+*[881 (`CHECK-881.md`): c(n) can be the other half of our own line. What it then has to match is one number, the count
+of heavies less lights, turned. Its place can lie beside us; as full as we are, it can't have lain there ever since.]*
 
 ## 4. a(n): twice as many electrons
 

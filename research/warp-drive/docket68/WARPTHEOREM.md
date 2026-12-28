@@ -201,7 +201,7 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 828 to 879 (the one hole that is the README, the whole chain as one statement, the eleven
+**Where it stands, at items 828 to 881 (the one hole that is the README, the whole chain as one statement, the eleven
 open questions, the bulk's map out to its edges).**
 - **The one hole (828 to 834).** You said what sits in the middle: a hole, and it is the README itself. Our plane and
   position n's both run into it, 0.5 to 2 radii apart. Its own magnetic lines hold it midway, 1 to 1.9e9 at the
@@ -285,6 +285,11 @@ open questions, the bulk's map out to its edges).**
   for a new force) and two of −¼ on a proton (for good); a plain half needs a rule of even and odd that print has and
   a(n) isn't known to have (`HALF-876.md`, `LAW-879.md`, `PARTICLE-879.md`, `OWN-879.md`, `CHECK-HALF-876.md`,
   `CHECK-879.md`).
+- **c(n) as the other half of our line (880, 881).** The idea that all electrons are one line has a missing half, and
+  c(n) can hold it. What never breaks is the count of heavy particles less light ones; if it is kept and the start had
+  none, c(n) matches that one number and needn't match anything else. Nobody can show that a half is missing, nor what
+  sorted it, and as full as we are it can't have lain beside us ever since (`OTHERHALF-881.md`, `PRINT-881.md`,
+  `CHECK-881.md`).
 - **No row's status moved.** The rows speak of a hole on our own plane, a bounce and a white face. Which of their words
   the one hole would change is listed for you.
 
