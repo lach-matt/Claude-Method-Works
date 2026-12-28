@@ -8,6 +8,9 @@ This is the board's reading of the record as it stands at item 627: the statemen
 `WARPTHEOREM.md`), the rulings, the proofs of the computed · theorized rows, and the lemmas since 548. Every figure
 in section 1 is the register's own or `lemmas/trip_timeline.py`'s (P0-P6, selftest 6/6, mutants 3/3), which turns
 the register's clocks into seconds. Nothing here moves a row. Sections 2 and 3 are findings, put to M.
+*[Items 828 to 861: the trip is told anew. It is one hole that both planes run into, and that hole is the README. The
+newest telling is the statement of 829 (`STATEMENT-829.md`), and the open list is `QUESTIONS-828.md`. Sections 1 to 3
+below are the trip as the rows have it, with what was found on the way.]*
 
 ## 1. The trip, as the theorem tells it
 
@@ -35,6 +38,15 @@ five-dimensional Tangherlini with our plane through its equator.
 
 ℓ_H is the Higgs tie (0.667 nm), and the top is the window's top (10.607 μm). The dark-energy tie (7.43 μm) sits
 near the top. ℓ is not yet fixed (380): a trip's time moves by a factor of 25 across the window, and its energy by 25.
+
+*[Since 830, step by step.  (1) We come to share as many bits with position n as the README has, by a quantum computer
+on the bulk's own fields (842, 843). (2) The object is read, once. (3) The README's one energy is at hand, and half as
+much again for the write (850). (4) Position n is realized here for as long as the corridor exists (126, 859), by the
+law that describes a superposition (860). (5) The hole is there at one stroke, at its full size, and both planes run
+into it (162, 830). (6) The README is written as charge on the lines, in less than a thousandth of a second, and that
+keeps the hole full (764, 850). (7) In one instant the signs flip and it is let go (832). (8) It runs out at position
+n, and the edge stays open until the last part is through (850). (9) Each plane closes for itself (109, 390). (10)
+Position n's matter becomes the copy. The stations below are the rows' own telling.]*
 
 **The stations, in order.**
 1. **The read** (Source, part A). The object becomes its README, one fixed exact encoding (ENCODE). The read takes
@@ -66,9 +78,9 @@ near the top. ℓ is not yet fixed (380): a trip's time moves by a factor of 25 
 
 ## 2. What is open
 
-**In the register: nothing OPEN.** All 95 rows pass: 66 PROVED, 16 PROVED on QB, 6 DEFINITION and 7
-COMPUTED-THEORIZED, and T2 is entailed with none open. What the theorem still rests on is named in each
-computed · theorized row's complete proof.
+**In the register: nothing OPEN.** All 99 rows pass: 44 PROVED, 37 PROVED on a named step (QB, RL, MB or like sides), 6
+DEFINITION and 12 COMPUTED-THEORIZED, and T2 is entailed with none open. What the theorem still rests on is named in
+each computed · theorized row's complete proof.
 
 | What is theorized | Rows | What would close it |
 |---|---|---|
@@ -257,6 +269,12 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   ours has our G₅, and a return always comes after the start (`CELLS-702.md`); what our end sees and the energy bill
   (`SEEN-702.md`); our plane's inside (`INSIDE-702.md`); a new force (`FORCE-702.md`); phonons (`PHONONS-704.md`). At
   705 the rows that rest on an underived ruling say so (`RULED-702.md`). The plan for what is left is `OPEN-702.md`.]*
+  *[Items 828 to 861: what is open now is eleven questions, in the order of the trip (`QUESTIONS-828.md`): what the
+  sharing does to the way; what writes the README so quickly; what rests the two planes apart and leaves our dark
+  energy right; by what law position n is realized here, which M has answered as the superposition's (860); how alike
+  our plane's two sides are; how the hole comes to be; what law turns the bits and pays 4 E for it; whether the
+  corridor keeps its own edge open; what sends all of it to n; what catches it there; and what says "now" to the build.
+  By M's 858 they are gone through when what is under way is done.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.
@@ -537,22 +555,32 @@ universe is kept at its depth by M's own field of 649, which runs through the bu
 it lies; why the values differ is answered (827). And light can be stated as the whole's rest state seen from within:
 what a lamp gives off is that state's unrest, read along the path of the lamp's charges. That it is gravity's own rest
 state isn't shown.]*
+*[Items 828 to 861 (`RING-828.md`, `ONEHOLE-834.md`, `FLIP-841.md`, `EDGE-850.md`, `STATEMENT-829.md` and their
+checks): M says what sits in the middle: a hole, and it is the README itself. Both planes run into it, its own lines
+hold it, and in one instant its signs flip and it is let go. Only this shape goes through the chain without a clash,
+with 28 joints open. Its lines would empty it in less than a blink, and only a quick write keeps it full. The place of
+the flip owes 4 E below nought, and no known law pays.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the
    emitter's E5(N) comes from.
    *[Item 734: worked in `SEEN-702.md`.]*
    *[Item 785: on the rows' black hole. In an open corridor E is spent here and comes out there (`ENERGY-785.md`).]*
+   *[Item 850: on the one hole the bill is about one and a half E. Half of E glows out during the write, half of that
+   on our side, in less than a thousandth of a second.]*
 6. **Is it travel?** What arrives is a copy built to the README (86: "if the original matter did not travel, a copy").
    The identity core is one of five counts (H-WHICH-COUNT). *Missing:* nothing the math can supply. The narrative
    should say plainly that the theorem proves a transmission and a reconstruction.
 7. **The way back.** The corridor is one way in every aspect (276). *[Item 671: 276 is about the README's passage. The
    corridor itself can be two-way.]* A return is a second trip from position 2.
    *Missing:* nothing new, but the narrative should state it.
-8. **The quantum step.** The crossing rests on QB, untested physics. *Missing:* nothing computable. The narrative
-   should name it as the one place the trip leaves established physics.
+8. **The quantum step.** The crossing rests on QB, untested physics.
+   *[Items 832 to 841: on the one hole this step is the flip. Its signs turn for nothing. What law makes the bits pass,
+   and what pays 4 E, is open.]*
+   *Missing:* nothing computable. The narrative should name it as the one place the trip leaves established physics.
 
 Items 1 to 3 need M's definitions before the board can compute. Items 4 and 5 can be computed now from the record's own
 rows (hold_small's emission, passage_est, source_spec). Items 6 to 8 need only words.
 
-*[Item 734: M gave those for 2 and 3 at 702 (`OPEN-702.md`).]*
+*[Item 734: M gave those for 2 and 3 at 702 (`OPEN-702.md`).]* *[Item 861: what waits for a sum, a measurement or for M
+is said question by question in `QUESTIONS-828.md`.]*

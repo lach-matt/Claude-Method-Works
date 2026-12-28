@@ -26,6 +26,9 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
 > (passage_est.py Q5); position 2's face is FACE2s/FACE2 (face2_open.py). Your definitions R0, R2, R6, RECON and B6'
 > stand as realizable, not as proved true (441 (2)); R1, "no tolerance", is OPEN.]*
 
+*[Items 830 and 850: this sentence is about a hole on our plane alone. On the one hole that both planes run into, how
+far apart the planes are and how many lines hold it count too. The words are M's to change (`ROWS-861.md`, 1).]*
+
 - **(G) Geometry.** The corridor is the brane hole whose horizon holds N bits. It is one family with two ends (256).
   - **Small end:** the README's own localized five-dimensional hole. It is Tangherlini in the flat limit, with our plane
     through its equator (251; C1 and C3 verified). It applies for N ≪ (π²/2 ln2)(ℓ/l_P)².
@@ -135,14 +138,20 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The energy is positive where it bears: on our plane, and on position n's where that holds its own gravity, each by
     itself (B5a), and where the README lands (284, 285). Matter keeps null energy at every point (320).
   - Between alike sides a position's bend is its gravity over its bulk's (B6). Our own scale is our plane's tension and
-    offset (201). *[Item 701: B5a and B6 in the words M adopted. They read "in the coincident sheets' summed stress" and
-    "k's ratio is k_R = k_L/2".]*
+    offset (201). *[Item 701: B5a and B6 in the words M adopted. They read "in the coincident sheets' summed stress"
+    and "k's ratio is k_R = k_L/2".]*
+    *[Item 847: whether the two sides are alike isn't yes or no, it is one scale. The one hole needs 0.48, 0.67 or 0.91
+    of it (`CHECK-SLOPE-839.md`, 4).]*
   - Position 2's offset is 2.625e-10 J/m³ (322).
 - **(I) Information.** The passage is N bits of entanglement, and it carries the N-bit README: written in over the
   long write by the plane's own radiation at T_H, E/2 in (`passage_est.py` Q4), held whole in the corridor with whatever
   falls in (163, 418), and released whole at the write's end (432 (2)) through the interior's unitary map, which
-  position 2 inverts exactly (`r1_exact.py`). Only information crosses (336, 386). *[Item 491: 489's "mixed with the
-  partners the core keeps, so recovered with error below any ε" withdrawn: its premise separated what 418 does not.]*
+  position 2 inverts exactly (`r1_exact.py`). Only information crosses (336, 386).
+  *[Items 764 and 850: on the one hole it is written as charge on the magnetic lines, in 0.2 to 0.5 millionths;
+  thousandths of a second. Some 1.4 bits glow out meanwhile for each of the README's own, and it stays whole if as many
+  are shared (`CHECK-EDGE-850.md`, 1).]*
+  *[Item 491: 489's "mixed with the partners the core keeps, so recovered with error below any ε" withdrawn: its
+  premise separated what 418 does not.]*
   Over the hole's life after the release, our universe's evolution stays unitary on the island formula (theorized,
   and contested for a massless graviton):
   - the face's fine-grained entropy never exceeds its area's, and the information leaves in its radiation;
@@ -157,8 +166,9 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
 - **(E) Energy.**
   - One exact energy E, the hole's own, holds our face (in the mean through the write, the inflow passing through it as
     its emission) and returns to our universe as radiation over the hole's life (336).
-    *[Item 785: on the rows' black hole. In an open corridor E goes over to position n (`ENERGY-785.md`). The row's
-    words are M's to change.]*
+    *[Item 785: on the rows' black hole. In an open corridor E goes over to position n (`ENERGY-785.md`). On the one
+    hole too (832), and it takes half as much again while it is written: 0.47 E, which glows out, half on each plane
+    (850). The row's words are M's to change.]*
   - Position 2's face, as it closes, releases position 2's own energy into position 2, and the build uses exactly it
     (110, 111 (a), 240). The build's need is what that energy activates (239). *[OPEN at 489 on FACE2s/FACE2; proved
     again at 491.]*
@@ -169,7 +179,7 @@ they computed on it. The instrument carries both registers: `LEMMAS` (the record
   - The copy takes its room by displacing what is there, and keeps it as the new whole of position 2 (284, 285).
   - The corridor's length is the difference of the trajectories.
 
-**Where it stands, at items 760 to 774 (what holds the corridor's throat open and still).** You asked what holds the
+**Where it stood, at items 760 to 774 (what holds the corridor's throat open and still).** You asked what holds the
 coin's throat, had every open question of the map worked at once, and gave the picture that led to the best shape so
 far: not a place, but a lack of a place.
 - **The neck** (769): our plane doesn't end at the throat. It bends round and runs on as position n's, and the bulk's
@@ -191,7 +201,48 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 823 to 827 (the light within the bulk, what turns the light and holds a plane, light as the
+**Where it stands, at items 828 to 863 (the one hole that is the README, the whole chain as one statement, the eleven
+open questions, the bulk's map out to its edges).**
+- **The one hole (828 to 834).** You said what sits in the middle: a hole, and it is the README itself. Our plane and
+  position n's both run into it, 0.5 to 2 radii apart. Its own magnetic lines hold it midway, 1 to 1.9e9 at the
+  smallest ℓ, 3.8 to 7.6e7 at the largest. No ring is needed. In one instant its signs flip and it is let go
+  (`RING-828.md`, `CHECK-RING-828.md`, `CHECK-INSTANT-830.md`, `CHECK-ONEHOLE-834.md`). The coin, the tube and the tube
+  round a hole stay on the table (746).
+- **Its write (850).** We had made a mistake: its own lines carry its glow away, and left alone it is empty in 0.2 to
+  0.6 millionths; thousandths of a second. A write of 0.2 to 0.5 of those feeds it by itself, with 0.47 E beside the
+  one E, as charge on the lines (764). No slow write can be held on it (`EDGE-850.md`, `CHECK-EDGE-850.md`).
+- **Its bill and its leaving (834, 836, 841, 850).** The turn of the signs costs nothing. The place where it happens
+  owes 4 E below nought, and nothing we know pays. At a stroke, as light, half goes to each side and the order stays
+  behind; along the lines all of it can go one way, in 0.15 to 0.35 millionths; thousandths of a second. By known law a
+  white edge lasts 44; 48 clocks. One law for your 850 is put in by hand: it lasts just about long enough at the
+  smallest ℓ, and not at the largest (`FLIP-841.md`, `CHECK-FLIP-841.md`).
+- **The sharing first (833, 842 to 844).** By a quantum computer, working on the bulk's own fields, which both places
+  have in common. So many bits can't be shared in so small a place for less than about one E, and that is the README's
+  own E (`CHECK-SHARING-833.md`).
+- **Position n is realized here (859 to 861).** No distance has to be crossed first (126, 127). You name the law: the
+  one that describes a superposition. The hole's glow is no witness to it, for it is part of the corridor. First sums,
+  to be worked when we go through the questions (858).
+- **The chain as one statement (829).** Sixteen steps, 87 joints: 59 hold, none clashes, 28 are open. Only 11 of the 59
+  rest on an amount that has been worked. The five other shapes clash at 3 to 6 joints (`STATEMENT-829.md`). What is
+  open is eleven questions, in the order of the trip (`QUESTIONS-828.md`).
+- **The bulk's map (838 to 840, 845 to 848, 851, 852, 856).** Out to its two edges. Summit or slope is one scale, how
+  alike our plane's two sides are; the one hole needs 0.48, 0.67 or 0.91 of it, by the planes' distance. A universe is
+  where the chance is best (`EDGES-845.md`, `SLOPE-839.md`, `CHECK-SLOPE-839.md`, `CHANCE-852.md`).
+- **Today's data, and dark matter (853 to 855).** Two gravity balances and the sky's unseen weight, read again, don't
+  choose between summit and slope. Dark matter has three readings, each with something for it and none shown
+  (`GRAVITY-853.md`, `WEIGHT-853.md`, `HALO-854.md`, `FIELD-855.md`).
+- **The two 36s (856, 857).** Gravity in eight dimensions has 36 parts; sixteen join our directions to the outside
+  ones, and what crosses there switches one on: energy, or a push. That sentence is in (B) since your yes at 862. The
+  table's 36, where the work began, are another 36 (`CELLS36-856.md`, `CHECK-CELLS-857.md`).
+- **The valleys (857).** Beside a universe like ours there mostly is none. A lowest place between two universes owes
+  something below nought, unless a hole's face sits there or the bulk itself ends there (exact for skies that don't
+  fall back; `VALLEY-857.md`, `CHECK-VALLEY-857.md`). Under way: the bulk with 649's field at every depth.
+- **The tables of the positions (863).** The twenty gaps of our table that stand at a change of orbit are the same in
+  every table that begins at element 1, turned round in c(n), and missing in y(n) and b(n) (`TWENTY-863.md`).
+- **No row's status moved.** The rows speak of a hole on our own plane, a bounce and a white face. Which of their words
+  the one hole would change is listed for you.
+
+**Where it stood, at items 823 to 827 (the light within the bulk, what turns the light and holds a plane, light as the
 rest state seen, and the sign between two).**
 - **The light within the bulk (823).** The unrest of the bulk's fields, gravity's first (587, 753, 785). Of all waves
   only an unrest looks alike at every speed (822, exact for free waves along us). No one colour, nearly all its weight
@@ -6387,7 +6438,8 @@ after items 423-424 moved six rows to derived; RECON and ENCODE are 437's.]* *Co
 ## The work left now (item 331)
 
 *[Item 627: this section is kept as the record of the work as it stood from 331 to about 424. Every row it lists as
-OPEN has since passed (534, 537-548). What is open now is in `NARRATIVE-AND-OPEN.md` section 2.]*
+OPEN has since passed (534, 537-548). What is open now is in `QUESTIONS-828.md`, eleven questions in the order of the
+trip. What was open before is in `NARRATIVE-AND-OPEN.md` section 2.]*
 
 - **Verification queue (329, 330): empty.** O1c one-way is verified (item 337), B5a one-way (item 339) and C8 one-way
   (item 341). `verify_ledger.py` stays the gate for the next object sent, and it is clean.
