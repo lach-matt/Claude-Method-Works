@@ -125,7 +125,7 @@
 "S04.N1": {
 "after": [],
 "owes": [
-"?chosen_near"
+"?chosen_here"
 ],
 "shown": true,
 "sure": "",
@@ -167,7 +167,7 @@
 "S04.N5": {
 "after": [],
 "owes": [
-"?drawn_near"
+"?drawn_here"
 ],
 "shown": true,
 "sure": "",
@@ -739,7 +739,8 @@
 "S04",
 "S05",
 "S06",
-"S09"
+"S09",
+"S10"
 ],
 "owes": [],
 "shown": true,
@@ -835,26 +836,16 @@
 "leave"
 ]
 },
-"S12.N8": {
-"after": [],
-"owes": [],
-"shown": true,
-"sure": "estimate",
-"verdict": "holds",
-"why": [
-"into"
-]
-},
 "S13.N1": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "computed",
 "verdict": "holds",
 "why": [
-"G57",
-"S12.G2",
-"gather"
+"S12.G2"
 ]
 },
 "S13.N2": {
@@ -872,18 +863,18 @@
 ]
 },
 "S13.N3": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "exact",
 "verdict": "clash",
 "why": [
 "G11",
-"G57",
 "S12.G5",
 "m",
-"same",
-"gather"
+"same"
 ]
 },
 "S13.N4": {
@@ -911,6 +902,9 @@
 "S14.N2": {
 "after": [
 "S07",
+"S09",
+"S10",
+"S12",
 "S13"
 ],
 "owes": [],
@@ -943,17 +937,20 @@
 "sure": "computed",
 "verdict": "holds",
 "why": [
-"S00.G13",
-"S00.G14",
 "S05.G1",
 "S05.G2"
 ]
 },
 "S14.N4": {
-"after": [],
+"after": [
+"S06",
+"S10",
+"S11",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "READ",
 "verdict": "holds",
 "why": [
 "S00.G24",
@@ -973,6 +970,7 @@
 "S01",
 "S03",
 "S09",
+"S10",
 "S12"
 ],
 "owes": [],
@@ -1036,6 +1034,8 @@
 "S01",
 "S03",
 "S09",
+"S10",
+"S12",
 "S15",
 "S16"
 ],
@@ -1044,15 +1044,13 @@
 "sure": "yours",
 "verdict": "holds",
 "why": [
-"G57",
 "S01.G1",
 "S03.G1",
 "S09.G1",
 "S10.G1",
 "S12.G1",
 "S15.G1",
-"S16.G1",
-"gather"
+"S16.G1"
 ]
 },
 "S17.N2": {
@@ -1078,23 +1076,66 @@
 "S00.G26"
 ]
 },
-"end": {
-"S17.N1": [
-"?brought",
-"?one_start",
-"?reader",
-"?caught",
-"?writer",
-"?mouth_held"
+"S17.N4": {
+"after": [
+"S03",
+"S09",
+"S10",
+"S12",
+"S15",
+"S16"
 ],
-"S17.N2": [
-"?let_go",
-"?shut_on_hole"
-],
-"S17.N3": []
+"owes": [],
+"shown": true,
+"sure": "yours",
+"verdict": "holds",
+"why": [
+"S03.G2",
+"S09.G4",
+"S10.G9",
+"S12.G9",
+"S15.G2",
+"S16.G2"
+]
 },
-"never changes": [],
-"stuck": []
+"end": {
+"amounts": [
+"S04.N4",
+"S10.N5"
+],
+"ends": "S02.N2",
+"things": [
+"?balanced",
+"?brought",
+"?caught",
+"?chosen_here",
+"?drawn_here",
+"?ends_ready",
+"?entangler",
+"?filled",
+"?gap_held",
+"?hole_ended",
+"?hole_held",
+"?let_go",
+"?middle_made",
+"?mouth_held",
+"?one_start",
+"?parts_whole",
+"?passes_by",
+"?reaches_both",
+"?reader",
+"?ring_held",
+"?ring_lets_by",
+"?ring_no_matter",
+"?sharing_used",
+"?shut_on_hole",
+"?supplied",
+"?unsettled",
+"?waist_is_middle",
+"?writer"
+]
+},
+"never changes": []
 },
 "L792": {
 "S01.N1": {
@@ -1221,7 +1262,7 @@
 "S04.N1": {
 "after": [],
 "owes": [
-"?chosen_near"
+"?chosen_here"
 ],
 "shown": true,
 "sure": "",
@@ -1264,7 +1305,7 @@
 "S04.N5": {
 "after": [],
 "owes": [
-"?drawn_near"
+"?drawn_here"
 ],
 "shown": true,
 "sure": "",
@@ -1841,7 +1882,8 @@
 "S04",
 "S05",
 "S06",
-"S09"
+"S09",
+"S10"
 ],
 "owes": [],
 "shown": true,
@@ -1937,26 +1979,16 @@
 "leave"
 ]
 },
-"S12.N8": {
-"after": [],
-"owes": [],
-"shown": true,
-"sure": "estimate",
-"verdict": "holds",
-"why": [
-"into"
-]
-},
 "S13.N1": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "computed",
 "verdict": "holds",
 "why": [
-"G57",
-"S12.G2",
-"gather"
+"S12.G2"
 ]
 },
 "S13.N2": {
@@ -1974,18 +2006,18 @@
 ]
 },
 "S13.N3": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "exact",
 "verdict": "clash",
 "why": [
 "G11",
-"G57",
 "S12.G5",
 "m",
-"same",
-"gather"
+"same"
 ]
 },
 "S13.N4": {
@@ -2013,6 +2045,9 @@
 "S14.N2": {
 "after": [
 "S07",
+"S09",
+"S10",
+"S12",
 "S13"
 ],
 "owes": [],
@@ -2045,17 +2080,20 @@
 "sure": "computed",
 "verdict": "holds",
 "why": [
-"S00.G13",
-"S00.G14",
 "S05.G1",
 "S05.G2"
 ]
 },
 "S14.N4": {
-"after": [],
+"after": [
+"S06",
+"S10",
+"S11",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "READ",
 "verdict": "holds",
 "why": [
 "S00.G24",
@@ -2075,6 +2113,7 @@
 "S01",
 "S03",
 "S09",
+"S10",
 "S12"
 ],
 "owes": [],
@@ -2138,6 +2177,8 @@
 "S01",
 "S03",
 "S09",
+"S10",
+"S12",
 "S15",
 "S16"
 ],
@@ -2146,15 +2187,13 @@
 "sure": "yours",
 "verdict": "holds",
 "why": [
-"G57",
 "S01.G1",
 "S03.G1",
 "S09.G1",
 "S10.G1",
 "S12.G1",
 "S15.G1",
-"S16.G1",
-"gather"
+"S16.G1"
 ]
 },
 "S17.N2": {
@@ -2180,23 +2219,66 @@
 "S00.G26"
 ]
 },
-"end": {
-"S17.N1": [
-"?brought",
-"?one_start",
-"?reader",
-"?caught",
-"?writer",
-"?mouth_held"
+"S17.N4": {
+"after": [
+"S03",
+"S09",
+"S10",
+"S12",
+"S15",
+"S16"
 ],
-"S17.N2": [
-"?let_go",
-"?shut_on_hole"
-],
-"S17.N3": []
+"owes": [],
+"shown": true,
+"sure": "yours",
+"verdict": "holds",
+"why": [
+"S03.G2",
+"S09.G4",
+"S10.G9",
+"S12.G9",
+"S15.G2",
+"S16.G2"
+]
 },
-"never changes": [],
-"stuck": []
+"end": {
+"amounts": [
+"S04.N4",
+"S10.N5"
+],
+"ends": "S02.N2",
+"things": [
+"?balanced",
+"?brought",
+"?caught",
+"?chosen_here",
+"?drawn_here",
+"?ends_ready",
+"?entangler",
+"?filled",
+"?gap_held",
+"?hole_ended",
+"?hole_held",
+"?let_go",
+"?middle_made",
+"?mouth_held",
+"?one_start",
+"?parts_whole",
+"?passes_by",
+"?reaches_both",
+"?reader",
+"?ring_held",
+"?ring_lets_by",
+"?ring_no_matter",
+"?sharing_used",
+"?shut_on_hole",
+"?supplied",
+"?unsettled",
+"?waist_is_middle",
+"?writer"
+]
+},
+"never changes": []
 },
 "M830": {
 "S01.N1": {
@@ -2281,10 +2363,10 @@
 "after": [],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "deduced",
 "verdict": "holds",
 "why": [
-"G27",
+"G61",
 "b",
 "d"
 ]
@@ -2322,7 +2404,7 @@
 "S04.N1": {
 "after": [],
 "owes": [
-"?chosen_near"
+"?chosen_here"
 ],
 "shown": true,
 "sure": "",
@@ -2365,7 +2447,7 @@
 "S04.N5": {
 "after": [],
 "owes": [
-"?drawn_near"
+"?drawn_here"
 ],
 "shown": true,
 "sure": "",
@@ -2425,6 +2507,7 @@
 "sure": "READ",
 "verdict": "holds",
 "why": [
+"into",
 "b"
 ]
 },
@@ -2653,7 +2736,6 @@
 "sure": "exact",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -2662,7 +2744,7 @@
 "after": [],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "b",
@@ -2686,8 +2768,7 @@
 "S05.G2",
 "S05.G3",
 "S06.G1",
-"S07.G1",
-"into"
+"S07.G1"
 ]
 },
 "S09.N1": {
@@ -2710,7 +2791,6 @@
 "sure": "recalled",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -2795,7 +2875,6 @@
 "sure": "READ",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -2931,7 +3010,9 @@
 "S03",
 "S04",
 "S05",
-"S06"
+"S06",
+"S09",
+"S10"
 ],
 "owes": [],
 "shown": true,
@@ -2945,8 +3026,7 @@
 "S05.G2",
 "S06.G1",
 "S09.G1",
-"S10.G1",
-"into"
+"S10.G1"
 ]
 },
 "S12.N1": {
@@ -3030,16 +3110,6 @@
 "verdict": "holds",
 "why": []
 },
-"S12.N8": {
-"after": [],
-"owes": [
-"an amount: folds"
-],
-"shown": true,
-"sure": "",
-"verdict": "open",
-"why": []
-},
 "S13.N1": {
 "after": [
 "S12"
@@ -3059,9 +3129,17 @@
 "sure": "deduced",
 "verdict": "holds",
 "why": [
+"G01",
+"G03",
+"G04",
+"G44",
 "G48",
+"gather",
 "into",
-"d"
+"charge",
+"a",
+"b",
+"e"
 ]
 },
 "S13.N3": {
@@ -3107,6 +3185,9 @@
 "S14.N2": {
 "after": [
 "S07",
+"S09",
+"S10",
+"S12",
 "S13"
 ],
 "owes": [],
@@ -3138,17 +3219,20 @@
 "sure": "computed",
 "verdict": "holds",
 "why": [
-"S00.G13",
-"S00.G14",
 "S05.G1",
 "S05.G2"
 ]
 },
 "S14.N4": {
-"after": [],
+"after": [
+"S06",
+"S10",
+"S11",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "READ",
 "verdict": "holds",
 "why": [
 "S00.G24",
@@ -3167,6 +3251,8 @@
 "after": [
 "S01",
 "S03",
+"S09",
+"S10",
 "S12"
 ],
 "owes": [],
@@ -3178,8 +3264,7 @@
 "S03.G1",
 "S09.G1",
 "S10.G1",
-"S12.G1",
-"into"
+"S12.G1"
 ]
 },
 "S15.N2": {
@@ -3230,6 +3315,8 @@
 "after": [
 "S01",
 "S03",
+"S09",
+"S10",
 "S12",
 "S15",
 "S16"
@@ -3245,21 +3332,19 @@
 "S10.G1",
 "S12.G1",
 "S15.G1",
-"S16.G1",
-"into"
+"S16.G1"
 ]
 },
 "S17.N2": {
-"after": [],
+"after": [
+"S13"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "computed",
 "verdict": "holds",
 "why": [
-"G48",
-"S13.G1",
-"into",
-"d"
+"S13.G1"
 ]
 },
 "S17.N3": {
@@ -3273,23 +3358,88 @@
 "S00.G26"
 ]
 },
-"end": {
-"S17.N1": [
-"?brought",
-"?one_start",
-"?reader",
-"?caught",
-"?writer",
-"?let_out",
-"?rest_out",
-"?to_n",
-"?white_held"
+"S17.N4": {
+"after": [
+"S03",
+"S09",
+"S10",
+"S12",
+"S15",
+"S16"
 ],
-"S17.N2": [],
-"S17.N3": []
+"owes": [],
+"shown": true,
+"sure": "yours",
+"verdict": "holds",
+"why": [
+"S03.G2",
+"S09.G4",
+"S10.G9",
+"S12.G9",
+"S15.G2",
+"S16.G2"
+]
+},
+"end": {
+"amounts": [
+"S04.N4",
+"S04.N6"
+],
+"ends": null,
+"things": [
+"?balanced",
+"?brought",
+"?caught",
+"?chosen_here",
+"?drawn_here",
+"?ends_ready",
+"?entangler",
+"?filled",
+"?gap_held",
+"?let_out",
+"?one_start",
+"?passes_by",
+"?reaches_both",
+"?reader",
+"?rest_out",
+"?sharing_used",
+"?stroke",
+"?supplied",
+"?throat_open",
+"?to_n",
+"?unsettled",
+"?white_held",
+"?writer"
+]
 },
 "never changes": [],
-"stuck": []
+"tests": {
+"S12.T1": {
+"largest": {
+"after": [],
+"owes": [],
+"shown": true,
+"sure": "estimate",
+"verdict": "clash",
+"why": [
+"G60",
+"gather",
+"into",
+"charge"
+]
+},
+"smallest": {
+"after": [],
+"owes": [
+"an amount: folds"
+],
+"shown": false,
+"sure": "",
+"verdict": "open",
+"why": []
+}
+}
+}
 },
 "M830a": {
 "S01.N1": {
@@ -3415,7 +3565,7 @@
 "S04.N1": {
 "after": [],
 "owes": [
-"?chosen_near"
+"?chosen_here"
 ],
 "shown": true,
 "sure": "",
@@ -3458,7 +3608,7 @@
 "S04.N5": {
 "after": [],
 "owes": [
-"?drawn_near"
+"?drawn_here"
 ],
 "shown": true,
 "sure": "",
@@ -4033,7 +4183,8 @@
 "S04",
 "S05",
 "S06",
-"S09"
+"S09",
+"S10"
 ],
 "owes": [],
 "shown": true,
@@ -4129,26 +4280,16 @@
 "leave"
 ]
 },
-"S12.N8": {
-"after": [],
-"owes": [],
-"shown": true,
-"sure": "estimate",
-"verdict": "holds",
-"why": [
-"into"
-]
-},
 "S13.N1": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "computed",
 "verdict": "holds",
 "why": [
-"G57",
-"S12.G2",
-"gather"
+"S12.G2"
 ]
 },
 "S13.N2": {
@@ -4166,31 +4307,31 @@
 ]
 },
 "S13.N3": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "G11",
-"G57",
 "S12.G5",
-"same",
-"gather"
+"same"
 ]
 },
 "S13.N4": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "G11",
-"G57",
 "S12.G5",
-"same",
-"gather"
+"same"
 ]
 },
 "S14.N1": {
@@ -4207,16 +4348,19 @@
 },
 "S14.N2": {
 "after": [
+"S07",
+"S09",
+"S10",
+"S12",
 "S13"
 ],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "G11",
 "G13",
-"G57",
 "S00.G10",
 "S00.G11",
 "S00.G9",
@@ -4227,8 +4371,6 @@
 "S12.G4",
 "S13.G2",
 "same",
-"gather",
-"e_first",
 "e"
 ]
 },
@@ -4241,17 +4383,20 @@
 "sure": "computed",
 "verdict": "holds",
 "why": [
-"S00.G13",
-"S00.G14",
 "S05.G1",
 "S05.G2"
 ]
 },
 "S14.N4": {
-"after": [],
+"after": [
+"S06",
+"S10",
+"S11",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "READ",
 "verdict": "holds",
 "why": [
 "S00.G24",
@@ -4271,6 +4416,7 @@
 "S01",
 "S03",
 "S09",
+"S10",
 "S12"
 ],
 "owes": [],
@@ -4334,6 +4480,8 @@
 "S01",
 "S03",
 "S09",
+"S10",
+"S12",
 "S15",
 "S16"
 ],
@@ -4342,15 +4490,13 @@
 "sure": "yours",
 "verdict": "holds",
 "why": [
-"G57",
 "S01.G1",
 "S03.G1",
 "S09.G1",
 "S10.G1",
 "S12.G1",
 "S15.G1",
-"S16.G1",
-"gather"
+"S16.G1"
 ]
 },
 "S17.N2": {
@@ -4376,22 +4522,62 @@
 "S00.G26"
 ]
 },
-"end": {
-"S17.N1": [
-"?brought",
-"?one_start",
-"?reader",
-"?caught",
-"?writer",
-"?mouth_held"
+"S17.N4": {
+"after": [
+"S03",
+"S09",
+"S10",
+"S12",
+"S15",
+"S16"
 ],
-"S17.N2": [
-"?let_go"
-],
-"S17.N3": []
+"owes": [],
+"shown": true,
+"sure": "yours",
+"verdict": "holds",
+"why": [
+"S03.G2",
+"S09.G4",
+"S10.G9",
+"S12.G9",
+"S15.G2",
+"S16.G2"
+]
 },
-"never changes": [],
-"stuck": []
+"end": {
+"amounts": [
+"S04.N4"
+],
+"ends": "S06.N5",
+"things": [
+"?balanced",
+"?brought",
+"?caught",
+"?chosen_here",
+"?drawn_here",
+"?ends_ready",
+"?entangler",
+"?filled",
+"?gap_held",
+"?let_go",
+"?mouth_held",
+"?one_start",
+"?parts_whole",
+"?passes_by",
+"?reaches_both",
+"?reader",
+"?ring_held",
+"?ring_lets_by",
+"?ring_no_matter",
+"?ring_one_body",
+"?sharing_used",
+"?supplied",
+"?unsettled",
+"?waist_is_middle",
+"?writer"
+]
+},
+"never changes": []
 },
 "M830b": {
 "S01.N1": {
@@ -4518,7 +4704,7 @@
 "S04.N1": {
 "after": [],
 "owes": [
-"?chosen_near"
+"?chosen_here"
 ],
 "shown": true,
 "sure": "",
@@ -4560,7 +4746,7 @@
 "S04.N5": {
 "after": [],
 "owes": [
-"?drawn_near"
+"?drawn_here"
 ],
 "shown": true,
 "sure": "",
@@ -4851,7 +5037,6 @@
 "sure": "exact",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -4907,7 +5092,6 @@
 "sure": "recalled",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -4983,7 +5167,6 @@
 "sure": "READ",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -5125,7 +5308,8 @@
 "S04",
 "S05",
 "S06",
-"S09"
+"S09",
+"S10"
 ],
 "owes": [],
 "shown": true,
@@ -5219,16 +5403,6 @@
 "verdict": "holds",
 "why": []
 },
-"S12.N8": {
-"after": [],
-"owes": [],
-"shown": true,
-"sure": "estimate",
-"verdict": "holds",
-"why": [
-"into"
-]
-},
 "S13.N1": {
 "after": [
 "S12"
@@ -5297,6 +5471,9 @@
 },
 "S14.N2": {
 "after": [
+"S07",
+"S09",
+"S10",
 "S12",
 "S13"
 ],
@@ -5317,7 +5494,6 @@
 "S12.G4",
 "S13.G2",
 "same",
-"e_first",
 "e"
 ]
 },
@@ -5330,17 +5506,20 @@
 "sure": "computed",
 "verdict": "holds",
 "why": [
-"S00.G13",
-"S00.G14",
 "S05.G1",
 "S05.G2"
 ]
 },
 "S14.N4": {
-"after": [],
+"after": [
+"S06",
+"S10",
+"S11",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "READ",
 "verdict": "holds",
 "why": [
 "S00.G24",
@@ -5360,6 +5539,7 @@
 "S01",
 "S03",
 "S09",
+"S10",
 "S12"
 ],
 "owes": [],
@@ -5423,6 +5603,7 @@
 "S01",
 "S03",
 "S09",
+"S10",
 "S12",
 "S15",
 "S16"
@@ -5443,21 +5624,14 @@
 },
 "S17.N2": {
 "after": [
-"S06"
+"S13"
 ],
 "owes": [],
 "shown": true,
-"sure": "READ",
-"verdict": "clash",
+"sure": "computed",
+"verdict": "holds",
 "why": [
-"G11",
-"G45",
-"S06.G1",
-"S13.G1",
-"same",
-"into",
-"a",
-"w"
+"S13.G1"
 ]
 },
 "S17.N3": {
@@ -5471,27 +5645,64 @@
 "S00.G26"
 ]
 },
+"S17.N4": {
+"after": [
+"S03",
+"S09",
+"S10",
+"S12",
+"S15",
+"S16"
+],
+"owes": [],
+"shown": true,
+"sure": "yours",
+"verdict": "holds",
+"why": [
+"S03.G2",
+"S09.G4",
+"S10.G9",
+"S12.G9",
+"S15.G2",
+"S16.G2"
+]
+},
 "end": {
-"S17.N1": [
+"amounts": [
+"S04.N4"
+],
+"ends": "S06.N1",
+"things": [
+"?balanced",
 "?brought",
-"?one_start",
-"?reader",
 "?caught",
-"?writer",
+"?chosen_here",
+"?drawn_here",
+"?ends_ready",
+"?entangler",
+"?filled",
+"?gap_held",
+"?hole_held",
+"?let_out",
 "?mouth_held",
 "?off_plane",
-"?let_out",
-"?rest_out",
+"?one_start",
+"?parts_whole",
+"?passes_by",
+"?pile_held",
+"?reaches_both",
+"?reader",
+"?sharing_used",
+"?store",
+"?supplied",
+"?throat_open",
 "?to_n",
-"?white_held"
-],
-"S17.N2": null,
-"S17.N3": []
-},
-"never changes": [],
-"stuck": [
-"S13"
+"?unsettled",
+"?white_held",
+"?writer"
 ]
+},
+"never changes": []
 },
 "M830f": {
 "S01.N1": {
@@ -5576,10 +5787,10 @@
 "after": [],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "deduced",
 "verdict": "holds",
 "why": [
-"G27",
+"G61",
 "b",
 "d"
 ]
@@ -5617,7 +5828,7 @@
 "S04.N1": {
 "after": [],
 "owes": [
-"?chosen_near"
+"?chosen_here"
 ],
 "shown": true,
 "sure": "",
@@ -5660,7 +5871,7 @@
 "S04.N5": {
 "after": [],
 "owes": [
-"?drawn_near"
+"?drawn_here"
 ],
 "shown": true,
 "sure": "",
@@ -5720,6 +5931,7 @@
 "sure": "READ",
 "verdict": "holds",
 "why": [
+"into",
 "b"
 ]
 },
@@ -5948,7 +6160,6 @@
 "sure": "exact",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -5957,7 +6168,7 @@
 "after": [],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "b",
@@ -5981,8 +6192,7 @@
 "S05.G2",
 "S05.G3",
 "S06.G1",
-"S07.G1",
-"into"
+"S07.G1"
 ]
 },
 "S09.N1": {
@@ -6005,7 +6215,6 @@
 "sure": "recalled",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -6090,7 +6299,6 @@
 "sure": "READ",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -6226,7 +6434,9 @@
 "S03",
 "S04",
 "S05",
-"S06"
+"S06",
+"S09",
+"S10"
 ],
 "owes": [],
 "shown": true,
@@ -6240,8 +6450,7 @@
 "S05.G2",
 "S06.G1",
 "S09.G1",
-"S10.G1",
-"into"
+"S10.G1"
 ]
 },
 "S12.N1": {
@@ -6334,88 +6543,58 @@
 "leave"
 ]
 },
-"S12.N8": {
-"after": [],
-"owes": [
-"an amount: folds"
-],
-"shown": true,
-"sure": "",
-"verdict": "open",
-"why": []
-},
 "S13.N1": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
-"verdict": "clash",
+"sure": "computed",
+"verdict": "holds",
 "why": [
-"G01",
-"G03",
-"G04",
-"G44",
-"G57",
-"S00.G19",
-"S12.G2",
-"gather",
-"charge",
-"a",
-"b",
-"e",
-"leave"
+"S12.G2"
 ]
 },
 "S13.N2": {
 "after": [],
 "owes": [],
 "shown": true,
-"sure": "deduced",
-"verdict": "holds",
+"sure": "computed",
+"verdict": "clash",
 "why": [
-"G48",
+"G59",
 "into",
-"d"
+"d",
+"leave"
 ]
 },
 "S13.N3": {
 "after": [
-"S06",
-"S07"
+"S12"
 ],
 "owes": [],
 "shown": true,
-"sure": "deduced",
-"verdict": "clash",
+"sure": "exact",
+"verdict": "holds",
 "why": [
-"G01",
-"G03",
-"G04",
-"G13",
-"G44",
-"G57",
-"S07.G1",
-"S10.G4",
+"G11",
 "S12.G5",
-"gather",
-"e_first",
-"into",
-"charge",
-"a",
-"b",
-"e",
-"leave"
+"same"
 ]
 },
 "S13.N4": {
-"after": [],
-"owes": [
-"?hole_ended"
+"after": [
+"S12"
 ],
+"owes": [],
 "shown": true,
-"sure": "",
-"verdict": "open",
-"why": []
+"sure": "exact",
+"verdict": "holds",
+"why": [
+"G11",
+"S12.G5",
+"same"
+]
 },
 "S14.N1": {
 "after": [
@@ -6432,6 +6611,9 @@
 "S14.N2": {
 "after": [
 "S07",
+"S09",
+"S10",
+"S12",
 "S13"
 ],
 "owes": [],
@@ -6463,17 +6645,20 @@
 "sure": "computed",
 "verdict": "holds",
 "why": [
-"S00.G13",
-"S00.G14",
 "S05.G1",
 "S05.G2"
 ]
 },
 "S14.N4": {
-"after": [],
+"after": [
+"S06",
+"S10",
+"S11",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "READ",
 "verdict": "holds",
 "why": [
 "S00.G24",
@@ -6489,25 +6674,23 @@
 ]
 },
 "S15.N1": {
-"after": [],
+"after": [
+"S01",
+"S03",
+"S09",
+"S10",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
-"verdict": "clash",
+"sure": "estimate",
+"verdict": "holds",
 "why": [
-"G01",
-"G03",
-"G04",
-"G44",
-"G57",
-"S00.G5",
-"S12.G1",
-"gather",
-"charge",
-"a",
-"b",
-"e",
-"leave"
+"S01.G1",
+"S03.G1",
+"S09.G1",
+"S10.G1",
+"S12.G1"
 ]
 },
 "S15.N2": {
@@ -6556,42 +6739,38 @@
 },
 "S17.N1": {
 "after": [
+"S01",
+"S03",
+"S09",
+"S10",
+"S12",
 "S15",
 "S16"
 ],
 "owes": [],
 "shown": true,
 "sure": "yours",
-"verdict": "clash",
+"verdict": "holds",
 "why": [
-"G01",
-"G03",
-"G04",
-"G44",
-"G57",
-"S00.G5",
+"S01.G1",
+"S03.G1",
+"S09.G1",
+"S10.G1",
 "S12.G1",
 "S15.G1",
-"S16.G1",
-"gather",
-"charge",
-"a",
-"b",
-"e",
-"leave"
+"S16.G1"
 ]
 },
 "S17.N2": {
-"after": [],
+"after": [
+"S13"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "computed",
 "verdict": "holds",
 "why": [
-"G48",
-"S13.G1",
-"into",
-"d"
+"S13.G1"
 ]
 },
 "S17.N3": {
@@ -6605,15 +6784,59 @@
 "S00.G26"
 ]
 },
-"end": {
-"S17.N1": null,
-"S17.N2": [],
-"S17.N3": []
-},
-"never changes": [],
-"stuck": [
-"S12"
+"S17.N4": {
+"after": [
+"S03",
+"S09",
+"S10",
+"S12",
+"S15",
+"S16"
+],
+"owes": [],
+"shown": true,
+"sure": "yours",
+"verdict": "holds",
+"why": [
+"S03.G2",
+"S09.G4",
+"S10.G9",
+"S12.G9",
+"S15.G2",
+"S16.G2"
 ]
+},
+"end": {
+"amounts": [
+"S04.N4",
+"S04.N6"
+],
+"ends": "S12.N5",
+"things": [
+"?balanced",
+"?brought",
+"?caught",
+"?chosen_here",
+"?drawn_here",
+"?ends_ready",
+"?entangler",
+"?filled",
+"?gap_held",
+"?let_out",
+"?one_start",
+"?passes_by",
+"?reaches_both",
+"?reader",
+"?sharing_used",
+"?stroke",
+"?supplied",
+"?throat_open",
+"?unsettled",
+"?white_held",
+"?writer"
+]
+},
+"never changes": []
 },
 "M830t": {
 "S01.N1": {
@@ -6740,7 +6963,7 @@
 "S04.N1": {
 "after": [],
 "owes": [
-"?chosen_near"
+"?chosen_here"
 ],
 "shown": true,
 "sure": "",
@@ -6782,7 +7005,7 @@
 "S04.N5": {
 "after": [],
 "owes": [
-"?drawn_near"
+"?drawn_here"
 ],
 "shown": true,
 "sure": "",
@@ -7070,7 +7293,6 @@
 "sure": "exact",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -7126,7 +7348,6 @@
 "sure": "recalled",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -7203,7 +7424,6 @@
 "sure": "READ",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -7345,7 +7565,8 @@
 "S04",
 "S05",
 "S06",
-"S09"
+"S09",
+"S10"
 ],
 "owes": [],
 "shown": true,
@@ -7439,16 +7660,6 @@
 "verdict": "holds",
 "why": []
 },
-"S12.N8": {
-"after": [],
-"owes": [],
-"shown": true,
-"sure": "estimate",
-"verdict": "holds",
-"why": [
-"into"
-]
-},
 "S13.N1": {
 "after": [
 "S12"
@@ -7518,6 +7729,8 @@
 "S14.N2": {
 "after": [
 "S07",
+"S09",
+"S10",
 "S12",
 "S13"
 ],
@@ -7550,17 +7763,20 @@
 "sure": "computed",
 "verdict": "holds",
 "why": [
-"S00.G13",
-"S00.G14",
 "S05.G1",
 "S05.G2"
 ]
 },
 "S14.N4": {
-"after": [],
+"after": [
+"S06",
+"S10",
+"S11",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "READ",
 "verdict": "holds",
 "why": [
 "S00.G24",
@@ -7580,6 +7796,7 @@
 "S01",
 "S03",
 "S09",
+"S10",
 "S12"
 ],
 "owes": [],
@@ -7643,6 +7860,7 @@
 "S01",
 "S03",
 "S09",
+"S10",
 "S12",
 "S15",
 "S16"
@@ -7663,21 +7881,14 @@
 },
 "S17.N2": {
 "after": [
-"S06"
+"S13"
 ],
 "owes": [],
 "shown": true,
-"sure": "READ",
-"verdict": "clash",
+"sure": "computed",
+"verdict": "holds",
 "why": [
-"G11",
-"G45",
-"S06.G1",
-"S13.G1",
-"same",
-"into",
-"a",
-"w"
+"S13.G1"
 ]
 },
 "S17.N3": {
@@ -7691,27 +7902,63 @@
 "S00.G26"
 ]
 },
+"S17.N4": {
+"after": [
+"S03",
+"S09",
+"S10",
+"S12",
+"S15",
+"S16"
+],
+"owes": [],
+"shown": true,
+"sure": "yours",
+"verdict": "holds",
+"why": [
+"S03.G2",
+"S09.G4",
+"S10.G9",
+"S12.G9",
+"S15.G2",
+"S16.G2"
+]
+},
 "end": {
-"S17.N1": [
+"amounts": [
+"S04.N4"
+],
+"ends": "S06.N1",
+"things": [
+"?balanced",
 "?brought",
-"?one_start",
-"?reader",
 "?caught",
-"?writer",
+"?chosen_here",
+"?drawn_here",
+"?ends_ready",
+"?entangler",
+"?filled",
+"?gap_held",
+"?hole_held",
+"?let_out",
+"?middle_made",
 "?mouth_held",
 "?off_plane",
-"?let_out",
-"?rest_out",
+"?one_start",
+"?parts_whole",
+"?passes_by",
+"?reaches_both",
+"?reader",
+"?sharing_used",
+"?supplied",
+"?throat_open",
 "?to_n",
-"?white_held"
-],
-"S17.N2": null,
-"S17.N3": []
-},
-"never changes": [],
-"stuck": [
-"S13"
+"?unsettled",
+"?white_held",
+"?writer"
 ]
+},
+"never changes": []
 },
 "ROWS": {
 "S01.N1": {
@@ -7835,7 +8082,7 @@
 "S04.N1": {
 "after": [],
 "owes": [
-"?chosen_near"
+"?chosen_here"
 ],
 "shown": true,
 "sure": "",
@@ -8155,7 +8402,6 @@
 "sure": "exact",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -8188,8 +8434,7 @@
 "S05.G2",
 "S05.G3",
 "S06.G1",
-"S07.G1",
-"into"
+"S07.G1"
 ]
 },
 "S09.N1": {
@@ -8212,7 +8457,6 @@
 "sure": "recalled",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -8297,7 +8541,6 @@
 "sure": "READ",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -8433,7 +8676,9 @@
 "S03",
 "S04",
 "S05",
-"S06"
+"S06",
+"S09",
+"S10"
 ],
 "owes": [],
 "shown": true,
@@ -8447,8 +8692,7 @@
 "S05.G2",
 "S06.G1",
 "S09.G1",
-"S10.G1",
-"into"
+"S10.G1"
 ]
 },
 "S12.N1": {
@@ -8531,16 +8775,6 @@
 "verdict": "holds",
 "why": []
 },
-"S12.N8": {
-"after": [],
-"owes": [],
-"shown": true,
-"sure": "estimate",
-"verdict": "holds",
-"why": [
-"charge"
-]
-},
 "S13.N1": {
 "after": [
 "S12"
@@ -8554,9 +8788,7 @@
 ]
 },
 "S13.N2": {
-"after": [
-"S12"
-],
+"after": [],
 "owes": [],
 "shown": true,
 "sure": "deduced",
@@ -8565,7 +8797,6 @@
 "G05",
 "G44",
 "G48",
-"G57",
 "gather",
 "into",
 "charge",
@@ -8616,6 +8847,9 @@
 "S14.N2": {
 "after": [
 "S07",
+"S09",
+"S10",
+"S12",
 "S13"
 ],
 "owes": [],
@@ -8647,17 +8881,20 @@
 "sure": "computed",
 "verdict": "holds",
 "why": [
-"S00.G13",
-"S00.G14",
 "S05.G1",
 "S05.G2"
 ]
 },
 "S14.N4": {
-"after": [],
+"after": [
+"S06",
+"S10",
+"S11",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "READ",
 "verdict": "holds",
 "why": [
 "S00.G24",
@@ -8676,6 +8913,8 @@
 "after": [
 "S01",
 "S03",
+"S09",
+"S10",
 "S12"
 ],
 "owes": [],
@@ -8687,8 +8926,7 @@
 "S03.G1",
 "S09.G1",
 "S10.G1",
-"S12.G1",
-"into"
+"S12.G1"
 ]
 },
 "S15.N2": {
@@ -8739,6 +8977,8 @@
 "after": [
 "S01",
 "S03",
+"S09",
+"S10",
 "S12",
 "S15",
 "S16"
@@ -8754,8 +8994,7 @@
 "S10.G1",
 "S12.G1",
 "S15.G1",
-"S16.G1",
-"into"
+"S16.G1"
 ]
 },
 "S17.N2": {
@@ -8781,23 +9020,58 @@
 "S00.G26"
 ]
 },
-"end": {
-"S17.N1": [
-"?brought",
-"?one_start",
-"?reader",
-"?caught",
-"?writer",
-"?let_out",
-"?rest_out",
-"?to_n",
-"?white_held"
+"S17.N4": {
+"after": [
+"S03",
+"S09",
+"S10",
+"S12",
+"S15",
+"S16"
 ],
-"S17.N2": [],
-"S17.N3": []
+"owes": [],
+"shown": true,
+"sure": "yours",
+"verdict": "holds",
+"why": [
+"S03.G2",
+"S09.G4",
+"S10.G9",
+"S12.G9",
+"S15.G2",
+"S16.G2"
+]
 },
-"never changes": [],
-"stuck": []
+"end": {
+"amounts": [
+"S04.N4",
+"S04.N6"
+],
+"ends": "S03.N6",
+"things": [
+"?brought",
+"?caught",
+"?chosen_here",
+"?ends_ready",
+"?entangler",
+"?filled",
+"?gap_held",
+"?let_out",
+"?one_start",
+"?passes_by",
+"?pays_light",
+"?reaches_both",
+"?reader",
+"?sharing_used",
+"?stroke",
+"?supplied",
+"?to_n",
+"?unsettled",
+"?white_held",
+"?writer"
+]
+},
+"never changes": []
 },
 "T781": {
 "S01.N1": {
@@ -8924,7 +9198,7 @@
 "S04.N1": {
 "after": [],
 "owes": [
-"?chosen_near"
+"?chosen_here"
 ],
 "shown": true,
 "sure": "",
@@ -8966,7 +9240,7 @@
 "S04.N5": {
 "after": [],
 "owes": [
-"?drawn_near"
+"?drawn_here"
 ],
 "shown": true,
 "sure": "",
@@ -9255,7 +9529,6 @@
 "sure": "exact",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -9311,7 +9584,6 @@
 "sure": "recalled",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -9390,7 +9662,6 @@
 "sure": "READ",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -9542,7 +9813,8 @@
 "S04",
 "S05",
 "S06",
-"S09"
+"S09",
+"S10"
 ],
 "owes": [],
 "shown": true,
@@ -9638,26 +9910,16 @@
 "leave"
 ]
 },
-"S12.N8": {
-"after": [],
-"owes": [],
-"shown": true,
-"sure": "estimate",
-"verdict": "holds",
-"why": [
-"into"
-]
-},
 "S13.N1": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "computed",
 "verdict": "holds",
 "why": [
-"G57",
-"S12.G2",
-"gather"
+"S12.G2"
 ]
 },
 "S13.N2": {
@@ -9675,31 +9937,31 @@
 ]
 },
 "S13.N3": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "G11",
-"G57",
 "S12.G5",
-"m",
-"gather"
+"m"
 ]
 },
 "S13.N4": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "G11",
-"G57",
 "S12.G5",
-"m",
-"gather"
+"m"
 ]
 },
 "S14.N1": {
@@ -9716,16 +9978,19 @@
 },
 "S14.N2": {
 "after": [
+"S07",
+"S09",
+"S10",
+"S12",
 "S13"
 ],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "G11",
 "G13",
-"G57",
 "S00.G10",
 "S00.G11",
 "S00.G9",
@@ -9736,8 +10001,6 @@
 "S12.G4",
 "S13.G2",
 "m",
-"gather",
-"e_first",
 "e"
 ]
 },
@@ -9750,17 +10013,20 @@
 "sure": "computed",
 "verdict": "holds",
 "why": [
-"S00.G13",
-"S00.G14",
 "S05.G1",
 "S05.G2"
 ]
 },
 "S14.N4": {
-"after": [],
+"after": [
+"S06",
+"S10",
+"S11",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "READ",
 "verdict": "holds",
 "why": [
 "S00.G24",
@@ -9780,6 +10046,7 @@
 "S01",
 "S03",
 "S09",
+"S10",
 "S12"
 ],
 "owes": [],
@@ -9843,6 +10110,8 @@
 "S01",
 "S03",
 "S09",
+"S10",
+"S12",
 "S15",
 "S16"
 ],
@@ -9851,34 +10120,25 @@
 "sure": "yours",
 "verdict": "holds",
 "why": [
-"G57",
 "S01.G1",
 "S03.G1",
 "S09.G1",
 "S10.G1",
 "S12.G1",
 "S15.G1",
-"S16.G1",
-"gather"
+"S16.G1"
 ]
 },
 "S17.N2": {
 "after": [
-"S06"
+"S13"
 ],
 "owes": [],
 "shown": true,
 "sure": "computed",
-"verdict": "clash",
+"verdict": "holds",
 "why": [
-"G11",
-"G45",
-"S06.G1",
-"S13.G1",
-"m",
-"into",
-"a",
-"w"
+"S13.G1"
 ]
 },
 "S17.N3": {
@@ -9892,22 +10152,57 @@
 "S00.G26"
 ]
 },
-"end": {
-"S17.N1": [
-"?brought",
-"?one_start",
-"?reader",
-"?caught",
-"?writer",
-"?mouth_held"
+"S17.N4": {
+"after": [
+"S03",
+"S09",
+"S10",
+"S12",
+"S15",
+"S16"
 ],
-"S17.N2": null,
-"S17.N3": []
-},
-"never changes": [],
-"stuck": [
-"S13"
+"owes": [],
+"shown": true,
+"sure": "yours",
+"verdict": "holds",
+"why": [
+"S03.G2",
+"S09.G4",
+"S10.G9",
+"S12.G9",
+"S15.G2",
+"S16.G2"
 ]
+},
+"end": {
+"amounts": [
+"S04.N4"
+],
+"ends": "S06.N1",
+"things": [
+"?balanced",
+"?brought",
+"?caught",
+"?chosen_here",
+"?drawn_here",
+"?ends_ready",
+"?entangler",
+"?filled",
+"?gap_held",
+"?mouth_held",
+"?one_start",
+"?parts_whole",
+"?passes_by",
+"?reaches_both",
+"?reader",
+"?sharing_used",
+"?supplied",
+"?unsettled",
+"?waist_is_middle",
+"?writer"
+]
+},
+"never changes": []
 },
 "T784": {
 "S01.N1": {
@@ -10033,7 +10328,7 @@
 "S04.N1": {
 "after": [],
 "owes": [
-"?chosen_near"
+"?chosen_here"
 ],
 "shown": true,
 "sure": "",
@@ -10076,7 +10371,7 @@
 "S04.N5": {
 "after": [],
 "owes": [
-"?drawn_near"
+"?drawn_here"
 ],
 "shown": true,
 "sure": "",
@@ -10637,7 +10932,8 @@
 "S04",
 "S05",
 "S06",
-"S09"
+"S09",
+"S10"
 ],
 "owes": [],
 "shown": true,
@@ -10733,26 +11029,16 @@
 "leave"
 ]
 },
-"S12.N8": {
-"after": [],
-"owes": [],
-"shown": true,
-"sure": "estimate",
-"verdict": "holds",
-"why": [
-"into"
-]
-},
 "S13.N1": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "computed",
 "verdict": "holds",
 "why": [
-"G57",
-"S12.G2",
-"gather"
+"S12.G2"
 ]
 },
 "S13.N2": {
@@ -10770,31 +11056,31 @@
 ]
 },
 "S13.N3": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "G11",
-"G57",
 "S12.G5",
-"m",
-"gather"
+"m"
 ]
 },
 "S13.N4": {
-"after": [],
+"after": [
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "G11",
-"G57",
 "S12.G5",
-"m",
-"gather"
+"m"
 ]
 },
 "S14.N1": {
@@ -10811,16 +11097,19 @@
 },
 "S14.N2": {
 "after": [
+"S07",
+"S09",
+"S10",
+"S12",
 "S13"
 ],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "G11",
 "G13",
-"G57",
 "S00.G10",
 "S00.G11",
 "S00.G9",
@@ -10831,8 +11120,6 @@
 "S12.G4",
 "S13.G2",
 "m",
-"gather",
-"e_first",
 "e"
 ]
 },
@@ -10845,17 +11132,20 @@
 "sure": "computed",
 "verdict": "holds",
 "why": [
-"S00.G13",
-"S00.G14",
 "S05.G1",
 "S05.G2"
 ]
 },
 "S14.N4": {
-"after": [],
+"after": [
+"S06",
+"S10",
+"S11",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "READ",
 "verdict": "holds",
 "why": [
 "S00.G24",
@@ -10875,6 +11165,7 @@
 "S01",
 "S03",
 "S09",
+"S10",
 "S12"
 ],
 "owes": [],
@@ -10938,6 +11229,8 @@
 "S01",
 "S03",
 "S09",
+"S10",
+"S12",
 "S15",
 "S16"
 ],
@@ -10946,15 +11239,13 @@
 "sure": "yours",
 "verdict": "holds",
 "why": [
-"G57",
 "S01.G1",
 "S03.G1",
 "S09.G1",
 "S10.G1",
 "S12.G1",
 "S15.G1",
-"S16.G1",
-"gather"
+"S16.G1"
 ]
 },
 "S17.N2": {
@@ -10980,22 +11271,62 @@
 "S00.G26"
 ]
 },
-"end": {
-"S17.N1": [
-"?brought",
-"?one_start",
-"?reader",
-"?caught",
-"?writer",
-"?mouth_held"
+"S17.N4": {
+"after": [
+"S03",
+"S09",
+"S10",
+"S12",
+"S15",
+"S16"
 ],
-"S17.N2": [
-"?let_go"
-],
-"S17.N3": []
+"owes": [],
+"shown": true,
+"sure": "yours",
+"verdict": "holds",
+"why": [
+"S03.G2",
+"S09.G4",
+"S10.G9",
+"S12.G9",
+"S15.G2",
+"S16.G2"
+]
 },
-"never changes": [],
-"stuck": []
+"end": {
+"amounts": [
+"S04.N4"
+],
+"ends": "S06.N5",
+"things": [
+"?balanced",
+"?brought",
+"?caught",
+"?chosen_here",
+"?drawn_here",
+"?ends_ready",
+"?entangler",
+"?filled",
+"?gap_held",
+"?let_go",
+"?mouth_held",
+"?one_start",
+"?parts_whole",
+"?passes_by",
+"?reaches_both",
+"?reader",
+"?ring_held",
+"?ring_lets_by",
+"?ring_no_matter",
+"?ring_one_body",
+"?sharing_used",
+"?supplied",
+"?unsettled",
+"?waist_is_middle",
+"?writer"
+]
+},
+"never changes": []
 }
 },
 "example": {
@@ -11082,10 +11413,10 @@
 "after": [],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "deduced",
 "verdict": "holds",
 "why": [
-"G27",
+"G61",
 "b",
 "d"
 ]
@@ -11123,7 +11454,7 @@
 "S04.N1": {
 "after": [],
 "owes": [
-"?chosen_near"
+"?chosen_here"
 ],
 "shown": true,
 "sure": "",
@@ -11166,7 +11497,7 @@
 "S04.N5": {
 "after": [],
 "owes": [
-"?drawn_near"
+"?drawn_here"
 ],
 "shown": true,
 "sure": "",
@@ -11223,6 +11554,7 @@
 "sure": "READ",
 "verdict": "holds",
 "why": [
+"into",
 "b"
 ]
 },
@@ -11450,7 +11782,6 @@
 "sure": "exact",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -11459,7 +11790,7 @@
 "after": [],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "b",
@@ -11483,8 +11814,7 @@
 "S05.G2",
 "S05.G3",
 "S06.G1",
-"S07.G1",
-"into"
+"S07.G1"
 ]
 },
 "S09.N1": {
@@ -11507,7 +11837,6 @@
 "sure": "recalled",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -11592,7 +11921,6 @@
 "sure": "READ",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -11728,7 +12056,9 @@
 "S03",
 "S04",
 "S05",
-"S06"
+"S06",
+"S09",
+"S10"
 ],
 "owes": [],
 "shown": true,
@@ -11742,8 +12072,7 @@
 "S05.G2",
 "S06.G1",
 "S09.G1",
-"S10.G1",
-"into"
+"S10.G1"
 ]
 },
 "S12.N1": {
@@ -11827,16 +12156,6 @@
 "verdict": "holds",
 "why": []
 },
-"S12.N8": {
-"after": [],
-"owes": [
-"an amount: folds"
-],
-"shown": true,
-"sure": "",
-"verdict": "open",
-"why": []
-},
 "S13.N1": {
 "after": [
 "S12"
@@ -11856,9 +12175,17 @@
 "sure": "deduced",
 "verdict": "holds",
 "why": [
+"G01",
+"G03",
+"G04",
+"G44",
 "G48",
+"gather",
 "into",
-"d"
+"charge",
+"a",
+"b",
+"e"
 ]
 },
 "S13.N3": {
@@ -11904,6 +12231,9 @@
 "S14.N2": {
 "after": [
 "S07",
+"S09",
+"S10",
+"S12",
 "S13"
 ],
 "owes": [],
@@ -11935,17 +12265,20 @@
 "sure": "computed",
 "verdict": "holds",
 "why": [
-"S00.G13",
-"S00.G14",
 "S05.G1",
 "S05.G2"
 ]
 },
 "S14.N4": {
-"after": [],
+"after": [
+"S06",
+"S10",
+"S11",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "READ",
 "verdict": "holds",
 "why": [
 "S00.G24",
@@ -11964,6 +12297,8 @@
 "after": [
 "S01",
 "S03",
+"S09",
+"S10",
 "S12"
 ],
 "owes": [],
@@ -11975,8 +12310,7 @@
 "S03.G1",
 "S09.G1",
 "S10.G1",
-"S12.G1",
-"into"
+"S12.G1"
 ]
 },
 "S15.N2": {
@@ -12027,6 +12361,8 @@
 "after": [
 "S01",
 "S03",
+"S09",
+"S10",
 "S12",
 "S15",
 "S16"
@@ -12042,21 +12378,19 @@
 "S10.G1",
 "S12.G1",
 "S15.G1",
-"S16.G1",
-"into"
+"S16.G1"
 ]
 },
 "S17.N2": {
-"after": [],
+"after": [
+"S13"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "computed",
 "verdict": "holds",
 "why": [
-"G48",
-"S13.G1",
-"into",
-"d"
+"S13.G1"
 ]
 },
 "S17.N3": {
@@ -12070,23 +12404,63 @@
 "S00.G26"
 ]
 },
-"end": {
-"S17.N1": [
-"?brought",
-"?one_start",
-"?reader",
-"?caught",
-"?writer",
-"?let_out",
-"?rest_out",
-"?to_n",
-"?white_held"
+"S17.N4": {
+"after": [
+"S03",
+"S09",
+"S10",
+"S12",
+"S15",
+"S16"
 ],
-"S17.N2": [],
-"S17.N3": []
+"owes": [],
+"shown": true,
+"sure": "yours",
+"verdict": "holds",
+"why": [
+"S03.G2",
+"S09.G4",
+"S10.G9",
+"S12.G9",
+"S15.G2",
+"S16.G2"
+]
 },
-"never changes": [],
-"stuck": []
+"end": {
+"amounts": [
+"S04.N4",
+"S04.N6",
+"S05.N3",
+"S05.N5"
+],
+"ends": null,
+"things": [
+"?balanced",
+"?brought",
+"?caught",
+"?chosen_here",
+"?drawn_here",
+"?ends_ready",
+"?entangler",
+"?filled",
+"?gap_held",
+"?let_out",
+"?one_start",
+"?passes_by",
+"?reaches_both",
+"?reader",
+"?rest_out",
+"?sharing_used",
+"?stroke",
+"?supplied",
+"?throat_open",
+"?to_n",
+"?unsettled",
+"?white_held",
+"?writer"
+]
+},
+"never changes": []
 }
 },
 "light": {
@@ -12212,7 +12586,7 @@
 "S04.N1": {
 "after": [],
 "owes": [
-"?chosen_near"
+"?chosen_here"
 ],
 "shown": true,
 "sure": "",
@@ -12255,7 +12629,7 @@
 "S04.N5": {
 "after": [],
 "owes": [
-"?drawn_near"
+"?drawn_here"
 ],
 "shown": true,
 "sure": "",
@@ -12315,6 +12689,7 @@
 "sure": "READ",
 "verdict": "holds",
 "why": [
+"into",
 "b"
 ]
 },
@@ -12543,7 +12918,6 @@
 "sure": "exact",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -12552,7 +12926,7 @@
 "after": [],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "exact",
 "verdict": "holds",
 "why": [
 "b",
@@ -12576,8 +12950,7 @@
 "S05.G2",
 "S05.G3",
 "S06.G1",
-"S07.G1",
-"into"
+"S07.G1"
 ]
 },
 "S09.N1": {
@@ -12600,7 +12973,6 @@
 "sure": "recalled",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -12684,7 +13056,6 @@
 "sure": "READ",
 "verdict": "holds",
 "why": [
-"S00.G15",
 "S05.G3",
 "w"
 ]
@@ -12820,7 +13191,9 @@
 "S03",
 "S04",
 "S05",
-"S06"
+"S06",
+"S09",
+"S10"
 ],
 "owes": [],
 "shown": true,
@@ -12834,8 +13207,7 @@
 "S05.G2",
 "S06.G1",
 "S09.G1",
-"S10.G1",
-"into"
+"S10.G1"
 ]
 },
 "S12.N1": {
@@ -12918,16 +13290,6 @@
 "verdict": "holds",
 "why": []
 },
-"S12.N8": {
-"after": [],
-"owes": [],
-"shown": true,
-"sure": "estimate",
-"verdict": "holds",
-"why": [
-"charge"
-]
-},
 "S13.N1": {
 "after": [
 "S12"
@@ -12947,9 +13309,14 @@
 "sure": "deduced",
 "verdict": "holds",
 "why": [
+"G05",
+"G44",
 "G48",
+"gather",
 "into",
-"d"
+"charge",
+"a",
+"e"
 ]
 },
 "S13.N3": {
@@ -12995,6 +13362,9 @@
 "S14.N2": {
 "after": [
 "S07",
+"S09",
+"S10",
+"S12",
 "S13"
 ],
 "owes": [],
@@ -13026,17 +13396,20 @@
 "sure": "computed",
 "verdict": "holds",
 "why": [
-"S00.G13",
-"S00.G14",
 "S05.G1",
 "S05.G2"
 ]
 },
 "S14.N4": {
-"after": [],
+"after": [
+"S06",
+"S10",
+"S11",
+"S12"
+],
 "owes": [],
 "shown": true,
-"sure": "computed",
+"sure": "READ",
 "verdict": "holds",
 "why": [
 "S00.G24",
@@ -13055,6 +13428,8 @@
 "after": [
 "S01",
 "S03",
+"S09",
+"S10",
 "S12"
 ],
 "owes": [],
@@ -13066,8 +13441,7 @@
 "S03.G1",
 "S09.G1",
 "S10.G1",
-"S12.G1",
-"into"
+"S12.G1"
 ]
 },
 "S15.N2": {
@@ -13118,6 +13492,8 @@
 "after": [
 "S01",
 "S03",
+"S09",
+"S10",
 "S12",
 "S15",
 "S16"
@@ -13133,21 +13509,19 @@
 "S10.G1",
 "S12.G1",
 "S15.G1",
-"S16.G1",
-"into"
+"S16.G1"
 ]
 },
 "S17.N2": {
-"after": [],
+"after": [
+"S13"
+],
 "owes": [],
 "shown": true,
-"sure": "deduced",
+"sure": "computed",
 "verdict": "holds",
 "why": [
-"G48",
-"S13.G1",
-"into",
-"d"
+"S13.G1"
 ]
 },
 "S17.N3": {
@@ -13161,22 +13535,60 @@
 "S00.G26"
 ]
 },
-"end": {
-"S17.N1": [
-"?brought",
-"?one_start",
-"?reader",
-"?caught",
-"?writer",
-"?let_out",
-"?to_n",
-"?white_held"
+"S17.N4": {
+"after": [
+"S03",
+"S09",
+"S10",
+"S12",
+"S15",
+"S16"
 ],
-"S17.N2": [],
-"S17.N3": []
+"owes": [],
+"shown": true,
+"sure": "yours",
+"verdict": "holds",
+"why": [
+"S03.G2",
+"S09.G4",
+"S10.G9",
+"S12.G9",
+"S15.G2",
+"S16.G2"
+]
 },
-"never changes": [],
-"stuck": []
+"end": {
+"amounts": [
+"S04.N4",
+"S04.N6"
+],
+"ends": "S03.N6",
+"things": [
+"?brought",
+"?caught",
+"?chosen_here",
+"?drawn_here",
+"?ends_ready",
+"?entangler",
+"?filled",
+"?gap_held",
+"?let_out",
+"?one_start",
+"?passes_by",
+"?pays_light",
+"?reaches_both",
+"?reader",
+"?sharing_used",
+"?stroke",
+"?supplied",
+"?to_n",
+"?unsettled",
+"?white_held",
+"?writer"
+]
+},
+"never changes": []
 }
-}
+},
+"of": "24ff54ab31cdd46895b510310bad8d29"
 }

@@ -222,8 +222,10 @@ open questions, the bulk's map out to its edges).**
 - **Position n is realized here (859 to 861).** No distance has to be crossed first (126, 127). You name the law: the
   one that describes a superposition. The hole's glow is no witness to it, for it is part of the corridor. First sums,
   to be worked when we go through the questions (858).
-- **The chain as one statement (829).** Sixteen steps, 87 joints: 59 hold, none clashes, 28 are open. Only 11 of the 59
-  rest on an amount that has been worked. The five other shapes clash at 3 to 6 joints (`STATEMENT-829.md`). What is
+- **The chain as one statement (829).** Sixteen steps, 87 joints: 60 hold, none clashes, 27 are
+  open. Only 11 of the 60 rest on an amount that has been worked. Each step waits for all that it needs, so the end
+  takes 23 things that nobody has and two amounts that nobody has measured. Six other languages agree at every joint
+  (`LANGUAGES-829.md`). The five other shapes clash at 3 to 6 joints (`STATEMENT-829.md`). What is
   open is eleven questions, in the order of the trip (`QUESTIONS-828.md`).
 - **The bulk's map (838 to 840, 845 to 848, 851, 852, 856).** Out to its two edges. Summit or slope is one scale, how
   alike our plane's two sides are; the one hole needs 0.48, 0.67 or 0.91 of it, by the planes' distance. A universe is

@@ -558,7 +558,7 @@ state isn't shown.]*
 *[Items 828 to 861 (`RING-828.md`, `ONEHOLE-834.md`, `FLIP-841.md`, `EDGE-850.md`, `STATEMENT-829.md` and their
 checks): M says what sits in the middle: a hole, and it is the README itself. Both planes run into it, its own lines
 hold it, and in one instant its signs flip and it is let go. Only this shape goes through the chain without a clash,
-with 28 joints open. Its lines would empty it in less than a blink, and only a quick write keeps it full. The place of
+with 27 joints open. Its lines would empty it in less than a blink, and only a quick write keeps it full. The place of
 the flip owes 4 E below nought, and no known law pays.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking

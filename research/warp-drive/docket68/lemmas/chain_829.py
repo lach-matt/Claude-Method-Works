@@ -1,26 +1,30 @@
 #!/usr/bin/env python3
 """chain_829.py -- the warp chain as one statement, checked by machine (item 829).  The statement is warp_chain.json.
-Second edition: with its second reader's changes and what was checked since (the glow, the letting go, M 842 to 850).
+Third edition.  A step comes about only if all that it needs is met; if not, the trip ends there.  So the END is reached
+only if every need of every step is met: no step can be skipped.
 
 This program knows nothing about the chain but what that file says.  It
   --numbers    works the numbers out by running the record's own scripts (read only) and looks up every quoted number on
                its page, word for word; writes numbers_829.json, which the rest reads
   --run        (a) runs each shape at both ends of the bulk's depth, for the body and for the register's example README
   --check      (b) checks every joint with Z3, for every depth at once: does NEED follow from the start, the changes
-               before it, the facts and the shape?  holds / clash / open.  Writes joints_829.tsv
+               before it, the facts and the shape?  holds / clash / open.  Then the trip as a whole: where it ends, or
+               all that has to be there.  And apart from all that, the tests that stand beside a step (a law that we put
+               in by hand: does it bear what is asked?), at each end of the depth.  Writes joints_829.tsv
                --check M830 M830f: these shapes only; --check example, light, between: other sizes, another carrier
   --letters    (c) which settings of the letters meet everything that is shown, if every missing thing were there; if
                none, the smallest sets that can't be met together
   --words      (d) the whole statement in plain sentences
   --selftest   (e) is it sound: no set of facts contradicts itself; Z3's verdicts against plain arithmetic; what never
                changes doesn't; known clashes are found
-  --mutants    (e) every condition and every number turned wrong: who notices?  One kind at a time, each under a minute:
+  --mutants    (e) every condition and every number made wrong: who notices?  One kind at a time, each under a minute:
                --mutants needs, facts, changes, numbers.  It needs --check first
 Words.  holds: NEED follows, and is no surer than the weakest fact it leans on (the least sure of a smallest set of
 facts that will do, sure ones taken first).  clash: NEED can't be met; a smallest set that clashes is named.  open:
-neither; then the ?things that would close it are named, or the letters it hangs on.  Steps before a joint are taken as
-gone through (else all would hang on S01); what the whole owes is in --check's last lines.  It sees whether the steps fit
-as written.  It can't see a step or a debt that nobody wrote down, nor how good a page is that a number was read from.
+neither; then the ?things that would close it are named, or the letters it hangs on.  A joint is asked by itself: the
+steps before it are taken as gone through (else all would hang on S01), so each clash is counted once, where it is.  What
+the whole owes is in --check's last lines.  It sees whether the steps fit as written.
+It can't see a step or a debt that nobody wrote down, nor how good a page is that a number was read from.
 exact: the logic, on the statement as written.  Not more: an estimate in the file stays one (M 441).
 Its file and what it writes lie beside it, or in data/ beside it.  The record's pages are found from its own place, or
 by the variable DOCKET68.  Needs z3 (pip z3-solver), numpy, scipy.
@@ -28,6 +32,7 @@ Closed here: how shares are found or read, coupled sides, quiet light.
 """
 import ast
 import functools
+import hashlib
 import importlib
 import json
 import math
@@ -231,7 +236,8 @@ class Plain:
 
 
 class Run:
-    """one shape at one size and depth, in numbers; `lack`: ?things that aren't there; `other`: amounts set by hand"""
+    """one shape at one size and depth, in numbers; `lack`: ?things that aren't there; `other`: amounts set by hand.
+    at: the state before each step if all steps before went through; ends: the first need that isn't met, or None"""
 
     def __init__(self, chain, num, letters, bits, depth, lack=(), other=None):
         Q = chain["quantities"]
@@ -253,12 +259,11 @@ class Run:
                 raise SystemExit("these hang on one another: %s" % sorted(todo))
             for k in ready:
                 x[k] = say(str(todo.pop(k)))
-        self.at, self.went = [], {}
+        self.at, self.ends = [], None
         for s in chain["steps"]:
             self.at.append(dict(x))
-            self.went.update({(s["id"], g["if"]): say(g["if"]) for g in s["change"] if g.get("if")})
-            new = {g["set"]: say(g["to"]) for g in s["change"] if not g.get("if") or say(g["if"])}
-            x.update(new)
+            self.ends = self.ends or next((n["id"] for n in s["need"] if not say(n["expr"])), None)
+            x.update({g["set"]: say(g["to"]) for g in s["change"]})
         self.at.append(dict(x))
         self.false = [f["id"] for f in chain["given"]["facts"] if not Plain(self.at[0])(f["expr"])]
 
@@ -279,9 +284,10 @@ class Item:
 class Statement:
     """the chain for one shape and one size, as facts over x(0), x(1) ... x(K)"""
 
-    def __init__(self, chain, num, bits, letters, depth=None, wrong=None, gone=None):
+    def __init__(self, chain, num, bits, letters, depth=None, wrong=None):
         import z3
-        self.runs = self.examples(chain, num, bits, letters, wrong or {}) if "a" in letters and type(bits) is str else []
+        self.runs = self.examples(chain, num, bits, letters, wrong or {}, (depth,) if depth else (
+            "depth_lo", "depth_hi")) if "a" in letters and type(bits) is str else []
         self.z, self.c, self.num, self.wrong = z3, chain, dict(num), wrong or {}
         if self.wrong.get("number"):
             k, f = self.wrong["number"]
@@ -298,22 +304,22 @@ class Statement:
         for i in self.items:
             self.settle(i)
         self.now = {k: 0 for k in self.state}                                  # which version of a quantity is current
-        self.at, self.stuck, self.gone, self.new, self.told = [], [], [], [], gone
+        self.at, self.new = [], []
         for s in chain["steps"]:
             self.at.append(dict(self.now))                                                  # the state before this step
             self.step(s)
         self.at.append(dict(self.now))
 
-    def examples(self, chain, num, bits, letters, wrong):
+    def examples(self, chain, num, bits, letters, wrong, depths):
         """the same shape in numbers: all ?things there, at both depths; one ?thing missing; amounts otherwise"""
         if wrong and not any(n["id"] == wrong.get("id") for s in chain["steps"] for n in s["need"]):
             return []
         things = [k for k, q in chain["quantities"].items() if q["group"] == "thing"]
-        out = [Run(chain, num, letters, bits, d) for d in ("depth_lo", "depth_hi")]
-        for d in ("depth_lo", "depth_hi"):
+        out = [Run(chain, num, letters, bits, d) for d in depths]
+        for d in depths:
             out += [Run(chain, num, letters, bits, d, other={k: v}) for k, v in
                     (("leak", "1"), ("alike", "0"), ("thick", "thick_hi"), ("rim", "0"), ("rim", "1"), ("life", "1e60"))]
-        out += [Run(chain, num, letters, bits, "depth_lo", lack=(x,)) for x in things]
+        out += [Run(chain, num, letters, bits, depths[0], lack=(x,)) for x in things]
         return [x for x in out if not x.false]
 
     def turned(self, cond):
@@ -396,28 +402,15 @@ class Statement:
         return out
 
     def step(self, s):
-        """CHANGE as facts: the new value is `to` if `if`, else what it was; all from the values before the step"""
-        z, before, conds, new = self.z, dict(self.now), {}, []
+        """CHANGE as facts, the step taken as gone through; all new values from those before the step"""
+        before, new = dict(self.now), []
         for g in s["change"]:
-            to = g["to"] if g["id"] != self.wrong.get("id") else "(%s) + 1" % g["to"]
-            t = self.term(to, before)
-            if g.get("if"):
-                conds[g["if"]] = cond = self.term(g["if"], before)
-                t = z.If(cond, t, self.v(g["set"], before))
-            new.append((g, t))
+            new.append((g, self.term(g["to"] if g["id"] != self.wrong.get("id") else "(%s) + 1" % g["to"], before)))
         for g, t in new:
             self.now[g["set"]] = before[g["set"]] + 1
             self.new.append((self.v(g["set"]), t))
-            self.items.append(self.settle(Item(g["id"], self.v(g["set"]) == t, g["status"], "change")))
-        for said, cond in conds.items():
-            i = self.settle(Item("supposing " + s["id"], cond, "exact", "sup"))
-            seen = any(x.went[s["id"], said] for x in self.runs) or (self.told and (s["id"], said) in self.told)
-            if seen or self.told is None and self.smallest([i.term], i.vars, [
-                    x for x in self.items if x.kind != "sup"]) is None:
-                self.items.append(i)
-                self.gone.append((s["id"], said))
-            else:                                                         # by the facts it can't: then it doesn't happen
-                self.stuck.append(s["id"])
+            sure = g["status"] if g["status"] == "none" else self.weakest(g["status"], g["to"])     # as for a fact
+            self.items.append(self.settle(Item(g["id"], self.v(g["set"]) == t, sure, "change")))
 
     # -------------------------------------------------------------------------------------------------- asking
     def sat(self, terms, ms=400):
@@ -461,7 +454,7 @@ class Statement:
                 break
         if keep is None:
             return None
-        rank = lambda i: (i.kind == "thing", i.kind == "sup" or i.sure == "none", i.kind in ("fact", "change"),
+        rank = lambda i: (i.kind == "thing", i.sure == "none", i.kind in ("fact", "change"),
                           SURE.index(i.sure))
         keep.sort(key=rank, reverse=True)
         lump = len(keep) // 2
@@ -490,10 +483,9 @@ class Statement:
         return [i.id for i in mine if i not in core]
 
     def before(self, k):
-        """what may be used at step k: facts, letters, changes of earlier steps, and that those went through"""
+        """what may be used at step k: facts, letters, and the changes of earlier steps"""
         early = {g["id"] for s in self.c["steps"][:k] for g in s["change"]}
-        return [i for i in self.items if (i.kind != "change" or i.id in early)
-                and (i.kind != "sup" or int(i.id[-2:]) < k)]
+        return [i for i in self.items if i.kind != "change" or i.id in early]
 
     def granted(self):
         return [self.settle(Item("?" + n, self.v(n), "none", "thing")) for n in sorted(self.things)]
@@ -503,8 +495,7 @@ class Statement:
         z, raw = self.z, self.term(self.turned(need), self.at[k])
         goal = self.settle(Item(need["id"], raw, "exact", "need"))
         no, yes, items = [z.simplify(z.Not(goal.term))], [goal.term], self.before(k)
-        steps = [g for g in self.gone if int(g[0][1:]) < k]
-        seen = {x.need(k, self.turned(need)) for x in self.runs if all(x.went[s] for s in steps)}
+        seen = {x.need(k, self.turned(need)) for x in self.runs}
         for verdict, target, said in (("holds", no, z.Not(raw)), ("clash", yes, raw)):
             if (verdict == "clash") in seen:                                      # an example in numbers says otherwise
                 continue
@@ -522,20 +513,17 @@ class Statement:
         return dict(verdict="open", sure="", why=[], owes=["an amount: " + ", ".join(loose)], after=[], shown=shown)
 
     def lean(self, core, need, said):
-        """how sure, what it leans on, and after which steps without a known law"""
+        """how sure, what it leans on, and after which steps (of those it isn't said again how sure they are)"""
         letters = self.letters_of(core, said)
-        sure = [i.sure for i in core if i.kind != "sup" and not (i.kind == "change" and i.sure == "none")
-                and i.id != "range of depth"]
+        sure = [i.sure for i in core if not (i.kind == "change" and i.sure == "none") and i.id != "range of depth"]
         sure += [i.sure for i in self.items if i.kind == "letter" and i.id in letters]
-        after = {i.id[:3] for i in core if i.kind == "change" and i.sure == "none"}
-        after |= {i.id[-3:] for i in core if i.kind == "sup"}
+        after = {i.id[:3] for i in core if i.kind == "change"} - {self.c["steps"][0]["id"]}
         return dict(sure=self.weakest(max(sure, key=SURE.index, default="exact"), need["expr"]), after=sorted(after),
                     why=sorted(i.id for i in core if i.kind in ("fact", "change")) + letters)
 
     def keeps(self):
-        """what never changes, step by step, with no step taken as gone through; where it breaks"""
-        z, bad = self.z, []
-        items = [i for i in self.items if i.kind != "sup"]
+        """what never changes, step by step; where it breaks"""
+        z, bad, items = self.z, [], self.items
         for inv in self.c["invariants"]:
             wrong = inv["id"] == self.wrong.get("id")
             for k in range(len(self.c["steps"])):
@@ -550,15 +538,14 @@ class Statement:
                     bad.append("%s at %s" % (inv["id"], self.c["steps"][k]["id"]))
         return bad
 
-    def whole(self):
-        """nothing taken as gone through: the ?things that must be there for each part of the END to follow, or None"""
-        k, out = len(self.c["steps"]) - 1, {}
-        items = [i for i in self.items if i.kind != "sup"] + self.granted()
-        for need in self.c["steps"][k]["need"]:
-            goal = self.settle(Item(need["id"], self.term(self.turned(need), self.at[k]), "exact", "need"))
-            core = self.smallest([self.z.Not(goal.term)], goal.vars, items)
-            out[need["id"]] = None if core is None else [i.id for i in core if i.kind == "thing"]
-        return out
+
+def whole(chain, got):
+    """the trip as a whole.  A step comes about only if all its needs are met.  So the END is reached only if every joint
+    is met: the ?things that this takes, the joints that hang on an amount, and the first joint that can't be met"""
+    ids = [n["id"] for s in chain["steps"] for n in s["need"]]
+    owes = [(i, o) for i in ids for o in got[i]["owes"]]
+    return dict(things=sorted({o for _, o in owes if o[0] == "?"}), amounts=[i for i, o in owes if o[0] != "?"],
+                ends=next((i for i in ids if got[i]["verdict"] == "clash"), None))
 
 
 # ------------------------------------------------------------------------------------- what the letters may be
@@ -676,12 +663,26 @@ def show_run(chain, num):
             print("         " + ", ".join("%s %s" % (k, g(x[k]) if g(x[k]) == g(y[k]) else g(x[k]) + "; " + g(y[k]))
                                           for k in want if x[k] is not None))
             sec = [z.at[0]["T"] * z.at[0]["size"] / z.x["light"] for z in two]
+            ends = [z.ends for z in two]
             print("         the write lasts %.2g; %.2g s;  energy to bring %.6g; %.6g E" % (
                 *sec, *(z.at[0]["supply"] for z in two)))
             no = [[n["id"] for k, t in enumerate(chain["steps"]) for n in t["need"] if not z.need(k, n["expr"])]
                   for z in two]
-            print("         not met though every ?thing were there: %s%s" % (
-                ", ".join(no[0]) or "none", "" if no[0] == no[1] else ";  largest: " + (", ".join(no[1]) or "none")))
+            print("         not met though every ?thing were there: %s%s.  The trip ends at %s" % (
+                ", ".join(no[0]) or "none", "" if no[0] == no[1] else ";  largest: " + (", ".join(no[1]) or "none"),
+                "; ".join(e[:3] if e else "the END" for e in ends)))
+
+
+def beside(chain, num, letters_, wrong=None):
+    """the tests beside the steps: would one law that we put in by hand bear what a need asks?  At each end of the depth
+    by itself.  No joint counts them, and no trip ends on them"""
+    out = {}
+    for d, name in (("depth_lo", "smallest"), ("depth_hi", "largest")):
+        st = Statement(chain, num, "bits_body", letters_, d, wrong)
+        for k, s in enumerate(chain["steps"]):
+            for t in s.get("test", ()):
+                out.setdefault(t["id"], {})[name] = st.judge(t, k)
+    return out
 
 
 def results(chain, num, bits, shapes, change=None):
@@ -690,16 +691,17 @@ def results(chain, num, bits, shapes, change=None):
         t = time.time()
         st = Statement(chain, num, bits, {**chain["shapes"][name]["set"], **(change or {})})
         got = {n["id"]: st.judge(n, k) for k, s in enumerate(chain["steps"]) for n in s["need"]}
+        got["end"] = whole(chain, got)
         got["never changes"] = st.keeps()
-        got["end"] = st.whole()
-        got["stuck"] = st.stuck
+        if name == MAIN and bits == "bits_body" and not change:
+            got["tests"] = beside(chain, num, chain["shapes"][name]["set"])
         out[name] = got
         n = {v: sum(x["verdict"] == v for k, x in got.items() if "." in k) for v in ("holds", "clash", "open")}
         print("%-6s %-9s holds %d, clash %d, open %d;  not shown either way %d;  breaks a sum that never changes: %s;"
-              "  can't go through: %s  (%.0f s)" % (
+              "  the trip ends at: %s  (%.0f s)" % (
                   name, bits[5:] if isinstance(bits, str) else "between", n["holds"], n["clash"], n["open"],
                   sum(not x["shown"] for k, x in got.items() if "." in k), got["never changes"] or "none",
-                  ", ".join(st.stuck) or "-", time.time() - t), flush=True)
+                  got["end"]["ends"] or "END, if all is there", time.time() - t), flush=True)
     return out
 
 
@@ -711,12 +713,18 @@ def cell(r):
     return "open: " + " ".join(r["owes"])
 
 
+def mark():
+    with open(os.path.join(DATA, "warp_chain.json"), "rb") as f:
+        return hashlib.md5(f.read()).hexdigest()
+
+
 def keep_results(bits, new):
-    path = os.path.join(DATA, "joints_829.json")
+    path, of = os.path.join(DATA, "joints_829.json"), mark()
     old = {}
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
             old = json.load(f)
+    old = old if old.get("of") == of else {"of": of}                                    # of another edition: thrown away
     old.setdefault(bits, {}).update(new)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(old, f, indent=0, sort_keys=True)
@@ -759,10 +767,14 @@ def show_check(chain, num, args):
         print("\n%s, the clashes:" % name)
         for id_ in (k for k, v in x.items() if "." in k and v["verdict"] == "clash"):
             print("  %-7s %s" % (id_, cell(x[id_])))
-        asks = {y: None for k, v in x.items() if "." in k and v["verdict"] == "open" for y in v["owes"]}
-        print("  what the whole asks for (%d): %s" % (len(asks), ", ".join(asks)))
-        print("  of these the list needs to get to the copy: %s" % "; ".join(
-            "%s: %s" % (k, "can't follow" if v is None else " ".join(v) or "nothing more") for k, v in x["end"].items()))
+        e = x["end"]
+        print("  the END %s %d ?things: %s; and the amounts of %s as asked" % (
+            "is reached only with" if e["ends"] is None else "is never reached, for %s can't be met.  It would ask for" %
+            e["ends"], len(e["things"]), " ".join(e["things"]), ", ".join(e["amounts"]) or "nothing"))
+        for id_, at in x.get("tests", {}).items():
+            said = {"holds": "yes", "clash": "no, too weak", "open": "it may"}
+            print("  a test beside the step, counted nowhere: %s.  %s" % (id_, "; ".join(
+                "%s depth: %s (%s)" % (d, said[v["verdict"]], cell(v)) for d, v in at.items())))
         if kind != "body" and name in all_.get("body", {}):
             b = all_["body"][name]
             new = [k for k in x if "." in k and (b[k]["verdict"], b[k]["owes"]) != (x[k]["verdict"], x[k]["owes"])]
@@ -815,7 +827,10 @@ def selftest(chain, num):
     ids += [x["id"] for x in chain["given"]["facts"] + chain["invariants"]]
     known = set(chain["quantities"]) | set(num)
     used = [x["expr"] for s in chain["steps"] for x in s["need"]] + [x["expr"] for x in chain["given"]["facts"]]
-    used += [y for s in chain["steps"] for x in s["change"] for y in (x["to"], x.get("if", "0"))]
+    used += [x["to"] for s in chain["steps"] for x in s["change"]]
+    used += [x["expr"] for s in chain["steps"] for x in s.get("test", ())]
+    test("a step hangs on its needs and on nothing else", not any(set(x) - {"id", "set", "to", "status", "words"}
+                                                                 for s in chain["steps"] for x in s["change"]))
     test("one list", len(ids) == len(set(ids)) and not set().union(*map(names, used)) - known - {"yes", "no"}, "%d ids, "
          "every condition speaks only of the %d quantities and %d numbers of the list" % (
              len(ids), len(chain["quantities"]), len(num)))
@@ -853,7 +868,7 @@ def selftest(chain, num):
         for i, step in enumerate(chain["steps"]):
             for n in step["need"]:
                 r = joints.setdefault(k, {})[n["id"]] = s.judge(n, i)
-                seen = {v.need(i, n["expr"]) for v in s.runs if all(v.went[y] for y in s.gone if int(y[0][1:]) < i)}
+                seen = {v.need(i, n["expr"]) for v in s.runs}
                 if {"holds": seen != {True}, "clash": seen != {False}, "open": seen != {True, False}}[r["verdict"]]:
                     wrong.append("%s %s" % (k, n["id"]))
     test("Z3 and plain arithmetic agree on every joint of two shapes", not wrong,
@@ -878,11 +893,38 @@ def selftest(chain, num):
          ", ".join(" ".join(w) for w in want))
     near = Statement(chain, num, "bits_body", {**chain["shapes"]["M830f"]["set"], "d": "1"})
     test("a stroke with the planes near leaves a tube for good", near.judge(*where["S13.N2"])["verdict"] == "clash")
-    whole, asked = st["M830"].whole(), "reader writer let_out to_n white_held rest_out caught brought one_start"
-    test("with every ?thing there the END follows for M's own shape", None not in whole.values())
-    test("and the copy hangs on all that has to happen to what arrives", {"?" + x for x in asked.split()} == set(
-        whole["S17.N1"]), " ".join(whole["S17.N1"]))
-    test("and for a tube without a ring it can't", st["T781"].whole()["S17.N2"] is None)
+    far = Statement(chain, num, "bits_body", {**chain["shapes"]["M830f"]["set"], "d": "K_into"})
+    test("and with the planes at the window's far edge it doesn't", far.judge(*where["S13.N2"])["verdict"] == "holds")
+    ref, mine = whole(chain, joints["M830"]), chain["shapes"]["M830"]["set"]
+    trip = lambda d="depth_lo", **x: Run(chain, num, x.pop("set", mine), "bits_body", d, **x)
+    full, owed = trip(), [x[1:] for x in ref["things"]]
+    test("with every ?thing there the END is reached in M's own shape, at both ends of the depth", ref["ends"] is None
+         and all(x.ends is None and all(x.need(17, n["expr"]) for n in chain["steps"][17]["need"]) for x in (
+             full, trip("depth_hi"))), "and with the amounts of %s as asked" % " and ".join(ref["amounts"]))
+    short = [x for x in owed if trip(lack=(x,)).ends is None]
+    test("and with any one of them missing it isn't", not short, " ".join(short) or "%d ?things, one after the other" %
+         len(owed))
+    more = [k for k, q in chain["quantities"].items() if q["group"] == "thing" and k not in owed]
+    test("of all others none is asked for", trip(lack=more).ends is None, "%d left out at once" % len(more))
+    lists = [k for k, q in chain["quantities"].items() if q["unit"] == "list" and k != "object"]
+    stands = [[k for k in lists if x.get(k, 0) > 0] for x in full.at]
+    test("the README is never at two places", all(len(x) <= 1 for x in stands) and stands[-1] == ["copy"] and all(
+        stands[2:]), " ".join(x[0] if x else "-" for x in stands[1:]))
+    way = ["S01.G1", "S03.G1", "S09.G1", "S10.G1", "S12.G1", "S15.G1", "S16.G1"]
+    deaf = [g for g in way if Statement(chain, num, "bits_body", mine, wrong=dict(id=g)).judge(*where["S17.N1"])[
+        "verdict"] != "clash"]
+    test("the copy is what arrived: a list changed on any part of the way changes the copy", not deaf, " ".join(deaf))
+    off = []
+    for b, d in (("0.6", "0.5"), ("0.6", "K_into"), ("1", "0.5"), ("1", "K_into")):
+        s = Statement(chain, num, "bits_body", {**mine, "b": b, "d": d})
+        off += ["%s at b = %s, D = %s" % (i, b, d) for i in where if s.judge(*where[i])["verdict"] != joints["M830"][i][
+            "verdict"]]
+    test("M's shape stands inside what was worked: every joint reads the same at the window's four corners", not off,
+         ", ".join(off) or "b 0.6 to 1, D 0.5 to 1.65")
+    said = {k: [v[d]["verdict"] for d in ("smallest", "largest")] for k, v in beside(chain, num, mine).items()}
+    test("the test beside S12: the one law found may bear 850 at the smallest depth, and is too weak at the largest",
+         said == {"S12.T1": ["open", "clash"]}, str(said["S12.T1"]))
+    test("a tube without a ring never gets to the END", trip(set=chain["shapes"]["T781"]["set"]).ends is not None)
     return len(bad)
 
 
@@ -895,12 +937,10 @@ def mutants(chain, num, which):
     with open(os.path.join(DATA, "joints_829.json"), encoding="utf-8") as f:
         base = json.load(f)["body"]
     where = {n["id"]: (n, i) for i, s in enumerate(chain["steps"]) for n in s["need"]}
-    gone, deaf, n = {}, [], 0
+    deaf, n = [], 0
 
     def built(shape, wrong):
-        if shape not in gone:
-            gone[shape] = Statement(chain, num, "bits_body", chain["shapes"][shape]["set"]).gone
-        return Statement(chain, num, "bits_body", chain["shapes"][shape]["set"], wrong=dict(id=wrong), gone=gone[shape])
+        return Statement(chain, num, "bits_body", chain["shapes"][shape]["set"], wrong=dict(id=wrong))
     if which == "needs":                                    # a need turned wrong leaves the rest of the statement alone
         st = Statement(chain, num, "bits_body", chain["shapes"][MAIN]["set"])
         for id_, (need, i) in where.items():
@@ -924,6 +964,10 @@ def mutants(chain, num, which):
                 heard = any(differs(st.judge(*where[k]), base[s][k]) for k in [x[2] for x in plain if x[1] == s][:3])
                 if heard:
                     break
+            test = [(k, d) for k, x in base[MAIN]["tests"].items() for d, v in x.items() if id_ in v["why"]]
+            if not heard and test:                                                # or a test that stands beside a step
+                now = beside(chain, num, chain["shapes"][MAIN]["set"], dict(id=id_))
+                heard = any(differs(now[k][d], base[MAIN]["tests"][k][d]) for k, d in test)
             if not heard and which == "changes":                                  # or a sum that never changes
                 heard = bool(built(MAIN, id_).keeps())
             if not heard:

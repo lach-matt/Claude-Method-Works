@@ -1,0 +1,871 @@
+shape	joint	step	words	read off	Z3	owes	order	algebra	geometry	information	statistics	Lean	own sums	differ	other ?things named
+M830	S01.N3	The sharing, then the read	First of all the two positions are entangled: a machine does it, through something that reaches both.	yes	open	?entangler ?reaches_both	open	open	silent	silent	open	open	0		
+M830	S01.N1	The sharing, then the read	The object is there, whole, and hasn't been read before.		holds		holds	holds	holds	holds	holds	holds	6		
+M830	S01.N2	The sharing, then the read	Something reads a whole body at one instant.	yes	open	?reader	open	open	silent	silent	open	open	0		
+M830	S02.N1	The energy	There is enough for the README, for what stands beside it in the middle, for the rings, and for what the write brings along and the hole glows away again, 0.47 of E.		open	?supplied	open	open	open	silent	open	open	5		
+M830	S02.N2	The energy	README and hole together are one E, not two.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S03.N1	Written onto what crosses	The list is there, whole.		holds		holds	holds	holds	holds	holds	holds	6		
+M830	S03.N2	Written onto what crosses	Something turns the list into what crosses.	yes	open	?writer	open	open	silent	silent	open	open	0		
+M830	S03.N3	Written onto what crosses	What it is written in has no rest mass anywhere near the corridor.		holds		silent	silent	holds	silent	holds	holds	3		
+M830	S03.N4	Written onto what crosses	Both signs of charge stay in balance to a few tens at every moment.	yes	open	?balanced	open	open	silent	silent	open	open	0		
+M830	S03.N5	Written onto what crosses	The list stays unsettled until it is at n.	yes	open	?unsettled	open	open	silent	silent	open	open	0		
+M830	S03.N6	Written onto what crosses	It isn't light: light never crosses. It behaves as light would.	yes	holds		holds	holds	silent	silent	holds	holds	0		
+M830	S04.N1	The plane beside ours	The plane beside ours is the one that was chosen.		open	?chosen_here	open	open	open	silent	open	open	5		
+M830	S04.N2	The plane beside ours	Something rests the two planes apart, and the bulk between them unbent.	yes	open	?gap_held	open	open	silent	silent	open	open	0		
+M830	S04.N3	The plane beside ours	So near that measured gravity doesn't notice.		holds		silent	silent	holds	silent	holds	holds	3		
+M830	S04.N4	The plane beside ours	Our dark energy comes out right with a plane so near: only if their own leak is as strong as ours, to 2; 1 in 10,000 in its mean, and to 1e-11; 1e-14 in its swing. (The fields are common to all, the leak isn't.)		open	an amount: leak	silent	silent	open	silent	open	silent	2		
+M830	S04.N5	The plane beside ours	It is near only here, and only while the corridor is there (126).		open	?drawn_here	open	open	open	silent	open	open	5		
+M830	S04.N6	The plane beside ours	Our own plane's two sides are alike enough to let one hole stand on both planes for a write: about half alike at the least, 0.48 if the planes lie 0.5 apart, 0.91 at 1.6 (between them: assumed).		open	an amount: alike	silent	silent	open	silent	open	silent	2		
+M830	S05.N1	Both ends made ready	Nothing has crossed yet, so nothing of ours can have put it there.		holds		holds	holds	holds	holds	holds	holds	6		
+M830	S05.N2	Both ends made ready	One act lays poles, ring and pressing weight ready on both planes.	yes	open	?ends_ready	open	open	silent	silent	open	open	0		
+M830	S05.N3	Both ends made ready	Lines come whole: there is at least one.		holds		silent	silent	holds	holds	holds	holds	4		
+M830	S05.N4	Both ends made ready	The lines are too weak to snap, and strong enough to hold a tube if there is one.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S05.N5	Both ends made ready	Our plane is thin beside the way through, as every page takes it.		holds		silent	silent	holds	silent	holds	holds	3		
+M830	S05.N6	Both ends made ready	The bulk is filled as 676 has it.	yes	open	?filled	open	open	silent	silent	open	open	0		
+M830	S06.N1	The opening	The planes rest at a distance at which the opening of a tube was run.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+M830	S06.N2	The opening	As many poles lie here as there, of opposite signs.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S06.N3	The opening	The middle is empty when the planes are pressed there.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S06.N4	The opening	What lies ready holds the empty tube that has just opened: planes at just its distance, or a ring of just the weight.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+M830	S06.N5	The opening	It opens at its full size, at one stroke: known laws let a face start from a point, full a clock later.		open	?stroke	open	open	open	silent	open	open	5		
+M830	S06.N6	The opening	For a tube: walls that meet part whole and join round the rim.	yes	holds		holds	holds	silent	silent	holds	holds	0		
+M830	S06.N7	The opening	For one hole on both planes: something brings E together there at one stroke.	yes	open	?stroke	open	open	silent	silent	open	open	0		
+M830	S06.N8	The opening	The sharing comes first, and what is shared opens the corridor and holds it.		open	?sharing_used	open	open	open	open	open	open	6		
+M830	S07.N1	The middle	If a weight is to stand in the middle of a tube, something brings it to the exact centre.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+M830	S07.N2	The middle	A tube is wide enough for what comes to weigh in its middle.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+M830	S07.N3	The middle	The thing in the middle is a hole: gravity itself.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S07.N4	The middle	And it is the README itself, no second thing.	yes	holds		holds	holds	silent	silent	holds	holds	0		
+M830	S08.N1	The hold	This shape has been shown to stand in the round.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S08.N2	The hold	Nothing pushes it off sideways. (Nothing holds it there either: its glow shoves the one hole 2e4; 7e5 of its radii during the write, 1e-13; 1e-10 m, and the lines go along with it.)		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S08.N3	The hold	Something keeps the ring in its place.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S08.N4	The hold	Something keeps a weight in the middle of a tube.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S08.N5	The hold	The ring isn't matter: what centres the tube is part of the corridor, and no mass is.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S08.N6	The hold	A hole with both planes in it stays round when dented: with 0 to 5 lobes nothing falls, if the planes rest 0.5 to 2 of its radii apart.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S08.N7	The hold	What stands there is the shape that was worked: these planes, these lines, this weight, this width.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S09.N1	The way in	The README finds the mouth. On the lines the aim follows by itself, for they end on the hole and go along with it. A tube's mouth, or light, has to be aimed.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+M830	S09.N2	The way in	The ring doesn't stop the README.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S09.N3	The way in	If the README is gathered in a hole in the middle of a tube, something carries it off our plane to that hole, and from there to theirs: neither plane touches it.	yes	holds		holds	holds	silent	silent	holds	holds	0		
+M830	S10.N1	The write	The corridor is open and has kept its size.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S10.N2	The write	All of it stands for the whole write.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S10.N3	The write	A second hole doesn't glow away before the end.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S10.N4	The write	The pull keeps to one part in a hundred.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S10.N5	The write	What passes at one moment doesn't burst the tube.	yes	holds		holds	holds	holds	holds	holds	holds	0		
+M830	S10.N6	The write	If it gathers bit by bit, something keeps in the middle what is there so far. (A hole of E that is there already keeps it.)	yes	holds		holds	holds	silent	silent	holds	holds	0		
+M830	S10.N7	The write	And there is room for its bits: a hole with a share u of the energy holds only u to the 3/2 of the bits. (A hole of E holds just all.)	yes	holds		holds	holds	silent	silent	holds	holds	0		
+M830	S10.N8	The write	A tube still stands when all of E is in its middle, planes and lines as they were.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+M830	S10.N9	The write	The README is one whole at every moment, not a part here and a part there.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+M830	S10.N10	The write	The hole keeps its size during the write: what the README's own stream brings is just what the hole glows out, 0.47 of E. Only one quick write does that; every slower one has to be fed by others, with 1e6; 1e3 E if it takes a second.		holds		silent	holds	silent	silent	holds	holds	3		
+M830	S11.N1	The flip	The flip lasts one instant. The write keeps its own length.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S11.N2	The flip	What flips is a hole, and holds its own bits: so all of E, at one stroke. Of P parts, each a hole, each has room for one over root P of its bits.		holds		holds	holds	holds	holds	holds	holds	6		
+M830	S11.N3	The flip	The sign's turn: it goes in with our signs, and the middle turns them over. This costs nothing.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S11.N4	The flip	A bundle's turn: if the carrier travels as a bundle, as light would, and goes through the middle, something pays 4 E below nought. Charge on the lines has no bundle and doesn't owe it.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S11.N5	The flip	The place's room. Held whole at its own size the README flips at a place as wide as itself. That asks 4 E below nought on a ray, whatever goes through and whatever it is written in. Only a narrower place asks less, 4e-5; 1e-3 E at 15,800 lines, and no word of M's has one.		open	?throat_open	open	open	open	silent	open	open	5		
+M830	S11.N6	The flip	And if it is a hole of E, a law turns all of its bits from black to white at one stroke. (The flip is that. How its order and energy leave, together, is S12.)	yes	open	?let_out	open	open	silent	silent	open	open	0		
+M830	S11.N7	The flip	It goes through the middle.	yes	holds		holds	holds	silent	silent	holds	holds	0		
+M830	S11.N8	The flip	When it flips the whole README is there, and way, planes and lines are as they were.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S12.N1	Out on their side	The way out stays open until all is out, 0.15 to 0.35 millionths; thousandths of a second, 8e18; 3e20 clocks. By known law a white edge lasts 44; 48. By M 850 the corridor itself, which is the README, keeps it.		open	?white_held	open	open	open	open	open	open	6		
+M830	S12.N2	Out on their side	More than half gets over at the first go; the rest can go again.		open	?let_out	open	open	open	silent	open	open	5		
+M830	S12.N3	Out on their side	Colour and order are kept.		open	?let_out	open	open	open	silent	open	open	5		
+M830	S12.N4	Out on their side	It comes out with their signs.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S12.N5	Out on their side	All of it goes to n, and none of it home. As light, in a few clocks, each plane gets half, as a mean. One way it can go only along the lines, and only slowly.		open	?to_n	silent	silent	open	silent	open	open	3		
+M830	S12.N6	Out on their side	Nothing stays behind: what is left in the hole when the first plane comes off gets to n as well. By itself it falls to the plane that still holds, and that is ours if all of E runs to n.		open	?rest_out	open	open	open	silent	open	open	5		
+M830	S12.N7	Out on their side	Its energy stays with its order until all of it is out: so many bits have room in so small a place only with all of E.		holds		holds	holds	holds	holds	holds	holds	6		
+M830	S13.N1	The shutting	All of the README is over.		holds		holds	holds	holds	holds	holds	holds	6		
+M830	S13.N2	The shutting	The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.		holds		silent	silent	holds	silent	holds	holds	3		
+M830	S13.N3	The shutting	The middle is empty, as in all the runs.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S13.N4	The shutting	If a hole is still there, something ends it and gives its energy to n.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S14.N1	What is left	No hole is left.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S14.N2	What is left	One E, the README's, has gone over to n. (What the write brought along has glowed out, half here and half there.)		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S14.N3	What is left	The loose ends of the lines add up to nought.		holds		silent	holds	silent	silent	holds	holds	3		
+M830	S14.N4	What is left	As much time has gone by there as here: side by side the two clocks keep step, to 1e-7; 2e-10.		holds		silent	holds	holds	silent	holds	holds	4		
+M830	S15.N1	Taking up	All that is out is the object's own list.		holds		holds	holds	holds	holds	holds	holds	6		
+M830	S15.N2	Taking up	Something takes it up, keeps it until all is in, and hands each part its piece.	yes	open	?caught	open	open	silent	silent	open	open	0		
+M830	S15.N3	Taking up	The copy takes up next to nothing of the energy: 2e-17; 6e-16 of E at the most. By M 155 and 280 the rest goes into position n's own room there.		open	?passes_by	open	open	open	silent	open	open	5		
+M830	S16.N1	The build	As much of their own matter as the body has is at the spot. (Whose it is M has said: theirs.)		open	?brought	open	open	open	silent	open	open	5		
+M830	S16.N2	The build	All parts start at one 'now'.	yes	open	?one_start	open	open	silent	silent	open	open	0		
+M830	S17.N1	End	The copy is the object, to the last bit.		holds		holds	holds	holds	holds	holds	holds	6		
+M830	S17.N2	End	The corridor is shut.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S17.N3	End	No rest mass went over, and the hand is the object's.		holds		holds	holds	holds	silent	holds	holds	5		
+M830	S17.N4	End	The README is with its copy and nowhere on the way: no step has left a second one behind. (It says nothing on the object itself.)		holds		holds	holds	holds	holds	holds	holds	6		
+T781	S01.N3	The sharing, then the read	First of all the two positions are entangled: a machine does it, through something that reaches both.	yes	open	?entangler ?reaches_both	open	open	silent	silent	open	open	0		
+T781	S01.N1	The sharing, then the read	The object is there, whole, and hasn't been read before.		holds		holds	holds	holds	holds	holds	holds	6		
+T781	S01.N2	The sharing, then the read	Something reads a whole body at one instant.	yes	open	?reader	open	open	silent	silent	open	open	0		
+T781	S02.N1	The energy	There is enough for the README, for what stands beside it in the middle, for the rings, and for what the write brings along and the hole glows away again, 0.47 of E.		open	?supplied	open	open	open	silent	open	open	5		
+T781	S02.N2	The energy	README and hole together are one E, not two.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S03.N1	Written onto what crosses	The list is there, whole.		holds		holds	holds	holds	holds	holds	holds	6		
+T781	S03.N2	Written onto what crosses	Something turns the list into what crosses.	yes	open	?writer	open	open	silent	silent	open	open	0		
+T781	S03.N3	Written onto what crosses	What it is written in has no rest mass anywhere near the corridor.		holds		silent	silent	holds	silent	holds	holds	3		
+T781	S03.N4	Written onto what crosses	Both signs of charge stay in balance to a few tens at every moment.	yes	open	?balanced	open	open	silent	silent	open	open	0		
+T781	S03.N5	Written onto what crosses	The list stays unsettled until it is at n.	yes	open	?unsettled	open	open	silent	silent	open	open	0		
+T781	S03.N6	Written onto what crosses	It isn't light: light never crosses. It behaves as light would.	yes	holds		holds	holds	silent	silent	holds	holds	0		
+T781	S04.N1	The plane beside ours	The plane beside ours is the one that was chosen.		open	?chosen_here	open	open	open	silent	open	open	5		
+T781	S04.N2	The plane beside ours	Something rests the two planes apart, and the bulk between them unbent.	yes	open	?gap_held	open	open	silent	silent	open	open	0		
+T781	S04.N3	The plane beside ours	So near that measured gravity doesn't notice.		holds		silent	silent	holds	silent	holds	holds	3		
+T781	S04.N4	The plane beside ours	Our dark energy comes out right with a plane so near: only if their own leak is as strong as ours, to 2; 1 in 10,000 in its mean, and to 1e-11; 1e-14 in its swing. (The fields are common to all, the leak isn't.)		open	an amount: leak	silent	silent	open	silent	open	silent	2		
+T781	S04.N5	The plane beside ours	It is near only here, and only while the corridor is there (126).		open	?drawn_here	open	open	open	silent	open	open	5		
+T781	S04.N6	The plane beside ours	Our own plane's two sides are alike enough to let one hole stand on both planes for a write: about half alike at the least, 0.48 if the planes lie 0.5 apart, 0.91 at 1.6 (between them: assumed).	yes	holds		holds	holds	holds	silent	holds	holds	0		
+T781	S05.N1	Both ends made ready	Nothing has crossed yet, so nothing of ours can have put it there.		holds		holds	holds	holds	holds	holds	holds	6		
+T781	S05.N2	Both ends made ready	One act lays poles, ring and pressing weight ready on both planes.	yes	open	?ends_ready	open	open	silent	silent	open	open	0		
+T781	S05.N3	Both ends made ready	Lines come whole: there is at least one.		holds		silent	silent	holds	holds	holds	holds	4		
+T781	S05.N4	Both ends made ready	The lines are too weak to snap, and strong enough to hold a tube if there is one.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S05.N5	Both ends made ready	Our plane is thin beside the way through, as every page takes it.		holds		silent	silent	holds	silent	holds	holds	3		
+T781	S05.N6	Both ends made ready	The bulk is filled as 676 has it.	yes	open	?filled	open	open	silent	silent	open	open	0		
+T781	S06.N1	The opening	The planes rest at a distance at which the opening of a tube was run.		clash		silent	silent	clash	silent	clash	clash	3		
+T781	S06.N2	The opening	As many poles lie here as there, of opposite signs.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S06.N3	The opening	The middle is empty when the planes are pressed there.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S06.N4	The opening	What lies ready holds the empty tube that has just opened: planes at just its distance, or a ring of just the weight.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S06.N5	The opening	It opens at its full size, at one stroke: known laws let a face start from a point, full a clock later.		clash		clash	clash	clash	silent	clash	clash	5		
+T781	S06.N6	The opening	For a tube: walls that meet part whole and join round the rim.	yes	open	?parts_whole	open	open	silent	silent	open	open	0		
+T781	S06.N7	The opening	For one hole on both planes: something brings E together there at one stroke.	yes	holds		holds	holds	silent	silent	holds	holds	0		
+T781	S06.N8	The opening	The sharing comes first, and what is shared opens the corridor and holds it.		open	?sharing_used	open	open	open	open	open	open	6		
+T781	S07.N1	The middle	If a weight is to stand in the middle of a tube, something brings it to the exact centre.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S07.N2	The middle	A tube is wide enough for what comes to weigh in its middle.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S07.N3	The middle	The thing in the middle is a hole: gravity itself.		clash		clash	clash	clash	silent	clash	clash	5		
+T781	S07.N4	The middle	And it is the README itself, no second thing.	yes	clash		clash	clash	silent	silent	clash	clash	0		
+T781	S08.N1	The hold	This shape has been shown to stand in the round.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S08.N2	The hold	Nothing pushes it off sideways. (Nothing holds it there either: its glow shoves the one hole 2e4; 7e5 of its radii during the write, 1e-13; 1e-10 m, and the lines go along with it.)		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S08.N3	The hold	Something keeps the ring in its place.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S08.N4	The hold	Something keeps a weight in the middle of a tube.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S08.N5	The hold	The ring isn't matter: what centres the tube is part of the corridor, and no mass is.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S08.N6	The hold	A hole with both planes in it stays round when dented: with 0 to 5 lobes nothing falls, if the planes rest 0.5 to 2 of its radii apart.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+T781	S08.N7	The hold	What stands there is the shape that was worked: these planes, these lines, this weight, this width.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S09.N1	The way in	The README finds the mouth. On the lines the aim follows by itself, for they end on the hole and go along with it. A tube's mouth, or light, has to be aimed.		open	?mouth_held	open	open	open	silent	open	open	5		
+T781	S09.N2	The way in	The ring doesn't stop the README.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S09.N3	The way in	If the README is gathered in a hole in the middle of a tube, something carries it off our plane to that hole, and from there to theirs: neither plane touches it.	yes	holds		holds	holds	silent	silent	holds	holds	0		
+T781	S10.N1	The write	The corridor is open and has kept its size.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S10.N2	The write	All of it stands for the whole write.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S10.N3	The write	A second hole doesn't glow away before the end.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S10.N4	The write	The pull keeps to one part in a hundred.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S10.N5	The write	What passes at one moment doesn't burst the tube.		holds		silent	silent	holds	silent	holds	silent	2		
+T781	S10.N6	The write	If it gathers bit by bit, something keeps in the middle what is there so far. (A hole of E that is there already keeps it.)	yes	holds		holds	holds	silent	silent	holds	holds	0		
+T781	S10.N7	The write	And there is room for its bits: a hole with a share u of the energy holds only u to the 3/2 of the bits. (A hole of E holds just all.)	yes	holds		holds	holds	silent	silent	holds	holds	0		
+T781	S10.N8	The write	A tube still stands when all of E is in its middle, planes and lines as they were.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+T781	S10.N9	The write	The README is one whole at every moment, not a part here and a part there.		holds		holds	silent	holds	silent	holds	holds	4		
+T781	S10.N10	The write	The hole keeps its size during the write: what the README's own stream brings is just what the hole glows out, 0.47 of E. Only one quick write does that; every slower one has to be fed by others, with 1e6; 1e3 E if it takes a second.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S11.N1	The flip	The flip lasts one instant. The write keeps its own length.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S11.N2	The flip	What flips is a hole, and holds its own bits: so all of E, at one stroke. Of P parts, each a hole, each has room for one over root P of its bits.	yes	holds		holds	holds	holds	holds	holds	holds	0		
+T781	S11.N3	The flip	The sign's turn: it goes in with our signs, and the middle turns them over. This costs nothing.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S11.N4	The flip	A bundle's turn: if the carrier travels as a bundle, as light would, and goes through the middle, something pays 4 E below nought. Charge on the lines has no bundle and doesn't owe it.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S11.N5	The flip	The place's room. Held whole at its own size the README flips at a place as wide as itself. That asks 4 E below nought on a ray, whatever goes through and whatever it is written in. Only a narrower place asks less, 4e-5; 1e-3 E at 15,800 lines, and no word of M's has one.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S11.N6	The flip	And if it is a hole of E, a law turns all of its bits from black to white at one stroke. (The flip is that. How its order and energy leave, together, is S12.)	yes	holds		holds	holds	silent	silent	holds	holds	0		
+T781	S11.N7	The flip	It goes through the middle.	yes	open	?waist_is_middle	open	open	silent	silent	open	open	0		
+T781	S11.N8	The flip	When it flips the whole README is there, and way, planes and lines are as they were.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S12.N1	Out on their side	The way out stays open until all is out, 0.15 to 0.35 millionths; thousandths of a second, 8e18; 3e20 clocks. By known law a white edge lasts 44; 48. By M 850 the corridor itself, which is the README, keeps it.	yes	holds		holds	holds	holds	holds	holds	holds	0		
+T781	S12.N2	Out on their side	More than half gets over at the first go; the rest can go again.		holds		holds	silent	holds	silent	holds	holds	4		
+T781	S12.N3	Out on their side	Colour and order are kept.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S12.N4	Out on their side	It comes out with their signs.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S12.N5	Out on their side	All of it goes to n, and none of it home. As light, in a few clocks, each plane gets half, as a mean. One way it can go only along the lines, and only slowly.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+T781	S12.N6	Out on their side	Nothing stays behind: what is left in the hole when the first plane comes off gets to n as well. By itself it falls to the plane that still holds, and that is ours if all of E runs to n.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S12.N7	Out on their side	Its energy stays with its order until all of it is out: so many bits have room in so small a place only with all of E.	yes	holds		holds	holds	holds	holds	holds	holds	0		
+T781	S13.N1	The shutting	All of the README is over.		holds		holds	holds	holds	holds	holds	holds	6		
+T781	S13.N2	The shutting	The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.		clash		clash	clash	clash	silent	clash	clash	5		
+T781	S13.N3	The shutting	The middle is empty, as in all the runs.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S13.N4	The shutting	If a hole is still there, something ends it and gives its energy to n.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S14.N1	What is left	No hole is left.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S14.N2	What is left	One E, the README's, has gone over to n. (What the write brought along has glowed out, half here and half there.)		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S14.N3	What is left	The loose ends of the lines add up to nought.		holds		silent	holds	silent	silent	holds	holds	3		
+T781	S14.N4	What is left	As much time has gone by there as here: side by side the two clocks keep step, to 1e-7; 2e-10.		holds		silent	holds	holds	silent	holds	holds	4		
+T781	S15.N1	Taking up	All that is out is the object's own list.		holds		holds	holds	holds	holds	holds	holds	6		
+T781	S15.N2	Taking up	Something takes it up, keeps it until all is in, and hands each part its piece.	yes	open	?caught	open	open	silent	silent	open	open	0		
+T781	S15.N3	Taking up	The copy takes up next to nothing of the energy: 2e-17; 6e-16 of E at the most. By M 155 and 280 the rest goes into position n's own room there.		open	?passes_by	open	open	open	silent	open	open	5		
+T781	S16.N1	The build	As much of their own matter as the body has is at the spot. (Whose it is M has said: theirs.)		open	?brought	open	open	open	silent	open	open	5		
+T781	S16.N2	The build	All parts start at one 'now'.	yes	open	?one_start	open	open	silent	silent	open	open	0		
+T781	S17.N1	End	The copy is the object, to the last bit.		holds		holds	holds	holds	holds	holds	holds	6		
+T781	S17.N2	End	The corridor is shut.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S17.N3	End	No rest mass went over, and the hand is the object's.		holds		holds	holds	holds	silent	holds	holds	5		
+T781	S17.N4	End	The README is with its copy and nowhere on the way: no step has left a second one behind. (It says nothing on the object itself.)		holds		holds	holds	holds	holds	holds	holds	6		
+H823	S01.N3	The sharing, then the read	First of all the two positions are entangled: a machine does it, through something that reaches both.	yes	open	?entangler ?reaches_both	open	open	silent	silent	open	open	0		
+H823	S01.N1	The sharing, then the read	The object is there, whole, and hasn't been read before.		holds		holds	holds	holds	holds	holds	holds	6		
+H823	S01.N2	The sharing, then the read	Something reads a whole body at one instant.	yes	open	?reader	open	open	silent	silent	open	open	0		
+H823	S02.N1	The energy	There is enough for the README, for what stands beside it in the middle, for the rings, and for what the write brings along and the hole glows away again, 0.47 of E.		open	?supplied	open	open	open	silent	open	open	5		
+H823	S02.N2	The energy	README and hole together are one E, not two.		clash		clash	clash	clash	silent	clash	clash	5		
+H823	S03.N1	Written onto what crosses	The list is there, whole.		holds		holds	holds	holds	holds	holds	holds	6		
+H823	S03.N2	Written onto what crosses	Something turns the list into what crosses.	yes	open	?writer	open	open	silent	silent	open	open	0		
+H823	S03.N3	Written onto what crosses	What it is written in has no rest mass anywhere near the corridor.		holds		holds	silent	holds	silent	holds	holds	4		
+H823	S03.N4	Written onto what crosses	Both signs of charge stay in balance to a few tens at every moment.	yes	open	?balanced	open	open	silent	silent	open	open	0		
+H823	S03.N5	Written onto what crosses	The list stays unsettled until it is at n.	yes	open	?unsettled	open	open	silent	silent	open	open	0		
+H823	S03.N6	Written onto what crosses	It isn't light: light never crosses. It behaves as light would.	yes	holds		holds	holds	silent	silent	holds	holds	0		
+H823	S04.N1	The plane beside ours	The plane beside ours is the one that was chosen.		open	?chosen_here	open	open	open	silent	open	open	5		
+H823	S04.N2	The plane beside ours	Something rests the two planes apart, and the bulk between them unbent.	yes	open	?gap_held	open	open	silent	silent	open	open	0		
+H823	S04.N3	The plane beside ours	So near that measured gravity doesn't notice.		holds		silent	silent	holds	silent	holds	holds	3		
+H823	S04.N4	The plane beside ours	Our dark energy comes out right with a plane so near: only if their own leak is as strong as ours, to 2; 1 in 10,000 in its mean, and to 1e-11; 1e-14 in its swing. (The fields are common to all, the leak isn't.)		open	an amount: leak	silent	silent	open	silent	open	silent	2		
+H823	S04.N5	The plane beside ours	It is near only here, and only while the corridor is there (126).		open	?drawn_here	open	open	open	silent	open	open	5		
+H823	S04.N6	The plane beside ours	Our own plane's two sides are alike enough to let one hole stand on both planes for a write: about half alike at the least, 0.48 if the planes lie 0.5 apart, 0.91 at 1.6 (between them: assumed).	yes	holds		holds	holds	holds	silent	holds	holds	0		
+H823	S05.N1	Both ends made ready	Nothing has crossed yet, so nothing of ours can have put it there.		holds		holds	holds	holds	holds	holds	holds	6		
+H823	S05.N2	Both ends made ready	One act lays poles, ring and pressing weight ready on both planes.	yes	open	?ends_ready	open	open	silent	silent	open	open	0		
+H823	S05.N3	Both ends made ready	Lines come whole: there is at least one.		holds		silent	silent	holds	holds	holds	holds	4		
+H823	S05.N4	Both ends made ready	The lines are too weak to snap, and strong enough to hold a tube if there is one.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S05.N5	Both ends made ready	Our plane is thin beside the way through, as every page takes it.		holds		silent	silent	holds	silent	holds	holds	3		
+H823	S05.N6	Both ends made ready	The bulk is filled as 676 has it.	yes	open	?filled	open	open	silent	silent	open	open	0		
+H823	S06.N1	The opening	The planes rest at a distance at which the opening of a tube was run.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S06.N2	The opening	As many poles lie here as there, of opposite signs.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S06.N3	The opening	The middle is empty when the planes are pressed there.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S06.N4	The opening	What lies ready holds the empty tube that has just opened: planes at just its distance, or a ring of just the weight.		clash		silent	silent	clash	silent	clash	silent	2		
+H823	S06.N5	The opening	It opens at its full size, at one stroke: known laws let a face start from a point, full a clock later.		clash		clash	clash	clash	silent	clash	clash	5		
+H823	S06.N6	The opening	For a tube: walls that meet part whole and join round the rim.	yes	open	?parts_whole	open	open	silent	silent	open	open	0		
+H823	S06.N7	The opening	For one hole on both planes: something brings E together there at one stroke.	yes	holds		holds	holds	silent	silent	holds	holds	0		
+H823	S06.N8	The opening	The sharing comes first, and what is shared opens the corridor and holds it.		open	?sharing_used	open	open	open	open	open	open	6		
+H823	S07.N1	The middle	If a weight is to stand in the middle of a tube, something brings it to the exact centre.		open	?middle_made	open	open	open	silent	open	open	5		
+H823	S07.N2	The middle	A tube is wide enough for what comes to weigh in its middle.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S07.N3	The middle	The thing in the middle is a hole: gravity itself.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S07.N4	The middle	And it is the README itself, no second thing.	yes	clash		clash	clash	silent	silent	clash	clash	0		
+H823	S08.N1	The hold	This shape has been shown to stand in the round.		holds		silent	silent	holds	silent	holds	holds	3		
+H823	S08.N2	The hold	Nothing pushes it off sideways. (Nothing holds it there either: its glow shoves the one hole 2e4; 7e5 of its radii during the write, 1e-13; 1e-10 m, and the lines go along with it.)		open	?hole_held ?ring_held	silent	silent	open	silent	open	open	3		
+H823	S08.N3	The hold	Something keeps the ring in its place.		open	?ring_held	open	open	open	silent	open	open	5		
+H823	S08.N4	The hold	Something keeps a weight in the middle of a tube.		open	?hole_held	open	open	open	silent	open	open	5		
+H823	S08.N5	The hold	The ring isn't matter: what centres the tube is part of the corridor, and no mass is.		open	?ring_no_matter	open	open	open	silent	open	open	5		
+H823	S08.N6	The hold	A hole with both planes in it stays round when dented: with 0 to 5 lobes nothing falls, if the planes rest 0.5 to 2 of its radii apart.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+H823	S08.N7	The hold	What stands there is the shape that was worked: these planes, these lines, this weight, this width.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S09.N1	The way in	The README finds the mouth. On the lines the aim follows by itself, for they end on the hole and go along with it. A tube's mouth, or light, has to be aimed.		open	?mouth_held	open	open	open	silent	open	open	5		
+H823	S09.N2	The way in	The ring doesn't stop the README.		open	?ring_lets_by	open	open	open	silent	open	open	5		
+H823	S09.N3	The way in	If the README is gathered in a hole in the middle of a tube, something carries it off our plane to that hole, and from there to theirs: neither plane touches it.	yes	holds		holds	holds	silent	silent	holds	holds	0		
+H823	S10.N1	The write	The corridor is open and has kept its size.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S10.N2	The write	All of it stands for the whole write.		open	?hole_held ?ring_held	silent	silent	open	silent	open	open	3		
+H823	S10.N3	The write	A second hole doesn't glow away before the end.		holds		silent	silent	holds	silent	holds	holds	3		
+H823	S10.N4	The write	The pull keeps to one part in a hundred.		holds		silent	silent	holds	silent	holds	holds	3		
+H823	S10.N5	The write	What passes at one moment doesn't burst the tube.		open	an amount: lump, rim	silent	silent	open	silent	open	silent	2		
+H823	S10.N6	The write	If it gathers bit by bit, something keeps in the middle what is there so far. (A hole of E that is there already keeps it.)	yes	holds		holds	holds	silent	silent	holds	holds	0		
+H823	S10.N7	The write	And there is room for its bits: a hole with a share u of the energy holds only u to the 3/2 of the bits. (A hole of E holds just all.)	yes	holds		holds	holds	silent	silent	holds	holds	0		
+H823	S10.N8	The write	A tube still stands when all of E is in its middle, planes and lines as they were.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+H823	S10.N9	The write	The README is one whole at every moment, not a part here and a part there.		holds		holds	silent	holds	silent	holds	holds	4		
+H823	S10.N10	The write	The hole keeps its size during the write: what the README's own stream brings is just what the hole glows out, 0.47 of E. Only one quick write does that; every slower one has to be fed by others, with 1e6; 1e3 E if it takes a second.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S11.N1	The flip	The flip lasts one instant. The write keeps its own length.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S11.N2	The flip	What flips is a hole, and holds its own bits: so all of E, at one stroke. Of P parts, each a hole, each has room for one over root P of its bits.	yes	holds		holds	holds	holds	holds	holds	holds	0		
+H823	S11.N3	The flip	The sign's turn: it goes in with our signs, and the middle turns them over. This costs nothing.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S11.N4	The flip	A bundle's turn: if the carrier travels as a bundle, as light would, and goes through the middle, something pays 4 E below nought. Charge on the lines has no bundle and doesn't owe it.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S11.N5	The flip	The place's room. Held whole at its own size the README flips at a place as wide as itself. That asks 4 E below nought on a ray, whatever goes through and whatever it is written in. Only a narrower place asks less, 4e-5; 1e-3 E at 15,800 lines, and no word of M's has one.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S11.N6	The flip	And if it is a hole of E, a law turns all of its bits from black to white at one stroke. (The flip is that. How its order and energy leave, together, is S12.)	yes	holds		holds	holds	silent	silent	holds	holds	0		
+H823	S11.N7	The flip	It goes through the middle.	yes	open	?waist_is_middle	open	open	silent	silent	open	open	0		
+H823	S11.N8	The flip	When it flips the whole README is there, and way, planes and lines are as they were.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S12.N1	Out on their side	The way out stays open until all is out, 0.15 to 0.35 millionths; thousandths of a second, 8e18; 3e20 clocks. By known law a white edge lasts 44; 48. By M 850 the corridor itself, which is the README, keeps it.	yes	holds		holds	holds	holds	holds	holds	holds	0		
+H823	S12.N2	Out on their side	More than half gets over at the first go; the rest can go again.		holds		holds	silent	holds	silent	holds	holds	4		
+H823	S12.N3	Out on their side	Colour and order are kept.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S12.N4	Out on their side	It comes out with their signs.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S12.N5	Out on their side	All of it goes to n, and none of it home. As light, in a few clocks, each plane gets half, as a mean. One way it can go only along the lines, and only slowly.	yes	holds		holds	holds	holds	silent	holds	holds	0		
+H823	S12.N6	Out on their side	Nothing stays behind: what is left in the hole when the first plane comes off gets to n as well. By itself it falls to the plane that still holds, and that is ours if all of E runs to n.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S12.N7	Out on their side	Its energy stays with its order until all of it is out: so many bits have room in so small a place only with all of E.	yes	holds		holds	holds	holds	holds	holds	holds	0		
+H823	S13.N1	The shutting	All of the README is over.		holds		holds	holds	holds	holds	holds	holds	6		
+H823	S13.N2	The shutting	The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.		open	?let_go ?shut_on_hole	open	open	open	silent	open	open	5		
+H823	S13.N3	The shutting	The middle is empty, as in all the runs.		clash		clash	clash	clash	silent	clash	clash	5		
+H823	S13.N4	The shutting	If a hole is still there, something ends it and gives its energy to n.		open	?hole_ended	open	open	open	silent	open	open	5		
+H823	S14.N1	What is left	No hole is left.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S14.N2	What is left	One E, the README's, has gone over to n. (What the write brought along has glowed out, half here and half there.)		clash		clash	clash	clash	silent	clash	clash	5		
+H823	S14.N3	What is left	The loose ends of the lines add up to nought.		holds		silent	holds	silent	silent	holds	holds	3		
+H823	S14.N4	What is left	As much time has gone by there as here: side by side the two clocks keep step, to 1e-7; 2e-10.		holds		silent	holds	holds	silent	holds	holds	4		
+H823	S15.N1	Taking up	All that is out is the object's own list.		holds		holds	holds	holds	holds	holds	holds	6		
+H823	S15.N2	Taking up	Something takes it up, keeps it until all is in, and hands each part its piece.	yes	open	?caught	open	open	silent	silent	open	open	0		
+H823	S15.N3	Taking up	The copy takes up next to nothing of the energy: 2e-17; 6e-16 of E at the most. By M 155 and 280 the rest goes into position n's own room there.		open	?passes_by	open	open	open	silent	open	open	5		
+H823	S16.N1	The build	As much of their own matter as the body has is at the spot. (Whose it is M has said: theirs.)		open	?brought	open	open	open	silent	open	open	5		
+H823	S16.N2	The build	All parts start at one 'now'.	yes	open	?one_start	open	open	silent	silent	open	open	0		
+H823	S17.N1	End	The copy is the object, to the last bit.		holds		holds	holds	holds	holds	holds	holds	6		
+H823	S17.N2	End	The corridor is shut.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S17.N3	End	No rest mass went over, and the hand is the object's.		holds		holds	holds	holds	silent	holds	holds	5		
+H823	S17.N4	End	The README is with its copy and nowhere on the way: no step has left a second one behind. (It says nothing on the object itself.)		holds		holds	holds	holds	holds	holds	holds	6		
+M830f	S01.N3	The sharing, then the read	First of all the two positions are entangled: a machine does it, through something that reaches both.	yes	open	?entangler ?reaches_both	open	open	silent	silent	open	silent	0		
+M830f	S01.N1	The sharing, then the read	The object is there, whole, and hasn't been read before.		holds		holds	holds	holds	holds	holds	silent	5		
+M830f	S01.N2	The sharing, then the read	Something reads a whole body at one instant.	yes	open	?reader	open	open	silent	silent	open	silent	0		
+M830f	S02.N1	The energy	There is enough for the README, for what stands beside it in the middle, for the rings, and for what the write brings along and the hole glows away again, 0.47 of E.		open	?supplied	open	open	open	silent	open	silent	4		
+M830f	S02.N2	The energy	README and hole together are one E, not two.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S03.N1	Written onto what crosses	The list is there, whole.		holds		holds	holds	holds	holds	holds	silent	5		
+M830f	S03.N2	Written onto what crosses	Something turns the list into what crosses.	yes	open	?writer	open	open	silent	silent	open	silent	0		
+M830f	S03.N3	Written onto what crosses	What it is written in has no rest mass anywhere near the corridor.		holds		silent	silent	holds	silent	holds	silent	2		
+M830f	S03.N4	Written onto what crosses	Both signs of charge stay in balance to a few tens at every moment.	yes	open	?balanced	open	open	silent	silent	open	silent	0		
+M830f	S03.N5	Written onto what crosses	The list stays unsettled until it is at n.	yes	open	?unsettled	open	open	silent	silent	open	silent	0		
+M830f	S03.N6	Written onto what crosses	It isn't light: light never crosses. It behaves as light would.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830f	S04.N1	The plane beside ours	The plane beside ours is the one that was chosen.		open	?chosen_here	open	open	open	silent	open	silent	4		
+M830f	S04.N2	The plane beside ours	Something rests the two planes apart, and the bulk between them unbent.	yes	open	?gap_held	open	open	silent	silent	open	silent	0		
+M830f	S04.N3	The plane beside ours	So near that measured gravity doesn't notice.		holds		silent	silent	holds	silent	holds	silent	2		
+M830f	S04.N4	The plane beside ours	Our dark energy comes out right with a plane so near: only if their own leak is as strong as ours, to 2; 1 in 10,000 in its mean, and to 1e-11; 1e-14 in its swing. (The fields are common to all, the leak isn't.)		open	an amount: leak	silent	silent	open	silent	open	silent	2		
+M830f	S04.N5	The plane beside ours	It is near only here, and only while the corridor is there (126).		open	?drawn_here	open	open	open	silent	open	silent	4		
+M830f	S04.N6	The plane beside ours	Our own plane's two sides are alike enough to let one hole stand on both planes for a write: about half alike at the least, 0.48 if the planes lie 0.5 apart, 0.91 at 1.6 (between them: assumed).		open	an amount: alike	silent	silent	open	silent	open	silent	2		
+M830f	S05.N1	Both ends made ready	Nothing has crossed yet, so nothing of ours can have put it there.		holds		holds	holds	holds	holds	holds	silent	5		
+M830f	S05.N2	Both ends made ready	One act lays poles, ring and pressing weight ready on both planes.	yes	open	?ends_ready	open	open	silent	silent	open	silent	0		
+M830f	S05.N3	Both ends made ready	Lines come whole: there is at least one.		holds		silent	silent	holds	holds	holds	silent	3		
+M830f	S05.N4	Both ends made ready	The lines are too weak to snap, and strong enough to hold a tube if there is one.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S05.N5	Both ends made ready	Our plane is thin beside the way through, as every page takes it.		holds		silent	silent	holds	silent	holds	silent	2		
+M830f	S05.N6	Both ends made ready	The bulk is filled as 676 has it.	yes	open	?filled	open	open	silent	silent	open	silent	0		
+M830f	S06.N1	The opening	The planes rest at a distance at which the opening of a tube was run.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830f	S06.N2	The opening	As many poles lie here as there, of opposite signs.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S06.N3	The opening	The middle is empty when the planes are pressed there.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S06.N4	The opening	What lies ready holds the empty tube that has just opened: planes at just its distance, or a ring of just the weight.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830f	S06.N5	The opening	It opens at its full size, at one stroke: known laws let a face start from a point, full a clock later.		open	?stroke	open	open	open	silent	open	silent	4		
+M830f	S06.N6	The opening	For a tube: walls that meet part whole and join round the rim.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830f	S06.N7	The opening	For one hole on both planes: something brings E together there at one stroke.	yes	open	?stroke	open	open	silent	silent	open	silent	0		
+M830f	S06.N8	The opening	The sharing comes first, and what is shared opens the corridor and holds it.		open	?sharing_used	open	open	open	open	open	silent	5		
+M830f	S07.N1	The middle	If a weight is to stand in the middle of a tube, something brings it to the exact centre.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830f	S07.N2	The middle	A tube is wide enough for what comes to weigh in its middle.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830f	S07.N3	The middle	The thing in the middle is a hole: gravity itself.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S07.N4	The middle	And it is the README itself, no second thing.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830f	S08.N1	The hold	This shape has been shown to stand in the round.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S08.N2	The hold	Nothing pushes it off sideways. (Nothing holds it there either: its glow shoves the one hole 2e4; 7e5 of its radii during the write, 1e-13; 1e-10 m, and the lines go along with it.)		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S08.N3	The hold	Something keeps the ring in its place.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S08.N4	The hold	Something keeps a weight in the middle of a tube.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S08.N5	The hold	The ring isn't matter: what centres the tube is part of the corridor, and no mass is.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S08.N6	The hold	A hole with both planes in it stays round when dented: with 0 to 5 lobes nothing falls, if the planes rest 0.5 to 2 of its radii apart.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S08.N7	The hold	What stands there is the shape that was worked: these planes, these lines, this weight, this width.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S09.N1	The way in	The README finds the mouth. On the lines the aim follows by itself, for they end on the hole and go along with it. A tube's mouth, or light, has to be aimed.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830f	S09.N2	The way in	The ring doesn't stop the README.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S09.N3	The way in	If the README is gathered in a hole in the middle of a tube, something carries it off our plane to that hole, and from there to theirs: neither plane touches it.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830f	S10.N1	The write	The corridor is open and has kept its size.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S10.N2	The write	All of it stands for the whole write.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S10.N3	The write	A second hole doesn't glow away before the end.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S10.N4	The write	The pull keeps to one part in a hundred.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S10.N5	The write	What passes at one moment doesn't burst the tube.	yes	holds		holds	holds	holds	holds	holds	silent	0		
+M830f	S10.N6	The write	If it gathers bit by bit, something keeps in the middle what is there so far. (A hole of E that is there already keeps it.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830f	S10.N7	The write	And there is room for its bits: a hole with a share u of the energy holds only u to the 3/2 of the bits. (A hole of E holds just all.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830f	S10.N8	The write	A tube still stands when all of E is in its middle, planes and lines as they were.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830f	S10.N9	The write	The README is one whole at every moment, not a part here and a part there.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830f	S10.N10	The write	The hole keeps its size during the write: what the README's own stream brings is just what the hole glows out, 0.47 of E. Only one quick write does that; every slower one has to be fed by others, with 1e6; 1e3 E if it takes a second.		holds		silent	holds	silent	silent	holds	silent	2		
+M830f	S11.N1	The flip	The flip lasts one instant. The write keeps its own length.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S11.N2	The flip	What flips is a hole, and holds its own bits: so all of E, at one stroke. Of P parts, each a hole, each has room for one over root P of its bits.		holds		holds	holds	holds	holds	holds	silent	5		
+M830f	S11.N3	The flip	The sign's turn: it goes in with our signs, and the middle turns them over. This costs nothing.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S11.N4	The flip	A bundle's turn: if the carrier travels as a bundle, as light would, and goes through the middle, something pays 4 E below nought. Charge on the lines has no bundle and doesn't owe it.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S11.N5	The flip	The place's room. Held whole at its own size the README flips at a place as wide as itself. That asks 4 E below nought on a ray, whatever goes through and whatever it is written in. Only a narrower place asks less, 4e-5; 1e-3 E at 15,800 lines, and no word of M's has one.		open	?throat_open	open	open	open	silent	open	silent	4		
+M830f	S11.N6	The flip	And if it is a hole of E, a law turns all of its bits from black to white at one stroke. (The flip is that. How its order and energy leave, together, is S12.)	yes	open	?let_out	open	open	silent	silent	open	silent	0		
+M830f	S11.N7	The flip	It goes through the middle.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830f	S11.N8	The flip	When it flips the whole README is there, and way, planes and lines are as they were.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S12.N1	Out on their side	The way out stays open until all is out, 0.15 to 0.35 millionths; thousandths of a second, 8e18; 3e20 clocks. By known law a white edge lasts 44; 48. By M 850 the corridor itself, which is the README, keeps it.		open	?white_held	open	open	open	open	open	silent	5		
+M830f	S12.N2	Out on their side	More than half gets over at the first go; the rest can go again.		open	?let_out	open	open	open	silent	open	silent	4		
+M830f	S12.N3	Out on their side	Colour and order are kept.		open	?let_out	open	open	open	silent	open	silent	4		
+M830f	S12.N4	Out on their side	It comes out with their signs.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S12.N5	Out on their side	All of it goes to n, and none of it home. As light, in a few clocks, each plane gets half, as a mean. One way it can go only along the lines, and only slowly.		clash		clash	clash	clash	silent	clash	silent	4		
+M830f	S12.N6	Out on their side	Nothing stays behind: what is left in the hole when the first plane comes off gets to n as well. By itself it falls to the plane that still holds, and that is ours if all of E runs to n.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S12.N7	Out on their side	Its energy stays with its order until all of it is out: so many bits have room in so small a place only with all of E.		clash		silent	silent	clash	clash	clash	silent	3		
+M830f	S13.N1	The shutting	All of the README is over.		holds		holds	holds	holds	holds	holds	silent	5		
+M830f	S13.N2	The shutting	The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.		clash		clash	clash	clash	silent	clash	silent	4		
+M830f	S13.N3	The shutting	The middle is empty, as in all the runs.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S13.N4	The shutting	If a hole is still there, something ends it and gives its energy to n.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S14.N1	What is left	No hole is left.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S14.N2	What is left	One E, the README's, has gone over to n. (What the write brought along has glowed out, half here and half there.)		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S14.N3	What is left	The loose ends of the lines add up to nought.		holds		silent	holds	silent	silent	holds	silent	2		
+M830f	S14.N4	What is left	As much time has gone by there as here: side by side the two clocks keep step, to 1e-7; 2e-10.		holds		silent	holds	holds	silent	holds	silent	3		
+M830f	S15.N1	Taking up	All that is out is the object's own list.		holds		holds	holds	holds	holds	holds	silent	5		
+M830f	S15.N2	Taking up	Something takes it up, keeps it until all is in, and hands each part its piece.	yes	open	?caught	open	open	silent	silent	open	silent	0		
+M830f	S15.N3	Taking up	The copy takes up next to nothing of the energy: 2e-17; 6e-16 of E at the most. By M 155 and 280 the rest goes into position n's own room there.		open	?passes_by	open	open	open	silent	open	silent	4		
+M830f	S16.N1	The build	As much of their own matter as the body has is at the spot. (Whose it is M has said: theirs.)		open	?brought	open	open	open	silent	open	silent	4		
+M830f	S16.N2	The build	All parts start at one 'now'.	yes	open	?one_start	open	open	silent	silent	open	silent	0		
+M830f	S17.N1	End	The copy is the object, to the last bit.		holds		holds	holds	holds	holds	holds	silent	5		
+M830f	S17.N2	End	The corridor is shut.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S17.N3	End	No rest mass went over, and the hand is the object's.		holds		holds	holds	holds	silent	holds	silent	4		
+M830f	S17.N4	End	The README is with its copy and nowhere on the way: no step has left a second one behind. (It says nothing on the object itself.)		holds		holds	holds	holds	holds	holds	silent	5		
+M830t	S01.N3	The sharing, then the read	First of all the two positions are entangled: a machine does it, through something that reaches both.	yes	open	?entangler ?reaches_both	open	open	silent	silent	open	silent	0		
+M830t	S01.N1	The sharing, then the read	The object is there, whole, and hasn't been read before.		holds		holds	holds	holds	holds	holds	silent	5		
+M830t	S01.N2	The sharing, then the read	Something reads a whole body at one instant.	yes	open	?reader	open	open	silent	silent	open	silent	0		
+M830t	S02.N1	The energy	There is enough for the README, for what stands beside it in the middle, for the rings, and for what the write brings along and the hole glows away again, 0.47 of E.		open	?supplied	open	open	open	silent	open	silent	4		
+M830t	S02.N2	The energy	README and hole together are one E, not two.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S03.N1	Written onto what crosses	The list is there, whole.		holds		holds	holds	holds	holds	holds	silent	5		
+M830t	S03.N2	Written onto what crosses	Something turns the list into what crosses.	yes	open	?writer	open	open	silent	silent	open	silent	0		
+M830t	S03.N3	Written onto what crosses	What it is written in has no rest mass anywhere near the corridor.		holds		silent	silent	holds	silent	holds	silent	2		
+M830t	S03.N4	Written onto what crosses	Both signs of charge stay in balance to a few tens at every moment.	yes	open	?balanced	open	open	silent	silent	open	silent	0		
+M830t	S03.N5	Written onto what crosses	The list stays unsettled until it is at n.	yes	open	?unsettled	open	open	silent	silent	open	silent	0		
+M830t	S03.N6	Written onto what crosses	It isn't light: light never crosses. It behaves as light would.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830t	S04.N1	The plane beside ours	The plane beside ours is the one that was chosen.		open	?chosen_here	open	open	open	silent	open	silent	4		
+M830t	S04.N2	The plane beside ours	Something rests the two planes apart, and the bulk between them unbent.	yes	open	?gap_held	open	open	silent	silent	open	silent	0		
+M830t	S04.N3	The plane beside ours	So near that measured gravity doesn't notice.		holds		silent	silent	holds	silent	holds	silent	2		
+M830t	S04.N4	The plane beside ours	Our dark energy comes out right with a plane so near: only if their own leak is as strong as ours, to 2; 1 in 10,000 in its mean, and to 1e-11; 1e-14 in its swing. (The fields are common to all, the leak isn't.)		open	an amount: leak	silent	silent	open	silent	open	silent	2		
+M830t	S04.N5	The plane beside ours	It is near only here, and only while the corridor is there (126).		open	?drawn_here	open	open	open	silent	open	silent	4		
+M830t	S04.N6	The plane beside ours	Our own plane's two sides are alike enough to let one hole stand on both planes for a write: about half alike at the least, 0.48 if the planes lie 0.5 apart, 0.91 at 1.6 (between them: assumed).	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830t	S05.N1	Both ends made ready	Nothing has crossed yet, so nothing of ours can have put it there.		holds		holds	holds	holds	holds	holds	silent	5		
+M830t	S05.N2	Both ends made ready	One act lays poles, ring and pressing weight ready on both planes.	yes	open	?ends_ready	open	open	silent	silent	open	silent	0		
+M830t	S05.N3	Both ends made ready	Lines come whole: there is at least one.		holds		silent	silent	holds	holds	holds	silent	3		
+M830t	S05.N4	Both ends made ready	The lines are too weak to snap, and strong enough to hold a tube if there is one.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S05.N5	Both ends made ready	Our plane is thin beside the way through, as every page takes it.		holds		silent	silent	holds	silent	holds	silent	2		
+M830t	S05.N6	Both ends made ready	The bulk is filled as 676 has it.	yes	open	?filled	open	open	silent	silent	open	silent	0		
+M830t	S06.N1	The opening	The planes rest at a distance at which the opening of a tube was run.		clash		silent	silent	clash	silent	clash	silent	2		
+M830t	S06.N2	The opening	As many poles lie here as there, of opposite signs.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S06.N3	The opening	The middle is empty when the planes are pressed there.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S06.N4	The opening	What lies ready holds the empty tube that has just opened: planes at just its distance, or a ring of just the weight.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S06.N5	The opening	It opens at its full size, at one stroke: known laws let a face start from a point, full a clock later.		clash		clash	clash	clash	silent	clash	silent	4		
+M830t	S06.N6	The opening	For a tube: walls that meet part whole and join round the rim.	yes	open	?parts_whole	open	open	silent	silent	open	silent	0		
+M830t	S06.N7	The opening	For one hole on both planes: something brings E together there at one stroke.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830t	S06.N8	The opening	The sharing comes first, and what is shared opens the corridor and holds it.		open	?sharing_used	open	open	open	open	open	silent	5		
+M830t	S07.N1	The middle	If a weight is to stand in the middle of a tube, something brings it to the exact centre.		open	?middle_made	open	open	open	silent	open	silent	4		
+M830t	S07.N2	The middle	A tube is wide enough for what comes to weigh in its middle.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S07.N3	The middle	The thing in the middle is a hole: gravity itself.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S07.N4	The middle	And it is the README itself, no second thing.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830t	S08.N1	The hold	This shape has been shown to stand in the round.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S08.N2	The hold	Nothing pushes it off sideways. (Nothing holds it there either: its glow shoves the one hole 2e4; 7e5 of its radii during the write, 1e-13; 1e-10 m, and the lines go along with it.)		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S08.N3	The hold	Something keeps the ring in its place.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S08.N4	The hold	Something keeps a weight in the middle of a tube.	yes	open	?hole_held	open	open	open	silent	open	silent	0		
+M830t	S08.N5	The hold	The ring isn't matter: what centres the tube is part of the corridor, and no mass is.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S08.N6	The hold	A hole with both planes in it stays round when dented: with 0 to 5 lobes nothing falls, if the planes rest 0.5 to 2 of its radii apart.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830t	S08.N7	The hold	What stands there is the shape that was worked: these planes, these lines, this weight, this width.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S09.N1	The way in	The README finds the mouth. On the lines the aim follows by itself, for they end on the hole and go along with it. A tube's mouth, or light, has to be aimed.		open	?mouth_held	open	open	open	silent	open	silent	4		
+M830t	S09.N2	The way in	The ring doesn't stop the README.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S09.N3	The way in	If the README is gathered in a hole in the middle of a tube, something carries it off our plane to that hole, and from there to theirs: neither plane touches it.	yes	open	?off_plane	open	open	silent	silent	open	silent	0		
+M830t	S10.N1	The write	The corridor is open and has kept its size.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S10.N2	The write	All of it stands for the whole write.		open	?hole_held	open	open	open	silent	open	silent	4		
+M830t	S10.N3	The write	A second hole doesn't glow away before the end.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S10.N4	The write	The pull keeps to one part in a hundred.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S10.N5	The write	What passes at one moment doesn't burst the tube.	yes	holds		holds	holds	holds	holds	holds	silent	0		
+M830t	S10.N6	The write	If it gathers bit by bit, something keeps in the middle what is there so far. (A hole of E that is there already keeps it.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830t	S10.N7	The write	And there is room for its bits: a hole with a share u of the energy holds only u to the 3/2 of the bits. (A hole of E holds just all.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830t	S10.N8	The write	A tube still stands when all of E is in its middle, planes and lines as they were.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S10.N9	The write	The README is one whole at every moment, not a part here and a part there.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830t	S10.N10	The write	The hole keeps its size during the write: what the README's own stream brings is just what the hole glows out, 0.47 of E. Only one quick write does that; every slower one has to be fed by others, with 1e6; 1e3 E if it takes a second.		holds		silent	holds	silent	silent	holds	silent	2		
+M830t	S11.N1	The flip	The flip lasts one instant. The write keeps its own length.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S11.N2	The flip	What flips is a hole, and holds its own bits: so all of E, at one stroke. Of P parts, each a hole, each has room for one over root P of its bits.		holds		holds	holds	holds	holds	holds	silent	5		
+M830t	S11.N3	The flip	The sign's turn: it goes in with our signs, and the middle turns them over. This costs nothing.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S11.N4	The flip	A bundle's turn: if the carrier travels as a bundle, as light would, and goes through the middle, something pays 4 E below nought. Charge on the lines has no bundle and doesn't owe it.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S11.N5	The flip	The place's room. Held whole at its own size the README flips at a place as wide as itself. That asks 4 E below nought on a ray, whatever goes through and whatever it is written in. Only a narrower place asks less, 4e-5; 1e-3 E at 15,800 lines, and no word of M's has one.		open	?throat_open	open	open	open	silent	open	silent	4		
+M830t	S11.N6	The flip	And if it is a hole of E, a law turns all of its bits from black to white at one stroke. (The flip is that. How its order and energy leave, together, is S12.)	yes	open	?let_out	open	open	silent	silent	open	silent	0		
+M830t	S11.N7	The flip	It goes through the middle.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830t	S11.N8	The flip	When it flips the whole README is there, and way, planes and lines are as they were.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S12.N1	Out on their side	The way out stays open until all is out, 0.15 to 0.35 millionths; thousandths of a second, 8e18; 3e20 clocks. By known law a white edge lasts 44; 48. By M 850 the corridor itself, which is the README, keeps it.		open	?white_held	open	open	open	open	open	silent	5		
+M830t	S12.N2	Out on their side	More than half gets over at the first go; the rest can go again.		open	?let_out	open	open	open	silent	open	silent	4		
+M830t	S12.N3	Out on their side	Colour and order are kept.		open	?let_out	open	open	open	silent	open	silent	4		
+M830t	S12.N4	Out on their side	It comes out with their signs.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S12.N5	Out on their side	All of it goes to n, and none of it home. As light, in a few clocks, each plane gets half, as a mean. One way it can go only along the lines, and only slowly.	yes	open	?to_n	open	open	open	silent	open	silent	0		
+M830t	S12.N6	Out on their side	Nothing stays behind: what is left in the hole when the first plane comes off gets to n as well. By itself it falls to the plane that still holds, and that is ours if all of E runs to n.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S12.N7	Out on their side	Its energy stays with its order until all of it is out: so many bits have room in so small a place only with all of E.		holds		holds	holds	holds	holds	holds	silent	5		
+M830t	S13.N1	The shutting	All of the README is over.		holds		holds	holds	holds	holds	holds	silent	5		
+M830t	S13.N2	The shutting	The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.		clash		clash	clash	clash	silent	clash	silent	4		
+M830t	S13.N3	The shutting	The middle is empty, as in all the runs.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S13.N4	The shutting	If a hole is still there, something ends it and gives its energy to n.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S14.N1	What is left	No hole is left.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S14.N2	What is left	One E, the README's, has gone over to n. (What the write brought along has glowed out, half here and half there.)		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S14.N3	What is left	The loose ends of the lines add up to nought.		holds		silent	holds	silent	silent	holds	silent	2		
+M830t	S14.N4	What is left	As much time has gone by there as here: side by side the two clocks keep step, to 1e-7; 2e-10.		holds		silent	holds	holds	silent	holds	silent	3		
+M830t	S15.N1	Taking up	All that is out is the object's own list.		holds		holds	holds	holds	holds	holds	silent	5		
+M830t	S15.N2	Taking up	Something takes it up, keeps it until all is in, and hands each part its piece.	yes	open	?caught	open	open	silent	silent	open	silent	0		
+M830t	S15.N3	Taking up	The copy takes up next to nothing of the energy: 2e-17; 6e-16 of E at the most. By M 155 and 280 the rest goes into position n's own room there.		open	?passes_by	open	open	open	silent	open	silent	4		
+M830t	S16.N1	The build	As much of their own matter as the body has is at the spot. (Whose it is M has said: theirs.)		open	?brought	open	open	open	silent	open	silent	4		
+M830t	S16.N2	The build	All parts start at one 'now'.	yes	open	?one_start	open	open	silent	silent	open	silent	0		
+M830t	S17.N1	End	The copy is the object, to the last bit.		holds		holds	holds	holds	holds	holds	silent	5		
+M830t	S17.N2	End	The corridor is shut.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S17.N3	End	No rest mass went over, and the hand is the object's.		holds		holds	holds	holds	silent	holds	silent	4		
+M830t	S17.N4	End	The README is with its copy and nowhere on the way: no step has left a second one behind. (It says nothing on the object itself.)		holds		holds	holds	holds	holds	holds	silent	5		
+M830b	S01.N3	The sharing, then the read	First of all the two positions are entangled: a machine does it, through something that reaches both.	yes	open	?entangler ?reaches_both	open	open	silent	silent	open	silent	0		
+M830b	S01.N1	The sharing, then the read	The object is there, whole, and hasn't been read before.		holds		holds	holds	holds	holds	holds	silent	5		
+M830b	S01.N2	The sharing, then the read	Something reads a whole body at one instant.	yes	open	?reader	open	open	silent	silent	open	silent	0		
+M830b	S02.N1	The energy	There is enough for the README, for what stands beside it in the middle, for the rings, and for what the write brings along and the hole glows away again, 0.47 of E.		open	?supplied	open	open	open	silent	open	silent	4		
+M830b	S02.N2	The energy	README and hole together are one E, not two.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S03.N1	Written onto what crosses	The list is there, whole.		holds		holds	holds	holds	holds	holds	silent	5		
+M830b	S03.N2	Written onto what crosses	Something turns the list into what crosses.	yes	open	?writer	open	open	silent	silent	open	silent	0		
+M830b	S03.N3	Written onto what crosses	What it is written in has no rest mass anywhere near the corridor.		holds		silent	silent	holds	silent	holds	silent	2		
+M830b	S03.N4	Written onto what crosses	Both signs of charge stay in balance to a few tens at every moment.	yes	open	?balanced	open	open	silent	silent	open	silent	0		
+M830b	S03.N5	Written onto what crosses	The list stays unsettled until it is at n.	yes	open	?unsettled	open	open	silent	silent	open	silent	0		
+M830b	S03.N6	Written onto what crosses	It isn't light: light never crosses. It behaves as light would.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830b	S04.N1	The plane beside ours	The plane beside ours is the one that was chosen.		open	?chosen_here	open	open	open	silent	open	silent	4		
+M830b	S04.N2	The plane beside ours	Something rests the two planes apart, and the bulk between them unbent.	yes	open	?gap_held	open	open	silent	silent	open	silent	0		
+M830b	S04.N3	The plane beside ours	So near that measured gravity doesn't notice.		holds		silent	silent	holds	silent	holds	silent	2		
+M830b	S04.N4	The plane beside ours	Our dark energy comes out right with a plane so near: only if their own leak is as strong as ours, to 2; 1 in 10,000 in its mean, and to 1e-11; 1e-14 in its swing. (The fields are common to all, the leak isn't.)		open	an amount: leak	silent	silent	open	silent	open	silent	2		
+M830b	S04.N5	The plane beside ours	It is near only here, and only while the corridor is there (126).		open	?drawn_here	open	open	open	silent	open	silent	4		
+M830b	S04.N6	The plane beside ours	Our own plane's two sides are alike enough to let one hole stand on both planes for a write: about half alike at the least, 0.48 if the planes lie 0.5 apart, 0.91 at 1.6 (between them: assumed).	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830b	S05.N1	Both ends made ready	Nothing has crossed yet, so nothing of ours can have put it there.		holds		holds	holds	holds	holds	holds	silent	5		
+M830b	S05.N2	Both ends made ready	One act lays poles, ring and pressing weight ready on both planes.	yes	open	?ends_ready	open	open	silent	silent	open	silent	0		
+M830b	S05.N3	Both ends made ready	Lines come whole: there is at least one.		holds		silent	silent	holds	holds	holds	silent	3		
+M830b	S05.N4	Both ends made ready	The lines are too weak to snap, and strong enough to hold a tube if there is one.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S05.N5	Both ends made ready	Our plane is thin beside the way through, as every page takes it.		holds		silent	silent	holds	silent	holds	silent	2		
+M830b	S05.N6	Both ends made ready	The bulk is filled as 676 has it.	yes	open	?filled	open	open	silent	silent	open	silent	0		
+M830b	S06.N1	The opening	The planes rest at a distance at which the opening of a tube was run.		clash		silent	silent	clash	silent	clash	silent	2		
+M830b	S06.N2	The opening	As many poles lie here as there, of opposite signs.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S06.N3	The opening	The middle is empty when the planes are pressed there.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S06.N4	The opening	What lies ready holds the empty tube that has just opened: planes at just its distance, or a ring of just the weight.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S06.N5	The opening	It opens at its full size, at one stroke: known laws let a face start from a point, full a clock later.		clash		clash	clash	clash	silent	clash	silent	4		
+M830b	S06.N6	The opening	For a tube: walls that meet part whole and join round the rim.	yes	open	?parts_whole	open	open	silent	silent	open	silent	0		
+M830b	S06.N7	The opening	For one hole on both planes: something brings E together there at one stroke.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830b	S06.N8	The opening	The sharing comes first, and what is shared opens the corridor and holds it.		open	?sharing_used	open	open	open	open	open	silent	5		
+M830b	S07.N1	The middle	If a weight is to stand in the middle of a tube, something brings it to the exact centre.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S07.N2	The middle	A tube is wide enough for what comes to weigh in its middle.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S07.N3	The middle	The thing in the middle is a hole: gravity itself.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S07.N4	The middle	And it is the README itself, no second thing.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830b	S08.N1	The hold	This shape has been shown to stand in the round.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S08.N2	The hold	Nothing pushes it off sideways. (Nothing holds it there either: its glow shoves the one hole 2e4; 7e5 of its radii during the write, 1e-13; 1e-10 m, and the lines go along with it.)		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S08.N3	The hold	Something keeps the ring in its place.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S08.N4	The hold	Something keeps a weight in the middle of a tube.	yes	open	?hole_held	open	open	open	silent	open	silent	0		
+M830b	S08.N5	The hold	The ring isn't matter: what centres the tube is part of the corridor, and no mass is.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S08.N6	The hold	A hole with both planes in it stays round when dented: with 0 to 5 lobes nothing falls, if the planes rest 0.5 to 2 of its radii apart.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830b	S08.N7	The hold	What stands there is the shape that was worked: these planes, these lines, this weight, this width.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S09.N1	The way in	The README finds the mouth. On the lines the aim follows by itself, for they end on the hole and go along with it. A tube's mouth, or light, has to be aimed.		open	?mouth_held	open	open	open	silent	open	silent	4		
+M830b	S09.N2	The way in	The ring doesn't stop the README.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S09.N3	The way in	If the README is gathered in a hole in the middle of a tube, something carries it off our plane to that hole, and from there to theirs: neither plane touches it.	yes	open	?off_plane	open	open	silent	silent	open	silent	0		
+M830b	S10.N1	The write	The corridor is open and has kept its size.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S10.N2	The write	All of it stands for the whole write.		open	?hole_held	open	open	open	silent	open	silent	4		
+M830b	S10.N3	The write	A second hole doesn't glow away before the end.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S10.N4	The write	The pull keeps to one part in a hundred.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S10.N5	The write	What passes at one moment doesn't burst the tube.	yes	holds		holds	holds	holds	holds	holds	silent	0		
+M830b	S10.N6	The write	If it gathers bit by bit, something keeps in the middle what is there so far. (A hole of E that is there already keeps it.)	yes	open	?pile_held	open	open	silent	silent	open	silent	0		
+M830b	S10.N7	The write	And there is room for its bits: a hole with a share u of the energy holds only u to the 3/2 of the bits. (A hole of E holds just all.)	yes	open	?store	open	open	silent	silent	open	silent	0		
+M830b	S10.N8	The write	A tube still stands when all of E is in its middle, planes and lines as they were.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S10.N9	The write	The README is one whole at every moment, not a part here and a part there.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830b	S10.N10	The write	The hole keeps its size during the write: what the README's own stream brings is just what the hole glows out, 0.47 of E. Only one quick write does that; every slower one has to be fed by others, with 1e6; 1e3 E if it takes a second.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S11.N1	The flip	The flip lasts one instant. The write keeps its own length.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S11.N2	The flip	What flips is a hole, and holds its own bits: so all of E, at one stroke. Of P parts, each a hole, each has room for one over root P of its bits.		holds		holds	holds	holds	holds	holds	silent	5		
+M830b	S11.N3	The flip	The sign's turn: it goes in with our signs, and the middle turns them over. This costs nothing.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S11.N4	The flip	A bundle's turn: if the carrier travels as a bundle, as light would, and goes through the middle, something pays 4 E below nought. Charge on the lines has no bundle and doesn't owe it.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S11.N5	The flip	The place's room. Held whole at its own size the README flips at a place as wide as itself. That asks 4 E below nought on a ray, whatever goes through and whatever it is written in. Only a narrower place asks less, 4e-5; 1e-3 E at 15,800 lines, and no word of M's has one.		open	?throat_open	open	open	open	silent	open	silent	4		
+M830b	S11.N6	The flip	And if it is a hole of E, a law turns all of its bits from black to white at one stroke. (The flip is that. How its order and energy leave, together, is S12.)	yes	open	?let_out	open	open	silent	silent	open	silent	0		
+M830b	S11.N7	The flip	It goes through the middle.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830b	S11.N8	The flip	When it flips the whole README is there, and way, planes and lines are as they were.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S12.N1	Out on their side	The way out stays open until all is out, 0.15 to 0.35 millionths; thousandths of a second, 8e18; 3e20 clocks. By known law a white edge lasts 44; 48. By M 850 the corridor itself, which is the README, keeps it.		open	?white_held	open	open	open	open	open	silent	5		
+M830b	S12.N2	Out on their side	More than half gets over at the first go; the rest can go again.		open	?let_out	open	open	open	silent	open	silent	4		
+M830b	S12.N3	Out on their side	Colour and order are kept.		open	?let_out	open	open	open	silent	open	silent	4		
+M830b	S12.N4	Out on their side	It comes out with their signs.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S12.N5	Out on their side	All of it goes to n, and none of it home. As light, in a few clocks, each plane gets half, as a mean. One way it can go only along the lines, and only slowly.	yes	open	?to_n	open	open	open	silent	open	silent	0		
+M830b	S12.N6	Out on their side	Nothing stays behind: what is left in the hole when the first plane comes off gets to n as well. By itself it falls to the plane that still holds, and that is ours if all of E runs to n.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S12.N7	Out on their side	Its energy stays with its order until all of it is out: so many bits have room in so small a place only with all of E.		holds		holds	holds	holds	holds	holds	silent	5		
+M830b	S13.N1	The shutting	All of the README is over.		holds		holds	holds	holds	holds	holds	silent	5		
+M830b	S13.N2	The shutting	The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.		clash		clash	clash	clash	silent	clash	silent	4		
+M830b	S13.N3	The shutting	The middle is empty, as in all the runs.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S13.N4	The shutting	If a hole is still there, something ends it and gives its energy to n.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S14.N1	What is left	No hole is left.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S14.N2	What is left	One E, the README's, has gone over to n. (What the write brought along has glowed out, half here and half there.)		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S14.N3	What is left	The loose ends of the lines add up to nought.		holds		silent	holds	silent	silent	holds	silent	2		
+M830b	S14.N4	What is left	As much time has gone by there as here: side by side the two clocks keep step, to 1e-7; 2e-10.		holds		silent	holds	holds	silent	holds	silent	3		
+M830b	S15.N1	Taking up	All that is out is the object's own list.		holds		holds	holds	holds	holds	holds	silent	5		
+M830b	S15.N2	Taking up	Something takes it up, keeps it until all is in, and hands each part its piece.	yes	open	?caught	open	open	silent	silent	open	silent	0		
+M830b	S15.N3	Taking up	The copy takes up next to nothing of the energy: 2e-17; 6e-16 of E at the most. By M 155 and 280 the rest goes into position n's own room there.		open	?passes_by	open	open	open	silent	open	silent	4		
+M830b	S16.N1	The build	As much of their own matter as the body has is at the spot. (Whose it is M has said: theirs.)		open	?brought	open	open	open	silent	open	silent	4		
+M830b	S16.N2	The build	All parts start at one 'now'.	yes	open	?one_start	open	open	silent	silent	open	silent	0		
+M830b	S17.N1	End	The copy is the object, to the last bit.		holds		holds	holds	holds	holds	holds	silent	5		
+M830b	S17.N2	End	The corridor is shut.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S17.N3	End	No rest mass went over, and the hand is the object's.		holds		holds	holds	holds	silent	holds	silent	4		
+M830b	S17.N4	End	The README is with its copy and nowhere on the way: no step has left a second one behind. (It says nothing on the object itself.)		holds		holds	holds	holds	holds	holds	silent	5		
+M830a	S01.N3	The sharing, then the read	First of all the two positions are entangled: a machine does it, through something that reaches both.	yes	open	?entangler ?reaches_both	open	open	silent	silent	open	silent	0		
+M830a	S01.N1	The sharing, then the read	The object is there, whole, and hasn't been read before.		holds		holds	holds	holds	holds	holds	silent	5		
+M830a	S01.N2	The sharing, then the read	Something reads a whole body at one instant.	yes	open	?reader	open	open	silent	silent	open	silent	0		
+M830a	S02.N1	The energy	There is enough for the README, for what stands beside it in the middle, for the rings, and for what the write brings along and the hole glows away again, 0.47 of E.		open	?supplied	open	open	open	silent	open	silent	4		
+M830a	S02.N2	The energy	README and hole together are one E, not two.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S03.N1	Written onto what crosses	The list is there, whole.		holds		holds	holds	holds	holds	holds	silent	5		
+M830a	S03.N2	Written onto what crosses	Something turns the list into what crosses.	yes	open	?writer	open	open	silent	silent	open	silent	0		
+M830a	S03.N3	Written onto what crosses	What it is written in has no rest mass anywhere near the corridor.		holds		holds	silent	holds	silent	holds	silent	3		
+M830a	S03.N4	Written onto what crosses	Both signs of charge stay in balance to a few tens at every moment.	yes	open	?balanced	open	open	silent	silent	open	silent	0		
+M830a	S03.N5	Written onto what crosses	The list stays unsettled until it is at n.	yes	open	?unsettled	open	open	silent	silent	open	silent	0		
+M830a	S03.N6	Written onto what crosses	It isn't light: light never crosses. It behaves as light would.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830a	S04.N1	The plane beside ours	The plane beside ours is the one that was chosen.		open	?chosen_here	open	open	open	silent	open	silent	4		
+M830a	S04.N2	The plane beside ours	Something rests the two planes apart, and the bulk between them unbent.	yes	open	?gap_held	open	open	silent	silent	open	silent	0		
+M830a	S04.N3	The plane beside ours	So near that measured gravity doesn't notice.		holds		silent	silent	holds	silent	holds	silent	2		
+M830a	S04.N4	The plane beside ours	Our dark energy comes out right with a plane so near: only if their own leak is as strong as ours, to 2; 1 in 10,000 in its mean, and to 1e-11; 1e-14 in its swing. (The fields are common to all, the leak isn't.)		open	an amount: leak	silent	silent	open	silent	open	silent	2		
+M830a	S04.N5	The plane beside ours	It is near only here, and only while the corridor is there (126).		open	?drawn_here	open	open	open	silent	open	silent	4		
+M830a	S04.N6	The plane beside ours	Our own plane's two sides are alike enough to let one hole stand on both planes for a write: about half alike at the least, 0.48 if the planes lie 0.5 apart, 0.91 at 1.6 (between them: assumed).	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830a	S05.N1	Both ends made ready	Nothing has crossed yet, so nothing of ours can have put it there.		holds		holds	holds	holds	holds	holds	silent	5		
+M830a	S05.N2	Both ends made ready	One act lays poles, ring and pressing weight ready on both planes.	yes	open	?ends_ready	open	open	silent	silent	open	silent	0		
+M830a	S05.N3	Both ends made ready	Lines come whole: there is at least one.		holds		silent	silent	holds	holds	holds	silent	3		
+M830a	S05.N4	Both ends made ready	The lines are too weak to snap, and strong enough to hold a tube if there is one.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S05.N5	Both ends made ready	Our plane is thin beside the way through, as every page takes it.		holds		silent	silent	holds	silent	holds	silent	2		
+M830a	S05.N6	Both ends made ready	The bulk is filled as 676 has it.	yes	open	?filled	open	open	silent	silent	open	silent	0		
+M830a	S06.N1	The opening	The planes rest at a distance at which the opening of a tube was run.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S06.N2	The opening	As many poles lie here as there, of opposite signs.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S06.N3	The opening	The middle is empty when the planes are pressed there.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S06.N4	The opening	What lies ready holds the empty tube that has just opened: planes at just its distance, or a ring of just the weight.		holds		holds	silent	holds	silent	holds	silent	3		
+M830a	S06.N5	The opening	It opens at its full size, at one stroke: known laws let a face start from a point, full a clock later.		clash		clash	clash	clash	silent	clash	silent	4		
+M830a	S06.N6	The opening	For a tube: walls that meet part whole and join round the rim.	yes	open	?parts_whole	open	open	silent	silent	open	silent	0		
+M830a	S06.N7	The opening	For one hole on both planes: something brings E together there at one stroke.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830a	S06.N8	The opening	The sharing comes first, and what is shared opens the corridor and holds it.		open	?sharing_used	open	open	open	open	open	silent	5		
+M830a	S07.N1	The middle	If a weight is to stand in the middle of a tube, something brings it to the exact centre.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S07.N2	The middle	A tube is wide enough for what comes to weigh in its middle.		holds		holds	silent	holds	silent	holds	silent	3		
+M830a	S07.N3	The middle	The thing in the middle is a hole: gravity itself.		holds		silent	holds	holds	silent	holds	silent	3		
+M830a	S07.N4	The middle	And it is the README itself, no second thing.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830a	S08.N1	The hold	This shape has been shown to stand in the round.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S08.N2	The hold	Nothing pushes it off sideways. (Nothing holds it there either: its glow shoves the one hole 2e4; 7e5 of its radii during the write, 1e-13; 1e-10 m, and the lines go along with it.)		open	?ring_one_body	open	open	open	silent	open	silent	4		
+M830a	S08.N3	The hold	Something keeps the ring in its place.		open	?ring_held	open	open	open	silent	open	silent	4		
+M830a	S08.N4	The hold	Something keeps a weight in the middle of a tube.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S08.N5	The hold	The ring isn't matter: what centres the tube is part of the corridor, and no mass is.		open	?ring_no_matter	open	open	open	silent	open	silent	4		
+M830a	S08.N6	The hold	A hole with both planes in it stays round when dented: with 0 to 5 lobes nothing falls, if the planes rest 0.5 to 2 of its radii apart.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830a	S08.N7	The hold	What stands there is the shape that was worked: these planes, these lines, this weight, this width.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S09.N1	The way in	The README finds the mouth. On the lines the aim follows by itself, for they end on the hole and go along with it. A tube's mouth, or light, has to be aimed.		open	?mouth_held	open	open	open	silent	open	silent	4		
+M830a	S09.N2	The way in	The ring doesn't stop the README.		open	?ring_lets_by	open	open	open	silent	open	silent	4		
+M830a	S09.N3	The way in	If the README is gathered in a hole in the middle of a tube, something carries it off our plane to that hole, and from there to theirs: neither plane touches it.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830a	S10.N1	The write	The corridor is open and has kept its size.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S10.N2	The write	All of it stands for the whole write.		open	?ring_held ?ring_one_body	open	open	open	silent	open	silent	4		
+M830a	S10.N3	The write	A second hole doesn't glow away before the end.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S10.N4	The write	The pull keeps to one part in a hundred.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S10.N5	The write	What passes at one moment doesn't burst the tube.		holds		silent	silent	holds	silent	holds	silent	2		
+M830a	S10.N6	The write	If it gathers bit by bit, something keeps in the middle what is there so far. (A hole of E that is there already keeps it.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830a	S10.N7	The write	And there is room for its bits: a hole with a share u of the energy holds only u to the 3/2 of the bits. (A hole of E holds just all.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830a	S10.N8	The write	A tube still stands when all of E is in its middle, planes and lines as they were.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830a	S10.N9	The write	The README is one whole at every moment, not a part here and a part there.		holds		holds	silent	holds	silent	holds	silent	3		
+M830a	S10.N10	The write	The hole keeps its size during the write: what the README's own stream brings is just what the hole glows out, 0.47 of E. Only one quick write does that; every slower one has to be fed by others, with 1e6; 1e3 E if it takes a second.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S11.N1	The flip	The flip lasts one instant. The write keeps its own length.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S11.N2	The flip	What flips is a hole, and holds its own bits: so all of E, at one stroke. Of P parts, each a hole, each has room for one over root P of its bits.		clash		silent	silent	clash	clash	clash	silent	3		
+M830a	S11.N3	The flip	The sign's turn: it goes in with our signs, and the middle turns them over. This costs nothing.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S11.N4	The flip	A bundle's turn: if the carrier travels as a bundle, as light would, and goes through the middle, something pays 4 E below nought. Charge on the lines has no bundle and doesn't owe it.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S11.N5	The flip	The place's room. Held whole at its own size the README flips at a place as wide as itself. That asks 4 E below nought on a ray, whatever goes through and whatever it is written in. Only a narrower place asks less, 4e-5; 1e-3 E at 15,800 lines, and no word of M's has one.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S11.N6	The flip	And if it is a hole of E, a law turns all of its bits from black to white at one stroke. (The flip is that. How its order and energy leave, together, is S12.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+M830a	S11.N7	The flip	It goes through the middle.	yes	open	?waist_is_middle	open	open	silent	silent	open	silent	0		
+M830a	S11.N8	The flip	When it flips the whole README is there, and way, planes and lines are as they were.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S12.N1	Out on their side	The way out stays open until all is out, 0.15 to 0.35 millionths; thousandths of a second, 8e18; 3e20 clocks. By known law a white edge lasts 44; 48. By M 850 the corridor itself, which is the README, keeps it.	yes	holds		holds	holds	holds	holds	holds	silent	0		
+M830a	S12.N2	Out on their side	More than half gets over at the first go; the rest can go again.		holds		holds	silent	holds	silent	holds	silent	3		
+M830a	S12.N3	Out on their side	Colour and order are kept.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S12.N4	Out on their side	It comes out with their signs.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S12.N5	Out on their side	All of it goes to n, and none of it home. As light, in a few clocks, each plane gets half, as a mean. One way it can go only along the lines, and only slowly.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+M830a	S12.N6	Out on their side	Nothing stays behind: what is left in the hole when the first plane comes off gets to n as well. By itself it falls to the plane that still holds, and that is ours if all of E runs to n.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S12.N7	Out on their side	Its energy stays with its order until all of it is out: so many bits have room in so small a place only with all of E.	yes	holds		holds	holds	holds	holds	holds	silent	0		
+M830a	S13.N1	The shutting	All of the README is over.		holds		holds	holds	holds	holds	holds	silent	5		
+M830a	S13.N2	The shutting	The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.		open	?let_go	open	open	open	silent	open	silent	4		
+M830a	S13.N3	The shutting	The middle is empty, as in all the runs.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S13.N4	The shutting	If a hole is still there, something ends it and gives its energy to n.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S14.N1	What is left	No hole is left.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S14.N2	What is left	One E, the README's, has gone over to n. (What the write brought along has glowed out, half here and half there.)		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S14.N3	What is left	The loose ends of the lines add up to nought.		holds		silent	holds	silent	silent	holds	silent	2		
+M830a	S14.N4	What is left	As much time has gone by there as here: side by side the two clocks keep step, to 1e-7; 2e-10.		holds		silent	holds	holds	silent	holds	silent	3		
+M830a	S15.N1	Taking up	All that is out is the object's own list.		holds		holds	holds	holds	holds	holds	silent	5		
+M830a	S15.N2	Taking up	Something takes it up, keeps it until all is in, and hands each part its piece.	yes	open	?caught	open	open	silent	silent	open	silent	0		
+M830a	S15.N3	Taking up	The copy takes up next to nothing of the energy: 2e-17; 6e-16 of E at the most. By M 155 and 280 the rest goes into position n's own room there.		open	?passes_by	open	open	open	silent	open	silent	4		
+M830a	S16.N1	The build	As much of their own matter as the body has is at the spot. (Whose it is M has said: theirs.)		open	?brought	open	open	open	silent	open	silent	4		
+M830a	S16.N2	The build	All parts start at one 'now'.	yes	open	?one_start	open	open	silent	silent	open	silent	0		
+M830a	S17.N1	End	The copy is the object, to the last bit.		holds		holds	holds	holds	holds	holds	silent	5		
+M830a	S17.N2	End	The corridor is shut.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S17.N3	End	No rest mass went over, and the hand is the object's.		holds		holds	holds	holds	silent	holds	silent	4		
+M830a	S17.N4	End	The README is with its copy and nowhere on the way: no step has left a second one behind. (It says nothing on the object itself.)		holds		holds	holds	holds	holds	holds	silent	5		
+T784	S01.N3	The sharing, then the read	First of all the two positions are entangled: a machine does it, through something that reaches both.	yes	open	?entangler ?reaches_both	open	open	silent	silent	open	silent	0		
+T784	S01.N1	The sharing, then the read	The object is there, whole, and hasn't been read before.		holds		holds	holds	holds	holds	holds	silent	5		
+T784	S01.N2	The sharing, then the read	Something reads a whole body at one instant.	yes	open	?reader	open	open	silent	silent	open	silent	0		
+T784	S02.N1	The energy	There is enough for the README, for what stands beside it in the middle, for the rings, and for what the write brings along and the hole glows away again, 0.47 of E.		open	?supplied	open	open	open	silent	open	silent	4		
+T784	S02.N2	The energy	README and hole together are one E, not two.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S03.N1	Written onto what crosses	The list is there, whole.		holds		holds	holds	holds	holds	holds	silent	5		
+T784	S03.N2	Written onto what crosses	Something turns the list into what crosses.	yes	open	?writer	open	open	silent	silent	open	silent	0		
+T784	S03.N3	Written onto what crosses	What it is written in has no rest mass anywhere near the corridor.		holds		holds	silent	holds	silent	holds	silent	3		
+T784	S03.N4	Written onto what crosses	Both signs of charge stay in balance to a few tens at every moment.	yes	open	?balanced	open	open	silent	silent	open	silent	0		
+T784	S03.N5	Written onto what crosses	The list stays unsettled until it is at n.	yes	open	?unsettled	open	open	silent	silent	open	silent	0		
+T784	S03.N6	Written onto what crosses	It isn't light: light never crosses. It behaves as light would.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+T784	S04.N1	The plane beside ours	The plane beside ours is the one that was chosen.		open	?chosen_here	open	open	open	silent	open	silent	4		
+T784	S04.N2	The plane beside ours	Something rests the two planes apart, and the bulk between them unbent.	yes	open	?gap_held	open	open	silent	silent	open	silent	0		
+T784	S04.N3	The plane beside ours	So near that measured gravity doesn't notice.		holds		silent	silent	holds	silent	holds	silent	2		
+T784	S04.N4	The plane beside ours	Our dark energy comes out right with a plane so near: only if their own leak is as strong as ours, to 2; 1 in 10,000 in its mean, and to 1e-11; 1e-14 in its swing. (The fields are common to all, the leak isn't.)		open	an amount: leak	silent	silent	open	silent	open	silent	2		
+T784	S04.N5	The plane beside ours	It is near only here, and only while the corridor is there (126).		open	?drawn_here	open	open	open	silent	open	silent	4		
+T784	S04.N6	The plane beside ours	Our own plane's two sides are alike enough to let one hole stand on both planes for a write: about half alike at the least, 0.48 if the planes lie 0.5 apart, 0.91 at 1.6 (between them: assumed).	yes	holds		holds	holds	holds	silent	holds	silent	0		
+T784	S05.N1	Both ends made ready	Nothing has crossed yet, so nothing of ours can have put it there.		holds		holds	holds	holds	holds	holds	silent	5		
+T784	S05.N2	Both ends made ready	One act lays poles, ring and pressing weight ready on both planes.	yes	open	?ends_ready	open	open	silent	silent	open	silent	0		
+T784	S05.N3	Both ends made ready	Lines come whole: there is at least one.		holds		silent	silent	holds	holds	holds	silent	3		
+T784	S05.N4	Both ends made ready	The lines are too weak to snap, and strong enough to hold a tube if there is one.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S05.N5	Both ends made ready	Our plane is thin beside the way through, as every page takes it.		holds		silent	silent	holds	silent	holds	silent	2		
+T784	S05.N6	Both ends made ready	The bulk is filled as 676 has it.	yes	open	?filled	open	open	silent	silent	open	silent	0		
+T784	S06.N1	The opening	The planes rest at a distance at which the opening of a tube was run.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S06.N2	The opening	As many poles lie here as there, of opposite signs.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S06.N3	The opening	The middle is empty when the planes are pressed there.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S06.N4	The opening	What lies ready holds the empty tube that has just opened: planes at just its distance, or a ring of just the weight.		holds		holds	silent	holds	silent	holds	silent	3		
+T784	S06.N5	The opening	It opens at its full size, at one stroke: known laws let a face start from a point, full a clock later.		clash		clash	clash	clash	silent	clash	silent	4		
+T784	S06.N6	The opening	For a tube: walls that meet part whole and join round the rim.	yes	open	?parts_whole	open	open	silent	silent	open	silent	0		
+T784	S06.N7	The opening	For one hole on both planes: something brings E together there at one stroke.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+T784	S06.N8	The opening	The sharing comes first, and what is shared opens the corridor and holds it.		open	?sharing_used	open	open	open	open	open	silent	5		
+T784	S07.N1	The middle	If a weight is to stand in the middle of a tube, something brings it to the exact centre.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S07.N2	The middle	A tube is wide enough for what comes to weigh in its middle.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S07.N3	The middle	The thing in the middle is a hole: gravity itself.		clash		clash	clash	clash	silent	clash	silent	4		
+T784	S07.N4	The middle	And it is the README itself, no second thing.	yes	clash		clash	clash	silent	silent	clash	silent	0		
+T784	S08.N1	The hold	This shape has been shown to stand in the round.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S08.N2	The hold	Nothing pushes it off sideways. (Nothing holds it there either: its glow shoves the one hole 2e4; 7e5 of its radii during the write, 1e-13; 1e-10 m, and the lines go along with it.)		open	?ring_one_body	open	open	open	silent	open	silent	4		
+T784	S08.N3	The hold	Something keeps the ring in its place.		open	?ring_held	open	open	open	silent	open	silent	4		
+T784	S08.N4	The hold	Something keeps a weight in the middle of a tube.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S08.N5	The hold	The ring isn't matter: what centres the tube is part of the corridor, and no mass is.		open	?ring_no_matter	open	open	open	silent	open	silent	4		
+T784	S08.N6	The hold	A hole with both planes in it stays round when dented: with 0 to 5 lobes nothing falls, if the planes rest 0.5 to 2 of its radii apart.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+T784	S08.N7	The hold	What stands there is the shape that was worked: these planes, these lines, this weight, this width.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S09.N1	The way in	The README finds the mouth. On the lines the aim follows by itself, for they end on the hole and go along with it. A tube's mouth, or light, has to be aimed.		open	?mouth_held	open	open	open	silent	open	silent	4		
+T784	S09.N2	The way in	The ring doesn't stop the README.		open	?ring_lets_by	open	open	open	silent	open	silent	4		
+T784	S09.N3	The way in	If the README is gathered in a hole in the middle of a tube, something carries it off our plane to that hole, and from there to theirs: neither plane touches it.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+T784	S10.N1	The write	The corridor is open and has kept its size.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S10.N2	The write	All of it stands for the whole write.		open	?ring_held ?ring_one_body	open	open	open	silent	open	silent	4		
+T784	S10.N3	The write	A second hole doesn't glow away before the end.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S10.N4	The write	The pull keeps to one part in a hundred.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S10.N5	The write	What passes at one moment doesn't burst the tube.		holds		silent	silent	holds	silent	holds	silent	2		
+T784	S10.N6	The write	If it gathers bit by bit, something keeps in the middle what is there so far. (A hole of E that is there already keeps it.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+T784	S10.N7	The write	And there is room for its bits: a hole with a share u of the energy holds only u to the 3/2 of the bits. (A hole of E holds just all.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+T784	S10.N8	The write	A tube still stands when all of E is in its middle, planes and lines as they were.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+T784	S10.N9	The write	The README is one whole at every moment, not a part here and a part there.		holds		holds	silent	holds	silent	holds	silent	3		
+T784	S10.N10	The write	The hole keeps its size during the write: what the README's own stream brings is just what the hole glows out, 0.47 of E. Only one quick write does that; every slower one has to be fed by others, with 1e6; 1e3 E if it takes a second.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S11.N1	The flip	The flip lasts one instant. The write keeps its own length.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S11.N2	The flip	What flips is a hole, and holds its own bits: so all of E, at one stroke. Of P parts, each a hole, each has room for one over root P of its bits.	yes	holds		holds	holds	holds	holds	holds	silent	0		
+T784	S11.N3	The flip	The sign's turn: it goes in with our signs, and the middle turns them over. This costs nothing.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S11.N4	The flip	A bundle's turn: if the carrier travels as a bundle, as light would, and goes through the middle, something pays 4 E below nought. Charge on the lines has no bundle and doesn't owe it.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S11.N5	The flip	The place's room. Held whole at its own size the README flips at a place as wide as itself. That asks 4 E below nought on a ray, whatever goes through and whatever it is written in. Only a narrower place asks less, 4e-5; 1e-3 E at 15,800 lines, and no word of M's has one.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S11.N6	The flip	And if it is a hole of E, a law turns all of its bits from black to white at one stroke. (The flip is that. How its order and energy leave, together, is S12.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+T784	S11.N7	The flip	It goes through the middle.	yes	open	?waist_is_middle	open	open	silent	silent	open	silent	0		
+T784	S11.N8	The flip	When it flips the whole README is there, and way, planes and lines are as they were.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S12.N1	Out on their side	The way out stays open until all is out, 0.15 to 0.35 millionths; thousandths of a second, 8e18; 3e20 clocks. By known law a white edge lasts 44; 48. By M 850 the corridor itself, which is the README, keeps it.	yes	holds		holds	holds	holds	holds	holds	silent	0		
+T784	S12.N2	Out on their side	More than half gets over at the first go; the rest can go again.		holds		holds	silent	holds	silent	holds	silent	3		
+T784	S12.N3	Out on their side	Colour and order are kept.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S12.N4	Out on their side	It comes out with their signs.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S12.N5	Out on their side	All of it goes to n, and none of it home. As light, in a few clocks, each plane gets half, as a mean. One way it can go only along the lines, and only slowly.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+T784	S12.N6	Out on their side	Nothing stays behind: what is left in the hole when the first plane comes off gets to n as well. By itself it falls to the plane that still holds, and that is ours if all of E runs to n.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S12.N7	Out on their side	Its energy stays with its order until all of it is out: so many bits have room in so small a place only with all of E.	yes	holds		holds	holds	holds	holds	holds	silent	0		
+T784	S13.N1	The shutting	All of the README is over.		holds		holds	holds	holds	holds	holds	silent	5		
+T784	S13.N2	The shutting	The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.		open	?let_go	open	open	open	silent	open	silent	4		
+T784	S13.N3	The shutting	The middle is empty, as in all the runs.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S13.N4	The shutting	If a hole is still there, something ends it and gives its energy to n.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S14.N1	What is left	No hole is left.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S14.N2	What is left	One E, the README's, has gone over to n. (What the write brought along has glowed out, half here and half there.)		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S14.N3	What is left	The loose ends of the lines add up to nought.		holds		silent	holds	silent	silent	holds	silent	2		
+T784	S14.N4	What is left	As much time has gone by there as here: side by side the two clocks keep step, to 1e-7; 2e-10.		holds		silent	holds	holds	silent	holds	silent	3		
+T784	S15.N1	Taking up	All that is out is the object's own list.		holds		holds	holds	holds	holds	holds	silent	5		
+T784	S15.N2	Taking up	Something takes it up, keeps it until all is in, and hands each part its piece.	yes	open	?caught	open	open	silent	silent	open	silent	0		
+T784	S15.N3	Taking up	The copy takes up next to nothing of the energy: 2e-17; 6e-16 of E at the most. By M 155 and 280 the rest goes into position n's own room there.		open	?passes_by	open	open	open	silent	open	silent	4		
+T784	S16.N1	The build	As much of their own matter as the body has is at the spot. (Whose it is M has said: theirs.)		open	?brought	open	open	open	silent	open	silent	4		
+T784	S16.N2	The build	All parts start at one 'now'.	yes	open	?one_start	open	open	silent	silent	open	silent	0		
+T784	S17.N1	End	The copy is the object, to the last bit.		holds		holds	holds	holds	holds	holds	silent	5		
+T784	S17.N2	End	The corridor is shut.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S17.N3	End	No rest mass went over, and the hand is the object's.		holds		holds	holds	holds	silent	holds	silent	4		
+T784	S17.N4	End	The README is with its copy and nowhere on the way: no step has left a second one behind. (It says nothing on the object itself.)		holds		holds	holds	holds	holds	holds	silent	5		
+L792	S01.N3	The sharing, then the read	First of all the two positions are entangled: a machine does it, through something that reaches both.	yes	open	?entangler ?reaches_both	open	open	silent	silent	open	silent	0		
+L792	S01.N1	The sharing, then the read	The object is there, whole, and hasn't been read before.		holds		holds	holds	holds	holds	holds	silent	5		
+L792	S01.N2	The sharing, then the read	Something reads a whole body at one instant.	yes	open	?reader	open	open	silent	silent	open	silent	0		
+L792	S02.N1	The energy	There is enough for the README, for what stands beside it in the middle, for the rings, and for what the write brings along and the hole glows away again, 0.47 of E.		open	?supplied	open	open	open	silent	open	silent	4		
+L792	S02.N2	The energy	README and hole together are one E, not two.		clash		clash	clash	clash	silent	clash	silent	4		
+L792	S03.N1	Written onto what crosses	The list is there, whole.		holds		holds	holds	holds	holds	holds	silent	5		
+L792	S03.N2	Written onto what crosses	Something turns the list into what crosses.	yes	open	?writer	open	open	silent	silent	open	silent	0		
+L792	S03.N3	Written onto what crosses	What it is written in has no rest mass anywhere near the corridor.		holds		holds	silent	holds	silent	holds	silent	3		
+L792	S03.N4	Written onto what crosses	Both signs of charge stay in balance to a few tens at every moment.	yes	open	?balanced	open	open	silent	silent	open	silent	0		
+L792	S03.N5	Written onto what crosses	The list stays unsettled until it is at n.	yes	open	?unsettled	open	open	silent	silent	open	silent	0		
+L792	S03.N6	Written onto what crosses	It isn't light: light never crosses. It behaves as light would.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+L792	S04.N1	The plane beside ours	The plane beside ours is the one that was chosen.		open	?chosen_here	open	open	open	silent	open	silent	4		
+L792	S04.N2	The plane beside ours	Something rests the two planes apart, and the bulk between them unbent.	yes	open	?gap_held	open	open	silent	silent	open	silent	0		
+L792	S04.N3	The plane beside ours	So near that measured gravity doesn't notice.		holds		silent	silent	holds	silent	holds	silent	2		
+L792	S04.N4	The plane beside ours	Our dark energy comes out right with a plane so near: only if their own leak is as strong as ours, to 2; 1 in 10,000 in its mean, and to 1e-11; 1e-14 in its swing. (The fields are common to all, the leak isn't.)		open	an amount: leak	silent	silent	open	silent	open	silent	2		
+L792	S04.N5	The plane beside ours	It is near only here, and only while the corridor is there (126).		open	?drawn_here	open	open	open	silent	open	silent	4		
+L792	S04.N6	The plane beside ours	Our own plane's two sides are alike enough to let one hole stand on both planes for a write: about half alike at the least, 0.48 if the planes lie 0.5 apart, 0.91 at 1.6 (between them: assumed).	yes	holds		holds	holds	holds	silent	holds	silent	0		
+L792	S05.N1	Both ends made ready	Nothing has crossed yet, so nothing of ours can have put it there.		holds		holds	holds	holds	holds	holds	silent	5		
+L792	S05.N2	Both ends made ready	One act lays poles, ring and pressing weight ready on both planes.	yes	open	?ends_ready	open	open	silent	silent	open	silent	0		
+L792	S05.N3	Both ends made ready	Lines come whole: there is at least one.		holds		silent	silent	holds	holds	holds	silent	3		
+L792	S05.N4	Both ends made ready	The lines are too weak to snap, and strong enough to hold a tube if there is one.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S05.N5	Both ends made ready	Our plane is thin beside the way through, as every page takes it.		holds		silent	silent	holds	silent	holds	silent	2		
+L792	S05.N6	Both ends made ready	The bulk is filled as 676 has it.	yes	open	?filled	open	open	silent	silent	open	silent	0		
+L792	S06.N1	The opening	The planes rest at a distance at which the opening of a tube was run.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S06.N2	The opening	As many poles lie here as there, of opposite signs.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S06.N3	The opening	The middle is empty when the planes are pressed there.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S06.N4	The opening	What lies ready holds the empty tube that has just opened: planes at just its distance, or a ring of just the weight.		clash		silent	silent	clash	silent	clash	silent	2		
+L792	S06.N5	The opening	It opens at its full size, at one stroke: known laws let a face start from a point, full a clock later.		clash		clash	clash	clash	silent	clash	silent	4		
+L792	S06.N6	The opening	For a tube: walls that meet part whole and join round the rim.	yes	open	?parts_whole	open	open	silent	silent	open	silent	0		
+L792	S06.N7	The opening	For one hole on both planes: something brings E together there at one stroke.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+L792	S06.N8	The opening	The sharing comes first, and what is shared opens the corridor and holds it.		open	?sharing_used	open	open	open	open	open	silent	5		
+L792	S07.N1	The middle	If a weight is to stand in the middle of a tube, something brings it to the exact centre.		open	?middle_made	open	open	open	silent	open	silent	4		
+L792	S07.N2	The middle	A tube is wide enough for what comes to weigh in its middle.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S07.N3	The middle	The thing in the middle is a hole: gravity itself.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S07.N4	The middle	And it is the README itself, no second thing.	yes	clash		clash	clash	silent	silent	clash	silent	0		
+L792	S08.N1	The hold	This shape has been shown to stand in the round.		holds		silent	silent	silent	silent	holds	silent	1		
+L792	S08.N2	The hold	Nothing pushes it off sideways. (Nothing holds it there either: its glow shoves the one hole 2e4; 7e5 of its radii during the write, 1e-13; 1e-10 m, and the lines go along with it.)		open	?hole_held ?ring_held	silent	silent	silent	silent	open	silent	1		
+L792	S08.N3	The hold	Something keeps the ring in its place.		open	?ring_held	open	open	open	silent	open	silent	4		
+L792	S08.N4	The hold	Something keeps a weight in the middle of a tube.		open	?hole_held	open	open	open	silent	open	silent	4		
+L792	S08.N5	The hold	The ring isn't matter: what centres the tube is part of the corridor, and no mass is.		open	?ring_no_matter	open	open	open	silent	open	silent	4		
+L792	S08.N6	The hold	A hole with both planes in it stays round when dented: with 0 to 5 lobes nothing falls, if the planes rest 0.5 to 2 of its radii apart.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+L792	S08.N7	The hold	What stands there is the shape that was worked: these planes, these lines, this weight, this width.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S09.N1	The way in	The README finds the mouth. On the lines the aim follows by itself, for they end on the hole and go along with it. A tube's mouth, or light, has to be aimed.		open	?mouth_held	open	open	open	silent	open	silent	4		
+L792	S09.N2	The way in	The ring doesn't stop the README.		open	?ring_lets_by	open	open	open	silent	open	silent	4		
+L792	S09.N3	The way in	If the README is gathered in a hole in the middle of a tube, something carries it off our plane to that hole, and from there to theirs: neither plane touches it.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+L792	S10.N1	The write	The corridor is open and has kept its size.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S10.N2	The write	All of it stands for the whole write.		open	?hole_held ?ring_held	silent	silent	silent	silent	open	silent	1		
+L792	S10.N3	The write	A second hole doesn't glow away before the end.		holds		silent	silent	holds	silent	holds	silent	2		
+L792	S10.N4	The write	The pull keeps to one part in a hundred.		holds		silent	silent	holds	silent	holds	silent	2		
+L792	S10.N5	The write	What passes at one moment doesn't burst the tube.		open	an amount: lump, rim	silent	silent	open	silent	open	silent	2		
+L792	S10.N6	The write	If it gathers bit by bit, something keeps in the middle what is there so far. (A hole of E that is there already keeps it.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+L792	S10.N7	The write	And there is room for its bits: a hole with a share u of the energy holds only u to the 3/2 of the bits. (A hole of E holds just all.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+L792	S10.N8	The write	A tube still stands when all of E is in its middle, planes and lines as they were.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+L792	S10.N9	The write	The README is one whole at every moment, not a part here and a part there.		holds		holds	silent	holds	silent	holds	silent	3		
+L792	S10.N10	The write	The hole keeps its size during the write: what the README's own stream brings is just what the hole glows out, 0.47 of E. Only one quick write does that; every slower one has to be fed by others, with 1e6; 1e3 E if it takes a second.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S11.N1	The flip	The flip lasts one instant. The write keeps its own length.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S11.N2	The flip	What flips is a hole, and holds its own bits: so all of E, at one stroke. Of P parts, each a hole, each has room for one over root P of its bits.	yes	holds		holds	holds	holds	holds	holds	silent	0		
+L792	S11.N3	The flip	The sign's turn: it goes in with our signs, and the middle turns them over. This costs nothing.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S11.N4	The flip	A bundle's turn: if the carrier travels as a bundle, as light would, and goes through the middle, something pays 4 E below nought. Charge on the lines has no bundle and doesn't owe it.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S11.N5	The flip	The place's room. Held whole at its own size the README flips at a place as wide as itself. That asks 4 E below nought on a ray, whatever goes through and whatever it is written in. Only a narrower place asks less, 4e-5; 1e-3 E at 15,800 lines, and no word of M's has one.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S11.N6	The flip	And if it is a hole of E, a law turns all of its bits from black to white at one stroke. (The flip is that. How its order and energy leave, together, is S12.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+L792	S11.N7	The flip	It goes through the middle.	yes	open	?waist_is_middle	open	open	silent	silent	open	silent	0		
+L792	S11.N8	The flip	When it flips the whole README is there, and way, planes and lines are as they were.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S12.N1	Out on their side	The way out stays open until all is out, 0.15 to 0.35 millionths; thousandths of a second, 8e18; 3e20 clocks. By known law a white edge lasts 44; 48. By M 850 the corridor itself, which is the README, keeps it.	yes	holds		holds	holds	holds	holds	holds	silent	0		
+L792	S12.N2	Out on their side	More than half gets over at the first go; the rest can go again.		holds		holds	silent	holds	silent	holds	silent	3		
+L792	S12.N3	Out on their side	Colour and order are kept.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S12.N4	Out on their side	It comes out with their signs.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S12.N5	Out on their side	All of it goes to n, and none of it home. As light, in a few clocks, each plane gets half, as a mean. One way it can go only along the lines, and only slowly.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+L792	S12.N6	Out on their side	Nothing stays behind: what is left in the hole when the first plane comes off gets to n as well. By itself it falls to the plane that still holds, and that is ours if all of E runs to n.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S12.N7	Out on their side	Its energy stays with its order until all of it is out: so many bits have room in so small a place only with all of E.	yes	holds		holds	holds	holds	holds	holds	silent	0		
+L792	S13.N1	The shutting	All of the README is over.		holds		holds	holds	holds	holds	holds	silent	5		
+L792	S13.N2	The shutting	The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.		open	?let_go ?shut_on_hole	open	open	open	silent	open	silent	4		
+L792	S13.N3	The shutting	The middle is empty, as in all the runs.		clash		clash	clash	clash	silent	clash	silent	4		
+L792	S13.N4	The shutting	If a hole is still there, something ends it and gives its energy to n.		open	?hole_ended	open	open	open	silent	open	silent	4		
+L792	S14.N1	What is left	No hole is left.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S14.N2	What is left	One E, the README's, has gone over to n. (What the write brought along has glowed out, half here and half there.)		clash		clash	clash	clash	silent	clash	silent	4		
+L792	S14.N3	What is left	The loose ends of the lines add up to nought.		holds		silent	holds	silent	silent	holds	silent	2		
+L792	S14.N4	What is left	As much time has gone by there as here: side by side the two clocks keep step, to 1e-7; 2e-10.		holds		silent	holds	holds	silent	holds	silent	3		
+L792	S15.N1	Taking up	All that is out is the object's own list.		holds		holds	holds	holds	holds	holds	silent	5		
+L792	S15.N2	Taking up	Something takes it up, keeps it until all is in, and hands each part its piece.	yes	open	?caught	open	open	silent	silent	open	silent	0		
+L792	S15.N3	Taking up	The copy takes up next to nothing of the energy: 2e-17; 6e-16 of E at the most. By M 155 and 280 the rest goes into position n's own room there.		open	?passes_by	open	open	open	silent	open	silent	4		
+L792	S16.N1	The build	As much of their own matter as the body has is at the spot. (Whose it is M has said: theirs.)		open	?brought	open	open	open	silent	open	silent	4		
+L792	S16.N2	The build	All parts start at one 'now'.	yes	open	?one_start	open	open	silent	silent	open	silent	0		
+L792	S17.N1	End	The copy is the object, to the last bit.		holds		holds	holds	holds	holds	holds	silent	5		
+L792	S17.N2	End	The corridor is shut.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S17.N3	End	No rest mass went over, and the hand is the object's.		holds		holds	holds	holds	silent	holds	silent	4		
+L792	S17.N4	End	The README is with its copy and nowhere on the way: no step has left a second one behind. (It says nothing on the object itself.)		holds		holds	holds	holds	holds	holds	silent	5		
+ROWS	S01.N3	The sharing, then the read	First of all the two positions are entangled: a machine does it, through something that reaches both.	yes	open	?entangler ?reaches_both	open	open	silent	silent	open	silent	0		
+ROWS	S01.N1	The sharing, then the read	The object is there, whole, and hasn't been read before.		holds		holds	holds	holds	holds	holds	silent	5		
+ROWS	S01.N2	The sharing, then the read	Something reads a whole body at one instant.	yes	open	?reader	open	open	silent	silent	open	silent	0		
+ROWS	S02.N1	The energy	There is enough for the README, for what stands beside it in the middle, for the rings, and for what the write brings along and the hole glows away again, 0.47 of E.		open	?supplied	open	open	open	silent	open	silent	4		
+ROWS	S02.N2	The energy	README and hole together are one E, not two.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S03.N1	Written onto what crosses	The list is there, whole.		holds		holds	holds	holds	holds	holds	silent	5		
+ROWS	S03.N2	Written onto what crosses	Something turns the list into what crosses.	yes	open	?writer	open	open	silent	silent	open	silent	0		
+ROWS	S03.N3	Written onto what crosses	What it is written in has no rest mass anywhere near the corridor.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+ROWS	S03.N4	Written onto what crosses	Both signs of charge stay in balance to a few tens at every moment.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+ROWS	S03.N5	Written onto what crosses	The list stays unsettled until it is at n.	yes	open	?unsettled	open	open	silent	silent	open	silent	0		
+ROWS	S03.N6	Written onto what crosses	It isn't light: light never crosses. It behaves as light would.	yes	clash		clash	clash	silent	silent	clash	silent	0		
+ROWS	S04.N1	The plane beside ours	The plane beside ours is the one that was chosen.		open	?chosen_here	open	open	open	silent	open	silent	4		
+ROWS	S04.N2	The plane beside ours	Something rests the two planes apart, and the bulk between them unbent.	yes	open	?gap_held	open	open	silent	silent	open	silent	0		
+ROWS	S04.N3	The plane beside ours	So near that measured gravity doesn't notice.		holds		silent	holds	holds	silent	holds	silent	3		
+ROWS	S04.N4	The plane beside ours	Our dark energy comes out right with a plane so near: only if their own leak is as strong as ours, to 2; 1 in 10,000 in its mean, and to 1e-11; 1e-14 in its swing. (The fields are common to all, the leak isn't.)		open	an amount: leak	silent	silent	open	silent	open	silent	2		
+ROWS	S04.N5	The plane beside ours	It is near only here, and only while the corridor is there (126).		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S04.N6	The plane beside ours	Our own plane's two sides are alike enough to let one hole stand on both planes for a write: about half alike at the least, 0.48 if the planes lie 0.5 apart, 0.91 at 1.6 (between them: assumed).		open	an amount: alike	silent	silent	open	silent	open	silent	2		
+ROWS	S05.N1	Both ends made ready	Nothing has crossed yet, so nothing of ours can have put it there.		holds		holds	holds	holds	holds	holds	silent	5		
+ROWS	S05.N2	Both ends made ready	One act lays poles, ring and pressing weight ready on both planes.	yes	open	?ends_ready	open	open	silent	silent	open	silent	0		
+ROWS	S05.N3	Both ends made ready	Lines come whole: there is at least one.		clash		silent	clash	clash	clash	clash	silent	4		
+ROWS	S05.N4	Both ends made ready	The lines are too weak to snap, and strong enough to hold a tube if there is one.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S05.N5	Both ends made ready	Our plane is thin beside the way through, as every page takes it.		holds		silent	silent	holds	silent	holds	silent	2		
+ROWS	S05.N6	Both ends made ready	The bulk is filled as 676 has it.	yes	open	?filled	open	open	silent	silent	open	silent	0		
+ROWS	S06.N1	The opening	The planes rest at a distance at which the opening of a tube was run.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+ROWS	S06.N2	The opening	As many poles lie here as there, of opposite signs.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S06.N3	The opening	The middle is empty when the planes are pressed there.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S06.N4	The opening	What lies ready holds the empty tube that has just opened: planes at just its distance, or a ring of just the weight.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+ROWS	S06.N5	The opening	It opens at its full size, at one stroke: known laws let a face start from a point, full a clock later.		open	?stroke	open	open	open	silent	open	silent	4		
+ROWS	S06.N6	The opening	For a tube: walls that meet part whole and join round the rim.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+ROWS	S06.N7	The opening	For one hole on both planes: something brings E together there at one stroke.	yes	open	?stroke	open	open	silent	silent	open	silent	0		
+ROWS	S06.N8	The opening	The sharing comes first, and what is shared opens the corridor and holds it.		open	?sharing_used	open	open	open	open	open	silent	5		
+ROWS	S07.N1	The middle	If a weight is to stand in the middle of a tube, something brings it to the exact centre.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+ROWS	S07.N2	The middle	A tube is wide enough for what comes to weigh in its middle.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+ROWS	S07.N3	The middle	The thing in the middle is a hole: gravity itself.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S07.N4	The middle	And it is the README itself, no second thing.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+ROWS	S08.N1	The hold	This shape has been shown to stand in the round.		clash		clash	clash	clash	silent	clash	silent	4		
+ROWS	S08.N2	The hold	Nothing pushes it off sideways. (Nothing holds it there either: its glow shoves the one hole 2e4; 7e5 of its radii during the write, 1e-13; 1e-10 m, and the lines go along with it.)		clash		clash	clash	clash	silent	clash	silent	4		
+ROWS	S08.N3	The hold	Something keeps the ring in its place.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S08.N4	The hold	Something keeps a weight in the middle of a tube.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S08.N5	The hold	The ring isn't matter: what centres the tube is part of the corridor, and no mass is.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S08.N6	The hold	A hole with both planes in it stays round when dented: with 0 to 5 lobes nothing falls, if the planes rest 0.5 to 2 of its radii apart.		clash		clash	clash	clash	silent	clash	silent	4		
+ROWS	S08.N7	The hold	What stands there is the shape that was worked: these planes, these lines, this weight, this width.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S09.N1	The way in	The README finds the mouth. On the lines the aim follows by itself, for they end on the hole and go along with it. A tube's mouth, or light, has to be aimed.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S09.N2	The way in	The ring doesn't stop the README.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S09.N3	The way in	If the README is gathered in a hole in the middle of a tube, something carries it off our plane to that hole, and from there to theirs: neither plane touches it.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+ROWS	S10.N1	The write	The corridor is open and has kept its size.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S10.N2	The write	All of it stands for the whole write.		clash		silent	silent	clash	silent	clash	silent	2		
+ROWS	S10.N3	The write	A second hole doesn't glow away before the end.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S10.N4	The write	The pull keeps to one part in a hundred.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S10.N5	The write	What passes at one moment doesn't burst the tube.	yes	holds		holds	holds	holds	holds	holds	silent	0		
+ROWS	S10.N6	The write	If it gathers bit by bit, something keeps in the middle what is there so far. (A hole of E that is there already keeps it.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+ROWS	S10.N7	The write	And there is room for its bits: a hole with a share u of the energy holds only u to the 3/2 of the bits. (A hole of E holds just all.)	yes	holds		holds	holds	silent	silent	holds	silent	0		
+ROWS	S10.N8	The write	A tube still stands when all of E is in its middle, planes and lines as they were.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+ROWS	S10.N9	The write	The README is one whole at every moment, not a part here and a part there.	yes	holds		holds	holds	holds	silent	holds	silent	0		
+ROWS	S10.N10	The write	The hole keeps its size during the write: what the README's own stream brings is just what the hole glows out, 0.47 of E. Only one quick write does that; every slower one has to be fed by others, with 1e6; 1e3 E if it takes a second.		holds		silent	holds	silent	silent	holds	silent	2		
+ROWS	S11.N1	The flip	The flip lasts one instant. The write keeps its own length.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S11.N2	The flip	What flips is a hole, and holds its own bits: so all of E, at one stroke. Of P parts, each a hole, each has room for one over root P of its bits.		holds		holds	holds	holds	holds	holds	silent	5		
+ROWS	S11.N3	The flip	The sign's turn: it goes in with our signs, and the middle turns them over. This costs nothing.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S11.N4	The flip	A bundle's turn: if the carrier travels as a bundle, as light would, and goes through the middle, something pays 4 E below nought. Charge on the lines has no bundle and doesn't owe it.		open	?pays_light	open	open	open	silent	open	silent	4		
+ROWS	S11.N5	The flip	The place's room. Held whole at its own size the README flips at a place as wide as itself. That asks 4 E below nought on a ray, whatever goes through and whatever it is written in. Only a narrower place asks less, 4e-5; 1e-3 E at 15,800 lines, and no word of M's has one.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S11.N6	The flip	And if it is a hole of E, a law turns all of its bits from black to white at one stroke. (The flip is that. How its order and energy leave, together, is S12.)	yes	open	?let_out	open	open	silent	silent	open	silent	0		
+ROWS	S11.N7	The flip	It goes through the middle.	yes	holds		holds	holds	silent	silent	holds	silent	0		
+ROWS	S11.N8	The flip	When it flips the whole README is there, and way, planes and lines are as they were.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S12.N1	Out on their side	The way out stays open until all is out, 0.15 to 0.35 millionths; thousandths of a second, 8e18; 3e20 clocks. By known law a white edge lasts 44; 48. By M 850 the corridor itself, which is the README, keeps it.		open	?white_held	open	open	open	open	open	silent	5		
+ROWS	S12.N2	Out on their side	More than half gets over at the first go; the rest can go again.		open	?let_out	open	open	open	silent	open	silent	4		
+ROWS	S12.N3	Out on their side	Colour and order are kept.		open	?let_out	open	open	open	silent	open	silent	4		
+ROWS	S12.N4	Out on their side	It comes out with their signs.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S12.N5	Out on their side	All of it goes to n, and none of it home. As light, in a few clocks, each plane gets half, as a mean. One way it can go only along the lines, and only slowly.		open	?to_n	silent	silent	open	silent	open	silent	2		
+ROWS	S12.N6	Out on their side	Nothing stays behind: what is left in the hole when the first plane comes off gets to n as well. By itself it falls to the plane that still holds, and that is ours if all of E runs to n.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S12.N7	Out on their side	Its energy stays with its order until all of it is out: so many bits have room in so small a place only with all of E.		holds		holds	holds	holds	holds	holds	silent	5		
+ROWS	S13.N1	The shutting	All of the README is over.		holds		holds	holds	holds	holds	holds	silent	5		
+ROWS	S13.N2	The shutting	The corridor shuts. The planes come off the hole, each closes for itself, and they don't join: so it is if E takes twenty clocks or more to leave.		holds		silent	silent	holds	silent	holds	silent	2		
+ROWS	S13.N3	The shutting	The middle is empty, as in all the runs.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S13.N4	The shutting	If a hole is still there, something ends it and gives its energy to n.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S14.N1	What is left	No hole is left.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S14.N2	What is left	One E, the README's, has gone over to n. (What the write brought along has glowed out, half here and half there.)		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S14.N3	What is left	The loose ends of the lines add up to nought.		holds		silent	holds	holds	silent	holds	silent	3		
+ROWS	S14.N4	What is left	As much time has gone by there as here: side by side the two clocks keep step, to 1e-7; 2e-10.		holds		silent	holds	holds	silent	holds	silent	3		
+ROWS	S15.N1	Taking up	All that is out is the object's own list.		holds		holds	holds	holds	holds	holds	silent	5		
+ROWS	S15.N2	Taking up	Something takes it up, keeps it until all is in, and hands each part its piece.	yes	open	?caught	open	open	silent	silent	open	silent	0		
+ROWS	S15.N3	Taking up	The copy takes up next to nothing of the energy: 2e-17; 6e-16 of E at the most. By M 155 and 280 the rest goes into position n's own room there.		open	?passes_by	open	open	open	silent	open	silent	4		
+ROWS	S16.N1	The build	As much of their own matter as the body has is at the spot. (Whose it is M has said: theirs.)		open	?brought	open	open	open	silent	open	silent	4		
+ROWS	S16.N2	The build	All parts start at one 'now'.	yes	open	?one_start	open	open	silent	silent	open	silent	0		
+ROWS	S17.N1	End	The copy is the object, to the last bit.		holds		holds	holds	holds	holds	holds	silent	5		
+ROWS	S17.N2	End	The corridor is shut.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S17.N3	End	No rest mass went over, and the hand is the object's.		holds		holds	holds	holds	silent	holds	silent	4		
+ROWS	S17.N4	End	The README is with its copy and nowhere on the way: no step has left a second one behind. (It says nothing on the object itself.)		holds		holds	holds	holds	holds	holds	silent	5		

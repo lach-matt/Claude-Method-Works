@@ -10,7 +10,7 @@ n. Pairs: smallest; largest ℓ, the bulk's reach. *A sum*: work of ours. 746, 4
 one is picked out, how a share is told apart, how two sides are coupled so that a way opens, how the README is read at
 n.*
 
-**What goes against us, first.** The trip asks for 23 things that nothing known gives, and three amounts nobody has
+**What goes against us, first.** The trip asks for 23 things that nothing known gives, and two amounts nobody has
 measured. Questions 3, 4 and 5 are one thing, how their plane lies to ours. 7, 8 and 9 are one moment, when it lets go.
 ## The questions
 ### 1. What does the sharing do to the way?
@@ -85,9 +85,10 @@ hypothesis." (767).
 does it. Whether it holds is ours to find.* *We have:* while it runs out the edge shrinks and is white (exact). And one
 law, put in by hand, that says what M says (`EDGE-850.md`, 4). *Against it:* by known law the edge is gone after 44; 48
 clocks, whatever is inside. The law put in lasts just about long enough at the smallest ℓ, and is 34 to 68 times too
-short at the largest. It asks for two numbers set by hand. *Who:* a sum, then ℓ, a measurement. *M:* "the corridor
-itself which is also the README" (850). "still less than a blink of an eye relative to mankind" (849). "it closes when
-there is nothing contained within the corridor" (390).
+short at the largest. It asks for two numbers set by hand. This tries our law and not M's word: in the statement it is a
+test beside the step (S12.T1), and no trip ends on it. *Who:* a sum, then ℓ, a measurement. *M:* "the corridor itself
+which is also the README" (850). "still less than a blink of an eye relative to mankind" (849). "it closes when there is
+nothing contained within the corridor" (390).
 ### 9. What sends all of it to n, the last part too?
 *Where:* the same step, seen from the hole. *We have:* by its shape each plane gets half, as a mean (exact). Written in
 one hand on the lines, all of it can run one way (`ONEHOLE-834.md`, 3). *Against each way:* as light, at a stroke, half

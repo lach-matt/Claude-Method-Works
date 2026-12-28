@@ -9,10 +9,11 @@ map tells it now are two texts. **Three ways to bring them together, for M to ch
 1. **Leave all 99, and say so in one line above the table** (my lean): *"The rows speak of a hole on our own plane, with
    the bounce inside it. The trip as one hole that both planes run into is in `STATEMENT-829.md`."*
 2. Give the rows below a second clause each, "on the one hole: ...".
-3. Give the one hole rows of its own. Most would be open: 28 of its 87 joints are.
+3. Give the one hole rows of its own. Most would be open: 27 of its 87 joints are.
 
 *What goes against 1:* a reader of the table alone won't see what leads. *Against 2 and 3:* the one hole's own amounts
-are a day old, and `STATEMENT-829.md`, second edition, has no second reader yet.
+are a day old, and `STATEMENT-829.md` is in its third edition; the second was gone over by six languages and a second
+reader, and no verdict was wrong.
 
 ## 1. The rows, one by one
 Pairs: smallest; largest ℓ. *E*: the README's energy.
