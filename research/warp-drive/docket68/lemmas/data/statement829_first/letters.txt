@@ -1,0 +1,29 @@
+L1 shown by Z3: the bulk is 5e7 times deeper than a body's README is wide
+L2 shown by Z3: no tube has more than 1e12 lines
+L3 shown by Z3: part by part, less than a millionth of a body's README is in the middle at one moment
+L4 shown by Z3: how far apart such a bare tube has its planes
+L5 shown by Z3: round a hole of E, at a distance at which the opening was run, the ring is a light one
+L6 shown by Z3: and so its weight squared is small
+L7 shown by Z3: and gives not half of the pull that an empty tube needs
+L8 shown by Z3: a bare tube stands only at a distance nearer than the opening was run at
+41 needs hang on the letters; left out here, for they multiply unknowns: S04.N3, S05.N5, S07.N2, S10.N5, S15.N3
+any:
+    give up nothing more                 with same, gather, into, charge
+a tube:
+    give up S06.N5, S11.N2               with same, charge
+    give up S06.N5, S10.N8               with same, gather, charge
+    give up S06.N5, S07.N4, S13.N3       with charge
+    give up S06.N5, S07.N3, S07.N4       with charge
+a tube, part by part:
+    give up S06.N5, S11.N2               with same, charge
+    give up S06.N5, S07.N4, S13.N3       with charge
+    give up S06.N5, S07.N3, S07.N4       with charge
+a second hole:
+    give up S06.N5, S07.N4, S13.N3       with charge
+nothing in the middle:
+    give up S07.N3, S08.N1, S08.N2       with same, gather, into, charge
+    give up S06.N5, S07.N3, S07.N4       with charge
+    give up S06.N5, S07.N3, S11.N2       with same, charge
+    give up S06.N5, S07.N3, S10.N8       with same, gather, charge
+not charge:
+    give up S03.N6                       with same, gather, into
