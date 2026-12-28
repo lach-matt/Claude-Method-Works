@@ -37,7 +37,8 @@ negative. One who resolves more finely meets the walls, where the running has st
 
 "No classical offset" now involves four tensions. Small mismatches add up in one offset:
 - our plane's counts with weight a³/15;
-- each wall's counts with weight a²ℓ/30.
+- each wall's counts with weight a²ℓ/30. *[Item 839: a wall lies on both sides of our plane, so it is a²ℓ/15, and ℓ/a
+  below (`CHECK-FLUX-839.md`, 4).]*
 
 It is still one condition. But per unit of tension, a wall counts ℓ/(2a) times more than our plane, about 10¹⁹. So the
 walls have to be matched far more finely than we do.
