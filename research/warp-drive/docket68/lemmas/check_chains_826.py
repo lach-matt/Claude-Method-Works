@@ -323,7 +323,8 @@ def c10(m=0):
     back = sorted(enc.decode_body(new["al", "left"][:base])[0]) == sorted(al[0])
     ok = blind and new["al", "left"] != new["al", "right"] and new["gl", "left"] == new["gl", "right"] \
         and len(set(tc)) == 3 and tc[2] == tc[3] and same and back
-    return ok, "alanine, from its places: %d bits (ENCODE), %d (the list), left and right alike: %s; with signs %d bits, " \
+    return ok, "alanine, from its places: %d bits (ENCODE), %d (the list), left and right alike: %s; with signs " \
+        "%d bits, " \
         "unlike; glycine one code; tartaric acid's four ways %d codes; the list's order doesn't matter: %s" % (
             base, len(old["al", "left"][1]), blind, len(new["al", "left"]), len(set(tc)), same)
 
@@ -373,7 +374,8 @@ def c13(m=0):
     up = [[val(u, np.kron(a, one)) for a in s] for u in (v, w)]
     pair = [val(u, sum(np.kron(a, a) for a in s)) for u in (v, w)]
     ok = np.allclose(up[0], [-a for a in up[1]]) and near(pair[0], pair[1], 1e-9)
-    return ok, "a spin %s becomes %s; the pair's likeness %+.4f stays %+.4f; water's lie is gone some %.0e times sooner " \
+    return ok, "a spin %s becomes %s; the pair's likeness %+.4f stays %+.4f; water's lie is gone some %.0e " \
+        "times sooner " \
         "than a spin in the brain, and 706 has it in" % (
             ['%+.2f' % a for a in up[0]], ['%+.2f' % a for a in up[1]], *pair, 0.1 / 2e-12)
 
