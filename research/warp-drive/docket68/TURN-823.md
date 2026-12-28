@@ -100,8 +100,10 @@ way in a clock. Some 92 in 100 of the README's light gets over at one go, by 676
 | seam, 797 + 760 | 760's skin | 797's push | leans within a write | no | −4 E, two reasons | 772 |
 
 **What would close it:** a hold on the collar's waist, all round, that answers faster than e-fold a clock. *It may weigh
-above nought.* *(X, C7)* Or 162 as a law for each patch of the waist; or the wide one with a near ring. *Still owed
-then:* what holds the ring and the hole, planes 6 to 10 c apart, and one way.
+above nought.* *(X, C7)* Or 162 as a law for each patch of the waist; or the wide one with a near ring. *[Item 828: too
+much. A throat that never changes size stops only the round motion, and the lumps if its shape is kept too. It doesn't
+stop the slide (`HOLE-828.md`, `CHECK-HOLE-828.md`).]* *Still owed then:* what holds the ring and the hole, planes 6 to
+10 c apart, and one way.
 ## 4. What a proof at the meeting place has to show (row QB's is for a turn well inside)
 1. *No end in it.* **Done, exact** (T15): no sphere on the way is under c, the bend is 4e-18 of the bulk's limit. QB's
    rule at r = 0 has nothing to act on, and the collar needs no quantum law.
@@ -119,5 +121,6 @@ narrowest sphere, that costs four READMEs below nought, and nothing we know pays
 plane runs round the hole's rim, just outside, and on as position n's, its own bend turns the light and the clocks for
 nothing. It is your hole at the tube's centre (792), made as heavy as a whole README. Close to the hole the tube falls
 off within a beat. Half as wide again it only slides off sideways, slowly, and a light ring of weight near by stops
-that. Your 162, a throat that never changes, would hold either, if it is a law for each spot of it. A room with a middle
-turns the light too, but it doesn't stand. All of them let things back as well as over, against your 772.
+that. Your 162, a throat that never changes, would hold either, if it is a law for each spot of it. *[Item 828: no. It
+doesn't stop the slide.]* A room with a middle turns the light too, but it doesn't stand. All of them let things back as
+well as over, against your 772.

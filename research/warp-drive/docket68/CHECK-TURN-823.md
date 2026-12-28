@@ -5,7 +5,8 @@ there. *Closed here: shares, coupled sides, quiet light.* **Lobes**: 0 is round,
 **Verdict.** *The floor holds, the collar's shape holds, and it owes nothing below nought.* Three things break. **The
 filled room stands nowhere:** the "band" comes from where the script's search ends. **The narrow collar is worse than
 said, the wide one doesn't hold by itself.** And neither is new in kind: it is `CORE-792.md`, 4.2, with the hole grown
-to all of E. *M gains too:* a light ring close by holds the wide one, and 162 would hold both.
+to all of E. *M gains too:* a light ring close by holds the wide one, and 162 would hold both. *[Item 828: 162 doesn't
+stop the slide.]*
 ## 0. What goes against the page, first
 1. **"No lump grows" is wrong** (computed, c13). T11 searches up to 30 a clock, with 1 in 1e7 of E on the skin. There
    two lobes grow by 160 to 450. *The less the skin weighs, the faster:* 5 a clock at 1 in 2,000, 48 at 1 in 200,000.
@@ -47,7 +48,9 @@ to all of E. *M gains too:* a light ring close by holds the wide one, and 162 wo
   apart. *Against it:* let go it falls in after some 20 clocks, and it draws the hole sideways (READ, `CORE-792.md`,
   4.2); light past it isn't worked. *The wide one can't end as 4.3:* lines snap there unless the planes lie within 2 c.
 - **162 would do it.** *If the waist keeps its place, patch by patch, nothing grows,* 0 to 10 lobes, lines free
-  (computed, c10). The size of the whole alone stops only the round motion. A law put in.
+  (computed, c10). The size of the whole alone stops only the round motion. A law put in. *[Item 828: c10 had kept the
+  waist's place beside the hole, a further law. With size alone the lumps still grow, and the slide grows in any case
+  (`CHECK-HOLE-828.md`, k9).]*
 - **Light, by the lines' own law** (b = 1.25; colours 0.85, 1.03, 1.2): electric side along the lines 75, 92, 100 or 98,
   92, 94. *The other swing (bare tube: 26 as light, 29 as shakes) does better:* 87 + 8 or 74 + 22 at 1.03.
 - **"Ends black" and 772.** While the write runs an answer is back in 21 clocks. Afterwards nothing looks back, but n's
@@ -87,4 +90,5 @@ the tube alone; with 792's hole in it, the wide collar.**
 clocks for nothing. It is your hole at the tube's centre (792), made as heavy as a whole README. Close to the hole the
 tube falls off within a beat, to every side. Half as wide again it only slides off sideways, slowly, and a light ring of
 weight near by would stop that. Your 162, a throat that never changes, would hold either, if it is a law for each spot
-of it. The filled room doesn't stand at all. But you have said that the README goes through the middle.
+of it. *[Item 828: no.]* The filled room doesn't stand at all. But you have said that the README goes through the
+middle.

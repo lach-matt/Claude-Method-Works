@@ -53,42 +53,38 @@ n: closed here.* **Words.** *Nearest shape*: the tube round the hole (823). *Bar
 - *No clash:* the rest gap (5.6 tube widths; opening run at 4.6 to 5.7, J5); the clocks at both ends; the hole's own
   life off both planes, over 3e29 clocks (estimate, J3).
 ## 4. The real questions, most important first
-**Q1. One E or two: is the hole at the middle the README itself, or a second thing it runs round?** (Steps 5, 7, 9;
-our sums.) Round it nothing is owed; through it 4 E below nought (exact). *M has said it:* 133, "There is only one exact
+**Q1. One E or two: is the hole at the middle the README itself, or a second thing it runs round?** (Steps 5, 7, 9; our
+sums.) Round it nothing is owed; through it 4 E below nought (exact). *M has said it:* 133, "There is only one exact
 energy needed for any given README"; 432, "It is the README itself"; 758, 770: through. *An answer:* books in which
 hole, README and what lands make one E at every moment. *How:* add them up for no hole; a hole that shrinks as the
-README leaves (against 162); a README as charge round its own E. The bare tube needs no hole for its light.
-**Q2. What field holds the second plane near, turned in sign, with our dark energy unspoilt?** (Step 4; nature.) Its
-shape is exact (`GAP-769.md`); the record has no such field. A second plane spoils the dark energy 1e10 times or more,
-unless the leaks turn with it, a choice; then both must leak alike, against 650 and 785. *An answer:* one law with the
-gap, the sign, and unlike leaks. *How:* a sum that ties the leaks to the holder and lets them differ; print.
-**Q3. What keeps hole and ring in place for a whole write, and lets the README by?** (Steps 7, 8; nature.) Without the
-ring it slides off in 9 to 15 clocks; a write is 4e19 or more. Nothing at rest holds the hole. *M:* 788, what centres
-it "is part of the corridor", and no mass; 792, gravity itself; 162, "The throat doesn't change size". *An answer:* 162
-as a law for each patch: then nothing grows, ring or no ring (READ, computed). *How:* what could give such a law (797).
-**Q4. What is the README written in on its way?** (Steps 8, 9, 12; our sums.) As light 92 in 100 get over, or next to
-none if the known charges weigh in (`INTACT-788.md`, 0.1). As charge on the lines nearly all, one way by its hand, and
-no light to turn. *M allows it:* 752; 764, "the charge of the README". *An answer:* one way of writing, and how the read
-turns into it with both signs in balance. *How:* run charges past hole and ring. It eases aim, loss, one way, and Q1.
-**Q5. How does a tube come to lie round a hole of E?** (Step 6; our sums.) M: 741, at once, at full size; 136, "one
-mouth cannot be created without the other". *An answer:* a run in time from two planes to it. *How:* open a bare tube
-1.6 hole radii wide and let a weight grow at its middle; does it live? Also: do the pressed pieces part off whole?
-**Q6. What shuts it, and where do the hole and its E go?** (Step 10; our sums.) M: 390, it closes "when there is nothing
-contained within the corridor"; 785 (2), the energy goes over. *An answer:* an end with E at n and nothing left between.
-*How:* the same run; let the ring go.
-**Q7. How do E and thin matter become the copy, and not its end?** (Steps 11, 12; our sums.) E is 0.1 to 2.4 times the
-body's rest energy; the copy can take 1.1e16 J of up to 1.5e19. They would feel our Earth, and nothing of theirs stands
-there (exact in one bulk). *M:* 284, "Content displaces"; 148, their matter "can rearrange"; 155, the rest goes into
-"Position 2's expansion"; 764, it "lands and sticks". *An answer:* where the rest of E goes, what gathers the matter.
-**Q8. What does the sharing do on the tube?** (Steps 3, 4, 6; nature.) M: 738, "entanglement holds the corridor open";
-740, 741. In the sums lines hold it, weight draws, place says where it leads. *New:* a hole of E has room for just N
-bits (the rows' own law), the bare throat for a fifth. *An answer:* a law by which the amount shared sets a size or a
-pull. *How:* a sum of room against bits for the tube round the hole.
-```
-676's field (H1) -> lines, charges (H4) -.
-Q8 sharing -> Q2 second plane -----------+-> Q5 opening -> Q3 hold -> Q4 way over -> Q7 copy
-Q1 one E or two -------------------------+------^------------^------------^-> Q6 shutting -^
-```
+README leaves (against 162); a README as charge round its own E. The bare tube needs no hole for its light. **Q2. What
+field holds the second plane near, turned in sign, with our dark energy unspoilt?** (Step 4; nature.) Its shape is exact
+(`GAP-769.md`); the record has no such field. A second plane spoils the dark energy 1e10 times or more, unless the leaks
+turn with it, a choice; then both must leak alike, against 650 and 785. *An answer:* one law with the gap, the sign, and
+unlike leaks. *How:* a sum that ties the leaks to the holder and lets them differ; print. **Q3. What keeps hole and ring
+in place for a whole write, and lets the README by?** (Steps 7, 8; nature.) Without the ring it slides off in 9 to 15
+clocks; a write is 4e19 or more. Nothing at rest holds the hole. *M:* 788, what centres it "is part of the corridor",
+and no mass; 792, gravity itself; 162, "The throat doesn't change size". *An answer:* 162 as a law for each patch: then
+nothing grows, ring or no ring (READ, computed; *no: the slide does, `CHECK-HOLE-828.md`*). *How:* what could give such
+a law (797). **Q4. What is the README written in on its way?** (Steps 8, 9, 12; our sums.) As light 92 in 100 get over,
+or next to none if the known charges weigh in (`INTACT-788.md`, 0.1). As charge on the lines nearly all, one way by its
+hand, and no light to turn. *M allows it:* 752; 764, "the charge of the README". *An answer:* one way of writing, and
+how the read turns into it with both signs in balance. *How:* run charges past hole and ring. It eases aim, loss, one
+way, and Q1. **Q5. How does a tube come to lie round a hole of E?** (Step 6; our sums.) M: 741, at once, at full size;
+136, "one mouth cannot be created without the other". *An answer:* a run in time from two planes to it. *How:* open a
+bare tube 1.6 hole radii wide and let a weight grow at its middle; does it live? Also: do the pressed pieces part off
+whole? **Q6. What shuts it, and where do the hole and its E go?** (Step 10; our sums.) M: 390, it closes "when there is
+nothing contained within the corridor"; 785 (2), the energy goes over. *An answer:* an end with E at n and nothing left
+between. *How:* the same run; let the ring go. **Q7. How do E and thin matter become the copy, and not its end?** (Steps
+11, 12; our sums.) E is 0.1 to 2.4 times the body's rest energy; the copy can take 1.1e16 J of up to 1.5e19. They would
+feel our Earth, and nothing of theirs stands there (exact in one bulk). *M:* 284, "Content displaces"; 148, their matter
+"can rearrange"; 155, the rest goes into "Position 2's expansion"; 764, it "lands and sticks". *An answer:* where the
+rest of E goes, what gathers the matter. **Q8. What does the sharing do on the tube?** (Steps 3, 4, 6; nature.) M: 738,
+"entanglement holds the corridor open"; 740, 741. In the sums lines hold it, weight draws, place says where it leads.
+*New:* a hole of E has room for just N bits (the rows' own law), the bare throat for a fifth. *An answer:* a law by
+which the amount shared sets a size or a pull. *How:* a sum of room against bits for the tube round the hole. ``` 676's
+field (H1) -> lines, charges (H4) -. Q8 sharing -> Q2 second plane -----------+-> Q5 opening -> Q3 hold -> Q4 way over
+-> Q7 copy Q1 one E or two -------------------------+------^------------^------------^-> Q6 shutting -^ ```
 ## 5. The half ones
 - **H1** Is the bulk filled with 676's field, and does it keep light on our plane? All lines hang on it. Nature.
 - **H2** How deep is our bulk over our Planck length (ℓ)? Every figure moves with it, no step waits. A measurement.
