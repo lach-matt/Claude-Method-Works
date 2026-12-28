@@ -80,7 +80,7 @@ CHANGES = [
      'Yes, but for one law.</b> Each of the 36 has a name of its own, and there are five reasons. Eleven can be trac'
      'ed.'),
     ('(by you, 865).</p>',
-     "(by you, 865). The missing law is z(n)'s (866).</p>"),
+     "(by you, 865). The missing law is z(n)'s (869).</p>"),
     ('ours (exact law). Dead',
      'ours. The six and the four go by its fourth power, 0.0087 (exact laws). If the lines run the other way, read c'
      'olumn 12 for column 3. Dead'),
@@ -113,9 +113,8 @@ CHANGES = [
      'pair of directions, each with itself too. They'),
     ('and tap a part.',
      'and tap a part. In the trip <i>ours 1</i> leads outward from the hole.'),
-    ('Neither is worked.</li>',
-     'Neither is worked.</li><li>What lets light go down while the strong force stays, as y(n), e(n), b(n) need (866'
-     ').</li>'),
+    ('Neither is worked.</li>',                        # 869 has since given the line before it other words
+     'What lets light go down while the strong force stays, as y(n), e(n), b(n) need (866).</li>'),
     ('CELLS-864 and PARTS-864,',
      'CELLS-864, PARTS-864, NEUTRON-866 and AXIS-866,'),
 ]
@@ -341,7 +340,7 @@ def checks():
         "gravity's share, largest reach: ours %.2e, more by %.1e at 2b and 2c, by %.1e at 2P; a clock on the Earth loses"
         " %.1e, time's part is less by %.1e" % (one, two - one, long_ - one, clock, 2 * clock))
 
-    txt = page.replace("Neither is worked.", "") if "text gone" in MUT else page
+    txt = page.replace("What lets light go down", "") if "text gone" in MUT else page
     lost = [o[:50] for o, n in CHANGES if txt.count(o) != 1 and txt.count(n) != 1]
     made = sum(o not in txt and n in txt for o, n in CHANGES)
     add("m10", not lost, "%d corrections, old text gone from the page: %d; not found once: %s" % (

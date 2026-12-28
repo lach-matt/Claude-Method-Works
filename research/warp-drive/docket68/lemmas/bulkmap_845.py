@@ -315,7 +315,11 @@ RULERS = [
      "Five scales, below", "exact", "Three scales go along with gravity and light, two are its own."],
     ["electron", ["Electron's", "charge"], "ratio", ["its sky: none.", "At half, no", "hydrogen"],
      "Whole steps of a least charge", "exact", "Free."],
-    ["weak", ["The weak", "force"], "off", ["none known.", "Without it", "120 last"], "On or off", "computed", "Free."],
+    ["nu", ["Neutrinos'", "weight"], "heavy", ["its sky: none.", "Past 33 MeV", "every neutron", "stays"],
+     "From ours, under 0.45 eV each, to 33 MeV. Past that nothing more changes",
+     "computed by two hands (866); nobody has seen the neutrino's other half",
+     "Free, as far as we know. How the bulk carries it is open: a tie of the plane's own, or an edge that it brings "
+     "along (869)."],
     ["sign", ["Which side:", "the sign"], "turned", ["none"], "Two values", "by you, 694", "Free."],
     ["shells", ["The law of", "its shells"], "other", ["none"], "With the exceptions of our table, or without",
      "by you, 219", "Free."],
@@ -338,8 +342,8 @@ def places():
          "82 of the first 90 elements last. Stars, water, us.", [["", "ours"]], "We are here."],
         ["y", "y(n)", "", *weak("y"), tie % ("0.31", "0.31"),
          "Elements 121 to 240. No hydrogen.", [["", "ye"]], ""],
-        ["z", "z(n)", "", dict(weak=0), {},
-         "The weak force is off.",
+        ["z", "z(n)", "", dict(nu=3), {},                 # 3 is only where the picture puts "heavy"
+         "Its three neutrinos are heavy, over 33 MeV. Its weak force is on, as ours (by you, 869).",
          "All 120, every atom with twice the neutrons (690). For the heaviest, spare neutrons must cost a quarter less "
          "(computed).", [["", "z"]], ""],
         ["a", "a(n)", "", dict(electron=0.5), dict(electron=1, light=0.25),
@@ -384,7 +388,7 @@ def places():
                     "bulk it has as many Planck beats as we have, and 0.71 times as many seconds by its own clock "
                     "(exact).")
         elif i == "z":
-            life = "As ours, as far as we know. The weak force has no known hand in a sky."
+            life = "As ours, if it began cool. A hot beginning would drown it in neutrinos (estimate)."
         else:
             life = "As ours. What it differs in does nothing to a sky (exact)."
         out.append(dict(id=i, short=short, name=name, v=v, alt=alt, diff=diff, holds=holds, life=life, rows=rows,
@@ -472,7 +476,7 @@ def words(row, way, mark):
         ("stronger", "matter"): "As ours: 82 of the first 90. Stars form up to 40 or 120 times our gravity (estimate).",
         ("ye", "matter"): "Yes, more than ours: up to 240 elements.",
         ("b", "matter"): "Yes, more than ours: up to 360 elements.",
-        ("z", "matter"): "Yes, more than ours: all 120, for there is no weak force to break them.",
+        ("z", "matter"): "Yes, more than ours: all 120, for no neutrino can leave with a spare neutron's count.",
         ("a", "matter"): "In part: up to 90, but no hydrogen.",
         ("c", "matter"): "As ours, and measured: antimatter lasts as matter does.",
     }
@@ -839,7 +843,7 @@ def c14(d):
         w, v = want[p["id"]], p["v"]
         ok &= {"½": 0.5}.get(w[0], None) == v.get("g", 1) or w[0] == str(v.get("g", 1))
         ok &= w[1].replace(", or ¼", "") == {0.305: "0.31", 0.2: "0.20"}.get(v.get("light"), "1")
-        ok &= (w[4] == "turned") == ("sign" in v) and (w[6] == "off") == ("weak" in v)
+        ok &= (w[4] == "turned") == ("sign" in v) and (w[6] == "off") == ("nu" in v)   # 869: the force is on, the neutrinos heavy
         ok &= w[5].startswith("½") == ("electron" in v)
     two = next(p for p in d["places"] if p["id"] == "2b")
     return ok and "4 × 10⁻¹⁸; 6 × 10⁻¹⁴" in two["life"] and (two["v"]["g"] == 2) != bad("half_built")

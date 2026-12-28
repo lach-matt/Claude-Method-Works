@@ -44,7 +44,8 @@ place (815, 816). The bulk's fields are common to all, the leak is each one's ow
 | **the lightest wall** | over 3e-10; 6e-12 of the least | light: a jump can end it; else not | exact | one for all |
 | **light's strength** | 0.20 to 1 at M's places; 9 (READ) | none on the sky; which elements last | exact | or by 729 |
 | **magnetism** | five scales, below | by gravity and the fit | exact | two scales of five |
-| electron's charge; weak force | steps; on, off | none on the sky; ½: no hydrogen; off: 120 last | exact | free |
+| electron's charge | steps | none on the sky; ½: no hydrogen | exact | free |
+| **neutrinos' weight** *(869)* | ours, under 0.45 eV, to 33 MeV and on | past 33 every neutron stays; a hot start drowns it | computed; their other half not seen | free, or by the plane's tie or edge |
 | sign (694); law of shells (219) | two values each | none | by M | free |
 
 - *Along with gravity, on its ruler:* the leak (656); Planck length and light by the shared beat, √g; what an energy
@@ -57,7 +58,7 @@ place (815, 816). The bulk's fields are common to all, the leak is each one's ow
 |---|---|---|---|
 | **x(n)** | nothing | 82 of the first 90 elements | no end: a hair over the fit |
 | y(n), e(n) | light 0.31, poles' pull 10.8; push and gravity 0.31 if tied by 729 | 121 to 240; 1 to 240 | as ours |
-| z(n) | the weak force off | all 120, every atom with twice the neutrons (690) | as ours, as far as known |
+| z(n) | neutrinos over 33 MeV; the weak force on (869) | all 120, every atom with twice the neutrons (690) | as ours, if it began cool |
 | a(n) | electron's charge ½; or light ¼ | to 90, no hydrogen | as ours |
 | b(n) | light 0.20, poles' pull 25; push and gravity 0.20 if tied | 1 to 360 | as ours |
 | c(n) | the sign | antimatter | as ours |
@@ -116,8 +117,8 @@ words.
 | y(n), e(n); b(n); z(n) | F | H | H | H | H | F | H | H | E |
 | a(n); c(n) | F | H | H | H | H | H | H | H | E |
 
-- **None is stable in every way, nor are we.** *Stable in a way that we aren't:* weak light keeps every element; without
-  the weak force all 120 last; the deepest can't jump, whatever the wall; 729's cell fits by a law, a tuned one.
+- **None is stable in every way, nor are we.** *Stable in a way that we aren't:* weak light keeps every element; with
+  heavy neutrinos all 120 last (869); the deepest can't jump, whatever the wall; 729's cell fits by a law, a tuned one.
 ## 4. Summit or slope is one scale (847)
 | t | what it is | gravity over like sides (exact) | kept if a neighbour goes, one reach off | pull on a small hole |
 |---|---|---|---|---|
@@ -203,7 +204,7 @@ words.
 ## 8. What isn't known
 What makes a sheet; what makes a push fit or a wall push less; like sides (705), three walls, right angles, flat skies;
 whether there is a light wall; how much the magnetic filling is; the life of a fitting universe at the strong edge; a
-whole universe's chance; how the bulk carries z(n)'s extra neutrons (866: `NEUTRON-866.md`, `AXIS-866.md`); how 649's
+whole universe's chance; how the bulk carries z(n)'s heavy neutrinos (869: `REGION-869.md` and its check); how 649's
 field leaks along the walls; how a corridor begins (841); what is past the foot (484).
 ## 9. How the page was tested, and how sure
 - *Chromium,* 1100 and 390 wide, light and dark, every setting of the controls: no console errors, no sideways scrolling
