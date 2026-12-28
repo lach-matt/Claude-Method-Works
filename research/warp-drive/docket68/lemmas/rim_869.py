@@ -425,7 +425,9 @@ def k9():
         kap=fast) for m, ns in ((600, (0,)), (100, (30, 45, 60)))]
     b = [np.linalg.eigvalsh(matrix(col(m), G=0, kap=q))[0] for m in (50, 100) for q in (0, fast)]
     r2 = lowest(c, 0, 0,
-        G=2); ok = held > 0 and blind < 0 and both < 0 and max(b) < 0 and w[0][0] < 0 and w[1][0] < 0 and r2 < 0 and lowest(c, 0, 0, kap=fast) > 0
+        G=2)
+    ok = (held > 0 and blind < 0 and both < 0 and max(b) < 0 and w[0][0] < 0 and w[1][0] < 0 and r2 < 0
+          and lowest(c, 0, 0, kap=fast) > 0)
     return ok, (f'm 600, lowest of the matrix: size held fast {held:+.4g}, push that ignores the size {blind:+.4g} '
         f'({both:+.4g} with both); '
                 f'm 50, 100 so {b[0]:+.3g}, {b[2]:+.3g}; mended for even stretches by a source stiffness {k1_:.1f}/L '
