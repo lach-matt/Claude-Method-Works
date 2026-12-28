@@ -1,0 +1,82 @@
+what	smallest l (or first)	largest l (or second)	unit	how sure
+strength asked: the leaving (849)	1.657e-27	5.522e-31	J	exact
+  the same	1.034e-08	3.446e-12	eV	exact
+strength asked: the write	6.046e-28	6.011e-31	J	exact
+  the same	3.773e-09	3.752e-12	eV	exact
+strength asked: 200,000 clocks (163)	2.925e-14	1.163e-15	J	exact
+  the same	1.825e+05	7259	eV	exact
+strength asked: one clock	5.849e-09	2.326e-10	J	exact
+  the same	3.651e+10	1.452e+09	eV	exact
+strength asked: 0.3 s, a blink	5.522e-34	5.522e-34	J	exact
+  the same	3.446e-15	3.446e-15	eV	exact
+strength asked: as long as our sky is old	3.808e-52	3.808e-52	J	exact
+  the same	2.377e-33	2.377e-33	eV	exact
+unlike levels: half goes over if they differ by no more than	3.313e-27	1.104e-30	J	exact
+  99 in 100 goes over if by no more than	3.313e-28	1.104e-31	J	exact
+  half, in parts of E	2.15e-46	1.802e-48	E	exact
+  half, as 70 kg lifted at the ground, by	4.825e-30	1.608e-33	m	exact
+70 kg that has the Earth under it in one term only: off by	4.379e+09	4.379e+09	J	computed
+  that over what half allows	1.322e+36	3.966e+39	times	computed
+quanta a second that a body's own warmth sends off	8.604e+22	8.604e+22	1/s	estimate
+  if each tells where it is: strength asked, to come even in the leaving	4.891e-20	8.929e-22	J	exact on that count
+  the same	0.3053	0.005573	eV	the same
+most a quantum as wide as the hole can have: a clock's strength	5.849e-09	2.326e-10	J	estimate
+  over what the leaving asks	3.531e+18	4.213e+20	times	estimate
+so one leap may cost at most so many quanta of field	85.42	94.98	quanta	exact on that strength
+  were all of E at work	211.7	221.3	quanta	exact on that strength
+70 kg, G m^2/(hbar c)	1.034e+19	1.034e+19	-	exact
+70 kg as a smooth body, moved by 2.0 r, one gravity for both planes	2.532e-15	1.601e-12	quanta	computed
+70 kg, each plane with a gravity of its own, as far as light gets in the leaving	3.152e+19	8.425e+19	quanta	computed
+the README's light alone, 7.7 mg in a metre, moved by 2.0 r, one gravity	7.595e-30	4.803e-27	quanta	computed
+  each plane its own gravity	3.235e+05	9.563e+05	quanta	computed
+own gravities: the heaviest that one leap could take	7.2e-08	5.895e-08	kg	estimate
+one gravity: 70 kg could leap as far as	3.119e-09	3.289e-09	m	estimate
+E r/(hbar c) of the README's hole	4.138e+27	4.138e+27	-	exact
+the hole at one leap, 1.2; 2.0 r on, thin shell	4.232e+26	7.933e+26	quanta	estimate, weak-field law
+  the same, a soft ball	4.791e+26	8.732e+26	quanta	estimate, weak-field law
+  so one leap is weakened by ten to the minus	9.189e+25	1.723e+26	powers	the same
+a full hole where none was, at one stroke	8.782e+26	8.782e+26	quanta	estimate, weak-field law
+70 kg: atoms	6.958e+27	6.958e+27	-	estimate
+  light's field round its charges, gone here and made there	7.177e+27	7.177e+27	quanta	estimate
+  its matter at one leap: a grain's skin times 1.5e29 grains	1.737e+31	4.368e+32	exponent	estimate
+steps for the hole, 4 quanta each, planes 1.2; 2.0 r apart	4.441e+13	7.401e+13	steps	estimate
+  strength asked of each step, 1.2 r	2.342e-14	7.805e-18	J	exact on a row of like steps
+  what a hole's own motion gives there (hbar^2/2 M s^2)	6.162e-10	2.451e-11	J	exact, weak pull
+clocks in the leaving	3.531e+18	4.213e+20	clocks	exact
+  the pace that is asked, 2.0 r in the leaving	1.698e-10	1.423e-12	m/s	exact
+70 kg taken 2.0 r over in the leaving, one gravity: sent off, at most	3.521e-19	2.474e-23	quanta	estimate, top
+a level row of 200 like steps: the far end is reached after, over K hbar/2g	1.028	1.028	-	computed
+all N bits, each its own piece: the pieces summed	41.41	0.0138	J	exact
+  the same, over E	2.687e-18	2.253e-20	E	exact
+N bits tied, pieces nine tenths of a join: as one whole weakened by ten to the minus	1.144e+27	1.144e+27	powers	exact in a row
+one front through all N, in a file: strength a bit	13.18	0.004394	J	exact in a row
+  as a body's net, N^(1/3) across	1.542e-18	5.139e-22	J	estimate
+  the same	9.623	0.003208	eV	estimate
+time x depth as a strength, for a quantum as wide as the hole	7.448e-29	8.885e-32	J	estimate on READ sizes
+  over what the write asks	0.1232	0.1478	times	the same
+  what it adds to a piece that is there	2e-40	1.8e-43	part	exact, two places
+a hole in two halves weighs	1.26	1.26	E	exact on the room
+  so bits that pass one by one need each a piece of	1.602e-10	6.37e-12	J	computed, many bits
+  a clock's strength over that	36.51	36.51	times	estimate
+a grain through our plane's skin, planes 1.2 r apart, heavy field 1.9 TeV: exponent	117.7	2960	-	estimate
+  short of the leaving's strength by	30.86	1262	powers of ten	estimate
+  heavy field 52 TeV: short by	1377	3.516e+04	powers of ten	estimate
+  it would do with the planes as near as (1.9 TeV)	4.038e-18	4.731e-18	m	estimate
+  the same, in r	0.4757	0.02216	r	estimate
+  its time to go over (1.9 TeV)	7.234e+23	7.234e+23	s	estimate, smallest l
+a patch of plane as wide as the hole, one gap on: exponent about	5.336e+18	8.439e+15	-	estimate
+all of our plane under our sky, one gap on: exponent about	1.458e+107	3.647e+101	-	estimate
+the light field's own swing	3.204e-52	3.204e-52	J	READ
+  short of the leaving's strength by	24.71	21.24	powers of ten	computed
+gravity on strong lines, one quantum of light (776)	8.283e-18	4.141e-22	J	READ time, exact law
+  over what the leaving asks	5e+09	7.5e+08	times	computed
+  its time	5.17e+17	5.17e+17	s	exact law
+hill for a bare hole on its way, planes 2.0 r apart	5.402e-09	8.543e-12	E	exact, thin planes, plain ball
+  the same	8.325e+10	5.234e+06	J	the same
+  planes 1.2 r apart: of that	0.064	0.064	part	the same
+  planes 1.0 r apart or nearer	0	0	part	the same
+one electron's pole turned over, in an atom	4.126e-08	4.126e-08	quanta	estimate
+one charge that goes round at the hole's edge, turned	0.0007743	0.0007743	quanta	estimate, top
+ways of a full hole: e to the	1.733e+28	1.733e+28	-	exact, if room is bits
+  so one given way costs on the mean at least	1.733e+28	1.733e+28	quanta	exact on that count
+  one leap from an even sky like ours: exponent, 3 pi/(Lambda G hbar)	3.28e+122	3.28e+122	-	READ law, computed

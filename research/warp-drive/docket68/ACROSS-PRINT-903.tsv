@@ -1,0 +1,83 @@
+work	where	what it says	bears on	READ or abstract only
+DeWitt, Quantum theory of gravity I, Phys. Rev. 160 (1967)	cited in 2607.19958 and 2605.29696	the equation for the whole; the ruler on shapes with one minus sign	L, 36	not opened; recalled
+Hojman, Kuchar, Teitelboim, Geometrodynamics regained, Ann. Phys. 96 (1976)	told in 0902.3923, 4	the ties' algebra fixes the law of shapes	L	not opened; READ at second hand
+Giulini, The superspace of geometrodynamics, 0902.3923	2, eq. 9a to 9c; 4, Theorem 4.1, eq. 33, 34	one minus sign for the size, the rest SL(3)/SO(3); if the ties close as moments of one bulk do, the law has two free numbers, G and the constant (four directions; reader's assumptions named)	L, 36	READ
+Schmidt, The metric in the superspace of Riemannian metrics, gr-qc/0109001	4.3, eq. 24; 7, eq. 43	signs of the ruler on shapes in any number of directions: 1 + s(n - s) minus signs; the law as a wave equation	L, 36	READ
+Gomes, Shyam, Extending the rigidity of general relativity, 1608.08236	abstract; 6.1, 6.2	uniqueness with pushes at most squared, no algebra assumed; no obstruction in more directions; Lovelock's terms need higher powers	L	READ
+Lang, Schander, Quantum geometrodynamics revived II, 2305.09650	1	an open question how to build the space of states; n(n+1)/2 numbers a grain on a lattice	L, T	READ
+Witten, A note on the canonical formalism for gravity, 2212.08270	abstract; 2.1	a space of states for bulks bent as ours, to all orders of small waves only	L	READ
+Chowdhury, Godet, Papadoulaki, Raju, Holography from the Wheeler-DeWitt equation, 2107.14802	1; 6.3; 7	any answer of the law in a bulk bent as ours is fixed by its values near the far face for a short time (small waves)	J	READ
+The metric quotient of the Ebin distance by diffeomorphisms is a ray, 2612.03599	1, Theorem 1.1	for a closed connected space of n >= 1: distance between shapes freed of marks = 4/sqrt(n) |sqrt V - sqrt V'|	J	READ
+Honda, Matsui, Numajiri, Okabayashi, Terada, Dimensional (in)dependence of Lorentzian quantum cosmology, 2609.33452	abstract; table; 5	amplitude from size to size in 3, 4, 5 and many directions: allowed by plain law, else a leap; the same in all	L, S	READ
+A. Ali, Exact correspondences ... under Randall-Sundrum brane dynamics, 2612.17481	3.4, eq. 28 to 30	the law of shapes for one plane in a bulk of five: one number, the plane's size	L, 638	READ
+Lehners, Connected geometries in gravitational path integrals, 2610.08596	2; end	leave out pieces that aren't joined to ours: "unobservable in principle"	J, T	READ
+Shestakova, What may come beyond the Wheeler-DeWitt approach?, 2607.19958	1; 6	the law assumes one kind of space; its weak points; a Schroedinger law in its place	L	READ
+That damned equation, 2605.29696	title and abstract	history of the equation, 1962 to 1967	L	abstract only
+Loop quantum cosmology: a review of the current status, 2612.10143	2.2, eq. 1, 2	the law as a difference law; sizes never nought; density at most 0.41 of Planck's	L, J, S	READ
+Ben Achour, Livine, Protected SL(2,R) symmetry in quantum cosmology, 1904.06149	3, eq. 3.18 to 3.20; app. A	step n to n +- 2 with sqrt(n(n +- 2)); size, rate and energy close as sl(2,R) = sp(2)	L, S, 36	READ
+Computing the graph-changing dynamics of loop quantum gravity, 2412.20257	1; eq. 1	the piece adds a line to the net; first family of answers without added assumptions (version without time)	L, J	READ
+Taming Thiemann's Hamiltonian constraint, 2412.20272	abstract	the full calculation behind 2412.20257	L	abstract only
+Nieto, Towards a background independent quantum gravity in eight dimensions, 0704.2769	1; 6; 7, eq. 136, 137	ties in eight directions by octonions' pairing; answers only outlined	L, 36, 638	READ
+Bodendorfer, Thiemann, Thurn, New variables ... in all dimensions I, 1105.3703	1	loops for any number of directions, with SO(D+1) and extra ties	L	READ
+Ambjorn and others, The transfer matrix in four-dimensional CDT, 1205.3791	4, eq. 34, table 2; 6, eq. 45 to 50	measured on the computer: weight of size n into m, Gamma = 26.07	S	READ
+Ambjorn, Loll, Causal dynamical triangulations: new lattice theory of quantum gravity, 2604.05641	5; 6, eq. 13 to 21	kind of space held fixed; a universe like de Sitter's comes out	L, S	READ
+CDT string field theory as a Fokker-Planck Hamiltonian, 2612.33220	4, 5, eq. 5.7 to 5.9	rings that split and join, length kept: "the Hamiltonian of a multiverse theory"	L, J	READ
+Quantum big bounce in Wheeler-DeWitt scattering theory, 2603.06481	IV; V; table 1	chance to go from shrinking to growing: 0.27 (blurred) to 1e-7 (sharp)	S	READ
+Mukherjee, Sahota, Shankaranarayanan, Quantum cosmology as a hydrogen atom, 2601.20286	abstract; 1; 2	flat universe with dust, constant under nought: the radial law of hydrogen; the constant in steps	L, 36	READ
+Coleman, Black holes as red herrings, Nucl. Phys. B307 (1988)	told in 2004.06738, 2.1 and 2602.13387, 4.1	small universes come and go; values that never change	L	not opened; READ at second hand
+Giddings, Strominger, Baby universes, third quantization and the cosmological constant, Nucl. Phys. B321 (1989)	told in 2608.23111, 1	whole universes split and join	L	not opened; READ at second hand
+Marolf, Maxfield, Transcending the ensemble, 2002.08950	2.3, eq. 23; 6.1	alpha-states are superselection sectors; number of universes no good count	J, T	READ
+McNamara, Vafa, Baby universes, holography, and the swampland, 2004.06738	1; 2.1, eq. 1	guess: above three directions the space of small universes has one state	J	READ
+Casali, Marolf, Maxfield, Rangamani, Baby universes and worldline field theories, 2101.12221	2; 3.1	universes of one direction; splitting and joining as graphs	L	READ
+Smooth horizons from topology change in canonical quantum gravity, 2606.06404	4, eq. 4.26; A.1, eq. A.4 to A.7	H = H0 + lambda V(pants); lambda = e^(-S0); bulk of two	L, S	READ
+A third-quantized description of spacetime wormholes in AdS/CFT, 2608.23111	1; 3.1; 4; 5	splitting law for a bulk of three bent as ours; vertex not fixed; more directions sketched	L, J	READ
+Nomura, Ugajin, Physical predictions in closed quantum gravity, 2602.13387	1; 4.1, eq. 4.1, 4.2; 5.1; note 15	one state in each sector; smallest universes come easiest; an endless universe needs no hidden sectors	J, S	READ
+Harlow, Usatyuk, Zhao, Quantum mechanics and observers for gravity in a closed universe, 2501.02359	2.1; 4	three arguments for one single state; an observer brings the many back	J	READ
+Harlow, Observers, alpha-parameters, and the Hartle-Hawking state, 2602.03835	abstract; 3.1	no alpha needed; with one AdS and one dS valley an observer finds dS	J	READ
+Measurements in a closed universe, 2612.37835	1; 8	only conditioned means have sense; separate pieces must be banned or they win	J, T	READ
+Geng, Closed universe, quantum entanglement and observers, 2610.10667	1; 4.2 to 4.4	a closed universe that shares with something outside: gravity there gets a weight	J, T	READ
+Hallsten, Held, Heng, Marolf, Wang, Scalar/axion wormholes and boundary conditions, 2611.23392	abstract; 5	the same neck counts or not, by what is held at the far face (toy models)	J	READ
+Lavrelashvili, Lehners, Nucleating an inflationary universe, 2603.11003	3, eq. 16 to 18; 4	a new universe out of a bulk bent as ours; that bulk isn't stable; weight up to that of a birth from nothing	L, S	READ
+Birth of inflationary universes via wineglass wormholes, 2605.10548	abstract	the same, more cases	L	abstract only
+Euclidean wormholes stability analysis revisited, 2505.21118	abstract	axion necks: earlier faults were of the method	L	abstract only
+Alonso-Serrano, Bastos, Bertolami, Robles-Perez, Interacting universes and the cosmological constant, 1207.6852	II, eq. 4, 5, 26 to 29; III, eq. 39; IV	tie k(f2 - f1)^2 between universes, assumed; one constant to nought; second-order term differs from my sum (a9)	L, S	READ
+Robles-Perez, Observational consequences of an interacting multiverse, 1705.09889	II.2, eq. 10 to 16	ring of universes; levels split; a stage before fast growth	L, T	READ
+Barroso Bellido, Dabrowski, Observational imprints of our lost twin anti-universe, 2203.07069	1, eq. 1 to 4; V	assumed tie; oldest light allows lambda <= 1e-56	S, T	READ
+Chen, Lin, Lin, Yeom, Entanglement between pair-created twin universes ..., 2505.02807	eq. 21 to 25; end	twins share through a neck at birth; widest waves up by up to 1.43; neck 5e5 least lengths	T	READ
+Robles-Perez, Quantum creation of a universe-antiuniverse pair, 2002.09863	1; III, eq. 14 to 16	e^(+iS) and e^(-iS) as two growing universes, matter in one and antimatter in the other	J (the sign)	READ
+Balcerzak, Marosek, Third-quantized symmetry breaking ..., 2611.36271	2, eq. 3 to 21; 3	assumed law of the fourth power; G and c set by it	L	READ
+Campanelli, Creation of universes from the third-quantized vacuum, 2007.01732	abstract; V.2, eq. 101	number born e^(-2 pi p/3); hangs on the choice of the empty state	S	READ
+Luminet, Twin universes and bimetric gravity, 2609.26834	abstract; end	review: a story isn't a theory; faults of two rulers	T	READ
+Kanno, Cosmological implications of quantum entanglement in the multiverse, 1506.07808	abstract	two far skies that share; changed waves	T	abstract only
+Boulanger, Damour, Gualtieri, Henneaux, Inconsistency of interacting, multi-graviton theories, hep-th/0007220	1, Theorem 1.1, 1.2	theorem: several massless gravities don't touch one another, not even through matter (local, flat limit, two slopes)	J (never), T	READ
+Kiritsis, Product CFTs, gravitational cloning, massive gravitons, hep-th/0608088	abstract; 1; 3	two worlds tied at their far face: one gravity keeps its reach, the other gets a weight	J	READ; ties of two sides at the face: closed here
+On topology changes in quantum field theory and quantum gravity, 2211.07017	2, Theorem 9; 5	Geroch's theorem used; sums over torn spaces ill defined	J (never)	READ
+Physical observables and superselection, 2611.17051	2; 2.6	what a rule of no piece means; charge: a proof (Strocchi, Wightman)	J (never)	READ
+Foo and others, Relativity and decoherence of spacetime superpositions, 2302.03259	1; III.1	a body in two places can be told as one shape seen by two rules of marks: not two shapes	T	READ
+Takeda, Tomizuka, Tanaka, Gravitationally induced quantum decoherence of macroscopic objects, 2606.04099	abstract; IV.4	for 1e-14 kg over 250 um gravity spoils the sum by 1e-13 only	T	READ
+Pedalino and others, Probing quantum mechanics with nanoparticle matter-wave interferometry, Nature 649, 866 (2026)	abstract; fig. 2; discussion	172 kDa in two places 133 nm apart; no breakdown	T	READ
+Herbst and others, Quantum-enabled measurement of gravitational forces at the milligram scale, 2611.08619	abstract; discussion	pull of 87 mg on 1.3 mg	T	READ
+McNamara, Vafa, Cobordism classes and the swampland, 1909.10355	1; 2.1	guess: a wall of finite energy between any two; endless wholes are sectors, patches aren't	L, J	READ
+Ooguri, Takayanagi, Cobordism conjecture in AdS, 2006.13953	1; end	walls between bulks bent as ours; where the plain one is barred a joint of three does it	L, J	READ
+Mohseni, Montero, Vafa, Valenzuela, On measuring distances in the quantum gravity landscape, 2407.02705	1; 2; 5	a wall's push as the distance between bulks; with gravity no true distance	J, S	READ
+Domain walls and distances in discrete landscapes, 2309.04519	1; 2	the same for separate valleys	J	READ
+Nevoa, Raman, Vafa, Elementary constituents conjecture, 2511.13813	3.1, Conjecture 1	simplest walls push with one Planck unit at most, somewhere among the values	S	READ
+A domain wall bound on anti-de Sitter vacua, 2603.08779	2, eq. 2.18 to 2.21	number of steps bounded: M^(d-2)/L >= cutoff^(d-1)	S	READ
+The art of the interface, 2612.35632	abstract	walls between the string bulks of ten directions	L	abstract only
+Tamosiunas, Can we see the end-of-the-world?, 2612.22846	abstract	an end of space shows only within 2 to 4 % beyond the oldest light	T	READ
+Coleman, De Luccia, Phys. Rev. D21, 3305 (1980); Brown, Teitelboim, Nucl. Phys. B297 (1988)	told in 2011.13936 and hep-th/0005276	leaps by bubble; steps of the constant by sheets	S	not opened; READ at second hand
+Cespedes, de Alwis, Muia, Quevedo, Lorentzian vacuum transitions, 2011.13936	1; 4.3, 4.4, eq. 4.22, 4.23	the law of shapes gives the known rate of a leap	L, S	READ
+Brown, Dahlen, On 'nothing', 1111.0301	end	no leap up from a constant at or under nought	J (never)	READ
+Brown, Dahlen, Small steps and giant leaps in the landscape, 1004.3994	1, eq. 1 to 6; IV	far leaps can win if push grows slower than n^(3/4)	S	READ
+Feng, March-Russell, Sethi, Wilczek, Saltatory relaxation of the cosmological constant, hep-th/0005276	4.1, eq. 28 to 30; 5	k sheets at once: ways e^(k^1.5 A T^2) can beat the bounce	S	READ
+Kaloper, Westphal, 2204.13124	eq. 1, 5, 8	straight level term: steps mix the sectors; rate e^(-24 pi^2 M^4/L) near nought	S, J	READ
+Small vacuum energy and tunneling in a modified Bousso-Polchinski model, 2605.05357	4, eq. 4.1 to 4.4, 4.14	rate 27 pi^2 T^4/2 e^3; far leaps always win there	S	READ
+Saffin, Padilla, Copeland, Decay of an inhomogeneous state via resonant tunnelling, 0804.3801	1	no tuned leaps from an even state (their theorem); from an uneven one yes	S	READ
+Garriga, Sasaki, Brane-world creation and black holes, hep-th/9912118	II, eq. 1 to 6	a plane born with its bulk; push = balance x coth(r0/l); balanced plane has no bend	S, 638	READ
+An invitation to dark bubble cosmology, 2612.31519	6, eq. 6.91; 7; fig. 18	our sky as the wall of a leap between two bulks of five; the finer the balance the rarer	S, L	READ
+Banerjee, Danielsson, Dibitetto, Giri, Schillo, Emergent de Sitter cosmology from decaying AdS, 1807.01570	II; IV	the root of the last row	L	READ
+Bubble nucleation at the horizon, 2612.02575	abstract	how leaps form late in a growing sky	S	abstract only
+Moncrief, Spacetime symmetries and linearization stability, J. Math. Phys. 16 (1975)	behind gr-qc/0403042, 1	moves of a bulk = weights by which the ties stand still	36	not opened; recalled
+Beig, Chrusciel, Schoen, KIDs are non-generic, gr-qc/0403042	1; 5, eq. 5.52 to 5.55	one to one: weights (N, X) that leave shape and push alone, and moves; with or without a constant; shapes without pattern have none	36, J	READ
+Killing and homothetic initial data for general hypersurfaces, 2502.07767	1; 8; 9	the same for slices of any sort, light's too	36	READ
+Gover, Kopinski, Waldron, Anti-de Sitter charges and maximal Cauchy hypersurfaces, 2611.28989	abstract; 1	kept amounts at the far face from the ties themselves (four directions)	36	READ
