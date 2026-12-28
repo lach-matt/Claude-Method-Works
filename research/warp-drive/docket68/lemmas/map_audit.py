@@ -63,7 +63,9 @@ PARTS = ("now", "trip", "statement", "open", "explain", "readme", "ends", "betwe
          "scales", "since", "record",       # [756: the corridor's section is three now: ends, between, cross]
          "holder", "studied",               # [774: what holds it open; what was studied, and why it is or isn't used]
          "demand", "supply", "source", "formation", "address", "holding", "crossing", "information", "arrival")
-SUPERSEDED = ((r"universes share one Planck length", 809), (r"side by side in one bulk share it", 809),
+SUPERSEDED = ((r"nothing we know sets any of them", 827), (r"is held to a window and derived by nothing", 827),
+              (r"below about 11 nm", 823), (r"and we know of nothing that does", 823),
+              (r"what holds a plane there. Left alone it drifts", 823), (r"universes share one Planck length", 809), (r"side by side in one bulk share it", 809),
               (r"We haven&#x27;t worked a face that opens and shuts in time", 793),
               (r"What is missing is how the README comes out at its far side \(", 793),
               (r"How it changes the place is not worked out", 802),

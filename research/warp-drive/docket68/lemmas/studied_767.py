@@ -13,7 +13,8 @@ then S9 may miss its words: that is a sign to read the page again, and not a fau
   S4  each row is whole: a known group, yes/partly/no, no empty cell; a "no" says why and what would bring it back
   S5  no word that closes a door (746)
   S6  QB's sentence and the row's words stand in warptheorem.py as quoted; the note is dated, 60 words at most
-  S7  the md has 250 lines at most, prose lines 120 characters at most; this file's lines 121 at most
+  S7  the md has 280 lines at most (250 before 827: each object has a row), prose lines 120 characters at most;
+      this file's lines 121 at most
   S8  the counts printed in the md are the counts of the tsv, and its three counts of rows are the register's
   S9  for each object a few words of the record stand on the page given for them
   S10 a page that carries an item's number is cited only in a row that names that item
@@ -142,6 +143,12 @@ WORDS = {
         "CORE-792.md", "It can sit in the"),
     "One hole that both planes run into, black and white at once": (
         "CORE-792.md", "One hole that both planes go through"),
+    "Our plane as a collar round the hole at the tube's centre": (
+        "TURN-823.md",
+        "The collar"),
+    "A room with a middle, filled with something alike at every speed": (
+        "TURN-823.md",
+        "It stands nowhere"),
     "The nought force: a place packed full of shared bits": (
         "SKIN-797.md",
         "no patch of the seam can be made to hold fewer bits"),
@@ -186,8 +193,20 @@ WORDS = {
     "Position 2's bulk behind our plane": ("OTHERSIDE-684.md", "taken back for position 2"),
     "Our plane as a field turning over": ("OURPLANE-660.md", "Yes, our plane is made by this field"),
     "The bulk filled with magnetic lines": ("OPEN-CHARGES-761.md", "The filling doesn't hold the throat by itself"),
+    "The trembling that no field can lose, as the light within the bulk": (
+        "LIGHT-823.md",
+        "no one colour"),
+    "The whole's rest state, seen from within, as light": (
+        "CLAIM-824.md",
+        "read along its path"),
+    "The bulk's empty gravity, seen from our plane as light": (
+        "CLAIM-824.md",
+        "has no trace"),
     "The field that leaks in, and the light field": (
         "OPEN-SHARING-761.md", "An unlike light field at the two ends makes the holder's work harder"),
+    "One field through the whole bulk, read by each universe where it lies": (
+        "VALUE-823.md",
+        "are one fact"),
     "Each cell with its own push (unlike pushes)": ("FIELD-742.md", "Unlike pushes, by 729's law (exact)"),
     "Two universes born in one hole of the bulk": (
         "BIRTH-730.md", "Where a body is, the share is about 3 × 10⁹ bits"),
@@ -370,7 +389,7 @@ def s6(d):
 
 def s7(d):
     lines = d["md"].rstrip("\n").split("\n")
-    return ([f"md: {len(lines)} lines"] if len(lines) > 250 else []) + [
+    return ([f"md: {len(lines)} lines"] if len(lines) > 280 else []) + [
         f"md line {i}" for i, x in enumerate(lines, 1) if len(x) > 120 and not x.startswith("|")] + [
         f"py line {i}" for i, x in enumerate(d["py"].split("\n"), 1) if len(x) > 121]
 
