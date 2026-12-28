@@ -13,7 +13,8 @@ must be written. Not what opens the way, turns the README or catches it.
 ## 0. What goes against, first
 1. **The best-known road is dead** (section 1). Leave 161, 80, 5 and 3 μm out of every sum.
 2. **All roads by small holes are one road,** the law of a hole in five dimensions, and nobody has seen one.
-3. **Whether bare small ones stay on our plane hangs on one sign** not yet summed (record, `CHECK-OLDHOLES-887.md`, 2).
+3. **Bare small ones stay on our plane only if our two sides are alike.** The bend's sign is summed and right (record,
+   `BEND-887.md`).
 ## 1. Large holes
 - **Do they lose weight quickly into the bulk? By all that is solved, no.** *The guess, 2002:* the bulk acts like
   (ℓ/Planck length)² kinds of light, so M suns are gone in 120 years × M³ × (1 mm/ℓ)² (READ, hep-th/0212132, eq. 8), and
@@ -80,7 +81,7 @@ must be written. Not what opens the way, turns the README or catches it.
 | our hole; quickest write | 150 kg, 3.2 GeV; 0.3 μs | 48, 1.0; 3 μs | 15, 0.32; 40 μs | 6.9, 0.15; 0.2 ms | settled |
 | free quarks in its glow? (h16) | yes | yes | yes | can't say, the line is at 9 μm | settled below |
 | **850's law: how much is out before the edge goes?** (question 8; h15) | 0.8 to all | 0.4 to 0.7 | 0.1 to 0.3 | 0.04 to 0.09 | **all out up to some 1 nm (0.2 to 3); if the lines tear, 2 to 4 in 100 stay. Our skin's limit, not 850's** *(Q2)* |
-| does a bare hole of our weight stay? can an old one's end pass for our white mouth? (h8) | yes | no | no | no | line at 5.6 nm; *hangs on 0.3* |
+| does a bare hole of our weight stay? can an old one's end pass for our white mouth? (h8) | yes | no | no | no | line at 5.6 nm; *asks like sides, 0.3* *(887)* |
 | least old hole still here | 2e12 g, 890 keV | 4e11, 380 | 6e10, 160 | 2e10, 94 | settled |
 | old holes from a plain fall as all dark matter (887, three ifs) | fits, 3e20 g | fits, 9e21 | at the edge, 3e23 | 3e24, shut by lensing, but for the error | half settled |
 | a near second plane costs our dark energy (question 3) | 9e17 times | 8e19 | 9e21 | 2e23 | never settled |
@@ -95,13 +96,13 @@ must be written. Not what opens the way, turns the README or catches it.
 | cosmic rays and the Higgs | (under 0.1 μm) | C with the foot | the Higgs' turning | the top quark's weight |
 | 850's law holds to the end | up to some 1 nm (0.2 to 3; 8 at the very best) | I: the law as put in | bits; lines, lanes, e-folds, as the cube | a sum *(Q2)* |
 | our hole: energy against bits | gives it, to 3 times the energy's error; if it isn't full, a floor | M, once built | bits fill the room, all disorder counted | *(Q2)* the machine |
-**How sure.** *Surest:* the exact ones; the dead road. *Least:* 0.3; the reach (to twice); 10 e-folds; what touches.
-**For M, in plain words** *(Q2, one text for three pages)*. Nothing seen so far gives ℓ. Large black holes don't leak
-fast, and their shape is too coarse a ruler. The sky says only that ℓ is under a hundred thousand kilometres. Apart from
-tests of gravity, everything nearer has an "if", and most lean to the small end. Our light field fits the newest data on
-dark energy, but so would many others, and 2027 won't settle it. If it's right, ℓ is under some six to ten thousandths
-of a millimetre. Matter gives only "less than". The idea that place makes weight is in trouble at any ℓ, unless
-something lines up. The one thing that would give ℓ outright is a small hole, by its weight and glow. That can be yours.
-ℓ would then tell how heavy it is, how it glows and how fast to write. Your answer that the corridor keeps its own edge
-open doesn't ask for a small ℓ. Only our way of writing it does: it works near a nanometre. If ℓ turns out larger, we
-must write it better.
+**How sure.** *Surest:* the exact ones; the dead road. *Least:* like sides (0.3); the reach (to twice); *(887)* 10
+e-folds; what touches. **For M, in plain words** *(Q2, one text for three pages)*. Nothing seen so far gives ℓ. Large
+black holes don't leak fast, and their shape is too coarse a ruler. The sky says only that ℓ is under a hundred thousand
+kilometres. Apart from tests of gravity, everything nearer has an "if", and most lean to the small end. Our light field
+fits the newest data on dark energy, but so would many others, and 2027 won't settle it. If it's right, ℓ is under some
+six to ten thousandths of a millimetre. Matter gives only "less than". The idea that place makes weight is in trouble at
+any ℓ, unless something lines up. The one thing that would give ℓ outright is a small hole, by its weight and glow. That
+can be yours. ℓ would then tell how heavy it is, how it glows and how fast to write. Your answer that the corridor keeps
+its own edge open doesn't ask for a small ℓ. Only our way of writing it does: it works near a nanometre. If ℓ turns out
+larger, we must write it better.

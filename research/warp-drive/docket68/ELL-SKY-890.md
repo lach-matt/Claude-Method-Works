@@ -60,8 +60,9 @@ the weight of old holes (Q2).*
 - **A circle? No,** but a pure number is put in, C or the swing, and ℓ is nothing but that. *To question 3:* if dark
   energy fades, what rests the planes isn't a fixed number but still rolling.
 ## 4. Dark matter
-- **Old small holes** (rec, 887, checked): possible at any ℓ, if the bend holds them. *If* they fell in, never past one
-  push, and are all of it, each weighs at least 0.2 c²ℓ/G, so **ℓ is under 0.35 to 0.7 μm (0.05 to 11)**.
+- **Old small holes** (rec, 887, checked): possible at any ℓ, if our two sides are alike (`BEND-887.md`). *If* they fell
+  in, never past one push, and are all of it, each weighs at least 0.2 c²ℓ/G, so **ℓ is under 0.35 to 0.7 μm (0.05 to
+  11)**.
 - **A field of the bulk** (rec, 855): the locked tide wants 66 to 103 μm, in another bulk, and makes no halos. Second
   light angle 0.08 nm; ring's second way up to 0.33, barred by 694; a lone wave up to 0.015: *under the foot, which
   isn't measured, so that alone kills none.* **The bulk's own quanta:** 1.3e-6 of what is asked, at any ℓ (rec). Dead.

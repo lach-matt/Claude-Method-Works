@@ -14,7 +14,7 @@ since November). I found nobody who joins the three.
 ## 0. What goes against it, first
 1. **Their own glow kicks them off our plane** in some 300; 500 years, by print's own rule (estimate, p6; 2407.21031, eq.
    30). In print a mirror or a closed depth keeps them (2). *Ours is alike on both sides, but no mirror (684), and it has
-   no end: so 854's window needs a holder, or 684's bend (Q2).*
+   no end: so 854's window needs a holder, and 684's bend is one, for narrow holes too (`BEND-887.md`).*
 2. **A hole that glows away can't hide the half,** if the count has a light: its lines stay outside (exact), so what it
    ate comes back out in the end, or a leftover keeps it (deduced) *(Q2)*. Without a light it is simply lost, and then
    no half is missing.
@@ -85,11 +85,12 @@ since November). I found nobody who joins the three.
    the dark matter each GeV must hold 0.56 units, eaten below 0.6 GeV of heat, 1e-6 s after the start or later; a light
    under 5e-19 doesn't burst them (computed, plain gravity, p4). *In holes that left, that limit falls.* Nobody worked
    either.
-2. **The kick, with its time** (0.1; the record had it without, 722). If 684's bend has the wrong sign it ends 854's
-   window; it serves 1 *(Q2)*: a hole that ate one-sidedly and left carries the half away.
+2. **The kick, with its time** (0.1; the record had it without, 722). 684's bend has the right sign and keeps 854's
+   window (`BEND-887.md`). The kick serves 1 only for holes too light to be held, or if our sides are unlike: a hole
+   that ate one-sidedly and left carries the half away.
 3. **A holder, made at birth:** 1e7 poles, where a body's hole needs 25,000 (684). Holes from falling walls are also "as
-   natural as" the usual particles (2606.12775 *(x)*), which answers "not natural" in the check of 854. *Not worked: how
-   many poles such a hole needs in our bulk, and if ours are as heavy as theirs.*
+   natural as" the usual particles (2606.12775 *(x)*), which answers "not natural" in the check of 854. *In our bulk
+   such a hole needs none, if our two sides are alike (`BEND-887.md`). Not worked: if our poles are as heavy as theirs.*
 4. **The meal.** To reach the window's foot a mother may weigh 6e10; 4e-4 g, if born at a twentieth of the sky's reach
    (estimate, p2). So old holes' weights tell of ℓ only together with their birth.
 5. **Heat against leftovers** (0.4): if the count is kept and the hands are light, old holes never held over
@@ -104,10 +105,10 @@ since November). I found nobody who joins the three.
 **How sure.** *Surest:* the bounds, the law of the meal. *Least:* 6.1, 6.2 (rules for plain gravity, a flat depth).
 
 **For M, in plain words** *(Q2, one text for both pages)*. Nobody has seen an old small hole. In our bulk they could
-still be all the dark matter, if the bulk's bend holds very narrow ones at our plane. That sum comes first. Weighing one
-wouldn't give the length we lack, only a limit, and only if three guesses hold. Its weight and the hum of its birth
-together would give it, and LISA may hear that hum. Can the missing half sit in old holes? Not if they had to eat it:
-they were born too hot. But your one object with two faces opens another way. Let lines of the count's light run through
-it, in here and out there. Then it eats nothing, and our surplus is answered by just as much of the opposite at c(n).
-The light may be whole and very weak. The faces alone don't choose; the lines do, and we don't know what laid them. Such
-holes must have been born with both planes in them, as at your common start.
+still be all the dark matter, for the bulk's bend holds even very narrow ones at our plane, as long as the bulk is alike
+on both our sides. Weighing one *(887)* wouldn't give the length we lack, only a limit, and only if three guesses hold.
+Its weight and the hum of its birth together would give it, and LISA may hear that hum. Can the missing half sit in old
+holes? Not if they had to eat it: they were born too hot. But your one object with two faces opens another way. Let
+lines of the count's light run through it, in here and out there. Then it eats nothing, and our surplus is answered by
+just as much of the opposite at c(n). The light may be whole and very weak. The faces alone don't choose; the lines do,
+and we don't know what laid them. Such holes must have been born with both planes in them, as at your common start.

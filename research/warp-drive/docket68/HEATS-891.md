@@ -76,11 +76,11 @@ and c(n) do run into one face.** But with two outsides not even weight comes bac
 | gravity's own grains | 0.0062; 0.0072 | 0.017 to 0.039; 0.020 to 0.044 | 0.0009; 0.003 to 0.006 |
 | and three light hands | 0.059; 0.067 | 0.17 to 0.39; 0.20 to 0.44 | 0.056; 0.17 to 0.36 |
 
-- *Range: ended while all particles are about, or at 0.05 s.* What goes down stays on our bill (READ, 889). *All this
-  asks that the bulk's bend holds holes so narrow (`CHECK-OLDHOLES-887.md`, 2). If not, they slip off in microseconds:
-  then all of them is dark, 0.7 to 1.4 in 100 of the sky does for 0.04 kinds, and none end today (Q2).* **Our bulk gives
-  seven times plain gravity's grains, and yet they hardly reach 0.04 kinds.** With hands, 0.04 asks for 0.10 to 0.23 of
-  the sky; over 0.29; 0.25, ended late, 0.107 shuts it.
+- *Range: ended while all particles are about, or at 0.05 s.* What goes down stays on our bill (READ, 889). *The bulk's
+  bend holds, but nothing under 26; 660 kg (`CHECK-BEND-887.md`, 3). So these slip off at once: all of them is dark, and
+  0.7 to 1.4 in 100 of the sky does for 0.04 kinds (estimate). Those that end today are held.* **Our bulk gives seven
+  times plain gravity's grains, and yet they hardly reach 0.04 kinds.** With hands, 0.04 asks for 0.10 to 0.23 of the
+  sky; over 0.29; 0.25, ended late, 0.107 shuts it.
 - **They can't simply fall in** (estimate, h19): that asks 107; 658 times the heat of our plane's push, 83 is the most
   (READ, 646).
 
@@ -92,8 +92,8 @@ with size as M^(−1/2) (exact, plain gravity, h9), and a straight line from hol
 5e-8 of the dark matter (READ, 887). It has 1e7 to 2e10 times more; with our bulk's own slope under ℓ (1/8 without the
 first meal, 2.25 with it, exact) still 300 times or more (h8). The steepest straight line that passes gives 2e-13 kinds.
 **So it takes two humps.** The light one must fall off as M^(−4.5) to spare the first elements (M^(−2.1) if it ended by
-1e-11 s; estimate), with next to nothing after it. *One smooth birth is shut: by the holes that end today, or, if narrow
-ones slip off, because an even share brings under 1e-8 (Q2). Two humps owe one law for both.*
+1e-11 s; estimate), with next to nothing after it. *One smooth birth is shut: by the holes that end today: the bulk's
+bend holds them (`BEND-887.md`). Two humps owe one law for both.*
 ## 4. Does our own hole give off more than was put in?
 **For the whole, no** (exact, h16). In: E at the opening, and 0.471 E that the write's own stream brings (READ, 850).
 Out: 0.236 E of glow here, 0.236 E at n, then E at n. Both make 1.471 E. **Seen from n, yes.** Nothing was put in there,

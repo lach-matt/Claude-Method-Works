@@ -73,9 +73,9 @@ negative modes which respect the static axisymmetry". That is for round ones. Th
 in time.
 
 **A small hole (estimate).** From a tenth of ℓ down, on a plane taken as thin, it comes back in about 2ℓ/c without
-rocking. The hold behind that is 684's, 1.07 in the units of the check. The second code reads it off whole holes that
-lean between slightly unlike bulks: 1.20 at 0.107 ℓ and 1.10 at 0.057 ℓ, coming down to 684's. The agent that hadn't
-seen 684 also found it.
+rocking. The hold behind that is 684's, 1 in the units of the check (item 887; 1.07 at 684). The second code reads it
+off whole holes that lean between slightly unlike bulks: 1.20 at 0.107 ℓ and 1.10 at 0.057 ℓ; *item 887: that lean also
+holds a change of size, and with it taken out the hold is 1.* The agent that hadn't seen 684 also found it.
 
 **The part that is alike on both sides.** Published work covers the round ones. I computed those with one and two
 lobes at six sizes up to 4.1 ℓ, and none runs away either.

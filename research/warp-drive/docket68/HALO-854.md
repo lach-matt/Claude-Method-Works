@@ -127,15 +127,16 @@ to a million light years out, feels the same halo as stars do nearer in: an extr
 of gravity's (h7). If we lean, a way left free would add 160 in 100 (`SLOPE-839.md`, 0.3), so it has to be held, as that
 page says on other grounds. Summit or slope it doesn't tell.
 ## 6. What stands, and the test
-- **Stands, unharmed:** (1) small holes in our bulk, 6e15; 4e13 to 1e22 g *(A2: at the largest ℓ old neutron stars
-  would lift the foot to some 4e15 g, an estimate)*. *They would have to be tuned finely at the start; leftovers have a
-  more natural way of being made (`CHECK-HALO-854.md`, 3).* (2) Leftovers, black and white at once, *if*
-  they last far longer than M⁵. **Stands, hurt:** the cocoons that flow both ways (they pass if their strength differs
-  from galaxy to galaxy, and if point 4 of section 0 falls); the bulk's bend. **Nearly gone:** one edge; a stream from
-  the middle; the bulk's face.
-  *[2026-12-28, item 887: a fall can't make the mothers of these leftovers either (530; 2,900 times our plane's push
-  in heat, where `CHASE-646.md` allows 83 at most); they need another birth, walls for instance.
-  `CHECK-OLDHOLES-887.md`, 2.]*
+- **Stands, unharmed:** (1) small holes in our bulk, *held on our plane by the bulk's own bend if our two sides are
+  alike (`BEND-887.md`)*, 6e15; 4e13 to 1e22 g *(A2: at the largest ℓ old neutron stars would lift the foot to some 4e15
+  g, an estimate)*. *They would have to be tuned finely at the start; leftovers have a more natural way of being made
+  (`CHECK-HALO-854.md`, 3).* (2) Leftovers, black and white at once, *if* they last far longer than M⁵ *and something
+  keeps their mothers on our plane: in our bulk bare ones slip into the depth at 42; 1,050 kg, before they end
+  (`CHECK-BEND-887.md`, 3, estimate).* **Stands, hurt:** the cocoons that flow both ways (they pass if their strength
+  differs from galaxy to galaxy, and if point 4 of section 0 falls); the bulk's bend. **Nearly gone:** one edge; a
+  stream from the middle; the bulk's face. *[2026-12-28, item 887: a fall can't make the mothers of these leftovers
+  either (530; 2,900 times our plane's push in heat, where `CHASE-646.md` allows 83 at most); they need another birth,
+  walls for instance. `CHECK-OLDHOLES-887.md`, 2.]*
 - **The one test that data in hand could decide: does light feel a halo as much as stars do?** One, if the halo is
   anything slow and cold. 0.87 in speed if it is the bulk's face or streams at light's speed. *We did the simplest form,
   from two printed tables:* **0.97 ± 0.03 for disc galaxies, 0.99 ± 0.02 for all,** and ± 0.06 for how heavy stars are.

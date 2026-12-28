@@ -36,7 +36,8 @@ our plane is the second.
      There is none that is not round, and that part is not in print.  Its lowest levels lie at nothing: the hole moved
      along our plane, and the long waves of ordinary gravity.  At 8.1 l this grid is too coarse for the alike part.
   D6 (estimate; AGENT) A small hole on a thin plane comes back without rocking: s^2 l^2 + (8/pi) s l + K = 0 with K =
-     1.07 (684's 0.42).  The second code reads K from whole holes between slightly unlike bulks, by how far they lean:
+     1.07 (684's 0.42; exactly 1 by item 887, BEND-887.md).  The second code reads K from whole holes between
+     slightly unlike bulks, by how far they lean:
      1.20 at 0.107 l and 1.10 at 0.057 l.
 
 READ: Figueras, Lucietti and Wiseman 2011 (1104.4489), the limit of a very large hole: with our plane's own metric held

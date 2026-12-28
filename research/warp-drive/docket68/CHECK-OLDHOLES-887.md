@@ -7,8 +7,8 @@ TeV.
 
 **Verdict.** *Nearly all numbers hold. The road to ℓ doesn't, as printed:* it is no circle, but a roof under three ifs,
 and the roof lies ten times higher: **some 0.4 μm, anywhere from 0.05 to 11.** Three more things move. (1) What keeps
-small ones on our plane is one sign, and print's own law, taken alone, has it the other way. (2) Place 9 is shut only
-for what a hole has *eaten*. (3) A whole, weak light isn't hurt.
+small ones on our plane is one sign, and print's own law, taken alone, has it the other way. *(Summed since,
+`BEND-887.md`: it holds.)* (2) Place 9 is shut only for what a hole has *eaten*. (3) A whole, weak light isn't hurt.
 ## 1. The road to ℓ, from nothing
 - **What stands** (exact, c1, c2). At one push the weight inside light's reach is c²ℓ/(3√3 G) = 0.19 c²ℓ/G; a fluid
   feeds a narrow hole as time^1.307. If a fifth falls in, 0.215 c²ℓ/G in the end (estimate); from 4.76 pushes 0.13.
@@ -34,11 +34,12 @@ for what a hole has *eaten*. (3) A whole, weak light isn't hurt.
 ## 2. The hold, and the window
 - **By a thin plane's law alone nothing holds a hole** (READ, hep-th/0604139: "there is no barrier"; "even for small
   recoil velocity the black hole is expected to slide off"). My own sum agrees, as 684 does: no pull at first, then a
-  push off as the cube, 4/15 (c8). *What holds is 684's bend, the next small term, computed at 0.28 to 0.64 ℓ.*
+  push off as the cube, 4/15 (c8). *What holds is 684's bend, the next small term, computed at 0.28 to 0.64 ℓ, and since
+  then for narrow holes (`BEND-887.md`).*
 - **How far may one trust it?** Its *size* hardly matters: it may fall off as size^3.2 and still hold the window's foot
-  (c9; own's 1e36; 3e25 confirmed). **Its *sign* is all.** If that is wrong for narrow holes, they are off in
-  microseconds, not in 300 years, for our plane's own part drives them (c10). Then 1e10; 1e9 poles are asked, print's
-  1e7 don't do, and under 0.28 ℓ no window is left for bare ones. *That sign is the sum to do first.*
+  (c9; own's 1e36; 3e25 confirmed). **Its *sign* is all, and it is right** (`BEND-887.md` and its reader), if our two
+  sides are alike to 1 in 9e3; 5e8. Were it wrong for narrow holes, they'd be off in microseconds, not in 300 years, for
+  our plane's own part drives them (c10). Then 1e10; 1e9 poles would be asked. *That falls.* *(887)*
 - **Bounds that carry over:** lensing (READ, 2509.13409, VIII) and all that go by weight. **Harder here: those by
   stars.** Old neutron stars lift the foot to some 4e15 g at the largest ℓ (READ, `CHECK-HALO-854.md`, 3); own leaves
   that out. *New* (estimate, c11): to eat a common star from its heart a hole of 1e16 g needs 2e11 years in plain
@@ -78,14 +79,15 @@ for what a hole has *eaten*. (3) A whole, weak light isn't hurt.
 ## 6. The open list
 | thing | what old holes do |
 |---|---|
-| dark matter | **may help:** possible at every ℓ if the bend holds; most in danger at the largest ℓ, where a fall makes only heavy ones |
+| dark matter | **may help:** possible at every ℓ, if our two sides are alike; *(887)* most in danger at the largest ℓ, where a fall makes only heavy ones |
 | ℓ | **a roof only;** a road by weight and pitch, or by one hole's weight and warmth (exact, own, 1) |
 | the half | eaten: shut. Leftovers, slipped ones, lines that run through: open, each with a debt |
 | the sorter; a whole, weak light | **faces no, lines yes;** not hurt |
 | questions 3, 6 to 11 | left alone |
 **Worth following:** holes born with both planes in them at 889's start, with the count's lines through them (not
-through the birth hole itself: by plain law it then gets an inner face, 484) *(889)*. *First the sum of 2: the bend's
-sign.* **Surest:** the law in 1, c12, the books. **Least sure:** how much falls in; that sign.
+through the birth hole itself: by plain law it then gets an inner face, 484) *(889)*. *The sum of 2, the bend's sign, is
+done: it holds.* *(887)* **Surest:** the law in 1, c12, the books. **Least sure:** how much falls in; like sides
+*(887)*.
 ## 7. Words to change («old» → «new»; each old one stands once; lines to be wrapped anew)
 | where | words |
 |---|---|
@@ -101,12 +103,12 @@ sign.* **Surest:** the law in 1, c12, the books. **Least sure:** how much falls 
 | print, 3, 4, 6 | «**not broken:**» → «**kept only while the holes last** (then "baryon number is not conserved"; heavies only):» ¶ «shut after 2GM/c³. Light went in» → «shut after 2GM/c³. With round walls both sides are filled alike. Light went in» ¶ «It hurts 854's window and serves 1» → «If 684's bend has the wrong sign it ends 854's window; it serves 1» |
 | `BLACK-736.md`, 2 | «One flash of an hour (C04).» → «One flash of an hour is by now "an ordinary variable star" (C04; READ, 2606.19442).» ¶ «10¹⁷ to 10²² grams (C01)» → «10¹⁷ to 10²³ grams (C01)» |
 | `BLACK-736.tsv`, C04 | «2605.19375 (May 2026)» → «2605.19375 (May 2026); 2606.19442 (June 2026)» ¶ «About three moon masses, if it lies in our halo. One event.» → «An ordinary variable star: at least three brightenings in 2019 and 2020 (2606.19442, READ). First read as a hole of about three moon masses.» |
-C04's *standing*: `candidate` → `candidate (disfavoured)`. Both pages' last paragraphs give way to this one.
-**For M, in plain words.** Nobody has seen an old small hole. In our bulk they could still be all the dark matter, if
-the bulk's bend holds very narrow ones at our plane. That sum comes first. Weighing one wouldn't give the length we
-lack, only a limit, and only if three guesses hold. Its weight and the hum of its birth together would give it, and LISA
-may hear that hum. Can the missing half sit in old holes? Not if they had to eat it: they were born too hot. But your
-one object with two faces opens another way. Let lines of the count's light run through it, in here and out there. Then
-it eats nothing, and our surplus is answered by just as much of the opposite at c(n). The light may be whole and very
-weak. The faces alone don't choose; the lines do, and we don't know what laid them. Such holes must have been born with
-both planes in them, as at your common start.
+C04's *standing*: `candidate` → `candidate (disfavoured)`. Both pages' last paragraphs give way to this one. **For M, in
+plain words.** Nobody has seen an old small hole. In our bulk they could still be all the dark matter, for the bulk's
+bend holds even very narrow ones at our plane, as long as the bulk is alike on both our sides. Weighing one *(887)*
+wouldn't give the length we lack, only a limit, and only if three guesses hold. Its weight and the hum of its birth
+together would give it, and LISA may hear that hum. Can the missing half sit in old holes? Not if they had to eat it:
+they were born too hot. But your one object with two faces opens another way. Let lines of the count's light run through
+it, in here and out there. Then it eats nothing, and our surplus is answered by just as much of the opposite at c(n).
+The light may be whole and very weak. The faces alone don't choose; the lines do, and we don't know what laid them. Such
+holes must have been born with both planes in them, as at your common start.

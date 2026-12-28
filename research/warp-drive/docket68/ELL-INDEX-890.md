@@ -96,11 +96,12 @@ under 0.64 nm, the count's light over 0.74. The Higgs has no number in our own m
   Neither is 1,040; 8.3 TeV: that is the heat our plane is trusted with. `MATTER-890`'s brief mixes them.
 - An old hole's e-fold in the Sun: 9e11; 6e7 years (886), 2e12; 1e8 (887). The roofs that follow, 4 and 0.5 μm, differ.
 ## 6. How sure, and what I didn't open
-*Exact:* the powers. *Computed:* the values. *Least sure:* rows 4, 7, 8 (they rest on 684's bend) and every end of mine.
-*Read whole:* nine pages and four long stretches of `WARPTHEOREM.md`; the other 380 or so that name ℓ by search
-alone, so a road told without the letter may be missing. *Not opened:* `n1star/`, `wave1` to `wave4`, `interior_large/`,
-`collab/` (there ℓ is mostly another thing), the scripts but for parts of seven, the chats, the books. *Question 3:* none
-of the 77 rests the planes; a measured ℓ would give the swing of the six leaks.
+*Exact:* the powers. *Computed:* the values. *Least sure:* rows 4, 7, 8 (they rest on 684's bend, summed since, and on
+like sides: `BEND-887.md`) and every end of mine. *Read whole:* nine pages and four long stretches of `WARPTHEOREM.md`;
+the other 380 or so that name ℓ by search alone, so a road told without the letter may be missing. *Not opened:*
+`n1star/`, `wave1` to `wave4`, `interior_large/`, `collab/` (there ℓ is mostly another thing), the scripts but for parts
+of seven, the chats, the books. *Question 3:* none of the 77 rests the planes; a measured ℓ would give the swing of the
+six leaks.
 
 **For M, in plain words** *(Q2, one text for three pages)*. Where does ℓ come from? In the bulk's terms it is what is
 left of the bulk's pull after three walls have pushed back. Nobody knows yet why so little is left. You told us what a

@@ -89,8 +89,8 @@ stays small down to 1e-21 m (r15); sizes go as ℓ^⅓, energies as ℓ^−⅓.
 - *For the wave:* it lands inside, for a colour is a length. Three things are ours: that 823's light is 606's wave, the
   band (the board's note at 823), one wave to one ℓ (one to 2πℓ: 1.6 to 19 nm) *(Q2)*. *Against it:* M said "I suspect";
   by 822 that light has no one colour; by 823 it goes by the bulk's own Planck length, 1e18 times shorter. *How it could
-  show* (r16, on 887's law; its reader: one sign still to be summed) *(Q2)*: an old small hole's last glow would break
-  off at 0.23 to 1.2 GeV.
+  show* (r16, on 887's law; the sign is summed since and right, `BEND-887.md`) *(Q2)*: an old small hole's last glow
+  would break off at 0.23 to 1.2 GeV.
 - *Never made an equation:* 639's "hierarchy" (one try, 642); (607's whole spacetime as a pixel is G = G₅/ℓ, exact at
   every ℓ) *(Q2)*; 846's axes. *A trap:* of 45 plain blends of l_P and 88 μm seven hit the window, one of them the foot
   itself (r13). *A hit proves nothing.*

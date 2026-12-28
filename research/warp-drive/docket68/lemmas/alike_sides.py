@@ -13,7 +13,8 @@ a magnet's lines presses in 1.3e8 (679), and a hole takes in about 2e4 by itself
 takes one by itself, and the next always needs a push, charges_in.py.]  The bulk's own bend can hold a
 hole with nothing added: from 4e31 bits up at the largest ell, and a body's if ell is below 50 nm or so, unless the
 particles' part is bad (A10, a long extrapolation).  The example README goes from just short to level at the board's
-8.24 um, and holds at any smaller ell (A8).  [Item 823: A10 lets our plane's part shrink as ell^(1/3); by 659's law
+8.24 um, and holds at any smaller ell (A8).  [Item 887: the bend's hold in A10 is pi/8 r_h/l, not 0.42: BEND-887.md.]
+ [Item 823: A10 lets our plane's part shrink as ell^(1/3); by 659's law
 it doesn't.  Read 27 nm for 50, and 6 with 706's count of a body: own_part_823.py.]
 
 AGENT: a check in this session that had not seen these results found the same nothing for the pull, 4/15, 12 pi/5, the
@@ -244,7 +245,8 @@ def checks(o):
               % (bits[0], bits[1], small * 1e9, worst), 1e31 < bits[0] < 1e32 < bits[1] < 1e37 and 2e-8 < small < 2e-7))
     rows = o["rows"]
     fail, owed = [[x["row"] for x in rows if x["now"].startswith(w)] for w in ("does not", "needs")]
-    r.append(("A11", "deduced; AGENT", "%d rows, in the register's order: %d stand, %d need an argument, %d do not hold as "
+    r.append(("A11", "deduced; AGENT", "%d rows, in the register's order: %d stand, %d need an argument, %d do " \
+        "not hold as "
               "worded (%s)" % (len(rows), len(rows) - len(fail) - len(owed), len(owed), len(fail), ", ".join(fail)),
               [x["row"] for x in rows] == o["register"] and all(x["at671"] == o["was"][x["row"]] for x in rows)
               and (len(fail), len(owed)) == (2, 10)))

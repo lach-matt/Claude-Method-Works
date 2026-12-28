@@ -10,7 +10,8 @@ At the largest l nothing changes.  At smaller l a hole asks for more charges, an
   W1 (exact) t^2/l is the same at every l, and so is r_c; 684's rule isn't.
   W2 (computed on 684's and 697's functions) the charges a body's hole asks for, the old rule and the right one.
   W3 (estimate) the l below which a body's hole asks for none: 6 nm and not 11 (at 2.5e28 bits), 27 and not 46 (at 684's
-     1.088e29), 24 and not 43 (in a hole with four times the room).  The bulk's bend is known to a factor of two (684):
+     1.088e29), 24 and not 43 (in a hole with four times the room).  The bulk's bend was known to a factor of two
+     (684; since item 887 it is pi/8 r_h/l, and a body's line 5.7 nm):
      5 to 10 nm for a body.
   W4 (estimate) the least README that needs none: at the largest l as before, at 1 um 1.4 times as large.
 

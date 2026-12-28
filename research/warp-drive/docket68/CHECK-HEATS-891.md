@@ -6,8 +6,8 @@ hold. *Closed here: partners and shares told apart, coupled sides, reading at n,
 ℓ. **Words** as in the two pages; *whole*: hole and wrapping together; *sd*: standard errors. **Verdict.** *Both pages
 stand, and nearly every number is right by my own road.* **"Half right" is too little for M:** it was print's own
 reading in 2024, and since November 2026 it is open again. Two things must change. (1) The one paper that makes holes
-and dark heat together has *no* printed example that passes today's limit. (2) Own's light old holes hang on a hold that
-nobody has shown (887). Both leave out: today's count speaks *against* our trace, and may end it.
+and dark heat together has *no* printed example that passes today's limit. (2) Own's light old holes are too light for
+the bulk's hold (`CHECK-BEND-887.md`, 3). Both leave out: today's count speaks *against* our trace, and may end it.
 ## 0. What goes against M's thought, first
 1. **Not one heat** (exact). The dots come 1,200 times too late, and all their light is 5.5e-6 of the oldest light (own)
    or 1.5e-4 (print's highest). Both are right, on two counts; 0.04 kinds are 1,650 or 60 times more (c11).
@@ -50,10 +50,10 @@ nobody has shown (887). Both leave out: today's count speaks *against* our trace
 - **The grains: right, from the wave laws** (c6): 0.0058 to 0.0072 of the glow, seven times plain gravity's.
 - **Own forgets the neutrinos** where holes end after three minutes. A fifth to nearly half of the heat goes there, dark
   too: 0.04 kinds bring 0.01 to 0.04 of seen heat, not 0.15 (estimate, c8). Still shut, by the heavies.
-- **All of it hangs on 887's open sign.** If our bulk's bend doesn't hold holes that narrow, they slip off in
-  microseconds. Then *all* of them is dark, 0.7 to 1.4 in 100 of the sky does, and no hole ends today to bar it.
-- **"One smooth birth is shut" stands either way** (c13): held, by today's ends; slipped, because an even share brings
-  under 1e-8. Two humps, or two sorts of thing from one birth, are needed.
+- **887's sign is summed: the bend holds, but nothing under 26; 660 kg.** So the light ones slip off at once. Then *all*
+  of them is dark, and 0.7 to 1.4 in 100 of the sky does. Those that end today are held, and bar it.
+- **"One smooth birth is shut" stands either way** (c13): by today's ends, which are held (`BEND-887.md`). Two humps, or
+  two sorts of thing from one birth, are needed.
 ## 5. The one early event in print (2604.01304)
 - **What makes what:** a hidden field changes at 2 to 0.2 MeV of heat, first where walls run through it. A patch with no
   wall in it lags and falls in as a hole of 1e6 to 2e8 suns; the rest of the field's energy stays as dark heat.

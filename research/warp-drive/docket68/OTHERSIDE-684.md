@@ -129,8 +129,9 @@ hollow is (12π/5) e² σ r_h³ deep. For a body, e of a few billionths is enoug
   minutes, and by the new count of a body (`BITS-702.md`) 26 seconds to 3.5 minutes. The limit of 8.8 μm in the table
   above is 10.7 (`INSIDE-702.md`).]*
 
-**Some holes need nothing added** (estimate, from a long extrapolation; two agents found it and I agree). Our own
-bulk's bend pulls a hole back to the middle, more weakly the smaller it is.
+**Some holes need nothing added** (estimate, from a long extrapolation; two agents found it and I agree). *[Item 887
+(`BEND-887.md`): summed for narrow holes. The sign is right, and the hold is π/8 r_h/ℓ, 7 in 100 under the figure used
+here.]* Our own bulk's bend pulls a hole back to the middle, more weakly the smaller it is.
 - At the largest ℓ it holds every README above about 4 × 10³¹ bits. That also cures the end of a large README's hole,
   which slid off at 1.1 ℓ before.
   *[Item 697 (`SQUEEZE-697.md`): not cured. It would slide off when it has shrunk to 4.5 × 10³¹ bits. It needs charges

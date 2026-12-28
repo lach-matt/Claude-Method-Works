@@ -20,8 +20,8 @@ it has no lean of its own.** Lines of the count's light through the hole would g
 3. **By known law a hole sorts nothing** (exact, p11), and chance falls short 5e35 times.
 4. **Had holes ruled the sky and died, three light hands, held, would make 0.15 kinds of extra heat** (computed, p10);
    0.107 is the most (READ, 853).
-5. *That bare ones stay with us rests on one figure,* how the bulk's bend holds a small hole (READ, 684, 823), carried
-   over up to nine powers of ten in size.
+5. *That bare ones stay with us rests on like sides.* Then the bulk's bend holds narrow ones too (`BEND-887.md`, exact).
+   If the two ℓ differ by over 1 in 9e3; 5e8, they slide off.
 ## 1. What an old small hole is on our plane
 | | smallest ℓ | largest ℓ | plain gravity | |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@ it has no lean of its own.** Lines of the count's light through the hole would g
 ## 6. Verdict
 | open thing | old holes | |
 |---|---|---|
-| dark matter | **help, if 684's bend holds:** 6e15; 4e15 to 1e23 g, all of it; born at one push up to ℓ of some 0.4 μm *(Q2)* | tuned; leftovers fare worse |
+| dark matter | **help, if our two sides are alike:** *(887)* 6e15; 4e15 to 1e23 g, all of it; born at one push up to ℓ of some 0.4 μm *(Q2)* | tuned; leftovers fare worse |
 | ℓ | **a roof, with three ifs:** under 0.4 μm (0.05 to 11) *(Q2)*; or by where a glow breaks off | no hole seen |
 | the half (882) | **leave alone:** place 9 shut; slipped ones may carry it to place 6 | owe a sorter |
 | the sorter (884) | **help in part:** M's two faces give equal and opposite for nothing | owe the lean |
@@ -108,20 +108,20 @@ it has no lean of its own.** Lines of the count's light through the hole would g
 **Worth following:** holes born while two planes lay side by side (889), with lines of the count through them: what lays
 the lines? **To look for:** dark lumps of 1e19 to 1e22 g, by lensing. Weigh one, and ℓ has a roof.
 ## 7. Beside `OLDHOLES-PRINT-887.md` (read after p1 to p17; the fluid in p4 and p5, and p18 to p20, came after it)
-- **(1) The kick off our plane: a flat depth's rule, not ours, if 684 holds.** Where nothing holds I get 337; 747 years,
-  print 300; 500. In ours the bend holds, at the window's foot by 1e36; 3e25 times one quantum's worth. *It takes no
-  mirror, only two sides alike.* Those too narrow go down for good: *place 9 stays shut, and 3 has what is opened.* *"A
-  dying hole gives it back":* under a whole, weak light it slips first.
+- **(1) The kick off our plane: a flat depth's rule, not ours: 684's bend holds (`BEND-887.md`).** Where nothing holds I
+  get 337; 747 years, print 300; 500. In ours the bend holds, at the window's foot by 1e36; 3e25 times one quantum's
+  worth. *It takes no mirror, only two sides alike.* Those too narrow go down for good: *place 9 stays shut, and 3 has
+  what is opened.* *"A dying hole gives it back":* under a whole, weak light it slips first.
 - **(2) The meal: agreed.** I had 0.64, for free light. 1.31 is the fluid, and so hot it is one (estimate).
-- **(3) 1e7 poles from walls: enough if the bend holds too (else 1e10; 1e9), (Q2)** down to 5e-19; 6e-17 m. Then its end
-  would show, up to 60; 0.5 GeV. *The window needs none.* *We agree* on too few units (1e6; 9e3 there, 9e5; 7e3 here)
-  and 0.15 kinds. **How sure.** *Surest:* the laws in 1, the ratio in 2, place 9, the books. *Least:* 0.5; how much
-  falls in; what our plane bears. *Not worked:* walls as mothers (and if they sweep up our poles); a strong light in the
-  heat; spin. **For M, in plain words** *(Q2, one text for both pages)*. Nobody has seen an old small hole. In our bulk
-  they could still be all the dark matter, if the bulk's bend holds very narrow ones at our plane. That sum comes first.
-  Weighing one wouldn't give the length we lack, only a limit, and only if three guesses hold. Its weight and the hum of
-  its birth together would give it, and LISA may hear that hum. Can the missing half sit in old holes? Not if they had
-  to eat it: they were born too hot. But your one object with two faces opens another way. Let lines of the count's
-  light run through it, in here and out there. Then it eats nothing, and our surplus is answered by just as much of the
-  opposite at c(n). The light may be whole and very weak. The faces alone don't choose; the lines do, and we don't know
-  what laid them. Such holes must have been born with both planes in them, as at your common start.
+- **(3) 1e7 poles from walls: enough, (Q2)** *(887)* down to 5e-19; 6e-17 m. Then its end would show, up to 60; 0.5 GeV.
+  *The window needs none.* *We agree* on too few units (1e6; 9e3 there, 9e5; 7e3 here) and 0.15 kinds. **How sure.**
+  *Surest:* the laws in 1, the ratio in 2, place 9, the books. *Least:* 0.5; how much falls in; what our plane bears.
+  *Not worked:* walls as mothers (and if they sweep up our poles); a strong light in the heat; spin. **For M, in plain
+  words** *(Q2, one text for both pages)*. Nobody has seen an old small hole. In our bulk they could still be all the
+  dark matter, for the bulk's bend holds even very narrow ones at our plane, as long as the bulk is alike on both our
+  sides. Weighing one *(887)* wouldn't give the length we lack, only a limit, and only if three guesses hold. Its weight
+  and the hum of its birth together would give it, and LISA may hear that hum. Can the missing half sit in old holes?
+  Not if they had to eat it: they were born too hot. But your one object with two faces opens another way. Let lines of
+  the count's light run through it, in here and out there. Then it eats nothing, and our surplus is answered by just as
+  much of the opposite at c(n). The light may be whole and very weak. The faces alone don't choose; the lines do, and we
+  don't know what laid them. Such holes must have been born with both planes in them, as at your common start.
