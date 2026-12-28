@@ -1,0 +1,27 @@
+what	value	unit	how
+difference known to 1/1 of the spread	0.4014	bits	computed from a closed form
+difference known to 1/10 of the spread	3.271	bits	computed from a closed form
+difference known to 1/1000 of the spread	9.908	bits	computed from a closed form
+spread x spread = hbar/2	0.5662	bits at least	recalled formula
+spread x spread = hbar/10	2.769	bits at least	recalled formula
+spread x spread = hbar/1000	9.408	bits at least	recalled formula
+cells; joins missing; meets missing, cap 8	344; 0; 8385		exact
+one among three: each cut; two alone, to make	0.918; 0.550	bits	computed
+cells let in by pairs; of them middles of three of M's five stages	3; 3		exact
+indexes of 3 yes-or-no's where pairs suffice	166	of 256	exact
+indexes of 4 yes-or-no's where pairs suffice	4170	of 65536	exact
+numbers of their own, table's 36 and 8 shifts, 1 to 5 places	[0, 0, 1, 3, 6]		exact
+the same, table's 36 alone, 1 to 4 places	[0, 1, 3, 6]		exact
+moves left as 0 to 4 places are held, bulk's 36; table's 36	[36, 28, 21, 15, 10]; [36, 28, 21, 15, 10]		exact
+moves of three bodies on a sheet; that keep the common turn; that change it by two	36; 16; 20		exact
+pairs 1 to 4: table's kind, bulk's kind, come round (table, bulk)	[(3, 3, 1, 1), (10, 10, 4, 4), (21, 21, 9, 11), (36, 36, 16, 22)]		exact
+third's swing 0.1 of theirs, same pull: two share, to make; third keeps	6.6e-06; 0.11	bits	computed
+third's swing 1 of theirs, same pull: two share, to make; third keeps	0.0048; 0.28	bits	computed
+third's swing 10 of theirs, same pull: two share, to make; third keeps	0.044; 0.11	bits	computed
+third's swing 100 of theirs, same pull: two share, to make; third keeps	0.059; 0.018	bits	computed
+a yes-or-no among three: ways; each cut at even weights; two alone	3; 0.918; 0.550	bits	exact, computed
+third tells each yes-or-no right in 50.5 of 100: less to make; less usable at most	1.8e+24; 1.0e+25	bits of 2.5e+28	computed
+third tells each yes-or-no right in 55 of 100: less to make; less usable at most	1.8e+26; 6.3e+26	bits of 2.5e+28	computed
+third tells each yes-or-no right in 75 of 100: less to make; less usable at most	4.7e+27; 8.9e+27	bits of 2.5e+28	computed
+knowing of each that costs one bit of N	1.25e-15	2 x (right - 1/2)	computed
+knowing of each part that ends an all-or-nothing of N parts	8.944e-15	the same	computed
