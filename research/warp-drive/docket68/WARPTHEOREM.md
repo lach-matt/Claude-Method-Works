@@ -187,7 +187,38 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 793 to 810 (the way out of the one hole, all ten places compared, light's speed in the field
+**Where it stands, at items 807 to 822 (each universe's own light speed and Planck length, the map of the bulk, its
+stillness as all motion, the cube, and the hairy ball).**
+- **A universe's own light speed (807 to 819).** By your 814, 818 and 819: one Planck beat for all, and light that
+  covers fewer of its own metres in it. In the bulk at rest that is exact, with no law added. By its own metre a
+  universe that lies deeper has Planck length a, light a, Planck time 1; by its own clock gravity a² (`BEAT-814.md`,
+  `CHECK-BEAT-814.md`). Light that falls behind by everybody's clock has a law too, and needs a gravity wave of its own;
+  it stays on the table (`EQNS-807.md`, `ORIGIN-807.md`, `LIT-807.md`, `LIT-814.md`). The words proposed for rows in
+  `PASS-807.md` belong to that light and lapse.
+- **What the Planck length is (811, 812).** l_n² is the height, squared, of gravity's full wave at the plane over the
+  whole, times l₈²: exact for a bulk of any shape at rest. The bulk's own grain is 4.9e-27 to 2.5e-25 m; our wave fills
+  9e16 to 2.3e20 of them (`ORIGIN-807.md`, `CHECK-ORIGIN-807.md`).
+- **The waist (813).** A pull at the throat's centre centres the tube only if ∫ r² P′/√(r⁴ − 1) dr is below nought: even
+  across the waist, dying off just outside. One that grows outward throws it off (`WAIST-813.md`).
+- **The map of the bulk (815, 816).** 81 regions, by which of the four sheets hold them and on which side of the others
+  they lie; 8 kinds, 12 with 694's sign; we sit where all four cross. 135 with position n's plane, and by 123 no last
+  number. A plane as near as the corridor asks upsets the dark energy unless it is ours to 1 part in 1e11 or better, but
+  for the sign (`BULKMAP-815.md`, `SURVEY-815.md`, `CHECK-MAP-815.md`; `bulkmap.html`).
+- **Still is all motion (817, 820, 822).** Still means what no move changes: an equal sum over turns, a condition for
+  speeds. If the whole is alike for an 8D observer at every speed (your 822), 814's one beat follows in each connected
+  bulk. The walls and the constant aren't shown to be movement (`STILL-817.md`, `CHECK-STILL-817.md`).
+- **The cube (818, 820).** For gravity our plane's 27 regions are the ordinary cube exactly and the 81 three such cubes.
+  Every arrangement at rest has one shape, so no number changes. With 667's six copies only half turns fit; with walls
+  of unlike sides one arrangement is at rest (`RUBIK-818.md`, `CHECK-RUBIK-818.md`).
+- **The hairy ball (821).** Time's arrow is the hair that fits: on a ball-like stretch of bulk and time every clock has
+  one first and one last moment (exact). In space the surface is our plane with its walls, 6 directions, total 2: what
+  streams through the bulk without stopping stands up on it once into each half (exact, our space closed). The whole
+  bulk, 7 directions, has total 0: nothing forced, nothing barred. 741's bar on joining two bulks smoothly, 4 against 2,
+  is a count of this kind and isn't there with the walls (one step recalled; loops in time stay). No energy, no holder,
+  no bits (`HAIR-821.md`, `CHECK-HAIR-821.md`).
+- **No row moved.**
+
+**Where it stood, at items 793 to 810 (the way out of the one hole, all ten places compared, light's speed in the field
 equations, and the bulk as a hole).**
 - **The way out of the hole (793, 794).** The meeting place of the black and the white face is the bounce, by your
   ruling, and it is the exact centre of the bounce's own turning. An empty hole has no way out there. With opposite
@@ -4290,6 +4321,8 @@ Zeno; the side and the whole** (`HORIZON-GLOW-745.md`, `ON-THE-TABLE-746.md`, `T
   is cut and rejoined. Out of empty space the cut gives the throat −4E and the left-over +4E. Two universes can't be
   joined smoothly with nothing over (Euler number 4 against 2 in five dimensions; Reinhart, Sorkin, Gibbons and
   Hawking, READ in part).
+  *[Item 821: with the walls' three directions the numbers are 0 against 0, so this bar isn't there in all eight
+  (`CHECK-HAIR-821.md`, K13; one step recalled). Loops in time stay in the way of a smooth joining.]*
 - **One face means no glow** (exact); density 3/(8π G₅ r_h²) on it whatever holds it; it can't stand in empty space;
   it weighs E and what is outside it.
 - **The guess:** (throat)³ : (mouth)³ = shared : N. Its nearest in print is Bianchi and Myers 2012 (READ): any large

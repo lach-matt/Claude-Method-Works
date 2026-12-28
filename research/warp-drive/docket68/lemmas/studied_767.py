@@ -173,6 +173,12 @@ WORDS = {
     "The bulk as everything, each universe a cell": ("CONDITIONS-686.md", "energy conditions"),
     "The bulk with one depth (five dimensions)": (
         "CORRIDOR-8D-727.md", "Empty five-dimensional gravity is a true piece of the classical 8D theory"),
+    "The map of the bulk, 81 regions": (
+        "BULKMAP-815.md",
+        "81 regions"),
+    "The bulk as a Rubik's cube": (
+        "RUBIK-818.md",
+        "The 81 are three such cubes"),
     "Three more directions, short and closed": (
         "BULK-635.md", "Gravity alone does not hold the three directions thin"),
     "Three walls that cross at our place": ("SIGMA-638.md", "Yes, adopt this shape and recompute σ in it"),
@@ -199,12 +205,18 @@ WORDS = {
     "A universe with a light speed of its own": (
         "CHECK-FIELD-804.md",
         "each universe its own"),
+    "Light over there that truly falls behind ours": (
+        "BEAT-814.md",
+        "It dies by"),
     "The bulk itself as a hole of its own class": (
         "BULK-805.md",
         "one spot for all places of a bulk"),
     "The bulk's own far face as a road": (
         "EDGE-806.md",
         "but it is an end and not a road"),
+    "The bulk's surface combed like hair, first hair to last": (
+        "HAIR-821.md",
+        "First hair, last hair"),
     "Our plane, the walls and the fields we have": (
         "HOLD-736.md", "Every field and wall of ours gives exactly nought on the ray, or the wrong sign"),
     "A wall with its push turned round": ("AMOUNT-760.md", "The nearest: a wall with its push turned round"),

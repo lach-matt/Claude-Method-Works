@@ -522,6 +522,14 @@ The amount depends on how near the edge it falls (`WAIST-813.md`).]*
    later rulings each universe has its own light speed as it has its own gravity, and its own Planck length, its own
    metric, sets both. The bulk has a face of its own, black and white, one for all universes, and nothing of ours
    reaches the place where its halves meet. The corridors run nearest to its surface in the open tube.]*
+
+   *[Items 807 to 822 (`BEAT-814.md`, `BULKMAP-815.md`, `STILL-817.md`, `RUBIK-818.md`, `HAIR-821.md` and the pages
+   beside them): M rules that each universe has its own light speed, set by its own Planck length, that one Planck beat
+   goes for all, and that it is enough if light there covers fewer of its own metres in each beat. In the bulk at rest
+   where a plane lies sets all of it by one number. The bulk has 81 regions, and we sit where its four sheets cross. It
+   is still only as a whole, all motion at once, and its arrangements lie to one another as those of a Rubik's cube do.
+   The corridor's two ends are the first and the last hair: with time as the hair that is exact for every clock, and it
+   opens nothing by itself.]*
 5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
    For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
    temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the
