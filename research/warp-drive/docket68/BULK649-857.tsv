@@ -1,0 +1,60 @@
+part	quantity	today (nu 0): smallest; largest room	new (nu 1), same rooms	new, at the new top	what changes	how sure
+shape	ways to move the empty bulk and see no change	36 (READ 667)	28, and one slide	same	loss against 822, for one arrangement	exact
+shape	four sheets at right angles stand	yes	yes	yes	nothing; true for every nu	exact
+shape	do the four ways mix	yes	no	no	each sheet minds its own way	exact
+shape	sheets of real thickness crossing	not known	stand, any thickness	same	gain	exact
+shape	a flat black face across all walls	no plain cut (READ 730)	yes	yes	gain	exact
+shape	one number for the bulk's bend	by every ruler	by the field's ruler	same	by the grain's ruler a law of the value	exact
+shape	one gravity, one grain	yes	by the grain's ruler	same	by the field's they grow 1/x down	exact
+shape	room G5/G, m	6.67e-10; 1.06e-05	6.67e-10; 1.06e-05	6.9e-05	window's top up	computed
+shape	bending length l, m	6.67e-10; 1.06e-05	1e-09; 1.59e-05	0.000103	1.5 rooms	exact
+shape	G8 over G l a^3	2/15	1/81	1/81	one third of it from rulers	exact
+shape	l5, m	5.59e-27; 1.4e-25	5.59e-27; 1.4e-25	2.62e-25	by the room	exact
+shape	bulk's grain l8 for walls of 1.5 to 6 l5, m	4.9e-27 to 9.8e-27; 1.2e-25 to 2.5e-25	3.9e-27 to 7.9e-27; 9.9e-26 to 2e-25	1.9e-25 to 3.7e-25	0.81 times	exact
+shape	walls' reach over the grain	1.7 to 3.4	2.1 to 4.2	2.1 to 4.2	1.2 times	exact
+shape	our plane's push, J/m3	6.49e+61; 2.57e+53	4.33e+61; 1.71e+53	4.05e+51	2/3 at one room	exact
+shape	heavy field at strength one, TeV	1.1e+03; 8.9	994; 8.04	3.15	0.90 times	READ 659, scaled
+elsewhere	own gravity, Planck length, light, beat at stretch x	x^2, x, x, 1	x^2, x, x, 1	same	nothing	exact
+elsewhere	own reach at stretch x	ours	x of ours	same	own Planck lengths in it: the same at every depth	exact
+elsewhere	half our gravity lies down, m	2.31e-10; 3.68e-06	5.86e-10; 9.32e-06	6.06e-05	2.5 times as deep	exact
+elsewhere	whole depth by a grain's ruler, m	endless; with dark energy 5.5e-08; 0.00077 (READ 815)	2e-09; 3.18e-05	0.000207	3 rooms, then a bare spot or the tide's face	exact
+elsewhere	stretch where a wall's reach is one grain	nowhere	0.24 to 0.47	same	past it eight dimensions aren't described	computed
+elsewhere	weakest gravity by depth, over ours	1e-105; 1e-102 (READ 845)	0.06 to 0.22	same	the depth's lower part is lost	computed
+elsewhere	a wall's unrest over its push, half our gravity	as here	8 times as here	same	652 holds at one depth only	exact law
+lock	second pull if nothing holds the value	no such field	1/9 of gravity	1/9	must be locked	exact
+lock	lock's stiffness needed, over 1/l	-	1.02e-10; 0.0258	1.09	2e51 J/m3 a unit	computed
+lock	the value's own wave	-	in the gap from 4.5/l on	same	no new light thing	exact
+lock	the gap's wave with a second plane	reach 1.6e-9; 2.6e-5 m (READ 823)	none under the gap	none	gain	computed
+tests	waves of gravity start at, eV	nought	296; 0.0186	0.00286	hbar c/room	exact
+tests	extra pull close by, over 1/r	4 rooms/3 pi	the same	the same	nothing	exact
+tests	extra pull at 7, 25, 50, 210 um, % (largest room)	45.1; 7.44; 2.37; 0.164	29.7; 1.34; 0.0573; 2.9e-09	368; 75.7; 25.1; 0.503	dies as exp(-r/room)	computed
+tests	most room by both balances, 95; 68, um	14.6; 10.6 (READ 853)	-	69.0; 57.8	4.7 times	computed
+tests	balances finer to see 10.6 um at 5 errors	4.5	1e+05	2.0	far balances go blind	computed
+dark energy	six copies' balance	stands	stands	stands	own leaks and mass	computed
+dark energy	swing asked, over 1/l	0.003; 1.37 (READ 823, 702)	0.00273; 1.82	10.2	no end of the swing	computed
+dark energy	where the copies' waves start, over 1/l	mass^2 -2.45 to -2.90 (READ 702, 823)	1.79; 2.64	12.5	real masses	computed
+dark energy	longest l it allows, um	10.7 (READ 702)	none	none	its tie to l is lost	computed
+dark energy	one more match, the bulk's own unrest, 1 in	none	5.72e+24; 3.82e+08	4.53e+08	loss	estimate
+dark energy	swing by a like plane at half gravity, in heights	400 to 3,000 (READ 823, near 8 um)	5.08e+08; 1.7	7.8e-07	falls fast with the room	computed
+dark matter	the tide's push over its weight	1/3	0	0	if our plane is locked	exact
+dark matter	how much of it	8e-6 (READ 855)	all	all	for the start below	computed
+dark matter	hottest sky, GeV	-	32.8; 1.23	0.652	start picked	computed
+dark matter	light bends, over its pull	3/4	1	1	gain	exact
+dark matter	halos	none	none	none	not mended	computed
+dark matter	tide's face past the five-dimensional grain	-	2.66e+06; 6.66	0.549	past eight dimensions' far earlier	estimate
+edges	strongest gravity over ours	1.1e+16 to 4.5e+16; 7.1e+18 to 2.8e+19	3.4e+16 to 1.3e+17; 2.1e+19 to 8.5e+19	-	3 times at one room; all four alike, as today	exact law
+edges	own Planck lengths in the strongest's reach	2.8 to 23	1.6 to 13	same	0.57 times	computed
+edges	for ever: push equals fit	one match a universe	one law, if walls are ours	same	gain on paper	exact
+edges	tops where gravity's chance is best	1 of 81: ours	1 of 81: ours	same	nothing	exact
+trip	example README's hole, m	4.06e-22; 1.02e-20	the same	1.91e-20	goes by the room	exact
+trip	its energy E, J	3.53e+10; 1.40e+09	the same	7.52e+08	goes by the room	exact
+trip	the same at one l	1; 1	0.87; 1.14	-	radius; energy	exact
+trip	the bill for a bare narrow spot	4 E	4 E	4 E	nothing	exact, READ 823
+trip	the bend, as felt by the hole, (r/l)^2	3.71e-25; 9.25e-31	1.65e-25; 4.11e-31	3.4e-32	nothing	estimate
+trip	fields of the bulk in its glow	5	6	6	its life under 0.4 % shorter	deduced from 654
+trip	least lines that hold the one hole	7.5e+08; 3e+07 (READ 834)	6.12e+08; 2.45e+07	1.31e+07	with the root of our push	deduced
+trip	height that keeps the strip unbent	1	1/3	1/3	at one room	deduced
+rows	new sums	-	18	-	B2t Z1t Z2r GMID SETTLE SETTLEa WRITE FAR FARs O3 O3g M1 E4r B3 B3s CLOSE QB Z3q	by their words
+rows	new figures	-	4	-	G1 G3 H2tu E4rs	by their words
+rows	new words	-	9	-	B4d I3 B2 B6 B6' B8 B9 B10 Z1q	by their words
+rows	stand	99	68	-	all others	by their words

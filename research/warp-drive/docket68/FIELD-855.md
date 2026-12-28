@@ -146,6 +146,7 @@ magnetism, shut in a lump, can weigh and not push. The data ask five things, and
   sky began,* heat ∝ ℓ^(−1/3). Know that heat and ℓ follows. *Against `BIRTH-730.md`:* its start at 6 TeV or more would
   make far too much. Print's window for that law tops at 33 μm by its own rule; the balances allow 110 at 95 in 100
   *(J2)*; not 10.6.
+  *[Item 857: 103, with the value's own wave; and 31 rows, not 14 (`BULK649-857.md`).]*
 - **A stand on t?** None, but for the gap's wave, which needs a second plane near.
 - **The rows.** None moves. ν = 1 would ask new work of 14 rows at least *(J2)*, and of our dark energy.
 - *Next, if wanted:* whether M's own field with the exponential law still gives the six copies' balance (654, 823).

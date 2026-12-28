@@ -64,16 +64,21 @@ sums.** 1207.3167's 18 in 100 is a slip of that paper: done rightly it is the pa
   ℓ (k7). Print's 33 μm is a rule of thumb, 1 in 100 at 50 μm. The two balances of 2020 themselves, with my law in 853's
   model, allow **ℓ up to 110 μm at 95, 93 at 68** (k8). There the pull at 52 μm would be up to a fifth of gravity, and
   under 1 in 100 at 200: a finer Seattle balance sees it. *G₅ is ⅔ Gℓ, not Gℓ* (exact; print has Gℓ).
+  *[Item 857 (`BULK649-857.md`, 4, and its check): 103 and 87, with the value's own wave counted. So "110" in 6 and 7
+  reads 103.]*
 - **Our dark energy has to be made anew.** The six copies' balance rests on an empty bulk's waves (mass² −2.98, leak
   2.64); here every wave has a gap. Over some 25 μm the unrest's unit is too small besides: 1/50 of our dark energy at 66
   μm, 1/350 at 107. The fit itself (push against bend) stays the same riddle.
+  *[Item 857: it can be (`BULK649-857.md`, 5); a larger swing makes up for the small unit.]*
 - **EDGES-845.** By a ruler the whole depth is one ℓ long and ends in a bare spot (exact, k13). Half our gravity lies at
   0.29 ℓ, not 0.35. The strong edge keeps its law: most gravity where all four slopes are alike. The foot at 82; 73 ℓ
   goes. Each column with depth in it wants new numbers.
+  *[Item 857: 0.59 ℓ, by the bulk's own rulers of eight dimensions; 0.29 is by those of five.]*
 - **The hole, the lines, the rows.** A small hole feels the bend by (r/ℓ)² only, 2e-16; 4e-22 for a body's; it falls and
   is held as before (deduced). Lines may run with the field: not worked. The field's motion weighs a third of its law
   (exact). By `VALUE-823.md`, 7, that means new sums for B2t, Z1t, Z2r, GMID, SETTLE, WRITE, FAR, new figures in G1, G3,
   a word in B2, B6′, B9, B10, Z1q: **14 rows at least.**
+  *[Item 857: 31 rows, by name in `BULK649-857.md`, 8.]*
 - **"5e6; 11 times past the grain": right** (k9), and it falls as ℓ^(−4/3): 2.5 at 33 μm, and *from 66 μm up the face is
   still a face today.* In our halo, thicker than the mean, it is 7e4; 0.17 past: at the largest ℓ a face again.
 - **Does it make halos? By my sums no, at either end** (k11, k12). *As a face* it has one heat only and no push. A well

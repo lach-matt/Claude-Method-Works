@@ -201,7 +201,7 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 828 to 863 (the one hole that is the README, the whole chain as one statement, the eleven
+**Where it stands, at items 828 to 865 (the one hole that is the README, the whole chain as one statement, the eleven
 open questions, the bulk's map out to its edges).**
 - **The one hole (828 to 834).** You said what sits in the middle: a hole, and it is the README itself. Our plane and
   position n's both run into it, 0.5 to 2 radii apart. Its own magnetic lines hold it midway, 1 to 1.9e9 at the
@@ -236,9 +236,16 @@ open questions, the bulk's map out to its edges).**
   table's 36, where the work began, are another 36 (`CELLS36-856.md`, `CHECK-CELLS-857.md`).
 - **The valleys (857).** Beside a universe like ours there mostly is none. A lowest place between two universes owes
   something below nought, unless a hole's face sits there or the bulk itself ends there (exact for skies that don't
-  fall back; `VALLEY-857.md`, `CHECK-VALLEY-857.md`). Under way: the bulk with 649's field at every depth.
-- **The tables of the positions (863).** The twenty gaps of our table that stand at a change of orbit are the same in
-  every table that begins at element 1, turned round in c(n), and missing in y(n) and b(n) (`TWENTY-863.md`).
+  fall back; `VALLEY-857.md`, `CHECK-VALLEY-857.md`).
+- **Your field of 649 at every depth (857).** Your four walls stand in that bulk with one number, each universe keeps
+  its own gravity, Planck length and light on one beat, and our dark energy comes out. Against it: the walls' own
+  unrest is no longer one number along a wall, so your 653 doesn't reach it; the walls get finer than the grain a
+  little way down; its dark matter makes no halos, and is warm enough to be torn. A lead beside today's bulk, and no
+  more (`BULK649-857.md`, `CHECK-BULK649-857.md`).
+- **The tables of the positions (863 to 865).** The 36 gaps of our table stand in every table that begins at element 1,
+  turned round in c(n). The five that have them all are just those where our README makes a body; a(n) has twenty of
+  them, y(n) and b(n) none (`TWENTY-863.md`, `CHECK-TWENTY-863.md`). So they don't tell those five apart, and needn't:
+  by your 865 only the bulk needs to know the difference.
 - **No row's status moved.** The rows speak of a hole on our own plane, a bounce and a white face. Which of their words
   the one hole would change is listed for you.
 
