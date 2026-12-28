@@ -1,0 +1,52 @@
+n	line in the text	claim	its number	what a test gives	verdict	how	where the corpus has better
+1	20-27	the three shares of the sky	5 / 27 / 68	4.93, 26.4, 68.5 (Planck); 4.85, 25.5, 69.5 (newest)	right	READ	-
+2	29-45	ordinary matter is 2 of 36	5.56	4.93: 7 to 9 errors off; newest 4.85: 18 and more	wrong as a number	computed from READ	-
+3	29-45	dark matter is 10 of 36	27.78	26.4: 1.9 to 2.7 errors; newest 25.5: 7.5 to 10	wrong by the newest	computed from READ	-
+4	29-45	dark energy is 24 of 36	66.67	68.5: 2.5 errors; newest 69.5: 8.7	wrong by the newest; right 0.2 to 0.6 Gyr ago	computed from READ	-
+5	29-45	dark to ordinary is 5	5	5.36 +- 0.08 (READ): 4.7 to 5.6 errors; newest 5.25 +- 0.04: 6.2 to 7.4	wrong	computed from READ	-
+6	37-39	light's two swings stand for all matter seen	2	light itself holds 0.0054 in 100 today, not 5.6	wrong	computed	-
+7	41	a metric in four dimensions has 10 parts	10	10	right	exact	COPIES-667.md, 1
+8	42-43	those 10 weigh as dark matter	10 cells	2 of the 10 are free, 8 are tied down by the law; the tied ones hold no energy of their own	wrong as said	exact, then known law	S/r855 works the field
+9	43	the 10 don't touch light	-	gravity bends light	wrong	known	-
+10	45-46	24 is the free room of a string, or of E8	24	26 - 2 = 24 for the plain string; E8 has 240 roots and rank 8	half right, no link to the sky	known	-
+11	42; 113-121	the 10 lie off the diagonal, and 4 of them on it	10; 4 + 6	both are said; one table can't do both	wrong, or two tables are meant	exact	-
+12	63-65	shells hold 2, then 10, then 24 are left	2, 10, 24	the 10 holds the 2 already, so 26 are left: 2, 8, 26 (krypton)	wrong	exact	-
+13	86-95	pressure of a constant dark energy pushes	w = -1	right as known; the newest data lean to a moving one, 3.0 errors (READ, 2605.27221)	right	known; READ	LIGHTLAW-665.md
+14	130	three bodies: 6 + 6 numbers each, 18 in all	18	3 + 3 each make 18	right sum, wrong parts	exact	-
+15	132-135	taking out 6, 3 and 1 leaves 6	6	18 - 6 - 3 - 1 = 8	wrong	exact	CHAPTER-THREEBODY.md
+16	124-128	paths don't depend on the masses	-	three bodies in a triangle hold only if the sum of mass products is under 1/27 of the whole squared	wrong	exact (known)	CHAPTER-THREEBODY.md; the three-body paper
+17	139-141	meetings of two bodies can be smoothed over	-	known since 1920 and 1965 for two; not for three at once	right, known	recalled	INPUTS, register 1616
+18	153	18 electrons are half of 36 cells	1/2	the square's cells are subshells there, and those hold 182 electrons	wrong	exact	-
+19	160-182	4s at potassium	-0.661	-0.153 (measured series); -0.148 (the record's chain)	wrong, 4.3 times too deep	computed	lowdin/chain, Z = 19
+20	174-182	3d at potassium	-0.056	-0.066 (series); -0.058 (chain)	near	computed	lowdin/chain, Z = 19
+21	182-184	4s before 3d at Z = 19	4s first	4s first	right for another reason	computed	THE-LOWDIN-SOLUTION; register 1437
+22	184	the rule 2/10 proves it	P = 0.20	same rule, same electrons, Z = 21: says 4s; measured 3d. The rule turns at Z = 29, nature at 21	wrong	computed	lowdin/; COORDINATES
+23	192	subshells with l under n in the square	15	21 (15 are the ones not allowed)	wrong	exact	cypher.py; registers 1650, 1651 repeat the 15
+24	212-216	n and l cost alike, so n + l orders	-	the rule put in by hand; the record: 96 of 106 steps	can't count as a derivation	deduced	register 1437; lowdin/
+25	218-224	at one n + l the smaller n dives deeper	smaller l	smaller n has the LARGER l there, and dives less	wrong; the order is right	exact	papers/lowdin; register 1414
+26	225-226	the square gives the whole table	all	it stops at n = 6: 7s and 7p are missing (Z = 87, 88, 113 to 118)	wrong	exact	-
+27	268-286	a sum rule fixes all of the correlation	100 in 100	that rule holds for a single determinant only, whose correlation is nought	wrong, it says the opposite	exact, checked	-
+28	352-362	helium: 0.0145 of the state has moved	0.0145	0.0081 (2s 0.0038, 2p 0.0039; own sum, energy -2.9027)	wrong by 1.8	computed	-
+29	362-366	helium's phase falls short by 5.2 degrees	-0.0910	follows from its inputs; but a real state without spin has a phase of 0 or half a turn, and no loop is given	wrong	exact	-
+30	314-318	a closed 14-dimensional room	14	the record: that argument runs backwards	wrong	register 1615	register 1615
+31	393-397	whole Hall numbers for the three blocks	1; 2 to 5; 0	no law given, one block has four values	can't be tested	-	-
+32	418-421	jumps along the edge can't go back	-	full places are shut by Pauli's rule; an empty one is fallen into at once (2p to 1s)	wrong	known	section 12.11.8
+33	447-449	Hall state 1/3 is 12 of 36	1/3	the state is real; any whole number that 3 divides does it	right for another reason	exact	research/warp-drive/fqh.py
+34	451-453	Hall state 1/5 is 2 of 10	1/5	another rule than for 1/3 (part to part, not part to whole)	right for another reason	exact	fqh.py
+35	469	Hall state 2/5	14.4 cells	no whole number of cells	wrong	exact	fqh.py
+36	455-463	charges e/3, e/5; turns pi/3, pi/5	-	as known	right, known	recalled	fqh.py: 168 quasiparticles
+37	495-503	light changes l by one	+-1	as known: light carries one unit and flips the mirror sign	right for another reason	known	section 12.11.8: 840 cells; r2-ch13e.py
+38	504-507	2s to 1s takes two pieces of light	2	as known	right, known	recalled	-
+39	544-563	gap at 1/3, "an exact upper bound"	0.1604	0.1012 (READ, cond-mat/0202407)	wrong by 1.6; not a bound that says much	READ	-
+40	636-645	gaps at 2/5, 3/7, 4/9	0.124, 0.105, 0.093	0.050, 0.035, 0.027	wrong by 2.5 to 3.4	READ	-
+41	744-761	mass at one half, 3.6	3.6	its own mass gives gaps 0.093, 0.056, 0.040, 0.031: within 8 to 14 in 100 of the computed; it clashes with the gaps above	near, by a number and not by a law	computed	-
+42	586-613	a thick layer softens the gap	0.634 at 1.5	0.964 for a hard well that wide	right in kind, wrong in size	computed from READ	-
+43	614-617	fits experiment "without fitting"	0.05 to 0.07	a loss of 0.04 is put in by hand	wrong	deduced	-
+44	727-742	at one half the Fermi number is one over the length	1	as known	right, known	exact	-
+45	789-794	grating fields	0.649, 0.361, 0.250, 0.191 T	0.649, 0.361, 0.250, 0.191	right, known	computed	-
+46	832-847	2/3 is weaker than 1/3 by 3/10 per mixing	6.4 in 100	follows from the 0.30 put in	can't be tested	computed	-
+47	850-960	pairs at 5/2; braids	-	the braid rule holds; one product has a wrong sign (line 939)	right, known; a slip	exact, checked	readrezayi.py: 363 primaries
+48	966-1026	room grows as the root of 2 to the N	-	as known	right, known	recalled	readrezayi.py
+49	1028-1105	cleaning magic states: 35 e^3	0.00028	0.00028	right, known	computed	-
+50	1107-1155	the F and R tables of the Ising kind	-	they fit one another (checked)	right, known	exact, checked	readrezayi.py
+51	1157-1379	interferometers, heat, edges	-	textbook matter, no use of the 36 cells	right in the main, known; not checked line by line	recalled	-
