@@ -201,7 +201,7 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 828 to 865 (the one hole that is the README, the whole chain as one statement, the eleven
+**Where it stands, at items 828 to 868 (the one hole that is the README, the whole chain as one statement, the eleven
 open questions, the bulk's map out to its edges).**
 - **The one hole (828 to 834).** You said what sits in the middle: a hole, and it is the README itself. Our plane and
   position n's both run into it, 0.5 to 2 radii apart. Its own magnetic lines hold it midway, 1 to 1.9e9 at the
@@ -246,6 +246,16 @@ open questions, the bulk's map out to its edges).**
   turned round in c(n). The five that have them all are just those where our README makes a body; a(n) has twenty of
   them, y(n) and b(n) none (`TWENTY-863.md`, `CHECK-TWENTY-863.md`). So they don't tell those five apart, and needn't:
   by your 865 only the bulk needs to know the difference.
+- **Each of the 36 for itself (864, 868).** The table's: 25 are orbits that light's kind of pull doesn't make, so they
+  have no number and no trace (exact); the ten real ones and helium's go with light's strength and magnetism's lines.
+  Strong lines open no shut place, they change who comes next. Gravity's: ten measured, one limited, 25 from the shape;
+  eight on at rest, 28 nought until something crosses (`CELLS-864.md`, `PARTS-864.md` and their checks).
+- **Why it is the neutron that asks (866).** Neither field that leaks counts neutrons. The weak force does, and z(n)
+  needn't lose it: where all three neutrinos weigh over some 33 MeV every neutron that the strong force holds stays
+  (computed by two hands). How heavy they are is a ruler that the map lacks. By 843 the bulk's fields are one for all,
+  so it takes a tie of each plane's own, or a region of the bulk; neither is worked. y(n), e(n) and b(n) ask that the
+  strong force stays while light goes down, and no law of ours does that yet (`NEUTRON-866.md`, `AXIS-866.md` and their
+  checks).
 - **No row's status moved.** The rows speak of a hole on our own plane, a bounce and a white face. Which of their words
   the one hole would change is listed for you.
 
