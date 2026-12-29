@@ -33,7 +33,7 @@ holds only since L293 left the list of sound laws, for it said "gravity is quant
 ## 2. The gaps, by how much hangs on them
 | the claim that is owed | rows (of 80) | can it be derived? | what else helps |
 |---|---|---|---|
-| **Our universe is a sheet in a wider bulk** (L088; its first half alone in 37 rows, the inward bend or the fit, too, in 32) | 69 | **two worlds:** with no bulk, or one a millionth of a millimetre deep, all we see is the same | gravity's pull closer than 10 µm; or a theorem that names the bulk as the world it speaks of; or one with no bulk (3) |
+| **Our universe is a sheet in a wider bulk** (L088; its first half alone in 37 rows, the inward bend or the fit, too, in 32) | 69 | **two worlds:** with no bulk, or one a millionth of a millimetre deep, all we see is the same | gravity's pull closer than 10 µm; or a theorem that names the bulk as the world it speaks of; or one with no bulk (3). *977:* a much smaller premise serves 26 of the 69, M's point on a wave with one wide way in and out (`POINT-977.md`, `CHECK-POINT-977.md`) |
 | **Einstein's law holds for so small a hole,** in the bulk as here | under 21 laws | **two worlds** | for a hole in our own four directions it is measured outside, down to 52 µm |
 | **What falls in turns round and comes out white** (the watch of what falls in never stops; nothing stays behind; the inside is round and goes as one) | QB, and all that names n's face | **two worlds:** a room at the end | another premise; nothing measured outside tells |
 | **Position n's white face lasts until the README is out** (L186) | 20, of them 13 about the README | **known law is against it:** it ends after 35.8 to 67 clocks | a roomier hole (`ROOMIER-971.md`, `CHECK-971-R.md`): in and out in 2 to 5 clocks each, the face lasts 87, on paper; 2 million times the energy, a flash that nothing known gathers, and its turn isn't shown |
@@ -44,7 +44,7 @@ holds only since L293 left the list of sound laws, for it said "gravity is quant
 | **A thing is its list** (L190) | 4 | **two worlds:** two rings, linked or apart, give one string | a list that names links and turns |
 | **All comes out on n's side** (L114, L215) | 6 | **two worlds;** print guesses our own sky | – |
 | **There are magnetic poles, and the hole carries enough** | O3gs, MB, I (lines) | **two worlds** | one pole seen |
-| **The bulk bends by one number on both sides of our plane** | named under 23 | **two worlds** | the pull near and far |
+| **The bulk bends by one number on both sides of our plane** | named under 23 | **two worlds** | the pull near and far, if nothing weighs below nought: else a like-sided twin has the same pull (977) |
 | **Gravity is a quantum thing** | under 3 laws, and row QB as worded (not the sentence left of it) | **two worlds** | the either-or (L294) stands, with a third way that it leaves out: a gravity that follows a thing's real place; shut if nothing outruns light (`CHECK-QUANTUM-976.md`, 5) |
 | **All that weighs is plain matter,** nothing tied to the bend | B5pu, B5px, B5b, Z3a | **a road,** by whole rays | a top on the Higgs's tie |
 | **A wide hole on our sheet comes to rest** | SETTLE, SETTLEa | **a road:** computed in print, not proved; with no bulk the gap isn't there | – |

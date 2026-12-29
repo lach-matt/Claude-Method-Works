@@ -1,0 +1,42 @@
+claim	value	how sure	whose	check or source
+Behind a black face every step forward goes in, behind a white one out; four and five directions	slope^2 = 1-(r_h/size)^(n-1) < 0	exact, Einstein's law for an empty round hole	own; print has the four-direction case	i01 i02; gr-qc/0609042 p.2
+In/out and time change over at the face, not in the middle	slope nought at size r_h	exact	own; known	i03 i11
+Through the turn the light cones lean one way all along; size turns round	most lean at the least size	exact on a round shape with a least size	own	i11 i31; inout_980.json
+Longest own time from the face to the middle	1 r_h/c in five directions; pi/2 in four; from far off 1/2 and 2/3	exact	known; own sum	i04; 0705.1029 p.1
+In the empty hole out comes first, then in; widest moment between	full arc 2 and pi clocks	exact	known; own sum	i05
+Tide x (time left)^4 is one number for every hole	4.5; 64/27; bend 1 at 1.46; 1.24 least beats	exact close to the middle	own; 1.4565 in the record	i10
+A second, inner face makes the middle a place again: spin in eight directions needs all three planes	faces 1,1,1,2 for 0 to 3 spins; 1,2 in four directions; a charge always 2	exact count on the known shapes	own count	i33; 0801.3471 p.15,16
+'No moment is the last' holds in a time that ends	k/(k+1)	proved	own	Lean no_last_and_yet_an_end; i13
+In whole beats it is 'the watch never stops'		proved	own	Lean whole_beats_no_top, never_stops_has_no_last
+No idle beat and no last beat: the watch must step out	within size+1 beats, whole steps of size	proved; that it holds at the grain is a premise	own; premise from 980	Lean no_idle_beat_turns, room_never_turns; i14
+An empty inside can't idle unless its constant is n(n-1)/2R^2 > 0		exact, Einstein's law	own; known shape	i19
+Endless inward taken for time forbids a turn		proved	own	Lean endless_inward_never_out
+Law alike backward: an end is lawful just when a beginning is		proved	own	Lean no_first_iff_no_last; i15
+Falling watch alone with a last moment has no lawful energy; falling and rising together can be joined	(1,0); (1,1)	exact	known theorem, own sum; the record's L5	i17
+Finitely many states: none first gives none last and nothing lost, and the other way		proved; that a count holds inside by the watch is a premise	own	Lean no_first_gives_no_last, no_first_loses_nothing, no_last_gives_no_first; i16
+A finite room that is shut and never stops comes round		proved	own	Lean shut_and_never_stops_comes_round; i16
+A sky that grew on the mean has no endless past		READ	print	gr-qc/0110012 p.1
+Turn, room at the end, end with its record outside: the whole keeps the README's share in all three	2 bits a pair	exact, by construction	own; worlds from 971	i18
+Nows of ours can run on for ever and never hold the middle	0.75; 0.816 of the face	exact	known in four directions; own in five	i20
+The turn can't be derived from in/out as time		deduced: the world that ends with its record outside keeps every solid law	own	section 2
+A printed rule bars turns while heat's law holds in them		READ; heat's law is a guess beyond small changes	print	2501.17910 p.1
+Pull on v = size^((n+1)/2) goes by v alone	-2; -3/4 v^(-1/3)	exact	971 has the cancelling; own form	i06
+Weight is the pace at the middle squared; if kept, only a sign is free	x 4/9 (four), 1/4 (five)	exact; proved	own	i07; Lean only_the_sign_is_free
+Mean size round the turn: one curve for v in every number of directions	1F1(-1/4;1/2;-s^2)	exact on QB's law	print and record; own ODE	i08
+Pull turns to push and back at 1.95 times the least v; 4 in 100 faster just before	1.947; 1.039; 1.481	computed, QB's law	own	i09
+The flip lasts 4.3; 3.7 least beats for every hole		computed; premise: the turn sits at bend 1 (L036)	own	i09 i10
+At the turn the wave is half falling, half rising	2.5; 2.1 least beats from nine tenths to one tenth	exact on QB's law; the beats on L036	record's L7; own beats	i32
+Pace, colour, a line's pole flip; weight, size, bend, watch, far clocks don't; a hand only through nought		exact	own; hand through nought READ	i11 i12; 2109.10753 p.1,6; Lean rates_flip, pulls_stay
+At a turn light meets less than nought	-n size''/size	exact	known; own sum	i29
+e dw^2 + e^(2hw) flat has bend -e h^2: one law, one sign turned		exact, four and five directions	known; own sum	i21; Lean one_sign_turned
+With a field in it: step's sign and hill's sign turned together leave every equation		exact	print; own sum	i22; hep-th/0602260 p.1
+Time as a step of scale		READ, 'speculated'	print	hep-th/0110087 p.1
+Our sky is off the clean case today by	0.45; under 0.01 in 23 billion years	computed from READ numbers, steady dark energy	own	i24; 2503.14738 p.22
+Its first instants were off by	0.035 +- 0.004	READ, measured	print	1807.06209 p.18
+A sphere round us wider than c/H can only grow	14.3 billion light years; redshift 1.46	exact for an even flat sky; numbers from READ	known; own sum	i24; 1106.4427 p.7
+Each doubling of our sky lies l ln 2 further out	4.6e-10; 7.4e-6 m	exact, if there is a bulk (L275)	own number	i25
+Round a thing that spins, around is a may; behind a face, in is a must		exact	own	i28; Lean a_must_has_no_loop
+5+3 and 4+4 are one row of eight, the depth changes camp	moves 36, 15, 10	exact	M's 611; own reading	i26; Lean two_counts
+A second time: loops, and hidden motion that runs away	2.2e-18; 3.5e-14 s for waves as long as l	exact; sizes computed	print; own sum	i27; Lean two_times_loop; hep-ph/9910207 p.2
+Rows that name the turn or the watch	14; none moves	read off ROWS-971.tsv	own count	i30
+L088 and the other gaps of 971	nothing gained	deduced	own	section 6
