@@ -457,7 +457,7 @@ def words(row, way, mark):
         ("ours", "own_gravity"): "Only if both our sides fall away. That is still to be shown (705).",
         ("ours", "push_by_a_law"): "No. It fits to 1 part in 10⁷¹; 10⁶², by a match. The balance of 653 asks for the "
         "fit (our words, your yes, no proof), and the law we chose for your light field would bring us to it in the "
-        "end. Nothing we know makes it from the start.",
+        "end. Nothing we know makes it from the start; that a universe as old as ours has to fit is exact (968).",
         ("ours", "matter"): "Most of it: 82 of the first 90 elements last.",
         ("ours", "depth"): "Doesn't apply. It is the yardstick for depth.",
         ("depth", "sky"): "No. It flies apart as ours does.",
