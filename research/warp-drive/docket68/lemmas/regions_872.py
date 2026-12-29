@@ -596,8 +596,8 @@ ROWS = [
      "the same; brink at 0.385 (cold) of (its sky)^3", "exact", "some", "BULKMAP-845 1 names it without a line"),
     ("energy conditions met in its life", TI, "steps", "rungs 0 to 4", "follow from push, stuff, curve", "a",
      "the ladder of 686", "exact: no ruler more", "3 then 4; short: 3 then 2", "CONDITIONS-686; here"),
-    ("can it jump", "its own field, or the bulk's lightest wall", "smooth", "lightest wall over 3e-10; 6e-12 of the "
-        "least",
+    ("can it jump", "its own field, or the bulk's lightest wall", "smooth", "lightest wall over 0.0044; 0.19 of the "
+        "least, by 729's law (912)",
      "under the least: can | from it on: can't; over the fit always", "a", "bubbles with gravity (729)",
      "exact for thin walls; over the fit recalled", "taken: all can", "LAW-729 6; CHECK-EDGES-845 1; AXIS-866 2"),
     ("sign", OW, "two", "two", "each a cell of its own", "a", "M, 694", "M's ruling", "c turned, the rest ours", "694"),

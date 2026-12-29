@@ -244,6 +244,9 @@ WORDS = {
     "Gravity's quantum law as the law across": (
         "CHECK-ACROSS-903.md",
         "There is such a law, and it is gravity's own."),
+    "The edges of the bulk's regions as the cause of the one hint": (
+        "CHECK-EDGES-914.md",
+        "Gravity crosses every edge of a"),
     "Our whole sky turned into another universe's": (
         "CHECK-TESTS-907.md",
         "every star would have to come out just so"),
@@ -253,6 +256,9 @@ WORDS = {
     "A weightless field tied to the bulk's bend by 3/14": (
         "CHECK-TIE-908.md",
         "What ties the field to the bend is that it can't tell how big anything is."),
+    "A light with three marks, as the bulk's own light": (
+        "CHECK-LIGHT3-908.md",
+        "It can't tell how big anything"),
     "The bulk as a Rubik's cube": (
         "RUBIK-818.md",
         "The 81 are three such cubes"),

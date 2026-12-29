@@ -11,7 +11,8 @@ long as the one that it leans on, null: nothing can be there.
 
 exact    : a push that misses (pi L/c); 1/g; sides; depth; counts; the strong edge; the stair with one constant.
 computed : jumps through a wall at half the least, one constant (CHECK-EDGES-845, k7).
-READ     : the marks, the places, a = 1.5 to 6 l5, 9 nm; 44 um for the foot with a value of 649's field, poles' weight.
+READ     : the lightest wall by our own plane's shedding (912); the marks, the places,
+           a = 1.5 to 6 l5, 9 nm; 44 um for the foot with a value of 649's field, poles' weight.
 
 python3 bulkmap_845.py --selftest | --mutants | --data | --put PAGE      (--put writes the data into the page)
 The docket is looked for beside this file, one folder up, and from the working folder upwards; or set DOCKET68.
@@ -228,12 +229,17 @@ def ruler_wall():
                         r4(E8.log_life(ELLS[i] / LP, 1.5, min(t, 0.99999)) + math.log10(TP)))
         two.append(line)
     d["fit0"] = d["fit1"] = two
-    d["us"] = [r4(math.log10(least_wall(i))) for i in (0, 1)]
+    d["us"] = [r4(math.log10(least_wall(i) if bad("bubble_only") else SHED[i])) for i in (0, 1)]
     return d
 
 
+# READ (912, CHECK-FELT-912.md, 1, its k08): by 729's law our own plane sheds a light wall long before a bubble comes in
+# from the bulk. The lightest wall that our age allows then, two steps, weakest heavy field; over the least. Estimate.
+SHED = (0.0044, 0.19)
+
+
 def least_wall(i):
-    """The lightest wall that our age allows (EDGES' and CHECK-EDGES' own laws)."""
+    """The lightest wall that our age allows by a bubble out in the bulk alone (EDGES' and CHECK-EDGES' own laws)."""
     e = ELLS[i]
     size = lambda v: CE.bubble(1, 1.5, 0.5 * 10 ** v)[1] * e
     f = lambda v: math.pi * CE.F(1.5, 10 ** v) * (e / LP) ** 2 - CE.tries(e, size(v))
@@ -307,7 +313,7 @@ RULERS = [
      "exact",
      "Tied to gravity and to the plane's own push by the bulk's one constant."],
     ["wall", ["The lightest", "wall there is"], "ratio", ["light: a jump", "can end it.", "Heavy: none"],
-     "Ours is over {wall} of the least, or we'd be gone (estimate)", "exact law; the range an estimate",
+     "Ours is over {wall} of the least by 729, or we'd be gone (estimate)", "exact law; the range an estimate",
      "One for the whole bulk."],
     ["light", ["Light's", "strength"], "ratio", ["its sky: none.", "It decides", "what lasts in it"],
      "0.20 to 1 among your places; to 9 by 729 (read)", "exact", "Free, unless 729 ties it to gravity."],
@@ -647,7 +653,7 @@ def said(d):
             "%.1f to %.1f × 10¹⁶" % (lo[0] / 1e16, lo[1] / 1e16),
             "%.1f to %.1f × 10¹⁹" % (hi[0] / 1e19, hi[1] / 1e19),
             pair("%s; %s of our push", d["consts"]["miss"]),
-            pair("%s; %s of the least", [least_wall(i) for i in (0, 1)]),
+            "%s; %s of the least" % SHED,
             "between %.0f and %.0f nm" % (foot[0][0] * 1e9, foot[0][1] * 1e9),
             "between %.2f and %.2f mm" % (foot[1][0] * 1e3, foot[1][1] * 1e3),
             "%.2f nm to %.1f µm" % (d["depth"]["half"] * ELLS[0] * 1e9, d["depth"]["half"] * ELLS[1] * 1e6),
@@ -666,7 +672,7 @@ def build():
     end = [strong(i) for i in (0, 1)]
     most = "%s to %s" % (ten(end[0][0]["g"], 0), ten(end[1][1]["g"], 0))
     fill = dict(g=most, push=strong_push(), fit="10⁷⁰; 10⁶²",
-                wall="%s; %s" % tuple(ten(least_wall(i), 0) for i in (0, 1)))
+                wall="%s; %s" % SHED)
     say = lambda r: dict(ends=ENDS.get(r[0]), id=r[0], name=r[1], kind=r[2], life=r[3], range=r[4].format(**fill),
         sure=r[5], free=r[6])
     here = [math.log10(v) for v in (0.5, 2, 9, 2 / 3, 1.5)]
@@ -767,6 +773,7 @@ def c7(d):
     r = d["cut"]["wall"]
     ok = all((v == STILL) == (u >= 0) for u, v in zip(r["u"], r["fit0"][0]))
     line = [v for v in r["fit0"][0] if v < 900 or v > 1000]
+    ok &= all(abs(10 ** u / s - 1) < 5e-3 and least_wall(i) < s for i, (u, s) in enumerate(zip(r["us"], SHED)))
     return ok and near(least_wall(0), 2.9e-10, 0.05) and near(least_wall(1), 5.9e-12, 0.05) and line[-1] > line[-3]
 
 
@@ -920,7 +927,7 @@ SAYS = {
     "c4": "the strong edge as seated, 9 to 71 beats if the push is far off, two to four grains wide, null past it",
     "c5": "the miss: falls in under, stands at, thins out over; ours 8e-72; 2e-63; 37 and 55 billion years",
     "c6": "sides: own gravity, what is kept, the pull; it leans at 0 and below; the summit twice as strong",
-    "c7": "the lightest wall: no end from the least on; ours over 3e-10; 6e-12",
+    "c7": "the lightest wall: no end from the least on; ours over 0.0044; 0.19 (912), by a bubble alone 3e-10; 6e-12",
     "c8": "magnetism's five scales: 4,700, 50,500, 117,000; 0.84, 2.4, 3.3; 3e42; 2e38 lines; two its own",
     "c9": "a filling: root of 1 + x; three gives 4e-18, ninety-nine 1e-14 s if the push stays",
     "c10": "the depth: half at 0.35, a tenth at 1.15; dark energy, e-fold; beats alike; the foot",
@@ -935,7 +942,8 @@ SAYS = {
     "c17": "words that the map never uses; the page carries this very data",
 }
 MUTANTS = {"push_lost": "c1", "miss_square": "c2", "jump_other_way": "c3", "edge_moved": "c4", "over_stands": "c5",
-           "slope_owns": "c6", "wall_never_bars": "c7", "pole_once": "c8", "filling_full": "c9", "depth_double": "c10",
+           "slope_owns": "c6", "wall_never_bars": "c7", "bubble_only": "c7", "pole_once": "c8",
+           "filling_full": "c9", "depth_double": "c10",
            "sheet_lost": "c11", "stair_flat": "c12", "grain_plain": "c13", "sheets_pull": "c13", "half_built": "c14",
            "if_is_yes": "c15", "bill_plain": "c16", "a_word": "c17", "text_old": "c18", "walls_deaf": "c19",
            "push_stays": "c19"}

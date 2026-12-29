@@ -191,7 +191,8 @@ def m3(_, d):
 def m4(_, d):
     c = d["cut"]["wall"]
     ok = near(least(0), 2.9e-10, 0.05) and near(least(1), 5.9e-12, 0.05)
-    ok &= all(abs(math.log10(least(i)) - c["us"][i]) < 0.02 for i in (0, 1))
+    # since 912 the page draws the limit by our own plane's shedding (CHECK-FELT-912.md, 1), above the bubble's own
+    ok &= all(abs(10 ** c["us"][i] / v - 1) < 0.01 and least(i) < v for i, v in enumerate((0.0044, 0.19)))
     for i in (0, 1):
         for u, v in zip(c["u"], c["fit0"][i]):
             if u >= 0:
@@ -369,7 +370,7 @@ SAYS = {
     "m1": "our push kept, and one like miss: both lines made again, 124 + 47 places; twice ours 4e-18; 6e-14 s",
     "m2": "the strong edge: gravity, 2 to 4 grains, 9 to 71 beats, and the page's own two ranges",
     "m3": "jumps with one constant: 0.81, 1.54, 3.95 of our exponent, none from 2.375 times on",
-    "m4": "the lightest wall that our age allows, 3e-10; 6e-12, and the wait against the wall",
+    "m4": "the lightest wall that our age allows, 0.0044; 0.19 (912), by a bubble alone 3e-10; 6e-12, and the wait",
     "m5": "the miss: ours, the bar, both sides of the line; 37 and 55 billion years",
     "m6": "the two sides: own gravity, what is kept, the pull, and a life as 1 over root t",
     "m7": "magnetism's scales, the lines through a sky, the poles' pull on the board",
