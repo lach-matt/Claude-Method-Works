@@ -40,12 +40,12 @@ which draws every unit alike.
 | **n's sky weighs on ours,** unit for unit as our own matter does: follows | exact on K, E (`goes_then_weighs`) |
 | the way back: it weighs on us at all, so the README may go | exact on K, E, **O** (`two_faces`) |
 | **"here" and "at n" look alike from afar,** just if the ties are alike | exact on K, E (`alike_from_afar_iff`) |
-| our weight on theirs is theirs on ours, unit for unit (945) | exact (`weigh_symm`); the rest: S/r943/seen |
+| our weight on theirs is theirs on ours, unit for unit (945) | exact (`weigh_symm`); the rest: `SEEN-945.md` |
 - **New:** `trip_weighs` (938) had "in one gravity" put in by hand; here it comes out. *In print the first half is
   Weinberg's, 1964:* "all particles coupled to at least one of them must also couple minimally to the graviton" (READ,
   1007.0435, p. 9). The README hands its energy to n's matter (785), that to n's sky.
-- **How *much* it weighs, the law leaves open:** like ties, not a heavy sky (how little: S/r943/much). *"So it must be
-  colder and emptier" doesn't follow from this.* And depth changes nothing from afar: what is left over is 1.5 (gap ×
+- **How *much* it weighs, the law leaves open:** like ties, not a heavy sky (how little: `HOWMUCH-943.md`). *"So it must
+  be colder and emptier" doesn't follow from this.* And depth changes nothing from afar: what is left over is 1.5 (gap ×
   ℓ/distance²)² of the pull, at a metre 7e-53; 1e-41 (computed).
 - **Is there something between the faces?** Two gravities, tied so that n's weight is hidden out to a length L. To hide
   a sky as warm as ours till the oldest light, L must be over 4e21 m. But from L = 5e8; 6e12 m on the README sheds more
