@@ -12,7 +12,8 @@ error.
 least motion; S's edge and P's fog are weaker than told; S's blur is nearly shut as S builds it.* (1) The number S asks
 to look up is in print, and settles nothing: 1.037(37), where a weaker G asks 1.00 and the blur 1.10. (2) Two of P's
 four slips aren't there in the data from which the hint was read. (3) P's fog test can't tell what P says it tells. (4)
-**One fit with data that exist can decide: the hint again, with the smear free and the map in.** It isn't done.
+**One fit with data that exist can decide: the hint again, with the smear free and the map in.** It isn't done. *[Done
+since, 927: the blur is out as the hint's maker, `FIT-927.md`.]*
 ## 0. What goes against the pages, strongest first
 1. **A lens map does see a blur, if the blur is made patch by patch** (own sum, k14; READ, 1605.08439: the two "share
    the same structure"; 1704.03461). It answers to a patch-wide stretch by half. Rings unlike by 0.84 in 100 in patches

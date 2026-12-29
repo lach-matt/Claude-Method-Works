@@ -237,10 +237,12 @@ that is never at rest, and time).**
   to position n, however unlike ours, only if n is already in our arrangement and shares the bulk's gravity. In our
   own small sums it kept its word; no data show its quantum half (`ACROSS-LAW-903.md`, `SUMS-907.md`, `DATA-907.md`
   and their checks).
-- **The one hint (914, 920, 927).** One study has the whole sky pull 0.8 in 100 weaker than a laboratory. No edge of
-  the bulk as drawn explains it. If it is confirmed, 638 as drawn falls. That it only seems so isn't shown, and from
-  inside our own sky 920's reason gives next to nothing; a fit with the blur of the oldest light's rings left free is
-  under way (`EDGES-GRAVITY-914.md`, `SEEMS-920.md`, `CHECK-EDGES-914.md`, `CHECK-SEEMS-920.md`).
+- **The one hint (914, 920, 927).** One study has the whole sky pull 0.8 in 100 weaker than a laboratory. No edge of a
+  region, and no superposition seen from inside, gives that much. The deciding fit is done (`FIT-927.md`,
+  `CHECK-FIT-927.md`): a blur of the oldest light did not make it, by some 7 errors; the weakness stays at 0.57 in
+  100, 2.5 errors. That counts against our bulk as drawn (638), as a hint and no finding: luck would do it once in
+  some 80 tries if named beforehand, nearer once in 10 since it was found by looking. It leans on the galaxy distances
+  and on the thin fog left by the first stars.
 - **What has the sixteen pairs (906, 908).** One quantum that would run at light's pace in ten flat directions, and
   nothing seen is that. The sixteen are the letters the bulk is written in. The light with three marks isn't the light
   of 823 (`DEFINE16-906.md`, `BULK16-908.md`, `LIGHT3-908.md` and their checks).

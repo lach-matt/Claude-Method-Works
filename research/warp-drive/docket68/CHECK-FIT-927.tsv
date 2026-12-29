@@ -1,0 +1,127 @@
+data	free	Og	error	smear	error	neutrino_eV	error	fog	error	chi2	gain_over_plain	the_fits_own_Og	the_fits_own_error
+low cut + map + DESI [THE TEST]	plain law	-	-	-	-	-	-	0.0676	0.0057	643.84	0.00	-	-
+low cut + map + DESI [THE TEST]	Og	-0.00668	0.00212	-	-	-	-	0.0586	0.0062	634.16	9.68	-0.00671	0.00218
+low cut + map + DESI [THE TEST]	A	-	-	1.0623	0.0279	-	-	0.0647	0.0058	638.78	5.06	-	-
+low cut + map + DESI [THE TEST]	Og A	-0.00574	0.00224	1.0380	0.0289	-	-	0.0582	0.0062	632.41	11.43	-0.00572	0.00231
+low cut + DESI	plain law	-	-	-	-	-	-	0.0651	0.0060	604.57	0.00	-	-
+low cut + DESI	Og	-0.00772	0.00260	-	-	-	-	0.0589	0.0062	595.88	8.69	-0.00768	0.00262
+low cut + DESI	A	-	-	1.0922	0.0332	-	-	0.0580	0.0063	596.60	7.97	-	-
+low cut + DESI	Og A	-0.00497	0.00426	1.0421	0.0528	-	-	0.0578	0.0063	595.23	9.34	-0.00488	0.00435
+low cut + map	plain law	-	-	-	-	-	-	0.0608	0.0060	625.69	0.00	-	-
+low cut + map	Og	-0.00507	0.00343	-	-	-	-	0.0585	0.0062	623.50	2.19	-0.00497	0.00357
+low cut + map	A	-	-	1.0488	0.0282	-	-	0.0594	0.0060	622.65	3.05	-	-
+low cut + map	Og A	-0.00370	0.00356	1.0402	0.0291	-	-	0.0580	0.0061	621.57	4.12	-0.00336	0.00375
+low cut, light alone	plain law	-	-	-	-	-	-	0.0608	0.0061	588.01	0.00	-	-
+low cut, light alone	Og	-0.00623	0.00377	-	-	-	-	0.0588	0.0062	585.28	2.72	-0.00606	0.00388
+low cut, light alone	A	-	-	1.0685	0.0371	-	-	0.0573	0.0062	584.46	3.55	-	-
+low cut, light alone	Og A	-0.00210	0.00561	1.0531	0.0550	-	-	0.0574	0.0063	584.32	3.69	-0.00136	0.00599
+low cut + map + DESI, without South Pole	plain law	-	-	-	-	-	-	0.0676	0.0059	480.58	0.00	-	-
+low cut + map + DESI, without South Pole	Og	-0.00690	0.00224	-	-	-	-	0.0591	0.0063	471.35	9.23	-0.00692	0.00230
+low cut + map + DESI, without South Pole	A	-	-	1.0644	0.0326	-	-	0.0654	0.0059	476.60	3.98	-	-
+low cut + map + DESI, without South Pole	Og A	-0.00611	0.00235	1.0384	0.0332	-	-	0.0589	0.0063	469.99	10.59	-0.00611	0.00240
+low cut + map + DESI, South Pole by its printed errors	plain law	-	-	-	-	-	-	0.0679	0.0057	582.84	0.00	-	-
+low cut + map + DESI, South Pole by its printed errors	Og	-0.00716	0.00212	-	-	-	-	0.0582	0.0063	571.77	11.07	-0.00720	0.00219
+low cut + map + DESI, South Pole by its printed errors	A	-	-	1.0588	0.0282	-	-	0.0652	0.0058	578.41	4.44	-	-
+low cut + map + DESI, South Pole by its printed errors	Og A	-0.00638	0.00224	1.0322	0.0289	-	-	0.0578	0.0062	570.51	12.33	-0.00640	0.00230
+low cut + map + DESI, map with its simple table	Og	-0.00664	0.00203	-	-	-	-	0.0587	0.0062	633.35	-	-0.00665	0.00209
+low cut + map + DESI, map with its simple table	Og A	-0.00589	0.00217	1.0314	0.0314	-	-	0.0583	0.0062	632.34	-	-0.00588	0.00223
+low cut + map + DESI, without Planck above l 30	Og	-0.00785	0.00229	-	-	-	-	0.0588	0.0064	410.25	-	-0.00799	0.00240
+low cut + map + DESI, without Planck above l 30	Og A	-0.00698	0.00245	1.0313	0.0296	-	-	0.0585	0.0064	409.12	-	-0.00706	0.00257
+low cut + map + DESI, without Atacama	Og	-0.00676	0.00226	-	-	-	-	0.0570	0.0061	481.88	-	-0.00681	0.00233
+low cut + map + DESI, without Atacama	Og A	-0.00645	0.00230	1.0386	0.0433	-	-	0.0570	0.0061	481.08	-	-0.00644	0.00237
+low cut + map + DESI, without low l	Og	-0.00664	0.00212	-	-	-	-	0.0587	0.0062	612.20	-	-0.00667	0.00218
+low cut + map + DESI, without low l	Og A	-0.00573	0.00225	1.0369	0.0289	-	-	0.0583	0.0062	610.55	-	-0.00571	0.00231
+low cut + map + DESI, without fog data	plain law	-	-	-	-	-	-	0.0893	0.0097	603.63	0.00	-	-
+low cut + map + DESI, without fog data	Og	-0.00548	0.00366	-	-	-	-	0.0655	0.0196	601.27	2.36	-0.00518	0.00410
+low cut + map + DESI, without fog data	A	-	-	1.0415	0.0294	-	-	0.0833	0.0107	601.59	2.04	-	-
+low cut + map + DESI, without fog data	Og A	-0.00528	0.00375	1.0386	0.0295	-	-	0.0603	0.0205	599.53	4.10	-0.00495	0.00417
+low cut + map + DESI, fog 0.0544(0.0073)	Og A	-0.00608	0.00230	1.0401	0.0290	-	-	0.0551	0.0069	599.60	-	-0.00609	0.00238
+low cut + map + DESI, fog 0.0510(0.0060)	Og A	-0.00659	0.00222	1.0411	0.0290	-	-	0.0517	0.0058	599.72	-	-0.00664	0.00230
+low cut + map + DESI, fog 0.0600(0.0060)	Og A	-0.00532	0.00223	1.0386	0.0290	-	-	0.0600	0.0058	599.53	-	-0.00529	0.00229
+low cut + map + DESI, fog 0.0740(0.0060)	Og A	-0.00335	0.00225	1.0350	0.0289	-	-	0.0729	0.0057	599.96	-	-0.00318	0.00228
+low cut + map + DESI, DESI without BGS	Og A	-0.00599	0.00231	1.0378	0.0289	-	-	0.0582	0.0062	632.19	-	-0.00598	0.00238
+low cut + map + DESI, DESI without LRG1	Og A	-0.00625	0.00231	1.0375	0.0289	-	-	0.0582	0.0062	628.19	-	-0.00625	0.00239
+low cut + map + DESI, DESI without LRG2	Og A	-0.00478	0.00231	1.0391	0.0290	-	-	0.0581	0.0061	627.59	-	-0.00471	0.00237
+low cut + map + DESI, DESI without LRG3+ELG1	Og A	-0.00547	0.00234	1.0382	0.0290	-	-	0.0581	0.0062	631.53	-	-0.00543	0.00241
+low cut + map + DESI, DESI without ELG2	Og A	-0.00565	0.00227	1.0381	0.0290	-	-	0.0581	0.0062	632.00	-	-0.00563	0.00233
+low cut + map + DESI, DESI without QSO	Og A	-0.00584	0.00225	1.0379	0.0289	-	-	0.0582	0.0062	631.82	-	-0.00582	0.00232
+low cut + map + DESI, DESI without Lya	Og A	-0.00577	0.00225	1.0380	0.0290	-	-	0.0582	0.0062	632.37	-	-0.00575	0.00232
+low cut + map + DESI, lens-shaped blur felt by the map by half	A	-	-	1.0991	0.0326	-	-	0.0589	0.0061	634.25	-	-	-
+low cut + map + DESI, lens-shaped blur felt by the map by half	Og A	-0.00398	0.00314	1.0547	0.0465	-	-	0.0575	0.0062	632.69	-	-0.00388	0.00323
+low cut + map + DESI, more lensing in rings and map alike	A	-	-	1.0693	0.0245	-	-	0.0585	0.0063	635.86	-	-	-
+low cut + map + DESI, more lensing in rings and map alike	Og A	-0.00536	0.00395	1.0179	0.0453	-	-	0.0581	0.0063	634.01	-	-	-
+low cut + map + DESI, neutrino weight 0.00 eV (S. Pole by printed errors)	Og A	-0.00355	0.00222	1.0330	0.0289	-	-	0.0573	0.0062	570.11	-	-0.00284	0.00228
+low cut + map + DESI, neutrino weight 0.10 eV (S. Pole by printed errors)	Og A	-0.00834	0.00225	1.0310	0.0289	-	-	0.0582	0.0063	571.19	-	-0.00773	0.00233
+low cut + map + DESI, neutrino weight free (no S. Pole)	plain law	-	-	-	-	-	-	0.0676	0.0059	480.58	0.00	-	-
+low cut + map + DESI, neutrino weight free (no S. Pole)	m	-	-	-	-	-0.073	0.047	0.0589	0.0063	472.34	8.24	-	-
+low cut + map + DESI, neutrino weight free (no S. Pole)	Og m	-0.00619	0.00586	-	-	0.045	0.113	0.0590	0.0064	471.33	9.25	-	-
+high cut + map + DESI [THE TEST]	plain law	-	-	-	-	-	-	0.0689	0.0057	787.43	0.00	-	-
+high cut + map + DESI [THE TEST]	Og	-0.00734	0.00209	-	-	-	-	0.0588	0.0062	775.45	11.98	-0.00738	0.00215
+high cut + map + DESI [THE TEST]	A	-	-	1.0833	0.0269	-	-	0.0647	0.0058	777.59	9.83	-	-
+high cut + map + DESI [THE TEST]	Og A	-0.00580	0.00223	1.0581	0.0280	-	-	0.0580	0.0062	771.02	16.41	-0.00575	0.00230
+high cut + DESI	plain law	-	-	-	-	-	-	0.0674	0.0060	748.91	0.00	-	-
+high cut + DESI	Og	-0.00927	0.00253	-	-	-	-	0.0593	0.0063	735.73	13.18	-0.00919	0.00254
+high cut + DESI	A	-	-	1.1144	0.0321	-	-	0.0579	0.0063	735.59	13.33	-	-
+high cut + DESI	Og A	-0.00503	0.00416	1.0639	0.0513	-	-	0.0576	0.0063	734.11	14.81	-0.00490	0.00429
+high cut + map	plain law	-	-	-	-	-	-	0.0617	0.0060	768.10	0.00	-	-
+high cut + map	Og	-0.00593	0.00327	-	-	-	-	0.0587	0.0062	764.84	3.26	-0.00590	0.00339
+high cut + map	A	-	-	1.0695	0.0272	-	-	0.0595	0.0060	761.40	6.70	-	-
+high cut + map	Og A	-0.00383	0.00341	1.0602	0.0282	-	-	0.0578	0.0061	760.14	7.96	-0.00349	0.00356
+high cut, light alone	plain law	-	-	-	-	-	-	0.0623	0.0061	730.15	0.00	-	-
+high cut, light alone	Og	-0.00803	0.00360	-	-	-	-	0.0593	0.0062	725.21	4.94	-0.00787	0.00367
+high cut, light alone	A	-	-	1.0909	0.0356	-	-	0.0571	0.0062	723.28	6.87	-	-
+high cut, light alone	Og A	-0.00215	0.00539	1.0749	0.0531	-	-	0.0572	0.0062	723.12	7.03	-0.00139	0.00574
+high cut + map + DESI, without South Pole	plain law	-	-	-	-	-	-	0.0692	0.0059	624.23	0.00	-	-
+high cut + map + DESI, without South Pole	Og	-0.00778	0.00220	-	-	-	-	0.0593	0.0063	612.13	12.09	-0.00780	0.00226
+high cut + map + DESI, without South Pole	A	-	-	1.0941	0.0309	-	-	0.0655	0.0059	614.64	9.58	-	-
+high cut + map + DESI, without South Pole	Og A	-0.00625	0.00233	1.0662	0.0317	-	-	0.0587	0.0063	607.64	16.59	-0.00625	0.00238
+high cut + map + DESI, South Pole by its printed errors	plain law	-	-	-	-	-	-	0.0694	0.0057	726.24	0.00	-	-
+high cut + map + DESI, South Pole by its printed errors	Og	-0.00781	0.00209	-	-	-	-	0.0584	0.0063	712.75	13.48	-0.00786	0.00216
+high cut + map + DESI, South Pole by its printed errors	A	-	-	1.0810	0.0272	-	-	0.0652	0.0058	717.09	9.15	-	-
+high cut + map + DESI, South Pole by its printed errors	Og A	-0.00641	0.00223	1.0534	0.0280	-	-	0.0577	0.0062	709.02	17.22	-0.00643	0.00228
+high cut + map + DESI, map with its simple table	Og	-0.00714	0.00201	-	-	-	-	0.0587	0.0062	774.67	-	-0.00716	0.00207
+high cut + map + DESI, map with its simple table	Og A	-0.00574	0.00216	1.0555	0.0302	-	-	0.0580	0.0062	771.21	-	-0.00571	0.00222
+high cut + map + DESI, without Planck above l 30	Og	-0.00787	0.00239	-	-	-	-	0.0595	0.0066	390.93	-	-0.00796	0.00250
+high cut + map + DESI, without Planck above l 30	Og A	-0.00680	0.00256	1.0380	0.0308	-	-	0.0591	0.0066	389.39	-	-0.00682	0.00268
+high cut + map + DESI, without Atacama	Og	-0.00727	0.00217	-	-	-	-	0.0571	0.0061	642.95	-	-0.00735	0.00224
+high cut + map + DESI, without Atacama	Og A	-0.00640	0.00225	1.0646	0.0366	-	-	0.0569	0.0061	639.79	-	-0.00638	0.00232
+high cut + map + DESI, without low l	Og	-0.00730	0.00209	-	-	-	-	0.0589	0.0062	753.24	-	-0.00733	0.00215
+high cut + map + DESI, without low l	Og A	-0.00579	0.00223	1.0569	0.0280	-	-	0.0581	0.0062	749.00	-	-0.00574	0.00230
+high cut + map + DESI, without fog data	plain law	-	-	-	-	-	-	0.0930	0.0095	745.14	0.00	-	-
+high cut + map + DESI, without fog data	Og	-0.00569	0.00361	-	-	-	-	0.0685	0.0193	742.50	2.65	-0.00540	0.00404
+high cut + map + DESI, without fog data	A	-	-	1.0615	0.0285	-	-	0.0833	0.0107	740.35	4.80	-	-
+high cut + map + DESI, without fog data	Og A	-0.00544	0.00375	1.0588	0.0287	-	-	0.0595	0.0206	738.16	6.98	-0.00505	0.00406
+high cut + map + DESI, fog 0.0544(0.0073)	Og A	-0.00613	0.00229	1.0602	0.0281	-	-	0.0550	0.0069	738.22	-	-0.00611	0.00236
+high cut + map + DESI, fog 0.0510(0.0060)	Og A	-0.00663	0.00221	1.0613	0.0281	-	-	0.0517	0.0058	738.32	-	-0.00665	0.00228
+high cut + map + DESI, fog 0.0600(0.0060)	Og A	-0.00536	0.00222	1.0587	0.0280	-	-	0.0600	0.0058	738.17	-	-0.00530	0.00227
+high cut + map + DESI, fog 0.0740(0.0060)	Og A	-0.00339	0.00224	1.0548	0.0280	-	-	0.0728	0.0057	738.64	-	-0.00321	0.00226
+high cut + map + DESI, DESI without BGS	Og A	-0.00603	0.00229	1.0579	0.0280	-	-	0.0580	0.0062	770.82	-	-0.00599	0.00236
+high cut + map + DESI, DESI without LRG1	Og A	-0.00629	0.00229	1.0577	0.0280	-	-	0.0580	0.0062	766.84	-	-0.00626	0.00236
+high cut + map + DESI, DESI without LRG2	Og A	-0.00485	0.00230	1.0592	0.0280	-	-	0.0579	0.0061	766.17	-	-0.00476	0.00236
+high cut + map + DESI, DESI without LRG3+ELG1	Og A	-0.00552	0.00232	1.0583	0.0280	-	-	0.0579	0.0061	770.12	-	-0.00546	0.00239
+high cut + map + DESI, DESI without ELG2	Og A	-0.00571	0.00225	1.0582	0.0280	-	-	0.0580	0.0061	770.60	-	-0.00566	0.00232
+high cut + map + DESI, DESI without QSO	Og A	-0.00589	0.00223	1.0580	0.0280	-	-	0.0580	0.0062	770.44	-	-0.00585	0.00230
+high cut + map + DESI, DESI without Lya	Og A	-0.00582	0.00224	1.0581	0.0280	-	-	0.0580	0.0062	770.98	-	-0.00578	0.00230
+high cut + map + DESI, lens-shaped blur felt by the map by half	A	-	-	1.1179	0.0315	-	-	0.0581	0.0061	772.76	-	-	-
+high cut + map + DESI, lens-shaped blur felt by the map by half	Og A	-0.00317	0.00310	1.0833	0.0452	-	-	0.0569	0.0061	771.74	-	-0.00297	0.00319
+high cut + map + DESI, more lensing in rings and map alike	A	-	-	1.0775	0.0240	-	-	0.0585	0.0062	776.97	-	-	-
+high cut + map + DESI, more lensing in rings and map alike	Og A	-0.00525	0.00375	1.0286	0.0426	-	-	0.0579	0.0063	775.00	-	-	-
+high cut + map + DESI, neutrino weight 0.00 eV (S. Pole by printed errors)	Og A	-0.00360	0.00221	1.0539	0.0280	-	-	0.0572	0.0061	708.58	-	-0.00290	0.00227
+high cut + map + DESI, neutrino weight 0.10 eV (S. Pole by printed errors)	Og A	-0.00836	0.00224	1.0522	0.0280	-	-	0.0581	0.0062	709.70	-	-0.00774	0.00232
+high cut + map + DESI, neutrino weight free (no S. Pole)	plain law	-	-	-	-	-	-	0.0692	0.0059	624.23	0.00	-	-
+high cut + map + DESI, neutrino weight free (no S. Pole)	m	-	-	-	-	-0.094	0.047	0.0589	0.0064	613.45	10.78	-	-
+high cut + map + DESI, neutrino weight free (no S. Pole)	Og m	-0.00794	0.00610	-	-	0.063	0.117	0.0593	0.0064	612.13	12.09	-	-
+high cut + DESI, loudness rule left out, no S. Pole	plain law	-	-	-	-	-	-	0.0603	0.0063	577.59	0.00	-	-
+high cut + DESI, loudness rule left out, no S. Pole	Og	-0.00905	0.00408	-	-	-	-	0.0596	0.0064	573.29	4.30	-	-
+high cut + DESI, loudness rule left out, S. Pole by printed errors	plain law	-	-	-	-	-	-	0.0600	0.0063	679.88	0.00	-	-
+high cut + DESI, loudness rule left out, S. Pole by printed errors	Og	-0.01033	0.00378	-	-	-	-	0.0592	0.0065	673.52	6.37	-	-
+# the rule on mock skies: truth (Og, smear)	hint of 2 errors seen, share	then goes/half/stays/too weak	hint as known beforehand: goes/half/stays/too weak
+mock (0.0000, 1.00)	0.017	0.000/0.015/0.705/0.280	0.000/0.001/0.999/0.000
+mock (0.0000, 1.04)	0.052	0.002/0.191/0.339/0.469	0.000/0.047/0.953/0.000
+mock (0.0000, 1.07)	0.104	0.022/0.523/0.169/0.286	0.000/0.277/0.723/0.001
+mock (0.0000, 1.10)	0.187	0.136/0.712/0.075/0.077	0.003/0.686/0.311/0.001
+mock (0.0000, 1.27)	0.874	0.933/0.067/0.000/0.000	1.000/0.000/0.000/0.000
+mock (-0.0035, 1.07)	0.660	0.011/0.384/0.429/0.176	0.000/0.285/0.714/0.001
+mock (-0.0035, 1.13)	0.872	0.147/0.715/0.132/0.005	0.045/0.900/0.055/0.000
+mock (-0.0070, 1.00)	0.889	0.000/0.003/0.947/0.049	0.000/0.001/0.999/0.000
+mock (-0.0057, 1.05)	0.888	0.001/0.119/0.755/0.125	0.000/0.101/0.898/0.001

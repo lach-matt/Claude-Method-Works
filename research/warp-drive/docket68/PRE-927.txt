@@ -1,0 +1,34 @@
+PRE-927: written before any fit in which the weaker G (Og) and the smear of the rings (A) are both free.
+Written 2026-12-29 UTC; not changed afterwards.
+
+WHAT I HAD SEEN WHEN I WROTE THIS
+- The hint as published, and my own refit of it with the smear fixed at 1: Og = -0.0077(26) low cut + DESI; -0.0092(25)
+  high cut + DESI; with the lens map -0.0067(22) and -0.0074(22); sky light alone -0.0060(39) and -0.0079(38).
+- Print's smear with Og held at nought: 1.063(33) (2511.04733); 1.079(38) (2506.20707, eq. 60); and the southern group's public
+  chains with DESI: smear 1.108(32), map 1.071(27). I have not yet fitted the smear myself, alone or with Og.
+- What the errors alone foretell (no measured value used), light + DESI, low cut / high cut:
+    without the map: error of Og grows from 0.0026 to 0.0043 / 0.0025 to 0.0042; tie between Og and A 0.80 / 0.80
+    with the map:    error of Og grows from 0.0022 to 0.0023 / 0.0021 to 0.0023; tie 0.34 / 0.35; error of A 0.029 / 0.028
+  So WITHOUT the map the two can hardly be told apart: that run decides nothing, whatever comes out.
+  WITH the map they can. THE TEST IS: light + DESI + map, A free on the smear of the light's rings only, the map held to the law.
+
+WHAT EACH OUTCOME WILL BE TAKEN TO MEAN (fixed now, for the test above; R = Og with A free / Og with A = 1, same data)
+  R below 1/3                         the weakness GOES. "Seems" stays alive: the hint was extra smear read as weaker gravity.
+  R from 1/3 to 2/3                   HALF goes. Undecided; a blur can carry about half, not all.
+  R above 2/3 and Og at 2 errors or more   it STAYS. The blur is out as the reason; the hint counts against the bulk as drawn (638).
+  R above 2/3 but Og under 2 errors   it stays in value, but is too weak to count. Undecided.
+  If the two cuts fall in different rows I say so, and the verdict is the weaker of the two.
+  The smear, with Og free:  A - 1 at 2 errors or more = the rings do have a smear of their own, besides;
+                            under 1 error = no need for one; between = open.
+  Neither outcome says anything for or against the REASON M gave (superposition seen from within).
+
+WHAT I EXPECT, WITH NUMBERS (by hand, from print's smear 1.108 and the ties above)
+  Test (light + DESI + map):   Og = -0.005(23), R about 0.7 (0.55 to 0.9); A = 1.06(3), about 2 errors over 1.
+                               So: near the line between "half goes" and "stays"; I lean to "stays", and to a small smear besides.
+  Without the map (+ DESI):    Og = -0.002(43), A = 1.09(5). Looks like "goes", and must not be read so.
+  Light alone, no map:         Og = +0.002(59) or so, A = 1.07(5): nothing told.
+  chi-square, test, low cut:   Og alone gains 9.4 (known); A alone 9 to 12; both together 12 to 16.
+  The other blur (rings unlike in width by s; adds s^2/2 times the second slope of the rings): its error is 0.15 in units of
+  s = 1 in 100 squared; I expect it to be hard to tell from A, and Og to move by no more than with A.
+  Data sets dropped in turn: Og should move by less than 2 errors of the move; Planck above l = 1000 pulls it down (the
+  old excess of smear), so the high cut should give the larger A and the larger -Og.
