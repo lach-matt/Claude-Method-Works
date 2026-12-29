@@ -20,7 +20,9 @@ the claim in a better coat; P holds the wrong kind of far end against us (3).
    gravity is quantum" by another name.
 4. **O's premise is measured to be otherwise for matter:** outcomes come by chance, as far as anyone has seen. **S's is
    measured on the mean only.**
-## 1. His plain law and the matter in our sky (new here; the sum is ours, of 804)
+## 1. His plain law and the matter in our sky
+*(New in our record, of 804; in print for five directions, and for seven with a ball, since 2001: hep-th/0107198,
+0712.1136; `RESTPRINT-921.md`, 3.)*
 > **Σ (clock rate × ruler³) × (weight + push along our sky) = what is left at the far end.** *For any bulk at rest in
 > which our sky is flat and even; clock and ruler as they run at each depth.*
 - **Proof** (exact in eight, k21). Take his law's part along our sky less its part along time. *The constant drops out.*
@@ -34,12 +36,13 @@ the claim in a better coat; P holds the wrong kind of far end against us (3).
 - **Conditions.** (a) His law, at least on the mean. (b) Our sky flat, and it and the bulk along it even on the whole.
   *Measured of our sky; a round one would need a bend of 0.47 of the critical, and it is 0.0007 ± 0.0019* (recalled;
   k22). (c) Nothing there whose weight and push add to less than nought. (d) The depth fades, or ends at a hole's edge:
-  no torn end, no room without end.
+  no torn end, no room without end. *(Q4) (e) Nothing turns: a whole that turns can hold matter all through a flat, even
+  sky while nothing in it changes (Gödel's, in eight, exact; `CHECK-REST-921.md`, 5).*
 - **So 909's last way out is shut for the whole:** a gravity that feels the mean feels a mean weight above nought (exact,
   given (a) to (d)). *For a patch it stays open.* No "one moment, one solution" is needed, and no quantum gravity.
 - **It was in the record** (459): `FIELD-804.md`, (9), and 2, 4, "a still plane can't stand over a bulk that holds a
   hole's weight. It moves, as ours does"; `CHECK-LIT-804.md`, C2, "everything adds up to nought". *Kin in print:* sum
-  rules for sheets (2000, recalled). This use of it: not searched.
+  rules for sheets (2000, recalled). This use of it: found in print at 921.
 ## 2. ONCE's sentence, the shortest true one
 > **"If Einstein's law rules the whole bulk, without chance, and anything at all moves in it now, then it was never
 > wholly at rest and never will be."** *The whole: shape and all that is in it. Never: as far as that law reaches.*
