@@ -21,9 +21,13 @@ def text(f):
     if f not in _c: _c[f] = open(os.path.join(ROOT, f), encoding='utf8').read()
     return _c[f]
 def reworded():
-    "pages that WORDS-982.tsv has changed since: a line of theirs that isn't found any more was carried, not lost"
-    p = os.path.join(ROOT, 'WORDS-982.tsv')
-    return {l.split('\t')[0] for l in open(p, encoding='utf8')} if os.path.exists(p) else set()
+    "pages that WORDS-982.tsv or a later list has changed since: a line of theirs not found any more was carried, not lost"
+    out = set()
+    for p in sorted(os.listdir(ROOT)):
+        k = re.fullmatch(r'WORDS-(\d+)\.tsv', p)
+        if k and int(k[1]) >= 982:
+            out |= {l.split('\t')[0] for l in open(os.path.join(ROOT, p), encoding='utf8')}
+    return out
 def rows():
     return [l.split('\t') for l in open(find('CAUCHY-982.tsv'), encoding='utf8').read().rstrip('\n').split('\n')[1:]]
 def at(r):

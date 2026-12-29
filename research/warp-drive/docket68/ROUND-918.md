@@ -123,12 +123,13 @@ same joint back undoes it (exact, a25). 97 shuts both. *Closed here: how a share
 **918:** "every free wave ... seven" → 1's table. "1.4e-17; 2.2e-13 s" (919 too) → where the walls cross; bare 1e-34 to
 1e-32. "whatever is done to either alone (exact)" → 5(a). "each bend ties" → where a pair begins. "Against the thread" →
 falls for one pair, stands where electrons cross (Q2). *"No such horizon" → right; what else shuts it is M's to say
-(Q2).* **919:** its other sums hold; (5) is the ring's. *Surest:* 1, 3.1, 5(a). *(Q2) That 97's beat is a moment of the
-whole bulk falls: M's words don't say so.*
+(Q2), and 992 shuts nothing: time is no line, and looks like one from within.* **919:** its other sums hold; (5) is the
+ring's. *Surest:* 1, 3.1, 5(a). *(Q2) That 97's beat is a moment of the whole bulk falls: M's words don't say so.*
 
 **For M, in plain words.** You drew a true line. In the bare bulk two places at one moment have one straight way and no
 long one. Two moments lie on a ring, so the past also lies ahead, the long way round. But our own plane breaks that
 ring, and the way there runs out at the depth's far end, where you told us not to calculate. Your words on that edge
-don't forbid a time that is a circle all through, nor does your shared beat; that is yours to say. So: a true shape, not
-a road we know. The thread is the stronger idea. What a past moment shared never leaves the whole; some of it just moves
-from a thing into what is around it. Whoever goes along the thread meets the past by its match, and can't change it.
+don't forbid a time that is a circle all through, nor does your shared beat. Since then you have said (992) that time is
+no line and looks like one from within. So: a true shape, not a road we know. The thread is the stronger idea. What a
+past moment shared never leaves the whole; some of it just moves from a thing into what is around it. Whoever goes along
+the thread meets the past by its match, and can't change it.

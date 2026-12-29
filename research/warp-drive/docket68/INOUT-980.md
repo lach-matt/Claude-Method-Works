@@ -29,7 +29,8 @@ swing in and out for ever. Both counter-worlds stay. No row moves; L088 stays go
 - **The rule** (i01, i02; four and five directions, n = 2 and 3 round ways): slope² = 1 − (r_h/size)^(n−1). Below nought
   *every* step forward in time goes in behind a black face, out behind a white one. In print: what falls is "not
   directed towards a privileged point, but directed along a temporal direction" (READ, gr-qc/0609042, p. 2). What was
-  time outside is now a way, the line, open both ways. *So there is one time all through.*
+  time outside is now a way, the line, open both ways. *So at every spot there is one time and not two, and which steps
+  lead on is the same for all who are there* (992: no one count for all).
 - **They change over at the face** (i03, i11): there one edge of the light cone stands upright. *Through the turn the
   cones lean one way all along, most at the least size; it is the size that turns round. So the way that was "in" is
   "out" from then on* (the drawing).

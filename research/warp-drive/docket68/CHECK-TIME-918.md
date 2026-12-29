@@ -80,7 +80,8 @@ say that much. What M's words do to a time that is a ring is open, and M's own o
   1." It speaks of positions in spacetime. *But it was said of a closed direction,* and M has since asked about coming
   round (918, 919).
 - **So: not settled by M's words.** Of the ring, 484 is silent; 97 too; 128 leans against the same moment and leaves a
-  like one free; 169 gives another road. *It is M's to say.*
+  like one free; 169 gives another road. *It is M's to say.* *[992: said. It is no line, and looks like one to each who
+  goes through it; no page has to settle ring or line.]*
 ## 4. ROUND-918, 3: the long way (919)
 - **One short way between places, a ring between moments: holds** (their a02, a03).
 - **Does every long way meet the far end? Yes,** pushed or not: on our side our clock rises on each step, so who comes

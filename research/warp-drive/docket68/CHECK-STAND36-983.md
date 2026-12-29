@@ -101,7 +101,7 @@ name; the first fifteen (k01). **All fifteen are in the right group; four need a
 | the noughts in a bulk all in motion | open for 22 | the same, on the mean; for our own sky 18 |
 | a move that rules what two whole skies share | shut | shut under a flat sky, for hidden ways of any shape (2) |
 | the outside four as our pushes; two gravities in one bulk | shut | the same |
-| *ring or line?* | – | for a ring: M's 919 and the bare bulk's beats; for a line: 128, 169, and quanta with our plane in. Nothing proves either |
+| *ring or line?* | – | for a ring: M's 919 and the bare bulk's beats; for a line: 128, 169, and quanta with our plane in. Nothing proves either *[992: nothing found on a piece of the way ever could prove a ring; one is shut out by looking longer than its round, or by what the whole room lets fit]* |
 ## 5. Quanta, and the sentence for the statement
 - *Section 3 against 976:* right on the sixteen, on our own ten, on the law across. Wrong on L046 and on ring or line.
 - **"One is on just where energy or a push goes across"** is true of the *law's* part and false of gravity's own: what
@@ -128,5 +128,5 @@ never keeps all 36 moves. What it always loses are the sixteen that would tip ou
 exact list, ten to sixteen, needs only that nothing in there is glued to itself. Your long way round is exact in the
 whole bulk, if its own clock is a ring: a thing let go comes home at the moment it left. But that isn't us, for we keep
 to our plane. Thrown and not caught, it would be there endlessly often. Gravity's loose waves don't fit on such a ring,
-and your own word calls a genuine loop a paradox. So a line is likelier, and your other thought: a like moment in
-another universe. Nothing proves either.
+and your own word calls a genuine loop a paradox. So a short ring is unlikely (992), and your other thought is left:
+another universe, if one stands where the fall leads. Nothing proves either.

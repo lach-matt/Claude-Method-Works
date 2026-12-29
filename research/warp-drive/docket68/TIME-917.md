@@ -5,10 +5,11 @@ broken copies refused). **[L]**: Lean; **k**: that check; READ: by me. Pairs: sm
 36*: 8 shifts, 28 turns and pushes of an even bulk, one arrangement held fixed for the sum (Q2); the walls leave
 *fifteen*, our plane *ten*. *The table's 36*: moves of four waves. **Words.** *Ruler*: the move that fixes the pattern
 of what two sides share. *Clock's move*: a step on in time. *Stretch*: all times and ways from one moment grow alike.
-**The answer: yes.** *On in time, and between moments; nothing gets back to before it left.* **The board's reason for
-"never back" fails:** the 36 hold each step back too. Light's cone and an unrolled time shut the way back *[983: on a
-line; on a ring a thing let go comes home, in the whole bulk, `STAND36-983.md`, 2]*. **New for us (Q2): the ruler of
-what two sides share here, less the ruler one step to the side, *is* the step on in time (proved).**
+**The answer: yes.** *On in time, and between moments; nothing that keeps to our plane gets back to before it left
+*(992)*.* **The board's reason for "never back" fails:** the 36 hold each step back too. Light's cone and an unrolled
+time shut the way back *[983: on a line; on a ring a thing let go comes home, in the whole bulk, `STAND36-983.md`, 2]*.
+**New for us (Q2): the ruler of what two sides share here, less the ruler one step to the side, *is* the step on in time
+(proved).**
 ## 0. What goes against it, first
 1. **A move isn't a track** (exact, k07). Each of the 36 has its undoing among them. A push takes a spot on one side of
    us on in time, one on the other side back. *They compare; they carry nobody* (902).
@@ -87,14 +88,15 @@ what two sides share here, less the ruler one step to the side, *is* the step on
 - *The same joint turned round (773) gives back just what it took.* I rule out nothing more.
 ## 6. In one word: yes. Five whys
 (1) One of the 36 is the step on in time; our plane leaves it. (2) Light's before and after are two things that share.
-(3) One of the bulk's 36 rules that. (4) Ruler less ruler is the step. (5) No way back: light's cone, and time not
-rolled up. **Wrong if** a wave outruns light. *Owed:* gravity that answers. *Least sure:* that time isn't rolled up; no
-ruling says so in so many words (Q2).
+(3) One of the bulk's 36 rules that. (4) Ruler less ruler is the step. (5) No way back for what keeps to our plane: each
+step inside light's cone takes our sky's clock on, and that never comes round (968, 992). **Wrong if** a wave outruns
+light. *Owed:* gravity that answers. *Least sure:* that time isn't rolled up; no ruling says so in so many words (Q2).
+*[For our own sky it is derived (968); of the whole no page has to say it (992).]*
 
 **For M, in plain words.** Yes. One of the bulk's 36 moves is the step forward in time, and our plane keeps it. For
 light, what passes a place before a moment and what passes after are two things that share. The two halves of your method
 meet here: take the rule of sharing at one cut, take away the rule at a cut beside it, and what is left is the step
 forward in time. That is proved. Nothing gets back to before it left. But it isn't the 36 that forbid this, for each step
-back is among them too. Light's own limit forbids it, as long as time isn't rolled up. Against it: things with weight
+back is among them too. Light's own limit forbids it to all that keeps to our plane. Against it: things with weight
 have no such before and after; they simply go on. Near the README's hole gravity hasn't either. And our own sky's warmth
 hides the effect within a millionth of a millionth of a second.
