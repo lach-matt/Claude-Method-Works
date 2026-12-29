@@ -256,6 +256,30 @@ WORDS = {
     "Our whole sky turned into another universe's": (
         "CHECK-TESTS-907.md",
         "every star would have to come out just so"),
+    "Position n's plane lying in ours, with no gap between": (
+        "CHECK-NEAR-938.md",
+        "so it asks for a second kind of light"),
+    "The two planes themselves in a superposition": (
+        "STATE-938.md",
+        "So the superposition is the README's, not the planes'."),
+    "The heavy field as what holds c(n)'s plane near": (
+        "CHECK-HOLDER-938.md",
+        "It stands, as a holder for c(n) and for good."),
+    "A small hole that grows with the README": (
+        "CHECK-QUESTIONS-939.md",
+        "Does the math demand that 162 and 163 give way? No."),
+    "Worlds like ours as all of the unseen matter": (
+        "CHECK-MANY-941.md",
+        "3e26"),
+    "A very cold z(n), or worlds of bare neutrons, as the unseen matter": (
+        "CHECK-MANY-941.md",
+        "as a chain of six ifs"),
+    "ℓ as a pixel, the smallest universe there can be": (
+        "CHECK-SCALE-932.md",
+        "Read so, your pixel is exact"),
+    "ℓ and the Planck length as one and the same length": (
+        "CHECK-SLIDE-934.md",
+        "so when one is longer the other is shorter"),
     "The quantum of ten flat directions that has the sixteen pairs": (
         "CHECK16-906.md",
         "What has the sixteen isn't something with half a turn."),
