@@ -16,6 +16,8 @@ altogether, current kept.** *The load isn't gone, it moves out:* 270 m³ of hold
 2. **No field of the record has a direction along the guide,** as their tie needs. Ours are plain numbers at each place,
    or gravity. What they do to ions is stated for the heavy one only; "gravity-strong" below is my assumption.
 3. **The turned lines (5) aren't shown steady.** A twisted bundle buckles beyond some 19 nm (known limit, recalled).
+   *[916: wrong for this guide. A lone bundle does from 35 nm; and a return current that ends the ring field needs at
+   least 43.47 Bc outside. With that much, and the return wall held, no bend tried gains: `GRIP-916.md`, 0, 3.]*
 4. Sums on the bulk take 638's shape as *one arrangement, held fixed for the sum* (3, last line).
 ## 1. The moving anchor (A1, A2, A5)
 | | theirs | ours |
