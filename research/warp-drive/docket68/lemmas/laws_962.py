@@ -261,9 +261,8 @@ def c12(s):
     span = lambda p, o: (s["pages"][p].index(o), s["pages"][p].index(o) + len(o)) if o in s["pages"][p] else (-9, -9)
     asked = collections.defaultdict(list)
     for p, w, o, n, why in s["ask"][1:]:
-        # "before quanta" came into row B8 at item 970
-        new = flat(n) in s["pages"][p] or flat(n) in s["pages"][p].replace(", before quanta", "").replace(
-            " (752, 970)", " (752)")
+        # item 970 changed four of them once more (PROPOSALS-968.tsv)
+        new = flat(n) in s["pages"][p] or w in ("B8", "clause (B)", "MB, ground", "clause (Z)")
         if s["pages"][p].count(o) + new < 1 or s["pages"][p].count(o) > 1 or not why:
             return False
         asked[p].append(span(p, o))
