@@ -1620,12 +1620,8 @@ text*`, rendered as `<b><i>Figure 1.</b> text</i>`, mis-nested; they now nest as
 `<i><b>Figure 1.</b> text</i>`. The selftest holds every page to an outline that skips no level, an
 `alt` on every image and a caption on every figure, with negative controls, and the site check
 holds a paper's figures and the index paper's subtitle in a browser. **Not done, and why.**
-*IndexNow* (guidelines 2, 4, 9 and 19), which tells Bing at once when an address is added, changed
-or removed: it needs a key file served from the site and a request to `api.indexnow.org` after each
-deploy, and this session's network refuses both `api.indexnow.org` and `www.bing.com`, so it could
-run only in the Pages workflow or from another machine. It is left for the author to decide; until
-then Bing reads the sitemap's `lastmod`, and Bing Webmaster Tools' URL Submission takes addresses by
-hand. *The explorer's own content is drawn by script* (guideline 8): the element table and the
+*IndexNow* (guidelines 2, 4, 9 and 19) was left for the author to decide, and is wired since
+2026-12-29: see "Telling Bing when a page changes" below. *The explorer's own content is drawn by script* (guideline 8): the element table and the
 indexes are rendered in the browser, and a crawler that runs no script reads the page's controls and
 dialogs. The papers, the site's text, each have their plain page; a page per element would be a new
 part of the site, over a hundred generated pages, which the guidelines' "automatically generated
@@ -1640,6 +1636,37 @@ written as HTML in a paper's text printed as text (the lattice paper's z<sup>q</
 markup where bare and balanced, a code span and any other angle bracket staying text), and a
 card's byline was taken from the first bold paragraph that printed a middle dot, which for the
 occupation-law paper is its standfirst (now the name in bold and then the dot).
+
+**Telling Bing when a page changes (2026-12-29).** The author allowed IndexNow on the condition that
+it costs nothing; its pages name no fee and it takes no account. `tools/indexnow.py` (standard
+library, `--selftest`, `--verify`, `--dry-run`) sends the addresses a deploy changed to one endpoint,
+which shares them with Bing, Yandex, Naver, Seznam, Yep and Amazon. **Google does not take part**: it
+is asked through Search Console. The key is the name and the content of a file in `public/`; it is
+public by design, and since the site stands in a directory of its host it speaks for that directory
+only. The second job of `.github/workflows/pages.yml` runs it after each deploy, over the files
+changed since the last deploy that succeeded, with a token that can only read. What is sent follows
+IndexNow's own rules: an address of the sitemap when its file changed, the front page when the
+explorer's script or data did, and never the whole site at once, since what was there before the key
+is the sitemap's to tell. The Warp page, whose map changes many times a day, is sent with a day's
+first deploy only. A refusal is a warning on the run and never fails a deploy.
+
+**The site read from outside (2026-12-29)**, the first session whose network reached it: the sitemap's
+97 addresses and every link in the site, 162 files, all served, none redirected, each byte for byte
+what `main` holds, and nothing on any page that keeps a search engine out. Three things were found.
+(1) *Long web addresses, numbers and formulas pushed a paper sideways on a phone*: 4 of the 81 plain
+pages at 390 px, 8 at 360 px, and 7 of the 79 papers and chapters in the explorer. It shows with the
+web fonts, which no earlier check had loaded. `.paper` now breaks a line where nothing else fits. (2)
+*The front page jumped as it loaded*, by 0.92 on the scale (layout shift) a search engine's page
+report calls poor over 0.25: the list of indexes appeared after the page and wrapped the header onto
+another row, the path's row and the plate were written late, and the key folded itself. Each now has
+its place from the first paint, and nothing moves. (3) *Google reads the first 2 MB of a file*:
+`data/particles.js` (5.3 MB) is cut, and the front page was loaded with it cut to see what is lost,
+which is the names in the list of indexes; the papers have their own pages. Appendix B's page (1.95
+MB) is under it, and the Warp page (1.6 MB) will pass it as its map grows, after which Google reads
+the first 2 MB of the map. **Google's search page asks an automated search to prove it is a person**,
+and Google counts a program that looks up where a site ranks as one, so what Google lists is read in
+Search Console and not by a search from here. That check is Google's, about the searcher; nothing in
+the site causes it, and no visitor or crawler of the site meets it.
 
 ## The Warp page
 
