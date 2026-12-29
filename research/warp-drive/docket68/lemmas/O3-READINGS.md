@@ -1,4 +1,6 @@
 # Item 159: both readings of where the write sits, tested (computed, READ and deduced; verified once; not seated; 2026-10-08)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "(… not verified; not seated …)". The instrument is `o3_readings.py`, selftest 7/7.
 

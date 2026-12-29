@@ -1,4 +1,7 @@
 # CHECK-STILL-817: second reader of `STILL-817.md` and `still_817.py` (item 817, with 818 to 820)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after.]*
 *[A helper, 2026-12-27.]* Script: `check_still_817.py` (Q1 to Q16, 16 mutants, all caught, 2 s; own code, own roads).
 Theirs runs: 20 of 20, 20 mutants caught. No search. Pairs, 746, 441, 484 as there. *How a side reads its share: closed
 here.* **Verdict.** *The laws hold (S1, S4, S6, S13, S20). "817 gives 814" doesn't stand as printed:* it rests on three

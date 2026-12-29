@@ -10,8 +10,8 @@ n. Pairs: smallest; largest ℓ, the bulk's reach. *A sum*: work of ours. 746, 4
 one is picked out, how a share is told apart, how two sides are coupled so that a way opens, how the README is read at
 n.*
 
-**What goes against us, first.** The trip asks for 23 things that nothing known gives, and two amounts nobody has
-measured. Questions 3, 4 and 5 are one thing, how their plane lies to ours. 7, 8 and 9 are one moment, when it lets go.
+**What goes against us, first.** The trip asks for 23 things that nothing known gives, and two amounts that no data
+settle yet. Questions 3, 4 and 5 are one thing, how their plane lies to ours. 7, 8 and 9 are one moment, when it lets go.
 ## The questions
 ### 1. What does the sharing do to the way?
 *Where:* before anything else, the two positions come to share as many bits as the README has. *We have:* so many bits
@@ -25,8 +25,8 @@ entagling two positions is creating the corridor between them, thus entanglement
 energy of its own to do so". By the sums the README's energy makes the hole, and entangling the two positions makes
 that hole the corridor: with nothing shared it has only our side. Full sharing also holds the hole's size and keeps it
 in one piece, but not the far edge open. *It rests on a rule shown only for another kind of bulk: that a hole's room
-is what it shares.* Still open: what reaches both sides first, and whether the corridor is there at once when all is
-shared, or by a chance that grows until it is sure.]*
+is what it shares.* Still open: what reaches both sides first, and with it
+whether the corridor is there at once: by a sum of 907 it is, if the sharing is made in steps of a few bits.]*
 ### 2. What writes the README on the lines, all of it in one quick stroke?
 *Where:* the list has been read and has to go in. *We have:* what it is written in, charge on the lines; it gets over
 (`INTACT-788.md`, 2) and finds its aim by itself (`CHECK-ONEHOLE-834.md`, 4). And how long: 0.2 to 0.5 millionths;
@@ -65,7 +65,8 @@ what's common" (843).
 be crossed first. What is owed is the law, and why only then.* **M's answer (860): the law is "the law describing a
 superposition".** By the plain form of that law a superposition of two states of one energy stands until something
 witnesses it, and one energy is what M has (111, 133). So "only for that long" would be 740's witness. Then questions 1
-and 4 are one: the sharing makes it, the README's own witness ends it. *Against it (first sums, unchecked):* that law
+and 4 are one: the sharing makes it, the README's own witness ends it. *Against it (worked again at
+873 and 903, each with a second reader):* that law
 doesn't say how such a superposition is made. And by known law any trace tells: one quantum of the hole's glow on their
 plane would do. *M (861):* the glow is no witness, "because it is part of the corridor and the corridor is the
 superposition". By the plain law that is just so: what touches a superposition joins it (exact). Left to settle: does
@@ -74,8 +75,9 @@ in which position n is here, the sharing has to make that state all but sure. *[
 purposes, but is possible." So the glow bars nothing. What is owed is that the sharing makes the state in which position
 n is here all but sure.]* *We have:* two half planes can rest farther apart and be drawn together at the corridor
 (`CHECK-GAP-769.md`, 1), from 8e-15; 2e-12 m at the most (`PULL-775.md`, 5). *Against it:* a tube or a hole reaches only
-the plane that lies next to ours (`OPEN-SHARED-784.md`, 2). Whole planes that are pulled together cut each other. Nobody
-has followed it with the one hole between them. *Who:* a sum. *M:* "The second position isn't built far away, it is
+the plane that lies next to ours (`OPEN-SHARED-784.md`, 2). Whole planes that are pulled together cut each other. With
+the one hole between them it isn't followed yet: a sum of ours,
+some hours. *Who:* a sum. *M:* "The second position isn't built far away, it is
 realized in the same place the position 1 occupies while the corridor exists" (126). "the superposition collapses once
 the README witnesses itself in position n" (740). "The other end of our corridor is whatever we chose to entangle to"
 (693).

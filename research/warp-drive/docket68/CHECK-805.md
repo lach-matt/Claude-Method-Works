@@ -1,4 +1,7 @@
 # Second reader: the bulk's own face, the few threads, and the print (BULK-805, THREADS-805, LIT-805)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after.]*
 *[2026-12-27.]* Read: the three pages, both scripts (all pass here). Script: `check_805.py` (C1 to C18, 18 mutants, all
 caught, 2 s; own code, own road). No search, no paper opened: LIT's quotes stand as given. *Not redone:* B12 in eight
 dimensions, B15, T7, T9, T17. C5 leans on a recalled law. Words, labels, pairs as there; 746, 441, 484 hold. *Shares,

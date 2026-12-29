@@ -1,4 +1,6 @@
 # When did it come out? The clocks, looked at from position n (items 795 and 796)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-CLOCKS-795.md`; its corrections are worked in and marked C.]*
 Script: `lemmas/clocks_795.py` (T1 to T15, 15 mutants, all caught, 0.3 s; own code). Two searches, two papers opened.
 Nothing is ruled out (746), no ruling is a proof (441). *Closed here:* how shares are found or read, coupled sides,

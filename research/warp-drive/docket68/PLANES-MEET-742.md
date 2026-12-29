@@ -1,4 +1,6 @@
 # Can the planes meet; the bounce or the one face; round or smooth (item 742)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 742: "Yes, work out whether the planes can meet in the bulk. [...] which of the two is our corridor? - the math will
 tell is which it is. And, does or do the mouths need to be round and or smooth?"

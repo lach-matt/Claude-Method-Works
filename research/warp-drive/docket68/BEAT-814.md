@@ -1,4 +1,6 @@
 # One Planck beat for all universes, worked through (item 814)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-BEAT-814.md`; its corrections are worked in and marked J. By item
 817, later the same day, "still bulk" here means a bulk *at rest,* one arrangement: `STILL-817.md`.]* Script:
 `beat_814.py` (S1 to S18, 18 mutants, all caught, 2 s; own code). Pairs: smallest, largest ℓ. 746, 441 hold. *How a side

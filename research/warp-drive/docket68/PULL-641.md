@@ -1,4 +1,6 @@
 # The multiverse as a closed index, and the force that pulls the bulk together (item 641)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 641: "The shape you adopted is endless - its the multiverse. So the offset keeps each cell contain, but their is
 another force that pulls the whole of the bulk together. Read my works in the corpus involving the multiverse as a closed

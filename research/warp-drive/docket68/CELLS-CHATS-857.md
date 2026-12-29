@@ -1,4 +1,6 @@
 # The 36 cells in the first conversations (item 857, brief 36-A)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-CELLS-857.md`; its corrections are worked in and marked N2.]*
 `CELLS-CHATS-857.tsv`: 55 findings with date, conversation, message and the words as written.
 `lemmas/cells_chats_857.py`: looks every quote up again in the export (55 of 55) and does the sums (14 checks, 7 broken

@@ -1,4 +1,6 @@
 # Us on the slope of a stronger universe (items 839 and 840, helper A)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-SLOPE-839.md`; its corrections are worked in and marked S9.]*
 Script: `lemmas/slope_839.py` (C1 to C16, 16 broken copies, all caught, 18 s; own code; the record's hole-and-plane
 solver used once, C10). Every result: `SLOPE-839.tsv` (99 rows, 32 pages and rulings). No search. Pairs: smallest;

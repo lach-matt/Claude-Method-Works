@@ -1,4 +1,6 @@
 # Two planes joined through a higher dimension (H-HIGHER-CORRIDOR, H-NO-SPEED; verified once; SEATED in ledger.py section 8i on M's "4, then 3 please.", item 59; 2026-10-05)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "(H-HIGHER-CORRIDOR, H-NO-SPEED; verified once; not seated; 2026-10-05)".
 

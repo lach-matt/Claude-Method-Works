@@ -1,4 +1,6 @@
 # The light within the bulk: what the record already says (item 823)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
+it means the lowest state: the least motion, and never none.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LIGHT-823.md`, 3, who opened 24 of its places; additions marked
 U.]* Table: `LIGHTREC-823.tsv`, 163 rows, one a finding, with file and line; `lightrec_823.py` (K1 to K9, 9 mutants, all
 caught, 1 s) finds each quote again. Searched by word: all 823 items, every page and script header in docket68. *Not

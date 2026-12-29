@@ -1,4 +1,6 @@
 # The bulk as a way to the parts of the copy: what M has said and what the record holds (item 722)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 A helper's page. No physics of its own. The record is read up to item 722 and the register at 96 rows. It goes beside
 `BUILD-RULINGS-721.md`, and section 9 says what that page had missed.

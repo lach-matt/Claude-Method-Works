@@ -1,4 +1,7 @@
 # A map of the bulk: its regions, why they differ, how many there are, and where we sit (items 815, 816)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after.]*
 *[The board's page, 2026-12-27. Second reader: `CHECK-MAP-815.md`; its corrections are worked in and marked H. Sweep of
 the record: `SURVEY-815.md`. A first map: M asked for one that helps, not a perfect one. By item 817 the bulk itself is
 still only as a whole, all motion at once; this is the bulk *at rest,* one arrangement, a tool.]* Script:

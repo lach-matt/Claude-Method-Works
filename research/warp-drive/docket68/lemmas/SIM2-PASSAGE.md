@@ -1,4 +1,6 @@
 # SIM2-PASSAGE: E-PASS, the passage through the corridor object's own horizon (computed, READ and deduced; X1–X10 and the two [FREE] owners each checked by separate AI sessions in this project, findings applied, the last fixes not re-verified; this integration refuted and overclaim-checked once, findings applied, not re-verified; not seated; 2026-10-09)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "SIM2-PASSAGE … (computed, READ and deduced; not verified; not seated; 2026-10-09)". The instrument is
 `lemmas/sim2_passage.py` (selftest 19/19, about two minutes with the two owners' own selftests inside it; `--mutants`

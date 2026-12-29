@@ -1,4 +1,6 @@
 # How the bulk's gravity entangles two gravities (item 729)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
+it means the lowest state: the least motion, and never none.]*
 
 M, 729: "... lets look at how the bulk gravity provides tge entanglement between the two gravitas we need entangled".
 

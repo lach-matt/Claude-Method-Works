@@ -1,4 +1,6 @@
 # The bulk's regions as a Rubik's cube, and what that means for the calculations (items 818, 820)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-RUBIK-818.md`; its corrections are worked in and marked Q.]*
 Script: `rubik_818.py` (R1 to R17, 17 mutants, all caught, 12 s; own code). No search. Each arrangement is 638's shape
 at rest; 746, 441, 484 hold. *How one is chosen, or a share read: closed here.* **Words.** *Region, sheet, off*: as in

@@ -1,4 +1,6 @@
 # Static planes, moving surfaces (M-RULINGS item 141; READ and computed; verified once; not seated; 2026-10-07)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "(… not verified; not seated; 2026-10-07)". The first draft reported your item 139 order met; that was
 an over-read and is corrected (History).

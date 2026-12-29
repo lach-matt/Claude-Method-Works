@@ -1,4 +1,7 @@
 # The bulk only appears still (item 685)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after.]*
 
 M, 685, quoting two lines of the board's report first: "Two universes that each keep their own gravity can't sit in
 the same still bulk. That part is exact. - correct. It only appears still because we already determined that in an 8D

@@ -1,4 +1,6 @@
 # C, first part: the corridor read on one static plane (M-RULINGS items 127, 138, 140, 141; READ and computed; verified once; not seated; 2026-10-07)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "C, first part: the corridor on one static plane, and k from the corridor (… not verified …)". **Its
 numeric window for k and its "throat widens" result failed verification and are withdrawn** (History).

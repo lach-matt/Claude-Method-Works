@@ -1,4 +1,7 @@
 # Light as the rest state seen: M's claim, stated so that it can be true or false (items 824 to 827)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
+never changes, it means all motion at once, with no before and after. Where it says rest state, or quiet of the bulk,
+it means the lowest state: the least motion, and never none.]*
 *[A helper's page, 2026-12-28. Second readers: `CHECK-CLAIM-824A.md` (forms 1, 2, 4, 5) and `CHECK-CLAIM-824B.md` (form
 3, charge); their corrections are worked in and marked XA and XB.]* Script: `lemmas/claim_824.py` (26 checks, 26 wrong
 versions, all caught, 5 s; own code; bracketed letters are its checks). No search: print is from `LIT-824.md` and its

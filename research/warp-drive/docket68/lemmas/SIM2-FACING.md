@@ -1,4 +1,6 @@
 # B4d simulation, phase 2: two pieces of our plane, facing across the extra dimension (computed, READ and deduced; verified, then re-verified; item 172's changes verified once, findings applied; item 174 carried; not seated; 2026-10-09)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "(… not verified; not seated …)", then "(… verified once; not seated …)", then "(… verified, then
 re-verified; S15 added for item 172, not yet verified; not seated …)". Three verifiers and an adjudication checked it.

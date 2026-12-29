@@ -1,4 +1,6 @@
 # The 36 cells of the wall table, in the books, and beside gravity's 36 (item 857, brief 36-B)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-CELLS-857.md`; its corrections are worked in and marked N2.]*
 Script: `lemmas/cells_books_857.py` (own code; 35 checks; 20 broken copies, all caught; 2 s). All 36 cells, one a row:
 `CELLS-BOOKS-857.tsv`. READ: opened here. *Books*, all in `method/members`: main volume (MV), Register (R), Working

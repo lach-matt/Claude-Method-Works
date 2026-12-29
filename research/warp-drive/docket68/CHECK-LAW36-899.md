@@ -1,4 +1,6 @@
 # The second reader on the law that joins all 36 to all 36 (item 899)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 Script: `lemmas/check_law36_899.py` (own code; c1 to c21; 19 broken copies, all caught; 3 s, 2 s; `--words` tries the
 table in 8). D: `LAW36-DEFINE-899.md`; P: `LAW36-PROVE-899.md`. READ: opened by me. 441, 459, 746 hold. **Words** as in
 D (*part, move, push, lines, pairing*). *Kind of the table's*: moves that act on one another as the table's 36 do.

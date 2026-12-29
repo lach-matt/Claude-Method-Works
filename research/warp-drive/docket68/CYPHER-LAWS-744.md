@@ -1,4 +1,6 @@
 # The laws as one statement, and what the cypher program says is missing (item 744)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 744: "I think we have an opportunity to ask for help from the cypher program. We have identified several laws
 describing several things in our warp corridor and bulk. Perhaps we can structure the laws into a statement about what

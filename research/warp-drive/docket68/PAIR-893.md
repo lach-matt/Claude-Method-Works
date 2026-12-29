@@ -1,4 +1,6 @@
 # Are the two 36s a pair, as an electric and a magnetic charge are? (items 893, 894)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-36-892.md`; its corrections are worked in and marked Q2. By 901 the
 dial is dropped: what is said of it here is kept as sums (767), and nothing is built on it.]* Script:
 `lemmas/pair_893.py` (own code, whole numbers and fractions; q1 to q30; 25 broken copies, all caught; 5 s, 20 s),

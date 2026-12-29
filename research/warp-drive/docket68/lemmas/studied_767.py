@@ -13,7 +13,8 @@ then S9 may miss its words: that is a sign to read the page again, and not a fau
   S4  each row is whole: a known group, yes/partly/no, no empty cell; a "no" says why and what would bring it back
   S5  no word that closes a door (746)
   S6  QB's sentence and the row's words stand in warptheorem.py as quoted; the note is dated, 60 words at most
-  S7  the md has 280 lines at most (250 before 827: each object has a row), prose lines 120 characters at most;
+  S7  the md has 300 lines at most (250 before 827, 280 before 916: each object has a row),
+      prose lines 120 characters at most;
       this file's lines 121 at most
   S8  the counts printed in the md are the counts of the tsv, and its three counts of rows are the register's
   S9  for each object a few words of the record stand on the page given for them
@@ -51,6 +52,12 @@ WORDS = {
         "BLACK-736.md", "Our own hole, empty and still, is in the first line"),
     "Our large hole": ("THEOREM-760.md", "At the large end the coin isn't worked"),
     "The micro hole": ("BLACK-736.md", "The nearest are the colliders, which saw none"),
+    "Black hole stars, holes wrapped in gas": (
+        "STARS-886.md",
+        "Small red dots turn up all over the early sky."),
+    "Small holes from the first second": (
+        "OLDHOLES-887.md",
+        "Old holes can live in our bulk"),
     "A hole made or fed by light (Vaidya)": ("copy/OPENING.md", "Each transition is modelled as null dust"),
     "The mouth made by a shell of gravity's waves": ("THEOREM-760.md", "how a coin opens, and ends"),
     "The black string": (
@@ -225,6 +232,27 @@ WORDS = {
     "The 36 parts of gravity, 2 and 10 and 24": (
         "CELLS36-856.md",
         "But they don't mean what the paper says."),
+    "The law that joins all 36 to all 36": (
+        "CHECK-LAW36-899.md",
+        "Your law can be defined, and as mathematics it is proved."),
+    "The 36 moves as the method of entanglement and navigation": (
+        "CHECK-TEN-902.md",
+        "For two waves your sentence is a theorem"),
+    "One single move as the whole method": (
+        "M-RULINGS-2026-10-03.md",
+        "Whatever the device is comes later"),
+    "Gravity's quantum law as the law across": (
+        "CHECK-ACROSS-903.md",
+        "There is such a law, and it is gravity's own."),
+    "Our whole sky turned into another universe's": (
+        "CHECK-TESTS-907.md",
+        "every star would have to come out just so"),
+    "The quantum of ten flat directions that has the sixteen pairs": (
+        "CHECK16-906.md",
+        "What has the sixteen isn't something with half a turn."),
+    "A weightless field tied to the bulk's bend by 3/14": (
+        "CHECK-TIE-908.md",
+        "What ties the field to the bend is that it can't tell how big anything is."),
     "The bulk as a Rubik's cube": (
         "RUBIK-818.md",
         "The 81 are three such cubes"),
@@ -238,7 +266,7 @@ WORDS = {
     "The trembling that no field can lose, as the light within the bulk": (
         "LIGHT-823.md",
         "no one colour"),
-    "The whole's rest state, seen from within, as light": (
+    "The whole's least motion, seen from within, as light": (
         "CLAIM-824.md",
         "read along its path"),
     "The bulk's empty gravity, seen from our plane as light": (
@@ -252,6 +280,12 @@ WORDS = {
     "Each cell with its own push (unlike pushes)": ("FIELD-742.md", "Unlike pushes, by 729's law (exact)"),
     "Two universes born in one hole of the bulk": (
         "BIRTH-730.md", "Where a body is, the share is about 3 × 10⁹ bits"),
+    "One electron for all, as one line through time": (
+        "OTHERHALF-881.md",
+        "What runs on unbroken isn't the electron but the count."),
+    "A light of the count, and the neutrino's other hand": (
+        "HAND-884.md",
+        "You were right to follow the hand."),
     "Position 2, one hour ahead of us": (
         "M-RULINGS-2026-10-03.md", "the two positions are the same cell, told apart only by cosmic time"),
     "Positions 2a, 2b, 2c and 2P": ("M-RULINGS-2026-10-03.md", "Always 139's plane"),
@@ -437,7 +471,7 @@ def s6(d):
 
 def s7(d):
     lines = d["md"].rstrip("\n").split("\n")
-    return ([f"md: {len(lines)} lines"] if len(lines) > 280 else []) + [
+    return ([f"md: {len(lines)} lines"] if len(lines) > 300 else []) + [
         f"md line {i}" for i, x in enumerate(lines, 1) if len(x) > 120 and not x.startswith("|")] + [
         f"py line {i}" for i, x in enumerate(d["py"].split("\n"), 1) if len(x) > 121]
 

@@ -1,4 +1,6 @@
 # Second reader of FIELD-855 (could a field of our own bulk be the dark matter? item 855)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_field_855.py` (k1 to k15, own code, 15 broken
 copies, all caught, 15 s). Theirs: 20 of 20, 20 of 20. Pairs: smallest; largest ℓ. 441, 484, 746 hold. READ: opened by
 me. **Words** as on the page. *Lock*: what holds our plane to one value of a field. *Face*: a black face down the depth.

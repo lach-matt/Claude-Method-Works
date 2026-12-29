@@ -1,4 +1,6 @@
 # Item 188: what supplies the negative partner — the positron, reflections, the bond (189) and "Information is energy" (190) (the board's answer; computed, READ and deduced; four tasks, each re-derived by a separate AI session in this project, checker corrections applied; verified once, findings applied; not seated; 2026-10-09)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "Item 188 … (checker corrections applied; not verified as a note; not seated)". The evidence is four
 scratch tasks in three parts: partners (Hawking and moving-mirror partners, quantum interest, quantum inequalities),

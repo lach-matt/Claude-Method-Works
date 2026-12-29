@@ -1,4 +1,7 @@
 # What is shared and with whom, the far end, and the travel story's place and clock (item 784, lot SHARED)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
+bulk, it means one arrangement held fixed for the sum. Where it says rest state, or quiet of the bulk, it means the
+lowest state: the least motion, and never none.]*
 
 A helper's page. Second reader: `CHECK-OPEN3-784.md`; its corrections are marked C3. Script: `lemmas/open_shared_784.py`
 (H1 to H12, 12 mutants, all caught, under half a minute each). Words for the map, item by item: `OPEN-SHARED-784.tsv`.

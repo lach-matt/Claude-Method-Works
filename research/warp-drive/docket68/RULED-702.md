@@ -1,4 +1,8 @@
 # Which rows stand on a ruling that isn't proved (item 702, brief 2)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
+bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after. Where it says rest state, or quiet of the bulk, it
+means the lowest state: the least motion, and never none.]*
 
 M, 670: "we will have to revisit all of my rulings that set our model and weren't proven by the math". By your 441 a
 ruling isn't a proof. This is the first step of 670's list, row by row.

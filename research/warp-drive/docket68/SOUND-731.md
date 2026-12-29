@@ -1,4 +1,6 @@
 # Item 731: can sound touch two positions at once, if light can't?
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
+it means the lowest state: the least motion, and never none.]*
 
 M, 731: "If light cannot touch two positions at the same time in a superposition, can sound?"
 

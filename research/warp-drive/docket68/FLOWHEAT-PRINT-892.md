@@ -1,4 +1,6 @@
 # What print has on flow and heat in many directions, and on the 36 (item 892, print)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
+never changes, it means all motion at once, with no before and after.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-FLOW-A-892.md`; its corrections are worked in and marked Q2. Of
 part 5: `CHECK-36-892.md`.]* Script: `lemmas/flowheat_print_892.py` (p1 to p11, 23 checks; 18 broken copies, all
 caught). Sources: `FLOWHEAT-PRINT-892.tsv`. **READ**: opened by me, whole or in passages; *(x)*: extract only; [rec]:

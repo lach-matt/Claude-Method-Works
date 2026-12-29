@@ -1,4 +1,6 @@
 # The walls: eight open items, and what they hold for the coin's throat (item 761, lot "walls")
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): steady means undented; energy below
 nought beforehand; two questions that were ruled.]*

@@ -1,4 +1,6 @@
 # The passage through the core: deeper research (item 443 (2))
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 443: "they are provable. It's going to take more work and deeper research".
 

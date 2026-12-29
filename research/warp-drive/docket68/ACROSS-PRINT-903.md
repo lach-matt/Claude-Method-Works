@@ -1,4 +1,6 @@
 # Is there already a law in print that joins one arrangement, or one universe, to another? (item 903, print)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-ACROSS-903.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/across_print_903.py` (a1 to a13, own code; 13 broken copies, all caught). Sources, with authors:
 `ACROSS-PRINT-903.tsv`. 22 searches. **READ**: opened by me, in passages of its own text, at the part or equation named.

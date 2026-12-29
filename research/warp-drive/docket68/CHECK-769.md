@@ -1,4 +1,6 @@
 # The second reader on the neck, the bubble and the two proofs (items 769 to 773)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *[The second reader's page, seated 2026-12-27. Its corrections are carried into `LACK-769.md`, `LEAK-767.md`,
 `DIMS-767.md` and `MEET-742.md`.]*

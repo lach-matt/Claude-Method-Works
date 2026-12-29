@@ -1,4 +1,6 @@
 # CHECK-ORIGIN-807: second reader of `ORIGIN-807.md` and `origin_807.py` (items 807 to 814)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_origin_807.py` (J1 to J17, 17 mutants, all caught, 3 s; own code, own roads).
 No search. Pairs: smallest, largest ℓ. 746, 441, 484 hold. *Shares, coupled sides: closed here.* k: their light over
 gravity's. g: the full wave's height squared at their plane over ours. *Rest*: what their clock calls at rest. *Shared*:

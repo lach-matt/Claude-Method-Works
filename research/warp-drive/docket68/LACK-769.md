@@ -1,4 +1,6 @@
 # "Not a place, but a lack of a place": the neck between two planes (items 769 to 772)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-769.md`), and what they found is in the
 text: the neck's own sums hold, and what stood round them claimed too much.]*

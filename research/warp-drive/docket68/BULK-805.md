@@ -1,4 +1,6 @@
 # Is the bulk itself a black hole and white hole of its own class? (items 805 and 806)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-805.md`; its corrections are worked in and marked B.]* Script:
 `bulk_805.py` (B1 to B19, 19 mutants, all caught, 2 s; own code). One search; print is quoted from `LIT-805.md` (Q
 numbers) or the record. Labels, pairs, 746 and 441 as in the record. *Closed here: how shares are found or read, coupled

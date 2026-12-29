@@ -1,4 +1,6 @@
 # Small items on the open lists (item 734)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 The main page is `TWO-PICTURES-734.md`. Script: `lemmas/small_owed.py` (14 checks, 7 mutants, all caught; about 40
 seconds). Nothing in the record is changed by me. Labels: exact, computed, estimate, READ, assumed, deduced. Lists read:

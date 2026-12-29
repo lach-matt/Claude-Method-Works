@@ -1,4 +1,7 @@
 # A chance for each place of the bulk, and where it is nought (item 852)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-CHANCE-852.md`; its corrections are worked in and marked C2.]*
 Script: `lemmas/chance_852.py` (f1 to f16, own code, 16 broken copies, all caught, 6 s). Table: `CHANCE-852.tsv`. Pairs:
 smallest; largest ℓ. 441, 484, 746 hold; nothing is summed past the bulk's face, and the only horizon used is a sky's

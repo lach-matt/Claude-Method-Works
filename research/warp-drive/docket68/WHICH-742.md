@@ -1,4 +1,6 @@
 # Is the corridor the bounce or the one face? (item 742)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 Script: `which_742.py` (20 checks, 20 mutants, all caught; 6 s each). Own code; nothing of the record is imported. No
 literature was searched. Labels: exact, computed, estimate, READ, recalled, assumed, deduced. No row is changed. A

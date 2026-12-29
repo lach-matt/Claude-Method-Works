@@ -1,4 +1,6 @@
 # Can our plane and position n's meet in the bulk? (item 742)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 Script: `meet_742.py` (16 checks, C1 to C16, a mutant for each, all caught; 10 s). Own code. No literature searched.
 Labels: exact, computed, estimate, READ (in the record), recalled, assumed, deduced. Pairs of figures are for l = 0.667

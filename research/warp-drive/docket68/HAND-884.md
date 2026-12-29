@@ -1,4 +1,6 @@
 # The neutrino's other hand in our own bulk (item 884)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-HAND-884.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/hand_884.py` (t1 to t18, 18 broken copies, all caught; own code); numbers: `HAND-884.tsv`. No outside
 search. READ: opened in the record; *recalled*: remembered. 441, 459, 746 hold; M decides. Pairs: smallest; largest ℓ.

@@ -1,4 +1,8 @@
 # The laws of heat in the 8D bulk (item 892, heat)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
+bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after. Where it says rest state, or quiet of the bulk, it
+means the lowest state: the least motion, and never none.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-FLOW-A-892.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/heat_892.py` (h1 to h30, 30 wrong versions, all caught; own code), `HEAT-892.tsv`. No search; READ: in
 the record. Pairs: smallest; largest ℓ. 441, 459, 484, 746 hold. By 817 "at rest" is one arrangement with nothing

@@ -1,4 +1,6 @@
 # Gravity in the bulk as a primordial wave: what is in print (item 753)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 It reads. It decides nothing. **Marks.** READ (how much is in the list at the end). *Abstract*: only that was seen.
 *Second hand*: seen only as another paper tells it. **By us**: worked out here, in no source we found. **[rec]**: in the

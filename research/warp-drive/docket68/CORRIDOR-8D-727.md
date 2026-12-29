@@ -1,4 +1,6 @@
 # The corridor in all eight dimensions (item 727)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 727: "Yes, AND lets view/build the corridor in 8D instead of just the 5D and see if that closes any other gaps."
 

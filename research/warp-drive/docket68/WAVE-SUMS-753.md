@@ -1,4 +1,7 @@
 # Einstein's equations for the 8D bulk, read as a wave (item 753, a second hand)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after.]*
 
 M, 753: "can we also describe gravity in the bulk as a primordial wave/field, considering the bulk is the motion of all
 matter? If so, let us use Einstein's field equations to develop the field equations for the primordial gravity of the

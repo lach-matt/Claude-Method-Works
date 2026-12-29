@@ -1,4 +1,6 @@
 # Second reader of VALLEY-857 (what sits in the valleys between two summits? item 857, 1)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_valley_857.py` (k1 to k13, own code and roads,
 13 broken copies, all caught, 4 s and 3 s). Theirs runs: 17 of 17, 17 of 17. No search. Pairs: smallest; largest ℓ. 441,
 459, 484, 746 hold. READ: opened by me in the record. **Words** as on the page. *Cap*: a spot where a hidden size

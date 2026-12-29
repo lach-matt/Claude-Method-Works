@@ -1,4 +1,6 @@
 # The 95 rows with the same bulk on both sides of our plane (item 684)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 684: "position 2 shares our surface and our gravity - i don't think so, or at least position n shouldn't have to
 share either."

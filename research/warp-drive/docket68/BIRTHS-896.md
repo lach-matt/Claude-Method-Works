@@ -1,4 +1,6 @@
 # One hole for each region, and many universes born from it (items 896, 897)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-BIRTHS-896.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/births_896.py` (b1 to b18, 18 broken copies, all caught; own code); numbers: `BIRTHS-896.tsv`. READ:
 opened by me, or in the record; *recalled*: remembered. 441, 459, 746 hold. Pairs: smallest; largest ℓ (0.667 nm; 10.607

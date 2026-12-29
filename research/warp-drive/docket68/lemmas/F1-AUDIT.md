@@ -1,4 +1,6 @@
 # F1 audit: eq. (17) as our plane's own metric, across the twelve lemmas that rest on it, and the theorem M1 that would green most of them (computed, READ and deduced; checked by two separate AI sessions in this project, findings applied; not seated; 2026-10-09)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "F1 audit: eq. (17) as our plane's own metric, across the ten lemmas that rest on it, and the one theorem
 M1 that would green them (computed, READ and deduced; not verified; not seated; 2026-10-09)". That heading over-claimed

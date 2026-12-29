@@ -1,4 +1,6 @@
 # VALUE-823: M's own field at a value of its own on each plane: does our dark energy still come out? (item 823)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-VALUE-823.md`; its corrections are worked in and marked X.]*
 Script: `lemmas/value_823.py` (V1 to V18, 18 wrong versions, all caught, 12 s; own code). No search. Pairs: smallest;
 largest ℓ. 746, 441, 484 hold. *What picks a partner, how a side reads its share: closed here.* **Words.** *Value* v:

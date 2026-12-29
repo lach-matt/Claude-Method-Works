@@ -1,4 +1,7 @@
 # Second reader A on item 892: the laws of flow and of heat in the bulk
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after.]*
 *[2026-12-28.]* Read: `FLUID-892.md`, `HEAT-892.md`, `FLOWHEAT-PRINT-892.md` (*print*). Script:
 `lemmas/check_flow_a_892.py` (a1 to a19, 19 broken copies caught; own code, parts of theirs opened later). READ:
 gr-qc/9504004 whole, others in passages. 441, 459, 746 hold. *Closed: telling shares apart, coupled sides, reading at

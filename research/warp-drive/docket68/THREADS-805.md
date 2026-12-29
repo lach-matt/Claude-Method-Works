@@ -1,4 +1,6 @@
 # How many threads: for all universes as one, and for a corridor between two (item 805)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
+never changes, it means all motion at once, with no before and after.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-805.md`; its corrections are worked in and marked T.]* Script:
 `threads_805.py` (T1 to T18, 18 mutants, all caught, 2 s; own code). No search; opened, in pages: P1 quant-ph/0505038,
 P2 1107.2940, P3 1606.04537. 746, 441 hold. *Closed here: how a share is found or read; coupled sides; what picks a

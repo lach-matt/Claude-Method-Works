@@ -1,4 +1,6 @@
 # Lemma O3 under item 158: the write's least time, and what it does to the hold (computed, READ and deduced; verified once; not seated; 2026-10-07)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "(… not verified; not seated …)". The instrument is `o3_write.py`, selftest 12/12.
 

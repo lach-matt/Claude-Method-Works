@@ -1,4 +1,6 @@
 # CHECK-HAIR-821: second reader of `HAIR-821.md` and `hair_821.py` (item 821)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_hair_821.py` (K1 to K16, 16 mutants, all caught, 5 s; own code and roads).
 Theirs runs, 14 of 14. No search. 746, 441, 484 hold. *How a side is chosen, a share told: closed.* *Sheet*: our plane
 with all its walls' directions, 27 regions. **Verdict.** *All counts but one are right, one sentence on them is wrong,

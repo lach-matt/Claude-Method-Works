@@ -1,4 +1,6 @@
 # Could a field of our own bulk be what is seen as dark matter? (item 855)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-FIELD-855.md`; its corrections are worked in and marked J2.]*
 Script: `lemmas/field_855.py` (F1 to F20, 20 broken copies, all caught, 2 s; own code). One row a candidate:
 `FIELD-855.tsv`. Pairs: smallest; largest ℓ. Labels: exact, computed, estimate, READ (opened), extract (a search tool's

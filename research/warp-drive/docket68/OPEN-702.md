@@ -1,4 +1,6 @@
 # The work plan for "What is open" and "What still needs explaining" (item 702)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 702: "Lets also get started on the what's open and left to explain work/tasks". This is a plan. No row moves by it,
 and nothing in the repository was changed. The small sums behind it are in `leads_702.py` (8 checks, 5 mutants), and

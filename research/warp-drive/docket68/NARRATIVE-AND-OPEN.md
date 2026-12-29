@@ -221,10 +221,10 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   *[Item 684 (`OTHERSIDE-684.md`): M doesn't take position 2 to share our surface or our gravity. On the board's reading
   the other side of our plane is then more of our own bulk. The two sides are alike, and nothing pulls a small hole off
   our plane any more. A body's needs about 25,000 magnetic charges and not 150 million, and maybe none. 83 of the 95 rows
-  stand. A second universe that keeps its own gravity can't be joined to ours through still bulk, so B4a and B7 need a
-  new argument for one.]*
-  *[Item 685 (`STILL-685.md`): M: the bulk only appears still. Its stillness is the view of the whole, which can only
-  exist as a superposition. With nothing outside the bulk that can be proved. And a moving bulk doesn't join two such
+  stand. A second universe that keeps its own gravity can't be joined to ours through one arrangement of the bulk held
+  fixed for the sum, so B4a and B7 need a new argument for one.]*
+  *[Item 685 (`STILL-685.md`): M: the bulk "only appears still". Matter is motion in it, and the whole can only exist as
+  a superposition. With nothing outside the bulk that can be proved. And the bulk's motion doesn't join two such
   universes either: light meets a horizon first, so the trip can't do without the bounce. A superposition could be what
   joins them. That is not shown.]*
   *[Item 686 (`CONDITIONS-686.md`): M ruled that it is entanglement, by the method equation on a closed index. Any
@@ -467,8 +467,8 @@ each carries. For each, what is missing is named, and so is what would supply it
    conditions, 328 and that gravity is the shape of space alone in the plainest form, and nothing settles the second.
    In nature it is off by a part in 10²⁰ or less at a mouth, which is too much for a cold one to be set by the law.
    And Einstein's equations in all eight dimensions can be written exactly as a wave that acts on itself, stirred by
-   all motion, its own included, and by the pull of our plane and the walls. It runs on a still shape, and how that is
-   spread gives G (gravity's leak, 656 and 657). Hidden motion is rest mass (635). Gravity's own waves can't be
+   all motion, its own included, and by the pull of our plane and the walls. It runs on a shape held fixed for the sum,
+   whose spread gives G (gravity's leak, 656 and 657). Hidden motion is rest mass (635). Gravity's own waves can't be
    electrons or quarks, and plain motion can't make the walls. M's two ideas on that, item 754 (`MAGNET-754.md`):
    magnetism is the known way to make half spin out of whole, and gravity's own pole does it with nothing but gravity,
    but only round a hidden direction that closes on itself, and ours are endless. And it pushes the wave off. An
@@ -489,7 +489,7 @@ each carries. For each, what is missing is named, and so is what would supply it
    wide it can, and then neither side ever has a face while the README goes over. So nothing waits at a door, and what
    ended the other shapes doesn't end this one. What is missing above all is what holds its throat open, with some 7 E
    of energy below nought, and still, since a thin one runs off within a clock or so. Beside this, our plane and three
-   thick walls can cross in an exact shape that holds still, and in the shape of 638 matter needs no tension of its
+   thick walls can cross in an exact shape that comes back when shaken, and by 638 matter needs no tension of its
    own along the hidden directions.]*
 
    *[Items 760 to 774 (`HOLDER-760.md` and the pages it names): M asks what holds the coin's throat open and still.
@@ -544,18 +544,19 @@ The amount depends on how near the edge it falls (`WAIST-813.md`).]*
 
    *[Items 807 to 822 (`BEAT-814.md`, `BULKMAP-815.md`, `STILL-817.md`, `RUBIK-818.md`, `HAIR-821.md` and the pages
    beside them): M rules that each universe has its own light speed, set by its own Planck length, that one Planck beat
-   goes for all, and that it is enough if light there covers fewer of its own metres in each beat. In the bulk at rest
-   where a plane lies sets all of it by one number. The bulk has 81 regions, and we sit where its four sheets cross. It
-   is still only as a whole, all motion at once, and its arrangements lie to one another as those of a Rubik's cube do.
+   goes for all, and that it is enough if light there covers fewer of its own metres in each beat. In one arrangement
+   held fixed for the sum, where a plane lies sets all of it by one number.
+   The bulk has 81 regions, and we sit where its four sheets cross. It
+   is all motion at once and never at rest (908), and its arrangements lie to one another as a Rubik's cube's do.
    The corridor's two ends are the first and the last hair: with time as the hair that is exact for every clock, and it
    opens nothing by itself.]*
 *[Items 823 to 827 (`LIGHT-823.md`, `DEPTH-823.md`, `VALUE-823.md`, `TURN-823.md`, `CLAIM-824.md`, `CHAINS-826.md`,
 `GAPS-824.md` and their checks): the light within the bulk is the trembling that no field can lose, gravity's first.
 If our plane runs round the hole at the tube's centre and on as position n's, its own bend turns the README's light. A
 universe is kept at its depth by M's own field of 649, which runs through the bulk and which each universe reads where
-it lies; why the values differ is answered (827). And light can be stated as the whole's rest state seen from within:
-what a lamp gives off is that state's unrest, read along the path of the lamp's charges. That it is gravity's own rest
-state isn't shown.]*
+it lies; why the values differ is answered (827). And light can be stated as the whole's least motion seen from within:
+what a lamp gives off is that motion, read along the path of the lamp's charges. That it is gravity's own least motion
+isn't shown.]*
 *[Items 828 to 861 (`RING-828.md`, `ONEHOLE-834.md`, `FLIP-841.md`, `EDGE-850.md`, `STATEMENT-829.md` and their
 checks): M says what sits in the middle: a hole, and it is the README itself. Both planes run into it, its own lines
 hold it, and in one instant its signs flip and it is let go. Only this shape goes through the chain without a clash,

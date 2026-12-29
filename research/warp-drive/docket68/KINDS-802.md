@@ -1,4 +1,6 @@
 # Which kind of hole or bridge serves a corridor with both ends in our own universe (item 802)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-KINDS-802.md`; its corrections are worked in and marked C.]*
 Script: `lemmas/kinds_802.py` (12 checks, 12 mutants, all caught, 1 s). Table: `KINDS-802.tsv`. Six searches, four
 papers opened. *Coupled sides, reading, quiet states: closed here.* **Words.** *Hole*: radius a, 8.5e-18 or 2.1e-16 m;

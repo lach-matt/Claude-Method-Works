@@ -1,4 +1,6 @@
 # B4d stage 3: the opening at once (computed and deduced; not verified; not seated; 2026-10-08)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "(… not verified; not seated …)". The instrument is `b4d_stage3.py`, selftest 3/3. It builds on
 `o3_atonce.py`, whose verifier is still out; this stage gets its own verifier once that one reports.

@@ -1,4 +1,6 @@
 # CHECK-LIT-824: second reader of LIT-824.md
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
+it means the lowest state: the least motion, and never none.]*
 *[A helper who didn't write the page, 2026-12-28. 13 works opened again (one twice), 2 searches.
 `lemmas/check_lit_824.py`: 14 of 14 checks, 14 of 14 wrong versions caught.]* **READ** = passages; **extract**; **by
 us** = own sum (K1 to K14).

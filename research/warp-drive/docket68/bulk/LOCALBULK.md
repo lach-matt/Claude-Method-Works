@@ -1,4 +1,6 @@
 # Wall C, first piece: a vacuum Randall–Sundrum bulk carrying the corridor is shown to exist near the plane (M-RULINGS item 149; derived and computed; verified once; not seated; 2026-10-07)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "Wall C, first piece: a bulk carrying the corridor exists near the plane (… not verified; not seated;
 2026-10-07)". The first draft said the bulk is "unique there" without qualification, said "near the plane, one now is"

@@ -1,4 +1,6 @@
 # CHECK-RUBIK-818: second reader of `RUBIK-818.md` and `rubik_818.py` (items 818, 820)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_rubik_818.py` (C1 to C15, 15 mutants, all caught, 11 s; own code, own roads).
 Theirs runs: 17 of 17, 17 mutants caught. No search. 746, 441, 484 hold. *How a joint is chosen, a share read: closed
 here.* **Verdict.** *Every count is right.* But the numbers it leads with are gravity's alone, with M's 694 and the

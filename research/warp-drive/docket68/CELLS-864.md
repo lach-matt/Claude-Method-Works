@@ -1,4 +1,6 @@
 # Each of the wall table's 36 gaps for itself, in every universe, and its trace on the bulk map (864, 865)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-CELLS-864.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/cells_864.py` (k1 to k17; 11 broken copies, all caught; 51 s). `CELLS-864.tsv`: 36 cells × 11 universes.
 `lemmas/data/cells_864.json`: data for a picture. Pairs: smallest; largest ℓ. 441, 746, 851 hold. *Pull*: the nucleus's

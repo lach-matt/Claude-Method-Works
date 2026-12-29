@@ -1,4 +1,6 @@
 # Can the 8D bulk's pull, or a spinning hole, hold the one-surface corridor? (item 727)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 Script: `lemmas/hold_8d.py` (19 checks, 9 mutants, 9 s and 19 s; imports nothing from the record). Labels: exact,
 computed, estimate, READ, assumed, deduced. Units c = 1. a is the walls' depth (1.53 to 6 l5). R0 is the throat's least

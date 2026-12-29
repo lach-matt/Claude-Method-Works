@@ -1,4 +1,8 @@
 # Four rows in their new words, and B7's status looked at again (item 701)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
+bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after. Where it says rest state, or quiet of the bulk, it
+means the lowest state: the least motion, and never none.]*
 
 M, 701: "Yes", to the board's question whether to adopt the four wordings of `WORDING-700.md` for the register, with
 B7's status to be looked at again.

@@ -1,4 +1,6 @@
 # Item 197: our plane sees its own reflection, not the other plane (computed, deduced and STRUCTURAL; not verified by a separate session; not seated; 2026-10-10)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* 2026-10-10, on M's item 197, worked in the conversation (no workflow). Instrument:
 `lemmas/m1_facing.py` (selftest 14/14, mutants 8/8). It imports `lemmas/f1_audit.py` and `tools/cypher.py` by path.

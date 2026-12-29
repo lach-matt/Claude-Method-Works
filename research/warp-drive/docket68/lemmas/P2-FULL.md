@@ -1,4 +1,6 @@
 # M1's open piece: position 2's plane across the whole static bulk, and what (Z) asks of a thin plane (computed, deduced and standard-not-READ; not verified by a separate session; not seated; 2026-10-10)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* 2026-10-10, worked in the conversation. Instrument: `lemmas/p2_full.py` (selftest 4/4 on four
 columns in 63 s; `--full` runs all 32; mutants 2/2). It imports `lemmas/b4_static.py` by path.

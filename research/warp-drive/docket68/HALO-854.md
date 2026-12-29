@@ -1,4 +1,6 @@
 # Is a halo of dark matter the event horizon of a white hole? (item 854)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-HALO-854.md`; its corrections are worked in and marked A2.]*
 Script: `lemmas/halo_854.py` (h1 to h20, 20 broken copies, all caught, under a second; own code). Tables: `HALO-854.tsv`
 (14 readings, 13 kinds of data), `sparc_btfr.txt` (123 galaxies, public). Pairs: smallest; largest ℓ (0.667 nm; 10.607

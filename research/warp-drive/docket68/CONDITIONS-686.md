@@ -1,4 +1,6 @@
 # What joins us to position n, and what the bulk is made of (item 686)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 686, answering four of the board's lines:
 

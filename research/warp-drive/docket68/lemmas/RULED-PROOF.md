@@ -1,4 +1,7 @@
 # The complete proofs of rows B7, I1 and B8 (item 705)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
+bulk, it means one arrangement held fixed for the sum. Where it says rest state, or quiet of the bulk, it means the
+lowest state: the least motion, and never none.]*
 
 M, 705: "Yes", to the question whether B7, I1 and B8 become computed · theorized with their steps named. By 538 a row
 with that status carries "a complete proof for the computations". Here are the three. The magnetic field's row has its

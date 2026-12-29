@@ -1,4 +1,6 @@
 # Second reader of FLUX-839 (does magnetism steer the leak; how long do such universes last)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
+it means the lowest state: the least motion, and never none.]*
 *[2026-12-28.]* Script: `lemmas/check_flux_839.py` (k1 to k14, own code, 14 broken copies, all caught, 14 s). Pairs:
 smallest; largest ℓ. 441, 484, 746 hold. *g, reach, grain, push* as on the page. *K8*: the bulk's one constant.
 *Sheets*: our plane and the three walls. *Which partner, how a side reads its share: closed here.*

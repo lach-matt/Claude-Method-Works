@@ -1,4 +1,6 @@
 # Item 185: the matter round — the corridor's mark against Randall–Sundrum black holes, the uniform dark radiation, and the balance with matter on both planes (the board's round; computed, READ and deduced; verified once, findings applied; not seated; 2026-10-09)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "Item 185: the matter round … (verified once, findings applied; not seated)". Twelve sessions ran:
 three readers, three routes, a checker for each route, a synthesis, and refute and overclaim verifiers. **Every one was

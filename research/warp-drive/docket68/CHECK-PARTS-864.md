@@ -1,4 +1,6 @@
 # CHECK-PARTS-864: second reader of `PARTS-864.md` (gravity's 36 parts over the bulk map; items 864, 865)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_parts_864.py` (own code, k1 to k31, 23 broken
 copies, all caught, 8 s). Theirs runs clean, and its `.json` agrees with my count. Pairs: smallest; largest ℓ.
 

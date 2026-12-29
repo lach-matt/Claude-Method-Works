@@ -1,4 +1,6 @@
 # CHECK-FIELD-804: second reader of `FIELD-804.md` (item 804)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_field_804.py` (K1 to K16, 16 mutants, all caught, 7 s each; own code). Another
 road than the page's: Killing's law, a plane that moves, a light beam, a growing sky. No search; print by way of
 `LIT-804.md` and `CHECK-LIT-804.md`. Pairs: smallest, largest ℓ. Nothing is ruled out (746), no ruling is a proof (441).

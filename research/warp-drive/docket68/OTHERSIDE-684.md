@@ -1,4 +1,6 @@
 # What is on the other side of our plane, and how little then holds a hole (item 684)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 684: "Yes, our own corridor, leave the magnetic one set aside. And, position 2 shares our surface and our gravity -
 i don't think so, or at least position n shouldn't have to share either."

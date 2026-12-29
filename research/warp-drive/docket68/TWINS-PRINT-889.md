@@ -1,4 +1,6 @@
 # Twin planes in outside art: made together, parted, turned (item 889, print)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-TWINS-889.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/twins_print_889.py` (t1 to t11, 11 broken copies, all caught; own code). Sources: `TWINS-PRINT-889.tsv`.
 **READ**: opened, whole or in pages; *extract*: passages a search printed; *(x)*: abstract; [rec]: the record had it.

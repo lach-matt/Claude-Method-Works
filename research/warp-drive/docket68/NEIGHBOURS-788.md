@@ -1,4 +1,6 @@
 # Which universes sit next to us, and how many (item 788, with 789 and 790)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
+never changes, it means all motion at once, with no before and after.]*
 A helper's page. Second reader: `CHECK-NEAR-788.md`; its corrections are worked in and marked C5. Script:
 `lemmas/neighbours_788.py` (K1 to K15, 15 mutants, all caught). Nothing is ruled out (746), no ruling is a proof (441).
 Pairs: smallest and largest ℓ. *Throat*: the tube's radius, r_h. *Wall*: one of 638's three; *a* is how far it reaches,

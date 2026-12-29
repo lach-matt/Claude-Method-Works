@@ -1,4 +1,6 @@
 # Gravity's own leak as the holder: a throat with an empty bulk and no break (item 767, the lot "leak")
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *[A helper's page, seated 2026-12-27 as it was handed in. No second reader yet.]*
 

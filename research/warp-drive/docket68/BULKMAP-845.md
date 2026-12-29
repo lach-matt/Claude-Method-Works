@@ -29,9 +29,9 @@ is best: for gravity's chance here, if our plane is a top.
    their amounts (851, 872). For gravity of its own each asks for at least one more sheet, and what makes one isn't
    known.
 
-**The bulk in one sentence more** (862, in the words M approved): *"Between our four directions and the
-outside four, gravity has sixteen parts. At rest they are nought. What switches one on is what crosses there: energy, or
-a push."* (exact, by 753; `CHECK-CELLS-857.md`, 6)
+**The bulk in one sentence more** (862, in the words M approved at 915): *"Between our four directions and the
+outside four, gravity has sixteen parts. None is ever quite nought: where nothing crosses, each only trembles about
+it. What switches one on is what crosses there: energy, or a push."* (exact, by 753; `CHECK-CELLS-857.md`, 6)
 ## 1. Picture A: the board of rulers (846)
 *Upright rulers, ours level across at 1, one scale for all that have numbers (how many times ours). Each studied universe
 is a line that leaves ours only where it differs.* **Why they differ is M's answer** (827): each is its own energy
@@ -197,7 +197,7 @@ not whether it is one.*
   it, what the lines do to it, and what in the bulk carries the difference. Beside it: the ten parted by the lines, and
   hydrogen's orbits as the lines get packed tighter. Under it gravity's 36, by moment of the trip and by region.
 - **What it says.** 25 shut, with no trace. The ten and helium's go with light's strength and with the lines. *Strong
-  lines open no shut place; they change who comes next.* Gravity's: 8 on at rest, 28 nought until something crosses.
+  lines open no shut place; they change who comes next.* Gravity's: 8 always on, 28 nought until something crosses.
 - *From:* `CELLS-864.md`, `PARTS-864.md` and their second readers; numbers by `lemmas/thirtysix_864.py` (t1 to t7, 7
   broken copies, all caught) from `lemmas/data/cells_864.json` and `parts_864.json`. The sentences are the board's own.
   Second reader: `CHECK-MAP36-864.md`, its 36 changes worked in (10 of 10; 10 broken copies, all caught).

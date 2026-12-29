@@ -1,4 +1,6 @@
 # Second reader on `EMPTY36-902.md`: M's sentence in the empty bulk and with 638's sheets (item 902)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[Second reader B, 2026-12-28.]* Script: `lemmas/check_empty_902.py` (own code; d1 to d18; 18 broken copies, all caught;
 4 to 20 s). READ: opened by me at the page named. 441, 746 hold. Pairs: smallest; largest ℓ. Words as there; *sheets*:
 our plane and the three walls; *likeness*: all that two parts have in common, sharing included.

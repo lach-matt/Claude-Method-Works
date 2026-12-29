@@ -1,4 +1,6 @@
 # What holds a universe's plane at its depth in the bulk (item 823)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-DEPTH-823.md`; its corrections are worked in and marked W.]*
 Script: `depth_823.py` (D1 to D18, 18 wrong versions, all caught, 5 s; own code). No search; the literature helpers'
 notes are worked in (3). Pairs: smallest; largest ℓ. 746, 441, 484 hold. *What picks a partner, how a side reads its

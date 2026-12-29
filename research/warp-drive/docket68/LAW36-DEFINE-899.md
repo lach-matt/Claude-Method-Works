@@ -1,4 +1,6 @@
 # What is the law that joins all 36 to all 36, and what makes the pairing? (item 899, define)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LAW36-899.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/law36_define_899.py` (own code; d1 to d25; 25 broken copies, all caught; 2 s, 2 s),
 `LAW36-DEFINE-899.tsv` (12 candidates). READ: opened by me, pages as printed. 441, 459, 746 hold. Pairs: smallest;

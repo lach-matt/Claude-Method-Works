@@ -1,5 +1,7 @@
 <!-- E-PASS design spec (workflow epass-design, run wf_718c7606-e5a, finished 2026-10-09). A design document: not verified, not seated. Scratch paths inside refer to the old session's container. -->
 # Build specification: E-PASS stage 2, `lemmas/sim2_passage.py` (X11–X25) and `lemmas/SIM2-PASSAGE.md`
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 **Status.** This is a design document. It synthesises the ground stage, four designs and two judgments, plus three checks of my own. Nothing is written into docket68, drive/, extracted/, recovered/ or method/. Every number below marked "spec check" was computed in scratch at `/tmp/claude-0/-home-user-Claude-Method-Works/6d820e7d-6d3c-5ac7-8067-527dc14c2847/scratchpad/epass/spec/`. Those numbers are not board evidence, not verified and not seated.
 

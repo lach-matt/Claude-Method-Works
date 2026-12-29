@@ -1,4 +1,6 @@
 # What ties our position and position n together in the bounce (item 732)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
+never changes, it means all motion at once, with no before and after.]*
 
 M, 732: "I think we need to look at the QB again, and the dynamics of a "bounce". There is still something there that we
 aren't yet seeing that sits at/ties both positions together in a superposition"

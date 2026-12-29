@@ -1,4 +1,6 @@
 # B4d stage 4: the opening's null shell, on the plane (computed, READ and deduced; not verified; not seated; 2026-10-08)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "(… not verified; not seated …)". The instrument is `b4d_stage4.py`, selftest 4/4.
 

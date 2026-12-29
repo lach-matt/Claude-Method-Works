@@ -63,7 +63,9 @@ PARTS = ("now", "trip", "statement", "open", "explain", "readme", "ends", "betwe
          "scales", "since", "record",       # [756: the corridor's section is three now: ends, between, cross]
          "holder", "studied",               # [774: what holds it open; what was studied, and why it is or isn't used]
          "demand", "supply", "source", "formation", "address", "holding", "crossing", "information", "arrival")
-SUPERSEDED = ((r"81 and no more", 845), (r"would last through a short write", 850),
+SUPERSEDED = ((r"(?<!</span> The )(still|static|quiet) bulk", 908), (r"[Bb]ulk (that is |is |lies |perfectly )?at rest(?! \(908)", 908),
+              (r"At rest (they|these moves)", 915),
+              (r"81 and no more", 845), (r"would last through a short write", 850),
               (r"what counts most now is what the tube still owes", 830), (r"The coin leads, worked as", 830),
               (r"[Yy]our 162 would hold it too", 828), (r"[Ww]hat brings the chosen (one|universe) near", 859),
               (r"We sit at the summit, the one place", 847), (r"against your 772", 788),

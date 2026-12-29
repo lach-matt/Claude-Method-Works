@@ -1,4 +1,6 @@
 # Second reader on item 903: the law that would join us to a universe in another arrangement
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
+never changes, it means all motion at once, with no before and after.]*
 *[2026-12-28.]* Read: `ACROSS-LAW-903.md` (*law*), `ACROSS-STRENGTH-903.md` (*strength*), `ACROSS-PRINT-903.md`
 (*print*), their scripts and `lemmas/Law903.lean`; for the fit `SHARE36-902.md`, `WAYS36-902.md`, `EMPTY36-902.md` (905
 has no page yet). Script: `lemmas/check_across_903.py` (c1 to c18, own code, 1 s; 18 broken copies, all caught). Theirs

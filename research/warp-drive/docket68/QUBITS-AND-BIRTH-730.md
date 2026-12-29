@@ -1,4 +1,6 @@
 # Item 730: how two qubits came to share, and two universes born inside one hole
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
+it means the lowest state: the least motion, and never none.]*
 
 M, 730: "Yes but I also want to look at how a quantum computer recently entangled two quibits. I think the answers is
 there in whatever that quantum computer did"

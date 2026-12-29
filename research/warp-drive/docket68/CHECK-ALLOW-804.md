@@ -1,4 +1,6 @@
 # CHECK-ALLOW-804: second reader of `ALLOW-804.md`
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_allow_804.py` (N1 to N14, 14 mutants, all caught, 10 s; own code). No search.
 The page's own script runs. Labels as in the record; pairs: smallest, largest ℓ. Nothing is ruled out (746), no ruling
 is a proof (441). *How anything is read there, coupled sides, quiet states: closed here.*

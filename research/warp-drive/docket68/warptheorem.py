@@ -56,9 +56,9 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  words since 701); its horizon is not extremal -- surface gravity c^2/r_h at the small end, 1/(4M)
                  at the large (251, 271) -- our face damping every disturbance (stability S6), Wall E's scalar wave
                  and every gravitational perturbation, the metric included, at both ends (face_grav: O3gs, O3g;
-                 542); the static bulk, its
-                 horizon and the passage regular and complete classically, the hole's interior singularity off the
-                 passage (259; o1c_oneway, verified 337); the two faces of equal mass, the mass function kept across
+                 542); the bulk next to the hole,
+                 held fixed for the sum, its horizon and the passage regular and complete classically, the hole's
+                 interior singularity off the passage (259; o1c_oneway, verified 337); the two faces of equal mass, the mass function kept across
                  the bounce by unitarity with time-reversal symmetry (273 (a), 183, 386; bounce_qm Q6, bounce_close
                  C3; corrected at 542, D3: it read "on one onset curvature for both sectors of the transition (415's
                  P1-P4; transition5r R5)", superseded at 537); our face held at its size through the write
@@ -1227,7 +1227,8 @@ for c, n, s_, t in LEMMAS_NOW:
              "the balance write, 8.63e14 clocks of r_h/c (the energy's delivery 9.49 clocks, 437)")
         t = t + NOTE_489_STALE + NOTE_489_F8
     elif nm == "WRITE":
-        n = ("WRITE the static bulk held through the whole write at the large end, its least time with the face at its "
+        n = ("WRITE the hole keeps its size, and the bulk next to it its shape, through the whole write at the large "
+             "end, its least time with the face at its "
              "size the balance write, 3 N ln2/(32 pi alpha) clocks of GM/c^3 (the energy's delivery 28.48 clocks)")
         t = t + NOTE_489_STALE
     if nm in _OPEN_489:
@@ -2134,7 +2135,8 @@ CURRENT_BASIS = {
     "H2tx": "copy_p2 C1 at its own bit area, capacity N in every position 2 (m1p2x_large Y8), on M1P2x",
     "O1a": "M's 270, 276, 277; c1_oneway (verified 304); the bounce QB's reflection at r = 0; position 2's face "
            "FACE2s and FACE2 -- on QB",
-    "O1bs": "o1c_oneway (verified 337): the static bulk, horizon and faces regular; the bounce's curvature bounded "
+    "O1bs": "o1c_oneway (verified 337): the bulk next to the hole, held fixed for the sum, its horizon "
+            "and faces regular; the bounce's curvature bounded "
             "(QB) -- on QB",
     "O1cs": "o1c_oneway Z1-Z8 (verified 337): every causal geodesic through the open interiors complete, the faces' "
             "generators ending at the closing -- on QB",
@@ -2406,8 +2408,9 @@ WAS_701 = {n.split()[0]: n for _, n, _, _ in LEMMAS_NOW if n.split()[0] in NAME_
 NOTE_701 = {
     "B4a": ("one end, as b4_global defines it: everything outside a ball is one piece; for a two-sided bulk by "
             "lemmas/three_rows.py W4 (exact).  The join within one universe is b7_geometry.py G1-G5: both places are on "
-            "our one plane, so 275 is not needed.  Between universes no still bulk joins two that each keep their own "
-            "gravity (684, alike_sides.py A9; in a moving bulk, 685).  Not claimed any more: that the pair's two ends "
+            "our one plane, so 275 is not needed.  In no bulk, held fixed for the sum or moving, does "
+            "light get from one universe to another that each keep their own gravity, where null energy is kept and "
+            "no sky falls back (684, alike_sides.py A9; 685).  Not claimed any more: that the pair's two ends "
             "are one between universes, B4a's old answer to CENSOR5D's Theorem W, which is open for planes apart "
             "(ITEM179-BULK-CORRIDOR.md)"),
     "B5a": ("a plane between sides that bend by k1 and k2 and shrink away from it carries 3 (k1 + k2)/kappa^2 > 0, and "
@@ -2420,7 +2423,7 @@ NOTE_701 = {
            "is half ours; 200's own position had twice our G (COUNT-CYPHER.md)"),
     "B7": ("within one universe as before (b7_geometry.py G1-G5; both places on our one plane, so 275 is not needed).  "
            "Between universes (lemmas/b7_join.py): sharing needs no horizon and makes none, and nothing done on one "
-           "side shows on the other (J1, exact); across a horizon the bulk's quiet states share (J2, exact; READ: "
+           "side shows on the other (J1, exact); across a horizon the bulk at its least motion shares (J2, exact; READ: "
            "Verch and Werner, Hollands and Sanders), but not every state does (J4; READ: Sanders 2304.03120).  "
            "So that ours does "
            "is a premise, M's 686 with 100 and 140.  Its status was put to M (JOIN-701.md) and ruled at 705"),
@@ -2437,7 +2440,8 @@ CURRENT_BASIS["B5a"] = ("three_rows W1, W2: the push 3 (k1 + k2)/kappa^2 of a pl
 CURRENT_BASIS["B6"] = ("three_rows W3: k = G/G5 between alike sides (exact), Einstein's law the bulk's exactly (C9); "
                        "b6_once for 200's half; d(n)'s half eight_positions (691); the words M's since 701")
 CURRENT_BASIS["B7"] = ("b7_geometry G1-G5 within one universe (282 (2)); b7_join J1-J4 between universes: the join "
-                       "needs no horizon (exact), the bulk's quiet states share across one (exact; READ), and that ours "
+                       "needs no horizon (exact), the bulk at its least motion shares across one (exact; READ), "
+                       "and that ours "
                        "does is M's 686, a premise -- its status put to M at 701 (JOIN-701.md)")
 # [Item 705] M: "Yes", to 676's field getting a row of its own, computed-theorized, with nine rows proved on it, and to
 # B7, I1 and B8 becoming computed-theorized (M-FIELD-ROW); "still to derive", of like sides (M-ALIKE-TO-DERIVE), so
@@ -2510,7 +2514,8 @@ CURRENT_BASIS["O3"] = ("o3_hold (698): a large hole pushed off our plane comes b
                                                                       "derive (705)", ""))
 CURRENT_BASIS["B7"] = ("RULED-PROOF.md section 1: b7_geometry G1-G5 within one universe (282 (2)); b7_join "
                        "J1-J4 between "
-                       "universes, where the join needs no horizon (exact) and the bulk's quiet states share across one "
+                       "universes, where the join needs no horizon (exact) and the bulk at its least motion "
+                       "shares across one "
                        "(exact; READ) -- theorized: that ours is in such a state, M's 686")
 CURRENT_BASIS["I1"] = ("RULED-PROOF.md section 2: axioms and i2_capacity I2a with H1 for the most the throat can share; "
                        "whole_write W1 for the N bits it does share -- theorized: that what falls in is shared "

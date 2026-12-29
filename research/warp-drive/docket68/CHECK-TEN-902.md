@@ -1,4 +1,7 @@
 # The second reader on "at ten M's sentence is a theorem" (item 902)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
+bulk, it means one arrangement held fixed for the sum. Where it says rest state, or quiet of the bulk, it means the
+lowest state: the least motion, and never none.]*
 *[Second reader C, 2026-12-28.]* Script: `lemmas/check_ten_902.py` (own code, written before I opened theirs; c1 to c22;
 22 broken copies, all caught; 1 s; `--words` tries section 7). T: `TEN-902.md`. READ: opened by me at the page named;
 *extract*: a search's own excerpt. 441, 459, 746 hold. **Words** and sets of moves as in T; *spin* as in physics.

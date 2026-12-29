@@ -1,4 +1,6 @@
 # Two geometries that mimic each other, and how sharing opens (item 687)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
+never changes, it means all motion at once, with no before and after.]*
 
 M, 687, to the question whether each cell of the 8D bulk is a universe defined by its energy conditions and their
 amounts: "Yes, each cell is defined by its energy conditions and their amounts."

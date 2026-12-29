@@ -9,7 +9,8 @@ size. *Clock*: light's time over r. *Joint*: where a step hands over what the ne
 to be there and that nothing known gives. *Closed here: which partner, how shares are told apart, the reading at n.*
 ## 0. What goes against it, first
 1. **No shape goes through on what is shown.** The best, M's own (830), has 87 joints: 60 hold, none clashes, 27 are
-   open. They ask for 23 things nobody has, and for two amounts nobody has measured. *New:* a step waits for all that it
+   open. They ask for 23 things that nothing known gives, and for two amounts that no data
+   settle yet. *New:* a step waits for all that it
    needs. So with all 23 and both amounts the END is reached. 20 of them can't be missed; the other three only make an
    amount right.
 2. **"60 hold" says less than it sounds. Only 11 of them rest on an amount that a page has worked.** The other 49: 16
@@ -32,11 +33,14 @@ to be there and that nothing known gives. *Closed here: which partner, how share
    of a second. *By M's 850 the corridor itself, which is the README, keeps its edge open.* What is owed is a law that
    does it, ?white_held. **The one law we have found, and put in by hand, is too weak at the largest ℓ:** the edge leans
    by 340 to 680 e-folds there, within a factor of 2, and 10 are borne. At the smallest, some 15 at this shape's lines:
-   it may just do, for the sum is good to a factor of 2. Between them nobody has worked it. That is our law falling
+   it may just do, for the sum is good to a factor of 2. Between them it may
+   do up to an ℓ of some 2 nm at the best, and beyond that it is too weak (907). That is our law falling
    short, and not M's word. So it stands beside step S12 as a test, S12.T1. No joint counts it, and no trip ends on it.
 8. **126 and 127 (n is realized in our very place, only while the corridor exists) are met by no page.** On all of them
    the planes rest near one another everywhere, always. The law by which n is realized here, and only then, is by M the
-   one that describes a superposition (860, 861); it hasn't been worked yet. By 860 it is one law for both, ?chosen_here
+   one that describes a superposition (860, 861); gravity's own quantum law is of that
+   kind: on paper it leads the README from here to n, if n's plane is there already, and it doesn't say why
+   only then (`ACROSS-LAW-903.md`, 3; `CHECK-ACROSS-903.md`, 4). By 860 it is one law for both, ?chosen_here
    and ?drawn_here. *And at the END, as listed, n's plane still rests a radius beside ours:* no joint asks about it yet
    (one is proposed in `CHECK-THIRD-829.md`, 2). And as far apart as this shape has the planes, our own plane's two
    sides must be alike to 0.67 (847).
@@ -213,7 +217,8 @@ Your trip is one single statement, and it is tighter now. Of all the shapes we h
 steps fit one another: one hole that is the README, with our plane and position n's both running into it. Before, on
 paper, your copy could stand at n though the corridor had never opened, and the README was still written down at every
 place it had passed. Both are put right. Each step now waits for all that it needs, and takes the README along. The trip
-gets to its end with everything there: 23 things that nobody has yet, and two amounts that nobody has measured. A proof
+gets to its end with everything there: 23 things that nothing known gives, and two amounts that no data
+settle yet. A proof
 program has checked that, and that there is no short cut. It says that the steps fit, not that the trip works: only
 eleven joints rest on a worked amount. Two things go against us, both ours, not yours. On our pages position n rests
 near us always; you say, only while the corridor exists. And this: You said what keeps the edge open at n: the corridor

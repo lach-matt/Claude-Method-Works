@@ -1,4 +1,6 @@
 # Our plane, and the separate field now (items 660 and 661)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 660: "Yes, our plane is made by this field". And 661: "And what is the "separate field" now?"
 

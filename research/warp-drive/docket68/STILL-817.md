@@ -1,4 +1,7 @@
 # A still whole made of moving fields: what changes (item 817, with 818 to 820)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-STILL-817.md`; its corrections are worked in and marked N.]*
 Script: `still_817.py` (S1 to S20, 20 mutants, all caught, 3 s; own code). No search. Pairs: smallest, largest ℓ. 746,
 441, 484 hold. *How a side reads its share, coupled sides: closed here.* **Words.** *Arrangement*: one way for the bulk

@@ -1,4 +1,6 @@
 # CHECK-BEAT-814: second reader of `BEAT-814.md`, and of the sums in `LIT-814.md` (item 814)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_beat_814.py` (K1 to K14, 14 mutants, all caught, 2 s; own code, own roads). No
 search. Pairs: smallest, largest ℓ. 746, 441 hold. *How a side reads its share, coupled sides: closed here.* Words as
 there. κ: their light over ours by the marks. *Held*: something keeps the planes' distance.

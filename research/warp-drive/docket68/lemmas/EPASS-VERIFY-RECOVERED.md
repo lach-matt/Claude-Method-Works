@@ -1,4 +1,6 @@
 # E-PASS verification, recovered from the journal (workflow epass-verify, run wf_9048b6df-563; recovered 2026-10-09 after a container restart; the six unchecked majors then checked in three parallel runs; not seated)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 Five verifiers on lemmas/sim2_passage.py (commit cd1a4c1), each finding then put to one or two skeptics told to refute it. CONFIRMED means a majority of skeptics found it real; 'unchecked' means its skeptic check had not run when the container restarted. The resumed run was stopped for speed; the six unchecked majors were instead checked in three parallel runs (below), and the 23 unchecked minors go to the fix round. In the journal block below, 'unchecked' is the state at the restart; the table below supersedes it for L1, L2 and R1–R4. Findings are applied in the E-PASS fix round (workflow epass-fix-x1-x10).
 

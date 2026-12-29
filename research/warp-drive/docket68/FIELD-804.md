@@ -1,4 +1,6 @@
 # The field equations in eight and in four dimensions, with a light speed of each universe's own (item 804)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-FIELD-804.md`; its corrections are worked in and marked C. **The
 equations to use are the ones in its section 3.**]* Script: `field_804.py` (F1 to F20, 20 mutants, all caught, 3 s each;
 own code). Labels as in the record; pairs: smallest, largest ℓ. Nothing is ruled out (746), no ruling is a proof (441).

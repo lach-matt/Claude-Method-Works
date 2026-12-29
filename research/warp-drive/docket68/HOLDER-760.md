@@ -1,4 +1,6 @@
 # What holds the corridor's throat open and still (items 760 to 782)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 760: "Yes, look for what holds the coin's throat open and steady". At 767, of quantum gravity supplying the energy
 below nought: "I have been building to this, this is my hypothesis." At 768: "we need to examine the exact center of a

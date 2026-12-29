@@ -1,4 +1,6 @@
 # Does magnetism steer gravity's leak, and how long do such universes last? (item 839 with 840, helper B)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
+it means the lowest state: the least motion, and never none.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-FLUX-839.md`; its corrections are worked in and marked F2.]*
 Script: `lemmas/flux_839.py` (x1 to x17, 18 broken copies, all caught, 3 s; own code). I opened no print; what print has
 is from `LIT-839.md` (no second reader), its laws worked again here (x17). Pairs: smallest; largest ℓ. 441, 484, 746

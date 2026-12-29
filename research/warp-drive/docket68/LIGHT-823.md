@@ -1,4 +1,6 @@
 # What the light within the bulk is (item 823)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LIGHT-823.md`; its corrections are worked in and marked U.]*
 Script: `light_823.py` (T1 to T21, 21 wrong versions, all caught, 1 s; own code). No search: print is from `LIT-823.md`,
 M's demands from `LIGHTREC-823.md`. Pairs: smallest, largest ℓ. 746, 441, 484 hold. *How a side finds or reads its

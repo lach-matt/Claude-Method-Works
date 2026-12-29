@@ -1,4 +1,6 @@
 # R1, the cover: does position 2's piece keep y_s out of P_c's past across the whole write? (question r1-cover, worked through the cypher under 196; computed and deduced; checked once by two separate AI sessions in this project, findings applied; not seated; 2026-10-10)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "r1-cover. ANSWER: NO. As computed on the board's configuration, no sampled piece in the crossable classes
 keeps y_s out of J^-(P_c) across the whole cover at every ell" (the work step, 2026-10-09; the instrument's own first

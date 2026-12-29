@@ -1,4 +1,6 @@
 # Would the claim simplify the work and close gaps? (item 824, with 825 to 827)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
+it means the lowest state: the least motion, and never none.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-GAPS-824.md`; its corrections are worked in and marked X. The
 table stands as first sorted, with the second reader's own sorting in its last column.]* Tables: `GAPS-824.tsv` (175
 rows, one an open thing), `ANSWERED-827.tsv`. Script: `lemmas/gaps_824.py` (S1 to S10 sums; K1 to K9 against the record;

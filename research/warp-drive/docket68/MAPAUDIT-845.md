@@ -1,4 +1,6 @@
 # The whole map of the bulk, read again line by line (item 845, with 846 to 848)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
+never changes, it means all motion at once, with no before and after.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-EDGES-845.md`, 4: 24 of 25 marks agreed; corrections marked E2.
 Since then `SLOPE-839.md`, `EDGES-845.md` and their checks are seated: where they differ, they hold.]* Table:
 `MAPAUDIT-845.tsv` (209 claims with page and line, 25 words of standing, 33 items, 27 amounts, 12 places). Check:

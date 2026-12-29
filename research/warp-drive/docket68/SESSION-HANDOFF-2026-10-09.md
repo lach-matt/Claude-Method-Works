@@ -1,4 +1,6 @@
 # Session handoff, 2026-10-09 (transfer to a new session, so M's plugins load)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M moved this work to a new cloud session so that M's claude.ai plugins load. They are toggled on in M's account:
 Mathbox, math-olympiad, Research integrity, Research Desk, paper-search, Deep Review, verify-ai-output, Citation

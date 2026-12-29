@@ -1,4 +1,6 @@
 # May position n's light have a speed of its own, or only seem to? (item 804)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-ALLOW-804.md`; its corrections are worked in and marked C.]*
 Script: `allow_804.py` (A1 to A20, 20 mutants, all caught, 3 s). Table: `ALLOW-804.tsv`, the ten places. Labels as in
 the record; pairs: smallest, largest ℓ. 746, 441 hold. *Reading there, coupled sides: closed here.* **Words.** *Labels*:

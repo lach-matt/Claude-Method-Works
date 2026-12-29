@@ -1,4 +1,7 @@
 # Second reader of CHANCE-852 (a chance for each place of the bulk; items 852 and 856)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after.]*
 *[2026-12-28.]* Script: `lemmas/check_chance_852.py` (j1 to j15, own code, 15 broken copies, all caught, 5 s). Five
 papers opened (four of the page's). Pairs: smallest; largest ℓ. 441, 484, 746 hold. **Words** as on the page: *g, grain,
 fit, S, κ, sheet, bend, patch*. *Top*: a place where a chance is greatest. *Ruler*: how far apart two arrangements count

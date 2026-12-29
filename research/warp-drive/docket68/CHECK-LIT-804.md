@@ -1,4 +1,6 @@
 # CHECK-LIT-804: second reader of `LIT-804.md`
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_lit_804.py` (L1 to L15, 15 mutants, all caught, 2 s; own code). No search
 made; eleven papers opened by number: R4, R5, R6 (both), R7, R8, R10, R17, R21, R24 and 2404.05790 (R4 and R7 whole,
 the rest in long passages). *Not opened:* R1 to R3, R9, R11 to R16, R18 to R20, R22, R23, the measured table. Senses

@@ -1,4 +1,7 @@
 # The laws of fluid mechanics in the bulk, one by one (item 892, fluid part)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-FLOW-A-892.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/fluid_892.py` (f1 to f20, 20 broken copies, all caught, 2 s; own code), `FLUID-892.tsv` (a row a law).
 No search; what is READ was read in the record. Pairs: smallest; largest ℓ. 441, 459, 484, 746 hold. *Closed here: how a

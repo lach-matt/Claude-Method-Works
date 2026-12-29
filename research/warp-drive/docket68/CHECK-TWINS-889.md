@@ -1,4 +1,6 @@
 # Second reader on item 889: how two like universes form together, and how they part
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[2026-12-28.]* Read: `TWINS-889.md` (*own*), `TWINS-PRINT-889.md` (*print*). Script: `lemmas/check_twins_889.py` (k1 to
 k15, 15 broken copies, all caught; own code; k9, k13, k14 written after I opened theirs, the rest before). Theirs pass.
 **READ by me:** hep-th/0011098, hep-ph/0610119, hep-th/9910149, 1105.3728. *Rec*: opened in the record. Pairs: smallest;

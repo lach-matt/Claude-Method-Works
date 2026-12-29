@@ -1,4 +1,6 @@
 # The early works: the corridor as one object, a wormhole, a black hole and a white hole at once (item 726)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 726: go back to the early works "where we identified our corridor as a wormhole/blackhole/whitehole as a singular
 object". Script: `lemmas/early_object.py`, a second hand that imports nothing from the record. Labels: exact, computed,

@@ -1,4 +1,6 @@
 # New wording for three rows: B4a, B5a and B6 (item 700)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 M, 700: "Yes, and its time for a full map update section by section...", to the board's question whether to draft new
 wording for the three rows that don't hold as worded.

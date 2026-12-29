@@ -1,4 +1,7 @@
 # Do the corridors run along the bulk's edge, and only look as if they went through? (item 806)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-EDGE-806.md`; its corrections are worked in and marked G.]* Script:
 `edge_806.py` (G1 to G12, 12 mutants, all caught, 1 s; own code). Four searches, no paper could be opened: print is a
 search's *extract* or READ in the record. Labels as in the record; pairs: smallest and largest ℓ. 746, 441 hold. *Closed

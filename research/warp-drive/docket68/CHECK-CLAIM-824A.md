@@ -1,4 +1,7 @@
 # CHECK-CLAIM-824A: second reader of CLAIM-824.md, forms 1, 2, 4, 5 and the words for the record
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
+never changes, it means all motion at once, with no before and after. Where it says rest state, or quiet of the bulk,
+it means the lowest state: the least motion, and never none.]*
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_claim_824a.py` (N1 to N18, 18 wrong versions,
 all caught, 3 s; own code, own roads). Theirs runs: 26 of 26, 26 caught. 4 searches, 4 works opened. Pairs: smallest,
 largest ℓ. 746, 441, 484 hold. *How a side reads its share: closed here.* **Words.** *Trace*: the sum that tells rest

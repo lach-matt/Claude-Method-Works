@@ -1,4 +1,6 @@
 # What the heavy field says about two planes meeting and rejoining (item 742, field)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 Script: `field_742.py` (12 checks, a mutant each, all caught; 6 s). Longer runs are in `field_742.json`, each with the
 command that made it (all under 32 s). Own code. No literature searched. Labels: exact, computed, estimate, READ,

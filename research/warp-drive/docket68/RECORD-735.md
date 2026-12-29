@@ -1,4 +1,6 @@
 # What the record already says about how long the wormhole lasts (item 735, a ledger)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 A ledger of rulings and results. It decides nothing. On the day a script (not kept) found every “...” word for word in
 its own item, row or file, and every figure of section 2 at the line given. Lines move when notes are added, so look

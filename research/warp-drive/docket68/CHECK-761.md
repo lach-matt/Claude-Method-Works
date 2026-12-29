@@ -1,4 +1,6 @@
 # Second reader on nine open-item lots of 761 (sharing, cells, copy, light, charges, opening, fields, law, walls)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *[Handed in 2026-12-27; the changes of section 6 were made in the nine lots the same day.]*
 

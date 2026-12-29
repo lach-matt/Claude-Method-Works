@@ -1,4 +1,6 @@
 # Second reader of CELLS36-856.md (item 856, brief E)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[2026-12-28.]* Script: `lemmas/check_cells36_856.py` (k1 to k20, own code, 14 broken copies, all caught, 3 s). The
 page's 35 checks run clean. 441, 484, 746 hold; nothing is absorbed. *The 96*: the bulk's mirrors and swaps
 (`COPIES-667.md`, 1).

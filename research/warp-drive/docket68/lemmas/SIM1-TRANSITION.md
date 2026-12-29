@@ -1,4 +1,6 @@
 # B4d simulation, phase 1: a transition in one spacetime, as the board reads it (computed, READ and deduced; verified once; not seated; 2026-10-08)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "(… not verified; not seated …)". The instrument is `sim1_transition.py`, selftest 8/8, about 1 minute.
 The heavy runs are banked in `sim1_bank.json` (about 45 minutes to regenerate). An independent fourth-order code's

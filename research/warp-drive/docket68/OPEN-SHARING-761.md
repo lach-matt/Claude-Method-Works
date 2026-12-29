@@ -1,4 +1,6 @@
 # Item 761, lot "sharing": the coin's far side, and the sharing (13 open items)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
+it means the lowest state: the least motion, and never none.]*
 
 *[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): lanes between two skies, the hold on the
 planes, the clocks, two questions that were ruled.]*

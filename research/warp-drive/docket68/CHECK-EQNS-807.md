@@ -1,4 +1,6 @@
 # CHECK-EQNS-807: second reader of `EQNS-807.md` (items 807 to 814)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_eqns_807.py` (K1 to K11, 11 mutants, all caught, 4 s each; own code). Three
 searches. 746, 441 hold. Pairs: smallest, largest ℓ. *Leak* g = V_P/V_n. *Still*: what still things read. *Edge*: λ =
 (2/3)(1/k² − 1). *Shared beat*: the still bulk's one time. *Wave's clock*: at their plane, by it gravity's wave has c.

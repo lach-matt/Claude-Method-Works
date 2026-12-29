@@ -1,4 +1,7 @@
 # The second reader on ENERGY-785 and OPEN-SHARED-784 (items 784 to 789)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
+bulk, it means one arrangement held fixed for the sum. Where it says rest state, or quiet of the bulk, it means the
+lowest state: the least motion, and never none.]*
 Script: `lemmas/check_open3_784.py` (A1 to A14, 14 mutants, all caught, 11 s; own code). Labels as in the record;
 nothing is ruled out (746); no ruling is a proof (441). Pairs: smallest and largest ℓ. *E*: the README's energy. *Tube*:
 the neck.

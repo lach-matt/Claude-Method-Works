@@ -1,4 +1,7 @@
 # The second reader on "the 36 are the method": sharing, ways, print (item 902)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
+bulk, it means one arrangement held fixed for the sum. Where it says rest state, or quiet of the bulk, it means the
+lowest state: the least motion, and never none.]*
 Script: `lemmas/check_share_ways_902.py` (own code; c1 to c20; 20 broken copies, all caught; 1 s; `--words` tries
 section 6). S: `SHARE36-902.md`; W: `WAYS36-902.md`; P: `PRINT36-902.md`; also used: `EMPTY36-902.md`, a sister's.
 **READ**: opened by me, in passages. 441, 459, 746 hold. Pairs: smallest; largest ℓ. **Words** as there. **The sets.**

@@ -1,4 +1,6 @@
 # Second reader of the two pages on the 36 cells, and what switches gravity's sixteen on (item 857)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[2026-12-28. No second reader of its own.]* Script: `lemmas/check_cells_857.py` (own code; k1 to k37; 25 broken copies,
 all caught; 3 s, 9 s). Both helpers' own checks run clean. **CH**: `CELLS-CHATS-857.md`. **BK**: `CELLS-BOOKS-857.md`.
 [182:265]: chat "52", message 265; 764: "transitions"; 35d: "indexing without prediction". Bold in quotes is mine.

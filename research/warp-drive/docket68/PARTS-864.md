@@ -1,4 +1,6 @@
 # Gravity's 36 parts, one by one, through the 81 regions, the rulers and the trip (items 864, 865)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-PARTS-864.md`; its corrections are worked in and marked P2.]*
 Script: `lemmas/parts_864.py` (own code; p1 to p41; 27 broken copies, all caught), with `PARTS-864.tsv` and
 `lemmas/data/parts_864.json`. Shape: 638's, at rest. Pairs: smallest; largest ℓ. 441, 484, 746 hold. **Words.** *Part*:

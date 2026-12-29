@@ -1,4 +1,6 @@
 # A README that can be in any position, and reading a body with what leaks (items 711 and 712)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
+never changes, it means all motion at once, with no before and after.]*
 
 M, 711: "Lets keep both versions for now and keep working this out because a superposition README is not a 4D object in
 motion, it is a 4D that can be un any position of motion until it is realize in position n" M, 712, quoting the board's

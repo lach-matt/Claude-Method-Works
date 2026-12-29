@@ -1,4 +1,6 @@
 # The skeptic on item 753
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *[The board: points 1 and 3 to 13 are carried into the page, and what is said there about 752. Point 2 in part: G is a
 share and not a height, and the page says so now. But "since 654 the leak is the separate field's, and gravity's own is

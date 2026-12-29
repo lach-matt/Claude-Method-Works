@@ -1,4 +1,6 @@
 # The README's rest energy goes over: what that is, and what it asks for (items 785 to 787)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *[A helper's page, 2026-12-27. Second reader: `CHECK-OPEN3-784.md`; its corrections are worked in and marked C3.]*
 Script: `lemmas/energy_785.py` (B1 to B16, 16 mutants, all caught, 2 s; own code). Places in the record that lean on

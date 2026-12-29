@@ -1,4 +1,6 @@
 # A crossing of thick walls, checked (item 757, on 753 and 754)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 A second reader sent a crossing test and then a point about the far end. Script: `lemmas/cross_757.py` (X1 to X15, 15
 mutants, all caught, 11 s), all by our own derivation. Labels: exact, computed, estimate, READ, recalled, deduced,

@@ -1,4 +1,6 @@
 # What sits in the valleys between two summits of the bulk? (item 857, 1)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-VALLEY-857.md`; its corrections are worked in and marked Y2.]*
 Script: `lemmas/valley_857.py` (v1 to v17, own code, 17 broken copies, all caught, 3 s). No search. 441, 484, 746 hold.
 Pairs: smallest; largest ℓ. *How a share is found or read, coupled sides: closed here.* **Words.** *Depth factor*: 1 at

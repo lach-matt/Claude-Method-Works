@@ -1,4 +1,6 @@
 # Phonons: what we have, and what the data can bring (item 704)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
+it means the lowest state: the least motion, and never none.]*
 
 M, 704: "Have we looked at phonons within our work, and if not what can that data bring to the table?"
 Instrument: `phonons_704.py` (17 checks, 5 mutants killed). Nothing in the repository was changed.

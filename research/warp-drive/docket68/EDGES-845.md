@@ -1,4 +1,6 @@
 # The bulk's map out to its two edges: every universe it can hold, its axes, and in what way it is stable (845 to 851)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-EDGES-845.md`; its corrections are worked in and marked E2.]*
 Script: `lemmas/edges_845.py` (e1 to e20, own code, 21 broken copies, all caught, 2 s). Tables: `EDGES-845.tsv` (a
 column for each axis), `EDGES-845-STABLE.tsv`. Pairs: smallest; largest ℓ. 441, 484, 746 hold; no sum goes past the

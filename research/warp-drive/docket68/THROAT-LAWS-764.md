@@ -1,4 +1,6 @@
 # The throat's laws as one statement, and what is missing (item 764)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *[A helper's page, 2026-12-27. One hand; nobody has read it a second time. Its files are in `throat-laws-2026-12-27/`.]*
 

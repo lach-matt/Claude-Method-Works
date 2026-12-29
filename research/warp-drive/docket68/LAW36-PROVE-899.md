@@ -1,4 +1,6 @@
 # The law that joins all 36 to all 36, as theorems (item 899)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LAW36-899.md`; its corrections are worked in and marked Q2.]*
 Files: `lemmas/Law36.lean` (Lean 4.33, core only, 21 s; nothing left open; axioms: propext, Classical.choice,
 Quot.sound; five controls inside; of eight broken copies seven refused, one not through in 59 s),

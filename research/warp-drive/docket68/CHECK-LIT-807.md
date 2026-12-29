@@ -1,4 +1,6 @@
 # CHECK-LIT-807: second reader of `LIT-807.md` (items 807 to 813)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_lit_807.py` (k1 to k15, 15 mutants, all caught, 6 s each; own code). Sixteen
 papers opened by number, in passages: the brief's twelve and four new: **N1** = 0712.1136, **N2** = 0901.4347, **N3** =
 0706.2050, **N4** = 0812.1940. *Not opened:* the page's other papers, so R37's "below 1e-5" and "λ ≲ 0.1" stand

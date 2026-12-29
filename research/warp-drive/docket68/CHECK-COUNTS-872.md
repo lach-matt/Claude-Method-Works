@@ -1,4 +1,6 @@
 # The second reader on REGIONS-872 and CELLS-872 (item 872)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 Script: `lemmas/check_counts_872.py` (k1 to k18, own code; 18 broken copies, all caught; 2 s). Exact wordings:
 `CHECK-WORDS-872.tsv` (39, each old one checked to stand once). R is REGIONS-872, C is CELLS-872, W is WORDS-872.tsv, as
 of 16:10. Pairs: smallest; largest ℓ. 441, 746 hold. My numbers came first, but for what is inside.

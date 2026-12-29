@@ -1,4 +1,8 @@
 # The Warp Theorem (M-RULINGS items 150, 151; one statement built from the pieces; not verified; not seated; 2026-10-07)
+*[Item 908: the bulk is all motion at once and never at rest. In the notes headed "Where it stood", in the items'
+records and in the History, still, static, quiet or at rest of the bulk means one arrangement held fixed for the sum;
+of the whole it means all motion at once, with no before and after; rest state and quiet state mean the lowest state,
+the least motion, and never none.]*
 
 *Current statement and register: item 331, 2026-10-12 (the first five sections). The rest of the head is the
 register as it stood at item 247, kept as the record.*
@@ -96,8 +100,8 @@ far apart the planes are and how many lines hold it count too. The words are M's
   - **Its horizon is not extremal.** Surface gravity is c²/r_h at the small end and 1/(4M) at the large (251, 271).
     Our face damps every disturbance (`bulk/stability.py` S6): Wall E's scalar wave, and every gravitational
     perturbation, the metric included, at both ends (`face_grav.py`: O3gs, O3g; item 542).
-  - The static bulk, its horizon and the passage are regular and complete. The hole's interior singularity is off the
-    passage (259; `o1c_oneway.py`, verified at item 337).
+  - The bulk next to the hole, held fixed for the sum, its horizon and the passage are regular and complete. The
+    hole's interior singularity is off the passage (259; `o1c_oneway.py`, verified at item 337).
   - The two faces have equal mass: the mass function is kept across the bounce by unitarity with time-reversal symmetry
     (273 (a), 183, 386; `bounce_qm` Q6, `bounce_close` C3). *[Corrected at 542 (D3): it read "on one onset curvature
     for both sectors of the transition (415's P1–P4; `transition5r.py` R5)", superseded at 537.]*
@@ -132,9 +136,9 @@ far apart the planes are and how many lines hold it count too. The words are M's
   - **The bulk's law is Einstein's exactly; the Gauss–Bonnet coupling is zero.** C9 is verified (332), under
     M-ONE-LIGHT-CONE (328). Relativity holds for everything that can exist (324).
   - No bulk is ever empty (320).
-  - Between our four directions and the outside four, gravity has sixteen parts. At rest they are nought. What switches
-    one on is what crosses there: energy, or a push. *[Item 862: put in at M's word, as worded. By 753's law, exact;
-    gravity's own energy isn't counted in it. Which of the sixteen is on at each step of the trip, and how strongly:
+  - Between our four directions and the outside four, gravity has sixteen parts. None is ever quite nought: where nothing
+    crosses, each only trembles about it. What switches one on is what crosses there: energy, or a push. *[Item 862:
+    put in at M's word, reworded at M's word (915). By 753's law, exact; gravity's own energy isn't counted in it. Which of the sixteen is on at each step of the trip, and how strongly:
     `CHECK-CELLS-857.md`, 6.]*
   - Position n has a plane of its own, which need not lie on ours (684). *[Until 701 this read "Our plane and position
     2's coincide everywhere (275)". M's 684 took that back.]*
@@ -225,14 +229,14 @@ open questions, the bulk's map out to its edges).**
 - **What the sharing does to the way (873, the first of the eleven questions).** Your 833 answers it, and the sums
   agree: the README's energy makes the hole, and entangling the two positions makes that hole the corridor between
   them. Full sharing holds its size and keeps it whole, and not the far edge open. It rests on a rule shown only for
-  another kind of bulk. Whether the corridor is there at once when all is shared, or by a chance that grows until it
-  is sure, is open (`SHARE-873.md`, `PRINT-873.md`, `CHECK-SHARE-873.md`).
+  another kind of bulk. By our sum (907) the corridor is there at once when the last bit or two is shared, if the
+  sharing is made in steps of a few bits; what makes it is open (`SHARE-873.md`, `PRINT-873.md`, `CHECK-SHARE-873.md`).
 - **Position n is realized here (859 to 861).** No distance has to be crossed first (126, 127). You name the law: the
   one that describes a superposition. The hole's glow is no witness to it, for it is part of the corridor. First sums,
   to be worked when we go through the questions (858).
 - **The chain as one statement (829).** Sixteen steps, 87 joints: 60 hold, none clashes, 27 are open. Only 11 of the 60
-  rest on an amount that has been worked. Each step waits for all that it needs. With 23 things that nobody has, and
-  two amounts that nobody has measured, the trip gets to its end; three of the 23 only make an amount right. Six other
+  rest on an amount that has been worked. Each step waits for all that it needs. With 23 things that nothing known gives,
+  and two amounts that no data settle yet, the trip gets to its end; three of the 23 only make an amount right. Six other
   languages agree at every joint (`LANGUAGES-829.md`, `CHECK-THIRD-829.md`). The five other shapes clash at 2 to 6
   joints (`STATEMENT-829.md`). What is open is eleven questions, in the order of the trip (`QUESTIONS-828.md`).
 - **The bulk's map (838 to 840, 845 to 848, 851, 852, 856).** Out to its two edges. Summit or slope is one scale, how
@@ -267,7 +271,7 @@ open questions, the bulk's map out to its edges).**
 - **Each of the 36 for itself (864, 868).** The table's: 25 are orbits that light's kind of pull doesn't make, so they
   have no number and no trace (exact); the ten real ones and helium's go with light's strength and magnetism's lines.
   Strong lines open no shut place, they change who comes next. Gravity's: ten measured, one limited, 25 from the shape;
-  eight on at rest, 28 nought until something crosses (`CELLS-864.md`, `PARTS-864.md` and their checks).
+  eight always on, 28 nought until something crosses (`CELLS-864.md`, `PARTS-864.md` and their checks).
 - **Why it is the neutron that asks (866).** Neither field that leaks counts neutrons. The weak force does, and z(n)
   needn't lose it: where all three neutrinos weigh over some 33 MeV every neutron that the strong force holds stays
   (computed by two hands). How heavy they are is a ruler that the map lacks. By 843 the bulk's fields are one for all,
@@ -290,11 +294,12 @@ open questions, the bulk's map out to its edges).**
   `CHECK-879.md`).
 - **c(n) as the other half of our line (880, 881).** The idea that all electrons are one line has a missing half, and
   c(n) can hold it. What never breaks is the count of heavy particles less light ones; if it is kept and the start had
-  none, c(n) matches that one number and needn't match anything else. Nobody can show that a half is missing, nor what
+  none, c(n) matches that one number and needn't match anything else. We can't show that a half is missing, nor what
   sorted it, and as full as we are it can't have lain beside us ever since (`OTHERHALF-881.md`, `PRINT-881.md`,
   `CHECK-881.md`).
 - **Where the missing half could be (882).** The cypher program can't say where. Asked what could carry it, it names
-  the neutrino's other hand, which nobody has seen; that is a hint. If the count of matter has a light of its own, its
+  the neutrino's other hand, which none of the
+  searches we read has found (888); that is a hint. If the count of matter has a light of its own, its
   sums ask for that hand too (exact). It is the same missing piece that z(n), a(n) and c(n) asked for (866, 869, 876,
   881). If that light keeps to our plane the half is at home; if it runs in a closed bulk, c(n) can be it, beside nine
   other places (`MISSING-882.md`, `CHECK-MISSING-882.md`).
@@ -6367,7 +6372,7 @@ three grounds (M-WORDS-729).]* *[And at item 733, three sentences in QB's ground
 | H | H2txs between universes position 2's horizon holds the README at its own bit area, at the small end | proved | M1s M1P2xs | copy_p2 C1 (240): position 2's horizon at its own bit area; at the small end the construction's single chart (c7_oneway V12 (Q3)); M1P2xs for the size only, and not for how long the face lasts (RELEASE-ROWS-725); the size only: whether a position n with another push is at this hole's far end is open (728) |
 | H | H2tx between universes position 2's horizon holds the README at its own bit area, at the large end | proved | M1P2x | copy_p2 C1 at its own bit area, capacity N in every position 2 (m1p2x_large Y8), on M1P2x; M1P2x for the size only, and not for how long the face lasts (RELEASE-ROWS-725); the size only: whether a position n with another push is at this hole's far end is open (728) |
 | O | O1a the README's passage is one way in every aspect, 1 -> 2: the one object -- our black-hole face, 273's quantum bounce (the reflection unitarity forces at r = 0, bounce_qm; its effective geometry transition5q's transition surface), position 2's white-hole face | proved on qb and rl | QB FACE2s FACE2 RL | M's 270, 276 (of the README's passage only, 671), 277; c1_oneway (verified 304); the bounce QB's reflection at r = 0; position 2's face FACE2s and FACE2 -- on QB; that position n's face lasts as long as the release RL's (726) |
-| O | O1bs no curvature singularity on the passage at the small end, in the shape the bounce's mean values draw | proved on qb | M1s QB | o1c_oneway (verified 337): the static bulk, horizon and faces regular; the bounce's curvature bounded (QB) -- on QB |
+| O | O1bs no curvature singularity on the passage at the small end, in the shape the bounce's mean values draw | proved on qb | M1s QB | o1c_oneway (verified 337): the bulk next to the hole, held fixed for the sum, its horizon and faces regular; the bounce's curvature bounded (QB) -- on QB |
 | O | O1cs every causal route of the passage complete at the small end | proved on qb | M1s QB | o1c_oneway Z1-Z8 (verified 337): every causal geodesic through the open interiors complete, the faces' generators ending at the closing -- on QB |
 | O | O1b no curvature singularity on the passage at the large end, in the shape the bounce's mean values draw | proved on qb | M1 QB | focusing_parts F1-F6: curvature finite before the bounce along every part; the core QB's -- on QB |
 | O | O1c every causal route of the passage complete at the large end | proved on qb | M1 QB | focusing_parts F1-F3 on the four-dimensional stretch, the transition and the core QB's; position 2's side by time symmetry -- on QB |
@@ -6407,7 +6412,7 @@ three grounds (M-WORDS-729).]* *[And at item 733, three sentences in QB's ground
 | B | B8 the bulk's law is Einstein's exactly: the Gauss-Bonnet coupling is zero | computed-theorized | -- | RULED-PROOF.md section 3: gb_cone C2-C5, a Gauss-Bonnet term puts one of gravity's fronts off the light cone whichever its sign; gb_alpha B2-B3 -- theorized: one light cone in the bulk too, M's 328 |
 | B | B9 any empty five-dimensional shape, set at every depth of 638's three walls, solves the classical law of the 8D bulk, the depth ell taken as endless; its action and its area are the five-dimensional ones times one number, (2/15) a^3; a still hole's surface gravity is the same at every depth; how the hole ends along the walls is not covered | proved | -- | corridor_exact8 L1-L4, exact; M's shape of 638; the far end, ell's real size and matter left out |
 | B | B10 a law exists in which each cell has its own push, held by a four-index field; at a fixed push it is 659's.  For flat planes and thin walls, classical, and finely tuned; whole steps aren't in it | proved | -- | push_law L1-L8, two_gravities T1, exact; hep-th/0007044; flat planes, thin walls, classical, finely tuned; whole steps left out |
-| B | B7 formation: before the opening the positions are joined with no horizons: through the bulk within one universe, by entanglement between universes (686, 689) | computed-theorized | -- | RULED-PROOF.md section 1: b7_geometry G1-G5 within one universe (282 (2)); b7_join J1-J4 between universes, where the join needs no horizon (exact) and the bulk's quiet states share across one (exact; READ) -- theorized: that ours is in such a state, M's 686 |
+| B | B7 formation: before the opening the positions are joined with no horizons: through the bulk within one universe, by entanglement between universes (686, 689) | computed-theorized | -- | RULED-PROOF.md section 1: b7_geometry G1-G5 within one universe (282 (2)); b7_join J1-J4 between universes, where the join needs no horizon (exact) and the bulk at its least motion shares across one (exact; READ) -- theorized: that ours is in such a state, M's 686 |
 | I | I1 the passage is N bits of entanglement | computed-theorized | -- | RULED-PROOF.md section 2: axioms and i2_capacity I2a with H1 for the most the throat can share; whole_write W1 for the N bits it does share -- theorized: that what falls in is shared beforehand (137, 100, 140, 689).  With light alone, and the hole at the README's size, the bits that have to be shared beforehand are as many as the glow's, 1.9 to 4.0 N, and not N (734) |
 | I | I2 the README's N bits within the capacity bound as READ | proved | -- | i2_capacity: within the capacity bound (READ); no signal faster than light (relativity U5) |
 | I | I3s our universe's information over the hole's life at the small end: after the write the face's fine-grained entropy never exceeds its area's, the information leaving in its radiation; the island inside our face a scrambling time back, on the classical interior; nothing crossing; the end holding at most its own 176 bits, its charge out before it (694) (i3_info) | computed-theorized | CLOSEs MB | i3_info I0-I8: the Page curve after the release, the extremal surface inside the horizon on the classical interior, the end at 176 bits once every charge is out, as each must be for the hole to close (MB, Part 4); by count alone the information has to be leaving from the release on, or from a pure start by 0.526 of the life without a charge and by 0.418 with a body's 15,500 charges, kept in to near the end (694's estimate; i3_free F3, F5) -- theorized, the island formula (Penington, READ); contested both ways with a massless graviton (for: Krishnan, Antonini et al.; against: Geng et al.; READ 629), unitarity common to both; I3-PROOF.md |
@@ -6439,7 +6444,7 @@ three grounds (M-WORDS-729).]* *[And at item 733, three sentences in QB's ground
 | N | FARs a far boundary at the small end: on our plane's two-sided bulk, a far surface enclosing the README's hole, strictly untrapped at every ell through the write, the arrival and the hole's life | proved | -- | far_small F0-F11 (347-355; verified 355): every far surface at least as deep as it is wide strictly untrapped at every ell; so on both sides of our plane, ell the same on each (684, 694) |
 | N | FAR a far boundary at the large end: on our plane's two-sided bulk with the record's four-dimensional hole, a far surface enclosing it, strictly untrapped at every ell | proved | -- | far_large L0-L11 (350-355; verified 355) with Garriga and Tanaka's far field (READ): a deep enough far surface strictly untrapped at every ell, so on both sides of our plane, ell the same on each (684, 694) |
 | N | WRITEs the bulk held through the whole write at the small end, its least time with the face at its size the balance write, for the example README 2.1e15 to 2.7e15 clocks of r_h/c with light alone, nothing with rest mass travelling (386, 491, 680), where every kind of particle together would take 8.63e14 clocks of r_h/c (the energy's delivery 9.49 clocks, 437); taking as given that the light is sent from all sides to one point, even to 1 part in 100, where it also holds the hole once its swings are calmed (720) | proved on mb | MB | write_cypher W5; write_massless W3: the balance write with light alone, 2.1e15 clocks at the example from a bath of light and 2.7e15 with nothing bounced off, never under 6.9e14 for any carrier (8.63e14 by passage_est Q4 with every kind), less with a charge by an estimate (W5), the face at its size in the mean; held on our plane by its magnetic charge, MB's (705); the aim MOUTH-720.md section 6: light so sent holds the hole (mouth_light, mouth_held, mouth_lines), by itself with its charges, its swings to be calmed where it has none; how to focus it so finely is taken as given; our face's, position n's being FACE2s's, FACE2's and RL's (726) |
-| N | WRITE the static bulk held through the whole write at the large end, its least time with the face at its size the balance write, 3 N ln2/(32 pi alpha) clocks of GM/c^3 (the energy's delivery 28.48 clocks) | proved on like sides | -- | write_large X1-X3: the large brane hole static (Figueras and Wiseman, READ); the balance write 3 N ln2/(32 pi alpha) clocks of GM/c^3; on like sides (684, 694), still to derive (705); our face's, position n's being FACE2s's, FACE2's and RL's (726) |
+| N | WRITE the hole keeps its size, and the bulk next to it its shape, through the whole write at the large end, its least time with the face at its size the balance write, 3 N ln2/(32 pi alpha) clocks of GM/c^3 (the energy's delivery 28.48 clocks) | proved on like sides | -- | write_large X1-X3: the large brane hole static (Figueras and Wiseman, READ); the balance write 3 N ln2/(32 pi alpha) clocks of GM/c^3; on like sides (684, 694), still to derive (705); our face's, position n's being FACE2s's, FACE2's and RL's (726) |
 | N | ARRIVALs the arrival at the small end: E(N) forms our face as it arrives, all at once; the README's bits follow over the write (passage_est), their rebuild at position 2 R5's and E3's; taking as given that the energy closes in within about r_h of the point the writing light is sent to, and that the hole starts almost at rest there (720) | proved on mb | MB | arrival_small V0-V14 (verified 348): E(N) forms our face as it arrives, all at once; the bits over the write (passage_est); held on our plane by its magnetic charge, MB's (705); the aim MOUTH-720.md section 6: the hole has to start slower against the light's point than 2e-6 m/s at the smallest ell, or 5e-5 m/s with its charges (mouth_light A12); taken as given, and at the smallest ell the opening's own grain is already too coarse, by about 2 (estimate) |
 | N | ARRIVAL the arrival at the large end: the README's E forms the corridor at the opening, its bits following over the write; the rebuild inside the reconstructible region R5's (198, M's guess; 437 (3); 443 (1)) | proved | -- | arrival_large on M's rulings (384): the README's E forms the corridor at the opening, its bits following over the write |
 | N | G0s the static corridor at the small end is unique, order by order in r_h/ell: Tangherlini's static perturbations of every type and degree l >= 2 have no zero mode regular at the horizon and decaying outward; l = 0 is the mass, fixed by N, and l = 1 normal to the plane the position (g0_small) | proved | -- | g0_small Z0-Z6: positive master potentials, no static zero mode at l >= 2; below l = 2 the mass and rotations; every order fixed (Karasik et al., READ) |

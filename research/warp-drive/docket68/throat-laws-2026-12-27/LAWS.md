@@ -1,4 +1,6 @@
 # The laws of the throat, as one statement (item 764)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 Written by `laws_page.py`; don't edit by hand. *Wherever* a law's needs hold, what it gives follows.
 "Asks for" is a bill: the thing has to be there, and the law doesn't bring it. **[R]** marks the board's

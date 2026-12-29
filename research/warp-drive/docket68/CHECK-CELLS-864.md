@@ -1,4 +1,6 @@
 # CHECK-CELLS-864: second reader of `CELLS-864.md` (each of the table's 36 gaps, in every universe; 864, 865, 868)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_cells_864.py` (own code; c1 to c19; 11 broken
 copies, all caught; 40 s; `--slider` for a picture). Theirs runs clean. READ: opened here; READ*: a search's extract.
 **Verdict.** *Nearly every number stands, and so do the 25, the ten and the one.* **The main claim stands for the

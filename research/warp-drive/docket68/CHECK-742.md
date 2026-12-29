@@ -1,4 +1,6 @@
 # The second hand on item 742
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 Three parts, each by its own route and its own code, on the pages behind `PLANES-MEET-742.md`: A, the planes
 (`MEET-742.md`); B, the bounce or the one face (`WHICH-742.md`); C, round and smooth, and the field (`ROUND-742.md`,

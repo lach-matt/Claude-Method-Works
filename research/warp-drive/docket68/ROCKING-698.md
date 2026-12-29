@@ -1,4 +1,6 @@
 # Does a large hole stay on our plane? (item 698)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
+never changes, it means all motion at once, with no before and after.]*
 
 M, 698: "Yes please", to the board's question whether to work on O3 next, the last row that needs an argument. O3 says
 that the corridor survives its hold at the large end, whatever disturbs it.

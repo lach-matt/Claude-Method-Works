@@ -1,4 +1,6 @@
 # The two-plane balance in a bulk that carries the corridor (item 181; models A, B, C; computed and deduced; each model re-derived by a separate checker, then verified once, findings applied; not seated; 2026-10-09)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "The two-plane balance … (findings applied; not seated)". The scripts and outputs of the workflow
 `k-equality-bulk-balance` are archived in `lemmas/kequality_scratch/`. They are scratch instruments, reproduced by

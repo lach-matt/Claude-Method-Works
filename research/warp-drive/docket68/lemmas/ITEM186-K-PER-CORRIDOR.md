@@ -1,4 +1,6 @@
 # Item 186: k for each corridor — what it solves, what it costs, and item 187's two answers left to the math (the board's assessment under 149; computed, READ and deduced; six tasks, each re-derived by a separate AI checker session in this project, checker corrections applied; verified once, findings applied; not seated; 2026-10-09)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum.]*
 
 *First headed* "Item 186: k for each corridor … (checker corrections applied; not verified as a note; not seated)".
 The evidence is six scratch tasks in three parts (equalities: the 5D count, the extremal bulk with Maldacena–Milekhin,

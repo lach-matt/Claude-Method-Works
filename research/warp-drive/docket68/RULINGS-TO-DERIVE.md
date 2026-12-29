@@ -1,4 +1,7 @@
 # Rulings to be derived from the model later (started at item 670)
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
+the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
+changes, it means all motion at once, with no before and after.]*
 
 M, 670: "keep in mind that at some point we will have to revisit all of my rulings that set our model and weren't
 proven by the math to derive them from the over all model."
