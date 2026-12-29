@@ -158,7 +158,8 @@ h1, h2, h3, h4 { margin: 0; }
 /* a header control that is a link (Papers, whose address is the papers' plain list), set as the buttons beside it */
 a.ghost { display: inline-flex; align-items: center; text-decoration: none; }
 #btn-theme { font-size: 14px; }
-.pick select { border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); color: var(--ink); padding: 6px 8px; font-size: 12.5px; min-height: 32px; max-width: 220px; }
+/* one width from the first paint: the indexes' names arrive after the page, and a list that grew to fit them moved everything below it */
+.pick select { width: 215px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); color: var(--ink); padding: 6px 8px; font-size: 12.5px; min-height: 32px; max-width: 220px; }
 .pick select[hidden] { display: none; }
 /* the particle indexes: a member as a chip, a plate's neighbours, the dialog's open link */
 .pchips { display: flex; flex-wrap: wrap; gap: 4px; max-height: 260px; overflow: auto; padding: 2px; }
@@ -197,7 +198,7 @@ a.ghost { display: inline-flex; align-items: center; text-decoration: none; }
   display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap;
   padding: 6px 24px; border-bottom: 1px solid var(--line); background: var(--surface); font-size: 12.5px;
 }
-#crumbs { display: flex; flex-wrap: wrap; gap: 2px; align-items: center; min-width: 0; }
+#crumbs { display: flex; flex-wrap: wrap; gap: 2px; align-items: center; min-width: 0; min-height: 28px; }   /* its row stands before the path is written */
 #crumbs button { border: 0; background: transparent; color: var(--muted); padding: 4px 6px; border-radius: 3px; min-height: 28px; font-size: 12.5px; }
 #crumbs button:hover { color: var(--ink); background: var(--surface-2); }
 #crumbs button.is-current { color: var(--ink); font-weight: 500; }
@@ -220,6 +221,8 @@ a.ghost { display: inline-flex; align-items: center; text-decoration: none; }
 .legend-title { color: var(--muted); font-size: 11.5px; font-weight: 500; margin-bottom: 4px; border: 0; background: transparent; padding: 2px 0; display: block; width: 100%; text-align: left; }
 .legend-head { display: flex; align-items: center; gap: 6px; }
 .legend-close { min-height: 24px; padding: 0 6px; font-size: 13px; line-height: 1; flex: 0 0 auto; }
+/* until the plate is written it holds a screen's height, so that writing it pushes nothing a reader sees */
+#inspector-body:empty { min-height: 100vh; }
 #legend.is-collapsed .legend-close { display: none; }
 .legend-title::before { content: "▾ "; color: var(--faint); }
 #legend.is-collapsed .legend-title::before { content: "▸ "; }
@@ -530,7 +533,9 @@ dialog.dlg-wide { width: min(1080px, calc(100vw - 24px)); }
 .paper-toc a { color: var(--ink); text-decoration: none; line-height: 1.3; }
 .paper-toc a:hover { color: var(--accent); }
 .paper-toc a.toc-3 { padding-left: 12px; color: var(--muted); }
-.paper { font-family: var(--font-display); font-size: 15px; line-height: 1.62; max-width: 72ch; }
+/* break-word: a web address or a number too long for the line is broken, where on a phone it pushed the page sideways;
+   break-word and not anywhere, so that no column of a table is made narrower by it */
+.paper { font-family: var(--font-display); font-size: 15px; line-height: 1.62; max-width: 72ch; overflow-wrap: break-word; }
 .paper h1 { font-size: 26px; line-height: 1.2; margin: 0 0 6px; font-weight: 600; }
 .paper h2 { font-size: 19px; margin: 26px 0 8px; font-weight: 600; border: 0; padding: 0; }
 .paper h3 { font-size: 16px; margin: 18px 0 6px; font-weight: 600; border: 0; padding: 0; font-family: var(--font-display); }

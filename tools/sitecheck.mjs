@@ -717,6 +717,39 @@ for (const vp of [DESK, PHONE]) scenario('pages', `the Warp page's light and dar
   ok('with scripting off it is light, and shows no button that would do nothing', off.bg.match(/[\d.]+/g).slice(0, 3).every((x) => x > 200) && off.button === 0, off);
 });
 
+// a web address or a number with no place to break pushed a paper's page sideways on a phone, and only with the web
+// fonts, which are not loaded here: at 320 px it does so in any face, so this is held there, on every page and paper
+const NARROW = { width: 320, height: 700 };
+const sideways = (sel) => { const b = sel ? document.querySelector(sel) : document.scrollingElement; return b.scrollWidth - b.clientWidth; };
+scenario('pages', 'every plain page at 320 px: no line pushes it sideways', async ({ open, ok }) => {
+  const p = await open(NARROW, false, { js: false }), wide = [];
+  const list = [...(await (await p.goto(B + 'sitemap.xml')).text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]).filter((u) => u !== B && !u.endsWith('.pdf'));
+  for (const u of list) { await p.goto(u, { waitUntil: 'load' }); const w = await p.evaluate(sideways, null); if (w > 1) wide.push([u.slice(B.length), w]); }
+  ok('all of them are looked at, and none is wider than the screen', list.length === 81 && !wide.length, { looked: list.length, wide });
+});
+// what is written late (the path, the list of indexes, the plate) must have its place kept from the first paint, or it
+// pushes down what a reader is already looking at; 0.1 is the most a search engine's page report calls good
+scenario('pages', 'the front page keeps still while it loads', async ({ open, ok, W }) => {
+  const moved = {};
+  for (const [name, vp] of [['phone', PHONE], ['desk', DESK]]) {
+    const p = await open(vp, vp === PHONE);
+    await p.addInitScript(() => { window.__moved = 0; new PerformanceObserver((l) => l.getEntries().forEach((e) => { window.__moved += e.value; })).observe({ type: 'layout-shift', buffered: true }); });
+    await p.goto(B); await p.waitForFunction(() => document.querySelectorAll('#index-pick option').length > 10); await W(p, 800);
+    moved[name] = await p.evaluate(() => +window.__moved.toFixed(3));
+  }
+  ok('nothing in view is pushed about, on a phone or a desk', moved.phone < 0.1 && moved.desk < 0.1, moved);
+});
+scenario('papers', 'every paper in the explorer at 320 px: no line pushes it sideways', async ({ open, ok, W }) => {
+  const p = await open(NARROW), wide = [], unread = []; await p.goto(B + '#paper=vaidya'); await W(p, 2500);
+  const list = await p.evaluate(() => window.__mi.papers.filter((x) => x.held !== false).map((x) => x.slug));
+  for (const u of [...list, 'vaidya/chapter-23', 'vaidya/chapter-46', 'vaidya/chapter-49', 'vaidya/chapter-55', 'vaidya/references']) {
+    await p.evaluate((h) => { location.hash = '#paper=' + h; }, u); await W(p, 900);
+    const w = await p.evaluate((sel) => { const a = document.querySelector('#paper-article'); return { at: location.hash, text: a ? a.textContent.length : 0, over: ((b) => b.scrollWidth - b.clientWidth)(document.querySelector(sel)) }; }, '#papers-body');
+    if (w.at !== '#paper=' + u || w.text < 1000) unread.push([u, w]); if (w.over > 1) wide.push([u, w.over]);
+  }
+  ok('all of them are looked at, and none is wider than its frame', list.length === 18 && !unread.length && !wide.length, { looked: list.length, unread, wide });
+});
+
 // the reader's edition as plain pages: its own page is the one a scholarly index reads; each chapter's page is a
 // page of its own with no bibliographic tag. Opened with scripting on, so a script error on either would be caught
 for (const vp of [DESK, PHONE]) scenario('pages', `the reader's edition as plain pages, its own and a chapter's, at ${vp.width} px`, async ({ open, ok, W }) => {

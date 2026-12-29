@@ -68,7 +68,7 @@ boot or element load and reports it on the console only, so console errors count
 the harness itself turns away from another host (the fonts). Each scenario has three minutes; one
 that stops responding is reported as failed and the run goes on.
 
-## What it checks — 48 scenarios, 309 checks
+## What it checks — 51 scenarios, 312 checks
 
 Each scenario runs in fresh browser contexts, closed when it ends, so one cannot leak into the next;
 a scenario that throws is reported as a failure and the run goes on.
@@ -186,6 +186,11 @@ as a `<figure>` with its caption and `alt` text, and the index paper's subtitle 
   and turns it dark, and it is still dark when opened again; the explorer has the same choice, each way,
   also when gone back to and in another tab; and with scripting off the page is light and shows no button.
   The map's own words are not checked, because they change between builds.
+  Every plain page the sitemap names is also opened 320 px wide, and every paper in the explorer (`papers`): no
+  line pushes it sideways. The width matters: a line that cannot break is wider in the web fonts, which are not
+  loaded here, and at 320 px it sticks out in any face. And the front page is timed as it loads, on a phone and
+  a desk: nothing in view is pushed about (a layout shift under 0.1). Both fail on the site as it stood before
+  2026-12-29.
 
 - **`caveats`** — the caveats as reviewed on 2026-10-17 (docs/CAVEATS.md). The root plate lists
   eleven, each with its state, and every repaired one prints what it read before. The Z > 108 caveat

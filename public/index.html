@@ -24,7 +24,7 @@
       <p id="site-subtitle">Every element on every axis of every index, each value carrying the status the data gives it.<span id="edition"></span></p>
     </div>
     <nav id="views" aria-label="Views">
-      <label id="index-pick-wrap" class="pick" title="Which index the explorer shows: the elements, or one of the particle indexes"><span class="visually-hidden">Index</span><select id="index-pick" hidden><option value="elements">Elements</option></select></label>
+      <label id="index-pick-wrap" class="pick" title="Which index the explorer shows: the elements, or one of the particle indexes"><span class="visually-hidden">Index</span><select id="index-pick"><option value="elements">Elements</option></select></label>
       <div class="seg" role="group" aria-label="Layout">
         <button type="button" id="layout-table" class="seg-btn is-on" data-layout="table" title="The drawn layout: period × group">Period × group</button>
         <button type="button" id="layout-table3d" class="seg-btn" data-layout="table3d" title="The drawn layout as a lattice: group across, period up, ℓ into the page, the blocks as layers; drag to rotate">Table (3D)</button>
@@ -65,8 +65,8 @@
     </div>
     <section id="canvas-wrap" aria-label="Zoomable index">
       <canvas id="canvas" aria-label="Zoomable index of the elements. With the canvas focused: Esc up one level, H the whole index, + and − zoom, arrow keys pan" role="img" tabindex="0"></canvas>
-      <div id="legend" aria-label="Key" data-color="grade">
-        <div class="legend-head"><button type="button" class="legend-title" id="legend-toggle" aria-expanded="true" aria-controls="legend-rows">Key</button><button type="button" class="ghost legend-close" id="legend-close" aria-label="Close the key" title="Close the key">✕</button></div>
+      <div id="legend" class="is-collapsed" aria-label="Key" data-color="grade">
+        <div class="legend-head"><button type="button" class="legend-title" id="legend-toggle" aria-expanded="false" aria-controls="legend-rows">Key</button><button type="button" class="ghost legend-close" id="legend-close" aria-label="Close the key" title="Close the key">✕</button></div>
         <div id="legend-rows">
         <div class="legend-seg" role="group" aria-label="Colour cells by">
           <button type="button" class="is-on" data-color="grade">grade</button>
