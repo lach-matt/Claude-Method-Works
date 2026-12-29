@@ -9,7 +9,9 @@ coupling over its stretch stiffness must be M/F = 1.0277 L (0.409 nm), laid agai
 don't turn at all, and the common bend is held as before. **An equal and opposite pair can't do it:** it makes no torque,
 and the turns stay. *One slanted winding is enough;* a second is free to choose.
 ## 0. What goes against it, first
-1. **Of us:** *I get 91.52 in 100, not 91.302,* from the inputs as given (3). I looked and didn't find why.
+1. **Of us:** *I get 91.52 in 100, not 91.302,* from the inputs as given (3). I looked and didn't find why. *[952:
+   found. My sheets carried the steady current themselves; theirs leave it behind them. With that two hands get
+   91.302.]*
 2. **Of both:** the torque isn't gone. The ends still have to hand 1334 N m and 3.26 TN from the walls to the filling.
    Not worked.
 3. *A wound filling in a soft rest is easier to shear,* so it asks a bit more of its ties: 20.7 for 20 (rest ten times

@@ -79,7 +79,8 @@ don't show in the pull, so our limits on ℓ stand.
 - *Stuff where the walls cross* isn't in their class. Pinned there it pulls 0.3 to 0.6 of 2a²/r² more (r from ℓ to 10
   ℓ, a = 0.03 ℓ); some 1e-39 at 25 µm for us (estimate). *Open,* as they say: how walls and plane bend back.
 - **M's words of 874: met, as far as the entry tells.** Four endless directions, closed shapes as comparison only, Φ as
-  extra, 0.667 nm as an example. It is silent on the smoothed Ω and the bulk's fields. I haven't seen the paper.
+  extra, 0.667 nm as an example. It is silent on the smoothed Ω and the bulk's fields. I haven't seen the paper. *[952:
+  seen since. It takes 638's thin shape as its bulk, and the smoothed one as a comparison.]*
 ## 4. Slips
 *Ours,* `GRIP-869.md`, entry 8158629298: the stiff spring was from outside, and we didn't say what bears it; the
 electrons' weight was left out (q up by 0.0003, 0.0002). *Theirs:* none found; "tensor excess" wants the word "force".

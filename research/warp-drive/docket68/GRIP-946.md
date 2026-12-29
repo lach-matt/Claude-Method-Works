@@ -16,7 +16,8 @@ right. *But 1.350 isn't enough:* that is for endless bends; the worst length ask
 2. **Of both, at 43.47:** the slip must be thinner than 12.0 pm at kL = −0.05, 4.6 pm at −0.01, or nothing is gained.
    *Ions follow the lines only down to 17 pm.* So this bend, and any cure in the walls, rests on a law that ends there.
 3. **Of them:** no known surface has 60.74 nΩ at this light, let alone 40 (4). *I can't rebuild 91.30, 90.00, 77.77:*
-   tie, inertia, the well's depth aren't given. *[948: they are given now; I get 91.52, not 91.302: `GRIP-948.md`, 3.]*
+   tie, inertia, the well's depth aren't given. *[948: they are given now; I get 91.52, not 91.302: `GRIP-948.md`, 3.
+   952: settled, 91.302 is right for their walls.]*
 4. *Not worked:* light in the turned walls; the ends; more ripples with a filling. arXiv and NIST wouldn't open here;
    what I have from there is marked *extract* (a search's own words).
 ## 1. Their first question: the cubic sign (A1, A2, A4)

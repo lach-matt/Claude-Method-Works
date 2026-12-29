@@ -2431,8 +2431,10 @@ NOTE_701 = {
 LEMMAS_NOW = [(c, NAME_701.get(n.split()[0], n), s_, t + ("  [Item 701] M adopted these words; before: '%s'.  %s" % (
     WAS_701[n.split()[0]].split(" ", 1)[1], NOTE_701[n.split()[0]]) if n.split()[0] in NAME_701 else ""))
               for c, n, s_, t in LEMMAS_NOW]
-CURRENT_BASIS["B4a"] = ("three_rows W4: outside a ball a two-sided bulk is one piece (exact); b7_geometry G1-G5: two "
-                        "places on one plane joined through the bulk, no trapped surface before the opening (282 (2)); "
+CURRENT_BASIS["B4a"] = ("three_rows W4: outside a ball a two-sided bulk is one piece (exact); two places on one "
+                        "plane joined through the bulk (b7_geometry G1-G5); until the README's own hole begins, light "
+                        "gets away from both places into our sky, and so no trap, whatever its shape or motion, holds "
+                        "either (law_955, check_lawsky_955; 282 (2), 964); "
                         "b4_global; the words M's since 701")
 CURRENT_BASIS["B5a"] = ("three_rows W1, W2: the push 3 (k1 + k2)/kappa^2 of a plane both of whose sides shrink away, "
                         "and what a crossing ray gathers there (exact); the matter's part b5a_residue and pointwise (320); "
@@ -2513,9 +2515,10 @@ CURRENT_BASIS["O3"] = ("o3_hold (698): a large hole pushed off our plane comes b
                        "derive (705); " + CURRENT_BASIS["O3"].replace("; on like sides (684, 694), still to "
                                                                       "derive (705)", ""))
 # [Item 955] M: "yes, but i don't prefer conditionals. We need to look for something more concrete, perhaps a law"
-CURRENT_BASIS["B7"] = ("RULED-PROOF.md section 1: within one universe nothing round the two places is trapped, in one "
-                       "arrangement held fixed for the sum (b7_geometry G1-G5), and in motion as long as gravity's waves "
-                       "there are as weak as we measure (owed_908, check_owed_908) (282 (2), 955); b7_join J1-J4 between "
+# [Item 964] the law found (LAW-955.md, CHECK-LAWSKY-955.md), its sentence approved for B7 and B4a: "yez"
+CURRENT_BASIS["B7"] = ("RULED-PROOF.md section 1: within one universe, until the README's own hole begins, light gets away "
+                       "from both places into our sky, and so no trap, whatever its shape or motion, holds either "
+                       "(law_955, check_lawsky_955; 282 (2), 955, 964); b7_join J1-J4 between "
                        "universes, where the join needs no horizon (exact) and the bulk at its least motion "
                        "shares across one "
                        "(exact; READ) -- theorized: that ours is in such a state, M's 686")

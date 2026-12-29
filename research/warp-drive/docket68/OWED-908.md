@@ -79,7 +79,8 @@ closed, with both ways of light closing in. *Top*: gravity falls off to both sid
 - **M's 687 stands for gravity as for light, with one amount more: how much gravity itself moves.** It tells a cell on
   the mean, not wave by wave *(Q2)*. 686 has room for it: "its interacting fields". As a field gravity's waves stand on
   M's ladder at "ordinary", beside light (exact on the mean, e03). *On the mean one number, how much; to the letter 40 a
-  place.* A hole is the same free part, gathered: its weight.
+  place.* A hole is the same free part, gathered: its weight. *[952: the one number is defined in `OWNMOTION-952.md`:
+  the square of the 20 pushes. A hole has none of it by its own rest, and counts by its weight.]*
 ## 4. One top to an arrangement (838, 857)
 | planes | what holds *(in the record already: flat and growing skies, `CHECK-CHANCE-852.md`, 3; no light between tops, `STILL-685.md`, 4)* | how sure |
 |---|---|---|
