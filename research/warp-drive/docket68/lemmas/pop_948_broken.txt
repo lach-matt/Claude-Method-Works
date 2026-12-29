@@ -1,0 +1,11 @@
+theorem room_for_any (w L : Nat) (hL : 0 < L) : ∃ k, w ≤ L * 4 ^ k := ==> theorem room_for_any (w L : Nat) (hL : 0 < L) : ∀ k, w ≤ L * 4 ^ k :=
+(∀ i j, i < j → 4 ^ i < 4 ^ j) := ==> (∀ i j, i < j → 4 ^ j < 4 ^ i) :=
+70 * row n + 1 = 71 ^ n := by ==> 71 * row n + 1 = 71 ^ n := by
+theorem row_ends (n : Nat) : 70 * row n < 71 ^ n := ==> theorem row_ends (n : Nat) : 71 * row n < 71 ^ n :=
+(w L : Nat) (hw : 0 < w) : ∃ n, L < n * w := ==> (w L : Nat) (hw : 0 ≤ w) : ∃ n, L < n * w :=
+(h : total l ≤ L) : ∀ x ∈ l, x ≤ L := by ==> (h : total l ≤ L) : ∀ x ∈ l, x < L := by
+(∀ x ∈ l, x ≤ L) ∧ L < total l := ==> (∀ x ∈ l, x ≤ L) ∧ total l < L :=
+theorem no_hiding (l : List Nat) (h : total l = 0) ==> theorem no_hiding (l : List Nat) (h : total l = 1)
+(∀ x ∈ l, x = p ∨ x = -p) ∧ signed l = 0 := by ==> (∀ x ∈ l, x = p) ∧ signed l = 0 := by
+(h : w ≤ L * 4 ^ k) : w ≤ L * 4 ^ (k + d) := ==> (h : w ≤ L * 4 ^ (k + d)) : w ≤ L * 4 ^ k :=
+∃ x : Nat, total [x] = total l := ==> ∃ x : Nat, total [x] < total l :=

@@ -109,11 +109,11 @@ good (Q2).* None is shown to be there. Position n needn't be one, but it weighs 
 ## 4. What could show it?
 - **By weight alone nothing can, if they neither cool nor bump** (exact: motions add; READ, 2510.17977, p. 24:
   "identical to the equation if there was a single species"). **The one measurement: dark dead stars, by waves or
-  lenses, and how many weights they come in.** Theirs weigh 1.4/R Suns (853, exact). *Several weights: several unlike
-  neighbours. One: one, or one dark kind of atom. A particle that doesn't cool gives none.* *Against it:* the sorts that
-  pass as all of it make no stars, so finding none says nothing. *No measurement of today would say yes to z(n); some
-  would say no (`CHECK-MANY-941.md`, 4) (Q2).* If gravity is all we share, no neighbour's grain ever knocks an atom in a
-  tank.
+  lenses, and how many weights they come in.** Theirs weigh 1.4/R Suns (853, exact) *[948: if their proton weighs what
+  ours does, own; else over its square as well]*. *Several weights: several unlike neighbours. One: one, or one dark
+  kind of atom. A particle that doesn't cool gives none.* *Against it:* the sorts that pass as all of it make no stars,
+  so finding none says nothing. *No measurement of today would say yes to z(n); some would say no (`CHECK-MANY-941.md`,
+  4) (Q2).* If gravity is all we share, no neighbour's grain ever knocks an atom in a tank.
 ## 5. For the trip
 - **Position n needn't be the unseen matter, but it weighs (Q2).** By 126 and 859, to the letter, it is here only with
   the corridor; in a thousandth of a second our sky grows by 2e-21 of itself, so even a warm n leaves no mark

@@ -77,11 +77,13 @@ QUESTIONS-828, the first of M-RULINGS. All others mended; none dropped; the note
   pixels: how many of the smallest universe fit into our ℓ. That number would do it, and nobody has it.*
 - **The likeliest n, by values** (estimate): **0.15 to 0.2 of our gravity;** begun at no more than a third of our warmth
   read from here, 0.89 to 0.77 by its own; as full as we by its own; our sort of atoms, with a light of its own; a step
-  of 0.8 to 1 of a wall's reach along a wall. There 0.47 of its atoms' weight is helium. *At the widest 0.12 to 0.5:
-  under it hardly any stars, over it neither warm nor full.* Of the eight b(n) has the strength and d(n) the atoms; none
-  has both.
+  of 0.8 to 1 of a wall's reach along a wall *[943: not along one wall alone, `STEP-943.md`, 4]*. There 0.47 of its
+  atoms' weight is helium. *At the widest 0.12 to 0.5: under it hardly any stars, over it neither warm nor full.* Of the
+  eight b(n) has the strength and d(n) the atoms; none has both.
 - **One next sum:** *can a second crossing, with a light of its own, stand 0.8 to 1.06 of a wall's reach from ours, and
   does one hole lie on both?* If not, the n that all this points to has no place. Walls are clear there at best only.
+  *[Worked, `STEP-943.md`: on paper it can, if walls reach some ten grains, a law gives it light, and each of the three
+  walls has one alike.]*
 ## 5. The rest, point by point
 - *HOWMUCH:* the hill, the fall, 0.65 E, the tube's 1.7 E, 3.4 s and 7 minutes, the walls at 0.20 and 0.04: right. "No
   floor if it grows": exact for even skies with dark energy. *Late matter and warmth:* right to a factor of 1.6. My last

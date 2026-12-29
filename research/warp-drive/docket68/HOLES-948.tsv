@@ -1,0 +1,37 @@
+id	claim	value	how sure	whose, or where	one universe or the crowd
+c01	each light kind on each thin sheet inside a small hole carries off the same share, whatever its gravity	a state: 2.66e-3 plain, 2.32e-3 matter, 1.83e-3 light (hbar c²/width²)	exact on print's law of glow (scaling); numbers computed (g01)	own; law print	any
+c02	inside a hole narrower than ℓ a sheet down the depth has our gravity; another R only along a wall	R = e^(-2 d/ℓ), d < width	exact; walls on paper	rec, NEIGHBOURS-788	any
+c03	part that comes into our sky if N like skies are inside; warmth, weight at one second left	table in 1	computed (g03)	own	any number
+c04	more like skies and a longer ℓ make one and the same flash	width⁴ = known × ℓ × count × time left	exact (Lean flash_blind; g04)	own	crowd
+c05	count = ħc² × weight × pace / (2π² heat²), no ℓ in it	1.00 to 1.01 of the true one	exact (Lean count_from_three; g05)	own	crowd
+c06	one sky more like ours: warmth lower at one time left	16 in 100	computed (g04)	own	one
+c07	our own quarks' step in the pace: 4.9 times alone, 1.7 with as many dark kinds beside	50 MeV to 1 GeV	computed (g06)	own	any
+c08	a pace that drops while warmth climbs, our light's power at one warmth unchanged, is a sheet let go	no kind of ours that we know can (Q2)	exact (Lean a_drop_is_a_plane), on print's law	own	one
+c09	a sheet off the middle keeps nearly its full share until let go	0.96 at a half, 0.81 at the edge	estimate, rays on a flat sheet (g07)	own	any
+c10	skies strewn evenly down the depth: warmth as (time left)^(-1/3), not -1/4	0.333; 0.250	exact for thin light sheets; computed (g08)	own	crowd
+c11	least weight still here today goes as the root of the count	2.5e12; 1.7e10 g alone, 2.2e13; 1.4e11 for 80	computed (g09)	own	crowd
+c12	early holes shared by like skies held little of our heat	2.8 in 100 (two), 1.4 (many)	computed (g10); premise 0.107 kinds, 95 in 100	own on rec	crowd
+c13	ten Suns, 12e9 years old: how many skies with a light may share it	under 1e60	computed (g11)	own; age recalled	crowd
+c14	a hole wider than ℓ is one hole in every sky it reaches; each reads weight/√R	down to R of 7e-28; 2e-19 for three Suns	exact (Lean one_width) on rec's reach	rec, 890, 787	crowd
+c15	a README let out in one write against a plain hole's power at its warmth	3e9; 3e8 times	computed (g12); write READ, rec 850	own	one
+c16	holes on their sheet only may be all the unseen matter, any atoms, any number of skies	from 1e13; 7e10 g to 1e23 g	computed, deduced (g13); premises: sheets held, one cause for ripples	own	crowd
+c17	print's law for births: share as weight^(-1/2), at most	eq. 96	READ, 1512.01819	print	crowd
+c18	births as all the dark matter at 1e17; 1e23 g	8e39; 8e33 in our sky; 1.3e-9; 1.3e-6 of it at 30 Suns	computed (g14)	own on print	crowd
+c19	"could be regarded as evidence for inflation and for the existence of a multiverse"	of holes with the predicted spread	READ, 1512.01819, VI	print	crowd
+c20	348 pairs with printed weights; 62 in one pile, chirp 7.2 to 9.6 Suns	lemmas/gw948.tsv	READ by program: 2108.01045, 2111.03606, 2508.18082, 2605.27225, 2612.23563	print	–
+c21	most W of a sky that makes and pairs holes as we do	0.30 to 0.40 (R 2.3), 0.29 to 0.34 (1.5), 0.27 to 0.31 (0.8), 0.15 to 0.23 (½), 0.16 to 0.30 (0.4), 0.26 to 0.59 (0.29), 0.09 to 0.25 (0.2), 0.05 to 0.14 (0.15), 0.03 to 0.08 (0.12) (Q2)	estimate to 1.5 times or 2; 95 in 100 (g15); premise: pile at 1/R	own	one
+c22	skies strewn evenly in ln R: all together	0.12 to 0.35 (0.1 to 0.8), 0.4 to 1 (0.2 to 0.8) (Q2)	estimate (g16)	own	crowd
+c23	two odd pairs read with half our gravity	11.7 with 1.30; 12.1 with 1.42; R 0.42 to 0.78 does it	exact scaling of READ weights (g18); no evidence	own	one
+c24	the pile at 28 Suns as one neighbour's	R 0.29, W 0.21; 9 pairs with a dead star expected, 4 fit, 1 in 20	estimate (g17)	own	one
+c25	heaviest dead stars weigh ours over R × (proton's rest energy over ours)²	1.4/R with our protons	exact scaling; stars held up as ours (Lean dead_stars)	rec 853, widened here	any
+c26	lightest pairs as dead stars would run ahead	9 radians by 320 to 360 Hz, R 0.19 to 0.30	estimate (g20); give 400, width recalled	own	one
+c27	GW230627 is hard if R is under 0.21 (Q2)	nothing left over beside two holes	deduced from 2603.19019 (abstract)	own on print	one
+c28	six light pairs to 2019 need not be soft; a give of 400 fits in each one's range (Q2)	"disfavored by all events"	abstract, 2106.09193	print; rec	one
+c29	dark kinds read off a flash	10 to 20 dark electrons at 0.01 pc by HAWC; one copy of our kinds	READ, 2512.19603, 2105.10506; for plain holes	print	crowd
+c30	no flash of a dying hole	under 181 a year in a cubic parsec, 10 to 100 s	abstract, 2505.24586	print	ours only
+c31	220 PeV neutrino as a plain hole's end	"strongly disfavors"; still argued for	abstracts, 2605.00565; 2609.11511	print	ours only
+c32	under one Sun	S251112cm 1 in 4 years; O4a+b none; trigger 1.13 + 0.43, 2.8 sd, one programme of three	abstracts, 2611.26222, 2610.20276; READ, 2612.15292	print	crowd (rates add)
+c33	flickers	twelve are variable stars; Roman under 0.76 in 100 at 1.35e-9 Suns, or eight odd ones; infrared and far ultraviolet no bound	abstracts, 2604.00111, 2612.34368, 2609.05610, 2611.38983	print	crowd (lenses add)
+c34	ninth planet as a hole; dark bodies near us	an idea; 10 Suns barred within 0.21 to 0.39 pc	abstracts, 1909.11090, 2609.29162	print	crowd
+c35	seeds of the red dots	at full weight excluded; from 1e3 to 1e4 Suns possible; none needed	abstracts, 2512.19666, 2612.23169, 2612.04417	print	–
+c36	gwosc.org (the public strain) isn't reachable from here	the list was read out of the papers' own tables	fact	own	–

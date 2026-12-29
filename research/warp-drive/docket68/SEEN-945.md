@@ -98,8 +98,9 @@ is for a sky that nothing warmed since (Q2, 948).*
 ## 6. Does our weight on them come back to us?
 - *As weight* no more than W. **Their dead stars could tell, in data we have** (new for *weaker* ones): up to 1.4/R Suns
   here, 2.8 for d(n), 12 at 0.12, and soft as our neutron stars. If they are as starry, W/R^1.5 such pairs are heard for
-  each of ours: 0.7 for d(n), 0.35 at 0.12. *So far* six light pairs were tried, "disfavored by all events" (READ,
-  2106.09193, p. 1); the best, 11 and 7.6 Suns, can't be theirs under R of 0.14 to 0.15 (estimate).
+  each of ours: 0.7 for d(n), 0.35 at 0.12. *So far* six light pairs were tried, "disfavored by all events" *[948: but
+  each one's range still holds the give of our dead stars, its tables II and III]* (READ, 2106.09193, p. 1); the best,
+  11 and 7.6 Suns, can't be theirs under R of 0.14 to 0.15 (estimate).
 - *Holes wider than ℓ lie in both skies* (rec): ours eat their gas unseen. **The best sign is W itself:** an n with stars
   is 0.3 to 5 in 100 of the unseen matter. *How sure:* exact are 1, 4, rows 3 to 6, ripples; computed helium (rates
   recalled); the rest estimates, row 8 least sure.

@@ -39,9 +39,10 @@ adopted, 12 with M's sign (694). They lie at 81 places: the 81 counted where, no
 | stuff; its space's own curve | none, some; **closed · flat · open** | Einstein's law; exact |
 | can it jump: a light wall, or its own Higgs field | can · can't; over the fit always can | 729; READ, recalled |
 | sign | two | M, 694 |
-- *Push, stuff and curve make 16 kinds of sky, the same in four to eight directions* (exact, r3): 2 stand, 6 fall in, 6
-  grow for ever, 1 comes in, turns and goes out, 1 balances on a hilltop (three histories meet there). By fate they are
-  15; an energy condition parts one of them in two. *(Q2)*
+- *[948: one that is held beside us in our gravity grows as we do, so there only our own kind is left; one with a
+  gravity of its own keeps all 16.]* *Push, stuff and curve make 16 kinds of sky, the same in four to eight directions*
+  (exact, r3): 2 stand, 6 fall in, 6 grow for ever, 1 comes in, turns and goes out, 1 balances on a hilltop (three
+  histories meet there). By fate they are 15; an energy condition parts one of them in two. *(Q2)*
 - **Two universes with the same amounts can have unlike histories** (exact, r5). Closed, push over, little stuff: one
   begins small and falls in, one comes from far, turns back and never was small. *So its size belongs to its amounts.*
 - **How long it lasts makes no cut.** *A flat sky that falls in, with no push at all, lasts π crossings of its reach

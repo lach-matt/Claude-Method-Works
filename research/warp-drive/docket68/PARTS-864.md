@@ -40,7 +40,7 @@ is there.**
   Turn one direction round, and a part with one foot in it changes its sign. Where the shape looks the same turned, that
   part must be nought. Each of the 28 has two such mirrors, one a foot. *In the law one rule fills any: something that
   goes along both feet; in the shape waves, and what moves elsewhere, do too (P2).* With unlike sides (705, 847) the
-  depth's seven have one mirror left.
+  depth's seven have one mirror left, *and so stay nought (947)*.
 - **Are any alike?** *Some differ by name only* (exact, p3). Over the whole map there are 22 kinds, for the walls come
   apart by which one a place is off. Only our own three directions stay alike. **A magnetic line through our sky tells
   them apart, 29 kinds; an electric line across it, all 36 (P2).** *The table's ten 3d places come apart only by lines

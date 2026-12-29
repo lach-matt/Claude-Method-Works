@@ -71,7 +71,7 @@ check's own table*):
 | **small lenses** | 13 seen in 20 years, 12.7 expected; a full sky at 2.31 adds 104 | READ, 2403.02386; computed |
 | – so their stars | under 0.63/√R of ours, if laid out as ours are | computed, 95% |
 | lumps spread as a halo | 1 in 100, 1.4e-8 to 6.3 Suns: their stars for R 0.05 to 2e7 | 95%, READ; 2410.06251, READ-A |
-| **mergers without light** | none sure under one Sun; holes from 0.65 to 0.85 up: 1.1e-5 of it | 90%, READ, 2610.20276 |
+| **mergers without light** | none sure under one Sun; holes from 0.65 to 0.85 up: 1.1e-5 of it *[948: and by 348 pairs a sky that makes and pairs holes as we do weighs at most 0.3 to 0.4 at R = 2.3, 0.15 to 0.23 at ½, 0.09 to 0.25 at 0.2 (`CHECK-NEXT-948.md`, 2)]* | 90%, READ, 2610.20276 |
 | light against motion | 0.964 ± 0.04 in galaxies (2612.38368); held planes give 1 | READ-A |
 | – a plane nothing holds | shows ¾ (hep-th/9911055), here 0.88 to 0.92: 1 to 2.4 sd off | READ-A; estimate |
 | drift of G | (−5.0 ± 9.6)e-15 a year: what weighs on us stays put, to 3e-4 | READ-A, 2012.12032 |

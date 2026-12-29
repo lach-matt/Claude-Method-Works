@@ -1,0 +1,49 @@
+# NEXT36-947.tsv -- item 947 (with 948): claims, how sure, on what they rest, for whom they hold
+id	claim	how_sure	rests_on	for_whom	check
+A01	two universes in one bulk have 36 numbers between them: 10 ours, 16 between, 10 theirs	exact	READ CHECK-SHARE-WAYS-902, 2	any	n03
+A02	a corner of four sheets: 26 numbers for where, 10 for what	exact	READ WAYS36-902, 3	any	n03
+A03	a neighbour that shares 3, 2, 1, 0 of our sheets adds 5, 11, 18, 26 numbers	exact	rank of the empty bulk's moves on 5 to 8 sheets	any, general position	n03; Lean new_amounts
+A04	if its sky runs along with ours: 4 a new sheet (4, 8, 12, 16)	exact	flat skies, bulk's bend given	any	n04
+A05	seven kinds by what is shared; two of them one step off; 8 + 24 + 32 + 16 = 80 places	exact	788's square grid	any	n03
+A06	of the 26 ways in which a copy of us can lie 7 keep its sky beside ours: 4 steps, 3 turns; 19 cross it or run off	exact	so(2,7), our sky's ten moves	copies of us	n04
+B01	one constant: a new room is steeper than ours along 1, 2 or 3 of our 4 directions, never 4: 64 of 80 ways	exact	641's one constant, flat skies, nothing extra at the creases, all pushes outward	any	n05; Lean one_to_three, sixty_four
+B02	a new room leaves our place as it was, to the letter; a next place on each line it is steeper along	exact	as B01	any	n06
+B03	with our sheets square every other place is weaker: R from nought to just under 1, every value	exact	outward pushes are enough, no one constant needed (Q2); the depth factor is a largest-of-slopes with its least at our place	any	n06; Lean weaker
+B04	a next sheet leans by over our bend that way divided by the other three's (added as squares)	exact	as B01	any	n21; Lean must_lean
+B05	down the depth that is 8e-18 to 3e-17; 1e-20 to 4e-20; along a wall 35.3 degrees	exact law, reaches READ	BULKMAP-815 for a wall's reach	any	n21
+B06	a whole second crossing along a wall can be drawn with one constant: 16 rooms meet, our place, plane, depth untouched; new wall leans 35.3 to 62.6 degrees if the two shared walls stay alike, pushes up to 0.80 of ours	exact as a shape; not shaken; no light of its own shown	as B01	any R	n21
+B07	an even throw of one stray room: 20, 68, 12 in 100 down the depth with 0, 1, 2 walls; no depth 1 to 3 in 1e17; 1 to 6 in 1e20	computed; a count, no chance (852)	as B01, evenly over the ball of slopes	any	n07
+B08	near us across the depth (two radii of the hole) R is ours to 5e-8; 8e-11	exact law	a strip that bends as the rest; a level one, nearer still	any	n20
+B09	R up to 1.1e16 to 4.5e16; 7e18 to 2.8e19 if our sheets lean or the constant steps	READ	EDGES-845, BULKMAP-845	any	-
+B10	c(n) alone has a holder near us, 0.28; 0.014 radii off	READ	HOLDER-938 with its check	c(n) only	-
+C01	it takes two broken mirrors to turn on a part with two feet; a neighbour in one line turns on none of the 28	exact	the law's mirrors	any even neighbour that grows with us (Q2)	n01; Lean one_mirror_is_not_enough
+C02	on a slant 1, 3 or 6 of the angles may come on, in what a leaning sheet pushes; half its push at most	exact	mirrors; a sheet pushes by ruler less its own direction	any	n01, n02; Lean slant_counts
+C03	at rest none of the sixteen passages, none of our own ten's crossed parts	exact	our sky's own mirrors hold	any that runs along with our sky	n01; Lean at_rest_no_passage
+C04	a sheet that runs off turns on time x its way; one that leans against our sky, ours x its way	exact	as C02	any	n02
+C05	far off gravity's extra pull times the room goes by the last reach on each side cubed; planes between don't count	computed to 1 in 1,000; by hand	flat skies; planes with nothing on them	any crowd down the depth	n09
+C06	one neighbour on one side: the far pull is 1/2 to 1 of a lone plane's; at R = 0.12, bend twice, 2.4 in 100 of gravity at 50 um becomes 1.5	computed; the error 2.7 READ	GRAVITY-853; l at its roof	any	n08
+C07	a near pair with a level strip pulls as one plane but for 3e-9; 2e-13 of the extra	computed	gaps READ, HOLDER-938	any near pair	n10
+C08	heat 7.45 R^2 kinds x (own warmth)^4, all together under 0.107	exact law, measured limit (W943)	CHECK-WEIGH-943	the whole crowd	n11
+C09	atoms made as ours weigh 0.10 to 0.26 of ours at most	READ W943	WEIGHT-853	our sort, the whole crowd	-
+C10	a plane that nothing holds: over 5.1 l down, R under 4e-5	formula of 1999 (READ in WARPTHEOREM), limit READ	Sun's 2.3e-5	each	n12
+C11	a neighbour's plane at R = 0.12 (bend twice) may drift by under 4e-13 l a year	computed; the Moon's 2.4e-14 a year READ in SLIDE-934	gravity goes as one over the room	the sum	n12
+C12	in a crossing one passage is on, time x depth, 2e-20; 6e-22	READ	PARTS-864	the README's trip	-
+D01	the table's 90 filled seats ask for 36, whichever way up it is written	computed with tools/cypher.py	order closure	the wall table	n14
+D02	an index with one seat asks for nothing	exact	any closure that keeps to values already seated	any index	n14; Lean one_seat_asks_nothing
+D03	us with c(n) or d(n): 0; with both 0 or 1 by the writing; all marks 6 to 41 of 41; by statistics 0	computed	rulers sign, strength, light, charge, neutrinos; y(n) and e(n) one cell	the marks	n14
+D04	control: seven random cells with ours in that box ask for 15 (3 to 41)	computed	300 throws	-	n14
+D05	one down the depth and one along a wall: the law has a place on the slant just if p q > a b	exact	as B01	two rooms, one line each	n15; Lean slant_needs, slant_has
+D06	thrown evenly: 1 room never, 2 rooms 29 to 32, 5 rooms 68, 20 rooms 92 to 98, 100 rooms 99 to 100 in 100; two walls: 14 to 15, 27 to 29, 68 to 78, 100	computed; two ways to spread how far off	as B01	a crowd	n15
+D07	of the table's 36: 25 barred, none a new element; of 4,961 asked for in the research tree 2,045 barred, 42 known to be there	READ	Register 448; ghosts.py, 4	-	n19
+E01	by gravity's ten the eight marks are 2 universes, 4 if 729 ties light to the push	exact on the record's amounts	POSITIONS-691, WAYS36-902	the eight	n20
+E02	d(n) 0.35 of a reach; y, e(n) 0.59, b(n) 0.80 if tied	exact	R = e^(-2 distance over reach)	the eight	n17
+E03	c(n) takes a mirror, a(n) a whole number, z(n) a weight: no step among the 36	READ, exact	WAYS36-902, 4	the eight	-
+E04	sodium's empty 3d: 0.142 eV and 1.80 nm at light 0.305; 0.061 and 2.75 at 0.2	exact for slow electrons	CELLS-864; light squared, one over light	any universe with that light	n18
+E05	a neighbour's light, charge and lines don't reach our atoms	READ, on 675's and 676's laws	unless light runs along the walls (788)	any	-
+F01	clock with the boost of time and depth is the step down the depth, nothing left over	exact	the empty bulk's moves	any plane parallel to ours	n16; Lean step_exact
+F02	that boost rules the sharing across a near cut to 2e-8; 3e-11	READ	SHEETS-904	near planes; waves as short as the hole	-
+F03	along a wall the boost isn't among the fifteen that three walls leave	exact	the moves	any	n16
+G01	at R = 0.12 as warm and full as we by its own measure; at 0.20 0.77 as warm	exact law, measured limit	W943	our kinds of light things	n11
+G02	W943's likeliest, R 0.15 to 0.2 at 0.8 to 0.95 a, passes the 36 as a shape if the constant steps at its wall (Q2)	deduced	B04, B06	any of our sort	n21
+P01	one constant for all the bulk	premise, 641 and the board's	-	-	-
+P02	the shape of 638, flat skies, thin sheets	premise, M's 638	-	-	-

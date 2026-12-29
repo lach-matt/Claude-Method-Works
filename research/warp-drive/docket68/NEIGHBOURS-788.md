@@ -35,7 +35,9 @@ neighbour asks for a further sheet.
 - *2, 6, 12, 24* are reached by such crossings (exact, K2). That 24 is the most is proved (Musin, Annals of Mathematics
   2008; a search's extract, not opened); my own bound gives 25. It asks each place to keep the others as far off as we
   are. Without that there is no limit. *For us it is 8:* eight lines leave our place, each with one next place at the
-  most, however others lean *(C5)*. 80 needs a square grid.
+  most, however others lean *(C5)*. 80 needs a square grid. *[947: with one constant for the bulk one stray room meets
+  us in 64 of the 80 ways, a crowd fills all 80, and a next wall leans by 35.3 degrees at the least. Where the constant
+  steps it stands straight (`NEXT36-947.md`, 1; `STEP-943.md`, 1).]*
 - **It is a true still shape** (exact, K3): at any gaps, each wall pushing outward, each room with its own constant. If
   ours is half of a pair, as the tube has it, one plane lies beside it: 7 and 53. In print, with pushes of both signs:
   "our world could reside at any one of the vertices" (READ, hep-th/9912125, p. 5; as a thought in 637).
@@ -79,10 +81,11 @@ neighbour asks for a further sheet.
   nothing. *Half a push isn't d(n)* (against `POSITIONS-691.md`, 2)*:* such a plane is twice as thick and its light half
   as strong.
 - **One amount, two readings** (787; exact): E here counts as 1.41 E there, and their clocks run at 0.71 of ours.
-- **Light does one of two things.** *It spreads along the walls:* then a README's light, once over there, is there for
-  d(n)'s matter too (deduced). But all on one plane share one light, and only two neighbours have a light of their own.
-  *Or it is held at each place:* then up to 80 have their own, and the README comes out straight across only. To reach
-  d(n) it would have to be moved 0.35 *a* aside, and nothing we know does that.
+- **Light does one of two things.** *[`STEP-943.md`, 2: held at each place if its strength is nought somewhere on every
+  way between them; if shared, we'd have made their electrons.]* *It spreads along the walls:* then a README's light,
+  once over there, is there for d(n)'s matter too (deduced). But all on one plane share one light, and only two
+  neighbours have a light of their own. *Or it is held at each place:* then up to 80 have their own, and the README
+  comes out straight across only. To reach d(n) it would have to be moved 0.35 *a* aside, and nothing we know does that.
 - *Planes that lean* (estimate, K14): along a wall it doesn't matter. In our own space the tube slides to where the two
   planes meet, and is gone. Our plane and a wall can't be joined if each has its own field (754).
 ## 4. "Everything everywhere all at once"

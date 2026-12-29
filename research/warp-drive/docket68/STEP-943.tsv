@@ -1,0 +1,38 @@
+claim	where	how sure	from
+two walls behind each other along one line both push outward only if the bulk's constant steps at the second	1	exact	s02; Lean no_second_wall
+with a step in the constant any step, any R under 1 and any number of parallel walls is an exact still shape, 638's walls crossed squarely	1	exact	s01, s02; Lean with_a_step
+like turns give rooms of slope 1, 3, 5 over a; all walls push and are thick alike	1	exact for thin walls	s02; 729's steps used for a wall: mine
+with one constant the next sheet leans by 35.26 degrees at the least; the whole second crossing of NEXT36-947 (16 rooms meet)	1	exact	s04, own road; NEXT36-947 (draft) had it first
+each of its eight new rooms slides by itself with no force, and then under 16 rooms meet	1	exact for thin sheets	s04
+the leaning crossing with thick sheets stands small shakings, gravity counted	1	exact on 757's law (matter read off the shape)	s06 puts this valley into cross_757.py's shaking (imported)
+its atoms aren't our sort: light 1.4 times weaker, the strong force's scale 6e3 times lower	1	estimate	s04, s14; premise: a weaker push means a thicker wall
+gravity has one top along any line where matter is right-signed	1	exact	s03; Lean one_top
+at a reach of 1.7; 3.4 grains two walls at R = 0.12 to 0.2 are one thick wall; two show from 5 grains (R = 0.2), 13 (0.5)	1	computed; premise: strength one; soft to a factor of 3 (Q2)	s07
+two walls show at the record's reach only under R = 0.12; 0.02	1	computed; strength one	s07
+like turns push apart, opposite ones pull	1	READ	FIELD-742, 0 and 2
+in some two-field laws two walls do not interact at any distance	1	READ	hep-th/9709137, p. 9 (no gravity)
+not held they part in 4e-35 to 5e-32 s	1	estimate	s08
+a second wall a little too light is drawn back by the bend, the like turns' push fades faster: rest at every step	1	computed; the order exact	s05, s08; Lean push_beats_bend
+least shaking of field and gravity has m^2 over 0 at four steps; two roads agree to 1 in 100	1	computed	s05
+the gap's own wave weighs 2e7 GeV and more	1	estimate	s08
+any array of outward walls can be made smooth, free of tachyons, by a law fitted to it	0, 1	READ	hep-th/9909134, pp. 3, 21, 28 (five dimensions)
+walls may reach to some 1e3 grains; the record's 3.4 was SOURCE's need, no row rests on it	1	computed; READ	s15; GAPS-8D-727
+one light on one plane while its strength is nowhere nought	2	exact	s09; Lean one_light
+with a shared light their electrons (sqrt R of ours) would be made in pairs from 0.35 to 0.46 MeV	2	exact on R as a ratio of weights; the 100 GeV recalled	s09, s16
+as many lights as pieces into which spots of strength nought cut the way	2	exact	s09; Lean second_light
+a floor gives their light a rest mass that goes as the floor's fourth root	2	computed	s09
+light by the walls' angle (675's cos^2) gives each crossing its own; like turns must pass a spot of nought, melted walls or not	2	exact given the law; the law is chosen	Lean must_pass; s09
+print has such a law, walls that rest apart with gauge fields on each, charge alike for all	2	READ	1703.00351, pp. 4 to 6 (no gravity)
+matter there has the other hand	2	deduced	from O082 (OPEN-WALLS-761): one mass that turns its sign at each wall
+the hole covers every such crossing down to R = 1e-16 (12 grains), 4e-20 (1.7)	3	computed; its end at 0.21 a READ	s10; SHAPE-8D-727
+0.10; 0.12 of its face is nearer to n at R = 0.15; 0.2	3	computed	s10 (hole far under l)
+the hole runs out alike into each light	3	exact for kinds without rest mass	s10
+E reads 2.2 to 2.9 E there; an eighth of it 0.3 to 0.4	3	exact	787; s10
+a step along a wall lays no bill of three waves a turn on our dark energy	4	exact on MATCH-938's theorem and 667	s11
+a further wall along one line alone leaves a wave of two a turn; 4 to 7 in 100 of a copy's room	4	exact that it is left; the size computed	s11; Lean all_three_or_none; premise 667: copies on three walls, two sides
+alone only at R under 9e-13; 6e-4	4	estimate, at the mildest	s11 with MATCH-938's 3e-13; 2e-4 (READ)
+along all three alike: 7 places to one side, 26 to both; at R = 0.15 also 0.06 and 0.03	4	exact	s12; Lean places
+all seven as warm as we by own measure: R under 0.065; three at 0.15: 0.68 of our warmth	4	exact law, measured limit 0.107 kinds (READ, LINK-943)	s12
+our sky never over 4e5; 6e3 GeV, or one heat for both (12 grains)	4	estimate	s13
+from far off R is only the squared ratio of their atoms' weight to ours	5	exact	s16
+least sure: strength one; copies on the walls; the strong force's scale; the heat	6	-	-

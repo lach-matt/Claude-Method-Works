@@ -76,7 +76,8 @@ field free to move without dragging our plane.
 
 Only one kind works. The field has to keep to one side of our plane, and it has to tell the three outside directions
 apart. The smallest set that does so has **six** members. The larger ones carry the same six leaks two or four times
-over, or make two such sets of six. If one wall differed from the other two, nothing would work.
+over, or make two such sets of six. If one wall differed from the other two, nothing would work. *[943: so a further
+crossing along one wall alone spoils it; along all three alike it doesn't (`STEP-943.md`, 4).]*
 
 **A second way,** found by the agent and confirmed by me: a field that also points along one of the outside directions,
 as light does, and is a separate field in each of the eight corners. It does not need our plane's two sides. It takes 24

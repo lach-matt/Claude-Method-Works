@@ -44,9 +44,12 @@ nought, and whether a README then gets over is open *(Q2)*. No push does it, and
   shuts within some clocks unless lines hold it (not worked). *The sky still weighs R²:* each piece by its own depth.
 - **Along a wall the hill, the fall and the tube fall away** (deduced; on paper). *What E counts there doesn't: 2.9 E at
   0.12, so 1.9 E is left over all the same (787). The step is 1.8 to 3.7 of the bulk's least lengths, where Einstein's
-  law is past its end; our dark energy's bill there isn't worked (Q2).* 1.06 of a wall's reach is 1e-26 to 8e-25 m: one
-  hole covers both, no hill, no fall. *Weaker is sounder:* the walls lie inside each other at d(n)'s 0.35; they are
-  clear from R = 0.20 down at best, from 0.04 surely (m17). *Owed:* the crossing, and a light of its own there.
+  law is past its end; our dark energy's bill there is nought if all three walls have such a step, and far too much if
+  one has (`STEP-943.md`, 4).* 1.06 of a wall's reach is 1e-26 to 8e-25 m: one hole covers both, no hill, no fall.
+  *Weaker is sounder:* the walls lie inside each other at d(n)'s 0.35; they are clear from R = 0.20 down at best, from
+  0.04 surely (m17). *[`STEP-943.md`, 1: by a field's own law later, from 0.12; 0.02. With walls that reach some ten
+  grains at every R up to about a half.]* *The crossing stands on paper; a light of its own takes a law
+  (`STEP-943.md`).*
 ## 2. Time
 - **"No weight comes or goes" is exact for the sum of all, not for each sky** (Einstein's law, in a moving bulk too; so
   READ, 2007.15414, p. 4). *`trip_weighs` stands; the weight may change* (Lean).

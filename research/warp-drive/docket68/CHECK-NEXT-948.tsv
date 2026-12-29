@@ -1,0 +1,32 @@
+id	claim	value	how sure	where from	on one universe or the crowd
+c01	POP multiplies the four hidden ways, the shape adds them; twins fit from 1.66 reaches a step in all four ways	1.66 (not 1.58); R of the nearest 0.036	exact on the shape of 638 (own sum k01; Lean ways_add, and_strictly)	own	crowd
+c02	the eight nearest carry 72 in 100, the 80 nearest 99	at 1.58 the crowd's heat is 1.40 times the limit	exact (k01)	own	crowd
+c03	places under one hole down to R = 1e-5	6,518 to 53,334 one in each grain; 334 to 2,650 with walls clear of each other	computed (k02)	own	crowd
+c04	one stray room, one constant: steeper than ours along one to three ways, never four	20, 68, 12 in 100 with no, one, two walls	exact; share computed (k03)	own; NEXT36 the same	one
+c05	four new rooms with one constant make a place off us in all four ways	(4,1,1,1) with rooms (2,-1,2,2) (2,1,2,2) (2,2,-1,2) (2,2,2,-1), ours (1,2,2,2)	exact (Lean one_constant, five_rooms_meet, a_point; k05)	own	crowd
+c06	how many of the 80 places a crowd of rooms fills	1 room 2; 5 rooms 16 to 18; 100 rooms 78 to 80	computed (k03)	own	crowd
+c07	the closure as a guide: a slant place asked for, against one not asked for	2 rooms 30, 7; 5 rooms 65, 34 to 41; 20 rooms 92, 75 to 93 in 100	computed, two ways of throwing (k04)	own	crowd
+c08	all others are weaker than we if every sheet pushes outward, with one constant or many	-	exact (Lean outward_is_weaker, inward_breaks_it)	own	any
+c09	a next wall leans, one constant	35.26 degrees at the least, 62.6 if the other two stay alike, else up to 90	exact (k06)	own	one
+c10	gravity at 50 micrometres, largest l: alone 2.4 in 100 over, with a plane at R = 0.12 (bend twice) 1.5; its drift under 3.9e-13 l a year	right on the page	computed (k07)	own	one; drift the sum
+c11	36 = 10 + 16 + 10; new numbers 5, 11, 18, 26; seven of 26 keep a like sky beside ours	right on the page	exact (k19)	own	any
+c12	a random crowd: the first carries	74 (one a reach a side); heat, ten a reach, powers of ten 91 to 93, never within the limit; matter 48; a hundred a reach alike 2	computed (k08)	own	crowd
+c13	POP's six odd skies pass by weight	lukewarm R 1e-5; sea W 0.024 at 1e-16; on fire 0.06 kinds; closed air 315 keV against 131	computed (k09)	own	one
+c14	an even neighbour turns on none of the 28 noughts; its lumps and flows turn on ours x depth and time x ours, as our own do	2e-26 by the Earth	exact; size READ, PARTS-864	own	any
+c15	a dying hole's count, warmth, letting go	15; 1.34 GeV (one sky, one second left); 13; 11 GeV at c(n)'s sheet	computed (k10)	own	crowd
+c16	the drop in pace is proved for kinds that only open	a hidden force with more bound kinds than free ones would fake it	exact (Lean a_drop_without_a_plane); that there is none: print's guess, abstract, hep-th/9901109; none at 2 and 3 colours (k11)	own	one
+c17	of two like sheets a narrowing hole leaves either, an even chance	half would leave ours	deduced from the mirror	own	one
+c18	a place a step along a wall is let go only at	1e-25 to 1e-23 m, 3e8 to 3e6 GeV	computed (k10)	own	one
+c19	most W of a sky that makes and pairs holes as we do	R 2.3: 0.30 to 0.40; 1.5: 0.29 to 0.34; 0.8: 0.27 to 0.31; 0.5: 0.15 to 0.23; 0.4: 0.16 to 0.30; 0.29: 0.26 to 0.59; 0.2: 0.09 to 0.25; 0.15: 0.05 to 0.14; 0.12: 0.03 to 0.08	estimate, own reach, pairs no more frequent once or as (1+z)^2.7, two loudnesses (k12); noise curve and wave shape recalled	own on HOLES' list	one
+c20	strewn evenly from 0.1 to 0.8 all together	0.12 to 0.35	estimate	own	crowd
+c21	W943's likeliest n would have given	3 to 20 of the 348 pairs; 0.6 to 1.0 pairs of two dead stars	estimate (k13)	own	one
+c22	six light pairs to 2019: the give of a dead star (400) lies in each one's 90-in-100 range	[-1441, 649], [-1265, 565], [-590, 1661], [-1445, 1768], [-1432, 1078], [-2041, 1118]	READ, 2106.09193, table II	print	one
+c23	loudness of the light pairs	GW230627 28.5; GW240925 31.9; GW240413 17.3; GW241109 11.6	READ, zenodo 20275769, 20348005 (summary tables)	print	one
+c24	public bounds on a false last term of the run ahead (3.5), 90 in 100	GW230627 1.33; GW240925 1.15; GW240413 1.90; GW190924 4.39	READ, zenodo 21454847, all_tiger_bounds_gwtc5.json	print	one
+c25	were they soft (give 400 at 1.4 Suns, own), read as hard they would show	GW230627 4.6 at R 0.19, 0.7 at 0.26; so hard for R under 0.21; GW240925 0.19; GW240413 0.20	estimate (k14); own width 1.95 against 1.33 in print	own	one
+c26	any rounded top of slopes bends up at every spot, so its matter is right-signed	-	exact (its bend is a spread; k06)	own	any
+c27	a further wall along one line takes R/3 of a copy's room on the other two walls	6.7 in 100 at R = 0.2, 4.0 at 0.12; allowed 3e-13; 2e-4	exact given 667's copies on the walls (k15); allowed READ, MATCH-938	own	three at a time
+c28	seven places along three like walls	R 0.15, 0.058, 0.030; all as warm as we under R = 0.065; three at 0.15 0.68, at 0.2 0.59 of our warmth; as full as we W 0.08 at 0.15, 0.14 at 0.2	exact law, measured limit (k16)	own	crowd
+c29	how far walls must reach for two to stay two (R 0.12 to 0.2)	3 to 8 grains at strength one by plain lumps; 2 to 18 for strengths 100 to 1/100	estimate (k17)	own	any
+c30	at walls of 12 grains	a wall reaches 4.1e-25; 1.0e-23 m; grain 3.4e-26; 8.6e-25 m	exact on 638's shape (k17)	own	bulk
+c31	pairs of their electrons if light were shared	0.46 to 0.35 MeV (R 0.2 to 0.12); none known up to 100 GeV, so R up to 4e10	exact; the 100 GeV recalled (k18)	own	one
