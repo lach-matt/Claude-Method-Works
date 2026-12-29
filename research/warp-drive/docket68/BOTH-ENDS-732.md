@@ -52,7 +52,7 @@ on. *The push* is a plane's tension.
   it is. That is the open step of row RL, and not a second problem. The light that the turn stirs up isn't paid for by
   it (`STIRRED-734.md`).]*
 - **It isn't quite your 111 (b).** There both sides read the one energy. In the sum each reads a share of it (section 4).
-- **What sets the sum isn't derived.** QB still has one number for each README there (273 (a), the board's reading).
+- **What sets the sum isn't derived.** *[968: it is twice ours, if a hole's room counts its states and one weight goes to one weight (`FIND-968-B.md`, 2).]* QB still has one number for each README there (273 (a), the board's reading).
 - The sums are for an empty, round inside, with light added as thin flashes. The hole's glow is left out, and so is the
   extra light that the bounce stirs up.
 

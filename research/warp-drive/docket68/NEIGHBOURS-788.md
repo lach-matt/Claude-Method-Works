@@ -35,7 +35,7 @@ neighbour asks for a further sheet.
 - *2, 6, 12, 24* are reached by such crossings (exact, K2). That 24 is the most is proved (Musin, Annals of Mathematics
   2008; a search's extract, not opened); my own bound gives 25. It asks each place to keep the others as far off as we
   are. Without that there is no limit. *For us it is 8:* eight lines leave our place, each with one next place at the
-  most, however others lean *(C5)*. 80 needs a square grid. *[947: with one constant for the bulk one stray room meets
+  most, however others lean *(C5)*. 80 needs a square grid. *[968: 8 with two leaning sheets, 102 with eight leaning ones that we drew; and a grid that repeats without end has endless room, so no gravity that reaches far (READ, hep-th/9912125, p. 8).]* *[947: with one constant for the bulk one stray room meets
   us in 64 of the 80 ways, a crowd fills all 80, and a next wall leans by 35.3 degrees at the least. Where the constant
   steps it stands straight (`NEXT36-947.md`, 1; `STEP-943.md`, 1).]*
 - **It is a true still shape** (exact, K3): at any gaps, each wall pushing outward, each room with its own constant. If

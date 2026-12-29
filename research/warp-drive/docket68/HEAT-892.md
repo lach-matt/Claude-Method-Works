@@ -17,7 +17,7 @@ doesn't age, however disorder is counted (Q2). Its parts do, and ageing is their
 README round breaks no law of heat, but uses up all the room law 2 gives.*
 ## 0. What goes against it, first
 1. **Heat's laws set prices and limits. They open, hold, turn and choose nothing** (section 8).
-2. **With holes, law 2 isn't proved for our bulk.** Its sharpest form fails for planes in a bulk; a milder one is proved,
+2. **With holes, law 2 isn't proved for our bulk.** *[968: for small changes of a hole at rest, by free fields, it is, in any number of directions over two (READ, 1105.3445).]* Its sharpest form fails for planes in a bulk; a milder one is proved,
    on one assumption (READ, `LITERATURE-738.md`, 2.3).
 3. **The eighth power hardly ever rules** (estimate, h10): only from 0.7 to 2.7e23; 0.3 to 1.1e22 K on, 1.7 to 3.4 times
    under the bulk's top warmth. Below, the walls leave one depth, and the power is the fifth.
@@ -30,7 +30,7 @@ README round breaks no law of heat, but uses up all the room law 2 gives.*
 - **814:** at rest and flat, the beat is one just when that sum is nought at every depth. **817:** a flat sky with heat
   in it can't be at rest, unless the bulk has as much heat below nought (`FLUID-892.md`, 4) (Q2): growth slows by 4πG ×
   warmth × disorder (exact, h30). **822:** what is alike at every speed has no heat (exact, h8). **685:** one single
-  state has no disorder (exact). *822 alone doesn't give that: a mere list of all turns or speeds looks alike to
+  state has no disorder (exact). *822 alone doesn't give that (weight + push nought it does give, 968): a mere list of all turns or speeds looks alike to
   everybody too, and has the most disorder. 685's "superposition" decides (Q2).* *Two roads to one nought; not proved to
   be one road: one speaks of the state, one of its mean.* **117, 120:** the sum is never below nought.
 ## 2. The laws, one by one

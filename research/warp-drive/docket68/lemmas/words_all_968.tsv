@@ -1,0 +1,216 @@
+id	law	home	old grade	new word	the premise, or what goes against it	page
+L001	The bulk's gravity is Einstein's exactly: the shape of space alone, in the plainest form, one constant	lemmas/RULED-PROOF.md; LAW-752.md; OPEN-LAW-761.md; WAVE-753.md	B-hidden	derived with one premise	the bulk has one weightless wave of gravity and no other light one mixed in ("exactly" is against)	G
+L002	Unitarity forces the hole's inside to turn round and come out white (QB)	lemmas/BOUNCE-PROOF.md; BOUNCE-OPEN-725.md; BOUNCE-CLOCK-725.md; QB-793.md	B-hidden	derived with one premise	nothing is lost by the watch of whatever falls in, up to its end	B
+L003	Light's strength fades off our plane as cos² of the heavy field's angle ('676's law')	lemmas/FIELD-PROOF.md; BORN-675.md; LACK-769.md; FIELD-PROOF.md	B-hidden	still a choice	–	F
+L004	Our plane's two sides are alike	OTHERSIDE-684.md; ATTRACTION-694.md; RULED-702.md; BEND-887.md	B-hidden	derived with one premise	the bulk bends by one number on both sides of our plane	F
+L005	In every universe all that is even on a wall balances the bulk's pull; the dark energy is what is left	WALLS-652.md; LAW-653.md; FIVE-628.md; OPEN-FIELDS-784.md	B-hidden	still a choice	–	P
+L006	Our dark energy is a light field, an angle shared by six like copies of the separate field, at rest just where push and pull fit	LIGHTLAW-665.md; OPEN-FIELDS-784.md; COPIES-667.md; SHARED-671.md	B-hidden	still a choice	–	F
+L007	A horizon of N × 4 ln 2 Planck areas holds a README of N bits, and no more	lemmas/area_law5.py; TWO-PICTURES-734.md; HANDOVER-735.md	out of range	derived with named premises	a hole's edge looks empty to one who falls in; nothing is lost in a hole or left over	N
+L008	The bulk bends inward alike everywhere: one constant κ² = 1/ℓ² + 3/a² for every universe	PULL-641.md; CELLS-702.md; EDGES-845.md; SCALE-932.md	B-hidden	derived with one premise	no sheet carries a charge that shifts the pull (the law itself, said of sheets)	P
+L009	The three walls reach 1.5 to 6 of the bulk's least lengths	PERSPECTIVE-637.md; SIGMA-638.md; GAPS-8D-727.md	B-hidden	still a choice	–	P
+L010	The law across: gravity's own law as a quantum law, 28 parts push, eight bind	ACROSS-LAW-903.md; SUMS-907.md; STATE-938.md; QONE-939.md	B-hidden	derived with one premise	energy is the same in every run and one law holds for all states, with gravity in	G
+L011	The bounce looks the same run backward, so the white hole at n has our hole's mass	lemmas/BOUNCE-PROOF.md; BOUNCE-OPEN-725.md; TIE-732.md	B-hidden	derived with one premise	a hole's room counts its states (L007); nothing lost; alike run backward	B
+L012	Each cell's own push goes by the law of 729: a four-index field, whole steps, charged walls	LAW-729.md; BRIDGE-790.md; NEIGHBOURS-788.md	B-hidden	still a choice	–	P
+L013	A hole with a pull glows, and so gives off what it holds in small pieces, each its own way	GLOW-743.md; OUR-MOUTH-743.md; WITNESS-949.md; STEP-943.md	out of range	derived with one premise	a hole's edge looks empty to one who falls in	N
+L014	M's 'one exact energy' (133) is the energy of an empty hole with room for just N bits	LAWS.md; CHECK-742.md; ENERGY-785.md	B-hidden	derived with one premise	L007	N
+L015	Seven readings of ours in 744's list of laws stand as 'holds by ruling'	cypher-laws-2026-12-25/LAWS.md	B-hidden	against	against it: two other words of M's; for three more also things not shown	U
+L016	'44 rows are proved' with no premise beside them	WARPTHEOREM.md, register	B-hidden	still a choice	–	U
+L017	ℓ is no smaller than 0.667 nm	lemmas/data/warp_chain.json; STATEMENT-829.md; FIELD-ELL-778.md	B-hidden	against	against it: the Higgs gives no foot (L287), and M took it away (898)	P
+L018	A number of nature's is about 1 in the bulk's least length; what is far from that counts against a thing	THROAT-LAWS-764.md; QUANTUM-767.md	B-hidden	against	against it: 15 of 15 measured weights and lengths are far from one	P
+L019	Nothing pulls harder than it weighs, so what holds the lines weighs as much as they do	CHECK-776.md; MOVED-776.md	B-hidden	derived	–	B
+L020	Hops in the bulk under one least length don't count, so a pass of 42 clocks makes no loops in time	QB-793.md; CLOCKS-795.md	B-hidden	derived with one premise	word is handed on by a thing that fits into the hop	B
+L021	The README's turn sits one least length outside the face, so it is through in 44 clocks	NEAR-793.md	B-hidden	makes no difference	–	B
+L022	Opposite points of the hole's face are one point, with time kept	QB-793.md; CORE-792.md	B-hidden	derived with one premise	what reaches the face goes on through the same face	B
+L023	Where the faces meet each patch is packed full of bits that weigh nothing	SKIN-797.md	B-hidden	derived with one premise	a hole's room counts its bits (L007)	B
+L024	Lines last a write up to 1.4 of our plane's own scale	OPEN-CHARGES-761.md; WIDTH-781.md	B-hidden	still a choice	–	B
+L025	One number sets a plane's push, light and gravity together	HBAR-803.md	B-hidden	still a choice	–	P
+L026	Eight places lie one step from ours, 80 share a room with it	NEIGHBOURS-788.md	B-hidden	derived with one premise	further sheets stand there (M's 123, 246); 80 is a choice	U
+L027	An element lasts if it is as firm against splitting as lead and lives ten billion years	TABLES-689.md; POSITIONS-691.md	B-hidden	against	against it: thorium and bismuth last and are less firm than lead	K
+L028	Two cells attract most where their levels match, by the Method's rank rule	ATTRACTION-694.md	B-hidden	against	against it: with waves the strongest partner draws most	U
+L029	The separate field feels the heavy one in the plainest way	OURPLANE-660.md; MAKER-658.md	B-hidden	makes no difference	–	F
+L030	Offsets are spread evenly over universes	MANY-642.md	B-hidden	still a choice	–	U
+L031	ℓ = 7.43 µm has a reason	GRAVITY-853.md; SOLVE-648.md	B-hidden	against	against it: our shape has no closed circle	P
+L032	Gravity's law, kept at every place, gives light gravity's pace	CLAIM-824.md	B-hidden	in print	in print where nothing marks a rest and light's energy holds no slope of the shape	G
+L033	A plane's push is at most nine times ours	LAW-729.md; EDGES-845.md; BULKMAP-845.md	B-hidden	derived with one premise	the heavy field's strength is one (L076, itself a choice)	P
+L034	The README comes in as light falling in evenly from all sides, nothing thrown off	lemmas/arrival_small.py	B-hidden	still a choice	–	B
+L035	Only gravity in the bulk, so its one quantum field is the graviton	FIVE-628.md	B-hidden	against	against it: four crossing sheets take four makers	G
+L036	The turn sits where the bend is 1 in the bulk's own units	STIRRED-734.md; CLOCK-732.md; lemmas/BOUNCE-PROOF.md	B-hidden	derived with one premise	L002's watch, and no clock finer than its own hole	B
+L037	Any law of quantum gravity with one length turns space round at a set bend	WHICH-742.md	B-hidden	against	against it: three counter-cases in print	G
+L038	15,800 magnetic charges hold a body's mouth at the largest ℓ	SMALL-734.md; PARTICLES-702.md	B-hidden	still a choice	–	B
+L039	The room between two cold faces that look alike is 3.14 clocks deep	TWO-FACES-747.md	B-hidden	derived with one premise	what stands on the face pushes nothing sideways	B
+L040	The count of heavy less light particles never breaks, and the start had none	OTHERHALF-881.md	B-hidden	still a choice	–	K
+L041	The field that makes our plane has a second place of rest, so c(n) was born beside us	TWINS-889.md	B-hidden	still a choice	–	K
+L042	A light of the count needs the neutrino's other hand	COUNTLIGHT-884.md	B-hidden	derived with one premise	the count doesn't break by twos	K
+L043	Gravity's own law gives a slow atom's shells to the letter	LINK-870.md	B-hidden	derived with one premise	just three directions lie open, and a slow thing	K
+L044	The kinds have a light of their own in the bulk and mix by twos	OWN-879.md	B-hidden	still a choice	–	K
+L045	The sky allows 0.107 kinds of extra heat at most	ELL-SKY-890.md	B-hidden	in print	in print, if no neutrinos are over; 0.11 to 0.50 by the fit	K
+L046	Two bodies tied by gravity, cold and left alone, always share	PAIR-BODIES-904.md; SHARE36-902.md	B-hidden	derived with one premise	gravity neither trembles by itself nor follows averages	U
+L047	Two share fully when what they are to each other is settled in both ways	THREE-905.md	B-hidden	derived	–	U
+L048	All counts together come to nought	BIRTHS-896.md	B-hidden	derived with one premise	nothing lies outside the whole	U
+L049	The README is how the chain of its atoms is joined	WRITE-877.md	B-hidden	closed here	–	U
+L050	Which of the ten 3d seats stands in which column	CELLS-864.md	B-hidden	makes no difference	–	K
+L051	Glow worth a quarter of the README's energy is out at n first	WRAPPED-886.md	B-hidden	derived with named premises	an empty edge; lines on the hole; one size; half the glow to each plane	N
+L052	The leaks swing with the turn that makes c(n) our opposite	MATCH-938.md; TURN-788.md; INSIDE-702.md	B-hidden	still a choice	–	F
+L053	ℓ has to be over 22.4 of our Planck lengths	FLOOR-898.md	B-hidden	makes no difference	–	P
+L054	Four words fix ℓ at 7.5 to 10.7 µm	LENGTH-942.md	B-hidden	still a choice	–	P
+L055	Nothing gets back to before it left	TIME-917.md; ROUND-918.md	B-hidden	derived with one premise	all that travels runs forward in one shared time	U
+L056	Planes of ours and of c(n) can never grow into one tube	HOLDER-938.md; FIELD-742.md	B-hidden	derived with one premise	the heavy field has a value everywhere in the bulk	F
+L057	Every kind of matter keeps null energy at every point	lemmas/pointwise.py	out of range	against	against it: quantum fields	N
+L058	A hole's room is what its two sides share, so sharing makes the README's hole the corridor	SHARING-833.md; QUESTIONS-828.md; HOLDING-738.md; FLOW-713.md	out of range	still a choice	–	N
+L059	How many bits a hole has and which colour it is are partners	BOTH-797.md	out of range	derived with named premises	an empty edge; a hole's whole weight is a quantum's energy	N
+L060	A bulk jumps from weaker to stronger gravity and never back	EDGES-845.md; FLUX-839.md; LAW-729.md	out of range	against	against it: in skies that grow both ways are open	P
+L061	What surrounds a plane that keeps light on it has to be magnetic	BORN-675.md; lemmas/FIELD-PROOF.md	out of range	derived with one premise	light is a field of the whole bulk	F
+L062	The glow of a very hot small hole holds just the known kinds	WRITE-702.md; GLOW-743.md	out of range	still a choice	–	N
+L063	Seen without one light-like direction, a wave with no rest mass is Schrödinger's body	SCHRODINGER-714.md	out of range	in print	in print for a flat bulk, or one with a light-like direction alike everywhere	K
+L064	Energy along a light ray is never below nought on the mean	SPEC-717.md	out of range	in print	in print for a flat or evenly bent empty space; not across a sheet	G
+L065	Our plane holds even very narrow holes	BEND-887.md	out of range	against	against it: bare holes under 26 kg; 660 kg aren't held	B
+L066	Along each line of the hole run free lanes of charge	WRITE-877.md; EDGE-850.md	out of range	derived with one premise	the hole carries lines	N
+L067	The usual formula for a nucleus's weight, far from where it was fitted	NEUTRON-866.md	out of range	makes no difference	–	K
+L068	Heat's second law counts a hole's room	HEAT-892.md	out of range	in print	in print for small changes of a hole at rest and free fields	N
+L069	Two planes whose gap is free feel a second gravity, and light would bend wrongly	LACK-769.md	can't tell	in print	in print for one plane that pushes out and one that pulls in	G
+L070	Spare light makes good a loss of up to a half; none of it is there till half is over	INTACT-788.md	can't tell	in print	in print for a loss that strikes each piece by itself	N
+L071	The known kinds add up to +1 in a skin's bend term, so its sign isn't given	SKIN-760.md; QUANTUM-767.md	can't tell	derived	–	G
+L072	A hole drawn out into a thin thread breaks into beads within clocks	WEIGHT-784.md; KINDS-802.md	can't tell	in print	in print for a thread long beside its width, empty	G
+L073	Thick walls that cross obey a law with four fields	CROSSING-757.md	B-told	still a choice	–	G
+L074	The atom's 5g orbit shows how the corridor opens	MIMIC-687.md	B-told	still a choice	–	K
+L075	A part is an energy and its move the flow it drives, so all 36 join all 36	LAW36-PROVE-899.md	B-told	still a choice	–	K
+L076	The heavy field's strength is one	HEAVY-659.md; STEP-662.md; LINKS-781.md; HOLE-828.md	B-told	still a choice	–	F
+L077	The separate field has no direction (spin 0)	OURPLANE-660.md; LEAK-649.md	B-told	still a choice	–	F
+L078	Our plane is made by one closed field of spin 0 with row B5b's law	HEAVY-659.md; OURPLANE-660.md	B-told	makes no difference	–	F
+L079	A body's README is 2.5e28 bits: how it lies at its last instant, in the shortest code we wrote	STATE-706.md; POTENTIAL-719.md; SHARE-873.md; BITS-702.md	B-told	against	against it: water's measured disorder needs a shorter list	N
+L080	A law of our bulk keeps a white edge open (the one found for 850)	STATEMENT-829.md; EDGE-850.md; ELL-HOLES-890.md; NOBODY-907.md	B-told	still a choice	–	B
+L081	Two waves may have more energy together than the grain allows for one, and short waves keep light's pace	FAR-MOUTH-743.md; NOBODY-907.md	B-told	derived with one premise	one light cone, down to the least length	G
+L082	Over a hole's life our universe's record stays whole, by the island rule	lemmas/I3-PROOF.md; ISLANDS-702.md	B-told	derived with one premise	nothing is lost in a hole or left over	N
+L083	The separate field's strength fades as ((1 + sin u)/2)², so it ends on our plane while gravity passes	OPEN-FIELDS-761.md; INSIDE-670.md; INSIDE-702.md	B-told	still a choice	–	F
+L084	ℓ's top is 10.607 µm	FLOOR-898.md	B-told	in print	in print, measured: 68 in 100	P
+L085	Whatever is loose in the bulk thins out as heat while our sky grows; only what is held here weighs as matter	FIELD-855.md; OWED-908.md	B-told	derived with one premise	the shape is even along the walls	G
+L086	Older pages with a head of their own time: the nonlinear quantum law (A1 to A4, W2, Q1s) and the first corridor of eq. (17) (E-PASS, R1-COVER, SIM1, SIM2, B4D stages)	those pages	B-told	closed here	–	U
+L087	One N, one corridor	WARPTHEOREM.md, the theorem	B-told	derived with one premise	L007	N
+L088	Our universe is a thin plane in an endless empty bulk that bends inward (the Randall-Sundrum picture), its push fitted to the pull	lemmas/B1-MATTER.md	B-told	still a choice	–	G
+L089	ℓ from the dark energy: 7.43 µm by the dark dimension's Casimir number	lemmas/ell_de.py	B-told	against	against it: our shape has no closed circle	P
+L090	The formed hole settles, at the waves really used	lemmas/SETTLE-PROOF.md	B-told	derived with one premise	what is proved for small waves holds at the ones we use	B
+L091	The README is carried in by a shell of the bulk's own gravity waves of one wavelength	lemmas/SOURCE-PROOF.md	B-told	still a choice	–	B
+L092	Between two steps all else stays as it was (the one statement's rule)	STATEMENT-829.md	B-told	still a choice	–	U
+L093	Which six languages there are, and what each one does with a table	docs/CYPHER.md; ../paper/THE-HIERARCHY-LAW.md	B-told	still a choice	–	U
+L094	What a closed table calls for is there, or is missing	CYPHER-LAWS-744.md	B-told	still a choice	–	U
+L095	Positions 2a, 2b, 2c, 2P: G twice, a Planck length changed, a table without exceptions	lemmas/p2_matter.py	B-told	makes no difference	–	P
+L096	Position 2's G is at most 2^141.6 times ours (gravity the weakest force)	WARPTHEOREM.md, named hypotheses	B-told	still a choice	–	P
+L097	Dark energy never falls below w = -1	rows Z3c, Z3d	B-told	derived with one premise	no part's weight and push add to less than nought, each kept by itself (L057, against)	P
+L098	654's two demands: one dark energy for every witness, and nothing left over at rest	RESTORE-654.md	B-told	still a choice	–	F
+L099	The dark energy is the unrest of the bulk's fields, reckoned at one loop, gravity counted as five plain fields	SOLVE-648.md; FERMION-633.md	B-told	still a choice	–	P
+L100	A universe whose push misses by a like part ends in a time that goes as 1/g: weaker lasts longer	EDGES-845.md	B-told	derived with one premise	the push misses by a like part	P
+L101	The field of 649 sets the bulk's bend as −K exp(2ν × value), with ν = 1	BULK649-857.md	B-told	still a choice	–	F
+L102	A field holds a plane at its depth: its value there is locked, and counts from its own place	DEPTH-823.md; VALUE-823.md	B-told	still a choice	–	F
+L103	A field that doesn't swing, the seventh, carries the value while the six rest at nought	VALUE-823.md	B-told	still a choice	–	F
+L104	A universe with a light of its own that falls behind: a clock on its plane, or a metric with stiffness	EQNS-807.md; ORIGIN-807.md	B-told	still a choice	–	G
+L105	Sizes picked for examples: ℓ = 8.24 µm and 0.667 nm; twice our gravity; a wall of half the least with ten steps	SOLVE-648.md; EDGES-845.md	B-told	makes no difference	–	P
+L106	Dark matter of a stronger neighbour fills its sky as ours does	WEIGHT-853.md	B-told	still a choice	–	U
+L107	The share of gravity's wave at a place is a chance, and stands for a universe's chance there	CHANCE-852.md	B-told	still a choice	–	U
+L108	The bulk's gravity can be kept as one number, spread over values: one factor in front of the whole law	LAW-734.md	B-told	makes no difference	–	G
+L109	The throat has room for just the bits that are shared: one face when all N are, two before	EXISTENCE-741.md	B-told	derived with one premise	the least surface counts what is shared (L058, itself a choice)	N
+L110	Gravity has a shape for each branch of a superposition	BOTH-752.md; WAVE-753.md	B-told	derived with one premise	nothing ever drops out of the whole	G
+L111	The hole's thin end along the walls closes where it is one to three grains across	SHAPE-8D-727.md	B-told	still a choice	–	G
+L112	Light goes on along the inside at its own place, so the README comes out over as long as it went in	CROSSING-725.md	B-told	derived with one premise	the inside is alike all along, and the light too weak to change it	B
+L113	The rule at the middle doesn't care how the outside clocks are set; so both masses keep one sum	TIE-732.md; BOTH-ENDS-732.md	B-told	derived with one premise	light keeps its colour on the way (L112)	B
+L114	Each side turns round by itself, or all crosses: nature's rule is the crossing one	JOIN-729.md	B-told	still a choice	–	B
+L115	Laws 2 and 3: gravity whose empty mouths are cold at every weight, with a way through	LAW-743.md	B-told	against	against it: two weightless gravities can't mix	G
+L116	A wall is the border of two unlike magnetic fillings, equally deep	MAGNET-754.md	B-told	against	against it: light would run free in such a wall	F
+L117	Strings of the bulk's natural strength run through both mouths, 3.6 billion of them	COLD-748.md; TENSION-750.md	B-told	against	against it: the strings bunch up in 7 clocks	B
+L118	All that moves in the bulk has no rest mass and knocks into nothing; its motion makes the shape	WAVE-753.md	B-told	against	against it: whatever weighs is felt by all, and the heavy field has rest mass	G
+L119	Both universes were born inside one hole of the bulk	BIRTH-730.md	B-told	still a choice	–	K
+L120	Potential means the odds of all later courses; the energy conditions of 686 are gravity's four	POTENTIAL-719.md; SPEC-717.md	B-told	still a choice	–	U
+L121	The light that writes is sent to one point as narrow as the mouth, to 1 part in 100	MOUTH-720.md	B-told	still a choice	–	B
+L122	The corridor begins by a cut on a whole sphere, all at once and at full size	OPENING-741.md	B-told	still a choice	–	B
+L123	A field with opposite values on the two planes holds them apart	GAP-769.md; TURN-788.md	B-told	still a choice	–	F
+L124	Each bit on the face passes from black to white, once in some seven clocks	BOTH-797.md; ONE-798.md	B-told	against	against it: with nothing below nought a bit needs 9.5 clocks	N
+L125	Black here and white there can be joined one way only, as a law	KINDS-802.md; CLOCKS-795.md	B-told	against	against it: a still open way lets back as much as over	B
+L126	A thin holder keeps one straight line: its push is a set part of its weight	STEADY-760.md; SKIN-760.md	B-told	derived with one premise	the dents are small, and the stuff answers by its weight alone	B
+L127	Across the throat lies a skin with nothing but a bend term of its own, 1 to 16 least lengths strong	SKIN-760.md; QUANTUM-767.md	B-told	still a choice	–	B
+L128	The heavy field has a second wave, so our plane can come as a pair	GAP-769.md	B-told	against	against it: every known particle would have a twin, and none is seen	F
+L129	A value that differs from plane to plane has a field on the plane with two rest places	BRIDGE-790.md	B-told	derived with one premise	two planes are joined into one sheet, each at rest at its own value	F
+L130	If the weights are a hair heavier where the holder's value is nought, waist and weights keep their middle	TURN-788.md; BRIDGE-790.md	B-told	makes no difference	–	F
+L131	The strong and the weak force fade off our plane as light does	OPEN-FIELDS-761.md	B-told	still a choice	–	F
+L132	A full hole lets go	INSTANT-830.md	B-told	still a choice	–	B
+L133	Lines tear in the middle, or stay whole to the end, as the case is told; E's weight fades by hand	ONEHOLE-834.md	B-told	still a choice	–	B
+L134	A README's light has the colour 1.035 c/r_h, 4e27 quanta for 2.5e28 bits	CHECK-758.md; LACK-769.md	B-told	still a choice	–	B
+L135	Threads of electric lines run through the filling and pull alike at any length	HOLE-828.md	B-told	derived with one premise	the filling squeezes electric lines into a thread of fixed width	B
+L136	What goes over is E alone, and as much is set free beside the copy	ENERGY-785.md	B-told	derived with one premise	n's matter is of our kind and is kept	N
+L137	Finds are weighed as hard, new or small, and the shape with fewest wins	THROAT-LAWS-764.md	B-told	makes no difference	–	U
+L138	The bulk is filled with the count by threes or fours, or a feeble whole light of it runs there	FIELDS-885.md	B-told	still a choice	–	K
+L139	An edge in the bulk, where the neutrino's other hand changes the sign of its weight, lies on z(n)'s plane and makes its neutrinos heavy	REGION-869.md	B-told	still a choice	–	F
+L140	In a(n) the kinds of the muon's and the tau's family come and go only in pairs	LAW-879.md	B-told	still a choice	–	K
+L141	In a(n) the electron has −1/2 and the tau's neutrino, heavy, pays with −1/2	HALF-876.md	B-told	still a choice	–	K
+L142	Hands that go to and fro between our plane and c(n)'s sort matter from its opposites	SORTING-884.md	B-told	still a choice	–	K
+L143	The hole from which we and c(n) came, and its ways weighed by warmth	BIRTHS-896.md	B-told	still a choice	–	K
+L144	Our plane was never hotter than its own push	OLDHOLES-887.md	B-told	still a choice	–	P
+L145	The nine particles' weights are depths in our plane	ELL-MATTER-890.md	B-told	still a choice	–	P
+L146	A region is a stretch of amounts between cuts, and the 37 rulers and their cuts are the ones that count	REGIONS-872.md	B-told	still a choice	–	U
+L147	The top quark is held in our plane 1.2 times as firmly as light, and the Higgs is spread as light is	FOOT-890.md	B-told	against	against it: our vacuum lasts	F
+L148	Between our plane and n's the depth is level, for like planes stand only so	SHEETS-904.md	B-told	derived	–	F
+L149	Strong force and light thin out apart, on sheets inside our plane	AXIS-866.md	B-told	still a choice	–	K
+L150	One hole gives one law and one warmth, so c(n) and we got as much of everything, with the sign turned	TWINS-889.md	B-told	derived with one premise	one hole with an even, fair start	K
+L151	Known laws leave 26 amounts free; 23 have no ruler in the bulk, and ten of those the map lacks (846)	AXIS-866.md	B-told	in print	in print, for the known particles with three weighing neutrinos	K
+L152	The far foot of the bulk, once warm, is a fluid with the least rub	FLUID-892.md	B-told	derived with one premise	the bulk's law is Einstein's in its plainest form	K
+L153	A closed table asks for what lies between things already seen (the cypher program on fields and counts)	MISSING-882.md	B-told	against	against it: it finds as much in made-up worlds	K
+L154	Pages on a layered guide for issue 7 (METAL-869, RIM-869, GRIP-869): known laws, with a rate of knocks put in	METAL-869.md	B-told	not tried	–	K
+L155	A neutrino's tie goes as 1.5e-9 to the power p, p a weightless number of the plane, nought at z(n), one with us	CHECK-REGION-869.md	B-told	makes no difference	–	K
+L156	Two crossings can stand a step apart along a wall, held by a further turn of the walls' field	STEP-943.md	B-told	still a choice	–	F
+L157	n has a light of its own because light's strength goes with the walls' angle too	STEP-943.md	B-told	against	against it: such a light would share ours	F
+L158	c(n)'s plane is held 0.28; 0.014 r off by shut-in copies that pull and the heavy field that pushes	HOLDER-938.md	B-told	still a choice	–	F
+L159	With n's plane down the depth the light field's rests part three and three, and that step is our dark energy	OTHER-944.md	B-told	still a choice	–	F
+L160	ℓ steps by four counts of lines, so ℓ N comes on rungs	ELL-QUANTUM-912.md	B-told	still a choice	–	P
+L161	The corridor is there when all N bits are shared, not in part	NOBODY-907.md; QONE-939.md	B-told	still a choice	–	N
+L162	«Joined» means oxygens under 3.5 Å with the hydrogen within 30 degrees	CODE-939.md	B-told	still a choice	–	N
+L163	Stars at n need its gas to weigh 0.015 to 0.04 of ours here	SEEN-945.md; POP-948.md	B-told	derived with one premise	a disc of gas like ours, in our own dark halo	U
+L164	A neighbour makes and pairs holes as we do, so 348 merged pairs bound its weight	HOLES-948.md	B-told	still a choice	–	U
+L165	n's plane is there all along, and the hole only makes it «here»	REACH-907.md; NEAR-938.md	B-told	derived with one premise	a whole turn of the heavy field is what makes a plane (M's 660)	U
+L166	The guide's anchor: free weights, or an even layer with a 50-turn law; a wall held by hand	GRIP-906.md; GRIP-948.md	B-told	not tried	–	U
+L167	The hint is luck or not by a rule fixed before the fit	FIT-927.md	B-told	in print	in print, as a rule of counting	U
+L168	Every front keeps the one light cone, gravity's own too, in the bulk	lemmas/RULED-PROOF.md; LAW-653.md; RESTORE-654.md; LAW-SUMS-755.md	ruled	derived with one premise	L001 as we use it	G
+L169	In a closed index any two cells can be laid over one another and are then entangled	CONDITIONS-686.md	ruled	closed here	–	U
+L170	For the whole weight and push add to nought	HEAT-892.md	ruled	derived with one premise	the whole looks the same to all who move (M's 822)	U
+L171	The bulk itself moves, for our sky grows in it: 'that is measured'	FROM4D-909.md	ruled	derived with one premise	our plane is a part of the bulk	G
+L172	Our bulk is in a state that shares, between our cell and n's	lemmas/RULED-PROOF.md; CONDITIONS-686.md; TABLES-689.md; ISLANDS-702.md	ruled	derived with one premise	our bulk with its planes is near its least state, or a warm one	U
+L173	The bulk is filled with condensed magnetic charge	lemmas/FIELD-PROOF.md; OPEN-CHARGES-761.md; AXIS-866.md	ruled	derived with one premise	light is a field of the whole bulk (L061)	F
+L174	The whole inside, and the README, go over as one whole	lemmas/BOUNCE-PROOF.md; STROKE-755.md; INSTANT-830.md	ruled	derived with one premise	nothing is lost at any place (as L002)	B
+L175	Nothing with rest mass crosses, only information	LIGHT-750.md; HILL-751.md; LIGHT-775.md	ruled	derived with one premise	the hole carries 58; 37,000 lines or more	N
+L176	A turned sign makes another cell	POSITIONS-691.md; ATTRACTION-694.md; MIRROR-795.md; TURN-788.md	ruled	still a choice	–	U
+L177	Every arrangement is there at once	RUBIK-818.md; STILL-817.md; BIRTHS-896.md	ruled	still a choice	–	U
+L178	The bulk's shape: our plane and three walls, all alike, at right angles, running through	PERSPECTIVE-637.md; CORRIDOR-8D-727.md	ruled	still a choice	–	G
+L179	One gravity, the bulk's, leaks into each universe in its own strength	LACK-769.md; AXIS-866.md	ruled	derived with one premise	L001 as we use it, and no plane adds a gravity of its own	G
+L180	The core brings every part to the bounce	WARPTHEOREM.md history 422	ruled	derived	–	B
+L181	One beat for all (814), so no heat at any depth when at rest	HEAT-892.md	ruled	derived with one premise	one beat for all (M's 814)	P
+L182	The corridor's length is the bits by which n's story differs from ours	lemmas/r4_length.py	ruled	makes no difference	–	N
+L183	ℓ is a pixel, essentially a qubit	ELL-SOURCE-890.md	ruled	still a choice	–	P
+L184	Habitability says where someone can ask, never which values are positions	MANY-642.md	ruled	still a choice	–	U
+L185	Our E stays with us; or goes over with the README	ENERGY-785.md	ruled	derived	–	N
+L186	Position n's face stays white until the README is out	lemmas/RELEASE-PROOF.md	ruled	against	against it: known law gives the white face 35.8 to 67 clocks	B
+L187	Null energy is never violated, net along each ray	WARPTHEOREM.md (Z)	ruled	against	against it: light-like quanta that cross our sheet (the board's wording, not M's)	G
+L188	The far face's closing gives n's own energy, and the build uses just that	rows E2, E3, R5	ruled	still a choice	–	B
+L189	The hole is only as wide as the README needs, and never changes size	WARPTHEOREM.md (G), (H)	ruled	against	against it: the hole shrinks as the README leaves	B
+L190	An object is its last instant's labels; its motion isn't in the README	row ENCODE, R1	ruled	still a choice	–	N
+L191	Where the bulk's bend reaches its grain, bounds are asked and no evolution	rows B4ds, B3s	ruled	in print	in print: known laws speak for low energies only	B
+L192	The fourth field is a weak, light one	LIGHT-664.md	ruled	still a choice	–	F
+L193	A cell is a universe defined by its energy conditions and their amounts	CONDITIONS-686.md	ruled	still a choice	–	U
+L194	A separate field beside gravity leaks in; two leaks, G and the dark energy	LEAK-649.md; CONSTANT-656.md	ruled	derived with one premise	654's two demands (L098, itself a choice)	F
+L195	Gravity on our plane is never nought, only near it	NEARZERO-673.md	ruled	derived	–	G
+L196	Gravity passes through our plane	SHARED-671.md	ruled	derived with one premise	both sides of our plane are bulk, and no mirror	G
+L197	The whole bulk is all motion at once, every speed alike	STILL-817.md	ruled	derived with one premise	nothing lies outside the whole	G
+L198	A universe is where the chance is best; an edge is where nothing is	CHANCE-852.md	ruled	still a choice	–	U
+L199	Universes with more gravity don't last long; weaker ones last longer	FLUX-839.md; EDGES-845.md	ruled	derived with one premise	the push misses by a like part	P
+L200	Mass in the bulk is motion in its other directions	BULK-635.md	ruled	derived	–	G
+L201	Speed is no factor through the bulk; a change keeps a front	MOTION-723.md	ruled	derived with one premise	L168	G
+L202	The least length is the smallest that two things can show each other	HORIZON-GLOW-745.md	ruled	derived with one premise	there is a least length at all	P
+L203	Nothing with an inner horizon or with loops in time stands	DIMS-767.md; CLOCKS-795.md	ruled	still a choice	–	G
+L204	Two positions have one corridor between them at a time, and a second way round can only be the bulk	THROAT-LAWS-764.md; ONEWAY-772.md	ruled	closed here	–	U
+L205	In the middle sits gravity itself, no matter; the corridor's magnetism is part of it	CORE-792.md	ruled	derived	–	B
+L206	Only the bulk needs to know the difference between two (865)	PARTS-864.md	ruled	derived with one premise	the two share fully	U
+L207	An object has one geometric definition at every position (875)	WRITE-877.md	ruled	still a choice	–	U
+L208	The glow is part of the corridor and no witness (861)	WRAPPED-886.md	ruled	derived	–	N
+L209	Each region is one hole, from which its universes were born (896); 282 gives way for them (895)	BIRTHS-896.md	ruled	still a choice	–	K
+L210	Things are nothing but motion in the bulk (635, 'likely')	LINK-870.md	ruled	still a choice	–	G
+L211	Each universe has its own ℓ, leak and values	item 650	ruled	derived with one premise	each universe's gravity is its own (M's 650), and like walls	P
+L212	There are no Cauchy horizons; every moment settles what comes	item 484	ruled	against	against it: by Einstein's law a thin thread pinches off	G
+L213	No bulk is ever empty	item 320	ruled	derived with one premise	some plane in the bulk holds a weight, and its pull reaches through	G
+L214	The hole's glow is part of the corridor	item 861	ruled	derived	–	N
+L215	n's side lies behind the hole's face, black here and white there	items 726, 758, 798	ruled	still a choice	–	B

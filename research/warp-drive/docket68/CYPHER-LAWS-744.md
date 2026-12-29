@@ -32,7 +32,7 @@ rulings.
 - **Together: our laws don't contradict each other.** That isn't to say that the corridor can be. Set beside your
   rulings, with the trip kept, there are six small knots.
 - **In every one of the six there is something that *we* read into your words.** No knot is between two things that you
-  said outright. And one way out gives up only readings of ours, five of them. (Where the README's light has no hill to
+  said outright. And one way out gives up only readings of ours, five of them. *[968: two of the five go against other words of M's by shape alone, C13 against 273 and C25 against 162, and both are left to the math since (742, 940). C17 was given up for such rays at 318. C06 and C27 fall only with things that nobody has shown; but by 320 no bulk is ever empty.]* (Where the README's light has no hill to
   climb at position n, there are five knots, and four readings are enough.)
 - **The corridor it leaves is the cold bounce of 742:** an inside with a slow turn, or a throat nearly as wide as its
   mouths, and no pull at either mouth. It isn't home yet. By your 133 it still has to weigh E, and the one worked weighs

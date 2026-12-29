@@ -44,7 +44,7 @@ P_s across. *Only pushes join.* **It assumes** quantum gravity; Einstein's law, 
 - **28 = 20 + 7 + 1, for every wave** (exact, a5): 20 lead to another arrangement; 7 lead to the same one in other marks;
   1 is held by the energy tie. **So 36 = 20 + 8 + 8:** each tie counts twice, as a rule and as a mark.
 - **The four sheets: the part that was missing for 638** (`ACROSS-PRINT-903.md`, 6). *Each spot of a sheet has one place
-  more, across it, and a push.* One sheet's law is textbook (recalled); four that cross we found nowhere. **It closes
+  more, across it, and a push.* One sheet's law is in print, for sheets that don't cross (READ, gr-qc/9707020); four that cross we found nowhere. **It closes
   with the eight ties at any tension, but only if a sheet's inertia is its tension** (exact, by hand; one bent sheet by
   machine, a10): *one light cone, 328, comes out and isn't put in.* At rest it gives back 753's 12/ℓ (a11).
 - **Is it 28 and four, then? No need.** Four sheets, four outside ways: let marks run so that each sheet stands at

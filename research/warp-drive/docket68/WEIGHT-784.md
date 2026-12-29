@@ -42,7 +42,7 @@ and snaps shut; let down slowly, the weight ends on the tube's narrowest place, 
 - *A lump held by its own gravity has no size* (exact, by scaling): so near, its draw and its wish to spread both go as
   1/size². Heavier than one weight it falls in, lighter it flies apart.
 - **A hole drawn out from plane to plane** (own lead, W11) pulls with weight/(2 × length): 7e-7 or 1e-9 E would do. *But
-  it is so thin that it breaks into beads* in 2e-6 or 3e-9 clocks (recalled). One that doesn't break weighs 1.4 E. Lines
+  it is so thin that it breaks into beads* in 2e-6 or 3e-9 clocks (READ, hep-th/9301052; 968: e-fold in 11 of its own radii). One that doesn't break weighs 1.4 E. Lines
   of a field that is free in the bulk might keep it whole (deduced); none is known.
 ## 3. What is heavy enough
 - **Small holes in a ring** (W6, W8). One would be 0.066 or 0.013 a wide, so packing isn't asked. Twelve on a plane last

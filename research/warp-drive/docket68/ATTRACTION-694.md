@@ -40,7 +40,7 @@ is the pull.
 | 10 | 0.10 |
 | 100 | 0.01 |
 
-This is your 687 as a force. A cell is drawn most to the one that mimics it. It is also what holds two atoms together in
+This is your 687 as a force, for two levels with one tie. *[968: where waves do the pulling a stronger partner draws more; of partners equally strong the likest draws most (exact).]* A cell is drawn most to the one that mimics it. It is also what holds two atoms together in
 a molecule: they share an electron, and the bond is strongest when their levels match.
 
 **It works over a distance (computed).** The pull grows by the same factor for every step closer. Unlike cells pull less

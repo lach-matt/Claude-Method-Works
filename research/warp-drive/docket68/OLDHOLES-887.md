@@ -118,7 +118,7 @@ the lines? **To look for:** dark lumps of 1e19 to 1e22 g, by lensing. Weigh one,
   *Surest:* the laws in 1, the ratio in 2, place 9, the books. *Least:* 0.5; how much falls in; what our plane bears.
   *Not worked:* walls as mothers (and if they sweep up our poles); a strong light in the heat; spin. **For M, in plain
   words** *(Q2, one text for both pages)*. Nobody has seen an old small hole. In our bulk they could still be all the
-  dark matter, for the bulk's bend holds even very narrow ones at our plane, as long as the bulk is alike on both our
+  dark matter, for the bulk's bend holds even narrow (not under 26 kg; 660 kg) ones at our plane, as long as the bulk is alike on both our
   sides. Weighing one *(887)* wouldn't give the length we lack, only a limit, and only if three guesses hold. Its weight
   and the hum of its birth together would give it, and LISA may hear that hum. Can the missing half sit in old holes?
   Not if they had to eat it: they were born too hot. But your one object with two faces opens another way. Let lines of

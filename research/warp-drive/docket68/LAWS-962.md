@@ -33,7 +33,7 @@ is ours. QB has named the clock since 726, and "proved on QB" says so sixteen ti
 
 | | law | if it is false, untouched | what falls | two directions, or a test |
 |---|---|---|---|---|
-| 1 | Light fades as cos² ("676's law"). W 3 | that lines hold the hole, that there is no most, that charge goes in whole steps: they need 660 and 676 only (own proof, any fading) | amounts: least charge, 15,800, the strongest field's tie to ℓ, "a second kind of light" | what a filling makes beside a wall; every tie that mirror and full turn allow. *First: 834's one hole by the plain law* |
+| 1 | Light fades as cos² ("676's law"). W 3 | that lines hold the hole, that there is no most, that charge goes in whole steps: they need 660 and 676 only (own proof, any fading) *[968: "no most" also needs that light's strength goes by the heavy field's value; a filling with a reach of its own has a most]* | amounts *in strong fields*: the strongest field's tie to ℓ, a pole's weight, "a second kind of light" *[968: the least charge and the 15,800 are weak fields, 2e-8 of the push, and stay for any fading]* | what a filling makes beside a wall; every tie that mirror and full turn allow. *First: 834's one hole by the plain law* |
 | 2 | Our two sides are alike. W 4 | the small end's rows | O3, WRITE, GMID lose their argument; the middle of G1, G3, B3, B4d, I3; three copies a side | the heavy field's law reads the same for either sign (702); like walls and one constant (727). Test: old bare holes |
 | 3 | The bulk's law is Einstein's exactly. W 1 | sizes and energies at a hole: a further term counts 4e-19 there for a body | the word "exactly"; B8's ground; what is told of the walls, where such a term may count as much as the first | every edge counts bits by its area alike (761); a massless wave that pulls on itself. Test: a balance under ℓ |
 | 4 | Unitarity forces the bounce. W 2 | M's 273 as a choice; the coin; the one hole | "forced"; QB's own ground; 16 rows go back to the older one | B10's field has this clock (732); a least area; why the size can't be time |
@@ -42,7 +42,7 @@ is ours. QB has named the clock since 726, and "proved on QB" says so sixteen ti
 | 7 | Six copies swing our dark energy. W 6 | all rows | half of question 3; "three alike or none"; 7.5 to 10.7 µm; the tide | the walls' own fields; symmetries that gravity guards. Test: does dark energy change? |
 | 8 | Push balances pull in every universe. W 5 | all rows; that ours fits is measured | 665's floor, "for ever", 654's match | a closed whole of total nought (958); whole charges |
 | 9 | The law across. W 10 | all rows; "n's sky weighs on ours" (785, 750) | 903, 907, 920; the README going over by a law | that what quantum matter bends can't be only given. Test: a weight in two places |
-| 10 | A hole of N areas holds N bits. W 7 | the shapes and the laws | every size, energy and clock of a README | the first law (done); a count of states, for special holes only. No test in sight |
+| 10 | A hole of N areas holds N bits. W 7 | the shapes and the laws | every size, energy and clock of a README | the first law (done); a count of states, in print for any hole since 2022 (968). No test in sight |
 
 ## 3. What did M say?
 | told as M's | M's words | so |
@@ -55,7 +55,7 @@ is ours. QB has named the clock since 726, and "proved on QB" says so sixteen ti
 | white hole as heavy as ours | 111: "one energy read from two sides"; 240: "not equal to ours", of an n with other laws | equal energy is M's; that the bounce gives it, ours |
 | the light field's law | 664: "a weak/light field ... likely"; 667, on the copies: "we need to derive it" | the kind is M's, the law ours |
 | "nothing so short means anything" | 606: "unphysical for any 4D object or smaller" | M spoke of things in four |
-| E as the one energy | 133: "only one exact energy needed"; 432: "It is the README itself" | M's; that it is E(N), ours |
+| E as the one energy | 133: "only one exact energy needed"; 432: "It is the README itself" | M's; that it is E(N), ours, with M's yes at 136 (1) (968) |
 | 162, 163, 183 | "only the size that is needed"; "All together, one whole"; "never violated as a pair" | M's; 163 said of the hold (960) |
 | one beat for all, "ruled" | 814: "I suspect that this is true for all universes" | a guess of M's |
 | the README is the chain | 877: "one pole shows every pole in a chain" | M's; which chain, ours |

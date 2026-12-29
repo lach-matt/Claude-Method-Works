@@ -113,7 +113,7 @@ the corridor as a ring of superconductor keeps magnetism (deduced).
   that, 10⁻⁸ at the worst.
 - *Left:* those lattices were tiny, 4 to 8 steps a side, and the authors had "not made any detailed study of the
   continuum limit". A later one, for another kind of field, found signs that light gets a mass there (READ, 1510.07601,
-  p. 6). Nobody has put in a plane made by the heavy field, or the cos² law. That law is still a "suppose".
+  p. 6). Nobody has put in a plane made by the heavy field, or the cos² law. That law is still a "suppose". *[968: put in, in print's own model of a filling: it isn't cos², nearest if light weighs twice the heavy field there.]*
 - *The hole's own kicks, added up* (computed, K11). All kicks of a write come to 0.6 to 1.5 times the hole's heat, even
   if every quantum left into the bulk. Its well with 15,800 charges is 64 deep. Over the life the well gains on the
   kicks. The start is the worst, 44 to 1. *So it stays.* 14,700 charges would do.

@@ -1,0 +1,24 @@
+id	claim	theirs	mine	how	source	weight
+L015	six clashes, eight ways out; counts with one reading out	6, 8; 5,8 4,4 5,8 5,4 5,8 6,8 6,8	the same	own solver, k01	laws.json, conditions.json	stands
+L015	readings denied	five, or four since 755	two by shape alone (C13, C25); C17 with Einstein's law; C27 with a hill at n; C06 with three things not known	k02, k03	M 162, 273	falls as told
+L015	since 755	four	five by the page's own standard (B8's law taken, the README's light on one cone)	k04	M 755	changes
+L015	what is missing without the readings	the same	five in every way out; the one way left owes 12; the cheapest of eight owes 7	k05	CYPHER-LAWS-744.md 4	falls as told
+L015	M's words behind the readings	130, 131, 183, 111, 133, 273	also 110 (split on offer), 162's own sentence, 318, 320, 742, 940	k10	M-RULINGS	passed over
+L016	rows that rest on one that says less	8	8	k07	WARPTHEOREM.md, register	stands
+L016	rows that state all they take	7	10 by their own table (H3, B6, I2 too)	their table run	find_968_U.py	falls
+L016	take that the hole stays at the middle	10, 1 says so	none takes it; ten speak of a hole at the middle	k08	RULED-702.md 1	falls
+L016	take Einstein's law in the bulk	33	35 (Z3c, Z3d, B2 in; B5b out)	k08	z3d.py D1, nature_rows.py Z1, pointwise.py P2	changes
+L016	take like sides	5, all told	11, 8 told	k08	register; b1_matter.py A1	changes
+L016	take energy along light never below nought	8, 1 says so	8, 1 says so	k08	register	stands
+L016	rows for 'before quanta'	Z3a, Z3c, B5pu, B5px	those and B5a; in Z3c at the head	k09	READ gr-qc/0406098 p. 1; 1208.5399 p. 1, 8	changes
+L030	shares by lumps	6, 34, 64, 33 in 100	6.4, 33.6, 63.9, 33.0	k11	own sum	stands
+L030	an even spread, print's stars	0.5 in 100, middle 539	0.5 to 12.9 in 100, middle 539 to 8.0, by whose stars	table read	READ 2411.07301 pp. 18, 19 (Table 1)	falls as told
+L030	our light field	31 to 58 in 100	by lumps 31 to 58; with stars in full 11 to 54	k12, k13	own fit to print's two rows	changes
+L028	who draws most by waves	the strongest, not the likest	the strongest; of equally strong ones the likest	k15, Lean likest_draws_most	own proof	changes
+L026	places one step off; sharing a room	8 at the most; 80 in the square grid	the same	k14	READ abstract math/0309430; hep-th/9912125 p. 8	stands
+L046	bits shared at 1.1, 2, 10 times	0.3, 0.014, 3e-5	0.284, 0.0143, 3.3e-5	k16	own sum	stands
+L047	settled both ways	one state	one state, 2 to 7 steps	k17	own sum	stands
+L048	premises	one: nothing outside the whole	two: also a true mirror of charge, side and time with gravity in	read	READ 2311.09978 p. 1	word changes
+L055	premise	one shared time that all run forward in	the law itself, said over	k18, Lean law_is_order	CHECK-TIME-918.md 3 had it	word changes
+L057	the ray's sum serves all six rows (page N)	yes	no: not across our sheet (page G), not for 'at every epoch'	k19, Lean sum_is_no_epoch	FIND-968-G.md g14; READ gr-qc/0406098 p. 1	falls
+all	215 laws, one word each	seven tables	12 in print, 11 derived, 60 with one premise, 3 with named ones, 13 no difference, 27 against, 83 a choice, 4 closed, 2 not tried	k20	WORDS-ALL-968.tsv	counted

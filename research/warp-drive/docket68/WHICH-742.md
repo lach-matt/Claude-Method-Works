@@ -72,7 +72,7 @@ the sphere is trapped and all goes on to nought (recalled). Ordinary weight only
 **Row 3: a law or a count.** *Suppose* that quantum gravity has one length in it and turns space round at a set bend
 (nobody has shown it). Then the least sphere grows as N^(1/6), and the mouth as N^(1/3) (exact, W4). So w falls as
 N^(-1/6), and one law gives w = 1 for *one* size of README only. For QB that is 176 to 1,250 bits. For those the bounce
-*is* the one face. For a body it would take a number 7e16 away from natural. And at w = 1 QB has nothing to say, since
+*is* the one face. For a body it would take a number 7e16 away from natural *(a size, no reason against it: 968)*. And at w = 1 QB has nothing to say, since
 it is worked for the inside (deduced).
 
 **Row 4.** Clocks till the colours are off twofold: 64 (w to 0.1), 75 (0.5), 149 (0.9), 455 (0.99), 4,400 (0.9999). On

@@ -68,7 +68,7 @@ The skeptic found that `body_bits.py`'s code refuses a molecule with three bonds
 In simulated water 6 in 100 have five (READ). A README with no tolerance needs a code for every arrangement. That code is
 now written and read back, on crowded networks and on bonds thrown down at random. It costs 1 bit a molecule more, so a
 body's count goes up by 6 parts in 100. The count is kept at 2.5 × 10²⁸, since the shortest code isn't known to better
-than a factor of 5. The model is ice with its bonds switched about, not simulated water.
+than a factor of 5. *[968: water's measured disorder puts the shortest under 2.2 × 10²⁸.]* The model is ice with its bonds switched about, not simulated water.
 
 ## What it asks of the read
 

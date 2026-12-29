@@ -138,7 +138,7 @@ most: `CHECK-FELT-912.md`, 1.)*
 | **the strongest** | 1e16 to 4e16; 7e18 to 3e19 | not known *(E2)*; 9 to 71 beats if its push is far off | the fit | g exact |
 
 **(b) Light's strength** (gravity ours). *The universe's life: the same all along* (exact). What changes is its matter:
-all of 360 elements last at 0.2, 240 at 0.305 (as firm as lead, our own rule, no shells), 120 at 0.65, 90 at ours (READ
+all of 360 elements last at 0.2, 240 at 0.305 (as firm as lead, our own rule, no shells; thorium is less firm and lasts, so up to 0.39: 968), 120 at 0.65, 90 at ours (READ
 691, 800); carbon goes at some 12 times (estimate, 75 over light's strength). A star burns as light² over gravity
 (recalled). Print's bar: g under 120 times light's strength (READ). **(c) Magnetism** (a filling, x of the depth's own
 part). At x = −1, −0.75, 0, 3, 99 gravity, and the push that then fits, is 0, 0.5, 1, 2, 10 times ours, and a jump's

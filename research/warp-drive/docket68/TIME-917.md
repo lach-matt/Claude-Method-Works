@@ -26,7 +26,7 @@ of what two sides share. *Clock's move*: a step on in time. *Stretch*: all times
 - **What unrolls time: our plane** (exact, k06, k08). It takes the round clock away; its own clock's move never comes
   round. And wherever the bulk is *one factor × (our sky + an outside)*, walls, planes and growth in, every step inside
   light's cone has the same sign of dt: **no way of any number of steps meets its own past** ([L] `no_way_back`). *It
-  asks for one cone for all (328).* That time isn't rolled up past the depth's end is a premise. *(Q2) 484's letter
+  asks for one cone for all (328).* That time isn't rolled up past the depth's end is a premise. *[968: in our own sky it can't be: the pace of a flat sky never rises, so it never comes round.]* *(Q2) 484's letter
   doesn't say it, nor does 97; 128 comes nearest (`CHECK-TIME-918.md`, 3).*
 - **How far on?** As far as you like: a steady pull of 1 g for 10 years of one's own is 15,000 of ours (exact, k28).
 - **A growing sky keeps no clock's move.** It is off by 2.2e-18 in a second, 6.9e-11 in a year, 0.95 over its age at

@@ -227,7 +227,7 @@ far: not a place, but a lack of a place.
 that is never at rest, and time).**
 - **The neutrino's other hand and the count's light (884, 885, 888).** Nothing measured ends either, and nothing asks
   for them. A light of matter less its opposites that keeps to our plane needs the hand (exact, families alike); in the
-  bulk, the bulk itself can pay. The cypher program can't say whether that light is there. A claimed decay without
+  bulk, the bulk itself can pay, but in a depth with two ends the light then gets a weight (968). The cypher program can't say whether that light is there. A claimed decay without
   neutrinos fell; the best limits are over 1.9e26 and 3.8e26 years (`HAND-884.md`, `COUNTLIGHT-884.md`,
   `FIELDS-885.md`, `EVIDENCE-888.md`, `CHECK-LIGHT-884.md`).
 - **Black hole stars and old small holes (886, 887, 891).** They fit 861 as a picture and prove nothing about our

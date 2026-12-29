@@ -35,7 +35,7 @@ README over.** That needs the *passing*: far too weak for the whole, the right s
   P2: "given by the lowest eigenstate"); it holds at any size, but the amount dies.
 - **Bit by bit** (exact, B2; both sizes alike) it is 2π²/(3 ln 2) = 9.5 E if each bit passes once a clock. *(C4)* That
   is below either colour, not below nought; if nothing weighs below nought, E at most. For 2/3 E (one face's push), 4/3,
-  4 and 8 E each bit passes once in 14, 7.1, 2.4 and 1.2 clocks. *(C4) The whole is both only if bits like one colour; a
+  4 and 8 E each bit passes once in 14, 7.1, 2.4 and 1.2 clocks. *(The bound: READ, quant-ph/9710043, 968.)* *(C4) The whole is both only if bits like one colour; a
   single bit has no colour of its own, a patch needs room for some 9 (`CHECK-BOTH-797.md`, 2).* "All bits black plus all
   bits white" gains nothing from bits that pass singly (exact, B3).
 - **Such a skin** (exact, if a bit that doesn't pass weighs nought; B11) lies below nought and pushes just as hard. One

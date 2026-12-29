@@ -42,7 +42,7 @@ will do.
 joints that leave the hole's inside its own scale along the line. For every one of them the whole wave turns round, and
 the least size is the same. For joints of other kinds that isn't proved. One number is left over. It sets the white
 hole's mass equal to the black hole's. We put it in, one for each README, by our reading of 273; M's 111 (b) and 787 ask
-for one energy read from both sides. That the bounce gives it is not a proof.
+for one energy read from both sides. That the bounce gives it is not a proof. *[968: it follows by counting, if a hole's room counts its states and one weight goes to one weight (`FIND-968-B.md`, 2).]*
 
 **The README inside.** QB is proved for an empty hole. With a body's README in it:
 - its light is stretched so long inside that it stops swinging. One part of it does grow against the hole's own pull,

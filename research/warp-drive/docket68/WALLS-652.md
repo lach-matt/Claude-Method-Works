@@ -36,7 +36,7 @@ From 638 to 651 I took the walls' energy as zero or as part of their push. The s
 The shape's two lengths, ℓ and a, are set by the total pushes. So the quantum part is already inside them. Nothing has to
 be added.
 
-One detail follows. The walls cross at right angles only if the edges' total push is zero. If it is not, the angles
+One detail follows. The walls cross at right angles only if the edges' total push is zero. *[968: by Einstein's law. With an extra term α right angles would need an edge that pushes 320 α k₁k₂.]* If it is not, the angles
 shift a little, and 638's check of the light fields was made at right angles.
 
 ## 3. Why it has no number of its own (computed; READ)

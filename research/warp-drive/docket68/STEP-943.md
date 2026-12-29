@@ -59,7 +59,7 @@ three at once it costs nothing.**
   bend. The gap's own wave weighs 2e7 GeV and more: no fifth force. *Print:* "any array" of such walls can be made
   smooth, "entirely free from tachyonic fluctuations" (READ, hep-th/9909134, pp. 3, 28).
 - **How far may walls reach?** 3.4 was SOURCE's need, on which no row rests (READ, `GAPS-8D-727.md`). Light is held
-  within 1e-19 m: so to some 1e3 grains. *[950: from below only marks of our own speak: by row M1's 5.6 grains, 17 with
+  within 1e-19 m: so to some 1e3 grains *[968: 5,900; 1,180; by gravity alone, jets lost at the collider, 1.9e7; 7.7e5]*. *[950: from below only marks of our own speak: by row M1's 5.6 grains, 17 with
   a place along each wall; by others 1.7 to 13.]* Past n the bulk bends up to three times as tightly, so 12 is safer
   than 5.
 ## 2. Its light

@@ -12,7 +12,7 @@ round sheets with a/ℓ left out, 1e-8 or 2e-11. Pairs: smallest and largest ℓ
 **Words.** *Sheet*: a plane taken as thin. *Push*: its tension. *Neck*: our sheet runs on through a tube into theirs;
 the bulk is whole. *a*: the tube's radius. *Gap* D: how far apart the sheets are. *Strip*: the bulk between. *b*: the
 lines' field over the plane's own scale; they weigh b²/2 of the push. *Plain law*: Maxwell's. *676's* (our name; the law
-is our own pick of 675): half of Born and Infeld's. *E*: the README's energy, r_h its size, 1.03 c/r_h its colour.
+is our own pick of 675): half of Born and Infeld's. *E*: the README's energy, r_h its size, 1.03 c/r_h its colour *(our pick; the 4.0e27 quanta follow from it, 968)*.
 *Clock*: r_h/c. *Bubble*: LEAK-767's.
 
 **The answer.** At the throat *our plane* ends, on a small sphere with nothing of ours inside, and runs on as position
@@ -109,7 +109,7 @@ lobes too (`CHECK-769.md`, K8, K9).
   both sheets show the strip the same side. A turned field needs an edge on the throat, where its value turns its sign
   (exact, `GAP-769.md`). A whole turn of an angle can't: the plane is one sheet, and the turn would tear at the throat
   (exact). The neck's lines fade far off.
-- *Free, the gap is a second gravity,* and light would bend wrongly (recalled). Held, its reach must be under 5e-5 m. It
+- *Free, the gap is a second gravity,* and light would bend wrongly (READ, hep-th/9911055, eq. 27; for a gap under 5.1 ℓ). Held, its reach must be under 5e-5 m. It
   is the same everywhere but for a dimple that fades as 1/r (exact). **Would we notice their matter?** It would weigh at
   the same place and give no light. Inside the Sun "no more than 2-5%" (READ, 1306.5534, p. 6), within Saturn's path
   1.7e-10 Suns (p. 1), round the Earth 4e-9 Earths (READ, 0808.0899, p. 1). *That goes against a second Sun or Earth on

@@ -117,7 +117,7 @@ both. At the end it keeps the strong one and breaks the weak one.
 **Against the data.** DESI's own extended analysis tested fields like this (READ, arXiv:2503.14743):
 - they fit a little better than a constant, but not by a significant amount for two of the three supernova sets;
 - a dark energy that was once below w = −1 fits better still;
-- fields that never go below −1 are "disfavored", but "cannot yet be ruled out".
+- fields that never go below −1 are "disfavored", but "cannot yet be ruled out". *[968, end of 2026: now −0.861 ± 0.04 with a change of −0.60 ± 0.18 (READ, 2609.05053); a field like this would show −0.23 to −0.32, 1.6 to 2.0 errors off. "No compelling case" yet (READ, 2611.37391).]*
 
 Our row Z3c says w never goes below −1, and the light field obeys it. So if DESI's dip below −1 is confirmed, the light
 field alone would not explain it.

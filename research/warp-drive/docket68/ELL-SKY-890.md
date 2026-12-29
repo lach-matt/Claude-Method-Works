@@ -27,7 +27,7 @@ the weight of old holes (Q2).*
   0.0136 from any hotter start, if it goes straight inward; print 0.027, and up to 0.3 (rec). **No ℓ in it (exact): only
   heat over push.**
 - **Newest limit** (95 in 100, READ, 2612.35388, tables 8, 10): **0.088 to 0.12 kinds** by data and neutrino weights,
-  0.29 to 0.41 with the nearby growth rate put in. *0.107 stands.*
+  0.29 to 0.41 with the nearby growth rate put in. *0.107 stands, if no neutrinos are over; if they may be, some 0.5 (2610.39579).*
 - **Waves of early fast growth:** r under 0.033 (rec). *If ever seen,* our plane had held some 1e13 times its push or
   more: they're older than our plane, or ℓ is under 3e-28 m (computed, y10).
 ## 2. Waves of gravity from that time

@@ -15,7 +15,7 @@ radii. The *pull* is how steep a mouth's edge is. *Cold* means no pull. *l5* is 
    (exact), and when the throat is all but as wide as the mouth the two look like one. *At exactly the mouth's width it
    is one surface* (exact), black from here and white from there.
 2. **The room doesn't shrink as they come to look alike. It grows.** By the clock of one who drifts from face to face it
-   is 2 clocks deep for a narrow throat, and 3.14 for one all but as wide as the mouth (exact in the plain family; 1.81
+   is 2 clocks deep for a narrow throat, and 3.14 for one all but as wide as the mouth (exact where nothing pushes sideways at the faces, 968; 1.81
    in our second one).
 3. **The soundest form of your idea is a pair of *cold* faces** (second hand). A pair with a pull has to be equal in its
    widths to 48 digits or more to let the README out. A cold pair is free in its widths, and it too looks like one when

@@ -45,7 +45,7 @@ of ℓ's window, 10.607 μm and 0.667 nm. *Strength*: the heavy field's (659).
 - **Only a part answers:** B\*ℓ = 6.026 × 10¹⁸ √φ. Gravity gives ℓ, light gives φσ, and only both give φ.
 - **φ can't be over 1** (exact, F2) if light's strength follows the heavy field's value, and not over 1.2 with the known
   charges (estimate). It is 0.70 to 1 for a wide choice of ways. So light's limits on ℓ hold for every one of them, and
-  two sightings with φ over 1 would end 675's fading.
+  two sightings with φ over 1 would end 675's fading *[968: and speak for a filling with a reach of its own, which gives light on light 0.15 to 4 of cos²'s, by the filling]*.
 - **Two sightings do test G.** At φ = 1 G = 3μ₀c⁴/(4πB\*²ℓ²), with nothing left to choose. Ten pairs of light and a 5σ
   sign in gravity would test it to some 25 % (estimate).
 - **Two limits never can.** Both say "ℓ is less than", so they can't clash. One of the two has to be *seen*.

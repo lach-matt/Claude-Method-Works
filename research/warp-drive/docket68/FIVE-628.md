@@ -54,7 +54,7 @@ happened, because step 4 assumed the graviton's c4 is a number. It is not.*
   scale ℓ comes out at 72.8 μm, above the window's top. ℓ lies in the window only for μℓ in [0.850, 0.877).*
 - *The method is pinned by four controls read at source: MNSS's two conformal rows, GPT 2003's minimal Dirichlet
   row and GPT 2000's graviton constant, each reproduced exactly.*
-- *Named: the graviton as five scalars at the quantum level (asserted by GPT, proof unpublished; Vassilevich warns
+- *Named: the graviton as five scalars at the quantum level [968: right for the waves on a flat plane; on a bent sky print's exact count is 87/20 and not −7/18 (1410.3273), a part that is nothing for ours] (asserted by GPT, proof unpublished; Vassilevich warns
   that ghosts and non-physical modes enter the scaling).]*
 
 *[Item 630: M read this as a law of observation and asked for the scale to be explored in full (`SCALE-630.md`).

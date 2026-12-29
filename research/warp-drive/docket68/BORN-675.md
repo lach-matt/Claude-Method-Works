@@ -125,7 +125,7 @@ whole steps. Polchinski called magnetic charges "one of the safest bets that one
 ## 7. What is open
 
 - **Whether magnetic charge really fills a bulk of five dimensions, or eight.** The way light is kept is established.
-  That this is what lies behind it has been argued, and not shown.
+  That this is what lies behind it has been argued, and not shown. *[761, 968: on a grid light is held in layers of a bent bulk (hep-th/0007079); no fine-grid limit yet. And a real filling doesn't give cos² (`FIND-968-F.md`).]*
 - **How thin a magnetic line is.** That sets the charges' mass.
 - **How to make 10⁸ of them, sort them, and press them together.** *[Item 679 (`ORIGIN-679.md`): a bundle of an ordinary
   magnet's lines does all three at once, if it is squeezed to the width of the hole.]* *[Item 680
