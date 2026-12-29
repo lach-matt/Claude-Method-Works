@@ -26,7 +26,8 @@ constants).
 2. the white hole has the black hole's mass, and the quantum region makes no net energy;
    *[Item 734 (`STIRRED-734.md`): true of the empty hole of (H2). What the turn stirs up in light and the other fields
    is left out. On the mean shape it is more than position n's hole can give over a write (computed).]*
-3. there are exactly two horizons, the black hole's and the white hole's, and no inner or Cauchy horizon;
+3. there are exactly two horizons, the black hole's and the white hole's, and no inner one *[982: from n's white face on
+   n's own sky has its say; that bars nothing]*;
 4. the curvature is bounded;
 5. the proper time across is finite, 2 r_h to within 0.3 Y_min/r_h^2 plus 3 (sigma_k/k_c)^2;
 6. before the bounce, the quantum radius departs from the classical one by 0.2736 (x/x_b)^2 + O((x/x_b)^4);

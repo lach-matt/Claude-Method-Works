@@ -16,8 +16,9 @@ own page.
 1. Within one universe light gets away from both places into our sky until the README's own hole begins, and so no trap,
    whatever its shape or motion, holds either (`LAW-955.md`, with its check). At each moment before, the places light
    gets away from are one room without a break: a way in it joins the two and crosses no face. This half needs no named
-   step. It rests on energy along light never below nought (Z3a, B5b), on 484, and on a sky wider than light will ever
-   reach, which is measured. The hole begins one clock before the opening (`b7_geometry.py`, G4).
+   step. It rests on energy along light never below nought (Z3a, B5b), on the premise that every moment settles what
+   comes (982: no ruling), and on a sky wider than light will ever reach, which is measured. The hole begins one clock
+   before the opening (`b7_geometry.py`, G4).
 2. Sharing makes no horizon: nothing done over there changes our part's state, so step 1 holds on each side by itself.
 3. A bulk in a quiet state shares across a horizon, and in general any two regions set apart are entangled in a state
    with the Reeh–Schlieder property (READ: Verch and Werner; Hollands and Sanders). On a fixed, smooth background.

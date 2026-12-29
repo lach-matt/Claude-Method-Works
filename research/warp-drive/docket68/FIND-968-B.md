@@ -20,7 +20,7 @@ choice.
 2. **Without an end there are four ways, and the bounce is one** (READ 1911.11200, pp. 5 to 13). A throat hidden behind
   a hole *made by falling in* is "very difficult to make" fit (p. 13); its shape breaks in two places at least (p. 15).
 3. **A limit on the bend alone gives no turn.** One function, smooth at the centre, has faces in pairs (exact, b22; READ
-  2403.04827, p. 5): an inner edge, which 471 bars.
+  2403.04827, p. 5): an inner edge: a picture, which nobody works (471, 982).
 4. **One printed bounce has unlike weights,** the white one about the cube of the black (READ 1506.08015, p. 9). *And
   our own joint, one sum for every hole, fails the count* (exact; Lean `one_sum_fails`).
 5. **The count is unmeasured** (L007). *The watch is worked for a round, empty inside in one piece;* an uneven one would

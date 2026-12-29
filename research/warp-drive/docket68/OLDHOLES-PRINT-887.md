@@ -69,7 +69,7 @@ since November). I found nobody who joins the three.
 |---|---|---|---|
 | **bubbles** (Garriga, Vilenkin, Zhang 2016; Deng; since) | over a critical weight each holds a universe that swells for ever; a neck of plain gravity joins it, shut after 2GM/c³. With round walls both sides are filled alike. Light went in *(Q2)* at first, nothing comes out | plain holes of many weights; for the red dots all of one weight, to a few in 100 | READ 1512.01819, 2611.26620 |
 | every hole a universe (Smolin [rec]; Poplawski 2025) | closed, swells, born at the turn, never seen from here | nothing new found. *Against:* a smooth whole universe can't lie in its own hole (2609.38226) | *(x)* 2509.11468 |
-| dust that turns, five dimensions and up (2026) | "reappears through a white hole in a different universe" | – ; it has an inner edge, 484 sets it aside | *(x)* 2505.09680 |
+| dust that turns, five dimensions and up (2026) | "reappears through a white hole in a different universe" | – ; it has an inner edge: a picture, which nobody works (471, 982) | *(x)* 2505.09680 |
 | leftovers, white [rec] | our own sky, wide inside | faint light, some may shine as the stars do | *(x)* 1804.04147, 2610.31226 |
 | through a bounce | an earlier sky, no other place | old holes from before | *(x)* 2602.17702 |
 

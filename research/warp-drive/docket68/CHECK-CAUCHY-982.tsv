@@ -1,0 +1,356 @@
+kind	where	their word	my word	why	how sure; check
+draw	LAW-SUMS-752.md:85	stands on another ground S9	right	read in its place	k02
+draw	PRINT-795.md:21	stands on another ground S1	right	read in its place	k02
+draw	GAPS-8D-727.md:54	falls F5	right	read in its place	k02
+draw	chainmap.html:4772	stands on another ground S2	right	read in its place	k02
+draw	chainmap.html:871	stands on another ground S2	right	read in its place	k02
+draw	M-RULINGS-2026-10-03.md:12776	falls F6	stands on another ground	with our sheet in there is no round (exact, 918)	k02
+draw	lemmas/mag2m.py:48	stands on another ground S2	right	read in its place	k02
+draw	ONE-798.md:31	stands on another ground S5	right	read in its place	k02
+draw	chainmap.html:862	stands on another ground S2	right	read in its place	k02
+draw	OPEN-ENDS-761.md:34	falls F9	right	read in its place	k02
+draw	DIMS-767.md:14	falls F7	stands on another ground	386 and 680 stand in the table below it	k02
+draw	RECORD-735.md:57	stands on another ground S1	right	read in its place	k02
+draw	GLOW-AND-LAW-743.md:146	falls F3	right	read in its place	k02
+draw	DIMS-767.md:140	stands on another ground S9	right	read in its place	k02
+draw	STUDIED-767.md:56	falls F10	right	read in its place	k02
+draw	OPEN-ENDS-761.md:28	falls F8	right	read in its place	k02
+draw	WHITE-736.md:20	stands on another ground S2	right	read in its place	k02
+draw	BOUNCE-LEDGER-725.md:171	stands on another ground S2	right	read in its place	k02
+draw	HOLD-8D-727.md:11	stands on another ground S1	right	read in its place	k02
+draw	HOLD-8D-727.md:166	stands on another ground S1	right	read in its place	k02
+draw	CHECK-REST-921.md:117	was no refusal	right	read in its place	k02
+draw	M-RULINGS-2026-10-03.md:14178	was no refusal	right	read in its place	k02
+draw	lemmas/law_sums_752.py:30	was no refusal	right	read in its place	k02
+draw	lemmas/gaps_8d.py:10	was no refusal	right	read in its place	k02
+draw	LEAK-767.md:35	was no refusal	right	read in its place	k02
+draw	CHECK-BIRTHS-896.md:97	was no refusal	right	read in its place	k02
+draw	CHECK-BIRTHS-896.md:21	was no refusal	right	read in its place	k02
+draw	lemmas/check_805.py:13	was no refusal	right	read in its place	k02
+draw	WARPTHEOREM.md:1987	was no refusal	right	read in its place	k02
+draw	chainmap.html:5909	was no refusal	right	read in its place	k02
+draw	lemmas/transition5.py:224	was no refusal	right	read in its place	k02
+draw	M-RULINGS-2026-10-03.md:6303	was no refusal	right	read in its place	k02
+draw	lemmas/check_light_823.py:10	was no refusal	right	read in its place	k02
+draw	WARPTHEOREM.md:5796	was no refusal	right	read in its place	k02
+draw	lemmas/transition5.py:22	was no refusal	right	read in its place	k02
+draw	lemmas/bulk_805.py:14	was no refusal	right	read in its place	k02
+draw	lemmas/check_805.py:215	was no refusal	right	read in its place	k02
+draw	M-RULINGS-2026-10-03.md:14167	was no refusal	right	read in its place	k02
+draw	chainmap.html:3658	was no refusal	right	read in its place	k02
+draw	lemmas/source_spec.py:6	was no refusal	right	read in its place	k02
+place	DIMS-767.md:14	falls F7	stands on another ground F7	386, 680: only weight gets through	k03
+place	DIMS-767.md:141	falls F7	stands on another ground F7	386, 680, in the same row	k03
+place	HOLDER-760.md:112	falls F7	stands on another ground F7	386, 680	k03
+place	M-RULINGS-2026-10-03.md:12775	falls F6	stands on another ground F6	with our sheet in, no round	k03
+place	M-RULINGS-2026-10-03.md:12776	falls F6	stands on another ground F6	with our sheet in, no round	k03
+place	ROUND-918.md:15	falls F6	stands on another ground F6	with our sheet in, no round: the line above	k03
+place	RESTBREAK-921.md:44	falls F15	stands on another ground F15	320, in the same row: nothing in it	k03
+place	CHECK-RESTMOTION-921.md:118	was no refusal F15	falls F15	the star in a constant, as at 82 and 101	k03
+place	CHECK-REST-921.md:116	was no refusal L2	the row used it as a law of nature L2	the theorem of 921 again	k03
+place	LIT-805.md:18	was no refusal S3	stands on another ground S3	an objection; all white lies before black	k03
+eight pages	lemmas/BOUNCE-PROOF.md:29	not searched	was no refusal	ons, the black hole's and the white hole's, and no inner or Cauchy horizon;	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:25	not searched	was no refusal	- "the inner horizon has a tendency to evaporate outward much more quickly than the out	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:30	not searched	was no refusal	re either the surface gravity or the radial position of the inner horizon get close to the	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:34	not searched	was no refusal	"the outer horizon of the trapped region contracts, and the inner horizon expands, ultimately pushing past	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:47	not searched	was no refusal	needs.** It is avoided "if the classical trajectory of the inner horizon goes to zero	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:60	not searched	was no refusal	The e-folds the inner horizon must linger before the collapse turns (Barceló et al.'s eq. 66):	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:68	not searched	was no refusal	## 4. Why our delivery's inner horizon lingers (computed, exact; an estimate of the room)	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:76	not searched	was no refusal	's N quanta arrive spread over tens of face clocks, and the inner horizon lingers	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:95	not searched	was no refusal	- Does the semiclassical mass reach λr_i² before the inner horizon reaches the Planck-curvature surface (415)?	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:115	not searched	was no refusal	**No inner horizon from a null delivery (exact).**	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:132	not searched	was no refusal	as written.** The classical background offers no lingering inner horizon. One can come	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:140	not searched	was no refusal	e energy near the centre turn the core untrapped, giving an inner horizon? An	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:168	not searched	was no refusal	hs are near-extremal Reissner–Nordström holes, so they have inner horizons. That joins it to the	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:195	not searched	was no refusal	**No inner horizon.**	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:209	not searched	was no refusal	- So the neutral null delivery has no inner horizon, either classically (C1) or at first order in the quantum fields,	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:378	not searched	was no refusal	interior → inner horizon → white hole → a further exterior.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:383	not searched	stands on another ground	a hole with charge: computed, its inside ends first | - **Its classical obstruction is the inner horizon**, a Cauchy horizon: unstable by blueshift and mass inflation	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:386	not searched	was no refusal	device's charge supplies exactly the inner horizon that C2 found missing.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:406	not searched	was no refusal	- where the Cauchy horizon stands.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:409	not searched	was no refusal	2. **ODE, moderate: the inner horizon.** Its classical blueshift in five dimensions, and its four-dimens	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:411	not searched	was no refusal	now with the inner horizon it lacked. The question: does the passage open black-to-white befo	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:428	not searched	was no refusal	- The Reissner–Nordström inner horizon is a Cauchy horizon, unstable to perturbations from outside (Gürse	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:433	not searched	was no refusal	horizons is |x| < 1, inside r₋ is x < −1. This holds in four dimensions (AdS2 radius r_e) and in five (radiu	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:438	not searched	was no refusal	2. It crosses r₋ at τ = (3π/2 + τ₀)/2, into P1's left wedge.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:443	not searched	was no refusal	hrough r₊. From position 2 it is a white hole, left through r₋. So position 2's white-hole horizon is position 1's	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:444	not searched	was no refusal	inner horizon. This is your 446 (2) in exact form.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:458	not searched	was no refusal	- Inside r₋, f falls monotonically from +∞ to 0. So every massive radial route turns at o	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:464	not searched	was no refusal	| r₋/r₊ | κ₊r₊ | κ₋r₊ | r_min/r₊ | passage, r₊/c | at r_h | energy vs uncharged |	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:481	not searched	was no refusal	same chain. At the Earth cap the passage takes 2.8×10⁻¹⁰ s (r₋/r₊ = 0.5) to 2.9×10⁻¹⁰ s	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:491	not searched	was no refusal	ero. In Maldacena and Milekhin's wormhole the region beyond r₋ is	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:493	not searched	stands on another ground	a hole with charge: computed, its inside ends first | - **The obstruction is the inner horizon**, which is position 2's white-hole horizon: a Cauchy horizon, uns	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:496	not searched	was no refusal	## 15. Stage 2, computed: the inner horizon (item 448; `stage2_inner.py`, 7/7, mutants 2/2)	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:499	not searched	was no refusal	lo-Rubio and Garay (2011.07331), read in full. For a static inner horizon (their eqs. 41–42),	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:503	not searched	was no refusal	ass inflation needs inverse-power influx, a slowly settling inner horizon, and a small outgoing flux (their	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:505	not searched	was no refusal	horizon is greater than that of the Cauchy horizon".	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:507	not searched	was no refusal	infinite energy densities on the Cauchy horizon."	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:512	not searched	was no refusal	Infall from position 1's boundary piles onto one branch of r₋, position 1's Cauchy horizon CH^R. The reason: as	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:526	not searched	was no refusal	Γ = 2κ₋ + 1/r₋ = r₊/r₋².	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:527	not searched	was no refusal	- The inner horizon moves out by Δr₋ = (N l_P² κ₋ r₋/(48π r₊))(e^{Γt} − 1). It reaches	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:528	not searched	was no refusal	**t_close = (r₋²/r₊) ln(1 + 96π r₊r₋/(N l_P²))**.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:531	not searched	was no refusal	| mouth | r₋/r₊ | t_close (plane) | t_close (one field) | classical influx below |	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:540	not searched	was no refusal	- Γ/κ₋ = 2 + 2r₋/(r₊ − r₋) > 2. So the semiclassical push outgrows the classical blueshift at	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:545	not searched	was no refusal	**Before the Planck-curvature surface (computed).** The inner horizon stays at r₋. There K l_P⁴ = 7.8×10⁻¹²⁹ (Earth	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:549	not searched	was no refusal	- **In the cold reading** (global time) the inner horizon is a regular null surface, and nothing piles up on it.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:551	not searched	was no refusal	**, the in vacuum's negative energy pushes it outward at r₊/r₋², outgrowing the classical blueshift.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:552	not searched	was no refusal	It closes the trapped region in about 20 r₋²/(r₊c) at the Earth cap, before the Planck-curvature surface.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:553	not searched	was no refusal	hite transition 444's C2 asked about, now with the device's inner horizon.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1058	not searched	was no refusal	- **(b): the interior,** from P2's horizon inward through r₋ to the second plane. It is a hyperbolic evolution,	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1252	not searched	was no refusal	- **(1)** P3(b) runs the interior from P2's horizon through r₋ to the second plane. Should it start from the λ = 64	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1283	not searched	was no refusal	uncharged hole's, as r₋/r₊ runs from 0.1 to 0.99 (computed, section 14). G1's E(N) is the uncharged h	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1285	not searched	was no refusal	arged hole's outer horizon r₊, and position 2's face is its inner horizon	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1286	not searched	was no refusal	r₋: one hole, two null surfaces (exact, section 14). "One null surface" (270 (a)	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1288	not searched	was no refusal	angular momentum turns inside r₋ and passes out through the white hole (computed, section 14). Radial light al	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1293	not searched	was no refusal	neutral delivery makes no inner horizon (C1, 444). The corridor computed since 446 is charged. The charge'	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1314	not searched	was no refusal	- O2, CLOSEs and CLOSE: position 2's face is the inner horizon. The 33.6 clocks are the one-way object's	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1316	not searched	was no refusal	- At the Earth cap the plane closes it in about 20 r₋²/(r₊c), 1.4–5.7×10⁻¹⁰ s (computed, 448).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1325	not searched	was no refusal	in vacuum's, which closes the inner horizon. At the small end (Z3bs) only stage 2's classical statements hold	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1390	not searched	was no refusal	three parts: the black hole's interior, the passage through r₋, and the routes.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1391	not searched	was no refusal	- **(a) Between r₊ and r₋.**	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1398	not searched	was no refusal	at r₋. It measures r₋ and κ₋ across the bulk and on the plane.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1399	not searched	was no refusal	- Four-dimensional Reissner–Nordström puts r₋ at about 0.1–0.2 r₊, that is 0.2–0.3ℓ (an estimate, from the	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1400	not searched	was no refusal	e). That is below ℓ, where the bulk is five-dimensional, so r₋ is measured,	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1402	not searched	was no refusal	- **(b) Through r₋ and the white hole to the second plane.**	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1405	not searched	was no refusal	- Inside r₋ the hole is static again, and every massive route turns there (section 14). P	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1406	not searched	was no refusal	from r₋ inward only as far as the routes reach.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1416	not searched	was no refusal	- **Not carried.** The inner horizon's instability is not carried. Stage 2 closed it on the plane in ab	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1417	not searched	was no refusal	20 r₋²/(r₊c) (448). P3 is the eternal hole's classical scaffold, on which that clos	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1477	not searched	was no refusal	al Reissner–Nordström at R = 0.94ℓ gives −g_tt = 0.667 with r₋ = 0.25ℓ, and Schwarzschild gives	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1489	not searched	was no refusal	- T on the plane turns over (1.555), the shape before an inner horizon.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1494	not searched	was no refusal	**The inner horizon, estimated (estimate).** Fitting the plane's g_tt(R) to Reissner–N	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1495	not searched	was no refusal	(r₊ − R)(R − r₋)/R², with r₊ = R₄ fixed, the inferred r₋ settles as the march deepens:	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1499	not searched	was no refusal	| r₋ (ℓ) | 0.13 | 0.18 | 0.19 | 0.22 | 0.21 | 0.25 | 0.27 |	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1502	not searched	was no refusal	to zero at r₋. r₋ is not yet computed.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1509	not searched	was no refusal	far end unchanged and puts the reference's inner horizon at s₋.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1514	not searched	was no refusal	f an initial-value region, and a growing static mode toward r₋.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1590	not searched	was no refusal	ves the geometry unchanged. P1–P3's computed holes and W9's r₋ carry over with the charge	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1593	not searched	was no refusal	**The inner horizon, by the binary definition (READ; computed; W9–W10).**	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1596	not searched	was no refusal	- For the member: **r₋ = 0.316ℓ** and N₋/N₊ = 0.031.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1597	not searched	was no refusal	- P3's inferred r₋ climbs toward that value as its march deepens: 0.13 → 0.27ℓ.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1600	not searched	was no refusal	- The wall stands at R = 0.78–0.95ℓ. That is above r₋ = 0.316ℓ, between the horizons, where Reissner–Nordström is	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1625	not searched	was no refusal	- "The perturbation analysis predicts that the Cauchy horizon always disappears for any wavelength perturbation";	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1626	not searched	was no refusal	- "for any wave number q, F(u) blows up towards the Cauchy horizon, and ... the gauge invariant part δK_q(u) of the	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1628	not searched	was no refusal	- analytically, δK diverges as ln(1 − ξu) at the would-be Cauchy horizon;	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1630	not searched	was no refusal	Cauchy horizon".	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1631	not searched	was no refusal	- **Ansorg and Hennig** (arXiv:1103.4635). They find the inner horizon does exist for 4D stationary axisymmetric holes,	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1636	not searched	was no refusal	ken, "the Einstein-Rosen bridge" collapses "at the would-be Cauchy horizon" and the spacetime ends	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1640	not searched	was no refusal	**no regular inner horizon**: a singularity where r₋ would be.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1641	not searched	was no refusal	- Section 25's W9 (r₋ = 0.316ℓ, by Ansorg and Hennig's area product in bits) holds only to the exte	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1669	not searched	was no refusal	t that depth (Reissner–Nordström-like to R = 0.94ℓ, and the r₋ trend 0.13 → 0.27ℓ) rest	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1773	not searched	was no refusal	- and either way the prior art expects no regular inner horizon (section 26).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1777	not searched	was no refusal	## 28. P3 by a double-null evolution: no regular inner horizon (464; `lemmas/p3_double_null.py`, 11/11, mutants 4/4)	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1783	not searched	was no refusal	at singularity instead of the appearance of the Cauchy horizon". Ansorg and Hennig's inner horizon needs the Ernst	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1784	not searched	was no refusal	hole varying in the bulk lacks. The prediction: no regular r₋.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1833	not searched	was no refusal	r₋ would complete.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1836	not searched	was no refusal	0.300ℓ while K diverges as N^(−1.38).** There is no regular inner horizon: the	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1840	not searched	was no refusal	e magnetic corridor's hole has no classical passage through r₋. Its interior ends in a spacelike singularity that	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1841	not searched	was no refusal	reaches the plane where r₋ would be. This is Maeda, Okamura and Koga's prediction, computed for this hol	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1843	not searched	was no refusal	- Section 25's W9 (r₋ = 0.316ℓ, an area product) marks within 5% where the singular end falls, at 0	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1845	not searched	was no refusal	on 24's interior figures (Reissner–Nordström-like to 0.94ℓ, r₋ rising toward 0.27ℓ) are superseded (S20).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1847	not searched	was no refusal	up (446–463) to give the passage a classical route through r₋ into position 2's	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1885	not searched	was no refusal	- the classical route through r₋ that the charge was to supply does not exist;	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1952	not searched	was no refusal	orem 1.1): (i) Ric(X, X) ≥ 0 for null X; (ii) a non-compact Cauchy hypersurface; (iii) a compact achronal	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1956	not searched	was no refusal	he theorem does not say how**: a curvature singularity or a Cauchy	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1957	not searched	was no refusal	ich, size by size (section 28: the curvature diverges where r₋ would stand).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1988	not searched	was no refusal	the large end is therefore whether that stress diverges at r₋.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1993	not searched	was no refusal	the Cauchy horizon as T_VV ∼ C/V² with C independent of the state and C ≠ 0 generica	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1994	not searched	was no refusal	he classical theory and should be sufficient to convert the Cauchy horizon into a strong	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:1999	not searched	was no refusal	a curvature singularity on its ingoing section, the Cauchy horizon."	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2000	not searched	was no refusal	083), a brane-world hole computed through its bulk: the BTZ inner horizon "remains	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2004	not searched	was no refusal	**Computed (this hole, Q/r+ = 0.4214).** r₋/r+ = 0.17758; κ₊r+ = 0.4112, κ₋r+ = 13.04, κ₋/κ₊ = 31.7. In the conformal	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2005	not searched	was no refusal	(s-wave) model the inner-horizon flux in the state regular at the event horizon is 48π⟨T_vv⟩(r₋) =	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2006	not searched	was no refusal	zero (it vanishes only at extremality). A nonzero ⟨T_vv⟩ at r₋ is	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2008	not searched	was no refusal	divergence, so it takes over within Kruskal V ~ 10⁻¹⁵ of r₋, about 2.6 r+ of advanced time.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2010	not searched	was no refusal	**The answer at the large end.** No regular inner horizon: the stress the bulk carries onto the plane diverges at r₋,	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2011	not searched	was no refusal	and the curvature with it; the size only fixes how close to r₋ the singularity sits, and as ℓ/r+ → 0 it closes onto r₋	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2012	not searched	was no refusal	(r₋/r+ = 0.178). The computed sizes agree in direction: the singular end at R/r+	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2020	not searched	was no refusal	*[471, beside section 31: stood down. The inner horizon's non-existence was alread	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2021	not searched	was no refusal	closed at 465), so a large-end computation framed on r₋ chased an object ruled out (STALE-LEDGER S26). The section is	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2030	not searched	was no refusal	only by giving up pointwise null energy, a Cauchy surface or completeness. At 273 M chose the option that gives up null	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2032	not searched	was no refusal	complete, README only, no Cauchy horizon". That makes 273 a premise beyond established physics, H-BOUNCE-T	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2042	not searched	was no refusal	| no inner horizon and no inner trapping horizon to end or divert the interior first	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2049	not searched	was no refusal	1. *H-CORE-DELIVERS, from assumption to deduction.* With no inner horizon (464, 471), the interior null-incomplete	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2052	not searched	was no refusal	e incompleteness there is a curvature singularity and not a Cauchy horizon	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2053	not searched	the row used it as a law of nature	the end of the inside is no such edge, 471 | (ruled out, 471) or a non-curvature ending. That step is deduced, not computed.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2072	not searched	was no refusal	- a charged corridor with an inner horizon (P1–P3);	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2077	not searched	was no refusal	- Several chased objects 273 had given up ("no Cauchy horizon": the inner horizon) or that were already ruled (the	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2078	not searched	was no refusal	inner horizon after 464; 471).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2092	not searched	the row used it as a law of nature	the end of the inside is no such edge, 471 | 3. The end is not a horizon: no inner horizon (464, 471), no inner trapping horizon (D11).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2096	not searched	the row used it as a law of nature	the end of the inside is no such edge, 471 | e end steps 1–3 hold (Noether; Penrose is size-independent; 471).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2099	not searched	was no refusal	Cauchy horizon into a strong curvature singularity". Status: derived at the comp	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2110	not searched	was no refusal	Penrose's other two hypotheses, a Cauchy surface and completeness, 273 keeps ("complete ... no Cauchy horizon"). S	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2155	not searched	was no refusal	to 1.3e-4 wherever x < 0.1; its inner horizon is at r- = l5, where x = 6.3, inside 273's region (Q4).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2159	not searched	was no refusal	collapse "the inner horizon is no longer a Cauchy horizon". Computed:	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2168	not searched	was no refusal	**The inner horizon under the README's own spread (transition_qt5 Q8).** kappa_- = 1/l	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2180	not searched	was no refusal	- (b) the README's own counter-streaming flux at the inner horizon. Whether the README still leaves through the white	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2185	not searched	falls	F1 | **[Item 480] Withdrawn.** M: "the inner horizon has surface gravity 1/l5.  - AGAIN, why are you chasing an inner	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2186	not searched	falls	F1 | he regular cores above reach the white hole only through an inner horizon r- (Q2, Q4, Q8). 464 and 471 rule	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2187	not searched	falls	F1 | the inner horizon out, and 273 gives it up ("no Cauchy horizon"). So "273 in five di	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2188	not searched	was no refusal	passage" and "the inner horizon under the README's own spread" are not 273's transition. They are	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2190	not searched	was no refusal	surface straight from trapped to anti-trapped, with no inner horizon. transition_aos computes that form in four	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2193	not searched	was no refusal	## 35. Everything that relied on an inner horizon, redone (482; `lemmas/transition5.py`, 8/8, mutants 3/3)	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2195	not searched	was no refusal	ve with calculations all the work you did that relies on an inner horizon."	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2197	not searched	was no refusal	**The audit.** No register row cites the inner-horizon programme of 446-463; it was withdrawn at 464-465. Two pieces	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2199	not searched	was no refusal	on the charged P3 model built for an inner horizon (S31).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2202	not searched	was no refusal	- No inner horizon: f has exactly the two roots +-r_h.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2210	not searched	was no refusal	- exactly two horizons, +-r_h, with f < 0 between: no inner horizon, no Cauchy horizon (F2);	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2217	not searched	was no refusal	- a regular core of Hayward's kind, with its inner horizon, is caught by the F2 check (mutant).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2224	not searched	was no refusal	x < 1. It has no inner horizon, and its null energy fails only inside the region. Its curvature i	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2249	not searched	was no refusal	no inner horizon. Trapped, then one transition surface, then anti-trapped (H5).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2269	not searched	was no refusal	**[Item 484] No Cauchy horizons.** M: "Remember, there are no chaucy horizons. If you ar	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2270	not searched	was no refusal	a chaucy horizon, you have already failed".	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2271	not searched	was no refusal	ionary, stage2_inner and transition_qt5, and bounce_scope's inner-horizon	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2273	not searched	was no refusal	- transition5q H10 computes that the passage has no Cauchy horizon. B never falls below B_T > 0, K is bounded, T is a	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2283	not searched	was no refusal	**Held against the exclusions first (481, 484).** Every interior computed below, for every choice, was checked for:	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2285	not searched	was no refusal	here bounded away from zero and a finite positive lapse (no Cauchy horizon, as H10 argues);	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2467	not searched	stands on another ground	a hole with charge: computed, its inside ends first | to another spacetime would cross its degenerate horizon, a Cauchy horizon (484), and P3	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2468	not searched	stands on another ground	a hole with charge: computed, its inside ends first | computed its interior singular, with no regular inner horizon.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2516	not searched	was no refusal	- It has no horizon (MMP), so no inner or Cauchy horizon is used (481, 484).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2677	not searched	was no refusal	## 46. The work redone without the inner horizon: the seed, the core as it takes the shell in, and the sequence to	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2680	not searched	was no refusal	out and no inner or Cauchy horizon anywhere, the core the record's own.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2684	not searched	was no refusal	m <= 1/27, X0 = 3); the earliest ray out of the centre is a Cauchy horizon.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2728	not searched	was no refusal	and only information crosses. Nowhere is there an inner or Cauchy horizon, and nothing is cut out.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:2988	not searched	was no refusal	NOT chasing a chaucy horizon again" -- confirmed: see the last point.	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:3079	not searched	was no refusal	- No inner or Cauchy horizon enters anywhere (519): the background's f = 1 - mu/r^2 has one ro	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:3143	not searched	was no refusal	- No inner or Cauchy horizon enters: D ends at the spacelike x = 1 (519).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:3269	not searched	was no refusal	exclusions (464, 471, 481, 484); OBSTACLES.md, STALE-LEDGER.md and the map's panels read; the N1*	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:3302	not searched	was no refusal	stages 1-2 and P3's interior rest on the charged hole's inner horizon, ruled out (471, 481; STALE-LEDGER S32); no	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:3326	not searched	was no refusal	ure bounded (l5^4 K <= 0.292), in 2 r_h/c, with no inner or Cauchy horizon (H10). It is not the	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:3335	not searched	was no refusal	scoping; its semiclassical inner-horizon parts B2 and B4 struck from its checks at 484, M-NO-CAUCHY). Both	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:3367	not searched	was no refusal	the black hole's horizon and the white hole's, no inner or Cauchy horizon. The	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:3707	not searched	was no refusal	he physical wavelength, against the ruling 519 (no inner or Cauchy horizon).	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:3765	not searched	was no refusal	horizon (M4). So a black hole without an inner horizon holds them, and their presence on a slicing does not make	k04
+eight pages	lemmas/BOUNCE-RESEARCH.md:3778	not searched	was no refusal	- 519 stands as before: no inner or Cauchy horizon anywhere. The end state is Tangherlini, which has neither (SETTLE	k04
+eight pages	lemmas/INTERIOR-PROOF.md:24	not searched	was no refusal	are cited but not yet re-read: Bernal and Sanchez's smooth Cauchy temporal functions; non-imprisonment in strongly	k04
+eight pages	lemmas/INTERIOR-PROOF.md:26	not searched	was no refusal	- If D has no Cauchy horizon (b), D is globally hyperbolic up to 273's region. It then carries	k04
+eight pages	lemmas/INTERIOR-PROOF.md:35	not searched	was no refusal	**(b) No inner horizon.** Static (t-homogeneous) data develop t-invariantly, so an inner	k04
+eight pages	lemmas/INTERIOR-PROOF.md:37	not searched	was no refusal	- **(b1) A Killing inner horizon**, where the static field xi turns null again (g_tt = 0 inside). S	k04
+eight pages	lemmas/INTERIOR-PROOF.md:38	not searched	was no refusal	derived, route known.** The published no-inner-horizon theorems forbid it for static black holes. READ, Cai, Li and	k04
+eight pages	lemmas/INTERIOR-PROOF.md:43	not searched	was no refusal	inner horizon needs a term of the other sign (charge does that for Reissner-Nord	k04
+eight pages	lemmas/INTERIOR-PROOF.md:45	not searched	was no refusal	before it is believed: Reissner-Nordstrom-AdS must keep its inner horizon, and	k04
+eight pages	lemmas/INTERIOR-PROOF.md:48	not searched	was no refusal	the horizon's surface gravity times area. An inner horizon needs Q < 0 at r_in. In a vacuum at Lambda < 0 the volume	k04
+eight pages	lemmas/INTERIOR-PROOF.md:49	not searched	was no refusal	this, not the one that forbids it: Schwarzschild-AdS has no inner horizon only because	k04
+eight pages	lemmas/INTERIOR-PROOF.md:51	not searched	was no refusal	on the 4D stretch Q is constant and positive, so it has no inner horizon,	k04
+eight pages	lemmas/INTERIOR-PROOF.md:55	not searched	was no refusal	- **(b2) A non-Killing inner horizon.** In two coordinates there is a second kind, which one coordinate	k04
+eight pages	lemmas/INTERIOR-PROOF.md:63	not searched	the row used it as a law of nature	the same step, before it was computed (478) | D by definition, and the development's only other ending, a Cauchy horizon, is excluded by (b). Status:	k04
+eight pages	lemmas/INTERIOR-PROOF.md:96	not searched	was no refusal	- **P3.** Try to reduce (b2) to (a): a non-Killing inner horizon forces N^2 to zero or infinity at some x first. If no	k04
+eight pages	lemmas/INTERIOR-PROOF.md:230	not searched	was no refusal	- (b2) no inner horizon, and (c2) the onset reached at the centre,	k04
+eight pages	lemmas/INTERIOR-PROOF.md:236	not searched	was no refusal	5; or the deformed core ends classically before x = 1, at a Cauchy horizon	k04
+eight pages	lemmas/INTERIOR-PROOF.md:257	not searched	was no refusal	- **The 4D stretch**, face to r ~ ell: exact. No inner horizon (Q constant and positive), curvature finite.	k04
+eight pages	lemmas/INTERIOR-REQUIRED.md:14	not searched	was no refusal	2. **README only, complete, no Cauchy horizon.** The option text M chose at 273: "One-way, complete, README onl	k04
+eight pages	lemmas/INTERIOR-REQUIRED.md:50	not searched	was no refusal	- **(b)** No Cauchy horizon: no inner horizon before 273's region. From 273's option text.	k04
+eight pages	lemmas/INTERIOR-REQUIRED.md:90	not searched	was no refusal	- (b) No inner horizon: the clock stays monotone in every half. A ratio stalling at 1 wou	k04
+eight pages	lemmas/INTERIOR-REQUIRED.md:262	not searched	stands on another ground	M's 413, past the middle: no path turns there (exact) | charged hole), and the routes that pass it cross an inner (Cauchy) horizon.	k04
+eight pages	lemmas/INTERIOR-REQUIRED.md:263	not searched	stands on another ground	M's 413, the same | 273's option text excludes a Cauchy horizon, so that route is closed by M's own ruling.	k04
+eight pages	lemmas/MAGNETIC-CHAIN.md:34	not searched	was no refusal	| ARRIVALs | DERIVED | the README, energy alone, makes no inner horizon (C1) and needs the hole charged by a device no row places (446 not	k04
+eight pages	lemmas/MAGNETIC-CHAIN.md:56	not searched	stands on another ground	a hole with charge: computed, its inside ends first | note) are the same for either charge; every one assumes an inner horizon the prior art does not expect (section 26) |	k04
+eight pages	lemmas/MAGNETIC-CHAIN.md:125	not searched	was no refusal	ive-dimensional exact chain used a bulk charge (W2) and its inner horizon is the one the prior art does not expect |	k04
+eight pages	lemmas/MAGNETIC-CHAIN.md:126	not searched	was no refusal	| 448 | stage 2: the inner horizon | unchanged | its quantum stress is the plane's dual theory's, N^2	k04
+eight pages	lemmas/RULED-PROOF.md:19	not searched	the row used it as a law of nature	row B7's traps | sts on energy along light never below nought (Z3a, B5b), on 484, and on a sky wider than light will ever	k04
+eight pages	lemmas/SOURCE-PROOF.md:366	not searched	was no refusal	No inner or Cauchy horizon enters anywhere (U2, C5 (iii), hf_theorem5 F1). Since 545 there i	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:212	not searched	was no refusal	- the sequence onto the seed with no inner horizon, computed numerically (`hf_core5.py`, `src_hole.py`, 505-508);	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:422	not searched	was no refusal	- No inner or Cauchy horizon enters: D ends at the spacelike x = 1 (519).	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:430	not searched	was no refusal	NOT chasing a chaucy horizon again" -- confirmed: see the last point.	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:521	not searched	was no refusal	- No inner or Cauchy horizon enters anywhere (519): the background's f = 1 - mu/r^2 has one ro	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:727	not searched	was no refusal	work (506-508), with the exclusions (481, 484) held first.	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:856	not searched	was no refusal	## Items 505-508: the work redone without the inner horizon	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:859	not searched	was no refusal	inner/chaucy horizon when there is not." 506: "Those will be answered by the math. Red	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:863	not searched	was no refusal	- **Held against the exclusions first (481, 484).** Nothing below has an inner horizon or a Cauchy horizon, and no part	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:864	not searched	was no refusal	is the record's own: one horizon, a transition surface, no inner horizon	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:867	not searched	was no refusal	l collapse from flat space is naked iff lam <= 1/27, with a Cauchy	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:873	not searched	stands on another ground	no seed: 273, its core in sight | seen from outside, and 273's one-way passage and 484 both fail. It stays hidden only for spreads below 0.45 r_h,	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:1089	not searched	was no refusal	) it forms the face holding exactly N, with one horizon, no inner horizon and no partner.	k04
+eight pages	lemmas/SOURCE-REQUIRED.md:1303	not searched	was no refusal	one root, so there is no inner and no Cauchy horizon, and no bounce enters.	k04
+door	F1	open again, 13 places	picture	M's own words closed that road, not 484 alone. "The most" goes: nobody works it, and L001 has no further terms	k06, read
+door	F2	open again, 11 places	open	Right, as words of W8: a premise has its name now. No way is worked on it	k06, read
+door	F3	open again, 6 places	picture	The same cells say "can be written for almost any shape, so it shows nothing"	k06, read
+door	F4	open again, 7 places	open	One mark less of four: the same rows hold 432 (2), 133 and 282 against it	k06, read
+door	F5	open again, 7 places	picture	No other ground there; and 785 speaks *for* it: "another bulk" falls by one gravity (`CHECK-EDGE-806.md`)	k06, read
+door	F6	open again, 3 places	shut all the same	With our sheet in there is no round (exact, `ROUND-918.md`, 0, 1). M's contrast stays, in the bare bulk	k06, read
+door	F7	open again, 3 places	shut all the same	386 and 680 stand in the same row: only what has weight here gets through	k06, read
+door	F8	open again, 6 places	open	Right. Claim C's coin never had the edge (`CHECK-760-AMOUNT.md`, 0, 6)	k06, read
+door	F9	open again, 5 places	open	Right. A flash from their sky had mended it already	k06, read
+door	F10	open again, 8 places	picture	All 19 have an inner face: 471 as well as 484	k06, read
+door	F11	open again, 2 places	open	Once, not "twice over": 755's worst count lets in 41,000 to 105,000 lines, and 751 asks 71,000	k06, read
+door	F12	open again, 3 places	picture	Right: nothing asks for it	k06, read
+door	F13	open again, 2 places	no door	A debt of ours, and it is gone	k06, read
+door	F14	open again, 1 places	no door	Taken back before	k06, read
+door	F15	open again, 9 places	on paper	The tube, yes; the bare bulk no (320, same row). 908 loses 921's wider law, whose premise the maps name already. "Alone" is too strong: our sky's falling warmth (909, I), 916's sum, and the rule of place and push (909, II) each carry "never at rest" with no such edge	k06, read
+door	F16	open again, 3 places	picture	Right	k06, read
+claim	(A) through the hole	exact; our own hole	exact, for the empty hole always there; not ours (282, 508); true of any start cut in two	premise missing: nothing comes in from the far end	exact, s01, s02, Lean any_part_has_an_edge
+claim	(A) with the turn (273)	–	our start tells on to n's white face; no one moment tells all	two still watchers, each moment of one before each of the other	exact for the still shape, s03, Lean no_moment_for_both
+claim	0, 2: charge	no tie does away with it	the tie does (464)	alone 0.178 of the first face; in the bulk an end at 0.166	computed in the record, one hole; print 1107.3677 p. 1; s09
+claim	a tie newly made	not named	costs the one moment that settles all	Geroch, by Borde; CASE-795 (a)	READ gr-qc/9406053 p. 1
+claim	(B) spin in one plane	one face from five on	one from six on; in five the second sits at the middle	bend finite off the ring, a round way shuts in time	exact, s04, s05
+claim	(B) the mirror	one plane	one plane if each hidden way has its own mirror	one mirror for all four: 9 turns, three planes, two faces in eight	exact, s06
+claim	(B) small enough	no number	up to 1.2e52; 3.1e60 bits; a body 2.5e28	width over bend 1.3e-8; 2.0e-11	computed, s07
+claim	0, 1: an edge of the sheet's shape	always one of the whole	if the sheet goes on past it in the whole; then no later there	a whole that ends beside a smooth sheet	exact, s08, Lean whole_fails_no_later, a_torn_sheet
+claim	(C) the sheet and the whole	exact for weak waves	stands	own proof	exact, Lean sheet_settles_at_least_as_much
+claim	(D) any heat	the edge ahead is gone	for what falls in after the first heat	before it the far end stays smooth, there in pi/2 of its own time	exact in five, s10, Lean after_the_first_heat
+claim	(D) walls, growing sky	without walls	with one hidden way exact, wall and growth and all; with three crossing walls and our plane not known	hep-th/9912287 p. 1, 5; CHECK-805, 1	READ; record
+claim	(980) in stays time just if no second face	exact	stands, for round	a saddle-shaped face: in is time to the last, the middle smooth	exact, s11
+claim	3: each moment holds all of the one before	given for nothing is lost	exact; helps neither L007 nor QB	told from the outside alone it can be lost	exact, s12, Lean nothing_lost, lost_from_outside
+claim	the present grounds name it nowhere	nowhere; B7 in silence	QB's and B7's own pages, and seven rows' programs	B2ts B5a G2 H2txs M1P2xs M1s O1a	read, k05
+claim	F15: 916 alone	alone	three grounds	909 (I) measured, 916, 909 (II)	record
+claim	rows	no row moves	no row moves		read
+words	CAUCHY-982.md	**16 refusals fall** and their doors are open again; none of them is thereby a road.	**the no from this edge falls at sixteen doors.** Five are open, six are pictures that nobody works, two were shut all the same (F6, F7), three are no doors.		stands once, --words
+words	CAUCHY-982.md	(A) *Through our own hole:* each side	(A) *Through an empty hole that was always there (not ours: 282, 508):* each side		stands once, --words
+words	CAUCHY-982.md	doesn't in five or more, and	doesn't from six on (in five, our hole's case, it sinks to the very middle), and		stands once, --words
+words	CAUCHY-982.md	is always one of the whole, too (exact), and a charge	is one of the whole, too, if the sheet goes on past it there (exact), and a charge		stands once, --words
+words	CAUCHY-982.md	*What does away with it is no tie:* our own computed inside ends before one forms (464).	*On our own sheet the tie does away with it:* the bulk beside the sheet ends first (computed for one hole, 464).		stands once, --words
+words	CAUCHY-982.md	The register and its present grounds name it nowhere; B7 leans on it in silence.	The register's words name it nowhere; QB's and B7's own pages do, and seven rows stand on programs that leave a case out by 484 (the same answer with it in).		stands once, --words
+words	CAUCHY-982.md	*Not searched:* the eight `.md` pages in `lemmas/` that have the words.	The eight `.md` pages in `lemmas/` that have the words: 213 places, no new door (second reader).		stands once, --words
+words	CAUCHY-982.md	so F1, F3, F5, F6 and F10 are pictures and not roads until M says otherwise.*	and F1, F3, F5, F10, F12 and F16 are pictures: the edge is no mark against them (982), they stay on the list (746), no sum runs through one and no row leans on one. M has answered that (471, 480 to 482).*		stands once, --words
+words	CAUCHY-982.md	| **The most.** With all terms in	| A picture. With all terms in		stands once, --words
+words	CAUCHY-982.md	480 to 482 were M's own orders	480 to 482 are M's own words, and they stand		stands once, --words
+words	CAUCHY-982.md	an end there first (h09); 785, one gravity for all	an end there first (h09). 785 speaks for it: one gravity for all		stands once, --words
+words	CAUCHY-982.md	The same heat; our sheet leaves no round (exact, 918);	**Shut all the same:** our sheet leaves no round (exact, 918); the same heat;		stands once, --words
+words	CAUCHY-982.md	| The README's light turns back (exact);	| **Shut all the same:** the README's light turns back (exact; 386, 680);		stands once, --words
+words	CAUCHY-982.md	Free twice over: up to	Free: up to		stands once, --words
+words	CAUCHY-982.md	For our bulk 916's sum carries "never at rest" alone	The bare bulk stays shut by 320. "Never at rest" keeps three grounds with no such edge: what is measured (909, I), 916's sum, the rule of place and push (909, II)		stands once, --words
+words	CAUCHY-982.md	*Premises: round, empty, two-sided, always there.*	*Premises: round, empty, two-sided, always there, and nothing that comes in from the far end.*		stands once, --words
+words	CAUCHY-982.md	and no edge to take away.*	and no edge to take away. That is ours; with the turn (273) our start tells on, up to n's white face.*		stands once, --words
+words	CAUCHY-982.md	and the edge ahead is gone (exact	and for what falls in after it the edge ahead is gone (exact		stands once, --words
+words	CAUCHY-982.md	- **For M to say:** F1 was withdrawn on 471, 480 and 484. Does 982 let us pick that road up again, with the pile-up at its second face named?	- **F1 stays as M left it** (471, 480 to 482): a picture. Its edge is no mark against it, and nothing is built on it.		stands once, --words
+words	CAUCHY-982.md	and those doors are open again. Your picture is exact for our own hole: our sky's beginning alone can't tell what happens inside, nor can the other side's; both together, tied by the hole, tell everything. A spinning hole loses its second edge, too, in more than four directions.	and those noes are gone. In our own hole there is no such edge: our sky's beginning tells all of its inside. And we had computed your sentence in one case: a hole with magnetic lines has the edge in our four directions alone, and tied to the bulk it has none. A spinning hole loses it from six directions on.		stands once, --words
+words	CAUCHY-982.md	But it's no law for every hole: a charge brings the edge back,	But it's no law for every hole: with no sheet near a charge brings the edge back,		stands once, --words
+words	CAUCHY-982.md	One old road looks better now: with gravity's further terms, in five directions and more, things fall in and come out white elsewhere. May we take it up again?	Nobody builds on such an edge either, as you said.		stands once, --words
+words	GAPS-8D-727.md	no, by M's 484. See below	a picture: the edge is no mark against it (982), nobody works it, and with heat an end comes first		stands once, --words
+words	GAPS-8D-727.md	falls to M's 484.	is a picture that nobody works (471, 982).		stands once, --words
+words	GAPS-8D-727.md	With one light cone, no Cauchy horizon and separate ends	With one light cone, one moment that settles the whole (a premise, 982) and separate ends		stands once, --words
+words	HOLD-8D-727.md	By section 2, with 328, 484 and 684 kept, the one thing left to give is null energy at some place on the way, and	By section 2, with 328 and 684 kept, what is left to give is null energy at some place on the way, or an edge there, which bars nothing and which nobody works (982, 471); as to the first,		stands once, --words
+words	CORRIDOR-8D-727.md	328 has one light cone, 484 no Cauchy horizon, and 684 keeps the two ends	328 has one light cone, that one moment settles the whole is a premise (982), and 684 keeps the two ends		stands once, --words
+words	CORRIDOR-8D-727.md	Past the last one the start settles nothing (484).	Past the last one the start settles nothing; nobody works that (982).		stands once, --words
+words	OLDHOLES-PRINT-887.md	it has an inner edge, 484 sets it aside	it has an inner edge: a picture, which nobody works (471, 982)		stands once, --words
+words	LAW-743.md	**Your 471 and 484 bar it (deduced).**	**It crosses an edge (deduced): no mark against it (982), and nobody works it (471).**		stands once, --words
+words	FIND-968-B.md	an inner edge, which 471 bars.	an inner edge: a picture, which nobody works (471, 982).		stands once, --words
+words	STUDIED-767.md	our plane's mirror bars and an edge that 484 bars (727)	our plane's mirror bars (727)		stands once, --words
+words	STUDIED-767.md	a spin that lasts a write, and a word on 484	a spin that lasts a write		stands once, --words
+words	STUDIED-767.md	M bars inner edges (484).	Its second face isn't worked (471).		stands once, --words
+words	STUDIED-767.md	a charge it can keep, and a way on without that edge	a charge it can keep		stands once, --words
+words	STUDIED-767.md	The way on crosses an edge that 484 bars.	The way on crosses an edge, which nobody works (471, 982).		stands once, --words
+words	STUDIED-767.md	have an inner edge, against 484, or	have an inner edge, which nobody works (471, 982), or		stands once, --words
+words	STUDIED-767.md	They run into 484, into loops in time, or into our plane's mirror. *Back:* a word on 484	They run into loops in time, or into our plane's mirror. *Back:* a mirror that lets such a spin through		stands once, --words
+words	STUDIED-767.tsv	our plane's mirror bars and an edge that 484 bars (727)	our plane's mirror bars (727)		stands once, --words
+words	STUDIED-767.tsv	a spin that lasts a write, and a word on 484	a spin that lasts a write		stands once, --words
+words	STUDIED-767.tsv	M bars inner edges (484)	Its second face isn't worked (471)		stands once, --words
+words	STUDIED-767.tsv	a charge it can keep, and a way on without that edge	a charge it can keep		stands once, --words
+words	STUDIED-767.tsv	The way on crosses an edge that 484 bars	The way on crosses an edge, which nobody works (471, 982)		stands once, --words
+words	STUDIED-767.tsv	have an inner edge, against 484, or	have an inner edge, which nobody works (471, 982), or		stands once, --words
+words	STUDIED-767.tsv	They run into 484, into loops in time	They run into loops in time		stands once, --words
+words	STUDIED-767.tsv	or into our plane's mirror a word on 484	or into our plane's mirror (tab) a mirror that lets such a spin through		stands once, --words
+words	chainmap.html	our plane&#x27;s mirror bars and an edge that 484 bars (727)	our plane&#x27;s mirror bars (727)		stands once, --words
+words	chainmap.html	a spin that lasts a write, and a word on 484	a spin that lasts a write		stands once, --words
+words	chainmap.html	You bar inner edges (484).	Its second face isn&#x27;t worked (471).		stands once, --words
+words	chainmap.html	a charge it can keep, and a way on without that edge	a charge it can keep		stands once, --words
+words	chainmap.html	The way on crosses an edge that 484 bars.	The way on crosses an edge, which nobody works (471, 982).		stands once, --words
+words	chainmap.html	have an inner edge, against 484, or	have an inner edge, which nobody works (471, 982), or		stands once, --words
+words	chainmap.html	They run into 484, into loops in time	They run into loops in time		stands once, --words
+words	chainmap.html	<td>a word on 484</td>	<td>a mirror that lets such a spin through</td>		stands once, --words
+words	chainmap.html	no Cauchy horizon (484), and two ends that stay apart (684)	one moment that settles the whole (a premise, 982), and two ends that stay apart (684)		stands once, --words
+words	WARPTHEOREM.md, proposed	without bits for a patch; 484 bars what lies beyond.	without bits for a patch; nothing is worked past it.		stands once, --words
+words	WARPTHEOREM.md, proposed	Your 117, 120, 328, 484 and 684 set the conditions.	Your 117, 120, 328 and 684 set the conditions, and that one moment settles the whole is a premise (982).		stands once, --words
+words	lemmas/BOUNCE-PROOF.md	and no inner or Cauchy horizon;	and no inner one *[982: from n's white face on n's own sky has its say; that bars nothing]*;		stands once, --words
+words	lemmas/RULED-PROOF.md	(Z3a, B5b), on 484, and on a sky	(Z3a, B5b), on the premise that every moment settles what comes (982: no ruling), and on a sky		stands once, --words
+words	M-RULINGS-2026-10-03.md, 959, a note	no edge of the forbidden kind may lie there, and that stays owed.	*add:* "by 982 no ban is owed; what is there stays open"		stands once, --words

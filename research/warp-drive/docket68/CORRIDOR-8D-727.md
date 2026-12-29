@@ -81,9 +81,10 @@ light.**
   theorem makes that a rule for whole spaces, in any number of dimensions (read at source). On the shape of 638 it
   says this. Keep null energy everywhere, one light cone, no Cauchy horizon, and two ends that are separate. Then no
   light gets from one end to the other, however short the corridor is open.
-- **Your rulings set those conditions.** 328 has one light cone, 484 no Cauchy horizon, and 684 keeps the two ends
-  apart. By 117 and 120 null energy only ever seems to break. The walls keep it as well (exact). The one place on the
-  README's way where it seems to break is the quantum bounce (273, 318). The record has no other.
+- **Your rulings set those conditions.** 328 has one light cone, that one moment settles the whole is a premise (982),
+  and 684 keeps the two ends apart. By 117 and 120 null energy only ever seems to break. The walls keep it as well
+  (exact). The one place on the README's way where it seems to break is the quantum bounce (273, 318). The record has no
+  other.
 - **The bulk's pull (estimate, from a simpler case).** Near our place a bulk can be written down for any corridor. Kept
   still, it breaks down some 9 a deep. Light from here is there in a hundred-thousandth of a clock. A bulk that stays
   sound gives about 10^-26 of the pull needed.
@@ -127,8 +128,8 @@ far edge is also a quantum place, about one clock from here. Nobody has shown th
   *[Item 753 (`WAVE-753.md`, 1): they stay at right angles, for thin walls that pull evenly with nothing on their
   edges.]*
 - *Where position n is.* Past the still bulk's first horizon there is more of our own bulk, which 684 rules out for it.
-  Past the last one the start settles nothing (484). What is left is a bulk of its own, reached through the corridor's
-  hole. That is yours to confirm.
+  Past the last one the start settles nothing; nobody works that (982). What is left is a bulk of its own, reached
+  through the corridor's hole. That is yours to confirm.
 
 **Harder:** three of the bounce's steps, the hole's last moments, SOURCE's own short waves, and the bounce between two
 unlike worlds.

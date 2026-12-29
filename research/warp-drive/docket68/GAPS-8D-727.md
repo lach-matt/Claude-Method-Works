@@ -30,8 +30,8 @@ bulk than at ours.
 - **Closed:** a cell's own clock in our still bulk. The swap: none needed.
 - **Most helped:** what holds light, and the strong and weak forces. The three walls gather them by themselves. Like
   sides: half of it follows. The angles between the walls: no fifth force at right angles.
-- **Narrowed:** where position n is. Of the two homes 684 left, the one beyond the bulk's own horizon falls to M's
-  484.
+- **Narrowed:** where position n is. Of the two homes 684 left, the one beyond the bulk's own horizon is a picture that
+  nobody works (471, 982).
 - **Most hurt:** the bounce (`BOUNCE-8D-727.md`), SOURCE's own waves, and position n's own gravity.
 
 ## 2. The harder ones
@@ -42,7 +42,7 @@ bulk than at ours.
 |---|---|---|
 | another crossing of walls in our still bulk | any distance (641) | no: it shares our gravity (684, exact) |
 | across our plane | none | no: it is a cell of its own, by M's 694 |
-| beyond the still bulk's own horizon | by its own clock 3 × 10⁻³⁵ to 6 × 10⁻¹⁴ s | no, by M's 484. See below |
+| beyond the still bulk's own horizon | by its own clock 3 × 10⁻³⁵ to 6 × 10⁻¹⁴ s | a picture: the edge is no mark against it (982), nobody works it, and with heat an end comes first |
 | behind a hole's horizon, or in a bulk of its own | no distance at all | **yes: this is what is left** |
 
 - **Another crossing** (D1, exact; not found in the record). Its people would find a gravity of G/Ω² and a clock that
@@ -96,9 +96,10 @@ shape; deduced through the bounce). But its reason says too much, as the last po
   crosses our space in one point. In five dimensions it looks like a line. Its field lines run in our three directions
   only. At every depth in the walls there is the same picture again. None runs along a wall.
 - **The three walls hold light without it** (exact). Light's weight over them adds up to (4/3) a³. Down the depth it
-  adds up without end, as a logarithm *[961: so does light that keeps to our plane alone, along the walls; gravity never holds light that fills all the ways it bends]*. So for light only the depth needs M's 676, where 675 had one field for all four
-  directions. Whether the walls also keep charged matter from wandering off along them isn't shown. 676's field does.
-  *[Item 788: exact if our plane thins along the walls by a ruler. Ours is 5e3 to 1e7 times as thick as the walls'
+  adds up without end, as a logarithm *[961: so does light that keeps to our plane alone, along the walls; gravity never
+  holds light that fills all the ways it bends]*. So for light only the depth needs M's 676, where 675 had one field for
+  all four directions. Whether the walls also keep charged matter from wandering off along them isn't shown. 676's field
+  does. *[Item 788: exact if our plane thins along the walls by a ruler. Ours is 5e3 to 1e7 times as thick as the walls'
   reach and does so near us, so (4/3) a³ is right to 2 in 100 or better (`CHECK-NEAR-788.md`, 0.1).]*
 - **The hold on the hole** (estimate). If light is spread along the walls, its field presses harder on our plane the
   deeper one goes, as Ω⁴. For 15,500 charges our plane starts to give way at Ω = 180, where 2 percent of the field is.
@@ -259,9 +260,9 @@ sources has one line.
 - **53.** Whether a face without glow is stable (ONE 6). **UNTOUCHED**: a published weakness of such faces stays in
   more directions (LIT 1).
 - **54.** Something in the bulk that could hold the early corridor (map; ONE 6). **MOVED**: answered no, if the hole
-  closes off along the walls. With one light cone, no Cauchy horizon and separate ends, only a place where null energy
-  fails lets anything through, and the bulk keeps it (`HOLD-8D-727.md`). A published 8D shape gets round it, but has no
-  room for bits and no end along the walls (LIT 1).
+  closes off along the walls. With one light cone, one moment that settles the whole (a premise, 982) and separate ends,
+  only a place where null energy fails lets anything through, and the bulk keeps it (`HOLD-8D-727.md`). A published 8D
+  shape gets round it, but has no room for bits and no end along the walls (LIT 1).
 - **55.** A hole that spins, for the same (map; ONE 6). **MOVED**: answered no. Our plane's mirror allows no spin into
   the depth, and its entry surface is a Cauchy horizon (deduced; `HOLD-8D-727.md`).
 

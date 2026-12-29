@@ -181,15 +181,15 @@ surfaces taken for one. The third of these is a quantum region again.
 
 ## 5. The least that has to give
 
-By section 2, with 328, 484 and 684 kept, the one thing left to give is null energy at some place on the way, and
-no known field does that but a quantum one (676's and 694's keep it). So **QB is already the least thing**: a
-one-surface corridor needs nothing else to give, it needs QB's turn to happen on the surface itself. On our plane it
-can't be claimed: the curvature there is 3.7e-18 of Planck's, as the 726 page found. **In 8D there is one new fact**
-(computed, D1): on the lifted horizon the 8D curvature is 1008/a^4 + 72 Omega^4 r_h^4/r^8, and it reaches the 8D
-Planck size at Omega = 5.9e8 and 3.0e8. That is the horizon's own rim, 20.2 and 19.5 a deep, where its sphere is
-1.68 and 0.85 a. By light it is 0.34 to 1.18 r_h from our place: about one clock. So a quantum region does sit at
-the one surface in 8D, on its rim and not at our place. Whether a turn there reaches the README's ray is not shown.
-QB's proof doesn't cover it, and the rim is where the lift should pinch.
+By section 2, with 328 and 684 kept, what is left to give is null energy at some place on the way, or an edge there,
+which bars nothing and which nobody works (982, 471); as to the first, no known field does that but a quantum one (676's
+and 694's keep it). So **QB is already the least thing**: a one-surface corridor needs nothing else to give, it needs
+QB's turn to happen on the surface itself. On our plane it can't be claimed: the curvature there is 3.7e-18 of Planck's,
+as the 726 page found. **In 8D there is one new fact** (computed, D1): on the lifted horizon the 8D curvature is
+1008/a^4 + 72 Omega^4 r_h^4/r^8, and it reaches the 8D Planck size at Omega = 5.9e8 and 3.0e8. That is the horizon's own
+rim, 20.2 and 19.5 a deep, where its sphere is 1.68 and 0.85 a. By light it is 0.34 to 1.18 r_h from our place: about
+one clock. So a quantum region does sit at the one surface in 8D, on its rim and not at our place. Whether a turn there
+reaches the README's ray is not shown. QB's proof doesn't cover it, and the rim is where the lift should pinch.
 
 ## 6. Settled, not settled, the register, what broke
 

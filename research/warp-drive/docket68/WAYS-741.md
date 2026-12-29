@@ -14,7 +14,7 @@ no longer settles what happens (a Cauchy horizon). *Front*: a whole sphere of li
    - *There all along* fits 162, 282, 328 and 484. But the tunnel is open **both ways** before the faces come and after
      they go. That is against 276 and 277.
    - *Cut and rejoined* fits 162, 276 and 741. But nothing is joined before (282), one whole sphere is a bad place, and
-     position n sees it. So position n has an edge (484).
+     position n sees it. So position n has an edge (no bar since 982).
 3. **The one surface can't stand for good (exact, H8).** If it does, position n has an edge. If it ends smoothly, light
    that waited at position n comes through to us.
 4. **Position n can't be both empty and faceless before a cut (exact, H4, H10).** A throat weighs E by its size alone. So
