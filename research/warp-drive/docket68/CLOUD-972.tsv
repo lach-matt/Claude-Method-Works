@@ -1,0 +1,37 @@
+claim	value	how sure	whose	rows	laws	from
+gravity's weightless wave on any shape of the class obeys an equation of Schroedinger's kind; the hill in it is made of the pace alone	in eight 12 slope^2/Om^2 - 3 bend/Om; in five 15/4 and 3/2	exact	in print for any number of hidden ways, thick or thin, and any hidden room (READ hep-th/0001033, eq. 3.9, 3.10, 3.34); tried again here	-	L001	c01, c03, Lean kernel
+the held wave's share per own room of a hidden place is the pace squared over the room; per room by light's count the pace to the power n + 2	A^2; A^6 in eight	exact	in print (eq. 3.18, 3.31); CHANCE-852 has it for 638	-	L001 L222	c04
+the pace is read back from the cloud, up to its value 1 at our place; with what light sees of the hidden ways the whole shape is read back	pace = cloud^(1/(n+2))	exact	new as far as found; one step from print	-	L001	c04, Lean read_back
+the cloud alone doesn't give a hidden room that light sees as bent	-	exact	ours	-	-	c04
+exactly one weightless wave of our four ways is held in each connected bulk if the room has an end, none if it has none	1; 0	exact, sheets and corners in	in print (READ 2306.05456, prop. 3.5, 3.6); a net of places in Lean	-	L001	c05, Lean one_held_wave, two_pieces_two_waves
+our gravity = the bulk's gravity over the room that the cloud fills	G4 = G8/room	exact	in print (eq. 3.15, 3.20)	H3 B6	L222 L246	c04
+the far pull goes as 1/r^2 just when the room has an end	-	exact for the class	ours, from print's theorem	-	L001	c05, c11
+gravity close up over gravity far off, without the loose waves' 4/3, is the chance that a walker in the cloud is home after r, over the cloud's own share there; so never under 1 and falling with r	1 + l^2/(2 r^2) for the plane alone	exact; tried on six shapes	new as far as found	-	L001	c11, Lean never_weaker
+half of gravity's cloud lies within this of our place, by light's count, whatever the shape, for one to four hidden ways	0.054 to 0.170 mm	exact as a limit; the excess at 52 um (2 to 20 in 100) an estimate from 2002.11761	new; premises: the class, light sees the hidden ways flat, our place the crest	-	L001	c12, c13, Lean share_at_least
+the depth's room, if it is the only hidden way	under 0.20 to 0.24 mm (10.6 um if the slope is straight)	the same	new	-	L088	c13
+the room of four hidden ways	under 1.9e-16 m^4	the same	new; for the least length the colliders say more	-	-	c13
+the bend of the pace is what the fields turn: (n+2) x bend of Om, way i and way j, over Om = the sum over fields of slope i times slope j, + 3 H^2 for a sky that grows	6 in eight	exact	for one field in print (READ hep-th/0001033, eq. 5.8, 5.9); for many the same line summed	-	L001 L230	c06
+where nothing turns the pace runs straight, and with nothing below nought it bends one way only	-	exact	ours; the root of 953's one top	-	L001	c06, Lean turns_bend_one_way
+one field makes one sheet; a square crossing asks for a second	-	exact	in print (eq. 5.10, 5.11)	-	-	c07, Lean one_field_one_sheet
+any pace that bends upward everywhere is held by as many fields as hidden ways, with a law made for it	4 in eight	exact by hand, tried at random	ours; so Einstein's law and what is measured don't pick 638: a counter-case	-	L178 L088	c07
+a round middle, Om = root(1 + r^2/b^2), is held by one arrow of fields that points outward, law 12 cos 2x; for one way it is 659's law	half a ball's skin of size root 6	exact	new as far as found	-	L078	c08
+the cloud's slope jumps at a thin sheet by the sheet's push, for any number of hidden ways	8 pi G sigma: 6/l, 12/l	exact	ours; an atom's cusp, -2Z/a0, recalled	B5a B5cs B5c	L230 L233	c09
+hold = spread: the mean of all fields' turning over the cloud is 4(n+3)/(n+2) times the hidden unrest of gravity's wave	14/3 in eight, 16/3 in five	exact, flat sky, a room with an end	new as far as found; plain sum rules for closed rooms in print (hep-th/0011225, abstract)	-	L001	c10
+our plane: the heavy field turns over this, half of it	2e-23 to 6e-20 m; 2e-21 to 6e-20 m	computed; 660 and 659's law are premises	HEAVY-659's range	-	L078 L076	c14
+gravity's cloud across our plane: half of it	0.23 nm; 3.7 um	exact for a straight slope	ours	-	L088	c14, c15
+share of gravity's cloud inside our plane	1e-13 to 3e-10; 8e-16 to 2e-14	computed	ours	-	L088 L078	c14
+light's cloud is the heavy field's turning, line for line	sech^2	exact on the cos^2 law, a dropped choice; measured only: inside 1e-19 m	ours	MB	L003 L061	c14
+gravity's pace doesn't hold light, for any number of hidden ways with straight slopes: each doubling adds one like piece	log, without end	exact	961's, for any m	-	-	c16
+along a straight way off our place gravity's share per own metre falls as e^(-2y/l), the electron's per room as e^(-2r/a0)	-	exact for an even bend	ours	-	L088	c15
+the held wave's hidden unrest and its hill add to nought; hydrogen's to -13.6 eV	9/8 against -9/8; hidden push 314 eV/c; 0.020 eV/c	exact, one depth	ours	-	L246	c15
+of gravity's 36 parts 10 stand at our place as one held cloud, 22 have a node there, 4 stand there and aren't held	10, 16 + 6, 4	exact for planes alike from both sides; that the 4 aren't held READ (WAVE-SUMS-753, 3)	ours	-	L266 L178	c17
+a whole that is in some state gives each arrangement a chance; in this class an arrangement is its cloud, so it is a chance for each cloud	-	exact once gravity comes in quanta; which state: two rules in print (CHANCE-852)	open premises, two	-	L010 L107 L239	c04
+that a share of the wave is a chance asks for gravity in quanta	-	open premise	L107 is dropped	-	L107 L010	-
+row stands on the cloud, as worded: l is the depth's room, G5 = G l	-	exact	the board's to weigh	H3	L222 L225	c04; t5_gravity_first K4
+row stands on the cloud, k named as one over the room along the depth	-	exact	the same	B6	L222	c04; three_rows W3
+row's plane half stands on the cloud: a crest is a push above nought	-	exact	the same	B5a B5cs B5c	L230	c09; three_rows W1, W2
+row's first half (one end, one piece) stands on the cloud; the second (no horizon) isn't about the shape	-	exact for endless hidden ways	the same	B4a	-	three_rows W4
+row falls with the shape as worded; left: any empty shape of our four, set at every hidden place by the cloud's pace, solves the law in all directions; its action and area are the four-way ones times the room	-	exact	in print for one depth (recalled)	B9	L178 L217	c02
+small end: rows need no plane in an even bend and no like walls, only one hidden way much wider than the hole and the others much narrower	one named open premise in place of two dropped laws	exact as r_h over the wide way goes to nought	the same	M1s G0s H2tu Z1ts Z2rs B2ts E4rs O2	L178 L088 L217	c02 (five ways along three)
+large end: the four-way hole lies on any cloud to the letter, its count the same; that a real hole much wider than the cloud is that, is shown by numbers for one plane only	open premise	exact; the rest READ in the record	the same	G2 G3 H1 H2tu O2	L088	c02
+can't stand on the cloud: they speak of one even bend, a far surface or numbers worked in one shape	-	-	the same	Z1q FARs FAR GMID M1 E4r O3g SETTLE	L088	-

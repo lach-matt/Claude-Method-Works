@@ -56,7 +56,10 @@ J and not 6.1e17 J, nothing says where the white face opens, and position n has 
 ## 4. What M is asked, and what M need only be told
 - *To be told:* line 166 of `WARPTHEOREM.md`, position 2's offset, has had no ground since 684; M's yes at 720 took it
   out of row B6'. The board struck it here on 2026-12-29.
-- *To be asked, in one go, when the pages of 972 and 973 are read* (gravity's cloud may carry some rows without L088):
+- *Gravity's cloud (972) carries no row to sound ground:* its class is L088's first half. It saves the inward bend, the
+  fit and L178, and lifts B6, B5a, B5cs and B5c from the bend to the first half (`CHECK-CLOUD-972.md`, 1). M's own way
+  out, a universe as what is found inside it (977, 979, 980), is in work.
+- *To be asked, in one go, after that:*
   whether each row takes the sentence that is left of it, and whether the bulk comes back as a premise that is named.
 - *Row words found amiss on the way,* carried to that question: Z2r's "equals"; Z3q's 1.3, which is 1.4; Z3c's "dH/dt <=
   0"; B1's ground 117, 120; I3s's 176 bits, under the theorem's own floor; "at its closing" in the E2 rows; M1's and

@@ -1,0 +1,38 @@
+id	claim	value	how sure	premises	source
+N01	for bare sheets the top lies where sheets of all four ways cross; not every sheet of the bulk need pass there	54 bulks at random, 47 with sheets that pass by	exact	L001 (named premises); hidden ways flat but for one factor (open); nothing below nought (open, good before quanta); gravity's long reach (measured)	v01; TOPS-953.md; CHECK-SHAPE-959.md
+N02	right angles, like pushes, one constant, 959, every arrangement at once: not needed for one top	-	deduced	-	v01, v04
+N03	thick sheets with unlike sides: the top is off the crossing by thickness x artanh(slant)	0.549 at slant 0.5	exact	one field, the pace t log cosh	v02
+N04	us on the slope: our crossing is a middle but not the top	-	computed	839	v03
+N05	room of gravity for sheets at any angles: (2/15) x the four reaches over |v|, so G = G8 x 15 |v| / (2 reaches)	to 2e-4	exact	bare sheets	v04
+N06	the four fields' number at a crossing: product of the turns' signs times the sign of the normals' determinant	+1 or -1, eight crooked cases to 4e-5	exact	each field has two unlike sides; the four normals independent	v05; Lean one_back, two_back
+N07	a change smaller than the fields on the far skin doesn't alter it; a turn wiped out, or run over and back, gives nought	-1.0000 kept; 0; 0	exact; computed	as N06	v06
+N08	mirror, two names swapped, one turn run back: each changes the sign; two together don't	200 whole-number cases	exact	as N06	v07
+N09	neighbours in a row have opposite signs; all crossings together give the product of the four net turns	-1, 0, +1	exact	one-number fields	v08; Lean grid_sum, four_rows
+N10	one hidden way that closes makes the whole nought; in a closed bulk always	five random fields: sums 0	exact	one-number fields	v09; Lean closed_way, one_closed_is_enough
+N11	closed outward and endless inward: a lone +1 or -1 is allowed	-	exact	959's kind of shape	Lean endless_way
+N12	fields that are angles: each full turn counts one, the whole is the product, a closed bulk needn't give nought	to 1e-15; an example with 2	exact	the field comes home (660)	v09, v10
+N13	no line of light leaves the middle for good: on a skin of three directions every closed surface is a border	counts 1,0,0,1 against 1,0,1	exact	light is a field with lines of the usual kind	v11; Lean no_lines_from_four, lines_from_three, whole_of_four
+N14	print's hedgehog is magnetic because light is the turning round the field's own direction; charge twice the least	4 pi / q	READ	-	1204.3077, p. 10, eq. 17
+N15	in more hidden ways the same number is the charge of a field with more indices, once a term ties them	-	READ	the term is put in	hep-th/0006251, eq. 48, p. 9; hep-th/0509216, eq. 1.32, p. 20
+N16	the number doesn't give: least charge, whole steps of magnetism, as much plus as minus, c(n)'s sign, the 36s	-	deduced; c(n): exact	959; TWINS-889.md, t6	NUCLEUS-973.md, 3
+N17	a neighbour with the other number and mirrored sheets is our middle swung half round: x(n)	-	exact	the law keeps its form when turned	v07; TWINS-889.md, 3
+N18	one half-turn wave without weight is held at a middle, its hand by the number's sign	16 states, 1 held; on a grid 1 and 1 and (1, 1)	exact; computed	matter feels each of the four fields, by four matrices of its own	v12, v13; 2112.06954, p. 1; 1211.5349, p. 1
+N19	gravity alone pushes all that weighs away from the top; no steady place	-	exact	light sheet or lump	v14, v16
+N20	second plane, field turning back: pull = push at t log(l/t), a hill	5.2e-21; 7.5e-19 m (29; 34 thicknesses); tips in 5.8e-25; 8.1e-22 s	exact law, computed	heavy field at strength one; L078's law (dropped) for the tail's number 4	v17
+N21	sheet with a many-index charge: weight and charge go by one power, no depth told	F^-4 both	exact	plain law of charge	v16
+N22	lump with a four-index charge: pull and push balance at one place, always a hill	three shapes; for a straight slope Lean	exact for these	plain law; light lump	v14; Lean needs_more, needs_more_cubed
+N23	going round a round middle: a steady ring if the charge pulls 0.70 to 1 of the weight's push, from F = 3.8 down	47 swings followed, strays 3 in 100	computed	charge, spin, round middle put in	v15
+N24	we don't go round: under 4e-8 of light's pace	gravity's pace less light's between -3e-15 and +7e-16	READ, then exact	-	1710.05834, p. 1; v18
+N25	a universe's own cloud, whole sky, free for our sky's age	1.3e-71; 2.0e-67 m; stuff alone 3.5e-36 m; held 5.5e-87; 8.7e-83 m	estimate	plain quantum law; 4e80 m^3; push as LAW-729.md, 4	v18
+N26	one spot of our plane trembles by 0.08 of its thickness	sqrt(strength) / 4 pi	estimate	strength one	v18
+N27	no shells of depth by any derived law	-	deduced	L012 dropped	NUCLEUS-973.md, 4 (c)
+N28	nothing derived forbids two alike; two sheets of one field can't lie in one place	4 pushes x e^(-gap/t), away or toward	exact	the field's own law	v17
+N29	waves on the skin in four directions: (L+1)^2	1, 4, 9, 16, 25	exact	-	v21; Lean skin_sets
+N30	hydrogen's law in d ways has the roundness of d + 1: in four ways 1, 5, 14, 30	-	exact; READ	-	v21; math-ph/0404054, p. 5; math-ph/0606062, p. 2
+N31	two round middles solve Einstein's law in eight to the letter: five-part arrow, F = sqrt(1 + r^2/b^2); four bare fields, F = (1 + r/b) e^(-r/(r+b))	to 2e-9	exact	one arrangement each; their laws are choices	v19; CLOUD-972.md, 6 (d)
+N32	round the first, gravity holds one wave; the sets of 4, 9, 16 are loose and crowd at the middle 12, 5, 3 times	beats 1.3, 2.3, 3.0 c/b; as broad as high	exact (one held); computed	that round shape	v20
+N33	crossing sheets split the sets: 3 + 6; 4 + 4 + 8; walls alike 1 + 3, 1 + 2 + 3 + 3; crooked: all	3 and 6 lie 3.5 apart one reach out	exact; computed	-	v22, v26
+N34	half-turn waves at a square crossing whose walls hold two levels: sets of 1, 8, 24, 32, 16, as the places round a crossing	81 in all; firmly tied 1, 8, 32, 88	exact	N18's premise; two levels a choice	v23; Lean round_a_crossing
+N35	a set is a family of kinds of one weight in one sky, no family of universes	-	deduced	L200	NUCLEUS-973.md, 5
+N36	two lists of small round numbers share two	0.51; 0.66 if one may be doubled	computed	numbers up to 32 made of twos and threes, 13 of them	v24
+N37	of the dropped laws none comes back whole; of L012 the whole steps as a count of turns	-	deduced	-	Lean only_the_ends; NUCLEUS-973.md, 6

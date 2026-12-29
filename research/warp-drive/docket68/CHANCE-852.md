@@ -13,10 +13,10 @@ over four Planck areas; ours 3.3e122. *READ*: opened by me, or in the record.
 **The answer** *(C2: rewritten after the check and M's 856)*. **M's sentence holds at both edges: each is where nothing
 can be any more.** At the weak one, and at the foot, gravity's chance fades to nought. At the strong one it stops short,
 at its greatest, for past κ no four sheets stand. **A universe's own gravity is the bulk's gravity times the chance, per
-own hidden room, of finding a quantum of gravity at its place** (exact). *M (856): a universe is where the chance is
-best. For gravity's chance that is exactly where a plane is a summit, one to an arrangement at rest: in our shape, here.
-All other places are potential ones.* What we can't give is the chance of a *universe:* print has two rules of opposite
-sign, and nothing in the record chooses.
+own hidden room, of finding a quantum of gravity at its place** (exact as a share of the wave; that a share is a chance
+asks for gravity in quanta, 972). *M (856): a universe is where the chance is best. For gravity's chance that is exactly
+where a plane is a summit, one to an arrangement at rest: in our shape, here. All other places are potential ones.* What
+we can't give is the chance of a *universe:* print has two rules of opposite sign, and nothing in the record chooses.
 ## 0. What goes against M's sentence, first
 1. **No sum here gives the chance that a *universe* is at a place.** What there is: a chance for gravity's quantum
    (exact), ratios between kinds of sky (up to a sign), and a wave for a neighbour's place (with a rule put in).

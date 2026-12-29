@@ -113,9 +113,10 @@ holds across the walls and our plane as well as between them (exact; the skeptic
   still. That was left open at 727. It takes four things: thin walls that pull evenly, edges with no pull of their own, a
   flat universe, and shakings that stay smooth where walls meet. Nothing gives an angle a mass of its own, and quantum
   physics may give an edge some energy.
-- **Only one wave without mass is held at our place,** and that is our own gravity. We know of none with a mass that is.
-  Heavy ones can't be, above some 5.2 ħ/(ac), and light ones aren't excluded. All others run off through the bulk at
-  light's speed.
+- **Only one wave without mass is held at our place** *(972: a theorem for our own four ways, whatever the shape, if its
+  room has an end and the pace is nowhere nought; READ, 2306.05456),* and that is our own gravity. We know of none with
+  a mass that is. Heavy ones can't be, above some 5.2 ħ/(ac), and light ones aren't excluded. All others run off through
+  the bulk at light's speed.
 - **That pattern, Ω⁻³, is how our own gravity lies in the bulk.** Its share at our place, squared and over the whole sum,
   gives our strength of gravity: **G = G₈ × 15/(2ℓa³)** (exact, W6).
 - For it the equation is Einstein's in our own four dimensions, □₄ h_μν = −16π G (T_μν − η_μν T/2). The second term
