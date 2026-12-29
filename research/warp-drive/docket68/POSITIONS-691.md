@@ -66,10 +66,11 @@ colour and isotope is the same. Our README can be written there letter for lette
 
 **What is different is the sky (READ by an agent; my arithmetic).** A star like the Sun would be about 16 times dimmer
 and last about 16 times as long. The heaviest dead star would be 4 Suns and not 1.4. The same planet would pull half as
-hard. And the Big Bang would leave about 19 percent helium and not 25.
-*[Item 800: this d(n) lies in a bulk of its own, or along a wall. Side by side with us in one bulk both planes read
-one gravity, so half of ours can't be had there. If all matter there weighs 0.71 of ours, it is d(n) again, right
-beside us (`places800/compare/COMPARE-800.md`, 1).]*
+hard. And the Big Bang would leave about 19 percent helium and not 25. *[945: that is for a gravity held apart. In one
+gravity with us, and as cold as our data ask, 55 percent (`SEEN-945.md`, 2).]* *[Item 800: this d(n) lies in a bulk of
+its own, or along a wall. Side by side with us in one bulk both planes read one gravity, so half of ours can't be had
+there. If all matter there weighs 0.71 of ours, it is d(n) again, right beside us (`places800/compare/COMPARE-800.md`,
+1).]*
 
 **One condition.** The separate field's mass has to go with d(n)'s own ℓ. With our mass it would run away there
 (656, section 3).

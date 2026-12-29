@@ -60,9 +60,10 @@ escapes: our own later sky,* for each place gets there by itself (a1, a2).
 - **With two, weight is like a charge: it can't leave its plane** (exact, b3). Each gravity keeps a total of its own. And
   the two arrangements lie endlessly far apart (computed, b2): 70 kg set over by a metre in *one* gravity is 1.8e18
   quanta, however wide the sky; into *another* gravity it is 6.6e18 more for each factor e in width.
-- **So M's own words need the one gravity.** By 785 (2) the README's rest energy goes over, and that works only so. 785
-  (1) and 843 say it: all gravity is the bulk's, to each in its own strength. **684's "n needn't share our gravity" then
-  means our strength,** and both stand.
+- **So M's own words need the one gravity.** By 785 (2) the README's rest energy goes over, and that works only so
+  *[943: exact, if no like weight comes back (750) and the bulk keeps none; the way back holds if each place has one
+  gravity only (`LINK-943.md`, 1)]*. 785 (1) and 843 say it: all gravity is the bulk's, to each in its own strength.
+  **684's "n needn't share our gravity" then means our strength,** and both stand.
 - **What follows: no studied n is shut out in every reading (Q2).** 5 (c) is right, and meets two pictures only. *d(n)
   in a bulk of its own,* 691's first, goes against 212 and 785 already. *c(n) as our twin* lies past the birth's hole,
   each with its own gravity (READ, `BIRTH-730.md`); that rubs against 785, and is 889's to mend. *The record has one way
@@ -70,9 +71,10 @@ escapes: our own later sky,* for each place gets there by itself (a1, a2).
 ## 3. The positions, one by one
 **For every "yes, if":** its plane is in our arrangement beforehand; one hole touches both planes, or a hill is paid
 (`CHECK-ACROSS-903.md`, 0.4); something holds the two planes apart, for in one gravity they fall together (READ,
-`CHECK-TWINS-889.md`, 3, Q2) *(Q2)*; beside us it is emptier and colder than we are. **How it goes, the same for all**
-(deduced): light's push here lets the README's light fade; gravity's 20 leading parts and the sheets' own places carry
-the hole over, some 4e13 to 7e13 steps (READ, strength page); light's push *there* raises light.
+`CHECK-TWINS-889.md`, 3, Q2) *(Q2)*; read from here it began colder and weighs less than we do; by its own measure it is
+colder only if its gravity is over 0.12 of ours, and emptier only if over 0.3 to 0.5 *(943)*. **How it goes, the same
+for all** (deduced): light's push here lets the README's light fade; gravity's 20 leading parts and the sheets' own
+places carry the hole over, some 4e13 to 7e13 steps (READ, strength page); light's push *there* raises light.
 | position | verdict | its own "if", and what stops the other pictures |
 |---|---|---|
 | **x(n),** our own universe | **yes** | plain motion, as from here to Mars. *A second one like ours, beside us:* yes, if |

@@ -82,13 +82,15 @@ it is part of the corridor and the corridor is the superposition". By the plain 
 superposition joins it (exact). Left to settle: does the trip need the two states to meet again? If it does, a glow that
 has gone so far bars it; if it only needs the state in which position n is here, the sharing has to make that state all
 but sure. *[M, 870: "it is not required for our purposes, but is possible." So the glow bars nothing. What is owed is
-that the sharing makes the state in which position n is here all but sure.]* *We have:* two half planes can rest farther
-apart and be drawn together at the corridor (`CHECK-GAP-769.md`, 1), from 8e-15; 2e-12 m at the most (`PULL-775.md`, 5).
-*Against it:* a tube or a hole reaches only the plane that lies next to ours (`OPEN-SHARED-784.md`, 2). Whole planes
-that are pulled together cut each other. With the one hole between them it isn't followed yet: a sum of ours, some
-hours. *Who:* a sum. *M:* "The second position isn't built far away, it is realized in the same place the position 1
-occupies while the corridor exists" (126). "the superposition collapses once the README witnesses itself in position n"
-(740). "The other end of our corridor is whatever we chose to entangle to" (693).
+that the sharing makes the state in which position n is here all but sure.]* *[943: one gravity for both skies is what
+lets "here" and "at n" be one superposition that acts as one, for any universe; why only then, it doesn't say
+(`LINK-943.md`).]* *We have:* two half planes can rest farther apart and be drawn together at the corridor
+(`CHECK-GAP-769.md`, 1), from 8e-15; 2e-12 m at the most (`PULL-775.md`, 5). *Against it:* a tube or a hole reaches only
+the plane that lies next to ours (`OPEN-SHARED-784.md`, 2). Whole planes that are pulled together cut each other. With
+the one hole between them it isn't followed yet: a sum of ours, some hours. *Who:* a sum. *M:* "The second position
+isn't built far away, it is realized in the same place the position 1 occupies while the corridor exists" (126). "the
+superposition collapses once the README witnesses itself in position n" (740). "The other end of our corridor is
+whatever we chose to entangle to" (693).
 ### 5. How alike are the two sides of our own plane?
 *Where:* the one hole stands on both planes only if ours isn't on a slope. *We have:* it holds for a write if the two
 sides are alike to 0.48, 0.67, 0.91, with the planes 0.5, 1.0, 1.6 r apart (`CHECK-SLOPE-839.md`, 4). Today's data on
@@ -144,10 +146,10 @@ their matter first, and the README then does 1.4 times as much to it. So loose a
 Can the build start from loose atoms? If so the first glow is no debt.]*
 ### 11. Is enough of their matter at the spot, and what says "now" to all its parts?
 *Where:* the build. *We have:* a front at light's pace sets matter off, and that is known and used (`BUILD-720.md`).
-*Against it:* matter of theirs so near ours would have been felt; 70 kg of it fill a ball of 6 km at the least
-(`OPEN-SHARED-784.md`, 2). The parts want one "now" to 3e-19 s. *Who:* a measurement for the matter (weight we can't
-see: `WEIGHT-853.md`), a sum for the "now". *M:* "the matter is supplied by position n" (785). "matter at position 2 can
-rearrange to accommodate the README" (148).
+*Against it:* matter of theirs so near ours would have been felt; 70 kg of it fill a ball of 6 km at the least *[943: by
+the same law that gives the README leave to go]* (`OPEN-SHARED-784.md`, 2). The parts want one "now" to 3e-19 s. *Who:*
+a measurement for the matter (weight we can't see: `WEIGHT-853.md`), a sum for the "now". *M:* "the matter is supplied
+by position n" (785). "matter at position 2 can rearrange to accommodate the README" (148).
 ### Beside these
 - **Half a question:** how small may a README be? At 2.7e15 bits its mouth has 4 lines; a sixth of one.
 - **Only a measurement can say:** ℓ itself; whether nature has a second plane near ours; whether the bulk is filled as M

@@ -56,7 +56,8 @@ lands is bluer by as much. *What each cause does, and to which:*
 
 - **None acts on both alike.** Read by their own measure, a body's m c² doesn't care about clocks or depth (exact).
 - **The same in both readings:** bits, quanta, nucleons, bonds; ratios made inside one universe; colours on the neck.
-  *E/(m c²) isn't one of them.* It sets a thing from here against a body there.
+  *E/(m c²) isn't one of them.* *[945: E over each one's own Planck energy is, exactly (`SEEN-945.md`, 4).]* It sets a
+  thing from here against a body there.
 - **A correction to our first sum:** E goes as ℓ^(−1/3) only while G is held. If the bulk has one gravity G₅ (785 (1)),
   N bits ask for the same E there, whatever ℓ is there (exact, small hole; `POSITIONS-691.md`, 2, had it for d(n)).
 - **Can E, read there, be just the copy's m c²? For one weight of body only,** at a given ℓ and a given position n

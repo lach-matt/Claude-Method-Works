@@ -36,7 +36,7 @@ its four put in by hand; the next balance at its best can shut it.
 | **665's light field is the dark energy; its swing is at its very end** | **10.7 μm at the top, 9.0 μm a quarter turn out** (8.9 to 12.7; 7.5 to 10.7 *(Q2)*) | the end; how far out it is now | *today's balances lean against 10.7 by one error;* nothing speaks for the end |
 | strength one (662); our plane's step is the dark energy | 12 to 26 nm | a factor of 1 to 30 | the step's sign came out wrong (READ) |
 | one bit to the pixel (606, 932); "bend length = grain" (935) | none | which face, which count | both tell the walls' reach, 1.21 against 1: *they clash,* and both are blind |
-| that one bit; 912's four counts; d(n)'s even number (691); a pixel in *our* bulk | a ladder: 2.9, 0.40, 0.055 μm and on, rungs 7.2 times apart | that we have the least even count | picks no rung; 912's law is a test law, and nothing asks for it |
+| that one bit; 912's four counts; d(n)'s even number (691); a pixel in *our* bulk | a ladder: 2.9, 0.40, 0.055 μm and on, rungs 7.2 times apart *(with 691's d(n), one step and an ℓ of its own, in the bulk as well, every second rung falls: 0.40 μm and 7.6 nm stay, `OTHER-944.md`, 4)* | that we have the least even count | picks no rung; 912's law is a test law, and nothing asks for it |
 | 729's whole number; d(n) | none | the first step | a new unknown for each equation |
 | 866's heavy hand; the star of 1987 | under 0.46 to 0.64 nm | that the heaviest neutrino has faded | a roof and no value; clashes with the count's light, over 0.74 or 0.15 |
 | 653, our sky flat by law; 879, what keeps kinds apart | none | – | 653 is used up: it is "push = pull". 879 has no ℓ in it but a soft roof, by the muon (READ) |

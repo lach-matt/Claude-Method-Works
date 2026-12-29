@@ -120,4 +120,5 @@ for the write, something has to hold it: left alone the two part a few thousand 
 hole can't hold them. At 127 you said they lie in the same place, the depth included, while the corridor exists. If they
 share one plane all along, nothing has to hold them, and our dark energy stays as it is. But that was your 275, and at
 684 you took it back. It also asks for a second kind of light, and their sky would weigh on ours all the time. So it
-would have to be much colder and emptier than ours. *(Q2)*
+would have to be much colder and emptier than ours, for at our own place in our plane its gravity is as strong as ours
+*(943)*. *(Q2)*

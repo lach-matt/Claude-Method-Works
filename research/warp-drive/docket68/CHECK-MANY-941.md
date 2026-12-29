@@ -77,10 +77,11 @@ spin, ripples, the trip (on its two premises). *Computed:* warmths, to 10 in 100
 kicks, light. *Least sure:* that our hand ties to their plane; the dark energy's bill one ℓ off. *Not worked:* a match
 for many planes at once; how z(n) would come to start at 5 MeV.
 
-**For M, in plain words.** Yes, there can be more than one universe next to us. But their warmth adds up, so more of them
-makes the helium worse: two like us would give more than a third. So each has to be cold. The unseen matter
-can't come from worlds with our kind of atoms, however many. On paper two of your unlike worlds could do it: a very cold
-z(n), by its heavy neutrinos, or some dozens of worlds of bare neutrons. How sure is it? Not very. Nothing measured
-shuts it out or asks for it. Nothing we know would hold them beside us, z(n)'s start would have to be just right, and
-one new particle of our own would look the same. Position n needn't be one of them. But if your README is to get there,
-its sky weighs on ours too, so it must be colder and emptier.
+**For M, in plain words.** Yes, there can be more than one universe next to us. But their warmth adds up, so more of
+them makes the helium worse: two like us would give more than a third. So each has to be cold. The unseen matter can't
+come from worlds with our kind of atoms, however many. On paper two of your unlike worlds could do it: a very cold z(n),
+by its heavy neutrinos, or some dozens of worlds of bare neutrons. How sure is it? Not very. Nothing measured shuts it
+out or asks for it. Nothing we know would hold them beside us, z(n)'s start would have to be just right, and one new
+particle of our own would look the same. Position n needn't be one of them. But if your README is to get there, its sky
+weighs on ours too. *[943: only read from here must it have begun much colder. By its own measure it can be as warm and
+as full as we are, if its gravity is at most about an eighth of ours.]*

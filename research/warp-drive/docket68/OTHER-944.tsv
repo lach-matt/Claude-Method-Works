@@ -1,0 +1,39 @@
+id	claim	how sure	check
+T01	stretch grain and walls by s, reaches by s^3: every universe's gravity stays, for any number of universes in one bulk	exact (Lean stretch, blind_family)	o01
+T02	a law that reads reaches and depths only beside one another, walls and grain only beside one another, allows every l; one that tells a reach in walls, grains or pixels gives l (Q2)	exact (Lean no_value); premise: 638's shape	o01, o17
+T03	what goes along: depth in metres 3, thickness and c(n)'s gap at strength one 3/2, grain, walls, pixel, l5 1, strongest field -3, push -6, strip's weight -12	exact	o01
+T04	what stays: R, depth in reaches, bits by count, their Planck length read from here, what their heat and matter weigh here, atoms' weights	exact	o01
+T05	one tie for two unknowns gives neither; all ratios and one reach in metres give all	exact (Lean trade, one_gives_all)	-
+T06	of 15,275 sets of up to four of 25 words 19 least ones fix l (0, 5, 7, 7 by size); gravity's own words together fix nothing	computed (ranks at one point)	o17
+A01	one weightless field between two like ends weighs -2.46e-3/gap^4, unlike ends +15/16 of it	computed; print has the number (READ, hep-th/0004109, p. 5)	o02
+A02	a strip that weighs what our dark energy weighs is 20, 26, 37 um wide for 1, 3, 12 fields: over the roof	computed	o05
+A03	gravity's own share is below nought at every depth tried (0.1 to 4 reaches); with the copies' it is below nought up to 0.3 reaches	computed	o03, o04, o05
+A04	print's two free numbers of the strip are taken from the gap and from our dark energy as measured	READ, hep-th/0004109, p. 5	-
+A05	gravity and three hands in a ring: "typically yields a negative radion potential"; the gap's tie to matter "tightly constrained by the fifth force"	READ, 2603.19819, abstract; p. 9	-
+A06	with a plane below ours the light field's six like rest places are three high and three low	computed; for one kind by a second road without Bessel functions, to 1 in 1,000	o06
+A07	what both kinds share drops out of the step	exact (Lean step_only)	-
+A08	l = 8.2, 6.5, 4.1, 2.5, 0.97 um for n 0.75, 1, 1.5, 2, 3 reaches down at the widest swing; 5.8, 4.8 at swings 1.2, 1.0, one reach down	computed; premise (mine): leaks count from how each face's side bends	o06
+A09	the roof puts n over 0.51 reaches down on that law, over 2.3 on the record's	computed	o06, o09
+A10	by the record's law the step has a log in it: 3.1e-3 more for each power of ten (one reach down, hbar c/l^4)	computed; the log exact	o09
+A11	the record's own number for d(n), 400 to 3,000 times our dark energy, comes out again: 3e3	computed; READ, DEPTH-823.md, 0.3	o09
+A12	a sky as full and as warm as ours by its own measure weighs 7.45 R^2 kinds here; 0.107 puts it 1.06 reaches down	exact law (READ, MANY-941.md, 1); limit READ	o07
+A13	then l = 6.1, 5.1, 4.6, 3.5 um at 0.107, 0.05, 0.03, 0.01 kinds (4.5, 3.8, 3.3, 2.5 at a swing of 1.0)	computed, on five "ifs"	o07
+A14	gravity at 25 um harder by 6, 4, 4, 2 in 100	estimate, scaled from the 19 in 100 of SLIDE-934.md	o07
+A15	held by nothing the plane runs: ln of its weight falls by 1.6 or more a Planck unit (5.8 at 1.06 reaches), under 1.4 is asked	computed, thin planes	o08
+A16	held by nothing the Sun's test (40,000) wants it over 4.9 to 5.1 reaches down, or its push under 3e-4 of the scale	computed; the limit recalled	o08
+A17	a loose hand shut in above n's plane makes a ring 22 to 28 times print's widest (0.17 um)	computed; READ, ELL-DIRECT-890.md, 4	o07
+B01	R^2 x full = 5.36 holds at every l; z(n)'s edge x l5 = 3.6e-8 at both ends	exact; computed from READ, REGION-869.md	o12
+B02	z(n)'s edge as heavy as the heavy field: l = 3e8 m	estimate	o12
+C01	c(n)'s gap at strength one is 20 thicknesses at every l; the strongest field x l is one number	computed; READ, OPEN-FIELDS-784.md, 2	o10
+C02	a neutron turns into theirs in 2e18; 5e7 s at strength one: a full tie, 1e5 times past today's 414 s	estimate, on HOLDER-938.md (a draft)	o10
+D01	the birth's hole has 3e101; 4e103 bits in the sky we see (the record's number again); equal to our light's bits at l = 2e-32 m	computed; the equality is nobody's law	o11
+E01	print: "the integral over the whole history of the Y-universe changes the vacuum energy density of the X-universe"	READ, hep-th/0211048, p. 19; that it frees l: deduced	-
+F01	d(n) (691's first, with an l of its own; Q2) as a flat one-step plane in the pixel's bulk asks an odd pixel count	exact (Lean third_strikes, square_mod); premise: 912's test law	o13
+F02	along the ladder odd and even take turns, so 2.9 and 0.055 um fall, 0.40 um and 7.6 nm stay, 52 apart	exact (Lean by_turns); the lengths computed on one bit to the pixel	o13
+F03	two flat universes in one bulk, walls all alike in each, pushes unlike: 6 n < m^2	exact (Lean walls_alike)	o13
+F04	a rule that comes round never leaves just one rung	exact (Lean never_one); that all such rules come round: deduced	-
+G01	the README's own energy as read at n: l = 9.8 nm x R^(-3/2)	estimate, from READ, ELL-JOINT-890.md	o14
+G02	as many universes as grains in our gravity's room: 5e19 to 7e20 at the roof; 3,970 give 1e-30 m	computed; premise (mine)	o15
+G03	print's pair of opposites: 4.8e8 GeV; the bulk's own scale at l = 11 um; in our bulk 1.5e5 to 1.6e4 GeV, made at 5e8 to 2e7 GeV of heat	READ, 1803.08928, p. 1; estimate	o16
+L01	126 plain ties: 73 of 84 and 4 of 42 land between 3e-20 m and the roof; thrown evenly 51 in 100	computed	o18
+P01	PRE-944.txt was written before the script; one rough sum in the head came before it	the file says so; sha256 ec84b106...	o19
