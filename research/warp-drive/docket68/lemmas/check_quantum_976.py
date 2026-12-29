@@ -24,7 +24,8 @@ def k01(bad=False):
     ok = near(s, 1 - math.exp(-2), 1e-3)
     y7 = 7 * math.log(10) / 2                        # a miss of 1e-7 (the best sameness on record) hides all below
     OUT['blind_depth'] = y7
-    return ok and 8.0 < y7 < 8.1, f"ours {s:.4f} of hbar if plain below l; by share alone a miss of 1e-7 hides all under {y7:.1f} l"
+    return ok and 8.0 < y7 < 8.1, f"ours {s:.4f} of hbar if plain below l; by share alone "\
+        f"a miss of 1e-7 hides all under {y7:.1f} l"
 
 def k02(bad=False):
     "a join of quantum and plain: least noise sqrt(D D') = hbar g/4"
@@ -93,7 +94,8 @@ def k04(bad=False):
     ok = near(line, 1.09e-17, .01) and near(x[1], 5.4e-10, .01) and near(x[2], 5.19e-9, .01) and near(left[2], 3.89,
         .01) \
         and near(cu[2], 1.67e-10, .02) and near(big, 3.73e10, .02) and near(up, 1537, .02)
-    return ok, f"line {line:.3g} W/kg; X-rays {x[0]:.2g}, {x[1]:.2g}, {x[2]:.3g} m; copper {cu[0]:.2g}, {cu[1]:.2g}, {cu[2]:.3g}; " \
+    return ok, f"line {line:.3g} W/kg; X-rays {x[0]:.2g}, {x[1]:.2g}, {x[2]:.3g} m; " \
+               f"copper {cu[0]:.2g}, {cu[1]:.2g}, {cu[2]:.3g}; " \
                f"left {left[0]:.2f}, {left[1]:.2f}, {left[2]:.2f}; all shut from l = {big:.3g} m; {up:.0f} times"
 
 def k05(bad=False):
@@ -106,8 +108,10 @@ def k05(bad=False):
     top = max(deaf, OUT.get('cu', [0, 0, 1.67e-10])[2])
     OUT.update(fast=fast, deaf=deaf, soft=soft, leftcone=math.log10(4e-5 / top), leftsoft=math.log10(4e-5 / soft))
     ok = near(fast[0], 2.28, .01) and near(fast[1], 26.3, .01) and near(deaf, 1.97e-10, .01) and near(soft, 1.74e-9, .02)
-    return ok, f"slowest X-ray beat is {fast[0]:.1f} and {fast[1]:.0f} times faster than light crosses the grain; kept inside the cone: " \
-               f"{deaf:.2g} m (deaf) or {soft:.2g} m (falls off), {OUT['leftcone']:.1f} or {OUT['leftsoft']:.1f} powers left"
+    return ok, f"slowest X-ray beat is {fast[0]:.1f} and {fast[1]:.0f} times faster "\
+               f"than light crosses the grain; kept inside the cone: " \
+               f"{deaf:.2g} m (deaf) or {soft:.2g} m (falls off), "\
+               f"{OUT['leftcone']:.1f} or {OUT['leftsoft']:.1f} powers left"
 
 def k06(bad=False):
     "pull's change per metre close up, own sum: 1 + (4 l/pi r)-like growth, 1.11 at 52 um, 14 at 1 um"
@@ -164,7 +168,8 @@ def k08(bad=False):
         if Kin + V1 + P in (E1, E2) and Kin + V2 + P2 in (E1, E2):
             hit += 1
             if abs(V1 - V2) not in (abs(E1 - E2), 0): return False, "a plain purse changed the difference"
-    return hit > 500, f"{hit} of {n} cases keep both sums; in each the difference is the old one, turned round, or nought"
+    return hit > 500, f"{hit} of {n} cases keep both sums; "\
+        f"in each the difference is the old one, turned round, or nought"
 
 def k09(bad=False):
     "a quantum purse with open energy: the weight moves, the place stays open, the whole's chances don't change at all"
@@ -185,7 +190,8 @@ def k09(bad=False):
     diff = sum(abs(A.get(k, 0) - B.get(k, 0)) for k in set(A) | set(B))
     fringe = float(np.dot(np.roll(amp, pay[0]), np.roll(amp, pay[1])))
     OUT.update(purse=diff, fringe=fringe)
-    return diff < 1e-12 and fringe > .99, f"chances off by {diff:.1e}; the thing keeps {fringe:.4f} of its fringes; purse paid {pay}"
+    return diff < 1e-12 and fringe > .99, f"chances off by {diff:.1e}; the thing "\
+        f"keeps {fringe:.4f} of its fringes; purse paid {pay}"
 
 def k10(bad=False):
     "the same door in 910's proof (T4): with such a purse a plain record can show where a moving thing is"
@@ -235,7 +241,8 @@ def k12(bad=False):
     mean = sum(z[i] * np.trace(r[i]) for i in range(L)); left = 1.0 if bad else r.sum(0)[0, 1] / .48
     OUT.update(kept=tot, coh=left, drift=mean)
     return near(tot, 1, 1e-12) and left < .95 and abs(mean - 2 * (.36 - .64)) < .1, \
-        f"all {L} outcomes there, chances add to {tot:.12f}; the plain place follows ({mean:.3f}); fringes down to {left:.3f} for good"
+        f"all {L} outcomes there, chances add to {tot:.12f}; "\
+        f"the plain place follows ({mean:.3f}); fringes down to {left:.3f} for good"
 
 def follow(real, T=1.5, n=1500, back=True):
     "a plain weight pulled by a wave's mean place (real=False) or by its guided real place (real=True); then run back"
@@ -306,7 +313,8 @@ def k16(bad=False):
         rhs = (k / 3) * 2 * SY.real - (6 - 2 * Lam * Y) * 2 * Sk.real                # Liouville for Y'=-k/3, k'=6-2LY
         if bad: rhs += .1 * SY.real**2
         worst = max(worst, abs(lhs - rhs))
-    return a and b and worst < 1e-12, f"H3 and the row say it; the spread goes by the plain paths' own law to {worst:.0e}"
+    return a and b and worst < 1e-12, f"H3 and the row say it; "\
+        f"the spread goes by the plain paths' own law to {worst:.0e}"
 
 def k17(bad=False):
     "who names L002; who names the three quantum laws; what the record means by 'drops out' and by 'quantum'"
