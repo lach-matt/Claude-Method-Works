@@ -211,7 +211,7 @@ def checks(say=print):
     k5 = (p2.REMAINS["137"][0] == "COMPUTED" and "i2_capacity.py" in p2.REMAINS["137"][1]
           and 'd["bits"] - sp.Symbol("N"' in i1_body and not re.search(r"entangle|entropy|state", i1_body)
           and p2.REMAINS["328"][0] == "COMPUTED" and "that is M's M-ONE-LIGHT-CONE (328), on which C7 rests" in gb
-          and "M's 328" in wt.CURRENT_BASIS["B8"]
+          and "(328, which M keeps for the README since 755)" in wt.CURRENT_BASIS["B8"]
           and "leans on the same ruling" in join
           and "theorized: that ours is in such a state, M's 686" in wt.CURRENT_BASIS["B7"]
           and by["I1"]["hangs_on"] == ["ENT"] and by["B8"]["hangs_on"] == ["CONE"] and by["B7"]["hangs_on"] == ["ENT"])
