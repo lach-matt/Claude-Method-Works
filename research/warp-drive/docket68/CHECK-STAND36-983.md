@@ -117,7 +117,8 @@ sheets at any angles, in the room of the steepest slope; 2 v L/c; warmth's end; 
 nobody". **For the maps** (M's to say): held gravity takes away the sixteen moves that tip our four into the outside; and
 the four lines below. **For the statement:** the sentence of 5. No row moves.
 **Least sure:** 1.1 beyond one wide way; how thick walls are; 2 is one hand's proof. *Not searched in print:* 1.1, 2.
-## 7. Words to change: in `WORDS-983.tsv`; those for the maps go with the next map, those for the statement are proposed to M
+## 7. Words to change: in `WORDS-983.tsv`
+*Carried,* but for the maps (with the next map) and the statement (proposed to M).
 
 **For M, in plain words.** Gravity's 36 numbers hold up, and so does the main proof: a bulk that holds gravity like ours
 never keeps all 36 moves. What it always loses are the sixteen that would tip our four directions into the outside. The
