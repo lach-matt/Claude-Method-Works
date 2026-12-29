@@ -38,7 +38,14 @@ far apart the planes are and how many lines hold it count too. The words are M's
     through its equator (251; C1 and C3 verified). It applies for N ≪ (π²/2 ln2)(ℓ/l_P)².
   - **Large end:** the record's four-dimensional corridor, with eq. (17) at r₀ = 2m as the plane's reading. It applies
     above that N, up to the Earth's crossover N* = 1.3651 × 10⁶⁶, the largest corridor the theorem must prove (372).
-  - ℓ is set by our plane's tension (B6').
+  - ℓ is set by our plane's tension (B6'). *[Item 942:]* **"ℓ is how deep a universe's gravity reaches into the bulk:
+    the longest of its four hidden ways. The Planck length is how strong that gravity is between things much farther
+    apart than ℓ, told as a length. The more room its gravity fills, the weaker it is: the Planck length squared, times
+    that room, is one number, the bulk's own. How long our own ℓ is has to be measured."** *(The first two are choices of
+    what the words mean. The third is exact on Einstein's law in eight, in 638's shape, for a sky with dark energy and
+    ripples; for ours, matter and all, it is good to some sixty digits. "Room" is the hidden ways summed, each spot by
+    the height of gravity's own wave there, squared: `SKY-942.md`, `CHECK-SKY-942.md`. Why ℓ is so long isn't known, and
+    none of our laws tells its length: `LENGTH-942.md`.)*
   - At the small end r_h = (2N ln2/π²)^(1/3) l₅ and **E = 3πc⁴r_h²/(8G₅)**, so r_h goes as ℓ^(1/3) and E as ℓ^(-1/3).
     ℓ is not yet fixed (380). The window is a top only: **ℓ ≤ 10.607 μm,** the largest observation allows. It is Tan et
     al. 2020's 68 % bound on a power law at k = 3, |β₃| ≤ 7.5e-5 (HUST), through Maartens–Koyama eq. (41). *[Item 898, on
@@ -208,7 +215,7 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 883 to 930 (the other hand, ℓ from all sides, the 36 as the method, the law across, a bulk
+**Where it stands, at items 883 to 942 (the other hand, ℓ from all sides, the 36 as the method, the law across, a bulk
 that is never at rest, and time).**
 - **The neutrino's other hand and the count's light (884, 885, 888).** Nothing measured ends either, and nothing asks
   for them. A light of matter less its opposites needs the hand (exact, families alike). The cypher program can't say
@@ -224,6 +231,11 @@ that is never at rest, and time).**
 - **ℓ from all sides (890, 898).** 98 roads, 17 roots, one measurement: under 10.6 µm (at 68 in 100; at 95 it is 14.6
   µm). There is no floor; 0.667 nm is one example. No law says why the bulk's pull leaves so little
   (`ELL-JOINT-890.md`, `CHECK-ELL-A-890.md`, `CHECK-ELL-B-890.md`).
+- **What ℓ is (931 to 937, 942).** Your definition stands at the top, among the hypotheses. ℓ as a pixel is exact
+  in 638's shape: a flat-skied universe can't be narrower than 2 to 4 of the bulk's grains, and our ℓ is 2e16 to 4e19
+  such pixels long. ℓ is each universe's own. It has not slid in ours; what slides is what one reads close up. How long ours is
+  can't be told from all we have: only the roof is measured, and none of our laws gives more
+  (`SCALE-932.md`, `ONELENGTH-935.md`, `SLIDE-934.md`, `SKY-942.md`, `LENGTH-942.md` and their checks).
 - **The law that joins the two 36s (894, 899).** It can be defined, and as mathematics it is proved: each of gravity's
   36 parts is one move of whatever has a push. It is the known law of force on a charge, and gives the table's moves
   but no atom (`LAW36-PROVE-899.md` with `lemmas/Law36.lean`, `CHECK-LAW36-899.md`).

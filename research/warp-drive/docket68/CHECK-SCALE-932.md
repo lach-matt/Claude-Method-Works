@@ -23,9 +23,10 @@ the one nearest to its own Planck length are one and the same universe, the pixe
 ## 1. The definition M asks for (937)
 > **ℓ is how deep a universe's gravity reaches into the bulk: the longest of its four hidden ways. The Planck length is
 > how strong that gravity is, told as a length. The more room its gravity fills, the weaker it is: the Planck length
-> squared, times the four ways multiplied, is one number, the bulk's own.**
-> *This holds for a flat sky, four sheets, and one arrangement of the bulk held fixed for the sum; where the walls are
-> alike and far shorter than ℓ, as we took ours, ℓ times the Planck length squared is one number by itself.*
+> squared, times the four ways multiplied, is one number, the bulk's own.** *This holds for a flat sky, four sheets, and
+> one arrangement of the bulk held fixed for the sum; where the walls are alike and far shorter than ℓ, as we took ours,
+> ℓ times the Planck length squared is one number by itself.* *[Item 942: for our sky, which isn't flat, "the four ways
+> multiplied" becomes "that room"; the final words are in `CHECK-SKY-942.md`, 1.]*
 
 | sentence | how sure |
 |---|---|

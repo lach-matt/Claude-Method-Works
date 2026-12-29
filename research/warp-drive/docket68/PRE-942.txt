@@ -1,0 +1,49 @@
+PRE-942: written before any joint sum and before the search over pairs of laws (item 942, 2)
+=============================================================================================
+All of it is "given that the bulk is as drawn" (638: one bent depth without end, our plane's two sides alike). What I
+think of that isn't asked and isn't in any number below. l is the bulk's bending length at our plane; l_P our Planck length.
+I have read the pages of 890, 898, 912, 932, 934, 935, 938 to 940 before writing this; so the "ifs" are the record's, and
+only the chances are mine. I have done no joint sum.
+
+A. THE CHANCES (mine; that this "if" is so in nature, for reasons other than l)
+ 1  gravity close by              measured. Weight exp(-(l^2/s)^2/2) with 10.6 um at 68 and 14.6 at 95 in 100.
+ 2  the heaviest neutrino has faded into our depth               0.03   something is odd in the sky's neutrino weight (0.3);
+                                                                         that of all cures it is this one (0.1).
+        roof 0.6 nm, spread 0.46 to 2.0
+ 3  the count's light is there, whole, as strong as the bend     0.02   no sign of it; one law among many.
+        floor 0.74 nm or 0.15 nm, even chance
+ 4  the nine weights are depths in our plane                     0.10   a known idea, nothing seen for it in 25 years.
+        then: phases of one (0.6), roof 0.05 nm; none turned (0.25), roof 4 nm; right hands only (0.15), roof 45 nm; x/: 5
+ 5  strength one, and two unlike phases at the electron          0.10   strength one 0.3, phases 0.3. Shuts out 4.
+        roof 0.5 um, spread 0.05 to 2.8
+ 6  old small holes fell in, never past one push, all the dark matter  0.01
+        roof 0.4 um, spread 0.05 to 11
+ 7  our dark energy is 665's light field, six copies             0.05   it fits; so do many others; nothing measured asks.
+        a mark: l = 10.7 um x (swing over its greatest)^p, p from the law; swing even in powers from 0.1 to 1
+ 8  the dark energy as our plane's step, strength one            0.003  its sign came out wrong.       mark 12 to 26 nm
+ 9  the pulsars' hum as walls at strength one                    0.005                                 mark 2 to 43 nm
+10  the bulk's light is extreme ultraviolet and l its length     0.01   the length is put in.          mark 10 to 121 nm
+B. ONLY IF THE TRIP WORKS (I give the trip no chance here: it isn't a fact about l)
+11  a body's hole has to be at the small end                     1      floor 3.0e-20 m (row by row, 898)
+12  the README is written by light, and the harsher sum of pions holds   0.25 (0.5 x 0.5)     floor 0.05 nm (a tenth lost)
+13  850's law as we wrote it                                     0.3    M's own words have no l in them.
+        roof 0.9 nm, spread 0.2 to 3
+C. HOW l IS SPREAD BEFORE ANY "IF" (nobody has a reason for one of these; so all three)
+ a  even in powers of ten, from 22.4 l_P to 0.1 mm
+ b  "nothing makes it long": even chance for what is left of the pull, near nought, our G held: falls as l^(-4/3) a power
+ c  even in length (what a balance maker would hope for)
+D. TWO WAYS OF ADDING UP
+ strict   an "if" for which nothing speaks but itself moves l by nothing: only 1 (and 11) count.
+ mine     each "if" is drawn true with its chance; draws in which two can't both be are thrown away; l is then drawn from a,
+          b or c inside what is left, or from the mark. Then all chances x 3 (at most 0.9) and : 3.
+E. THE RULE
+ "determined": the middle 68 in 100 is under a factor of 10 wide, and a, b, c agree on it within a factor of 3, and it moves
+ by less than 3 when the chances go x 3 or : 3.   "bounded": only the top stands so.   Else "the answer is the spread I began
+ with", and then I say so and give no value.
+F. THE PAIRS OF LAWS: A PAIR IS A ROAD ONLY IF
+ (i) both laws are used in the record for something else than l; (ii) nothing is put in by hand, not even a number of
+ order one or a whole number; (iii) no clash with a measurement or a ruling of M's.  I write down every subset I try, also
+ those that miss, and beside them how many of as many random ones would hit.
+G. WHAT I EXPECT  No pair is a road. Not determined; bounded. With a the middle near 1e-20 m and 68 in 100 over some 18
+ powers of ten; with b all at the short end; with c at some um. With the trip and a: 3e-20 m to 1e-9 or 1e-6 m. Chances x 3
+ or : 3 will move a's middle by a few powers of ten.

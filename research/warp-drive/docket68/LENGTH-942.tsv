@@ -1,0 +1,43 @@
+id	claim	value	how_sure	basis
+t01	stretch grain and walls s times and l s^3 times: our gravity and every plain number of the bulk by itself stay	-	exact	638's shape; Lean stretch, blind, no_value; c01
+t02	so no law about the bulk by itself fixes l; what fixes it: l over a wall's reach, with the wall's reach in grains	-	exact	Lean fixed_by_two; our plane's part in the pull (1 in 1e33 or less) left out, READ SCALE-932, 3
+t03	free numbers: l, a wall's reach, the heavy field's strength, the light field's swing	4	exact	c02; READ ELL-SOURCE-890, 2
+t04	sets of up to three of the record's 13 words tried; sets that fix l	377; 9 (6 single words, 3 pairs)	exact count	c03; the choice of the 13 is mine
+t05	665's light field is the dark energy, swing at its end	10.7 um at the top; 9.0 um a quarter turn out	computed; two things put in by hand	c10; READ INSIDE-702
+t06	strength one, our plane's step is the dark energy	12 to 26 nm	computed; its sign came out wrong	c03; READ ELL-SKY-890, 3
+t07	one bit to the least pixel, and bend length = grain	no l; 1.21 against 1 for one amount	exact	READ CHECK-SCALE-932, 3
+t08	one bit, four counts, even d(n), a pixel in our own bulk: a ladder	2.9; 0.40; 0.055 um, 7.2 apart	computed on a test law	c04; Lean rung; 912, 932, 691
+t09	four words that leave nothing free	l = 9.0 um; 15 in 100 harder pull at 25 um	computed	c02, c03, c23
+t10	plain ties of the bulk's four other lengths to 14 known lengths	56; none between 3e-20 m and the roof	computed, walls at 3 l5	c05
+t11	roof	10.6 um (68), 14.6 (95)	READ, measured	ELL-DIRECT-890
+t12	floor on paper: bulk of five gently bent	3.6e-34 m	exact, its 1 in 100 a choice	READ FLOOR-898
+t13	trip: a hole's last part on MB	4.7e-31 m	a mark of ours	READ CHECK-SCALE-932
+t14	trip: a body's hole at the small end, as worked; the example's	3.0e-20; 1.0e-26 m	exact for r = l/10	c12; READ FLOOR-898
+t15	trip: a tenth of the README's light lost to pions	under 1e-18 to 2e-16 m, not under 0.05 nm	estimate, one hand	c11; the cross-section READ in mouth_held.py
+t16	trip: along the lines, fixed or grown hole, glow against feed	no l asked	exact on the lanes' law	READ GROW-940 (draft), CHECK-EDGE-850
+t17	the grown way's first hole over our plane's thickness	1.08 at every l	exact at strength one	c13; Lean first_hole
+t18	trip: 850 as we wrote it	under 0.9 nm (0.2 to 3)	estimate	READ CHECK-ELL-B-890, 5
+t19	trip: the copy made of the README's own E	under 9.8 nm, or a floor if the body pays	computed; an if	c12; READ ELL-INDEX-890
+t20	trip: c(n)'s holder at the lightest heavy field	over 7e-13 m; no l asked at strength one	computed on a lead	c14; READ CHECK-NEAR-938, 3
+t21	left if the trip works as worked; with 850 as written	14.5; 10.5 powers of ten	computed	c12
+t22	wanting the trip is no evidence for l	-	premise, 441	-
+t23	joint sum, even in powers of ten, with my chances	2e-29; 4e-19; 6e-9 m	computed on my chances	c18; PRE-942.txt
+t24	the same, nothing makes it long	4e-34; 6e-34; 2e-33 m	computed on my chances	c18
+t25	the same, even in length	2e-7; 4e-6; 9e-6 m	computed on my chances	c18
+t26	the rule: determined?	no; middles 28 powers of ten apart, 13 with the trip	computed	c20
+t27	three times my chances or a third move the first middle by	2 powers of ten	computed	c20
+t28	what is left of the pull	1 in 1e33 to 2e34; 5e38 to 7e39	exact	c06
+t29	a wall pushes harder than our plane by	2e16 to 8e16; 1.3e19 to 4.9e19	exact	c06
+t30	the heavy field's weight under the bulk's own scale by	3e4; 2e5	exact at strength one	c06; READ ONELENGTH-935, 3
+t31	self-tuning is flat for any value of the push, so at every l	no number	READ	hep-th/0001197, p. 4; hep-th/0004133, p. 1
+t32	lines asked, l as lines^(9/4); one to one	2.4e11; 1.8e13 and 5e25; 8e29	computed on READ	c09; hep-th/0505160, p. 14; hep-th/0004134, p. 1
+t33	a field driven to the edge by early growth	10.7; 9.0 um if it is the light field	READ, then an if	2105.08617, p. 5; c10
+t34	a force that grows strong slowly: 1 in 100 of it moves l	1.9; 2.1 times	computed	c07; hep-ph/9907447, p. 3
+t35	a force grows by logs in four directions only	-	deduced	counting powers
+t36	who can ask feels no l under a metre; gravity as weak as ours by an even chance for the pull	1 in 1,600; 14,400	estimate	c08; the 40 and 120 READ EDGES-845
+t37	hum of our sky's turn: LISA; the ground	1e-13 m to the roof; 1e-19 to 1e-15 m	computed, if something was violent then	c15; READ ELL-SKY-890, 2
+t38	a hum hides growth in its pitch unless its tails are resolved	-	READ	2612.23430, p. 1
+t39	chance that l is over 5 um	1.5; 0.6; 42 in 100	computed on my chances	c21
+t40	lensing in infrared and ultraviolet still allows	100 times all the dark matter	READ	2609.05610, p. 1; 2611.38983, p. 1
+t41	fading neutrinos lift the sky's limit to	0.23 eV (95)	READ	2601.04312, p. 1
+t42	one jet and nothing, two flat depths: now; LHC's end; 100 TeV	11.2; 12.5; 22 TeV	READ	2610.36107, p. 1
