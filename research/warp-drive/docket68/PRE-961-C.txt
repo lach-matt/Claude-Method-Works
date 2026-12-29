@@ -1,0 +1,45 @@
+ITEM 961, DIRECTION C (symmetry, and the method). Sealed before THREE-950.md was opened. 2026-12-29.
+
+WHAT I HAD SEEN. Item 961 in the rulings with the board's first thoughts under it. They say that among the three things the
+longer reach "isn't chosen at all", and that "a constant that steps by whole charges at each wall would make rows of like
+walls by itself". So I knew that the chosen law may have a stepping constant. I had not opened THREE-950.md, item 950's
+notes or the other three folders.
+
+MY LAW.
+  Call T the plain turn of the four hidden ways that takes the depth to its other side and each wall's way to the next
+  wall's other side: (z, y1, y2, y3) -> (-z, -y3, -y1, -y2). Six in a row bring all back; no place but ours stays put.
+  Turning belongs to gravity, so T is guarded for free, as a rule of the law.
+  LAW C: Three walls of one kind are carried into each other by T. So whatever is bound to one wall stands, to the letter,
+  along all three; no correction, however strong, makes them unlike; and a light field that T moves on by a sixth feels
+  nothing below the sixth power. Our place is the only centre. How far a wall reaches, whether there is a further place,
+  and whose light it has, T doesn't say.
+
+PREMISES THAT ARE CHOICES OR ONLY OF OUR SHAPE.
+  P1 the three walls are of one kind (law of our shape, 638; gravity doesn't force it: unlike walls solve it exactly, and
+     our own plane, which a quarter turn would make a wall, is a sheet unlike them).
+  P2 no symmetry without a guard (print; a conjecture for our case).
+  P3 sheets as bare push. Made of fields they have names, and the names must turn along; that needs a guard of its own,
+     and the record's law for thick walls has the names put in by hand.
+  P4 for the reach only: a further sheet of the wall's own kind is there, and no room bends more tightly than the home
+     rooms are allowed to (1.0 to 1.9 least lengths).
+  P5 for both sides: the depth's side is changed by a turn and not by a guarded mirror.
+
+THE FOUR ANSWERS.
+  Q1 reach: doesn't follow from symmetry, neither from below nor from above. Bounded from below once a like further sheet
+     along each wall is granted (P4): the steepest room is bent three times as tightly, so 3 x 1.7 to 3.4 = 5 to 10 least
+     lengths, 5.2 at the very least. For a further sheet with tau times a wall's push: sqrt3 (1 + 2 tau).
+  Q2 own light: doesn't follow. A law with own light and one with shared light are both kept by all 96. Only the turned
+     sentence follows: if theirs can never turn into ours, for good, a guard has to stand there, and that is a light of
+     its own. If shared, our electron would turn into their lighter one with 204 to 225 keV (R = 0.2 to 0.12).
+  Q3 alike along all three: follows for what is bound to a wall, given P1; doesn't follow for a stray. One alone: no.
+     Number: none, or six (both sides of each wall), 26 with the slants; three and 7 only if mirrors are guarded too. That
+     there is any: doesn't follow; 638 with nothing further keeps T as well. A row: doesn't follow. If the walls' field is
+     an angle whose rests are all alike: the opposite, no further outward wall straight behind. If it steps a guarded
+     field by whole units, with that field's plain weight: the opposite too (the constant goes the wrong way). A row
+     only by a special tie, constant as minus the square of the level: slopes 1, 3, 5.
+  Q4 what nature would show: whatever comes from such places comes in equal sets, to the letter (1 + 2 of three; 1 + 2 + 3
+     of six), never one alone; a small dying hole's pace, by the skies in it, would stand as 1, 7, 19, 27 (or 1, 4, 7, 8 with
+     mirrors guarded). One lone neighbour along a wall would refute it.
+
+OF THE THREE THINGS: (1) reach: not derived, a lower bound under P4. (2) own light: not derived. (3) alike along the three
+walls: derived, given one kind of wall; that a place is there: not derived.

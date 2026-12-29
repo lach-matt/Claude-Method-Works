@@ -38,7 +38,7 @@ record calls the same thing its push, for what it does to space beside it.
      never ends. Pulses don't, `CROSSING-757.md`.)*
    - In the wall directions Einstein's equations are near their limit. The bulk is bent there almost as tightly as its
      smallest length allows. By the plainest count the first quantum term is between a sixtieth and about all of the law
-     itself. With the factor that such terms usually carry it is a few thousandths at most (recalled).
+     itself. With the factor that such terms usually carry it is a few thousandths at most (recalled). *[961: by gravity's own number 0.3 to 18 in 100, as 823 has it.]*
 6. **What "primordial" names is yours to say.** At 649 you gave the word to the separate field. At 587, at 656 and now it
    is gravity (section 2).
 

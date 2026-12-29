@@ -1,0 +1,28 @@
+claim	value	how sure	whose
+A01	weight = 6 Om lap Om - 21 slope^2; push along us = -weight; weight + push_ij = 6 Om Om_ij (over kappa)	exact, g01	own; 757 X1 has the same
+A02	nothing below nought along light just if Om is a valley; one top	exact, g02	own
+A03	a sheet's own push = 6/kappa x turn of the slope, any stuff, any thickness; a wall 12/(kappa a)	exact; 18 roundings, g03	own
+A04	sum of det Om_ij over the hidden ways = 16/(ell a^3) for any rounding; at least four independent numbers (Q2: for laws with first slopes)	exact; two roundings summed, g04	own, new
+A05	four fields only: their space of values is never flat, so they feel each other	exact for a sum of four rounded sheets, g05	own, new
+A06	forms with p hidden legs: largest at most sum/p; with p of two or more nought on a lone sheet	exact, g06, Lean	own; p = 2 is 757's rule
+A07	one constant: one sheet a line; sixteen rooms with one constant just if square, any four reaches	exact, g07, Lean	own; one-constant premise the board's, from 641
+A08	further sheet on slope s with turn j costs j(2s + j); any distance (thin sheets)	exact, g08, Lean	own
+A09	like sheets beyond ours at reach 3, 5, 10 grains: 1, 2, 4 at most; a row of pushes that don't shrink ends if the constant has a lowest value	exact count, choice of the mark (bend length one grain)	own
+A10	spin 2: m^2 = a sum of squares for any valley and any matter alike along us	exact, g09	own
+A11	spin 0 and 1: 757's sums for any valley and four fields, unlike walls too	READ; its check run again, 15 of 15	757
+A12	G = G8 x 15/(2 ell a1 a2 a3)	exact, g10	own
+A13	square of the bend: -80 s2, cube: -576 s3; a crossing of two and of three gets a push of its own, of four none	exact, g11	own; need for one in print (READ, abstracts, hep-th/0401221, hep-th/0402204)
+A14	gravity's first quantum number in eight directions -198851/5670	exact, g12, four controls; READ 2009.12464 eq. 5.23; on record (LIGHT-823, CHECK-LIGHT-823)	own sum, then found
+A15	its share of a room's law 4.8/(a in grains)^6: 18; 0.3 in 100 at 1.7; 3.4 grains	computed, a size only	own; same as 823's 0.003 to 0.18
+A16	reach asked for: us 1.3, 1.9, 2.8 grains; a like place along all three 3.9, 5.7, 8.4; along one 2.5, 3.6, 5.4 (as big, a tenth, a hundredth)	computed; the mark is a choice	own
+A17	definition of the least length: 0.23 to 1.71 grains, a factor 7; the mark a factor 14	computed, g13	own
+A18	light's sum: 2/3 a, 2/3 a^2, 4/3 a^3 where one, two, three sheets cross; no end where four do, any valley of bounded bend	exact, g14, Lean	own; 4/3 a^3 as in 727
+A19	as many lights as stretches where light's strength isn't nought; gravity's own strength Om^-4 never is	exact, Lean one_light; computed, g15	own; 943 has the like
+A20	none, one along one wall, one along each: same premises, all sheets push outward	exact, g16	own
+A21	light held by gravity alone: electric pull drifts 4.7; 8.7 in 100 for each factor 2.7	estimate, g17	own
+A22	one smooth field, slope c(1 - u^2)(u^2 + e^2): two sheets, then rest, with weight at both ends	exact form, computed, g18; after the seal	own
+A23	bend bounded: every way inward endless; one top, so none endless outward (959) (Q2: the top is gravity's long reach, measured; under a sky that grows told best by clocks, 965)	exact, g19; after the seal	own, new
+Q1	bounded from below, not from above	a size, to a factor of three or more	sealed
+Q2	the opposite: one light for all, not held at ours; a law of light is needed, which one doesn't follow	exact	sealed
+Q3	doesn't follow; straight behind a wall none if the constant is one	exact	sealed
+Q4	gravity's tail without a gap; a dying hole's pace with a kink at ell, at a, at each further sheet	deduced	sealed

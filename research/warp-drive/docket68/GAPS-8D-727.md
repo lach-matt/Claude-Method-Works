@@ -96,7 +96,7 @@ shape; deduced through the bounce). But its reason says too much, as the last po
   crosses our space in one point. In five dimensions it looks like a line. Its field lines run in our three directions
   only. At every depth in the walls there is the same picture again. None runs along a wall.
 - **The three walls hold light without it** (exact). Light's weight over them adds up to (4/3) a³. Down the depth it
-  adds up without end, as a logarithm. So for light only the depth needs M's 676, where 675 had one field for all four
+  adds up without end, as a logarithm *[961: so does light that keeps to our plane alone, along the walls; gravity never holds light that fills all the ways it bends]*. So for light only the depth needs M's 676, where 675 had one field for all four
   directions. Whether the walls also keep charged matter from wandering off along them isn't shown. 676's field does.
   *[Item 788: exact if our plane thins along the walls by a ruler. Ours is 5e3 to 1e7 times as thick as the walls'
   reach and does so near us, so (4/3) a³ is right to 2 in 100 or better (`CHECK-NEAR-788.md`, 0.1).]*

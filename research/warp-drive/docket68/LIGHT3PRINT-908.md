@@ -85,7 +85,7 @@ In print since 1980: such a field closes "d−s or s" directions, here four or f
 | break of blindness, in plain fields | 161020/23 = 7001; 350 a way | ours in four: 62; 31 a way | READ, hep-th/0009119, table 1; made again, p03 |
 | the same as a pure number | 8051/5670 = 1.42 | **gravity on a round eight: 35.07, 24.7 times** | READ, 1611.02507, eq. 2.22; own, p03g |
 | swing of its push and weight | 560 plain fields | ours in four: 12 | READ, 1603.07307, 4; p11 |
-- *Gravity's for eight I didn't find printed;* my two roads agree, and give print's −571/45 in four (READ, 2009.12464).
+- *Gravity's for eight I didn't find printed [961: it is, −198851/5670, 2009.12464, eq. 5.23; made again there by a third road];* my two roads agree, and give print's −571/45 in four (READ, 2009.12464).
 - **In a bulk bent by ℓ alone the break is tiny:** 3e-53; 1e-61 of the constant (estimate, p08). *(V2) 638's rooms are
   bent by the walls: there it is 7e-3 to 1e-4 of it, as `LIGHT3-908.md`, 1, has it (redone).* *If its strength slides,*
   blindness and the north-south turn are both "anomalous in the quantum theory" (READ, 2601.13022, 5).

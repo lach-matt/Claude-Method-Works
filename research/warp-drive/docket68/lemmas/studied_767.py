@@ -13,7 +13,7 @@ then S9 may miss its words: that is a sign to read the page again, and not a fau
   S4  each row is whole: a known group, yes/partly/no, no empty cell; a "no" says why and what would bring it back
   S5  no word that closes a door (746)
   S6  QB's sentence and the row's words stand in warptheorem.py as quoted; the note is dated, 60 words at most
-  S7  the md has 300 lines at most (250 before 827, 280 before 916: each object has a row),
+  S7  the md has 330 lines at most (250 before 827, 280 before 916, 300 before 966: each object has a row),
       prose lines 120 characters at most;
       this file's lines 121 at most
   S8  the counts printed in the md are the counts of the tsv, and its three counts of rows are the register's
@@ -40,7 +40,7 @@ PAGE = r"`((?:\.\./)?(?:[\w-]+/)*[\w.-]+\.(?:md|py|tsv))`"
 # object: (page, words that stand on it)
 WORDS = {
     "Alcubierre's and Natário's bubbles, a ship inside": (
-        "M-RULINGS-2026-10-03.md", "position 2, with no in between, which means no travel, no speed"),
+        "M-RULINGS-2026-10-03.md", "so speed is not a factor through the bulk"),
     "Bubbles without swirl": (
         "bulk/ESCAPE.md", "Whether a localised, moving, irrotational shape with R = 0 everywhere exists is OPEN"),
     "The heavy shell with a calm inside": ("../ACCELERATION.md", "cannot self-accelerate"),
@@ -280,6 +280,24 @@ WORDS = {
     "ℓ and the Planck length as one and the same length": (
         "CHECK-SLIDE-934.md",
         "so when one is longer the other is shorter"),
+    "One neighbour alone, a small step along a wall": (
+        "STEP-943.md",
+        "But no wall may differ from the other two"),
+    "The gaps of the 36 as a guide to our neighbours": (
+        "CHECK-NEXT-948.md",
+        "there every place is filled, asked for or not"),
+    "A dying small hole as a count of the skies round us": (
+        "HOLES-948.md",
+        "A dying hole does count the skies in it, but not by its flash alone"),
+    "Soft burnt-out stars too heavy to be ours, in the waves already recorded": (
+        "CHECK-NEXT-948.md",
+        "The one test, soft or hard: not worth more work now."),
+    "A round, closed ball as the shape of our bulk": (
+        "CHECK-SHAPE-959.md",
+        "A bulk that closes far enough down would look just the same to us"),
+    "A law of our own for a universe a step along a wall": (
+        "CHECK-THREE-950.md",
+        "The longer reach is our choice too."),
     "The quantum of ten flat directions that has the sixteen pairs": (
         "CHECK16-906.md",
         "What has the sixteen isn't something with half a turn."),
@@ -355,6 +373,9 @@ WORDS = {
         "HOLD-736.md", "Every field and wall of ours gives exactly nought on the ray, or the wrong sign"),
     "A wall with its push turned round": ("AMOUNT-760.md", "The nearest: a wall with its push turned round"),
     "Gravity's leak out of the bulk": ("HOLD-736.md", "gravity's own leak, as our plane reads it"),
+    "How much gravity itself moves, as one amount": (
+        "OWNMOTION-952.md",
+        "Here is one amount for a whole universe: all that"),
     "The vacuum's own share": ("HOLD-736.md", "Everything quantum misses by 24 to 31 powers of ten"),
     "The glow and what falls in with it": ("HOLD-736.md", "It is already spent"),
     "Magnetic lines through the throat": (
@@ -510,7 +531,7 @@ def s6(d):
 
 def s7(d):
     lines = d["md"].rstrip("\n").split("\n")
-    return ([f"md: {len(lines)} lines"] if len(lines) > 300 else []) + [
+    return ([f"md: {len(lines)} lines"] if len(lines) > 330 else []) + [
         f"md line {i}" for i, x in enumerate(lines, 1) if len(x) > 120 and not x.startswith("|")] + [
         f"py line {i}" for i, x in enumerate(d["py"].split("\n"), 1) if len(x) > 121]
 

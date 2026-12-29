@@ -36,8 +36,7 @@ the walls, if its matter weighs no less than nought. *Chosen*: by the board, for
 | **the light field turns by a third, by a half** | **chosen;** what 667's six copies come to | copies at our place, or three on the walls: the third power moves it (READ, `COPIES-667.md`, 3) |
 
 - **So of the three laws in the page's box none is a law of nature.** *First:* our shape under our mark. *Second:* exact
-  for a chosen kind of field. *Third:* true by light's chosen law. *What every such law gives is the third row alone:
-  what a further place is like, never that there is one.*
+  for a chosen kind of field. *Third:* true by light's chosen law. *What every such law gives is the third row alone: what a further place is like, never that there is one.* *[961: and one thing more, four makers at least, for no two sheets that cross are of one sort.]*
 ## 2. What must change
 *¦ stands for |; new words are marked (Q2).*
 
@@ -69,7 +68,7 @@ directions". *Nothing on the page works on what is closed: no line to cut.*
 ## 3. What I did myself, point by point
 1. **The reach** (k01, k02, k07, k14). 28 pairs of directions, each bent by 3/X²: 1008/X⁴ is right (on record,
    `SHAPE-8D-727.md`, 1). *Whose mark?* Row M1's, "our choice" (READ, `FLOOR-898.md`). The record's own lower end, 1.53
-   l5, is just where the bend length is one grain. There gravity's trembling, by loops, is 2 parts in 10,000 of its law,
+   l5, is just where the bend length is one grain. There gravity's trembling, by loops, is 2 parts in 10,000 of its law *[961: by a plain count; by its own number 18 in 100]*,
    and the shape is open by 6 in 100 (READ, `HISLAW-916.md`). *By row B8 (computed · theorized) the bend-squared term is
    nought,* so the mark weighs what isn't there. **"At the edge", yes, as 637, 727, 757 and 932 said; "broke Einstein's
    law", no.** *At 11 grains the page's likeness fails its own mark:* a place along each wall makes a corner, 3, 3, 3.

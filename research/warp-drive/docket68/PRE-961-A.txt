@@ -1,0 +1,40 @@
+PRE-961-A. Direction A: gravity alone. Sealed before S/r950/three/THREE-950.md was opened.
+Known beforehand, so not blind to it: COMMON961, STEP-943, CHECK-NEXT-948 (some ten grains, light by an angle's cos^2,
+three alike), the board's first thoughts under item 961. Not opened: item 950's notes, S/r950 except COMMON950, the
+other helpers' folders.
+
+THE DERIVED LAW (true of every law of matter that makes the shape; kappa = 8 pi G8; Om = what everything shrinks by;
+Om_i, Om_ij its first and second slopes along the four hidden ways)
+ 1. weight = (6 Om sum Om_ii - 21 sum Om_i^2)/kappa; push along us = - weight; weight + push_ij = 6 Om Om_ij/kappa. Exact.
+ 2. Nothing below nought (along light) just if Om is a valley: Om_ij has no minus sign. Exact, both ways.
+ 3. Each room of the bulk has the constant 21 x (its slope)^2 downward. Each sheet, of whatever stuff and however thick,
+    has kappa x (weight + push across, summed through it) = 6 x (turn of the slope), the same all along it; it can't end.
+    For 638: 12/reach. So reach = 12/(kappa push).
+ 4. At our place four independent numbers have to vary at once: the sum of det Om_ij is 16/(ell a^3) for any rounding.
+    One field can't make the crossing. If just four fields make it, they must feel each other (their field space bends).
+ 5. Forms with two or more hidden legs are nought on a lone sheet. Left: gradients of numbers (or their 7-form twin),
+    stuff with four labels, thin sheets with a push; an 8-form only sets the rooms' constants.
+ 6. A further sheet on slope s with turn j costs j(2s+j) of the constant. With ONE constant (641): one sheet a line,
+    right angles, any four reaches. Where the constant steps: any distance (thin sheets), strength 6 j/kappa.
+ 7. All pushes on one line add up to at most 12/(kappa l): like sheets number at most (a/l - 1)/2 beyond ours. If the
+    constant has a lowest value, a row whose pushes don't shrink to nought has to end.
+ 8. One gravity for all places, one light at most for all places, and that light not held where four sheets cross.
+
+ANSWERS
+ Q1 reach: BOUNDED FROM BELOW, NOT FROM ABOVE. By gravity's own first quantum number in eight directions
+    (-198851/5670): our own place needs 1.3 / 1.9 / 2.8 grains (term as big as the law / a tenth / a hundredth). With a
+    like sheet beyond along all three walls three times that: 3.9 / 5.7 / 8.4. The record's 1.7 to 3.4 is enough for our
+    own place (18 to 0.3 in 100) and not for a like place beyond (130 to 2.1 times the law). By the definition of the
+    least length a factor 7 (0.24 to 1.71 grains); by the test a factor 14. So "some ten" isn't asked for our place; for
+    a like place some 4 to 8, to a factor of three or more.
+ Q2 own light: DOESN'T FOLLOW; THE OPPOSITE DOES. By gravity alone all places share one light, and it leaks from ours as a
+    logarithm. That a law of light beside gravity is needed is derived (we have light). Which law isn't: strength nought
+    somewhere on every way, or a light field for each place.
+ Q3 alike / how many: DOESN'T FOLLOW. Walls of any three reaches stand, nothing runs off. None, one, three or a row all
+    pass. With 641's one constant: NONE straight behind a wall.
+ Q4 nature: gravity's tail with no gap; no fifth force only if something holds the distances; a small hole's dying would
+    have a kink at ell and at a, and one more for each further sheet. If gravity alone held light, the electric pull
+    would drift by 4.7; 8.7 in 100 for each factor 2.7 in distance: not so.
+RIVALS: a law with two rest places a line (one sheet, no further place); a law with a further sheet along one wall only;
+    both obey 1 to 8.
+CHOICES: right angles or one constant; that further places are "like"; the tests of one tenth.

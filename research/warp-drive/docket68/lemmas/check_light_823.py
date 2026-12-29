@@ -346,7 +346,7 @@ SOUND-731.md|78|it can't be raised from here
 MOVED-776.md|20|Light never crosses: ours goes out and theirs comes on
 WAVE-753.md|187|Nobody has seen a free wave
 NEAR-793.md|13|ground motion turns the light round
-STILL-817.md|84|4 to 16 kinds, if they pull
+STILL-817.md|87|4 to 16 kinds, if they pull
 PRIMORDIAL-767.md|28|Only the ground motion of the fields can do otherwise
 MOTION-723.md|17|arrives, so it has no speed"""
 

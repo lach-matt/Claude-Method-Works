@@ -107,8 +107,7 @@ its law has the form of the heavy field's, one wave of an angle.*
 - **It is in print for our own dimensions** (READ, F7). One filling is poles with +½ of a charge, the other poles with
   −½, mirror images of each other. *For eight dimensions we found nothing,* and there a pole is no longer a point but a
   sheet, so what tells the fillings apart isn't worked.
-- **It could be the three walls, and hardly our own plane** (computed; the law recalled). Light on such a border would
-  have rest mass. Our plane is the other case: its angle makes a full turn and comes back to the same filling.
+- **It could be the three walls, and hardly our own plane** (computed; the law recalled). Light on such a border would have rest mass. *[961: so in our own three directions. In eight the step's term holds four light fields and gives light no weight (deduced; print has it for four directions). Light would run free in the wall and down the depth, and atoms forbid that; so our walls are hardly such borders.]* Our plane is the other case: its angle makes a full turn and comes back to the same filling.
 
 **Impenetrable?** In part. Electric charge and light are stopped by the filling itself, on either side (675, 676). That
 the sides are unlike adds one thing: the poles of the one side can't run on the other. Things with no charge in all go
@@ -136,7 +135,7 @@ through our plane (675).
   hand.]* *So the shape of 638 is exact for thin walls put in by hand. For walls made of a field it is right from far
   off, and only rough near the crossing, where we are.* That is new, and it bears on row B9, whose words name that
   shape. Nothing is changed.
-- **It takes a field for each wall** (computed). With one pair of fillings the edges pull, and the crossing comes apart.
+- **It takes a field for each wall** (computed; *961: exact for any fields by laws with first slopes, gravity counted: four crossing sheets take four at least*). With one pair of fillings the edges pull, and the crossing comes apart.
   With three pairs that don't feel each other the edges are bare and the crossing stays (exact without gravity, G9). That
   is what 753 needs. But gravity makes them feel each other, by the thickness over the reach.
 - **Nothing in it asks for magnetism.** Any two unlike fillings that mirror each other would do.

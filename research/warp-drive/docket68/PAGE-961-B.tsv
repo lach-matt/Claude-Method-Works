@@ -1,0 +1,31 @@
+claim	where	how sure	from
+charge fixes neither the reach, nor an own light, nor likeness along the three walls	answer	deduced from the rows below	-
+sheets that cross with one constant in all sixteen rooms carry charges that are square to each other (Q2); four charged sheets need four forms	2	exact on P1, P4	b01, b02; Lean two_sheets, four_sheets
+with one form for all at most one of the four sheets has a charge	2	exact on P1, P4	b02; Lean one_form
+two like sheets that cross come apart; unlike ones of least push hold only at right angles	2	exact for thin sheets, gravity off	b07
+a mirror and one unit: the form stands at minus and plus a half; the bulk's constant doesn't step at our walls	2	exact on P2 to P4	Lean halves
+a flat sheet rests just if the room past it is deeper by 7 x push x mean slope	2	exact, thin sheets	b03, b04
+no second sheet of our wall's own sort (Q2) that pushes outward rests straight behind ours in 638's shape	2	exact on P1 to P4	b05; Lean least_room, no_sheet_behind
+it would run off in 1e-35 to 2e-33 s	2	estimate	b19
+along one line at most two sheets of one kind rest; two only if opposite, one each side of the top, with nothing between them over a level strip, R = 1; never a row; a weaker place takes a further sort of charge (Q2)	2	exact on P1 to P3 (found after the seal)	b21; Lean never_three, two_are_level
+c(n), our plane turned over a level strip, has the opposite charge and fits; charge neither asks for it nor holds it	2	deduced	SHEETS-904, 0 (READ); b21
+at least push there is one full crossing and no second, leaning ones too	2	exact on least push and P4	b08; Lean one_crossing
+a sheet of M units can shed one; up to M/2 unlike ones could stand behind it with fitted pushes, none held	2	exact; "none held" deduced	b06
+a wall pushes 2e16 to 5e19 times as hard as our plane, so our plane is no whole number of a wall's units	2	computed	b12
+at a half no cell has half our push, so d(n) doesn't fit	2	READ	LAW-729, 4
+no room lies deeper than ours: the bulk can't jump by shedding a sheet	2	exact on P1 to P4; a print's guess says otherwise (1610.01533, abstract)	b09
+whole steps for sheets have no proof: the partner would have fewer than no directions	0	READ	hep-th/0004134, p. 6
+no bound on the reach from push against charge without a further field (bracket -7/6)	3	exact on the printed formula	b10; READ 1509.06374, eq. 25, p. 11
+with a further field of the usual strength: reach at least 3.4 grains over the charge; 2.6 by 729's kind at least push	3	exact given the guess; strength 19/3 recalled	b10
+ten grains ask a charge of 0.34; the record's 1.7; 3.4 ask 2.0; 1.0	3	computed	b10, b12
+no top on the reach	3	exact	b11
+a light that needs our plane alone is shared by every place a step along a wall	4	exact on P6	b15; Lean own_along_all
+one light if any one sheet, or our plane, clears the filling; one for each place only if all four are needed	4	exact, a count	b16
+the walls don't clear the filling by themselves: light would run down the depth, at least 12.6 inner orbits of hydrogen	4	measured (atoms), computed	b17
+a whole turn of light's own angle across a wall gives light no weight in eight; so our walls aren't such turns	4	deduced; the inflow READ for four directions	b18; 1703.00501, p. 17, 18
+one hand of matter at a crossing of four, the other hand where a mass turns back	4	exact	b13; Lean hands_by_ends; O082 (OPEN-WALLS-761)
+into a filled bulk no charge flows, so each place's matter adds to nought by itself; ours does	4	exact on 676	b14
+729's kind: any number of like sheets along each wall, any step, each wall by itself	6	exact at least push	b19; Lean rival_always
+the chosen law has my four separate charges, and the opposite sign of the plain law and of the print it cites (0811.1989, eq. 3)	7	READ	THREE-950, 1, 2; 0811.1989, p. 2
+its floor on the reach, 5.6 grains by Einstein's mark, needs no guess and is the better one	7	READ, own check: (1008)^(1/4) = 5.63	THREE-950, 3
+least sure: that a sheet's charge obeys the plain law; that 675 means our plane alone	-	-	-

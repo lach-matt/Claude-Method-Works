@@ -42,8 +42,7 @@ B, by own metre:        f^2 (du)^2/2 + 18 S'^2/f^2 - 21 S^2,  S = Q + w(u),  w' 
   once a turn. *What 757's shape lacked:* angles that come round, further turns, light.
 - **The reach is a kept number, by 729's way, which works on any number of any law; so nothing here sets it *(Q2)*:**
   the height goes as the square of each K = 1/reach, so 729's way keeps it, and C and q too. The law knows no sheet: all
-  384 swaps and mirrors of the four leave it. *Nor which wall is ours:* one turn on, q and C moved, it is the same (Lean
-  `one_turn_on`; in print: READ, 0811.1989, eq. 3).
+  384 swaps and mirrors of the four leave it. *Nor which wall is ours:* one turn on, q and C moved, it is the same (Lean `one_turn_on`; in print: READ, 0811.1989, eq. 3). *[961: that print has the other sign, plus half the square, and by it no like wall stands behind ours; minus is in print for five directions (hep-th/0007044, eq. B.11). So the sign is a choice as well.]*
 - **Four alike? By measurement, no.** One form for all makes our plane 0.09 ℓ thick, 6e8 times what is allowed (1e-19 m,
   READ), and by the walls' own e a copy of it would lie ten thicknesses behind it and spoil our dark energy. **Three
   alike, and ours of the same kind with numbers of its own:** 667's 96 ways are left.
@@ -111,8 +110,8 @@ B, by own metre:        f^2 (du)^2/2 + 18 S'^2/f^2 - 21 S^2,  S = Q + w(u),  w' 
 | | the sentence | what it rests on *(Q2)* |
 |---|---|---|
 | **reach** | By row M1's yardstick a wall reaches at least 5.6 of the bulk's least lengths, 11 with one place behind it, 17 with one behind each wall | a *choice:* the yardstick. No measurement can see the reach |
-| **own light** | Light's strength goes by each sheet's turn, and between two turns it is nought once: as many lights as places | a *choice:* 675's law, for the walls as for our plane. *By our plane's turn alone light is held as well, and all share it* |
-| **a like place along each wall** | A sheet made by one field, by one smooth S alike at each turn, stands alone or in an endless row | five *choices:* one field to a wall, S smooth, alike at each turn, always climbing; and that the three walls are alike |
+| **own light** | Light's strength goes by each sheet's turn, and between two turns it is nought once: as many lights as places | a *choice:* 675's law, for the walls as for our plane. *By our plane's turn alone light is held as well, and all share it* *[961: so by every law of light we have; this one needs a law that knows the walls]* |
+| **a like place along each wall** | A sheet made by one field, by one smooth S alike at each turn, stands alone or in an endless row | six *choices:* one field to a wall, S smooth, alike at each turn, always climbing; that the three walls are alike; *and the sign, 961* |
 | **our dark energy** | The light field turns by a third when the walls trade places, by a half when our plane's sides do | a *derivation:* M asked for one at 667; a ruling wouldn't make it so (441) |
 | **how strong they are** | The n-th place along a line has R^(n²), by B | B, a *choice;* and a *measurement:* skies made as ours would show their merged pairs 1/R times heavier, at R = 0.15 6.7, 17 and 33 times, from six, twelve and eight places |
 ## 6. The next best place
@@ -129,4 +128,4 @@ reach is our choice too: one fair yardstick asks for it, another doesn't, and ou
 whatever makes the walls: gravity has one top, and each place farther along a wall is weaker. That there are such places
 doesn't follow. If they stood in endless rows, the README's hole would lie on thirty to seven hundred of them; what n
 gets then hangs on lines that nobody has counted. c(n), across the depth, shares with fewer, but it is one universe, and
-for good. Your one-qubit pixel isn't shut out. There is nothing to rule on: first we see what can be derived.
+for good. Your one-qubit pixel isn't shut out. There is nothing to rule on. *[961: from four directions only its four separate numbers come out as derived (`FOURWAYS-961.md`); its rows, its light and its reach stay chosen.]*

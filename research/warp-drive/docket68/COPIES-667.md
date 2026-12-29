@@ -121,7 +121,7 @@ would have no height at all, and there would be no dark energy.
 | The copies are the bulk's own | assumed. A symmetry from outside the shape could give another number |
 | Our plane's sides are alike and separate | section 4 |
 | The three walls are exactly alike | true of the shape of 638 |
-| The exchange can't be broken | from wall to wall it is a plain rotation, part of gravity's own symmetry. From side to side the heavy field has to turn about as well. Its law allows that, but it is not a rotation |
+| The exchange can't be broken | from wall to wall it is a plain rotation, part of gravity's own symmetry. *[961: that holds for bare sheets of one sort. Walls that cross are of three sorts, so their names have to turn along, and that takes a guard which isn't gravity's.]* From side to side the heavy field has to turn about as well. Its law allows that, but it is not a rotation |
 | Each leak follows one wave | assumed, as at 665. The symmetries do not forbid a second |
 | Something holds the swing | not found. Our plane's own energy pushes on it |
 | Nothing else pushes the light field | not settled |

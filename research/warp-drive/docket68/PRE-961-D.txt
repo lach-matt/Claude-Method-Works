@@ -1,0 +1,44 @@
+ITEM 961, DIRECTION D: THE KNOWN THEORIES OF EIGHT DIRECTIONS. SEALED BEFORE THE CHOSEN LAW WAS OPENED.
+What I had read of item 950 when I sealed this: the short entry 950 and the entry 961 in the list of rulings (they stand
+there before every helper; they say in a line each that one law could make all four sheets alike, by "the turn of its
+field", and that a constant stepping by whole charges at each wall would make rows). Not THREE-950.md, nor its notes.
+
+THE LAW AS THIS DIRECTION GIVES IT
+L1. Sheets are walls that span six ways. Each carries a whole number of charge. [print, 8D and its ten- and eleven-
+    directional parents]
+L2. A sheet's pull is at least the step it makes in the numbers W that the bulk bends by, and equal to it if any partner
+    rule is left. [print: sigma >= |W(+) - W(-)|]
+L3. The bulk between sheets bends by the sum of the squares of those numbers, times a power of a one-number field that
+    runs (V = (sum W^2) e^(b phi)); it is one constant only if b = 0.
+L4. Each sheet has one light of its own, spread over all its seven directions; N of them lying together have N^2.
+L5. Like sheets that lie one behind the other don't push or pull: their places are free numbers.
+PUT ON 638's SHAPE (four square sheets):
+C1. exact: with pull = step, four square sheets need four numbers of their own, one a sheet: W = (1/l, 1/a, 1/a, 1/a) up
+    to signs. With one number for all, the step asked for is more than the pull there is.
+C2. exact: the largest theory in eight has room for two such at right angles, not four, nor three. Counting halves, no
+    theory with partners in eight leaves a world of four directions with four of them.
+C3. exact: gravity held and an endless way down ask -7/3 <= Delta <= -2, that is b^2 <= 1/3. The largest theory has
+    b^2 = 19/3 and 1. Its walls hold no gravity: each stretch carries an equal share.
+C4. exact and in print: no bulk with one constant at all in the largest theory (V = 0 where the field rests), nor in any
+    with full partners in eight. One in print without partners is disputed.
+So: the known theories give NEITHER our shape NOR the three things together.
+
+Q1 REACH: DOESN'T FOLLOW. It hangs on two free numbers (strength, size of the rolled-up directions). From below: only by
+   where the theory may be trusted (many least lengths, no set number). From above: not at all. What is set: N sheets
+   together reach 1/N as far. At strength one a single sheet reaches some 3 least lengths; ten asks strength 0.44. (sure:
+   9 in 10)
+Q2 OWN LIGHT: for each SHEET it follows (as many lights as walls; shared, N^2 of them, when they lie together; own when
+   apart). For a PLACE the OPPOSITE: a place one step along a wall shares three of its four sheets with us, so three of
+   its four lights are ours too, our plane's among them. And no such light is held at a crossing: in 638's shape its
+   share grows as a logarithm. (sure: 9 in 10; that nature's light is of this sort: not known)
+Q3 ALIKE ALONG ALL THREE: DOESN'T FOLLOW. One kind of wall stands alone as well as two or three (exact). The three alike
+   of the largest theory stand one behind another in ONE direction, not across each other; they come from eleven less
+   eight. How many further places: any whole number the charges allow; where: free. Print's rows in eight end (at most 16
+   to 18 sheets, on a closed stretch); a row without end may stand only where b^2 <= 1/3. (sure: 9 in 10)
+Q4 WHAT NATURE WOULD SHOW: weightless one-number fields (places, strength, sizes), so a further long-range pull, unlike for
+   unlike stuff, and a strength of light that drifts; reaches in whole ratios 1 : 1/2 : 1/3; partners for each kind.
+   Nothing of it is seen. (as print has it, unmended, it is against measurement; mended, no number is given)
+SIX COPIES: print has six kinds of wall and six bulk lights, both 3 x 2; a like count, by other threes and twos. Beside a
+   wall the six lights are no longer alike (1 eaten, 2 heavy, 3 left).
+CHOICES IN IT: that our four sheets are of print's sort at all; that pull = step for them.
+WHAT IS MISSING FOR A YES: a theory in eight with four independent charges, b^2 <= 1/3, and light held at a crossing.

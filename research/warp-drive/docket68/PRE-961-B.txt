@@ -1,0 +1,21 @@
+PRE-961-B. Item 961, direction B: charge. Sealed before THREE-950.md or any page of items 950 (but COMMON950.md) and 961 (A, C, D) was opened.
+Script page_961_b.py (b01 to b20) and Charge961.lean stood before this seal and pass.
+
+THE LAW AS DERIVED ("the law of unlike charges")
+ L1 (exact on its premises). Sheets that cross at one place, with one constant of the bulk in every room between them, carry charges that have nothing in common: each its own form. Four charged sheets need four forms; with one form at most one of them may have a charge at all.
+ L2 (exact given whole steps, a mirror at each sheet, least unit). Each sheet carries one unit; its form stands at minus a half on one side, plus a half on the other. The form's number steps by one at the sheet; the bulk's constant does not step, for it goes by the square.
+ L3 (exact, plain law of charge: a field's energy goes as its square and is never below nought). From a half no whole step leads to a deeper room. A second flat sheet that pushes outward needs a deeper room behind it. So NO second sheet stands straight behind any of the four. With least pushes none stands leaning either: exactly one full crossing.
+ L4 (exact given 675 as worded: light is held where our plane's field turns). Every place one step along a wall lies on our plane, so it shares OUR light. A light of its own along all three walls needs a law in which the filling is cleared only where all three walls cross. No charge law gives that.
+ L5. Into a filled bulk no charge flows. So each place's matter must add to nought by itself; ours does.
+
+PREMISES THAT ARE CHOICES: whole steps for sheets (the usual proof needs a partner that a sheet in eight directions hasn't got); one unit each; that the walls are charged at all; the plain law (rival: 729's kind, constant down as the square of the number).
+
+ANSWERS
+ Q1 reach: DOESN'T FOLLOW. From above: no bound. From below: only by a guess in print (push at most the charge), and only if the charge's strength hangs on a further field: reach at least 3.4 grains over the charge in grains (2.6 by 729's kind at least push). Ten grains = a charge of 0.34; nothing fixes the charge.
+ Q2 own light: OPPOSITE as seated (it shares ours); own light only by a choice (all sheets needed to clear the filling).
+ Q3 alike: DOESN'T FOLLOW; the three walls are alike in count (one unit each) but must be three different kinds, so equal pushes need a further symmetry. Further places: NONE in the plain law (exact). In the rival any number, along each wall by itself, at any distance: a row is allowed, not asked for, not alike along the three.
+ Q4 nature would show: one length only in gravity close up; charge never lost to the bulk; no neighbour along a wall and so no steps from such ones in a dying hole's pace; a bulk that never jumps by shedding a sheet. A second bend of gravity close up, a lost charge, or a neighbour's electrons with our charge would refute it.
+
+RIVALS: (i) one form for all sheets: shut by L1, and like sheets that cross come apart. (ii) no charge at all: same shape, one constant, also no second sheet, no bound on the reach. (iii) 729's kind with four forms: rows allowed; own light still not; alike still not.
+
+LEAST SURE: that a sheet's charge obeys the plain law and not 729's kind; that 675 means our plane alone.

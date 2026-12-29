@@ -16,8 +16,7 @@ has to come by a law:** light's strength must go with the walls' angle too; then
 crossings. **New: our dark energy wants all three walls alike. So nobody lies a step along one wall alone; along all
 three at once it costs nothing.**
 > **Three plain sentences for M.** *(1) A universe with weaker gravity can stand a tiny step along a wall from ours, if
-> the walls reach a few times farther than we had assumed. (2) It has its own light only if a law gives it; if it shared
-> ours, we'd have made its electrons long ago. (3) Such places come at least three at a time, and the README's hole lies
+> the walls reach a few times farther than we had assumed. (2) It has its own light only if a law gives it; if it shared ours, we'd have made its electrons long ago. [961: by every law of light we have it would share ours. So with atoms like ours nobody is there, until a law is shown whose light knows the walls.] (3) Such places [961: none is asked for by any of four roads] come at least three at a time, and the README's hole lies
 > on all of them at once.* **The strongest thing against them:** E runs out into all of them alike.
 ## 0. What goes against it, strongest first
 1. **The README isn't sent anywhere.** The hole is 2e7 to 1e9 steps wide, lies on every such crossing and runs out into
@@ -29,7 +28,7 @@ three at once it costs nothing.**
    M. If they don't, "three at once" falls, and with it the reason why our dark energy is weak.
 ## 1. The place
 - **Straight behind each other** (exact; Lean `no_second_wall`, `with_a_step`). Two walls along one line both push
-  outward only if the bulk's constant steps at the second. Then any step, any R under 1, any number of walls will do.
+  outward only if the bulk's constant steps at the second. Then any step, any R under 1, any number of walls will do. *[961: if a sheet's charge weighs as light's does, one behind our wall takes a further sort of charge, and no row of like ones stands.]*
   With like turns the rooms' slopes go as 1, 3, 5 (729's whole steps), and by their own metre all have the same atoms
   *[950: for thin walls; for thick ones light there is 1.0 to 1.2 times weaker, an estimate (`CHECK-THREE-950.md`, 3)]*.
 - **With one constant for all the bulk (641) the next sheet has to lean.** `NEXT36-947.md`'s 35.3 degrees and its whole
