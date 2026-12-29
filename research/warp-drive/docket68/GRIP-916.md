@@ -18,7 +18,8 @@ moves the weight enough or pushes back at the inner face: short by 1e12 at best.
 3. **Of them:** lines alike far out don't thin with distance. *Their 60 Bc push on a coil with 2.79e28 Pa wherever it
    stands,* 2.8e17 times what 98 GPa bears. The ions are free of the load; someone else has it.
 4. **Their return wall is held by hand.** Let go too, even 43.47 Bc buckles, slowly (3).
-5. *Not worked:* the light in such walls; the ends; ions and lines that part below 17 pm. My rates are *at most*.
+5. *Not worked:* the light in such walls; the ends; ions and lines that part below 17 pm. *[946: at 43.47 the slip has
+   to be thinner than 12 pm, so with both walls free this caveat bears on the bend itself.]* My rates are *at most*.
 ## 1. The field with three marks (its strength has four; A1 to A4)
 - **The size drops out: right** (exact; as `CHECK-TIE-908.md`, 3). In eight directions the weight goes as size to the
   power 8 − 2 × 4 = 0. *So walls, edges, any size factor, also one that moves, change nothing;* for two marks it's 4.
@@ -63,7 +64,9 @@ moves the weight enough or pushes back at the inner face: short by 1e12 at best.
 - **By distance, gap field kept:** return wall at 16.13 L 0.084; at 12, 0.007; at 9, 0.005; at 8, none found. *But over
   43.47 Bc some short bend always gains a little* (deduced; 0.25 at a gap field of 3 Bc).
 - **Both walls free:** at 60, 0.085; at 43.47, 0.001 (53 nm long, 1.3e-15 s). *Bent as one* they cost k²(2H²R² − the
-  ends' push), over nought from 26.9 Bc outside (by hand and by numbers).
+  ends' push), over nought from 26.9 Bc outside (by hand and by numbers). *[946: only if the lines outside come along.
+  Where the bend winds as the lines do (k under nought) both walls slip out of their weak edges, and a long bend gains
+  k² times the ends' push at 43.47, 45 and 60 alike: `GRIP-946.md`, 0, 1.]*
 - **How fast:** at 60, 1.6e-17 s; light goes 5 nm in that, and stays 1.7 m by their loss, 4e8 times as long. The lines'
   own weight is 6.6 times the ions'. *With the anchor's weight* 1e-15 s, still 6e6 times too fast.
 - **Flow and stiffness don't help:** the flow takes 6e-6 off the lines' pull, the gas's own push along them 8 in 1,000.
@@ -78,8 +81,10 @@ moves the weight enough or pushes back at the inner face: short by 1e12 at best.
 | leak field's term | holds the sheet, no direction along us | 20; 0.1 N/m, *if* it weighs as in `GRIP-910.md` |
 | a tie of gravity's strength (assumed) | pulls anchor and ion together | 3e-9; 5e-5 N/m: short by 2e16; 1e12 |
 - **So: neither, by amount.** *Their own anchor holds it, if it is a solid across the gap* and swings with both walls:
-  every bend tried then costs energy, from a shear of 245 Bc²/μ0 on (3.8e27 Pa). Theirs has 168103; *it needn't be heavy
-  for that.* Against it: 7e15 times diamond's (recalled); and it rings (`GRIP-910.md`, 1).
+  every bend tried then costs energy, from a shear of 245 Bc²/μ0 on (3.8e27 Pa). *[946: that is at 60 Bc. At 43.47 a
+  solid tied to the lines in the walls does it from 1e-6 on; one that only touches the gap's faces holds no bend longer
+  than 283 nm unless it is stretched by the ends' push.]* Theirs has 168103; *it needn't be heavy for that.* Against it:
+  7e15 times diamond's (recalled); and it rings (`GRIP-910.md`, 1).
 - **M's 4D question, for them:** *the bulk isn't at rest: measured; can't be: if gravity answers each thing as it is;
   because it's a superposition: if gravity is quantum* (`CHECK-LAW-909.md`). None of it gives their field a home.
 

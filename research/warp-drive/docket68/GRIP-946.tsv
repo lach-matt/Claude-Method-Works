@@ -1,0 +1,13 @@
+id	file	place	quote	verdict	words to add
+R01	GRIP-916.md	3, both walls	*Bent as one* they cost k²(2H²R² − the ends' push), over nought from 26.9 Bc outside (by hand and by numbers).	mend	*[946: only if the lines outside come along. Where the bend winds as the lines do (k under nought) both walls slip out of their weak edges, and a long bend gains k² times the ends' push at 43.47, 45 and 60 alike: `GRIP-946.md`, 0, 1.]*
+R02	GRIP-916.md	the answer	**At the least, 43.47 Bc, no lines run along the gap, and every bend I tried costs energy,** if the return wall stays put.	stands	the exact least is 43.470315; 43.471 leaves 0.243 Bc along the gap
+R03	GRIP-916.md	0, 4	**Their return wall is held by hand.** Let go too, even 43.47 Bc buckles, slowly (3).	stands	none
+R04	GRIP-916.md	3, both walls	**Both walls free:** at 60, 0.085; at 43.47, 0.001 (53 nm long, 1.3e-15 s).	stands	finer steps give 0.00106 near kL = -0.045
+R05	GRIP-916.md	0, 5	*Not worked:* the light in such walls; the ends; ions and lines that part below 17 pm.	number	*[946: at 43.47 the slip has to be thinner than 12 pm, so with both walls free this caveat bears on the bend itself.]*
+R06	GRIP-916.md	4	every bend tried then costs energy, from a shear of 245 Bc²/μ0 on (3.8e27 Pa).	limit	*[946: that is at 60 Bc. At 43.47 a solid tied to the lines in the walls does it from 1e-6 on; one that only touches the gap's faces holds no bend longer than 283 nm unless it is stretched by the ends' push.]*
+R07	GRIP-910.md	1, table	**130, 205**	number	*[946: 131.7, 207.2 with the step carried on to nought; a millionth more weight is 2.4 in 100 more loss.]*
+R08	GRIP-910.md	2	*They should say which.*	answered	*[946: against the room, they say (entry 8174411802).]*
+R09	GRIP-910.md	0, 3	With that much, and the return wall held, no bend tried gains	stands	none
+R10	GRIP-910.md	1	**It rings.** Its shear wave is 14 pm long and crosses some 5,500 times before Γ stills it:	stands	none
+R11	GRIP-916.md	0, 2	*a return current that also ends the ring field needs at least 43.47 Bc outside.*	stands	none
+R12	GRIP-916.md	2	*It pushes the ends apart.*	stands	it also twists them: 1334.41 N m at 43.47, 2.1e4 at 60

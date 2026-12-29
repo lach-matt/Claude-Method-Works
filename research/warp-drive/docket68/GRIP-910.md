@@ -31,12 +31,12 @@ altogether, current kept.** *The load isn't gone, it moves out:* 270 m³ of hold
 
 | anchor's weight | × 0.9992 | × 1 | × 1.001 | × 1.0015 | × 1.0036 | no echo (Γ = 0.1) |
 |---|---|---|---|---|---|---|
-| loss per metre | 0.46, 0.77 | 0.573, 0.963 | 2.9, 4.7 | **130, 205** | 0.41, 0.71 | **5.2e3, 8.5e3** |
+| loss per metre | 0.46, 0.77 | 0.573, 0.963 | 2.9, 4.7 | **130, 205** *[946: 131.7, 207.2 with the step carried on to nought; a millionth more weight is 2.4 in 100 more loss.]* | 0.41, 0.71 | **5.2e3, 8.5e3** |
 - 0.15 in 100 of weight is 3 pm of thickness. The peaks come every 0.5 in 100. *An anchor uneven by that loses about as
   much as one with no echo* (estimate). **So 0.57 asks for a layer even to some 0.05 in 100.**
 ## 2. The sweep (A3, A4)
 - **To 0.57704, 0.97026: right, if ν brakes against the room** (+0.00435, +0.00727). Knocks hand their push to the ions,
-  and then it's +7e-6, +5e-6. *They should say which.*
+  and then it's +7e-6, +5e-6. *They should say which.* *[946: against the room, they say (entry 8174411802).]*
 - **2e-5 through the walls: right** (+0.1257, +0.0891), **and it is the first-order sum** (+0.1258, +0.0887). Per unit of
   rub: 6,290 a metre for light with, nearly all in the outer wall; 4,430 against, in the inner.
 - **Our knocks stand.** With loose nuclei's own rub (1.84 outer, 4.60 inner) that sum gives 1.2e4, 2.1e4; we had 1.3e4,
