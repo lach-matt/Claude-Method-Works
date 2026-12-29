@@ -326,8 +326,8 @@ def c1():
                 f'{al-hot:.6f} per metre (0.090134 + 0.000861); in the gap {100*Pg/(Pg+tails):.4f} of it (98.5734); '
                 f'power from the losses over power in the fields {whole/(Pg+tails):.6f}; the cylinder x 39545559: '
                 f'{y[0,0].real:.4f}, {y[0,1].real:.4f}, {y[1,0].real:.4f}, {y[1,1].real:.4f} (elements '
-                f'{ye[0,0].real:.4f}, {ye[0,1].real:.4f}, {ye[1,0].real:.4f}, {ye[1,1].real:.4f}); 0.15 in 100 more weight: '
-                f'{100*math.exp(-2*more.imag/LU):.2f} left')
+                f'{ye[0,0].real:.4f}, {ye[0,1].real:.4f}, {ye[1,0].real:.4f}, {ye[1,1].real:.4f}); '
+                f'0.15 in 100 more weight: {100*math.exp(-2*more.imag/LU):.2f} left')
 
 
 # ---- the law of energy
