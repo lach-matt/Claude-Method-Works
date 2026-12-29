@@ -36,8 +36,10 @@ sign, and nothing in the record chooses.
 - **Own gravity = the bulk's gravity × the chance, per own hidden room, of finding gravity's quantum there** (exact, f1:
   638's shape, any other bent shape, a growing sky too). Per *own* metre only: by our metre the chance goes as g³.
 - **In one grain that chance is (own Planck length / grain)²** (exact, f2). *At our place 3e-18 to 1e-17; 4e-21 to
-  2e-20.* At the strongest 3 to 49 in 100. *(C2)* No universe's own Planck length can be longer than the grain, else the
-  chance passes one; ours lies 3e8 to 2e10 times under it.
+  2e-20.* At the strongest 3 to 49 in 100. That is how thick the wave stands at the plane, times one grain; in a box one
+  grain wide it is 0.9 to 5, and ours 3 to 7 times less as well (932) *(932)*. *(C2)* In the bulk as we took it no
+  universe's own Planck length is longer than the grain *(932)* (no law: the chance in a box never passes one, 932)
+  *(932)*; ours lies 3e8 to 2e10 times under it.
 - **Own gravity at a depth is also the share of the wave that lies deeper still** (exact, f3; one side; the same along a
   wall; *C2: in every way at once, for a flat sky; it asks for no ruler, so it is the one to quote*). Half our gravity:
   half of that side's wave is deeper.

@@ -1,0 +1,29 @@
+no	claim	value, or how it goes	how sure	premise and whose; where
+1	The longest of a universe's four reaches is never under 2/kappa, and just that only where all four are alike	1 pixel	exact, Lean longest_at_least_a_pixel, just_a_pixel; k02	flat sky, one pull (M 641), four straight sheets in 638's four ways (M 638)
+2	Right angles are no premise: one pull on all sixteen sides forces them	-	exact, Lean one_pull_right_angles; k04	straight sheets through one place
+3	With the longest reach, own Planck-length count, strength, room and width are all best at the pixel	2.92/k^3	exact, Lean least_count_at_pixel, strongest; k02	as 1
+4	At 0.71 pixels our plane is not the deep way; a wall reaches 1.22 pixels	1.2247	exact; k03	walls alike
+5	A growing sky at least as wide as its own longest reach can be narrower	0.87 pixels	exact, Lean growing_sky; k05	bends^2 add up to kappa^2 + H^2 (READ, CHECK-FLUX-839 1)
+6	Bent sheets that end on each other, 24 sides of one pull	0.71 pixels wide, 1.33 times the pixel's gravity; no shape under 0.5 pixels, or over 2.16 times	computed; the limits exact; k06	one pull; READ CHECK-EDGES-845 1.5 for 2.16
+7	The tie for any walls: Planck length squared x four reaches multiplied	7.5 l8^6	exact, Lean room_tie; k01	638's shape; l8 the bulk's own (M 811)
+8	l times the Planck length squared is one number	only where the walls' room is; 0.65 at the pixel under one pull; 5/27 for bends 5, 1, 1	exact; k08	-
+9	Gravity at a longest reach of N pixels, unlike walls	2/N^3 to 1.54/N of the pixel's	exact, Lean band; k08	one pull
+10	Our N; gravity's strongest over ours; D	1.7e16 to 6.9e16, 1.1e19 to 4.4e19; 1.1e16 to 4.5e16, 7.1e18 to 2.8e19; 1.2e17, 7.6e19	computed; k07	walls 1.5 to 6 l5, a chosen range (638)
+11	D over N; D over the strongest	1.7 to 6.9; 2.7 to 10.7	computed; k07	the same
+12	One length can slide if the walls' reach slides the other way; gravity goes as its square	reach x length held	exact, Lean one_length_slides; k10	the bulk's pull moves too, against 641
+13	Two unlike universes of one pull can each have one length	from k = 1.33; at 1.43 they are 1.4 and 0.8 grains	exact, Lean one_length_twice; k09	walls alike in each; Einstein's law past its end
+14	At one length our law ends at the walls, not at l	1.5 to 6 times farther; l is the longest from 1.8 to 15 Planck lengths on	exact; k11	the walls' range
+15	852's first count is a chance of gravity's quantum, not of a universe	-	READ, CHANCE-852 0.1	-
+16	852's lowest wave by the longest reach	62 in 100 under 2 pixels, best at 1.5 (1.7 by the bend); 44 in 100 of the page's count have a wall as the deep way	computed; k12	its rule and even ruler, put in by hand
+17	852's "3 to 49 in 100"	a thickness at the plane x a grain; in a box 0.9 to 5; ours 3 to 7 times less too	computed; k13	-
+18	852's "no own Planck length longer than the grain, else the chance passes one"	doesn't follow; true for k up to 1	computed; k13	-
+19	One count on a pixel's face, twelve ways	walls 0.45 to 1.33 l5; own Planck length 0.79 to 2.3 grains	computed; k14	606 (M) with 551, a reading
+20	Rows of the large end that lean on MB	eight: CLOSE E1u I3 B3 B4d E1x E2u E2x; SETTLEa only by its small half	exact on the register's links; k15	WARPTHEOREM.md's table
+21	MB's stretch asks for l over	4.7e-31 m (marks of ten); 3.8e-33 (three); 3.2 times more at a strength of a tenth	computed; k16	660 at strength one
+22	GMID speaks of no README of the domain for l under 1,980 Planck lengths	least README 39,600 wide	computed; k16	scope C2
+23	A hole's last flash by the plain law at a tenth of Planck's warmth	l under 1.9 Planck lengths	deduced; k17	887's mark, 0.42 l
+24	The bulk of eight bends over its Planck scale everywhere, at every l	7 to 112 times	exact for the range; k18; READ SHAPE-8D-727 0	M1's count
+25	Share of our gravity's wave within one l; within 0.35 l	86 in 100; half	exact; k19	l far over the walls' reach
+26	A body's README at one length	8.1e5 kg, 1.2e-21 m, 13 TeV; push misses by 5e-123	computed; k20	-
+27	Kinds	2.7e51; 6.8e59 on each side; twice that on both	computed; k21; READ ELLPRINT-912 7	-
+28	Seven quotes from print on the two pages	right	READ, in the papers' saved text	1005.3497, 0812.1940, 1111.1987, 0907.0151, hep-ph/9905221, hep-th/9805114

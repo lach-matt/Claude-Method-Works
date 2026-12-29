@@ -1,0 +1,40 @@
+id	sense	claim	value	how_sure	basis_or_place
+t01	a	the tie: depth x Planck length squared x walls' reach cubed is one number	15 l8^6/2; in five directions l5^3	exact	638 (ruling), 811; c01; ORIGIN-807 READ
+t02	a	with the walls kept, D = l/l5 alone gives depth, Planck length and gravity	D, D^-1/2, D^-1	exact	Lean ladder, opposite; c06
+t03	a	unlike walls: same pull, same depth, another gravity and Planck length	bends 5,1,1 for 3,3,3: gravity 5/27, Planck length 0.43	exact	Lean same_depth_other_gravity; c02
+t04	a	down the depth of one bulk the depth's own bend stays and the Planck length shrinks	-	READ	FELT-912, 4, through SCALE-932, 0.2
+t05	a	under one pull with like walls a second universe has the same Planck length, below the pixel	l of half a pixel	exact	SCALE-932, 0.6; my own algebra
+t06	a	the tie gives ours no value: l5 isn't known	1 equation, 2 unknowns	exact	890's count
+t07	b	without a depth one length does three jobs; depth parts them	strength: l_P; finest: grain; end of our law: l	deduced	551, 745, 606, 607; ORIGIN-807, R3
+t08	b	in plain gravity nothing shorter than the Planck length can be resolved; L and l_P^2/L are a pair	-	READ	1005.3497, p. 3, eq. 3
+t09	b	with more room another length plays the Planck length's role	-	READ	1005.3497, p. 24
+t10	b	with many kinds the least pixel is root(kinds) Planck lengths; for a bent bulk of five it is the bend length	l = 0.80 root(kinds) l_P	READ	0812.1940, p. 5, 11; ELLPRINT-912 for 0.80
+t11	b	kinds that our depth would hold	2.7e51; 6.8e59	computed	c08, on t10
+t12	b	short and long are not swapped by a symmetry here	powers 1 and 2	exact	the tie; hep-th/9401139, p. 15 for round rooms
+t13	c	nearest the two come in our bulk	2.35 to 18.2 (walls 1.53 to 6 l5)	exact	c04, a scan with unlike walls too; Lean nearest; SCALE-932 agrees
+t14	c	they meet only if the bulk bends harder	kappa l8 of 1.33 or more; walls under 0.87 l5	exact	c04; SCALE-932
+t15	c	M1's count for the bulk of eight as drawn, at every l	7.3 to 112 (allowed 0.01); gentle needs walls of 162 l5	exact for the range taken	c10; the mark is a choice (356)
+t16	d	one length in every universe makes every universe's depth and gravity one	-	exact, walls kept	Lean all_alike
+t17	d	against each universe's own leak	-	premise, M's	650, 656, 687
+t18	e	one length can't slide while grain and walls are held	-	exact	Lean one_cannot_slide
+t19	e	nothing measured forbids it	l under 10.607 um, no lower end	READ	898, 853
+t20	e	a body's README: radius, weight, warmth	1.2e-21 m; 8.1e5 kg; 13 TeV	exact law	c16
+t21	e	its life unfed, its write	0.12 s; 0.14 s, at least	computed	c16 on rows CLOSE, WRITE
+t22	e	the same README now	171; 6.8 kg	computed	c16; FLOOR-898
+t23	e	rows for k = 1, 1.7, 6	31 stand, 28 of nobody, 40 not worked	deduced	c13 on FLOOR-898.tsv
+t24	e	rows for k = 22.4, 100	70 stand, 28 of nobody, 1 not worked	deduced	c13
+t25	e	nine of the 70 lean on MB, which has room only over	4.7e-31 m	deduced; 660 at strength one	c14: B3 B4d I3 E1u E1x E2u E2x CLOSE SETTLEa
+t26	e	our plane's thickness is 1.70 x the root of l x l_P	1.7 l at k = 1; 0.36 l at 22.4	exact on 660 at strength one	c07 gives back 1,117 TeV
+t27	e	our push's misfit	5e-123; today 8e-72; 2e-63	exact law, measured dark energy	c12
+t28	e	the misfit against a sheet that bends within l5	5e-123; today 7e-89; 3e-83	exact law	c12
+t29	e	what the walls leave of the pull at one length	0.44 to 0.92	exact	c11
+t30	e	strongest universe over ours at one length	1.17 to 15.8; the board's 'half as hard' falls	exact	c11
+t31	e	57's length; print's reduced Planck length	6.1; 5.0 l_P	computed	c17; hep-ph/9905221, p. 2, 5
+t32	e	with the known kinds gravity can't stay ours below	some 10 l_P	estimate, print's rule	0812.1940, eq. 1.1; c08
+t33	e	a local bulk needs a depth far over its Planck length	-	READ	0907.0151, p. 8; hep-ph/9905221, p. 5
+t34	e	in three directions bulks of Planck size are summed; only special depths give a sound law	l a third of the (three-direction) Planck length is a known simple model	READ, a conjecture there	1111.1987, p. 1, 3, 10
+t35	e	one look leaves l open by	17 in 100 of itself at k = 1	estimate, 912's law past its end	ELL-QUANTUM-912, 1; c20
+t36	f	the bulk's bend length can be its grain	walls 1.53 l5; pixel 2 grains, 2.92 own Planck lengths, 3.1 bits	exact, on M's 380, 641, 811 (a reading)	c19; ELL-SOURCE-890, 3
+t37	tests	extra pull close up shows two lengths	2 l^2/(3 r^2)	recalled (1999), in the record	GRAVITY-853, ELL-SOURCE-890
+t38	tests	a flash by the plain law to 10 TeV leaves l under	3.7e-21 m	deduced, on 887's mark	c18
+t39	tests	no measurement can show that they are one	-	deduced	1e-35 m is out of every reach

@@ -1,0 +1,41 @@
+no	claim	value, or how it goes	status	premise, and whose	where
+1	No four sheets can all reach less far than 2/kappa; only four alike reach just that far	2/kappa = pixel	exact, Lean	638's shape: one pull, right angles, flat skies (M 638, 641)	no_narrower, only_four_alike; s02
+2	Gravity is greatest at the pixel	(15/32) G8 kappa^4	exact, Lean; READ EDGES-845 4	the same	strongest; s01
+3	One pull and like walls leave one l for all universes	one l	exact, Lean	641; walls alike and the same for all	one_ell; s03
+4	The pixel in the bulk's grains	2/k = 2.0 to 4.0, with no l of ours in it	exact law; range of a chosen (READ 638)	380 with 641: one pull	pixel_in_grains; s11
+5	Our N	1.7e16 to 6.9e16 (0.667 nm); 1.1e19 to 4.4e19 (10.607 um)	computed	the walls' range; the roof measured (READ 624, 898)	s06
+6	Gravity, walls kept	N^-1	exact, Lean	656 with G = G5/l; the pull steps (729)	gravity_power; s04
+7	Gravity, one pull, walls alike	1.54/N x (1 - 1/4N^2)^1.5 of the pixel's	exact	641	not_one_over_N; s05
+8	N over the pixel's gravity over ours	1.54 = (4/3)^1.5; the other way 0.65	exact; the 1.54 READ in CHECK-FLUX-839 1	641	s06
+9	Own Planck length; light by own metre and one beat	N^-1/2	exact	809, 811; 807, 814 (M)	s04
+10	A sheet's own push	N^-1 in both cases	exact, Lean	201	push_power; s04
+11	Strongest field	N^-1/2	exact on it	778: all of the push answers	s04
+12	l in own Planck lengths; bits on a face	N^3/2; N^3	exact, Lean; far from the pixel under one pull	827; 606	count_power; s04
+13	Extra pull at one short distance; life if the push misses by a like part	N^2; N in seconds, N^3/2 in beats	exact	print 1999; 845	s04
+14	Dark energy from N alone	no	deduced	201: its own number; N^-4 only on 665 with like copies and angle	-
+15	l x own Planck length squared is one number	l5^3; under one pull the pixel's is 0.65 of ours	exact, Lean	936; walls kept	tie; s23
+16	Where l and the Planck length are nearest	0.71 pixels, 2.3 to 18 times; at the pixel 2.8 to 23	exact law; 2.35/k^3 READ EDGES-845	641	s07, s23
+17	Where the two would meet	k = 1.33 at 0.71 pixels; 1.43 at the pixel	computed	Einstein's law used past its reach	s23
+18	Three smallest	l alone: half a pixel, gravity nought; own count: 0.71; width in all ways, room, strength: 1	exact	641, walls alike	s07
+19	The pixel's gravity, Planck length, light	1.1e16 to 4.5e16; 7.1e18 to 2.8e19 times ours; 1.7e-27 to 8.6e-26 m; 1.1e8 to 5.3e9 times	computed	638; 814	s06
+20	The pixel's life	9 to 71 beats if its push is far off; if it fits not known	READ	CHECK-EDGES-845 1.2	-
+21	Gravity's quantum in a grain is best at the pixel	3 to 49 in 100 as peak x grain; 0.9 to 5 in a box one grain wide	exact place; computed values	852 1	s09, s22
+22	852's lowest wave along N	top at 1.06 (by bend) or 0.91 (by powers); 89 in 100 under 2 pixels	computed	852 5's rule and even ruler, put in by hand	s08
+23	On gravity's own ruler no best place	-	READ	CHECK-CHANCE-852 1.1	-
+24	Print's plus sign puts the best at the far end	S as N^2 at like dark energy, N^3 at like misfit	exact on it; READ CHANCE-852 2	the sign	s04
+25	Who can ask lies far from the pixel	14 to 17 powers of ten	estimate	643 (M); 845's g from 1e-5 to 120	s21
+26	Two plain numbers are open in the 8D shape: k and N	2	exact count; ELL-SOURCE-890 2 told anew	638, 201	s10, every_N
+27	Our N from l	N = 0.565 k^2 n^(2/3)	exact	641, walls alike	s11
+28	One bit on the pixel's face fixes k	k = 1.21, walls 1.05 l5, own Planck length 0.996 grain; ball's face 1.84, 0.45 l5	computed, on an if	606 with 551 and 932 (M), read so by me; Einstein's law at its end	s12
+29	Whole N in the four counts, walls alike, ours one step	1, 13, 181, 2521, ... each 13.9 times the last	exact, Lean for the first three	912's test law, asked by nothing	next_pair, first_ones, none_between; s13
+30	Our gravity a second time	l half a pixel, walls 4e-21 to 2e-18 m	exact law, computed	641 without 638's choice of the long l	s17
+31	(a) a length is a number only beside another	-	exact, Lean; paper constants26, Corollary 2; 827	-	no_unit
+32	(b) each further l shrinks lengths to 0.37	e^-1	exact in 638; READ hep-th/9906064 eq. 4; hep-th/9805114 p. 7	past our plane's thickness	s14
+33	A cell of the far edge holds l^3/G5 bits but for a number	n^2: 1.7e51; 4.3e59	READ hep-th/9805114 eq. 2.4 to 3.4; computed	five directions, wider than the walls' reach	s14
+34	(c) from universe to universe l is a scale	-	exact if walls or pull differ	650, 687	one_ell
+35	(d) l within our universe	under 2.4e-14 of itself a year	READ 2012.12032 p. 9; computed	G5 steady; two of their errors	s15
+36	(e) one look at l	4e-27; 3e-31 of itself; the pixel 0.8 to 6 in 100	estimate; READ ELL-QUANTUM-912 1	l an amount	s16
+37	Slot 1.4 of the paper x n^2 = 6 x our push's misfit	4.8e-71; 1.2e-62	exact law, checked to 1 in 100	201; the paper's D1	s18
+38	The board's 3 to 11 grains	16a/9 in l5; the pixel is 1.7 to 6.9 l5, 2.0 to 4.0 grains	computed	-	s19
+39	The narrowest universe by 729	a ninth of ours at strength one; 1/82; 1/44,000 at most	READ LAW-729 4	729, the heavy field's ceiling	s20
+40	More than four sheets through one place	top gravity up to 2.16 times	READ CHECK-EDGES-845 1.5	-	-

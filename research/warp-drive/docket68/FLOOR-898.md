@@ -7,9 +7,11 @@ end*: the hole far narrower; far wider than ℓ. *A body*: 2.5e28 bits. *The exa
 **The answer.** *No row needs the old end, if the Higgs holds (0, 1)* (deduced, row by row). One uses it for a number,
 SETTLE's "at most 4.2e-18", and that bound has room at every ℓ (computed). Two say "the smallest ell" in passing (WRITEs
 once, ARRIVALs three times), and B9 and RL give a range that ends there *(Q2)*. **The theorem has a least ℓ of its own,
-in row M1: 22.4 l_P = 3.6e-34 m,** where the bulk's bend is 1 % of its own Planck scale. *For one README the trip's rows
-stop sooner:* a body's hole is at the small end for ℓ over 3.0e-20 m, the example's over 1.0e-26 m. Below that it grows
-as wide as ℓ, and there only the hole at rest has been worked.
+in row M1: 22.4 l_P = 3.6e-34 m,** where the bulk's bend is 1 % of its own Planck scale. Eight rows of the large end
+(CLOSE, E1u, I3, B3, B4d, E1x, E2u, E2x) lean on MB for a hole's last part, and MB has room only where ℓ is over some
+hundred thicknesses of our plane: 4.7e-31 m at strength one. Under that they want another argument (935) *(932)*. *For
+one README the trip's rows stop sooner:* a body's hole is at the small end for ℓ over 3.0e-20 m, the example's over
+1.0e-26 m. Below that it grows as wide as ℓ, and there only the hole at rest has been worked.
 ## 0. What goes against this, first
 1. **The Higgs shuts no ℓ, but what holds it isn't known (Q2).** By the old sum our own small holes would make empty
    space decay at every ℓ under 0.667 nm (382). In our own plane it has been done since (`FOOT-890.md`): no end at all;
@@ -56,8 +58,9 @@ bend as ℓ^−8/3. *Numbers: at 0.667 nm; 0.1 nm; 1 pm.*
   7; 1.1 to 1.5 minutes.
 ## 2. Is there a least ℓ for the whole theorem?
 - **Yes, and not from the Higgs: 22.4 l_P.** M1 says it, "the classical bulk (ell >= 22.4 l_P)", and CLOSE's owner tried
-  that corner. The 1 % is our choice. At 3.99 l_P = 6.4e-35 m the bend is all of Planck's (exact), and classical gravity
-  says no more.
+  that corner. The 1 % is our choice, and it is asked of the bulk of five; the bulk of eight bends 7 to 112 times over
+  its Planck scale, everywhere and at every ℓ (`SHAPE-8D-727.md`, 0; 935) *(932)*. At 3.99 l_P = 6.4e-35 m the bend is
+  all of Planck's (exact), and classical gravity says no more.
 - **For whom?** Under 1.6e-29 m no README of the domain (7.12e9 bits up) is at the small end any more; the 28 rows then
   speak of nobody. The large end's rows carry the theorem on down.
 - **What fails first, for a body:** the light at 0.05 nm to 1.5 pm, if the harsher estimate holds; then, at 3.0e-20 m,

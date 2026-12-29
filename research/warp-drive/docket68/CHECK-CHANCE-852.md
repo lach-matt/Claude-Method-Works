@@ -65,7 +65,8 @@ save the plus sign: with askers weighed, print still finds it in trouble (READ, 
 never below nought, adds up to one; it says where across the hidden ways, not where in our three. *Repairs:*
 - *The answer, 0, for M:* add **"per own hidden room"**. Per own room of all *seven* ways it is 1/√g (exact).
 - **"No Planck length lies much under it" is the wrong way round:** ours lies 3e8 to 2e10 times under the grain (j3).
-  *Put:* **"no universe's own Planck length can be longer than the grain"** (else the chance passes one).
+  *Put:* **"no universe's own Planck length can be longer than the grain"** (else the chance passes one; no: the
+  thickness does, a box never, so it holds in our range only, 932 *(932)*).
 - **The third law is better than said** (exact, j2): own gravity is the share that lies deeper *in every way at once,* at
   any place of 638's shape. It asks for no ruler, so it is the one to quote. *But a flat sky only:* with ours the share
   by the foot goes as the distance cubed, gravity as the square; one reach above it 0.59.
