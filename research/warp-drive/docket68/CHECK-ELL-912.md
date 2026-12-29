@@ -66,7 +66,7 @@ every spot of our plane (exact, k02). 649's leak was another number; by 656 M ha
 | asked | found |
 |---|---|
 | sign | its weight is above nought. At a spot it bends our four inward and the outside four closed, alike, −½ and +½; the sum is nought (exact, k12; Lean `lines_sum`). *So it leaves the summed bend, and the pull, just as they are* |
-| does it see ℓ? | no. An even filling fits 638 at every ℓ, and weighs alike at every place (exact, only in eight, k13) |
+| does it see ℓ? | no. An even filling fits 638 at every ℓ, and weighs alike at every place (exact, only in eight, k13; V2: by its own law alone. With its own pull, however thin, it ends the bulk, `CHECK-LIGHT3-908.md`, 1) *(910)* |
 | N for a push as big as 1/ℓ² | **1.5 to 11.5, the same at 0.667 nm and at 10.607 μm** (computed at 640's strength, k14; room: one reach of each sheet). *It tells the walls' reach in grains, a/l₈, and not ℓ* |
 | step in ℓ | none. One line in that room would drive our sky apart 1e70; 1e62 times too strongly, unless a push balances it |
 | in 638 as drawn | no closed face and no end: the lines thin out without limit, and no whole number binds their density |

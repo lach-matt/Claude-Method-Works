@@ -1,0 +1,26 @@
+what	numbers (smallest; largest ell where in pairs)
+r m; E J; l5 m; clock s	[(8.489467365624665e-18, 1.5406120164842578e+19, 5.585326125728481e-27, 2.831781500528831e-26), (2.1348597775238649e-16, 6.126386179893307e+17, 1.4045507894232375e-25, 7.121125700646761e-25)]
+heat GeV; a bit's weight GeV	[(3.699356269796106, 2.5641983682959277), (0.14710832372643717, 0.10196771982787962)]
+r/ell; 6 l5/r; r/l5	[(1.2727837129872062e-08, 3.9474745954106204e-09, 1519959116.8935375), (2.012689523450424e-11, 3.9474745954106204e-09, 1519959116.8935373)]
+odds, bits: gravity's wave l = 2 on the hole; level sheet (grids 50, 100); wrong round	([0.0125971523170324, 0.0037013220927861745], [0.016304116891338705, 0.004552963205210259], 0.009505580128042701)
+near: way from the face, r, for 1 in 100; 1e-6	[0.14249228262288752, 0.0014142146230689912]
+far: distance, r, for 1 in 100; 1e-6; as good as the planes let it (2)	[12.215040116638853, 1224.7445480279464, 8863.856111474886, 222901.37721921905]
+a line in the hole's heat: boost to 1 in 100 within; clock to 1 in 100 from	(0.0201006717070029, 4.605170185988091)
+moves kept by a cut, by a weight: of 36; of 15; of 10	[(22, 22), (7, 7), (4, 4)]
+bare hole's moves; with both planes; cut in a level depth	(7, 4, 7)
+way round the face from our plane's edge to n's, r, at gaps 1.2, 1.6, 2.0	[1.287, 1.855, 3.142]
+planes' pull against the hole's own law, at most (gap 1.2 r)	[1.7703693759050592e-08, 2.7995360556262832e-11]
+the same for a wave of turning number l = 0, 2, 5, first order, at most	[[2.4308378329052408e-08, 2.7009309254502675e-09, 6.752327313625669e-10], [3.8439538387968746e-11, 4.271059820885416e-12, 1.067764955221354e-12]]
+gravity's five kinds across the face, farther than s, out to 2.5 r, bits	{0.1: 28.474, 0.3: 2.007, 0.6: 0.484, 1.0: 0.185}
+the same by the level law, area/gap^3	{0.1: 23.44, 0.3: 0.868, 0.6: 0.109, 1.0: 0.023}
+one wave, bits, at 0.01, 0.1, 0.159 (the heat), 0.3, 1, 2 hbar a clock	[5.43529, 2.13663, 1.50264, 0.72441, 0.01966, 7e-05]
+ours with n's; with ours beyond; with n's beyond (bits in common, sharing proper), one kind	[[0.02777, 0.00032], [0.02877, 0.01587], [0.0088, 2e-05]]
+patch/N; free waves count N from, least lengths; a lane, bits a clock	(0.21220659078919377, 0.14876691493502542, 0.1202276458918545)
+share of the 0.02 and of gravity's half bit in N	(9.200000000000001e-31, 1.9200000000000002e-29)
+life unfed, clocks; the write, clocks	([[1.0240903118614305e+19, 2.048180623722861e+19], [4.0723898466454726e+20, 8.144779693290945e+20]], [9.534633938020215e+18, 3.9319626105542495e+20])
+the rule's miss while it glows away unfed, at most	[2.4411909487317508e-20, 6.138901466074795e-22]
+size at which it misses by 1 in 100: of r, in least lengths	[(1.3464820980245218e-06, 2046.5977406263096), (3.944847518088101e-07, 599.6006949872854)]
+clocks until the opening is forgotten to 1e-8, 1e-19	(18.420680743952367, 43.74911676688687)
+bath J/m3; its own time, s; over a write	[(1.027836639895855e+41, 3.954544719095925e-08, 0.146464619225775), (8.031903283833845e+34, 4.473519177713511e-05, 0.15976854206119684)]
+weight strays by; clocks part after, clocks	(7.596565120866045e-15, 263276884773415.9)
+lanes on both planes hand out in one quick write, of N	[[0.7336633845556292, 1.3939604306556954], [0.7185645942937449, 1.4371291885874897]]

@@ -23,7 +23,7 @@ the hole's width the two skies have 0.02 bits in common.
    here holds one arrangement fixed. If the planes' pulls swing, R4 is off by at most 3.8e-8; 5.9e-11 more for a full
    swing (proved, `CHECK-SHEETS-904.md`, 5).* *Of gravity's five kinds I have two by proof, two by a partner law
    (deduced), one not at all.* With the hole there, or its weight: the depth bends by (r ÷ distance)², all of it at r,
-   under 2e-8; 3e-11 only from 7,000; 180,000 r on (Q2, estimate) *(Q2)*.
+   under 2e-8; 3e-11 only from 8,900; 2.2e5 r on (910) (Q2, estimate) *(Q2)*.
 4. **What sits on the two planes shares nothing by this:** only the bulk's fields do (exact, `SHARE36-902.md`, E2).
 ## 1. A cut right through our own sky: theorem S1
 - **What the theorem asks** (READ, hep-th/0101227, p. 1 to 3; 1703.06831, p. 1): the ten moves, no energy below nought;

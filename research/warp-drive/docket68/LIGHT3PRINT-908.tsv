@@ -1,0 +1,50 @@
+work	who	place	says	side	how	section
+10.1088/1751-8121/adac19	J. Phys. A, Jan 2025	abstract; 3; 5	"gauge p-tensors are conformal only in 2p+2 dimensions; ""also 3-tensors in 8 dimensions""; ways = components in D-2 directions"	for	READ	1
+2601.13022	Kuzenko 2026	eq 3.2; 5; abstract	"d=4p: U(N) duality, Sp(2N,R) with scalars; a mixing law conformal in 4p; with a sliding strength size and duality are ""anomalous in the quantum theory""; induced action beyond four ""an interesting open problem"""	both	READ	1,5
+2504.01421	Kuzenko 2025	2.1; 2.3 note 3; 2.4	U(1) turn of north into south for odd p; dual of dual is -1 in d=8, so no real half; theorems not known for 4n>4	both	READ	1
+2012.09286	Bandos, Lechner, Sorokin, Townsend 2020	6, eq 6.19	a second conformal three-form law in eight, from ten; several exist beyond four	against (not one law only)	READ	1
+2606.29899	Canete, Loomes 2026	abstract; end	trade of massive forms breaks by a whole number of the shape (Euler)	neutral	READ	5
+2003.11550	Hsieh, Tachikawa, Yonekura 2020	1; 8	"odd p: duality ""effectively becomes chiral and has anomalies""; worked for four only"	against (open in eight)	READ	5
+10.1103/6jjq-5tfz	Phys. Rev. D 114, Nov 2026	abstract	self-dual field of 4n+2 on a two-torus gives a north-south symmetric law in D=4n	for	extract	3
+hep-th/9508177	Izquierdo, Lambert, Papadopoulos, Townsend 1995	1, eq 1.1-1.3, 1.9, 1.10; 4, eq 4.3; 5, eq 5.2	"both charges only if D=2p+4; sheets of two directions in eight; qp'-q'p whole; two sliding values in the law; ball shrinks to nothing at the sheet; whole only in eleven; ""unique supersymmetric field theory"" with a three-form"	both	READ	2,3
+hep-th/9410073	Gibbons, Horowitz, Townsend 1994	3; 4, eq 4.9	extreme p-brane without sliding field: near shape AdS_(p+2) x S^(d-2), smooth if (p+1)/(d-3) is whole	for	READ	2
+hep-th/0406223	U-duality covariant membranes 2004	introduction	the two kinds in eight: the membrane, and the fivebrane wound on three	for	extract	2
+hep-th/9706124	The Octonionic Membrane 1997	3, eq 3.4, 3.5	with eight plain directions of space a real half exists and has no push or weight	neutral	extract	1
+2605.19002	Bossard, Lao, Minasian 2026	1	least law in eight: graviton, two-form, dilaton, two vectors: no three-form	against	READ	3
+2505.15885	Braeger, Debray, Dierigl, Heckman, Montero 2025	3, eq 3.1-3.9	full law: metric, 6 vectors, 3 two-forms, one three-form, 7 scalars; from ten: self-dual four-form on a two-torus gives one three-form	for	READ	3
+2306.07766	Lao, Minasian 2023	1; 2.1	both laws of eight have a U(1) anomaly that breaks SL(2); a counterterm is needed	against	READ	3
+1110.2886	de Roo, Dibitetto, Yin 2011	abstract; 1	full law with charges: one theory only has a level spot, and it is flat: no bent bulk of eight	against	READ	3
+2410.19216	arXiv, Oct 2024	eq 1	eight: Sp(2,R) from one four-form field strength doublet	neutral	extract	3
+2312.06754	Survey of supergravities 2023	5.1	field list of the full law in eight	neutral	extract	3
+KEK 1980-10-222	Freund, Rubin 1980	abstract	with a field of rank s-1, d-s or s directions close up preferentially	for	READ	4
+1008.2689	Drissi, Hassani, Jehjouh, Saidi 2010	4.1, eq 4.1-4.8	"full law, sheet with both charges, AdS4 x S4: only e = g = 0, ""a trivial configuration"""	against	READ	3,4
+hep-th/0307300	Liu, Sabra 2003	2.1; 4, eq 4.3-4.5	m-form filling with a constant under nought: ours open; the m directions closed, flat or open by the strength	both	READ	4
+hep-th/0105047	DeWolfe, Freedman, Gubser, Horowitz, Mitra 2001	abstract; 3	no constant: AdS_p x S^q holds against small swings for all p, q; products of balls don't	for	READ	4
+1310.6360	Brown, Dahlen 2013	1; table; 5	one ball, constant nought or under: always holds; over nought: lumps from q = 4 on	both	READ	4
+0710.0707	Kinoshita 2007	2, eq 8, 9; 3	four and four worked by numbers, constant over nought: a window that holds; an egg-shaped branch	both	READ	4
+2105.06434	Corman, East, Johnson 2021	2.3; 4.2; 5	"four and four followed in full: out of the window it goes to an egg shape, or ""undergoes a crunch"""	against	READ	4
+0903.4782	Kinoshita, Mukohyama 2009	abstract	both branches: heat and motion agree on what holds	neutral	abstract	4
+0908.3875	D'Hoker, Kraus 2009	2; 4, eq 4.12, 4.13	plain light, lines through flat directions, constant under nought: smooth shape from AdS_(d+1) to AdS3 x flat	for	READ	4
+10.1016/j.nuclphysb.2023.116355	Deshpande, Lunin 2023	2, eq 2.14, 2.15; 3; 5	lines through a ball in a bent bulk: smooth mouths that join two whole bulks, any split	for	READ	4
+1610.01533	Ooguri, Vafa 2016	abstract; 1; 3	"guess: a bent space held by lines without partners must decay by throwing off sheets, ""reducing the flux"""	against	READ	4
+hep-th/0305014	Navarro 2003	abstract	a four-form filling with flat ours and a closed ball; a sheet of any push fits	for	abstract	4
+10.1016/0550-3213(84)90404-8	Nucl. Phys. B 1984	abstract	another road to 4 + 4: a knot of an SU(2) field on the ball; ours flat; holds	against (not the only road)	extract	4
+1810.12291	instantons in eight 2018	abstract	the same knot can make our four swell and the outside four shrink	neutral	extract	4
+2012.06409	Li 2020	1; 3; 4	no gravity held at one sheet with two or more endless outside directions, with form fields; crossings left out	against	READ	7
+hep-th/9907209	Arkani-Hamed, Dimopoulos, Dvali, Kaloper 1999	eq 1-12	n walls crossing at right angles in AdS_(4+n) hold our gravity: no form field needed	neutral	READ	7
+hep-th/0006251	Gherghetta, Roessl, Shaposhnikov 2000	5, eq 48, 61-63, 68-70	n outside: a field one rank lower holds gravity for any constant; the n-form filling gives Q^2/sigma^4 and no simple solution	against	READ	7
+10.1140/epjc/s10052-026-16019-x	Alencar, Almeida, Costa Filho, Crispim, Lobo 2026	4 (theorem for p-forms); end	in any count of directions the only form a warped plane can hold is one without marks	against	READ	7
+2611.24510	Chattopadhyay, Neves, 18 Nov 2026	2; 3; 4	three-form in a bulk of five: not held at the plane; with a touch to a field a two-form is (V2: it leaves out the parts of the twin, a plain field, which is held: hep-th/0010171)	against	READ	7
+1005.1691	Alencar, Tahim, Landim, Muniz, Costa Filho 2010	abstract; table 1	two planes in five: weightless copy strongly suppressed; heavy ones 4.4, 7.3 TeV	against	READ	7
+hep-th/0009119	Cappelli, D'Appollonio, Guida, Magnoli 2000	2, table 1	trace break in plain fields: 62 (four), 3978/5 (six), 161020/23 (eight)	against	READ	5
+1611.02507	Raj 2016	2, eq 2.10, 2.22	three-form, eight: 8051/5670	against	READ	5
+1603.07307	Osborn, Stergiou 2016	4	swing of push and weight: 2n^2 (2n-2)!/(n-1)!^2	neutral	READ	5
+2005.08402	David, Mukherjee 2020	4; app. E	count of sharing across a cut for the three-form in eight; differs from the trace break by edge ways	neutral	READ	5
+2009.12464	Anninos, Denef, Law, Sun 2020	5; C.3; C.5	the method for gravity on round spaces; -571/45 in four	neutral	READ	5
+1502.05359	Anastasiou, Borsten, Hughes, Nagy 2015	1; 2, table 3	gravity laws as light times light; forms as hand times hand	for	READ	6
+Division-algebra dictionary (thesis)	thesis 2015	app. A.3.5	"eight is ""the lowest"" dimension where three-forms have own ways: 10 + 10bar; graviton 20"	for	extract	6
+2603.13226	2 per cent N_eff, March 2026	abstract	extra weightless things: under 0.107 of a neutrino kind (95)	against	READ	8
+2503.14454	ACT DR6, JCAP 2025	6.1, fig 19, 20	one plain field that left the common heat first adds 0.027	against	READ	8
+2602.20050	Caloni, Ferreira, Sousa, Winckler 2026	4.2, table 3	sheets across our sky: under (1.3 MeV)^3; strings: G mu under 1.2e-7	against	READ	8
+2509.02801	Ewasiuk, Profumo 2025	5, eq 5.10-5.12	weightless hidden fields felt by gravity alone: up to 9e60 kinds of light allowed	neutral	READ	8
+1607.06858	brane-world glow 2017	abstract	glow of a bulk on our expansion: -6.0 to +6.2 per cent	neutral	READ	8
