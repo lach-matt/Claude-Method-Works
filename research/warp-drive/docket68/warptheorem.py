@@ -59,19 +59,20 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  542); the bulk next to the hole,
                  held fixed for the sum, its horizon and the passage regular and complete classically, the hole's
                  interior singularity off the passage (259; o1c_oneway, verified 337); the two faces of equal mass, the mass function kept across
-                 the bounce by unitarity with time-reversal symmetry (273 (a), 183, 386; bounce_qm Q6, bounce_close
-                 C3; corrected at 542, D3: it read "on one onset curvature for both sectors of the transition (415's
-                 P1-P4; transition5r R5)", superseded at 537); our face held at its size through the write
-                 by the plane's inflow, then closing by Hawking emission over the hole's life, 8.57e14 clocks, its
-                 energy staying in our universe (336); position 2's face, the white hole of our hole's mass
-                 (bounce_qm's reflected state, transition5q supporting; 542, D3), open while the README is within it
-                 (390) -- the release whole at the write's end
+                 the bounce as one energy read from two sides (111 (b), 787), the bounce being given the state that
+                 keeps it (732; bounce_qm Q6, bounce_close C3; 967; corrected at 542, D3: it read "on one onset
+                 curvature for both sectors of the transition (415's P1-P4; transition5r R5)", superseded at 537); our
+                 face held at its size through the write by the plane's inflow, then closing by Hawking emission over
+                 the hole's life, 8.57e14 clocks, its energy staying in our universe (336); position 2's face, the
+                 white hole of our hole's mass (bounce_qm's reflected state, transition5q supporting; 542, D3), open
+                 while the README is within it (390) -- the release whole at the write's end
                  (432 (2)) by the bounce's own clock, and as long as the write by position 2's (same_schedule; corrected
                  at 726: it read "at most 2 r_h/c, 4 clocks of GM/c^3 at the large end -- and holding through it"); the
                  faces' colours the README's direction of travel, our face always black and position 2's always white
                  (726); that position 2's face lasts so long is RL's, theorized, and with empty space outside it lasts
                  35.8 clocks (620);
-  (Z) NULL ENERGY NEVER VIOLATED   net along each light ray (183): every classical ray keeps it -- the passage's
+  (Z) NULL ENERGY NEVER VIOLATED OUTSIDE THE BOUNCE (967)   net along each light ray (183): every classical ray
+                 keeps it -- the passage's
                  classical segments are Ricci-flat, the README's null energy non-negative, and our face's own Hawking
                  influx, outside the quantum region, is paired on the same rays by the inflow during the write and by
                  the README's E after it (z_hawking H1-H4) -- and the bounce's negative is confined to the quantum
@@ -81,12 +82,14 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  (Z3q, 318; corrected at 726); on the plane's cosmology it bounds every component's true
                  w and the whole's dH/dt <= 0, which DESI DR2's preferred backgrounds keep, by components that each
                  keep null energy (Z3d) (542);
-  (B) BULK       the bulk's law is Einstein's exactly, the Gauss-Bonnet coupling zero (C9 verified, 332, under
-                 M-ONE-LIGHT-CONE, 328), relativity holding for everything that can exist (324); no bulk is ever
-                 empty (320); position n's plane its own, which need not lie on ours (684; 275 taken back; the clause
-                 read "our plane and position 2's coincide everywhere" until 701); the energy positive where it bears
-                 -- on our plane, and on position n's where that holds its own gravity, each by itself (B5a), and
-                 where the README lands (284, 285) -- matter keeping null energy at every point (320); between alike
+  (B) BULK       the bulk's law is taken to be Einstein's, the shape of space alone in its plainest form (752,
+                 967), the Gauss-Bonnet coupling zero (C9 verified, 332, under one light cone in the bulk too, 328,
+                 which since 755 M keeps for the README), relativity holding for everything that can exist (324); no
+                 bulk is ever empty (320); position n's plane its own, which need not lie on ours (684; 275 taken back;
+                 the clause read "our plane and position 2's coincide everywhere" until 701); the energy positive where
+                 it bears -- on our plane, and on position n's where that holds its own gravity, each by itself (B5a),
+                 and where the README lands (284, 285) -- matter keeping null energy at every point, before quanta (320,
+                 442); between alike
                  sides a position's bend its gravity over its bulk's (B6), our own scale our plane's tension and offset
                  (201); position 2's offset 2.625e-10 J/m^3 (322);
   (I) INFORMATION  the passage is N bits of entanglement, and carries the N-bit README -- written in over the long
@@ -241,7 +244,8 @@ two short times, RL's step is that position n's face lasts so long, and O1a, M1P
 fifth step, the whole inside as one.  Z3bs, Z3b and Z3q: the mass comes back in full, not the energy along a ray (318).
 O1bs, O1b: of the mean shape.
 The faces' colours are the README's direction (M, 726).  97 rows: 42 PROVED, 9 PROVED on QB, 6 PROVED on MB, 3 PROVED on
-like sides, 9 PROVED on RL, 7 PROVED on QB and RL, 3 PROVED on MB and RL, 6 DEFINITION, 12 COMPUTED-THEORIZED.]
+like sides, 9 PROVED on RL, 7 PROVED on QB and RL, 3 PROVED on MB and RL, 6 DEFINITION, 12 COMPUTED-THEORIZED.  A
+row that leans on a premise and doesn't fall with it keeps the plain word (702, 967).]
 [Item 727: H2's words, the two faces of one object (M: 'Yes'; ONE-OBJECT-726.md).  No status moves.]
 [Item 728: B9 joins, the exact 8D form (M: 'Yes'; CORRIDOR-8D-727.md).  98 rows: 43 PROVED, the rest as at 726.]
 [Item 729: words in the grounds of FACE2s, E1xs, E1x, H2txs and H2tx (M: 'Yes'; PLANE-AND-POLES-728.md).  No status
@@ -3178,6 +3182,53 @@ LEMMAS_NOW = [(c, NAME_828.get(n.split()[0], n), s_, t + (
 assert CURRENT_BASIS["ENCODE"].startswith("encode_labels C0-C7: ")
 CURRENT_BASIS["ENCODE"] = CURRENT_BASIS["ENCODE"].replace("C0-C7: ", "C0-C8: ") + (
     "; the hand of each molecule and the sides of each stiff bond stated too, by C8 (828)")
+# [Item 967] M: "Yes." to eleven changes of words that the review of all the project's laws asked for (LAWS-962.md,
+# PROPOSALS-962.tsv): a choice of the board's is named as one.  No status moves.
+WORDS_967 = {
+    "O1a": ("(the reflection unitarity forces at r = 0, bounce_qm;",
+            "(the reflection that unitarity forces at r = 0 once time goes by a constant of gravity's own (725), "
+            "bounce_qm;", "on other clocks nothing is forced"),
+    "B8": ("the bulk's law is Einstein's exactly:",
+           "the bulk's law is taken to be Einstein's, the shape of space alone in its plainest form:",
+           "755 took its step, one light cone, off the bulk"),
+    "G1": ("at both ends and through the middle by the first law (GMID)",
+           "at both ends and, on like sides, through the middle by the first law (GMID)",
+           "GMID is proved on like sides"),
+    "G3": ("between them the family's own radius,", "between them, on like sides, the family's own radius,",
+           "GMID is proved on like sides"),
+    "B5b": ("keeps null energy at every point (B5'b)", "keeps null energy at every point, before quanta (B5'b)",
+            "for quantum fields it is false in print (442)"),
+    "ARRIVALs": ("the arrival at the small end: E(N) forms",
+                 "the arrival at the small end, in the model of light falling in evenly from all sides: E(N) forms",
+                 "the model wasn't named"),
+}
+GROUND_967 = {
+    "B8": ("theorized: one light cone in the bulk too, M's 328",
+           "theorized: one light cone in the bulk too (328, which M keeps for the README since 755), and the plainest "
+           "form (752)"),
+    "MB": ("theorized: the field itself (676), and that",
+           "theorized: the field itself (676), how light fades off our plane (675, which only the amounts need, 962), "
+           "and that"),
+    "H2": ("by unitarity with time-reversal symmetry (bounce_qm Q6, bounce_close C3)",
+           "as one energy read from two sides (111 (b), 787), the bounce being given the state that keeps it (732; "
+           "bounce_qm Q6, bounce_close C3)"),
+    "QB": ("and the time-symmetric state (273 (a))", "and the time-symmetric state (our own step under 273)"),
+    "H1": ("the area law: hcount_cypher and area_law5 (C2 verified, 258)",
+           "the area law, print's count of a hole's room, never measured: hcount_cypher and area_law5 (C2 verified, "
+           "258)"),
+}
+_rows_967 = []
+for c, n, s_, t in LEMMAS_NOW:
+    k = n.split()[0]
+    if k in WORDS_967:
+        old, new, why = WORDS_967[k]
+        assert n.count(old) == 1, k
+        n, t = n.replace(old, new), t + "  [Item 967] M: 'Yes.'  The words before: '%s'; %s" % (old, why)
+    _rows_967.append((c, n, s_, t))
+LEMMAS_NOW = _rows_967
+for _k, (_o, _w) in GROUND_967.items():
+    assert CURRENT_BASIS[_k].count(_o) == 1, _k
+    CURRENT_BASIS[_k] = CURRENT_BASIS[_k].replace(_o, _w)
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings
 # Rows set aside since item 247, kept on record with the status and record they were seated with.
 SUPERSEDED_NOW = SUPERSEDED + [

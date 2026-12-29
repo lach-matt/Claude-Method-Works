@@ -293,7 +293,7 @@ def broken(k, s):
     if k == 11:
         s["thin"] = 0.2
     if k == 12:
-        s["words"] = s["words"] + [["WARPTHEOREM.md", "B8 the bulk's law is Einstein's exactly", "B8 the bulk's law",
+        s["words"] = s["words"] + [["WARPTHEOREM.md", "B8 the bulk's law is taken to be", "B8 the bulk's law",
             "S"]]
     return s
 
