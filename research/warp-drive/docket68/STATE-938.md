@@ -84,14 +84,15 @@ are in one arrangement (exact, Lean `trip_weighs`, `CHECK-NEAR-938.md`) (Q2).*
 | 126, 693, 860 | broken | strained | kept | strained | strained | same place, only while it is there (127: the depth too); whatever we choose; the superposition's law. (C), (F): theirs is there all along, the hole makes it "here" |
 | 162, 694 | kept | kept | strained | kept | kept | (B): one mouth in each state; cells in two states don't draw each other |
 | 685, 850, 870 | kept | kept | kept | kept | kept | of the whole; the README keeps its edge; needn't meet again |
-| 740 | strained | strained | strained | kept | strained | (B): the superposition to the word, but no tension between planes. *(C), now strained: the README is in two states, not the positions, and no sharing builds it. (F): the sharing builds it, to the word, but no "here or there" (Q2)* |
+| 740 | strained | strained | strained | strained | strained | (B): the superposition to the word, but no tension between planes. *(C), now strained: the README is in two states, not the positions, and no sharing builds it. (F): the sharing builds it, to the word, but no "here or there" (Q2)* |
 | 766 | kept | kept | strained | kept | strained | the way round is the bulk: (B) one mouth in each state, (F) two bulks |
 | 767, 834 | kept | kept | broken | kept | kept | one line, and a centre between two poles, ask for both planes in one arrangement |
 | 771 | strained | strained | kept | strained | kept | side by side the two hold one gravity between them |
 | 785 | strained | kept | broken | kept | broken | the README's energy goes over: in (B), (F) by no law we know |
 | 798, 861 | strained | strained | kept | kept | kept | black and white superposed; the glow joins in |
-| 830, 873 | strained | strained | strained | kept | kept | flipped at an instant; the sharing makes the corridor, and here-or-there shares one bit (READ, 873), *where 873 asks for N: so (C) strains 873 (Q2)* |
-| *in all* | 8, 7, 3 | 9, 9, 0 | 9, 6, 3 | 12, 6, 0 *(Q2)* | 12, 5, 1; *not in the table and for it: 726, 758, 797 (Q2)* | kept, strained, broken |
+| 830 | strained | strained | strained | kept | kept | flipped at an instant |
+| 873 | strained | strained | strained | strained | kept | the sharing makes the corridor, and here-or-there shares one bit (READ, 873), *where 873 asks for N: so (C) strains 873 (Q2)* |
+| *in all* | 8, 7, 3 | 9, 9, 0 | 9, 6, 3 | 12, 6, 0 | 12, 5, 1 | kept, strained, broken; *(C) was 14, 4, 0 before the second reader; not in the table and for (F): 726, 758, 797 (Q2)* |
 | **3; 4** | owes all of it; why only then | a hold for a write; what puts theirs there | **nothing;** what leads across | (A)'s, or less (6) | **nothing;** who made the hole | what rests them; by what law, and only then |
 | **5; 6** | 0.48 to 0.91; E on both planes | the same | 0.33; E on ours alone | 0.33 in the write; as (A) or (B) | 0.33; a second outside | our two sides alike to; how it begins |
 ## 6. What tells (A) from (B), and what I hand on

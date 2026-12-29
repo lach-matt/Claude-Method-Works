@@ -93,7 +93,8 @@ def a01(mut=False):
     put("ftop", top, "%.1f"), put("edge", 2 * math.sin(widest(1.4, **k)[1]), "%.1f"), put("fewpush",
         -min(f[1] for f in few), "%.1f"), put("pturn", turn, "%.2f")
     a01.top = top
-    return ok, "planes run into one hole up to %.2f, %.2f, %.2f r apart with lines at 1.4, 2.1, 2.9 (READ 2.01); they are " \
+    return ok, "planes run into one hole up to %.2f, %.2f, %.2f r apart with lines at 1.4, 2.1, 2.9 (READ 2.01); " \
+        "they are " \
         "drawn with at most %.2f s r^2.  Without lines the hole pushes them off, up to %.1f, and that turns at %.2f " \
         "lines; the height far off stays over nought in all" % (*gaps.values(), top, -min(f[1] for f in few), turn)
 
@@ -146,8 +147,10 @@ def a03(mut=False):
     put("write_c", TC, "%.0e"), put("bal", [0.2 * r / t**2 / a for r, t, a in zip(R, T, a02.acc)], "%.0e")
     put("amax", [0.2 * r / t**2 for r, t in zip(R, T)], "%.0e")
     put("many", [t / c / o for t, c, o in zip(T, CLK, off)])
-    return ok, "a tenth of r in %s s, %s clocks; from 1.2 r off the hole in %s clocks, %s s; no start stays in the window " \
-        "longer than %s clocks (twice that if each plane is bent as one piece: %s s), a write is %s clocks; in 64 clocks " \
+    return ok, "a tenth of r in %s s, %s clocks; from 1.2 r off the hole in %s clocks, %s s; no start stays in " \
+        "the window " \
+        "longer than %s clocks (twice that if each plane is bent as one piece: %s s), a write is %s clocks; in 64 " \
+        "clocks " \
         "the gap grows by %s r; to stay within a tenth for a write the push must be met to %s" % (
             N["tenth_s"], N["tenth_c"], N["off_c"], N["off_s"], N["stay_c"], N["stay_s"], N["write_c"], N["beat"],
                 N["bal"])
@@ -208,7 +211,8 @@ def a05(mut=False):
     put("rim_lo", [q[0] * r for q, r in zip(rim, R)]), put("rim_hi", [q[2] * r for q, r in zip(rim, R)])
     put("lens_E", cost), put("lens_glue", glue), put("bear", bear, "%.0f")
     ok = near(rim[0][1], math.sqrt(1.8 * L[0]), 1e-3) and near(bear[0], 282, 0.03)
-    return ok, "still with nothing between: a lens, rim at %s r = %s m (%s to %s m for gaps 0.5 to 2.0 r), glue %s s, cost " \
+    return ok, "still with nothing between: a lens, rim at %s r = %s m (%s to %s m for gaps 0.5 to 2.0 r), glue " \
+        "%s s, cost " \
         "%s E; the hole's draw bears the bulk's push on a patch %s r wide at the most" % (
             N["rim"], N["rim_m"], N["rim_lo"], N["rim_hi"], N["lens_glue"], N["lens_E"], N["bear"])
 
@@ -253,7 +257,8 @@ def a06(mut=False):
     ok = ok and near(lim, -(k[0] ** 2), 0.02) and all(v[1] > 0 for v in low)
     life = [lens(0.6, 2.0, v) / 1.915 for v in L]
     put("lens_life", life), put("lens_n", [t / x for t, x in zip(TC, life)])
-    return ok, "the rim runs off by e in rim/%.3f: %s clocks, %s times in a write; one way of falling only, the round one " \
+    return ok, "the rim runs off by e in rim/%.3f: %s clocks, %s times in a write; one way of falling only, the " \
+        "round one " \
         "(shifted whole: nought; 2, 3 lobes: none).  With a glue of some reach rate^2 = %s, to %.2f" % (
             k[0] or 0, N["lens_life"], N["lens_n"], ", ".join("%.2f" % v[0] for v in low), lim)
 
@@ -295,7 +300,8 @@ def a08(mut=False):
     moved = [f / (1.8 if not mut else 1.8e-12) for f in stream]
     put("moved", moved)
     ok = max(moved) < 1e-8 and all(g < 0.2 * r / t**2 for g, r, t in zip(ground, R, T))
-    return ok, "unheld: README's weight %s m/s^2 (%s s), its stream and glow %s (%s s; %s s r^2, which shifts a held hole by " \
+    return ok, "unheld: README's weight %s m/s^2 (%s s), its stream and glow %s (%s s; %s s r^2, which shifts a " \
+        "held hole by " \
         "%s r), ground's matter on our plane %s" % (N["weigh"], N["weigh_t"], N["stream_a"], N["stream_t"], N["stream"],
                                                     N["moved"], N["ground"])
 
@@ -331,7 +337,8 @@ def a09(mut=False):
     ok = ok and all(near((h2 - j * h1 / q) * q**3 / B, lobes[0][j], 1e-12) for j in range(4)) and min(lobes[0]) > 0
     put("wedge_rim", [o[0] for o in out]), put("wedge_glue", [o[1] for o in out]), put("wedge_top", out[0][3], "%.0e")
     put("ten", 10.0, "%.0f")
-    return ok, "with a push at the hole the pull on the rim falls as it goes out, till %s r: any glue over %s s holds it " \
+    return ok, "with a push at the hole the pull on the rim falls as it goes out, till %s r: any glue over %s s " \
+        "holds it " \
         "(%.0e holds it at %.0f r), and nothing has to be tuned.  Without that push it grows from the start: no hold" % (
             N["wedge_rim"], N["wedge_glue"], out[0][3], out[0][2])
 
@@ -365,7 +372,8 @@ def a10(mut=False):
     ok = near(e0, want, 0.02) and max(mid) < 1.03 and min(mid) > 0.97
     bill = [2 * PI * 0.8**2 * t / e for t, e in zip(TC, E)]
     put("wide", bill, "%.0e")
-    return ok, "energy %.2f, exact pi x h^2 x T = %.2f; the middle stays at %.3f to %.3f.  Two planes, 1.6 r apart, a write: " \
+    return ok, "energy %.2f, exact pi x h^2 x T = %.2f; the middle stays at %.3f to %.3f.  Two planes, 1.6 r " \
+        "apart, a write: " \
         "%s E" % (e0, PI * Tm, min(mid), max(mid), N["wide"])
 
 
@@ -394,9 +402,12 @@ def a11(mut=False):
     put("fill", [2 * 1.6 / v * ball(t) / e for v, t, e in zip(L, TC, E)])
     put("feel", [G * x * ball(C * t) / C**2 / (C * t) ** 2 for x, t in zip(rho, T)])
     ok = near(c[0], 0.496, 0.01) and near(c[1], 0.199, 0.03) and near(c[2], 0.036, 0.05)
-    return ok, "strip's height %.3f, %.3f, %.3f (READ 0.496, 0.199, 0.036) over gap^2: %s times ours at 1.6 r, %s at 8.4; " \
-        "%s J/m^3 at each one's own swing.  As wide as three holes %s J, as the lens %s J, as light goes in a write %s E; " \
-        "there it turns the light field by %s and pulls with %s m/s^2 at the rim, and the bulk's push there comes to %s E" % (
+    return ok, "strip's height %.3f, %.3f, %.3f (READ 0.496, 0.199, 0.036) over gap^2: %s times ours at 1.6 r, %s " \
+        "at 8.4; " \
+        "%s J/m^3 at each one's own swing.  As wide as three holes %s J, as the lens %s J, as light goes in a " \
+        "write %s E; " \
+        "there it turns the light field by %s and pulls with %s m/s^2 at the rim, and the bulk's push there comes " \
+        "to %s E" % (
             *c, N["dark"], N["dark84"], N["rho"], N["small_J"], N["lens_J"], N["wide_E"], N["kick"], N["feel"],
                 N["fill"])
 
@@ -422,7 +433,8 @@ def a12(mut=False):
     put("strong", [f[0] / 2.5, f[1] / 2.5], "%.0f")
     return near(press, 1 / 1.2,
         1e-6) and 14 < f[0] < 16, "wedge %s s r^2 (%s to %s N), %s times the bulk's own push there, " \
-        "or weights of %s E; waves shut in between: %s to %s E, which must stay for %s clocks or be fed; planes that rest " \
+        "or weights of %s E; waves shut in between: %s to %s E, which must stay for %s clocks or be fed; planes " \
+        "that rest " \
         "8.4 r apart ask a pull of %s" % (N["wedge"], N["wedge_N"], N["wedge_N2"], N["wedge_x"], N["wedge_w"],
             N["wave_E"],
                                           N["wave_E2"], N["keep"], N["far"])
@@ -440,7 +452,8 @@ def a13(mut=False):
     # leaning: the hole falls with c^2/l at the least
     slide = [math.sqrt(0.2 * v) for v in L]
     put("slope", [min(times), max(times)], "%.1f"), put("slide", slide, "%.0e")
-    return ok, "sides half alike: the planes go %s times as slowly as with like sides; leaning, the hole is a tenth of r off " \
+    return ok, "sides half alike: the planes go %s times as slowly as with like sides; leaning, the hole is a " \
+        "tenth of r off " \
         "in %s clocks, whichever way the slope runs" % (N["slope"], N["slide"])
 
 
@@ -500,7 +513,8 @@ def a15(mut=False):
     z = go(False)
     gone = z[np.argmax(z[:, 1] < 0.3), 0]
     put("held_gap", [lo, hi], "%.1f"), put("held_rim", [rl, rh], "%.0f"), put("gone", gone, "%.0f")
-    return hi - lo < 0.3 and rh - rl < 1.5 and gone < 20, "knocked and let run for 300 clocks the gap stays between %.2f and " \
+    return hi - lo < 0.3 and rh - rl < 1.5 and gone < 20, "knocked and let run for 300 clocks the gap stays " \
+        "between %.2f and " \
         "%.2f r, the rim at %.1f to %.1f r; without the wedge the halves lie together after %.0f clocks" % (lo, hi,
             rl, rh, gone)
 
@@ -530,9 +544,12 @@ def a16(mut=False):
     put("half", [q / (0.25e-6 if i == 0 else 0.25e-3) for i, q in enumerate(a02.fall)])
     ok = near(t2, math.sqrt(72), 1e-6) and near(g2, 0.471, 1e-3) and near(t1 / t2, math.sqrt(2), 1e-6) and near(g1,
         1 / 3, 1e-9)
-    return ok, "in 44 to 64 clocks each half plane falls %s to %s r, the gap by %s at the worst; starts slower than %s c do.  The " \
-        "leaving takes %s to %s clocks.  Write on one plane: %s E, %s times as long, glow %s E for %s.  A plane draws the hole " \
-        "with %s c^2/l at most.  Whole planes 1.2 r apart cut each other %s m off; a half plane alone is gone in %s of the " \
+    return ok, "in 44 to 64 clocks each half plane falls %s to %s r, the gap by %s at the worst; starts slower " \
+        "than %s c do.  The " \
+        "leaving takes %s to %s clocks.  Write on one plane: %s E, %s times as long, glow %s E for %s.  A plane " \
+        "draws the hole " \
+        "with %s c^2/l at most.  Whole planes 1.2 r apart cut each other %s m off; a half plane alone is gone in " \
+        "%s of the " \
         "leaving" % (N["pass44"], N["pass64"], N["pass_most"], N["slow"], N["leave"], N["leave2"], N["one_E"],
             N["one_t"],
                      N["one_g"], N["two_g"], N["draw"], N["cutnow"], N["half"])
@@ -551,8 +568,10 @@ def a17(mut=False):
     put("left05", left[1], "%.2f"), put("left01", left[2], "%.3f")
     ok = near(small[1], 6.2, 0.05) and small[0] > wide[0] and small[1] > wide[1] and left[3] == 0
     ok = ok and abs(bare) < 0.02 < 0.05 < few[0] < few[1]
-    return ok, "at no gap the hold is %.1f, %.1f, %.1f s c^2 a radius for lines 0.7, 1.0, 1.35 (READ 6.1 at 0.5 r); without lines %.3f, " \
-        "with 0.1 and 0.2 of them %.2f, %.2f: 0.1 will do (from 1 r on it takes 0.51 to 0.59, READ); left behind at 1.6, 0.5, 0.1, 0 r: %.2f, %.2f, %.4f, %.0f E" % (
+    return ok, "at no gap the hold is %.1f, %.1f, %.1f s c^2 a radius for lines 0.7, 1.0, 1.35 (READ 6.1 at 0.5 " \
+        "r); without lines %.3f, " \
+        "with 0.1 and 0.2 of them %.2f, %.2f: 0.1 will do (from 1 r on it takes 0.51 to 0.59, READ); left behind " \
+        "at 1.6, 0.5, 0.1, 0 r: %.2f, %.2f, %.4f, %.0f E" % (
             *small, bare, *few, *left)
 
 
@@ -582,7 +601,8 @@ def run(mut):
 
 
 # what the page says that isn't this script's: READ or from the brief, as it stands there
-READ = ("6e-22; 3e-19",)
+READ = ("6e-22; 3e-19", "3e-27; 3e-25", "3e25; 2e23", "1e24; 8e21", "2.6; 0.07",
+        "6e-23; 3e-20")
 
 
 def words():
