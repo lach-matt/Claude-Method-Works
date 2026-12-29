@@ -1,7 +1,8 @@
 /- Ends991.lean (item 991).  Lean 4, core only: three steps of the proof that use nothing on whether a way ends. -/
 namespace Ends991
 
-/-- Two parts of m each in a whole of T, with m over half of T, share something: so a ball with over half the room meets its
+/-- Two parts of m each in a whole of T, with m over half of T, share something: so a ball with over half the room
+meets its
     own image under every move that keeps the room, and no move carries it off. -/
 theorem large_parts_meet (T m both : Nat) (big : T < 2 * m) (fit : m + m ≤ T + both) : 0 < both := by omega
 
