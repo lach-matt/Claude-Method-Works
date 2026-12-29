@@ -142,8 +142,8 @@ are our own three, told by push, and one more made of the shell's depth: in/out,
 - *Half-turn waves.* Tied firmly to the four fields: 1, 8, 32, 88. **At a square crossing whose walls hold two levels
   each: 1, 8, 24, 32, 16, just the places round a crossing** (exact, v23; Lean `round_a_crossing`). Each way offers
   three: there the lowest level, or the next in two hands; here on the sheet, or off to either side. *One count, unlike
-  things.* Two levels is a choice, and beyond the 1 and the 8 all are loose once the angles aren't right. *The four
-  fields' own waves* mix with gravity: not worked.
+  things.* *[988: a mirror keeps one and trades two in both.]* Two levels is a choice, and beyond the 1 and the 8 all
+  are loose once the angles aren't right. *The four fields' own waves* mix with gravity: not worked.
 
 **3. Can "region" be told as "set of waves", with no cut of ours?** *Yes, and then it is something else.* Motion in the
 hidden ways is weight (L200). So a wave round the middle is a *kind of thing* in the middle's sky, and a set of nine is

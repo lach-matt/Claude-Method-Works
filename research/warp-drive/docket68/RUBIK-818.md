@@ -11,10 +11,11 @@ shifts"). *Reached*: by any number of turns. *Whole*: all arrangements at once (
 
 **The answer.** *The likeness is real.* The 27 regions of our own plane, turned beyond its walls, are the ordinary cube
 to the letter: 4.3e19 arrangements, 1 in 12 of all (exact, R5), *for gravity with 694; with the record's six copies
-(667) half turns only, 663,552 (Q1)*. The 81 are three such cubes: one side, our plane, the other side. **For the
-calculations: 12 numbers do for 81, and a 96th of a wave for what sits at our place, a 48th with n's plane *(Q1)*: that
-comes from the shape's 96 like ways, known since 667, and not from turning. In the whole what goes by *kind* is sharp,
-so the map of 815 stands; what goes by *name* is a mean over its kind. No amount changes.**
+(667) half turns only, 663,552 (Q1)*. The 81 are three such cubes: one side, our plane, the other side. *[988: the small
+cube, the waist and the big cube of one tesseract.]* **For the calculations: 12 numbers do for 81, and a 96th of a wave
+for what sits at our place, a 48th with n's plane *(Q1)*: that comes from the shape's 96 like ways, known since 667, and
+not from turning. In the whole what goes by *kind* is sharp, so the map of 815 stands; what goes by *name* is a mean
+over its kind. No amount changes.**
 ## 0. What goes against it, first
 1. **The bare shape can't tell its arrangements apart** (exact): each is the same shape, only names differ. *(Q, 3)* By
    686 ("its own unique combination") and 809 like regions are two. The bare shape doesn't show by what: the board's

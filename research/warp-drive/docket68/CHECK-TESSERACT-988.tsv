@@ -1,0 +1,49 @@
+kind	where	their word	my word	why	how sure; check
+claim	989; answer, 7, for M	the ripples cut matter, not gravity's room	what sorts the web is the sign of gravity's own tide along our three ways; nothing is stopped there, and the held wave isn't cut	print's own rule counts the positive own values of the tidal field	READ, astro-ph/0610280, p. 3; exact; s15
+claim	989; fields' table, gravity's own wave	it stretches one way and squeezes another; no wall	right for its swings; its pull has a tide, and that is the web's cut	the same table of second slopes	exact; s15
+claim	989; 8, 42, 42, 8 of all room	as if today	at the start; today, smoothed over 10 million light years, 14, 54, 31, 2	13.5, 53.6, 31.2, 1.7 in print	READ, astro-ph/0610280, p. 4; own count s15
+claim	989; 1:3.055:3.055:1, 6.11, 8.35	as printed	stands	own throw 3.08; four ways 4.2, 6.5 for 4.175, 6.35	computed; s15
+claim	989; a cube's 27	on the mean near a cube's grid	on the mean only; at a spot a tide has two signs, not three marks: 8 patterns	-	exact; s16
+claim	989; how the web's cuts lie	not said	two tides nought at single spots, three nowhere; no knot touches a room	1, 3 and 6 numbers have to be nought	exact, for fields that aren't special; s16
+claim	989; in empty room	not said	the three tides add up to nought, so without the mean sky taken off there is neither a room nor a knot	-	exact; Lean no_room_and_no_knot_in_empty_room; s15
+claim	988; places and pieces, one to one	81 = 81 at any angles	stands	Moebius numbers added up, no room looked for	exact; s01
+claim	988; borders	216; 80, 27, 11, 9, 15; 544 pairs turned round	stands	-	exact; s02, s18
+claim	988; read inside out	the reading	an order, right; the natural reading is a box round us whose piece crosses each place at one spot	-	exact; s02; Lean crosses_at_one_spot
+claim	988; sheets with some width	thickness does no harm	and more: our own place then is the tesseract, each other place touches it along its own piece only	-	exact; s02; Lean starts_on_its_piece
+claim	988; width on record	-	walls 0.4 to 0.8 of their reach a side; our plane 5e3 to 1e7 wall reaches	-	READ in the record, NEIGHBOURS-788, 0
+claim	988; the partner	8 corners, 16 sides; any angles	stands; keeps the order, nothing turned round; we are no piece of it, only its middle; round us and n one body, not two partners	-	exact; s03; Lean partner_keeps_order
+verdict	988; tesseract or partner	the map a tesseract, round us the partner	the tesseract as a box round us is the truer picture of the map, the partner of how gravity thins out	neighbours and corridor want the first, strength of gravity the second	my judgement on exact facts
+claim	988; what breaks the pattern	four on a line 51; a fifth through ours 181	51 or 39; 117, 153 or 181	as the fifth leans along two, three, four ways	exact; s01
+claim	988; next plane that leans	171 to 211	stands: 171, 195, 211	-	exact; s01
+claim	988; bent sheets	any two cross once: deduced	not enough: three places where all four meet, 20 open rooms for 16	x = 0, y = 0, w = 0, x + y + z^3 - z = 0	exact; s04; Lean pairs_once_four_thrice
+claim	988; bent sheets that are safe	-	none leans anywhere more than 26.5 degrees off its straight course (square crossing)	slopes under a half make the four heights one to one with the spots	exact, by hand; tried in s04
+claim	988; the corridor	two steps, through the shared cube	right for the next plane down the depth; else one place between, the shared piece: 2, 4, 6, 8 steps by sheets	-	exact; s05
+claim	988; an n with no plane of its own	not said	it lies in the cube's region: one step	851; 0.35 l down for half our gravity	exact; READ, BULKMAP-815, 5
+claim	988; tesseract or smooth turn, not both	exact	whole for thin sheets; three sheets do it	turns left 6, 3, 1, 0, 0	exact; s06; Lean three_sheets_stop_turns
+claim	988; the same, for fields	-	973's round middle has all six turns and four fields that cross; which four is a name	-	exact; s07; READ, NUCLEUS-973, 7
+claim	988; like thick walls near the middle	-	round to 3 in 100 at half a thickness	-	computed; s07
+claim	988; the nest, shells	0.69 of a reach thick	at a cube's middle, straight out; 0.22 at a corner; flat sky	-	exact; s08
+claim	988; the nest, what lies outside	only 2.9/S^2	at most that, near only far out: 54, 27, 11, 2.3 in 100 at 1, 2, 4, 10 reaches	-	exact; s08
+claim	988; the nest under our sky	not said	a foot 82; 73 l down after some 118; 104 doublings	-	estimate; s09; READ, CLOSED-956, 0
+claim	988; the nest with 959, 991	991 not named	agrees: no last shell inside; what falls runs through all to the bulk itself in 3.5e-18; 5.6e-14 s	-	READ, ENDS-991, 3
+claim	988; one top	each block has one	stands	TOPS-953	record
+claim	988; the whole number over the rooms	mean over sixteen rooms, new	true; 973's product multiplied out; more: if each field turns every room tells the number	-	exact; s10; Lean every_room_tells
+claim	988; the same with our plane's field closed	said in 6 only	far off the rooms cancel	660	exact; s10
+claim	990; sixteen waves, 81 lobes, names	1s; 2s 2p; 3p 3d; 4d 4f; 5f xyz	stands	each alone in its shell with its mirrors	exact; s11; Lean alone_in_its_shell
+claim	990; lobes nest as pieces	alike	on the round skin only; by place and push each shell has its own round cut: 2, 6, 12, 20 Bohr; 1/2 to 1/5	4 Bohr: inside for 3p, outside for 2s	exact; s12
+claim	990; how full	inside 5, 11, 15, 18; slower 84, 79, 76, 74	near goes with fast: 16, 21, 24, 26	2s: 1/2 - 16/15 pi	computed; s13
+claim	990; one thing by law, yes	one algebra	gravity's tide leaves a bare atom all sixteen, with the flat cuts on its own planes	even along its own three ways	exact to first order, no spin; s11
+claim	990; one law of cuts	a sign for each way	what turns its sign in a mirror is nought on it	-	exact
+claim	988, 989; four fields begun by chance	-	they have to cross at spots, each with 81 places and a whole number, as many plus as minus	premise: four such fields	by hand
+claim	990; by amount	no direction of the sky reaches it	a knot's tide in 5f 2e-82 J, 5e54 times under the wave's own blur	-	estimate; s17
+claim	990; one thing by law, no	-	one wave cut four times, a nudge leaves 9 of 16 lobes; four fields cut once each, no nudge undoes it	in two ways 3 of 4, as their 70 degrees	exact; s14
+claim	989; walls, magnetic lines, waves, oldest light, electron	0.93 MeV; 4.4 nG; 0.036; 1,091; 1e-18	as printed	opened at the source	READ
+claim	3; share down to pace 1/F	x^4 (5 - 4x): 2.8, 19, 50	stands	-	exact; s18
+claim	4; likenesses and kinds	384, 96, 48, 32, 16, 8; 5, 8, 12, 12, 16, 24	stands	-	exact; s18
+drawing	tesseract_988.json	81 marks, 32 edges, partner, n's tesseract	n's tesseract is a note only; by the note's turn 0 we, the shared cube and n fall on one spot	eye 4.6, turn 24, yaw 0, pitch 19: least gap 0.114 of 135 marks	computed; s18
+drawing	what would mislead	not to scale, the eye goes round	sizes turned round; outer cube as an edge; n's side drawn out; 5f xyz ties a wall to left	-	my judgement
+verdict	989 (a)	holds	on the mean only	two signs, three marks	exact; s16
+verdict	990 (g)	they don't	by amount; by law gravity's tide reaches the atom	-	2
+verdict	no row moves	right	right; no row speaks of the tesseract, the web or cuts of our own ways	looked through WARPTHEOREM.md	deduced
+proposal	NUCLEUS-973.md	a mirror keeps one and trades two in both	carry	-	-
+proposal	RUBIK-818.md	... of one tesseract, read inside out	carry without the last three words	-	-

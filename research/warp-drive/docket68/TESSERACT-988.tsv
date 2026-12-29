@@ -1,0 +1,81 @@
+claim	value	how sure	derived, count or chance	whose	check
+places of four crossing sheets and pieces of a tesseract match one to one	81 = 81; 1, 8, 24, 32, 16	exact	derived, from four sheets that cross	board's count, own proof	t01; Lean eighty_one
+who lies at whose edge is turned round, nothing else changes	544 pairs	exact	derived	own	t01; Lean bulk_edges, piece_edges, inside_out
+we lie at the edge of every place	80	exact	derived	BULKMAP-815, done again	t02; Lean we_touch_all
+borders of one step	216	exact	count	own	t02
+steps between two places are the sum of the differences of their marks	0 to 8; from us 1, 8, 24, 32, 16; from a room 1, 4, 10, 16, 19, 16, 10, 4, 1	exact	derived	own	t02; Lean no_shorter, one_nearer
+how many others a place touches, by steps from us	80, 27, 11, 9, 15	exact	count	own	t02
+the pattern holds at any angles if each sheet has a way of its own	12 crooked crossings, all 81 filled	exact for flat sheets; deduced for bent ones	derived	own	t01; Lean any_angles
+four sheets through one line	51 places	exact	count	own	t03
+a fifth sheet through our place	181 places	exact	count	own	t03
+a next plane that leans, in one way; in all three	171; 211 in place of 135	exact	count	own	t03
+slant asks for unlike energies of the bulk from corner to corner	–	READ in the record	–	CHECK-CLOUD-972, 2	–
+position n's plane: two tesseracts that share one cube	135 = 81 + 81 - 27	exact	derived	own reading of 815's 135	t04; Lean two_share_a_cube
+the corridor's way: our inside, the shared cube, n's inside	2 steps	exact as a pattern	derived	own	t04
+the 80 neighbours of 788, by the piece they share with ours	8 cubes, 24 squares, 32 edges, 16 corners	exact	derived	788's count, own reading	t04
+2,401 places of 3 + 9 sheets are the pieces of a block of 81 tesseracts	7^4	exact	derived	own	t04
+an endless grid, pieces for each tesseract	1, 4, 6, 4, 1: 16	exact	count	815, 3, done again	t04
+print's bulk as a crystal with a world at each vertex	"our world could reside at any one of the vertices"	READ	–	hep-th/9912125, p. 6	--words
+drawn with the depth as in/out the tesseract sorts 815's eight kinds	1; 2, 6; 12, 12; 24, 8; 16	exact	derived	own	t05
+the drawing's in/out says which side, M's says how far	–	deduced, from 959	–	own	–
+a quarter turn of in/out with a wall's way is no likeness of the bulk	reach 2.2e16 to 5.3e19 to one; pull 4e-40 to 2e-33 in place of 1/4	exact, on 815's lengths	derived	own	t07; Lean swap_needs_one_reach
+smooth turns of the hidden ways left with four sheets	0; round 6; two ways round 1	exact	derived	own; CHECK-STAND36-983, 2 has the list	t07
+a box of a sky that grows by dark energy alone: equal times, equal factors	–	exact	derived	INOUT-980 has it	t08
+no push makes a second into a metre	t^2 - x^2 = 1 has no t = 0	exact	derived	known	t08; Lean no_push_turns_time
+likenesses with time as one of the four ways	96 = 48 x 2	exact	count	own	t08
+places of one gravity are the partner, at any angles and pushes	8 corners, 24 edges, 32 faces, 16 sides	exact for thin straight sheets	derived	CHECK-MAP-815, POINTS36-983 for right angles; any angles own	t09
+the partner's volume against its tesseract's	2/3 of 16: 1/24	exact	count	known	t09
+share of gravity's wave down to pace 1/F	x^4 (5 - 4x), x = 1 - 1/F: 0.0282, 0.1875, 0.4951	exact	derived	closed form own; the three values in 815	t10
+share within a tesseract of one reach each way	137/300 = 0.4567	exact	derived	own	t10
+where most of the wave lies, step for step	gravity 1/4 of ours	exact	derived	own	t10
+the wave for one and the same angle toward cube, square, edge, corner	1, 1/4, 1/9, 1/16; 7.40 and 0.46 times the mean	exact, right angles, own reaches	derived; its likeness to hydrogen's 1/n^2: chance	own	t11
+likenesses and kinds: bare; walls alike; with n; two walls; none; none with n	384, 5; 96, 8; 48, 12; 32, 12; 16, 16; 8, 24	exact	count	96 and 48 on record; rest own	t06
+places that a likeness keeps	mirror 27, trade of two walls 27, quarter turn 9, three walls round 9, four mirrors 1	exact	count	own	t06
+half-turn waves at a square crossing of walls with two levels	1, 8, 24, 32, 16; squares of the levels 0, 3, 6, 9, 12, loose from 4 on	computed	a count, on a choice	NUCLEUS-973, done again	t12
+a sheet's mirror keeps the lowest level and trades the next two	–	exact; computed on a grid	derived	own	t12; Lean one_and_a_pair
+walls with three levels	5^4 = 625	exact	count	own	t12
+a joined tesseract	1, 4, 6, 4, 1 pieces; its whole number nought	exact	count	973 has the number	t13
+no sheet that pushes outward fits on a joined tesseract	kinks add up to nought, so level	exact, hidden ways flat to light, nothing below nought	derived	own; CLOSED-956 has the like	t13; Lean closed_way_is_level
+a joined tesseract holds gravity and keeps 14 moves	14	READ in the record	–	CHECK-STAND36-983, 2	–
+tesseract in tesseract: closed outward, endless inward	outside half-width S 2.8819/S^2 of the wave; 0.693 reach a doubling	exact, flat sky	derived	own reading of 959's shape	t14
+one top in a block of tesseracts whose sheets push outward	300 blocks of 1 to 625	exact by TOPS-953; tried	derived	own trial	t15
+a cube of all eight ways	1, 16, 112, 448, 1120, 1792, 1792, 1024, 256 = 6,561	exact	count	own	t16; Lean eight_ways
+of M's four axes of 979 one is cut by a sheet	3 pieces, not 81	exact in 638	derived	own	–
+a sky that is a joined cube	largest ball inside over 0.97 of the way to the oldest light	READ	–	1502.01593, p. 1	--words
+the form of a product is the product of the forms	–	READ	–	1703.04541, p. 10	t17
+the form in the middle is 24 times the partner's volume	16; tried at 20 other spots	exact	derived	print's law, 1703.04541, p. 73; own case	t17
+what the form leaves at the sixteen corners	8 plus, 8 minus, in sum nought	exact	derived; the sign is the room's hand	own	t17
+a room's hand is told by all four sides, by no three; the paper's 90 of 255 comes back	–	exact	derived	own, after the paper's third check	t18; Lean hand_takes_four
+the middle's whole number is the mean over the rooms of hand times the four fields' sign	256 cases: 240 nought, 8 plus, 8 minus; 12 crooked crossings	exact	derived	own	t19; Lean rooms_give_the_number
+unlike axes multiplied are a wave of the round four-space, in shell k + 1	C(4, k) = 1, 4, 6, 4, 1	exact	derived	board's lead, own proof; AXES36-983, 4 has the shells as products	t27; Lean four_axes_are_a_wave, twice_bends
+the sixteen by name	1s; 2s 2p x y z; 3p x y z 3d xy xz yz; 4d xy xz yz 4f xyz; 5f xyz	exact	derived	own	t26
+their lobes	1, 8, 24, 32, 16	exact	derived	board's count	t28
+lobes nest as pieces do; the places with s at their edge fill the lobe of s	6,561 pairs	exact	derived	own	t28; Lean lobe_edges, lobe_is_what_lies_round
+the round cut by push	at the shell's own push, 1/n	exact	derived	known	t26
+the round cut by place	n(n - 1) Bohr radii: 2, 6, 12, 20	exact	derived	own	t26
+share inside the round cut by place; slower than the shell's push	0.053, 0.111, 0.153, 0.184; 0.840, 0.791, 0.759, 0.735	computed	–	own	t26
+turned copies of the cut wave fill each shell	1, 4, 9, 16, 25	exact, one trial in whole numbers a shell	derived	own	t27; Lean three_s for 3s
+no shell past the fifth has a wave cut once along square axes only	four axes, four cuts	exact	derived	own	t27
+near the middle the four fields multiplied are the four ways multiplied	the wave of 5f xyz	exact, lowest order	derived; that both have four ways: chance	board's lead	–
+our plane's field is closed, so its sign holds only near the sheet	–	on 660, READ in NUCLEUS-973, 2	–	own reading	–
+a field's own waves held across its sheet, gravity left out	closed: one, no cut; two places of rest: one with none, one cut once	computed	derived	own; 973's "owed" in part	t29
+a wave cut along two sheets at 90 and at 70 degrees	4 lobes; 3	computed, two ways, one example	derived	own	t29
+how firm four like walls must be to hold a wave cut along 1, 2, 3, 4 ways below all loose ones (the wall's level number)	1, 3.42, 5.45, 7.47	exact	derived	own	t29
+the first ripples are a field of chance	-0.9 +- 5.1	READ	–	1905.05697, p. 1	--words
+how high the first ripples are	ln(10^10 A) = 3.044 +- 0.014: 4.6e-5	READ	–	1807.06209, p. 15	--words
+rooms, sheets, threads, knots, share of all room	0.0797, 0.4203, 0.4203, 0.0797	READ, and own sum	derived from a field of chance	astro-ph/0610280, p. 3, 4	t20
+knots, threads, sheets, rooms as special places of such a field	1 : 3.055 : 3.055 : 1; own count 3.04	READ, and own count	derived; near a cube's 1 : 3 : 3 : 1 by chance	1803.11477, p. 3, 7, 10	t20
+the same in four ways, threads a knot	8.35, a tesseract's grid 8	READ	–	1803.11477, p. 23	--words
+even to 1 in 100 past	71 to 81 Mpc/h, some 350 million light years	READ	–	1205.6812, p. 1	--words
+a matter sheet draws, a field's wall pushes, for one energy	+1; -1	exact, weak pull	derived	known	t21; Lean draws_and_pushes
+one number nought: a sheet; two: a thread; an arrow: a spot	–	exact	derived	known	t22
+a wall of the heavy field across our sky	8.5e18 times too heavy at the least	estimate, strength one; limit READ	–	1505.03673, p. 1; 1.9 TeV from the record	t23
+gravity's first waves	under 0.036 of the ripples' power	READ	–	2110.00483, p. 1	--words
+magnetic lines in our sky	under 4.4 nG	READ	–	1502.01594, p. 1	--words
+the oldest light as a cut in time	1 + 1089.92 +- 0.25 times smaller	READ	–	1807.06209, p. 16	--words
+where our plane stood then	6.995 reaches farther in: 4.7 nm; 74 um	exact on an even bend	derived	own	t24
+what matter adds to our plane's push	web 2e-69; 6e-61; neutron star 7e-28; 2e-19	estimate, one wide way	–	own	t25
+clocks in a great knot	3e-5 slower	estimate, 1e15 suns within 1.5 Mpc	–	own	t25
+an electron's wave turned against the sky	its energy alike to 1e-18	READ	–	1412.2194, p. 2	--words
+primordial fields as the tie between tesseract and atom	not shown; the web's cuts are matter's	deduced	–	own	–
+the drawing	81 marks, 32 edges, 24 squares, 8 cubes, 216 steps; nearest two marks 0.11 of a half-width	exact	–	own	t30
