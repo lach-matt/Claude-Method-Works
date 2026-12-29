@@ -208,7 +208,7 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 883 to 929 (the other hand, ℓ from all sides, the 36 as the method, the law across, a bulk
+**Where it stands, at items 883 to 930 (the other hand, ℓ from all sides, the 36 as the method, the law across, a bulk
 that is never at rest, and time).**
 - **The neutrino's other hand and the count's light (884, 885, 888).** Nothing measured ends either, and nothing asks
   for them. A light of matter less its opposites needs the hand (exact, families alike). The cypher program can't say
@@ -244,12 +244,15 @@ that is never at rest, and time).**
 - **What has the sixteen pairs (906, 908).** One quantum that would run at light's pace in ten flat directions, and
   nothing seen is that. The sixteen are the letters the bulk is written in. The light with three marks isn't the light
   of 823 (`DEFINE16-906.md`, `BULK16-908.md`, `LIGHT3-908.md` and their checks).
-- **The bulk is never at rest (908, 909, 916, 921 to 923).** Your ruling, and now a law with its conditions. Measured:
-  our sky grows in it and gravity's waves run through it. By Einstein's law no bulk can lie at rest while anything
-  that weighs fills our flat, even sky (exact). If his law holds every single time, which isn't measured, the bulk is
-  many shapes at once. A patch may rest a while. "No rest while there is energy" holds for every shape only if the
-  energy also draws together, thins out nowhere and every moment settles what comes (`LAW-NEVER-REST-909.md`,
-  `HISLAW-916.md`, `RESTLAW-921.md`, `CHECK-LAW-909.md`, `CHECK-HISLAW-916.md`, `CHECK-REST-921.md`).
+- **The bulk is never at rest (908, 909, 916, 921 to 923, 930).** Your ruling, and now a law, in the words you
+  approved at 930: "By Einstein's law no bulk can lie at rest while anything that weighs fills our flat, even sky"
+  (exact). It asks that his law holds in eight directions, at least on the mean; that our sky is a part of the bulk;
+  that the depth fades or ends at a hole's edge; that nothing there weighs less than nought; and a whole that turns
+  doesn't count as at rest. Measured beside it: our sky grows in the bulk and gravity's waves run through it. If his
+  law holds every single time, which isn't measured, the bulk is many shapes at once. A patch may rest a while. "No
+  rest while there is energy" holds for every shape only if the energy also draws together, thins out nowhere and
+  every moment settles what comes (`LAW-NEVER-REST-909.md`, `HISLAW-916.md`, `RESTLAW-921.md`, `CHECK-LAW-909.md`,
+  `CHECK-HISLAW-916.md`, `CHECK-REST-921.md`).
 - **Is gravity quantum, and ℓ with it (910 to 913)?** Not measured. Two main ways out are left if it isn't. Read off
   the bulk's shape, ℓ is quantum just when gravity is (proved). What sets ℓ has the same verdict, by the law of 729
   only; our own ℓ keeps its value. By that law our plane would shed a light wall soon, so any such wall weighs over
