@@ -42,8 +42,8 @@ theorem all_kept (K K' u u' w w' : Int) (h : K = u + 3 * w) (h' : K' = u' + 3 * 
     : u' = u := by omega
 
 /-- a wall that slips while l stays and the sky stays flat needs a pull that changes. -/
-theorem a_slip_needs_another_pull (K K' u w w' : Int) (h : K = u + 3 * w) (h' : K' = u + 3 * w') (hs : w' ≠ w)
-    : K' ≠ K := by omega
+theorem a_slip_needs_another_pull (K K' u w w' : Int) (h : K = u + 3 * w) (h' : K' = u + 3 * w')
+    (hs : w' ≠ w) : K' ≠ K := by omega
 
 /-- in one bulk: the longer the Planck length, the shorter l, wherever, whenever or however near the two are read. -/
 theorem opposite (q l q' l' T : Nat) (h : q * l = T) (h' : q' * l' = T) (hq : q < q') (hl : 0 < l) : l' < l := by
