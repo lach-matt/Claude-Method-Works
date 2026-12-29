@@ -1,11 +1,11 @@
-row	now	proposed	why
-B8	the bulk's law is taken to be Einstein's, the shape of space alone in its plainest form	the bulk's law is taken to be Einstein's, the shape of space alone in its plainest form, before quanta	quanta of anything in eight directions ask for new terms (hep-th/0212160); M's 753: "So far, not quite"
-B5a	each meets B5'a's condition by itself	each meets B5'a's condition by itself, before quanta	quantum fields don't keep null energy at every point (gr-qc/0209036)
-B5pu	and meets B5'a's condition	and meets B5'a's condition, before quanta	the same
-B5px	position 2's matter meets B5'a's condition	position 2's matter meets B5'a's condition, before quanta	the same
-Z3a	NEC never violated away from the corridor, through today	before quanta, NEC never violated away from the corridor, through today	the same; touches M's 117, "An NEC is never violated"
-Z3c	the plane's dark energy has w >= -1 at every epoch the theory controls	before quanta, the plane's dark energy has w >= -1 at every epoch the theory controls	the same (gr-qc/0406098)
-clause (Z)	Null energy never violated outside the bounce	Before quanta, null energy never violated outside the bounce	the same
-MB, ground	how light fades off our plane (675, which only the amounts need, 962)	how light fades off our plane (675, which the amounts and "no most" need, 968)	a filling with a reach of its own has a most (FIND-968-F.md, CHECK-968-FK.md)
-Z1q, ground	the bulk's law Einstein's exactly (C9, 332)	the bulk's law taken to be Einstein's (B8)	as B8 since 967
-B6, ground	Einstein's law the bulk's exactly (C9)	the bulk's law taken to be Einstein's (B8)	as B8 since 967
+row	now	proposed	why	carried
+B8	the bulk's law is taken to be Einstein's, the shape of space alone in its plainest form	the bulk's law is taken to be Einstein's, the shape of space alone in its plainest form, before quanta	quanta of anything in eight directions ask for new terms (hep-th/0212160); M's 753: "So far, not quite"	at 970, M: "yes"
+B5a	each meets B5'a's condition by itself	each meets B5'a's condition by itself, before quanta	quantum fields don't keep null energy at every point (gr-qc/0209036)	at 970, M: "yes"
+B5pu	and meets B5'a's condition	and meets B5'a's condition, before quanta	the same	at 970, M: "yes"
+B5px	position 2's matter meets B5'a's condition	position 2's matter meets B5'a's condition, before quanta	the same	at 970, M: "yes"
+Z3a	NEC never violated away from the corridor, through today	before quanta, NEC never violated away from the corridor, through today	the same; touches M's 117, "An NEC is never violated"	at 970, M: "yes"
+Z3c	the plane's dark energy has w >= -1 at every epoch the theory controls	before quanta, the plane's dark energy has w >= -1 at every epoch the theory controls	the same (gr-qc/0406098)	at 970, M: "yes"
+clause (Z)	Null energy never violated outside the bounce	Before quanta, null energy never violated outside the bounce	the same	at 970, M: "yes"
+MB, ground	how light fades off our plane (675, which only the amounts need, 962)	how light fades off our plane (675, which the amounts and "no most" need, 968)	a filling with a reach of its own has a most (FIND-968-F.md, CHECK-968-FK.md)	at 970, M: "yes"
+Z1q, ground	the bulk's law Einstein's exactly (C9, 332)	the bulk's law taken to be Einstein's (B8)	as B8 since 967	at 970, M: "yes"
+B6, ground	Einstein's law the bulk's exactly (C9)	the bulk's law taken to be Einstein's (B8)	as B8 since 967	at 970, M: "yes"

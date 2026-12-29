@@ -71,7 +71,8 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  faces' colours the README's direction of travel, our face always black and position 2's always white
                  (726); that position 2's face lasts so long is RL's, theorized, and with empty space outside it lasts
                  35.8 clocks (620);
-  (Z) NULL ENERGY NEVER VIOLATED OUTSIDE THE BOUNCE (967)   net along each light ray (183): every classical ray
+  (Z) BEFORE QUANTA, NULL ENERGY NEVER VIOLATED OUTSIDE THE BOUNCE (967, 970)   net along each light ray (183): every
+                 classical ray
                  keeps it -- the passage's
                  classical segments are Ricci-flat, the README's null energy non-negative, and our face's own Hawking
                  influx, outside the quantum region, is paired on the same rays by the inflow during the write and by
@@ -82,8 +83,9 @@ FACE2: face2_release).  M's definitions -- R0, R1, R2, R6, RECON, B6' -- stand a
                  (Z3q, 318; corrected at 726); on the plane's cosmology it bounds every component's true
                  w and the whole's dH/dt <= 0, which DESI DR2's preferred backgrounds keep, by components that each
                  keep null energy (Z3d) (542);
-  (B) BULK       the bulk's law is taken to be Einstein's, the shape of space alone in its plainest form (752,
-                 967), the Gauss-Bonnet coupling zero (C9 verified, 332, under one light cone in the bulk too, 328,
+  (B) BULK       the bulk's law is taken to be Einstein's, the shape of space alone in its plainest form,
+                 before quanta (752, 967, 970), the Gauss-Bonnet coupling zero (C9 verified, 332, under one light cone
+                 in the bulk too, 328,
                  which since 755 M keeps for the README), relativity holding for everything that can exist (324); no
                  bulk is ever empty (320); position n's plane its own, which need not lie on ours (684; 275 taken back;
                  the clause read "our plane and position 2's coincide everywhere" until 701); the energy positive where
@@ -3227,6 +3229,35 @@ for c, n, s_, t in LEMMAS_NOW:
     _rows_967.append((c, n, s_, t))
 LEMMAS_NOW = _rows_967
 for _k, (_o, _w) in GROUND_967.items():
+    assert CURRENT_BASIS[_k].count(_o) == 1, _k
+    CURRENT_BASIS[_k] = CURRENT_BASIS[_k].replace(_o, _w)
+# [Item 970] M: "yes" to "before quanta" in six rows and the sentence on null energy, and to three grounds brought into
+# line (PROPOSALS-968.tsv).  Quantum fields don't keep null energy at every point, and quanta add terms to the law of
+# the bulk.  It touches M's 117.  No status moves.
+WORDS_970 = {
+    "B8": ("the shape of space alone in its plainest form:", "the shape of space alone in its plainest form, before "
+           "quanta:"),
+    "B5a": ("each meets B5'a's condition by itself", "each meets B5'a's condition by itself, before quanta"),
+    "B5pu": ("and meets B5'a's condition", "and meets B5'a's condition, before quanta"),
+    "B5px": ("position 2's matter meets B5'a's condition", "position 2's matter meets B5'a's condition, before quanta"),
+    "Z3a": ("NEC never violated away from the corridor", "before quanta, NEC never violated away from the corridor"),
+    "Z3c": ("the plane's dark energy has w >= -1", "before quanta, the plane's dark energy has w >= -1"),
+}
+GROUND_970 = {
+    "MB": ("which only the amounts need, 962", "which the amounts and \"no most\" need, 968"),
+    "Z1q": ("the bulk's law Einstein's exactly (C9, 332)", "the bulk's law taken to be Einstein's (B8)"),
+    "B6": ("Einstein's law the bulk's exactly (C9)", "the bulk's law taken to be Einstein's (B8)"),
+}
+_rows_970 = []
+for c, n, s_, t in LEMMAS_NOW:
+    k = n.split()[0]
+    if k in WORDS_970:
+        old, new = WORDS_970[k]
+        assert n.count(old) == 1, k
+        n, t = n.replace(old, new), t + "  [Item 970] M: 'yes.'  The words before: '%s'" % old
+    _rows_970.append((c, n, s_, t))
+LEMMAS_NOW = _rows_970
+for _k, (_o, _w) in GROUND_970.items():
     assert CURRENT_BASIS[_k].count(_o) == 1, _k
     CURRENT_BASIS[_k] = CURRENT_BASIS[_k].replace(_o, _w)
 # [item 356] G1, G3 and H2tu rest at the large end on C3 (verified), not on the record's M1; B7 on M's rulings

@@ -204,7 +204,7 @@
    "row": "H2",
    "clause": "H",
    "status_now": "PROVED on QB",
-   "needs": "270's one null surface on the one-way object; equal mass of the two faces from the bounce",
+   "needs": "270's one-way object, its two faces mirrored across the bounce (727); their equal mass from the bounce",
    "rulings": [
     {
      "item": 270,

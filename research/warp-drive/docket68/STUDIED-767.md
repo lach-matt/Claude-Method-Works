@@ -3,7 +3,7 @@
 *[Item 767, 2026-12-27. A helper's page, written from the record. No second reader yet. The rulings then ran to 768.
 Later that day the work of 769 to 774 was added: seven rows, and three rows put right. Since then the nearest shape is
 the neck of `LACK-769.md`, a coin whose two sides are joined by our own plane. Item 789: that
-tunnel is the coin seen from the side, and the coin's old sums cut the bulk. Items 784 to 969 are worked in.
+tunnel is the coin seen from the side, and the coin's old sums cut the bulk. Items 784 to 971 are worked in.
 Since 830 the nearest shape is one hole that both planes run into, and it is the README itself.]*
 
 M, 767: "readers will want to understand why it is no longer being used. The same goes for other objects".
