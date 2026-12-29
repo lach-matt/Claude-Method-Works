@@ -99,7 +99,7 @@ def g10(T):
         new, old = flat(w["new"]).replace("|", "/"), flat(w["old"]).replace("|", "/"); p = P[w["page"]].replace("|", "/")
         bad += [w["page"] + ": " + old[:60]] * (new not in p or (old not in new and old in p))
     T["bad"] = bad
-    return not bad and len(T["words"]) == 69
+    return not bad and len(T["words"]) == 91
 
 
 def g11(T):

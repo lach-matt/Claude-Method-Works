@@ -1,0 +1,116 @@
+what	value	pair	exact, computed, estimate, READ or record	source
+README, bits	2.5e+28	both	record	COMMON; a body's
+law: (S/S_h)^4 = k g clocks / S_h, k on our plane in a bulk	0.1778	both	exact	r01: 8/45, own derivation; F's K3
+the same with no bulk, four directions	0.08889	none	exact	r01: 4/45
+lanes: S^2 = n clocks S_h / 4	0.25	both	exact	r01; EDGE-850 e2
+a flash whose aperture is its own hole's face: time over full-aperture time	2.37	both	exact	r02; Lean grown_factor_plane
+the same with no bulk	4.63	none	exact	r02; Lean grown_factor_four
+the same for the bulk's own waves	3.574	both	exact	r02
+the same on lanes that go as the face	2	both	exact	r02
+clocks times kinds to bring N bits into room N^(4/3), any N	9.242	both	exact	r03: 40 ln2 / 3; Lean roomy_any_size
+in and out as light, clocks	4.621	both	exact	r03
+in and out with all 106.75 kinds, clocks	0.08658	both	exact	r03
+fixed size: clocks per bit to leave, all kinds	0.08658	both	exact	r03; F's 0.036 times 64/27
+largest README that a hole of its own size lets out in time, bits	46.03	both	computed	r03; Lean fixed_size_fails: 84 at the most
+room, bits	7.31e+37	both	exact	N^(4/3)
+width over the README's own hole	1430	both	exact	r05
+energy over E	2.045e+06	both	exact	r05
+face, clocks	87.34	both	computed	r04: ln(180 ln2 N_h / g), round waves; RELEASE-PROOF part 1
+e-folds of a face that shrinks, over the clocks: last in first out	1.6	both	exact	r04; Lean efolds_shrinking
+the same, first in first out	2.243	both	exact	r04: (4/3) B(4/3, 1/2)
+spare, face over e-folds used, light	8.425	both	computed	r04
+spare, all kinds	449.7	both	computed	r04
+least room, light, e-folds 1.0 a clock, bits	2.755e+37	both	computed	r04; exponent 1.3184
+least room, light, e-folds 1.6 a clock, bits	3.22e+37	both	computed	r04; exponent 1.3208
+least room, light, e-folds 2.243 a clock, bits	3.602e+37	both	computed	r04; exponent 1.3225
+least room, all kinds, e-folds 1.0 a clock, bits	7.354e+36	both	computed	r04; exponent 1.2982
+least room, all kinds, e-folds 1.6 a clock, bits	8.596e+36	both	computed	r04; exponent 1.3006
+least room, all kinds, e-folds 2.243 a clock, bits	9.617e+36	both	computed	r04; exponent 1.3023
+radius, small pair, m	1.214e-14	small	computed	r05
+radius over l, small pair	1.82e-05	small	computed	r05
+energy, small pair, J	3.15e+25	small	computed	r05
+weight, small pair, kg	3.505e+08	small	computed	r05
+one clock, small pair, s	4.049e-23	small	computed	r05
+in as light, small pair, s	1.871e-22	small	computed	r05
+hole's warmth, small pair, eV	2.587e+06	small	computed	r05
+flash's warmth, small pair, eV	1.513e+16	small	computed	r05: 4E/3S
+one grain of the flash, small pair, eV	3.065e+16	small	computed	r05
+grain over the hardest light seen (1.4e15 eV), small pair	21.89	small	estimate	r05
+flash's wave, small pair, m	2.905e-23	small	computed	r05
+flash's power, small pair, W	1.684e+47	small	computed	r05
+megatons, small pair	7.529e+09	small	computed	r05
+years of all the sunlight on the Earth, small pair	5.737	small	computed	r05
+seconds of the Sun's whole light, small pair	0.0823	small	computed	r05
+glow in a hundred clocks, small pair, eV	4.635e+07	small	computed	r08
+what may wait at the face unharmed, small pair, J	2.78e+20	small	computed	r08: 0.28 E e^-efolds; the 0.28 record
+one grain of 1 eV ends the face after, small pair, clocks	100.7	small	computed	r08
+grains of the sky's old light that meet the face, small pair	8.07e-31	small	estimate	r08
+unheld, unlike sides: clocks to fall its own radius, small pair	663	small	computed	r08: (8 l / r)^.5; SHARED-671
+part of its radius moved meanwhile, small pair	0.0002444	small	computed	r08
+field in the flash over the field that makes pairs, small pair	9.889e+19	small	estimate	r09
+2405.02389's loss over the flash's power, small pair	1.326e+16	small	computed	r09: its eq. 5, READ
+pairs possible from, small pair, m	0.001456	small	estimate	r09
+flash dark to itself from, small pair, m	3.786e-09	small	estimate	r09
+depth at two radii, small pair	1.56e+05	small	estimate	r09
+meetings at up to, small pair, GeV	6.13e+07	small	estimate	r09
+the same over the highest tested (1.36e4 GeV), small pair	4507	small	estimate	r09
+energy of a flash clear to itself, small pair, J	1.696e+27	small	estimate	r09
+on lines alone, roomier hole, clocks, small pair	1220 to 2319	small	computed	r11; lines from EDGE-850
+on lines, the README's own hole, clocks, small pair	4.104e+18 to 7.798e+18	small	computed	r11; EDGE-850 has the same
+radius, large pair, m	3.053e-13	large	computed	r05
+radius over l, large pair	2.878e-08	large	computed	r05
+energy, large pair, J	1.253e+24	large	computed	r05
+weight, large pair, kg	1.394e+07	large	computed	r05
+one clock, large pair, s	1.018e-21	large	computed	r05
+in as light, large pair, s	4.706e-21	large	computed	r05
+hole's warmth, large pair, eV	1.029e+05	large	computed	r05
+flash's warmth, large pair, eV	6.016e+14	large	computed	r05: 4E/3S
+one grain of the flash, large pair, eV	1.219e+15	large	computed	r05
+grain over the hardest light seen (1.4e15 eV), large pair	0.8705	large	estimate	r05
+flash's wave, large pair, m	7.305e-22	large	computed	r05
+flash's power, large pair, W	2.662e+44	large	computed	r05
+megatons, large pair	2.994e+08	large	computed	r05
+years of all the sunlight on the Earth, large pair	0.2281	large	computed	r05
+seconds of the Sun's whole light, large pair	0.003273	large	computed	r05
+glow in a hundred clocks, large pair, eV	1.243e+06	large	computed	r08
+what may wait at the face unharmed, large pair, J	1.106e+19	large	computed	r08: 0.28 E e^-efolds; the 0.28 record
+one grain of 1 eV ends the face after, large pair, clocks	97.49	large	computed	r08
+grains of the sky's old light that meet the face, large pair	1.283e-26	large	estimate	r08
+unheld, unlike sides: clocks to fall its own radius, large pair	1.667e+04	large	computed	r08: (8 l / r)^.5; SHARED-671
+part of its radius moved meanwhile, large pair	3.865e-07	large	computed	r08
+field in the flash over the field that makes pairs, large pair	1.564e+17	large	estimate	r09
+2405.02389's loss over the flash's power, large pair	1.326e+16	large	computed	r09: its eq. 5, READ
+pairs possible from, large pair, m	0.001456	large	estimate	r09
+flash dark to itself from, large pair, m	9.522e-08	large	estimate	r09
+depth at two radii, large pair	1.56e+05	large	estimate	r09
+meetings at up to, large pair, GeV	2.437e+06	large	estimate	r09
+the same over the highest tested (1.36e4 GeV), large pair	179.2	large	estimate	r09
+energy of a flash clear to itself, large pair, J	6.743e+25	large	estimate	r09
+on lines alone, roomier hole, clocks, large pair	5.085e+04 to 1.017e+05	large	computed	r11; lines from EDGE-850
+on lines, the README's own hole, clocks, large pair	1.71e+20 to 3.42e+20	large	computed	r11; EDGE-850 has the same
+2405.02389's step over its build-up, must be far under 1	0.2164	both	computed	r09: its eq. 13, READ
+energy and room of a clear flash, times	53.83 and 394.9	both	estimate	r09
+share thrown wider than the first spread at one meeting	0.25	both	exact	r09: 1/(1+k^2)^2 at k = 1
+no bulk: the README's own hole, m and J	1.2e-21 and 7.264e+22	none	computed	r06
+no bulk: roomier, m, J, kg	6.491e-17, 3.928e+27, 4.37e+10	none	computed	r06
+no bulk: times as wide and as dear	5.407e+04	none	exact	r06
+no bulk: in as light, clocks of r/c; face	18.05; 176.9	none	computed	r06
+no bulk: least room, bits	3.425e+37	none	computed	r06
+no bulk: megatons	9.388e+11	none	computed	r06
+bulk's waves: room N^(5/4), bits	3.144e+35	both	exact	r07
+bulk's waves: energy over E; J	5.407e+04; 8.331e+23; 3.313e+22	both	computed	r07; F has 40,000
+bulk's waves: in, clocks, five kinds	4.733	both	computed	r07
+the flash's part of the inside	1	both	exact	r10; the record's slow write: 2e-20
+README's bits over the room	3.42e-10	both	exact	r10
+last free ray leaves the middle, clocks before the flash is there	0.8724	both	computed	r10: own run, one shape held fixed
+the middle is seen from outside	False	both	computed	r10
+flash's weight over the bend at a tenth of the face, whole hole	2.898e-05	both	computed	r10
+the same at the bulk's grain	1.413e-38	both	estimate	r10
+chance's spin over the most a hole bears	2.161e-14	both	estimate	r10
+README a hundredth of the inside: room and energy, times	100 and 21.54	both	exact	r10
+fixed way's bill; grown way's, in E	1.47; 1.37	both	record	GROW-940
+fixed and grown: out on lines, clocks, against the face	4.1e18 to 3.4e20 against 44 to 66	both	record	EDGE-850 1, 2; r11, r12
+white holes end by what falls on them; quick turns are steady	-	-	READ	1511.00633 (abstract)
+the mended turn's time is shorter than m log m	-	-	READ	1512.04566 (abstract)
+no hole from light, for radii 1e-29 to 1e8 m	-	-	READ	2405.02389 (pp. 1 to 4)
+holes from light down to the least size, by pulses that meet late	-	-	READ	2505.16202 (abstract, sections 4 and 5)
