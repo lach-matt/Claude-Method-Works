@@ -5,7 +5,8 @@ by side: `ROWS-971.tsv`.
 *[2026-12-29.]* `lemmas/rows_971_f.py` (own code, c01 to c21; 21 broken copies caught), `ROWS-971-F.tsv` (each row's
 grounds, gap, and the lines I followed). READ: opened by me; *record*: READ there. 441, 746, 767, 970 hold. **Words.**
 *N, E*: the README's bits and its hole's energy; a body's N is 2.5e28. *Clock*: light's time over the hole's radius.
-*Empty sky*: one from which nothing falls on the hole. Pairs: ℓ = 0.667 nm, an example; 10.607 µm.
+*Empty sky*: a quiet one: nothing comes near the hole while it lasts; it may hold plenty *(984)*. Pairs: ℓ = 0.667 nm,
+an example; 10.607 µm.
 
 **The answer.** *Of the 24 rows, as worded, 0 stand on solid ground alone, 1 stands on open premises (QB), 23 lean on
 dropped laws; none is a mere name, and none is left at "can't tell".* But every row leaves something. Of five rows what

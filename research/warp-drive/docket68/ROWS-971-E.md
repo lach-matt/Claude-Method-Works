@@ -83,8 +83,8 @@ Einstein's law, before quanta.
 ## 3. The gaps
 | the claim to be derived | rows on it | road, counter-case, or don't know |
 |---|---|---|
-| Position n's white face lasts until the README is out | E1xs, E1x, R1; for time only: the E2 rows, E3, R5 | **counter-case** (e06): under an empty sky it ends in 66 clocks, 2e-24 of the shortest write; under a sky that sends in as much as the light takes off, never. No sound law picks the sky |
-| Something at position n builds, and uses just E | E2xs, E3, R5, R2 | **counter-case** (e14): the same laws and the same E over an empty place, and all of it flies off. "Just" is against the count |
+| Position n's white face lasts until the README is out | E1xs, E1x, R1; for time only: the E2 rows, E3, R5 | **counter-case** (e06): under a quiet sky, bare or full, it ends in 66 clocks, 2e-24 of the shortest write; under a sky that sends in as much as the light takes off, never. No sound law picks the sky |
+| Something at position n builds, and uses just E | E2xs, E3, R5, R2 | **counter-case** (e14): the same laws and the same E over a bare place, and all of it flies off. *[984: with 785 (3) named as a premise, a full place where nothing builds is the case that is left.]* "Just" is against the count |
 | A thing is its list | R1, R2, R3, ENCODE | **counter-case, new** (e11): two linked rings and the same two apart give one string. Linked rings live in cells (READ, 2209.01293, p. 1). *Road for the list:* add links, turns, and which end leans on which (`CODE-939.md` has the last two). Whether motion counts only a test tells |
 | There is a small end | E1us, E1xs, E2us, E2xs, E4rs; amounts in E3, R5 | **counter-case** (e02). Only gravity's pull under 10 µm tells |
 | In one sky as much as E lay at the second place beforehand | E1us with E2us, E1u with E2u | **follows from the ledger** (e03; Lean `one_sky`), or it came in from outside, or a debt stays: with nothing there E goes in and 2 E comes out. On record since 732 (`BOTH-ENDS-732.md`, 1; `LIGHT-750.md`, 5). A face at each end that begins at the opening asks the same of two skies |

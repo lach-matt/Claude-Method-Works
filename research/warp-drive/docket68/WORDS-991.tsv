@@ -1,0 +1,10 @@
+page	old	new	disposition
+CHECK-STAND36-983.md	But it wants one premise more: each hidden way runs on without end, your 959. Rolled up, four flat ways leave 14.	But the list wants one premise more: the hidden ways aren't glued to themselves, neither rolled up nor closed to a cone. That they never end, your 959, isn't needed (`ENDS-991.md`). Rolled up, four flat ways leave 14.	carried
+CHECK-STAND36-983.md	*With it, and with no end to the ways:*	*With it, and with nothing glued to itself:*	carried
+CHECK-STAND36-983.md	**"None can run off" is sound only where the ways have no end.**	**"None can run off" is sound only where the ways aren't glued to themselves** (`ENDS-991.md`)**.**	carried
+CHECK-STAND36-983.md	So 959 is a premise here.	So *nothing glued* is a premise here; 959 isn't.	carried
+CHECK-STAND36-983.md	For four flat, endless ways it is:	For four flat ways, not glued to themselves, it is:	carried
+CHECK-STAND36-983.md	The exact list, ten to sixteen, leans on your word that the ways inward never end.	The exact list, ten to sixteen, needs only that nothing in there is glued to itself.	carried
+STAND36-983.md	six if light sees the hidden ways flat and they never end (new, 4).	six if light sees the hidden ways flat and they aren't glued to themselves (new, 4).	carried
+STAND36-983.md	four hidden ways that light sees as flat and that never end, your 959; gravity is held	four hidden ways that light sees as flat and that aren't glued to themselves; gravity is held	carried
+STAND36-983.md	None can run off along a way that never ends, or the room would be endless; so they turn about one spot.	None can run off: the room would be endless, or a rim would be left behind (`ENDS-991.md`); so they turn about one spot, which need not lie inside.	carried

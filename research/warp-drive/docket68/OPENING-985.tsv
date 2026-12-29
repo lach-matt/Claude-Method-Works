@@ -1,0 +1,43 @@
+id	question	claim	value	how sure	source
+1	1	At a round white face and behind it every lawful step leads out; at a black one in	four and five directions	exact	z01; Lean white_takes_nothing, black_gives_nothing
+2	1	Nobody who has been in n's sky ever comes to the white face, and nothing done there has an effect on it	none	exact, but for a first moment of the face	z02; Lean sky_never_meets_the_face
+3	1	By n's far clocks the way out has no beginning; by its own time what rises freely left the face a moment ago	1.5 clocks to 2 r in five directions, 1.22 in four	exact	z03
+4	1	n's sky has tracks that begin at the face and nowhere else, so it isn't whole in itself	all that comes out	exact	z03; READ 1412.8379, p. 1
+5	1	The face is no part of n but an opening in its edge	yes, as geometry	exact for a round face	z01 to z04
+6	1	Machines that reckon black holes cut the inside out; nothing is lost to one outside	gr-qc/9210016, p. 2	READ	print
+7	2	What comes to an edge goes in, back, or waits; takes nothing and gathers nothing leave only back	three ways	exact	Lean in_back_or_wait, takes_nothing_sends_nothing_back
+8	2	No rule set at the white face can act on what waits: no way of n's sky arrives there	0 lanes at the face, 1 a hair outside	exact	z04
+9	2	What ends the README's way is a black face of n's own round the opening; the light has passed the opening before	shut in just when R^p <= M + e	exact for thin round shells	z05; READ 1511.00633, pp. 6, 7; Lean ns_own_black_face_is_outside
+10	2	None of the three things that wait is taken away by 985 (1) and (2)	n's own; the README's echo; the empty sky's debt	deduced	section 2
+11	2	By itself what gathers is no true instability, until light has to come by	2007.00190, p. 11	READ	print
+12	2	A skin at rest that loses nothing throws back alike on both sides	equal shares, each colour	exact	z08; Lean skin_is_alike_both_ways, all_out_none_back
+13	2	A skin with no weight that throws the empty sky's debt back needs a push sideways	0.16 E one least length up; 5e-20 E where clocks run at 1/1000	computed (smallest l)	z09
+14	2	The coin of 758 ends the waiting by letting strays through to our sky	no face at 1.4 widths	record	COIN-758.md; CHECK-758.md
+15	2	An edge law that takes nothing and gathers nothing and costs nothing	none found	not found is no proof	section 2, table; LIT-793.md, FAR-MOUTH-743.md, ONEWAY-772.md
+16	3	A white face in an empty round sky stands only where a weight of its size pulls	r^p = weight	exact	z10; Lean no_weight_no_face
+17	3	With no bulk n's far pull is one sum: what comes out was n's already, as pull	unchanged	exact	z10; Lean with_no_bulk_it_was_ns
+18	3	With a bulk E can come in from the depth, no sooner than light	E	deduced	section 3
+19	3	The reading in which nearly all of M's words stand	nothing but the README	deduced; needs L088	section 3
+20	3	The glow to n is a choice of what stands on the opening and no law	k^2/48pi a kind, or none	exact, one kind of light, straight ways	z11
+21	3	What the roomy hole glows off while it is open	2e-37 of itself	computed	z11
+22	4	Clocks an own-size opening stays clear: the debt; one README quantum; one grain of 2 eV	64; 63; 83 to 86	computed, exact law for round waves	z06
+23	4	The same for the roomy hole	86; 63; 97 to 101	computed	z06
+24	4	The same with no bulk, own size; roomy: the debt; one grain of 2 eV	130; 174; 188; 210	computed	z06
+25	4	How long it must be open: own size; roomy; the same with no bulk	4e18 to 9e28; 2.0 to 6.5; 1.8e27; 18	record's laws	EDGE-850.md, ROOMIER-971.md, CHECK-971-R.md; z07
+26	4	Own size is too long open by powers of ten	17 to 27	computed	z07
+27	4	The white face goes with no tear, one clock behind the last light	1 clock	exact	z14
+28	4	The white face can't come small with plain matter	only shrinks	exact	z14; Lean white_only_shrinks
+29	4	Two separate skies aren't joined smoothly without loops in time	gr-qc/9406053, pp. 1, 4	READ, on its premises	print
+30	4	With single bad points cause and effect break at index 1 or n - 1	gr-qc/9901063, 9910034, p. 1	READ (abstracts)	print; that ours are those two: LITERATURE-741.md
+31	5	20 rows on L186 with 985 as a premise: stand; stand if L088 is given back; lean all the same	3; 5; 12	counted	z15; Lean three_stand_on_it, five_more_with_the_bulk, twelve_lean_all_the_same
+32	5	985's third part, read as gets away, is L186; read as passes the opening, it follows from QB's premises	equal	exact on the law	Lean third_clause_is_L186; z05
+33	5	Two worlds: all solid laws and 985 (1), (2) in both; the README gets away in one only	all; the first 63.4 clocks	exact before quanta	z17
+34	5	Own size, a README that gets away, a sky as empty as known law lets it be: not all three	64 clocks against 4e18	exact on the law	z18
+35	7	986 is 985 run backward, if the law runs alike backward	one sentence	exact for the shape	z12; Lean one_sentence_both_ways
+36	7	What is round about the two faces isn't each other's mirror	strays at n; nothing climbs off our rim	deduced	section 5
+37	8	'No part of position 1' shuts out neither what falls in nor the glow	neither	deduced	section 5
+38	8	A black face with a pull and no glow at all has a debt without end at its edge	1/U^2	exact, one kind of light, straight ways	z11
+39	9	A black face goes only by something below nought	e < 0	exact	z13; Lean black_goes_only_below_nought
+40	9	If E stays here our face lasts at the least: own size; no bulk; roomy; roomy, no bulk	3.4 min, 1.4 h; 0.12 s; 27, 680 million years; 600,000 years	computed on the register's floors	z13; CLOSEs, CLOSE
+41	10	Of the eleven rows that name our black face 986 lifts	none	counted	z16
+42	10	Rows that rest on our face's glow into our sky, against 'gives nothing'	E1us, E1u, CLOSE, CLOSEs, WRITE, WRITEs	READ in ROWS-971.tsv	z16

@@ -35,8 +35,8 @@ the room is sigma_r for every rho -- position 2's matter enters as material, nev
   I5 (computed, AME2020 Table I READ through tools/isotopes.py) The kind of matter enters only the energy balance.  The
      record's copper piece (Cu-63) built from hydrogen, helium, carbon, oxygen (with hydrogen) or iron (with hydrogen):
      the same Cu-63, with Q released 524.8, 123.8, 87.4, 160.7 and 56.0 MeV per atom.  Baryon number is conserved, so
-     position 2's matter must hold at least the copy's baryons -- necessary for any process whatever; given that, its
-     composition does not reach the copy.
+     position 2's matter must hold at least the copy's baryons -- necessary for any process that
+     leaves no antimatter over; given that, its composition does not reach the copy.
   I6 (computed, molar entropies READ, NIST at 298.15 K) The kind of matter enters the cost too, never the copy: clearing
      a 1 cm^3 room costs at least T S, 1394 J if it held copper, 1154 J for water, 2.4 J for air (Landauer); the copy is
      the same in all three.

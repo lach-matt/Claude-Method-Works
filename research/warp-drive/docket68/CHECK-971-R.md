@@ -8,8 +8,9 @@ beside the middle a grain of light would pass. *Width*: the hole's for light, tw
 "Each falls as into an empty round hole of its own weight" falls. That run let the light drop straight at the middle;
 the page's own time law needs light with an aim. Along our sheet its weight then never dies away beside the hole's own
 bend. **(2)** "A flash clear to itself costs 54 times more" falls: there is none to be had. **(3)** The math doesn't
-demand anything of 162 yet. It shows that own size, a face that must stay white and an empty sky can't all three hold,
-and not which gives way. *By my own run 4 to 6 in 100 of the energy come back;* neither paper settles it.
+demand anything of 162 yet. It shows that own size, a face that must stay white and a quiet sky (nothing comes near the
+face; n may be full) can't all three hold, and not which gives way. *By my own run 4 to 6 in 100 of the energy come
+back;* neither paper settles it.
 ## 1. What falls or changes, strongest first
 1. **The middle** (section 4; k10). To bring N bits in so few clocks the light must fill the whole width, so nearly all
    of it has an aim. Such light grows harder as 1/r on its way down; light that falls straight grows softer as r. At a
@@ -91,5 +92,5 @@ steadiness; the slide; POLES, LINES, STAYS gone; M's words of 162, 163, 432, to 
 and the white face lasts 87. So your 93, that the corridor makes up in size and not in time, has a sum behind it. Two
 things fall. The flash turns into a hot soup, and about a twentieth comes back to us. And on its way to the middle its
 own weight never dies away beside the hole's, so nothing shows yet that it turns round there. Nor does the math demand
-that 162 give way. A hole of the README's size, a face that stays white and an empty sky can't all be true; which one
-goes it doesn't say.
+that 162 give way. A hole of the README's size, a face that stays white and a sky that sends nothing near it can't all
+be true; which one goes it doesn't say.

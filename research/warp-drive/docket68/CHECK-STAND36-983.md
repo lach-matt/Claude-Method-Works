@@ -6,13 +6,14 @@ had read the page before my own sums, but took other roads. READ: opened by me, 
 *Thin*: a sheet without thickness. *L*: the bend of the room that a thing falls into.
 
 **The answer.** *The counts and the theorem are right; what the page says of time has to be told anew.* **(1)** The
-theorem holds, and further than told: "never 36" needs no hidden way to be flat, and the list stands for a sky that grows
-evenly, too. But it wants one premise more: each hidden way runs on without end, your 959. Rolled up, four flat ways
-leave 14. **(2)** "Home at the very moment they left" is exact for a *thing*, past *thin* sheets, on a ring, and told in
-the whole bulk it needs no edge. *But it is no road of ours:* what keeps to our plane never comes round; gravity's loose
-waves can't be on a ring with our plane in it (new); and your 128 calls a genuine loop a paradox. **(3)** By one rule the
-51 claims are 24, 14, 9 and 4, not 27, 13, 7 and 4. **(4)** "22 of the 28 noughts, in any shape" is exact for a sky that
-is flat or grows evenly. In ours, filled and growing, it is 18, and beside a mass 13.
+theorem holds, and further than told: "never 36" needs no hidden way to be flat, and the list stands for a sky that
+grows evenly, too. But the list wants one premise more: the hidden ways aren't glued to themselves, neither rolled up
+nor closed to a cone. That they never end, your 959, isn't needed (`ENDS-991.md`). Rolled up, four flat ways leave 14.
+**(2)** "Home at the very moment they left" is exact for a *thing*, past *thin* sheets, on a ring, and told in the whole
+bulk it needs no edge. *But it is no road of ours:* what keeps to our plane never comes round; gravity's loose waves
+can't be on a ring with our plane in it (new); and your 128 calls a genuine loop a paradox. **(3)** By one rule the 51
+claims are 24, 14, 9 and 4, not 27, 13, 7 and 4. **(4)** "22 of the 28 noughts, in any shape" is exact for a sky that is
+flat or grows evenly. In ours, filled and growing, it is 18, and beside a mass 13.
 ## 1. What falls or changes, strongest first
 1. **A ring has no room for gravity's loose waves once our plane is in** (k21; Lean `no_loose_packet`; weak waves, one
    wide way, nothing else in the bulk; the record has the like for one wall, `ROUND-918.md`, 1). In the bare bulk a round
@@ -56,15 +57,17 @@ is flat or grows evenly. In ours, filled and growing, it is 18, and beside a mas
   at each step: then it makes many rooms of one, which a room with an end doesn't allow. Or it keeps the pace: then it
   stirs a room with an end, so it comes back near its start again and again, while that function only rises (Lean
   `passes_every_mark`). The same shuts a step in size. ∎ *In a room twice as large by k, k² rooms, whatever n is* (k14).
-- **"Light sees the hidden ways flat"** carries the list and not the "never 36". *With it, and with no end to the ways:*
-  one way 10; two 10, 11; three 10, 11, 13; four 10, 11, 12, 13, 16. **14 and 15 are shut out** (k10): no five turns of
-  four ways stand by themselves, and four lead from anywhere on the skin to anywhere, so the pace is round and has six.
-- **"None can run off" is sound only where the ways have no end.** Four flat ways rolled up evenly keep four shifts: 14
-  moves, and gravity is held (k11). That is 977's own counter-world to L088. So 959 is a premise here.
-- **A sky that grows evenly:** the page has "no more" as not proved. For four flat, endless ways it is: no move but a
-  stiff one is left, for a stretch of light's ruler asks 5/7 = 1 (k13), and so the same list. *If light sees them bent,
-  no:* a bulk that bends evenly *outward* holds a wave of gravity and has all 36. It is as wide as our sky, so what is
-  measured from 52 μm on shuts it out. *A filled sky: open.*
+- **"Light sees the hidden ways flat"** carries the list and not the "never 36". *With it, and with nothing glued to
+  itself:* one way 10; two 10, 11; three 10, 11, 13; four 10, 11, 12, 13, 16. **14 and 15 are shut out** (k10): no five
+  turns of four ways stand by themselves, and four lead from anywhere on the skin to anywhere, so the pace is round and
+  has six.
+- **"None can run off" is sound only where the ways aren't glued to themselves** (`ENDS-991.md`)**.** Four flat ways
+  rolled up evenly keep four shifts: 14 moves, and gravity is held (k11). That is 977's own counter-world to L088. So
+  *nothing glued* is a premise here; 959 isn't.
+- **A sky that grows evenly:** the page has "no more" as not proved. For four flat ways, not glued to themselves, it is:
+  no move but a stiff one is left, for a stretch of light's ruler asks 5/7 = 1 (k13), and so the same list. *If light
+  sees them bent, no:* a bulk that bends evenly *outward* holds a wave of gravity and has all 36. It is as wide as our
+  sky, so what is measured from 52 μm on shuts it out. *A filled sky: open.*
 ## 3. The claims: fifteen drawn, and the eleven
 *The rule, set before the draw:* the 40 claims outside the two small groups, by the md5 of "983-R1-" with the claim's
 name; the first fifteen (k01). **All fifteen are in the right group; four need a word (C04, C12, C41, C48). Of the four
@@ -122,8 +125,8 @@ the four lines below. **For the statement:** the sentence of 5. No row moves.
 
 **For M, in plain words.** Gravity's 36 numbers hold up, and so does the main proof: a bulk that holds gravity like ours
 never keeps all 36 moves. What it always loses are the sixteen that would tip our four directions into the outside. The
-exact list, ten to sixteen, leans on your word that the ways inward never end. Your long way round is exact in the whole
-bulk, if its own clock is a ring: a thing let go comes home at the moment it left. But that isn't us, for we keep to our
-plane. Thrown and not caught, it would be there endlessly often. Gravity's loose waves don't fit on such a ring, and your
-own word calls a genuine loop a paradox. So a line is likelier, and your other thought: a like moment in another
-universe. Nothing proves either.
+exact list, ten to sixteen, needs only that nothing in there is glued to itself. Your long way round is exact in the
+whole bulk, if its own clock is a ring: a thing let go comes home at the moment it left. But that isn't us, for we keep
+to our plane. Thrown and not caught, it would be there endlessly often. Gravity's loose waves don't fit on such a ring,
+and your own word calls a genuine loop a paradox. So a line is likelier, and your other thought: a like moment in
+another universe. Nothing proves either.

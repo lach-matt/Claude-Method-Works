@@ -28,7 +28,7 @@ claim	C08	12 kinds, 22 kinds	only 638	right; its sentence says nothing		by readi
 claim	C14	three of the ten are free	only 638	right	10 - 6 right angles - 1 flat sky	by hand	exact
 claim	C18	a next step along a wall	only 638	right		by reading	-
 claim	C28	fifteen carry between planes	only 638	right		by reading	-
-theorem	T1	list 10, 11, 12, 13, 16	flat sky, light sees the ways flat	right, if each hidden way runs on without end (959)	rolled up evenly four shifts are left: 14	k09 k10 k11	exact; by hand
+theorem	T1	list 10, 11, 12, 13, 16	flat sky, light sees the ways flat	right, if no hidden way is glued to itself (ENDS-991.md)	rolled up evenly four shifts are left: 14	k09 k10 k11	exact; by hand
 theorem	T2	never 36	the same premises	needs no flat ways: at most 20 for four, 10 + n(n+1)/2 for n	no tip of our four into the outside is left: 4n moves	k12 Lean passes_every_mark room_any_ways	by hand, one hand
 theorem	T3	14 and 15 shut out	-	yes, on endless flat ways	no five turns of four ways; four of them lead anywhere on the skin	k10	exact
 theorem	T4	a step in size makes k x k rooms	four ways	for any number of ways		k14 Lean room_any_ways	exact

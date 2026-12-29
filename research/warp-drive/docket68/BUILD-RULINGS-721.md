@@ -76,7 +76,7 @@ fits the face at the area law's limit, whatever the time taken.
   aside. Taken together the matter at the very spot gives way, and where the copy's atoms come from isn't said. The only
   build worked out in the record (`p2_indep.py` I2, item 509) does both: the room's matter goes out, and what the copy
   needs comes in from a store. It has no times in it. It also finds that position n must hold at least as many protons
-  and neutrons as the copy (I5).
+  and neutrons as the copy (I5), if no antimatter is left over beside it *(984)*.
 - `BUILD-720.md` section 3, that each part "has to become what it is where it is", is the board's conclusion from the 320
   zs step. It holds only if the matter would have to be moved within that step.
 

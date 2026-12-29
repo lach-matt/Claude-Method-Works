@@ -1,0 +1,504 @@
+sort	where	line	how found	what, or its words	value, or the sense it needs	largest ℓ, or a second value	how sure, or a note
+number	sky_984.py k01, k06, k07, k12			the README's own size; the grown one: radius, m	8.49e-18	2.13e-16	computed
+number	sky_984.py k01, k06, k07, k12			the README's own size; the grown one: energy, J	1.54e+19	6.13e+17	computed
+number	sky_984.py k01, k06, k07, k12			the README's own size; the grown one: life in a quiet sky, clocks	65.5	65.5	computed
+number	sky_984.py k01, k06, k07, k12			the README's own size; the grown one: life, s	1.86e-24	4.67e-23	computed
+number	sky_984.py k01, k06, k07, k12			the README's own size; the grown one: reach at light's speed, m	5.56e-16	1.4e-14	computed
+number	sky_984.py k01, k06, k07, k12			the README's own size; the grown one: reach from rest, m	6.87e-17	1.73e-15	computed
+number	sky_984.py k01, k06, k07, k12			the README's own size; the grown one: what shuts it early if there at the start, MeV	921	36.6	computed
+number	sky_984.py k01, k06, k07, k12			the README's own size; the grown one: the same as a stream, W	5.21e+15	8.24e+12	computed
+number	sky_984.py k01, k06, k07, k12			the README's own size; the grown one: density with one grain in reach, kg/m3	2.3e+18	1.45e+14	computed
+number	sky_984.py k01, k06, k07, k12			the README's own size; the grown one: grains in reach, in rock	1.17e-15	1.87e-11	computed
+number	sky_984.py k01, k06, k07, k12			the README's own size; the grown one: the hole's own warmth, K	4.29e+13	1.71e+12	computed
+number	sky_984.py k01, k06, k07, k12			the README's own size; the grown one: E over two bodies' weight	1.22	0.0487	computed
+number	sky_984.py k01, k06, k07, k12			the roomier one, N^(4/3): radius, m	1.21e-14	3.05e-13	computed
+number	sky_984.py k01, k06, k07, k12			the roomier one, N^(4/3): energy, J	3.15e+25	1.25e+24	computed
+number	sky_984.py k01, k06, k07, k12			the roomier one, N^(4/3): life in a quiet sky, clocks	87.3	87.3	computed
+number	sky_984.py k01, k06, k07, k12			the roomier one, N^(4/3): life, s	3.54e-21	8.89e-20	computed
+number	sky_984.py k01, k06, k07, k12			the roomier one, N^(4/3): reach at light's speed, m	1.06e-12	2.67e-11	computed
+number	sky_984.py k01, k06, k07, k12			the roomier one, N^(4/3): reach from rest, m	1.13e-13	2.85e-12	computed
+number	sky_984.py k01, k06, k07, k12			the roomier one, N^(4/3): what shuts it early if there at the start, MeV	0.644	0.0256	computed
+number	sky_984.py k01, k06, k07, k12			the roomier one, N^(4/3): the same as a stream, W	2.55e+09	4.03e+06	computed
+number	sky_984.py k01, k06, k07, k12			the roomier one, N^(4/3): density with one grain in reach, kg/m3	3.33e+08	2.09e+04	computed
+number	sky_984.py k01, k06, k07, k12			the roomier one, N^(4/3): grains in reach, in rock	8.12e-06	0.129	computed
+number	sky_984.py k01, k06, k07, k12			the roomier one, N^(4/3): the hole's own warmth, K	3e+10	1.19e+09	computed
+number	sky_984.py k01, k06, k07, k12			the roomier one, N^(4/3): E over two bodies' weight	2.5e+06	9.96e+04	computed
+number	sky_984.py k01, k07, k12			own size, no bulk: radius, m	1.2e-21		computed
+number	sky_984.py k01, k07, k12			own size, no bulk: energy, J	7.26e+22		computed
+number	sky_984.py k01, k07, k12			own size, no bulk: life in a quiet sky, clocks	133		computed
+number	sky_984.py k01, k07, k12			own size, no bulk: reach at light's speed, m	1.6e-19		computed
+number	sky_984.py k01, k07, k12			own size, no bulk: density with one grain in reach, kg/m3	9.66e+28		computed
+number	sky_984.py k01, k07, k12			own size, no bulk: E over two bodies' weight	5.77e+03		computed
+number	sky_984.py k01, k07, k12			roomier, no bulk: radius, m	6.49e-17		computed
+number	sky_984.py k01, k07, k12			roomier, no bulk: energy, J	3.93e+27		computed
+number	sky_984.py k01, k07, k12			roomier, no bulk: life in a quiet sky, clocks	177		computed
+number	sky_984.py k01, k07, k12			roomier, no bulk: reach at light's speed, m	1.15e-14		computed
+number	sky_984.py k01, k07, k12			roomier, no bulk: density with one grain in reach, kg/m3	2.62e+14		computed
+number	sky_984.py k01, k07, k12			roomier, no bulk: E over two bodies' weight	3.12e+08		computed
+number	sky_984.py k18			own size, on its own lines: reach at light's speed, m	3.82e-16	1.05e-14	computed; 45; 49 clocks, record
+number	sky_984.py k18			own size, on its own lines: grains in reach, in rock	3.8e-16	7.8e-12	computed; 45; 49 clocks, record
+number	sky_984.py k18			own size, on its own lines: density with one grain in reach, kg/m3	7.11e+18	3.46e+14	computed; 45; 49 clocks, record
+number	sky_984.py k18			own size, on its own lines: what shuts it early, J	0.123	8.99e-05	computed; 45; 49 clocks, record
+number	sky_984.py k04			ball with 70 kg, m; light's time, s: solid rock	0.184	6.12e-10	computed; densities recalled
+number	sky_984.py k04			ball with 70 kg, m; light's time, s: water	0.256	8.53e-10	computed; densities recalled
+number	sky_984.py k04			ball with 70 kg, m; light's time, s: our air	2.41	8.03e-09	computed; densities recalled
+number	sky_984.py k04			ball with 70 kg, m; light's time, s: gas between our stars	2.16e+07	0.072	computed; densities recalled
+number	sky_984.py k04			ball with 70 kg, m; light's time, s: our sky's mean, ordinary matter	3.41e+09	11.4	computed; densities recalled
+number	sky_984.py k05			gas like the Sun's that holds a body's phosphorus, kg; body weights	1.33e+05	1.9e+03	estimate; READ 2105.01661, p. 6, 22; body's makeup recalled
+number	sky_984.py k05			its ball, m: between our stars; our sky's mean	2.67e+08	4.23e+10	estimate
+number	sky_984.py k05			light's time from its rim, s: the same two	0.891	141	estimate
+number	sky_984.py k04			grains (protons and neutrons) in a body	4.22e+28		computed
+number	sky_984.py k08			largest README it is quiet for, bits: solid rock	6.24e+42	5.29e+38	computed
+number	sky_984.py k08			the body of that README, kg: solid rock	1.75e+16	1.48e+12	computed
+number	sky_984.py k08			largest README it is quiet for, bits: water	1.64e+43	1.38e+39	computed
+number	sky_984.py k08			the body of that README, kg: water	4.58e+16	3.88e+12	computed
+number	sky_984.py k08			largest README it is quiet for, bits: our air	1.13e+46	9.36e+41	computed
+number	sky_984.py k08			the body of that README, kg: our air	3.16e+19	2.62e+15	computed
+number	sky_984.py k08			largest README it is quiet for, bits: gas between our stars	8.33e+60	8.33e+60	computed
+number	sky_984.py k08			the body of that README, kg: gas between our stars	2.33e+34	2.33e+34	computed
+number	sky_984.py k08			largest README it is quiet for, bits: our sky's mean, ordinary matter	1.82e+65	1.82e+65	computed
+number	sky_984.py k08			the body of that README, kg: our sky's mean, ordinary matter	5.09e+38	5.09e+38	computed
+number	sky_984.py k08			largest README whose hole is warmer than our sky, bits; its body, kg	7.76e+61	2.17e+35	computed
+number	sky_984.py k10			widest hole on record: radius, m; bits	0.00887	1.37e+66	computed
+number	sky_984.py k10			widest hole: reach, m; clocks of GM/c3 in a quiet sky	2.72	614	computed
+number	sky_984.py k10			widest hole under our sky's 2.7 K; in water, clocks	550	252	computed; the record's 550; 250
+number	sky_984.py k11			roomier: what may wait till the README is out, kg	81.6	3.25	computed; 14 e-folds, record
+number	sky_984.py k17			the whole leaving at the least, s	25.5	641	computed; 0.036 N clocks, record
+number	sky_984.py k17			gas thin enough to miss the face all that while, kg/m3	4.71e-08	2.67e-12	estimate; rates in air, record
+number	sky_984.py k12			up to this ℓ a bare sky could pay for pairs, own size, m	1.22e-09		computed
+number	sky_984.py k13			mean density of theirs round the Earth at most, kg/m3; ball with 70 kg, m	1e-10	5.5e+03	computed from the record's 4e-9 Earths
+number	sky_984.py k13			n's gravity over ours, to be as warm as we; its matter's weight here	0.12	0.0144	record, 943
+row	ROWS-971.tsv	119	said	RL	quiet		the sentence needs that nothing reaches the face while it lasts; n may hold any amount of matter
+row	ROWS-971.tsv	112	said	FACE2s	quiet		as RL
+row	ROWS-971.tsv	114	said	FACE2	quiet		as RL; but at the widest hole on record our own sky isn't quiet (550 clocks, not 614 to 620)
+row	ROWS-971.tsv	98	said	M1P2xs	quiet, and nothing heavy close by		'its own run backward' is about the shape outside: what lies near must weigh little beside the hole
+row	ROWS-971.tsv	99	said	M1P2x	quiet, and nothing heavy close by		as M1P2xs
+row	WARPTHEOREM.md		unsaid, by way of RL	O1a	quiet		the register rests it on RL; its own words don't name a sky
+row	WARPTHEOREM.md		unsaid, by way of RL	B3s	quiet		the register rests it on RL; its own words don't name a sky
+row	WARPTHEOREM.md		unsaid, by way of RL	B3	quiet		the register rests it on RL; its own words don't name a sky
+row	WARPTHEOREM.md		unsaid, by way of RL	B4ds	quiet		the register rests it on RL; its own words don't name a sky
+row	WARPTHEOREM.md		unsaid, by way of RL	B4d	quiet		the register rests it on RL; its own words don't name a sky
+row	WARPTHEOREM.md		unsaid, by way of RL	E1xs	quiet		the register rests it on RL; its own words don't name a sky
+row	WARPTHEOREM.md		unsaid, by way of RL	E1x	quiet		the register rests it on RL; its own words don't name a sky
+row	WARPTHEOREM.md		unsaid, by way of RL	E2us	quiet		the register rests it on RL; its own words don't name a sky
+row	WARPTHEOREM.md		unsaid, by way of RL	E2u	quiet		the register rests it on RL; its own words don't name a sky
+row	WARPTHEOREM.md		unsaid, by way of RL	E2xs	quiet		the register rests it on RL; its own words don't name a sky
+row	WARPTHEOREM.md		unsaid, by way of RL	E2x	quiet		the register rests it on RL; its own words don't name a sky
+row	WARPTHEOREM.md		unsaid: 'left alone', and by way of RL	CLOSEs	quiet		at our end 'left alone' says it: nothing more falls in for 0.29 N; 2.4 N clocks
+row	WARPTHEOREM.md		unsaid: 'left alone', and by way of RL	CLOSE	quiet		at our end 'left alone' says it: nothing more falls in for 0.29 N; 2.4 N clocks
+row	ROWS-971.tsv	84	unsaid, by way of RL	E3	quiet, and not bare		'built from matter that is there': the only rows that need M's sense; their counter-case (e14) is a bare place
+row	ROWS-971.tsv	92	unsaid, by way of RL	R5	quiet, and not bare		'built from matter that is there': the only rows that need M's sense; their counter-case (e14) is a bare place
+row	ROWS-971.tsv	109	other words: 'in an empty room'	SETTLE	bare		the theorem's own room, about our hole; our sky is neither empty nor flat (951), as CHECK-971-F says
+row	ROWS-971.tsv	110	other words: 'in an empty room'	SETTLEa	bare		the theorem's own room, about our hole; our sky is neither empty nor flat (951), as CHECK-971-F says
+row	ROWS-971.tsv	106	other words: 'room'	G0s	quiet, and nothing heavy close by		about the shape round our hole or beside our plane, not about n's sky
+row	ROWS-971.tsv	85	other words: 'room'	E4rs	quiet, and nothing heavy close by		about the shape round our hole or beside our plane, not about n's sky
+row	ROWS-971.tsv	57	other words: 'room'	Opening 1	quiet, and nothing heavy close by		about the shape round our hole or beside our plane, not about n's sky
+row	ROWS-971.tsv	21	other words: 'room'	Z1q	quiet, and nothing heavy close by		about the shape round our hole or beside our plane, not about n's sky
+row	ROWS-971.tsv	35	other words: 'room'	B2t	quiet, and nothing heavy close by		about the shape round our hole or beside our plane, not about n's sky
+words	ROWS-971.tsv		proposal	A white round face in five directions has room for as many bits as a black one of its width. In an empty sky, by known law	A white round face in five directions has room for as many bits as a black one of its width. While nothing reaches it from n's sky, which may be full all the same, by known law		the register is M's; no status changes
+words	ROWS-971.tsv		proposal	A white round face in four directions has room for as many bits as a black one of its width. In an empty sky, by known law	A white round face in four directions has room for as many bits as a black one of its width. While nothing reaches it from n's sky (at the widest a sky like ours does reach it, and ends it at 550), by known law		the register is M's; no status changes
+words	ROWS-971.tsv		proposal	In an empty sky, by known law followed for round waves only, a white face's own glow	While nothing reaches it from n's sky, which may be full all the same, by known law followed for round waves only, a white face's own glow		the register is M's; no status changes
+words	ROWS-971.tsv		proposal	under the same law and in an empty sky, the far end's outside is its own run backward, and a thin plane	under the same law, and if nothing near it weighs much beside it, the far end's outside is its own run backward, and a thin plane		the register is M's; no status changes
+words	ROWS-971.tsv		proposal	If a large hole has a white far end as heavy as itself, under the same law and in an empty sky,	If a large hole has a white far end as heavy as itself, under the same law, and if nothing near it weighs much beside it,		the register is M's; no status changes
+words	WARPTHEOREM.md		proposal	and with empty space outside, its own pull ends such a face after 35.8 clocks	and while nothing reaches it from position n's sky, its own pull ends such a face after 35.8 clocks		the register is M's; no status changes
+words	WARPTHEOREM.md		proposal	that position n's face lasts until the README is out; with empty space outside it does not	that position n's face lasts until the README is out; in a quiet sky, one from which nothing reaches it, it does not		the register is M's; no status changes
+words	GAPS-971.md		proposal	**known law is against it:** it ends after 35.8 to 67 clocks	**known law is against it:** in a quiet sky (nothing reaches the face; n may hold matter) it ends after 35.8 to 67 clocks		the register is M's; no status changes
+words	GAPS-971.md		proposal	**two worlds;** "just" goes against the count of nucleons	**two worlds;** the one worked is a bare n; with M's 785 (3) named as a premise it takes a full n where nothing builds *(984)*; "just" goes against the count of nucleons		the register is M's; no status changes
+words	ROWS-971-E.md		proposal	under an empty sky it ends in 66 clocks	under a quiet sky, bare or full, it ends in 66 clocks		the register is M's; no status changes
+words	ROWS-971-E.md		proposal	the same laws and the same E over an empty place, and all of it flies off.	the same laws and the same E over a bare place, and all of it flies off. *[984: with 785 (3) named as a premise, a full place where nothing builds is the case that is left.]*		the register is M's; no status changes
+words	ROWS-971-F.md		proposal	*Empty sky*: one from which nothing falls on the hole.	*Empty sky*: a quiet one: nothing falls on the hole while it lasts; it may hold plenty *(984)*.		the register is M's; no status changes
+words	ROOMIER-971.md		proposal	clocks in an empty sky, 87.3 here	clocks in a quiet sky (nothing reaches the face; n may be full), 87.3 here		the register is M's; no status changes
+words	ROOMIER-971.md		proposal	a face that must stay white and an empty sky can't all three hold.	a face that must stay white and a quiet sky (nothing reaches the face; n may be full) can't all three hold.		the register is M's; no status changes
+words	CHECK-971-R.md		proposal	a face that must stay white and an empty sky can't all three hold, and not which gives way.	a face that must stay white and a quiet sky (nothing reaches the face; n may be full) can't all three hold, and not which gives way.		the register is M's; no status changes
+words	CHECK-971-R.md		proposal	a face that stays white and an empty sky can't all be true;	a face that stays white and a sky from which nothing touches it can't all be true;		the register is M's; no status changes
+words	lemmas/RELEASE-PROOF.md		proposal	Parts 1 and 3 take empty space outside it, and the row's step can't (726).	Parts 1 and 3 take a quiet sky outside it (nothing reaches the face; n may hold matter, 984), and the row's step can't (726).		the register is M's; no status changes
+words	cypher-laws-2026-12-25/LAWS.md		proposal	an empty sky sends none, and what is missing waits at the face	a quiet sky sends none, however full it is, and what is missing waits at the face		the register is M's; no status changes
+words	chainmap.html		proposal	Such a mouth needs light coming in, an empty sky sends none	Such a mouth needs light coming in, a sky from which nothing reaches it sends none		the register is M's; no status changes
+words	BUILD-RULINGS-721.md		proposal	It also finds that position n must hold at least as many protons and neutrons as the copy (I5).	It also finds that position n must hold at least as many protons and neutrons as the copy (I5), if no antimatter is left over beside it *(984)*.		the register is M's; no status changes
+words	lemmas/p2_indep.py		proposal	position 2's matter must hold at least the copy's baryons -- necessary for any process whatever; given that	position 2's matter must hold at least the copy's baryons -- necessary for any process that leaves no antimatter over; given that		the register is M's; no status changes
+words	M-RULINGS-2026-10-03.md		proposal	a face that stays white and an empty sky can't all three be true, and which one goes isn't said.	a face that stays white and an empty sky *[984: a quiet one, from which nothing reaches the face; n may be full]* can't all three be true, and which one goes isn't said.		the register is M's; no status changes
+passage	BLACK-736.tsv	41	other words	e part when it is made by light falling into empty space.	not this		
+passage	BOTH-752.md	53	said	- **If position n's sky is empty, its part brings no energy and no news** (exact).	quiet, an open way		
+passage	BOTH-752.md	118	other words	if it is out as a whole, nothing comes after |	not this		
+passage	BOUNCE-LITERATURE-725.md	81	other words	It has one horizon, and nothing comes out.	not this		
+passage	BOUNCE-LITERATURE-725.md	217	unsaid	- Position n's white face lasts 66 clocks.	quiet		
+passage	BUILD-720.md	21	unsaid	Position n's face can stay white for some 66 clocks, and in that time everything known brings out 5 bits	quiet		
+passage	BUILD-RULINGS-725.md	269	other words	ainst (i) stands the math.** A white face in empty space lasts 35.8 of its clocks for the example README,	quiet		
+passage	BUILD-RULINGS-725.md	329	other words	copy is inside "one fluid wave motion", and nothing waits in between.	not this		
+passage	CASE-795.md	14	unsaid	rain of its own light that turns back, after 64 clocks, 1.8e-24 or 4.5e-23 s.	quiet		
+passage	CHANCE-852.md	26	said	and an empty sky beats one with a hot start.	bare		
+passage	CHANCE-852.md	68	said	**an empty sky beats a hot start** |	bare		
+passage	CHECK-742.md	115	said	needs field theory near the face and a plain empty sky.	quiet		
+passage	CHECK-742.md	128	said	ions:** the mouth doesn't spin, position n's sky is plain empty, and the README is light.	quiet		
+passage	CHECK-742.md	190	said	EADME leaving as light over a write, a plain empty sky, and field theory near the face.	quiet		
+passage	CHECK-743.md	140	said	- **b.** *Which state:* an empty sky at n, and what comes from inside unchanged.	quiet		
+passage	CHECK-743.md	242	said	It is the empty sky's part, and the net at the face can be above nought (0.2).	quiet		
+passage	CHECK-750.md	9	other words	es in closing up and comes out opening, with empty space on both sides.	quiet, and nothing heavy close by		
+passage	CHECK-752.md	8	said	ren't of what is found (B 0.2, 1).** With an empty sky at n every quantum found there came out of the cor	quiet, an open way		
+passage	CHECK-756.md	119	said	W:68's rule, "an empty sky owes it as much instead", "it tears the README too", the row names in section	quiet		
+passage	CHECK-758.md	21	clocks	irs just shut there is a white face, and the 64-clock law holds.	quiet		
+passage	CHECK-761-VERDICTS.tsv	52	said	in Wall's rule would have to fail in our own empty sky, where no proof covers it, or there has to be a wa	empty space itself		
+passage	CHECK-772.md	81	said	In an empty sky next to nothing comes to go back.	quiet, an open way		
+passage	CHECK-971-DE.md	24	said	In an empty sky 5 bits in a million do at the most (F's c10).	quiet		
+passage	CHECK-971-DE.md	46	unsaid	ng":* by known law the white face ends after 66 clocks, and E comes out as a black hole's glow, over 205	quiet		
+passage	CHECK-971-DE.md	95	said	and its weight too, counted from that of the empty sky it rests in.	empty space itself		
+passage	CHECK-971-DE.tsv	5	said	and its weight too, counted from that of the empty sky it rests in.	empty space itself		
+passage	CHECK-971-F.md	78	said	s "against", not merely open:** an n with an empty sky breaks no solid law, and there the face ends long	quiet		
+passage	CHECK-971-F.md	87	said	- *M's 948 and 951* want our sky as it is, not empty and flat, so SETTLE's sentence must name its room.	bare		
+passage	CHECK-971-F.md	94	said	eavy as itself, under the same law and in an empty sky, the far end's outside is its own run backward, an	quiet, and nothing heavy close by		
+passage	CHECK-971-F.md	95	said	eavy as itself, under the same law and in an empty sky, the far end's outside is its own run backward.	quiet, and nothing heavy close by		
+passage	CHECK-971-F.md	108	said	In an empty sky, by known law followed for round waves only, its own glow ends it after 36 clocks for the	quiet		
+passage	CHECK-971-F.md	110	said	In an empty sky, by known law followed for round waves only, its own glow ends it after 614 to 620 clocks	quiet		
+passage	CHECK-971-F.md	113	other words	Inside an empty round hole without spin all that falls is at the middle within r_h/c of its own time in f	not this		
+passage	CHECK-971-F.md	115	said	In an empty sky, by known law followed for round waves only, a white face's own glow ends it after 36 clo	quiet		
+passage	CHECK-971-F.tsv	4	said	eavy as itself, under the same law and in an empty sky, the far end's outside is its own run backward, an	quiet, and nothing heavy close by		
+passage	CHECK-971-F.tsv	5	said	eavy as itself, under the same law and in an empty sky, the far end's outside is its own run backward.	quiet, and nothing heavy close by		
+passage	CHECK-971-F.tsv	15	said	our own sky is neither empty nor flat far out (948, 951)	bare		
+passage	CHECK-971-F.tsv	18	said	In an empty sky, by known law followed for round waves only, its own glow ends it after 36 clocks for the	quiet		
+passage	CHECK-971-F.tsv	20	said	In an empty sky, by known law followed for round waves only, its own glow ends it after 614 to 620 clocks	quiet		
+passage	CHECK-971-F.tsv	23	other words	ein's law inside, down to the turn Inside an empty round hole without spin all that falls is at the middl	not this		
+passage	CHECK-971-F.tsv	25	said	NOLOSS (L007) In an empty sky, by known law followed for round waves only, a white face's own glow ends i	quiet		
+passage	CHECK-971-R.md	7	said	own size, a face that must stay white and an empty sky can't all three hold, and not which gives way.	quiet		
+passage	CHECK-971-R.md	72	said	round waves, empty sky |	quiet		
+passage	CHECK-971-R.md	90	said	EADME's size, a face that stays white and an empty sky can't all be true;	quiet		
+passage	CHECK-971-R.tsv	8	said	face, clocks 87.3 87.3 round waves, empty sky record's law k02	quiet		
+passage	CHECK-971-T.md	168	said	No spot of our own sky is ever empty.	empty space itself		
+passage	CHECK-971-T.tsv	65	said	first half only solid - - No spot of our own sky is ever empty.	empty space itself		
+passage	CHECK-CASE-795.md	41	other words	Then nothing waits and all goes out.	not this		
+passage	CHECK-CENTER-784.md	93	said	In an empty sky fewer than one does in a short write, and most slow ones turn round.	quiet, an open way		
+passage	CHECK-COIN-789.tsv	20	said	coin the rule would have to fail in our own empty sky, where no proof covers it.	empty space itself		
+passage	CHECK-COUNTS-872.md	99	said	"55 for an empty sky" → "55 with hardly any matter".	bare		
+passage	CHECK-EDGE-850.md	77	said	For "colours doubled", an empty sky and n's own lines.	quiet		
+passage	CHECK-EDGES-845.md	82	said	sign turned, 55 billion years, exact" is an empty sky's;	bare		
+passage	CHECK-EQNS-807.md	76	said	Empty sky, thin plane:	empty space itself		
+passage	CHECK-FLUX-839.md	84	said	e sides" follows** from one constant, a flat sky, an empty bulk and right angles (exact, k14).	not this		
+passage	CHECK-LANGUAGES-829.md	14	unsaid	"in the 64 clocks of a known white edge ...	quiet		
+passage	CHECK-LAWSKY-955.md	41	said	ime before.*» · «**The proof in print is for skies that are empty far out** (READ, 0808.3233:	empty space itself		
+passage	CHECK-LIT-807.md	59	said	their empty sky grows **twice** as fast;	bare		
+passage	CHECK-NOBODY-907.tsv	6	other words	chainmap.html Nobody has shown it, and with empty space round position n's face it doesn't hold We can't	quiet		
+passage	CHECK-OPEN2-784.md	64	said	Under an empty sky hardly anything comes back.</li>	quiet, an open way		
+passage	CHECK-ORIGIN-807.md	50	said	**No spring in an empty sky** (exact).	empty space itself		
+passage	CHECK-SHAPE-959.md	56	said	a body's matter is no empty sky.	empty space itself		
+passage	CHECK-SHAPE-959.md	104	said	a body's own matter is no empty sky)*» · «nothing:	empty space itself		
+passage	CHECK-SHAPE-959.tsv	8	said	bodies aren't empty sky;	empty space itself		
+passage	CHECK-WALKS-828.md	61	unsaid	e's width and 1e-7 get out in a white face's 64 clocks (estimate;	quiet		
+passage	CHECK-WORDS-872.tsv	41	said	EDGES-845.md 1 55 for an empty sky 55 with hardly any matter	bare		
+passage	CLOCKS-795.md	92	unsaid	- **The white face, from 23.5 to 63 clocks before the first light, and through the write** (computed;	quiet		
+passage	COIN-789.tsv	21	said	coin the rule would have to fail in our own empty sky, For the bounce, and for our sum with the bulk cut	empty space itself		
+passage	CROSSING-725.md	22	other words	In empty space it stays white for some 66 clocks.	quiet		
+passage	CROSSING-725.md	95	other words	*Nothing ordinary is in the way.** In a cold empty place not one quantum of the sky's light hits a small	quiet		
+passage	CROSSING-725.md	139	other words	empty space outside the face, and the README out before the white ends |	quiet		
+passage	CROSSING-725.md	156	other words	which takes as long as the write did.* Its "empty space outside" goes, and the row says that in empty sp	quiet		
+passage	CYPHER-LAWS-744.md	126	other words	n's mouth lasts until the README is out, and nothing falls in on it |	quiet		
+passage	DROPPED-971.tsv	120	unsaid	known law gives the white face 35.8 to 67 clocks RL and 25 rows 850's law, or a sky that holds nothing ba	quiet		
+passage	EDGE-745.md	37	said	In the 1+1 sum the empty sky's debt cancels it there.	empty space itself		
+passage	EDGE-745.md	47	said	, gives back at most that, and is zero in an empty sky.	quiet, an open way		
+passage	EDGE-806.md	116	other words	But that face only swallows, and nothing comes up from it.	not this		
+passage	EDGE-850.md	42	said	**what an empty sky leaves short, on n's own lines** (new) |	quiet		
+passage	EDGE-850.md	46	said	old light, loose charge, empty sky |	quiet		
+passage	EDGE-850.md	66	said	- **The weight floor and the empty sky's ending can't both be right** (new, deduced, e7).	quiet		
+passage	EDGE-850.md	82	other words	**(c) No room, so nothing falls in?** *Not exact for a black edge:* what falls in brings energy, and ener	not this		
+passage	EDGES-845.tsv	12	said	urned 1 1 18.2 18.2 61.5 61.5 falls in, pi x sky/c for an empty sky;	bare		
+passage	ELL-INDEX-890.tsv	75	said	what the empty sky leaves short on n's lines some r^-1 ~-0.38 2.2e-20 5.5e-22 EDGE-850 no - - G the trip	quiet		
+passage	FACE-END-726.md	29	said	what an empty sky leaves short at a face with a pull.	quiet		
+passage	FAR-MOUTH-743.md	7	said	The *debt* is the flow below nought that an empty sky lays on the white face.	quiet		
+passage	FAR-MOUTH-743.md	19	said	**A white mouth in an empty sky sends out no glow of its own** (exact in two directions;	quiet		
+passage	FAR-MOUTH-743.md	85	said	uld free a mouth with its full pull,** in an empty sky, and the face would still be one way.	quiet		
+passage	FAR-MOUTH-743.md	91	said	Is position n's sky empty, and does it matter?	quiet		
+passage	FAR-MOUTH-743.md	157	other words	It has a pull, as every still mouth in empty space has.	quiet		
+passage	FIND-968-U.md	25	said	an empty sky would win by e to the 10^120).	bare		
+passage	FIND-968-U.md	42	other words	nothing falls in on it;	quiet		
+passage	FLIP-841.md	24	unsaid	ms, and a white face with a pull ends after 64 clocks.	quiet		
+passage	FLIP-841.tsv	22	clocks	s is assumed (row RL) its pull ends it after 64 clocks, and the README needs a write stands, and is the o	quiet		
+passage	GAPS-8D-727.md	211	unsaid	7.** What a white face that glows does after 64 clocks (ONE 6).	quiet		
+passage	GLOW-743.md	12	said	An empty sky fails to send in what a face with pull needs, and that *debt* is enough.	quiet		
+passage	GLOW-743.md	16	said	n the glow.** It comes from the pull and the empty sky alone, and needs nothing below l5 to be there (ded	quiet		
+passage	GLOW-743.md	42	other words	:* `CROSSING-725.md`:96 has it outright, "In empty space that is a debt of energy".	quiet		
+passage	GLOW-743.md	50	said	An empty sky sends s = 0.	quiet		
+passage	GLOW-743.md	59	said	An empty sky sends nothing.	quiet		
+passage	GLOW-743.md	68	said	- The need + a white face + an empty sky → *the far debt*.	quiet		
+passage	GLOW-743.md	119	said	uantum light and matter on a given shape, an empty sky, and nothing odd for one who falls in.	quiet		
+passage	GLOW-743.md	126	said	*The far debt* comes from an empty sky with everyday waves, so it doesn't ask this.	quiet		
+passage	GLOW-743.md	131	said	empty sky?	quiet		
+passage	GLOW-743.md	146	said	**Debt:** what an empty sky leaves short at a face;	quiet		
+passage	GLOW-743.md	162	said	with pull needs something coming in from its sky, and an empty sky sends nothing.	quiet		
+passage	GLOW-AND-LAW-743.md	24	said	An empty sky sends none, and what is missing waits at its edge.	quiet		
+passage	GLOW-AND-LAW-743.md	78	said	what an empty sky leaves short at a white mouth's edge |	quiet		
+passage	GLOW-AND-LAW-743.md	171	other words	*For row RL, as a proposal:* "with empty space outside, its own pull ends such a face", for "its own glow	quiet		
+passage	HANDOVER-721.md	53	other words	- **A white face doesn't last.** In empty space at position n its own glow breaks it after some 66 clocks	quiet		
+passage	HANDOVER-735.md	184	said	The empty sky's own stress meets it there and ends the face.	quiet		
+passage	HANDOVER-735.md	187	other words	- *Here (picture A)* nothing waits closer than that.	not this		
+passage	HORIZON-GLOW-745.md	71	said	under an empty sky it gives |	empty space itself		
+passage	HORIZON-GLOW-745.md	80	said	It comes from an empty sky, it doesn't remember what fell in, and the hole pays for it.	empty space itself		
+passage	INTACT-788.md	92	said	In an empty sky they are.	quiet, an open way		
+passage	INTACT-788.md	107	said	An empty sky does no harm.	quiet, an open way		
+passage	LANGUAGES-829.md	69	unsaid	To run out in the 49 clocks that a known white edge lasts at the most M's README would need 2e+17;	quiet		
+passage	LAW-734.md	167	said	he smallest and the largest ell.) So under a sky as empty as ours the spread left is far too small, unles	quiet, an open way		
+passage	LAW-955.md	30	said	In print it stands for skies empty far out (READ, 0808.3233, Thm 6.1) and for skies that grow as ours doe	empty space itself		
+passage	LAWS-962.tsv	172	said	measured is our sky's growth ruled - an empty bulk of one depth through which our plane climbs (READ in t	not this		
+passage	LAWS-962.tsv	187	other words	'with empty space outside it does not' READ (Barceló and others;	quiet		
+passage	LAWS-968.tsv	187	unsaid	known law gives the white face 35.8 to 67 clocks FIND-968-B	quiet		
+passage	LINE-SUMS-751.md	15	unsaid	ill ends a white face with a pull after some 60 clocks (READ, 743).	quiet		
+passage	LIT-807.md	63	said	k any constant in an empty sky.	empty space itself		
+passage	LIT-807.md	75	said	k ≠ 1 in an empty sky only where some waves are *"probably strongly coupled"* (3.5);	empty space itself		
+passage	LITERATURE-734.md	80	other words	In empty space the rest flies out at once, as a burst.	quiet		
+passage	LITERATURE-743.md	32	other words	"Never black in empty space" (`FACE-END-726.md` 3) isn't general.** Arrechea, Liberati, Spadafora, Aug 20	quiet		
+passage	LITERATURE-748.md	44	said	e 10¹⁶ years at half a light-year, in a cold empty sky |	quiet, an open way		
+passage	M-RULINGS-2026-10-03.md	9006	other words	long as it went in, so RL's step fails with empty space outside position n's face, and FACE2s and FACE2'	quiet		
+passage	M-RULINGS-2026-10-03.md	9020	other words	Position n's face today, in empty space:	quiet		
+passage	M-RULINGS-2026-10-03.md	9317	other words	A still mouth in empty space glows whatever is inside (exact), so row QB's bounce doesn't let the README	quiet		
+passage	M-RULINGS-2026-10-03.md	9347	other words	let the README out", since a still mouth in empty space glows, M, verbatim:	quiet		
+passage	M-RULINGS-2026-10-03.md	9401	other words	row RL reads "with empty space outside, its own pull ends such a face" in place of "its own glow ends suc	quiet		
+passage	M-RULINGS-2026-10-03.md	14068	said	E's own size, a face that stays white and an empty sky can't all three be true, and which one goes isn't	quiet		
+passage	M-RULINGS-2026-10-03.md	14250	said	**Position n's sky isn't empty:	quiet		
+passage	MOTION-908.tsv	61	other words	RL FACE2 FACE2s the white face with empty space outside, its own pull ends such a face after 35.8 clocks	quiet		
+passage	NARRATIVE-AND-OPEN.md	313	other words	In empty space it lasts 66 clocks.	quiet		
+passage	NARRATIVE-AND-OPEN.md	467	other words	So nothing waits at a door, and what ended the other shapes doesn't end this one.	not this		
+passage	NOBODY-907.tsv	6	other words	worked for empty space, and it fails there;	quiet		
+passage	NOBODY-907.tsv	7	other words	worked for empty space, and it fails there;	quiet		
+passage	NOBODY-907.tsv	13	other words	worked for empty space, and it fails there;	quiet		
+passage	NOBODY-907.tsv	14	other words	worked for empty space, and it fails there;	quiet		
+passage	NOBODY-907.tsv	15	other words	worked for empty space, and it fails there;	quiet		
+passage	NOBODY-907.tsv	16	other words	worked for empty space, and it fails there;	quiet		
+passage	NOBODY-907.tsv	18	other words	worked for empty space, and it fails there;	quiet		
+passage	NOBODY-907.tsv	20	other words	worked for empty space, and it fails there;	quiet		
+passage	NOBODY-907.tsv	26	other words	worked for empty space, and it fails there;	quiet		
+passage	NOBODY-907.tsv	28	other words	worked for empty space, and it fails there;	quiet		
+passage	ONE-OBJECT-726.md	7	other words	-END-726.md` (what position n's face does in empty space), `ONE-SURFACE-LITERATURE-726.md` (what is publi	quiet		
+passage	ONE-OBJECT-726.md	28	other words	- **What position n's face becomes today, in empty space:** never black, in the model.	quiet		
+passage	ONE-OBJECT-726.md	46	other words	In a cold, empty place nothing is (725).	quiet		
+passage	ONE-OBJECT-726.md	138	other words	The mathematics of a glowing face in empty space goes against that, by some 24 to 27 powers of ten.	quiet		
+passage	ONE-OBJECT-726.md	161	unsaid	tles where it glows, and the far mouth lasts 70 to 350 clocks (computed).]*	quiet		
+passage	ONE-OBJECT-726.md	173	unsaid	- What a white face that glows does after 64 clocks.	quiet		
+passage	ONE-SURFACE-5D-726.md	14	other words	B, a white face that lasts some 66 clocks in empty space (face2_open W4), against a write of 4e25 to 9e28	quiet		
+passage	ONE-SURFACE-LITERATURE-726.md	29	other words	**A cold white face stands far longer in empty space than a glowing one:** some 10¹⁴ clocks against one s	quiet		
+passage	ONE-SURFACE-LITERATURE-726.md	89	other words	ck hole and a cold white hole, each alone in empty space, are not told apart by glow at all.* Only the di	quiet, and nothing heavy close by		
+passage	ONE-SURFACE-LITERATURE-726.md	231	other words	How a white hole ends in empty space	quiet		
+passage	ONE-SURFACE-LITERATURE-726.md	245	other words	urst, a black hole, or a remnant?** Alone in empty space and by classical gravity:	quiet		
+passage	ONE-SURFACE-LITERATURE-726.md	248	unsaid	For the register.* 725 has a white face last 66 clocks because its own glow piles up.	quiet		
+passage	ONE-SURFACE-LITERATURE-726.md	278	unsaid	- **The white face's 66 clocks.** holds for a face with glow.	quiet		
+passage	ONEWAY-772.md	14	said	In an empty sky next to nothing comes to go back.	quiet, an open way		
+passage	ONEWAY-772.md	68	said	**So in an empty sky, nobody.** In rock, thousands of charges would.	quiet, an open way		
+passage	ONEWAY-772.md	75	said	As what happens under an empty sky, yes.	quiet, an open way		
+passage	ONEWAY-772.md	146	said	empty sky:	quiet, an open way		
+passage	ONEWAY-772.md	158	said	he street stays open meanwhile, and under an empty sky nobody walks there.	quiet, an open way		
+passage	ONEWAY-775.md	84	said	in an empty sky n sends into the bulk only what came over, and loses nothing of its own.	quiet, an open way		
+passage	ONEWAY-775.md	127	said	during, in an empty sky |	quiet, an open way		
+passage	ONEWAY-775.md	150	said	open for anyone who would send, though in an empty sky nobody does.	quiet, an open way		
+passage	OPEN-CELLS-761.md	173	other words	*Empty round the mouth* (130):	quiet, and nothing heavy close by		
+passage	OPEN-ENDS-761.md	106	other words	pull ends it after 64 clocks, and nothing in empty space keeps it (726, 743, 748).	quiet		
+passage	OPEN-HOLDER-784.tsv	9	said	them the rule would have to fail in our own empty sky, where no proof covers it.	empty space itself		
+passage	OPEN-HOLDER-784.tsv	15	said	In an empty sky fewer than one does in a short write, and most slow ones turn round.	quiet, an open way		
+passage	OPEN-OPENING-761.md	24	said	It is broken in our own empty sky (O032).	empty space itself		
+passage	OPEN-OPENING-761.md	136	said	It falls in empty sky.	empty space itself		
+passage	OPEN-OPENING-761.tsv	5	said	it breaks in our own empty sky, by 7e41 READMEs from a metre out.	empty space itself		
+passage	OPEN-REST-784.md	17	said	dor make it impossible?** *Enough:* under an empty sky the neck owes nothing more to 386, 770 and 772.	quiet, an open way		
+passage	OPEN-WAY-784.tsv	3	other words	e 10²⁴ to 10²⁷ times longer than it lasts in empty space.	quiet		
+passage	OPEN-WAY-784.tsv	19	said	Under an empty sky hardly anything comes back.</li> It stands in the neck's own list and under the way ba	quiet, an open way		
+passage	OUR-MOUTH-743.md	14	clocks	Position n's face would still end after some 64 clocks:	quiet		
+passage	OWED-908.tsv	29	said	for any empty sky by STILL-817, S6 (READ) e01;	empty space itself		
+passage	OWNMOTION-952.md	40	said	**an empty closed sky, uneven, growing, full of strong waves** (o01, o02:	empty space itself		
+passage	OWNMOTION-952.md	41	said	an empty sky that grows unevenly, any number of ways (o03) |	empty space itself		
+passage	PASSAGE-SUMS-750.md	13	said	that gets off into its sky** (exact, if that sky is empty).	quiet, an open way		
+passage	PASSAGE-SUMS-750.md	27	said	*What comes out in (b)* is, in position n's sky, empty space (0.1).	quiet, an open way		
+passage	PASSAGE-SUMS-750.md	76	said	an empty sky's debt, then 64 e-folds.) *Evened out*:	quiet		
+passage	PLANES-MEET-742.md	36	other words	the inside can mend that.* A still mouth in empty space always glows, round or not (exact).	quiet, and nothing heavy close by		
+passage	PLANES-MEET-742.md	97	other words	**What decides is the glow, and not w.** In empty space a still mouth has its full glow, whatever is insi	quiet, and nothing heavy close by		
+passage	PLANES-MEET-742.md	104	said	ugh as light strung along the inside, and an empty sky at position n.* That is one of the two pictures of	quiet		
+passage	POINT-977.tsv	61	said	eavy as itself, under the same law and in an empty sky, the far end's outside is its own run backward, an	quiet, and nothing heavy close by		
+passage	POINT-977.tsv	62	said	eavy as itself, under the same law and in an empty sky, the far end's outside is its own run backward.	quiet, and nothing heavy close by		
+passage	POINT-977.tsv	74	said	In an empty sky, by known law followed for round waves only, its own glow ends it after 36 clocks for the	quiet		
+passage	POINT-977.tsv	79	said	In an empty sky, by known law followed for round waves only, a white face's own glow ends it after 36 clo	quiet		
+passage	RECORD-735.md	20	other words	**Every sum with the far mouth by itself in empty space falls short:** 35.8 to 67 clocks, or 64 to 131,	quiet		
+passage	RECORD-735.md	157	clocks	**RL** “its own glow ends such a face after 35.8 clocks of r_h/c for the example README, 66 to 67 for a	quiet		
+passage	RELEASE-ROWS-722.md	97	unsaid	not out by 66 clocks, the white face is over and the README still in it.	quiet		
+passage	RELEASE-ROWS-725.md	7	other words	two cases.** (a) Position n's face stands in empty space:	quiet		
+passage	RELEASE-ROWS-725.md	35	other words	holds in a cold, empty place |	quiet		
+passage	RELEASE-ROWS-725.md	41	other words	in empty space that face stays white for 35.8 clocks of r_h/c for the example README, 66 to 67 for a body	quiet		
+passage	RESONANCE-SUMS-755.md	110	said	An empty sky has no echo.	quiet, an open way		
+passage	ROOM-734.md	180	other words	In empty space it stays white 1.2 to 1.6 clocks longer (35.8 becomes 37.3;	quiet		
+passage	ROOMIER-971.md	35	said	ln(1.17 N_h) clocks in an empty sky, 87.3 here;	quiet		
+passage	ROOMIER-971.md	88	unsaid	eworded:** RL ("a face of room N^(4/3) lasts 87 clocks, and the README is out in 9.24/g"), FACE2s, FACE2,	quiet		
+passage	ROOMIER-971.md	134	said	own size, a face that must stay white and an empty sky can't all three hold.	quiet		
+passage	ROWS-861.md	23	other words	with empty space outside it does not" |	quiet		
+passage	ROWS-971-A.tsv	13	other words	a white face in empty space ends after 35.8 clocks (a18) lemmas/o1c_oneway.py:21;	quiet		
+passage	ROWS-971-D.md	45	said	and its weight too, counted from that of the empty sky it rests in;	empty space itself		
+passage	ROWS-971-E.md	86	said	under an empty sky it ends in 66 clocks, 2e-24 of the shortest write;	quiet		
+passage	ROWS-971-E.tsv	4	said	with an empty sky over there the face ends in 66 clocks, with a sky that sends in as much as the light ta	quiet		
+passage	ROWS-971-E.tsv	6	said	with an empty sky over there the face ends in 66 clocks, with a sky that sends in as much as the light ta	quiet		
+passage	ROWS-971-E.tsv	9	said	with an empty sky over there the face ends in 66 clocks, with a sky that sends in as much as the light ta	quiet		
+passage	ROWS-971-E.tsv	10	other words	the same laws, the same E, an empty place:	bare		
+passage	ROWS-971-E.tsv	14	said	with an empty sky over there the face ends in 66 clocks, with a sky that sends in as much as the light ta	quiet		
+passage	ROWS-971-F.md	5	said	*Empty sky*:	quiet		
+passage	ROWS-971-F.md	10	said	wn law goes against it.** A white face in an empty sky lasts ln(1.2 N) clocks, and the README needs 0.036	quiet		
+passage	ROWS-971-F.md	58	said	white far end, under the same law and in an empty sky, its outside is ours run backward, and a plane thr	quiet, and nothing heavy close by		
+passage	ROWS-971-F.md	59	said	white far end, under the same law and in an empty sky, its outside is the black one's run backward.	quiet, and nothing heavy close by		
+passage	ROWS-971-F.md	72	said	In an empty sky its own pull ends it after ln(1.2 N) clocks:	quiet		
+passage	ROWS-971-F.md	74	said	In an empty sky its own pull ends it after 4 ln(3.6 N) clocks of GM/c³, 614 to 620 at the widest.	quiet		
+passage	ROWS-971-F.md	79	said	In an empty sky a white face of N bits' room lasts ln(1.2 N) clocks.	quiet		
+passage	ROWS-971-F.md	96	said	o the claim can't be derived.** An n with an empty sky keeps every solid law, and there it is false.	quiet		
+passage	ROWS-971-F.md	116	said	counter-case:** an n with an empty sky (c10).	quiet		
+passage	ROWS-971-F.md	136	clocks	** That a white face ends by its own pull in ln(1.2 N) clocks:	quiet		
+passage	ROWS-971-F.tsv	4	said	white far end, under the same law and in an empty sky, its outside is ours run backward, and a plane thr	quiet, and nothing heavy close by		
+passage	ROWS-971-F.tsv	5	said	white far end, under the same law and in an empty sky, its outside is the black one's run backward.	quiet, and nothing heavy close by		
+passage	ROWS-971-F.tsv	18	said	In an empty sky its own pull ends it after ln(1.2 N) clocks:	quiet		
+passage	ROWS-971-F.tsv	20	said	In an empty sky its own pull ends it after 4 ln(3.6 N) clocks of GM/c³, 614 to 620 at the widest.	quiet		
+passage	ROWS-971-F.tsv	25	said	L189 leans on dropped laws In an empty sky a white face of N bits' room lasts ln(1.2 N) clocks.	quiet		
+passage	ROWS-971.tsv	44	said	and its weight too, counted from that of the empty sky it rests in.	empty space itself		
+passage	ROWS-971.tsv	98	said	eavy as itself, under the same law and in an empty sky, the far end's outside is its own run backward, an	quiet, and nothing heavy close by		
+passage	ROWS-971.tsv	99	said	eavy as itself, under the same law and in an empty sky, the far end's outside is its own run backward.	quiet, and nothing heavy close by		
+passage	ROWS-971.tsv	112	said	In an empty sky, by known law followed for round waves only, its own glow ends it after 36 clocks for the	quiet		
+passage	ROWS-971.tsv	114	said	In an empty sky, by known law followed for round waves only, its own glow ends it after 614 to 620 clocks	quiet		
+passage	ROWS-971.tsv	117	other words	ein's law inside, down to the turn Inside an empty round hole without spin all that falls is at the middl	not this		
+passage	ROWS-971.tsv	119	said	NOLOSS (L007) In an empty sky, by known law followed for round waves only, a white face's own glow ends i	quiet		
+passage	SIGNS-741.md	34	unsaid	tles where it glows, and the far mouth lasts 70 to 350 clocks (735).	quiet		
+passage	STROKE-755.md	28	unsaid	ck there, and the door that shuts after some 64 clocks, are what stands in the way.	quiet		
+passage	SURVEY-815.tsv	109	said	Heat of a neighbour's empty sky heat depth in a neighbour - 1 K at the most colder than ours READ places8	the night between stars		
+passage	TOPS-953.md	62	said	a body's own matter is no empty sky)* |	empty space itself		
+passage	TOPS-953.tsv	20	said	2b any empty sky, turning holes and waves in it, goes under the same W same W exact;	empty space itself		
+passage	WALK-B2-828.md	96	said	An empty sky doesn't.	quiet, an open way		
+passage	WALK-B2-828.tsv	204	said	ONEWAY-772, 0 9 t H8 sums under an empty sky nobody does	quiet, an open way		
+passage	WALK-F1-828.md	109	unsaid	n, RL, Wall's rule, the hill, a white face's 64 clocks, light handed over.	quiet		
+passage	WALK-F2-828.tsv	84	other words	the face's time in empty space ln(2 E/one clock's glow) (face2_open W4, handover C7, C8);	quiet		
+passage	WALK-F2-828.tsv	89	other words	act) 'the README arrives whole' in place of 'nothing comes back' (788) -	not this		
+passage	WARPTHEOREM.md	120	other words	with empty space outside it, t_q = 35.8 clocks (620).	quiet		
+passage	WARPTHEOREM.md	914	other words	- **What position n's face becomes today, in empty space** (`FACE-END-726.md`):	quiet		
+passage	WARPTHEOREM.md	926	other words	*So RL's step fails if position n's face has empty space outside it.** The face stays white for 66 clocks	quiet		
+passage	WARPTHEOREM.md	4111	other words	*A body's white face lasts 66 to 67 clocks** in position n's vacuum (35.8 is the example's).	quiet		
+passage	WARPTHEOREM.md	4127	other words	locks among ordinary things, and 620 only in empty space.	quiet		
+passage	WARPTHEOREM.md	4505	said	At a white face under an empty sky it is what is missing.	quiet		
+passage	WARPTHEOREM.md	4802	unsaid	2's face at the large end is open at most 2.67×10⁻³ clocks at r₀ = 10ℓ on your 139 (1)'s quarter, fallin	not this		
+passage	WARPTHEOREM.md	6551	other words	and with empty space outside, its own pull ends such a face after 35.8 clocks of r_h/c for the example RE	quiet		
+passage	WHICH-742.md	18	other words	Empty space alone doubles its colours after 64 clocks (computed).	quiet		
+passage	WHICH-742.md	54	said	empty sky at n;	quiet		
+passage	WHICH-742.md	98	other words	41.** If the one face opens *all at once* in empty space, the opening leaves a hundredth of a quantum on	empty space itself		
+passage	WHICH-742.md	122	said	an empty, cold sky at n;	quiet		
+passage	WHITE-736.tsv	52	other words	whole) Alone in empty space it fails:	empty space itself		
+passage	WHITE-736.tsv	60	said	WH-T41 WH The sky's past horizon in an empty expanding universe solution 4 L 1 - x**2/L**2 1 - x**2/L**2	bare		
+passage	WHITE-756.md	73	said	Instead an empty sky leaves its face a debt of like size |	quiet		
+passage	WHITE-756.md	93	said	an empty, cold sky |	quiet		
+passage	WHITE-756.md	97	said	The empty sky's debt stays |	quiet		
+passage	WHITE-756.md	154	said	read its *pull*, or what an empty sky leaves short (743, 745).	quiet		
+passage	WHITE-KINDS-756.md	11	said	The *debt* is what an empty sky leaves short at a warm face (743).	quiet		
+passage	WHITE-KINDS-756.md	111	said	1 an empty, cold sky |	quiet		
+passage	WHITE-LEDGER-756.md	114	said	Heat, an empty sky and friction have an arrow.	quiet		
+passage	WHITE-LEDGER-756.tsv	35	unsaid	bit or two for each clock BOUNCE-OPEN-725.md:64 a bit or two for each clock computed answered On the same	not this		
+passage	WHITE-LEDGER-756.tsv	64	other words	READ asked, not settled If it always holds, nothing comes out of a white mouth fed from another universe	not this		
+passage	WHITE-OURS-756.md	128	unsaid	ks too.* A white face with a pull lasts some 64 of its own clocks.	quiet		
+passage	WHITE-OURS-756.md	146	said	est mass* has no echo at all (READ), and the empty sky's debt still ends it at 64.	quiet		
+passage	WORDS-971.tsv	23	said	and its weight too, counted from that of the empty sky it rests in;	empty space itself		
+passage	WORDS-971.tsv	90	said	own size, a face that must stay white and an empty sky can't all three hold.	quiet		
+passage	WORM-736.tsv	15	unsaid	e light-like shell with negative energy some 66 clocks for the white side (record) IT IS black hole, whit	quiet		
+passage	WORM-736.tsv	17	other words	ocks from birth to pinch (record, exact) one empty space holds the black hole, the white hole and the bri	not this		
+passage	WORMHOLE-LASTS-735.md	65	other words	light stirred up out of empty space takes all of E in |	empty space itself		
+passage	WORMHOLE-LASTS-735.md	96	unsaid	low the write, and there the far mouth lasts 70 to 350 clocks (computed, W9).	quiet		
+passage	WRAPPED-886.md	64	said	in empty sky after 33 s.	quiet		
+passage	WRAPPED-886.md	67	said	The empty sky has shut it at 44;	quiet		
+passage	WRAPPED-886.tsv	29	said	the same in empty sky, one old grain waiting 33.2 33.2 s computed w13	quiet		
+passage	ZENO-LONG-748.md	69	unsaid	ne quantum ends a white face with pull after 63 clocks (READ);	quiet		
+passage	chainmap.html	431	other words	We worked it for empty space, and there it doesn't (722, 726).	quiet		
+passage	chainmap.html	494	other words	's face would have to last that long, and in empty space it is spoilt after 18 to 64 of the hole's clocks	quiet		
+passage	chainmap.html	539	other words	In empty space that face is spoilt after 18 to 64 clocks, and a write takes 10²⁵ or more (<a href="#strok	quiet		
+passage	chainmap.html	567	other words	We worked it with empty space round position n's face, and there it doesn't hold (<a href="#schedule">725	quiet		
+passage	chainmap.html	786	other words	in empty space that face doesn't last (726).]</i></div><details class="was-note"><summary>Notes on the ch	quiet		
+passage	chainmap.html	787	other words	in empty space that face doesn't last (726).]</i></div><details class="was-note"><summary>Notes on the ch	quiet		
+passage	chainmap.html	836	other words	as shown that the face lasts so long, and in empty space it doesn't (row RL, 743).] The corridor lasts as	quiet		
+passage	chainmap.html	846	other words	In empty space position n's mouth has a pull, and that spoils the way out within 64 clocks, where a write	quiet		
+passage	chainmap.html	854	unsaid	by Hawking emission over the hole's life, 8.57×10¹⁴ clocks, and the energy is ours.	not this		
+passage	chainmap.html	856	other words	and with empty space outside, its own pull ends such a face after 35.8 clocks of r_h/c for the example RE	quiet		
+passage	chainmap.html	917	other words	But in empty space it has a pull, and whatever drifts up to it waits at its door.	quiet		
+passage	chainmap.html	1014	other words	k's own far face has no length along it, but nothing comes back up from it (<a href="#edge806">806</a>).<	not this		
+passage	chainmap.html	1050	other words	In empty space it doesn't (<a href="#faceend">what it becomes</a>).	quiet		
+passage	chainmap.html	1079	other words	In empty space it doesn't, by 24 to 27 powers of ten (<a href="#faceend">what it becomes</a>).</li> </ul>	quiet		
+passage	chainmap.html	1150	other words	, 10²⁴ to 10²⁷ times longer than it lasts in empty space (<a href="#schedule">725</a>).	quiet		
+passage	chainmap.html	1226	said	In an empty sky fewer than one does in a short write, and most slow ones turn round.	quiet, an open way		
+passage	chainmap.html	1246	said	cut, the rule would have to fail in our own empty sky, where no proof covers it.	empty space itself		
+passage	chainmap.html	1282	said	Under an empty sky hardly anything comes back.</li>	quiet, an open way		
+passage	chainmap.html	1363	other words	<li>What position n's face becomes in empty space:	quiet		
+passage	chainmap.html	1620	other words	how long position n's face stays white in empty space"><text class="pt" x="70" y="28">goes in here</text>	quiet		
+passage	chainmap.html	1626	other words	But in empty space its own pull spoils it from about 64 clocks on, when at most some 40,000 bits of 2.5×1	quiet		
+passage	chainmap.html	1630	other words	row RL's step fails if position n's face has empty space outside it,</b> and nineteen rows name RL.	quiet		
+passage	chainmap.html	2075	said	An empty sky does no harm.</li>	quiet, an open way		
+passage	chainmap.html	2085	said	<li><b>In an empty sky next to nothing comes back by itself.</b> A bar against someone who sends is missi	quiet, an open way		
+passage	chainmap.html	2224	other words	A still mouth in empty space always has its full pull, round or not (exact).	quiet, and nothing heavy close by		
+passage	chainmap.html	2336	said	<li><b>The debt</b> is what an empty sky leaves short at a white mouth.	quiet		
+passage	chainmap.html	2404	other words	It has no glow of its own, but with empty space round it it has a pull, and then the way out is spoilt af	quiet		
+passage	chainmap.html	2445	said	h a pull, nothing stirred up</td><td>what an empty sky leaves short, or the README's own light turned bac	quiet		
+passage	chainmap.html	2449	said	e one hole's own lines (850)</td><td>what an empty sky leaves short on those lines</td><td>44 to 48 clock	quiet		
+passage	chainmap.html	2453	said	One speck of light is enough, and even an empty sky does it.	quiet		
+passage	chainmap.html	2454	said	Without them the empty sky does its harm first, at 64.</p> <details class="list"><summary>What comes out	quiet		
+passage	chainmap.html	2456	said	"news"><b>Since 734:</b> this counts what an empty sky leaves short, and leaves out what the turn stirs u	quiet		
+passage	chainmap.html	2457	said	An empty sky sends that face less than it needs.	quiet		
+passage	chainmap.html	2504	unsaid	Its white edge would last 44 to 48 clocks by known law, and the leaving takes far longer (<a href="#edge8	quiet		
+passage	chainmap.html	2506	unsaid	s a pull again, and then the far mouth lasts 70 to 350 clocks.	quiet		
+passage	chainmap.html	3046	said	If that sky is empty, whatever is found there came out of the corridor.</figcaption></figure> <ul>	quiet, an open way		
+passage	chainmap.html	3103	said	Its empty sky would be at some 1 K.</li>	the night between stars		
+passage	chainmap.html	4782	unsaid	d>In part</td><td>By itself it is over after 64 clocks at the most.	quiet		
+passage	chainmap.html	5190	other words	In empty space the far face doesn't last that long, and the bounce as we drew it stirs up more light than	quiet		
+passage	chainmap.html	5199	other words	far face has to stay white that long, and in empty space it doesn't.	quiet		
+passage	chainmap.html	5200	other words	Today's far face, in empty space, never turns black in our model.	quiet		
+passage	chainmap.html	5223	other words	A still mouth in empty space always has its full pull, whatever is inside, so today's bounce doesn't let	quiet		
+passage	chainmap.html	5288	other words	k's own far face has no length along it, but nothing comes up from it (<a href="#edge806">more</a>).	not this		
+passage	chainmap.html	5799	clocks	m its own flux ends it as a white hole after 35.8 clocks (face2_open.py) -- so the theorem stops there, w	quiet		
+passage	cypher-laws-2026-12-25/LAWS.md	13	other words	empty round our mouth |	quiet, and nothing heavy close by		
+passage	cypher-laws-2026-12-25/LAWS.md	35	other words	room for N bits has one exact size, and with empty space round it one exact energy.	quiet, and nothing heavy close by		
+passage	cypher-laws-2026-12-25/LAWS.md	37	other words	still, with empty space round it, it has its full pull.	quiet, and nothing heavy close by		
+passage	cypher-laws-2026-12-25/LAWS.md	44	other words	**One face isn't in empty space.** On the one face there is always a density, set by the face's own shape	quiet, and nothing heavy close by		
+passage	cypher-laws-2026-12-25/LAWS.md	47	other words	empty round our mouth;	quiet, and nothing heavy close by		
+passage	cypher-laws-2026-12-25/LAWS.md	48	other words	gravity can be written that has them as its empty space, with light getting through.	empty space itself		
+passage	cypher-laws-2026-12-25/LAWS.md	57	unsaid	there, so its colours are doubled after some 64 clocks.	quiet		
+passage	cypher-laws-2026-12-25/LAWS.md	58	other words	nothing falls in at n |	quiet		
+passage	cypher-laws-2026-12-25/LAWS.md	59	other words	nothing falls in at n |	quiet		
+passage	cypher-laws-2026-12-25/LAWS.md	61	other words	empty round our mouth;	quiet, and nothing heavy close by		
+passage	cypher-laws-2026-12-25/LAWS.md	63	other words	h narrower than the mouth makes light out of empty space, and makes light that is there far more.	empty space itself		
+passage	cypher-laws-2026-12-25/LAWS.md	81	said	**An empty sky leaves a debt.** A white mouth with a pull needs light coming in from its sky;	quiet		
+passage	cypher-laws-2026-12-25/LAWS.md	123	other words	Nothing at all falls in on position n's white mouth while the README comes out.	quiet		
+passage	laws-962/LAWS-962-A.tsv	40	other words	'with empty space outside it does not' READ (Barceló and others;	quiet		
+passage	laws-962/LAWS-962-B.tsv	27	unsaid	shut from outside after 44 to 48 clocks row RL if M wants it;	quiet		
+passage	laws-962/LAWS-962-E.tsv	22	unsaid	the edge is gone after some 48 clocks, and the leaving takes 6e18 or more row RL names it as theorized;	quiet		
+passage	lemmas/RELEASE-PROOF.md	11	other words	how long position n's face stays white in empty space;	quiet		
+passage	lemmas/RELEASE-PROOF.md	15	other words	at position n's face lasts that long.** With empty space outside it, it doesn't.	quiet		
+passage	lemmas/RELEASE-PROOF.md	21	other words	Parts 1 and 3 take empty space outside it, and the row's step can't (726).	quiet		
+passage	lemmas/RELEASE-PROOF.md	35	other words	hite for a time that can be worked out.** In empty space the face's own glow is a flow of negative energy	quiet		
+passage	lemmas/RELEASE-PROOF.md	85	other words	ng as the write did.** By Part 1 a face with empty space outside it doesn't:	quiet		
+passage	lemmas/RELEASE-PROOF.md	90	other words	Part 6 shows that this can't be with empty space outside.	quiet		
+passage	places800/check/CHECK-COMPARE-800.md	69	said	**So their *empty sky* is at 1 K, not their world.**	the night between stars		
+passage	places800/check/CHECK-COMPARE-800.md	83	said	at most 0.33 to 0.45, their empty sky at 1 K.	the night between stars		
+passage	places800/check/CHECK-COMPARE-800.md	100	said	A universe beside ours needs a colder empty sky, though its suns may be as warm as ours.	the night between stars		
+passage	places800/compare/COMPARE-800.md	14	said	at most 0.33 to 0.45, their empty sky at 1 K.	the night between stars		
+passage	places800/cx/CX-800.md	19	unsaid	:** by known laws a white face is shut after 64 clocks, and this one shines 3e26 or 1e27 times as long (R	quiet		
+passage	throat-laws-2026-12-27/LAWS.md	59	unsaid	ll first, waits there and ends it after some 64 clocks, or 1e10 at a cold one.	quiet		
+passage	throat-laws-2026-12-27/LAWS.md	127	other words	** Nothing goes in at position n's mouth, so nothing comes back while the way is open.	not this		
+passage	CHECK-ONEWHOLE-960.md	32	unsaid	oose.** *(Q2) For the crossing stand M's 21, 57 and 724, by the hole's own clock;* for the running out M'	not this		
+passage	FACE-END-726.md	152	unsaid	Where rows say the face "lasts 66 clocks":	quiet		
+passage	FAR-MOUTH-743.md	148	unsaid	.** I set out to show that the claim ends at 42 clocks, and it doesn't.	quiet		
+passage	FIND-968-G.tsv	12	unsaid	o looks 2402.06009 p.2 "the door shuts after 64 clocks";	quiet		
+passage	FLIP-841.md	55	unsaid	its pull ends it after 64 clocks, and the README needs a write → **stands, and is the one debt left:** on	quiet		
+passage	GAPS-8D-727.md	147	unsaid	The write's length, 64 clocks and 120 to 131 clocks all stay.	quiet		
+passage	GAPS-971.md	39	unsaid	**known law is against it:** it ends after 35.8 to 67 clocks |	quiet		
+passage	HANDOVER-721.md	14	unsaid	own law such a face can stay white for some 66 of its clocks, a clock being the time light takes across	quiet		
+passage	KINDS-802.tsv	5	unsaid	shut after 18 to 64 clocks in order;	quiet		
+passage	LAWS-962.tsv	82	unsaid	ght a limit at the grain ends the pile-up at 42 clocks;	quiet		
+passage	M-RULINGS-2026-10-03.md	4187	unsaid	the hold is the write, at least 66,980 clocks, within the life 8.57e14 clocks, 1.28e10-fold, and survives	not this		
+passage	M-RULINGS-2026-10-03.md	4429	unsaid	for the hole's life after (336), the write's 66,980 clocks the approach;	not this		
+passage	RELEASE-ROWS-722.md	58	unsaid	against the hole's life 66 clocks are as good as 2 |	quiet		
+passage	RELEASE-ROWS-722.md	98	unsaid	the white time there is 620 clocks of GM/c^3 at the Earth cap |	quiet		
+passage	RELEASE-ROWS-725.md	32	unsaid	white 66 clocks, open 10²⁵ to 10²⁸ |	quiet		
+passage	RELEASE-ROWS-725.md	34	unsaid	ng enters a face while it is white, and that 66 clocks cover the passage |	quiet		
+passage	ROWS-971-A.tsv	11	unsaid	lasting goes against known law, which gives 35.8 clocks (a18);	quiet		
+passage	STROKE-755.md	101	unsaid	ainst the pull, which ends the way out after 64 clocks at the most;	quiet		
+passage	STUDIED-767.md	62	unsaid	white side, and by known law its edge lasts 44 to 48 clocks there, where the README's leaving takes 6 ×	quiet		
+passage	STUDIED-767.tsv	27	unsaid	white side, and by known law its edge lasts 44 to 48 clocks there, where the README's leaving takes 6 ×	quiet		
+passage	WARPTHEOREM.md	985	unsaid	record's own law it can stay white for some 66 clocks, and in that time everything known brings out 5 bi	quiet		
+passage	WARPTHEOREM.md	2401	unsaid	r shorter than the small end's crossing in 4.79 clocks;	not this		
+passage	WARPTHEOREM.md	5997	unsaid	In position 2's vacuum it would last 35.8 clocks (620), 17.9 (155) times longer;	quiet		
+passage	WARPTHEOREM.md	6534	unsaid	e14 clocks of r_h/c (the energy's delivery 9.49 clocks, 437);	not this		
+passage	WARPTHEOREM.md	6535	unsaid	) clocks of GM/c^3 (the energy's delivery 28.48 clocks) |	not this		
+passage	WHITE-OURS-756.md	19	unsaid	With one quantum waiting, a release may last 64 clocks if the mouth keeps its size, and only **34** if it	quiet		
+passage	chainmap.html	831	unsaid	the energy's own delivery 9.49 clocks, 437), then through the hole's life, 8.57×10¹⁴ clocks.	not this		
+passage	chainmap.html	835	unsaid	e14 clocks of r_h/c (the energy's delivery 9.49 clocks, 437);	not this		
+passage	chainmap.html	857	unsaid	In position 2's vacuum it would last 35.8 clocks, 17.9 times longer;	quiet		
+passage	chainmap.html	858	unsaid	in position 2's vacuum it would last 620 clocks, 155 times longer;	quiet		
+passage	chainmap.html	948	unsaid	ne is ended by what waits at its door, after 64 clocks.	quiet		
+passage	chainmap.html	1562	unsaid	But such a face can stay white for some 66 of its clocks only, and light crosses its radius in one.	quiet		
+passage	laws-962/LAWS-962-C.tsv	28	unsaid	ght a limit at the grain ends the pile-up at 42 clocks;	quiet		

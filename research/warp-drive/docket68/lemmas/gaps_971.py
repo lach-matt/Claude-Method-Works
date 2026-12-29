@@ -3,6 +3,7 @@
 register, the two lists and the page; every change of words carried. --selftest, --mutants, --words (stdlib only)."""
 import collections
 import csv
+import glob
 import os
 import re
 import sys
@@ -94,6 +95,10 @@ def g09(T):
 def g10(T):
     """every change of words is carried: the new text stands in its page, the old one doesn't"""
     P = {n: flat(rd(n)) for n in {w["page"] for w in T["words"]}}
+    for f in glob.glob(os.path.join(P68, "WORDS-9[89]?.tsv")):      # changed since: the list has what stood
+        for l in open(f, encoding="utf-8").read().split("\n"):
+            c = l.split("\t"); n = c[0].split(",")[0]
+            if n in P and len(c) > 2: P[n] = P[n].replace(flat(c[2]), flat(c[1]))
     bad = []
     for w in T["words"]:
         new, old = flat(w["new"]).replace("|", "/"), flat(w["old"]).replace("|", "/"); p = P[w["page"]].replace("|", "/")

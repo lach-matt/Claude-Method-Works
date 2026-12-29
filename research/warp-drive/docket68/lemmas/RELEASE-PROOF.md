@@ -19,8 +19,9 @@ Labels: proved; computed (exact, or with its model named); READ; assumed; theori
 ## 1. Hypotheses
 
 - **H1.** Position n has the white hole that the bounce gives: N bits, the energy E(N) of our hole's law. Parts 1 and 3
-  take empty space outside it, and the row's step can't (726). Its face is white because the README leaves by it, as
-  ours is black because the README goes in there (M's 726). *Standing:* row QB, computed · theorized; M's 273, 447, 270.
+  take a quiet sky outside it (nothing comes near the face; n may hold matter, 984), and the row's step can't (726). Its
+  face is white because the README leaves by it, as ours is black because the README goes in there (M's 726).
+  *Standing:* row QB, computed · theorized; M's 273, 447, 270.
 - **H2.** At the small end the hole is five-dimensional and far thinner than ℓ, with the same G₅ as ours (`one_g5.py`).
   At the large end it is a four-dimensional one. *Standing:* the record's two ends.
 - **H3.** The README is held whole through the write and released at its end (M's 432, 163), and the face closes when

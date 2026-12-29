@@ -32,13 +32,13 @@ the hole glows the README out in 4.5 minutes; 3 hours, for one E (735); 109, 163
 - **The turn:** two clocks of the hole's own time across, π/2 of that in four directions (QB, 5). No N in it.
 - **Coming out:** as long as going in, if the law runs alike backward (BACK). No quicker by any free thing: the same
   law binds the way out, with the face shrinking as the README leaves (390).
-- **The face** (known law for round waves, record): ln(1.17 N_h) clocks in an empty sky, 87.3 here; more with fewer
-  kinds. What waits at a shrinking face gains e in each of its *present* clocks (record, 850): 1.6 e-folds a clock if
-  the last layer leaves first (exact, r04). *If the first does, the last and broadest can't leave by a face that is
-  nearly gone, by this rule; sent more evenly it takes 6.5 clocks each way and 14 e-folds (R2).* *For waves that aren't
-  round:* the gain of e a clock is each patch's own and holds for any shape; when what waits closes a black edge is
-  worked for round shells only (READ, 1511.00633). Print has the mended turn "shorter than m log m" (READ, 1512.04566):
-  the same log.
+- **The face** (known law for round waves, record): ln(1.17 N_h) clocks in a quiet sky (nothing comes near the face; n
+  may be full), 87.3 here; more with fewer kinds. What waits at a shrinking face gains e in each of its *present* clocks
+  (record, 850): 1.6 e-folds a clock if the last layer leaves first (exact, r04). *If the first does, the last and
+  broadest can't leave by a face that is nearly gone, by this rule; sent more evenly it takes 6.5 clocks each way and 14
+  e-folds (R2).* *For waves that aren't round:* the gain of e a clock is each patch's own and holds for any shape; when
+  what waits closes a black edge is worked for round shells only (READ, 1511.00633). Print has the mended turn "shorter
+  than m log m" (READ, 1512.04566): the same log.
 - **The least room** (computed, r04): 2.8e37, 3.2e37, 3.6e37 bits as light, for 1, 1.6, 2.24 e-folds a clock; 7.4e36
   to 9.6e36 with all kinds. That is N^1.318 to N^1.323, and N^1.298 to N^1.302. **4/3 is the least exponent that
   serves every N** (Lean: at 5/4 it fails from N = 16^10 on). *At fixed size* the leaving takes 0.087 N clocks: F's
@@ -132,14 +132,14 @@ the hole glows the README out in 4.5 minutes; 3 hours, for one E (735); 109, 163
 | **roomier** | N^(4/3) | 2.0e6 E | 4.6 clocks | 4.6, against 87 | no | **yes, in the sums** |
 
 **So:** by the face's law as it stands, no hole of the README's own size lets it out in time (exact on it; Lean). *That
-much is shown: own size, a face that must stay white and an empty sky can't all three hold. Which gives way the math
-doesn't say, so it demands nothing of 162 yet (940, R2).* Of the ways with a white face only the roomier one passes this
-one test. It isn't shown to work: owed are the turn of a flash, the face's end for our waves, a flash that isn't thrown
-back, and its source. *Closed here:* how the README is aimed, sorted, read out, told apart or kept together. *Closed
-here:* what sends the stream to one place or as one. *Closed here:* whose sky the far face opens in. *Closed here:* any
-other sky's part in keeping a face white. **Least sure.** The face's law itself, never seen. The share thrown back as
-pairs. The e-folds of a shrinking face. *F's page had* 4e37 bits, 1,200 times as wide, 1.4e6 E at ten clocks: right but
-for the growing face, a third more room.
+much is shown: own size, a face that must stay white and a quiet sky (nothing comes near the face; n may be full) can't
+all three hold. Which gives way the math doesn't say, so it demands nothing of 162 yet (940, R2).* Of the ways with a
+white face only the roomier one passes this one test. It isn't shown to work: owed are the turn of a flash, the face's
+end for our waves, a flash that isn't thrown back, and its source. *Closed here:* how the README is aimed, sorted, read
+out, told apart or kept together. *Closed here:* what sends the stream to one place or as one. *Closed here:* whose sky
+the far face opens in. *Closed here:* any other sky's part in keeping a face white. **Least sure.** The face's law
+itself, never seen. The share thrown back as pairs. The e-folds of a shrinking face. *F's page had* 4e37 bits, 1,200
+times as wide, 1.4e6 E at ten clocks: right but for the growing face, a third more room.
 
 **For M, in plain words.** Does the math demand that 162 give way? Not yet. By the laws we know, a
 hole no larger than the README can't let it out before the white face ends. A much roomier hole can. The README is

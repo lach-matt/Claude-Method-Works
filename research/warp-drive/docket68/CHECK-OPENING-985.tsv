@@ -1,0 +1,130 @@
+kind	where	their word	my word	why	how sure; check
+claim	SKY-984, words	quiet: nothing reaches the face while it lasts	quiet: nothing of n's sky comes near the face while the README leaves	at a white face nothing ever arrives, in any sky; so by its letter every sky is quiet	exact; Lean every_sky_is_quiet_by_the_letter
+claim	SKY-984 and OPENING-985	the face ends after 66 clocks; the opening stays white	the white edge never changes; what ends is the README's way out	one word was used for two edges	exact; s03
+claim	SKY-984 and OPENING-985	66 clocks; 64 clocks	64	README as one lump, or as a stream with its colours doubled; the later word is 64	computed; s15
+claim	OPENING-985, 0.1	takes nothing is why things wait	the pull is, with light that leaves late	the past of a point in empty room takes nothing, closes at light's pace, weighs nothing, and nothing waits at it	exact; s01, s02; Lean closing_edge_takes_nothing, fourth_way
+claim	OPENING-985, 0.1	758 and 985 (2) mend the same thing in opposite ways; you can't have both	M's 758, 985 and 986 say one thing; the open throat was the board's	COIN-758.md, 1.4 times as wide, no face, two ways; 772 goes against it	READ in M's words
+claim	OPENING-985, 0.2	an edge that takes nothing by law weighs something	one that takes nothing and stays	a closing edge weighs nothing; the page's own last clock is one	exact; s01
+claim	OPENING-985, words	the face is no part of n: exact	exact, but put into the word n's sky: all outside it; said anew: reached from far off and seen from there	print: the past event horizon bounds that room; of all n can ever see it is a part	exact; READ 1412.8379, p. 20
+claim	OPENING-985, 2	three things wait	also light the turn stirs up, our glow coming through, charge turned far out, the bulk's waves	18 clocks; at most 0.7 clocks; 1e4 and 130 clocks; 3e-27 and 5e-21 hits a write	READ in FAR-MOUTH-743.md, EDGE-850.md
+claim	OPENING-985, answer	a stray closes a black face of n's own round the opening	right; its place is n's sky, its weight the README's but for e/(1+e)	shut in just when R^2 <= 1 + e	exact; s03
+claim	OPENING-985, 3	nothing but the README, which needs a bulk	right as energy; it holds 785 (2) and 750, not 336	E is one amount	exact; s16; Lean one_amount
+claim	OPENING-985, 3	(not told)	as weight 336, 750 and 785 (2) hold together in the one hole on both planes	each far scale reads all of E, wherever it is, but for 4 e^(-pi R/d)	READ ONEHOLE-834.md, 3; own sum s10
+claim	OPENING-985, 3	no bulk: n's far pull can't change	right: E before, during, after; so E has to stand there before	one sum	exact; s16
+claim	OPENING-985, 5	nobody sends what climbs off our rim	our own glow does	nothing comes in from far off is set at both ends alike; same shortage 1/48 pi at both edges	exact, one kind of light, straight ways; s11
+claim	OPENING-985, 5	986 is 985 run backward for the shape	right; what breaks the mirror is the state and no law	the mirror that is law turns charge and side, too (L262)	deduced
+claim	OPENING-985, 5	a black face goes only by something below nought, bulk or not	a whole face; our opening is a cut and closes when the hole leaves our plane	the cut is the root of r^2 - h^2	exact; s12; Lean cut_closes_face_stays; READ hep-th/0506145, p. 1
+claim	OPENING-985, 5	how E would leave by a face still black isn't known	it needn't come out of the face: it goes with the hole	what lets the hole go, and toward n, isn't known (671, 834)	exact as geometry
+claim	OPENING-985, 6	3 stand, 5 more with the bulk, 12 lean	right for the third part alone; word for word 1 and 3	E2u, E2x, E2us, E2xs, E3, R5 have n's face give out n's own energy; CLOSE, CLOSEs ours	counted; s09; Lean word_for_word_one_stands
+claim	OPENING-985, 6	986 lifts none of the eleven	right		counted; s09
+claim	OPENING-985, 6	nothing gathers in n's sky round the opening	what gathers never holds the README back	the quiet sky's debt always gathers; the roomy hole gets by all the same	exact on the law; s14; Lean may_gather_and_get_away
+claim	OPENING-985, 6	the third part is law or the old premise	it has the opening there as long as the read; only: no sooner, no longer; temporary: it ends, not when	more than L186 in what it says of before and after	exact as logic; Lean third_part_lasts and three more
+claim	SKY-984, answer	the window's top: 1e11 times as thick as water at the largest l	a nucleus' own density at both ends	a stray counts only from within the clocks less the e-folds its weight lies under 0.54 E	computed; s04, s06
+claim	SKY-984, 0.4	how much matter the weight draws close isn't worked	worked: first molecule of air; first grain between the stars	n pi r^2 c^2/v	computed; s05
+claim	SKY-984, 2	law alone shuts a bare n out from 1.2 nm up	if n is bare of light, too, and the count is kept	old light holds what is missing in a ball of 41 million km; in theory the count breaks in great heat, and then 9.8 nm	computed; s07; READ hep-ph/9603208, p. 4
+claim	SKY-984, 2	by a definition: the copy stands there, grain for grain	made of n's own matter (R2, 240, 785): then bare is out at every l, without 137		exact by the word; Lean made_of_its_own
+claim	SKY-984, answer	two rows need n not bare, E3 and R5	right; R2 and R6 are the names that say so		READ in WARPTHEOREM.md
+claim	SKY-984, 4	the guess doesn't free the three	right	64 clocks against 4e18	found again
+claim	SKY-984, 1	385 passages in 149 files	387 today: two came in with 982's pages, neither on the face	its --words trips on that count alone	run
+number	s04		1; 1	a stray counts from within, radii: electron	computed; smallest; largest l
+number	s04		1.07; 2.93	a stray counts from within, radii: grain	computed; smallest; largest l
+number	s04		2.77; 5.79	a stray counts from within, radii: rock's nucleus	computed; smallest; largest l
+number	s04		3.05; 6.1	a stray counts from within, radii: air's molecule	computed; smallest; largest l
+number	s04		65.3; 68.5	a stray counts from within, radii: a body	computed; smallest; largest l
+number	s05		9.83e-07; 1.55e-09	first molecule of air drawn in, s	computed
+number	s05		1.56e+07; 2.46e+04	first grain between the stars, years	computed; one a cm3 at 1e4 m/s
+number	s06		5.34e+23; 1.62e+18	density with one grain within its reach	computed
+number	s12		2.51e+04; 6.3e+05	our hole slides off unheld: clocks	record's law, 671
+number	s12		7.1e-22; 4.49e-19	our hole slides off unheld: s	record's law, 671
+number	s12		205; 5.16e+03	our hole slides off unheld: by its glow, s	record's law, 671
+number	s13		1.52e+27; 2.95e+28	kinds of light to have all out in 64; 3.3 clocks at the README's own size	exact on the law of free things
+number	s07		1.22e-09; 9.79e-09	l up to which E pays two bodies; one, m	computed
+number	s15		65.5; 64.2	clocks: lump; stream	computed
+draw	chainmap.html:5223	quiet	quiet, and nothing heavy close by	'always has its full pull': by the page's own table that is the third sense	s08
+draw	chainmap.html:2504	quiet	right	read in its place	s08
+draw	ROOMIER-971.md:35	quiet	right	read in its place	s08
+draw	ROWS-971.tsv:98	quiet, and nothing heavy close by	right	read in its place	s08
+draw	LAWS-962.tsv:82	quiet	right	read in its place	s08
+draw	EDGE-745.md:37	empty space itself	right	read in its place	s08
+draw	FIND-968-G.tsv:12	quiet	right	read in its place	s08
+draw	CHECK-EDGES-845.md:82	bare	right	read in its place	s08
+draw	WARPTHEOREM.md:926	quiet	right	read in its place	s08
+draw	chainmap.html:5799	quiet	right	read in its place	s08
+draw	OPEN-CELLS-761.md:173	quiet, and nothing heavy close by	right	read in its place	s08
+draw	chainmap.html:1626	quiet	right	read in its place	s08
+draw	M-RULINGS-2026-10-03.md:14250	quiet	right	read in its place	s08
+draw	GLOW-743.md:162	quiet	right	read in its place	s08
+draw	WALK-F2-828.tsv:84	quiet	right	read in its place	s08
+draw	ROWS-971.tsv:44	empty space itself	right	read in its place	s08
+draw	chainmap.html:2336	quiet	right	read in its place	s08
+draw	COIN-789.tsv:21	empty space itself	right	read in its place	s08
+draw	WARPTHEOREM.md:6551	quiet	right	read in its place	s08
+draw	EDGE-745.md:47	quiet, an open way	right	read in its place	s08
+draw	WARPTHEOREM.md:914	quiet	right	read in its place	s08
+draw	OUR-MOUTH-743.md:14	quiet	right	read in its place	s08
+draw	WARPTHEOREM.md:4802	not this	right	read in its place	s08
+draw	CHECK-971-DE.tsv:5	empty space itself	right	read in its place	s08
+draw	TOPS-953.tsv:20	empty space itself	bare	'no matter on the plane but its push' stands beside it in the row	s08
+draw	ROWS-971-E.tsv:10	bare	right	read in its place	s08
+draw	KINDS-802.tsv:5	quiet	right	read in its place	s08
+draw	lemmas/RELEASE-PROOF.md:21	quiet	right	read in its place	s08
+draw	INTACT-788.md:107	quiet, an open way	right	read in its place	s08
+draw	chainmap.html:5288	not this	right	read in its place	s08
+draw	GLOW-743.md:146	quiet	right	read in its place	s08
+draw	CHECK-971-F.md:115	quiet	right	read in its place	s08
+draw	RELEASE-ROWS-725.md:35	quiet	right	read in its place	s08
+draw	CHECK-WORDS-872.tsv:41	bare	right	read in its place	s08
+draw	ONEWAY-772.md:158	quiet, an open way	right	read in its place	s08
+draw	HANDOVER-735.md:187	not this	right	read in its place	s08
+draw	ROWS-971-F.tsv:25	quiet	right	read in its place	s08
+draw	CHECK-971-R.md:72	quiet	right	read in its place	s08
+draw	CHECK-742.md:190	quiet	right	read in its place	s08
+draw	PLANES-MEET-742.md:104	quiet	right	read in its place	s08
+words	SKY-984.md	*Quiet*: nothing reaches the face while it lasts.	*Quiet*: nothing of n's sky comes near the face while the README leaves (reach it nothing can, in any sky: `OPENING-985.md`, 1).	the register is M's; no status changes	proposal
+words	SKY-984.md	*Face*: n's white edge.	*Face*: n's white edge; where I say that it ends, the README's way out does.	the register is M's; no status changes	proposal
+words	SKY-984.md	so nothing from farther than 5.6e-16; 1.4e-14 m can touch it.	so nothing from farther than 5.6e-16; 1.4e-14 m can come near it, and a nucleus of rock counts only from within 2.8; 5.8 radii (second reader).	the register is M's; no status changes	proposal
+words	SKY-984.md	from a body's weight of matter anywhere in n's sky up to matter some 1e11 times as thick as water (at the largest ℓ); ours lies inside.	from a body's weight of matter anywhere in n's sky up to a nucleus' own density, if the weight of E comes with the opening; ours lies inside.	the register is M's; no status changes	proposal
+words	SKY-984.md	two, E3 and R5, need it *not* bare. There M's reason belongs.	two, E3 and R5, need it *not* bare, and R2 says why in M's own words: the copy is built from n's own matter.	the register is M's; no status changes	proposal
+words	SKY-984.md	how much matter it draws close till then isn't worked.	how much matter it draws in till then: 3 (c).	the register is M's; no status changes	proposal
+words	SKY-984.md	- **By a definition:** "built" means that the copy stands there, grain for grain (285).	- **By a definition:** "built" means built from n's own matter (R2; 240, 785). Then a bare n is out at every ℓ, and 137 isn't needed. If it means only that the copy stands there, grain for grain (285), the count decides.	the register is M's; no status changes	proposal
+words	SKY-984.md	(measured, never seen to break; premise:	(measured, never seen to break; in theory it breaks in heat far above this hole's, READ, hep-ph/9603208, p. 4; premise:	the register is M's; no status changes	proposal
+words	SKY-984.md	*So if E is all there is to pay with, law alone shuts a bare n out	*So if E is all there is to pay with, n having no light to spare either, law shuts a bare n out	the register is M's; no status changes	proposal
+words	SKY-984.md	*Nothing farther than the face's life times light's speed can touch it*	*Nothing farther than the face's life times light's speed can come near it*	the register is M's; no status changes	proposal
+words	SKY-984.md	some 1e14 kg/m³ at the largest ℓ and a nucleus' own density at the smallest.	a nucleus' own density at either ℓ: a grain counts only from within the clocks less the e-folds its weight lies under 0.54 E (exact, second reader). *If the weight of E stood there before,* the first molecule of air is in after 1; 0.0016 millionths of a second, between the stars after 16 million; 25,000 years.	the register is M's; no status changes	proposal
+words	SKY-984.md	**No.** Own size, a face that stays white till the README is out, and a *quiet* sky	**No.** Own size, a README that gets out by the white face, and a *quiet* sky	the register is M's; no status changes	proposal
+words	SKY-984.md	That is nearly a proof; one step, that no antimatter is left over, rests on your 137.	That is a proof, if "built" means built from position n's own matter, as you have said.	the register is M's; no status changes	proposal
+words	SKY-984.md	It only says that nothing touches the white face while it lasts, and that is so short that even inside solid rock nothing would.	It only says that nothing comes near the white face while the README leaves, and that has to be so short that even inside solid rock nothing would.	the register is M's; no status changes	proposal
+words	OPENING-985.md	*n's sky*: all outside it.	*n's sky*: what can be reached from far off there and seen from there, too.	the register is M's; no status changes	proposal
+words	OPENING-985.md	an empty sky's debt runs the colours off.	a quiet sky's own debt runs the colours off.	the register is M's; no status changes	proposal
+words	OPENING-985.md	*nothing may gather in n's sky round the opening until the README is away.*	*what gathers in n's sky round the opening must never hold the README back.*	the register is M's; no status changes	proposal
+words	OPENING-985.md	**"Takes nothing" is why things wait** (exact, [L] `in_back_or_wait`). What comes to an edge goes in, or back, or stays there.	**"Takes nothing" isn't why things wait: the pull is, with light that leaves late** (exact, 743 and second reader). An edge that closes at light's pace takes nothing, weighs nothing, and what comes runs on through the place. At an edge that stays, what comes goes in, or back, or waits ([L] `in_back_or_wait`).	the register is M's; no status changes	proposal
+words	OPENING-985.md	The one shape on record where nothing waits is the coin worked for 758, and it gets rid of strays by *taking* them: they run through and come out in our sky. So 758 and 985 (2) mend the same thing in opposite ways.	The one shape that stays and where nothing waits is the open throat that the board built after 758; it takes strays, both ways, against 772. *M's 758 doesn't ask for it:* one object, black here and white there, is what 985 and 986 say, too.	the register is M's; no status changes	proposal
+words	OPENING-985.md	**An edge that takes nothing by law weighs something**	**An edge that takes nothing and stays weighs something**	the register is M's; no status changes	proposal
+words	OPENING-985.md	cut the inside out: "no information is lost" to one outside (READ, gr-qc/9210016, p. 2).	cut the inside out: "no information is lost" to one outside (READ, gr-qc/9210016, p. 2); at a black face only.	the register is M's; no status changes	proposal
+words	OPENING-985.md	That stands, and on a throat 1.4 times as wide it ends the waiting (record: no face at all). 985 adds "takes nothing", and that brings it back (0, 1).	That stands, and it says more: ours is no lone white hole that always stood there. It opens because of the README (390), so nothing need have waited before. The board's open throat (record: no face at all) is another thing (0, 1).	the register is M's; no status changes	proposal
+words	OPENING-985.md	- **It ends the README's way, not the opening.**	- *Also on record:* light that the turn stirs up (18 clocks, 734), our own glow that comes through (743), charge that turns far out (850), the bulk's waves. - **It ends the README's way, not the opening.**	the register is M's; no status changes	proposal
+words	OPENING-985.md	240, 386, 509, 785, 985 (3) kept; 764 lets something of the bulk's come, too	240, 386, 509, 750, 785, 985 (3) kept; 336 only as weight: in the one hole on both planes each side's far scale reads all of E all along (834); 764 lets something of the bulk's come, too	the register is M's; no status changes	proposal
+words	OPENING-985.md	and that needs a bulk** (L088, a dropped law).	and that needs a bulk** (the first half of L088, a dropped law).	the register is M's; no status changes	proposal
+words	OPENING-985.md	It can't start small (exact, [L]):	The hole's whole face can't start small (exact, [L]):	the register is M's; no status changes	proposal
+words	OPENING-985.md	climb off our face's rim, and nobody sends those.	climb off our face's rim; our own glow does, and "nothing comes in from far off" is set at both ends alike. That is a choice of state. No law breaks the mirror, if charge and side are turned, too (L262).	the register is M's; no status changes	proposal
+words	OPENING-985.md	A black face goes only by something below nought (exact, [L]), bulk or not.	A whole black face goes only by something below nought (exact, [L]). *With a bulk our opening needn't:* if the hole leaves our plane the cut shrinks to a point, the face stays as large, and E goes along (exact; READ, hep-th/0506145, p. 1). What lets it go, and toward n, isn't known (671, 834).	the register is M's; no status changes	proposal
+words	OPENING-985.md	With one, E can go down the depth; *how it would leave by a face still black isn't known.*	With one, E can go down the depth with the hole; it needn't come out of the face.	the register is M's; no status changes	proposal
+words	OPENING-985.md	*That is what L186 itself would give, and all of it by the third part.*	*That is what L186 itself would give, and all of it by the third part. Word for word "gives nothing" goes against E2u, E2x, E2us, E2xs, E3, R5 and CLOSE, whose words have a face give out energy: then FACE2 stands, and with the bulk FACE2s, M1P2xs, M1P2x.*	the register is M's; no status changes	proposal
+words	OPENING-985.md	While the README comes out, nothing gathers in position n's sky round the opening.	What gathers in position n's sky round the opening never holds the README back.	the register is M's; no status changes	proposal
+words	OPENING-985.md	*With quanta the empty sky's debt goes against it.*	*With quanta the quiet sky's own debt goes against it at the README's own size; the roomy hole gets by, in the sums.*	the register is M's; no status changes	proposal
+words	OPENING-985.md	a README that gets away, and a sky as empty as known law lets it be.	a README that gets away, and a quiet sky.	the register is M's; no status changes	proposal
+words	OPENING-985.md	Because the opening takes nothing, things wait there. On the coin of 758 they run through to us instead; you can't have both.	They wait because the opening pulls and the README takes long. Your coin of 758 says what you say now; the open one, where things run through to us, was ours.	the register is M's; no status changes	proposal
+words	ROWS-971.tsv	A white round face in five directions has room for as many bits as a black one of its width. In an empty sky, by known law	A white round face in five directions has room for as many bits as a black one of its width. While nothing of n's sky comes near it (that sky may be full all the same), by known law	the register is M's; no status changes	proposal
+words	ROWS-971.tsv	A white round face in four directions has room for as many bits as a black one of its width. In an empty sky, by known law	A white round face in four directions has room for as many bits as a black one of its width. While nothing of n's sky comes near it (at the widest a sky like ours does, and shuts it at 550), by known law	the register is M's; no status changes	proposal
+words	ROWS-971.tsv	In an empty sky, by known law followed for round waves only, a white face's own glow	While nothing of n's sky comes near it (that sky may be full all the same), by known law followed for round waves only, a white face's own glow	the register is M's; no status changes	proposal
+words	WARPTHEOREM.md	and with empty space outside, its own pull ends such a face after 35.8 clocks	and while nothing of position n's sky comes near it, its own pull ends such a face after 35.8 clocks	the register is M's; no status changes	proposal
+words	WARPTHEOREM.md	that position n's face lasts until the README is out; with empty space outside it does not	that position n's face lasts until the README is out; in a quiet sky, one that sends nothing near it, it does not	the register is M's; no status changes	proposal
+words	GAPS-971.md	**known law is against it:** it ends after 35.8 to 67 clocks	**known law is against it:** in a quiet sky (nothing comes near the face; n may hold matter) it ends after 35.8 to 67 clocks	the register is M's; no status changes	proposal
+words	ROWS-971-F.md	*Empty sky*: one from which nothing falls on the hole.	*Empty sky*: a quiet one: nothing comes near the hole while it lasts; it may hold plenty *(984)*.	the register is M's; no status changes	proposal
+words	ROOMIER-971.md	clocks in an empty sky, 87.3 here	clocks in a quiet sky (nothing comes near the face; n may be full), 87.3 here	the register is M's; no status changes	proposal
+words	ROOMIER-971.md	a face that must stay white and an empty sky can't all three hold.	a face that must stay white and a quiet sky (nothing comes near the face; n may be full) can't all three hold.	the register is M's; no status changes	proposal
+words	CHECK-971-R.md	a face that must stay white and an empty sky can't all three hold, and not which gives way.	a face that must stay white and a quiet sky (nothing comes near the face; n may be full) can't all three hold, and not which gives way.	the register is M's; no status changes	proposal
+words	CHECK-971-R.md	a face that stays white and an empty sky can't all be true;	a face that stays white and a sky that sends nothing near it can't all be true;	the register is M's; no status changes	proposal
+words	lemmas/RELEASE-PROOF.md	Parts 1 and 3 take empty space outside it, and the row's step can't (726).	Parts 1 and 3 take a quiet sky outside it (nothing comes near the face; n may hold matter, 984), and the row's step can't (726).	the register is M's; no status changes	proposal
+words	chainmap.html	Such a mouth needs light coming in, an empty sky sends none	Such a mouth needs light coming in, a quiet sky sends none	the register is M's; no status changes	proposal
+words	M-RULINGS-2026-10-03.md	a face that stays white and an empty sky can't all three be true, and which one goes isn't said.	a face that stays white and an empty sky *[984: a quiet one, that sends nothing near the face; n may be full]* can't all three be true, and which one goes isn't said.	the register is M's; no status changes	proposal
