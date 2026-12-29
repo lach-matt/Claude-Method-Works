@@ -42,7 +42,10 @@ B, by own metre:        f^2 (du)^2/2 + 18 S'^2/f^2 - 21 S^2,  S = Q + w(u),  w' 
   once a turn. *What 757's shape lacked:* angles that come round, further turns, light.
 - **The reach is a kept number, by 729's way, which works on any number of any law; so nothing here sets it *(Q2)*:**
   the height goes as the square of each K = 1/reach, so 729's way keeps it, and C and q too. The law knows no sheet: all
-  384 swaps and mirrors of the four leave it. *Nor which wall is ours:* one turn on, q and C moved, it is the same (Lean `one_turn_on`; in print: READ, 0811.1989, eq. 3). *[961: that print has the other sign, plus half the square, and by it no like wall stands behind ours; minus is in print for five directions (hep-th/0007044, eq. B.11). So the sign is a choice as well.]*
+  384 swaps and mirrors of the four leave it. *Nor which wall is ours:* one turn on, q and C moved, it is the same (Lean
+  `one_turn_on`; in print: READ, 0811.1989, eq. 3). *[961: that print has the other sign, plus half the square, and by
+  it no like wall stands behind ours; minus is in print for five directions (hep-th/0007044, eq. B.11). So the sign is a
+  choice as well.]*
 - **Four alike? By measurement, no.** One form for all makes our plane 0.09 ℓ thick, 6e8 times what is allowed (1e-19 m,
   READ), and by the walls' own e a copy of it would lie ten thicknesses behind it and spoil our dark energy. **Three
   alike, and ours of the same kind with numbers of its own:** 667's 96 ways are left.
@@ -66,9 +69,10 @@ B, by own metre:        f^2 (du)^2/2 + 18 S'^2/f^2 - 21 S^2,  S = Q + w(u),  w' 
   Births choose nothing: one hole hands one law to all it bears (READ, `BIRTHS-896.md`, 1). *Still a state:* which place
   is ours; we take the top.
 - **All of them weigh on us, as R²:** as full as we, 0.18 of our atoms at R = 0.15, 0.34 at 0.2 (discs allow 0.10 to
-  0.26). *(Q2) The six nearest alone weigh 0.14; 0.24, where merged pairs allow at most 0.05 to 0.14; 0.09 to 0.25 [the full fit: 0.02 to 0.05; 0.04 to 0.07, out at both]. So
-  as full as we they are at the edge at 0.15 and out at 0.2, and none can have begun at over 0.53; 0.45 of our warmth,
-  own.* *Print's rows weigh all alike and are* "disfavored" (READ, hep-th/9912125, p. 7).
+  0.26). *(Q2) The six nearest alone weigh 0.14; 0.24, where merged pairs allow at most 0.05 to 0.14; 0.09 to 0.25 [the
+  full fit: 0.02 to 0.05; 0.04 to 0.07, out at both]. So as full as we they are at the edge at 0.15 and out at 0.2, and
+  none can have begun at over 0.53; 0.45 of our warmth, own.* *Print's rows weigh all alike and are* "disfavored" (READ,
+  hep-th/9912125, p. 7).
 ## 3. The reach
 - **Row M1's yardstick** (*the sum is exact, the mark is ours, Q2;* as in `ONELENGTH-935.md`, 0.6, READ): the bulk's
   bend, squared, in grains is 1008/X⁴ at a reach of X. Under 1 from 5.6 grains on; under 1 in 100, row M1's own mark,
@@ -128,4 +132,5 @@ reach is our choice too: one fair yardstick asks for it, another doesn't, and ou
 whatever makes the walls: gravity has one top, and each place farther along a wall is weaker. That there are such places
 doesn't follow. If they stood in endless rows, the README's hole would lie on thirty to seven hundred of them; what n
 gets then hangs on lines that nobody has counted. c(n), across the depth, shares with fewer, but it is one universe, and
-for good. Your one-qubit pixel isn't shut out. There is nothing to rule on. *[961: from four directions only its four separate numbers come out as derived (`FOURWAYS-961.md`); its rows, its light and its reach stay chosen.]*
+for good. Your one-qubit pixel isn't shut out. There is nothing to rule on. *[961: from four directions only its four
+separate numbers come out as derived (`FOURWAYS-961.md`); its rows, its light and its reach stay chosen.]*

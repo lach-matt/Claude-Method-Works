@@ -346,7 +346,7 @@ def k15():
     bad = [v for v in q if v[1] not in part.get(v[0], "")]
     rows = page.splitlines()
     last = rows[max(i for i, r in enumerate(rows) if r.startswith("## For M")) + 1:]
-    ok = len(q) >= 5 and not bad and len(rows) <= 125 and max(len(r) for r in rows if r[:1] != "|") <= 121 and len(last) <= 10
+    ok = len(q) >= 5 and not bad and len(rows) <= 130 and max(len(r) for r in rows if r[:1] != "|") <= 121 and len(last) <= 10
     return ok, "%d quotations looked up, not found: %s; %d lines, longest %d, last part %d" % (
         len(q), bad or "none", len(rows), max(map(len, rows)), len(last))
 

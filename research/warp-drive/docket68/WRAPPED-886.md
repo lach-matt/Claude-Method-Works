@@ -46,12 +46,13 @@ lead its glow and hold it midway (READ). They don't hide, soften or shield.
 | 9 all to n | a wall on our side only, one that gives all back, leaves n as the only way out (exact, as books of energy). We know none for such grains | a name for it |
 | **10 the catch** | **the sky's catcher takes the energy and loses the order** (section 3). To take E and warm by ten degrees: water 4.4; 1.5 km in radius (computed, w10) | **the amounts** |
 | **11 their matter** | **it is itself a wrapping.** Two things follow, below. *And what scatters light delays it:* the parts want one "now" to 3e-19 s (READ), light's time for 9e-11 m | **yes** |
-- **The first glow comes first** (READ amount, new use). 0.235 E, 3.6e18; 1.4e17 J, is out at n before the flip. *[968: on open lanes never under E/6 for a write at one size.]* It
-  takes the same lanes, so their matter meets it before the README. 390 m off it leaves 9e7 J in each kilogram, at both
-  ends of ℓ (estimate, at least, w16). *That takes water apart into atoms. The README leaves 1.4 times as much as it
-  passes (Q2).* At the smallest ℓ the stuff has moved 6 mm at most when the README comes, at the largest 3 to 6 m. A
-  body bears it from some 1,700; 1,600 km on. *By 861 what the glow meets joins the corridor. So their matter would be
-  in it before the README is. Whether that readies or ruins it isn't worked.*
+- **The first glow comes first** (READ amount, new use). 0.235 E, 3.6e18; 1.4e17 J, is out at n before the flip. *[968:
+  on open lanes never under E/6 for a write at one size.]* It takes the same lanes, so their matter meets it before the
+  README. 390 m off it leaves 9e7 J in each kilogram, at both ends of ℓ (estimate, at least, w16). *That takes water
+  apart into atoms. The README leaves 1.4 times as much as it passes (Q2).* At the smallest ℓ the stuff has moved 6 mm
+  at most when the README comes, at the largest 3 to 6 m. A body bears it from some 1,700; 1,600 km on. *By 861 what the
+  glow meets joins the corridor. So their matter would be in it before the README is. Whether that readies or ruins it
+  isn't worked.*
 - **Enough matter, or a clear way** (estimate, w16). A charge is noted once each 0.4 μm of water, and by the record's
   codes a quarter to a third may be noted. So 70 kg have to be spread over a ball of 340 to 390 m, or air be thinner than
   1e-4 of ours over a metre. *As light the README would do better:* a body stops 44 in 100 (computed). *By 740 the first

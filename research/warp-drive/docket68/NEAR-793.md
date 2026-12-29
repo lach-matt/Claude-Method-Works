@@ -68,7 +68,8 @@ holds the seam. Let go, it runs off e-fold in one clock.
 | **one least length**; one bit's patch, as high as it is wide | 1; 1.4 | 6.6e-10; 9.2e-10 | **43.7**; 43.0 |
 | a README quantum gets as short as l5 | 0.6 | 3.9e-10 | 44.7 |
 | one quantum weighs as much as is left; one bit does | 2e-5; 8e-6 | 1.2e-14; 5.2e-15 | 65.5 (the record's 64); 67.2 |
-- **So the place needn't be known well** *(968: a height three times off is 2.2 clocks)***:** from a thousand least lengths to a hundred-thousandth it takes 30 to 67.
+- **So the place needn't be known well** *(968: a height three times off is 2.2 clocks)***:** from a thousand least
+  lengths to a hundred-thousandth it takes 30 to 67.
 - *One delay for every quantum,* if the place is fixed (exact). Colours come out as they went in. *If each turned where
   it is itself as short as l5,* the bluer would be ahead, 0.7 clocks for 1.2 against 0.85: a fixed law, to be undone.
 - *The two hills* (computed, light on our plane, one lobe): 81, 95.5, 98.8, 99.9 in 100 over at the first go for colours

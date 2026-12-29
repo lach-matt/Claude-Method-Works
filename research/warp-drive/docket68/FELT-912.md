@@ -27,8 +27,9 @@ way round by M's own words (380, 687): the wall's push is then an amount too, an
 - **Is a charge forced?** With like bends on both sides it is nought, or minus twice our number, nothing between (Lean
   `like_bends`). The balance allows both (exact, f02). *By 660 the field's turn makes our plane: so nought.*
 - **Like sides (705: "still to derive") and a neutral plane are then one statement** (exact, in 729's law). *(Q2) It
-  derives nothing yet *[968: without 729's law too: a sheet's sides bend alike on the mean just when it carries no charge that shifts the pull]*: the plane is neutral by the law's mirror (`LAW-729.md`, 1), and only if no sheet lies close by on
-  one side.* For 670's sides, ℓ and 2ℓ, a sheet of half our number has to lie on it (f05).
+  derives nothing yet *[968: without 729's law too: a sheet's sides bend alike on the mean just when it carries no
+  charge that shifts the pull]*: the plane is neutral by the law's mirror (`LAW-729.md`, 1), and only if no sheet lies
+  close by on one side.* For 670's sides, ℓ and 2ℓ, a sheet of half our number has to lie on it (f05).
 - **Neutral, but not empty.** Our plane of N is the same as one of N − 1 with a sheet on either side, +1 and −1 (exact,
   f22; READ, `LAW-729.md`, 6). *(Q2) Our own ℓ could be felt there only by a sheet of just the least push (5).*
 ## 2. 638's walls

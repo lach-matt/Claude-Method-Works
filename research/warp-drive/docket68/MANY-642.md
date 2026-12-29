@@ -45,15 +45,18 @@ counting the steps above zero.]*
 *[Item 664 (`LIGHT-664.md`): the offset is a light field's, with no steps. Spread evenly over universes, that gives 11 %
 at 8.24 μm and 15 % at the window's top.]*
 
-So our offset is on the small side but not strange. *[968: by how stars are counted 0.5 to 13 in 100 see one as small (READ, 2411.07301, Table 1); ours, 7.5, lies inside.]* The alternative is a number 63 decades below its natural size, with
-no reason at all.
+So our offset is on the small side but not strange. *[968: by how stars are counted 0.5 to 13 in 100 see one as small
+(READ, 2411.07301, Table 1); ours, 7.5, lies inside.]* The alternative is a number 63 decades below its natural size,
+with no reason at all.
 
 ## 4. What your readings add (deduced; computed)
 
 The published argument assumes two things. Your readings supply the second. The first needs a smooth spread of pushes,
 which is mine; whole steps (729) would break it.
 - **An even spread of offsets near zero.** In 641's chain the offset is a small difference between a large push and a
-  large pull. Any smooth spread of pushes is then even over this whole range, to 1 part in 10⁶⁰. *[968: not for our own light field (665), if it rests at nought: its offsets go as 1 over their root (READ, astro-ph/9908115, p. 11), and 11 to 58 in 100 see one as small as ours, by how stars are counted and how high it climbs.]*
+  large pull. Any smooth spread of pushes is then even over this whole range, to 1 part in 10⁶⁰. *[968: not for our own
+  light field (665), if it rests at nought: its offsets go as 1 over their root (READ, astro-ph/9908115, p. 11), and 11
+  to 58 in 100 see one as small as ours, by how stars are counted and how high it climbs.]*
 - **No negative offsets.** They set those aside without a reason. 639 gives one: a cell with a negative offset does not
   hold its gravity.
 

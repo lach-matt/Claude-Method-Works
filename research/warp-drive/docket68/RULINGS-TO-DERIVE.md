@@ -15,7 +15,9 @@ the rows now say so, and M added one ruling to this list by name.]* **Four show 
 that fills the bulk (675, 676), which nine rows stand on; the sharing with position n (686, 689, with 100, 137 and
 140), rows B7 and I1; one light cone in the bulk too (328), row B8; and **like sides (684, 694), "still to derive"
 (705),** rows O3, WRITE and GMID. A lead for the last: if the law of the heavy field (660) reads the same for either
-sign, its two resting values have one energy, and the bulk bends the same on both sides. *[968: one thing is left, the bulk's constant the same on both sides. The rest follows, and any slant from the start has faded to 3e-53 (`FIND-968-F.md`).]*
+sign, its two resting values have one energy, and the bulk bends the same on both sides. *[968: one thing is left, the
+bulk's constant the same on both sides. The rest follows, and any slant from the start has faded to 3e-53
+(`FIND-968-F.md`).]*
 
 ## The bulk, our plane and its fields
 

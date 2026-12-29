@@ -43,8 +43,9 @@ m² = (2.58/ℓt) cos²u − (2.73/ℓ²) sin²u.
 **Why it is zero, and still matters.** Nothing makes it settle at any other value, and it is stable. What it gives us
 is only its quantum energy, and what is left of that after gravity's is the dark energy (654).
 
-**What I chose for it, and you have not ruled.** At 649 you did not name its kind, so I took spin 0, the simplest. *[968: 654's two demands don't ask for it; six copies of a field with a direction meet them too.]* No
-known particle fits it either. The Higgs is the only one of spin 0.
+**What I chose for it, and you have not ruled.** At 649 you did not name its kind, so I took spin 0, the simplest.
+*[968: 654's two demands don't ask for it; six copies of a field with a direction meet them too.]* No known particle
+fits it either. The Higgs is the only one of spin 0.
 
 ## 2. What the ruling fixes (computed)
 

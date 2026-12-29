@@ -42,7 +42,8 @@ there the constant is 1/(2ℓ)² + 3/a². So the two sides of our plane do not s
 
 *[Item 729 (`LAW-729.md`): by the law of 729 every cell shares 3/a², and each has its own 1/ℓ².]*
 
-The 8D bulk bends inward everywhere at one constant, K₈ = 1/ℓ² + 3/a². Every cell shares it *[968: exactly if no sheet carries a charge that shifts the pull; 676's filling, alike everywhere, doesn't break it]*. Each wall pushes against it,
+The 8D bulk bends inward everywhere at one constant, K₈ = 1/ℓ² + 3/a². Every cell shares it *[968: exactly if no sheet
+carries a charge that shifts the pull; 676's filling, alike everywhere, doesn't break it]*. Each wall pushes against it,
 and each push takes away part of the pull:
 
 | Where | Pull left |

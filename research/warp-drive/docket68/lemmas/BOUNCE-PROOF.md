@@ -217,23 +217,25 @@ transition5q, the candidate theory's effective geometry, agrees at x_b = 1 (boun
   theorized step.
 - **The minisuperspace off symmetry.** Within spherical symmetry the truncation is exact (L1). Off symmetry, the local
   homogeneity of a generic spacelike singularity is the BKL conjecture (READ through 2409.03006).
-- **The clock and the extension.** *[968: the step can be told more plainly: a watch that falls in never stops, and nothing is lost by it, for a round, empty inside without charge (`FIND-968-B.md`, 1; `CHECK-968-BN.md`). As worded at item 726:]* Time goes by a clock that belongs to one constant standing
-  by itself in gravity's vacuum law, the bulk's or Newton's, and that constant is itself a quantum variable. The
-  extension keeps k², the hole's own scale along z. The state is the time-symmetric one, the record's 273 (a): one real
-  number. Proved: every clock of that kind forces the reflection (`BOUNCE-CLOCK-725.md`, Theorem D). It read: "The
-  record requires a slow clock (L14). The bulk's clock is one. The family of L5 is a choice among unitary extensions."
-  *[Item 732 (`CLOCK-732.md`): of the two, the bulk's gravity (Newton's constant there) is the one that lets the two
-  sides have a push of their own. On the bulk's constant, which the push sets, both sides have one. And every
-  extension, not only those that keep k², takes a state from wholly here to wholly there, with nothing that stays at
-  the middle.]*
+- **The clock and the extension.** *[968: the step can be told more plainly: a watch that falls in never stops, and
+  nothing is lost by it, for a round, empty inside without charge (`FIND-968-B.md`, 1; `CHECK-968-BN.md`). As worded at
+  item 726:]* Time goes by a clock that belongs to one constant standing by itself in gravity's vacuum law, the bulk's
+  or Newton's, and that constant is itself a quantum variable. The extension keeps k², the hole's own scale along z. The
+  state is the time-symmetric one, the record's 273 (a): one real number. Proved: every clock of that kind forces the
+  reflection (`BOUNCE-CLOCK-725.md`, Theorem D). It read: "The record requires a slow clock (L14). The bulk's clock is
+  one. The family of L5 is a choice among unitary extensions." *[Item 732 (`CLOCK-732.md`): of the two, the bulk's
+  gravity (Newton's constant there) is the one that lets the two sides have a push of their own. On the bulk's constant,
+  which the push sets, both sides have one. And every extension, not only those that keep k², takes a state from wholly
+  here to wholly there, with nothing that stays at the middle.]*
 - **The whole inside as one.** *[Named at item 726.]* QB is worked for one cell along z, and so has one wave for the
   whole inside. Near the bounce a body's README lies over some 10⁴² patches that can't signal one another. Each is
   reflected. That they go over as one is M's 163 and 724, taken as given.
 - **The place.** That it lies well inside the horizon rests on effective field theory's natural coefficients, which
-  are unmeasured (bounded only by 1e74). *[968: "natural" is no ground; the place is a choice, and x_b far over 1.6e-9 is all it needs.]*
-  *[Item 734 (`STIRRED-734.md`). Not named above: **the fields inside.** QB says nothing of what light does at the
-  middle. On its own state the mean of the kick that light gets there is endless (exact). A rule has to be added. With
-  the gentlest one tried, position n's hole is still gone in 3 × 10¹⁰ clocks, long before any write is over.]*
+  are unmeasured (bounded only by 1e74). *[968: "natural" is no ground; the place is a choice, and x_b far over 1.6e-9
+  is all it needs.]* *[Item 734 (`STIRRED-734.md`). Not named above: **the fields inside.** QB says nothing of what
+  light does at the middle. On its own state the mean of the kick that light gets there is endless (exact). A rule has
+  to be added. With the gentlest one tried, position n's hole is still gone in 3 × 10¹⁰ clocks, long before any write is
+  over.]*
 
 *[Item 725 (`BOUNCE-OPEN-725.md`). The clock and the extension: the bulk's clock isn't the only one, and it needn't
 be. Every clock that belongs to one constant standing by itself in gravity's vacuum law forces the reflection

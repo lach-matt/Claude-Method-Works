@@ -12,8 +12,8 @@ round sheets with a/ℓ left out, 1e-8 or 2e-11. Pairs: smallest and largest ℓ
 **Words.** *Sheet*: a plane taken as thin. *Push*: its tension. *Neck*: our sheet runs on through a tube into theirs;
 the bulk is whole. *a*: the tube's radius. *Gap* D: how far apart the sheets are. *Strip*: the bulk between. *b*: the
 lines' field over the plane's own scale; they weigh b²/2 of the push. *Plain law*: Maxwell's. *676's* (our name; the law
-is our own pick of 675): half of Born and Infeld's. *E*: the README's energy, r_h its size, 1.03 c/r_h its colour *(our pick; the 4.0e27 quanta follow from it, 968)*.
-*Clock*: r_h/c. *Bubble*: LEAK-767's.
+is our own pick of 675): half of Born and Infeld's. *E*: the README's energy, r_h its size, 1.03 c/r_h its colour *(our
+pick; the 4.0e27 quanta follow from it, 968)*. *Clock*: r_h/c. *Bubble*: LEAK-767's.
 
 **The answer.** At the throat *our plane* ends, on a small sphere with nothing of ours inside, and runs on as position
 n's. `MEET-742.md`, 3, had this neck, held by 676's own lines. It needs nothing below nought, weighs a ten-millionth of
@@ -109,16 +109,16 @@ lobes too (`CHECK-769.md`, K8, K9).
   both sheets show the strip the same side. A turned field needs an edge on the throat, where its value turns its sign
   (exact, `GAP-769.md`). A whole turn of an angle can't: the plane is one sheet, and the turn would tear at the throat
   (exact). The neck's lines fade far off.
-- *Free, the gap is a second gravity,* and light would bend wrongly (READ, hep-th/9911055, eq. 27; for a gap under 5.1 ℓ). Held, its reach must be under 5e-5 m. It
-  is the same everywhere but for a dimple that fades as 1/r (exact). **Would we notice their matter?** It would weigh at
-  the same place and give no light. Inside the Sun "no more than 2-5%" (READ, 1306.5534, p. 6), within Saturn's path
-  1.7e-10 Suns (p. 1), round the Earth 4e-9 Earths (READ, 0808.0899, p. 1). *That goes against a second Sun or Earth on
-  ours.* Spread thin it could be up to all of the dark matter (recalled). Its warmth must be under 0.64 of ours (READ,
-  hep-ph/0312335, p. 13). A cell where mass can't be or doesn't last (770) shows nothing. **770 (2):** this gap is a
-  length, and not M's stretch. *For a position n that holds a gravity apart* the neck is shut, and `LEAK-767.md`'s ring
-  is left, one full turn below nought. 684 says that n *needn't* share. It may.
-  *[Item 853 (`WEIGHT-853.md`, `CHECK-WEIGHT-853.md`): not if made like ours and under some 1e5 times our strength.
-  Warmth under 0.35, not 0.64.]*
+- *Free, the gap is a second gravity,* and light would bend wrongly (READ, hep-th/9911055, eq. 27; for a gap under 5.1
+  ℓ). Held, its reach must be under 5e-5 m. It is the same everywhere but for a dimple that fades as 1/r (exact).
+  **Would we notice their matter?** It would weigh at the same place and give no light. Inside the Sun "no more than
+  2-5%" (READ, 1306.5534, p. 6), within Saturn's path 1.7e-10 Suns (p. 1), round the Earth 4e-9 Earths (READ, 0808.0899,
+  p. 1). *That goes against a second Sun or Earth on ours.* Spread thin it could be up to all of the dark matter
+  (recalled). Its warmth must be under 0.64 of ours (READ, hep-ph/0312335, p. 13). A cell where mass can't be or doesn't
+  last (770) shows nothing. **770 (2):** this gap is a length, and not M's stretch. *For a position n that holds a
+  gravity apart* the neck is shut, and `LEAK-767.md`'s ring is left, one full turn below nought. 684 says that n
+  *needn't* share. It may. *[Item 853 (`WEIGHT-853.md`, `CHECK-WEIGHT-853.md`): not if made like ours and under some 1e5
+  times our strength. Warmth under 0.35, not 0.64.]*
 
 ## 5. Nothing below nought, and the two laws
 - **Every ray meets nought or more** (exact, N4): from the push and from the lines a square each, from the bulk nought.

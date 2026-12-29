@@ -12,9 +12,11 @@ by its flash alone:** more skies like ours and a longer ℓ make the same flash 
 **One mark that no kind we know can make *(Q2)*: the pace drops while the warmth climbs and our own light goes on as
 before.** Then a sky has let go. **New, from data that are out: 348 merged pairs limit any neighbour with stars like
 ours, but for one as strong as we:** W is at most 0.15 to 0.23 at half our gravity, 0.09 to 0.25 at a fifth, 0.03 to
-0.08 at an eighth, if it makes holes as we do *(Q2)*. *[The whole list fitted twice, `PAIRS-948.md`, `CHECK-PAIRS-948.md`: 0.05 to 0.19, 0.04 to 0.07, 0.01 to 0.03; no lead.]* *And a third sort for 941:* a sky whose matter fell into small
-holes early could on paper be all the unseen matter, whatever its atoms. *Print has M's thought, for births:* old holes
-spread as it foretells "could be regarded as evidence … for the existence of a multiverse" (READ, 1512.01819, VI).
+0.08 at an eighth, if it makes holes as we do *(Q2)*. *[The whole list fitted twice, `PAIRS-948.md`,
+`CHECK-PAIRS-948.md`: 0.05 to 0.19, 0.04 to 0.07, 0.01 to 0.03; no lead.]* *And a third sort for 941:* a sky whose
+matter fell into small holes early could on paper be all the unseen matter, whatever its atoms. *Print has M's thought,
+for births:* old holes spread as it foretells "could be regarded as evidence … for the existence of a multiverse" (READ,
+1512.01819, VI).
 ## 0. What goes against it, strongest first
 1. **Nobody has seen a small or an old hole** (2). One ends near enough once in 5e8 years at best (rec, 890). *And we
    look too hot:* the great searches start near 1 TeV, where a hole of our bulk has 4e-8; 3e-12 s left.
@@ -85,12 +87,14 @@ gravity; another R lies only along a wall, on paper* (rec, 788). The bulk gets 0
 | pairs seen there | 2 | 5 | 17 | 26 | 43 | 100 | 35 | 13 | 4 |
 | so W is at most (95 in 100; *Q2: as pairs were no more frequent once, or as ours were*) | 0.30 to 0.40 | 0.29 to 0.34 | 0.27 to 0.31 | **0.15 to 0.23** | 0.16 to 0.30 | 0.26 to 0.59 | **0.09 to 0.25** | 0.05 to 0.14 | **0.03 to 0.08** |
 - **(crowd)** Strewn evenly over R from 0.1 to 0.8 all together weigh at most 0.12 to 0.35, from 0.2 to 0.8 0.4 to 1
-  *(Q2)*. *Points in it:* d(n) 0.15 to 0.23, b(n) 0.09 to 0.25 *(Q2)* *[by the full fit all together 0.03 to 0.11, d(n) 0.05 to 0.19; b(n) isn't bound, for its light is a fifth of ours and its stars aren't ours]*; one as strong as we can't be told from us. *All
-  this if they make and pair holes as we do.*
+  *(Q2)*. *Points in it:* d(n) 0.15 to 0.23, b(n) 0.09 to 0.25 *(Q2)* *[by the full fit all together 0.03 to 0.11, d(n)
+  0.05 to 0.19; b(n) isn't bound, for its light is a fifth of ours and its stars aren't ours]*; one as strong as we
+  can't be told from us. *All this if they make and pair holes as we do.*
 - **Do we see a second comb of weights? Two leads, both weak.** *R near a half:* the two odd pairs, 23 with 2.6 and 24
   with 2.8 Suns, would be nearly ordinary there, 11.7 with 1.30 and 12.1 with 1.42 *(Q2: ours on the list have 8 to 10
   with 1.4 to 2.1)*. *Against:* no pile stands at twice ours. *R near 0.29:* the pile at 28 Suns, if W is 0.21.
-  *Against:* it should bring 9 pairs with a dead star of some 5 Suns, 4 fit (1 in 20). Print has plain causes for both. *[The full fit: no lead; whether it may be theirs hangs on how a pair is put together (`CHECK-PAIRS-948.md`, 2).]*
+  *Against:* it should bring 9 pairs with a dead star of some 5 Suns, 4 fit (1 in 20). Print has plain causes for both.
+  *[The full fit: no lead; whether it may be theirs hangs on how a pair is put together (`CHECK-PAIRS-948.md`, 2).]*
 - **The giveaway: weight and give together** (rec, 853): a body over some 2.6 Suns that gives as our 1.4 does. Ours so
   heavy are holes, and give nothing. *Each R has its own line, so the lines count the skies. (Q2) A dark sort of atom of
   our own, each grain √R heavier, does the same (exact, `WEIGHT-853.md`, 4).*

@@ -15,8 +15,8 @@ crossed" is too kind. A sound effect. Not yet a cheaper corridor than the neck.
 1. **Nothing holds the lines, and it isn't said** (exact, N4, N5). A bundle of lines pulls itself shut along the lines
    and pushes itself apart across them, as hard as it weighs. Let go, it is gone in 2e-25 or 4e-24 s. Light needs 2e-17
    or 4e-13 s to run through, and E needs minutes to hours. So a holder must stand there. At rest all pushes add up to
-   nought, so it weighs at least as much as the lines (968: nothing pulls harder than it weighs, if no shake outruns light). "Nothing that has
-   to be held open" falls.
+   nought, so it weighs at least as much as the lines (968: nothing pulls harder than it weighs, if no shake outruns
+   light). "Nothing that has to be held open" falls.
 2. **9.4 E is too low** (computed, N2, N3). At the page's own width only 63 in 100 of the light is inside the lines, and
    gravity from a narrow bundle spreads. The length is then 1.7 times more, and the lines weigh 16 E. The best width
    gives **15 E** (b = 0.29, 8e-17 or 2e-15 m wide, 1.7e-8 or 2.6e-4 m long). A round bundle's lines run back outside

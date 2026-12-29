@@ -92,7 +92,9 @@ This is the sheet's sway. A holder's inner waves have their own rule (`STEADY-76
 
 ## 5. The sign and size of L (estimate)
 - What lives on the skin adds to L by its loops. In units of one field of spin 0: each hand of spin ½ +1, each kind
-  like light −4. Gravity's own waves count the wrong way too (recalled). *All known kinds together: 4 + 45 − 48 = +1* (weights READ, gr-qc/0204062, Table 1; 1 − 24ξ if the Higgs is tied to the bend; +4 with the neutrinos' other hands, 968).
+  like light −4. Gravity's own waves count the wrong way too (recalled). *All known kinds together: 4 + 45 − 48 = +1*
+  (weights READ, gr-qc/0204062, Table 1; 1 − 24ξ if the Higgs is tied to the bend; +4 with the neutrinos' other hands,
+  968).
 - One such unit gives 0.03 l5 if waves are cut at l5, and 0.24 at a third of that. So L takes 5 to 600 units of the
   right sign. *That isn't absurd,* and it is no longer the 3e11 of a wide coin. But nothing says that anything lives
   on the skin.

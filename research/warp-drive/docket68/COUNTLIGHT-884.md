@@ -23,9 +23,9 @@ shape of 638 has no end, and one broken *(Q2)* by threes does most other jobs an
 - **What it takes hold of** (exact, L1). Proton and neutron +1; electron, neutrino and hand −1; a quark ⅓. In a neutral
   atom only the neutrons are left. Like pushes like: bodies push each other apart and draw neutrinos.
 - **On our plane alone it needs the hands** (exact, L2). *If it runs in the bulk, the bulk can pay what is short, with
-  no hand (READ, 2512.09052, 3.1; its light then has a weight, p. 7), or a plane turned round. Then it is our neutrinos' weight that asks for the hand
-  (Q2).* Its sums are short by 3, and so are the cubes. One or two new kinds never mend that; three do, in whole numbers
-  in two ways only: −1, −1, −1, or −4, −4, +5. Only −1 can tie to a neutrino.
+  no hand (READ, 2512.09052, 3.1; its light then has a weight, p. 7), or a plane turned round. Then it is our neutrinos'
+  weight that asks for the hand (Q2).* Its sums are short by 3, and so are the cubes. One or two new kinds never mend
+  that; three do, in whole numbers in two ways only: −1, −1, −1, or −4, −4, +5. Only −1 can tie to a neutrino.
 - **Can it be whole, with neutrinos that weigh? Yes, if the weight comes from a tie to the hand** (exact, L3); without
   the hand it changes the count by two. At least two of ours do weigh (recalled). *So a whole light has two hands of −1;
   of three in all the third is −1 too.*

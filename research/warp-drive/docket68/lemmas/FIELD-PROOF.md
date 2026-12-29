@@ -59,10 +59,13 @@ plane, over σ. x = e/R⁴ is the same at a ring of radius R. T_o is our plane's
 2. **The sign (proved).** A radial magnetic field at rest on our plane, of any strength, pulls a hole that has moved
    a little off the middle back to it. The pull is 4πσ r_h κ(e) d with κ > 0 for every e > 0. This needs only
    T_o ≥ T_s and T_o > 0. κ = (4/5) e at small e (exact), and K(1 − Q) ≤ κ ≤ K with K and Q two integrals.
-3. **More never lets go (proved, with one numerical figure).** *[968 (`FIND-968-F.md`): for a strength that goes by the heavy field's value, any one. In a bulk filled as print has it, 676 at its word, the pull across turns into a push from x = 1 to 10 on, by the filling, and there is a most: 1.1e8 to 3.6e8 charges for a body at the largest ℓ in all that were run (`CHECK-968-FK.md`).]* By the wall's law T_o = σ√(1+2x) and
-   T_s = σ/√(1+2x) (exact). So T_s > 0 at every strength, and κ(e) rises with e. If our plane's own part gives the
-   hole a stiffness κ_own, of either sign, the middle is a place of rest exactly when κ(e) + κ_own > 0. That is every
-   count above one least count, with no most. By the stiff law T_s < 0 above x = 1 and there is a most.
+3. **More never lets go (proved, with one numerical figure).** *[968 (`FIND-968-F.md`): for a strength that goes by the
+   heavy field's value, any one. In a bulk filled as print has it, 676 at its word, the pull across turns into a push
+   from x = 1 to 10 on, by the filling, and there is a most: 1.1e8 to 3.6e8 charges for a body at the largest ℓ in all
+   that were run (`CHECK-968-FK.md`).]* By the wall's law T_o = σ√(1+2x) and T_s = σ/√(1+2x) (exact). So T_s > 0 at
+   every strength, and κ(e) rises with e. If our plane's own part gives the hole a stiffness κ_own, of either sign, the
+   middle is a place of rest exactly when κ(e) + κ_own > 0. That is every count above one least count, with no most. By
+   the stiff law T_s < 0 above x = 1 and there is a most.
 4. **The charge stays (proved, exact).** A magnetic charge on our plane is where a line of the bulk goes through it.
    The count of crossings inside any sphere on our plane changes only when a crossing passes through that sphere.
    So the hole can't hand its charge to the bulk or to another universe, can't lose a fraction of a step, and can't

@@ -42,8 +42,8 @@ not 60. A wide, soft round one holds for 300 or 510. The tie itself stands (`CHE
    pairs (recalled, `LACK-769.md`, 3).
 6. **Nothing holds the lines** (exact, `CHECK-776.md`, 0.1). They pull themselves shut along their length and push apart
    across it, as hard as they weigh. Let go, they are gone in 2e-25 or 4e-24 s. Light needs 2e-17 or 4e-13 s for the
-   street, and E needs minutes to hours. A holder at rest weighs at least as much as they do (968: if no shake outruns light, nothing pulls
-   harder than it weighs).
+   street, and E needs minutes to hours. A holder at rest weighs at least as much as they do (968: if no shake outruns
+   light, nothing pulls harder than it weighs).
 7. **The street weighs 2e9 or 1e12 times what the neck does,** and takes 3e8 or 2e11 times as many lines.
 8. **The lines must be alike on the two sheets** to 1 part in 2e7 or 1e10 (computed). Otherwise half of the light or
    less goes over.

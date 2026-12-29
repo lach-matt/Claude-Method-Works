@@ -59,9 +59,9 @@ three at once it costs nothing.**
   bend. The gap's own wave weighs 2e7 GeV and more: no fifth force. *Print:* "any array" of such walls can be made
   smooth, "entirely free from tachyonic fluctuations" (READ, hep-th/9909134, pp. 3, 28).
 - **How far may walls reach?** 3.4 was SOURCE's need, on which no row rests (READ, `GAPS-8D-727.md`). Light is held
-  within 1e-19 m: so to some 1e3 grains *[968: 5,900; 1,180; by gravity alone, jets lost at the collider, 1.9e7; 7.7e5]*. *[950: from below only marks of our own speak: by row M1's 5.6 grains, 17 with
-  a place along each wall; by others 1.7 to 13.]* Past n the bulk bends up to three times as tightly, so 12 is safer
-  than 5.
+  within 1e-19 m: so to some 1e3 grains *[968: 5,900; 1,180; by gravity alone, jets lost at the collider, 1.9e7;
+  7.7e5]*. *[950: from below only marks of our own speak: by row M1's 5.6 grains, 17 with a place along each wall; by
+  others 1.7 to 13.]* Past n the bulk bends up to three times as tightly, so 12 is safer than 5.
 ## 2. Its light
 - **On one plane all share one light** (exact, Lean `one_light`). *Then we'd know:* their electrons weigh √R of ours, a
   pair would cost 0.46 to 0.35 MeV, and any laboratory would have made them: so for all of our sort up to R = 4e10 (100
@@ -94,7 +94,8 @@ three at once it costs nothing.**
   = 0.15, three at 0.06, one at 0.03. *The places are owed, not what is in them* (851). Were all seven as warm as we by
   their own measure, R would have to be under 0.065; three alone at 0.15 may have 0.68 of our warmth each, at 0.2 0.59.
   *(Q2) Seven as full as we weigh 0.08 of our atoms at 0.15 and 0.14 at 0.2, near the most that discs (0.10 to 0.26) and
-  merged pairs (0.05 to 0.25) allow.* *[By the full list over what pairs allow, 0.02 to 0.05 and 0.04 to 0.07, if they had our atoms; by 961 no one there has.]*
+  merged pairs (0.05 to 0.25) allow.* *[By the full list over what pairs allow, 0.02 to 0.05 and 0.04 to 0.07, if they
+  had our atoms; by 961 no one there has.]*
 - *Heat:* what is heavy at the walls makes both skies one heat if ours was ever over 4e5; 6e3 GeV (12 grains; estimate).
 ## 5. Under the least length
 - **Lives:** the counts (lights, hands, "all three or none", 7 and 26), R² and √R as read from far off, that the hole

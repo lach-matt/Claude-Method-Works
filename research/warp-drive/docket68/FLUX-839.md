@@ -29,7 +29,8 @@ universe, as a reading and without a mechanism; read as "these are the ones left
    1e33, or for 729's steps, and there the constant isn't one: it steps, by parts in 1e35; 1e39 (READ, 729).
 4. **Plain lines have no place in 638's shape** (section 2). *What makes a wall's push step isn't known* (754, 729).
 5. A slope across the depth ends it at a bare edge (exact). Nothing is said past it (484).
-6. I found no figure in the record for what 676's filling weighs. Row 2 has a law and no value for us. *[968: alike at every depth it can only be a plain constant (exact).]*
+6. I found no figure in the record for what 676's filling weighs. Row 2 has a law and no value for us. *[968: alike at
+   every depth it can only be a plain constant (exact).]*
 7. The jumps are worked in five directions, with thin walls. At the strongest end Einstein's law is at its limit.
 ## 1. Gravity against the magnetic amount
 **The law (exact, x2, x3).** For a flat universe, 6 × (bend at a depth)² = 6/ℓ² + 8πG5 × (push across the depth there).
@@ -83,9 +84,10 @@ away. Lines that run straight *down* it lower G, and they split light's cones (6
   these. Print's open shape with four is round, and its lines go round our own place (hep-th/0006251). For one hidden
   direction and a flat sky print shuts plain lines out (2610.05798; both READ by that page). *A slope isn't a plain
   line, so that doesn't touch row 1; its bare edge is its price.* 676's poles could start lines: not worked.
-- **Why print's gentle steps aren't ours.** They need a room about as wide as ℓ. Colliders allow 2e-14; 7e-16 m at most *[968: print's scale has a (2π)⁴ in it that was left out; with it 2.0e-13; 8e-15 m]*
-  (computed from the 7.1 TeV of `BULK-635.md`). In a room of l5's size with our ℓ one line is the leap of row 3. Only
-  for the smallest ℓ and a room of 4e-15 to 2e-14 m could the next line be a gentle step (estimate).
+- **Why print's gentle steps aren't ours.** They need a room about as wide as ℓ. Colliders allow 2e-14; 7e-16 m at most
+  *[968: print's scale has a (2π)⁴ in it that was left out; with it 2.0e-13; 8e-15 m]* (computed from the 7.1 TeV of
+  `BULK-635.md`). In a room of l5's size with our ℓ one line is the leap of row 3. Only for the smallest ℓ and a room of
+  4e-15 to 2e-14 m could the next line be a gentle step (estimate).
 - **So what is left of 839 in our own shape is the walls.** 729's own unused line, "Keep K8 and let a step", is row 4.
   It keeps the bulk's one constant. The walls need only be weaker by one part in 1e33 to 1e40. *If* 754 is right that
   they are magnetic, then "a weaker magnetic force allows for a greater gravity", up to row 4's strongest.

@@ -169,7 +169,8 @@ conditions and probability rest on one law.
 - **Gravity's side (READ: Faulkner, Leigh, Parrikar and Wang, 2016).** They use that law "to prove the averaged null
   energy condition in Minkowski space-time". The null condition is the one your 117 and 183 keep whole. Averaged along a
   ray of light it follows from a statement about probability. *Limits:* flat space, no gravity of its own, and the
-  authors say that a completely rigorous proof is still owed. In a bent space the plain average can fail. *[968: with even bend and nothing there it holds (READ, 2005.06476); on a ray across our own sheet it fails.]*
+  authors say that a completely rigorous proof is still owed. In a bent space the plain average can fail. *[968: with
+  even bend and nothing there it holds (READ, 2005.06476); on a ray across our own sheet it fails.]*
 - **Warmth's side (READ: Casini, 2008; computed).** How well a thing can be told from its warm surroundings *is* the
   free energy it has above balance, divided by kT. So nothing can stand out from its surroundings for free.
 - **What that asks of position n (computed).** For the held bits to be there at body warmth, at least 1.3 to 2.3 × 10⁵

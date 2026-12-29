@@ -29,8 +29,8 @@ neither trouble, and weighs 2.7 times as much.
 3. **No shape of currents gets by with less holder** (exact for a still, straight street, alike all along, and one
    assumption, R11). In a still street all pushes along the way add up to nought over every cross-cut. Lines across the
    way push along it with 1 − 1/√(1 + b²) for each bit of area, 0.98 of what they weigh. A holder must pull back as
-   hard, so it weighs that much (968: nothing pulls harder than it weighs, if no shake outruns light). Lines laid *along* the way could pull
-   too, but weigh as much. That saves 3 in 100 at most.
+   hard, so it weighs that much (968: nothing pulls harder than it weighs, if no shake outruns light). Lines laid
+   *along* the way could pull too, but weigh as much. That saves 3 in 100 at most.
 4. **The law isn't shown to be ours there** (READ, `MOVED-776.md`, 5). The core has 1.6e27 or 1.0e23 T, and the field is
    over 2.7e20 T out to 2,400 or 19 a. All of the light runs in that, as another mix than ours, and 676's law hasn't
    been worked for it. This page is "if the law holds".
