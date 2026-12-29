@@ -1,0 +1,31 @@
+claim	theirs	mine	how sure	where
+ours = the bulk's quantum weighed by the cloud's share	exact	stands; premise: there is a bulk (L088's first half, dropped at 971)	exact	k01; their q01 read
+a test on our plane speaks for the whole bulk	yes, trembling or not	only if the law doesn't tremble; else 8.1 l down has 1e-7 of the share	exact	k01
+least noise of a join of quantum and plain, root(D D')	hbar x tie/4	the same	exact	k02
+a join's heat, W in each m^3; powers too loud	5.06e3; 30.5	5.06e3; 30.5	estimate	k03
+depth down to which a join is shut, in l	23.4	17.5 (as wide as the bend there, held wave's part); 23.4 (ever thinner); 35.1 (all heat counted)	estimate	k03
+grain shut by X-rays: no bulk; 0.667 nm; 10.607 um, m	4.5e-10; 5.4e-10; 5.19e-9	the same, own integral	computed	k04
+grain shut by coldest copper, m	4.6e-12; 1.49e-11; 1.67e-10	the same	computed	k04
+powers left; l that shuts all, m; lone particle's tremble over	3.89; 3.73e10; 1,537	the same	computed	k04
+X-ray energies used	even up to 1e18 a second	1 to 140 keV, "white": 1.5e18 to 2e20 a second	READ 2610.35608, p. 5	k05
+slowest X-ray beat over light's rate across the grain, 4.5e-10; 5.19e-9 m	-	2.3; 26	exact	k05
+grain shut by X-rays inside light's cone, l = 10.607 um, m	-	2.0e-10 (deaf beyond) to 1.7e-9 (falls off beyond); 5.3 to 4.4 powers left	estimate	k05
+pull's change per metre at 52 um; 1 um, over without	1.11; 14.2	1.112; 14.2	computed	k06
+two wide ways, print's 4 um as width; turn-over; radius, m	1.34e-8	1.01e-8; 1.34e-8; 2.10e-8	estimate; READ 2605.18212, p. 5	k20
+nothing plain can have moved while the place is open	exact	false as worded: on the middle plane it falls 0.23 of 1.2, both sums right to 1e-15	exact, by symmetry	k07; Lean common_part_is_free, so_it_can_move
+what can't have changed	that the weight stands where it stood	the difference of the two pull energies	exact, for sharp places	k08; Lean plain_purse_no_help
+push on the mean with energy's chances	shuts	shuts, for the difference moves at a rate |pull 1|^2 - |pull 2|^2	exact	k11; Lean mean_push_moves_it
+a purse that is plain	"least sure"	no help, whatever its size	exact	k08; Lean plain_purse_no_help
+a purse that is quantum, its energy open	"a purse that pays"	pays exactly; chances off by 4e-23; 99.7 in 100 of the fringes stay	exact example	k09; Lean quantum_purse_pays
+print's corrector tensor	a way round	plain; puts the mean right, not the chances	READ 2611.31247, p. 9, 10	2 of the page
+910's proof T4 with a third quantum thing	-	a plain record shows where a moving thing is, 0.9998 right, chances off by 2e-16; 0.50 with a purse of one sure energy	exact example	k10
+no outcome ever drops out: shuts a tremble	yes (820)	no: all 41 outcomes kept, chances add to 1, fringes down to 0.895 for good	exact example	k12; Lean all_outcomes_kept, yet_no_way_back
+the whole runs back: shuts averages	with 1981	by itself no: mean of all and guiding by the real place run back to 2e-13, 5e-12	computed	k13; Lean mean_follower_runs_back
+one law, alike for all mixtures, that runs back: gravity isn't plain	new	stands; in print since 2023; NUMBERS-910, 3	READ 2301.10261, p. 1, Th. 1 p. 4	4 of the page
+gravity that follows the thing's real place	not in the table	held thing's energy right in every run; shut if nothing outruns light (record)	exact; record	k14; NUMBERS-910, B
+a conservation law makes what moves a quantum thing quantum	new here; nearest 2311.08971	in print, 2022 and 2023; linearity dropped there, too	READ 2205.00198, p. 1 to 3; 2311.08971, p. 1, 3	4 of the page
+QB as worded takes gravity to be quantum	yes	yes	READ: BOUNCE-PROOF, 1 (H3); WARPTHEOREM 6549	k16
+968's telling takes it, too	by "nothing is lost"	no: the spread goes by the plain paths' own law, hbar nowhere	exact	k16; Lean turn_without_quanta
+rows whose ground names L002	31	30 rows and one piece (Opening 2); H2txs names it as a road only	exact count	k17
+falling weight over its floor; one weight in two places	5.0e4; 2.7e16	5.0e4; 2.66e16; nothing newer in arXiv lists to 28 December 2026	computed; searched	k18
+820's question to M	asked	answered by M's 685, 817, 897, 908 with 785; no proof (441)	READ, rulings	k19

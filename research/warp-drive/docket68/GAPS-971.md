@@ -45,7 +45,7 @@ holds only since L293 left the list of sound laws, for it said "gravity is quant
 | **All comes out on n's side** (L114, L215) | 6 | **two worlds;** print guesses our own sky | – |
 | **There are magnetic poles, and the hole carries enough** | O3gs, MB, I (lines) | **two worlds** | one pole seen |
 | **The bulk bends by one number on both sides of our plane** | named under 23 | **two worlds** | the pull near and far |
-| **Gravity is a quantum thing** | under 3 laws | **two worlds** | the either-or (L294) stands |
+| **Gravity is a quantum thing** | under 3 laws, and row QB as worded (not the sentence left of it) | **two worlds** | the either-or (L294) stands, with a third way that it leaves out: a gravity that follows a thing's real place; shut if nothing outruns light (`CHECK-QUANTUM-976.md`, 5) |
 | **All that weighs is plain matter,** nothing tied to the bend | B5pu, B5px, B5b, Z3a | **a road,** by whole rays | a top on the Higgs's tie |
 | **A wide hole on our sheet comes to rest** | SETTLE, SETTLEa | **a road:** computed in print, not proved; with no bulk the gap isn't there | – |
 ## 3. What a theorem without any bulk would keep
