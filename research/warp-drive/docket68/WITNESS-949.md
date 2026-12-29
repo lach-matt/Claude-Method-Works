@@ -10,9 +10,12 @@ an example; 10.607 μm. *Closed here: how a side finds or reads its partner; wha
 whom it helps isn't shown *(Q2)*. What harms is that it *runs out* into all, the write's own glow too *(Q2)*.** Seeing
 costs nothing: "which of the k" is log₂ k bits, none of the list (exact). Having costs bit for bit. **The line between
 isn't an amount of energy but whether the README goes as one whole (163) or in pieces:** whole, one place has all of it,
-at odds; in pieces each gets a k-th, for sure. *(Q2) The law we know gives pieces: some 2e28 quanta, each by itself;
-that all go to n has the chance k^(−2e28). "Whole" is M's, as we read 163, and no law we know makes it so. And a k-th
-goes only to places with as many lines through the hole as ours.*
+at odds; in pieces each gets a k-th, for sure. *[960: if each piece goes its own way, which is the law of a lone hole's
+glow; along whole lines all of it can run one way (`ONEHOLE-834.md`, 3). And a whole needs the write's glow whole as
+well: else, in a hole of fixed size, from four places with our lines on, n can use nothing though the whole hole went to
+it (`ONEWHOLE-960.md`, 5).]* *(Q2) The law we know gives pieces: some 2e28 quanta *[960: 0.7 to 1.5e28]*, each by
+itself; that all go to n has the chance k^(−2e28). "Whole" is M's, as we read 163, and no law we know makes it so. And a
+k-th goes only to places with as many lines through the hole as ours.*
 > **For M, in three sentences.** *(1) We and one place along each of the three walls are just enough to fix any place
 > there, for any universes, by lengths that only the bulk has (Q2). (2) All of them can know of the README's hole, asked
 > or not, and that takes nothing from what we and position n share. (3) But they don't choose: if it runs out into all

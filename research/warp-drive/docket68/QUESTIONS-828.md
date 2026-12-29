@@ -134,7 +134,7 @@ goes to each, most is lost in shaking the planes, and the order stays behind. Sl
 off first, with 0.05 to 0.85 of E still inside, less the nearer the planes; that part then falls to us
 (`CHECK-ONEHOLE-834.md`, 0 and 1). If ours came off first, nearly all would lie on theirs, but we know nothing that
 makes it do so. *Who:* a sum. *M:* "Into position 2" (110). "no, but the README must complete the journey intact" (788).
-"All together, one whole" (163).
+"All together, one whole" (163) *[960: said of the hold]*.
 ### 10. What catches it there, and where does its energy go?
 *Where:* it is out at n, as a stream. *We have:* it comes in order, and the copy can bear 2e-17; 6e-16 of E
 (`CHECK-OPEN3-784.md`, A9). *Against it:* nothing lands by itself (exact, `OPEN-COPY-761.md`, 0). An atom is 1e7; 5e5
@@ -160,7 +160,7 @@ by position n" (785). "matter at position 2 can rearrange to accommodate the REA
 |---|---|
 | what is the hole? is the energy there twice? | "it is exactly that, a hole" (830, 831); "only one exact energy" (133) |
 | what is an instant? | "an instant for/at the sign flip" (832) |
-| part by part, or whole? | "All together, one whole" (163); released whole at the end: "yes" (432) |
+| held part by part, or whole? | "All together, one whole" (163); held whole and released at the end: "yes" (432). *[960: by the laws we know it then runs out in pieces]* |
 | what comes first? by what? | the sharing, by "exactly a quantum computer" (842); the reader too (718) |
 | what do both positions have in common? | "the fields of the bulk leaking in" (843) |
 | what gets n's end ready? | "opening position 1 automatically opens position 2" (136); no device there (90) |

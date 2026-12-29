@@ -24,7 +24,7 @@ here means exact on row QB, the quantum bounce, which is itself computed · theo
 | M's words | What the math has | |
 |---|---|---|
 | "never lands in the bulk" | the bounce has a falling share and a rising one, and no third (H1) | exact on QB. That falling is here and rising is there is a reading, by 273 and 687. A model with only two places doesn't prove that a third is empty |
-| "its state", as one | at every moment the README is all here or all there. It comes out by a known map that can be undone exactly (R1), and then not a bit has changed (H2). Bit by bit it would be torn: halfway, a body's bits would never be found all in one place (H3) | exact, once it is assumed that the README rides on the bounce as one whole. That is M's 163 and 432. QB's own inside is empty |
+| "its state", as one | at every moment the README is all here or all there. It comes out by a known map that can be undone exactly (R1), and then not a bit has changed (H2). Bit by bit it would be torn: halfway, a body's bits would never be found all in one place (H3) | exact, once it is assumed that the README rides on the bounce as one whole. That is M's 163 and 432 *[960: those were said of the hold; for the going over M's words are 21, 57 and 724]*. QB's own inside is empty |
 | "one of two positions" | where it is takes one bit at the most, and nothing off its own N (H7) | exact |
 | "it moves" | it goes over once and stays, 276's one way. Between two places with only a wall it would swing back (H4) | exact |
 

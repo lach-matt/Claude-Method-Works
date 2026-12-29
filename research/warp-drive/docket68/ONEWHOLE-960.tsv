@@ -1,0 +1,39 @@
+what	where	value	how sure	from, whose
+163's question was about holding: "hold the object once and at once"	1	163	READ	M's choice; question and options the board's
+in no quoted sentence of M's does the README run out "as one whole"; of the crossing M says "never in between" (21, 57, 68) (Q2)	1	none	searched, every quoted sentence in the rulings	own
+"released whole", "emerging whole", "release whole" (432's label), "as one" (724)	1	-	READ	the board's words
+at its one energy a README fits in one hole and in no two; two halves hold 0.707 of it	2	0.707	exact on the room; Lean one_hole_and_no_two	w02; SHARING-833
+a hole can't part in two: in halves it would lose 0.293 of its surface, in any split some (Q2)	2	0.293	exact, Einstein's law; recalled	w02
+a one-to-one law brings d states into m given ends at odds m/d at most, on the mean	2	m/d	exact; Lean few_land; run	w03
+a piece that takes x bits of room along goes, into any one given state of its own, at 1 in 2^x at the most (Q2)	2	2^-x	exact on the count, with a hole's room as a law	w03, w04
+known tunnelling rule: rate e^(change of room); all in one piece exp(-S), one outgoing state only	2	2^-N	READ, hep-th/9907001, p. 5, 6; own integral in 4 and 5 dimensions	w04
+plain heat without the hole's shrinking would give 2^(-1.5 N) in five dimensions	2	1.5	exact	w04
+light within r with E holds 5.1e-8 of N, every known kind 1.4e-7, at any l	2	5e-8; 1.4e-7	computed	w05
+a try each clock since the sky began takes 143; 139 off the exponent N	2	143; 139	computed	w05
+a hole left alone gives off 0.584 pieces a bit along the lines, 1.5e28, 1.7 bits each	2	1.46e28	exact on the lanes, no rest mass	w06
+a README that runs out with no room to spare: 0.292 pieces a bit, 7.3e27, 3.4 bits each	2	7.3e27	exact on the lanes, no rest mass	w06
+all pieces to one of 2 places alike, if each goes its own way, the glow's law (Q2): 10^(-2.2e27) to 10^(-4.4e27); of 8: 10^(-6.6e27) to 10^(-1.3e28)	2	-	exact, given the count of pieces	w07; Lean all_one_way_is_rare
+an even share is sharp to 6e-15	2	6e-15	computed	w07
+a law that takes each piece by itself has "all here or all there" only at the two ends; midway 2^(1-n)	2	2^(1-n)	exact; Lean whole_only_if_each	w08
+a shared README: j bits of its glow show nothing by themselves and have 2j bits in common with the partner	2	2j	exact; run on 6 + 6	w09
+what is out and what is in hold 2N of the sharing between them at every step	2	2N	exact, if the law is one-to-one	w09; Lean all_there_or_not
+a settled README: under half of the glow tells less than 0.72 bits, then two bits a bit, all N with the last	2	0.72	READ, gr-qc/9305007, p. 1; 0708.4025, p. 8; run on 8	w10
+in the parts of a stirred whole "only a tiny amount of the information"; the rest in what ties them	2	-	READ, hep-th/9306083, p. 7	Page
+n can use, with no word back, what it has less what all others have	2	has - others	exact as a difference of disorders; a count if well stirred	w11; Lean has_less_others
+half and half gives nought; with a word back a half	2	0; 0.5	READ, quant-ph/9701015, p. 2 (1 - 2e; 1 - e)	w11
+the hole alone shares 0.29 N with n at the quick write's end; with n's half of the glow all N	2	0.29; 1	READ, SHARE-873; own count	w12
+the whole hole to n, glow in pieces, fixed size, k = 2, 3, 4, 8: usable 1, 0.42, 0, none; with a word back 1, 0.71, 0.5, 0	5	-	count, well stirred, our lanes at each	w12, new
+the same for a hole that grows: 1, 0.67, 0.38, none; 1, 0.83, 0.69, 0.25	5	-	the same	w12, new
+all in pieces, even: nothing usable from two places on	5	0	exact for places alike; Lean alike_gives_nothing	w12
+short list 1.4e28 in the old hole: n needs 0.78 of what runs out, 0.56 with a word back	5	0.78; 0.56	count; CODE-939's list	w13
+so 0.36; 0.58 of E may still be in the hole when n's plane comes off	5	0.36; 0.58	exact on the room, given the row above	w13
+all further places together may bear 0.19 of the lines one of us bears, 0.43 with a word back, if nothing falls to us	5	0.19; 0.43	count	w14, new
+if the hole goes to n whole and only the glow is in pieces: 0.73	5	0.73	count	w14
+a place without lines gets 4 to 8e-10; 4 to 8e-9 of E in the write; 2e8; 2e7 such places do no harm	5	-	estimate, factor of three; as CHECK-WITNESS-949's 5e-10; 5e-9	w15
+along the lines part is in and part out for 5 to 10e18; 2 to 4e20 clocks, 0.15 to 0.28 us; 0.15 to 0.29 ms	2	-	exact on the lanes' law, lines and lanes READ (850)	w16
+with 1 in 1e9 astray a whole fails once in 1e9 trips; pieces with 2e-9 of spare never	5	2e-9	exact bound	w17
+a leap of hole into hole as roomy isn't barred by the count, but is 9e25 to 2e26 powers of ten too weak	0	-	READ, CHECK-QUESTIONS-939, 0.4	closed here
+the bulk's law is one-to-one; a hole's room is a law	0	-	premise	widely held, unproved for gravity
+no register row loses its ground; R1, QB, E1xs, E1x, the statement and clause (I) want other words, R1 not "none astray" (Q2)	4	-	READ as text	proposals to M
+16 sentences of chainmap.html, none of bulkmap.html (Q2)	4, 6	16; 0	searched; each old text stands once	--quotes
+what sends the stream to one place, or makes it go as one	-	-	closed here	-
