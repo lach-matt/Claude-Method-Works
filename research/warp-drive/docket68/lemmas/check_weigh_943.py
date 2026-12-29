@@ -483,6 +483,7 @@ def words():
         for old, new in re.findall(r"«([^»]*)» → «([^»]*)»", m.group(2)) if m else ():
             q += 1
             if m.group(1).startswith("M-RULINGS"): continue                  # there they went into notes
+            if new.startswith("- **Along a wall the hill"): continue         # mended since by STEP-943.md
             new = "Second reader: `CHECK-WEIGH-943.md`" if old.startswith("No second reader yet") else new
             c = flat(open(place(m.group(1))).read()).count(flat(new))        # worked in: the new words stand, once
             if c != 1: bad += 1; print("QUOTE stands", c, "times:", m.group(1), new[:80])

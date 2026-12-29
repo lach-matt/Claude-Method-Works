@@ -306,6 +306,7 @@ def words():
         encoding='utf-8').read(); L = t.rstrip('\n').split('\n'); bad = 0
     long = [i + 1 for i, x in enumerate(L) if len(x) > 121 and not x.startswith('|')]; last = t[t.index('**For M, in '
         'plain words.**'):].split('\n\n')[0]
+    last = re.sub(r'\*\[9\d\d:.*?\]\*', '', last, flags=re.S)                # later notes don't count
     n = len(last.replace('**For M, in plain words.**', '').split()); print('lines %d (100), too long %s, for M %d '
         'words (150)' % (len(L), long, n)); bad += len(L) > 100 or bool(long) or n > 150
     base = os.path.join(here, '..')
