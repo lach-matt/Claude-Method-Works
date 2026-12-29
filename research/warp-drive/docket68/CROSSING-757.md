@@ -102,9 +102,11 @@ magnetic fields.
 
 ## 7. Right, wrong, new
 **Right:** H, U, 1.68692, Ω⁻⁶, −4χ/3, the tide law. **Wrong for us:** one d for all four; the test as a bar at the
-crossing; Z for our light. **New to us:** an exact thick crossing, walls that keep their thickness, the everlasting wave.
-**Proposed:** in `MAGNET-754.md` "Three that cross are not" holds only for fields that don't feel each other; mend
+crossing; Z for our light. **New to us:** an exact thick crossing, walls that keep their thickness, the everlasting
+wave. **Proposed:** in `MAGNET-754.md` "Three that cross are not" holds only for fields that don't feel each other; mend
 `LITERATURE-753.md` 1.6 and `WAVE-753.md` 1 (4). **Open:** a law that gives H and U, the mirror, d and the reaches.
+*[950: H and U can be written so that the four fields are angles and the reaches kept numbers. It is chosen for that,
+and its ways along a wall end, against 959 (`THREE-950.md`, `CHECK-THREE-950.md`). So this stays open.]*
 
 **For M, in plain words.** A second reader found a way to let thick walls cross that obeys Einstein's law exactly, and
 it checks out. We went further: it also stands still when you shake it. But the walls' matter was fitted to the shape, so

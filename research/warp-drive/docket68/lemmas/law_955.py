@@ -385,7 +385,7 @@ def words():
     for _, _, _, fn in CHECKS:
         fn()
     for s, key, test in NUMBERS:
-        good = s in txt and test(OUT[key]); ok &= good
+        good = s in " ".join(txt.split()) and test(OUT[key]); ok &= good
         print("%-22s %s" % (s, "right" if good else "WRONG " + fmt(OUT[key])))
     long_ = [i + 1 for i, l in enumerate(lines) if len(l) > 121 and not l.startswith("|")]
     last = txt[txt.index("**For M, in plain words.**"):].replace("**For M, in plain words.**", "").split()

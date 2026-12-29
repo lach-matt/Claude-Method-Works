@@ -160,8 +160,10 @@ four times, and then the window's own top rules.
 ## 8. What is open
 
 - **What is on the other side of our plane** (section 4), and where position 2 sits in the 8D shape.
-- **Whether the copies live on the walls.** You ruled at 649 that the separate field lives in the bulk. The walls are
-  part of the 8D bulk, but this is a finer statement, and yours to accept or not.
+- **Whether the copies live on the walls.** *[950: the protection asks less: that six copies trade places as the walls
+  and our plane's sides do, the light field going on by a third when the walls go round by one, by a half when our sides
+  swap, and mirrored when two walls swap (exact, `CheckThree950.lean`).]* You ruled at 649 that the separate field lives
+  in the bulk. The walls are part of the 8D bulk, but this is a finer statement, and yours to accept or not.
 - **The sixth power, the swing, and what carries the light field.** It has to change sign from one side of our plane to
   the other.
 - **The angles between the walls** (668). They are light fields too, unless something holds them.

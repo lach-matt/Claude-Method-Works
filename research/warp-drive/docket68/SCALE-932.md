@@ -16,8 +16,8 @@ universe's gravity is; under M's one pull that is 0.65 of N. *Up the ruler ℓ g
 one over its root; they are nearest at the pixel's end.* **It gives the ruler and not our mark on it.** Is the smallest
 the likeliest? Gravity's own quantum is found thickest there, but that is no chance of a universe (852, 0.1) *(Q2)*; by
 print's best known rule it's the other end. **New: M's "essentially a quibit" for a pixel (606), dead for our own ℓ, may
-hold for this one.** Anything a grain or two wide holds just a few bits, so it's no surprise; taken as a law it would
-fix the bulk's pull *(Q2)*.
+hold for this one.** *[950: for walls that reach 1.4 grains; at 5.6 the pixel has 3,500 bits.]* Anything a grain or two
+wide holds just a few bits, so it's no surprise; taken as a law it would fix the bulk's pull *(Q2)*.
 ## 0. What goes against it, strongest first
 1. **With one pull and like walls for all, every universe has the same ℓ** (exact, Lean `one_ell`). For ℓ to differ, the
    walls have to differ (one pull, M's 641) or the pull has to step (729). *Only the first gives a pixel.* By 729's law
@@ -29,9 +29,10 @@ fix the bulk's pull *(Q2)*.
    *(Q2)* (exact, s07; Lean `least_count_at_pixel`). ℓ alone can shrink to half a pixel, but there gravity is nought.
    Counted in its own Planck lengths the least is at 0.71 pixels, with 0.77 of the top gravity. Width in all four ways,
    room and strength say 1. *I take the last: there the edge is a universe and not a nought.*
-5. **Our laws end there.** It is 2.8 to 23 of its own Planck lengths wide; our theorem asks 22.4 (row M1, 898). By the
-   bulk's own measure they are past their end everywhere in it, round us too: it bends 7 to 112 times over its Planck
-   scale (`ONELENGTH-935.md`, 0.6) *(Q2)*.
+5. **Our laws end there,** *for the reach we took [950: with walls of 17.8 grains it is 3,200 of its own Planck lengths
+   wide]*. It is 2.8 to 23 of its own Planck lengths wide; our theorem asks 22.4 (row M1, 898). By the bulk's own
+   measure they are past their end everywhere in it, round us too: it bends 7 to 112 times over its Planck scale
+   (`ONELENGTH-935.md`, 0.6) *(Q2)*.
 6. **Gravity's strength alone doesn't say where we are** (exact, s17). The bulk has our G a second time: ℓ half a pixel,
    the walls reaching 4e-21 to 2e-18 m, where no balance sees. *That ours is the long ℓ is 638's choice.*
 7. **Two of the board's first thoughts are wrong,** the rest hold: (b) "how many times weaker its gravity is" holds with

@@ -1,0 +1,33 @@
+claim	where	how sure	from
+one hole lies on 33 places beyond which Einstein's law still holds (17.8 grains; 7 at 12), 729 by the plain shape down to R = 1e-16	0	computed; the end at 1e-16 READ (STEP-943)	t07, t12; premise: law B's row, corners added as the shape adds them
+if lines run through the hole at each as at ours, which nobody has counted (Q2), n gets 1/33 to 1/729 of E, read there as 0.08 to 0.0035 E at R = 0.15	0	exact for kinds without rest mass that the split is even (READ, STEP-943, 3); the count computed	t12
+light at the next place is 1.10; 1.17; 1.34 times weaker at 17.8; 12; 5.6 grains, by the walls' own metre	0	computed; estimate for the crossing	t06
+the strong force's scale there 10; 50 times lower	0	estimate	t06 with STEP-943's s14 (alpha_s 0.04, recalled there)
+law A: any row of bumps gives an exact shape in all eight directions, gravity in it; so does one bump to a field, with no second place; in a row each way along a wall ends, after 1.77 reaches at R = 0.15, against 959 (Q2)	1	exact on 757's form; tried from the metric itself at random spots	t01
+law A stays the same under a whole turn with C and q moved, under 384 swaps and mirrors; its height is a square in each 1/reach	1	exact	t02; Lean one_turn_on, no_sheet_is_special
+with light's strength as Om^4 prod cos^2 every place in law A has just our light	1	exact; the factor is a choice	by hand
+in print a kept number takes up the turn of an angle	1	READ	0811.1989, p. 2, eq. 3 (four directions)
+four sheets of one form: our plane would be 0.09 l thick, 6e8; 1e13 times 1e-19 m	1	computed; the limit READ (MAKER-658)	t14
+law B along a line: field and gravity's equations hold; the n-th place has R^(n^2); in law A 1/(1 + n^2 s)^2 (Q2)	1, 2	exact; checked to 1e-9	t03; Lean the_row
+no small shaking of the row grows	1	exact on 757's sum of squares; computed on a line	t05
+where rows cross, fields that feel each other by gravity only miss by 8 in 100 in the bend squared, 4 in the bend, at 17.8 grains; 13 and 6 at 5.6	1	computed	t09
+a wall made by one field with weight, by one smooth S alike at each turn (Q2), whose turns add up, never stands alone; false for a smooth height alone (Q2); if a turn undoes the last, no turn follows	2	exact	t04; Lean touch_is_level, never_alone, next_turn_undoes
+R = (e/4)^(4 x half thickness/reach); 0.38 to 0.10 for e 0.3 to 0.01 at 17.8 grains	2	computed, to 2 in 100	t03, t08; premise: strength one
+number and distance of the places are no states in B; in A distance and R are (Q2); births don't choose them	2	deduced; no decay READ (LAW-729, 6), one law for all born READ (BIRTHS-896, 1)	-
+all places as full as we weigh 0.18; 0.34; 0.11 of our atoms at R = 0.15; 0.2; 0.12; each at most 0.53; 0.45; 0.60 of our warmth, own	2	computed; limits READ (0.107 kinds, discs 0.10 to 0.26)	t12
+in print endless rows whose skies weigh alike are disfavored	2	READ	hep-th/9912125, p. 7
+bend squared in grains 1008/X^4: under 1 from 5.6 grains, under 1 in 100 from 17.8 (162 l5)	3	exact; the marks are choices (M1; ONELENGTH-935, READ)	t07; Lean einsteins_mark
+inside the walls where we stand 108 M^2/X^4: under 1 from 7.1 grains, under 1 in 100 from 53	3	computed; premise: strength one	t07
+in the room beyond the next place under 1 from 10.8 grains; beyond one along each wall from 16.9; for an endless row at no reach (Q2)	3	exact	t07
+reach x push = 12/8 pi in the bulk's own units; no law found gives the push	3	exact; the rest searched, not proved	-
+the least README asks for under 215 l5 = 20.5 grains	3	READ	GAPS-8D-727, 2 (c); t07
+two places show for R under 0.03; 0.13; 0.26; 0.50; 0.61 at 1.7; 3.4; 5.6; 12; 17.8 grains	3	computed; strength one	t08
+narrowest universe 2; 4; 6.5; 14; 21 grains; bits on its face 0.114 X^6: 3; 190; 3,500; 3.4e5; 3.6e6	3	exact on SCALE-932's law	t10, t11; Lean qubit_or_two
+one bit to that face asks a reach of 1.44 grains; a next place then needs R under 0.014	3	exact; computed	t11
+no row's claim breaks, but I3s's 176 bits is a figure of five, in eight up to 5e5 (Q2); the definition of l stands	3	read through by name, not row by row	warptheorem.py's B9, SHAPE-8D-727's list, CHECK-SKY-942
+nothing under the sixth power can hang on the light field's angle, wherever the copies live; one wall unlike lets in the second	4	exact, given how the angle turns	t13; Lean back_after_a_sixth, one_unlike_spoils
+the light field turns by a third when the walls go round by one, is mirrored when two swap (Q2), and turns by a half with our plane's sides	4, 5	premise; to be derived (667), not ruled (Q2)	667
+675's law of light for the walls too; the walls' turns add up	5	premise; the board's choice	-
+pairs of a sky made as ours show 1/R times heavier: 6.7, 17, 33 for R = 0.15, from 6, 12, 8 places	5	exact on WEIGHT-853's rule; corners by the plain shape	t12
+c(n)'s plane: two places, half of E, R = 1, begun at 0.35 of our warmth at most	6	READ	HOLDER-938, WITNESS-949 (a draft), HOWMUCH-943
+least sure: strength one; that a wall is one smooth field; the corners; nuclei there	-	-	-

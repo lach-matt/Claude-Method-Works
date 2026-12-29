@@ -50,8 +50,8 @@ theorem every_foot_is_free (S : Sky Event Room) (d e : Event) (foot : S.reach d 
 
 /-! ## 3. The bulk's weight on our sky, one depth -/
 
-/-- From his law across our plane (F: how the pace of growth bends, plus pace squared; p: the press) and along it (B, E: all
-that our plane weighs and pushes; s: what it sheds), units with (his constant)²/36 = 1, u = 1/reach²:
+/-- From his law across our plane (F: how the pace of growth bends, plus pace squared; p: the press) and along it (B, E:
+all that our plane weighs and pushes; s: what it sheds), units with (his constant)²/36 = 1, u = 1/reach²:
 the change of (pace² - B² + u) x size⁴, a part of size⁴, is 4 B s - 2 pace x press.  Nothing else is left. -/
 theorem weight_law (H B E u p s F dB : Int) (across : F = -(B * (B + 3 * E)) - 2 * u - p)
     (along : dB = -(3 * H * (B + E)) - 2 * s) :

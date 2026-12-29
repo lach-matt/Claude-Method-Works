@@ -30,7 +30,8 @@ three at once it costs nothing.**
 ## 1. The place
 - **Straight behind each other** (exact; Lean `no_second_wall`, `with_a_step`). Two walls along one line both push
   outward only if the bulk's constant steps at the second. Then any step, any R under 1, any number of walls will do.
-  With like turns the rooms' slopes go as 1, 3, 5 (729's whole steps), and by their own metre all have the same atoms.
+  With like turns the rooms' slopes go as 1, 3, 5 (729's whole steps), and by their own metre all have the same atoms
+  *[950: for thin walls; for thick ones light there is 1.0 to 1.2 times weaker, an estimate (`CHECK-THREE-950.md`, 3)]*.
 - **With one constant for all the bulk (641) the next sheet has to lean.** `NEXT36-947.md`'s 35.3 degrees and its whole
   crossing hold by my own road (16 rooms meet there, as here). *Pushed:* with thin sheets each of its eight rooms slides
   by itself, no force either way, and then the point comes apart (exact). **With thick sheets it stands:** 757's law of
@@ -54,7 +55,9 @@ three at once it costs nothing.**
   bend. The gap's own wave weighs 2e7 GeV and more: no fifth force. *Print:* "any array" of such walls can be made
   smooth, "entirely free from tachyonic fluctuations" (READ, hep-th/9909134, pp. 3, 28).
 - **How far may walls reach?** 3.4 was SOURCE's need, on which no row rests (READ, `GAPS-8D-727.md`). Light is held
-  within 1e-19 m: so to some 1e3 grains. Past n the bulk bends up to three times as tightly, so 12 is safer than 5.
+  within 1e-19 m: so to some 1e3 grains. *[950: from below only marks of our own speak: by row M1's 5.6 grains, 17 with
+  a place along each wall; by others 1.7 to 13.]* Past n the bulk bends up to three times as tightly, so 12 is safer
+  than 5.
 ## 2. Its light
 - **On one plane all share one light** (exact, Lean `one_light`). *Then we'd know:* their electrons weigh √R of ours, a
   pair would cost 0.46 to 0.35 MeV, and any laboratory would have made them: so for all of our sort up to R = 4e10 (100
@@ -81,10 +84,11 @@ three at once it costs nothing.**
   field is light because six copies, three walls times two sides, are alike. A further wall along *one* line takes 4 to
   7 in 100 of their room from two of the three pairs; allowed is 3e-13; 2e-4 at the most (READ, `MATCH-938.md`, 2).
   *Alone* a place may lie only at R under 9e-13; 6e-4 (14; 3.7 reaches off).
-- **Along all three alike it costs nothing.** That makes 7 further places to one side, 26 to both: three at R = 0.15,
-  three at 0.06, one at 0.03. *The places are owed, not what is in them* (851). Were all seven as warm as we by their
-  own measure, R would have to be under 0.065; three alone at 0.15 may have 0.68 of our warmth each, at 0.2 0.59. *(Q2)
-  Seven as full as we weigh 0.08 of our atoms at 0.15 and 0.14 at 0.2, near the most that discs (0.10 to 0.26) and
+- **Along all three alike it costs nothing.** *[950: a law with endless rows can be written, and one with the same shape
+  and no further place as well; both are chosen (961).]* That makes 7 further places to one side, 26 to both: three at R
+  = 0.15, three at 0.06, one at 0.03. *The places are owed, not what is in them* (851). Were all seven as warm as we by
+  their own measure, R would have to be under 0.065; three alone at 0.15 may have 0.68 of our warmth each, at 0.2 0.59.
+  *(Q2) Seven as full as we weigh 0.08 of our atoms at 0.15 and 0.14 at 0.2, near the most that discs (0.10 to 0.26) and
   merged pairs (0.05 to 0.25) allow.*
 - *Heat:* what is heavy at the walls makes both skies one heat if ours was ever over 4e5; 6e3 GeV (12 grains; estimate).
 ## 5. Under the least length
