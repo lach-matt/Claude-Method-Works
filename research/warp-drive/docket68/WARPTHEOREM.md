@@ -163,7 +163,7 @@ far apart the planes are and how many lines hold it count too. The words are M's
     and "k's ratio is k_R = k_L/2".]*
     *[Item 847: whether the two sides are alike isn't yes or no, it is one scale. The one hole needs 0.48, 0.67 or 0.91
     of it (`CHECK-SLOPE-839.md`, 4).]*
-  - Position 2's offset is 2.625e-10 J/m³ (322).
+  - *[Struck 2026-12-29 (971): "Position 2's offset is 2.625e-10 J/m³ (322)." No ground since 684; M's yes at 720.]*
 - **(I) Information.** The passage is N bits of entanglement, and it carries the N-bit README: written in over the
   long write by the plane's own radiation at T_H, E/2 in (`passage_est.py` Q4), held whole in the corridor with whatever
   falls in (163, 418), and released whole at the write's end (432 (2)) through the interior's unitary map, which
