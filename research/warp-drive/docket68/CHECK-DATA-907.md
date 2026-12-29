@@ -52,9 +52,11 @@ nothing is ever dropped from the whole. That two shapes of gravity act *together
 - **Three detectors** (c6): end on 19.0, 32.7, 3.5: right to every digit, by angles instead of matrices. The "3 in 100"
   hangs on a guess, how far a loudness may be off: 5 % gives 1 in 200,000, 20 % gives 1 in 10. The 168 events carry the
   row.
-- **The grain, 4.8 powers: holds** (c7). With xenon, which the X-ray search used, and hard or soft grains: 5.1; orbit
-  and fringes alone 6.8 to 6.9 left. "White" is the authors' own proviso, too (READ, 2610.35608, 3.1, 4.3). The window
-  opens from 3 to 6e-14 m. Smooth floor: 4.7; print "about five" (READ, 2611.38148, abstract).
+- **The grain, 4.8 powers** (c7; *too kind to the rival: some 15, for the blur makes X-rays as well,*
+  `CHECK-QUANTUM-911.md`, 3). With xenon, which the X-ray search used, and hard or soft grains: 5.1; orbit and fringes
+  alone 6.8 to 6.9 left. "White" is the authors' own proviso, too (READ, 2610.35608, 3.1, 4.3). The window opens from
+  4.5e-10 m, not from 3 to 6e-14 m (`CHECK-QUANTUM-911.md`, 3). Smooth floor: 4.7; print "about five" (READ, 2611.38148,
+  abstract).
 - **Right as they stand:** 2.3e-17, short by 15.6 powers; 4.6e13 GeV; clumping 2.9 and 1.1 errors (c11, c12).
 ## 3. 1/6 and 1/2: one number?
 - **Yes, exactly,** and moving or not: λ stands in the law, not in an arrangement (c1). An error of 1/2 is nine of 1/6.

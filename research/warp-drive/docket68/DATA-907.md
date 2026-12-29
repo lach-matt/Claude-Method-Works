@@ -1,10 +1,10 @@
 # The law across, held against data already taken (item 907, data)
-*[A helper's page, 2026-12-28. Second reader: `CHECK-DATA-907.md`; its corrections are worked in and marked Q2.]*
-Script: `lemmas/data_907.py` (d1 to d18, own code; 18 broken copies, all caught; 4 s, 2 s). Table: `DATA-907.tsv`, 30
-rows, each with the place opened. 441, 746 hold; *how a side finds or reads its partner: closed here.* READ: opened by
-me, in passages of its own text; *extract*: a search's own excerpt. **Words.** *Plain half*: what the law shares with
-Einstein's law without quanta; a test of that tests only that. *Quantum half*: gravity in two shapes at once. *Error*:
-one standard error. *Sky's G*: how strongly weight brakes the sky's growth.
+*[A helper's page, 2026-12-28. Second reader: `CHECK-DATA-907.md`; its corrections are worked in and marked Q2; Q3:
+`CHECK-QUANTUM-911.md`.]* Script: `lemmas/data_907.py` (d1 to d18, own code; 18 broken copies, all caught; 4 s, 2 s).
+Table: `DATA-907.tsv`, 30 rows, each with the place opened. 441, 746 hold; *how a side finds or reads its partner:
+closed here.* READ: opened by me, in passages of its own text; *extract*: a search's own excerpt. **Words.** *Plain
+half*: what the law shares with Einstein's law without quanta; a test of that tests only that. *Quantum half*: gravity
+in two shapes at once. *Error*: one standard error. *Sky's G*: how strongly weight brakes the sky's growth.
 
 **The answer.** *The plain half has been tested nearly everywhere we can reach, and it holds: two kinds of wave, one
 speed, no weight, the right weakening, the right loss of energy. One number leans the wrong way:* **the size's own 1/2
@@ -88,13 +88,14 @@ and its jitter is white, its grain can't be as small as a nucleus (estimate).**
   one is more of the other (theorem for rules without memory; READ, 2203.01982). *Shut out:* a classical link atom by
   atom (READ, 1612.07735); an even jitter everywhere (READ, 2203.01982). *Our sum with 2026's numbers (d14, estimate):*
   nuclei as grains, orbit's quiet against 172,000 hydrogens in two places: 6.9 powers of ten left, 8.1 before. **Add
-  that no X-rays come (READ, 2610.35608): shut, by some 5 powers, if the jitter is white that far up.** *Open:* grains
-  over 3 to 6e-14 m (Q2). With coarse grains the best orbit is 4.7 powers too loud to tell; print has "about five"
-  (READ, 2611.38148).
+  that no X-rays come (READ, 2610.35608): shut, by some 15 powers, if the jitter is white that far up.** *Open:* grains
+  over 4.5e-10 m; the blur kicks, too, so no way of sharing it out helps (over 4.4e-13 m whatever the jitter's colour;
+  Q3) *(911)*. With coarse grains the best orbit is 4.7 powers too loud to tell; print has "about five" (READ,
+  2611.38148).
 - **Two weights that share by gravity: not done,** "beyond our current technological capability" (READ, 2508.03052).
-  Heaviest in two places 172,000 hydrogens, least pull felt from 87 mg (READ, 2507.21211; 2611.08619): 3e17 apart. Two
-  of today's heaviest would turn by 2.3e-17 (d15), where some 0.1 is wanted. *A yes would be argued over:* some
-  classical laws share, too (READ, 2612.39828, 23 December).
+  Heaviest in two places 172,000 hydrogens, least pull felt from 7.6 mg (READ, 2507.21211; Nature Comm., 7 October 2026,
+  Q3): 2.7e16 apart *(911)*. Two of today's heaviest would turn by 2.3e-17 (d15), where some 0.1 is wanted. *A yes would
+  be argued over:* some classical laws share, too (READ, 2612.39828, 23 December).
 - **Holes in steps of area:** 15.6 +20.5 −13.3 least areas a step, odds even (READ, 2011.03816). *No information.*
 ## 4. The near range
 - Newton's pull holds from 52 µm up; an extra pull of its own strength reaches under 38.6 µm (READ, 2002.11761). With the

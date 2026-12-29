@@ -1,0 +1,38 @@
+no	topic	what	number	who, when	place opened	label	own sum (numbers_910.py)	bearing
+1	floor	least jitter of a solid weight, plain gravity, continuous laws without memory	Q = 4 pi G hbar M^2/(3V) per direction	Braccini and others, 27 Nov 2026	2611.38148, eq. 33 to 41, H20, H48, fig. 7, table II	READ	n1: LISA Pathfinder's cubes: floor 3.5e-20 m/s2 per root Hz; measured 1.74e-15: 5.0e4 (print 5.4e4)	the number that shuts way 1
+2	floor for sharing	below it the pull must make two bodies share	S < 4 G m^2 hbar/d^3 (both together); 1e-18 m/s2 per root Hz at 1 mm	Fabiano and others, May 2026	2603.26075, I, II.A, eq. 25, 26	READ	n3: threshold found by own two-body run: N = 1.000 hbar K each	same
+3	split of the jitter	total is (k + 1/k)/2 of the least	never under 1	trade-off: Oppenheim and others 2022	2203.01982, V; 2611.38148, eq. 36	READ	n2, exact	corrects 907: grain open from 4.5e-10 m, not 5.5e-14
+4	colour	steady jitter: N(w) >= hbar abs(pull's answer at w), at every beat w; a quantum go-between needs only the lossy part	kernel condition: 2604.06891, (2.57), (A12)	Tomizuka, Takeda, Apr 2026	2604.06891, II.C, app. A	READ (kernel form)	n4: white .9 shares, 1.1 doesn't; band 2 shares a little; notch 20 shares; by hand for steady bell-shaped noise	colour is no way out where Newton's pull acts
+5	Newton's pull is quick	agrees at 30 to 120 beats a second	to 3 %	Virgo, 2020	2011.03728, tables 4, 5, 8, 9	READ	-	row 4 applies there
+6	grain, X-rays	white to 1e18 beats	over 4.5e-10 m (95 in 100)	XENONnT 2026, told by Curceanu and others, Oct 2026	2610.35608, 4.2, eq. 3, 5.2	READ	n2, n9	shuts 25.4 of 30.4 powers
+7	grain, cold copper	white to 1e11 beats	10 pW/kg: over 4.6e-12 m	Vinante, Ulbricht 2021	2109.14980	READ	n5: 4.63e-12; floor at 4.5e-10 m is 1.1e-17 W/kg	holds if X-rays are dodged by colour
+8	grain, free atoms	slow beats	20 +- 30 pK/s	Kovachy 2015, told by Bilardello and others 2016	1605.01891, start	READ	n6: 80 pK/s gives 4.4e-13 m (estimate)	any colour
+9	grain, Pathfinder	millihertz	over 8.2e-14 m	told by Vinante, Ulbricht	2109.14980	READ	n7: 5.3e-14 with my conventions	any colour
+10	grain's top	smeared weights pull too little	1.7 mm	Braccini and others	2611.38148, V	READ	n8: 0.039 mm (estimate: flat plates; limit 2002.11761 READ in DATA-907)	closes the window from above
+11	one light cone, no memory	window D2 1e-71 to 3.3e-67	4.5 powers; "preliminary"	Oppenheim, Sajjad, Sep 2026	2605.05375, eq. 81, 91, 92, 100 to 102, fig. 2	READ	n11: with weight in nuclei shut by 5.8 (Pathfinder) and 16.8 powers (waves)	AGAINST that law (estimate)
+12	its lower end	weight spread over the wave packet	V = d^3, d = 2.7e-7 m	Oppenheim, Panella, Nov 2025	2511.10738, footnote; also 2402.17844, VI ("if we imagine the horizontal density is localised in the nucleons")	READ	a law linear in the state: blur of (X, X') hangs on X and X' only (exact)	row 11
+13	nuclei last	neutron, proton out of oxygen	over 9.0e29, 9.6e29 years	SNO+ 2022	2205.06400, table V	READ	n11: 259 hits a second for each nucleon: 40 powers	row 11
+14	caesium apart 70 s; rubidium 2.08 s	contrast 0.03; 0.28	-	told in 2611.38148	2611.38148, H, table II	READ	n11	row 11
+15	constant jitter and blur	scattering by gravity changed at order one	"in conflict with basic observations"	Carney, Matsumura, Dec 2024	2412.04839, IV, V	READ	-	AGAINST the simplest one-cone law
+16	pulsars' hum	2.4e-15 at 1/yr	-	2023	2306.16213, READ by a sister (FROM4D-909)	-	n21: 27.6 powers weaker than LIGO as a top on row 11	no help
+17	average, nothing settles	weight set by a chance click pulled from its real place	-	Page, Geilker 1981	told in 2611.24227, I.1.1, XII	READ (of the telling)	-	shut
+18	average, settles at once	far partner shows at once; nonlinear laws can't keep the usual chances	proof	Diosi 2025	rmki.kfki.hu/~diosi/prints/B2025.pdf	READ	n13: spread 1 against 0	shut if nothing outruns light
+19	average, first try on a balance	0.3 urad per root Hz at 2.5 mHz; steady state not reached	-	Yan and others 2025	2411.17817, abstract, III	READ	-	undecided
+20	average of what is recorded in one's own past	no signal outruns light; like mixtures don't stay alike; 1981 doesn't touch it	-	Fedida, Kent, 18 Nov 2026	2611.24227, V, XI, XII	READ	-	OPEN; the floor doesn't shut it
+21	the same, energy kept	corrector tensor added	-	Oct 2026	2611.31247, abstract, II, IV	READ (search's passages)	-	OPEN
+22	heaviest in two places; lightest pull felt	172 kDa; 7.6 mg: 471(23) aN, G = 6.67(35)e-11	-	2025; 7 Oct 2026	2507.21211 (READ in DATA-907); Nature Comm. s41467-026-78187-4	READ	n19: 2.7e16 apart (907 had 3e17)	what way 2 waits for; rival e
+23	pulls as it weighs, iron and aluminium	3.9e-14	-	Singh and others 2023	PRL 131, 021401, abstract	READ	-	against rival e
+24	many small things	four numbers, one tie; spacing 1e-13 to 1e-3 m	-	Carney and others 2025	2502.17575, III, IV, fig. 5	READ	-	rival d counts as quantum
+25	a plain go-between can't make sharing	theorem	-	Galley, Giacomini, Selby 2022	2012.01441, Th. 1	READ	-	section 3
+26	quantum matter, no loss, drives gravity, gravity plain: not all four	theorem	-	the same, 2023	2301.10261, Th. 1, 2	READ	-	section 3
+27	sharing + no loss + one light cone: weightless quanta	argument on scattering	-	Carney 2021	2108.06320, 2, 3, end	READ	-	section 3
+28	plain laws that touch both at once	plates share	-	23 Dec 2026	2612.39828, abstract (READ in DATA-907)	READ there	-	limit of row 25
+29	a mixed law breaks a kept amount	turns not kept in a small model	"not yet known" for the full law	Hotta and others 2025	2506.15291, V, VI	READ	n20: a loss that keeps energy doesn't stop sharing	section 3
+30	Einstein's law from the count	assumes area x one number, small ball, fixed room, first order	G = 1/(4 hbar eta)	Jacobson 1995, 2015	gr-qc/9504004; 1505.04753, eq. 27	READ	n14, n15: holds in seven ways of space for any weak even-kind field, creases too	section 4
+31	the same from a far face	first order any number of directions; second order	-	2013, 2014, 2017	1312.7856; 1405.2933; 1705.03026	READ	-	not for 638: no far face
+32	the same, 2026	from relative entropy, given the area rule	-	PRL 136, 091602, 2 Mar 2026	abstract in a search	extract	-	section 4
+33	one round of quanta, four	41/(10 pi) (l_P/r)^2	-	2002, 2006	gr-qc/0611091, eq. 43 in a search; hep-th/0211072 opened, number not in the passages	extract	n17: 1.3e-61 at 52 um	no test
+34	one round of matter, four	12 N1 + 3 N1/2 + N0 over 45 pi	equals the depth's 2 l^2/3 r^2	Duff, Liu 2000	hep-th/0003237, eq. 1, end	READ	n16 gives 1/45 pi; n17: 4e61 light quanta at l = 10.607 um	two readings, one pull
+35	one round of matter, eight	3/(280 pi^3) (l_8/r)^6 for each light plain field; a charged one counts 56	-	own	-	computed	n16	gravity's own round owed
+36	warmth x loss	(gamma/2 pi) T under 1e-18 Hz K to share	-	Nov 2026	2611.26755	READ	n10: 3.4e-18 Hz K for the floor of a solid weight of 2e4 kg/m3; Pathfinder 2.5e9 over in energy	the number that shuts way 1
+37	dark energy's step	0.0123 in hbar c/16 pi^2 l^4 at 8.24 um	gravity's own round -0.1385, then -37 to -50	record	STEP-662, LIGHTLAW-665, SCALE-630, SIGMA-638	record	n18	no test of the quantum half

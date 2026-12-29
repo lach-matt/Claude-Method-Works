@@ -55,6 +55,7 @@ don't show in the pull, so our limits on ℓ stand.
   face. A strong rub there costs 1e-75 per metre: **nothing.** *Anchors loose:* their sound gets there and shakes the
   gas. Any rub from 0.1 to 100 against the positives took at most 1.2e-6 and 7.4e-6 per metre (heavy layer). Scaled to
   their Γ-share, from a lighter one too, that is 3e-5 at most (estimate), **upwards.** Beside 0.028 it is 1 in 1,000.
+  *[910: against the ions only. Against the room it is 4e-3, 7e-3: `GRIP-910.md`, 0.]*
 - **The faces that count are at the gap** (C3). There the lowest level is 0.040 pm wide, the step 0.178. Moving the
   gas's edge in by 0.18 pm, or smearing it so, shifts q and the loss by 4 in 10,000 of themselves or less.
 - *A smooth clean edge takes no light at all* (deduced): the wave is a ring, the next level is 7 MeV up, and within the
