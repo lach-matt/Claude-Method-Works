@@ -46,9 +46,11 @@ def read(path):
         return f.read()
 
 
-# words of 962 that later items changed again: WORDS-968.tsv has the newer ones
-LATER = {("HOLDER-760.md", "at some 140 E or more (i"), ("TWO-FACES-747.md", "is 2 clocks deep for a n"),
-         ("WARPTHEOREM.md", "A light of matter less i")}
+def later(p, n):
+    """words of 962 that item 968 changed again: WORDS-968.tsv has the newer ones"""
+    q = os.path.join(D68, "WORDS-968.tsv")
+    rows = [r.split("\t") for r in read(q).split("\n")] if os.path.exists(q) else []
+    return any(r[0] == p and len(r) > 2 and flat(r[1]) in flat(n) for r in rows)
 
 
 def flat(t):
@@ -180,7 +182,7 @@ def c6(s):
             return False
         if c == 1:
             i = t.index(o); pos[p].append((i, i + len(o)))
-        elif not (c == 0 and (flat(n) in t or (p, flat(n)[:24]) in LATER)):
+        elif not (c == 0 and (flat(n) in t or later(p, n))):
             return False
         if p.endswith("conditions.json") and '"state": "holds by ruling' not in n:
             return False
@@ -309,7 +311,7 @@ def main():
     s = load()
     if "--words" in sys.argv:
         c = collections.Counter("stands once" if s["pages"][p].count(o) == 1 else "carried" if flat(n)
-            in s["pages"][p] else "changed again since" if (p, flat(n)[:24]) in LATER else "LOST" for p, o, n, k in s["words"][1:])
+            in s["pages"][p] else "changed again since" if later(p, n) else "LOST" for p, o, n, k in s["words"][1:])
         print(dict(c), "in", len(s["pages"]), "files"); [print("  ", p, o[:100]) for p, o, n,
             k in s["words"][1:] if s["pages"][p].count(o) != 1 and flat(n) not in s["pages"][p]]
         return 0
