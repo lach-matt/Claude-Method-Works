@@ -113,8 +113,9 @@ Words in “ ” are verbatim (the script checks each inside its own item). "Cho
 **What they fix together.** *Surfaces:* one horizon with two sides (104, 111, 132, 203), or two that each hold it all
 (106). On the early object both are true, since the two are one surface. *Colours:* black at 1, white at 2 (122, 130,
 132, 447, 726). *Size:* throat and horizons at the README's own (131, 132, 162). *Inside:* there, but unseen (104), and
-nothing is ever in it (21, 57, 136, 724). **That the throat equals the horizon is the board's** step, from "a surface
-holds at most its area in bits", taken on both (H-THROAT-AT-BOUND, `CURRENT.md` X6).
+nothing is ever in it (21, 57, 136, 724) *[966: 21 and 57 are superseded by superposition; that it never lands in the
+bulk stands by 724]*. **That the throat equals the horizon is the board's** step, from "a surface holds at most its area
+in bits", taken on both (H-THROAT-AT-BOUND, `CURRENT.md` X6).
 
 ## 2. What was computed for the early object
 

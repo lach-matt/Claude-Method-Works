@@ -25,7 +25,8 @@ unless they start with `../`.
 
 ## 1. M's rulings
 ### How long
-- **57** “you are at position 1 then position 2, with no in between, which means no travel, no speed”. Stands.
+- **57** “you are at position 1 then position 2, with no in between, which means no travel, no speed”. Stands. *[966, M:
+  superseded by superposition. That speed is no factor stands by 723.]*
 - **86** (5) “I suspect it is incredibly short, maybe even immeasurable but not zero. And this answer is also a relative
   one.” Brief, not nought, relative. *Later:* 158, 163, 426 and 437 give it the write's length.
 - **93** “the corridor doesn't stay open longer to compensate for the size of the README, it compensates in size in

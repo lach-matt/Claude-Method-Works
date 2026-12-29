@@ -161,6 +161,8 @@ far apart the planes are and how many lines hold it count too. The words are M's
   long write by the plane's own radiation at T_H, E/2 in (`passage_est.py` Q4), held whole in the corridor with whatever
   falls in (163, 418), and released whole at the write's end (432 (2)) through the interior's unitary map, which
   position 2 inverts exactly (`r1_exact.py`). Only information crosses (336, 386).
+  *[Item 965, approved, beside 163: The README is held as one whole; by the laws we know it runs out in pieces; and
+  whatever part of it ends up elsewhere, position n lacks (`ONEWHOLE-960.md`, `CHECK-ONEWHOLE-960.md`).]*
   *[Items 764 and 850: on the one hole it is written as charge on the magnetic lines, in 0.2 to 0.5 millionths;
   thousandths of a second. Some 1.4 bits glow out meanwhile for each of the README's own, and it stays whole if as many
   are shared (`CHECK-EDGE-850.md`, 1).]*
@@ -928,6 +930,8 @@ it as a superposition of its state in one of two positions.
 - **Nothing in the crossing goes against 328.** The clash was about light spread through the body's room, the board's
   idea at 723. It is withdrawn, and the question with it.
 - **It goes as one whole, once, and stays** (163, 432, 276), and nobody outside can look while both horizons hold it.
+  *[960, 966: 163 and 432 were said of the hold. That it goes over as one is the board's reading of 724, a superposition
+  of both positions, which supersedes 21 and 57; by the laws we know it runs out in pieces.]*
 - **No row changes.** QB has the crossing already.
 - **Open:** RL's step, from position n's horizon into the copy. Your 106 has the copy built while both horizons hold
   the bits, where the register builds it after the release. That is the lead, and it isn't worked.
@@ -6503,7 +6507,7 @@ three grounds (M-WORDS-729).]* *[And at item 733, three sentences in QB's ground
 | E | E4rs the field energy outside the neck within the reach, at the small end | proved | M1s | rows_small E4r-s: zero in five dimensions; the plane's four-dimensional reading -4.4e14 E at the example; with a charge on the hole the charge's own lines beside it, on MB: 0.6 J for a body's 15,500 at the largest ell, 1 part in 1e18 of its E (charges_in I2, body_now N2; the count an estimate) |
 | E | E4r the field energy outside the neck within the reach, at the large end | proved | M1 | rows_large E4r: no bulk stress outside the horizon; the plane's reading -0.031 (ell/r0)^2 E |
 | R | R0 the read: the corridor takes the README as its inflow at the opening; N is read from the README | definition | -- | M's definition (70, 101, 115 (c), 130 (2)); standing as realizable (441 (2)) |
-| R | R1 one true complete reconstruction at position 2, exact, no tolerance (145, 146): the README arrives whole -- held whole with whatever falls in and released whole at the write's end (163, 418, 432 (2)) -- and position 2 recovers it exactly by inverting the interior's unitary map; its two witnesses, the README and the corridor, hold one N (145) | definition | -- | M's definition, realized: r1_exact X0-X5 -- held and released whole, recovered exactly by inverting the interior's unitary map (491, 492); its release RL's, one step theorized (722) |
+| R | R1 one true complete reconstruction at position 2, exact, no tolerance (145, 146): the README arrives whole -- held whole with whatever falls in and released whole at the write's end (163, 418, 432 (2)) -- and position 2 recovers it exactly by inverting the interior's unitary map; its two witnesses, the README and the corridor, hold one N (145) | definition | -- | M's definition, realized: r1_exact X0-X5 -- held and released whole, recovered exactly by inverting the interior's unitary map (491, 492); its release RL's, one step theorized (722); the README is held as one whole; by the laws we know it runs out in pieces; and whatever part of it ends up elsewhere, position n lacks (onewhole_960, check_onewhole_960; 163, 960, 965) |
 | R | R2 position 2 builds an exact copy of the object from its own bulk, under position 2's laws; then its laws govern | definition | -- | M's definition (148, 240, 285); standing as realizable (441 (2)) |
 | R | R3 exactness at the instant over the mass window | proved | -- | bulk/exactcopy and rearrange (verified): exactness at the instant over the mass window |
 | R | R4 the corridor's length as the trajectory difference, given a measure -- not a distance | proved | -- | r4_length (H-LENGTH-IN-BITS, 155): the length as the trajectory difference, given a measure |

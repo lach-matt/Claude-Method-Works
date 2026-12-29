@@ -12,8 +12,9 @@ light doesn't enter it.
 ## In short
 
 - **M is right.** M had ruled it for the trip: "no travel, no speed" (57), "their is no movement in warp travel" (94),
-  "distance is irrelevant" (101), "why are you still chasing distance/speed? This was ruled out" (139). 723 says it for
-  the bulk too. Timing the way at 722 was the board's slip.
+  "distance is irrelevant" (101), "why are you still chasing distance/speed? This was ruled out" (139). *[966: 57 is
+  superseded by superposition, which is 723's own reason.]* 723 says it for the bulk too. Timing the way at 722 was the
+  board's slip.
 - **For light as a whole it is exact.** Light of one single energy is at the mouth and at every part at once. It never
   arrives, so it has no speed.
 - **One thing keeps a front: a change made at the mouth.** Superposition doesn't move that front (exact). That is 328,

@@ -2949,6 +2949,9 @@ CURRENT_BASIS["RL"] = ("RELEASE-PROOF.md parts 1-5 (release_proof P1-P5): the wh
 for _k in WHY_722:
     CURRENT_BASIS[_k] += "; the README's way out of position n's face RL's (722)"
 CURRENT_BASIS["R1"] += "; its release RL's, one step theorized (722)"
+# [Item 965] M: "Yes" to the sentence beside 163 (ONEWHOLE-960.md, CHECK-ONEWHOLE-960.md)
+CURRENT_BASIS["R1"] += ("; the README is held as one whole; by the laws we know it runs out in pieces; and whatever "
+                        "part of it ends up elsewhere, position n lacks (onewhole_960, check_onewhole_960; 163, 960, 965)")
 # [Item 726] M: "Yes" (M-WORDS-725), to 725's words for the release and the bounce, and "p1 face is always black and the
 # p2 face is always white" (M-FACE-BY-DIRECTION).  On QB's inside the README comes out over as long as it went in
 # (CROSSING-725.md, same_schedule.py), so the two short times leave FACE2s and FACE2, and RL's step is that position n's

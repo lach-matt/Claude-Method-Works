@@ -30,7 +30,9 @@ here means exact on row QB, the quantum bounce, which is itself computed · theo
 
 **Which positions.** The horizons, by 106, and by 132, where M said yes to "do the horizons still hold the README too".
 At 21 and 57 M speaks of the traveller, whose end position is where the copy stands. Those are the same trip told of two
-things.
+things. *[966, M: "21 and 57 are superseded by superposition". So it isn't one place and then the other, but both at
+once in one state, until the README witnesses itself in position n (740). By the laws we know, while it runs out that
+holds for each piece.]*
 
 **This isn't the README "moved over" of 707.** That was a body whose own arrangement is unread, at twice the bits. Here
 the README says what it says, and only where it is stays open.

@@ -14,9 +14,15 @@ goes only in pieces, some 1e28 of them. *(Q2) "In pieces" isn't "each its own wa
 glow, and along whole lines all of it can run one way (READ, `ONEHOLE-834.md`, 3).* **The trip doesn't need it either,
 but M's 788, "intact": no more astray than spare light can mend.** *New: a whole letting go wouldn't save it. The
 write's own glow goes in pieces, so with four places alike on the lines n can use nothing, had it the whole hole (5).
-(Q2) That is for a hole of fixed size; one that grows leaves n 0.38 N at four, nothing from six on.*
-> **One sentence for M (Q2):** *The README is held as one whole; by the laws we know it runs out in pieces; and whatever
-> part of it ends up elsewhere, position n lacks.*
+(Q2) That is for a hole of fixed size; one that grows leaves n 0.38 N at four, nothing from six on.* *[966, M, the same
+day: "21 and 57 are superseded by superposition". So what this page and its check set against pieces from 21 and 57
+falls; 68 wasn't named. In their place stand 724, 740 and 752: both positions at once in one state, until the README
+witnesses itself in position n. *That fits running out in pieces:* the hole, what is out and what is at n are one state
+at every moment (law 3). *Against it still:* half way, "all here" and "all there" weigh next to nothing in that state
+(2, f).]*
+
+> **One sentence for M (Q2; approved, 965):** *The README is held as one whole; by the laws we know it runs out in
+> pieces; and whatever part of it ends up elsewhere, position n lacks.*
 ## 0. What goes against this page, strongest first
 1. **Nobody knows the law of the letting go** (830 to 832). "In pieces" is law for all that is loose. *(Q2) That is the
    count. That each piece goes its own way is the glow's law, recalled and never measured (962, F04).* An unknown law is
