@@ -1,0 +1,41 @@
+claim	where	how sure	from
+in D hidden directions D + 1 marks fix a place if they aren't all on one straight sheet; D can leave two spots (Q2)	1	exact in one room of 638's shape	a02; Lean four_marks_fix, five_marks_fix
+we and one place along each direction never lie on one straight sheet: 2 + sum(step/reach) is never nought	1	exact, any steps, any outward bend	a02; Lean never_on_one_sheet
+round us, eight rooms, ways across the walls in: no two of 132,651 spots have like lengths to the four marks; the least ratio stands on finer grids	1	computed, steps 0.3, 1.24, 1.58, 3 reaches (drawing)	a05
+next walls, straight or leaning by 35 degrees, change no length between the marks	1	computed at R = 0.15	a01
+with next walls in no two of 59,000 (leaning), 250,000 (straight) spots are alike	1	trial	work/nextwalls.py, work/sweep.c
+gravity's strength at a place is worth one mark, but for which side of the wall that has none (Q2)	1	exact	a06; Lean strength_is_a_mark
+four marks on our plane tell how far down too; a fifth, off it, only which side	1	exact but for spots within 7e-41; 3e-42 m of our plane	a03
+whole skies say nothing of the sky's own three directions; seven directions take eight spots	1	exact; READ	THREE-905, j22
+the hole gives the spot in the sky, for it lies on all places at one	1	deduced	STEP-943, 3 (READ)
+the least our dark energy allows and the least that fixes are one count, the number of walls, for two reasons	1	exact as a count; premise 667's copies	STEP-943, 4; CHECK-NEXT-948, 1 (READ)
+58 of the 70 fours among the eight corners fix a place, at any bend and unlike steps	1	exact in the plain lengths; with next walls in, a trial (Q2)	a04; Lean fifty_eight
+marks without names leave 6, 3 or 1 spots; for a place on a wall's line 3, with a hand 3 too	1	exact	a08; Lean names
+bits of "which place" that lengths can't tell: 1.19 of 2; 1.19 of 3; 3.06 of 4.75	1	exact	a08
+R may differ between the three by 6e-12; 4e-3 of itself, steps by 1e-36; 2e-26 m	1	estimate from READ 3e-13; 2e-4 and R/3	a09; MATCH-938, 2; CHECK-NEXT-948, 1
+under R = 1/4 two places on two walls are nearer to each other than to us; 0.80, 0.89 at 0.15; never over 1.19 reaches	1	exact, thin walls	a07; Lean nearer_to_each_other
+a record of where has nothing in common with the list; all N stay shared	2	exact; tried on small states	a10
+what can be known of where: log2 k bits together, h(1/k) by one alone: 0.81, 0.54, 0.23	2	exact	a10
+"where" isn't 905's difference	2	deduced	CHECK-THREE-905, 1
+first glow after 2.7 clocks (any kind), 196 (light), without lines; along the README's lines 2e-9 to 2e-7 clocks (Q2)	2	estimate; powers READ in HOLES-948, c01, c02	a14
+weight tells the spot in the sky, never which place, and nothing of a hole: it is there before (Q2)	2	deduced	LINK-943, 1, 2
+one quantum 2.7e-9; 1.1e-10 J, 1.8e-28; 1.7e-28 of E	2	estimate	a14
+least for one yes or no within the write 6e-28; 6e-31 J, 4e-47; 1e-48 of E	2	exact law, READ quant-ph/9710043	a14
+settled in about a clock, with 2e-19; 5e-21 of the README out	2	estimate; run-out times READ	a14; STATE-938, 6
+no look tells here from there while all of E is in the hole	2	READ	STATE-938, 0.5; HOLDING-738, 5
+of a shared list 1 - 2f can be used without a word back, 1 - f with one, f astray	0, 3	READ, quant-ph/9701015, p. 2	a11 (small states agree)
+shares of all places add up to N	3	exact	a11; THREE-905, D3 (READ)
+by the plain law it goes in pieces, 2e28 quanta; all into n: k^(-2e28) (Q2). In pieces "where" is log2 k bits a piece, 7.5e28 for eight if each bit goes by itself	3	exact	a11
+at most one place can use a share; a settled list can be had by all	3	exact	a17; Lean at_most_one_has, alike_none
+glow in a quick write root k/3 of E; hole's share with n at its end 1 - root k/2, nought from k = 4, at most 1/(1 + root k)	0, 3	exact on the record's lanes' law and room rule, if each place has our lanes; states agree to half a bit; a place without lines gets 5e-10; 5e-9 of E (Q2, estimate)	a12; Lean nought_from_four
+for a k-th to be a whole N, of use only with a word back (Q2): hole k^(1/3) as wide, k^(2/3) E	3	exact on the room rule	a13
+the short code in the old hole may lose 0.44 with a word back, 0.22 without	3	exact on READ 1.4e28, 2.5e28	a13; CODE-939
+as written the list bears no loss	3	deduced (a code of odds)	CODE-939, 2; item 133
+each light kind on each thin sheet takes alike, R drops out; the part goes by the count of light kinds	3	exact for kinds without rest mass	a15; HOLES-948, c01
+a weaker sky (R = 0.15) takes 1.02; 3.4 times ours at the README hole's 3.7; 0.15 GeV	3	estimate, ray law; the second sits just under our quarks' step	a15
+86's two halves read as having and seeing	4	my reading, not on record as M's	items 86, 114
+a small hole counts the places always, lets go at 4e-25; 9e-24 m	5	computed at 12 grains	a16; CHECK-NEXT-948, 1
+warmth, light, least weight for 0; 3; 7; 26 further places	5	exact scaling of READ numbers	a16; HOLES-948, 1
+jumps in the pace at root R of 155 MeV: heights count the places, warmths give R; one sky's step 3.2 to 3.7, not 4.9 (Q2)	5	estimate; premise: quarks as ours	a16
+the jumps come 0.48 to 5,000 years; 0.26 to 2,700 hours before the end	5	estimate	a16
+least sure: how many lanes other places have at the hole; the paper the places stand on	6	-	-

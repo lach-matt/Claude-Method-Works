@@ -31,7 +31,7 @@ the bulk.*
 | (a) the third that joins | it touches both, and ends in one state whatever the two were | 3 |
 | (b) the third that sees | the difference lies in neither of the two; a third may have it. *For the table's 36 there is none without a third* | 2, 4 |
 | (c) three that share together | two pure kinds; the corridor is of the second by where it is, of the first only if it held a second copy (Q2) | 3 |
-| (d) a place by its ways to others | seven directions take eight lengths, a sheet three; in 638 our plane and walls are four of the marks | j22 |
+| (d) a place by its ways to others | seven directions take eight lengths, a sheet three *[949: the walls' three take four, and we and one place along each will do, exact in one room; only the bulk has them (`WITNESS-949.md`, 1)]*; in 638 our plane and walls are four of the marks | j22 |
 | (d) triangulation of the sharing | the counts of three are the sides of a triangle | 6 |
 | (e) 86, "gives us the action"; 25, the ranking of seats | the triangle's area is an action; *closed here* | 4 |
 ## 2. The law of the difference

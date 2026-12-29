@@ -67,7 +67,9 @@ three at once it costs nothing.**
   (READ, 1703.00351, pp. 4 to 6; no gravity in it). *By that turn matter there has the other hand* (deduced), so it is a
   cell of its own (694). *Our plane can't end at a wall* (a count); to turn there takes a seam we can't make.
 ## 3. One hole on both
-- **It lies on both, and on all such places down to R = 1e-16** (computed). A tenth of its face is nearer to n.
+- **It lies on both, and on all such places down to R = 1e-16** (computed). *[949: being seen there is no harm. What
+  runs out there is: up to an equal part for each, if lines run through the hole there as here, next to nothing if none
+  do (`CHECK-WITNESS-949.md`, 3).]* A tenth of its face is nearer to n.
 - **It runs out through every light alike** (exact for kinds without rest mass): what light sees at n is our picture
   times one number, which light doesn't feel. One place more: half each. *What could send it to one: closed here.*
 - **So "going there" is no journey:** the hole is there already, and what changes is in whose light it runs out. Our

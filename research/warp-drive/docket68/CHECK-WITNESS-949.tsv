@@ -1,0 +1,24 @@
+what	where	how sure	from
+the place comes out of its lengths to us and one mark along each way, step by step, for any number of ways, steps and bends	2	exact, in one room with no next walls	k01
+in a room without further walls the shortest way never leaves it, so the plain formula tells the lengths; between the four marks the ways stay on our side of the next walls	2	exact by hand; tried on 300 pairs	k02
+with next walls in the way from the corner (1,1,0) to (1,0,0) is 0.442 reaches, not 0.469 (R = 0.15): 6 in 100 less	2	exact for thin straight walls with slopes 1, 3	k03
+58 of the 70 fours of corners fix a place, 12 have a straight sheet, at any steps and any outward bend	2	exact in the plain lengths	k04; Lean four_corners_fix
+with next walls in no two of 9,261 to 50,653 spots are alike to any of the 58 fours, R = 0.5, 0.15, 0.03	2	trial on a grid; weak at 0.03, least ratio 0.018	work/eik.c, work/s7.py
+no two spots of the eight rooms alike in lengths to the four marks, steps 0.35 to 19 in the drawing	2	trial; not proved	k05; work/s4.py, s5.py
+strength, us and two marks: one place in a room, two across the third wall	2	exact	k06; Lean side_left_open
+only the bulk has the lengths: light stays on its plane, far weight shows a length as (step/distance)^2, 1e-37; 9e-35 a micrometre off	2	deduced; estimate	k18; LINK-943, 1 (READ)
+lens under the marks' sheet 6.7e-41; 2.6e-42 m; lengths 0.89, 0.80, at most 1.19; bits not told 1.19, 1.19, 3.06	2	exact	k07, k08, k09
+R may differ by 6e-12; 4e-3 of itself at R = 0.15, if 667's copies live on the walls	2	estimate from READ 3e-13; 2e-4 and R/3	k15
+a record of where costs nothing of the list, or at most log2 k bits if where is itself part of the list	3	exact, by hand and on small states	k10
+the README's hole gives 3e8; 7e6 quanta a clock and more along its lines: the first after 2e-9 to 2e-7 clocks; without lines after 3; 14	3	estimate from READ lines	k14; CHECK-EDGE-850, 1
+weight marks E and never the hole	3	exact on READ	LINK-943, 2; SHARE-873, 3
+by the plain law the README leaves as 2e28 quanta, each its own way; all to n has the chance k^(-2e28)	3	exact as a count; the number an estimate	k11; Lean whole_is_rare
+a list shared with n beforehand moves no odds in any other place by itself	3	exact, by the plain law	SHARE-873, 3 (READ)
+glow root k/3 of E, root k of N; share with n 1 - root k/2	4	exact on the lanes' law and the room rule, if each place has our lanes	k12
+a place without lines of its own through the hole gets 5e-10; 5e-9 of E in a quick write, half as much again as it runs out	4	estimate, rays and thin sheets, to a factor of three	k14
+a k-th as big as a whole N is of use only with a word back	4	exact; READ quant-ph/9701015, p. 2	k13; Lean longer_doesnt_help
+one sky's step in the pace is 3.2 to 3.7 at 155 MeV; 4.9 is the rise from 50 MeV to 1 GeV	5	own sum, rays, thin sheets	k16, k17
+jumps for R = 0.15: 3 places 2.7 to 3.1; 7: 1.3 to 1.4, 1.7 to 1.8, 1.4; 26: 1.7 to 1.8, 1.6 to 1.7, 1.2	5	estimate; premise: quarks as ours	k17
+those jumps come 22 to 5,000 years; 12 to 2,700 hours before the end	5	estimate from READ 13 years; 7 hours	k17
+n's take over ours 1.02; 3.45 at R = 0.15	5	estimate	k16
+163 speaks of the hold and the write; that it covers the running out is a reading	3, 6	READ, item 163	-

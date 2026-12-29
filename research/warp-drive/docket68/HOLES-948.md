@@ -36,8 +36,10 @@ gravity; another R lies only along a wall, on paper* (rec, 788). The bulk gets 0
 - **The flash alone can't say** (exact, Lean `flash_blind`): width⁴ goes as ℓ × count × time left. **Three numbers can,
   and ℓ isn't in them** (exact, Lean `count_from_three`): *count = ħc² × weight × pace / (2π² × heat²).* Nobody can weigh
   11 kg from afar, so a balance has to give ℓ first; then one sky more is 16 in 100 less warmth at one time left.
-- **The curve's shape helps, without ℓ** (computed). Our quarks come free 13 years; 7 hours before the end, and the pace
-  jumps 4.9 times over the plain law; with as many dark kinds beside them 1.7. A twin's jumps fall on ours.
+- **The curve's shape helps, without ℓ** (computed). *[949: where quarks are as ours a weaker sky's jump comes at √R of
+  our warmth, so heights count the places and warmths give their R (`WITNESS-949.md`, 5).]* Our quarks come free 13
+  years; 7 hours before the end, and the pace jumps 4.9 times over the plain law *[949: the whole rise from 50 MeV to 1
+  GeV; at the step itself 3.2 to 3.7]*; with as many dark kinds beside them 1.7. A twin's jumps fall on ours.
 - **The mark** (exact, Lean `a_drop_is_a_plane`, *for kinds that only open; a hidden force with more bound kinds than
   free ones would fake it, and print guesses that there is none: x, hep-th/9901109; Q2*). Kinds of ours only open as it
   gets hotter; sheets only leave as it gets narrower, each with four fifths of its share up to the last (estimate).
