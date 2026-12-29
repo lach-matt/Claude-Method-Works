@@ -162,6 +162,9 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
 .weave canvas { display: block; width: 100%; aspect-ratio: 1; border-radius: 10px; background: var(--surface); border: 1px solid var(--rule); touch-action: pan-y; }
 .weave canvas:focus-visible { outline: 3px solid var(--n); outline-offset: 2px; }
 .weave h3 { font-size: 16px; margin-bottom: 8px; }
+.tess { display: grid; gap: 18px 28px; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); margin-top: 20px; align-items: start; }
+.tess canvas { display: block; width: 100%; aspect-ratio: 1; border-radius: 10px; background: var(--surface); border: 1px solid var(--rule); touch-action: pan-y; cursor: grab; }
+.tess canvas:focus-visible { outline: 3px solid var(--n); outline-offset: 2px; }
 :root { --f1: #c2410c; --f2: #2370cd; --f3: #7a3fb5; --f4: #7d8300; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --f1: #e0763a; --f2: #4a90e8; --f3: #a070e0; --f4: #949c1c; } }
 :root[data-theme="dark"] { --f1: #e0763a; --f2: #4a90e8; --f3: #a070e0; --f4: #949c1c; }
@@ -217,7 +220,7 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
 </div></section>
 
 <section class="band" style="padding-block:0 22px"><nav aria-label="On this page"><a href="#weave">Fields that weave</a><a href="#many">How many</a><a href="#board">The rulers</a><a href="#life">How long each lasts</a><a href="#scale">Summit or
-  slope</a><a href="#chance">Where the chance is best</a><a href="#regions">The places round us</a><a href="#why">Why they vary</a><a href="#ways">The
+  slope</a><a href="#chance">Where the chance is best</a><a href="#regions">The places round us</a><a href="#tess">A tesseract</a><a href="#why">Why they vary</a><a href="#ways">The
   corridors</a><a href="#cells">The 36 places</a><a href="#open">What isn't known</a></nav></section>
 
 <section class="band" id="weave"><div>
@@ -499,6 +502,29 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
     <p class="small">The foot lies between 29 and 55 nm, or between 0.41 and 0.77 mm: nearest with the most heat that the sky allows the bulk, farthest with dark energy alone (computed; the heat is
       read). If your own field of 649 keeps a deeper plane at its depth, the foot comes up to some 9 nm, or 44 µm (823). Along the walls it comes within some 10⁻²⁴ to 10⁻²² m, all round our
       place. We calculate nothing past it, as you ruled.</p></details>
+</div></section>
+
+<section class="band" id="tess"><div>
+  <h2>The same 81 places as a tesseract</h2>
+  <p>You asked how a tesseract works for our bulk's shape (988). <b>The map above is one: a box of four ways round our own place.</b> A tesseract has an inside, 8 cubes, 24 squares, 32 edges and 16 corners: 81 pieces. Each stands across one of our 81 places
+    <em class="s">(exact, for four sheets that cross at any angles)</em>. We are its inside, and the 16 open rooms begin at its corners. If the sheets have some width, our place is that box. Every universe's place is the inside of a box of its own.</p>
+  <div class="ctl"><fieldset class="seg"><legend>What to show</legend><div>
+    <label><input type="radio" name="ts" id="ts0" value="0" checked>Ours</label><label><input type="radio" name="ts" id="ts1" value="1">Ours and position n's</label>
+    <button type="button" id="tshold" style="min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);font:600 15px/1 'IBM Plex Sans',sans-serif;cursor:pointer">Hold the picture</button></div></fieldset></div>
+  <div class="tess">
+    <figure><canvas id="tsc" tabindex="0" role="img" aria-label="A small cube inside a big one, their corners joined by eight slanted lines. 81 dots mark the inside, the cubes, squares, edges and corners. The largest dot, in the middle, is our universe."></canvas>
+      <figcaption class="small" id="tscap">One arrangement, not the bulk. A key to who lies beside whom, and no wall round the bulk. The small cube and the big one are the two sides of our plane; the shade is the corridor's region. <b>The eye goes round, not the bulk.</b> Not to scale: walls reach 2×10¹⁶ to 5×10¹⁹ times less far than the depth, and we, the largest dot, are the smallest place.<span id="tscap2" hidden> Three cubes, one in the other: we lie between the small one and the middle one, position n between the middle one and the big one. The middle cube is the one both share, and the corridor runs through it. The big cube is drawn outermost, and still it lies inward, as every way from us does.</span></figcaption></figure>
+    <div>
+      <div class="card" id="tsinfo" aria-live="polite"></div>
+      <p class="read">Tap a dot, or use the arrow keys. Drag to look from another side.</p>
+      <ul class="key"><li><i style="background:var(--us)"></i>us</li><li><i style="background:var(--h0)"></i>8 cubes</li><li><i style="background:var(--h1)"></i>24 squares</li><li><i style="background:var(--h3)"></i>32 edges</li><li><i style="background:var(--h4);border:1px solid var(--rule)"></i>16 corners: the open rooms</li></ul>
+    </div>
+  </div>
+  <div class="three">
+    <div class="card"><h3>The atom fits it, piece by piece (990)</h3><p>Sixteen of hydrogen's waves are cut once along some of its four axes: left and right, front and back, up and down, in and out. They have 81 lobes, and those match the 81 pieces <em class="s">(exact)</em>. An open room is like one of the 16 lobes of 5f. But an electron is in all of its lobes at once, and a universe is in one place.</p></div>
+    <div class="card"><h3>Our own directions are cut, too (989)</h3><p>The first ripples did it. What they cut is gravity's own tide, which squeezes along some of our three ways and stretches along others. That makes the rooms, sheets, threads and knots of our sky: some 14, 54, 31 and 2 in 100 of all room today <em class="s">(read)</em>. Nothing stops there, and wide enough out all is even.</p></div>
+    <div class="card"><h3>What goes against it</h3><p>Any four cuts give 1, 8, 24, 32 and 16, so the count proves nothing by itself. An atom has one wave with four cuts, the bulk four fields with one cut each. Gravity's tide could give an atom its three directions, but is some 10⁵⁴ times too weak <em class="s">(estimate)</em>. And that there is a wider bulk stays a premise.</p></div>
+  </div>
 </div></section>
 
 <section class="band" id="why"><div class="two">
@@ -1060,4 +1086,50 @@ new IntersectionObserver(l => { const was = seen; seen = l.some(e => e.isInterse
 new MutationObserver(both).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', both);
 window.weave972 = () => P.map(p => [p.i, ...p.x]);                        /* for the page's checker */
 addEventListener('resize', both); strew(); both(); say(); document.fonts?.ready.then(both);
+}</script>
+<script>{
+/* the 81 places as the pieces of a tesseract, a box of four ways round our place: a mark for each, turned in the plane of the depth with wall 1 */
+const $ = i => document.getElementById(i), css = n => getComputedStyle(document.documentElement).getPropertyValue('--' + n).trim(), rad = a => a * Math.PI / 180;
+const HOLD = ['our plane', 'wall 1', 'wall 2', 'wall 3'], AX = ['', 'x', 'y', 'z'], PIECE = ['the inside', 'a cube', 'a square', 'an edge', 'a corner'], TONE = ['us', 'h0', 'h1', 'h3', 'h4'];
+const el = $('tsc'), V = [-1, 0, 1]; let both = false, turn = 10, yaw = -20, pitch = 25, at = '0,0,0,0', held = matchMedia('(prefers-reduced-motion: reduce)').matches, seen = true, last = 0, drag = null;
+const marks = () => { const D = both ? [-1, 0, 1, 2, 3] : V, o = []; for (const a of D) for (const b of V) for (const c of V) for (const d of V) o.push([a, b, c, d]); return o; };
+const open_ = x => (Math.abs(x[0]) % 2) + Math.abs(x[1]) + Math.abs(x[2]) + Math.abs(x[3]);
+const eye = () => both ? 4.6 : 2.6;
+const proj = x => { const t = rad(turn), d = x[0] * Math.cos(t) + x[1] * Math.sin(t), w = -x[0] * Math.sin(t) + x[1] * Math.cos(t), k = eye() / (eye() - d), a = rad(yaw), b = rad(pitch), P = [k * w, k * x[2], k * x[3]];
+  const X = P[0] * Math.cos(a) - P[1] * Math.sin(a), Y = P[0] * Math.sin(a) + P[1] * Math.cos(a); return [X, Y * Math.cos(b) - P[2] * Math.sin(b), Y * Math.sin(b) + P[2] * Math.cos(b), k]; };
+const hull = q => { const s = [...q].sort((a, b) => a[0] - b[0] || a[1] - b[1]), half = l => { const h = []; for (const p of l) { while (h.length > 1 && (h.at(-1)[0] - h.at(-2)[0]) * (p[1] - h.at(-2)[1]) <= (h.at(-1)[1] - h.at(-2)[1]) * (p[0] - h.at(-2)[0])) h.pop(); h.push(p); } h.pop(); return h; }; return half(s).concat(half(s.reverse())); };
+let spots = [];
+const draw = () => { const W = el.clientWidth, dpr = Math.min(devicePixelRatio || 1, 2.5); if (!W) return; if (el.width !== Math.round(W * dpr)) el.width = el.height = Math.round(W * dpr);
+  const g = el.getContext('2d'), m = W / 2, z = W / (both ? 8.9 : 6.1); let ox = 0, oy = 0; if (both) { const c = marks().filter(x => open_(x) === 4).map(proj), mid = i => (Math.min(...c.map(p => p[i])) + Math.max(...c.map(p => p[i]))) / 2; ox = mid(0); oy = mid(2); }
+  const sx = p => m + z * (p[0] - ox), sy = p => m - z * (p[2] - oy); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, W); g.lineJoin = g.lineCap = 'round';
+  const cube = d => { const c = []; for (const b of [-1, 1]) for (const e of [-1, 1]) for (const f of [-1, 1]) c.push(proj([d, b, e, f])); return hull(c.map(p => [sx(p), sy(p)])); };
+  const fill = (h, a) => { g.globalAlpha = a; g.fillStyle = css('n'); g.beginPath(); h.forEach((p, i) => i ? g.lineTo(...p) : g.moveTo(...p)); g.closePath(); g.fill(); };
+  fill(cube(1), .1); fill(cube(-1), both ? .05 : .14);
+  const D = both ? [-1, 1, 3] : [-1, 1], line = (p, q, slant) => { const A = proj(p), B = proj(q); g.globalAlpha = slant ? .5 : .9; g.lineWidth = slant ? 1.1 : 1.9; g.strokeStyle = css(slant ? 'muted' : 'ink'); g.beginPath(); g.moveTo(sx(A), sy(A)); g.lineTo(sx(B), sy(B)); g.stroke(); };
+  for (const b of [-1, 1]) for (const c of [-1, 1]) { for (let i = 1; i < D.length; i++) for (const f of [-1, 1]) line([D[i - 1], b, c, f], [D[i], b, c, f], 1); for (const d of D) { line([d, b, c, -1], [d, b, c, 1]); line([d, b, -1, c], [d, b, 1, c]); line([d, -1, b, c], [d, 1, b, c]); } }
+  spots = marks().map(x => { const p = proj(x); return { x, id: x.join(), X: sx(p), Y: sy(p), near: -p[1], k: p[3] }; }).sort((a, b) => a.near - b.near);
+  g.globalAlpha = 1; for (const s of spots) { const o = open_(s.x), r = (o ? 3.1 + .55 * (4 - o) : 7) * (both ? .85 : 1) * (W < 380 ? .9 : 1.1) * (.8 + .2 * s.k); s.r = r; g.beginPath(); g.arc(s.X, s.Y, r, 0, 7); g.fillStyle = css(both && s.id === '2,0,0,0' ? 'n' : TONE[o]); g.fill(); g.lineWidth = 1.4; g.strokeStyle = css(o > 2 ? 'line' : 'surface'); g.stroke(); }
+  const pick = spots.find(s => s.id === at); if (pick) { g.strokeStyle = css('ink'); g.lineWidth = 2.6; g.beginPath(); g.arc(pick.X, pick.Y, pick.r + 5, 0, 7); g.stroke(); }
+  g.font = "600 14px 'IBM Plex Sans', 'Segoe UI', sans-serif"; g.lineWidth = 5; g.strokeStyle = css('surface'); g.fillStyle = css('ink');
+  const word = (id, w, dx, dy) => { const s = spots.find(q => q.id === id); g.textAlign = dx < 0 ? 'right' : 'left'; g.strokeText(w, s.X + dx, s.Y + dy); g.fillText(w, s.X + dx, s.Y + dy); };
+  word('0,0,0,0', 'we', 8, -11); if (both) word('2,0,0,0', 'position n', -8, -11); };
+const tell = () => { const x = at.split(',').map(Number), off = x.map((v, i) => i ? v !== 0 : Math.abs(v) % 2 === 1), n = off.filter(Boolean).length, on = HOLD.filter((_, i) => !off[i]), far = x[0] > 1, we = at === '0,0,0,0', pn = at === '2,0,0,0';
+  const held_ = on.map(h => far && h === 'our plane' ? 'position n’s plane' : h), cut = AX.filter((_, i) => i && off[i]).join(' '), wave = (off[0] ? { 0: '2s', 1: '3p ', 2: '4d ', 3: '5f ' } : { 0: '1s', 1: '2p ', 2: '3d ', 3: '4f ' })[cut ? cut.split(' ').length : 0] + cut.replace(/ /g, '');
+  const steps = Math.abs(x[0]) + Math.abs(x[1]) + Math.abs(x[2]) + Math.abs(x[3]), rows = [['Held by', held_.join(', ') || 'no sheet: an open room'], ['On the tesseract', far ? PIECE[n] + ' of position n’s' : PIECE[n]], ['Steps from us', steps || 'none'], ['Open directions', 4 + n]];
+  if (!both) rows.push(['In the atom', n ? `like one of the ${2 ** n} lobes of hydrogen’s ${wave}` : 'like the one lobe of hydrogen’s 1s']);
+  const c = $('tsinfo'); c.replaceChildren(); const h = document.createElement('h3'), dl = document.createElement('dl'); h.textContent = we ? 'Us, the inside' : pn ? 'Position n, the inside of the next tesseract' : at === '1,0,0,0' && both ? 'The cube both share: the corridor’s region' : (off[0] && n === 1 ? 'A place in the depth: the corridor’s region' : PIECE[n][0].toUpperCase() + PIECE[n].slice(1)); c.append(h, dl);
+  for (const [a, b] of rows) { const dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = a; dd.textContent = b; dl.append(dt, dd); } };
+const near = e => { const b = el.getBoundingClientRect(), X = e.clientX - b.left, Y = e.clientY - b.top; let q = null, d = 26; for (const s of spots) { const h = Math.hypot(s.X - X, s.Y - Y); if (h < d) { d = h; q = s; } } return q; };
+el.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY, yaw, pitch, moved: false }; el.setPointerCapture?.(e.pointerId); });
+el.addEventListener('pointermove', e => { if (!drag) return; const a = e.clientX - drag.x, b = e.clientY - drag.y; if (Math.hypot(a, b) > 6) drag.moved = true; if (drag.moved) { yaw = drag.yaw + a * .4; pitch = Math.max(-80, Math.min(80, drag.pitch + b * .4)); draw(); } });
+el.addEventListener('pointerup', e => { if (drag && !drag.moved) { const s = near(e); if (s) { at = s.id; tell(); draw(); } } drag = null; }); el.addEventListener('pointercancel', () => { drag = null; });
+el.addEventListener('keydown', e => { const d = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -1, ArrowDown: 1 }[e.key]; if (!d) return; e.preventDefault(); const l = marks().map(x => x.join()).sort((a, b) => { const f = s => s.split(',').map(Number), [p, q] = [f(a), f(b)]; return open_(p) - open_(q) || (a < b ? -1 : 1); }); at = l[(l.indexOf(at) + d + l.length) % l.length]; tell(); draw(); });
+const tick = t => { if (held || !seen || both) return; const dt = last ? Math.min(100, t - last) : 0; last = t; turn = (turn + dt * 360 / 48000) % 360; draw(); requestAnimationFrame(tick); };
+const go = () => { last = 0; $('tshold').textContent = held ? 'Let it turn' : 'Hold the picture'; $('tshold').disabled = both; if (!held && !both) requestAnimationFrame(tick); };
+$('tshold').onclick = () => { held = !held; go(); };
+for (const i of [0, 1]) $('ts' + i).onchange = () => { both = !!i; turn = both ? 24 : 10; yaw = both ? 0 : -20; pitch = both ? 19 : 25; at = both ? '1,0,0,0' : '0,0,0,0'; $('tscap2').hidden = !both; tell(); draw(); go(); };
+new IntersectionObserver(l => { const was = seen; seen = l.some(e => e.isIntersecting); if (seen && !was) go(); }).observe($('tess'));
+new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+window.tess988 = (T, Y, P) => { [turn, yaw, pitch] = [T, Y, P]; draw(); return marks().map(x => [x, proj(x).slice(0, 3)]); };      /* for the page's checker */
+addEventListener('resize', draw); tell(); draw(); go(); document.fonts?.ready.then(draw);
 }</script>
