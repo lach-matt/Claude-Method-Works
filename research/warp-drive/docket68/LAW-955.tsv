@@ -1,0 +1,30 @@
+id	claim	number	how sure	rests on; whose premise	check
+s1	until the README's own hole begins, light gets away from both places into our sky, and so no trap, whatever its shape or motion, holds either (Q2)	-	the law exact on its premises, the rest a fact, M's 418 and 830 and what is seen (Q2)	282 M's; null energy (Z3a, B5b); sheets that push outward (B5a, B5c); Einstein's law in the bulk (B8); 484 M's ruling	k01, k03, k04; Lean no_trap_holds_it
+s2	a trap within R of a place takes a swing of a tenth or a change of 1/(16 R) a metre; round both places, out to 1e13 m, we measure less	1e13 m	first half exact, one hand's proof by hand; second half computed on measured pulls, at our own place	OWED-908 2 (c), the second reader's	k08
+1a	"before the first moment at which P, not P" holds for every P: the first road by moments is only words	-	exact	-	Lean true_for_anything
+1b	traps hang on the clock: a hole can be cut into moments with no trap on any	-	READ at second hand	Iyer and Wald, in 1912.01581 p. 4	-
+1c	one can go through a trap while all one's past is empty and flat	-	READ	1009.0225 p. 2 (four directions)	-
+1d	once light no longer gets away from a place it never does again; one last light, on the place's own clock	-	exact	order of events alone	Lean lost_once_lost_for_good
+1e	"holds both places" is too little for the row; "either" is needed	-	exact	an example	Lean both_is_too_little
+1f	two places whose light gets out to one spot far out are joined by a way that no trap holds anything on	up to 33 billion light-years apart	exact; the distance computed on recalled amounts of our sky	s1's law	k04, k02; Lean joined_with_no_horizon
+1g	README as a round flash in 4, 5, 8 directions: light from the middle gets away just when no round trap holds the middle	one clock, 2.8e-26; 7e-25 s, before the flash is at the edge	exact	thin shell of light, empty outside	k03
+2a	each ray of the front of a trap ends within (D-2)/c, 6/c in the bulk	6/c	exact	null energy, Einstein's law, front's rays from the surface (484)	k01; Lean a_shrinking_front_ends
+2b	no light from inside a trap gets away in our growing sky, with planes in the bulk	-	deduced, one hand's	2a; some of our far sky never has that light: measured (Q2)	-
+2c	the same in print	-	READ	1803.02339 Thm 2.5 (skies that grow; false without a dark part of the far sky) (Q2); 0808.3233 Thm 6.1 (flat far out, any number of directions), Thm 6.4, Remark 6.5; gr-qc/0611057 p. 2	-
+2d	the same with the least trembling in: a front whose entropy count falls can't run on for ever	-	READ	1010.5513 Thm 3; premise Wall's rule, against which QB stands (741)	-
+2e	a ray from a place turns back only when what it meets, weighted by how far out, comes to D-2; all even matter of our sky comes to 0.098 of 2	a twentieth	exact; computed on recalled amounts	null energy	k02; Lean to_turn_light_back_takes_six
+2f	the least trembling below nought against what would open a trap of the README's width	3e-28	estimate	(least length/width)^3	k10
+2g	a white room (turned round in time) isn't shut out: past our sky's reach every sphere is one, by growth	-	exact for an even sky (OWED-908 2 (a))	-	-
+3a	round shapes, moving, any number of directions, sheets left out: what is inside grows by what the outward front meets; a trap when it is over a round hole's	-	exact	Einstein's law	k05
+3b	"no trap of a given width without as much energy as a hole that wide" is false in 4 and 7 ways of space: a thin ring's trap costs next to nothing	ring over hole at width 1/1000: 1e-10 (7 ways), 0.05 (4 ways), 3 to 5 times what is needed: 2e-11, 0.016 do (Q2)	exact at small width; computed	one still moment, empty but for the ring	k06; Lean a_thin_ring_is_wrapped
+3c	the same on a plane in a bent bulk, for a thin thread; a hole's length has no bound	-	READ, abstracts and text; computed there	gr-qc/0302058, gr-qc/0112067; gr-qc/0204082	-
+3d	any shape by area, one still moment, flat far out	any number of ways	READ, theorem (2026); up to seven ways 2007	2605.00680 Thm 1.2; 0705.1128	-
+3e	any shape by area, in motion: open; in three ways of space but for a factor	1.4e8 at most	READ	0906.5566 section 7; 2504.10641 Thm 1.1 (C under 1e18)	k07
+3f	enough matter in a room makes a trap; the other way round	-	READ at second hand; abstract	Schoen and Yau in 1912.01581 p. 4; 2301.08270	-
+3g	the hoop guess in four directions is unproved; true to 14% in the newest trial	14%	READ, abstract	2611.13266 (2026)	-
+3h	what lies at the README's place over a round hole's price, small end	heat 1e-75; 4e-70. rock 8e-50; 3e-44. nucleus 3e-36; 1.4e-30. trembling 1e-28; 1e-28	computed; trembling an estimate	E = 3 pi c^4 r^2/(8 G5) (G1)	k07
+3i	the same for a hole 20 l wide	heat 8e-65; 2e-56. rock 6e-39; 1.5e-30. trembling 1.5e-54; 6e-63	computed; estimate	E = c^4 r/(2 G)	k07
+3j	thinnest ring round the hole's rim over the hole's price	2e-9 at the small end	estimate	a string of the bulk's least length wide	k07
+4a	growth alone is no law: a growing sky with one lump has a trap in it all the while	-	exact	the known shape of a lump in a sky that grows evenly	k09
+5a	rows whose current basis has if, as long as, while, unless or provided	12 of 99: O1a, B7, E1u, E1x, E2us, E2u, M1P2xs, M1P2x, FACE2s, FACE2, QB, RL	counted	warptheorem.py, CURRENT_BASIS	k11
+5b	B4a can take S1; no other row goes by this road	-	proposal; M decides	-	-

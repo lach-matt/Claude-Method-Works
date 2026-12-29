@@ -39,7 +39,7 @@ and carry one note that says what was meant. What is left is M's own words, a ho
 | one top only (838, 857) | holds, for planes one behind another, moving or meeting | `OWED-908.md`, 4 |
 | the hole's published shape (rows WRITE, O1bs) | stands, to 1 part in 1e14 or better | `OWED-908.md`, 5 |
 | the sixteen parts (862) | "None is ever quite nought", by M's words of 915 | both maps, the theorem |
-| **what is loose thins as heat (855)** | **still owed:** that 638's bulk stays as it is while our sky grows | `CHECK-FIELD-855.md` |
+| **what is loose thins as heat (855)** | holds in motion: exact along the depth, with the walls deduced | `SKY-951.md`, 5 |
 - *Two that the review saw first and that stand against us:* what holds the bulk's shape shows no movement in time
   (exact, `STILL-817.md`, 0.1), so the map goes on saying that plain motion only pushes and the walls pull. And nothing
   is outside the whole, so its energy is nought and it has no clock (exact, 685): "no before and after".
@@ -47,4 +47,5 @@ and carry one note that says what was meant. What is left is M's own words, a ho
 **For M, in plain words.** You ruled that the bulk is never at rest and asked for a review of the whole project. It is
 done. Our two maps, the theorem and three other pages suggested rest 127 times, and none does now. In a third of the
 places it wasn't just a word: a sum leaned on it. Those sums have been asked again for a bulk that is all motion. Most
-stand. One reason fell, and one amount was added: how much gravity itself moves. One sum is still owed.
+stand. One reason fell, and one amount was added: how much gravity itself moves. The last of them, on loose things,
+holds as well (954).

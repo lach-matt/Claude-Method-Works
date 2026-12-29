@@ -25,7 +25,7 @@ sums.** 1207.3167's 18 in 100 is a slip of that paper: done rightly it is the pa
 - **Exact, with one condition that the page leaves out: the bulk is at rest and our plane climbs in it.** Then what a
   loose thing keeps is its energy by the bulk's clock, whatever the bend, field or none, rest mass or none.
 - **In eight dimensions too, loose along the walls as well** (exact for a bulk at rest). *Not shown:* that 638's bulk
-  stays at rest while our sky grows. So "deduced" is right.
+  stays at rest while our sky grows. So "deduced" is right. *[954: along the depth it isn't needed (`SKY-951.md`, 5).]*
 - **What ends the rule is a lock or a holder.** It takes the bulk along as our sky grows, and then even loose waves with
   a gap thin as matter. *So the rule and section 4 don't clash, and the page should say why.*
 - **Bound by gravity alone? No** (computed, k14). Our plane pushes loose things off at 1e26; 8e21 m/s². Weight here holds

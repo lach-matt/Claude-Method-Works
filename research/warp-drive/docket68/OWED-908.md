@@ -34,7 +34,8 @@ closed, with both ways of light closing in. *Top*: gravity falls off to both sid
 - **Real motion:** on the mean of a wave *(Q2)* weight + push along us is (change in time)² + (slope along us)², never
   under nought, and nought only where nothing moves (exact, t02, Lean). **So no real wave in the 24 can be the dark
   energy.** *Least motion:* alike for all who move along us, so push = −weight: **the dark energy's law,** exact in a
-  flat sky, sheets in; growth may spoil it by 2e-71; 6e-63 (estimate) *(Q2)*.
+  flat sky, sheets in, and in one that grows at a steady pace. *[951: in any sky it is the dark energy's law and a share
+  in gravity's own strength, and next to nothing else (`SKY-951.md`, 1).]*
 | what is in the 24 | push over weight | how much, against our dark energy (5.3e-10 J/m³) | could it be it? |
 |---|---|---|---|
 | real waves | 1/3 in our sky | **2e-6 at most,** at any ℓ: 1.0e-15 J/m³ by 0.107 kinds, READ (t03), whichever parts they lie in, if they thin as heat since the first minutes, as free waves do (753). A wave held with a weight of its own, known nowhere and not shut out (753), would be matter: up to 0.39 *(Q2)* | no; it is heat, or matter |

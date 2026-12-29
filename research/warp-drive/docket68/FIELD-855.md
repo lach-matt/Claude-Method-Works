@@ -38,7 +38,8 @@ Our sky grows because our plane climbs in a bulk at rest. What is loose there ke
 Ours runs faster in step with our sky's size. So by our clock each loose thing gets lighter as our sky grows, *with rest
 mass there or without:* weight per room falls as the fourth power, as heat does (F5; for what doesn't touch our plane).
 Held at our depth it falls as the third power, as matter does. **So first ask of any candidate: is it held at our
-place?** *(J2) All this for a bulk at rest: a lock or a holder takes the bulk along, and ends it.*
+place?** *(J2) A lock or a holder ends it. [954: no bulk at rest is asked. Exact along the depth in any motion; with the
+walls deduced, to some sixty digits today by estimate. What ends it is a pull on our own plane (`SKY-951.md`, 5).]*
 - *It falls away, too* (exact, F4): a loose thing's mark on our plane widens at nearly light's speed. One as wide as a
   galaxy, 10 kpc, doubles in 56,000 years. (It would lie only 46 nm; 0.6 mm off, by a ruler.)
 - **For 853 and 854 as well:** a neighbour's matter, or a hole off our plane, weighs as dark matter only if its depth
