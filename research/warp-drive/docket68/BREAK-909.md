@@ -1,14 +1,15 @@
 # Trying to build a bulk at rest, and what is left of the law (item 909, BREAK)
-*[A helper's page, 2026-12-28. Second reader: `CHECK-LAW-909.md`; its corrections are worked in and marked Q2.]* Script:
-`lemmas/break_909.py` (a1 to e3, own code; 23 checks, 23 broken copies, all caught; 7 s, 5 s). `lemmas/Break909.lean`
-(Lean 4.33, core only; 4 broken copies refused). No search: what is in print is recalled. The law's own page wasn't
-opened. 441, 459, 746 hold. **Words.** *Height*: what a wave or a size is. *Push*: what leads it on. *Settled*: one
-value, no spread. *Patch*: a piece of the bulk. *Marks*: rulers and clocks.
+*[A helper's page, 2026-12-28. Second reader: `CHECK-LAW-909.md`; its corrections are worked in and marked Q2; Q3:
+`CHECK-HISLAW-916.md`.]* Script: `lemmas/break_909.py` (a1 to e3, own code; 23 checks, 23 broken copies, all caught; 7
+s, 5 s). `lemmas/Break909.lean` (Lean 4.33, core only; 4 broken copies refused). No search: what is in print is
+recalled. The law's own page wasn't opened. 441, 459, 746 hold. **Words.** *Height*: what a wave or a size is. *Push*:
+what leads it on. *Settled*: one value, no spread. *Patch*: a piece of the bulk. *Marks*: rulers and clocks.
 
 ## 0. What goes against the draft, first
-1. **Einstein's plain law allows a bulk at rest, for ever** (exact, a1): 638's shape has no push at all and meets every
-   tie. In an endless bulk even a shake runs off, and each place comes to rest again (computed, a3). *Nothing in plain
-   gravity forbids rest. The law is a quantum law, and for gravity itself no data show that half yet.*
+1. **Einstein's plain law allows a bulk at rest, for ever, but not one with matter all through our flat, even sky
+   (exact, `CHECK-HISLAW-916.md`, 1; Q3)** (exact, a1): 638's shape has no push at all and meets every tie. In an
+   endless bulk even a shake runs off, and each place comes to rest again (computed, a3). *For a patch nothing in plain
+   gravity forbids rest (Q3). There the law is a quantum law, and for gravity itself no data show that half yet.*
 2. **"Its pushes all nought" is no test of rest.** The 28 pushes go by marks. A bent slice of nothing, flat and empty,
    has pushes (exact, b1); and in any bulk, however wild, one can lay the slice so that all 28 are nought at a spot
    (exact, b2). *Only the 20 kinds of wave are blind to marks* (first order, c6).
@@ -48,7 +49,7 @@ value, no spread. *Patch*: a piece of the bulk. *Marks*: rulers and clocks.
 ## 2. The bulks I built
 | bulk | at rest? | why, or why not |
 |---|---|---|
-| 638 by the plain law | **yes** (exact, a1) | nothing in that law asks for motion |
+| 638 by the plain law | **yes,** bare (exact, a1); **no** with matter all through our sky (exact, Q3) | nothing in that law asks a bare bulk for motion |
 | the same, shaken, endless | **each place comes to rest** (computed: 2e-23 left, a3) | a wave along our sky never ends, only thins |
 | the same between mirrors | **no:** 0.44 of its most push stays (computed, a3) | strong shakes pass once or twice, then make a hole (one stand-in field, a4); with the mirror at the bent bulk's very end weak ones too (recalled) |
 | a round closed bulk, held | **yes, on a knife's edge** (exact, a2) | the least shake grows by e^(√5) each crossing |
@@ -103,8 +104,8 @@ value, no spread. *Patch*: a piece of the bulk. *Marks*: rulers and clocks.
 ## 5. The draft, line by line
 | the draft | verdict |
 |---|---|
-| "The bulk is never at rest." | **stands,** if its shape is quantum |
-| "In no state that gravity's law allows" | falls for the plain law; say "quantum" |
+| "The bulk is never at rest." | **stands,** if its shape is quantum; for the whole by the plain law, too, with our sky's matter in it (Q3) |
+| "In no state that gravity's law allows" | falls for the plain law and a bare bulk (Q3); say "quantum" |
 | "are its pushes all nought, in no part of it, however small" | **true in the quantum law (`LAW-NEVER-REST-909.md`, B; Q2), but no sign of motion** (0.2); what counts are the 20 kinds of wave *(Q2)* |
 | "it is never one arrangement alone" | **stands** for any time; at a moment only as a limit, with all pushes open |
 | "It is all motion at once" | shown as "every shape, each at some size", on a grid (Q2); "all alike" isn't |
@@ -115,8 +116,9 @@ value, no spread. *Patch*: a piece of the bulk. *Marks*: rulers and clocks.
 **For M, in plain words** *(Q2, one text for the three pages)*. Your law stands, in three steps that aren't equally
 sure. *It isn't at rest:* sure, if our plane is a part of the bulk. Our sky grows in it, and gravity's waves run through
 it. *It can't be, in any piece:* true if gravity answers each thing as it is. Then its shape is open, or it shakes. One
-way out is left: a gravity that feels only the average. *Because it is a superposition:* true if gravity is quantum.
-Then no single shape or history will do. Every shape is there at every spot, each at some size. That is close to your
-"everything everywhere all at once". It begins at our own four directions. Against it: Einstein's plain law allows a
-bulk at rest, and no data show yet that gravity is quantum. That the whole shows no change has another reason: nothing
-outside it keeps time. For you: may the check page's sentence go on the map?
+way out is left, for a piece (Q3): a gravity that feels only the average. *Because it is a superposition:* true if
+gravity is quantum. Then no single shape or history will do. Every shape is there at every spot, each at some size. That
+is close to your "everything everywhere all at once". It begins at our own four directions. Einstein's plain law does
+allow a bulk at rest, but not ours, with matter all through its flat, even sky (Q3). Against it: a piece may rest a
+while, and no data show yet that gravity is quantum. That the whole shows no change has another reason: nothing outside
+it keeps time. For you: may the check page's sentence go on the map?

@@ -1,17 +1,20 @@
 # CHECK-LAW-909: the second reader on the law that the bulk is never at rest (item 909)
-*[Second reader, 2026-12-29.]* `lemmas/check_law_909.py` (own code, written before I opened theirs; k1 to k15, 15 broken
-copies caught; 2 s; `--words` tries section 9). `lemmas/CheckLaw909.lean` (Lean 4.33, core only, no gaps; 9 broken copies
-refused). Theirs run: 22, 23, 15 checks, broken copies caught. **READ by me:** 2605.05375; 2203.01982; 2603.29230;
-2611.31247; Page and Geilker 1981. *FROM4D's other print: not opened.* 441, 459, 746 hold. **LAW, BREAK, FROM4D**: the
-pages. *Unit shape*: 27 of a spot's 28 numbers, all but the size.
+*[Second reader, 2026-12-29. Q3: `CHECK-HISLAW-916.md`.]* `lemmas/check_law_909.py` (own code, written before I opened
+theirs; k1 to k15, 15 broken copies caught; 2 s; `--words` tries section 9). `lemmas/CheckLaw909.lean` (Lean 4.33, core
+only, no gaps; 9 broken copies refused). Theirs run: 22, 23, 15 checks, broken copies caught. **READ by me:**
+2605.05375; 2203.01982; 2603.29230; 2611.31247; Page and Geilker 1981. *FROM4D's other print: not opened.* 441, 459, 746
+hold. **LAW, BREAK, FROM4D**: the pages. *Unit shape*: 27 of a spot's 28 numbers, all but the size.
 
 **Verdict.** *The law stands, in three grades that rest on unlike things.* LAW's (A) holds, and more can be proved (1).
 BREAK is right: "that is why the whole shows no change" isn't in it (4). FROM4D's step proves "isn't" (5).
 ## 0. What goes against it, first
-1. **M's "can never be" isn't shown by all we have built.** Shown is "isn't". "Can't be" hangs on gravity answering each
-   thing as it is, "because it is a superposition" on gravity being quantum. Neither is measured in full.
+1. **M's "can never be" isn't shown by all we have built.** Shown is "isn't". *(Q3) For the whole "can't be" follows
+   from the plain law and the matter in our sky.* For every patch it hangs on gravity answering each thing as it is,
+   "because it is a superposition" on gravity being quantum. Neither is measured in full.
 2. **If gravity is plain and shakes, M's reason falls and the law stays:** one shape at a time, by chance.
-3. **Einstein's plain law allows a bulk at rest** (exact; all three pages). So plain gravity can't give "never".
+3. **Einstein's plain law allows a bulk at rest, but not one like ours, with matter all through its flat, even sky
+   (exact, `CHECK-HISLAW-916.md`, 1; Q3)** (exact; all three pages). So plain gravity gives "never" for the whole, not
+   for a patch, and no "because".
 4. **The strongest part is proved on a grid of spots only.** That a whole obeying all ties exists isn't shown. *For a law
    of smallest steps it is silent; "never both" stays.*
 5. **It says "there", not "how much":** over a metre, 1e-35. M's 822, every speed alike, doesn't follow.
@@ -70,12 +73,12 @@ no change, for nothing outside it keeps time (212). That is no rest."*
 | 2605.05375 (READ, v2) | "Mathematical consistency requires spacetime to evolve stochastically" (p. 1). Room between molecules and wave detectors: about 5 powers of ten at the narrowest, 16 at the widest, "preliminary" (pp. 19, 23). Another paper leaves none, if two bounds are "naively combined" (READ, 2603.29230, 13) |
 | 1981 (READ, all four pages) | lead balls set by a radioactive source, ten runs: the balance followed the balls that were there, not the mean. Gravity from the mean is "mathematically inconsistent" if outcomes are singled out, "inconsistent with nature" if not. "This does not prove that gravity is quantized" |
 | one cell to move | laws that follow what is recorded aren't the way out but a case of the middle row (READ, 2611.31247, 2): they shake wherever something is recorded |
-| **how near is "never" without quantum gravity?** | **one condition short:** that gravity answers each thing as it is. For recorded outcomes it does (1981). *Way out left:* a gravity that feels the mean wherever nothing is recorded |
+| **how near is "never" without quantum gravity?** | **one condition short:** that gravity answers each thing as it is. For recorded outcomes it does (1981). *Way out left, for a patch (Q3):* a gravity that feels the mean wherever nothing is recorded |
 ## 6. One law, final words
 | grade | the law | in signs |
 |---|---|---|
 | **(I) sure now,** if the bulk is there | **"The bulk isn't at rest. Our sky grows and thins in it, and gravity's waves run through it. So no way in time leaves plane and bulk as they are. What this rests on is measured. It needs no quantum gravity, only that our plane is a part of the bulk."** | no ξ in time with L_ξ g = 0; warmth 4.50 K at redshift 0.68, 2.725 K now |
-| **(II) if gravity answers each thing as it is,** quantum or not | **"Nor can it be at rest, in any patch where a field keeps the rule of place and push. If gravity is quantum, its shape and push are never both settled. If it isn't, its shape shakes by chance. Only a gravity that feels the mean alone could rest."** | [h, π] = iħ; else: what is left of a thing in two places a, b ≤ Σ_z √(p(z∣a) p(z∣b)), z the shape |
+| **(II) if gravity answers each thing as it is,** quantum or not | **"Nor can it be at rest, in any patch where a field keeps the rule of place and push. If gravity is quantum, its shape and push are never both settled. If it isn't, its shape shakes by chance. Only a patch under a gravity that feels the mean alone could rest (Q3)."** | [h, π] = iħ; else: what is left of a thing in two places a, b ≤ Σ_z √(p(z∣a) p(z∣b)), z the shape |
 | **(III) if gravity is quantum** | **"The bulk is never at rest, because it is a superposition. By gravity's own rule no single shape, no single history and no list of them will do. At every spot every shape is there, each at some size. Twenty ways of being unlike are open, the twenty kinds of gravity's wave."** | H₀(x)Ψ = 0 at each spot ⇒ all 27 numbers of the unit shape open; one history has 8 |
 
 - **908 (3):** "never at rest": (I) sure; "can never be": (II); "because": (III). **685** stands, exact, and (III) gives
@@ -96,9 +99,9 @@ no change, for nothing outside it keeps time (212). That is no rest."*
 | 7. A gravity that is plain and shakes has little room left. If none, it is quantum | bounds read, preliminary |
 | 8. Then its tie, whose plain half is measured here, leaves every shape open; from our four directions up no history fills that. **So (III)** | proved on a grid; deduced without |
 ## 8. For a map
-> *"The bulk of eight directions isn't at rest: our sky grows in it, and gravity's waves run through it. That much rests
-> on what is measured. If gravity is quantum, which isn't measured yet, no piece of the bulk can ever be at rest, for the
-> bulk is many shapes at once."*
+> *(Q3)* *"The bulk of eight directions is never at rest. Our sky grows in it, and gravity's waves run through it;
+> that is measured. By Einstein's law it can't lie at rest as long as anything that weighs fills our sky. If that law
+> holds every single time, which isn't measured yet, it is many shapes at once."*
 - *"No change of the whole" is left out: beside "our sky grows" it could be read two ways.*
 - *Sizes redone* (k10): 0.293 (l₈/s)³, 1.6 l_P/s, 2e-14. LAW's 0.057, BREAK's 0.07 and FROM4D's 1 to 6 % agree.
 ## 9. Words to change (each old one stands once)
@@ -111,9 +114,10 @@ no change, for nothing outside it keeps time (212). That is no rest."*
 
 **For M, in plain words.** Your law stands, in three steps that aren't equally sure. *It isn't at rest:* sure, if our
 plane is a part of the bulk. Our sky grows in it, and gravity's waves run through it. *It can't be, in any piece:* true
-if gravity answers each thing as it is. Then its shape is open, or it shakes. One way out is left: a gravity that feels
-only the average. *Because it is a superposition:* true if gravity is quantum. Then no single shape or history will do.
-Every shape is there at every spot, each at some size. That is close to your "everything everywhere all at once". It
-begins at our own four directions. Against it: Einstein's plain law allows a bulk at rest, and no data show yet that
-gravity is quantum. That the whole shows no change has another reason: nothing outside it keeps time. For you: may the
-check page's sentence go on the map?
+if gravity answers each thing as it is. Then its shape is open, or it shakes. One way out is left, for a piece (Q3): a
+gravity that feels only the average. *Because it is a superposition:* true if gravity is quantum. Then no single shape
+or history will do. Every shape is there at every spot, each at some size. That is close to your "everything everywhere
+all at once". It begins at our own four directions. Einstein's plain law does allow a bulk at rest, but not ours, with
+matter all through its flat, even sky (Q3). Against it: a piece may rest a while, and no data show yet that gravity is
+quantum. That the whole shows no change has another reason: nothing outside it keeps time. For you: may the check
+page's sentence go on the map?

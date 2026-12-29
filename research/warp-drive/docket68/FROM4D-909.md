@@ -1,10 +1,11 @@
 # What four directions say for the law that the bulk is never at rest, and how it carries over (item 909, from4d)
-*[A helper's page, 2026-12-28. Second reader: `CHECK-LAW-909.md`; its corrections are worked in and marked Q2.]* Script:
-`lemmas/from4d_909.py` (V1 to V15, 15 broken copies, all caught, 2 s; own code). Table: `FROM4D-909.tsv`, one row a
-measurement, with the place I opened. 441 and 746 hold. READ: opened by me. **Words.** *At rest*: every push nought, one
-arrangement. *No change of the whole*: the energy tie (685); it's true, and isn't rest. *Least motion*: what is left
-with all warmth gone. *Settled*: having one sure value. *The rule*: a place and its push are never both settled.
-*Grain*: the bulk's own least length, 4.9e-27 to 2.5e-25 m (753). Pairs: ℓ = 0.667 nm; 10.607 µm.
+*[A helper's page, 2026-12-28. Second reader: `CHECK-LAW-909.md`; its corrections are worked in and marked Q2; Q3:
+`CHECK-HISLAW-916.md`.]* Script: `lemmas/from4d_909.py` (V1 to V15, 15 broken copies, all caught, 2 s; own code). Table:
+`FROM4D-909.tsv`, one row a measurement, with the place I opened. 441 and 746 hold. READ: opened by me. **Words.** *At
+rest*: every push nought, one arrangement. *No change of the whole*: the energy tie (685); it's true, and isn't rest.
+*Least motion*: what is left with all warmth gone. *Settled*: having one sure value. *The rule*: a place and its push
+are never both settled. *Grain*: the bulk's own least length, 4.9e-27 to 2.5e-25 m (753). Pairs: ℓ = 0.667 nm; 10.607
+µm.
 
 **The answer.** *Two laws have to be told apart, and four directions alone prove only the first.*
 - **"The bulk, with our sky in it, isn't at rest."** Sure, if the bulk is there: measured, and carried to eight
@@ -14,7 +15,9 @@ with all warmth gone. *Settled*: having one sure value. *The rule*: a place and 
   out is left, and an experiment of 1981 speaks against its simplest form.
 ## 0. What goes against it, first
 1. **Einstein's plain law allows a bulk with every push nought:** 638's shape alone, with no wave in it, is one (exact).
-   So measured plain motion can never give the word "never".
+   So measured plain motion can never give the word "never". *(Q3) Measured matter can, for the whole: with matter all
+   through our flat, even sky his plain law lets no bulk like 638 lie, not even if gravity feels the mean only (exact,
+   `CHECK-HISLAW-916.md`, 1).*
 2. **That gravity is quantum isn't measured.** "No definitive conclusion has yet been reached" (READ, 2603.29230, 2026).
    All waves of gravity seen so far are plain motion: the hum has some 1e70 quanta to a wave (V11).
 3. **If gravity is plain but shaken, "never at rest" stands and M's reason falls.** The shape then moves by chance and is
@@ -87,7 +90,7 @@ with all warmth gone. *Settled*: having one sure value. *The rule*: a place and 
 |---|---|---|
 | **quantum** | **no** | two shapes at once |
 | **plain, and answers thing by thing** | **no: it has to shake, shape and push both** | "Mathematical consistency requires spacetime to evolve stochastically" (READ, 2605.05375, 2026); proved for every such law without memory (READ, 2203.01982; near it 2301.10261), and with memory too, by one line on chances (`CHECK-LAW-909.md`, 5, Q2) *(Q2)* |
-| plain, and answers the mean only | **yes: the way out** | "results inconsistent" with it if no outcome is ever singled out, and the law itself "mathematically inconsistent" if one is; that "does not prove" gravity quantum (READ, Page and Geilker 1981; Q2). Kinds that follow what is recorded are alive, but belong to the row above: they shake where something is recorded, and may rest only where nothing is (READ, 2611.31247, 2; Q2) *(Q2)* |
+| plain, and answers the mean only | **a patch, yes: the way out; the whole, not with matter all through our sky (Q3)** | "results inconsistent" with it if no outcome is ever singled out, and the law itself "mathematically inconsistent" if one is; that "does not prove" gravity quantum (READ, Page and Geilker 1981; Q2). Kinds that follow what is recorded are alive, but belong to the row above: they shake where something is recorded, and may rest only where nothing is (READ, 2611.31247, 2; Q2) *(Q2)* |
 - *The middle row has a least size:* molecules seen in two places set a floor under the shaking, mirrors in space a
   ceiling (READ, 2605.05375). By one paper a gap is left, 5 powers of ten wide at the narrowest and 16 at the widest,
   "preliminary" (Q2); by another the first such law is out, if two bounds are "naively combined" (READ, 2603.29230).
@@ -108,13 +111,15 @@ with all warmth gone. *Settled*: having one sure value. *The rule*: a place and 
   it. And it can't come to rest while anything in it keeps the rule of place and push, if gravity answers it as it is,
   thing by thing."* *Beside the law, not in it (Q2): "Seen as a whole it shows no change, for nothing outside it keeps
   time. That is no rest."* In the board's draft "gravity's law" has to be "gravity's *quantum* law": the plain one
-  allows such states. *Surest:* V1 to V4, V6, V9. *Least sure:* the sizes in 4; the hum.
+  allows such states, if no matter fills our sky (Q3). *Surest:* V1 to V4, V6, V9. *Least sure:* the sizes in 4; the
+  hum.
 
 **For M, in plain words** *(Q2, one text for the three pages)*. Your law stands, in three steps that aren't equally
 sure. *It isn't at rest:* sure, if our plane is a part of the bulk. Our sky grows in it, and gravity's waves run through
 it. *It can't be, in any piece:* true if gravity answers each thing as it is. Then its shape is open, or it shakes. One
-way out is left: a gravity that feels only the average. *Because it is a superposition:* true if gravity is quantum.
-Then no single shape or history will do. Every shape is there at every spot, each at some size. That is close to your
-"everything everywhere all at once". It begins at our own four directions. Against it: Einstein's plain law allows a
-bulk at rest, and no data show yet that gravity is quantum. That the whole shows no change has another reason: nothing
-outside it keeps time. For you: may the check page's sentence go on the map?
+way out is left, for a piece (Q3): a gravity that feels only the average. *Because it is a superposition:* true if
+gravity is quantum. Then no single shape or history will do. Every shape is there at every spot, each at some size. That
+is close to your "everything everywhere all at once". It begins at our own four directions. Einstein's plain law does
+allow a bulk at rest, but not ours, with matter all through its flat, even sky (Q3). Against it: a piece may rest a
+while, and no data show yet that gravity is quantum. That the whole shows no change has another reason: nothing outside
+it keeps time. For you: may the check page's sentence go on the map?

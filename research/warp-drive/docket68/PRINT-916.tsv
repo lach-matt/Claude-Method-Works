@@ -1,0 +1,82 @@
+work	who, when	what it says	place	READ how	for or against	section
+vixra 1706.0036	Haug, 4 June 2017 (note, not refereed)	c = (G hbar)^(1/3)/l_p^(2/3) by counting dimensions: the identity to the letter; next line: c = c	eq. 5, 6	READ whole	for (identity in print); against (circle)	1
+2408.02583 v5	Nguyen 2025, EPJC 85, 393	weight of Einstein's law over hbar = c^3/(16 pi hbar G) x bend; the ratio 'can also be used to construct c and hbar, rather than G'; he makes it a field	eq. 1 to 5	READ passages	for	1
+1006.2094	Klinkhamer 2010	'true fundamental constants' hbar, c, l^2; G = f c^3 l^2/hbar 'from the appropriate ratio of the two quantum constants'; d = 8.613169456 or 1.429611825; l^2 = 2.2498e-69, 3.7343e-70 m^2	2, 4, eq. 2, 10m to 10r	READ passages	for; grain not l_P itself	1
+1010.2650	Sahlmann 2010	two more models; d = 10.7811, l^2 = 2.5773e-69 m^2; 'generic'	1, 2, eq. 1.1, 2.10 to 2.12	READ passages	for	1
+1006.3031	Shao, Ma 2011	G = eta^2 l^2 c^3/hbar deduced; l_P as the basic length 'actually, it is quite questionable'	eq. 2 to 5	extract	both	1
+gr-qc/0703009	Klinkhamer 2007	the quantum length of space 'need not be equal to the Planck length'	abstract	abstract	against (grain = l_P)	1
+hep-th/0205278	Padmanabhan 2002	F = (c^3 L_P^2/hbar) m m/r^2 'suggesting that gravity is intrinsically quantum mechanical'; but one could 'trivially redefine' the area as kappa hbar: 'what was done historically'	last section	READ passages	for, with its own brake	1
+0912.3165 v2	Padmanabhan 2009	area kept, hbar to 0: 'the coupling constant diverges ... gravity is intrinsically a quantum phenomenon', like solids	2, eq. 9	READ passages	for	1
+1012.4476 v2	Padmanabhan 2010	'one cannot really take hbar to 0 limit at fixed A_P and call it classical gravity'	Lesson 13	extract	for	1
+2207.12155	Pesci 2022	his law from a least length is singular when hbar goes to 0	3.7	extract	for	1
+physics/0110060	Duff, Okun, Veneziano 2002	Veneziano: pure quantum gravity has c and l_P only, 'not hbar and G_N separately'; Duff: 'none of these dimensionful constants is fundamental'	Veneziano 4; Duff 7	READ passages	both	0, 1
+1412.2040	Duff 2014	dimensional constants 'merely human constructs'; change of c or G 'operationally meaningless'	3.3, 5	READ passages	against	1
+gr-qc/0601097	Meschini 2006	that the Planck scale matters rests on dimension counting, 'largely unchallenged assumption'; Baez: other constants may enter	body	READ passages	against	1
+Universe 6, 166	Sheykin, Manida 2020	l_P = (hbar G_n/c^3)^(1/(n-1)) in n ways of space	eq. 3, 7	extract	neutral; any D	1
+Universe 8, 454	Haug 2022 (review)	history of 'composite G' (Cahill 1984, Cohen 1987: circular); 'one can question whether this is just a change of unit systems ... even claim it is trivial information'	2, 3, eq. 6	READ passages	both	1
+Quantum Rep. 6 (32)	Haug 2024	Einstein's law with 8 pi l_p^2/(hbar c)	eq. 4	extract	for	1
+1001.0785	Verlinde 2010	N = A c^3/(G hbar) 'as the definition of G'; hbar 'just serves as an auxiliary variable that is needed for dimensional reasons'	3.2, eq. 3.10, 3.13	READ passages	both	1
+0904.1965	Volovik 2009	hbar can be put into the metric, as c is	I.2, eq. 9	READ passages	neutral	1
+gr-qc/0204062	Visser 2002, on Sakharov 1967	shape plain, everything else quantum; 1/G ~ kappa^2/2 pi from the cut	1, 4, eq. 21, 29	READ passages	against (identity with a plain shape)	0
+2112.12684	Hansen, Obers, Oling, Sogaard 2021	c to 0: light cones close; what is left is K_ij K^ij - K^2; no heavy round body at first order	3.2, 4.4, eq. 3.4	READ passages	against (every shape may lie there)	1
+Bronstein 1936	in 1203.6191 and gr-qc/9403008	a body no heavier than its hole: gravity's field can't be read sharper; needs 'a profound change of the classical notions'	there p. 5, 6	read in others	for	2
+Peres, Rosen 1960	in 1203.6191	'a strong argument for the necessity of quantizing it'	there p. 7	read in others	for	2
+Mead 1964	in 1203.6191 and 2501.07614	gravity's own swings left out, they would 'strengthen the result'; fundamental length = 'a limitation on the possibility of measurement'	there 5.3; 4.3	read in others	both	2
+gr-qc/9403008 v2	Garay 1995	l from hbar, c, G together, 'if any of them is dropped then this resolution limit disappears'; dg l^2 > l_P^2; DeWitt, Peres, Rosen: must be quantum; Rosenfeld, Borzeszkowski, Treder: just can't be measured	abstract, 1, 2, V, 7; p. 1 to 14, 17	READ passages	both	2
+hep-th/0303037	Doplicher, Fredenhagen, Roberts 1995	Heisenberg plus 'Einstein's theory of classical gravity' take 'any operational meaning' from space in the small	2, eq. 2.8, 2.9	READ passages	for (no quantum gravity put in)	2
+hep-th/0405033 v2	Calmet, Graesser, Hsu 2004	smallest ball l; floor for a place read twice; 'does not depend on quantum gravity'; change of place can be read finer	p. 1 to 7	READ whole	for (best proof)	2
+hep-th/0505144	the same, 2005	only light's limit, Heisenberg, holes from too much weight	abstract, 1	abstract	for	2
+1006.0984	Dvali, Folkerts, Germani 2010	l the shortest length already in Einstein's gravity	I, II.1	READ passages	for	2
+1203.6191 v2	Hossenfelder 2013	review; 'misleading to speak of a minimal length'; hoop rule 'unproven'; is there none? open	2, 3.1, 3.8, 5.3	READ passages	both	2
+0802.1978	Albers, Kiefer, Reginatto 2008	thought experiments don't force quantum gravity; a worked mixed law; 'there is no logical proof'	III, end	READ passages	against	2
+1807.07015	Belenchia and others 2018	gravity's own swing makes places unsure by l; so it 'must possess the properties of a quantum field'	eq. 10 to 12, end	READ passages	for	2
+2107.07514	Rydving, Aurell, Pikovski 2021	l as a cut does it alone; 'the single assumption of a Planck length limit ... is not by itself a conclusive argument'	IV, V	READ passages	against (best objection)	0, 2
+2501.07614	Jacobs 2025	five arguments for the Planck scale, none holds; a limit on knowing only; Wuthrich 2006: a second part is missing	4.2, 4.3	READ passages	against	0, 2
+2305.16193	Bosso and others 2023	the least length's effects 'necessarily dissolve in the classical limit' (hbar to 0, G and c kept)	III.2	READ passages	against (l plain)	2
+2601.21145	Sobrero, Abrahao, Guerreiro, 29 Jan 2026	sending faster than light is stopped by gravity waves' own swing	I, end	READ passages	for	2
+2603.26075 v2	Fabiano, Fujita, Matsumura, Carney 2026	a gravity that isn't quantum must jitter by a least amount	assumptions, eq. 24	READ passages	neutral	2
+2611.38148	Braccini and others, 27 Nov 2026	plain laws need a jitter floor; still alive	abstract	extract	against (III)	2
+2605.05375 v2	Oppenheim, Sajjad 2026	a plain shape has to jitter	abstract	extract	for II	2
+gr-qc/0102063	Ford, Wu 2001	'passive': the shape not quantum, yet driven to swing by the fields	1	READ passages	for II	2
+0802.0658	Hu, Verdaguer 2008	driven pairs N l^4/r^4, gravity's own l^2/r^2	6.4.3, eq. 6.77	READ passages	for II, sizes	2
+0802.1546	Thompson, Ford 2008	active ~ l^2, passive ~ l^4	5.3	extract	for II, sizes	2
+EPJC 83, 729	Cremaschini, Tessarotto 2023	l 'effectively not allowed to appear at the classical level'	abstract	abstract	against (l in plain law)	2
+1505.04753	Jacobson 2015	law from sharing in small balls, any d; G = 1/(4 hbar eta); starts from an even shape, fields at their least; mean	IV, V, eq. 12, 24 to 27	READ passages	both	3
+1204.6349	Jacobson 2012	finite count implies that shape 'cannot be inert'; count grows with kinds of field	body, eq. 1 to 3	READ passages	for	3
+1312.7856	Faulkner and others 2013	law to first order, bulk of d + 1 with negative constant, from a quarter per area	4, eq. 4.5, 4.24 to 4.29	READ passages	for	3
+1601.00528	Casini, Galante, Myers 2016	some fields add a term in R^(2 Delta)	eq. 7, 8	READ passages	against	3
+1005.3035	Van Raamsdonk 2010	no sharing: two separate worlds; halves 'pull apart and pinch off'	body	READ passages	for	3
+2404.16912	Kumar 2023	the law of the mean from count plus fields	eq. 8 to 26	extract	neutral	3
+2510.24491 v3	Dorau, Much, PRL 136, 091602, 2 Mar 2026	law of the mean from relative count; factor free until a quarter is assumed; 'leading order'	eq. 25 to 28, end	READ passages	for; keeps the mean	3
+2510.27250	31 Oct 2025	law in D + 1 from sharing in D; 'why bother quantize it?'	III	extract	both	3
+JMP 16, 493	Moncrief 1975	closed, bare: a move of the whole if and only if a mark on the moment	abstract	abstract	for	4
+gr-qc/9604040	Beig, Chrusciel 1996	which moments bear a move; with a constant too	2, eq. 2.6, 2.13	READ passages	for	4
+gr-qc/0403042	Beig, Chrusciel, Schoen 2004	one-to-one, any n, any constant; moments with no move open and dense	1, Th. 1.2, 1.3	READ passages	for	4
+gr-qc/9811031 v2	Racz 1999	with fields: if and only if	2, Th. 3.1	READ passages	for	4
+gr-qc/0111012	Racz 2001	the same for nearly all field laws; four directions	2, 3.2	extract	for	4
+1004.1016	Chrusciel, Galloway, Pollack 2010	Moncrief's theorem; one largest history per moment (Choquet-Bruhat, Geroch); more only across Cauchy horizons	5.3.1, 6.2, Th. 6.2	READ passages	for	4
+1305.7468	Chrusciel, Paetz 2013	the same from a cone, n + 1 directions, with constant	abstract, 1	extract	for	4
+AIHP 33, 147	Fischer, Marsden, Moncrief 1980	worlds with a move are the corners in the space of all worlds	intro, 8	extract	for (rest is rare)	4
+1802.09663 v2	Carranza, Valiente Kroon 2018	negative constant, open far end: 'initial data is not enough'	1, Th. 1	READ passages	against only where light reaches the far end in finite time; not in 638 (Q2)	4
+1507.06463	Sanchez Sanchez, Vickers 2015	one answer for a small wave over a kinked shape, closed space	Th. 1, 2	READ passages	for (sheets, small waves only)	4
+zenodo 23642916	Hossain, Oct 2026 (not refereed)	one answer for an even world of three sheets in five	abstract	abstract	for	4
+2504.16812 v2	Brendle, Hung, 24 Feb 2026	least energy with flat rings, 3 to 7 ways of space; equality only for one shape, at rest	1, Def. 1.1, Th. 1.2	READ passages	against (rest is allowed, and lowest)	0, 4
+2406.04283 v4	Brendle, Hung 2024 to 2026	first proof	Th. 1.2, 1.3	extract	the same	4
+2604.24746	Hirsch, Khuri, Lesourd, Zhang, 27 Apr 2026	energy not below nought in all dimensions, nought only for the flat one (spin)	Th. 1.1	extract	neutral	4
+PRD 30, 2447	Boucher, Gibbons, Horowitz 1984	negative constant: the even world is the only one strictly at rest, no lumps	abstract	abstract	for	4
+CQG 5, 1	Deser 1988	no regular ones at rest, flat ends, any dimension	abstract	abstract	for	4
+2009.01999 v2	Khuri, Weinstein, Yamada 2020	flat ends: none in any dimension; other ends: bare ones without holes exist in five	1, Th. 2	READ passages	against (rest without holes)	4
+1712.02668	Kunduri, Lucietti 2018	light's field in: none at rest without a hole, n > 4, flat ends	Th. 1	extract	for	4
+1504.04592	Alexakis, Schlue 2015	flat ends: what repeats in time is at rest far out	Th. 1.1, 1.2	READ passages	for (motion runs off)	4
+1104.3702	Bizon, Rostworowski 2011	small stirs grow after 1/eps^2; one mode alone stays	body	READ passages	for (no settling)	4
+1109.1825	Dias, Horowitz, Santos 2011	bare lumps 'exactly periodic in time'	1, end	READ passages	for (swings for ever)	4
+Invent. 231, 467	Moschidis 2022	first proof with regular matter, round, four directions	Th. 1	extract	for	4
+2612.09801	Nutzi, 6 Dec 2026	with a leak small waves fade like a power of time	1, Th. 1	READ passages	against (nearer and nearer to rest)	4
+1306.6223	Andreasson, Ringstrom 2013	a sky with a positive constant evens out, with symmetry	Conj. 11, Th. 14	READ passages	against (nearer and nearer)	4
+1501.04967	Smolic 2015	shape the same at all times, field in it turning	5, eq. 57	READ passages	neutral (name both)	4
+1405.0298 v3	Boddy, Carroll, Pollack 2014	spread 'is not a statement about the dynamics'; unread, 'nothing fluctuates'	2.1, 4	READ passages	against (the word motion)	0
+2203.13187 v2	Bednorz, Belzig 2022	asks outside light's cone are settled at least motion	eq. 4	READ passages	against (all is open)	0
+2312.11639 v2	Jercher, Steinhaus 2024	plain net of edges: bare worlds only at rest, flat	summary, vacuum part	READ passages; quote extract	against (l gives never)	0
+gr-qc/0605006	Bombelli, Henson, Sorkin 2006	scattered points pick out no frame	Th. 1	extract	neutral	0
+1612.05861	Chamseddine, Mukhanov 2016	largest bend, 'fully at the classical level'	1	READ passages	against (l gives never)	0
+1609.01758	Frolov 2016	holes unchanging in time with a 'fundamental length', any dimension, plain	II	extract	against	0

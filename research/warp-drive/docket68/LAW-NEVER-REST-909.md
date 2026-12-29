@@ -1,7 +1,7 @@
 # The law that a bulk of eight directions is never at rest: derived and proved (item 909, law)
-*[A helper's page, 2026-12-28. Second reader: `CHECK-LAW-909.md`; its corrections are worked in and marked Q2.]*
-`lemmas/never_rest_909.py` (a1 to d1, own code; 22 checks, 22 broken copies, all caught; 5 s each way).
-`lemmas/NeverRest909.lean` (Lean 4.33, core only; 9 broken copies refused). No search, by the brief: print is
+*[A helper's page, 2026-12-28. Second reader: `CHECK-LAW-909.md`; its corrections are worked in and marked Q2; Q3:
+`CHECK-HISLAW-916.md`.]* `lemmas/never_rest_909.py` (a1 to d1, own code; 22 checks, 22 broken copies, all caught; 5 s
+each way). `lemmas/NeverRest909.lean` (Lean 4.33, core only; 9 broken copies refused). No search, by the brief: print is
 *recalled*. 441, 746 hold. **Words.** *Place*: a number of a thing, here one of the 28 that shape the bulk's space at a
 spot. *Push*: what leads it on. *Settled*: asked, it has one sure answer; else *open*. *Tie*: what must be nought at a
 spot. *History*: one shape of all eight directions, moving or not. *Moment*: a cut through it.
@@ -14,9 +14,11 @@ spot. *History*: one shape of all eight directions, moving or not. *Moment*: a c
 > what the pushes do; V: bend, constant, sheets, what is in the bulk; Ψ: the whole.*
 
 ## 0. What goes against it, first
-1. **Einstein's plain law allows a bulk at rest.** 638's shape with every push nought obeys it (exact, c9). *So the full
-   law comes from gravity's quantum half, which no data show.* Without that half "never" falls and "isn't" stays:
-   measured, if our plane is a part of the bulk (`FROM4D-909.md`, 3, Q2) *(Q2)*.
+1. **Einstein's plain law allows a bulk at rest, but not one like ours (Q3).** 638's shape with every push nought obeys
+   it (exact, c9). *With matter all through our flat, even sky it doesn't: planes, walls and the constant can't hold
+   that (exact, `CHECK-HISLAW-916.md`, 1). "In no patch" and "because" still come from gravity's quantum half, which no
+   data show.* Without that half "never" stays for the whole, as long as matter fills our sky, and falls for a patch
+   (Q3); "isn't" stays: measured, if our plane is a part of the bulk (`FROM4D-909.md`, 3, Q2) *(Q2)*.
 2. **The board's draft had a cheap half.** "Its pushes are never all nought" is true (3, B), but a plain bulk at rest has
    pushes too, along a bent moment. *It proves no motion.* What does is "never one history alone" (3, A).
 3. **It is tiny.** At its least motion the shape of our sky is open by 2.6e-35 over a metre. So one arrangement, held
@@ -94,7 +96,7 @@ nothing outside changes (known).
 ## 4. Turned round: which bulks could be at rest?
 | bulk | at rest? |
 |---|---|
-| quantum half off | **yes,** if nothing in it moves: 638's shape (c9) |
+| quantum half off | **yes,** if nothing in it moves and no matter fills our sky (Q3): 638's shape (c9) |
 | flat, bare, no constant, the same at every spot | every push may be nought, all shapes alike (exact, c8); *one shape alone never.* Half a rest; allow neighbours, and it is gone |
 | three directions or fewer | **not shut out by A:** no wave of gravity, all that is open is marks (Q2), and one history has room. *Never both, floor 1, holds there too* |
 | **four, and all above** | **no** (Lean `one_history_too_small`). Ways out of one history, D(D − 3)/2: 0 in three, **2 in ours,** 20 in eight (exact, c5). **So the law begins at just our four directions.** *The two here are Einstein's two kinds of gravity wave: the waves are measured; that there are just two is tested in part (recalled)* |
@@ -121,8 +123,9 @@ its energy is a clock (Q2).* *M's 685 and 908, "because it is a superposition", 
 **For M, in plain words** *(Q2, one text for the three pages)*. Your law stands, in three steps that aren't equally
 sure. *It isn't at rest:* sure, if our plane is a part of the bulk. Our sky grows in it, and gravity's waves run through
 it. *It can't be, in any piece:* true if gravity answers each thing as it is. Then its shape is open, or it shakes. One
-way out is left: a gravity that feels only the average. *Because it is a superposition:* true if gravity is quantum.
-Then no single shape or history will do. Every shape is there at every spot, each at some size. That is close to your
-"everything everywhere all at once". It begins at our own four directions. Against it: Einstein's plain law allows a
-bulk at rest, and no data show yet that gravity is quantum. That the whole shows no change has another reason: nothing
-outside it keeps time. For you: may the check page's sentence go on the map?
+way out is left, for a piece (Q3): a gravity that feels only the average. *Because it is a superposition:* true if
+gravity is quantum. Then no single shape or history will do. Every shape is there at every spot, each at some size. That
+is close to your "everything everywhere all at once". It begins at our own four directions. Einstein's plain law does
+allow a bulk at rest, but not ours, with matter all through its flat, even sky (Q3). Against it: a piece may rest a
+while, and no data show yet that gravity is quantum. That the whole shows no change has another reason: nothing outside
+it keeps time. For you: may the check page's sentence go on the map?
