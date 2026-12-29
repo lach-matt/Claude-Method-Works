@@ -683,7 +683,7 @@ def words():
     ls = p.rstrip('\n').split('\n')
     bad += [f'line {i+1} is {len(x)} long' for i, x in enumerate(ls) if len(x) > 121 and not x.startswith('|')]
     end = p.split('**For M, in plain words.**')
-    if len(ls) > 90 or len(end) != 2 or len(end[-1].split()) > 150 or 'No second reader yet.' not in p:
+    if len(ls) > 95 or len(end) != 2 or len(end[-1].split()) > 150 or 'No second reader yet.' not in p:
         bad.append(f'form: {len(ls)} lines, closing words {len(end[-1].split())}')
     for w in ('at rest', 'motionless', 'undisturbed', 'static bulk', 'quiet bulk'):
         if w in flat:

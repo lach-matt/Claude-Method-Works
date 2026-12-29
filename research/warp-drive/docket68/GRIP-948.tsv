@@ -1,0 +1,7 @@
+id	file	place	quote	verdict	words to add
+S01	GRIP-946.md	0, 3	*I can't rebuild 91.30, 90.00, 77.77:* tie, inertia, the well's depth aren't given.	answered in part	*[948: they are given now; I get 91.52, not 91.302: `GRIP-948.md`, 3.]*
+S02	GRIP-946.md	2, table	**20 at the worst (−0.056)**	number	*[948: with no slip width; 12.9 at half-width 0.005 L.]*
+S03	GRIP-946.md	2, table	firm ties, and 2,107 for all lengths (992 at −0.05)	stands	ties of 19.71 at -0.056 for one of 168103
+S04	GRIP-946.md	3	λ and μ don't give it; l = 0 is a choice.	stands	their law has l = beta mu/2: `GRIP-948.md`, 4
+S05	GRIP-946.md	3	**0.627 in 100: right**	number	0.6286 by their law, in which the pull is x - 1/x
+S06	GRIP-946.md	2	*if* the filling is a solid of their anchor's shear all across the gap (stretch modulus twice that), tied to both faces.	stands	their rod is just that
