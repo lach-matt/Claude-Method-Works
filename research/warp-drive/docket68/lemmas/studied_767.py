@@ -149,7 +149,7 @@ WORDS = {
         "It needn't be another kind."),
     "Light handed over by gravity, with no opening": ("MOVED-776.md", "are tied by gravity"),
     "Weight on both planes, round the throat": (
-        "LINKS-781.md", "One link pulls by laws we already have: weight on both planes at once."),
+        "LINKS-781.md", "One link pulls by the law we take for the bulk (Einstein's): weight on both planes at once."),
     "One stiff ball of weight, or weight that holds the tube's lines fast": (
         "CENTER-784.md", "The weight itself, if"),
     "Gravity itself at the tube's exact centre, a black and a white hole at once": (

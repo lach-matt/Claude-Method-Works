@@ -21,8 +21,9 @@ question 6's stroke, and nothing known does it.
    there is a hole (READ, `SHARE-873.md`, 0.1). A hole that leaps out full is full of blank pairs, with no list.
 3. **As pulls, such a chain fails in the hole** (computed, w5). A bit there has 1.04 of the hole's heats, and with joins
    that strong a pole is felt 1.4 links on. For no slip in N it takes 65. *Only a law of counts, as for lines, is free.*
-4. **No writer far off will do** (exact on the lanes' law and the room, w11): it has electrons and muons, two lanes in 8;
-   5, and half are needed (protons not worked). At the end the hole would share nothing with n.
+4. **No writer far off will do** (exact on the lanes' law and the room, w11; at the largest ℓ quarks may not ride,
+   `CHECK-EDGE-850.md`, 0.4): it has electrons and muons, two lanes in 8; 5, and half are needed (protons not worked).
+   At the end the hole would share nothing with n.
 ## 1. M's answer, tried in earnest (877; with 709, 710, 767, 826)
 | "one pole sets all the rest", read as | exact? | bits it holds | the README? |
 |---|---|---|---|

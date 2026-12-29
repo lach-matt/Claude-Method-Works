@@ -63,9 +63,10 @@ yours to overrule.**
 
 1. I solved how much of each kind of wave gets into the hole. It gives the record's own three figures (1.003, 0.999,
    0.687), and Page's for an ordinary black hole to better than 1 percent.
-2. I counted the glow with the kinds a hole that hot can make. Light is 1.4 percent of the example's glow, 1.7 percent
-   of a body's at the smallest ℓ and 7.8 percent at the largest. (680 said an eighth. It left out the hole's wall, which
-   turns much of the light back.)
+2. I counted the glow with the known kinds a hole that hot can make. Above a few TeV nobody knows them all, so the
+   example's figures leave out whatever is new there, our own heavy field too. Light is 1.4 percent of the example's
+   glow, 1.7 percent of a body's at the smallest ℓ and 7.8 percent at the largest. (680 said an eighth. It left out the
+   hole's wall, which turns much of the light back.)
 3. Light has to bring in the power of the whole glow. That fixes its heat. Hotter light brings fewer bits for each
    joule, and that is the whole delay.
 

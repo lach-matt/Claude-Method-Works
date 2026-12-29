@@ -25,9 +25,10 @@ with it the slide of 934.*
    (exact, Lean `one_length_slides`; gravity then goes as the length's square, and the bulk's pull moves too, against
    641), or the walls grow unlike *(Q2)*. *A pair slides:* ℓ 1 in 100 up, the Planck length ½ down.
 2. **One length in every universe is one gravity for all** (exact, walls kept, Lean `all_alike`), against 650, 656, 687.
-   Under M's one pull two unlike ones can each have one length (Lean `one_length_twice`), but only in a bulk that bends
-   harder than ours was taken, by `SCALE-932.md`'s k = 1.33 or more (at 1.43 they'd be 1.4 and 0.8 grains long) *(Q2)*.
-   *In our bulk no universe has it:* at the nearest they are 2.3 to 18 times apart (`SCALE-932.md`; my own sum agrees).
+   Under one pull for all two unlike ones can each have one length (Lean `one_length_twice`), but only in a bulk that
+   bends harder than ours was taken, by `SCALE-932.md`'s k = 1.33 or more (at 1.43 they'd be 1.4 and 0.8 grains long)
+   *(Q2)*. *In our bulk no universe has it:* at the nearest they are 2.3 to 18 times apart (`SCALE-932.md`; my own sum
+   agrees).
 3. **One length in ours asks 810 tonnes for a body's README,** now 171; 6.8 kg; up to k = 6 it leaves 40 of the 99 rows
    without a law of the bulk; our push then misses its fit by 5e-123, now 8e-72; 2e-63.
 4. **Print's rule on kinds is against k under some 10** (READ, 0812.1940, eq. 1.1, roughly): with the 107 kinds of

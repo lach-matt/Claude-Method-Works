@@ -9,10 +9,10 @@ row rests on this, and none changes.
 - **The walls' energy no longer needs an assumption.** It is a push, exactly. That is now shown, not supposed.
 - **Matter's vacuum energy is the same kind of thing:** a constant push on our plane.
 - **Neither has a number of its own.** Only the total push can be seen, and the shape already contains it.
-- **The leak's 7.40 therefore rests on one law, and it is yours (630).** The law is not proved. *[Item 653
-  (`LAW-653.md`): M accepts the law as a named reading. It follows from the premises of M's published paper. The leak
-  itself fails the one light cone of 328.]* *[Item 654: gravity's leak is zero, so 7.40
-  is set aside. Sections 1 to 4 stand.]*
+- **The leak's 7.40 therefore rests on one law, and I wrote it, from your remark at 630.** The law is not proved. *[Item
+  653 (`LAW-653.md`): M accepts the law as a named reading. It follows from the premises of M's published paper. The
+  leak itself fails the one light cone of 328.]* *[Item 654: gravity's leak is zero, so 7.40 is set aside. Sections 1 to
+  4 stand.]*
 - **The leak is less sharply known than I said:** 7.1 to 7.7, or 6.7 to 8.1 at the widest.
 
 ## 1. Why the walls' energy is a push (computed, exact; deduced)
@@ -70,7 +70,8 @@ saying what that meant for other cells. It means two things.
 - **Then the offset does not fix the leak.** The leak is only what section 1 of 651 says: our Planck length in the bulk's
   lengths. That identity stands whatever the walls do.
 
-So 7.40 needs this law, which is your law of observation (630) made exact:
+So 7.40 needs this law. The words are mine, chosen to keep 7.40; at 630 you said of another finding that it "sounds like
+a law of observation":
 
 > In every universe, everything that is uniform on a wall, an edge or a crossing, whatever makes it, balances the pull.
 > The dark energy is what is left: the part of gravity's own energy that grows with the logarithm of ℓ over the walls'

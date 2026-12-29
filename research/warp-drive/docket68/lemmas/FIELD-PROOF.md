@@ -29,7 +29,8 @@ Labels: proved; computed (exact); computed (numerical, with its error); READ; es
   B6' (201).
 - **H2.** The hole is far thinner than ℓ: its neighbourhood is the round five-dimensional hole, f = 1 − r_h²/r², and
   our plane's own bend (1/ℓ) is left out. *Standing:* a range, stated: r_h/ℓ ≪ 1. A body's is 3 × 10⁻¹¹.
-- **H3.** The same bulk on both sides of our plane. *Standing:* **M's 684 and 694; by 705 (2) "still to derive"**.
+- **H3.** The same bulk on both sides of our plane. *Standing:* **the board's reading of M's 684 and 694; by 705 (2)
+  "still to derive"**.
 - **H4.** Our plane is the wall of the heavy field: one field, one wave in its law, V = (F²M²/2) cos²u. *Standing:* M's
   660 (and 659).
 - **H5.** Maxwell's theory with light's strength D depending on depth, and Dirac's step of magnetic charge, h/e.

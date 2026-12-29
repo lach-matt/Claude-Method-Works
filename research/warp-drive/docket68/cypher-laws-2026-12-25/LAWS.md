@@ -92,22 +92,22 @@ bring it. How it was made and what it says is in `../CYPHER-LAWS-744.md`.
 | | condition | how it stands |
 |---|---|---|
 | C01 | Gravity in the bulk obeys Einstein's law exactly, near a mouth too. | follows from a ruling (328), if the law is local (C03) |
-| C02 | Every front, gravity's own too, keeps to one light cone, in the bulk as well. | holds by ruling (328) |
+| C02 | Every front, gravity's own too, keeps to one light cone, in the bulk as well. | holds by ruling (328); since 755 for the README only |
 | C03 | The bulk's law of gravity is local, of second order, and loses nothing. | not known |
 | C04 | The bulk of eight has our plane and three more walls that cross at our place. | holds by ruling (638) |
 | C05 | A mouth is so much smaller than the bulk's bend length that the bend can be left out beside it. | holds, shown |
-| C06 | The space round our mouth is empty: nothing of its own stands there. | holds by ruling (130) |
+| C06 | The space round our mouth is empty: nothing of its own stands there. | holds by ruling as we read it (130; kept at 746) |
 | C07 | The space round position n's mouth is empty. | not known |
 | C08 | Our mouth stands still: it doesn't spin, and it keeps its shape. | holds, shown |
 | C09 | Position n's mouth stands still. | not known |
 | C10 | Our mouth has the full pull of an empty hole. | holds, shown |
 | C11 | Position n's mouth has the full pull of an empty hole. | holds, shown |
 | C12 | Between the two mouths lies an inside, where things are trapped or can wait. | holds by ruling (273, 432 (2)) |
-| C13 | The narrowest place on the way is as wide as the mouths. | holds by ruling (131, 162, 741) |
+| C13 | The narrowest place on the way is as wide as the mouths. | holds by ruling as we read it (131, 162, 741; kept at 746) |
 | C14 | Light that goes in at our mouth comes out at position n. | holds by ruling (273, 276) |
 | C15 | Nothing comes back from position n to us through the corridor. | holds by ruling (276) |
 | C16 | Light that goes through meets no energy below nought anywhere on the way. | false in our model |
-| C17 | Added up along each light ray that goes through, energy isn't below nought. | holds by ruling (183) |
+| C17 | Added up along each light ray that goes through, energy isn't below nought. | holds by ruling as we read it (183; kept at 746); false for a ray through the bounce (726) |
 | C18 | Every kind of matter and field we know has nought or more energy as light meets it, at every point. | holds, shown |
 | C19 | Something at the throat bends light outward for as long as light goes through. | asked for, nothing known gives it |
 | C20 | The mouth and the throat keep one size while the README goes through. | holds by ruling (162) |
@@ -115,17 +115,17 @@ bring it. How it was made and what it says is in `../CYPHER-LAWS-744.md`.
 | C22 | The README's energy stays in our universe. | holds by ruling (336) |
 | C23 | Position n's side has a pull of its own before the opening, at least as much as the light that comes out carries. | asked for, nothing known gives it |
 | C24 | Position n pays, out of its own energy, for the light that comes out there. | holds, shown |
-| C25 | The whole energy E of position n's mouth goes, at its closing, into building the copy. | holds by ruling (110, 111) |
+| C25 | The whole energy E of position n's mouth goes, at its closing, into building the copy. | holds by ruling as we read it (110, 111; kept at 746) |
 | C26 | The README goes as light, and nothing with rest mass crosses. | holds by ruling (386, 491, 680) |
-| C27 | The light that carries the README has in all just the README's energy E. | holds by ruling (133) |
+| C27 | The light that carries the README has in all just the README's energy E. | holds by ruling as we read it (133; kept at 746) |
 | C28 | The README needs a whole write to go in: 4e25 clocks or more. | holds, shown |
 | C29 | Position n's mouth stays white until the README is out. | asked for, nothing known gives it |
 | C30 | Nothing at all falls in on position n's white mouth while the README comes out. | not known |
 | C31 | The inside's own shape obeys quantum mechanics even where it is bent tightest, and loses nothing. | not known |
 | C32 | Time inside goes by a constant of gravity's law that is itself a quantum thing. | not known |
 | C33 | The inside holds no light and no other field that counts. | false in our model |
-| C34 | The whole inside goes over as one, and not patch by patch. | holds by ruling (163, 724) |
-| C35 | The inside's state looks the same run backwards. | holds by ruling (273 (a)) |
+| C34 | The whole inside goes over as one, and not patch by patch. | holds by ruling (724); 163 was said of the hold (960) |
+| C35 | The inside's state looks the same run backwards. | holds by ruling as we read it (273); the mirror is our own |
 | C36 | The narrow place inside is round. | not known |
 | C37 | No more than 1 part in 400 million of the README's light turns to one side over the other. | not known |
 | C38 | Nowhere on the corridor is there a surface past which the start no longer settles what happens. | holds by ruling (471, 484) |
@@ -156,7 +156,7 @@ bring it. How it was made and what it says is in `../CYPHER-LAWS-744.md`.
 | C63 | Before the opening no way through space joins us to position n, only sharing. | holds by ruling (282, 686, 689) |
 | C64 | Something cuts the bulk on a whole sphere of the README's size, on both sides, and joins the two cuts, all at once. | asked for, nothing known gives it |
 | C65 | The cut leaves a small closed piece of space, gone in half a clock if it is empty. | holds, shown |
-| C66 | The bulk is filled with magnetic charge, and light's strength follows the heavy field across our plane. | holds by ruling (675, 676) |
+| C66 | The bulk is filled with magnetic charge, and light's strength follows the heavy field across our plane. | holds by ruling (676); how light fades is our own pick (675) |
 | C67 | Light and electric charge are kept on our plane. | holds by ruling (676) |
 | C68 | Our mouth carries more magnetic charges than a least number. | not known |
 | C69 | Our mouth stays on our plane from the opening to its end. | not known |
@@ -170,7 +170,7 @@ bring it. How it was made and what it says is in `../CYPHER-LAWS-744.md`.
 | C77 | Our plane's push balances the bulk's pull, all but the dark energy. | holds, shown |
 | C78 | A mouth has room for just as many bits as a quarter of its area counts. | holds, shown |
 | C79 | The mouths are just as large as the README's bits need. | holds by ruling (131) |
-| C80 | What stands at our mouth weighs exactly the README's energy E. | holds by ruling (133) |
+| C80 | What stands at our mouth weighs exactly the README's energy E. | holds by ruling as we read it (133) |
 | C81 | No density below nought stands round our mouth. | not known |
 | C82 | Our mouth is round. | holds, shown |
 | C83 | What holds the mouth presses evenly along it, and clocks run alike all over it. | not known |

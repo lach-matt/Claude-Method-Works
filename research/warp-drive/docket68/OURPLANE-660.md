@@ -29,8 +29,8 @@ Three things live in the bulk:
 | At rest it is | the shape of space | zero everywhere | one full turn across our plane |
 | What it gives us | our gravity, by the first leak, 1/ℓ | the dark energy, by the second leak, 2.58 | our plane, its push, and a hold on matter |
 
-**How the two fields fit together (exact).** The separate field feels the heavy one. With u the heavy field's angle, the
-separate field's mass² is
+**How the two fields fit together (exact, for the plainest tie between them, which I chose at 658).** The separate field
+feels the heavy one. With u the heavy field's angle, the separate field's mass² is
 
 m² = (2.58/ℓt) cos²u − (2.73/ℓ²) sin²u.
 

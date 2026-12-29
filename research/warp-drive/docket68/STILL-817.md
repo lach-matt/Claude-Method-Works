@@ -20,7 +20,7 @@ proof.* What holds the shape can be movement in two other ways: a turn across th
    today is 5e-72; 1e-63 of our plane's push (S18). *"Entirely" (817) hangs on the two other ways; no sum shows yet that
    walls or constant are.*
 2. **Movement gives sizes, not the match.** The parts that hold our place cancel to 8e-72; 2e-63 of our plane's push.
-   That they do is M's law of 630 and 653, and doesn't follow from 817.
+   That they do is the balance of 653 (the board's words, M's yes, no proof), and doesn't follow from 817.
 3. **685's rule, "the total is nought", doesn't give 814 by itself, in one arrangement** (exact, S13). It fixes Planck
    length × Planck time and leaves their ratio free. A bulk with a hole keeps it and has unlike beats.
 4. **No flat bulk with anything moving in it is at rest** (exact, S5): its sky grows or shrinks.

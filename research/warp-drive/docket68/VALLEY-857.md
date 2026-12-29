@@ -12,17 +12,17 @@ lowest every way. *Face*: where a hole's clocks stop. *c*: the README's hole's r
 
 **The answer** *(Y2: rewritten after the check)*. *A universe on the summit; potential universes on all that lies
 between; and on the floor of a valley, if there is one, a hole, or the bulk's own end.* Beside a universe like ours
-there mostly is no valley. With M's one constant and nothing below nought the sign of the offset decides (exact). A sky
-that grows, as ours does, ends its depth at a foot: M's edge, nothing (852). *[959: by our sky's own moment. It is the
-edge of what can ever reach us, and no end of the bulk; by a straight moment there is none (`CHECK-SHAPE-959.md`, 1).]*
-A flat one has a slope without end. Only skies that fall back have a valley of themselves, with another universe's hill
-behind it. **Between skies that don't fall back a floor owes something below nought if clocks run there and nothing
-closes there** (exact; `DIMS-767.md`, proof A). **It is free in two shapes *[953, 956: and in a third, hidden ways that
-close like a ball; by 959 ours don't]*: a hole's face, where the clocks close, and a cap, where a hidden size closes and
-the bulk itself ends** (`LEAK-767.md`; M's "lack of a place", 769). With a face the skies on both sides have to move
-(exact). So it is for a warm hole of the bulk, if it was there from the start (730). **M's one hole isn't one of
-these:** it makes a low place, as any weight does, but both planes lie on the same side of its face. Shut, it owes
-nothing; its own lines hold it in the middle, not the depth; and to open it is the bill we know.
+there mostly is no valley. With one constant for the whole bulk and nothing below nought the sign of the offset decides
+(exact). A sky that grows, as ours does, ends its depth at a foot: M's edge, nothing (852). *[959: by our sky's own
+moment. It is the edge of what can ever reach us, and no end of the bulk; by a straight moment there is none
+(`CHECK-SHAPE-959.md`, 1).]* A flat one has a slope without end. Only skies that fall back have a valley of themselves,
+with another universe's hill behind it. **Between skies that don't fall back a floor owes something below nought if
+clocks run there and nothing closes there** (exact; `DIMS-767.md`, proof A). **It is free in two shapes *[953, 956: and
+in a third, hidden ways that close like a ball; by 959 ours don't]*: a hole's face, where the clocks close, and a cap,
+where a hidden size closes and the bulk itself ends** (`LEAK-767.md`; M's "lack of a place", 769). With a face the skies
+on both sides have to move (exact). So it is for a warm hole of the bulk, if it was there from the start (730). **M's
+one hole isn't one of these:** it makes a low place, as any weight does, but both planes lie on the same side of its
+face. Shut, it owes nothing; its own lines hold it in the middle, not the depth; and to open it is the bill we know.
 ## 0. What goes against it, first
 1. **Without a hole, or an end of the bulk there (Y2), there is no valley beside us.** Our sky grows, so our depth ends,
    all round (exact). Between us and a like neighbour near by lies a *dome*, 5e-88 to 2e-86; 3e-85 to 1e-83 high (v2,
@@ -46,7 +46,8 @@ nothing; its own lines hold it in the middle, not the depth; and to open it is t
 
 - **The first three are one number, so they always agree in a cold bulk** (exact, v9). *The fourth agrees only for a
   plane that pushes too much.* One that fits finds the depth level, one that pushes too little climbs to the top (exact,
-  v9; READ `DEPTH-823.md`). *With M's one constant every loose plane pushes too much, and sinks* (exact, flat skies).
+  v9; READ `DEPTH-823.md`). *With one constant for the whole bulk every loose plane pushes too much, and sinks* (exact,
+  flat skies).
 - **Where they part:** at a *warm* face clocks stop and loose things fall in, but gravity's wave piles up without end
   (exact, v12); held by nobody, it falls in. And for gravity's own wave the plane is a *pit* between two hills (v15).
 - **What makes them** (exact, v5): the clocks can have a top only where something pushes, a plane or an offset above
@@ -159,13 +160,12 @@ nothing; its own lines hold it in the middle, not the depth; and to open it is t
 | 851, 852 | "potential place for a universe."; "nothing/nonexistence" | slopes, floors; the foot of a sky that grows |
 | 856 | "no, wherever chance is best." | one top to an arrangement; many in the whole (5) |
 ## 8. Does it help the trip?
-**Against, first.** Nothing here brings the planes near: the strip is level, and gravity's own unrest tips them on to one
-another (READ). Nothing holds the hole sideways. For a loose plane the nearest free low place is the foot, away from us.
-And no valley pays the bill; it would add to it.
-**For.** (1) *Shut, the hole owes nothing, through the whole write.* The bill falls due only when the face opens, for the
-instant of 832. (2) *(Y2) Tried: a layer below nought midway.* It doesn't hold the hole in
-the middle (exact at first order), saves no lines, and lies under all our sky. It would let a second full plane stand
-near us with M's one constant, but at any distance.
+**Against, first.** Nothing here brings the planes near: the strip is level, and gravity's own unrest tips them on to
+one another (READ). Nothing holds the hole sideways. For a loose plane the nearest free low place is the foot, away from
+us. And no valley pays the bill; it would add to it. **For.** (1) *Shut, the hole owes nothing, through the whole
+write.* The bill falls due only when the face opens, for the instant of 832. (2) *(Y2) Tried: a layer below nought
+midway.* It doesn't hold the hole in the middle (exact at first order), saves no lines, and lies under all our sky. It
+would let a second full plane stand near us with one constant for the whole bulk, but at any distance.
 ## 9. The board's first look, and how sure
 - *1:* **right** for skies that grow or are flat, and a cold bulk; a warm one has its own hole there. *2:* "−3 of the
   bend's change" and falling skies **exact;** "or fields" **no;** left out: the face. *3:* **wrong for a level strip**;

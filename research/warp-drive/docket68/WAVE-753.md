@@ -38,7 +38,8 @@ record calls the same thing its push, for what it does to space beside it.
      never ends. Pulses don't, `CROSSING-757.md`.)*
    - In the wall directions Einstein's equations are near their limit. The bulk is bent there almost as tightly as its
      smallest length allows. By the plainest count the first quantum term is between a sixtieth and about all of the law
-     itself. With the factor that such terms usually carry it is a few thousandths at most (recalled). *[961: by gravity's own number 0.3 to 18 in 100, as 823 has it.]*
+     itself. With the factor that such terms usually carry it is a few thousandths at most (recalled). *[961: by
+     gravity's own number 0.3 to 18 in 100, as 823 has it.]*
 6. **What "primordial" names is yours to say.** At 649 you gave the word to the separate field. At 587, at 656 and now it
    is gravity (section 2).
 
@@ -64,9 +65,9 @@ else:
 
 The left side is what a wave equation has. Q holds first slopes only: it is the wave acting on itself. It needs
 coordinates that are waves too, and these can always be chosen, for a while.
-- **All 36 parts run on the same light cone.** That is your 328 and row B8, read straight off the equation.
-  *[Item 755 (`LAW-SUMS-755.md`): M narrows 328 to the README. Einstein's law keeps gravity's waves on the cone all
-  the same; 328 no longer asks it.]*
+- **All 36 parts run on the same light cone.** It comes with Einstein's law, which is put in here. It is no second
+  ground for your 328 or row B8. *[Item 755 (`LAW-SUMS-755.md`): M narrows 328 to the README. Einstein's law keeps
+  gravity's waves on the cone all the same; 328 no longer asks it.]*
 - **8 of the 36 equations aren't waves.** They are rules that the start has to obey, and the others then keep them. What
   is free to run is 20 kinds of wave.
 

@@ -12,16 +12,17 @@ universe's ℓ holds. k: κ times a grain.
 hidden ways. Just one kind is that narrow, the one whose four sheets push alike, and it has the strongest gravity there
 can be** (exact, Lean; 638's shape, flat skies). *That is the pixel: 2.0 to 4.0 grains, whatever our own ℓ is.* Ours
 holds N = 1.7e16 to 6.9e16; at most 1.1e19 to 4.4e19 of them. **The repair:** N isn't quite how many times weaker a
-universe's gravity is; under M's one pull that is 0.65 of N. *Up the ruler ℓ grows as N, the Planck length shrinks as
-one over its root; they are nearest at the pixel's end.* **It gives the ruler and not our mark on it.** Is the smallest
-the likeliest? Gravity's own quantum is found thickest there, but that is no chance of a universe (852, 0.1) *(Q2)*; by
-print's best known rule it's the other end. **New: M's "essentially a quibit" for a pixel (606), dead for our own ℓ, may
-hold for this one.** *[950: for walls that reach 1.4 grains; at 5.6 the pixel has 3,500 bits.]* Anything a grain or two
-wide holds just a few bits, so it's no surprise; taken as a law it would fix the bulk's pull *(Q2)*.
+universe's gravity is; under one pull for all (the board's reading of 641) that is 0.65 of N. *Up the ruler ℓ grows as
+N, the Planck length shrinks as one over its root; they are nearest at the pixel's end.* **It gives the ruler and not
+our mark on it.** Is the smallest the likeliest? Gravity's own quantum is found thickest there, but that is no chance of
+a universe (852, 0.1) *(Q2)*; by print's best known rule it's the other end. **New: M's "essentially a quibit" for a
+pixel (606), dead for our own ℓ, may hold for this one.** *[950: for walls that reach 1.4 grains; at 5.6 the pixel has
+3,500 bits.]* Anything a grain or two wide holds just a few bits, so it's no surprise; taken as a law it would fix the
+bulk's pull *(Q2)*.
 ## 0. What goes against it, strongest first
 1. **With one pull and like walls for all, every universe has the same ℓ** (exact, Lean `one_ell`). For ℓ to differ, the
-   walls have to differ (one pull, M's 641) or the pull has to step (729). *Only the first gives a pixel.* By 729's law
-   the narrowest is a ninth of ours, or at the most 1/44,000 (READ, `LAW-729.md`, 4).
+   walls have to differ (one pull, the board's reading of 641) or the pull has to step (729). *Only the first gives a
+   pixel.* By 729's law the narrowest is a ninth of ours, or at the most 1/44,000 (READ, `LAW-729.md`, 4).
 2. **The ruler doesn't run over the map's 81 places.** By its own metre ℓ is alike at every depth of one bulk (exact;
    READ, `FELT-912.md`, 4). N sorts arrangements, not depths.
 3. **"Probable" isn't settled:** six counts, four verdicts (section 2).

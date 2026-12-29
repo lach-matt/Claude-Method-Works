@@ -14,11 +14,12 @@ for ever** where push and pull fit to the last digit, or where the push is a hai
 universe or could be one (851), with or without atoms, stars or our README (872). By 856 a universe is where the chance
 is best: for gravity's chance here, if our plane is a top.
 ## 0. What goes against it, first
-1. **Jumps lean the other way** (computed): with M's one constant and a wall light enough, the weaker go first. No such
-   wall is known.
-2. **Gravity alone tells no life** (exact). Twice ours lasts 4e-18; 6e-14 s with our push, for ever with one that fits. M
-   said so at 846. Nothing we know makes a push fit from the start; M's light field (665) would bring ours there in the
-   end. *And weaker by depth isn't longer:* as many beats as we have (exact, `EDGES-845.md`, 0.3).
+1. **Jumps lean the other way** (computed): for flat skies, with one constant and a wall light enough, the weaker go
+   first. No such wall is known.
+2. **Gravity alone tells no life** (exact). Twice ours lasts 4e-18; 6e-14 s with our push, for ever with one that fits.
+   M said so at 846. Nothing we know makes a push fit from the start; the law chosen at 665 for M's light field would
+   bring ours there in the end. *And weaker by depth isn't longer:* as many beats as we have (exact, `EDGES-845.md`,
+   0.3).
 3. **That we have a top of our own isn't shown.** It takes two sides that both fall away. That ours are alike is still to
    be derived (705).
 4. **The chance drawn is gravity's, not a universe's.** The plane makes the top, so the top can't tell where planes are.
@@ -92,15 +93,16 @@ words.
 | magnetism's filling | our age/√(1 + x) | stands | x over 0 falls in, under 0 no end |
 | how much less the walls push | by the gravity that comes in | stands | falls in |
 
-- **The jumps, as a switch, with their true direction** (computed, `CHECK-EDGES-845.md`, k7: M's one constant, a wall at
-  half our least): the exponent is 0.81 of ours at half our gravity, 1.5 at 1.5, 4 at twice, and from 2.4 times on there
-  is no jump. *So jumps don't carry M's map; the fit does.*
-- **Edge 1, existence ends** (exact law for four sheets at right angles; *a* is READ): g = 1.1e16 to 4.5e16; 7e18 to
-  2.8e19, G = (15/32) G8 κ⁴. A universe there is 2 to 4 grains wide. Push far off: gone in some 10 to 70 beats. If it
-  fits, how long isn't known, and under ten grains gravity's own unrest moves the fit far more than a hair (READ).
+- **The jumps, as a switch, with their true direction** (computed, `CHECK-EDGES-845.md`, k7: one constant for the whole
+  bulk, a wall at half our least): the exponent is 0.81 of ours at half our gravity, 1.5 at 1.5, 4 at twice, and from
+  2.4 times on there is no jump. *So jumps don't carry M's map; the fit does.*
+- **Edge 1, existence ends** (exact law for four sheets at right angles; *a* is our own choice): g = 1.1e16 to 4.5e16;
+  7e18 to 2.8e19, G = (15/32) G8 κ⁴. A universe there is 2 to 4 grains wide. Push far off: gone in some 10 to 70 beats.
+  If it fits, how long isn't known, and under ten grains gravity's own unrest moves the fit far more than a hair (READ).
 - **Edge 2, for ever.** *Standing still* is a line: push equal to pull, no wall lighter than the least, gravity its own
   or leaning on one that stands for ever (exact). *Thinning out*: any push over the fit, unless the published jump comes
-  first, for us within 10^(1e122) (recalled). By M's light field (665) we run on to the line by ourselves (computed).
+  first, for us within 10^(1e122) (recalled). By the law chosen at 665, whose floor is put at the fit, we run on to the
+  line by ourselves.
 - **The weak edge, gravity nought:** never reached; for each weak one there is a weaker (exact). *Stars* (estimate): g
   from 1e-5 to 120. **The stable region in one line** (847): t over 0, a push at the fit or a hair over, and no light
   wall.

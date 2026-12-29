@@ -73,10 +73,10 @@ none at all round an empty hole.
 
 **The lines, looked at closely.**
 - *Magnetic lines on our plane.* **A correction to 748:** it gave 3.4 × 10¹³ whole charges, and that took our plane as
-  stiff. By the law of 676 (`lemmas/FIELD-PROOF.md`, P3) the lines are weakened near the mouth, and it takes 1.4 × 10¹⁷
-  or 3.6 × 10¹⁸ (computed). That law itself gives out long before such a field (estimate), so the count is loose. Every
-  way we count them it is far more than the 15,800 we have. And by the same law those lines weigh 2 × 10⁴ or 6 × 10⁵ E
-  outside the mouth (computed).
+  stiff. By the law we took with 676 (light fades as cos², our "suppose" of 675; `lemmas/FIELD-PROOF.md`, H6 and P3) the
+  lines are weakened near the mouth, and it takes 1.4 × 10¹⁷ or 3.6 × 10¹⁸ (computed). That law itself gives out long
+  before such a field (estimate), so the count is loose. Every way we count them it is far more than the 15,800 of our
+  own count. And by the same law those lines weigh 2 × 10⁴ or 6 × 10⁵ E outside the mouth (computed).
 - *Strings in your bulk of 676.* They are electric, not magnetic, and their tension is now worked out (exact on the
   record's laws): 4 × 10¹⁷ or 3 × 10¹³ newtons for each charge. As they stand they are a fog and no threads, they don't
   fit in the mouth, and they snap unless there is charged matter in the bulk heavier than 3,500 or 27 TeV (estimate).

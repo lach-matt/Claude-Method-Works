@@ -150,7 +150,7 @@ sign, and nothing in the record chooses.
   (own gravity) × 3e-18 to 1e-17; 4e-21 to 2e-20 a grain. Beside it one yes or no: *can anything be here,* no at the foot
   and past κ. **Print no chance of a universe.**
 *(C2)* **This is no chance that a corridor finds a position n.** And every row takes a constant that steps at the sheet;
-with M's one constant there is no push, no cost and no sheet.
+with one constant for the whole bulk there is no push, no cost and no sheet.
 ## 8. Two readings of "chance" (candidate 6)
 - **(A) "It is found there, out of all."** Needs a total. Gravity's quantum has one, of itself. For universes there is
   none: e^(+S) adds up to no number if one fits, and endlessly many can't share evenly (READ `EDGE-806.md`, 4). *That is

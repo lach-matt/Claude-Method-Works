@@ -4181,8 +4181,9 @@ def page(src, out_dir):
         "program has checked two things: with everything there, your trip gets from its start to its end; and there is "
         "no short cut. Everything means twenty-three things that nobody has yet, and two amounts that nobody has "
         "measured. One thing goes against us at the largest reach of the bulk. You have said what keeps the edge open: "
-        "the corridor itself. The one law we have found that would do it is far too weak there. At the smallest reach "
-        "it may just do. So a better law is still owed, and that is ours to find.",
+        "the corridor itself. The one law we have found that would do it is far too weak there. At a reach of up to "
+        "two millionths of a "
+        "millimetre it may just do. So a better law is still owed, and that is ours to find.",
         "",
         not differ and src.hangs and len(must) == 23 and len(amounts) == 2 and any(s.get("test") for s in src.steps),
     )

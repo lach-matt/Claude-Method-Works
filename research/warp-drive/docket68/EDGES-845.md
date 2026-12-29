@@ -1,37 +1,38 @@
 # The bulk's map out to its two edges: every universe it can hold, its axes, and in what way it is stable (845 to 851)
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
-the bulk, it means one arrangement held fixed for the sum.]*
-*[A helper's page, 2026-12-28. Second reader: `CHECK-EDGES-845.md`; its corrections are worked in and marked E2.]*
-Script: `lemmas/edges_845.py` (e1 to e20, own code, 21 broken copies, all caught, 2 s). Tables: `EDGES-845.tsv` (a
-column for each axis), `EDGES-845-STABLE.tsv`. Pairs: smallest; largest ℓ. 441, 484, 746 hold; no sum goes past the
-bulk's face. **Kept:** M's one constant and one gravity. **Words.** *g*: a universe's gravity over ours. *Bend*: how
-fast the depth factor falls off a sheet; one over it is the sheet's *reach* (ℓ our plane's, *a* a wall's: 1.5 to 6 l5,
-READ 638). *Fit*: the push that a plane needs to keep its sky flat. *Beat*: Planck's time, one for all (814). *Grain*:
-the bulk's least length, l8. κ²: M's one constant, 1/ℓ² + 3/a². *n*: how many of its own Planck lengths a universe's
-reach holds; ours 4e25; 7e29. *t*: the lightest wall over 729's least.
+the bulk, it means one arrangement held fixed for the sum.]* *[A helper's page, 2026-12-28. Second reader:
+`CHECK-EDGES-845.md`; its corrections are worked in and marked E2.]* Script: `lemmas/edges_845.py` (e1 to e20, own code,
+21 broken copies, all caught, 2 s). Tables: `EDGES-845.tsv` (a column for each axis), `EDGES-845-STABLE.tsv`. Pairs:
+smallest; largest ℓ. 441, 484, 746 hold; no sum goes past the bulk's face. **Kept:** one constant for the whole bulk
+(the board's reading of 641) and one gravity. **Words.** *g*: a universe's gravity over ours. *Bend*: how fast the depth
+factor falls off a sheet; one over it is the sheet's *reach* (ℓ our plane's, *a* a wall's: 1.5 to 6 l5, both ends our
+own choice, 637). *Fit*: the push that a plane needs to keep its sky flat. *Beat*: Planck's time, one for all (814).
+*Grain*: the bulk's least length, l8. κ²: one constant for the whole bulk (the board's reading of 641), 1/ℓ² + 3/a².
+*n*: how many of its own Planck lengths a universe's reach holds; ours 4e25; 7e29. *t*: the lightest wall over 729's
+least.
 
 **The answer** *(E2: rewritten)*. *M's map holds, and the fit carries it.* A push that misses by a like part ends a
 universe in a time that goes as 1/g; with our own push every stronger one falls in at once and no weaker one does.
-*Jumps don't carry it:* with M's one constant they lean the other way, if there is a light wall at all. They run M's way
-only where each universe drops to a like multiple (1/g³ to 1/g⁸), or the constant steps (729, 1/g⁴). **The strong
-edge:** existence ends because the bulk has no more gravity to give. A universe there whose push is far off is gone in
-some 10 to 70 beats. One whose push fits would stand, but it is 2 to 4 grains wide, and there our laws end: how long it
-lasts isn't known. **The weak edge:** gravity nought, never reached. **But gravity is only one axis.** Whether a
-universe lasts at all hangs first on how well its push fits, and *to stand still for ever* is a line, no area: push
-equal to bend, to the last digit. *(E2)* To thin out without end: all pushes over the fit, we among them, unless print's
-jump comes first, by 10^(1e122). **Yes, there are more axes (847).** *How alike a plane's two sides are* makes the
-stable place long, *the lightest wall* bars them for flat skies *(E2)*. **What makes it wide is weak gravity itself:**
-the band of pushes that last widens as 1/g², a wedge, thin at the strong end, open at the weak one. *We are stable in
-some ways only (848):* in shape, in most of our matter, in our own gravity *if* our two sides are alike *(705, E2)*; not
-in our sky, and nobody has explained why our push fits.
+*Jumps don't carry it:* with one constant for the whole bulk they lean the other way, if there is a light wall at all.
+They run M's way only where each universe drops to a like multiple (1/g³ to 1/g⁸), or the constant steps (729, 1/g⁴).
+**The strong edge:** existence ends because the bulk has no more gravity to give. A universe there whose push is far off
+is gone in some 10 to 70 beats. One whose push fits would stand, but it is 2 to 4 grains wide, and there our laws end:
+how long it lasts isn't known. **The weak edge:** gravity nought, never reached. **But gravity is only one axis.**
+Whether a universe lasts at all hangs first on how well its push fits, and *to stand still for ever* is a line, no area:
+push equal to bend, to the last digit. *(E2)* To thin out without end: all pushes over the fit, we among them, unless
+print's jump comes first, by 10^(1e122). **Yes, there are more axes (847).** *How alike a plane's two sides are* makes
+the stable place long, *the lightest wall* bars them for flat skies *(E2)*. **What makes it wide is weak gravity
+itself:** the band of pushes that last widens as 1/g², a wedge, thin at the strong end, open at the weak one. *We are
+stable in some ways only (848):* in shape, in most of our matter, in our own gravity *if* our two sides are alike *(705,
+E2)*; not in our sky, and nobody has explained why our push fits.
 ## 0. What goes against it, first
 1. **Jumps run from weaker to stronger** (exact for flat skies, thin walls; READ 729, FLUX). So the weak wait longer, but
    they are the ones that go. *For skies that grow both ways are open; the odds lean to the weaker (computed, e7).*
 2. **Gravity alone tells no life.** Twice ours lasts 4e-18; 6e-14 s with our push, for ever with one that fits.
 3. **Weaker by depth isn't longer** (exact, e8): every depth of one bulk has as many beats as we have. By their own
    seconds, half our gravity has 0.71 of ours.
-4. **With walls that step (M's one constant) the gain runs out** (computed, e5): below our gravity the exponent stays at
-   8 to 1e4, not 1e49, for a wall at half the least with 10 to 100 steps. So for us too (FLUX).
+4. **With walls that step (one constant for the whole bulk) the gain runs out** (computed, e5): below our gravity the
+   exponent stays at 8 to 1e4, not 1e49, for a wall at half the least with 10 to 100 steps. So for us too (FLUX).
 5. **The deepest universe is among the strongest,** 0.77 of the top, and has nothing to jump to: against "stronger,
    shorter" it stands for ever by this rule. It is only 2.3 to 18 of its own Planck lengths wide.
 6. *If light goes along with gravity (729), stars burn shorter in weaker universes* (estimate). Einstein's law is at its
@@ -76,7 +77,7 @@ in our sky, and nobody has explained why our push fits.
 |---|---|---|---|
 | a jump to a like multiple, walls kept (exact) | exponent 1/g³ | 8 times | 1,000 times |
 | a jump by one wall, whole steps, ours ten (computed) | exponent some 1/g⁴ | 13 *(E2)* | 2,500 |
-| **M's constant, walls that step** *(E2, computed)* | rises with g, or none | 0.8 | – |
+| **one constant, walls that step** *(E2, computed)* | rises with g, or none | 0.8 | – |
 | the push off by a like part; a like energy left over per m³ (exact) | 1/g; 1/√g | 2; 1.4 | 10; 3.2 |
 | M's light field at a like angle (665; exact on it) | 1/g^(5/2) | 5.7 | 316 |
 | the depth (exact) | as many beats | 1 | 1 |
@@ -88,8 +89,9 @@ in our sky, and nobody has explained why our push fits.
 - **A sky that flies apart for ever goes on for ever, but ever less happens in it.** It has no last moment (exact). What
   isn't bound passes its edge; the last stars go after some 1e14/g years (recalled). Print still lets it jump, ours
   within 10^(1e122) (recalled).
-- **Our own sky, by the record's law (665), doesn't do that:** the light field comes to rest where the push fits exactly
-  (computed, from three starts). *Then we run on to the for-ever line by ourselves,* for as long as 665 holds.
+- **Our own sky, by the law we chose at 665, doesn't do that; its floor is put at the fit:** the light field comes to
+  rest where the push fits exactly (computed, from three starts). *Then we run on to the for-ever line by ourselves,*
+  for as long as 665 holds.
 - *If nothing jumps, nothing ends a weak universe:* it runs out of things that happen, not of time.
 ## 4. The strong end
 - **The most** (exact, any walls): gravity is 15/2 G8 times the product of the four sheets' bends, and their squares add
@@ -136,12 +138,12 @@ most: `CHECK-FELT-912.md`, 1.)*
 | **the strongest** | 1e16 to 4e16; 7e18 to 3e19 | not known *(E2)*; 9 to 71 beats if its push is far off | the fit | g exact |
 
 **(b) Light's strength** (gravity ours). *The universe's life: the same all along* (exact). What changes is its matter:
-all of 360 elements last at 0.2, 240 at 0.305, 120 at 0.65, 90 at ours (READ 691, 800); carbon goes at some 12 times
-(estimate, 75 over light's strength). A star burns as light² over gravity (recalled). Print's bar: g under 120 times
-light's strength (READ). **(c) Magnetism** (a filling, x of the depth's own part). At x = −1, −0.75, 0, 3, 99 gravity,
-and the push that then fits, is 0, 0.5, 1, 2, 10 times ours, and a jump's exponent endless, 8, 1, 1/8, 1/1,000 times. If
-the push stays ours, the first two fly apart and the last two fall in, in 4e-18; 6e-14 and 7e-19; 1e-14 s. One that binds
-also moves the strong edge out. *The record has no figure for its size.*
+all of 360 elements last at 0.2, 240 at 0.305 (as firm as lead, our own rule, no shells), 120 at 0.65, 90 at ours (READ
+691, 800); carbon goes at some 12 times (estimate, 75 over light's strength). A star burns as light² over gravity
+(recalled). Print's bar: g under 120 times light's strength (READ). **(c) Magnetism** (a filling, x of the depth's own
+part). At x = −1, −0.75, 0, 3, 99 gravity, and the push that then fits, is 0, 0.5, 1, 2, 10 times ours, and a jump's
+exponent endless, 8, 1, 1/8, 1/1,000 times. If the push stays ours, the first two fly apart and the last two fall in, in
+4e-18; 6e-14 and 7e-19; 1e-14 s. One that binds also moves the strong edge out. *The record has no figure for its size.*
 ## 7. The chart read as the map (851): in each of 815's 81 regions a universe is or could be, where four sheets cross
 | held by (how many) | it still asks for | its gravity | life if the push fits; else it has left its place in *(E2)* | known there |
 |---|---|---|---|---|

@@ -12,9 +12,10 @@ in any of the four tables. (Q2) But there it couldn't: no row left had a charge 
 finds them, and names one uncharged bearer of the count, the neutrino's other hand (`CHECK-MISSING-882.md`, 1, 2). Its
 word on places is worth nothing, for any or against any.* The reason is exact: it fills holes between things already
 seen, and never asks for a value that nobody has seen. **Plain bookkeeping does find them:** charge must come to nought
-here, so 5.3 units of it below nought are missing, on our own sheet. *Of the count the same books say:* −0.7 units are
-missing from what we see, and they name no place. If its light keeps to our sheet, the half is at home, in one or more
-of five places, and c(n) isn't it. If it runs in the bulk, ten places are open: c(n) is among them, and so is home.
+here, so 5.3 units of it below nought are missing, on our own sheet. *Of the count the same books say, if the start had
+none:* −0.7 units are missing from what we see, and they name no place. If its light keeps to our sheet, the half is at
+home, in one or more of five places, and c(n) isn't it. If it runs in the bulk, ten places are open: c(n) is among them,
+and so is home.
 ## 0. What goes against it, first
 1. **(Q2) In these tables the known case can't pass** (exact). Electrons hidden: no language asks for them, in any
    turning of the scales. Protons hidden: the same. Neutrons: four languages of five, in one table of four, and only

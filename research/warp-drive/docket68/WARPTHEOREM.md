@@ -53,8 +53,9 @@ far apart the planes are and how many lines hold it count too. The words are M's
     2026: m_H 125.13, m_t 172.60, m_W 80.362 GeV, α_s 0.1180; its band 0.017 to 14 nm across α_s's 1σ, 0.035 to 8.8 nm
     across m_t's). It no longer holds: our plane's own thickness ends that sum 4.5 to 5.2 powers of ten before it gets
     there (`CHECK-ELL-A-890.md`, 2). Nothing measured gives a lower end (`ELL-JOINT-890.md`). The figures at ℓ_H below,
-    and everywhere in the record, are those of one example. The theorem's own least ℓ is 22.4 l_P = 3.6e-34 m (M1); a
-    body's README is at the small end for ℓ over 3.0e-20 m, the example for ℓ over 1.0e-26 m.]* At the example README:
+    and everywhere in the record, are those of one example. The theorem's own least ℓ is 22.4 l_P = 3.6e-34 m, by our
+    own mark of 1 in 100 (M1); a body's README is at the small end for ℓ over 3.0e-20 m, the example for ℓ over 1.0e-26
+    m.]* At the example README:
     - **4.06417e-22 m and 3.53036e10 J** at ℓ_H (r_h/ℓ = 6.1e-13);
     - **9.07553e-21 m and 1.58096e9 J** at the dark-energy tie, 7.43 μm at the dark dimension's Casimir coefficient
       λ_C = (3ζ(5)/(2π)⁶)^(1/4) = 0.0843 (`ell_de.py` D3);
@@ -145,8 +146,9 @@ far apart the planes are and how many lines hold it count too. The words are M's
   - No bulk is ever empty (320).
   - Between our four directions and the outside four, gravity has sixteen parts. None is ever quite nought: where nothing
     crosses, each only trembles about it. What switches one on is what crosses there: energy, or a push. *[Item 862:
-    put in at M's word, reworded at M's word (915). By 753's law, exact; gravity's own energy isn't counted in it. Which of the sixteen is on at each step of the trip, and how strongly:
-    `CHECK-CELLS-857.md`, 6.]*
+    put in at M's word, reworded at M's word (915). Exact on Einstein's law used in eight directions, where nobody has
+    measured it (753); gravity's own energy isn't counted in it. Which of the sixteen is on at each step of the trip,
+    and how strongly: `CHECK-CELLS-857.md`, 6.]*
   - Position n has a plane of its own, which need not lie on ours (684). *[Until 701 this read "Our plane and position
     2's coincide everywhere (275)". M's 684 took that back.]*
   - The energy is positive where it bears: on our plane, and on position n's where that holds its own gravity, each by
@@ -220,13 +222,14 @@ far: not a place, but a lack of a place.
 **Where it stands, at items 883 to 942 (the other hand, ℓ from all sides, the 36 as the method, the law across, a bulk
 that is never at rest, and time).**
 - **The neutrino's other hand and the count's light (884, 885, 888).** Nothing measured ends either, and nothing asks
-  for them. A light of matter less its opposites needs the hand (exact, families alike). The cypher program can't say
-  whether that light is there. A claimed decay without neutrinos fell; the best limits are over 1.9e26 and 3.8e26
-  years (`HAND-884.md`, `COUNTLIGHT-884.md`, `FIELDS-885.md`, `EVIDENCE-888.md`, `CHECK-LIGHT-884.md`).
+  for them. A light of matter less its opposites that keeps to our plane needs the hand (exact, families alike); in the
+  bulk, the bulk itself can pay. The cypher program can't say whether that light is there. A claimed decay without
+  neutrinos fell; the best limits are over 1.9e26 and 3.8e26 years (`HAND-884.md`, `COUNTLIGHT-884.md`,
+  `FIELDS-885.md`, `EVIDENCE-888.md`, `CHECK-LIGHT-884.md`).
 - **Black hole stars and old small holes (886, 887, 891).** They fit 861 as a picture and prove nothing about our
-  hole. What they showed us: glow worth 0.236 of the README's energy is out at position n first. Old small holes could
-  still be all the dark matter in our bulk; none is found (`STARS-886.md`, `OLDHOLES-887.md`, `HEATS-891.md` and their
-  checks).
+  hole. What we hadn't counted, by our own sum for the one hole kept full in the quickest write: glow worth 0.236 of
+  the README's energy is out at position n first. Old small holes could still be all the dark matter in our bulk; none
+  is found (`STARS-886.md`, `OLDHOLES-887.md`, `HEATS-891.md` and their checks).
 - **Universes born together (889, 895 to 897).** Two like universes can start in one hole of the bulk and part, each
   with its own gravity, and growing is going outward (exact). 282 gives way for a universe born with ours. What gives
   the hole its start is owed (`TWINS-889.md`, `BIRTHS-896.md`, `CHECK-TWINS-889.md`).
@@ -239,8 +242,9 @@ that is never at rest, and time).**
   can't be told from all we have: only the roof is measured, and none of our laws gives more
   (`SCALE-932.md`, `ONELENGTH-935.md`, `SLIDE-934.md`, `SKY-942.md`, `LENGTH-942.md` and their checks).
 - **The law that joins the two 36s (894, 899).** It can be defined, and as mathematics it is proved: each of gravity's
-  36 parts is one move of whatever has a push. It is the known law of force on a charge, and gives the table's moves
-  but no atom (`LAW36-PROVE-899.md` with `lemmas/Law36.lean`, `CHECK-LAW36-899.md`).
+  36 parts is one move of whatever has a push. It is the known law of force on a charge, joins all 36 only by lines
+  through all eight directions, which nothing shows, and gives the table's moves but no atom (`LAW36-PROVE-899.md` with
+  `lemmas/Law36.lean`, `CHECK-LAW36-899.md`).
 - **The 36 as the method (902, 904, 905, 910).** For two waves it is a theorem: the same ten moves make two things
   share and lead from place to place. With plane and walls in, one of the 36 very nearly rules what a cut between our
   plane and n's shares, before any weight is there. With the README's own weight in, the hole's clock takes over; how
@@ -271,14 +275,14 @@ that is never at rest, and time).**
   every moment settles what comes (`LAW-NEVER-REST-909.md`, `HISLAW-916.md`, `RESTLAW-921.md`, `CHECK-LAW-909.md`,
   `CHECK-HISLAW-916.md`, `CHECK-REST-921.md`).
 - **Is gravity quantum, and ℓ with it (910 to 913)?** Not measured. Two main ways out are left if it isn't. Read off
-  the bulk's shape, ℓ is quantum just when gravity is (proved). What sets ℓ has the same verdict, by the law of 729
+  the bulk's shape, ℓ is quantum just when gravity is (proved). What sets ℓ has the same verdict, by a law we wrote, 729
   only; our own ℓ keeps its value. By that law our plane would shed a light wall soon, so any such wall weighs over
   0.0044; 0.19 of the least (estimate; `NUMBERS-910.md`, `SAME-911.md`, `ELL-QUANTUM-912.md`, `FELT-912.md` and their
   checks).
 - **Through time (917 to 919).** The rule of what is shared at one cut less the rule at the cut beside it is the step
-  on in time (exact). Nothing gets back to before it left. With our plane in there is no coming round, and every long
-  way meets the depth's far end. A past moment's share never leaves the whole; it can be met, not changed
-  (`TIME-917.md`, `ROUND-918.md`, `CHECK-TIME-918.md`).
+  on in time (exact). If time isn't rolled up, nothing gets back to before it left. With our plane in there is no
+  coming round, and every long way meets the depth's far end. A past moment's share never leaves the whole; it can be
+  met, not changed (`TIME-917.md`, `ROUND-918.md`, `CHECK-TIME-918.md`).
 - **No row's status moved.** Still open for you: row words for 1650 and 1651 and a few more, listed in the check
   pages; question 3 of the eleven waits by your 883.
 
@@ -296,7 +300,7 @@ open questions, the bulk's map out to its edges).**
   owes 4 E below nought, and nothing we know pays. At a stroke, as light, half goes to each side and the order stays
   behind; along the lines all of it can go one way, in 0.15 to 0.35 millionths; thousandths of a second. By known law a
   white edge lasts 44; 48 clocks. One law for your 850 is put in by hand: it lasts just about long enough at the
-  smallest ℓ, and not at the largest (`FLIP-841.md`, `CHECK-FLIP-841.md`).
+  example of 0.667 nm, and not at the largest ℓ (`FLIP-841.md`, `CHECK-FLIP-841.md`).
 - **The sharing first (833, 842 to 844).** By a quantum computer, working on the bulk's own fields, which both places
   have in common. So many bits can't be shared in so small a place for less than about one E, and that is the README's
   own E (`CHECK-SHARING-833.md`).
@@ -357,9 +361,9 @@ open questions, the bulk's map out to its edges).**
   own place (`NEUTRON-866.md`, `REGION-869.md`, `CHECK-REGION-869.md`).
 - **The definition, and what writes it (875, 877).** An object has one geometric definition at every position; how it
   looks is each universe's. So our README goes to c(n) as it is written. One pole sets all the rest of a chain (yours, at
-  877): the README is how the chain is joined, both positions share that beforehand, and one pole sets it off at one
-  stroke. What lays the joins and brings them into the hole is open, and our code for the README is up to five times
-  longer than it need be (`WRITE-877.md`, `PRINT-877.md`, `CHECK-WRITE-877.md`).
+  877). By our reading the README is how the chain is joined, both positions share that beforehand, and one pole sets
+  it off at one stroke. What lays the joins and brings them into the hole is open, and our code for the README is up to
+  five times longer than it need be (`WRITE-877.md`, `PRINT-877.md`, `CHECK-WRITE-877.md`).
 - **What a(n) may hold (876, 879).** a(n) is a real position at which the README can't be realized, as things are
   known. There may be something not yet accounted for: when the electron has half its charge, other families pay, and one
   of their neutrinos can sit on a nucleus and leave a core of plus a half. Charge itself keeps one of −3/2 on helium (but
@@ -367,16 +371,16 @@ open questions, the bulk's map out to its edges).**
   a(n) isn't known to have (`HALF-876.md`, `LAW-879.md`, `PARTICLE-879.md`, `OWN-879.md`, `CHECK-HALF-876.md`,
   `CHECK-879.md`).
 - **c(n) as the other half of our line (880, 881).** The idea that all electrons are one line has a missing half, and
-  c(n) can hold it. What never breaks is the count of heavy particles less light ones; if it is kept and the start had
-  none, c(n) matches that one number and needn't match anything else. We can't show that a half is missing, nor what
-  sorted it, and as full as we are it can't have lain beside us ever since (`OTHERHALF-881.md`, `PRINT-881.md`,
-  `CHECK-881.md`).
+  c(n) can hold it. What no search has seen break is the count of heavy particles less light ones; if it is kept and
+  the start had none, c(n) matches that one number and needn't match anything else. We can't show that a half is
+  missing, nor what sorted it, and as full as we are it can't have lain beside us ever since (`OTHERHALF-881.md`,
+  `PRINT-881.md`, `CHECK-881.md`).
 - **Where the missing half could be (882).** The cypher program can't say where. Asked what could carry it, it names
   the neutrino's other hand, which none of the
   searches we read has found (888); that is a hint. If the count of matter has a light of its own, its
-  sums ask for that hand too (exact). It is the same missing piece that z(n), a(n) and c(n) asked for (866, 869, 876,
-  881). If that light keeps to our plane the half is at home; if it runs in a closed bulk, c(n) can be it, beside nine
-  other places (`MISSING-882.md`, `CHECK-MISSING-882.md`).
+  sums ask for that hand too, if it keeps to our plane (exact). It is the same missing piece that z(n), a(n) and c(n)
+  asked for (866, 869, 876, 881). If that light keeps to our plane the half is at home; if it runs in a closed bulk,
+  c(n) can be it, beside nine other places (`MISSING-882.md`, `CHECK-MISSING-882.md`).
 - **No row's status moved.** The rows speak of a hole on our own plane, a bounce and a white face. Which of their words
   the one hole would change is listed for you.
 
@@ -1684,9 +1688,10 @@ walls' with no assumptions (M-WALLS-MATTER). No status moves.
 - **The walls' energy is a push, exactly** (`WALLS-652.md`, `lemmas/ell_walls.py`). Each of the shape's 16 parts looks
   the same at every point of itself, so any quantum energy along it is a constant tension. ℓ and a already contain it.
 - **Matter's vacuum energy is the same kind of thing,** a constant push on our plane, about 10⁵⁵ times the dark energy.
-- **So the leak's 7.40 rests on one law, yours of 630:** in every universe everything uniform on a wall, an edge or a
-  crossing balances the pull, and the dark energy is what is left of gravity's own energy. It is not proved. Without it
-  the offset does not fix the leak, and the identity 1 + 2q = l₅³/(l_P² ℓ) still stands.
+- **So the leak's 7.40 rests on one law, in our words, which you accepted as a named reading (653):** in every universe
+  everything uniform on a wall, an edge or a crossing balances the pull, and the dark energy is what is left of
+  gravity's own energy. It is not proved. Without it the offset does not fix the leak, and the identity 1 + 2q =
+  l₅³/(l_P² ℓ) still stands.
 - **The leak's range is wider:** 7.1 to 7.7 at ℓ = 8.24 μm. ℓ is still open.
 
 **Where it stood at item 651 (what the leak is, and what sets it).** You adopted the leak, to be carried into every

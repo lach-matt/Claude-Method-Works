@@ -42,7 +42,7 @@ the difference to the bulk.
   2s at 3.14, 4.49, 5.76, 6.28 (computed). *There 1p, 1d, 2d mean (Q2)* the atom's 2p, 3d, 4d, counted otherwise; lead
   has all full.
 
-**The ten 3d.** Three marks tell each from all the others:
+**The ten 3d.** Three marks tell each from all the others (which seat goes to which column is our own list, after Hund):
 | cell; col. | m, spin | in the six | no lines, cm⁻¹ | steps by lines | its element; held by, eV | first filled |
 |---|---|---|---|---|---|---|
 | 27; 3 | 2, ½ | 1 | −0.020 | 3 | scandium 24.76 | Sc |

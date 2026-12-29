@@ -27,8 +27,9 @@ me: one read the record, one read published work, and one worked the charges wit
 **Sharing pulls (computed, exact).** Let two cells of one system share anything at all. The lowest level of the pair
 goes lower, the highest goes higher, and the sum of all levels stays exactly what it was.
 
-That is your method's rule for a pair, rank(a ∨ b) + rank(a ∧ b) = rank(a) + rank(b), at work. Nothing is gained or lost
-in total. The lesser is made less, and that is the pull.
+It is like your method's rule for a pair, rank(a ∨ b) + rank(a ∧ b) = rank(a) + rank(b). That is a likeness and no
+proof: the rule counts places and knows no energy. Nothing is gained or lost in total. The lesser is made less, and that
+is the pull.
 
 **It is strongest at a match (computed, exact).** Call the strength of the link 1.
 

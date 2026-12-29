@@ -6,30 +6,30 @@ shape: one hole that is the README, with our plane and position n's both running
 from both ends, had met most of them before (`WALK-*-828.md`).
 
 **Words.** *E*: the README's energy. *r*: the hole's radius. *Lines*: the magnetic lines that run in from us and out at
-n. Pairs: smallest; largest ℓ, the bulk's reach. *A sum*: work of ours. 746, 441, 459 hold. *Closed here: how the chosen
-one is picked out, how a share is told apart, how two sides are coupled so that a way opens, how the README is read at
-n.*
+n. Pairs: ℓ = 0.667 nm, an example and no least (898); the largest ℓ, the bulk's reach. *A sum*: work of ours. 746, 441,
+459 hold. *Closed here: how the chosen one is picked out, how a share is told apart, how two sides are coupled so that a
+way opens, how the README is read at n.*
 
 **What goes against us, first.** The trip asks for 23 things that nothing known gives, and two amounts that no data
 settle yet. Questions 3, 4 and 5 are one thing, how their plane lies to ours. 7, 8 and 9 are one moment, when it lets go.
 ## The questions
 ### 1. What does the sharing do to the way?
 *Where:* before anything else, the two positions come to share as many bits as the README has. *We have:* so many bits
-can't be shared in so small a place for less than about one E, so E is the sharing's price (`CHECK-SHARING-833.md`, 2).
-Something has to reach both sides first (exact, `QUBITS-AND-BIRTH-730.md`), and by M the bulk's fields do. *Against it:*
-by itself, sharing pulls on nothing (`PULL-775.md`), and no sum shows it opening or holding a way. *Who can answer:* a
-sum. The machine waits. *M:* "yes, first we need to entangle the two positions" (842). "entanglement itself is the hold
-and must have an energy of its own to do so" (833). "it is the fields of the bulk leaking in that are common" (843).
-*[Worked at 873 (`SHARE-873.md`, `PRINT-873.md`, `CHECK-SHARE-873.md`). **The answer is M's own, at 833, whole:** "So
-entagling two positions is creating the corridor between them, thus entanglement itself is the hold and must have an
-energy of its own to do so". By the sums the README's energy makes the hole, and entangling the two positions makes that
-hole the corridor: with nothing shared it has only our side. Full sharing also holds the hole's size and keeps it in one
-piece, but not the far edge open. *It rests on a rule shown only for another kind of bulk: that a hole's room is what it
-shares.* Still open: what reaches both sides first, and with it whether the corridor is there at once: by a sum of 907
-it is, if the sharing is made in steps of a few bits.]* *[939 (`QONE-939.md`, second reader `CHECK-QUESTIONS-939.md`).
-Answered: what the sharing does (833, on that rule), what kind of thing reaches both (843), whose bits (875). Owed: what
-makes our side and n's share N bits, blank will do; that gravity is quantum; that a full count leads to n. Which README
-it is can be laid on our side alone (exact).]*
+can't be shared in so small a place for less than about one E, and a hole with room for them weighs E (if room is what
+is shared) (`CHECK-SHARING-833.md`, 2). Something has to reach both sides first (exact, `QUBITS-AND-BIRTH-730.md`), and
+by M the bulk's fields do. *Against it:* by itself, sharing pulls on nothing (`PULL-775.md`), and no sum shows it
+opening or holding a way. *Who can answer:* a sum. The machine waits. *M:* "yes, first we need to entangle the two
+positions" (842). "entanglement itself is the hold and must have an energy of its own to do so" (833). "it is the fields
+of the bulk leaking in that are common" (843). *[Worked at 873 (`SHARE-873.md`, `PRINT-873.md`, `CHECK-SHARE-873.md`).
+**The answer is M's own, at 833, whole:** "So entagling two positions is creating the corridor between them, thus
+entanglement itself is the hold and must have an energy of its own to do so". By the sums the README's energy makes the
+hole, and entangling the two positions makes that hole the corridor: with nothing shared it has only our side. Full
+sharing also holds the hole's size and keeps it in one piece, but not the far edge open. *It rests on a rule shown only
+for another kind of bulk: that a hole's room is what it shares.* Still open: what reaches both sides first, and with it
+whether the corridor is there at once: by a sum of 907 it is, if the sharing is made in steps of a few bits.]* *[939
+(`QONE-939.md`, second reader `CHECK-QUESTIONS-939.md`). Answered: what the sharing does (833, on that rule), what kind
+of thing reaches both (843), whose bits (875). Owed: what makes our side and n's share N bits, blank will do; that
+gravity is quantum; that a full count leads to n. Which README it is can be laid on our side alone (exact).]*
 ### 2. What writes the README on the lines, all of it in one quick stroke?
 *Where:* the list has been read and has to go in. *We have:* what it is written in, charge on the lines; it gets over
 (`INTACT-788.md`, 2) and finds its aim by itself (`CHECK-ONEHOLE-834.md`, 4). And how long: 0.2 to 0.5 millionths;
@@ -60,15 +60,16 @@ hole that grows with it. The math doesn't demand the second, so 162 and 163 stan
 ### 3. What rests the two planes apart, and leaves our dark energy right?
 *Where:* their plane lies one or two r from ours before the way opens. *We have:* a field with opposite values on the
 two planes does it, exactly (`GAP-769.md`). *Against it:* we don't have that field, and M's own of 649 can't be it
-(exact, `RING-828.md`, 2). A plane so near spoils the dark energy 5e17; 2e23 times over *[938: 3e25 at the smallest ℓ]*
-(`ONEHOLE-834.md`, 0.5), unless the two leaks turn their sign with it. Then they must be alike to 2; 1 in 10,000, and in
-their swing to 1e-11; 1e-14 (`CHECK-BRIDGE-790.md`, 0). *Who:* a sum for the field; a measurement for the match. *[938
-(`NEAR-938.md`, `STATE-938.md`, `MATCH-938.md`, second reader `CHECK-NEAR-938.md`): at the flip nothing has to hold
-them; while the README runs out something does. For c(n) the match can be a law, and the heavy field could hold c(n)'s
-plane, with a second wave or, if heavy enough, with none (`HOLDER-938.md`, two hands): c(n)'s alone, for good, and not
-as our twin. In one plane nothing has to be held, against 684, but that asks a second kind of light. Either way their
-sky weighs on ours all the time: under 0.35 of our warmth.]* *M:* "All gravity is derived from the bulk in whatever
-strength that universe naturally contains, via the leak in from the bulk" (785). "the leak is not what's common" (843).
+(exact, `RING-828.md`, 2). By our own picture of the dark energy (six copies, our choice) a plane so near spoils it
+5e17; 2e23 times over *[938: 3e25 at the smallest ℓ]* (`ONEHOLE-834.md`, 0.5), unless the two leaks turn their sign with
+it. Then they must be alike to 2; 1 in 10,000, and in their swing to 1e-11; 1e-14 (`CHECK-BRIDGE-790.md`, 0). *Who:* a
+sum for the field; a measurement for the match. *[938 (`NEAR-938.md`, `STATE-938.md`, `MATCH-938.md`, second reader
+`CHECK-NEAR-938.md`): at the flip nothing has to hold them; while the README runs out something does. For c(n) the match
+can be a law, and the heavy field could hold c(n)'s plane, with a second wave or, if heavy enough, with none
+(`HOLDER-938.md`, two hands): c(n)'s alone, for good, and not as our twin. In one plane nothing has to be held, against
+684, but that asks a second kind of light. Either way their sky weighs on ours all the time: under 0.35 of our warmth.]*
+*M:* "All gravity is derived from the bulk in whatever strength that universe naturally contains, via the leak in from
+the bulk" (785). "the leak is not what's common" (843).
 ### 4. By what law is position n realized here, beside us, and only while the corridor exists?
 *Where:* at the same step. *That it is realized here, and not built far away, is M's (126, 127, 859); no distance has to
 be crossed first. What is owed is the law, and why only then. *[938: the superposition is said of the README, with both
@@ -112,12 +113,12 @@ the opening" (432). "Tension between planes opens the corridor creating the mome
 ### 7. What law makes all the README's bits pass from black to white, and pays 4 E below nought for it?
 *Where:* the README is whole in the middle and is let go. *The flip itself isn't missing:* it has been worked from 39
 angles, and the signs turn for nothing (`FLIP-841.md`). What's owed is the law and its bill. *We have:* a place and a
-pace that fit, just outside the hole, in 44 to 64 clocks (`CHECK-FLIP-841.md`, 1). *Against each way:* the passing pays
-only with five things put in by hand. In print no hole lets go because its README is complete (`CHECK-INSTANT-830.md`,
-5). Quantum gravity's own unrest has the right size only at a cold hole, and ours is warm (`FLIP-841.md`, row 23).
-*Who:* a sum. *M:* "we have already worked this from many angles" (841). "the superposition collapses once the README
-witnesses itself in position n" (740). On quantum gravity as what pays: "I have been building to this, this is my
-hypothesis." (767).
+pace that fit, one least length outside the hole, a height we picked, in 44 to 64 clocks (`CHECK-FLIP-841.md`, 1).
+*Against each way:* the passing pays only with five things put in by hand. In print no hole lets go because its README
+is complete (`CHECK-INSTANT-830.md`, 5). Quantum gravity's own unrest has the right size only at a cold hole, and ours
+is warm (`FLIP-841.md`, row 23). *Who:* a sum. *M:* "we have already worked this from many angles" (841). "the
+superposition collapses once the README witnesses itself in position n" (740). On quantum gravity as what pays: "I have
+been building to this, this is my hypothesis." (767).
 ### 8. Does the corridor keep its own edge open, as a law?
 *Where:* the README runs out at n, and that takes 0.15 to 0.35 millionths; thousandths of a second. *M has said what
 does it. Whether it holds is ours to find.* *We have:* while it runs out the edge shrinks and is white (exact). And one

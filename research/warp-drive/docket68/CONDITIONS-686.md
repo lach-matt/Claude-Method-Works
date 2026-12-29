@@ -37,7 +37,9 @@ greater.
 
 **Why that lets them be entangled.** The two cells can trade coordinates and both results are still cells. Each
 coordinate's total stays the same, because a lesser and a greater add up to what they were. So the pair as it is, and
-the pair after a trade, are two ways for the same whole to be. Laid on one another, they are one entangled state.
+the pair after a trade, are two ways for the same whole to be. Laid on one another, they are one entangled state, if
+they may be laid on one another. That is your 685 and 820; side by side by chance they would keep every total too and
+share nothing.
 
 | Index | Closed? | Pairs with no meet or no join |
 |---|---|---|

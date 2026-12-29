@@ -10,8 +10,8 @@ bits, weight E. *Clock*: a over light speed.
 always be said as one ħ with other weights, light and gravity (exact), or it breaks something: one hole gets two heats,
 one event two books *(C: one trouble, seen twice)*. **In one bulk only gravity gives a plane another l_P.** Magnetism
 only shares ħ out between the electric and the magnetic step. **But the whole-line bar on a(n) falls without a second
-ħ,** if their light is a quarter as strong as ours. By the record's law of one number such a plane *has* half our Planck
-length.
+ħ,** if their light is a quarter as strong as ours. If one number sets push, light and gravity, as we chose, such a
+plane *has* half our Planck length.
 ## 0. What goes against us, first
 1. **The board's 0.71 for a(n) is half our gravity under another name** (exact, H6). ħ half with G the same is one ħ,
    weights doubled, gravity and light halved. So d(n)'s bar comes in (`D-800.md`, 0.1). With one gravity l_P is ours.

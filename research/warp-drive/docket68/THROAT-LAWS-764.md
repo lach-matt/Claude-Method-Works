@@ -63,9 +63,10 @@ two agree on the place along the corridor for 58 laws of 60, and on a whole cell
   than chance and not better than counting.* The numbers are small.
 
 ## 2. What each shape breaks and owes
-The logic gives back the pages' own tables. *Hard* finds go against a proof, or are 1e17 off nature's numbers, or need a
-hand in every clock. *New* ones need a field or a thing that nobody can name. *Small* ones lack a cause or a sum. The
-last column is READ: by how much the nearest known thing misses. (`LAWS.md` has every mark, shape by shape.)
+The logic gives back the pages' own tables. *Hard* finds go against a proof, or are 1e17 off the size one would guess
+(no law asks for that size), or need a hand in every clock. *New* ones need a field or a thing that nobody can name.
+*Small* ones lack a cause or a sum. The last column is READ: by how much the nearest known thing misses. (`LAWS.md` has
+every mark, shape by shape.)
 
 | shape | breaks of yours | breaks or leans on, of our readings | hard, new, small | unworked | all | misses by |
 |---|---|---|---|---|---|---|

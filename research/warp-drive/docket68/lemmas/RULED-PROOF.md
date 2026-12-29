@@ -78,4 +78,5 @@ an argument that reaches down to there. Until then B8 agrees with definition B6'
 
 *[Item 752 (`LAW-752.md`): the row leans on a second condition beside 328, that the law is about the shape of space
 alone and of second order. M's paper names it, and the row doesn't. On both, 328 used in eight dimensions ends both
-extra terms that eight allow. Proposed for the row's words, not carried.]*
+extra terms that eight allow. Proposed for the row's words, not carried. Item 755: M has the light cone hold for the
+README only, so step 328 no longer reaches gravity's own fronts, and the extra term is free again.]*

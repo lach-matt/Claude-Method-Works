@@ -17,7 +17,7 @@
 "closed": "Closed here, taken as given and not worked: which partner is picked, how a share is told apart, how the README is read at n.",
 "numbers": {
  "light": {"from": "energy_785.C", "unit": "m/s", "status": "exact", "words": "light's speed", "source": "lemmas/energy_785.py"},
- "depth_lo": {"from": "energy_785.ELL[0]", "unit": "m", "status": "READ", "words": "smallest depth of the bulk that is allowed", "source": "lemmas/energy_785.py"},
+ "depth_lo": {"from": "energy_785.ELL[0]", "unit": "m", "status": "assumed", "words": "lower depth of the runs, an example and no floor (898)", "source": "lemmas/energy_785.py"},
  "depth_hi": {"from": "energy_785.ELL[1]", "unit": "m", "status": "READ", "words": "largest depth that measurement allows", "source": "lemmas/energy_785.py"},
  "bits_body": {"from": "energy_785.BITS", "unit": "bits", "status": "estimate", "words": "a body of 70 kg, hands of molecules counted", "source": "BITS-702.md; lemmas/energy_785.py"},
  "bits_example": {"from": "b4d_small.N_EX", "unit": "bits", "status": "exact", "words": "the register's own example README", "source": "WARPTHEOREM.md; lemmas/b4d_small.py"},

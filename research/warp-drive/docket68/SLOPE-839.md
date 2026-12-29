@@ -10,16 +10,16 @@ k₂ past us; one over it is a *reach*. *Room* V: the space gravity's full wave 
 tension. *Filling*: magnetism that fills a stretch of bulk. *Example*: R = 2, k₀ = k₂, k₁ = 0.41 k₂ (where our push is
 strongest for its room).
 
-**The answer.** *Yes: we can sit on the slope of a stronger universe, with M's one constant kept, and magnetism can do
-it* (exact). Our G, the window for ℓ, light and gravity's waves then stay as measured, **if every reach on the slope is
-some 2.7 to 3.5 times shorter than ℓ** (at R = 2). If the bulk may bend nowhere more than today, the summit may be **81
-to some 6,000 times as strong as we are at the largest ℓ, 2e10 to 2e12 at the smallest;** if it may bend more, up to
-some 2e16; 1e19, where the bulk's grain ends the sum. *The price is high:* something we don't have must hold the way
-stiff, a small hole slides down the slope, and of our 99 rows 18 fall as worded and 20 want new work *(S9; first counted
-8 and 21)*. **If our summit went, our whole sky would fall in** *(S9)*, in some 1e-18; 1e-14 s, without warning. If we
-lean on one, its push fits and it has lasted as long as we have. **It is no either-or but a scale** *(847, S9)*: how
-alike our plane's two sides are, t. Gravity's tests allow all of it, the trip about ½ to 1, and only t = 1 keeps our
-dark energy as we make it (`CHECK-SLOPE-839.md`, 4).
+**The answer.** *Yes: we can sit on the slope of a stronger universe, with one constant for the whole bulk kept, and
+magnetism can do it* (exact). Our G, the window for ℓ, light and gravity's waves then stay as measured, **if every reach
+on the slope is some 2.7 to 3.5 times shorter than ℓ** (at R = 2). If the bulk may bend nowhere more than today, the
+summit may be **81 to some 6,000 times as strong as we are at the largest ℓ, 2e10 to 2e12 at the smallest;** if it may
+bend more, up to some 2e16; 1e19, where the bulk's grain ends the sum. *The price is high:* something we don't have must
+hold the way stiff, a small hole slides down the slope, and of our 99 rows 18 fall as worded and 20 want new work *(S9;
+first counted 8 and 21)*. **If our summit went, our whole sky would fall in** *(S9)*, in some 1e-18; 1e-14 s, without
+warning. If we lean on one, its push fits and it has lasted as long as we have. **It is no either-or but a scale**
+*(847, S9)*: how alike our plane's two sides are, t. Gravity's tests allow all of it, the trip about ½ to 1, and only t
+= 1 keeps our dark energy as we make it (`CHECK-SLOPE-839.md`, 4).
 ## 0. What goes against it, first
 1. **On the slope our plane holds no gravity of its own** (exact for a slope that rises for ever; `three_rows.py`, W2).
    *(S9)* With a summit there is one gravity, held by both planes together; here it has 1/R of its strength there.

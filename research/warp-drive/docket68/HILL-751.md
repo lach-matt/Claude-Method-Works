@@ -71,9 +71,9 @@ come in pairs, for the small and the large mouth. *E* is the README's energy. A 
   out the Higgs field, and with it the rest mass of electrons and quarks. *There they run just as light does.* Further
   out they get it back.
 - **How far that reaches** (computed; the rule READ): to cover the top of the hill takes 116 lines at the small mouth,
-  and 71,000 to 73,000 at the large, where we have 15,800. But if the zone ends close by, the mass comes back so sharply
-  that *more* is thrown back than without it (estimate). It only helps when it reaches far: some 10 million lines at the
-  small mouth. At the large one the lines would snap first.
+  and 71,000 to 73,000 at the large, where our count has 15,800 (estimate). But if the zone ends close by, the mass
+  comes back so sharply that *more* is thrown back than without it (estimate). It only helps when it reaches far: some
+  10 million lines at the small mouth. At the large one the lines would snap first.
 - **And your rule?** Both sides, and you decide. *For:* by 680 matter is what can stand still, and nowhere between the
   inside of the mouth and the far side of the hill can such a thing stand still. *Against:* what arrives in position n's
   sky is an electron, its charge has come across with it, and at 491 it is "only information passing through". A like
@@ -114,8 +114,8 @@ come in pairs, for the small and the large mouth. *E* is the README's energy. A 
   4. *They cure the hill and nothing else.* At those cold mouths the README's own weight shuts the way after 10¹⁰ to 10¹¹
      clocks (748).
 - *Your magnetic lines, when there are enough of them,* would act like strings as far as the hill goes, with the higher
-  of the two, 12.6 or 0.51 GeV (deduced, by the law of 676). Lines push each other apart sideways, so they don't bunch.
-  With 15,800 we are at 2 parts in 100 million of that.
+  of the two, 12.6 or 0.51 GeV (deduced, by the cos² law we took with 676). Lines push each other apart sideways, so
+  they don't bunch. With 15,800 we are at 2 parts in 100 million of that.
 
 ## 5. What of those behaves like light?
 

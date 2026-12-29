@@ -11,8 +11,9 @@ that our own sky holds any.** *What falls is SUM's step from hands to our matter
    comes over stays a hand. *It would take* hands made with a seen light, unevenly. Our neutrinos' tie makes 3e5 to 1e8
    times too few before the planes part (estimate, k6); it asks one 540 to 10,600 times as strong. *By all its waves*
    1e5; 5e4 times enough, but even (884) *(884)*.
-2. **Full seas of hands are too warm** (computed, k6): 0.047 kinds of extra heat each, 0.14 for three; 0.107 is the most.
-   SUM's "one hand in 5e7" counts on full seas. *Few, nearly all sorted, pass.*
+2. **Full seas of hands are too warm** (computed, k6): 0.047 kinds of extra heat each, 0.14 for three; 0.107 is the most
+   by the fit we use (others: 0.29 to 0.41, `ELL-SKY-890.md`, 1). SUM's "one hand in 5e7" counts on full seas. *Few,
+   nearly all sorted, pass.*
 3. **At the common hole's face our plane holds 13 to 36 times its own push in energy** (computed, k5). `BIRTH-730.md`,
    0.5, doubts a plane past once. By that mark it takes 1.4 kinds of extra heat, and the sky forbids it. SUM goes by
    warmth, a milder mark.

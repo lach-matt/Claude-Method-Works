@@ -17,7 +17,8 @@ constants).
 - (H3) Quantum mechanics holds for the interior's geometry: its states form a Hilbert space and evolve unitarily in a
   physical clock (Stone's theorem: a strongly continuous unitary group has a self-adjoint generator).
 - (H4) The clock is the time conjugate to Lambda (Henneaux and Teitelboim's form, classically general relativity).
-- (H5) The state is symmetric under time reversal (273 (a), the Kruskal isometry); the mass is positive (E(N) > 0).
+- (H5) The state is symmetric under time reversal (a step of its own: 273 (a), the board's reading, gives the gluing of
+  one hole and not the state); the mass is positive (E(N) > 0).
 
 **Theorem QB.** Under (H1)-(H5), with the self-adjoint extensions of section 2 (L5):
 1. the evolution is unitary and no state reaches the singularity: every state is reflected at r = 0 from the black

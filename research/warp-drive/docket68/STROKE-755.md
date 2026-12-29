@@ -92,7 +92,7 @@ numbers: small mouth, large mouth.
 | the one pitch that would turn falling into rising | 3 × 10⁵³ or 10⁵² a second. One quantum of it weighs two holes |
 | **two waves against each other** (the collaboration's point, 757) | right: their beat is the same at every place (exact), and the inside makes the second wave by itself. But at the turn it stands still and moves nothing |
 | **the pitch that turns every magnet in a sample** | the best reading. A slide past it takes *all* over, a fifth off in strength is fine, and nobody has to know the README. For all 4 × 10²⁷ to be over with a chance of 99 in 100 it must go some 12 to 15 times slower than for 99 in 100 of them |
-| the wiggle of magnetic lines | has no hill, but no tone either. We have 15,800 lines at the large mouth and none at the small |
+| the wiggle of magnetic lines | has no hill, but no tone either. By our count 15,800 lines hold the large mouth and none the small (estimate) |
 | a small steady shake that makes a rare leap far likelier | in print since November 2026, for fields and without gravity. *The nearest thing in print to your idea* |
 
 ## 4. Position n's mouth: what could let the README out
@@ -128,8 +128,8 @@ go with the second row.*
 - **What the light cone's narrowing frees is gravity's own waves** (deduced). Light of any kind feels the one shape of
   space, by our proof under your 324, so it keeps its cone without 328. The table row by row is in `LAW-SUMS-755.md`,
   section 1. *Nothing that passes now fails.*
-- **B8 stands on another leg.** Your 325 had us work every number out exactly, and 201's number gives Einstein's law
-  again without the light cone, if the law has only one extra number. With a second one it leaves room.
+- **B8 has lost a leg, and 201 gives it no new one.** 201's number was worked out with Einstein's law (325). So it gives
+  that law again without the light cone, if the law has only one extra number. With a second one it leaves room.
 - **How much faster could gravity be?** At an empty mouth 1.4 times light at the most, and only sideways round it.
   Straight in and out it runs with light (exact). In print, it doesn't get out of a still face either, unless a field
   fills all of space.

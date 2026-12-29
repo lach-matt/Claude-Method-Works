@@ -31,7 +31,8 @@ takes across the hole. *The mean shape* is QB's shape averaged over its own stat
 
 Light on our plane inside the hole feels the round sphere that it runs along (exact, D1). The sphere shrinks to almost
 nothing and opens again. At the turn each wave gets a kick, and the kick goes as one over the least size (D2). At the
-record's place for the turn that size is 4 parts in 100,000 of the hole's.
+record's place for the turn (bend 1 in the bulk's Planck units, a number we put in) that size is 4 parts in 100,000 of
+the hole's.
 
 | least size, against the hole | quanta out for one in: light of the README's middle pitch, its simplest shape (l = 1) |
 |---|---|

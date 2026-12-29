@@ -42,10 +42,10 @@ So 79 rows stand, where 71 did.
 At 674 I treated our plane as stiff. Then a charge held the hole only between 0.92 and 2.16 times the matching one,
 and too much failed as surely as too little.
 
-But our plane is made by the heavy field (660), and light's strength follows that field's own wave (675). So a
-magnetic field squeezes our plane, and our plane answers. It pulls as √(1+2x) along the field's lines and as 1/√(1+2x)
-across them, where x is the field's strength beside our plane's own. The sideways pull gets weaker but never gives
-out. This is the law Born and Infeld wrote down in 1934, and here it comes from your two fields.
+But our plane is made by the heavy field (660), and light's strength follows that field's own wave (675). So a magnetic
+field squeezes our plane, and our plane answers. It pulls as √(1+2x) along the field's lines and as 1/√(1+2x) across
+them, where x is the field's strength beside our plane's own. The sideways pull gets weaker but never gives out. This is
+the law Born and Infeld wrote down in 1934, and here it comes from your two fields, if light fades as 675 supposes.
 
 - **There is a least charge, about 1.0 of the matching one, and no most.** More charge holds the hole nearer the
   middle of our plane.

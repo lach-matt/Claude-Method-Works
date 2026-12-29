@@ -19,7 +19,8 @@ by 1e31 or more, or by 1e12; 1e16 if the depth draws its lines off *(Q2)*.
    gravity. *For a whole candidate it is under 5e-34; 3e-31.*
 2. **A broken one ends its lines on a filling** (exact; C too). *It is new,* and like counts push each other apart.
 3. **It may be too warm** (estimate, f18). A strong candidate fills three seas of hands, 0.141 kinds of extra heat where
-   the sky allows 0.107, if our sky began over some 8,000; 13 GeV.
+   the sky allows 0.107 by the fit we use (0.29 to 0.41 by others, `ELL-SKY-890.md`, 1), if our sky began over some
+   8,000; 13 GeV.
 4. *Nothing measured asks for the candidate.* C and H, used here, have since been read again (`CHECK-LIGHT-884.md`,
    `CHECK-HAND-884.md`; *Q2*).
 ## 1. The witnesses, one by one

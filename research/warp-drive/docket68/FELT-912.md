@@ -15,8 +15,8 @@ way round by M's own words (380, 687): the wall's push is then an amount too, an
 2. **The clean theorem breaks at its last step.** A sheet elsewhere moves, and yet our number stays and its partner isn't
    felt here (exact in a model, f12). M's 910 leans that way: a step "doesn't change a universe's amounts".
 3. **ℓ can differ in one whole with no charge at all** (exact, f17): one pull, unlike walls (`CONSTANT-656.md`, 2).
-   *(Q2) That is the case M works under, one constant for the bulk (641, 839). It takes a sheet that leans; the second
-   crossing in f17 holds no gravity of its own.*
+   *(Q2) That is the case the board works under, one constant for the bulk (its reading of 641). It takes a sheet that
+   leans; the second crossing in f17 holds no gravity of its own.*
 4. All of it stands on 729's law: tuned, its sheets put in by hand. Nothing measured shows a sheet.
 ## 1. Our own plane
 | number in 660's law | can it be an amount? | its partner | does our plane touch it? |

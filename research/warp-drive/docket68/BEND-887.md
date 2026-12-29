@@ -13,8 +13,8 @@ d/r, where 684 has 0.42. *Old small holes stay on our plane at both ends of ℓ.
 - **The hollow is very flat and very narrow** (computed, b8). Its rim is at d = 1.21 r √(r/ℓ), and past it our plane's
   own push wins. Its depth is 0.37 M c² (r/ℓ)³. A kick of 3.4 c (r/ℓ)^1.5 throws a hole over the rim.
 - **It needs like sides** (deduced, b10): the two ℓ may differ by one part in 9e3; 5e8 for the lightest old holes. On
-  847's scale only the top end does *(Q2)*. By law they are alike (684, 694). If they aren't, the hole slides off, as at
-  671.
+  847's scale only the top end does *(Q2)*. By our reading of 684 and 694 they are alike, still to derive (705). If they
+  aren't, the hole slides off, as at 671.
 - **Under some r our plane's own part of gravity wins** (computed on 684's and 823's law, READ): it grows as 1/r², the
   hold only as r. Bare holes under 4.2e-18; 2.6e-15 m don't last the age of the world.
 - **Print has no such hold.** *It leaves out our plane's own weight and the bulk's bend* (section 4).

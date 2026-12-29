@@ -7,8 +7,9 @@ near its place (own swing w). *Slope*: how a pull changes from spot to spot, its
 the weight, 2Gm²/d³ for two like balls d apart. *Jolt*: a knock from anything else, warmth too. *Middle*: the pair's
 common centre. **Sets of 36:** only the table's moves and gravity's parts occur.
 ## The answer
-- **By known law, yes: a pair that is cold and left alone always shares** (exact). M's pair is the plainest case there
-  is. *It takes for granted that a body in two places pulls from both; nobody has seen that,* so it is no proof yet.
+- **If gravity obeys quantum law as light does, yes: a pair that is cold and left alone always shares** (exact). M's
+  pair is the plainest case there is. *It takes for granted that a body in two places pulls from both; nobody has seen
+  that,* so it is no proof yet.
 - **How much hangs on one ratio, own swing over gravity's.** Gold balls that all but touch: 0.3 bits if it is 1.1, 0.014
   if 2, 3e-5 if 10. Bound by nothing but their pull, two bodies whose gap is at rest are *never* unshared, whatever
   their middle does (exact; follows from a theorem of 1991) *(Q2)*.
@@ -130,10 +131,10 @@ common centre. **Sets of 36:** only the table's moves and gravity's parts occur.
 - **Wrong if:** a pair under P5's line, started broad, shares nothing. **Owed:** a source in two places; jolts at n; the
   holder in the sum. *To check:* P2's step at gap nought; the 9.2 (jolts split evenly between the two cubes).
 
-**For M, in plain words** *(Q2, )*. The page's yes stands: by known law, two bodies tied by gravity share when cold and
-left alone. Nobody has seen it. My three corrections don't change that. Your guess about the 36 is better founded than
-the page knew. All moves that two bodies in a plane could make are the table's 36. Those that keep the pair's turning
-are the fifteen that turn hydrogen's places into one another. Without turning, such a pair has hydrogen's counts: 1, 4,
-9, 16. Against it: gravity alone uses only about ten of the 36, and a real pair moves in three directions. New: let two
-bodies lie over one another, on our plane and n's. Then the ten moves that can make them share also lead from any of
-their states to any other. Those are the pair's states, not places. It opens no way.
+**For M, in plain words** *(Q2, )*. The page's yes stands: if gravity obeys quantum law, two bodies tied by it share
+when cold and left alone. Nobody has seen it. My three corrections don't change that. Your guess about the 36 is better
+founded than the page knew. All moves that two bodies in a plane could make are the table's 36. Those that keep the
+pair's turning are the fifteen that turn hydrogen's places into one another. Without turning, such a pair has hydrogen's
+counts: 1, 4, 9, 16. Against it: gravity alone uses only about ten of the 36, and a real pair moves in three directions.
+New: let two bodies lie over one another, on our plane and n's. Then the ten moves that can make them share also lead
+from any of their states to any other. Those are the pair's states, not places. It opens no way.

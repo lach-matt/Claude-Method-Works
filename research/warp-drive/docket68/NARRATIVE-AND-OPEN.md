@@ -116,166 +116,153 @@ candidates, and none is a derivation. Every SI figure in section 1 moves with �
   four-dimensional form, position 2's matter and the magnetic coefficient.
 - **The primordial field's vacuum energy as the dark energy** (608, M-VACUUM-DE). It is computed only conditionally
   (614, 616). If the measure term of our bulk fields is all of the offset, it fits inside the window for three field
-  contents. The conditions are not proved: no classical offset, every bulk field counted (the graviton is not
-  computed), the delta row, and the thin directions. The cypher program's "true" for it is by extensivity, not
-  evidence (CW-124). So 618's question, whether this was answered, is answered "conditionally, not yet".
-  *[Item 629: the graviton is now computed (`lemmas/ell_graviton.py`). Its measure term runs with the
-  renormalization scale: at the bulk's own scale it is anti-de Sitter, and ℓ falls in the window only if the
-  classical offset vanishes at μℓ between 0.850 and 0.877. No scale the record names does that. So at one loop "no
-  classical offset" does not fix ℓ by itself; it needs a scale, and σ's freedom becomes that scale's (FIVE-628.md
-  section 1).]* *[Item 630: explored in full in `SCALE-630.md`. Read as a resolution cutoff at the pixel itself, the
-  graviton gives a positive offset with ℓ = 15.25 μm, 1.44 times the window's top; the window needs the scale within
-  3 % of a definite multiple of the pixel. M's reading is carried as M-OBS-LAW.]* *[Item 631: derived from the pixel
-  (`PIXEL-631.md`): the 4D witness's scale is 2.9 to 6.0 times 1/ℓ, and the offset anti-de Sitter. Under item 630's
-  split no witness on the plane gives a positive offset at any resolution. The 15.25 μm above is a bulk resolution
-  of cells 2.5 to 3.4 pixels across that counts the bulk's terms. So for the story, the dark energy is not yet
-  explained by the graviton alone at one loop.]* *[Item 632, with a correction (`WITNESS-632.md`): done exactly, that
-  bulk resolution gives a negative offset (c4 = −0.407), so the 15.25 μm falls. The 8D witness of 610-612 does not
-  give the dark energy its sign either, in 5+3 or in 4+4. To the 4+4 witness our dark energy is all classical.]*
-  *[Item 633 (`FERMION-633.md`): a fermion in the bulk can give the dark energy its positive sign, whatever the
-  witness's scale. One such fermion makes ℓ too large, 21 μm or more, so ℓ is still not derived.]*
-  *[Item 635 (`BULK-635.md`): each side's mass is the other side's motion, exactly, for anything massless in 8D. Other
-  universes sharing our gravity would be dark matter to us, and the small-end hole would open into all of them. What
-  holds the three thin directions is open: gravity alone does not.]* *[Item 637 (`PERSPECTIVE-637.md`): they need not
-  be thin. With three walls crossing at our place they are endless and only appear small to us, as the depth does.]*
-  *[Item 638 (`SIGMA-638.md`): that is now our 8D bulk. It keeps every row, and it does not explain the dark energy.]*
-  *[Item 639 (`CONTAIN-639.md`): read as a constant whose job is to hold gravity to each cell, the dark energy has to be
-  positive, as it is. Its size is still not explained, and matter is held by something else.]* *[Item 640
-  (`SECOND-640.md`): its size would follow from how much of the outside space belongs to each cell. What sets that share
-  is open.]* *[Item 641 (`PULL-641.md`): the bulk pulls inward everywhere and four walls push back. The dark energy is
-  the tiny excess of push over pull. Why it is so tiny is open.]* *[Item 642 (`MANY-642.md`): in most cells the excess
-  would be too large for galaxies to form. Where anyone can ask, it would mostly be within about a hundred times ours.]*
-  *[Item 643 (`WAVE-643.md`): the dark energy is a constant for our universe. Motion in the bulk adds a little mass that
-  thins out, and our plane bends slightly around matter. Neither changes the dark energy.]* *[Item 646
-  (`CHASE-646.md`): the push itself is still unmeasured. A sharper gravity balance could decide the value the story
-  uses, 7.43 μm, and LISA could hear any value in the window.]* *[Item 648 (`SOLVE-648.md`): the push and the bulk's
-  length can be solved for exactly once the bulk's fields are listed. One field crossing our plane would give 8.24 μm.]*
-  *[Item 649 (`LEAK-649.md`): M's primordial field is that second field. It leaks into our universe by a definite amount,
-  and that leak would set the bulk's length and our plane's push. What sets the leak is open.]* *[Item 650
-  (`GRAVLEAK-650.md`): what leaks is gravity itself. Most of the gravity we feel, about 94 %, would be our own plane's,
-  and the rest the bulk's. It waits on M, because it changes a relation the theorem uses.]* *[Item 651
-  (`LEAKSOURCE-651.md`): M adopts it, once it is explained. The leak is M's variable Planck length. Its value is where
-  gravity's own vacuum energy cancels, and the dark energy is how far our universe sits above that.]* *[Item 652
-  (`WALLS-652.md`): the quantum energy of the walls, and of matter, is part of the push. The leak's value rests on one
-  law, M's of 630: in every universe the push balances the pull, and dark energy is what gravity itself leaves over.]*
-  *[Item 653 (`LAW-653.md`): the law follows from the premises of M's paper Everything Is Relative. But gravity's leak
-  would let a ripple of our plane outrun light near small bodies, which M's one light cone forbids. A separate field
-  that leaks, as M first ruled at 649, does not. The choice is M's.]* *[Item 654
-  (`RESTORE-654.md`): M chose the light cone. The primordial field is again a separate field beside gravity, and our
-  universe's own number is how much of it leaks in. The rows stand.]* *[Item 656
-  (`CONSTANT-656.md`): gravity leaks too. The strength of our gravity is how much of the bulk's reaches our plane. So
-  our universe has two leaks, one that makes its gravity and one that makes its dark energy.]* *[Item 657
+  contents. The conditions are not proved: no classical offset, every bulk field counted (the graviton is not computed),
+  the delta row, and the thin directions. The cypher program's "true" for it is by extensivity, not evidence (CW-124).
+  So 618's question, whether this was answered, is answered "conditionally, not yet". *[Item 629: the graviton is now
+  computed (`lemmas/ell_graviton.py`). Its measure term runs with the renormalization scale: at the bulk's own scale it
+  is anti-de Sitter, and ℓ falls in the window only if the classical offset vanishes at μℓ between 0.850 and 0.877. No
+  scale the record names does that. So at one loop "no classical offset" does not fix ℓ by itself; it needs a scale, and
+  σ's freedom becomes that scale's (FIVE-628.md section 1).]* *[Item 630: explored in full in `SCALE-630.md`. Read as a
+  resolution cutoff at the pixel itself, the graviton gives a positive offset with ℓ = 15.25 μm, 1.44 times the window's
+  top; the window needs the scale within 3 % of a definite multiple of the pixel. M's reading is carried as M-OBS-LAW.]*
+  *[Item 631: derived from the pixel (`PIXEL-631.md`): the 4D witness's scale is 2.9 to 6.0 times 1/ℓ, and the offset
+  anti-de Sitter. Under item 630's split no witness on the plane gives a positive offset at any resolution. The 15.25 μm
+  above is a bulk resolution of cells 2.5 to 3.4 pixels across that counts the bulk's terms. So for the story, the dark
+  energy is not yet explained by the graviton alone at one loop.]* *[Item 632, with a correction (`WITNESS-632.md`):
+  done exactly, that bulk resolution gives a negative offset (c4 = −0.407), so the 15.25 μm falls. The 8D witness of
+  610-612 does not give the dark energy its sign either, in 5+3 or in 4+4. To the 4+4 witness our dark energy is all
+  classical.]* *[Item 633 (`FERMION-633.md`): a fermion in the bulk can give the dark energy its positive sign, whatever
+  the witness's scale. One such fermion makes ℓ too large, 21 μm or more, so ℓ is still not derived.]* *[Item 635
+  (`BULK-635.md`): each side's mass is the other side's motion, exactly, for anything massless in 8D. Other universes
+  sharing our gravity would be dark matter to us, and the small-end hole would open into all of them. What holds the
+  three thin directions is open: gravity alone does not.]* *[Item 637 (`PERSPECTIVE-637.md`): they need not be thin.
+  With three walls crossing at our place they are endless and only appear small to us, as the depth does.]* *[Item 638
+  (`SIGMA-638.md`): that is now our 8D bulk. It keeps every row, and it does not explain the dark energy.]* *[Item 639
+  (`CONTAIN-639.md`): read as a constant whose job is to hold gravity to each cell, the dark energy has to be positive,
+  as it is. Its size is still not explained, and matter is held by something else.]* *[Item 640 (`SECOND-640.md`): its
+  size would follow from how much of the outside space belongs to each cell. What sets that share is open.]* *[Item 641
+  (`PULL-641.md`): the bulk pulls inward everywhere and four walls push back. The dark energy is the tiny excess of push
+  over pull. Why it is so tiny is open.]* *[Item 642 (`MANY-642.md`): in most cells the excess would be too large for
+  galaxies to form. Where anyone can ask, it would mostly be within about a hundred times ours.]* *[Item 643
+  (`WAVE-643.md`): the dark energy is a constant for our universe. Motion in the bulk adds a little mass that thins out,
+  and our plane bends slightly around matter. Neither changes the dark energy.]* *[Item 646 (`CHASE-646.md`): the push
+  itself is still unmeasured. A sharper gravity balance could decide the value the story uses, 7.43 μm, and LISA could
+  hear any value in the window.]* *[Item 648 (`SOLVE-648.md`): the push and the bulk's length can be solved for exactly
+  once the bulk's fields are listed. One field crossing our plane would give 8.24 μm.]* *[Item 649 (`LEAK-649.md`): M's
+  primordial field is that second field. It leaks into our universe by a definite amount, and that leak would set the
+  bulk's length and our plane's push. What sets the leak is open.]* *[Item 650 (`GRAVLEAK-650.md`): what leaks is
+  gravity itself. Most of the gravity we feel, about 94 %, would be our own plane's, and the rest the bulk's. It waits
+  on M, because it changes a relation the theorem uses.]* *[Item 651 (`LEAKSOURCE-651.md`): M adopts it, once it is
+  explained. The leak is M's variable Planck length. Its value is where gravity's own vacuum energy cancels, and the
+  dark energy is how far our universe sits above that.]* *[Item 652 (`WALLS-652.md`): the quantum energy of the walls,
+  and of matter, is part of the push. The leak's value rests on one law, the board's words, accepted at 653: in every
+  universe the push balances the pull, and dark energy is what gravity itself leaves over.]* *[Item 653 (`LAW-653.md`):
+  the law follows from the premises of M's paper Everything Is Relative. But gravity's leak would let a ripple of our
+  plane outrun light near small bodies, which M's one light cone forbids. A separate field that leaks, as M first ruled
+  at 649, does not. The choice is M's.]* *[Item 654 (`RESTORE-654.md`): M chose the light cone. The primordial field is
+  again a separate field beside gravity, and our universe's own number is how much of it leaks in. The rows stand.]*
+  *[Item 656 (`CONSTANT-656.md`): gravity leaks too. The strength of our gravity is how much of the bulk's reaches our
+  plane. So our universe has two leaks, one that makes its gravity and one that makes its dark energy.]* *[Item 657
   (`THICKNESS-657.md`): M accepted the two leaks. They hold for a plane with real thickness. How big the second one is
-  depends on what our plane is made of, which the theorem does not say yet.]* *[Item 658
-  (`MAKER-658.md`): the primordial field does not make our plane. A heavier field of its own would. The register has
-  held a plane of that kind since 441, and on it the second leak is 2.58.]* *[Item 659
-  (`HEAVY-659.md`): that heavier field is defined. It makes our plane's push, it can hold matter to our plane, and it
-  would weigh between about 2 and 52 TeV. No known particle is it.]* *[Item 660
-  (`OURPLANE-660.md`): M rules that our plane is made by that field. M's primordial field is the other one: it leaks
-  through our plane and gives the dark energy. Every row stands.]* *[Item 662
-  (`STEP-662.md`): why there is any dark energy at all cannot be derived yet. Left to themselves the equations balance
-  exactly. How much there is, and ℓ, are one unknown: find either and the other follows.]* *[Item 663
-  (`FOURTH-663.md`): M proposed a fourth field. It is needed, because with three every universe in our bulk would be
-  alike. A field that is constant in each universe, and changes in steps at the edges, fits. Our dark energy would be
-  its first step. Whether it is that kind waits on M.]* *[Item 664
-  (`LIGHT-664.md`): M rules it a light field instead, one that moves. It is still rolling, and our dark energy is what
-  is left of its height. One day it stops pushing and starts to pull.]* *[Item 665
-  (`LIGHTLAW-665.md`): its law is found. It is an angle shared by at least five equal copies of the separate field, which
-  nearly cancel, and that is why it is weak. It swings between push and pull and never falls below zero.]* *[Items 667
-  and 668 (`COPIES-667.md`, `LITERATURE-668.md`): the bulk's symmetries are identified. They can't give five copies.
-  Three walls give three, and six if our plane's two sides are alike and separate. Whether they are waits on M. The
-  literature has the shape and the method, and warns that the angles between the walls are light fields too.]* *[Item
-  669 (`POSITIVE-669.md`): positive geometry opens a way through. The other side of our plane can be position 2's bulk,
-  and the six copies can still work, as three walls on our side and on position 2's. The price is the limit of 8.8 μm
-  and part of the light field's protection. Which picture holds waits on M.]* *[Item 670 (`INSIDE-670.md`): M ruled that
-  it is position 2's bulk. Our plane's inside is worked out, and the light field has a definite height, above zero. The
+  depends on what our plane is made of, which the theorem does not say yet.]* *[Item 658 (`MAKER-658.md`): the
+  primordial field does not make our plane. A heavier field of its own would. The register has held a plane of that kind
+  since 441, and on it the second leak is 2.58.]* *[Item 659 (`HEAVY-659.md`): that heavier field is defined. It makes
+  our plane's push, it can hold matter to our plane, and it would weigh between about 2 and 52 TeV. No known particle is
+  it.]* *[Item 660 (`OURPLANE-660.md`): M rules that our plane is made by that field. M's primordial field is the other
+  one: it leaks through our plane and gives the dark energy. Every row stands.]* *[Item 662 (`STEP-662.md`): why there
+  is any dark energy at all cannot be derived yet. Left to themselves the equations balance exactly. How much there is,
+  and ℓ, are one unknown: find either and the other follows.]* *[Item 663 (`FOURTH-663.md`): M proposed a fourth field.
+  It is needed, because with three every universe in our bulk would be alike. A field that is constant in each universe,
+  and changes in steps at the edges, fits. Our dark energy would be its first step. Whether it is that kind waits on
+  M.]* *[Item 664 (`LIGHT-664.md`): M rules it a light field instead, one that moves. It is still rolling, and our dark
+  energy is what is left of its height. One day it stops pushing and starts to pull.]* *[Item 665 (`LIGHTLAW-665.md`):
+  its law is found. It is an angle shared by at least five equal copies of the separate field, which nearly cancel, and
+  that is why it is weak. It swings between push and pull and never falls below zero.]* *[Items 667 and 668
+  (`COPIES-667.md`, `LITERATURE-668.md`): the bulk's symmetries are identified. They can't give five copies. Three walls
+  give three, and six if our plane's two sides are alike and separate. Whether they are waits on M. The literature has
+  the shape and the method, and warns that the angles between the walls are light fields too.]* *[Item 669
+  (`POSITIVE-669.md`): positive geometry opens a way through. The other side of our plane can be position 2's bulk, and
+  the six copies can still work, as three walls on our side and on position 2's. The price is the limit of 8.8 μm and
+  part of the light field's protection. Which picture holds waits on M.]* *[Item 670 (`INSIDE-670.md`): M ruled that it
+  is position 2's bulk. Our plane's inside is worked out, and the light field has a definite height, above zero. The
   main unknown between us and ℓ is now the swing. The six copies need gravity to pass through our plane, which goes
-  against 276 as the record carries it, and waits on M.]* *[Item 671 (`SHARED-671.md`): M ruled that gravity
-  passes. Then a hole as small as a person's README makes does not stay on our plane, and the trip as worked out here
-  does not finish. Holes wider than about 1.1 ℓ do stay. What to do about it waits on M.]* *[Item 672 (`HOLD-672.md`): M
-  kept 671. Our plane's own faint answer to gravity holds a small hole, but only one size of README. A holder that grows
-  with the README is still missing.]* *[Item 673 (`NEARZERO-673.md`): M ruled that gravity's own part on our plane is
-  near zero and never zero, and it is. But it has the sign that pushes a hole off, so 672's holder is withdrawn. What
-  holds a small hole is open again.]* *[Item 674 (`CHARGE-674.md`): a charge on the hole can hold it, if the hole keeps
-  it. Electric charge is shed. Magnetic charge is kept, and has never been seen. Magnetic flux running through the
-  corridor would do the same with no particle, but a mouth has to be born with it.]* *[Item 675 (`BORN-675.md`): on its
-  own a mouth can't be, as 463 had found. If the bulk is filled with magnetic charge, as M suggests, magnetic charges can
-  stand on our plane, and a mouth is born magnetic when enough of them fall in. Such a field would also keep light on our
-  plane. It is not proved, and waits on M.]* *[Item 676 (`ROWS-676.md`): M ruled that the bulk is filled with it. A
+  against 276 as the record carries it, and waits on M.]* *[Item 671 (`SHARED-671.md`): M ruled that gravity passes.
+  Then a hole as small as a person's README makes does not stay on our plane, and the trip as worked out here does not
+  finish. Holes wider than about 1.1 ℓ do stay. What to do about it waits on M.]* *[Item 672 (`HOLD-672.md`): M kept
+  671. Our plane's own faint answer to gravity holds a small hole, but only one size of README. A holder that grows with
+  the README is still missing.]* *[Item 673 (`NEARZERO-673.md`): M ruled that gravity's own part on our plane is near
+  zero and never zero, and it is. But it has the sign that pushes a hole off, so 672's holder is withdrawn. What holds a
+  small hole is open again.]* *[Item 674 (`CHARGE-674.md`): a charge on the hole can hold it, if the hole keeps it.
+  Electric charge is shed. Magnetic charge is kept, and has never been seen. Magnetic flux running through the corridor
+  would do the same with no particle, but a mouth has to be born with it.]* *[Item 675 (`BORN-675.md`): on its own a
+  mouth can't be, as 463 had found. If the bulk is filled with magnetic charge, as M suggests, magnetic charges can
+  stand on our plane, and a mouth is born magnetic when enough of them fall in. Such a field would also keep light on
+  our plane. It is not proved, and waits on M.]* *[Item 676 (`ROWS-676.md`): M ruled that the bulk is filled with it. A
   small hole that carries magnetic charge stays, and there is no upper limit to the charge, because our plane gives way
   to the field. Nine of 671's eleven rows hold again with it. What is owed now is where the charges come from, and the
-  example README is undecided.]*
-  *[Item 677 (`WEIGHT-677.md`): a magnetic charge weighs about 454 TeV, enough for a body's hole to keep it. The example
-  README just misses. One of about 4 × 10¹⁵ bits or more is held.]*
-  *[Item 679 (`ORIGIN-679.md`): the charges come from the bulk's own lines, always a north and a south together, by M's
-  principle. An ordinary magnet's lines squeezed to the hole's width make them on the spot. What squeezes the lines is
-  not known. The README's own fall can, if a billionth of it falls along our plane as matter that conducts.]*
-  *[Items 680 to 682 (`MATTER-680.md`): that last proposal is withdrawn, because matter is anything with rest mass and
-  the README has none. M's rule rests on the earlier work: an object can't go through as matter unless exotic matter
-  holds a passage open as wide as itself. In a held corridor magnetism can carry nearly all of that load. In the
-  passage here the bounce does the crossing, and magnetism keeps the hole on our plane. Whether the magnetic charges,
-  which have rest mass, may sit on the hole waits on M.]* *[Item 683 (`CORRIDORS-683.md`): the theorem has one corridor
-  with two destinations, a second universe (454) or a place in ours, and M puts the trip within ours after the current
-  one. The magnetic corridor is another object, set aside at 446. Exotic matter is not a thing in the bulk: it is how
-  gravity's leak reads from inside our plane, and along every light ray the bulk pays it back exactly.]*
-  *[Item 684 (`OTHERSIDE-684.md`): M doesn't take position 2 to share our surface or our gravity. On the board's reading
-  the other side of our plane is then more of our own bulk. The two sides are alike, and nothing pulls a small hole off
-  our plane any more. A body's needs about 25,000 magnetic charges and not 150 million, and maybe none. 83 of the 95 rows
-  stand. A second universe that keeps its own gravity can't be joined to ours through one arrangement of the bulk held
-  fixed for the sum, so B4a and B7 need a new argument for one.]*
-  *[Item 685 (`STILL-685.md`): M: the bulk "only appears still". Matter is motion in it, and the whole can only exist as
-  a superposition. With nothing outside the bulk that can be proved. And the bulk's motion doesn't join two such
-  universes either: light meets a horizon first, so the trip can't do without the bounce. A superposition could be what
-  joins them. That is not shown.]*
-  *[Item 686 (`CONDITIONS-686.md`): M ruled that it is entanglement, by the method equation on a closed index. Any
-  two cells of a closed index can share as many bits as they differ by, N for a README against a place that holds
-  none of it. How many are shared already, how sharing becomes an opening, and how it lasts through the write are
-  still to be shown. M also asks whether the bulk is made of energy conditions, each cell a universe with its own
-  combination. That holds together if the amounts are counted with the conditions. It is not ruled.]*
-  *[Item 687 (`MIMIC-687.md`): M ruled that each cell is a universe defined by its energy conditions and their
-  amounts, and said that entanglement is between two different geometries that mimic each other. In elements 119 to
-  122 an orbit that is hydrogen's own is about to open into a quite different one, and it does so where the two
-  levels match. The record's bounce can join two unlike worlds in the same way, by a map between their states, and a
-  fully shared state is exactly such a map. That nature uses it is not derived. How much is shared, and that all of
-  it is there at the bounce, are still to be shown.]*
-  *[Items 689 to 692 (`TABLES-689.md`, `POSITIONS-691.md`): M ruled that the entanglement between our cell and
-  position n is itself the map, and named eight positions. A README needs one shared bit for each of its own. If
-  what falls in is itself shared with position n, all of them are there at the bounce, in what came through together
-  with its partners. Of the positions, d(n), with half our gravity, has our atoms, takes our README as it is
-  written, and has a mouth of the same size and energy as ours at a person's README. Whether it is the corridor's
-  other end is M's to rule.]*
-  *[Item 693: M ruled that it isn't. The corridor's other end is whatever we choose to entangle to. The address is
-  the device's input (86, 116, 119), and any destination can be reached (427). How the choice is made is not
-  worked.]*
-  *[Item 694 (`ATTRACTION-694.md`): two cells that share anything attract, most where they match, and a cell and its
-  mirror image always do. M ruled that a turned sign makes another cell, so the other side of our plane is one. The
-  magnetic charges that hold a small hole are our mouth's and not README: the hole can't carry them out of our
-  universe, and they come back out here before it closes. Item 695: how one side singles out what it is entangled
-  with is still to be calculated.]*
-  *[Item 696 (`CHOOSING-696.md`): calculated. Choosing is sorting out what is shared already. One operation on our
-  side does it, if the positions don't share those parts among themselves. Our own matter can't tell which part is
-  whose, so that has to be given, as the address. What the hole shares with other positions works against the chosen
-  one.]*
-  *[Item 697 (`SQUEEZE-697.md`): how the magnetic charges get into the hole. Nothing has to squeeze lines there. The
-  first falls in by itself. For a body the last of 25,000 needs a push of 210 TeV, and all of them together 0.3
-  joules. How they are made and aimed is open. The rows take the aim as given, as they do for the README's own
-  energy.]*
-  *[Item 698 (`ROCKING-698.md`): a large hole comes back if it is pushed a little off our plane. O3 stands, and
-  no row lacks an argument now. How hard a large hole can be knocked is open.]*
-  *[Item 700 (`WORDING-700.md`): new words for B4a, B5a and B6 are drafted and wait on your ruling. On the map two
-  more things need explaining beside section 3's eight: how the device knows the address, and the mouth at our end.]*
-  *[Items 701 to 705. The four new wordings are in the register, and no row fails as worded (`JOIN-701.md`). M asked
-  at 702 to start on the open list and on what needs explaining: a body is 2.5 × 10²⁸ bits (`BITS-702.md`); light
-  alone writes it (`WRITE-702.md`), and the README stays whole (`lemmas/whole_write.py`); every cell with walls like
-  ours has our G₅, and a return always comes after the start (`CELLS-702.md`); what our end sees and the energy bill
-  (`SEEN-702.md`); our plane's inside (`INSIDE-702.md`); a new force (`FORCE-702.md`); phonons (`PHONONS-704.md`). At
-  705 the rows that rest on an underived ruling say so (`RULED-702.md`). The plan for what is left is `OPEN-702.md`.]*
-  *[Items 828 to 861: what is open now is eleven questions, in the order of the trip (`QUESTIONS-828.md`): what the
-  sharing does to the way; what writes the README so quickly; what rests the two planes apart and leaves our dark
-  energy right; by what law position n is realized here, which M has answered as the superposition's (860); how alike
-  our plane's two sides are; how the hole comes to be; what law turns the bits and pays 4 E for it; whether the
-  corridor keeps its own edge open; what sends all of it to n; what catches it there; and what says "now" to the build.
-  By M's 858 they are gone through when what is under way is done.]*
+  example README is undecided.]* *[Item 677 (`WEIGHT-677.md`): a magnetic charge weighs about 454 TeV, enough for a
+  body's hole to keep it. The example README just misses. One of about 4 × 10¹⁵ bits or more is held.]* *[Item 679
+  (`ORIGIN-679.md`): the charges come from the bulk's own lines, always a north and a south together, by M's principle.
+  An ordinary magnet's lines squeezed to the hole's width make them on the spot. What squeezes the lines is not known.
+  The README's own fall can, if a billionth of it falls along our plane as matter that conducts.]* *[Items 680 to 682
+  (`MATTER-680.md`): that last proposal is withdrawn, because matter is anything with rest mass and the README has none.
+  M's rule rests on the earlier work: an object can't go through as matter unless exotic matter holds a passage open as
+  wide as itself. In a held corridor magnetism can carry nearly all of that load. In the passage here the bounce does
+  the crossing, and magnetism keeps the hole on our plane. Whether the magnetic charges, which have rest mass, may sit
+  on the hole waits on M.]* *[Item 683 (`CORRIDORS-683.md`): the theorem has one corridor with two destinations, a
+  second universe (454) or a place in ours, and M puts the trip within ours after the current one. The magnetic corridor
+  is another object, set aside at 446. Exotic matter is not a thing in the bulk: it is how gravity's leak reads from
+  inside our plane, and along every light ray the bulk pays it back exactly.]* *[Item 684 (`OTHERSIDE-684.md`): M
+  doesn't take position 2 to share our surface or our gravity. On the board's reading the other side of our plane is
+  then more of our own bulk. The two sides are alike, and nothing pulls a small hole off our plane any more. A body's
+  needs about 25,000 magnetic charges and not 150 million, and maybe none. 83 of the 95 rows stand. A second universe
+  that keeps its own gravity can't be joined to ours through one arrangement of the bulk held fixed for the sum, so B4a
+  and B7 need a new argument for one.]* *[Item 685 (`STILL-685.md`): M: the bulk "only appears still". Matter is motion
+  in it, and the whole can only exist as a superposition. With nothing outside the bulk that can be proved. And the
+  bulk's motion doesn't join two such universes either: light meets a horizon first, so the trip can't do without the
+  bounce. A superposition could be what joins them. That is not shown.]* *[Item 686 (`CONDITIONS-686.md`): M ruled that
+  it is entanglement, by the method equation on a closed index. Any two cells of a closed index can share as many bits
+  as they differ by, N for a README against a place that holds none of it. How many are shared already, how sharing
+  becomes an opening, and how it lasts through the write are still to be shown. M also asks whether the bulk is made of
+  energy conditions, each cell a universe with its own combination. That holds together if the amounts are counted with
+  the conditions. It is not ruled.]* *[Item 687 (`MIMIC-687.md`): M ruled that each cell is a universe defined by its
+  energy conditions and their amounts, and said that entanglement is between two different geometries that mimic each
+  other. In elements 119 to 122 an orbit that is hydrogen's own is about to open into a quite different one, and it does
+  so where the two levels match. The record's bounce can join two unlike worlds in the same way, by a map between their
+  states, and a fully shared state is exactly such a map. That nature uses it is not derived. How much is shared, and
+  that all of it is there at the bounce, are still to be shown.]* *[Items 689 to 692 (`TABLES-689.md`,
+  `POSITIONS-691.md`): M ruled that the entanglement between our cell and position n is itself the map, and named eight
+  positions. A README needs one shared bit for each of its own. If what falls in is itself shared with position n, all
+  of them are there at the bounce, in what came through together with its partners. Of the positions, d(n), with half
+  our gravity, has our atoms, takes our README as it is written, and has a mouth of the same size and energy as ours at
+  a person's README. Whether it is the corridor's other end is M's to rule.]* *[Item 693: M ruled that it isn't. The
+  corridor's other end is whatever we choose to entangle to. The address is the device's input (86, 116, 119), and any
+  destination can be reached (427). How the choice is made is not worked.]* *[Item 694 (`ATTRACTION-694.md`): two cells
+  that share anything attract, most where they match, and a cell and its mirror image always do. M ruled that a turned
+  sign makes another cell, so the other side of our plane is one. The magnetic charges that hold a small hole are our
+  mouth's and not README: the hole can't carry them out of our universe, and they come back out here before it closes.
+  Item 695: how one side singles out what it is entangled with is still to be calculated.]* *[Item 696
+  (`CHOOSING-696.md`): calculated. Choosing is sorting out what is shared already. One operation on our side does it, if
+  the positions don't share those parts among themselves. Our own matter can't tell which part is whose, so that has to
+  be given, as the address. What the hole shares with other positions works against the chosen one.]* *[Item 697
+  (`SQUEEZE-697.md`): how the magnetic charges get into the hole. Nothing has to squeeze lines there. The first falls in
+  by itself. For a body the last of 25,000 needs a push of 210 TeV, and all of them together 0.3 joules. How they are
+  made and aimed is open. The rows take the aim as given, as they do for the README's own energy.]* *[Item 698
+  (`ROCKING-698.md`): a large hole comes back if it is pushed a little off our plane. O3 stands, and no row lacks an
+  argument now. How hard a large hole can be knocked is open.]* *[Item 700 (`WORDING-700.md`): new words for B4a, B5a
+  and B6 are drafted and wait on your ruling. On the map two more things need explaining beside section 3's eight: how
+  the device knows the address, and the mouth at our end.]* *[Items 701 to 705. The four new wordings are in the
+  register, and no row fails as worded (`JOIN-701.md`). M asked at 702 to start on the open list and on what needs
+  explaining: a body is 2.5 × 10²⁸ bits (`BITS-702.md`); light alone writes it (`WRITE-702.md`), and the README stays
+  whole (`lemmas/whole_write.py`); every cell with walls like ours has our G₅, and a return always comes after the start
+  (`CELLS-702.md`); what our end sees and the energy bill (`SEEN-702.md`); our plane's inside (`INSIDE-702.md`); a new
+  force (`FORCE-702.md`); phonons (`PHONONS-704.md`). At 705 the rows that rest on an underived ruling say so
+  (`RULED-702.md`). The plan for what is left is `OPEN-702.md`.]* *[Items 828 to 861: what is open now is eleven
+  questions, in the order of the trip (`QUESTIONS-828.md`): what the sharing does to the way; what writes the README so
+  quickly; what rests the two planes apart and leaves our dark energy right; by what law position n is realized here,
+  which M has answered as the superposition's (860); how alike our plane's two sides are; how the hole comes to be; what
+  law turns the bits and pays 4 E for it; whether the corridor keeps its own edge open; what sends all of it to n; what
+  catches it there; and what says "now" to the build. By M's 858 they are gone through when what is under way is done.]*
 - **612's two questions.** Is the large-small swap needed when we pass through the bulk rather than seat in it
   (M-PASS-NOT-SEAT)? Does every witness cell carry its own time (M-CELL-TIME)? 613 read the measure term in a frame
   with a clock in each cell. No instrument or record section answers the first.
@@ -562,14 +549,13 @@ checks): M says what sits in the middle: a hole, and it is the README itself. Bo
 hold it, and in one instant its signs flip and it is let go. Only this shape goes through the chain without a clash,
 with 27 joints open. Its lines would empty it in less than a blink, and only a quick write keeps it full. The place of
 the flip owes 4 E below nought, and no known law pays.]*
-5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes.
-   For a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
-   temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance), and where the
-   emitter's E5(N) comes from.
-   *[Item 734: worked in `SEEN-702.md`.]*
-   *[Item 785: on the rows' black hole. In an open corridor E is spent here and comes out there (`ENERGY-785.md`).]*
-   *[Item 850: on the one hole the bill is about one and a half E. Half of E glows out during the write, half of that
-   on our side, in less than a thousandth of a second.]*
+5. **The emitter and the energy bill.** A trip costs E, and E is radiated back into our universe as the face closes. For
+   a body that is 1.6e18 to 4.1e19 J over 11 hours to 26 minutes, a mean power of 4e13 to 3e16 W, at a Hawking
+   temperature of 1e12 to 3e13 K. *Missing:* what an observer at position 1 receives (spectrum, power, safety distance),
+   and where the emitter's E5(N) comes from. *[Item 734: worked in `SEEN-702.md`.]* *[Item 785: on the rows' black hole.
+   In an open corridor E is spent here and comes out there (`ENERGY-785.md`).]* *[Item 850: on the one hole the bill is
+   about one and a half E. Half of E glows out during the write, half of that on our side, in less than a thousandth of
+   a second.]*
 6. **Is it travel?** What arrives is a copy built to the README (86: "if the original matter did not travel, a copy").
    The identity core is one of five counts (H-WHICH-COUNT). *Missing:* nothing the math can supply. The narrative
    should say plainly that the theorem proves a transmission and a reconstruction.

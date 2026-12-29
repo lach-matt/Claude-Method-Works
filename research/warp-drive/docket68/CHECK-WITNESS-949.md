@@ -61,9 +61,10 @@ is closed here. That 163 speaks of running out at all is a reading: M said it of
 - **Against M's 861 or 740?** In the words, not in the sums. What ends the superposition is the README's own witness
   (740), the glow is none (861), and "by me" comes with that or after. 145's two are the README and the corridor.
 - **Whole or pieces.** *The odds, 1 in k, are the plain law's, if it goes whole and nothing is chosen.* But by the plain
-  law it goes as 2e28 quanta, each its own way: all to n has the chance 8^(−2e28) with eight places (k11; Lean
-  `whole_is_rare`). *So the page's "163 decides" needs a law that nobody has.* 852 and 856 speak of where a universe is,
-  not of where a README goes. 693, "whatever we chose", goes against even odds.
+  law of a lone hole's glow it goes as 2e28 quanta, each its own way (along whole lines all can go one way, 960): all to
+  n has the chance 8^(−2e28) with eight places (k11; Lean `whole_is_rare`). *So the page's "163 decides" needs a law
+  that nobody has.* 852 and 856 speak of where a universe is, not of where a README goes. 693, "whatever we chose", goes
+  against even odds.
 - **Does the list shared beforehand change the odds?** *Exact, by the plain law:* nothing that n holds shows in any other
   place by itself; a hole full of shared bits is to them like any hole of its weight (READ, `SHARE-873.md`, 3). So by
   itself it moves no odds. *The rest is closed here.*

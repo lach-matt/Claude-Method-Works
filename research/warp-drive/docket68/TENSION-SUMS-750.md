@@ -15,9 +15,9 @@ hold, its area over 4G₅. *l5* is the bulk's least length. Pairs of figures are
    five dimensions, and only if one compares an average with a margin (section 2).
 3. **The strings of your 676 can be worked out, and as they stand they don't do it.** Their tension is fixed. They'd
    snap, they don't fit in the mouth as strings, and left alone they'd open one of the wrong size.
-4. **The record's count of magnetic lines is too low** (computed). `COLD-SUMS-748.md` has 3.4 × 10¹³. It takes our
-   plane as stiff. By 676's own law (`FIELD-PROOF.md`, P3) it is 1.4 × 10¹⁷ or 3.6 × 10¹⁸, and they weigh 2 × 10⁴ or
-   6 × 10⁵ E outside, not 3.3. That law itself gives out 1,000 or 150,000 times before that (estimate).
+4. **The record's count of magnetic lines is too low** (computed). `COLD-SUMS-748.md` has 3.4 × 10¹³. It takes our plane
+   as stiff. By the cos² law we took with 676 (`FIELD-PROOF.md`, H6 and P3) it is 1.4 × 10¹⁷ or 3.6 × 10¹⁸, and they
+   weigh 2 × 10⁴ or 6 × 10⁵ E outside, not 3.3. That law itself gives out 1,000 or 150,000 times before that (estimate).
 5. **A cold mouth weighs 2 E or more,** whatever ordinary thing holds it (exact, conditions in section 6).
 6. **Nothing can be fed into position n's mouth.** It is white: nothing goes in there (exact). So lines through both
    mouths have to be there from the first moment (deduced).

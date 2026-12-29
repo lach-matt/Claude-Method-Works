@@ -12,8 +12,9 @@ times more. So we aren't "gone by now if g is over 0.25", but over 1.5. Three mo
 clings to our plane and leaves ℓ's number as it was,** so ℓ isn't felt that way; (b) **the "one way left" shuts too, by
 M's own words;** (c) the "lead" is a fit after the fact.
 ## 0. What goes against it, first
-1. *Section 1 is by 729's law,* tuned, its sheets put in by hand; none is known. If M's one constant holds to the letter
-   and 638's walls step instead, no law is written, and nobody can say what our plane does.
+1. *Section 1 is by 729's law,* tuned, its sheets put in by hand; none is known. If the one constant (the board's
+   reading of 641) holds to the letter and 638's walls step instead, no law is written, and nobody can say what our
+   plane does.
 2. *g and N are free,* and g moves by 0.24 to 8 times with the way of counting (READ, `HEAVY-659.md`, 3). So at g = 1,
    671 against the 442 that our age asks is no verdict. 3. The wager's second half is won on paper only (441).
 ## 1. The life of our plane
@@ -45,10 +46,10 @@ M's own words;** (c) the "lead" is a fit after the fact.
 Right (exact), but it doesn't derive like sides: the plane is neutral by the law's mirror (`LAW-729.md`, 1; k14). *It
 trades one assumption for two weaker ones:* the law has a mirror, and no sheet lies close by on one side only.
 ## 3. Unlike pulls, unlike walls
-- *Unlike pulls force a charge:* holds. **But M works under one constant for the bulk** (641, 839), so F's last way,
-  unlike walls under one pull, is the main case. In 638's own shape, a sum, it can't be: one pull makes parallel sheets
-  alike (exact, k11; Lean `sum_shape`). It takes a sheet that leans, with no charge of the pull. *So f17 in F; but its
-  second crossing leans on the first and holds no gravity of its own* (k13).
+- *Unlike pulls force a charge:* holds. **But the board works under one constant for the bulk** (its reading of 641), so
+  F's last way, unlike walls under one pull, is the main case. In 638's own shape, a sum, it can't be: one pull makes
+  parallel sheets alike (exact, k11; Lean `sum_shape`). It takes a sheet that leans, with no charge of the pull. *So f17
+  in F; but its second crossing leans on the first and holds no gravity of its own* (k13).
 - **There the same step comes back, one floor down.** One and the same wall pushes 8 before the leaning sheet and 5 after
   (exact, k12). "A push that differs from cell to cell is an amount" (READ, `CLOCK-732.md`, 1). So the edge between is
   charged, and moves with its sheet (deduced). *Else* a bare number for each sort of wall, without end: 380, 687.

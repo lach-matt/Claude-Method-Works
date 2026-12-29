@@ -4,9 +4,9 @@ Script: `lemmas/onehole_834.py` (o1 to o15, 15 wrong versions, all caught, 34 s 
 is ruled out (746), no ruling is a proof (441). *Closed here: how shares are found or read, coupled sides, light that
 keeps a face quiet.* Pairs: smallest; largest ℓ. **Words.** *c*: the hole's radius; it weighs E. *Clock*: light's time
 over c, 2.8e-26; 7e-25 s. *s*: half a plane's push. *Edge*: where a plane meets the hole's face. *Lines*: 676's; their
-count P in c²; *crowding* b, how dense they are at the edge. They last a write up to b = 1.4, some clocks up to 2.9
-(READ). *Distance*: between the planes, in c. *Hold*: force back for a unit of shift, in s c. *Stroke*: E gone within a
-clock or two.
+count P in c²; *crowding* b, how dense they are at the edge. By our own estimate they last a write up to b = 1.4, some
+clocks up to 2.9 (READ). *Distance*: between the planes, in c. *Hold*: force back for a unit of shift, in s c. *Stroke*:
+E gone within a clock or two.
 
 **The answer.** *Steady: yes in depth, in the round and against dents; free sideways.* *Let go:* it hangs on the pace.
 **At a true stroke, with the lines whole and at rest in the middle, the planes stay joined by a tube that opens for
@@ -31,7 +31,8 @@ alone don't change that. Lines and a hand together do.
 4. **Nothing holds it sideways** (section 1, b). Its own glow alone puts it 17; 1,800 c off in the shortest write.
    *[Item 850 (`EDGE-850.md`, `CHECK-EDGE-850.md`): without its lines. With them its glow and the write's stream shove
    it 2e4; 7e5 c in the quick write, 2e5; 3e6 c in the shortest.]*
-5. **So near a second plane costs the dark energy** 5e17; 2e23 times ours at 1.6 c, 7 times worse than at 4.2 (o7).
+5. **So near a second plane costs the dark energy, by our own picture of it (653, 665, 667, 761),** 5e17; 2e23 times
+   ours at 1.6 c, 7 times worse than at 4.2 (o7).
 6. *Until it is let go nothing gets over* (exact, READ, `CORE-792.md`, 5). A bare narrowest sphere owes 4 E, whatever
    passes (READ, 836). Charge on the lines owes only the throat's room, 3e-5; 1e-3 E.
 7. **I leave out how E itself pushes the planes as it goes** (assumed). It is 8e8; 5e11 times what a plane's push bears

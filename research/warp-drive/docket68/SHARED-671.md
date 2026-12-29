@@ -17,8 +17,8 @@ Then sections 2 and 4 don't apply: G₅ is Gℓ again, the pull off our plane is
 dark matter or about half our hole's energy.]*
 
 **In short.**
-- **Your tide is right, and it is exact.** What goes in on our side goes out on position 2's. The small part left over
-  is the dark energy.
+- **Your tide fits, and on the light field's law of 665 it is exact.** What goes in on our side goes out on position
+  2's. The small part left over is the dark energy.
 - **71 of the 95 rows stand** with gravity shared. 13 need an argument the record doesn't have. **11 don't hold as
   they are worded.**
 - **Nine of the eleven have one cause, and it is serious.** With gravity shared, a small hole does not stay on our

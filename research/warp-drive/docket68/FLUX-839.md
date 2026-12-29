@@ -1,13 +1,13 @@
 # Does magnetism steer gravity's leak, and how long do such universes last? (item 839 with 840, helper B)
-*[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
-it means the lowest state: the least motion, and never none.]*
-*[A helper's page, 2026-12-28. Second reader: `CHECK-FLUX-839.md`; its corrections are worked in and marked F2.]*
-Script: `lemmas/flux_839.py` (x1 to x17, 18 broken copies, all caught, 3 s; own code). I opened no print; what print has
-is from `LIT-839.md` (no second reader), its laws worked again here (x17). Pairs: smallest; largest ℓ. 441, 484, 746
-hold. **Kept, as M asks:** one gravity for the bulk (G8, or G5 where the walls stay) and one constant for it. Our
-plane's two sides are taken alike. **Words.** *Lines*: magnetic lines. *g*: their gravity over ours. *Reach*: ℓ of our
-plane, *a* of a wall (1.5 to 6 l5, READ `SIGMA-638.md`). *Grain*: the bulk's smallest length. *Push*: a plane's tension;
-it *keeps step* if it still fits the bulk's bend, so that the sky stays flat. *Least wall*: 729's.
+*[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk, it
+means the lowest state: the least motion, and never none.]* *[A helper's page, 2026-12-28. Second reader:
+`CHECK-FLUX-839.md`; its corrections are worked in and marked F2.]* Script: `lemmas/flux_839.py` (x1 to x17, 18 broken
+copies, all caught, 3 s; own code). I opened no print; what print has is from `LIT-839.md` (no second reader), its laws
+worked again here (x17). Pairs: smallest; largest ℓ. 441, 484, 746 hold. **Kept, as M asks:** one gravity for the bulk
+(G8, or G5 where the walls stay) and one constant for it. Our plane's two sides are taken alike. **Words.** *Lines*:
+magnetic lines. *g*: their gravity over ours. *Reach*: ℓ of our plane, *a* of a wall (1.5 to 6 l5, both ends our own
+choice, `PERSPECTIVE-637.md`). *Grain*: the bulk's smallest length. *Push*: a plane's tension; it *keeps step* if it
+still fits the bulk's bend, so that the sky stays flat. *Least wall*: 729's.
 
 **The answer.** *Yes, magnetism steers the leak, by a short rule (exact): what pushes across the depth holds gravity
 closer to the plane, and more leaks in; what pulls along the depth lets it spread, and less does.* **Of M's "stronger or
@@ -87,8 +87,8 @@ away. Lines that run straight *down* it lower G, and they split light's cones (6
   (computed from the 7.1 TeV of `BULK-635.md`). In a room of l5's size with our ℓ one line is the leap of row 3. Only
   for the smallest ℓ and a room of 4e-15 to 2e-14 m could the next line be a gentle step (estimate).
 - **So what is left of 839 in our own shape is the walls.** 729's own unused line, "Keep K8 and let a step", is row 4.
-  It keeps M's constant. The walls need only be weaker by one part in 1e33 to 1e40. *If* 754 is right that they are
-  magnetic, then "a weaker magnetic force allows for a greater gravity", up to row 4's strongest.
+  It keeps the bulk's one constant. The walls need only be weaker by one part in 1e33 to 1e40. *If* 754 is right that
+  they are magnetic, then "a weaker magnetic force allows for a greater gravity", up to row 4's strongest.
 ## 3. Steps
 - **729's push, N steps:** the next one up is (N+1)/N, *half again at the most* if d(n) exists (N even). Top: 9 times.
 - **Lines in a closed room:** one fewer gives about (ℓ/R₀)/√(3N) times ours. **A magnetic wall of M steps:** one less

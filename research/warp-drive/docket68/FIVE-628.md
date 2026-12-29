@@ -33,8 +33,8 @@ route A's result is below, after its steps.]*
   and Ogushi, hep-th/0209242) and MNSS's conformal fields; none of them does the graviton.
 
 **Route A, the one the board can compute.**
-1. The bulk's law is Einstein's exactly (B8), so the only bulk quantum field is the graviton. It is the primordial
-   gravity field of your 587-588 and 606.
+1. If the bulk holds gravity alone, its only quantum field is the graviton. B8 doesn't say so, and since 649, 659 and
+   676 it holds more. It is the primordial gravity field of your 587-588 and 606.
 2. Under your 608, the vacuum energy is the dark energy: no classical offset. Then the graviton's measure term is
    all of δσ, which fixes λ in δσ = λ⁴ħc/ℓ⁴, and so ℓ.
 3. The computation: the graviton's five transverse-traceless polarizations are massless, minimally coupled fields in
@@ -130,8 +130,9 @@ not fix q. q is our Planck length in the bulk's lengths, and gravity's own vacuu
 energy is our small excess over it. The walls' own quantum energy is next. ℓ is still open.]*
 
 *[Item 652 (`WALLS-652.md`): the walls' quantum energy and matter's are both push, exactly, with no number of their own.
-So route A now rests on one law, M's of 630: everything uniform on a wall or crossing balances the pull, and the dark
-energy is what is left of gravity's own energy. It is not proved. The leak is 7.1 to 7.7 at 8.24 μm.]*
+So route A now rests on one law, in the board's words, which M accepted as a named reading (653): everything uniform on
+a wall or crossing balances the pull, and the dark energy is what is left of gravity's own energy. It is not proved. The
+leak is 7.1 to 7.7 at 8.24 μm.]*
 
 *[Item 653 (`LAW-653.md`): M accepts the law as a named reading, and it follows from the premises of M's paper. The same
 paper's one light cone rules gravity's leak out, as it rules out α. If that stands, route A goes back to 649: a separate

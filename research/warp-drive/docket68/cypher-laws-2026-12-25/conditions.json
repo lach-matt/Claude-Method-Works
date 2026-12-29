@@ -31,7 +31,7 @@
   "id": "C02",
   "short": "one light cone",
   "words": "Every front, gravity's own too, keeps to one light cone, in the bulk as well.",
-  "state": "holds by ruling (328)",
+  "state": "holds by ruling (328); since 755 for the README only",
   "source": "ruling 328; RULED-PROOF.md 3",
   "cells": [
    [
@@ -113,7 +113,7 @@
   "id": "C06",
   "short": "empty round our mouth",
   "words": "The space round our mouth is empty: nothing of its own stands there.",
-  "state": "holds by ruling (130)",
+  "state": "holds by ruling as we read it (130; kept at 746)",
   "source": "ruling 130; WHICH-742.md row 13",
   "cells": [
    [
@@ -254,7 +254,7 @@
   "id": "C13",
   "short": "throat as wide as the mouth",
   "words": "The narrowest place on the way is as wide as the mouths.",
-  "state": "holds by ruling (131, 162, 741)",
+  "state": "holds by ruling as we read it (131, 162, 741; kept at 746)",
   "source": "PLANES-MEET-742.md 2 and 4",
   "cells": [
    [
@@ -318,7 +318,7 @@
   "id": "C17",
   "short": "nought or more in sum on each ray",
   "words": "Added up along each light ray that goes through, energy isn't below nought.",
-  "state": "holds by ruling (183)",
+  "state": "holds by ruling as we read it (183; kept at 746); false for a ray through the bounce (726)",
   "source": "ruling 183; WARPTHEOREM.md clause (Z)",
   "cells": [
    [
@@ -490,7 +490,7 @@
   "id": "C25",
   "short": "n's energy builds the copy",
   "words": "The whole energy E of position n's mouth goes, at its closing, into building the copy.",
-  "state": "holds by ruling (110, 111)",
+  "state": "holds by ruling as we read it (110, 111; kept at 746)",
   "source": "rulings 110, 111, 240; rows E2xs, E3, R5",
   "cells": [
    [
@@ -527,7 +527,7 @@
   "id": "C27",
   "short": "the light has just E",
   "words": "The light that carries the README has in all just the README's energy E.",
-  "state": "holds by ruling (133)",
+  "state": "holds by ruling as we read it (133; kept at 746)",
   "source": "ruling 133; WHICH-742.md row 6",
   "cells": [
    [
@@ -659,7 +659,7 @@
   "id": "C34",
   "short": "the inside goes over as one",
   "words": "The whole inside goes over as one, and not patch by patch.",
-  "state": "holds by ruling (163, 724)",
+  "state": "holds by ruling (724); 163 was said of the hold (960)",
   "source": "BOUNCE-PROOF.md 4",
   "cells": [
    [
@@ -674,7 +674,7 @@
   "id": "C35",
   "short": "the same run backwards",
   "words": "The inside's state looks the same run backwards.",
-  "state": "holds by ruling (273 (a))",
+  "state": "holds by ruling as we read it (273); the mirror is our own",
   "source": "BOUNCE-PROOF.md H5",
   "cells": [
    [
@@ -1249,7 +1249,7 @@
   "id": "C66",
   "short": "the magnetic bulk",
   "words": "The bulk is filled with magnetic charge, and light's strength follows the heavy field across our plane.",
-  "state": "holds by ruling (675, 676)",
+  "state": "holds by ruling (676); how light fades is our own pick (675)",
   "source": "those rulings; row MB",
   "cells": [
    [
@@ -1507,7 +1507,7 @@
   "id": "C80",
   "short": "it weighs exactly E",
   "words": "What stands at our mouth weighs exactly the README's energy E.",
-  "state": "holds by ruling (133)",
+  "state": "holds by ruling as we read it (133)",
   "source": "ruling 133; row G1",
   "cells": [
    [

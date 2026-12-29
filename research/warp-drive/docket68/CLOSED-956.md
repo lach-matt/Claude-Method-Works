@@ -105,9 +105,10 @@ there in our own bulk.** A capped one has no edge at all (the draft's Lemma B16)
 ## 6. Closed, finite, and without a last one (958)
 - **Exact:** a sheet has no width in the hidden ways, so any stretch has places without number. Down the depth gravity is
   halved each 0.35 ℓ, then faster; *all* its halvings, without a last, lie above the foot, within 82; 73 ℓ (a6).
-- **One arrangement allows** any number of sheets under one top, each weaker than the one above: straight if the constant
-  steps at each, leaning with M's one constant (rec, 947). **It forbids** two like tops with a deep floor between. How
-  many thick walls stand side by side is a count for one arrangement (948), never for the bulk (820, 897).
+- **One arrangement allows** any number of sheets under one top, each weaker than the one above: straight if the
+  constant steps at each, leaning with one constant for the whole bulk (rec, 947). **It forbids** two like tops with a
+  deep floor between. How many thick walls stand side by side is a count for one arrangement (948), never for the bulk
+  (820, 897).
 - *With 247:* closed, for nothing lies outside and the skin has no edge; never closed off, for inward there is no last.
 ## 7. Verdict
 The bulk is closed all round and endless inward, as M says, and 638 has been that shape all along. That no way is

@@ -11,10 +11,10 @@ law. *Lanes*: tracks along the lines.
 weighs nothing by itself. Sharing says what the inside is and whom it is joined with, and a full count is a floor under
 the size.
 
-**After them: (Q2) the weight opens the hole; the sharing makes that hole the corridor. It also holds two
-things of it, once it is nearly full.** *Opens:* E within r does, with everything shared or nothing (exact). *Holds:*
-the size, once all N are in, and the whole as one, from w = 0.71 on. Not the place, the planes, or the edge at n. *And
-it does what weight can't:* it gives the inside a far side.
+**After them: (Q2) the weight opens the hole; the sharing makes that hole the corridor, if a hole's room is what it
+shares (0.5). It also holds two things of it, once it is nearly full.** *Opens:* E within r does, with everything shared
+or nothing (exact). *Holds:* the size, once all N are in, and the whole as one, from w = 0.71 on. Not the place, the
+planes, or the edge at n. *And it does what weight can't:* it gives the inside a far side.
 
 **M's order can be kept word for word if two counts are told
 apart.** What the two *positions* share is full before the opening (842, 741). What of it lies *in the hole* fills with

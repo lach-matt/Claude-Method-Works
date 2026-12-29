@@ -510,6 +510,8 @@ def words():
             old = " ".join(pair[1].replace("¦", "|").split())       # worked in: the new words stand, once
             if pair[0].startswith("No second reader yet"): old = "Second reader: `CHECK-QUESTIONS-939.md`"
             if m.group(1).startswith("M-RULINGS"): continue         # there they went into notes under the items
+            if m.group(1) == "QONE-939.md" and "Gravity's own law is of the first sort" in old:
+                old = old.replace("Gravity's own law is", "903's law is")                 # item 962 put it so
             c = text.count(old) if text is not None else 0
             if c != 1: bad += 1; print("   stands %d times in %s: %s" % (c, m.group(1), old[:90]))
         if m.group(2).count("» → «") != len(re.findall(r"«(.*?)» → «(.*?)»(?= · «| ?$)",

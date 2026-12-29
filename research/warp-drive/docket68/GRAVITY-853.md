@@ -9,9 +9,10 @@ pull, as a part of Newton's.
 **The answer.** *Today's data prefer no place on the scale. Nobody sees an extra pull, so t = 1, every t down to 0, and
 leaning are all still open; what is shut out is pairs of t and room.* At 95 a plane by itself has a room under **14.6
 µm** if its sides are alike, 12.6 at t = ½, 7.3 at t = 0; a leaning one may have some 45 to 65. *(V2)* A plane by
-itself, with one bend on each side, and a room of 10.6 µm would need t over 0.30. At 7.43, the one length the record has
-a reason for, all but t under 0.02 is open. **And two distances can't tell leaning from a summit of our own: they show
-whether another plane is near, not whether it is stronger or weaker** *(V2)*.
+itself, with one bend on each side, and a room of 10.6 µm would need t over 0.30. At 7.43, an old mark from a closed
+circle and not from our bulk (639, 648), the one length the record had a reason for, all but t under 0.02 is open. **And
+two distances can't tell leaning from a summit of our own: they show whether another plane is near, not whether it is
+stronger or weaker** *(V2)*.
 
 ## 0. What goes against us, first
 1. **A limit is no measurement.** Two balances see nought, both within one error *(V2)*. A

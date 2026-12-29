@@ -16,7 +16,8 @@ show only multiplied, at one place. In M's trip that is their lines and their ma
 is there.**
 ## 0. What goes against it, first
 1. **Most of the trace is a sum, not data.** Ten parts are measured, our own. The depth's size lies between two limits.
-   The other 25 rest on the adopted shape alone.
+   The other 25 rest on the adopted shape alone, and by the walls that shape bends so hard that Einstein's law is at its
+   edge (`EMPTY36-902.md`, 0.5).
 2. **At rest c(n)'s sign leaves no mark in the bulk** (exact): 638's shape holds no lines (READ `FLUX-839.md`, 4).
 3. *An open room by itself is alike every way* (exact): in free fall nobody can tell which. The address needs the sheets.
 4. **z(n) has no carrier:** no law of ours ties the weak force to the bulk. *And by reason the two 36s don't agree* (5).

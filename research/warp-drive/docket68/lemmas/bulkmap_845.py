@@ -303,7 +303,8 @@ RULERS = [
      "Free. The leak, the depth, Planck length, light by the shared beat and what an energy counts for all go along "
      "with it."],
     ["push", ["Its plane's", "push"], "ratio", ["it decides first:", "short falls in,", "a hair over", "thins out"],
-     "One that fits goes along with gravity, to {push} times ours; by the law of 729 to 9 (read). To last our age it "
+     "One that fits goes along with gravity, to {push} times ours; to 9 by the law we wrote at 729, if our heavy "
+     "field's strength is one. To last our age it "
      "has to fit to 1 part in {fit}", "exact", "Free. What it misses by is that universe's dark energy."],
     ["sides", ["How alike", "the two sides"], "ratio", ["gravity its", "own, or a", "neighbour's"],
      "From 1, alike, over 0 to below 0, leaning on a stronger one", "exact",
@@ -454,8 +455,9 @@ def words(row, way, mark):
         ("ours", "shape"): "Yes, by the sums: small shakes, thin walls (read).",
         ("ours", "sky"): "No. It flies apart slowly, 2.7 times wider in 17.5 billion years.",
         ("ours", "own_gravity"): "Only if both our sides fall away. That is still to be shown (705).",
-        ("ours", "push_by_a_law"): "No. It fits to 1 part in 10⁷¹; 10⁶², by a match. Your law of 653 asks for the "
-        "fit, and your light field of 665 would bring us to it in the end. Nothing we know makes it from the start.",
+        ("ours", "push_by_a_law"): "No. It fits to 1 part in 10⁷¹; 10⁶², by a match. The balance of 653 asks for the "
+        "fit (our words, your yes, no proof), and the law we chose for your light field would bring us to it in the "
+        "end. Nothing we know makes it from the start.",
         ("ours", "matter"): "Most of it: 82 of the first 90 elements last.",
         ("ours", "depth"): "Doesn't apply. It is the yardstick for depth.",
         ("depth", "sky"): "No. It flies apart as ours does.",
@@ -659,7 +661,8 @@ def said(d):
             "%.2f nm to %.1f µm" % (d["depth"]["half"] * ELLS[0] * 1e9, d["depth"]["half"] * ELLS[1] * 1e6),
             "last %.0f billion years in all" % d["consts"]["crunch"][0],
             "From %.1f times on" % d["consts"]["none_from"],
-            "%s places, %d of them where four sheets cross" % (format(d["regions"]["every"][0], ","), d["regions"]["every"][1])]
+            "%s places, %d of them where four sheets " \
+            "cross" % (format(d["regions"]["every"][0], ","), d["regions"]["every"][1])]
 
 
 def bill():

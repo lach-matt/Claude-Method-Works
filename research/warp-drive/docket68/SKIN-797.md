@@ -102,12 +102,12 @@ plain empty hole (exact). With a fixed weight a hair below nought, at the one he
 *The sum:* **identity.** *Black and white as one, each side seeing half:* exact for the push. *A nought force:* **exact,
 if the size is given.** *Holds still:* in the round; all lumps but the lean. *Turns the clocks:* yes. *Turns light:*
 **no.** **What would make it a law:** *(C3)* *where the two faces meet, each patch holds all the bits it can, two to 4
-G5, one for each face; they weigh nothing, and none can be pressed out while the corridor is open.* It is M's 162 and
-133, written for each patch. **Tests on paper:** (1) does the lean stop, sewn, before a long write ends? *(C: no.)* (2)
-Does counting a face's bits give the seam a bend term, L near 2 l5, of the right sign? *(C8)* Not by the count (exact):
-its weight stays nought. L needs a reason of its own. (3) Do the bits shared across light's sphere peak at N? **What
-broke:** I first called every lump steady. **Least sure:** the 32; the warm column. **Print:** P1 1201.2678; P2
-2612.23158.
+G5, one for each face; they weigh nothing, and none can be pressed out while the corridor is open.* It is our own law,
+made from M's 797, 162 and 133, written for each patch. **Tests on paper:** (1) does the lean stop, sewn, before a long
+write ends? *(C: no.)* (2) Does counting a face's bits give the seam a bend term, L near 2 l5, of the right sign? *(C8)*
+Not by the count (exact): its weight stays nought. L needs a reason of its own. (3) Do the bits shared across light's
+sphere peak at N? **What broke:** I first called every lump steady. **Least sure:** the 32; the warm column. **Print:**
+P1 1201.2678; P2 2612.23158.
 
 **For M, in plain words.** That the two faces together give just the missing push had to come out so: it is one sum read
 twice, and it pays for nothing by itself. But your "nought force" has an exact meaning. If the place where the faces

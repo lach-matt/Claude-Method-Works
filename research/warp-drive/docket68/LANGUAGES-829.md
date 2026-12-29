@@ -112,12 +112,12 @@ n, whole and in order, with its energy. (5 not shown.) The corridor shuts. Nothi
 closed. What came out reaches each part of the copy, and the energy goes by. (2 not shown.) Their matter becomes the
 body, under their laws. (2 not shown.) The copy stands at n, the same as the object, and the corridor is gone.
 ## 6. For M, in plain words
-You asked for one statement that any mathematical language can check. Here it is again, mended. Six languages went
-over it, each by its own road, and none contradicts another. That says it is written soundly, not that the trip works:
-they all read the same file. The last time they found that on paper your copy could stand at n though the corridor
-never opened. That is closed. Now each step waits for all that it needs, and a proof program has checked two things:
-with everything there, your trip gets from its start to its end; and there is no short cut. Everything means
-twenty-three things that nobody has yet, and two amounts that nobody has measured. One thing goes against us at the
-largest reach of the bulk. You have said what keeps the edge open: the corridor itself. The one law we have found that
-would do it is far too weak there. At the smallest reach it may just do. So a better law is still owed, and that is
-ours to find.
+You asked for one statement that any mathematical language can check. Here it is again, mended. Six languages went over
+it, each by its own road, and none contradicts another. That says it is written soundly, not that the trip works: they
+all read the same file. The last time they found that on paper your copy could stand at n though the corridor never
+opened. That is closed. Now each step waits for all that it needs, and a proof program has checked two things: with
+everything there, your trip gets from its start to its end; and there is no short cut. Everything means twenty-three
+things that nobody has yet, and two amounts that nobody has measured. One thing goes against us at the largest reach of
+the bulk. You have said what keeps the edge open: the corridor itself. The one law we have found that would do it is far
+too weak there. At a reach of up to two millionths of a millimetre it may just do. So a better law is still owed, and
+that is ours to find.

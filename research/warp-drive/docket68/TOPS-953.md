@@ -35,8 +35,8 @@ nothing on it. *Straight moment*: the "now" of one who drifts evenly. *Run on*: 
   sheet pushes outward W is the largest of its flat pieces, and that bends upward (Lean `any_number`). Two equal tops
   would have one as high midway (Lean `one_top`): one level top. An endless crowd, sheets that end at seams, a sky
   driven by dark energy alone: all in it. ∎ *Seams that weigh* take out a wedge (READ, hep-th/9909001, p. 4): same law.
-- **From the top no straight way comes up again** (Lean `never_comes_up`), **and with M's one constant each is endless**
-  by the ruler (exact, v09). *So 641 and 959 say one thing.*
+- **From the top no straight way comes up again** (Lean `never_comes_up`), **and with one constant for the whole bulk
+  each is endless** by the ruler (exact, v09). *So 641 and 959 say one thing.*
 - **With one constant, planes that run through one another are 638's square cross** (exact, a04; Lean
   `square_by_one_constant`). The cosine of their lean is the product of their speeds (light's is 1), and somebody sees
   all at rest and square: *our four, leaning and moving, are our four seen in passing.*

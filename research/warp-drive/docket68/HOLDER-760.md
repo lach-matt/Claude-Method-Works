@@ -103,8 +103,8 @@ costs 4 E below nought (`POPLAWSKI-774.md`).
 - **781, the planes' distance may set the width.** One throat then serves every README up to its size. Bare it stands
   and nothing shuts it; with planes 5.3 to 5.7 throats apart a weak pull holds it, and it shuts when that ends
   (`WIDTH-781.md`).
-- **776, only gravity and magnetism move light.** Together they hand it over with no opening, at some 140 E or more of
-  lines and holder (`MOVED-776.md`, `CHECK-RETURN-776.md`).
+- **776, only gravity and magnetism move light.** Together they hand it over with no opening, at some 140 E or more (if
+  nothing pulls harder than it weighs, assumed) of lines and holder (`MOVED-776.md`, `CHECK-RETURN-776.md`).
 
 ## 3. What our earlier words get put right
 - "A wider throat is demanded" and "gravity in more directions passes no light": both hold only as worded above. With two

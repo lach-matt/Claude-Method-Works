@@ -8,10 +8,10 @@ from the meeting of the faces on; black above nought, white below, by the longes
 rule that is its own film *(C1)*. Pairs of numbers: smallest and largest ℓ. *N sharp* means the count of bits is exact.
 
 **The answer.** **How many bits the hole has and which colour it is are partners: the sharper the one, the more open the
-other** (exact, five dimensions). With the count sharp it is black and white in equal shares, by law, by any even-handed
-rule, at once, neither half with a count of its own *(C1)*, and no moment in it is marked. One plane has the count,
-never the colour. *That is M's sentence.* **But being both holds no spot and brings no README over.** That needs the
-*passing*: far too weak for the whole, the right size bit by bit.
+other** (exact, five dimensions). With the count sharp it is, if gravity is quantum as P3 has it, black and white in
+equal shares, by any even-handed rule, at once, neither half with a count of its own *(C1)*, and no moment in it is
+marked. One plane has the count, never the colour. *That is M's sentence.* **But being both holds no spot and brings no
+README over.** That needs the *passing*: far too weak for the whole, the right size bit by bit.
 ## 0. What goes against us, first
 1. **What stands still delivers nothing** (exact, B12): the chance that the README is over there never moves, and in an
    even state it is as large here as there. *Way out:* section 5.

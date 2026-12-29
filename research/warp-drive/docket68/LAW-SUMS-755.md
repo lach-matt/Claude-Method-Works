@@ -25,8 +25,9 @@ fastest part of a wave. *v* is how fast the sphere's radius grows with true leng
 4. **Off the cone is worth little at a hole** (exact, [1], [2]). While every wave has a real speed, gravity outruns light
    by √2 at most, and only sideways round the mouth. Straight in and out it runs at light's speed.
 5. **The 64 clocks at position n stand on the README's own light,** and there your light cone stays (section 4).
-6. **Your 201 makes α nought too** (exact, [13]). So row B8 has a second leg. To use α, 201's number has to give way by
-   2 × 10⁻¹⁶ or 5 × 10⁻²², or there have to be two extra terms that cancel in it.
+6. **201's number makes α nought too, and that is no second leg** (325). It was worked out with Einstein's law, so it
+   only gives back what was put in. To use α, 201's number has to give way by 2 × 10⁻¹⁶ or 5 × 10⁻²², or there have to
+   be two extra terms that cancel in it.
 
 ## 1. What the narrowed ruling changes (A)
 **What it frees is gravity's own waves, and nothing else** (deduced). All other things feel the one shape of space by

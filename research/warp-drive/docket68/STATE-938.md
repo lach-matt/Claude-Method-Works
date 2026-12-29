@@ -10,7 +10,7 @@ is, radius r. *Ours, theirs*: our plane, n's. *s*: half a plane's push.
 other's or spoils its dark energy (exact, if each state has its own gravity). **But said of the planes it takes no
 README over.** What needs both planes in one arrangement stands or falls together: their pull, the dark energy's bill,
 the line through both, **and the trip** (exact, Lean, for any law that leaves the planes standing). Gravity's own
-quantum law leads from README here to README at n only if both planes are there in both states (READ,
+quantum law, as 903 writes it, leads from README here to README at n only if both planes are there in both states (READ,
 `ACROSS-LAW-903.md`, 3; `REACH-907.md`, 1). **So the superposition is the README's, not the planes'. That is the third
 reading, (C), and it can be said exactly.** It keeps most of M's words and pays (A)'s bill. The small one hoped for in 6
 isn't there (`NEAR-938.md`, 4). *And gap or no gap, their sky weighs on ours, for the README can go only if both skies

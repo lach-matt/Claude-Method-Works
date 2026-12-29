@@ -4,9 +4,10 @@ the glow, the letting go and M's 842 to 850. Six other languages went over it (`
 `CHECK-LANGUAGES-829.md`): no verdict was wrong, but it left five gaps. They are mended here, with what the board
 answered on them. Second reader of the mending: `CHECK-THIRD-829.md`, its 17 changes worked in.]* Program:
 `lemmas/chain_829.py` (`--numbers --run --check --letters --words --selftest --mutants`). List:
-`lemmas/data/warp_chain.json`. Pairs: smallest; largest ℓ. 746, 441, 459 hold. *E*: the README's energy. *r*: its own
-size. *Clock*: light's time over r. *Joint*: where a step hands over what the next one needs. *?word*: a thing that has
-to be there and that nothing known gives. *Closed here: which partner, how shares are told apart, the reading at n.*
+`lemmas/data/warp_chain.json`. Pairs: ℓ = 0.667 nm, an example and no floor (898); the largest ℓ. 746, 441, 459 hold.
+*E*: the README's energy. *r*: its own size. *Clock*: light's time over r. *Joint*: where a step hands over what the
+next one needs. *?word*: a thing that has to be there and that nothing known gives. *Closed here: which partner, how
+shares are told apart, the reading at n.*
 ## 0. What goes against it, first
 1. **No shape goes through on what is shown.** The best, M's own (830), has 87 joints: 60 hold, none clashes, 27 are
    open. They ask for 23 things that nothing known gives, and for two amounts that no data
@@ -86,7 +87,7 @@ leaves no second one behind. Each step waits until it finds what it needs. If it
 *Shape:* the hole is the README, all of E from the opening, held whole, let go at one stroke; both planes run into it;
 it leaves along the lines, in one hand. It is one radius wide, the planes rest one radius apart, the lines are at 0.8.
 That lies inside what was worked: D 0.5 to 1.65, b 0.6 to 1. No other width was worked.
-| step | gives | the law, how sure | its needs (a body, all ℓ; in words: `--words`) |
+| step | gives | the law, how sure | its needs (a body, ℓ from 0.667 nm to the largest; lower down S05.N5 opens below 1.1e-12 m if our plane is as thick as measurement allows, S04.N3 below 3e-17 m; in words: `--words`) |
 |---|---|---|---|
 | S01 sharing, read | N shared; the list | machine: none; read: exact | 1 holds; ?entangler ?reaches_both ?reader |
 | S02 energy | – | amount exact; source: none | one E: holds; ?supplied (1.47 E) |
@@ -217,11 +218,10 @@ Your trip is one single statement, and it is tighter now. Of all the shapes we h
 steps fit one another: one hole that is the README, with our plane and position n's both running into it. Before, on
 paper, your copy could stand at n though the corridor had never opened, and the README was still written down at every
 place it had passed. Both are put right. Each step now waits for all that it needs, and takes the README along. The trip
-gets to its end with everything there: 23 things that nothing known gives, and two amounts that no data
-settle yet. A proof
-program has checked that, and that there is no short cut. It says that the steps fit, not that the trip works: only
-eleven joints rest on a worked amount. Two things go against us, both ours, not yours. On our pages position n rests
-near us always; you say, only while the corridor exists. And this: You said what keeps the edge open at n: the corridor
-itself. We have found one law that would do it, and if the bulk reaches as far as measurement allows, that law is far
-too weak. If it reaches the least, it may just do. So we owe you a better one. None of your words had to change, and the
-eleven questions stay as they are.
+gets to its end with everything there: 23 things that nothing known gives, and two amounts that no data settle yet. A
+proof program has checked that, and that there is no short cut. It says that the steps fit, not that the trip works:
+only eleven joints rest on a worked amount. Two things go against us, both ours, not yours. On our pages position n
+rests near us always; you say, only while the corridor exists. And this: You said what keeps the edge open at n: the
+corridor itself. We have found one law that would do it, and if the bulk reaches as far as measurement allows, that law
+is far too weak. If it reaches no more than two millionths of a millimetre, it may just do. So we owe you a better one.
+None of your words had to change, and the eleven questions stay as they are.

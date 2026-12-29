@@ -28,8 +28,9 @@ eight-dimensional gravity. What a cell has near its plane is that number, shared
 
 G₅ = G₈ / (2/15 × a₁ a₂ a₃)
 
-The reaches aren't free. The bulk bends inward by one constant everywhere (641), and that constant is
-1/ℓ² + 1/a₁² + 1/a₂² + 1/a₃². The walls take nearly all of it. So:
+The reaches aren't free, if the bulk bends inward by one constant everywhere. That is our reading of 641; since 729 the
+other choice is on record, a constant for each cell. The constant is 1/ℓ² + 1/a₁² + 1/a₂² + 1/a₃². The walls take nearly
+all of it. So:
 
 | A cell's three walls | Its G₅ |
 |---|---|

@@ -8,8 +8,9 @@ session (666, M-AGENTS-IN-SESSION), and I used one to check the main claims sepa
 (J0-J9, selftest 9/9, mutants 2/2). No register row changes.
 
 **In short.**
-- **The law is found, in closed form.** The light field is an angle, as the heavy field is. It is shared by equal
-  copies of the separate field, each one a step further round the turn.
+- **I found a law that does it, in closed form.** It is one I chose, and that it rests at nought is put in (654). The
+  light field is an angle, as the heavy field is. It is shared by equal copies of the separate field, each one a step
+  further round the turn.
 - **There must be at least five copies.** With four or fewer, the light field would drag our plane's own energy with
   it and could not be light.
 - **That explains the weakness.** Each copy's leak swings strongly, but the copies nearly cancel. What is left is

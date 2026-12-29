@@ -81,7 +81,7 @@ most 5e-8 of it lies within r as light (READ, `SHARE-873.md`, 1).
 - **One law** (exact for the sums, q7; that the way *is* the full state is a premise, the board's from 162, 741). *The
   chance of the way is how much of the whole is the state in which all is shared.* It always has its one size (162).
 - **Two makers.** *In steps that touch a bit or two,* one by one or all at once: next to nought until the end, a half
-  with one or two bits missing. *In one act on the whole:* it grows from the start, as sin². **Gravity's own law is of
+  with one or two bits missing. *In one act on the whole:* it grows from the start, as sin². **903's law is of
   the first sort** (deduced; whether the bulk's fields act bit by bit isn't known, `CHECK-NOBODY-907.md`, 2, *Q2*): each
   of its pieces touches one spot (READ, `ACROSS-LAW-903.md`, 0.1). The second it has only as a leap, in one given way
   4e27 powers of ten too weak (READ, `ACROSS-STRENGTH-903.md`, 6).

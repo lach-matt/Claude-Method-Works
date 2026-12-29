@@ -63,7 +63,7 @@ as ρ, warm or cold.
 
 | what runs through | right kind? | how much of the need |
 |---|---|---|
-| magnetic lines on our plane | **yes** | 3.4 × 10¹³ whole charges would do, with 3.3 E in their lines outside. We have 15,800. In so strong a field poles of 454 TeV (677) would be torn out of nothing in pairs, and the lines would snap. They would have to weigh 10⁸ to 3 × 10⁹ GeV (estimate) |
+| magnetic lines on our plane | **yes** | 3.4 × 10¹³ whole charges would do, with 3.3 E in their lines outside. Our count for holding the large mouth is 15,800 (estimate). In so strong a field poles of 454 TeV (677) would be torn out of nothing in pairs, and the lines would snap. They would have to weigh 10⁸ to 3 × 10⁹ GeV (estimate) |
 | strings in the bulk | **yes** | 3.6 × 10⁹ of natural strength, or 2.4 for each l5 in the mouth's radius. It would be a new field. In your bulk of 676 electric lines are squeezed into strings (`BORN-675.md`). Nobody has worked how strong they are |
 | our own plane | pulls, but planes alone leave no still outside | 2 × 10⁻⁸ or 3 × 10⁻¹¹ |
 | a field off its lowest energy, as in our plane | no (exact) | enough of it, but the wrong kind |
@@ -72,11 +72,10 @@ as ρ, warm or cold.
 | a law of gravity with no length in it | needs nothing on the face | section 3 all the same |
 
 - **What the holders weigh goes against your 133.** A mouth held cold by lines weighs and pulls as 2 E, not E (exact).
-  Strings weigh 2 E for each mouth radius they run.
-  *[Item 750 (`TENSION-750.md`, 3): the count of magnetic charges in the table took our plane as stiff. By the law of
-  676 it is 1.4 × 10¹⁷ or 3.6 × 10¹⁸, those lines weigh 2 × 10⁴ or 6 × 10⁵ E outside, and that law gives out before
-  then (estimate). How strong the electric strings of your bulk are is worked now: 4 × 10¹⁷ or 3 × 10¹³ newtons
-  each.]*
+  Strings weigh 2 E for each mouth radius they run. *[Item 750 (`TENSION-750.md`, 3): the count of magnetic charges in
+  the table took our plane as stiff. By the cos² law we took with 676 it is 1.4 × 10¹⁷ or 3.6 × 10¹⁸, those lines weigh
+  2 × 10⁴ or 6 × 10⁵ E outside, and that law gives out before then (estimate). How strong the electric strings of your
+  bulk are is worked now: 4 × 10¹⁷ or 3 × 10¹³ newtons each.]*
 - **In print the only way found to keep two mouths cold is the first one:** the same magnetic lines through both (READ:
   Maldacena, Milekhin and Popov 2018). There too one quantum with a wave of the mouth's size "is expected to turn the
   wormhole into two black holes" (READ: Mondal and Sadhukhan 2025).

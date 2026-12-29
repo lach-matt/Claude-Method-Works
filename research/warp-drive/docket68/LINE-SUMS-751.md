@@ -70,8 +70,8 @@ however many lanes it has (exact), so its quanta have some 0.6 units each: 7e27 
   above 2.5 units (58 or 2.3 GeV), for **0.42 to 0.61 E**. In an empty mouth's shape it is 1.6 to 2.2 E.
 - *Room between them:* they stand 1.8e-3 r_h apart at the face, 2.6e6 l5. They would touch only at 7e28 of them. Some 42
   of the 1.1e10 ways, those where all swing together, get mixed with gravity's own waves (estimate).
-- *Lines so strong that 676's law weakens them* act as strings (deduced, K8): there both halves of light have the
-  string's hill, 0.54, at every l. With 15,800 lines that is 2e-8 of the way there.
+- *Lines so strong that the cos² law we took with 676 weakens them* act as strings (deduced, K8): there both halves of
+  light have the string's hill, 0.54, at every l. With 15,800 lines that is 2e-8 of the way there.
 ## 5. Room
 **The bound holds** (computed, K9): (3/π)(N ln2)²/(nT) units, for waves and for electrons alike. So just E takes lanes ×
 clocks = 6.9e28.

@@ -19,7 +19,7 @@ it has no lean of its own.** Lines of the count's light through the hole would g
    *(Q2)* the record doesn't trust it (READ, `BIRTH-730.md`, 0.5).
 3. **By known law a hole sorts nothing** (exact, p11), and chance falls short 5e35 times.
 4. **Had holes ruled the sky and died, three light hands, held, would make 0.15 kinds of extra heat** (computed, p10);
-   0.107 is the most (READ, 853).
+   0.107 is the most by the fit we use (READ, 853; others: 0.29 to 0.41, `ELL-SKY-890.md`, 1).
 5. *That bare ones stay with us rests on like sides.* Then the bulk's bend holds narrow ones too (`BEND-887.md`, exact).
    If the two ℓ differ by over 1 in 9e3; 5e8, they slide off.
 ## 1. What an old small hole is on our plane

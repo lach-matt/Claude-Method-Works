@@ -11,8 +11,9 @@ round sheets with a/ℓ left out, 1e-8 or 2e-11. Pairs: smallest and largest ℓ
 
 **Words.** *Sheet*: a plane taken as thin. *Push*: its tension. *Neck*: our sheet runs on through a tube into theirs;
 the bulk is whole. *a*: the tube's radius. *Gap* D: how far apart the sheets are. *Strip*: the bulk between. *b*: the
-lines' field over the plane's own scale; they weigh b²/2 of the push. *Plain law*: Maxwell's. *676's*: Born and
-Infeld's. *E*: the README's energy, r_h its size, 1.03 c/r_h its colour. *Clock*: r_h/c. *Bubble*: LEAK-767's.
+lines' field over the plane's own scale; they weigh b²/2 of the push. *Plain law*: Maxwell's. *676's* (our name; the law
+is our own pick of 675): half of Born and Infeld's. *E*: the README's energy, r_h its size, 1.03 c/r_h its colour.
+*Clock*: r_h/c. *Bubble*: LEAK-767's.
 
 **The answer.** At the throat *our plane* ends, on a small sphere with nothing of ours inside, and runs on as position
 n's. `MEET-742.md`, 3, had this neck, held by 676's own lines. It needs nothing below nought, weighs a ten-millionth of

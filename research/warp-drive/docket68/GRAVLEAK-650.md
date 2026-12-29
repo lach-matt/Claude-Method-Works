@@ -86,7 +86,7 @@ The difference is only how many cells are counted together. The bending's own si
 - One loop, with the graviton as five simple fields, as in 629-638.
 - The walls' own quantum energy is taken as zero or as part of the walls' push, as at 638. This is the largest
   assumption here. *[Item 652 (`WALLS-652.md`): shown to be push, exactly, so no longer an assumption. The leak's value
-  now rests on one law instead, M's of 630.]*
+  now rests on one law instead, in the board's words, accepted by M at 653.]*
 - The method's constant is unsure by 0.022 (633), which hardly moves q.
 - The leak is pinned, not derived. Quantum loops on our plane should set it, and that has not been computed. *[Item 651
   (`LEAKSOURCE-651.md`): computed, and withdrawn. Loops of matter fall far short. The leak is our Planck length in the

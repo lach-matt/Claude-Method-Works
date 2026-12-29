@@ -69,10 +69,11 @@ sum, and as k⁴ or steeper round a hole with its hill. At the white face there 
 closing and comes out opening has been turned by 2, and ordinary energy never turns it so. Once the light is within r_h
 the sphere is trapped and all goes on to nought (recalled). Ordinary weight only lowers w.
 
-**Row 3: a law or a count.** Any law of quantum gravity with one length in it turns space round at a set bend. Then the
-least sphere grows as N^(1/6), and the mouth as N^(1/3) (exact, W4). So w falls as N^(-1/6), and one law gives w = 1 for
-*one* size of README only. For QB that is 176 to 1,250 bits. For those the bounce *is* the one face. For a body it would
-take a number 7e16 away from natural. And at w = 1 QB has nothing to say, since it is worked for the inside (deduced).
+**Row 3: a law or a count.** *Suppose* that quantum gravity has one length in it and turns space round at a set bend
+(nobody has shown it). Then the least sphere grows as N^(1/6), and the mouth as N^(1/3) (exact, W4). So w falls as
+N^(-1/6), and one law gives w = 1 for *one* size of README only. For QB that is 176 to 1,250 bits. For those the bounce
+*is* the one face. For a body it would take a number 7e16 away from natural. And at w = 1 QB has nothing to say, since
+it is worked for the inside (deduced).
 
 **Row 4.** Clocks till the colours are off twofold: 64 (w to 0.1), 75 (0.5), 149 (0.9), 455 (0.99), 4,400 (0.9999). On
 QB's shape 64, 64, 97, 333, 3,300. *Where I trust it:* after 42 clocks the light of the bounce is within a smallest

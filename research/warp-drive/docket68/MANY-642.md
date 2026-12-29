@@ -50,7 +50,8 @@ no reason at all.
 
 ## 4. What your readings add (deduced; computed)
 
-The published argument assumes two things. Your readings supply both.
+The published argument assumes two things. Your readings supply the second. The first needs a smooth spread of pushes,
+which is mine; whole steps (729) would break it.
 - **An even spread of offsets near zero.** In 641's chain the offset is a small difference between a large push and a
   large pull. Any smooth spread of pushes is then even over this whole range, to 1 part in 10⁶⁰.
 - **No negative offsets.** They set those aside without a reason. 639 gives one: a cell with a negative offset does not
