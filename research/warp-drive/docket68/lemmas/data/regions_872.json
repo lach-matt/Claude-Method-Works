@@ -1781,7 +1781,7 @@
    "ruler": "can it jump",
    "whose": "its own field, or the bulk's lightest wall",
    "smooth_or_steps": "smooth",
-   "range_to_both_edges": "lightest wall over 3e-10; 6e-12 of the least",
+   "range_to_both_edges": "lightest wall over 0.0044; 0.19 of the least, by 729's law (912)",
    "cuts_and_what_changes": "under the least: can | from it on: can't; over the fit always",
    "sort": "a",
    "law": "bubbles with gravity (729)",

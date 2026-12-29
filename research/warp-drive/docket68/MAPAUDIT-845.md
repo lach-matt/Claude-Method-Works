@@ -127,7 +127,7 @@ gravity. Tied amounts are more scales on one ruler.
 The studied places (P-rows; *t* is worked for none but us). Lives by `FLUX-839.md`, 4, till `EDGES-845.md` is there.
 | place | g | light | push | sign | electron | weak force | what it holds | life |
 |---|---|---|---|---|---|---|---|---|
-| **x(n)** | 1 | 1 | 1 | ours | 1 | on | 1 to 90 last | no end if no wall is lighter; else 10^(4e48); 10^(1e57) |
+| **x(n)** | 1 | 1 | 1 | ours | 1 | on | 1 to 90 last | no end if no wall is lighter; else 10^(4e48); 10^(1e57), by 729's law 10^(3e13); 10^(1e5) at the most *(912)* |
 | y(n), e(n): one cell | 1 | 0.31 | 1 or 0.31 | ours | 1 | on | 121 to 240; 1 to 240 | as ours |
 | z(n) | 1 | 1 | 1 | ours | 1 | off | twice the neutrons | as ours |
 | a(n) | 1 | 1 or ¼ | 1 | ours | ½ or 1 | on | no hydrogen | as ours |

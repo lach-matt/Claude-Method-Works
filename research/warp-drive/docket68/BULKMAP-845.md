@@ -43,7 +43,7 @@ place (815, 816). The bulk's fields are common to all, the leak is each one's ow
 | **its push** | to 2e16; 4e19. By 729 to 9 | decides first: short falls in, a hair over thins out | exact | free |
 | **how alike the two sides** | 1, over 0, to below | gravity its own, or borrowed | exact | if a wall steps |
 | **the walls' push** | 0.87 of ours to a hair over | a hair less, more gravity; a hair more, to nought | exact | tied |
-| **the lightest wall** | over 3e-10; 6e-12 of the least | light: a jump can end it; else not | exact | one for all |
+| **the lightest wall** | over 0.0044; 0.19 of the least, by 729's law *(912)* | light: a jump can end it; else not | exact | one for all |
 | **light's strength** | 0.20 to 1 at M's places; 9 (READ) | none on the sky; which elements last | exact | or by 729 |
 | **magnetism** | five scales, below | by gravity and the fit | exact | two scales of five |
 | electron's charge | steps | none on the sky; ½: no hydrogen | exact | free |

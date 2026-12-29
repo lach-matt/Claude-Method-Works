@@ -99,15 +99,18 @@ away. Lines that run straight *down* it lower G, and they split light's cones (6
 ## 4. How long do they last?
 | g | **push left behind** (exact) | **push keeps step: until a jump** (estimate) | its sky: one e-fold in |
 |---|---|---|---|
-| 1, ours | – | 10^(4e48); 10^(1e57), any unit of time | 17.5 billion years |
+| 1, ours | – | 10^(4e48); 10^(1e57), any unit of time; *by 729's law 10^(3e13); 10^(1e5) at the most (912)* | 17.5 billion years |
 | 1.5 | **6e-18; 1e-13 s** | 10^(1e48); 10^(3e56) | 12 billion years * |
 | 9 | 8e-19; 1e-14 s | 10^(6e45); 10^(2e54) | 1.9 billion years * |
 | a million | 7e-24; 1e-19 s | 10^(5e30); 10^(1e39) | 17,500 years * |
 | **3e15; 2e18** | 2e-33; 6e-32 s | **about our age, 13.8 billion years** | 3 minutes; 0.3 s * |
 | the strongest | 1e-34 to 4e-34; 3e-33 to 1e-32 s | **2e-35 to 1e-33; 4e-34 to 4e-32 s** | 1 minute; 0.1 s, or less * |
 
-The jumps: to 1.5 times deeper, by a wall half the least. \* If the offset steps with the push (729, law G: a
-possibility there); if not, 17.5 billion years for all.
+The jumps: to 1.5 times deeper, by a wall half the least. *(912, `CHECK-FELT-912.md`, 1: these are bubbles out in the
+bulk. By 729's law, where a plane's push is a number of steps, the plane sheds such a wall far sooner: for ours 671/g
+quanta at two steps, g the heavy field's strength. Then we'd be gone by now if g were over 1.5. The rows below fall
+faster still, as 1/gravity⁴ or steeper.)* \* If the offset steps with the push (729, law G: a possibility there); if
+not, 17.5 billion years for all.
 - **(i) Small shakes.** *Steady* (exact): row 3's room, breathing, at every number of lines. *Steady* (READ,
   `CROSSING-757.md`): crossing walls at any ℓ/a, so all of row 4. *Not worked:* row 1; lumpy shakes of row 3 (print: a
   room of four such directions isn't steady to them).
@@ -141,8 +144,9 @@ times our gravity, with no far gravity at all: stronger gravity needs the fit.
 ## 5. Is our own universe safe by the same sums?
 - **By small shakes, yes. By its own dark energy, yes:** our push is ahead of the bend by 8e-72; 2e-63 of itself, so our
   sky flies apart slowly and doesn't fall in.
-- **By a jump, safe for ever if no wall is lighter than the least** (exact). If one is, still safe unless it weighs
-  under 3e-10; 6e-12 of the least: such a one would have struck already (estimate, N = 2).
+- **By a jump, safe for ever if no wall is lighter than the least** (exact). *(912)* If one is, then by 729's law it
+  weighs over 0.0044; 0.19 of the least at the weakest heavy field, over 0.48 at strength one, or our plane would have
+  shed it already (estimate, N = 2). *By a bubble out in the bulk alone it was 3e-10; 6e-12.*
 - **Less safe if our gravity rests on whole lines in a small room, or on stepped walls.** Then a jump goes to the grain,
   B is 350 to 8e5 at half the least, and some 500 is asked for. Our age then says that this wall weighs at least 0.13 to
   0.53 of the least (estimate, N = 10 to 100). *I know of nothing seen that hints at such a wall.*

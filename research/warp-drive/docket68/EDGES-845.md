@@ -43,7 +43,7 @@ in our sky, and nobody has explained why our push fits.
 | **fit of the push** | none to 1.4 times the fit | under: falls in. Over: apart | exact | **free;** by 653 tied |
 | **how alike its sides are,** s | −1 to 1; 1 is alike | above 0: own gravity | exact | **free,** with a filling |
 | **light's strength;** a pole's is 1/it | 0 to 9 (READ) | none; much for matter | 803; exact | **free;** 729 ties it |
-| **the lightest wall,** t | over 3e-10; 6e-12 (READ) | from 1 on: no jump | 729; exact | **free**; one push for the bulk, but t differs from row to row *(E2)* |
+| **the lightest wall,** t | over 0.0044; 0.19 by 729's law *(912)*; by a bubble in the bulk alone 3e-10; 6e-12 (READ) | from 1 on: no jump | 729; exact | **free**; one push for the bulk, but t differs from row to row *(E2)* |
 | 676's filling; lines round a room | −1 and up; none (638) | by gravity and sides | exact | moves those two |
 | push; heavy field; steps | 9 times ours at most (READ) | by gravity and fit | 659, 729 | tied |
 | walls' push and reach | a hair up to 13 in 100 down | by gravity | exact | tied; unlike walls: two more |
@@ -116,7 +116,9 @@ an edge, not a place OVER THE FIT     no end, but for print's jump: at most e^(�
   number, κ l8 = 0.5 to 1.0; *for ever* by κ, the walls and the lightest wall. **A third kind of edge is gravity nought**
   (weak end, foot, s = 0); a hair past it the depth itself flies apart (READ `FLUX-839.md`, 3; E2).
 ## 6. Three cuts through the chart: (a) gravity
-*Fit kept, sides alike; each row with a wall of its own, at half its own least (E2).*
+*Fit kept, sides alike; each row with a wall of its own, at half its own least (E2). (912: the jumps here are bubbles
+out in the bulk. By 729's law a plane made of steps sheds such a wall far sooner, ours within 10^(3e13); 10^(1e5) at the
+most: `CHECK-FELT-912.md`, 1.)*
 
 | universe | g | life | what sets it | how sure |
 |---|---|---|---|---|
@@ -182,6 +184,7 @@ also moves the strong edge out. *The record has no figure for its size.*
   `CHECK-FLUX-839.md`'s arrows, one length κ, a sheet's push half the difference across it; then every point of 5's
   sphere of bends is flat. Its price: whole steps, or gravity slides.
 - *So the stable region between the edges:* **s above 0, push at the fit or a hair over, t ≥ 1 or g under 3e15; 2e18.**
+  *(912: by 729's law, at half the least, g under some 1.1 to 660; 1.1 to 5.)*
 ## 9. In what way stable? (848)
 | universe | shape | sky | own gravity | no jump | push | matter | light | lines | depth |
 |---|---|---|---|---|---|---|---|---|---|
