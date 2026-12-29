@@ -238,6 +238,9 @@ WORDS = {
     "The 36 moves as the method of entanglement and navigation": (
         "CHECK-TEN-902.md",
         "For two waves your sentence is a theorem"),
+    "The past by the long way round the bulk": (
+        "CHECK-TIME-918.md",
+        "past also lies ahead"),
     "One single move as the whole method": (
         "M-RULINGS-2026-10-03.md",
         "Whatever the device is comes later"),
@@ -247,6 +250,9 @@ WORDS = {
     "The edges of the bulk's regions as the cause of the one hint": (
         "CHECK-EDGES-914.md",
         "Gravity crosses every edge of a"),
+    "Our superposition seen from inside, as the cause of the one hint": (
+        "CHECK-SEEMS-920.md",
+        "no, so far, for the reason"),
     "Our whole sky turned into another universe's": (
         "CHECK-TESTS-907.md",
         "every star would have to come out just so"),
@@ -259,6 +265,9 @@ WORDS = {
     "A light with three marks, as the bulk's own light": (
         "CHECK-LIGHT3-908.md",
         "It can't tell how big anything"),
+    "Einstein's round sky at rest, of 1917": (
+        "CHECK-REST-921.md",
+        "The sky of 1917 is a model"),
     "The bulk as a Rubik's cube": (
         "RUBIK-818.md",
         "The 81 are three such cubes"),

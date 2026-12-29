@@ -208,7 +208,7 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 883 to 921 (the other hand, ℓ from all sides, the 36 as the method, the law across, a bulk
+**Where it stands, at items 883 to 929 (the other hand, ℓ from all sides, the 36 as the method, the law across, a bulk
 that is never at rest, and time).**
 - **The neutrino's other hand and the count's light (884, 885, 888).** Nothing measured ends either, and nothing asks
   for them. A light of matter less its opposites needs the hand (exact, families alike). The cypher program can't say
@@ -237,17 +237,19 @@ that is never at rest, and time).**
   to position n, however unlike ours, only if n is already in our arrangement and shares the bulk's gravity. In our
   own small sums it kept its word; no data show its quantum half (`ACROSS-LAW-903.md`, `SUMS-907.md`, `DATA-907.md`
   and their checks).
-- **The one hint (914, 920).** One study has the whole sky pull 0.8 in 100 weaker than a laboratory. No edge of the
-  bulk as drawn explains it. If it is confirmed, 638 as drawn falls. Whether it only seems so is being worked
-  (`EDGES-GRAVITY-914.md`, `CHECK-EDGES-914.md`).
+- **The one hint (914, 920, 927).** One study has the whole sky pull 0.8 in 100 weaker than a laboratory. No edge of
+  the bulk as drawn explains it. If it is confirmed, 638 as drawn falls. That it only seems so isn't shown, and from
+  inside our own sky 920's reason gives next to nothing; a fit with the blur of the oldest light's rings left free is
+  under way (`EDGES-GRAVITY-914.md`, `SEEMS-920.md`, `CHECK-EDGES-914.md`, `CHECK-SEEMS-920.md`).
 - **What has the sixteen pairs (906, 908).** One quantum that would run at light's pace in ten flat directions, and
   nothing seen is that. The sixteen are the letters the bulk is written in. The light with three marks isn't the light
   of 823 (`DEFINE16-906.md`, `BULK16-908.md`, `LIGHT3-908.md` and their checks).
-- **The bulk is never at rest (908, 909, 916, 921).** Your ruling, and now a law with its conditions. Measured: our
-  sky grows in it and gravity's waves run through it. By Einstein's law a bulk with our flat, even sky can't lie at
-  rest while anything that weighs fills that sky (exact). If his law holds every single time, which isn't measured,
-  the bulk is many shapes at once. A patch may rest a while. What "at rest" means in his law is being worked
-  (`LAW-NEVER-REST-909.md`, `HISLAW-916.md`, `CHECK-LAW-909.md`, `CHECK-HISLAW-916.md`).
+- **The bulk is never at rest (908, 909, 916, 921 to 923).** Your ruling, and now a law with its conditions. Measured:
+  our sky grows in it and gravity's waves run through it. By Einstein's law no bulk can lie at rest while anything
+  that weighs fills our flat, even sky (exact). If his law holds every single time, which isn't measured, the bulk is
+  many shapes at once. A patch may rest a while. "No rest while there is energy" holds for every shape only if the
+  energy also draws together, thins out nowhere and every moment settles what comes (`LAW-NEVER-REST-909.md`,
+  `HISLAW-916.md`, `RESTLAW-921.md`, `CHECK-LAW-909.md`, `CHECK-HISLAW-916.md`, `CHECK-REST-921.md`).
 - **Is gravity quantum, and ℓ with it (910 to 913)?** Not measured. Two main ways out are left if it isn't. Read off
   the bulk's shape, ℓ is quantum just when gravity is (proved). What sets ℓ has the same verdict, by the law of 729
   only; our own ℓ keeps its value. By that law our plane would shed a light wall soon, so any such wall weighs over
