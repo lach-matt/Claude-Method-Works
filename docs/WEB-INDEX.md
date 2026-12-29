@@ -1648,7 +1648,8 @@ changed since the last deploy that succeeded, with a token that can only read. W
 IndexNow's own rules: an address of the sitemap when its file changed, the front page when the
 explorer's script or data did, and never the whole site at once, since what was there before the key
 is the sitemap's to tell. The Warp page, whose map changes many times a day, is sent with a day's
-first deploy only. A refusal is a warning on the run and never fails a deploy.
+first deploy only. An endpoint that is down or busy is asked again within the run; a refusal is a
+warning on it and never fails a deploy, and what is lost so is left to the sitemap.
 
 **The site read from outside (2026-12-29)**, the first session whose network reached it: the sitemap's
 97 addresses and every link in the site, 162 files, all served, none redirected, each byte for byte

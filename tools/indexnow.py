@@ -87,8 +87,18 @@ def key_is_live(url=None, waits=(0, 5, 15, 30)):
     return False
 
 
-def tell(urls, endpoint=ENDPOINT):
-    """Send the addresses; (status, what it means)."""
+def tell(urls, endpoint=ENDPOINT, waits=(0, 10, 30, 60)):
+    """Send the addresses; (status, what it means). An endpoint that is down or busy is asked again: the next deploy
+    looks only at what changed after this one, so what is lost here is left to the sitemap. A refusal is not asked twice."""
+    for w in waits:
+        time.sleep(w)
+        code, means = _send(urls, endpoint)
+        if code and code != 429 and code < 500:
+            break
+    return code, means
+
+
+def _send(urls, endpoint):
     req = urllib.request.Request(endpoint, json.dumps(body(urls)).encode("utf-8"), {"Content-Type": "application/json; charset=utf-8"})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
@@ -151,12 +161,12 @@ def selftest():
     check("every address sent is in the key's directory, and the key's own address is too",
           all(u.startswith(SITE_URL) for u in [body([])["keyLocation"], *listed.values()]), True)
 
-    seen = []
+    seen, busy = [], []
 
     class H(http.server.BaseHTTPRequestHandler):
         def do_POST(self):
             seen.append((self.path, self.headers["Content-Type"], json.loads(self.rfile.read(int(self.headers["Content-Length"])))))
-            self.send_response(int(self.path.rsplit("/", 1)[1])); self.end_headers()
+            self.send_response(busy.pop() if busy else int(self.path.rsplit("/", 1)[1])); self.end_headers()
 
         def do_GET(self):
             self.send_response(200); self.end_headers()
@@ -170,11 +180,14 @@ def selftest():
     urls = U("index.html", page)
     check("the endpoint is sent the host, the key, its address and the list, as JSON", (tell(urls, at + "200")[0], seen[-1][1:]),
           (200, ("application/json; charset=utf-8", {"host": "lach-matt.github.io", "key": KEY, "keyLocation": SITE_URL + KEY + ".txt", "urlList": urls})))
-    check("a refusal is reported with its number and never raised", [tell(urls, at + str(c)) for c in (202, 403, 429)], [(c, MEANS[c]) for c in (202, 403, 429)])
+    check("a refusal is reported with its number and never raised", [tell(urls, at + str(c), (0,)) for c in (202, 403, 429)], [(c, MEANS[c]) for c in (202, 403, 429)])
+    asked = lambda first, then, waits: (busy.extend(first), seen.clear(), tell(urls, at + str(then), waits)[0], len(seen))[2:]
+    check("an endpoint down or busy is asked again until it takes them, a refusal once, and one that stays down no more than the tries given",
+          [asked([503, 429], 200, (0, 0, 0, 0)), asked([], 403, (0, 0, 0, 0)), asked([], 503, (0, 0, 0))], [(200, 3), (403, 1), (503, 3)])
     check("the key is found where it is served, and not where something else is", [key_is_live(at + "key", (0,)), key_is_live(at + "other", (0,))], [True, False])
     s.shutdown()
     s.server_close()
-    check("an endpoint that does not answer is reported, never raised", tell(urls, at + "200")[0], 0)
+    check("an endpoint that does not answer is reported, never raised", tell(urls, at + "200", (0, 0))[0], 0)
     print("%d of %d" % (sum(results), len(results)))
     return 0 if all(results) else 1
 

@@ -59,7 +59,7 @@ jobs:
   tell:
     needs: deploy
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     continue-on-error: true
     permissions:
       contents: read
