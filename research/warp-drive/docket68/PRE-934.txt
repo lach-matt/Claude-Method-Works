@@ -1,0 +1,40 @@
+PRE-934: written before any fit in which gravity's strength in the young sky (x) is free on measured data.
+Written 2026-12-29 UTC; not changed afterwards.
+
+THE ONE NUMBER: x = G when light and matter parted, over the laboratory's G today, less 1. It enters the sky's pace, the pull
+between clumps and the parting of light and matter alike (own patched sky code, CLASS 3.4.5; helium follows by its known law).
+By the tie, with the bulk's own numbers held: depth then / now = 1/(1 + x), Planck length then / now = root of (1 + x).
+
+WHAT I HAD SEEN WHEN I WROTE THIS
+- Item 927's fits (plain law; the hint's own form Og; smear; neutrino weight) and that my own boiled-down form gives them back.
+- The record: at 907 a rough own fit to distances asked 1.1(5) in 100 stronger; at 914 1.2 to 2.3 in 100 for late changes.
+- Print: one G for the whole sky 1.011(18) (2407.15553); first elements 0.99 +0.06 -0.05 at 95 (1910.10730); helium read off
+  the light alone, 0.2285(85), lower than foretold 0.2467 (quoted in 2601.22239), which is a wish for LESS thinning of the small rings.
+- What the errors alone foretell (no measured value used), light + DESI + map, low cut, in 100:
+    whole sky, never changed back 1.48; stopped at z = 300, 100, 30, 10, 3, 1, 0.3: 0.44, 0.48, 0.55, 0.68, 0.93, 1.36, 1.45;
+    evenly in the sky's size (since matter outweighs light) 0.58, all the way back 0.34; evenly in time 1.34;
+    swings, turning now: half a swing 1.41, one 1.65, one and a half 0.93, two 1.47.
+  Freeing the neutrino's weight costs the early-stopped slides a third to a half more error (tie about 0.65); freeing the smear nothing.
+I have NOT fitted x to any measured number yet.
+
+THE TEST ROWS (fixed now): light + DESI + map, both cuts, for three slides: (1) stopped long ago (step at z = 30);
+(2) evenly in the sky's size; (3) evenly in time. All other shapes are lookings-round and count as such.
+
+WHAT EACH OUTCOME WILL BE TAKEN TO MEAN (fixed now)
+  "It slides":        x at 3 errors or more from nought in both cuts, gain in chi-square 9 or more, the same sign in light alone,
+                      and still 2 errors or more with the neutrino's weight free and with the first elements in.
+  "It doesn't, as far as can be seen": x under 2 errors in both cuts. Then the bound is |x| + 2 errors.
+  "It can't be told": 2 to 3 errors, or the two cuts disagree, or it goes under 2 errors when the neutrino's weight is freed.
+  A slow slide fits BETTER than none only if the gain is 4 or more (one number put in), CLEARLY better at 9 or more; under 1: no better.
+  With some 15 shapes tried, one gain of 4 somewhere is what chance gives; it will not be called a find.
+  How sure my way of putting a change into the code is, is judged by three other ways of doing the change (a law with the
+  slope of G in the sky's pace; two other treatments of the widest waves). If x moves by more than one error between them, "can't be told".
+
+WHAT I EXPECT, WITH NUMBERS (low cut)
+  whole sky (one G, not the laboratory's):  light alone -0.015(15); all -0.010(15). Against print's +0.011(18): within 1.5 errors.
+  stopped at z = 30:   light alone -0.004(11); light + DESI +0.008(6); + map +0.007(6); gain 1.5 to 3. "Doesn't, as far as can be seen".
+  evenly in the size:  +0.006(6), gain 1.     evenly in time:  -0.008(13), gain under 1.
+  with the first elements in: all pulled towards nought, by a third of the way for the ones that reach back unchanged.
+  swings: nothing over 2 errors; the one that sits in the middle of our past (one whole swing) +0.02(2), as DESI's odd points like it.
+  the hint's own form beside it: -0.0067(22), as known. It is a mark of sky against sky's own clumps and can't be turned into x.
+  neutrino's weight free: x of the early-stopped ones falls to about nought and the weight goes under nought, as with the plain law.

@@ -1,0 +1,32 @@
+id	claim	numbers	how sure	where
+1	the closer two weights, the stronger gravity on our plane, sides alike	1.26; 1.62 at r = l; 7.4 (energy) and 19.1 (pull) in 100 at 25 um for l = 10.607 um	exact law, computed again	c01
+2	strength x depth met = G5 as the page has it	any strength has such a depth	proved (Lean any_strength_has_such_a_depth): a definition	Lean
+3	strength of the lines x depth they fill = G5 at every r	at four wave lengths to 1e-6	exact (Gauss; by an identity of the depth's waves)	c02; Lean lines_kept
+4	depth truly filled	pi r by energy, pi r/2 by force close by; 0.84; 0.68 of l at r = l	exact at the ends, computed between	c03
+5	weights feel more than the lines	1 far off; 1.05; 1.11 at r = l; 4/3 close by	exact at the ends, computed between	c03
+6	pull close to where three walls cross, over the plain law of eight	1 + 6 r/a	first order exact by hand; computed	c04
+7	place where the Planck length read is as long as the distance	0.85 to 0.89 grains (a = 6 l5), 1.09 to 1.16 (a = 1.53 l5); by force 1.12 to 1.17, 1.42 to 1.50; 0.71; 0.93 are the plain law of eight alone	computed, l far longer than a; weights' factor between 4/3 and 5/3	c05
+8	that place in our Planck lengths	3.3e8 to 5.4e8; 8.4e9 to 1.4e10	computed	c05
+9	the law of five directions near the walls is too weak by	1.13 at 2 a; 1.49 at a; 2.65 at a/2	computed	c06
+10	the tie's powers, four ways	as the page has them	exact	c07
+11	our plane's turn when a hot sky weighs as much as our push	2/l along our three ways, -2/l along time; bulk's own bend unmoved	exact (Einstein's law for a sheet, sides alike)	c08; Lean turn_space, turn_time, first_moments
+12	c over the sky's pace then	0.58 l; long waves' room 0.352, Planck length read 1.69 times ours	exact for an even sky; room for steady growth	c08
+13	a hole in the bulk below us, or matter that leaves our plane, moves the turn	nought	exact, sides alike	c09
+14	heat, times, push's own share, a wall's slip	546; 4.3 TeV; 7e-18; 1.2e-13 s; 8e-72; 2e-63; 5e-35 to 2.1e-39	computed again	c10
+15	pull and pushes kept, so l kept	-	exact (Lean all_kept); that plain sheets keep their push: Einstein's law; that the walls are plain sheets: premise (638)	Lean
+16	a wall slips, l stays, sky flat: the pull has to change	-	proved (Lean a_slip_needs_another_pull)	Lean
+17	the Moon	-5.0(9.6)e-15 a year; 3.3e-4 since the start at two errors; same on both pages	READ 2012.12032, 4.2; computed	c11
+18	light's number by clocks	1.8(2.5)e-19 a year; so 6.8e-19 a year, 9e-9 since the start	READ 2301.03433, eq. 9; computed	c11
+19	pulsars	-1.1(5.1)e-13 a year, from two of the 25 pairs	READ 2612.03375, abstract	-
+20	first elements; one G for all the sky; merging stars; light's number at the parting	as the page has them	READ 1910.10730; 2407.15553; 2603.25413; 2503.14454	-
+21	the hint as it stands, over what the depth gives at 5 cm	0.57 in 100; 190,000 times	computed; FIT-927.md	c12
+22	x, stopped long ago, light + distances + map	+0.53(0.57) low cut; +0.53(0.56) high cut, in 100	computed: own patch of the sky code, item 927's second likelihood	c13
+23	x, evenly in size; in time	+0.44(0.60); -2.12(1.29)	computed	c13
+24	x, light alone	-2.77(0.98), gain 7.2; high cut -3.04(0.93), gain 9.5	computed	c14
+25	light against distances, two numbers	chi-square up by 13.1; 17.4 (3.2; 3.8 errors); without a slide 6.3; 8.5 (2.0; 2.5)	computed; their own code gives 13.3; 17.6 and 6.4; 8.6	c15
+26	the subtraction that gave 4.1 and 4.8	over the most there is room for (3.6); for a slide even in time it gives x = 5.4	computed	c16
+27	l at the parting if errors are widened for the strain	3.3 in 100 shorter to 2.5 longer; by light alone 0.8 to 5 longer	computed; widening by a usual rule, a choice	c17
+28	without the South Pole; back at half our age	+0.35(0.59); -3.9(1.3), gain 8.6	computed	c18
+29	PRE-934.txt older than the first fit of x on real data	02:52:09.527 against 02:52:09.530; hash as printed	seen in the files	-
+30	l x (Planck length)^2 is one number in one bulk	so the longer the one, the shorter the other	exact, grain and walls held (Lean opposite); near by up to a factor 4/3	Lean
+31	nu^2/(6 + 3 nu^2); five ages; the light field's way	not tried	-	-
