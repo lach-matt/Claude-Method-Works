@@ -208,7 +208,59 @@ far: not a place, but a lack of a place.
 - **No row is changed.** The rows speak of a hole, a bounce and a white face. If the coin or the neck is the corridor,
   22 rows would need other words (`THEOREM-760.md`).
 
-**Where it stands, at items 828 to 882 (the one hole that is the README, the whole chain as one statement, the eleven
+**Where it stands, at items 883 to 921 (the other hand, ℓ from all sides, the 36 as the method, the law across, a bulk
+that is never at rest, and time).**
+- **The neutrino's other hand and the count's light (884, 885, 888).** Nothing measured ends either, and nothing asks
+  for them. A light of matter less its opposites needs the hand (exact, families alike). The cypher program can't say
+  whether that light is there. A claimed decay without neutrinos fell; the best limits are over 1.9e26 and 3.8e26
+  years (`HAND-884.md`, `COUNTLIGHT-884.md`, `FIELDS-885.md`, `EVIDENCE-888.md`, `CHECK-LIGHT-884.md`).
+- **Black hole stars and old small holes (886, 887, 891).** They fit 861 as a picture and prove nothing about our
+  hole. What they showed us: glow worth 0.236 of the README's energy is out at position n first. Old small holes could
+  still be all the dark matter in our bulk; none is found (`STARS-886.md`, `OLDHOLES-887.md`, `HEATS-891.md` and their
+  checks).
+- **Universes born together (889, 895 to 897).** Two like universes can start in one hole of the bulk and part, each
+  with its own gravity, and growing is going outward (exact). 282 gives way for a universe born with ours. What gives
+  the hole its start is owed (`TWINS-889.md`, `BIRTHS-896.md`, `CHECK-TWINS-889.md`).
+- **ℓ from all sides (890, 898).** 98 roads, 17 roots, one measurement: under 10.6 µm (at 68 in 100; at 95 it is 14.6
+  µm). There is no floor; 0.667 nm is one example. No law says why the bulk's pull leaves so little
+  (`ELL-JOINT-890.md`, `CHECK-ELL-A-890.md`, `CHECK-ELL-B-890.md`).
+- **The law that joins the two 36s (894, 899).** It can be defined, and as mathematics it is proved: each of gravity's
+  36 parts is one move of whatever has a push. It is the known law of force on a charge, and gives the table's moves
+  but no atom (`LAW36-PROVE-899.md` with `lemmas/Law36.lean`, `CHECK-LAW36-899.md`).
+- **The 36 as the method (902, 904, 905, 910).** For two waves it is a theorem: the same ten moves make two things
+  share and lead from place to place. With plane and walls in, one of the 36 very nearly rules what a cut between our
+  plane and n's shares, before any weight is there. With the README's own weight in, the hole's clock takes over; how
+  much ours and theirs then share hangs on whether n's side lies behind the face: all, half, or a few hundredths of a
+  bit. A step changes no universe's amounts (`TEN-902.md`, `SHEETS-904.md`, `THREE-905.md`, `WEIGHT-910.md` and their
+  checks).
+- **The law across (903, 907, 914).** Gravity's quantum law: 28 parts push, eight bind. On paper it can take a README
+  to position n, however unlike ours, only if n is already in our arrangement and shares the bulk's gravity. In our
+  own small sums it kept its word; no data show its quantum half (`ACROSS-LAW-903.md`, `SUMS-907.md`, `DATA-907.md`
+  and their checks).
+- **The one hint (914, 920).** One study has the whole sky pull 0.8 in 100 weaker than a laboratory. No edge of the
+  bulk as drawn explains it. If it is confirmed, 638 as drawn falls. Whether it only seems so is being worked
+  (`EDGES-GRAVITY-914.md`, `CHECK-EDGES-914.md`).
+- **What has the sixteen pairs (906, 908).** One quantum that would run at light's pace in ten flat directions, and
+  nothing seen is that. The sixteen are the letters the bulk is written in. The light with three marks isn't the light
+  of 823 (`DEFINE16-906.md`, `BULK16-908.md`, `LIGHT3-908.md` and their checks).
+- **The bulk is never at rest (908, 909, 916, 921).** Your ruling, and now a law with its conditions. Measured: our
+  sky grows in it and gravity's waves run through it. By Einstein's law a bulk with our flat, even sky can't lie at
+  rest while anything that weighs fills that sky (exact). If his law holds every single time, which isn't measured,
+  the bulk is many shapes at once. A patch may rest a while. What "at rest" means in his law is being worked
+  (`LAW-NEVER-REST-909.md`, `HISLAW-916.md`, `CHECK-LAW-909.md`, `CHECK-HISLAW-916.md`).
+- **Is gravity quantum, and ℓ with it (910 to 913)?** Not measured. Two main ways out are left if it isn't. Read off
+  the bulk's shape, ℓ is quantum just when gravity is (proved). What sets ℓ has the same verdict, by the law of 729
+  only; our own ℓ keeps its value. By that law our plane would shed a light wall soon, so any such wall weighs over
+  0.0044; 0.19 of the least (estimate; `NUMBERS-910.md`, `SAME-911.md`, `ELL-QUANTUM-912.md`, `FELT-912.md` and their
+  checks).
+- **Through time (917 to 919).** The rule of what is shared at one cut less the rule at the cut beside it is the step
+  on in time (exact). Nothing gets back to before it left. With our plane in there is no coming round, and every long
+  way meets the depth's far end. A past moment's share never leaves the whole; it can be met, not changed
+  (`TIME-917.md`, `ROUND-918.md`, `CHECK-TIME-918.md`).
+- **No row's status moved.** Still open for you: row words for 1650 and 1651 and a few more, listed in the check
+  pages; question 3 of the eleven waits by your 883.
+
+**Where it stood, at items 828 to 882 (the one hole that is the README, the whole chain as one statement, the eleven
 open questions, the bulk's map out to its edges).**
 - **The one hole (828 to 834).** You said what sits in the middle: a hole, and it is the README itself. Our plane and
   position n's both run into it, 0.5 to 2 radii apart. Its own magnetic lines hold it midway, 1 to 1.9e9 at the
