@@ -1,0 +1,33 @@
+id	claim	how sure	where	smallest l; largest l
+C1	With like leaks a second plane near ours drives the light field three times a turn, 0.50 (l/D)^2 at a swing of one	computed (record's sum again)	m03	6e17; 2e23 of a lone plane's height
+C2	At the swing that gives the dark energy we see (0.003) the bill is 3e25 times that energy; the record's 5e17 is for a swing of one, where a lone plane has 4e15 times ours	computed	m02, m03	3e25; least copy runs off in 2e-19 s
+C3	The shut-in copies' even part, -1.17 (l/D)^4, a pull, the same however the light field turns	computed; form exact	m07	7e39; 2e34 J/m^3
+C4	Gravity's own part between the planes, -(45/64)(l/D)^2, a pull; no leak and no light field in it	exact at leading order, computed with Bessel functions	m07	2e24; 1e13 J/m^3, 3e33; 2e22 times our dark energy
+C5	Our plane's own gravity term (673) adds 2e-9; 5e-8 of C4, matter's share at most 4e-5; 9e-4	estimate	m07	
+C6	C3 and C4 are taken in by 653's match, for good only	deduced; premise 653 (M's reading)	page 1	under 1e-37 of the push
+C7	(A) a write turns the light field by that much even if the planes were near all over the sky	computed law, estimate; reach one Planck unit assumed; second figure at a swing of one	m09	6e-23; 3e-20 rad
+C8	(A) at the largest l, like leaks: the least copy runs off where the planes are near over more than 9e-11 m	estimate	m03	
+C9	(B) each state keeps its own dark energy	exact by the plain law; premise that a state is a whole arrangement (M 740, 860)	page 1	
+C10	Theorem: walls' exchange + a move S that swaps the planes with half a turn of the light field, pair the same after S: no bill at any gap or order	exact; Lean match_by_law, swap_from_move; tried on strongly pushing copies	m04, m05, m17	1e-14 against 4e-4
+C11	By the law as written (cos^2 u) c(n) and x(n) both have like leaks, so both have the bill	exact; READ CHECK-OPEN1-784, 0.1	m16	
+C12	If the swing goes as cos u and the mean as cos^2 u, S is a move of the law for c(n); a lone plane can't tell	exact; that nature has it: premise, nobody's ruling (889's lead)	m16	
+C13	x(n), ours after half a turn of the bulk, always has like leaks	exact for a light field that is a plain number, alike on both planes	page 2; Lean half_turn_is_silent	
+C14	By luck: swings and mean leaks must match so well at the swings that fit us	computed	m06	4e-20; 3e-14 and 5e-13; 9e-4
+C15	Our own two sides may be unlike by any amount in the pair	exact	m04	
+C16	On a lone plane our two sides (or ours and c(n)'s outer sides) must be alike to	computed, with the thickness as end of the logarithm; mass^2 goes with each side's bend (656)	m06	3e-13; 2e-4
+C17	Matter wholly unlike on the two planes does no harm below	estimate	m06	410; 500 GeV
+C18	654's first demand isn't met by a pair with the lone plane's mean leak and mass	computed; that it is asked of a pair is deduced	m08	-66; -34 a step of e
+C19	z(n), a(n) as c(n) if turned walls; y(n), b(n), e(n) only if light alone is weaker; d(n) never beside us	deduced; 685, 866 READ	page 2	
+C20	The mirror leaves the strip unbent in its middle, so a filling has to stand one need over the bulk	exact for planes that don't move; READ GAP-769, C1	Lean middle_unbent; m10	9.7e70; 2.4e58 J/m^4
+C21	Two planes rest steadily just if push/reach > pull/reach, pull = need + push	exact, thin planes; Lean two_together	m10, m11	
+C22	Push enough to hide the gap's wave under 39 um	computed	m11	3e-19; 1e-13 needs
+C23	M's 649 as a seventh, turned: an even push, both values drawn to nought	computed; weight 0.1, leak 2.0 to 3.9 READ	m13	0.05 to 0.29 needs
+C24	A hand thrown back whole by both planes pushes for c(n), pulls (15/16) for x(n)	computed; sign READ hep-th/0004109, p. 4, 6; that it is shut in: premise (884)	m12	3e-14; 1e-8 needs
+C25	The heavy field's push at 1.6 r	estimate, weakest mass 1.9 TeV	m12	10^-47; 10^-1391 needs
+C26	Fields blind to size give no bill and no hold	exact for free fields; READ TIE-908, LIGHT3-908	page 3	
+C27	729's cell of number nought fills with exactly one need, never more	exact on 729's law; Lean cell_stops; charge on our plane against 912 READ	m14	
+C28	x(n) can't be rested by fields in their lowest state	READ quant-ph/0611082, p. 5; weight left out	page 3	
+C29	A like field of mass^2 7/l^2 at the weights allowed gives that much of the need	computed; weights READ VALUE-823, RING-828	m12	0.06 to 0.14
+C30	(A) a near place that narrow needs no field; the rim is owed	computed, thin planes	m10	4e-14; 2e-11 m
+C31	Gravity's strength at 1.6 r; it shifts a leak by (l5/D)^3	estimate	m15	2e7; 1e10; 7e-29; 7e-29
+C32	c(n) for good and as warm as we are: 7.45 kinds, 0.107 the most	READ CHECK-TWINS-889, 3	page 0	

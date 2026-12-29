@@ -1,0 +1,29 @@
+id	claim	value (smallest; largest l)	how sure	check
+Q01	a half plane beside a thin strip flies off, apart, with 2 c^2/l; STATE's fall in 64 clocks is half of it	2.7e26; 1.7e22 m/s^2	exact, thin planes	k01
+Q02	the flip asks no hold: each half plane moves in 44 to 64 clocks by	2e-5; 4e-8 to 5e-5; 8e-8 r	exact	k01
+Q03	the leaving does: it takes 5e18; 2e20 clocks and more, two halves stay at the hole at the very most	1.8e4; 4.5e5 clocks	exact; the leaving READ (EDGE-850)	k02
+Q04	a like plane 1.6 r off for good spoils our dark energy	3e25; 2e23 times	computed; the first at the swing that fits us, the second over a lone plane's at a swing of one	k03
+Q05	light field's turn in a write, were the planes near all over	6e-23; 3e-20 rad	computed; reach one Planck unit assumed	k04
+Q06	MATCH's theorem: turned swings leave no three waves a turn, with our own sides unlike too	0	exact there; tried here	k05
+Q07	two sets of leaks on one plane: alike, 64 times the height at the same swing; turned to each other, none	64; 0	computed; exact	k05; Lean turned_sets_cancel
+Q08	no gap, two lights: hold in depth for lines 0.7, 1, 1.35	3.7; 6.2; 8.9 s c^2	computed	k06
+Q09	no gap, one light: lines in and out at one ring are none, and the hold is nought	0	exact; computed	k06; Lean one_light_no_line
+Q10	one plane whose light is nowhere nought has one light	1	exact for 675's kind of law	k07; Lean one_light
+Q11	x(n) keeps a light of its own only from this gap on (Sun's field; sky's edge)	1.7 to 2.6; 0.07 to 0.10 r	estimate	k07
+Q12	c(n) keeps one at every gap, for the strength passes nought half-way	-	exact on 675's law, 889's circle	k07; Lean two_lights
+Q13	"all along" is M's 275, taken back at 684; 126 and 127 say "while the corridor exists"	-	READ (M-RULINGS; OTHERSIDE-684, 1; BULKWAY-RECORD-722)	-
+Q14	heavy field with a second wave holds c(n)'s half plane at	0.28; 0.016 r = 23; 33 t	shape and steadiness READ (GAP-769, 4); distance computed; that it serves the one hole and c(n): deduced	k08; Lean flat_pull_steady
+Q15	how high that wave is at the least, over the first	1e-9; 8e-14	computed	k08
+Q16	left behind at that gap; both planes in a growing hole from this share of the bits on	2e-2; 7e-5 E | 3e-3; 5e-7	computed with 834's reach	k08
+Q17	a README goes over only if both skies stand in one arrangement; then theirs weighs on ours, gap or none	-	exact on STATE's premises	Lean trip_weighs, no_gap_trip
+Q18	a sky as warm as ours weighs 7.45 kinds today, 6.14 when helium was made	0.107 allowed	exact law; limit READ (853)	k09
+Q19	so a sky beside us or in our plane has at most this share of our warmth	0.35 (0.94 K)	computed	k09
+Q20	SORTING-884's 0.27 to 0.44 is for one that goes down the depth (2.86 kinds); one that stays: 0.22 to 0.35	-	computed	k09
+Q21	of 8 or 1,000 like neighbours each at most	0.21; 0.06 of our warmth	computed	k09
+Q22	helium with a twin as warm as we	0.30	estimate	k09
+Q23	helium in a sky at 0.35 and 0.16 of our warmth	0.6; 0.8	estimate (eq. 22 of hep-ph/0008105, READ)	k10
+Q24	how full such a sky may be, our atoms = 1	0.1 to 0.3; 0.4 at best	READ (CHECK-WEIGHT-853, 1), put in our atoms here	k10
+Q25	two halves that only touch are pushed apart as at any gap	-	exact, thin planes	k11
+Q26	half our gravity a step along a wall of our own plane	3e-27; 3e-25 m	READ (788); on paper only	k12
+Q27	reading (C) keeps, strains, breaks of 18	12, 6, 0	a reading: 740 and 873 strained	k13
+Q28	a sky there for a write only changes our sky's size by	5e-29; 5e-26	estimate	k14

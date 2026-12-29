@@ -1,0 +1,53 @@
+id	ruling	O near for good	A near here, then	B one plane in each state	C both planes, README in two states	F the face between	why
+T01	126	broken	strained	kept	strained	strained	same place, only while it is there; 127: the depth too. (C), (F): theirs is there all along, the hole makes it here
+T02	162	kept	kept	strained	kept	kept	both mouths at once: (B) has one mouth in each state
+T03	685	kept	kept	kept	kept	kept	it speaks of the whole, not of the two positions
+T04	693	broken	strained	kept	strained	strained	whatever we choose: a near plane, or one behind the face, is given
+T05	694	kept	kept	strained	kept	kept	cells in two states don't draw each other
+T06	740	strained	strained	strained	kept	strained	(B) is the superposition to the word, but has no tension between planes
+T07	766	kept	kept	strained	kept	strained	the way round is the bulk: (B) has one mouth in each state, (F) two bulks
+T08	767	kept	kept	broken	kept	kept	one line through both asks for both in one arrangement
+T09	771	strained	strained	kept	strained	kept	side by side the two hold one gravity between them
+T10	785	strained	kept	broken	kept	broken	the README's energy goes over: in (B), (F) by no law we know. (O): their matter always near
+T11	798	strained	strained	kept	kept	kept	a superposition of black and white
+T12	830	strained	strained	strained	kept	kept	signs flipped at an instant: in (B) the count of lines would have to turn
+T13	834	kept	kept	broken	kept	kept	the centre between two poles asks for both poles
+T14	850	kept	kept	kept	kept	kept	owed alike in all
+T15	860	broken	strained	kept	strained	strained	(C): it is the README's law; why theirs is near just then isn't in it
+T16	861	strained	strained	kept	kept	kept	the glow joins in what is a superposition
+T17	870	kept	kept	kept	kept	kept	needn't meet again
+T18	873	strained	strained	strained	kept	kept	the sharing makes the corridor: (O), (A) are near without it; here-or-there as one whole shares one bit
+id	claim	how sure	check; place on the page
+C01	a course of the sum is the sum of the courses: neither state acts on the other	exact; Lean act_sum	a1; page 1
+C02	pull, push, weight, the bill for our dark energy, the line through both, the one hole: nought in each one-plane state and in every sum	exact, if each state has its own gravity; Lean none_in_sum, b_free	a2; 1
+C03	hydrogen: 13.6 eV; 6.6 if the electron's places pushed on one another	computed; 13.598 measured, recalled	a3; 1
+C04	gravity by the mean: planes a radius apart at even odds move a tenth of r in 1.1e-22; 7.0e-20 s	estimate	a4; 0.4
+C05	gravity by the mean, one place, like amounts: nothing changes at any share	exact; Lean mean_like	a4; 0.4
+C06	Penrose's time: for ever for one place and like weight; 70 kg traded 7e-29 s	estimate on a formula READ in 1812.04630, p. 10, 11, 37	a5; 0.5
+C07	from ours alone the law never leads to theirs alone	exact for any law that leaves the planes standing; Lean b_never. That gravity's does so for endless skies: READ, ACROSS-LAW-903, 3; REACH-907, 1	a6; 0.1
+C08	a README here leads to a README at n only with both planes there at both ends, and then the pull acts at both ends	exact, same condition; Lean trip_needs_both, trip_pays, c_goes	a6; 0.1, 0.3
+C09	the place is where the README is: no other mark is common to two shapes	deduced, from Penrose 1996, p. 590, and 2109.01405, p. 2, 4 (READ), and M's 850	1
+C10	a hole on one plane is held with 2.9 to 8.9 s c for lines 0.6 to 1.35 c^2, and with nought without lines	computed; two planes 0.5 r apart have 2.5 to 8.9, READ ONEHOLE-834, 1	a7; 2
+C11	a hole on one plane bears two sides alike to 0.33	computed; READ CHECK-SLOPE-839, 4, has 1/3	a8; 2
+C12	the quick write on one plane: E/3 glows out, all on our side, 1.0 N, 1.41 times as long	exact on the lanes' law and a round hole of five directions	a9; 3
+C13	a sum weighs what its states weigh, give or take the piece that joins	exact	a14; 3
+C14	the piece that joins, for the leaving: 1.7e-27; 5.5e-31 J; level to 2e-46; 2e-48 of E	exact; as READ in ACROSS-STRENGTH-903, 1	a10; 3
+C15	in at ours and out at n by the lines turns one or all three of sign, hand, the line's way	exact on the lanes' law; Lean in_then_out	a11; 0.2
+C16	planes let alone fall 1.6 r in 1.6e4; 4.0e5 clocks; in 64 clocks 3e-5; 4e-8 r	estimate	a12; 6
+C17	a second plane at the hole is asked for only at the passing	deduced; not followed in time	6
+C18	half of the glow missing on our side says that their plane is on the hole	exact on the lanes' law	a9; 6
+C19	both planes in both states, README here or at n, is one room from the bulk and two states from a plane	exact as a statement; that M means it: the board's reading, from 724, 740, 758, 785	4
+C20	the patch of 0.14; 3.5 µm under which our plane and theirs have N in common (908) isn't there in (B)	deduced; amounts READ, MOTION-908	2
+C21	in (C) nothing differs in weight while all of E is in the one hole; once E is out on one side the states differ by E	deduced	0.5
+C22	a hill of 1.7e11; 1.0e7 J for a hole taken to d(n)'s depth is 1.1e-8; 1.6e-11 of E	READ, REACH-907, 3; divided here	0.3
+C23	(B) has a law for the weights only if a piece joins the two; for whole skies unlike without end there is none	READ, ACROSS-LAW-903, 3 (iii); REACH-907, 1; CHECK-TESTS-907	0.1
+C24	in (F) weight can't leave its plane	READ, REACH-907, 2 (exact there)	4
+id	print	what was opened	used for
+P01	Penrose 1996, Gen. Rel. Grav. 28, 581	long passages of p. 584 to 594, a scan's text	no point of one shape is a point of the other; the lifetime
+P02	1812.04630 (Howl, Penrose, Fuentes)	p. 3, 9 to 13, 36, 37 and others	the lifetime's formula
+P03	2109.01405 (Giacomini, Brukner)	whole, 9 p.	the answer to Penrose: a place by its distance to a thing
+P04	1808.05842 (Christodoulou, Rovelli)	whole, 6 p.	a shape for each branch
+P05	1707.06050 (Bose and others)	whole, 7 p.	the test with two weights
+P06	0803.3456 (Carlip)	whole, 8 p.	one shape for the mean
+P07	2611.00327 (Arias and others)	p. 1, 3 to 7, 9, 13, 15	a thread that bends space, in two states
+P08	one search for a brane in two arrangements	titles of ten hits	none found; not found is no proof

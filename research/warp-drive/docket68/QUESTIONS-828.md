@@ -55,32 +55,35 @@ shortest at 131.]*
 ### 3. What rests the two planes apart, and leaves our dark energy right?
 *Where:* their plane lies one or two r from ours before the way opens. *We have:* a field with opposite values on the
 two planes does it, exactly (`GAP-769.md`). *Against it:* we don't have that field, and M's own of 649 can't be it
-(exact, `RING-828.md`, 2). A plane so near spoils the dark energy 5e17; 2e23 times over (`ONEHOLE-834.md`, 0.5), unless
-the two leaks turn their sign with it. Then they must be alike to 2; 1 in 10,000, and in their swing to 1e-11; 1e-14
-(`CHECK-BRIDGE-790.md`, 0). *Who:* a sum for the field; a measurement for the match. *M:* "All gravity is derived from
-the bulk in whatever strength that universe naturally contains, via the leak in from the bulk" (785). "the leak is not
-what's common" (843).
+(exact, `RING-828.md`, 2). A plane so near spoils the dark energy 5e17; 2e23 times over *[938: 3e25 at the smallest ℓ]*
+(`ONEHOLE-834.md`, 0.5), unless the two leaks turn their sign with it. Then they must be alike to 2; 1 in 10,000, and in
+their swing to 1e-11; 1e-14 (`CHECK-BRIDGE-790.md`, 0). *Who:* a sum for the field; a measurement for the match. *[938
+(`NEAR-938.md`, `STATE-938.md`, `MATCH-938.md`, second reader `CHECK-NEAR-938.md`): at the flip nothing has to hold
+them; while the README runs out something does. For c(n) the match can be a law, and the heavy field with a second wave
+could be the holder (one hand). In one plane nothing has to be held, against 684, but that asks a second kind of light.
+Either way their sky weighs on ours all the time: under 0.35 of our warmth.]* *M:* "All gravity is derived from the bulk
+in whatever strength that universe naturally contains, via the leak in from the bulk" (785). "the leak is not what's
+common" (843).
 ### 4. By what law is position n realized here, beside us, and only while the corridor exists?
 *Where:* at the same step. *That it is realized here, and not built far away, is M's (126, 127, 859); no distance has to
-be crossed first. What is owed is the law, and why only then.* **M's answer (860): the law is "the law describing a
-superposition".** By the plain form of that law a superposition of two states of one energy stands until something
-witnesses it, and one energy is what M has (111, 133). So "only for that long" would be 740's witness. Then questions 1
-and 4 are one: the sharing makes it, the README's own witness ends it. *Against it (worked again at
-873 and 903, each with a second reader):* that law
-doesn't say how such a superposition is made. And by known law any trace tells: one quantum of the hole's glow on their
-plane would do. *M (861):* the glow is no witness, "because it is part of the corridor and the corridor is the
-superposition". By the plain law that is just so: what touches a superposition joins it (exact). Left to settle: does
-the trip need the two states to meet again? If it does, a glow that has gone so far bars it; if it only needs the state
-in which position n is here, the sharing has to make that state all but sure. *[M, 870: "it is not required for our
-purposes, but is possible." So the glow bars nothing. What is owed is that the sharing makes the state in which position
-n is here all but sure.]* *We have:* two half planes can rest farther apart and be drawn together at the corridor
-(`CHECK-GAP-769.md`, 1), from 8e-15; 2e-12 m at the most (`PULL-775.md`, 5). *Against it:* a tube or a hole reaches only
-the plane that lies next to ours (`OPEN-SHARED-784.md`, 2). Whole planes that are pulled together cut each other. With
-the one hole between them it isn't followed yet: a sum of ours,
-some hours. *Who:* a sum. *M:* "The second position isn't built far away, it is
-realized in the same place the position 1 occupies while the corridor exists" (126). "the superposition collapses once
-the README witnesses itself in position n" (740). "The other end of our corridor is whatever we chose to entangle to"
-(693).
+be crossed first. What is owed is the law, and why only then. *[938: the superposition is said of the README, with both
+planes in both states; of the planes themselves no known law leads across (`STATE-938.md`).]** **M's answer (860): the
+law is "the law describing a superposition".** By the plain form of that law a superposition of two states of one energy
+stands until something witnesses it, and one energy is what M has (111, 133). So "only for that long" would be 740's
+witness. Then questions 1 and 4 are one: the sharing makes it, the README's own witness ends it. *Against it (worked
+again at 873 and 903, each with a second reader):* that law doesn't say how such a superposition is made. And by known
+law any trace tells: one quantum of the hole's glow on their plane would do. *M (861):* the glow is no witness, "because
+it is part of the corridor and the corridor is the superposition". By the plain law that is just so: what touches a
+superposition joins it (exact). Left to settle: does the trip need the two states to meet again? If it does, a glow that
+has gone so far bars it; if it only needs the state in which position n is here, the sharing has to make that state all
+but sure. *[M, 870: "it is not required for our purposes, but is possible." So the glow bars nothing. What is owed is
+that the sharing makes the state in which position n is here all but sure.]* *We have:* two half planes can rest farther
+apart and be drawn together at the corridor (`CHECK-GAP-769.md`, 1), from 8e-15; 2e-12 m at the most (`PULL-775.md`, 5).
+*Against it:* a tube or a hole reaches only the plane that lies next to ours (`OPEN-SHARED-784.md`, 2). Whole planes
+that are pulled together cut each other. With the one hole between them it isn't followed yet: a sum of ours, some
+hours. *Who:* a sum. *M:* "The second position isn't built far away, it is realized in the same place the position 1
+occupies while the corridor exists" (126). "the superposition collapses once the README witnesses itself in position n"
+(740). "The other end of our corridor is whatever we chose to entangle to" (693).
 ### 5. How alike are the two sides of our own plane?
 *Where:* the one hole stands on both planes only if ours isn't on a slope. *We have:* it holds for a write if the two
 sides are alike to 0.48, 0.67, 0.91, with the planes 0.5, 1.0, 1.6 r apart (`CHECK-SLOPE-839.md`, 4). Today's data on
