@@ -120,8 +120,9 @@ another. Then the lines are forced, and the charge is the number × twice the le
 **1. The exact part.** *Waves on the skin of a ball in four directions come in sets of (L + 1)²: 1, 4, 9, 16, for ever*
 (Lean `skin_sets`; v21). Hydrogen's shells are these sets: its waves "are proportional to the four-dimensional
 hyperspherical harmonics" (READ, math-ph/0606062, p. 2). **But hydrogen's four directions aren't the bulk's four.** They
-are our own three, told by push, and one more made of the shell's depth. The same pull in d directions has the roundness
-of d + 1 (READ, math-ph/0404054, p. 5).
+are our own three, told by push, and one more made of the shell's depth: in/out, as 979 names it, 1 − r/a on the orbit
+(983). It isn't the bulk's depth. The same pull in d directions has the roundness of d + 1 (READ, math-ph/0404054, p.
+5).
 
 | | the first four sets |
 |---|---|

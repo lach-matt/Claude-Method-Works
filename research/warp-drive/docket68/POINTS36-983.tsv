@@ -1,0 +1,34 @@
+claim	number	value	on the wave / whose	found inside?	how sure	check
+of the 36: step in or out	1	another height	a point has it	no	exact	n01, n02
+of the 36: steps along the shell	3	another place, same height	a point has it	no	exact	n01, n18
+of the 36: turns of the cross round in/out	3	same place, sheets facing otherwise	a point has it	no	exact	n01
+of the 36: leans and slides along the shell	12	9 leans, 3 slides; the wave stays	a leaning sky only	no: the sky stays flat	exact	n01, n05, n20
+of the 36: leans and motion along in/out	4	3 leans, 1 motion; the wave tips against it	a leaning sky only	yes: a sky bent inward by k²v²/(1+v²), or growth k v/√(1−v²)	exact on an even bend	n05
+of the 36: turns of in/out into the shell	3	the wave tipped sideways	another wave	no	exact	n01, n02
+of the 36: the ten	10	four slopes, six angles; nine free under a flat sky	a point has it: its kink	slopes as a set; angles not shown	exact; slopes on square crossings	n07, n08
+a point's share of the 36	17	4 + 3 + 10			exact	n01
+turns that tip the wave	7	all with a foot on in/out; 21 don't			exact, Lean seven_tip, others_keep	n02
+between two crosses lying anyhow	16	36 amounts: 10 + 16 + 10	the bulk's	no	exact (902 again)	n03
+between two crosses on one wave	7	4 of place, 3 of turn	the bulk's	no	exact	n03
+between two bare places on one wave	2	ratio of heights, distance	the bulk's	no	exact	n03
+the height in the 36 products of two flat skies	0	same products at every height	the bulk's	no	exact, Lean height_not_in_products	n03
+the height in a growing sky	1	their own growth is ours/√h; (Hℓ)² = 1.6e-71; 4.1e-63		in principle	exact	n04
+862's sixteen parts	16	the sixteen leans in other marks: part = lean × height			exact, Lean lean_is_mixed	n06
+our growth as a motion along in/out	1	4.0e-36; 6.4e-32 of light's pace		as growth	exact on an even bend	n05
+the list of pulls gives the four slopes	4	S1 3√π; S2 12.45; S3 13.71; S4 by the room 2/(15 S4)		yes, in principle	exact; three premises: square crossings, hidden ways flat to light, straight slopes	n08
+way by ruler in one room	1	cosh(D/L) = 1 + d²√(hh′)/2L²; D ≥ ½L |ln h/h′|			exact	n09
+light's way	1	straight; never under the lower end			exact, Lean light_goes_high	n09
+the ruler's way	1	in one room never over the higher end; never along a crest			exact, Lean ruler_goes_low, never_along_a_crest	n09, n10
+over a sharp top by ruler	1	only if both ends, alike far, are nearer than 0.5493 L (h over 1/3)			exact for the straight way through the top; beyond it a shorter one is near	n10
+over a round top by ruler	1	1.1997 b; h over 0.305			exact for F = √(1 + r²/b²)	n10
+small README at height h	3	size, energy, clock: own 1, 1, 1; from here 1/√h, √h, 1/√h			exact in an even room; to 1e-8 with a sheet through it	n11
+wide README at height h	3	own √h, 1/√h, √h; from here 1, 1, 1			exact on any cloud of the class; Lean wide_is_ours	n11
+what falls from here to h	2	weighs 1/√h times as much there; room h^(−3/4) N			exact, if nothing is shed on the way	n11
+likeness of two places of the depth, r over ℓ	1	1 − C² → 3(ℓ/r)⁶[(ΔA)² + (ΔB)²]; for h = 1, ½: 30(ℓ/r)⁶			exact as a limit; one wide way, weak waves	n12
+likeness, r under ℓ	1	(1 + d²/r²)^(−3/2), to 8 in 100 up to r = ℓ			computed	n13
+ours and half our gravity	1	C² = ½ at r = 0.73 ℓ; 1 − C² = 9.1e-4 at 52 μm, largest ℓ			computed	n13
+bits that one swing tells of the other, 1 m	1	89; 47; 3 more a doubling			exact by the law, if gravity is quantum	n13, n14
+quarter rounds	2	on: behind the black face; back: before the white one; half: the other side			exact as formulas, any hole with one face and a pull	n15
+part time × in/out at a face	1	1; boost a clock 1 (five directions), ½ (four)		for who falls	exact	n16
+no row of the register moves	0	one piece, (B) sixteen parts, could stand on POINT and IN/OUT with four for sixteen	M's to choose		my reading, one hand	n06, n19
+seven and seven	2	2 of 25 cuts			chance	n17
