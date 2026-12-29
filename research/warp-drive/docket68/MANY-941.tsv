@@ -1,0 +1,64 @@
+id	part	claim	number	how_sure	from
+a01	1 rule	weights and warmths of neighbours in one gravity add up	sum of kinds x warmth^4; sum of weights	exact in Einstein's law, even skies, heat far under a plane's push; computed by two roads	c01, c02; CHECK-TWINS-889, 3; WEIGHT-853, 1
+a02	1 rule	each counts by its own strength R: piece, full room	root R; R^2	exact	c02
+a03	1 rule	all their heat together	under 0.107 kinds, 95 in 100; 1.4 in 100 of a sky like ours	limit READ in the record (2603.13226); share computed	c01
+a04	1 rule	warmth of each, N alike	0.346, 0.291, 0.205, 0.115, 0.061 for 1, 2, 8, 80, 1,000	computed; the board's 0.35, 0.21, 0.06 stand	c01
+a05	1 rule	one with no light neutrinos may be warmer	0.394	computed	c01
+a06	1 rule	helium with 0, 1, 2, 3 neighbours as warm as we	0.246, 0.31, 0.34, 0.37	computed, own integrals of the turning rates, no net of nuclei; good to some 0.01	c04
+a07	1 rule	no neighbour can lower helium by its weight	direction only	exact as a direction; computed in 5 steps	c05
+a08	1 rule	in the oldest light warmth and matter of two neighbours can cancel in the moment when matter overtakes heat	0.58 of ours with W 1 and warmth 1; 1 in our own proportion	exact	c06
+a09	1 rule	a neighbour of our own recipe hides nearly wholly in the oldest light if our light scatters more too; helium and deuterium tell	-	READ, 2107.13000, pp. 1 to 4	-
+a10	1 rule	free heat over all heat; z(n) lowers it, our own recipe keeps it	0.41	exact; that rings shift with it is recalled	c07
+a11	1 rule	what is left over of each plane's push adds with its sign, so there one can cancel another	-	exact in Einstein's law	-
+a12	1 rule	a hole behind an outward-bent sky lends warmth below nought	at most 6e-65 of ours; 3e-73 at the smallest l	computed; flatness 2 in 1,000 recalled	c08
+a13	1 rule	own ripples of N alike neighbours even out	1 over N; 358 needed if each has ours and own ones as large; none may have begun by itself (Q2)	exact if alike and independent; limit READ, 2606.11312, table 2	c21
+a14	2 number	plain copies: gas that must not cool	2,300 to 940,000	estimate (cooling curve borrowed from check_weight_853.py)	c12
+a15	2 number	plain copies: two by two	4,800 (0.63 cm2/g); 19,000 (0.16)	estimate; 3,000 cm2/g for our protons from the record	c11
+a16	2 number	plain copies: charged gas stops as a whole	2.6e26 at least	computed from READ 2411.11958, eq. 2 and 7; carried to unlike charges as at 853	c10
+a17	2 number	copies by print's rule on kinds, cut at 7.1 TeV	1.1e27 (softer Planck weight) to 2.8e28; 4e14; 2e17 at the bulk's own scale	computed; rule READ, 0812.1940, eq. 1.1, itself roughly; 107 kinds a copy	c09
+a18	2 number	so plain copies aren't all the unseen matter in our bulk	1e15; 3e16 times too few fit	deduced; room in the depth from NEIGHBOURS-788, 5	c10
+a19	2 number	print's many copies, 1e11 to 1e32, keep only the top once charged gas is counted	3e26 to 3e28 or so	deduced, mine; window READ, 0903.0660, p. 9	c09, c10
+a20	2 number	an endless list fits by warmth	k-th at 0.305/root k	exact	c03
+a21	2 number	an endless list doesn't fit print's rule within one arrangement; in the whole it does	-	deduced; the whole: exact by plain quantum law (897, BIRTHS-896)	-
+a22	2 number	what warms which: by nearness in the Higgs value; ours alone; a step in weight	over 0.03 kinds in most of the room; 1e-10 of our heat	READ, 1607.06821, p. 7; 0903.0660, p. 6; 2401.12286, p. 10	-
+a23	2 number	cold skies let go of the weak force early	0.8 MeV over warmth^(2/3), by the rates 0.86 and 3.6 at 1 and 1/8	computed	c16
+a24	3 unlike	atoms like ours split when they meet	72 km/s hydrogen, 49 helium, 22 y and e(n), 14 b(n), 24 a(n); no R in it	exact given the binding	c13
+a25	3 unlike	z(n)'s heavy neutrinos weigh just the unseen matter	warmth today 0.006 (33 MeV) to 0.0045 (139 MeV) (Q2)	computed; print's law gives 0.0096 at letting go, mine 0.0096; good to some 10 in 100 at letting go; today's was a quarter to a third too low (Q2)	c17, c18; READ 0912.2346, eq. 3
+a26	3 unlike	the lightest of them can't fall apart	under 139 MeV	exact by known law (a pion and an electron weigh 140)	-
+a27	3 unlike	they bump next to never	1e-15 cm2/g and less	estimate	neutrino_bump
+a28	3 unlike	their coldness must be even over our whole sky	2.4e-6	computed; READ, 2606.11312	c22
+a29	3 unlike	z(n) keeps its extra neutrons only after a cool start	begun at 5 MeV: warmth 0.014 with neutrinos there, 0.14 without; turnings 0.001, 0.11 a neutron; begun at 30 MeV 0.7 and more	estimate	c19
+a30	3 unlike	neutrons bump much harder than print's plain ball	13.4 cm2/g slow, 10.9 at 3,000 km/s, against 0.037	computed; length -18.9 fm and reach 2.75 fm by extract	c14
+a31	3 unlike	neutron worlds that pass clusters; the strictest group	N x R^1.5 over 17.3; over 83.5; one alone R over 6.7; 19	exact law, limits READ in the record (2605.00093) and by extract (2307.05880)	c15
+a32	3 unlike	neutron worlds must have the proton heavier or they turn to helium	3 MeV at a warmth of 0.35, 5 at 0.2, 8 at 0.1	estimate	c16, charged_share
+a33	3 unlike	light shut in: loose charges never; lumps must be small	scale over 163 MeV; 258 for the strictest group	estimate, a plain-ball rule	c20
+a34	3 unlike	tight closed atoms, electron as the proton, light x 3	whole to 4,600 km/s; 14 cm2/g, so 22 or more	estimate, plain ball of twice the radius	c13, atom_bump
+a35	4 show	collisionless cold neighbours can't be told from one particle by weight	-	exact; READ, 2510.17977, p. 24	-
+a36	4 show	dark dead stars weigh 1.4/R Suns; the number of weights counts unlike neighbours that make stars	1.4/R	exact scaling (853); reading of the count deduced	c23
+a37	5 trip	position n needn't be the unseen matter; it weighs on us if a README goes over by a known law (Q2)	our sky grows 2e-21 in 1e-3 s	computed; rests on 126, 859	c24
+a38	5 trip	side by side for good, as warm and full: x or c(n), d(n)	7.45, 1.86 kinds: no	exact law; limit as a03	c02
+b01	board, 941	'thousands of neighbours would be needed; charged gas stops as a whole even then'	right, and it is 3e26, not thousands	computed	c10
+b02	board, 941	'weights add and never cancel'	right for warmth and matter; not for what is left of a push	exact	-
+b03	board, 941	'no number is shut out by it'	right for warmth; print's rule on kinds shuts out endless ones within one arrangement	deduced	c09
+b04	print	2401.12286, footnote 1: free neutrons like ours 'almost ideal' as unseen matter	fails by 17 at clusters for one world of our strength	computed	c14, c15
+
+test_of_853	what it asks	z(n)'s heavy neutrinos, one neighbour	18 to 84 neutron worlds	plain copies of us, any number that fits our bulk
+how much	5.36 in all	yes, at warmth 0.006 to 0.0045 (Q2)	yes, a stock put in	yes, a stock put in
+extra heat	under 0.107 kinds	4e-9 kinds	yes if all their heat is under it	yes, each cold
+sound in their gas	no gas held by light	none: no charge	none: no charge	fails unless very cold
+first galaxies	over 7 in 100 only if cold	passes	passes	only under 0.05 warm
+shape of halos	flattened, no discs	passes	bumps round the middle a little; passes at 18 to 84	fails if it cools
+clusters that met	weight with the galaxies	passes	passes	fails: gas stops
+eleven clusters	under 0.63 cm2/g	1e-15	0.60 to 0.13	passes from 4,800 on, two by two
+charged gas as a whole	charge over mass under 2e-14	no charge	no charge	fails under 3e26 copies
+a share of gas	25 in 100 tried and fits	none	none	a share only
+dark disc	under 0.10 to 0.26 of ours	none forms	none forms	fails under 2,300 to 940,000 copies
+small lenses, stars	under 1 in 100	none	none	1 in 100
+small lenses, light ones	under 1 in 100	none	none	1 in 100
+small lenses, candidates	disputed	not explained	not explained	not explained
+dead stars that merge	none sure	none	none	few
+S251112cm	may be noise	not explained	not explained	a small share might
+light against motion	0.96, held planes give 1	passes if held	passes if held	passes if held
+drift of G	none, 3e-4	passes if held	passes if held	passes if held
+a dense lump of 1e6 Suns	unexplained	not explained	not explained (bumping may help; not worked)	-
+own ripples (new, 941)	under 2.45 in 100	only if evenly cold to 2.4e-6	must share our start, however many (Q2)	must share our start, however many (Q2)

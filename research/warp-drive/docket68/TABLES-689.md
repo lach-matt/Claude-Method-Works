@@ -92,7 +92,7 @@ They hold, and then they decay in milliseconds, because the weak force turns the
 
 *[Item 866, 2026-12-28: only with so light a neutrino as ours. Where all three neutrinos weigh over some 33 MeV the
 spare neutrons stay with the weak force on (computed, two hands: `NEUTRON-866.md`, `CHECK-NEUTRON-866.md`). Which of
-the two z(n) has is M's to say.]*
+the two z(n) has is M's to say.]* *[869: M has said it: heavy neutrinos, and the weak force stays (Q2 of 941).]*
 
 After that every one of the 120 splits less easily than lead, and none has alpha decay. Twice the neutrons is a cure
 for what ails our own heavy elements.

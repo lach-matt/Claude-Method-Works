@@ -11,10 +11,10 @@ hole, 8.5e-18; 2.1e-16 m. *n*: here z(n).
 energy turns its sign (exact). Put that edge on z(n)'s plane, with 1,270; 50 GeV on both sides, and its neutrinos weigh
 33 MeV. We lie 65 of its lengths off or more, at any ℓ, and don't notice. *(Q2) This page works it for a plane that
 faces as ours does. In the record the one beside us is turned (`FIELD-742.md`, 2). Then the edge has the other sense,
-and no distance is needed at all (127).* **The price:** ours need hands of their own, over 14 MeV each (Q2), and nothing
-we have in the bulk tells z(n)'s plane from ours. *(Q2) So the region is z(n)'s own place (687, 851), no spot of ours.
-It has to be something that z(n)'s plane carries with it,* one step of a number. A tie of its own needs less, if the
-hands live on the planes (Q2).
+and no distance is needed at all (127).* **The price:** ours need hands of their own, over 14 MeV each (Q2) *[941: over
+33 to 139, if z(n)'s own neutrinos are to stay (Q2)]*, and nothing we have in the bulk tells z(n)'s plane from ours.
+*(Q2) So the region is z(n)'s own place (687, 851), no spot of ours. It has to be something that z(n)'s plane carries
+with it,* one step of a number. A tie of its own needs less, if the hands live on the planes (Q2).
 ## 0. What goes against it, first
 1. **The board's sum (a) falls.** With one hand a family, held at z(n), our tail doesn't give 0.05 eV. It gives nought
    (exact, tower and all), and at least two of ours weigh something.
