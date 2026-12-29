@@ -61,9 +61,9 @@ larger by 1.2 × 10⁻⁴¹ m/s². That difference is the dark energy.
 So your two forces are one ledger. This is also your 639, "its own primordial constant in a hierarchy". The chain is
 the hierarchy, and it goes down one dimension at each step.
 
-**Endless but finite.** The outside has no edge. The pull still makes its total content finite: per unit of our
-spacetime, a volume of (2/105)a³ℓ. Without the pull it would be infinite. That is how an endless shape can be closed
-in your sense.
+**Endless but finite.** The outside has no end inward, and outward it ends at the top *(959; `CLOSED-956.md`)*. The pull
+still makes its total content finite: per unit of our spacetime, a volume of (2/105)a³ℓ. Without the pull it would be
+infinite. That is how an endless shape can be closed in your sense.
 
 ## 3. The closed index (computed)
 

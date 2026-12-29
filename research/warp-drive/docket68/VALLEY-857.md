@@ -13,10 +13,12 @@ lowest every way. *Face*: where a hole's clocks stop. *c*: the README's hole's r
 **The answer** *(Y2: rewritten after the check)*. *A universe on the summit; potential universes on all that lies
 between; and on the floor of a valley, if there is one, a hole, or the bulk's own end.* Beside a universe like ours
 there mostly is no valley. With M's one constant and nothing below nought the sign of the offset decides (exact). A sky
-that grows, as ours does, ends its depth at a foot: M's edge, nothing (852). A flat one has a slope without end. Only
-skies that fall back have a valley of themselves, with another universe's hill behind it. **Between skies that don't
-fall back a floor owes something below nought if clocks run there and nothing closes there** (exact; `DIMS-767.md`,
-proof A). **It is free in two shapes: a hole's face, where the clocks close, and a cap, where a hidden size closes and
+that grows, as ours does, ends its depth at a foot: M's edge, nothing (852). *[959: by our sky's own moment. It is the
+edge of what can ever reach us, and no end of the bulk; by a straight moment there is none (`CHECK-SHAPE-959.md`, 1).]*
+A flat one has a slope without end. Only skies that fall back have a valley of themselves, with another universe's hill
+behind it. **Between skies that don't fall back a floor owes something below nought if clocks run there and nothing
+closes there** (exact; `DIMS-767.md`, proof A). **It is free in two shapes *[953, 956: and in a third, hidden ways that
+close like a ball; by 959 ours don't]*: a hole's face, where the clocks close, and a cap, where a hidden size closes and
 the bulk itself ends** (`LEAK-767.md`; M's "lack of a place", 769). With a face the skies on both sides have to move
 (exact). So it is for a warm hole of the bulk, if it was there from the start (730). **M's one hole isn't one of
 these:** it makes a low place, as any weight does, but both planes lie on the same side of its face. Shut, it owes

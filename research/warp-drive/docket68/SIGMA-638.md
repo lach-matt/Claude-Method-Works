@@ -3,8 +3,8 @@
 M, 638: "Yes, adopt this shape and recompute σ in it".
 
 The 8D bulk is now item 637's shape: our plane and three walls crossing at our place, all four outside directions
-endless (M-CROSSING-WALLS). Instrument: `lemmas/ell_sigma8.py` (Q0-Q8, selftest 9/9, mutants 3/3). No register row rests
-on the 8D bulk, and none changes.
+endless inward, not outward (M-CROSSING-WALLS; M, 959). Instrument: `lemmas/ell_sigma8.py` (Q0-Q8, selftest 9/9, mutants
+3/3). No register row rests on the 8D bulk, and none changes.
 
 **In short.** σ comes out no better. Its sign is still wrong, and the shape adds a second length, a, that the record does
 not fix. What the shape does well is keep the rest of the theorem exactly as it was.

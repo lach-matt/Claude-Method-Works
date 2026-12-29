@@ -24,7 +24,8 @@ ds² = [dx² + dz² + dw₁² + dw₂² + dw₃²] / (1 + z/ℓ + (|w₁| + |w�
   *[Items 757 and 759 (`CROSSING-757.md`, `TENSION-759.md`): thick walls cross in an exact shape too, and it holds
   still. And matter at our place gives ordinary gravity far off in this shape, with no tension of its own along the
   hidden directions, 635's hidden motion included.]*
-- **Every one of the four outside directions is endless.** To the 8D witness all four are large: 4+4.
+- **Every one of the four outside directions is endless** *(959, M: inward, not outward; outward each ends at the top)*.
+  To the 8D witness all four are large: 4+4.
 - **To us three of them appear small.** Gravity's weight over the three adds up to (2/15)a³, a size of about a/2 each,
   and it is the same at every depth.
 - **What remains is exactly the theorem's bulk.** At the crossing the geometry is AdS₅ of radius ℓ, and the

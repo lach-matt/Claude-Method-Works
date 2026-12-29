@@ -64,8 +64,9 @@ Let go at X, at any speed: after half a round at the far spot −X, after one ho
    apart:* −X·Y between −1 and 1, a ring; 1 or more, one way; under −1 none, but two do it.
 2. **No long way avoids such an edge, if there is one moment as in 2** (exact there). *None is known in the record.*
    Ways out: a ring all through, our sky too; or 638 rolled up by hand in our clock, *but its far end is then a corner,
-   and a growing sky doesn't fit.* **What decides it:** does our sky turn back; is the bulk closed. *(Q2) M's 169 and
-   218 need no round: a like moment in another universe, by the short way.*
+   and a growing sky doesn't fit.* **What decides it:** does our sky turn back; is the bulk closed *(959: closed all
+   round, and no way inward from our place comes back)*. *(Q2) M's 169 and 218 need no round: a like moment in another
+   universe, by the short way.*
 3. **What stands at the far end in M's own bulk?** *Not worked through it.* Bare: black ahead, white behind, halves that
    never meet. Fed, up to 1.1e-13; 8.4e-16 K, it has "nothing beyond": *an end, no road.* With dark energy a plain face
    comes first, and the halves meet beside us, where nothing of ours gets (READ, `BULK-805.md`, 0, 2).

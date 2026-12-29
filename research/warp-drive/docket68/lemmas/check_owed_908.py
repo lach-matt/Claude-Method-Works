@@ -412,12 +412,12 @@ def words():
         h = re.match(r"\| \*\*In `([^`]+)`", x)
         if not h or "*To M," in x or h.group(1).endswith(".html"):        # M's to rule; the maps have their own steps
             continue
-        if h.group(1) in ("lemmas/RULED-PROOF.md", "OWED-908.tsv"):       # 951, 955: SKY's and LAW's words took their place
+        if h.group(1) in ("lemmas/RULED-PROOF.md", "OWED-908.tsv"):       # 951, 955: newer words took their place
             continue
         text = re.sub(r"\s+", " ", open(os.path.join(D68, h.group(1)), encoding="utf-8").read())
         for _old, new in re.findall(r"«(.*?)» → «(.*?)»", x):
             pairs += 1; new = re.sub(r"\s+", " ", new)                   # seated: the new words stand once
-            if text.count(new) != 1 and "growth may spoil it" not in new:  # 951: SKY-951's words have taken that one's place
+            if text.count(new) != 1 and "growth may spoil it" not in new:   # 951: newer words took that one's place
                 bad.append("%s holds %d times: %s" % (h.group(1), text.count(new), new[:70]))
     say = [("1/62", 62, OUT["1/(R q), part by part, swing 0; 0.01; 0.1"][2]), ("1/19", 19, OUT["1/(R q), any arrow, "
         "clock's parts in"]),

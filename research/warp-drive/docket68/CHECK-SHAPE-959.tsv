@@ -1,0 +1,36 @@
+id	page	claim	verdict or value	how sure	check
+q1	TOPS	bare planes, any lean, any drift: one top at every straight moment	right	exact	c16
+q1b	TOPS	an even sky that grows by dark energy is a plane that drifts; a closed one's sheet a ball in the straight picture	covered	exact	c04, c05
+q2	TOPS	light's law: the proof	holds; math/9909158 Theorem 3.4 READ, its Theorem 2.1 misprints the signs	exact	c17; Lean no_light_between_full_summits
+q2b	TOPS	'full summit' as worded	too weak: skies that fall back send light from one to another; light that lands has to open	exact	c17; Lean one_side_is_not_enough
+q2c	TOPS	'light from any spot closes in from half its pace'	only if its whole sky sends at once; from one event never while the slope is straight	exact	c18; Lean one_event_never_closes
+q2d	TOPS	'in any bulk'	in a bulk of any shape without an edge of 484's kind	deduced	-
+q3	TOPS	spin: bare plane, turning holes, the ring at 42,164 km	right; bodies aren't empty sky; a turning hole's inner face falls under 471	exact; READ hep-th/0104122	c20
+q4	TOPS	four payers: the list is complete	right for even skies; for uneven ones only by the mean of our three metres	exact	c19; Lean mean_of_three, uneven_too
+q4b	TOPS	by 959 no valley in our bulk: never	a ruling, no proof; M's 730, 895, 896 hole with a universe on each side is a valley	reading	-
+q4c	TOPS	least trembling could pay only within 7e-23; 9e-21 m	came out	estimate	c24
+q5	CLOSED	1/840 a side for any four steps	right, for a stretch of our sky and of its time; at one moment 1/360, all 2/45	exact	c01; Lean rooms
+q5b	CLOSED	the skin: 8, 24, 32, 16, closed, no edge	right, Euler 0, each face between two parts	exact	c02
+q5c	CLOSED	girth 2.7 nm; 42 um; room by own rods some 220; 190	came out	exact; estimate	c03
+q6	CLOSED	the law T for hidden ways scaled like ours	right; under a growing sky exact in straight moments, by our sky's own (ii) fails at the foot	exact	c07
+q6b	CLOSED	'not outward' for any bulk but for a horn	no horn is thin enough if nothing weighs below nought	exact for a skin alike all round, one hand's; else deduced	c27; Lean horn_step
+q6c	CLOSED	'no if in it'	one left: a plane with a law of gravity of its own (READ hep-th/0005016, abstract); M's 785 lifts it	computed; ruling	c08
+q6d	CLOSED	a hidden space that swells	exists, own case	exact	c09
+q7	both	endless by a ruler	hangs on the moment: our sky's own 82; 73 l, 55 nm; 0.77 mm; a straight one no end	exact, dark energy alone	c04
+q7b	both	endless by the clock: slowed without a last, no end ever seen from here	holds flat, growing and warm; not capped; true of any hole's face too	exact	c06; Lean no_last_halving
+q7c	both	if our sky closes, the way by its own moment comes up on our own sky's far side	new	exact	c05
+q8	CLOSED	a free size's pull	a third of the share of gravity's weight that the cap cuts off: 1/(3F^2) one way (READ hep-th/9911055, eq. 27), 10/(3F^2) all four	exact; estimate for four	c10
+q8b	CLOSED	allowed from	5.1 l one way; 6.2 l all round, 4.2 nm; 66 um	computed; estimate	c10
+q8c	CLOSED	a cap all round is a closed ball	yes; so the Sun rules out nearly even balls only	exact as shape	-
+q9	CLOSED	1/5; 35,000 errors; 1.4e-12 m; 1/2 to 1.87	came out	exact; computed	c11
+q9b	CLOSED	own round build, floor 0.41 to 0.69	0.69 for like pushes, 0.41 for 1 to 20, (2t/pi)^(1/4) for 1 to 1/t: no least	computed; exact in the limit	c12
+q9c	CLOSED	law of two tops; 'never under half'	straight slopes and the shortest way only; 3/(n+2) for n ways; bent slopes: 0.35 built	exact	c13, c14; Lean floor_by_ways, lower_than_half
+q9d	CLOSED	5 l down the second top has under 1e-4 of our gravity	at most 1.02e-4	exact	c13
+q9e	TOPS	hidden ways begin to close before half pace	right, the general one	exact	c15
+q9f	both	the draft's opposite pole	flat cores (B16): a top; raised and held (B23, A = 1): a floor; equal (A = 0): a top that runs off	READ (private draft)	c23
+q9g	CLOSED	balance: 45; 2.4, 28; 0.02, 43; 1.5, 45; 2.3 in 100	came out	computed	c22
+q9h	-	on the ball with opposite spots made one the four sheets cross once, but its size runs off in weak warps	aside; the page's script has the first half	exact	c25
+q10	CLOSED	items 128, 806, 845, 852, 919	fair	reading	-
+q10b	CLOSED	item 821	M's two hairs are a corridor's ends, the page's the arrow inward	reading	-
+q11	both	fit with rows without end along each wall (THREE-950, a draft)	yes; such rows ask a constant that steps	exact	c21; Lean rows_never_come_up
+q12	TOPS	VALLEYS.md, valleys.svg	VALLEYS-FINAL.md, valleys-final.svg	-	--words
