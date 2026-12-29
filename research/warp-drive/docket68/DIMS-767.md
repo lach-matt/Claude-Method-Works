@@ -11,7 +11,8 @@ one. A *clock* is the throat's radius over c. *S²*, *S³*: round in our three d
 1. **Gravity alone lets none of our light through** (exact), "ours" being light without hidden motion. Only that reads
    as having no rest mass (635). It holds for round, empty throats with sliding directions and no twist of time.
 2. **With two hidden directions and a pole, light with hidden motion does pass.** The price is time's order: there are
-   tracks that meet their own past (exact). That is 484.
+   tracks that meet their own past (exact). That is 484 *as the board reads it; its letter bars only a throat that
+   opens, not one that has always stood (`CHECK-TIME-918.md`, 3).*
 3. **They aren't steady.** What print called steady in 1993 rested on a flaw (READ, below). By my sums the simplest goes
    e-fold in 1 to 2 clocks, and faster ways to fall have no end.
 4. **A field that only changes gravity's strength can't do it** unless that strength turns over on the way (exact, five
