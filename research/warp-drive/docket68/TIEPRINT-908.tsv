@@ -1,0 +1,76 @@
+work	who, when	place opened	what it says	part	READ, abstract or extract
+hep-ph/0003129	Gherghetta, Pomarol 2000	3.3, eq. 43 to 46	partner by halves in a bent bulk of five with sheets: one-number fields have (c^2 +- c - 15/4)k^2 + (3/2 -+ c)s'', the hand c s'; at c = 0 that is just 3/16 of the bend, spikes in (own sum p5; the paper doesn't remark it in the passages read)	a e	READ
+hep-th/0004109	Garriga, Pujolas, Tanaka 2000	III, eq. 3.1 to 3.13	'conformally coupled' field, any odd number of directions: flat field between mirrors; pushes or pulls the sheets, holds the gap only weakly	a g	READ
+hep-th/0207138	Saharian, Setare 2002	1, 2, eq. 1, 9, 11, 16 to 22, 32; 4	any number of directions: field = size^(-(D-2)/2) x flat field; no quantum break in odd bulks; no force beyond the sheets	a	READ
+hep-th/0302143	Moss, Naylor, Santiago-German, Sasaki 2003	passage at eq. 8	'Only conformal coupling to the curvature, xi = 3/16, irrespective of any mass term cancels out any distributional sources'; no bound state	a	READ
+hep-th/0602200	Farakos, Pasipoularides 2006	2, 4.2, eq. 34, App. A to C	five: barrier -16k(xi - 3/16)(-spike + 5k/4(k|w|+1)^2); runaway for xi < 0 and for xi > 3/16, none between	a	READ
+0903.0133	Flachi, Minamitsuji 2009	III.1, eq. 10 to 25; end	six, two crossing sheets: spikes x (1 - 5 xi), bulk x (1/5 - xi); at a slant a spike 8 xi (pi/2 - alpha) stays at the crossing; none held at 1/5; 'extension to ten ... straightforward', not done there	a g	READ
+2612.14594	preprint, 9 Dec 2026	3.1, eq. 13 to 25	five, plane of any thickness and profile: barrier (9/4 - 12 xi)A'^2 + (3/2 - 8 xi)A'', nought at 3/16	a	READ
+2307.12614	Rohman, Triyanta, Suroso 2024	3.1 to 3.3, eq. 15 to 47	the same in two thick planes: at 3/16 the waves are free and none is held	a	READ
+2601.05190	Alencar and others 2026	5 A, eq. 123 to 126	what a bulk field may do if its own pull is counted, any number of directions: only a free one, even across the depth; the tie isn't treated	a	READ
+hep-th/0103077	Flachi, Toms 2001	2, eq. 2.1 to 2.13, 2.40 to 2.44; 3, eq. 3.5 to 3.23	any number of directions: quantum sums ask for terms on the sheets, their own bend among them, in odd bulks	a d	READ
+hep-th/0302023	del Aguila, Perez-Victoria, Santiago 2003	introduction	terms on sheets come by quantum sums, run, and 'cannot be set to zero at all scales'	a d	extract
+hep-th/0104170	Goldberger, Wise 2001	eq. 8 to 14	a field's term on a sheet with two directions across it runs without any quantum sum	a d	READ
+2005.02413	Lauria, Liendo, van Rees, Zhao 2020	abstract; 1.1; table 1	free one-number field in flat space: thin things with four directions along and four across are 'trivial', can hold nothing	a	READ
+2610.16954	Karam, Karamitsos, Oct 2026	II, eq. 5 to 13	any number of directions: a law unmoved by a change of ruler has just (D-2)/4(D-1); if the connection is a field of its own (Palatini), no number does it	a c	READ
+2308.14797	Froeb 2023	abstract; 3.1, 3.4, eq. 3.37 to 3.40; 5	what rules the sharing is known in full, exactly, for such a field on any flat shape x size (size smooth), for light's cones and balls	a share	READ
+2608.04229	Boutivas and others, Aug 2026	abstract; 4	just this field in a bent bulk of four, balls: the coarse part of the share is as in flat space, the fine part hangs on the far edge	a share	READ
+1610.02261	Herzog, Nishioka 2016	1, eq. 5 to 7, 12	the ruler of the sharing needs an edge term 2 pi xi (field^2); at a mirror the law needs xi K field^2; the share itself doesn't hang on the tie (flat)	a share	READ
+1412.6522	Casini, Mazzitelli, Teste 2014	eq. 73 to 85	flat: the tie only chooses the energy's bookkeeping; its push on G goes as (1 - 6 xi)	a c share	READ
+hep-th/0203068	Ferrara, Sokatchev 2002	1, 2, passages	such a field's two ladders in a bent bulk are together one weightless thing of the flat space with as many directions; with halves only up to a bulk of five in full	a e share	READ
+2307.13531	Anastasiou, Araya, Chakraborty 2023	2.1, eq. 20 to 25	Einstein's law with the size as a field, any number of directions: tie 1 to 4(D-1)/(D-2), Lambda as the power 2D/(D-2); a fixed value breaks the freedom of ruler	b	READ
+1407.8545	Jackiw, Pi 2014	I to III, eq. 1 to 20	the current of that freedom is nought: 'no dynamical role', a 'spurion', 'fake'	b c	READ
+hep-th/0103186	Dasgupta, Loll 2001	eq. 19 to 21, 40; end	any number of directions: size has the wrong sign, but 'is not a propagating degree of freedom'; a tie fixes it	b	READ
+2611.33278	preprint, Nov 2026	abstract; eq. 1, 2, 22 to 28	four: the wrong sign goes if the connection is a field of its own, for a constant above nought; ours is under nought	b	READ
+hep-th/0405228	Boulanger, Erdmenger 2004 (erratum 2022)	1; 2.5, theorem	eight: twelve pieces of bend that no ruler moves; with Euler's they are all that a quantum break can be made of	b	READ
+PRD 111, 086032 (2410.16097)	Chen, Lu 2025	abstract	eight: eleven independent parts of the break, two of the twelve are empty	b	abstract
+hep-th/0005115	Cappelli, D'Appollonio 2000	4, table 1	the break isn't nought for a one-number field in eight	b	READ
+1209.3424	Elvang, Olson 2012	1; 3, eq. 3.1 to 3.9; 4, eq. 4.1 to 4.9	eight: the break's number 23/(5443200 (4 pi)^4); the size enters as power 2/3, endlessly many vertices; 'no examples of interacting 8-dimensional conformal theories (and there can be no superconformal ones)'	b d e	READ
+2511.01368 (JHEP 02 (2026) 101)	Boulanger, Rovere 2025, 2026	abstract; 5, eq. 48 to 66	eight: just one law of the shape alone without a ruler keeps every bulk of Einstein's as an answer; eight slopes	b c	READ
+2110.06258	Boyle, Turok 2021	eq. 19, 20; VI	four: break and lowest energy cancel for our matter with 36 fields of another kind, only if there is no plain one-number field at all	b c	READ
+1105.5632	Maldacena 2011	abstract; 3.3	four: the ruler-less law with a slope-free far edge is Einstein's, plain sums only	b c	READ
+0804.1585	Bars 2008	abstract; II, eq. 2.1 to 2.7; III to VI; VII, eq. 7.20 to 7.23; VIII, eq. 8.7 to 8.13	law with two times in D+2: every one-number field in D 'must necessarily' have the number; 'a no scale theory'; 1/16 pi G = value squared, less that of the other fields, so it changes from state to state; the value isn't fixed by it	c	READ
+1307.1848	Bars, Steinhardt, Turok 2013	II, eq. 4 to 8; III, eq. 10 to 20; VI, eq. 36 to 38	no length allowed in the law; the size-field a ghost, 'a gauge artifact'; regions where gravity turns over; quantum sums large there	b c	READ
+1610.09243	Ferreira, Hill, Ross 2016	I; II.2, eq. 13 to 16; III	Planck's mass from chance starting values that settle; the settling quantity is (1 - alpha)field^2/2, nought at the length-blind number	c	READ
+1801.07676	Ferreira, Hill, Ross 2018	eq. 5 to 19	the same; the left-over weightless field pulls on nothing but gravity	c f	READ
+1504.05788	Takamizu, Maeda 2015	abstract; II, eq. 2.1 to 2.5; V, eq. 5.1 to 5.3	bubble universes, each with its own G from the value of a one-number field	c	READ
+1704.03372	Bunster, Gomberoff 2017	I; V, eq. V.49 to V.51	walls across which G jumps; the holes' second law then asks for a jump in the scale of length	c	READ
+PRD 106, 044023	Kaloper 2022	search passage	membranes across which G and Lambda jump; one choice keeps matter's lengths over Planck's the same in each region	c	extract
+1705.03896	Salvio, Strumia 2017	1; 3, eq. 23, 31, 32; 4	four: all ties run to the number at endless energy, and only if every other strength comes to a halt; 'not a consistent quantum theory' alone	c d	READ
+gr-qc/0002091	Faraoni 2000	I	list of what fixes the tie: 1/6 for a field that isn't gravity's; 1/6, endless or any for growing symmetries; 1/6 at long range for the fourth power; 0 for a Goldstone field	d	READ
+astro-ph/9602111	Faraoni 1996	2, eq. 2.2, 2.3	Sonego and Faraoni's theorem retold: if waves run near a spot as in flat space, four directions, the tie is 1/6 and no other; not for a field that is gravity's own	d	READ
+1711.02224	Merzlikin, Shapiro, Wipf, Zanusso 2017	1; III, eq. 41 to 45; VI; VII, eq. 83	'conformal fixed point is known only in four dimensions'; from three loops not exact; a free field's tie doesn't run; three directions 0.102 for 1/8; six 1/5 at first order	d	READ
+1810.06395	Martini, Zanusso 2019	1; III, eq. 33 to 40	long-range halt just at the number, first order, where the field's power has no ruler (three directions and under, four)	d	READ
+FERMILAB-Pub-91/31-T	Hill, Salopek 1991	abstract; II B, eq. 2.29 to 2.38	a field made of a half-turn pair, four directions, many kinds: just 1/6, and long range draws it there	d	READ
+2009.13543	Eichhorn, Pauly 2020	eq. 31 to 33; end	four, with gravity's own quantum sums: tie fixed, but between the number and nought	d	READ
+2506.03601	Ohta, Yamada 2025	2.1; 4, eq. 4.4, 4.28	such terms can be traded away by renaming the shape	d	READ
+PRD 24, 1688	Gass 1981	abstract, by search	six, third power: at short range 6/25, not 1/5	d	extract
+hep-th/9807137	Boonstra, Skenderis, Townsend 1998	1; 3.1, eq. 26, 27	'As adS supergroups exist only for D <= 7 ... any, D = 8 supergravity theory cannot admit a supersymmetric adS vacuum'; what there is, is a wall	e	READ
+hep-th/0006107	D'Auria, Ferrara, Vaula 2000	5, eq. 5.24 to 5.28; 6	six: gravity's own one-number partner has just the number, -6	e	READ
+1608.07582	Gunaydin, Skvortsov, Tran 2016	4.7	the same field: 'that of a conformally-coupled scalar'	e	READ
+1404.0183	Karndumri 2014	3, tables	seven: -8, 0, 16, 40; not -35/4	e	READ
+1912.13491	Apruzzi and others 2020	3.1, eq. 3.4; 3.3, table 1	seven: -8, 0, 4(d-1)(d+2), 4(d+1)(d-2); never -35/4	e	READ
+hep-th/0307229	Dorn, Salizzoni, Sieg 2003	2, eq. 6, 11 to 13; 3	blind field on a bent bulk x a round face as large as the bend is flat space's own; its evenest wave has the bulk's own number just if the face has two directions (their two masses compared; p7)	d e	READ
+hep-th/9903224	Seiberg, Witten 1999	3, brane action for q = 1	the place of a balanced sheet of D directions, far out in a bent bulk of D+1, is a one-number field with (D-2)/4(D-1) and the right sign	d g	READ
+PRL 124, 101101 (2002.11761)	Lee and others 2020	abstract; passage	a pull as strong as gravity ends below 38.6 um	f	READ
+PRL 124, 051301	Tan and others 2020	table I; eq. 4	a pull as 1/r^5: |beta5| < 6.7e-6 at 1 mm (68 %)	f	READ
+2605.18212	review, v2 Sept 2026	3 to 7	these two still hold the field at tens of um	f	READ
+Sci. Rep. 16, 5180 (PMC12881458)	Venugopalan and others, Jan 2026	abstract; results	new at 5 to 10 um: 1e7 and 1e6 times gravity still allowed	f	READ
+PDG review, Aug 2025	Damour 2025	eq. 21.42 to 21.62	light's bending: gamma - 1 = (2.1 +- 2.3)e-5; fall of Ti and Pt alike to (-1.5 +- 2.3 +- 1.5)e-15; pulsars below 1e-5	f	READ
+2509.05910	Turyshev 2025	III; table 5	the same are the best limits; a few e-6 to come from Mercury's probe	f	READ
+2004.14349	Ballardini and others 2020	2, eq. 2.7 to 2.9; 4	tie 1/6 in our four, weightless: N < 1.000018 Planck masses (95 %), oldest light and sky's ruler	f	READ
+2501.15298	Ferrari and others 2025	IV.3, eq. 16 to 21; table 4	tie 1/6, with a fourth power: starting value < 0.38 Planck masses (95 %); not preferred	f	READ
+2503.19898	Pan, Ye 2025	abstract; eq. 5, 6	2025 sky's ruler: a hint, 3 sigma, of some tie, free in form	f	READ
+2504.07679	Wolf and others 2025	abstract; results	odds e^7.3 for a tie of 2.31, not 1/6; it would make a pull that nobody sees	f	READ
+2503.14454	ACT, Calabrese and others 2025	light relics, eq. 30 to 32	a further one-number thing once warm with us is disfavoured at 94 %, whenever it parted	f	READ
+hep-th/9907209	Arkani-Hamed, Dimopoulos, Dvali, Kaloper 1999	eq. 5 to 14; p. 3	the crossing sheets, any number; 'there do not seem to be any very light moduli fields'; no sum shown	g	READ
+0803.1850	Corradini, Koyama, Tasinato 2008	eq. 1, 74; end	six, two crossing planes: light fields and ghosts 'to future work'	g	READ
+JHEP 09 (2024) 003	Bhaumik, SenGupta 2024	abstract	six, boxes of sheets: two size-fields; bent planes hold one of them	g	abstract
+EPJC 82 (2022)	Bhaumik, SenGupta 2022	4.1, 4.2, eq. 44 to 51	six, boxes: both pull on mass as the trace; it takes a further field to hold them	g	READ
+hep-th/0012248	Rattazzi, Zaffaroni 2000	2; 4, eq. 15 to 17	five, two sheets: the gap is a field with our four's own number, 1/6, right sign; a sheet's leftover from broken freedom of ruler	g	READ
+hep-th/0207029	Kanno, Soda 2002	eq. 51 to 58	the same in full strength (1/6 by own sum p13)	g	READ
+gr-qc/0201031	Uchida Gen, Sasaki 2002	abstract; passages	gap of two growing sheets: its weight squared is under nought	g	READ
+EPJC 84 (2024), Fuzzy dark matter	Anchordoqui, Antoniadis, Lust 2024	eq. 6 to 10	one closed room of microns: its size pulls too hard to be weightless, 'must be suppressed'	f g	READ
+2603.19819	preprint, Mar 2026	passages, eq. 18	the same room: strength fixed by the size, 'tightly constrained'; rooms two or more: cold stars forbid microns	f g	READ
+hep-th/0512247	2005, by search	abstract	ten, three crossing sheets hold gravity	g	extract
+2201.01284	Gauy, Bernardini 2022	abstract	six, thick crossing planes	g	extract
