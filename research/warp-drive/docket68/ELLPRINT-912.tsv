@@ -1,0 +1,56 @@
+work	who	where	says	side	bears_on	how	section
+hep-th/9711200	Maldacena 1997	sect. 2, 3.1, 3.2	"""The radius is quantized because the flux of the 5-form field strength on the 5 sphere is quantized""; bulk of 5: N^(1/4) in 10D Planck units; of 7: 2 l_p (pi N)^(1/3); of 4: half of l_p (2^5 pi^2 N)^(1/6)"	example	for: steps	READ	a
+hep-th/9905148	Brandhuber, Oz 1999	sect. 3, eq. 3.2, 3.12	bulk of 6, massive ten-dimensional law: m = (8 - N_f)/(2 pi l_s); size by N_f and Q4; freedoms go as Q4^(5/2)	example	for: steps	READ	a
+0806.1218	Aharony, Bergman, Jafferis, Maldacena 2008	sect. 1; 4, eq. 4.4 to 4.6	bulk of 4 with two whole numbers N, k; R^3/l_p^3 by N k	example	for: steps	READ	a
+0902.1743	Bergman, Hirano 2009	abstract; eq. 1.1	"the size shifts by 1/24 (1 - 1/k^2) and l^2/2k^2; ""the dilaton is fixed by N and k""; no continuous parameter"	example	for: steps, corrected	READ	a
+1811.06987	Cordova, De Luca, Tomasiello 2018	p. 1 to 22; eq. 2.10, 2.11, 2.17	"bulk of 8 from the massive law; F0 alone, n0 = (8 - n_D8)/2; the bend slides ""without changing F0""; expected to be lifted by corrections"	against	bulk of eight: no whole number sets it	READ	a
+1902.08209	Cribiori, Junghans 2019	abstract; III, Fig. 2	"the bulk of 8 breaks a condition at its sheet: ""presence of an unphysical source"""	against	bulk of eight disputed	READ	a
+1911.04498	Cordova, De Luca, Tomasiello 2019	4.5; 5	"""one cannot really decide in supergravity alone""; the sliding number is no field below"	against	bulk of eight open	READ	a
+2606.04938	June 2026	II, eq. 11, 12	"bulks of 9 over an interval, five free constants of integration; lines N = 12 e^(8 A0)/(pi L Q), their meaning ""not immediately clear"""	open	eight has neighbours	READ	a
+hep-th/0004134	Bousso, Polchinski 2000	abstract; sect. 1	"four-form lines counted: ""a generalized Dirac quantization condition""; ""might be evaded in a purely four-dimensional theory""; some 100 kinds, or 4 with large rooms, make a fine grid"	example	for: steps, but by lines, not by gravity	READ	b
+2202.06977	Kaloper 2022	abstract; p. 1	"Planck scale and constant both as counted lines; ""vary discretely from region to region""; two unlike charges: a very fine grid"	guess	for	READ	b
+2605.05357	Halverson, Khoury, Long 2026	abstract	532,600,483 sets of shapes; 99.95 in 100 have steps of 1e-120 or finer	example	steps too fine to see	abstract	b
+0904.4841	Smolin 2009	3.1, 3.2; 4.2; 5	constant as a field with a push of its own; runs in a time set by four-volume	proposal	for: swing	READ	b
+1505.04978	Bufalo, Oksanen, Tureanu 2015	3.3.1, 3.3.2, eq. 3.83, 3.84	"the sum has the form of Einstein's with a constant; ""the value of the cosmological constant is set as a part of the boundary conditions"""	against	free number in a quantum law	READ	b, d
+1801.05782	Gryb, Thebault 2018	abstract; I; III	"usual sums: a ""constant of nature"", states sorted by ""its classical value""; theirs: many values at once"	against / proposal	both readings	READ	b, d
+1801.05826	Gryb, Thebault 2018 (II)	II.2, eq. 20, 27	"constant under nought: ""a discrete 'bound' spectrum"", Lambda_n = e^(2 n pi hbar/k) Lambda_ref; over nought: any value"	example (toy)	for: steps for a bent bulk's sign	READ	b
+2409.03006	Gielen, Menendez-Pidal 2024	eq. 13 to 15	"inside a hole in a bent bulk: a sum over separate Lambda_n, ""the analogue of bound states""; needs a chosen reflection at the end"	example (toy)	for: steps	READ	b
+2601.20286	Mukherjee, Sahota, Shankaranarayanan 2026	sect. 2, eq. 1, 5, 8	"smooth sky with dust, constant under nought: Lambda_n = -rho0^2/3n^2, ""a direct quantum gravitational prediction""; needs the added term that makes Lambda a field"	example (toy)	for: steps	READ	b
+astro-ph/0209274	Ahmed, Dodelson, Greene, Sorkin 2002	II, eq. 1, 2	Delta Lambda ~ 1/Delta V ~ 1/sqrt V: constant and four-volume can't both be settled	guess	for: swing	READ	b
+1807.01381	Alexander, Magueijo, Smolin 2018	abstract; 5; 6, eq. 46 to 48	"constant and a time of the shape don't commute; ""the larger Lambda is in Planck units the less classical it is""; an extension of Einstein's law"	proposal	for: swing	READ	b
+2611.32987	November 2026	abstract (search), appendix	constant as a clock, paired with four-volume	proposal	for: swing	extract	b
+2011.07055	Jirousek, Shimada, Vikman, Yamaguchi 2020	abstract	"Newton's constant as well: ""subject to quantization and quantum fluctuations"""	proposal	for: swing	abstract	b
+2012.10025	Foo, Mann, Zych 2020	III; IV	"two bends at once: ""a genuine quantum superposition of spacetime metrics"""	example (toy)	for: swing	READ	b
+0706.3359	Witten 2007	1.3; 2.1 to 2.4	"bulk of 3: c = 3l/2G and the c-theorem: ""the theory only makes sense for specific values of l/G""; c = 24k; ""We certainly do not claim to have a solid argument"" for just those"	theorem (no sliding); guess (24k)	for	READ	c
+0712.0155	Maloney, Witten 2007	abstract; 2	"the pure sum over shapes in three ""is not physically sensible"" as it stands"	against	3D gravity alone not shown whole	READ	c
+2006.08648	Cotler, Jensen 2020	5.3; 6	"pure bulk of 3 as an average over many edge laws; ""this sketch is speculative"""	against	way out of the theorem	READ	c, d
+2304.13650	Collier, Eberhardt, Zhang 2023	2.3, eq. 6 to 9; 3.3	a law for three directions with c through a number b that can be anything (c from 25 on): no whole number asked (my reading)	against	free number in a quantum law	READ	c, d
+2401.13900	Collier, Eberhardt, Zhang 2024	1; 3	"the same at ""finite central charge""; dual to an average"	against	as before	READ	c, d
+1503.07186	Kim, Porrati 2015	abstract; p. 1 to 5	"the count ""can depend on the number of long strings present""; open count: many values; a room of states with several values ""is incompatible with having a local 2D CFT"""	against	steps or swing, not both	READ	c
+hep-th/0106109	Witten 2001	p. 3 to 5	"growing sky with N states: ""Einstein's theory cannot be quantized for general values of G and Lambda""; bent bulks: ""The same argument holds in any dimension n > 3 for which there is a suitable c-theorem"""	theorem, if	for	READ	c
+2605.13490	Banks 2026	abstract	a finite law of a growing sky is ambiguous	open	swing of the count	abstract	c
+gr-qc/9505028	Smolin 1995	eq. 48 to 50	"k = 6 pi/lambda + alpha, k whole: ""gauge invariance implies a quantization of the cosmological constant""; alpha: a free angle"	guess	for	READ	c
+hep-th/0209079	Smolin 2002	12.2, 12.3	k must be whole; one state (Kodama's)	guess	for	READ	c
+2109.00034	Han 2021	abstract; I	"k ~ 1/(|Lambda| l_P^2) ""becomes the integer Chern-Simons level""; both signs of the constant"	example (built in)	for	READ	c
+2506.14886	Alexander, Bernardo, Hui 2025; PRL April 2026	II.2, eq. 10 to 14	"theta = 12 pi^2/(Lambda l_P^2) mod 2 pi; ""fixing theta 'quantizes' 1/Lambda""; ""the value of Lambda determines the choice of topological theta-sector"""	guess / against	the free angle takes the steps back	READ	c
+PMC13703517	Addazi, October 2026	2.2; 3; 5.1	constant as a Higgs-like field's value AND in steps k; S ~ k	guess	for	READ	c
+2602.16840	Addazi, Meluccio 2026	abstract	the constant in separate sectors	guess	for	abstract	c
+1102.4957	Govaerts, Zonetti 2011	abstract	"two directions: ""a well determined and mostly discrete spectrum"""	example	for	abstract	c
+2004.06738	McNamara, Vafa 2020	abstract; 1; 3.1	"""anything that can be dynamical must be dynamical""; no free parameters over three directions, whole numbers too are of what is there; ""obvious counterexamples in d = 2"""	guess	for, strongest wording	READ	c, d
+1906.05225	Lust, Palti, Vafa 2019	abstract; I; III	"""AdS vacua in string theory come in discrete families where the AdS radius ... varies"""	guess	for	READ	c
+2212.01697	Montero, Rocek, Vafa 2022	abstract; 1	"no full example has inner rooms smaller than the bend; pure bent gravity without partners ""remains open"""	against	our bulk isn't of the known kind	READ	c
+2502.12290	Basile, Knorr, Platania, Schiffer 2025	2; 3.5	"allowed laws ""finite or, at worst, countable""; matter laws alone: uncountably many"	guess	for	READ	d
+hep-th/0011255	Banks 2000	1; 2	"separate vacua aren't ""in the same theory"": a whole number may name the law, not a state"	against	steps without swing	READ	d
+1901.01731	Saueressig, Gubitosi, Ripken 2019	3.4; 4	"fixed-point gravity: measured G and constant ""are sufficient to fully determine"" the law; both free"	against	free number in a quantum law	READ	d
+1301.4422	Benedetti 2013	abstract	"""a finite number of free parameters to be fixed experimentally"""	against	as before	abstract	d
+2402.19459	Oppenheim, Russo 2024	p. 1, 2; app. A	"plain jittering gravity: bare constant nought; what stands there now are ""boundary conditions"", ""not coupling constants"""	plain side	constant is of the arrangement, plain	READ	e
+1604.04183	Josset, Perez, Sudarsky 2016	eq. 5 to 7	"constant = ""a constant of integration"" + all energy lost or won: matter's chance leaves its mark on it"	plain side	plain, but jitters	READ	e
+2611.38148	Braccini, Panella, Serafini, Bose, Oppenheim, November 2026	abstract; I	plain gravity's least noise: some five powers of ten under LISA Pathfinder; its blur is bounded by force tests at millimetres	plain side	numbers for 910	READ	e, g
+hep-th/9906182	Verlinde 1999	1; 2	"a cut bent bulk inside a closed room, with N sheets; only for ""a (large but) finite set"" of N"	example	plane from a full law	READ	f
+hep-th/0105097	Giddings, Kachru, Polchinski 2001	3.1, eq. 3.4 to 3.18, note 10	"""determined in terms of integer fluxes and the Calabi-Yau geometry""; the plane is replaced by the closed room"	example	plane from a full law	READ	f
+hep-th/0003237	Duff, Liu 2000	eq. 20, 24	G alpha = 2L^2/3 with alpha = 2N^2/3pi: so L = N l_P/sqrt(pi), one side (my step)	example	the step of l	READ	f
+2211.10191	Danielsson, Henriksson, Panizo 2022	V, eq. V.1 to V.3	"one line fewer: dL/L = 2/3 dN/N; ""the critical tension is exactly that of a D3-brane"": sky flat to first order"	example	match of push and bend	READ	f
+2212.14004	Banerjee, Danielsson, Giri 2022	II; III, eq. 6, 7, 14	sheet between two bends; small constant from the 1/N parts	example	match	READ	f
+2610.08939	October 2026, Milan, Uppsala, Munich	2.1, 2.2; 3.4, 3.5; eq. 3.33 to 3.39	bulk of 5 from an eleven-dimensional law; two whole numbers of some 1/delta; delta = 1e-32: bend length 37 um, dark energy 8.7e-121; short-lived by design; sheet as a light guest	example	for: micrometres from whole numbers	READ	f
+2605.18212	Murata, Fujiie, Suzuki 2026	2, eq. 3 to 7 (in part)	newest review of force tests close by; no limit on a swing in what I opened	data	g	READ	g
+2608.26096	Mohanta, Shikano 2026	abstract	jitter of a balance's twist under 2.4e-23 N^2 m^2 s	data	g	abstract	g

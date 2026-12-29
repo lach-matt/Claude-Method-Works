@@ -1,0 +1,35 @@
+part	statement	at 0.667 nm	at 10.607 um	label	by
+meaning a1	one bend or length read off the shape over a patch: gravity quantum => it is open (never settled with its push)			proved	Ell912.lean never_both_read
+meaning a1	the other way: this reading quantum => gravity quantum			proved	Ell912.lean ell_quantum_gravity_quantum
+meaning a2	the summed bend at a bare spot (Q2: each pair twice; the mean is -K8): is -56 K8, no swing from gravity's waves; takes the constant's verdict, not the waves'			exact	q03
+meaning c	the constant an amount with a push of its own: its quantum and gravity's are one number, both ways			proved; hypotheses on the page	Ell912.lean volume_tie, one_verdict; q07
+meaning c	plain gravity at one bare spot makes the constant plain			proved	Ell912.lean bare_spot
+meaning b	steps => gravity quantum: not steps put in by a plain law (LAW-729 has l = l1/n); steps of an angle, yes, by the theorem			exact, by example	q08
+meaning b	gravity quantum => steps: not by gravity's waves (they are sound at every real l); whole law: open, print leans to yes (ELLPRINT-912.md)			exact, by example	q08
+meaning d	a bare number: nothing pushes it; sound beside quantum gravity's waves; no verdict			proved	Ell912.lean bare_number; q07, q08
+source	638, 641: 1/l^2 = K8 - 3/a^2, a remainder: share of the pull left	5.5e-35 to 8.4e-34	1.4e-40 to 2.1e-39	exact in the shape	q01, q02
+source	a wall's reach a (m)	8.5e-27 to 3.4e-26	2.1e-25 to 8.4e-25	computed	q02
+source	l over a	2e+16 to 7.8e+16	1.3e+19 to 4.9e+19	computed	q02
+source	201: our plane's push, an amount that says which universe is ours			ruling	M-RULINGS 201, 687
+source	659, 660: 1/l = kappa^2 f^2 M/3, a bare number of the heavy field's law; then all universes alike			READ	ELL-SOURCE-890.md 1; FOURTH-663.md 1
+source	729: the push an amount Q kept by a field with one index less than the bulk; l = l1/Q; whole steps assumed			READ	LAW-729.md 1, 4
+source	676: the bulk's magnetic lines count what a pole or a hole holds; no closed face in an endless bulk			deduced	LAW-729.md 8; page 4
+source	640, 663: four-index lines through the outside count the dark energy, not l; set aside at 664			READ	SECOND-640.md; FOURTH-663.md
+swing	one look over a patch l: l's least swing over itself	4e-27	2.5e-31	computed, flat waves	q04
+swing	patch under which one look can't show l at all (m)	2.3e-17	2.3e-14	computed	q05
+swing	spread(1/l^2) x spread(four-volume), least, in l_P^2, the pull alone or our push alone; both together (729): the partner gathers nought (Q2)	4.19 = 4 pi/3	the same	exact	q06
+swing	1/l^2 settled around us, over itself, if K8 goes alone (sky's constant to 2 in 100, recalled)	3.3e-73	8.3e-65	estimate	q15
+swing	QB asks l open by, push's clock	4.6e-24	4.2e-19	READ	CLOCK-732.md 4; q16
+swing	QB asks l open by, Newton's clock, push settled (Q2: by 734's law with its number settled, nought)	1.7e-48	3.8e-49	computed from READ	CLOCK-732.md 4; q16
+steps	one eight-index line, strength one: one step over 1/l^2	2.8e+33 to 1.1e+34	1.1e+39 to 4.4e+39	estimate	q14
+steps	ten directions, five bent: N	5.2e+25	8.2e+29	computed on a recalled law	q12
+steps	the same: one step over l (0.80 l_P at our G)	1.9e-26	1.2e-30	computed on a recalled law	q12
+steps	four counts, our plane one step: the walls' count n	2e+16 to 7.8e+16	1.3e+19 to 4.9e+19	computed	q10, q12
+steps	the same: one step over l	1.9e-17 to 7.5e-17	3e-20 to 1.2e-19	computed	q12
+steps	the same: share of flat arrangements with a one-step sheet	3.8e-17 to 1.5e-16	6e-20 to 2.3e-19	computed	q11
+balance	how exactly our push has to fit	8.2e-72	2.1e-63	computed	q13
+balance	steps in our push for one step to be the dark energy	2.5e+35	1.6e+31	computed	q13
+balance	kinds of eight-index line at once: for l alone; for the dark energy as well	35 to 36; 170 to 171	43 to 44; 163 to 164	estimate	q14
+test	balance at 52 um, powers of ten short: least swing; step of ten directions; step of four counts; QB's spread		32; 29; 18; 18	estimate	q17
+test	hum at 100 beats a second, least motion against 1e-23: powers of ten short	19	19	estimate	q17
+test	our G alike from place to place to 2.2e-5 (CLOCK-732.md 4): number of steps over	4.5e4	4.5e4	computed	q17
