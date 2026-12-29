@@ -1,6 +1,7 @@
 /- Item 971, T: small exact steps under the premises of the 65. Lean 4 core only.
   1 old_edge_not_empty   : an edge that is empty for an old hole, and a hole that gives all back, can't both be
-  2 one_law              : a balance kept at every place fixes the free number of squared pushes (or the spread stands still)
+  2 one_law              : a balance kept at every place fixes the free number of squared pushes (or the spread stands
+  still)
   3 blind_rule           : a rule that can't know the far clocks' setting sends a weight to its like only
   4 equal_by_count       : and with a count that rises, to the equal weight; 'alike run backward' isn't used
   5 light_keeps_count    : a light without weight forbids a step that changes the count
@@ -12,7 +13,8 @@
 namespace Premises971
 
 /-- Glow A, a late piece B, its partner inside C. `sub` is the known rule for three parts (strong subadditivity);
-    an empty edge: B with C is one settled state, so BC counts 0 and ABC counts as A alone; an old hole gives back: AB < A. -/
+    an empty edge: B with C is one settled state, so BC counts 0 and ABC counts as A alone; an old hole gives back: AB
+    < A. -/
 theorem old_edge_not_empty (a b ab bc abc : Int) (sub : ab + bc ≥ b + abc) (empty : bc = 0) (settled : abc = a)
     (some_heat : b > 0) (gives_back : ab < a) : False := by omega
 
@@ -38,7 +40,8 @@ theorem equal_by_count (count : Nat → Nat) (rising : ∀ a b, a < b → count 
   · exact e
   · have := rising _ _ g; omega
 
-/-- Print: a light without weight joins only steps in which the charges in and out agree. A neutrino (-1) that turns into its
+/-- Print: a light without weight joins only steps in which the charges in and out agree. A neutrino (-1) that turns
+into its
     opposite (+1) doesn't. -/
 theorem light_keeps_count (joins : Int → Int → Prop) (law : ∀ i o, joins i o → i = o) : ¬ joins (-1) 1 := by
   intro h; have := law _ _ h; omega

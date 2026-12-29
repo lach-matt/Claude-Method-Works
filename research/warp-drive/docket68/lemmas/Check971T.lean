@@ -1,5 +1,6 @@
 /- Item 971, second reader of T. Lean 4 core only; no gaps, no axioms of mine.
-  1 four_sayings, each_three_fit : "all comes out by a white face", "that face is n's", "all is back here", "nothing twice"
+  1 four_sayings, each_three_fit : "all comes out by a white face", "that face is n's", "all is back here", "nothing
+  twice"
   2 like_to_like   : a rule blind to how both end clocks are set joins like weights only; no count is used
   3 alone_gives_cone, cone_is_less : 'the shape alone, straight' gives gravity's one cone; one cone doesn't give it back
   4 parts_28       : 28 parts that push are the parts of eight directions, no others under 21
@@ -36,7 +37,8 @@ theorem cone_is_less : ¬ (∀ w, cone w = true → alone w = true ∧ straight 
 
 theorem parts_28 : ∀ d : Fin 21, d.val * (d.val - 1) / 2 = 28 ↔ d.val = 8 := by decide
 
-theorem each_time_gives_quantum (Q J A X E : Prop) (either_or : ¬ Q → J ∨ A ∨ X) (each : E → ¬ J ∧ ¬ A ∧ ¬ X) (e : E) : Q := by
+theorem each_time_gives_quantum (Q J A X E : Prop) (either_or : ¬ Q → J ∨ A ∨ X) (each : E → ¬ J ∧ ¬ A ∧ ¬ X)
+    (e : E) : Q := by
   by_cases q : Q
   · exact q
   · obtain ⟨j, a, x⟩ := each e
@@ -48,7 +50,8 @@ theorem each_time_gives_quantum (Q J A X E : Prop) (either_or : ¬ Q → J ∨ A
 def run {S : Type} (step : S → Option S) : Nat → Option S → Option S
   | 0, x => x
   | n+1, x => run step n (x.bind step)
-theorem total_never_stops {S : Type} (step : S → S) : ∀ n (x : S), ∃ y, run (fun s => some (step s)) n (some x) = some y := by
+theorem total_never_stops {S : Type} (step : S → S) : ∀ n (x : S), ∃ y, run (fun s => some (step s)) n (some x)
+    = some y := by
   intro n; induction n with
   | zero => intro x; exact ⟨x, rfl⟩
   | succ n ih => intro x; exact ih (step x)

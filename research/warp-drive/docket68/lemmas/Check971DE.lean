@@ -28,7 +28,8 @@ theorem any_ending_fed (w inn : Nat → Int) (n : Nat) : given w inn n = w 0 + f
 /-- one hole on two planes: what comes out on both sides together is what went in; both can't have it all -/
 theorem one_hole (E ours theirs : Int) (pos : 0 < E) (books : ours + theirs = E) : ¬ (ours = E ∧ theirs = E) := by omega
 
-/-- the three paces of gravity's fronts by a hole, c_T = 3 - 2A twice, c_V = A twice, c_S = 2A - 1: all one only if A = 1 -/
+/-- the three paces of gravity's fronts by a hole, c_T = 3 - 2A twice, c_V = A twice, c_S = 2A - 1: all one only if A
+= 1 -/
 theorem one_cone (A : Int) : (3 - 2 * A = 1 ∧ 2 * A - 1 = 1) ↔ A = 1 := by omega
 theorem shifts_cancel (A : Int) : 2 * ((3 - 2 * A) - 1) + 2 * (A - 1) + ((2 * A - 1) - 1) = 0 := by omega
 

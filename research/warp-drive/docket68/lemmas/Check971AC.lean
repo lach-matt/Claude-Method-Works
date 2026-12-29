@@ -10,7 +10,8 @@ def shares : List (Nat × Nat) → Nat
   | (_, share) :: rest => share + shares rest
 
 /-- Lines at rest pull back.  The stiffness is cost at the face times the whole share, less the shared cost further out.
-If more field costs more, no ring outside costs more than the face does (there the field is strongest): never below nought -/
+If more field costs more, no ring outside costs more than the face does (there the field is strongest): never below
+nought -/
 theorem lines_pull_back (face : Nat) (rings : List (Nat × Nat)) (more : ∀ p ∈ rings, p.1 ≤ face) :
     shared rings ≤ face * shares rings := by
   induction rings with
@@ -48,7 +49,8 @@ theorem added_five (a b : Int) :
 /-- at the end two weights: what is shut in and what flies off.  If anything flies off, E(N) isn't enough for N bits -/
 theorem just_enough_fails (E held off : Nat) (kept : E = held + off) (some : 0 < off) : held < E := by omega
 
-/-- a rule that brings back all that falls in may still turn one weight into another: twice as heavy, none lost, no two one -/
+/-- a rule that brings back all that falls in may still turn one weight into another: twice as heavy, none lost, no
+two one -/
 theorem back_but_not_alike : (∀ p q : Int, -2 * p = -2 * q → p = q) ∧ (∀ p : Int, 0 < p → -2 * p < 0) ∧
     ¬ (∀ p : Int, -2 * p = -p) := by
   refine ⟨fun p q h => by omega, fun p h => by omega, fun h => ?_⟩

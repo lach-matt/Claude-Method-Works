@@ -44,7 +44,8 @@ def g03(T):
     says = {}
     for n in ("AC", "DE", "F"):
         for r in tab("CHECK-971-%s.tsv" % n):
-            v = (r.get("mine") or r.get("my verdict")).replace("*", ""); says[r["row"]] = "a name" if v[:6] == "a name" else v
+            v = (r.get("mine") or r.get("my verdict")).replace("*",
+                ""); says[r["row"]] = "a name" if v[:6] == "a name" else v
     return says == {r["row"]: r["verdict"] for r in T["rows"]}
 
 
@@ -57,7 +58,8 @@ def g04(T):
 
 def g05(T):
     """who leans names a dropped law, and who doesn't names none"""
-    bad = [r["row"] for r in T["rows"] if r["verdict"] == "leans" and not r["dropped laws"].split() and r["row"] != "(B) n's offset"]
+    bad = [r["row"] for r in T["rows"] if r["verdict"] == "leans" and not r["dropped laws"].split()
+        and r["row"] != "(B) n's offset"]
     bad += [r["row"] for r in T["rows"] if r["verdict"] != "leans" and r["dropped laws"].strip()]
     named = {l for r in T["rows"] for l in r["dropped laws"].split()}
     return not bad and named - set(T["drop"]) == {"L026"} and not set(T["drop"]) & T["stand"] and len(T["drop"]) == 133
@@ -83,7 +85,8 @@ def g08(T):
 def g09(T):
     """the 65 laws: 6 solid, 34 lean, 25 open; with the wider room given back 8, 16, 41"""
     L = [r for r in T["laws"] if not r["their word"].startswith("solid (in the list)")]
-    c = lambda k: collections.Counter(re.sub(r"leans on .*", "leans", r[k]) for r in L); a, b = c("my word"), c("my word if [bulk] is given back")
+    c = lambda k: collections.Counter(re.sub(r"leans on .*", "leans",
+        r[k]) for r in L); a, b = c("my word"), c("my word if [bulk] is given back")
     f = lambda x: (x["solid"], x["leans"], x["open premises"])
     return len(L) == 65 and f(a) == (6, 34, 25) and f(b) == (8, 16, 41)
 
@@ -119,10 +122,14 @@ def mutants():
     """one false table for each check"""
     def row(T, n): return next(r for r in T["rows"] if r["row"] == n)
     M = [(g01, lambda T: row(T, "G2").update(verdict="leans")), (g02, lambda T: row(T, "QB").update(row="QBx")),
-         (g03, lambda T: row(T, "H1").update(verdict="open premises")), (g04, lambda T: row(T, "M1").update({"dropped laws": ""})),
-         (g05, lambda T: row(T, "B9").update({"dropped laws": "L088"})), (g06, lambda T: T["drop"]["L088"].update(whose="M")),
-         (g07, lambda T: row(T, "RL").update({"dropped laws": "L088"})), (g08, lambda T: row(T, "MB").update({KEEP: ""})),
-         (g09, lambda T: T["laws"][0].update({"my word": "solid"})), (g10, lambda T: T["words"][3].update(new="no such words"))]
+         (g03, lambda T: row(T, "H1").update(verdict="open premises")), (g04, lambda T: row(T,
+             "M1").update({"dropped laws": ""})),
+         (g05, lambda T: row(T, "B9").update({"dropped laws": "L088"})), (g06,
+             lambda T: T["drop"]["L088"].update(whose="M")),
+         (g07, lambda T: row(T, "RL").update({"dropped laws": "L088"})), (g08, lambda T: row(T,
+             "MB").update({KEEP: ""})),
+         (g09, lambda T: T["laws"][0].update({"my word": "solid"})), (g10,
+             lambda T: T["words"][3].update(new="no such words"))]
     left = []
     for f, change in M:
         T = load(); change(T)
@@ -133,11 +140,15 @@ def mutants():
 def words():
     """the page's numbers and its form"""
     p = rd("GAPS-971.md"); t = flat(p); L = p.rstrip("\n").split("\n"); T = load()
-    say = ["4 stand by themselves (G2, B2, B9, B10)", "7 stand on premises that are named (QB, Z3a, Z3d, B5pu, B5px, B5b, I2)",
-           "80 lean on a law that is dropped, 8 are names", "One dropped law is under 69 of the 80", "35 of the 80 would stand",
-           "its first half alone in 37 rows, the inward bend or the fit, too, in 32", "| 20, of them 13 about the README |",
+    say = ["4 stand by themselves (G2, B2, B9, B10)", "7 stand on premises that are named (QB, Z3a, Z3d, B5pu, B5px, "
+                                                      "B5b, I2)",
+           "80 lean on a law that is dropped, 8 are names", "One dropped law is under 69 of the 80", "35 of the 80 "
+               "would stand",
+           "its first half alone in 37 rows, the inward bend or the fit, too, in 32", "| 20, of them 13 about the "
+               "README |",
            "(L034, L091, L121) | 14 |", "(L189) | 12 |", "(L190) | 4 |", "(L188) | 3 |", "(L114, L215) | 6 |"]
-    bad = [s for s in say if s not in t] + ["long %d" % (i + 1) for i, l in enumerate(L) if len(l) > 121 and l[:1] != "|"]
+    bad = [s for s in say if s not in t] + ["long %d" % (i + 1) for i,
+        l in enumerate(L) if len(l) > 121 and l[:1] != "|"]
     stands = {v: [r["row"] for r in pick(T, "row", v)] for v in ("stands", "open premises")}
     bad += [r for v in stands.values() for r in v if r not in t]
     n = len(t.split("**For M, in plain words.**")[1].split())

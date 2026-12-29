@@ -78,7 +78,8 @@ def k01():
                 in text(D68 + "/lemmas/p2_offset.py")
             and "strike position 2's offset" in text(D68 + "/ROWS-DRAFT-702.md")
             and "Struck from the ground: 'position 2's offset x+ = 2.625e-10" in text(D68 + "/ROWS-720.md"))
-    live = "[Struck 2026-12-29 (971): \"Position 2's offset is 2.625e-10" in open(D68 + "/WARPTHEOREM.md", encoding="utf8").read()
+    live = ("[Struck 2026-12-29 (971): \"Position 2's offset is 2.625e-10"
+            in open(D68 + "/WARPTHEOREM.md", encoding="utf8").read())
     return bool(ok and said
         and live), "root 2.625e-10 on one shared surface and a quarter below nought; a tenth below gives %.1e; " \
         "half ours gives %.1e: no ground is left" % (other(-.1), other(.5))

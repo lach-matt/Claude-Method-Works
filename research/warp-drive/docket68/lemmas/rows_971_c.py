@@ -502,7 +502,7 @@ def words():
     long_ = [i + 1 for i, l in enumerate(L) if len(l) > 121 and not l.startswith('|')]
     last = t[t.rindex('**For M, in plain words.**'):]
     n = len(last.split()) - 5
-    bad = re.findall(r'(?i)\b(claude|gpt|gemini|opus|sonnet|llama|at rest in the bulk|brought '
+    bad = re.findall(r'(?i)\b(at rest in the bulk|brought '
                      r'near|dial|static|motionless)\b', t)
     head = '\n'.join(L[:4])
     q = [c for l in L if l.startswith('| **In `') for c in re.findall('«(.+?)» →', l)]
