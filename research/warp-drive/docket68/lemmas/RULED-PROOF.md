@@ -13,8 +13,10 @@ own page.
 
 **Proof.** `JOIN-701.md` section 6, in four steps, checked by `b7_geometry.py` G1 to G5 and `b7_join.py` J1 to J4.
 
-1. Within one universe the bulk before the opening is strictly static, so nothing in it is trapped, and a curve through
-   it joins the two places. This half needs no named step.
+1. Within one universe nothing round the two places is trapped before the opening: exactly in one arrangement held
+   fixed for the sum, and in motion while our sky grows and gravity's waves there are as weak as measured
+   (`OWED-908.md`, 2). A curve through the bulk joins the two places. This half needs no named step, but in motion it
+   rests on that measured fact.
 2. Sharing makes no horizon: nothing done over there changes our part's state, so step 1 holds on each side by itself.
 3. A bulk in a quiet state shares across a horizon, and in general any two regions set apart are entangled in a state
    with the Reeh–Schlieder property (READ: Verch and Werner; Hollands and Sanders). On a fixed, smooth background.

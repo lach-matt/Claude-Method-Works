@@ -23,8 +23,9 @@ is best: for gravity's chance here, if our plane is a top.
    be derived (705).
 4. **The chance drawn is gravity's, not a universe's.** The plane makes the top, so the top can't tell where planes are.
    For a whole universe published work has two rules, and they disagree (`CHANCE-852.md`).
-5. **One arrangement has never more than one top** (exact, nothing below nought). If only a top counts, endless universes
-   need endless arrangements; 820 has them.
+5. **One arrangement has never more than one top** (exact, in motion too, for even skies that don't fall back, nothing
+   below nought, no face between: `OWED-908.md`, 4). If only a top counts, endless universes need endless arrangements;
+   820 has them.
 6. **The shape as adopted has one universe seated in it, ours.** Its 80 other places are potential ones, in 7 regions by
    their amounts (851, 872). For gravity of its own each asks for at least one more sheet, and what makes one isn't
    known.

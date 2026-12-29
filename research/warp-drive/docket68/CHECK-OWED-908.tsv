@@ -1,0 +1,26 @@
+id	claim	number	how sure	rests on; whose premise	check
+v1	the page may be seated with changes; its four answers stand and no row moves	-	verdict	this check	all
+1a	20 of 27 tides are the 24's deep in the bulk, in waves shorter than the walls' reach; 3 of 9 in longer ones; at our own place, if each sheet is a mirror, 2 of 9 and none	0.741; 1/3; 2/9; 0	exact; tried by throwing	waves of every way alike; mirrors at the sheets a premise (705)	j01
+1b	for the sixteen weight + push along us is another sum of squares than the page's two; for a wave's mean the page's two hold	never under nought	exact	a field with an arrow, light or heavy	j02
+1c	heat allowed to our sky	1.0e-15 J/m3; 1.9e-6 of the dark energy	computed	0.107 kinds (READ, 853); heat that was there in the first minutes	j03
+1d	a wave held with a weight of its own would thin as matter and isn't bound by 1c	up to 0.39 of the dark energy	computed; that there is none isn't proved (READ, 753)	0.265 and 0.685 recalled	j03
+1e	push = -weight is exact in a flat sky, sheets in; growth may spoil it	2e-71; 6e-63	estimate	(l over our sky's reach) squared	j04
+1f	the record's running, five kinds of -27/128, and its number	-7.2e19 to -8.4e19; -1,330 to -1,520	exact; computed	SIGMA-638's count; what a cut hides in a push is 1.6e65 to 5.9e78 in the same unit	j05
+1g	one kind between two mirrors; five kinds as much as our dark energy	-0.00246 hc/d^4; 29 um	computed, by images	flat strip	j06
+2a	read part by part the page's farthest-spot step gives R q under	1/15 at no swing; 1/17 at 1/100; 1/62 at 1/10	computed, the worst found by search	each of 36 parts swings and changes by itself	j07
+2b	the same for any arrow, with the clock's parts put back	1/19	computed	the page's own floor	j07
+2c	swing at most 1/10 and slope at most q for any arrow: no closed surface, aslant or not, within R along us and 2.7 R outside is trapped if R q <= 1/16	1/16	exact, by hand, one hand's; last step Lean; tried by 25 searches	638's shape; the arrow d_t + 0.64 x/R along us + 0.236 y/R outside	j08; Lean weak_waves_never_trap, slower_than_light, grows_so_not_trapped
+2d	in the true bulk round one moving plane nothing outside a face is trapped while the sky grows	-	exact	one depth; both sides alike; any even sky	j09
+2e	heat in the bulk has a face of its own, and closed surfaces behind it are trapped from 0.76 of its size on	44; 39 l down (29 nm; 0.42 mm) or deeper	computed; exact	0.107 kinds at most (READ, 853); one plane, one depth	j10
+2f	waves that all fall one way down the depth make a face	-	exact for the plainest even stream; READ 0812.2053 for gravity's own waves in five directions	a constant below nought; even over a wide stretch	j11
+2g	2610.26320, Thm 1.1 and 3.1: the outer way only closes in, for beams narrow for what they carry; light comes to an end	-	READ	four directions, empty but for the beams	-
+2h	gr-qc/0608108, Thm 2.1: small waves stay small for ever in flat space of any number of directions from four up	-	READ	flat space only	-
+2i	with the Sun's own slope in, nothing is trapped up to R; the Earth's alone; the loudest pulse alone; the hum run on to 100 Hz	1e13 m; 2.9e14 m; 3e25 m; 2.7e25 m	computed	2c; the hum's slope with wave length recalled	j12
+2j	2c falls silent when the README's own weight is within some radii of its hole	5.7	estimate	five directions, small end	j12
+3a	two unlike bulks with the same energies and the same amount of gravity's motion	-	exact	waves in 638's shape as the page's e01	j13; Lean an_amount_isnt_a_pattern
+3b	336 = 36 + 300; 40	-	exact	eight directions	j13
+4a	planes that lean as they like have one top	-	exact	a shape whose eight ways are scaled alike, held fixed	j14
+4b	outside a face no plane falls in as fast as light from a top	-	exact	the true bulk with a moving plane	j15; Lean no_plane_outruns_light
+5a	growth; hum; the Earth's tide; glow at the small end	4e-87; 2e-84. 4e-80; 2e-77. 1e-57; 8e-55. 7e-20; 2e-21	computed	sizes READ	j16
+6a	WORDS-908's 165 changes: new words standing word for word; changed again since; old ones left	155; 10; 0	computed	its CHANGES-908.tsv against today's files	work/applied.py
+7a	RULED-PROOF.md, 1 still says of the bulk "is strictly static"	-	READ	against 908	-

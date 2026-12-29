@@ -1252,7 +1252,9 @@ bulk is made of energy conditions, each cell a universe with its own combination
 - **Your idea holds together, with one addition** (`lemmas/condition_ladder.py`). The four energy conditions make one
   ladder of five rungs. Several fields together close the index, E = 0. The rungs say what kind of universe a cell is,
   and the amounts are needed to say which.
-- **At rest the adopted bulk is its energies,** exactly. Holes and gravity waves are not covered.
+- **Held fixed for the sum, the adopted bulk is its energies,** exactly. Holes and gravity waves are not covered.
+  *[908: a bulk in motion always has some, so how much gravity itself moves counts as one amount more
+  (`OWED-908.md`, 3).]*
 - **Three things are missing** between entangled and open: that N bits are shared already, how sharing becomes an
   opening, and that it lasts through the write. The write leaves half of it at best.
 - **Rows:** 82 stand, 10 need an argument (I1 is new), 3 don't hold as worded (B4a is new).
