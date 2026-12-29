@@ -28,7 +28,8 @@ what is missing.* Two fields can rest what one can't; the record has the push, a
    flows (M, 940): 7.45 kinds, where 0.107 is the most (READ, `CHECK-TWINS-889.md`, 3).
 5. The sign has to be a true law. If gravity's own unrest breaks it by over 4e-20; 3e-14 of the swing, the bill is back.
 6. *654's first demand, "the same for every witness", fails for a pair in (O)* (computed; that a pair must meet it is
-   deduced): -66; -34 are left for each e, on a lone plane nought. The mean leak and the mass would have to change.
+   deduced): -61; -27 are left *(`HOLDER-938.md`, 4; first said -66; -34)* for each e, on a lone plane nought. The mean
+   leak and the mass would have to change.
 ## 1. Where the bill comes from
 A second plane near ours shuts three of the six copies in the strip. In (O) three things then hang on the distance D:
 
@@ -104,10 +105,12 @@ At 1.6 r gravity is 2e7; 1e10 times ours. **The bill doesn't slide with it:** a 
 bill goes as 1/(ℓD)², the need by ℓ alone, only the copies' pull, 1/D⁴, has no ℓ in it. **So close, "our dark energy"
 means nothing by itself:** 1e-60; 2e-56 J in a cube of the gap. It is a far value, as 587's Planck length.
 ## 5. The least thing still missing
-**In (O): one thing that fills the strip between us and c(n) and stands there over the bulk by one whole need, 9.7e70;
-2.4e58 J/m⁴, of which our own fields give 0.06 to 0.14.** (729's cell gives it all, but asks a charge that our plane
-hasn't. *The heavy field gives it all for c(n), if its law has a second wave, 1e-9; 8e-14 as high as the first, Q2.*) In
-(A) and (B) our dark energy asks nothing. *Least sure:* the swing by the up and down.
+*[`HOLDER-938.md`, 1: for c(n), near enough, our own fields do it, if three copies live in the strip (O079, a choice):
+their pull and the heavy field's push (Q2).]* **In (O): one thing that fills the strip between us and c(n) and stands
+there over the bulk by one whole need, 9.7e70; 2.4e58 J/m⁴, of which our own fields give 0.06 to 0.14.** (729's cell
+gives it all, but asks a charge that our plane hasn't. *The heavy field gives it all for c(n), if its law has a second
+wave, 1e-9; 8e-14 as high as the first, Q2.*) In (A) and (B) our dark energy asks nothing. *Least sure:* the swing by
+the up and down.
 
 **For M, in plain words.** If position n is near only here, in a small place, and only for the write, or if the two are
 never beside each other, our dark energy is safe: a write is far too short to disturb it. Only a universe beside ours

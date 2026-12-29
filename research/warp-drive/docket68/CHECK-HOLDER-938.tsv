@@ -1,0 +1,24 @@
+id	claim	how sure	check
+G01	each of the three shut-in copies comes back whole, each wall half a thickness inside; the pull is 4 x 0.0074 hbar c/(gap - t)^5: 1e-10; 1e2 needs at the lead's gap	computed; on 761's O079, a choice	g01
+G02	gaps 23.3; 27.4; 20.4; 20.4 t = 0.28; 0.014; 5e-4; 3e-3 r; no second wave needed from 240; 0.81 TeV, for 1.9 TeV from l = 2.5 um; the hold ends at 0.003; 0.04 r	computed	g02
+G03	the second wave is 8 t/l of the first for each need: 1e-9; 8e-14; at the largest l a kind unlike by 2e-9 at the two rest places drowns it	exact; estimate	g03
+G04	the gap is steady with gravity counted: rate^2 = (4/l)(1 + gap/l)(push/t - 5 pull/gap); it gives GAP-769's two rates back; followed in time it comes back from pushes in and out	computed; the rule exact for a gap far under l	g04
+G05	the page's Lean premise (push not under the pull) never holds at rest without a second wave; right: pull over 1.3 needs from 20 t on	exact (Lean premise_fails, steady_right, near_threshold)	g05
+G06	where the gap rests and whether our sky is flat are two conditions; one number to fit	exact (Lean place_and_sky)	g04
+G07	a hole through both planes costs e^(-6e5) at the least, for they must be pinched together; it never comes	computed, the least neck of two sheets	g06
+G08	nothing else in the strip counts: lights under 6e-3 of the push, gravity's waves 8e-18; 4e-26 of the pull	estimate; computed on MATCH's 45/64	g07
+G09	the hand at firmness 1 joins with 3e2; 5 eV; what stays light doesn't mix in full, a heavy partner does by 2e-4; 1e-2; under the Sun's limit at firmness 2.2; 1.9; 2.9; 2.6	computed; limits READ (2211.09105, p. 8; 2609.38233, p. 1)	g08
+G10	the Sun's window between 1.5 and 3.5 MeV is 0.04 of firmness wide	computed	g08
+G11	three such hands make 2.7; 1.7 times the plane's push at strength one; good up to 540; 5 TeV	computed on 702's table (READ)	g08
+G12	our sky since the last touch under 100; 44 GeV at 1.9 TeV, 2e2; 2e4 at strength one; a roof; the hot rule needs 130	estimate; 130 recalled	g09
+G13	the strip has three kinds of its own, 9 MeV; 51 keV; one common heat would leave 2e5; 1e3 times the unseen matter	computed; that nothing ends them is deduced	g10
+G14	so c(n) and strip were cold from the start or at 0.02; 0.1 of our warmth by our own late warming	deduced	g10
+G15	swings opposite to 6e-21; 2e-16, at strength one 7e-24; 3e-17; the copies' pull lays 2e-8; 5e-13 of our dark energy on it	computed	g11
+G16	654's demand: -61; -27 left with a lone plane's leaks; met at a mean of 3.0 with mass^2 -1.6, of 2.5 with -0.8	computed	g11
+G17	the move turns every phase of matter; the law keeps it only if each goes by the up and down	exact (matrices; Lean phase_must_turn)	g12
+G18	the hold is 3.6; 8.9 s r^2 at 0.28 r, 3.7; 8.9 at 0.014 r; 834's table comes back; left behind 2e-2; 5e-5 E; 8; 149 planes	computed	g13
+G19	after a stroke (360 r) the pair opens for good at the smallest l without a second wave; not with one, not for a wave 60 r wide, not at the largest l at 1.9 TeV	computed on a plain round wave; 360; 3,100 r READ (CHECK-ONEHOLE-834, 1)	g14
+G20	at the largest l at strength one the wave runs out: a patch that opens by itself costs 2e2 of E	estimate	g15
+G21	atoms sorted before ours alone was warmed stay as many there as here	exact (Lean sorted_before)	-
+G22	the twin of 889 went away with a gravity of its own; the page's 7.45 kinds are for a held one only	READ (M's 889; TWINS-889, 5)	-
+G23	question 3: a holder for c(n), for good; for no other position	deduced	-

@@ -63,13 +63,13 @@ M's 18, not 14.*
 - **Both reasons fall here** (deduced). The one hole takes any gap under 2.0 r, "nearer holds better" (READ, 834). And by
   889 our plane is *half* the field's circle: ours at 12, c(n)'s at 6, the higher rest place at 3. Then nothing of ours
   lies between.
-- **What comes out by itself:** *gap* 2.4e-18; 3.4e-18 m, **0.28; 0.016 r**, one for every README, nothing tuned but the
-  push. *Light:* its strength is nought at 3, so there are two lights at every gap (exact, on 675's law, Lean). *Dark
-  energy:* this law keeps MATCH's move, so no bill (exact, if the swing goes by the up and down). *Left behind* 2e-2;
-  7e-5 E. *For QTWO-939's growing hole* both planes are in it from 3e-3; 5e-7 of the bits on. *The gap's own wave*
-  reaches 4e-15; 5e-13 m, well hidden.
-- **What must be so:** a second wave, 1e-9; 8e-14 as high as the first, or higher. *For x(n) it doesn't work:* it turns
-  back.
+- **What comes out by itself:** *gap* 2.4e-18; 2.8e-18 m, **0.28; 0.014 r** at the least weight, less for a heavier
+  field *(`HOLDER-938.md`, 1)*, one for every README, nothing tuned but the push. *Light:* its strength is nought at 3,
+  so there are two lights at every gap (exact, on 675's law, Lean). *Dark energy:* this law keeps MATCH's move, so no
+  bill (exact, if the swing goes by the up and down). *Left behind* 2e-2; 7e-5 E. *For QTWO-939's growing hole* both
+  planes are in it from 3e-3; 5e-7 of the bits on. *The gap's own wave* reaches 4e-15; 5e-13 m, well hidden.
+- **What must be so:** a second wave, 1e-9; 8e-14 as high as the first, or higher; *none from 240; 0.81 TeV on, for the
+  shut-in copies pull enough (`HOLDER-938.md`, 1)*. *For x(n) it doesn't work:* it turns back.
 ## 4. Where the pages meet, and the lead (points 1, 3, 9)
 | | NEAR | STATE | MATCH | by my sum |
 |---|---|---|---|---|

@@ -1,0 +1,31 @@
+id	claim	how sure	check
+H01	the pair (ours, strip, c(n)'s) is a flat shape with weight at the true numbers; one number to fit, as for a lone plane	computed; the count exact	h01, h02
+H02	gap with a second wave alone: t ln(2l/(k t)) = 23.3; 33.0 t at 1.9 TeV, k = 1	computed	h01
+H03	the three copies shut in the strip are thrown back whole and pull the planes together	computed; on 761's law of where they live, which is a choice	h05
+H04	their pull at the lead's gap: 1e-10; 1e2 needs, so 0.016 r at the largest l becomes 0.014 r	computed	h05
+H05	no second wave is needed from 240; 0.81 TeV on; at strength one for every l; from l = 2.5 um on at every allowed weight	computed, first order in the copies	h06
+H06	gap 2.4e-18; 2.8e-18 m at 1.9 TeV, 4e-21; 5e-19 m at strength one (940; 7.5 TeV)	computed	h05, h06
+H07	without the second wave the hold ends past 0.003; 0.04 r	computed	h06
+H08	the gap is steady: with a second wave rate^2 = 4 k c^2/(t l) to 1 to 5 in 100, gravity in, l/t up to 1,000; with the copies' pull too (Q2); ripples only add	computed, gravity in both cases (Q2); the order exact if the pull is over 1.3 needs (Q2)	h03
+H09	two half turns that both go on can't vanish while the angle has a value everywhere	exact (Lean on_adds)	h16
+H10	no bubble: it would have to be 3e8; 3e12 gaps wide	exact, thin walls	h04
+H11	a hole through both planes: under e^(-6e5) at every weight, for they must be pinched together first (Q2)	estimate; only if something lies behind the angle	h07
+H12	two lights at every gap; no light and no charge crosses	exact on 675's law; print agrees for walls of this kind (READ, hep-ph/0007179, p. 8)	h08
+H13	the neutrino's other hand, at firmness 1, joins with c(n)'s: 3e2; 5 eV at 1.9 TeV, shut by the heavy partner (Q2); held more firmly, allowed 1e-9 eV	computed; limit from READ (2211.09105, p. 8)	h09
+H14	so its firmness is over 1.9 to 2.9 (at strength one too much for the plane's push, Q2), or under 0.2 to 0.7, or there is no such hand	computed; the lower end an estimate	h09
+H15	a neutron turns into theirs in 9e5; 6e7 s or slower; measured over 414 s	estimate; READ (2602.23487, p. 2)	h10
+H16	the gap's shake: a third of gravity, out to 4e-15; 4e-14 m at 1.9 TeV	estimate	h11, h05
+H17	the bill is nought at every gap and order if the leaks' swing goes by the up and down; the move needs the charge turned, and matter's phases by the up and down (Q2)	exact on MATCH's theorem (Lean no_bill, move_keeps)	h12, h16
+H18	the swings must be opposite to 6e-21; 2e-16 at 1.9 TeV, 8e-24; 3e-17 at strength one	computed	h12
+H19	654's first demand can be met by a pair: mean leak 3.0 with mass^2 -1.6, or 2.5 with -0.8; with a lone plane's leaks -61; -27 are left, not -66; -34	computed	h13
+H20	the second wave makes the rest places unlike, against 684, 694; at the largest l any kind unlike by over 2e-9 drowns it	exact; estimate	h17
+H21	c(n) as our twin, as warm and with as many atoms, can't be held here: 7.45 kinds against 0.107, and 1 against 0.1 to 0.4	exact on known law; limits READ (CHECK-NEAR-938, 2)	h14
+H22	it neither cools nor thins by itself; ours alone warmed 24 times (light), 70 times (energy) would do for c(n), not for the strip's three kinds: 2e5; 1e3 times (Q2)	exact (Lean share_stays)	h14
+H23	our sky never hotter since than 100; 40 GeV (field of 1.9 TeV; a roof, Q2), 200 (7.5), 2e4 (940)	estimate	h14
+H24	the lines' hold at 0.28; 0.014 r: 3.6 to 8.9; 3.7 to 8.9 s r^2	computed; gives 834's table back	h15
+H25	left behind 2e-2; 5e-5 E, at strength one 6e-8; 2e-6; after a stroke the pair opens for good at the smallest l without a second wave (Q2)	computed on 834's rule (2.01 r, READ)	h15
+H26	no tube can join ours and c(n)'s; the tips can't join	exact while the angle has a value everywhere (Lean no_neck)	h16
+H27	lines in at ours and out at c(n)'s is the law's own mirror state; each light keeps its own count of charge	exact (Lean in_here_out_there, balanced_only)	h16, h08
+H28	x(n), d(n) can't be held so; z, a, b, y, e only as a further hill, for good; 8; 149 planes fit under one hole at 1.9 TeV	exact; deduced; computed	h16, h15
+H29	a half push gives 0.71 of a lone plane's strongest field times l	exact on 676; READ (OPEN-FIELDS-784, 2)	h14
+H30	premises: two rest places on the circle (889); copies' home (761); swing by the up and down (MATCH-938); half a push each (769)	premises, the record's helpers'	-

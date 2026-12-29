@@ -42,8 +42,9 @@ weigh on us,** if a README is to go over by a law we know.
 - **Its other stuff doesn't matter.** Helium, and bare neutrons, for free ones last there; next to no other atoms.
 - **Six ifs, each owed:** a plane held near us for good; heavy neutrinos; that very warmth or start; one cause that
   heated both skies; our own hands over 33 MeV; a match for its push (869). *Nothing is shut by known data.*
-- *A lead (deduced, one hand):* 938's holder puts c(n)'s plane 0.28 r off at the smallest ℓ. By `CHECK-REGION-869.md`, 5,
-  a hand that turns at half the pace is held on every second plane. Then that plane would be c(n) and z(n) in one.
+- *A lead (deduced, one hand):* 938's holder puts c(n)'s plane 0.28 r off at the smallest ℓ. By `CHECK-REGION-869.md`,
+  5, a hand that turns at half the pace is held on every second plane. Then that plane would be c(n) and z(n) in one.
+  *[`CHECK-HOLDER-938.md`, 3: worth a sum only once something is found that warms our side alone, 4e6 times and more.]*
 ## 3. The other points
 | point | verdict | mine |
 |---|---|---|

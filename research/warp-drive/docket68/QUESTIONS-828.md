@@ -64,11 +64,11 @@ two planes does it, exactly (`GAP-769.md`). *Against it:* we don't have that fie
 (`ONEHOLE-834.md`, 0.5), unless the two leaks turn their sign with it. Then they must be alike to 2; 1 in 10,000, and in
 their swing to 1e-11; 1e-14 (`CHECK-BRIDGE-790.md`, 0). *Who:* a sum for the field; a measurement for the match. *[938
 (`NEAR-938.md`, `STATE-938.md`, `MATCH-938.md`, second reader `CHECK-NEAR-938.md`): at the flip nothing has to hold
-them; while the README runs out something does. For c(n) the match can be a law, and the heavy field with a second wave
-could be the holder (one hand). In one plane nothing has to be held, against 684, but that asks a second kind of light.
-Either way their sky weighs on ours all the time: under 0.35 of our warmth.]* *M:* "All gravity is derived from the bulk
-in whatever strength that universe naturally contains, via the leak in from the bulk" (785). "the leak is not what's
-common" (843).
+them; while the README runs out something does. For c(n) the match can be a law, and the heavy field could hold c(n)'s
+plane, with a second wave or, if heavy enough, with none (`HOLDER-938.md`, two hands): c(n)'s alone, for good, and not
+as our twin. In one plane nothing has to be held, against 684, but that asks a second kind of light. Either way their
+sky weighs on ours all the time: under 0.35 of our warmth.]* *M:* "All gravity is derived from the bulk in whatever
+strength that universe naturally contains, via the leak in from the bulk" (785). "the leak is not what's common" (843).
 ### 4. By what law is position n realized here, beside us, and only while the corridor exists?
 *Where:* at the same step. *That it is realized here, and not built far away, is M's (126, 127, 859); no distance has to
 be crossed first. What is owed is the law, and why only then. *[938: the superposition is said of the README, with both
