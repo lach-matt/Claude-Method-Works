@@ -12,7 +12,8 @@ shares never leaves the whole. *Met, not changed.*
 1. **With our plane in there is no round** (exact, a10): three walls leave it among their 15 moves, our plane's ten don't
    hold it. By our clock every step inside light's cone goes on ([L] `clock_up`, a13).
 2. **Every long way, pushed or not, meets the depth's far end** (exact, a13; Q2), after a quarter round if let go from
-   rest, always before a half. By 484 nothing is summed past it.
+   rest, always before a half. *[983: told in the whole bulk no such edge turns up; on a ring a fall is home after one
+   round.]*
 3. **On a ring nothing can be changed** (exact, a21): some acts fit no history at all. Of 60 histories of a law that runs
    both ways only 2 to 6 fit a ring of 6 to 12 beats, in the mean (a15).
 4. **Two lines of the board fall** (5): a share stays "whatever is done to either alone"; "each bend ties". *And a thing

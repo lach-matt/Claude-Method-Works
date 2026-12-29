@@ -8,12 +8,12 @@ one number of gravity's field, named by two directions, its *feet*. *Size*: a di
 or a wall. *A wall's way*: the hidden direction that leads off it. *Lines*: magnetic lines.
 
 **The answer.** *Each of the 36 has its own job and reason, and all can be followed over the map (exact).* At our place
-eight are on, the sizes; 28 are nought, each kept so by two mirrors. **The four outside sizes are a place's address:
-each sheet pushes on seven sizes and leaves out the one that leads off it.** So the 8 kinds of region show in who
-pushes, and all 81 once one adds which way the sizes fall. *Of the other four universes gravity's parts carry d(n) by a
-law, e(n) only if light is tied to push. c(n) by itself they can't tell from us, to the last digit.* **(P2) Two signs
-show only multiplied, at one place. In M's trip that is their lines and their matter, on n's plane, while the corridor
-is there.**
+eight are on, the sizes; 28 are nought, each kept so by two mirrors *[983: 22 by our sky's own moves, in any shape]*.
+**The four outside sizes are a place's address: each sheet pushes on seven sizes and leaves out the one that leads off
+it.** So the 8 kinds of region show in who pushes, and all 81 once one adds which way the sizes fall. *Of the other four
+universes gravity's parts carry d(n) by a law, e(n) only if light is tied to push. c(n) by itself they can't tell from
+us, to the last digit.* **(P2) Two signs show only multiplied, at one place. In M's trip that is their lines and their
+matter, on n's plane, while the corridor is there.**
 ## 0. What goes against it, first
 1. **Most of the trace is a sum, not data.** Ten parts are measured, our own. The depth's size lies between two limits.
    The other 25 rest on the adopted shape alone, and by the walls that shape bends so hard that Einstein's law is at its

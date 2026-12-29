@@ -6,8 +6,9 @@ broken copies refused). **[L]**: Lean; **k**: that check; READ: by me. Pairs: sm
 *fifteen*, our plane *ten*. *The table's 36*: moves of four waves. **Words.** *Ruler*: the move that fixes the pattern
 of what two sides share. *Clock's move*: a step on in time. *Stretch*: all times and ways from one moment grow alike.
 **The answer: yes.** *On in time, and between moments; nothing gets back to before it left.* **The board's reason for
-"never back" fails:** the 36 hold each step back too. Light's cone and an unrolled time shut the way back. **New for us
-(Q2): the ruler of what two sides share here, less the ruler one step to the side, *is* the step on in time (proved).**
+"never back" fails:** the 36 hold each step back too. Light's cone and an unrolled time shut the way back *[983: on a
+line; on a ring a thing let go comes home, in the whole bulk, `STAND36-983.md`, 2]*. **New for us (Q2): the ruler of
+what two sides share here, less the ruler one step to the side, *is* the step on in time (proved).**
 ## 0. What goes against it, first
 1. **A move isn't a track** (exact, k07). Each of the 36 has its undoing among them. A push takes a spot on one side of
    us on in time, one on the other side back. *They compare; they carry nobody* (902).
