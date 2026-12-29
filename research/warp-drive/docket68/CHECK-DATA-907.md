@@ -91,9 +91,10 @@ nothing is ever dropped from the whole. That two shapes of gravity act *together
   not seen. The unrest of a wave of gravity: 4e-19 of the wave itself; LIGO's rest shuts out only a wild one, squeezed
   over e^41 (READ, 2112.12159, VI; c9). Print says "experimentally untested" (READ, 2612.28593, abstract, December
   2026).
-- **For the map and three pages of 903, true to the word:** > **"Its plain half is tested and holds, with one hint
-  against it in how the sky grows. The first step of its quantum half is tested, too: if nothing is ever dropped from
-  the whole, gravity has no single shape for all of it. That two shapes act together, no data show yet."**
+- **For the map and three pages of 903, true to the word:**
+> **"Its plain half is tested and holds, with one hint against it in how the sky grows. The first step of its quantum
+> half is tested, too: if nothing is ever dropped from the whole, gravity has no single shape for all of it. That two
+> shapes act together, no data show yet."**
 ## 6. Words to change (each old one stands once; ⏎ = new line; the last paragraph there gives way to the one below)
 | page | old → new |
 |---|---|

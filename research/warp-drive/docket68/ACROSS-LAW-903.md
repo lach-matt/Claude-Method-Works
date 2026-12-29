@@ -6,14 +6,16 @@ Script: `lemmas/across_law_903.py` (a1 to d7, own code; 31 checks, 31 broken cop
 moment, 28 numbers a spot. *Push*: what leads a number on. *Tie*: what must hold at each spot. *Marks*: one's own rulers
 and clocks. *Step*: one piece of the law, used once. READ: opened by me.
 
-**The answer.** *The law exists on paper, and it is gravity's own, read as quantum law:* > **"Each of the 28 numbers
-that shape the bulk's space has a push, which leads one arrangement on into the next; the > other eight of the 36 are
-ties, and the whole of all arrangements makes every tie nought."** *It joins, by many steps, any two arrangements in one
-kind of space, with like totals, that differ less and less far off.* **A universe that is there in another arrangement
-only (896, 897), unlike ours all over an endless sky, is not such a pair, so to M's question as asked the answer is no
-(Q2). README here and README at n are one (deduced), if both planes lie in both and only light goes over.** *So M's
-hypothesis is half right: the 36 parts are gravity's share of this law; light, the heavy field and matter bring pushes
-of their own (Q2). The 36 moves aren't it: done to the whole, they change marks only.*
+**The answer.** *The law exists on paper, and it is gravity's own, read as quantum law:*
+> **"Each of the 28 numbers that shape the bulk's space has a push, which leads one arrangement on into the next; the
+> other eight of the 36 are ties, and the whole of all arrangements makes every tie nought."**
+
+*It joins, by many steps, any two arrangements in one kind of space, with like totals, that differ less and less far
+off.* **A universe that is there in another arrangement only (896, 897), unlike ours all over an endless sky, is not
+such a pair, so to M's question as asked the answer is no (Q2). README here and README at n are one (deduced), if both
+planes lie in both and only light goes over.** *So M's hypothesis is half right: the 36 parts are gravity's share of
+this law; light, the heavy field and matter bring pushes of their own (Q2). The 36 moves aren't it: done to the whole,
+they change marks only.*
 ## 0. What goes against it, first
 1. **Never in one step** (exact for sharp shapes, c1; Lean `many_steps`; for real, blurred ones one step leaves
    e^(−Q/2), next to nothing, Q2) *(Q2)*. The law's pieces touch one spot each, so what is unlike at k spots takes k

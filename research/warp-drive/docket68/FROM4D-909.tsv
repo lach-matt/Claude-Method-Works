@@ -1,0 +1,44 @@
+id	what	who	year	place opened	label	number	what it proves for the law	half	carries to eight by
+M01	helium stays liquid with all warmth gone	Wilks (review), after Simon and London	1957	doi 10.1088/0034-4885/20/1/302, text on the melting curve	READ	liquid "down to absolute zero"; solid only at 25 atmospheres or more	a body's motion doesn't end with its warmth	quantum	step a (rule of place and push)
+M02	motion of helium's atoms, by neutrons	Mayers, Andreani, Colognesi	1997	doi 10.1088/0953-8984/9/48/008, abstract	READ	13.9 K an atom at 1.3 K; 16.2 K at 2.5 K	7.1 times what warmth gives (V14)	quantum	step a
+M03	the same under pressure	Glyde and others	2011	doi 10.1103/PhysRevB.84.184506, abstract	READ	motion grows with pressure, up to 24 bar; spread not as warmth makes it	held tighter, moves more	quantum	step a
+M04	least swing of a silicon beam, 3.99 GHz	Safavi-Naeini and others	2012	arXiv 1108.4680, abstract	READ	unlike sidebands give the least motion's power "directly"	least motion seen, not only reckoned	quantum	step a
+M05	coldest silicon beam	Qiu and others	2020	arXiv 1903.10242, abstract	READ	0.09 (+0.02 -0.01) quanta; 92% in its lowest state	85% of the swing left is least motion (V13)	quantum	step a
+M06	rocking of a levitated silica bead, room warmth outside	Dania and others	2025	arXiv 2412.14117, abstract (Nature Physics)	READ	0.04 quanta; purity 92%	93% of the swing left is least motion (V13)	quantum	step a
+M07	a membrane cooled from room warmth	Xia and others	2025	arXiv 2408.06498, abstract (PRL 134, 073602)	READ	9.5 quanta, sidebands still unlike	least motion shows at room warmth	quantum	step a
+M08	mirrors of LIGO as one 10 kg swinger	Whittle and others	2021	arXiv 2102.12665, pp. 2 to 5	READ	10.8 +- 0.8 quanta; 77 nK; 148 Hz	near, not there: least motion is 4% of what is left; 7.5e-20 m (V13)	quantum	step a
+M09	light's unrest and 40 kg mirrors, jointly	Yu and others	2020	arXiv 2002.01519, abstract	READ	3 dB (1.4) under the standard limit	light's least motion pushes kilograms	quantum	steps a, c (light's field)
+M10	quantum noise under the standard limit, broadband	Jia and others	2024	arXiv 2404.14569, abstract (Science 385, 1318)	READ	up to 3 dB	one spread pressed down, its partner's grows	quantum	step a
+M11	Lamb's shift in hydrogen	Bezginov and others	2019	doi 10.1126/science.aau7807, text (909.8717(32) MHz raw)	READ	1057.8298(32) MHz	light's least motion shifts an electron	quantum	steps a, c
+M12	Lamb's shift, the first	Lamb, Retherford	1947	doi 10.1103/PhysRev.72.241, text	READ	about 1000 Mc/s	the same	quantum	steps a, c
+M13	pull of two parallel plates	Bressi and others	2002	doi 10.1103/PhysRevLett.88.041804, abstract	READ	15%, 0.5 to 3 micrometres	weak proof: see A04	quantum	none leaned on
+M14	pull of ball and plate	Mohideen, Roy	1998	arXiv physics/9805038, abstract	READ	1% at the smallest gap	weak proof: see A04	quantum	none leaned on
+M15	light shaken out of its least motion	Wilson and others	2011	arXiv 1105.4714, abstract	READ	first seen, in a circuit	least motion turned into plain light	quantum	step a
+W01	first gravity wave	LIGO, Virgo	2016	arXiv 1602.03837, abstract	READ	peak 1.0e-21; 35 to 250 Hz; 410 Mpc; 3.0 suns of energy	bulk's shape swings, if 638 holds: 4e-18 m on 4 km, 2e7 to 8e8 grains	plain	V3, exact
+W02	all pulses to 18 November 2025	LIGO, Virgo, KAGRA	2026	arXiv 2612.23563, abstract and p. 2	READ	490 (100 new); loudest 76.9 and 68.9 over noise; some 10% of the new ones may be false (p. 8)	motion again and again	plain	V3
+W03	merger rate here and now	LIGO, Virgo, KAGRA	2026	arXiv 2612.23189, abstract	READ	36.8 to 146.9 a year and cubic gigaparsec	at least 9,000 to 36,000 a year to redshift 2 (estimate)	plain	V3
+W04	double pulsar's loss of orbit	Kramer and others	2021	arXiv 2112.06795, eq. (48)	READ	0.999963(63) of Einstein's	waves carry energy off as the law says	plain	V3
+W05	slow hum	NANOGrav	2023	arXiv 2306.16213, abstract	READ	2.4 (+0.7 -0.6) e-15 at once a year; 3 to 4 sigma; 67 pulsars	a light-year swings some 20 m	plain	V3, V7
+W06	slow hum, state of all groups	Mingarelli and others	2026	arXiv 2603.13643 v3, pp. 4, 7, 30, 65	READ	six groups report evidence; 3.32 sigma with better noise models; joint set not out	the hum holds up, not yet certain	plain	V3, V7
+W07	fast hum of all mergers	LIGO, Virgo, KAGRA	2026	arXiv 2608.23477, abstract	READ	not seen; under 2.0e-9 at 25 Hz	deduced from W03, not heard	plain	V3
+W08	pairs of stars humming in our Galaxy	LISA review (Amaro-Seoane and others)	2022	arXiv 2203.06016, 1.4.2	READ (a forecast in it)	some 1e7 in its band	motion that never pauses	plain	V3
+W09	waves nothing made	Nemtinova and others	2026	arXiv 2612.16093, abstract	READ	r < 0.033; under 0.021% of the slow hum	gravity's own least motion not seen	quantum	against: no support yet
+S01	warmth of the sky at redshift 0.68	Kotani and others	2026	arXiv 2602.22399, abstract (now, and slip: its IV.3 in a search's excerpt)	READ; extract	4.50 +- 0.17 K; now 2.72548 K; law's slip (3.9 +7.4 -8.2)e-3	no move in time leaves our sky, so the bulk with it, unchanged (V8)	plain	exact, any number of directions
+S02	growth read from gravity's waves	LIGO, Virgo, KAGRA	2026	arXiv 2612.23218, abstract	READ	71.9 (+8.8 -6.3) km/s/Mpc	the size has a push now (V15)	plain	exact, by the flow ties
+S03	bulk beside an even growing plane	Bowcock, Charmousis, Gregory	2000	arXiv hep-th/0007177, eqs. (43) to (46)	READ	one fixed shape with a moving plane, or the reverse	against: growth alone puts the motion at the plane	plain	one sheet, five directions only
+G01	test of gravity from the mean only	Page, Geilker	1981	doi 10.1103/PhysRevLett.47.979, abstract; text at bpfoundations.org	READ	"inconsistent with the simplest alternative"; "does not prove"	narrows the one way out	quantum	step: gravity answers thing by thing
+G02	plain gravity must be one-way in time	Galley, Giacomini, Selby	2023	arXiv 2301.10261, abstract	READ	theorem	plain gravity that answers quantum matter can't run back	either	no number of directions in it (deduced)
+G03	plain gravity must shake	Oppenheim and others	2023	arXiv 2203.01982, abstract	READ	theorem; shape and its push both spread	never at rest without quantum gravity	either	no number of directions in it (deduced)
+G04	the same, its waves; floor and ceiling	Oppenheim, Sajjad	2026	arXiv 2605.05375, abstract, eq. (80) and after	READ	1e-71 < D2 < 1e-66	a least shaking, from molecules' interference	either	linear, round flat space, four directions
+G05	the first such law held against LIGO	Hirotani, Matsumura	2026	arXiv 2603.29230, eqs. (49), (50) and after	READ	"observationally excluded", two bounds combined "naively"	against G04; "no definitive conclusion" on gravity	either	-
+G06	energy of the least motion isn't settled	Schiappacasse, Fewster, Ford	2018	arXiv 1711.09477, abstract	READ	"not an eigenstate"	gravity's source never rests	quantum	V5 in 7 ways of space
+G07	unrest doesn't pile up	Afshordi and others	2026	arXiv 2612.37854, abstract	READ	nought below twice the Compton beat; no growth with the way	unrest isn't change (685)	quantum	-
+G08	theorem: no region without unrest, bent shapes too	Strohmaier, Verch, Wollenberg	2002	arXiv math-ph/0202003, abstract	READ	for smooth (analytic) shapes, lowest states	general form of step d	quantum	not across 638's creases; V4 does it otherwise
+G09	gravity from records, plain	Miki and others	2026	arXiv 2611.31247, abstract	READ	"viable" model	a case of plain gravity that shakes, where something is recorded; the way out only where nothing is (Q2)	either	-
+G10	does sharing by gravity prove it quantum?	Layton, Panella; Di Biagio	2026	arXiv 2612.39828; 2511.02683, abstracts	READ	a plain gravity can do it too	a table test alone may not settle it	either	-
+G11	one-body test would imply sharing	Plavala	2026	arXiv 2508.03052 v3, pp. 1 to 4	READ	needs one of two assumptions; tests possible now	for: a shorter road, not done	quantum	-
+G12	light cones share matter's unrest	Fujita, Sasaki	2026	arXiv 2606.03671, abstract	READ	without gravitons	for: if gravity answers thing by thing, V6	quantum	step: the tie
+A01	hum may be read too high	Dai, Zaldarriaga, Ali-Haimoud	2026	arXiv 2610.28739, abstract	READ	more than 2 sigma; evidence for the pattern gets stronger	size less sure, being there surer	plain	-
+A02	hum by gamma rays	Xia and others	2026	arXiv 2611.35404, abstract	READ	< 3.72e-15; odds near 1	neither for nor against	plain	-
+A03	hum, Indian set alone	Tahbildar and others	2026	arXiv 2608.02808, abstract	READ	< 3.4e-14, nothing seen	too short yet	plain	-
+A04	plates' pull without least motion	Jaffe	2005	arXiv hep-th/0503158, abstract	READ	"without reference to zero point energies"	against M13, M14 as proof	quantum	-

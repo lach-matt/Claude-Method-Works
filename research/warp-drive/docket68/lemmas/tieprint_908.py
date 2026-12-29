@@ -155,7 +155,8 @@ def nums():
 def p16():  # sizes: pull of a bulk field of this kind on our plane, as strong in the bulk as gravity; and p12's break
     n = nums(); hi = n[1]
     if M == 'p16': return hi[4] > hi[5]
-    return 1e-62 < hi[4] < 1e-60 and 0.8 < hi[5] < 1.0 and 1e-9 < hi[6] < 1e-7 and 1e-7 < n[0][6] < 1e-5 and 2e-25 < hi[2] < 2.6e-25
+    return 1e-62 < hi[4] < 1e-60 and 0.8 < hi[5] < 1.0 and 1e-9 < hi[6] < 1e-7 and \
+        1e-7 < n[0][6] < 1e-5 and 2e-25 < hi[2] < 2.6e-25
 
 T = [p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16]
 def main():

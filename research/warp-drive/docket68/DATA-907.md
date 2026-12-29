@@ -120,10 +120,10 @@ and its jitter is white, its grain can't be as small as a nucleus (estimate).**
 - **Could be done from data that lie open now:** *(a)* the hint of 0.1 again, by another hand: maps, code and chains are
   open (READ, 2609.40176, end); it takes a full code of the oldest light and days, not minutes: **owed.** *(b)* lensing
   read inside the same law; the survey's data are out. *(c)* helium and the two-sided sum: done here.
-- **What to write in place of "nobody has tested this"** (three pages of 903, the map): > **"Its plain half is tested
-  and holds, with one hint against it in how the sky grows. The first step of its quantum half is tested, too: if
-  nothing is ever dropped from the whole, gravity has no single shape for all of it. That two shapes act together, no
-  data show yet."** *(Q2)*
+- **What to write in place of "nobody has tested this"** (three pages of 903, the map):
+> **"Its plain half is tested and holds, with one hint against it in how the sky grows. The first step of its quantum
+> half is tested, too: if nothing is ever dropped from the whole, gravity has no single shape for all of it. That two
+> shapes act together, no data show yet."** *(Q2)*
 
 **For M, in plain words** *(Q2, )*. Much of this law can be tested now, and we did. The half it shares with Einstein
 holds: gravity's waves come in two kinds, run as fast as light, weigh nothing and fade as they should. One hint goes

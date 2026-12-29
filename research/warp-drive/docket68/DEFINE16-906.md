@@ -6,10 +6,13 @@ numbers and fractions; **[H]** by hand, here; READ: opened by me; *recalled*: re
 turns; the table's 36 are named as such. **Words.** *Letters*: the 32 numbers, sixteen places and their pushes. *Own
 turning*: what a quantum turns by itself, by three feet: light's [1,0,0], gravity's [2,0,0]. *Kind*: all that one
 quantum of one field can do. *Partners*: what acts on the letters and leaves the 36 alone. *Sheet, fall, height D,
-share, rest*: as in `TEN-902.md`. L: the empty bulk's bend; energies in ħc/L. > **A thing has the sixteen if its state
-is sixteen places with their sixteen pushes and nothing else, and all 36 moves > of the empty bulk carry each into a sum
-of them, keep each place with its push, and leave none idle.** > *In signs:* [z_a, z_b] = iW_ab, a, b = 1 to 32; the
-move AB is −¼ z·W G_A G_B z; G_A G_B + G_B G_A = 2η_AB, > η = (−,−,+,+,+,+,+,+,+); W = G₁G₂.
+share, rest*: as in `TEN-902.md`. L: the empty bulk's bend; energies in ħc/L.
+> **A thing has the sixteen if its state is sixteen places with their sixteen pushes and nothing else, and all 36 moves
+> of the empty bulk carry each into a sum of them, keep each place with its push, and leave none idle.**
+>
+> *In signs:* [z_a, z_b] = iW_ab, a, b = 1 to 32; the move AB is −¼ z·W G_A G_B z; G_A G_B + G_B G_A = 2η_AB,
+> η = (−,−,+,+,+,+,+,+,+); W = G₁G₂.
+
 - **There is only one such thing** (exact, 1), *(C6) if its energy has a floor; with the pairing's sign turned round
   there is its mirror in time, without a floor (Q2).* *That a whole round turns its sign needn't be asked: it follows.*
 - **It is one quantum, inside the bulk, not at its edge, not two** (3), of any kind of one endless ladder. The least kind
