@@ -1,0 +1,42 @@
+PRE-PAIRS-948: written before any fit (item 948, pairs). 2026-12-29.
+What I had seen by then: the briefs; HOLES-948 and CHECK-NEXT-948 (62 of 348 pairs in one pile near 10 Suns, one at some
+28 to 35); the names, sizes and column lists of the public files; the event list's length (303). No weight, no reach and no
+fit of mine had been looked at.
+
+THE QUESTION. Is the list of merged pairs one list, or one list and a copy of itself with every weight times 1/R?
+
+DATA (zenodo.org, read only)
+ D1 the list: the 303 pairs that the wave people use for "the full spectrum" to 18 Nov 2025 (record 25102420).
+ D2 weights and distances: 1000 throws a pair to Jan 2025 (record 25371723); for the later ones throws taken by byte ranges
+    from each pair's own file (24406113); for the few with dead stars the printed middle and width.
+ D3 the reach: 3.2 million made-up signals put through the real searches (record 24369472; O1 to O4c). A pair counts as
+    heard by the same rule as the list. I test it against a published rate.
+MY MODEL OF OUR OWN LIST
+ number of pairs in (ln m1, ln m2, room, time) = f(m1) f(m2) (m2/m1)^b (1+z)^k; b may differ for m2 under and over 5 Suns.
+ Shape F (free): ln f is a chain of straight bits, a knot every 0.15 in ln m from 1 to 300 Suns, with a pull to smoothness
+    whose strength is set once, on our list without a copy, and then left alone. No peak put in by hand.
+ Shape P (peaks and a slope): f = dead stars (one hump) + a slope with one break and soft ends + three humps free to move.
+THE COPY: the same f, b, at weights times 1/R, times a. a >= 0. Growth: (G1) the same k; (G0) none.
+ a is pairs merging there per room and time of ours, over ours. My own sum: a = W R (stars there number W R per room of ours),
+ if waits between birth and merging are spread as 1/wait. So W = a/R, and full by its own measure = a/R^3.
+THE TRIES: ln R from -3.0 to +1.1 in steps of 0.05 (R 0.05 to 3), two shapes, two growths. Within |ln R| < 0.15 a copy can't be
+ told from a wider peak: there I say nothing whatever comes out.
+THE MEASURE: T(R) = 2 (ln L with the best a >= 0, less ln L with a = 0), everything else fitted anew each time.
+A LEAD only if all hold:
+ 1. the largest T over all R beats that of 99 in 100 empty made-up lists, in shape F and in shape P (so all tries count);
+ 2. it holds in both growths at 95 in 100;
+ 3. no single pair carries it: leaving out any one keeps T above the 95 line;
+ 4. what must come along does: its dead-star pairs and mixed pairs at 1/R aren't missing at 1 in 20;
+ 5. the pairs in its place have the same spins and lopsidedness as those in ours (1 in 20).
+ If 1 holds for F only or P only, or at 95 only: "a hint, no lead".
+A LIMIT otherwise: the a where ln L has fallen by 1.35 from its best (95 in 100, one side), the WEAKEST of the four fits. It
+ counts only if made-up lists show that the true a lies under it in at least 90 of 100; else I widen it until it does.
+NOTHING SAID where W at the limit is over 1, or where made-up lists with a copy of W = 1 aren't found half the time.
+MADE-UP LISTS: true shape from the fit without a copy, 303 pairs, thrown through the same reach, each blurred as a real pair of
+ like weight is. Empty: 100 or more. With a copy: R = 0.2, 0.3, 0.5, 2, five shares each, some lists each.
+THE CROWD: (c1) many R at once, each a free a >= 0; (c2) evenly strewn in ln R, W the same for each step, from 0.1 to 0.8 and
+ from 0.05 to 0.86. The limit is on the sum of W.
+WHAT WOULD FAKE A COPY (named beforehand): the ratio of the two known humps, some 35 and 10 Suns (R near 0.29); holes made by
+ a first merging and merged again (R near 0.53, with fast spin); a third hump near 20 (R near 0.5); a wider hump; the fall-off at 45
+ to 50 Suns; a shape that changes with distance; the reach at its heavy and light ends.
+WHAT I EXPECT, for the record: no lead; the best T near R 0.29 or 0.5; limits of W some 0.1 to 0.5.

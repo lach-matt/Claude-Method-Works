@@ -1,0 +1,25 @@
+claim	number	how sure	where
+no lead: best gain over all R from 0.05 to 3, four fits	T 5.8 at R 1.42 (5.2 free shape); 7 of 100 and 17 of 40 empty lists reach it; the 99-in-100 mark is 7.9	computed	v08, v12
+a sky that makes stars and pairs as we do, pairs grown as ours: most W, 95 in 100	0.10 (R 2.7), 0.13 (2), 0.31 (1.5), 0.07 (0.82), 0.11 (0.67), 0.08 (0.5), 0.05 (0.4), 0.03 (0.35), 0.05 (0.3), 0.06 (0.29), 0.04 (0.25), 0.04 (0.2), 0.016 (0.15), 0.009 (0.12), 0.019 (0.08), 0.025 (0.05)	computed; premise (the brief's): as ours	v09, table
+the same, pairs not grown	0.13, 0.15, 0.43, 0.10, 0.15, 0.19, 0.12, 0.06, 0.52, 0.71, 0.08, 0.07, 0.05, 0.027, 0.05, 0.06	computed; same premise	v09, table
+as full as we are by its own measure is too much	R 0.11 to 0.86 but for 0.165 to 0.19 (grown); 0.33 to 0.86 (not)	computed; same premise	v20
+stars there for each of ours, by room of ours	W x R	exact, if stars are held up as ours	v02
+pairs merging for each star, by our year, over ours	0.94 (R 0.5), 0.87 (0.2), 0.78 (0.05); 0.44 or 1.13 at 0.2 for waits as power 1/2 or 3/2 (Q2: a wait goes as 1/R by our clock)	computed; premise: stars made as the common gas falls	v03
+growth by its own clock	less than ours by 0.07 to 0.40 in the power (Q2)	computed; same premise	v03
+my reach against the published one, 259 pairs, four classes of weight	1.03, 1.02, 0.97, 1.01	computed on public numbers	v07
+our list alone: pairs a year in a Gpc^3, two holes, mixed, two dead stars	38.7, 17.8, 84; print 25.8 to 45.5, 5.0 to 31.8, 3.9 to 107.7	computed; READ 2612.23189 table 2	v06
+the method finds a copy put in, right place among all R	72 of 96 (W 0.2 to 1), 17 of 32 (0.1), 7 of 32 (0.03); amount over true 0.89	computed, made-up lists	v11, v15
+the true amount lies under the limit	96 of 100 (300 lists); 96 and 92 of 100 (160 lists, two shapes)	computed, made-up lists	v14
+the hump at 35 is the copy of the one at 10, pairs grown as ours	T -7.2, -10.8; 0 of 70 lists in which it's true come so low	computed: shut	v10, v13
+the same, pairs not grown, R 0.27 to 0.31	T +2.1, +1.3; 16 of 60 such lists as low; 7 of 90 empty lists allow as much at some R, 1 at this R	computed: can't tell by these shapes; by a second reader's sheet T -2.4 grown, -6.4 not, 0 of 60 such lists as low (Q2)	v10, v13, v23
+if so, pairs that are theirs	183 (grown), 80 (not) of 303; dead stars due 2.2, 3.0	computed	v18
+spins along the orbit at 8 to 13 Suns against 27 to 43	0.064 (spread 0.029) against 0.031 (0.065); alike by chance 0.005 (Q2; first 0.063 (0.024), 0.018 (0.038), 0.0024)	computed on public throws	v17
+spins at 13 to 24 Suns against 43 to 80	0.119 (0.170) against 0.124 (0.156); 0.94 (Q2; first 0.066 (0.079), 0.013, with the throws' own guess left in)	computed on public throws	v17
+only our holes of 2.5 to 22 Suns copied, R 0.29	T 13.3, 8.5; 4.3 with a chain for each of the two weights; 0 of 69 empty lists reach 13.3	computed; the cut was made after seeing the fit	v22
+one pair carries the best gains	without GW241109 5.2 to 2.3 (R 1.49); without GW231123 4.1 to 0 (R 0.078)	computed	v19
+a crowd strewn evenly in ln R, 0.1 to 0.8; 0.05 to 0.86	W 0.04; 0.034 in all (grown), 0.11; 0.09 (not)	computed; same premise	v16
+a crowd with free shares, 15 R at once	W 0.19 (grown, free shape); not grown no better than 0.7	estimate	v16
+longer lists, limit on W at R 0.5, 0.3, 0.2 with 3,000 pairs	0.024, 0.009, 0.008	computed, made-up lists	v21
+pairs needed to see W = 0.1	560 (R 0.3), 800 (0.2), 1,000 (2), 1,800 (0.5)	estimate: gain grows as the list	v21
+print's cause for 10, 17, 35, 58 Suns	pairs of pairs behind two first humps	READ 2607.01121 p. 7; 2606.18081	page 5
+a hidden twin's pairs in print	at our own weights	abstract, 1902.05425	page 5

@@ -28,14 +28,14 @@ limits on W need a sky that makes and pairs holes as we do.* My test on public f
 | **the next wall** | NEXT36: must lean by 35.3 degrees. STEP: stands straight | *one constant:* leans, by 35.3 up to 90 degrees (35 to 63 if the other two stay alike), and its atoms aren't our sort. *A constant that steps there:* straight, and our sort. **So the n with our atoms asks for the step** |
 | **one neighbour along a wall?** | W943, NEXT36, POP: yes. STEP: never alone | **STEP,** if 667's six copies live on the walls: a further wall takes R/3 of their room from two pairs of three (own sum), at R = 0.2 2e11; 3e2 times what is allowed |
 | **weight/√R or 1.4/R** | both in HOLES | both right. *One body in two books:* we read M, they M/√R. *Their heaviest dead star,* told by us: 1.4/R. The waves go by what we read, exactly, farther off than ℓ |
-| **three skies with stars at once?** | POP: 3 to 17 fit | fits STEP. Seven at R = 0.15, as full as we, weigh 0.08; at 0.2 0.14, close under the discs (0.10 to 0.26) and the pairs |
+| **three skies with stars at once?** | POP: 3 to 17 fit | fits STEP. Seven at R = 0.15, as full as we, weigh 0.08; at 0.2 0.14, close under the discs (0.10 to 0.26) and the pairs *[by the full fit over the pairs, 0.02 to 0.05 and 0.04 to 0.07, if anyone with our atoms were there]* |
 ## 2. The limits, in final words: on one, or on the whole crowd?
 | limit | number | on whom |
 |---|---|---|
 | **heat,** from the start on | R² × (own warmth)⁴ × kinds, all added: at most 1 part in 70 of ours | **the crowd** |
 | **matter that cools as ours** | W, all added: 0.10 to 0.26 | **the crowd** |
 | all matter | W, all added: 5.36, if it neither cools nor bumps and has our ripples | **the crowd** |
-| **merged pairs** (stars as ours) | W at R = ½: 0.15 to 0.23; at 0.2: 0.09 to 0.25; at 0.12: 0.03 to 0.08 | **one,** each R by itself; strewn from 0.1 to 0.8: 0.12 to 0.35 for all |
+| **merged pairs** (stars as ours) | W at R = ½: 0.15 to 0.23; at 0.2: 0.09 to 0.25; at 0.12: 0.03 to 0.08 | **one,** each R by itself; strewn from 0.1 to 0.8: 0.12 to 0.35 for all *[the full fit, `PAIRS-948.md`, `CHECK-PAIRS-948.md`: 0.05 to 0.19; 0.04 to 0.07; 0.01 to 0.03; for all 0.03 to 0.11]* |
 | push left over | R² × what doesn't fit, with its sign | **the crowd;** some may cancel |
 | bumps | each sort by its share; none below some 40 in 100 | one |
 | **its place** | held, or 5.1 ℓ down. Down the depth nearer than 6.8; 2.3 reaches: leaks turned to ours | one |

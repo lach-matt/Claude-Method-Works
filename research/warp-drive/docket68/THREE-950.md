@@ -66,7 +66,7 @@ B, by own metre:        f^2 (du)^2/2 + 18 S'^2/f^2 - 21 S^2,  S = Q + w(u),  w' 
   Births choose nothing: one hole hands one law to all it bears (READ, `BIRTHS-896.md`, 1). *Still a state:* which place
   is ours; we take the top.
 - **All of them weigh on us, as R²:** as full as we, 0.18 of our atoms at R = 0.15, 0.34 at 0.2 (discs allow 0.10 to
-  0.26). *(Q2) The six nearest alone weigh 0.14; 0.24, where merged pairs allow at most 0.05 to 0.14; 0.09 to 0.25. So
+  0.26). *(Q2) The six nearest alone weigh 0.14; 0.24, where merged pairs allow at most 0.05 to 0.14; 0.09 to 0.25 [the full fit: 0.02 to 0.05; 0.04 to 0.07, out at both]. So
   as full as we they are at the edge at 0.15 and out at 0.2, and none can have begun at over 0.53; 0.45 of our warmth,
   own.* *Print's rows weigh all alike and are* "disfavored" (READ, hep-th/9912125, p. 7).
 ## 3. The reach

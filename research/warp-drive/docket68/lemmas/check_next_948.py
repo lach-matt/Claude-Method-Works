@@ -355,6 +355,7 @@ def words():
         # carried in as notes, and by the maps' own steps
         if p.startswith('M-RULINGS') or p.endswith('.html'): continue
         src = ' '.join(open(D68 + p, encoding='utf8').read().split())
+        src = re.sub(r' \*\[by the full fit[^\]]*\]\*|; by the full fit [^`]*`CHECK-PAIRS-948\.md`', '', src)      # added since
         if l.count('» → «') != len(q): bad.append((p, 'parsed', len(q), l.count('» → «')))
         for a, z in q:
             n += 1; z = ' '.join(z.replace('¦', '|').split())          # seated: the new words stand once

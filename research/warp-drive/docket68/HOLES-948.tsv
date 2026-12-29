@@ -19,8 +19,8 @@ c17	print's law for births: share as weight^(-1/2), at most	eq. 96	READ, 1512.01
 c18	births as all the dark matter at 1e17; 1e23 g	8e39; 8e33 in our sky; 1.3e-9; 1.3e-6 of it at 30 Suns	computed (g14)	own on print	crowd
 c19	"could be regarded as evidence for inflation and for the existence of a multiverse"	of holes with the predicted spread	READ, 1512.01819, VI	print	crowd
 c20	348 pairs with printed weights; 62 in one pile, chirp 7.2 to 9.6 Suns	lemmas/gw948.tsv	READ by program: 2108.01045, 2111.03606, 2508.18082, 2605.27225, 2612.23563	print	–
-c21	most W of a sky that makes and pairs holes as we do	0.30 to 0.40 (R 2.3), 0.29 to 0.34 (1.5), 0.27 to 0.31 (0.8), 0.15 to 0.23 (½), 0.16 to 0.30 (0.4), 0.26 to 0.59 (0.29), 0.09 to 0.25 (0.2), 0.05 to 0.14 (0.15), 0.03 to 0.08 (0.12) (Q2)	estimate to 1.5 times or 2; 95 in 100 (g15); premise: pile at 1/R	own	one
-c22	skies strewn evenly in ln R: all together	0.12 to 0.35 (0.1 to 0.8), 0.4 to 1 (0.2 to 0.8) (Q2)	estimate (g16)	own	crowd
+c21	most W of a sky that makes and pairs holes as we do	0.30 to 0.40 (R 2.3), 0.29 to 0.34 (1.5), 0.27 to 0.31 (0.8), 0.15 to 0.23 (½), 0.16 to 0.30 (0.4), 0.26 to 0.59 (0.29), 0.09 to 0.25 (0.2), 0.05 to 0.14 (0.15), 0.03 to 0.08 (0.12) (Q2) [full fit, CHECK-PAIRS-948: 0.11 to 0.15 (2), 0.05 to 0.19 (½), 0.04 to 0.07 (0.2), 0.02 to 0.05 (0.15), 0.01 to 0.03 (0.12)]	estimate to 1.5 times or 2; 95 in 100 (g15); premise: pile at 1/R	own	one
+c22	skies strewn evenly in ln R: all together	0.12 to 0.35 (0.1 to 0.8), 0.4 to 1 (0.2 to 0.8) (Q2) [full fit: 0.03 to 0.11 (0.1 to 0.8)]	estimate (g16)	own	crowd
 c23	two odd pairs read with half our gravity	11.7 with 1.30; 12.1 with 1.42; R 0.42 to 0.78 does it	exact scaling of READ weights (g18); no evidence	own	one
 c24	the pile at 28 Suns as one neighbour's	R 0.29, W 0.21; 9 pairs with a dead star expected, 4 fit, 1 in 20	estimate (g17)	own	one
 c25	heaviest dead stars weigh ours over R × (proton's rest energy over ours)²	1.4/R with our protons	exact scaling; stars held up as ours (Lean dead_stars)	rec 853, widened here	any

@@ -94,7 +94,7 @@ three at once it costs nothing.**
   = 0.15, three at 0.06, one at 0.03. *The places are owed, not what is in them* (851). Were all seven as warm as we by
   their own measure, R would have to be under 0.065; three alone at 0.15 may have 0.68 of our warmth each, at 0.2 0.59.
   *(Q2) Seven as full as we weigh 0.08 of our atoms at 0.15 and 0.14 at 0.2, near the most that discs (0.10 to 0.26) and
-  merged pairs (0.05 to 0.25) allow.*
+  merged pairs (0.05 to 0.25) allow.* *[By the full list over what pairs allow, 0.02 to 0.05 and 0.04 to 0.07, if they had our atoms; by 961 no one there has.]*
 - *Heat:* what is heavy at the walls makes both skies one heat if ours was ever over 4e5; 6e3 GeV (12 grains; estimate).
 ## 5. Under the least length
 - **Lives:** the counts (lights, hands, "all three or none", 7 and 26), R² and √R as read from far off, that the hole
