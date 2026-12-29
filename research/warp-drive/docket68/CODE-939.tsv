@@ -1,0 +1,29 @@
+n	part	claim	how sure	where	against, or on what it leans
+1	answer	Any piece given as atoms, strong joins, ties, hands, settings and water's sides comes back atom for atom	exact (checked)	c02, c03, c08	not written: hands at three or five joins, twist across a straight stiff chain; a side at a tie the walk can't name is refused
+2	answer	A body: 1.39e28 bits, 1.21 to 1.57e28; 2.0 an atom; 0.55 of 2.5e28	estimate	c11	water's price computed on 1,000 simulated waters; a body's make-up READ (BITS-702); 40 bits a fat and 30 a small thing are 702's guesses
+3	answer	The same without water's own hands: 1.19e28	estimate	c11	like for like with 2.5e28, which had no hands
+4	answer	Least for a body: 5.8e27 with settled ties; 1.0e28 at most with ties as they stand	estimate	c11	3.3 bits a water READ (BITS-702, model water at 300 K); 2.45 more is a trial run's upper bound
+5	against	A hole sized for this code: 0.42 to 0.72 full; 0.71 is asked	estimate	c13	on the room rule; 0.71 READ, SHARE-873
+6	against	With all true places given, a water's ties cost 2.7 bits (far partners left out), not 6.7	computed, trial	work/exp2.py	places aren't in the README; a bound on what foresight could give, not a code
+7	against	A drawing in space from the joins alone came out tangled: joined ones at 2.9 +- 0.5 A, neighbours beyond at a correlation of 0.0 to 0.3	computed, trial	work/geo.py	one simple way of drawing; a better one may do better
+8	against	Water's own hands: 1.42 bits a water, 2.0e27 in a body, 8 in 100 of 2.5e28	computed; estimate	c07, words	the record: 5 in 100 at most (CHECK-CHAINS-826, 6)
+9	against	0.17 bits a water are lost because two new waters met at once may go in either order	computed, trial	work/flick.py	136 (5) wants one code
+10	what	What is in and out, each with its item	READ	section 1	turned loose joins are in as the board reads 438 (4), 706, 719
+11	what	2.5e28 went on: water 2.25e28 (16.05 bits: way round 10.21, more 2.19, new or old 1.72, kind 1.0, direction 0.89), protein 1.18e27, fat 1.14e27, rest 5.1e26	READ (body_bits.py run)	work/spent.py	-
+12	fault	encode_labels.py gives a water leaning on a water and HO- beside H3O+ one code	computed	c04	recorded, not mended
+13	fault	encode_labels.py C8 gives no setting to a loose join between two atoms of four joins; BITS-702 counts 53 of them a fat	READ	encode_labels.py, _turning	-
+14	code	The book: 84 units, 7 whole molecules, odds, the water table: 30,900 bits; 5,504 of them the water table	computed	c06	shares of the twenty units recalled
+15	code	A body's own book: some 1.5e10 bits	estimate	6.4e9 letters twice at 2 bits; 3e5 proteins of 450 units at some 14 bits	-
+16	count	Pieces, bits: water drop 1,447; salt 62; sugar 34; protein 815; DNA 408; fat 116	computed	c02	folds and turns made up
+17	count	Least of the pieces: 1,240 at most; 9; 10; 371; 263; 86	computed	c02	of the odds they were drawn from; the protein's ties not counted in it
+18	count	Water in bulk 8.14 bits: ties 6.72, hands 1.42	computed	c07	rigid three-point water, 313 K, 0.993 g/cm3; ties: O-O under 3.5 A, 30 degrees, each H to one
+19	count	The code of 706 on the same water: 17.18 bits, ties only	computed	c09	first run on simulated water
+20	count	The simulated water's ties: 3.49 each; 1.8, 9.4, 33.9, 48.0, 6.9 in 100 with one to five; print 3.50; 1.2, 9.6, 33.2, 49.5, 6.2	computed; READ in 706	c07	-
+21	count	From settled to live: 12 in 100 hydrogens let go, 10 lean on another, 1 in 100 new: 2.45 bits a water at most	computed, trial	work/flick.py	settling was a quick cooling, not a slow one
+22	count	Settled ties cost this code 7.33 bits a water, live ones 7.09, open ends counted	computed, trial	work/train.py	-
+23	count	A fat among sixty: 91.7 bits, its own disorder 84.6	computed	c10	odds of a turn made up: 0.63 straight
+24	change	r x 0.82, E and quick write and lines x 0.67, light's write x 0.45, heat / 0.82	exact, given N	c12, words	the figures at 2.5e28 READ (STATE-706, WRITE-877)
+25	change	The example README, 2.7e15 bits, doesn't move; as water a speck 27 thousandths of a mm wide	READ; computed	c15	-
+26	change	A foreign atom in 99.99 % copper: 14.7 bits by its odds, 151 by its address	computed; READ	c15; encode_labels.py C4	which element comes on top
+27	register	Rows with a body's figure: E1us, E1xs, E4rs, FACE2s, I3s, RL; 2.5e28 stands only in the board's note to WRITEs	READ	c14	words proposed, nothing changed
+28	stood	Pages 878 to 930 use 2.5e28 as an amount; none counts it again	READ (searched)	134 pages, by the figure	not read whole for this

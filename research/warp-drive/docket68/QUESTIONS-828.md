@@ -22,11 +22,14 @@ sum. The machine waits. *M:* "yes, first we need to entangle the two positions" 
 and must have an energy of its own to do so" (833). "it is the fields of the bulk leaking in that are common" (843).
 *[Worked at 873 (`SHARE-873.md`, `PRINT-873.md`, `CHECK-SHARE-873.md`). **The answer is M's own, at 833, whole:** "So
 entagling two positions is creating the corridor between them, thus entanglement itself is the hold and must have an
-energy of its own to do so". By the sums the README's energy makes the hole, and entangling the two positions makes
-that hole the corridor: with nothing shared it has only our side. Full sharing also holds the hole's size and keeps it
-in one piece, but not the far edge open. *It rests on a rule shown only for another kind of bulk: that a hole's room
-is what it shares.* Still open: what reaches both sides first, and with it
-whether the corridor is there at once: by a sum of 907 it is, if the sharing is made in steps of a few bits.]*
+energy of its own to do so". By the sums the README's energy makes the hole, and entangling the two positions makes that
+hole the corridor: with nothing shared it has only our side. Full sharing also holds the hole's size and keeps it in one
+piece, but not the far edge open. *It rests on a rule shown only for another kind of bulk: that a hole's room is what it
+shares.* Still open: what reaches both sides first, and with it whether the corridor is there at once: by a sum of 907
+it is, if the sharing is made in steps of a few bits.]* *[939 (`QONE-939.md`, second reader `CHECK-QUESTIONS-939.md`).
+Answered: what the sharing does (833, on that rule), what kind of thing reaches both (843), whose bits (875). Owed: what
+makes our side and n's share N bits, blank will do; that gravity is quantum; that a full count leads to n. Which README
+it is can be laid on our side alone (exact).]*
 ### 2. What writes the README on the lines, all of it in one quick stroke?
 *Where:* the list has been read and has to go in. *We have:* what it is written in, charge on the lines; it gets over
 (`INTACT-788.md`, 2) and finds its aim by itself (`CHECK-ONEHOLE-834.md`, 4). And how long: 0.2 to 0.5 millionths;
@@ -34,24 +37,26 @@ thousandths of a second, no more, or the hole glows away (`CHECK-EDGE-850.md`, 1
 does it. Both signs must balance to a few tens at every moment (`CHECK-772.md`), one sign turning one way and its
 opposite the other, on half the kinds of charge or more. And nothing known keeps the list unsettled till n. *Who:* a
 sum. *M:* "yes, the charge of the README" (764). "it behaves as light would behave" (770). "position n determines the
-final state of the body upon realization in position n" (719).
-*[873: the README's bits have to be the shared bits, one N and not two, for a list that is settled takes room and
-shares nothing (exact, on that rule). So "unsettled till n" is a must, as M has it at 719, 740 and 850. The hole's
-glow has to count as part of the corridor (861), or too little stays shared with n.]*
-*[M, 875: "yes, and this means that no matter how different an object looks at any position, it contains the same
-geometric definition, within and under the constraints of each universe it is observed in." So only the definition has
-to be written: which element, which joins, which hand. Size, weight and warmth are the position's.]*
-*[M's answer to this question, 877: "the laws of magnetism, one pole shows every pole in a chain, so one magnetic
-charge or pole sets all the rest". It is being worked.]*
-*[Worked (`WRITE-877.md`, `PRINT-877.md`, `CHECK-WRITE-877.md`). **M's answer is a good part of it.** *The README is
-how the chain is joined; both positions share that beforehand (842, 875); then one pole sets the whole chain at one
-stroke, and adds one bit* (exact, once the joins are laid out as steps, like or unlike). So nothing has to write it
-bit by bit. Near the hole the lines set every charge's spin and turn back what is too much of one sign. *Still open:*
-what lays the joins out, shared by both; what brings them all within r, which asks more than question 6 (E with both
-planes in it, and the list too), or else the charges and 0.47 E; and that nothing outside learns the list. *Found on
-the way:* the list is up to five times longer than it need be (5 to 7e27 bits; an estimate, inside the range of
-`BITS-702.md`). A hole made for the long one never fills, so the list has to be squeezed before. M asked for the
-shortest at 131.]*
+final state of the body upon realization in position n" (719). *[873: the README's bits have to be the shared bits, one
+N and not two, for a list that is settled takes room and shares nothing (exact, on that rule). So "unsettled till n" is
+a must, as M has it at 719, 740 and 850. The hole's glow has to count as part of the corridor (861), or too little stays
+shared with n.]* *[M, 875: "yes, and this means that no matter how different an object looks at any position, it
+contains the same geometric definition, within and under the constraints of each universe it is observed in." So only
+the definition has to be written: which element, which joins, which hand. Size, weight and warmth are the position's.]*
+*[M's answer to this question, 877: "the laws of magnetism, one pole shows every pole in a chain, so one magnetic charge
+or pole sets all the rest". It is being worked.]* *[Worked (`WRITE-877.md`, `PRINT-877.md`, `CHECK-WRITE-877.md`). **M's
+answer is a good part of it.** *The README is how the chain is joined; both positions share that beforehand (842, 875);
+then one pole sets the whole chain at one stroke, and adds one bit* (exact, once the joins are laid out as steps, like
+or unlike). So nothing has to write it bit by bit. Near the hole the lines set every charge's spin and turn back what is
+too much of one sign. *Still open:* what lays the joins out, shared by both; what brings them all within r, which asks
+more than question 6 (E with both planes in it, and the list too), or else the charges and 0.47 E; and that nothing
+outside learns the list. *Found on the way:* the list is up to five times longer than it need be (5 to 7e27 bits; an
+estimate, inside the range of `BITS-702.md`). A hole made for the long one never fills, so the list has to be squeezed
+before. M asked for the shortest at 131.]* *[939, 940 (`QTWO-939.md`, `CODE-939.md`, `GROW-940.md`, second reader
+`CHECK-QUESTIONS-939.md`). The shorter code is written: 1.4e28 bits for a body, 1.2 to 1.6e28. Nothing has to write the
+README at the stroke. Owed: what brings it within r, so that nothing outside ends otherwise for one README than for
+another. Two orders meet no law we know and lack a source: E first and blank, then the list on the lines; or a small
+hole that grows with it. The math doesn't demand the second, so 162 and 163 stand.]*
 ### 3. What rests the two planes apart, and leaves our dark energy right?
 *Where:* their plane lies one or two r from ours before the way opens. *We have:* a field with opposite values on the
 two planes does it, exactly (`GAP-769.md`). *Against it:* we don't have that field, and M's own of 649 can't be it
@@ -99,9 +104,9 @@ of E is within r at once and the planes lie near, a face starts from a point, is
 both planes run into it (`CHECK-ONE-798.md`, 2). One line through both planes gives each its pole (`RING-828.md`, 3).
 Eight leads for the beginning stand in `FLIP-841.md`, 5. *Against each:* we know nothing that brings 6e17 to 1.5e19 J
 there at once, and half as much again for the write. A leap to full size has no cause yet (`OPENING-741.md`). A small
-one that grows goes against 162. Pressed planes make a tube, and not this hole. *Who:* M and the board, then a sum. *M:*
-"yeah, we are both still thinking about this." (841). "the energy is there at the opening" (432). "Tension between
-planes opens the corridor creating the momentum for the bounce" (739).
+one that grows goes against 162, and the math doesn't demand it *[940]*. Pressed planes make a tube, and not this hole.
+*Who:* M and the board, then a sum. *M:* "yeah, we are both still thinking about this." (841). "the energy is there at
+the opening" (432). "Tension between planes opens the corridor creating the momentum for the bounce" (739).
 ### 7. What law makes all the README's bits pass from black to white, and pays 4 E below nought for it?
 *Where:* the README is whole in the middle and is let go. *The flip itself isn't missing:* it has been worked from 39
 angles, and the signs turn for nothing (`FLIP-841.md`). What's owed is the law and its bill. *We have:* a place and a

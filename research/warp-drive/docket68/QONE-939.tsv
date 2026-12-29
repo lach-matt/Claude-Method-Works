@@ -1,0 +1,46 @@
+claim	value	how sure	where
+a hole for N = 2.5e28 bits: radius, m	8.5e-18; 2.1e-16	exact on the room	q1
+its weight, J; its clock, s	1.5e19; 6.1e17 | 2.8e-26; 7.1e-25	exact on the room	q1
+a bit more room, and a bit more shared across the face by the clock's rule, weigh the same: GeV	2.6; 0.10	exact (known law, first order)	q1; WEIGHT-910, 5
+the bulk's least motion, two outsides a gap apart: bits in common x gap^3 / sky	0.0095	computed (own lattice, five kinds alike)	q2; pages have 0.0094 to 0.0097
+the same, truly shared, at most	0.0044	computed, an upper mark	q2; CHECK-MOTION-908 has 0.0042
+in common under the hole's width, gaps 1.2; 2.0 r	0.023; 0.005	computed	q2
+shared there, at most	0.011; 0.002	computed	q2
+a patch with N shared: width in gaps	1.8e10	computed	q3
+the same at 1.2 r, um; at a gap of l	0.18; 4.6 | 12 m; 190 km	computed	q3
+a flat cut as wide as the hole, on the rule, N	0.21	exact on the rule	q4; THREADS-805
+free waves a least length off the face, of N	3.3e-3 (1 in 300)	computed	q4
+what a hole shares with n in a quick write: most; at the end, N	0.41; 0.29	exact on the rule, exact small states within 0.34 bit	q5; CHECK-SHARE-873, 0.2
+a longer write along the lines never gets over	0.41 N	exact on the rule	q5
+bits of n's needed to fill the hole if they brought no glow	2.41 N	exact on the rule	q5
+all N at the end only: a hole that always was with n behind it; or the glow counted in	readings B, D	bookkeeping	q6; CHECK-WEIGHT-910, 3
+the chance of the way = the part of the whole in which all is shared	-	premise (board's, from 162, 741)	section 4
+in steps: chance with m pairs missing	2^-m	exact	q7; NOBODY-907
+in one act on the whole	sin^2	exact	q7
+least number of steps that touch both, two bits each	1.25e28	exact	q7
+a warm hole's room strays by, bits	3e14 to 4e14	estimate	q8; 5.5e-15 READ, CHECK-MOTION-908
+that part of a quick write, clocks	1.6e5; 6.5e6	estimate	q8
+all but sure, amount over N that does it	8e-14 N	estimate	q8
+all but sure, 0.99: miss allowed for each pair	4e-31	exact on the premise	q9
+"here or at n" as one whole, bits at evens; when all but sure	1; 2e-5	exact	q9; SHARE-873, 5
+a birth's share where a body is, bits; of N	some 1e9 (a few billion); 1e-19	READ, estimate there	QUBITS-AND-BIRTH-730, 4
+a small part of a well stirred sky has none of a birth's share	0.04 of 3 bits for 2 bits of 10	exact small states	q10
+gravity's pull, two weights E at 1.2; 2.0 r: clocks for N at the very most	36; 101	estimate (902 has 25; 100, another start)	q11
+two of 70 kg a metre apart: N in, s, at the very most	15	from READ, SHARE36-902, 3	q11
+separate couples asked for N	1.6e26	from READ, SHARE36-902, 3	q11
+a move that carries each place by itself adds nothing to what they share	0	exact	q12; CHECK-MOTION-908, 2
+a superposition with a push joins two things on one number of the shape	above nought	READ (theorem there; asks quantum gravity)	CHECK-MOTION-908, 1
+no hole gets a second outside by gravity's own law	-	READ	ACROSS-LAW-903, 3
+"then it is all" (board, 939, b) for a hole that opens	falls	deduced	section 0, 1
+"the bulk's own moves reach both first" (board, 939, a)	falls	exact, for moves of both places	section 0, 2
+one leap of the whole in one given way: short by powers of ten	4e27	READ	ACROSS-STRENGTH-903, 6
+a hole small against the bend has e^(room) ways	-	READ; two gaps named there	2401.08775, p. 8, 9, 15
+what two finite ends share is the least surface between them, no far edge	-	READ; assumed factors and positive norm; one family worked	2609.10684, p. 5, 9, 10, 15, 26
+the same at a moment of rest, from the sum over shapes	-	READ; derived there, replicas taken alike	2506.10064, p. 1, 13
+on a plane like ours the two counts agree if the hole doesn't turn	-	READ	2609.24557, p. 1, 19
+sharing is "at most ... a necessary condition for connectivity"	-	READ there (2607.09823, p. 20)	PRINT-873, 2
+2611.01194 (on LITERATURE-738's closed list; opened before I saw that)	-	closed here, not used	-
+a full count leads to n, with two planes and three walls	-	not shown; not found	section 3
+corridor = the state in which both share the whole README; its part in the whole = chance that n is here	-	deduced from M's 833, 860, 740, 126, 859 and the premise above	section 5
+n's plane near before the opening	-	premise, M's 785 (3); 126 and 859 pull against it	section 0, 4
+gravity is quantum	-	premise; no data yet	NUMBERS-910; CHECK-QUANTUM-911

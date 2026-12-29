@@ -1,0 +1,41 @@
+n	part	claim	value (smallest; largest l)	how sure	where	against it, or on what it leans
+1	verdict	(i) no way of fixed size works	not shown	deduced	GROW 5; g15	one way of fixed size meets no law I found; a source is lacking for every way
+2	verdict	(ii) the grown hole works	not shown	deduced	GROW 0, 1, 4	no law against it found; owes a source, a first hole, poles in step, n's plane in ours
+3	verdict	the math does not demand it, so 162 and 163 stand (940)	-	deduced	GROW, answer	falls if both rows above are shown
+4	feed	a hole that glows on two planes stays just full if its stream is 1 + sqrt 3 times as warm as it is, at every size	2.73; feed 3.7 times the glow	exact on the lanes' law and the room	g02; Lean balance	the lanes' law (known), room = shared bits (premise)
+5	feed	glow on one plane only: 1 + sqrt 2	2.41; 1.21 E in, 0.41 N of glow	exact, same	g02, g14; Lean balance_one	-
+6	feed	in all 1.37 E comes in, 0.37 E and 0.73 N bits glow out, at any number of lines	1.366; 0.366; 0.732	exact, same	g02	agrees with SHARE-873 s10, QTWO-939 c07
+7	time	lines a hole bears go as its face, as its weight does; so weight and lines come in evenly in time, watts constant	1e26; 4e21 W	exact, given that crowding is held at one value	g03; Lean lines	crowding 1.4 READ (ONEHOLE-834)
+8	time	the whole growth takes 18/(1 + sqrt 3) S/lanes clocks	0.21 to 0.42 us; 0.22 to 0.43 ms	exact on the lanes' law	g03	SHARE-873 (b') and QTWO-939 have half of it, with all lines there from the start
+9	time	with all lines there from the start a small hole's lines tear	under 0.32 of N (1.37 R^2 of lines), 0.12 (0.69 R^2)	exact on the READ crowding 2.9	g04	ONEHOLE-834's 2.9 is an estimate there
+10	time	1.3 times quicker than the quick write at fixed size, at 3.7 times the watts	1.29; 3.73	exact, same	g03	the record says 2.6 times quicker
+11	time	a slip in weight at the first line does not grow	0.1 of it ends as 5e-11; 1e-9 of E; 1e-7; 1e-6 if lines lag	computed	g09	stream laid out beforehand
+12	first	least hole that holds a line	2.0e-22; 2.4e-20 m, 8e9 J, 1.2e-14; 1.5e-12 of N	exact on the READ count of lines	g05	four Planck weights at any l (computed)
+13	first	against a burst of all E: energy; tightness	2e9; 8e7 times less; 4.4e4; 8.7e3 times tighter	exact, same	g05	agrees with QTWO-939 c07
+14	first	power of the burst, for one clock	1e40; 1e38 W, against 5e44; 9e41 W	computed	g05	-
+15	first	glow off the lines counts there: stream over hole	4.6; 5.4, 740; 6.9 TeV	estimate	g06	40 lanes' worth a plane, from recalled emission numbers
+16	first	unfed it is gone in	3e-17; 5e-13 s	estimate	g06	the same
+17	first	most a leap may cross gives a hole of 7 to 9 least lengths	300 to 550; 14 to 23 J	estimate on READ quanta (ACROSS-STRENGTH-903, 2, 6)	g08	holds no line; gone in some 400 clocks
+18	first	a leap to one line's hole	1e12; 1e14 powers of ten short or more	estimate, same	g08	-
+19	first	a pole weighs next to nothing beside what comes in with it; the hole does not boil it off	1e-12; 8e-15 of it; 320 of the hole's warmths	estimate on the READ weight (WEIGHT-677)	g05	-
+20	first	light can't make such a hole, says one paper (2405.02389)	-	READ in the record (INSTANT-830, 0.6), disputed	-	bears on the fixed way's burst as well
+21	order	a bit's energy at the end: in, stays, over	3.5; 0.14, 2.6; 0.10, 0.9; 0.04 GeV	exact, same	g02	4e4; 9e3 times that at the first line
+22	order	a stream of one warmth overfills a growing hole	half the weight has room for 0.35 of N	exact on the room	g13; Lean hot_first	the like at 384 for four directions: e^2 N against e N (READ)
+23	order	charges of one sign over that stop a mean charge	some 70 at every size; 37 at fixed size	exact but for the running of the charge's strength	g10	37 and "6 at most" READ (CHECK-WRITE-877, 3)
+24	order	next state of a charge on n lines lies 2 pi sqrt n of the hole's warmths up	1.4; 1.2 of the stream's at one line	exact	g07	-
+25	order	no slip in any spin from so many lines on	330; 420 lines, 7e-11; 1.3e-8 of N	estimate	g07	counts one chance a charge
+26	half	a grown hole is full at every size if the glow counts; it leads to n from the first bits on, by the count	-	exact on the room; small states run whole	g12; Lean grown	861; print's rule (PRINT-873, 3) shown for other bulks
+27	half	the fixed hole is full from 0.41 of the write on	0.414	exact, same (READ, CHECK-SHARE-873 k4)	g12; Lean fixed	-
+28	half	if the glow does not count neither is ever full with n's share	0.63 N; 0.29 N	exact on the room (Page's mean)	g14; Lean alone	-
+29	half	QTWO-939, 7, "no corridor before the last bit or two" does not follow from the count; it is a definition (833)	-	deduced	GROW 3	-
+30	half	if the feed stops at 0.1, 0.5, 0.9 of N all is gone after	0.13; 0.37; 0.5 to 0.7 us; ms, 2.7 bits of glow a bit	exact on the lanes' law	g11	lines tear in step
+31	planes	with both planes in one place it goes from the first line on, nothing to hold	-	deduced on READ (NEAR-938, 3)	GROW 4	two skies in one plane, against 684
+32	planes	at a gap of 1.2 R the hole can touch both only from 0.22 N on, midway is the low place from 0.96 N on	0.216; 0.96	exact; READ (SUMS-907, 4)	g14	-
+33	planes	n's plane at the end: the hole's count of lines can't change	-	exact, READ (NEAR-938, 4)	-	-
+34	fixed	one leap	9e25 to 2e26 powers of ten short	READ (ACROSS-STRENGTH-903); estimate	g15	for one given way; blank into all ways open
+35	fixed	list pressed together loose	3e6 E at 1,740 R; 8e4 E at 279 R	computed; READ (SHARE-873, 1)	g15	a law (weight)
+36	fixed	charges first, or all in one clock	4.6e18; 1.8e20 E	exact on the lanes' law	g15	a law
+37	fixed	E blank in one burst, then the quick write: 1.47 E in all, 0.41 N to spare by law 2	no law found against it	deduced; parts READ (CHECK-ONE-798, 2; INSTANT-830, 2; CHECK-EDGE-850, 1)	g15	no source; a burst with all its lines not followed; the E that stays is blank
+38	fixed	the register has that way for the example README	ARRIVALs, WRITEs	READ (WARPTHEOREM)	g16	proved there on MB, with the aim taken as given
+39	words	rows that quote 162 or 163 in their grounds	O3, B3, B3s, B4d, WRITEs, ARRIVALs, ARRIVAL; notes or words: R1, QB, FACE2s, FACE2, SOURCEs, SOURCE	READ as text	g16	the program was not run
+40	words	the way out already changes the hole's size with the README	-	READ (EDGE-850, 2)	-	against 162 as read

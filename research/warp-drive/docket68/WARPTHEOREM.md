@@ -258,9 +258,10 @@ that is never at rest, and time).**
 - **What has the sixteen pairs (906, 908).** One quantum that would run at light's pace in ten flat directions, and
   nothing seen is that. The sixteen are the letters the bulk is written in. The light with three marks isn't the light
   of 823 (`DEFINE16-906.md`, `BULK16-908.md`, `LIGHT3-908.md` and their checks).
-- **The bulk is never at rest (908, 909, 916, 921 to 923, 930).** Your ruling, and now a law, in the words you
-  approved at 930: "By Einstein's law no bulk can lie at rest while anything that weighs fills our flat, even sky"
-  (exact). It asks that his law holds in eight directions, at least on the mean; that our sky is a part of the bulk;
+- **The bulk is never at rest (908, 909, 916, 921 to 923, 930, 946).** Your ruling, and now a law, in the words you
+  approved at 930 and shortened at 946: "By Einstein's law no bulk can lie at rest while anything that weighs fills our
+  sky" (exact for any even sky that isn't round; ours is measured some 400 to 700 times too little round to rest, 942).
+  It asks that his law holds in eight directions, at least on the mean; that our sky is a part of the bulk;
   that the depth fades or ends at a hole's edge; that nothing there weighs less than nought; and a whole that turns
   doesn't count as at rest. Measured beside it: our sky grows in the bulk and gravity's waves run through it. If his
   law holds every single time, which isn't measured, the bulk is many shapes at once. A patch may rest a while. "No

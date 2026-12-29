@@ -60,12 +60,13 @@ inside it takes 8e5 E; no two planes worked.
 | **(a)** shared wide, then squeezed | 3e6 E; 3e39; 5e36 N | 5e9 clocks | 842 | 133, 162, 741 |
 | (a') shared wide, then a pocket | E; 1e48; 2e45 N to fill it slowly | 1e-6 clocks | 741, 162, 432 | black after white |
 | **(b)** shared far off; hole; write | E; 0.47 E in and out | 0.3 to 0.5 μs; ms | **below** | 741, if full *in r* |
-| (b') a hole that grows with the write | 1.37 E in, 0.37 out | 0.1 to 0.2 μs; ms | 740, 738, 833 | 162, 432 |
+| (b') a hole that grows with the write | 1.37 E in, 0.37 out | 0.2 to 0.4 μs; ms *(940)* | 740, 738, 833 | 162, 432 |
 | **(c)** a pair of holes leaps out | 2 E; 1.4e36; 2e33 N | about a clock | 739, 741, 162, 833 | 842, 133; blank |
 - **Is it the same event?** *Loose:* only after. *Pocket:* before, by a hair. *Leap:* the same. *Hole first:* after.
 - **(b) is the one for M's shape:** 133, 162, 163, 432, 738, 833, 842. E there within a clock is a press of 1.8e36;
   2.9e33 N (estimate). *N isn't enough:* the quick write asks 1.41 N (READ, `CHECK-EDGE-850.md`).
-- *New:* (b') is 2.6 times quicker (s10). It is 740 word for word, and starts from nought.
+- *New:* (b') is 1.3 times quicker *(940: its lines come in step with it; all there at once they tear)*. It is 740 word
+  for word, and starts from nought.
 - *(c)* is in print (READ, `LITERATURE-741.md`, B3): a strong pull opens it at full size, fully shared, the likelier the
   more ways there are to share. Not rare from 0.75 E/r on (estimate, s11). Nothing gets through it.
 ## 3. What does the sharing do that weight alone doesn't? (s7, s8)
