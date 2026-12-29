@@ -86,9 +86,8 @@ SECT = {"half0.5": (0.5, -0.25, -0.5), "half0.75": (0.75, -0.1875, -0.75), "half
         "half1.5": (1.5, 0.75, -1.5), "half2": (2.0, 2.0, -2.0), "half3": (3.0, 6.0, -3.0), "ripple": (1.0, 2.0, 0.0),
         "weak0.02": (1.0, 0.02, 0.0), "weak0.01": (1.0, 0.01, 0.0)}
 WORDS = {660: "Yes, our plane is made by this field", 673: "gravity can never be 0, only near zero"}
-ROWS = ("B8 the bulk's law is taken to be Einstein's, the shape of space alone in its plainest form: the Gauss-Bonnet "
-        "coupling is zero",
-        "B5b a smooth wall carrying matter keeps null energy at every point, before quanta (B5'b)")
+ROWS = ("the bulk's law is taken to be Einstein's, the shape of space alone in its plainest form:",     # B8, B5b (967)
+        "keeps null energy at every point, before quanta (B5'b)")
 
 
 # ---------------------------------------------------------------- the structure: Q1 to Q4

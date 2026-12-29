@@ -228,7 +228,8 @@ def p08():
     if m("one_more"):
         five.add("R4")
     return len(b) == 99 and five == {"O1a", "E1u", "E1x", "E2us", "E2u", "M1P2xs", "M1P2x", "FACE2s", "FACE2", "QB",
-                                     "RL"} and giv == {"B3s", "B4ds", "R4", "WRITEs", "ARRIVALs"}
+                                     "RL"} and giv == {"B3s", "B4ds", "R4", "WRITEs", "ARRIVALs",
+                                                    "H2"}     # H2: since item 967
 
 
 # ------------------------------------------------------------------------------------------------ SKY-951
