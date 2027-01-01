@@ -1,0 +1,73 @@
+kind	what or file	value or old text	note or new text	label	source
+num	our Planck length, m	1.6163e-35	from G, hbar, c	measured	k07
+num	l, m	6.67e-10; 1.061e-05	an example; the measured roof at 68 in 100	measured (roof)	SHORTGRAV-1049, 898
+num	l in our Planck lengths	4.127e+25; 6.563e+29		exact	k05
+num	the five-way grain l5, m	5.585e-27; 1.405e-25	(l lP^2)^(1/3), one wide way, we at a top	exact on WORLD LAW	k05
+num	l in five-way grains	1.194e+17; 7.552e+19	the same for all on our wave	exact	k05
+num	bits on a patch one l wide each way	6.143e+50; 1.553e+59	by our least areas	exact	k06
+num	our Planck length in hydrogen radii	3.054e-25	known to 1e-5 (half of the strength of gravity's 2.2e-5)	measured	k07
+num	l in hydrogen radii	12.6; 2.004e+05	at 95 in 100 2.76e+05	measured (roof)	k07
+num	extra pull at 25 um, l at the roof: by energy; force	0.07439; 0.191		computed	k08, k21
+num	extra pull at 50 um: by energy; force	0.02367; 0.06472		computed	k21
+num	rounds at r to one at 2r, r = 0.001 l	3.998	a count, the same at every size	computed	k09
+num	rounds at r to one at 2r, r = 0.1 l	3.854	a count, the same at every size	computed	k09
+num	rounds at r to one at 2r, r = 1 l	3.226	a count, the same at every size	computed	k09
+num	rounds at r to one at 2r, r = 10 l	2.846	a count, the same at every size	computed	k09
+num	rounds at r to one at 2r, r = 100 l	2.829	a count, the same at every size	computed	k09
+num	one look shakes l by, of itself	4.119e-27; 2.59e-31	if gravity is quantum	READ in the record	ELL-QUANTUM-912, 1; k15
+num	unknown plain numbers: shape unknown; shape known but for its size; after one weighing	2; 1; 0		exact	k03
+num	unknown plain numbers on one wide way: at a top; on a slope; on a slope after one weighing	1; 2; 1	the last is how far down the observer sits	exact	k25
+place	1.1	pace 1; gravity 1; own Planck length 1.62e-35 m	bend 6.67e-10; 1.061e-05 m; in own atoms 12.6; 2.004e+05; own reach 6.67e-10; 1.061e-05 m; their balance sees it under 6.67e-10; 1.061e-05 m; in own Planck lengths 4.127e+25; 6.563e+29; in our wave's five-way grains 1.194e+17; 7.552e+19	exact, but the near edge: record	k16, k17; POSITIONS-1031.tsv
+place	2.2	pace 1; gravity 1; own Planck length 1.62e-35 m	bend 6.67e-10; 1.061e-05 m; in own atoms 12.6; 2.004e+05; own reach 6.67e-10; 1.061e-05 m; their balance sees it under 6.67e-10; 1.061e-05 m; in own Planck lengths 4.127e+25; 6.563e+29; in our wave's five-way grains 1.194e+17; 7.552e+19	exact, but the near edge: record	k16, k17; POSITIONS-1031.tsv
+place	2.1	pace 2.26e-06; gravity 5.11e-12; own Planck length 3.65e-41 m	bend 6.67e-10; 1.061e-05 m; in own atoms 8.193; 1.303e+05; own reach 130.6; 2.076e+06 m; their balance sees it under 4.187e-08; 0.0006658 m; in own Planck lengths 1.826e+31; 2.903e+35; in our wave's five-way grains 1.194e+17; 7.552e+19	exact, but the near edge: record	k16, k17; POSITIONS-1031.tsv
+place	2.3	pace 1.93e-22; gravity 3.72e-44; own Planck length 3.12e-57 m	bend 6.67e-10; 1.061e-05 m; in own atoms 12.6; 2.004e+05; own reach 1.793e+34; 2.851e+38 m; their balance sees it under 0.00951; 151.2 m; in own Planck lengths 2.14e+47; 3.403e+51; in our wave's five-way grains 1.194e+17; 7.552e+19	exact, but the near edge: record	k16, k17; POSITIONS-1031.tsv
+place	1.2	pace 1; gravity 1e+15; own Planck length 5.11e-28 m	bend 6.67e-25; 1.061e-20 m; in own atoms 1.26e-14; 2.004e-10; own reach 6.67e-25; 1.061e-20 m; their balance sees it under 6.67e-25; 1.061e-20 m; in own Planck lengths 1305; 2.075e+07; in our wave's five-way grains 119.4; 7.552e+04	exact, but the near edge: record	k16, k17; POSITIONS-1031.tsv
+place	1.3	pace 1; gravity 3.7e-44; own Planck length 3.11e-57 m	bend 1.803e+34; 2.867e+38 m; in own atoms 3.407e+44; 5.417e+48; own reach 1.803e+34; 2.867e+38 m; their balance sees it under 1.803e+34; 2.867e+38 m; in own Planck lengths 5.798e+90; 9.221e+94; in our wave's five-way grains 3.228e+60; 2.041e+63	exact, but the near edge: record	k16, k17; POSITIONS-1031.tsv
+row	OURS	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	G1	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	G3	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	H2txs	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	O3s	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	Z2r	«for every ℓ»	stands	counted	ROWS-998.tsv; k19
+row	B2t	«for every ℓ»	stands	counted	ROWS-998.tsv; k19
+row	B3s	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	B3	«for every ℓ»	on named premises	counted	ROWS-998.tsv; k19
+row	B4d	«for every ℓ»	stands	counted	ROWS-998.tsv; k19
+row	I3s	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	I3	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	E1us	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	E1u	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	E2us	a width set beside ℓ	stands	counted	ROWS-998.tsv; k19
+row	E2u	a width set beside ℓ	stands	counted	ROWS-998.tsv; k19
+row	E1xs	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	E1x	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	E2xs	a width set beside ℓ	stands	counted	ROWS-998.tsv; k19
+row	E2x	a width set beside ℓ	stands	counted	ROWS-998.tsv; k19
+row	FARs	«for every ℓ»	stands	counted	ROWS-998.tsv; k19
+row	GMID	a width set beside ℓ	stands	counted	ROWS-998.tsv; k19
+row	CLOSEs	a width set beside ℓ	on named premises	counted	ROWS-998.tsv; k19
+row	MB	a width set beside ℓ	stands	counted	ROWS-998.tsv; k19
+given	TELLER	A length is told beside something, and it is said whose	a rule of telling, no claim	name	4
+given	PLACE	In own rulers ℓ goes by where one lives	follows from WORLD and LAW	D by 1044's clause; not needed	4
+given	LOOKER	ℓ is always set by who looks	two at one spot find one ℓ, or two; LAW allows the first only	E	4; k12
+print	1412.2040	«dimensionless parameters whose values all observers can agree on, irrespective of what clock, rulers, scales... they use to measure them»	Duff, How fundamental are fundamental constants?	READ (abstract)	arxiv.org/abs/1412.2040
+print	hep-th/0208093	quotes Dirac: «Talking about whether a thing is constant or not does not have any absolute meaning unless that quantity is dimensionless»	Duff, Comment on time-variation of fundamental constants	READ (abstract)	arxiv.org/abs/hep-th/0208093
+print	2405.21008	«no cosmological observer is ever able to separate their measuring apparatus from the system they are measuring, in that sense every measurement is a relative one»	Continuation of Bianchi Spacetimes Through The Big Bang	READ (abstract)	arxiv.org/abs/2405.21008
+print	2103.07384	a symmetry that rescales the unit of the action; what is observable and what is surplus	When scale is surplus	READ (abstract)	arxiv.org/abs/2103.07384
+num	our atom (hydrogen radius) in five-way grains	9.5e+15; 3.8e+14	(Q2) the same unknown as l in grains	exact	k27
+num	942's l beside one named thing, our atom: home; 2.1	12.6; 2.5e+12	(Q2) so one number for all only if it is said whose l	exact	k26
+row	B6	(Q2) names no ℓ and has M's sentence: places of unlike gravity have unlike size	stands	read	ROWS-998.tsv; k28
+row	G1 G3 CLOSEs	(Q2) with H2txs: the law needs the bend, the row has the reach, no like sides asked	on named premises	read	k28
+word	WARPTHEOREM.md	- **Never at rest (930, 946).**	- **Whose ℓ (1063).** "In one bulk ℓ is set by where an observer lives, never by who looks. It is how deep gravity reaches from that place: one ℓ for all who live there, however they move; another place can have another. As a length it is a number only beside something else, and all else is in the bulk, too." - **Never at rest (930, 946).**	proposal (Q2)	register (M's yes); a new line before the second bullet; derived: B6, 942, 991; on WORLD and LAW
+word	ROWS-998.tsv	far narrower than n's ℓ	far narrower than the length over which the bulk bends beside n	proposal (Q2)	register (M's yes); H2txs; also once in ROWS-998.md and WARPTHEOREM.md, twice on the warp map (n&#x27;s)
+word	ROWS-998.tsv	r(H) ≪ ℓ(n) → r(H)·w(H) = 3N ln 2·ħc/(4π)·(1 + O(r(H)/ℓ(n)))	r(H) ≪ b(n) → r(H)·w(H) = 3N ln 2·ħc/(4π)·(1 + O(r(H)/b(n)))	proposal (Q2)	register (M's yes); H2txs, its formal half; the page left it out
+word	SIGNS-998.md	a universe's gravity, depth of reach, Planck length;	a universe's gravity, depth of reach, Planck length; b(u) the length over which the bulk bends beside u's plane, one with ℓ(u) at a top of an even way; where a row sets a hole's width against ℓ, the shorter of the two is meant;	proposal (Q2)	register (M's yes); mends G1, G3, CLOSEs and H2txs at once; nothing moves where sides are alike, for the reach is the shorter one there
+word	WARPTHEOREM.md	- ℓ is set by our plane's tension (B6').	- ℓ is set by our plane's tension (B6'). *[1063: so at a top of an even way; elsewhere the push tells the bend beside us, and ℓ is the reach (996).]*	proposal (Q2)	register (M's yes); else two «ℓ is set by» stand in one text
+word	M-RULINGS-2026-10-03.md	number that was missing isn't the bulk's. It says how large the *observer* is beside the bulk.	number that was missing isn't the bulk's. It says how large the *observer* is beside the bulk. *[Worked: if we sit at a top it is one number with three tellings: ℓ in grains, our atom in grains, ℓ in our atoms; the first has no observer in it. On a slope a second is missing, how far down we sit (`CHECK-ELLOBSERVER-1063.md`).]*	proposal (Q2)	record; in place of the page's note
+word	M-RULINGS-2026-10-03.md	for grains weigh and clocks go otherwise there (1047).	for grains weigh and clocks go otherwise there (1047). *[In own atoms only the grains count; meant as 942 means it ℓ goes by the clocks' pace squared, and row B6 has that.]*	proposal (Q2)	record; 1063 (b)
+word	SCALE-932.md	By its own metre ℓ is alike at every depth of one bulk	By its own metre ℓ is alike at every depth of one bulk (the bend; as 942's reach it goes as 1/x², 1063)	proposal (Q2)	record; the page's own, backed
+word	ANYN-1001.md	for a hole wide beside n's own ℓ, 3/2 of	for a hole wide beside n's own ℓ *[1063: where n leans, small is beside the bulk's bend there, wide beside the near edge of 1047]*, 3/2 of	proposal (Q2)	record; the same two senses
+word	CANNOTS-1057.md	is left is **one number for the whole bulk**.	is left is **one number for the whole bulk**. *[1063: with quanta it is ℓ in grains, the same for all.]*	proposal (Q2)	record; the page's, now in docket68
+word	CANNOTS-1057.md	One number never comes out: how large the whole is. ℓ hangs on that and has to be measured.	One number never comes out: how large the whole is. ℓ hangs on that and has to be measured. *[1063: beside a balance ℓ does come out of counts, if one weighs close enough, at a top of an even way.]*	proposal (Q2)	record; a note and no new words: that page is another hand's
+word	chainmap.html	is one number, the bulk&#x27;s own. How long our own ℓ is has to be measured.</p></div></div>	is one number, the bulk&#x27;s own. How long our own ℓ is has to be measured. It is set by where one lives, never by who looks (1063).</p></div></div>	proposal (Q2)	map; one sentence
+word	bulkmap.html	<b>How long our ℓ is.</b> Only a measurement can tell (942).	<b>How long our ℓ is.</b> Only a measurement can tell (942). It is set by where one lives, never by who looks (1063).	proposal (Q2)	map; one sentence

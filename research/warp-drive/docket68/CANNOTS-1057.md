@@ -12,7 +12,8 @@ left to itself, in free fall. *Class F*: 972's bulks, ds² = (our four + the hid
 gives how many directions there are and the whole shape but for its size: 35 of 36 amounts a spot in eight (in print
 for any number of directions above two; the 35 exact). **(2)** *New to the record: the 36th isn't owed at every spot.* A
 second kind of cannot, «a thing let go can't take another way», sets all sizes beside one another (in print since 1921).
-What is left is **one number for the whole bulk**. **(3)** *The hill falls out, too:* shape and Einstein's law give hill
+What is left is **one number for the whole bulk**. *[1063: with quanta it is ℓ in grains, the same for all.]* **(3)**
+*The hill falls out, too:* shape and Einstein's law give hill
 and stiffness apart, in one reading only, at every value that the fields take somewhere (exact). **(4)** *But not by
 reach.* In class F all 35 are those of bare flat space, whatever the hill. All of it sits in the 36th, so in free fall.
 **(5)** ℓ itself never comes out of answers that are alike at every size (exact). **(6)** The g's own share is small: one
@@ -152,6 +153,7 @@ could be let go. For the hill of four fields in eight I found no print, in three
 **For M, in plain words.** You're right, and we were too narrow. Enough cannots do give geometry. Who can reach whom
 gives the bulk's shape, if time has no loops: proved. How things fall sets all its sizes beside each other. With
 Einstein's law the fields' energy follows; in our simplest bulk all of that comes from falling, none from reach. Two
-things stand against it. One number never comes out: how large the whole is. ℓ hangs on that and has to be measured. And
+things stand against it. One number never comes out: how large the whole is. ℓ hangs on that and has to be measured.
+*[1063: beside a balance ℓ does come out of counts, if one weighs close enough, at a top of an even way.]* And
 nobody can ask those questions inside the bulk; from our plane we see a small part. Your g is one yes or no, with its
 fifteen fellows four; such signs are in five of our ninety-one cannots.

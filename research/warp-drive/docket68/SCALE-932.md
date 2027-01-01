@@ -27,7 +27,8 @@ bulk's pull *(Q2)*.
 1. **With one pull and like walls for all, every universe has the same ℓ** (exact, Lean `one_ell`). For ℓ to differ, the
    walls have to differ (one pull, the board's reading of 641) or the pull has to step (729). *Only the first gives a
    pixel.* By 729's law the narrowest is a ninth of ours, or at the most 1/44,000 (READ, `LAW-729.md`, 4).
-2. **The ruler doesn't run over the map's 81 places.** By its own metre ℓ is alike at every depth of one bulk (exact;
+2. **The ruler doesn't run over the map's 81 places.** By its own metre ℓ is alike at every depth of one bulk *[1063:
+the bend; as 942's reach it goes as 1/x²]* (exact;
    READ, `FELT-912.md`, 4). N sorts arrangements, not depths.
 3. **"Probable" isn't settled:** six counts, four verdicts (section 2).
 4. **"Smallest" has three answers if ℓ is our own plane's reach, and one, the pixel, if it is the longest of the four**
