@@ -9,8 +9,8 @@ SIDES	The two sides of our plane are alike.	5: OURS O3s B3s E1us E1u	yes	gravity
 TURN	What falls in turns round and then stands behind a white face: its watch never stops, nothing stays at the end, the inside is round and goes as one.	5: OURS H2 O1a B3s B3	yes	nothing from outside; two worlds
 END	In the end nothing is left of a hole but magnetic lines that have no ends, and these keep nothing of what fell in.	5: E1us E1u E1xs E1x RL	yes	the end of a small old hole
 THIN	Our plane is thinner than the hole.	4: OURS O3s E1us E1u	yes	how thick our plane is: collisions at higher energy
-LOADED	From its beginning on the hole's edge carries enough magnetic lines along our plane. (A hole that opens where there were none has none, 1005.)	4: OURS O3s E1us E1u	yes	how a hole gets its lines at its beginning: a pole seen, or a pair of mouths born from one spot (1008)
-NPLANE	Position n is there: a plane with a gravity of its own.	3: OURS B1 B7	no	nothing in sight; two worlds
+LOADED	Soon after the hole begins something puts enough magnetic lines on its edge along our plane, and no more than it bears; the light brings none (1005).	4: OURS O3s E1us E1u	yes	how a hole gets its lines at its beginning: a pole seen, or a pair of mouths born from one spot (1008)
+NPLANE	The place where the hole opens again is on a plane with a gravity of its own.	3: OURS B1 B7	no	nothing in sight; two worlds
 WEIGHT	One weight goes to one weight.	3: H2 B3s B3	no	nothing more: energy kept gives it, by the middle too (971)
 EDGE	While a hole is young its edge looks empty to who falls in.	3: FACE2s FACE2 RL	yes	nothing from outside; nearly derived (971)
 MATTER	All that weighs is plain matter, what makes our plane and n's with it; nothing is tied to the bend.	1: OURS	no	a top on how the Higgs's field is tied to the bend
@@ -19,9 +19,9 @@ STATE	The bulk is in its least state, or in a warm one.	1: B7	no	how warm the bu
 QUANT	Gravity is a quantum thing.	1: B7	no	two small weights that come to share
 CUT	The two sides can be counted apart and share nothing at first but what was shared beforehand.	1: I1	no	nothing: how the edge is counted, a choice print makes too
 BLANK	n by itself is the same for every README: it holds nothing of this one beforehand.	1: R5	no	nothing from here; it says that n by itself has no copy
-PAIRS	Position n shares enough with the README's hole beforehand that in the end it has all of the README by itself. In a hole of the README's own size that takes a full pair at the least for each bit that glows out here: some 2e28 for a body.	1: R5	yes	nothing in sight; no sum gives it, two worlds (998)
+PAIRS	Position n shares enough with the README's hole beforehand, and gets what that hole holds when the write is done, so that in the end it has all of the README by itself. In a hole of the README's own size that takes a full pair at the least for each bit that glows out here: some 2e28 for a body.	1: R5	yes	nothing in sight; no sum gives it, two worlds (998)
 TAKER	Whatever README comes: if what is then at n tells it, n's own matter and that light turn into its body.	1: R5	yes	something at n that builds from a list; two worlds (1006)
-GATHER	Something gathers the README's energy within r_h of one point.	1: SOURCEs	yes	a source
+GATHER	Something gathers the README's energy within r_h of one point, and then sends the README itself in there, as light.	1: SOURCEs	yes	a source
 BEND	In and out bends evenly.	0: on second roads only: G1 G3 H2tx O3g Z1q Z1t B3 B4d E4r FARs GMID SETTLE	no	gravity's pull at two distances under 10 µm
 BELL	The bounce's wave is alike both ways, with one bell shape.	0: on second roads only: Z3bs Z3b	no	nothing: a choice
 HIDDEN	No bare end shows outside a face.	0: on second roads only: B4ds ARRIVALs	no	a proof that no bare end shows

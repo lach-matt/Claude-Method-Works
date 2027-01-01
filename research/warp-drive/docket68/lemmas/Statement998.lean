@@ -6,10 +6,11 @@ namespace Statement998
 /-- What is at position n in the end tells README `s` by itself: no other README leaves n alike. -/
 def Tells {State : Type} (atN : Nat → State) (s : Nat) : Prop := ∀ s', atN s = atN s' → s = s'
 
-/-- `gather` GATHER.  `arrival` WORLD, LAW, ROOM.  `hold` LOADED, with SIDES, THIN, HEAVY.  `write` LAW, GLOW, ROOM: as
-    many bits come in as the README has, and at least as many glow out.  `kept` NOLOSS, END: in the end what is here and
-    what is at n together tell it.  `pairs` PAIRS: n has all of it by itself.  `taker` TAKER.
-    Then: a hole with room, held; the glow; all of it out; and where the body can stand, the object stands at n. -/
+/-- `gather` GATHER. `arrival` WORLD, LAW, ROOM. `hold` LOADED, with SIDES, THIN, HEAVY. `write` GATHER: the README is
+    sent in, as many bits as it has; LAW, GLOW, ROOM: at least as many glow out. `kept` NOLOSS, END: in the end what
+    is here and what is at n together tell it. `pairs` PAIRS: n shared enough beforehand and gets what the hole holds,
+    so that it has all of it by itself. `taker` TAKER. Then: a hole with room, held; the glow; all of it out; and
+    where the body can stand, the object stands at n. -/
 theorem the_statement {Obj Ours State : Type} (same : Obj → Obj → Prop) (name : Obj → Nat) (size : Nat → Nat)
     (code : ∀ a b, name a = name b ↔ same a b) (stands : Nat → Prop)
     (gathered : Nat → Prop) (room inn out : Nat → Nat) (held : Nat → Prop) (ours : Nat → Ours) (atN : Nat → State)

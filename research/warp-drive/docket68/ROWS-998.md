@@ -7,43 +7,52 @@ what would settle it. `SIGNS-998.md`: the signs. `STATEMENT-998.md` and `lemmas/
 
 ## 1. In short
 - **Of the 99 rows 61 stand with no premise, 29 on premises with a name, 1 is computed and theorized, 8 are names.**
-  After your yes at 999 it was 4, 33, 0 and 8, and 54
-  leaned on something dropped at 971. None leans any more.
-- **Many tell one law twice** (for a narrow hole and a wide one, for our universe and another). Counted by laws it is 69:
-  40 stand, 21 on named premises, 1 theorized, 7 names. Seven of the 61 stand by numbers, whole or half, and not by a
-  proof: B2t, B4d, B4ds, E3, GMID, SETTLEs, Z2r.
+  After your yes at 999 it was 4, 33, 0 and 8, and 54 leaned on something dropped at 971. None leans any more.
+- **Many tell one law twice** (for a narrow hole and a wide one, for our universe and another). Counted by laws it is
+  69: 40 stand, 21 on named premises, 1 theorized, 7 names. Seven of the 61 stand by numbers, whole or half, and not by
+  a proof: B2t, B4d, B4ds, E3, GMID, SETTLEs, Z2r.
 - **What goes against "61 stand":** they stand because they speak of *any* hole, plane or ray. None of them says README.
   One new row, OURS, says that the README's own hole is such a one, and it has eleven premises. Without it the laws are
   silent on your trip. The trip came no nearer by the count; what it still needs can now be seen in one place.
-- **What it still needs, with no source we know of:** something that gathers the light (GATHER), something that gives the
-  hole its lines (LOADED), enough shared with position n beforehand (PAIRS), and something at n that builds (TAKER).
+- **What it still needs, with no source we know of:** something that gathers the light and sends the README in (GATHER),
+  something that gives the hole its lines (LOADED), enough shared with position n beforehand, and that n gets what the
+  hole holds (PAIRS), and something at n that builds (TAKER).
 ## 2. The statement
 > *README: the list that says what a thing is, told in bits. Its hole: a small hole in space with room for that list.
-> Position n: the place where that hole opens again.*  **Space has more axes than those we walk along. One of them, in
-> and out, is far wider than the README's hole, and empty near it. Light and all we are made of keep to one place on it.
-> Gravity runs along it as one wave, and still reaches far in our sky.** *(The words you said yes to at 999: a premise,
-> named and not derived.)*  **A thing's README is its geometry, written in N bits: which atoms there are, and how each
-> is joined, turned and linked; no amount of any universe is in it. If light worth 1.01 times the lightest hole with
-> room for N bits is gathered evenly along our plane, well within that hole's width (GATHER), it makes a round hole with
-> that room. While magnetic lines hold the hole on our plane (LOADED), the README goes in as light, and at least as many
-> bits glow out on our side. What is in the hole turns round and stands behind a white face at position n; but for that
-> glow, it goes one way. Next to none of it gets out while that face is white. In the end all of it is out: here, in the
-> bulk and at position n together. Where position n and the hole shared enough beforehand for n to have all of it by
-> itself (PAIRS), where the body can stand, and where n's own matter and that light turn into it (TAKER), it stands
-> there as the object: the same geometry, of n's own matter, in n's own lengths.**
+> Position n: the place where that hole opens again.*
+>
+> **Space has more axes than those we walk along. One of them, in and out, is far wider than the README's hole, and
+> empty near it. Light and all we are made of keep to one place on it. Gravity runs along it as one wave, and still
+> reaches far in our sky.** *(The words you said yes to at 999: a premise, named and not derived.)*
+>
+> **A thing's README is its geometry, written in N bits: which atoms there are, and how each is joined, turned and
+> linked; no amount of any universe is in it. If light worth 1.01 times the lightest hole with room for N bits is
+> gathered evenly along our plane, well within that hole's width (GATHER), it makes a round hole with that room, by
+> numbers and before quanta. While magnetic lines hold the hole on our plane (LOADED), the README is sent in as light
+> (GATHER, too: half that weight again), and at least as many bits glow out, nearly all of them on our side. What is in
+> the hole turns round and stands behind a white face at position n; but for its glow, it goes one way. In a quiet sky
+> under 2 in 1,000 of it gets out while that face is white. In the end all of it is out: here, in the bulk and at
+> position n together. Where n shared enough with the hole beforehand and gets what the hole then holds, so that it has
+> all of it by itself (PAIRS), where the body can stand, and where n's own matter and that light turn into it (TAKER),
+> it stands there as the object: the same geometry, of n's own matter, in n's own lengths.**
 
 *Why PAIRS:* in a hole of the README's own size (162), as many bits glow out here as go in. In the end it takes our glow
 and position n together to tell the README, and n by itself could tell none of it. Then nothing at n could make this
-body and not another (exact). Shared pairs mend that: some 2×10²⁸ for a body. You have the sharing come first (689,
-842), and 1010 says what is shared. No sum shows that it is there. Two other ways, both against your 162: a hole with
-2.4 times the room, or one with room for N^(4/3) bits that lets a whole flash out as quickly as it went in, for some two
-million times the energy.
+body and not another (exact). Shared pairs mend that, some 2×10²⁸ for a body, if what the hole holds then comes out at n
+and not here. No row gives that either; so it is in the premise. You have the sharing come first (689, 842), and 1010
+says what is shared. No sum shows that it is there.
+
+*For which READMEs:* from some 1e17 bits on, half a millionth of a gram. Smaller ones no lines can hold (estimate). *No
+row says* that n isn't our own sky, that we choose it, or that the way reaches an n of another gravity.
+
+*Two other ways than pairs,* both against your 162: a hole with 2.4 times the room, or one with room for N^(4/3) bits
+that lets a whole flash out as quickly as it went in, for some two million times the energy.
 ## 3. What a yes would do, and what you should hear first
 1. **The statement** takes the old one's place, the rows take their new words, and the old words stay in the record.
 2. **The bridge, OURS,** comes in as a row of its own, first after the opening.
 3. **Your eight names** read as names that claim nothing (part 5).
-4. **`SOURCEs` stays computed and theorized** by your 538. Your 971 lets nothing underivable in; so whether there is room
-   for this one row is yours to say. We would keep it, counted apart.
+4. **`SOURCEs` stays computed and theorized** by your 538. Your 971 lets nothing underivable in; so whether there is
+   room for this one row is yours to say. We would keep it, counted apart.
 5. **Counts:** the 99 names stay, and both counts are told, 99 rows and 69 laws.
 6. **No row needs the even bend any more.** You never said yes to it, and needn't.
 7. **In five directions nobody has measured Einstein's law at any width.** Rows that say "by Einstein's law" tell that
@@ -54,13 +63,14 @@ million times the energy.
 | your words | what the rows and the statement would say now |
 |---|---|
 | released as one whole (432), and held so (163) | it is held as one whole; it runs out in pieces, which you approved at 965 |
-| n's face is white till the README is out (390, 726) | known law ends that face after some 65 beats; next to none of the README is out by then |
-| the README becomes the object at position 2, exactly | it does where PAIRS and TAKER hold; your 148 is TAKER |
+| n's face is always white (726), and till the README is out (390) | known law ends that face after some 65 beats; next to none of the README is out by then |
+| the README becomes the object at position 2, exactly; and position 2 is a place we pick (432) | it does where PAIRS and TAKER hold; your 148 is TAKER. That we pick the place no row says |
+| one exact energy, and it is the README itself (133, 432); the hole takes the README by itself (70) | a least energy: 1.01 for the hole, half again for the README's light. The first flash has next to none of the README; something has to send it in |
 | exact, no tolerance (145, 146); labels and values both (147) | exact in the README's list, to the last bit. Values are out, by your 438 and 1010. Two bodies with one list can differ in how a join bends within its limits, in kind of nucleus and in motion |
 | one way in every aspect (276) | one way, but for the glow on our side |
 | one object, with both mouths and the throat (162, 726) | in no row; premise TURN has the one inside |
 | the rest energy goes over (785) | no row says so. In one universe what falls in comes back here as glow; what comes out at n weighed there before. *Your 785 and 786 win on the other point: one amount, two readings* |
-| the build uses just E (111, 155) | at most 6.2×10¹⁶ J for 70 kg; the rest is left over |
+| the build uses just E (111, 155) | at most 6.2×10¹⁶ J for 70 kg; the rest is left over, and no row makes it n's growth |
 | the closing starts the build (136, 155, 239) | the arrival has to come first (R5); what starts it isn't said |
 | the bulk is filled with the magnetic field (676) | in no row. Lines are enough to hold the hole. But the filled bulk was a way for a mouth to be born with them (675); without it that leaves poles, or your 1008's pair of mouths |
 | no bulk is ever empty (320) | no bulk with a plane in it is |
@@ -86,8 +96,8 @@ In words for any universe. *S*: the statement uses it. The number: rows that do.
 | TURN | What falls in turns round and then stands behind a white face: its watch never stops, nothing stays at the end, the inside is round and goes as one. | 5 | S |
 | END | In the end nothing is left of a hole but magnetic lines that have no ends, and these keep nothing of what fell in. | 5 | S |
 | THIN | Our plane is thinner than the hole. | 4 | S |
-| LOADED | From its beginning on the hole's edge carries enough magnetic lines along our plane. (A hole that opens where there were none has none, 1005.) | 4 | S |
-| NPLANE | Position n is there: a plane with a gravity of its own. | 3 |  |
+| LOADED | Soon after the hole begins something puts enough magnetic lines on its edge along our plane, and no more than it bears; the light brings none (1005). | 4 | S |
+| NPLANE | The place where the hole opens again is on a plane with a gravity of its own. | 3 |  |
 | WEIGHT | One weight goes to one weight. | 3 |  |
 | EDGE | While a hole is young its edge looks empty to who falls in. | 3 | S |
 | MATTER | All that weighs is plain matter, what makes our plane and n's with it; nothing is tied to the bend. | 1 |  |
@@ -96,9 +106,9 @@ In words for any universe. *S*: the statement uses it. The number: rows that do.
 | QUANT | Gravity is a quantum thing. | 1 |  |
 | CUT | The two sides can be counted apart and share nothing at first but what was shared beforehand. | 1 |  |
 | BLANK | n by itself is the same for every README: it holds nothing of this one beforehand. | 1 |  |
-| PAIRS | Position n shares enough with the README's hole beforehand that in the end it has all of the README by itself. In a hole of the README's own size that takes a full pair at the least for each bit that glows out here: some 2e28 for a body. | 1 | S |
+| PAIRS | Position n shares enough with the README's hole beforehand, and gets what that hole holds when the write is done, so that in the end it has all of the README by itself. In a hole of the README's own size that takes a full pair at the least for each bit that glows out here: some 2e28 for a body. | 1 | S |
 | TAKER | Whatever README comes: if what is then at n tells it, n's own matter and that light turn into its body. | 1 | S |
-| GATHER | Something gathers the README's energy within r_h of one point. | 1 | S |
+| GATHER | Something gathers the README's energy within r_h of one point, and then sends the README itself in there, as light. | 1 | S |
 
 ## 5. Your eight names, old words and new
 | name | as it reads in the register now | as it would read |
@@ -116,7 +126,7 @@ In words for any universe. *S*: the statement uses it. The number: rows that do.
 The premises are told in part 4. OURS is the new row.
 | row | what it says | on |
 |---|---|---|
-| **OURS** | Seen from outside, the hole that the README's light makes is soon the empty round hole of these rows, but for a share under 1e-7. It stays on our plane all through a write: a thin plane of plain matter, alike on both sides. Where it opens white is position n, a plane with a gravity of its own. | WORLD LAW ROOM THERE SIDES THIN MATTER LOADED HEAVY TURN NPLANE |
+| **OURS** | Seen from outside, the hole that a body's README makes by its light has room for it and is, after some 55 beats, as these rows' empty round one, but for a share under 1e-7. It stays on our plane all through a write: a thin plane of plain matter, alike on both sides. Where it opens white is position n, a plane with a gravity of its own. | WORLD LAW ROOM THERE SIDES THIN MATTER LOADED HEAVY TURN NPLANE |
 | **G1** *(one law: G1 G3)* | Of all empty holes at rest on our plane with room for N bits the lightest weighs E(N), which N alone fixes; one with more room weighs more than that. E(N) goes as N^(2/3) where the hole is far narrower than ℓ, and would go as √N in our own four directions alone. | WORLD LAW ROOM THERE |
 | **G3** *(the same law)* | Where it is far narrower than ℓ the README's least hole is as good as round and empty, and N alone fixes its radius, which goes as the cube root of N. In our own four directions alone it would go as the square root. | WORLD LAW ROOM THERE |
 | **H1** | A round hole has room for N bits once its face counts 4N ln 2 least areas: 2π²r³ = 4N ln 2 · l₅³ in five directions, 4πr² = 4N ln 2 · l_P² in our own four. | ROOM |
