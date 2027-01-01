@@ -1,0 +1,39 @@
+key	what	value	unit	how sure	premises	where
+–	what two sides share can't grow by what each side does alone	–		exact (recalled; c03, Lean no_more)	none	page 1, T1
+–	one bit's worth that passes from side to side changes the count by one at the most	–		exact (c04, Lean within)	none	page 1, T1
+–	shared <= k + g: partners that stay here, and the glow on our side	–		exact (c05, Lean three)	CUT (Q2)	page 1, T1
+–	shared <= room of the face	–		exact on ROOM	ROOM	page 1, T2
+–	shared >= k - g, and >= g - k with g the glow's own disorder	–		exact on WHOLE (Lean three)	WHOLE	page 1, T3
+–	told by n's side alone + shared with ours <= room	–		exact on ROOM (c07; READ in the record, ISLANDS-702, 6)	ROOM	page 1, T4
+–	light alone in one state of its own, known or not	0	bits	exact (c01, Lean nought_stays)	none	page 2
+flash_light	loose light of weight E within r, hot, the most it can share at the opening	5.1e-8	N	computed (c10)	LAW WORLD for r and E	page 2
+flash_all	the same, every known kind	1.38e-7	N	computed (c10)	LAW WORLD for r and E	page 2
+flat	bound proved in flat space for E within r; says nothing of a hole (Q2)	1.5	N	exact on that bound (c10)	LAW WORLD for r and E	page 1
+glow_young	glow of a hole of the README's own size in 67 clocks, free waves, every known kind, by rays (wave by wave 267, Q2)	229	bits	estimate, an upper end (c11)	EDGE	page 2
+glow_roomy	glow of the roomier hole in 100 clocks, light, neutrinos, electrons, by rays (wave by wave 42, Q2)	34.5	bits	estimate (c11)	EDGE	page 2
+glow_lines	glow of the one hole along 1.9e9 lines, 8 lanes, both planes, 49 clocks	1.79e11	bits	computed (c11)	EDGE LINES	page 2
+glow_lines_N	the same over N	7.2e-18	N	computed (c11)	EDGE LINES	page 2
+gamma	glow for each bit in, quick write on lines, in on one plane, out on both	1.414	bits a bit	exact on the lanes' law (c08)	EDGE LINES	page 2
+full_known	part of the quick write after which the hole is full of sharing, light in one known state	0.707	write	computed (c08)	EDGE ROOM WHOLE STIR LINES	page 2
+full_pairs	the same, each bit with a partner here	0.414	write	computed (c08)	EDGE ROOM WHOLE STIR LINES	page 2
+partners_peak	the most it shares with the partners alone, at that moment	0.414	N	computed; READ in the record, CHECK-SHARE-873	EDGE ROOM WHOLE STIR LINES	page 2
+partners_end	shared with the partners alone at the quick write's end	0.293	N	computed; READ in the record, CHECK-SHARE-873	EDGE ROOM WHOLE STIR LINES	page 2
+glow_end	shared with the glow at the quick write's end	0.707	N	computed (c08)	EDGE ROOM WHOLE STIR LINES	page 2
+light19	with the partners alone at the end, by light, 1.9 glow for 1	0.05	N	computed (c06's rule)	EDGE ROOM WHOLE STIR	page 2
+full19	full, by light, 1.9 glow for 1, with partners	0.345	write	computed	EDGE ROOM WHOLE STIR	page 2
+full40	full, by light, 4.0 glow for 1, with partners	0.2	write	computed	EDGE ROOM WHOLE STIR	page 2
+known19	full, by light, 1.9 glow for 1, one known state	0.526	write	computed	EDGE ROOM WHOLE STIR	page 2
+known40	full, by light, 4.0 glow for 1, one known state	0.25	write	computed	EDGE ROOM WHOLE STIR	page 2
+alone_x	the most a hole left alone ever shares, known light, free waves, by rays (wave by wave 0.62 at 0.47, Q2)	0.571	N	computed (c09)	EDGE ROOM WHOLE STIR	page 3
+alone_t	when	0.526	of its life	computed (c09); READ in the record	EDGE ROOM WHOLE STIR	page 3
+lines_x	the same along lines	0.667	N	computed (c09)	EDGE ROOM WHOLE STIR LINES	page 3
+lines_t	when	0.237	of its life	computed (c09); READ in the record	EDGE ROOM WHOLE STIR LINES	page 3
+page_x	print's hole in four directions, light and gravity's waves	0.59754	N	READ 1301.4995, p. 1; the same sum gives it (c09)	EDGE ROOM WHOLE STIR	page 3
+page_t	when	0.5381	of its life	READ 1301.4995, p. 1; the same sum gives it (c09)	EDGE ROOM WHOLE STIR	page 3
+grain	disorder of a grain of hot light: the most one grain can share	5.196	bits	exact (c12)	none	page 2
+grains	grains that N bits take	4.81e27	grains	exact (c12)	none	page 2
+spin	N's part if each grain shares its spin only	0.1925	N	exact (c12)	none	page 2
+half_way	left shared if half of it runs out on our side, free waves	0.667	N	computed (c17)	EDGE ROOM WHOLE STIR	page 2
+–	ours and n's planes in one outside: no second side; the row isn't about that hole	0.02	bits	READ in the record, CHECK-WEIGHT-910, 3, A	–	page 3
+–	a hole at rest with two outsides shares its room	1	N	exact (c15 for any levels); READ, WEIGHT-910	ROOM	page 3
+–	that a chosen n shares them beforehand: two worlds	–		exact (c14)	–	page 5

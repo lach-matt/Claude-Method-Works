@@ -32,6 +32,10 @@ own page.
 **Theorem.** On H1 and that step, at the write's end the hole shares exactly N bits with position n. That is the most
 its area allows. It holds for a write of any length and for any stirring.
 
+*[998: that asks that what forms the hole is full of shared pairs, too. Loose light of its weight and size holds 1.4e-7
+N at the most, so for a hole made by a flash N is the ceiling. Stirred, and with one bit of glow for each that comes in,
+it ends with N/2 shared with n's share (Q2). Step 1 stands.]*
+
 *[Item 734 (`ROOM-734.md`): "one for one" is an assumption that light alone doesn't meet. A hole that takes in light
 and gives out every kind of particle needs 1.9 to 4.0 N bits shared, and 17 to 40 N with a body's charges
 (estimate).]*
