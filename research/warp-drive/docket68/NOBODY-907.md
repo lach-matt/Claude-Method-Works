@@ -63,7 +63,7 @@ only to an ℓ of some 2 nm at the best *(Q2)*.
 | **4, done** | the example README on the one hole: 0.4 to 0.9, 0.3 to 0.6 × 10⁻¹⁵ s (`CHECK-NOBODY-907.md`, d1) | minutes | *(Q2)* two empty cells in the map's first table |
 | 5 | walls that borrow or share; then shake them, and a leaning plane | an hour or two | four fifths of the 3,970 |
 | **6, done** | a twist in the bulk's own gravity: not without spin, by the plain law (exact, there, e1) | minutes | *(Q2)* if that holder stays aside (774) |
-| 7 | our plane and n's, with the one hole between them | some hours | whether they cut each other (question 4) |
+| **7, done** | our plane and n's, with the one hole between them | seconds | whole planes cut each other farther out, hole or no hole (`REALIZED-1042.md`, 5) |
 | 8 | a turn that ends in the same place, seen in a mirror | an hour | if the heavy field can hold one hand (742) |
 | **9, done** | data: two pulsars lose just what the waves carry, to 6e-5 (`DATA-907.md`, 2) | – | *(Q2)* a limit for "energy into the depth", now a blank |
 | 10 | lines that drift in a ring: what runs back? | an hour or two | how nearly one way the hand-over is (776) |

@@ -48,7 +48,7 @@ G28 and G24 not yet. One thing waits for M's word: whether a ring of two ways co
 | **G05** | How many lines at the least, and any at all? | our plane's thickness, ℓ, like sides | none under 3.2 to 5.7 nm; else as G01, up to 1e7; 6e4 | LOADED and HEAVY for the write; THIN SIDES | no |
 | **G06** | Do the lines come out at n, and where do they close there? | whether the two insides stay one; M's word on a ring | as G01; one hole for both planes 0.34 to 2.4 billion; 13 to 93 million | the README's way out; RL FACE2s TURN | **in part** |
 | **G07** | Have n's lines a light field of their own? | a law | if they are ours, the hold (3.7 to 8.9) is nought | the one hole's hold | no |
-| **G08** | What rests the two planes so near? Magnetism? | a law with a place of rest | half to two radii, 0.2 to 0.5 µs; ms | question three of the eleven | **in part** |
+| **G08** | What rests the two planes so near? Magnetism? *[1042: not magnetism; only the one hole asks it]* | a law with a place of rest | half to two radii, 0.2 to 0.5 µs; ms | question three of the eleven | **in part** |
 | **G09** | What sends the README's charges in? | a source; M: our device | 7e27 charges, half of each sign; a third of E to 0.94 E | GATHER | no |
 | **G10** | What pays where the signs turn? | energy below nought; lines give none (exact) | 4 E; 3e-5; 1e-3 E at the lines' width | question seven | no |
 | **G11** | Is there any magnetic charge? | one seen | a step is 68.5 electron charges | LOADED's third road, CLOSEs, HEAVY | no |
@@ -88,7 +88,7 @@ G28 and G24 not yet. One thing waits for M's word: whether a ring of two ways co
 | **induction** | G01: the one known way to lines without poles. G28: what conducts without loss keeps the lines through it. G02: what conducts takes its lines along, so the lines of 10 T through a spot 20 to 36; 11 to 19 µm wide are enough, squeezed 4e22; 1.4e19 times and more | give net lines (exact); bring in a conductor that falls, for by M's 386 and 491 no matter goes in (680) |
 | **lines close, and their amount is kept** | G04: what only runs through can be taken off; net lines can't **[L]**. G06: N lines out of n's face have to go back in at a second face there, or end on a pole **[L]**. G17: a hole with net lines never ends whole **[L]** | say who brings them, or what the leftover is |
 | **pull along, push across** | the hold itself (O3s, done). A8: a field pulls on net lines, so a magnet can bear the hole. G08: plane to plane they draw, side by side they push | rest two planes: still lines have no place of rest. G10: no weight below nought. G25 |
-| **diamagnetism** | G08: what shuns lines *can* rest in a hollow of them (recalled): the one sum I'd do next. G14: the bulk would be one turned round, shutting electric lines out (675) | show that the bulk is so |
+| **diamagnetism** | G08: what shuns lines *can* rest in a hollow of them (1042: what shuns lines can, exact; a plane does so only for a light of the bulk, and then the lines have to press from outside both). G14: the bulk would be one turned round, shutting electric lines out (675) | show that the bulk is so |
 | **the cage** | G14, the same. G01: a closed conductor keeps the lines it has | stand the push (against, 2) |
 | **the turning of light** | G13, G24: a way to look. Empty space turns none by known law, so a turn there would be news | reach lines as dense as ours |
 | **the spinning magnet** | nothing: a hole that turns in a field gets electric charge and no lines (1020) | – |

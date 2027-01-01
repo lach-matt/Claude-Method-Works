@@ -17,7 +17,7 @@ shares are told apart, the reading at n.*
 ## 0. What goes against it, first
 1. **No shape goes through on what is shown.** The best, M's own (830), has 87 joints: 60 hold, none clashes, 27 are
    open. They ask for 23 things that nothing known gives, and for two amounts that no data
-   settle yet. *New:* a step waits for all that it
+   settle yet. *[1042: five aren't asked any more, two go with the pairs, sixteen are seven names: `ELEVEN-1042.md`, 3.]* *New:* a step waits for all that it
    needs. So with all 23 and both amounts the END is reached. 20 of them can't be missed; the other three only make an
    amount right.
 2. **"60 hold" says less than it sounds. Only 11 of them rest on an amount that a page has worked.** The other 49: 16

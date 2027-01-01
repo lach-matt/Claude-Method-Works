@@ -1,0 +1,50 @@
+what or id	value or file	how sure or exact old text	where or new text
+Q2	the same count with an onlooker for n	the hole's part is all of N for a lone hole too; where the original stays (136) it is N/2 at the most	CHECK-QUESTIONS-1042.md; c03 c19
+lemma of the piece	0 <= I(s:H|A) + I(s:H|B) <= 2q for any whole, H a piece of q bits	exact	strong subadditivity; r01
+the parts	n's = (N + T(n) - T(rest))/2; ours = (N + T(here) - T(n and hole))/2; the corridor's = N less both	exact (a way of counting); means something only if nothing is lost (Q2)	r02; Lean three_make_one
+row I3s's own count	full pairs, a mere copy as half: the same number as n's part	exact	r02, off by 6e-16
+only while	0 <= corridor's part <= M(t)	exact on ROOM and on CUT's first half	r01 r09; Lean only_while
+n's part with pairs and nothing passed	0	exact	r05
+n's part rises by at most	one bit for each bit that passes to n; stays once nothing passes	exact	r09; Lean comes_only_by_passing, then_it_stays
+README that goes as one, chance b^2 at n	n's part = b^2 N; of pieces the mean	exact	r03
+all of it in the corridor	n and we each tell 0; n with the hole N, we with the hole N	exact (Lean at_both_at_once); courses computed	r18
+a copy is left here	n's part N/2, n tells N	exact	r04
+letter and key	n's part N/2, n tells 0	exact	r04
+own size, N pairs, all to n: n's part while it leaves	1.5 (1 - M/N), whole at M = N/3	computed	r06, run r10 (24 bits, within 0.083)
+own size, no pairs, all to n	at most N/2; n tells 0	computed	r06
+room 2 N, all to n	nought till M = 1.33 N, whole at 0.67 N	computed	r07, run r10
+room 2.41 N with 1.41 of glow here, all to n	nought till M = 1.47 N, whole at 0.80 N	computed	r07
+one hole, both planes drain alike	corridor's part M/N; n's and ours alike; end 0.50, 0.50; told 0, 0	computed	r08, run r11 (within 0.021)
+p pairs at own size	n's part ends at 1/2 + p/2N; n tells p	computed	r17
+y N bits of our glow after the write	n's part ends at 1 - 3y/4, told 1 - 3y/2	computed	r16; the record has 1.5 for a bit (CHECK-CANSHARE-1030)
+room in time	M = M0 (1 - t)^(3/4), t in the leaving	computed	r12
+start; half; whole, own size with pairs	0; 0.42; 0.77 of the leaving	computed	r12
+start; half; whole, room 2 N	0.42; 0.60; 0.77	computed	r12
+start; half; whole, room 2.41 N	0.48; 0.63; 0.77	computed	r07 r12
+the leaving, in writes	1.5 at own size; 3 at 2 N	READ in the record	CANSHARE-1030.md, c10
+out while the face is white	6.1e-7 of N (1.3e28 bits, 65 beats)	computed by RL's formula	r12
+65 beats over the leaving	2e-17 or less	READ (4e18 beats or more, CANON) and computed	r12
+by free waves, own size with pairs	7/6 (1 - M/N), whole at M = N/7	computed	r15
+a plane that runs into the hole: height far off, in r	0.255, 0.470, 0.613, 0.666, 0.654 at 75, 60, 45, 30, 20 degrees off the axis	computed (weightless plane, no lines, one hole held fixed)	r13
+its bend A, in r^2 (height = h + A/rho)	0.005, 0.034, 0.093, 0.164, 0.202; 0 to first order	computed; exact to first order	r13
+whole planes 0.94 r; 1.33 r apart cut each other at, m	7.3e-14, 8.7e-14 (0.667 nm); 4.6e-11, 5.4e-11 (10.607 um)	computed	r14; the record has 8e-14; 5e-11 for 1.2 r (NEAR-938)
+the hole moves that by	4e-6 to 1e-5; 2e-7 to 5e-7 of itself	computed	r14
+A that would double the distance, r^2	2e4 to 4e4; 6e5 to 1e6	computed	r14; Lean always_cut: no A keeps it open
+(W01)	chainmap.html	taken into the one clean set, question four	CHECK-QUESTIONS-1042.tsv
+(W02)	chainmap.html	taken into the one clean set, question four	CHECK-QUESTIONS-1042.tsv
+(W03)	chainmap.html	taken into the one clean set, question four	CHECK-QUESTIONS-1042.tsv
+(W04)	chainmap.html	taken into the one clean set, question four	CHECK-QUESTIONS-1042.tsv
+W05	chainmap.html	The pairs would have to make &ldquo;position n is here&rdquo; all but sure, and that isn&#x27;t shown (873).	That &ldquo;position n is here&rdquo; is all but sure would mean that position n tells all of the README, and nothing left behind tells any (exact, 1042). The theorem takes only the first as given. Known law speaks against it: our side goes on glowing, and the README comes back to us.
+W06	chainmap.html	Two whole planes in one place would cut each other, and with the one hole between them that isn&#x27;t followed yet.	Two whole planes near each other cut each other farther out, and the one hole between them changes next to nothing in that (computed, 1042).
+W07	chainmap.html	a superposition&#x27;s, by your 860. That comes next (<a href="#eleven828">question 4</a>).	a superposition&#x27;s, by your 860. What is left of it is one with question nine (1042, <a href="#eleven828">question 4</a>).
+W08	chainmap.html	<b>Owed:</b> the law by which position n is <a href="#here859">realized here</a>, and only while the corridor exists. That is <a href="#eleven828">question 4</a>, and it comes next.	<b>Given in the theorem:</b> that what the hole holds comes out at position n and not back with us (<a href="#eleven828">question 9</a>). The law by which position n is <a href="#here859">realized here</a>, and only while the corridor exists, has been worked (question 4, 1042).
+W09	chainmap.html	What is owed is that the pairs tied beforehand make the one with position n in it all but sure.	The theorem takes it as given that what the hole holds comes out at position n and not here (1030).
+W10	chainmap.html	How such a state is made is the fourth of <a href="#eleven828">the eleven questions</a>, and it comes next.	How such a state is made is the fourth of <a href="#eleven828">the eleven questions</a>, worked at 1042.
+W11	chainmap.html	So your &ldquo;while the corridor exists&rdquo; comes out by itself: it&#x27;s over when the README witnesses itself at position n (740).	Your &ldquo;while the corridor exists&rdquo; holds for the part that only the hole adds (1042), if the glow isn&#x27;t counted in, as your 861 has it. If nothing of the README is left on our side, that part is over just when position n has all of it, your 740. A README half here and half there, with nothing in the hole, would stay so for good.
+W12	bulkmap.html	<li><b>How position n is realized here,</b> and only while the corridor exists. By your 860 the law is the one that describes a superposition. Working it out comes next.</li>	<li><b>What sends the README to position n, and not back to us.</b> The theorem takes it as given. How it is there, and why only while the corridor exists, has been worked (your 860; 1042). Known law speaks against the sending.</li>
+W13	QUESTIONS-828.md	it isn't followed yet: a sum of ours, some hours.	it wasn't followed; 1042 did it: whole planes cut each other farther out, hole or no hole, and the count of 1042 doesn't ask for whole planes.
+W14	QUESTIONS-828.md	`LINK-943.md`).]* *We have:* two half planes	`LINK-943.md`).]* *[1042 (`REALIZED-1042.md`, `CHECK-QUESTIONS-1042.md`): why only then: what only the hole adds to what either side tells is never more than the hole's room, for any hole and any onlooker, the glow not counted in (861). «All but sure» means that n tells all and nothing left behind tells any; the theorem needs the first, and that is PAIRS and question 9. Their plane where ours is (127) stays question 3.]* *We have:* two half planes
+W15	NOBODY-907.md	| 7 | our plane and n's, with the one hole between them | some hours | whether they cut each other (question 4) |	| **7, done** | our plane and n's, with the one hole between them | seconds | whole planes cut each other farther out, hole or no hole (`REALIZED-1042.md`, 5) |
+(W16)	ROWS-998.tsv	taken back (Q2): NOLOSS can't go, and «the rest is outside» would be lost	I3s stays as it is
+(W17)	ROWS-998.md	taken back (Q2): NOLOSS can't go, and «the rest is outside» would be lost	I3s stays as it is
+(W18)	WARPTHEOREM.md	taken back (Q2): NOLOSS can't go, and «the rest is outside» would be lost	I3s stays as it is

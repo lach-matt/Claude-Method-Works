@@ -1,0 +1,38 @@
+kind	what / file	small l (0.667 nm) / old text	large l (10.607 um) / new text	label	where from
+number	one need, N on each m^3	9.7e70	2.4e58	READ	NEAR-938.md, 1; own sum the same
+number	what lies on a flat plane weighs in depth: lines, still or moving	0	0	exact for plain light; with quanta 0.012 of their energy, 1.5 of it where the W fills space (Q2)	h04; L264; c08; check_keeper_1042.py x10
+number	share of a full mirror's answer, a plane with a light term of length lam	lam k/(2+lam k)	the same	exact; grid	h03
+number	push across; (weight + push along), by weight: electric lines across	-1; 2	the same	exact	h05
+number	the same: magnetic lines along us, even at every depth	-1; 4/3	the same	exact	h05
+number	the same: magnetic lines pressed in along the gap	+1; 2/3	the same	exact	h05
+number	the same: electric lines along us	+1; 4/3	the same	exact	h05
+number	least (weight + push along) for one need of pull	4/3 need	4/3 need	exact	h05; Lean least_unlike
+number	a sky held by lines across, from rest, has shut after, s	6e-15	2e-9	computed	h07; 7e-15; 3e-9 in CHECK-GAP-769.md, 2
+number	the same, held by threads, s	1.2e-14	4.7e-9	computed	h07
+number	the quickest write, s	0.12e-6	0.12e-3	READ	CANSHARE-1030.md, table
+number	the quickest write over that time	1e7	3e4	computed	h07
+number	the filling has to be alike at every speed to, needs	6e-15	9e-10	computed	h07
+number	push that is enough, needs	3e-19	1e-13	READ	MATCH-938.md, 3
+number	all of E as pull keeps them, beats	7e5	9e7	estimate	h09; L019
+number	the same, s	2e-20	6e-17	estimate	h09
+number	an even pull as wide as light goes in the quickest write, E	2e40	3e39	computed	h09
+number	unheld they stay on the hole, beats, from 1.2 r	7100	180000	exact law	h10; to 2.5 r apart
+number	the same from 0.5 r	8900	220000	exact law	h10
+number	flash road: free time, in beats of its own hole	190 to 230	4800 to 5900	exact law	h10
+number	flash road: the README is out in, beats	2.1 to 6.6	the same	READ	WAYOUT-1000.md, 1
+number	gravity within 2.5 r is ours to	6e-8	1e-10	exact	h11, by depth alone
+number	half of our gravity lies off, r	3e7	2e10	exact	h11
+number	n's own lines at b = 1 catch the hole from a fall of, r	0.38	0.38	estimate	h11; hollow 3 pi/5 b^4, CHECK-FARADAY-1038, k02
+number	one fold off they are too weak by	4e8	2e11	estimate	h11
+number	the wedge's lines, E	3e-8 to 8e-8	5e-11 to 1e-10	computed	h13 on NEAR-938.md, 6
+number	rows and premises that ask for near planes	0 of 100; 0 of 15	the same	exact count	h12 on ROWS-998.tsv, PREMISES-998.tsv
+source	Constraints on stable equilibria with fluctuation-induced forces	arXiv 0911.5364		READ, abstract	no rest if all things are of one kind; magnets left out
+source	Brane World Sum Rules	arXiv hep-th/0011225		READ, abstract	pushes and slopes together must vanish
+premise	NEAR	Something keeps our plane, the hole and position n's plane together, within some two of the hole's radii, till our side lets go.		for one road, not in the statement; one name with page B (Q2)	that ours lets go first is in PAIRS' second half
+change	QUESTIONS-828.md	684, but that asks a second kind of light. Either way their sky weighs on ours all the time: under 0.35 of our warmth.]*	684, but that asks a second kind of light. Either way their sky weighs on ours all the time: under 0.35 of our warmth.]* *[1042 (`HOLLOW-1042.md`): magnetic lines can't do it. Those on a plane hardly move it in depth (not at all, for plain light), those of a bulk's light push, and a sky held by any lines has shut after 1.2e-14; 4.7e-9 s. No row of the theorem asks that the planes lie near. For one hole on both planes it is a premise, NEAR. What the trip needs is that the hole and n's plane stay together till all is out: half of question 9, taken as given in PAIRS. The holder for c(n) fell at 971 (L158).]*	record	page, 1 to 4
+change	MAGOPEN-1038.md	(recalled): the one sum I'd do next.	(1042: what shuns lines can, exact; a plane does so only for a light of the bulk, and then the lines have to press from outside both).	record	page, 1
+change	MAGOPEN-1038.md	What rests the two planes so near? Magnetism? | a law with a place of rest |	What rests the two planes so near? Magnetism? *[1042: not magnetism; only the one hole asks it]* | a law with a place of rest |	record	page, 1 to 4
+change	STATEMENT-998.md	one hole that our plane and n's both drain alike, or a	one hole that our plane and n's both drain alike, if something keeps the two so near that long, or a	for M's yes	page, 4
+change	WARPTHEOREM.md	one hole that our plane and n's both drain alike, or a	one hole that our plane and n's both drain alike, if something keeps the two so near that long, or a	for M's yes	page, 4
+change	PREMISES-998.tsv	and none in one hole that both planes drain alike.	and none in one hole that both planes drain alike, if something keeps them near each other that long.	for M's yes	page, 4
+change	WARPTHEOREM.md	and none in one hole that both planes drain alike.	and none in one hole that both planes drain alike, if something keeps them near each other that long.	for M's yes	page, 4

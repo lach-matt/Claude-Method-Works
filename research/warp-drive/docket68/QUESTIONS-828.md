@@ -16,7 +16,8 @@ n. Pairs: ℓ = 0.667 nm, an example and no least (898); the largest ℓ, the bu
 way opens, how the README is read at n.*
 
 **What goes against us, first.** The trip asks for 23 things that nothing known gives, and two amounts that no data
-settle yet. Questions 3, 4 and 5 are one thing, how their plane lies to ours. 7, 8 and 9 are one moment, when it lets go.
+settle yet. *[1042 (`ELEVEN-1042.md`): nothing asks for five of them any more, two go with the pairs, sixteen are seven names,
+most of them givens of the theorem (1044). Questions 1 and 8 are answered; 11's «now» is the arrival, given TAKER.]* Questions 3, 4 and 5 are one thing, how their plane lies to ours. 7, 8 and 9 are one moment, when it lets go.
 ## The questions
 ### 1. What does the sharing do to the way?
 *Where:* before anything else, the two positions come to share as many bits as the README has. *We have:* so many bits
@@ -72,7 +73,7 @@ sum for the field; a measurement for the match. *[938 (`NEAR-938.md`, `STATE-938
 `CHECK-NEAR-938.md`): at the flip nothing has to hold them; while the README runs out something does. For c(n) the match
 can be a law, and the heavy field could hold c(n)'s plane, with a second wave or, if heavy enough, with none
 (`HOLDER-938.md`, two hands): c(n)'s alone, for good, and not as our twin. In one plane nothing has to be held, against
-684, but that asks a second kind of light. Either way their sky weighs on ours all the time: under 0.35 of our warmth.]*
+684, but that asks a second kind of light. Either way their sky weighs on ours all the time: under 0.35 of our warmth.]* *[1042 (`HOLLOW-1042.md`): magnetic lines can't do it. Those on a plane hardly move it in depth (not at all, for plain light), those of a bulk's light push, and a sky held by any lines has shut after 1.2e-14; 4.7e-9 s. No row of the theorem asks that the planes lie near. For one hole on both planes it is a premise, NEAR. What the trip needs is that the hole and n's plane stay together till all is out: half of question 9, taken as given in PAIRS. The holder for c(n) fell at 971 (L158).]*
 *M:* "All gravity is derived from the bulk in whatever strength that universe naturally contains, via the leak in from
 the bulk" (785). "the leak is not what's common" (843).
 ### 4. By what law is position n realized here, beside us, and only while the corridor exists?
@@ -90,10 +91,10 @@ has gone so far bars it; if it only needs the state in which position n is here,
 but sure. *[M, 870: "it is not required for our purposes, but is possible." So the glow bars nothing. What is owed is
 that the sharing makes the state in which position n is here all but sure.]* *[943: one gravity for both skies is what
 lets "here" and "at n" be one superposition that acts as one, for any universe; why only then, it doesn't say
-(`LINK-943.md`).]* *We have:* two half planes can rest farther apart and be drawn together at the corridor
+(`LINK-943.md`).]* *[1042 (`REALIZED-1042.md`, `CHECK-QUESTIONS-1042.md`): why only then: what only the hole adds to what either side tells is never more than the hole's room, for any hole and any onlooker, the glow not counted in (861). «All but sure» means that n tells all and nothing left behind tells any; the theorem needs the first, and that is PAIRS and question 9. Their plane where ours is (127) stays question 3.]* *We have:* two half planes can rest farther apart and be drawn together at the corridor
 (`CHECK-GAP-769.md`, 1), from 8e-15; 2e-12 m at the most (`PULL-775.md`, 5). *Against it:* a tube or a hole reaches only
 the plane that lies next to ours (`OPEN-SHARED-784.md`, 2). Whole planes that are pulled together cut each other. With
-the one hole between them it isn't followed yet: a sum of ours, some hours. *Who:* a sum. *M:* "The second position
+the one hole between them it wasn't followed; 1042 did it: whole planes cut each other farther out, hole or no hole, and the count of 1042 doesn't ask for whole planes. *Who:* a sum. *M:* "The second position
 isn't built far away, it is realized in the same place the position 1 occupies while the corridor exists" (126). "the
 superposition collapses once the README witnesses itself in position n" (740). "The other end of our corridor is
 whatever we chose to entangle to" (693).
