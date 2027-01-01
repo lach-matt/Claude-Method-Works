@@ -1,0 +1,54 @@
+id	claim	value	how sure	stands on	check
+T1	N bits by free light of g kinds, in or out of a room of M bits: e-folds of the face it takes, lead^-1 ln2 N^4/(g M^3) at the least	lead 8/45, in four and in five directions	exact on the law of free light	law of heat's light; the width of a round hole	w01
+T2	the white face's life in a quiet sky, e-folds	ln(124.8 M/g) in five directions; ln(394.3 M/g) in four	known law, round waves; never seen	L013	w02
+T3	bits that get out of a room of M bits before the face ends, at the most	(0.2565 g L)^(1/4) M^(3/4)	exact on T1 and T2	L013	w02
+T4	a body's README from a hole of its own size: part that gets out, light; all kinds	1.92e-07; 5.18e-07	computed	T3	w02
+T5	READMEs that an own-size hole lets out whole, up to bits (by the face as it is then; on any reading)	46; 139	computed	T3	w02
+T6	least room over N^(4/3), no hole with less does it: five; four directions, as light	0.283; 0.282	exact on T1, T2	T3	w02
+T7	the same, same order out as in, each layer by the face as it is then	0.547; 1.09	computed	same pace	w02
+T8	each layer by the face as it is then, at room N^(4/3), five directions: beats each way; e-folds used; face's life	6.55; 14.2; 87.3	computed	same pace	w02
+T9	ray by ray at room N^(4/3), even flow, as light: beats each way	2.06	computed; the shape of a radial flash	same pace	w17
+T10	beats the leaving may take if 6 in 100 turn back at 1.5, 2, 3 radii; five directions	3.58, 5.11, 7.44	computed, round layers	Einstein's law for light that crosses light	w04
+T11	the same, four directions	3.42, 5.14, 7.74	computed, round layers	the same	w04
+T12	room over N^(4/3) for that, five; four directions	0.879, 0.835, 0.807; 1.11, 1.08, 1.25	computed	T9, T10	w04
+T13	energy for it over the README's own E, a body	1.77e+06; 1.88e+06	computed	T12	w04
+T14	the bill at room N^(4/3): radius m	1.21e-14; 3.05e-13	computed	hole smaller than l	w16
+T15	the same: energy J	3.15e+25; 1.25e+24	computed	the same	w16
+N1	narrow here and at n, one arrangement: room at n over room here	1, whatever n's gravity and l	exact	Einstein's law in the bulk	w03
+N2	narrow, another strength there, same energy	(G5 at n / G5)^(1/2)	exact	the same	w03
+N3	wide here and at n, same energy (H2tx done again)	G'/G	exact	Einstein's law	w03
+N4	narrow here, wide at n, same energy	(9 pi/8) r/l_n = 3.53 r/l_n; from r over 0.283 l_n on	exact at both ends; between them not worked	the same	w03
+N5	n's gravity over ours from which an own-size hole would have room N^(4/3) at n, for every N	6.5e+16; 4.11e+19	exact on N4; 0.545 l/l5	one arrangement	w03
+N6	the strongest universe there can be, over ours (845)	1.12e+16; 4.48e+16; 7.08e+18; 2.83e+19	record; shape of 638, a picture	L178, dropped	w03
+N7	N5 over N6, as light in lawful order (times 1.095 to 1.25)	1.59; 7.26 (no bound: 0.4 to 7 by the least room; on one wave no strength helps, 1001)	computed on a picture	N5, N6	w03
+N8	one constant for the bulk: the most narrow-hole strength any walls give, over ours	1 (three alike, no bend inward)	exact in 638's shape	L178, dropped	w03
+N9	longest an own-size hole's way out is open at any n, s; its shortest write 2e-7; 2e-4 s	6.85e-15; 1.72e-13	computed	same pace; N6	w03
+N10	the densest sky at n that a roomy hole bears, kg/m3	8.66e+46; 2.17e+41	estimate	5 in 100 of its weight within 3 radii	w16
+Q1	a round layer's two amounts are its energy and its moment on the far clock, in any number of directions	area dE dv, no more	exact	Einstein's law outside; energy moves the clock	w05
+Q2	its mean distance squared from the middle	(t - t0)^2 + spread^2, spread >= hbar c / 2 dE	exact	chance kept; distance as in print's rule	w05, Lean never_under_the_spread
+Q3	nothing lost and nowhere else to be: every lawful choice turns it, whatever it carries	all of it	exact	two premises	w07, Lean turns
+Q4	a middle with finitely many places only delays; an endless room or a shut-off place holds	-	exact (a proof by hand with Lean never_same_twice); computed	the same	w07
+Q5	there and back from three radii by print's rule, beats; five; four	5.31; 7.39	computed; the rule is a choice (READ gr-qc/0507017, p. 37)	r* nought at the middle	w06
+Q6	print's other waits, beats: a cloud M^2; a cloud M^3	8.41e+18; 2.02e+36	READ 2109.08667 p. 4; 1904.13220 p. 12; estimate	four directions	w15
+Q7	what glows off while it waits so long, part	1.21e-21; 0.000291	estimate	light, neutrinos, gravity	w15
+Q8	a layer that turns by itself and meets a later one within their common face	doesn't get out	exact (round)	Einstein's law for light that crosses light	w08, Lean first_cant_pass
+Q9	the row's film run backward, each layer its own colour, as a rule for all flashes	no lawful sum	exact	chance and overlaps kept	w08, Lean film_isnt_lawful
+Q10	an even soup of light in D directions: width^((D-2)/2) swings as a weight on a spring, on a half line	turns for every rule that keeps energy above nought	exact; runs	even and round	w09
+Q11	part of an even ball still even when it gets to the middle, five; four	0.198; 0.0755	computed	its edge loses push at the speed of sound	w09
+W1	what waits at a face gains, in e-folds of the pull there, for l = 0, 1, 2, 3	1, 1, 1, 1	exact near the face; runs, standing and shrinking	one light cone	w10, w11
+W2.5	quiet sky's debt as light, l = 1, 2, 3, part of it; 5 directions	0.893, 0.0992, 0.00818	computed (print's number for light met to 1 in 400)	L013	w12
+W2.4	quiet sky's debt as light, l = 1, 2, 3, part of it; 4 directions	0.98, 0.0198, 0.000299	computed (print's number for light met to 1 in 400)	L013	w12
+W3	how hard the bumps of a stray push, over its even part, L = 1, 2, 3; five; four directions	1/2, 3/11, 1/6; 1/3, 1/7, 1/13	exact on READ hep-th/9408169, eq. 3.9, p. 9	a face that stays	w13
+W4	far side from a single stray shut later by, e-folds; five; four	1.85; 0.892	computed	the same	w13
+W5	one grain shuts a patch of its own width sooner by, beats	21.4	estimate	the same	w13
+W6	a grain at the face from the start: its gain over an even leaving of 2.08, 6.55 beats, e-folds	2.47; 9.88	computed	record's law	w11
+W7.0.6	a turning face, a = 0.6 of the most: beats it lasts, five; four directions	109; 199	computed	the pull is one all over a turning face	w14
+W7.0.9	a turning face, a = 0.9 of the most: beats it lasts, five; four directions	198; 290	computed	the pull is one all over a turning face	w14
+ROW RL	see CHECK-WAYOUT-1000.md, The eight rows as they should read	L186 no longer used	any hole: stands on named premises; the roomy hole: leans on AS ONE	named there	-
+ROW FACE2s	see CHECK-WAYOUT-1000.md, The eight rows as they should read	L186 no longer used	any hole: stands on named premises; the roomy hole: leans on AS ONE	named there	-
+ROW FACE2	see CHECK-WAYOUT-1000.md, The eight rows as they should read	L186 no longer used	any hole: stands on named premises; the roomy hole: leans on AS ONE	named there	-
+ROW E1xs	see CHECK-WAYOUT-1000.md, The eight rows as they should read	L186 no longer used	any hole: stands on named premises; the roomy hole: leans on AS ONE	named there	-
+ROW E1x	see CHECK-WAYOUT-1000.md, The eight rows as they should read	L186 no longer used	any hole: stands on named premises; the roomy hole: leans on AS ONE	named there	-
+ROW M1P2xs	see CHECK-WAYOUT-1000.md, The eight rows as they should read	L186 no longer used	any hole: stands on named premises; the roomy hole: leans on AS ONE	named there	-
+ROW M1P2x	see CHECK-WAYOUT-1000.md, The eight rows as they should read	L186 no longer used	any hole: stands on named premises; the roomy hole: leans on AS ONE	named there	-
+ROW O1a	see CHECK-WAYOUT-1000.md, The eight rows as they should read	L186 no longer used	any hole: stands on named premises; the roomy hole: leans on AS ONE	named there	-

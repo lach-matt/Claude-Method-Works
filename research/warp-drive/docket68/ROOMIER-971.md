@@ -37,8 +37,9 @@ the hole glows the README out in 4.5 minutes; 3 hours, for one E (735); 109, 163
   (record, 850): 1.6 e-folds a clock if the last layer leaves first (exact, r04). *If the first does, the last and
   broadest can't leave by a face that is nearly gone, by this rule; sent more evenly it takes 6.5 clocks each way and 14
   e-folds (R2).* *For waves that aren't round:* the gain of e a clock is each patch's own and holds for any shape; when
-  what waits closes a black edge is worked for round shells only (READ, 1511.00633). Print has the mended turn "shorter
-  than m log m" (READ, 1512.04566): the same log.
+  what waits closes a black edge is worked for round shells (READ, 1511.00633) and, on a face that stays, for any shape:
+  even weight pushes most (1000; READ, hep-th/9408169). Print has the mended turn "shorter than m log m" (READ,
+  1512.04566): the same log.
 - **The least room** (computed, r04): 2.8e37, 3.2e37, 3.6e37 bits as light, for 1, 1.6, 2.24 e-folds a clock; 7.4e36
   to 9.6e36 with all kinds. That is N^1.318 to N^1.323, and N^1.298 to N^1.302. **4/3 is the least exponent that
   serves every N** (Lean: at 5/4 it fails from N = 16^10 on). *At fixed size* the leaving takes 0.087 N clocks: F's
@@ -105,9 +106,10 @@ the hole glows the README out in 4.5 minutes; 3 hours, for one E (735); 109, 163
   spin of 2e-14 of the most a hole bears (estimate).
 - **But not "as one".** The weight runs from nought to all along the flash. QB's one weight covers none of it.
   *To have the README a hundredth of the inside:* 100 times the room, 21.5 times the energy, a blank first (432).
-- **The order** (deduced). If layers don't pass one another, each keeps the weight inside it, and then *the last in
-  is first out*; first in, first out needs every pair to cross. Either way the leaving is as long as the coming, and
-  what went in late is out before the end. ALONG can't be used: its light was "too weak to change" the inside.
+- **The order** (deduced). If layers don't pass one another, each keeps the weight inside it, and then *the last in is
+  first out*; first in, first out needs every pair to cross. *[1000: both are lawful; the first with a gap g coming back
+  as W − g, not with the same gaps.]* Either way the leaving is as long as the coming, and what went in late is out
+  before the end. ALONG can't be used: its light was "too weak to change" the inside.
 ## 5. What goes against it
 1. **M's words.** 162: "It is and always will be only the size that is needed to hold the object once and at once". This
    hole has 2.9e9 times the room. 770, which settled 90: "light cannot pass through either mouth". 111, of what builds

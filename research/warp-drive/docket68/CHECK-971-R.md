@@ -62,7 +62,8 @@ back;* neither paper settles it.
 - **Not all of it is sure to be shut in:** 0.67 of the energy is the floor for light along our sheet, room for 0.55 of
   the bits (record). There is still room enough, 4.0e37 against 3.6e37 (k12).
 - *Print has a ball of light turn, too,* by a rule put in (1305.4790, READ). Against it: by the one sum for a cloud,
-  this hole with no bulk would be out after 8e18 clocks and not 18 (2109.08667, READ, p. 4).
+  this hole with no bulk would be out after 8e18 clocks and not 18 (2109.08667, READ, p. 4); its edge stays black till
+  then, and no white face comes into it (1000).
 ## 4. What stands
 8/45, 4/45, 40 ln 2/3g; N^(4/3) at every N, and no lower power (Lean has 5/4 only); 9.24/g as an upper end; 87 clocks,
 for round waves; the least rooms; 46 and 84 bits; every size, energy, weight, warmth, watt and megaton; the face's
