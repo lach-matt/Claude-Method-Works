@@ -688,7 +688,8 @@ def c18():
         os.path.join(HERE, "..", "HALF-876.tsv")
     if not (os.path.exists(page) and os.path.exists(tab)):
         return False, "page or table missing"
-    text = open(page, encoding="utf-8").read().rstrip("\n").split("\n")
+    from lightline import unlit  # the line of item 1033 at the head of a page is not counted
+    text = unlit(open(page, encoding="utf-8").read()).rstrip("\n").split("\n")
     wide = [i + 1 for i, x in enumerate(text) if len(x) > (121 if not mu("c18") else 60) and not x.startswith("|")]
     want = "\n".join("\t".join(r) for r in rows()) + "\n"
     same = open(tab, encoding="utf-8").read() == want

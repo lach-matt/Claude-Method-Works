@@ -1,0 +1,56 @@
+kind	what	value	how_sure	source	where	old	new
+lead 1	the count at our place, one wide way: 4.9, 4.5, 4.1	0.041, 0.318, 1.68 reaches; 2.7e-11, 2.1e-10, 1.1e-9 m; 4.3e-7, 3.4e-6, 1.8e-5 m	computed	L02, --numbers			
+lead 1	ends of it	5 - 1.5 sqrt(pi) s/l; 4 + l^2/2s^2	exact	L01			
+lead 1	the count at our place, three walls alike: 7.7, 6.5, 5.3	0.02, 0.17, 0.87 a	computed; the first by the record's close-up sum	L04, --numbers			
+lead 1	ends of it	8 - 3 sqrt(pi) s/a a wall	exact	L04, L07			
+lead 1	directions lost in a power of ten, at 7 and at 6, walls alike	1.8, 1.9: no rest there	computed	L04			
+lead 1	the same, reaches 1, 300, 90,000	0.15: the count rests	computed	L05			
+lead 1	the most the count climbs to, at 1, 3, 6, 10 folds down the depth	5.9, 8.3, 9.6, 9.95; 10 in the end	computed; the end exact	L03			
+lead 1	the climb's end	D + 6 - N, and one for each further way open; 2(D - N) + 2 if D counts all ways	exact (waves that scale alike far off the sheets, even bend)	L06; Lean climb; check k02			
+lead 1	the same with a bend that isn't even, pace (1 + y)^p by light's count, the depth	7 + 3p and not 10	computed (Q2)	check k07			
+lead 1	the same, past one of two walls; past both, at 1,000 a	14.11; 14.06 for 14	computed	L06			
+lead 1	the same, three walls, past one, at 1, 3, 10, 30 a by light's count	7.6, 8.8, 10.5, 11.5; 12 in the limit	computed (Q2)	L09; check k04 by another road			
+lead 1	how far past a wall the count tells our plane from off it	(l/a)^0.7 in pace: 26 to 32 folds	computed on one wall, l/a from the record (Q2)	L10; check k06			
+lead 1	the count of a wave one of the bulk's grains long, our place	6.0 to 5.5	computed, a = 1.7 to 3.5 grains from the record (Q2)	L11; check k08			
+lead 1	four ways come back, by own metre	0.75 l e^(folds/3)	computed	L03			
+lead 1	folds to which that is under 1.7 m, sheet kept stiffly	59.8 (there n's own sky is 1.7 m; the wave alone gives 65.8); 36.8	estimate (Q2)	L11, --numbers			
+lead 1	walls through a place, told by the first fall: on two, past one, past both	1.96, 0.98, 0.01	computed	L07			
+lead 1	where the hill turns its sign, in widths of our plane, the depth alone	11.6 to 15.5; 16.4 to 18.0	exact law, widths from the record	L08, --numbers			
+lead 1	the count at 1e-10 m; at 52 um	4.70, 5.00; 4.02 at the largest l	computed	--numbers			
+lead 1	plateaus at whole numbers for a closed ring of rings	READ	in print	arXiv 1311.3340, p. 14			
+lead 1	counting waves gives the hidden ways' number and our Planck mass; closed rooms	READ	in print; its one sharp step is a conjecture there	arXiv 2406.00095, p. 3, 5, 15, 19			
+lead 1	that a number of ways may hang on the scale	READ	in print	arXiv 1705.05417, p. 3			
+lead 2	D is free energy above balance over kT	READ	exact	F01; arXiv 1703.04722, p. 4; record: SPEC-717, 7			
+lead 2	no step that keeps the heat state raises D	READ	proved in print	F02; arXiv 1512.06117, abstract			
+lead 2	power >= kT x pace of the unfed fall	READ	exact; near reached by quick feeding	F03; arXiv 1703.04722, p. 4, eq. 13			
+lead 2	trials in which D rose, the other state not standing still	18 of 60	computed	F02			
+lead 2	a two-level thing in a sky that cools	0 to 16.7 nats unfed	computed	F02			
+lead 2	body's watts	95 (0.022 W for each gram^(3/4))	estimate	arXiv 1806.11184, p. 16			
+lead 2	what a body's flesh holds	7 kJ a gram, 4.9e8 J	estimate (READ as the cost of building a gram; fat and protein burnt, recalled, give 5 to 9e8 J)	arXiv 1806.11184, p. 16			
+lead 2	a growing bacterium's heat	220 kT for each of 1.6e9 peptide joins in 20 minutes: 1.3e-12 W	READ	arXiv 1209.1179, p. 3			
+lead 2	what it holds	0.3 pg dry (READ), 20 kJ a gram (recalled)	estimate	arXiv 1209.1179, p. 3			
+lead 2	a candle's wax	3.6 mg/s for three in air (READ off a drawing); 43 kJ a gram (recalled): 52 W each	estimate	arXiv 2207.02019, p. 8, fig. 8			
+lead 2	a flame's flicker	10 a second for three candles in a bundle; one alone doesn't flicker in our air	READ (Q2)	arXiv 2207.02019, p. 8; p. 5			
+lead 2	gas through a flame of 1 cm^3	0.013 s	estimate	things()			
+lead 2	air of a body	200 s	estimate of the record	LAW-1031.md			
+lead 2	reserve over the step asked: body, cell, flame in a bundle, candle	200, 4, 0.13, 4e5; the cell by what runs out first (0.1 s) 1e-4	estimate; one number for each reserve and step (Q2)	F04; check k10			
+lead 2	the same count of cores and electrons, fed or not	sugar with air, and its ash	exact (Q2)	F08; check Lean count_isnt_fed			
+lead 2	body at 2.3, x of 5,600 to 9,100	3.0e9 to 7.8e9 W	estimate	--numbers			
+lead 3	one Dirac kind	G = 3 pi/(f2 L^2); G8 = 12 pi^3/(f6 L^6)	exact to lowest order	G03			
+lead 3	weights in sixths: plain, Dirac, a force's field; four, eight	1, 2, -4; 1, 8, 0	exact, from balls; print has the last and doubts it (Q2)	G01; arXiv 1206.5831, p. 3; abstract, p. 23			
+lead 3	our kinds' sum	1; 4; 0; -3; 73	exact counts	G02; record: FIND-968-G, L071			
+lead 3	cut if that were all	0.16, 0.33, 1.39 Planck lengths	exact to lowest order	G05			
+lead 3	our plane's part, cut at its width	7e-34 to 4e-25	estimate	G05			
+lead 3	roof on l if a part f is our plane's	10.607 um/sqrt(1 - f)	exact for one wide way	G06			
+lead 3	the tie of the Higgs field to the bend	under 2.6e15	READ	arXiv 1211.0281, abstract			
+lead 3	light and matter on a plane make a term of their own	READ	in print	arXiv hep-th/0005016, p. 3; hep-ph/0305086, abstract			
+lead 3	energy of empty space over the measured	1.2e125 at 0.16 Planck lengths; 4e62 at 1.1e-20 m	estimate	G07			
+lead 3	bend of a bulk of N plain kinds	3.06 cuts; 0.60 N^(1/6) grains; 22 to 1,400 kinds for 1 to 2 grains	estimate, at the edge of the law	G08, --numbers			
+lead 3	sets of waves in our own room	1.7e31 at the most	estimate, grain under 5.5e-20 m (record)	--numbers			
+lead 3	the cut is a choice; gravity's own weight isn't settled	READ	in print	arXiv 1206.5831, p. 23, 24			
+word	proposal				LAW-1031.md	grains named, and what it asks to have round it, are there	grains named, and what it asks to have round it, are there*; what it lives on has to come as fast as it uses it up, with a colder place for its heat, else it lasts as long as its reserve (1039)*
+word	proposal				LAW-1031.md	three ways to go over its whole width	three ways to go over its whole width*, told by the pull that joins, not by gravity (1039)*
+word	proposal				LAW-1031.md	on it the law is silent.	on it the law is silent. *What is in it is gone in a hundredth of a second; one would have to ask for the lit candle in its air, and that is hot and cold at once: not tried (1039).*
+word	proposal				FRAME-1031.md	*Gravity, alike in all eight by light's count (815, f07):*	*Gravity at our own place, by light's count (815, f07; off a sheet its count climbs first and comes down to four later, 1039):*
+word	proposal				FRAME-1031.md	with thick fields for thin sheets the borders wash out.	with thick fields for thin sheets the borders wash out*, over the length of the wave one looks with (1039)*.
+word	proposal; M's yes first				bulkmap.html	The number is how many directions are open there.	The number is how many directions no sheet shuts there. Waves of gravity would see it differently: the shortest would find all eight anywhere, the longest only our four (computed for this drawing; 1039).

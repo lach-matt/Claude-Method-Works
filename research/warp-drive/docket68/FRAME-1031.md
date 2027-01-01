@@ -33,11 +33,12 @@ side.
 5. **Three conditions are hardly tried** (table in 4): whole charges, warmth, and the strong pull, which nobody tries.
 6. *The near ends past a wall lie 1.2 to 2.4 of the bulk's least lengths off.* Einstein's law can't be trusted there.
 ## 1. The regions as they stand today
-*Gravity, alike in all eight by light's count (815, f07):* by eight directions under 0.46 a, five up to 0.85 ℓ, four
-beyond. *New:* at a bare place e folds down, by its own metre, four take over only from some ℓ × e^(e/3) on (computed).
-*That is gravity's wave, what turns light. Bodies on a laid sheet that nothing holds draw each other with two thirds of
-our gravity or more at any depth (`CHECK-EQNS-807.md`, 3; X1).* *Life:* as many beats as ours (exact, record), at a
-growth e^e times as fast, where n keeps its depth.
+*Gravity at our own place, by light's count (815, f07; off a sheet its count climbs first and comes down to four later,
+1039):* by eight directions under 0.46 a, five up to 0.85 ℓ, four beyond. *New:* at a bare place e folds down, by its
+own metre, four take over only from some ℓ × e^(e/3) on (computed). *That is gravity's wave, what turns light. Bodies on
+a laid sheet that nothing holds draw each other with two thirds of our gravity or more at any depth
+(`CHECK-EQNS-807.md`, 3; X1).* *Life:* as many beats as ours (exact, record), at a growth e^e times as fast, where n
+keeps its depth.
 
 | | held by; places | open directions; own bend, squared | a thing let go at the bare place is off it in | light | matter that could be there | near end; far end |
 |---|---|---|---|---|---|---|
@@ -55,7 +56,8 @@ growth e^e times as fast, where n keeps its depth.
   *WALLS:* three more fields turn and make three walls (638; L178). One field gives 2 regions, two 4, three 6, four 8.
 - *ALIKE:* the walls push alike. If not, there are 16 regions; if each sheet's two sides differ as well, up to 81.
 - *The count by sheets alone* needs no likeness: 4 to 8 open directions, five kinds, at 1, 8, 24, 32 and 16 places.
-- *972:* with thick fields for thin sheets the borders wash out. With n's plane there are 9, with the turned sign 12.
+- *972:* with thick fields for thin sheets the borders wash out*, over the length of the wave one looks with (1039)*.
+  With n's plane there are 9, with the turned sign 12.
 ## 2. What a position is, in a region that isn't ours
 **The meaning taken: a place, and for each direction open there how hard a sheet laid at it pushes, from nought up.**
 Nought everywhere is (a), the bare place. Pushes that leave four directions are (b). So 124's "Both A and B" are two ends
