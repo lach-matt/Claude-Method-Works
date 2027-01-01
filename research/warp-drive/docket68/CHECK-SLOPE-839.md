@@ -25,6 +25,8 @@ is a scale without a jump. Gravity's tests allow all of it; the trip needs sides
    hole's own weight times the mean bend (exact). *But with that count the lines crowd to 12 and more at the edge and
    tear within a clock.* Lines that last a write hold 0.20 at most; any slope asks 0.39 or more, the example 0.95. *Say:*
    **"No count holds it for a write, by the record's law of tearing (estimate). It is off in 1e4; 3e5 of its clocks."**
+   *[1053: said of a slope, where the far side bends up, and there it stands. Sides that both fall off inward are held
+   by some 2e9; 8e7 lines, if no line's end is light (HEAVY).]*
 3. **Missing: the one hole that both planes run into** (828, 834). Any slope pulls it with π² = 9.9 s c² or more (exact),
    the example with 24. The planes, 0.5, 1.0, 1.6 c apart, draw it back with 3.5, 1.9, 0.5 at the most (computed). *So
    M's shape needs a summit of our own, or some new hold.*

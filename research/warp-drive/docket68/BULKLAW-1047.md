@@ -80,7 +80,9 @@ Signs − + … +, one time among the eight; x⁰ = ct; A, B: the eight; a, b: a
   bulk reads, one who moves with U:* weight T_AB U^A U^B. Another reads another number.
 - **Like sides (1053, Q2).** The bulk has several constants, and Λ₅ may differ from side to side. What the hole's hold
   asks is one thing: *the bend beside our plane is the same on both sides,* ⟨K⟩ = 0; by (A3) that is [T_ss] = 0, with Λ₅
-  counted in T. One constant on both sides is one way to it, not the only one.
+  counted in T. One constant on both sides is one way to it, not the only one. *[1053: all the ways are in
+  `SIDES-1053.md`. It has to hold for every width of the hole, in the ruler of one strength; a bare hole asks a like
+  longer term, too.]*
 - **What WORLD leaves open.** That the bulk bends by itself near us isn't in it. With a push on our place and like sides
   it does, for the slope must come from somewhere; with no push near us it needn't (two worlds; BEND is a second road).
 ## 2. What changed against 753

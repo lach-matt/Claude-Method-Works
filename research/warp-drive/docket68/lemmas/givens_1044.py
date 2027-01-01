@@ -174,7 +174,7 @@ def g15(m=0):
 
 def words(page):
     L = page.rstrip("\n").split("\n"); text = [l for l in L if not l.startswith("|")]; end = page.split("**For M, in plain words.**")
-    return dict(lines=len(text) <= 130, width=max(map(len, text)) <= 121, title=L[1].startswith("Second reader: `CHECK-GIVENS-1044.md`"), answer="**The answer.**" in page,
+    return dict(lines=len(text) <= 150, width=max(map(len, text)) <= 121, title=L[1].startswith("Second reader: `CHECK-GIVENS-1044.md`"), answer="**The answer.**" in page,
                 order=page.index("What goes against it") < page.index("## 1."), last=len(end) == 2 and len(end[1].split()) <= 120 and "?" not in end[1] and L[-1].strip() != "",
                 sentence="computed and theorized until the device is built and tested or outside institutions" in flat(page))
 

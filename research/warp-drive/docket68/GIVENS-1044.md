@@ -97,12 +97,15 @@ hep-ph/0008132, eq. 18). In the first seconds it was under 5e-19; 8e-15, if it t
 under 2e-57; 3e-53 now (computed). *And 660's field?* If it is odd across our plane and its law even, or if it comes
 back to one place, ONE is exact; an uneven law parts the sides (**[L]**). That holds in the theorem's world, too. But it
 leans on a field that nobody has seen, and on its law.
-- **ONE is the better given.** It needs our plane's push beside it, for one constant also allows two bends that undo
+- **ONE is the better given.** *[1053: it is the simplest case of a wider one, with many constants: one law, and both
+  sides in one state or in two that it doesn't tell apart (`SIDES-1053.md`, 5)]* It needs our plane's push beside it, for
+  one constant also allows two bends that undo
   each other (**[L]**, `CheckGivens1044.lean`, `and_a_push`). It is smaller: like sides have one constant, and one
   constant still allows a slant. It speaks of a law and not of how the sky began. 660 is a reason for it and isn't
   needed.
 - **How alike must they be? New.** The two ℓ have to agree to 1 part in 7e11 at 0.667 nm (so the record, too), and to 1
-  in 1e11 to 5e11 at 10.607 µm with the fewest lines. It eases as the third power of their number (estimate). The fading
+  in 1e11 to 5e11 at 10.607 µm with the fewest lines. *[1053: for a body's hole; a wide one on its way to its end passes a
+  width, five times a body's, where it is 1 in 7e14]* It eases as the third power of their number (estimate). The fading
   gives 1e40 times better. A measurement sees tenths. *So SIDES can be denied from here, and never shown from here.*
 
 **GLOW and ROOM from HEAT.** If face and outside together never fall, a hole gives off just what its pull says, at every
@@ -175,7 +178,7 @@ worded, one phrase of PAIRS can't be met by a hole that one flash makes."
 ## Words to change (proposals)
 | file | old, standing once | new |
 |---|---|---|
-| `PREMISES-998.tsv` | gravity's pull near and far beside our plane | gravity's pull near and far beside our plane can show them unlike; to show them alike takes one given more, that each side bends evenly |
+| `PREMISES-998.tsv` | gravity's pull near and far beside our plane | gravity's pull near and far beside our plane can show them unlike; to show them alike takes one given more, that each side bends evenly *[1053: settled in one text, `CHECK-SIDES-1053.tsv`]* |
 | `PREMISES-971.md` | sides unlike by a half (ℓ = 5 µm): the same gravity far off, at 52 µm 1.1 in 100 more and not 0.6 (c15) | sides unlike by a half (ℓ = 5 µm): the same gravity far off, at 52 µm 1.1 in 100 more and not 0.6 (c15) *[1044: a hole's hold asks them alike to 1 in some 1e11]* |
 | `CANSHARE-1030.md` | pairs that nothing shows | pairs that nothing shows *[1044: with what brings the README in, for a hole made by a flash begins with next to none]* |
 

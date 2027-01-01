@@ -99,7 +99,7 @@ other. TIGHT's hold asks for sides alike to 1 in 7e11 at 0.667 nm (`CHECK-BEND-8
 - **TIGHT** stands. What would settle it: «gravity found to bend by our law, tail and all, at over 12 nm denies it for a
   body; so does a spread of our plane in knocks under 270 TeV. No desk can show it.» (2, 3) **SIDES** stands; to
   «gravity's pull near and far beside our plane» add «, the near one within two ℓ; it shows only coarse unlikeness»
-  *(V2)* (5). The rest stays. *Words:* the .tsv.
+  *(V2)* (5). *[1053: settled in one text, `CHECK-SIDES-1053.tsv`]* The rest stays. *Words:* the .tsv.
 
 **For M, in plain words.** Yes, others have done it, best of all in Seattle and in Wuhan. Gravity between small plates, a
 twentieth of a millimetre apart, pulls just as Newton said. So nobody has seen a bend, and nothing measured refuses ours.
