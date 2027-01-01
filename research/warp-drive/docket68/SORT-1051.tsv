@@ -1,0 +1,293 @@
+id	name	class (one hand's sorting)	makers
+BH-O01	Holes that feed on a companion and shine in X-rays (X-ray binaries), the class	seen hole	A1 A2
+BH-O02	Cygnus X-1	seen hole	A2
+BH-O03	Quiet holes found by their star's wobble (Gaia), the class	seen hole	A1 A2
+BH-O04	Gaia BH3 and Gaia BH15, the two heavy quiet ones	seen hole	A2
+BH-O05	The nearest known: quiet holes with a white dwarf	seen hole	A1 A2
+BH-O06	A hole alone in space: OGLE-2011-BLG-0462	seen hole	A1
+BH-O07	Holes seen merging by gravitational waves, the class (catalogue GWTC-6.0)	seen hole	A1 A2 A5 F1
+BH-O08	The heaviest merger: GW231123	seen hole	F1 A5
+BH-O09	Holes in the upper mass gap: GW190521 and GW231123	seen hole	F1 A5
+BH-O10	The lightest, in the lower mass gap: GW230529, GW190814, GW250206_212530	seen hole	A1 A3 A4
+BH-O11	The loudest merger, and the test of the area law: GW250114	seen hole	F1
+BH-O12	The first hole whose shape was measured: GW241011	seen hole	F1
+BH-O13	Middle-weight holes: omega Centauri	seen hole	A7 F5
+BH-O14	Middle-weight holes by their light: HLX-1, RZ 2109 and the like	seen hole	A7 F5
+BH-O15	Sagittarius A*, our galaxy's own	seen hole	A2 A6 A7 F1 F5
+BH-O16	M87*, the first one pictured	seen hole	A2 A6 A7 F1 F5
+BH-O17	Heavy holes in the middle of galaxies, the class	seen hole	A2 A6 A7 F1 F5
+BH-O18	The heaviest, weighed by motion or lensing	seen hole	A2 A6 A7 F1 F5
+BH-O19	The heaviest by indirect estimate: TON 618, Phoenix A	seen hole	A2 A6 A7 F1 F5
+BH-O20	The earliest: MoM-BL-z10, GN-z11, UHZ1, and the first quasar beyond redshift 8	seen hole	A2 A6 A7 F1 F5
+BH-O21	The little red dots	seen hole	A2 A6 F5
+BH-O22	Wandering holes, off the middle of a galaxy	seen hole	A7 F1 F5
+BH-O23	Holes thrown out: the runaway at redshift 0.96	seen hole	F1 F5
+BH-C01	Primordial holes: where they could still be all of the dark matter	claimed or looked for	B1 B2 B3 B4
+BH-C02	A merger with a part lighter than the sun: S251112cm	claimed or looked for	B1 A8
+BH-C03	Short lensing flashes toward Andromeda	claimed or looked for	B1
+BH-C04	One hour-long lensing flash toward the Large Magellanic Cloud	claimed or looked for	B1
+BH-C05	Holes in their last seconds: bursts searched for	claimed or looked for	F3
+BH-C06	The 220 PeV neutrino as a hole's last flash (KM3-230213A)	claimed or looked for	F3
+BH-C07	Tiny holes made in colliders (large extra dimensions)	claimed or looked for	D1
+BH-C08	Small five-dimensional holes as dark matter	claimed or looked for	B1 D1 F5
+BH-C09	Holes heavier than 10^12 M_s	claimed or looked for	B3 F5
+BH-C10	GW190521 as an echo out of a wormhole from another universe	claimed or looked for	-
+BH-T01	Still and uncharged (Schwarzschild)	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T02	Charged (Reissner-Nordstrom), electric or magnetic	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T03	Charged to the limit (extremal)	shape with a maker of its own	E1
+BH-T04	Spinning (Kerr)	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T05	Spinning and charged (Kerr-Newman)	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T06	A hole born from a falling star (Oppenheimer-Snyder)	shape with a maker of its own	A2
+BH-T07	A hole that is fed or shrinks (Vaidya)	shape with a maker of its own	F3 F5
+BH-T08	Still, in a growing universe (Schwarzschild-de Sitter)	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T09	The largest hole in a growing universe (Nariai)	shape with a maker of its own	E2
+BH-T10	Still, in a box-like universe (Schwarzschild-anti-de Sitter)	shape with a maker of its own	C1
+BH-T11	Flat-faced (planar black brane)	shape with a maker of its own	G1
+BH-T12	With a saddle-shaped or many-holed face (topological)	shape, no maker found	-
+BH-T13	Charged, with a cosmological constant	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T14	In three dimensions (BTZ)	shape with a maker of its own	C1
+BH-T15	Several holes at rest, or on the move (Majumdar-Papapetrou, Kastor-Traschen)	shape with a maker of its own	E1
+BH-T16	Pulled along (C-metric)	shape with a maker of its own	E1
+BH-T17	In a universe full of matter (McVittie)	shape with a maker of its own	B1
+BH-T18	In a galaxy or halo of dark matter	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T19	In a magnetic field (Ernst, Melvin)	shape with a maker of its own	E1
+BH-T20	With a twist in time (Taub-NUT)	shape, no maker found	-
+BH-T90	Spinning, with a cosmological constant (Kerr-de Sitter, Kerr-anti-de Sitter)	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T91	Spinning, from strings (Sen), and others with an axion and a dilaton	shape, no maker found	-
+BH-T21	Still, in five dimensions (Tangherlini): this record's own hole	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T22	Still, in any dimension D (Tangherlini)	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T23	Charged, in five dimensions	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T24	Charged to the limit, in five dimensions	shape with a maker of its own	F4
+BH-T25	In five dimensions with a cosmological constant	shape with a maker of its own	G1
+BH-T26	Spinning, in higher dimensions (Myers-Perry)	shape with a maker of its own	D1
+BH-T27	Black ring	shape, no maker found	-
+BH-T28	Black Saturn, double rings, crossed rings	shape, no maker found	-
+BH-T29	Black lens, and holes with a bubble beside them	shape, no maker found	-
+BH-T30	Black string and black brane	shape with a maker of its own	F2
+BH-T31	Round near by, four-dimensional far away (squashed)	shape, no maker found	-
+BH-T32	Three charges in five dimensions (strings)	shape, no maker found	-
+BH-T33	On a brane, with a tidal charge	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T34	On a brane, first family (Casadio and others; the record's eq. 17)	shape, no maker found	-
+BH-T35	On a brane, second family (Casadio and others)	shape, no maker found	-
+BH-T36	On a brane, small: a ball in the bulk	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T37	On a brane, large: a pancake	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T38	On a brane, as a string or cigar through the bulk	shape with a maker of its own	F2
+BH-T39	On a brane in a four-dimensional bulk, exact; read also as a quantum BTZ hole	shape, no maker found	-
+BH-T40	Charged to the limit, on a brane	shape with a maker of its own	E1
+BH-T41	With a dilaton (Gibbons-Maeda, Garfinkle-Horowitz-Strominger)	shape with a maker of its own	E1
+BH-T42	With a scalar field, in a box-like universe (Martinez and others)	shape, no maker found	-
+BH-T43	Spinning, with scalar hair	shape with a maker of its own	F5
+BH-T44	That grow a scalar field where curvature is strong	shape, no maker found	-
+BH-T45	With nuclear-type fields (coloured, monopole, Skyrme)	shape, no maker found	-
+BH-T46	Magnetic, with the electroweak field laid bare	shape with a maker of its own	E1
+BH-T47	With quintessence round it (Kiselev)	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T48	With a global monopole or a cloud of strings	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T49	With stiffened electric fields (Born-Infeld)	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T50	With light that scatters light (Euler-Heisenberg)	shape that any maker may leave	A1 A2 B1 C1 D1
+BH-T51	A black hole with a new universe inside (phantom field)	shape, no maker found	-
+BH-T52	Regular, Bardeen's	another inside for the same outside	A1 A2 C1
+BH-T53	Regular, Hayward's	another inside for the same outside	A1 A2 C1
+BH-T54	Regular, Dymnikova's	another inside for the same outside	A1 A2 C1
+BH-T55	Regular, with charge (Ayon-Beato and Garcia)	another inside for the same outside	A1 A2 C1
+BH-T56	Regular, with a flat core	another inside for the same outside	A1 A2 C1
+BH-T57	Smeared out by a least length (noncommutative)	another inside for the same outside	A1 A2 C1
+BH-T58	Regular from gravity alone, in five dimensions and up	another inside for the same outside	A1 A2 C1
+BH-T59	The black bounce (Simpson-Visser)	another inside for the same outside	A1 A2 C1
+BH-T60	The cold one-way surface (Simpson-Visser with a = 2M)	another inside for the same outside	A1 A2 C1
+BH-T61	The black bounce with charge	another inside for the same outside	A1 A2 C1
+BH-T62	The black bounce in five dimensions	another inside for the same outside	A1 A2 C1
+BH-T63	Loop gravity, one minimal surface (Alonso-Bardaji and others)	another inside for the same outside	A1 A2 C1
+BH-T64	Loop gravity, the second covariant one (Zhang and others)	another inside for the same outside	A1 A2 C1
+BH-T65	Loop gravity, the first covariant one (Zhang and others)	another inside for the same outside	A1 A2 C1
+BH-T66	Loop gravity, a falling ball that bounces (Lewandowski and others)	turns or stops half way	H2
+BH-T67	Loop gravity, the whole Kruskal picture (Ashtekar and others)	another inside for the same outside	A1 A2 C1
+BH-T68	Loop gravity, self-dual (Modesto)	another inside for the same outside	A1 A2 C1
+BH-T69	One horizon and a new universe (Peltola and Kunstatter)	another inside for the same outside	A1 A2 C1
+BH-T70	Bent by quantum swings (Kazakov and Solodukhin)	another inside for the same outside	A1 A2 C1
+BH-T71	With a strength of gravity that runs (asymptotic safety)	another inside for the same outside	A1 A2 C1
+BH-T72	Black hole that turns white by a quantum jump; Planck stars	turns or stops half way	H2
+BH-T73	Holes with no event horizon, only a patch that traps for a time	turns or stops half way	H2
+BH-T74	Holes that stop glowing half way (memory burden), and remnants	turns or stops half way	F3
+BH-T75	Two holes said to be joined because they share a state	shape, no maker found	-
+BH-T76	In two dimensions, from strings (CGHS, Witten)	shape with a maker of its own	C1
+BH-T77	In two dimensions, Jackiw-Teitelboim	shape, no maker found	-
+BH-T78	Einstein-Gauss-Bonnet, five dimensions (Boulware-Deser)	shape, no maker found	-
+BH-T79	Lovelock, higher dimensions	shape, no maker found	-
+BH-T80	Gauss-Bonnet brought to four dimensions	shape, no maker found	-
+BH-T81	Horava's gravity (Kehagias and Sfetsos)	shape, no maker found	-
+BH-T82	With a horizon for signals of any speed (aether, Horava)	shape, no maker found	-
+BH-T83	Conformal gravity (Mannheim and Kazanas, Riegert)	shape, no maker found	-
+BH-T84	Gravity with squares of curvature (Lu and others)	shape, no maker found	-
+BH-T85	With a preferred direction (bumblebee)	shape, no maker found	-
+BH-T92	In the other laws: f(R), Horndeski, teleparallel, nonlocal	shape, no maker found	-
+BH-T93	Regular holes and bounces that spin	shape, no maker found	-
+BH-T86	Sound hole: a drain faster than sound (theory)	laboratory	H3
+BH-T87	Sound hole in a cold gas of atoms, built	laboratory	H3
+BH-T88	White hole in flowing water, built	laboratory	H3
+BH-T89	Horizons of light in a glass fibre; whirls in superfluid helium	laboratory	H3
+BH-L01	Gravastar	no hole, looks like one	-
+BH-L02	Boson stars, Proca stars	no hole, looks like one	A9
+BH-L03	Frozen star	no hole, looks like one	-
+BH-L04	Fuzzball	no hole, looks like one	-
+BH-L05	Black shell	no hole, looks like one	-
+BH-L06	Topological star	no hole, looks like one	-
+BH-L07	2-2-hole	no hole, looks like one	-
+BH-L08	Stars held up by the vacuum's own swings	no hole, looks like one	-
+BH-L09	Wormhole that passes for a hole (Damour and Solodukhin)	no hole, looks like one	-
+BH-L10	Two outsides cut and glued (thin-shell wormhole)	no hole, looks like one	-
+BH-L11	Naked singularity: with a scalar field (Janis and others)	no hole, looks like one	-
+BH-L12	Naked singularity: a cloud that stopped (Joshi and others)	no hole, looks like one	-
+BH-L13	Mimic of an extremal hole, with an endless flat tube	no hole, looks like one	-
+WH-A1	WH	claimed or looked for	-
+WH-A2	WH	claimed or looked for	-
+WH-A3	WH	claimed or looked for	-
+WH-A4	WH	claimed or looked for	-
+WH-A5	WH	claimed or looked for	-
+WH-A6	WH	claimed or looked for	-
+WH-A7	WH	claimed or looked for	-
+WH-A8	WH	claimed or looked for	-
+WH-A9	WH	claimed or looked for	-
+WH-A10	WH	claimed or looked for	-
+WH-A11	WH	claimed or looked for	-
+WH-A12	WH	claimed or looked for	-
+WH-L1	WH	laboratory	H3
+WH-L2	WH	laboratory	H3
+WH-L3	WH	laboratory	H3
+WH-L4	WH	laboratory	H3
+WH-L5	WH	laboratory	H3
+WH-L6	WH	laboratory	H3
+WH-T1	WH	always there, no birth	H1
+WH-T2	WH	always there, no birth	H1
+WH-T3	WH	always there, no birth	H1
+WH-T4	WH	always there, no birth	H1
+WH-T5	WH	always there, no birth	H1
+WH-T6	WH	always there, no birth	H1
+WH-T7	WH	always there, no birth	H1
+WH-T8	WH	always there, no birth	H1
+WH-T9	WH	always there, no birth	H1
+WH-T10	WH	always there, no birth	H1
+WH-T11	WH	always there, no birth	H1
+WH-T12	WH	always there, no birth	H1
+WH-T13	WH	always there, no birth	H1
+WH-T14	WH	always there, no birth	H1
+WH-T15	WH	always there, no birth	H1
+WH-T16	WH	always there, no birth	H1
+WH-T17	WH	shape with a maker of its own	B3
+WH-T18	WH	turns or stops half way	H2
+WH-T19	WH	turns or stops half way	H2
+WH-T20	WH	turns or stops half way	H2
+WH-T21	WH	turns or stops half way	H2
+WH-T22	WH	turns or stops half way	H2
+WH-T23	WH	turns or stops half way	H2
+WH-T24	WH	turns or stops half way	H2
+WH-T25	WH	turns or stops half way	H2
+WH-T26	WH	turns or stops half way	H2
+WH-T27	WH	turns or stops half way	H2
+WH-T28	WH	turns or stops half way	H2
+WH-T29	WH	turns or stops half way	H2
+WH-T30	WH	always there, no birth	H1
+WH-T31	WH	always there, no birth	H1
+WH-T32	WH	always there, no birth	H1
+WH-T33	WH	a way of reading a hole	-
+WH-T34	WH	a way of reading a hole	-
+WH-T35	WH	a way of reading a hole	-
+WH-T36	WH	a way of reading a hole	-
+WH-T37	WH	turns or stops half way	H2
+WH-T38	WH	always there, no birth	H1
+WH-T39	WH	turns or stops half way	H2
+WH-T40	WH	shape with a maker of its own	G1
+WH-T41	WH	always there, no birth	H1
+OBS-GW190521	WORM	claimed or looked for	-
+OBS-GW231123	WORM	claimed or looked for	-
+OBS-ECHO	WORM	claimed or looked for	-
+OBS-S2	WORM	claimed or looked for	-
+OBS-LENS	WORM	claimed or looked for	-
+OBS-OGLE	WORM	claimed or looked for	-
+OBS-GRB	WORM	claimed or looked for	-
+OBS-AGN	WORM	claimed or looked for	-
+OBS-SHADOW	WORM	claimed or looked for	-
+OBS-IRON	WORM	claimed or looked for	-
+OBS-LAB	WORM	laboratory	H3
+FLAMM	WORM	always there, no birth	H1
+ER-1935	WORM	always there, no birth	H1
+ER-NULL	WORM	shape with a maker of its own	C1
+ER-CHARGED	WORM	always there, no birth	H1
+ER-MOVING	WORM	always there, no birth	H1
+ER-TWO-ARROWS	WORM	always there, no birth	H1
+GEON	WORM	shape with a maker of its own	E1
+KERR-RING	WORM	always there, no birth	H1
+RING-ZERO	WORM	always there, no birth	H1
+TWO-HOLES	WORM	way through, no maker found	H4
+ELLIS	WORM	way through, no maker found	H4
+ELLIS-MASS	WORM	way through, no maker found	H4
+ELLIS-SPIN	WORM	way through, no maker found	H4
+ELLIS-SPIN-5D	WORM	way through, no maker found	H4
+MULTI-SHEET	WORM	way through, no maker found	H4
+MT-ZERO-TIDE	WORM	way through, no maker found	H4
+MTY-PLATES	WORM	way through, no maker found	H4
+SHELL	WORM	way through, no maker found	H4
+CUBES	WORM	way through, no maker found	H4
+SHELL-LAMBDA	WORM	way through, no maker found	H4
+TEO	WORM	way through, no maker found	H4
+PHANTOM-FLUID	WORM	way through, no maker found	H4
+CHAPLYGIN	WORM	way through, no maker found	H4
+CASIMIR	WORM	way through, no maker found	H4
+SEMICLASSICAL	WORM	way through, no maker found	H4
+LONG-THROAT	WORM	way through, no maker found	H4
+SELF-SUPPORT	WORM	way through, no maker found	H4
+MAGNETIC	WORM	way through, no maker found	H4
+COUPLED	WORM	way through, no maker found	H4
+NULL-DUST	WORM	way through, no maker found	H4
+DIRAC-NUM	WORM	way through, no maker found	H4
+EDM-EXACT	WORM	way through, no maker found	H4
+EDM-COLD	WORM	way through, no maker found	H4
+TRAPPED-GHOST	WORM	way through, no maker found	H4
+T-DUAL	WORM	way through, no maker found	H4
+FLUID	WORM	way through, no maker found	H4
+CONF-SCALAR	WORM	way through, no maker found	H4
+CYLINDER	WORM	way through, no maker found	H4
+HYPERBOLIC	WORM	way through, no maker found	H4
+CHARGED-SHELLS	WORM	way through, no maker found	H4
+ANTIPODES	WORM	way through, no maker found	H4
+INFLATING	WORM	way through, no maker found	H4
+EVOLVING	WORM	way through, no maker found	H4
+DUST	WORM	way through, no maker found	H4
+NUT	WORM	way through, no maker found	H4
+NUT-PHANTOM	WORM	way through, no maker found	H4
+NUT-ADS	WORM	way through, no maker found	H4
+EGB-VACUUM	WORM	way through, no maker found	H4
+EGB-GENERAL	WORM	way through, no maker found	H4
+EGB-SHELLS	WORM	way through, no maker found	H4
+EGB-STRINGS	WORM	way through, no maker found	H4
+DILATON-GB	WORM	way through, no maker found	H4
+R2-VACUUM	WORM	way through, no maker found	H4
+QUADRATIC	WORM	way through, no maker found	H4
+CONFORMAL	WORM	way through, no maker found	H4
+F-OF-R	WORM	way through, no maker found	H4
+TELEPARALLEL	WORM	way through, no maker found	H4
+CARTAN	WORM	way through, no maker found	H4
+HORNDESKI	WORM	way through, no maker found	H4
+BEYOND-HORNDESKI	WORM	way through, no maker found	H4
+MASSIVE	WORM	way through, no maker found	H4
+EFF-QUANTUM	WORM	way through, no maker found	H4
+BRANE-BK	WORM	way through, no maker found	H4
+BRANE-BK-NULL	WORM	way through, no maker found	H4
+SELF-DUAL	WORM	way through, no maker found	H4
+SELF-DUAL-5D	WORM	way through, no maker found	H4
+BB-5D	WORM	way through, no maker found	H4
+BB-5D-NULL	WORM	way through, no maker found	H4
+TF-5D-NULL	WORM	way through, no maker found	H4
+BRANE-SURGERY	WORM	way through, no maker found	H4
+BRANE-DGP	WORM	way through, no maker found	H4
+BRANE-RADION	WORM	way through, no maker found	H4
+BRANE-TOUCH	WORM	way through, no maker found	H4
+KK	WORM	way through, no maker found	H4
+FLUX-STRING	WORM	way through, no maker found	H4
+BOUNCE-SV	WORM	way through, no maker found	H4
+BOUNCE-SV-NULL	WORM	way through, no maker found	H4
+EXTREMAL-FOIL	WORM	way through, no maker found	H4
+FOIL	WORM	way through, no maker found	H4
+DEFECT	WORM	way through, no maker found	H4
+GIDDINGS	WORM	shape with a maker of its own	E1
+BABY	WORM	shape with a maker of its own	B3
+DECOUPLED	WORM	way through, no maker found	H4

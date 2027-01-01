@@ -25,7 +25,9 @@ become fourteen» isn't worth telling. Two short sentences on how the work stand
 3. **THIN and HEAVY are D by the page's own rule, and so is SIDES.** The page gives the second world for THIN itself (a
    thick push with thin matter in it). A pole of 50 TeV is lawful. SIDES follows from ONE, and ONE is two worlds (the
    page's own Lean). *The rule lacked a clause:* C only if what it follows from is C itself.
-4. **NOLOSS is C:** it has the same kind of print for a like case as ROOM (READ abstract, 2006.06872).
+4. **NOLOSS is C:** it has the same kind of print for a like case as ROOM (READ abstract, 2006.06872). *[1051: by
+itself. In that print our side is closed by itself, and there LANDS is false. Beside LANDS the letter is D:
+`CHECK-HOLES-1051.md`, 5.]*
 5. **«Three can go for two»: true and empty.** HEAT counts a hole's face in bits, and the quarter in that count is
    ROOM's (k12). Its proof in print starts from EDGE. The record said it at 971: «one premise in three dresses».
 6. **«Who measures inside a hole can't send word back»** holds before quanta. On NOLOSS a hole that ends here gives all

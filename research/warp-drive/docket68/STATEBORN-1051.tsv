@@ -1,0 +1,71 @@
+part	maker or file	amount	value	label	source
+state	asked by the trip	weight	E = 1.05e19; 4.2e17 J at the least, 1.01 E brought in	record	rows G1 ARRIVALs; EMLINES-1020.md, 1
+state	asked by the trip	room	N; 2.001 N where no pair is asked	record	ROOM PAIRS; CHECK-GIVENS-1044.md, 2
+state	asked by the trip	width	7.0e-18; 1.76e-16 m, or 1.26 times that	record	row G3; EMLINES-1020.md, 1
+state	asked by the trip	place	middle on our plane, at rest to it; nothing asked of where n's plane lies	record	O3s THERE; CHECK-QUESTIONS-1042.md
+state	asked by the trip	lines across the edge	43,000 to 2.3e9; 8,600 to 9.1e7, net or running through, till the README is in	record	LOADED; EMLINES-1020.md, 1; CHECK-FARADAY-1038.md
+state	asked by the trip	pairs with n	N, with the hole or with what brings the README in	record	PAIRS; CHECK-GIVENS-1044.md, 1
+state	asked by the trip	ties with us	none asked; each takes the place of one bit	exact	row I1; Lean full_tells_nought
+state	asked by the trip	how full	not full (EDGE, while a hole is young), or full of n's pairs alone	record	EDGE; FACE2s RL
+state	asked by the trip	spin	slow or none	record	SETTLEs H2
+state	(a) one flash, README borne by n's halves	bill	1.34 E	record	CHECK-GIVENS-1044.md, 1; s07
+state	(a) one flash, README borne by n's halves	net lines	none	exact	CHECK-CHARGES-1005.md; s14
+state	(a) one flash, README borne by n's halves	pairs with the hole at first	8.3e20 for light, 5.9e-8 N; 1.6e-7 N for all known kinds	computed	s02
+state	(a) one flash, README borne by n's halves	README told by hole and n together	all of it at 38 bits in a hole of 40, 0.93 at 40 in 40; hole, n, glow alone: nought	run	s21
+state	(a) one flash, README borne by n's halves	full	no	exact	s02
+state	(a') one flash, room 2 N	bill	1.87 E	record	CANSHARE-1030.md, 3; s07
+state	(a') one flash, room 2 N	pairs	none asked	exact	s06
+state	(a') one flash, room 2 N	net lines	none	exact	s14
+state	(b) grown by halves along lanes	pairs for one bit of room	(3+x)/(2(1+x)) to x = 3, then 2x/(x^2-1); 0.976, 0.833, 0.75 at 1.1, 2, 3	exact on the lanes' law	s03; whole states s04
+state	(b) grown by halves along lanes	pairs sent for one bit of room	10.5, 1.33, 0.75	exact on the lanes' law	s03
+state	(b) grown by halves along lanes	room that N of README asks	1.024, 1.2, 1.333 N	exact on the ledger	s05
+state	(b) grown by halves along lanes	bill	6.19, 1.82, 1.67 E; 1.65 at best, x = 3.96	computed	s07
+state	(b) grown by halves along lanes	time beside the write	14.6, 1.2, 0.5 times	computed	--table
+state	(b) grown by halves along lanes	free waves	0.975, 0.711, 0.450 at 1.1, 2, 3	computed	s03
+state	(b) grown by halves along lanes	seed	8e9 J in 2.0e-22; 2.4e-20 m for one line	record	GROW-940.md, 1
+state	(b') grown by the README itself	bill; room	1.363 E; 1.333 N	record, the same here	CANSHARE-1030.md, 3; s07
+state	(b') grown by the README itself	pairs	none asked	record	CANSHARE-1030.md, 3
+state	(c) two ends torn out of a field	pairs between the ends	all the room of one end	READ	1306.0533, p. 9, 10, 40; gr-qc/9306023, p. 11 (rate times e^S)
+state	(c) two ends torn out of a field	lines	as many as run through; the slice is a wormhole with a trapped magnetic flux	READ	gr-qc/9306023, p. 7
+state	(c) two ends torn out of a field	bill	2.33 E	computed	s07
+state	(c) two ends torn out of a field	field of its own lines	2.9e23 to 1.5e28; 9.1e19 to 9.7e23 T	computed	s12
+state	(c) two ends torn out of a field	apart at birth	0.51 m to 1.8e-10 m; 320 m to 2.9e-6 m, by our sky's rulers	computed	s12
+state	(c) two ends torn out of a field	near light's pace after	8.6e-10 to 3e-19 s; 5.4e-7 to 4.8e-15 s	computed	s12
+state	(c) two ends torn out of a field	warmth over the pull's	3.7e16 to 1.3e7; 9e17 to 8e9 times	computed	s12
+state	(c) two ends torn out of a field	exponent of the odds	-2.7e44 to -9.4e34; -6.8e45 to -6.1e37	estimate, print's law	s12; gr-qc/9306023, (2.16)
+state	(c) two ends torn out of a field	the same as one rule	(0.75 E/(F r) - 1) N ln 2	exact on that law	s19
+state	(c) two ends torn out of a field	white face	none before the birth	READ	1306.0533, p. 35
+state	(c) two ends torn out of a field	crossing	not traversable	READ	1306.0533, p. 14
+state	(c) two ends torn out of a field	in more directions	not been found yet	READ	hep-th/0410279, p. 1
+state	(c) two ends torn out of a field	poles in a rolled-up fifth direction	in print	READ abstract	hep-th/9507143; hep-th/9312172
+state	(c) two ends torn out of a field	one way through in one sky, five directions	not without a break or a piece left over	READ; own count	gr-qc/9406053, p. 15, 16; LITERATURE-741.md
+state	(d) a long hole that parts in two	pairs between the halves	what half the long hole had room for, less half a nat, if stirred: 0.86 of a round half's room at the most	exact for a random whole	READ gr-qc/9305007, p. 1; s08
+state	(d) a long hole that parts in two	the same while it stirs	0.24, 0.40, 0.57, 0.68, 0.79, 0.89, 0.95 after meeting 1 to 7 others	run	--table, s09
+state	(d) a long hole that parts in two	a parent full of other ties	halves share under 0.05	run	s09
+state	(d) a long hole that parts in two	least length	for two swells 14.3 of its own radii, 8.2 r of each half (2007.08441, abstract; s22); from 10.6 on two halves have more face, which only allows it	exact for an even string	s10
+state	(d) a long hole that parts in two	stirring	128 of its own radii	estimate	s11; READ 0808.2096, abstract
+state	(d) a long hole that parts in two	evenness	1 in 5e4	estimate	s11; READ 1003.3636, p. 3, (1.5)
+state	(d) a long hole that parts in two	parting in print	116 of its own radii	record	EMLINES-1020.md, 3; 1006.5960, p. 4
+state	(d) a long hole that parts in two	pace apart	0.07 of light's each at 10 r	computed	s13
+state	(d) a long hole that parts in two	field at the parting	4e23 to 1.3e24; 1.4e20 to 4e20 T, 5 to 12 beats	record	EMLINES-1020.md, 3
+state	(d) a long hole that parts in two	last instant	a bare point; no law	READ	2606.24642, p. 3, 7
+state	(e) two skies that were one	pairs in the hot sky	3e9 in a body's room; N in a ball of 14 km radius	record	BIRTH-730.md, 4
+state	(e) two skies that were one	net lines	k - 1 over k last places	exact, record	CHECK-CHARGES-1005.md
+state	(f) a hole of the bulk met by our plane	net lines	none	exact	CHECK-CHARGES-1005.md (iii)
+state	(f) a hole of the bulk met by our plane	caught if slower than	73; 3 km/s, relative to our plane, at the most lines	estimate	s13
+state	(g) an old hole	begins with	1.5 N along lanes, 1.75 N by free waves	exact on the glow's law	s16, s20
+state	(g) an old hole	ties	all its room, with its own glow	exact	s16; 1306.0533, p. 40
+state	(g) an old hole	time	104; 2,610 s by free waves, all known kinds	computed	s20
+state	(g) an old hole	pairs kept if the glow is fed to a second hole	0.793 N at room N, x = 2.41; all at 1.333 N, x = 3	exact on the lanes' law	s18
+state	(g) an old hole	energy from outside in print	0.546 of the first weight	READ	2611.01194, p. 4
+state	(h) two holes grown from a seed by halves of the same pairs	pairs between them	1 - 2/(x^2-1) to x = 3, then 2x/(x^2-1): 0.75 at best; free waves 0.845 at 1.76	exact on the glow's law	s17
+state	(h) two holes grown from a seed by halves of the same pairs	each end	1.125 E	computed	s17
+state	one end here, one at n in another sky	net lines at either end	none; a ring one count	exact	s14; CHECK-CHARGES-1005.md
+state	one end here, one at n in another sky	parted between the planes: hold against pull	3e-8; 5e-11 E against 5e-3 E at 10 r	estimate	s13
+state	one end here, one at n in another sky	planes apart at least	322; 2,714 r	estimate	s13
+state	room of two ends and of one	least weight for room and pairs of 2 N	one hole 1.59 E, two ends 2 E	exact	s15; Lean two_ends_ask_the_same_room
+law	new way through	what is proved	Theorem 3: causally compact, generic, null rays focused on the mean: no change of space, dimension 3 and up	READ	gr-qc/9406053, p. 14, 22, 36
+law	horizons	do not split in a strongly predictable spacetime	–	READ	2606.24642, p. 3
+count	TWOENDS	names in the statement	15: GATHER LOADED PAIRS out, TWOENDS SENT LANDS in	exact	Lean counts
+words	ROWS-998.tsv	the hole that one flash of gamma rays makes for a body's README has room for it and is, after some 55 beats, as these rows' empty round one, but for a share under 1e-7.	a body's README's hole, made by one flash of gamma rays or in any other way that leaves it at rest on our plane, without spin, has room for it and is, once it has come to rest (after a flash some 55 beats), as these rows' empty round one, but for a share under 1e-7.	proposal, waits for M	SETTLEs for any maker; ARRIVALs for the flash
+words	WARPTHEOREM.md	the hole that one flash of gamma rays makes for a body's README has room for it and is, after some 55 beats, as these rows' empty round one, but for a share under 1e-7.	a body's README's hole, made by one flash of gamma rays or in any other way that leaves it at rest on our plane, without spin, has room for it and is, once it has come to rest (after a flash some 55 beats), as these rows' empty round one, but for a share under 1e-7.	proposal, waits for M	SETTLEs for any maker; ARRIVALs for the flash

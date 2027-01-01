@@ -86,7 +86,8 @@ them stay. *1008's pair is the price. For the rows both mouths lie in our sky, a
   1006.5960, abstract), after some 116 of its own radii (p. 4); "If quantum gravity resolves these singularities, a
   series of spherical black holes will emerge" (p. 4). A second group finds the same "pinch off of the horizon in finite
   asymptotic time", and no common beat in it (READ 2210.13501, abstract), so the 116 is one run's. With the next term of
-  gravity's law the sum itself breaks down near the end (READ 2610.13612, abstract). Thin rings in open space, too: "the
+  gravity's law the sum itself breaks down near the end (READ 2610.13612, abstract). Thin rings in open space, too
+  *[1051: but a ring's beads keep no lines, for as many run in as out; only a piece with an end keeps them]*: "the
   end point should be the pinch-off of the ring" (READ 1512.04532, p. 4). *None had a field or a plane. Ours weigh so
   little that they can't matter until the neck is as thin as our plane is thick (deduced).*
 - **New: a long hole in a field along it drinks lines** through its sides, 2πr₀b₀ a beat, for ever (exact, e12; r₀ its

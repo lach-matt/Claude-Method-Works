@@ -62,7 +62,8 @@ hole's mass.
 is scattered in thick gas, the others weigh up to a hundred times less than was said. Or they are giant stars with no
 hole yet. A paper of 23 December finds one of 1.8 billion.
 
-**Not observed:** a white hole; a bridge; an inner horizon; a hole's glow in the sky; a primordial hole; a hole in five
+By maker: `MAKERS-1051.md`. Only holes that meet have been heard at work. **Not observed:** a white hole; a bridge; an
+inner horizon; a hole's glow in the sky; a primordial hole; a hole in five
 dimensions; an echo after a merger. (Horizons for sound, water waves and light have been built, a white one among them,
 and their glow measured: T87 to T89.) Claims that didn't hold or don't stand alone:
 
