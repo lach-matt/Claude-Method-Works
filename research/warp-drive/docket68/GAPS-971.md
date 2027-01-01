@@ -28,7 +28,7 @@ choice, dropped by the board under M's rule of 971; M's own 23 don't have it amo
 | **The energy at position n.** However a hole ends, it has given out just what it weighed and what fell in since | seven rows no longer need position n's white face to last, if they say "in the end" (E2us, E2u, E2xs, E2x, E3, CLOSEs, CLOSE) | `CHECK-971-DE.md`, 2.2 |
 | **Null energy along a whole ray,** before quanta, for the matter, the light and the one plain field we know, tied to the bend or not | Z3a's line; better than "at every point", which can't be had | `CHECK-971-AC.md`, 8 |
 | **Equal weight at both ends** needs no count of bits | the clash between "all comes out at n" and "nothing is lost on our side" is gone: the second goes | `CHECK-971-T.md`, 1.2 |
-| **A hole's glow** follows from heat's second law, wave by wave | one premise in three dresses: the empty edge, the glow, heat's law | `CHECK-971-T.md`, 4 |
+| **A hole's glow** follows from heat's second law, wave by wave | one premise in three dresses: the empty edge, the glow, heat's law *[1044: so no given falls by trading GLOW and ROOM for heat's law]* | `CHECK-971-T.md`, 4 |
 | **A hole that has slowly taken in N bits weighs E(N) at the least** | half of rows G1 and G3 | `CHECK-971-AC.md`, 1 |
 | **A light of the count needs the neutrino's other hand:** the light itself gives the premise | L042 is solid | `PREMISES-971.md`, 1 |
 | *Nearly:* a hole's edge looks empty, for a young hole, out of our own growing sky | open only at the bulk's least length | `CHECK-971-T.md`, 4 |

@@ -1,0 +1,164 @@
+given	part	kind	source	quote	what it says	against
+WORLD	claim	A	this page, 1		gravity reaches far in our sky	
+WORLD	claim	B	this page, 1		light and matter keep to one place	
+WORLD	claim	D	this page, 1		a further way, in and out, with gravity along it as one wave	
+WORLD	claim	D	this page, 1		far wider than the hole, and empty near it	
+LAW	claim	B	this page, 1		outside, in our four directions, from 52 um up	
+LAW	claim	D	this page, 1		in the bulk at the hole's width, the next term short	
+ROOM	claim	C	this page, 1		can hold M bits	
+ROOM	claim	C	this page, 1		and no more	
+GATHER	claim	A	this page, 1		quanta so hard are seen, one by one	
+GATHER	claim	D	this page, 1		all of them evenly within r_h of one point	
+GATHER	claim	D	this page, 1		then the README itself is sent in	
+LOADED	claim	C	this page, 1		lines that cross hold the hole	
+LOADED	claim	D	this page, 1		something keeps them there	
+SIDES	claim	C	this page, 1		alike near the hole, if the bulk has one constant on both sides	
+SIDES	claim	D	this page, 1		the bulk has one constant on both sides	
+THIN	claim	B	this page, 1		our light and matter lie thinner than a body's hole	
+THIN	claim	D	this page, 1		what makes the plane's push lies as thin	
+HEAVY	claim	B	this page, 1		at 10.607 um, the fewest lines	
+HEAVY	claim	D	this page, 1		at 0.667 nm	
+GLOW	claim	C	this page, 1		while the hole is young	
+GLOW	claim	C	this page, 1		at every age	
+TURN	claim	D	this page, 1		nothing stops, nothing stays, all goes as one	
+TURN	claim	D	this page, 1		and stands behind a white face at n	
+TURN	claim	C	this page, 1		there is a law by which round matter turns	
+EDGE	claim	C	this page, 1		a young hole's edge looks empty	
+NOLOSS	claim	B	this page, 1		of small matter here	
+NOLOSS	claim	C	this page, 1		of what goes into a hole	
+END	claim	D	this page, 1		nothing is left but lines	
+END	claim	C	this page, 1		these keep nothing of what fell in	
+PAIRS	claim	D	this page, 1		n holds N full pairs with the hole beforehand	
+PAIRS	claim	E	this page, 1		n gets what the hole holds, and not we	
+TAKER	claim	C	this page, 1		such builders are there in small	
+TAKER	claim	D	this page, 1		at n all of it turns into the body, as warm as told	
+WORLD	support	measured	POINT-977.md	Our matter and light sit at one place there, to 1e-19 m	light and matter keep to our plane	
+WORLD	support	measured	arXiv 2002.11761	Newtonian gravity gave an excellent fit to our data	gravity from 52 um to 3 mm is Newton's (2002.11761, abstract)	no mark of a further way
+WORLD	support	works in a worked example	POINT-977.md	26 rows then stand	a smaller world than the bent sheet does the work	
+WORLD	against	two worlds	POINT-977.md	A world with no further room passes every test		nothing measured asks for a further way
+LAW	support	measured	arXiv 2509.08054	We constrain the modes' frequencies to $\pm 30\%$ of the Kerr spectrum	holes of some 30 Suns ring as Einstein's law says (2509.08054, abstract)	1e21 times as wide as ours
+LAW	support	in print	PREMISES-971.md	a law made of the shape alone, straight in its second slopes, is Einstein's in any number of directions (READ, 1406.3379, p. 2)	what has to be granted is small	
+LAW	support	derived here	ROWS-998.md	a next term under 1/600 of a hole's radius squared changes its energy by less than 1 in 10	how short «short» has to be (row B8)	
+LAW	against	two worlds	PREMISES-971.md	changes its size by 2 to 83 in 100, keeps heat's first law, and moves gravity at 52 µm by under 2e-23 (c05)		a longer next term is as lawful, and nobody would see it
+ROOM	support	derived here	rows998/PREMISES-F.tsv	premise; from EDGE and NOLOSS	follows from two others	
+ROOM	support	derived here	CHECK-971-T.md	for each bit over N that goes in, one at least has to glow out (k10)	the half «no more», from heat's second law	
+ROOM	support	in print	KNOWNHOLE-1017.md	Any still hole's room is its face, if gravity's sum over shapes "provides sensible information" (READ 2212.08623, p. 7)	a second road	
+ROOM	support	measured	arXiv 2509.08054	confirm that the remnant area is larger than the sum of the initial areas to high credibility	faces grow when holes meet (2509.08054, abstract): heat's law in its plain half	no count of bits
+ROOM	against	in print	SHAREDCOUNT-998.md	«an unproven assumption» (READ 2006.06872, p. 14)		that a face counts states at all
+GATHER	support	measured	STATEMENT-998.md	such quanta are seen, one by one; the flash is a premise	the grains are there	what gathers them isn't known
+GATHER	support	works in a worked example	M-RULINGS-2026-10-03.md	two codes, two hands: 0.991 stays in; 0.6653 by proof	a flash so gathered does make the hole	
+GATHER	against	in print	arXiv 2405.02389	it is not possible to concentrate enough light to precipitate the formation of an event horizon		light goes off as pairs first (2405.02389, abstract)
+GATHER	against	answered in part	CHECK-QUESTIONS-939.md	for a steady inflow much slower than a clock	that paper's sum isn't for one flash	
+GATHER	against	computed here	this page, 6			the flash brings pairs for 1.6e-7 N at the most; so the hole begins empty of them, and PAIRS has to mean pairs with what brings the README in
+LOADED	support	derived here	CHECK-FARADAY-1038.md	exact at first order: 224π/45 b₀² against 8π/5 b²	lines that only run through hold as well	
+LOADED	support	measured	FARADAY-1038.md	(3109 to 3117, measured to about 1 in 30)	lines close: as many in as out, in magnets	
+LOADED	against	recalled	FARADAY-1038.md	Known conductors without loss give way near a few hundred tesla (recalled); the hole asks 4e19 to 6e19 T at the largest ℓ		nothing known keeps such a field
+LOADED	second road, unchecked	derived here	KEEPER-1042.md	stands in for LOADED, HEAVY and THIN in clause (K), O3s and OURS, not in E1us and E1u	the bulk's own bend may hold, if it is tight (TIGHT)	unchecked; then no charge brings the README
+SIDES	support	derived here	FIND-968-F.md	**The word: derived with one premise,** likelier than the law	one bulk constant on both sides is enough	
+SIDES	support	in print	arXiv hep-ph/0008132	must revert to a Z_2 symmetric form at late times	a slant from the start fades (hep-ph/0008132, abstract; eq. 18, p. 5)	for one bulk constant
+SIDES	support	derived here	lemmas/data/rulings_audit.json	if the heavy field of 660 is odd across our plane and its law is even, the two sides are mirror images by the solution's own symmetry	660 gives the one constant (Lean here)	660 itself is a ruling, and nobody has seen the field
+SIDES	support	computed here	this page, 5		the slant is 1e-57; 2e-53 now, and the hold bears 1e-12	
+SIDES	against	two worlds	PREMISES-971.md	sides unlike by a half (ℓ = 5 µm): the same gravity far off, at 52 µm 1.1 in 100 more and not 0.6 (c15)		unlike sides are lawful
+SIDES	against	exact	GRAVITY-853.md	**Gravity alone never tells t = 1 from t = 0** (exact, new here)		a measurement alone can't show them alike
+THIN	support	measured	KNOWNHOLE-1017.md	Light's own room is under some 4e-20 m, by colliders (rec; estimate): 200; 5,400 times narrower than a body's hole	a body's hole is far wider than where light and matter lie	an estimate; for 1e17 bits it isn't covered
+THIN	support	derived here	EMLINES-1020.md	3 to 4 times what strength one gives; measured is only under 4e-20 m	660's field makes the push as thin	given 660 and its strength
+THIN	against	computed here	this page, 5			a thick push with thin matter in its middle obeys the same law
+HEAVY	support	measured	CHECK-FARADAY-1038.md	for one step 2.1 to 3.6 TeV (READ 2308.04835, Table 3) and 1.5 to 3.7 (READ 2311.06509, Table I)	no end of a line lighter than that seen; 4 to 5 asked, 5 to 8 with charge	
+HEAVY	support	derived here	KNOWNHOLE-1017.md	*HEAVY alone* says nothing where light's lines have no ends	no ends, no claim: true of itself	
+HEAVY	against	in print	CHECK-FARADAY-1038.md	«perturbative calculations cannot reliably predict»		«none seen» isn't «none there»
+GLOW	support	in print	arXiv gr-qc/0308048	the derivation given above makes use of only the free-fall vacuum conditions near the horizon, and the collapse phase plays no role	from EDGE and known law, while that holds (gr-qc/0308048, p. 46)	
+GLOW	support	derived here	CHECK-971-T.md	a hole gives off just what swallows make, wave by wave. Exact.	at every age, from heat's second law	
+GLOW	support	measured in a likeness	arXiv 1809.00913	find it to be thermal at the Hawking temperature implied by the analogue surface gravity	a flowing cold gas does so (1809.00913, abstract)	waves at an edge, no gravity
+GLOW	against	in print	arXiv 2112.12504	operated in a weakly non-linear regime that obscure them		the water trial of 2010 is disputed (2112.12504, abstract); and no hole was ever seen to glow
+TURN	support	in print	arXiv 2412.02740	consisting of shell bounces and white hole explosions into a new universe	a law of gravity alone that turns round matter (2412.02740, abstract)	round in the bulk, no plane, no light
+TURN	support	in print	arXiv gr-qc/0107102	As a consequence of unitarity, the classical singularity is fully avoided in the quantum theory	one thin shell of light turns (gr-qc/0107102, abstract)	it comes back into its own sky
+TURN	support	derived here	CHECK-WAYOUT-1000.md	if nothing is lost tick by tick and the hole's room is finite, whatever came from far leaves it again, a whole flash, too	from NOLOSS and ROOM: it does come out	when, and by which face, it doesn't say
+TURN	against	two worlds	PREMISES-971.md	with a room at the end nothing is lost and nothing turns; outside all is alike till the last (Lean 6)		nothing outside tells
+TURN	against	in print	arXiv 2604.27980	no null thin shells exist within the realms of standard distributional theory		that law has no thin shells of light (2604.27980, abstract)
+EDGE	support	derived here	CHECK-971-T.md	derived for young holes as far as known law holds; open at the grain	nearly derived	
+EDGE	support	measured	PREMISES-971.md	under 6e-94 (READ, astro-ph/0207572, p. 4, eq. 14, for our grain)	our own growing sky hands short waves on empty	a hole's pace is 6e41 times our sky's
+EDGE	support	measured in a likeness	arXiv 1809.00913	is no analogue firewall at the horizon which would serve to reduce the correlations	the cold gas's edge looks empty (1809.00913, p. 9)	no gravity
+EDGE	against	exact	CHECK-SHAREDCOUNT-998.md	**EDGE, ROOM and WHOLE can't all hold once the room is full,**		for a hole counted by itself; a full hole isn't young, however new it is
+EDGE	support	in print	arXiv 1306.0533	Cool horizons for entangled black holes	in print one of two holes that are paired in full still has a quiet edge (1306.0533, title and abstract)	a proposal, for two holes of one kind
+NOLOSS	support	measured	PREMISES-971.md	the best top is 5.2e-13 (READ, 2203.04231, p. 2, 6)	a piece of matter hardly ever settles by itself	
+NOLOSS	support	in print	arXiv 2006.06872	This technique reveals large corrections needed for the entropy to be consistent with unitary black hole evaporation.	by gravity's own sums a hole's glow comes out as if nothing were lost (2006.06872, abstract)	worked for holes simpler than ours
+NOLOSS	against	two worlds	PREMISES-971.md	1e-16 times a second, passes every test		a world that loses a little fits all we know; of holes nothing is measured
+END	support	computed here	this page, 5		on ROOM, GLOW, LAW at most 176 bits of a README can be left in a hole without net lines	
+END	support	in print	CHECK-971-T.md	a small rest with endless many kinds is "not the expected behavior" (READ, 0909.1038, p. 13)	leftovers that keep all are not expected	
+END	against	two worlds	CHECK-971-T.md	Both exits have print against them		«premises again», says the record: a room that splits off, or a rest
+PAIRS	support	derived here	lemmas/Statement998.lean	so for all `N` of them at least `N` pairs are needed	how many, exactly	
+PAIRS	support	in print	PREMISES-971.md	"every field state with bounded energy" shares between any two places apart, in flat room (READ, math-ph/9909013, p. 1). *How much isn't given*	a trace of pairs is there between any two places	a trace and no more
+PAIRS	against	known law	CANSHARE-1030.md	known law speaks against it: our face would glow on here		what the hole holds would come back to us
+PAIRS	against	computed here	this page, 6			«with the hole beforehand» can't be met by a hole that one flash makes, and halves sent in beside the README spare nothing; borne by the halves the README fits at its own size
+TAKER	support	works in a worked example	BUILDERS-1022.md	done: three shapes, 1.6 bits, where the list lay in the stock's own amounts	one stock grows by a list (2207.06399)	a body asks 1.4e28 bits
+TAKER	support	derived here	CHECK-TRIGGER-1006.md	no law forbids it	no law stands in its way	
+TAKER	against	two worlds	BUILDERS-1022.md	None is known for a body, no sum gives them		that it happens stays a premise
+THERE	support	works in a worked example	KNOWNHOLE-1017.md	Print goes down to 0.002 ℓ; ours is 1.6e5; 1e8 times narrower (k02)	holes on a plane are there by numbers	
+THERE	support	derived here	KNOWNHOLE-1017.md	Through the middle of any round hole, of any law, at rest or moving, runs a plane that bends nowhere (k07)	exact for a plane without weight; ours weighs 3e-8 of the hole	no proof for good
+WEIGHT	support	derived here	PREMISES-971.md	it follows if the middle can't know how clocks far outside are set, which is energy kept (`TIE-732.md`)	from energy kept	
+NPLANE	support	derived here	KNOWNHOLE-1017.md	**shrinks,** from «a plane is there, with a gravity of its own» to the gravity alone	on TURN SIDES LAW our plane comes out there, too	a gravity of n's own stays a premise
+MATTER	support	measured	GAPS-971.md	Null energy along a whole ray,** before quanta, for the matter, the light and the one plain field we know	known matter is plain; the Higgs's tie is open	what makes our plane was never seen
+STATE	support	in print	PREMISES-971.md	our bulk is near its least state, or a warm one	a smaller premise does	in flat room; with gravity open
+QUANT	support	only free of contradiction	PREMISES-971.md	a plain pull that trembles moves two weights on the mean just as a quantum one, and they never share (c11)		two worlds
+CUT	support	a choice print makes too	CHECK-SHAREDCOUNT-998.md	**T1 needs a premise, CUT:**	how the edge is counted	
+BLANK	support	only free of contradiction	PREMISES-998.tsv	nothing from here; it says that n by itself has no copy		nothing tells from here
+WORLD	edges	a mark here	this page, 3		gravity close up would show it, but a crowd of light things that only gravity feels pulls just so (977); two worlds (971)	
+WORLD	outside data	public	GRAVITY-853.md	Nobody sees an extra pull	no mark; gravity's room is under 14.6 um (95 in 100)	
+WORLD	desk, later	gravity's pull at 7 and at 50 um	this page, 3		27 in 100 at 7 um and 0.65 in 100 at 50, for a room of 10.6 um; now some 1e4 times and 4 times too coarse	an extra pull: gravity has more room, by a way in or by a crowd / none: the room is smaller; never «no way»
+LAW	edges	here outside a hole in our sky; in the bulk a mark at the most; inside beyond	this page, 3		two worlds (971)	
+LAW	outside data	public	arXiv 2509.08054	GW250114: testing Hawking's area law and the Kerr nature of black holes	holes that meet ring as they should, to 30 in 100	
+LAW	desk, later	the same pull	this page, 3		as WORLD	Newton's law bent at some width: LAW ends there / none: nothing said of 1e-16 m
+ROOM	edges	a mark here	this page, 3		a count of all the glow of a hole that ends in our sky	
+ROOM	outside data	public	arXiv 2012.04486	Testing the black-hole area law with GW150914	faces grow; no bits counted	
+ROOM	desk, later	none	this page, 3			
+GATHER	edges	here	this page, 3		it speaks of our own sky	
+GATHER	outside data	public	LIGHTKINDS-1033.md	For four the pieces are known and not who gathers, sends	hard quanta come singly; nothing gathers them	
+GATHER	desk, later	none	this page, 3			
+LOADED	edges	here	this page, 3		it speaks of our own sky	
+LOADED	outside data	public	CHECK-FARADAY-1038.md	The field is at least a thousand times stronger than any known, and nothing known contains it.	nothing seen or made comes near	
+LOADED	desk, later	none	this page, 3			
+SIDES	edges	a mark here	this page, 3		it bends gravity close up; but each unlike pair of sides has a like twin with the same pull at every distance (977), so it takes one more given, that each side bends evenly	
+SIDES	outside data	public	GRAVITY-853.md	*Today's data prefer no place on the scale.	nothing for or against; helium of the first minutes bounds the slant	
+SIDES	desk, later	gravity's pull at two widths, under 10 and at 50 um	this page, 3		both numbers to 1.5 a^2 for sides unlike by a: 1 in 1,000 of gravity at 50 um tells alike from half as steep; the hold asks 1e-12	far number over near one squared above 1: unlike; under 1: another plane near / just 1: alike to some tenths, and never to 1e-12
+THIN	edges	here	this page, 3		colliders see where light and matter lie; what makes the push would show as a new kind of weight	
+THIN	outside data	public	HEAVY-659.md	Colliders would then have seen it if it were thicker (READ: arXiv:2110.00500)	light and matter lie within 4e-20 m	
+THIN	desk, later	none	this page, 3			
+HEAVY	edges	here	this page, 3		one light end seen denies it; none seen never proves it	
+HEAVY	outside data	public	arXiv 2308.04835	No highly ionizing particle candidate was observed	none seen up to 3.7 TeV; 4 to 8 asked at 10.607 um	
+HEAVY	desk, later	none	this page, 3			
+GLOW	edges	here, if there is a small hole in our sky	this page, 3		its last flash would show it	
+GLOW	outside data	public	OLDHOLES-PRINT-887.md	under 181 a year in a cubic parsec	no last flash seen: that bounds how many holes, not the law	
+GLOW	desk, later	the warmth of what leaves an edge in flowing cold gas	this page, 3		10 in 100: so well the sum itself is meant to hold there (1809.00913, p. 3)	as foretold: waves do so at an edge / off: the sum for waves is wrong, and GLOW with it
+TURN	edges	beyond	this page, 3		outside all is alike till the last; two worlds (971). Who measures inside can't send word back by known law; if TURN holds the word stands at n, and by O1a not here	
+TURN	outside data	public	BLACK-736.md	No echoes in the runs to early 2024 (2603.19021, abstract)	nothing either way: a one-way hole sends nothing back	
+TURN	desk, later	none	this page, 3		a flow in water or cold gas shows how waves go at an edge, never what gravity does inside	
+EDGE	edges	beyond; its mark, the glow, here	this page, 3		only who falls in sees it	
+EDGE	outside data	public	PREMISES-971.md	our sky would glow with it	our sky's emptiness speaks for it	
+EDGE	desk, later	how well the pairs at the edge of a flowing cold gas go together	this page, 3		the same run	fully: an edge is empty for waves / less: something sits there
+NOLOSS	edges	here for matter, beyond for a hole	this page, 3		two worlds (971)	
+NOLOSS	outside data	public	arXiv 2203.04231	Technological advances allow to challenge collapse models and the quantum superposition principle more and more	no loss seen, top 5.2e-13 a second	
+NOLOSS	desk, later	heat or trembling that nothing explains in a cold, quiet weight	this page, 3		1e-16 a second, 5,000 times under today's top	seen: NOLOSS falls, and seven rows with it / none: the top falls, and no proof
+END	edges	a mark here	this page, 3		a leftover would weigh; what it keeps nobody could tell	
+END	outside data	public	arXiv 2603.22516	Quantum Tunneling of Primordial Black Holes to White Holes: Rates, Constraints, and Implications for Fast Radio Bursts	no end of a hole seen	
+END	desk, later	none	this page, 3			
+PAIRS	edges	a mark here, and only as a no	this page, 3		if our face glows on once the README is in, it is false; two worlds (998)	
+PAIRS	outside data	none	PREMISES-998.tsv	nothing in sight; no sum gives it, two worlds (998)	no data	
+PAIRS	desk, later	none	this page, 3			
+TAKER	edges	beyond at n; its like can be tried here	this page, 3		two worlds (1006)	
+TAKER	outside data	public	arXiv 2207.06399	we design a set of 917 DNA tiles that can self-a	three shapes by a pattern given: 1.6 bits	
+TAKER	desk, later	how long a list one stock can grow into its own shape	this page, 3		from 1.6 bits to thousands	longer lists: the kind is there / a top on length: TAKER gets dearer
+WORLD	next piece of mathematics	proposal	this page, 2		none; only a measurement	
+LAW	next piece of mathematics	proposal	this page, 2		how long a next term each of its 22 rows bears before it moves by 1 in 100	
+ROOM	next piece of mathematics	proposal	this page, 2		heat's law for a small round hole with our plane and lines through it: then ROOM and GLOW are one given, HEAT (and EDGE with them: one premise in three dresses, 971)	
+GATHER	next piece of mathematics	proposal	this page, 2		how much of an even flash goes off as pairs in two beats (the paper against it sums a slow inflow)	
+LOADED	next piece of mathematics	proposal	this page, 2		none new: the ring and the tight bend are being read (1042)	
+SIDES	next piece of mathematics	proposal	this page, 2		the heavy field's law with one place of rest: does our plane, lines and all, still come out	
+THIN	next piece of mathematics	proposal	this page, 2		does a thick push with thin matter in it bear the hole as a thin one does	
+HEAVY	next piece of mathematics	proposal	this page, 2		none; only a measurement	
+GLOW	next piece of mathematics	proposal	this page, 2		as ROOM	
+TURN	next piece of mathematics	proposal	this page, 2		the README's weight coming in along a plane, run in the law that turns round matter	
+EDGE	next piece of mathematics	proposal	this page, 2		does RL's «at most» need it: any other edge seems to shut the white face sooner	
+NOLOSS	next piece of mathematics	proposal	this page, 2		none; only a measurement	
+END	next piece of mathematics	proposal	this page, 2		the same count as here, for a hole with net lines	
+PAIRS	next piece of mathematics	proposal	this page, 2		the statement without it (1030), its second reading against this page's clash	
+TAKER	next piece of mathematics	proposal	this page, 2		EXPERIMENT-1043's run in small	

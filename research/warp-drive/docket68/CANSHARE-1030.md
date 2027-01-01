@@ -83,7 +83,7 @@ ROOM; **[L]** `hole_tells`; whole states, c08).
 
 | way (along the lines) | room | brought in all | pairs at n beforehand | price |
 |---|---|---|---|---|
-| the statement now: own size, our plane's hole | N | 1.34 E | **N,** 1.4e28 | pairs that nothing shows |
+| the statement now: own size, our plane's hole | N | 1.34 E | **N,** 1.4e28 | pairs that nothing shows *[1044: with what brings the README in, for a hole made by a flash begins with next to none]* |
 | **keeps its size** | **2 N,** and up to 1 in 6,000 of N for its free waves (c23) | 1.87 E | none | 1.26 times as wide |
 | begins at own size and grows | 1.58 N | **1.54 E** | none | 1.16 times as wide at the end, against 162; a stream √3 times as warm as the hole |
 | grows from next to nothing | 1.33 N | 1.36 E | none | the same, and lines that come in step (940) |

@@ -101,7 +101,7 @@ C), G08 to NEAR (page D).
 | **SIDES** | our plane's two sides are alike | 5 | given, in the statement | 5: OURS O3s B3s E1us E1u | a measurement |
 | **SHARES** | the body can form at n from n's stock, and behave | half of 11 | condition in the statement, a name (RECON) | no premise | each n: a yes or a no; a measurement |
 | **NEAR** | our plane, the hole and n's plane are kept together, within some two of the hole's radii, till our side lets go | 3, half of 4, part of 6 | **nowhere in the theorem;** the one hole's alone | 0 | page D: no magnetism does it |
-| **PAIRS** | n held enough full pairs with the hole beforehand: the first half | 1, at own size on our plane | given, in the statement; *in NEAR's place, or that of twice the room* | 1: R5 | M: the pairs first (842) |
+| **PAIRS** | n held enough full pairs with the hole beforehand *[1044: with what brings the README in]*: the first half | 1, at own size on our plane | given, in the statement; *in NEAR's place, or that of twice the room* | 1: R5 | M: the pairs first (842) |
 
 **[L]** `eight_are_the_eleven`: the eight without PAIRS, for the one hole, hold just when all eleven are answered.
 `none_can_go`: leave one out, and a question stays open. `only_the_one_hole_asks_near`: without NEAR just 3, 4 and 6 are
