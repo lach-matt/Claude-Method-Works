@@ -335,7 +335,7 @@ def change(D, kind_, id_, col, new):
 def mutants():
     D = load()
     L = [("a file that isn't there", change(D, "number", "charges", "file", "CHARGEREADME-9999.md"), [k01]),
-         ("an item that isn't there", change(D, "question", "1", "come in since 993", lambda t: t.replace("1030", "9049")), [k02]),
+         ("an item that isn't there", change(D, "question", "1", "come in since 993", lambda t: t.replace("1030", "1199")), [k02]),
          ("a row under the wrong premise", change(D, "name", "TURN", "what hangs on it in the register", "5: OURS H2 O1a B3s G1"), [k03]),
          ("a wrong count of rows", change(D, "name", "SIDES", "what hangs on it in the register", "4: OURS O3s B3s E1us E1u"), [k03]),
          ("a quotation changed by a word", change(D, "number", "each bit late", "quotation or old text", lambda t: t.replace("one and a half", "two")), [k04]),
