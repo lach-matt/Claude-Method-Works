@@ -37,8 +37,9 @@ another bulk: ours with the three wall ways counted like time.
   multiplied are ¼. **That ¼ is the dial squared,** one half times one half: "strength turned over" and "dial" are one
   law. For a force's own carriers it is 1/137 and 137. The two sides are alike at strength ½. *We are far from there.*
 - **Of ℓ it says nothing by itself:** it is a number without a length (exact). *In print's worlds weights turn over too*
-  (law recalled). Then a pole of 410 TeV (778) has a charged partner 68.5 times lighter. *Nothing known is that partner.*
-  Seen at a weight m, it would give ℓ = 10.6 μm × (6.0 TeV/m)²:
+  (law recalled). Then a pole of 410 TeV (778) has a charged partner 68.5 times lighter. *Nothing known is that
+  partner.* *[1011: if light is one turning of a larger set, its carriers would be such partners, 90 to 215 times
+  lighter for ends of two steps.]* Seen at a weight m, it would give ℓ = 10.6 μm × (6.0 TeV/m)²:
 | if the trade held for weights (estimate, q22) | the charged one | the pole | ℓ |
 |---|---|---|---|
 | our pole at 0.667 nm (an example, 898) and at the top of ℓ *(Q2)* | 750; **6.0 TeV** | 52,000; 410 TeV | 0.667 nm; 10.6 μm |

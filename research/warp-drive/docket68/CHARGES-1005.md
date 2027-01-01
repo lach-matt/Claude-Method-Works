@@ -19,12 +19,14 @@ matter,* unless our plane's own field meddles: lines weigh a third less than lig
 6 in 1,000. The hold stays.
 ## What goes against it, strongest first
 1. **Two worlds:** in one no line ever ends, in the other there is a pole of 285 TeV. They agree on all that's measured.
-   So no sum can say that there are poles (441); one pole seen would.
+   So no sum can say that there are poles (441); one pole seen would. *[1011: all the carriers of a set in which light
+   has no circle of its own would say that poles can be made.]*
 2. **How lines get on the hole as it begins isn't found.** The energy is a trifle, 1e-12 to 2e-8 E. The field isn't: the
    last pole has to climb 3e8; 4e5 TeV, ten tesla over a million; 2,000 km. 697's ordinary magnets did for 25,000.
-3. **Each plane has to be loaded for itself.** What falls in on ours and stays leaves theirs with none (exact). Only
-   lines there since the birth, or a pole that goes all the way through, give both theirs. Lines on ours alone keep the
-   one hole in both planes only if these lie within 0.15 to 0.4 c (P 0.35 to 1.35; computed), and 994 has 0.5 to 2 c.
+3. **Each plane has to be loaded for itself.** *[1011: unless one light serves both skies, which 999's opening leaves
+   out.]* What falls in on ours and stays leaves theirs with none (exact). Only lines there since the birth, or a pole
+   that goes all the way through, give both theirs. Lines on ours alone keep the one hole in both planes only if these
+   lie within 0.15 to 0.4 c (P 0.35 to 1.35; computed), and 994 has 0.5 to 2 c.
 4. **With no poles at all the hole can't end** (deduced), unless it parts into small holes with lines, which look like
    poles: some 1e-8; 1e-11 E stays with its lines (estimate). What cures the hold spoils the closing.
 5. *Lines that end in our own sheet last a write only to b = 0.8 to 1.15, not to 1.4* (solved by the second reader;
@@ -70,7 +72,7 @@ matter,* unless our plane's own field meddles: lines weigh a third less than lig
 |---|---|---|---|
 | nothing known | – | – | hypercharge's lines never end in the known law; it "does not permit solitonic monopoles" (READ, 1911.06088, p. 5) |
 | charge in steps, and gravity a quantum thing | no number is kept for nothing; argued, proved only for one kind of bulk | up to g × Planck's weight (READ, hep-th/0601001, p. 5); "they might be black holes" (READ, 1810.05338, p. 4) | says that they are, not where. "one of the safest bets" (READ, hep-th/0304042, p. 9) |
-| a bigger law that joins the forces | it breaks at some weight; its carriers must be heavier than 683; 5.3 TeV here | 1e14 TeV as usual (recalled); less if it breaks low, then often two steps (READ, 1707.08067, p. 3) | lets lines last a write only if its carriers weigh over 1,100; 8.7 TeV |
+| a bigger law that joins the forces | it breaks at some weight; its carriers must be heavier than 683; 5.3 TeV here | 1e14 TeV as usual (recalled); less if it breaks low, then often two steps (READ, 1707.08067, p. 3) | lets lines last a write only if its carriers weigh over 1,100; 8.7 TeV *[1011: by the set, 683 to 1,430; 5.3 to 11]* |
 | a further way that closes on itself | ours don't (638; `MAGNET-754.md`) | Planck weights (recalled) | – |
 | the middle where four fields cross (973) | – | – | no line of light leaves it (exact) |
 | **lines end in our own sheet** (675) | light belongs to the whole bulk, and that is full of lines | **27,000 to 32,000; 220 to 260 TeV** | for near planes; light isn't plain then |
@@ -113,7 +115,7 @@ and "only the hypercharge component survives" (READ, 2004.06084, p. 4). We are 3
 ## 5. The premises
 | premise | now | what only a measurement can give |
 |---|---|---|
-| POLES | the hold doesn't need it. The beginning and the end do: ENDS, "light's lines can end on a thing" | one pole |
+| POLES | the hold doesn't need it. The beginning and the end do: ENDS, "light's lines can end on a thing" *[1011: it would follow from a larger one, TURNED, `POLEFIELDS-1011.md`]* | one pole |
 | PLAIN | derived from the known kinds, given CARRIERS and TIE | light near our sheet's own scale |
 | LINES | how many: derived. That they are on the hole: LOADED, a premise | – |
 | STAYS | exact if lines have no ends; else it is a pole's weight (HEAVY), and for ends in our own sheet a sum, to b near 1 | that weight |
