@@ -1,16 +1,17 @@
 # The theorem's 99 rows, written anew: what is offered for your yes (items 998, 1003, 1004)
-*[2027-01-01.]* Written in three parts by three helpers and read by two others, whose corrections are in; a last reading
-of the merged whole is under way. Nothing is in the register yet. `ROWS-998.tsv` has, for each row, the plain sentence,
-the formal statement with its premises as hypotheses, the ground, the register's words now, and what goes.
-`PREMISES-998.tsv`: each premise and what would settle it. `SIGNS-998.md`: the signs. `STATEMENT-998.md` and
-`lemmas/Statement998.lean`: the statement. `rows998/`: the work as first written, with its programs and both second
-readings.
+*[2027-01-01.]* Written in three parts by three helpers, read by two others, put together, and read once more as a
+whole. Nothing is in the register yet. `ROWS-998.tsv` has, for each row, the plain sentence, the formal statement with
+its premises as hypotheses, the ground, the register's words now, and what goes. `PREMISES-998.tsv`: each premise and
+what would settle it. `SIGNS-998.md`: the signs. `STATEMENT-998.md` and `lemmas/Statement998.lean`: the statement.
+`rows998/`: the work as first written, with its programs and both second readings.
 
 ## 1. In short
 - **Of the 99 rows 61 stand with no premise, 29 on premises with a name, 1 is computed and theorized, 8 are names.**
-  Before today it was 4, 33, 0 and 8, and 54 leaned on something dropped at 971. None leans any more.
+  After your yes at 999 it was 4, 33, 0 and 8, and 54
+  leaned on something dropped at 971. None leans any more.
 - **Many tell one law twice** (for a narrow hole and a wide one, for our universe and another). Counted by laws it is 69:
-  40 stand, 21 on named premises, 1 theorized, 7 names.
+  40 stand, 21 on named premises, 1 theorized, 7 names. Seven of the 61 stand by numbers, whole or half, and not by a
+  proof: B2t, B4d, B4ds, E3, GMID, SETTLEs, Z2r.
 - **What goes against "61 stand":** they stand because they speak of *any* hole, plane or ray. None of them says README.
   One new row, OURS, says that the README's own hole is such a one, and it has eleven premises. Without it the laws are
   silent on your trip. The trip came no nearer by the count; what it still needs can now be seen in one place.
@@ -18,42 +19,58 @@ readings.
   hole its lines (LOADED), enough shared with position n beforehand (PAIRS), and something at n that builds (TAKER).
 ## 2. The statement
 > *README: the list that says what a thing is, told in bits. Its hole: a small hole in space with room for that list.
-> Position n: the place where that hole opens again.*
->
-> **Space has more axes than those we walk along. One of them, in and out, is far wider than the README's hole, and
-> empty near it. Light and all we are made of keep to one place on it. Gravity runs along it as one wave, and still
-> reaches far in our sky.** *(Your words of 999, a premise, named and not derived.)*
->
-> **A thing's README is its geometry, written in N bits: which atoms there are, and how each is joined, turned and
-> linked; no amount of any universe is in it. If light worth 1.01 times the lightest hole with room for N bits is
-> gathered evenly along our plane, well within that hole's width (GATHER), it makes a round hole with that room. While
-> magnetic lines hold the hole on our plane (LOADED), the README goes in as light, and at least as many bits glow out on
-> our side. What is in the hole turns round and stands behind a white face at position n; but for that glow, it goes one
-> way. Next to none of it gets out while that face is white. In the end all of it is out, here and at position n
-> together. Where position n and the hole shared enough beforehand for n to have all of it by itself (PAIRS), where the
-> body can stand, and where n's own matter and that light turn into it (TAKER), it stands there as the object: the same
-> geometry, of n's own matter, in n's own lengths.**
+> Position n: the place where that hole opens again.*  **Space has more axes than those we walk along. One of them, in
+> and out, is far wider than the README's hole, and empty near it. Light and all we are made of keep to one place on it.
+> Gravity runs along it as one wave, and still reaches far in our sky.** *(The words you said yes to at 999: a premise,
+> named and not derived.)*  **A thing's README is its geometry, written in N bits: which atoms there are, and how each
+> is joined, turned and linked; no amount of any universe is in it. If light worth 1.01 times the lightest hole with
+> room for N bits is gathered evenly along our plane, well within that hole's width (GATHER), it makes a round hole with
+> that room. While magnetic lines hold the hole on our plane (LOADED), the README goes in as light, and at least as many
+> bits glow out on our side. What is in the hole turns round and stands behind a white face at position n; but for that
+> glow, it goes one way. Next to none of it gets out while that face is white. In the end all of it is out: here, in the
+> bulk and at position n together. Where position n and the hole shared enough beforehand for n to have all of it by
+> itself (PAIRS), where the body can stand, and where n's own matter and that light turn into it (TAKER), it stands
+> there as the object: the same geometry, of n's own matter, in n's own lengths.**
 
 *Why PAIRS:* in a hole of the README's own size (162), as many bits glow out here as go in. In the end it takes our glow
-and position n together to tell the README, and n by itself could tell none of it. Then nothing at n could make this body
-and not another (exact). Shared pairs mend that: some 2×10²⁸ for a body. You have the sharing come first (689, 842), and
-1010 says what is shared. No sum shows that it is there. Two other ways: a hole with 2.4 times the room, or one with room
-for N^(4/3) bits that lets a whole flash out as quickly as it went in, for some two million times the energy.
+and position n together to tell the README, and n by itself could tell none of it. Then nothing at n could make this
+body and not another (exact). Shared pairs mend that: some 2×10²⁸ for a body. You have the sharing come first (689,
+842), and 1010 says what is shared. No sum shows that it is there. Two other ways, both against your 162: a hole with
+2.4 times the room, or one with room for N^(4/3) bits that lets a whole flash out as quickly as it went in, for some two
+million times the energy.
 ## 3. What a yes would do, and what you should hear first
-1. **The statement** takes the old one's place. What goes: "exactly one static corridor", "becomes, one way in every
-   aspect and exactly, the object at position 2", and that position n's face holds "for the README's release whole".
-   Known law is against the last, and nothing carries the first two.
-2. **"Exact, no tolerance" (145, 146)** is then true of the README's list, to the last bit. Two bodies with one list can
-   differ in how a join bends within its limits, and in kind of nucleus and motion, which you left out yourself (147,
-   438).
-3. **The eight names** are your own definitions, in words that claim nothing (part 5). Your old words stay beside them in
-   the record.
-4. **The bridge, OURS,** comes in as a row of its own, first after the opening.
-5. **`SOURCEs` stays computed and theorized** by your 538, counted apart.
+1. **The statement** takes the old one's place, the rows take their new words, and the old words stay in the record.
+2. **The bridge, OURS,** comes in as a row of its own, first after the opening.
+3. **Your eight names** read as names that claim nothing (part 5).
+4. **`SOURCEs` stays computed and theorized** by your 538. Your 971 lets nothing underivable in; so whether there is room
+   for this one row is yours to say. We would keep it, counted apart.
+5. **Counts:** the 99 names stay, and both counts are told, 99 rows and 69 laws.
 6. **No row needs the even bend any more.** You never said yes to it, and needn't.
-7. **Your 676,** the bulk filled with a magnetic field, is in no row now. The hole's lines are enough. It isn't denied.
-8. **Between universes what is surely shared beforehand is only a trace** by our sums, row B7. PAIRS asks for far more.
-9. **Counts:** the 99 names stay, and both counts are told, 99 rows and 69 laws.
+7. **In five directions nobody has measured Einstein's law at any width.** Rows that say "by Einstein's law" tell that
+   law's own mathematics. That the world has it is the premise LAW.
+
+**What of your own words goes, or says less.** Nothing here is denied (767). The heaviest first.
+
+| your words | what the rows and the statement would say now |
+|---|---|
+| released as one whole (432), and held so (163) | it is held as one whole; it runs out in pieces, which you approved at 965 |
+| n's face is white till the README is out (390, 726) | known law ends that face after some 65 beats; next to none of the README is out by then |
+| the README becomes the object at position 2, exactly | it does where PAIRS and TAKER hold; your 148 is TAKER |
+| exact, no tolerance (145, 146); labels and values both (147) | exact in the README's list, to the last bit. Values are out, by your 438 and 1010. Two bodies with one list can differ in how a join bends within its limits, in kind of nucleus and in motion |
+| one way in every aspect (276) | one way, but for the glow on our side |
+| one object, with both mouths and the throat (162, 726) | in no row; premise TURN has the one inside |
+| the rest energy goes over (785) | no row says so. In one universe what falls in comes back here as glow; what comes out at n weighed there before. *Your 785 and 786 win on the other point: one amount, two readings* |
+| the build uses just E (111, 155) | at most 6.2×10¹⁶ J for 70 kg; the rest is left over |
+| the closing starts the build (136, 155, 239) | the arrival has to come first (R5); what starts it isn't said |
+| the bulk is filled with the magnetic field (676) | in no row. Lines are enough to hold the hole. But the filled bulk was a way for a mouth to be born with them (675); without it that leaves poles, or your 1008's pair of mouths |
+| no bulk is ever empty (320) | no bulk with a plane in it is |
+| two numbers define our universe (201) | they are names: the plane's push, and the weight of the dark energy |
+| two witnesses (145); n's place is displaced, and the copy stays as the new whole (285) | in no row; the names no longer claim it |
+| the dark energy never falls below −1 (200) | said of plain fields |
+
+**Two things only you can say.** Nothing in these rows hangs on them today. Are two ways that close into a ring, born
+together, still your "one corridor" between two places (766, 1008)? And by "behaves that same way" (1010), do you mean
+that what changes there goes with what changes here?
 ## 4. The premises: what the rows and the statement take as given (23)
 In words for any universe. *S*: the statement uses it. The number: rows that do. What would settle each is in
 `PREMISES-998.tsv`.
@@ -79,9 +96,9 @@ In words for any universe. *S*: the statement uses it. The number: rows that do.
 | QUANT | Gravity is a quantum thing. | 1 |  |
 | CUT | The two sides can be counted apart and share nothing at first but what was shared beforehand. | 1 |  |
 | BLANK | n by itself is the same for every README: it holds nothing of this one beforehand. | 1 |  |
+| PAIRS | Position n shares enough with the README's hole beforehand that in the end it has all of the README by itself. In a hole of the README's own size that takes a full pair at the least for each bit that glows out here: some 2e28 for a body. | 1 | S |
 | TAKER | Whatever README comes: if what is then at n tells it, n's own matter and that light turn into its body. | 1 | S |
 | GATHER | Something gathers the README's energy within r_h of one point. | 1 | S |
-| PAIRS | Position n shares enough with the README's hole beforehand that in the end it has all of the README by itself. In a hole of the README's own size that takes a full pair at the least for each bit that glows out here: some 2e28 for a body. | 0 | S |
 
 ## 5. Your eight names, old words and new
 | name | as it reads in the register now | as it would read |
@@ -117,9 +134,9 @@ The premises are told in part 4. OURS is the new row.
 | **I3** *(the same law)* | As a wide hole glows and shrinks it never holds more bits than its face has room for; counted in full pairs, a mere copy as half, position n's part of the README and our side's add up to one. In our own four directions its energy's cube falls in a straight line while it glows by its own warmth in the same kinds. | LAW ROOM NOLOSS |
 | **E1us** *(one law: E1us E1u)* | In one universe what energy our small hole takes in comes back into our sky as its glow, but for what may leave as gravity's waves into the bulk, and for what stays with its magnetic lines where those have no ends: by an estimate under 1e-7 of it at ell = 0.667 nm, 1e-10 at 10.607 µm. | WORLD LAW SIDES GLOW END LOADED THIN |
 | **E1u** *(the same law)* | In one universe what energy our wide hole takes in comes back into our sky as its glow, but for what may leave as gravity's waves into the bulk, and for the trace that stays with its magnetic lines where those have no ends. | WORLD LAW SIDES GLOW END LOADED THIN |
-| **E1xs** *(one law: E1xs E1x)* | By Einstein's law energy has one total for all universes on our wave, read by each in its own clocks: what comes out at position n weighed there before, or is missing here or in the bulk. The README's state goes into our small hole, and in the end all of it is out, here and at n together. | NOLOSS END |
-| **E1x** *(the same law)* | By Einstein's law energy has one total for all universes on our wave, read by each in its own clocks: what comes out at position n weighed there before, or is missing here or in the bulk. The README's state goes into our wide hole, and in the end all of it is out, here and at n together. | NOLOSS END |
-| **R5** | Where one and the same place turns every README that comes into its own body, nothing that tells one body from another begins there before the README arrives, and nothing more is needed than its arrival. The README's case is such a one if position n by itself holds nothing of it beforehand (BLANK), and its light and what n has turn into its own body (TAKER). | BLANK TAKER |
+| **E1xs** *(one law: E1xs E1x)* | By Einstein's law energy has one total for all universes on our wave, read by each in its own clocks: what comes out at position n weighed there before, or is missing here or in the bulk. The README's state goes into our small hole, and in the end all of it is out: here, in the bulk and at n together. | NOLOSS END |
+| **E1x** *(the same law)* | By Einstein's law energy has one total for all universes on our wave, read by each in its own clocks: what comes out at position n weighed there before, or is missing here or in the bulk. The README's state goes into our wide hole, and in the end all of it is out: here, in the bulk and at n together. | NOLOSS END |
+| **R5** | Where one and the same place turns every README that comes into its own body, nothing that tells one body from another begins there before the README arrives, and nothing more is needed than its arrival. The README's case is such a one if position n by itself holds nothing of it beforehand (BLANK), if in the end n can tell it (PAIRS), and if its light and what n has then turn into its own body (TAKER). | BLANK PAIRS TAKER |
 | **WRITEs** *(one law: WRITEs WRITE)* | While a hole keeps its size at least as many bits glow out as come in. So N bits, by free waves along a plane and with all 106.75 known kinds counted, take a small round hole with just their room 0.28 N beats or more. | LAW GLOW ROOM |
 | **WRITE** *(the same law)* | In our own four directions a wide round hole that keeps its size takes N bits by free waves, as many as it has room for, in no less than 1.35 N beats, with 108.75 known kinds counted, and longer with fewer. | LAW GLOW ROOM |
 | **ARRIVALs** | One flash of light, kept to our plane, even all round and aimed well within the hole's width, makes a hole with room for N bits for 1.01 E(N), by numbers and before quanta; no energy below nought is needed. Of the README's N bits it brings some N^¾ at the most. | WORLD LAW ROOM |
@@ -128,7 +145,7 @@ The premises are told in part 4. OURS is the new row.
 | **CLOSE** *(the same law)* | Left alone, a wide round hole in our own four directions, with room for N bits at first, glows down to the grain's size by free waves in 1.2 N of its first beats or more, with 108.75 known kinds counted, and longer with fewer. | LAW GLOW |
 | **FACE2s** *(one law: FACE2s FACE2)* | A white round face in five directions lasts ln(125 M/g) beats in a quiet sky, by known law, M its room in bits, g the number of all known kinds: some 65 for a body's README in a hole of its own size. What waits there gains alike, whatever its shape. | LAW EDGE NOLOSS |
 | **FACE2** *(the same law)* | A white round face in our own four directions lasts 2 ln(394 M/g) beats in a quiet sky, by known law, M its room in bits and g all known kinds. What waits there gains alike, whatever its shape. | LAW EDGE NOLOSS |
-| **RL** | In a quiet sky, by known law, at most (0.26 g L)^¼ M^¾ of a hole's M bits get out as light before its round white face ends (no lines or spin; g kinds of light, L its e-folds): under a millionth of a body's README in a hole its size. In the end n and our side together tell all of it; n by itself may tell none. | LAW EDGE NOLOSS END |
+| **RL** | In a quiet sky, by known law, at most (0.26 g L)^¼ M^¾ of a hole's M bits get out as light before its round white face ends (no lines or spin; g kinds of light, L its e-folds): under a millionth of a body's README in a hole its size. In the end n, our side and the bulk together tell all of it; n by itself may tell none. | LAW EDGE NOLOSS END |
 
 ## 7. Computed and theorized (1)
 Its own claim is the one open step (your 538).
@@ -149,8 +166,8 @@ says that yours is such a one.
 | **O1c** *(the same law)* | By Einstein's law in our own four directions, too, a free way that stays outside an empty round hole never ends. One that goes in is, in QB's bounce, at the turn, a body within π/2 beats of its own watch, and runs on in the mean shape. |
 | **O2** | By Einstein's law an empty round hole at rest pulls at its edge, told from far off, with c²/r in five directions and with c²/2r in four: never with nought. |
 | **O3** *(one law: O3 SETTLE SETTLEa)* | In our own four directions an empty round hole that is shaken a little settles, by the whole of Einstein's law, to a round one or to a slowly turning one. |
-| **SETTLE** *(the same law)* | By Einstein's law in our own four directions, in empty room flat far out, a hole near enough to the round one, alike all round one line and without spin about it, comes to rest as a round one. |
-| **SETTLEa** *(the same law)* | By Einstein's law in our own four directions, in empty room flat far out, any hole near enough to a spinning one, short of the most it can spin, comes to rest as a spinning one close by. |
+| **SETTLE** *(the same law)* | By Einstein's law in our own four directions, in empty space that is flat far out, a hole near enough to the round one, alike all round one line and without spin about it, comes to rest as a round one. |
+| **SETTLEa** *(the same law)* | By Einstein's law in our own four directions, in empty space that is flat far out, any hole near enough to a spinning one, short of the most it can spin, comes to rest as a spinning one close by. |
 | **O3gs** *(one law: O3gs O3g)* | By Einstein's law, to first order, every shake of the shape of an empty round hole of five directions dies away outside it. Only its weight or a slow spin may stay changed. |
 | **O3g** *(the same law)* | By Einstein's law, to first order, every shake of the shape of an empty round hole of our own four directions dies away. Only its weight or a slow spin may stay changed. |
 | **Z1q** | By Einstein's law, on a thin plane in an empty bulk that is alike on its two sides, what its matter brings along a ray of light is its own bend along that ray and the bulk's tide across it. The bulk itself brings nought. |
@@ -166,7 +183,7 @@ says that yours is such a one.
 | **Z3d** | By DESI's four best fits with a changing dark energy all that fills our sky, taken together, has had weight plus push of at least 0.42 of its weight at every time up to today. A vacuum that trades with cold dark matter gives the sky exactly the same growth, with neither's weight plus push below nought. |
 | **B2** | Near any analytic plane that meets B1's two equations there is, by Einstein's law, a bulk with nothing but gravity in it, and among analytic ones just one for each way the plane may bend. |
 | **B2ts** *(one law: B2ts M1s M1)* | By Einstein's law the round, empty hole in five directions is its own mirror image across its middle, so a plane lying there bends nowhere and needs nothing on it. |
-| **M1s** *(the same law)* | A thin plane through the middle of a round, empty hole in five directions lies there unbent and needs nothing on it. A clock at rest on it at radius R runs at √(1 − r_h²/R²) of its far pace, and the hole weighs 3πc⁴r_h²/(8G₅). |
+| **M1s** *(the same law)* | By Einstein's law a thin plane through the middle of a round, empty hole in five directions lies there unbent and needs nothing on it. A clock at rest on it at radius R runs at √(1 − r_h²/R²) of its far pace, and the hole weighs 3πc⁴r_h²/(8G₅). |
 | **M1** *(the same law)* | By Einstein's law in our own four directions a hole that has come to rest, without spin or charge, has the radius r₀ = 2Gw/c⁴, w its weight as energy, and a pull of c²/(2r₀) at its face, told from far off. |
 | **B2t** | By Einstein's law, on a plane whose bulk bends in evenly, alike on both sides, a hole 0.07 to 20 ell wide has an empty bulk of its own that ends nowhere but at its face: by numbers. However in and out bends, an empty sky has one near the plane wherever a flat sky has. |
 | **B4a** | A sky that goes on for ever on every side has one far end, whatever hidden ways it has; and two places whose light gets away into it are joined by a way that crosses no hole's face. |
@@ -194,10 +211,10 @@ says that yours is such a one.
 | **ENCODE** | One fixed code gives every thing built of finitely many parts, none right on a wall of TABLE, one finite string: what TABLE tells apart gets unlike strings, what it doesn't gets one, and each string gives its thing back. Only whole numbers are in it, no amount of any universe. |
 | **M1P2xs** *(one law: M1P2xs M1P2x)* | At any position n the outside of a round, empty white face in five directions is, by Einstein's law there, a black one's run backward: a plane through its middle reads the same pull, the same paces and the same weight. |
 | **M1P2x** *(the same law)* | At any position n the outside of a round, empty white face in n's own four directions is, by Einstein's law there, a black one's run backward: it reads the same radius, the same pull and the same weight. |
-| **FARs** *(one law: FARs FAR)* | Round a round, empty hole every ball's skin outside its face lets light out, also while light falls in evenly. So does every such skin about a point of a plane whose bulk bends in evenly on both sides, however steep the bend. |
-| **FAR** *(the same law)* | Round a lone hole at rest, in a sky that grows steadily, every ball's skin with the hole at its middle lets light out, from the hole's face to the edge that the growth sets. |
-| **G0s** | Of all empty holes in five directions that keep one shape, don't spin and lie in room flat far out, the round one is alone, so its weight tells all of it. No small dent in it lasts. |
-| **GMID** | By numbers: on a plane whose bulk bends in evenly, alike on both sides, the holes at rest from 0.2 to 20 ℓ wide that were worked make one unbroken row: one for each area of face, and the wider the heavier. |
+| **FARs** *(one law: FARs FAR)* | By Einstein's law, round a round, empty hole every ball's skin outside its face lets light out, also while light falls in evenly. So does every such skin about a point of a plane whose bulk bends in evenly on both sides, however steep the bend. |
+| **FAR** *(the same law)* | By Einstein's law, round a lone hole at rest, in a sky that grows steadily, every ball's skin with the hole at its middle lets light out, from the hole's face to the edge that the growth sets. |
+| **G0s** | By Einstein's law, of all empty holes in five directions that keep one shape, don't spin and lie in space that is flat far out, the round one is alone, so its weight tells all of it. No small dent in it lasts. |
+| **GMID** | By Einstein's law, by numbers: on a plane whose bulk bends in evenly, alike on both sides, the holes at rest from 0.2 to 20 ℓ wide that were worked make one unbroken row: one for each area of face, and the wider the heavier. |
 | **SETTLEs** | By Einstein's law in five directions an empty hole that comes to rest without spin is the round one of its last weight; shapes near enough to that come to rest as it, or spinning slowly. One made by light on a plane, even all round, is round to 1 in 100 after 10 beats, by numbers. |
 | **SOURCE** | Any source that tells two READMEs apart without fail has to give them records with nothing in common; and the closer it sets its flash's energy the longer the flash is spread, πħ over the band at the least. |
 | **QB** | The round, empty inside of a hole, told as one whole by a quantum law that loses nothing, with one of gravity's own constants for its clock, always turns at the middle: it goes in black and comes out white. |
