@@ -1,5 +1,5 @@
 <title>Map of the bulk</title>
-<meta name="claude:search" content="A map of the eight-dimensional bulk of the warp-drive research: the universes it can hold, by all their amounts. One picture sets every amount side by side as rulers, with each studied universe as a line across them. The other shows how long each lasts, with the two edges, and you pick the ruler. A first section counts how many regions and universes there are and could be. Also the 81 places round us, the scale from summit to slope, and a slider down the depth.">
+<meta name="claude:search" content="A map of the eight-dimensional bulk of the warp-drive research, as it stands now: where we sit in it, what the bulk is, and what goes against it. Drawings, each with what it shows and doesn't: four fields that weave, the 81 places round us, the same places as a tesseract, gravity down the depth, a board of rulers with every studied universe as a line, how long each universe lasts, and gravity's 36 parts. Older words are kept in folds.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
@@ -168,39 +168,44 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
 :root { --f1: #c2410c; --f2: #2370cd; --f3: #7a3fb5; --f4: #7d8300; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --f1: #e0763a; --f2: #4a90e8; --f3: #a070e0; --f4: #949c1c; } }
 :root[data-theme="dark"] { --f1: #e0763a; --f2: #4a90e8; --f3: #a070e0; --f4: #949c1c; }
+.shows { font-size: 15px; } .shows b { color: var(--line); }
+.now { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); margin-top: 20px; }
+.now p { font-size: 15px; } .now h3 + p { margin-top: 6px; }
+/* a label of two lines beside a value of one: the row grows with it */
+@media (max-width: 640px) { .stack td { display: flow-root; } .stack td::before { position: static; float: left; margin-left: -8.5em; } }
+details figure:has(> #cube, > #ball) { max-width: 480px; margin-top: 14px; } .card > details { margin-top: 14px; } .card > details > :last-child { margin-bottom: 0; }
 </style>
 
 <section class="band"><div class="two">
   <div>
     <h1>Map of the bulk</h1>
-    <p class="lede">Your map stands, and what carries it is how well a plane's push fits the bulk's pull. If every push falls
-      short by the same small part, a strong universe is gone sooner and a weak one later. The bulk's own constants set both edges. Existence ends where all four
-      sheets push equally hard, for there the bulk has no more gravity to give. It goes on for ever where push and pull fit to the
-      last digit, or where the push is a hair over, as ours is. Every place on the map is a universe or could be one. By your
-      856 a universe is where the chance is best. For gravity's chance that is here, if our plane is a top.</p>
-    <p class="small" id="words"><b>Words.</b> <b>Sheet:</b> our plane, or one of the bulk's three walls. <b>Push:</b> how hard it pushes. <b>Pull:</b> how
-      hard the bulk draws in. <b>Fit:</b> a push that just balances the pull. <b>Top:</b> a place from which gravity falls off to every side.
-      <b>Beat:</b> Planck's time. <b>Grain:</b> the bulk's least length. <b>In brackets,</b> how sure: exact, computed, an estimate, read (in the record's
-      sources or in published work), recalled (from memory), or by you.</p>
+    <p class="lede"><b>The bulk is everything, in eight directions:</b> our own four, time among them, and four hidden ones (your 212 and 991). On this map our universe is a thin sheet in it, our plane, and we sit where it crosses
+      three more. Round us lie 80 further places, and each is a universe or could be one (851). The bulk is never at rest. Outward every hidden way ends, at the top. Inward it goes on and on, and nothing is outside it.</p>
+    <p class="small"><b>Who speaks here:</b> “you” is M, who leads this work, and “we” are the research board. A number like 851 is an item of the work's own record.</p>
     <div class="nums">
-      <div><b class="m">10¹⁶ to 10¹⁹</b><span>times our gravity is the most that the bulk can give (exact on Einstein's law for sheets at right angles; the walls' reach is our choice)</span></div>
-      <div><b>8</b><span>regions by their amounts, at the 81 places round us (exact). 12 with your turned sign. Some thousands could be</span></div>
-      <div class="us"><b>1</b><span>of the 81 places can be a top: ours, if both our sides fall away. The other 80 are potential places for one, by your 851</span></div>
-      <div><b>0</b><span>of the 16 universes we marked is stable in every way. We aren't either</span></div>
+      <div><b>81</b><span>places, ours in the middle, in 8 regions (exact, for four sheets that cross once)</span></div>
+      <div class="us"><b>1</b><span>place can be a top: ours, if both our sides fall away alike</span></div>
+      <div><b class="m">No last number</b><span>of universes in the whole bulk (yours, 246 and 958). One is known, ours</span></div>
+      <div><b class="m">0 to 10¹⁶, or 10¹⁹</b><span>times our gravity is the range for a universe, by the smallest ℓ we worked or the largest. Nought is never reached (exact in this
+        shape with one constant; how far the walls reach is our choice)</span></div>
     </div>
-    <p class="small">By your rulings the bulk is all motion at once and never at rest (817, 908). What is drawn here is one arrangement held fixed, a tool for the sums. <b>Since your 971</b> the theorem may lean only on what is measured, proved or derived. This map is drawn in the shape of 638, our plane and three like walls at right angles, and that shape is a choice. So it shows what would follow from that shape, and no row of the theorem may lean on it. Many numbers come in pairs, smallest ℓ; largest ℓ: smallest means 0.667 nm, one example.</p>
-  <p class="small" id="ell942"><b>ℓ and the Planck length.</b> ℓ is how deep a universe's gravity reaches into the bulk: the longest of its four hidden ways. The Planck length is how strong
-  that gravity is between things much farther apart than ℓ, told as a length. The more room its gravity fills, the weaker it is: the Planck length squared, times that room, is one number, the
-  bulk's own. How long our own ℓ is has to be measured. (Your words and ours, by your yes at 942. The first two sentences are choices of what the words mean; the third is exact on Einstein's
-  law, and on that law good to some sixty digits for our own sky; beside the walls as we took them the bulk bends so hard that further terms may count.) By the record ours is under 10.6 µm (at 68 in 100; at 95 it is 14.6 µm, 853), and nothing measured says how small.</p>
-  <p class="small">Between our four directions and the outside four, gravity has sixteen parts. None is ever quite nought: where nothing crosses, each only trembles about it. What switches one
-  on is what crosses there: energy, or a push. (Your words since 862 and 915; exact, by the law of 753.)</p>
-  <p class="small">The bulk of eight directions is never at rest. Our sky is a part of it, by your 212; that our sky grows and that gravity's waves pass is measured. By Einstein's law it
-  can't lie at rest as long as anything that weighs fills our sky. If that law holds every single time, which isn't measured yet, it is many shapes at once.
-  (Your yes at 921, and at 946.)</p>
+    <p class="small" id="words"><b>Words.</b> <b>Sheet:</b> a thin place where one field turns: our plane, or one of three walls. Each pushes, and the bulk pulls. A push <b>fits</b> if the two just balance. <b>Top:</b> where gravity falls off
+      to every side. <b>Depth:</b> the hidden way off our plane. <b>ℓ:</b> how deep gravity reaches down it. <b>README:</b> the list that says what a body is.
+      <b>Position n:</b> the universe we choose as its far end. <b>Planck beat:</b> Planck's time. <b>µm, nm:</b> a thousandth, a millionth of a millimetre. <b>In brackets:</b> how sure it is, and the item; <i>read</i> means from print. <b>Two amounts with a “;”</b> are for the smallest ℓ that we worked, 0.667 nm, and the largest allowed, 10.6 µm. Nothing sets a lower end (898).</p>
   </div>
   <div class="card" id="against">
     <h2 style="font-size:22px">What goes against it</h2>
+    <ul class="plain">
+      <li><b>There may be no bulk.</b> Nobody has measured one, and no sum can decide it (971). All here takes one as given.</li>
+      <li><b>The shape is a choice,</b> yours of 638. So this map tells what would be so in that shape, and no claim of our theorem may
+        lean on it (971).</li>
+      <li><b>That we sit on a top isn't shown.</b> It takes a bulk that bends by one number on both our sides, a premise too (968).</li>
+      <li><b>One hint counts against this shape.</b> Over the whole sky gravity comes out weaker than in the laboratory: by almost one
+        part in a hundred as found, by just over half of one in our fit (914, 927). It may be luck.</li>
+      <li><b>Each drawing holds one arrangement fixed,</b> one shape of the bulk, as a tool for a sum. The bulk itself is all motion at once (yours, 817).</li>
+    </ul>
+  <details><summary>What was said against it before</summary>
+    <p class="small"><b>As it read at item 993.</b> It still holds, with three things to add. The sum on jumps is print's, for skies of four directions; for ours it isn't worked (968). That a universe is where the chance is best is your rule of 856, and nothing derives it (971). The law we chose for your light field (665) was dropped at 971.</p>
     <ul class="plain">
       <li><b>Jumps lean the other way.</b> If the bulk has a wall light enough for a jump, then, for flat skies and with one constant for the whole bulk, the weaker
         universes go first <em class="s">(computed)</em>. No such wall is known.</li>
@@ -215,19 +220,73 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
       <li><b>One arrangement has never more than one top</b> <em class="s">(exact for bare planes, however they lie, move or turn, with nothing below nought)</em>. If only a top counts, endless universes need endless arrangements. Your 820 has them, and by your 958 a closed bulk holds infinitely many.</li>
       <li><b>The shape as adopted has one universe seated in it, ours.</b> Its 80 other places are potential ones. For gravity of its own each asks for at least one more sheet. We don't know
         what makes one.</li>
-    </ul>
+    </ul></details>
+  </div>
+</div>
+<div>
+  <details><summary>The old opening of this map</summary>
+    <p class="small"><b>As it read at item 993.</b> What no longer holds: "Your map stands" was too much, for the shape that it is drawn in went out of the theorem's ground at 971. The two edges need one constant for the whole bulk, and that is a premise. That a universe is where the chance is best is your rule and not derived. And the sixteen parts tremble only if gravity is quantum, which nobody has shown (976, 983). The counts stand.</p>
+    <p class="lede">Your map stands, and what carries it is how well a plane's push fits the bulk's pull. If every push falls
+      short by the same small part, a strong universe is gone sooner and a weak one later. The bulk's own constants set both edges. Existence ends where all four
+      sheets push equally hard, for there the bulk has no more gravity to give. It goes on for ever where push and pull fit to the
+      last digit, or where the push is a hair over, as ours is. Every place on the map is a universe or could be one. By your
+      856 a universe is where the chance is best. For gravity's chance that is here, if our plane is a top.</p>
+    <div class="nums">
+      <div><b class="m">10¹⁶ to 10¹⁹</b><span>times our gravity is the most that the bulk can give (exact on Einstein's law for sheets at right angles; the walls' reach is our choice)</span></div>
+      <div><b>8</b><span>regions by their amounts, at the 81 places round us (exact). 12 with your turned sign. Some thousands could be</span></div>
+      <div class="us"><b>1</b><span>of the 81 places can be a top: ours, if both our sides fall away. The other 80 are potential places for one, by your 851</span></div>
+      <div><b>0</b><span>of the 16 universes we marked is stable in every way. We aren't either</span></div>
+    </div>
+    <p class="small">By your rulings the bulk is all motion at once and never at rest (817, 908). What is drawn here is one arrangement held fixed, a tool for the sums. <b>Since your 971</b> the theorem may lean only on what is measured, proved or derived. This map is drawn in the shape of 638, our plane and three like walls at right angles, and that shape is a choice. So it shows what would follow from that shape, and no row of the theorem may lean on it. Many numbers come in pairs, smallest ℓ; largest ℓ: smallest means 0.667 nm, one example.</p>
+    <p class="small"><b>ℓ and the Planck length.</b> ℓ is how deep a universe's gravity reaches into the bulk: the longest of its four hidden ways. The Planck length is how strong
+  that gravity is between things much farther apart than ℓ, told as a length. The more room its gravity fills, the weaker it is: the Planck length squared, times that room, is one number, the
+  bulk's own. How long our own ℓ is has to be measured. (Your words and ours, by your yes at 942. The first two sentences are choices of what the words mean; the third is exact on Einstein's
+  law, and on that law good to some sixty digits for our own sky; beside the walls as we took them the bulk bends so hard that further terms may count.) By the record ours is under 10.6 µm (at 68 in 100; at 95 it is 14.6 µm, 853), and nothing measured says how small.</p>
+    <p class="small">Between our four directions and the outside four, gravity has sixteen parts. None is ever quite nought: where nothing crosses, each only trembles about it. What switches one
+  on is what crosses there: energy, or a push. (Your words since 862 and 915; exact, by the law of 753.)</p>
+    <p class="small"><b>Words.</b> <b>Sheet:</b> our plane, or one of the bulk's three walls. <b>Push:</b> how hard it pushes. <b>Pull:</b> how
+      hard the bulk draws in. <b>Fit:</b> a push that just balances the pull. <b>Top:</b> a place from which gravity falls off to every side.
+      <b>Beat:</b> Planck's time. <b>Grain:</b> the bulk's least length. <b>In brackets,</b> how sure: exact, computed, an estimate, read (in the record's
+      sources or in published work), recalled (from memory), or by you.</p></details>
+</div></section>
+
+<section class="band alt" id="now"><div>
+  <h2>What the bulk is now</h2>
+  <div class="now">
+    <div class="card"><h3>Never at rest</h3>
+      <p>The bulk of eight directions is never at rest. Our sky is a part of it, by your 212; that our sky grows and that gravity's waves pass is measured. By Einstein's law it
+  can't lie at rest as long as anything that weighs fills our sky. If that law holds every single time, which isn't measured yet, it is many shapes at once.
+  (Your yes at 921, and at 946.)</p></div>
+    <div class="card" id="time992"><h3>Time</h3>
+      <p>Time is no line. Of two things too far apart for light neither comes first for everyone, and there is no count for all. To each who
+      goes through it, it looks like a line, for their own moments lie one after another and their own clock only adds up. That holds in our
+      four directions and in the bulk's eight. What keeps to our sky never comes round. Nothing found on a piece of the way can prove that
+      the whole does. (Your 992, in our words. Exact, by Einstein's law with one time; measured in our four.)</p></div>
+    <div class="card"><h3>Closed outward, endless inward</h3>
+      <p>Outward every hidden way ends, at the top. Inward gravity only gets weaker and clocks slower, and from here nobody will ever see
+      anything reach an end (your 959 and 965). With a way that ran outward without end our gravity couldn't reach far <em class="s">(derived, 961)</em>.
+      Closed as it is, it holds infinitely many universes (your 958).</p>
+      <p>Nothing is outside it (your 991). An edge is there only as seen from within a region.</p></div>
+    <div class="card"><h3>A universe in it</h3>
+      <p>Seen from the bulk a universe is one point on gravity's wave, and how high the wave stands there is its gravity (your 977). Inside,
+      light and one clock settle its shape. Each has its own values. The eight positions, a(n) to z(n), are only examples (your 948).</p></div>
+    <div class="card" id="ell942"><h3>ℓ and the Planck length</h3>
+      <p>ℓ is how deep a universe's gravity reaches into the bulk: the longest of its four hidden ways. The Planck length is how strong that
+      gravity is between things much farther apart than ℓ, told as a length. The more room its gravity fills, the weaker it is: the Planck
+      length squared, times that room, is one number, the bulk's own. How long our own ℓ is has to be measured (your yes at 942). So far: under 10.6 µm at 68 in 100, under 14.6 at 95, with like sides.</p></div>
+    <div class="card"><h3>In and out</h3>
+      <p>In and out is the fourth pair of directions, beside left and right, front and back, up and down (your 979). Inside a hole it is
+      time: behind a black face in is later, behind a white one out is later <em class="s">(exact, 980)</em>.</p></div>
   </div>
 </div></section>
 
-<section class="band" style="padding-block:0 22px"><nav aria-label="On this page"><a href="#weave">Fields that weave</a><a href="#many">How many</a><a href="#board">The rulers</a><a href="#life">How long each lasts</a><a href="#scale">Summit or
-  slope</a><a href="#chance">Where the chance is best</a><a href="#regions">The places round us</a><a href="#tess">A tesseract</a><a href="#why">Why they vary</a><a href="#ways">The
-  corridors</a><a href="#cells">The 36 places</a><a href="#open">What isn't known</a></nav></section>
+<section class="band" style="padding-block:20px 0"><nav aria-label="On this page"><a href="#weave">Fields that weave</a><a href="#regions">The 81 places</a><a href="#tess">A tesseract</a><a href="#round">Who may lie round us</a><a href="#chance">Down the depth</a><a href="#scale">Summit or slope</a><a href="#board">The rulers</a><a href="#life">How long each lasts</a><a href="#ways">The corridor</a><a href="#cells">Gravity's 36 parts</a><a href="#many">How many</a><a href="#why">Why they vary</a><a href="#open">What isn't known</a></nav></section>
 
 <section class="band" id="weave"><div>
   <h2>Fields that weave through each other</h2>
-  <p>You asked for the bulk as the cloud of an atom is drawn (972 to 974). Here four fields turn through one another. Where a field turns, a sheet lies: our plane, or
-    one of the three walls. All through them stands gravity's one held wave, and it is densest where all four cross. The bulk's shape and that wave are one thing told twice
-    <em class="s">(exact, for a bulk in which our four directions are alike at each hidden place)</em>.</p>
+  <p class="shows"><b>Shows</b> gravity's one held wave as dots, and where four fields turn. <b>Doesn't show</b> the bulk itself.</p>
+  <p>Where a field turns, a sheet lies: our plane, or one of the three walls. No two are of one sort, or they couldn't cross as ours do (961). Once there is a bulk, its shape and gravity's wave are one thing told twice <em class="s">(exact,
+    972)</em>. A bulk made of fields this way is a picture that would hold, not one that is proved.</p>
   <div class="ctl"><fieldset class="seg"><legend>How the four sheets cross</legend><div>
     <label><input type="radio" name="wv" id="wv0" value="0" checked>At right angles</label><label><input type="radio" name="wv" id="wv1" value="1">At other angles</label>
     <button type="button" id="wvhold" style="min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);font:600 15px/1 'IBM Plex Sans',sans-serif;cursor:pointer">Hold the picture</button></div></fieldset></div>
@@ -240,77 +299,212 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
     The bar is one reach: ℓ along the depth, a wall's own along its way. Both views show the same dots.</p>
   <p class="read" id="wvread">Point at a place in a view, or use the arrow keys there. A universe is one point on this wave (977), and how high the wave stands there is its gravity.</p>
   <div class="three">
-    <div class="card"><h3>What the middle is</h3><p>Your nucleus: the one place where all four fields cross, and the top of gravity's wave. It has a whole number, plus one or minus one, that no small change can alter
-      <em class="s">(exact, for four fields that cross there)</em>. That is no electric and no magnetic charge, and light can't feel it.</p></div>
+    <div class="card"><h3>What the middle is</h3><p>Your nucleus (973): the one place where all four fields cross, and the top of gravity's wave. It has a whole number, plus one or minus one, that no small change can alter
+      <em class="s">(exact, for four fields that cross there)</em>. That is no electric and no magnetic charge, and light can't feel it. This leans on four named premises (972).</p></div>
     <div class="card"><h3>How strong gravity is, stepping out</h3><p>Straight out along one way, at right angles: one reach from the middle ¼ of ours, two reaches ⅑, three 1/16. Clocks there run at ½, ⅓ and ¼ of our pace
-      <em class="s">(exact in this shape)</em>.</p></div>
-    <div class="card"><h3>What goes against it</h3><p>No law gives the bulk this shape, or a further room at all. A region isn't a shell of an atom: gravity holds this one wave, and an atom's sets of 1, 4, 9 and 16 fall apart where sheets cross.
-      Nothing draws a universe to the middle, for it is a top and what weighs falls away from it. And a universe is far too heavy to be this cloud's electron; the cloud is gravity's.</p></div>
+      <em class="s">(exact in this shape)</em>. Steps are counted as light counts them; by a ruler the first is 0.69 of a reach.</p></div>
+    <div class="card"><h3>What goes against it</h3><p>Universes aren't this cloud's electrons, for they are far too heavy; the cloud is gravity's. A region is no shell of an atom either: gravity holds this one wave (974). And nothing draws a universe to the middle, for what weighs falls away from a top.</p></div>
   </div>
+  <details><summary>The older words beside this drawing</summary>
+    <p class="small"><b>As it read at item 993.</b> They hold. Above, the premise that there is a bulk now comes first.</p>
+    <p>You asked for the bulk as the cloud of an atom is drawn (972 to 974). Here four fields turn through one another. Where a field turns, a sheet lies: our plane, or
+    one of the three walls. All through them stands gravity's one held wave, and it is densest where all four cross. The bulk's shape and that wave are one thing told twice
+    <em class="s">(exact, for a bulk in which our four directions are alike at each hidden place)</em>.</p>
+    <p>No law gives the bulk this shape, or a further room at all. A region isn't a shell of an atom: gravity holds this one wave, and an atom's sets of 1, 4, 9 and 16 fall apart where sheets cross.
+      Nothing draws a universe to the middle, for it is a top and what weighs falls away from it. And a universe is far too heavy to be this cloud's electron; the cloud is gravity's.</p></details>
 </div></section>
 
-<section class="band alt" id="many"><div>
-  <h2>How many there are, and how many there could be</h2>
-  <p>A place is what its amounts are, and by you all cells and regions are built from this (872). By a <b>region</b> we mean a stretch of amounts in which nothing changes its kind, and by a <b>cell</b> one universe (687). That cut is ours. By your 852 a region ends where nothing can be. Drawn so, all of these hang in one piece, or two with your turned sign.
-    A universe is one whether or not it could take our README. So nothing in this count asks for atoms, stars or a long life.</p>
-  <p><b>Families.</b> By M a region is one hole, its universes were born from it, and the bulk is all arrangements at once. By the sums one hole gives one law and two sorts by sign: x(n), and c(n) if the field that makes our plane has a second place of rest. As a shape it shows two universes, any number under open skies; as a sum, as many pairs as it has ways. None in another arrangement weighs on us. What would join us to one is owed. The hole is put in.
-    <em class="s">(In at your word, 903, on your 896 and 897. The shape is exact; that a hole and its sum are one thing is a guess in print.)</em></p>
-  <table class="stack" id="mt" style="max-width:900px"><thead><tr><th>What</th><th>How many</th><th>How sure</th></tr></thead><tbody></tbody></table>
-  <div class="two" style="margin-top:34px">
-    <div>
-      <h3>How a place can be held: 16 ways, and 8 of them are here</h3>
-      <p>Four hidden directions run off from every place. Our plane can shut one, and three walls can shut one each. Lit boxes are in the one arrangement that we built, with the number of places. The others ask for
-        more planes, and by your 123 the bulk has them without end. With one more like ours beside us, we would share. Tap one.</p>
-      <div class="w16" id="w16"></div>
-      <p class="small">The small number is how many directions are open, our own four among them. Walls, too, could borrow or share. We haven't worked that yet. With it there would be 80 ways.</p>
+<section class="band alt" id="regions"><div>
+  <h2>The 81 places, ours in the middle</h2>
+  <p class="shows"><b>Shows</b> how each place lies to the four sheets: on one, or to one side of it. The number is how many directions are open there. <b>Doesn't show</b> how far off a place is, or whether anyone is there.</p>
+  <p>Each sheet shuts one direction. We lie on all four, so four are left to us. An open room has all eight. Places held alike are one region: 8 in all, or 9 with position n's plane (872). If the
+    bulk's own energy is alike everywhere, the sheets cross at right angles (972). Tap a place.</p>
+  <div class="two" style="margin-top:20px">
+    <div class="gridwrap">
+      <div class="colh"><span>one side of wall 2</span><span>on wall 2</span><span>other side of wall 2</span></div>
+      <div class="g81" id="g81"></div>
+      <p class="small">In each block of nine, up and down goes across wall 1, left and right across wall 3.</p>
+      <ul class="key">
+        <li><i style="background:var(--us)"></i>4: our universe</li><li><i style="background:var(--h0)"></i>5</li>
+        <li><i style="background:var(--h1)"></i>6</li><li><i style="background:var(--h3)"></i>7</li>
+        <li><i style="background:var(--h4);border:1px solid var(--rule)"></i>8: the open rooms</li>
+      </ul>
     </div>
-    <div class="card" id="wc" aria-live="polite"></div>
+    <div><div class="card" id="info" aria-live="polite"></div></div>
   </div>
-  <div class="two" style="margin-top:34px">
-    <div>
-      <h3>Count it by what you tell apart</h3>
-      <p class="small" style="margin-top:4px">How a place is held always counts. Tick what else should make a kind of its own.</p>
-      <div style="margin-top:6px">
-        <label class="tick" for="k-push"><input type="checkbox" id="k-push" checked>its push: too small, fitting, or over</label>
-        <label class="tick" for="k-sky"><input type="checkbox" id="k-sky" checked>its sky: its space's own curve, its stuff, and what becomes of it</label>
-        <label class="tick" for="k-sign"><input type="checkbox" id="k-sign" checked>your turned sign (694)</label>
-        <label class="tick" for="k-jump"><input type="checkbox" id="k-jump" checked>whether it can jump to something deeper</label>
-        <label class="tick" for="k-lean"><input type="checkbox" id="k-lean" checked>walls that borrow or share</label>
-        <label class="tick" for="k-each"><input type="checkbox" id="k-each">each wall by itself, not only how many hold</label>
+  <details><summary>The same as three Rubik's cubes, and the older words</summary>
+    <p class="small"><b>As it read at item 993.</b> The three cubes are one box of four ways, the tesseract of the next drawing (988). That the bulk pulls inward everywhere by the same amount is a premise (971). That every arrangement is there at once is your 820, and nothing derives it.</p>
+    <p>The bulk pulls inward everywhere by the same amount. Our plane and three walls push back. How much one pushes is how much the bend changes from one side of
+    it to the other. Each also shuts one direction. So with every sheet that a place lies on, one direction closes. Places held alike are one region (872). In each a universe is or could be, whether or not it could take our README.</p>
+    <figure style="margin-top:20px"><svg id="cube" viewBox="0 0 480 176" role="img" aria-label="Three Rubik cubes side by side: one side of our plane, our plane, the other side"></svg>
+        <figcaption class="small">Your Rubik's cube: each row of blocks, stacked, is a cube of 27 (exact for gravity). We stay at the centre however the layers turn. Every arrangement is
+          there at once, so what kind of place lies where is sharp, and which one of its kind it is, is a blur.</figcaption></figure></details>
+  <details><summary>Count the places for any bulk</summary>
+    <div class="card">
+    <div class="steps">
+        <label for="n1">Planes<input id="n1" type="number" inputmode="numeric" min="1" max="99" value="2"></label>
+        <label for="n2">Walls, first direction<input id="n2" type="number" inputmode="numeric" min="1" max="99" value="1"></label>
+        <label for="n3">Walls, second<input id="n3" type="number" inputmode="numeric" min="1" max="99" value="1"></label>
+        <label for="n4">Walls, third<input id="n4" type="number" inputmode="numeric" min="1" max="99" value="1"></label>
       </div>
+      <div class="nums"><div><b id="oreg">135</b><span>places (exact)</span></div><div class="us"><b id="opl">2</b><span>of them where four sheets cross</span></div>
+        <div><b id="orm">24</b><span>open rooms</span></div></div>
+      <p class="small">1, 1, 1, 1 is the shape as adopted. 2, 1, 1, 1 has position n's plane as well. 3, 3, 3, 3 has a neighbour on every side: 2,401 places, 81 of them where four sheets cross. The count doesn't say
+        whether the sums allow it as one arrangement held fixed, or whether it would come back when shaken.</p>
+    </div></details>
+  <details><summary>The twelve kinds</summary>
+    <table class="stack" id="kinds"><thead><tr><th>Lies on</th><th>Open directions</th><th>How many</th><th>What it is</th></tr></thead><tbody></tbody></table>
+    <p>You ruled that a turned sign makes another cell (694; a way to count, which nothing derives, 971). So each kind off our plane counts twice, once for each side. The places form a closed index: four coordinates,
+      three values each, all 81 filled and none missing.</p></details>
+  <details><summary>The depth, sounded in metres</summary>
+    <p>The region that the corridor lies in, from our plane down to the foot, the edge of what can ever reach us. Two soundings, for two sizes of ℓ. Each step down the ruler is a power of ten.</p>
+    <div class="sound">
+      <div class="lh"></div><div class="lh">Example: 0.67 nm</div><div class="lh">Largest: 10.6 µm</div>
+      <div class="ruler" id="ruler"></div><div class="lane" id="l0"></div><div class="lane" id="l1"></div>
     </div>
+    <p class="small">The foot lies between 29 and 55 nm, or between 0.41 and 0.77 mm: nearest with the most heat that the sky allows the bulk, farthest with dark energy alone (computed; the heat is
+      read). If your own field of 649 keeps a deeper plane at its depth, the foot comes up to some 9 nm, or 44 µm (823). Along the walls it comes within some 10⁻²⁴ to 10⁻²² m, all round our
+      place. We calculate nothing past it. It is no end of the bulk (959), and what lies there is open.</p></details>
+</div></section>
+
+<section class="band" id="tess"><div>
+  <h2>The same 81 places as a tesseract</h2>
+  <p class="shows"><b>Shows</b> who lies beside whom. <b>Doesn't show</b> sizes, or a wall round the bulk.</p>
+  <p>You asked how a tesseract works for our bulk's shape (988). <b>The map above is one: a box of four ways round our own place.</b> A tesseract has an inside, 8 cubes, 24 squares, 32 edges and 16 corners: 81 pieces. Each stands across one of our 81 places
+    <em class="s">(exact, for four sheets that cross at any angles)</em>. We are its inside, and the 16 open rooms begin at its corners. If the sheets have some width, our place is that box. Every universe's place is the inside of a box of its own.</p>
+  <div class="ctl"><fieldset class="seg"><legend>What to show</legend><div>
+    <label><input type="radio" name="ts" id="ts0" value="0" checked>Ours</label><label><input type="radio" name="ts" id="ts1" value="1">Ours and position n's</label>
+    <button type="button" id="tshold" style="min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);font:600 15px/1 'IBM Plex Sans',sans-serif;cursor:pointer">Hold the picture</button></div></fieldset></div>
+  <div class="tess">
+    <figure><canvas id="tsc" tabindex="0" role="img" aria-label="A small cube inside a big one, their corners joined by eight slanted lines. 81 dots mark the inside, the cubes, squares, edges and corners. The largest dot, in the middle, is our universe."></canvas>
+      <figcaption class="small" id="tscap">One arrangement, not the bulk. A key to who lies beside whom, and no wall round the bulk. The small cube and the big one are the two sides of our plane; the shade is the corridor's region. <b>The eye goes round, not the bulk.</b> Not to scale: walls reach 2×10¹⁶ to 5×10¹⁹ times less far than the depth, and we, the largest dot, are the smallest place.<span id="tscap2" hidden> Three cubes, one in the other: we lie between the small one and the middle one, position n between the middle one and the big one. The middle cube is the one both share, and the corridor runs through it. The big cube is drawn outermost, and still it lies inward, as every way from us does.</span></figcaption></figure>
     <div>
-      <div class="nums" style="margin-top:0"><div><b id="kn" aria-live="polite" style="font-size:52px"></b><span>regions that could be</span></div></div>
-      <p>The number counts our cuts, and not universes. Our count has 3,970. With each doubtful cut left out it is 109. With the finer ones that we could count it is 82,740. With no tick only the 16 ways are left. What is in a universe isn't counted here. So take the size and not the digits. A sky can also close on itself, in ways without end.
-        If we counted those too, there would be no last number.</p>
-      <p class="small">“Could be” means only that no law we know forbids it. We haven't shown that each can begin, or last. Being on the list doesn't make a kind likely.</p>
+      <div class="card" id="tsinfo" aria-live="polite"></div>
+      <p class="read">Tap a dot, or use the arrow keys. Drag to look from another side.</p>
+      <ul class="key"><li><i style="background:var(--us)"></i>us</li><li><i style="background:var(--h0)"></i>8 cubes</li><li><i style="background:var(--h1)"></i>24 squares</li><li><i style="background:var(--h3)"></i>32 edges</li><li><i style="background:var(--h4);border:1px solid var(--rule)"></i>16 corners: the open rooms</li></ul>
     </div>
   </div>
-  <h3 style="margin-top:36px">Where the eleven sit that we studied, and what we never looked at</h3>
-  <p>Each row is one amount, cut where a kind changes. The letters are your positions. Hatched stretches hold none of them, as we drew them. All eleven are ours with one or two amounts moved, and by both lists together they lie in seven regions, by the upper one alone in four.</p>
-  <p><b>Not settled for us:</b> whether our plane holds by itself, shares or borrows (705, 853); whether our space is open, flat or closed; a magnetic charge's angle; whether no line at all runs through our sky. So some hatched stretches may be ours. Beside us any universe as strong as we are would share with us, as c(n) would. Any weaker one down the depth would borrow from us, as d(n) would.</p>
-  <div class="strips" id="strips"></div>
-  <h3 style="margin-top:36px">Five of other kinds</h3>
-  <p class="small" style="margin-top:4px">Picked by hand, so that each can be told plainly. No law we know forbids them. By your 872 each would be a universe like any other.</p>
-  <div class="three" id="five"></div>
+  <div class="three">
+    <div class="card"><h3>What goes against it</h3><p>Any four cuts give 1, 8, 24, 32 and 16, so the count proves nothing by itself. And that there is a wider bulk stays a premise.</p></div>
+  </div>
+  <details><summary>Boxes in boxes, and the same pattern in the atom and in our own sky</summary>
+    <p><b>Lay box round box,</b> each round the last. Outward the nest is closed, for there is one top, and inward none of them is the last (988). So the bulk goes, too.</p>
+    <div class="three">
+    <div class="card"><h3>The atom fits it, piece by piece (990)</h3><p>Sixteen of hydrogen's waves are cut once along some of its four axes: left and right, front and back, up and down, in and out. They have 81 lobes, and those match the 81 pieces <em class="s">(exact)</em>. An open room is like one of the 16 lobes of 5f. But an electron is in all of its lobes at once, and a universe is in one place.</p></div>
+    <div class="card"><h3>Our own directions are cut, too (989)</h3><p>The first ripples did it. What they cut is gravity's own tide, which squeezes along some of our three ways and stretches along others. That makes the rooms, sheets, threads and knots of our sky: some 14, 54, 31 and 2 in 100 of all room today <em class="s">(read)</em>. Nothing stops there, and wide enough out all is even.</p></div>
+    </div>
+    <p><b>Against a common cause:</b> an atom has one wave with four cuts, the bulk four fields with one cut each. Gravity's tide could give an atom its three directions, but is some 10⁵⁴ times too weak <em class="s">(estimate)</em>.</p></details>
+</div></section>
+
+<section class="band alt" id="round"><div>
+  <h2>Who may lie round us</h2>
+  <p class="shows"><b>Shows</b> how gravity thins out from our place, in two of the four hidden directions. <b>Doesn't show</b> who is there, or how near: position n's plane is too close to us to draw.</p>
+  <div class="two" style="margin-top:20px">
+    <figure><svg id="hill" viewBox="0 0 520 540" role="img" aria-label="Strength of gravity round our place, seen in two of the four hidden directions. It is strongest where our plane and a wall cross, and falls off every way."></svg>
+      <figcaption class="small">Each rim has its share of our gravity. Down the page: the depth, in
+        steps of ℓ. Across: along a wall, in steps some 16 to 20 powers of ten shorter.</figcaption></figure>
+    <div>
+      <h3 id="weigh943">Whoever lies there weighs on us, and we on them</h3>
+      <p>A full sky with half our gravity weighs a quarter here: its share, squared. There ours weighs the other way round, four times as much
+        <em class="s">(exact, for any universe by its own values; 943, 945)</em>. By its own measure it can be as warm and as full as ours, if it has an eighth of our gravity or less.</p>
+      <p id="crowd948"><b>By its weight no universe is shut out for what it is, only for where it lies</b> <em class="s">(exact, 948)</em>.
+        Endlessly many fit, each unlike the next. The ones near us must be cold and light, all of them together. If every sheet pushes
+        outward, each is weaker than we are <em class="s">(exact)</em>. One in another arrangement shows nothing here at all.</p>
+      <p><b>One small step along a wall nobody with atoms like ours can be.</b> They would share our light, by every law of light we have, and we'd have made their electrons long ago. No law asks for a place there, either (961).</p>
+      <p><b>What goes against it:</b> nothing measured asks for a neighbour (948).</p>
+    </div>
+  </div>
+  <details><summary>The older words on neighbours, with the limits in numbers</summary>
+    <p class="small"><b>As it read at item 993.</b> The limits hold. A light of its own, for a place along a wall, was a law that we put in; every law of light we know denies it (961). How far the walls reach is our choice as well.</p>
+    <p>One gravity holds all places of one arrangement. So a full sky with a share of our gravity weighs that share squared here, and what it weighs for us, we weigh one over that for them
+    <em class="s">(exact, for any universe by its own values; your 943, 945 and 948)</em>. A sky as warm and as full as ours, by its own measure, wouldn't show here at an eighth of our gravity or less.
+    Read from here it only has to have begun much colder. However many lie round us, their warmth and matter just add up. The same gravity is what gives a README's energy leave to go over. It opens no
+        way by itself.</p>
+    <p><b>What may lie round us, over all values (947 to 949).</b> By its weight no universe is shut out by what it is, only by where it lies <em class="s">(exact)</em>: the deeper, the less it weighs
+    here. So endlessly many fit, each unlike the next. The ones near us must be cold and light, all of them together. One with atoms, light and stars like ours, down the depth, may weigh at most a twentieth to a fifth of our atoms at half our gravity, and a twenty-fifth to a fourteenth at a fifth of it, or we'd hear its merging pairs (948). If every sheet pushes outward, every neighbour is weaker than we are
+    <em class="s">(exact)</em>. One with a gravity of its own, or in another arrangement, shows nothing here at all. One small step along a wall a universe can stand on paper, if walls reach some ten grains and a law gives
+    it its own light, but only with a place like it along each of the three walls: three at least, or none. No law we have asks for such a place, and by every law of light we have it would share ours, so nobody with atoms like ours is there (961). The eight positions we worked are marks on this map, and not the map (948).
+    <b>Against it:</b> no neighbour is seated here but as a potential place, and nothing measured asks for one.</p>
+    <p class="small">Two of the four hidden directions, by a ruler along the two lines, for like sides. The rims join places where gravity is a half, a quarter, a tenth and
+        a hundredth of ours. Down the page: the depth, in steps of ℓ. Across: along a wall, in steps some 16 to 20 powers of ten shorter.</p></details>
+</div></section>
+
+<section class="band" id="chance"><div>
+  <h2>Down the depth gravity only gets weaker</h2>
+  <p class="shows"><b>Shows</b> what share of our gravity is left at each depth, on both sides of our plane. <b>Doesn't show</b> where universes are. For that print has two rules, and they disagree.</p>
+  <div class="wide" tabindex="0" role="region" aria-label="Gravity's chance over the depth, scrolls sideways"><svg id="Ch" role="img" aria-label="Gravity's chance against depth. It is highest at our plane, half at 0.35 of the scale where d(n) could be, a tenth at 1.15, and nought at the foot."></svg></div>
+  <p class="small hint">The picture is wider than your screen. Swipe it sideways.</p>
+  <label for="dep" class="small" style="display:block;margin-top:14px">How far down our depth: <b id="dl"></b></label>
+  <input id="dep" type="range" min="0" max="80" step="1" value="7">
+  <div class="nums" id="rd"></div>
+  <p id="depw"></p>
+  <p><b>By your 856 a universe is where the chance is best,</b> and gravity's is best at a top. That this wave tells where a whole universe is, is only our reading (971). <b>The foot</b> is the edge of what can
+    ever reach us, and no end of the bulk (965).</p>
+  <p id="valley"><b>No valley lies on the ways from our place</b> (959). A true valley between two tops takes one of four things: a hole's face, a sky that falls back, hidden ways that close like a ball, or something below nought (857, 953).</p>
+  <details><summary>The older words on the chance, the foot and the valleys</summary>
+    <p class="small"><b>As it read at item 993.</b> The numbers and the rule on valleys hold. This part was headed "A universe is where the chance is best": your rule of 856, which since 971 stands as a rule and no longer as a ground.</p>
+    <p>A universe's own gravity is the bulk's gravity times a chance: that of finding a quantum of gravity at its place, for each hidden room of its own <em class="s">(exact)</em>. So gravity
+    is a chance, and it has a best place: where a plane is a top. That can be one place of our 81, ours. That only the best place counts is your rule (856), and no result of
+    the sums.</p>
+    <p><b>c(n)</b> right beside us shares our top, if it is a plane as strong as ours. Then neither leans on the other, and neither has the top
+    alone. <b>d(n)</b> by depth is a potential place: a universe there would
+    need an arrangement in which it is the top. <b>The foot,</b> all round us, is the edge of what can ever reach us: there the chance is nought, if the bulk is cold <em class="s">(read)</em>. It is no end of the bulk. Outward every hidden way ends, at the top. Inward gravity only gets weaker and clocks slower, and from here nobody will ever see anything reach an end (959, 965).</p>
+    <p><b>And the valleys?</b> On the ways from our place there is none: inward gravity only gets weaker and clocks slower, and from here nobody will ever see anything reach an end (959). Between two universes a lowest place has as a rule to be paid for with
+    something below nought; it is free only where a hole sits with its clocks stopped (the bulk's own hole, if it was there from the start), or where the bulk itself ends, your lack of a
+    place (769), which doesn't stay open by itself <em class="s">(857; the rule is exact)</em>, or where the hidden ways close like a ball (953), which by your 959 ours don't. All other places are potential universes, so seen whole there are many summits with valleys
+    between, if universes sit in steps; the corridor's one hole makes a low place too, as any weight does, but both planes lie on the same side of it.</p>
+    <p><b>For your 856:</b> a toy bulk of eight dimensions in published work has just such a chance. It is nought outside a range and best at one end of it <em class="s">(read)</em>. <b>Against it:</b>
+    by every other chance we worked, the best is the strongest, the weakest or the fit, and never us.</p>
+    <p class="small">Your 852 stands at both edges: each is where nothing can be any more. At the foot and at the weak end the chance fades to nought. At the strong end it stops
+    short, at its greatest. In one grain of our own place the chance is <span id="gr"></span>. No chance of a universe is given here, because nothing we have chooses between
+    the two published rules.</p></details>
+</div></section>
+
+<section class="band alt" id="scale"><div>
+  <h2>Summit or slope is one scale</h2>
+  <p class="shows"><b>Shows</b> how alike a plane's two sides are, from alike to leaning on a stronger universe. <b>Doesn't show</b> where we lie on it. That isn't known (853).</p>
+  <div class="wide" tabindex="0" role="region" aria-label="The scale from summit to slope, scrolls sideways"><svg id="Sp" role="img" aria-label="A ruler from two sides alike to leaning on a stronger universe, with three small profiles of gravity across the depth and what is known of our place on it"></svg></div>
+  <p class="small hint">The picture is wider than your screen. Swipe it sideways.</p>
+  <p>You were right that it isn't one or the other (847). With like sides we are the top. Half alike is still a top of its own. At nought two universes are equal, and past it one leans on the other. Our gravity has been steady for 13.8 billion years, so if we lean, it is on one that lasts.</p>
+  <details><summary>The older words, and what today's data can tell</summary>
+    <p class="small"><b>As it read at item 993.</b> They hold. New since: our sides are alike if the bulk bends by one number on both, which is a premise (968). In the drawing, the bar for our dark energy comes from a law of ours that was dropped at 971. The bar for the trip comes from a sum that used a dropped way for light to fade, so it is owed again.</p>
+    <p>You were right that it isn't one or the other. The scale is how alike a plane's two sides are. Alike is the top. Half alike is still a top of its own, with a
+    third less gravity. At nought two universes are equal. Past it a universe leans on a stronger one. We take
+    ourselves to be at 1. That is still to be derived (705).</p>
+    <p>On this scale a stable place is long but not wide: the push has to fit just as sharply at every point of it. What makes it wide is weak gravity. The band of
+    pushes that last widens as 1 over gravity squared <em class="s">(exact, as a part of its own push)</em>. Even where stars can just be, it is 1 part in some
+    10⁶⁰; 3 × 10⁵¹.</p>
+    <p><b>If we leaned on another one,</b> and it went, our whole sky would fall in, within some 10⁻¹⁸; 10⁻¹⁴ s <em class="s">(exact law)</em>. Our gravity has been steady for 13.8 billion years. So we
+    have a top of our own, or we lean on one that lasts. <b>Can today's data tell?</b> You asked (853), and we looked. Two fine balances see no extra pull, so
+    they leave the whole scale open. Two very short distances would show that another universe is near, not whether it is the stronger one. Weight that we can't see doesn't
+    tell either. Their dead stars could: they would be lighter than ours, and dark.</p></details>
+  <details><summary>The numbers along the scale</summary>
+    <table class="stack" id="st"><thead><tr><th>How alike</th><th>Gravity, over like sides</th><th>Kept if a neighbour goes</th><th>Pull on a small hole</th></tr></thead><tbody></tbody></table>
+    <p class="small">"Kept" is for a neighbour one reach away. Gravity and pull are exact, for the same steeper side.</p></details>
 </div></section>
 
 <section class="band" id="board"><div>
   <h2>Every universe on one board of rulers</h2>
-  <p>Each upright line is one amount that a universe gets from the bulk. We run level across, at 1. Another universe leaves our line only
-    where it differs. Pick one, or tap its mark.</p>
+  <p class="shows"><b>Shows</b> eleven upright rulers, one for each amount, and each universe as a line across them. We run level, at 1. <b>Doesn't show</b> which universes there are. The ten beside us are only examples (948).</p>
+  <p>Another universe leaves our line only where it differs. Pick one, or tap its mark. </p>
   <div class="chips" id="chips" role="group" aria-label="Pick a universe"></div>
   <div class="wide" tabindex="0" role="region" aria-label="The board of rulers, scrolls sideways"><svg id="A" role="img" aria-label="Eleven upright rulers. Our universe is a level line at one. The other studied universes leave it at gravity, push, light, magnetism, the electron's charge, the neutrinos' weight, the sign or the shells."></svg></div>
   <p class="small hint">The picture is wider than your screen. Swipe it sideways.</p>
-  <p class="small">All rulers with numbers have one scale: how many times ours, by equal steps for equal factors. How alike the sides are, the walls' push and the
+  <div class="card" id="who" aria-live="polite" style="margin-top:18px"></div>
+  <p><b>Why do they differ?</b> You have answered that (827). Each universe is its own energy conditions and their amounts. All its gravity
+    comes from the bulk, in its own strength.</p>
+  <details><summary>How to read the board, and what is alike for all</summary>
+    <p class="small"><b>As it read at item 993.</b> It holds, but that the bulk has one constant is a premise since 971. The law of 729, which three rulers name and one of the sixteen cases goes by, was ours and was dropped then, too.</p>
+    <p>Each upright line is one amount that a universe gets from the bulk. We run level across, at 1. Another universe leaves our line only
+    where it differs. Pick one, or tap its mark.</p>
+    <p class="small">All rulers with numbers have one scale: how many times ours, by equal steps for equal factors. How alike the sides are, the walls' push and the
     lightest wall are worked for our universe only, so every line passes there at ours. For twice our gravity the walls push less by 1 part in 10³³ or finer, too
     little to draw. The dashed line is a second reading that the
     record keeps.</p>
-  <div class="card" id="who" aria-live="polite" style="margin-top:18px"></div>
-  <p><b>Why do they differ?</b> You have answered that (827). Each universe is its own energy conditions and their amounts. All its gravity comes from
+    <p><b>Why do they differ?</b> You have answered that (827). Each universe is its own energy conditions and their amounts. All its gravity comes from
     the bulk, in its own strength, and that goes with its place. The fields of the bulk are common to all. The leak is each one's own.</p>
-  <p><b>Alike for all, so they get no ruler:</b> the Planck beat, light's speed by one's own clock, the bulk's one gravity, its one constant,
-    and Planck's constant. These set the two edges.</p>
+    <p><b>Alike for all, so they get no ruler:</b> the Planck beat, light's speed by one's own clock, the bulk's one gravity, its one constant,
+    and Planck's constant. These set the two edges.</p></details>
   <details><summary>Every ruler in words: its range, and what it does to a life</summary>
     <table class="stack" id="rl"><thead><tr><th>Ruler</th><th>Range</th><th>To a life</th><th>How sure</th><th>Free or tied</th></tr></thead><tbody></tbody></table>
     <p class="small">One more has no line in the picture: what a universe starts with, its matter, heat and age. Matter makes a sky that falls in do
@@ -319,20 +513,24 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
     <p>The leak is the same number as gravity (by you, 656). Planck length, and light by the beat that all share, go as the root of gravity: 0.71 at
       half of ours. One amount of energy counts for 1.41 times as much there. By its own clock every universe finds our light speed
       (exact, for one arrangement held fixed for the sum). The value of your own field of 649 is 1.30 to 1.41 of ours at half our gravity (computed).</p></details>
-  <h3 style="margin-top:30px">Magnetism has a ruler of its own, with five scales</h3>
-  <p>The first three go along with gravity and light. The last two are magnetism's own. Only the lines through a universe's own sky have a direct
+  <details><summary>Magnetism has a ruler of its own, with five scales</summary>
+    <p class="small"><b>As it read at item 993.</b> It holds, but what a least pole weighs leans on how light fades off our plane, a law of ours that was dropped at 971.</p>
+    <p>The first three go along with gravity and light. The last two are magnetism's own. Only the lines through a universe's own sky have a direct
     hand in its life.</p>
   <div class="wide" tabindex="0" role="region" aria-label="Magnetism's five scales, scrolls sideways"><svg id="Mg" role="img" aria-label="Magnetism's five scales, each with our mark and those of other universes"></svg></div>
   <p class="small hint">The picture is wider than your screen. Swipe it sideways.</p>
-  <details><summary>The five scales in words</summary><ul class="plain" id="mgt"></ul></details>
-  <p class="small">How it steers the leak (exact, for a flat sky): what pushes across the depth keeps gravity close to the plane, and more leaks in.
+    <ul class="plain" id="mgt"></ul>
+    <p class="small">How it steers the leak (exact, for a flat sky): what pushes across the depth keeps gravity close to the plane, and more leaks in.
     What pulls along the depth lets gravity spread, and less leaks in. So both of your words fit, each in its own shape. In our shape
-    more gravity comes by walls that push less. In a room that lines go round, it comes by fewer lines, packed tighter.</p>
+    more gravity comes by walls that push less. In a room that lines go round, it comes by fewer lines, packed tighter.</p></details>
 </div></section>
 
 <section class="band" id="life"><div>
   <h2>How long each lasts, and the two edges</h2>
-  <p>Up is always how long a universe lasts. Across is the ruler you pick. The push comes first: it moves a life from a blink to no end at all.</p>
+  <p class="shows"><b>Shows</b> how long a universe lasts by its own clock, against the ruler you pick. The band runs from the smallest ℓ we worked (dark rim) to the largest. <b>Doesn't show</b> which pushes there really are.</p>
+  <p><b>The push decides.</b> Too small, and the sky falls in. If it just fits, it stands for ever. A hair over, and it thins out without end,
+    as ours does, unless it jumps to something deeper first. If all fall short by the same small part, the weak last longer and the strong go sooner: your map of 845
+    <em class="s">(exact, behind walls that push alike)</em>.</p>
   <div class="ctl">
     <label for="cut">The ruler that runs across<select id="cut">
       <option value="g">Gravity</option><option value="miss">How far its push is off</option><option value="sides">How alike its two sides are</option>
@@ -354,10 +552,6 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
   <input type="range" id="at" min="0" max="10" step="1" value="0">
   <p class="read" id="rd2" aria-live="polite"></p>
   <p id="say"></p>
-  <p class="small">The pale band runs from the smallest ℓ (dark rim) to the largest (light rim). Life is by each universe's own seconds. In them a Planck beat is longer where gravity is stronger, so the beat's line rises. The dots stand where the
-    switches put them; the nine marks are for the universe as named. Life lines are exact but for thin walls;
-    jumps are computed, for a wall half as heavy as the least that bars them.</p>
-
   <div class="card" style="margin-top:22px">
     <h3 id="mkn"></h3>
     <p class="small" style="margin-top:4px">In what way is it stable? Tap a mark for the words.</p>
@@ -365,12 +559,21 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
     <p class="read" id="mkw" aria-live="polite" style="background:var(--surface)"></p>
     <ul class="key"><li><i class="g F"></i>yes</li><li><i class="g H"></i>only if, or in part</li><li><i class="g E"></i>no</li><li><i class="g W"></i>not worked</li><li><i class="g N"></i>doesn't apply</li></ul>
   </div>
-  <p><b>Stable in a way that we aren't:</b> where light is weak every element lasts (y, e and b(n)). Where the neutrinos are heavy all 120 do (z(n)). The deepest universe
+  <p>None of the sixteen cases is stable in every way, ours included: our sky flies apart.</p>
+  <p><b>The strong edge, where existence ends:</b> all four sheets push alike, and the bulk has no more gravity to give. That is at 1.1 to 4.5 × 10¹⁶ times ours for the smallest ℓ, at 0.7
+    to 2.8 × 10¹⁹ for the largest. A universe there is only 2 to 4 of the bulk's least lengths wide.</p>
+  <p><b>The weak edge is gravity nought,</b> and nobody gets there. For each weak universe there is a weaker one <em class="s">(exact)</em>.</p>
+  <details><summary>The older words on the edges, and on what is stable</summary>
+    <p class="small"><b>As it read at item 993.</b> What no longer holds: that we would run on to the for-ever line by ourselves came from a law that we chose (665), dropped at 971. The strong edge needs one constant for the whole bulk, a premise. Which elements last goes by a rule of ours, and thorium and bismuth go against it (968).</p>
+    <p>Up is always how long a universe lasts. Across is the ruler you pick. The push comes first: it moves a life from a blink to no end at all.</p>
+    <p class="small">The pale band runs from the smallest ℓ (dark rim) to the largest (light rim). Life is by each universe's own seconds. In them a Planck beat is longer where gravity is stronger, so the beat's line rises. The dots stand where the
+    switches put them; the nine marks are for the universe as named. Life lines are exact but for thin walls;
+    jumps are computed, for a wall half as heavy as the least that bars them.</p>
+    <p><b>Stable in a way that we aren't:</b> where light is weak every element lasts (y, e and b(n)). Where the neutrinos are heavy all 120 do (z(n)). The deepest universe
     can't jump, whatever the wall. We are steady in our shape and in most of our matter. Our sky isn't: it flies apart.</p>
-  <p><b>So the stable region</b> that you guessed at 847 lies where three things meet: sides that give it a top of its own, a push at the fit or a hair over, and no light
+    <p><b>So the stable region</b> that you guessed at 847 lies where three things meet: sides that give it a top of its own, a push at the fit or a hair over, and no light
     wall.</p>
-
-  <div class="three">
+    <div class="three">
     <div class="card"><h3>Where existence ends</h3><p>All four sheets push alike. The bulk has no more gravity to give, and past that nothing can be. It lies at 1.1 to 4.5 × 10¹⁶
       times our gravity for the smallest ℓ, 0.7 to 2.8 × 10¹⁹ for the largest <em class="s">(exact on Einstein's law for four sheets at right angles; the walls' reach is our choice)</em>.</p><p>A universe there is
       2 to 4 of the bulk's grains wide. If its push is far off, it is gone in some 10 to 70 Planck beats <em class="s">(exact law)</em>. If it fits, we can't say how
@@ -381,8 +584,8 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
     <div class="card"><h3>Gravity nought</h3><p>The weak end. Every way to it ends alike: the plane's own bend gone, its push gone, its gravity gone. None gets there. For each weak universe
       there is a weaker one <em class="s">(exact)</em>. As you said at 673: never 0, only near it.</p><p>A hair past it the depth itself flies apart <em class="s">(read)</em>.</p></div>
   </div>
-  <p>By the law we chose for your light field (665) we would run on to the for-ever line by ourselves: we have it rest just where push and pull fit <em class="s">(computed, as long as 665
-    holds true)</em>.</p>
+    <p>By the law we chose for your light field (665) we would run on to the for-ever line by ourselves: we have it rest just where push and pull fit <em class="s">(computed, as long as 665
+    holds true)</em>.</p></details>
   <details><summary>All sixteen side by side</summary><div class="wide" tabindex="0" role="region" aria-label="Table of marks, scrolls sideways"><table class="grid9" id="all"></table></div></details>
   <details><summary>The two edges as sums, from the bulk's constants alone</summary><div class="sum">
     <p>grain: l₈⁶ = ħ G₈ / c³ &nbsp;&nbsp; one constant: κ² = 1/ℓ² + 1/a₁² + 1/a₂² + 1/a₃²</p>
@@ -394,163 +597,26 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
     <p><b>gravity nought</b> where κ² = 1/a₁² + 1/a₂² + 1/a₃²</p></div></details>
 </div></section>
 
-<section class="band alt" id="scale"><div>
-  <h2>Summit or slope is one scale</h2>
-  <p>You were right that it isn't one or the other. The scale is how alike a plane's two sides are. Alike is the top. Half alike is still a top of its own, with a
-    third less gravity. At nought two universes are equal. Past it a universe leans on a stronger one. We take
-    ourselves to be at 1. That is still to be derived (705).</p>
-  <div class="wide" tabindex="0" role="region" aria-label="The scale from summit to slope, scrolls sideways"><svg id="Sp" role="img" aria-label="A ruler from two sides alike to leaning on a stronger universe, with three small profiles of gravity across the depth and what is known of our place on it"></svg></div>
-  <p class="small hint">The picture is wider than your screen. Swipe it sideways.</p>
-  <p>On this scale a stable place is long but not wide: the push has to fit just as sharply at every point of it. What makes it wide is weak gravity. The band of
-    pushes that last widens as 1 over gravity squared <em class="s">(exact, as a part of its own push)</em>. Even where stars can just be, it is 1 part in some
-    10⁶⁰; 3 × 10⁵¹.</p>
-  <p><b>If we leaned on another one,</b> and it went, our whole sky would fall in, within some 10⁻¹⁸; 10⁻¹⁴ s <em class="s">(exact law)</em>. Our gravity has been steady for 13.8 billion years. So we
-    have a top of our own, or we lean on one that lasts. <b>Can today's data tell?</b> You asked (853), and we looked. Two fine balances see no extra pull, so
-    they leave the whole scale open. Two very short distances would show that another universe is near, not whether it is the stronger one. Weight that we can't see doesn't
-    tell either. Their dead stars could: they would be lighter than ours, and dark.</p>
-  <details><summary>The numbers along the scale</summary>
-    <table class="stack" id="st"><thead><tr><th>How alike</th><th>Gravity, over like sides</th><th>Kept if a neighbour goes</th><th>Pull on a small hole</th></tr></thead><tbody></tbody></table>
-    <p class="small">"Kept" is for a neighbour one reach away. Gravity and pull are exact, for the same steeper side.</p></details>
-</div></section>
-
-<section class="band" id="chance"><div>
-  <h2>A universe is where the chance is best</h2>
-  <p>A universe's own gravity is the bulk's gravity times a chance: that of finding a quantum of gravity at its place, for each hidden room of its own <em class="s">(exact)</em>. So gravity
-    is a chance, and it has a best place: where a plane is a top. That can be one place of our 81, ours. That only the best place counts is your rule (856), and no result of
-    the sums.</p>
-  <div class="wide" tabindex="0" role="region" aria-label="Gravity's chance over the depth, scrolls sideways"><svg id="Ch" role="img" aria-label="Gravity's chance against depth. It is highest at our plane, half at 0.35 of the scale where d(n) could be, a tenth at 1.15, and nought at the foot."></svg></div>
-  <p class="small hint">The picture is wider than your screen. Swipe it sideways.</p>
-  <label for="dep" class="small" style="display:block;margin-top:14px">How far down our depth: <b id="dl"></b></label>
-  <input id="dep" type="range" min="0" max="80" step="1" value="7">
-  <div class="nums" id="rd"></div>
-  <p id="depw"></p>
-  <p><b>c(n)</b> right beside us shares our top, if it is a plane as strong as ours. Then neither leans on the other, and neither has the top
-    alone. <b>d(n)</b> by depth is a potential place: a universe there would
-    need an arrangement in which it is the top. <b>The foot,</b> all round us, is the edge of what can ever reach us: there the chance is nought, if the bulk is cold <em class="s">(read)</em>. It is no end of the bulk. Outward every hidden way ends, at the top. Inward gravity only gets weaker and clocks slower, and from here nobody will ever see anything reach an end (959, 965).</p>
-  <p id="valley"><b>And the valleys?</b> On the ways from our place there is none: inward gravity only gets weaker and clocks slower, and from here nobody will ever see anything reach an end (959). Between two universes a lowest place has as a rule to be paid for with
-    something below nought; it is free only where a hole sits with its clocks stopped (the bulk's own hole, if it was there from the start), or where the bulk itself ends, your lack of a
-    place (769), which doesn't stay open by itself <em class="s">(857; the rule is exact)</em>, or where the hidden ways close like a ball (953), which by your 959 ours don't. All other places are potential universes, so seen whole there are many summits with valleys
-    between, if universes sit in steps; the corridor's one hole makes a low place too, as any weight does, but both planes lie on the same side of it.</p>
-  <p><b>For your 856:</b> a toy bulk of eight dimensions in published work has just such a chance. It is nought outside a range and best at one end of it <em class="s">(read)</em>. <b>Against it:</b>
-    by every other chance we worked, the best is the strongest, the weakest or the fit, and never us.</p>
-  <p class="small">Your 852 stands at both edges: each is where nothing can be any more. At the foot and at the weak end the chance fades to nought. At the strong end it stops
-    short, at its greatest. In one grain of our own place the chance is <span id="gr"></span>. No chance of a universe is given here, because nothing we have chooses between
-    the two published rules.</p>
-</div></section>
-
-<section class="band alt" id="regions"><div>
-  <h2>The 81 places round us, in 8 regions</h2>
-  <p>The bulk pulls inward everywhere by the same amount. Our plane and three walls push back. How much one pushes is how much the bend changes from one side of
-    it to the other. Each also shuts one direction. So with every sheet that a place lies on, one direction closes. Places held alike are one region (872). In each a universe is or could be, whether or not it could take our README.</p>
-  <p>Tap a place. The number is how many directions are open in it.</p>
-  <div class="two" style="margin-top:20px">
-    <div class="gridwrap">
-      <div class="colh"><span>one side of wall 2</span><span>on wall 2</span><span>other side of wall 2</span></div>
-      <div class="g81" id="g81"></div>
-      <p class="small">In each block of nine, up and down goes across wall 1, left and right across wall 3.</p>
-      <ul class="key">
-        <li><i style="background:var(--us)"></i>4: our universe</li><li><i style="background:var(--h0)"></i>5</li>
-        <li><i style="background:var(--h1)"></i>6</li><li><i style="background:var(--h3)"></i>7</li>
-        <li><i style="background:var(--h4);border:1px solid var(--rule)"></i>8: the open rooms</li>
-      </ul>
-    </div>
-    <div>
-      <div class="card" id="info" aria-live="polite"></div>
-      <figure style="margin-top:20px"><svg id="cube" viewBox="0 0 480 176" role="img" aria-label="Three Rubik cubes side by side: one side of our plane, our plane, the other side"></svg>
-        <figcaption class="small">Your Rubik's cube: each row of blocks, stacked, is a cube of 27 (exact for gravity). We stay at the centre however the layers turn. Every arrangement is
-          there at once, so what kind of place lies where is sharp, and which one of its kind it is, is a blur.</figcaption></figure>
-    </div>
-  </div>
-  <h3 id="weigh943" style="margin-top:26px">Whoever lies there weighs on us, and we on them</h3>
-  <p>One gravity holds all places of one arrangement. So a full sky with a share of our gravity weighs that share squared here, and what it weighs for us, we weigh one over that for them
-    <em class="s">(exact, for any universe by its own values; your 943, 945 and 948)</em>. A sky as warm and as full as ours, by its own measure, wouldn't show here at an eighth of our gravity or less.
-    Read from here it only has to have begun much colder. However many lie round us, their warmth and matter just add up. The same gravity is what gives a README's energy leave to go over. It opens no
-        way by itself.</p>
-  <p id="crowd948"><b>What may lie round us, over all values (947 to 949).</b> By its weight no universe is shut out by what it is, only by where it lies <em class="s">(exact)</em>: the deeper, the less it weighs
-    here. So endlessly many fit, each unlike the next. The ones near us must be cold and light, all of them together. One with atoms, light and stars like ours, down the depth, may weigh at most a twentieth to a fifth of our atoms at half our gravity, and a twenty-fifth to a fourteenth at a fifth of it, or we'd hear its merging pairs (948). If every sheet pushes outward, every neighbour is weaker than we are
-    <em class="s">(exact)</em>. One with a gravity of its own, or in another arrangement, shows nothing here at all. One small step along a wall a universe can stand on paper, if walls reach some ten grains and a law gives
-    it its own light, but only with a place like it along each of the three walls: three at least, or none. No law we have asks for such a place, and by every law of light we have it would share ours, so nobody with atoms like ours is there (961). The eight positions we worked are marks on this map, and not the map (948).
-    <b>Against it:</b> no neighbour is seated here but as a potential place, and nothing measured asks for one.</p>
-  <div class="two" style="margin-top:26px">
-    <figure><svg id="hill" viewBox="0 0 520 540" role="img" aria-label="Strength of gravity round our place, seen in two of the four hidden directions. It is strongest where our plane and a wall cross, and falls off every way."></svg>
-      <figcaption class="small">Two of the four hidden directions, by a ruler along the two lines, for like sides. The rims join places where gravity is a half, a quarter, a tenth and
-        a hundredth of ours. Down the page: the depth, in steps of ℓ. Across: along a wall, in steps some 16 to 20 powers of ten shorter.</figcaption></figure>
-    <div class="card">
-      <h3>Count it for any bulk</h3>
-      <div class="steps">
-        <label for="n1">Planes<input id="n1" type="number" inputmode="numeric" min="1" max="99" value="2"></label>
-        <label for="n2">Walls, first direction<input id="n2" type="number" inputmode="numeric" min="1" max="99" value="1"></label>
-        <label for="n3">Walls, second<input id="n3" type="number" inputmode="numeric" min="1" max="99" value="1"></label>
-        <label for="n4">Walls, third<input id="n4" type="number" inputmode="numeric" min="1" max="99" value="1"></label>
-      </div>
-      <div class="nums"><div><b id="oreg">135</b><span>places (exact)</span></div><div class="us"><b id="opl">2</b><span>of them where four sheets cross</span></div>
-        <div><b id="orm">24</b><span>open rooms</span></div></div>
-      <p class="small">1, 1, 1, 1 is the shape as adopted. 2, 1, 1, 1 has position n's plane as well. 3, 3, 3, 3 has a neighbour on every side: 2,401 places, 81 of them where four sheets cross. The count doesn't say
-        whether the sums allow it as one arrangement held fixed, or whether it would come back when shaken.</p>
-    </div>
-  </div>
-  <details><summary>The twelve kinds</summary>
-    <table class="stack" id="kinds"><thead><tr><th>Lies on</th><th>Open directions</th><th>How many</th><th>What it is</th></tr></thead><tbody></tbody></table>
-    <p>You ruled that a turned sign makes another cell, so each kind off our plane counts twice, once for each side. The places form a closed index: four coordinates,
-      three values each, all 81 filled and none missing.</p></details>
-  <details><summary>The depth, sounded in metres</summary>
-    <p>The region that the corridor lies in, from our plane down to the bulk's own face. Two soundings, for two sizes of ℓ. Each step down the ruler is a power of ten.</p>
-    <div class="sound">
-      <div class="lh"></div><div class="lh">Example: 0.67 nm</div><div class="lh">Largest: 10.6 µm</div>
-      <div class="ruler" id="ruler"></div><div class="lane" id="l0"></div><div class="lane" id="l1"></div>
-    </div>
-    <p class="small">The foot lies between 29 and 55 nm, or between 0.41 and 0.77 mm: nearest with the most heat that the sky allows the bulk, farthest with dark energy alone (computed; the heat is
-      read). If your own field of 649 keeps a deeper plane at its depth, the foot comes up to some 9 nm, or 44 µm (823). Along the walls it comes within some 10⁻²⁴ to 10⁻²² m, all round our
-      place. We calculate nothing past it, as you ruled.</p></details>
-</div></section>
-
-<section class="band" id="tess"><div>
-  <h2>The same 81 places as a tesseract</h2>
-  <p>You asked how a tesseract works for our bulk's shape (988). <b>The map above is one: a box of four ways round our own place.</b> A tesseract has an inside, 8 cubes, 24 squares, 32 edges and 16 corners: 81 pieces. Each stands across one of our 81 places
-    <em class="s">(exact, for four sheets that cross at any angles)</em>. We are its inside, and the 16 open rooms begin at its corners. If the sheets have some width, our place is that box. Every universe's place is the inside of a box of its own.</p>
-  <div class="ctl"><fieldset class="seg"><legend>What to show</legend><div>
-    <label><input type="radio" name="ts" id="ts0" value="0" checked>Ours</label><label><input type="radio" name="ts" id="ts1" value="1">Ours and position n's</label>
-    <button type="button" id="tshold" style="min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);font:600 15px/1 'IBM Plex Sans',sans-serif;cursor:pointer">Hold the picture</button></div></fieldset></div>
-  <div class="tess">
-    <figure><canvas id="tsc" tabindex="0" role="img" aria-label="A small cube inside a big one, their corners joined by eight slanted lines. 81 dots mark the inside, the cubes, squares, edges and corners. The largest dot, in the middle, is our universe."></canvas>
-      <figcaption class="small" id="tscap">One arrangement, not the bulk. A key to who lies beside whom, and no wall round the bulk. The small cube and the big one are the two sides of our plane; the shade is the corridor's region. <b>The eye goes round, not the bulk.</b> Not to scale: walls reach 2×10¹⁶ to 5×10¹⁹ times less far than the depth, and we, the largest dot, are the smallest place.<span id="tscap2" hidden> Three cubes, one in the other: we lie between the small one and the middle one, position n between the middle one and the big one. The middle cube is the one both share, and the corridor runs through it. The big cube is drawn outermost, and still it lies inward, as every way from us does.</span></figcaption></figure>
-    <div>
-      <div class="card" id="tsinfo" aria-live="polite"></div>
-      <p class="read">Tap a dot, or use the arrow keys. Drag to look from another side.</p>
-      <ul class="key"><li><i style="background:var(--us)"></i>us</li><li><i style="background:var(--h0)"></i>8 cubes</li><li><i style="background:var(--h1)"></i>24 squares</li><li><i style="background:var(--h3)"></i>32 edges</li><li><i style="background:var(--h4);border:1px solid var(--rule)"></i>16 corners: the open rooms</li></ul>
-    </div>
-  </div>
-  <div class="three">
-    <div class="card"><h3>The atom fits it, piece by piece (990)</h3><p>Sixteen of hydrogen's waves are cut once along some of its four axes: left and right, front and back, up and down, in and out. They have 81 lobes, and those match the 81 pieces <em class="s">(exact)</em>. An open room is like one of the 16 lobes of 5f. But an electron is in all of its lobes at once, and a universe is in one place.</p></div>
-    <div class="card"><h3>Our own directions are cut, too (989)</h3><p>The first ripples did it. What they cut is gravity's own tide, which squeezes along some of our three ways and stretches along others. That makes the rooms, sheets, threads and knots of our sky: some 14, 54, 31 and 2 in 100 of all room today <em class="s">(read)</em>. Nothing stops there, and wide enough out all is even.</p></div>
-    <div class="card"><h3>What goes against it</h3><p>Any four cuts give 1, 8, 24, 32 and 16, so the count proves nothing by itself. An atom has one wave with four cuts, the bulk four fields with one cut each. Gravity's tide could give an atom its three directions, but is some 10⁵⁴ times too weak <em class="s">(estimate)</em>. And that there is a wider bulk stays a premise.</p></div>
-  </div>
-</div></section>
-
-<section class="band" id="why"><div class="two">
-  <div>
-    <h2>How each region varies, why, and how many there are</h2>
-    <p>Why the values differ is your answer of 827, above. How they vary is worked:</p>
-    <ul class="plain">
-      <li><b>Inside one of the 81 places</b> one number runs, the depth factor. Gravity, Planck length and light go down together. The Planck beat stays <em class="s">(exact, for one arrangement held fixed for the sum)</em>.</li>
-      <li><b>From place to place</b> the bend steps, by what each sheet pushes <em class="s">(exact)</em>.</li>
-      <li><b>From universe to universe</b> it is the push of the walls. Let them push less by 1 part in 10³³ to 10⁴⁰, and gravity is twice ours <em class="s">(exact)</em>. But then
-        that universe's own plane has to push twice as hard too, all of it. No law we have makes it do so. The balance of 653 asks for just that; it isn't proved.</li>
-    </ul>
-    <p><b>How many are there?</b> 8 by their amounts, at 81 places, in the shape as adopted; 9, at 135, with position n's plane. <a href="#many">Some thousands could be</a>.</p>
-    <p><b>How many places should there be?</b> By your endless planes, and your 958, there is no last number, and one constant allows it <em class="s">(exact, for a flat sky)</em>. Past each plane the depth bends more, and
-      the walls push a hair less. We had said "81 and no more". That was our mistake. With our dark energy the depth ends at the foot by our sky's own moment, and some 10¹⁹; 5 × 10²¹ grains fit in.</p>
-    <p class="small">At most two of those planes are as strong as the top. All others are weaker and lean on it. If every universe is to be as strong as ours in one arrangement, sheets that push inward
-      have to lie between them, and nothing ordinary makes such sheets. Then each brings 256 places, not 16.</p>
-  </div>
-  <figure><svg id="Str" role="img" aria-label="A stair of planes down the depth. Past each one gravity falls off more steeply, while the bulk keeps one constant."></svg>
-    <figcaption class="small">An example with one constant: a universe on every step. Where the steps lie is our choice; what the walls do is worked (exact).</figcaption>
-    <table class="stack" id="stt"><thead><tr><th>Plane</th><th>Bend past it</th><th>Its gravity</th><th>Walls less by</th></tr></thead><tbody></tbody></table></figure>
-</div></section>
-
 <section class="band alt" id="ways"><div class="two">
   <div>
-    <h2>The corridors</h2>
+    <h2>The corridor</h2>
+  <p class="shows"><b>Shows</b> the one hole that both planes run into, cut through. The hole is the README itself (830). <b>Doesn't show</b> its true size, or how it begins.</p>
+    <p><b>By the corridor a README goes from us to position n,</b> which isn't built far away but realized here, while the corridor exists (your 126). By your 860 the law for that is the one that describes a superposition. Working it out comes next.
+      The sharing, entanglement, comes first (your 842). On paper it makes the hole the corridor (your guess at 833), by a rule dropped at 971.</p>
+    <p><b>In the bulk the README is at both positions at once</b> (your 724 and 966). It witnesses itself at position n, and that ends it (740).</p>
+    <p><b>Neither face is part of its place.</b> Black here and white there is one object, and each face is a temporary opening in the edge of
+      its sky (your 758, 985 and 986). </p>
+    <p><b>What goes against it.</b> Three things can't all hold: a hole of the README's own size, a README that gets out by the white face, and
+      a quiet sky at position n, with nothing near that face (984). By known law the way out closes after 44 to 49 beats in the one hole, and after about 64 in a hole without its magnetic lines; the leaving takes 4 × 10¹⁸ or more (850, 985).
+      A beat is light's time over the hole's radius. If the opening comes and goes with the README nothing has to wait, but nothing known is so fast. A much roomier hole gets by on paper, for two million times the energy (971).</p>
+  </div>
+  <figure><svg id="Hole" viewBox="0 0 480 214" role="img" aria-label="Our plane and position n's plane lie side by side and both run into one hole"></svg>
+    <figcaption class="small">Seen from either side it is the same hole. On paper its own magnetic lines hold it midway (834), but that
+      sum leans on a law dropped at 971 and is owed again. How far apart the planes lie goes by a limit that we chose.</figcaption></figure>
+</div>
+<div>
+  <details><summary>The older words on the corridor, and what a place costs</summary>
+    <p class="small"><b>As it read at item 993.</b> What no longer holds: that the corridor keeps the white edge open is a law that we put in by hand, dropped at 971, and by your 985 the opening is no part of position n. What rests c(n)'s plane is worked since (938). The sum on cost stands. The sums on how the lines hold the hole, and on how steep a slope it bears, used a way for light to fade that was dropped at 971, so they are owed again; and how far apart the planes lie goes by a limit that we chose.</p>
     <p><b>Position n isn't built far away.</b> By you it is realized here, for as long as the corridor exists (126, 859). The law for that is the one that describes a superposition (by you, 860). Gravity's own law is of that kind if it is read as a quantum law, which no data show yet. On paper it leads the README from here to n, if n's plane is there already. Why only for so long as the corridor exists, it doesn't say (903).</p>
     <p><b>Sharing comes first.</b> By you (842) the two positions are entangled first, and then the corridor opens. What reaches both is the bulk's fields. They are common to all.</p>
     <p><b>One hole that both planes run into.</b> That is the shape which fits your 830 to 832. The planes lie 1.2 to 2.0 hole radii apart (computed), 1 to 2 × 10⁻¹⁷; 3 to 4 × 10⁻¹⁶ m. The hole's own lines
@@ -564,26 +630,35 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
       holds it open, that is a law of its own, which we have put in and not found. It lasts about long enough at the smallest ℓ and not at the largest.</p>
     <p><b>What a place costs.</b> A bare narrow spot costs more, the stronger gravity is where it lies. Beside us, where you put position n (126), it is ours (exact).</p>
     <table id="bill" style="max-width:420px"><thead><tr><th>Gravity where the spot lies</th><th>Its bill, over ours</th></tr></thead><tbody></tbody></table>
-    <p class="small">Exact law: the root of gravity there. The bill belongs to the narrow shape (836). Our light doesn't pass there, so it doesn't bear it (835).</p>
-  </div>
-  <div>
-    <figure><svg id="Hole" viewBox="0 0 480 214" role="img" aria-label="Our plane and position n's plane lie side by side and both run into one hole"></svg>
-      <figcaption class="small">The one hole, cut through. Seen from either side it is the same hole.</figcaption></figure>
+    <p class="small">Exact law: the root of gravity there. The bill belongs to the narrow shape (836). Our light doesn't pass there, so it doesn't bear it (835).</p></details>
+  <details><summary>Your combed ball</summary>
+    <p class="small"><b>As it read at item 993.</b> It holds: the ball forces no corridor and keeps none open.</p>
     <figure style="margin-top:26px"><svg id="ball" viewBox="0 0 480 170" role="img" aria-label="A ball combed from its left end to its right end. The first hair goes in at the left, the last hair comes out at the right."></svg>
       <figcaption class="small">Your combed ball. Our plane with all its walls' directions is the surface that the corridors run along. What streams through the bulk and stops nowhere stands up on it, in all
         once going in and once coming out. The two fit at any two places. On the whole bulk they can be born and end together; on this surface alone they can't cancel. The bulk as a whole can be combed
-        without any end, so this forces no corridor and keeps none open.</figcaption></figure>
-  </div>
+        without any end, so this forces no corridor and keeps none open.</figcaption></figure></details>
 </div></section>
 
 <section class="band" id="cells"><div>
-  <h2>The 36 places, in the elements and in gravity</h2>
-  <p>Your first 36 are places of the periodic table: the wall chart's first three rows have 36 spots where no element stands. You asked how
+  <h2>Gravity's 36 parts</h2>
+  <p class="shows"><b>Shows</b> which of the 36 are on at a moment of the README's trip, or at a place of the map. In the trip <i>ours 1</i> leads outward from the hole. <b>Doesn't show</b> anything measured on a trip. Of the 36 themselves ten are measured, one has a limit, and 25 come from the shape.</p>
+  <p>Gravity in eight directions has one part for each pair of them, each with itself too: 10 are ours, 10 the hidden four's, and 16 go between <em class="s">(exact)</em>. Eight are always on: how fast clocks go, and how long a step is each way. The other 28 are
+    nought until energy or a push crosses. If gravity is quantum, none stays quite nought (983).</p>
+  <p><b>The same 36 are moves</b> (your 902 and 905). A bulk that holds a gravity like ours keeps 10, 11, 12, 13 or 16 of
+    them, never all. It always loses the sixteen that would tip our four directions into the hidden ones <em class="s">(proved by hand, for a flat
+    sky, if light finds the hidden ways flat and none is glued to itself; 983, 991)</em>. So in our bulk they compare places and carry nobody.</p>
+  <div class="ctl"><label for="gm">The moment<select id="gm"></select></label><label for="gr36">The place<select id="gr36"></select></label></div>
+  <div class="two" style="margin-top:6px"><div><div class="g36" id="g36"></div>
+    <ul class="key"><li><i class="on"></i>always on</li><li><i class="s0"></i>nought</li><li><i class="lit"></i>switched on at this moment</li></ul></div>
+    <div class="card" id="gc" aria-live="polite" style="margin-top:14px"></div></div>
+  <details><summary>The 36 places of the periodic table</summary>
+    <p class="small"><b>As it read at item 993.</b> These aren't gravity's 36: laws join the two, not places (871). Which seat stands in which column is only a way to draw it (968). The rest holds.</p>
+    <p>Your first 36 are places of the periodic table: the wall chart's first three rows have 36 spots where no element stands. You asked how
     each of them differs, why, and whether this map can trace them (864).</p>
-  <p><b>Yes, but for one law.</b> Each of the 36 has a name of its own, and there are five reasons. Eleven can be traced. Twenty-five are orbits that light's kind of pull doesn't make. They have no number, so there is nothing to
+    <p><b>Yes, but for one law.</b> Each of the 36 has a name of its own, and there are five reasons. Eleven can be traced. Twenty-five are orbits that light's kind of pull doesn't make. They have no number, so there is nothing to
     trace, in any universe. Ten are real places with no electron in them yet, and one is helium's, which the chart draws at the row's far end. Those eleven go with
     light's strength and with magnetism's lines, and hardly with gravity. In e(n), where light is weaker, they lie a tenth as deep and 3.3 times as wide. Where the places read as ours, only the bulk needs to know the difference (by you, 865). The missing law is z(n)'s (869).</p>
-  <div class="ctl">
+    <div class="ctl">
     <label for="cu">The universe<select id="cu"></select></label>
     <label for="cl">Magnetic lines through the atom: <b id="clr" style="color:var(--ink)"></b><input type="range" id="cl" min="10" max="20.4" step="0.05" value="10"></label>
   </div>
@@ -603,22 +678,119 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
           order: the atom's own 2p, then its own 3d, go in where the chart asks for 1p, 1d and 2d.</figcaption></figure>
     </div>
   </div>
-  <details><summary>What the lines do, step by step</summary>
+    <details><summary>What the lines do, step by step</summary>
     <table class="stack" id="ct"><thead><tr><th>In our universe</th><th>What happens</th><th>How sure</th></tr></thead><tbody></tbody></table>
     <p class="small">In another universe the same happens at fewer or more lines, by the square of its light's strength: in e(n) at 0.093 of ours. The six and the four go by its fourth power, 0.0087 (exact laws). If the lines run the other way, read column 12 for column 3. Dead stars have
       such lines (read), and so has the corridor's own hole, a few thousandths of a millimetre off, though its glow would take an atom apart (computed).</p></details>
-  <h3 style="margin-top:34px">Gravity's own 36 parts</h3>
-  <p>Gravity in eight directions has 36 parts too, one for each pair of directions, each with itself too. They aren't the same 36. Here nothing is shut for good. Eight are always on: how fast clocks go,
-    and how long a step is each way. The other 28 are nought until something crosses. Pick a moment of the README's trip, or a place on the map, and tap a part. In the trip <i>ours 1</i> leads outward from the hole.</p>
-  <div class="ctl"><label for="gm">The moment<select id="gm"></select></label><label for="gr36">The place<select id="gr36"></select></label></div>
-  <div class="two" style="margin-top:6px"><div><div class="g36" id="g36"></div>
-    <ul class="key"><li><i class="on"></i>always on</li><li><i class="s0"></i>nought</li><li><i class="lit"></i>switched on at this moment</li></ul></div>
-    <div class="card" id="gc" aria-live="polite" style="margin-top:14px"></div></div>
+    <p>Gravity in eight directions has 36 parts too, one for each pair of directions, each with itself too. They aren't the same 36. Here nothing is shut for good. Eight are always on: how fast clocks go,
+    and how long a step is each way. The other 28 are nought until something crosses. Pick a moment of the README's trip, or a place on the map, and tap a part. In the trip <i>ours 1</i> leads outward from the hole.</p></details>
+</div></section>
+
+<section class="band alt" id="many"><div>
+  <h2>How many there are, and how many there could be</h2>
+  <p>A place is what its amounts are, and all cells and regions are built from this (your 872). A <b>region</b> is a stretch of amounts in
+    which nothing changes its kind. The cuts between are our choice, so take a count's size and not its digits.</p>
+  <table class="stack" id="mt" style="max-width:900px"><thead><tr><th>What</th><th>How many</th><th>How sure</th></tr></thead><tbody></tbody></table>
+  <details><summary>How a place can be held: 16 ways, and 8 of them are here</summary>
+    <div class="two" style="margin-top:8px">
+    <div>
+      <h3>How a place can be held: 16 ways, and 8 of them are here</h3>
+      <p>Four hidden directions run off from every place. Our plane can shut one, and three walls can shut one each. Lit boxes are in the one arrangement that we built, with the number of places. The others ask for
+        more planes, and by your 123 the bulk has them without end. With one more like ours beside us, we would share. Tap one.</p>
+      <div class="w16" id="w16"></div>
+      <p class="small">The small number is how many directions are open, our own four among them. Walls, too, could borrow or share. We haven't worked that yet. With it there would be 80 ways.</p>
+    </div>
+    <div class="card" id="wc" aria-live="polite"></div>
+  </div></details>
+  <details><summary>Count it by what you tell apart</summary>
+    <div class="two" style="margin-top:8px">
+    <div>
+      <h3>Count it by what you tell apart</h3>
+      <p class="small" style="margin-top:4px">How a place is held always counts. Tick what else should make a kind of its own.</p>
+      <div style="margin-top:6px">
+        <label class="tick" for="k-push"><input type="checkbox" id="k-push" checked>its push: too small, fitting, or over</label>
+        <label class="tick" for="k-sky"><input type="checkbox" id="k-sky" checked>its sky: its space's own curve, its stuff, and what becomes of it</label>
+        <label class="tick" for="k-sign"><input type="checkbox" id="k-sign" checked>your turned sign (694)</label>
+        <label class="tick" for="k-jump"><input type="checkbox" id="k-jump" checked>whether it can jump to something deeper</label>
+        <label class="tick" for="k-lean"><input type="checkbox" id="k-lean" checked>walls that borrow or share</label>
+        <label class="tick" for="k-each"><input type="checkbox" id="k-each">each wall by itself, not only how many hold</label>
+      </div>
+    </div>
+    <div>
+      <div class="nums" style="margin-top:0"><div><b id="kn" aria-live="polite" style="font-size:52px"></b><span>regions that could be</span></div></div>
+      <p>The number counts our cuts, and not universes. Our count has 3,970. With each doubtful cut left out it is 109. With the finer ones that we could count it is 82,740. With no tick only the 16 ways are left. What is in a universe isn't counted here. So take the size and not the digits. A sky can also close on itself, in ways without end.
+        If we counted those too, there would be no last number.</p>
+      <p class="small">“Could be” means only that no law we know forbids it. We haven't shown that each can begin, or last. Being on the list doesn't make a kind likely.</p>
+    </div>
+  </div></details>
+  <details><summary>Where the eleven sit that we studied, and what we never looked at</summary>
+    <p class="small"><b>As it read at item 993.</b> It holds. By your 948 the eleven are only examples, so a hatched stretch is one that we never looked at.</p>
+    <p>Each row is one amount, cut where a kind changes. The letters are your positions. Hatched stretches hold none of them, as we drew them. All eleven are ours with one or two amounts moved, and by both lists together they lie in seven regions, by the upper one alone in four.</p>
+  <p><b>Not settled for us:</b> whether our plane holds by itself, shares or borrows (705, 853); whether our space is open, flat or closed; a magnetic charge's angle; whether no line at all runs through our sky. So some hatched stretches may be ours. Beside us any universe as strong as we are would share with us, as c(n) would. Any weaker one down the depth would borrow from us, as d(n) would.</p>
+  <div class="strips" id="strips"></div></details>
+  <details><summary>Five of other kinds</summary>
+    <p class="small"><b>As it read at item 993.</b> It holds. These are examples too.</p>
+    <p class="small" style="margin-top:4px">Picked by hand, so that each can be told plainly. No law we know forbids them. By your 872 each would be a universe like any other.</p>
+  <div class="three" id="five"></div></details>
+  <details><summary>The older words, and the families</summary>
+    <p class="small"><b>As it read at item 993.</b> What no longer holds: that a region is one hole from which its universes were born (896), and that c(n) was born beside us. Nothing bears them out, and no row leans on them (971). What would join us to another arrangement is written since, on paper: the law across takes a README to position n if n's plane is there already and shares the bulk's gravity (903, 914).</p>
+    <p>A place is what its amounts are, and by you all cells and regions are built from this (872). By a <b>region</b> we mean a stretch of amounts in which nothing changes its kind, and by a <b>cell</b> one universe (687). That cut is ours. By your 852 a region ends where nothing can be. Drawn so, all of these hang in one piece, or two with your turned sign.
+    A universe is one whether or not it could take our README. So nothing in this count asks for atoms, stars or a long life.</p>
+    <p><b>Families.</b> By M a region is one hole, its universes were born from it, and the bulk is all arrangements at once. By the sums one hole gives one law and two sorts by sign: x(n), and c(n) if the field that makes our plane has a second place of rest. As a shape it shows two universes, any number under open skies; as a sum, as many pairs as it has ways. None in another arrangement weighs on us. What would join us to one is owed. The hole is put in.
+    <em class="s">(In at your word, 903, on your 896 and 897. The shape is exact; that a hole and its sum are one thing is a guess in print.)</em></p></details>
+</div></section>
+
+<section class="band" id="why"><div class="two">
+  <div>
+    <h2>How each region varies, and why</h2>
+  <p class="shows"><b>Shows</b> planes one below the other down the depth, if there are more than ours. <b>Doesn't show</b> that there are any.</p>
+    <ul class="plain">
+      <li><b>Inside one place</b> one number runs, set by the depth. Gravity, Planck length and light go down with it
+        <em class="s">(exact)</em>.</li>
+      <li><b>From one place to the next</b> the bend steps, by what each sheet pushes <em class="s">(exact)</em>.</li>
+      <li><b>From universe to universe</b> it is the push of the walls. Less by 1 part in 10³³ to 10⁴⁰, and gravity is twice ours
+        <em class="s">(exact)</em>. That universe's own plane has to push twice as hard too, and no law we have makes it do so.</li>
+    </ul>
+  </div>
+  <figure><svg id="Str" role="img" aria-label="A stair of planes down the depth. Past each one gravity falls off more steeply, while the bulk keeps one constant."></svg>
+    <figcaption class="small">An example with one constant: a universe on every step. Where the steps lie is our choice; what the walls do is worked (exact).</figcaption>
+    <table class="stack" id="stt"><thead><tr><th>Plane</th><th>Bend past it</th><th>Its gravity</th><th>Walls less by</th></tr></thead><tbody></tbody></table></figure>
+</div>
+<div>
+  <details><summary>The older words on how they vary, and how many there should be</summary>
+    <p class="small"><b>As it read at item 993.</b> They hold. "One constant" is a premise since 971.</p>
+    <p>Why the values differ is your answer of 827, above. How they vary is worked:</p>
+    <ul class="plain">
+      <li><b>Inside one of the 81 places</b> one number runs, the depth factor. Gravity, Planck length and light go down together. The Planck beat stays <em class="s">(exact, for one arrangement held fixed for the sum)</em>.</li>
+      <li><b>From place to place</b> the bend steps, by what each sheet pushes <em class="s">(exact)</em>.</li>
+      <li><b>From universe to universe</b> it is the push of the walls. Let them push less by 1 part in 10³³ to 10⁴⁰, and gravity is twice ours <em class="s">(exact)</em>. But then
+        that universe's own plane has to push twice as hard too, all of it. No law we have makes it do so. The balance of 653 asks for just that; it isn't proved.</li>
+    </ul>
+    <p><b>How many are there?</b> 8 by their amounts, at 81 places, in the shape as adopted; 9, at 135, with position n's plane. <a href="#many">Some thousands could be</a>.</p>
+    <p><b>How many places should there be?</b> By your endless planes, and your 958, there is no last number, and one constant allows it <em class="s">(exact, for a flat sky)</em>. Past each plane the depth bends more, and
+      the walls push a hair less. We had said "81 and no more". That was our mistake. With our dark energy the depth ends at the foot by our sky's own moment, and some 10¹⁹; 5 × 10²¹ grains fit in.</p>
+    <p class="small">At most two of those planes are as strong as the top. All others are weaker and lean on it. If every universe is to be as strong as ours in one arrangement, sheets that push inward
+      have to lie between them, and nothing ordinary makes such sheets. Then each brings 256 places, not 16.</p></details>
 </div></section>
 
 <section class="band alt" id="open"><div class="two">
   <div>
     <h2>What isn't known</h2>
+    <ul class="plain">
+      <li><b>Whether there is a bulk.</b> 69 of the 99 rows, our theorem's single claims, lean on our universe as a sheet in one (971). 26 of those hold without the sheet: 23 on your point on a wave, 3 with no bulk at all (977).</li>
+      <li><b>Whether gravity is quantum.</b> If there is a bulk, it is so there and here, or in neither (976).</li>
+      <li><b>How position n is realized here,</b> and only while the corridor exists. By your 860 the law is the one that describes a superposition. Working it out comes next.</li>
+      <li><b>How long our ℓ is.</b> Only a measurement can tell (942).</li>
+      <li><b>What makes the walls.</b> The heavy field makes our plane (your 660), and the three walls need three more makers (961).</li>
+      <li><b>What holds our light.</b> Gravity alone doesn't (961). Your magnetism does (676), if light is a field of the whole bulk.</li>
+      <li><b>Whether our two sides are alike</b> (705), and <b>what makes a push fit.</b></li>
+      
+      <li><b>Whether what is let go into the bulk ever comes to our sky again.</b> Nothing known says so (992).</li>
+      
+      <li><b>What chance a whole universe has</b> at a place.</li>
+    </ul>
+  <details><summary>The older list, with the smaller questions</summary>
+    <p class="small"><b>As it read at item 993.</b> Most of it is told above. The edge for z(n)'s neutrinos is a guess of ours, dropped as a ground at 971. What lies past the foot is open, and no rule of ours forbids it (982). The rest is open as it stands.</p>
     <ul class="plain">
       <li>What makes a sheet. Our plane and the three walls take four makers at least, for no two sheets of one sort can cross as ours do (961, 967). Gravity alone doesn't hold our light; something else does, and your magnetism could be it. What could keep a sheet at its depth is worked: your own field of 649, if it has a value of its own on each plane.</li>
       <li>What makes a push fit its pull, here or anywhere, and what would make a wall push a hair less.</li>
@@ -631,7 +803,7 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
       <li>The chance of a whole universe at a place.</li>
       <li>How your field of 649 leaks along the walls, and how a corridor begins with both planes in it (841).</li>
       <li>What is past the foot. We calculate nothing there, as you ruled.</li>
-    </ul>
+    </ul></details>
   </div>
   <div>
     <h2>Where your places sit</h2>
@@ -642,8 +814,8 @@ ul.plain { margin: 12px 0 0; padding-left: 1.15em; max-width: 72ch; } ul.plain l
       <p class="small"><b>Computed:</b> jumps with one constant. <b>Estimate:</b> where stars can be, the lightest wall that our age allows. <b>Our own choice:</b> the walls' reach, the law of 729. <b>Read:</b> the marks for shape and
         matter. <b>Recalled:</b> the published jump for a sky that grows.</p>
       <p class="small">Least sure: anything within ten grains of the strong edge, and all that hangs on a light wall.</p>
-      <p class="small">From the record's pages EDGES-845, CHANCE-852, SLOPE-839, FLUX-839, MAPAUDIT-845, BULKMAP-815, CELLS-864, PARTS-864, NEUTRON-866, AXIS-866, REGION-869, REGIONS-872 and CELLS-872, each with its second reader's corrections. The numbers in the pictures come from three scripts,
-        bulkmap_845.py, thirtysix_864.py for the 36 places and kinds_872.py for the count, which take them from their laws and tables. The sentences are written by hand, and the scripts check the main numbers in them. Second readers of this page: CHECK-BULKMAP-845 and, for the 36 places, CHECK-MAP36-864, their corrections worked in. The count's own page was checked in CHECK-COUNTS-872, the families in CHECK-BIRTHS-896.</p></details>
+      <p class="small">Audited and rebuilt at item 994, 2027-01-01. New here since 947, from the record's pages NEXT36-947, POP-948, PAIRS-948, CLOSED-956, FOURWAYS-961, LAWS-968, GAPS-971, CLOUD-972, NUCLEUS-973, QUANTUM-976, POINT-977, INOUT-980, STAND36-983, SKY-984, OPENING-985, TESSERACT-988, ENDS-991 and TIME-992. Older: EDGES-845, CHANCE-852, SLOPE-839, FLUX-839, MAPAUDIT-845, BULKMAP-815, CELLS-864, PARTS-864, NEUTRON-866, AXIS-866, REGION-869, REGIONS-872 and CELLS-872, each with its second reader's corrections, which hold where two pages differ. The numbers in the pictures come from five scripts,
+        bulkmap_845.py, thirtysix_864.py for the 36 places, kinds_872.py for the count, weave_972.py for the cloud and tessmap_988.py for the tesseract, which take them from their laws and tables. The sentences are written by hand, and the scripts check the main numbers in them. Second readers of this page: CHECK-BULKMAP-845 and, for the 36 places, CHECK-MAP36-864, their corrections worked in. The count's own page was checked in CHECK-COUNTS-872, the families in CHECK-BIRTHS-896.</p></details>
   </div>
 </div></section>
 
@@ -670,7 +842,7 @@ let who = 'd', row = 'weaker', way = 1;
 const place = id => D.places.find(p => p.id === id);
 const val = (p, r, alt) => r in (alt ? p.alt : {}) ? p.alt[r] : r in p.v ? p.v[r] : 1;
 const num = v => ({ .5: '½', .25: '¼', .305: '0.31', .2: '0.20' })[v] || (v > 5 ? String(+v.toPrecision(3)) : String(v));
-const drawA = () => { const el = $('A'), H = 606, W = size(el, 960, H), X0 = 56, cw = (W - X0) / D.rulers.length, x = i => X0 + cw * (i + .28), top = 74, bot = 470, hi = 1.5, lo = -.92;
+const drawA = () => { const el = $('A'), H = 606, W = size(el, 1120, H), X0 = 56, cw = (W - X0) / D.rulers.length, x = i => X0 + cw * (i + .28), top = 74, bot = 470, hi = 1.5, lo = -.92;
   const y = v => bot - (lg(v || .3) - lo) / (hi - lo) * (bot - top);                       /* the one scale; a step that is off sits at 0.3 */
   halo = 'surface'; let h = ''; const tick = [[.2, '⅕'], [.5, '½'], [1, 'ours: 1'], [2, '2'], [5, '5'], [10, '10'], [25, '25']];
   for (const [v, s] of tick) h += LN(X0 - 4, y(v), W - 8, y(v), 'rule', 1) + T(X0 - 8, y(v) + 4.5, s, { a: 'end', f: v === 1 ? 'us' : 'muted', w: v === 1 ? 600 : 400 });
@@ -741,9 +913,9 @@ const drawB = () => { const s = state(), el = $('B'), H = 640, W = size(el, 680,
   /* words keep clear of one another: fixed ones first, then each label in the first free spot by its mark */
   const box = (q, w, t, o) => { const l = o.a === 'end' ? q - t : o.a === 'middle' ? q - t / 2 : q, z = o.z || 13; return [l - 3, w - z, l + t + 3, w + 4]; }, long = (t, o) => { pen.font = `${o.w || 400} ${o.z || 13}px "IBM Plex Sans", "Segoe UI", sans-serif`; return pen.measureText(t).width; };
   const F = (q, w, t, o = {}) => { taken.push(box(q, w, long(t, o), o)); return T(q, w, t, o); };
-  const label = (q, w, t, o = {}) => { const n = long(t, o); for (const dy of [-10, 20, -27, 37, -44, 54, -61, 71]) for (const a of o.a === 'end' ? ['end', 'start'] : ['start', 'end']) { const b = box(q + (a === 'end' ? -11 : 11), w + dy, n, { ...o, a });
-      if (b[0] < X0 || b[2] > X1 || b[1] < 27 || taken.some(k => k[0] < b[2] && b[0] < k[2] && k[1] < b[3] && b[1] < k[3])) continue; taken.push(b); return (Math.abs(dy) > 27 ? LN(q, w, q + (a === 'end' ? -11 : 11), w + dy + (dy > 0 ? -12 : 4), 'muted') : '') + T(q + (a === 'end' ? -11 : 11), w + dy, t, { ...o, a }); } return ''; };
-  h += `<rect x="${X0}" y="26" width="${X1 - X0}" height="54" fill="var(--n)" opacity=".16"/><rect x="${X0}" y="84" width="${X1 - X0}" height="54" fill="var(--n)" opacity=".16"/>` + LN(X0, 26, X1, 26, 'n', 3) + LN(X0, 138, X1, 138, 'n', 3);
+  const label = (q, w, t, o = {}) => { const n = long(t, o); for (const line of [1, 0]) for (const dy of [-10, 20, -27, 37, -44, 54, -61, 71]) for (const a of o.a === 'end' ? ['end', 'start'] : ['start', 'end']) { const b = box(q + (a === 'end' ? -11 : 11), w + dy, n, { ...o, a });
+      if (b[0] < X0 || b[2] > X1 || b[1] < 27 || taken.some(k => (line || !k[4]) && k[0] < b[2] && b[0] < k[2] && k[1] < b[3] && b[1] < k[3])) continue; taken.push(b); return (Math.abs(dy) > 27 ? LN(q, w, q + (a === 'end' ? -11 : 11), w + dy + (dy > 0 ? -12 : 4), 'muted') : '') + T(q + (a === 'end' ? -11 : 11), w + dy, t, { ...o, a }); } return ''; };
+  h += `<rect x="${X0}" y="26" width="${X1 - X0}" height="54" fill="var(--n)" opacity=".16"/><rect x="${X0}" y="84" width="${X1 - X0}" height="54" fill="var(--n)" opacity=".16"/>` + LN(X0, 26, X1, 26, 'n', 3) + LN(X0, 138, X1, 138, 'n', 3); taken.push([X0, 134, X1, 142, 1]);
   h += `<rect x="${X0}" y="${S2[0]}" width="${X1 - X0}" height="${S2[1] - S2[0]}" fill="var(--sunk)" opacity=".55"/><rect x="${X0}" y="${S1[0]}" width="${X1 - X0}" height="${S1[1] - S1[0]}" fill="var(--sunk)" opacity=".55"/>`;
   h += T(X0 - 10, 50, 'for ever', { a: 'end', w: 600, f: 'n', z: 14 }) + T(X0 - 10, 67, '(no end)', { a: 'end', f: 'muted' });
   h += F(X0 + 8, 44, 'stands still: push equals pull, to the last digit', { f: 'muted', n: 1 }) + F(X0 + (s.k === 'lines' || s.k === 'walls' ? 190 : 8), 102, W < 800 ? 'thins out' : 'thins out: a push over the fit', { f: 'muted', n: 1 });
@@ -809,7 +981,7 @@ const tell = s => { const i = +$('at').value, a = s.c[0][i], b = s.c[1][i], n = 
 const f = D.consts.fine.map(v => +v.toPrecision(2));
 const TXT = s => { const { k, p, w, lean } = s, o = [];
   if (k === 'g') { if (p === 'hair') o.push('<b>This is your map.</b> Every push is short by the same small part, here the part that would end us at our present age. Then a life goes as 1 over gravity: weaker lasts longer, stronger shorter <em class="s">(exact)</em>. A push that is over by a hair has no end instead, and that is us.');
-    if (p === 'fit') o.push(w ? `<b>With a lighter wall it turns round.</b> A jump takes a universe to stronger gravity, and with one constant for the whole bulk the strong are harder to leave. The power of ten that gives our waiting time is ${f[0]} times as large at half our gravity and ${f[2]} times at twice. From 2.4 times on there is no jump at all <em class="s">(computed)</em>. So jumps don't carry your map.` : '<b>If the push fits, gravity doesn\'t matter.</b> Every universe on the line stands for ever, weak or strong <em class="s">(exact, with no light wall)</em>. Only at the strong edge we can\'t say.');
+    if (p === 'fit') o.push(w ? `<b>With a lighter wall it turns round.</b> A jump takes a universe to stronger gravity, and with one constant for the whole bulk the strong are harder to leave. The power of ten that gives our waiting time is ${f[0]} times as large at half our gravity and ${f[2]} times at twice. From 2.4 times on there is no jump at all <em class="s">(computed)</em>. The sum is print's, for skies of four directions; ours isn't worked <em class="s">(968)</em>. So jumps don't carry your map.` : '<b>If the push fits, gravity doesn\'t matter.</b> Every universe on the line stands for ever, weak or strong <em class="s">(exact, with no light wall)</em>. Only at the strong edge we can\'t say.');
     if (p === 'ours') o.push('<b>Give them all our push,</b> and every stronger one falls in at once: twice our gravity within 4 × 10⁻¹⁸; 6 × 10⁻¹⁴ s. No weaker one does. They fly apart and have no end <em class="s">(exact)</em>.');
     if (w && p !== 'fit') o.push(p === 'hair' ? 'The lighter wall changes nothing for a push that is short: the sky falls in long before any jump. It ends only what would have had no end, us among them.' : 'With a lighter wall the weaker ones have at most the time shown.'); }
   if (k === 'miss') o.push('<b>The great divide.</b> Left of the middle the push is too small and the sky falls in, sooner the more is missing. In the middle it stands. To the right it thins out. We lie a hair to the right, by 8 × 10⁻⁷²; 2 × 10⁻⁶³ of our push. The green bar shows how little it may miss to last as long as we have and not be torn apart <em class="s">(exact)</em>.' + (w ? ' With a lighter wall, what stands or thins out has at most our waiting time for a jump.' : ''));
@@ -835,7 +1007,7 @@ $('pick').onchange = () => { row = $('pick').value; const p = D.places.find(q =>
 /* ---- in what way stable ---- */
 const marks = () => { const r = D.rows.find(q => q.id === row); $('mkn').textContent = r.name;
   $('mk').innerHTML = D.ways.map((w, i) => `<button type="button" id="w-${i}" aria-pressed="${i === way}" aria-label="${w[0]}: ${SAY[r.m[i]]}"><i class="g ${r.m[i]}"></i>${w[0]}</button>`).join('');
-  $('mkw').innerHTML = `<b>${D.ways[way][0]}.</b> The test: ${D.ways[way][1][0].toLowerCase() + D.ways[way][1].slice(1)} <b>${r.w[way].split(/(?<=[.,:]) /)[0]}</b> ${r.w[way].split(/(?<=[.,:]) /).slice(1).join(' ')}`;
+  $('mkw').innerHTML = `<b>${D.ways[way][0]}.</b> The test: ${D.ways[way][1][0].toLowerCase() + D.ways[way][1].slice(1)} <b>${r.w[way].split(/(?<=[.,:]) /)[0]}</b> ${r.w[way].split(/(?<=[.,:]) /).slice(1).join(' ')}${/light field/.test(r.w[way]) ? ' The law for your light field and the balance were both dropped at 971.' : ''}`;
   D.ways.forEach((w, i) => $('w-' + i).onclick = () => { way = i; marks(); $('w-' + i).focus(); }); };
 $('all').innerHTML = '<thead><tr><th>Universe</th>' + D.ways.map(w => `<th>${w[0]}</th>`).join('') + '</tr></thead><tbody>' + D.rows.map(r => `<tr class="${r.id === 'ours' ? 'me' : ''}"><td>${r.name}</td>` + [...r.m].map((m, i) => `<td><i class="g ${m}" role="img" aria-label="${SAY[m]}" title="${r.w[i].replace(/"/g, '')}"></i></td>`).join('') + '</tr>').join('') + '</tbody>';
 
@@ -847,7 +1019,7 @@ const drawS = () => { halo = ''; const el = $('Sp'), H = 424, W = size(el, 700, 
   h += DOT(x(1), y0, 9, 'us') + T(x(1) - 14, y0 + 5, 'us?', { a: 'end', f: 'us', w: 700, z: 15 }) + T(x(.75), y0 + 23, 'gravity of its own', { a: 'middle', f: 'muted', z: 12.5 }) + T(x(-.2), y0 + 23, 'borrowed', { a: 'middle', f: 'muted', z: 12.5 });
   const bar = (n, a, b, o = 1) => LN(x(a), 298 + 38 * n, x(b), 298 + 38 * n, 'n', 8, `opacity="${o}"`), tx = (n, t) => T(x(1) - 7, 288 + 38 * n, t);
   h += tx(0, "gravity's tests allow all of it") + bar(0, 1, -.41) + tx(1, 'your trip needs 1 down to 0.91, 0.67 or 0.48: the nearer the two planes, the more it allows') + bar(1, 1, S.trip[2]) + bar(1, S.trip[2], S.trip[1], .6) + bar(1, S.trip[1], S.trip[0], .32);
-  h += tx(2, 'our dark energy, as we make it now: only 1') + bar(2, 1.012, .988) + tx(3, 'one constant, a flat sky and nothing in the bulk, with sheets at right angles, give just 1 (exact)') + bar(3, 1.012, .988); el.innerHTML = h; };
+  h += tx(2, 'our dark energy, by a law since dropped (971): only 1') + bar(2, 1.012, .988) + tx(3, 'one constant, a flat sky and nothing in the bulk, with sheets at right angles, give just 1 (exact)') + bar(3, 1.012, .988); el.innerHTML = h; };
 fill('st', [...D.spectrum.rows.map(r => ({ c: r[0] === 1 ? 'me' : '', d: [r[0], r[1].toFixed(2), r[2].toFixed(2), r[3].toFixed(2)] })), { d: ['−0.41', 'borrowed', '0.00', D.spectrum.slope_pull.toFixed(2)] }]);
 
 /* ---- the chance over the depth ---- */
@@ -855,16 +1027,16 @@ const drawC = () => { halo = ''; const el = $('Ch'), H = 330, W = size(el, 640, 
   const pts = [...[...R].reverse().map(r => [-r[0], r[1]]), ...R.map(r => [r[0], r[1]])];
   for (const [v, s] of [[1, 'as strong as here'], [.5, 'half'], [.1, 'a tenth']]) h += LN(x(-4) - 20, y(v), x(4) + 20, y(v), 'rule') + T(x(-4) - 16, y(v) - 6, s, { f: 'muted' });
   h += `<path d="M${x(-4)} ${y(0)}L${pts.map(p => x(p[0]).toFixed(1) + ' ' + y(p[1]).toFixed(1)).join('L')}L${x(4)} ${y(0)}Z" fill="var(--h4)" stroke="var(--h1)" stroke-width="2.5" stroke-linejoin="round"/>`;
-  for (const q of [-1, 1]) { h += LN(x(4 * q), y(0), x(4 * q) + 26 * q, y(0), 'h1', 2.5, 'stroke-dasharray="4 5"') + `<rect x="${q > 0 ? x(4) + 28 : x(-4) - 46}" y="${y(1)}" width="18" height="${y(0) - y(1)}" fill="url(#ht)"/>` + LN(x(4 * q) + 28 * q, y(1), x(4 * q) + 28 * q, y(0), 'ink', 4) + T(x(4 * q) + 20 * q, y(.82), 'the foot: nought,', { a: q > 0 ? 'end' : 'start', w: 600 }) + T(x(4 * q) + 20 * q, y(.82) + 17, q > 0 ? '82; 73 ℓ away' : 'and the edge', { a: q > 0 ? 'end' : 'start', f: 'muted' }); }
+  for (const q of [-1, 1]) { h += LN(x(4 * q), y(0), x(4 * q) + 26 * q, y(0), 'h1', 2.5, 'stroke-dasharray="4 5"') + `<rect x="${q > 0 ? x(4) + 28 : x(-4) - 46}" y="${y(1)}" width="18" height="${y(0) - y(1)}" fill="url(#ht)"/>` + LN(x(4 * q) + 28 * q, y(1), x(4 * q) + 28 * q, y(0), 'ink', 4) + T(x(4 * q) + 20 * q, y(.82), 'the foot: nought,', { a: q > 0 ? 'end' : 'start', w: 600 }) + T(x(4 * q) + 20 * q, y(.82) + 17, q > 0 ? '82; 73 ℓ away' : 'no more reaches us', { a: q > 0 ? 'end' : 'start', f: 'muted' }); }
   for (const q of [-1, 1]) for (const v of [D.depth.half, D.depth.tenth]) h += `<circle cx="${x(q * v)}" cy="${y(v < 1 ? .5 : .1)}" r="6" fill="var(--surface)" stroke="var(--line)" stroke-width="2.5"/>`;
   h += T(x(.3466) + 13, y(.5) - 3, 'd(n) could be here', { w: 600 }) + T(x(.3466) + 13, y(.5) + 13, 'a potential place', { f: 'muted' }) + T(x(1.151) + 10, y(.1) - 9, 'another potential place', { f: 'muted' });
-  h += DOT(x(0), y(1), 10, 'us') + DOT(x(0) + 13, y(1), 6, 'n') + T(x(0) - 16, y(1) - 8, 'us: the top', { a: 'end', f: 'us', w: 700, z: 14 }) + T(x(0) + 26, y(1) - 8, 'c(n), right beside us, shares it', { w: 600, f: 'n' });
+  h += DOT(x(0), y(1), 10, 'us') + DOT(x(0) + 13, y(1), 6, 'n') + T(x(0) - 16, y(1) - 8, 'us: the top?', { a: 'end', f: 'us', w: 700, z: 14 }) + T(x(0) + 26, y(1) - 8, 'c(n), right beside us, shares it', { w: 600, f: 'n' });
   for (const v of [-4, -3, -2, -1, 0, 1, 2, 3, 4]) h += LN(x(v), y(0), x(v), y(0) + 6, 'ink', 1.5) + T(x(v), y(0) + 22, v ? Math.abs(v) + ' ℓ' : 'our plane', { a: 'middle', f: 'muted' });
   h += T(M, H - 8, 'how far off our plane, by a ruler, to both sides', { a: 'middle', f: 'muted' }); const r = R[+$('dep').value]; h += LN(x(r[0]), y(0) + 6, x(r[0]), y(r[1]), 'ink', 2) + DOT(x(r[0]), y(r[1]), 7, 'ink'); el.innerHTML = h; };
 const len = m => { const u = [[1e-3, 'mm'], [1e-6, 'µm'], [1e-10, 'nm'], [1e-13, 'pm']]; for (const [k, n] of u) if (m >= k * .995) return +(m / (n === 'nm' ? 1e-9 : n === 'pm' ? 1e-12 : k)).toPrecision(2) + ' ' + n; return m ? m.toExponential(1) : '0'; };
 const dep = () => { const r = D.depth.rows[+$('dep').value], [a, b] = D.depth.ell, z = v => v < .01 ? '1/' + Math.round(1 / v).toLocaleString('en-US') : v.toFixed(2);
   $('dl').textContent = r[0] ? `${r[0].toFixed(2)} ℓ, that is ${len(r[0] * a)} to ${len(r[0] * b)}` : 'at our place';
-  $('rd').innerHTML = [[z(r[1]), "of our gravity, and of gravity's chance. The same share of gravity's own wave on that side lies deeper still"], [z(r[2]), 'of our Planck length, and of our light by the shared beat'], ['× ' + r[3].toFixed(2), 'what one amount of energy counts for there'],
+  $('rd').innerHTML = [[z(r[1]), "of our gravity: how high its wave stands there"], [z(r[2]), 'of our Planck length, and of our light by the shared Planck beat'], ['× ' + r[3].toFixed(2), 'what one amount of energy counts for there'],
     ['× ' + (r[4] < 100 ? +r[4].toPrecision(3) : Math.round(r[4]).toLocaleString('en-US')), 'dark energy in each cubic metre of its own'], [r[5].toPrecision(2), 'billion years of its own for its sky to grow 2.7 times; ours 17.5']].map(([p, q]) => `<div><b>${p}</b><span>${q}</span></div>`).join('');
   $('depw').innerHTML = r[0] === 0 ? 'Here a universe is: us. This is the top.' : `<b>A universe here</b> would last as many Planck beats as we do, and ${z(r[2])} times as many seconds by its own clock <em class="s">(exact)</em>. It asks for one more plane, and something to keep it at its depth. ${r[4] < 101 ? 'Its dark energy would still let galaxies form.' : 'Its dark energy is over 100 times ours, too much for galaxies to form.'} That tells what could be in it, not whether it is a universe. <em class="s">(limit read, 642)</em>`; drawC(); };
 $('dep').addEventListener('input', dep); $('gr').textContent = `${D.depth.grain[0][0]} to ${D.depth.grain[0][1]}; ${D.depth.grain[1][0]} to ${D.depth.grain[1][1]} (exact, by the walls' reach)`;
@@ -879,7 +1051,7 @@ $('dep').addEventListener('input', dep); $('gr').textContent = `${D.depth.grain[
   for (const [g, s, f, q] of [[.5, '½', 't0', -8], [.25, '¼', 't0', 22], [.1, '1/10', 't0', -8], [.01, '1/100', 't3', -8]]) h += T(X + m(g) - 5, Y + q, s, { a: 'end', f, w: 600, z: 18 });
   const dy = Y + .3466 * U; h += LN(X + 5, dy + 3, X + 126, Y + 1.62 * U, 't3', 1.2) + `<circle cx="${X}" cy="${dy}" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>`;
   h += T(X + 232, Y + 1.68 * U + 14, 'half our gravity:', { a: 'end', f: 't3', w: 600, z: 18 }) + T(X + 232, Y + 1.68 * U + 34, 'd(n) could be here', { a: 'end', f: 't3', z: 18 }) + LN(X - 9, Y - 9, X - 126, Y - 1.62 * U, 't3', 1.2);
-  h += T(X - 232, Y - 1.66 * U - 26, "position n's plane:", { f: 't3', w: 600, z: 18 }) + T(X - 232, Y - 1.66 * U - 6, 'too near to draw', { f: 't3', z: 18 }); for (const [a, b] of [[-1, 1], [1, -1], [-1, -1], [1, 1]]) h += T(X + a * (r - 10), Y + b * (r - 12) + (b < 0 ? 12 : 0), 'open room', { a: a < 0 ? 'start' : 'end', f: 't3', z: 18 }); $('hill').innerHTML = h; }
+  h += T(X - 232, Y - 1.66 * U - 26, "position n's plane:", { f: 't3', w: 600, z: 18 }) + T(X - 232, Y - 1.66 * U - 6, 'here while the corridor is', { f: 't3', z: 18 }); for (const [a, b] of [[-1, 1], [1, -1], [-1, -1], [1, 1]]) h += T(X + a * (r - 10), Y + b * (r - 12) + (b < 0 ? 12 : 0), 'open room', { a: a < 0 ? 'start' : 'end', f: 't3', z: 18 }); $('hill').innerHTML = h; }
 
 const FIVE = [['A layer in an open room', 'It lies off every sheet. Nothing there pushes, and all its gravity is borrowed. Such places are here: 16 of the 81.'],
   ['Light shut in, colour loose', 'What is free here is shut there, and the other way about. Nine light families of matter, no proton, no neutron. Two charges never come apart, so no light travels far. It thins out without end.'],
@@ -919,7 +1091,7 @@ const HV = { '00': 'We are here', '10': 'any universe may lie here, by its value
 const show = (p, el) => { document.querySelectorAll('.blk .on').forEach(b => b.classList.remove('on')); el.classList.add('on');
   const [o, k] = kind(p), K = D.regions.kinds['' + o + k], on = nm.filter((_, i) => !p[i]), off = nm.map((n, i) => p[i] ? side(p[i]) + ' of ' + n : '').filter(Boolean), bend = [o ? '1/ℓ²' : '', k ? (k > 1 ? k : 1) + '/a²' : ''].filter(Boolean).join(' + ');
   const rows = [['Lies on', on.join(', ') || 'no sheet'], ['It lies', off.join('; ') || 'on all four'], ['Open directions', K.open], ['Its own inward bend', bend || 'nought, but for dark energy'], ['Places of its kind', K.n + (o ? `, half of them on each side of our plane` : '')], ['Next to it', K.next + ' places one step away']];
-  if (o || k) rows.push(['A universe here', `could be. It asks for ${CNT[K.asks]} sheet${K.asks > 1 ? 's' : ''}`], ['Its gravity', 'from ours down, by how far off it lies' + (K.asks > 1 ? ', by each direction at once' : '')], ['How long', 'if its push fits: as many beats as we have. If not, it has left its place in ' + K.leaves], ['Its own top', 'no. It leans on us, if we are a top ourselves' + ('' + o + k === '10' ? '. c(n) would share our top' : '')], ['Known there', HV['' + o + k] || 'not known']);
+  if (o || k) rows.push(['A universe here', `could be. It asks for ${CNT[K.asks]} sheet${K.asks > 1 ? 's' : ''}`], ['Its gravity', 'from ours down, by how far off it lies' + (K.asks > 1 ? ', by each direction at once' : '')], ['How long', 'if its push fits: as many Planck beats as we have. If not, it has left its place in ' + K.leaves], ['Its own top', 'no. It leans on us, if we are a top ourselves' + ('' + o + k === '10' ? '. c(n) would share our top' : '')], ['Known there', HV['' + o + k] || 'not known']);
   else rows.push(['A universe here', 'yes: us'], ['Its own top', 'yes, if our two sides are alike']);
   $('info').innerHTML = `<h3>${KN['' + o + k][0].toUpperCase() + KN['' + o + k].slice(1)}</h3><dl>` + rows.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('') + "</dl><p class=\"small\">ℓ is how deep our plane keeps gravity, a the reach of a wall. A step goes on to one sheet or off one. At a border gravity, Planck length and light don't jump; the bend does.</p>"; };
 { const G = $('g81'), V = [-1, 0, 1], rn = ['One side of our plane', 'On our plane', 'The other side of our plane'];
@@ -935,7 +1107,7 @@ fill('kinds', [
   { d: ['our plane alone', 7, 8, 'our plane, off all walls'] }, { d: ['1 wall', 7, '12 + 12', 'the depth, off two walls'] }, { d: ['no sheet', 8, '8 + 8', "the open rooms. All of gravity's wave lies in them"] }]);
 fill('pl', [
   { c: 'me', d: ['x(n), ours', 'where all four sheets cross. The top, if both our sides fall away alike'] },
-  { c: 'pn', d: ['c(n)', 'one step into the depth and on to the next plane, turned. 1.2 to 2.0 hole radii off, if one hole joins the two. The longer distances stay on the table. Gravity, Planck length and light are ours there'] },
+  { c: 'pn', d: ['c(n)', 'one step into the depth and on to the next plane, turned. There while the corridor is, 1.2 to 2.0 hole radii off. Gravity, Planck length and light are ours there'] },
   { d: ['d(n)', '0.35 ℓ into the depth, 0.23 nm to 3.7 µm. Or in a bend of its own, or beside us with matter 0.71 as heavy. Its Planck length and light are 0.71 of ours'] },
   { d: ['y(n), e(n), b(n)', "weak light isn't a matter of depth. They need planes with a light of their own"] }, { d: ['a(n), z(n)', 'where a place lies doesn\'t fix them, so any place would do'] },
   { d: ['2b, 2c, 2P', 'nowhere round us: nothing here is stronger than a top. They need an arrangement of their own, or we lean on them'] }]);
@@ -945,8 +1117,8 @@ const cnt = () => { const n = [1, 2, 3, 4].map(i => Math.max(1, Math.min(99, Mat
 [1, 2, 3, 4].forEach(i => $('n' + i).addEventListener('input', cnt)); cnt();
 
 /* ---- the soundings: log ruler ---- */
-{ const T0 = -21, Bm = -2.1, H = 900, y = m => (lg(m) - T0) / (Bm - T0) * H, c1 = 'gravity as ours; the one hole that both planes run into, or a tube', m = D.sound, own = ['Our plane itself', 'at most 10⁻¹⁹ m thick', 'us', 'us-ink'];
-  const Z = [[[1e-21, 1e-19, ...own], [1e-19, m[0][1], "The corridor's stretch", c1, 'n', 'us-ink'], [m[0][1], m[0][2], 'The upper slope', 'gravity falls from ours to a seventh; half of it is at 0.23 nm', 'h1', 't0'], [m[0][2], m[0][3], 'The lower slope', 'to nought', 'h0', 't0'], [m[0][3], m[0][4], '', '', 'ink', 'bg'], [m[0][4], 8e-3, '', "The solid line is the foot: the bulk's own face, one for all places. Past it nothing is drawn.", 'surface', 'muted']],
+{ const T0 = -21, Bm = -2.1, H = 900, y = m => (lg(m) - T0) / (Bm - T0) * H, c1 = 'gravity as ours; the one hole that both planes run into', m = D.sound, own = ['Our plane itself', 'at most 10⁻¹⁹ m thick', 'us', 'us-ink'];
+  const Z = [[[1e-21, 1e-19, ...own], [1e-19, m[0][1], "The corridor's stretch", c1, 'n', 'us-ink'], [m[0][1], m[0][2], 'The upper slope', 'gravity falls from ours to a seventh; half of it is at 0.23 nm', 'h1', 't0'], [m[0][2], m[0][3], 'The lower slope', 'to nought', 'h0', 't0'], [m[0][3], m[0][4], '', '', 'ink', 'bg'], [m[0][4], 8e-3, '', "The solid line is the foot, one for all places: the edge of what can ever reach us, and no end of the bulk.", 'surface', 'muted']],
     [[1e-21, 1e-19, ...own], [1e-19, m[1][1], "The corridor's stretch", c1, 'n', 'us-ink'], [m[1][1], m[1][2], 'The upper slope', 'gravity falls from ours to a seventh; half of it is at 3.7 µm', 'h1', 't0'], [m[1][2], m[1][3], 'The lower slope', 'to nought', 'h0', 't0'], [m[1][3], m[1][4], '', '', 'ink', 'bg'], [m[1][4], 8e-3, '', 'The solid line is the foot.', 'surface', 'muted']]];
   Z.forEach((z, i) => $('l' + i).innerHTML = z.map(([a, b, n, s, c, f]) => `<div style="top:${y(a).toFixed(1)}px;height:${(y(b) - y(a) - 1).toFixed(1)}px;background:var(--${c});color:var(--${f})">${n ? `<b>${n}</b>` : ''}${s ? `<span>${s}</span>` : ''}</div>`).join(''));
   $('ruler').innerHTML = [[-20, ''], [-19, ''], [-18, ''], [-17, ''], [-16, ''], [-15, 'a proton'], [-12, ''], [-10, 'an atom'], [-8, ''], [-7, 'a virus'], [-4, 'a hair'], [-3, '1 mm']].map(([e, n]) => `<span style="top:${y(10 ** e).toFixed(1)}px">${n ? n + (e === -3 ? '' : ',<br>') : ''}${e === -3 ? '' : '10' + sup(e) + ' m'}</span>`).join(''); }
@@ -956,7 +1128,7 @@ const drawT = () => { halo = 'bg'; const el = $('Str'), H = 400, W = Math.max(30
   const X = z => 14 + z / 2.25 * (W - 24), Y = g => 54 - lg(g) / 4.4 * 300, bot = H - 30; let h = '', q = `M${X(0)} ${Y(1)}`;
   S.forEach((v, i) => { const n = S[i + 1]; q += n ? `L${X(n.z)} ${Y(n.g)}` : `L${X(v.z + .4)} ${Y(v.g * E(-2 * v.bend * .4))}`; });
   h += `<path d="${q}L${X(2.2)} ${bot}L${X(0)} ${bot}Z" fill="var(--h4)"/><path d="${q}" fill="none" stroke="var(--h1)" stroke-width="3" stroke-linejoin="round"/>`;
-  S.forEach((v, i) => { const x = X(v.z), y = Y(v.g), far = x + 120 > W; h += LN(x, y, x, bot, i ? 'line' : 'us', 3) + DOT(x, y, 7, i ? 'line' : 'us') + T(far ? W - 2 : x + 11, y - 12, ['us: the top', 'the next plane', 'one more', 'and so on'][i], { w: 600, z: 14, f: i ? 'ink' : 'us', a: far ? 'end' : 'start' }); });
+  S.forEach((v, i) => { const x = X(v.z), y = Y(v.g), far = x + 120 > W; h += LN(x, y, x, bot, i ? 'line' : 'us', 3) + DOT(x, y, 7, i ? 'line' : 'us') + T(far ? W - 2 : x + 11, y - 12, ['us: the top?', 'the next plane', 'one more', 'and so on'][i], { w: 600, z: 14, f: i ? 'ink' : 'us', a: far ? 'end' : 'start' }); });
   h += T(14, H - 8, 'down the depth; up is gravity, by powers of ten', { f: 'muted' }); el.innerHTML = h; halo = ''; };
 fill('stt', D.stair.map((v, i) => { const t = q => ten(q, 0), w = v.hair; return { c: i ? '' : 'me', d: [['ours', 'the next', 'one more', 'and so on'][i], v.bend === 1 ? 'as today' : v.bend + ' times', v.g === 1 ? '1' : say(v.g), i ? `${t(w[0])} to ${t(w[1])}; ${t(w[2])} to ${t(w[3])}` : 'nought'] }; }));
 
@@ -1036,6 +1208,12 @@ const cell36 = () => { $('cu').innerHTML = D.places.map(p => `<option value="${p
 
 choose('d'); setup(); dep(); cell36(); const all = () => { drawA(); drawM(); drawB(); drawS(); drawC(); drawT(); drawX(); }; all(); raise(document.body); new MutationObserver(l => { for (const m of l) if (m.target.isConnected && !m.target.closest('svg')) raise(m.target); }).observe(document.body, { childList: true, subtree: true });
 let last = innerWidth; addEventListener('resize', () => { if (innerWidth !== last) { last = innerWidth; all(); } }); document.fonts?.ready.then(all);
+/* the word on swiping stands wherever a picture is wider than its box */
+const wider = () => document.querySelectorAll('.hint').forEach(p => { const w = p.previousElementSibling; if (w?.classList.contains('wide') && w.clientWidth) p.style.display = w.scrollWidth > w.clientWidth + 2 ? 'block' : 'none'; });
+addEventListener('resize', wider); addEventListener('toggle', () => setTimeout(wider), true); document.fonts?.ready.then(() => setTimeout(wider)); wider();
+/* a drawing in a fold gets its size when the fold opens; a link that leads into a fold opens it */
+addEventListener('toggle', e => { if (e.target.open && e.target.querySelector('svg')) all(); }, true);
+const lead = () => { const q = document.getElementById(location.hash.slice(1)); if (!q) return; let d = q.closest('details'), was = d; for (; d; d = d.parentElement.closest('details')) d.open = true; if (was) q.scrollIntoView(); }; addEventListener('hashchange', lead); lead();
 }</script>
 <script>{
 /* the bulk as four fields that weave: dots strewn by gravity's held wave, each trembling by a rule that sends as many back as over */
@@ -1116,7 +1294,7 @@ const draw = () => { const W = el.clientWidth, dpr = Math.min(devicePixelRatio |
 const tell = () => { const x = at.split(',').map(Number), off = x.map((v, i) => i ? v !== 0 : Math.abs(v) % 2 === 1), n = off.filter(Boolean).length, on = HOLD.filter((_, i) => !off[i]), far = x[0] > 1, we = at === '0,0,0,0', pn = at === '2,0,0,0';
   const held_ = on.map(h => far && h === 'our plane' ? 'position n’s plane' : h), cut = AX.filter((_, i) => i && off[i]).join(' '), wave = (off[0] ? { 0: '2s', 1: '3p ', 2: '4d ', 3: '5f ' } : { 0: '1s', 1: '2p ', 2: '3d ', 3: '4f ' })[cut ? cut.split(' ').length : 0] + cut.replace(/ /g, '');
   const steps = Math.abs(x[0]) + Math.abs(x[1]) + Math.abs(x[2]) + Math.abs(x[3]), rows = [['Held by', held_.join(', ') || 'no sheet: an open room'], ['On the tesseract', far ? PIECE[n] + ' of position n’s' : PIECE[n]], ['Steps from us', steps || 'none'], ['Open directions', 4 + n]];
-  if (!both) rows.push(['In the atom', n ? `like one of the ${2 ** n} lobes of hydrogen’s ${wave}` : 'like the one lobe of hydrogen’s 1s']);
+  if (!both) rows.push(['In the atom (990)', n ? `like one of the ${2 ** n} lobes of hydrogen’s ${wave}` : 'like the one lobe of hydrogen’s 1s']);
   const c = $('tsinfo'); c.replaceChildren(); const h = document.createElement('h3'), dl = document.createElement('dl'); h.textContent = we ? 'Us, the inside' : pn ? 'Position n, the inside of the next tesseract' : at === '1,0,0,0' && both ? 'The cube both share: the corridor’s region' : (off[0] && n === 1 ? 'A place in the depth: the corridor’s region' : PIECE[n][0].toUpperCase() + PIECE[n].slice(1)); c.append(h, dl);
   for (const [a, b] of rows) { const dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = a; dd.textContent = b; dl.append(dt, dd); } };
 const near = e => { const b = el.getBoundingClientRect(), X = e.clientX - b.left, Y = e.clientY - b.top; let q = null, d = 26; for (const s of spots) { const h = Math.hypot(s.X - X, s.Y - Y); if (h < d) { d = h; q = s; } } return q; };

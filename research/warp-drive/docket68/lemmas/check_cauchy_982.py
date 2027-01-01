@@ -148,8 +148,8 @@ DOORS = 'F1 F2 F3 F4 F5 F6 F7 F8 F9 F10 F11 F12 F13 F14 F15 F16'.split()
 def k06(m=0):
     "the sixteen doors: what stands in the same cell or the line beside it"
     s = lambda f, *w: all(x in re.sub(r'\s+', ' ', text(f)) for x in w); ok = True
-    ok &= s('STUDIED-767.md', 'Such a law can be written for almost any shape, so it shows nothing. The way on '
-                              'crosses an edge that 484 bars.')      # F3
+    ok &= s('STUDIED-767.md', 'Such a law can be written for almost any shape, so it shows nothing.')       # F3; what
+    # stood after it, "The way on crosses an edge that 484 bars", was no reason (982) and went out at 994
     # F4
     ok &= s('OPENING-741.md', 'It breaks 484 where nobody has the law, and it has no inside for 432 (2).')
     ok &= s('WAYS-741.md', 'But nothing is joined before (282), one whole sphere is a bad place, and position n sees '

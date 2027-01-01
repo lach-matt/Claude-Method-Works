@@ -13,7 +13,7 @@ then S9 may miss its words: that is a sign to read the page again, and not a fau
   S4  each row is whole: a known group, yes/partly/no, no empty cell; a "no" says why and what would bring it back
   S5  no word that closes a door (746)
   S6  QB's sentence and the row's words stand in warptheorem.py as quoted; the note is dated, 60 words at most
-  S7  the md has 330 lines at most (250 before 827, 280 before 916, 300 before 966: each object has a row),
+  S7  the md has 360 lines at most (250 before 827, 280, 300, 330 before 994: each object has a row),
       prose lines 120 characters at most;
       this file's lines 121 at most
   S8  the counts printed in the md are the counts of the tsv, and its three counts of rows are the register's
@@ -34,6 +34,7 @@ RULINGS = "M-RULINGS-2026-10-03.md"
 PLACES = [HERE, os.path.dirname(HERE)]
 RECORD = next((p for p in PLACES if os.path.isfile(os.path.join(p, RULINGS))), HERE)
 COLUMNS = ["group", "object", "items", "page", "used now", "why", "what would bring it back"]
+GROUPS = "ABCDEFGHIJKLNR"      # the letters of the groups since 994; M is a person here
 CLOSED = r"\bruled out\b|\brefuted\b|\bdead\b|\bkilled\b|\bdisproved\b|\bimpossible\b"
 PAGE = r"`((?:\.\./)?(?:[\w-]+/)*[\w.-]+\.(?:md|py|tsv))`"
 
@@ -51,6 +52,9 @@ WORDS = {
     "Our small hole (Tangherlini, still and empty)": (
         "BLACK-736.md", "Our own hole, empty and still, is in the first line"),
     "Our large hole": ("THEOREM-760.md", "At the large end the coin isn't worked"),
+    "A hole far roomier than the README": (
+        "ROOMIER-971.md",
+        "A much roomier hole can."),
     "The micro hole": ("BLACK-736.md", "The nearest are the colliders, which saw none"),
     "Black hole stars, holes wrapped in gas": (
         "STARS-886.md",
@@ -79,6 +83,9 @@ WORDS = {
     "The empty white hole": ("THREE-VIEWS-736.md", "In the empty whole, white comes first (exact, V10)"),
     "Our own white mouth, at position n": (
         "COIN-758.md", "On the coin there is no face, and what has to last is the throat"),
+    "The two faces as openings that come and go with the README": (
+        "CHECK-OPENING-985.md",
+        "The opening isn't there before the README is, and is gone with it."),
     "The cold white mouth": ("WHITE-KINDS-756.md", "12 to 14 powers of ten too few"),
     "The door open by a hair": ("OPEN-ENDS-761.md", "These are the doors \"open by a hair\""),
     "White holes that burst or shine away": ("WHITE-756.md", "The README's bits can't leave that fast"),
@@ -138,6 +145,9 @@ WORDS = {
     "A throat whose length is exactly nought": ("POPLAWSKI-774.md", "the length must be nought *exactly*"),
     "A throat held by a field that twists space (torsion)": (
         "POPLAWSKI-774.md", "their own weight wins, by about"),
+    "A string that slows down, with loops in time round it": (
+        "LOOPS-981.md",
+        "its shape is chosen by hand, and it leads to no other place"),
     "The turn a hair outside the one hole's edge": (
         "NEAR-793.md",
         "If the README turns one least length above the face, it is through in 44 clocks"),
@@ -205,6 +215,15 @@ WORDS = {
     "The map of the bulk, 81 places": (
         "BULKMAP-815.md",
         "81 regions"),
+    "The map of the bulk as a tesseract": (
+        "CHECK-TESSERACT-988.md",
+        "For M the tesseract is the truer picture of the map, told as a box round us"),
+    "The bulk as fields that weave, like an atom's cloud": (
+        "CHECK-CLOUD-972.md",
+        "Its shape and gravity's cloud are one thing"),
+    "A universe as a point on gravity's wave": (
+        "CHECK-POINT-977.md",
+        "From the bulk your universe is one place on gravity's wave"),
     "The chart of universes, out to the two edges": (
         "EDGES-845.md",
         "M's map holds, and the fit carries it."),
@@ -425,6 +444,45 @@ WORDS = {
     "The README as charge on the magnetic lines": (
         "ONEHOLE-834.md",
         "Charges in one hand, their opposites in the other,"),
+    "The bulk closed outward and endless inward, with nothing outside": (
+        "CHECK-SHAPE-959.md",
+        "Outward every hidden way ends, at the top."),
+    "The law that the bulk is never at rest": (
+        "CHECK-SKY-942.md",
+        "By Einstein's law no bulk can lie at rest while anything that weighs fills our sky."),
+    "The first ripples, as what cuts our own three ways": (
+        "CHECK-TESSERACT-988.md",
+        "So the ripples cut our three ways for gravity first, and matter follows."),
+    "Universes as the electrons of the bulk, and regions as its shells": (
+        "NUCLEUS-973.md",
+        "A region isn't a shell"),
+    "The law of a superposition, as what brings position n here": (
+        "QUESTIONS-828.md",
+        "the law is \"the law describing a superposition\""),
+    "Gravity that isn't quantum": (
+        "NUMBERS-910.md",
+        "A plain gravity has two main ways out"),
+    "A third place, to fix or to witness the two": (
+        "CHECK-THREE-905.md",
+        "to make a share between two that never touch, a third is needed; to have it, none"),
+    "Time as a line, or as a ring": (
+        "CHECK-TIME-992.md",
+        "Time is no line."),
+    "Two heavy bodies that swing as a pair": (
+        "CHECK-PAIR-904.md",
+        "by known law a cold, quiet pair shares; nobody has seen it."),
+    "A gravity of our plane's own, or of one wall, as the cause of the one hint": (
+        "CHECK-EDGES-914.md",
+        "the own gravity sits on one of our three walls"),
+    "A hole of the full size at once, written on afterwards": (
+        "CHECK-QUESTIONS-939.md",
+        "Fixed way: E blank in one burst, then the quick write."),
+    "One magnetic pole that sets all the rest of a chain": (
+        "CHECK-WRITE-877.md",
+        "the README is how the chain is joined"),
+    "The README in a shorter code": (
+        "CODE-939.md",
+        "it comes to 1.4e28 bits"),
 }
 
 
@@ -469,7 +527,7 @@ def md_rows(d):
     out, group = [], None
     for line in d["md"].split("\n"):
         if line.startswith("## "):
-            m = re.match(r"## ([A-H])\. ", line)
+            m = re.match(r"## ([%s])\. " % GROUPS, line)
             group = m.group(1) if m else None
         elif group and line.startswith("| **"):
             c = [x.strip() for x in line.strip("| ").split(" | ")]
@@ -507,7 +565,7 @@ def s3(d):
 def s4(d):
     head, rows = tsv_rows(d)
     bad = [] if head == COLUMNS else ["columns"]
-    bad += [r[1] for r in rows if len(r) != 7 or not all(x.strip() for x in r) or r[0] not in "ABCDEFGH"
+    bad += [r[1] for r in rows if len(r) != 7 or not all(x.strip() for x in r) or r[0] not in GROUPS
             or r[4] not in ("yes", "partly", "no") or (r[4] == "no" and (len(r[5]) < 8 or len(r[6]) < 5))]
     names = [r[1] for r in rows]
     return bad + sorted({n for n in names if names.count(n) > 1}) + ([] if [r[0] for r in rows] == sorted(
@@ -531,7 +589,7 @@ def s6(d):
 
 def s7(d):
     lines = d["md"].rstrip("\n").split("\n")
-    return ([f"md: {len(lines)} lines"] if len(lines) > 330 else []) + [
+    return ([f"md: {len(lines)} lines"] if len(lines) > 360 else []) + [
         f"md line {i}" for i, x in enumerate(lines, 1) if len(x) > 120 and not x.startswith("|")] + [
         f"py line {i}" for i, x in enumerate(d["py"].split("\n"), 1) if len(x) > 121]
 
@@ -540,7 +598,7 @@ def s8(d):
     rows, text = tsv_rows(d)[1], flat(section(d, "**How many**", "\n\n"))
     count = lambda rs: tuple(sum(r[4] == u for r in rs) for u in ("yes", "partly", "no"))
     bad = []
-    for g in "ABCDEFGH":
+    for g in GROUPS:
         rs = [r for r in rows if r[0] == g]
         if f"{g} {len(rs)}: {count(rs)[0]}, {count(rs)[1]}, {count(rs)[2]}" not in text:
             bad.append(g)
@@ -576,14 +634,15 @@ def mutants(d):
     """One broken copy for each check, and the check that has to see it."""
     words = dict(d["words"], **{"The coin": ("COIN-758.md", "the coin has been shown to hold itself")})
     return [("S1", "a page that isn't there", swap(d, "md", "`COIN-758.md`", "`COIN-999.md`")),
-            ("S2", "an item that isn't there", swap(d, "tsv", "\t608, 630, 736\t", "\t608, 630, 736, 990\t")),
+            ("S2", "an item that isn't there", swap(d, "tsv", "\t608, 630, 736\t",
+                                                       "\t608, 630, 736, %d\t" % (max(d["items"]) + 1))),
             ("S3", "the coin set aside in the tsv only", swap(d, "tsv", "COIN-789.md\tyes\t",
                                                                "THEOREM-760.md\tno\t")),
             ("S4", "a \"no\" with nothing to bring it back", swap(d, "tsv", "\tan example of one", "\t\u2013")),
             ("S5", "a door closed", swap(d, "md", "it is set aside, or", "it is ruled out, or")),
             ("S6", "the if made a claim", swap(d, "md", "clock: if the bulk's", "clock: as the bulk's")),
             ("S7", "a prose line too long", swap(d, "md", "**Used now?**", "**Used now?**" + " and so on" * 9)),
-            ("S8", "a count off by one", swap(d, "md", "; H 16: ", "; H 17: ")),
+            ("S8", "a count off by one", swap(d, "md", "; R 24: ", "; R 25: ")),
             ("S9", "words no page has", dict(d, words=words)),
             ("S10", "a page whose item is left out", swap(d, "tsv", "\t608, 630, 736\t", "\t608, 736\t"))]
 

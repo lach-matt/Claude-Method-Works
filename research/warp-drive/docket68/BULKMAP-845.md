@@ -1,4 +1,6 @@
 # The map of the bulk, rebuilt: universes by all their amounts, how long each lasts, and the two edges (845 to 856)
+*[Item 994: the page's order and words are anew since 2027-01-01, `MAPAUDIT-994.md`. What is said here of its order is
+the older page's; the numbers and the program stand.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-BULKMAP-845.md`; its corrections are worked in. Successor of
 `BULKMAP-815.md`.]* The content of the page `bulkmap.html`, for the record. Script: `lemmas/bulkmap_845.py` (c1 to c19,
 21 broken copies, all caught, 3 s; laws from `edges_845.py`, `check_edges_845.py`, `bulkmap_815.py`, tables from the
