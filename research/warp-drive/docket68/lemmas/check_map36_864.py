@@ -97,12 +97,13 @@ CHANGES = [
     ('in hydrogen (computed)',
      'in hydrogen (computed; a(n) has none)'),
     ("The electron's charge, half of ours.",
-     "The electron has half a proton's charge: read it as light a quarter as strong and a proton of two steps (803)."),
+     "The electron has half a proton's charge: read it as light's strength at a quarter and a proton of "
+     "two steps (803)."),
     ('Why it is 0.31 is open.',
-     'Why it is 0.31 is open, and so is how light goes down while the strong force stays, as its nuclei need (866).'),
+     'Why it is 0.31 is open, and so is how it goes down while the strong force stays, as its nuclei need (866).'),
     (': a plane five times as thick, or a weaker light in the bulk.',
-     ". What turns it down is open: a thicker plane thins the strong force too, and the bulk's light is one for all "
-     '(866).'),
+     ". What turns it down is open: a thicker plane thins the strong force too, and light's field, if it is the whole "
+     "bulk's, is one for all (866)."),
     ('at most 4 parts in 10³⁴',
      'at most 1 part in 10³⁴'),
     ('by its own Planck length.',

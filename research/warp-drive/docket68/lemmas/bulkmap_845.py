@@ -300,8 +300,8 @@ RULERS = [
     # id, name in two lines, kind (or the word for the other step), what it does to a life, range, how sure, free?
     ["g", ["Gravity", "its leak"], "ratio", ["a push that", "misses ends a", "weak one later"],
      "Never quite nought; at the most {g} times ours", "exact",
-     "Free. The leak, the depth, Planck length, light by the shared beat and what an energy counts for all go along "
-     "with it."],
+     "Free. The leak, the depth, Planck length, light's pace by the shared beat and what an energy counts for all go "
+     "along with it."],
     ["push", ["Its plane's", "push"], "ratio", ["it decides first:", "short falls in,", "a hair over", "thins out"],
      "One that fits goes along with gravity, to {push} times ours; to 9 by the law we wrote at 729, if our heavy "
      "field's strength is one. To last our age it "
@@ -319,7 +319,7 @@ RULERS = [
     ["light", ["Light's", "strength"], "ratio", ["its sky: none.", "It decides", "what lasts in it"],
      "0.20 to 1 among your places; to 9 by 729 (read)", "exact", "Free, unless 729 ties it to gravity."],
     ["mag", ["Magnetism:", "poles' pull"], "ratio", ["by gravity and", "the fit; its", "ruler is below"],
-     "Five scales, below", "exact", "Three scales go along with gravity and light, two are its own."],
+     "Five scales, below", "exact", "Three scales go along with gravity and light's strength, two are its own."],
     ["electron", ["Electron's", "charge"], "ratio", ["its sky: none.", "At half, no", "hydrogen"],
      "Whole steps of a least charge", "exact", "Free."],
     ["nu", ["Neutrinos'", "weight"], "heavy", ["its sky: none.", "Past 33 MeV", "every neutron", "stays"],
@@ -339,7 +339,7 @@ def places():
     """The eleven studied places. v: where they leave ours; alt: a second reading that the record keeps."""
     mag = lambda k: r4(poles(LIGHT[k]) / poles(1))
     weak = lambda k: (dict(light=LIGHT[k], mag=mag(k)), dict(push=LIGHT[k], g=LIGHT[k]))
-    tie = "Light is %s as strong as ours. If the law of 729 ties them, push and gravity are %s too."
+    tie = "Light's strength is %s of ours. If the law of 729 ties them, push and gravity are %s too."
     brief = ("As built it is a short one: hydrogen's electron would go round not once; 400 times. "
              "If its push fits, as ours.")
     over = "Nothing round us is stronger than a top. It needs an arrangement of its own, or we lean on it."
@@ -355,7 +355,8 @@ def places():
          "All 120, every atom with twice the neutrons (690). For the heaviest, spare neutrons must cost a quarter less "
          "(computed).", [["", "z"]], ""],
         ["a", "a(n)", "", dict(electron=0.5), dict(electron=1, light=0.25),
-         "The electron's charge is half of ours. A second reading: light at a quarter, and a proton of two steps.",
+         "The electron's charge is half of ours. A second reading: light's strength at a quarter, and a proton "
+         "of two steps.",
          "Up to 90 elements, and no hydrogen.", [["", "a"]], ""],
         ["b", "b(n)", "", *weak("b"), tie % ("0.20", "0.20"),
          "Elements 1 to 360.", [["", "b"]], ""],
@@ -456,8 +457,8 @@ def words(row, way, mark):
         ("ours", "sky"): "No. It flies apart slowly, 2.7 times wider in 17.5 billion years.",
         ("ours", "own_gravity"): "Only if both our sides fall away. That is still to be shown (705).",
         ("ours", "push_by_a_law"): "No. It fits to 1 part in 10⁷¹; 10⁶², by a match. The balance of 653 asks for the "
-        "fit (our words, your yes, no proof), and the law we chose for your light field would bring us to it in the "
-        "end. Nothing we know makes it from the start; that a universe as old as ours has to fit is exact (968).",
+        "fit (our words, your yes, no proof), and the law we chose for your lightweight field would bring us to it in "
+        "the end. Nothing we know makes it from the start; that a universe as old as ours has to fit is exact (968).",
         ("ours", "matter"): "Most of it: 82 of the first 90 elements last.",
         ("ours", "depth"): "Doesn't apply. It is the yardstick for depth.",
         ("depth", "sky"): "No. It flies apart as ours does.",
@@ -549,7 +550,7 @@ def magnet():
         dict(name="What a least pole weighs", own=0, lo=lg(0.5), hi=lg(6), unit="Over ours, which is 51,700; 410 "
         "TeV (read).",
              ticks=[[lg(v), t] for v, t in ((0.5, "½"), (1, "1"), (2, "2"), (5, "5"))],
-             say="Goes along with gravity and light (computed).",
+             say="Goes along with gravity and light's strength (computed).",
              marks=[[lg(weight(0.5, 1)), "0.84: d(n)", 0], [0, "1: ours", 1], [lg(weight(1, y)), "2.4: e(n)", 0],
                     [lg(weight(1, b)), "3.3: b(n)", 0]]),
         dict(name="Lines through its own sky", own=1, lo=0, hi=46, unit="In lines through a square metre.",
