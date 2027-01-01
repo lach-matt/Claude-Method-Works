@@ -29,8 +29,9 @@ neither does the README get through the face.
 3. **So gravity makes no one-way edge on a tube that stands.** Clocks at the waist run at 0.76 of ours or faster *(C9)*.
 4. **It isn't held** (exact at first order, C6). Held sideways it runs off along the way through, or the other way
    round: 3 × the one hold + the other = 0. Loose it is off e-fold in 3e4 or 8e5 clocks, whatever its size.
-5. **It isn't a diamagnet** (C3, C10). Only a *cold* hole shuts lines out. The tube's lines could keep cold a hole of
-   1e-8 or 2e-11 a, 21 or 0.03 smallest lengths. One of 0.3 a is as warm as if it had none.
+5. **It isn't a diamagnet** (C3, C10; *1038:* without net lines its answer to a still field along our plane is exactly
+   nought). Only a *cold* hole shuts lines out. The tube's lines could keep cold a hole of 1e-8 or 2e-11 a, 21 or 0.03
+   smallest lengths. One of 0.3 a is as warm as if it had none.
 6. **At the face the README stops** (exact). By our clocks it never gets there. By its own it goes in and ends inside.
    *[Items 793 to 802: what it would take to come out is worked in `QB-793.md`, `NEAR-793.md`, `FACE-793.md`,
    `SKIN-797.md` and `ONE-798.md`: a turn just outside the face that also turns the clocks, or 4 E below nought.]*

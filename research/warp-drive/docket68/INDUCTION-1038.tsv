@@ -1,0 +1,47 @@
+claim	value (0.667 nm; 10.607 um)	how sure	from	check
+Net lines on a hole that begins alone, no line's end anywhere	0, whatever changes outside	exact; record 1005	a closed skin has no rim	Lean never_changes
+Net lines if light belongs to the whole bulk and no line ends	0, for the skin slides round the hole through the depth	exact, new	own sum	f01
+Volts round the neck of a long hole that parts, 5.3 to 11.6 beats	2.1e15 to 9.5e14; 1.7e13 to 7.6e12 V	estimate	lines over time; beats READ EMLINES-1020.md, 3	f02
+What the neck's skin eats meanwhile	1e-15; 6e-17 E at the most	estimate	377 ohm a square	f02
+Electric over magnetic field at the neck	under 0.01	estimate	a/2T	f02
+Resistance of the skin	377 ohm	READ	gr-qc/9712077, p. 9, (3.13)	-
+Answer of the hole without net lines to a still magnetic field along our plane	0 for every number of lobes	exact, new; thin plane, plain light	R = (r^2+1)/2, r^3, (15r^4-6r^2-1)/8, r^3(7r^2-5)/2	f03, f04
+The same in our four directions	0	READ	2010.00593, p. 31, 32	-
+The same in four, holes with charge up to cold	0	READ	2112.08400, abstract	-
+The same in five, light of the bulk, even field	0	exact; READ 2010.00593, p. 31, (4.42)	A = r^2	f05
+The same in five, two lobes (four, six and so on likewise; an odd number: 0)	3/128 ln r in r^6	exact; READ (4.41) gives 0.023438	own recursion	f05
+Depth of the weakest place for a ball that shuts lines out; for the hole	1.8e11; 2.8e8 GeV; 0	estimate; exact	pi r^3 B^2/mu0	f06
+Sum of the three holds of a stiff maker round the hole, within l	-1/R^4, under nought	exact	pull as 1/distance^3 in five directions	f07, Lean one_way_slides
+The same beyond l	0	exact	plain pull	f07
+Time in which a stiff maker that weighs far more than its field slides off by e, 3 r; 10 r	16; 173 beats	computed	mean of the three	f07
+The same where the field weighs E, 6.2e-12; 4.6e-10 m	3e-14; 6e-12 s	computed	distance READ EMLINES-1020.md	f07
+A circle round the hole	never steady	exact	V'' under nought for all turning	f07
+Field asked for, lines that run through, 2.5e28 bits	1.4e23 to 2.0e23; 4.3e19 to 6.2e19 T	record	EMLINES-1020.md	f08
+Energy of that field over 3 r, with what runs outside	760 to 1,600; 1.2 to 2.5 J	computed	1.5 times the inside	f08
+Makers' least weight	a third of it: 250 to 530; 0.4 to 0.84 J	exact on: nothing pulls harder than it weighs	a still field's pushes add up to its weight	f08, Lean makers_weigh_a_third
+Currents for it	8.2e12 to 1.2e13; 6.6e10 to 9.5e10 A	computed	3BR/mu0	f08
+Push on the makers	7e51 to 2e52; 7e44 to 2e45 Pa	computed	B^2/2mu0	f08
+Lines through half the edge from a ring of current at 1.2, 1.5, 2, 3, 5 r	4.74, 2.81, 1.81, 1.11, 0.64 mu0 I r	computed	sum over odd lobes; flat case by a second way	f09
+Turns the file would have to go round at 3 r	62 to 90; 99 to 142	estimate	charges and time of the write READ in the record	f09
+Growth of a miss in one turn of light's own circle	7,229	exact form	exp(4 pi 0.7071)	f09
+What the skin eats of a field raised in 100 beats	1.6; 2.5e-3 J	exact law, 8pi/3 (dB/dt)^2 r^4/(mu0 c)	own sum	f10
+Share of lines at the edge that reach the least ball inside	1/2; in four directions alone 0	exact on the empty hole	(r^2+1)/2	f11
+Growth of lines that run through over a mirror-like turn of width w	0.09 to 0.15 over w at half the edge, 0.9 over w near it	computed on two shapes	own run	f11
+Their weight then, if the turn comes where the bend is one least length	4e-12 to 9e-9 E	estimate	w 2.6e-5	f11
+Share of the pull that a still way as wide as the hole asks, given by its lines	2e-19 to 3e-8	estimate	B^2/2mu0 over the edge against 2E/r	check_faraday.py k07
+Pull of lines along a throat less their weight	0	exact	Einstein's law at a throat	f12, Lean never_opens
+Width a line holds open by itself, four directions	9.46e-35 m	exact; record 1024	l_P/(2 sqrt alpha)	f12
+Pull of the fewest lines over half the edge	5e18 to 1e19; 3e14 to 7e14 N	computed	B^2/2mu0 pi r^2	f12
+Lopsidedness shown by a charge 1, 0.1, 0.01, 0.001 r off the edge	0.75, 0.17, 0.02, 0.002	computed	own run, one and two lobes	f13
+Surplus by chance in the file; a surplus its charges can climb	9e13; 26 charges	estimate	root of 7.3e27	f13
+Volts of a turning hole, net lines (running through: 0 from end to end, 0.28 of it from end to rim)	N hbar Omega/e; 93; 0.74 MV with the fewest lines	exact for slow turning; spin READ WARPTHEOREM.md	own sum	f14
+Time in which its current takes the spin out by e	2e17; 4e18 beats	estimate; record 9e16; 2e18	0.053 (flow x turning)^2/Z0	f14
+Volts by the file's own chance spin, most lines	4,000; 0.9 MV	estimate	random walk over that time	f14
+Falling kilogram, volts in a turn of wire in the Earth's lines	1e-30 V	estimate	GM/(Rc^2) = 2e-26	f15
+Field in a metal that is held up	5.6e-11 V/m	recalled law	m g/e	f15
+What an end must weigh with the fewest lines, one step	178 to 214; 4.0 to 4.9 TeV; 6 in 100 more where lines only run through	estimate, good to 1 in 10	root of the field from CHARGES-1005.md's 32,000; 260, with light's strength at that field, 1/92; 1/126	f16
+Charges that could keep lines on by running round the rim	1/(2 pi alpha) = 21.8 a line; the file brings 0.28; 0.18	estimate	own sum	f17
+A hole with its own charge keeps its open lines till one great break	-	READ	1104.1091, p. 2	-
+Lanes for the same hold, lines that run through over net lines	0.567; the write 25 ms; 4.9 s	exact; estimate	1/1.764	f18
+Makers' weight over the field's, up to which the field holds the hole along our plane	3.28 on the mean for a ball; 2.5 to 4 by shape and direction (check_faraday.py k06)	estimate	weights that draw as 1/distance^2	f19
+That hold: one swing; depth; stilled in	2e-16; 3e-14 s; 10; 0.017 J; 5e-8; 3e-5 s	estimate	own sum	f19

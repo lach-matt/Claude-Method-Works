@@ -9,10 +9,11 @@ light of another kind of matter on our own plane. Pairs: ℓ = 0.667 nm, an exam
 **The verdict.** *Both pages' sums stand.* Three things in their words fall. **(1) C's "a further wall can't be had" is
 exact for the wall and not for its matter:** it does cross our plane, but what stands at that crossing is a choice of
 law. **(2) C's yes at 5.2, 7.2 and 8.2 goes back to open:** three of its premises have no law behind them. **(3) B's "no
-whatever the light" at 3.3, 4.3 and 6.3 holds only if the walls are kept,** and so do 2.3, 7.3, 8.3. To 1034: *for matter
-with our charge all nine noes on our plane stand on marks that nobody had to look with;* none hangs on a search. To 1035:
-2.1, 5.1 and 7.1 may look right and don't behave right, by 1010's estimate. **A body, its look: 3 yes, 14 open, 7 no.
-Look and behaviour: 2, 12, 10.** *Only one no of all 24, 1.2's, needs no word about what holds a sheet.*
+whatever the light" at 3.3, 4.3 and 6.3 holds only if the walls are kept,** and so do 2.3, 7.3, 8.3. To 1034: *for
+matter with our charge all nine noes on our plane stand on marks that nobody had to look with;* none hangs on a search.
+To 1035: 2.1, 5.1 and 7.1 may look right and don't behave right, by 1010's estimate. **A body, its look: 3 yes, 14 open,
+7 no. Look and behaviour: 2, 12, 10.** *Only one no of all 24, 1.2's, needs no word about what holds a sheet; and it is
+a no for grains as heavy as ours (1037).*
 ## 1. What falls or changes, strongest first
 1. **"A further wall can't be had"** (C, its answer and For M). *Exact:* each further wall steps the bulk's constant, and
    round a free edge the steps would have to add to nought, so it has no end [L]. Nor can it end *on* our plane: it pulls
@@ -32,9 +33,10 @@ Look and behaviour: 2, 12, 10.** *Only one no of all 24, 1.2's, needs no word ab
 3. **A yes on premises without a law isn't a yes** (971). At 2.2 both premises have one written out (675 for light, 938
    for the hold), so its yes stands with its "if". At 5.2, 7.2, 8.2 nobody has one.
 4. **Six of the seven noes are noes of a kept sheet** (k19). Builder A's loose sheet grows by its own push, and then
-   none of them is torn. Nobody has worked a loose *wall* that slides along our plane. *[The board, with the other
-   reader: a loose sheet that is as old as our sky is torn, too, one fold farther down; only one laid later stands.
-   `CHECK-POSITIONS-X1.md`, 1.]* C names the premise; B has it only under "least sure".
+   none of them is torn. Nobody had worked a loose *wall* that slides along our plane; *since then: a thin one is an
+   exact answer, and goes as a plane does (`LAW-1031.md`, 2).* *[The board, with the other reader: a loose sheet that is
+   as old as our sky is torn, too, one fold farther down; only one laid later stands. `CHECK-POSITIONS-X1.md`, 1.]* C
+   names the premise; B has it only under "least sure".
 5. **B left out own time.** If kept, 3.1, 4.1, 6.1 have had 31,000 years, 28 years, 11 hours, as C has it for 8.1, 5.1,
    7.1. So START belongs there, too.
 6. **"Nobody has ever made such a charged grain", "over 102.6 GeV":** M's 1034 is right about that one. It isn't what the

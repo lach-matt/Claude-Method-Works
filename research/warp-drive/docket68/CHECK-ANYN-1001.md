@@ -81,7 +81,8 @@ every n no row shows. Five of the ten bounds move, and two conditions are missin
 - **An n unlike us only by its place on the wave differs in gravity alone** (premise: its stuff is our fields in our
   amounts, by its own rulers). There one line is left above, gravity under the body's own hold (c15): M's condition,
   derived. *And its sky may not grow too fast (1031). Kept at its depth, or as old as our sky, it is too fast for flesh
-  from 41 to 43 reaches down. Laid later, with a push that fits, it stands at any depth.*
+  from 41 to 43 reaches down. Laid later, with a push that fits, it stands at any depth. A body of heavier grains, all
+  in step, stands down to 50 to 53 in either case (1037).*
 - **The best form, a clause at the end of the sentence:** *"They can stand where charges balance one to one, cores last,
   electrons are light and keep out of each other, and the sky is cold, lasting, stocked and weaker in gravity than the
   body's own hold; there the object has our README's shape in n's own atom lengths. Where one of these fails no such body

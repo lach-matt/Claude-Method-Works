@@ -40,8 +40,10 @@ falls is some 1.4e28 pairs that nothing could show.
 6. EDGE («while a hole is young») is now asked for the whole write: within its range (998), but longer than before.
 ## 1. The CAN, exactly
 > **n shares s :⇔ the geometry of s can form under n's conditions and from n's stock.** *By the walls we know that asks:*
-> the table of joins draws s, atoms come whole, cores last, electrons weigh little, the sky is cold, lasts and pulls
-> little, and n's stock has by count what s names. Each is needed; that they are enough isn't shown.
+> the table of joins draws s; n has the grains that s names; a pull joins them and reaches past each join; three ways to
+> go; charges close; cores last; electrons weigh little; warmth, and weight against growth, together take less than
+> each join bears; the place outlasts the slowest step; the relations that set its paces lie in s's windows. All
+> told by n's own metre and clock. Needed for what joins hold; that they are enough isn't shown (`LAW-1031.md`, 1).
 
 | what is asked | answer | how sure |
 |---|---|---|
@@ -66,9 +68,10 @@ falls is some 1.4e28 pairs that nothing could show.
 **How wide is the room of the CAN?** (c12; each told beside ours) Light's strength from 0.094 to 1.3 at our electron's
 weight; the electron's weight from 1/114 to 2.5 at our light's strength. On a map in powers of ten: an area of 2.0. The
 low ends are for a body that goes on living under a sky of 2.7 K; for the form alone the room is wider. The strong pull
-over 0.90, perhaps 0.99. Gravity from nought to 2e8, where flesh gives way (estimate). Warmth under 310 K × light's
-strength squared × the electron's weight. Stock from 4.2e28 grains. *It ends* at iodine's core where charges pull hard,
-at hydrogen for a heavy electron, at too warm a sky where they pull weakly.
+over 0.90, perhaps 0.99. Gravity from nought to 2e8, where flesh gives way (estimate); *for grains x times as heavy,
+over x squared (1037)*. Warmth under 310 K × light's strength squared × the electron's weight. Stock from 4.2e28 grains.
+*It ends* at iodine's core where charges pull hard, at hydrogen for a heavy electron, at too warm a sky where they pull
+weakly.
 ## 3. What PAIRS did, taken apart
 **The ledger** (exact on ROOM and NOLOSS, for a glow with all the disorder that its warmth gives; **[L]** `the_ledger`;
 run). *N + glow here ≤ room + pairs + glow at n.* One bit more of room spares one pair. «Glow here» is its disorder once
@@ -115,7 +118,7 @@ takes room for 3.5 N. At a half neither side can tell a bit (**[L]** `by_halves_
 |---|---|
 | *from TURN?* | Before quanta yes: nothing that went in comes back by our face (O1a). With quanta open, for our face glows, and RL lets next to nothing out at n while it is white. *By RL's own worlds* all may end here. |
 | *against PAIRS* | It is, in words, one claim of its two: no bit laid beforehand. In the formal line it is just as large (**[L]** `lands_is_tells`). At 689 the board asked «so that what falls in here comes out there», and M said yes, with «whether they are all there at the bounce» still to be settled. **It can be shown wrong from here:** if our face glows on once the README is in, and the hole has no room to spare, it is false. For PAIRS nothing was in sight. |
-| *what could make it true* | Our face can close without glowing if the hole leaves our plane, with all its weight (exact, record 986), but then it goes into our own depth. In the one hole, if our plane comes off first, 0.85 to 0.99 of E sits on n's (record 834), and that is enough; but what runs out to n makes n's come off first. So: a way for ours to let go first. Net lines don't let go (MB); a field kept up from outside can be taken away (1020). |
+| *what could make it true* | Our face can close without glowing if the hole leaves our plane, with all its weight (exact, record 986), but then it goes into our own depth. In the one hole, if our plane comes off first, 0.85 to 0.99 of E sits on n's (record 834), and that is enough; but what runs out to n makes n's come off first. So: a way for ours to let go first. Net lines don't let go (MB); a field kept up from outside can be taken away (1020). *[1038: then, at the largest ℓ, the hole is off our plane in some 1e-14 s with nearly all it holds, and falls into the depth; by gravity alone it stops at no plane]* |
 ## 4. The statement and row R5 with M's word and without PAIRS (beside the old ones; the choice is M's)
 > **A thing's README is its geometry, written in N bits: which atoms there are, and how each is joined, turned and
 > linked; no amount of any universe is in it. Position n shares it if that geometry can form there, under n's conditions

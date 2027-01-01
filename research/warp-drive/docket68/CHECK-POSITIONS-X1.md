@@ -13,9 +13,11 @@ our sky began. *Laid later* (LATER): under us only since then, near M's 126.
 bodies on it draw each other with 4/3 of our gravity at 13 folds and at 50: my own sum from five directions gives 1.333
 (p01). `CHECK-EQNS-807.md`, 3, had the same formula, never under two thirds, and it never reached the maps. *But "depth
 alone forbids nothing" is too good.* A sheet under us that hasn't grown lay against our plane when our sky was e^e times
-smaller (exact, **[L]**). One as old as our sky is torn, too, one fold farther down. So the frame's wall stands for the
-kept **and** for the old, and falls only for a sheet laid later. **Stars have made nothing down there yet, kept or
-loose.** Of the 24 one flat no is left, 1.2; six noes hang on how n's sheet came to lie there.
+smaller (exact, **[L]**). One as old as our sky can't bear a body either, one fold farther down *(1037: its sky slows,
+so it presses the body together and doesn't tear it)*. So the frame's wall stands for the kept **and** for the old, and
+falls only for a sheet laid later. **Stars have made nothing down there yet, kept or loose.** Of the 24 one flat no is
+left, 1.2 *(1037: for grains as heavy as ours; with its own, 1.2 and 2.3 are open)*; six noes hang on how n's sheet came
+to lie there.
 ## What falls or changes, strongest first
 1. **A: "depth alone forbids nothing", "2.3 open on KIND alone if loose" fall** (exact; p04 to p06). Loose and old, a sky
    grows one e-fold in 46 billion years over e^e: flesh gives from 42.3 to 43.5 folds. 2.3 is a no if kept and if old,
@@ -50,9 +52,9 @@ is loose (p14; record, 807). So 853's and 943's weight of their sky on ours, a s
 | **loose, laid later, push fits** | none | at most 46 over e^e | 1.0e5; 95 years; 2.8e-4 s | never | A |
 - **C's clock is the right one, to a factor of 3.4, in all three.** "Only 28 years" becomes 28 to 95. *Counter-case:* a
   sheet that lay beside us till lately and fell. Its sky shrank by e^e, and that leaves no star and no cold.
-- **The six noes, 2.3, 3.3, 4.3, 6.3, 7.3, 8.3:** torn if kept or old, whole if laid later. Heat from growth goes the
-  same way. *Each no leans on a claim nobody can show, so by 746 and 971 each is "no, unless laid later".* And at 50
-  folds and more a hold is hard to have: 823's would need a far gentler run.
+- **The six noes, 2.3, 3.3, 4.3, 6.3, 7.3, 8.3:** torn if kept, pressed together if old (1037), whole if laid later.
+  Heat from growth goes the same way. *Each no leans on a claim nobody can show, so by 746 and 971 each is "no, unless
+  laid later".* And at 50 folds and more a hold is hard to have: 823's would need a far gentler run.
 - **STOCK has to be read one way for all 24.** C's START, B's "its own, unknown", A's 1.3 and the old y(n), b(n) are one
   question: grains by count, or elements lying ready. By 1030, if cores may be made new (1022), all pass; as the stock
   lies all the far ones, and 1.3, are open. I take the first and say so.
@@ -96,7 +98,7 @@ before our sky began; the shortest star; flesh. *Not redone:* 1.2's and 1.3's st
 
 **For M, in plain words.** Builder A was right: a plane deep in the bulk isn't weak in gravity unless something holds it
 there. Left loose, bodies on it draw each other about as ours do, and only light is turned less. Our own pages knew it
-since 807, and the map never told you. But depth still counts. By its slow clocks such a plane hasn't lain under ours for
-long: a hundred thousand years at 2.1, under a thousandth of a second at 2.3. So no star there has died. And one as old
-as our sky grows so fast, far down, that a body is torn. Only one that came later stands. Your 126, position n only while
-the corridor exists, would fit. The theorem itself needs none of this.
+since 807, and the map never told you. But depth still counts. By its slow clocks such a plane hasn't lain under ours
+for long: a hundred thousand years at 2.1, under a thousandth of a second at 2.3. So no star there has died. And one as
+old as our sky presses a body together, far down, as hard *(1037)*. Only one that came later stands. Your 126, position
+n only while the corridor exists, would fit. The theorem itself needs none of this.

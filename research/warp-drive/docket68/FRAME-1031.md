@@ -12,13 +12,14 @@ sheet put there. Pairs: ℓ = 0.667 nm, an example; 10.607 µm. *Expected*: a fi
 **The answer.** *The eight regions stand as a count, but only two of them, ours and the depth, stand on the theorem's
 opening, and as places only: how gravity thins out down there hangs on BEND (997), too (X1). The other six hang on the
 three walls, dropped at 971.* A position is a place together with what is laid there; the bare place is the case with
-nothing laid. Expected for a 70 kg body, sheets laid: **2 yes, 8 open, 14 no**; at the bare places outside our region: 21
-times no. *(X1: by 1030's geometry, with every premise left open, one no is left that leans on none, 1.2.)* *Two things
-are new.* **(1) What ends a body outside our region is hardly ever the number of open directions.** It is that nothing
-holds it there, or that the light there is ours. **(2) The CAN has a wall on the weak side, too:** a sky that grows too
-fast by its own clocks pulls flesh apart. *That begins 41 to 43 reaches down where something keeps n's sheet at its depth
-(KEPT), one fold farther where it has grown since our sky began; one laid later with a push that fits stands at any depth
-(X1).* `ANYN-1001.md` has only the wall on the strong side.
+nothing laid. Expected for a 70 kg body, sheets laid: **2 yes, 8 open, 14 no**; at the bare places outside our region:
+21 times no. *(X1: by 1030's geometry, with every premise left open, one no is left that leans on none, 1.2; 1037: and
+that for our own grains alone.)* *Two things are new.* **(1) What ends a body outside our region is hardly ever the
+number of open directions.** It is that nothing holds it there, or that the light there is ours. **(2) The CAN has a
+wall on the weak side, too:** a sky that grows too fast by its own clocks pulls flesh apart. *That begins 41 to 43
+reaches down where something keeps n's sheet at its depth (KEPT), one fold farther where it has grown since our sky
+began; one laid later with a push that fits stands at any depth (X1).* `ANYN-1001.md` has only the wall on the strong
+side.
 ## What goes against it, strongest first
 1. **Eighteen of the 24 need the three walls.** Nothing measured asks for them (L178; `DROPPED-971.tsv`). Without them
    six positions are left.
@@ -88,10 +89,11 @@ has values of its own (948).
 | **8.3** | far out in an open room | 80 folds; plane, three walls | above the foot | SKY for a molecule | **no,** torn, as 2.3 (X1) | no, torn | no, torn |
 
 *What became of it, after three builders and two second readers:* for a body's look 3 yes (1.1, 1.3, 2.2, the last on
-named premises), 14 open, 7 no; for its behaviour as well 2, 12, 10. Only 1.2 is a no that needs no word about what holds
-a sheet: 2.3, 3.3, 4.3, 6.3, 7.3, 8.3 are a no if n's sheets are kept or as old as our sky, and open if laid later. 3.1,
-3.2, 4.1, 4.2, 6.1, 6.2 went from no to open, for matter of another kind (TWIN); 5.1 too, by heavy hydrogen. The words
-that builders B and C propose for this page are told in theirs (`BUILDB-1031.md`, `BUILDC-1031.md`; verdicts:
+named premises), 14 open, 7 no; for its behaviour as well 2, 12, 10. Only 1.2 is a no that needs no word about what
+holds a sheet: 2.3, 3.3, 4.3, 6.3, 7.3, 8.3 are a no if n's sheets are kept or as old as our sky, and open if laid later
+*(1037: as old as our sky they press a body together and don't tear it; 2.3 is a no for grains as heavy as ours alone)*.
+3.1, 3.2, 4.1, 4.2, 6.1, 6.2 went from no to open, for matter of another kind (TWIN); 5.1 too, by heavy hydrogen. The
+words that builders B and C propose for this page are told in theirs (`BUILDB-1031.md`, `BUILDC-1031.md`; verdicts:
 `VERDICTS-X1.tsv`, `VERDICTS-X2.tsv`).
 
 *(iv), a thing of what the region has.* In all eight that is gravity alone, so a hole. In 1 and 2 **yes,** and one for a

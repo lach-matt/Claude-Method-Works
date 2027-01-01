@@ -83,7 +83,8 @@ weak to stop that (C). The charges hold it on our plane. The light holds it alon
   hole by a twentieth of its radius, and about 1 in 5 throws it out (C). So "steady to 1 part in 10²⁹" in `SEEN-702.md`,
   section 4, falls for the write.
 - **Tides, the device's own pull, the Earth's magnetic field and the souths left outside** are all far too weak to
-  matter (C). No magnet carries it either: that takes 2 × 10⁶ to 5 × 10⁷ tesla.
+  matter (C). No magnet carries it either: that takes 2 × 10⁶ to 5 × 10⁷ tesla *[1038: with its fewest lines; with the
+  most some 150 T]*.
 
 ## 6. What the rows can say now
 

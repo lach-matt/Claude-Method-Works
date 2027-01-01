@@ -18,10 +18,11 @@ needn't be 1.41 wide; 1.155 will do, with 4 E below nought and not 7. *What ends
 **«No hill» is exact for a balanced file in its lowest step, without rest weight, on net lines of a round hole, to first
 order in light's strength, and only for that.** Each of these words counts (1). **New costs:** a sender of some 7e27
 charges, half of each sign; loose quarks can't be sent from afar, and by electrons and positrons alone the write takes
-0.94; 0.75 E and not a third; no street carries charge; nothing holds the hole along our plane. *Of 119 pages gone
-through one by one 16 stand, 55 change, 44 fall in the part named, 4 stay open; 158 more call the README light in
-passing, and by the eight helpers' reading nothing hangs on it. Nothing is ruled out by it (746). No row, premise or
-sentence of the statement leans on a result of the light kind.*
+0.94; 0.75 E and not a third; no street carries charge; nothing holds the hole along our plane *[1038: but a kept
+field's own weight does, if its makers weigh under some 3 times as much; estimate]*. *Of 119 pages gone through one by
+one 16 stand, 55 change, 44 fall in the part named, 4 stay open; 158 more call the README light in passing, and by the
+eight helpers' reading nothing hangs on it. Nothing is ruled out by it (746). No row, premise or sentence of the
+statement leans on a result of the light kind.*
 ## What goes against it, strongest first
 1. **On the way out at n the heavy kinds are turned back after all** (computed, z08, z23). Far out rest weight is back,
    and whatever has less than that in hand turns round: electrons 6e-9; 4e-6 of their energy, muons 2e-4; 0.12, bottom
