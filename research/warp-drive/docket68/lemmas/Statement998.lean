@@ -10,7 +10,9 @@ def Tells {State : Type} (atN : Nat → State) (s : Nat) : Prop := ∀ s', atN s
     sent in, as many bits as it has; LAW, GLOW, ROOM: at least as many glow out. `kept` NOLOSS, END: in the end what
     is here and what is at n together tell it. `pairs` PAIRS: n shared enough beforehand and gets what the hole holds,
     so that it has all of it by itself. `taker` TAKER. Then: a hole with room, held; the glow; all of it out; and
-    where the body can stand, the object stands at n. -/
+    where the body can stand, the object stands at n.
+    Its last clause speaks of what n builds from what is there. Until item 1030 it said only that some body has that
+    name, which the object that set out meets by itself (`old_clause_asks_nothing` in CheckCanShare1030.lean). -/
 theorem the_statement {Obj Ours State : Type} (same : Obj → Obj → Prop) (name : Obj → Nat) (size : Nat → Nat)
     (code : ∀ a b, name a = name b ↔ same a b) (stands : Nat → Prop)
     (gathered : Nat → Prop) (room inn out : Nat → Nat) (held : Nat → Prop) (ours : Nat → Ours) (atN : Nat → State)
@@ -20,10 +22,10 @@ theorem the_statement {Obj Ours State : Type} (same : Obj → Obj → Prop) (nam
     (pairs : ∀ s, Tells atN s) (turn : State → Obj)
     (taker : ∀ s, stands s → Tells atN s → name (turn (atN s)) = s) (o : Obj) (walls : stands (name o)) :
     (size (name o) ≤ room (name o) ∧ held (name o) ∧ size (name o) ≤ out (name o)) ∧
-    (∀ s s', (ours s, atN s) = (ours s', atN s') → s = s') ∧ ∃ body, name body = name o ∧ same body o := by
+    (∀ s s', (ours s, atN s) = (ours s', atN s') → s = s') ∧ (name (turn (atN (name o))) = name o ∧ same (turn (atN (name o))) o) := by
   have w := write _ (hold _ (gather (name o)))
   have t := taker _ walls (pairs _)
-  exact ⟨⟨arrival _ (gather _), hold _ (gather _), w.1 ▸ w.2⟩, kept, turn (atN (name o)), t, (code _ _).1 t⟩
+  exact ⟨⟨arrival _ (gather _), hold _ (gather _), w.1 ▸ w.2⟩, kept, t, (code _ _).1 t⟩
 
 /-- PAIRS can't be left out: if n is alike for two READMEs whose bodies can stand there, nothing at n makes the one body
     from the one and the other from the other, whatever it is that builds. -/

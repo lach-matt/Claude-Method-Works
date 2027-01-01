@@ -1,0 +1,260 @@
+what	item	condition or number	value	wall or comparison	met	label	source
+position	x(n)	whole atoms	1	one to one, or only each second element is left	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	x(n)	cores last	1	light under 1.3 of ours (iodine), 1.78 (hydrogen), 2.2	yes	computed	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	x(n)	its sky is cold enough	310	over 2.7 K, our sky's own; value: the warmth, K, up to which a body lives there	yes	exact scaling, slow electrons	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	x(n)	its own weight	1	gravity over light under 2e8 to 2e9 of ours	yes	estimate	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	x(n)	its sky lasts	yes	over 3e-9 s, light's time across a body; 2b, 2c, 2P as built 4e-18; 6e-14 s	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	x(n)	its stock as it lies	1 to 120	elements 1 to 53 in it	yes	as built (689 to 692)	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	x(n)	the whole: a body of 70 kg		as the stock lies; if cores may be made new	yes; yes	on the walls known	c11
+position	x(n)	other READMEs		water; a diamond; table salt; a crystal of element 126	yes; yes; yes; no	on the walls known; a(n) if an element is named by its electrons (876)	c11
+position	y(n)	whole atoms	1	one to one, or only each second element is left	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	y(n)	cores last	0.305	light under 1.3 of ours (iodine), 1.78 (hydrogen), 2.2	yes	computed	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	y(n)	its sky is cold enough	28.8	over 2.7 K, our sky's own; value: the warmth, K, up to which a body lives there	yes	exact scaling, slow electrons	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	y(n)	its own weight	3.28	gravity over light under 2e8 to 2e9 of ours	yes	estimate	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	y(n)	its sky lasts	yes	over 3e-9 s, light's time across a body; 2b, 2c, 2P as built 4e-18; 6e-14 s	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	y(n)	its stock as it lies	121 to 240	elements 1 to 53 in it	no	as built (689 to 692)	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	y(n)	the whole: a body of 70 kg		as the stock lies; if cores may be made new	no; yes	on the walls known	c11
+position	y(n)	other READMEs		water; a diamond; table salt; a crystal of element 126	no; no; no; yes	on the walls known; a(n) if an element is named by its electrons (876)	c11
+position	z(n)	whole atoms	1	one to one, or only each second element is left	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	z(n)	cores last	1	light under 1.3 of ours (iodine), 1.78 (hydrogen), 2.2	yes	computed	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	z(n)	its sky is cold enough	310	over 2.7 K, our sky's own; value: the warmth, K, up to which a body lives there	yes	exact scaling, slow electrons	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	z(n)	its own weight	1	gravity over light under 2e8 to 2e9 of ours	yes	estimate	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	z(n)	its sky lasts	yes	over 3e-9 s, light's time across a body; 2b, 2c, 2P as built 4e-18; 6e-14 s	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	z(n)	its stock as it lies	1 to 120	elements 1 to 53 in it	yes	as built (689 to 692)	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	z(n)	the whole: a body of 70 kg		as the stock lies; if cores may be made new	yes; yes	on the walls known	c11
+position	z(n)	other READMEs		water; a diamond; table salt; a crystal of element 126	yes; yes; yes; no	on the walls known; a(n) if an element is named by its electrons (876)	c11
+position	a(n)	whole atoms	2	one to one, or only each second element is left	no	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	a(n)	cores last	1	light under 1.3 of ours (iodine), 1.78 (hydrogen), 2.2	yes	computed	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	a(n)	its sky is cold enough	19.4	over 2.7 K, our sky's own; value: the warmth, K, up to which a body lives there	yes	exact scaling, slow electrons	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	a(n)	its own weight	4	gravity over light under 2e8 to 2e9 of ours	yes	estimate	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	a(n)	its sky lasts	yes	over 3e-9 s, light's time across a body; 2b, 2c, 2P as built 4e-18; 6e-14 s	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	a(n)	its stock as it lies	1 to 120	elements 1 to 53 in it	yes	as built (689 to 692)	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	a(n)	the whole: a body of 70 kg		as the stock lies; if cores may be made new	no; no	on the walls known	c11
+position	a(n)	other READMEs		water; a diamond; table salt; a crystal of element 126	no; yes; no; yes	on the walls known; a(n) if an element is named by its electrons (876)	c11
+position	b(n)	whole atoms	1	one to one, or only each second element is left	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	b(n)	cores last	0.195	light under 1.3 of ours (iodine), 1.78 (hydrogen), 2.2	yes	computed	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	b(n)	its sky is cold enough	11.8	over 2.7 K, our sky's own; value: the warmth, K, up to which a body lives there	yes	exact scaling, slow electrons	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	b(n)	its own weight	5.13	gravity over light under 2e8 to 2e9 of ours	yes	estimate	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	b(n)	its sky lasts	yes	over 3e-9 s, light's time across a body; 2b, 2c, 2P as built 4e-18; 6e-14 s	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	b(n)	its stock as it lies	241 to 360	elements 1 to 53 in it	no	as built (689 to 692)	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	b(n)	the whole: a body of 70 kg		as the stock lies; if cores may be made new	no; yes	on the walls known	c11
+position	b(n)	other READMEs		water; a diamond; table salt; a crystal of element 126	no; no; no; no	on the walls known; a(n) if an element is named by its electrons (876)	c11
+position	c(n)	whole atoms	1	one to one, or only each second element is left	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	c(n)	cores last	1	light under 1.3 of ours (iodine), 1.78 (hydrogen), 2.2	yes	computed	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	c(n)	its sky is cold enough	310	over 2.7 K, our sky's own; value: the warmth, K, up to which a body lives there	yes	exact scaling, slow electrons	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	c(n)	its own weight	1	gravity over light under 2e8 to 2e9 of ours	yes	estimate	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	c(n)	its sky lasts	yes	over 3e-9 s, light's time across a body; 2b, 2c, 2P as built 4e-18; 6e-14 s	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	c(n)	its stock as it lies	1 to 120	elements 1 to 53 in it	yes	as built (689 to 692)	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	c(n)	the whole: a body of 70 kg		as the stock lies; if cores may be made new	yes; yes	on the walls known	c11
+position	c(n)	other READMEs		water; a diamond; table salt; a crystal of element 126	yes; yes; yes; no	on the walls known; a(n) if an element is named by its electrons (876)	c11
+position	d(n)	whole atoms	1	one to one, or only each second element is left	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	d(n)	cores last	1	light under 1.3 of ours (iodine), 1.78 (hydrogen), 2.2	yes	computed	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	d(n)	its sky is cold enough	310	over 2.7 K, our sky's own; value: the warmth, K, up to which a body lives there	yes	exact scaling, slow electrons	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	d(n)	its own weight	0.5	gravity over light under 2e8 to 2e9 of ours	yes	estimate	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	d(n)	its sky lasts	yes	over 3e-9 s, light's time across a body; 2b, 2c, 2P as built 4e-18; 6e-14 s	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	d(n)	its stock as it lies	1 to 120	elements 1 to 53 in it	yes	as built (689 to 692)	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	d(n)	the whole: a body of 70 kg		as the stock lies; if cores may be made new	yes; yes	on the walls known	c11
+position	d(n)	other READMEs		water; a diamond; table salt; a crystal of element 126	yes; yes; yes; no	on the walls known; a(n) if an element is named by its electrons (876)	c11
+position	e(n)	whole atoms	1	one to one, or only each second element is left	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	e(n)	cores last	0.305	light under 1.3 of ours (iodine), 1.78 (hydrogen), 2.2	yes	computed	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	e(n)	its sky is cold enough	28.8	over 2.7 K, our sky's own; value: the warmth, K, up to which a body lives there	yes	exact scaling, slow electrons	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	e(n)	its own weight	3.28	gravity over light under 2e8 to 2e9 of ours	yes	estimate	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	e(n)	its sky lasts	yes	over 3e-9 s, light's time across a body; 2b, 2c, 2P as built 4e-18; 6e-14 s	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	e(n)	its stock as it lies	1 to 240	elements 1 to 53 in it	yes	as built (689 to 692)	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	e(n)	the whole: a body of 70 kg		as the stock lies; if cores may be made new	yes; yes	on the walls known	c11
+position	e(n)	other READMEs		water; a diamond; table salt; a crystal of element 126	yes; yes; yes; yes	on the walls known; a(n) if an element is named by its electrons (876)	c11
+position	2b	whole atoms	1	one to one, or only each second element is left	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2b	cores last	1	light under 1.3 of ours (iodine), 1.78 (hydrogen), 2.2	yes	computed	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2b	its sky is cold enough	310	over 2.7 K, our sky's own; value: the warmth, K, up to which a body lives there	yes	exact scaling, slow electrons	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2b	its own weight	2	gravity over light under 2e8 to 2e9 of ours	yes	estimate	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2b	its sky lasts	as built, no	over 3e-9 s, light's time across a body; 2b, 2c, 2P as built 4e-18; 6e-14 s	no	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2b	its stock as it lies	1 to 120	elements 1 to 53 in it	yes	as built (689 to 692)	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2b	the whole: a body of 70 kg		as the stock lies; if cores may be made new	no; no	on the walls known	c11
+position	2b	other READMEs		water; a diamond; table salt; a crystal of element 126	no; no; no; no	on the walls known; a(n) if an element is named by its electrons (876)	c11
+position	2c	whole atoms	1	one to one, or only each second element is left	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2c	cores last	1	light under 1.3 of ours (iodine), 1.78 (hydrogen), 2.2	yes	computed	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2c	its sky is cold enough	310	over 2.7 K, our sky's own; value: the warmth, K, up to which a body lives there	yes	exact scaling, slow electrons	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2c	its own weight	2	gravity over light under 2e8 to 2e9 of ours	yes	estimate	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2c	its sky lasts	as built, no	over 3e-9 s, light's time across a body; 2b, 2c, 2P as built 4e-18; 6e-14 s	no	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2c	its stock as it lies	1 to 120	elements 1 to 53 in it	yes	as built (689 to 692)	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2c	the whole: a body of 70 kg		as the stock lies; if cores may be made new	no; no	on the walls known	c11
+position	2c	other READMEs		water; a diamond; table salt; a crystal of element 126	no; no; no; no	on the walls known; a(n) if an element is named by its electrons (876)	c11
+position	2P	whole atoms	1	one to one, or only each second element is left	yes	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2P	cores last	1	light under 1.3 of ours (iodine), 1.78 (hydrogen), 2.2	yes	computed	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2P	its sky is cold enough	310	over 2.7 K, our sky's own; value: the warmth, K, up to which a body lives there	yes	exact scaling, slow electrons	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2P	its own weight	2	gravity over light under 2e8 to 2e9 of ours	yes	estimate	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2P	its sky lasts	as built, no	over 3e-9 s, light's time across a body; 2b, 2c, 2P as built 4e-18; 6e-14 s	no	exact	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2P	its stock as it lies	1 to 120	elements 1 to 53 in it	yes	as built (689 to 692)	ANYN-1001.md 4, CHECK-ANYN-1001.md; c11
+position	2P	the whole: a body of 70 kg		as the stock lies; if cores may be made new	no; no	on the walls known	c11
+position	2P	other READMEs		water; a diamond; table salt; a crystal of element 126	no; no; no; no	on the walls known; a(n) if an element is named by its electrons (876)	c11
+hole	own; l 6.67e-10 m; N 1.4e+28	room, N	1			computed	c16
+hole	own; l 6.67e-10 m; N 1.4e+28	radius, m	7.00e-18			computed	c16
+hole	own; l 6.67e-10 m; N 1.4e+28	weight, kg	116			computed	c16
+hole	own; l 6.67e-10 m; N 1.4e+28	energy, J	1.05e+19			computed	c16
+hole	own; l 6.67e-10 m; N 1.4e+28	warmth, GeV	4.49			computed	c16
+hole	own; l 6.67e-10 m; N 1.4e+28	most lines our plane bears	2.3e+09			computed	c16
+hole	own; l 6.67e-10 m; N 1.4e+28	write with the fewest lines, s	0.0079			computed	c16
+hole	own; l 6.67e-10 m; N 1.4e+28	write with the most, s	1.4e-07			computed	c16
+hole	own; l 6.67e-10 m; N 1.4e+28	write by free waves, no line on, by rays, s	93.8			computed	c16
+hole	own; l 6.67e-10 m; N 1.4e+28	white face without lines, beats	65.0			computed	c16
+hole	own; l 6.67e-10 m; N 1.4e+28	radius over l	1.0e-08			computed	c16
+hole	own; l 6.67e-10 m; N 1.4e+28	fewest lines: by warmth; with our plane's thickness	4.31e+04; 6.22e+04			computed, law of EMLINES-1020	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 1.4e+28	room, N	1.58			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 1.4e+28	radius, m	8.15e-18			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 1.4e+28	weight, kg	158			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 1.4e+28	energy, J	1.42e+19			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 1.4e+28	warmth, GeV	3.86			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 1.4e+28	most lines our plane bears	3.2e+09			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 1.4e+28	write with the fewest lines, s	0.0042			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 1.4e+28	write with the most, s	6.7e-08			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 1.4e+28	write by free waves, no line on, by rays, s	109			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 1.4e+28	white face without lines, beats	65.4			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 1.4e+28	radius over l	1.2e-08			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 1.4e+28	fewest lines: by warmth; with our plane's thickness	5.02e+04; 7.24e+04			computed, law of EMLINES-1020	c16
+hole	keeps its size; l 6.67e-10 m; N 1.4e+28	room, N	2			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 1.4e+28	radius, m	8.82e-18			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 1.4e+28	weight, kg	185			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 1.4e+28	energy, J	1.66e+19			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 1.4e+28	warmth, GeV	3.56			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 1.4e+28	most lines our plane bears	3.7e+09			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 1.4e+28	write with the fewest lines, s	0.0079			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 1.4e+28	write with the most, s	1.2e-07			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 1.4e+28	write by free waves, no line on, by rays, s	118			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 1.4e+28	white face without lines, beats	65.7			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 1.4e+28	radius over l	1.3e-08			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 1.4e+28	fewest lines: by warmth; with our plane's thickness	5.43e+04; 7.84e+04			computed, law of EMLINES-1020	c16
+hole	own; l 6.67e-10 m; N 2.5e+28	room, N	1			computed	c16
+hole	own; l 6.67e-10 m; N 2.5e+28	radius, m	8.49e-18			computed	c16
+hole	own; l 6.67e-10 m; N 2.5e+28	weight, kg	171			computed	c16
+hole	own; l 6.67e-10 m; N 2.5e+28	energy, J	1.54e+19			computed	c16
+hole	own; l 6.67e-10 m; N 2.5e+28	warmth, GeV	3.7			computed	c16
+hole	own; l 6.67e-10 m; N 2.5e+28	most lines our plane bears	3.5e+09			computed	c16
+hole	own; l 6.67e-10 m; N 2.5e+28	write with the fewest lines, s	0.014			computed	c16
+hole	own; l 6.67e-10 m; N 2.5e+28	write with the most, s	2.1e-07			computed	c16
+hole	own; l 6.67e-10 m; N 2.5e+28	write by free waves, no line on, by rays, s	203			computed	c16
+hole	own; l 6.67e-10 m; N 2.5e+28	white face without lines, beats	65.5			computed	c16
+hole	own; l 6.67e-10 m; N 2.5e+28	radius over l	1.3e-08			computed	c16
+hole	own; l 6.67e-10 m; N 2.5e+28	fewest lines: by warmth; with our plane's thickness	5.24e+04; 7.56e+04			computed, law of EMLINES-1020	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 2.5e+28	room, N	1.58			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 2.5e+28	radius, m	9.88e-18			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 2.5e+28	weight, kg	232			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 2.5e+28	energy, J	2.09e+19			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 2.5e+28	warmth, GeV	3.18			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 2.5e+28	most lines our plane bears	4.7e+09			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 2.5e+28	write with the fewest lines, s	0.0076			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 2.5e+28	write with the most, s	9.9e-08			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 2.5e+28	write by free waves, no line on, by rays, s	237			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 2.5e+28	white face without lines, beats	66.0			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 2.5e+28	radius over l	1.5e-08			computed	c16
+hole	starts at own size, grows; l 6.67e-10 m; N 2.5e+28	fewest lines: by warmth; with our plane's thickness	6.1e+04; 8.8e+04			computed, law of EMLINES-1020	c16
+hole	keeps its size; l 6.67e-10 m; N 2.5e+28	room, N	2			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 2.5e+28	radius, m	1.07e-17			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 2.5e+28	weight, kg	272			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 2.5e+28	energy, J	2.45e+19			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 2.5e+28	warmth, GeV	2.94			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 2.5e+28	most lines our plane bears	5.5e+09			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 2.5e+28	write with the fewest lines, s	0.014			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 2.5e+28	write with the most, s	1.7e-07			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 2.5e+28	write by free waves, no line on, by rays, s	256			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 2.5e+28	white face without lines, beats	66.2			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 2.5e+28	radius over l	1.6e-08			computed	c16
+hole	keeps its size; l 6.67e-10 m; N 2.5e+28	fewest lines: by warmth; with our plane's thickness	6.6e+04; 9.52e+04			computed, law of EMLINES-1020	c16
+hole	own; l 1.06e-05 m; N 1.4e+28	room, N	1			computed	c16
+hole	own; l 1.06e-05 m; N 1.4e+28	radius, m	1.76e-16			computed	c16
+hole	own; l 1.06e-05 m; N 1.4e+28	weight, kg	4.63			computed	c16
+hole	own; l 1.06e-05 m; N 1.4e+28	energy, J	4.16e+17			computed	c16
+hole	own; l 1.06e-05 m; N 1.4e+28	warmth, GeV	0.178			computed	c16
+hole	own; l 1.06e-05 m; N 1.4e+28	most lines our plane bears	9.1e+07			computed	c16
+hole	own; l 1.06e-05 m; N 1.4e+28	write with the fewest lines, s	1.6			computed	c16
+hole	own; l 1.06e-05 m; N 1.4e+28	write with the most, s	0.00015			computed	c16
+hole	own; l 1.06e-05 m; N 1.4e+28	write by free waves, no line on, by rays, s	2.36e+03			computed	c16
+hole	own; l 1.06e-05 m; N 1.4e+28	white face without lines, beats	65.0			computed	c16
+hole	own; l 1.06e-05 m; N 1.4e+28	radius over l	1.7e-11			computed	c16
+hole	own; l 1.06e-05 m; N 1.4e+28	fewest lines: by warmth; with our plane's thickness	8.59e+03; 1.24e+04			computed, law of EMLINES-1020	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 1.4e+28	room, N	1.58			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 1.4e+28	radius, m	2.05e-16			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 1.4e+28	weight, kg	6.28			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 1.4e+28	energy, J	5.64e+17			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 1.4e+28	warmth, GeV	0.153			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 1.4e+28	most lines our plane bears	1.2e+08			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 1.4e+28	write with the fewest lines, s	0.86			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 1.4e+28	write with the most, s	7e-05			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 1.4e+28	write by free waves, no line on, by rays, s	2.75e+03			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 1.4e+28	white face without lines, beats	65.4			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 1.4e+28	radius over l	1.9e-11			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 1.4e+28	fewest lines: by warmth; with our plane's thickness	1e+04; 1.44e+04			computed, law of EMLINES-1020	c16
+hole	keeps its size; l 1.06e-05 m; N 1.4e+28	room, N	2			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 1.4e+28	radius, m	2.22e-16			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 1.4e+28	weight, kg	7.35			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 1.4e+28	energy, J	6.61e+17			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 1.4e+28	warmth, GeV	0.142			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 1.4e+28	most lines our plane bears	1.4e+08			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 1.4e+28	write with the fewest lines, s	1.6			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 1.4e+28	write with the most, s	0.00012			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 1.4e+28	write by free waves, no line on, by rays, s	2.97e+03			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 1.4e+28	white face without lines, beats	65.7			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 1.4e+28	radius over l	2.1e-11			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 1.4e+28	fewest lines: by warmth; with our plane's thickness	1.08e+04; 1.56e+04			computed, law of EMLINES-1020	c16
+hole	own; l 1.06e-05 m; N 2.5e+28	room, N	1			computed	c16
+hole	own; l 1.06e-05 m; N 2.5e+28	radius, m	2.13e-16			computed	c16
+hole	own; l 1.06e-05 m; N 2.5e+28	weight, kg	6.82			computed	c16
+hole	own; l 1.06e-05 m; N 2.5e+28	energy, J	6.13e+17			computed	c16
+hole	own; l 1.06e-05 m; N 2.5e+28	warmth, GeV	0.147			computed	c16
+hole	own; l 1.06e-05 m; N 2.5e+28	most lines our plane bears	1.3e+08			computed	c16
+hole	own; l 1.06e-05 m; N 2.5e+28	write with the fewest lines, s	2.8			computed	c16
+hole	own; l 1.06e-05 m; N 2.5e+28	write with the most, s	0.00022			computed	c16
+hole	own; l 1.06e-05 m; N 2.5e+28	write by free waves, no line on, by rays, s	5.11e+03			computed	c16
+hole	own; l 1.06e-05 m; N 2.5e+28	white face without lines, beats	65.5			computed	c16
+hole	own; l 1.06e-05 m; N 2.5e+28	radius over l	2.0e-11			computed	c16
+hole	own; l 1.06e-05 m; N 2.5e+28	fewest lines: by warmth; with our plane's thickness	1.05e+04; 1.51e+04			computed, law of EMLINES-1020	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 2.5e+28	room, N	1.58			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 2.5e+28	radius, m	2.49e-16			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 2.5e+28	weight, kg	9.24			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 2.5e+28	energy, J	8.30e+17			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 2.5e+28	warmth, GeV	0.126			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 2.5e+28	most lines our plane bears	1.8e+08			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 2.5e+28	write with the fewest lines, s	1.5			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 2.5e+28	write with the most, s	0.0001			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 2.5e+28	write by free waves, no line on, by rays, s	5.95e+03			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 2.5e+28	white face without lines, beats	66.0			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 2.5e+28	radius over l	2.3e-11			computed	c16
+hole	starts at own size, grows; l 1.06e-05 m; N 2.5e+28	fewest lines: by warmth; with our plane's thickness	1.22e+04; 1.75e+04			computed, law of EMLINES-1020	c16
+hole	keeps its size; l 1.06e-05 m; N 2.5e+28	room, N	2			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 2.5e+28	radius, m	2.69e-16			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 2.5e+28	weight, kg	10.8			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 2.5e+28	energy, J	9.73e+17			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 2.5e+28	warmth, GeV	0.117			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 2.5e+28	most lines our plane bears	2.1e+08			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 2.5e+28	write with the fewest lines, s	2.8			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 2.5e+28	write with the most, s	0.00018			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 2.5e+28	write by free waves, no line on, by rays, s	6.44e+03			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 2.5e+28	white face without lines, beats	66.2			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 2.5e+28	radius over l	2.5e-11			computed	c16
+hole	keeps its size; l 1.06e-05 m; N 2.5e+28	fewest lines: by warmth; with our plane's thickness	1.32e+04; 1.9e+04			computed, law of EMLINES-1020	c16
+sum	c01	a hole that keeps its size, on one plane: one bit of glow for each that comes in, if the stream comes by all that it glows in, free or along the lines; so room 2 N. Two planes on one hole: root 2, 2.41 N, the record's number	room 2; 2; 2.414 N: free, along the lines of one plane, of two		yes	see the program's head	lemmas/canshare_1030.py
+sum	c02	the same where the stream comes by some of the kinds only: light alone into a hole without lines 2.7 (record: 2.7, 1.9 to 4.0); electrons alone along the lines root 8, root 5	glow for a bit: light 2.71; electrons 2.83; 2.24		yes	see the program's head	lemmas/canshare_1030.py
+sum	c03	a hole that grows while the README comes in. From nothing 1.18, 1.33, 1.55 N; from a blank one of the README's own size 1.53, 1.58, 1.82 N, for 1.58, 1.54, 1.74 E in all. Each found again by following it in small steps	1.18 N, 1.25 E at 1.76; 1.53 N, 1.58 E at 1.24; 1.33 N, 1.36 E at 3.00; 1.58 N, 1.54 E at 1.73; 1.55 N, 1.58 E at 3.65; 1.82 N, 1.74 E at 2.45		yes	see the program's head	lemmas/canshare_1030.py
+sum	c04	no schedule does better: 400 streams at random, hotter and cooler by turns, on any blank start; README and glow never fit into less than 1.183 N free, 1.333 N along one plane's lines	best of 400: free 1.1833; lanes 1.3334		yes	see the program's head	lemmas/canshare_1030.py
+sum	c05	energy. Today's statement: 1.01 E and the README, half an E by free waves, a third along the lines. Room 2 N: 1.60 + 0.40 or 0.26; 2.41 N: 1.82 + 0.35. The stream is worked twice: by its warmth, and as what the glow takes off	free: room 2.00 N, 1.60 + 0.40 = 2.00 E; lines, one plane: room 2.00 N, 1.60 + 0.26 = 1.87 E; lines, two planes: room 2.41 N, 1.82 + 0.35 = 2.17 E		yes	see the program's head	lemmas/canshare_1030.py
+sum	c06	a hole that carries its lines glows along them 1,000 to 12,000 times as strongly as freely, with the fewest that hold it. So a README that comes by free waves has 8 to 16 bits of glow for each of its own, light alone 23 to 43; along the lines one. At own size light alone brings 7.5 to 13.5 E with it (record, CHECK-CHAIN-1024: 8; 13)	along the lines 1006 to 12370 times the free glow; 8.4 to 15.8 by all free kinds, 23 to 43 by light alone; light brings 7.6; 13.5 E		yes	see the program's head	lemmas/canshare_1030.py
+sum	c07	a hole that stirs, run: it tells room less glow, and all of the README from room N + glow on; each pair that n held beforehand does for one bit of room (40 bits, one for one, and 24 with 12 of glow)	told of 20: room 20: 1, room 26: 6, room 32: 12, room 42: 20; of 24 with 12 of glow in 38: 23; hole and n's pairs (room, pairs: 20, 20; 31, 11; 31, 0): [19, 19, 11]		yes	see the program's head	lemmas/canshare_1030.py
+sum	c08	without any stirring rule: README and the glow's other halves lie side by side in the hole and any lossless change goes over the two. Then the hole by itself tells all (exact, tried on whole states of 3 and 3 bits), and the glow nothing. *The counter-case:* in four full pairs, one for each of four READMEs, hole and glow together tell all, each by itself nothing	overlap of two READMEs' holes 2e-18; the pairs: alone 1e-16 apart, together overlap 0e+00		yes	see the program's head	lemmas/canshare_1030.py
+sum	c09	after the write the hole holds N beside N of halves, and is full. Of what it gives out from then on the most that may come out here is half less 1 over twice the spare, 1 in 8 by free waves (rays), 1 in 5 (wave by wave), 1 in 4 along the lines, *and only if n gets its seven, four or three times as much all the while*. If our face goes on first, each bit here costs one and a half (lines). Run in the order of things: 20, 20, 84 bits	may come out here: free, by rays 0.125, free, wave by wave 0.199, along the lines 0.250; told at n of 20, by how many of 84 come out here: evenly {10: 20, 20: 19, 26: 11, 42: 0}; ours first {0: 20, 4: 16, 8: 10, 14: 1}		yes	see the program's head	lemmas/canshare_1030.py
+sum	c10	how long does our face go on after the write, by known law: 3 writes along the lines, 2 by free waves, and 4; 2.67 N bits of glow come out here. How long may it, alone, with n still to tell all: with room 2 N not at all; for one more write room 3.5 N; 3.75 N by free waves. Followed in steps, and by count	free: 2.00 writes, 2.67 N here; room 3.75 N for one more write; lines: 3.00 writes, 4.00 N here; room 3.50 N for one more write		yes	see the program's head	lemmas/canshare_1030.py
+sum	c11	a body of 70 kg at each of the eleven. As the stock lies: yes at x, z, c, d, e; no at a (charge), y and b (their elements), 2b, 2c, 2P (their sky). If cores may be made new, by law and by count: y and b as well. And other READMEs: a diamond at a(n), no water there	as it lies: x(n), z(n), c(n), d(n), e(n); with new cores: x(n), y(n), z(n), b(n), c(n), d(n), e(n); why not: {'y(n)': ['its stock as it lies'], 'a(n)': ['whole atoms'], 'b(n)': ['its stock as it lies'], '2b': ['its sky lasts'], '2c': ['its sky lasts'], '2P': ['its sky lasts']}		yes	see the program's head	lemmas/canshare_1030.py
+sum	c12	the room of the CAN for a body, as light's strength against the electron's weight (each over ours), under a sky as cold as ours: light 0.094 to 1.3 at our electron, the electron 1/114 to 2.5 at our light; 2.0 in all, by powers of ten each way. By a grid, and by its edge. *The low ends are for a body that goes on living, 310 K;* the form alone bears more warmth and has more room	light 0.094 to 1.30, electron 0.0088 to 2.53 of ours; area 2.03, 2.03; lowest light 0.045		yes	see the program's head	lemmas/canshare_1030.py
+sum	c13	sharing as a relation, tried on all eleven and five READMEs: both ways; for one README it passes on; for 'some README' it doesn't (x, e, y); a README that asks for more is shared by fewer	both ways True, passes on for one True, x and e, e and y, not x and y True, more asked True		yes	see the program's head	lemmas/canshare_1030.py
+sum	c14	can it FORM, where it can stand? By a law that runs alike backward the chance from stock to body is the chance from body to stock (exact; tried on 20 laws of 8 states). A body can fall apart into its stock; so the other way has a chance above nought. A law that doesn't has unlike ones	there and back differ by 3e-16 at most, the least chance 3e-04		yes	see the program's head	lemmas/canshare_1030.py
+sum	c15	new cores at y(n), b(n): a body's grains out of heavy cores, by the drop formula at light 0.305, 0.195: some 2e16 J (record 2.1e16, 2.4e16); the hole brings 20 to 1,200 times that	2.0e+16; 2.4e+16 J; the hole has 17 to 1203 times that		yes	see the program's head	lemmas/canshare_1030.py
+sum	c16	the amounts at both l and for 1.4e28 and 2.5e28 bits; the own-size column is the record's (8.5e-18; 2.1e-16 m, 1.54e19; 6.1e17 J, 52,000 to 76,000; 10,500 to 15,100 lines, the most 3.5e9; 1.3e8, 198; 4,990 s, a face of 65 to 66 beats)	own 7.0e-18 m, 116 kg, 1.05e+19 J, lines 4.3e+04 to 6.2e+04, at most 2.3e+09, 1.4e-07 to 0.0079 s, free 94 s, face 65.0 | starts at own size, grows 8.1e-18 m, 158 kg, 1.42e+19 J, lines 5e+04 to 7.2e+04, at most 3.2e+09, 6.7e-08 to 0.0042 s, free 109 s, face 65.4 | keeps its size 8.8e-18 m, 185 kg, 1.66e+19 J, lines 5.4e+04 to 7.8e+04, at most 3.7e+09, 1.2e-07 to 0.0079 s, free 118 s, face 65.7 | own 8.5e-18 m, 171 kg, 1.54e+19 J, lines 5.2e+04 to 7.6e+04, at most 3.5e+09, 2.1e-07 to 0.014 s, free 203 s, face 65.5 | starts at own size, grows 9.9e-18 m, 232 kg, 2.09e+19 J, lines 6.1e+04 to 8.8e+04, at most 4.7e+09, 9.9e-08 to 0.0076 s, free 237 s, face 66.0 | keeps its size 1.1e-17 m, 272 kg, 2.45e+19 J, lines 6.6e+04 to 9.5e+04, at most 5.5e+09, 1.7e-07 to 0.014 s, free 256 s, face 66.2 | own 1.8e-16 m, 4.63 kg, 4.16e+17 J, lines 8.6e+03 to 1.2e+04, at most 9.1e+07, 0.00015 to 1.6 s, free 2358 s, face 65.0 | starts at own size, grows 2.0e-16 m, 6.28 kg, 5.64e+17 J, lines 1e+04 to 1.4e+04, at most 1.2e+08, 7e-05 to 0.86 s, free 2745 s, face 65.4 | keeps its size 2.2e-16 m, 7.35 kg, 6.61e+17 J, lines 1.1e+04 to 1.6e+04, at most 1.4e+08, 0.00012 to 1.6 s, free 2971 s, face 65.7 | own 2.1e-16 m, 6.82 kg, 6.13e+17 J, lines 1e+04 to 1.5e+04, at most 1.3e+08, 0.00022 to 2.8 s, free 5109 s, face 65.5 | starts at own size, grows 2.5e-16 m, 9.24 kg, 8.30e+17 J, lines 1.2e+04 to 1.8e+04, at most 1.8e+08, 0.0001 to 1.5 s, free 5948 s, face 66.0 | keeps its size 2.7e-16 m, 10.8 kg, 9.73e+17 J, lines 1.3e+04 to 1.9e+04, at most 2.1e+08, 0.00018 to 2.8 s, free 6437 s, face 66.2		yes	see the program's head	lemmas/canshare_1030.py
+sum	c17	a roomier hole lets light alone pay for a body and its opposite (1.26e19 J) up to a larger l: 4.9; 1.5 nm in place of 1.2; 0.39 (record), for E goes as room^(2/3) over the third root of l. So at 0.667 nm it pays by either code	up to 3.8e-10; 1.2e-09 m at own size, 1.5e-09; 4.9e-09 m with room 2 N		yes	see the program's head	lemmas/canshare_1030.py
+sum	c18	the flash into N^(4/3): 2.0 million E, out in 2 to 7 beats where the face lasts 87 (law: WAYOUT-1000); by the names it asks, it does without the hold (LOADED SIDES THIN HEAVY), the long glow (GLOW), the end (END) and PAIRS, and asks FLASH and ASONE	2e+06 E, face 87 beats, 10 names: ASONE EDGE FLASH GATHER LAW NOLOSS ROOM TAKER TURN WORLD		yes	see the program's head	lemmas/canshare_1030.py
+sum	c19	the count of premises: 15 now, PAIRS among them; with LANDS in its place 15 again. In the register's 23 that the rows name PAIRS goes, LANDS comes	15, 15; register 23		yes	see the program's head	lemmas/canshare_1030.py
+sum	c20	the one hole that both planes run into (830): half of its glow comes out at n, 1.41 N in all. Hole and n's half together tell the whole README at its own size, just, with no pair (record since 939); the hole alone tells nothing, and our half nothing. After the write, by what comes out here evenly of 44: *at 22 of 44, as both planes glow alike by known law, n tells nothing.* So 2.41 N counts n's half as ours	told of 20: hole with n's half 19, hole alone 0, our half 0; later, by what comes out here of 44: {0: 20, 8: 20, 14: 14, 22: 0}		yes	see the program's head	lemmas/canshare_1030.py
+sum	c21	what PAIRS asks at own size: README and the glow that stays here, less room and what n has of the glow. On our plane alone 1 for 1 along the lines, 1.4e28; the one hole none; by light alone, lines on, 23 to 43 for 1: 3e29 to 1e30. The register's 2e28 is 1.41 for 1, both halves as ours	pairs: 1.4e+28; 0; 2e+28; 3.2e+29; 1.1e+30		yes	see the program's head	lemmas/canshare_1030.py
+sum	c22	what a wider hole does to the other rows: bits out by the white face 1.7 times as many, still under 2 in a million of a body's; what stays with lines that have no end goes as room^(2/9) of the energy, 1.17 times; nothing else in the rows but N, which each has for any N	out while white 5.2e-07; 1.0e-06 of N; leftover 1.17 times		yes	see the program's head	lemmas/canshare_1030.py
+sum	c23	room 2 N is a floor that no real hole meets just so: beside its lanes it glows by free waves, 1/1,006 to 1/12,370 of the lanes' power with the fewest lines, and is fed that much more: 1 + 1/(6 L) bits of glow for one. So a little over 2 N, by 1 in 6,000 of N at the most	over 2 N: 1.7e-04; 1.3e-05 N		yes	see the program's head	lemmas/canshare_1030.py
+source	arXiv 2004.06084	a hole's magnetic lines carry order Q light modes that can go in and out; the glow is enhanced by the charge				READ, p. 1, 2, 9	
+source	arXiv 1008.3907	light's strength told from two sides of the sky: unlike by 1 part in 100,000 at the most				READ, abstract and p. 1, 2; the unlikeness itself is disputed (recalled)	
+source	QTWO-939.md, 6; CHECK-QUESTIONS-939.md, 2	hole and n's half of the glow have all N, just				record	
+source	CHECK-CHAIN-1024.md	along the lines one bit glows for one on our plane, 1.41 with both; 0.15 us to 14 ms, 0.15 ms to 2.8 s				record; found here by own sums first	

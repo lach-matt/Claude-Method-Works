@@ -23,7 +23,8 @@ README there; the page counts sharing with us, and in its own hole each such bit
    that hole nothing meets it by itself. «The README gets to n» holds there for hole *and glow* together (record, 702).
    *Ways out:* n holds 1.4 N shares or more beforehand (689; then hole and n's share tell all, k10; two worlds; *1010:
    full pairs, for blind copies of a list do nothing; 2.0e28 for a body by the shorter code*); or more room, against
-   162: 2.41 N for the slow write, 1.34 r, 1.80 E; or the roomier hole, with light in known states.
+   162: 2.41 N for the slow write, 1.34 r, 1.80 E *(1030: on our plane alone a little over 2 N, 1.26 r, 1.59 E; for a
+   hole that both planes drain N, for half the glow is n's)*; or the roomier hole, with light in known states.
 3. **«Whatever happens in that sky can't add»: false if n's sky shares with ours beforehand,** which is `B7`'s own
    premise. With k = g = 0 n alone can work such a share into what came out (exact; k04, Lean). «Beforehand» means all.
 4. **T1 needs a premise, CUT:** the two sides can be counted apart, and share nothing at first but k. Round a hole empty

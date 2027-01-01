@@ -68,7 +68,7 @@ def mended():
     for f in LISTS:
         for x in rd(f).rstrip("\n").split("\n")[1:]:
             c = x.split("\t")
-            if c[-1] == "carried (1032)":
+            if c[-1] == "carried (1032)" and not c[1].endswith(".html"):                     # the map has its own audit
                 out.append((c[1], c[2].replace("⏎", "\n").replace("⇥", "\t"), c[3].replace("⏎", "\n").replace("⇥", "\t")))
     return out
 
