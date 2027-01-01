@@ -41,7 +41,7 @@ holds only since L293 left the list of sound laws, for it said "gravity is quant
 | **The hole keeps one size** (L189) | 12 | not needed where a row says "has room for" | – |
 | **n shares N bits with us beforehand** (L058) | I1 and the opening | **two worlds** | – |
 | **Something at n builds, and uses just E** (L188) | 3 | **two worlds;** the one worked is a bare n; with M's 785 (3) named as a premise it takes a full n where nothing builds *(984)*; "just" goes against the count of nucleons. *1002: E2xs and E3 don't have to say it; R5 still needs that something builds* | – |
-| **A thing is its list** (L190) | 4 | **two worlds:** two rings, linked or apart, give one string | a list that names links and turns |
+| **A thing is its list** (L190) | 4 | **two worlds:** two rings, linked or apart, give one string | found *(998)*: one string for each room, `LINKS-998.md`; ENCODE and R3 no longer say that a thing is its list |
 | **All comes out on n's side** (L114, L215) | 6 | **two worlds;** print guesses our own sky | – |
 | **There are magnetic poles, and the hole carries enough** | O3gs, MB, I (lines) | **two worlds** | one pole seen |
 | **The bulk bends by one number on both sides of our plane** | named under 23 | **two worlds** | the pull near and far, if nothing weighs below nought: else a like-sided twin has the same pull (977) |

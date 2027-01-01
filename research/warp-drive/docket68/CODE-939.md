@@ -21,7 +21,8 @@ places: sent along, it costs next to nothing.*
    side of a water each taken hydrogen lies: 1.4 bits a water, 2e27 in a body. The record had 5 in 100 of N at most
    (`CHECK-CHAINS-826.md`, 6); it is 8 in 100. *Without them the new count is 1.2e28.*
 4. **One piece can have more than one code:** where the walk starts, and which of two new waters goes first (0.17 bits a
-   water wasted, trial). Each gives back the same piece (exact). 136 (5) wants one: a rule for the start is still owed.
+   water wasted, trial). Each gives back the same piece (exact). 136 (5) wants one: a rule for the start is still owed
+   *(998: the least string; for a body nobody can work it out)*.
 5. **"Joined" is a rule of ours:** oxygens under 3.5 Å, the hydrogen within 30° of the line. Six rules in use differ by a
    sixth (READ, `STATE-706.md`). And the water is simulated: 1,000 stiff molecules, 40 °C, a common recipe (recalled).
 ## 1. What has to be in it, and what not
@@ -47,8 +48,9 @@ places: sent along, it costs next to nothing.*
   atom by atom, a tie between any two atoms is taken. Forty mixtures with ties thrown down at random came back whole
   (c03), and 1,000 waters (c08). *Not written yet, and `encode_labels.py` has them:* the hand at an atom of three joins
   or of five, and the twist across a straight stiff chain. A side at a tie the walk can't name is refused aloud. *Nor,
-  by the second reader: a cut at a sugar chain's join; a sorting that passes over like orders (cholesterol has 3.2e7, an
-  hour); a metal on a water whose side isn't told, which ends in an error (Q2).*
+  by the second reader: a cut at a sugar chain's join; a sorting that passes over like orders *(written since, 998:
+  `links_998.py`, s04)* (cholesterol has 3.2e7, an hour); a metal on a water whose side isn't told, which ends in an
+  error (Q2).*
 - **The book:** 84 units and 7 whole molecules, the shares of protein's units (recalled), odds, the table for water: **31
   thousand bits.** A body's own, every gene and protein once, some 1.5e10 (estimate). *Both are nothing beside N: send it
   in the README, then no two positions need one chemistry.* No piece needs it to come back (c02).
