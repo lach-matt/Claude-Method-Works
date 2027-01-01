@@ -75,7 +75,7 @@ gravity. **(4)** Lines pull along a way just as hard as they weigh. So they neit
 | MB | true as it stands, and it says nothing of such lines: its pull is the net ones'. Its words have to be widened (below); the sum is 1020's |
 | CHAIN's lanes, «no hill» | yes, 0.57 as many lanes; exact no longer: lanes by the rim are to be left empty |
 | HEAVY | needed only for what the edge bears, and that goes as the root of the field: **180 to 230; 4.0 to 5.2 TeV** for the fewest lines, in place of 32,000; 260 (second reader, k08: at the largest ℓ with light's own strength, 1/126, for the field there lies about or under 1.1e20 T, where the weak force lets go); 5 to 8 with the 25,000 to 37,000 lines that charge asks for there (1024). Colliders have looked for one step to 2.1 to 3.6 (READ 2308.04835, Table 3) and 1.5 to 3.7 (READ 2311.06509, Table I), by kind, and say themselves that how often they would be made can't be reckoned reliably |
-| E1us, E1u | only if it is kept up to the hole's end |
+| E1us, E1u | only if it is kept up to the hole's end, and grows as one over the hole's radius (1042) |
 ## 3. Pull and push
 - *Along a line a pull, across it a push, each as big as its weight* (exact). Over half the edge our fewest lines pull
   with 5e18 to 1e19; 3 to 7e14 N, against gravity's 2e36; 3e33 (E/r): 3 to 5e-18; 1 to 2e-19 of it.

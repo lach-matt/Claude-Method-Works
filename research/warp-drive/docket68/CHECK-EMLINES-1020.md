@@ -30,7 +30,7 @@ needs no added clause.
    (1.4e28 bits) to 17,400 (2.5e28) quanta of the hole's heat deep, and a write asks 64. `CHECK-MIDHOLD-994.md`, 1, is
    right, too: it speaks of a hole a good part of its width away from two planes. O3s's note took that for a lone plane.
 - *So for which ℓ is LOADED not needed?* Under 5.7 nm for 2.5e28 bits, 3.2 nm for 1.4e28. At 10.607 µm it is.
-- *The price:* sides alike to 1 in 7e11 (SIDES); our plane under 6e-22 to 8e-22 m thick at 0.667 nm, where colliders
+- *The price:* sides alike to 1 in 7e11 (SIDES); our plane under 5e-22 to 7e-22 m thick (1042) at 0.667 nm, where colliders
   leave 4e-20; no knock straight off our plane of over 1.5 mm/s (887). And it holds *for the write only:* the last 26 of
   the 171 kg slip off without lines, so E1us still asks for LOADED.
 - *Does an approved word change?* No. O3s says that the lines draw it back, and they do. Only its note changes, and O3s

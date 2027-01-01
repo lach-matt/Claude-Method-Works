@@ -49,7 +49,7 @@ questions.
    lines, 3.3e-9 N a line and tesla. Read side by side the two pages fought.
 6. **HEAVY** (k08). What an end must weigh goes as the root of the field and as light's strength there. C took the
    strength at b = 1 down to fields at or under 1.1e20 T, where light is plain light, 1/126. *So:* 180 to 230 TeV (C: 176
-   to 212, good); **4.0 to 5.2,** two steps 9 to 11. And charge wants 25,000 to 37,000 lines at the largest ℓ (1024),
+   to 212, good); **4.0 to 5.2,** two steps 9 to 11. *[1042: the «5 to 8» after this is 6 to 8; its 25,000 lines belong to 1.4e28 bits.]* And charge wants 25,000 to 37,000 lines at the largest ℓ (1024),
    which makes 5 to 8. *Colliders:* for one step 2.1 to 3.6 TeV (READ 2308.04835, Table 3) and 1.5 to 3.7 (READ
    2311.06509, Table I), by kind and way of making; and «perturbative calculations cannot reliably predict» how often
    (READ there, p. 1). So near, and not reached.

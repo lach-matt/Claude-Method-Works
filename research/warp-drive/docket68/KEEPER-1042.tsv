@@ -1,0 +1,72 @@
+kind	what	value	how sure	where	note
+sum	first threshold m_W^2/e, classical	1.09e20 T	exact form; W's weight recalled	w02	print: 1.1e20, READ 1203.5963 p. 1
+sum	first threshold by lattice, 0.68(5) m_W^2/e	7.4e19 T	READ and computed	w02; 2601.14573 p. 2; 2206.14008 p. 2	print writes it as about 0.8e20; a smooth change, no sharp line
+sum	second threshold m_H^2/e	2.65e20 T	exact form; 0.99(2) by lattice	w02; 2601.14573 p. 2	the weak force is mended beyond it
+sum	edge, fewest net lines, 2.5e28 bits	2.4e23 to 3.4e23; 7.6e19 to 1.08e20 T	computed on the record's counts	w02	own counts 52,500 to 75,300; 10,450 to 15,020 (record 52,800 to 75,600; 10,530 to 15,100)
+sum	field kept up far off, fewest	1.4e23 to 2.0e23; 4.3e19 to 6.1e19 T	computed	w02	twice that at the poles of the edge (exact, w01)
+sum	edge with the lines that charge asks for, 25,000 (1.4e28 bits), 37,000 (2.5e28)	2.65e20 T in both, the second threshold	computed	w02	READ 1024, check_chain.py k10: the count is made so
+sum	how far out the state reaches, fewest lines, largest l	1.01 to 1.21 r by lattice; none by the classical line	computed	w02	
+sum	the same, 25,000 to 37,000 lines	1.9 r by lattice; 1.6 r classical	computed	w02	
+sum	the same at 0.667 nm	a shell 30 to 68 r out; the edge itself is mended	computed	w02	
+sum	over the poles of a kept-up field, largest l	caps of 30 to 53 degrees, up to 1.2 to 2.2 r	computed, lattice line	w02	
+sum	the hole in widths of a W	3.5; 87	computed	w03	
+sum	what a hole adds to the threshold	1 + 2 widths over r: 1.023 at the largest l	computed; closed form near the edge	w03	least net lines 15,467 classical
+sum	push sideways of any state of empty space	B e' - e, never under nought, never falls with B; flat on a sudden step	exact, Lean	w04; never_draws, push_never_falls	e bends upward, for two regions side by side are allowed; warm: the free energy
+sum	push once the state is there	at least 2.2e45 Pa (lattice), 4.7e45 (classical)	exact on the threshold	w04	
+sum	no net line, no current put in, none reaching in from far, a still hole	no field at all	exact for a law that goes by B alone; tried on a ring's field	w05, w16; no_source_no_field	(x^2 + r^2) b0/2 is such a field from far; the sphaleron is beyond such a law
+sum	hold of net lines by any law	8 pi times the sum of f e/2 + push along the way out	exact to first order	w06	gives the record's 8 pi/5 for plain light
+sum	hold with the state there, 25,000; 37,000 lines	at least 0.44 of plain light's; asked are 0.24; 0.16	computed, a floor	w06	
+sum	weight of the Higgs field per volume, m_H^2 v^2/8	2.5e45 Pa, as the push of 7.9e19 T	exact form	w07	with the Z's lines packed in up to twice that pull, 1.1e20 T (estimate)
+sum	push of the kept-up field over that	3e6 to 6e6; 0.29 to 0.61	computed	w07	
+sum	current round the hole at 3 r, largest l	4.4e10 to 6.3e10 A	computed	w07	record 4 to 6e10
+sum	what one vortex of the W bears in a ring	5.2e8 A; it pulls with 1.8e11 N	estimate	w07	its weight solved: 1.142 pi v^2
+sum	a fat ring that would bear it	0.35 to 0.47 of its own radius thick, 1.6 to 2.9 J	estimate	w07	
+sum	a write in beats	4.9e23; 3.9e24	computed	w08	14 ms; 2.8 s, record
+sum	a write over the longest hold by charge along the lines (500 beats)	1e21; 8e21	computed	w08	READ 2109.14620 p. 4 for 100 and 500
+sum	time for an unstable ring to go, at a tenth of the W's rate	0.1 beat	estimate	w08	
+sum	field that parts a Z-string's ends against its pull	just the first threshold (equal weights)	exact	w09	an end is 0.462 of a step; POLEFIELDS-1011 has the 0.462
+sum	a string through the hole, strayed by d	(2/3) T d^2/r	exact to second order	w10	by numbers 0.6662
+sum	pull a string needs to hold as well as the fewest lines	1.2e19 to 2.6e19; 7.8e14 to 1.6e15 N	computed	w11	
+sum	scale of such a string	2,200 to 3,200; 17 to 25 TeV	computed, pi v^2	w11	or 12 to 25 strings of 5 TeV at the largest l
+sum	its gravity G T/c^4	1e-25 to 2e-25; 6e-30 to 1.3e-29	computed	w11	limits 1e-10 to 1e-7, READ 2404.02705 p. 1
+sum	to pull it off the hole	4e11; 1e10 quanta of the hole's heat at the least	estimate	w11	
+sum	how far apart such strings lie at the least	3e14; 2e12 m	estimate: not heavier than all that is dark (recalled)	w11	
+sum	how long a closed one has to be for a write	surely from 3e10; 7e11 m	estimate	w11	write by free waves, 198; 4,990 s. Bound to the hole shorter ones swing on: 2011.00654 (6.1), (6.2); CHECK-KEEPER-1042, x09
+sum	our plane's own scale	1,330; 10.5 TeV	computed	w11	fourth root of its tension
+sum	the hole's own turning as a hold	nought at first order, any spin in our plane	exact	w12	five directions, unbent bulk
+sum	no line at all	(w/l_P)^2 + 2.4 l/l_P <= 0.069 N; as t (t/l_P)^2 + 2.9 l/l_P <= 0.084 N	exact given the two terms and the heat's share	w13	w: root mean square depth of our plane's weight. 823's 3.7 t^2/l is for unlike sides; with like ones 4.93
+sum	thickness of our plane for it	t under 5.5e-22 to 7.4e-22 m, whatever l is (360 to 270 TeV)	computed	w13	measured is under 4e-20 m (record)
+sum	l for it	under 3.3 to 5.9 nm at strength one; 6.7 to 12 nm if our plane had no thickness	computed	w13	
+sum	when the bend lets go, 0.667 nm	40 of 171 kg left, 89 in 100 of life and bits gone	estimate	w13	
+sum	when it lets go just under the line	5.9 in 100 of the bits gone	estimate	w13	leaves within a millionth of a write
+sum	a knock straight off our plane that frees it	1.5 mm/s, in gravity's waves 8e7 J from one side	computed on READ 887	w13	
+sum	a stream that presses the lines on	1e5 to 2e5; 4e4 to 5e4 E over a write	estimate	w14	READ 1108.0412 p. 4: flux 47
+sum	HEAVY with the state there	0.53 to 0.87 of the weight asked, so 3 to 7 TeV for 6 to 8	computed bounds	w15	
+READ	1203.5963	p. 1: superflows may propagate only along the magnetic field axis; p. 6: a transverse electric field induces neither	READ	arxiv	
+READ	hep-ph/9304220	p. 8: the W-condensate set up currents to enhance the external magnetic field. We have anti-screening	READ	arxiv	
+READ	2206.14008	p. 1: vortices form a disordered solid or a liquid rather than a crystal	READ	arxiv	the sister paper of 2026 says bosonic sector: no quarks or leptons in the run
+READ	2601.14573	p. 2: 0.68(5) and 0.99(2)	READ	arxiv	January 2026
+READ	1209.0007	p. 1: charged vector mesons cannot be condensed by a magnetic field	READ	arxiv	against the strong force's way
+READ	1707.05600	p. 1: the vector meson mass is found to remain nonzero	READ	arxiv	the same, lattice
+READ	1104.3767	title: numerical evidence in lattice gauge theory	READ (title)	arxiv	for the strong force's way
+READ	2504.09304	p. 5: form loops along the horizon; p. 60: the current is purely azimuthal; p. 26: repelled magnetically	READ	arxiv	all for holes with net lines
+READ	2007.03703	p. 5: corona radius where B passes m_h^2/e	READ	arxiv	net lines
+READ	2004.06084	p. 8: able to traverse the corona with no impediment	READ	arxiv	electrons, mended zone
+READ	0906.2996	p. 1: current round billions of amperes; p. 5: no upper bound for the current	READ	arxiv	straight vortices
+READ	1005.3002	p. 1: small vortex loops balanced against contraction by the centrifugal force could perhaps be stable	READ	arxiv	not built
+READ	hep-ph/9904229	p. 38: least weight of a cell of flux; p. 41: a string's end is a magnetic monopole	READ	arxiv	
+READ	hep-ph/9505424	p. 1: Z-strings steady in strong fields only if the Higgs is lighter than the Z	READ	arxiv	it isn't
+READ	1104.1091	p. 2: does not lose its open magnetic field lines as long as it can make plasma	READ	arxiv	
+READ	2109.14620	p. 4: 100 and 500 beats	READ	arxiv	
+READ	gr-qc/9505039	p. 1: a black hole pierced by a vortex; the horizon has no difficulty in supporting it	READ	arxiv	
+READ	2011.00654	p. 1: a loop that remains bound to the hole; (6.1) shrinks in R/mu; (6.2) friction 5e-3 L^3/R^2	READ	arxiv	second reader
+READ	2404.02705	p. 1: limits 1e-10 and 1e-7	READ	arxiv	
+READ	2005.13549	p. 4: cosmic strings are generated by the last step of breaking (from fours)	READ	arxiv	ties to 1015's set 4-2-2; its strings weigh far more
+words	FARADAY-1038.md	Does it for lines that only run through, and does that keep them? Against it: item 3 above.	Does it for lines that only run through, and does that keep them? Against it: item 3 above. *[1042: it is there, and it doesn't keep them: whatever state empty space is in, lines push each other apart (exact), `KEEPER-1042.md`.]*
+words	MAGOPEN-1038.md	by print it begins at 1.1e20, along the lines only	by print it begins at 0.7 to 1.1e20; charge runs along the lines only, small rings of it run round them and strengthen them; *[1042: none of it keeps them, `KEEPER-1042.md`]*
+words	INDUCTION-1038.md	| E1us, E1u | only if it is kept up to the hole's end |	| E1us, E1u | only if it is kept up to the hole's end, and grows as one over the hole's radius (1042) |
+words	PREMISES-998.tsv	or a pole seen (1020, 1038)	or a pole seen; or, in its place, a cosmic string seen (THREAD), or a bulk bent within some 6 nm beside a plane thinner than 5e-22 m (TIGHT) (1020, 1038, 1042)
+words	STATEMENT-998.md	| (K) | H stays on our plane while the write lasts | WORLD LAW SIDES THIN LOADED HEAVY |	| (K) | H stays on our plane while the write lasts | WORLD LAW SIDES THIN LOADED HEAVY; or, with no line, WORLD LAW SIDES TIGHT; or WORLD LAW SIDES THIN THREAD |
+READ	1303.3044	p. 3: thin and large vortons are unstable; those with one turn and a large charge are stable	READ	arxiv	second reader; a simpler law than ours
+READ	hep-ph/9307205	abstract: a loop of electromagnetic current in the sphaleron; p. 1: an unstable static solution	READ	arxiv	second reader
+READ	1209.3587	abstract: consistent with the Vafa-Witten theorem	READ	arxiv	second reader; the reply to 1209.0007

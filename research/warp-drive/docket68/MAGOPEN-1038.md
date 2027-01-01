@@ -58,7 +58,7 @@ G28 and G24 not yet. One thing waits for M's word: whether a ring of two ways co
 | **G15** | Is the bulk filled with magnetism (676)? | a proof past four directions; no weak field here tells | light would weigh over 3.0 TeV in it | no row since 998 | no |
 | **G16** | Does charge run quite freely along a line? | the next order of the sum | next to nought in the simplest case | «a third» in the statement | no |
 | **G17** | What becomes of the lines when the hole ends? | poles, small holes or a leftover | under 1e-7; 1e-10 E | END: E1us E1u E1xs E1x RL | **in part** |
-| **G28** | Can empty space itself, in lines so dense, carry the current that keeps them? | a run; a law past 1e20 T | the edge has 7.5e19 to 1.3e20 T with the fewest lines at the largest ℓ; by print it begins at 1.1e20, along the lines only | the same as G01 | **in part** |
+| **G28** | Can empty space itself, in lines so dense, carry the current that keeps them? | a run; a law past 1e20 T | the edge has 7.5e19 to 1.3e20 T with the fewest lines at the largest ℓ; by print it begins at 0.7 to 1.1e20; charge runs along the lines only, small rings of it run round them and strengthen them; *[1042: none of it keeps them, `KEEPER-1042.md`]* | the same as G01 | **in part** |
 ## 2. Beside the trip, and older shapes
 | | question | what would answer it | known since Faraday? |
 |---|---|---|---|

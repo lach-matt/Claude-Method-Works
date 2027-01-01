@@ -20,7 +20,7 @@ questions without the answers.  Units c = 1 in the formulas.
      So r_c = -kappa^2 sigma <y^2>.  It is zero only for a plane with no thickness, and it is never positive while the
      plane's energy is nowhere negative.  Carter and Gregory, hep-th/9410095, have the same for their wall.  (For the
      plane's bending, which is what a hole feels.  For waves the plane's own gravity makes it a third of this.)
-  Y4 (computed) How near zero. For the heavy field <y^2> = pi^2 t^2/12 and r_c = -3.7 t^2/l. At strength one that is
+  Y4 (computed) How near zero. For the heavy field <y^2> = pi^2 t^2/12 and r_c = -3.7 t^2/l [1042: 671's unlike sides; with like ones -4.9 t^2/l]. At strength one that is
      -2.4e-34 m, 15 Planck lengths: 2e-9 of l5 and 4e-29 of l. Over the heavy field's whole range, 0.6 to 400 Planck
      lengths. 650's leak was 15 l. The particles add a share of their own, 0.060 n l5^2/t on a plane with thickness
      (AGENT), whose sign is not known. With all of them counted one way, n = 97, it is 5e-30 m at strength one: 4e-5

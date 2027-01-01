@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """own_part_823.py -- a slip in 684's functions, found at item 823 by the second reader of VALUE-823.md.
 
-Our plane's thickness t pushes a hole off it, as if our plane had a part of gravity of its own, r_c = -3.7 t^2/l long
+Our plane's thickness t pushes a hole off it, as if our plane had a part of gravity of its own, r_c = -3.7 t^2/l long [1042: -4.9 with like sides, t^2 then less by root 2; 14.3 l_P, not 15]
 (near_zero.py, Y3 and Y4).  684, 697 and 702 let that length go as l^(1/3) at strength one (alike_sides.py A10,
 charges_in.py asks, particle_part.py).  By 659's own law it is the same at every l: at one strength the heavy field's
 mass goes as the fourth root of our plane's push, the push as 1/l^2, so t^2 goes as l and r_c stays where it is.

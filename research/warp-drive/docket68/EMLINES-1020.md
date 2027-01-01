@@ -61,7 +61,7 @@ them stay. *1008's pair is the price. For the rows both mouths lie in our sky, a
   and the note at row O3s («nowhere») is too short. Our plane pushes the hole off only once it is 1.3e-4 r away from the
   middle; nearer than that the bulk's bend draws it back. That hollow is 4,900 to 17,400 quanta of the hole's heat deep,
   and a write asks 64. *It asks three things:* ℓ under 5.7 nm (3.2 nm for 1.4e28 bits), sides alike to 1 in 7e11, and a
-  plane under some 6e-22 to 8e-22 m thick, 3 to 4 times what strength one gives; measured is only under 4e-20 m. *And
+  plane under some 5e-22 to 7e-22 m thick *[1042: with like sides]*, 3 to 4 times what strength one gives; measured is only under 4e-20 m. *And
   only for the write:* the last 26 of its 171 kg slip off without lines. `CHECK-MIDHOLD-994.md`, 1, speaks of a hole
   farther off, between two planes: both are true. Print has a bare hole leave «almost instantaneous» (READ 2407.21031,
   abstract) and leaves the bend out.
@@ -131,7 +131,7 @@ them stay. *1008's pair is the price. For the rows both mouths lie in our sky, a
 | TWIN, second road | «The README's hole begins as one of two that part from one long hole in our sky, along those lines, each keeping what ran through it, and the other runs off for good.» | a premise; in print up to the instant of parting. FIELD and TWIN give LOADED (exact, [L]) |
 | KEPT, second road | «That field is kept up until the write is done.» | a premise; FIELD and KEPT hold the hole for OURS and (K) (exact); *[1038: a loop that conducts without loss would keep it with nothing spent; no known stuff bears such a field. Taken away when the README is in, it lets our side go: `CHECK-FARADAY-1038.md`, 2]* for E1us and E1u it would have to be kept up till the hole's end |
 | OURS, O3s | as they stand: «lines that cross its edge» is true of both kinds. O3s's formal line names net lines, q(H); with KEPT it needs «lines that cross». Its note on «by itself» is to be mended | LOADED |
-| O3s and (K), second road, ℓ under 5.7 nm | «The bulk's bend by itself draws a body's hole back to the middle of our plane while it is written.» | WORLD LAW SIDES, and THIN with «under some 6e-22 m»; no LOADED, no HEAVY |
+| O3s and (K), second road, ℓ under 5.7 nm | «The bulk's bend by itself draws a body's hole back to the middle of our plane while it is written.» | WORLD LAW SIDES, and THIN with «under some 5e-22 m»; no LOADED, no HEAVY |
 | MB | as it stands. Whatever has net lines is a pole by its look (1005): a parting is a pole that goes out, a meeting one that comes in. The clause this page first added isn't needed for it to be true | exact, [L] in `CheckEmLines1020.lean` |
 | E1us, E1u, CLOSEs | as they stand, on LOADED as approved. With KEPT nothing stays with lines, for there are no net ones | LOADED |
 | GATHER | as it stands; with TWIN «gathered along a line, 5 r or longer» and 1.1 to 2.3 E in all | – |
