@@ -1,0 +1,62 @@
+n	what	value	how sure	source or premise	check
+1	atoms in a body; joins and ties	6.83e27; 7.95e27	READ, record; computed	BITS-702.md; TABLE-998.md (1.83 ties a water)	f01
+2	bare list if any atom may be joined to any, at least	1.25e29 bits (joins 1.16e29, names 9.7e27)	computed	counting of unnamed nets; shares of the elements recalled	f01
+3	list with near ones joined and kinds repeated	2.5e28 bits	READ, record	BITS-702.md	-
+4	list by chemistry and odds of ties	1.4e28 bits (1.2 to 1.6e28)	READ, record	CODE-939.md, TABLE-998.md	-
+5	least by 939: ties as they stand; settled	1.0e28; 5.8e27 bits	READ, record (estimate)	CODE-939.md	-
+6	heat capacities measure the disorder of the law's own odds	7.1162 and 7.1162 bits on ten ties	exact (tried)	statistical law of warmth	f02
+7	no code and no law costs less on the mean than the disorder of the odds	gap 0.402 to 0.009 bits in blocks of 1 to 7	exact (tried); theorem recalled	-	f03
+8	ice's own disorder left at the coldest	0.81550(21) cal/(mol K) = 3.41 J/(mol K)	READ	cond-mat/0609211, eq. 13, p. 3	f04
+9	a simulated water over ice at 279 K (measured, by melting: 22.8, recalled)	20.5 J/(mol K)	READ off a figure	1811.05643, fig. 5 (c), p. 21 (ice's own not counted in, p. 19)	f04
+10	the part of it that is lying, not shaking, by that hand	5.0 (7.7 with freed motions) J/(mol K): 24 to 38 in 100 of row 9	READ off a figure	1811.05643, fig. 5 (c), p. 21	f04
+11	heat of melting; heat capacities of water and ice	6007 J/mol; 75.3, 39 J/(mol K)	recalled	-	f04
+12	a water over ice at 310 K, ice's own counted in: simulated; by the measured heat of melting	4.8; 5.2 bits	estimate	rows 8, 9, 11	f04
+13	a water's settled lies, simulated, 300 K	2.27 k = 3.3 bits	READ off a figure	cond-mat/9908301, fig. 2, 3, p. 4	f04
+14	a water's settled lies, another hand	1.5 to 1.9 bits	estimate	rows 8, 10	f04
+15	all disorder of a water at a body's warmth, motion too	12.7 bits	computed on recalled data	69.95 J/(mol K) at 298 K	f04
+16	body by row 12, softer shaking counted in: no floor by itself	7.9 to 8.5e27 bits, 1.2 an atom	estimate	row 12; all but water at 939's least, 1.2e27	f05
+17	body by the other hand's split	3.2 to 3.9e27 bits	estimate	row 14	f05
+18	foretold of 2.5e28: written; by row 16; at 939's least. Of 1.25e29: nine tenths by the written code	1.1e28; 1.7e28; 1.5 to 1.9e28	READ; estimate	rows 3, 4, 5, 16	f05
+19	a one-to-one law of motion saves no bit	5.0818 before and after	exact	-	f06; Lean motion_adds_none
+20	what follows from laws alone tells no README from another, and the other way round	0 bits	exact	none	f07; Lean law_tells_none, tells_none_is_law
+21	with the law at both ends what is still told has to tell all READMEs apart; k open lists need k names and no more	-	exact	none	Lean rest_tells_all, just_k, no_fewer; f08
+22	counter-case: one foretelling for each README; which one is right costs the README	12 of 12 bits for 4,096	exact	none	f08; Lean counter_case, which_one_costs, made_for_it
+23	worked out from something told: no more than that held	at most 0.62 of it in 200 tries	exact	none	f07; Lean worked_out_adds_none
+24	what an earlier reading still foretells after 0.05 to 5 s	4.4 to 7.6e25 bits, 3 to 5 in 1,000	READ, record (estimate)	WHICH-715.md; POTENTIAL-719.md	f09
+25	order of all large molecules, each once	1.5e10 bits	READ, record (estimate)	CODE-939.md	f10
+26	one person's letters beside a known list	4.1 MB = 3.3e7 bits; 700 MB for 1092 = 5e6 bits each	READ	1503.01624, p. 1	f10
+27	marks in all cells	2e20 bits	READ, record (estimate)	BITS-702.md	f10
+28	cost of odds that are off: half the heat capacity times the miss squared	warmth off by 1.6 in 100: 1.1e24 bits; by a fifth 1.8e26; ties 1.3; 2.5 times as strong against warmth 3.3e26; 5.1e27	exact to second order; estimate	water over ice 36 J/(mol K)	f11
+29	equal pure numbers, equal odds	light at 0.305: 29 K	exact	scale law of slow electrons	f12
+30	bits that tell each of the eight positions' laws, ours known	0 to 29	estimate	which of 26, value to 1 in 100; POSITIONS-691.md	f13
+31	the book	31,000 bits	READ, record	CODE-939.md	-
+32	two halves with a gap, one plain weightless kind	four directions of space 1.31e-3 nats x room / gap^3; three 5.54e-3 x patch / gap^2	READ	0905.2562, table 2 and eq. 258, p. 35	f14
+33	the same on my own lattice	1.313e-3; 5.517e-3 nats; mark for pairs 0.47; 0.51 of it on 12 sites, 0.44 to 0.46 as the sites grow finer (record 0.43)	computed	-	f14
+34	full pairs are at most half of what is in common	1/2	READ	quant-ph/0308088, def. 1, p. 1; prop. 10, p. 4	f15
+35	the bulk's gravity, five kinds	0.00945 bits x room / gap^3	computed	WORLD STATE QUANT NPLANE; the record's 0.0094 (SHEETS-904.md)	f15
+36	n at 0.99; 0.9; 0.5; 0.1 of our gravity, bits a m3, smallest l	2.5e32; 2.0e29; 4.5e26; 3.1e24	computed	as row 35, and BEND for the gap; level depth	f15
+37	the same, largest l	6.2e19; 5.0e16; 1.1e14; 7.8e11	computed	as row 35	f15
+38	radius of the sky we can see	46 billion light-years	READ	astro-ph/0310808, p. 3	f16
+39	over all of it, n at half our gravity	2e107; 4e94 bits	computed	as row 35	f16
+40	room that 2e28 pairs need at the least, n at half our gravity; any ell	89 m3; 3.6e14 m3 (even bend 68; 2.7e14; sharper mark 101; 4.1e14); 1.6e10 gaps wide	computed	as row 35; half of what is in common	f16
+41	patch that holds them, n's plane 1.2 r off	0.16; 4.1 um wide	computed	as row 35	f16
+42	in the hole's width: n at half our gravity; n's plane 1.2 r off	1e-24; 4e-33 bits; 0.023 bits in common, at most 0.011 pairs, 2e30 too few	computed	as row 35; record 0.02 (SHEETS-904.md)	f17
+43	gap that would give 2e28 pairs in the hole's width	8.5e-28; 2.1e-26 m, 0.15 of the least length there	computed	as row 35	f17
+44	gap that would give 2e28 pairs in a body's room	2.5e-11 m; n's gravity 7.2 in 100; 5e-6 under ours	computed	as row 35	f17
+45	two balls far apart, one plain number	I = sqrt(pi)/4 G(2D+1)/G(2D+3/2) (R/r)^(4D)	READ	1511.07462, eq. 1.1, p. 2	f18
+46	two balls far apart, light in our sky	eta^4/210, eta = 4 (R/r)^2; one number eta^2/60	READ	2511.04742, eq. 4.10, 4.11, p. 13	f18
+47	two bodies' rooms a metre apart, by light; a km	3.2e-5; 3e-29 bits	computed	row 46	f18
+48	two balls like the hole, n at half our gravity: one plain number; gravity (a weightless light, if the bulk had one)	1e-45, 1e-62; 1e-105, 1e-144 (1e-75, 1e-103)	deduced, powers only	lightest mark of each field: 3/2, 5/2, 7/2	f18
+49	our own sky cut by a gap, light and gravity	0.032 bits a m2 at a metre; 2e28 pairs a m2 at 8.9e-16 m	computed	row 32	f19
+50	in common and pairs: foretold; copies from a common start; a full pair	0, 0; 1, 0; 2, 1	exact	-	f20
+51	by a birth in common, where a body is	a few 1e9 bits	READ, record (estimate)	QUBITS-AND-BIRTH-730.md, 4	-
+52	gravity's waves as heavy as the README's hole, within r	1 in 740,000 of N	READ, record	SHARE-873.md, 1	-
+53	glow for each bit, quick write on lines	1.41	READ, record	CHECK-EDGE-850.md, 1	f21
+54	PAIRS: for the list with no law; for 702's; taken off that; asked; at the best by row 16; whole range of the least	1.8e29; 3.5e28; 1.6e28; 2.0e28; 1.1 to 1.2e28; 0.5 to 1.4e28	exact on row 53; estimate	ROOM, a hole of the README's own size that stirs (1010)	f21; Lean ties_after_foretelling
+55	waves of the bulk's magnetism as the record has it	10 TeV and up, 2e-20 m: nothing across a gap of 500 such lengths and more	READ, record; computed	BULKSCAN-708.md, 2; 675, 676	f23
+56	all of warmth's disorder in a body; the motion in it	2.2e28; 1.2 to 1.6e28 bits (record 1.7e28)	estimate	POTENTIAL-719.md, 3; heats recalled	f22
+57	README and PAIRS if n drew the loose lies too	4.4 to 7.6e25 bits; 0.6 to 1.1e26 pairs, 190 to 320 times fewer	estimate; shut by 719 (1) and 1014	711, 715	f22
+58	warmth of the bulk at which half the pairs' mark is gone, n at half our gravity	1.9e6 K; 120 K	computed	row 35	check_foretold.py, k11
+59	even bend against a level depth, in common	1.3 times at half our gravity; 0.8 at a tenth	computed	BEND	check_foretold.py, k10
+60	a part of a whole in one known state	a part of 4 in 12 is open by 3.95 of 4 bits	exact (tried)	law of quanta	check_foretold.py, k13
+61	with the book sent along nothing hangs on n's laws	31,000 bits	exact	none	Lean book_goes_along

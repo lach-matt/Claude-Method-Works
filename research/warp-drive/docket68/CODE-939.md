@@ -70,8 +70,10 @@ places: sent along, it costs next to nothing.*
   the first time on simulated water, takes 17.2 for the ties alone (c09). *The simulated water has 3.49 ties each, shared
   out as in print:* 1.8, 9.4, 34, 48, 7 in 100 with one to five; READ in 706: 1.2, 9.6, 33, 50, 6.
 - **The least for water.** Its settled lies: 3.3 bits, hands and all (READ, `BITS-702.md`). Shaking lets go of 12 in 100
-  hydrogens and hands 10 on: 2.4 more at the most (trial). So 5.8 at most. *By 147 shaking is motion and out; by 706 the
-  lie at one instant is in.* Read settled, this code saves nothing yet (7.3 against 7.1, trial): point 0.2 again.
+  hydrogens and hands 10 on: 2.4 more at the most (trial). So 5.8 at most. *[1021: liquid over ice 5.2 by the heat of
+  melting (recalled), 4.8 in another simulated water, softer shaking counted in.]* *By 147 shaking is motion and out; by
+  706 the lie at one instant is in.* Read settled, this code saves nothing yet (7.3 against 7.1, trial): point 0.2
+  again.
 ## 4. A whole body
 | a body | how many (READ, 702) | price each | bits |
 |---|---|---|---|

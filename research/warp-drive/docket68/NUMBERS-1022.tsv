@@ -1,0 +1,161 @@
+kind	id	what	value (0.667 nm; 10.607 um where two)	how sure
+number	b01	the hole's radius, E, mean grain, grains: r m	8.489e-18; 2.135e-16	computed
+number	b01	the hole's radius, E, mean grain, grains: E J	1.541e+19; 6.126e+17	computed
+number	b01	the hole's radius, E, mean grain, grains: grain GeV	23.94; 0.952	computed
+number	b01	the hole's radius, E, mean grain, grains: E in GeV	9.616e+28; 3.824e+27	computed
+number	b01	the hole's radius, E, mean grain, grains: grains	4.016e+27; 4.016e+27	computed
+number	b02	a Higgs quantum: J	2.005e-08	computed
+number	b02	a Higgs quantum: life s	1.605e-22	computed
+number	b02	a Higgs quantum: light goes m	4.813e-14	computed
+number	b02	a Higgs quantum: swings	4857	computed
+number	b02	a Higgs quantum: quanta E pays for	7.685e+26; 3.056e+25	computed
+number	b02	a Higgs quantum: atoms for each	8.734; 219.6	computed
+number	b02	a Higgs quantum: Compton m	1.577e-18	computed
+number	b02	a Higgs quantum: made so far in one experiment's 139/fb	6.753e+06	computed
+number	b02	a Higgs quantum: J of them	0.1354	computed
+number	b03	what its quanta end in: shares add to	0.9997	computed
+number	b03	what its quanta end in: of our kind, a quantum	0.94	computed
+number	b03	what its quanta end in: kg of protons and neutrons, and as much opposite	1.209; 0.04808	computed
+number	b03	what its quanta end in: share of E at rest in both	0.01411	computed
+number	b03	what its quanta end in: over a body	0.01716; 0.0006822	computed
+number	b03	what its quanta end in: heaviest pair share (bb)	0.5809	computed
+number	b04	E as a push alike all over a body's room: J/m3	2.201e+20; 8.752e+18	computed
+number	b04	E as a push alike all over a body's room: swing, share of the value	1.491e-13; 2.974e-14	computed
+number	b04	E as a push alike all over a body's room: beats a second	3.026e+25	computed
+number	b04	E as a push alike all over a body's room: m between quanta	4.499e-10; 1.318e-09	computed
+number	b05	what it does to bonds: eV a 4.4 eV bond moves by	6.562e-13; 1.308e-13	computed
+number	b05	what it does to bonds: that over kT	2.455e-11; 4.896e-12	computed
+number	b05	what it does to bonds: a nucleus's own push	3.709e-13	computed
+number	b05	what it does to bonds: over the push of E	2.487; 12.47	computed
+number	b05	what it does to bonds: swing to loosen by one kT	0.006074	computed
+number	b05	what it does to bonds: E asked in a body's room, times	1.659e+21; 4.172e+22	computed
+number	b05	what it does to bonds: ball in which E does it, m	2.16e-08; 7.371e-09	computed
+number	b05	what it does to bonds: beats in one swing of a bond	3.026e+11	computed
+number	b06	the field off in a ball: J/m3	2.474e+45	computed
+number	b06	the field off in a ball: ball m	1.141e-09; 3.895e-10	computed
+number	b06	the field off in a ball: one e-fold s	7.439e-27	computed
+number	b06	the field off in a ball: down from a millionth, s	1.091e-25	computed
+number	b06	the field off in a ball: light across s	3.807e-18; 1.299e-18	computed
+number	b06	the field off in a ball: as a fire, GeV	42.87	computed
+number	b07	E as a push in its hole's room: GeV^4	2.883e+32; 7.209e+26	computed
+number	b07	E as a push in its hole's room: J/m3	6.011e+69; 1.503e+64	computed
+number	b07	E as a push in its hole's room: swing GeV	3.074e+08; 1.222e+07	computed
+number	b07	E as a push in its hole's room: with a weaker self-pull (0.03, recalled)	4.428e+08; 1.761e+07	computed
+number	b07	E as a push in its hole's room: times its value	1.248e+06; 4.965e+04	computed
+number	b07	E as a push in its hole's room: an electron then weighs GeV	638; 25.37	computed
+number	b07	E as a push in its hole's room: as a fire GeV	5.353e+07; 2.129e+06	computed
+number	b07	E as a push in its hole's room: short of the hill by	1.197e+06; 4.787e+11	computed
+number	b07	E as a push in its hole's room: ten beats s	3.744e-31; 9.415e-30	computed
+number	b07	E as a push in its hole's room: light across s	2.832e-26; 7.121e-25	computed
+number	b07	E as a push in its hole's room: radius in Higgs widths	5.383; 135.4	computed
+number	b08	that fire flying apart: Higgs back at m	3.45e-12; 3.45e-12	estimate
+number	b08	that fire flying apart: after s	1.151e-20; 1.151e-20	estimate
+number	b08	that fire flying apart: turns	1.217e+21; 9.132e+20	estimate
+number	b08	that fire flying apart: left over by luck, protons and neutrons	1.047e+11; 9.066e+10	estimate
+number	b08	that fire flying apart: kg turned either way	6.112e-06; 4.586e-06	estimate
+number	b09	the field off round a hole with lines: m, most; fewest lines	5.463e-14; 4.861e-15	estimate
+number	b09	the field off round a hole with lines: over the hole's radius	6435; 22.77	estimate
+number	b09	the field off round a hole with lines: J it costs	1.69e+06; 1190	estimate
+number	b09	the field off round a hole with lines: s light takes through it	1.822e-22; 1.621e-23	estimate
+number	b09	the field off round a hole with lines: turns at the most while the README passes (most lines; fewest)	1.208e+24; 4.357e+21	estimate
+number	b09	the field off round a hole with lines: kg	0.006065; 2.188e-05	estimate
+number	b10	let go cold: sorted matter: GeV after	45.22	estimate
+number	b10	let go cold: sorted matter: light grains a GeV	0.004212	estimate
+number	b10	let go cold: sorted matter: protons and neutrons	2.471e+21; 9.825e+19	estimate
+number	b10	let go cold: sorted matter: kg	4.136e-06; 1.645e-07	estimate
+number	b10	let go cold: sorted matter: a body over that	1.704e+07; 4.286e+08	estimate
+number	b10	let go cold: sorted matter: turns a body asks	1.404e+28	estimate
+number	b10	let go cold: sorted matter: neutrinos beside it	1.898e+28	estimate
+number	b10	let go cold: sorted matter: J/m3 to hold it off	2.474e+45	estimate
+number	b11	bits a push can carry: bits of a push alike all over	299	computed
+number	b11	bits a push can carry: bits of a pattern of quanta	5.368e+28; 2.277e+27	computed
+number	b11	bits a push can carry: over N	2.147; 0.09107	computed
+number	b11	bits a push can carry: over the shorter code	3.834; 0.1626	computed
+number	b11	bits a push can carry: bits a quantum	69.85; 74.51	computed
+number	b12	Higgs quanta out of the README's light: two mean grains head on, GeV	47.88; 1.904	estimate, a top
+number	b12	Higgs quanta out of the README's light: quanta at the most	6.137e+14; 1.79e-130	estimate, a top
+number	b12	Higgs quanta out of the README's light: of its grains	1.528e-13; 4.456e-158	estimate, a top
+number	b12	Higgs quanta out of the README's light: J	1.23e+07	estimate, a top
+number	b13	grain, life, how many E pays for: Higgs	125.1; 1.605e-22; 7.685e+26; 3.056e+25	computed
+number	b13	grain, life, how many E pays for: weak: W	80.38; 3.157e-25; 1.196e+27; 4.757e+25	computed
+number	b13	grain, life, how many E pays for: weak: Z	91.19; 2.638e-25; 1.054e+27; 4.193e+25	computed
+number	b13	grain, life, how many E pays for: strong: a bunch of its own quanta	1.71; 3.501e-24; 5.623e+28; 2.236e+27	computed
+number	b13	grain, life, how many E pays for: quarks: lightest pair, a pion	0.135; 8.439e-17; 7.123e+29; 2.832e+28	computed
+number	b13	grain, life, how many E pays for: quarks: a proton with its opposite	1.877; -; 5.124e+28; 2.038e+27	computed
+number	b13	grain, life, how many E pays for: electrons: a pair	0.001022; -; 9.409e+31; 3.741e+30	computed
+number	b13	grain, life, how many E pays for: gravity's heavy waves, 0.667 nm	2.958e-07; -; 3.25e+35; 1.293e+34	computed
+number	b13	grain, life, how many E pays for: gravity's heavy waves, 10.607 um	1.86e-11; -; 5.169e+39; 2.055e+38	computed
+number	b13	grain, life, how many E pays for: sound in a body, the stiffest	4.5e-10; -; 2.137e+38; 8.497e+36	computed
+number	b13	grain, life, how many E pays for: one bond	4.4e-09; -; 2.185e+37; 8.69e+35	computed
+number	b14	the strong force's soup: J/m3	6.729e+34	computed
+number	b14	the strong force's soup: m3	2.289e-16; 9.104e-18	computed
+number	b14	the strong force's soup: a cube of m	6.118e-06; 2.088e-06	computed
+number	b14	the strong force's soup: MeV a grain to make every core new	9.19	computed
+number	b14	the strong force's soup: E over that work	248.5; 9.881	computed
+number	b14	the strong force's soup: J to melt all of a body's cores	1.349e+18	computed
+number	b14	the strong force's soup: E over the melting	11.42; 0.454	computed
+number	b15	the toy of pieces: lists	512	exact in the toy
+number	b15	the toy of pieces: unlike bodies	512	exact in the toy
+number	b15	the toy of pieces: kinds of piece	4	exact in the toy
+number	b15	the toy of pieces: orders tried each	3	exact in the toy
+number	b15	the toy of pieces: places a body	45	exact in the toy
+number	b16	what is left of E: share of E that kills if it stays	2.272e-17; 5.713e-16	estimate
+number	b16	what is left of E: as neutrinos of 10 MeV, J/kg at 1 m	0.0116; 0.0004612	estimate
+number	b16	what is left of E: as neutrinos of the README's grain, J/kg	6180; 9.772	estimate
+number	b16	what is left of E: grains of it caught as gravity's waves	3.516e-15; 3.516e-15	estimate
+number	b16	what is left of E: a dying star's, J	2.2e+46	estimate
+number	b16	what is left of E: E over the joins' heat	1.284e+09; 5.105e+07	estimate
+number	b17	fewest premises: light worth two bodies: fewest	2	exact on the table's own marks
+number	b17	fewest premises: sets	GENTLE; JUST SO: the README's light; n's own light, nuclear forces and Higgs value; soft neutrinos or gravity's waves	exact on the table's own marks
+number	b17	fewest premises: light not worth two bodies: fewest	4	exact on the table's own marks
+number	b17	fewest premises: sets then	COLD; GENTLE; SHAPED; STOCK: the README's light; n's own light, nuclear forces and Higgs value; soft neutrinos or gravity's waves; cold matter, one wave, and shaped light, GENTLE; GROWS; STOCK; WRITES: the README's light; n's own matter; n's own light, nuclear forces and Higgs value; pieces that fit, grown by a list; soft neutrinos or gravity's waves	exact on the table's own marks
+number	b18	a body burns: J it gives when burnt	8.035e+08	recalled
+number	b18	a body burns: of all bonds	0.06696	recalled
+number	b18	a body burns: odds of crossing 1.7 eV in one try at 37 C	2.376e-28	recalled
+number	b19	the list as matter: kg as letters of 330 u	6850; 3836	computed
+number	b19	the list as matter: bodies' atoms at 4 bits an atom	0.9312; 0.5215	computed
+number	b19	the list as matter: bits of the measured case	1.585	computed
+number	b19	the list as matter: a body over that	8.833e+27	computed
+number	b19	the list as matter: joins	2.45e+27	computed
+number	b19	the list as matter: eV a wrong one has to cost for none wrong	1.686	computed
+number	b20	y(n), b(n): every core made new: y(n)	MeV a grain, the stock: 10.94, the body: 7.778, J: 2.131e+16, E over it: 723.1; 28.75	computed; bindings recalled
+number	b20	y(n), b(n): every core made new: b(n)	MeV a grain, the stock: 11.46, the body: 7.874, J: 2.422e+16, E over it: 636.1; 25.29	computed; bindings recalled
+number	b21	the README's light as tweezers: grip over warmth	6.182e-08; 1.555e-06	computed
+number	b22	the field off by E itself: GeV each	501.5	computed
+number	b22	the field off by E itself: protons and neutrons at the most	1.918e+26; 7.625e+24	computed
+number	b22	the field off by E itself: a body over that	219.6; 5522	computed
+number	b23	a count fed in; a list read in a vessel: part of a count that comes out as protons and neutrons	0.3544	computed
+number	b23	a count fed in; a list read in a vessel: bits of a chain of 300 links of 20 kinds	1297	computed
+number	b23	a count fed in; a list read in a vessel: a body over that	1.08e+25	computed
+source	1610.07922	p. 700 and the tables after it; p. 50	ends of a Higgs quantum, width 4.10 MeV; 48.58 pb at 13 TeV	READ
+source	2304.01532	abstract	width 4.4 +3.0 -2.2 MeV; 139/fb	READ
+source	1808.08242	abstract	seen ending in bottom quarks, 5.6 sd	READ
+source	hep-ex/9805029	p. 46, Table 16	0.91 +- 0.13 protons and opposites, 0.383 +- 0.032 Lambdas and opposites for a pair of bottom quarks	READ
+source	1506.06895	abstract	a large Higgs swing: 90 in 100 gone after some 10 swings, at 1e8 GeV	READ
+source	1809.06923	p. 4, 11	the hill at 4.64e10 GeV, (4.31e9 GeV)^4 high; a bubble destroys everything in its way	READ
+source	1404.3565	abstract, p. 4	turns of the count 8.0e-7 T^4; off under 131.7 GeV	READ
+source	2005.03125	abstract	the barrier to turning the count vanishes in a strong enough magnetic field	READ
+source	2007.03703	p. 5, 8	radius of the room with the Higgs off round a magnetic hole, (Q/2)^(1/2)/m	READ
+source	2004.06084	abstract, p. 2	the Higgs off near such a hole; it can turn protons into positrons	READ
+source	1805.06013	abstract	turns of the count not seen: at most 0.021 of hits over 9 TeV	READ
+source	2505.05607	abstract	the barrier is 9.1 TeV	READ
+source	0909.4199	p. 9, 10	let go cold, known law's sorting: four powers of ten over the sky's own, with a cut put in by hand	READ
+source	1110.6818	abstract	that sorting falls off quickly with warmth; viable only if the change comes at 1 GeV or under	READ
+source	hep-ph/9902449	abstract	matter made while the Higgs field is let go, outside balance	READ
+source	hep-ph/0310342	abstract	the same, by lattice	READ
+source	2010.06620	abstract	proton over electron weight: -8(36)e-18 a year	READ
+source	1812.08235	abstract	the strong force's soup from 156.5 MeV, 0.42(6) GeV/fm3	READ
+source	2312.05324	abstract	X(2370), width 188 MeV	READ
+source	hep-lat/0510074	p. 21	lightest bunch of the strong force's quanta 1710 MeV	READ
+source	1103.3312	abstract	18 opposite helium-4 cores; a thousand times rarer for each further grain	READ
+source	0802.2962	abstract	the heavy other hand sorts matter	READ
+source	0810.0466	abstract	a dying star's neutrinos, 2.2e53 erg	READ
+source	1710.05834	abstract	gravity's waves seen	READ
+source	physics/9809017	abstract	1e9 atoms in one wave	READ
+source	2207.06399	abstract, p. 2, 3	917 kinds of piece, three shapes, 150 hours; 880 to 926 bonds	READ
+source	1111.3097	abstract	one set of pieces grows whatever any set can, given the right beginning	READ
+source	cs/0412096	abstract	a program that lists a shape becomes pieces that grow it, larger	READ
+source	2606.31838	abstract	strong joins that form a tree never get stuck; by sums	READ
+source	1408.6893	abstract, p. 1	many shapes in one mixture, a seed calls one up	READ
+source	0802.2962	pdf p. 84, eq. 14.17	28 of each 79 of a count come out as protons and neutrons	READ
+source	2101.05184	abstract	chains made in a vessel without cells	READ

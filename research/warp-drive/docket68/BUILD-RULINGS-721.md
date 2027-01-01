@@ -101,7 +101,7 @@ fits the face at the area law's limit, whatever the time taken.
 
 | Tried | Where | What stopped it |
 |---|---|---|
-| The Higgs field makes the matter | ledger S10; 101, 136 (2) | It is on everywhere already, gives about 9 % of a proton's mass, and makes no protons or neutrons. At 155 it became a trigger |
+| The Higgs field makes the matter | ledger S10; 101, 136 (2) | It is on everywhere already, gives about 9 % of a proton's mass, and makes no protons or neutrons. At 155 it became a trigger *(1022: as a push too weak for one in a body's room, by 1.7e21; 4.2e22 times)* |
 | Matter made with its antimatter; a seat held ready with its Higgs field low, then let go | ledger S12, S13 | Not refused, only priced. S13 needs something at position n beforehand, against 90 and 91. With 137 I read both as off the path |
 | A device at position n places the atoms | S5, D25; `step1c/DEVICE.md` | M: no device there (90), "Position 2 itself" builds (91). And the best atom placers are 2 × 10¹⁵ times too slow for a build of one year |
 | A radio or light link, or gravity's waves, as the carrier | `copy/USES.md`, `CARRIER.md` | M at 90: "not by light. If not gravity, something else not yet identified or considered". Gravity's waves need 200,000 years to load even the small README |

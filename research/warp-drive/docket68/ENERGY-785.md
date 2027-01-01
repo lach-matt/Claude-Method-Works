@@ -91,8 +91,9 @@ its nucleons kept: 0.17 in 100 of its m c². *Say that E is in the copy,* and as
 | **neck, bubble, street** | **−E** | **+E** | **kept, both halves** | **with** |
 
 - **At position n:** stock m c² + what lands = copy m c² + what is left. *(a)* leaves E less 1.1e16 J at the most. *(b)*
-  leaves a whole m c², 6.3e18 J, and if the body pays, our side has lost 4.2e28 nucleons, which nothing known does.
-  *(c)* leaves nothing. **The copy weighs the same in all three:** what its nucleons and their laws make it.
+  leaves a whole m c², 6.3e18 J, and if the body pays, our side has lost 4.2e28 nucleons, which nothing known does
+  *(1013: unless they go into a hole; along its lines they could, without rest weight)*. *(c)* leaves nothing. **The
+  copy weighs the same in all three:** what its nucleons and their laws make it.
 - **What E does there:** it sets the build going (155 (3)), and warms. 155 (1) sends the rest into their expansion, and
   280 says that no space is made. It can only fly off or heat things (deduced).
 - **On the neck it lands during the write:** 8e15 W for 33 minutes or 1.3e13 W for 13 hours, as bright as sunlight 670

@@ -17,9 +17,9 @@ on a body's room; it has 41 times too few grains, 150; 6 times too strong; and t
 the books** light alone pays for both bodies where weight × ℓ is under 86 kg nm: 70 kg up to ℓ = 1.2 nm, 8 g at the
 largest, for 2.5e28 bits. It goes by the bits squared: by 939's 1.4e28 it is 27 kg nm, and 70 kg at 0.667 nm falls
 short. **Where no opposite body is left over, n has given one proton or neutron for each of the body's, whatever the
-light did** (exact by any law that keeps their count, [L]): M's 785 (2). **By it:** matter needs no light to join
-(exact). But n needs it to know which body, and where n has neither matter nor light to spare nothing else could pay for
-one (exact).
+light did** (exact by any law that keeps their count, where nothing with a count comes over, from here or out of the
+bulk (1013), [L]): M's 785 (2). **By it:** matter needs no light to join (exact). But n needs it to know which body, and
+where n has neither matter nor light to spare nothing else could pay for one (exact).
 
 ## What goes against it, strongest first
 1. **Nothing derived ties the README's light to n's laws.** Where n's law is ours (875, 1010) one law holds at both
@@ -119,7 +119,7 @@ one (exact).
 
 | condition | bound | needed for | how sure |
 |---|---|---|---|
-| **TAKER** | *By n's matter:* as 1006 has it. *By the light itself (JUST SO):* worth two bodies, so for a hole of the README's own size weight × ℓ under 86 kg nm (2.5e28 bits a body) over (n's gravity in ours)^1.5; closing in from all round; right to 3e33 bits; with its kin; a body of the opposite kind left over | building | that TAKER is needed, if every README is to come out: exact; that n has to hold 95 in 100 of a body's matter at the largest ℓ, and none by count where the light is worth both bodies: computed; that the README's light is just so: nothing shows it, and four things speak against it |
+| **TAKER** | *By n's matter:* as 1006 has it. *By pieces that grow by a list (1022):* the list left in matter, one stock for all that grows by it, and light that harms neither. *By the light itself (JUST SO):* worth two bodies, so for a hole of the README's own size weight × ℓ under 86 kg nm (2.5e28 bits a body) over (n's gravity in ours)^1.5; closing in from all round; right to 3e33 bits; with its kin; a body of the opposite kind left over | building | that TAKER is needed, if every README is to come out: exact; that n has to hold 95 in 100 of a body's matter at the largest ℓ, and none by count where the light is worth both bodies: computed; that the README's light is just so: nothing shows it, and four things speak against it |
 
 ## Words to change
 They stand in `WORDS-1009.tsv`: those for other pages are carried, those for the theorem and the maps wait.

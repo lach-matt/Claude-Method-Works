@@ -1,0 +1,37 @@
+id	claim	value	how sure	stands on	check
+B1	what n gave + what is left of the opposite kind + what all that isn't n has less (our sky, the bulk) + what a law that breaks the count made = the body	holds in 4096 worlds	exact	counts that add up	s02, Lean four_purses
+B2	n gave nothing; nothing is left over; nothing with a count came over; the count is kept: all four of one body	never	exact	the same	s02, Lean one_of_four_goes, each_may_go
+B3	reading (A) and 'the body's count goes over'	one and the same for every kept count	exact	the count is kept; n takes none of it in	s03, Lean A_is_the_count_going_over
+B4	the opposite coming back and the thing going over	the same books on both sides	exact	counts that add up	s04, Lean turned_line
+B5	what tells the two apart	two bodies' worth of energy, 1.26e+19 J	exact; computed	energy kept	s09, Lean told_apart_by_energy
+B6	what light, gravity's waves or the count's own light bring of the count	0	exact	each has count nought	s04, Lean light_brings_none
+B7	protons (as many electrons); neutrons of 70 kg	2.32e+28; 1.9e+28	computed	a body's make-up by weight, recalled	s01
+B8	what the README must have with it, if heavies and lights are each kept	4.2e28 heavies, 2.3e28 lights	exact	both kept, as far as measured	B3, B7
+B9	the same, if only heavies less lights is kept	1.9e28	exact	the hot rule, or a hole's	B3, B7
+B9b	the same, if only heavies less lights is kept and neutrinos may be left over at n	nothing; 1.9e+28 neutrinos left over	exact	the hot rule, or a hole's	s19, Lean a_puff_is_left
+B10	the same, if nothing but charge is kept	one half-turn where the neutrons are odd in number, else nothing	exact	turning is kept; light is even	s06, Lean odd_body_needs_one
+B11	bits to tell how many protons, neutrons and electrons	288 at the most	exact		s01, Lean how_many_takes_few_bits
+E1	E over two bodies; over one	1.22; 0.0487; 2.45; 0.0974	computed	the record's least hole, 2.5e28 bits	s08
+E2	the same by 939's 1.4e28 bits	0.832; 0.0331; 1.66; 0.0662	computed		s08
+E3	weight x l that the README's light pays for, kg nm: in pairs; with the count from here	85.7; 686	computed	eight times as much, exact	s08
+E4	70 kg: up to l, nm	1.22; 9.79	computed		s08
+E5	what n still has to give at 10.607 um, in parts of a body: in pairs; with the count from here	0.951; 0.903	computed	E is all there is to pay with; heavies need 930 MeV each	s08, Lean what_n_still_gives
+E6	the same by 1.4e28 bits	0.967; 0.934	computed		s08
+E7	J free here; at n (the copy's own in it): the opposite comes back | the bare count goes | it goes with its energy | the pair is made here, at 0.667 nm	1.26e+19; 9.11e+18 | 6.29e+18; 1.54e+19 | 0; 2.17e+19 | 0; 2.17e+19	computed		s09
+E8	the same at 10.607 um	1.26e+19; -5.68e+18 | 6.29e+18; 6.13e+17 | 0; 6.9e+18 | 0; 6.9e+18	computed		s09
+E9	heavies that a hole of weight E can give back at the most	1.03e+29; 4.11e+27	computed	heavies kept; the lightest grain 930.4 MeV	s10, Lean a_light_hole_gives_back_few
+E10	with the body's own energy the hole weighs, over E; is wider; has more room	1.41; 11.3 | 1.19; 3.36 | 1.67; 37.8	computed	five directions	s11
+C1	1.9e28 opposite neutrinos by free waves cost, in E: at the quickest write; at 795's pace	10.9; 10.8 | 2.15; 0.501	estimate	no two alike in one state; capture width two radii; slowest lanes open	s12
+C2	s in which they cost one E	1.29e+03; 3.24e+04	estimate	1.8 beats a bit at either l	s12
+C2b	the same along the lines, fewest and most of them (1 and 1.9e9 | 3.8 and 7.6e7): at 0.667 nm | at 10.607 um	5.16e-06; 2.72e-06 | 0.00342; 0.00171	estimate	lanes inward on one pole, outward on the other: READ, 2004.06084, p. 7, 8; that neutrinos share them: deduced from its table	s12
+C3	magnetic lines for which quarks, electrons and neutrinos have no rest weight at the face	58.1; 3.67e+04	computed	READ, 2004.06084, eq. 7	s13
+C4	how far out that reaches with the one hole's lines, m	3.52e-14; 4.86e-14 | 6.87e-15; 9.71e-15	computed	1 to 1.9e9; 3.8 to 7.6e7 lines (record)	s13
+C5	the body as quarks and electrons along the lines: quarks; electrons; least s	1.26e+29; 2.32e+28; 0.000608; 0.00032 | 0.016; 0.008	estimate	inward lanes by READ, 2004.06084, p. 8, fig. 3	s14
+C6	knocks until the other hand is taken for a seen one	4.11e+22; 6.5e+19	estimate	0.05 eV	s15
+C7	protons and neutrons of a body that may go off unseen	one in 22 years at the most	measured	READ, 2205.06400, abstract	s16
+C8	neutrons that go over to another sheet	under 4.6e-10 each try; there and back through a wall, its square	measured	READ, 1604.07861, abstract	-
+C9	holes and the count of protons and neutrons	'black holes do not preserve baryon number'; protons 'could be returned as positrons'	READ: expected in print, never seen	2004.06084, p. 2	-
+P1	c(n): our side ends with	one body more, not less	exact	the count is kept	s05, Lean at_the_turned_place
+P2	c(n) by a way that turns the sign, our body used up: left on the rim of that way	two bodies' count	exact; in print for charge (READ, hep-th/9112039, p. 6, 7)	a count with a light of its own	s05, Lean the_rim_holds_two
+P3	z(n): kg; neutrons short; part of its heavies that ours cover	101.5; 1.9e+28; 0.69	computed	twice our neutrons (record)	s17
+P4	heavies over by luck in a README's glow, if a hole keeps none	1.6e+13	estimate	a hot bath of all known kinds	s18
