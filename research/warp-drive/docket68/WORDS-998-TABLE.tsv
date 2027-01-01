@@ -1,0 +1,25 @@
+page	old	new	disposition
+TABLE-998.md	*The table is written and closed, and row ENCODE can stand with no premise named.*	*The table is written, and row ENCODE can stand with no premise named: that hangs on no single line of it. It is closed once the second look's seven lines are in: the reach of aluminium and of lithium, h3, t2b, t8, t9, k2.*	carried
+TABLE-998.md	**98 of the 157 lines are recalled,** most of them reaches of elements no body holds. 17 are READ; 42 are choices.	**100 of the 157 lines are recalled,** most of them reaches of elements no body holds. 15 are READ; 42 are choices.	carried
+TABLE-998.md	crowded flat joins with no ring at either end	crowded flat joins with no ring at either end, or with one that has a single neighbour beside the join	carried
+TABLE-998.md	hair off it they have one, and shaking gives them two. A body holds neither.	hair off it they have one, and shaking gives them two. A body holds neither. Hard by a wall in their best lie: [2.2]paracyclophane, a bare ring of four carbons and an oxygen, and in a body the copper of its blood, 132 degrees beside 135 (second reader).	carried
+TABLE-998.md	past a metal's near neighbours: one ring of them in copper and sodium, two in iron; iodine's	past a metal's near neighbours: one ring of them in copper, sodium and aluminium, two in iron; caesium's and cerium's second ring lies within 5 pm of it; iodine's	carried
+TABLE-998.md	One exception: who lies beside whom.*	Two exceptions: who lies beside whom, and the pucker of a bare ring of five (t1).*	carried
+TABLE-998.md	3; an arm passes an arm	3; an arm passes an arm, and at an ester's oxygen only arms that aren't H	carried
+TABLE-998.md	the ridge is 10 kT and more in all of them	the ridge is 7 kT and more in all of them; a nitrate's and a nitro group's are flat and aren't told	carried
+TABLE-998.md	The rule book is written and closed:	The rule book is written, and all but closed:	carried
+JOINS-998.tsv	Al	210		Al	229		carried
+JOINS-998.tsv	mean of computed lengths, 1906.11724, table 2; 110.9 pm here	READ	measured lengths in crystals, the common list of 2008; 121 pm here	recalled	carried
+JOINS-998.tsv	Li	263		Li	242		carried
+JOINS-998.tsv	mean of computed lengths, 1906.11724, table 2; 139.0 pm here	READ	measured lengths in crystals, the common list of 2008; 128 pm here	recalled	carried
+JOINS-998.tsv	N in a ring of three; N with none beside it but H, O, a halogen, carbon of four joins, nitrogen of three	N in a ring of three; N with none beside it but H, O of two joins, a halogen, carbon of four joins, nitrogen of three	carried
+JOINS-998.tsv	a pyramid, ridge 10 kT and more	a pyramid, ridge 7 kT and more	carried
+JOINS-998.tsv	and one atom beside the join bears more than H; or one end does, and both atoms beside it bear more than H	and one atom beside the join bears more than H (or two do, where it is only N, O or F); or one end does, both atoms beside it bear more than H, N, O or F, and the other end has an arm that goes on (no OH, NH2 or lone O)	carried
+JOINS-998.tsv	at an O that bears only H beyond	at an O or S that bears only H beyond	carried
+JOINS-998.tsv	lies, walls where an arm passes an arm	lies, walls where an arm passes an arm; at an ester's O only where neither is H	carried
+JOINS-998.tsv	an end that branches, or has a ring	1		an end that branches, or has a ring	0.86		carried
+LINKS-998.md	is a definition, still to be written	is a definition, written since: `TABLE-998.md`	carried
+LINKS-998.md	in the second reader's words and once its table is written.*	in the second reader's words; its table is written now (`TABLE-998.md`).*	carried
+CHECK-LINKS-998.md	waits for the table, which nobody has written down.*	waits for the table, which nobody has written down.* *[Written since: `TABLE-998.md`.]*	carried
+CODE-939.md	*Without them the new count is 1.2e28.*	*Without them the new count is 1.2e28; told only where a ridge parts the two sides, and with the tie's wall where fewest stand near it, 1.4e28 as before (998: `TABLE-998.md`).*	carried
+CODE-939.md	the hand at an atom of three joins	(written since, 998: `table_998.py`) the hand at an atom of three joins	carried

@@ -1,0 +1,158 @@
+id	kind	elements	number	unit	ground	label	how many of a body's lie within their shaking of it
+r.H	reach: half a join's length	H	62	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 32.6 pm here	READ	see w1, w2
+r.He	reach: half a join's length	He	53	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 28 pm here	recalled	-
+r.Li	reach: half a join's length	Li	242		0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 128 pm here	recalled	see w1, w2
+r.Be	reach: half a join's length	Be	181	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 96 pm here	recalled	-
+r.B	reach: half a join's length	B	158	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 83.4 pm here	READ	see w1, w2
+r.C	reach: half a join's length	C	143	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 75.7 pm here	READ	see w1, w2
+r.N	reach: half a join's length	N	133	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 70.2 pm here	READ	see w1, w2
+r.O	reach: half a join's length	O	124	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 65.6 pm here	READ	see w1, w2
+r.F	reach: half a join's length	F	114	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 60.3 pm here	READ	see w1, w2
+r.Ne	reach: half a join's length	Ne	110	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 58 pm here	recalled	-
+r.Na	reach: half a join's length	Na	301	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 2; 159.4 pm here	READ	see w1, w2
+r.Mg	reach: half a join's length	Mg	266	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 141 pm here	recalled	-
+r.Al	reach: half a join's length	Al	229		0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 121 pm here	recalled	see w1, w2
+r.Si	reach: half a join's length	Si	206	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 109.0 pm here	READ	see w1, w2
+r.P	reach: half a join's length	P	198	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 105.0 pm here	READ	see w1, w2
+r.S	reach: half a join's length	S	197	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 104.0 pm here	READ	see w1, w2
+r.Cl	reach: half a join's length	Cl	198	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 104.8 pm here	READ	see w1, w2
+r.Ar	reach: half a join's length	Ar	200	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 106 pm here	recalled	-
+r.K	reach: half a join's length	K	384	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 203 pm here	recalled	-
+r.Ca	reach: half a join's length	Ca	333	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 176 pm here	recalled	-
+r.Sc	reach: half a join's length	Sc	321	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 170 pm here	recalled	-
+r.Ti	reach: half a join's length	Ti	302	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 160 pm here	recalled	-
+r.V	reach: half a join's length	V	289	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 153 pm here	recalled	-
+r.Cr	reach: half a join's length	Cr	263	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 139 pm here	recalled	-
+r.Mn	reach: half a join's length	Mn	263	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 139 pm here	recalled	-
+r.Fe	reach: half a join's length	Fe	249	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 132 pm here	recalled	-
+r.Co	reach: half a join's length	Co	238	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 126 pm here	recalled	-
+r.Ni	reach: half a join's length	Ni	234	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 124 pm here	recalled	-
+r.Cu	reach: half a join's length	Cu	249	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 132 pm here	recalled	-
+r.Zn	reach: half a join's length	Zn	231	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 122 pm here	recalled	-
+r.Ga	reach: half a join's length	Ga	231	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 122 pm here	recalled	-
+r.Ge	reach: half a join's length	Ge	221	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 116.9 pm here	READ	see w1, w2
+r.As	reach: half a join's length	As	219	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 116.1 pm here	READ	see w1, w2
+r.Se	reach: half a join's length	Se	219	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 115.9 pm here	READ	see w1, w2
+r.Br	reach: half a join's length	Br	230	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 121.5 pm here	READ	see w1, w2
+r.Kr	reach: half a join's length	Kr	219	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 116 pm here	recalled	-
+r.Rb	reach: half a join's length	Rb	416	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 220 pm here	recalled	-
+r.Sr	reach: half a join's length	Sr	368	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 195 pm here	recalled	-
+r.Y	reach: half a join's length	Y	359	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 190 pm here	recalled	-
+r.Zr	reach: half a join's length	Zr	331	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 175 pm here	recalled	-
+r.Nb	reach: half a join's length	Nb	310	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 164 pm here	recalled	-
+r.Mo	reach: half a join's length	Mo	291	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 154 pm here	recalled	-
+r.Tc	reach: half a join's length	Tc	278	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 147 pm here	recalled	-
+r.Ru	reach: half a join's length	Ru	276	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 146 pm here	recalled	-
+r.Rh	reach: half a join's length	Rh	268	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 142 pm here	recalled	-
+r.Pd	reach: half a join's length	Pd	263	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 139 pm here	recalled	-
+r.Ag	reach: half a join's length	Ag	274	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 145 pm here	recalled	-
+r.Cd	reach: half a join's length	Cd	272	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 144 pm here	recalled	-
+r.In	reach: half a join's length	In	268	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 142 pm here	recalled	-
+r.Sn	reach: half a join's length	Sn	263	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 139 pm here	recalled	-
+r.Sb	reach: half a join's length	Sb	263	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 139 pm here	recalled	-
+r.Te	reach: half a join's length	Te	261	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 138 pm here	recalled	-
+r.I	reach: half a join's length	I	263	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 139 pm here	recalled	-
+r.Xe	reach: half a join's length	Xe	265	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 140 pm here	recalled	-
+r.Cs	reach: half a join's length	Cs	461	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 244 pm here	recalled	-
+r.Ba	reach: half a join's length	Ba	406	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 215 pm here	recalled	-
+r.La	reach: half a join's length	La	391	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 207 pm here	recalled	-
+r.Ce	reach: half a join's length	Ce	386	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 204 pm here	recalled	-
+r.Pr	reach: half a join's length	Pr	384	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 203 pm here	recalled	-
+r.Nd	reach: half a join's length	Nd	380	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 201 pm here	recalled	-
+r.Pm	reach: half a join's length	Pm	376	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 199 pm here	recalled	-
+r.Sm	reach: half a join's length	Sm	374	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 198 pm here	recalled	-
+r.Eu	reach: half a join's length	Eu	374	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 198 pm here	recalled	-
+r.Gd	reach: half a join's length	Gd	370	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 196 pm here	recalled	-
+r.Tb	reach: half a join's length	Tb	367	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 194 pm here	recalled	-
+r.Dy	reach: half a join's length	Dy	363	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 192 pm here	recalled	-
+r.Ho	reach: half a join's length	Ho	363	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 192 pm here	recalled	-
+r.Er	reach: half a join's length	Er	357	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 189 pm here	recalled	-
+r.Tm	reach: half a join's length	Tm	359	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 190 pm here	recalled	-
+r.Yb	reach: half a join's length	Yb	353	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 187 pm here	recalled	-
+r.Lu	reach: half a join's length	Lu	353	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 187 pm here	recalled	-
+r.Hf	reach: half a join's length	Hf	331	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 175 pm here	recalled	-
+r.Ta	reach: half a join's length	Ta	321	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 170 pm here	recalled	-
+r.W	reach: half a join's length	W	306	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 162 pm here	recalled	-
+r.Re	reach: half a join's length	Re	285	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 151 pm here	recalled	-
+r.Os	reach: half a join's length	Os	272	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 144 pm here	recalled	-
+r.Ir	reach: half a join's length	Ir	266	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 141 pm here	recalled	-
+r.Pt	reach: half a join's length	Pt	257	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 136 pm here	recalled	-
+r.Au	reach: half a join's length	Au	257	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 136 pm here	recalled	-
+r.Hg	reach: half a join's length	Hg	249	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 132 pm here	recalled	-
+r.Tl	reach: half a join's length	Tl	274	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 145 pm here	recalled	-
+r.Pb	reach: half a join's length	Pb	276	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 146 pm here	recalled	-
+r.Bi	reach: half a join's length	Bi	280	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 148 pm here	recalled	-
+r.Po	reach: half a join's length	Po	265	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 140 pm here	recalled	-
+r.At	reach: half a join's length	At	283	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 150 pm here	recalled	-
+r.Rn	reach: half a join's length	Rn	283	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 150 pm here	recalled	-
+r.Fr	reach: half a join's length	Fr	491	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 260 pm here	recalled	-
+r.Ra	reach: half a join's length	Ra	418	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 221 pm here	recalled	-
+r.Ac	reach: half a join's length	Ac	406	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 215 pm here	recalled	-
+r.Th	reach: half a join's length	Th	389	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 206 pm here	recalled	-
+r.Pa	reach: half a join's length	Pa	378	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 200 pm here	recalled	-
+r.U	reach: half a join's length	U	370	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 196 pm here	recalled	-
+r.Np	reach: half a join's length	Np	359	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 190 pm here	recalled	-
+r.Pu	reach: half a join's length	Pu	353	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 187 pm here	recalled	-
+r.Am	reach: half a join's length	Am	340	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 180 pm here	recalled	-
+r.Cm	reach: half a join's length	Cm	319	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 169 pm here	recalled	-
+r.else	reach: half a join's length	every other element, 97 and up	319	0.01 of the place's own atom width	the last known one's, so that none is refused (146)	ours	none there
+b.He	breadth: half of how near two unjoined atoms come	He	265	0.01 of the place's own atom width	contacts in crystals, the common list; 140 pm here	recalled	see w5
+b.C	breadth: half of how near two unjoined atoms come	C	321	0.01 of the place's own atom width	contacts in crystals, the common list; 170 pm here	recalled	see w5
+b.N	breadth: half of how near two unjoined atoms come	N	293	0.01 of the place's own atom width	contacts in crystals, the common list; 155 pm here	recalled	see w5
+b.O	breadth: half of how near two unjoined atoms come	O	287	0.01 of the place's own atom width	contacts in crystals, the common list; 152 pm here	recalled	see w5
+b.F	breadth: half of how near two unjoined atoms come	F	278	0.01 of the place's own atom width	contacts in crystals, the common list; 147 pm here	recalled	see w5
+b.Ne	breadth: half of how near two unjoined atoms come	Ne	291	0.01 of the place's own atom width	contacts in crystals, the common list; 154 pm here	recalled	see w5
+b.Na	breadth: half of how near two unjoined atoms come	Na	429	0.01 of the place's own atom width	contacts in crystals, the common list; 227 pm here	recalled	see w5
+b.Mg	breadth: half of how near two unjoined atoms come	Mg	327	0.01 of the place's own atom width	contacts in crystals, the common list; 173 pm here	recalled	see w5
+b.Si	breadth: half of how near two unjoined atoms come	Si	397	0.01 of the place's own atom width	contacts in crystals, the common list; 210 pm here	recalled	see w5
+b.P	breadth: half of how near two unjoined atoms come	P	340	0.01 of the place's own atom width	contacts in crystals, the common list; 180 pm here	recalled	see w5
+b.S	breadth: half of how near two unjoined atoms come	S	340	0.01 of the place's own atom width	contacts in crystals, the common list; 180 pm here	recalled	see w5
+b.Cl	breadth: half of how near two unjoined atoms come	Cl	331	0.01 of the place's own atom width	contacts in crystals, the common list; 175 pm here	recalled	see w5
+b.Ar	breadth: half of how near two unjoined atoms come	Ar	355	0.01 of the place's own atom width	contacts in crystals, the common list; 188 pm here	recalled	see w5
+b.K	breadth: half of how near two unjoined atoms come	K	520	0.01 of the place's own atom width	contacts in crystals, the common list; 275 pm here	recalled	see w5
+b.Se	breadth: half of how near two unjoined atoms come	Se	359	0.01 of the place's own atom width	contacts in crystals, the common list; 190 pm here	recalled	see w5
+b.Br	breadth: half of how near two unjoined atoms come	Br	350	0.01 of the place's own atom width	contacts in crystals, the common list; 185 pm here	recalled	see w5
+b.Kr	breadth: half of how near two unjoined atoms come	Kr	382	0.01 of the place's own atom width	contacts in crystals, the common list; 202 pm here	recalled	see w5
+b.I	breadth: half of how near two unjoined atoms come	I	374	0.01 of the place's own atom width	contacts in crystals, the common list; 198 pm here	recalled	see w5
+b.Xe	breadth: half of how near two unjoined atoms come	Xe	408	0.01 of the place's own atom width	contacts in crystals, the common list; 216 pm here	recalled	see w5
+b.else	breadth: half of how near two unjoined atoms come	every element without a line, but H, which has none	+151	0.01 of the place's own atom width	its reach and 80 pm more, as the lines above have it on the mean	ours	-
+w1	join	any two up to argon, but H and metals	4/3	of the two reaches together	two thirds of the way, in shares, from a join's length to the next atom but one	ours	1.1e15 of 6.6e26 C-C; 4e12 are past it
+w1m	join, with a metal	any two of which one is a metal, but H and the big ions	5/4	of the two reaches together	past a metal's near neighbours: one ring of them in copper and sodium, two in iron	ours	none
+w1h	join, with a heavy atom that is no metal	any two of which one comes after argon, no metal, and not H	6/5	of the two reaches together	iodine is joined at 267 to 292 pm, the next molecule begins at 350	ours, on recalled	none
+w2	join of a hydrogen	H and the one atom it is nearest to, in shares of the two reaches	2	of the two reaches together	a light nucleus spreads, so it needs room; one join for each H, and where it is as near to two the wall is between them	ours	own spread none; nearer the taker in under 1 tie in 1,000 (READ, 2610.19967, p. 23): under 2e24
+w2b	join of a hydrogen, a second one	H and an element that takes no tie (boron, a metal)	5/4	of the two reaches together	a hydrogen that bridges two borons	ours	none
+w3	tie of a big ion	Li Na K Rb Cs Fr Be Mg Ca Sr Ba Ra Sc Y La-Lu Ac-Cm, to N O F S Cl Se Br I	11/8	of the two reaches together	309 pm for Na-O; the dip after sodium's first ring of waters is at 312 (READ, physics/0006026, fig. 2)	ours, on READ	1e24: 1 or 2 in 10 of sodium and potassium within 10 pm
+w3b	join of big ions to each other	the same, where no N O F S Cl Se Br I is tied to either	5/4	of the two reaches together	bare metal; in a salt or in bone they aren't joined	ours	none
+w3c	join of a small ion to carbon	C Li Be Mg	5/4	of the two reaches together	magnesium or lithium on carbon; no other big ion is joined to anything that takes no tie	ours	none
+w4	tie of a hydrogen, how long	from H on N O F S Cl Se Br I to another of these, more than three joins off	+394	0.01 of the place's own atom width, bearer to taker, over the two reaches	340 pm for O-O: of all walls in length and angle the one with the fewest near it, in three simulated waters (315 to 345)	ours, on trial	1.3e26: 90 in 1,000 waters within 10 pm (trial)
+w4b	tie of a hydrogen, how straight	the same	2/3	least square of the cosine at the bearer, hydrogen to taker	35 degrees, found with w4 (32 to 41)	ours, on trial	2.4e26: 17 in 100 waters within 5 degrees (trial)
+w5	pressed	two atoms, neither H, not joined or tied, more than three joins apart	3/4	of the two breadths together	nearer than this they are told as pressed: nothing is refused, and nothing slips through unseen	ours	under 1e23: none in 18,000 simulated waters (trial); two carbons there cost 16 kT
+w6	beside	two pieces that both hold carbon, by their nearest two carbons	5/4	of the two breadths together	425 pm for C-C; oil and water have no tie between them, so who lies beside whom is told by this	ours	not worked; no ridge here, so many
+w7	sticks	any two joins or ties with no atom in common	0	distance	they never meet: links, knots, threads hang on it	ours	none: 109 pm between carbons there, far inside w1 and w5
+h1	hand, four arms	any element up to neon but metals, four joins; any but metals, joins and ties that make four	0	volume of the four ends	they never lie in one plane (second reader, 998)	ours	1.7e25: water, 19 in 1,000 of those with two taken (trial); carbon none
+h2	hand, three arms	Si P S Cl Ge As Se Br Sn Sb Te I	1/9	square of (volume of three arms over their lengths)	flat, right or left; sulphur needs some 100 kJ/mol to turn over	ours, on recalled	none
+h3	hand, nitrogen of three joins	N in a ring of three; N with none beside it but H, O of two joins, a halogen, carbon of four joins, nitrogen of three	1/9	square of (volume of three arms over their lengths)	a pyramid, ridge 7 kT and more; any other may be flat, and is not told	ours, on recalled	none to speak of: a body's are charged, and have four
+h3b	no hand, three arms	any other N; B C O F	-	-	flat, or flat as easily as not	ours	-
+h4	hand, metals and heavy atoms	every metal but the big ions, and Mg; any after neon that is no metal, four joins or more	1/9	square of (volume of three arms over their lengths)	each three of its arms of which no two are opposite: flat, right or left	ours	none: in blood's iron without its oxygen such threes stand at 0.9 and more
+h4b	no hand, five joins or more	B C	-	-	in cages of boron; a closed cage is told by h7	ours	-
+h5	opposite arms	the same atoms	1/2	square of the cosine, past a right angle	135 degrees, halfway from beside to opposite	ours	none
+h6	no hand, five arms or more with ties	big ions but Mg; water with three taken	-	-	no ridge: a water with five arms has 1.7 of its ten threes within a tenth of the wall (trial)	ours	-
+h7	hand of a closed shell	shells of flat atoms, 20 and up; of boron and carbon with five joins or more	0	the room they shut in, its faces gone round one way	which way the faces go round, seen from outside	ours	none
+t0	turn, rings that hold it	a join in a ring of up to five; in a ring of six whose first and fourth atoms are bridged by up to three atoms, the two joins that touch neither	1	lies	held with the arms over each other, or nearly; the pucker passes to and fro	ours	-
+t1	turn, ring of five with one atom that isn't carbon	the join across from that atom	2	lies, wall where the ring is flat there	sugar of DNA and RNA, proline: ridge 2 to 5 kcal/mol	ours, on recalled	1e23 (by a ridge of 3 to 8 kT)
+t2	turn, flat to flat or bent	C or B of three joins, N of two or three, with each other or with O S Se of two	2	lies, same side or other side, walls upright	the two sides of a stiff bond; in a ring of up to seven it isn't told, for there is one way only	ours	3.5e21, tyrosine's OH; peptides, esters, double bonds: 1e18
+t2b	turn, flat rings that crowd each other	the same, where both ends lie in rings of five or six flat atoms that hold all their double bonds themselves, and one atom beside the join bears more than H (or two do, where it is only N, O or F); or one end does, both atoms beside it bear more than H, N, O or F, and the other end has an arm that goes on (no OH, NH2 or lone O)	2	lies, left or right, walls where the rings lie flat to each other	they stand upright, ridge 10 kT and far more; upright there is no ridge, so the side goes	ours, on recalled	none
+t3	turn, bent to bent	O S Se of two joins with each other; flat ends with one straight atom between	2	lies, left or right, walls in the plane	sulphur bridges, ridge 8 kT and more; allene	ours	3.1e18
+t4	turn, flat N to four arms	N of two or three joins beside an atom of four	2 or 3	lies, walls where an arm that isn't H passes one that isn't	protein's first angle: walls at 0 and 120 degrees, all the plain folds on one side; glycine's has one lie only	ours	5e23 (1 in 100, recalled)
+t5	turn, protein's second angle	C that holds a lone O and an N, beside C with an N, an H and one arm more	2	lies, wall where that one arm more lies in the flat	walls at 60 and 240 degrees, between helix and sheet; glycine has no such arm and isn't told	ours	2e24 (4 in 100, recalled)
+t6	turn, flat carbon with like sides	a ring of five or six flat atoms, or two like arms; the other end has one arm that isn't H	2	lies, wall where that arm lies in the flat	side rings of proteins stand upright, ridge 3 kT; with none such or more than one it isn't told	ours	5.8e22
+t7	turn, flat carbon with unlike sides	one arm stiffer: lone O or S, then N of two, then C of three	3	lies, walls where the other arm passes an arm	beside a double bond an arm lies over it; ridge 3 kT	ours	1.7e24: 2 in 100
+t8	turn, every other join of atoms that aren't metals	four arms to four, or to O S Se of two	3	lies, walls where an arm passes an arm; at an ester's O only where neither is H	the order of all arms round the join, ridge 5 kT; rings of six and up too, so the two chairs are two things if they differ	ours	3.6e24: 8 in 1,000
+t9	turn, not told	at a metal; at a tie; at an O or S that bears only H beyond, but on a flat end; with a straight chain between but for t3; at CH3 it makes no odds	1	lies	no ridge, or told by h4	ours	-
+t10	screw of flat rings	along the outer rim of fused flat rings, where the rings turn by 180 degrees or more round three fused atoms or more; round two, if both ends bear more than H	2	lies, left or right, for each five (four) atoms in a row, wall where they lie flat	they can't lie flat, ridge 6 kT and far more	ours, on recalled	none
+k1	a small ring lets nothing through	rings whose joins, each at its longest, can't go round an atom at the wall of w5	360	degrees in all	of seven carbons or fewer (exact)	ours	-
+k2	a wide end	an end that branches, or has a ring	0.86		of the wall of w1, for each strand that has to go through at once, round which the ring goes at the wall of w5	arms may be laid side by side and taken one by one; if all of the ring's joins at their longest are too short even so, it is held	ours	-
+k3	inside a cage	a piece within a closed shell of small rings	1/2	of a full turn of the sky	inside or out	ours	-
+e1	electrons	each piece that hangs together by joins	1	whole number	a charged side group, a stray charge	ours	none, but where a hydrogen hops
+e2	unpaired electrons	each metal atom, if told	1	whole number	iron with four or with five	ours	none
+m1	a lasting magnet's way	each atom of a magnet, against each of its arms	1/36	square of the cosine	ahead, across or behind	ours	none in a grain

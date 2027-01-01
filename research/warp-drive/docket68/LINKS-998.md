@@ -5,15 +5,16 @@ source), recalled. *Trial*: my own runs, folder `work`. Not touched: S2, S3, S4,
 
 **The answer.** *Yes. There is such a code: one string for each thing, no string for two that its table tells apart,
 whole numbers only, and each thing comes back from it, links, knots and turns too, but for bending that breaks nothing.
-ENCODE then can stand with no premise at all, in the second reader's words and once its table is written.* The rule is
-short: two drawings are the same thing if one can be bent into the other while no join breaks and nothing passes through
-anything; a thing's string is the least of all its drawings'. The proof is short as well (Lean); that a program always
-finds the least one is in print. A body's README grows by some 7 in 1,000 (2.5 to 29, estimate): 1.4e28 and 2.5e28 don't
-move. What it costs: for a body nobody can work out *the* least string, only *a* string that gives it back.
+ENCODE then can stand with no premise at all, in the second reader's words; its table is written now (`TABLE-998.md`).*
+The rule is short: two drawings are the same thing if one can be bent into the other while no join breaks and nothing
+passes through anything; a thing's string is the least of all its drawings'. The proof is short as well (Lean); that a
+program always finds the least one is in print. A body's README grows by some 7 in 1,000 (2.5 to 29, estimate): 1.4e28
+and 2.5e28 don't move. What it costs: for a body nobody can work out *the* least string, only *a* string that gives it
+back.
 ## 1. What the rows may say
 | row | what it may say now, exact words | on which premises | stands? | if the sum had come out badly |
 |---|---|---|---|---|
-| ENCODE | «the read: how a geometric object becomes binary information, in one fixed exact encoding that reads the same at every point of the 26-lattice. Told as atoms, each at its place and joined as the encoding's own table says, every object within that table's limits has one string, and unlike objects have unlike strings. The string states which element each atom is, which is joined to which, which hand each molecule has, which side is which at each stiff bond, and how its rings and chains are linked, knotted and turned. It comes back exactly, but for bending within those limits, which breaks no join and passes none through another» | none, in the second reader's words. The table (what counts as joined, how wide, how long) is a definition, still to be written | stands | «One fixed code writes any list of atoms, which element each is, which is joined to which, which hand and which side, as one string, the same in whatever order they are told; it comes back exactly, and unlike lists get unlike strings.» |
+| ENCODE | «the read: how a geometric object becomes binary information, in one fixed exact encoding that reads the same at every point of the 26-lattice. Told as atoms, each at its place and joined as the encoding's own table says, every object within that table's limits has one string, and unlike objects have unlike strings. The string states which element each atom is, which is joined to which, which hand each molecule has, which side is which at each stiff bond, and how its rings and chains are linked, knotted and turned. It comes back exactly, but for bending within those limits, which breaks no join and passes none through another» | none, in the second reader's words. The table (what counts as joined, how wide, how long) is a definition, written since: `TABLE-998.md` | stands | «One fixed code writes any list of atoms, which element each is, which is joined to which, which hand and which side, as one string, the same in whatever order they are told; it comes back exactly, and unlike lists get unlike strings.» |
 | R3 | «exactness at the instant over the mass window: each bond has a window of masses, ours in it, where its list of levels is the same list; a state with our exact mean and spread can be made there at one instant, for an energy that, for a small difference, goes as its square; and the string of ENCODE names no mass, so it is the same string all over the window» | none, in the second reader's words; the law of quanta, measured for atoms (971) | stands | the same without its last clause |
 - *"A thing is its list" (L190) is said by neither.* Whether a real body is no more than its string stays R1's, a
   name.

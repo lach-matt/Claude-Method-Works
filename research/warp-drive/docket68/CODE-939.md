@@ -19,7 +19,8 @@ places: sent along, it costs next to nothing.*
    in space from the joins alone came out tangled (trial). *A shorter code has to come from there.*
 3. **Water's own hands were never paid for.** Once ties count as joins, row ENCODE's "which hand" (828) asks on which
    side of a water each taken hydrogen lies: 1.4 bits a water, 2e27 in a body. The record had 5 in 100 of N at most
-   (`CHECK-CHAINS-826.md`, 6); it is 8 in 100. *Without them the new count is 1.2e28.*
+   (`CHECK-CHAINS-826.md`, 6); it is 8 in 100. *Without them the new count is 1.2e28; told only where a ridge parts the
+   two sides, and with the tie's wall where fewest stand near it, 1.4e28 as before (998: `TABLE-998.md`).*
 4. **One piece can have more than one code:** where the walk starts, and which of two new waters goes first (0.17 bits a
    water wasted, trial). Each gives back the same piece (exact). 136 (5) wants one: a rule for the start is still owed
    *(998: the least string; for a body nobody can work it out)*.
@@ -46,11 +47,11 @@ places: sent along, it costs next to nothing.*
   tied to it and how many are new. The odds stand in a table of 688 small whole numbers.
 - **Chemistry sets what is cheap, never what is possible** (exact), *so 146 holds.* What isn't in the book is spelled
   atom by atom, a tie between any two atoms is taken. Forty mixtures with ties thrown down at random came back whole
-  (c03), and 1,000 waters (c08). *Not written yet, and `encode_labels.py` has them:* the hand at an atom of three joins
-  or of five, and the twist across a straight stiff chain. A side at a tie the walk can't name is refused aloud. *Nor,
-  by the second reader: a cut at a sugar chain's join; a sorting that passes over like orders *(written since, 998:
-  `links_998.py`, s04)* (cholesterol has 3.2e7, an hour); a metal on a water whose side isn't told, which ends in an
-  error (Q2).*
+  (c03), and 1,000 waters (c08). *Not written yet, and `encode_labels.py` has them:* (written since, 998:
+  `table_998.py`) the hand at an atom of three joins or of five, and the twist across a straight stiff chain. A side at
+  a tie the walk can't name is refused aloud. *Nor, by the second reader: a cut at a sugar chain's join; a sorting that
+  passes over like orders *(written since, 998: `links_998.py`, s04)* (cholesterol has 3.2e7, an hour); a metal on a
+  water whose side isn't told, which ends in an error (Q2).*
 - **The book:** 84 units and 7 whole molecules, the shares of protein's units (recalled), odds, the table for water: **31
   thousand bits.** A body's own, every gene and protein once, some 1.5e10 (estimate). *Both are nothing beside N: send it
   in the README, then no two positions need one chemistry.* No piece needs it to come back (c02).

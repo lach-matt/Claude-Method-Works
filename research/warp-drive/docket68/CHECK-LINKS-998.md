@@ -5,8 +5,8 @@
 **The verdict.** *The mathematics holds, and holds more widely than the page says: for anything made of finitely many
 parts with strict walls there is one string for whatever the walls tell apart (exact,* [L] `one_code`*). It needs no
 premise. The words claim more than that, in four places; with them mended ENCODE can stand. As a law for every table it
-stands today. As "one fixed encoding" it waits for the table, which nobody has written down.* R3 stands without its
-"exactness" and without its last "so". The count stands: 7 in 1,000.
+stands today. As "one fixed encoding" it waits for the table, which nobody has written down.* *[Written since:
+`TABLE-998.md`.]* R3 stands without its "exactness" and without its last "so". The count stands: 7 in 1,000.
 ## What falls or changes, strongest first
 1. **"Unlike objects have unlike strings" is false by the page's own section 2.** A written disk and a wiped one are
    unlike and get one string. So are a thin rubber glove for the left hand and one for the right: turned inside out, the
