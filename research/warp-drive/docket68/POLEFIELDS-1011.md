@@ -25,7 +25,8 @@ moves:* TURNED isn't a smaller premise than ENDS but a larger one, from which EN
 3. **It can't be added beside the known forces** (exact for the known kinds alone, [L]). All six quark hands that feel
    the weak force have a charge of 1/6, and a turning apart from colour and the weak force would need nought there. So
    new carriers turn quarks into other things. Rare decays put those that turn them into leptons over 38 TeV at the
-   kindest mixing (READ, 1210.3697, p. 6), 2,100 without (p. 7).
+   kindest mixing (READ, 1210.3697, p. 6), 2,100 without (p. 7). *[1015: on limits of 2009; by later ones 86 to 90
+   (READ, 1801.02895, p. 7; 2210.00347, p. 7), and 4.3 with new matter (READ, 2512.11113, p. 17).]*
 4. **The rows don't need it.** The hold asks for lines, not for ends (1005).
 5. **It doesn't add up with ends in our own sheet.** If a locked bulk holds our light, light fades in strong fields (TIE
    fails). And for more than four directions nobody has shown that it locks (READ, hep-ph/0404058, p. 3).
@@ -91,10 +92,11 @@ moves:* TURNED isn't a smaller premise than ENDS but a larger one, from which EN
 | no charged carrier grows: 683; 5.3 TeV | the same bound | – | none |
 | light plain to b near 1 | **yes:** carriers take off under 2 in 1,000 (p10); the pointer's lump over 1.2 in 100 of their weight (p11) | **no** | yes |
 - **What must then be seen.** Carriers that turn right-handed things: at the largest ℓ somewhere past today's searches,
-  5.0 TeV (READ, 2112.03949, abstract; for a strength 1.7 times ours), at the example far out of reach. Quarks that turn
-  to leptons, very rarely. Light's strength rises with energy; past them it falls (p19). The neutrino's other hand, in
-  4-2-2 and not in the set of five (exact, p06, [L]): 884's thread. Perhaps things with half an electron's charge (READ,
-  2503.18321, p. 1). *Not:* light that fades. *By today's floors* such an end weighs over some 380 TeV (estimate).
+  5.0 TeV (READ, 2112.03949, abstract; for a strength 1.7 times ours; *1015: 6.4,* READ, 2304.09553, p. 24), at the
+  example far out of reach. Quarks that turn to leptons, very rarely. Light's strength rises with energy; past them it
+  falls (p19). The neutrino's other hand, in 4-2-2 and not in the set of five (exact, p06, [L]): 884's thread. Perhaps
+  things with half an electron's charge (READ, 2503.18321, p. 1). *Not:* light that fades. *By today's floors* such an
+  end weighs over some 380 TeV (estimate; *1015: in 4-2-2 with one pointer over 4,900*).
 - *The set of five* asks for carriers over 1e12 TeV, or protons fall apart (recalled). It meets the needs, unseen.
 ## 4. What it gives the theorem
 - **Smaller, or only another? Larger** ([L] `turned_gives_all`, `ends_say_less`). TURNED gives ENDS and more. ENDS

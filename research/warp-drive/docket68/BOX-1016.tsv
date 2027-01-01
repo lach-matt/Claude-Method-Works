@@ -1,0 +1,50 @@
+claim	value	how sure	from	check
+An oven runs at; its power; leak allowed at 5 cm	2.45 GHz; 600 to 1200 W; 50 W/m2	READ 2609.17934 p. 2	a journal paper of 2024	b01 b02
+An oven of 2.45 GHz and 800 W	-	READ 1310.3281 abstract	used to heat a film	b02
+Oven boxes, width, height, depth	306-398, 210-251, 308-470 mm	READ 2612.44696 section 2.3	ranges of bought ovens	b02
+Wave of the oven; energy of one grain	0.1224 m; 1.013e-05 eV	exact	c/f; hf	b01
+Guide 86.36 x 43.18 mm: cut-off; wave along it; pace over light's	1.736e+09 Hz; 0.1734 m; 0.7058	exact; the guide's size recalled	b01's rule	b01
+Rest weight of light in that guide	7.178e-06 eV; 1.28e-41 kg	exact	h fc/c2	b01; Lean weight_from_swings
+Hidden width read off on the free way	86.36 mm	exact	c/2fc from swings and wave	b01 b03
+Standing patterns in the middle box under 2.45 GHz; from 2.40 to 2.50	139; 17	computed; smooth count 136.9	counted	b02
+Field at 800 W in the guide; in the box	2.14e+04 V/m; 4312 V/m	computed; estimate (swings hold 100/2pi rounds, assumed)	power passing	b02
+Steel: depth for one e-fold; folds in half a millimetre	8.628e-06 m; 57.95	computed; resistance recalled	b02's rule	b02
+Steel-like walls leave no weightless light, whatever the room; turned walls just one, even across	0; 1	exact	a sum of squares	b05
+Our light's weight, in the laboratory: two microwave boxes	under 1.6e-15 eV	READ 2510.02427 eq. 13	95 in 100	b05
+Our light's weight, by the sun's wind	under 1e-18 eV	READ 0809.1003 table I	-	b05
+How far apart steel-like walls would have to stand	3.875e+08 m; 4.144 times Earth to Sun	computed	pi hbar c/weight	b05
+Drums of unlike shape with one list	-	READ math/9207215 abstract	proved 1992	-
+The same in microwave boxes	-	READ nlin/0303052 abstract	shown by proof and in microwave resonators	-
+Unlike networks of microwave cable that answer alike from outside	-	READ 1207.6221 abstract	the same within the errors	-
+Two drums, struck at one special place, sound alike in every tone's strength, too	-	READ 1005.1839 p. 1, 5	walls of the steel kind; none known for turned walls	-
+One hidden way: list with strengths fixes the shape	-	READ math/9910089 Thm 1.1, 1.2, eq. 1.6; 1409.0139 section 7; own run exact in fractions	Borg, Marchenko, Krein	b06
+Two rolled-up shapes of four ways: one list, one strength at every place	441 waves up to weight2 60 in each	exact	mod 12, any four sizes	b07; Lean same_list
+They are unlike: waves of weight2 4 and 8 that join to 8	0; 4 ways	exact	sizes 1 7 13 19	b07; Lean same_waves_join_unlike
+The pair in print; none in 1, 2, 3 ways, from 4 on there are	-	READ 2110.09457 Thm 4.2, 5.2	Conway and Sloane 1992; Schiemann 1990 to 1994	-
+List with joinings fixes any closed smooth shape	-	exact; READ 2406.12868 Thm 1 (a preprint)	own short proof	b08; Lean corner_from_three_weights
+List with field and slope on a small skin round one's place fixes any closed shape	-	READ 0709.2171 Thm 1.1	-	-
+The list alone tells how many ways and how much room	-	READ 2406.18369 abstract	Weyl 1912	b04
+Free numbers at order n beside a place, in four hidden ways	(n+1)^2: 1, 4, 9, 16; field and slope give the first two	exact	-	b09; Lean free_numbers_in_four_ways
+An error carried 5 cm inward, for details of 3 cm; 1 cm	x 2.565e+04; x 3.964e+13	computed	e^(depth x clinging)	b10
+A light that is felt with strength w at weight m is a hidden light with mixing squared w	w = mixing^2	exact to first order; towers in print: READ 1408.0019 abstract	two lights, one heavy	b12
+Light's loose waves, 0.1 to 11 ueV, as felt here; in the field on the mean across	under 2.89e-16; 1.7e-08	READ 2510.02427 fig. 1 (read off by eye), turned into strengths	microwave boxes, Coulomb's law	b12
+The same at 5.7 ueV; at 10.8 ueV	under 7.879e-20; 1.681e-17	READ 2510.02427 eq. 12, 13; 1310.8098 abstract	-	b12
+The same at 1 meV; 5.1 meV; 1 eV; the worst spot from 0.1 ueV to 3 eV (at 11 ueV)	under 1.6e-17; 6.122e-19; 1.6e-23; 1.322e-13	READ 1305.2920 abstract	the Sun's warmth	b12
+The same from 0.02 to 10.2 GeV	under 1e-06	READ 1406.2980 abstract	mixing 1e-4 to 1e-3	b12
+A heavy carrier tied as the known one	over 5.9 TeV	READ 2612.24851 abstract	95 in 100, December 2026	b18
+Light's own heavy wave at 5.9 TeV	under 0.3269 of light's strength	estimate	pairs come 3.059 times oftener at full strength	b18
+Light's room on each side, if even across	under 1.051e-19 m	computed	pi hbar c/5.9 TeV	b13
+How far a heavy wave reaches from a charge	under 3.345e-20 m	computed	-	b13
+1/strength of light	137.035999177(21)	READ 2409.03787 table	-	b15
+Light's room over its bulk strength squared	10.9, to 1.532e-10	computed	1/(4 pi alpha)	b15
+G	6.67430(15)e-11	READ 2409.03787 table	-	b15
+Room of gravity's wave over l8^6	3.828e+69 /m2, to 2.247e-05	computed	1/l_P2, law of PLANCK-996	b15
+Gravity's loose waves at 5.1 meV; at 2.0 meV, as felt here	under 0.75; 0.05646 of gravity	READ 2002.11761 abstract; record (GRAVITY-853)	3/4 of the extra pull	b14
+Microwave boxes: hidden light; field that touches light in a magnet	mixing under 4.1e-9 at 10.8 ueV; tie under 4.5e-8 /GeV at 7.2 ueV	READ 1310.8098 abstract	two boxes, 2.95661 and 1.73999 GHz	b12 b16
+Gravity's tie to light in a magnet; how far short the boxes are	8.212e-19 /GeV; 5.479e+10 times	estimate	-	b16
+A hidden light without weight isn't to be seen so	-	READ 1311.6415 abstract	-	-
+Many hidden lights at once	-	READ 2606.26240 abstract	worked by chance draws only	-
+Three strengths and the set of five, no partners between	miss by -10.56	computed, one loop; strengths recalled	in 1/strength	b17
+4-2-2 at 5.3 TeV: right-hand force over left; both alike at	0.6089; 5.081e+13 GeV	computed, one loop	-	b17
+The weak carrier's weight from three low values	77.53; 80.25 GeV	computed, light's strength at low; at high energy	measured 80.4, recalled	b17
+Beside a charge: share by which the field in eight differs at our place, 1e-19 m off; 1e-18 m off; 5e-18 m off	0.3045; 5.648e-17 to 1.59e-06; 2.883e-24. At the worst depth of a fading hold 1e-18; 1e-15 m off: 0.002481; 2.481e-09	computed	second reader; even room 1.6e-19 m, or a fading hold of 1.9 TeV	b19

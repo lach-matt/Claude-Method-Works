@@ -81,10 +81,10 @@ best by clocks, not by a ruler.
 - **(i) Four makers: yes.** The heavy field makes our plane (660), so the walls need three more. *Not "a charge each":*
   nobody has seen a sheet's charge.
 - **(ii) A further law for light: yes; "it leaks" is said by gravity and print, not by charge:** 675 holds it. By
-  gravity alone the electric pull would drift by 5; 9 in 100 for each factor 2.7 at a metre (q10); it doesn't
-  (recalled). *New:* down one way light's sum *is* that way's length, **so an endless depth can't hold light, and one of
-  82; 73 ℓ hardly: 959 itself asks for the further law.** *A neighbour's own light* takes a law that knows all three
-  walls (q14); we have none.
+  gravity alone the electric pull would drift by 5; 9 in 100 for each factor 2.7 at a metre (q10); it doesn't (READ,
+  1203.5425, p. 57: an atom and a capacitor agree to 8e-8). *New:* down one way light's sum *is* that way's length, **so
+  an endless depth can't hold light, and one of 82; 73 ℓ hardly: 959 itself asks for the further law.** *A neighbour's
+  own light* takes a law that knows all three walls (q14); we have none.
 - **(iii) Endless inward, not outward: yes,** in 965's words. *Not outward:* our gravity reaches far, and all of it is
   the bulk's (785). *Inward:* for us a way could end only where the bend has no limit (A, D; 638 has no such spot).
   `CHECK-SHAPE-959.md`, seated meanwhile, says the same by a third hand.

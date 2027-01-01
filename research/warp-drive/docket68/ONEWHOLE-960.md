@@ -48,10 +48,11 @@ Of the crossing M says "never in between" (21), of the running out nothing like 
 | 724; 832 | "a superposition of its state in one of two positions"; "an instant for/at the sign flip" | the way across; the flip | M's. *"As one" was put in at 724 ("exact, once it is assumed … That is M's 163 and 432"); "the whole flips at one stroke, when it is let go": the board's* |
 | 788; 145 | "must complete the journey intact"; "one true complete reconstruction" | the journey; the end | **M's: this is what the trip asks.** *At 949 the board asked it of 163* |
 ## 2. Stage by stage: does known law demand it, allow it, forbid it?
-- **Law 1, the hold.** *E within r is one hole, and no hole parts in two:* in halves it would lose 0.29 of its surface,
-  in any split some *(Q2)*, and that can't shrink (Einstein's law; recalled). By count: at its one energy (133) a README
-  fits in one hole and in no two (exact on the room; Lean `one_hole_and_no_two`; READ, `SHARING-833.md`, 4). *(Q2)
-  However near the two lie, at a moment of rest, and in seven directions as in three (READ, its abstract, 0705.1128).*
+- **Law 1, the hold.** *E within r is one hole, and no round hole parts in two (1020: a long one may):* in halves it
+  would lose 0.29 of its surface, in any split some *(Q2)*, and that can't shrink (Einstein's law; recalled). By count:
+  at its one energy (133) a README fits in one hole and in no two (exact on the room; Lean `one_hole_and_no_two`; READ,
+  `SHARING-833.md`, 4). *(Q2) However near the two lie, at a moment of rest, and in seven directions as in three (READ,
+  its abstract, 0705.1128).*
 - **Law 2, the count.** *A one-to-one law brings N bits out into something with room for fewer only at odds of that room
   over all: a piece that takes x bits of room along goes, into any one given state of its own (Q2), at one in 2^x at the
   most* (exact, on the mean over READMEs; Lean `few_land`). *(Q2) So it forbids all N in one piece, and in ever so many

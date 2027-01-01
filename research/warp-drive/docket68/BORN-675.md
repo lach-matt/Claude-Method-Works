@@ -69,8 +69,9 @@ angle. That is the one wave the heavy field's own energy already has (659). Then
 *[Item 754 (`MAGNET-754.md`): this magnetism can't be what gives matter its half spin. By electric charge the pattern
 comes out wrong for neutrinos, the up quark and the W.]*
 - light is full strength in the middle of our plane, and gone where the heavy field has settled;
-- light on our plane is ordinary light, with one speed and one unit of charge for everything. The same works in the 8D
-  bulk, so one field can keep light in all four outside directions;
+- light on our plane is ordinary light, with one speed and one unit of charge for everything *[1016: and off the magnet
+  itself its field is alike at every depth, for every way of fading, while no line ends out there]*. The same works in
+  the 8D bulk, so one field can keep light in all four outside directions;
 - matter with electric charge is held as well, in every outside direction, since its field can't leave our plane (READ,
   Dvali and Shifman, hep-th/9612128). At 639 I had nothing that did that. Neutrinos have no charge, so they aren't;
 - the profile adds no new number. It is as thick as our plane (READ for the method: Ohta and Sakai, 1004.4078).

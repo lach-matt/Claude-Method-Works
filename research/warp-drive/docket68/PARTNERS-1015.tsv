@@ -1,0 +1,74 @@
+kind	name	what it says or foretells	number	how sure	source (arXiv id, page) or check
+set	three turnings alone	two partners of charge one; light and nothing else far-reaching	3 turnings, 2 partners; ends of 2 steps	exact; out since 1973, for the weak force has a neutral carrier (recalled)	p01 p03; 1204.3077 p. 2 (record)
+set	left-right with a circle	a right-hand W and a second Z; electric charge is mixed of a right-hand turning and a circle	15 turnings, 3 partners; no end forced	exact (1011)	2304.09553 p. 24
+set	4-2-2	X turns quarks into leptons (charge 2/3, six), R turns right-handed things (charge 1, two), one neutral Z	21, 9; ends of 2 steps	exact	p01 to p03; 2512.11113 p. 3
+set	five parts	partners of charge 4/3 and 1/3 turn quarks into leptons and into opposite quarks	24, 12; ends of 1 step	exact	p01 to p03; 2612.19036 p. 2
+set	ten parts	holds the five and 4-2-2	45, 33; ends of 1 step, and lighter ones of 2 if it stops at 4-2-2	exact	p01 to p03
+set	three sets of three	no partner turns quarks into leptons; new matter needed	24, 12 (six with charge 1, six with none); 3 steps	exact; READ	p01 to p03; 2201.11609 p. 3, 25
+set	twelve-2-2	4-2-2 with colour, leptons and the three families in one array	149, 137; 2 steps	exact	p01 p03; 2202.05275 p. 1; 2605.30413 p. 1
+set	4-six-six	4-2-2 with the weak force and the three families in one array	57, 45; 2 steps	exact	p01 p03; 2201.07245 abstract; 2612.19036 p. 1, 2
+set	E6	holds the ten and three sets of three; new matter needed	78, 66; 1 step	READ	2201.11609 p. 25
+set	weak force in a three with leptons	mixing of 1/4 at its weight; quarks don't fit	3.7 (one loop), 3.8 (two); print 3.75 TeV	computed; READ	p11; hep-ph/0201148 p. 2
+set	the whole list, no circle, one family and the other hand	"the only gauge symmetries correspond to the well-known algebras su(5), so(10), and su(4)+su(2)+su(2)"	3; without the other hand 1	READ	2104.14555 p. 1
+set	the whole list, three families	"all of them can be regarded as variations on the themes already described"	340; 24 largest, 5 smallest; no circle anywhere, no spoiled sums, the known hands alone	READ (a count run on a computer)	2104.14555 p. 1, 2
+set	a circle left	"electromagnetic monopoles are not present"	-	READ, as 1011's theorem has it	2605.30413 p. 7
+proton	which set does what to it	five and ten: falls by the partners; 4-2-2: not by them; 4-six-six: by tunnelling (weights over 3.1 TeV in the one example); twelve-2-2: can be kept by the set's own law	-	READ	2612.19036 p. 1, 2, 6
+proton	4-2-2's own law counts by fours	a proton (3) and an opposite electron (-1) are alike by fours, unlike by twelves	-	exact, Lean	p21; Partners1015.lean
+proton	the count's light	lets it through: matter less leptons is the same before and after	-	exact, Lean	p21
+proton	to an opposite electron and a pion	over 2.4e34 years	carriers over 4.8e12 TeV	READ; computed by print's rule	2010.16098 abstract; hep-ph/0601023 p. 22; p07
+proton	to a charged lepton and a thing unseen	over 1.72e33 years (electron), 0.61e33 (muon)	-	READ (August 2026)	2608.30361 abstract
+proton	three nucleons together	over some 1e26 years	-	READ	2605.30413 p. 14
+limit	second Z as strong as the first	over 5.9 TeV; of the kind in E6 5.1	283 fb^-1 at 13.6 TeV	READ (December 2026)	2612.24851 abstract, p. 19
+limit	the same, other machine	over 5.5; 5.1; 4.8 TeV	165 fb^-1 at 13.6 TeV	READ (July 2026)	2607.28334 abstract
+limit	quark-lepton carrier, made in pairs	over 2.53 TeV	-	READ (December 2026)	2612.17320 abstract
+limit	R as strong as the W, its neutrino under 1 TeV	over 6.4 TeV (neutrino 0.05 to 1 TeV)	139 fb^-1 at 13 TeV	READ	2304.09553 p. 5, 20, 24
+limit	the same at the strength 4-2-2 foretells	over some 6.0 TeV	0.63 of the left hand's	estimate	p18
+limit	R by kaons and B mesons	over about 3; some 8 TeV	-	READ	2304.09553 p. 2; 2306.12104 p. 2
+limit	X, three families, any mixing, K and B decays alone	over 86 TeV	limits of 2017; a field without spin can lower it	READ; own sum 86	1801.02895 p. 7; 2210.00347 p. 2, 7; check k04
+limit	the same with muons in gold counted	over 90 TeV	the 86's own place gives 1,500 times gold's limit	READ; own sum 89	2210.00347 p. 7, 8; check k05
+limit	X over 38 TeV (1011's)	right for its choice of mixing and the limits of 2009; "forgot" one charge way, but that way is nought there	101 with the limits of 2017	READ; exact and computed	1210.3697 p. 6, 7; 1801.02895 p. 7; 2210.00347 p. 2; check k01 to k03, k15
+limit	X, no mixing	over some 2,000 TeV; 2,450 in the newest sum	kaon to muon and electron under 4.7e-12	READ; computed	2210.00347 p. 1; 2610.33152 p. 8; p17
+limit	X with new matter	over 4.3 TeV, by its Z over 5.6; R over 1.8	flavour alone 1.1	READ	2512.11113 p. 17, 59
+limit	three sets of three	breaking weight over 16 TeV, end over 160	-	READ	2201.11609 p. 3, 25
+limit	magnetic ends at the collider	over 2.1 to 3.7 TeV (spin 1/2, one and two steps); 2.2 to 4.1 (spin 1)	-	READ	2311.06509 p. 4
+limit	magnetic ends from the sky	under 2e-16 a cm^2, second and steradian, over 1e10 TeV; 8e-16 over 1e5 TeV	2,713 days	READ	2512.20294 p. 2
+tie	X over R; Z	g4 over g_R; Z^2 = R^2 + 3/2 X^2 (one pointer), 2 R^2 + 3 X^2 (a doubled one)	print's 4.3, 1.8, 5.6 come out as 4.3, 1.7, 5.5	exact; computed	p04 p09; 2512.11113 p. 16, 17
+tie	right hand's strength in 4-2-2 at a low weight	0.61 to 0.63 of the left hand's (4 to 40 TeV); 0.69 to 0.71 at 4,600 to 15,000 TeV	-	computed	p09
+floor	4-2-2, known matter, one pointer	R over 41, X over 90, Z over 118 TeV; end over 4,900 to 8,800	a second pointer lifts X alone: R over 6.0	computed; estimate	p10 p19 p22
+need	README's lines (1011)	no charged carrier under 683; 5.34 TeV; no end of two steps under 70,000; 570	-	record	CHECK-POLEFIELDS-1011.md
+need	met by measurement alone	6.4 TeV: for ell over 7.4 um; 4-2-2 with one pointer: over 0.18 um; its end: over 0.14 um; with a second pointer: over 8.4 um	-	estimate	p10 p19 p22
+ceiling	the bulk's own scale; no wall is proved	1.2e7; 4.8e5 TeV	five directions; a point-like quantum over 3.7e7; 1.5e6 TeV would lie inside its own horizon	computed; deduced; READ ("trans-Planckian propagating quantum degrees of freedom cannot exist")	p16; check k10; 1005.3497 abstract
+ceiling	set of five or ten against it	4e5; 1e7 times over; fits for ell under 1e-26 m	or the proton is kept by distance, or by a cancelling in hidden ways	estimate; READ	p16; hep-ph/9806292 p. 1
+way out	quarks and leptons apart in the sheet	5.9; 6.6 widths against the bulk's scale, 7.8; 8.6 against partners as light as the sheet's inside	rule READ	estimate	p16; hep-ph/9903417 p. 13
+foretold	the W, in the 1970s	60 to 80 GeV; found 81(5), 80(+10 -6) in 1983	-	READ	2307.02921 p. 1, 3
+foretold	the W, with today's mixing	77.5 GeV with far light's strength, 80.2 with its strength there; 80,353(6) against 80,360.2(99) MeV	0.6 of the error	computed; READ	p12; 2412.13872 p. 3, 10
+foretold	the W, 1987	80.2(1.1) GeV from neutrino scattering	-	READ	1210.5296 p. 15
+foretold	five parts, plain	mixing 0.208 for 0.231; 7e11 TeV; proton 1e31 years	three strengths	computed: fails	p07
+foretold	4-2-2, left and right alike	5.1e10 TeV (one loop), 4.4e10 (two); print 5e10, 4e8 to 1e15 with free thresholds	three strengths	computed; READ	p08; 2504.01893 p. 4
+foretold	ten with a stop at 4-2-2, right unlike left	stop at 5.6e8 TeV, all one at 1.1e13, proton 9e35 years	three strengths	computed, one loop	p13
+foretold	ten, right like left	5.1e10; 1.6e12 TeV, proton 3e32 years	three strengths	computed: fails	p13
+fitted	the bare ratios: bottom to tau, strange to muon, down to electron	520, 720, 297,000 TeV	no one place	READ	2610.33152 p. 2, 3
+fitted	the same pattern if colour has copies in our sheet's inside	30 to 110 TeV at the largest ell, 1,300 to 3,300 at the example	the kaon asks for 2,450	estimate	check k09; rule READ hep-ph/9806292
+fitted	X out of what quarks and leptons weigh, by a picked pattern	4,600 (+1,200 -900) or 15,000 (+7,000 -5,000) TeV; 500 to 700 if the electron is left out	three ratios of weights	READ (October 2026)	2610.33152 p. 1, 7, 8, 9
+foretold	R and Z with it	2,500 and 8,400; 6,100 and 20,200 TeV	-	computed	p10
+foretold	muon to electron in aluminium	6.3e-16; 5.5e-18 of captures	2.8e-17 at 1e4 TeV	READ; computed	2610.33152 p. 8; p17
+foretold	kaon to muon and electron	3.8e-13; 3.4e-15 (limit 4.7e-12)	-	READ; computed	2610.33152 p. 8; p17
+foretold	left-right from the Higgs's own pull	1e6 to 1e10 TeV	-	READ	2007.12711 abstract
+meeting	plain	pairs meet at 1e10, 2.4e11, 1e14 TeV	no	computed, two roads	p06
+meeting	in our sheet's inside	12, 14, 17 times over its start (one way), 2.2, 2.2, 2.4 (four)	no: slopes' ratio 0.53 for 0.717, as plain	computed; rule READ	p14 p15; hep-ph/9806292 p. 15
+meeting	4-2-2 with left and right alike, in the sheet's inside	11 to 64 TeV at the largest ell, 1,030 to 5,230 at the smallest; under 90 for ell over 0.16 to 5.4 um	-	estimate	p14
+built	light locked outside the sheet	set of five in, known forces on the sheet; asks that the bulk locks; order of weights: partners over lock over one by the sheet's thickness	one way	READ	0705.1584 p. 2, 6
+built	E6 and ten parts on a sheet	five with circles, or left-right with a circle, stays	one way	READ	0710.3432 p. 1; 0908.4122 p. 1
+built	two crossed walls	a set of seven parts; the known forces stay on the crossing; each wall has a second field that bears the set's charges	two ways, no gravity	READ	1310.4097 p. 1, 3, 4
+built	strength that fades with the field (675's way)	one field of 24 parts makes five walls, picks light out and holds it	one way	READ	2604.22311 p. 1, 9; 1703.00351 p. 1, 2
+built	five parts in eight directions	"it is necessary to formulate the model in 8d"	four closed ways	READ	1007.2310 p. 1, 3
+built	light-like fields of eight directions on a closed surface of four	"eight-dimensional gauge theories"; ends are there	four closed ways, in ten	READ	0802.3391 p. 7; 0808.2223 p. 6, 16
+built	4-2-2 with more weak pairs, in five	a rim takes the kaon's decay away; 1 to 5 TeV	one closed way	READ	hep-ph/0210149 p. 1
+built	4-2-2 on crossed planes	"all the three-family" ones of that sort, 33 kinds	six closed ways	READ	2212.05875 abstract
+built	four crossed endless sheets	not found in some 30 searches aimed at it	-	not found	-
+next	Mu2e, first run, late 2027, one month	2.5e-14: X of 1,830 TeV; then a long stop	under the kaon's 2,450	READ; computed	2612.04125 p. 5, 9; p17
+next	Mu2e, all of it	8.4e-17: X of 7,600 TeV	an older plan for the first run: 6.2e-16, X of 4,600, to be sure of one 1.2e-15, 3,900	READ; computed	2612.04125 p. 3; 2210.11380 p. 3; p17; check k11
+danger	4-2-2's pointer and the proton	X over several 1,000 TeV with gravity's weight; 6e11; 2e13 with the bulk's	strength one	READ; estimate	2610.33152 p. 4; check k16
+next	today's collider, all its data	Z 6.6, R 6.7 TeV	-	READ	2512.11113 p. 4; 2606.03809 abstract
+next	a collider of 100 TeV	R to 37, Z to some 40 TeV	proposed	READ	2306.12104 abstract; 2512.11113 p. 4
+next	Hyper-Kamiokande and DUNE	the proton's life, some ten times further	being built	READ; recalled	2405.15845 p. 1

@@ -55,12 +55,13 @@ way. By 979 both fit in one sentence (7). Nobody can derive it; those inside can
   at a distance b by a power, on a flat way 2.4 in 1000 at b = a/5* (p14; READ, math/9910089, p. 1), so in practice
   little more than the first number, ℓ, can be had.
 - **What they can't settle that way.** Whether it is a way in or a **crowd** of light things that only gravity feels;
-  how many ways there are; how our two sides differ, for only the sum is heard. Each such world with one wide way has
-  one like-sided twin with one way and the same list (exact, p12, p13; Lean `sides_hidden`); with two or more and a
-  sharp place there is none, for the sum has no end (Krein's condition, 1409.0139, p. 22). *Two marks help.* If nothing
-  weighs below nought the twin fails for two wide ways or more, and for sides bent evenly but unlike, k₁ and k₂: it
-  would bend the wrong way beside us, by 5/8 (k₁ − k₂)² (p13, p14). And for one to four flat ways loose waves count 4/3,
-  3/2, 8/5, 5/3 for bodies where they count 1 for light (p16).
+  how many ways there are; how our two sides differ, for only the sum is heard. *[1016: in four ways not even strengths
+  at every place tell the shape; how waves join does, for closed shapes.]* Each such world with one wide way has one
+  like-sided twin with one way and the same list (exact, p12, p13; Lean `sides_hidden`); with two or more and a sharp
+  place there is none, for the sum has no end (Krein's condition, 1409.0139, p. 22). *Two marks help.* If nothing weighs
+  below nought the twin fails for two wide ways or more, and for sides bent evenly but unlike, k₁ and k₂: it would bend
+  the wrong way beside us, by 5/8 (k₁ − k₂)² (p13, p14). And for one to four flat ways loose waves count 4/3, 3/2, 8/5,
+  5/3 for bodies where they count 1 for light (p16).
 ## 2. From the bulk: a point on a wave
 - **Exact, for any shape in which our four ways are alike at every hidden place** (972; done again, p04). Our matter and
   light sit at one place there, to 1e-19 m. The height at a place says this about a universe there (exact, p05):

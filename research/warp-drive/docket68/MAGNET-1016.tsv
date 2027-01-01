@@ -1,0 +1,79 @@
+what	number	unit	check or source	label	note
+oven: field	1.475e-05	T	m10	estimate	the same at every hidden place in homes b, c, d, e
+oven: lines	3.568e+09	per m2	m10	computed	field over h/e; the same whole lines at every depth
+oven: weight	8.661e-05	J/m3	m10	computed	B^2/2mu0
+oven: x, smallest; largest ell	1.334e-66; 3.373e-58	-	m10	computed	weight over 3c^4/(4 pi G ell^2); mark beside it is 3x of the bulk's bend; each ell for itself
+oven: its own pull at its edge	6.745e-50	c^2	m10	computed	its field alone, a ball
+fridge magnet: field	0.005	T	m10	given	the same at every hidden place in homes b, c, d, e
+fridge magnet: lines	1.209e+12	per m2	m10	computed	field over h/e; the same whole lines at every depth
+fridge magnet: weight	9.947	J/m3	m10	computed	B^2/2mu0
+fridge magnet: x, smallest; largest ell	1.532e-61; 3.873e-53	-	m10	computed	weight over 3c^4/(4 pi G ell^2); mark beside it is 3x of the bulk's bend; each ell for itself
+fridge magnet: its own pull at its edge	3.443e-47	c^2	m10	computed	its field alone, a ball
+magnet of 3 T: field	3	T	m10	given	the same at every hidden place in homes b, c, d, e
+magnet of 3 T: lines	7.254e+14	per m2	m10	computed	field over h/e; the same whole lines at every depth
+magnet of 3 T: weight	3.581e+06	J/m3	m10	computed	B^2/2mu0
+magnet of 3 T: x, smallest; largest ell	5.514e-56; 1.394e-47	-	m10	computed	weight over 3c^4/(4 pi G ell^2); mark beside it is 3x of the bulk's bend; each ell for itself
+magnet of 3 T: its own pull at its edge	3.099e-38	c^2	m10	computed	its field alone, a ball
+electron, at an atom's width: field	12.53	T	m10; READ 2409.03787, p. 52	computed	the same at every hidden place in homes b, c, d, e
+electron, at an atom's width: lines	3.03e+15	per m2	m10	computed	field over h/e; the same whole lines at every depth
+electron, at an atom's width: weight	6.248e+07	J/m3	m10	computed	B^2/2mu0
+electron, at an atom's width: x, smallest; largest ell	9.621e-55; 2.433e-46	-	m10	computed	weight over 3c^4/(4 pi G ell^2); mark beside it is 3x of the bulk's bend; each ell for itself
+electron, at an atom's width: its own pull at its edge	6.056e-57	c^2	m10	computed	its field alone, a ball
+strongest made: field	2800	T	m10	given	the same at every hidden place in homes b, c, d, e
+strongest made: lines	6.77e+17	per m2	m10	computed	field over h/e; the same whole lines at every depth
+strongest made: weight	3.119e+12	J/m3	m10	computed	B^2/2mu0
+strongest made: x, smallest; largest ell	4.803e-50; 1.215e-41	-	m10	computed	weight over 3c^4/(4 pi G ell^2); mark beside it is 3x of the bulk's bend; each ell for itself
+strongest made: its own pull at its edge	2.699e-36	c^2	m10	computed	its field alone, a ball
+strongest read off a line: field	1.6e+09	T	m10	given	the same at every hidden place in homes b, c, d, e
+strongest read off a line: lines	3.869e+23	per m2	m10	computed	field over h/e; the same whole lines at every depth
+strongest read off a line: weight	1.019e+24	J/m3	m10	computed	B^2/2mu0
+strongest read off a line: x, smallest; largest ell	1.568e-38; 3.966e-30	-	m10	computed	weight over 3c^4/(4 pi G ell^2); mark beside it is 3x of the bulk's bend; each ell for itself
+strongest read off a line: its own pull at its edge	3.525e-12	c^2	m10	computed	its field alone, a ball
+magnetar: field	2e+11	T	m10	given	the same at every hidden place in homes b, c, d, e
+magnetar: lines	4.836e+25	per m2	m10	computed	field over h/e; the same whole lines at every depth
+magnetar: weight	1.592e+28	J/m3	m10	computed	B^2/2mu0
+magnetar: x, smallest; largest ell	2.451e-34; 6.198e-26	-	m10	computed	weight over 3c^4/(4 pi G ell^2); mark beside it is 3x of the bulk's bend; each ell for itself
+magnetar: its own pull at its edge	5.508e-08	c^2	m10	computed	its field alone, a ball
+README's hole, small ell: field	7.9e+27	T	m10	given	the same at every hidden place in homes b, c, d, e
+README's hole, small ell: lines	1.91e+42	per m2	m10	computed	field over h/e; the same whole lines at every depth
+README's hole, small ell: weight	2.483e+61	J/m3	m10	computed	B^2/2mu0
+README's hole, small ell: x, smallest; largest ell	0.3824; 9.67e+07	-	m10	computed	weight over 3c^4/(4 pi G ell^2); mark beside it is 3x of the bulk's bend; each ell for itself
+README's hole, small ell: its own pull at its edge	6.064e-17	c^2	m10	computed	its field alone, a ball
+README's hole, large ell: field	4.8e+23	T	m10	given	the same at every hidden place in homes b, c, d, e
+README's hole, large ell: lines	1.161e+38	per m2	m10	computed	field over h/e; the same whole lines at every depth
+README's hole, large ell: weight	9.167e+52	J/m3	m10	computed	B^2/2mu0
+README's hole, large ell: x, smallest; largest ell	1.412e-09; 0.357	-	m10	computed	weight over 3c^4/(4 pi G ell^2); mark beside it is 3x of the bulk's bend; each ell for itself
+README's hole, large ell: its own pull at its edge	1.44e-22	c^2	m10	computed	its field alone, a ball
+one line, h/e	4.136e-15	Wb	READ 2409.03787, p. 50	measured	h/2e = 2.067833848e-15 Wb, exact in our units
+light's strength	1/137.035999177(21)	-	READ 2409.03787, p. 50	measured	the bulk's over light's room
+the same by a capacitor	1/137.0360037(33)	-	READ 1203.5425, p. 57	measured	some 0.2 m (recalled) against an atom
+slide of light's strength, gravity alone	0.04733; 0.08731	per factor e	m14	computed	home e; at a metre
+share of light's room loose in the depth, at most	4.158e-09; 8.245e-09	per factor e	m14	computed	two errors
+gravity alone is out by	1.138e+07; 1.059e+07	times	m14	computed	
+B* ell	6.026e18	T m	m10	computed	as the record, 778
+floor of the heavy wave from Y < 3.5e-4	3.038	TeV	m18	computed	matter in the middle; the record has 3.0
+light's room across our sheet, at most	1.591e-19	m	m20	exact step, measured roof	every hold that is strongest in the middle; matter there
+bulk's strength of light, one way, at most	1.161e-21	m	m20	computed	alpha times the room
+the same, four ways each held so, at most	4.678e-78	m^4	m20	computed	
+room of a cos^2 hold, heavy field 1.9 TeV	2.077e-19	m	m18; m04	exact law	alpha_5 1.516e-21 m
+room of a cos^2 hold, heavy field 3.0 TeV	1.316e-19	m	m18; m04	exact law	alpha_5 9.6e-22 m
+room of a cos^2 hold, heavy field 8.9 TeV	4.434e-20	m	m18; m04	exact law	alpha_5 3.236e-22 m
+drift of light's strength	1.8(2.5)e-19	per year	READ 2301.03433, p. 2	measured	two errors: 6.8e-19
+the same over our sky's growth	9.499e-09	-	m18	computed	H = 70 km/s/Mpc
+growth close up, home b	sqrt(1 + q^2/M^2)	-	m04	exact	two roads: the law solved; the heavy waves summed
+twin of a filling	W = 1/u^2, u'' = m^2 u, u(0) = 1, u'(0) = 0	-	m05; m06	exact	one way, like sides, filling nought in the middle
+pull left at half	2.70 distances	by light's count	m11; READ hep-th/9911055, eq. 16	computed	
+how deep that is, 0.5 m off, smallest; largest ell	1.429e-08; 0.0001247	m	m11	computed	own metre
+the same, 10 km off	2.09e-08; 0.0002297	m	m11	computed	
+ring of a closed way	3.784e-34	m	m17	computed	home f; charged things weigh 1.02e+21 electrons
+four-legged light on one lump; between two	1/137; 1/274	-	m15; m16; READ hep-th/9707042, pp. 3, 4	exact	home g
+README's lines, home b: sheet thinner by; lines weigh	1.414; 0.8284	-	m19	computed	b = 1, half a plane's push
+field at which carriers of 5.3; 683 TeV grow	4.748e+23; 7.886e+27	T	m19	computed	home d
+lines that end, seen	< 1.4e-16	per cm2 s sr	READ hep-ex/0207020, abstract	measured	90 in 100
+lines that end, made	none up to some 4.2	TeV	READ 2311.06509, p. 5	measured	by kind and strength
+light's field keeps its form to	2e11	m	READ 0809.1003, p. 34	measured	1e-18 eV
+strongest field read off a line	1.6e13	G	READ 2206.04283, abstract	measured	
+magnetar SGR 1806-20	20e14	G	READ 1703.00068, p. 6	measured by braking	
+electron and proton charges alike	1e-21	-	READ 1102.2766, abstract	measured	the field is alike where our kinds sit
+unlike fall, titanium and platinum	(-1.5 +- 2.3 +- 1.5)e-15	-	READ 2209.15487, abstract	measured	not used for a bound
+beside a charge, share by which the field in eight differs, 1e-19 m off; 1e-18 m off here; there at the worst depth	0.04 to 0.30; 1.6e-06; 0.0025	-	m21	computed	second reader; even room 1.6e-19 m, or a fading hold of 1.9 TeV

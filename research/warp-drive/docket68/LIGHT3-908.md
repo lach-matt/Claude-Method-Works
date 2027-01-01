@@ -1,7 +1,7 @@
 # The light with three marks: is it the bulk's own primordial light? (item 908, light3; for 823)
 *[A helper's page, 2026-12-29. Second reader: `CHECK-LIGHT3-908.md`; its corrections are worked in and marked Q2.]*
-`lemmas/light3_908.py` (own code; c01 to c22; 22 broken copies, all caught; 1 s). `lemmas/Light3908.lean` (Lean 4.33, core
-only; 9 broken copies refused). `LIGHT3-908.tsv`: the rows. No search: print is from my sister's notes
+`lemmas/light3_908.py` (own code; c01 to c22; 22 broken copies, all caught; 1 s). `lemmas/Light3908.lean` (Lean 4.33,
+core only; 9 broken copies refused). `LIGHT3-908.tsv`: the rows. No search: print is from my sister's notes
 (`LIGHT3PRINT-908.md`), marked *print*. 441, 746 hold. Pairs: smallest; largest ℓ; "to" inside a pair: a wall's reach
 from 1.5 to 6 l₅. **Words.** *Marks*: how many directions a light's own number names; ours one. *Legs*: how many its
 field names, one more. *Sheet*: here only this light's charge, two directions wide. *Blind*: can't tell how big anything
@@ -70,7 +70,8 @@ unrest stays first for 823 (`LIGHT-823.md`). **And it isn't new here: its field 
 it, and a round hole's face has none; a hole drawn out in two directions has. (V2) Ours has none either, even if it runs
 out along the three walls (727). *(b) No charge on our plane:* its sheets miss our place as a rule, 2 + 3 < 7; the
 one-mark light's magnets meet it at points, 4 + 3 = 7. *(c) It keeps no light with us:* a spot kept free of its sheets
-holds one whole number, and no light.
+holds one whole number, and no light *[1016: a lump with a way that closes far off would hold one light like ours; 638
+has none]*.
 
 | what 676's field does | three marks? | |
 |---|---|---|

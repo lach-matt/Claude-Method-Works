@@ -1,0 +1,50 @@
+claim	value (0.667 nm; 10.607 um)	how sure	from	check
+Radius of the hole, 1.4e28 bits	7.00e-18; 1.76e-16 m	exact on ROOM and LAW	4 N ln 2 least areas in five directions	e05
+Radius, 2.5e28 bits	8.49e-18; 2.13e-16 m	exact on ROOM and LAW	the same	e05
+Energy, 1.4e28; 2.5e28 bits	1.05e19, 1.54e19; 4.16e17, 6.13e17 J	exact on LAW	two more forms agree	e05
+Write by free waves, 0.28 N beats, 1.4e28 and 2.5e28 bits	91, 198; 2301, 4985 s	READ (WRITEs)	CHECK-EDGE-850, CLOSEs	e05
+Least lines on one plane without the bulk's bend, against the hole's own warmth alone, 1.4e28 and 2.5e28 bits	43100, 52400; 8590, 10500	computed	hollow 12 pi/5 e^2 against ln(0.15 W) kT	e04 e05
+The same with our plane's thickness (heavy field at strength one, a dropped premise)	62200, 75600; 12400, 15100	computed on a dropped premise	684, 823	e05
+Field these make at the edge, 2.5e28 bits	2.4e23 to 3.5e23; 7.5e19 to 1.1e20 T	computed	the same	e05
+Most lines on one plane, b = 1.418, 1.4e28 and 2.5e28 bits	2.3e9, 3.5e9; 9.1e7, 1.3e8	computed	1005's ripple and light's strength	e05
+Midway, a side, 2.5e28 bits	5.0e8 to 2.4e9; 1.9e7 to 9.3e7	READ and scaled	CHARGES-1005, P 0.29 to 1.39	e05
+Weight of the least lines	3e-17 to 1e-18 E	computed	2 pi b^2 sigma r^3	e05
+A closed skin keeps its count; half of it changes by the round trip along its rim	-	exact, Lean	Faraday's law	e01; kept, alone_never
+Free counts at birth: alone 0, both planes 0, two mouths here 1, two here and n's face 1 with n's nought, ring 1, one-sided 0	-	exact, Lean	sums per sky and per inside	e02; n_has_none, one_sided_none
+Lines that only run through hold: 224 pi/45 b0^2 against 8 pi/5 P^2, P = 1.764 b0	1.764	exact to first order	one rule for the pull	e03
+They fade once let go: slowest wave 0.57667 - 0.31749 i	3.150 beats	computed; READ hep-th/0512257 p. 4	own grid in 1/r; 1005's run in time	e07
+In a hot gas that conducts	100 to 500 r_g/c	READ 2109.14620 p. 4	that law is for spinning holes of four directions	-
+Field kept up, one plane	1.4e23 to 2.0e23; 4.3e19 to 6.2e19 T	computed	e03, e05	e06
+Its makers must sit within, or the field outweighs E	6e-12; 4.6e-10 m	computed	a field is nowhere stronger than on its rim (1005)	e06
+Field kept up, midway; makers within	1.3e27 to 5.6e27; 7.7e22 to 3.4e23 T; 2e-14; 4e-12 m	computed	1005's b0 0.16 to 0.71	e06
+Strongest field there is, lead nuclei that pass	4.5e16 T (record, 1005); of the order of 1e16 T	READ 1208.5025 abstract	-	e16
+Lines such a flash puts across the hole	0.005; 3.1	computed	2 pi r^2 B	e16
+Two whole holes torn out by chance, b 0.5; at the most our plane bears with e^(N ln 2) kinds	e^-3e36, e^-2e39; e^-4e35, e^-3e38	estimate	READ gr-qc/9306023 p. 7, (2.14), (2.15)	e10
+Weight of the field that would pay for them	1e16; 4e21 E	estimate	field over 2E/force	e10
+Two halves of a round hole have less edge by	0.293	exact	edge goes as E^(3/2)	e11
+Two halves have more edge than a long hole from	5.00 r	exact for an even string, estimate at that length	string of five directions	e11
+One ball over a string of 20 M	1.3734 (print 1.374)	computed; READ 1006.5960 p. 2	the same areas	e11
+A long hole parts after	231 M = 116 of its own radii	READ 1006.5960 p. 4	by numbers, no field	e11
+Thin rings part, too, in open space of five directions	-	READ 1512.04532 p. 4	by numbers	-
+A long hole in a field along it takes in 2 pi r0 b0 of lines a beat through its sides	-	exact	light's law on a string, smooth on the face	e12
+Like parts 10 r apart, neck 0.1 r: cost, time, lines	1.34 E more, 5.3 to 11.6 beats, 3.3 to 6.9 r^2 b0	estimate	e12, e13; flat space for the shares	e13
+Field that asks for, least lines	4.4e23 to 1.3e24; 1.4e20 to 4.2e20 T	estimate	the same	e13
+Other part 0.1 r, neck 0.02 r: cost, time, field	0.09 E, 1.1 to 2.3 beats, 1e25 to 3.3e25; 3.3e21 to 1.0e22 T	estimate	the same	e13
+Speed to part for good from 10 r	0.14 of light's between two alike; 0.10 for a tiny one	estimate	the bulk's pull, r^2/(2 d^2)	e13
+The light that makes the hole as a field: lines across, mean over the hole's width, at most sqrt(3 ln2 alpha N/4 pi)	0.0347 sqrt N = 5.5e12	exact by plain light's law	Cauchy and Schwarz; E r = 3 hbar c N ln2/4 pi	e09
+Share of E that the need takes, one plane; midway	2e-16; 8e-18, and 8e-9 to 2e-7; 1e-11 to 3e-10	exact bound	the same	e09
+Light at random: lines through half the edge	pi r^2 B/(k r)^(3/2) for short waves	computed	two ways	e08
+By chance, waves of r/10: middle; neck of 0.1 r; beats over the need	1e10; 3e9; 37; 42	estimate	e07, e08	e09
+Electric charge for the same hold	3.6e6 to 5.2e6; 7.2e5 to 1.0e6	exact ratio 68.5	-	e14
+It is torn away in; heat leaves; it would stay if nothing charged weighed under	0.04; 0.2 beats; some 5; 300; 2.4 TeV	estimate	pairs far over the tearing field; flicker	e14
+On a hole with lines charge runs out in 861/N beats	0.01; 0.06	estimate	one lane a line	e14
+Light from all sides pulls with 4/3 of its weight; lines with 4; out-running light with none	-	exact to first order	e03's rule	e03 e15
+Such light in a write	2e11; 9e9 E	estimate	-	e15
+No line needed on one plane below l, for a write	3.2 nm (1.4e28 bits), 5.7 nm (2.5e28)	READ BEND-887, own_part_823; computed	like sides to 1 in 7e11; our plane under some 6e-22; 8e-22 m thick at 0.667 nm	e17; check_emlines.py m03, m04
+FIELD and TWIN give LOADED; a loaded hole asks for a partner in the same sky or a pole	-	exact, Lean	-	field_and_twin_load, loaded_asks_partner
+After the instant of parting each part keeps its lines, or they slip back	two worlds	not derivable from what is known	-	-
+The hollow with no line at 0.667 nm, 1.4e28 and 2.5e28 bits	4,900; 17,400 quanta of the hole's heat, 64 asked	computed	BEND-887's pi/8 r/l less our plane's part	check_emlines.py m03
+Least lines with a thicker plane, 2.5e28 bits: 4e-20 m at 0.667 nm; 684's far end, 400 Planck lengths, at 10.607 um	1e7; 5.7e4	estimate	684, 823; light's own room by colliders	check_emlines.py m02, m04
+To get the least lines out through one least length at the parting	1.5e9 times their weight; 4e-8; 1e-9 E	estimate	-	check_emlines.py m08
+The horizon pinches off, second group, no common time scale	-	READ 2210.13501 abstract	by numbers, no field, no plane	-
+With gravity's next term the sum breaks down near the end	-	READ 2610.13612 abstract	-	-

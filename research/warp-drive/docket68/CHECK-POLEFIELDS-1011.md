@@ -39,8 +39,8 @@ say that there would be charges where they can only be made, and one changes an 
 5. **"Just past today's searches" takes a floor for a value.** And the five are for muons and a heavy neutrino half as
    heavy; with a light one 5.4, for electrons 4.7 (READ, 2112.03949, abstract), all at the weak force's own strength.
 6. **"It can't be added beside the known forces (exact)"** is exact for the known kinds alone: one new pair of quark
-   hands takes its reason away (k12, [L]). And 38 and 2,100 TeV are for carriers that turn quarks into leptons; sets of
-   three have others.
+   hands takes its reason away (k12, [L]). And 38 *(1015: now 86 to 90)* and 2,100 TeV are for carriers that turn quarks
+   into leptons; sets of three have others.
 7. *Small.* The Higgs has four parts along *three* ways; 973's middle has them along four. It makes no end because four
    parts can be combed flat round a spot (exact). (c) is M's 754, and the page doesn't say so.
 ## What stands

@@ -21,8 +21,10 @@ matter,* unless our plane's own field meddles: lines weigh a third less than lig
 1. **Two worlds:** in one no line ever ends, in the other there is a pole of 285 TeV. They agree on all that's measured.
    So no sum can say that there are poles (441); one pole seen would. *[1011: all the carriers of a set in which light
    has no circle of its own would say that poles can be made.]*
-2. **How lines get on the hole as it begins isn't found.** The energy is a trifle, 1e-12 to 2e-8 E. The field isn't: the
-   last pole has to climb 3e8; 4e5 TeV, ten tesla over a million; 2,000 km. 697's ordinary magnets did for 25,000.
+2. **How lines get on the hole as it begins isn't found.** *[1020: an ordinary field gives them; what makes them stay is
+   a hole that parts in two along them, or the field kept up.]* The energy is a trifle, 1e-12 to 2e-8 E. The field
+   isn't: the last pole has to climb 3e8; 4e5 TeV, ten tesla over a million; 2,000 km. 697's ordinary magnets did for
+   25,000.
 3. **Each plane has to be loaded for itself.** *[1011: unless one light serves both skies, which 999's opening leaves
    out.]* What falls in on ours and stays leaves theirs with none (exact). Only lines there since the birth, or a pole
    that goes all the way through, give both theirs. Lines on ours alone keep the one hole in both planes only if these
@@ -56,7 +58,7 @@ matter,* unless our plane's own field meddles: lines weigh a third less than lig
 | how lines could be on it at the beginning | net lines | what it costs | against it |
 |---|---|---|---|
 | a hole closes round a field that is there | none: as many out as in | 1 to 6e27; 0.8 to 3e23 T | gone within beats once the field is let go |
-| two holes between the same two planes, born as one | N and −N, for good, with no pole anywhere | a second E | odds of e^−3e36; e^−2e39 in such a field; 766, 162, 109 |
+| two holes between the same two planes, born as one | N and −N, for good, with no pole anywhere | a second E *[1020: or a tenth of E, for the fewest lines on one plane]* | odds of e^−3e36; e^−2e39 in such a field; 766, 162, 109 |
 | poles parted before, one sort falls in | N, and N of the other sort stay outside | 1e-12 to 2e-8 E | there have to be poles; 0.2 |
 | a strong bundle cut on one side of the hole alone (679) | up to b/2 in P | 1e-8; 2e-11 E | poles; who squeezes it |
 
@@ -107,11 +109,12 @@ and "only the hypercharge component survives" (READ, 2004.06084, p. 4). We are 3
   lines by 0.002 c². The strong force and the lost order of the weak one put in under 2e-8 of s.
 - *Unknown kinds of spin 0 or ½:* one takes off under 2 in 100, whatever it weighs. It takes 340 of whole charge to slow
   the lines to 0.8 of plain light's pace, and by 994 the hold stands even there.
-- *Of spin 1, with hypercharge:* lighter than 683; 5.3 TeV they'd grow. Searches reach 5.2 TeV (READ, 1911.06088, p. 5).
+- *Of spin 1, with hypercharge:* lighter than 683; 5.3 TeV they'd grow. Searches reach 5.2 TeV (READ, 1911.06088, p. 5);
+  *1015:* 6.4 (READ, 2304.09553, p. 24).
 - *Without charge, tied to light's strength:* counts if its weight times its scale is under (1,100 TeV)²; (8.9 TeV)².
-- **So PLAIN is derived, given that no charged carrier of a force is lighter than 683; 5.3 TeV (CARRIERS) and nothing
-  without charge, the inside of our own plane included, is tied to light more firmly than that (TIE).** Our plane's own
-  shaking may move it by 1 in 100 (estimate).
+- **So PLAIN is derived, given that no charged carrier of a force *[1015: the W apart, which has no hypercharge]* is
+  lighter than 683; 5.3 TeV (CARRIERS) and nothing without charge, the inside of our own plane included, is tied to
+  light more firmly than that (TIE).** Our plane's own shaking may move it by 1 in 100 (estimate).
 ## 5. The premises
 | premise | now | what only a measurement can give |
 |---|---|---|

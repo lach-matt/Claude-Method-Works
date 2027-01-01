@@ -130,8 +130,8 @@ are not told apart by glow at all.* Only the direction is left. This is deduced;
 - **Modified gravity, no matter.** 2608.02771. READ: pages. Contradiction 4.
 - **Our kind of plane in five dimensions.** 2405.08048. READ: whole. None on the plane, but "the inclusion of exotic
   matter in the bulk is necessary". It names the one-way case unstable, by sound speeds.
-- **The same, joined to a clean bulk.** 2407.03528. READ: abstract. "The throat ... can extend into the extra
-  dimension".
+- **The same, joined to a clean bulk.** 2407.03528. READ: abstract. *[1017: withdrawn by its authors, 2025-12-01; its
+  bulk had odd matter.]* "The throat ... can extend into the extra dimension".
 - **Bronnikov and Kim's family.** 1912.05315. READ: extract. Empty on the plane. The stress is the bulk's, and no bulk
   is given. The record's open point stands.
 - **Loop gravity.** 2310.01560. READ: extract. At the least mass "the event horizon and the transition surface

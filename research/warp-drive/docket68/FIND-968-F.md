@@ -54,8 +54,9 @@ The sky hasn't decided on our light field.
   short ripples grow: for a body at the largest ℓ 1.1e8 to 1.5e8 charges. *(679's 1.3e8 are an older, larger body's; its
   most is 3.0e8.)*
 - **What tells them apart:** ℓ from a balance, and light scattering off light. Under (a) that is at least what cos²
-  gives; under (b) 0.15; 0.26; 0.47 of it, if light weighs 1; 2; 5 times the heavy field in the filling. **The word:
-  still a choice.** *Its kind is derived with one premise:* light is a field of the whole bulk.
+  gives; under (b) 0.15; 0.26; 0.47 of it, if light weighs 1; 2; 5 times the heavy field in the filling. *[1016: how
+  weak fields answer charges and currents never parts them: each filling has a fading with the same answer.]* **The
+  word: still a choice.** *Its kind is derived with one premise:* light is a field of the whole bulk.
 - **L004. Our plane's two sides are alike.** *Outside:* for one bulk constant on both sides print has just this: a
   slant left over from the start fades as a sky grows, and such planes "must revert to a Z2 symmetric form at late
   times" (READ, hep-ph/0008132, p. 1, eq. 17, 18; carried to eight by L217). *Inside:* from any slant allowed when our
