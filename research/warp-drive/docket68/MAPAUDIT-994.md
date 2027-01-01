@@ -35,7 +35,6 @@ there stands whole in folds, each with what of it no longer holds, and why.
     the bulk (965). Nowhere at the top did it say that there may be no bulk, nor that the hint of 914 counts against the
     shape of 638.
 ## What the audit leaves to do
-The hold of the one hole again, without L003. The list "What the board got wrong since 627" in the record's fold ends
-near
-850. Rows 549 to 828 of the list of items were read only for words against a ruling. "Smallest ℓ" still stands in the
-drawings of the map of the bulk, where a checker reads it; 898 would have "example".
+The hold of the one hole again, without L003 (done: `MIDHOLD-994.md`). The list "What the board got wrong since 627" in
+the record's fold ends near 850. Rows 549 to 828 of the list of items were read only for words against a ruling.
+"Smallest ℓ" still stands in the drawings of the map of the bulk, where a checker reads it; 898 would have "example".

@@ -86,9 +86,11 @@ another. Then the lines are forced, and the charge is the number × twice the le
 | give c(n) its turned sign (694, 877)? | **no** (exact) | a neighbour with the other number, its sheets lying as in a mirror, is our own middle swung half round: x(n) (`TWINS-889.md`, 3). *Left and right change places for whoever is carried straight over; charge doesn't.* That is the half that 877 left open |
 | join the two 36s (894)? be a magnet's centre (768 to 770)? | **no; a likeness** | a sign has nothing of 36 in it; exact in one thing only, that the direction has no value there |
 - **What it does give** (exact, one premise: matter in the bulk feels each of the four fields, by four matrices of its
-  own). *One half-turn wave without weight is held at a middle, and its hand follows the number's sign* (v12: 16 states,
-  one held; v13 on a grid, two fields at 50°). In print for two fields (READ, 2112.06954, p. 1; 1211.5349, p. 1). *So the
-  number counts matter held, with its hand.* Families are three, and ours would give one.
+  own; *1002: with a charge that takes 32 parts, two ordinary half-turn fields of eight joined*). *One half-turn wave
+  without weight is held at a middle, and its hand follows the number's sign* (v12: 16 states, one held; v13 on a grid,
+  two fields at 50°). In print for two fields (READ, 2112.06954, p. 1; 1211.5349, p. 1). *So the number counts matter
+  held, with its hand.* Families are three, and ours would give one *(1002: fields that turn each by itself never give
+  three; two that go round three times together do)*.
 ## 4. Universes as electrons
 **(a) What holds one near the middle?** Taken as a sheet, or a lump with a sky, that hardly bends the bulk itself.
 - **Gravity and the fields alone: nothing.** A second plane like ours is drawn in only if the field turns back, and only

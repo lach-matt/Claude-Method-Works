@@ -66,8 +66,8 @@ of them. The one hole has 1e9; 5e7. *1e8; 5e6 writes is 5e8; 1e7 times too long.
   2e4; 7e5 c, 1e-13; 1e-10 m (estimate, k16; the record's 17; 1,800 c in the shortest write left the lines out: 2e5;
   3e6).
 - **Quiet by plain law?** (1) Cold: above. (2) Both sides as warm: then somebody pours in E every 0.5 to 1 μs; ms, the
-  feeding again. (3) Fewer lines: the hold midway needs 0.51 c² (READ), 1.4 to 2.7 times fewer at best. *The rest: closed
-  here.*
+  feeding again. (3) Fewer lines: the hold midway needs 0.51 c² (READ; 0.29 to 0.50 with plain light, 994), 1.4 to 2.7
+  times fewer at best. *The rest: closed here.*
 ## 2. "Happens outside it and never asks what is inside" (question 2)
 **Exact for round things, by Einstein's law with one light cone** (k11, energies read outside; READ at 743). *But stuff
 on the lines lies on a plane and isn't round.* There the law keeps its form and is 1.6 to 3 times as hard, half to one

@@ -69,7 +69,7 @@ at t = 1, 0.5, 0.2, 0.05, 0.
 | t | what it is | gravity's tests: room up to | a README's hole, for a write |
 |---|---|---|---|
 | **1** | like sides | 10.6 µm | in balance; few or no charges hold it; M's one hole stands |
-| **1 to ½** | a summit of its own | 10.6 to 9.2 | M's one hole held down to t 0.48, 0.67, 0.91 (0.5, 1.0, 1.6 c apart) |
+| **1 to ½** | a summit of its own | 10.6 to 9.2 | M's one hole held down to t 0.48, 0.67, 0.91 (0.5, 1.0, 1.6 c apart); with plain light 0.27, 0.43, 0.66 (994) |
 | ½ to ⅓ | the same | 9.2 to 8.0 | only a hole on one plane is held |
 | ⅓ to 0 | the same | 8.0 to 5.3 | lines tear; a bare hole has a place to balance, but tips |
 | **under 0** | leaning | 48 (example) | no place without lines, and lines tear |

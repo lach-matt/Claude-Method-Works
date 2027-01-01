@@ -1,0 +1,30 @@
+step	put in	comes out	how sure	rows
+1a directions	k fields turn, each along a way of its own	8 - k directions are left where they cross	exact (f01)	-
+1b time	one time in the bulk; sheets at rest to one another	the crossing keeps the one time just if every mix of the normals lies in space; else the sheets meet in a moment	exact (f01, f02; Lean every_mix_in_space)	-
+1c Einstein's law in four	Einstein's law in eight; the room of gravity's wave has an end (999); hidden sizes held (measured)	our sky's bend answers to what weighs; strength = the bulk's over the room	exact for any sky, pace, hidden shape (f04; PLANCK-996); second road READ hep-th/0007220	-
+1d four, by fields	four fields that turn	8 - 4	exact, but four is put in; counter-case three or five	-
+1e four, by gravity alone	eight, no field, no constant, smooth	both halves need four: 8 = 4 + 4	exact (f05, f06; Lean four_and_four); even pace READ 0902.2226, so against 785 (1)	-
+1f four, by a knot	a light-like field of the bulk that pulls on itself	a lump in four hidden ways only, no push across	exact without gravity (f07); with it no round one holds still, unless the bulk pushes outward (check, k05, k06)	-
+1g four, other reasons	what we see: steady orbits, light without a size, hands, sheets that meet	four, or four at most	selections and likenesses (f24; READ)	-
+2a one light speed	1a, 1b; nothing with a slope in time	energy^2 = push^2 + energy across^2 for every wave; no one at rest	exact (f03, f11); second road: one cone at one place (999)	-
+2b how good	-	gravity against light 3e-15; light turned round 1e-18	READ 1710.05834, 1412.6954	-
+2c the grain marks no rest	a grain of 5.5e-20 m, the longest allowed; strength one	3.4e16 times over the limit at first order, 4.2e16 by the square; by the square even steps along us over 9.3e-28 m are out	computed (f20; READ 2402.06009)	-
+3a one sheet	a half-turn field of the bulk tied to the field that turns	one weightless wave of one hand; the ends alone count	in print (hep-lat/9206013); computed (f13)	-
+3b four sheets	a half-turn field of 32 parts tied to all four	one weightless wave of one hand, at any angles; a whole number for bent ones	exact (f09, f12); f14; READ 1107.5629	-
+3c parts	the field has a charge	16 parts have room for two such fields, four take 32; on a knot 16 do	exact (f10; Lean room_of_32; f08 for the hidden part)	-
+3d three families	two fields go round three times together, or three knots	three	not derived; fields that turn each by itself never give it (f13)	-
+3e a closed empty hidden shape	gravity alone, closed, with lines	2 by its bend, 1 more for the least lines: 3 = 2 + 1	recalled (f23); a count, chance; not our bulk	-
+3f one step of charge	light's held wave has no weight	it is even across, so every kind reads it alike	exact (f16); READ hep-th/0105243	-
+3g atoms without charge	no charge runs off our sheet (measured); one family with its forces	electron + proton = 0, neutron + neutrino = 0; each 0 if the neutrino's other hand has none	exact (f17; Lean atom_neutral, neutron_neutral); measured to 1e-21 (READ 1102.2766); known without a bulk	-
+3h weight	a field that links two hands	weight by overlap; 7.1 widths span electron to top	computed (f18); each weight put in	-
+3i mass is motion	no weight in eight	loose: weight = motion across, own time = hidden way over c; held: weight = all energy across, half motion, half hold	exact (f19; Lean own_time_is_hidden_way)	-
+4a n's stuff	FIELDS: our matter is the bulk's fields held where the four cross; one bulk, one law (843)	n's matter is of the same kinds, or their mirror image, in n's amounts	exact on 3's premises; FIELDS is a premise	R5 (and half of L136's premise)
+4b the cost of the build	n has 4.2e28 nucleons (785 (3)); nuclei bound as ours	6.2e16 J at the most; 7.4e7 J for the order alone at 37 C	computed (f21)	E3 R5
+4c E at n	the README's hole, N = 2.5e28	1.5e19 J to 6.1e17 J; the build takes 0.4 in 100 to 10 in 100 at the most	computed (f21)	E3
+4d E read at n	786, 787: E counts 1/sqrt(h)	covers the dearest build for h under 97 (largest l), 6.1e4 (smallest)	computed (f21)	E3
+4e the books	Einstein's law; nothing dropped	they close whatever is built, and for nothing built	exact (f22; Lean books_close, books_close_bare)	E3
+4f E2xs	999, LAW, TURN, WEIGHT, EDGE, END	stands in the words proposed; needs neither L186 nor L188	deduced, by 971's and 977's reading of E2us	E2xs
+4g E3	TURN, WEIGHT, EDGE, END, nucleons kept	stands in the words proposed; needs no L188	deduced	E3
+4h R5	FIELDS, 785 (3)	what holds a copy together: nothing added; the sum	computed and theorized	R5
+4i R5, what sets it going	M's 155 (3)	-	still leans; counter-case a full n where nothing builds (984)	R5
+5 out of sharing	a rim theory for an evenly bent bulk	Einstein's law for weak bends	READ 1312.7856, 1005.3035; for eight with our sheet nothing found	-

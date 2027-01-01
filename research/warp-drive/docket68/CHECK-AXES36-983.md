@@ -32,7 +32,7 @@ no gap closes: right.**
 | "in any number d of open ways a pull as 1/r² gives an atom the moves of an even bulk of d + 2" | **stands:** derived for d = 2 to 5 (k07); for each d "a hidden symmetry of the action (not Hamiltonian)" (READ, 2001.08818, p. 13) |
 | 10.97 GHz | **stands:** α²R/16 is 10.95, with the electron's magnetism 10.969 (k11); 9 911 200(12) and 1 057 845.0(9.0) kHz add up to it (READ, 2409.03787, p. 18) |
 | methane's angle | **falls as something seen.** Any four like arrows that favour none lie 109.5° apart, whatever holds them (exact, k10; [L] `four_like_arrows`). It tells nothing of in/out |
-| "the general law recalled", lowest seats | **falls as a general law.** Exact for lines and for four straight fields (k14); for bent ones deduced, if they are never all nought together far out. The law I found in print is for an odd number of ways (READ, 1506.05144, abstract) |
+| "the general law recalled", lowest seats | **falls as a general law.** Exact for lines and for four straight fields (k14); for bent ones deduced, if they are never all nought together far out. The law I found in print is for an odd number of ways (READ, 1506.05144, abstract). *1002: for any number of ways it is in print as well (READ, 1107.5629, p. 1, eq. 35)* |
 | 3 kHz, in the .tsv | 1 057 829.8(3.2) kHz (READ, 2409.03787, p. 18): 2.2e-16 m; the two best measurements lie 15 kHz apart: 4.8e-16. *Its form is gravity's, borrowed for light:* an estimate |
 5. **"The electron runs round it evenly":** only by a clock that beats slower the farther out it is; by ours (1 + e)/(1
    − e) times faster near the nucleus (exact, k09; e: how long the orbit is). *And three of the four axes are pushes,*

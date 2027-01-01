@@ -51,8 +51,9 @@ another, o1). A hole nearer to one plane is drawn harder by the other.
 | 1.0 | 6.1 | 5.8 | 5.4 | 5.1 | – | 1.0 to 1.4 |
 | 1.2; 1.35 | 7.7; 8.9 | 7.5; 8.7 | 7.2; – | – | – | 1.2 to 1.4 |
 
-- *Least lines:* 0.51 to 0.59 c² from 1.0 to 2.0 c, 7 to 8e8; 3e7 of them. Fewer, and it falls to one plane. –: lines
-  over 1.45, they'd snap in a write.
+- *[994: with plain light 0.29 to 0.50 c² from 0.5 to 2.0 c, 4 to 7e8; 1.6 to 2.7e7 (`MIDHOLD-994.md`); this page's law
+  of fading was dropped at 971.]* *Least lines:* 0.51 to 0.59 c² from 1.0 to 2.0 c, 7 to 8e8; 3e7 of them. Fewer, and it
+  falls to one plane, with far fewer off both (994). –: lines over 1.45, they'd snap in a write.
 - One swing takes 1e5; 3e6 clocks. *No lower end of the distance was found; nearer holds better.*
 - *833:* the shared bits hold it only if their energy grows when the hole shifts (READ, `CHECK-RING-828.md`, 2).
 
@@ -84,7 +85,8 @@ lines of 1.4), but that is a dimple: far off it changes the distance by 1e-4; 4e
 **The two second readers don't clash. Each is right for its own pace.**
 - **At one stroke** (o9). *Lines whole, the middle at rest where the face was:* ten starts, all open for good, whether E
   is gone everywhere at once or runs off as a shell of light. That is `CHECK-RING-828.md`, 0.4. *Why:* an empty tube
-  stands only if distance over the root of P is 3.71 or more (exact); here it is at most 2.74 (o8).
+  stands only if distance over the root of P is 3.71 or more (exact; 3.93 with plain light, 994); here it is at most
+  2.74 (o8).
   - *The corner* (o10): with few lines, 0.54 to some 0.7, planes 1.8 to 2.0 c apart and the tube bulged along the old
     face, it swings in, tears and shuts after 1.2 clocks. It also shuts if the middle is falling in, from 0.37 of light's
     speed on at the far end, 0.8 at 1.6 c, 0.99 at 1.2 c.
