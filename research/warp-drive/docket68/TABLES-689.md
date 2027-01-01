@@ -61,7 +61,8 @@ light 0.31 as strong. The heavy field still pushes in its middle and still pulls
 is left; the bulk's light is one for all (843). So light has to go down alone. No law here does that yet
 (`CHECK-AXIS-866.md`, 5).]*
 
-**How its shells fill (computed).** With light this weak the table goes back to the plain rule:
+**How its shells fill (computed).** *[1056: that each orbit has two seats, so a 5g has 18, is exclusion, a theorem:
+`EXCLUSION-1056.md`.]* With light this weak the table goes back to the plain rule:
 
 | y(n) | Orbit | | y(n) | Orbit |
 |---|---|---|---|---|

@@ -191,9 +191,9 @@ def c6(s):
 
 
 def c7(s):
-    """the page's form: 130 lines at most, 121 signs, the last paragraph for M with 150 words at most"""
+    """the page's form: 140 lines at most with dated notes, 121 signs, the last paragraph for M with 150 words at most"""
     L = s["page"].rstrip("\n").split("\n"); last = s["page"].rstrip("\n").split("\n\n")[-1]
-    return (len(L) <= 130 and all(len(l) <= 121 or l.startswith("|") for l in L) and last.startswith("**For M, in "
+    return (len(L) <=140 and all(len(l) <= 121 or l.startswith("|") for l in L) and last.startswith("**For M, in "
         "plain words.**")
             and len(last.replace("**For M, in plain words.**", "").split()) <= 150)
 

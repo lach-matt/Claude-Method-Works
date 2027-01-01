@@ -1,0 +1,32 @@
+id	claim	value	how sure	premises	source
+S01	levels across a tanh turn: weight^2 = n(2a-n) (hbar c/d)^2, n < a	two for 1 < a <= 2	exact; READ	half-turn, real tie to the field	r01; 0709.3668 abstract, pdf p. 6
+S02	a second state is there for any shape if M x integral(1 - field^2) > 2 hbar c	tanh 1 (1), straight piece 1.461 (1.5), whole angle 0.586 (0.586): found (enough)	exact as enough; computed	field odd, like ends	r02
+S03	grip: fourth-power hill 2M/m; sine hill with half angle M/m	-	exact	-	r02
+S04	second state: both hands; own hand odd with one nought, other even	mirror -1, +1	exact; computed	a = 1.7 run	r03
+S05	whole-turn things tied by the square: a^2-(l-n)^2, l(l+1)=a^2	two from a^2 = 2	exact; computed	-	r04
+S06	own waves of the turning field: fourth power, sine	2; 1	exact	gravity left out	r04; record t29
+S31	a wall thinner than half our plane's thickness: none of its steps is under our plane's edge	2 patterns, 1 bit	exact	each wall's own far weight; second reader	r15
+S07	four walls, two levels each: under the edge	5 patterns, 9 states a kind	exact	walls alike, one tie	r05; Lean one_step_under, two_steps_over
+S08	k steps together under the edge from a = k + root(k(k-1))	1; 3.41; 5.45; 7.46	exact	as S07	r05
+S09	leak into the depth	exp(-2(M/k)(beta - tanh beta)); nothing unless a - 1 < 3.5e-4; 6.9e-5	READ; computed	even bend	hep-th/0006046, pdf p. 12; r06
+S10	weight of the second: 1 to root 3 x hbar c/d	4.9 to 8.5 TeV at 4e-20 m; 990 to 1,700 at 2e-22 m; 1,100 to 1,900; 8.9 to 15.4 at the record s thickness	exact on the thickness	strength one for the record s	r07
+S11	life, by shaking the plane	1.1e-28; 1.3e-26 s	estimate	a = 1.5; flat room, no gravity; push 6.5e61; 2.6e53 J/m^3	r07
+S12	life of an electron s second, by the Higgs	4.9e-18; 6.1e-16 s	estimate	overlap one	r07
+S13	evenly spread light does not join first and second	0	exact	light even across	r08
+S14	third over second in any such row	1.155 to 1.414	exact	tanh turn	r08; Lean third_under_root_two
+S15	families: tau/muon, top/charm, bottom/strange	16.8; 136; 45	measured (recalled)	-	r08
+S16	heavier electron, push of its own	5.6 TeV	READ abstract	its scale = its weight	2001.04521
+S17	heavy top in pairs	1.27 TeV (singlet)	READ abstract	-	2210.15413
+S18	joining weight of two neighbouring sheets	Gamma(a+1/2)/(root pi Gamma(a)) 4^a e^(-a gap/d) hbar c/d	exact far off; computed to 3 in 100	turn and turn back	r09
+S19	gap for one crossing in 1 s; a year; the sky s age, a = 1	70; 65 | 87; 82 | 110; 106 thicknesses	computed	weights alike on both sheets	r10
+S20	c(n) s spot	95,000; 19,000 thicknesses	computed	record s 1.7e-17; 4.2e-16 m	r10
+S21	sheet split in two: weight of here less there at 4, 6, 8 thicknesses	0.31; 0.078; 0.018 hbar c/d	computed	a = 1.5	r11
+S22	neutron into a hidden one, per knock	3.1e-11	READ	-	2111.01519, pdf p. 1
+S23	neutron, proton vanish from oxygen	9.0e29; 9.6e29 years	READ abstract	-	2205.06400
+S24	search for neutrons that pass to another sheet; gap over 87 Planck lengths in its simplest case	4.6e-10	READ abstract	its own model	1604.07861
+S25	shut-out gap, neutron as one thing; as three quarks together	59 to 76; 27 to 32 thicknesses over a	estimate	167 neV apart	r12
+S26	bits a thing: two states (also four ways with thin walls); five patterns (four alike); sixteen	1; 2.32; 4	exact	across states only	r13; Lean five_of_sixteen
+S27	a body s pairs in such states	2.8e22; 3.5e24 J = 46,000; 230,000 README energies	computed	one partner a pair on the mean, a = 1.5	r13
+S28	things for the README s own energy	2^46,000	exact on S27	-	r13
+S29	uncut wave and all-four wave: under the edge from	a = 7.46, eight levels a wall	exact	walls alike	r14
+S30	matter runs off at the latest from this much of the partner s weight if there is no third	1.155	exact	tanh turn	r01

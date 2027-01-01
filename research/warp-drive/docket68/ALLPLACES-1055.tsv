@@ -1,0 +1,41 @@
+claim or number	value	how sure	check or source
+board (a): sixteen true waves, 1 4 6 4 1 of sets of 1 4 9 16 25; rank 16	holds	exact	z01 z02; Lean sixteen_apart
+board (b): only the last needs every room at once	no: each of the sixteen sums has every room in it	exact	z02; Lean every_wave_needs_every_room
+what only the last can tell	one way forgotten: 8 sums lost, 8 kept; all four shorter tables together: 15 told, the last alone not	exact	z03; Lean forget_one_way, the_others_stay_known; for one room 988 t18
+board (c): box g 1/2, 0, -1/6, -1/4	at the middles; inside a room -1/4 up to 1/2; nought at (2.542, 1, 1, 1)	exact	z04
+board (e): where we are only its slope is not nought	on k sheets the k-fold slope comes first; at our place the four-fold, value 1	exact	z23; Lean slopes, our_place; correction sent by the board, 1056
+places by the slope met first: 4, 3, 2, 1, 0-fold	1, 8, 24, 32, 16	exact	z23
+regions 1 to 8 by the slope met first	4, 3, 3, 2, 2, 1, 1, 0	exact	z23
+any sharing over the 80 places round us, skin waves up to degree 0..8	1, 5, 14, 30, 49, 65, 75, 79, 80	exact (ranks modulo a prime)	z05; first guess (degree 6) was wrong
+last piece of the 81 places, by marks	degree 8	exact	z05
+the 24 positions: spots; directions from the middle	22; 10	computed	z06; POSITIONS-1031.tsv
+any sharing over the 22 spots, waves that grow outward, up to degree 0..3	1, 5, 12, 22	computed	z07; first guess (a g) was wrong
+cut g not nought at	8.1, 8.2, 8.3 alone	exact	z06
+waves alike under walls' swaps and mirrors and the depth's, degree 0..6	1, 0, 1, 0, 2, 0, 3	exact	z08
+the same with the depth one-sided	1, 1, 1, 1, 2, 2, 3	exact	z08
+the same with all four alike	1, 0, 0, 0, 1, 0, 1	exact	z08
+(d, box g) at the middles of regions 1 to 8	(0,0) (3/4,1/2) (-1/4,1/2) (-1/4,0) (1/4,0) (-1/4,-1/6) (1/12,-1/6) (0,-1/4)	exact	z08
+a place past three walls that reads as past two in every wave below degree six (squares)	(1, 1, 4)/6 as (3, 3, 0)/6	exact	z24; second reader, Lean past_three_reads_as_two
+positions whose value reads as another region	5.2 as 3, 7.2 as 4, 8.2 as 6	computed	ALLPLACES-1055-PLACES.tsv
+cut g times a wave	the wave of the other ways: s-g, p-f, d-d; no other wave does it	exact	z09; Lean partner
+loss at crossings, s p d f g	0, 2, 4, 6, 8 a crossing	exact	z10; Lean crossing
+sign of the four fields multiplied	cut g alone, share +1 or -1 = 973's number; an f if one field comes home	exact	z11; Lean fields_sign_is_one_wave; 973, 988 t19
+rooms' energies under still, straight sheets	s, p, d parts; f and g nought	exact; flat sky, light sees the hidden ways flat	z12; Lean no_g_from_pairs; straight pace in empty rooms: CLOUD-972, 3
+thick fields: what of the hill hangs on 3 and on 4 at once	nought	exact; stiffness ties no two slopes	z20; V = (3/k)(F lap F - 7 |grad F|^2) from BULKLAW-1047 (B1)
+the two g's	box g of second frame less that of third = 12 times the cut g; the three in sum nought	exact	z13; Lean two_gs
+gravity's waves cut along at least one sheet	none held, of any weight	by hand; identity tried in numbers; thin square sheets, like sides, flat sky	z14; narrows CLOUD-972, 1 and CHECK-753, 1
+one thing that feels four like walls: weights squared	equal steps, sets 1 4 6 4 1; held from firmness 1 with mirrors, 7.464 without	exact	z15; 7.47 is 988 t29's
+four-field term in the hill	each mirror alone forbids it, two at a time allow it; 8 rooms low, 8 high; 4 and 4 beside our plane	exact	z16
+kinds left with that term	8	exact	z21; Lean eight_kinds
+weight of quanta of a wall's field	2e8 to 2e10 GeV	estimate	hbar c over 8.4e-25 to 8.4e-27 m, REGIONS-1031.tsv
+product of four distances, one pair slanting	has a d part: no pure g	exact	z17
+first degree at which a box differs from a ball, 2 to 5 ways	4, 4, 4, 4	exact	z18
+5g measured, times hydrogen's place: Na, Al, S, Cs	1.0001 to 1.0030 (6 levels)	measured	z19; tables/nist-levels; Cl: 10 of 18 go with the first limit, not counted
+5d measured, the same: Na, Al, Cs	1.005 to 3.852	measured	z19
+how far an ion's give can shift a 5g	1.002 Cs, 1.012 Sr, 1.016 Ba	estimate; the ions' give recalled	first order, r^-4 mean of 5g
+spin four	"no-go theorems" in flat space; "constantly curved backgrounds"	READ (abstract)	arXiv 1007.0435
+5g in y(n)	elements 121 to 138; h and up agree in 120 pairs	record	TABLES-689.md
+readings of "links" tried	12: s 4, any wave 2, p 1, cut g 3, box g 1, atom's g 1	count	z22
+forecast (a)	five sums over the hill's sixteen room values are nought for still, straight sheets	can fail	z12
+forecast (b)	heavy partners 1, 1+3, 3+3, 3+1, 1, steps in weight squared add	can fail; on a thing that feels all walls	z15
+forecast (c)	5g within 5 in 100 of 1/50 in every element to 120, unmixed	can fail; tests no bulk	z19

@@ -1,0 +1,42 @@
+id	claim	value	how sure	premises	source
+X01	what turns its sign under a move is nought where the move moves nothing: swap and mirror alike	0	exact	none	Lean one_law, excluded, nought_on_the_sheet
+X02	spin and swap go together in every bent room foretold by one start, three directions up, time counted	half-turn = excluded	READ	local, covariant, short-distance positivity	0803.2003, Theorem 2, pdf p. 30; C6 p. 13
+X03	the same in four directions, curved	-	READ abstract	flat theorem; covariance	math-ph/0102035
+X04	half-turn field beside a sheet, counted as whole-turn things: no floor; excluded: floor	-20, -202, -2022 for 1, 10, 100 quanta; +1, +19, +332	exact; computed	free field, static sheet	p01
+X05	whole-turn field beside sheets can not be excluded: the equal-time sum is positive at all distances	least over most 1e-10 to 1e-16, never nought	exact; computed	free field, energy above nought	p02
+X06	a proof by turns alone gives bosons only in 8n-1, 8n, 8n+1 ways of space	7 ways: wrong connection	READ	hermitian field, turns only	0711.1111, pdf p. 10; eqs 11, 12 p. 7
+X07	even and odd rules left by turns: 3 ways, real 4 parts; 7 ways, real 8 parts	(1, 3); (1, 0)	exact	-	p03
+X08	rules left in 7 + 1 directions, real 16 parts, as the time part of an arrow under boosts; the odd one's energies	1 even (the plain one, excluded), 1 odd; 8 up, 8 down	exact	corrected by the second reader: the page had counted forms that boosts leave alone (2 even, 8 and 8), and the plain rule isn't one	p03
+X09	limit on a breach, fresh electrons in lead	4.8e-29 (90 in 100 sure)	READ	new electrons by a current	2408.02500, pdf p. 1
+X10	limit on a breach, VIP-2, copper, 2018	3.4e-29	READ abstract	same	1804.04446
+X11	VIP-2 2025: Strongest constraint on the parastatistical quon model, Sci. Rep. 15, 41544	2 in 1e43 (news release, board)	title READ in a reference list; number from the record	other way of counting (recalled)	2603.25552, ref. 33; item 1056
+X12	in one way of space exchange has no absolute meaning	-	READ	-	quant-ph/9806041, pdf p. 1, 3
+X13	meeting places on a line are mirrors; number of mirrors = turn of the lowest wave	-	READ	hard things on a line	1704.01433, pdf p. 2, 4
+X14	lowest excluded wave of N alike on a line: degree; beside a wall	1, 3, 6, 10; 1, 4, 9	exact	one way each	p05; Lean never_four
+X15	closed sets of four mirrors in up to four ways	A1^4; A2 x A1; B2	exact, by the known list of mirror groups	list recalled	p04
+X16	the product of four is even when all four ways turn	+	exact	-	p04, p18; Lean g_is_even
+X17	push on a wall where a wave is nought	slope^2/2 (hbar = m = 1)	exact	-	p06
+X18	hard for excluded: energy by slope^2 x 2/strength at each meeting	0.9965 at 1e3, 0.9996 at 1e4 of the full change	exact to first order; computed	ring of two	p06
+X19	two alike turns of one field in one place	8/3 of one at no gap; floor 2, only at endless gap	exact; computed	hill 1 - cos	p15; record v17
+X20	turns in one way of space behave as fermions	-	READ	-	0711.1111, pdf p. 11
+X21	places of sheets told by a matrix move as free fermions	-	READ	a matrix law: not in the record	hep-th/9108019, pdf p. 11
+X22	held wave: level where the field is nought; width	1/sqrt(tie x slope)	exact	tie to the field itself	p07; hep-ph/0104152, pdf p. 6 to 7
+X23	nought without unlike signs holds nothing without weight (with weight it can, both hands alike); no nought, nothing	four cases; for tanh squared 0.34 of the gap	exact; 0.34 computed by the second reader	-	p07; Lean a_nought_between, a_nought_is_not_enough
+X24	weight squared in tie x slope: half-turn, other hand, whole-turn	0 2 4; 2 4 6; 1 3 5	exact; computed	straight field	p08
+X25	light is not held by this way	does not have chance to work	READ	like charges for all kinds	hep-ph/0104152, pdf p. 8
+X26	sixteen states = four places full or empty	1 4 6 4 1	exact	matter feels four fields by four matrices	p09; Lean sixteen
+X27	hand = sign of the determinant of the four slopes; two alike: nothing held; names swapped: turned	40 draws	exact	as X26	p09
+X28	the product s fourfold slope is the same sum without signs; its sign differs from the hand in	15 of 40 draws	exact; computed	crooked sheets	p09; Lean product_is_blind, hand_is_not
+X29	held matter and the product: first go; joined to the partner up once each way	0; fourfold slope x width^4/4	exact	each field odd	p10
+X30	a product xy as the only weight: whole-turn; half-turn in boxes 3, 4.5, 6, 8	1.107; 0.398, 0.154, 0.079, 0.038	computed	two sheets for four; no held half-turn wave in print (recalled)	p11
+X31	hill 1 - cos, tie by sine: wave at far over most	1: not held	exact	-	p12
+X32	the same, tie by the cosine of half the angle: wave 1/cosh^a	held	exact; READ abstract for such a sheet and tie, «under certain restrictions»	-	p12; 0804.4553
+X33	matter s law comes home unturned: net held	0	exact	real ties, one way across	p13; Lean home_holds_none
+X34	it comes home turned, odd number of kinds: never nought; next sheets unlike	at least 1; - + - +	exact	as X33	p13; Lean turned_leaves_one, next_has_the_other_hand
+X35	sine and cosine both felt by two kinds: least weight at mixing 0, 0.1, 0.2, 1	0, 0.177, 0.353, 1.69	computed	tie 2	p14
+X36	one field s sign is a name for 16 parts; for 32 parts and four fields it takes a mirror; room for a fifth	yes; yes; none	exact	-	p19
+X37	kinds in the glow: 28 + 7/8 x 90; without exclusion	106.75; 118	exact	known kinds	p16; Lean kinds
+X38	for matter to be firm exclusion is essential; charged whole-turn things fall as N^(7/5)	-	READ	electric pull	math-ph/0401004, pdf p. 4
+X39	partners: states, left less right	1 8 32 88; 1 0 0 0	exact	firm ties, four like fields; counts are the record s (v23)	p17
+X40	first partner if matter lies within 4e-20 m	7.0 TeV if held firmly, 4.9 at the loosest hold with a second state; next 9.9, 12.1	estimate	width as GIVENS-1044	p17
+X41	fifteen premises: signs speak to	2 (SIDES; the matter half of WORLD, if matter feels the field; second reader)	deduced	-	STATEMENT-998.md, 3

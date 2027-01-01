@@ -48,7 +48,8 @@ sharp sheets or thick, crossing or not, at any angles. m = hidden ways + 2; so 3
   `one_held_wave`). With sheets, corners and no end to the ways: READ, 2306.05456, prop. 3.5, 3.6. *So c(n) beside us
   shares ours.* No wave weighs less than nought.
 - **The loose ones** start at no weight, without a gap, if F grows evenly; under a growing sky at 3/2 of its rate (READ,
-  hep-th/9912118, abstract). That none with weight is held isn't proved for sheets that cross (753).
+  hep-th/9912118, abstract). That none with weight is held isn't proved for sheets that cross (753). *[1055: proved for
+  each wave cut along a sheet, if sheets are thin, square and with like sides; open for the uncut one.]*
 - *Outside the class:* a hidden shape that changes in time holds the wave only nearly; if clocks and rulers fade unlike
   there is no such wave; another law of gravity adds terms.
 ## 2. What must be true by measurement alone

@@ -1,0 +1,106 @@
+what	region	ways let go	along them	sheets through it	s uncut	p d	p w1	p w2	p w3	d dxw1	d dxw2	d dxw3	d w1xw2	d w1xw3	d w2xw3	f dxw1xw2	f dxw1xw3	f dxw2xw3	f w1xw2xw3	g dxw1xw2xw3	d: depth against walls	g: box	product wave: met first	taken once across each of
+place 1	8	depth, wall 1, wall 2, wall 3	-1, -1, -1, -1	0	1	-0.5	-0.5	-0.5	-0.5	0.25	0.25	0.25	0.25	0.25	0.25	-0.125	-0.125	-0.125	-0.125	0.0625	0	-0.25	the wave itself	-
+place 2	7	depth, wall 1, wall 2	-1, -1, -1	1	1	-0.5774	-0.5774	-0.5774	0	0.3333	0.3333	0	0.3333	0	0	-0.1925	0	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 3
+place 3	8	depth, wall 1, wall 2, wall 3	-1, -1, -1, 1	0	1	-0.5	-0.5	-0.5	0.5	0.25	0.25	-0.25	0.25	-0.25	-0.25	-0.125	0.125	0.125	0.125	-0.0625	0	-0.25	the wave itself	-
+place 4	7	depth, wall 1, wall 3	-1, -1, -1	1	1	-0.5774	-0.5774	0	-0.5774	0.3333	0	0.3333	0	0.3333	0	0	-0.1925	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 2
+place 5	5	depth, wall 1	-1, -1	2	1	-0.7071	-0.7071	0	0	0.5	0	0	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 2, wall 3
+place 6	7	depth, wall 1, wall 3	-1, -1, 1	1	1	-0.5774	-0.5774	0	0.5774	0.3333	0	-0.3333	0	-0.3333	0	0	0.1925	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 2
+place 7	8	depth, wall 1, wall 2, wall 3	-1, -1, 1, -1	0	1	-0.5	-0.5	0.5	-0.5	0.25	-0.25	0.25	-0.25	0.25	-0.25	0.125	-0.125	0.125	0.125	-0.0625	0	-0.25	the wave itself	-
+place 8	7	depth, wall 1, wall 2	-1, -1, 1	1	1	-0.5774	-0.5774	0.5774	0	0.3333	-0.3333	0	-0.3333	0	0	0.1925	0	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 3
+place 9	8	depth, wall 1, wall 2, wall 3	-1, -1, 1, 1	0	1	-0.5	-0.5	0.5	0.5	0.25	-0.25	-0.25	-0.25	-0.25	0.25	0.125	0.125	-0.125	-0.125	0.0625	0	-0.25	the wave itself	-
+place 10	7	depth, wall 2, wall 3	-1, -1, -1	1	1	-0.5774	0	-0.5774	-0.5774	0	0.3333	0.3333	0	0	0.3333	0	0	-0.1925	0	0	0.08333	-0.1667	its 1-fold slope	wall 1
+place 11	5	depth, wall 2	-1, -1	2	1	-0.7071	0	-0.7071	0	0	0.5	0	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 1, wall 3
+place 12	7	depth, wall 2, wall 3	-1, -1, 1	1	1	-0.5774	0	-0.5774	0.5774	0	0.3333	-0.3333	0	0	-0.3333	0	0	0.1925	0	0	0.08333	-0.1667	its 1-fold slope	wall 1
+place 13	5	depth, wall 3	-1, -1	2	1	-0.7071	0	0	-0.7071	0	0	0.5	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 1, wall 2
+place 14	2	depth	-1	3	1	-1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.75	0.5	its 3-fold slope	wall 1, wall 2, wall 3
+place 15	5	depth, wall 3	-1, 1	2	1	-0.7071	0	0	0.7071	0	0	-0.5	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 1, wall 2
+place 16	7	depth, wall 2, wall 3	-1, 1, -1	1	1	-0.5774	0	0.5774	-0.5774	0	-0.3333	0.3333	0	0	-0.3333	0	0	0.1925	0	0	0.08333	-0.1667	its 1-fold slope	wall 1
+place 17	5	depth, wall 2	-1, 1	2	1	-0.7071	0	0.7071	0	0	-0.5	0	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 1, wall 3
+place 18	7	depth, wall 2, wall 3	-1, 1, 1	1	1	-0.5774	0	0.5774	0.5774	0	-0.3333	-0.3333	0	0	0.3333	0	0	-0.1925	0	0	0.08333	-0.1667	its 1-fold slope	wall 1
+place 19	8	depth, wall 1, wall 2, wall 3	-1, 1, -1, -1	0	1	-0.5	0.5	-0.5	-0.5	-0.25	0.25	0.25	-0.25	-0.25	0.25	0.125	0.125	-0.125	0.125	-0.0625	0	-0.25	the wave itself	-
+place 20	7	depth, wall 1, wall 2	-1, 1, -1	1	1	-0.5774	0.5774	-0.5774	0	-0.3333	0.3333	0	-0.3333	0	0	0.1925	0	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 3
+place 21	8	depth, wall 1, wall 2, wall 3	-1, 1, -1, 1	0	1	-0.5	0.5	-0.5	0.5	-0.25	0.25	-0.25	-0.25	0.25	-0.25	0.125	-0.125	0.125	-0.125	0.0625	0	-0.25	the wave itself	-
+place 22	7	depth, wall 1, wall 3	-1, 1, -1	1	1	-0.5774	0.5774	0	-0.5774	-0.3333	0	0.3333	0	-0.3333	0	0	0.1925	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 2
+place 23	5	depth, wall 1	-1, 1	2	1	-0.7071	0.7071	0	0	-0.5	0	0	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 2, wall 3
+place 24	7	depth, wall 1, wall 3	-1, 1, 1	1	1	-0.5774	0.5774	0	0.5774	-0.3333	0	-0.3333	0	0.3333	0	0	-0.1925	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 2
+place 25	8	depth, wall 1, wall 2, wall 3	-1, 1, 1, -1	0	1	-0.5	0.5	0.5	-0.5	-0.25	-0.25	0.25	0.25	-0.25	-0.25	-0.125	0.125	0.125	-0.125	0.0625	0	-0.25	the wave itself	-
+place 26	7	depth, wall 1, wall 2	-1, 1, 1	1	1	-0.5774	0.5774	0.5774	0	-0.3333	-0.3333	0	0.3333	0	0	-0.1925	0	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 3
+place 27	8	depth, wall 1, wall 2, wall 3	-1, 1, 1, 1	0	1	-0.5	0.5	0.5	0.5	-0.25	-0.25	-0.25	0.25	0.25	0.25	-0.125	-0.125	-0.125	0.125	-0.0625	0	-0.25	the wave itself	-
+place 28	6	wall 1, wall 2, wall 3	-1, -1, -1	1	1	0	-0.5774	-0.5774	-0.5774	0	0	0	0.3333	0.3333	0.3333	0	0	0	-0.1925	0	-0.25	-0.1667	its 1-fold slope	our plane
+place 29	4	wall 1, wall 2	-1, -1	2	1	0	-0.7071	-0.7071	0	0	0	0	0.5	0	0	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 3
+place 30	6	wall 1, wall 2, wall 3	-1, -1, 1	1	1	0	-0.5774	-0.5774	0.5774	0	0	0	0.3333	-0.3333	-0.3333	0	0	0	0.1925	0	-0.25	-0.1667	its 1-fold slope	our plane
+place 31	4	wall 1, wall 3	-1, -1	2	1	0	-0.7071	0	-0.7071	0	0	0	0	0.5	0	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 2
+place 32	3	wall 1	-1	3	1	0	-1	0	0	0	0	0	0	0	0	0	0	0	0	0	-0.25	0.5	its 3-fold slope	our plane, wall 2, wall 3
+place 33	4	wall 1, wall 3	-1, 1	2	1	0	-0.7071	0	0.7071	0	0	0	0	-0.5	0	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 2
+place 34	6	wall 1, wall 2, wall 3	-1, 1, -1	1	1	0	-0.5774	0.5774	-0.5774	0	0	0	-0.3333	0.3333	-0.3333	0	0	0	0.1925	0	-0.25	-0.1667	its 1-fold slope	our plane
+place 35	4	wall 1, wall 2	-1, 1	2	1	0	-0.7071	0.7071	0	0	0	0	-0.5	0	0	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 3
+place 36	6	wall 1, wall 2, wall 3	-1, 1, 1	1	1	0	-0.5774	0.5774	0.5774	0	0	0	-0.3333	-0.3333	0.3333	0	0	0	-0.1925	0	-0.25	-0.1667	its 1-fold slope	our plane
+place 37	4	wall 2, wall 3	-1, -1	2	1	0	0	-0.7071	-0.7071	0	0	0	0	0	0.5	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 1
+place 38	3	wall 2	-1	3	1	0	0	-1	0	0	0	0	0	0	0	0	0	0	0	0	-0.25	0.5	its 3-fold slope	our plane, wall 1, wall 3
+place 39	4	wall 2, wall 3	-1, 1	2	1	0	0	-0.7071	0.7071	0	0	0	0	0	-0.5	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 1
+place 40	3	wall 3	-1	3	1	0	0	0	-1	0	0	0	0	0	0	0	0	0	0	0	-0.25	0.5	its 3-fold slope	our plane, wall 1, wall 2
+place 41	1	none	-	4	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	its 4-fold slope	our plane, wall 1, wall 2, wall 3
+place 42	3	wall 3	1	3	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	-0.25	0.5	its 3-fold slope	our plane, wall 1, wall 2
+place 43	4	wall 2, wall 3	1, -1	2	1	0	0	0.7071	-0.7071	0	0	0	0	0	-0.5	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 1
+place 44	3	wall 2	1	3	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	-0.25	0.5	its 3-fold slope	our plane, wall 1, wall 3
+place 45	4	wall 2, wall 3	1, 1	2	1	0	0	0.7071	0.7071	0	0	0	0	0	0.5	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 1
+place 46	6	wall 1, wall 2, wall 3	1, -1, -1	1	1	0	0.5774	-0.5774	-0.5774	0	0	0	-0.3333	-0.3333	0.3333	0	0	0	0.1925	0	-0.25	-0.1667	its 1-fold slope	our plane
+place 47	4	wall 1, wall 2	1, -1	2	1	0	0.7071	-0.7071	0	0	0	0	-0.5	0	0	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 3
+place 48	6	wall 1, wall 2, wall 3	1, -1, 1	1	1	0	0.5774	-0.5774	0.5774	0	0	0	-0.3333	0.3333	-0.3333	0	0	0	-0.1925	0	-0.25	-0.1667	its 1-fold slope	our plane
+place 49	4	wall 1, wall 3	1, -1	2	1	0	0.7071	0	-0.7071	0	0	0	0	-0.5	0	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 2
+place 50	3	wall 1	1	3	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	-0.25	0.5	its 3-fold slope	our plane, wall 2, wall 3
+place 51	4	wall 1, wall 3	1, 1	2	1	0	0.7071	0	0.7071	0	0	0	0	0.5	0	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 2
+place 52	6	wall 1, wall 2, wall 3	1, 1, -1	1	1	0	0.5774	0.5774	-0.5774	0	0	0	0.3333	-0.3333	-0.3333	0	0	0	-0.1925	0	-0.25	-0.1667	its 1-fold slope	our plane
+place 53	4	wall 1, wall 2	1, 1	2	1	0	0.7071	0.7071	0	0	0	0	0.5	0	0	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 3
+place 54	6	wall 1, wall 2, wall 3	1, 1, 1	1	1	0	0.5774	0.5774	0.5774	0	0	0	0.3333	0.3333	0.3333	0	0	0	0.1925	0	-0.25	-0.1667	its 1-fold slope	our plane
+place 55	8	depth, wall 1, wall 2, wall 3	1, -1, -1, -1	0	1	0.5	-0.5	-0.5	-0.5	-0.25	-0.25	-0.25	0.25	0.25	0.25	0.125	0.125	0.125	-0.125	-0.0625	0	-0.25	the wave itself	-
+place 56	7	depth, wall 1, wall 2	1, -1, -1	1	1	0.5774	-0.5774	-0.5774	0	-0.3333	-0.3333	0	0.3333	0	0	0.1925	0	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 3
+place 57	8	depth, wall 1, wall 2, wall 3	1, -1, -1, 1	0	1	0.5	-0.5	-0.5	0.5	-0.25	-0.25	0.25	0.25	-0.25	-0.25	0.125	-0.125	-0.125	0.125	0.0625	0	-0.25	the wave itself	-
+place 58	7	depth, wall 1, wall 3	1, -1, -1	1	1	0.5774	-0.5774	0	-0.5774	-0.3333	0	-0.3333	0	0.3333	0	0	0.1925	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 2
+place 59	5	depth, wall 1	1, -1	2	1	0.7071	-0.7071	0	0	-0.5	0	0	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 2, wall 3
+place 60	7	depth, wall 1, wall 3	1, -1, 1	1	1	0.5774	-0.5774	0	0.5774	-0.3333	0	0.3333	0	-0.3333	0	0	-0.1925	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 2
+place 61	8	depth, wall 1, wall 2, wall 3	1, -1, 1, -1	0	1	0.5	-0.5	0.5	-0.5	-0.25	0.25	-0.25	-0.25	0.25	-0.25	-0.125	0.125	-0.125	0.125	0.0625	0	-0.25	the wave itself	-
+place 62	7	depth, wall 1, wall 2	1, -1, 1	1	1	0.5774	-0.5774	0.5774	0	-0.3333	0.3333	0	-0.3333	0	0	-0.1925	0	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 3
+place 63	8	depth, wall 1, wall 2, wall 3	1, -1, 1, 1	0	1	0.5	-0.5	0.5	0.5	-0.25	0.25	0.25	-0.25	-0.25	0.25	-0.125	-0.125	0.125	-0.125	-0.0625	0	-0.25	the wave itself	-
+place 64	7	depth, wall 2, wall 3	1, -1, -1	1	1	0.5774	0	-0.5774	-0.5774	0	-0.3333	-0.3333	0	0	0.3333	0	0	0.1925	0	0	0.08333	-0.1667	its 1-fold slope	wall 1
+place 65	5	depth, wall 2	1, -1	2	1	0.7071	0	-0.7071	0	0	-0.5	0	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 1, wall 3
+place 66	7	depth, wall 2, wall 3	1, -1, 1	1	1	0.5774	0	-0.5774	0.5774	0	-0.3333	0.3333	0	0	-0.3333	0	0	-0.1925	0	0	0.08333	-0.1667	its 1-fold slope	wall 1
+place 67	5	depth, wall 3	1, -1	2	1	0.7071	0	0	-0.7071	0	0	-0.5	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 1, wall 2
+place 68	2	depth	1	3	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.75	0.5	its 3-fold slope	wall 1, wall 2, wall 3
+place 69	5	depth, wall 3	1, 1	2	1	0.7071	0	0	0.7071	0	0	0.5	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 1, wall 2
+place 70	7	depth, wall 2, wall 3	1, 1, -1	1	1	0.5774	0	0.5774	-0.5774	0	0.3333	-0.3333	0	0	-0.3333	0	0	-0.1925	0	0	0.08333	-0.1667	its 1-fold slope	wall 1
+place 71	5	depth, wall 2	1, 1	2	1	0.7071	0	0.7071	0	0	0.5	0	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 1, wall 3
+place 72	7	depth, wall 2, wall 3	1, 1, 1	1	1	0.5774	0	0.5774	0.5774	0	0.3333	0.3333	0	0	0.3333	0	0	0.1925	0	0	0.08333	-0.1667	its 1-fold slope	wall 1
+place 73	8	depth, wall 1, wall 2, wall 3	1, 1, -1, -1	0	1	0.5	0.5	-0.5	-0.5	0.25	-0.25	-0.25	-0.25	-0.25	0.25	-0.125	-0.125	0.125	0.125	0.0625	0	-0.25	the wave itself	-
+place 74	7	depth, wall 1, wall 2	1, 1, -1	1	1	0.5774	0.5774	-0.5774	0	0.3333	-0.3333	0	-0.3333	0	0	-0.1925	0	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 3
+place 75	8	depth, wall 1, wall 2, wall 3	1, 1, -1, 1	0	1	0.5	0.5	-0.5	0.5	0.25	-0.25	0.25	-0.25	0.25	-0.25	-0.125	0.125	-0.125	-0.125	-0.0625	0	-0.25	the wave itself	-
+place 76	7	depth, wall 1, wall 3	1, 1, -1	1	1	0.5774	0.5774	0	-0.5774	0.3333	0	-0.3333	0	-0.3333	0	0	-0.1925	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 2
+place 77	5	depth, wall 1	1, 1	2	1	0.7071	0.7071	0	0	0.5	0	0	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 2, wall 3
+place 78	7	depth, wall 1, wall 3	1, 1, 1	1	1	0.5774	0.5774	0	0.5774	0.3333	0	0.3333	0	0.3333	0	0	0.1925	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 2
+place 79	8	depth, wall 1, wall 2, wall 3	1, 1, 1, -1	0	1	0.5	0.5	0.5	-0.5	0.25	0.25	-0.25	0.25	-0.25	-0.25	0.125	-0.125	-0.125	-0.125	-0.0625	0	-0.25	the wave itself	-
+place 80	7	depth, wall 1, wall 2	1, 1, 1	1	1	0.5774	0.5774	0.5774	0	0.3333	0.3333	0	0.3333	0	0	0.1925	0	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 3
+place 81	8	depth, wall 1, wall 2, wall 3	1, 1, 1, 1	0	1	0.5	0.5	0.5	0.5	0.25	0.25	0.25	0.25	0.25	0.25	0.125	0.125	0.125	0.125	0.0625	0	-0.25	the wave itself	-
+1.1	1	none	-	4	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	its 4-fold slope	our plane, wall 1, wall 2, wall 3
+1.2	1	none	-	4	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	its 4-fold slope	our plane, wall 1, wall 2, wall 3
+1.3	1	none	-	4	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	its 4-fold slope	our plane, wall 1, wall 2, wall 3
+2.1	2	depth	4.424e+05	3	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.75	0.5	its 3-fold slope	wall 1, wall 2, wall 3
+2.2	2	depth	2.549e-08	3	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.75	0.5	its 3-fold slope	wall 1, wall 2, wall 3
+2.3	2	depth	5.185e+21	3	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.75	0.5	its 3-fold slope	wall 1, wall 2, wall 3
+3.1	3	wall 1	4.424e+05	3	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	-0.25	0.5	its 3-fold slope	our plane, wall 2, wall 3
+3.2	3	wall 1	1	3	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	-0.25	0.5	its 3-fold slope	our plane, wall 2, wall 3
+3.3	3	wall 1	2.688e+43	3	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	-0.25	0.5	its 3-fold slope	our plane, wall 2, wall 3
+4.1	4	wall 1, wall 2	2.426e+08, 2.426e+08	2	1	0	0.7071	0.7071	0	0	0	0	0.5	0	0	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 3
+4.2	4	wall 1, wall 2	1, 1	2	1	0	0.7071	0.7071	0	0	0	0	0.5	0	0	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 3
+4.3	4	wall 1, wall 2	6.102e+38, 6.102e+38	2	1	0	0.7071	0.7071	0	0	0	0	0.5	0	0	0	0	0	0	0	-0.25	0	its 2-fold slope	our plane, wall 3
+5.1	5	depth, wall 1	2.426e+08, 2.426e+08	2	1	0.7071	0.7071	0	0	0.5	0	0	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 2, wall 3
+5.2	5	depth, wall 1	2.549e-08, 1	2	1	2.549e-08	1	0	0	2.549e-08	0	0	0	0	0	0	0	0	0	0	-0.25	0.5	its 2-fold slope	wall 2, wall 3
+5.3	5	depth, wall 1	1.177e+17, 1.177e+17	2	1	0.7071	0.7071	0	0	0.5	0	0	0	0	0	0	0	0	0	0	0.25	0	its 2-fold slope	wall 2, wall 3
+6.1	6	wall 1, wall 2, wall 3	3.562e+12, 3.562e+12, 3.562e+12	1	1	0	0.5774	0.5774	0.5774	0	0	0	0.3333	0.3333	0.3333	0	0	0	0.1925	0	-0.25	-0.1667	its 1-fold slope	our plane
+6.2	6	wall 1, wall 2, wall 3	1, 1, 1	1	1	0	0.5774	0.5774	0.5774	0	0	0	0.3333	0.3333	0.3333	0	0	0	0.1925	0	-0.25	-0.1667	its 1-fold slope	our plane
+6.3	6	wall 1, wall 2, wall 3	1.974e+47, 1.974e+47, 1.974e+47	1	1	0	0.5774	0.5774	0.5774	0	0	0	0.3333	0.3333	0.3333	0	0	0	0.1925	0	-0.25	-0.1667	its 1-fold slope	our plane
+7.1	7	depth, wall 1, wall 2	3.562e+12, 3.562e+12, 3.562e+12	1	1	0.5774	0.5774	0.5774	0	0.3333	0.3333	0	0.3333	0	0	0.1925	0	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 3
+7.2	7	depth, wall 1, wall 2	2.549e-08, 1, 1	1	1	1.802e-08	0.7071	0.7071	0	1.274e-08	1.274e-08	0	0.5	0	0	9.011e-09	0	0	0	0	-0.25	0	its 1-fold slope	wall 3
+7.3	7	depth, wall 1, wall 2	3.807e+25, 3.807e+25, 3.807e+25	1	1	0.5774	0.5774	0.5774	0	0.3333	0.3333	0	0.3333	0	0	0.1925	0	0	0	0	0.08333	-0.1667	its 1-fold slope	wall 3
+8.1	8	depth, wall 1, wall 2, wall 3	1.106e+05, 1.106e+05, 1.106e+05, 1.106e+05	0	1	0.5	0.5	0.5	0.5	0.25	0.25	0.25	0.25	0.25	0.25	0.125	0.125	0.125	0.125	0.0625	0	-0.25	the wave itself	-
+8.2	8	depth, wall 1, wall 2, wall 3	2.549e-08, 1, 1, 1	0	1	1.472e-08	0.5774	0.5774	0.5774	8.496e-09	8.496e-09	8.496e-09	0.3333	0.3333	0.3333	4.905e-09	4.905e-09	4.905e-09	0.1925	2.832e-09	-0.25	-0.1667	the wave itself	-
+8.3	8	depth, wall 1, wall 2, wall 3	1.385e+34, 1.385e+34, 1.385e+34, 1.385e+34	0	1	0.5	0.5	0.5	0.5	0.25	0.25	0.25	0.25	0.25	0.25	0.125	0.125	0.125	0.125	0.0625	0	-0.25	the wave itself	-

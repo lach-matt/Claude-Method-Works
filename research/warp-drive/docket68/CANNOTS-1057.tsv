@@ -1,0 +1,213 @@
+sort	id	what	value or place	how sure	where
+check	k01	rays enough to fix the shape but for its size (ways, amounts, free rays): [(3, 6, 5), (4, 10, 9), (5, 15, 14), (8, 36, 35)]	holds	exact	lemmas/cannots_1057.py
+check	k02	none of the 35 rays is idle: any one out leaves 34	holds	exact	lemmas/cannots_1057.py
+check	k03	one way let go fixes 7 of the 8 slopes of the size, two ways all 8: then the size is one number for the whole	holds	computed	lemmas/cannots_1057.py
+check	k04	class F: a signal through the bulk never beats light along the plane (4000 ways over, 0 quicker)	holds	computed	lemmas/cannots_1057.py
+check	k05	two bulks with every cone alike (those of bare flat space) and unlike hills: kappa V = -0.81 and -108.80	holds	computed	lemmas/cannots_1057.py
+check	k06	class F, own bend code in eight: kappa V = 3(F lap F - 7|slope F|^2), kappa gamma slopes = 6 bend F/F, read off the shape alone; worst miss 4e-14	holds	computed	lemmas/cannots_1057.py
+check	k07	any shape, four fields crooked at will: one reading each in 300 tries, worst miss 2e-06	holds	computed	lemmas/cannots_1057.py
+check	k08	the one tie (all four slopes alike) is settled by time's sign: stiffness above nought leaves one reading	holds	computed	lemmas/cannots_1057.py
+check	k09	four fields and a hill fill 27 of 36 numbers a spot: 9 sums of the bend must be nought	holds	computed	lemmas/cannots_1057.py
+check	k10	all three times as long: the same answers to every yes/no, the hill a ninth; V times length^2 is what falls out	holds	computed	lemmas/cannots_1057.py
+check	k11	«can't feel size» gives one exact amount in eight: 3/14; in four 1/6	holds	exact	lemmas/cannots_1057.py
+check	k12	16 pulls felt on the plane give the pace at 8 depths and the hill there, kappa V = ['-0.8156', '-4.077', '-5.125', '-5.511']; miss 4.0e-104	holds	computed	lemmas/cannots_1057.py
+check	k13	figures each pull must have for the hill to 1 in 100, at 3 to 8 depths half a length apart: [8, 9, 12, 14, 17, 20]; at 8: 16 pulls, 1063 yes/no	holds	computed	lemmas/cannots_1057.py
+check	k14	extra pull times distance at three evenly spaced distances: first x third is never under second squared (500 mixes); a mix with one part under nought breaks it	holds	computed	lemmas/cannots_1057.py
+check	k15	1 in 100 is 6.64 bits, 7 yes/no: 245 a piece for reach, 56 for free fall, 7 once; for the bend to 1 in 100 at a tenth of a bend length the shape has to be known to 2.5e-05, 15.3 bits, 16 yes/no: 560 + 128 = 688 a piece	holds	computed	lemmas/cannots_1057.py
+check	k16	N spots in flat eight: N(N-1)/2 answers carry under 8 N log2(48 N) bits: for a million 5.0e+11 answers, 2.0e+08 bits; a README's 2.5e28 bits ask for 3.5e+25 spots at the least	holds	computed	lemmas/cannots_1057.py
+check	k17	halvings to 0.667 nm: 13.96 from 10.607 um, 14.42 from 14.6 um; weighing 4.8e+08 times finer; at the pace of 2006 to 2020 (56 to 38.6 um) some 355 years	holds	computed	lemmas/cannots_1057.py
+check	k18	grain and walls' reach times s, l times s^3: our gravity stays (942, L297), so not even with our gravity known do ratios tell l	holds	exact	lemmas/cannots_1057.py
+check	k19	sixteen patterns, joined, stay sixteen: 4 bits; as doors laid over one another they part all 16 rooms: 2^16 patterns, 16 bits; the g's own sum is in none of the other fifteen	holds	exact	lemmas/cannots_1057.py
+check	k20	92 laws and 61 rows by kind (laws, rows): {'S': (9, 2), 'R': (1, 3), 'N': (10, 22), 'C': (6, 9), 'Q': (14, 1), 'U': (6, 8), 'A': (46, 16)}; cannots 91; of the hidden ways' own mirrors 5; with a size 10	holds	computed	lemmas/cannots_1057.py
+check	k21	two shapes at once: what can be reached in either has a border that is no cone of any one shape (6 of 6 amounts ruled out)	holds	computed	lemmas/cannots_1057.py
+check	k22	time as a ring: every spot reaches every other, every answer is 1, and no bit is left; within one patch the cones are there as ever	holds	exact	lemmas/cannots_1057.py
+check	k23	the least plane of points and lines: 49 yes/no give coordinates, and the numbers that fall out are just 0 and 1	holds	exact	lemmas/cannots_1057.py
+check	k24	156 grains a piece tell a length to 0.0100 in eight (the room to 1/sqrt(n))	holds	computed	lemmas/cannots_1057.py
+check	k25	kappa V = three times the bend's fourfold value, which is its least one while no field changes in time; worst miss 4e-15	holds	computed	lemmas/cannots_1057.py
+Lean	cone_fixes	a table that is nought along 35 rays is the cone's own, times one number	passes	exact	lemmas/Cannots1057.lean
+Lean	cone_needs_each	one ray left out lets another table pass	passes	exact	lemmas/Cannots1057.lean
+Lean	ray_count	2*7 + 21 = 36 - 1	passes	exact	lemmas/Cannots1057.lean
+Lean	two_split	two readings of the hill need 4 + 4 ways	passes	exact	lemmas/Cannots1057.lean
+Lean	nine_sums	36 - (26 + 1) = 9	passes	exact	lemmas/Cannots1057.lean
+Lean	joined_sixteen	sixteen patterns joined are of the sixteen	passes	exact	lemmas/Cannots1057.lean
+Lean	kept_one	the g's sum is in none of the other fifteen	passes	exact	lemmas/Cannots1057.lean
+Lean	blind	answers alike at every size give no size	passes	exact	lemmas/Cannots1057.lean
+Lean	ladder	after any «not above» two lengths are open	passes	exact	lemmas/Cannots1057.lean
+source	1903.11544	shape but for one size from reach, past and future told apart, more than two directions	Theorem 1, sec. 2	READ	arxiv.org
+source	1903.11544	that a finite order fixes a shape nearly is the «fundamental conjecture»; layered orders outnumber all spaces	sec. 3, 3.1	READ	arxiv.org
+source	1102.0936	the same for n directions, and the number of directions falls out, too	Theorem 2, Cor. 3, Prop. 4	READ	arxiv.org
+source	Zeeman 1964; Hawking, King, McCarthy 1976; Malament 1977	the first prints	as told in the two above	not opened themselves	docket68
+source	2112.14063	light's cones and free ways fix a Weyl shape; no second clock effect: a shape of Einstein's kind	p. 27, 28	READ	arxiv.org
+source	2001.01494	that compatible cones and free ways have such a shape (proof)	abstract, p. 1, 2	READ	arxiv.org
+source	math/0105155	space of three directions or more: always numbers; a plane only with Desargues' rule	p. 19	READ	arxiv.org
+source	1712.04800	a x b = b x a just with Pappus' rule	p. 1, 5	READ	arxiv.org
+source	quant-ph/0008019	Piron's four rules and his representation theorem; Gleason	sec. 4.1	READ	arxiv.org
+source	math/9504224	Soler: real, complex or quaternion numbers alone	1.3, p. 3	READ	arxiv.org
+source	2411.15300	0.518148806(24), 1.41262528(29); gaps put in; 38 points shut out at the last step, 33 with a full certificate	abstract, tables 1, 6, p. 23	READ	arxiv.org
+source	1603.04436	0.5181489(10), 1.412625(10), eight years before	abstract	READ	arxiv.org
+source	2102.08951	bounds with gravity, D = 5 to 12; Regge growth and weak coupling as postulates; eight: g2 over -5.6 in 8 pi G/M^2, own corner of table 3	sec. 2.1, 3.4, table 3	READ; the corner computed	arxiv.org
+source	1407.5597	pulls of other form than Einstein's let something arrive too early, unless heavy partners of higher spin are there	abstract	READ	arxiv.org
+source	1503.06311	one field read off the shape in any number of directions, with a given hill	abstract, Theorem 4	READ	arxiv.org
+source	1507.03093	as many fields as directions: any shape is a solution, with its own hill	p. 3, 4	READ	arxiv.org
+source	math/9906118	the spectral measure on a half-line fixes the potential	abstract	READ	arxiv.org
+source	1908.11575	orders told by signs of polynomials: at most n^((1+o(1)) d n); the plain bound (12 D k n)^(dn)	Theorem 1.2, 1.5, A.1	READ	arxiv.org
+source	gr-qc/9410047	a trembling shape blurs light's cone	abstract	READ	arxiv.org
+source	hep-ph/0611184; 2002.11761	strength one out over 56 um (2006), 38.6 um (2020)	abstracts	READ	arxiv.org
+source	BULKLAW-1047.md	(B1), b04, (N2), part 6	-	record	docket68
+source	CLOUD-972.md	class F; 6 bend F/F	-	record	docket68
+source	LENGTH-942.md; LAWS-962.tsv L297	stretch s, s, s^3	-	record	docket68
+source	CHECK-SHORTGRAV-1049.md	14.6 um; finer and not closer	-	record	docket68
+source	CHECK-HOLES-1051.md	no new way without a loop (gr-qc/9406053)	-	record	docket68
+law sorted	L216	Light that goes in closing and comes out opening has met energy below nought, 4w²E at the least	below nought never	one hand	sort_1057.py
+law sorted	L217	Any empty five-dimensional shape, set in 638's walls, solves the law in eight	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L218	A magnetic charge can't leave our plane but in whole steps	kept, or whole steps	one hand	sort_1057.py
+law sorted	L219	Only the whole offset can be seen, its split is the witness's	only one, or no break	one hand	sort_1057.py
+law sorted	L220	Nothing done on one side alone makes sharing	reach	one hand	sort_1057.py
+law sorted	L221	A piece of matter in a neighbour of R times our gravity weighs √R here; a room as full as ours R²	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L222	Own Planck length squared = l₈⁶ over the room that gravity's full wave fills	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L223	A hole's field tears pairs of magnetic charges out of nothing, at odds that fall as e to a ring's cost	no cannot: amount, likeness, thing that exists, with a size in it	one hand	sort_1057.py
+law sorted	L224	The hierarchy law: seven of the twenty containments hold in every table	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L225	One strength of gravity, G₅, for every cell with like walls	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L226	The first law fixes E(N) and joins the two ends to 2.2e-4	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L227	c from gravity, h and the Planck length; 4 ln 2 cells a bit	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L228	A bound body's inertia is its rest energy (von Laue)	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L229	One number places a universe: gravity x², Planck length x, light x by the shared beat, the beat 1	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L230	Sheets at right angles share out the bulk's bend: 1/ℓ² off our plane, 1/a² more off each wall	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L231	At least five different leaks are needed, or the light field drags our plane along	below nought never	one hand	sort_1057.py
+law sorted	L232	The bulk's moves: 36, 28, 21, 15, 10; mirrors and exchanges 96, none of order five	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L233	What pushes across the depth holds gravity closer to a plane; what pulls along it lets it spread	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L234	The strongest gravity comes where all four sheets push alike: (15/32) G₈ κ⁴	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L235	A plane has no depth of its own: whatever is alike on it weighs as x⁴	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L236	Light's speed by shared marks changes only with weight plus push: ∇·(A⁴∇c) = 8πG₈/c⁴ A⁴ c(ρ + p)	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L237	What can hold a small hole: energy less outward push plus twice the sideways push; lines at rest hold most	below nought never	one hand	sort_1057.py
+law sorted	L238	A large hole pushed a little off our plane comes back	below nought never	one hand	sort_1057.py
+law sorted	L239	With nothing outside it the whole has total nought and doesn't change; if anything moves in it, it is a superposition	kept, or whole steps	one hand	sort_1057.py
+law sorted	L240	Two signs sit in the cross term of two fields, and gravity weighs it	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L241	To hold gravity to a universe its offset has to be nought or more	below nought never	one hand	sort_1057.py
+law sorted	L242	If gravity alone holds a way open, what one side gains the other loses, in what the law counts	kept, or whole steps	one hand	sort_1057.py
+law sorted	L243	Every round opening held fixed has the same draw to fill, 2E for each mouth radius: heat times room, or a tension	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L244	An empty mouth that keeps its shape has its full pull, whatever is inside; what waits there nears by e each clock	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L245	A throat of one size passes no energy in sum	kept, or whole steps	one hand	sort_1057.py
+law sorted	L246	Gravity here is the bulk's times 15/(2 l a³); hidden motion shows as mass, never below nought	below nought never	one hand	sort_1057.py
+law sorted	L247	Of all fields of lines only the slope of a one-number field makes a wall that looks alike to all who run along it	sign, turn or stretch	one hand	sort_1057.py
+law sorted	L248	Two planes that each keep their own gravity can't meet smoothly	only one, or no break	one hand	sort_1057.py
+law sorted	L249	Nothing that can carry something over whatever the state fails to carry something back	quanta's own	one hand	sort_1057.py
+law sorted	L250	Free things of a hole's energy, in its room, hold N to the power 3/4 of its N bits	quanta's own	one hand	sort_1057.py
+law sorted	L251	A moment can't turn a quantum back as a hill can	quanta's own	one hand	sort_1057.py
+law sorted	L252	Light has a hill at every round mouth held fixed; heavy things have none	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L253	A still, open way with no face that swallows nothing lets as much back as over	kept, or whole steps	one hand	sort_1057.py
+law sorted	L254	Sharing alone, with no term between the sides, pulls with nought	quanta's own	one hand	sort_1057.py
+law sorted	L255	Things at rest can't hold a hole in empty bulk every way: the four holds add up to nought	only one, or no break	one hand	sort_1057.py
+law sorted	L256	A smooth value at rest is the same on both sides of a face, so it can't turn its sign there	sign, turn or stretch	one hand	sort_1057.py
+law sorted	L257	A shape that is its own mirror sends half to each plane, as a mean	sign, turn or stretch; the hidden ways' own mirrors	one hand	sort_1057.py
+law sorted	L258	At the exact centre a push to one side is nought, a tension or a bend isn't	sign, turn or stretch; the hidden ways' own mirrors	one hand	sort_1057.py
+law sorted	L259	A gap that stands still is a strip that isn't bent, and needs one field for both	only one, or no break	one hand	sort_1057.py
+law sorted	L260	Gravity and the two least steps, electric and magnetic, make the Planck length: l_P² = 2 G e g/c⁴	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L261	The shape of 638 has one crossing and no neighbour; along a wall gravity falls as e^(-2d/a)	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L262	Every departure here has a lawful arrival that is its image, last part first	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L263	Weight + push = warmth × disorder, at one warmth, in the bulk as on our plane	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L264	The nine laws of fluids hold in seven directions of space; a load in the depth weighs its energy less three times its push	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L265	Each sheet pushes on seven sizes and leaves out the one that leads off it; so four sizes are a place's address	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L266	At rest 28 of gravity's 36 parts are nought, each kept so by two mirrors	sign, turn or stretch; the hidden ways' own mirrors	one hand	sort_1057.py
+law sorted	L267	There are 81 places and 8 regions in the one arrangement as built	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L268	Fifteen moves are common to three walls' bulk and to hydrogen; our plane leaves ten	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L269	One counting law with one dial gives hydrogen's places (0), light's waves (1), gravity's (2) on a closed sky	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L270	25 of the table's 36 gaps are orbits that a pull as 1/r² doesn't make	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L271	An atom's neutron number is heavies less lights less charge; the weak force's Z sees −N/2	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L272	With all three neutrinos over 33 MeV no spare neutron that is held can decay	below nought never, with a size in it	one hand	sort_1057.py
+law sorted	L273	Where one pole fixes all the others, any two parts share one bit and no more	quanta's own	one hand	sort_1057.py
+law sorted	L274	Even heat throws off hands and opposites alike; two rooms never sort in one passage	sign, turn or stretch	one hand	sort_1057.py
+law sorted	L275	Growing is going outward: a plane's size is its place in the depth	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L276	Of all that lies beyond us we feel one number, and it thins as heat does	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L277	Back is x(n): a wall run backward is ours after half a turn, by any law of the bulk	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L278	No term of the sum gives anything to another unless the law has a piece between them	quanta's own	one hand	sort_1057.py
+law sorted	L279	The eight ties close only with the 1/6 of Einstein's law, and with sheets only if inertia is tension	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L280	One leap between arrangements unlike by Q quanta is weakened by e^(−Q/2); a row of small steps adds up	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L281	Across any straight cut of our own sky a boost rules the pattern of what is shared	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L282	Between the planes one boost rules the sharing across a cut to 2 parts in 1e8, for waves no longer than the hole	no cannot: amount, likeness, thing that exists, with a size in it	one hand	sort_1057.py
+law sorted	L283	No move that keeps the law changes an amount	sign, turn or stretch	one hand	sort_1057.py
+law sorted	L284	One corner of four sheets in the empty bulk is 36 numbers: 26 say where, ten say what	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L285	The same ten moves make two waves share, say how much, and lead from any quiet state to any other	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L286	What two share fully no third shares in	quanta's own	one hand	sort_1057.py
+law sorted	L287	In our own plane the Higgs gives ℓ no foot, at any ℓ	only one, or no break, with a size in it	one hand	sort_1057.py
+law sorted	L288	By Einstein's law no bulk can lie at rest while anything that weighs fills our sky	below nought never	one hand	sort_1057.py
+law sorted	L289	At a moment of rest the bend of room pays for all the energy there	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L290	If all draws, thins out nowhere, and every moment settles what comes, nothing lasts for ever	below nought never	one hand	sort_1057.py
+law sorted	L291	Never both: no patch has a settled place and a settled push	quanta's own, with a size in it	one hand	sort_1057.py
+law sorted	L292	At every spot at least 27 of 28 numbers of the shape are open	quanta's own	one hand	sort_1057.py
+law sorted	L293	Einstein's law holds each single time, not only on the mean	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L294	If gravity isn't quantum it trembles by itself, or follows only averages or records	quanta's own	one hand	sort_1057.py
+law sorted	L295	Two things that act on each other have one quantum; ℓ read off the shape is quantum just when gravity is	quanta's own	one hand	sort_1057.py
+law sorted	L296	ℓ itself doesn't slide in time or place; what one reads close up does	only one, or no break	one hand	sort_1057.py
+law sorted	L297	Stretch grain and walls by s and ℓ by s³: gravity stays, so ratios among reaches, or among walls, never tell ℓ	sign, turn or stretch	one hand	sort_1057.py
+law sorted	L298	What can take the README's energy over also lets n's sky weigh on ours	quanta's own	one hand	sort_1057.py
+law sorted	L299	Two arrangements of one sum don't pull on each other	quanta's own	one hand	sort_1057.py
+law sorted	L300	The opening is the write just when each README goes to its own hole and all else ends alike	quanta's own	one hand	sort_1057.py
+law sorted	L301	3/14 is the one number at which a field can't feel size	sign, turn or stretch	one hand	sort_1057.py
+law sorted	L302	What has the sixteen pairs is one quantum of ten flat directions	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L303	D + 1 marks fix a place in D hidden directions; we and one place on each wall do	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L304	With the README's weight in, the hole's own clock rules what its face parts	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L305	What a past moment shares never leaves the whole; it can be met, not changed	kept, or whole steps	one hand	sort_1057.py
+law sorted	L306	Two universes in a bulk have 36 numbers: ten, ten, and sixteen for how they lie; a next step along a wall comes on straight or leaning walls	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+law sorted	L307	No edge of a region makes a far pull stronger; nothing in our bulk gives the hint	below nought never	one hand	sort_1057.py
+row sorted	G2	By Einstein's law an empty round hole with a face of 4N ln 2 least areas weighs (459,404,000 ± 5,000) J times √N in four directions, as well	no cannot: amount, likeness, thing that exists, with a size in it	one hand	sort_1057.py
+row sorted	H2tu	Any plane that runs unbent through the middle of a round hole meets its edge in a round rim of the hole's own radius, told by the rulers of 	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	O1bs	By Einstein's law the bend of space is finite on the edge of an empty round hole of five directions and outside it. Inside, in QB's bounce w	only one, or no break	one hand	sort_1057.py
+row sorted	O1cs	By Einstein's law a free way that stays outside an empty round hole of five directions never ends. One that goes in is, in QB's bounce, at t	only one, or no break	one hand	sort_1057.py
+row sorted	O1b	By Einstein's law in our own four directions, too, the bend of space is finite on the edge of an empty round hole and outside it. Inside, in	only one, or no break	one hand	sort_1057.py
+row sorted	O1c	By Einstein's law in our own four directions, too, a free way that stays outside an empty round hole never ends. One that goes in is, in QB'	only one, or no break	one hand	sort_1057.py
+row sorted	O2	By Einstein's law an empty round hole at rest pulls at its edge, told from far off, with c²/r in five directions and with c²/2r in four: nev	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	O3	In our own four directions an empty round hole that is shaken a little settles, by the whole of Einstein's law, to a round one or to a slowl	below nought never	one hand	sort_1057.py
+row sorted	O3gs	By Einstein's law, to first order, every shake of the shape of an empty round hole of five directions dies away outside it. Only its weight 	below nought never	one hand	sort_1057.py
+row sorted	O3g	By Einstein's law, to first order, every shake of the shape of an empty round hole of our own four directions dies away. Only its weight or 	below nought never	one hand	sort_1057.py
+row sorted	Z1q	By Einstein's law, on a thin plane in an empty bulk that is alike on its two sides, what its matter brings along a ray of light is its own b	below nought never	one hand	sort_1057.py
+row sorted	Z1ts	By Einstein's law, before quanta, a ray of light meets nought everywhere round an empty round hole, in any number of directions. On an unben	below nought never	one hand	sort_1057.py
+row sorted	Z1t	Before quanta a ray of light meets nought wherever the bulk is empty by Einstein's law, whatever the hole's width and shape and however the 	below nought never	one hand	sort_1057.py
+row sorted	Z2rs	By Einstein's law, before quanta, the null energy along the radius of an empty round hole of five directions adds up to nought, in the bulk 	below nought never	one hand	sort_1057.py
+row sorted	Z2r	By Einstein's law, before quanta, the null energy that a ray meets on its whole way to a hole adds up to nought in an empty bulk, however wi	below nought never	one hand	sort_1057.py
+row sorted	Z3a	Before quanta a ray of light meets less than nought at no point of plain matter. And over a whole ray without end either way the one plain f	below nought never, with a size in it	one hand	sort_1057.py
+row sorted	Z3bs	By Einstein's law, before quanta, a hole into which only light falls gives a ray nowhere less than nought outside its quantum part. So if ra	below nought never	one hand	sort_1057.py
+row sorted	Z3b	By Einstein's law, before quanta, no ray meets less than nought outside a hole's quantum part, whatever its width and shape, if only light f	below nought never	one hand	sort_1057.py
+row sorted	Z3q	By Einstein's law a ray meets nought round an empty round hole. Inside, in QB's bounce with a bell-shaped wave, it finds at first a little o	below nought never	one hand	sort_1057.py
+row sorted	Z3c	Before quanta a dark energy of plain fields, not tied to the bend and trading nothing with the rest, never falls below w = −1 while it weigh	below nought never	one hand	sort_1057.py
+row sorted	Z3d	By DESI's four best fits with a changing dark energy all that fills our sky, taken together, has had weight plus push of at least 0.42 of it	below nought never	one hand	sort_1057.py
+row sorted	B2	Near any analytic plane that meets B1's two equations there is, by Einstein's law, a bulk with nothing but gravity in it, and among analytic	only one, or no break	one hand	sort_1057.py
+row sorted	B2ts	By Einstein's law the round, empty hole in five directions is its own mirror image across its middle, so a plane lying there bends nowhere a	sign, turn or stretch; the hidden ways' own mirrors	one hand	sort_1057.py
+row sorted	B2t	By Einstein's law, on a plane whose bulk bends in evenly, alike on both sides, a hole 0.07 to 20 ell wide has an empty bulk of its own that 	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	B4a	A sky that goes on for ever on every side has one far end, whatever hidden ways it has; and two places whose light gets away into it are joi	reach	one hand	sort_1057.py
+row sorted	B4ds	By Einstein's law in five directions a flash of light in waves far shorter than the hole, kept to a flat sheet and closing in on one point e	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	B4d	By Einstein's law, in a bulk that bends evenly away from a plane, alike on both sides, enough of a plain field without weight that closes in	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	B5a	By Einstein's law a flat plane from which the bulk shrinks away on both sides has a push above nought, and with only plain matter on it each	below nought never	one hand	sort_1057.py
+row sorted	B5cs	At any position n with a plane of plain stuff, a ray of light that crosses that plane gathers n's own push and what plain matter or light la	below nought never	one hand	sort_1057.py
+row sorted	B5c	A ray of light that crosses position n's plane where a wide hole's README lands gathers that plane's own push with no matter there: by Einst	below nought never	one hand	sort_1057.py
+row sorted	B5pu	Within one universe position n's matter is of our kinds, as far as anyone has seen; and in plain matter weight plus push is nowhere below no	below nought never	one hand	sort_1057.py
+row sorted	B5px	In plain matter weight plus push is nowhere below nought, before quanta, whatever its weights, charges and strengths are, and so alike at an	below nought never	one hand	sort_1057.py
+row sorted	B5b	On a smooth plane made of plain fields, whatever its profile, a ray of light meets nowhere less than nought, alone or with plain matter on i	below nought never	one hand	sort_1057.py
+row sorted	B6	By Einstein's law, between alike, even sides, where no plane adds a gravity of its own, the bulk's steepness beside position n and ours go a	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	B8	A gravity that is one weightless wave, with nothing that marks a rest, follows Einstein's law at widths far above its next term's length, be	only one, or no break	one hand	sort_1057.py
+row sorted	B9	By Einstein's law in eight directions any empty five-dimensional shape may stand at every depth of three walls that cross at right angles, i	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	B10	A law exists in which each cell of the bulk has a push of its own, held by a four-index field: for flat planes and thin walls, before quanta	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	I2	For an empty round hole by Einstein's law, of weight w and radius r, with a face of 4N ln 2 least areas, N bits are two thirds of the bound 	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	E2us	By Einstein's law, however a small hole at position n ends in our own universe, once nothing of it is left it has given out, into that sky a	kept, or whole steps	one hand	sort_1057.py
+row sorted	E2u	By Einstein's law, however a wide hole at position n ends in our own universe, once nothing of it is left it has given out, into that sky an	kept, or whole steps	one hand	sort_1057.py
+row sorted	E2xs	By Einstein's law, however a small hole at position n of another universe on our wave ends, once nothing of it is left it has given out just	kept, or whole steps	one hand	sort_1057.py
+row sorted	E2x	By Einstein's law, however a wide hole at position n of another universe on our wave ends, once nothing of it is left it has given out just 	kept, or whole steps	one hand	sort_1057.py
+row sorted	E3	The ledger closes at any position n, whatever is built there, or nothing: of what its hole gives out, a copy of a 70 kg body made of matter 	kept, or whole steps, with a size in it	one hand	sort_1057.py
+row sorted	E4rs	By Einstein's law the field outside an empty round hole at rest has no energy of its own: in five directions the weight inside every sphere 	kept, or whole steps	one hand	sort_1057.py
+row sorted	E4r	By Einstein's law the field outside an empty round hole at rest has no energy of its own: in our own four directions the weight inside every	kept, or whole steps	one hand	sort_1057.py
+row sorted	R3	Each bond has a window of masses, ours in it, with as many levels as here. A bond with our exact mean and spread can be set up at position n	no cannot: amount, likeness, thing that exists, with a size in it	one hand	sort_1057.py
+row sorted	ENCODE	One fixed code gives every thing built of finitely many parts, none right on a wall of TABLE, one finite string: what TABLE tells apart gets	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	M1s	By Einstein's law a thin plane through the middle of a round, empty hole in five directions lies there unbent and needs nothing on it. A clo	sign, turn or stretch; the hidden ways' own mirrors	one hand	sort_1057.py
+row sorted	M1	By Einstein's law in our own four directions a hole that has come to rest, without spin or charge, has the radius r₀ = 2Gw/c⁴, w its weight 	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	M1P2xs	At any position n the outside of a round, empty white face in five directions is, by Einstein's law there, a black one's run backward: a pla	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	M1P2x	At any position n the outside of a round, empty white face in n's own four directions is, by Einstein's law there, a black one's run backwar	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	FARs	By Einstein's law, round a round, empty hole every ball's skin outside its face lets light out, also while light falls in evenly. So does ev	reach	one hand	sort_1057.py
+row sorted	FAR	By Einstein's law, round a lone hole at rest, in a sky that grows steadily, every ball's skin with the hole at its middle lets light out, fr	reach	one hand	sort_1057.py
+row sorted	G0s	By Einstein's law, of all empty holes in five directions that keep one shape, don't spin and lie in space that is flat far out, the round on	only one, or no break	one hand	sort_1057.py
+row sorted	GMID	By Einstein's law, by numbers: on a plane whose bulk bends in evenly, alike on both sides, the holes at rest from 0.2 to 20 ℓ wide that were	no cannot: amount, likeness, thing that exists	one hand	sort_1057.py
+row sorted	SETTLEs	By Einstein's law in five directions an empty hole that comes to rest without spin is the round one of its last weight; shapes near enough t	only one, or no break	one hand	sort_1057.py
+row sorted	SETTLE	By Einstein's law in our own four directions, in empty space that is flat far out, a hole near enough to the round one, alike all round one 	below nought never	one hand	sort_1057.py
+row sorted	SETTLEa	By Einstein's law in our own four directions, in empty space that is flat far out, any hole near enough to a spinning one, short of the most	below nought never	one hand	sort_1057.py
+row sorted	SOURCE	Any source that tells two READMEs apart without fail has to give them records with nothing in common; and the closer it sets its flash's ene	quanta's own, with a size in it	one hand	sort_1057.py
+row sorted	QB	The round, empty inside of a hole, told as one whole by a quantum law that loses nothing, with one of gravity's own constants for its clock,	kept, or whole steps	one hand	sort_1057.py
+row sorted	MB	By Einstein's law the magnetic lines that cross the edge of a small round hole along a thin plane with like sides pull it back when it stray	kept, or whole steps	one hand	sort_1057.py
