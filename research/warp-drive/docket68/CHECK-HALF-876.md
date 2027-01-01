@@ -1,4 +1,10 @@
 # Second reader on `HALF-876.md`: is there something that would let our README be realized at a(n)? (item 876)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); a field that would take hold of neutrons too, «the count's light» (a candidate nobody
+has seen; every neutron would make it). Elsewhere the word means small weight. The light that acts on neutrons too is
+an idea for universe a(n); nobody has seen it. (`LIGHTKINDS-1033.md`)]*
+
 *[A reader's page, 2026-12-28.]* Script: `lemmas/check_half_876.py` (own code, first run before the page's was opened;
 k5, k6, k9 widened after; 14 checks, 14 broken copies, all caught). Labels as in the record; READ: opened by me. 441,
 459, 746 hold. **Words** as on the page. *Row*: all sets of charges in halves. *Twin*: another kind with the same charge

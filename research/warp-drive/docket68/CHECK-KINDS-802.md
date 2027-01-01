@@ -1,4 +1,10 @@
 # Second reader: which kind serves a corridor with both ends in our own universe (item 802)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light with energy below nought (nothing known makes a stream of it; in a laboratory it is there for a
+moment and paid for at once). Elsewhere the word means small weight or light's pace. «Light outside» is a race at
+light's pace; whatever moves so will do. (`LIGHTKINDS-1033.md`)]*
+
 Read: `KINDS-802.md`, its table and script (run: all good). Script: `lemmas/check_kinds_802.py` (c1 to c12, 12 mutants,
 all caught, 1 s; own code; c9 and c12 only write out an argument). Two searches; 1908.03273, 1212.4820 and 2603.12332
 opened in pages. 746 and 441 hold. *Coupled sides, reading, quiet states: closed here.* **Verdict.** *Every sum I redid

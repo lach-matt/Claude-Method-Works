@@ -1,4 +1,12 @@
 # Do the corridors run along the bulk's edge, and only look as if they went through? (item 806)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); light turned into gravity's wave and back (by strong magnetic
+lines; known law, never seen). Elsewhere the word means light's pace or a ray or a cone at light's pace. The street's
+price is for a README of light; the deep edge's sums aren't. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
 changes, it means all motion at once, with no before and after.]*

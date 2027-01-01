@@ -1,4 +1,10 @@
 # The second reader on B (the bounce) and N (what a hole holds and how it glows), item 968
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); anything that moves as light does, of whatever kind (so no maker has
+to be named). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_968_bn.py` (c01 to c21, own code, 21 broken copies caught); `lemmas/Check968BN.lean`
 (core, 7 theorems, 6 false copies refused); `CHECK-968-BN.tsv`. Both pages' own programs and Lean files pass. READ:
 opened by me, page of the pdf. 441, 459, 746 hold. *Watch*: the own time of what falls in. *Length*: of a stretch along

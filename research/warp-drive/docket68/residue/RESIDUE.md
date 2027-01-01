@@ -1,4 +1,6 @@
 # The residue: every open row against your rulings (M-RULINGS item 135, step 1; computed; verified once; not seated; 2026-10-07)
+*[Item 1033, which light is meant here. No sum here relies on light. Only M's words of item 90, «not by light».
+(`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(… not verified; not seated; 2026-10-07)".
 

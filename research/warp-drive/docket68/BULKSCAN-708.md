@@ -1,4 +1,8 @@
 # Scanning a body with the fields of the bulk (items 708, 709 and 710)
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); X-rays and gamma rays to look with (quick electrons that are stopped, cores that step
+down); a magnet's lines (charge that moves, and spin; no light on its way). Elsewhere the word means light's pace.
+(`LIGHTKINDS-1033.md`)]*
 
 M, 708: "If gravity and magnetism are the fields that leak in an out of any universe from the 8D bulk, would not a
 scanner that utilizes those field do the job?"

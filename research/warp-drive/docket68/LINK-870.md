@@ -1,4 +1,11 @@
 # One law or two? The law that orders the shells, and the law of gravity's 36 parts (items 870, 871)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); gravity's waves (made by masses that are pushed; no light); the
+electric pull (made by charge that is there; no light on its way). Elsewhere the word means small weight, light's pace
+or light's strength, 1/137 with us. Of light only its spin of one and its strength are used: no colour, no maker.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LINK-870.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/link_870.py` (own code; k1 to k33; 24 broken copies, all caught; 7 s, 34 s), `LINK-870.tsv`. 441, 459,
 746 hold. *Settled by M (871): the link is between the laws, not between seats and parts.* **Words.** *Dial*, h: what a

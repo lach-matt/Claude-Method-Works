@@ -1,4 +1,10 @@
 # LAWS-962: which of our laws were chosen? The six reviews put into one (items 962, 963)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); the electric pull (made by charge that is there; no light on its
+way). Elsewhere the word means small weight, a ray or a cone at light's pace or light's strength, 1/137 with us. «light
+fades» means light's field beside our plane; «the light field» is one of small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29. The second reader over the six in `laws-962/`; no second reader of its own.]* `LAWS-962.tsv`: 307 laws,
 worst first. `WORDS-962.tsv`: 210 changes, final, and carried. `PROPOSALS-962.tsv`: what only M can change, word for
 word. Program: `lemmas/laws_962.py`. *Hidden*: ours, or leaning on a pick of ours, and told somewhere as nature's,

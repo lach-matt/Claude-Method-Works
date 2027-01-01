@@ -1,4 +1,8 @@
 # The README's release at position n: the complete proof of its computations (item 722)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); free waves of every known kind (made by heat or at the hole's edge; light is 2 of their 106.75 ways).
+Elsewhere the word means light's pace or a ray or a cone at light's pace. The README is taken for light in Part 6; that
+sum holds for anything so quick. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Written on M's item 722 ("Yes", to a row for the release, computed · theorized, with the rows that rest on it saying
 so), on 538 ("anything COMPUTED-THEORIZED should have a complete proof for the computations") and on 534 (the theorized

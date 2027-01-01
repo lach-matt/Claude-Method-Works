@@ -1,4 +1,11 @@
 # The walls' law from charge alone: does it give the three things? (item 961, direction B)
+
+*[Item 1033, which light is meant here. Its sums use: a light field of the whole bulk (a premise; charges would make
+its waves, as they make ours); another universe's own light, or the pace it has there (made by its own charges, if it
+has any); the electric pull (made by charge that is there; no light on its way); magnetic lines through the hole, tube
+or street (no light on its way; what puts and keeps them there isn't known). Elsewhere the word means small weight or
+light's pace. «light» here is the field of charge and where in the bulk it is held. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `FOURWAYS-961.md`; its corrections are worked in and marked Q2.]*
 `lemmas/page_961_b.py` (b01 to b21, own code; 21 broken copies caught); `lemmas/Charge961.lean` (core; 11 refused);
 `PAGE-961-B.tsv`; sealed first: `PRE-961-B.txt`. 441, 746, 908, 955 hold; each sum takes one arrangement, held fixed for

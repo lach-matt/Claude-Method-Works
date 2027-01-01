@@ -1,4 +1,8 @@
 # ACCELERATION
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light on its way (made by charges that are pushed or step down, by opposites that end each other, and
+by heat). The bound holds for anything without rest mass; the photon rocket is an ideal, and its beam's maker isn't
+worked. (`LIGHTKINDS-1033.md`)]*
 
 ### Why a physical warp drive cannot start, and what starting one would cost
 

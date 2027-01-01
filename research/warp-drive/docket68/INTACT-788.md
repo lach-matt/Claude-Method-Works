@@ -1,4 +1,9 @@
 # The README must complete the journey intact (item 788)
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has known
+makers, what would send them all isn't known); a magnet's lines (charge that moves, and spin; no light on its way).
+README partly as light; its best way, charge on the lines, stands without it. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page, 2026-12-27. Second reader: `CHECK-NEAR-788.md`; its corrections are worked in and marked C5.]*
 Script: `lemmas/intact_788.py` (checks J1 to J15, 15 mutants, all caught, 4 s each; own code). Labels as in the record.

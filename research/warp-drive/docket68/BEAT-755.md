@@ -1,4 +1,8 @@
 # Two waves against each other: the beat that is alike at every place (item 755, a check on section 4)
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means light's strength, 1/137 with us. The README is
+taken for light; «it moves nothing in the bounce» stands without it. Worked for any light as waves on a given shape.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Script: `lemmas/beat_755.py` (9 checks, P1 to P9, 9 mutants, all caught; 5 s). Labels as on the page. Light is taken as
 waves on a given shape, on our plane, with a steady strength (assumed).

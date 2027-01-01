@@ -1,4 +1,10 @@
 # A field with no home, lines that carry the current, and how the guide buckles (issue #7, entry 8168942817)
+
+*[Item 1033, which light is meant here. Its sums use: the field with three marks (no light; put in by hand, no maker
+known); a magnet's lines (charge that moves, and spin; no light on its way); X-rays led along a gap between two walls
+of charge, 5.11 keV a quantum (quick electrons that are bent or stopped could make them; the page doesn't say who
+does). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29; one hand. No second reader yet.]* Script: `lemmas/grip_916.py` (16 checks, 16 wrong
 versions, all caught; 12 s each way). The guide's sizes and the vacuum's one loop are `grip_906.py`'s; all else is own
 code. No search. Their paper (draft 0.21, B150 to B156) isn't here: I checked the entry. **Words.** *L* = 3.977e-10 m,

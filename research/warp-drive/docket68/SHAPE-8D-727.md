@@ -1,4 +1,11 @@
 # The corridor's hole in all eight dimensions, from outside to inside (item 727)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of
+it are light); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means small weight, light's pace or a ray or a
+cone at light's pace. The README is taken for light; staying on our plane holds for anything without rest mass. Here
+the README itself goes in and across as light, as was thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 727: "lets view/build the corridor in 8D instead of just the 5D and see if that closes any other gaps."
 

@@ -1,4 +1,12 @@
 # Second reader of ROOMIER-971, the roomier hole (items 971, 975, 978)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the flash that makes the hole
+(for a body gamma rays; each quantum has known makers, what would gather them isn't known). Elsewhere the word means
+small weight or a ray or a cone at light's pace. README itself taken for light; times stand for anything that moves as
+light does. Its light is far harder than listed: 1,200 to 41,000 TeV a quantum, for a roomier hole.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_971_r.py` (k01 to k14, own code; 14 broken copies caught); `CHECK-971-R.tsv`. My sums
 first, then theirs; theirs run (14 of 14, 14 caught, form right, Lean passes). READ: opened by me, page of the pdf;
 *record*: this tree. 441, 746 hold. Pairs: smallest; largest ℓ. *Sheet*: our universe as one in a bulk. *Aim*: how far

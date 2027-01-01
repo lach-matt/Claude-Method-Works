@@ -1,4 +1,8 @@
 # CHECK-FLIP-841: second reader of `FLIP-841.md` (every angle on the flip, laid on the one hole)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). «Light's turn» is the turning of ways at light's pace; no colour is used. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_flip_841.py` (k1 to k14, 14 broken copies, all
 caught, 1 s; own code). Theirs runs, 10 of 10. No search. 441, 459, 746 hold. Words and pairs as there. *Own clocks*: by
 someone at rest at the place itself. *Closed here: how shares are found or read, coupled sides, quiet light.*

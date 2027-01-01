@@ -1,4 +1,10 @@
 # The glow of black hole stars, and extra heat in the oldest light: what is measured (item 891, print)
+
+*[Item 1033, which light is meant here. Its sums use: starlight (hot charges in a star's skin); the oldest light in our
+sky (heat of the hot start); light on its way (made by charges that are pushed or step down, by opposites that end each
+other, and by heat). The dots' light is from hot gas round a hole; the sky's surplus of radio light has no known maker.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-HEATS-891.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/heats_print_891.py` (e1 to e14, 14 broken copies, all caught). Sources: `HEATS-PRINT-891.tsv`. **READ**:
 opened, in passages; *(x)*: abstract only; [rec]: the record had it. ℓ enters nowhere here. **Words.** *Dots*: small red

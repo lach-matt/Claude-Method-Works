@@ -1,4 +1,10 @@
 # Three tables, and the bits they share (items 689 and 690)
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way); another universe's own light, or the pace it has there (made by its own charges, if it has any); a light field of
+the whole bulk (a premise; charges would make its waves, as they make ours). Elsewhere the word means small weight,
+light's pace or light's strength, 1/137 with us. «light» for the electric push between protons; sums stand under that
+name. «y(n)'s light» is how hard charge and light hold on there, 0.31 of ours. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
 
 M, 689: "Yes, the entanglement is itself the map, but we're going to strengthen it by determining how many bits are
 already shared, and whether they are all there at the bounce." Our universe is position x(n). Position y(n) is "the

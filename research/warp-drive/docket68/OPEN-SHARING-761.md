@@ -1,4 +1,12 @@
 # Item 761, lot "sharing": the coin's far side, and the sharing (13 open items)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it). Elsewhere the word means small
+weight. The README is taken for light; «needs no shared bits» holds for whatever crosses the throat.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
 it means the lowest state: the least motion, and never none.]*
 

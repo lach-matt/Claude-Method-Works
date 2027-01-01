@@ -1,4 +1,6 @@
 # The unobserved universe, two kinds of observer, conscious selection, many perspectives (third build; verified twice; SEATED in ledger.py section 8g on M's "3, then 2, then 1 please", item 54; 2026-10-05)
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start).
+(`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(third build; verified twice; not seated; 2026-10-05)".
 

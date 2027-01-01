@@ -1,4 +1,7 @@
 # How heavy a magnetic charge is (item 677)
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one). Elsewhere the word means light's pace, a ray or a cone at light's pace or light's
+strength, 1/137 with us. The page weighs a magnetic charge, which nobody has seen. (`LIGHTKINDS-1033.md`)]*
 
 M, 677: "Yes, work out how heavy a magnetic charge is. Look at the madelung rule with its exceptions, positive
 geometry, and look to the lowdin spectra work. Madelung's work along side the lowdin solution may hold the method to

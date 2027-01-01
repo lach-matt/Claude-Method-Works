@@ -1,4 +1,9 @@
 # Is the bulk itself a black hole and white hole of its own class? (items 805 and 806)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means a ray or a cone at light's pace. «Dark light» in the table is heat in the
+bulk, and no light. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-805.md`; its corrections are worked in and marked B.]* Script:

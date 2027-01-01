@@ -1,4 +1,8 @@
 # Step 1b — the balanced equation (verified once, corrected; seated 2026-10-05)
+*[Item 1033, which light is meant here. Its sums use: X-rays and gamma rays to look with (quick electrons that are
+stopped, cores that step down); starlight (hot charges in a star's skin); light on its way (made by charges that are
+pushed or step down, by opposites that end each other, and by heat). A neighbour star's light as supply, X-rays to
+read, light of any colour to send. (`LIGHTKINDS-1033.md`)]*
 
 Five instruments, each importing its owners and READing outside results at source with the route recorded. They were
 verified adversarially in both directions on 2026-10-05 and every finding was applied; first-written claims are kept

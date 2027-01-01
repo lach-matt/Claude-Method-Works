@@ -1,4 +1,9 @@
 # How many regions are there, and how many could there be, by amounts? (item 872)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any). Elsewhere the word means small weight, light's pace or light's strength, 1/137 with
+us. Light free or shut in tells kinds of universe apart. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-COUNTS-872.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/regions_872.py` (29 checks, 13 broken copies, all caught). Table: `REGIONS-872.tsv` (each ruler, cut,
 law, how sure). For a picture: `regions_872.json`. 441, 746, 851 hold; M decides. READ: opened by me (pages of the PDF),

@@ -1,4 +1,8 @@
 # Is gravity in the bulk exactly Einstein's? (item 752, first half)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); gravity's waves in the bulk (made by pushed masses and by the hole's edge; not seen; no light).
+Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace. «light» here is a front or a
+round shell at light's pace; nothing of light's own is used. (`LIGHTKINDS-1033.md`)]*
 
 M, 752: "work out whether bulk gravity is exactly Einstein's." Script: `lemmas/law_sums_752.py` (16 checks, 16 mutants,
 all caught; 15 s). Own sums, no search. Labels: exact, computed, estimate, READ, recalled, deduced. Checks are named C1

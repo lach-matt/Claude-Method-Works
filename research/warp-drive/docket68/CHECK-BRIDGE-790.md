@@ -1,4 +1,9 @@
 # The second reader on BRIDGE-790 and TURN-788 (the tube bridges the gap in values; the sign that turns)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); magnetic lines through the hole,
+tube or street (no light on its way; what puts and keeps them there isn't known). Elsewhere the word means small weight
+or light's strength, 1/137 with us. The README is taken for light that crosses the tube; tube and leaks stand without
+it. The lines are the tube's. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Script: `lemmas/check_bridge_790.py` (13 checks, 13 mutants, all caught, 2 s; own code). Labels as in the record; pairs:
 smallest and largest ℓ. B is BRIDGE-790, T is TURN-788. *Value, step, edge, hold, bill, holder, leak, swing* as there.

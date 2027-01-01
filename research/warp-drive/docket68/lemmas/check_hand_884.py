@@ -18,6 +18,7 @@ import os
 import random
 import sys
 from math import cos, cosh, exp, lgamma, log, pi, sin, sqrt
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 HC, M0, V, MNU = 1.97327e-16, 1.2209e19 / (1.66 * sqrt(106.75)), 174.1, 5.03e-11
 S0, SEA, ASK = 2 * pi**2 / 45 * 106.75, .75 * 1.2020569 / pi**2, 8.7e-11 * 79 / 28
@@ -387,7 +388,7 @@ def c11():
     p = os.path.join(HERE, '..', 'CHECK-HAND-884.md')
     if not os.path.exists(p):
         return MUT != 'page', 'no page yet'
-    text = open(p).read()
+    text = unlit(open(p).read())
     lines = text.rstrip('\n').split('\n')
     long = [i + 1 for i, s in enumerate(lines) if len(s) > 121 and not s.startswith('|')]
     words = len(text.split('**For M, in plain words.**')[1].split())
@@ -399,7 +400,7 @@ def c11():
         f = os.path.join(rec, page + '.md')
         if os.path.exists(f):
             n += 1
-            k = ' '.join(open(f).read().split()).count(old)
+            k = ' '.join(unlit(open(f).read()).split()).count(old)
             if k > 1 or (k == 1 and old not in KEPT):
                 bad.append((page, k, old))
     return not long and not bad and len(lines) <= 120 and words <= 180, dict(

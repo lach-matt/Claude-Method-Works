@@ -1,4 +1,6 @@
 # The other routes to observing a second plane (READ on M's order, item 63; verified once; SEATED in ledger.py section 8j on M's item 64; 2026-10-05)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. Pairs of
+very hard gamma rays, counted at a big machine. (`LIGHTKINDS-1033.md`)]*
 
 *Headed before seating* "(READ on M's order, item 63; verified once; not seated; 2026-10-05)". *First headed* "(READ on M's order, item 63; not verified; not seated; 2026-10-05)".
 

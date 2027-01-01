@@ -1,4 +1,9 @@
 # Can our plane and position n's meet in the bulk? (item 742)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. README's light in one aside; the proof holds for anything as
+quick as light. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

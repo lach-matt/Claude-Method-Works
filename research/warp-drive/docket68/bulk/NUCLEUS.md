@@ -1,4 +1,7 @@
 # The relative laws on the nucleus and the electron's mass (M-RULINGS item 144; READ and computed; verified once; not seated; 2026-10-07)
+*[Item 1033, which light is meant here. Its sums use: light in the colour of one step (a charge that steps down in an
+atom, a molecule or a core, or a spin that flips). Elsewhere the word means light's strength, 1/137 with us. Lines of
+molecules, and of 21 cm by a spin that flips; «light» in two names is light's strength. (`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(… not verified; not seated; 2026-10-07)". The first draft presented the board's framing of "two
 sectors" as yours, read item 144 as an answer about the Higgs field, and over-stated what the distant gas bounds; all

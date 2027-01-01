@@ -1,4 +1,8 @@
 # Where does the tension come from? The long sums (item 750)
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known). Elsewhere the word means small weight or light's strength, 1/137 with
+us. README's own light only as one that can't draw; stands. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 Script: `lemmas/tension_sums_750.py` (13 checks, 13 mutants, all caught; 4 s). Own sums. Labels: exact, computed,
 estimate, recalled, READ, assumed, deduced. "Exact" is under Einstein's law, for round still mouths. No row is changed.

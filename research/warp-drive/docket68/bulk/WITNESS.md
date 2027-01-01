@@ -1,4 +1,6 @@
 # Two witnesses: the README and the corridor (M-RULINGS item 145; deduced and computed; verified once; not seated; 2026-10-07)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's strength, 1/137
+with us. «light» in H-ALPHA-IS-LIGHT and H-LIGHT-INVARIANT is light's strength, 1/137. (`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(… not verified; not seated; 2026-10-07)". The first draft said the corridor witnesses N exactly and
 that the pair is a checksum fixing one string; both over-stated (History).

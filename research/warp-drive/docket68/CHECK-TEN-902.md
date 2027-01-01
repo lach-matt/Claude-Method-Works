@@ -1,4 +1,8 @@
 # The second reader on "at ten M's sentence is a theorem" (item 902)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
 bulk, it means one arrangement held fixed for the sum. Where it says rest state, or quiet of the bulk, it means the
 lowest state: the least motion, and never none.]*

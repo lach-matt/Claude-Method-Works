@@ -1,4 +1,6 @@
 # What sits in the valleys
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). (`LIGHTKINDS-1033.md`)]*
 
 **A summit** is where gravity is strongest and clocks run fastest. A universe sits there. Outward, the bulk ends at it.
 

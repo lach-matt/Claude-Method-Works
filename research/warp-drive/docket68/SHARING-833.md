@@ -1,4 +1,9 @@
 # What energy does the sharing itself have? (item 833, with 834)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). README's light in one bound (1.26 r); stands for anything that moves as light. (`LIGHTKINDS-1033.md`;
+the README as charge: `CHARGEREADME-1033.md`)]*
+
 **The answer to question 1: half.** *(S2)* *So many bits can't be shared in so small a place for less than about one
 README's energy E:* at least 2/3 E is proved in flat space for any stuff, the whole of E for gravity's own case is
 believed. That is the half that speaks for 833. In an empty hole E is also what N bits cost, each paid at the heat of

@@ -1,4 +1,10 @@
 # The write with carriers that have no rest mass (item 702)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the hole's glow (made at the
+hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means small
+weight or light's pace. README goes in as light; since 1024 as charge: its times fall, the bound stays. Heat's light,
+1.8 to 2.7 times as hot as the hole, from all sides; its maker and sender aren't known. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 702: "Lets also get started on the what's open and left to explain work/tasks". This is one task from that list: the
 README's write, worked again with nothing that has rest mass going in (680, section 5). Instrument: `write_massless.py`

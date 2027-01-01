@@ -1,4 +1,9 @@
 # The twenty gaps at a change of orbit, in the table of every position (item 863)
+
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way). Elsewhere the word means light's pace or light's strength, 1/137 with us. «light that weak» is how hard charges
+pull and push there. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28. Second reader: `CHECK-TWENTY-863.md`; its corrections are worked in and marked W2.]* Script:
 `lemmas/twenty_863.py` (15 checks; 13 broken copies, all caught; one second). Labels: exact, computed, READ, deduced.
 441 and 746 hold. No row is changed.

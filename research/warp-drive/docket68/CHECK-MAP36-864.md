@@ -1,4 +1,10 @@
 # CHECK-MAP36-864: second reader of "The 36 places" on the map of the bulk (`bulkmap.html`, `id="cells"`; 864, 865)
+
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way); a magnet's lines (charge that moves, and spin; no light on its way). Elsewhere the word means small weight, a way
+of speaking or light's strength, 1/137 with us. «Light a quarter as strong» means a weaker electric pull in the atom.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't make the section, 2026-12-28.]* Script: `lemmas/check_map36_864.py` (own code; 10 broken copies,
 all caught; `--patch IN OUT` makes the 36 changes in a copy). **Verdict.** *It stands:* the 25, the ten and the one, the
 eleven cards, the pictures' laws, gravity's square. No word that M ruled out. **Six things are wrong and go first (0);

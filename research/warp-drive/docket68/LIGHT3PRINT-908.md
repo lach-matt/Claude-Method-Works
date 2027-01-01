@@ -1,4 +1,8 @@
 # What print has on a light with three marks in eight directions (item 908, light3print)
+
+*[Item 1033, which light is meant here. Its sums use: the field with three marks (no light; put in by hand, no maker
+known). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-LIGHT3-908.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/light3print_908.py` (p01 to p13, own code; 15 broken copies, all caught, 5 s). Works with authors and
 places: `LIGHT3PRINT-908.tsv` (49; 39 opened, in passages; 2 by abstract; 8 as excerpts). 20 searches, newest first.

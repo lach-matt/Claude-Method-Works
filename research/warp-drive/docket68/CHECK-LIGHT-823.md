@@ -1,4 +1,10 @@
 # CHECK-LIGHT-823: second reader of `LIGHT-823.md`, `light_823.py` and `LIGHTREC-823.md` (item 823)
+
+*[Item 1033, which light is meant here. Its sums use: the bulk's own unrest (needs no maker, if the bulk is there; no
+light to see by); a light of the bulk that isn't ours, M's primordial light (a hypothesis; as unrest it needs no maker,
+as something that travels none is known). M's primordial light is read here as the unrest of the bulk's fields; it
+doesn't shine. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who wrote neither page, 2026-12-28.]* Script: `check_light_823.py` (Q1 to Q15, 15 wrong versions, all caught,
 1 s; own code, own roads). Theirs runs: 21 of 21, 21 caught. No search. Pairs: smallest, largest ℓ. 746, 441, 484 hold.
 *How a side finds or reads its share: closed here.* **Verdict.** *The answer stands: the unrest.* The spectra, totals,

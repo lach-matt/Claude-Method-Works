@@ -1,4 +1,9 @@
 # The mouth at our end: what knocks it about, and what holds it (item 720)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the hole's glow (made at the
+hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means light's
+pace or light's strength, 1/137 with us. README's light holds the hole: that result hangs on the README being light.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 720: "And lets continue on with what is open and or needs explanation". This is brief 6 of `OPEN-702.md`: can the
 README's light be aimed at a body's hole for the whole write?

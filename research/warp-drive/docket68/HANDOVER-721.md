@@ -1,4 +1,8 @@
 # What tells each part of the copy what to become (item 721)
+*[Item 1033, which light is meant here. Its sums use: free waves of every known kind (made by heat or at the hole's
+edge; light is 2 of their 106.75 ways); light on its way (made by charges that are pushed or step down, by opposites
+that end each other, and by heat). Elsewhere the word means light's pace. Free waves with the README's energy in a room
+of its hole's size; the page itself misses a carrier. (`LIGHTKINDS-1033.md`)]*
 
 M, 721: "Yes, and also continue the next task in parallel please". `BUILD-720.md` left this open: the release can set
 each part of the copy going, and nothing known can carry the README itself from the mouth to the parts.

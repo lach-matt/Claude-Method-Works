@@ -1,4 +1,6 @@
 # A cause for the step: a fourth field (item 663)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight or a ray or
+a cone at light's pace. M's fourth field is light in weight only. (`LIGHTKINDS-1033.md`)]*
 
 M, 663: "Yes, look for a cause for the step. All of this suggests yet another field".
 

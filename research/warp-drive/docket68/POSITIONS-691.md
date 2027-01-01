@@ -1,4 +1,8 @@
 # Five more positions: a(n), b(n), c(n), d(n) and e(n) (items 691 and 692)
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); the electric pull (made by charge that is there; no light on its way). Elsewhere the
+word means small weight, light's pace or light's strength, 1/137 with us. «light» here is mostly its strength, which
+holds atoms together. (`LIGHTKINDS-1033.md`)]*
 
 M, 691: "The next positions to build are position a(n) - elements 1-120 where every atom contains twice as many
 electrons, position b(n) - elements 241-360, position c(n) elements -120 - -1, position d(n) - elements 1-120 where the

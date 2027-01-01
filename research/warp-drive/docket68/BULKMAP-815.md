@@ -1,4 +1,8 @@
 # A map of the bulk: its regions, why they differ, how many there are, and where we sit (items 815, 816)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace or light's
+strength, 1/137 with us. «Light» beside Planck length here is light's pace by a shared metre. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
 changes, it means all motion at once, with no before and after.]*

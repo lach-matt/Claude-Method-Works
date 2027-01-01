@@ -1,4 +1,12 @@
 # Second reading of lists A and C: the hole and its way; null energy and the bulk (item 971)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); anything that moves as light does, of whatever kind (so
+no maker has to be named); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps
+them there isn't known); light on its way (made by charges that are pushed or step down, by opposites that end each
+other, and by heat). Elsewhere the word means a ray or a cone at light's pace. «How the light comes in» is the flash,
+along our plane; who gathers it isn't told. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_971_ac.py` (own sums k01 to k22, the main ones done before I opened their programs; 22
 broken copies caught), `lemmas/Check971AC.lean` (7 theorems, 5 false copies refused), `CHECK-971-AC.tsv` (all 39 rows,
 with one more column: a world with no bulk). Their programs and broken copies run clean. Twelve abstracts opened, eight

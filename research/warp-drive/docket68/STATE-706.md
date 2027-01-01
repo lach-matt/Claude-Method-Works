@@ -1,4 +1,9 @@
 # State in 4D, motion in 8D: a body's water, and the read (item 706)
+*[Item 1033, which light is meant here. Its sums use: X-rays and gamma rays to look with (quick electrons that are
+stopped, cores that step down); the README, or what its energy comes out as, taken for light (our choice, no find; each
+quantum has known makers, what would send them all isn't known). Elsewhere the word means light's pace. The write's
+times are for a README of light; the read's sums stand. The read: X-rays of 1 Å; before 1024: the README goes in as
+light. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 706: "One for you to rule on when you like: is the way a body's water lies at one instant part of its last state - yes
 in 4D; AND is it motion? - yes in 8D."

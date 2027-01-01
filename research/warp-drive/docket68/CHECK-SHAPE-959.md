@@ -1,4 +1,8 @@
 # Second reader of TOPS-953 and CLOSED-956 (items 953, 956, 958, 959)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). «light's law» holds for whatever moves as light does. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who wrote neither page, 2026-12-29.]* `lemmas/check_shape_959.py` (c01 to c27, own code, all but the last
 written before theirs was opened; 27 broken copies caught); `lemmas/CheckShape959.lean`, **[L]** (core; 11 refused);
 `CHECK-SHAPE-959.tsv`. 441, 459, 746, 908, 955 hold; each sum takes one arrangement, held fixed for it. READ: opened by

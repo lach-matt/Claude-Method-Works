@@ -1,4 +1,7 @@
 # DOCKET 68 / A1-settle: H-SETTLE alone, H-12's carriers, and the collapse control
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. «Before light» here means sooner than any signal at light's
+pace. (`LIGHTKINDS-1033.md`)]*
 
 **Status: a work-item write-up, not seated.** Instrument: `settle.py` (`python3 settle.py --selftest`: 79/79 checks
 pass, about 2 min; eight of the 79 are printed STRUCTURAL -- they cannot fail by construction and are not counted -- so

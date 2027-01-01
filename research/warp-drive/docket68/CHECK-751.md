@@ -1,4 +1,8 @@
 # The skeptic on item 751
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means light's
+pace. The README is taken for light; the hill hangs on it, charge on lines meets none. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
 
 *[The board: points 1 to 12 are carried into the page. Point 2 was checked again with the board's own sum
 (`lemmas/hill_751.py`, H9). References are to the page as it was before.]*

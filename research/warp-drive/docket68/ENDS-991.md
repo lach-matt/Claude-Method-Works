@@ -1,4 +1,9 @@
 # Does the list of moves need ways without an end? (item 991)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace or a ray or
+a cone at light's pace. «light sees the ways flat» is a rule for measuring distances; nothing need run there.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* The board's own answer to 991, checked by the second reader of 983; the two pages of 983 are set right
 by it (`WORDS-991.tsv`). `lemmas/ends_991.py` (e01 to e10; 10 broken copies caught); `lemmas/Ends991.lean` (core, 3
 theorems, 3 false copies refused). F: the pace turned over; *room*: the sum of F⁻⁶ over the hidden ways. *Held*: the

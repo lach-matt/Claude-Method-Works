@@ -1,4 +1,10 @@
 # How strong is the piece that joins two arrangements, and is it enough? (item 903, strength)
+
+*[Item 1033, which light is meant here. Its sums use: light turned into gravity's wave and back (by strong magnetic
+lines; known law, never seen); the electric pull (made by charge that is there; no light on its way). Elsewhere the
+word means small weight or light's pace. The README is taken for light in one line of a table; the verdict stands
+without it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-ACROSS-903.md`; its corrections are worked in and marked Q2.]*
 Files: `lemmas/across_strength_903.py` (own code; a1 to a20, 20 broken copies, all caught, 1 s) and `.tsv`. No search.
 441, 459, 746 hold. Pairs: smallest; largest ℓ (0.667 nm, an example, 898; 10.607 um). READ: opened in the record or on

@@ -1,4 +1,9 @@
 # The second reader on "is the bulk itself the thing with the sixteen" (`BULK16-908.md`)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace. «The bulk's
+own light» is mathematics here: rays and waves in eight directions; no such field is claimed. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-28.]* Files: `lemmas/check_bulk16_908.py` (own code; q1 to q15 before I opened the page's
 script; q1 to q27, 3 s; 27 broken copies, all caught, 1 s; `--words` tries section 7), `lemmas/Check16b908.lean` (Lean
 4, core only, 2 s; five broken copies refused). *exact, q*: whole numbers, fractions, or ranks modulo a prime; **[L]**

@@ -1,4 +1,9 @@
 # One law for the walls: can it carry the three things that a universe a step along a wall asks for? (item 950)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any). Elsewhere the word means small weight or light's strength, 1/137 with us. Own light is
+put in by a chosen law, as the page says. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-THREE-950.md`; its corrections are worked in and marked Q2.]*
 `lemmas/three_950.py` (t01 to t14, own code; 14 broken copies caught); `lemmas/Three950.lean` (core; 9 refused);
 `THREE-950.tsv`. 441, 746, 908, 955 hold; each sum takes one arrangement, held fixed for the sum. READ: opened by me.

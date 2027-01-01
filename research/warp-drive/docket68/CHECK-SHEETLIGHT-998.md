@@ -1,4 +1,10 @@
 # CHECK-SHEETLIGHT-998: second reader of `SHEETLIGHT-998.md` (light kept to our sheet, even all round, makes the hole)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known). Elsewhere the word means a ray or a cone at light's
+pace. What brings this flash in, so evenly, isn't known (GATHER); any wave at light's pace would do.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2027-01-01.]* `lemmas/check_sheetlight_998.py` (own code, k01 to k17, 17 broken
 copies caught, 17 s each; `--long`, 2 minutes), `lemmas/CheckSheetlight998.lean` (core; 4 false copies refused). My trap
 and small swings came before I opened the page; my run of the whole law and the clap after I had read it and its

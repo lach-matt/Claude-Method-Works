@@ -1,4 +1,9 @@
 # What is published on the way through the bulk (item 722)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of
+it are light); gravity's waves in the bulk (made by pushed masses and by the hole's edge; not seen; no light).
+Elsewhere the word means light's pace or a ray or a cone at light's pace. The README is taken for light in the record's
+times; what was read in print stands. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 A helper's page for item 722. It reads, and measures against our numbers. It decides nothing.
 

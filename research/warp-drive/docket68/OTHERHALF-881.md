@@ -1,4 +1,10 @@
 # c(n) as the other half of our own lines (item 881: the sum)
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it); the oldest light in our sky (heat of the hot start).
+Elsewhere the word means small weight or light's strength, 1/137 with us. «lights» are electrons, neutrinos and their
+kin; «a light of the count» has never been seen. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-881.md`; its corrections are worked in and marked Q2.]* Script:
 `lemmas/otherhalf_881.py` (h1 to h15, 15 broken copies, all caught; own code); numbers: `OTHERHALF-881.tsv`. No outside
 search. READ: opened in the record; *recalled*: remembered. 441, 459, 746 hold; M decides. *Closed here: how a partner

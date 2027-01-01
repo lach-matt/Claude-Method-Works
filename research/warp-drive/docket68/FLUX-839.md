@@ -1,4 +1,11 @@
 # Does magnetism steer gravity's leak, and how long do such universes last? (item 839 with 840, helper B)
+
+*[Item 1033, which light is meant here. Its sums use: the bulk's magnetic filling, loose magnetic charge that keeps
+light on our plane (a premise; no light on its way; nothing known makes it); a magnet's lines (charge that moves, and
+spin; no light on its way). Elsewhere the word means small weight, a ray or a cone at light's pace or light's strength,
+1/137 with us. What it works with is magnetic lines, and 676's filling of the bulk with magnetic charge, and no free
+light. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk, it
 means the lowest state: the least motion, and never none.]* *[A helper's page, 2026-12-28. Second reader:
 `CHECK-FLUX-839.md`; its corrections are worked in and marked F2.]* Script: `lemmas/flux_839.py` (x1 to x17, 18 broken

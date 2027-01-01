@@ -1,4 +1,8 @@
 # Where the magnetic charges come from (item 679)
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); a magnet's lines (charge that moves, and spin; no light on its way);
+a magnetic pole's lines (no light on its way; the pole makes them, and nobody has seen one). Elsewhere the word means
+light's pace or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
 
 M, 679: "Yes, work out where the magnetic charges come from, and we should keep in mind that where one charge sit, for
 it to be measure, the opposite charge must also be present, lets read up about Diamagneticism"

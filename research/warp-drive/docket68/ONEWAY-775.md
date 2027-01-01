@@ -1,4 +1,12 @@
 # What could make an open corridor one way, and how the neck shuts behind the README (item 775)
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the README as charge along the
+lines (no light; what sends it isn't known); a field that would take hold of neutrons too, «the count's light» (a
+candidate nobody has seen; every neutron would make it). Elsewhere the word means small weight, light's pace or a ray
+or a cone at light's pace. README taken to behave as light; the shutting in 3.3 clocks stands without it. «another
+force, B − L» is the count's light; nobody has seen it, as the page says. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-ONEWAY-775.md`), and the corrections are
 in the text. The script holds the helper's own numbers, the second reader's `lemmas/check_oneway_775.py` the corrected.]*

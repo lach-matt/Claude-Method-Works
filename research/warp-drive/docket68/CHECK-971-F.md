@@ -1,4 +1,13 @@
 # Second reader of F, the trip itself (24 rows), item 971
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); the hole's glow (made at the hole's edge by known law,
+never seen for a hole; 2 to 7 parts in 100 of it are light); free waves of every known kind (made by heat or at the
+hole's edge; light is 2 of their 106.75 ways); anything that moves as light does, of whatever kind (so no maker has to
+be named); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there isn't
+known). WRITEs, WRITE: «light comes in» stands for 108.75 kinds of free waves; result stands. Light in MB's row is
+light's field, held to our plane. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_971_f.py` (k01 to k17, own code; 17 broken copies caught), `lemmas/Check971F.lean` (core,
 6 theorems; 6 false copies refused), `CHECK-971-F.tsv` (the same table, with what changed). My sums first, then theirs.
 READ: opened by me, page of the pdf; *(x)*: an abstract. 441, 459, 746, 767, 948, 970 hold. Each sum takes one

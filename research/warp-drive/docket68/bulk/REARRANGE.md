@@ -1,4 +1,6 @@
 # The instant of reconstruction, and after (M-RULINGS item 148; deduced and computed; verified once; not seated; 2026-10-07)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's strength, 1/137
+with us. «light» in H-ALPHA-IS-LIGHT is light's strength, 1/137. (`LIGHTKINDS-1033.md`)]*
 
 *First headed* "Exact at the instant, position 2's after (… not verified …)". The first draft read your "No" as its
 opposite, and its energies were about 7% high (History).

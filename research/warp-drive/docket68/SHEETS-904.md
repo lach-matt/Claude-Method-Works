@@ -1,4 +1,8 @@
 # Sharing by a move, with our plane and the three walls in place (item 904, sheets)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means a ray or a cone at
+light's pace. «what light can join»: what a signal at light's pace can reach. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-SHEETS-904.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/sheets_904.py` (own code; s1 to s22; 22 broken copies, all caught; 13 s each way). **READ**: opened by
 me at the place named; *recalled*: only remembered. One search. 441, 746 hold. Pairs: smallest; largest ℓ. **Sets.**

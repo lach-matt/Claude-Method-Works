@@ -1,4 +1,9 @@
 # What our open questions really are, in the order of the trip (items 828, 829)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known). Elsewhere the word means light's pace. The README is charge on the lines; what brings its energy isn't
+known, as the page says. (`LIGHTKINDS-1033.md`)]*
+
 **M, 828:** "lets see what our open questions really are. Then we can review those questions in context and determine
 how to pursue them". *This page is for M and the board to read together. It starts nothing. (The data for question 5
 have been looked at, by M's 853.)* The questions are the joints that don't hold yet in `STATEMENT-829.md`, for M's own

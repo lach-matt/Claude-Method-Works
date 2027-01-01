@@ -1,4 +1,9 @@
 # The strongest field our plane can bear, and ℓ: what is measured, and what would settle it (item 778)
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); heavier copies of our light (not seen; very hard knocks would make
+them, if light has room in a hidden way); a magnet's lines (charge that moves, and spin; no light on its way).
+Elsewhere the word means light's strength, 1/137 with us. «light on light»: gamma quanta that quick protons or
+electrons give off in machines, up to some TeV. (`LIGHTKINDS-1033.md`)]*
 
 M, 778: "do feel confident enough to take on those two tasks?"
 

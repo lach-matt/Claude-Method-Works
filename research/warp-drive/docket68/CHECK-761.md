@@ -1,4 +1,11 @@
 # Second reader on nine open-item lots of 761 (sharing, cells, copy, light, charges, opening, fields, law, walls)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means small
+weight. The README is taken for light in the lots on coin and light; others stand. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

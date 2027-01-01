@@ -1,4 +1,9 @@
 # Checking MAGNET-754.md (item 754)
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); the bulk's magnetic filling, loose magnetic charge that keeps light on our plane (a
+premise; no light on its way; nothing known makes it); a field that would take hold of neutrons too, «the count's
+light» (a candidate nobody has seen; every neutron would make it). Elsewhere the word means small weight. «Light's
+charge» is electric charge; the magnetism asked about is another field's. (`LIGHTKINDS-1033.md`)]*
 
 *[The board: all points are carried into the page, point 0 too. References are to the page as it was before.]*
 

@@ -1,4 +1,8 @@
 # Would other universes make our sky seem to pull weaker? What print has on it (item 920, print)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-SEEMS-920.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/seemsprint_920.py` (q1 to q20, own code; 20 broken copies, all caught; 1 s; sky spectra by the code
 CAMB). Table: `SEEMSPRINT-920.tsv`, 78 works, 32 of them of 2026. **READ** (70, 36 of them by abstract alone): opened by

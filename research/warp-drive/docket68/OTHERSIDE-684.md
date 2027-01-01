@@ -1,4 +1,10 @@
 # What is on the other side of our plane, and how little then holds a hole (item 684)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); a magnetic pole's lines (no light on its way; the pole makes them,
+and nobody has seen one). Elsewhere the word means small weight. A hole taking in 23,000 magnetic charges by itself was
+too generous (697: only the first goes in). (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

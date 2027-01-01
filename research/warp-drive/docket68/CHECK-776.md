@@ -1,4 +1,10 @@
 # The second reader on MOVED-776 (light here, light there, tied by gravity in magnetic lines)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light turned into gravity's wave
+and back (by strong magnetic lines; known law, never seen); light in very strong magnetic lines (made as any light;
+never measured in lines so strong); a magnet's lines (charge that moves, and spin; no light on its way). Elsewhere the
+word means small weight or light's pace. The README is taken for light; the street takes light only, as charge it can't
+go. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[The second reader's page, seated 2026-12-27. Its corrections are carried into `MOVED-776.md`.]*
 

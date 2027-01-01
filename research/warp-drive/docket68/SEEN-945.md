@@ -1,4 +1,9 @@
 # Our weight on theirs, and what it's like to live under us (item 945, with 943 and 944)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means small weight. Heat's light of both skies from the start on; «light neighbour» means one that weighs
+little. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-WEIGH-943.md`; its corrections are worked in and marked Q2.]*
 `lemmas/seen_945.py` (21 checks, 25 broken copies caught); `lemmas/Seen945.lean` (core; 12 broken copies refused);
 `SEEN-945.tsv`. 441, 459, 746, 908 hold; one arrangement, held fixed for each sum. READ: opened by me; *rec*: in the

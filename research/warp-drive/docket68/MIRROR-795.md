@@ -1,4 +1,10 @@
 # Does the flip where the two faces meet do the translation by itself? (items 795 and 796)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or light's strength, 1/137 with us. The README is taken for
+light without charge; as charge on lines each sign turns (C3). (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-27; second reader: `CHECK-MIRROR-795.md`; its corrections are worked in and marked C.]*
 Script: `lemmas/mirror_795.py` (M1 to M12, 12 mutants, all caught, 1 s; own code). Two searches; READ in pages:
 2412.09558, 2311.09978, 2502.12907, 2606.21805; whole: 2607.03199, hep-th/0103200. 746 and 441 hold. *Shares, coupled

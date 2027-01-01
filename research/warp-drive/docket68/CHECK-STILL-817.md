@@ -1,4 +1,8 @@
 # CHECK-STILL-817: second reader of `STILL-817.md` and `still_817.py` (item 817, with 818 to 820)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any). Elsewhere the word means small weight or light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
 changes, it means all motion at once, with no before and after.]*

@@ -1,4 +1,9 @@
 # Second reader on `WEIGHT-910.md`: the README's own weight at the hole (item 910)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. All sums here are for free waves without rest mass.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* Script: `lemmas/check_weight_910.py` (own code; k1 to k14; 14 broken copies, all caught;
 30 s at most), `lemmas/CheckWeight910.lean` (core only; four broken copies refused). The plain sums, the clock's rule on a grid
 and the first grids of 4 were run before I opened its script, the rest after; the boxes of k9, k10 are its own. A copy

@@ -1,4 +1,8 @@
 # Second reader on item 881: c(n) as the other half of our line
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. «A seen
+light» here is a light particle, an electron or a neutrino, and no light. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Read: `OTHERHALF-881.md` (SUM), `PRINT-881.md` (PRINT). Script: `lemmas/check_881.py` (k1 to k13, own
 code, 13 broken copies, all caught); my first sums came before I opened theirs, and theirs pass. READ: opened by me;
 *rec*: in the record. Pairs: smallest; largest ℓ. 441, 459, 746 hold; M decides. Words as in SUM. **Verdict: one answer,

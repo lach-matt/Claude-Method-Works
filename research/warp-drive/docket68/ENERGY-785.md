@@ -1,4 +1,11 @@
 # The README's rest energy goes over: what that is, and what it asks for (items 785 to 787)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named). Elsewhere the word means small weight or light's strength, 1/137
+with us. README's energy taken to come out as light; the books stand in any form. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

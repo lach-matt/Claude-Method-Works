@@ -1,4 +1,12 @@
 # CHECK-OURS-998: row OURS and the theorem's statement, tried by another hand (item 998)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); magnetic lines through the hole, tube or street (no
+light on its way; what puts and keeps them there isn't known); the hole's glow (made at the hole's edge by known law,
+never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means small weight. Proposes the README
+be sent in as light; 1024 put charge in its place. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* `check_ours_998.py` (o01 to o13). [S] `STATEMENT-998.md`, [P] `ROWS-998.md`, [R] `ROWS-998.tsv`, [N]
 `PREMISES-998.tsv`. Pairs: ℓ = 0.667 nm; 10.607 µm. *Body*: 1.3e28 to 2.5e28 bits.
 

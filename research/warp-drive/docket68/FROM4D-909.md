@@ -1,4 +1,9 @@
 # What four directions say for the law that the bulk is never at rest, and how it carries over (item 909, from4d)
+
+*[Item 1033, which light is meant here. Its sums use: light's unrest in empty space (needs no maker); gravity's waves
+(made by masses that are pushed; no light). Elsewhere the word means light's pace. The light on the 40 kg mirrors is a
+laser's: atoms that step down in time together. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LAW-909.md`; its corrections are worked in and marked Q2; Q3:
 `CHECK-HISLAW-916.md`.]* Script: `lemmas/from4d_909.py` (V1 to V15, 15 broken copies, all caught, 2 s; own code). Table:
 `FROM4D-909.tsv`, one row a measurement, with the place I opened. 441 and 746 hold. READ: opened by me. **Words.** *At

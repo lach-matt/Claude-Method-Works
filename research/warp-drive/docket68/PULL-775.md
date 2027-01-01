@@ -1,4 +1,8 @@
 # The pull that stays round the throat: can the entanglement between the two planes supply it? (item 775)
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); light's unrest in empty space (needs no maker). Elsewhere the word
+means light's pace. The page finds that light doesn't pull the planes together; what would pull is owed, as it says.
+(`LIGHTKINDS-1033.md`)]*
 
 *[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-PULL-775.md`), and the corrections are
 in the text. The script holds the helper's own numbers.]*

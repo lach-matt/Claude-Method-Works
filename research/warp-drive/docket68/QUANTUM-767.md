@@ -1,4 +1,10 @@
 # How much energy below nought can quantum gravity itself give at the coin's throat? (item 767, the quantum part)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); the bulk's own unrest (needs no maker, if the bulk is there; no
+light to see by). The README is taken for light; skin sums stand without it, its getting through doesn't. The lines are
+a bulk field's; before 1024: the README goes in as light. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-760-STEADY.md`), and the corrections are
 in the text.]*

@@ -1,4 +1,10 @@
 # Each of the wall table's 36 gaps for itself, in every universe, and its trace on the bulk map (864, 865)
+
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way); a magnet's lines (charge that moves, and spin; no light on its way). Elsewhere the word means small weight,
+light's pace or light's strength, 1/137 with us. «Light» here is mostly the electric pull's strength, as in «light
+0.31». (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-CELLS-864.md`; its corrections are worked in and marked Q2.]*

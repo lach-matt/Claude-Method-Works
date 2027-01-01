@@ -1,4 +1,6 @@
 # The four theorized steps and the one free number: where each stands, and the routes (item 628)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight or a ray or
+a cone at light's pace. «the light field» of 664 is one of small weight. (`LIGHTKINDS-1033.md`)]*
 
 M, 628: "Before we touch What the story still needs explained, we are going to address the four things the record
 names as unproven, and the one free number, which may alter what the story needs to explain".

@@ -1,4 +1,6 @@
 # Can the step be derived, and is the strength one? (item 662)
+*[Item 1033, which light is meant here. Its sums use: the separate field of 649 (no light; its source was never told).
+Elsewhere the word means small weight. «the light field» is one that weighs little, no light. (`LIGHTKINDS-1033.md`)]*
 
 M, 662, on the step from the balance point to our leak: "can it be derived, question for the cypher program perhaps".
 On ℓ still being unknown: "at this current time". On the heavy field's strength being one: "only if all the math

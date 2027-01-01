@@ -1,4 +1,10 @@
 # CHECK-MOTION-908: the second reader on results in a bulk that is all motion (item 908)
+
+*[Item 1033, which light is meant here. Its sums use: the bulk's own unrest (needs no maker, if the bulk is there; no
+light to see by); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of
+it are light); anything that moves as light does, of whatever kind (so no maker has to be named). The page is about the
+bulk's own motion; light comes in only by 685. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* Script: `lemmas/check_motion_908.py` (own code, the sums written before I opened theirs;
 k1 to k16; 16 broken copies, all caught; 2 s each; `--words` tries section 7). `lemmas/Motion908.lean` (Lean 4.33, core
 only, 0.5 s, no gaps; 2 broken copies refused). Theirs runs: 19 of 19, 19 broken copies caught. No search. 441, 459, 746

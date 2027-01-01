@@ -1,4 +1,8 @@
 # What a thing with the sixteen pairs is (item 906, define)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace. «a light
+with two feet» is an entry of a list, no known light. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK16-906.md`; its corrections are worked in and marked Q2.]* File:
 `lemmas/define16_906.py` (own code; s1 to s28, 18 s; 28 broken copies, all caught, 7 s; no Lean). *exact, s*: whole
 numbers and fractions; **[H]** by hand, here; READ: opened by me; *recalled*: remembered, not opened. No search:

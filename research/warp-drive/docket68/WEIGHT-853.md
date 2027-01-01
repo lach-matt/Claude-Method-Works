@@ -1,4 +1,9 @@
 # Weight that we can't see, put to a stronger neighbour with today's data (item 853, brief B)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start); starlight
+(hot charges in a star's skin). Elsewhere the word means small weight or light's strength, 1/137 with us. Weighed by
+the oldest light and by stars seen through lenses. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-WEIGHT-853.md`; its corrections are worked in and marked W2.]*
 Script: `lemmas/weight_853.py` (own code; 10 broken copies, all caught; 10 s). One row per kind of data, with sources:
 `WEIGHT-853.tsv` (18 rows). 441, 484, 746 hold. READ: pages or passages opened; READ-A: the abstract only. **Words.**

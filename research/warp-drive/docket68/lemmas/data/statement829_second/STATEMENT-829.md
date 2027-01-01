@@ -1,4 +1,8 @@
 # STATEMENT-829: the warp chain as one statement, in one language, checked by machine
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight or light's
+pace. «light hole» is one of little weight; the rows' own hole is made by the flash. (`LIGHTKINDS-1033.md`)]*
+
 *[Second edition, 2026-12-28. The first one's second reader is `CHECK-STATEMENT-829.md`; its changes are in, and what
 was checked since: the glow, the letting go, M's 842 to 850. This edition has no second reader yet.]* Program:
 `lemmas/chain_829.py` (`--numbers --run --check --letters --words --selftest --mutants`). The one list it reads:

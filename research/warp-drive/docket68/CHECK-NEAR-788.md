@@ -1,4 +1,8 @@
 # The second reader on NEIGHBOURS-788 and INTACT-788
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). README crosses the tube as
+light; which universes can lie near stands without it. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 Script: `lemmas/check_near_788.py` (C1 to C16, 16 mutants, all caught, 2 s; own code). Labels as in the record; pairs:
 smallest and largest ℓ. N is NEIGHBOURS-788, I is INTACT-788. *Sheet*: our plane or a wall, taken as thin. Nothing is

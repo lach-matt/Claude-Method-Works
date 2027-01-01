@@ -1,4 +1,10 @@
 # Second reader of LIGHT-775.md ("light never crossed")
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light turned into gravity's wave
+and back (by strong magnetic lines; known law, never seen). Elsewhere the word means small weight or a ray or a cone at
+light's pace. The README is taken for light all through; the books of weights stand for any README. The light handed
+over to gravity and back is that of 776's street. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[The second reader's page, seated 2026-12-27. Its corrections are carried into `LIGHT-775.md`.]*
 Script: `lemmas/check_light_775.py` (C1 to C9, 9 mutants, all caught, 3 s; own code). Labels: exact, computed, estimate,

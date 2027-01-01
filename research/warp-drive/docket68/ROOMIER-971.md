@@ -1,4 +1,11 @@
 # A hole with more room than the README needs: does it get the README out in time? (item 971, R)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); free waves of every known kind (made by heat or at the
+hole's edge; light is 2 of their 106.75 ways). Elsewhere the word means light's pace. README taken for the flash; sums
+ask only for free waves, they stand. The flash here is up to 2.0 million E, 6e14 to 2e18 eV a quantum, and brings the
+README. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 Second-read: `CHECK-971-R.md`; its corrections are worked in and marked R2. *Item 975: written by the helper M chose;
 978: second-read by the usual one.*
 

@@ -1,4 +1,8 @@
 # The second reader on "seems weaker": our superposition seen from inside (item 920: sums, print)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means small weight. «light alone» is the oldest light taken by itself. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* `lemmas/check_seems_920.py` (own code, own sky spectra by the code CAMB with own steps;
 k01 to k19, 19 broken copies caught, 5 s). `lemmas/CheckSeems920.lean` (Lean core, 7 broken copies refused). Theirs run:
 18 of 18 and 20 of 20, broken copies caught, their Lean step passes. S, P: `SEEMS-920.md`, `SEEMSPRINT-920.md`. 441,

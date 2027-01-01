@@ -1,4 +1,12 @@
 # Second reader: the case file of position n, and what is in print (item 795, with 796)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the hole's glow (made at the
+hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light); a magnetic pole's lines (no
+light on its way; the pole makes them, and nobody has seen one). Elsewhere the word means small weight. The README is
+taken for light alone, told as least sure; the chance told hangs on it. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 Read: `CASE-795.md` with its script (all good), `PRINT-795.md`, and the pages of 793. Script: `lemmas/check_case_795.py`
 (k1 to k15, 15 mutants, all caught; own code). 746, 441 hold. *Reading at n, coupled sides, quiet states: closed here.*
 **Verdict.** *All numbers I redid come out but two: 4.9 m/s², and where the 2e16 kg may lie.* What breaks: the three

@@ -1,4 +1,9 @@
 # Is there something not yet accounted for that would let our README be realized at a(n)? (item 876)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any). Elsewhere the word means small weight. «an electron and light»: one gamma quantum,
+given off as a heavy half turns into an electron. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-HALF-876.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/half_876.py` (18 checks, 18 broken copies, all caught). Table: `HALF-876.tsv`. READ: opened by me. 441,
 459, 746 hold; M decides. **Words.** *a(n)*: our nuclei, gravity and light, an electron of −½ (`POSITIONS-691.md`, 4).

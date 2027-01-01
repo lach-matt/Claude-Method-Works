@@ -1,4 +1,9 @@
 # Once at rest, always; once moving, never: what Einstein's plain law says by itself (item 916, once)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. The proofs are for any wave at light's pace, gravity's too.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-HISLAW-916.md`; its corrections are worked in and marked Q2.]*
 `lemmas/once_916.py` (a1 to e2, own code; 19 checks, 19 broken copies, all caught; 13 s, 8 s). `lemmas/Once916.lean`
 (Lean 4.33, core only; 6 broken copies refused). No search, by the brief: print is *recalled* unless the record READ it.

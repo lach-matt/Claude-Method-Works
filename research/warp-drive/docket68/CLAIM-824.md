@@ -1,4 +1,10 @@
 # Light as the rest state seen: M's claim, stated so that it can be true or false (items 824 to 827)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); light's unrest in empty space (needs no maker); gravity's waves in the
+bulk (made by pushed masses and by the hole's edge; not seen; no light). Elsewhere the word means small weight or
+light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
 never changes, it means all motion at once, with no before and after. Where it says rest state, or quiet of the bulk,
 it means the lowest state: the least motion, and never none.]*

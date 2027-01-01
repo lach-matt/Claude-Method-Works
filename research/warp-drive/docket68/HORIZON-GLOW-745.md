@@ -1,4 +1,9 @@
 # Can the glow be the event horizon, or particles deflecting off a stream? (item 745)
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means light's
+pace or a ray or a cone at light's pace. The README is taken for light: the tenth knocked aside hangs on it; the glow's
+part stands. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 745: "And, can this glow be the event horizon? Or rather particles deflecting off the dense stream of mass that is
 the event horizon?"

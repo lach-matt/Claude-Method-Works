@@ -1,4 +1,10 @@
 # The bulk's magnetic field: the complete proof of its computations (items 676 and 705)
+*[Item 1033, which light is meant here. Its sums use: a light field of the whole bulk (a premise; charges would make
+its waves, as they make ours); the bulk's magnetic filling, loose magnetic charge that keeps light on our plane (a
+premise; no light on its way; nothing known makes it); magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known). Elsewhere the word means small weight or light's strength, 1/137 with
+us. Light's field is taken in five directions here; its even wave is our light, kept on our plane.
+(`LIGHTKINDS-1033.md`)]*
 
 *Written* 2026-12-24, on M's item 705 (1) ("676's field get a row of its own, computed · theorized, with nine rows
 proved on it ... - Yes"), item 538 ("anything COMPUTED-THEORIZED should have a complete proof for the computations")

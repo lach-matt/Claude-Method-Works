@@ -24,6 +24,7 @@ import numpy as np
 from scipy.integrate import quad
 from scipy.linalg import eigh_tridiagonal
 from scipy.optimize import brentq
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 AME = ("/home/user/Claude-Method-Works/extracted/archives/restore-point-2-13/captures/AME2020-TableI.tsv")
 AL, HBC, HBAR = 1 / 137.035999, 197.3269804, 6.582119569e-22             # MeV fm, MeV s
@@ -521,8 +522,8 @@ def k14():
     """the old wordings of section 8 have been changed in the seated page: none stands any more; this page keeps
     its limits"""
     here = os.path.dirname(os.path.abspath(__file__))
-    page = open(os.path.join(here, "..", "HALF-876.md"), encoding="utf-8").read()
-    mine = open(os.path.join(here, "..", "CHECK-HALF-876.md"), encoding="utf-8").read()
+    page = unlit(open(os.path.join(here, "..", "HALF-876.md"), encoding="utf-8").read())
+    mine = unlit(open(os.path.join(here, "..", "CHECK-HALF-876.md"), encoding="utf-8").read())
     part = mine.split("## 8.")[1].split("**For M")[0]
     old = re.findall(r'"([^"]+)"\s*→', part)
     if mu("k14"):

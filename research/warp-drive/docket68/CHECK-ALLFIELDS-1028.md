@@ -1,4 +1,11 @@
 # Second reading of ALLFIELDS-1028: is all that we observe an interaction between fields of the bulk?
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); a light field of the whole bulk (a premise; charges would make its
+waves, as they make ours); heavier copies of our light (not seen; very hard knocks would make them, if light has room
+in a hidden way). Elsewhere the word means small weight, a way of speaking, light's pace or light's strength, 1/137
+with us. That light belongs to the whole bulk is an if on this page (LIGHT8). (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader's page, 2027-01-01.]* My own sums stood written (not seated) before I opened the
 page. `lemmas/check_allfields.py` (own code, k01 to k17; 22 broken copies caught; 3 s), `lemmas/CheckAllFields1028.lean`
 (core, 9 theorems; 6 false copies refused; **[L]**), `WORDS-1028.tsv` (33 rows). The page, its program, table and Lean

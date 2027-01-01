@@ -1,4 +1,7 @@
 # Which laws of the corridor's first half were chosen? (item 962, part C: items 700 to 755)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight, a ray or a
+cone at light's pace or light's strength, 1/137 with us. «how light fades» is light's strength off our plane.
+(`LIGHTKINDS-1033.md`)]*
 
 Second reader: `LAWS-962.md`, one folder up; where the two differ that one holds, and its word list is the final one.
 The table is `LAWS-962-C.tsv`: 64 laws, worst first. Read: M's items 700 to 755 whole, the list lines, the answers and

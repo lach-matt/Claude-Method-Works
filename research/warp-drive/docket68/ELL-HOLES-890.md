@@ -1,4 +1,10 @@
 # What black holes say of ℓ (item 890, holes)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); the light in the hole's glow (made at the hole's edge by known law;
+never seen for a hole). Elsewhere the word means small weight. «our light field» is a field of small weight.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-ELL-B-890.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/ell_holes_890.py` (h1 to h21, 21 broken copies, all caught; own code); roads, numbers, sources:
 `ELL-HOLES-890.tsv`. **READ**: opened by me, in passages; *extract*: summary only; *record*: opened there. Pairs:

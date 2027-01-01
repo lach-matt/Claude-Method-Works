@@ -1,4 +1,8 @@
 # Half spin from magnetism, and which field can make a wall (item 754, a second hand)
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); the bulk's magnetic filling, loose magnetic charge that keeps light on our plane (a
+premise; no light on its way; nothing known makes it); the electric pull (made by charge that is there; no light on its
+way). Elsewhere the word means small weight or light's strength, 1/137 with us. (`LIGHTKINDS-1033.md`)]*
 
 M, 754: (1) of the spin that gravity's waves lack, "magnetic gravity perhaps?"  (2) of the walls, "it to has to be a
 magnetic field of sorts. The impenetrable magnetic tension between to planes who's walls are unalike maybe?"

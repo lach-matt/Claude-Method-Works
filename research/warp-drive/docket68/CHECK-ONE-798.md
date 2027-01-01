@@ -1,4 +1,8 @@
 # Second reader: five names, one object (ONE-798; items 798, 799, 802)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 Read: `ONE-798.md` with its script (14 of 14 pass here) and what the brief binds; also `FACE-793.md`, `BRIDGE-790.md`.
 Script: `lemmas/check_one_798.py` (K1 to K14, 14 mutants, all caught, 1 s; own code). Labels, 746 and 441 as in the
 record. One search. *Not checked:* its quotes from print (no paper could be opened). *Finding shares, coupled sides:

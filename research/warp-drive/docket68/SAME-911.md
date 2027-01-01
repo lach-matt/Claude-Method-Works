@@ -1,4 +1,9 @@
 # One verdict for both: gravity and ℓ, gravity and the weightless field (items 911 to 913, same)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); the oldest light in our sky (heat of the hot start). Elsewhere the word
+means small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-QUANTUM-911.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/same_911.py` (c01 to c25, own code; 25 broken copies, all caught; 1 s each). `lemmas/Same911.lean` (Lean
 4.33, core only, no gaps; 6 broken copies refused). 441, 746 hold. READ: opened by me, or by the page named; *extract*:

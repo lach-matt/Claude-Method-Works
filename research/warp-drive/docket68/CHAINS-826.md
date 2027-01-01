@@ -1,4 +1,10 @@
 # Magnetism in every particle, and the chains it carries through matter (item 826)
+
+*[Item 1033, which light is meant here. Its sums use: a magnet's lines (charge that moves, and spin; no light on its
+way); light's unrest in empty space (needs no maker); light in the colour of one step (a charge that steps down in an
+atom, a molecule or a core, or a spin that flips). Elsewhere the word means small weight or light's pace. The one light
+named is hydrogen's of 21 cm, made by a spin that flips. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-CHAINS-826.md`; its corrections are worked in and marked X.]*
 Script: `lemmas/chains_826.py` (N1 to N17, 17 wrong versions, all caught, 3 s; own code). *READ*: opened. *x*: a search's
 extract only (14 searches). Body: 37 °C. **Words.** *Moment*: a thing's own magnet. *Cross term*: the part of two

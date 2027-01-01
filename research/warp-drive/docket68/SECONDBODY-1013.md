@@ -1,4 +1,11 @@
 # What if the README is the second body? (item 1013)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the README as charge along the
+lines (no light; what sends it isn't known). Elsewhere the word means small weight. README's energy taken to come out
+as light; the books by count stand without. «lights» are electrons and neutrinos; the README's light is what its energy
+comes out as. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* Second reader: `CHECK-SECONDBODY-1013.md`; its corrections are worked in. `lemmas/secondbody_1013.py`
 (own code; 24 broken copies caught), `lemmas/SecondBody1013.lean` (core, 18 theorems; 16 false copies refused; **[L]**),
 `SECONDBODY-1013.tsv`. READ: opened by me, page or else abstract; *record*: this tree. No ruling is a ground. **Words.**

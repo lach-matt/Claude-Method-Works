@@ -1,4 +1,10 @@
 # Question 2 again: what writes the README, all of it in one stroke? (item 939, two)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it
+are light). The README goes in as charge through the doors; light is only one of the ways tried.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-QUESTIONS-939.md`; its corrections are worked in and marked Q2.]*
 `lemmas/qtwo_939.py` (own code; c01 to c12, 12 broken copies caught, 2 s); claims: `QTWO-939.tsv`. READ: opened by me.
 441, 459, 746 hold. *Closed here: how a share is found, told apart or read; procedures.* Pairs: smallest; largest ℓ.

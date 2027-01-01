@@ -1,4 +1,9 @@
 # The bulk as fields that turn through each other, with gravity's cloud beside them (item 972, with a line on 974)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. «by light's count» is a way
+to measure distance; nothing need run there. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29.]* Second-read: `CHECK-CLOUD-972.md`; its corrections are worked in. `lemmas/cloud_972.py`
 (c01 to c19, own code; 19 broken copies caught); `lemmas/Cloud972.lean` (core, 14 theorems; 8 refused); `CLOUD-972.tsv`;
 `lemmas/cloud_972.json`. 441, 746, 908, 971 hold; each sum takes one arrangement, held fixed for the sum. READ: opened

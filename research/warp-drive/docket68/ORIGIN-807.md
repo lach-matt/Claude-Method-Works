@@ -1,4 +1,10 @@
 # What a universe's own Planck length is, and how it sets its light (items 807 to 813)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); gravity's waves (made by masses that are pushed; no light). Elsewhere the word means
+small weight, light's pace or light's strength, 1/137 with us. «light there» is mostly the pace of their light, told by
+our clocks. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-ORIGIN-807.md`; its corrections are worked in and marked F. Item

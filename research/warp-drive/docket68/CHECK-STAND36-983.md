@@ -1,4 +1,9 @@
 # Second reading of STAND36-983 (item 983, K)
+
+*[Item 1033, which light is meant here. Its sums use: gravity's waves in the bulk (made by pushed masses and by the
+hole's edge; not seen; no light). Elsewhere the word means light's pace or a ray or a cone at light's pace. «light sees
+the ways flat» is a rule for measuring distances; nothing need run there. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* I didn't write the page. `lemmas/check_stand36_983.py` (k01 to k28, own code; 28 broken copies caught; 1
 s); `lemmas/CheckStand36.lean` (core, 8 theorems; 6 false copies refused); `CHECK-STAND36-983.tsv`. Theirs run clean. I
 had read the page before my own sums, but took other roads. READ: opened by me, page of the pdf. 441, 484, 746, 908,

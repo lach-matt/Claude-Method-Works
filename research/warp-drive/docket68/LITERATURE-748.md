@@ -1,4 +1,11 @@
 # What keeps a mouth cold, and Zeno: what is in print (item 748)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); magnetic lines through the hole, tube or street (no light on its way;
+what puts and keeps them there isn't known). Elsewhere the word means small weight or light's pace. README's light at a
+watched mouth; what keeps a mouth cold stands without it. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 It reads. It decides nothing. **Marks.** READ (how much is in the table at the end). *Recalled*: from memory, nothing
 rests on it. **By us**: deduced (S1 to S5: `lit_748.py`, 8 checks, 4 mutants, all caught). **[rec]**: in the record
 already. *Cold* = no pull at the face, *hot* = any. *4D, 5D* = time counted in. *S* = a face's bits, times ln 2.

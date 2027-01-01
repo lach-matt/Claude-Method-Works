@@ -1,4 +1,11 @@
 # Universes, cells, chance and method: 35 laws looked for in print and derived from what is sound (item 968, U)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight or a ray or a cone at light's pace. One reading (C27) puts the
+README's energy into light; the sorting doesn't hang on it. «energy along light» is meant for anything that moves as
+light does; «the light field» is 664's field of next to no weight, no light. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-29; second-read: `CHECK-968-U.md`; its corrections are worked in, and its words stand in the table as *(Q2)*;
 the last word on each law is in `LAWS-968.tsv`.]* `lemmas/find_968_u.py` (u01 to u24, own code; 24 broken copies
 caught); `lemmas/Find968U.lean` (Lean 4, core only; 10 broken copies refused); `FIND-968-U.tsv`: all 35, with premises

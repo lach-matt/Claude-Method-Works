@@ -1,4 +1,7 @@
 # Black hole, white hole, wormhole: one object seen from three places? (item 736)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace. README's way
+told as light's; the price is any ray's, stands. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 736: "Yes please, and I think it is here that we need to look at all of the identified and theorized blackholes,
 whiteholes, and wormholes. I wonder of the mathematics of one from each category might actually describe the others,

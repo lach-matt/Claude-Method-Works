@@ -1,4 +1,10 @@
 # The walls' law from symmetry, and from the method (item 961, direction C)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); a light field of the whole bulk (a premise; charges would make its waves, as they make
+ours). Elsewhere the word means small weight. «own light» is a field of charge that a place has to itself; «the light
+field» is 664's field of next to no weight, no light. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `FOURWAYS-961.md`; its corrections are worked in and marked Q2.]*
 `lemmas/page_961_c.py` (c01 to c21, own code; 21 broken copies caught); `lemmas/Sym961.lean` (core; 9 refused);
 `PAGE-961-C.tsv`; `PRE-961-C.txt`, sealed first. 441, 746, 908, 959 hold; one arrangement, held fixed for each sum.

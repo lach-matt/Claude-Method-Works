@@ -43,6 +43,7 @@ import re
 import sys
 
 import numpy as np
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -179,7 +180,7 @@ def checks(say=print):
     wt = load("warptheorem.py", "ra_wt")
     pa = load("lemmas/pass_audit.py", "ra_pa")
     p2 = load("lemmas/phase2.py", "ra_p2")
-    txt = open(RULINGS, encoding="utf-8").read()
+    txt = unlit(open(RULINGS, encoding="utf-8").read())
     reg = [(n.split()[0], s) for _, n, s, _ in before_705(wt)]
 
     chk("K1 %d register rows; the table has each once, in order, with its status" % len(reg),
@@ -207,7 +208,7 @@ def checks(say=print):
     ax = open(os.path.join(D68, "lemmas", "axioms.py"), encoding="utf-8").read()
     i1_body = ax[ax.index("def derive_i1"):ax.index("def derive_z3")]
     gb = " ".join(open(os.path.join(D68, "lemmas", "gb_cone.py"), encoding="utf-8").read().split())
-    join = " ".join(open(os.path.join(D68, "JOIN-701.md"), encoding="utf-8").read().split())
+    join = " ".join(unlit(open(os.path.join(D68, "JOIN-701.md"), encoding="utf-8").read()).split())
     k5 = (p2.REMAINS["137"][0] == "COMPUTED" and "i2_capacity.py" in p2.REMAINS["137"][1]
           and 'd["bits"] - sp.Symbol("N"' in i1_body and not re.search(r"entangle|entropy|state", i1_body)
           and p2.REMAINS["328"][0] == "COMPUTED" and "that is M's M-ONE-LIGHT-CONE (328), on which C7 rests" in gb
@@ -292,7 +293,7 @@ def checks(say=print):
     chk("K11 the %d rows that lean on 676 through others do rest on a row that hangs on it; 'on QB' went to the %d "
         "rows that rest on QB itself, and not to the %d proved rows that rest on those; one proved row rests on a "
         "computed-theorized row with no label: %s" % (len(leans), len(on_qb), len(second), ", ".join(on_ct)), k11)
-    page = open(os.path.join(D68, "RULED-702.md"), encoding="utf-8").read().splitlines()
+    page = unlit(open(os.path.join(D68, "RULED-702.md"), encoding="utf-8").read()).splitlines()
     first = [ln.split("|")[1].strip() for ln in page if ln.startswith("| ")]
     start = first.index("G1")
     chk("K12 the page: its last table has the %d rows in the register's order; %d lines outside tables"

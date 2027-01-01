@@ -1,4 +1,8 @@
 # The README is over the hill and it isn't, until a face can tell (item 752, second half)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means small
+weight or light's pace. The README is taken for light («one grain of light»); its hill and its length hang on that.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 752: "we are only considering a directional motion when we need to view is as a superposition from which both moths
 contribute to the dynamic of the README while it is in the corridor. You say the light can't get over the hill, I say it

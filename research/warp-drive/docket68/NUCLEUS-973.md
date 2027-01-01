@@ -1,4 +1,9 @@
 # The middle where all fields cross, the whole number it carries, and regions as shells (items 973, 974)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); a magnetic pole's lines (no light on its way; the pole makes them, and nobody has seen one).
+Elsewhere the word means small weight or light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29.]* Second-read: `CHECK-CLOUD-972.md`; its corrections are worked in.
 `lemmas/nucleus_973.py` (v01 to v27, own code; 27 broken copies caught); `lemmas/Nucleus973.lean` (core, 23 theorems; 15
 refused); `NUCLEUS-973.tsv`; `lemmas/nucleus_973.json`. 441, 746, 908, 971 hold; each sum takes one arrangement, held

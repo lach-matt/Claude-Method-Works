@@ -1,4 +1,9 @@
 # The inside of the hole and the quantum bounce in eight dimensions (item 727)
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); the electric pull (made by charge that is there; no light on its way);
+a magnet's lines (charge that moves, and spin; no light on its way). Elsewhere the word means a ray or a cone at
+light's pace. The README is taken for light; that it can't leave our plane stands, charge is held too.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Script: `lemmas/bounce_8d.py` (10 checks A1 to E2, 10 mutants, 11 s). No row is changed here. No outside source was
 read. Labels: exact, computed, estimate, READ, assumed, deduced, recalled. "z" below is the line inside the hole, as in

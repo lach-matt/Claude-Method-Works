@@ -1,4 +1,10 @@
 # CHECK-STATEMENT-829: second reader of the warp chain as one statement (item 829)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there
+isn't known); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it
+are light); anything that moves as light does, of whatever kind (so no maker has to be named). (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write it, 2026-12-28. It reads the first edition, kept in `lemmas/data/statement829_first/`; its
 changes are in the second, `STATEMENT-829.md`.]* Script: `lemmas/check_statement_829.py` (c1 to c12, 12 wrong versions,
 all caught, 5 s each; own interpreter, their program only as a black box). Pairs: smallest; largest ℓ. 441, 459, 746

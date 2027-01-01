@@ -1,4 +1,13 @@
 # How the README's light passes, what each side gains and loses, and why matter doesn't pass (item 750)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); light with energy below nought (nothing known makes a stream of it;
+in a laboratory it is there for a moment and paid for at once). Elsewhere the word means small weight or light's pace.
+The README is taken for light of 23; 0.94 GeV; the books hold for any free wave. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
+
 Script: `lemmas/passage_750.py` (13 checks, 13 mutants, all caught; 5 s). Own sums. Labels: exact, computed, estimate,
 recalled, READ (in the record), deduced. No row is changed; 746 stands. **Words.** A *unit* is ħc/r_h: 23.2 GeV at the
 small mouth, 0.94 GeV at the large. A *clock* is r_h/c. *E* = 4.14e27 units, *W* the README's light, *W1* one quantum of

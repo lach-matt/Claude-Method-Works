@@ -1,4 +1,10 @@
 # What print and the record say on question 1: what does the sharing do to the way? (item 873)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight or light's strength, 1/137 with us. README's bits as light in
+one stroke; «too wide» holds for any one free wave. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-SHARE-873.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/print_873.py` (a1 to a11, 11 broken copies, all caught). 14 papers opened, pages as printed in them;
 [rec]: the record had it. Other labels as in the record; 441, 746 hold. Pairs: smallest; largest ℓ. *Closed here: how a

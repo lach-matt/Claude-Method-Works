@@ -1,4 +1,10 @@
 # The second reader on FIELD-ELL-778 (the strongest field our plane can bear, and ℓ)
+*[Item 1033, which light is meant here. Its sums use: a magnet's lines (charge that moves, and spin; no light on its
+way); light in very strong magnetic lines (made as any light; never measured in lines so strong); light on its way
+(made by charges that are pushed or step down, by opposites that end each other, and by heat). Elsewhere the word means
+small weight or light's strength, 1/137 with us. The README is taken for light once; the strongest field and ℓ stand
+without it. «Flashes» here are light that light scatters off in a collider. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
 
 *[The second reader's page, seated 2026-12-27. Its corrections are carried into `FIELD-ELL-778.md`.]*
 

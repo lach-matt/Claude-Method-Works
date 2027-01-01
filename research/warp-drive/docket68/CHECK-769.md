@@ -1,4 +1,12 @@
 # The second reader on the neck, the bubble and the two proofs (items 769 to 773)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); another universe's own light, or
+the pace it has there (made by its own charges, if it has any). Elsewhere the word means light's pace. The README is
+taken for light, as it says: «the page looks at light only». Who puts the lines through the neck isn't told.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

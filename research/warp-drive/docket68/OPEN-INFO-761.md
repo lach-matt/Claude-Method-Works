@@ -1,4 +1,11 @@
 # The hole's information, and what the coin needs of it (item 761, lot "info")
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); plain light that somebody at position n sends back (any pushed charge
+or heat could make it; who would send it isn't known). Elsewhere the word means light's pace. README as heat-like
+light; the write's hours hang on its colour and amount. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-760-WIDTH.md`): the time, the turns, 491.]*
 

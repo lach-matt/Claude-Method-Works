@@ -30,6 +30,7 @@ from fractions import Fraction as F
 import numpy as np
 from scipy.integrate import quad
 from scipy.optimize import brentq
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -645,14 +646,14 @@ def s15():
     kept = ("so it can't go, by either way.", "That would mend 0.2.", "the muon's family moves too, by a whole step;")
     if not os.path.exists(page):
         return False, "no page yet"
-    txt = open(page, encoding="utf-8").read()
+    txt = unlit(open(page, encoding="utf-8").read())
     lines = txt.split("\n")
     ok = len(lines) <= 111 and all(len(l) <= 121 or l.startswith("|") for l in lines)
     bad, n = [], 0
     src = {"LAW": "LAW-879.md", "PARTICLE": "PARTICLE-879.md", "OWN": "OWN-879.md"}
     flat = lambda s: re.sub(r"\s+", " ", s)
     for key, p in src.items():
-        body = flat(open(os.path.join(HERE, "..", p), encoding="utf-8").read())
+        body = flat(unlit(open(os.path.join(HERE, "..", p), encoding="utf-8").read()))
         part = re.search(r"\*\*%s\.\*\*(.*?)(?=\n\*\*[A-Z]+\.\*\*|\n## |\n\*\*For M)" % key, txt, re.S)
         for old in re.findall(r"“([^“”]+)” →", flat(part.group(1)) if part else ""):
             n += 1

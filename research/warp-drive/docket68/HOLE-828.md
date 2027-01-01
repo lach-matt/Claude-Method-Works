@@ -1,4 +1,11 @@
 # What holds the hole at the tube's exact centre (item 828, with 830 to 832)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); a magnetic pole's lines (no light on its way; the pole makes them,
+and nobody has seen one); the electric pull (made by charge that is there; no light on its way). Elsewhere the word
+means small weight or light's pace. One line has the README as light on its way; nothing else hangs on it.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-HOLE-828.md`; its corrections are worked in and marked H2.]*
 Script: `lemmas/hole_828.py` (h1 to h17, 17 wrong versions, all caught, 23 s and 19 s; own code). Three searches, two
 papers opened. Nothing is ruled out (746), no ruling is a proof (441). *Closed here: how shares are found or read,

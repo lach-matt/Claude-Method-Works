@@ -1,4 +1,8 @@
 # Second reading of PLANCK-996 and ELL-996 (item 996: the Planck length, the Planck time, ℓ)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace or light's
+strength, 1/137 with us. «By light's count» is a distance; no light is needed. (`LIGHTKINDS-1033.md`)]*
+
 *[2027-01-01.]* `PLANCK-996.md` is P, `ELL-996.md` is L. The main sums by hand before I opened them (the brief had told
 me what they find), `lemmas/check_996.py` after (own code, c01 to c18; 18 broken copies caught; proofs A, B, C at its
 head); `lemmas/Check996.lean` (core, 9 theorems; 9 false copies refused; **[L]**). Their programs, broken copies, words

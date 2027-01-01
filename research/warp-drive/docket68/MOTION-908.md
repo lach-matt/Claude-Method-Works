@@ -1,4 +1,8 @@
 # Which results held the bulk fixed, and what becomes of each in a bulk that is all motion (item 908, motion)
+
+*[Item 1033, which light is meant here. Its sums use: the bulk's own unrest (needs no maker, if the bulk is there; no
+light to see by). (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-MOTION-908.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/motion_908.py` (own code; q01 to q19; 19 broken copies, all caught; 2 s). Table: `MOTION-908.tsv`, 61
 rows, 58 of the 99 register rows in them *(five more by Q2)* (in the other 41 I found *(Q2)* no such condition): each

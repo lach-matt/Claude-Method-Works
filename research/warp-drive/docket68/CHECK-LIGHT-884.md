@@ -1,4 +1,10 @@
 # Second reader B on the count's light (items 884, 885, 888)
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it). Elsewhere the word means small weight, light's pace or a
+ray or a cone at light's pace. The file name's «light» is a field of the count, a candidate that nobody has seen.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* `COUNTLIGHT-884.md` (C), `FIELDS-885.md` (F), `CYPHER-FIELDS-885.md` (Y), `EVIDENCE-888.md` (E). Script:
 `lemmas/check_light_884.py` (k1 to k13, 13 broken copies, all caught; own code). READ: opened by me; *rec*: in the
 record; *recalled*: remembered. Pairs: smallest; largest ℓ. 441, 459, 746 hold. **Words.** *Hand, count, tie*: as in

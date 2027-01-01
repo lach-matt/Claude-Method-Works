@@ -1,4 +1,11 @@
 # Which kind of hole or bridge serves a corridor with both ends in our own universe (item 802)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named). Elsewhere the word means light's pace. The README is taken for
+light: the bill of 4 E hangs on it, the bridge's shape doesn't. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-KINDS-802.md`; its corrections are worked in and marked C.]*

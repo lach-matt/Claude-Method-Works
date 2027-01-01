@@ -1,4 +1,12 @@
 # CHECK-TURN-823: second reader of `TURN-823.md` (what turns the light at the meeting place)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); light in very strong magnetic lines (made as any light; never
+measured in lines so strong). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace.
+The README is taken for light; the turn holds for anything as quick, the shares don't. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28.]* Script: `check_turn_823.py` (c1 to c16, 16 wrong versions, all
 caught, 26 s and 24 s; own code, own road). Theirs runs: all good. No search. 746, 441, 484 hold. Words and pairs as
 there. *Closed here: shares, coupled sides, quiet light.* **Lobes**: 0 is round, 1 a slide sideways, more are lumps.

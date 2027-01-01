@@ -1,4 +1,10 @@
 # CHECK-MIDHOLD-994: second reader of `MIDHOLD-994.md` (what holds the one hole midway between the two planes)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); light in very strong magnetic lines (made as any light; never
+measured in lines so strong). Elsewhere the word means light's pace. Light is asked only for its law in the lines'
+strength; none runs in the sum. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2027-01-01.]* Script: `lemmas/check_midhold_994.py` (k01 to k14, 14 broken copies,
 all caught, 15 s each; own code). My holds, least and most lines, dents and likeness were run before I opened the page,
 the count and the fall worked by hand; the rest came after. Theirs runs: 16 of 16, 16 broken copies caught, Lean and

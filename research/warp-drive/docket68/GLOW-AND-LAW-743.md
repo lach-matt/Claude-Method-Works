@@ -1,4 +1,9 @@
 # Can that law have a way through; what the glow is; does it apply to our mouths (item 743)
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); light stirred up inside the hole (room that changes fast shakes it
+out of light's unrest; never seen for room); light's unrest in empty space (needs no maker). Elsewhere the word means
+small weight, light's pace or a ray or a cone at light's pace. 18 and 64 clocks take the README for light; one stray
+quantum does the same. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 743: "Yes, work out whether that law can be given a way through. And I think we need to completely define what exactly
 the glow is and what makes it up. And then check to see if it actually applies to the mouths we need, and why it applies"

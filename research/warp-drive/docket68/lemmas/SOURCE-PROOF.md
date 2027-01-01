@@ -1,4 +1,8 @@
 # SOURCE: the complete proof of its computations (SOURCEs and SOURCE; items 485-540)
+*[Item 1033, which light is meant here. Its sums use: gravity's waves in the bulk (made by pushed masses and by the
+hole's edge; not seen; no light); X-rays and gamma rays to look with (quick electrons that are stopped, cores that step
+down). Elsewhere the word means light's pace. The shell that makes the hole is of the bulk's gravity waves here, no
+light. (`LIGHTKINDS-1033.md`)]*
 
 *First written* 2026-10-20, on M's item 538: "anything COMPUTED-THEORIZED should have a complete proof for the
 computations". SOURCEs and SOURCE are COMPUTED-THEORIZED since 534. This file proves every computation they name, from

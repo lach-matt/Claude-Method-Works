@@ -1,4 +1,14 @@
 # What this project has studied, and what became of each object
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there
+isn't known); the flash that makes the hole (for a body gamma rays; each quantum has known makers, what would gather
+them isn't known); anything that moves as light does, of whatever kind (so no maker has to be named); the README, or
+what its energy comes out as, taken for light (our choice, no find; each quantum has known makers, what would send them
+all isn't known); the bulk's magnetic filling, loose magnetic charge that keeps light on our plane (a premise; no light
+on its way; nothing known makes it). Elsewhere the word means small weight, light's pace, a ray or a cone at light's
+pace or light's strength, 1/137 with us. The README is taken for light is one of its objects, set aside there for
+charge. A list of all that was studied; each row names its own form. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[Item 767, 2026-12-27. A helper's page, written from the record. No second reader yet. The rulings then ran to 768.
 Later that day the work of 769 to 774 was added: seven rows, and three rows put right. Since then the nearest shape is

@@ -1,4 +1,6 @@
 # The leak and the strength of gravity as one constant (item 656)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means a ray or a cone at
+light's pace. No light in it but the light cone. (`LIGHTKINDS-1033.md`)]*
 
 M, 656: "varying planck length is not the same as each universe has a different distinct planck length. Some universe
 may share this value." And, asked whether "our primordial gravity field constant" means the leak itself or the

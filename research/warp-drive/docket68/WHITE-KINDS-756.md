@@ -1,4 +1,10 @@
 # White holes that stand alone: what they are, their laws, and why they are said not to last (item 756)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); light with energy below nought (nothing known makes a stream of
+it; in a laboratory it is there for a moment and paid for at once). Elsewhere the word means small weight, light's pace
+or a ray or a cone at light's pace. The README is taken for light; the roof for one stray stands, the far lower one
+doesn't. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *A helper's page. By M's 758 our own white face doesn't stand alone: it is the far side of our corridor. For that one
 read `COIN-758.md`.*

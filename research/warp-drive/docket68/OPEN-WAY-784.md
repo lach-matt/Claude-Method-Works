@@ -1,4 +1,10 @@
 # What takes the README over, and what lets it out: the open items again (item 784, lot WAY)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); magnetic lines through the hole,
+tube or street (no light on its way; what puts and keeps them there isn't known); the README as charge along the lines
+(no light; what sends it isn't known); anything that moves as light does, of whatever kind (so no maker has to be
+named). Elsewhere the word means small weight or light's pace. README's light knocks the tube aside; for charge on the
+lines not worked. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page, 2026-12-27. Second reader: `CHECK-OPEN2-784.md`; its corrections are worked in and marked C2.]* Items
 A01, A09, B05 to B16, C08. Words for the map: `OPEN-WAY-784.tsv`. Script: `lemmas/open_way_784.py` (11 checks W1 to W11,

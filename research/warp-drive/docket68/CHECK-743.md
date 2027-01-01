@@ -1,4 +1,10 @@
 # The second hand on item 743
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the light in the hole's glow
+(made at the hole's edge by known law; never seen for a hole); light stirred up inside the hole (room that changes fast
+shakes it out of light's unrest; never seen for room). The README is taken for light: what n's hill turns back; the
+glow's sums stand. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Three parts, each by its own route and its own code, on the pages behind `GLOW-AND-LAW-743.md`: A, the law
 (`LAW-743.md`); B, the two mouths (`OUR-MOUTH-743.md`, `FAR-MOUTH-743.md`); C, what the glow is (`GLOW-743.md`). What

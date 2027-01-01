@@ -1,4 +1,9 @@
 # Second reader of HOLDER-938: can the heavy field hold c(n)'s plane near ours? (item 938)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means small weight. «24 times the light» counts quanta of our sky's heat for each bit of matter.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* Script: `lemmas/check_holder_938.py` (g01 to g15, own code; 15 broken copies, all caught);
 `lemmas/CheckHolder938.lean` (core; 9 broken copies refused); `CHECK-HOLDER-938.tsv`. The page's own script and Lean
 pass. 441, 459, 746, 908 hold; each sum takes one arrangement, held fixed for the sum. READ: opened by me. Pairs: ℓ =

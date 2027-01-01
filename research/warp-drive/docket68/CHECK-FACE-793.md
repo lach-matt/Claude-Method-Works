@@ -1,4 +1,11 @@
 # Second reader of FACE-793.md: a face that opens and shuts in time (item 793, with 794, 797, 798)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means light's pace or a ray or a cone at
+light's pace. README's wave in its old colour (1.03/c); only the 7 in 100 hangs on it. «The bulk's light» here is
+anything that runs at light's pace in the bulk. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 Script: `lemmas/check_face_793.py` (k1 to k13, 13 mutants, all caught; 23 s and 6 s; own code, nothing imported). Two
 searches, no paper opened. Labels and units as in the record; words as on the page. Nothing is ruled out (746), no
 ruling is a proof (441). *Coupled sides, reading at n, states of light that keep a face quiet: closed here.*

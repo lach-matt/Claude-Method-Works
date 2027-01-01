@@ -1,4 +1,8 @@
 # Gravity itself at the tube's exact centre, a black hole and a white hole at once (item 792)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means small
+weight. README passing the body taken for light; the body and its hold stand without. (`LIGHTKINDS-1033.md`; the README
+as charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page, 2026-12-27. Second reader: `CHECK-CORE-792.md`; its corrections are worked in and marked C9.]*
 Script: `lemmas/core_792.py` (12 checks, 12 mutants, all caught, 6 s; own code). Labels as in the record; pairs:

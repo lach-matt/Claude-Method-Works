@@ -1,4 +1,9 @@
 # The light with three marks: is it the bulk's own primordial light? (item 908, light3; for 823)
+
+*[Item 1033, which light is meant here. Its sums use: the field with three marks (no light; put in by hand, no maker
+known). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-LIGHT3-908.md`; its corrections are worked in and marked Q2.]*
 `lemmas/light3_908.py` (own code; c01 to c22; 22 broken copies, all caught; 1 s). `lemmas/Light3908.lean` (Lean 4.33,
 core only; 9 broken copies refused). `LIGHT3-908.tsv`: the rows. No search: print is from my sister's notes

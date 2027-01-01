@@ -1,4 +1,11 @@
 # Second reader of SHAREDCOUNT-998: how many bits the two sides of a hole made by light share (row `I1`)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the flash that makes the hole
+(for a body gamma rays; each quantum has known makers, what would gather them isn't known); the hole's glow (made at
+the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). The README is taken for
+light; the count of bits stands for any carrier. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* `lemmas/check_sharedcount_998.py` (own code, k01 to k15; 15 broken copies caught; holes of 50 and 450
 bits), `lemmas/CheckSharedCount998.lean` (core; 5 false copies refused). My own sums came first; the page's program and
 Lean run. Words as there; *told*: what a side tells of the README's list by itself.

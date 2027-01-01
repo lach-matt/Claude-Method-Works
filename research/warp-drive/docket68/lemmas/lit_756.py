@@ -33,6 +33,7 @@ import numpy as np
 import sympy as sp
 from scipy.integrate import quad, solve_ivp
 from scipy.special import jnp_zeros
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 SUN = 4.925490947e-6                     # G Msun / c^3 in seconds
 
@@ -251,7 +252,7 @@ def k17(spoil=False):
         rows = [ln.rstrip("\n").split("\t") for ln in f][1:]
     full = {r[0]: r[5] for r in rows}
     with open(os.path.join(here, "LITERATURE-756.md"), encoding="utf-8") as f:
-        lines = f.read().rstrip("\n").split("\n")
+        lines = unlit(f.read()).rstrip("\n").split("\n")
     n = 0
     for ln in lines:
         if ln.startswith("| L") and ln.count("|") == 6:

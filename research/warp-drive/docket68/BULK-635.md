@@ -1,4 +1,7 @@
 # The 8D bulk as mass, and as universes (items 634 and 635)
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); anything that moves as light does, of whatever kind (so no maker has to be named).
+(`LIGHTKINDS-1033.md`)]*
 
 M, 634: "What if the 8D bulk is all mass?" M, 635: "Likely option 1, but i want to explore option 3 as well".
 

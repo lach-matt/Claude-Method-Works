@@ -1,4 +1,9 @@
 # Can the 8D bulk's pull, or a spinning hole, hold the one-surface corridor? (item 727)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. «light» here is a ray;
+nothing of light's own is used. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

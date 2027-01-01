@@ -1,4 +1,8 @@
 # CHECK-LAW-909: the second reader on the law that the bulk is never at rest (item 909)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Light is named as one thing whose place and push
+were measured never both settled. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29. Q3: `CHECK-HISLAW-916.md`.]* `lemmas/check_law_909.py` (own code, written before I opened
 theirs; k1 to k15, 15 broken copies caught; 2 s; `--words` tries section 9). `lemmas/CheckLaw909.lean` (Lean 4.33, core
 only, no gaps; 9 broken copies refused). Theirs run: 22, 23, 15 checks, broken copies caught. **READ by me:**

@@ -1,4 +1,10 @@
 # Register rows whose words the one hole would change: a list for M, and no change (item 857's update of the map)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it
+are light). It says itself that the rows had light and the trip has charge. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28. No second reader. Only the words proposed for RL come from a checked page. All others are
 mine.]* The words quoted are the register's own (`WARPTHEOREM.md`, the table; `rows.py` looks each one up).
 

@@ -1,4 +1,9 @@
 # What the other fields say of a light of the count (item 885)
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it). Elsewhere the word means small weight. «a light» here is
+any far-reaching field with a charge of its own; «lights» are electrons and neutrinos. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LIGHT-884.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/fields_885.py` (f1 to f19, 19 broken copies, all caught; own code, but f10 and f11 load the record's
 `inside_alike.py`); numbers: `FIELDS-885.tsv`. No outside search. READ: opened in the record; *recalled*: remembered.

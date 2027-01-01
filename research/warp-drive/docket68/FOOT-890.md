@@ -1,4 +1,9 @@
 # The Higgs in our own plane: a foot for ℓ, none, or a clash? (item 890, FOOT)
+
+*[Item 1033, which light is meant here. Its sums use: a light field of the whole bulk (a premise; charges would make
+its waves, as they make ours). Elsewhere the word means small weight or light's strength, 1/137 with us. «light» here
+is its field across our plane's thickness, and how far that spreads. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28; Second reader: `CHECK-FLOOR-898.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/foot_890.py` (f1 to f16, 16 broken copies, all caught; own code); numbers: `FOOT-890.tsv`. READ: opened
 by me; READ-A: summary; *extract*: a search tool's passages; *rec*: in the record; *recalled*. 441, 459, 746 hold.

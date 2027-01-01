@@ -1,4 +1,7 @@
 # White holes: what has been seen, and every kind that is written down (item 736)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. A white hole is told by
+rays; the grain that ends one is the oldest light's. (`LIGHTKINDS-1033.md`)]*
 
 A helper's page. The table is `WHITE-736.tsv` (59 rows), the sums are `lemmas/white_736.py` (26 checks, 7 mutants, all
 caught). It decides nothing and changes no row. **Labels:** exact, computed, estimate, READ, recalled, assumed, deduced.

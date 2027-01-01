@@ -1,4 +1,10 @@
 # Does "the glow spoils the way out" apply to position n's mouth, and why? (item 743)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means light's pace or a ray or a cone at light's
+pace. README taken for strung-out light; the 64 clocks hold for anything as quick. N's white mouth has no glow of its
+own, only a pull; what glows is our hole. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Script: `far_mouth_743.py` (18 checks, 18 mutants, all caught by a changed result; 2 s). Own code; nothing of the record
 is imported. No literature was searched. A second hand went over it (`CHECK-743.md`, part B), and what it found is in

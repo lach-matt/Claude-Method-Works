@@ -1,4 +1,9 @@
 # Second reader on items 896 and 897: one hole for each region, and many universes born from it
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means a ray or a cone at
+light's pace or light's strength, 1/137 with us. That the count has such a field is an if on this page.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Read: `BIRTHS-896.md` (*the page*). Script: `lemmas/check_births_896.py` (k1 to k16, 16 broken copies,
 all caught; own code, run before I opened theirs, but for the deep face in k4 and the open hole's bits in k12). Theirs
 passes, 18 of 18. **READ by me:** 1005.3035 (whole); 1406.2663, 2.1; 2611.23396, 2.2. *Rec*: opened in the record.

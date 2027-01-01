@@ -1,4 +1,11 @@
 # Small items on the open lists (item 734)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); magnetic lines through the hole,
+tube or street (no light on its way; what puts and keeps them there isn't known). Elsewhere the word means small
+weight. One item has light alone write the README; the other items stand. Here the README itself goes in and across as
+light, as was thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

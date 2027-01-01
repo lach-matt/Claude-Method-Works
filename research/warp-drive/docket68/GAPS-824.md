@@ -1,4 +1,11 @@
 # Would the claim simplify the work and close gaps? (item 824, with 825 to 827)
+
+*[Item 1033, which light is meant here. Its sums use: light's unrest in empty space (needs no maker); light on its way
+(made by charges that are pushed or step down, by opposites that end each other, and by heat); a magnet's lines (charge
+that moves, and spin; no light on its way). Elsewhere the word means small weight, light's pace or light's strength,
+1/137 with us. That light is a field's own rest state, stirred, is the claim of 824 under test, and no find.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
 it means the lowest state: the least motion, and never none.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-GAPS-824.md`; its corrections are worked in and marked X. The

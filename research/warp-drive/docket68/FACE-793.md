@@ -1,4 +1,11 @@
 # A face that opens and shuts in time, and how the README comes out (item 793, with 794)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named). Elsewhere the word means light's pace or a ray or a cone at
+light's pace. The README is taken for light; its bill at one stroke hangs on that, the shapes don't.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 Script: `lemmas/face_793.py` (13 checks m1 to m13, 13 mutants, all caught, 16 s; own code). Labels as in the record.
 Nothing is ruled out (746), no ruling is a proof (441). Three searches; no paper could be opened. *Second reader:
 `CHECK-FACE-793.md`; its corrections are worked in and marked C.* **Words.** *c*: the hole's radius. *Clock*: light's

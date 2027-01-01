@@ -1,4 +1,10 @@
 # The law that would join us to a universe in another arrangement, and which arrangements it joins (item 903, law)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means a ray
+or a cone at light's pace or light's strength, 1/137 with us. The README is taken for light («only light goes over»);
+with charge on lines that step isn't worked. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
 never changes, it means all motion at once, with no before and after.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-ACROSS-903.md`; its corrections are worked in and marked Q2.]*

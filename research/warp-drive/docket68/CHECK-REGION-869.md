@@ -1,4 +1,8 @@
 # The second reader on REGION-869 (a region that makes z(n)'s neutrinos heavy; item 869, 2)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. «light»
+here is a neutrino or a hand of small weight. (`LIGHTKINDS-1033.md`)]*
+
 Script: `lemmas/check_region_869.py` (k1 to k12, own code, 12 broken copies, all caught, 4 s). R is the page; labels and
 pairs as there. READ: opened by me. 441, 746 hold; M decides. *Alike, turned*: n's plane faces as ours does, or faces
 ours. **Verdict.** *The main claim stands: an edge holds the hand, a stretch doesn't. But R works it for a plane that

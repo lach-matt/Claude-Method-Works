@@ -1,4 +1,9 @@
 # The rows that used a short release (item 725)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the hole's glow (made at the
+hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means light's
+pace. README leaves as light; that it leaves as slowly as it came stands. Here the README itself goes in and across as
+light, as was thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 A helper's page. Same rules as `BUILD-RULINGS-725.md`. The new fact is taken from `lemmas/same_schedule.py` (8/8, run
 here): on QB's inside the README is as long coming out at position n as it was going in. Nothing in the repository is

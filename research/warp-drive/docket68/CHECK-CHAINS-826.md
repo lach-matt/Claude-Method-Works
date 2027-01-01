@@ -1,4 +1,11 @@
 # CHECK-CHAINS-826: second reader of CHAINS-826.md
+
+*[Item 1033, which light is meant here. Its sums use: a magnet's lines (charge that moves, and spin; no light on its
+way); the electric pull (made by charge that is there; no light on its way); light's unrest in empty space (needs no
+maker); light in the colour of one step (a charge that steps down in an atom, a molecule or a core, or a spin that
+flips). Elsewhere the word means small weight. The one light named is hydrogen's of 21 cm, made by a spin that flips.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28.]* `lemmas/check_chains_826.py`: C1 to C13 and 13 wrong versions, all
 caught, own code. The page's 17 hold. 5 searches, 3 works opened. **READ** = opened, passages; *x* = extract.
 

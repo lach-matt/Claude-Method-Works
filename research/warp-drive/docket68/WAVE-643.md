@@ -1,4 +1,7 @@
 # The offset between the push and the pull (item 643)
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means small weight. Light only as a measure of
+gravity; «the light kind» is a field that weighs little. (`LIGHTKINDS-1033.md`)]*
 
 M, 643: "Yes, I accept habitability in that limited role. Also, offset could be a constant of for each cell, but
 because motion is mass within the bulk, the offset acts as a wave or field moving between the push and pull".

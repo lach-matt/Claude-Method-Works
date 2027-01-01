@@ -1,4 +1,8 @@
 # How two like universes form together, and how they part (item 889)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means small weight or light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-TWINS-889.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/twins_889.py` (t1 to t19, 19 broken copies, all caught; own code); numbers: `TWINS-889.tsv`. READ:
 opened in the record; *recalled*: remembered. 441, 459, 746 hold. Pairs: smallest; largest ℓ. **Words.** *Push*: a

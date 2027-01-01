@@ -1,4 +1,9 @@
 # A throat wider than the README, against the theorem and your rulings (item 760, your two conditions)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); plain light that somebody at
+position n sends back (any pushed charge or heat could make it; who would send it isn't known). Elsewhere the word
+means small weight or light's pace. The README is taken for light; the throat's least width hangs on its colours.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-760-WIDTH.md`): the demand, the closing, eight
 rows.]*
@@ -89,8 +94,9 @@ steady all the way if (1 + 3·stiffness)(1 + x)/(1 − x) is under 8·width² (e
   nought.
 - **The light's own length** (exact): below 1.17 the README's wave is too long for the throat, however many lines run,
   if E goes over in one go, and much of it comes home. It isn't lost, and can go in again.
-- **The number hangs on the colours we allow.** Nothing picks x = ½. But 1.155 is also where, without lines, the
-  holder's push is just its density (exact). *The choice has to be made and said, for clause (G).*
+- **The number hangs on the colours we allow.** Nothing picks x = ½ for light; for charge on lines colours don't matter,
+  and the holder's push picks 1.155 by itself (1033). But 1.155 is also where, without lines, the holder's push is just
+  its density (exact). *The choice has to be made and said, for clause (G).*
 
 ## 3. What your word on magnetism settles
 *(764 came while I worked: "a charge may come out on position n's side", the README's, and perhaps some of the bulk's.)*

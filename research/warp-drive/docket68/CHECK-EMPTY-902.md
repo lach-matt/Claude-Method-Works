@@ -1,4 +1,8 @@
 # Second reader on `EMPTY36-902.md`: M's sentence in the empty bulk and with 638's sheets (item 902)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace. Light is
+only one row of a table of fields. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[Second reader B, 2026-12-28.]* Script: `lemmas/check_empty_902.py` (own code; d1 to d18; 18 broken copies, all caught;

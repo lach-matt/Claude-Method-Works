@@ -1,4 +1,10 @@
 # Second reader on the law held against data (item 907)
+
+*[Item 1033, which light is meant here. Its sums use: gravity's waves (made by masses that are pushed; no light); the
+oldest light in our sky (heat of the hot start); starlight (hot charges in a star's skin). Elsewhere the word means
+small weight or light's pace. The light that came with gravity's wave in 2017 was from two dead stars that met; «the
+light field» is 664's field of next to no weight, no light. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Read: `DATA-907.md` with its table and script (18 of 18 there), `ACROSS-LAW-903.md`, `LIGHTLAW-665.md`,
 items 907 to 909. Script: `lemmas/check_data_907.py` (c1 to c14, own code; 14 broken copies, all caught; 3 s each). 441,
 459, 746 hold. READ: opened by me at the place named; *extract*: a search's own excerpt. *How a side finds or reads its

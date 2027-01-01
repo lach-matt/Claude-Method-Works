@@ -1,4 +1,11 @@
 # What the record already says about how long the wormhole lasts (item 735, a ledger)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the hole's glow (made at the
+hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means light's
+pace. The README's write told as light; a ledger, its lasting times stand. Here the README itself goes in and across as
+light, as was thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

@@ -1,4 +1,10 @@
 # Can plain electromagnetism give the hole the magnetic lines that hold it? (item 1020)
+
+*[Item 1033, which light is meant here. Its sums use: a magnet's lines (charge that moves, and spin; no light on its
+way); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there isn't
+known); the flash that makes the hole (for a body gamma rays; each quantum has known makers, what would gather them
+isn't known). Elsewhere the word means small weight or light's pace. (`LIGHTKINDS-1033.md`)]*
+
 Second reader: `CHECK-EMLINES-1020.md`; its corrections are worked in. *[2027-01-01.]* `lemmas/emlines_1020.py` (own
 code, e01 to e17; 17 broken copies caught), `lemmas/EmLines1020.lean` (core, 8 theorems; 5 false copies refused;
 **[L]**), `EMLINES-1020.tsv`. READ: opened by me, page of the pdf. Pairs: ℓ = 0.667 nm, an example; 10.607 µm. One

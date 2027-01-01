@@ -1,4 +1,10 @@
 # What keeps both faces cold? (items 748 and 749)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); light with energy below nought (nothing known makes a stream of
+it; in a laboratory it is there for a moment and paid for at once). Elsewhere the word means light's pace or a ray or a
+cone at light's pace. The README is taken for light; «no net weight may pass» holds for anything as quick.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 748: "Continue, and work out what keeps both faces cold." M, 749, on the board's own words that a holder made of
 whole pieces would need at least 10⁴⁷ of them and that the hole has room for about 10²⁸ bits: "10²⁸ per side, and 10⁴⁷

@@ -1,4 +1,9 @@
 # Second reader of SLOPE-839.md (us on the slope of a stronger universe; with M's 847)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). A failing push is said to turn into light; any wave without rest mass would do.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Script: `lemmas/check_slope_839.py` (s1 to s13, own code, 13 broken copies, all caught, 5 s). No search.
 Pairs: smallest; largest ℓ. 441, 484, 746 hold. *Which partner, how a side reads its share: closed here.* **Words** as
 on the page. *t*: how alike a plane's two sides are (847). *s*: half a plane's push. *c*: the hole's radius. *Crowding*:

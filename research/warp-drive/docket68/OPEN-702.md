@@ -1,4 +1,12 @@
 # The work plan for "What is open" and "What still needs explaining" (item 702)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); magnetic lines through the hole, tube or street (no
+light on its way; what puts and keeps them there isn't known); X-rays and gamma rays to look with (quick electrons that
+are stopped, cores that step down). Elsewhere the word means small weight or light's strength, 1/137 with us. What
+comes out at n told as a shell of light; the plan stands. «the light field» is 664's field of next to no weight, no
+light. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

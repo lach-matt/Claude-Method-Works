@@ -1,4 +1,11 @@
 # Item 968, part B: the bounce, the hole's middle, and what goes over: found in print, or derived?
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); gravity's waves in the bulk
+(made by pushed masses and by the hole's edge; not seen; no light). Elsewhere the word means small weight or a ray or a
+cone at light's pace. A few laws take the README for light falling in; the bounce's own laws don't.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-29; second-read: `CHECK-968-BN.md`; its corrections are worked in, and its words stand in the table as *(Q2)*;
 the last word on each law is in `LAWS-968.tsv`.]* `lemmas/find_968_b.py` (own code, b01 to b23; 23 broken copies
 caught), `lemmas/Find968B.lean` (12 theorems; 8 false copies refused), `FIND-968-B.tsv`. *exact*, *computed*, *deduced*;

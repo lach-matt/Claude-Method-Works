@@ -1,4 +1,8 @@
 # Two ring guides, one on each plane: what draws, what pushes, does the gap stand? (item 782)
+*[Item 1033, which light is meant here. Its sums use: a magnet's lines (charge that moves, and spin; no light on its
+way). Elsewhere the word means light's pace. The light in the guides is the README's; its weight is nothing in the
+sums. The two guides are magnetic lines, far stronger than any known. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[A helper's page, 2026-12-27. A second hand redid what decides it, the law, the two mixed terms, the thread's draw and
 the ridge (`lemmas/check_guides_782.py`, 5 checks); the rest has no second reader yet.]* Script: `lemmas/guides_782.py`

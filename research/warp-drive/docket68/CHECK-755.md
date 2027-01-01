@@ -1,4 +1,9 @@
 # Checking item 755: STROKE, LAW-SUMS, BOUNCE-SUMS, RESONANCE-SUMS, BEAT
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named). Elsewhere the word means small weight or light's pace. The README
+is taken for light; the 1.1 to 11 E hang on hill and colour. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 Judged: STROKE of 23:41, LAW of 23:40, RESONANCE of 23:34, BOUNCE and BEAT of 23:37. Own sums: `lemmas/check_755.py` (P1
 to P11, 11 mutants, all caught, 7 s).

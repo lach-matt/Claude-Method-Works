@@ -1,4 +1,6 @@
 # Your corridor in Bronnikov–Kim's family (M-RULINGS items 101–111; deduced, computed and READ; verified three times; SEATED (ledger.py section 8o); 2026-10-06)
+*[Item 1033, which light is meant here. No sum here relies on light. Light alone would let a small hole last 200 times
+too long. (`LIGHTKINDS-1033.md`)]*
 
 *Seated in ledger.py section 8o on M's order of work (item 113); until then headed "… not seated …".*
 

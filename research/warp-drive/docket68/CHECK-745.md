@@ -1,4 +1,10 @@
 # The skeptic on 745 and 746
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the hole's glow (made at the
+hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light); light in very strong magnetic
+lines (made as any light; never measured in lines so strong); magnetic lines through the hole, tube or street (no light
+on its way; what puts and keeps them there isn't known). The README is taken for light; «one quantum in ten thrown
+aside» hangs on it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *What the board did with it: every point is in the pages now, in these words or near them.*
 

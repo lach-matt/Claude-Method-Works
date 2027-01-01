@@ -1,4 +1,9 @@
 # Our plane, and the separate field now (items 660 and 661)
+
+*[Item 1033, which light is meant here. Its sums use: the separate field of 649 (no light; its source was never told).
+Elsewhere the word means small weight or light's strength, 1/137 with us. «the light field» is 664's, «the separate
+field» 649's: two fields, and neither is light. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

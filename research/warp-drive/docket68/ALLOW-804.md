@@ -1,4 +1,12 @@
 # May position n's light have a speed of its own, or only seem to? (item 804)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); light on its way (made by charges that are pushed or step down, by opposites that end
+each other, and by heat); light in very strong magnetic lines (made as any light; never measured in lines so strong);
+gravity's waves (made by masses that are pushed; no light). Elsewhere the word means light's pace, a ray or a cone at
+light's pace or light's strength, 1/137 with us. «Flashes» here are any short signals of light.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-27. Second reader: `CHECK-ALLOW-804.md`; its corrections are worked in and marked C.]*

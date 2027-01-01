@@ -1,4 +1,10 @@
 # Second reader of PLANCK-803 and HBAR-803 (item 803)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); a field that would take hold of neutrons too, «the count's light» (a candidate nobody
+has seen; every neutron would make it). Elsewhere the word means light's pace or light's strength, 1/137 with us. The
+«light that acts on neutrons too» is the count's light. (`LIGHTKINDS-1033.md`)]*
+
 *[A second reader's page, 2026-12-27.]* Script: `check_planck_803.py` (K1 to K15, 15 mutants, all caught, 2 s; own code,
 but for the drop's fit in K11 and the comparer's code in K14). One paper opened: hep-th/0603158. 746 and 441 hold. *How
 shares are read, coupled sides: closed here.* **Words.** *Step*, *line*: the least electric, magnetic charge. *Beat*:

@@ -1,4 +1,6 @@
 # σ in the adopted 8D bulk (item 638)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. «light
+field», «light content»: fields that weigh little. (`LIGHTKINDS-1033.md`)]*
 
 M, 638: "Yes, adopt this shape and recompute σ in it".
 

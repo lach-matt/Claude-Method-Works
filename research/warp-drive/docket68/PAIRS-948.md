@@ -1,4 +1,9 @@
 # The list of merged pairs, fitted with a heavier copy of itself (item 948, pairs)
+
+*[Item 1033, which light is meant here. Its sums use: gravity's waves (made by masses that are pushed; no light).
+Elsewhere the word means small weight. What the page fits is gravity's waves from merged pairs, no light.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29. Second reader: `CHECK-PAIRS-948.md`; its corrections are worked in and marked Q2.]* `lemmas/pairs_948.py`
 (v01 to v23, own code; 23 broken copies caught); `lemmas/pairs_948.json` (what takes long); `lemmas/pairs_in_948.npz`
 (its input); `PAIRS-948.tsv`; `PRE-PAIRS-948.txt`, written before any fit. 441, 459, 746, 908 hold. READ: opened by me;

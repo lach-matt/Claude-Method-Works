@@ -1,4 +1,8 @@
 # THE ENGINE, ASSESSED
+*[Item 1033, which light is meant here. Its sums use: a magnet's lines (charge that moves, and spin; no light on its
+way); light stirred up inside the hole (room that changes fast shakes it out of light's unrest; never seen for room);
+light's unrest in empty space (needs no maker). Elsewhere the word means light's pace. The stirred light is what a
+quickly moved mirror-like edge shakes out of the unrest, not a hole's. (`LIGHTKINDS-1033.md`)]*
 
 ### A review of *Warp Drive Theory* against the physics it invokes
 

@@ -1,4 +1,8 @@
 # What the record has placed in the bulk, and what it hasn't (item 815, with a count for 816)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. Whether
+light runs along the walls is one of its open questions. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-27. No second reader yet.]* Table: `SURVEY-815.tsv`, 112 rows with page and line, read up to
 item 816. Labels as in the record; pairs: smallest, largest ℓ. *Radius*: the README's hole, 8.5e-18; 2.1e-16 m. *Room*:
 bulk between sheets. Metres with "~" and what says "own count" are mine. 746 and 441 hold.

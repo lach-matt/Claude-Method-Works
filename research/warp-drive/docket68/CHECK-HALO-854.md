@@ -1,4 +1,10 @@
 # Second reader of HALO-854.md (item 854)
+
+*[Item 1033, which light is meant here. Its sums use: starlight (hot charges in a star's skin); the hole's glow (made
+at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means
+small weight, light's pace or a ray or a cone at light's pace. Starlight, bent by the halo, is what tests the page's
+answer. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Script: `lemmas/check_halo_854.py` (c1 to c12, 12 broken copies, all caught, a second; own code). Pairs:
 smallest; largest ℓ. The page's 20 checks run here, all pass. **Opened by me:** 2612.18036, 2406.09685, 1903.09972,
 2401.02444, 1207.3167, 2509.13409 (the thesis's own paper), 2610.31226, 2605.28953, 2303.07661, 2509.20533, 2007.03703,

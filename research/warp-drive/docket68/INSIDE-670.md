@@ -1,4 +1,7 @@
 # Our plane's inside, with position 2's bulk on the other side (item 670)
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it). Elsewhere the word means small
+weight. (`LIGHTKINDS-1033.md`)]*
 
 M, 670: "Yes, it's position 2's bulk, work out our plane's inside. However, keep in mind that at some point we will
 have to revisit all of my rulings that set our model and weren't proven by the math to derive them from the over all

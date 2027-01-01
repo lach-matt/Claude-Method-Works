@@ -1,4 +1,7 @@
 # The zeptosecond, and the open questions about clocks and time (item 716)
+*[Item 1033, which light is meant here. Its sums use: X-rays and gamma rays to look with (quick electrons that are
+stopped, cores that step down). Elsewhere the word means light's pace. Most lines only count by light's pace across a
+length. (`LIGHTKINDS-1033.md`)]*
 
 M, 716: "And because we still have open questions about clocks and time, lets look at the zeptosecond and see how that
 unit can help answer those questions."

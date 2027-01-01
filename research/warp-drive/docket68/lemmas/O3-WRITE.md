@@ -1,4 +1,9 @@
 # Lemma O3 under item 158: the write's least time, and what it does to the hold (computed, READ and deduced; verified once; not seated; 2026-10-07)
+
+*[Item 1033, which light is meant here. Its sums use: free waves of every known kind (made by heat or at the hole's
+edge; light is 2 of their 106.75 ways). Elsewhere the word means small weight or light's pace. A gas of every known
+kind, with gravity's waves: 108.75 ways. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

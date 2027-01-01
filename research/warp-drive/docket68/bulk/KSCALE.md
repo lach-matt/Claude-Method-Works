@@ -1,4 +1,6 @@
 # The bulk scale hypothesized, and what the corridor's far field says (M-RULINGS items 136-137, question 8 and wall I; computed and READ; verified once; not seated; 2026-10-07)
+*[Item 1033, which light is meant here. No sum here relies on light. A ray's bend, 9/8 of the plain one.
+(`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(… not verified; not seated; 2026-10-07)".
 

@@ -1,4 +1,10 @@
 # The Cauchy horizon is no gap and no blocker; does a hole that ties four directions to eight do away with it? (item 982)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light on its way (made by charges that are pushed or step down, by opposites that end each other, and
+by heat). Elsewhere the word means a ray or a cone at light's pace. The README is taken for light in door F7; the other
+doors don't ask for it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-29.]* Second-read: `CHECK-CAUCHY-982.md`; its corrections are worked in. `CAUCHY-982.tsv` (part one, every
 place), `lemmas/cauchy_982.py` (own code; t01 to t03 hold the table to the files, h01 to h16 are the sums; 19 broken
 copies caught), `lemmas/Cauchy982.lean` (core, 13 theorems, 11 false copies refused; **[L]**). READ: opened by me, page

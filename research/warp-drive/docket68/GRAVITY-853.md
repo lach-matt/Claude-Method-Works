@@ -1,4 +1,9 @@
 # Gravity at short distances, put to "a summit of our own, or leaning?" (item 853, brief A)
+
+*[Item 1033, which light is meant here. Its sums use: gravity's waves (made by masses that are pushed; no light).
+Elsewhere the word means light's pace. Light is a disturber in one test here, and the flash that came with gravity's
+wave of 2017. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-GRAVITY-853.md`; its corrections are worked in and marked V2.]*
 Script: `lemmas/gravity_853.py` (13 checks, 13 broken copies, all caught, 30 and 45 s; own code). Experiments, one a
 row, with what was opened (READ): `GRAVITY-853.tsv` (23). 441, 459, 484, 746 hold. **Words.** *t*: how alike our plane's

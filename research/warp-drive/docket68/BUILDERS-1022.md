@@ -1,4 +1,13 @@
 # What builds the body at position n: every possibility beside light (item 1022)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light in the colour of one step
+(a charge that steps down in an atom, a molecule or a core, or a spin that flips); the electric pull (made by charge
+that is there; no light on its way); the W and the Z (made by hard knocks; no light). Elsewhere the word means small
+weight or a ray or a cone at light's pace. That the README's energy comes out as light is a premise (ASLIGHT), not
+told. «Held by n's light» means held by the electric pull of charges. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* Second reader: `CHECK-BUILDERS-1022.md`; its corrections are worked in. `lemmas/builders_1022.py` (own
 code, b01 to b23; 23 broken copies caught), `lemmas/Builders1022.lean` (core, 11 theorems; 9 false copies refused;
 **[L]**), `BUILDERS-1022.tsv` (22 possibilities), `NUMBERS-1022.tsv` (numbers and 32 sources). READ: opened by me, page

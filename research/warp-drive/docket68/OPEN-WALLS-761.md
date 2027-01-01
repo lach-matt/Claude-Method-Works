@@ -1,4 +1,9 @@
 # The walls: eight open items, and what they hold for the coin's throat (item 761, lot "walls")
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight. «a gas of light» stands for any hot stuff without rest mass.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

@@ -1,4 +1,7 @@
 # The light field's law (item 665)
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it). Elsewhere the word means small
+weight or light's strength, 1/137 with us. (`LIGHTKINDS-1033.md`)]*
 
 M, 665: "Yes, work out the light field's law. That will help to explanation the weakness of the field, and put us on a
 path for ℓ".

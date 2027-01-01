@@ -1,4 +1,9 @@
 # Magnets known in our four directions, and the field in eight they belong to (item 1016, second road)
+
+*[Item 1033, which light is meant here. Its sums use: a magnet's lines (charge that moves, and spin; no light on its
+way); a light field of the whole bulk (a premise; charges would make its waves, as they make ours). Elsewhere the word
+means light's pace, a ray or a cone at light's pace or light's strength, 1/137 with us. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2027-01-01.]* Second reader: `CHECK-FOURDERIVES-1016.md`; its corrections are worked in.
 `lemmas/magnet_1016.py` (own code, m01 to m21; 28 broken copies caught, 7 s); `lemmas/Magnet1016.lean` (core, 11
 theorems; 7 false copies refused; **[L]**); `MAGNET-1016.tsv`. READ: opened by me, page of the pdf; *record*: docket68.

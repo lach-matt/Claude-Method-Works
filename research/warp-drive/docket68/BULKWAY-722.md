@@ -1,4 +1,11 @@
 # The way through the bulk (item 722)
+
+*[Item 1033, which light is meant here. Its sums use: free waves of every known kind (made by heat or at the hole's
+edge; light is 2 of their 106.75 ways); anything that moves as light does, of whatever kind (so no maker has to be
+named); gravity's waves in the bulk (made by pushed masses and by the hole's edge; not seen; no light). Elsewhere the
+word means light's pace or a ray or a cone at light's pace. The README is taken for light at one place; the count holds
+for free waves of every kind. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

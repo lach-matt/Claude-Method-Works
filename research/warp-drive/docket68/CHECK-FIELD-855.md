@@ -1,4 +1,9 @@
 # Second reader of FIELD-855 (could a field of our own bulk be the dark matter? item 855)
+
+*[Item 1033, which light is meant here. Its sums use: starlight (hot charges in a star's skin); the oldest light in our
+sky (heat of the hot start). Elsewhere the word means small weight or light's pace. Starlight is what gets bent by dark
+matter; the oldest light sets the limit. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_field_855.py` (k1 to k15, own code, 15 broken

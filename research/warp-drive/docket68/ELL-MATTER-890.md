@@ -1,4 +1,11 @@
 # What light and matter say of ℓ, and what ℓ would say back (item 890)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); heavier copies of our light (not seen; very hard knocks would make
+them, if light has room in a hidden way); a light field of the whole bulk (a premise; charges would make its waves, as
+they make ours); the oldest light in our sky (heat of the hot start). Elsewhere the word means small weight or light's
+strength, 1/137 with us. «our light field» is a field of small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-ELL-B-890.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/ell_matter_890.py` (m1 to m18, 18 broken copies, all caught; own code). Table: `ELL-MATTER-890.tsv` (22
 roads in the one form). READ: opened by me; READ-A: abstract; *rec*: in the record; *recalled*: remembered. Pairs:

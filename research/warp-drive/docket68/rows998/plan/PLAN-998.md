@@ -1,4 +1,10 @@
 # One plan, row by row, for all 99 rows of the register (item 998)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); free waves of every known kind (made by heat or at the
+hole's edge; light is 2 of their 106.75 ways). Elsewhere the word means light's pace. «the README's light» in S7 and
+S3; the plan's counts don't need it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01; items 999 to 1002 are in.]* *Kept as the plan that led to `ROWS-998.md` and `ROWS-998.tsv`, which take its
 place: the words, premises and counts there have had their second readings, those here haven't.* `PLAN-998.tsv` has each
 row: its exact new words, its premises, what the trip loses, its sum, its second road. `plan_998.py`: p01 to p17, 17

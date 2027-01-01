@@ -1,4 +1,11 @@
 # Second reading of ANYN-1001 (the theorem for any position n, and where a body can stand)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); the electric pull (made by charge that is there; no light on its
+way). Elsewhere the word means small weight, light's pace or light's strength, 1/137 with us. «README's light» in the
+building line; «kinds of light» are kinds of wave; stands. Light «1.5 times ours» means light's strength at n.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* `lemmas/check_anyn_1001.py` (own code, c01 to c15; 15 broken copies caught), `lemmas/CheckAnyN1001.lean`
 (core, 7 theorems; 6 false copies refused; **[L]**). My sums came first. The page's own program passes: 33 of 33, 36 old
 texts.

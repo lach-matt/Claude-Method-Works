@@ -1,4 +1,11 @@
 # Which gaps change when the corridor is seen in eight dimensions (item 727)
+
+*[Item 1033, which light is meant here. Its sums use: a light field of the whole bulk (a premise; charges would make
+its waves, as they make ours); anything that moves as light does, of whatever kind (so no maker has to be named).
+Elsewhere the word means small weight or a ray or a cone at light's pace. Takes the README for light on its way in; the
+count of open points stands. That our light is a field of the whole bulk, kept at our place, is a premise (LIGHT8).
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

@@ -1,4 +1,8 @@
 # EQNS-807: the field equations with each universe's own metric, Planck length and light, closed and tried
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper, 2026-12-27, items 807 to 813. Second reader: `CHECK-EQNS-807.md`; its corrections are worked in and marked
 C. Item 814 came later: `BEAT-814.md`.]* Script: `eqns_807.py` (E1 to E17, 17 mutants, all caught, 10 s; own code).
 Pairs: smallest, largest ℓ; 746, 441 hold. *How a side reads its share: closed here.* k: their light over gravity's c. g

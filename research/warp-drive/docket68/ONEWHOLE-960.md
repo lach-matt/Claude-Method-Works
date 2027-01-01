@@ -1,4 +1,12 @@
 # Does 163, "All together, one whole", fall, and which part of it? (item 960)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); free waves of every known kind (made by heat or at the hole's edge;
+light is 2 of their 106.75 ways); the README, or what its energy comes out as, taken for light (our choice, no find;
+each quantum has known makers, what would send them all isn't known). Elsewhere the word means small weight or light's
+pace. «spare light» mends the README; the answer on wholeness stands without it. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-29.]* Second reader: `CHECK-ONEWHOLE-960.md`; its corrections are worked in and marked Q2.
 `lemmas/onewhole_960.py` (own code, w01 to w17; 17 broken copies caught); `lemmas/OneWhole960.lean` (core, 7 theorems, 7
 false copies refused); `ONEWHOLE-960.tsv`. READ: opened by me. 441, 459, 746, 908 hold. Pairs: ℓ = 0.667 nm; 10.607 μm.

@@ -1,4 +1,7 @@
 # A new force that ordinary matter carries, with like sides (item 702)
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one). Elsewhere the word means light's pace. What holds the hole here is magnetic charge, and
+no light. (`LIGHTKINDS-1033.md`)]*
 
 674 ruled this holder out "for a body", for unlike sides. Since 684 the sides are alike, and the map says the new
 force "hasn't been worked again". The record had `CHARGE-674.md` sections 2 and 3 (`hold_charge.py` C5, C6) and

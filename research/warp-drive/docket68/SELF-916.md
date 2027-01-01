@@ -1,4 +1,9 @@
 # Einstein's law, true each time: does it leave a gravity that isn't quantum? (item 916, self)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace or a ray or
+a cone at light's pace. Light only as the example of 1925, where its quanta were counted one by one.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-HISLAW-916.md`; its corrections are worked in and marked Q2.]*
 `lemmas/self_916.py` (s01 to s16, own code; 16 broken copies, all caught; 7 s each way). `lemmas/Self916.lean` (Lean
 4.33, core only, no gaps; 6 broken copies refused). 441, 746 hold. No print opened, by the brief: it is *recalled*, or

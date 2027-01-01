@@ -1,4 +1,10 @@
 # Nothing lost, nothing gained: how light gets through (item 750, second part)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of
+it are light); light with energy below nought (nothing known makes a stream of it; in a laboratory it is there for a
+moment and paid for at once). Elsewhere the word means light's pace or a ray or a cone at light's pace. The README is
+taken for light (10 GeV quanta); the books hold for anything with energy. The sums are for any wave without rest mass.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 750, on the board's own words that our side gains exactly what theirs loses: "in a one way corridor, nothing from
 position n should be lost, and we should gain nothing other than quantum field information that adjusts for the

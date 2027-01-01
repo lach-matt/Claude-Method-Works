@@ -1,4 +1,7 @@
 # DOCKET 68 · B-combine: the seven hypotheses in combination
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. «Beats light» here means sooner than a signal at light's pace.
+(`LIGHTKINDS-1033.md`)]*
 
 **Status: a docket work item, wave 7 = DOCKET 68 wave 2 (2026-10-04, W2-combine).** M ruled the order "1 then 2 then 3
 then 4" (M-RULINGS item 10); this is step 2, "push the open pathways". Three wave-2 instruments pushed them —

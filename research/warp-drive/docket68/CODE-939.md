@@ -1,4 +1,10 @@
 # The README's shorter code, owed since 131: written, and how long it is (item 939)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); magnetic lines through the hole,
+tube or street (no light on its way; what puts and keeps them there isn't known). One row writes the README with light;
+the code and its length stand without. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-QUESTIONS-939.md`; its corrections are worked in and marked Q2.]*
 `lemmas/code_939.py` (own code; c01 to c16, 16 broken copies caught); `CODE-939.tsv`. *Trial*: my own runs (folder
 `work`), not in the script. 441, 459, 746 hold. Pairs: smallest; largest ℓ. *Closed here: reading a share, coupled

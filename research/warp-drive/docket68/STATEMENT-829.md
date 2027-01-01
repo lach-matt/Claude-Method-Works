@@ -1,4 +1,10 @@
 # STATEMENT-829: the warp chain as one statement, in one language, checked by machine
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there
+isn't known). Elsewhere the word means light's pace. The chain runs on charge along the lines; light is only the
+variant that clashes. (`LIGHTKINDS-1033.md`)]*
+
 *[Third edition, 2026-12-28. The first had a second reader (`CHECK-STATEMENT-829.md`). The second took in those changes,
 the glow, the letting go and M's 842 to 850. Six other languages went over it (`LANGUAGES-829.md`,
 `CHECK-LANGUAGES-829.md`): no verdict was wrong, but it left five gaps. They are mended here, with what the board

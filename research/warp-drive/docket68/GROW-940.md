@@ -1,4 +1,11 @@
 # The hole that grows with the README: does the math demand it? (item 940)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); the README as charge along the lines (no light; what
+sends it isn't known); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them
+there isn't known); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100
+of it are light). Elsewhere the word means small weight or light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-QUESTIONS-939.md`; its corrections are worked in and marked Q2.]*
 `lemmas/grow_940.py` (own code; g01 to g16, 16 broken copies caught); `lemmas/Grow940.lean` (7 refused); `GROW-940.tsv`.
 READ: opened by me. 441, 459, 746, 908 hold. *Closed here: how a partner or a share is found or read; what couples two

@@ -1,4 +1,9 @@
 # What the sky and its beginning say of ℓ (item 890, sky)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start); gravity's
+waves (made by masses that are pushed; no light). Elsewhere the word means small weight. «our light field» is a field
+of small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-ELL-B-890.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/ell_sky_890.py` (y1 to y14, 13 broken copies, all caught); numbers: `ELL-SKY-890.tsv`. **READ**: opened,
 in pages; *READ-A*: abstract; *extract*: a search tool's passage; *rec*: in the record; *recalled*: remembered. 441,

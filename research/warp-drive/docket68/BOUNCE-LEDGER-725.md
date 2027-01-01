@@ -1,4 +1,6 @@
 # Everything open, unexplained, assumed or inconsistent about row QB (item 725, ledger)
+*[Item 1033, which light is meant here. No sum here relies on light. The README is taken for light; a list of open
+points, nothing hangs on it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 A list, not a solution. Nothing here is solved and nothing in the repository was changed. Paths are inside
 `research/warp-drive/docket68/`; `L/` is `lemmas/`; `RULINGS` is `M-RULINGS-2026-10-03.md`; `BR` is

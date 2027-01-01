@@ -1,4 +1,8 @@
 # It is and it isn't over the hill: both mouths, and the README as one (item 752, second half)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means small
+weight or light's strength, 1/137 with us. The README is taken for light; the hill's shares and the chance that all
+goes hang on it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Script: `lemmas/both_sums_752.py` (13 checks, 13 mutants, all caught; 34 s). Own sums, no literature searched. Labels:
 exact, computed, estimate, READ (in the record), recalled, assumed, deduced. No row is changed, nothing is ruled out

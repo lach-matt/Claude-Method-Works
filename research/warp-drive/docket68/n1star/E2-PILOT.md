@@ -1,4 +1,6 @@
 # E2-PILOT -- E2 at one operator: □ on 5D Tangherlini, harmonic by harmonic, with explicit constants
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means a ray or a cone at
+light's pace. «photon sphere» is where a ray can circle the hole: geometry, no light needed. (`LIGHTKINDS-1033.md`)]*
 
 Status: written (D350); section 3b added (D355) and verified (verifier 165, D356); section 3c added (D359), read by
 verifier 167 (D362); section 3d (the band, computed) added (D371); section 3e (Lemma E2.8, a Morawetz bound for every

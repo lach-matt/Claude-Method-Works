@@ -1,4 +1,6 @@
 # Gravity's law: is it Einstein's, and could another one hold the coin? (item 761, lot "law")
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
 
 *[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): half an E below nought beforehand; the
 row O103 and like sides are not questions any more.]*

@@ -1,4 +1,11 @@
 # The walls' law from four directions, laid side by side (item 961; second reader of pages A, B, C, D)
+
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way); a light field of the whole bulk (a premise; charges would make its waves, as they make ours); another universe's
+own light, or the pace it has there (made by its own charges, if it has any). Elsewhere the word means light's pace, a
+ray or a cone at light's pace or light's strength, 1/137 with us. «light» here is the whole electromagnetic field: what
+runs free and what holds atoms together. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/fourways_961.py` (q01 to q17, own code; 17 broken copies caught); `lemmas/FourWays961.lean`
 (core; 8 refused); `FOURWAYS-961.tsv`. My sums first, then the four scripts: all pass, with Lean; the four seals match.
 441, 746, 908, 955, 959, 965 hold; each sum takes one arrangement, held fixed for the sum. READ: opened by me. Pairs: ℓ

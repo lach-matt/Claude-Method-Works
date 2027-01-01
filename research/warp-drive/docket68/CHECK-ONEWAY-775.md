@@ -1,4 +1,7 @@
 # The second reader on ONEWAY-775 (what could make an open corridor one way; how the neck shuts)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. What runs «as light would»
+may be anything that quick. (`LIGHTKINDS-1033.md`)]*
 
 *[The second reader's page, seated 2026-12-27. Its corrections are carried into `ONEWAY-775.md`.]*
 

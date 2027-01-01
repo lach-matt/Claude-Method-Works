@@ -1,4 +1,12 @@
 # Second reader: do the corridors run along the bulk's edge? (EDGE-806; item 806)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light turned into gravity's wave
+and back (by strong magnetic lines; known law, never seen); magnetic lines through the hole, tube or street (no light
+on its way; what puts and keeps them there isn't known). Elsewhere the word means light's pace or a ray or a cone at
+light's pace. «a README of light»; the bills of 13 E and more hang on it. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 Read: `EDGE-806.md` with its script (it passes here) and what the brief binds. Script: `check_edge_806.py` (K1 to K13,
 13 mutants, all caught, 2 s; own code). No search. Labels, pairs, 746, 441 and 484 as in the record. Three writes:
 3.7e25, 2.2e28, 9.3e28 clocks. *Closed here: how shares are found or read, coupled sides.* **Verdict.** *Its sums come

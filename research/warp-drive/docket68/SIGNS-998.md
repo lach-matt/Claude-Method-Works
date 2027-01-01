@@ -21,6 +21,7 @@ these another sense.*
 | S_D | the empty round hole of D directions, −f·c²dt² + dR²/f + R²dω², f = 1 − (r/R)^(D−3) |
 | ħ, c, G | Planck's constant over 2π, light's speed, our gravity |
 | at(s), ours(s), tells(s) | what is at n, and what is here and in the bulk, when the hole that took README s has ended; n by itself tells s |
+| light, flash, glow, free waves, ray, our wave | which form each is and what makes it: «The light in the theorem», `STATEMENT-998.md` |
 | [NAME] → | a premise of `PREMISES-998.tsv` as a hypothesis; WORLD is the theorem's opening |
 
 *Einstein's law in five directions is measured at no width. A row that says "by Einstein's law" tells that law's own

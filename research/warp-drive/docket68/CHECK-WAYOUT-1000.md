@@ -1,4 +1,11 @@
 # Second reader of WAYOUT-1000, the README's way out at position n (items 1000, 1003)
+
+*[Item 1033, which light is meant here. Its sums use: free waves of every known kind (made by heat or at the hole's
+edge; light is 2 of their 106.75 ways); the README, or what its energy comes out as, taken for light (our choice, no
+find; each quantum has known makers, what would send them all isn't known); the hole's glow (made at the hole's edge by
+known law, never seen for a hole; 2 to 7 parts in 100 of it are light). README taken for one flash of light or other
+free waves; the bound stands. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* `lemmas/check_wayout_1000.py` (k01 to k16, own code; 16 broken copies caught),
 `lemmas/CheckWayOut1000.lean` (core, 10 theorems, 8 false copies refused; **[L]**). My sums first, then theirs: 17 of
 17, 17 caught, Lean and form pass. READ: opened by me, page of the pdf. 441, 746, 908, 971, 982 hold. Words as there.

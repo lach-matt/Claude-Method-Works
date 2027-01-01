@@ -1,4 +1,9 @@
 # Black hole stars: what is known in print (item 886)
+
+*[Item 1033, which light is meant here. Its sums use: starlight (hot charges in a star's skin). Elsewhere the word
+means small weight or light's pace. Light of hot gas that a feeding hole warms, seen at some 5,000 K.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28, Second reader: `CHECK-886.md`; its corrections are worked in and marked Q2. Sources:
 `STARS-886.tsv`. Sums: `lemmas/stars_886.py`, s1 to s11, 17 broken copies, all caught.]* **READ**: I opened the passage
 named, not always the whole paper. **Extract**: summary only. Most papers of 2026 are preprints. *Suns*: weight in suns.

@@ -1,4 +1,6 @@
 # One README, built to spec, and the scanner that builds it (items 717 and 718)
+*[Item 1033, which light is meant here. Its sums use: X-rays and gamma rays to look with (quick electrons that are
+stopped, cores that step down). Elsewhere the word means a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
 
 M, 717: "Yes makes it the settled README; no makes it the one with its loose parts open. - I honestly think its all 3
 options, and the README is constructed to spec based on the informational needs of the body being scanned while in

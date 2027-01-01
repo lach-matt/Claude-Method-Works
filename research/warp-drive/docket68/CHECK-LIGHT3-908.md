@@ -1,4 +1,9 @@
 # The second reader on the light with three marks (item 908: light3, light3print; for 823)
+
+*[Item 1033, which light is meant here. Its sums use: the field with three marks (no light; put in by hand, no maker
+known). Elsewhere the word means small weight or light's strength, 1/137 with us. The file name's «light» is a field
+put in beside gravity; nothing known makes it. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* `lemmas/check_light3_908.py` (own code, 19 checks, 19 broken copies caught; most sums
 before I opened their scripts); `lemmas/CheckLight3908.lean` (core only; 10 broken copies refused). Theirs run. **READ by me:**
 1008.2689; EPJ C 86, 768; 2611.24510; hep-th/0010171 (abstract); 2603.13226; 2503.14454, 6.1; 2012.06409; 2602.20050;

@@ -1,4 +1,8 @@
 # The second reader on the law that joins all 36 to all 36 (item 899)
+
+*[Item 1033, which light is meant here. Its sums use: a magnet's lines (charge that moves, and spin; no light on its
+way). (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 Script: `lemmas/check_law36_899.py` (own code; c1 to c21; 19 broken copies, all caught; 3 s, 2 s; `--words` tries the

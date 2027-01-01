@@ -1,4 +1,10 @@
 # The neutrino's other hand in outside art (item 884, print)
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it); the oldest light in our sky (heat of the hot start).
+Elsewhere the word means small weight or light's strength, 1/137 with us. «the count's light» is an «if» here, from
+print; nobody has seen it. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-HAND-884.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/print_884.py` (p1 to p11, 11 broken copies, all caught). Sources: `PRINT-884.tsv`. **READ**: opened,
 whole or in passages; *(x)*: abstract or extract; [rec]: the record had it. Pairs: smallest; largest ℓ. 441, 459, 746

@@ -1,4 +1,9 @@
 # What has been measured of a depth like ours, to December 2026 (item 890, brief ELL-DIRECT)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); gravity's waves (made by masses that are pushed; no light). Elsewhere
+the word means small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-ELL-A-890.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/ell_direct_890.py` (27 checks, 8 broken copies, all caught; own code). Sources, one a row:
 `ELL-DIRECT-890.tsv` (50). READ: opened here, or in the record where it says so; *extract*: title and summary only. 441,

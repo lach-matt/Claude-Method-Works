@@ -1,4 +1,10 @@
 # The second hand on item 741: what holds, what doesn't
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means light's pace. The README is taken for
+light; only claim 8 (hill, colour) hangs on it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 Script: `lemmas/check_741.py` (23 checks, 23 mutants, all caught; 10 s). Own code, other coordinates or another method
 each time. No script of the record is imported, no literature was searched. The five scripts also run clean here (9, 15,
 10, 14 checks; the index table). Labels: exact, computed, estimate, READ, recalled, assumed, deduced. F0 is F at the

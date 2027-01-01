@@ -1,4 +1,8 @@
 # The numbers of item 735, worked a second time
+*[Item 1033, which light is meant here. Its sums use: light stirred up inside the hole (room that changes fast shakes
+it out of light's unrest; never seen for room); the light in the hole's glow (made at the hole's edge by known law;
+never seen for a hole). The stirring holds for any wave whose energy can't be negative, with rest mass or without.
+(`LIGHTKINDS-1033.md`)]*
 
 What is checked: `lemmas/throat_width.py`, `handover_735.py`, and the pages that lean on them. My script is
 `check_735.py` (10 checks, 5 mutants caught, about 35 s). It takes nothing from the record's code. My numbers were done

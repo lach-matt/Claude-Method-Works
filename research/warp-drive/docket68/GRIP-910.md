@@ -1,4 +1,9 @@
 # An anchor that rings, the bulk as the tie, and lines that take the push away (issue #7, 8167942643, 8168548800)
+
+*[Item 1033, which light is meant here. Its sums use: X-rays led along a gap between two walls of charge, 5.11 keV a
+quantum (quick electrons that are bent or stopped could make them; the page doesn't say who does); a magnet's lines
+(charge that moves, and spin; no light on its way). (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29; one hand. No second reader yet.]* Script: `lemmas/grip_910.py` (14 checks, 17 wrong
 versions, all caught; 33 s, 37 s). Light and electrons are `grip_906.py`'s; all else is new. No search. **Words.** *L* =
 3.977e-10 m, rates in c/L, light at 10.3 (5.11 keV). *q* = k² − w². *Anchor*: the layer the ions are tied to. *γ, Γ, ν*:

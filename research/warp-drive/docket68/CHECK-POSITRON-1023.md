@@ -1,4 +1,12 @@
 # CHECK-POSITRON-1023: second reader of `POSITRON-1023.md` (positrons, on a page of their own)
+
+*[Item 1033, which light is meant here. Its sums use: light in very strong magnetic lines (made as any light; never
+measured in lines so strong); the light in the hole's glow (made at the hole's edge by known law; never seen for a
+hole); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has known
+makers, what would send them all isn't known); magnetic lines through the hole, tube or street (no light on its way;
+what puts and keeps them there isn't known). Elsewhere the word means small weight or light's strength, 1/137 with us.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper who didn't write the page, 2027-01-01.]* `lemmas/check_positron.py` (own code, p01 to p18; 18 broken copies
 caught; seconds), `lemmas/CheckPositron.lean` (core, 10 theorems; 9 false copies refused; **[L]**). My first sums (still
 fields, light on the lanes, the even-field rule) were done before I opened the page (not seated). Theirs runs: 22 of 22,

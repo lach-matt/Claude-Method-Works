@@ -1,4 +1,9 @@
 # What has the sixteen pairs? Everything that the record and nature have, one by one (item 906, identify)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means small weight or light's pace. «four quanta of
+light»: of any colour; only their places and pushes count. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK16-906.md`; its corrections are worked in and marked Q2.]* Files:
 `lemmas/identify16_906.py` (own code; i1 to i20, 20 broken copies, all caught; 15 s each way), `IDENTIFY16-906.tsv` (all
 35 things). READ: opened by me at the page named; *recalled*: remembered. *C*: `CHECK-TEN-902.md`; *E*:

@@ -1,4 +1,10 @@
 # How much light the bounce stirs up (item 734)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light stirred up inside the hole
+(room that changes fast shakes it out of light's unrest; never seen for room); light's unrest in empty space (needs no
+maker). Elsewhere the word means light's pace. README's light grown 440 million-fold: hangs on light; the empty-space
+part doesn't. Here the README itself goes in and across as light, as was thought before 1024. (`LIGHTKINDS-1033.md`;
+the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 734: "And lets keep working the open items". This one turned up while the bill at position n was being worked
 (`BILL-734.md`). Script: `lemmas/stirred.py` (9 checks, 9 mutants). A helper redid the sums from scratch, before seeing

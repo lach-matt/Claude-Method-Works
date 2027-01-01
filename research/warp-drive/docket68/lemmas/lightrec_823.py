@@ -16,6 +16,7 @@ import math
 import os
 import re
 import sys
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REC = 'M-RULINGS-2026-10-03.md'
@@ -36,7 +37,7 @@ H, HB, C, G, EV = 6.62607015e-34, 1.054571817e-34, 299792458.0, 6.6743e-11, 1.60
 
 def lines(p):
     if p not in CACHE:
-        CACHE[p] = open(os.path.join(D, p), encoding='utf8').read().split('\n')
+        CACHE[p] = unlit(open(os.path.join(D, p), encoding='utf8').read()).split('\n')
     return CACHE[p]
 
 
@@ -45,13 +46,13 @@ def norm(s):
 
 
 def table():
-    raw = open(os.path.join(HERE, 'LIGHTREC-823.tsv'), encoding='utf8').read().split('\n')[1:]
+    raw = unlit(open(os.path.join(HERE, 'LIGHTREC-823.tsv'), encoding='utf8').read()).split('\n')[1:]
     rows = [q.split('\t') for q in raw if q]
     return [dict(zip(('key', 'kind', 'file', 'line', 'words', 'label', 'what'), q)) for q in rows]
 
 
 def page():
-    return open(os.path.join(HERE, 'LIGHTREC-823.md'), encoding='utf8').read()
+    return unlit(open(os.path.join(HERE, 'LIGHTREC-823.md'), encoding='utf8').read())
 
 
 def items():
@@ -232,7 +233,7 @@ def k9(m=0):
     kinds = [q for q in body if q.startswith('| ')][1:]
     count = sum(q.split('|')[1].count(';') + 1 for q in kinds)
     names = re.compile('|'.join(('chat' + 'gpt', 'clau' + 'de', 'gem' + 'ini', 'op' + 'us', 'gp' + 't')), re.I)
-    raw = t + open(os.path.join(HERE, 'LIGHTREC-823.tsv'), encoding='utf8').read()
+    raw = t + unlit(open(os.path.join(HERE, 'LIGHTREC-823.tsv'), encoding='utf8').read())
     last = len(L) - max(i for i, q in enumerate(L) if q.startswith('**For M'))
     ok = len(L) <= 118 and max(map(len, L)) <= 120 and not miss and count == 16 and not names.search(raw) \
         and last <= 8 and len(rows) == 163 == int(re.search(r'(\d+) rows', t).group(1))

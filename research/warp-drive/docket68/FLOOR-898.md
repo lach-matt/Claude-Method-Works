@@ -1,4 +1,9 @@
 # FLOOR-898: what in the theorem leans on ℓ being no smaller than 0.667 nm?
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). The README was light; only
+WRITEs' «light that stays light» hangs on it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-FLOOR-898.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/floor_898.py` (20 checks, 10 broken copies, all caught; own code). Table: `FLOOR-898.tsv`, all 99 rows.
 441, 459, 746 hold. **Words.** *The old end*: 0.667 nm, from the Higgs. *l_P*: our Planck length. *Small end; large

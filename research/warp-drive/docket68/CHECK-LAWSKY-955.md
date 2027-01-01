@@ -1,4 +1,9 @@
 # Second reader of LAW-955 (a law under row B7) and SKY-951 (the least trembling; loose things)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight, a way of speaking, light's pace or a ray or a cone at light's
+pace. «Light» here is all that runs at its pace; off our plane that is gravity's waves. (`LIGHTKINDS-1033.md`)]*
+
 *[Helper L, 2026-12-29; not the writer of either.]* `lemmas/check_lawsky_955.py` (own code, p01 to p17; 17 broken copies
 caught), `lemmas/CheckLawsky955.lean` (core; 5 broken copies refused), `CHECK-LAWSKY-955.tsv`. My own sums came first,
 then their scripts: LAW 12 of 12, 12 and 8 caught; SKY 19 of 19, 19 and 14 caught; words right. 441, 459, 746 hold.

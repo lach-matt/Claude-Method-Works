@@ -18,6 +18,7 @@ from fractions import Fraction as F
 from pathlib import Path
 
 import sympy as sp
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 HERE = Path(__file__).resolve().parent
 ELL, A0, FAR = (0.667e-9, 10.607e-6), (8.5e-18, 2.1e-16), (1000, 8500)          # metres, metres, radii (READ)
@@ -117,7 +118,7 @@ def r6(mut=False):
     """each quotation written as NNN: "words" on the page or in the table stands in that item of the rulings file"""
     text = (record() / "M-RULINGS-2026-10-03.md").read_text()
     part = {m[1]: flat(m[0]) for m in re.finditer(r"(?ms)^(\d+)\. .*?(?=^\d+\. |\Z)", text)}
-    page = "".join((record() / f).read_text() for f in ("OPEN-REST-784.md", "OPEN-REST-784.tsv"))
+    page = "".join(unlit((record() / f).read_text()) for f in ("OPEN-REST-784.md", "OPEN-REST-784.tsv"))
     page = flat(page.replace("“", '"').replace("”", '"').replace("’", "'"))
     q = re.findall(r'(\d{2,3})(?: \(\d\))?: "([^"]+)"', page) + ([("693", "always the same one")] if mut else [])
     bad = [x for x in q if x[1] not in part.get(x[0], "")]
@@ -127,7 +128,7 @@ def r6(mut=False):
 def r7(mut=False):
     """the files: every item once, known verdicts, a question only where it is M's, the page within its size"""
     rows = list(csv.reader((record() / "OPEN-REST-784.tsv").open(), delimiter="\t", quoting=csv.QUOTE_NONE))
-    md = (record() / "OPEN-REST-784.md").read_text().splitlines()
+    md = unlit((record() / "OPEN-REST-784.md").read_text()).splitlines()
     ids = [r[0] for r in rows[1:]]
     ok = all(len(r) == 6 for r in rows) and [i for i in ids if i[0] != "N"] == LOT and len(ids) == len(set(ids))
     ok &= all(r[1] in VERDICTS and (bool(r[5]) == (r[1] == "M'S")) for r in rows[1:])

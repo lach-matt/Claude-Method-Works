@@ -1,4 +1,8 @@
 # Born inside one hole of the bulk? (item 730)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the oldest light in our sky (heat of the hot start). Elsewhere the word means small weight, light's
+pace or a ray or a cone at light's pace. «Dark radiation» here is heat in the bulk, and no light.
+(`LIGHTKINDS-1033.md`)]*
 
 M, 730: "Yes but I also want to look at how a quantum computer recently entangled two quibits. I think the answers is
 there in whatever that quantum computer did". This page is the "Yes" only: whether our universe and position n could

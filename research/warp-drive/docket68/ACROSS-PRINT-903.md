@@ -1,4 +1,8 @@
 # Is there already a law in print that joins one arrangement, or one universe, to another? (item 903, print)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-ACROSS-903.md`; its corrections are worked in and marked Q2.]*

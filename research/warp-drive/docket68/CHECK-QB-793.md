@@ -1,4 +1,11 @@
 # Second reader: the quantum bounce at the place where the two faces meet (QB-793)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means a ray or a cone at light's pace. The
+README is taken for light; the loops and the 4 E hold for anything as quick. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-27.]* Read: `QB-793.md` with its script (15 of 15 pass here), `NEAR-793.md`, `LIT-793.md`. Script:
 `lemmas/check_qb_793.py` (K1 to K14, 14 mutants, all caught, 2 s, own code). Words, units, labels as on the page; *hop*:
 out of the white face, back into the black one near by; *D*: the clocks a pass takes. Nothing is ruled out (746). *How

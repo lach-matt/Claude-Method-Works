@@ -1,4 +1,9 @@
 # Second reader of the page on the twenty gaps and the positions (item 863)
+
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way). Elsewhere the word means light's strength, 1/137 with us. «light's strength» is how hard charges pull; no light
+is on its way. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28. No second reader of its own.]* Script: `lemmas/check_twenty_863.py` (own code; c1 to c16; 12 broken copies,
 all caught; one second). Page: `TWENTY-863.md`; its own 15 checks and 13 broken copies run clean. 441 and 746 hold.
 

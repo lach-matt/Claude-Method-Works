@@ -1,4 +1,11 @@
 # Do the mouths have to be round, and do they have to be smooth? (item 742)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). The README is taken for light; the shapes stand, the bound on its
+turning doesn't. Here the README itself goes in and across as light, as was thought before 1024. (`LIGHTKINDS-1033.md`;
+the README as charge: `CHARGEREADME-1033.md`)]*
+
 Script: `round_742.py` (19 checks, 19 mutants, all caught; 4 s). Labels: exact, computed, estimate, READ (in the record),
 recalled (known to me, not looked up), assumed, deduced. No literature was searched. Five dimensions unless I say four.
 **Words.** *E* the empty hole's energy, *N* the bits, a *clock* r_h/c, *l5* the bulk's least length (r_h = 1.5 × 10⁹ l5),

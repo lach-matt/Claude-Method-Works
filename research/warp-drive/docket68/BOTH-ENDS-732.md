@@ -1,4 +1,9 @@
 # What ties our position and position n together in the bounce (item 732)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight. The README is taken for light; the two shares hold for any
+energy that goes through. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
 never changes, it means all motion at once, with no before and after.]*
 

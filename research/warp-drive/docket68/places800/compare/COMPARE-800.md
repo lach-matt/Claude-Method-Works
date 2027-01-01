@@ -1,4 +1,11 @@
 # The same arrival at ten places, side by side (items 800, 801, 803)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); the README, or what its energy comes out as, taken for light (our choice, no find;
+each quantum has known makers, what would send them all isn't known). Elsewhere the word means small weight or light's
+strength, 1/137 with us. The README is taken for light; names, bodies and lines stand, doses and light sent home don't.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-27. Second reader: `../check/CHECK-COMPARE-800.md`; its corrections are worked in and marked
 C.]* Table: `COMPARE-800.tsv` (17 lines, ten places). Script: `compare_800.py` (P1 to P15, 15 mutants, all caught; own
 code; it reads the eleven sheets). Labels as in the record; pairs: smallest, largest ℓ. 746, 441 hold. *Reading,

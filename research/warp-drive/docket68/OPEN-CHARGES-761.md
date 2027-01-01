@@ -1,4 +1,9 @@
 # The magnetic charges, and what magnetism can do for the throat (item 761, lot "charges")
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); a magnetic pole's lines (no light on its way; the pole makes them,
+and nobody has seen one); the bulk's magnetic filling, loose magnetic charge that keeps light on our plane (a premise;
+no light on its way; nothing known makes it); the README as charge along the lines (no light; what sends it isn't
+known). Elsewhere the word means small weight or light's strength, 1/137 with us. (`LIGHTKINDS-1033.md`)]*
 
 *[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): when the charges leave, one filling for
 three forces, lines for a cold throat.]*

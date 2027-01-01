@@ -1,4 +1,9 @@
 # Two geometries that mimic each other, and how sharing opens (item 687)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means light's pace. «the light that the hole gives
+off» is its glow of all kinds. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
 never changes, it means all motion at once, with no before and after.]*
 

@@ -1,4 +1,9 @@
 # Is the missing skin the two faces themselves? (item 797)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. «turn light»: to bend any ray outward at the narrow place.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-27. Second reader: `CHECK-SKIN-797.md`; its corrections are worked in and marked C.]* Script:
 `lemmas/skin_797.py` (S1 to S16, 16 mutants, all caught, 15 s; own code). Labels as in the record. One search, two
 papers opened (P1, P2). Nothing is ruled out (746), no ruling is a proof (441). *Closed here: how shares are read,

@@ -1,4 +1,8 @@
 # Second reader of TESSERACT-988: the tesseract, the map of the bulk, and the atom's cut waves (items 988 to 990)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace. No light in
+it but light years. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_tesseract_988.py` (own code, s01 to s18; 18 broken copies caught),
 `lemmas/CheckTesseract988.lean` (core, 8 theorems, 7 false copies refused; **[L]**), `CHECK-TESSERACT-988.tsv`. I had
 read their page and program before I wrote mine; mine goes other roads. Theirs runs clean, broken and false copies too.

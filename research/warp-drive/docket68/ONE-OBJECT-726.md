@@ -1,4 +1,10 @@
 # One object, and why position 1's face is always black and position 2's always white (item 726)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means light's pace or a ray or a cone at light's
+pace. The README is taken for light; colours and price hold for anything at light's pace. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 726: "Yes, and go back to the early works where we identified our corridor as a wormhole/blackhole/whitehole as a
 singular object. The faces are determined the direction of travel of the README, thus p1 face is always black and the

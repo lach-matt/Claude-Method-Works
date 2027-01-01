@@ -1,4 +1,9 @@
 # What print has on flow and heat in many directions, and on the 36 (item 892, print)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
 never changes, it means all motion at once, with no before and after.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-FLOW-A-892.md`; its corrections are worked in and marked Q2. Of

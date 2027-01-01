@@ -1,4 +1,10 @@
 # What our end receives during a trip, and the energy bill (item 702, need 5)
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means light's
+strength, 1/137 with us. README written by light; the bill's 3 E hangs on it, the glow's harm doesn't. What comes back
+is the hole's glow; before 1024: the README goes in as light. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 `energy_bill.py` (selftest 13/13, mutants 2/2). Not a register row. Labels: computed, READ, estimate, open.
 

@@ -1,4 +1,9 @@
 # The second reader on COIN-789 (the coin is the tube seen from the side)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight. README's energy spoken of as light; the coin's books stand
+without it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 Script: `lemmas/check_coin_789.py` (C1 to C11, 11 mutants, all caught, 3 s; own derivations). Words for the map:
 `CHECK-COIN-789.tsv` (60 rows, each checked on the live map: on its line, and there once). Labels as in the record.
 Nothing is ruled out (746), no ruling is a proof (441). Pairs: smallest and largest ℓ. *E, a, D, cut* as on the page.

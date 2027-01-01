@@ -1,4 +1,7 @@
 # The bulk's symmetries, and the number of copies (item 667)
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it). Elsewhere the word means small
+weight. (`LIGHTKINDS-1033.md`)]*
 
 M, 667, of the number of copies: "we need to derive it. And we need to identify the symmetries of the bulk".
 

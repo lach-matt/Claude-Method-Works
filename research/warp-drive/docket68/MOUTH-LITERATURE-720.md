@@ -1,4 +1,10 @@
 # What is published on following, feeding and holding a small black hole (item 720)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the flash that makes the hole
+(for a body gamma rays; each quantum has known makers, what would gather them isn't known); the hole's glow (made at
+the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means
+small weight or light's pace. The feed is the README as light; what print says stands. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
 
 The reading behind `MOUTH-720.md`, done by a helper. Where it says that a steered feed is needed, read `MOUTH-720.md`
 beside it: light's push alone can't hold the hole (section 0), and the pull of the light it bends can.

@@ -1,4 +1,6 @@
 # The separate field, taken up again (item 654)
+*[Item 1033, which light is meant here. Its sums use: the separate field of 649 (no light; its source was never told).
+Elsewhere the word means a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
 
 M, 654: "Yes", to the board's question whether to keep the one light cone, set gravity's own leak to zero, and go back
 to the separate field of 649 as the one that leaks.

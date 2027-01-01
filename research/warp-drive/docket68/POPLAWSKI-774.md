@@ -1,4 +1,9 @@
 # Popławski's paper read whole: falling into an Einstein-Rosen bridge (item 774)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means light's pace or a ray or a cone at
+light's pace. The README is taken for light; the kick of 4 E holds for anything at light's pace. (`LIGHTKINDS-1033.md`;
+the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[2026-12-27: a second reader has gone over it (`CHECK-772.md`), and the corrections are in the text.]*
 

@@ -1,4 +1,11 @@
 # What is in print on c(n) as the other half of our line (item 881)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start); another
+universe's own light, or the pace it has there (made by its own charges, if it has any); a field that would take hold
+of neutrons too, «the count's light» (a candidate nobody has seen; every neutron would make it). Elsewhere the word
+means small weight or a ray or a cone at light's pace. «a light of the count» is an «if» here; nobody has seen it.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-881.md`; its corrections are worked in and marked Q2.]* Script:
 `lemmas/print_881.py` (p1 to p9, 9 broken copies, all caught). Sources: `PRINT-881.tsv`. **READ**: opened, whole or in
 passages, with page or equation where given; *(x)*: abstract or extract; [rec]: the record had it. 441, 459, 746 hold.

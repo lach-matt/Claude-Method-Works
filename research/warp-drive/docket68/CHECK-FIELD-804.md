@@ -1,4 +1,10 @@
 # CHECK-FIELD-804: second reader of `FIELD-804.md` (item 804)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); anything that moves as light does, of whatever kind (so no maker has to be named).
+Elsewhere the word means light's pace or light's strength, 1/137 with us. The beam that breaks the page's box may be of
+any colour. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_field_804.py` (K1 to K16, 16 mutants, all caught, 7 s each; own code). Another

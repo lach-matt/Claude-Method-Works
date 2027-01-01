@@ -1,4 +1,9 @@
 # How the two qubits were made to share, and what that says for two universes (item 730)
+
+*[Item 1033, which light is meant here. Its sums use: light in the colour of one step (a charge that steps down in an
+atom, a molecule or a core, or a spin that flips). Elsewhere the word means light's pace. Photons that two spins give
+off and a source's two beams, both in laboratories. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
 it means the lowest state: the least motion, and never none.]*
 

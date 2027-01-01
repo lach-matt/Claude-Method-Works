@@ -1,4 +1,8 @@
 # What writes the README on the lines, all of it in one quick stroke? (item 877, question 2: the sum)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-WRITE-877.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/write_877.py` (w1 to w19, 19 broken copies, all caught, 1 s; own code); numbers: `WRITE-877.tsv`. No
 search; *recalled*: only remembered. 441, 459, 746 hold. No row is changed. *Closed here: how a partner is picked or a

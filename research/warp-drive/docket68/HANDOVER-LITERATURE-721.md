@@ -1,4 +1,8 @@
 # What is published on getting the README out, and on setting a copy down (item 721)
+*[Item 1033, which light is meant here. Its sums use: light in the colour of one step (a charge that steps down in an
+atom, a molecule or a core, or a spin that flips). Elsewhere the word means small weight or light's pace. One count (23
+minutes, 10 hours) is for a README sent as light; print stands. Laser light of some 1 µm that holds single atoms in
+place, and short flashes into water. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Done by a helper, for `HANDOVER-721.md`. It reads and measures against our numbers. It decides nothing.
 

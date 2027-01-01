@@ -1,4 +1,9 @@
 # The law that joins all 36 to all 36, as theorems (item 899)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means a ray or a cone at light's pace. «light's letters» are eight numbers that
+tell how a thing without rest mass runs; no wave is needed. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LAW36-899.md`; its corrections are worked in and marked Q2.]*

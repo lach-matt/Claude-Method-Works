@@ -1,4 +1,9 @@
 # Does our own plane, or a wall, carry a charge that feels ℓ's partner? (item 912, felt)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means small weight. Only the Sun's bending of light,
+true for any colour; every other «light» here is small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-FELT-912.md`; its corrections are worked in and marked Q2.]*
 `lemmas/felt_912.py` (f01 to f22, own code; 22 broken copies, all caught; 1 s, 7 s). `lemmas/Felt912.lean` (Lean 4.33,
 core only; 8 broken copies refused). No search. 441, 459, 746 hold. READ: opened by me. Pairs: ℓ = 0.667 nm; 10.607 μm.

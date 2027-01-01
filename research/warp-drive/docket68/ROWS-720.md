@@ -1,4 +1,11 @@
 # The 27 drafts, checked and put into the register (item 720)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); free waves of every known kind
+(made by heat or at the hole's edge; light is 2 of their 106.75 ways); the hole's glow (made at the hole's edge by
+known law, never seen for a hole; 2 to 7 parts in 100 of it are light); magnetic lines through the hole, tube or street
+(no light on its way; what puts and keeps them there isn't known). Elsewhere the word means light's pace. README
+written by light; the writes' times hang on it, the rest doesn't. Here the README itself goes in and across as light,
+as was thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 720: "Shall I put the drafted words of the 27 or so rows into the register? - yes". Each draft of `ROWS-DRAFT-702.md`
 was worked again before it went in. The figures are in `lemmas/rows_figures.py` (7 checks, 1 mutant), and the words

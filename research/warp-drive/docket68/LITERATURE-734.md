@@ -1,4 +1,9 @@
 # What is published on the quanta a bounce makes, on gravity as a kept number, and on who pays (item 734)
+*[Item 1033, which light is meant here. Its sums use: light stirred up inside the hole (room that changes fast shakes
+it out of light's unrest; never seen for room); the hole's glow (made at the hole's edge by known law, never seen for a
+hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means a ray or a cone at light's pace. README's light
+that wouldn't come out; the sums on stirred quanta stand. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 734: "And lets keep working the open items"
 

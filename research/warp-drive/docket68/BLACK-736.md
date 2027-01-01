@@ -1,4 +1,7 @@
 # The catalogue of black holes, identified and theorized (item 736)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); gravity's waves (made by masses that are pushed; no light). Elsewhere the word means small weight.
+(`LIGHTKINDS-1033.md`)]*
 
 The table is `BLACK-736.tsv`: 139 rows, 23 observed, 10 candidates and claims, 93 theorized, 13 look-alikes. The script
 is `lemmas/black_736.py`: 59 rows carry f, h and R, and each is checked (all pass, 11 mutants caught, half a minute). A

@@ -1,4 +1,10 @@
 # Second reader of SKY-942 and LENGTH-942: ℓ for our real sky, and can its length be told (item 942)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means a ray
+or a cone at light's pace. The trip's floor hangs on a README brought by light; ℓ's definition and roof don't.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A second reader's page, 2026-12-29.]* `lemmas/check_sky_942.py` (k01 to k20, own code; 20 broken copies, all caught; 3
 s). `lemmas/CheckSky942.lean` (Lean 4.33 core; 11 broken copies refused). `CHECK-SKY-942.tsv`. The main sums by hand
 before I opened their scripts, the numbers after. Theirs run: 18 of 18, 23 of 23. 441, 459, 746, 908 hold. READ: opened

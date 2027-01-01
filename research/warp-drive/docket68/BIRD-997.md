@@ -1,4 +1,10 @@
 # Cryptochrome 4 in birds: what two electrons born sharing can tell us (item 997)
+
+*[Item 1033, which light is meant here. Its sums use: starlight (hot charges in a star's skin); a magnet's lines
+(charge that moves, and spin; no light on its way); light on its way (made by charges that are pushed or step down, by
+opposites that end each other, and by heat). Light on its way is here radio waves, steady or chopped, sent by currents
+that swing. (`LIGHTKINDS-1033.md`)]*
+
 Set right by its second reader (`CHECK-BIRD-997.md`). Script: `lemmas/bird_997.py` (15 checks; 15 wrong versions, all
 caught; 4 s; own code). *READ*: opened. *Abstract*: only that. **Words.** *Pair*: two loose electrons, each on its
 molecule. *Blank*: pointing nowhere. *Singlet*: the born pair, opposite along any line. *Shared*: entangled.

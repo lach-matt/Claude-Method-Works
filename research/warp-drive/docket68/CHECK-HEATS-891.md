@@ -1,4 +1,9 @@
 # Second reader on item 891: black hole stars, and extra heat in the oldest light
+
+*[Item 1033, which light is meant here. Its sums use: starlight (hot charges in a star's skin); the oldest light in our
+sky (heat of the hot start); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts
+in 100 of it are light). Elsewhere the word means small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Read: `HEATS-PRINT-891.md` (*print*), `HEATS-891.md` (*own*). Script: `lemmas/check_heats_891.py` (c1 to
 c17, 17 broken copies, all caught; own code; c1 to c14 done before I opened theirs). Theirs pass here: 14 and 21. **READ
 by me**, in passages: 2402.14706, 2509.05434, 2512.04208, 2611.26483, 2603.22391, 2604.01304, 2503.00636. 441, 459, 746

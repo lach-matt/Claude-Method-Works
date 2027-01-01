@@ -1,4 +1,9 @@
 # Step 1c — the device: demand, present supply, the coupling route, the non-local branch and coherence (verified, corrected; seated 2026-10-05)
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); X-rays and gamma rays to look with (quick electrons that are stopped,
+cores that step down); starlight (hot charges in a star's skin). Elsewhere the word means light's pace or a ray or a
+cone at light's pace. Light as the sender's carrier, X-rays to read, a neighbour star's light as supply.
+(`LIGHTKINDS-1033.md`)]*
 
 *Seated on M's "3, then 2. Then 1 last please" (rulings item 39): `ledger.py` docstring section 8d, M-D68-37/38/39 on RULED_BY_M, the OPEN list as S1C_OPEN. No board status moves. (First titled "not seated".)*
 

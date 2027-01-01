@@ -1,4 +1,10 @@
 # The bounce: does the whole inside go over as one, and can a sound set it off? (item 755, a helper's page)
+*[Item 1033, which light is meant here. Its sums use: light stirred up inside the hole (room that changes fast shakes
+it out of light's unrest; never seen for room); the README as charge along the lines (no light; what sends it isn't
+known); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there isn't
+known); anything that moves as light does, of whatever kind (so no maker has to be named). Elsewhere the word means
+light's pace or a ray or a cone at light's pace. The README is taken for light in some sums; charge on lines gets no
+kick, says the page. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 755: "Yes, look for what takes the whole README across", and "a sound of magnetic frequency that triggers the bounce
 or allows position n to take over and pull the README from the push that is coming from position 1 on the README".

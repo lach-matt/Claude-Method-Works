@@ -1,4 +1,11 @@
 # One hole, two speeds of light: what is black for whom, and does it let the README out? (item 804)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); the README, or what its energy comes out as, taken for light (our choice, no find;
+each quantum has known makers, what would send them all isn't known). Elsewhere the word means light's pace or a ray or
+a cone at light's pace. The way out hangs on a README of light turning into theirs; the faces don't.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-27. Second reader: `CHECK-CONES-804.md`; its corrections are worked in and marked K. Item 807
 since: each universe has its own light speed.]* Script: `cones_804.py` (C1 to C17, 17 mutants, all caught, 10 s; own
 code). No search; print by way of `LIT-804.md` (R8 to R13). Labels as in the record; 746 and 441 hold. *How shares are

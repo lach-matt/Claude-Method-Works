@@ -1,4 +1,11 @@
 # What the light within the bulk is (item 823)
+
+*[Item 1033, which light is meant here. Its sums use: the bulk's own unrest (needs no maker, if the bulk is there; no
+light to see by); gravity's waves in the bulk (made by pushed masses and by the hole's edge; not seen; no light); a
+light of the bulk that isn't ours, M's primordial light (a hypothesis; as unrest it needs no maker, as something that
+travels none is known). «light» here is a likeness: what runs as light does; the answer is the unrest of gravity's
+wave. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LIGHT-823.md`; its corrections are worked in and marked U.]*

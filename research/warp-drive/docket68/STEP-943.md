@@ -1,4 +1,9 @@
 # Can a second crossing, with a light of its own, stand one small step along a wall from ours? (item 943, with 948)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any). Elsewhere the word means small weight, light's pace or light's strength, 1/137 with
+us. The page says that such a light takes a law nobody has shown. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-NEXT-948.md`; its corrections are worked in and marked Q2.]*
 `lemmas/step_943.py` (s01 to s16, own code; 16 broken copies caught); `lemmas/Step943.lean` (core; 9 refused);
 `STEP-943.tsv`. 441, 459, 746, 851, 908 hold; each sum takes one arrangement, held fixed for the sum. READ: opened by

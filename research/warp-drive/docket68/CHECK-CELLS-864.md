@@ -1,4 +1,10 @@
 # CHECK-CELLS-864: second reader of `CELLS-864.md` (each of the table's 36 gaps, in every universe; 864, 865, 868)
+
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way); a magnet's lines (charge that moves, and spin; no light on its way). Elsewhere the word means light's pace or
+light's strength, 1/137 with us. «Light's kind of pull» is the electric pull that holds an atom; nothing is on its way.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_cells_864.py` (own code; c1 to c19; 11 broken

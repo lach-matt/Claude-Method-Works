@@ -1,4 +1,9 @@
 # Second reading of MANYTIMES-1027 (waves where every particle has its own time, and 992)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means light's pace or a ray or a cone at light's
+pace. Two quanta born together and then measured; the page tells no colour. (`LIGHTKINDS-1033.md`)]*
+
 *[2027-01-01.]* Own sums written down before I opened the page (not seated). `lemmas/check_manytimes.py` (k01 to
 k18; 19 broken copies caught; proofs A to D at its head), `lemmas/CheckManytimes1027.lean` (core, 7 theorems; 4 false
 copies refused; **[L]**). Theirs ran clean here: 20 of 20, 20 of 20, 6 of 6. READ: opened by me, page of the pdf. 441,

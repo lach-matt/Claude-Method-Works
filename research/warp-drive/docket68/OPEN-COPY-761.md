@@ -1,4 +1,12 @@
 # The copy, the read and the README's charge: O019, O046 to O050, O105, O106, O108, and M's 764 (item 761, lot "copy")
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); magnetic lines through the hole,
+tube or street (no light on its way; what puts and keeps them there isn't known); the README as charge along the lines
+(no light; what sends it isn't known); X-rays and gamma rays to look with (quick electrons that are stopped, cores that
+step down); plain light that somebody at position n sends back (any pushed charge or heat could make it; who would send
+it isn't known). Elsewhere the word means light's pace or light's strength, 1/137 with us. The README is taken for
+light, 4e27 quanta; «nothing lands by itself» holds for charge too. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): two answers narrowed, two questions that
 were ruled.]*

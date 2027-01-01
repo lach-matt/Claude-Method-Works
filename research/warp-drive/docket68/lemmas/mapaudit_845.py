@@ -20,6 +20,7 @@ import re
 import sys
 from collections import Counter
 from fractions import Fraction as F
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D68 = '/home/user/Claude-Method-Works/research/warp-drive/docket68'
@@ -31,7 +32,7 @@ ELL, WALL = (0.667e-9, 10.607e-6), ((9e-27, 3e-26), (2e-25, 8e-25))
 
 def read(name):
     p = name if os.path.isabs(name) else os.path.join(D68, FROZEN.get(name, name))
-    return open(p, encoding='utf8').read()
+    return unlit(open(p, encoding='utf8').read())
 
 
 def clean(s, web=False):
@@ -64,7 +65,7 @@ def span(text, at, words):
 
 
 def table():
-    rows = [l.split('\t') for l in open(os.path.join(HERE, 'MAPAUDIT-845.tsv'), encoding='utf8').read().split('\n') if l]
+    rows = [l.split('\t') for l in unlit(open(os.path.join(HERE, 'MAPAUDIT-845.tsv'), encoding='utf8').read()).split('\n') if l]
     head, rows = rows[0], rows[1:]
     out = [dict(zip(head, r)) for r in rows]
     if 'a1' in MUT:
@@ -132,7 +133,7 @@ def there(p):
     return any(os.path.exists(x) for x in spots)
 
 
-def audit(): return open(os.path.join(HERE, 'MAPAUDIT-845.md'), encoding='utf8').read()
+def audit(): return unlit(open(os.path.join(HERE, 'MAPAUDIT-845.md'), encoding='utf8').read())
 
 
 WAIT = {'EDGES-845.md', 'CHECK-SLOPE-839.md'}                                    # being written, and said so on the page

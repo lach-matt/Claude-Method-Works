@@ -1,4 +1,10 @@
 # The README as a magnetic chain, and no light (item 1024)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there
+isn't known); free waves of every known kind (made by heat or at the hole's edge; light is 2 of their 106.75 ways).
+Elsewhere the word means small weight or light's pace. (`LIGHTKINDS-1033.md`)]*
+
 Second reader: `CHECK-CHAIN-1024.md`; its corrections are worked in. *[2027-01-01.]* `lemmas/chain_1024.py` (a01 to
 a19; 19 broken copies caught; 6 s), `lemmas/Chain1024.lean` (core, 8 theorems, **[L]**), `CHAIN-1024.tsv`,
 `WORDS-1024.tsv`. READ: opened at arxiv.org. 441, 746, 820, 908, 971, 982 hold; one arrangement is held fixed for
@@ -8,16 +14,17 @@ our plane alone; 43,000 to 3.5 billion lines; 8,600 to 130 million (1020). *The 
 n's; 0.34 to 2.4 billion; 13 to 93 million a side (1005). *Free waves*: light and all known kinds that run loose.
 *Lane*: one kind of charge on one line, in its lowest state. *Pole*: a line's end.
 
-**The answer.** *You're right about the light, and the sums gain by it.* No proof needs light: Lean asks only that N bits
-come in. And a number was wrong: once lines are on the hole, free waves would need 3 to 90 times E to bring the README
-in, light alone 8 to 230, and not «half that weight again». **As a magnetic chain, charge that runs on those lines, it
-takes a third to a half of E;** on the one hole 0.15 to 1 millionth of a second, thousandths at the largest ℓ; on the
-rows' hole with the fewest lines up to 14 thousandths; 3 seconds. *Magnetism by itself, with no charge, holds at most
-6e-8 of N within the hole's width; away from charges and poles, when it changes it is light.* **Is there a law by which a
-chain sets the geometry? One that is exact has both gravity and magnetism in it, for space itself:** a list of poles
-whose push just balances their weight. Its poles aren't joined, and each one's place has to be told. A second, whole
-numbers on a straight line, is in print. For a body it is the table of joins: exact, and neither magnetism nor gravity.
-*The chain that makes space is too dear for a body, and the one that can carry a body sets its shape by joins.*
+**The answer.** *You're right about the light, and the sums gain by it.* No proof needs light: Lean asks only that N
+bits come in. And a number was wrong: once lines are on the hole, free waves would need 3 to 90 times E to bring the
+README in, light alone 8 to 230, and not «half that weight again». **As a magnetic chain, charge that runs on those
+lines, it takes a third to a half of E;** *(1033: if quarks come in on their lanes too; by electrons and positrons alone
+0.75 to 1.33)* on the one hole 0.15 to 1 millionth of a second, thousandths at the largest ℓ; on the rows' hole with the
+fewest lines up to 14 thousandths; 3 seconds. *Magnetism by itself, with no charge, holds at most 6e-8 of N within the
+hole's width; away from charges and poles, when it changes it is light.* **Is there a law by which a chain sets the
+geometry? One that is exact has both gravity and magnetism in it, for space itself:** a list of poles whose push just
+balances their weight. Its poles aren't joined, and each one's place has to be told. A second, whole numbers on a
+straight line, is in print. For a body it is the table of joins: exact, and neither magnetism nor gravity. *The chain
+that makes space is too dear for a body, and the one that can carry a body sets its shape by joins.*
 ## 0. What goes against the hypothesis, strongest first
 1. **The chain that can carry N isn't made of magnetism.** The lines give it track, spin, and way in. What is told is
    which charge comes when, and half of the charges are of the other sign (1023). Far from the hole they have rest mass.

@@ -1,4 +1,9 @@
 # The thread's waist test, checked and run on sheets that may bend (item 813)
+
+*[Item 1033, which light is meant here. Its sums use: light in very strong magnetic lines (made as any light; never
+measured in lines so strong). Elsewhere the word means light's pace. Light in a street's magnetic lines: how much of it
+the walls may take. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-27; answered on the thread the same day.]* Script: `waist_813.py` (W1 to W12, 12 mutants, all
 caught, 4 s each; own derivation and code, W9 runs the record's operator). *a, s, b, E, clock, rest gap, hold* as in
 `CENTER-784.md`. *Share*: a part of the whole pull. *m*: their pull at the waist is (1 − u)²(1 + m u), u = (r − 1)/0.04.

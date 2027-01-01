@@ -1,4 +1,8 @@
 # CHECK-VALUE-823: second reader of `VALUE-823.md` (a value of its own for M's field on each plane)
+
+*[Item 1033, which light is meant here. Its sums use: the separate field of 649 (no light; its source was never told).
+Elsewhere the word means small weight. «the light field» is a field of small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_value_823.py` (K1 to K16, 16 wrong versions,
 all caught, 13 s; own code). No search. 746, 441, 484 hold; words as there. *Picking a partner, reading: closed here.*
 

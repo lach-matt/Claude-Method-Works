@@ -1,4 +1,11 @@
 # Second reader B on item 890: `ELL-HOLES-890.md`, `ELL-SKY-890.md`, `ELL-MATTER-890.md`
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); heavier copies of our light (not seen; very hard knocks would make
+them, if light has room in a hidden way); 664's field of next to no weight, called «the light field» (no light; its law
+is the board's choice, and nobody has seen it, unless dark energy is it). Elsewhere the word means small weight.
+Light's heavy copies serve only as a limit, and nobody has seen one. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who wrote none of them, 2026-12-28.]* Script: `lemmas/check_ell_b_890.py` (k1 to k20, 20 broken copies, all
 caught, 1 s; own code). Theirs run: 21, 14, 18, all good. On HOLES and SKY my sums came first. *On MATTER I had opened
 the script before my own sums were written.* READ: opened by me; *extract*: long passages from a search tool; *rec*: in

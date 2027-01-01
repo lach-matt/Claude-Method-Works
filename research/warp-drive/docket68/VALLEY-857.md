@@ -1,4 +1,9 @@
 # What sits in the valleys between two summits of the bulk? (item 857, 1)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight. «the bulk's own light (823)» is the bulk's own unrest.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-VALLEY-857.md`; its corrections are worked in and marked Y2.]*

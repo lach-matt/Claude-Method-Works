@@ -1,4 +1,10 @@
 # T, the premises: the second reader's page (item 971)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); the hole's glow (made at the hole's edge by known law, never seen for a
+hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means small weight or light's pace.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* I wrote none of T. `lemmas/check_971_t.py` (k01 to k21, own code, sums before theirs; 21 broken copies
 caught; under 1 s), `lemmas/Check971T.lean` (Lean 4.33 core, 10 theorems; 7 false copies refused), `CHECK-971-T.tsv`
 (the 65 and twelve of the 109 solid ones). Theirs pass: 22, 22, 56, Lean. READ: opened by me, page of the pdf; *968*:

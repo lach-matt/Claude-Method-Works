@@ -1,4 +1,10 @@
 # Second reader of the old small holes (item 887): `OLDHOLES-887.md` (*own*), `OLDHOLES-PRINT-887.md` (*print*)
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it); the hole's glow (made at the hole's edge by known law,
+never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means small weight or light's pace. The
+lines through old holes are the count's light, if there is one; what laid them isn't known. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Script: `lemmas/check_oldholes_887.py` (c1 to c19, 7 broken copies, all caught; own code, c1 to c16
 written before I opened theirs). Both pages' own checks pass here. Pairs: smallest; largest ℓ. **READ by me**, in
 passages: 2606.19442, 2612.16062, 2601.06024, 1910.01285, 2605.30446, 2509.13409, 1810.12218, 2407.21031,

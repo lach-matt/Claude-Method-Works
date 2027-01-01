@@ -1,4 +1,6 @@
 # The four routes, and the shapes with zero curvature scalar (M-RULINGS items 80–83; READ, deduced and computed; verified once; SEATED 8m; 2026-10-06)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace. «light
+strength» here is a warp as quick as light's pace, not the number 1/137. (`LIGHTKINDS-1033.md`)]*
 
 *First headed* "The four routes, and the shape that does not move (M-RULINGS items 80–82; READ, deduced and computed;
 not verified; not seated; 2026-10-06)"; then "The four routes, and the shapes with zero curvature scalar (M-RULINGS items

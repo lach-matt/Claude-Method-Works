@@ -1,4 +1,8 @@
 # The second reader on the one hint with the smear of the rings free (item 927)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* `lemmas/check_fit_927.py` (own skies, own reading of the raw files, own likelihood, own
 way to the best point; c01 to c13, 13 broken copies caught, 45 s each), `lemmas/data/check_fit_927.npz`,
 `CHECK-FIT-927.tsv` (my 116 fits beside theirs, and the rule on mock skies). Theirs run: 20 of 20, 20 broken copies

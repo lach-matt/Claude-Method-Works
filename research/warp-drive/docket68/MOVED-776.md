@@ -1,4 +1,10 @@
 # Light here, light there: what gravity and magnetism do together (item 776)
+*[Item 1033, which light is meant here. Its sums use: light turned into gravity's wave and back (by strong magnetic
+lines; known law, never seen); a magnetic pole's lines (no light on its way; the pole makes them, and nobody has seen
+one); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has known makers,
+what would send them all isn't known). Elsewhere the word means light's pace or a ray or a cone at light's pace. The
+README is taken for light; a street swaps no charge, so it hangs on that. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 776: "So something still has to bring the README's order over. - yes, the only things that can move the photons that
 carry light, gravity and magnetism."
@@ -143,7 +149,7 @@ of the plane's push behind it, the greatest field B* and ℓ fix gravity's stren
 | 724, 752, here or there, never between | to some 1e-7 at a time, but all of E passes there | it runs through the middle |
 | 767, 694, the turned sign | in what arrives | in the lines |
 | 390, closed when empty; 126 | take the lines away and it is gone | its lines can't leave |
-| 386, 491, 680, no rest mass | only light is swapped: no charge, nothing of half spin (exact) | charge runs through |
+| 386, 491, 680, no rest mass | only light is swapped: no charge, nothing of half spin (exact); so not the README as it goes since 1024, as charge (1033) | charge runs through |
 | 336, 750, 775 in the books | **against** | against |
 | 772, nothing looks back | only when it is dark | only after it shuts |
 | below nought | none | none |

@@ -1,4 +1,10 @@
 # Zeno's paradox and the corridor's two faces (item 748, for the board)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. The README is taken for
+light; the sums hold for whatever runs one way at light's pace. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 Script: `zeno_748.py` (13 checks, 13 mutants, all caught; 4 s). Own code, no literature searched. READ: from the record.
 **Words.** A *clock* is r_h/c. The *pull* k is 1 for an empty hole; *cold* is k = 0. The *gap* s is the way left to the
 face, in mouth radii. The *far clock* is a far-off person's. l5 = r_h/1.5e9. A *write* is 3.7e25 to 9.3e28 clocks (READ).

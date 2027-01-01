@@ -1,4 +1,9 @@
 # Second reading of FOURFROM8-1002: matter, relativity and four directions out of the bulk's eight
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means small weight or light's pace. A «knot of
+light» is a twisted shape of light's field; once gravity counts it can't hold still. (`LIGHTKINDS-1033.md`)]*
+
 *[2027-01-01.]* My own derivations came first (`work/own1.py`), then the page. `lemmas/check_fourfrom8_1002.py` (k01 to
 k16, own code; 16 broken copies caught); `lemmas/CheckFourFrom8.lean` (core, 12 theorems; 8 false copies refused). The
 page's own program and Lean file run clean. READ: opened by me.

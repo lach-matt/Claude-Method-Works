@@ -24,6 +24,7 @@ import sys
 import tempfile
 from collections import deque
 from fractions import Fraction as F
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 D68 = next((p for p in [HERE, os.path.dirname(HERE)]
@@ -595,7 +596,7 @@ def rows():
 
 def u24():
     """the page: lines, the eight, the last paragraph; the table: 35 rows, eight columns, one of the words each"""
-    t = open(PAGE, encoding="utf-8").read()
+    t = unlit(open(PAGE, encoding="utf-8").read())
     L = t.rstrip("\n").split("\n")
     last = t[t.index("**For M, in plain words.**"):]
     head, R = rows()
@@ -613,7 +614,7 @@ CHECKS = [u01, u02, u03, u04, u05, u06, u07, u08, u09, u10, u11, u12, u13, u14, 
 
 def words():
     """the page's own numbers, made again and looked for in the page"""
-    t = " ".join(open(PAGE, encoding="utf-8").read().split())
+    t = " ".join(unlit(open(PAGE, encoding="utf-8").read()).split())
     n, free = tally()
     a, b, c = spread(0), spread(-0.5), spread(-0.75)
     k = l744()
@@ -646,7 +647,7 @@ def words():
 
 def lean():
     exe = "/root/sci/bin/lean/lean"
-    src = open(LEAN, encoding="utf-8").read()
+    src = unlit(open(LEAN, encoding="utf-8").read())
     broken = [("x = 0 := by omega", "x = 1 := by omega"), ("total f n = f n - f 0", "total f n = f n"),
               ("(h : 25 * r + 9 * p = 16 * r) : r + p = 0", "(h : 25 * r + 9 * p = 16 * r) : r = p"),
               ("b = 0 ∧ c = 0 ∧ a = d := by omega", "b = 0 ∧ c = 0 ∧ a = 0 := by omega"),

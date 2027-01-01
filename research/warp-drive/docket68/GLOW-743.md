@@ -1,4 +1,9 @@
 # What "the glow" is, part by part (item 743)
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); light stirred up inside the hole (room that changes fast shakes it
+out of light's unrest; never seen for room); light's unrest in empty space (needs no maker). Elsewhere the word means
+small weight. The «echo» is the README as light, turned back; the rest stands without it. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
 
 Script: `glow_743.py` (14 checks, 8 mutants, all caught; 2 s). Own code, nothing of the record imported, no literature
 searched. A second hand went over it (`CHECK-743.md`, part C), and what it found is in the text. Labels: exact,

@@ -1,4 +1,11 @@
 # What could hold a throat open at the README's full size, in amounts (item 736, the holders)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); light's unrest in empty space (needs no maker); light with energy
+below nought (nothing known makes a stream of it; in a laboratory it is there for a moment and paid for at once).
+Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace. The README is taken for light;
+that its turn needs energy below nought holds for anything as quick. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 Script: `lemmas/hold_736.py` (17 checks, 16 mutants, all caught; some 40 s and 8 s). Labels: exact, computed, estimate,
 READ, assumed, deduced. Read for it: alphaXiv, open copies, on 2026-12-25.

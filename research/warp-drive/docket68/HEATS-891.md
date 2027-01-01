@@ -1,4 +1,10 @@
 # The two heats: black hole stars and the oldest light (item 891, the sum in our own bulk)
+
+*[Item 1033, which light is meant here. Its sums use: starlight (hot charges in a star's skin); the oldest light in our
+sky (heat of the hot start); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts
+in 100 of it are light). Elsewhere the word means small weight. The dots' light comes from hot gas that falls in round
+a black hole. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-HEATS-891.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/heats_891.py` (h1 to h21, 21 broken copies, all caught; own code); numbers: `HEATS-891.tsv`. No outside
 search; the print page isn't read here. READ: opened in the record. 441, 459, 746 hold. *Closed here: partners and

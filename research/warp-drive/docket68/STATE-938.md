@@ -1,4 +1,8 @@
 # Never beside each other: a superposition of two arrangements? (item 938, reading B)
+
+*[Item 1033, which light is meant here. No sum here relies on light. «light's force» is the electric pull in hydrogen.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-NEAR-938.md`; its corrections are worked in and marked Q2.]*
 `lemmas/state_938.py` (own code, 14 checks, 14 broken copies caught); `lemmas/State938.lean` (core, 6 refused);
 `STATE-938.tsv`. 441, 459, 746 hold. READ: opened by me. Pairs: smallest; largest ℓ. *Closed here: how a side finds or

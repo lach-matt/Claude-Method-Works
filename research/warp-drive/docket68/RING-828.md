@@ -1,4 +1,9 @@
 # What holds the ring of weight, and what rests the two planes at their distance (items 828, 830, 832)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known). Elsewhere the word means small weight or light's pace.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-RING-828.md`; its corrections are worked in and marked G2.]*
 Script: `lemmas/ring_828.py` (R1 to R14, 14 wrong versions, all caught, 10 and 13 s; own code; gives 823's and 792's
 numbers back). No search. Nothing is ruled out (746), no ruling is a proof (441). *Closed here: how shares are found or

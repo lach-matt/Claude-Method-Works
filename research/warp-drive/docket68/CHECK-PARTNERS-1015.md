@@ -1,4 +1,9 @@
 # CHECK-PARTNERS-1015: second reader of `PARTNERS-1015.md` (light's heavy partners in print)
+
+*[Item 1033, which light is meant here. Its sums use: heavy partners of light (carriers of forces that nobody has seen;
+no light); the W and the Z (made by hard knocks; no light). Elsewhere the word means small weight.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2027-01-01.]* `lemmas/check_partners.py` (k01 to k16, own code; 16 broken copies
 caught); `lemmas/CheckPartners1015.lean` (core, 7 theorems; 6 false copies refused; **[L]**). My sums on the 38 and the
 86 came before I opened the page (not seated). Theirs runs: 22 of 22, 22 caught, Lean and words good. READ:

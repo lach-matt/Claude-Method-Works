@@ -1,4 +1,9 @@
 # Do the metallic modes of the layered guide survive a strong field? (issue #7, entry 8156415562)
+
+*[Item 1033, which light is meant here. Its sums use: X-rays led along a gap between two walls of charge, 5.11 keV a
+quantum (quick electrons that are bent or stopped could make them; the page doesn't say who does); light in very strong
+magnetic lines (made as any light; never measured in lines so strong). (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28; one hand. The board worked the Hall part, the drift's current and the grip again by hand
 and agrees; the rest was sent to the thread's other side to read.]* Script: `lemmas/metal_869.py` (N1 to N11; 9 wrong
 versions, all caught; 10 s each; own code). It goes on from `RIM-869.md`, 5. No search. **Words.** *L* = 3.977e-10 m,

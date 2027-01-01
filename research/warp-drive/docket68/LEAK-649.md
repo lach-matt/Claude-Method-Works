@@ -1,4 +1,7 @@
 # The primordial field that leaks into our universe (item 649)
+*[Item 1033, which light is meant here. Its sums use: the separate field of 649 (no light; its source was never told).
+Elsewhere the word means a ray or a cone at light's pace. Only the lowest state of that field is used, no wave of it.
+(`LIGHTKINDS-1033.md`)]*
 
 M, 649: "a separate field that lives in the bulk alongside gravity and it leaks into our own giving us the primordial
 quantum gravity field constant of our universe".

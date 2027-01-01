@@ -1,4 +1,12 @@
 # WALK-F2-828: the register walked forward, from its first inputs to the theorem (item 828)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has known
+makers, what would send them all isn't known); magnetic lines through the hole, tube or street (no light on its way;
+what puts and keeps them there isn't known). Elsewhere the word means small weight, light's pace or a ray or a cone at
+light's pace. Rows send light, the tube wants charge; the page says so. The rows send the README as light, the tube
+wants it as charge. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A reviewer's page, 2026-12-28.]* *[Seated 2026-12-28. Second reader: `CHECK-WALKS-828.md`. M answered the root
 question while these were read: the hole is the README itself (830 to 832), as 312 already had it.]* Table:
 `WALK-F2-828.tsv`, all 99 rows and 12 steps that have none. Script: `lemmas/walk_f2_828.py` (R1 to R4 count the

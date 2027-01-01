@@ -1,4 +1,7 @@
 # What is in print on white holes: a deep reading (item 756, task 2)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of
+it are light). Elsewhere the word means light's pace or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
 
 A helper's page. It starts from `WHITE-736.md` and goes on from there. All 60 quotes stand in full in
 `LITERATURE-756.tsv` (L1 to L60); the sums are `lemmas/lit_756.py` (18 checks, 19 mutants, all caught). It decides

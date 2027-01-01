@@ -1,4 +1,7 @@
 # One gravity, shared: the tide, and the rows (item 671)
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it). Elsewhere the word means small
+weight. (`LIGHTKINDS-1033.md`)]*
 
 M, 671: "Yes, 276 is about the README's passage only, recheck the rows. The corridor its self can be two-way...think
 of the gravity like the tide coming in and out, similar to a breathing pattern. For humans, oxygen goes in and co2

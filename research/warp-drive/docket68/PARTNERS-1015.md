@@ -1,4 +1,10 @@
 # Light's heavy partners: what has been theorized and studied (item 1015)
+
+*[Item 1033, which light is meant here. Its sums use: heavy partners of light (carriers of forces that nobody has seen;
+no light); the W and the Z (made by hard knocks; no light); a magnetic pole's lines (no light on its way; the pole
+makes them, and nobody has seen one). Elsewhere the word means small weight or light's strength, 1/137 with us.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2027-01-01.]* Second reader: `CHECK-PARTNERS-1015.md`; its corrections are worked in (its checks: k).
 `lemmas/partners_1015.py` (own code, p01 to p22; 22 broken copies caught); `lemmas/Partners1015.lean` (11 theorems; 8
 false copies refused; **[L]**); `PARTNERS-1015.tsv` (each source with its page). 441, 746, 908, 971, 982 hold. READ:

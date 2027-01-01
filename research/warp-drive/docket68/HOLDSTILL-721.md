@@ -1,4 +1,6 @@
 # Lay it down, hold it, start it (item 721)
+*[Item 1033, which light is meant here. No sum here relies on light. Lets the README's energy come out as light; the
+resting copy doesn't hang on it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 A helper's page, beside `HANDOVER-721.md`.
 

@@ -1,4 +1,10 @@
 # The map of the bulk, rebuilt: universes by all their amounts, how long each lasts, and the two edges (845 to 856)
+
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way). Elsewhere the word means small weight, a way of speaking, light's pace or light's strength, 1/137 with us.
+«Light» beside Planck length here is light's pace; at y, e and b(n) the electric pull's strength.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Item 994: the page's order and words are anew since 2027-01-01, `MAPAUDIT-994.md`. What is said here of its order is
 the older page's; the numbers and the program stand.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-BULKMAP-845.md`; its corrections are worked in. Successor of

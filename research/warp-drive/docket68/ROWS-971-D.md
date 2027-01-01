@@ -1,4 +1,12 @@
 # What of the bulk's second part, the bits and the statement's own clauses stands on sound ground alone (item 971, D)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means light's pace or a ray or a cone at light's
+pace. Write told as light; 1.9 to 4.0 N hang on it, the verdicts don't. Here the README itself goes in and across as
+light, as was thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *Second-read: `CHECK-971-DE.md`; its corrections are worked in, and its table has the last word on each row; all rows
 side by side: `ROWS-971.tsv`.* *[A helper's page, 2026-12-29.]* `lemmas/rows_971_d.py` (l01 to l04, d01 to d18; 22
 broken copies caught); `ROWS-971-D.tsv`: grounds, gap, source of each. Dropped isn't denied (767). READ: opened by me;

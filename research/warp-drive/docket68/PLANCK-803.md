@@ -1,4 +1,9 @@
 # The Planck length and time of all ten places, from their gravity and their magnetism (item 803)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); the electric pull (made by charge that is there; no light on its way). Elsewhere the
+word means small weight, light's pace or light's strength, 1/137 with us. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-27. Second reader: `CHECK-PLANCK-803.md`; its corrections are worked in and marked C.]*
 Script: `planck_803.py` (P1 to P20, 20 mutants, all caught, 4 s). Table: `PLANCK-803.tsv`. Labels as in the record;
 pairs: smallest and largest ℓ. Nothing is ruled out (746), no ruling is a proof (441). *Whether two ħ can meet:

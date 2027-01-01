@@ -1,4 +1,9 @@
 # A skeptic on item 758: the corridor as one coin (sums: `lemmas/check_758.py`, 12 checks, 12 mutants, all caught)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means small
+weight, light's pace or a ray or a cone at light's pace. The README is taken for light; that the smallest coin can't
+start hangs on hill. «First light» here is the README's first quantum, and not our sky's oldest light.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[What was done with it, 2026-12-27: all seven of section 1 and what section 3 lists are carried in `COIN-758.md`, which
 was written afresh after it, and in `COIN-SUMS-758.md` (†). P is the draft that this pass read. It never went to M.]*

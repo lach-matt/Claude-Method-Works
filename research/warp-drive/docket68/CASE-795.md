@@ -1,4 +1,12 @@
 # The case file of position n: what happened, as they at c(n) would find it out (items 795 and 796)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); a magnetic pole's lines (no
+light on its way; the pole makes them, and nobody has seen one); magnetic lines through the hole, tube or street (no
+light on its way; what puts and keeps them there isn't known). Elsewhere the word means light's pace. README comes out
+as light; colour, count and «no maker» hang on it. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-27. Second reader: `CHECK-CASE-795.md`; its corrections are worked in and marked C.]* Script:
 `lemmas/case_795.py` (D1 to D15, 15 mutants, all caught, 1 s). Labels as in the record; pairs: smallest and largest ℓ.
 Nothing is ruled out (746), no ruling is a proof (441). *How anything is read or sorted there, coupled sides: closed

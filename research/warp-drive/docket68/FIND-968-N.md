@@ -1,4 +1,10 @@
 # What a hole holds and how it glows: 25 laws, looked for in print and derived (item 968, list N)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); magnetic lines through the hole, tube or street (no light on its way;
+what puts and keeps them there isn't known). Elsewhere the word means small weight or light's pace.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29; second-read: `CHECK-968-BN.md`; its corrections are worked in, and its words stand in the table as *(Q2)*;
 the last word on each law is in `LAWS-968.tsv`.]* `lemmas/find_968_n.py` (own code; n01 to n20, 20 broken copies
 caught); `lemmas/Find968N.lean` (core, 11 theorems, 6 false copies refused); `FIND-968-N.tsv`. READ: opened by me, page

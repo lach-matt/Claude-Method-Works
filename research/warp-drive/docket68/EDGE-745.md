@@ -1,4 +1,8 @@
 # The edge, the glow and the stream: a second opinion (item 745)
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); the light in the hole's glow (made at the hole's edge by known law;
+never seen for a hole); anything that moves as light does, of whatever kind (so no maker has to be named). Elsewhere
+the word means a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
 
 Script: `edge_745.py` (`--selftest`: 35 checks, 6 mutants, 8 s). Worked from the question alone, without the board's
 sums. A search of the rulings had shown it item 743's lines on the glow and 745's question. Units: r_h = c = hbar = 1, a

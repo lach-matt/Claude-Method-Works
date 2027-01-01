@@ -1,4 +1,10 @@
 # The bulk's map out to its two edges: every universe it can hold, its axes, and in what way it is stable (845 to 851)
+
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it); another universe's own light,
+or the pace it has there (made by its own charges, if it has any). Elsewhere the word means small weight or light's
+strength, 1/137 with us. «the light field» and «light wall» mean small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]* *[A helper's page, 2026-12-28. Second reader:
 `CHECK-EDGES-845.md`; its corrections are worked in and marked E2.]* Script: `lemmas/edges_845.py` (e1 to e20, own code,

@@ -1,4 +1,10 @@
 # Second reader of THREE-950: what of the one law for the walls is known, exact, or chosen (items 950, 955, 959, 961)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); light on its way (made by charges that are pushed or step down, by opposites that end
+each other, and by heat). Elsewhere the word means small weight or light's strength, 1/137 with us. «the light field»
+is a field of small weight; a light to each place is chosen. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_three_950.py` (k01 to k15, own code; 15 broken copies, all caught);
 `lemmas/CheckThree950.lean` (core; 8 refused); `CHECK-THREE-950.tsv`. Its script, opened after my own sums, passes: 14
 of 14, 14 broken copies, Lean, quotes. 441, 746, 908, 955, 959, 961 hold; each sum on the bulk takes one arrangement,

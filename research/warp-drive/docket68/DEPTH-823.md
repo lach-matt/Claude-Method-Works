@@ -1,4 +1,11 @@
 # What holds a universe's plane at its depth in the bulk (item 823)
+
+*[Item 1033, which light is meant here. Its sums use: the separate field of 649 (no light; its source was never told);
+the bulk's own unrest (needs no maker, if the bulk is there; no light to see by); a light of the bulk that isn't ours,
+M's primordial light (a hypothesis; as unrest it needs no maker, as something that travels none is known). Elsewhere
+the word means small weight or light's strength, 1/137 with us. The light that could hold a plane isn't ours; the page
+knows none. «The light field» is 664's, no light. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-DEPTH-823.md`; its corrections are worked in and marked W.]*

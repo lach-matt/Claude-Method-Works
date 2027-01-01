@@ -1,4 +1,11 @@
 # The passage through the core: deeper research (item 443 (2))
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there
+isn't known). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace. README taken for
+energy on the light cone; its routes hold for anything so quick. Who puts the magnetic lines on the mouths is open
+there. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

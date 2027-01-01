@@ -1,4 +1,8 @@
 # What squeezes the magnetic lines into the hole (item 697)
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); magnetic lines through the hole, tube or street (no light on its way; what puts and
+keeps them there isn't known). Elsewhere the word means small weight. A note has the README come as light; the charges'
+sums stand without it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 697: "Yes", to the board's question whether to work next on what squeezes the magnetic lines into the hole.
 

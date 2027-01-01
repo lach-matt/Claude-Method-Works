@@ -1,4 +1,10 @@
 # The ledger of the two mouths: ours black, position n's white (item 756, a helper's page)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means light's
+pace or a ray or a cone at light's pace. The README is taken for light; lines 32, 35, 38, 39, 54, 55 hang on it.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 M, 756: "we have been focusing so much studying our mouth the blackhole, we need to dedicate the same level of study to
 whiteholes including ours". This page makes the gap exact. The full table, with page, line, number and label for both
 mouths, is `WHITE-LEDGER-756.tsv`. The checks are `lemmas/white_ledger_756.py` (15 checks, 15 mutants). Every line

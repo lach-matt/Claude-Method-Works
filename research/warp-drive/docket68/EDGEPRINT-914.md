@@ -1,4 +1,9 @@
 # What print has on gravity at the edges of regions, and on a weaker pull over the whole sky (item 914, print)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start); light on its
+way (made by charges that are pushed or step down, by opposites that end each other, and by heat).
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-EDGES-914.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/edgeprint_914.py` (p1 to p21, own code; 21 broken copies, all caught; under 1 s). Table:
 `EDGEPRINT-914.tsv`, 62 works, 20 of them of 2026, each with the place opened. 24 searches, arXiv's index only. **READ**

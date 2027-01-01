@@ -1,4 +1,8 @@
 # What keeps the tube in the middle of its ring of weight (item 784)
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known). Elsewhere the word means small weight. The README is taken for light;
+that it gets through isn't worked for charge on lines. Who puts the lines through the neck isn't told.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page, 2026-12-27. Second reader: `CHECK-CENTER-784.md`; its corrections are worked in and marked C4.]*
 Script: `lemmas/center_784.py` (14 checks C1 to C14, 14 mutants, all caught, 23 s each; own code). Labels as in the

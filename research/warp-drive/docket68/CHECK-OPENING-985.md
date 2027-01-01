@@ -1,4 +1,12 @@
 # Second reader of SKY-984 and OPENING-985: the quiet sky, and the faces as openings (items 984, 985, 986)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); free waves of every known kind (made by heat or at the hole's
+edge; light is 2 of their 106.75 ways); the oldest light in our sky (heat of the hot start). Elsewhere the word means
+light's pace. The README is taken for light; the clocks of the white face hold for anything as quick. «kinds of light»
+here means kinds of free waves. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_opening_985.py` (own code, s01 to s17; 17 broken copies caught),
 `lemmas/CheckOpening985.lean` (core, 14 theorems, 7 false copies refused; **[L]**), `CHECK-OPENING-985.tsv`. Their
 programs run: 18 of 18 and 18 of 18, all broken copies caught. READ: opened by me, page of the pdf; *record*: this tree.

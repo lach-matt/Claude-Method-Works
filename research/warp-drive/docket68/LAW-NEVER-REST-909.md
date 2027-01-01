@@ -1,4 +1,9 @@
 # The law that a bulk of eight directions is never at rest: derived and proved (item 909, law)
+
+*[Item 1033, which light is meant here. Its sums use: the bulk's own unrest (needs no maker, if the bulk is there; no
+light to see by); light's unrest in empty space (needs no maker). Elsewhere the word means light's pace.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LAW-909.md`; its corrections are worked in and marked Q2; Q3:
 `CHECK-HISLAW-916.md`.]* `lemmas/never_rest_909.py` (a1 to d1, own code; 22 checks, 22 broken copies, all caught; 5 s
 each way). `lemmas/NeverRest909.lean` (Lean 4.33, core only; 9 broken copies refused). No search, by the brief: print is

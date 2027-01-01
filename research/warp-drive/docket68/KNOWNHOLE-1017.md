@@ -1,4 +1,11 @@
 # Is the README's hole one that is already known? (item 1017)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); the hole's glow (made at the hole's edge by known law,
+never seen for a hole; 2 to 7 parts in 100 of it are light); magnetic lines through the hole, tube or street (no light
+on its way; what puts and keeps them there isn't known). Elsewhere the word means small weight, light's pace or a ray
+or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 Second reader: `CHECK-KNOWNHOLE-1017.md`; its corrections are worked in. *[2027-01-01.]* `lemmas/knownhole_1017.py` (own
 code, k01 to k18; 18 broken copies caught), `lemmas/KnownHole1017.lean` (core, 5 theorems; **[L]**),
 `KNOWNHOLE-1017.tsv` (18 kinds, and 5 sorts of hole that are there or looked for). READ: opened by me at arxiv.org, page

@@ -1,4 +1,6 @@
 # Check of thread entry 8124188876: the force between bodies, the exchange on the sheets, motion as matter
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. Light
+stands here only as a test of how space bends, true for any colour. (`LIGHTKINDS-1033.md`)]*
 
 *[A second hand's page, seated 2026-12-27. Its answer to the thread is entry 8124712303.]*
 

@@ -1,4 +1,9 @@
 # The corridor as one coin: our black side and position n's white side together (item 758)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named). Elsewhere the word means small weight or light's pace. The README
+is taken for light; books and edges stand, colours and shares are light's. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[Put right after a skeptic's pass, `CHECK-758.md`, at the places marked †. The board's page is `COIN-758.md`.]*
 

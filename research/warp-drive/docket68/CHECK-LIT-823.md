@@ -1,4 +1,10 @@
 # CHECK-LIT-823: second reader of LIT-823.md
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); light's unrest in empty space (needs no maker); a light field of the
+whole bulk (a premise; charges would make its waves, as they make ours). New maker told here: hidden directions that
+grow or shrink make light out of its unrest. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28. Works opened again; 7 searches; `check_lit_823.py`, 15 of 15
 checks, 15 of 15 wrong versions caught.]* **READ** = passages; **abstract**; **extract**; **by us** = our own sum.
 

@@ -1,4 +1,12 @@
 # Can the magnetic charges be calculated or derived, and what is light's law in such fields? (item 1005, 2)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); a magnetic pole's lines (no light on its way; the pole makes them,
+and nobody has seen one); light in very strong magnetic lines (made as any light; never measured in lines so strong).
+Elsewhere the word means small weight, light's pace, a ray or a cone at light's pace or light's strength, 1/137 with
+us. The README is taken for light at one place, set aside there; nothing hangs on it. (`LIGHTKINDS-1033.md`; the README
+as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* Set right by its second reader (`CHECK-CHARGES-1005.md`). `lemmas/charges_1005.py` (own code, c01 to
 c17; 17 broken copies caught), `lemmas/Charges1005.lean` (core, 13 theorems; 8 false copies refused; **[L]**),
 `CHARGES-1005.tsv`. READ: opened by me, page of the pdf. 441, 746, 908, 971, 982 hold; each sum takes one arrangement,

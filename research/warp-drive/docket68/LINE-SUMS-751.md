@@ -1,4 +1,10 @@
 # What runs along something: has it a hill at position n, and is it like light? (item 751, the lines)
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); the README as charge along the lines (no light; what sends it isn't
+known); light in very strong magnetic lines (made as any light; never measured in lines so strong); light on its way
+(made by charges that are pushed or step down, by opposites that end each other, and by heat). Elsewhere the word means
+light's pace or light's strength, 1/137 with us. Who puts such lines on the hole, and who sends charge in along them,
+isn't known. (`LIGHTKINDS-1033.md`)]*
 
 Script: `lemmas/line_sums_751.py` (14 checks, 14 mutants, all caught; 29 s, with them 37 s). Own sums. Labels: exact,
 computed, estimate, READ, recalled, deduced. No row is changed, and nothing is ruled out (746). **Words.** A *unit* is

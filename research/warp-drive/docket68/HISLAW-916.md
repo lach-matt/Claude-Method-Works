@@ -1,4 +1,8 @@
 # Einstein's law with our identity in it: is a bulk at rest still allowed? (item 916, hislaw)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-HISLAW-916.md`; its corrections are worked in and marked Q2.]*
 `lemmas/hislaw_916.py` (h1 to h17, own code; 17 broken copies caught; 4 s). `lemmas/HisLaw916.lean` (Lean 4.33, core
 only, no gaps; 10 broken copies refused). Print: READ in the record, or recalled. 441, 746 hold. **Words.** *Shape* h:

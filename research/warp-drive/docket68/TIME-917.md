@@ -1,4 +1,10 @@
 # Do the 36 lead and share through time, within one universe? (item 917)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light's unrest in empty space (needs no maker). Elsewhere the word means light's pace or a ray or a
+cone at light's pace. What light does between before and after holds for any wave without rest mass.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-TIME-918.md`; its corrections are worked in and marked Q2.]*
 `lemmas/time_917.py` (own code; k01 to k30, 30 broken copies caught; 7 s), `lemmas/Time917.lean` (Lean, core only; 8
 broken copies refused). **[L]**: Lean; **k**: that check; READ: by me. Pairs: smallest; largest ℓ. **Sets.** *The bulk's

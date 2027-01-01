@@ -1,4 +1,8 @@
 # Is gravity quantum after all, or at least in our four directions or in the bulk? (item 976)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace or a ray or
+a cone at light's pace. The round of light quanta is a way to count gravity's extra pull. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29.]* Second reader: `CHECK-QUANTUM-976.md`; its corrections are worked in.
 `lemmas/quantum_976.py` (q01 to q24; 24 broken copies caught); `lemmas/Quantum976.lean` (core, 15 theorems; 7 false
 copies refused); `QUANTUM-976.tsv`. READ: opened by me; (r): READ in our record. *Plain*: one sure shape, no quanta.

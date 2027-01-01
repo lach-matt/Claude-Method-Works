@@ -1,4 +1,10 @@
 # Item 731: can sound touch two positions at once, if light can't?
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light on its way (made by charges that are pushed or step down, by opposites that end each other, and
+by heat); light shut in a box, as in an oven (electrons that swing in step). Elsewhere the word means light's pace or a
+ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
 it means the lowest state: the least motion, and never none.]*
 

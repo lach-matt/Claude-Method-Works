@@ -1,4 +1,8 @@
 # How many cells are there, and how many could there be? (item 872: single universes, not kinds)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. «M's light
+field» here is a field of next to no weight, and no light. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-COUNTS-872.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/cells_872.py` (b1 to b18, own code, 18 broken copies, all caught, under a second). Table:
 `CELLS-872.tsv`. Pairs: smallest; largest ℓ. READ: opened by me, or in the record. 441, 484, 746 hold. **Words.**

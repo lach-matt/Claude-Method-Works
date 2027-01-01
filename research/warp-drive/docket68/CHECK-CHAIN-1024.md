@@ -1,4 +1,11 @@
 # CHECK-CHAIN-1024: second reader of `CHAIN-1024.md` (the README as a magnetic chain, and no light)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); free waves of every known kind (made by heat or at the hole's edge; light is 2 of their 106.75 ways);
+magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there isn't known).
+Elsewhere the word means small weight or light's pace. The page itself takes back that the README is light; result
+stands. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper who didn't write the page, 2027-01-01.]* `lemmas/check_chain.py` (own code, k01 to k17; 17 broken copies
 caught; 4 s), `lemmas/CheckChain1024.lean` (core, 5 theorems, **[L]**), `WORDS-1024.tsv` (one clean list, 112 changes).
 My sums on the main claims were done before I opened the page (not seated). Theirs runs: 18 of 18, 18 broken copies

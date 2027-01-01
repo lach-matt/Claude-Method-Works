@@ -1,4 +1,10 @@
 # What joins us to position n, and what the bulk is made of (item 686)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); anything that moves as light does, of whatever kind (so no maker has to
+be named). Elsewhere the word means small weight or a ray or a cone at light's pace. «the light field» is a field of
+small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

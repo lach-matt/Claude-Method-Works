@@ -1,4 +1,9 @@
 # Second reader: when did it come out? The clocks (items 795, 796)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). «the README's first light»: README taken for light; holds for anything as quick.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 Read: `CLOCKS-795.md` with its script (run: all good). Script: `lemmas/check_clocks_795.py` (k1 to k12, 12 mutants, all
 caught, 3 s; own code). No search; opened: 1611.04336 whole, gr-qc/9403003 and 0904.0141 in pages. Words as on the page;
 746 and 441 hold. *Shares, coupled sides, quiet states: closed here.* **Verdict.** *Every number I redid comes out.*

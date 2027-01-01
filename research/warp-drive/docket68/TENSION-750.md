@@ -1,4 +1,7 @@
 # Where does the tension come from? (item 750, first part)
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known). Elsewhere the word means a ray or a cone at light's pace. README's
+own light only as one that can't draw; stands. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 750: "Continue, and work out where the tension comes from". At 739 M had it that tension between the planes opens the
 corridor, and at 740: "That tension that forms between planes is the entanglement building".

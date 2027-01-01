@@ -1,4 +1,10 @@
 # CHECK-POLEFIELDS-1011: second reader of `POLEFIELDS-1011.md` (is a magnetic charge two or more of the bulk's fields?)
+
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); light on its way (made by charges that are pushed or step down, by opposites that end
+each other, and by heat); heavy partners of light (carriers of forces that nobody has seen; no light). Elsewhere the
+word means small weight or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2027-01-01.]* `lemmas/check_polefields_1011.py` (k01 to k13, own code; 13 broken
 copies caught); `lemmas/CheckPoleFields1011.lean` (core, 13 theorems; 8 false copies refused; **[L]**). My own list and
 first sums came before I opened the page; 4-2-2's end I solved after. Theirs runs: 21 of 21, 21 caught, Lean and words

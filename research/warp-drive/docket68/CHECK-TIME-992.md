@@ -1,4 +1,8 @@
 # Second reading of TIME-992 (item 992)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* I had read the page before my own sums. `lemmas/check_time_992.py` (own code, c01 to c17; 17 broken
 copies caught; proofs A and B at its head), `lemmas/CheckTime992.lean` (core, 6 theorems; 7 false copies refused;
 **[L]**). Theirs ran clean. READ: opened by me, page of the pdf. 441, 746, 908, 971, 982 hold; one arrangement a sum.

@@ -1,4 +1,7 @@
 # What is published on what ties the two sides of a bounce (item 732)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. README's own light as a third candidate; what print says
+stands without it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 732: "I think we need to look at the QB again, and the dynamics of a "bounce". There is still something there that
 we aren't yet seeing that sits at/ties both positions together in a superposition"

@@ -1,4 +1,8 @@
 # The second reader on "at rest" in Einstein's law (item 921: law, break)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* `lemmas/check_rest_921.py` (own code, c01 to c31 before I opened theirs, c32, c33 after;
 33 broken copies caught; 2 s; `--words` tries section 9). `lemmas/CheckRest921.lean` (Lean 4.33, core only; 9 broken
 copies refused). Theirs run: 28 and 41 checks, every broken copy caught, both Lean files pass. **READ by me:**

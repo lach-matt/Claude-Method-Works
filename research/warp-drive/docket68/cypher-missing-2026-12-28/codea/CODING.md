@@ -1,4 +1,9 @@
 # Two codings of the fact sheet (coder A)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); the oldest light in our sky (heat of the hot start). Elsewhere the word
+means small weight. «lights» there are electrons and neutrinos. (`LIGHTKINDS-1033.md`)]*
+
 **Road taken.** I began with what a thing carries (the counts), and only then asked where it is. Coding 1 looks at the
 *sign* of each count. Coding 2 looks at the *size* of the one count in question, taken lot by lot. The tables are
 `coding1.tsv` and `coding2.tsv`, one cell a row. The rules are `rules1.txt` and `rules2.txt`.

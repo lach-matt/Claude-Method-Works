@@ -1,4 +1,9 @@
 # Trying to break "no rest while there is energy" (item 921, with M's 922; break)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. Light at an edge and a sky
+full of light: anything without rest mass. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-REST-921.md`; its corrections are worked in and marked Q2.]*
 `lemmas/restbreak_921.py` (own code, each shape put into his law at a random spot in exact fractions; 41 checks, 41
 broken copies, all caught; 16 s, 17 s). `lemmas/RestBreak921.lean` (Lean 4.33, core only; 5 broken copies refused).

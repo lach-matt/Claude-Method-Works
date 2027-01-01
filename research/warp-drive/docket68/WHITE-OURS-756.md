@@ -1,4 +1,9 @@
 # Our own white mouth at position n, from birth to end (item 756)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means small weight, light's pace or a ray or a
+cone at light's pace. README taken for hard light coming out; the 64 clocks stand, blast and hill don't.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[After M's 758: this page takes position n's white face by itself. It is the far side of one coin, and `COIN-758.md`
 works both sides together; its last section says which results below hold for it. A skeptic's pass, `CHECK-756.md`:

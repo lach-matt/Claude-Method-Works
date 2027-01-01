@@ -1,4 +1,9 @@
 # The count's light as one of the bulk's fields: what would have to be true (item 884)
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it). Elsewhere the word means small weight or light's strength,
+1/137 with us. «lights» are electrons and neutrinos. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LIGHT-884.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/countlight_884.py` (L1 to L17, 17 broken copies, all caught; own code); numbers: `COUNTLIGHT-884.tsv`.
 No outside search. READ: opened in the record. 441, 459, 746 hold. Pairs: smallest; largest ℓ. **Words.** *Hand, count,

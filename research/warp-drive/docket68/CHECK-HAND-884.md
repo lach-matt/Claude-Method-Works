@@ -1,4 +1,8 @@
 # Second reader A on item 884: the neutrino's other hand
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means small weight. «Our own lights» are the neutrinos that weigh little. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Read: `SORTING-884.md`, `PRINT-884.md`, `HAND-884.md`. Script: `lemmas/check_hand_884.py` (c1 to c11, 11
 broken copies, all caught); my first sums came before I opened their scripts, the shut-gap sum after; theirs pass. READ:
 opened by me; *rec*: in the record; *recalled*: remembered. Pairs: smallest; largest ℓ. 441, 459, 746 hold. **Words** as

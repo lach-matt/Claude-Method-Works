@@ -1,4 +1,9 @@
 # White holes, studied like black ones, and our own among them (item 756)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means small weight, light's pace or a ray or a
+cone at light's pace. README taken for hard light; main law stands, the share turned back doesn't. Whatever drifts to
+the white face counts, light or not. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 756: "we have been focusing so much studying our mouth the blackhole, we need to dedicate the same level of study to
 whiteholes including ours".

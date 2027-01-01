@@ -1,4 +1,11 @@
 # How a throat that is at full size from its first moment can begin (item 741)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light with energy below nought (nothing known makes a stream of it; in a laboratory it is there for a
+moment and paid for at once). Elsewhere the word means light's pace or a ray or a cone at light's pace. The README is
+taken for light; the sums of fronts hold for whatever moves as light does. Its «light of energy below nought» is a bill
+of the sum: no such thing is known. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 Script: `lemmas/ways_741.py` (15 checks, 15 mutants, all caught; 5 s). Labels: exact, computed, deduced, assumed,
 recalled. No literature was searched. Five dimensions unless I say four.
 

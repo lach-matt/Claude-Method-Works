@@ -1,4 +1,8 @@
 # Second reader of MANY-941: more than one universe next to us, and unlike ones (item 941)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means small weight. «Our light has ripples» speaks of the oldest light. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* Script: `lemmas/check_many_941.py` (q01 to q24, own code, nothing borrowed; 24 broken copies, all
 caught); claims: `CHECK-MANY-941.tsv`. The page's own script passes. 441, 459, 746, 908 hold. READ: opened by me. Pairs:
 smallest; largest ℓ. **Words** as on the page. *Hand*: the neutrino's other half, a field of the bulk (869). *Turns*: a

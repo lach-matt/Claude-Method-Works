@@ -1,4 +1,9 @@
 # Phonons: what we have, and what the data can bring (item 704)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); light shut in a box, as in an oven (electrons that swing in step). The
+light here is laser light and microwaves, made by charges that swing; the page is about sound. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
 it means the lowest state: the least motion, and never none.]*
 

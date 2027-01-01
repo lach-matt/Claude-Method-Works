@@ -1,4 +1,9 @@
 # The quantum bounce, and whether its turn could sit at the coin's throat (item 761, lot "bounce")
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means a way of speaking, light's pace or a ray
+or a cone at light's pace. README's light by its colour; «58 to 70 in 100 over» hangs on that colour.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-760-AMOUNT.md`): what the rule gives is read off
 the shape.]*

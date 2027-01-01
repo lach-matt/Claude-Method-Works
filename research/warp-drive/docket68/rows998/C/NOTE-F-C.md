@@ -1,4 +1,10 @@
 # Part C: 33 rows and the theorem's statement (item 998, F)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known). Elsewhere the word means light's pace. «the README's own
+light» in RL: a README as free waves, no light alone. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[2027-01-01. One hand, no second reader yet; all of it is a proposal.]* `ROWS-F-C.tsv`, `RowsF_C.lean` (core),
 `rows_f_C.py` (13 checks, 13 broken copies), `STATEMENT-F.md`. *Beat*: light's time over the hole's radius.
 

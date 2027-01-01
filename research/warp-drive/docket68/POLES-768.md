@@ -1,4 +1,12 @@
 # The exact centre between two opposite poles (item 768, poles)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); a magnetic pole's lines (no light on its way; the pole makes them,
+and nobody has seen one); the bulk's magnetic filling, loose magnetic charge that keeps light on our plane (a premise;
+no light on its way; nothing known makes it); magnetic lines through the hole, tube or street (no light on its way;
+what puts and keeps them there isn't known). Elsewhere the word means small weight or a ray or a cone at light's pace.
+The README is taken for light, 24; 1 GeV; «too red for the axis» hangs on that. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-760-STEADY.md`), and the corrections are
 in the text.]*

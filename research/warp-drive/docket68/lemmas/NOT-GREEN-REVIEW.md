@@ -1,4 +1,7 @@
 # Every row not green, reviewed and settled (item 439)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means a ray or a cone at light's pace. README taken for energy on the light cone;
+the sums hold for anything so quick. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 439: "Review all item not green in the warp theorem map, and correct any discrepancies. I see two open lemmas,
 ARRIVAL  and ENCODE, as well as 5 readings, that need to be addressed, proved, and settled."

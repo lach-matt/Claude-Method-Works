@@ -1,4 +1,12 @@
 # Second reader of D and E: the bulk's second part, the bits, the statement's clauses, the energies and the README (971)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); free waves of every known kind (made by heat or at the hole's edge;
+light is 2 of their 106.75 ways); anything that moves as light does, of whatever kind (so no maker has to be named).
+Elsewhere the word means small weight, a ray or a cone at light's pace or light's strength, 1/137 with us. «all that
+light» at n (732) is the README's energy; stands in any form. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[A second reader's page, 2026-12-29.]* `lemmas/check_971_de.py` (k00 to k19, own code, 20 broken copies caught),
 `lemmas/Check971DE.lean` (7 theorems, 5 false copies refused), `CHECK-971-DE.tsv`. Theirs run, all of them. My sums came
 before I opened their programs. READ: opened by me. 441, 459, 746, 767 hold; each sum takes one arrangement, held fixed.

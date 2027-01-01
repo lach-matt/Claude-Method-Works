@@ -1,4 +1,14 @@
 # The trip itself on sound ground alone: 24 rows (item 971, F)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); free waves of every known kind (made by heat or at the
+hole's edge; light is 2 of their 106.75 ways); magnetic lines through the hole, tube or street (no light on its way;
+what puts and keeps them there isn't known); a magnetic pole's lines (no light on its way; the pole makes them, and
+nobody has seen one); the bulk's magnetic filling, loose magnetic charge that keeps light on our plane (a premise; no
+light on its way; nothing known makes it); a light field of the whole bulk (a premise; charges would make its waves, as
+they make ours). Elsewhere the word means light's pace. Flash taken for the README's own light; shell and times don't
+need it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 Second-read: `CHECK-971-F.md`; its corrections are worked in, and its table has the last word on each row; all rows side
 by side: `ROWS-971.tsv`.
 

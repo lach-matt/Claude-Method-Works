@@ -1,4 +1,11 @@
 # CHECK-EDGE-850: second reader of `EDGE-850.md` (does the README keep position n's white edge open?)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); magnetic lines through the hole, tube or street (no light on its way;
+what puts and keeps them there isn't known). Elsewhere the word means small weight or a ray or a cone at light's pace.
+One old line has the write «as light»; the result stands without it. The glow is that of the README's own hole, along
+its lines. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_edge_850.py` (k1 to k16, 16 broken copies, all
 caught, 2 s each; own code). Theirs runs, 13 of 13. No search. 441, 459, 746 hold. Words and pairs as there, and *S*:
 the README's bits × 0.69; *lanes*: outward, on one plane. *Closed here: shares and how they are read, coupled sides,

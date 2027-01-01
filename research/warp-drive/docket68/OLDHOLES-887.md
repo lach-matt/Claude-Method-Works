@@ -1,4 +1,11 @@
 # Old small holes in our own bulk (item 887: the sum)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); a field that would take hold of neutrons too, «the count's light» (a
+candidate nobody has seen; every neutron would make it); anything that moves as light does, of whatever kind (so no
+maker has to be named). Elsewhere the word means small weight or light's pace. What makes its one object lean is the
+count's light, an «if»; nobody has seen it. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-OLDHOLES-887.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/oldholes_887.py` (p1 to p20, 20 broken copies, all caught; own code); numbers: `OLDHOLES-887.tsv`. No
 outside search. READ: opened in the record. 441, 459, 746 hold. *Closed here: how a partner or share is told apart,

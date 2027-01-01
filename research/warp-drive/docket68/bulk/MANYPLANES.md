@@ -1,4 +1,7 @@
 # Infinitely many planes, as layers and as sheets (M-RULINGS items 123–128; deduced, computed and READ; verified once; SEATED (ledger.py section 8p); 2026-10-06)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means a ray or a cone at light's pace. «light» is a ray along a layer.
+(`LIGHTKINDS-1033.md`)]*
 
 *Seated in ledger.py section 8p on M's order (item 134: "Seat them"); until then headed "… not seated …".*
 

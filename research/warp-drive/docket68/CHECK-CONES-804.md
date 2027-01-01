@@ -1,4 +1,11 @@
 # CHECK-CONES-804: second reader of `CONES-804.md` (item 804)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); another universe's own light, or the pace it has there (made by its own charges, if it has any).
+Elsewhere the word means light's pace. Sums take light; page says README isn't light (770); stands for one cone. How
+many quanta a lane holds is counted in the README's old colour. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[A helper, 2026-12-27.]* Script: `check_cones_804.py` (k1 to k14, 14 mutants, all caught, 17 s and 9 s; own code). No
 search. Labels, units, words as on the page; 746 and 441 hold. *Shares and how they are read, coupled sides, quiet
 states: closed here.* **Verdict.** *Nearly every number I redid comes out. The heart of the page stands, in narrower

@@ -1,4 +1,8 @@
 # The second reader on WIDTH-781 (the planes' distance sets the throat's width; how weak the pull may be)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); starlight (hot charges in a
+star's skin). The README is taken for light in the neck; width and steadiness stand, the shares are light's.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[The second reader's page, 2026-12-27. Its words are carried into `WIDTH-781.md` and the table.]* Script:
 `lemmas/check_width_781.py` (13 checks K1 to K13, 13 mutants, all caught, 30 s each). Own code from the laws; K13 alone

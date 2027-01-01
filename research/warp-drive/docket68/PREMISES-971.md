@@ -1,4 +1,11 @@
 # The premises: what the 65 laws stand on, followed to the end, and what of it can be derived (item 971, T)
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it); a light field of the whole bulk (a premise; charges would
+make its waves, as they make ours); anything that moves as light does, of whatever kind (so no maker has to be named).
+Elsewhere the word means small weight or light's pace. The premises on light are listed there as premises, with their
+counter-cases. (`LIGHTKINDS-1033.md`)]*
+
 *Second-read: `CHECK-971-T.md`; its corrections are worked in, and its table has the last word on each law.*
 `lemmas/premises_971.py` (c01 to c22, own code; 22 broken copies caught; 1 s), `lemmas/Premises971.lean` (Lean 4.33
 core, 14 theorems; 8 false copies refused), `PREMISES-971.tsv` (one row a law), `OPEN-971.tsv` (one row an open

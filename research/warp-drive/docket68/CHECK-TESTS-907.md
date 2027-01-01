@@ -1,4 +1,9 @@
 # Second reader on the law's own tests and on what it joins to what (item 907)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. «light and E arrive» at y(n): the form is open since 1024; the
+tests stand. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-28.]* Read: `SUMS-907.md` (*sums*) with its forecasts, `REACH-907.md` (*reach*), both scripts and tables (all
 their checks pass here), the four pages of 903, `CHECK-DATA-907.md`, `STILL-685.md`. Script: `lemmas/check_tests_907.py`
 (c1 to c19, own code, all but three written before I opened theirs; 19 broken copies, all caught; 6 s each). 441, 459,

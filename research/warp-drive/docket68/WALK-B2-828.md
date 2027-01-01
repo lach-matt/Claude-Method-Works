@@ -1,4 +1,12 @@
 # WALK-B2-828: backward along the open list, from the copy to the object (item 828)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has known
+makers, what would send them all isn't known); magnetic lines through the hole, tube or street (no light on its way;
+what puts and keeps them there isn't known). Elsewhere the word means small weight or light's pace. Light and charge
+told side by side; what it is written in is asked there. The crossing was worked with light, the write with charge.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28.]* *[Seated 2026-12-28. Second reader: `CHECK-WALKS-828.md`. M answered the root question
 while these were read: the hole is the README itself (830 to 832), as 312 already had it.]* `WALK-B2-828.tsv`: 245
 points and where each went (175 of `GAPS-824.tsv`, 61 more from the map and the pages since 769, 9 on no list, M01 to

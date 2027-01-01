@@ -1,4 +1,8 @@
 # What the known particles do to our plane's own gravity (item 702, brief 3)
+*[Item 1033, which light is meant here. Its sums use: light's unrest in empty space (needs no maker); magnetic lines
+through the hole, tube or street (no light on its way; what puts and keeps them there isn't known). Elsewhere the word
+means a ray or a cone at light's pace or light's strength, 1/137 with us. The page counts magnetic charges that a body
+needs; what would bring them isn't told here. (`LIGHTKINDS-1033.md`)]*
 
 Instrument: `lemmas/particle_part.py` (Q0-Q11, selftest 14/14, mutants 5/5), table `lemmas/data/particle_part.json`.
 Nothing in the record is changed. One step is open, and it is marked.

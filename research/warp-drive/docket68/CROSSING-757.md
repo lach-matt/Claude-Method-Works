@@ -1,4 +1,9 @@
 # A crossing of thick walls, checked (item 757, on 753 and 754)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means a ray or a cone at light's pace or light's
+strength, 1/137 with us. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

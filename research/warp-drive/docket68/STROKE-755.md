@@ -1,4 +1,10 @@
 # What takes the whole README across, and what lets it out at position n (item 755)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light stirred up inside the hole
+(room that changes fast shakes it out of light's unrest; never seen for room). Elsewhere the word means small weight,
+light's pace or a ray or a cone at light's pace. The README is taken for light; hill, bill and mirror hang on it. Here
+the README itself goes in and across as light, as was thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 755: "Yes, look for what takes the whole README across"; "lets pursue gravity as the shape of space, and the light
 cone only applies relatively to the README only and not the mouths or corridor"; "what if those numbers represent the

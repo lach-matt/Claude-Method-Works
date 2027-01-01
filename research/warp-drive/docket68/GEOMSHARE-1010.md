@@ -1,4 +1,10 @@
 # One geometry from unlike amounts: how wide such families are, and how many bits such a relation holds (item 1010)
+
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way). Elsewhere the word means small weight, light's pace or light's strength, 1/137 with us. One table lets «the
+README's light» carry its bits; any carrier would do. «light» in its relations is light's strength, 1/137, as it holds
+atoms together. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* Second reader: `CHECK-GEOMSHARE-1010.md`; its corrections are worked in. `lemmas/geomshare_1010.py` (own
 code, g01 to g21; 21 broken copies caught), `lemmas/GeomShare1010.lean` (core, 16 theorems; 10 false copies refused;
 **[L]**), `GEOMSHARE-1010.tsv`. READ: opened by me; *record*: this tree; *recalled*: from memory. No ruling is a ground

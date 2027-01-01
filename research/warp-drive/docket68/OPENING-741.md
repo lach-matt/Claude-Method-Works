@@ -1,4 +1,9 @@
 # The opening in time: the sharing first, then the corridor at full size (item 741)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named). Elsewhere the word means light's pace or a ray or a cone at
+light's pace. The README is taken for light; what an opening needs stands without it. (`LIGHTKINDS-1033.md`; the README
+as charge: `CHARGEREADME-1033.md`)]*
 
 M, 741: "Yes, add Wall's rule to QB and work the opening in time." By that yes the sharing builds first, and the corridor
 opens at its full size once the sharing is full.

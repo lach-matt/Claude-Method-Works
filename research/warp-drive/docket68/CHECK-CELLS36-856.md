@@ -1,4 +1,9 @@
 # Second reader of CELLS36-856.md (item 856, brief E)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means small weight. «Old light» is the oldest light in our sky, by which dark matter is weighed.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[2026-12-28.]* Script: `lemmas/check_cells36_856.py` (k1 to k20, own code, 14 broken copies, all caught, 3 s). The

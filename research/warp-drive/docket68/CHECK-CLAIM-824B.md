@@ -1,4 +1,10 @@
 # CHECK-CLAIM-824 B: form 3, charge, the electron, the test
+
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way); a magnetic pole's lines (no light on its way; the pole makes them, and nobody has seen one). Elsewhere the word
+means small weight. The page is about charges and the lines that stay with them, not light on its way.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A second reader, 2026-12-28. `lemmas/check_claim_824b.py`: own code, 16 checks (Q1 to Q16), 16 wrong versions, all
 caught, 1 s. The page's own script runs as it says, 26 of 26. No search.]* Pairs: smallest, largest ℓ. Labels as in the
 record.

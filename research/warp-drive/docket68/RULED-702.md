@@ -1,4 +1,10 @@
 # Which rows stand on a ruling that isn't proved (item 702, brief 2)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); the bulk's magnetic filling, loose magnetic charge that keeps light
+on our plane (a premise; no light on its way; nothing known makes it). Elsewhere the word means a ray or a cone at
+light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
 bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
 changes, it means all motion at once, with no before and after. Where it says rest state, or quiet of the bulk, it

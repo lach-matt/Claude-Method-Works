@@ -1,4 +1,9 @@
 # Which laws did we choose? Part E: universes, matter and links (items 858 to 905; 962, 963)
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it). Elsewhere the word means small weight.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29.]* Second reader: `LAWS-962.md`, one folder up; where the two differ that one holds, and
 its word list is the final one. Table: `LAWS-962-E.tsv`, 81 laws (E01 to E81), worst first. Read: of 105 pages the
 answer, what goes against it, and the law lines; proofs only where a row hung on them; and what both maps and

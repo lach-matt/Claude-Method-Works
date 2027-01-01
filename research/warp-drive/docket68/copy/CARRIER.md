@@ -1,4 +1,9 @@
 # A carrier through the bulk (M-RULINGS item 88, link 2; deduced, computed and READ; verified twice; SEATED, ledger section 8n, M-D68-89; re-read under item 90 after seating and verified, 8n stands as seated until M rules; 2026-10-06)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. By M's item 90 the carrier
+isn't light; what it is stays open there. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

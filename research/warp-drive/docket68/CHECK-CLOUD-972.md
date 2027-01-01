@@ -1,4 +1,9 @@
 # Second reading of the two pages on the bulk as a cloud (items 972 to 974)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means a way of speaking or a ray or a cone at light's pace. «Light sees the ways
+flat» speaks of rays; «lines of light» are light's field lines. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* `CLOUD-972.md` is W, `NUCLEUS-973.md` is V. `lemmas/check_cloud_972.py` (k01 to k16, own code; 16 broken
 copies caught); `lemmas/CheckCloud972.lean` (11 theorems, 6 false copies refused); `CHECK-CLOUD-972.tsv`. Their
 programs, broken copies, words and Lean files all run clean. READ: opened by me. **[bulk]**: L088's first half, our

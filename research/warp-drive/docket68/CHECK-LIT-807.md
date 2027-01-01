@@ -1,4 +1,9 @@
 # CHECK-LIT-807: second reader of `LIT-807.md` (items 807 to 813)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); anything that moves as light does, of whatever kind (so no maker has to be named).
+Elsewhere the word means small weight, light's pace or light's strength, 1/137 with us. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_lit_807.py` (k1 to k15, 15 mutants, all caught, 6 s each; own code). Sixteen

@@ -1,4 +1,8 @@
 # The sign that turns from our plane to position n's, and the exact centre of a magnet (items 788, 790, 792)
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it); magnetic lines through the
+hole, tube or street (no light on its way; what puts and keeps them there isn't known). Elsewhere the word means small
+weight or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
 
 *[A helper's page, 2026-12-27. Second reader: `CHECK-BRIDGE-790.md`; its corrections are marked C8.]* Script:
 `lemmas/turn_788.py` (13 checks, 13 mutants, all caught, 4 s; own code). Pairs: smallest and largest ℓ. One search, one

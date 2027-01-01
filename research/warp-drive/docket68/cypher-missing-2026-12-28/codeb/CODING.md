@@ -1,4 +1,9 @@
 # Two codings of the fact sheet
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); the oldest light in our sky (heat of the hot start).
+(`LIGHTKINDS-1033.md`)]*
+
 **The road taken:** first where a thing is and what can pass between there and here, then what it carries.
 **States.** *Occupied* is used only where the sheet's bounds column says "measured": entries 1, 2, 3. *Possible* is
 allowed but not seen, or seen with its counts unknown. For entries 4 and 7 the carrier exists, so one of their cells

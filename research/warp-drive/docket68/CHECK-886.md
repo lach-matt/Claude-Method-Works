@@ -1,4 +1,9 @@
 # CHECK-886: second reader of `STARS-886.md` and `WRAPPED-886.md` (black hole stars)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); light on its way (made by charges that are pushed or step down, by
+opposites that end each other, and by heat). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who wrote neither page, 2026-12-28.]* Script: `lemmas/check_886.py` (k1 to k11, 11 broken copies, all caught;
 own code, but I had read theirs before writing it). Theirs run: 17 of 17, 20 of 20. Eleven papers opened, in passages.
 441, 459, 746 hold. *Closed here: partners and shares told apart, coupled sides, reading at n, quiet light.* Pairs:

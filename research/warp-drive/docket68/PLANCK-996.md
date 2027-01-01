@@ -1,4 +1,10 @@
 # The Planck length and the Planck time, derived anew for the bulk as it is now (item 996)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); gravity's waves (made by masses that are pushed; no light); light on its way (made by charges that
+are pushed or step down, by opposites that end each other, and by heat); another universe's own light, or the pace it
+has there (made by its own charges, if it has any). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[2027-01-01.]* Second reader: `CHECK-996.md`; it holds where they differ. `lemmas/planck_996.py` (own code, p01 to p18;
 18 broken copies caught), `lemmas/Planck996.lean` (core, 12 theorems; 12 false copies refused), `PLANCK-996.tsv`. READ:
 opened by me, page of the pdf; *record*: this tree. 441, 746, 908, 971, 982, 992 hold; each sum takes one arrangement,

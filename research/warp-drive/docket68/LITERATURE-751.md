@@ -1,4 +1,11 @@
 # What climbs the hill, and what runs like light: what is in print (item 751)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); the README as charge along the lines (no light; what sends it isn't
+known); gravity's waves in the bulk (made by pushed masses and by the hole's edge; not seen; no light). Elsewhere the
+word means small weight or light's pace. README thought of as light with a hill; as charge along lines it meets none.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 It reads. It decides nothing. **Marks.** READ (how much is in the table at the end; "abstract" means only that).
 *Recalled*: from memory, nothing rests on it. **By us**: deduced (tags H1 to Q1: `lemmas/lit_751.py`, 18 checks, 19
 mutants, all caught, 21 s). **[rec]**: in the record already. *Hill* = what turns slow waves back outside a mouth.
@@ -14,10 +21,11 @@ units.
   neutrinos are held in** (READ). *So nothing we know comes out into position n's sky both charged and without rest mass
   (by us).* What gets out is electrons, and 386, 491 and 680 don't allow those.
 - **0.3. "No hill" on the lines is the first answer, not the last.** Print puts back: (a) a small rest mass from the
-  field itself, which the 2020 paper now says it "neglected"; (b) a small hill, e²/(4π²r²), once the field may shake; (c)
-  a real hill for the one wave that carries net charge; (d) at one kind of cold hole a reflection that goes "from zero to
-  one" (1992); (e) at very low heat the hole as a mirror for energy (Nov 2026). For our colours (a) and (b) are tiny (by
-  us). (c) means that what goes out must be neutral as a whole.
+  field itself, which the 2020 paper now says it "neglected"; (b) a small hill, e²/(4π²r²), once the field may shake;
+  (c) a real hill for the one wave that carries net charge; (d) at one kind of cold hole a reflection that goes "from
+  zero to one" (1992); (e) at very low heat the hole as a mirror for energy (Nov 2026). For our colours (a) and (b) are
+  tiny (by us). (c) means that what goes out must be neutral as a whole, at every moment, in charge and by our estimate
+  in colour and weak charge too (1033).
 - **0.4. No steady colour gets into a hole whole.** "the scattering of monochromatic waves off BHs never gives rise to
   total absorption" (2025). Waves shaped to match exist, but only while they *grow* e-fold. For light on our plane we
   found none (W4, by us).

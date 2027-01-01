@@ -1,4 +1,9 @@
 # The tube as a field of gravity and magnetism that bridges the gap in values between two planes (items 790, 791)
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); the electric pull (made by charge that is there; no light on its
+way). Elsewhere the word means small weight, light's pace or light's strength, 1/137 with us. The README is taken for
+light in what gets over; the answer on values stands without it. «Strength of light» here is how hard charges pull; who
+puts the lines through the tube isn't told. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page, 2026-12-27. Second reader: `CHECK-BRIDGE-790.md`; its corrections are worked in and marked C8.]*
 Script: `lemmas/bridge_790.py` (15 checks, 15 mutants, all caught, 13 s and 10 s; own code). Labels as in the record.

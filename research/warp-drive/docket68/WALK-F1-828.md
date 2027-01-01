@@ -1,4 +1,12 @@
 # WALK-F1-828: the trip walked forward from position 1, in one shape: the tube round the hole (item 828)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); magnetic lines through the hole,
+tube or street (no light on its way; what puts and keeps them there isn't known); the README as charge along the lines
+(no light; what sends it isn't known). Elsewhere the word means small weight or light's pace. Crossing worked with
+light; that anything crosses as well isn't shown by it. The crossing was worked with light, the write with charge.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28.]* *[Seated 2026-12-28. Second reader: `CHECK-WALKS-828.md`. M answered the root question
 while these were read: the hole is the README itself (830 to 832), as 312 already had it.]* Script
 `lemmas/walk_f1_828.py` (J1 to J9, 9 wrong versions, all caught; J2 to J6 run functions of `lemmas/check_turn_823.py`).

@@ -1,4 +1,9 @@
 # The second reader on how ℓ slides within our universe, and what is measured of it (items 934 and 937)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means small weight or light's pace. «light alone» is the oldest light; «the light field» is a field of small
+weight. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* `lemmas/check_slide_934.py` (own code, own patch of a public sky code, item 927's second
 likelihood; c01 to c20, 20 broken copies caught, 10 s), `lemmas/data/check_slide_934.npz`, `lemmas/CheckSlide934.lean`
 (Lean 4.33 core; 8 broken copies refused), `CHECK-SLIDE-934.tsv`. Theirs run: 25 of 25 and 24 of 24, all broken copies

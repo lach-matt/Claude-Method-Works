@@ -1,4 +1,13 @@
 # What an own light speed changes for the README's way over, for the ten places, for the rows (items 807 to 812)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); the README, or what its energy comes out as, taken for light (our choice, no find;
+each quantum has known makers, what would send them all isn't known); anything that moves as light does, of whatever
+kind (so no maker has to be named); magnetic lines through the hole, tube or street (no light on its way; what puts and
+keeps them there isn't known). Elsewhere the word means small weight, light's pace or light's strength, 1/137 with us.
+The README is taken for light by its colour; «nothing turned back» holds at light's pace. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-27. Second reader: `CHECK-PASS-807.md`; its corrections are worked in and marked D. Written
 on the square law; for item 814, light as the length, see its section 3 and `BEAT-814.md`.]* Script: `pass_807.py` (L1
 to L22, 22 mutants, all caught; own code). Table: `PASS-807.tsv` (99 rows, 22 rulings, 64 places on pages; proposals).

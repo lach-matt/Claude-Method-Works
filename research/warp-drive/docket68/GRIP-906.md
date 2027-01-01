@@ -1,4 +1,9 @@
 # An anchor that can move, a surface at 0.168 pm, and eight directions against five (issue #7, entry 8167108305)
+
+*[Item 1033, which light is meant here. Its sums use: X-rays led along a gap between two walls of charge, 5.11 keV a
+quantum (quick electrons that are bent or stopped could make them; the page doesn't say who does). Elsewhere the word
+means small weight or light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28; one hand. Sent to the thread's other side to read (entry 8167725127).]* Script:
 `lemmas/grip_906.py` (A1 to B4, 11 checks; 7 wrong versions, all caught; own code, 11 s and 7 s). It goes on from
 `GRIP-869.md`. One paper opened (READ, section 2). **Words.** *L* = 3.977e-10 m, rates in c/L, light at 10.3 (5.11 keV),

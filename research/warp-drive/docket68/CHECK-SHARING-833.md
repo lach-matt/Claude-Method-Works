@@ -1,4 +1,10 @@
 # CHECK-SHARING-833: second reader of `SHARING-833.md` (the sharing's energy), and of the board's sum of 836
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); the hole's glow (made at the hole's edge by known law, never seen for a
+hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means a ray or a cone at light's pace.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_sharing_833.py` (c1 to c13, 13 broken copies,
 all caught, 15 s in all; own code). Theirs runs, 10 of 10. The cited pages of P1 to P6 opened. 441 and 746 hold. Labels
 as there; pairs: smallest; largest ℓ. *Closed here: how shares are found or read, coupled sides, quiet light.*

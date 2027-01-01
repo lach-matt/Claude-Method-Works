@@ -1,4 +1,7 @@
 # Does the shape of 638 need tension along the hidden directions? (item 759)
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means light's pace. Only as a measure: how a body
+bends light that passes. (`LIGHTKINDS-1033.md`)]*
 
 M passed on a condition that the collaboration had found, and asked nothing with it. A helper worked it again from first
 principles. A dated check, not a ruling.

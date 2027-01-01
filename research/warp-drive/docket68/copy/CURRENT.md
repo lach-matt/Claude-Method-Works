@@ -1,4 +1,6 @@
 # The README corridor from a current state (M-RULINGS items 125–133; deduced and computed; verified once; SEATED (ledger.py section 8p); 2026-10-06)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means a ray or a cone at
+light's pace. A ray's bend beside the hole. (`LIGHTKINDS-1033.md`)]*
 
 *Seated in ledger.py section 8p on M's order (item 134: "Seat them"); until then headed "… not seated …".*
 

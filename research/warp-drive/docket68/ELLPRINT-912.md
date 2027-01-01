@@ -1,4 +1,8 @@
 # What print has on a bulk's bend length and the quantum question (item 912, ellprint)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. «light»
+here means of small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-ELL-912.md`; its corrections are worked in and marked Q2.]* Script:
 `lemmas/ellprint_912.py` (p01 to p14, own code; 14 broken copies, all caught). Table with authors: `ELLPRINT-912.tsv`
 (55 works, 47 opened). 14 searches. **READ**: opened by me, in passages, at the place named; *(x)*: abstract only. 441,

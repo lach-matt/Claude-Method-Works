@@ -26,6 +26,7 @@ import sys
 from fractions import Fraction as F
 
 import numpy as np
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -488,8 +489,8 @@ def c12():
 # ------------------------------------------------------------------------------------------------- c13 page and table
 def c13():
     try:
-        page = open(os.path.join(HERE, "..", "LAW-879.md"), encoding="utf-8").read().rstrip("\n").split("\n")
-        tab = open(os.path.join(HERE, "..", "LAW-879.tsv"), encoding="utf-8").read().rstrip("\n").split("\n")
+        page = unlit(open(os.path.join(HERE, "..", "LAW-879.md"), encoding="utf-8").read()).rstrip("\n").split("\n")
+        tab = unlit(open(os.path.join(HERE, "..", "LAW-879.tsv"), encoding="utf-8").read()).rstrip("\n").split("\n")
     except OSError as e:
         return False, str(e)
     long_ = [i + 1 for i, l in enumerate(page) if len(l) > 121 and not l.startswith("|") and "http" not in l]

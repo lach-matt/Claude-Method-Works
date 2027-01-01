@@ -1,4 +1,7 @@
 # What another offset would tell us (item 642)
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it). Elsewhere the word means small
+weight. (`LIGHTKINDS-1033.md`)]*
 
 M, 642: "The offset's size is still not derived - because we have no other offset to compare to?"
 

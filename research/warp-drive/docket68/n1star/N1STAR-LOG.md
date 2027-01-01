@@ -1,4 +1,7 @@
 # N1* session log
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace or a ray or
+a cone at light's pace. «trapped light» and «photon sphere» are rays that circle the hole; the waves there are
+gravity's. (`LIGHTKINDS-1033.md`)]*
 
 The session commissioned at item 522 to finish N1* and the five-dimensional counterpart of Huneau and Luk's theorem
 (THM-HF5 on D_T), then write a formal response paper. Instructions:

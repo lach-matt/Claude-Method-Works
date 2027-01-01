@@ -1,4 +1,10 @@
 # Second reader of CAUCHY-982: the edge of telling, the sixteen doors, the tie (item 982)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there
+isn't known). The lines on the hole are an «if» here; the light is whatever leaves or reaches the sheet.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_cauchy_982.py` (k01 to k06 back to the files, s01 to s12 own sums; 18 broken copies
 caught), `lemmas/CheckCauchy982.lean` (core, 8 theorems, 7 false copies refused; **[L]**), `CHECK-CAUCHY-982.tsv`. READ:
 opened by me, page of the pdf. 441, 459, 471, 484, 746, 982 hold: no sum goes past such an edge, none says no by one.

@@ -1,4 +1,9 @@
 # How the one surface would be told from what is known (item 741)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means light's pace. README's light can wreck
+its way out: hangs on light; charge meets no hill. The signs hold for any light sent past; before 1024: the README goes
+in as light. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Script: `lemmas/signs_741.py` (14 checks, 14 mutants, all caught; 23 s and 16 s). Labels: exact, computed, estimate,
 READ, recalled, assumed, deduced. Four papers were read at source, on the pages named, for section 6 only.

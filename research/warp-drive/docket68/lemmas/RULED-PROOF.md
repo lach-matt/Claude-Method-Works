@@ -1,4 +1,9 @@
 # The complete proofs of rows B7, I1 and B8 (item 705)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means a ray or a cone at light's pace. B7 is told by rays: no light need run on
+them. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
 bulk, it means one arrangement held fixed for the sum. Where it says rest state, or quiet of the bulk, it means the
 lowest state: the least motion, and never none.]*

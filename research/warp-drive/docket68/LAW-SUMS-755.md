@@ -1,4 +1,9 @@
 # Gravity as the shape of space, and the light cone for the README only (item 755, second paragraph)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); gravity's waves in the bulk (made by pushed masses and by the hole's edge; not seen; no light).
+Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace. «the README's light»: cone and
+64 clocks hold for anything that moves as light does. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 755: "lets pursue gravity as the shape of space, and the light cone only applies relatively to the README only and
 not the mouths or corridor." Script: `lemmas/law_sums_755.py` (24 checks, 24 mutants, all caught; 3 s). Own sums, no

@@ -1,4 +1,10 @@
 # What is on the table (item 746)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means small weight, a way of speaking or light's
+pace. The README is taken for light; the hill hangs on that: charge on lines has none. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 746: "the five readings and the cold bounce are still on the table. We're so close to defining what our corridor is
 and I don't want to rule anything out yet."

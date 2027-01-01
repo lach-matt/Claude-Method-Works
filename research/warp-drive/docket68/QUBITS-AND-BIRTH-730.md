@@ -1,4 +1,12 @@
 # Item 730: how two qubits came to share, and two universes born inside one hole
+
+*[Item 1033, which light is meant here. Its sums use: light in the colour of one step (a charge that steps down in an
+atom, a molecule or a core, or a spin that flips); anything that moves as light does, of whatever kind (so no maker has
+to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has known
+makers, what would send them all isn't known). README written by light; the birth's sharing stands without it. Before
+1024: the README goes in as light; between the universes: any flash at light's pace. (`LIGHTKINDS-1033.md`; the README
+as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
 it means the lowest state: the least motion, and never none.]*
 

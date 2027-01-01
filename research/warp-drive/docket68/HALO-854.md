@@ -1,4 +1,10 @@
 # Is a halo of dark matter the event horizon of a white hole? (item 854)
+
+*[Item 1033, which light is meant here. Its sums use: starlight (hot charges in a star's skin); the oldest light in our
+sky (heat of the hot start); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts
+in 100 of it are light). Elsewhere the word means small weight or light's pace. «warm light» in its sums is any warm
+stuff that moves as light does. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-HALO-854.md`; its corrections are worked in and marked A2.]*

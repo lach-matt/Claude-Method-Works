@@ -1,4 +1,10 @@
 # Can a mouth be born with magnetism? And a magnetic field for the bulk (item 675)
+*[Item 1033, which light is meant here. Its sums use: the bulk's magnetic filling, loose magnetic charge that keeps
+light on our plane (a premise; no light on its way; nothing known makes it); magnetic lines through the hole, tube or
+street (no light on its way; what puts and keeps them there isn't known); light on its way (made by charges that are
+pushed or step down, by opposites that end each other, and by heat); heavier copies of our light (not seen; very hard
+knocks would make them, if light has room in a hidden way). Elsewhere the word means small weight or light's strength,
+1/137 with us. That the bulk is full of magnetic charge is a premise, as the page says. (`LIGHTKINDS-1033.md`)]*
 
 M, 675: "Yes, work out whether a mouth could be born with magnetism,  and if it is i would suggest we look for a
 primordial magnetic field as well for the bulk"

@@ -1,4 +1,9 @@
 # The second reader on OPEN-WAY-784 and OPEN-BODY-784 (item 784)
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the README as charge along the
+lines (no light; what sends it isn't known). Elsewhere the word means light's pace. Says README isn't light (770); the
+sums of aim and jostle still need light. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[The second reader's page, 2026-12-27; M's 785 to 792 are worked in.]* Script: `lemmas/check_open2_784.py` (C1 to C8, 8
 mutants, all caught, 35 s each; own code). Labels as in the record; pairs: smallest and largest ℓ. *Tube*: the neck.

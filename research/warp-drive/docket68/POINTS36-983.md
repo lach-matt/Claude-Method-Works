@@ -1,4 +1,9 @@
 # The 36 of a universe that is a point on gravity's wave, and the ways between two points (item 983)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight, light's pace or light's strength, 1/137 with us.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29.]* Second-read: `CHECK-AXES36-983.md`; its corrections are worked in.
 `lemmas/points36_983.py` (n01 to n20, own code; 20 broken copies caught); `lemmas/Points36.lean` (core, 15 theorems,
 **[L]**; 10 broken copies refused); `POINTS36-983.tsv`; `lemmas/points36_983.json`, for a drawing. 441, 746, 865, 908,

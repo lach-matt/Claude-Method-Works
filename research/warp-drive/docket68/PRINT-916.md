@@ -1,4 +1,8 @@
 # What is in print: Einstein's law with the Planck length, a shortest length, sharing, and rest (item 916, print)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-HISLAW-916.md`; its corrections are worked in and marked Q2.]*
 `lemmas/print_916.py` (p1 to p11, own code; 11 broken copies, all caught; under 1 s). Works and places: `PRINT-916.tsv`.
 **READ**: opened by me, in passages, at the place named; *(x)*: abstract only; *extract*: a search's own; else recalled.

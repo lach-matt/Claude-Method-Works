@@ -1,4 +1,8 @@
 # What one arrangement of many looks like from inside, and whether that reads as a weaker sky (item 920, sums)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-SEEMS-920.md`; its corrections are worked in and marked Q2. Print:
 the sister page, `SEEMSPRINT-920.md`.]* Script: `lemmas/seems_920.py` (s01 to s18, own code, 18 broken copies caught, 6
 s). `lemmas/Seems920.lean` (Lean core, 6 broken copies refused). Forecasts, saved before any run: `PRE-920.txt`. Table:

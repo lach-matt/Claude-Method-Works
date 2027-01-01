@@ -1,4 +1,10 @@
 # Everything in print about the heavy half (item 879)
+
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way); a field that would take hold of neutrons too, «the count's light» (a candidate nobody has seen; every neutron
+would make it). Elsewhere the word means small weight or light's strength, 1/137 with us. «a second light», «a strict
+light»: fields that count kinds, in print only; none is seen. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-879.md`; its corrections are worked in and marked Q2.]* Script:
 `lemmas/particle_879.py` (9 checks, 10 broken copies, all caught). Table: `PARTICLE-879.tsv` (49 rows). Tested:
 `HALF-876.md`, as corrected by `CHECK-HALF-876.md`. READ: opened by me, whole or in passages. Extract: a search's

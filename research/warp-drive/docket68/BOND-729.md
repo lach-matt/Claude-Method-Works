@@ -1,4 +1,8 @@
 # How the bulk's gravity entangles two gravities (item 729)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means a ray or a cone at
+light's pace. «Dark radiation» here is heat in the bulk, and no light. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
 it means the lowest state: the least motion, and never none.]*
 

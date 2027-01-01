@@ -1,4 +1,10 @@
 # The places that the README's hole lies on together: do they fix a place, or witness it? (item 949)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means small weight or light's pace. «n has light»
+is the README come out as light; the answer doesn't need it. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-WITNESS-949.md`; its corrections are worked in and marked Q2.]*
 `lemmas/witness_949.py` (a01 to a17, own code; 17 broken copies caught); `lemmas/Witness949.lean` (core; 11 refused);
 `WITNESS-949.tsv`. 441, 459, 746, 908 hold; one arrangement, held fixed for each sum. READ: by me. Pairs: ℓ = 0.667 nm,

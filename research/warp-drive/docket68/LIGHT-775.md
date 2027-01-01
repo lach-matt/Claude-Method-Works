@@ -1,4 +1,9 @@
 # Light never crossed (item 775, the first part)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light on its way (made by charges that are pushed or step down, by opposites that end each other, and
+by heat). Elsewhere the word means light's pace or a ray or a cone at light's pace. README's light; the page itself
+says to read it as «what behaves as light would». (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 775, on the board's own words about the "lack of a place" (774): "Then no matter is needed at all. But the law no
 longer says how light gets across, so that has to be put in by hand. - light never crossed. An light observed to have

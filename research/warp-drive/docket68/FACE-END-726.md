@@ -1,4 +1,9 @@
 # Position n's face around and after its 66 clocks (item 726)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named). Elsewhere the word means a ray or a cone at light's pace. README
+taken for a thin stream of light; the times hold for anything as quick. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 Script: `lemmas/face_end.py` (15 checks, 3 mutants caught, about 8 s). Units: one clock is r_h/c. Energies are
 in units of the hole's energy E. No row is changed here.

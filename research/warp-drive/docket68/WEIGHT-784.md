@@ -1,4 +1,9 @@
 # What the weight is, and what holds it round the throat (item 784, with 785 to 792)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means small weight. Light here stands for loose
+energy that streams by; any colour. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-27. Second reader: `CHECK-WEIGHT-784.md`; its corrections are worked in and marked C6.]*
 Script: `lemmas/weight_784.py` (15 checks W1 to W15, 15 mutants, all caught, 28 s and 7 s; own code). Table:
 `WEIGHT-784.tsv`, one row a candidate. Labels as in the record; pairs: smallest and largest ℓ. Nothing is ruled out

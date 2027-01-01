@@ -1,4 +1,9 @@
 # Second reading of AXES36-983 and POINTS36-983 (item 983)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). «Light» is a ray that reads the bulk's shape; the measured lines are hydrogen's.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* I wrote neither. `lemmas/check_axes36_983.py` (k01 to k26, own code; 26 broken copies caught);
 `lemmas/CheckAxes36.lean` (core, 11 theorems, **[L]**; 8 false copies refused); `CHECK-AXES36-983.tsv`. Theirs run
 clean: 27 and 20 checks, broken copies, Lean. I read both pages before my own sums; the sums go other ways than theirs.

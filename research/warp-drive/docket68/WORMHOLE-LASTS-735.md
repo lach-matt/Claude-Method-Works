@@ -1,4 +1,10 @@
 # How long the wormhole lasts, and the bounce as a hand-over (item 735)
+*[Item 1033, which light is meant here. Its sums use: light stirred up inside the hole (room that changes fast shakes
+it out of light's unrest; never seen for room); the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means small
+weight, light's pace or a ray or a cone at light's pace. The README is taken for light that upsets the throat; what the
+turn stirs up stands without. The light it speaks of first is made by the narrow turn itself; «the far mouth's glow» is
+its pull, no light. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 735: "Yes, add those corrections and start on the hand-over, but pertaining to the white hole please consider how
 wormhole lasts considering that in our model the white hole is just a mouth of a wormhole".

@@ -1,4 +1,8 @@
 # Second reading of GEOMSHARE-1010 (what is shared is the geometry)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's strength, 1/137
+with us. «Light» is light's strength on this page. (`LIGHTKINDS-1033.md`)]*
+
 *[2027-01-01.]* `lemmas/check_geomshare_1010.py` (own code, k01 to k15; 15 broken copies caught),
 `lemmas/CheckGeomShare1010.lean` (core, 8 theorems; 6 false copies refused; **[L]**). My sums came first. The page's own
 program passes, 21 of 21, and its Lean. READ: opened by me; *record*: docket68. Pairs: ℓ = 0.667 nm; 10.607 µm. No

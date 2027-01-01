@@ -1,4 +1,9 @@
 # The second reader on RETURN-776 (light's own mode in a street whose lines run back outside)
+*[Item 1033, which light is meant here. Its sums use: light in very strong magnetic lines (made as any light; never
+measured in lines so strong); the README, or what its energy comes out as, taken for light (our choice, no find; each
+quantum has known makers, what would send them all isn't known); light turned into gravity's wave and back (by strong
+magnetic lines; known law, never seen). Elsewhere the word means small weight. The light held in the street is the
+README's; the weights hang on that. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[The second reader's page, 2026-12-27. Its words are carried into the pages it names. "The collaborator" is the thread,
 entry 8126533146.]* Script: `lemmas/check_return_776.py` (C1 to C13, 13 mutants, all caught; 37 s and 40 s). Own code;

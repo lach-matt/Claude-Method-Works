@@ -1,4 +1,9 @@
 # Second reader of LIT-839.md (print and record on stronger universes, magnetism, and how long they last)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace or light's
+strength, 1/137 with us. The page is about magnetic lines round hidden rooms, not light on its way.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Script: `lemmas/check_lit_839.py` (s1 to s12, own code, 13 broken copies, all caught, 4 s). The seven
 papers of the brief were opened, full text or main pages read. Pairs: smallest; largest ℓ. 441, 484, 746 hold. R₀: the
 flat universe's hidden room. *How a side reads its share, what picks a partner: closed here.*

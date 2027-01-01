@@ -1,4 +1,9 @@
 # Both walls let go: the cubic sign, two ways; and what a stretch does to the anchor's sound (8174411802, 8174716199)
+
+*[Item 1033, which light is meant here. Its sums use: X-rays led along a gap between two walls of charge, 5.11 keV a
+quantum (quick electrons that are bent or stopped could make them; the page doesn't say who does).
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29; one hand. No second reader yet.]* Script: `lemmas/grip_946.py` (13 checks, 19 wrong
 versions, all caught; 30 s, 10 s). Guide, vacuum and anchor are `grip_916.py`'s, `grip_906.py`'s, `grip_910.py`'s; all
 else is new. Their paper isn't here: I checked the entries. **Words.** *L* = 3.977e-10 m, rates in c/L, lines in Bc/μ0,

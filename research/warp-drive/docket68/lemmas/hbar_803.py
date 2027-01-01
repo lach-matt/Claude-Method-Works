@@ -22,6 +22,7 @@ import numpy as np
 import sympy as sp
 from fractions import Fraction as F
 from scipy.integrate import quad
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # docket68, where the pages are
 PI, HB, C, G, QE = math.pi, 1.054571817e-34, 299792458.0, 6.6743e-11, 1.602176634e-19
@@ -378,7 +379,7 @@ def h17():
     path = os.path.join(HERE, "HBAR-803.md")
     if not os.path.exists(path):
         return False, "page missing"
-    text = open(path, encoding="utf-8").read().rstrip("\n").split("\n")
+    text = unlit(open(path, encoding="utf-8").read()).rstrip("\n").split("\n")
     wide = [i + 1 for i, x in enumerate(text) if x[:1] != "|" and len(x) > (120 if not mu("H17") else 60)]
     at = [i for i, x in enumerate(text) if x.startswith("**For M, in plain words.")]
     ok = len(text) <= 126 and not wide and len(at) == 1 and len(text) - at[0] <= 10

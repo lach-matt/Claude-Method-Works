@@ -1,4 +1,11 @@
 # Matter, counts and nuclei: 26 laws, looked for outside and derived inside (item 968, list K)
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it); another universe's own light, or the pace it has there
+(made by its own charges, if it has any). Elsewhere the word means small weight, a ray or a cone at light's pace or
+light's strength, 1/137 with us. «lights» here are electrons and neutrinos; «a light» is any far-reaching field with a
+charge of its own. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29; second-read: `CHECK-968-FK.md`; its corrections are worked in, and its words stand in the table as *(Q2)*;
 the last word on each law is in `LAWS-968.tsv`.]* `lemmas/find_968_k.py` (c01 to c22, own code, 22 broken copies
 caught), `lemmas/Find968K.lean` (11 theorems, 6 broken ones refused), `FIND-968-K.tsv`. 441, 459, 746 hold. READ: opened

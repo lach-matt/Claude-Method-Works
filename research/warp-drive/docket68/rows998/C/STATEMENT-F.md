@@ -1,4 +1,12 @@
 # The theorem's own statement, written anew (item 998, F, part C)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); free waves of every known kind (made by heat or at the
+hole's edge; light is 2 of their 106.75 ways); the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means small
+weight or a ray or a cone at light's pace. README comes out as light (TAKER); since 1024 no form is told; the rest
+stands. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01. A proposal, no second reader yet; the words wait for M.]* It takes the place of the quoted block and of the
 bullets (G) to (R) under "The theorem as it stands" in `WARPTHEOREM.md`. Each claim in it is a row's and no more.
 ## 1. The opening (item 999, word for word)

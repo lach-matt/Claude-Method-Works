@@ -1,4 +1,9 @@
 # The skeptic on item 750
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means light's pace or a ray or a cone at
+light's pace. The README is taken for light; what n's hill throws back hangs on it. (`LIGHTKINDS-1033.md`; the README
+as charge: `CHARGEREADME-1033.md`)]*
 
 *[The board: points 1 to 15 are carried into the two pages and into `lemmas/light_750.py` (L2, L4, L9, L10). Line
 references are to the pages as they were before.]*

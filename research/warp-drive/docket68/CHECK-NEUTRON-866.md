@@ -1,4 +1,9 @@
 # The second reader on NEUTRON-866 (why it is the neutron that asks; item 866, 1)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means small weight. «Our amount of light» is the count of heat's quanta for each nucleon.
+(`LIGHTKINDS-1033.md`)]*
+
 Script: `lemmas/check_neutron_866.py` (k1 to k13, 13 broken copies, all caught, 7 s; own code, own drop). N is the page.
 Labels as there; pairs: smallest; largest ℓ. 441, 746 hold. *Held*: how close to a plane the neutrino's partner stays.
 **Verdict.** *The main claim stands, atom by atom. But it isn't new in print, a hot start does more harm than N says, and

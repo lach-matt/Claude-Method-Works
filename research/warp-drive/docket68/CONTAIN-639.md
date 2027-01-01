@@ -1,4 +1,6 @@
 # The offset as a constant that holds each cell to four dimensions (item 639)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. «the light
+field» is a field of small weight. (`LIGHTKINDS-1033.md`)]*
 
 M, 639: "What if the offset is a property of the bulk, its own primordial constant in a hierarchy that acts as a
 constraint on every cell keeping each one, and in turn each own's spacetime, contained to their own 4D dimensions?"

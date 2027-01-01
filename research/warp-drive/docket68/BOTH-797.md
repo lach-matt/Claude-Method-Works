@@ -1,4 +1,10 @@
 # One object, black and white at once, whole only in the bulk (items 797 to 799)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); the oldest light in our sky (heat of the hot start). Elsewhere the
+word means light's pace. The README is taken for light in one sum of how long both last; the answer stands.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-27. Second reader: `CHECK-BOTH-797.md`; its corrections are worked in and marked C.]* Script:
 `lemmas/both_797.py` (B1 to B16, 16 mutants, all caught, 11 s; own code). Labels as in the record. Nothing is ruled out
 (746), no ruling is a proof (441). *Closed here: how shares are found or read, coupled sides, light that keeps a face

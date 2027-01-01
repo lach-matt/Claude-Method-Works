@@ -1,4 +1,11 @@
 # Second reader: the ten places side by side, and the ten sheets (items 800, 801, 803)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); the README, or what its energy comes out as, taken for light (our choice, no find;
+each quantum has known makers, what would send them all isn't known). Elsewhere the word means small weight, light's
+pace or light's strength, 1/137 with us. The README is taken for light; line counts and lengths stand, safe distances
+don't. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 Read: `COMPARE-800.md`, its table and script (run: all good), all sheets and pages, the checks of 795 and 802,
 `HBAR-803.md`. Script: `check_compare_800.py` (18 checks, 18 mutants, all caught, 7 s; own code). Two searches, extracts
 only. 746, 441 hold. *Reading, sorting, coupled sides: closed here.* **Verdict.** *Every number that I redid in the

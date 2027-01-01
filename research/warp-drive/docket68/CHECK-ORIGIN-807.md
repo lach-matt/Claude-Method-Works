@@ -1,4 +1,11 @@
 # CHECK-ORIGIN-807: second reader of `ORIGIN-807.md` and `origin_807.py` (items 807 to 814)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); gravity's waves (made by masses that are pushed; no light); light on its way (made by
+charges that are pushed or step down, by opposites that end each other, and by heat). Elsewhere the word means small
+weight, light's pace or light's strength, 1/137 with us. Mostly about how fast light runs there, not about what makes
+it. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_origin_807.py` (J1 to J17, 17 mutants, all caught, 3 s; own code, own roads).

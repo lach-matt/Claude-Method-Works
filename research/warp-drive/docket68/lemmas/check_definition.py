@@ -146,7 +146,10 @@ def k18():
             if t.count(flat(c[3].replace("⏎", "\n"))) != 1: bad.append((c[0], "new text"))
             continue
         t = txt.setdefault(c[1], open(REC + c[1], encoding="utf8").read()); old = c[2].replace("⏎", "\n") + ("~" if m("k18") else ""); new = c[3].replace("⏎", "\n")
-        if t.count(old) != 1: bad.append((c[0], t.count(old))); continue
+        if t.count(old) != 1:                                                        # lines may have been filled anew since (1036)
+            flat = lambda s: " ".join(s.replace("\n> ", "\n").split())
+            if flat(t).count(flat(old)) != 1: bad.append((c[0], t.count(old)))
+            continue
         t = txt[c[1]] = t.replace(old, new); i = t.find(new); a = t.rfind("\n", 0, i) + 1; e = t.find("\n", i + len(new))
         if c[1].endswith(".md"): bad += [(c[0], len(x)) for x in t[a:e].split("\n") if len(x) > 121 and not x.startswith("|")]
     return not bad and n >= 20, "%d texts, the old or, where carried, the new, each once, lines in bounds%s" % (n, "" if not bad else "; but " + str(bad))

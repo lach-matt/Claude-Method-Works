@@ -1,4 +1,8 @@
 # What a room holds it has to pay for: his law on "at rest" (items 921 and 922, law)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-REST-921.md`; its corrections are worked in and marked Q2.]*
 `lemmas/restlaw_921.py` (a1 to f7, own code; 28 checks, 28 broken copies, all caught; 3 s, 2 s).
 `lemmas/RestLaw921.lean` (Lean 4.33, core only; 15 broken copies refused). **READ by me, at the place named:**

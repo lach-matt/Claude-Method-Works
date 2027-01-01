@@ -1,4 +1,12 @@
 # Is the README's light itself what the matter at position n forms of, or by? (item 1009)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light on its way (made by
+charges that are pushed or step down, by opposites that end each other, and by heat); light in the colour of one step
+(a charge that steps down in an atom, a molecule or a core, or a spin that flips). Elsewhere the word means small
+weight or light's pace. 24; 0.95 GeV is a choice: «ours isn't» hangs on it, the books don't. That the README's energy
+comes out as light is a premise, ASLIGHT. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* Second reader: `CHECK-LIGHTMATTER-1009.md`; its corrections are worked in. `lemmas/lightmatter_1009.py`
 (own code; 20 broken copies caught), `lemmas/LightMatter1009.lean` (core, 9 theorems; 9 false copies refused; **[L]**),
 `LIGHTMATTER-1009.tsv`. READ: opened by me, page or else abstract; *record*: this tree; *recalled*: from memory. No

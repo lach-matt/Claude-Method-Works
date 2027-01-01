@@ -1,4 +1,9 @@
 # The second reader on Einstein's law with our identity in it (item 916: hislaw, once, self, print)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace or a ray or
+a cone at light's pace. «An end that light reaches» is an end that a ray reaches in finite time.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* `lemmas/check_hislaw_916.py` (own code, k01 to k20 before I opened theirs, k21 to k24, on
 a find of my own, after; 24 broken copies caught; 5 s; `--words` tries section 6). `lemmas/Check916.lean` (Lean 4.33,
 core only; 8 broken copies refused). Theirs run: 17, 19, 16, 11 checks, broken copies caught, their Lean passes. **READ

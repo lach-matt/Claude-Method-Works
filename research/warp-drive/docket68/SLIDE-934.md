@@ -1,4 +1,9 @@
 # How ℓ can slide within our own universe, and what slides with it (item 934, the law)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means small weight, light's pace or light's
+strength, 1/137 with us. Only as a measure: how the Sun bends light that passes it. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-SLIDE-934.md`; its corrections are worked in and marked Q2.]*
 `lemmas/slide_934.py` (s01 to s25; 25 broken copies, all caught). `lemmas/Slide934.lean` (Lean 4.33, core; 8 broken
 copies refused). `SLIDE-934.tsv`. 441, 459, 746, 908 hold. READ: opened by me. Pairs: ℓ = 0.667 nm, an example (898);

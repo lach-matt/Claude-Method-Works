@@ -1,4 +1,11 @@
 # Where ℓ comes from, and what sets it (item 890: ℓ back to its source)
+
+*[Item 1033, which light is meant here. Its sums use: a light of the bulk that isn't ours, M's primordial light (a
+hypothesis; as unrest it needs no maker, as something that travels none is known); heavier copies of our light (not
+seen; very hard knocks would make them, if light has room in a hidden way); light on its way (made by charges that are
+pushed or step down, by opposites that end each other, and by heat). Elsewhere the word means small weight.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-ELL-A-890.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/ell_source_890.py` (r1 to r16, 17 broken copies, all caught; own code). Table: `ELL-SOURCE-890.tsv` (30
 links of the chain, 31 roads). Outside, opened because the record names them: 1803.02871, 2604.26009. READ: opened, in

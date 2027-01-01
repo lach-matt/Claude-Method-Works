@@ -1,4 +1,9 @@
 # Second reader on "numbers" (910) and "one verdict" (911 to 913)
+
+*[Item 1033, which light is meant here. Its sums use: X-rays and gamma rays to look with (quick electrons that are
+stopped, cores that step down). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace.
+Leans on X-rays that were looked for and not seen. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* Read: `NUMBERS-910.md`, `SAME-911.md` with their scripts (21 of 21 and 25 of 25 there), `DATA-907.md`
 with `CHECK-DATA-907.md`, items 910 to 913; when my sums were done, `ELL-QUANTUM-912.md` and `ELLPRINT-912.md` too.
 Script: `lemmas/check_quantum_911.py` (c01 to c22, own code; 22 broken copies, all caught; 3 s). `lemmas/Check911.lean`

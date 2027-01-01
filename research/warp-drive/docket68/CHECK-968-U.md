@@ -1,4 +1,9 @@
 # Second reader U: universes, cells, chance and method; and one table of all 215 words (item 968)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight or a ray or
+a cone at light's pace. «the README's own light» at C06, C27; the result stands without it. The «light field» here is
+the field that weighs little. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-29; I wrote no page of 968.]* `lemmas/check_968_u.py` (k01 to k22, own code; 22 broken copies caught),
 `lemmas/Check968U.lean` (core, 9 theorems), `CHECK-968-U.tsv`, `LAWS-968.tsv` (then `WORDS-ALL-968.tsv`). My sums came
 first, then theirs: 24 of 24, 24 caught, their Lean file passes. 441, 459 and 746 hold. READ: opened by me, p. is the

@@ -1,4 +1,9 @@
 # Second reading of QUANTUM-976: is gravity quantum after all? (item 976)
+
+*[Item 1033, which light is meant here. Its sums use: X-rays and gamma rays to look with (quick electrons that are
+stopped, cores that step down). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace.
+Leans on X-rays that were looked for and not seen. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_quantum_976.py` (k01 to k20, own code, all but k20 before I read theirs; 20 broken copies
 caught); `lemmas/CheckQuantum976.lean` (9 theorems, 6 false copies refused); `CHECK-QUANTUM-976.tsv`. Theirs run clean:
 24, 24, 17, Lean. READ: opened by me, page of the pdf. *Plain, tremble, grain, held, loose, open* as there. *Purse*:

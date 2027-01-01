@@ -1,4 +1,9 @@
 # Second reader of BULK649-857 (our bulk if the field of 649 sets gravity's strength at every depth; item 857, 3)
+
+*[Item 1033, which light is meant here. Its sums use: the separate field of 649 (no light; its source was never told).
+Elsewhere the word means a ray or a cone at light's pace. The page is about the separate field of 649, which is no
+light. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_bulk649_857.py` (c1 to c15, own code, 15 broken
 copies, all caught, 8 s). Theirs: 17 of 17, 17 of 17. Pairs: smallest; largest. 441, 459, 484, 746 hold. READ: opened by
 me. **Words** as on the page. *Mirror law*: a law that gives every field a partner of the other kind, matter for force.

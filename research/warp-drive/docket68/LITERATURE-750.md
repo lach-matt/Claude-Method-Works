@@ -1,4 +1,10 @@
 # Where a pull along a corridor could come from, and what goes through: what is in print (item 750)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light with energy below nought (nothing known makes a stream of it; in a laboratory it is there for a
+moment and paid for at once). Elsewhere the word means light's pace. README's light in two asides; what print says
+stands without it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 It reads. It decides nothing. **Marks.** READ (how much is in the table at the end). *Recalled*: from memory, nothing
 rests on it. **By us**: deduced (S1 to S9: `lit_750.py`, 9 checks, 9 mutants, all caught). **[rec]**: in the record
 already. *Sharing* = entanglement, S its amount in nats (a bit is 0.69 of one). *4D, 5D* = time counted in. r = the

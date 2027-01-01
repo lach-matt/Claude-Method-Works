@@ -1,4 +1,9 @@
 # Second reader of the new map of the bulk (`bulkmap.html`, `BULKMAP-845.md`, `bulkmap_845.py`; items 845 to 856)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight, a way of
+speaking or light's strength, 1/137 with us. The «light field of 665» weighs little and is no light.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Script: `lemmas/check_bulkmap_845.py` (m1 to m16, own code, 17 broken copies, all caught, 2 s;
 `--browser`: 25 states of the controls, seed 845; `--words`: which old words still stand). Read as of 05:12 (md5
 0d8a61fe…). Pairs: smallest; largest ℓ. 441, 484, 746 hold. *html, md, py*: the three files. *t*: how alike a plane's

@@ -1,4 +1,10 @@
 # LINK-943: is the two skies' weight on each other part of the answer? (items 943, 945)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). README's light at n, the glow as «our light»; the mark by weight
+stands. «our light», 16 in 100, is the hole's glow of all kinds. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-WEIGH-943.md`; its corrections are worked in and marked Q2.]*
 `lemmas/link_943.py` (own code; l01 to l12, 12 broken copies caught); `lemmas/Link943.lean` (Lean 4 core; 9 refused);
 `LINK-943.tsv`. 441, 459, 746, 908 hold. READ: opened by me, in the record or in print. Pairs: ℓ = 0.667 nm, an example;

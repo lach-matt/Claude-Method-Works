@@ -1,4 +1,11 @@
 # The law across, held against data already taken (item 907, data)
+
+*[Item 1033, which light is meant here. Its sums use: gravity's waves (made by masses that are pushed; no light); the
+oldest light in our sky (heat of the hot start); light on its way (made by charges that are pushed or step down, by
+opposites that end each other, and by heat); X-rays and gamma rays to look with (quick electrons that are stopped,
+cores that step down). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace. «a light
+field» is a field of small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-DATA-907.md`; its corrections are worked in and marked Q2; Q3:
 `CHECK-QUANTUM-911.md`.]* Script: `lemmas/data_907.py` (d1 to d18, own code; 18 broken copies, all caught; 4 s, 2 s).
 Table: `DATA-907.tsv`, 30 rows, each with the place opened. 441, 746 hold; *how a side finds or reads its partner:

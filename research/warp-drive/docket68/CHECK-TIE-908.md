@@ -1,4 +1,9 @@
 # The second reader on what ties the weightless field to the bend (item 908: tie, print)
+
+*[Item 1033, which light is meant here. Its sums use: the field with three marks (no light; put in by hand, no maker
+known). Elsewhere the word means light's strength, 1/137 with us. «plain light» here is an electromagnetic field of all
+eight directions. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* Script: `lemmas/check_tie_908.py` (own code; h1 to h17, 17 broken copies, all caught, 6
 s; most of it before I opened the pages' scripts; `--words` tries section 8). T, P: `TIE-908.md`, `TIEPRINT-908.md`.
 *exact, h*; [H] by hand, here; READ: opened by me at the place named; recalled. 441, 746, 907, 908, 911 hold. Pairs:

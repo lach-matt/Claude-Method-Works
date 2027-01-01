@@ -1,4 +1,12 @@
 # How many bits do the two sides of a hole made by light share? (item 998, sum S8, row `I1`)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the flash that makes the hole
+(for a body gamma rays; each quantum has known makers, what would gather them isn't known); the hole's glow (made at
+the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means
+light's pace. README taken for the light that makes the hole; the count holds for any carrier. The README's light and
+the flash that makes the hole are one here. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *Second reader: `CHECK-SHAREDCOUNT-998.md`; its corrections are worked in and marked Q2.* *[2027-01-01.]*
 `lemmas/sharedcount_998.py` (c01 to c18; 18 broken copies caught), `lemmas/SharedCount998.lean` (core; 6 theorems),
 `SHAREDCOUNT-998.tsv` (each number with its premises). READ: opened by me; *record*: READ in docket68. 441, 746, 767,

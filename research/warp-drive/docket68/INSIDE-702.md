@@ -1,4 +1,7 @@
 # Our plane's inside, for like sides (item 702)
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it). Elsewhere the word means small
+weight. (`LIGHTKINDS-1033.md`)]*
 
 M, 702: "Lets also get started on the what's open and left to explain work/tasks".
 

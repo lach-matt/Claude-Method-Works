@@ -1,4 +1,11 @@
 # The heavy field as what holds c(n)'s plane near ours: worked whole (item 938, the lead)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); a light field of the whole bulk (a premise; charges would make its waves, as they make
+ours). Elsewhere the word means small weight or light's strength, 1/137 with us. C(n)'s light and ours are each shut in
+on their own plane, by 675's law, which is a choice; «the light field» is 664's field of next to no weight, no light.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-HOLDER-938.md`; its corrections are worked in and marked Q2.]*
 `lemmas/holder_938.py` (own code, h01 to h17, 17 broken copies caught); `lemmas/Holder938.lean` (core, 10 refused);
 `HOLDER-938.tsv`. 441, 459, 746, 908 hold; each sum takes one arrangement, held fixed for the sum. READ: opened by me.

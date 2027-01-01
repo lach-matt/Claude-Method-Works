@@ -1,4 +1,11 @@
 # The copy, the read, the energy, and the hole with its charges, looked at again (item 784, lot "body")
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); magnetic lines through the hole,
+tube or street (no light on its way; what puts and keeps them there isn't known); the README as charge along the lines
+(no light; what sends it isn't known); X-rays and gamma rays to look with (quick electrons that are stopped, cores that
+step down). Elsewhere the word means small weight or light's strength, 1/137 with us. The README is taken for light and
+as charge; straying 2 or 40 cm is for light only. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[A helper's page. Second reader: `CHECK-OPEN2-784.md`; its corrections are worked in and marked C2.]* Table:
 `OPEN-BODY-784.tsv`, 19 items and 2 new. Script: `lemmas/open_body_784.py` (9 checks P1 to P9, 9 mutants, all caught, 15

@@ -1,4 +1,10 @@
 # The sums that leaned on a shape that doesn't move, asked again for a bulk that is all motion (item 908, owed)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); gravity's waves (made by masses that are pushed; no light); gravity's waves in the bulk (made by
+pushed masses and by the hole's edge; not seen; no light); the bulk's own unrest (needs no maker, if the bulk is there;
+no light to see by). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *Second reader: `CHECK-OWED-908.md`; its corrections are worked in, marked (Q2).* *[A helper's page, 2026-12-29.]*
 `lemmas/owed_908.py` (own code; 26 checks, 26 broken copies caught); `lemmas/Owed908.lean` (core only; 10 refused);
 `OWED-908.tsv`. 441, 459, 746 hold. READ: opened by me. Pairs: ℓ = 0.667 nm, an example; 10.607 µm. **Words.** *The 24*:

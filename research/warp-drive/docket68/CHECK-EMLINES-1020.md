@@ -1,4 +1,11 @@
 # CHECK-EMLINES-1020: second reader of `EMLINES-1020.md` (can plain electromagnetism give the hole its lines?)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); a magnet's lines (charge that moves, and spin; no light on its way);
+the flash that makes the hole (for a body gamma rays; each quantum has known makers, what would gather them isn't
+known). Elsewhere the word means light's pace or light's strength, 1/137 with us. The page itself strikes «the README's
+own light» (1024); result stands. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper who didn't write the page, 2027-01-01.]* `lemmas/check_emlines.py` (own code, m01 to m15; 15 broken copies
 caught; seconds), `lemmas/CheckEmLines1020.lean` (core, 4 theorems). My counts, fields and the bend's hold were done
 before I opened the page (not seated). Theirs runs: 17 of 17, 17 broken copies caught, Lean and words good. What is

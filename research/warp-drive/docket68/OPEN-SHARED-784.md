@@ -1,4 +1,8 @@
 # What is shared and with whom, the far end, and the travel story's place and clock (item 784, lot SHARED)
+
+*[Item 1033, which light is meant here. Its sums use: the bulk's own unrest (needs no maker, if the bulk is there; no
+light to see by). Elsewhere the word means small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
 bulk, it means one arrangement held fixed for the sum. Where it says rest state, or quiet of the bulk, it means the
 lowest state: the least motion, and never none.]*

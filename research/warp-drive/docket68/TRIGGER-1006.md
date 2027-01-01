@@ -1,4 +1,11 @@
 # Does the README's arrival start the build at position n? The math decides (item 1006)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light in the colour of one step
+(a charge that steps down in an atom, a molecule or a core, or a spin that flips). Elsewhere the word means light's
+pace. README's energy taken to come out as light; the counting stands without it. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* Second reader: `CHECK-TRIGGER-1006.md`; its corrections are worked in. `lemmas/trigger_1006.py` (own
 code; 19 broken copies caught), `lemmas/Trigger1006.lean` (core, 9 theorems; 9 false copies refused; **[L]**),
 `TRIGGER-1006.tsv`. READ: opened by me, the abstract unless a page is named; *record*: this tree; *recalled*: from

@@ -1,4 +1,8 @@
 # STATEMENT-829: the warp chain as one statement, in one language, checked by machine
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. «light
+hole» is one of little weight; the rows' own hole is made by the flash. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28; no second reader yet.]* Source: `warp_chain.json`, the one list. Program: `chain_829.py`
 (`--run --check --letters --words --selftest --mutants`). Pairs: smallest; largest ℓ. 746, 441, 459 hold. *E*: the
 README's energy. *r*: its own size. *Joint*: where a step hands over what the next one needs. *?word*: a thing that has

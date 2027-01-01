@@ -1,4 +1,9 @@
 # ROWS-971-A: the hole, its energy and its way, on solid ground alone (rows G1 to G3, H1 to H3, O1a to O3g)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known). Elsewhere the word means small weight. How light fades off our plane:
+that is the field of charges and of lines. (`LIGHTKINDS-1033.md`)]*
+
 Second-read: `CHECK-971-AC.md`; its corrections are worked in, and its table has the last word on each row; all rows
 side by side: `ROWS-971.tsv`. *[2026-12-29, item 971.]* `lemmas/rows_971_a.py` (own code: 24 sums, *a01* to *a24*, and 9
 checks of the table; 33 broken copies caught; 2 s); `ROWS-971-A.tsv` (all 19, with file and line). Six abstracts opened:

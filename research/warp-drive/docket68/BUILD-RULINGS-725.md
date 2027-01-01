@@ -1,4 +1,6 @@
 # What it means that the build is part of the crossing (item 725)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace or a ray or
+a cone at light's pace. «Light in the bulk» stands here in M's own words (723). (`LIGHTKINDS-1033.md`)]*
 
 A helper's page. It works from the record and M's rulings only. Sizes and times are quoted from the record and not
 worked again. No file of the repository is changed.

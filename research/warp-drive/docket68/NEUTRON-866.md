@@ -1,4 +1,9 @@
 # Why it is the neutron that asks, what counts neutrons, and what keeps them (item 866, 1)
+
+*[Item 1033, which light is meant here. Its sums use: the W and the Z (made by hard knocks; no light); the electric
+pull (made by charge that is there; no light on its way). Elsewhere the word means small weight or light's strength,
+1/137 with us. «lights» here are electrons, neutrinos and their kin, no light. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-NEUTRON-866.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/neutron_866.py` (n1 to n12, 12 broken copies, all caught). Table: `NEUTRON-866.tsv`. Labels: exact,
 computed, estimate, READ (opened), recalled, deduced. Pairs: smallest; largest ℓ. 441, 459, 746 hold. M decides.

@@ -1,4 +1,6 @@
 # The whole chain, reassessed against your rulings 1–150 (M-RULINGS items 135, 149, 150; deduced from the record; verified once; not seated; 2026-10-07)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means a ray or a cone at
+light's pace. By M's item 90 the way through is no light. (`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(… rulings 1–149 …; not verified …)". The first draft listed your orders among closures and read the
 energy ledger past your items 108, 110 and 111. It also assumed the hold's length, deferred the read despite your

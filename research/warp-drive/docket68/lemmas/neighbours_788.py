@@ -30,6 +30,7 @@ import numpy as np
 from scipy.integrate import quad
 from scipy.linalg import eigh_tridiagonal
 from scipy.optimize import linprog
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 sys.dont_write_bytecode = True
 MUT = os.environ.get("NEXT_MUT", "")
@@ -340,7 +341,7 @@ def k15():
     text = HERE.parent / "M-RULINGS-2026-10-03.md"
     flat = lambda s: re.sub(r"\s+", " ", s)
     part = {m[1]: flat(m[0]) for m in re.finditer(r"(?ms)^(\d+)\. .*?(?=^\d+\. |\Z)", text.read_text())}
-    page = (HERE.parent / "NEIGHBOURS-788.md").read_text()
+    page = unlit((HERE.parent / "NEIGHBOURS-788.md").read_text())
     q = re.findall(r'(\d{2,3})(?: \(\d\))?: "([^"]+)"', flat(page))
     q += [("693", "the one beside us")] if MUT == "k15" else []
     bad = [v for v in q if v[1] not in part.get(v[0], "")]

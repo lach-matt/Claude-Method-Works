@@ -1,4 +1,12 @@
 # Light: how it goes in, what it holds, and what it costs, for the hole and for the coin (item 761, lot "light")
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the flash that makes the hole
+(for a body gamma rays; each quantum has known makers, what would gather them isn't known); the hole's glow (made at
+the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light); plain light that somebody at
+position n sends back (any pushed charge or heat could make it; who would send it isn't known). Elsewhere the word
+means light's pace or light's strength, 1/137 with us. README as GeV light; the spot and the write's times hang on
+that. The page says itself that nobody can focus such light yet, and somebody at n has to send light back.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): steady means round; the floor; what the
 README loses.]*

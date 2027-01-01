@@ -1,4 +1,11 @@
 # Second reading of BUILDERS-1022 (what builds the body at position n, beside light)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the electric pull (made by
+charge that is there; no light on its way); light in the colour of one step (a charge that steps down in an atom, a
+molecule or a core, or a spin that flips). «README's light» = the light its energy comes out as (ASLIGHT); the table
+stands. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* My own sums came first (not seated), then the page, then its program and Lean, which run clean.
 `lemmas/check_sb.py` (own code, k01 to k16, for both pages; 18 broken copies caught), `lemmas/CheckSB.lean` (core, 11
 theorems; 10 false copies refused; **[L]**), `WORDS-1022.tsv`. What is seated is the mended page, with its program,

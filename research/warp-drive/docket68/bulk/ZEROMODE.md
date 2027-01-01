@@ -1,4 +1,7 @@
 # A lasting stasis in the massless graviton mode (BULK3-O2; by deduction; verified once; SEATED 8l; 2026-10-05)
+*[Item 1033, which light is meant here. Its sums use: gravity's waves (made by masses that are pushed; no light).
+Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace. Its wave is gravity's, which
+runs at light's pace. (`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(BULK3-O2; by deduction; not verified; not seated; 2026-10-05)"; then "(BULK3-O2; by deduction; verified once; not seated; 2026-10-05)".
 

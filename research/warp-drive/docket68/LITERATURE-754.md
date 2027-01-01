@@ -1,4 +1,7 @@
 # Magnetic gravity for half spin, and a magnetic field for the walls: what is in print (item 754)
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); the bulk's magnetic filling, loose magnetic charge that keeps light on our plane (a
+premise; no light on its way; nothing known makes it). Elsewhere the word means small weight. (`LIGHTKINDS-1033.md`)]*
 
 It reads. It decides nothing. **Marks.** READ (whole), READ (pages), READ (passages: found by word search in the full
 text), *extract* (lines a search printed), *abstract*. **By us**: worked out here, in no source we found. **[rec]**: in

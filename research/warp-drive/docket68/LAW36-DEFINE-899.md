@@ -1,4 +1,10 @@
 # What is the law that joins all 36 to all 36, and what makes the pairing? (item 899, define)
+
+*[Item 1033, which light is meant here. Its sums use: a magnet's lines (charge that moves, and spin; no light on its
+way); the electric pull (made by charge that is there; no light on its way). Elsewhere the word means a ray or a cone
+at light's pace. «light's field» here is the electric and magnetic field that stays with a charge or a magnet.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LAW36-899.md`; its corrections are worked in and marked Q2.]*

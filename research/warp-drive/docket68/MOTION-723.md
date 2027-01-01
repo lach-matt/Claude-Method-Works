@@ -1,4 +1,9 @@
 # Light in the bulk as a motion (item 723)
+*[Item 1033, which light is meant here. Its sums use: gravity's waves in the bulk (made by pushed masses and by the
+hole's edge; not seen; no light); anything that moves as light does, of whatever kind (so no maker has to be named).
+Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace. README released as light
+through a body's room: withdrawn at 724, the rest stands. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 723: ""Short, not quick" - but light in the bulk is a motion, a superposition, so speed is not a factor through the
 bulk"

@@ -1,4 +1,8 @@
 # Who pays for the light that brings the README out (item 734)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the hole's glow (made at the
+hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). README comes out as light; the
+bill by energy alone stands for any carrier. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 734: "And lets keep working the open items". This is one of them. Script: `lemmas/far_bill.py` (6 checks, 6 mutants).
 Labels: exact, computed, READ, deduced.

@@ -1,4 +1,10 @@
 # The throat's laws as one statement, and what is missing (item 764)
+
+*[Item 1033, which light is meant here. Its sums use: plain light that somebody at position n sends back (any pushed
+charge or heat could make it; who would send it isn't known); magnetic lines through the hole, tube or street (no light
+on its way; what puts and keeps them there isn't known). Elsewhere the word means light's pace.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

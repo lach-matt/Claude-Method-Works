@@ -1,4 +1,9 @@
 # Waves where every grain has its own time, and what they say about 992 (item 1027)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light on its way (made by charges that are pushed or step down, by opposites that end each other, and
+by heat). Elsewhere the word means light's pace or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 Second reader: `CHECK-MANYTIMES-1027.md`; its corrections are worked in.
 *Print only: each claim on these waves is READ, opened by me, with the page of the pdf (`MANYTIMES-1027.tsv`). My sums
 only test print: `lemmas/manytimes_1027.py` (m01 to m22; 23 broken copies caught), `lemmas/Manytimes1027.lean` (core; 7

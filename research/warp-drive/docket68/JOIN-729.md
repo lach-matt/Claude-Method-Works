@@ -1,4 +1,7 @@
 # How two unlike gravities join in the corridor (item 729, the join)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace. Speaks of
+the README as light on our plane, not worked; nothing hangs on it. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 729: "... lets look at how the bulk gravity provides tge entanglement between the two gravitas we need entangled".
 This page is one part of that item: the join in the corridor. It tests section 5 of `MIMIC-687.md` against the gap of

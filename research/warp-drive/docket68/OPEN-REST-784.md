@@ -1,4 +1,9 @@
 # What is M's to say, the hole's own steps, and the stopped computations (item 784, lot REST)
+*[Item 1033, which light is meant here. Its sums use: light turned into gravity's wave and back (by strong magnetic
+lines; known law, never seen); light on its way (made by charges that are pushed or step down, by opposites that end
+each other, and by heat). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace. The
+README is taken for light in the hand-over (776); the list of open questions stands. (`LIGHTKINDS-1033.md`; the README
+as charge: `CHARGEREADME-1033.md`)]*
 
 Table: `OPEN-REST-784.tsv`. Script: `lemmas/open_rest_784.py` (7 checks, 7 mutants, all caught); it looks up every word
 of M's quoted here. Second reader in part: `CHECK-OPEN1-784.md` (marked C1). No row changes, no ruling is a proof (441),

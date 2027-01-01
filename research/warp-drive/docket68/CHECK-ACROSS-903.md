@@ -1,4 +1,10 @@
 # Second reader on item 903: the law that would join us to a universe in another arrangement
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's strength, 1/137 with us. «only light goes over» (386, 491, 680):
+what moves as light does; result stands. Light's field brings pushes of its own to the law. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
 never changes, it means all motion at once, with no before and after.]*
 *[2026-12-28.]* Read: `ACROSS-LAW-903.md` (*law*), `ACROSS-STRENGTH-903.md` (*strength*), `ACROSS-PRINT-903.md`

@@ -1,4 +1,10 @@
 # Can another universe tie ℓ? (item 944)
+
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it); the bulk's own unrest (needs
+no maker, if the bulk is there; no light to see by). Elsewhere the word means small weight. The unrest is that of the
+bulk's fields between two planes. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-WEIGH-943.md`; its corrections are worked in and marked Q2.]*
 `lemmas/other_944.py` (o01 to o20, own code; 20 broken copies caught; 4 s). `lemmas/Other944.lean` (Lean 4.33 core; 11
 refused). `OTHER-944.tsv`. `PRE-944.txt`: my ties and chances, written before the script (sha256 ec84b106…; one rough

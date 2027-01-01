@@ -1,4 +1,10 @@
 # Second reading of FORETOLD-1021 (what is foretold by law, and what two places share by law)
+
+*[Item 1033, which light is meant here. Its sums use: the bulk's own unrest (needs no maker, if the bulk is there; no
+light to see by); light's unrest in empty space (needs no maker). Elsewhere the word means small weight. «README's
+light» = the light its energy comes out as (ASLIGHT); result stands. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* `lemmas/check_foretold.py` (own code, k01 to k14; 14 broken copies caught; 1 s),
 `lemmas/CheckForetold1021.lean` (core, 7 theorems; 7 false copies refused; **[L]**). My sums came first (not seated).
 The page's own program as first written passed, 21 of 21, and its Lean; what is seated is the mended page, 23 of 23.

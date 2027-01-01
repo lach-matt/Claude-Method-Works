@@ -1,4 +1,11 @@
 # The opening, the planes at the mouths, the lines from the first moment, and Wall's rule (item 761, lot "opening")
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); plain light that somebody at position n sends back (any pushed charge
+or heat could make it; who would send it isn't known). Elsewhere the word means small weight, light's pace or a ray or
+a cone at light's pace. The README is taken for light; that its getting away breaks Wall's rule holds at light's pace.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): the sum of the two weights; O102 is
 ruled.]*

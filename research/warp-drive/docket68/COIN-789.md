@@ -1,4 +1,10 @@
 # The coin is the tube seen from the side (item 789, with 785 (1), 788, 790 and 792)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means small
+weight. The README is taken for light; the books of energy stand in any form. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-27. Second reader: `CHECK-COIN-789.md`; its corrections are worked in and marked C7. Part 2
 (a) agrees with `CHECK-OPEN3-784.md`, 1, by other code.]* Script: `lemmas/coin_789.py` (S1 to S8, 8 mutants, all caught,
 2 s each; `--map` tries the table on the map). Map places: `COIN-789.tsv` (54). Labels as in the record. Pairs: smallest

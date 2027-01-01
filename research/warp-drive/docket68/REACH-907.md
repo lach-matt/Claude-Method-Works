@@ -1,4 +1,12 @@
 # What gravity's own quantum law joins to what, and what it doesn't, position by position (item 907, reach)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); another universe's own light, or
+the pace it has there (made by its own charges, if it has any). Elsewhere the word means light's pace or light's
+strength, 1/137 with us. The README is taken for light in «how it goes»; the verdicts stand without it. Here the README
+itself goes in and across as light, as was thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-TESTS-907.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/reach_907.py` (a1 to c3, own code; 15 checks, 15 broken copies, all caught, 1 s; c2 and c3 are
 bookkeeping, no tests). Table: `REACH-907.tsv`, 14 readings. No search. 441, 459, 746 hold. Pairs: smallest; largest ℓ.

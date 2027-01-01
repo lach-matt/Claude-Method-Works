@@ -1,4 +1,11 @@
 # Second reading of LIGHTMATTER-1009 (is the README's light what the matter at position n forms of, or by?)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the electric pull (made by
+charge that is there; no light on its way). Elsewhere the word means small weight. README's light: its energy's worth
+stands in any form, its counts of quanta don't. «Light as n's own field is in every atom» means the electric pull.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* My own sums on the books came first (`work/own1.py`), then the page, then the rest.
 `lemmas/check_lightmatter_1009.py` (own code, k01 to k16; 19 broken copies caught), `lemmas/CheckLightMatter1009.lean`
 (core, 9 theorems; 9 false copies refused; **[L]**). The page's own program, its 20 broken copies and its Lean run

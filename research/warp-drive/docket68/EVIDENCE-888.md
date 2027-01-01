@@ -1,4 +1,8 @@
 # Is there evidence that the count isn't kept? (item 888)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. «lights»
+are electrons and neutrinos. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LIGHT-884.md`; its corrections are worked in and marked Q2.]* Sums:
 `lemmas/evidence_888.py` (e1 to e14, 8 broken copies, all caught). Sources: `EVIDENCE-888.tsv`. **READ**: opened, whole
 or in passages; *(x)*: abstract or extract. 441, 459, 746 hold. **Words.** *Count*: heavies less lights. *The decay*:

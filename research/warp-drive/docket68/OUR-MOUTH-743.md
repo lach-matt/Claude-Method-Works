@@ -1,4 +1,11 @@
 # Does the glow apply to our mouth, and why? (item 743, our side)
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); the flash that makes the hole (for a body gamma rays; each quantum
+has known makers, what would gather them isn't known); light's unrest in empty space (needs no maker); the README, or
+what its energy comes out as, taken for light (our choice, no find; each quantum has known makers, what would send them
+all isn't known); the light in the hole's glow (made at the hole's edge by known law; never seen for a hole). Elsewhere
+the word means small weight or light's pace. README's light warms a cold face; holds for anything that weighs as much.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Script: `our_mouth_743.py` (16 checks H1 to H16, 16 mutants, all caught; some 8 s). Own code. No literature searched. A
 second hand went over it (`CHECK-743.md`, part B), and what it found is in the text. Labels: exact, computed, estimate,

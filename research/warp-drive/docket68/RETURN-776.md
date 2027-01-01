@@ -1,4 +1,10 @@
 # Light's own mode in a street whose lines run back outside (thread entry 8125676395)
+*[Item 1033, which light is meant here. Its sums use: light in very strong magnetic lines (made as any light; never
+measured in lines so strong); the README, or what its energy comes out as, taken for light (our choice, no find; each
+quantum has known makers, what would send them all isn't known); a magnet's lines (charge that moves, and spin; no
+light on its way). Elsewhere the word means light's pace or a ray or a cone at light's pace. README's light; that known
+charges short it out stands for any light. A street's lines, of made currents, not the hole's; before 1024: the README
+goes in as light. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[Seated 2026-12-27 beside `MOVED-776.md`.]* A helper's page. *[Corrected the same day by its second reader,
 `CHECK-RETURN-776.md`, and the thread, entry 8126533146: the round street fails as drawn, but a wide one with a soft rim

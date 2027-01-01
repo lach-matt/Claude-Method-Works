@@ -1,4 +1,9 @@
 # The rows with a word or a figure to change (item 702, a draft for M)
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); the hole's glow (made at the hole's edge by known law, never seen for
+a hole; 2 to 7 parts in 100 of it are light). Drafts have light bring the README; only the write's times need it. Here
+the README itself goes in and across as light, as was thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[Item 720: M said yes, and they are in the register. What went in, and where it isn't what stands here, is in
 `ROWS-720.md`.]*

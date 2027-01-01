@@ -1,4 +1,10 @@
 # Second reader: what centres the tube, and how it opens (item 784, with 788 to 792)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); light in very strong magnetic lines (made as any light; never
+measured in lines so strong). «light sent in» may be the README; the sums of the tube stand without it. The lines are
+the tube's; what puts them on isn't told. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 Read: `CENTER-784.md`; `OPEN-HOLDER-784`, N1, B03, N3 and its words for the map. Script: `lemmas/check_center_784.py`
 (K1 to K15, 15 mutants, all caught, 20 s each; own derivation and code). Words, labels and pairs as on the pages.
 Nothing is ruled out (746), no ruling is a proof (441), no row moves. *How shares are found: closed here.* **Verdict.**

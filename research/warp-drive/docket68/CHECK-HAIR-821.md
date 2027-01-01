@@ -1,4 +1,8 @@
 # CHECK-HAIR-821: second reader of `HAIR-821.md` and `hair_821.py` (item 821)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). The count is for any wave of that kind that streams over a round face. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_hair_821.py` (K1 to K16, 16 mutants, all caught, 5 s; own code and roads).

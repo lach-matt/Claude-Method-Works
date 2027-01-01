@@ -1,4 +1,11 @@
 # Second reader of NEXT36-947, POP-948, HOLES-948, STEP-943: what may lie next to us (items 943, 947, 948)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7
+parts in 100 of it are light); gravity's waves (made by masses that are pushed; no light). Elsewhere the word means
+small weight or light's strength, 1/137 with us. «Light pairs» weigh little and are heard by gravity's waves. «Shares
+its light»: a dying hole's glow. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_next_948.py` (k01 to k20, own code; 20 broken copies, all caught);
 `lemmas/CheckNext948.lean` (core; 8 refused); `CHECK-NEXT-948.tsv`. Pages first, then my main sums, then the four
 scripts (4 (b) came after). Theirs pass, Lean too. 441, 459, 746, 859, 908 hold; each sum on the bulk takes one

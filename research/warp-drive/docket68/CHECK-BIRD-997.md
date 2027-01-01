@@ -1,4 +1,8 @@
 # Second reading of BIRD-997 (item 997)
+
+*[Item 1033, which light is meant here. No sum here relies on light. The light is a moonless night's in a bird's eye
+(860 pairs a second); not checked here. (`LIGHTKINDS-1033.md`)]*
+
 *[2027-01-01.]* My first sums came before the page. `lemmas/check_bird_997.py` (own code, k1 to k15; 15 wrong versions
 caught; 13 s), `lemmas/CheckBird997.lean` (core, 9 theorems; a false copy refused: **[L]**). Theirs runs clean. READ:
 opened by me.

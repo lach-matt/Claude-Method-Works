@@ -1,4 +1,8 @@
 # Second reader of EDGES-845 (the bulk's map out to its two edges; items 845 to 851)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight, light's
+pace or light's strength, 1/137 with us. A «light wall» is a wall that weighs little. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Script: `lemmas/check_edges_845.py` (k1 to k15, own code, 16 broken copies, all caught, 3 s; `--draw`
 for the 25 marks). Pairs: smallest; largest ℓ. 441, 484, 746 hold. **Words** as on the page: *g, n, fit, beat, grain,
 reach*; *miss*: how far a push is off the fit. *Least*: the lightest push of a bubble's wall that stops a jump, one for

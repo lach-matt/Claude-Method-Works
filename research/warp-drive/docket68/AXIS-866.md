@@ -1,4 +1,13 @@
 # The rulers that the map of the bulk lacks (item 866, 2)
+
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way); light on its way (made by charges that are pushed or step down, by opposites that end each other, and by heat);
+the bulk's magnetic filling, loose magnetic charge that keeps light on our plane (a premise; no light on its way;
+nothing known makes it). Elsewhere the word means small weight, light's pace, a ray or a cone at light's pace or
+light's strength, 1/137 with us. The README is taken for light at one place; no result hangs on it. «Light goes down»
+here means a weaker electric pull between charges. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-AXIS-866.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/axis_866.py` (a1 to a20, own code, 20 broken copies, all caught, 21 s). Table: `AXIS-866.tsv` (every
 free amount, and where in our bulk it could sit). Beside it: `NEUTRON-866.md` (N). Labels as in the record. Pairs:

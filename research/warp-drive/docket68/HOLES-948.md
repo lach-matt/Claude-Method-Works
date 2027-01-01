@@ -1,4 +1,11 @@
 # Small and old black holes as evidence of what lies around us (item 948, holes)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); the light in the hole's glow (made at the hole's edge by known law;
+never seen for a hole); gravity's waves (made by masses that are pushed; no light). Elsewhere the word means small
+weight. «light kinds» are sorts of small weight that a hole gives off; merged pairs are heard by gravity's waves.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-NEXT-948.md`; its corrections are worked in and marked Q2.]*
 `lemmas/holes_948.py` (g01 to g21, own code; 21 broken copies caught); `lemmas/Holes948.lean` (core; 8 refused);
 `HOLES-948.tsv`; `lemmas/gw948.tsv` (348 merged pairs, from the wave catalogues' printed tables). 441, 459, 746, 908

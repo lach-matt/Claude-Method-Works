@@ -1,4 +1,9 @@
 # Is the one face in fact two? (item 747, a sum that tries to break it)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means light's pace. The README is taken for
+light; the sums are test waves without rest mass, stand. Here the README itself goes in and across as light, as was
+thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Script: `two_faces_check_747.py` (13 checks, 14 mutants, all caught; 10 s). Worked from scratch, then held against 726
 and 742. **Words.** *Room*: what lies between two faces. *w*: throat against mouth. **b = √(1 − w²)**: the faces are at

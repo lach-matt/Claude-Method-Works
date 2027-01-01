@@ -1,4 +1,8 @@
 # Our plane into position n's, and magnetic poles under two gravities (item 728)
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); magnetic lines through the hole, tube or street (no light on its way; what puts and
+keeps them there isn't known). Elsewhere the word means light's pace. Whether a hole can be born with magnetic lines
+through it is left open there. (`LIGHTKINDS-1033.md`)]*
 
 M, 728: "Yes, and look at magnetic polar rotation and if two gravities or gravity from two directions can flip magnetic
 poles"

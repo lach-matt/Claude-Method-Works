@@ -1,4 +1,7 @@
 # Can a field scan a body at once, or as a superposition? (item 707)
+*[Item 1033, which light is meant here. Its sums use: X-rays and gamma rays to look with (quick electrons that are
+stopped, cores that step down). Elsewhere the word means light's pace or a ray or a cone at light's pace. X-rays of 10⁵
+eV a quantum. (`LIGHTKINDS-1033.md`)]*
 
 M, 707: "The record's rule for the read fails for a living body. - this seems to be a question about the capabilities of
 the theoretical scanning functions of the warp device. Or perhaps we have to see what the push pull interaction between

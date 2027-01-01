@@ -1,4 +1,6 @@
 # Does Chung–Freese's higher dimension change gravity on our plane? (BULK2-O6; computed on M's order, item 67; verified once; SEATED in ledger.py section 8k on M's item 69; 2026-10-05)
+*[Item 1033, which light is meant here. No sum here relies on light. Only an open question: how much a passing ray is
+bent. (`LIGHTKINDS-1033.md`)]*
 
 *Headed before seating* "(BULK2-O6; computed on M's order, item 67; verified once; not seated; 2026-10-05)". *First headed* "(BULK2-O6; computed on M's order, item 67; not verified; not seated; 2026-10-05)".
 

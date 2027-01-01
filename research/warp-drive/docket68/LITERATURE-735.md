@@ -1,4 +1,7 @@
 # How long a wormhole lasts, and what sets it: what is published (item 735)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light stirred up inside the hole (room that changes fast shakes it out of light's unrest; never seen
+for room). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
 
 M, 735: *pertaining to the white hole please consider how wormhole lasts considering that in our model the white hole is
 just a mouth of a wormhole*

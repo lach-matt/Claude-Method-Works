@@ -1,4 +1,11 @@
 # Null energy and the bulk, first part: twenty rows on solid ground alone (item 971, C)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the flash that makes the hole (for a body gamma rays; each quantum has known makers, what would
+gather them isn't known); light on its way (made by charges that are pushed or step down, by opposites that end each
+other, and by heat). Elsewhere the word means light's pace or a ray or a cone at light's pace. The README's light taken
+for the flash; the shell asks only light's pace. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *Second-read: `CHECK-971-AC.md`; its corrections are worked in, and its table has the last word on each row; all rows
 side by side: `ROWS-971.tsv`.* *[A helper's page, 2026-12-29.]* `lemmas/rows_971_c.py` (own code, c01 to c21; 21 broken
 copies caught), `ROWS-971-C.tsv` (each row in full). 441, 442, 746, 767, 971 hold. Each sum takes one arrangement, held

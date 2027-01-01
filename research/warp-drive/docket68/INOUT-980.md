@@ -1,4 +1,8 @@
 # What if in and out were time? (item 980, beside 977 and 979)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* Second-read: `CHECK-POINT-977.md`; its corrections are worked in. `lemmas/inout_980.py` (own code, i01
 to i33; 33 broken copies caught), `lemmas/Inout980.lean` (core, 19 theorems; 15 false copies refused; **[L]**),
 `INOUT-980.tsv`, `lemmas/inout_980.json` (the drawing). READ: opened by me, page of the pdf. 441, 746, 908, 971, 982

@@ -1,4 +1,10 @@
 # The second reader on LINK-870 (the law of the shells and the law of gravity; items 870, 871)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); the electric pull (made by charge that is there; no light on its way).
+Elsewhere the word means small weight or light's strength, 1/137 with us. Two things: waves on a closed sky, and the
+electric pull that holds an atom. (`LIGHTKINDS-1033.md`)]*
+
 Script: `lemmas/check_link_870.py` (c1 to c23, own code; 21 broken copies, all caught; 1 s, 7 s). L is the page in its
 last form. READ: opened by me. 441, 459, 746 hold. **Verdict.** *The link stands, and every number of L that I worked
 again is right. But three of its "exact" sentences say more than their sums, one line on print is wrong, and L missed

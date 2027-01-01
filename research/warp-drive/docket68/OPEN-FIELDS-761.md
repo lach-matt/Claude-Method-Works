@@ -1,4 +1,10 @@
 # The fields of the bulk: the lot "fields" of item 761, and what they give the holder of 760
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it); the separate field of 649 (no
+light; its source was never told); light's unrest in empty space (needs no maker); free waves of every known kind (made
+by heat or at the hole's edge; light is 2 of their 106.75 ways). Elsewhere the word means small weight or light's
+strength, 1/137 with us. «the light field» is 664's, «the separate field» 649's: two fields, and neither is light.
+(`LIGHTKINDS-1033.md`)]*
 
 *[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-761.md`): what no field of spin 0 can do; the
 three forces; the push on the light field.]*

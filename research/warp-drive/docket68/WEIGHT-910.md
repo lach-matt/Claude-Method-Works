@@ -1,4 +1,9 @@
 # The README's own weight at the hole: what rules the sharing then? (item 910, weight)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. Its proof is for any free wave without rest mass.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-WEIGHT-910.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/weight_910.py` (own code; w1 to w19; 19 broken copies, all caught; 7 s each way); numbers:
 `WEIGHT-910.tsv`. No search: print is *recalled* unless the record has READ it. 441, 459, 746, 908 hold. *Closed here:

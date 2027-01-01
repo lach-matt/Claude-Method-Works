@@ -1,4 +1,8 @@
 # What lets the README out at position n: hills, tune, push and pull (item 755, M's last paragraph)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means light's
+pace. The README is taken for light; result hangs on it: charge on lines meets no hill. Here the README itself goes in
+and across as light, as was thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Script: `lemmas/reson_sums_755.py` (14 checks, 14 mutants, all caught; 12 s, with the mutants 20 s). Own sums, no
 literature searched. Labels: exact, computed, estimate, READ (in the record), recalled, assumed, deduced. No row is

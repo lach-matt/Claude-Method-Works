@@ -1,4 +1,11 @@
 # CHECK-CLAIM-824A: second reader of CLAIM-824.md, forms 1, 2, 4, 5 and the words for the record
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); light's unrest in empty space (needs no maker); anything that moves as
+light does, of whatever kind (so no maker has to be named). Elsewhere the word means small weight, light's pace, a ray
+or a cone at light's pace or light's strength, 1/137 with us. Any lamp's light: pushed charge stirs the field's unrest.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
 never changes, it means all motion at once, with no before and after. Where it says rest state, or quiet of the bulk,
 it means the lowest state: the least motion, and never none.]*

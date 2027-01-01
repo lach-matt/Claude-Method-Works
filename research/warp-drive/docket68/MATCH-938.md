@@ -1,4 +1,9 @@
 # Our dark energy, the match of the leaks, and what rests two planes so near (item 938, C)
+
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it). Elsewhere the word means small
+weight or light's strength, 1/137 with us. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-NEAR-938.md`; its corrections are worked in and marked Q2.]*
 `lemmas/match_938.py` (own code; m01 to m17, 17 broken copies, all caught). `lemmas/Match938.lean` (Lean 4.33 core; 10
 broken copies refused). Claims: `MATCH-938.tsv`. 441, 459, 746, 908 hold; each sum takes one arrangement, held fixed for

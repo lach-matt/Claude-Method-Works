@@ -1,4 +1,8 @@
 # Second reader of AMATERASU-779.md
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); light on its way (made by charges that are pushed or step down, by opposites that end
+each other, and by heat). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace.
+(`LIGHTKINDS-1033.md`)]*
 
 *[The second reader's page, seated 2026-12-27. Its corrections are carried into `AMATERASU-779.md`.]*
 

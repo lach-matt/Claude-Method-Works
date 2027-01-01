@@ -1,4 +1,7 @@
 # The entire potential: a need is all of the last instant (item 719)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace. One note:
+README leaves n as a shell of light; the result stands without. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 719: "What is a "need"? - 1, and this is simply because of potential. The README contains the entire potential of the
 body until it is realized/determined by the corridor is formed as position n determines the final state of the body upon

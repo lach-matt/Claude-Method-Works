@@ -1,4 +1,13 @@
 # Can the planes meet; the bounce or the one face; round or smooth (item 742)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); light stirred up inside the hole (room that changes fast shakes it
+out of light's unrest; never seen for room). Elsewhere the word means small weight or light's pace. The README is taken
+for light; trouble at n hangs on that: charge on lines has no hill. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

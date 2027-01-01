@@ -1,4 +1,11 @@
 # The ends: what lets the README out, who pays, and what shuts the coin (item 761, lot "ends")
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); plain light that somebody at position n sends back (any pushed
+charge or heat could make it; who would send it isn't known); magnetic lines through the hole, tube or street (no light
+on its way; what puts and keeps them there isn't known). Elsewhere the word means small weight or light's pace. The
+README is taken for light by its colour; the bill at n's mouth stands without it. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page. Corrected 2026-12-27 after a second reader (`CHECK-760-AMOUNT.md`): how the coin falls shut, what
 stands behind the face, three verdicts.]*

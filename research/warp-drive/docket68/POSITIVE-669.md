@@ -1,4 +1,8 @@
 # What positive geometry says to our open questions (item 669)
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it); the separate field of 649 (no
+light; its source was never told). Elsewhere the word means small weight. «the light field» is 664's, «the separate
+field» 649's: two fields, and neither is light. (`LIGHTKINDS-1033.md`)]*
 
 M, 669: "Consider our works in positive geometry, what can those concepts of higher dimensional geometry say to are
 current questions?"

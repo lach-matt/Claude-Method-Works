@@ -1,4 +1,10 @@
 # Is the one face really two? (item 747)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means light's pace or a ray or a cone at
+light's pace. The README is taken for light: that it notices nothing hangs on it, two faces don't. Here the README
+itself goes in and across as light, as was thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 747: "The one face seems to be what we are look for, but im thinking it only looks like one face when it is in fact
 two faces"

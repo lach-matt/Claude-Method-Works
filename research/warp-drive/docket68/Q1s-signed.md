@@ -1,4 +1,6 @@
 # Q-1s — the signed / complex entropy of a quasi-probability (DOCKET 68). Not seated.
+*[Item 1033, which light is meant here. No sum here relies on light. A lab measurement on single quanta of light, told
+from print; no sum of the page needs it. (`LIGHTKINDS-1033.md`)]*
 
 Instrument: `signed.py` (stdlib + numpy + sympy; z3-solver for § 4b, pip-installed and not vendored -- without it
 the six z3 obligations are printed SKIPPED and not counted). `python3 signed.py` prints every table below as data;

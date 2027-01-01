@@ -1,4 +1,10 @@
 # CHECK-NOBODY-907: second reader of `NOBODY-907.md` (our "nobody has ..." sentences, three tests, 64 new wordings)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); anything that moves as light does, of whatever kind (so no maker has
+to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. The glow's sums take any
+weightless wave. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28. My own new sums: No second reader yet.]* Script:
 `lemmas/check_nobody_907.py` (a1 to e1, w1; own code; 9 checks, 9 broken copies, all caught; 10 s, 11 s). Theirs runs, 9
 of 9. Words to put in: `CHECK-NOBODY-907.tsv`. No search. 441, 459, 746, 908 hold. *Closed here: how a side finds, tells

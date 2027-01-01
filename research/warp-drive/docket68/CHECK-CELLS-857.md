@@ -1,4 +1,9 @@
 # Second reader of the two pages on the 36 cells, and what switches gravity's sixteen on (item 857)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight or light's strength, 1/137 with us. «The bulk's own light at
+rest» (823) is the unrest of the bulk. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[2026-12-28. No second reader of its own.]* Script: `lemmas/check_cells_857.py` (own code; k1 to k37; 25 broken copies,

@@ -1,4 +1,14 @@
 # Positrons, on a page of their own (item 1023)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light in very strong magnetic
+lines (made as any light; never measured in lines so strong); magnetic lines through the hole, tube or street (no light
+on its way; what puts and keeps them there isn't known); the hole's glow (made at the hole's edge by known law, never
+seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means small weight, light's pace or light's
+strength, 1/137 with us. README's energy out as light, 24; 0.95 GeV: the pairs counted hang on that. That the README's
+energy comes out as light is a premise (ASLIGHT). (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* Second reader: `CHECK-POSITRON-1023.md`; its corrections are worked in. `lemmas/positron_1023.py` (own
 code, q01 to q26; 22 broken copies caught), `lemmas/Positron1023.lean` (core, 14 theorems; 13 false copies refused;
 **[L]**), `POSITRON-1023.tsv` (26 places in the record, 3 grounds out of it, 36 sources, 14 sums). READ: opened by me,

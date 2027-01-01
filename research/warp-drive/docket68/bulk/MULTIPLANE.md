@@ -1,4 +1,8 @@
 # A bulk of more than one plane, against the corridor's far field (M-RULINGS item 138; READ and computed; verified once; not seated; 2026-10-07)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace. A ray's
+bend, in a printed result. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

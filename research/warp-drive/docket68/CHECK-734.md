@@ -1,4 +1,9 @@
 # Does the bounce stir the README's light? (item 734)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light stirred up inside the hole
+(room that changes fast shakes it out of light's unrest; never seen for room). The README is taken for light; its
+stirring hangs on that, charge isn't stirred (755). (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 The page it checks is `STIRRED-734.md`. Script: `lemmas/check_stir.py` (12 checks, 2 mutants, both caught by two
 independent routes disagreeing). Labels: exact, computed, estimate, READ, assumed, deduced. My numbers were done before

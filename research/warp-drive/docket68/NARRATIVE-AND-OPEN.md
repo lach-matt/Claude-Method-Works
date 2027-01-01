@@ -1,4 +1,12 @@
 # What the Warp Theorem says about warp travel, and what is still open (item 627)
+*[Item 1033, which light is meant here. Its sums use: gravity's waves in the bulk (made by pushed masses and by the
+hole's edge; not seen; no light); the README as charge along the lines (no light; what sends it isn't known); the
+hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light);
+magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there isn't known); the
+README, or what its energy comes out as, taken for light (our choice, no find; each quantum has known makers, what
+would send them all isn't known). Elsewhere the word means small weight, light's pace or a ray or a cone at light's
+pace. «Light alone writes it» (702): replaced on the page, item 830, by charge on lines. «the light field» is 664's
+field of next to no weight, no light. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 627: "Then please update the warp map, and assess what is open amongst the warp work. We need to examine the
 narrative context of what the warp theorem is saying about warp travel and assess what still requires explanation and

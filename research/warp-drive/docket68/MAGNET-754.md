@@ -1,4 +1,10 @@
 # Magnetic gravity for the missing spin, and magnetic walls (item 754)
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); the bulk's magnetic filling, loose magnetic charge that keeps light on our plane (a
+premise; no light on its way; nothing known makes it); the electric pull (made by charge that is there; no light on its
+way); a field that would take hold of neutrons too, «the count's light» (a candidate nobody has seen; every neutron
+would make it). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace.
+(`LIGHTKINDS-1033.md`)]*
 
 M, 754, quoting two gaps of 753 first: "Gravity's own waves can't be electrons or quarks. They have the wrong kind of
 spin. - magnetic gravity perhaps?" and "Plain motion only pushes, but the walls pull. So the walls must be made of

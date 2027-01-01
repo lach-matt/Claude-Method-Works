@@ -1,4 +1,10 @@
 # The real inside of the hole at the bounce (item 725, helper page "inside")
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means a ray or a cone at light's pace. The README
+is taken for light; that it hardly touches the bounce isn't worked for charge. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
 
 A helper's page. Script: `lemmas/bounce_inside.py` (8 checks, 10 mutants). The small hole's write is 600 s here; the
 helper's first run had 26 s, which belongs to the large one.

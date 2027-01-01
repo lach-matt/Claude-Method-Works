@@ -1,4 +1,9 @@
 # A second winding for the filling: yes, if the two aren't equal (issue #7, entry 8175103872)
+
+*[Item 1033, which light is meant here. Its sums use: X-rays led along a gap between two walls of charge, 5.11 keV a
+quantum (quick electrons that are bent or stopped could make them; the page doesn't say who does).
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29; one hand. No second reader yet.]* Script: `lemmas/grip_948.py` (7 checks, 7 wrong
 versions, all caught; 3 s each way). The guide and its bends are `grip_946.py`'s; the rest is new. No search. **Words and
 signs** as in `GRIP-946.md`. *F, M*: the pull and twist that close the guide's ends, 3.26451 TN and −1334.41 N m. *Lay*:

@@ -1,4 +1,9 @@
 # Which laws of the bulk were chosen? (item 962 with 963, part B: 633 to 699, 804 to 827, 839 to 857)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight or light's
+strength, 1/137 with us. «your light field» is a field of little weight; «how light fades» is light's strength off our
+plane. (`LIGHTKINDS-1033.md`)]*
+
 Second reader: `LAWS-962.md`, one folder up; where the two differ that one holds, and its word list is the final one.
 Table: `LAWS-962-B.tsv` (72 rows, worst first); own check: `dims.py`. No page or row was changed.
 

@@ -1,4 +1,10 @@
 # How gravity behaves at the edges of regions, and whether an edge explains the hint (item 914)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); the oldest light in our sky (heat of the hot start). Elsewhere the word
+means small weight or a ray or a cone at light's pace. «light wave» here is a wave of gravity with next to no weight.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-EDGES-914.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/edges_gravity_914.py` (g1 to g22, own code, 22 broken copies, all caught, 2 s). Table:
 `EDGES-GRAVITY-914.tsv`. No search. Pairs: smallest; largest ℓ. 441, 459, 746, 908 hold. READ: opened by me in the

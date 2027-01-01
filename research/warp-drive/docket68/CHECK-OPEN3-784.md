@@ -1,4 +1,10 @@
 # The second reader on ENERGY-785 and OPEN-SHARED-784 (items 784 to 789)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means small
+weight. README's energy taken to come out as light; its energy books stand in any form. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static or at rest of the
 bulk, it means one arrangement held fixed for the sum. Where it says rest state, or quiet of the bulk, it means the
 lowest state: the least motion, and never none.]*

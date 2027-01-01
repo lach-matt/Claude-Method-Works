@@ -1,4 +1,8 @@
 # Signs for the formal statements
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight or light's
+pace. «kinds of light» are ways to swing of every free wave that counts. (`LIGHTKINDS-1033.md`)]*
+
 *Bind a letter in the statement if it isn't here. Don't give these another sense.*
 | sign | is |
 |---|---|

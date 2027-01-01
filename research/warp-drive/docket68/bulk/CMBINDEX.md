@@ -1,4 +1,7 @@
 # The spectra index against the background radiation (M-RULINGS item 142; READ and computed; verified once; not seated; 2026-10-07)
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start); light in the
+colour of one step (a charge that steps down in an atom, a molecule or a core, or a spin that flips). Elsewhere the
+word means small weight. It looks for an element's own steps in the oldest light. (`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(… not verified; not seated; 2026-10-07)". The first draft carried three physics over-claims and a
 defect test that compared the channel equation with itself; all are corrected, and a comb search is added (History).

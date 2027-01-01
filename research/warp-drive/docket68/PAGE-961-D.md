@@ -1,4 +1,10 @@
 # Do our walls follow from the theories of eight directions already in print? (item 961, direction D)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); a light field of the whole bulk (a premise; charges would make its waves, as they make
+ours). Elsewhere the word means light's pace or light's strength, 1/137 with us. «a light for each sheet» is print's
+field of charge on a wall. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `FOURWAYS-961.md`; its corrections are worked in and marked Q2.]*
 `lemmas/page_961_d.py` (d01 to d19, own code; 19 broken copies caught); `lemmas/Print961.lean` (core; 6 refused);
 `PAGE-961-D.tsv`; each quotation was looked up in its paper. `PRE-961-D.txt` was sealed before I opened

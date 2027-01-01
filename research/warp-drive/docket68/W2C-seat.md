@@ -1,4 +1,6 @@
 # W2C-seat — the S5 seat route, as concrete as the board allows (DOCKET 68, wave 2)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace. A plain
+message at light's pace, whatever carries it. (`LIGHTKINDS-1033.md`)]*
 
 Not seated. Instrument: `seat.py` (`--selftest`: 47 of 47 pass; 26 CONTROLS, 16 GROUND, 5 STRUCTURAL not counted, so
 42 of 42 counted; *wave 2 first said* 44 of 44 with 13 GROUND -- the W2-fix pass, section G, added three GROUND checks).

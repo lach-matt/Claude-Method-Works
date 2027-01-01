@@ -25,6 +25,7 @@ import random
 import sys
 
 import numpy as np
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 sys.dont_write_bytecode = True
 MUT = None
@@ -535,14 +536,14 @@ def k16():
     here = os.path.dirname(os.path.abspath(__file__)); up = os.path.dirname(here)
     p = os.path.join(up, "CHECK-BIRTHS-896.md")
     if not os.path.exists(p): return True, "no page yet"
-    text = open(p, encoding="utf8").read(); lines = text.split("\n")
+    text = unlit(open(p, encoding="utf8").read()); lines = text.split("\n")
     long_ = [i + 1 for i, x in enumerate(lines) if len(x) > 121 and not x.startswith("|") and "http" not in x]
     flat = lambda t: re.sub(r"\s+", " ", t); bad = []; n = 0
     for x in lines:
         q = re.match(r"\| \*\*In `([^`]+)`:\*\* \| (.*) \|$", x)
         if not q: continue
         spots = [os.path.join(up, q[1])]
-        t = flat(open(next(f for f in spots if os.path.exists(f)), encoding="utf8").read())
+        t = flat(unlit(open(next(f for f in spots if os.path.exists(f)), encoding="utf8").read()))
         t = re.sub(r" ?\*?\((Q2|896)\)\*?", "", t)
         for old, new in re.findall(r"«([^»]*)» → «([^»]*)»", q[2]):
             n += 1; old, new = (flat(y.replace("¦", "|")) for y in (old, new))

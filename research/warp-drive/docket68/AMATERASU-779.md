@@ -1,4 +1,8 @@
 # The Amaterasu particle: what it is, and whether it behaves in a field as electrons do (item 779)
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); a magnet's lines (charge that moves, and spin; no light on its way).
+Elsewhere the word means small weight or a ray or a cone at light's pace. The photon that is ruled out here is one
+grain of light of 2.4e20 eV. (`LIGHTKINDS-1033.md`)]*
 
 *[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-779.md`), and the corrections are in the
 text. The script holds the helper's own numbers.]* Script: `lemmas/amaterasu_779.py` (20 checks, 20 mutants, all caught,

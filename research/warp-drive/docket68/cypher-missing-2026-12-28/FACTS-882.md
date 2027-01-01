@@ -1,4 +1,10 @@
 # Fact sheet: carriers and places of three counts
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start); a field that
+would take hold of neutrons too, «the count's light» (a candidate nobody has seen; every neutron would make it).
+Elsewhere the word means small weight. «lights» there are electrons and neutrinos; «a light of its own» is a field that
+holds on to the count. (`LIGHTKINDS-1033.md`)]*
+
 Every entry is a *carrier* (a kind of thing) in a *place*. What is known of each is given as plainly as possible; "unknown" means that nobody knows, and "free" that any value is allowed. The three counts: **Q** electric charge; **H** heavies (protons and neutrons, opposites below nought); **L** lights (electrons, neutrinos and kin, opposites below nought). **C = H − L.**
 **The places.** P0 our own space, seen by its light. P1 our own space, not seen (things that give no light). P2 our own space beyond the farthest light. P3 the inside of black holes in our space. P4 the other face of our own sheet. P5 the bulk between sheets. P6 a sheet right beside ours, sharing our gravity ever since the start. P7 a sheet apart from ours, that came from one start with ours. P8 a sheet apart, with a start of its own. P9 our own past, before the start as we reckon it.
 | no. | carrier, place | each bears (Q, H, L) | surplus known? | how many (per grain of old light) | does it weigh | may charged things be there | how it could have got there | bounds |

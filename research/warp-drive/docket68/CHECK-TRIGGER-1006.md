@@ -1,4 +1,10 @@
 # Second reading of TRIGGER-1006 (does the README's arrival start the build at position n; row R5)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). The README is taken for light;
+the row stands in whatever form its energy comes. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* My own sums came first (`work/own1.py`, `own_notes.txt`), then the page. M's 1009 came in meanwhile; I
 don't work it, only test the words against it. `lemmas/check_trigger_1006.py` (own code, k01 to k17; 19 broken copies
 caught), `lemmas/CheckTrigger1006.lean` (core, 6 theorems; 6 false copies refused; **[L]**). The page's own program and

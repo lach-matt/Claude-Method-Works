@@ -1,4 +1,12 @@
 # Second reading of the rows written twice: part C, the theorem's statement, and the whole (items 998, 1003, 1004)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); the hole's glow (made at the hole's edge by known law,
+never seen for a hole; 2 to 7 parts in 100 of it are light); magnetic lines through the hole, tube or street (no light
+on its way; what puts and keeps them there isn't known). Elsewhere the word means small weight or light's pace. «the
+README's light» goes in and comes out; its counts of bits don't need it. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* `check_f_c.py` (own code, c01 to c13, a broken copy of each caught), `CheckRowsC.lean` (core, 10
 theorems), `CHECK-F-C.tsv`, `STATEMENT-F2.md`, `PREMISES-F2.tsv`. Their program, Lean and form pass. A *body*: 1.3e28
 bits by the written table, 2.5e28 by the long code. *Beat*: light's time over the hole's radius.

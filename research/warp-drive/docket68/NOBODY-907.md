@@ -1,4 +1,9 @@
 # Every "nobody has ..." of ours, held against M's rule: where we can test it ourselves, we test it (item 907)
+
+*[Item 1033, which light is meant here. Its sums use: light's unrest in empty space (needs no maker); the hole's glow
+(made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word
+means light's pace or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-NOBODY-907.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/nobody_907.py` (a1 to d1, own code; 9 checks, 9 broken copies, all caught; 10 s each). Table:
 `NOBODY-907.tsv`, one row a sentence, with old words and new. No search outside. 441, 459, 746 hold. *Closed here: how a

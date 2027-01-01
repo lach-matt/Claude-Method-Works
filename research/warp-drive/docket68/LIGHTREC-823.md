@@ -1,4 +1,9 @@
 # The light within the bulk: what the record already says (item 823)
+
+*[Item 1033, which light is meant here. Its sums use: a light of the bulk that isn't ours, M's primordial light (a
+hypothesis; as unrest it needs no maker, as something that travels none is known). Elsewhere the word means small
+weight, light's pace or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
 it means the lowest state: the least motion, and never none.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LIGHT-823.md`, 3, who opened 24 of its places; additions marked

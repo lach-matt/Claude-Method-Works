@@ -1,4 +1,6 @@
 # No tolerance, and an encoding in what every universe shares (M-RULINGS item 146; deduced and computed; verified once; not seated; 2026-10-07)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's strength, 1/137
+with us. «light» in H-ALPHA-IS-LIGHT and H-LIGHT-INVARIANT is light's strength, 1/137. (`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(… not verified; not seated; 2026-10-07)". The first draft claimed a molecule's equilibrium geometry
 as an exactly realizable invariant, and offered no-cloning as support for "only one"; both were wrong (History).

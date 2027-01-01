@@ -1,4 +1,9 @@
 # Light shared evenly between the two planes: does it pull them together, and how hard? (item 781)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light in very strong magnetic
+lines (made as any light; never measured in lines so strong); light turned into gravity's wave and back (by strong
+magnetic lines; known law, never seen). The README is taken for light on both planes; the law holds for any light in
+lines. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page, 2026-12-27, corrected by its second reader, `CHECK-EVEN-781.md`: the new pull is real, and it doesn't
 hold the neck sideways.]* Script: `lemmas/even_781.py` (14 checks, 14 mutants, all caught, 6 s each; own code). Labels

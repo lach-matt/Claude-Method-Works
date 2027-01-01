@@ -1,4 +1,8 @@
 # The second reader on gravity and ℓ, one verdict (items 911, 912: ell, ellprint)
+
+*[Item 1033, which light is meant here. Its sums use: the field with three marks (no light; put in by hand, no maker
+known). No maker of this field is known; the page finds that it can't set ℓ. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* `lemmas/check_ell_912.py` (own code, before I opened theirs; k01 to k20, 20 broken copies
 caught, 2 s; `--words` tries section 8). `lemmas/Check912.lean` (Lean 4.33, core only; 7 broken copies refused). Theirs
 run: 17 and 14 checks, broken copies caught, their Lean passes. **READ by me:** 2409.03006; 1801.05826; 2601.20286;

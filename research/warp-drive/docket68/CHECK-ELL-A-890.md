@@ -1,4 +1,10 @@
 # Second reader A on item 890: where ℓ comes from (SOURCE), its roads (INDEX), what is measured (DIRECT)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); a field that would take hold of neutrons too, «the count's light» (a
+candidate nobody has seen; every neutron would make it). Elsewhere the word means small weight or light's strength,
+1/137 with us. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* `ELL-SOURCE-890.md` (S), `ELL-INDEX-890.md` (I), `ELL-DIRECT-890.md` (D). Script:
 `lemmas/check_ell_a_890.py` (k1 to k22, 22 broken copies, all caught; own code, begun before I opened theirs; k17 takes
 the Seattle balance from the record's instrument). READ by me, in passages: 2510.18975, 2604.26009, hep-ph/0608208,

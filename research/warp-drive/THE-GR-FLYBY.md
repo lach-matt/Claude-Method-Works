@@ -1,4 +1,7 @@
 # THE GR FLYBY
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means a ray or a cone at light's pace. «Photon» here is the limit of anything
+without rest mass. (`LIGHTKINDS-1033.md`)]*
 
 ### Discharging the one soft number, and the bound that dissolves when you do
 

@@ -1,4 +1,10 @@
 # ℓ from all sides, laid over one another (item 890)
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it); a light of the bulk that isn't ours, M's primordial light
+(a hypothesis; as unrest it needs no maker, as something that travels none is known). Elsewhere the word means small
+weight. «our light field» is a field of small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[The board, 2026-12-28.]* Drawn from six pages by six helpers and two second readers: `ELL-INDEX-890.md`,
 `ELL-SOURCE-890.md`, `ELL-DIRECT-890.md`, `ELL-HOLES-890.md`, `ELL-SKY-890.md`, `ELL-MATTER-890.md`;
 `CHECK-ELL-A-890.md`, `CHECK-ELL-B-890.md`. Every number here is theirs, after the readers' changes. *Mine, and unread

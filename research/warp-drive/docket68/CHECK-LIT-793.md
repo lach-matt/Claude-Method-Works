@@ -1,4 +1,9 @@
 # Second reader of LIT-793.md: what is in print on coming out of the far side (item 793)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. The light is a ray that crosses the meeting face; no colour is
+used. (`LIGHTKINDS-1033.md`)]*
+
 Script: `lemmas/check_lit_793.py` (L1 to L14, 14 mutants, all caught, 4 s each; own code). Units and labels as in the
 record. Opened: the brief's nine papers and 2009.05016, 2409.02951, 1206.3903, 2612.34919, gr-qc/9607079. *Not opened:*
 2608.15740 (Q13), the rest of its table. Nothing is ruled out (746). *Coupled sides, reading at n: closed here.*

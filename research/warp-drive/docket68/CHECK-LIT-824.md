@@ -1,4 +1,10 @@
 # CHECK-LIT-824: second reader of LIT-824.md
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); light's unrest in empty space (needs no maker). Elsewhere the word
+means light's pace. Light here is a weightless wave whose shape gravity may mirror; no colour is used.
+(`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says rest state, or quiet of the bulk,
 it means the lowest state: the least motion, and never none.]*
 *[A helper who didn't write the page, 2026-12-28. 13 works opened again (one twice), 2 searches.

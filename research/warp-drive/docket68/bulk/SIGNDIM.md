@@ -1,4 +1,6 @@
 # The sign of energy by dimension (M-RULINGS items 74–78; READ, then modelled by deduction; verified once; SEATED 8l; 2026-10-05)
+*[Item 1033, which light is meant here. No sum here relies on light. A ray's bend beside a mass.
+(`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(M-RULINGS items 74–76; READ, then modelled by deduction; not verified; not seated; 2026-10-05)"; then "(M-RULINGS items 74–78; READ, then modelled by deduction; verified once; not seated; 2026-10-05)".
 

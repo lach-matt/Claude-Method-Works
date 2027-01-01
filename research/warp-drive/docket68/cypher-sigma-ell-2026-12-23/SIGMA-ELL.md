@@ -1,4 +1,6 @@
 # σ and ℓ, put to the cypher program (item 647)
+*[Item 1033, which light is meant here. No sum here relies on light. «by light» is the heat left over in the oldest
+light. (`LIGHTKINDS-1033.md`)]*
 
 M, 647: "Lets ask the cypher program about σ and ℓ".
 

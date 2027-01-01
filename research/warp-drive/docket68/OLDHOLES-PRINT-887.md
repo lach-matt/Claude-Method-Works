@@ -1,4 +1,12 @@
 # Old small holes in outside art (item 887, print)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); the oldest light in our sky (heat of the hot start); light on its way
+(made by charges that are pushed or step down, by opposites that end each other, and by heat); a field that would take
+hold of neutrons too, «the count's light» (a candidate nobody has seen; every neutron would make it). Elsewhere the
+word means small weight or light's pace. Its last step leans on the count's light, an «if»; nobody has seen it.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-OLDHOLES-887.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/oldholes_print_887.py` (p1 to p10, 10 broken copies, all caught). Sources, 87: `OLDHOLES-PRINT-887.tsv`.
 **READ**: opened, in passages; *(x)*: abstract or extract; [rec]: the record had it. Pairs: smallest; largest ℓ. 441,

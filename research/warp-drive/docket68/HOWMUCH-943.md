@@ -1,4 +1,9 @@
 # How much does position n's sky weigh on ours, for how long, and by whose measure? (item 943)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the oldest light in our sky (heat of the hot start). Elsewhere the word means small weight or light's
+pace. That light weighs the same at every depth holds for any warmth that moves as light does. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-WEIGH-943.md`; its corrections are worked in and marked Q2.]*
 `lemmas/howmuch_943.py` (m01 to m17, own code; 17 broken copies, all caught); `lemmas/HowMuch943.lean` (core; 9 refused);
 `HOWMUCH-943.tsv`. 441, 459, 746, 859, 908 hold; a sum on the bulk takes one arrangement, held fixed for the sum. READ:

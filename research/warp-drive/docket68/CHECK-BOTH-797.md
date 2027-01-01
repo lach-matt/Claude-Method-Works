@@ -1,4 +1,8 @@
 # Second reader: one object, black and white at once (BOTH-797; LIT-797, its parts 3 to 5)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). «Light's turn» is the turning of ways at light's pace; no colour is used. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-27.]* Read: `BOTH-797.md` with its script (16 of 16 pass here), `ONE-798.md`, `LIT-797.md`. Script:
 `lemmas/check_both_797.py` (K1 to K15, 15 mutants, all caught, 1 s; own code). No search; seven papers opened (P2, P3,
 five of LIT's). Words and labels as there; 746 holds. *How shares are found or read, coupled sides, quiet states: closed

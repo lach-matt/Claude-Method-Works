@@ -1,4 +1,11 @@
 # Second reader on FOOT-890 and FLOOR-898: the Higgs in our own plane, and what leaned on ℓ's old lower end
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); the hole's glow (made at the hole's edge by known law, never seen for a
+hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means small weight. One line lets the README's light
+turn into pions; the result stands without. «As light does»: as light's field is held to our plane.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-28.]* Script: `lemmas/check_floor_898.py` (k1 to k18, 18 broken copies, all caught; own code, begun before I
 opened theirs). READ by me: 2608.10833 (whole), 2604.26009, 1809.05089, 2209.05504 (in passages). 441, 459, 746 hold.
 Pairs: smallest; largest ℓ, 0.667 nm; 10.607 μm. Words (*M, pull, hold, strength*) as in FOOT. **Verdict.** *Both pages

@@ -1,4 +1,8 @@
 # The second reader on "two bodies of mass that swing as a pair" (item 904, pair)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight or light's
+pace. No light in its sums. (`LIGHTKINDS-1033.md`)]*
+
 Script: `lemmas/check_pair_904.py` (own code; c1 to c18; 18 broken copies, all caught; 1 s; `--words` tries section 6).
 P: `PAIR-BODIES-904.md`; its script and its Lean file run as told. **READ**: opened by me, in passages; *(abs)*:
 abstract only. 441, 459, 746 hold. Words as in P. **Sets.** *Parts*: gravity's 36. *Bulk's moves*, *table's moves*:

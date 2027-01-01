@@ -1,4 +1,11 @@
 # What turns the light at the meeting place (item 823)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means light's pace. The README is taken for
+light; the bill is the shape's, whatever travels, stands. Here the README itself goes in and across as light, as was
+thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-TURN-823.md`; its corrections are worked in and marked X.]* Script:
 `turn_823.py` (T1 to T16, 16 mutants, all caught, 6 s; own code). No search. Nothing is ruled out (746), no ruling is a
 proof (441). *Closed here: how shares are found or read, coupled sides, light that keeps a face quiet.* **Words.**

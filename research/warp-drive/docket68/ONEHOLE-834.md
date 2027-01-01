@@ -1,4 +1,10 @@
 # The one hole that both planes run into: is it steady, and what happens when it is let go? (items 828, 830 to 834)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); anything that moves as light does, of whatever kind (so no maker has
+to be named). Elsewhere the word means light's pace or light's strength, 1/137 with us. «plain light» here is light's
+plain law for the hole's lines; what loads them isn't told. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-ONEHOLE-834.md`; its corrections are worked in and marked O2.]*
 Script: `lemmas/onehole_834.py` (o1 to o15, 15 wrong versions, all caught, 34 s and 33 s; own code). No search. Nothing
 is ruled out (746), no ruling is a proof (441). *Closed here: how shares are found or read, coupled sides, light that

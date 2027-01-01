@@ -1,4 +1,7 @@
 # Your PDF "Theoretical Astrophysics & Cosmology Overview" against the open questions (READ and computed; not verified; not seated; 2026-10-09)
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start); light in the
+colour of one step (a charge that steps down in an atom, a molecule or a core, or a spin that flips).
+(`LIGHTKINDS-1033.md`)]*
 
 You added this two-page PDF to the Drive warp folder (id `1ApASk0x71rO8IhdM8QJTMMFBZVLxaQOi`, 2026-10-08) with:
 *"read and consider if it answers any current questions, if not, you may disregard it"*. A board agent read it in full

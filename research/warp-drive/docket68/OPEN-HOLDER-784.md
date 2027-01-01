@@ -1,4 +1,13 @@
 # Open items again: what holds the corridor, and how it opens (item 784, lot HOLDER)
+
+*[Item 1033, which light is meant here. Its sums use: light in very strong magnetic lines (made as any light; never
+measured in lines so strong); light turned into gravity's wave and back (by strong magnetic lines; known law, never
+seen); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has known
+makers, what would send them all isn't known); magnetic lines through the hole, tube or street (no light on its way;
+what puts and keeps them there isn't known). Elsewhere the word means small weight or light's strength, 1/137 with us.
+README's light handed over; «0.59 at most» hangs on light, the tube doesn't. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-27. Second reader for N1, B03, N3 and the map's words: `CHECK-CENTER-784.md`; its corrections
 are marked C4.]* Script: `lemmas/open_holder_784.py` (H1 to H12, 12 mutants, all caught, 14 s each; own code). Words for
 the map: `OPEN-HOLDER-784.tsv`. Labels as in the record. Pairs: smallest and largest ℓ. No search. Nothing is ruled out

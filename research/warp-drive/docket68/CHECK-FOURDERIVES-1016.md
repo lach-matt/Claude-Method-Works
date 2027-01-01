@@ -1,4 +1,12 @@
 # The field in eight from our four: both roads checked and laid side by side (item 1016)
+
+*[Item 1033, which light is meant here. Its sums use: a light field of the whole bulk (a premise; charges would make
+its waves, as they make ours); a magnet's lines (charge that moves, and spin; no light on its way); light shut in a
+box, as in an oven (electrons that swing in step); heavier copies of our light (not seen; very hard knocks would make
+them, if light has room in a hidden way). Elsewhere the word means small weight, a ray or a cone at light's pace or
+light's strength, 1/137 with us. All of it hangs on an «if»: that light is a field of the whole bulk (LIGHT8).
+(`LIGHTKINDS-1033.md`)]*
+
 *[Second reader's page, 2027-01-01.]* Checks `BOX-1016.md` (first road, an oven) and `MAGNET-1016.md` (second road,
 magnets). My own sums stood on paper (not seated) before I opened either. `lemmas/check_fourderives_1016.py` (own code,
 k01 to k18; 20 broken copies caught; 5 s, 7 s), `lemmas/CheckFourDerives1016.lean` (core, 7 theorems; 6 false copies

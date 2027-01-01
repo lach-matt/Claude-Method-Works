@@ -1,4 +1,10 @@
 # The hill at position n: what can climb it, and what behaves like light (item 751)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light in very strong magnetic
+lines (made as any light; never measured in lines so strong); the README as charge along the lines (no light; what
+sends it isn't known); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them
+there isn't known). Elsewhere the word means light's pace. The README was light; the hill itself is exact for light of
+any colour. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 751: "Yes, work out the hill at position n. But look not only at light but whatever else can and may climb that hill.
 And what of those behaves like light".

@@ -1,4 +1,9 @@
 # Two bodies of mass that swing as a pair: does gravity make them share, and could it be seen? (item 904, pair)
+
+*[Item 1033, which light is meant here. Its sums use: the electric pull (made by charge that is there; no light on its
+way). Elsewhere the word means small weight. «light's pull» here is the electric pull of charges; the page is about
+gravity's. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-PAIR-904.md`; its corrections are worked in and marked Q2.]* Files:
 `lemmas/pair_bodies_904.py` (b1 to b22, 22 broken copies, all caught; 1 s), its `.tsv` (all numbers; 27 rows of
 sources), `lemmas/Pair904.lean` (Lean 4.33, core only, no gaps). READ: opened by me at the place named; *(x)*: extract

@@ -1,4 +1,9 @@
 # Does a wider hole do away with sharing beforehand? (item 734)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the hole's glow (made at the
+hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means light's
+pace. The README is taken for light; 1.9 to 4.0 N hang on it, more room doesn't. Here the README itself goes in and
+across as light, as was thought before 1024. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 734: "And lets keep working the open items". This is one of them, open since 702 and 730. It is worked in amounts
 only: bits, energy, width, time. Nothing here is about who holds a share, or about reading one.

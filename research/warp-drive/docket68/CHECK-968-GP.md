@@ -1,4 +1,9 @@
 # Second reading of FIND-968-G and FIND-968-P (item 968, GP)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight or a ray or a cone at light's pace. The one sum is for a
+weightless field of one number; gravity's own waves aren't worked. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader's page, 2026-12-29.]* `lemmas/check_968_gp.py` (c01 to c14, own code; 14 broken copies caught; 1 s);
 `lemmas/Check968GP.lean` (core, 8 theorems). Theirs run again: 22 of 22, 32 of 32, all broken copies caught, both Lean
 files pass. READ: opened by me, p. is the PDF's. *Grain*: the eight-way least length. 441, 459, 746 hold.

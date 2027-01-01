@@ -1,4 +1,8 @@
 # Which laws of the corridor's second half were chosen? (items 962 and 963, part D)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight or light's
+strength, 1/137 with us. «how light fades» is light's strength off our plane. (`LIGHTKINDS-1033.md`)]*
+
 Second reader: `LAWS-962.md`, one folder up; where the two differ that one holds, and its word list is the final one.
 One hand. Table: `LAWS-962-D.tsv` (65 laws, worst first). Pages: items 756 to 803 and 828 to 838, 137 of them. 33 were
 read whole; the rest by their list lines and by a search for "assumed", "by hand", "chosen" and "recalled". *T*:

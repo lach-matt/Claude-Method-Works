@@ -1,4 +1,10 @@
 # Second reader on AMOUNT-760, OPEN-ENDS-761 and OPEN-BOUNCE-761 (item 760)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); plain light that somebody at
+position n sends back (any pushed charge or heat could make it; who would send it isn't known). The README is taken for
+light; floor and bills aren't worked for charge on lines. The «last flash» is plain light from n's sky, and not the
+flash that makes the hole; its sender isn't known. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[Handed in 2026-12-27; every change at its end was made in the three pages the same day.]*
 

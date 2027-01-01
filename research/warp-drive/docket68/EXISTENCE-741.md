@@ -1,4 +1,9 @@
 # What kind of thing our corridor is, and what a theory of its existence has to show (item 741)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means light's pace or a ray or a cone at
+light's pace. The README is taken for light; the marks and the count stand without. (`LIGHTKINDS-1033.md`; the README
+as charge: `CHARGEREADME-1033.md`)]*
 
 M, 741: "And does our corridor perhaps describe a different type of blackhole/wormhole/whitehole that we can formalize a
 theory of existence for?"

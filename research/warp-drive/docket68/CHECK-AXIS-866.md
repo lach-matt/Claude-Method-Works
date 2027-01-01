@@ -1,4 +1,12 @@
 # The second reader on AXIS-866 (the rulers that the map lacks; item 866, 2)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); the bulk's magnetic filling, loose magnetic charge that keeps light on
+our plane (a premise; no light on its way; nothing known makes it); a light field of the whole bulk (a premise; charges
+would make its waves, as they make ours). Elsewhere the word means small weight, light's pace or light's strength,
+1/137 with us. Light's field is held to our plane by a filling of magnetic poles, which nobody has seen.
+(`LIGHTKINDS-1033.md`)]*
+
 Script: `lemmas/check_axis_866.py` (k1 to k14, own code, 14 broken copies, all caught, 2 s each way; `--long`, 45 s,
 runs 633's own functions). A is the page, N `NEUTRON-866.md`, NC its check. Labels as there; pairs: smallest; largest ℓ.
 *Thickness*: our plane's, ħ/Mc. **Verdict.** *Ruler one stands as an amount, not yet as a leak: by 843 the leak as A has

@@ -1,4 +1,12 @@
 # CHECK-GAPS-824: second reader of `GAPS-824.md`, its tables and its script (items 824 to 827)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); gravity's waves in the bulk (made by pushed masses and by the hole's
+edge; not seen; no light); light turned into gravity's wave and back (by strong magnetic lines; known law, never seen).
+Elsewhere the word means small weight or a ray or a cone at light's pace. One sum uses the README's old quantum; the
+result stands without it. «Form 5's light» is gravity's wave in the bulk as it looks from our plane.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_gaps_824.py` (H1 to H8, R1 to R6; 14 wrong
 versions, all caught; own code). Theirs: 19 of 19. No search. 746, 441 hold. Pairs: smallest; largest ℓ. *How shares are
 found or read: closed here.* *Forms 4 and 5* are `CLAIM-824.md`'s: section 4 holds **if that page's own check holds**.

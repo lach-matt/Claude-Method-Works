@@ -1,4 +1,7 @@
 # Does the coin's throat stand still? (item 760, claims A, B and C)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. The lines are a throat's; light only tests the hill.
+(`LIGHTKINDS-1033.md`)]*
 
 *[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-760-STEADY.md`), and the corrections are
 in the text.]*

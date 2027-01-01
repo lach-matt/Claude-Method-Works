@@ -1,4 +1,7 @@
 # Near zero, not zero: 654 revisited (item 673)
+*[Item 1033, which light is meant here. Its sums use: free waves of every known kind (made by heat or at the hole's
+edge; light is 2 of their 106.75 ways). Elsewhere the word means light's pace or a ray or a cone at light's pace. The
+result is for any wave that our plane catches, not for light alone. (`LIGHTKINDS-1033.md`)]*
 
 M, 673, quoting the board: "At 654 you set gravity's own part on our plane to zero. - true, but we need to revisit
 this as gravity can never be 0, only near zero...it can appear to be zero because of scaling"

@@ -1,4 +1,9 @@
 # CHECK-THIRD-829: second reader of the third edition of the one statement (item 829)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). The light that leaves is the hole's energy let go; anything without rest mass will do.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write it, 2026-12-28. Only what moved.]* Script: `lemmas/check_third_829.py` (own code; 10 checks,
 10 of 10 mutants seen, 8 s). 441, 459, 746 hold. *Closed here: which partner, how shares are told apart, the reading at
 n.* **Verdict.** *The mending holds, but for one new verdict and some words.* M's shape is right: 60, 0, 27. The one new

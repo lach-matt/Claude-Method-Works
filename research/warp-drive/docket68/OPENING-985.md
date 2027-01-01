@@ -1,4 +1,11 @@
 # The two faces as openings in the edge, no part of either position (items 985 and 986)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); light on its way (made by charges that are pushed or step down, by
+opposites that end each other, and by heat). Elsewhere the word means light's pace. README's light turned back at n's
+hill; charge on lines has none. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-29.]* Second-read: `CHECK-OPENING-985.md`; its corrections are worked in. `lemmas/opening_985.py` (own code,
 z01 to z18; 18 broken copies caught), `lemmas/Opening985.lean` (18 theorems, Lean 4 core; 6 false copies refused;
 **[L]**), `OPENING-985.tsv`. READ: opened by me, page of the pdf; *record*: READ or worked there. 441, 746, 908, 971,
@@ -50,7 +57,7 @@ before. The board's open throat (record: no face at all) is another thing (0, 1)
 | what waits | gone by law? | by what the words mean? | what would take it away |
 |---|---|---|---|
 | n's own matter and light | no: it is in n's sky, never at the face | no: it waits *because* nothing is taken | none near (984, another page) |
-| the README's own light, turned back at the hill, 2.5 to 9 in 100 (record) | no: once out it is in n's sky | hardly: it has been let out | charge on lines has no hill (record) |
+| the README's own light, turned back at the hill, 2.5 to 9 in 100 (record) | no: once out it is in n's sky | hardly: it has been let out | charge on lines has no hill (record); by rest mass 6e-9; 4e-6 of the electrons' energy and 2 to 4 in 100 of all kinds' alike still turn back far out (1033) |
 | the empty sky's debt, "its own pull" (745), 99 in 100 of it laid down over 0.03 r out (record) | no: it is n's sky's answer to the weight | no | a state of light: closed here |
 - *Also on record:* light that the turn stirs up (18 clocks, 734), our own glow that comes through (743), charge that
   turns far out (850), the bulk's waves. - **It ends the README's way, not the opening.** Print: "an event horizon

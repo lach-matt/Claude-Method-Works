@@ -7,6 +7,7 @@ s01 to s12 are own sums on part two.  No sum goes past an edge where a start sto
 Units in the sums: the hole's radius (or the bulk's bend) and light's speed are one, unless said.  mpmath only."""
 import sys, os, re, glob, math, hashlib, collections, itertools, random, subprocess, tempfile
 import mpmath as mp
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 mp.mp.dps = 40
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = next(p for p in [os.environ.get('DOCKET68', ''), os.path.dirname(HERE)]
@@ -18,7 +19,7 @@ def find(name):
 F, G, N, L = 'falls', 'stands on another ground', 'was no refusal', 'the row used it as a law of nature'
 W, _c = {}, {}
 def text(f):
-    if f not in _c: _c[f] = open(os.path.join(ROOT, f), encoding='utf8').read()
+    if f not in _c: _c[f] = unlit(open(os.path.join(ROOT, f), encoding='utf8').read())
     return _c[f]
 def reworded():
     "pages that WORDS-982.tsv or a later list has changed since: a line of theirs not found any more was carried, not lost"
@@ -29,7 +30,7 @@ def reworded():
             out |= {l.split('\t')[0] for l in open(os.path.join(ROOT, p), encoding='utf8')}
     return out
 def rows():
-    return [l.split('\t') for l in open(find('CAUCHY-982.tsv'), encoding='utf8').read().rstrip('\n').split('\n')[1:]]
+    return [l.split('\t') for l in unlit(open(find('CAUCHY-982.tsv'), encoding='utf8').read()).rstrip('\n').split('\n')[1:]]
 def at(r):
     "the line of a row as the file stands now, found by the row's words if it has moved"
     T = text(r[0]).split('\n'); n = int(r[1]) - 1; w = r[3]
@@ -113,7 +114,7 @@ def k04(m=0):
     ok = c[F] == 3 and c[L] + was == 5 and c[G] == 8 and all(p == 'RULED-PROOF' and was or any(x[0].endswith(p
         + '.md') and x[1] == n for x in P) for p in OVER for n in OVER[p])
     others = [f for f in glob.glob(os.path.join(ROOT, 'lemmas',
-        '*.md')) if os.path.basename(f)[:-3] not in PAGES and RX.search(open(f, encoding='utf8').read())]
+        '*.md')) if os.path.basename(f)[:-3] not in PAGES and RX.search(unlit(open(f, encoding='utf8').read()))]
     for f in others:                                            # the rest only name a theorem or a slice, no edge
         for l in open(f, encoding='utf8'):
             if RX.search(l): ok &= bool(re.search(r'Cauchy.{0,3}Kov?w?|Cauchy (problem|slices|data)|flat Cauchy',
@@ -375,8 +376,8 @@ flat = lambda s: re.sub(r'\s+', ' ', s)
 def words():
     print('switched off: the words are carried (WORDS-982.tsv)'); return 0
     for f in CHECKS: CHECKS[f]()
-    P = open(find('CHECK-CAUCHY-982.md'),
-        encoding='utf8').read(); Q = flat(P); lines = P.rstrip('\n').split('\n'); bad = 0; c = W['count']; e = W['eight']
+    P = unlit(open(find('CHECK-CAUCHY-982.md'),
+        encoding='utf8').read()); Q = flat(P); lines = P.rstrip('\n').split('\n'); bad = 0; c = W['count']; e = W['eight']
     want = {'draw': '38 of 40', 'falls': '72 fall', 'other': '101 stand', 'none': '671 were none',
         'law': '51 used it', 'eight': '%d places' % e[0],
             'rows': ', '.join(W['rows'][:-1]) + ' and ' + W['rows'][-1], 'alone': '%.3f' % W['alone'], 'end': '0.166',
@@ -394,8 +395,8 @@ def words():
         if not l.startswith('|'): continue
         x = re.match(r'\| \*\*In `([^`]+)`', l); where = x.group(1) if x else where
         for old in re.findall(r'«([^»]+)» → (?:«[^»]*»|\*add:\*)', l):
-            p = find(where) if where.startswith('CAUCHY') else os.path.join(ROOT, where); T = flat(open(p,
-                encoding='utf8').read()); k = T.count(flat(old)); n += 1
+            p = find(where) if where.startswith('CAUCHY') else os.path.join(ROOT, where); T = flat(unlit(open(p,
+                encoding='utf8').read())); k = T.count(flat(old)); n += 1
             if k != 1: bad += 1; print('BAD stands %d times:' % k, where, old[:70])
     print('ok ' if n else 'BAD', n, 'old texts, each stands once' if not bad else 'old texts looked up')
     long = [i + 1 for i, l in enumerate(lines) if len(l) > 121 and not l.startswith('|')]; m = P[P.index('**For M, in '

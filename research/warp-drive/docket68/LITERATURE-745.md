@@ -1,4 +1,7 @@
 # 745: is the glow the event horizon, or particles deflecting off the dense stream that is the horizon? What is published
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means small weight or light's pace.
+(`LIGHTKINDS-1033.md`)]*
 
 Labels: READ (how much is in the table), *recalled* (nothing here rests on it), *deduced*. "..." = exact words.
 Reading 1 = the glow IS the horizon. Reading 2 = the glow is particles deflecting off a dense stream at the edge.

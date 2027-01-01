@@ -1,4 +1,6 @@
 # What holds a corridor open, and what opens it: what is published (items 738 and 739)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
 
 M, 738: *The other part of this is, entanglement holds the corridor open. The corridor is essentially a warp bubble
 that moves the README. The "holding open" is the act of momentum building then bouncing and then diminished*

@@ -1,4 +1,6 @@
 # The lot "numerics": O004, O115 to O119, and a solver in time for the throat (item 761, for 760)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
 
 *[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-GAP-769.md`), and the corrections are in
 the text.]*

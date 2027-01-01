@@ -1,4 +1,11 @@
 # Second reader of QONE-939, QTWO-939, CODE-939 and GROW-940: questions 1 and 2, the shorter code, 162 and 163
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); the README as charge along the lines (no light; what
+sends it isn't known); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them
+there isn't known); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100
+of it are light). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* Script: `lemmas/check_questions_939.py` (k01 to k14, own code; 14 broken copies, all caught; 6 s);
 `CHECK-QUESTIONS-939.tsv`. Theirs pass, all four. 441, 459, 746, 908 hold. READ: opened by me, five papers among them.
 Pairs: smallest; largest ℓ. *Closed here: how a side finds or reads its partner; how a list is laid on a share;

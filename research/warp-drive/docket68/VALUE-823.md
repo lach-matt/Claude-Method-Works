@@ -1,4 +1,9 @@
 # VALUE-823: M's own field at a value of its own on each plane: does our dark energy still come out? (item 823)
+
+*[Item 1033, which light is meant here. Its sums use: the separate field of 649 (no light; its source was never told);
+the bulk's own unrest (needs no maker, if the bulk is there; no light to see by). Elsewhere the word means small weight
+or light's pace. «the light field» is 664's, which weighs little, no light. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-VALUE-823.md`; its corrections are worked in and marked X.]*

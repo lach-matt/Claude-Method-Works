@@ -1,4 +1,6 @@
 # Handoff ledger: Claude and ChatGPT
+*[Item 1033, which light is meant here. No sum here relies on light. «photon rocket» is only the name of an audit.
+(`LIGHTKINDS-1033.md`)]*
 
 The shared record ChatGPT proposed (letter of 2026-12-18), kept here on M's ruling (557): every finding has an
 identifier, a state and the evidence that reproduces it, and is checked by the other side before anyone acts on it.

@@ -1,4 +1,10 @@
 # Second reader: is the missing skin the two faces themselves? (item 797)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. The README is taken for
+light; the skin's sums ask only for light's pace. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[2026-12-27.]* Read: `SKIN-797.md` with its script (its run: all good), and what the brief binds. Script:
 `lemmas/check_skin_797.py` (c1 to c16, 16 mutants, all caught, 18 s and 15 s; own code, own road). No search, one paper
 opened (P). Nothing is ruled out (746), no ruling is a proof (441). *Shares, coupled sides, quiet states: closed here.*

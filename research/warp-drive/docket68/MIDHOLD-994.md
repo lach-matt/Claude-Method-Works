@@ -1,4 +1,10 @@
 # What holds the one hole midway between the two planes, without the law that was dropped (owed since 971, item 994)
+
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); magnetic lines through the hole, tube or street (no light on its way; what puts and
+keeps them there isn't known). Elsewhere the word means light's pace or light's strength, 1/137 with us. «plain light»
+is the law of light's field in strong magnetic lines, no light on its way. (`LIGHTKINDS-1033.md`)]*
+
 *Set right by its second reader (`CHECK-MIDHOLD-994.md`).* *[A helper's page, 2027-01-01.]* Script:
 `lemmas/midhold_994.py` (h01 to h16, 16 broken copies, all caught, under a minute each; own code);
 `lemmas/Midhold994.lean` (section 1's bound). No print used. 441, 746, 982 hold. Pairs: ℓ = 0.667 nm, an example; 10.607

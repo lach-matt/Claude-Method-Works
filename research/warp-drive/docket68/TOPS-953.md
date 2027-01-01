@@ -1,4 +1,9 @@
 # One summit to an arrangement, for planes that lean, move or spin; and what a valley is (item 953)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. «light's law» is a law of
+rays and holds for all that is no quicker. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-SHAPE-959.md`; its corrections are worked in, marked (Q2).]*
 `lemmas/tops_953.py` (own code; 25 broken copies caught); `lemmas/Tops953.lean` (core; 13 refused); `TOPS-953.tsv`. 441,
 459, 746, 908 hold. READ: opened by me. Pairs: ℓ = 0.667 nm, an example; 10.607 µm. **Words.** *W*: one over the depth

@@ -1,4 +1,6 @@
 # Evaluating λ1 and δ: methods, the reduction, and the programme
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means a ray or a cone at
+light's pace. «photon sphere» is where a ray can circle the hole: geometry, no light needed. (`LIGHTKINDS-1033.md`)]*
 
 *Status.* Begun D338 (M, 2026-10-30: "deep research this for possible methods of evaluating/calculating/deriving such
 numbers, and then prove them"). Section 2's reduction has been read seven times.

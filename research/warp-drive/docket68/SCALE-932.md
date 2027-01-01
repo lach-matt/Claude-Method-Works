@@ -1,4 +1,8 @@
 # ℓ counted in pixels: the smallest universe as the ruler for all the others (items 932 and 933)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace or light's
+strength, 1/137 with us. Light here is its pace by each universe's own metre and clock. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-SCALE-932.md`; its corrections are worked in and marked Q2.]*
 `lemmas/scale_932.py` (s01 to s23, 23 broken copies, all caught; 1 s). `lemmas/Scale932.lean` (Lean 4.33 core; 11 broken
 copies refused). `SCALE-932.tsv`. 441, 746, 908 hold. READ: opened by me. Pairs: ℓ = 0.667 nm, an example (898); 10.607

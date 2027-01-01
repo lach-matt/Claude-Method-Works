@@ -1,4 +1,9 @@
 # CHECK-RING-828: second reader of `RING-828.md` (what holds the ring, what rests the two planes)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of
+it are light). Elsewhere the word means small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_ring_828.py` (k1 to k13, 13 wrong versions, all
 caught, 30 s; own code). No search. 746, 441, 459 hold. Words, pairs and units as there. *Lines at b*: how dense 676's
 lines are; they last a write up to 1.4 or 1.5, one clock up to 2.9 (READ). *Closed here: how shares are found or read,

@@ -1,4 +1,7 @@
 # The exact centre between two opposite poles, and the skin's tension (item 768)
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known). Elsewhere the word means small weight. Who puts the lines at the
+throat isn't told. (`LIGHTKINDS-1033.md`)]*
 
 *[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-760-STEADY.md`), and the corrections are
 in the text.]*

@@ -346,7 +346,7 @@ def selftest(quiet=False):
     miss = []; WL = words_list()
     for fn, old, new in WL:
         with open(os.path.join(D68, fn), encoding="utf-8") as h: x = h.read()
-        x, old, new = (" ".join(y.split()) for y in (x, old, new))                     # lines may have been filled anew since
+        x, old, new = (" ".join(y.replace("\n> ", "\n").split()) for y in (x, old, new))                     # lines may have been filled anew since
         if x.count(old) != 1 and new not in x: miss.append((fn, old[:40], x.count(old)))
     t("t23", not miss and len(WL) == 40, f"each old text of the 40 changes stands once in its file, or is mended {miss}")
     t("t24", all(3 < least_q(N,e)/readme_q(N,e) < 5 and 2.9 < spot_q(N,e)/least_q(N,e) < 3.2 for e in ELL), "the very least is 4 to 5 times the old colour, a third of «well within»")

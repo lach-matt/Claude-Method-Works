@@ -1,4 +1,9 @@
 # The audit and rebuild of both maps (item 994)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known). «light fades» means the field of the hole's lines beside our plane,
+no light on its way. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29 to 2027-01-01.]* Every sentence of both maps was read against the whole record to item 993 (993 to 997 are
 in the lists), by eleven hands, and every part then by a second one. `MAPAUDIT-994.tsv` has each finding: 1,017 from the
 first pass, 406 from the second readings (86 must, 235 should, 83 may, two not ours to change). Labels: read, not

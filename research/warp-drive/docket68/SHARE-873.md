@@ -1,4 +1,10 @@
 # What does the sharing do to the way: open it, hold it, or neither? (item 873, question 1: the sum)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); gravity's waves in the bulk (made by pushed masses and by the hole's
+edge; not seen; no light). Elsewhere the word means light's pace. Light is one of the carriers counted; any colour,
+squeezed from outside. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-SHARE-873.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/share_873.py` (s1 to s13, 13 broken copies, all caught; own code); numbers: `SHARE-873.tsv`. No search;
 *recalled*: only remembered. 441, 459, 746 hold. *Closed here: how a partner is picked or a share told apart, coupled

@@ -1,4 +1,11 @@
 # GAPS-971: what of the theorem stands on sound ground, what leans on something dropped, and what is owed (item 971)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of
+it are light); the flash that makes the hole (for a body gamma rays; each quantum has known makers, what would gather
+them isn't known). Elsewhere the word means a ray or a cone at light's pace. Calls what makes the hole «the README's
+light»; the sorting of the rows stands. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-29. Six pages and four second readings put into one.]* First hands: `ROWS-971-A.md` (the hole), `-C` (null
 energy and the bulk), `-D` (the bulk's second part, the bits, the statement), `-E` (energies, the README), `-F` (the
 trip); `PREMISES-971.md` (what the 65 laws with a premise stand on). Second readers: `CHECK-971-AC.md`, `-DE`, `-F`,

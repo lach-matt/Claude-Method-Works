@@ -1,4 +1,12 @@
 # The hole in the middle as the README itself, for an instant (items 830 to 834)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there
+isn't known); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has known
+makers, what would send them all isn't known). Elsewhere the word means small weight or light's pace. The README is
+taken for light is one of two cases; charge on the lines carries the answer. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-INSTANT-830.md`; its corrections are worked in and marked I2.]*
 Script: `lemmas/instant_830.py` (P1 to P19, 19 broken copies, all caught, 29 s; own code). Four searches, six papers
 opened. 746 and 441 hold. *Closed here: how shares are found or read, coupled sides, light that keeps a face quiet.*

@@ -1,4 +1,7 @@
 # N1*: the proof
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means a ray or a cone at
+light's pace. «photon sphere» is where a ray can circle the hole; the waves there are gravity's.
+(`LIGHTKINDS-1033.md`)]*
 
 Commissioned at item 522 (N1STAR-LOG.md D7). Labels: **computed** (an instrument here, with a selftest whose mutants
 it catches), **deduced** (an argument written out here, or a standard theorem invoked **READ** with its hypotheses

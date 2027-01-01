@@ -1,4 +1,10 @@
 # One null surface, black here and white there: a kind of its own? how does one begin? what would show it? (item 741)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light with energy below nought (nothing known makes a stream of it; in a laboratory it is there for a
+moment and paid for at once). Elsewhere the word means light's pace or a ray or a cone at light's pace.
+(`LIGHTKINDS-1033.md`)]*
+
 It reads and measures. It decides nothing. **Marks.** READ (whole / pages / extract / abstract). **By us** = our own
 step. Quotes are exact but for symbols and line breaks. Sums are in `lemmas/lit_741.py` (14 checks, 5 mutants, all
 caught; tags T1 to T7). *Spinors* = what electrons and quarks are written with. *The record* = the board's own pages.

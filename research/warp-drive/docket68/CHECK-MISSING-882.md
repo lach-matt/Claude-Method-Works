@@ -1,4 +1,9 @@
 # Second reader on item 882: the missing half and the cypher program
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it). Elsewhere the word means small weight. The count's light is
+an «if» here. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Page read: `MISSING-882.md` (P). Script: `lemmas/check_missing_882.py` (k1 to k15, 16 broken copies, all
 caught). READ: opened in the record; *recalled*: remembered. 441, 459, 746 hold. *Words* as in P. *Hand*: each matter
 kind comes left- and right-handed. *The other hand*: the neutrino's right one, never seen. *Voice*: a language of the

@@ -21,6 +21,7 @@ from fractions import Fraction as F
 os.environ.setdefault("OMP_NUM_THREADS", "1")
 import numpy as np
 from scipy.integrate import quad, solve_ivp
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 sys.dont_write_bytecode = True                                  # the record is read only
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # docket68, where the pages are
@@ -384,7 +385,7 @@ def k15():
     path = os.path.join(HERE, "CHECK-PLANCK-803.md")
     if not os.path.exists(path):
         return False, "page missing"
-    text = open(path, encoding="utf-8").read().rstrip("\n").split("\n")
+    text = unlit(open(path, encoding="utf-8").read()).rstrip("\n").split("\n")
     wide = [i + 1 for i, x in enumerate(text) if len(x) > (120 if not mu("K15") else 60)]
     at = [i for i, x in enumerate(text) if x.startswith("**For M, in plain words.")]
     ok = len(text) <= 118 and not wide and len(at) == 1 and len(text) - at[0] <= 8

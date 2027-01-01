@@ -1,4 +1,10 @@
 # A universe is what those inside it find; from the bulk it is a point on a wave (items 977 and 979)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light on its way (made by charges that are pushed or step down, by opposites that end each other, and
+by heat). Elsewhere the word means small weight, a ray or a cone at light's pace or light's strength, 1/137 with us.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29.]* Second-read: `CHECK-POINT-977.md`; its corrections are worked in. `lemmas/point_977.py`
 (p01 to p23, own code; 23 broken copies caught); `lemmas/Point977.lean` (core, 15 theorems; 6 refused);
 `lemmas/point_977.json`, for a drawing. 441, 746, 908, 971 hold; each sum takes one arrangement, held fixed for the sum.

@@ -1,4 +1,12 @@
 # Which universes sit next to us, and how many (item 788, with 789 and 790)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); light on its way (made by charges that are pushed or step down, by opposites that end
+each other, and by heat); the README, or what its energy comes out as, taken for light (our choice, no find; each
+quantum has known makers, what would send them all isn't known). Elsewhere the word means small weight or light's
+strength, 1/137 with us. A README's light over there, one sentence; the count of neighbours stands without it.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
 never changes, it means all motion at once, with no before and after.]*
 A helper's page. Second reader: `CHECK-NEAR-788.md`; its corrections are worked in and marked C5. Script:

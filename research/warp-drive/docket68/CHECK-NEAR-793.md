@@ -1,4 +1,11 @@
 # Second reader: a turn one least length from the face (items 793, 794)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); light's unrest in empty space (needs no maker). Elsewhere the word
+means light's pace. «the README's own light»; only the sums counted by its quanta hang on it. The unrest that turns the
+light is that of the fields near the face. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 Read: `NEAR-793.md` with its script (run: all good); beside it `QB-793.md`, `LIT-793.md`. Script:
 `lemmas/check_near_793.py` (k1 to k14, 14 mutants, all caught, 11 s; own code). Words and units as on the page. No
 search; two papers opened. Nothing is ruled out (746), no ruling is a proof (441). *Quiet states, coupled sides,

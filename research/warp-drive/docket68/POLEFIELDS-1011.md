@@ -1,4 +1,11 @@
 # Is a magnetic charge two or more of the bulk's fields acting together? (item 1011)
+
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); heavy partners of light (carriers of forces that nobody has seen; no light); the
+electric pull (made by charge that is there; no light on its way). Elsewhere the word means small weight, light's pace
+or light's strength, 1/137 with us. «light» here is the field of charge and whether its lines can end; the makers that
+lack are named. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2027-01-01.]* Second-read: `CHECK-POLEFIELDS-1011.md`. `lemmas/polefields_1011.py` (own code, p01 to
 p21; 21 broken copies caught); `lemmas/PoleFields1011.lean` (22 theorems; 10 false copies refused; **[L]**);
 `POLEFIELDS-1011.tsv`. Each sum takes one arrangement, held fixed. READ: opened by me, page of the pdf. Pairs: ℓ = 0.667

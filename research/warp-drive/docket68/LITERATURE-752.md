@@ -1,4 +1,11 @@
 # Is bulk gravity exactly Einstein's, and what weighs in two places at once: what is in print (item 752)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named). Elsewhere the word means light's pace or a ray or a cone at
+light's pace. README as 4e27 free quanta of light; «some stay behind» hangs on that. (`LIGHTKINDS-1033.md`; the README
+as charge: `CHARGEREADME-1033.md`)]*
+
 It reads. It decides nothing. **Marks.** READ (how much is in the table at the end; "abstract" means only that).
 *Recalled*: from memory, nothing rests on it. **By us**: deduced (tags G1 to S9: `lemmas/lit_752.py`, 18 checks, 18
 mutants, all caught, 1 s). **[rec]**: in the record already. Quotes were copied by hand, exact but for symbols. *Hill* =

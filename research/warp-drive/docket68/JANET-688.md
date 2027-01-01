@@ -1,4 +1,7 @@
 # Why Janet stopped at 120 (item 688)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's strength, 1/137
+with us. «weaker light» means that light's strength, and so the electric pull in atoms, is weaker there.
+(`LIGHTKINDS-1033.md`)]*
 
 M, 688: "Incidently, also look at why Janet claimed 120 elements and not more".
 

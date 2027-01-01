@@ -1,4 +1,10 @@
 # Second reader of PAIRS-948: the list of merged pairs, fitted with a heavier copy of itself (item 948, pairs)
+
+*[Item 1033, which light is meant here. Its sums use: gravity's waves (made by masses that are pushed; no light);
+another universe's own light, or the pace it has there (made by its own charges, if it has any). Elsewhere the word
+means small weight or light's strength, 1/137 with us. The list of pairs is heard by gravity's waves; no light in it.
+(`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_pairs_948.py` (k01 to k20, own code; 20 broken copies caught); its inputs
 `lemmas/check_pairs_in_948.npz` (1.2 MB, my own reduction of the public files) and `lemmas/check_pairs_948.json` (0.02
 MB, made-up lists); `CHECK-PAIRS-948.tsv`. Page first, then my own fit, then its script: 23 checks pass, 23 broken

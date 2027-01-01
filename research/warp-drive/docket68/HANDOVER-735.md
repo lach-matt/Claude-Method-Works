@@ -1,4 +1,9 @@
 # The bounce as a hand-over, state for state, with the light in it (item 735)
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); light's unrest in empty space (needs no maker); light stirred up
+inside the hole (room that changes fast shakes it out of light's unrest; never seen for room). One of two pictures has
+the README as light; the exchange doesn't need it. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 735: "Yes, add those corrections and start on the hand-over, but pertaining to the white hole please consider how
 wormhole lasts considering that in our model the white hole is just a mouth of a wormhole". This page is the hand-over.

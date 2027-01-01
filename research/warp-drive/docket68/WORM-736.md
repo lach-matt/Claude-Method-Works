@@ -1,4 +1,9 @@
 # The catalogue of wormholes, and what holds each one open (item 736, helper "worm")
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light with energy below nought (nothing known makes a stream of it; in a laboratory it is there for a
+moment and paid for at once). Elsewhere the word means small weight, light's pace or a ray or a cone at light's pace.
+«light bent outward» is a statement about rays; «negative light» is no light that anybody knows.
+(`LIGHTKINDS-1033.md`)]*
 
 Table: `WORM-736.tsv` (94 rows). Script: `lemmas/worm_736.py` (69 checks, 6 mutants, 9 s and 40 s). Row names are in
 capitals.

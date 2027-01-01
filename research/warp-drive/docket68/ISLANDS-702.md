@@ -1,4 +1,7 @@
 # Our universe's information, without the islands (item 702, brief 5)
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). «light's longer write» has the README as light; the glow's books
+stand without it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 Bookkeeping of entropies only: nothing is read out, no partner is found. `i3_free.py`: selftest passes, 5 mutants caught.
 

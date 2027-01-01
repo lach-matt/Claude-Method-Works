@@ -1,4 +1,9 @@
 # Does the corridor behave as a fluid in the bulk? (item 713)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the hole's glow (made at the
+hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means small
+weight or light's pace. The README was light; that it drips hangs on it, the fluid laws don't. (`LIGHTKINDS-1033.md`;
+the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 713: "Fluid mechanics....i wonder if the corridor behaves as such within the bulk of 8D"
 

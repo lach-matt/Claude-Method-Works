@@ -1,4 +1,7 @@
 # DOCKET 68 wave 4: what Step 1c left open, priced (verified once, corrected; not seated; 2026-10-05)
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Hard X-rays and gamma rays sent from star to star, some 263 keV a
+quantum for a one-year send. (`LIGHTKINDS-1033.md`)]*
 
 This wave opened on M-RULINGS item 40: "2 then 1 please". It is a D68 wave 4 first, then DOCKET 68's close and the
 Q-1s prior-art gate. Each instrument imports its owners by path (seat, aperture and light through

@@ -1,4 +1,11 @@
 # What M, the record and print say on question 2: what writes the README on the lines? (item 877)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); a magnet's lines (charge that moves, and spin; no light on its way); magnetic lines through the hole,
+tube or street (no light on its way; what puts and keeps them there isn't known). Elsewhere the word means light's pace
+or a ray or a cone at light's pace. The page says itself that no source is known for the charges.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-WRITE-877.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/print_877.py` (b1 to b14, 14 broken copies, all caught). READ: opened, whole or in passages; *(x)*: a
 search's extract; [rec]: the record had it. 441, 459, 746 hold. Pairs: smallest; largest ℓ. *Closed here: how shares are

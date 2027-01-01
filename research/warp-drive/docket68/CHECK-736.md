@@ -1,4 +1,7 @@
 # The figures of items 736 to 740, worked a second time
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means a ray or a cone at light's pace. The README is taken for light once; the
+bound is for all at light's pace. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 What is checked: the twelve points of the brief, against `three_views.py`, `catalogue_736.py`, `momentum_738.py`,
 `building_740.py`, `THREE-VIEWS-736.md` and `HOLDING-738.md`. My script is `lemmas/check_736.py` (13 checks, 13 mutants

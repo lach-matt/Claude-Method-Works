@@ -1,4 +1,9 @@
 # What is in print on a law with a way through, the glow, white faces, strong crossings and small holes (item 743)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means small weight, light's pace or a ray or a
+cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 It reads. It decides nothing. **Marks.** READ (whole / pages / extract / abstract). **By us** = our own step. **[rec]** =
 already named in the record (grep). Quotes were copied by hand, exact but for symbols. Sums: `lit_743.py` (12 checks, 8
 mutants, all caught). *Cold* = no pull at the face (k = 0). *Clock* = r_h/c. *Lumps* = changes that aren't round.

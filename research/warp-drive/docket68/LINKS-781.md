@@ -1,4 +1,6 @@
 # Every other link by which shared bits could pull the planes together (item 781)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). (`LIGHTKINDS-1033.md`)]*
 
 Script: `lemmas/links_781.py` (16 checks L1 to L16, 16 mutants, all caught, 4 s and 6 s; own code). Table:
 `LINKS-781.tsv`. Labels as in the record; pairs: smallest and largest ℓ. Nothing is ruled out (746); no ruling is a

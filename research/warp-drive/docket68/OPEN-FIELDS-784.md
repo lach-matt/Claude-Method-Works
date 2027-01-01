@@ -1,4 +1,9 @@
 # Open items again: the bulk's gravity, our plane, its fields and ℓ (item 784, lot FIELDS)
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it); the separate field of 649 (no
+light; its source was never told); light's unrest in empty space (needs no maker). Elsewhere the word means small
+weight. «the light field» is 664's, «the separate field» 649's: two fields, and neither is light; «light handed over»
+is ours fading and theirs growing (776). (`LIGHTKINDS-1033.md`)]*
 
 *[A helper's page, 2026-12-27. Second reader: `CHECK-OPEN1-784.md`; its corrections are worked in and marked C1.]*
 Script: `lemmas/open_fields_784.py` (12 checks, 12 mutants, all caught, 2 s each). Words for the map:

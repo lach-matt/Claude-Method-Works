@@ -1,4 +1,10 @@
 # LAWS-968: the 215 laws that weren't sound, looked for in print and derived from what is sound (item 968)
+
+*[Item 1033, which light is meant here. Its sums use: a light field of the whole bulk (a premise; charges would make
+its waves, as they make ours); magnetic lines through the hole, tube or street (no light on its way; what puts and
+keeps them there isn't known). Elsewhere the word means small weight or light's strength, 1/137 with us. That light is
+a field of the whole bulk is told there as a premise. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29. Seven pages put into one.]* First hands: `FIND-968-G.md` (gravity), `-B` (the bounce), `-F` (fields and
 light), `-P` (push, pull, ℓ), `-N` (a hole's room and glow), `-K` (matter and counts), `-U` (universes, chance, method).
 Second readers: `CHECK-968-GP.md`, `-BN`, `-FK`, `-U`. **`LAWS-968.tsv`: all 215, each with its last word and its

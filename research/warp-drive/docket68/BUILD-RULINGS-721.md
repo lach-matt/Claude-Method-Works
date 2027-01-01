@@ -1,4 +1,7 @@
 # What M has ruled on the build: from position n's face to the finished copy (item 721)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight or light's
+pace. README written by light, in the account it quotes; it sets that against M's 90. (`LIGHTKINDS-1033.md`; the README
+as charge: `CHARGEREADME-1033.md`)]*
 
 A helper's page, beside `HANDOVER-721.md`.
 

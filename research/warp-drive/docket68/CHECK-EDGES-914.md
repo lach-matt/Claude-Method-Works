@@ -1,4 +1,10 @@
 # The second reader on gravity at the edges of regions (item 914: edges, print)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start); light on its
+way (made by charges that are pushed or step down, by opposites that end each other, and by heat). Elsewhere the word
+means a ray or a cone at light's pace. «The Sun's light» is light from elsewhere that passes close by the Sun and is
+bent. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* `lemmas/check_edges_914.py` (own code, most sums run before I opened theirs; k01 to k18,
 18 broken copies caught, 7 s). Theirs run: 22 and 21 checks, broken copies caught. **READ by me:** hep-th/9910219,
 0207029, 0107086; 2304.05586; 2609.40176; 2609.39039. *The rest of P's 62: not opened.* 441, 459, 746, 908 hold. E, P:

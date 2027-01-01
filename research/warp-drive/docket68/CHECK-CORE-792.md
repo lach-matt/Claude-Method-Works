@@ -1,4 +1,11 @@
 # Second reader: gravity itself at the tube's exact centre, and the piece left there (item 792)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); magnetic lines through the hole,
+tube or street (no light on its way; what puts and keeps them there isn't known). Elsewhere the word means small
+weight. README crosses the tube as light; the hole at the centre stands without it. (`LIGHTKINDS-1033.md`; the README
+as charge: `CHARGEREADME-1033.md`)]*
+
 Read: `CORE-792.md`, `CORE-PIECES-792.md`. Script: `lemmas/check_core_792.py` (K1 to K13, 13 mutants, all caught, 15 s
 each; own derivation and code, nothing imported). Words, labels and pairs as on the pages. No web. Nothing is ruled out
 (746), no ruling is a proof (441), no row moves. *How shares are found, and coupled sides: closed here.* **Verdict.**

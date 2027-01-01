@@ -1,4 +1,12 @@
 # CHECK-INSTANT-830: second reader of `INSTANT-830.md` (the hole as the README itself, the flip in an instant)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known). Elsewhere the word means small weight or light's pace. «the README's
+colour» round a waist; only the shares that pass hang on it. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_instant_830.py` (s1 to s13, 13 broken copies,
 all caught, 30 s; own code, own road). Theirs runs, 19 of 19. Six generic searches, six papers opened. 441, 746 hold.
 Labels, words and pairs as there. *Closed here: how shares are found or read, coupled sides, quiet light.* **Verdict.**

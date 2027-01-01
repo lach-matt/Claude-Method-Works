@@ -1,4 +1,9 @@
 # What matter is here, whether it can cross, and what magnetism replaces (items 680 to 682)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); a magnetic pole's lines (no light on its way; the pole makes them, and nobody has seen one); magnetic
+lines through the hole, tube or street (no light on its way; what puts and keeps them there isn't known). Elsewhere the
+word means a ray or a cone at light's pace. Says light can carry the README in; what matter is stands without it.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 680: "Define what is matter here. The README is currently massless/matterless, only information about the
 matter/mass...is there now an implication that mass/matter can traverse in the same manner as the current README?"

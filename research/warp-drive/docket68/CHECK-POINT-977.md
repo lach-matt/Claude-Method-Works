@@ -1,4 +1,8 @@
 # Second reading of POINT-977 and INOUT-980 (items 977, 979, 980)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* I wrote neither. `lemmas/check_point_977.py` (k01 to k32, own code; 26 broken copies caught);
 `lemmas/CheckPoint977.lean` (core, 8 theorems; 6 false copies refused); `CHECK-POINT-977.tsv`. Theirs all run clean.
 String, twin and fit I had summed before I opened the pages, the rest after. READ: opened by me. 441, 746, 908, 971, 982

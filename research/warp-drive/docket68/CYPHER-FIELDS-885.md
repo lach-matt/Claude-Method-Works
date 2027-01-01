@@ -1,4 +1,9 @@
 # The count's light, put to the cypher program by tables of known fields and known charges (item 885)
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it). Elsewhere the word means small weight. «lights» are
+electrons and neutrinos. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-LIGHT-884.md`; its corrections are worked in and marked Q2. The
 hand knew the gap: not blind.]* Script: `lemmas/cypher_fields_885.py` (f1 to f10, 12 broken copies, all caught; own
 code, the same as the board's program in 812 comparisons of 812; five boxes put to the other one). Numbers:

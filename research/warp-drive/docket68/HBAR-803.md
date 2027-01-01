@@ -1,4 +1,11 @@
 # Can two Planck constants, or two Planck lengths, meet in one bulk? (item 803)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); the electric pull (made by charge that is there; no light on its way); the hole's glow
+(made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word
+means light's pace or light's strength, 1/137 with us. «light at ¼» is its strength: how hard charge and light hold on
+to each other there. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-27. Second reader: `CHECK-PLANCK-803.md`; its corrections are worked in and marked C.]*
 Script: `hbar_803.py` (H1 to H17, 17 mutants, all caught, 1 s; own code). Labels as in the record. Pairs: smallest and
 largest ℓ. Nothing is ruled out (746), no ruling is a proof (441). *Closed here: how shares are read, coupled sides,

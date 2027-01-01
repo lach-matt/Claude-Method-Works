@@ -1,4 +1,11 @@
 # Near only here and only then: what holds the two planes for a write? (item 938, reading A)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); another universe's own light, or the pace it has there (made by its
+own charges, if it has any); anything that moves as light does, of whatever kind (so no maker has to be named).
+Elsewhere the word means small weight, light's pace or light's strength, 1/137 with us. The «second kind of light» is
+what a universe in our plane would need; no law here gives one. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-NEAR-938.md`; its corrections are worked in and marked Q2.]*
 `lemmas/near_938.py` (own code, a01 to a17, 17 broken copies caught); `lemmas/Near938.lean` (core, 6 refused);
 `NEAR-938.tsv`. No search. 441, 459, 746 hold; every sum takes one arrangement, held fixed for the sum (908). READ:

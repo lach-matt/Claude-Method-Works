@@ -1,4 +1,10 @@
 # From gravity alone: what is true of every law that makes our four sheets (item 961, direction A)
+
+*[Item 1033, which light is meant here. Its sums use: a light field of the whole bulk (a premise; charges would make
+its waves, as they make ours); another universe's own light, or the pace it has there (made by its own charges, if it
+has any); the electric pull (made by charge that is there; no light on its way). Elsewhere the word means small weight
+or light's pace. «light» here is the field of charge and where in the bulk it is held. (`LIGHTKINDS-1033.md`)]*
+
 Second reader: `FOURWAYS-961.md`; its corrections are worked in and marked Q2. *[2026-12-29.]* `lemmas/page_961_a.py`
 (g01 to g19, own code; 19 broken copies caught); `lemmas/Gravity961.lean` (core, by `lemmas/lean_961.py`; 10 refused);
 `PAGE-961-A.tsv`; `PRE-961-A.txt`, sealed in `PRE-961-SUMS.txt` before the chosen law was opened. 441, 459, 746, 908

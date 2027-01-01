@@ -1,4 +1,6 @@
 # The quantum bounce (QB): the complete proof of its computations (items 536-539)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. The proof
+is for an empty inside, without light. (`LIGHTKINDS-1033.md`)]*
 
 *First written* 2026-10-20, on M's item 538: "anything COMPUTED-THEORIZED should have a complete proof for the
 computations". QB is the bounce M chose at 273, defined in quantum physics at 536 and made the ten rows' premise at

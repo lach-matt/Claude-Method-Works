@@ -1,4 +1,12 @@
 # Everything in the record that hangs on ℓ, and every road back to it (item 890, the index)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); a field that would take hold of neutrons too, «the count's light» (a
+candidate nobody has seen; every neutron would make it); the hole's glow (made at the hole's edge by known law, never
+seen for a hole; 2 to 7 parts in 100 of it are light); a light of the bulk that isn't ours, M's primordial light (a
+hypothesis; as unrest it needs no maker, as something that travels none is known). Elsewhere the word means a ray or a
+cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-ELL-A-890.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/ell_index_890.py` (68 values and 25 roads made again from the constants; the power of 103 rows tested by
 their two ends; 20 broken copies, all caught; own code). Tables: `ELL-INDEX-890.tsv` (109 quantities, one a row) and

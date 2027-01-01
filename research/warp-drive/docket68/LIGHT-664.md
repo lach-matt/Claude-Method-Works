@@ -1,4 +1,7 @@
 # The fourth field is a light one (item 664)
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it). Elsewhere the word means small
+weight. (`LIGHTKINDS-1033.md`)]*
 
 M, 664: "Its a weak/light field....consider that we have both SECs and WECs. A heavy field suggests that the fourth
 field is likely a weak field".

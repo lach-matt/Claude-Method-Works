@@ -1,4 +1,9 @@
 # Magnetic poles, and whether two gravities can flip them (item 728, the magnetic half)
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); a magnet's lines (charge that moves, and spin; no light on its way); magnetic lines
+through the hole, tube or street (no light on its way; what puts and keeps them there isn't known). Elsewhere the word
+means small weight or light's strength, 1/137 with us. What counts here is poles and lines; light comes in only by its
+handedness. (`LIGHTKINDS-1033.md`)]*
 
 M, 728: "Yes, and look at magnetic polar rotation and if two gravities or gravity from two directions can flip magnetic
 poles".

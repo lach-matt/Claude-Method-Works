@@ -1,4 +1,8 @@
 # A skeptic on item 756: white holes, ours included (sums: `lemmas/check_756.py`, 12 checks, 12 mutants, all caught)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means small
+weight. The README is taken for light; colours, hill and «light hits light» hang on it. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
 
 *[What was done with it, 2026-12-27: all eight of section 1 and the seven of section 3 are carried in `WHITE-756.md`,
 which now opens with 758 and has a section 7 on the coin. The line numbers here are those of the page as it was before,

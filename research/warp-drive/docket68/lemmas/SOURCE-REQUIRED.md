@@ -1,4 +1,9 @@
 # What the README's source is required to be (item 385)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); gravity's waves in the bulk (made by pushed masses and by the hole's edge; not seen; no light);
+X-rays and gamma rays to look with (quick electrons that are stopped, cores that step down). Elsewhere the word means
+small weight, light's pace or a ray or a cone at light's pace. README taken for energy on the light cone; since 1024 it
+goes in as charge. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *First headed* 2026-10-14, on M's item 385: "We must first ask what the source is required to be". Worked in the
 conversation from M's rulings and the rows already proved; no runs. This is SOURCE's specification, not its

@@ -1,4 +1,6 @@
 # How observation extends the clock's support (M-SUPPORT's dynamics; verified once; SEATED in ledger.py section 8h on M's "Seat both", item 55; 2026-10-05)
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start).
+(`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(M-SUPPORT's dynamics; verified once; not seated; 2026-10-05)".
 

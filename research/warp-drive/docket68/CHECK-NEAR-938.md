@@ -1,4 +1,10 @@
 # Second reader of NEAR-938, STATE-938 and MATCH-938: what rests the two planes so near? (items 938, 940)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7
+parts in 100 of it are light). Elsewhere the word means small weight or light's strength, 1/137 with us. A second light
+on one plane has no law yet; the page says it asks for one. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* Script: `lemmas/check_near_938.py` (k01 to k14, own code; 14 broken copies, all caught);
 `lemmas/CheckNear938.lean` (core; 7 broken copies refused); `CHECK-NEAR-938.tsv`. Theirs pass, all three, Lean too. 441,
 459, 746, 908 hold. READ: opened by me. Pairs: smallest; largest ℓ. *Closed here: how a side finds or reads its partner;

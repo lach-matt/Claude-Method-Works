@@ -1,4 +1,6 @@
 # INVERSE5-SIX -- the six inverse bounds behind lambda1 and delta, made explicit as far as is true
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means a ray or a cone at
+light's pace. «photon sphere» is where a ray can circle the hole: geometry, no light needed. (`LIGHTKINDS-1033.md`)]*
 
 *Status.* Written 2026-11-06 for workstream D of `paper/RESPONSE-HL-5D.md` (CONSTANTS5.md rounds 6-9, item (iii)); not
 yet read by a verifier. It takes the six inverse bounds that CONSTANTS5.md R6.3 (b), R7.4, R8.4 and R9.5 leave open

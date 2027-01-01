@@ -1,4 +1,10 @@
 # Second reading of SECONDBODY-1013 (what if the README is the second body?)
+
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light on its way (made by
+charges that are pushed or step down, by opposites that end each other, and by heat). Elsewhere the word means small
+weight. «lights» are electrons and neutrinos. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* My own sums came first (not seated), then the page, then its program and Lean, which run clean.
 `lemmas/check_sb.py` (own code, k01 to k16, for both pages; 18 broken copies caught), `lemmas/CheckSB.lean` (core, 11
 theorems; 10 false copies refused; **[L]**), `WORDS-1013.tsv`. What is seated is the mended page, with its program,

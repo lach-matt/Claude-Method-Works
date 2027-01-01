@@ -1,4 +1,10 @@
 # Black hole stars set beside our one hole: what they tell our model (item 886)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); starlight (hot charges in a star's skin). Elsewhere the word means
+small weight or light's pace. One line lets the README come as light; the page's answer doesn't need it.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-886.md`; its corrections are worked in and marked Q2.]* Script:
 `lemmas/wrapped_886.py` (w1 to w20, 20 broken copies, all caught, 4 s; own code); numbers: `WRAPPED-886.tsv`. No search;
 print by `STARS-886.md` (marked STARS). READ: opened in the record. 441, 459, 746 hold; M decides. *Closed here:

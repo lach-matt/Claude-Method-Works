@@ -1,4 +1,6 @@
 # The README in one of two positions (item 724)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace. The light
+spread through the body's room was the board's idea, and is withdrawn there. (`LIGHTKINDS-1033.md`)]*
 
 M, 724, to the board's line that a README landing in every part in one step would break 328: "The README never lands in
 the bulk, it moves through it as a superposition of its state in one of two positions."

@@ -1,4 +1,8 @@
 # What is in print: "at rest" in Einstein's own words, and whether energy can lie at rest (items 921, 922; print)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-RESTMOTION-921.md`; its corrections are worked in and marked Q2.]*
 `lemmas/restprint_921.py` (p1 to p23, own code; 23 broken copies, all caught; under 1 s). Works, words, places:
 `RESTPRINT-921.tsv` (80). **READ**: opened by me, in passages unless said; *(x)*: abstract only; *extract*: a search's

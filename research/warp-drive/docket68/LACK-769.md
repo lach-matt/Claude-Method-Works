@@ -1,4 +1,10 @@
 # "Not a place, but a lack of a place": the neck between two planes (items 769 to 772)
+
+*[Item 1033, which light is meant here. Its sums use: a magnet's lines (charge that moves, and spin; no light on its
+way); anything that moves as light does, of whatever kind (so no maker has to be named). Elsewhere the word means small
+weight or light's pace. Two of its runs have the README as light; the neck stands without. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

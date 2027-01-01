@@ -1,4 +1,10 @@
 # Could a charge hold the small hole? (item 674)
+*[Item 1033, which light is meant here. Its sums use: the bulk's magnetic filling, loose magnetic charge that keeps
+light on our plane (a premise; no light on its way; nothing known makes it); magnetic lines through the hole, tube or
+street (no light on its way; what puts and keeps them there isn't known); light on its way (made by charges that are
+pushed or step down, by opposites that end each other, and by heat). Elsewhere the word means small weight, light's
+pace or a ray or a cone at light's pace. «the light field» is 664's field of next to no weight, no light.
+(`LIGHTKINDS-1033.md`)]*
 
 M, 674: "Yes, work out whether a charge could hold it. And look to the offset work and the EM spectrum"
 

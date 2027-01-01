@@ -1,4 +1,11 @@
 # Can the length of ℓ, and why it is so, be determined from all we have? (item 942, 2)
+
+*[Item 1033, which light is meant here. Its sums use: 664's field of next to no weight, called «the light field» (no
+light; its law is the board's choice, and nobody has seen it, unless dark energy is it); the README, or what its energy
+comes out as, taken for light (our choice, no find; each quantum has known makers, what would send them all isn't
+known). Elsewhere the word means small weight. The README is taken for light (floor of 1e-18 m); the answer, no value,
+stands. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-SKY-942.md`; its corrections are worked in and marked Q2.]*
 `lemmas/length_942.py` (c01 to c23, own code; 23 broken copies caught; 1 s). `lemmas/Length942.lean` (Lean 4.33 core; 7
 refused). `LENGTH-942.tsv`. `PRE-942.txt`: my chances and rule, written before any joint sum (sha256 74e57ac7…). 441,

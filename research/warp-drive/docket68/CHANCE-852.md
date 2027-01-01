@@ -1,4 +1,8 @@
 # A chance for each place of the bulk, and where it is nought (item 852)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight or light's
+strength, 1/137 with us. «M's light field» here is a field of next to no weight, and no light. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
 changes, it means all motion at once, with no before and after.]*

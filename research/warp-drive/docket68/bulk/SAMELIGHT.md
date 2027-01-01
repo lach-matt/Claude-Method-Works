@@ -1,4 +1,8 @@
 # Your answers to walls A and B, followed through (M-RULINGS item 143; READ, deduced and computed; verified once; not seated; 2026-10-07)
+*[Item 1033, which light is meant here. Its sums use: light in the colour of one step (a charge that steps down in an
+atom, a molecule or a core, or a spin that flips). Elsewhere the word means light's pace or light's strength, 1/137
+with us. Hydrogen's light of 21 cm comes from a spin that flips; «the same light» is light's strength, 1/137.
+(`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(… not verified; not seated; 2026-10-07)". The first draft said a different nucleus cannot be seen in a
 spectrum, and that chemistry is then the same in every universe. Both were wrong (History).

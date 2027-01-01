@@ -1,4 +1,6 @@
 # proof5: the five-dimensional proof, written out in full
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means a ray or a cone at
+light's pace. «photon sphere» is where a ray can circle the hole: geometry, no light needed. (`LIGHTKINDS-1033.md`)]*
 
 M asked that the remaining caveat be closed by proof (D184). The caveat is that the record's route to Theorem 4 rests
 on deductions at proof level, read by independent verifiers, and on censuses whose completeness is evidenced by two

@@ -1,4 +1,9 @@
 # Second reader of WITNESS-949: the places that one hole lies on, as marks and as witnesses (item 949)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light); magnetic lines through the hole, tube or street (no light on its way;
+what puts and keeps them there isn't known). (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_witness_949.py` (k01 to k18, own code; 18 broken copies, all caught);
 `lemmas/CheckWitness949.lean` (core; 6 refused); `CHECK-WITNESS-949.tsv`. The page and my own sums first, its script
 after. Its script passes: 17 of 17, 17 broken copies, Lean, quotes. 441, 459, 746, 908 hold; each sum on the bulk takes

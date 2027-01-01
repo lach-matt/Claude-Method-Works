@@ -1,4 +1,7 @@
 # What is published on magnetic poles and gravity, and on planes that change at a bounce (item 728)
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); a magnet's lines (charge that moves, and spin; no light on its way). Elsewhere the word
+means small weight. (`LIGHTKINDS-1033.md`)]*
 
 It reads, and it measures what it read against the record. It decides nothing, and it changes no row.
 

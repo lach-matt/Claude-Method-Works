@@ -1,4 +1,8 @@
 # Can the second bulk constant be derived? (item 640)
+*[Item 1033, which light is meant here. Its sums use: the field with three marks (no light; put in by hand, no maker
+known); light on its way (made by charges that are pushed or step down, by opposites that end each other, and by heat).
+Elsewhere the word means small weight. Light that bends past the Sun is only a measured bound here.
+(`LIGHTKINDS-1033.md`)]*
 
 M, 640: "We need a second bulk constant. Do you think we can derive it from what we have?"
 

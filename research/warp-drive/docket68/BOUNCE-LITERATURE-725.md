@@ -1,4 +1,8 @@
 # What is published on the bounce, its clock, what falls in, and the long inside (item 725)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight or light's pace. The README is taken for light at two places;
+what was read in print stands. «A shell of light» in print is any thin shell without rest mass. (`LIGHTKINDS-1033.md`;
+the README as charge: `CHARGEREADME-1033.md`)]*
 
 Done by a helper. It reads, and it measures what it read against row QB. It decides nothing, and no file of the
 repository was changed.

@@ -1,4 +1,9 @@
 # CHECK-SHARE-873: second reader of `SHARE-873.md` and `PRINT-873.md` (what does the sharing do to the way?)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). One sum counts shared bits as if they were light filling a metre.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper who wrote neither page, 2026-12-28.]* Script: `lemmas/check_share_873.py` (k1 to k14, 14 broken copies, all
 caught; own code). Seven papers opened. 441, 459, 746 hold. *What is closed was worked by neither page, nor here.*
 **Verdict: one answer, not two.** SHARE's headline fights its own section 3. ***The README's energy makes the hole, and

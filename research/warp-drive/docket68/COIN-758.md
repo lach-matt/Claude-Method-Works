@@ -1,4 +1,9 @@
 # The corridor as one coin with two sides (item 758)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named). Elsewhere the word means small weight or light's pace. The README
+is taken for light; widths hold for anything as quick, colours and shares are light's. (`LIGHTKINDS-1033.md`; the
+README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 758: "remember how a white hole applies to our model the blackhole is our face where the README enters and the
 whitehole is the face of position n where the README exits. Think of two sides of the same coin where the coin is our

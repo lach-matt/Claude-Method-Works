@@ -1,4 +1,8 @@
 # PRINT-795: what is in print on being at the receiving end (item 795)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-27. Second reader, for its quotations: `CHECK-CASE-795.md`, 6 and 8, marked P.]* READ: whole
 or pages, read once; extract = abstract; [rec] = in the record before; exact, deduced = by us. 14 searches. 746 and 441
 hold. *Decoding, coupled sides: closed here.* **Words.** *Face*: a hole's horizon. *Turned*: charge, left-and-right and

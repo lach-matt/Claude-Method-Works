@@ -16,6 +16,7 @@ import math
 import os
 import re
 import sys
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -280,7 +281,7 @@ def c11_table(bad=False):
 
 def c12_page(bad=False):
     with open(os.path.join(HERE, '..', 'LITERATURE-760.md'), encoding='utf-8') as h:
-        md = h.read()
+        md = unlit(h.read())
     if bad:
         md = md.replace('"', '" invented ', 1)
     lines = md.rstrip('\n').split('\n')

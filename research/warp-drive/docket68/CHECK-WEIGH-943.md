@@ -1,4 +1,8 @@
 # Second reader of HOWMUCH-943, LINK-943, OTHER-944, SEEN-945: two skies' weight on each other (items 943 to 945)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any). Elsewhere the word means small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_weigh_943.py` (w01 to w17, own code; 17 broken copies, all caught);
 `lemmas/CheckWeigh943.lean` (core; 9 refused); `CHECK-WEIGH-943.tsv`. The pages were read first; the main sums were made
 before I opened the four scripts, but for the fit (5). Theirs pass, Lean too. 441, 459, 746, 859, 908 hold; each sum on

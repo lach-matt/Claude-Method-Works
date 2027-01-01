@@ -1,4 +1,10 @@
 # The open items, worked: what the bounce leaves out, and two pictures of the hole (item 734)
+*[Item 1033, which light is meant here. Its sums use: light stirred up inside the hole (room that changes fast shakes
+it out of light's unrest; never seen for room); the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light's unrest in empty space
+(needs no maker). Elsewhere the word means light's pace. The README is taken for light: 1.9 to 4.0 N hang on it, the
+two pictures don't. Here the README itself goes in and across as light, as was thought before 1024.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 M, 734: "And lets keep working the open items". This is the main page of the item. The work is in `STIRRED-734.md`,
 `BILL-734.md`, `ROOM-734.md`, `LAW-734.md`, `SMALL-734.md`, `CHECK-734.md` and `LITERATURE-734.md`, with a script each.

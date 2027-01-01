@@ -1,4 +1,9 @@
 # Gravity in the bulk as a primordial wave: what is in print (item 753)
+
+*[Item 1033, which light is meant here. Its sums use: gravity's waves in the bulk (made by pushed masses and by the
+hole's edge; not seen; no light); the bulk's own unrest (needs no maker, if the bulk is there; no light to see by).
+Elsewhere the word means a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

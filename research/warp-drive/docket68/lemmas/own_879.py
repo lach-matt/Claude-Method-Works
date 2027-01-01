@@ -39,6 +39,7 @@ import numpy as np
 from scipy.linalg import eigh_tridiagonal
 from scipy.optimize import brentq
 from scipy.special import gammaln
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -625,9 +626,9 @@ def o16():
         os.path.join(HERE, "..", "OWN-879.tsv")
     if not (os.path.exists(page) and os.path.exists(tab)):
         return False, "page or table missing"
-    text = open(page, encoding="utf-8").read().rstrip("\n").split("\n")
+    text = unlit(open(page, encoding="utf-8").read()).rstrip("\n").split("\n")
     wide = [i + 1 for i, x in enumerate(text) if len(x) > (121 if not mu("o16") else 60) and not x.startswith("|")]
-    same = open(tab, encoding="utf-8").read() == "\n".join("\t".join(r) for r in rows()) + "\n"
+    same = unlit(open(tab, encoding="utf-8").read()) == "\n".join("\t".join(r) for r in rows()) + "\n"
     last = " ".join(text).split("**For M, in plain words**")[-1].split()
     ok = len(text) <= 118 and not wide and same and all(len(r) == 9 for r in rows()) and len(last) <= 190
     return ok, "%d lines, too wide: %s; table as computed: %s; last part %d words" % (len(text), wide or "none", same,

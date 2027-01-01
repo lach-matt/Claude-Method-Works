@@ -1,4 +1,10 @@
 # Second reading: what holds the coin's throat steady (items 760, 767, 768)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); plain light that somebody at position n sends back (any pushed charge or heat could make it; who
+would send it isn't known); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps
+them there isn't known). Elsewhere the word means small weight. The README is taken for light at few places; the sums
+on ripples stand. Who puts the lines at the throat isn't told. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[The second reader's page, seated 2026-12-27. Its corrections are carried into the pages it names.]*
 

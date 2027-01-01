@@ -1,4 +1,10 @@
 # The skeptic on 748 and 749, with 747
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); light with energy below nought (nothing known makes a stream of
+it; in a laboratory it is there for a moment and paid for at once). Elsewhere the word means small weight or a ray or a
+cone at light's pace. The README is taken for light in weight and times; the bill at a face stands.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *What the board did with it: every point is in the pages now, in these words or near them.*
 

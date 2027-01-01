@@ -1,4 +1,8 @@
 # Forward until one comes round; the long way; and the thread that is always there (items 918, 919)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-TIME-918.md`; its corrections are worked in and marked Q2.]*
 `lemmas/round_918.py` (own code; a01 to a28, 28 broken copies caught), `lemmas/Round918.lean` (6 refused). **[L]**: Lean;
 **a**: that check; READ: by me, or in the page named. Pairs: smallest; largest ℓ. 441, 746 hold. **Words.** *Bare bulk*:

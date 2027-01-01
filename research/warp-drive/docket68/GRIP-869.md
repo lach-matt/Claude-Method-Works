@@ -1,4 +1,9 @@
 # The grip on the positives, the knocks, and positives that move (issue #7, entry 8157843999)
+
+*[Item 1033, which light is meant here. Its sums use: X-rays led along a gap between two walls of charge, 5.11 keV a
+quantum (quick electrons that are bent or stopped could make them; the page doesn't say who does). Elsewhere the word
+means small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28; one hand. Sent to the thread's other side to read (entry 8158629298). Two slips, mended
 in `GRIP-906.md`, 4: what bears the stiff spring wasn't said, and the electrons' weight was left out, q up by 0.0003 and
 0.0002.]* Script: `lemmas/grip_869.py` (G1 to G11; 7 wrong versions, all caught; own code). It goes on from

@@ -1,4 +1,8 @@
 # Sheets that meet, round or not, smooth or not, and which of the two (item 742)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. (`LIGHTKINDS-1033.md`)]*
+
 It reads. It decides nothing. **Marks.** READ (whole / pages / extract / abstract). **By us** = our own step.
 **[rec]** = already named in the record. The rest is new to it. Quotes were copied by hand from the readers' text. They
 are exact but for symbols and line breaks. No machine checked them. Sums: `lemmas/lit_742.py` (L1 to L8, 4 mutants, all

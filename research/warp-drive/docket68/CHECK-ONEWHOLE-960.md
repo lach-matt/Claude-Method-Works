@@ -1,4 +1,9 @@
 # Second reader of ONEWHOLE-960: which part of 163, "All together, one whole", stands (item 960)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). «spare light» means README energy beyond the bits' need; the result
+stands. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2026-12-29.]* `lemmas/check_onewhole_960.py` (k01 to k17, own code; 17 broken copies, all caught);
 `lemmas/CheckOneWhole960.lean` (core; 4 theorems, 4 refused); `CHECK-ONEWHOLE-960.tsv`. The record and my own sums
 first, the page's script after. It passes: 17 of 17, 17 broken copies, Lean 7 of 7, quotes. READ: opened by me. 441,

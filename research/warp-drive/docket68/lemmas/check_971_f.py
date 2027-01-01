@@ -8,6 +8,7 @@ sys.dont_write_bytecode = True
 import numpy as np
 import sympy as sp
 from scipy.integrate import quad, solve_ivp
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 if "--words" in sys.argv:                                   # in the record since 971: the pages have been corrected
     print("the words are held by gaps_971.py --words; this mode held the page as first written"); sys.exit(0)
@@ -279,7 +280,7 @@ PRINT = [("p_2105.12028.txt", 3, "Our fourth aim is to study what happens over l
 def k14(m=False):
     """each quote of the record at its line"""
     ok = True
-    for f, l, q in QUOTES: ok &= q in open(D68 + f, encoding="utf8").read().split("\n")[l - 1 + (1 if m else 0)]
+    for f, l, q in QUOTES: ok &= q in unlit(open(D68 + f, encoding="utf8").read()).split("\n")[l - 1 + (1 if m else 0)]
     return ok
 
 
@@ -289,7 +290,7 @@ def k15(m=False):
     for f, p, q in PRINT:
         path = os.path.join(HERE, "print", f)
         if not os.path.exists(path): print("   skipped: no copy of", f); continue
-        t = open(path, encoding="utf8", errors="replace").read().split("\f")[p - 1 + (1 if m else 0)]
+        t = unlit(open(path, encoding="utf8", errors="replace").read()).split("\f")[p - 1 + (1 if m else 0)]
         ok &= " ".join(q.split()) in " ".join(t.split())
     return ok
 
@@ -319,12 +320,12 @@ if not os.path.isdir(os.path.join(HERE, "print")): CHECKS.remove(k15)    # print
 
 
 def page():
-    return open(os.path.join(P68, "CHECK-971-F.md"), encoding="utf8").read()
+    return unlit(open(os.path.join(P68, "CHECK-971-F.md"), encoding="utf8").read())
 
 
 def words():
     for f in (k02, k03, k04, k11, k12, k13, k17): f()
-    t = page(); flat = " ".join(t.split()); bad = 0; F = open(os.path.join(P68, "ROWS-971-F.md"), encoding="utf8").read()
+    t = page(); flat = " ".join(t.split()); bad = 0; F = unlit(open(os.path.join(P68, "ROWS-971-F.md"), encoding="utf8").read())
     w = {"23 lean": OUT["lean"] == 23, "7.3e22 J": "%.1e" % OUT["E"][0] == "7.3e+22",
         "614 to 620": [round(x) for x in OUT["big"]] == [614, 620],
          "36 clocks": round(OUT["white"][0]) == 36, "1 stands on open premises": OUT["opened"] == 1,

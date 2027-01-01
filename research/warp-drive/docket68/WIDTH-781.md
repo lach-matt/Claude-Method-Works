@@ -1,4 +1,7 @@
 # The distance between the planes may set the throat's width: what that gives, and how weak the pull may be (item 781)
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means small weight or light's pace. Ordinary light
+whose waves are longer than the mouth is wide; it gets over by shaking the mouth. (`LIGHTKINDS-1033.md`)]*
 
 *[A helper's page, 2026-12-27, corrected by its second reader, `CHECK-WIDTH-781.md`: its sums hold, and four things
 built on them were too strong.]* Script: `lemmas/width_781.py` (16 checks, 16 mutants, all caught, 10 s each; own code,

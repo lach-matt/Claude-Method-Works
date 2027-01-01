@@ -1,4 +1,7 @@
 # Where the 26 enter the work, and stage 3 adjusted (items 433-436)
+*[Item 1033, which light is meant here. Its sums use: free waves of every known kind (made by heat or at the hole's
+edge; light is 2 of their 106.75 ways). Elsewhere the word means small weight or a ray or a cone at light's pace. The
+count of kinds: light alone has 2 ways, all known kinds 106.75. (`LIGHTKINDS-1033.md`)]*
 
 M, 433: "consider how the new navigation coordinates bear on the very work we are doing. Adjust you approach
 accordingly and wisely sir." The lattice has 26 coordinates (434-435). The computations are in `bearing26.py`

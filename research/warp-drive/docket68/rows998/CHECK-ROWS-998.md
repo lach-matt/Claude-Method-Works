@@ -1,4 +1,8 @@
 # Last reading of the merged 99 rows, the premises, the statement and the page for M (item 998)
+
+*[Item 1033, which light is meant here. No sum here relies on light. «its light» in R5 is the README come out as light;
+the check stands without. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01.]* By the second reader of part C; row OURS and the statement are mine and have no other reader yet.
 `cmp.py` tries each row against both readers' tables. Lean runs.
 **The verdict.** *The merge is right.* Every mend of both readers is in; nothing else changed but GLOW for EDGE in

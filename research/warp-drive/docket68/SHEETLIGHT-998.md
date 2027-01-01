@@ -1,4 +1,10 @@
 # Light kept to our sheet and even all round: 0.99 of it is shut in (item 998, sum S1)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); anything that moves as light does, of whatever kind (so
+no maker has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. The sums take
+rays, so they hold for any waves at light's pace, far shorter than the hole. (`LIGHTKINDS-1033.md`)]*
+
 *Set right by its second reader (`CHECK-SHEETLIGHT-998.md`).* *[2027-01-01.]* `lemmas/sheetlight_998.py` (s01 to s18; 18
 broken copies caught; 35 s, 28 s; the long runs, `--long`, 3 minutes), `SHEETLIGHT-998.tsv` (each number, run and row).
 READ: opened by me; *record*: READ in docket68. 441, 746, 908, 971, 982, 999 hold; one arrangement, held fixed for the

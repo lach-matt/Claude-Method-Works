@@ -1,4 +1,9 @@
 # CHECK-F-AB: second reading of the 66 rows of parts A and B (items 998, 1003, 1004)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means a ray or a cone at light's pace or light's strength, 1/137 with us. «light
+behind a lens» is any bundle of rays. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who wrote neither, 2027-01-01.]* `CHECK-F-AB.tsv` (every row), `check_f_ab.py` (k01 to k20 own sums, t01 to
 t07; 30 broken copies caught), `CheckRowsAB.lean` (core, 18 theorems; 8 false copies refused). Their programs run clean.
 *Star*: the first road drops the row's own subject. «=» in the table: as it stands. All of it is a proposal to M.

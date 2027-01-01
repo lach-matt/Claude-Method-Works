@@ -1,4 +1,7 @@
 # DOCKET 68 · WAVE 2 · W2B-vacuum: vacuum entanglement as the pair supply (N_VAC, O-MAKE-DIST)
+*[Item 1033, which light is meant here. Its sums use: light's unrest in empty space (needs no maker). Elsewhere the
+word means light's pace. The unrest of a field without rest mass, as the sums take it; light's is one such.
+(`LIGHTKINDS-1033.md`)]*
 
 **Status: a docket work item, wave 2 (2026-10-04). Nothing here is seated.** This is step 2 of M's order (M-RULINGS item 10:
 *"1 then 2 then 3 then 4"*). The instrument is `vacuum.py`, beside this file. `PYTHONDONTWRITEBYTECODE=1 python3 vacuum.py

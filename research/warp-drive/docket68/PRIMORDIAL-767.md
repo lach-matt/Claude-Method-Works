@@ -1,4 +1,10 @@
 # What the primordial gravity work has already built, and what of it stands below nought (item 767, the record)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); the bulk's own unrest (needs no maker, if the bulk is there; no
+light to see by); light's unrest in empty space (needs no maker). Elsewhere the word means small weight. The README is
+taken for light along our plane; the noughts hold for anything at light's pace. (`LIGHTKINDS-1033.md`; the README as
+charge: `CHARGEREADME-1033.md`)]*
 
 *[A helper's page, seated 2026-12-27. A second reader has gone over it (`CHECK-760-STEADY.md`), and the corrections are
 in the text.]*

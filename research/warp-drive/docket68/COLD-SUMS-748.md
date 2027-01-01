@@ -1,4 +1,11 @@
 # What keeps both faces cold? The long sums (item 748)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named); the light in the hole's glow (made at the hole's edge by known
+law; never seen for a hole); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps
+them there isn't known). Elsewhere the word means a ray or a cone at light's pace. The README is taken for light; «no
+net weight may pass» holds for anything as quick. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 Script: `cold_sums_748.py` (13 checks, 14 mutants, all caught; 10 s). Own sums. READ: numbers of the record, named where
 used. Labels: exact, computed, estimate, READ, recalled, assumed, deduced. No row is changed; nothing is ruled out

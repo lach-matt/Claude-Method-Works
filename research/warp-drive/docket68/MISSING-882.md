@@ -1,4 +1,10 @@
 # The missing half of the count, put to the cypher program (item 882)
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it). Elsewhere the word means small weight or a ray or a cone at
+light's pace. «the lights» are electrons and neutrinos; «its light» is a field of the count's own.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-MISSING-882.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/missing_882.py` (m1 to m16, 15 broken copies, all caught; own code, held against both programs);
 numbers: `MISSING-882.tsv`. From two coders' tables of `FACTS-882.md`. READ: opened in the record. 441, 459, 746 hold; M

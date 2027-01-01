@@ -1,4 +1,8 @@
 # Zeno's paradox: where it describes the physics, and where it breaks (item 748)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. The README is taken for
+light; the sums hold for whatever runs one way at light's pace. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 748: "I also want us to look at the Zeno paradox and how it both describes and breaks under physics."
 

@@ -1,4 +1,9 @@
 # Second reader on item 879: the law, the particle, our own bulk, and the joint answer
+
+*[Item 1033, which light is meant here. Its sums use: a field that would take hold of neutrons too, «the count's light»
+(a candidate nobody has seen; every neutron would make it). Elsewhere the word means small weight. «A second light»
+here is a field that would pull on the kinds of electron, and no light. (`LIGHTKINDS-1033.md`)]*
+
 *[A reader's page, 2026-12-28.]* On `LAW-879.md`, `PARTICLE-879.md`, `OWN-879.md`. Script: `lemmas/check_879.py` (own
 code, run before theirs were opened; 15 checks, 15 broken copies, all caught). Labels as in the record; READ: opened by
 me. 441, 459, 746 hold; M decides. *One row holds all sets of charges* (exact, s1): **charge = ours + ½ (electron's kind

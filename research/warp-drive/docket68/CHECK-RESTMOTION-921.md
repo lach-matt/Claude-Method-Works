@@ -1,4 +1,9 @@
 # The second reader on "energy and motion" and on what is in print (items 921, 922, 923: motion, print)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); light on its way (made by charges that are pushed or step down, by opposites that end each other, and
+by heat). Elsewhere the word means light's pace or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* `lemmas/check_restmotion_921.py` (k01 to k22, own code; 22 broken copies caught; under 1
 s; `--lean`; `--words` tries section 6). `lemmas/CheckRestMotion921.lean` (Lean 4.33, core only; 11 broken copies
 refused). *My sums were done before I ran theirs; looking up one number I had seen their m13 to m17 and m23 to m26.*

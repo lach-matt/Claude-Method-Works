@@ -1,4 +1,9 @@
 # Second reader of OWED-908: the sums for a bulk that is all motion (item 908)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); gravity's waves in the bulk (made by pushed masses and by the hole's edge; not seen; no light).
+Elsewhere the word means small weight or light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[Helper J, 2026-12-29; not the page's writer.]* `lemmas/check_owed_908.py` (own code, j01 to j16; 16 broken copies
 caught), `lemmas/CheckOwed908.lean` (core; 8 broken copies refused), `CHECK-OWED-908.tsv`. The counts, the limits and
 the worst case for 2 (c) were done before I opened its script, the rest after. It ran clean: 26 of 26, 26 caught, words

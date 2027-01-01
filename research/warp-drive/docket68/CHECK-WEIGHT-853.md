@@ -1,4 +1,10 @@
 # Second reader of WEIGHT-853.md (item 853, brief B)
+
+*[Item 1033, which light is meant here. Its sums use: gravity's waves (made by masses that are pushed; no light); the
+oldest light in our sky (heat of the hot start); starlight (hot charges in a star's skin); light on its way (made by
+charges that are pushed or step down, by opposites that end each other, and by heat). Elsewhere the word means small
+weight or light's strength, 1/137 with us. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-28.]* Script: `lemmas/check_weight_853.py` (w1 to w10, own code, 6 broken copies, all caught, 1 s). The page's
 own tests run clean. READ: pages or passages, by a reader's extract; READ-A: abstract. 441, 484, 746 hold. *R, W (weight
 on us, our ordinary matter = 1), full, warmth*: as on the page.

@@ -1,4 +1,8 @@
 # The second reader on EVEN-781 (light and weight on both planes, and what draws the planes together)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); magnetic lines through the hole,
+tube or street (no light on its way; what puts and keeps them there isn't known). «the README's own light» is too weak
+to hold the neck; the rest stands without. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[The second reader's page, 2026-12-27. Its words are carried into `EVEN-781.md` and the pages it names.]* Script:
 `lemmas/check_even_781.py` (15 checks Q1 to Q15, 15 mutants, all caught, 7 s and 4 s). Own code. Words and labels as on

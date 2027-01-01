@@ -1,4 +1,10 @@
 # How far ℓ and the Planck length may slide within our universe, by what is measured (item 934, the measurements)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start); starlight
+(hot charges in a star's skin). Elsewhere the word means small weight or light's strength, 1/137 with us. Measured
+light only; «light's own number» is its strength; «the light field» is 664's field of next to no weight, no light.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-SLIDE-934.md`; its corrections are worked in and marked Q2.]*
 `lemmas/slidedata_934.py` (s01 to s24; 24 broken copies, all caught; 3 s), `lemmas/data/slidedata_934.npz`,
 `lemmas/SlideData934.lean`, `SLIDEDATA-934.tsv` (claims, 376 fits), `PRE-934.txt` (written before any fit; sha256

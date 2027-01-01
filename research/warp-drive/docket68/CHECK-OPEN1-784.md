@@ -1,4 +1,6 @@
 # Second reader: the dark energy with a second plane near, half a pair, who lies next to us (item 784)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. The «light
+field» is the one that weighs little; 776's light is handed over to gravity. (`LIGHTKINDS-1033.md`)]*
 
 Read: `OPEN-FIELDS-784` (N1, N2, B78, B57, B51) and `OPEN-REST-784`, 3. Script: `lemmas/check_open1_784.py` (W1 to W10,
 10 mutants, all caught, 2 s each; own derivation and code). Labels as in the record. Pairs: smallest and largest ℓ. M's

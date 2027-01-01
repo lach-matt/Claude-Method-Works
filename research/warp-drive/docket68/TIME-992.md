@@ -1,4 +1,8 @@
 # Time is no line, and looks like one from within (item 992)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* Set right by its second reader (`CHECK-TIME-992.md`). `lemmas/time_992.py` (own code, t01 to t16; 16
 broken copies caught), `lemmas/Time992.lean` (core, 10 theorems; 9 false copies refused; **[L]**). READ: opened by me,
 page of the pdf. *Record*: this tree. 441, 746, 908, 971, 982 hold; one arrangement a sum, held fixed for the sum.

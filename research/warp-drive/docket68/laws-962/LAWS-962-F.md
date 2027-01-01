@@ -1,4 +1,8 @@
 # Which laws were chosen? Rest, quantum, ℓ and the neighbours, items 906 to 949 (item 962, part F)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight or light's
+strength, 1/137 with us. «a light field» is a field of little weight. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29.]* **Second reader: `LAWS-962.md`, one folder up; where the two differ that one holds, and
 its word list is the final one.** Table: `LAWS-962-F.tsv`, 67 laws, worst first; `build962F.py` checks form and quotes.
 By 963 laws without an outside source come first. *Told, hidden*: whether pages and maps say that a law is ours. *Read:*

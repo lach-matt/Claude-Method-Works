@@ -1,4 +1,9 @@
 # CHECK-BEAT-814: second reader of `BEAT-814.md`, and of the sums in `LIT-814.md` (item 814)
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any). Elsewhere the word means light's pace or light's strength, 1/137 with us. The «flash»
+here is any flash of light, not the one that makes the hole. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_beat_814.py` (K1 to K14, 14 mutants, all caught, 2 s; own code, own roads). No

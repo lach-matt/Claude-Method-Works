@@ -23,6 +23,7 @@ os.environ.setdefault("OMP_NUM_THREADS", "1")
 import numpy as np
 from scipy.integrate import quad, solve_ivp
 from scipy.special import zeta
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 PI, LN2 = math.pi, math.log(2)
 C, HBAR, KB, LP2 = 2.99792458e8, 1.054572e-34, 1.380649e-23, 2.6121e-70
@@ -485,7 +486,7 @@ def c18(bad=False):
     page = Path(__file__).resolve().parent.parent / "CHECK-805.md"
     if not page.exists():
         return False, "no page yet"
-    lines = page.read_text().rstrip("\n").split("\n")
+    lines = unlit(page.read_text()).rstrip("\n").split("\n")
     longest = max(map(len, lines))
     return len(lines) <= (112 if not bad else 20) and longest <= 120, "%d lines, longest %d" % (len(lines), longest)
 

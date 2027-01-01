@@ -1,4 +1,8 @@
 # Two ways to learn σ, and what the light of 2025 and 2026 says (item 646)
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start); light on its
+way (made by charges that are pushed or step down, by opposites that end each other, and by heat); gravity's waves
+(made by masses that are pushed; no light). «The light of 2025 and 2026» is what telescopes measured then: radio, seen
+light, the oldest light. (`LIGHTKINDS-1033.md`)]*
 
 M, 646: "How we could learn it - lets chase both ideas,  and look at redshift/blueshift/background radiation data from
 2025/2026 specifically".

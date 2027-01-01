@@ -21,6 +21,7 @@ import subprocess
 import sys
 
 import numpy as np
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -217,7 +218,7 @@ def read(p):
         return at(p)
     for d in PLACES:
         if os.path.exists(os.path.join(d, p)):
-            return open(os.path.join(d, p), encoding="utf-8").read()
+            return unlit(open(os.path.join(d, p), encoding="utf-8").read())
     raise FileNotFoundError(p)
 
 

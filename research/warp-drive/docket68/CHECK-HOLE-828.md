@@ -1,4 +1,12 @@
 # CHECK-HOLE-828: second reader of `HOLE-828.md` (what holds the hole at the tube's exact centre)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the hole's glow (made at the
+hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means small
+weight or light's pace. README's quantum of 23; 0.94 GeV; the hold by lines stands without it. A «light hole» weighs
+little. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_hole_828.py` (k1 to k12, 12 wrong versions, all
 caught, 30 s for both; own code, other coordinates, nothing imported). Theirs runs: all good. No search. 746, 441, 484
 hold. Words and pairs as there. *Closed here: shares, coupled sides, quiet light.*

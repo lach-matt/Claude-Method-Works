@@ -1,4 +1,9 @@
 # The corridor as one null surface, in five dimensions (item 726)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known). Elsewhere the word means a ray or a cone at light's pace. The
+README is taken for light; the sums hold for anything at light's pace. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 Script: `lemmas/one_surface_5d.py` (25 checks, 6 mutants, 5 s and 25 s). Labels: exact, computed, estimate, READ,
 assumed, deduced.

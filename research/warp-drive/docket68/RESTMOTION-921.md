@@ -1,4 +1,9 @@
 # What a thing's rest energy is, and whether energy is motion, in four directions and in eight (921, 922: motion)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace. «light's kind»: any field whose pushes add up to its energy.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-RESTMOTION-921.md`; its corrections are worked in and marked Q2.]*
 `lemmas/restmotion_921.py` (m01 to m30, own code; 30 broken copies caught; 7 s). `lemmas/RestMotion921.lean` (Lean 4.33,
 core only; 8 broken copies refused). READ by me: gr-qc/9909014, whole; 1012.1194, abstract; 1808.09320, 1.5. Else

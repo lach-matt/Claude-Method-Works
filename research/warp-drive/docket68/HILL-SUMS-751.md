@@ -1,4 +1,9 @@
 # The hill at position n: what climbs it, what it costs, and what behaves like light (item 751)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light on its way (made by
+charges that are pushed or step down, by opposites that end each other, and by heat). Elsewhere the word means small
+weight. The README was light; 1.05 to 11 E hang on it, the hill doesn't. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 Script: `lemmas/hill_sums_751.py` (16 checks, 16 mutants, all caught; 23 s, with mutants 35 s). Own code, no literature.
 Labels: exact, computed, estimate, READ, recalled, assumed, deduced. No row is changed, nothing is ruled out (746).

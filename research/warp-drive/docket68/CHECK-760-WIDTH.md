@@ -1,4 +1,9 @@
 # A second reader on THEOREM-760.md and OPEN-INFO-761.md (item 760)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); plain light that somebody at
+position n sends back (any pushed charge or heat could make it; who would send it isn't known). The README is taken for
+light; hill, colours and what comes home hang on it. «first light» is the README's first quanta, not our sky's oldest
+light. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[Handed in 2026-12-27; every change in section 4 was made in the two pages the same day. K12 now checks that.]*
 

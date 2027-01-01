@@ -1,4 +1,8 @@
 # Shape alone, resonance, one stroke, the bounce's trigger, magnetic sound, unlike mouths: what is in print (item 755)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); gravity's waves (made by masses that are pushed; no light). Elsewhere the word means small weight, a
+way of speaking, light's pace or a ray or a cone at light's pace. The README is taken for light of one colour; the
+papers' results stand without it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 It reads. It decides nothing. **Marks.** READ (pages) = those pages of the PDF. READ (passages) = found by question in
 the full text; then the place is a section or equation, for no page was shown. *Abstract*: only that. **By us**: worked

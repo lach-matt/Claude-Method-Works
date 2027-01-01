@@ -1,4 +1,12 @@
 # The chain walked backward, from the finished copy to the object at position 1 (item 828)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has known
+makers, what would send them all isn't known); magnetic lines through the hole, tube or street (no light on its way;
+what puts and keeps them there isn't known). Elsewhere the word means small weight or light's pace. 823's sums had
+light; the page itself says the README isn't light. The crossing was worked with light, the write with charge.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper's page, 2026-12-28.]* *[Seated 2026-12-28. Second reader: `CHECK-WALKS-828.md`. M answered the root question
 while these were read: the hole is the README itself (830 to 832), as 312 already had it.]* Table: `WALK-B1-828.tsv`.
 Script: `lemmas/walk_b1_828.py` (J1 to J8, 8 wrong versions, all caught). One shape only: our plane as a tube round one

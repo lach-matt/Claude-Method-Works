@@ -10,24 +10,25 @@ Position n: the place where that hole opens again.*
 > reaches far in our sky.** *(Item 999, word for word.)*
 ## 2. The theorem, in plain words
 > **A thing's README is its geometry, written in N bits: which atoms there are, and how each is joined, turned and
-> linked; no amount of any universe is in it. If light worth 1.01 times the lightest hole with room for N bits is
-> gathered evenly along our plane, well within that hole's width (GATHER), it makes a round hole with that room, by
-> numbers and before quanta. While magnetic lines hold the hole on our plane (LOADED), the README itself is sent in
-> (GATHER, too: at least a third of that weight again), and at least as many bits glow out, nearly all of them on our
-> side. What is in
-> the hole turns round and stands behind a white face at position n; but for its glow, it goes one way. In a quiet sky
-> under 2 in 1,000 of it gets out while that face is white. In the end all of it is out: here, in the bulk and at
-> position n together. Where n shared enough with the hole beforehand and gets what the hole then holds, so that it has
-> all of it by itself (PAIRS), where the body can stand, and where n's own matter and what has come there turn into
-> it (TAKER), it stands there as the object: the same geometry, of n's own matter, in n's own lengths.**
+> linked; no amount of any universe is in it. If light (for a body gamma rays) worth 1.01 times the lightest hole with
+> room for N bits is gathered evenly along our plane, well within that hole's width (GATHER), it makes a round hole with
+> that room, by numbers and before quanta. While magnetic lines hold the hole on our plane (LOADED), the README itself
+> is sent in (GATHER, too: at least a third of that weight again), and at least as many bits glow out, nearly all of
+> them on our side. What is in the hole turns round and stands behind a white face at position n; but for its glow, it
+> goes one way. In a quiet sky under 2 in 1,000 of it gets out while that face is white. In the end all of it is out:
+> here, in the bulk and at position n together. Where n held enough pairs with the hole beforehand and gets what the
+> hole then holds, so that it has all of it by itself (PAIRS), where the body can stand, and where n's own matter and
+> what has come there turn into it (TAKER), it stands there as the object: the same geometry, of n's own matter, in n's
+> own lengths.**
 
 **Under it, and not smaller:** *in a hole of the README's own size (162), filled by a write that keeps its size,
-position n by itself
-tells none of it, unless it held beforehand a partner for each bit that glowed out: N full pairs at the least, some 2e28
-for a body (689, 842, 1010). No sum shows that it does. And pairs alone tell n nothing (exact): what the hole holds when
-the write is done has to come out at n and not here, and no row gives that. (On ROOM, CUT and GLOW, and that a hole
-stirs what it holds.) Two other ways: room for 2.41 N bits, or a README that comes as one flash of free waves into
-a hole with room for N^(4/3) bits and leaves as quickly, for some two million times the energy.*
+position n by itself tells none of it, unless it held beforehand a partner for each bit that glowed out: N full pairs at
+the least, some 1.4e28 for a body (689, 842, 1010). No sum shows that it does. And pairs alone tell n nothing (exact):
+what the hole holds when the write is done has to come out at n and not here, and no row gives that. (On ROOM, CUT and
+GLOW, and that a hole stirs what it holds.) Three ways without pairs: room for a little over 2 N bits, if the README
+comes along the lines by every charge that the hole glows in, or one hole that our plane and n's both drain alike, or a
+README that comes as one flash of free waves of every known kind into a hole with room for N^(4/3) bits and leaves as
+quickly, for some two million times the energy.*
 ## 3. The same, formally
 **Given:** s a README, N = N(s) ≥ 1e17 (half a microgram; under some 2e14; 2e16 bits no lines can hold the hole, an
 estimate); o : Obj, name(o) = s; n the place in whose sky the hole opens white; at(s) what is at n when the hole has
@@ -52,6 +53,27 @@ and no other.
 «white», and (O). Beside it: `pairs_are_needed`, `taker_is_needed`, `how_many_pairs`, `or_room_for_both`. *There
 «nothing in common» is told as «unlike».* *No row says* that n isn't our own sky, that we choose it, or that the way
 reaches an n of another gravity.
+### The light in the theorem (1033)
+Every form of light, glow, flash or wave that the statement, the rows and the premises speak of. The maker is told
+here, once.
+
+| form | made by | where | how sure |
+|---|---|---|---|
+| **The flash:** light in waves far shorter than the hole is wide. For a body gamma rays: 4 GeV a quantum at the very least, 13 and up to lie well within it (ℓ = 10.607 µm); 0.1 and 0.3 TeV at 0.667 nm, an example | *Each quantum:* quick electrons that hit soft light, quarks knocked at each other, short-lived particles that fall apart. *All of it evenly on one point:* nothing known; that is GATHER | OURS B3s B4ds ARRIVALs SETTLEs SOURCEs; (H); GATHER LOADED TURN | such quanta are seen, one by one; the flash is a premise; the least is an estimate. Anything as quick in waves as short would do as well |
+| **What brings the README in:** no light (1024), but charge that runs along the hole's magnetic lines | nothing known sends it: GATHER | (K) (W) (R); GATHER TURN TAKER R5 | a premise |
+| **Glow:** free waves of every known kind, 2 to 7 in 100 of it light; charge along the lines, if there are any; a little of gravity's waves into the bulk | the hole's edge, whose pull parts the unrest that every field keeps in empty space: GLOW | B3s I1 I3s I3 E1us E1u WRITEs WRITE CLOSEs CLOSE; (W) (L); GLOW PAIRS | known law; never seen for a hole, seen for sound |
+| **Free waves of every known kind:** light is two of their 106.75 ways to swing; the rest are gluons, quarks, electrons, neutrinos and so on | as glow, the hole's edge; as a README in one flash, nothing known: FLASH | WRITEs WRITE CLOSEs CLOSE FACE2s FACE2 RL; (W) (L); FLASH ASONE | the kinds are seen; such a flash is a premise |
+| **Magnetic lines on the hole:** light's field standing there, and no light on its way | charge that moves, spin, or a magnetic pole; what puts them on the hole and keeps them there isn't known: LOADED | OURS O3s MB E1us E1u CLOSEs; (K); LOADED HEAVY END | a premise |
+| **Electric pull:** light's field that stays with charge | charge | R3; WORLD; TABLE | seen |
+| **What comes out at n** | no row names a form. Once the white face is gone it is glow, if GLOW holds there as here. That it is all light was a choice | R5; (L) (R); TAKER | open |
+| **A quiet sky:** next to none of n's own light and matter comes near n's face | n's own charges make n's light, if it has any | FACE2s FACE2 RL; (L) | a condition |
+| **Starlight, and the oldest light in our sky** | hot charge in stars; the heat of the hot start | B5pu Z3c Z3d; FLAT DARK | seen |
+| **Light of any colour, or anything as quick** | none owed: these say what it does where it is. That light keeps to our plane WORLD takes as given; what keeps it there isn't told | B4a B4d B5cs B5px B7 Z3a Z3bs Z3b ARRIVAL SOURCE; WORLD | as each row says |
+| **A ray of light, light's pace, a beat:** a line, a speed, a time; nothing need run there | none owed | Z1q Z1ts Z1t Z2rs Z2r Z3a Z3bs Z3b Z3q B5a B5cs B5c B5b FARs FAR O1cs O1c H3 | exact, or measured |
+| **Light's strength:** a number, 1/137 | none owed | MB; TIE | measured |
+| **Light's heavy partners:** the W and the Z, and others if there are any | knocks with that much energy to spare | CARRIERS | the W and the Z are seen |
+| **No light at all:** «our wave», «gravity's one wave» (the shape that gravity keeps across the hidden ways); «smooth wave», «bell-shaped wave» (chances, inside the hole) | none owed | H2 E1xs E1x E2xs E2x WORLD; O1bs O1cs O1b O1c Z3q | as each row says |
+
 ## 4. What changed in the last step
 | before | now | why |
 |---|---|---|

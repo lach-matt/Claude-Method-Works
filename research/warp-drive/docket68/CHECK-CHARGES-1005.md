@@ -1,4 +1,10 @@
 # CHECK-CHARGES-1005: second reader of `CHARGES-1005.md` (can the magnetic charges be derived; light in such fields)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known); light in very strong magnetic lines (made as any light; never
+measured in lines so strong); a magnetic pole's lines (no light on its way; the pole makes them, and nobody has seen
+one). Elsewhere the word means light's pace or light's strength, 1/137 with us. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who didn't write the page, 2027-01-01.]* Script: `lemmas/check_charges_1005.py` (k01 to k15, 15 broken
 copies, all caught, 25 s each; own code); `lemmas/CheckCharges1005.lean` (core). Theirs runs: 17 of 17, 17 copies
 caught, Lean and words good; its print quotes stand where it says. *I had read the page before I did my sums, against

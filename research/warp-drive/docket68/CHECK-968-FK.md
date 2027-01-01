@@ -1,4 +1,13 @@
 # Second reader FK: the bulk's fields and light (F), matter and counts (K) (item 968)
+
+*[Item 1033, which light is meant here. Its sums use: the bulk's magnetic filling, loose magnetic charge that keeps
+light on our plane (a premise; no light on its way; nothing known makes it); magnetic lines through the hole, tube or
+street (no light on its way; what puts and keeps them there isn't known); light on its way (made by charges that are
+pushed or step down, by opposites that end each other, and by heat); a light field of the whole bulk (a premise;
+charges would make its waves, as they make ours); a field that would take hold of neutrons too, «the count's light» (a
+candidate nobody has seen; every neutron would make it). Elsewhere the word means small weight, light's pace or light's
+strength, 1/137 with us. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29.]* On `FIND-968-F.md`, `FIND-968-K.md`. `lemmas/check_968_fk.py` (own code, 17 checks, 17 broken copies
 caught); `lemmas/Check968FK.lean` (core, 6 theorems, 6 broken copies refused); `CHECK-968-FK.tsv`. Theirs all pass when
 run. READ: opened by me; *rec*: in the record. **Words.** *x*: what the lines weigh, over our plane's push. *Most*: the

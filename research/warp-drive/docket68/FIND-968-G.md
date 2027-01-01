@@ -1,4 +1,10 @@
 # Gravity in the bulk: 33 laws looked for in print and derived from what is sound (item 968, G)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); gravity's waves (made by masses that are pushed; no light). Elsewhere
+the word means small weight, light's pace or a ray or a cone at light's pace. Light's pace beside gravity's is measured
+on one burst of gamma rays and one wave of gravity. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29; second-read: `CHECK-968-GP.md`; its corrections are worked in, and its words stand in the table as *(Q2)*;
 the last word on each law is in `LAWS-968.tsv`.]* `lemmas/find_968_g.py` (22 checks, own code; 22 broken copies caught;
 2 s). `lemmas/Find968G.lean` (Lean 4.33, core only; 7 broken copies refused). `FIND-968-G.tsv`: all 33. 441, 746, 908

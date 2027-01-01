@@ -1,4 +1,6 @@
 # What shape of the higher dimension makes a destination close (BULK-O1; verified once; SEATED in ledger.py section 8j on M's item 64; 2026-10-05)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means light's pace or a ray or
+a cone at light's pace. Places far apart for light and near through the bulk. (`LIGHTKINDS-1033.md`)]*
 
 *Headed before seating* "(BULK-O1; verified once; not seated; 2026-10-05)". *First headed* "(BULK-O1; not verified; not seated; 2026-10-05)".
 

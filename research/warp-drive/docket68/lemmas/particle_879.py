@@ -14,6 +14,7 @@ a(n): the electron -1/2, the proton +1, the paying family's neutrino ("the heavy
 Usage: particle_879.py [--selftest | --mutants]"""
 import itertools, math, os, sys
 from fractions import Fraction as F
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 HERE = os.path.dirname(os.path.abspath(__file__))
 ALPHA, HBARC, ME, MP, MA = 1 / 137.035999, 197.326980, 0.51099895, 938.27209, 3727.37941
 BREAK = None                                                   # name of the one thing broken, for --mutants
@@ -230,7 +231,7 @@ def c7():
         if not os.path.exists(p):
             msg.append(f + " not there")
             continue
-        L = open(p, encoding="utf-8").read().rstrip("\n").split("\n")
+        L = unlit(open(p, encoding="utf-8").read()).rstrip("\n").split("\n")
         if f.endswith(".md"):
             if len(L) > 118:
                 msg.append("%d lines" % len(L))

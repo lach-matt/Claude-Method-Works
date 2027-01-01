@@ -1,4 +1,11 @@
 # Does the README itself keep position n's white edge open until it is out? (item 850)
+
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there
+isn't known); the hole's glow (made at the hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it
+are light). Elsewhere the word means light's pace or a ray or a cone at light's pace. The README goes as charge on the
+hole's lines here; what keeps those lines isn't told. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-EDGE-850.md`; its corrections are worked in and marked G2.]*
 Script: `lemmas/edge_850.py` (e1 to e13, 13 broken copies, all caught, 1 s; own code). Seven searches, five papers
 opened. 746, 441, 459 hold; no row is changed. Pairs: smallest; largest ℓ. *Closed here:* how shares are found, told
@@ -42,7 +49,7 @@ law. By plain field law only E leaves *(G2)*. *What a white edge is needed for i
 |---|---|---|
 | **what an empty sky leaves short, on n's own lines** (new) | 1.5 to 3e-20; 4 to 7e-22 | **44, 45; 48, 49,** blue |
 | the same without lines (the record's 64) | 6e-29; 4e-29 | 64; 65 |
-| the README's light, turned back at the hill | none: charge on lines has no hill (exact) | – |
+| the README's light, turned back at the hill | none for a balanced file on net lines of a round hole: charge on lines has no hill (exact to first order; 1033) | – |
 | its charge, turned far out by rest mass (READ: 1e-5; 3e-4 of it) | 2e-24 | 1e4; 130, black, but for row 1 |
 | theirs round about: old light, loose charge, empty sky | under one in all (READ) | – |
 | in air (from `WHITE-OURS-756.md`) | 0.1 to 0.2; some 1e5 molecules in all | small ℓ: mostly none comes |

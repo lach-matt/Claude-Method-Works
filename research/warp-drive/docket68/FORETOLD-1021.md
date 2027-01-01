@@ -1,4 +1,9 @@
 # Predictive sharing: how much of a README is foretold by law, and how much two places share by law (item 1021)
+
+*[Item 1033, which light is meant here. Its sums use: the bulk's own unrest (needs no maker, if the bulk is there; no
+light to see by). What two places share beforehand is the unrest of gravity's field; light's is worked for our own sky
+only. (`LIGHTKINDS-1033.md`)]*
+
 *[2027-01-01.]* Second reader: `CHECK-FORETOLD-1021.md`; its corrections are worked in. `lemmas/foretold_1021.py` (own
 code, f01 to f23; 23 broken copies caught; 1 s), `lemmas/Foretold1021.lean` (core, 12 theorems; **[L]**),
 `FORETOLD-1021.tsv`. READ: opened by me; *record*: docket68; *recalled*: from memory. 441, 746, 767, 908, 971, 982 hold.

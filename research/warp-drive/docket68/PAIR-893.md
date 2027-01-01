@@ -1,4 +1,9 @@
 # Are the two 36s a pair, as an electric and a magnetic charge are? (items 893, 894)
+
+*[Item 1033, which light is meant here. Its sums use: a magnetic pole's lines (no light on its way; the pole makes
+them, and nobody has seen one); the electric pull (made by charge that is there; no light on its way). Elsewhere the
+word means small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-36-892.md`; its corrections are worked in and marked Q2. By 901 the

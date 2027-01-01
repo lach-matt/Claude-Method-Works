@@ -1,4 +1,6 @@
 # What is published on one surface that is black from one side and white from the other (item 726)
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means light's pace or a ray or a cone at light's pace. (`LIGHTKINDS-1033.md`)]*
 
 It reads, and it measures what it read against the record. It decides nothing, and it changes no row.
 

@@ -1,4 +1,10 @@
 # CHECK-WALKS-828: second reader of the four walks and of the merged list (items 828 to 832)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); the README as charge along the lines (no light; what
+sends it isn't known). Elsewhere the word means light's pace. One sum asks how much of the README fits in if it came as
+light. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper who wrote none of them, 2026-12-28.]* Script: `lemmas/check_walks_828.py` (k1 to k10, 10 wrong versions, all
 caught, 14 s; own code). No search. 746, 441, 459 hold. Pairs: smallest; largest ℓ. *c*: radius of a hole that weighs E.
 *Clock*: c over light's speed. *Closed here: shares; reading at n.*

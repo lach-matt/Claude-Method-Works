@@ -1,4 +1,12 @@
 # The theorem's own statement, as it should read (item 998, F, second reader of part C)
+
+*[Item 1033, which light is meant here. Its sums use: the flash that makes the hole (for a body gamma rays; each
+quantum has known makers, what would gather them isn't known); the README, or what its energy comes out as, taken for
+light (our choice, no find; each quantum has known makers, what would send them all isn't known); magnetic lines
+through the hole, tube or street (no light on its way; what puts and keeps them there isn't known). Elsewhere the word
+means small weight or light's pace. README goes in and comes out as light; since 1024 it goes in as charge.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[2027-01-01. A proposal; the words wait for M.]* It mends `C/STATEMENT-F.md`. Nothing in it is verified by being
 written.
 ## 0. One line in front, for who comes to the page new

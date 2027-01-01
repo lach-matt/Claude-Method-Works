@@ -1,4 +1,8 @@
 # Gravity's 36 parts, one by one, through the 81 regions, the rulers and the trip (items 864, 865)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight or light's
+strength, 1/137 with us. The parts told here are gravity's; light comes in only as an example. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-PARTS-864.md`; its corrections are worked in and marked P2.]*

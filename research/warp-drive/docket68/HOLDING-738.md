@@ -1,4 +1,9 @@
 # What holds the corridor open: sharing, momentum, and the bounce (items 738 to 740)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); anything that moves as light
+does, of whatever kind (so no maker has to be named). Elsewhere the word means light's pace. «the README is light» is a
+premise here; the flow's shape stands without it. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 738: "The other part of this is, entanglement holds the corridor open. The corridor is essentially a warp bubble that
 moves the README. The "holding open" is the act of momentum building then bouncing and then diminished".

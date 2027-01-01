@@ -1,4 +1,8 @@
 # Second reader of CHANCE-852 (a chance for each place of the bulk; items 852 and 856)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. The «light
+field» of 665 weighs little and is no light. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum. Where it says that the whole is still, at rest or never
 changes, it means all motion at once, with no before and after.]*

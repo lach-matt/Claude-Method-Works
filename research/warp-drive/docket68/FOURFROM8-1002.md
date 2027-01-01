@@ -1,4 +1,10 @@
 # Matter, relativity and four directions out of the bulk's eight: how far it goes (item 1002)
+
+*[Item 1033, which light is meant here. Its sums use: a light field of the whole bulk (a premise; charges would make
+its waves, as they make ours); light on its way (made by charges that are pushed or step down, by opposites that end
+each other, and by heat). Elsewhere the word means light's pace, a ray or a cone at light's pace or light's strength,
+1/137 with us. «light held to our sheet» is put in by hand, and the page says so. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2027-01-01.]* Set right by its second reader (`CHECK-FOURFROM8-1002.md`). `lemmas/fourfrom8_1002.py`
 (f01 to f24, own code; 24 broken copies caught); `lemmas/FourFrom8.lean` (core, 9 theorems; 7 false copies refused);
 `FOURFROM8-1002.tsv`. 441, 746, 908, 971, 982, 999 hold; each sum takes one arrangement, held fixed for the sum. READ:

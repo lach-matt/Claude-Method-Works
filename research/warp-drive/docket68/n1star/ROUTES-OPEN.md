@@ -1,4 +1,6 @@
 # Routes for the three open items (D36)
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means a ray or a cone at
+light's pace. «photon sphere» is where a ray can circle the hole: geometry, no light needed. (`LIGHTKINDS-1033.md`)]*
 
 M, 2026-10-20: "Still open, and stated as open in the paper: - do some deep research on the web and suggest a method
 for closing these." The three items are those of RESPONSE-HL-5D.md section 8 and N1STAR-PROOF.md section 10: the mass

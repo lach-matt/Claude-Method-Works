@@ -1,4 +1,11 @@
 # The fields of the bulk and light on our plane: found in print, or derived? (item 968, F)
+
+*[Item 1033, which light is meant here. Its sums use: a light field of the whole bulk (a premise; charges would make
+its waves, as they make ours); the bulk's magnetic filling, loose magnetic charge that keeps light on our plane (a
+premise; no light on its way; nothing known makes it); light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means small weight or light's strength, 1/137 with
+us. «the light field» is 664's field of next to no weight, no light. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29; second-read: `CHECK-968-FK.md`; its corrections are worked in, and its words stand in the table as *(Q2)*;
 the last word on each law is in `LAWS-968.tsv`.]* `lemmas/find_968_f.py` (c01 to c17, own code; 17 broken copies
 caught); `lemmas/Find968F.lean` (core, 12 theorems; 12 broken copies refused); `FIND-968-F.tsv`: all 31, with premises

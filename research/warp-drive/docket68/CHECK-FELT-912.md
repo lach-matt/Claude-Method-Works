@@ -1,4 +1,8 @@
 # The second reader on "does our plane, or a wall, feel ℓ's partner?" (item 912, felt)
+
+*[Item 1033, which light is meant here. No sum here relies on light. Elsewhere the word means small weight. A «light
+sheet» or «light wall» weighs little. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* `lemmas/check_felt_912.py` (own code; the main sum before I opened theirs; k01 to k19, 19
 broken copies caught, 24 s each way; `--words` tries section 5). `lemmas/CheckFelt912.lean` (Lean 4.33, core only; 7
 broken copies refused). Theirs run: all pass. 441, 459, 746 hold. READ: opened by me. F: `FELT-912.md`. Pairs: ℓ = 0.667

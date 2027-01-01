@@ -1,4 +1,12 @@
 # Is all that we observe in four directions an interaction between fields of the bulk? (items 1028 to 1030)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat); a light field of the whole bulk (a premise; charges would make its
+waves, as they make ours); heavier copies of our light (not seen; very hard knocks would make them, if light has room
+in a hidden way); light turned into gravity's wave and back (by strong magnetic lines; known law, never seen).
+Elsewhere the word means small weight, light's pace, a ray or a cone at light's pace or light's strength, 1/137 with
+us. (`LIGHTKINDS-1033.md`)]*
+
 Second reader: `CHECK-ALLFIELDS-1028.md`; its corrections are worked in. *[A helper's page, 2027-01-01.]*
 `lemmas/allfields_1028.py` (own code, a01 to a24; 35 broken copies caught); `lemmas/AllFields1028.lean` (core, 17
 theorems; 11 false copies refused; **[L]**); `ALLFIELDS-1028.tsv`; the reader's own sums: k. READ: opened at arxiv.org;

@@ -6,6 +6,7 @@ check_seems_920.npz: sky spectra by the open code CAMB 2.0.5, own steps: ring an
 import sys, os, re, glob, math, random, subprocess, tempfile
 from fractions import Fraction as Fr
 import numpy as np
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 HERE = os.path.dirname(os.path.abspath(__file__)); LEAN = '/root/sci/bin/lean/lean'
 REC = os.path.join(HERE, '..', 'M-RULINGS-2026-10-03.md')
 BUG = None
@@ -268,11 +269,11 @@ def k19():
     "own page: lines, lengths, words for M; every old text of 'Words to change' is gone from its page, or stands once"
     p = os.path.join(HERE, "..", 'CHECK-SEEMS-920.md')
     if not os.path.exists(p): return None
-    t = open(p, encoding='utf8').read(); ln = t.rstrip('\n').split('\n'); miss = []; k = 0
+    t = unlit(open(p, encoding='utf8').read()); ln = t.rstrip('\n').split('\n'); miss = []; k = 0
     for row in ln:
         m = re.match(r'\| \*\*In `([^`]+)`:\*\* \|', row)
         if not m: continue
-        src = ' '.join(open(os.path.join(HERE, '..', m[1]), encoding='utf8').read().split())     # gone, or once
+        src = ' '.join(unlit(open(os.path.join(HERE, '..', m[1]), encoding='utf8').read()).split())     # gone, or once
         for a, b in re.findall(r'«([^«»]*)» → «([^«»]*)»', row.replace('¦',
             '|')): k += 1; miss += [a] if src.count(' '.join(a.split())) > 1 or a == b else []
     last = t.split('**For M, in plain words.**')[-1].split(); word = [w for w in ('at rest', 'motionless',

@@ -1,4 +1,6 @@
 # H-CMB-CORRIDOR, reading 1: the cosmic background as the corridor's frame (verified once and corrected; SEATED in ledger.py section 8f on M's "Seat it, then medium", item 45; 2026-10-05)
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means light's pace. (`LIGHTKINDS-1033.md`)]*
 
 *First headed* "(verified once and corrected; not seated)".
 

@@ -21,6 +21,7 @@ import re
 import sys
 import time
 import numpy as np
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REV = '9704530b5b90'      # the commit that holds the six files as they were read
@@ -187,7 +188,7 @@ def a2(mut=False):
 
 def a3(mut=False):
     """the page: form, and its counts are the table's"""
-    p, T = open(os.path.join(HERE, '..', 'NOBODY-907.md'), encoding='utf8').read(), table()
+    p, T = unlit(open(os.path.join(HERE, '..', 'NOBODY-907.md'), encoding='utf8').read()), table()
     L = p.split('\n')
     say = p[p.index('**For M, in plain words'):].split()
     W = [t for t in T if t['kind'] == 'W']

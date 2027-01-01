@@ -1,4 +1,9 @@
 # Second reading of TIME-917 and ROUND-918 (items 917, 918, 919)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means light's pace or a ray or a cone at light's
+pace. (`LIGHTKINDS-1033.md`)]*
+
 *[Second reader, 2026-12-29.]* `lemmas/check_time_918.py` (own code, other roads than theirs; c01 to c25, 25 broken
 copies caught; 7 s each way), `lemmas/Check918.lean` (Lean, core only, no gaps; 7 broken copies refused) **[L]**. **Run
 here, too:** their scripts (30 and 28 checks, every broken copy caught) and both their Lean files: all clean. READ:

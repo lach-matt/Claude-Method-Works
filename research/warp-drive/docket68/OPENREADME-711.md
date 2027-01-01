@@ -1,4 +1,11 @@
 # A README that can be in any position, and reading a body with what leaks (items 711 and 712)
+
+*[Item 1033, which light is meant here. Its sums use: X-rays and gamma rays to look with (quick electrons that are
+stopped, cores that step down); a magnet's lines (charge that moves, and spin; no light on its way); the flash that
+makes the hole (for a body gamma rays; each quantum has known makers, what would gather them isn't known). Elsewhere
+the word means small weight. The write reckoned with light alone; its seconds or hours hang on that.
+(`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says that the whole is still, at rest or
 never changes, it means all motion at once, with no before and after.]*
 

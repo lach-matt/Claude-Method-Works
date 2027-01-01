@@ -1,4 +1,10 @@
 # How far numbers and calculations can settle whether gravity is quantum (item 910, numbers)
+
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means small weight, light's pace or a ray or a cone
+at light's pace. Here it is X-rays that charges would send out if gravity shook them; none is seen.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-QUANTUM-911.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/numbers_910.py` (n1 to n21, own code; 21 broken copies, all caught; 2 s). Table: `NUMBERS-910.tsv`. 441,
 746 hold. READ: opened by me, in passages. **Words.** *Plain gravity*: one shape at a time, no quanta. *Jitter*: a push

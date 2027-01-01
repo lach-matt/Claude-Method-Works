@@ -1,4 +1,10 @@
 # CHECK-ALLOW-804: second reader of `ALLOW-804.md`
+
+*[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
+its own charges, if it has any); anything that moves as light does, of whatever kind (so no maker has to be named).
+Elsewhere the word means light's pace, a ray or a cone at light's pace or light's strength, 1/137 with us. All ways
+here slow down light beside another universe's; only the pace counts, no colour. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper, 2026-12-27.]* Script: `check_allow_804.py` (N1 to N14, 14 mutants, all caught, 10 s; own code). No search.

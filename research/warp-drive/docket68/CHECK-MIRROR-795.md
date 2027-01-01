@@ -1,4 +1,9 @@
 # Second reader: does the flip where the two faces meet do the translation by itself? (item 795)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named). Elsewhere the word means small weight. «one grain of light» stands for the README's; the signs hold
+without it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 Read: `MIRROR-795.md` with its script (all passes here) and the four pages it leans on. Script:
 `lemmas/check_mirror_795.py` (q1 to q12, 12 mutants, all caught, 3 s; own code, own road). Two searches; the page's
 quotes weren't looked up. Nothing is ruled out (746), no ruling is a proof (441). *Shares, coupled sides, reading at n:

@@ -1,4 +1,9 @@
 # Uses priced against the first trip (M-RULINGS item 88, link 1; deduced and computed; verified once; SEATED, ledger section 8n, M-D68-89; re-read under item 90 after seating and verified, 8n stands as seated until M rules; 2026-10-06)
+*[Item 1033, which light is meant here. Its sums use: light on its way (made by charges that are pushed or step down,
+by opposites that end each other, and by heat). Elsewhere the word means light's pace or a ray or a cone at light's
+pace. Its first words had the README go by light; taken back under item 90. Light sent from place to place as in an
+optical link, one of two carriers that were priced. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *Headed before seating* "(M-RULINGS item 88, link 1; deduced and computed; verified once; not seated; 2026-10-06)".
 

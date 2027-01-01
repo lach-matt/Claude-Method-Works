@@ -1,4 +1,10 @@
 # CHECK-ONEHOLE-834: second reader of `ONEHOLE-834.md` (is the one hole steady, and what if it is let go?)
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there
+isn't known). Elsewhere the word means small weight or light's pace. E «as light» in the quick case; any stream at
+light's pace does so. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[A helper who didn't write the page, 2026-12-28.]* Script: `lemmas/check_onehole_834.py` (k1 to k14, 14 broken copies,
 all caught, 56 s and 53 s; own code). No search. Words, units, pairs as there. *Slope*: how steeply light leaves the
 middle. *Stream*: E on its way out along a plane. *Closed here: how shares are found or read, coupled sides, quiet

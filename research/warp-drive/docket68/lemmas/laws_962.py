@@ -8,6 +8,7 @@ code, stdlib.
 Files: LAWS-962.md, LAWS-962.tsv, WORDS-962.tsv, PROPOSALS-962.tsv, beside this program or one folder up. The record:
 docket68."""
 import collections, math, os, re, sys
+from lightline import unlit  # the line of item 1033 at the head of a page is not counted
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UP = [HERE, os.path.join(HERE, ".."), os.path.join(HERE, "data")]
@@ -43,7 +44,7 @@ def find(name):
 
 def read(path):
     with open(path, encoding="utf-8") as f:
-        return f.read()
+        return unlit(f.read())
 
 
 def later(p, n):

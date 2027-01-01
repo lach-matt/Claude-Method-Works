@@ -1,4 +1,9 @@
 # How the hand could sort matter from its opposites (item 884, the beginning)
+
+*[Item 1033, which light is meant here. Its sums use: the oldest light in our sky (heat of the hot start). Elsewhere
+the word means small weight or light's pace. «lights» are electrons and neutrinos, «hand and light» too.
+(`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-28. Second reader: `CHECK-HAND-884.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/sorting_884.py` (b1 to b14, 14 broken copies, all caught; own code); numbers: `SORTING-884.tsv`. No
 outside search. READ: opened in the record; *recalled*: remembered. 441, 459, 746 hold. Pairs: smallest; largest ℓ.

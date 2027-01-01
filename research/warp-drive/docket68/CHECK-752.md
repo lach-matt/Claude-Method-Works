@@ -1,4 +1,8 @@
 # The skeptic on item 752
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known). Elsewhere the word means small
+weight, light's pace or a ray or a cone at light's pace. The README is taken for light («N bits as light»); its train's
+length hangs on it. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[The board: points 1 to 13 are carried into the pages. References are to the pages as they were before.]*
 

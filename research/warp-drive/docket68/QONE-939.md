@@ -1,4 +1,9 @@
 # Question 1, gone through again: what does the sharing do to the way? (item 939)
+
+*[Item 1033, which light is meant here. Its sums use: the hole's glow (made at the hole's edge by known law, never seen
+for a hole; 2 to 7 parts in 100 of it are light). Elsewhere the word means light's pace. The sharing is the bulk's
+fields', and no sum here needs light. (`LIGHTKINDS-1033.md`)]*
+
 *[A helper's page, 2026-12-29. Second reader: `CHECK-QUESTIONS-939.md`; its corrections are worked in and marked Q2.]*
 Script: `lemmas/qone_939.py` (q1 to q12, own code; 12 broken copies, all caught; q6 only keeps books); claims:
 `QONE-939.tsv`. READ: opened by me. 441, 459, 746, 908 hold. Pairs: smallest; largest ℓ. *Closed here: how a partner is

@@ -1,4 +1,9 @@
 # E: the energies at both ends, and the README: what stands on sound ground alone (item 971)
+
+*[Item 1033, which light is meant here. Its sums use: magnetic lines through the hole, tube or street (no light on its
+way; what puts and keeps them there isn't known). Elsewhere the word means light's pace or light's strength, 1/137 with
+us. (`LIGHTKINDS-1033.md`)]*
+
 *[2026-12-29. Second-read: `CHECK-971-DE.md`; its corrections are worked in, and its table has the last word on each
 row; all rows side by side: `ROWS-971.tsv`.]* `ROWS-971-E.tsv` (all twenty, with file and line), `lemmas/rows_971_e.py`
 (e00 to e17, own code; 21 broken copies caught), `lemmas/Rows971E.lean` (5 theorems). 441, 746 and 767 hold: dropped

@@ -109,12 +109,15 @@ def selftest(quiet=False, text=True):
         W = words(); miss = []
         for w_ in W:
             x = rd(w_[1])
-            x, o_, n_ = (" ".join(y.split()) for y in (x, un(w_[2]), un(w_[3])))
+            x, o_, n_ = (" ".join(y.replace("\n> ", "\n").split()) for y in (x, un(w_[2]), un(w_[3])))
             if not (n_ in x if w_[-1].startswith("carried") else x.count(o_) == 1 and n_ not in x): miss.append(w_[0])
         t("k16", not miss and len(W) >= 30 and all(len(w_) == 7 for w_ in W), "%d changes, each old text stands once, or the new one where it has been carried %s" % (len(W), miss))
         # the register with the changes worked in: same rows, same premises, no formal line but B4ds's moved, each row with such a word is in the table
-        R0 = [r for r in csv.reader(rd("ROWS-998.tsv").split("\n"), delimiter="\t", quoting=csv.QUOTE_NONE) if r]
+        # (1036 has carried them: the register as it stood before is the one with its new words turned back)
         x, s = rd("ROWS-998.tsv"), rd("STATEMENT-998.md")
+        for w_ in W:
+            if w_[1] == "ROWS-998.tsv" and w_[-1].startswith("carried"): x = x.replace(un(w_[3]), un(w_[2]))
+        R0 = [r for r in csv.reader(x.split("\n"), delimiter="\t", quoting=csv.QUOTE_NONE) if r]
         for w_ in W:
             if w_[1] == "ROWS-998.tsv": x = x.replace(un(w_[2]), un(w_[3]))
             if w_[1] == "STATEMENT-998.md": s = s.replace(un(w_[2]), un(w_[3]))

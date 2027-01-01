@@ -1,4 +1,12 @@
 # The second hand on item 742
+
+*[Item 1033, which light is meant here. Its sums use: anything that moves as light does, of whatever kind (so no maker
+has to be named); the README, or what its energy comes out as, taken for light (our choice, no find; each quantum has
+known makers, what would send them all isn't known); light stirred up inside the hole (room that changes fast shakes it
+out of light's unrest; never seen for room). Elsewhere the word means small weight, light's pace or a ray or a cone at
+light's pace. The README is taken for light in parts B and C; part A stands. «First light» here is the first ray to
+arrive, and not our sky's oldest light. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 

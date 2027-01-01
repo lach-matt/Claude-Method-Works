@@ -1,4 +1,10 @@
 # The crossing, worked with the build in it (item 725)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); the hole's glow (made at the
+hole's edge by known law, never seen for a hole; 2 to 7 parts in 100 of it are light); anything that moves as light
+does, of whatever kind (so no maker has to be named). Elsewhere the word means light's pace. «the carrier is known,
+light brought it in»: falls with 1024; the clocks stand. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 M, 725: "Yes, and we should also work anything else open or unexplained regarding the QB along side". The yes was to work
 out the build as part of the crossing, the way M had it at 106. The bounce's own open points are in

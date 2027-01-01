@@ -1,4 +1,9 @@
 # The second reader on PULL-775 (the pull that stays round the throat)
+*[Item 1033, which light is meant here. Its sums use: the README, or what its energy comes out as, taken for light (our
+choice, no find; each quantum has known makers, what would send them all isn't known); light in very strong magnetic
+lines (made as any light; never measured in lines so strong); magnetic lines through the hole, tube or street (no light
+on its way; what puts and keeps them there isn't known). The README is taken for light; width and bill of the tube
+stand, the shares are light's. (`LIGHTKINDS-1033.md`; the README as charge: `CHARGEREADME-1033.md`)]*
 
 *[The second reader's page, seated 2026-12-27. Its corrections are carried into `PULL-775.md`.]*
 

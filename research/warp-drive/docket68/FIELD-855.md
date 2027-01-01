@@ -1,4 +1,9 @@
 # Could a field of our own bulk be what is seen as dark matter? (item 855)
+
+*[Item 1033, which light is meant here. Its sums use: starlight (hot charges in a star's skin); the oldest light in our
+sky (heat of the hot start). Elsewhere the word means small weight or light's pace. The test is how clusters bend the
+light of galaxies behind them; «the light field» is one of small weight. (`LIGHTKINDS-1033.md`)]*
+
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
 the bulk, it means one arrangement held fixed for the sum.]*
 *[A helper's page, 2026-12-28. Second reader: `CHECK-FIELD-855.md`; its corrections are worked in and marked J2.]*

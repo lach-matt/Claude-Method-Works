@@ -1,4 +1,10 @@
 # Second reader of ONEWAY-772.md and POPLAWSKI-774.md
+*[Item 1033, which light is meant here. Its sums use: the README as charge along the lines (no light; what sends it
+isn't known); magnetic lines through the hole, tube or street (no light on its way; what puts and keeps them there
+isn't known); anything that moves as light does, of whatever kind (so no maker has to be named). Elsewhere the word
+means light's pace or a ray or a cone at light's pace. «the README's light» once; the page itself takes charge on
+lines. Who sends the charge in, and who puts the lines there, isn't told. (`LIGHTKINDS-1033.md`; the README as charge:
+`CHARGEREADME-1033.md`)]*
 
 *[The second reader's page, seated 2026-12-27. Its corrections are carried into both pages.]*
 
