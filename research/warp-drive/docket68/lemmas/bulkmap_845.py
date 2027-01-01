@@ -577,7 +577,7 @@ def spectrum():
         shapes.append(dict(t=t, f=[r4(v) for v in f]))
     pull = lambda t: math.pi / 8 * (1 - t) / (1 + t)
     rows = [[t, r4(E8.sides(t)) if t > 0 else 0, r4(E8.kept(t, 1.0)), r4(pull(t))] for t in (1, 0.5, 0.2, 0.1, 0.01, 0)]
-    return dict(shapes=shapes, y=[r4(v) for v in ys], rows=rows, trip=[0.48, 0.67, 0.91],
+    return dict(shapes=shapes, y=[r4(v) for v in ys], rows=rows, trip=[0.27, 0.43, 0.66],
              slope_pull=r4(pull(1 - math.sqrt(2))))
 
 

@@ -575,7 +575,7 @@ WORDS = (                                                # number in the check p
     ("18", "html", "Nothing we know makes a push fit, ours included."), ("18", "md", "Nothing we know makes a push fit, ours included."),
     ("19", "html", "is an edge: there the chance is nought."), ("19", "md", "the chance is nought there."),
     ("20", "html", "(exact, for four sheets at right angles)"), ("21", "html", "We know it only to lie between 0.667 nm and 10.6 µm,"),
-    ("22", "html", "What makes it wide is weak gravity."), ("23", "html", "Its place is kept down to 0.48, 0.67 or 0.91 alike, by how near the planes lie"),
+    ("22", "html", "What makes it wide is weak gravity."), ("23", "html", "Its place is kept down to 0.27, 0.43 or 0.66 alike, by how near the planes lie"),
     ("23", "html", "and no dent grows (computed)."), ("24", "py", "Your own field of 649 can."),
     ("24", "html", "What could keep one at its depth is worked: your own field of 649."),
     ("25", "py", "by your law of 729 (read)"), ("25", "py", "A cell of your law of 729"), ("25", "html", "(by you, 126)"),
