@@ -151,8 +151,8 @@ Can the build start from loose atoms? If so the first glow is no debt.]*
 the same law that gives the README leave to go]* (`OPEN-SHARED-784.md`, 2). The parts want one "now" to 3e-19 s. *Who:*
 a measurement for the matter (weight we can't see: `WEIGHT-853.md`), a sum for the "now". *M:* "the matter is supplied
 by position n" (785). "matter at position 2 can rearrange to accommodate the README" (148). *[1006: that is the very
-premise the count asks for, TAKER; the "now" is then the README's arrival. 1009 asks whether the light itself can do
-it.]*
+premise the count asks for, TAKER; the "now" is then the README's arrival. 1009: light itself could only where it is
+worth two bodies and set just so for n's own fields; nothing shows that the README's is.]*
 ### Beside these
 - **Half a question:** how small may a README be? At 2.7e15 bits its mouth has 4 lines; a sixth of one.
 - **Only a measurement can say:** ℓ itself; whether nature has a second plane near ours; whether the bulk is filled as M

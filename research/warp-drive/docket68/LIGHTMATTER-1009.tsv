@@ -1,0 +1,42 @@
+id	claim	value	how sure	stands on	check
+K1	a kept count: what n gave and what is left of the opposite kind make up the body	n's loss + opposite left = body	exact	the counts of protons and neutrons less opposites, measured	c03, Lean count_closes
+K2	under a law that loses nothing no two lights end alike in n's own fields	no two	exact	nothing lost	Lean fields_answer
+K3	each end, this body and its opposite too, has one beginning that becomes it for sure, with nothing of a builder named	one	exact	nothing lost; the beginning is all that comes in, not light alone	c05, Lean beginnings_written_for_the_fields
+K4	best chance of any light for one given end	the part of that beginning that is light alone	exact	quantum law	c05
+K5	that chance for a body and its opposite	above nought and under one; pair by pair 1 in 2 to the 1.9e29	deduced	no kept count forbids it; proton pairs out of light are measured	c06; READ hep-ex/0503006
+K6	light that holds the list and isn't fitted to n	luck: 0.0615 where luck gives 0.0625	computed on drawn laws; that it can miss every time: exact	nothing lost	c11, Lean holding_the_list_isnt_enough
+K7	either end can be made to fit the other	always	exact	READMEs told apart	c11, Lean beginnings_written_for_the_fields, answer_for_any_light
+K8	two things alone never join; a third takes the energy off as well as light does	0 of 20000 tries; 2/3 of it to the third	exact	energy and push kept	c13, Lean two_alone_never_join, a_third_will_do
+K9	every grain redder by one factor: the list stays	no two lists become one	exact	arithmetic	Lean one_factor_keeps_the_list
+A1	the README's energy E, J	1.54e+19; 6.13e+17	computed (record)	Einstein's law in five directions, a hole of its own size	c01
+A2	a grain of it, GeV; its bits	23.9; 0.952; 6.22	computed on the record's colour	CASE-795.md	c01
+A3	energy for each bit, GeV: not what makes matter	3.85; 0.153	exact ratio	A1	c01, c18
+B1	least that light must make beside the body, kg	69.9	computed; atoms' weights recalled	kept counts; iron-56 is the lightest for each grain	c02
+B2	E over body and least opposite	1.23; 0.0487	computed	B1, A1	c02
+B3	E over the body alone	2.45; 0.0974	computed	a law that breaks the count	c02, c04
+B4	light alone pays for weight x l up to, kg nm (own gravity as ours)	85.9	exact on E's law	a hole narrower than l	c02
+B5	n's gravity over ours under which E reads enough for 70 kg	1.5; 0.00237	exact on 786's reading	ENERGY-785.md, 1	c02
+B6	J lent and freed if the opposite ends with n's stock	1.26e+19	computed	K1	c03
+B7	mean grain that comes back, GeV	0.159	computed	3.93 grains a pair, READ hep-ex/0501020, p. 33; a third of the energy, recalled	c03
+B8	heat of the roomy hole's flash, GeV	5.56e+06; 2.18e+05	computed	all known kinds, WAYOUT-1000.md's energy and size	c04, c10
+B9	protons and neutrons over by luck there; with our sky's bias	2.61e+13; 2.66e+13; 4.16e+18; 4.32e+18	estimate	1404.3565 READ; 8.7e-11 recalled	c04
+J1	a proton and its opposite end with no charged thing	4.1 in 100	READ	hep-ex/0501020, p. 31, Table 6	c06
+J2	pair by pair, all of a body so: 1 in 2 to the	1.94e+29	estimate	J1, pairs apart from each other	c06
+J3	grains such an end gives, over the README's	41.2	computed	B7, A2	c06
+J4	bits to which light has to be right	2.99e+33	estimate, a least	ways of light of two bodies' energy in two bodies' room	c07
+F1	farthest from the spot that two mean grains make electrons; protons, m	7.95e-13; 4.33e-16	exact for rays from within twice the radius	energy and push kept	c08, Lean nothing_forms_far_out
+F2	part of the light that meets itself, at the quickest; at 795's pace	0.031; 0.00125; 0.0013; 1.24e-05	estimate	cross sections partly recalled; hep-ex/0503006, p. 10	c09
+F3	kg of protons and neutrons it makes, at the quickest; at 795's pace	0.046; 1e-07; 0.0019; 1e-09	estimate	the same	c09
+F4	the roomy flash: kg of protons and neutrons left, and as much of the opposite	0.41; 0.0439	estimate, to a few times	yields of lead on lead, recalled	c10
+F5 small	its energy at last: light, neutrinos, electrons, protons and neutrons of both kinds	0.253; 0.456; 0.187; 0.103	estimate	the same	c10
+F5 large	its energy at last: light, neutrinos, electrons, protons and neutrons of both kinds	0.284; 0.503; 0.203; 0.0106	estimate	the same	c10
+F6	what a grain needs to make a proton pair on a lone proton; on a heavy core, GeV	3.75; 1.89	exact	energy and push kept	c16
+M1	kg of electrons and opposites seen made by light on light, one experiment	1.11e-26	READ; my product	1910.12400	c17
+M2	kg of muons and opposites, one experiment	6.17e-24	READ; my product	2011.12211	c17
+H1	grains for each atom; for each of water's bonds	0.598; 1.64	computed	A2; atoms and bonds on record	c15
+H2	bonds of 4.4 eV in a grain	5.44e+09; 2.16e+08	computed	A2	c14
+H3	n's gravity over ours for one bond a grain	2.96e+19; 4.68e+16	exact on 786's reading	H2	c14
+H4	that over what a body's form bears, the same for every weight	1.48e+10; 2.34e+07	estimate (2e9: CHECK-ANYN-1001.md)	own weight goes as the 2/3 power of the weight	c14
+H5	bonds a grain still has at the strongest n where a body stands	1.22e+05; 4.84e+03	estimate	H3, H4	c14
+H6	shaped light on a stock in one known state: ways of turning reached, of 16; with a line missing	16; 7	exact for the four-level case; READ	quant-ph/0102017	c12
+P1	JUST SO: for each README the light that comes out at n turns, in n's own fields alone, into its body	-	premise	one of TAKER's two ways	-

@@ -16,9 +16,10 @@ comes out. So told, row R5 can stand in two sentences, on two named premises.
    verdict's sentence falls. What is asked is each with *its own body*, and that is the row's claim itself. *Won* is
    when, and at what cost; not that it happens.
 2. **(ii)'s last clause and "it has to be there before" don't hold as worded for 1009's case.** With nothing at n but
-   its fields' lowest state, a law that can be run backward still has for every body a light that becomes it (exact,
-   [L] `light_by_itself`, k17). Nothing there *answers*; the light itself turns. (i), (iii) and "its light has to hold
-   the N bits" stay. Whether the README's light is such a light is 1009's.
+   its fields' lowest state, a law that can be run backward still has for every body a light that becomes it *[1009:
+   with a chance above nought and under one; for sure only with its kin coming in, too]* (exact, [L] `light_by_itself`,
+   k17). Nothing there *answers*; the light itself turns. (i), (iii) and "its light has to hold the N bits" stay.
+   Whether the README's light is such a light is 1009's.
 3. **A hidden premise: n is the same for every README till it comes (BLANK).** "Exact" in the answer needs it, and only
    a cell names it. It is no small thing beside M's 875, "the README's bits are the shared bits". *If n holds the list
    itself,* one "go", alike for all, is enough ([L] `a_go_will_do`): then 155's trigger is right to the letter, and only
@@ -40,7 +41,8 @@ comes out. So told, row R5 can stand in two sentences, on two named premises.
 8. **"Starts" says more than (iii).** "Not before" is proved, "at" isn't: a plate may take the list and be read a year
    later ([L] `not_before_is_not_at`). Given TAKER nothing more is *needed* than the arrival; that is fair to say.
 9. **There are lawful ways to gentle light; none changes the count.** (a) 786 asks 8e17; 1e15 of our gravity; where a
-   body can stand, to 2e9, a bit still has 2e4; 780 bonds (k09). (b) A closed round sky that grows 9e8; 3.5e7 times on
+   body can stand, to 2e9, a bit still has 2e4; 780 bonds (k09). *[1009: what breaks things is the grain, 6.2 bits:
+   3e19; 5e16, 1.2e5; 4,800 bonds, and 5e9; 2e8 times in (b).]* (b) A closed round sky that grows 9e8; 3.5e7 times on
    the way gathers all of it again at its far pole, gentle and in order (exact, k10); ours isn't one. (c) The whole late
    glow of the 1.5e12 kg still tells the README, stirred into 6e38 bits of its own (k15). With (b) "broken by its light"
    goes; that it has to become *this* body stays.

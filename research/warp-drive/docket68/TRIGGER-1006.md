@@ -12,11 +12,12 @@ beforehand: BLANK): till then n is the same for every README, so nothing that te
 begun, luck aside. **Not enough:** the same light on the same matter does the same, whatever body is meant; for each
 README to come out as its own body, its light and what n has must turn into just that body (TAKER); to answer no two
 alike isn't enough, for any matter does so (exact). Loose gas, rock or a heap of the right elements ends as heat by
-known law: each bit comes with 3.85; 0.15 GeV, 870 million; 35 million bonds' worth, and is stirred into the heat
-(estimate). **So the build can't begin before the arrival, and where TAKER holds it needs nothing more; where it
-doesn't, only luck could.** Energy and bits aren't what lacks: E is 2e11; 8e9 times the least work, and no law forbids
-the build. TAKER is a premise. No matter we know does it from a list sent in; whether the light can by itself is 1009's.
-If matter has to do it, that is one more condition on n.
+known law: each bit comes with 3.85; 0.15 GeV, 870 million; 35 million bonds' worth (a grain with 24; 0.95 GeV), and is
+stirred into the heat (estimate). **So the build can't begin before the arrival, and where TAKER holds it needs nothing
+more; where it doesn't, only luck could.** Energy and bits aren't what lacks: E is 2e11; 8e9 times the least work, and
+no law forbids the build. TAKER is a premise. No matter we know does it from a list sent in; light could by itself only
+where it is worth two bodies and set just so for n's own fields, with as much of the opposite kind left over; nothing
+shows that the README's is (1009). If matter has to do it, that is one more condition on n.
 
 ## What goes against it, strongest first
 1. **"n has a taker" is the old gap, "something at n builds" (L188), under a new name.** Won is that the arrival's part
@@ -43,8 +44,9 @@ no body ever came of loose stuff at a stroke. (It tries the energy, not an order
 - **Where it is gentle it is too thin.** Far enough for the heap to stay whole, it gets under a millionth of the bits;
   so near that it gets all of them, it gets all of E. *Counter-case:* something that weighs 4e13; 1.5e12 kg takes it all
   up and warms by 100 degrees only. Then it is heat, the order stirred all over it, though by law the whole of its
-  gentle glow still tells it. *Else gentle light* asks for 8e17; 1e15 times our gravity (786), where no body stands, or
-  for a closed sky that grows 9e8; 3.5e7 times meanwhile. Neither touches the counting in 3.
+  gentle glow still tells it. *Else gentle light* asks for 3e19; 5e16 times our gravity (786), where no body stands, or
+  for a closed sky that grows 5e9; 2e8 times meanwhile *(counted by the grain, 1009)*. Neither touches the counting in
+  3.
 - **A late glow is gentle:** a ball of hot rock stays warm for 4,000; 470 years (estimate). But under half of such a glow
   tells next to nothing (record, 886), and by then the README has gone by.
 - *Beats or hours?* In the beats while the face is white 2e-7 of the bits are out, and light needs 2.6e7; 1e6 beats to
@@ -95,8 +97,8 @@ in 3.*
   year; by print's own rates 21 letters come right round one star, 32 in all our visible sky, 40 to 100 are wanted
   (READ, 1911.08092, p. 4); from there to a cell 40 years, if luck does the choosing. The README is gone after 10 h. *So
   matter that is to answer has to be there before, as far as we know; light that turns into matter by itself asks for
-  none (1009).* In print there is a builder of anything from a list, von Neumann's, but none of any quantum thing that
-  never fails (READ, quant-ph/0303124). A README is a list.
+  none, where it is worth two bodies (1009).* In print there is a builder of anything from a list, von Neumann's, but
+  none of any quantum thing that never fails (READ, quant-ph/0303124). A README is a list.
 
 ## 4. M's pictures, taken as laws for the sum
 | | does it change the sum? | for it | against it |
@@ -123,7 +125,7 @@ else only luck could do it.
 
 | condition | bound | needed for | how sure |
 |---|---|---|---|
-| **TAKER** | whatever README comes, its light and what n has turn into its own body. *If matter of n's does it,* it is there before, 6e27 atoms at once or 1.2e6 kg s in turns, and bears the light: 3.7e13; 1.5e12 kg, or 46 t that let all but 1e-9; 3e-8 of E go by | building. At every n where a body can stand (under 2e9 of our gravity) a bit comes with 780 bonds or more | that it is needed, if every README is to come out: exact; the sizes: estimate; whether it has to be matter that is there before: open (1009); that any n has it: not known |
+| **TAKER** | whatever README comes, its light and what n has turn into its own body. *If matter of n's does it,* it is there before, 6e27 atoms at once or 1.2e6 kg s in turns, and bears the light: 3.7e13; 1.5e12 kg, or 46 t that let all but 1e-9; 3e-8 of E go by | building. At every n where a body can stand (under 2e9 of our gravity) a grain comes with 4,800 bonds or more *(1009)* | that it is needed, if every README is to come out: exact; the sizes: estimate; whether it has to be matter that is there before: at the largest ℓ yes, for 95 in 100 of a body (computed); where the light is worth two bodies no count asks for it, and nothing shows that the README's light does without (1009); that any n has it: not known |
 
 ## Words to change
 They stand in `WORDS-1006.tsv`: those for other pages are carried, those for the theorem and the maps wait. *Closed

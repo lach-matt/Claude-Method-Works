@@ -61,7 +61,7 @@ every n no row shows. Five of the ten bounds move, and two conditions are missin
 | warmth | 310 K × light² × electron's weight | living; for the form alone it may be warmer | scaling exact for slow electrons |
 | gravity over light | 2e8 to 2e9 flesh, 2e10 to 4e10 bones, 1e13 to 2e14 bonds | form; bonds | estimate |
 | sky lasts | over the time light takes across the body | standing at all | a bare least, chosen |
-| stock | 4.2e28 protons and neutrons, in the README's elements | building | exact on its premises |
+| stock | 4.2e28 protons and neutrons, in the README's elements; fewer only if as much of the opposite kind is left over, and at the largest ℓ at least 95 in 100 of them (1009) | building | exact on its premises |
 | light, and a plane | on a plane | atoms | deduced |
 | R3's window | – | the same *list of levels* only, not the same body | no condition for a body |
 
