@@ -89,8 +89,8 @@ They take no net line off. *To 739 and 755:* in any such state, cold, lines pull
 - **New: how thin our plane must be doesn't hang on ℓ.** t under 0.29 √N Planck lengths: 5.5 to 7.4e-22 m for a body's
   1.4 to 2.5e28 bits. Measured is under 4e-20. ℓ has to be under 3.3 to 5.9 nm if our plane is as thick as strength one
   makes it, under 6.7 to 12 nm if it had no thickness. The two sides' middle may lie 1e-21 m off our plane.
-- *What can decide it:* gravity found to bend at anything over 12 nm denies it. To show it takes gravity weighed below
-  that, and knocks of 270 to 360 TeV. So it can fall soon and can't be shown soon.
+- *What can decide it:* gravity found to bend by our law, tail and all, at anything over 12 nm denies it for a body, and so does a spread of our plane in knocks under 270 TeV (1049). To show it takes gravity weighed below
+  that, and knocks of 270 to 360 TeV. It falls soon only if ℓ is over some 5 µm; no desk can show it (1049).
 - *How does the README come in?* As free waves, on GATHER: 0.40 E, so "at least a third" still holds (record,
   `CHECK-CHAIN-1024.md`). (W) and (L) speak of a hole without lines anyway; this is that hole.
 - **Does our side ever go? Yes, late** (estimate). The bend holds only what is heavy enough. At 0.667 nm it lets go with

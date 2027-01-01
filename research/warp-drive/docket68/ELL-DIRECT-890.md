@@ -32,9 +32,9 @@ then.**
 | what is seen | the law that ties it to ℓ | ℓ, honestly | kind | leans on | sharper, when |
 |---|---|---|---|---|---|
 | **no extra pull, plates 52 µm to 3 mm apart** (2020) | far, ℓ² | **under 10.6 µm (68), 14.6 (95)** | B | Wuhan, some Seattle | section 5 |
-| none on a cold tongue, 25 µm (2008) | near, ℓ | under 0.12 m | B | itself | – |
+| none on a cold tongue, 25 µm (2008) | near, ℓ | under 1.7 cm (all its reaches, 1049; 0.12 m from 10 µm alone) | B | itself | – |
 | none on floating spheres, 6 µm (2026) | near, ℓ | under 13 to 43 m | B | itself | less stray light, next run |
-| none beside Casimir's pull, 1 µm (2011, 2016) | near, ℓ | under 2 m to 1.7 km (estimate) | B | Casimir's sum | – |
+| none beside Casimir's pull, 1 µm (2011, 2016) | near, ℓ | under 0.38 m (2016, from its drawn curve, 1049); 1.7 km (2011) | B | Casimir's sum | – |
 | satellites run as reckoned (2018) | far, ℓ² | under 0.7 to 1.2 m; 0.12 by a tight reading | B | Earth's model | – |
 | the Moon's near point (2012) | far, ℓ² | under 0.5 to 0.7 km | B | laser ranging | new mirrors, 2027 on |
 | **supernova 1987A cooled as it should** (2025) | loose waves, ℓ | **under 1.0 km (0.16 to 2.0)** | B | one star, star models | next one near us |
@@ -43,8 +43,8 @@ then.**
 | the double pulsar; Mercury | far, ℓ² | under 22 km (own sum), 80 to 112 (READ); 13 to 48 (READ) | B | timing; ranging | – |
 | nothing missing at the LHC | loose waves, ℓ | under 2e9 m (estimate) | B | two-depth limit, 11.2 TeV | 1.6 times by the 2040s |
 | the picture of our Galaxy's hole | far, ℓ² | under 6e9 m (95, READ) | B | its weight | – |
-| neutrons in silicon, 0.2 nm (2021) | near, ℓ | under 3e13 m (estimate) | B | itself | – |
-| D₂ and HD⁺, 0.1 nm; hydrogen | near, ℓ | under 2e18 m (READ) | B | atomic theory | – |
+| neutrons in silicon, 0.2 nm (2021) | near, ℓ | under 2.5e10 m (reaches up to 18 nm, 1049) | B | itself | – |
+| D₂ and HD⁺, 0.1 nm; hydrogen | near, ℓ | under 2e18 m (READ; 4e17 by own sum, 1049) | B | atomic theory | – |
 | waves and light of 2017, together | short cut, ℓ² | under 0.5 Mpc (READ) | B | that event | – |
 | big holes shrinking fast | leak, ℓ² | 3 to 160 µm; not counted (853) | D | a leak no longer believed | – |
 | how loud far mergers are; holes' ringing, tides, echoes | none; a free "tidal" number | nothing: four dimensions so far out; the number was never tied to ℓ | – | that tie | a sum of large holes |
@@ -54,7 +54,7 @@ then.**
   sum agrees). The 2PN number is known to −0.18 at worst (READ, 2603.19020). For 15 suns (weight recalled) that is 8 km.
   *Left out:* the holes' own change of shape, alike in size. July's list (168 events) is 1.7 to 2.6 times finer, but by
   heavier holes, so ℓ gains less.
-- *Not ours:* "under 11 µm", "LHC 4 µm", "R under 30 µm" are for flat rings. *Not independent:* "at most 1e62 light
+- *Not ours:* "LHC 4 µm", "R under 30 µm" are for flat rings. "Under 11 µm" is for a pull that fades as r⁻³, as ours does: ℓ under 13.5 µm (1049). *Not independent:* "at most 1e62 light
   kinds of particle" (2509.02801, READ) is Wuhan's number again and, by the bulk's twin picture (378), the same thing.
 ## 3. Which depth do stars bind? And hints ever claimed
 - **They bind ours too** (deduced). A hot star makes loose waves in our plane at the rate of a ring with 2πR = ℓ, and in

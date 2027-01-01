@@ -1,0 +1,49 @@
+experiment	year	gap	means	limit as printed (95 in 100 unless told)	our l	opened source
+Wuhan balance	2020	0.21 mm	plates on a balance, turned past by others	strength 1 out over 48 um; drawn curve, least 0.0035 at 0.3 to 0.4 mm	14.5 um (own sum from the curve, g03); record 14.5 from its readings	curve READ in 2002.11761, fig. 5; letter PRL 124, 051301 not opened
+Seattle balance	2020	0.052 mm	platinum foils with 18 and 120 holes	strength 1 out over 38.6 um; 3,100 at 10 um	28 um (27.5 from the curve, g03); record 28 from 285 torques	READ 2002.11761, p. 4, fig. 5
+both balances together	2020	0.052 to 1.1 mm	-	-	14.6 um (record, 853)	record
+Seattle balance, 42 holes	2007	0.055 mm	the same kind	strength 1 out over 56 um; r^-3 term 1.3e-4 (68)	21 um (g03)	READ hep-ph/0611223, p. 3, table I; curve in 2002.11761, fig. 5
+Wuhan balance	2012	0.4 mm	plates	0.0014 at 1 mm	44 um (g03)	curve READ in 2002.11761, fig. 5; letter not opened
+milligram plates, Wuhan	2026	0.654 mm	two silicon plates of 7.6 mg	G to 5.3 % (68)	0.23 mm (record's estimate)	READ (abstract, parts) s41467-026-78187-4
+cold membrane, Aalto	2026	0.27 mm; centres 1.54 mm	1.3 mg of gold on a skin, 87 mg shaken beside it	G 7.26 +- 0.43 +0.73 -0.70 (1e-11; 68)	0.4 mm (estimate, g11)	READ 2611.08619
+cold tongue, Stanford	2008	some 0.025 mm	cantilever over gold and silicon bars	3.1e7 at 4 um; 1.4e4 at 10; 1.1e3 at 18; 2.5e2 at 34; 1.5e2 at 66	1.7 cm (g04); record 12 cm, from 10 um alone	READ 0802.2350, table V
+floating spheres, Stanford	2026	0.006 mm	glass spheres held by a laser	1e7 at 5 um; close to 1e6 over 10 um (curve 1.5e6)	26 m (g04); record 13 to 43 m	READ 2412.13167
+ball over turning disc, Indiana	2016	0.0002 to 0.001 mm	gold ball on a small resonator, gold and silicon under one gold skin	drawn curve: 3e4 at 10 um; 6e6 at 1 um; 1e11 at 0.1 um; 3e14 at 40 nm	0.38 m (g04); record 'some 2 m or more'	READ 1410.7267, p. 4, fig. 4
+pendulum beside Casimir's pull, Yale	2011	0.0007 to 0.007 mm	gold plates	2e9 at 1 um (record)	1.7 km (record)	READ 1108.2547
+balance beside Casimir's pull, Tokyo	2009	0.00048 to 0.0065 mm	plates	drawn curve	looser than Indiana's	READ 0904.1834
+Casimir's pressure between plates	2007	-	ball on a small resonator	6e17 at 18 nm; 1.3e17 at 20 nm (drawn)	6.5e10 m (g04)	curve READ in 2511.19276, fig. 1
+argon through a grating	2025	some 1e-5 mm	silicon nitride grating, pull on passing atoms	2e27 at 1 nm; 2e22 at 10 nm (drawn)	4e14 m (g04)	READ 2511.19276, p. 3
+slow neutrons in silicon	2021	1e-5 to 2e-8 mm	swings of the beam in a perfect crystal	2e20 at 1 nm; 2e18 at 10 nm (drawn); pull told as 3.9e-27 per A^2 (my sum 3.8e-27)	2.5e10 m (g04); record 3e13 m, from 0.2 nm alone	READ 2103.05428; curve in 2511.19276, fig. 1
+neutrons over a mirror	2015	0.0056 mm	bouncing neutrons	2.4e11 at 5.6 um (record)	1.2e6 m (record)	record
+molecules D2, HD+	2015	1e-7 mm	levels against theory	for our own law: 1/k < 2e18 m	4e17 m by own sum (g10)	READ 1502.02838, p. 11
+atoms with muons	2025	under 1e-9 mm	levels	best under some 1e-10 mm of their kind	not worked	READ 2511.00719 (parts)
+colliders, missing energy	2021	1e-16 mm	LHC	two flat ways under 4 um (M over 11.2 TeV)	2e9 m (record); for our law 'no observable phenomenology'	READ 2605.18212, 5.2; hep-ph/0010103, p. 10
+colliders, grain of quarks	2026	5e-18 mm (one over 37 TeV)	two jets, CMS	contact scale over 17 (37) TeV; depths over 13.4 TeV	none; our plane's thickness: record's top 4e-20 m; TIGHT asks 5.5 to 7.4e-22 m	READ 2603.25458, p. 1
+ray of 244 EeV	2021	-	air shower	244 +-29 +51 -76 EeV: 677 TeV onto a proton (g12)	none	READ 2311.14231, abstract
+air showers, Auger	2025, 2026	-	depth of showers	proton's size at 57 TeV; depth at 97.7 TeV	none: too coarse	READ 2512.14592, p. 1; 2607.22323, p. 3
+neutrino of 220 PeV	2026	-	KM3NeT	its target under 26 times as large as known, at 20 TeV	none: too coarse; one of 4 to 7e19 eV would knock with 270 to 360 TeV (g12)	READ 2603.28941, p. 1
+review	2026	1e-9 mm to planets	-	same leaders by distance	none new	READ 2605.18212 v2, 5.1
+NEXT: Seattle, gap 0.02 mm	being built	0.02 mm	balance	none given	5 to 18 um (record)	READ sites.uw.edu/mpross2 (extract)
+NEXT: Humboldt	being cleaned up, Oct. 2026	under 0.05 mm	balance	none given	none given	READ (APS abstract of 17 Oct. 2026)
+NEXT: Wuhan; cold ribbon; floating magnet; small plates	2022 to 2026, drawn	0.3; 0.025; 2 to 4; 0.015 mm	balances	-	4.6; 9; 3.7; 1.4 um at best (record)	record; 2406.13020 READ
+NEXT: parallel plates, Vienna	2024, drawn	0.003 to 0.03 mm	plates	1e-9 Pa	2.5e8 times a 12 nm bend's pull (g07)	READ 2403.10998, p. 3
+NEXT: neutrons on fine grains	2023, drawn	1e-7 to 1e-4 mm	coherent scattering	up to 100 times better than today	6e16 short of 12 nm	READ 2303.17744, abstract
+NEXT: cold atoms in light's grip	2026, drawn	0.0009 mm	ytterbium beside moving gold bars	350 at 1 um in the last stage (68)	113 um (record)	READ 2610.38660, table I
+NEXT: glass bead by a gold skin	2026, shown	0.001 mm	bead held by two beams	1.5e-21 N in 1e5 s	not worked	READ 2609.29829, p. 8
+SKY: faded old neutrinos	2026	-	oldest light and galaxies	a lean to lighter ones, 'we do not consider it evidence for a decay'	0.46 nm, an 'if' twice (record)	READ 2612.22228, p. 18
+SKY: holes that leak	2009	-	a hole in a star cluster	-	3 um (record), 3.5 by the old law (g14); not counted, law dropped	READ 2509.13409, p. 7; 1105.2558, abstract
+sum	-	-	TIGHT's top for 1.4; 2.5e28 bits	-	6.5; 11.6 nm (g02)	keeper_1042's rule
+sum	-	-	powers of ten from 14.6 um to 11.6 nm; from 1 mm to 14.6 um	-	3.10; 1.84 (g06)	own
+sum	-	-	how much finer than Wuhan for 11.6; 5.9 nm (95)	-	1.5e6; 5.8e6 (g05)	own
+words	2027	ELL-DIRECT-890.md	- *Not ours:* "under 11 µm", "LHC 4 µm", "R under 30 µm" are for flat rings.	- *Not ours:* "LHC 4 µm", "R under 30 µm" are for flat rings. "Under 11 µm" is for a pull that fades as r⁻³, as ours does: ℓ under 13.5 µm (1049).	-	proposal, stands once (V2)
+words	2027	KEEPER-1042.md	gravity found to bend at anything over 12 nm denies it.	gravity found to bend by our law, tail and all, at anything over 12 nm denies it for a body, and so does a spread of our plane in knocks under 270 TeV (1049).	-	proposal, stands once
+words	2027	KEEPER-1042.md	So it can fall soon and can't be shown soon.	It falls soon only if ℓ is over some 5 µm; no desk can show it (1049).	-	proposal, stands once
+cooling neutron stars	2025	-	a light particle that nucleons make	g under 5e-14, reaches 1e-6 to 1e-12 m: 3.4e10 of gravity (own sum, g22)	not for a bend; the bend's own star limits: 1.0 km (1987), 9.4 km (record)	READ 2506.19906, abstract, fig. 1 (V2)
+Wuhan and Seattle, pull that fades as r^-3	2020; 2007	0.21; 0.055 mm	balances	7.5e-5; 1.3e-4 at 1 mm (68)	10.607; 14.0 um (g20): our own far law	READ hep-ph/0611223, table I; Wuhan's by the record (V2)
+review, the same law	2026	-	its eq. 3 with n = 2	11 um (its fig. 5)	13.5 um (g20)	READ 2605.18212 v2, 5.2 (V2)
+glass spheres beside each other	2026	0.00005 to 0.0003 mm	old Casimir runs worked anew	best of Casimir's under 10 nm; some 1e19 at 10 nm	weaker than silicon's neutrons (1.8e18)	READ 2603.22413, fig. 2 (V2)
+NEXT: magnet afloat over a cold plane	2026, drawn	0.0001 to 0.01 mm	small magnet over a superconductor	1e8; 2e4; 1e2 at 0.1; 1; 10 um (drawn, one error)	1.3 mm (second reader's y15)	READ 2602.13829, p. 7 (V2)
+words	2027	ELL-DIRECT-890.md	| near, ℓ | under 0.12 m | B | itself | – |	| near, ℓ | under 1.7 cm (all its reaches, 1049; 0.12 m from 10 µm alone) | B | itself | – |	-	proposal, stands once
+words	2027	ELL-DIRECT-890.md	under 2 m to 1.7 km (estimate)	under 0.38 m (2016, from its drawn curve, 1049); 1.7 km (2011)	-	proposal, stands once
+words	2027	ELL-DIRECT-890.md	under 3e13 m (estimate)	under 2.5e10 m (reaches up to 18 nm, 1049)	-	proposal, stands once
+words	2027	ELL-DIRECT-890.md	under 2e18 m (READ)	under 2e18 m (READ; 4e17 by own sum, 1049)	-	proposal, stands once

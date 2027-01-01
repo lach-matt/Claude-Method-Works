@@ -64,7 +64,7 @@ run by themselves, and it leans against one as wide as ours.
 | given | what supports it | what goes against it | on a desk |
 |---|---|---|---|
 | LOADED | the hold: derived, exact at first order. Lines: measured. A kept field does it (1038) | nothing known keeps them, nothing known is so strong (1,000 times and more), and empty space now falls out as a keeper (exact) | nothing in sight |
-| **TIGHT** | the hold: derived by 887's roads. Its rule: derived. It asks for no thing that nobody has seen, only for two amounts that measurement leaves open | only for ℓ under 6 nm, and 10,607 is allowed. Sides alike to 1 in 7e11. The README comes slowly, as free waves, and our side goes late, with 89 in 100 glowed out | **yes, to refuse it:** gravity weighed closer; one bent over 12 nm denies it |
+| **TIGHT** | the hold: derived by 887's roads. Its rule: derived. It asks for no thing that nobody has seen, only for two amounts that measurement leaves open | only for ℓ under 6 nm, and 10,607 is allowed. Sides alike to 1 in 7e11. The README comes slowly, as free waves, and our side goes late, with 89 in 100 glowed out | **yes, to refuse it:** gravity weighed more finely; one that bends by our law over 12 nm denies it, and for years only one over some 5 µm can be seen (1049) |
 | THREAD | the hold: derived. In print: strings since long; that a hole bears one (READ gr-qc/9505039, p. 1) | nobody has seen one, and the flash has to be where one lies. A straight one never lets go | no |
 
 - **TIGHT has the best support:** its hold is derived (on WORLD, LAW, SIDES, as the others' is), it needs nothing new,
@@ -102,5 +102,5 @@ order (deduced: the bulk round the hole is empty, so a first change of it costs 
 settles into. Two other things could do their work, and all three are things that the theorem takes as given. The best
 supported is the bend: if the hidden direction bends within about six millionths of a millimetre, and our plane is thin
 enough, the hole stays without lines. It asks for nothing new, and weighing gravity very close up, on a desk, could
-refuse it. Against it: the README then comes in slowly, and our side lets go late. A cosmic string would hold as well,
+refuse it, if the real bend is over some five thousandths of a millimetre (1049). Against it: the README then comes in slowly, and our side lets go late. A cosmic string would hold as well,
 but nobody has seen one. I corrected one number of the bend's rule; our plane has to be a little thinner than told.
