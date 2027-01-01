@@ -65,7 +65,7 @@ def k02(D):
     t = " ".join(r["come in since 993"] + " " + r["answered"] + " " + r["owed"] + " " + r["who can answer"] for r in D["rows"]) + " " + \
         " ".join(r["new words"] for r in kind(D, "question"))
     t = re.sub(r"`[^`]*`", " ", t)
-    want = {int(x) for x in re.findall(r"(?<![\d.,×/])(1[1-4]\d|[4-9]\d\d|10[0-4]\d)(?![\d.,]*\d|×)(?!\s*(?:in\b|links|m\b|T\b|radii))", t)} - {500, 667, 820000}
+    want = {int(x) for x in re.findall(r"(?<![\d.,×/])(1[1-4]\d|[4-9]\d\d|1[01]\d\d)(?![\d.,]*\d|×)(?!\s*(?:in\b|links|m\b|T\b|radii))", t)} - {500, 667, 820000}
     miss = sorted(want - have)
     return not miss and len(want) > 45 and 1042 in have, "%d items named, all there" % len(want) if not miss else "no such item: %s" % miss
 
