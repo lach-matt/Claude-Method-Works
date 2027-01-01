@@ -15,9 +15,10 @@ ledger's remainder from item 139 alone, and left out four lemmas. All are correc
 ## The theorem now (item 1018)
 
 *Item 1018, your "yes" of 2027-01-01, with the words mended on your later ones at 1032 (`WORDS-1024.tsv`), 1036
-(`WORDS-1033-R.tsv`) and 1040 (`WORDS-1040.tsv` names the lists): the new statement, the new words for the 99 rows, the
-row OURS and your eight names are the theorem's. By 441 a yes fixes the words and is no proof; what each row stands on is told beside it. The register
-as it stood before is kept below, word for word: "as it stands (item 331)" there means from item 331 to item 1017.*
+(`WORDS-1033-R.tsv`) and 1040 (that item names the lists): the new statement, the new words for the 99 rows, the
+row OURS and your eight names are the theorem's. By 441 a yes fixes the words and is no proof; what each row stands on
+is told beside it. The register as it stood before is kept below, word for word: "as it stands (item 331)" there means
+from item 331 to item 1017.*
 
 *README: the definition of a thing, written as a list of bits. Behave: what the thing does next, and with what odds,
 by its own clock, as warm as its list tells; where that tells nothing, at any warmth that leaves it whole.
@@ -70,10 +71,10 @@ Each is used below, and no other.
 
 **Joined:** `lemmas/Statement998.lean`, `the_statement`, each premise a hypothesis. It proves (H)'s room, (W) and (R);
 (K), (L)'s end and that N bits are sent in are hypotheses handed on. *Not in Lean, and told so:* every number, «round»,
-«white», and (O). Beside it: `pairs_are_needed`, `taker_is_needed`, `how_many_pairs`,
-`or_room_for_both`, and `it_behaves_as_defined` (1040): where n shares the README and TAKER gives its body as warm as
-its list tells, what stands there behaves as defined. *There «nothing in common» is told as «unlike».* *No row says* that n isn't our own sky, that we choose it, or that the way
-reaches an n of another gravity.
+«white», and (O). Beside it: `pairs_are_needed`, `taker_is_needed`, `how_many_pairs`, `or_room_for_both`, and
+`it_behaves_as_defined` (1040): where n shares the README and TAKER gives its body as warm as its list tells, what
+stands there behaves as defined. *There «nothing in common» is told as «unlike».* *No row says* that n isn't our own
+sky, that we choose it, or that the way reaches an n of another gravity.
 
 ### The light in the theorem (1033)
 Every form of light, glow, flash or wave that the statement, the rows and the premises speak of. The maker is told
