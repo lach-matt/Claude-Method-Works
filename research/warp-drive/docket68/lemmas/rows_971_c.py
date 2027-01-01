@@ -438,6 +438,7 @@ def c20():
     if m('c20'): stand.discard('L001')
     reg = {}
     lines = open(D68 + 'WARPTHEOREM.md', encoding='utf8').read().split('\n')
+    MOVED = 6 if any('Item 999, on your yes' in l for l in lines[:60]) else 0   # 999 put six lines before the statement
     for i, l in enumerate(lines[6432:6560], 6433):
         c = [x.strip() for x in l.split('|')]
         if len(c) > 4 and c[2]: reg[c[2].split()[0]] = (c[3], i)
@@ -448,7 +449,7 @@ def c20():
         ok &= r[1] == reg[r[0]][0] and ids(r[4]) <= drop and ids(r[3]) <= stand and ids(r[2]) <= stand
         ok &= r[5] in VERDICTS and (r[5] == 'leans on dropped laws') == bool(ids(r[4]))
         ok &= (r[5] == 'stands') == (r[3] == '--' and r[4] == '--')
-        ok &= 'WARPTHEOREM.md:%d' % reg[r[0]][1] in r[9]
+        ok &= 'WARPTHEOREM.md:%d' % (reg[r[0]][1] - MOVED) in r[9]
         for f, n in re.findall(r'([\w./-]+\.(?:py|md)):(\d+)', r[9]):
             ok &= len(open(D68 + f, encoding='utf8').read().split('\n')) >= int(n)
         count[r[5]] = count.get(r[5], 0) + 1

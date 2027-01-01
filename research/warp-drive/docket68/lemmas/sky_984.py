@@ -407,6 +407,9 @@ def k15(m=False):
     if D68 is None: return False
     H = hits(); P = [r for r in tsv() if r[0] == "passage"]; T = {(r[1], r[4]): r for r in P}
     keys = {(f, w) for (f, _), (_, w) in H.items()}
+    if not m:   # both maps were rebuilt at 994, so what was read on them in 984 is history
+        maps = ('chainmap.html', 'bulkmap.html'); keys = {k for k in keys if not k[0].endswith(maps)}
+        T = {k: r for k, r in T.items() if not k[0].endswith(maps)}
     if m: keys = {(f, w[:-3] + "xyz") for f, w in keys}
     unread = [k for k in keys if k not in T]; gone = [k for k in T if k not in keys]
     n = {s: sum(r[5] == s for r in P) for s in SENSES}

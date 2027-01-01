@@ -18,6 +18,12 @@ it are the theorem's current statement. Everything from **What you said** to **N
 register as it stood at item 247. It is kept word for word as the record: nine instruments read it in code and pin what
 they computed on it. The instrument carries both registers: `LEMMAS` (the record, 51 rows) and `LEMMAS_NOW` (current).
 
+> *Premise, named and not derived:* **Space has more axes than those we walk along. One of them, in and out, is far
+> wider than the README's hole, and empty near it. Light and all we are made of keep to one place on it. Gravity runs
+> along it as one wave, and still reaches far in our sky.** *[Item 999, on your yes of 2027-01-01: the theorem opens by
+> naming the world it speaks of (977, 979). Nothing is derived by it. 26 of the rows that leaned on the dropped sheet
+> stand on it, each with its other premises named: `POINT-977.tsv`.] Then:*
+>
 > **For an object whose README has N bits, N ≥ 7.12e9, there is exactly one static corridor, fixed by N and by our
 > plane's tension. Through it the README becomes, one way in every aspect and exactly, the object at position 2, where
 > the math puts the white hole of our hole's mass: its face open only for the README's release whole at the write's end,
