@@ -8,7 +8,9 @@ their opposites. *The Higgs field's value*: what it is everywhere, 246 GeV; *off
 2.5e28 for a body, 1.4e28 by 939's shorter code; its energy, 1.5e19; 6.1e17 J. Pairs: ℓ = 0.667 nm, an example; 10.607
 µm. TAKER, BLANK, PAIRS: premises of 998. JUST SO: a premise of 1009. *The board, on item 1024: the README isn't light
 and isn't sent in by light. "The README's light" means here the light that its energy comes out as; that wording is
-being gone through under 1024.*
+being gone through under 1024.
+1033: that this is light is a choice (ASLIGHT); by GLOW, if it holds at n, it comes as glow, 2 to 7 in 100 of it light.
+The sums of energy and the counting stand either way, the counts of grains don't.*
 
 **The answer.** *Twenty-two possibilities, and none does all of it alone:* n's law holds the body, and something has to
 go off (exact, [L] of 1009). **Two of the six parts need no premise of their own: paying and holding.** E, where it

@@ -5,7 +5,9 @@
 ruling is a ground. **Words.** *Grain*: quantum. *Opposite*: antimatter. *Kin* of light: the neutrinos and electrons
 that come off with it when matter meets its opposite. *N, E*: a README's bits, a body's 2.5e28; its energy. TAKER: as in
 `TRIGGER-1006.md`. Pairs: ℓ = 0.667 nm; 10.607 µm. *1024: the
-README isn't light; "the README's light" means here the light that its energy comes out as.*
+README isn't light; "the README's light" means here the light that its energy comes out as.
+1033: that this is light is a choice (ASLIGHT); by GLOW, if it holds at n, it comes as glow, 2 to 7 in 100 of it light.
+The sums of energy and the counting stand either way, the counts of grains don't.*
 
 **The answer.** *Half of M's thought stands. The other half isn't shown, and the README's light as we have it speaks
 against it.* **Of it: no known law forbids it, where the energy is there.** Light that comes in where n has only its own

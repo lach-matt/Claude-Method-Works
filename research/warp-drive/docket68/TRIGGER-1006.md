@@ -6,7 +6,9 @@ memory. No ruling is a ground here, 155 (3) neither. **Words.** *N, E*: the READ
 energy. *Join*: who is bonded to whom. *TAKER*, a premise: whatever README comes, its light and what n has turn into its
 own body, by matter there, *a taker*, or by the light itself (1009). *BLANK*, a premise: n by itself is the same for
 every README till it comes. Pairs: ℓ = 0.667 nm; 10.607 µm. *1024: the
-README isn't light; "the README's light" means here the light that its energy comes out as.*
+README isn't light; "the README's light" means here the light that its energy comes out as.
+1033: that this is light is a choice (ASLIGHT); by GLOW, if it holds at n, it comes as glow, 2 to 7 in 100 of it light.
+The sums of energy and the counting stand either way, the counts of grains don't.*
 
 **The answer.** *The arrival is needed and isn't enough.* **Needed** (exact, if n holds nothing of the README
 beforehand: BLANK): till then n is the same for every README, so nothing that tells this body from others can have

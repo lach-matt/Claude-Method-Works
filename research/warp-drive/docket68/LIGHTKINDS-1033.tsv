@@ -1,0 +1,212 @@
+part	id	what	value, or what it leans on	only names	how sure, or flag	source, or why
+number	n01	radius of a body's hole, m; its energy E, J	8.49e-18; 2.13e-16 | 1.54e+19; 6.13e+17		computed	record's law: 2π²r³ = 4N ln 2 · l_P²ℓ; G held
+number	n02	a quantum of the flash, waves a tenth of the radius, TeV	1.46; 0.0581		computed	CHECK-SHEETLIGHT-998.md, 1 has 1.5 TeV; 59 GeV
+number	n03	a quantum of the flash that turns back at a tenth of the radius, TeV: 99 in 100 within a third of the radius	0.329; 0.0131		estimate	lowest wave that light has: l = 1; what it means: check_lightkinds.py, k05
+number	n03a	the least a quantum of the flash may have, TeV: 99 in 100 within the radius at one instant; by print's theorem alone	0.107; 0.00427 | 0.0465; 0.00185		estimate; exact	check_lightkinds.py, k03, k08; READ 1110.2415, eq. 5, 13
+number	n04	quanta in the flash at n02	6.65e+25; 6.65e+25		computed	0.0026 N, as SHEETLIGHT-998.md, 0.1
+number	n05	a quantum of F5, GeV; its wave over the radius; how near the middle it comes, in radii	24.1; 0.957 | 6.07 | 1.37		computed; estimate	colour: a choice (FIND-968-B.md, L134)
+number	n06	warmth of the hole, GeV	3.7; 0.147		computed	GLOW-743.md: 3.7; 0.147
+number	n07	mean quantum of the light in the glow, GeV	14.7; 0.598		computed from the record	GLOW-743.md, 3: E a beat, light's share, one of light each 176 beats
+number	n08	where the light of a charge fades that is pushed no harder than the lines push, GeV: electron; proton	0.158; 289		exact: (9/4) mc²/α; no last quantum	READ astro-ph/0003159, p. 13
+number	n09	deepest step of one electron on uranium; on any point core, MeV	0.132; 0.511		exact (Dirac), point core	own sum
+number	n10	light of 0.95 GeV against a proton and its opposite at rest	1.0146 of the most		exact	CASE-795.md: no pair at rest gives over 0.94 GeV
+number	n11.0.952	heat whose mean quantum is 0.952 GeV: GeV; K; age of our sky then, s	0.352; 4.1e+12; 2.5e-06		computed	61.75 free kinds (recalled)
+number	n11.23.9	heat whose mean quantum is 23.9 GeV: GeV; K; age of our sky then, s	8.85; 1e+14; 3.3e-09		computed	86.25 free kinds (recalled)
+number	n11.58.1	heat whose mean quantum is 58.1 GeV: GeV; K; age of our sky then, s	21.5; 2.5e+14; 5.6e-10		computed	86.25 free kinds (recalled)
+number	n11.1.46e+03	heat whose mean quantum is 1.46e+03 GeV: GeV; K; age of our sky then, s	541; 6.3e+15; 8e-13		computed	106.75 free kinds (recalled)
+number	n12.0.952	electron that lifts a quantum of the oldest light to 0.952 GeV, TeV	0.54		computed, slow end	1006.5210, p. 4 for the law
+number	n12.23.9	electron that lifts a quantum of the oldest light to 23.9 GeV, TeV	2.7		computed, slow end	1006.5210, p. 4 for the law
+number	n12.58.1	electron that lifts a quantum of the oldest light to 58.1 GeV, TeV	4.2		computed, slow end	1006.5210, p. 4 for the law
+number	n12.1.46e+03	electron that lifts a quantum of the oldest light to 1.46e+03 GeV, TeV	21		computed, slow end	1006.5210, p. 4 for the law
+number	n13	mean quantum: oldest light; Sun's skin; an oven, eV	0.000634; 1.34; 1.01e-05		computed	READ 0911.1955: 2.72548 K; 2609.17934 (record)
+number	n14	ways to swing in 4, 5, 8 directions: light; gravity	[2, 3, 6]; [2, 5, 20]		exact	count
+number	n15	power of a sky's size in light's law, 4, 5, 8 directions	[0, 1, 4]		exact	nought only in four: there growth makes no light (READ 1205.5616, p. 5)
+number	n16	can two quanta make electrons: F5 with F5; F4 with the oldest light; starlight with starlight	True; False; False		exact	energy and push kept
+number	n17	bits a quantum: heat's light; F5; F4	5.2; 6.22; 3e-20		computed; record; estimate	LIGHTMATTER-1009.tsv A2; CHECK-SHEETLIGHT-998.md, 2: 2e6 bits in the flash
+number	n18	F5's light if the hole came out as it glows: share of light in 100	1.7; 2.4 to 7.4		record	GLOW-743.md, 3
+maker	k01	an electron pushed across magnetic lines, no harder than the lines push	0.952 GeV no; 23.9 GeV no; 58.1 GeV no; 1.46e+03 GeV no		Crab nebula: bursts over 0.1 GeV; the light fades from 0.158 GeV on	READ 1011.3855, abstract; astro-ph/0003159, p. 13
+maker	k02	a proton pushed across them	0.952 GeV by law; 23.9 GeV by law; 58.1 GeV by law; 1.46e+03 GeV no		fades from 0.29 TeV on, harder if its cloud runs at us; offered for bursts in far skies, not settled	READ astro-ph/0003159, p. 13 (0.3 TeV), 15
+maker	k03	a charge led along bent lines	0.952 GeV seen; 23.9 GeV by law; 58.1 GeV by law; 1.46e+03 GeV by law		dead stars that turn: over 0.1 GeV from 117 of them, a few GeV by this maker, as the sums read it	READ 1305.4385, 1503.04060, abstracts
+maker	k04	a quick electron that a core stops or bends	0.952 GeV seen; 23.9 GeV seen; 58.1 GeV seen; 1.46e+03 GeV by law		electrons of 149 to 287 GeV on metal	READ hep-ph/0311063, p. 4, 7; 2005.14272, abstract
+maker	k05	a quick electron that hits soft light	0.952 GeV seen; 23.9 GeV seen; 58.1 GeV seen; 1.46e+03 GeV seen		Crab nebula, 0.0005 to 1.1 PeV	READ 2111.06545, abstract; 1006.5210, p. 4
+maker	k06	quarks knocked at each other	0.952 GeV seen; 23.9 GeV seen; 58.1 GeV seen; 1.46e+03 GeV seen		proton on proton, single quanta in bins up to 2.5 TeV	READ 1908.02746, p. 6, 20
+maker	k07	an electron and its opposite, quick, head on	0.952 GeV seen; 23.9 GeV seen; 58.1 GeV seen; 1.46e+03 GeV by law		two quanta for 189 GeV	READ hep-ex/9907064, p. 1
+maker	k08	the Higgs's quantum falling apart	0.952 GeV seen; 23.9 GeV seen; 58.1 GeV seen; 1.46e+03 GeV by law		two quanta for 126 GeV	READ 1207.7214, abstract
+maker	k09	neutral pions falling apart, in flight	0.952 GeV seen; 23.9 GeV seen; 58.1 GeV seen; 1.46e+03 GeV seen		proton on proton, 0.2 to 6 TeV, nine quanta in ten from such; two clouds of dead stars to 100 GeV	READ 1703.07678, p. 2, 19; 1302.3307, p. 6, 7
+maker	k10	a step down in an atom	0.952 GeV no; 23.9 GeV no; 58.1 GeV no; 1.46e+03 GeV no		the deepest step on uranium is 0.13 MeV	own sum, one electron on the core; seen: recalled
+maker	k11	a step down in a core	0.952 GeV no; 23.9 GeV no; 58.1 GeV no; 1.46e+03 GeV no		24 MeV, two heavy hydrogens to helium	own sum from weights (recalled)
+maker	k12	an electron and its opposite, at rest	0.952 GeV no; 23.9 GeV no; 58.1 GeV no; 1.46e+03 GeV no		0.511 MeV, in our galaxy	READ 1009.4620 (record)
+maker	k13	a proton and its opposite, at rest	0.952 GeV no; 23.9 GeV no; 58.1 GeV no; 1.46e+03 GeV no		0.938 GeV at the very most; 0.16 GeV on the mean	READ hep-ex/0501020 (record)
+maker	k14	heat	0.952 GeV by law; 23.9 GeV by law; 58.1 GeV by law; 1.46e+03 GeV by law		lead on lead, slope 0.297 GeV: 0.80 GeV on the mean, so single ones over 0.95	READ 1509.07324, abstract; 2.6 sigma
+maker	k15	a horizon	0.952 GeV by law; 23.9 GeV by law; 58.1 GeV by law; 1.46e+03 GeV by law		for sound in cold gas only; the README's own hole would give some 15; 0.6 GeV on the mean	READ 1809.00913, abstract; record 743
+maker	k16	room that grows evenly, as our sky's	0.952 GeV no; 23.9 GeV no; 58.1 GeV no; 1.46e+03 GeV no		never: light takes no notice (exact in four directions, on Maxwell's law)	READ 1205.5616, p. 5, 20; own count
+maker	k17	room that changes unevenly; two of gravity's waves that meet	0.952 GeV by law; 23.9 GeV by law; 58.1 GeV by law; 1.46e+03 GeV by law		never; far too weak to look for	deduced: all that has energy pulls, and what pulls can make pairs
+maker	k18	a magnetic pole that moves, or meets its opposite	0.952 GeV by law; 23.9 GeV by law; 58.1 GeV by law; 1.46e+03 GeV by law		no pole is seen	exact by the law's own symmetry
+source	s01	arxiv.org 1006.5210	how gamma rays of TeV are made: quick electrons hitting soft light; pions, a sixth of a proton's energy; braking		READ, pages 4, 6, 8	
+source	s02	arxiv.org 1302.3307	pion light seen in two clouds of dead stars, 60 MeV to 100 GeV; 67.5 MeV at rest		READ, pages 6, 7	
+source	s03	arxiv.org 1508.05190	review: quick charges on gas, magnetic lines and light		READ, page 3	
+source	s04	arxiv.org 2111.06545	Crab nebula: light from 5e-4 to 1.1 PeV; electrons of PeV, 2.5e36 erg a second		READ, abstract	
+source	s05	arxiv.org 2310.08845	a burst with light up to 13 TeV		READ, abstract	
+source	s06	arxiv.org 1011.3855	Crab's bursts over 100 MeV, electrons in magnetic lines; a challenge to theory		READ, abstract	
+source	s07	arxiv.org 2005.14272	a beam of light of 9 GeV made by electrons		READ, abstract	
+source	s08	arxiv.org 1908.02746	single quanta of light out of knocked protons, bins from 125 to 2,500 GeV		READ, pages 6, 20	
+source	s09	arxiv.org 1509.07324	light out of lead on lead, slope 297 ± 12 ± 41 MeV, 2.6 sigma		READ, abstract	
+source	s10	arxiv.org 0911.1955	oldest light: 2.72548 ± 0.00057 K		READ, abstract	
+source	s11	arxiv.org 1302.6553	how its quanta were made: pairs ending, braking, one quantum into two at an electron		READ, page 17	
+source	s12	arxiv.org hep-th/0106111	a horizon's glow asks only quantum physics and a slowly changing horizon		READ, abstract	
+source	s13	arxiv.org 1809.00913	a horizon for sound glows as warm as its pull says		READ, abstract	
+source	s14	arxiv.org 1205.5616	even growth of a flat sky makes no light		READ, pages 1, 5, 19, 20	
+source	s15	arxiv.org 1105.4714	empty space shaken by a quick mirror-like edge gives light: seen in a circuit		READ, abstract	
+source	s16	arxiv.org quant-ph/0203002	unrest felt between two metal plates, 0.5 to 3 µm		READ, abstract	
+source	s17	arxiv.org 2006.01161	gravity's waves turn into light in magnetic lines and back; looked for		READ, abstract	
+source	s18	arxiv.org 1910.12400	6,085 pairs of electrons out of two quanta of light		READ, abstract	
+source	s19	arxiv.org 1904.03536	light off light, 59 cases		READ, abstract	
+source	s20	arxiv.org 2004.06084	strong magnetic holes: charge without weight along the lines; the weak force's order gone		READ, abstract	
+source	s21	arxiv.org 1009.1681	neutral pion into two quanta: 7.82 eV wide		READ, abstract	
+source	s22	arxiv.org 1602.03837	gravity's waves seen		READ, abstract	
+source	s23	arxiv.org 1110.2415	a quantum of light can't be small and soft at once: a sharp least		READ, pages 1, 2	
+source	s24	arxiv.org astro-ph/0003159	light of pushed charge fades from 0.16 GeV (electron), 0.3 TeV (proton)		READ, page 13	
+source	s25	arxiv.org 1703.07678	single quanta of 0.2 to 6 TeV, nine in ten from neutral pions and their like		READ, pages 2, 19	
+source	s26	arxiv.org hep-ph/0311063	quanta from electrons of 149, 207, 287 GeV that metal stops		READ, pages 4, 7	
+source	s27	arxiv.org hep-ex/9907064	an electron and its opposite at 189 GeV end as two quanta		READ, page 1	
+source	s28	arxiv.org 1207.7214	a new particle of 126.0 GeV, seen also by its two quanta of light		READ, abstract	
+source	s29	arxiv.org 1305.4385	117 dead stars that turn, over 0.1 GeV		READ, abstract	
+source	s30	arxiv.org 1503.04060	their light by charge led along bent lines, good to a few GeV		READ, abstract	
+source	s31	arxiv.org 2612.30895	light from dark stuff, 1 GeV to 1 TeV: looked for in 17 years of data, none seen		READ, abstract	
+source	s32	arxiv.org hep-th/0007005	a thin shell of light, by quanta: it shrinks, turns and comes out again in the sky it came from		READ, pages 1, 2, 17, 18	
+source	s33	arxiv.org 2604.27980	the law of 2412.02740 has no thin shells of light		READ, abstract	
+row	OURS	leans on it	F4 B3	W1 N2	untold	the flash's colour isn't told; its lines by LOADED
+row	G1	only names it		W1		
+row	G2	has none in it				
+row	G3	has none in it				
+row	H1	has none in it				
+row	H3	leans on it	W3			
+row	H2	leans on it	G4			
+row	H2tu	has none in it				
+row	H2txs	has none in it				
+row	H2tx	has none in it				
+row	O1a	holds for anything at light's pace	W3			
+row	O1bs	leans on it	W6			
+row	O1cs	holds for anything at light's pace	W4 W6			
+row	O1b	leans on it	W6			
+row	O1c	holds for anything at light's pace	W4 W6			
+row	O2	has none in it				
+row	O3s	leans on it	B3		told	what puts the lines there and keeps them: LOADED
+row	O3	leans on it	G1			
+row	O3gs	only names it		F1		
+row	O3g	has none in it				
+row	Z1q	holds for anything at light's pace	W4			
+row	Z1ts	holds for anything at light's pace	W4			
+row	Z1t	holds for anything at light's pace	W4			
+row	Z2rs	holds for anything at light's pace	W4			
+row	Z2r	holds for anything at light's pace	W4			
+row	Z3a	holds for anything at light's pace	W4 F1			that light's own weight is above nought: measured, and law
+row	Z3bs	holds for anything at light's pace	W4 N4	F1		«only light falls in» holds for all that runs straight in at light's pace
+row	Z3b	holds for anything at light's pace	W4 N4	F1		the same
+row	Z3q	holds for anything at light's pace	W4 W6			
+row	Z3c	leans on it	F2 F3			measured by starlight and the oldest light
+row	Z3d	leans on it	F2 F3			the same
+row	B1	has none in it				
+row	B2	has none in it				
+row	B2ts	has none in it				
+row	B2t	has none in it				
+row	B3s	leans on it	F4 N2		untold	the flash's colour isn't told
+row	B3	holds for anything at light's pace	N4 N2			
+row	B4a	holds for anything at light's pace	W4			
+row	B4ds	holds for anything at light's pace	F4 W4	N4	untold	an if, so no maker is owed; but it holds only for waves far shorter than the hole, and doesn't say so
+row	B4d	holds for anything at light's pace	N4			print's run has a plain field, no light
+row	B5a	holds for anything at light's pace	W4			
+row	B5cs	holds for anything at light's pace	W4 N4			
+row	B5c	holds for anything at light's pace	W4			
+row	B5pu	leans on it	F1 F2 F3			«as far as anyone has seen»: by starlight and the oldest light
+row	B5px	leans on it	F1			light as one of the plain fields
+row	B5b	holds for anything at light's pace	W4	F1		
+row	B6	has none in it				
+row	B6'	only names it		K5		
+row	B8	has none in it				
+row	B9	has none in it				
+row	B10	has none in it				
+row	B7	holds for anything at light's pace	N4 W3	F1		any light will do
+row	I1	only names it		N2		
+row	I2	has none in it				
+row	I3s	leans on it	N2		maker	the glow
+row	I3	leans on it	N2		maker	the glow
+row	E1us	leans on it	N2 G2 B3		maker	the glow
+row	E1u	leans on it	N2 G2 B3		maker	the glow
+row	E2us	has none in it				
+row	E2u	has none in it				
+row	E1xs	leans on it	G4			
+row	E1x	leans on it	G4			
+row	E2xs	leans on it	G4			
+row	E2x	leans on it	G4			
+row	E3	only names it		F7		energy in any form; that the copy can take it up is TAKER's
+row	E4rs	has none in it				
+row	E4r	has none in it				
+row	R0	only names it		F10		
+row	R1	has none in it				
+row	R2	has none in it				
+row	R3	leans on it	B1 W5			bonds are electric pull; charge makes it
+row	R4	has none in it				
+row	R5	leans on it	N3	F5	untold	«what has come there»: no form is told; by GLOW it is glow once the white face is gone
+row	R6	has none in it				
+row	RECON	has none in it				
+row	ENCODE	has none in it				
+row	M1s	has none in it				
+row	M1	has none in it				
+row	M1P2xs	has none in it				
+row	M1P2x	has none in it				
+row	FARs	holds for anything at light's pace	W4			
+row	FAR	holds for anything at light's pace	W4			
+row	WRITEs	leans on it	N1 N2	B3	maker	a bound, so no sender is owed
+row	WRITE	leans on it	N1 N2	B3	maker	the same
+row	ARRIVALs	leans on it	F4		untold	the flash's colour isn't told; light's two ways to swing are in its N^(3/4)
+row	ARRIVAL	holds for anything at light's pace	N4	F1		an if; any colour whose waves are far shorter than the hole
+row	G0s	has none in it				
+row	GMID	has none in it				
+row	SETTLEs	holds for anything at light's pace	N4	F4		its last clause only
+row	SETTLE	leans on it	G1			
+row	SETTLEa	leans on it	G1			
+row	CLOSEs	leans on it	N1 N2 B4	F1	maker	the glow; its second clause is an if
+row	FACE2s	leans on it	N1	K5		
+row	CLOSE	leans on it	N1 N2		maker	the glow
+row	FACE2	leans on it	N1	K5		
+row	SOURCEs	leans on it	F4		untold	the flash's colour isn't told; who gathers it: GATHER
+row	SOURCE	holds for anything at light's pace	N4			any flash at all
+row	QB	holds for anything at light's pace	N4			what light does at the middle stands nowhere (its own note): TURN
+row	MB	leans on it	B3 B4 W5		told	an if; lines by LOADED, poles seen by nobody
+row	RL	leans on it	N1 G2	K5		a bound
+premise	LAW	has none in it				
+premise	ROOM	has none in it				
+premise	WORLD	leans on it	F1 B1 B2 G4		told	what keeps light's field to one place isn't told; the premise says only that it is kept
+premise	GLOW	leans on it	N2 F6 U1		maker	known law; never seen for a hole
+premise	NOLOSS	has none in it				
+premise	THERE	has none in it				
+premise	SIDES	has none in it				
+premise	TURN	leans on it	F4 N3 N4		untold	the hole is made of light and fed with charge; its law turns matter that is round in the bulk; one thin shell of light turns by another sum, back into its own sky
+premise	END	leans on it	B3		told	LOADED
+premise	THIN	has none in it				
+premise	LOADED	leans on it	B3	F4	told	it is the gap's own name; «the light» in it is the flash
+premise	NPLANE	has none in it				
+premise	WEIGHT	has none in it				
+premise	EDGE	leans on it	U1			
+premise	MATTER	has none in it				
+premise	HEAVY	leans on it	B4			
+premise	STATE	leans on it	U2			
+premise	QUANT	has none in it				
+premise	CUT	has none in it				
+premise	BLANK	has none in it				
+premise	PAIRS	leans on it	N2			
+premise	TAKER	leans on it	N3	F5	untold	«what has come there»: no form is told; by GLOW it is glow once the white face is gone
+premise	GATHER	leans on it	F4 N3		untold	«the README's energy»: that it has to be gamma rays so hard isn't told
+premise	BEND	has none in it				
+premise	BELL	leans on it	W6			
+premise	HIDDEN	has none in it				
+premise	CARRIERS	leans on it	H1 H2	F1		
+premise	TIE	leans on it	W5			
+premise	NMATTER	has none in it				
+premise	FLASH	leans on it	N1		told	a flash of every known kind, set by one README; its maker is this premise
+premise	ASONE	leans on it	N1	F1	told	«a hole that is all light» should say free waves
+premise	FLAT	leans on it	F3	F2		
+premise	DARK	leans on it	F2 F3			
+premise	CLASS	has none in it				
+premise	STEADY	leans on it	G2			
