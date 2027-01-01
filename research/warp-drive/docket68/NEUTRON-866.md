@@ -38,8 +38,8 @@ more: light quarks 11 to 14 in 100 lighter *(Q2)*.
 - **A neutral atom's charge under the Z is −N/2, exactly** (n1): proton and electron cancel, whatever the mixing (but for
   small quantum corrections). Its reach is 2e-18 m, so no atom feels it of another.
 - *The heavy field* has a number of its own for each kind of quark and electron (659, 675), so it knows neutron from
-  proton only as down from up. *The light field* moves the leaks (664), with no tie to matter; what *649's* touches isn't
-  stated.
+  proton only as down from up. *The light field* moves the leaks (664), with no tie to matter; what *649's* touches
+  isn't stated *[995: left free, it must not move light's strength; held, it can]*.
 - **By weight alone** are seen: the neutron from afar, and the neutrino. Every other part of matter has a charge.
 - *What the bulk's magnetism sees of a neutron:* its quarks' charges from close to (squares add up to ⅔, a proton's to 1,
   exact), and a small magnet, 6e-8 eV a tesla (recalled). In z(n) that goes too: an even number pairs off.

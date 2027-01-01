@@ -82,10 +82,11 @@ K₈ is given by itself, and the record has a keeper (4). *A slip in the brief:*
 | **729's sheet of just the least push** | if it exists | slides our strength by a step, 1/N, in all | nothing: "a free, weightless setting" (READ) | 1/(3N) at most |
 | a second plane's distance | if there is one | moves the Planck length, not ℓ by own metre (READ, 912) | 823 | 1/3 at most (READ, 9911055, eq. 27) |
 - **Free:** the Sun's light allows a pull of 1.25e-5 of gravity's (READ, the paper on the 26, table 11). So 1/9 is 8,900
-  times too much, and ν is under 0.0087; 729's sheet slides ℓ by 4 in 100,000 at most. *What is left:* driven by matter 2
-  in 10,000 since matter outweighed light; by the Moon 2.4e-14 a year (READ, 2012.12032), 3 parts in 10,000; swinging
-  once a year as all the dark matter near us 4e-11 (estimates, s17). **Held** within 39 μm, unseen by balances: a neutron
-  star moves it under 1e-16 (s18).
+  times too much, and ν is under 0.0087, *[995:] under 1 to 3 in a million if light's strength goes with ℓ (0.3), for
+  two metals fall alike (READ, 2209.15487)*; 729's sheet slides ℓ by 4 in 100,000 at most. *What is left:* driven by
+  matter 2 in 10,000 since matter outweighed light; by the Moon 2.4e-14 a year (READ, 2012.12032), 3 parts in 10,000;
+  swinging once a year as all the dark matter near us 4e-11 (estimates, s17). **Held** within 39 μm, unseen by balances:
+  a neutron star moves it under 1e-16 (s18).
 - **Our sky's first moments, the one great slide of what is read, not of ℓ (Q2)** (exact law for an even sky, s14). When
   our sky weighed as much as our push, the turn along our three ways stood at half of today's ℓ, *along time it was just
   as sharp the other way round, and the bulk's own bend beside us stood, so no one ℓ was halved (Q2)*; gravity's room at

@@ -100,6 +100,9 @@ for d(n).** We have neither.
 | where it rests, no miss | x^ε = v_n/v₀ , so **own gravity = (v_n/v₀)^(2/ε)** |
 | the miss it bears | up to ε²u/48 of our push above the fit, any amount below ; u = 8πG₅v_n² |
 | the gap's wave, if slow | (rate × ℓ/c)² = 2νε²u x²/(3s(1 − x^(2ν))) , s = 1 − bend above/bend below |
+- *[995: the hold acts on the depth alone. Light's strength doesn't know the depth (exact), so by itself the gap's wave
+  pulls all stuff alike and shifts no clock against another. If a value stands on our plane and the leak acts on it,
+  light there is stronger by leak × u/6 (computed). What holds light's strength is the heavy field (660, 675).]*
 - **d(n), for ε = 1:** *their Planck length over ours is their value over ours,* 0.71. With a push like ours (s = 2/3)
   and u = 0.1 the gap's wave reaches 1.6e-9; 2.6e-5 m, hidden; u = 1e-10; 0.03 is the least that hides it. The field
   weighs 660; 0.04 eV as the depth sees it, and its value has the size of 6e9; 2e8 GeV.

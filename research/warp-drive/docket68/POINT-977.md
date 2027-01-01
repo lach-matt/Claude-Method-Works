@@ -78,6 +78,8 @@ way. By 979 both fit in one sentence (7). Nobody can derive it; those inside can
 - **A region is a stretch of the wave between two heights** (872: a stretch of amounts); where to cut is a choice. Places
   of one height are alike in all the wave gives, and still are different universes (809). Round a round top they are the
   skin of a ball in the hidden ways: *a shell of places* (974), not of waves.
+- *[995, one hand: with pure push alone, in a bulk with nothing else in it, a sky grows at one constant rate; a changing
+  one takes matter on it or a weight in the bulk.]*
 - **A point that moves over the wave is a sky that grows or shrinks** (exact on an even bend, p07; READ, hep-th/9910149,
   p. 1): twice as wide for each 0.46 nm; 7.35 µm outward. *A plane that leans is no point.*
 ## 3. The same thing told twice: three worlds, not two

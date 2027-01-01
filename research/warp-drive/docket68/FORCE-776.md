@@ -42,6 +42,8 @@ Load: how strongly a body stirs a wave. b: the push along each hidden direction.
   0.007, 0.60, 1.55, 1.34, 1.03 at r = 0.1, 1, 3, 10, 30 R. At the same depth it is 3.93, 1.60, 1.30 at 1, 3, 10 R.
 - **Closed model, R12 -> 1:** right for A = 1, but only past the light size mode, m R = 0.163. At 10 R it is still 1.30.
   For A = 0 there is no gap: m^2 is below nought, and R12 never settles.
+- *[995: at thin sheets a body in one piece can be kept in balance by its own stress only if it reaches across all four,
+  with a pull Mc²/2L through each (proved).]*
 - **Our crossing isn't closed, and R12 goes to 1 as a power** (exact in form; number computed, K11):
 
       R12 = 1 + W/(V r^2) + ...      W = sum over directions of (leading Om)^-6,   V = sum of Om^-6

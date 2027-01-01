@@ -38,7 +38,9 @@ m² = (2.58/ℓt) cos²u − (2.73/ℓ²) sin²u.
   the larger the number, the less leaks in.
 - Away from our plane the second part rules. Its mass² is negative, and that is what lets it balance gravity's quantum
   energy.
-- It is the same single wave as in the heavy field's own law. So no new shape is needed.
+- It is the same single wave as in the heavy field's own law. So no new shape is needed. *[995: the tie works both ways.
+  If the separate field stands at a value and the leak acts on it, our plane gets thinner and light stronger, by leak ×
+  weight/6 at the most (computed, two hands).]*
 
 **Why it is zero, and still matters.** Nothing makes it settle at any other value, and it is stable. What it gives us
 is only its quantum energy, and what is left of that after gravity's is the dark energy (654).

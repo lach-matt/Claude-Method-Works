@@ -115,6 +115,9 @@ worked out with our plane's thickness it is about 454 TeV, and that is enough.]*
   *[Item 778: with matter spread as 702 has it the floor is 0 to 1.8 TeV, and then 1.9 passes (`CHECK-778.md`, 0.7).]*
 - **A hot start.** If our universe was ever hotter than about 10 TeV, it could have made far too many magnetic
   charges, by a factor of a billion or more. It passes if it stayed cooler, or if our plane formed evenly.
+- **Unlike stuff falling unlike** *[995]*. A field that holds light and has a value that nothing fixes pulls by itself,
+  and moves light's strength with it. Ours has none: the heavy field's law fixes our plane's width, and with it light's
+  strength (deduced, for one plane and 675's cos²; open for four thick sheets that cross).
 - **Magnetism in empty space.** There is evidence for a very weak field between the galaxies, of at least about
   2 × 10⁻¹⁷ gauss, and its origin isn't known. It fits a primordial field, but it doesn't point to the bulk.
 

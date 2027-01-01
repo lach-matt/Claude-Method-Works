@@ -131,6 +131,8 @@ they tie no atom to the bulk.
 - **Do their own small waves have these cuts? No** (computed, t29; gravity left out; 973's "owed"). Across its sheet a
   field holds one wave with no cut; with two places of rest one more, cut once; a closed one, as ours, none. *Sixteen
   lobes take one thing that feels all four walls,* a premise, *and right angles:* at 70° two cuts part, 3 lobes for 4.
+  *[995: gravity's own wave is such a thing and has the sixteen patterns, if each sheet's sides are alike; only the one
+  with no cut is held at nought (proved).]*
 - **So for 974:** 16 ways of being held, 16 cut waves; 81 places, 81 lobes. *Only an open room is its lobe.*
 ## 7. Our own four (989)
 - **What cuts our three.** The first ripples, a field of chance as far as is measured (READ, 1905.05697, p. 1), 4.6e-5

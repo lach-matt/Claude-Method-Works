@@ -157,7 +157,9 @@ all of these hold:
 | Nothing else in the bulk moves the light field | a direct term in our plane's push would drag it. The copies do not forbid one, and gravity is often expected to make one. This is the strongest objection |
 | The separate field feels the heavy one no more strongly than gravity would | the leaks would be far larger than one. In the law as we have it a leak b is b/3 of gravity's own strength (exact), so this one fits |
 
-So the law explains the weakness **given** such a symmetry. Whether the bulk has it is not shown.
+So the law explains the weakness **given** such a symmetry. *[995: it mustn't move light's own strength by more than
+2e-8 a reduced Planck unit, or clocks would drift (READ, 2301.03433; at w = −0.87); two metals ask under 3e-5, whatever
+w is.]* Whether the bulk has it is not shown.
 
 *[Item 667 (`COPIES-667.md`): the bulk's symmetries are now identified. They forbid every direct push up to the fifth
 power, and allow the sixth.]*
