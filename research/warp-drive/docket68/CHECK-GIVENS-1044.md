@@ -2,10 +2,10 @@
 *[A helper who didn't write the page, 2027-01-01.]* My sums on points 1 and 2 and my own grades were written down before
 I opened the page (not seated). `lemmas/check_givens_1044.py` (own code, k01 to k16; its broken copies are caught),
 `lemmas/CheckGivens1044.lean` (core, 7 theorems; **[L]**), `CHECK-GIVENS-1044.tsv` (48 changes of words). Theirs runs
-clean, and so does the mended page, which is what is seated. READ: abstracts at arxiv.org, opened by me. Pairs:
-ℓ = 0.667 nm, an example; 10.607 µm; a README of 1.4e28 bits. **Words.** *N*: the README's bits. *E*: the weight of a hole with room for N. *Full
-pair*: two things tied beforehand; *half*: one of the two. *Glow*: what the hole gives off. *Blank*: a hole that begins
-without a pair. *LANDS* (1030): what the hole holds comes out at n, not here.
+clean, and so does the mended page, which is what is seated. READ: abstracts at arxiv.org, opened by me. Pairs: ℓ =
+0.667 nm, an example; 10.607 µm; a README of 1.4e28 bits. **Words.** *N*: the README's bits. *E*: the weight of a hole
+with room for N. *Full pair*: two things tied beforehand; *half*: one of the two. *Glow*: what the hole gives off.
+*Blank*: a hole that begins without a pair. *LANDS* (1030): what the hole holds comes out at n, not here.
 
 **The verdict.** *The page stands in the main. Its main find is right in the words and wrong in the thing.* As worded,
 PAIRS can't be met by a hole that one flash makes: «pairs with the hole beforehand». **But it is one phrase and no
