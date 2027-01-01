@@ -19,8 +19,8 @@ sentences are.
    "nothing is lost", and T's clash of L007 with L002 doesn't touch them.
 2. **With L034 gone, E(N) isn't shown to be enough for the opening.** Along our sheet some of it may fly off as waves of
    gravity. Energy at rest within half of r_h: 0.98 E at the least is shut in (k08). Two flashes head on: 0.67 E is all
-   that is sure, room for 0.54 N; in four directions 0.71 and 0.50 (k09). To be sure takes 1.5 E(N). Neither page says
-   so.
+   that is sure, room for 0.54 N; in four directions 0.71 and 0.50 (k09). To be sure takes 1.5 E(N) *[998: by numbers
+   1.01, for a flash even all round along our sheet, `SHEETLIGHT-998.md`]*. Neither page says so.
 3. **How the light comes in: C is right, and it is worse than C says.** ARRIVALs rests on MB, which keeps light on our
    sheet, and lets it fall in from all sides of the bulk. *One rule for all pages:* it comes along our sheet; the round
    shell is a sum's model. F's sentence for ARRIVALs needs that word; A's O3s drops the even light and puts nothing in
