@@ -16,17 +16,16 @@ reads the page against the record).  Worked in the conversation; not verified; n
   A7 (computed) The page's elements nest.
   [456: M, "most of the warp theorem map is still stale.  Review ALL aspects of the map please."  Four more, so that
   what the review set right is held at every render.]
-  A8 (computed) Every row's chip is phase2's audit (442): Passes, Re-derive with the items it waits on, Beyond 273, or
-     Deferred -- and Computed · theorized for a passing row the register marks COMPUTED-THEORIZED (534); its row class
-     agrees; every register row stands on the page.
+  A8 (computed) Every row's chip is the register's (1018): Stands, On so many premises, Computed · theorized, or A name;
+     its row class agrees; every register row stands on the page.
   A9 (computed) Every station's colours are its rows': the head's dot the worse end, the strip's two tags each end's,
-     the pills naming exactly the rows that do not pass at each end.
+     the pills naming exactly the rows that take something as given at each end.
   A10 (computed) Outside the folds kept as record, every range of items opened at 441, 446 or 450 ends at the
      rulings' last item, the closed blocks the page names excepted (441-443, your bar; 450-452, the solver's three
      known solutions); every range of BOUNCE-RESEARCH sections opened at 11 ends at its last section.
   A11 (computed) No text of the build script stands on the page (a quote-plus-quote join, a format slot).
   A12 (computed) Every tally cell is coloured by its row's standing, and the counts the page states -- the tally's
-     label, its key, the review panel -- are phase2's; the key's count of notes is the notes on the page.
+     label, its key, the head's line -- are the register's; the key's count of notes is the notes on the page.
   A13 (computed) The header's fold of rulings lists every item of the rulings file from 372 to the last.
   [657: M, "please make sure each section/part of the warp map is updating with the work not just the rulings since last
   update section.  And set the warp map to standard light/dark mode toggle please."  Three more.]
@@ -36,6 +35,9 @@ reads the page against the record).  Worked in the conversation; not verified; n
      outside the folds kept as record or as history, and outside the list of rulings, whose titles are of their time.
   A16 (computed) The light and dark switch: its button, the system default, both explicit choices, and every colour the
      dark theme sets also set in the light one.
+  [1018: M, "yes" to the register written anew.  A4, A5, A8, A9 and A12 read it, warptheorem.py's REGISTER_1018, and no
+  longer phase2's audit under 442, which judged the words of before: a row stands (ok), rests on premises with a name or
+  is computed and theorized (read), or is a name (def); nothing is open.]
 
 python3 map_audit.py [--selftest | --mutants]
 """
@@ -54,9 +56,8 @@ THEOREM = os.path.join(D68, "warptheorem.py")
 BOUNCE = os.path.join(HERE, "BOUNCE-RESEARCH.md")
 WORDS = ("please make sure the full map page is being updated in full each time you render it for me",)
 FIRST = 441
-PHASE2 = os.path.join(HERE, "phase2.py")
 COL = {"ok": "green", "def": "def", "read": "amber", "open": "red"}
-RANK = {"ok": 0, "def": 1, "read": 2, "open": 3}
+RANK = {"def": 0, "ok": 1, "read": 2, "open": 3}              # [1018: a name claims nothing, so it weighs nothing]
 LMCLS = {"ok": "", "read": " r", "open": " o", "def": " d"}
 CLOSED = ((441, 443), (450, 452))
 PARTS = ("now", "trip", "statement", "open", "explain", "readme", "ends", "between", "cross", "keeping", "bulk",
@@ -171,19 +172,12 @@ def last_item():
     return max(int(m) for m in re.findall(r"^(\d{1,4})\. \*\*", open(RULINGS, encoding="utf-8").read(), re.M))
 
 
-def register_ids():
+def register():
+    """[item 1018] the register now: row -> (how it stands, its premises)"""
     spec = importlib.util.spec_from_file_location("ma_wt", THEOREM)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    return [row[1].split()[0] for row in mod.LEMMAS_NOW]
-
-
-def register_status():
-    """[item 534] each row's register status, so a COMPUTED-THEORIZED row is chipped as such"""
-    spec = importlib.util.spec_from_file_location("ma_wt2", THEOREM)
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
-    return {row[1].split()[0]: row[2] for row in mod.LEMMAS_NOW}
+    return {r["row"]: (r["stands"], [x for x in r["premises"].split() if x != "\u2013"]) for r in mod.REGISTER_1018}
 
 
 def t1_since(first=FIRST):
@@ -202,53 +196,15 @@ def t1_since(first=FIRST):
     return out
 
 
-def phase2_audit():
-    spec = importlib.util.spec_from_file_location("ma_p2", PHASE2)
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
-    return mod.audit()
+def klass(reg, rid):
+    """[item 1018] ok: nothing taken as given; read: on premises with a name, or computed and theorized; def: a name"""
+    return {"stands": "ok", "on named premises": "read", "computed and theorized": "read", "a name": "def"}[reg[rid][0]]
 
 
-def klass(aud, rid):
-    """phase2's standing of a row: ok passes, read waits on a reading, open rests on 273 or is OPEN on its own claim
-    (item 489: FACE2s, FACE2 and the rows on them, SOURCEs and SOURCE, R1), def deferred; [534] a COMPUTED-THEORIZED
-    row passes (ok)"""
-    w = aud[rid]
-    if not w:
-        return "ok"
-    if any("own claim (OPEN)" in x for x in w):
-        return "open"
-    if rid.startswith("SOURCE") and any("OPEN" in x for x in w):
-        return "def"
-    return "open" if any("273" in x for x in w) else "read"
-
-
-def waits(aud, rid):
-    """the item numbers a row waits on, 273 first"""
-    out = {m.group(1) for m in (re.match(r"(\d+)", x) for x in aud[rid]) if m}
-    return sorted(out, key=lambda n: (n != "273", int(n)))
-
-
-RELEASE_CHIPS = {"PROVED on RL": "Passes · on the release", "PROVED on QB and RL": "Passes · on QB and the release",
-                 "PROVED on MB and RL": "Passes · on the field and the release"}
-
-
-def chip(aud, rid, status=None):
-    k = klass(aud, rid)
-    if k == "ok" and (status or {}).get(rid) == "COMPUTED-THEORIZED":     # [item 534] M: 'label them as computed'
-        return k, "Computed · theorized"
-    if k == "ok" and (status or {}).get(rid) == "PROVED on QB":           # [item 542] M: 'PROVED on QB'
-        return k, "Passes · on QB"
-    if k == "ok" and (status or {}).get(rid) == "PROVED on MB":           # [item 705] M: 'Yes'
-        return k, "Passes · on the field"
-    if k == "ok" and (status or {}).get(rid) == "PROVED on like sides":   # [item 705] M: 'still to derive'
-        return k, "Passes · on like sides"
-    if k == "ok" and (status or {}).get(rid) in RELEASE_CHIPS:            # [item 722] M: 'Yes'
-        return k, RELEASE_CHIPS[status[rid]]
-    if k == "open" and any("own claim (OPEN)" in x for x in aud[rid]):
-        return k, "Open"
-    return k, {"ok": "Passes", "def": "Deferred", "open": "Beyond · 273"}.get(k) or \
-        "Re-derive · " + ", ".join(waits(aud, rid))
+def chip(reg, rid):
+    how, given = reg[rid]
+    words = {"stands": "Stands", "computed and theorized": "Computed \u00b7 theorized", "a name": "A name"}
+    return klass(reg, rid), words.get(how) or "On %d premise%s" % (len(given), "" if len(given) == 1 else "s")
 
 
 def end_of(ids, rid):
@@ -317,11 +273,12 @@ def audit(page, quiet=False):
     r = bool(t1) and not absent
     ok.append(r); say("A3 the %d instruments T1 runs since %d all named: %s%s" % (len(t1), FIRST, r,
                                                                              (" (absent %s)" % absent) if absent else ""))
-    ids = register_ids()
+    aud = register()
+    ids = list(aud)
     cells = [html.unescape(t) for t in re.findall(r'<span class="cell [^"]+" title="([^"]+)"></span>', page)]
     r = sorted(cells) == sorted(ids)
     ok.append(r); say("A4 the tally: %d cells against %d register rows, titled alike: %s" % (len(cells), len(ids), r))
-    r = ("LEMMAS_NOW, %d rows;" % len(ids)) in page
+    r = ("REGISTER_1018, %d rows;" % len(ids)) in page
     ok.append(r); say("A5 the footer counts %d rows: %s" % (len(ids), r))
     ls = last_section()
     r = bool(re.search(r"sections? \d+[–-]%d\b|§%d\b|section %d\b" % (ls, ls, ls), page))
@@ -330,19 +287,17 @@ def audit(page, quiet=False):
     p.feed(page)
     r = p.err == 0 and not p.st
     ok.append(r); say("A7 the elements nest: %s" % r)
-    aud = phase2_audit()
-    rst = register_status()
     rows = re.findall(r'<li class="(lm[^"]*)"><span class="chip (\w+)">([^<]*)</span><div class="what"><b>([^<]+)</b>',
                       page)
     bad = []
     for cls, ck, txt, rid in rows:
         rid = html.unescape(rid)
-        k, want = chip(aud, rid, rst) if rid in aud else (None, None)
+        k, want = chip(aud, rid) if rid in aud else (None, None)
         if (ck, html.unescape(txt)) != (k, want) or cls not in ("lm shared", "lm" + LMCLS.get(k, "?")):
             bad.append(rid)
     on_page = {html.unescape(r[3]) for r in rows}
-    r = bool(rows) and not bad and on_page == set(ids) == set(aud)
-    ok.append(r); say("A8 %d row chips against phase2's audit of %d rows: %s%s" % (
+    r = bool(rows) and not bad and on_page == set(ids)
+    ok.append(r); say("A8 %d row chips against the register's %d rows: %s%s" % (
         len(rows), len(aud), r, (" (wrong %s)" % bad[:6]) if bad else ""))
     bad = []
     stations = re.findall(r'<article class="station" id="(\w+)"[^>]*>(.*?)</article>', page, re.S)
@@ -362,7 +317,7 @@ def audit(page, quiet=False):
                       ("small",) if who.strip() == "Small end" else ("large",)):
                 cols[e].add(col)
                 named[e] |= set(re.findall(r"([A-Za-z0-9′']+) \(", txt))
-        need = {e: {x for x in grp if klass(aud, x) in ("read", "open")} for e, grp in (("small", sm), ("large", lg))}
+        need = {e: {x for x in grp if klass(aud, x) == "read"} for e, grp in (("small", sm), ("large", lg))}
         good = (dot and dot.group(1) == COL[max((ks, kl), key=lambda k: RANK[k])] and stop and
                 (stop.group(1), stop.group(2)) == (COL[ks], COL[kl]) and cols == {"small": {COL[ks]}, "large": {COL[kl]}}
                 and named == need)
@@ -386,7 +341,7 @@ def audit(page, quiet=False):
     wrong = [html.unescape(t) for c, t in re.findall(r'<span class="cell ([\w-]+)" title="([^"]+)"></span>', page)
              if html.unescape(t) not in aud or cellk.get(c) != klass(aud, html.unescape(t))]
     cnt = {k: sum(klass(aud, x) == k for x in aud) for k in ("ok", "read", "open", "def")}
-    label = "%d pass, %d wait on a reading" % (cnt["ok"], cnt["read"])
+    label = "%d stand, %d on premises with a name, %d names" % (cnt["ok"], cnt["read"], cnt["def"])
     key = dict(re.findall(r'<li><span class="sw (c-\w+)"></span><b>(\d+)</b>', page))
     notes = len(re.findall(r'<div class="left since">', page))
     key_since = re.search(r'<span class="sw since"></span><b>(\d+)</b>', page)
@@ -454,9 +409,10 @@ def mutants():
         "unclosed": page.replace("</section>", "", 1),
         # [483: every row but SOURCE passes, so the mutants turn a passing row's marks the other way]
         # [542: O1a's chip reads "Passes · on QB", so the mutant matches the chip whatever its words]
-        "chip_open": re.sub(r'<span class="chip ok">[^<]*</span><div class="what"><b>O1a</b>',
-                            '<span class="chip open">Beyond · 273</span><div class="what"><b>O1a</b>', page, count=1),
-        "dot_red": re.sub(r'(<article class="station" id="crossing"[^>]*>\s*<div class="head"><div class="dot )green',
+        # [1018: O1a takes TURN as given, so the mutant has it stand by itself]
+        "chip_open": re.sub(r'<span class="chip read">[^<]*</span><div class="what"><b>O1a</b>',
+                            '<span class="chip ok">Stands</span><div class="what"><b>O1a</b>', page, count=1),
+        "dot_red": re.sub(r'(<article class="station" id="crossing"[^>]*>\s*<div class="head"><div class="dot )amber',
                           r"\1red", page, count=1),
         # [759: the page has no open range left since the audit of 756, so the mutant puts a stale one in]
         "stale_range": page.replace("</h2>", " (446–%d)</h2>" % (n - 1), 1),
