@@ -18,9 +18,12 @@ Its gravity over ours and its depth in ℓ's are as blind (exact, Lean `second_p
 record's words does and gives 9.0 μm (7.5 to 10.7 with the heavy field's own waves, `INSIDE-702.md`, 2 *(Q2)*), two of
 its four put in by hand; the next balance at its best can shut it.
 ## 0. What goes against this, strongest first
-1. **"Blind" is proved only for laws that tell the grain and the walls beside one another (Q2).** A law for why our
-   plane pushes so little beside the walls would give ℓ a number; none is known, none ruled out (746). *Left out:* our
-   own plane's part in the pull, 1 in 1e33 at most. With it, too, every ℓ is allowed (READ, `SCALE-932.md`, 3).
+1. **"Blind" is proved only for laws that tell the grain and the walls beside one another (Q2).** *[996: with sheets
+   made by fields the missing number is our own field's: ℓ over the grain is 12 times its width in grains over its swing
+   squared, the width told as swing squared over the slopes squared and summed. A law that gives those two gives ℓ.]* A
+   law for why our plane pushes so little beside the walls would give ℓ a number; none is known, none ruled out (746).
+   *Left out:* our own plane's part in the pull, 1 in 1e33 at most. With it, too, every ℓ is allowed (READ,
+   `SCALE-932.md`, 3).
 2. *The four words of section 1 leave nothing free.* Whoever takes them has a value. Two I count as put in by hand.
 3. **Section 3's sum gives back what I put in.** *Expected; got:* a middle of 1e-20 m, 4e-19; 18 powers wide, 20.4.
 4. The trip's floor is where the work ends; under it nothing shows the rows false (READ, 898). One estimate of the

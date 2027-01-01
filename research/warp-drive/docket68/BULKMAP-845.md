@@ -7,7 +7,7 @@ the older page's; the numbers and the program stand.]*
 docket; it writes the page's data). *Nothing new is worked here.* Where pages differ, the CHECK pages hold. Pairs:
 smallest; largest ℓ. 441, 484, 746 hold. **Words.** *g*: a universe's gravity over ours. *Push*: its plane's. *Fit*: the
 push that keeps its sky flat. *Top*: a plane from which gravity falls off to both sides. *Sheet*: our plane or a wall.
-*Beat*: Planck's time, one for all.
+*Beat*: Planck's time, one for all *(996: a unit by each one's own clock, and no count for all)*.
 
 **The answer.** *M's map stands, and what carries it is how well a plane's push fits the bulk's pull*
 (`CHECK-EDGES-845.md`). If every push falls short by a like part, a strong universe is gone sooner and a weak one later,

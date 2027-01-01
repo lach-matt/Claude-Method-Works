@@ -8,16 +8,17 @@ five directions. *Pull*: the bulk's own bend; 1/κ its *bend length*. *Pixel*: t
 (`SCALE-932.md`). **D**: ℓ in l5. **k**: ℓ in our Planck lengths (`SCALE-932.md` calls that n; its k is the bulk's bend
 times a grain) *(Q2)*.
 
-**The answer.** *One thing, yes: one number says both. One length, only where there is no depth and the walls reach no
-farther either (the ones we took reach 1.5 to 6 times farther)* *(Q2)*. Without a depth one length does three jobs: it
-says how strong gravity is, it is the finest that two things can show each other, and our four directions' law of
-gravity ends there. **Depth parts the jobs.** The Planck length keeps the first, the bulk's grain takes the second, ℓ
-the third. With the walls kept all hangs on D: ℓ is D of l5, the Planck length one over the root of D, gravity one over
-D (exact). *In M's pixels:* N is D over 1.7 to 6.9, and our gravity is 0.65 N times weaker than the strongest there can
-be; D = 1 would be 2.7 to 10.7 times stronger than that, so no universe of our bulk *(Q2)*. D = 1 is one length; ours is
-1.2e17; 7.6e19 at most. *For the bulk itself the two can be one length, by a law that can be written. In all universes
-at once they can't, in the bulk as we took it *(Q2)*. In ours nothing measured forbids it, but it costs the depth, and
-with it the slide of 934.*
+**The answer.** *[996: in any shape the Planck length and the own room, all four ways, are one thing; ℓ is so only while
+the other three ways' room is one number.]* *One thing, yes: one number says both. One length, only where there is no
+depth and the walls reach no farther either (the ones we took reach 1.5 to 6 times farther)* *(Q2)*. Without a depth one
+length does three jobs: it says how strong gravity is, it is the finest that two things can show each other, and our
+four directions' law of gravity ends there. **Depth parts the jobs.** The Planck length keeps the first, the bulk's
+grain takes the second, ℓ the third. With the walls kept all hangs on D: ℓ is D of l5, the Planck length one over the
+root of D, gravity one over D (exact). *In M's pixels:* N is D over 1.7 to 6.9, and our gravity is 0.65 N times weaker
+than the strongest there can be; D = 1 would be 2.7 to 10.7 times stronger than that, so no universe of our bulk *(Q2)*.
+D = 1 is one length; ours is 1.2e17; 7.6e19 at most. *For the bulk itself the two can be one length, by a law that can
+be written. In all universes at once they can't, in the bulk as we took it *(Q2)*. In ours nothing measured forbids it,
+but it costs the depth, and with it the slide of 934.*
 ## 0. What goes against it, strongest first
 1. **One length can't slide, in time or place, while grain and walls are held** *(Q2)* (exact, Lean `one_cannot_slide`):
    if ℓ is k Planck lengths, grain and walls fix both. So "one length in ours" and 934 shut each other out, unless the

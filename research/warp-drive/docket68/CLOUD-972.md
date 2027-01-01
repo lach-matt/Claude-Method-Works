@@ -57,9 +57,10 @@ no second weightless pull over 1/80,000 (READ in the record); light and matter i
 > a sheet lie, and the mean turning is 4(m+1)/m times the wave's hidden unrest, 14/3 in eight* (c10); *(ii) with nothing
 > below nought F bends one way only: one summit, and every way that leaves it for good leads down* (c06).
 - **A limit with no shape picked** (new, c12, c13; Lean `share_at_least`): *half of gravity's cloud lies within 0.12 to
-  0.29 mm of us,* for one to four hidden ways. For the depth alone the room is under 0.43 mm; if its slope is straight,
-  10.6 µm. It asks for more: light sees the hidden ways flat, we sit at the crest (on the slope, 839, it's tried and not
-  proved), print's curve of limits read at 0.1 mm (estimate). *How narrow the cloud is nobody has measured.*
+  0.29 mm of us,* for one to four hidden ways. For the depth alone the room is under 0.43 mm *[996, by a shorter road:
+  0.35]*; if its slope is straight, 10.6 µm. It asks for more: light sees the hidden ways flat, we sit at the crest (on
+  the slope, 839, it's tried and not proved), print's curve of limits read at 0.1 mm (estimate). *How narrow the cloud
+  is nobody has measured.*
 - **On the cloud alone:** our gravity against the bulk's; own Planck length² = grain⁶ over the room (L222); ℓ *as the
   room of the depth.* **On the shape:** 15/(2ℓa³), the bends, the 81 places, ℓ ≤ 10.6 µm, all of 638's numbers.
 - **Light isn't in this cloud:** with straight slopes gravity's pace can't hold it, however many ways (c16). It needs a

@@ -30,9 +30,10 @@ seat for us; without the tail it is **0.12 to 0.29 mm**. And regions aren't shel
 5. **The limit on the cloud** (W, c12, c13). The step (share ≥ free² ÷ excess) is right. The input isn't: "2 to 20 in
    100 over at 52 µm" is for two chosen tails. Print's own curve (2002.11761, fig. 5, read off its drawing) lets loose
    waves of range 7 µm make a point's pull 44 times too strong there, and 1 in 6 at 0.1 mm. At the best distance half of
-   the cloud lies within **0.12 to 0.29 mm** for one to four ways; the depth's room is under 0.43 mm, four ways' under
-   1.7e-15 m⁴. *It rests on where we sit:* the proof takes us at the crest; V, by M's 839, also has us on the slope.
-   There it is unproved. I tried 120 bulks with one hidden way: at most 0.06 mm. No counter-case.
+   the cloud lies within **0.12 to 0.29 mm** for one to four ways; the depth's room is under 0.43 mm *[996, by a shorter
+   road: 0.35]*, four ways' under 1.7e-15 m⁴. *It rests on where we sit:* the proof takes us at the crest; V, by M's
+   839, also has us on the slope. There it is unproved. I tried 120 bulks with one hidden way: at most 0.06 mm. No
+   counter-case.
 6. **"One held wave in each connected bulk"** (W, 1) has two exceptions (k02; Lean `cut_two`). A place where the pace
    dies as distance to the 1/6 or faster cuts the bulk in two for waves; a rule at an edge can forbid the wave. Print
    has the first: no jump "provided the ambient metric-measure structure is not too degenerate" (READ, 2306.05456, rem.

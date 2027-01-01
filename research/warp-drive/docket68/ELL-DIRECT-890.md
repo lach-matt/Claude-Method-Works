@@ -4,11 +4,13 @@ Script: `lemmas/ell_direct_890.py` (27 checks, 8 broken copies, all caught; own 
 `ELL-DIRECT-890.tsv` (50). READ: opened here, or in the record where it says so; *extract*: title and summary only. 441,
 459, 746 hold. **Words.** *Depth*: the bulk, bent with length ℓ, without end. *Ring*: a flat closed depth of radius R.
 *Loose waves*: gravity's own waves that run off down the depth. *Balance*: a beam on a thread. *68, 95*: in 100. *Ours*:
-one plane, sides alike, no gravity term of its own. **The answer.** *Only one kind of measurement comes near ℓ: gravity
-between small plates, and it says **ℓ under 10.6 µm (68), 14.6 (95)**. Nothing up to December 2026 is tighter. The rest
-is far looser: 0.2 mm from new small balances, 1.7 mm from light on light (with an "if", 778), 0.1 m and up from all
-others. Nobody has seen a pull like ours, and nothing measured keeps ℓ from being smaller.* Some 5 to 10 µm can be
-reached by 2030 if one of two new balances works. **No drawn instrument reaches 1 µm by then.**
+one plane, sides alike, no gravity term of its own *[996: and one even way in. With four ways a balance reads their
+reaches squared and added; with a way that steepens G₅/G is only under 0.35 mm]*. **The answer.** *Only one kind of
+measurement comes near ℓ: gravity between small plates, and it says **ℓ under 10.6 µm (68), 14.6 (95)**. Nothing up to
+December 2026 is tighter. The rest is far looser: 0.2 mm from new small balances, 1.7 mm from light on light (with an
+"if", 778), 0.1 m and up from all others. Nobody has seen a pull like ours, and nothing measured keeps ℓ from being
+smaller.* Some 5 to 10 µm can be reached by 2030 if one of two new balances works. **No drawn instrument reaches 1 µm by
+then.**
 ## 0. What goes against us, first
 1. **There is no measured value of ℓ, only tops.** The window's foot, 0.667 nm, is the Higgs tie, one candidate.
 2. **It is one root, not many.** Wuhan 2020 sets the top nearly alone. Stars, orbits and waves add 0.1 m and up.

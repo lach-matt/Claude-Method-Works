@@ -10,13 +10,14 @@ gravity of still things; *motion*: of what moves.
 *[Items 814 to 819: by its own metre and the shared beat a universe's light goes as its Planck length, not as the
 square of it (`BEAT-814.md`). The square holds for light that falls behind by everybody's clock.]*
 
-**The answer.** *811 and 812 hold for gravity in any still shape* (exact): l_n is l8 over the root of the number of
-grains that the full wave fills. **One full wave does give both, for it has two counts, one for its pull and one for its
-motion. Own gravity goes by the first, own light speed by the two together.** 808's square law is then exact just when
-their rulers are ours *(by their own metres; by shared marks it always holds, F, C4)*. *But in our bulk as it is the two
-counts are alike everywhere: the wave gives each universe its own gravity, and all of them one light.* For unlike light
-universe n needs a metric of its own (809). That can be written with one number, l_n. *Right beside us I find no sound
-way to it at half light.*
+**The answer.** *811 and 812 hold for gravity in any still shape* (exact; *996: and in a sky that grows, with thick
+sheets too, where our four ways are alike at every hidden place,* `PLANCK-996.md`, 2): l_n is l8 over the root of the
+number of grains that the full wave fills. **One full wave does give both, for it has two counts, one for its pull and
+one for its motion. Own gravity goes by the first, own light speed by the two together.** 808's square law is then exact
+just when their rulers are ours *(by their own metres; by shared marks it always holds, F, C4)*. *But in our bulk as it
+is the two counts are alike everywhere: the wave gives each universe its own gravity, and all of them one light.* For
+unlike light universe n needs a metric of its own (809). That can be written with one number, l_n. *Right beside us I
+find no sound way to it at half light.*
 ## 0. What goes against us, first
 1. **811 by itself gives light nothing** (exact, A5, A6; so R57). Half our gravity by depth: light lacks 1e-76, 3e-68.
 2. **"The length sets light" needs rulers alike, and one bulk.** 691's d(n), alone, has l_n 0.71, light c (O2).
@@ -32,7 +33,8 @@ way to it at half light.*
 - **The law** (exact for far, still pulls, any still shape; A4; in print R54, R58): *own gravity by own metres = G₈ × (N
   A at the plane)/(the sum of N A over the hidden room),* so l_n² = l8⁶/V_n. In 638's shape V = 2ℓa³/15, a the walls'
   reach (A1). *The steps in slope,* 1/V = (15/512) × all four, hold there only, not with unlike sides (A3).
-- **R1, the grain made finer, holds** (exact): l_n = l8/√N_n, N_n = V_n/l8⁴. With the walls' reach 1.53 to 6 l5:
+- **R1, the grain made finer, holds** (exact): l_n = l8/√N_n, N_n = V_n/l8⁴. With the walls' reach 1.53 to 6 l5 *(996: a
+  choice, dropped at 971; without it the grain is only known to be under 5.5e-20 m)*:
 
 | | smallest ℓ | largest ℓ |
 |---|---|---|

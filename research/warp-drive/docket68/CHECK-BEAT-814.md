@@ -9,8 +9,10 @@ there. κ: their light over ours by the marks. *Held*: something keeps the plane
 don't hold as worded: its bold answer mixes two clocks, its metre is upside down, "just as" is exact in one count only,
 and near a warm face the beat fails faster. *It also sets 807, as recorded, aside:* that is M's to say.
 ## 0. What goes against us, first
-1. **814 by the bulk's clock and 807 as recorded shut each other out** (exact, K3). 807's entry takes the second case
-   of the equations, "one for each universe". The first reading is the first case, 804's "appears".
+1. **814 by the bulk's clock and 807 as recorded shut each other out** (exact, K3). *[996: still so with no clock for
+   all: the count of Planck times in one swing, squared, is the race. 807 as M explained it at 818 and 819 isn't
+   touched.]* 807's entry takes the second case of the equations, "one for each universe". The first reading is the
+   first case, 804's "appears".
 2. **Only gravity's difference can be read** (exact, K2). Two protons' pull over their push is half of ours at d(n),
    and they can find that at home. Nothing they or we measure shows a difference in light.
 3. **No deeper universe has a sky like ours** (computed, K11; not on the page). At the depths where they fit *our* sky,

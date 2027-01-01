@@ -1,20 +1,21 @@
 # One Planck beat for all universes, worked through (item 814)
 *[Item 908: the bulk is all motion at once and never at rest. Where this page says still, static, quiet or at rest of
-the bulk, it means one arrangement held fixed for the sum.]*
-*[A helper's page, 2026-12-27. Second reader: `CHECK-BEAT-814.md`; its corrections are worked in and marked J. By item
-817, later the same day, "still bulk" here means a bulk *at rest,* one arrangement: `STILL-817.md`.]* Script:
-`beat_814.py` (S1 to S18, 18 mutants, all caught, 2 s; own code). Pairs: smallest, largest ℓ. 746, 441 hold. *How a side
-reads its share, coupled sides: closed here.* **Words.** *Marks*: places in the bulk, straight across from ours. *Bulk's
-clock*: the still bulk's one time, 97's "beat". *a*: how much of a universe's own metre lies on one mark; its metre is
-1/a marks long *(J, C1)*. *b*: pace of its clock by the bulk's clock. Ours 1. *Leak* g: gravity's whole wave at their
-plane over ours. *Still*, *turning*: gravity as read from things at rest, moving.
+the bulk, it means one arrangement held fixed for the sum.]* *[A helper's page, 2026-12-27. Second reader:
+`CHECK-BEAT-814.md`; its corrections are worked in and marked J. By item 817, later the same day, "still bulk" here
+means a bulk *at rest,* one arrangement: `STILL-817.md`.]* Script: `beat_814.py` (S1 to S18, 18 mutants, all caught, 2
+s; own code). Pairs: smallest, largest ℓ. 746, 441 hold. *How a side reads its share, coupled sides: closed here.*
+**Words.** *Marks*: places in the bulk, straight across from ours. *Bulk's clock*: the marks that all depths share, 97's
+"beat" *(996: no count for all, 992; told by swings of gravity's one wave, each counted by one's own clock:
+`PLANCK-996.md`, 4)*. *a*: how much of a universe's own metre lies on one mark; its metre is 1/a marks long *(J, C1)*.
+*b*: pace of its clock by the bulk's clock. Ours 1. *Leak* g: gravity's whole wave at their plane over ours. *Still*,
+*turning*: gravity as read from things at rest, moving.
 
-**The answer.** *814 is right in our
-bulk as it stands, exactly, and it costs nothing.* A universe deeper down or along a wall has less room between the
-marks and a slower clock, by one factor a. By its own metre and the bulk's clock it has **Planck length a, Planck time
-1, light a, gravity a⁵; by its own clock light 1, gravity a²** *(J, C1)*, and a is its metric (809). *But flashes side
-by side then keep step:* one beat by the bulk's clock and one light by the marks are the same sentence. For light that
-lags in a race the beat must be another clock's, and our own sky, or 2017, won't let a universe like ours pay for that.
+**The answer.** *814 is right, exactly, in any one arrangement in which our four ways are alike at every hidden place
+(996), and it costs nothing.* A universe deeper down or along a wall has less room between the marks and a slower clock,
+by one factor a. By its own metre and the bulk's clock it has **Planck length a, Planck time 1, light a, gravity a⁵; by
+its own clock light 1, gravity a²** *(J, C1)*, and a is its metric (809). *But flashes side by side then keep step:* one
+beat by the bulk's clock and one light by the marks are the same sentence. For light that lags in a race the beat must
+be another clock's, and our own sky, or 2017, won't let a universe like ours pay for that.
 ## 0. What goes against us, first
 1. **One shared beat forbids a race** (exact, S1, S2). By the marks l_n t_n is always l_P t_P, for gravity is the bulk's
    one (785 (1)) and ħ is one. So t_n = t_P/√κ, κ their light over ours by the marks, and t_n = t_P says κ = 1.

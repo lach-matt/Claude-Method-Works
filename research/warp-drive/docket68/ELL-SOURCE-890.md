@@ -8,11 +8,11 @@ the window's ends, 0.667 nm and 10.607 μm. *Bit*: one yes-or-no.
 
 **The answer.** *In the bulk's terms ℓ is a remainder: what is left of the bulk's pull when the three walls have pushed,
 one part in some 1e34; 1e39* (exact in 638's shape). *In our terms it is our plane's push, read as a length through G*
-(exact). Nothing in the record says why so little is left. **M's words don't fix it yet.** What a pixel holds M has
-said: a qubit (606), a whole spacetime with its own time (607, 612). As one bit it makes ℓ 1.7 Planck lengths; as a
-quantum's energy 117 μm, which gravity tests shut out; as a whole spacetime it is G = G₅/ℓ, true at every ℓ. With 823's
-colour it is 10 to 121 nm, but there the length is put in with the colour *(Q2)*. By M's 201, 687 and 827 ℓ is an amount
-that says which universe is ours: to be measured, and by 380 not "free".
+(exact; *996: on an even bend, alike on both sides*). Nothing in the record says why so little is left. **M's words
+don't fix it yet.** What a pixel holds M has said: a qubit (606), a whole spacetime with its own time (607, 612). As one
+bit it makes ℓ 1.7 Planck lengths; as a quantum's energy 117 μm, which gravity tests shut out; as a whole spacetime it
+is G = G₅/ℓ, true at every ℓ. With 823's colour it is 10 to 121 nm, but there the length is put in with the colour
+*(Q2)*. By M's 201, 687 and 827 ℓ is an amount that says which universe is ours: to be measured, and by 380 not "free".
 ## 0. What goes against us, first
 1. **The foot is no floor.** *Nothing measured lies under ℓ.* 0.667 nm came in as an equality (381) and served as a
    bound (382). By 384 the equality "has no object in the theorem yet", and the bound's own sum is "still to be computed

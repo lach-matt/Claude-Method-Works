@@ -62,12 +62,12 @@ the one nearest to its own Planck length are one and the same universe, the pixe
 ## 3. What I did myself
 **The pixel (1): right, and its premises are fewer than named.** My proof: four squares that add up to κ² can't all be
 over κ²/4. *Right angles needn't be asked:* if the pull is one on all sixteen sides of four straight sheets, they stand
-at right angles (exact, Lean). *What is asked:* a flat sky, one pull, four straight sheets, 638's four ways. *Without the
-flat sky:* a growing one, if at least as wide as its own reach, can be 0.87 pixels deep (exact). *Without straight
-sheets:* 24 bent ones that end on each other give 0.71 pixels and 1.33 times the strength (computed); by no shape under
-half a pixel (exact). *Our ℓ and a wall's are one law there,* and nothing marks ours. *At N = 0.71 a wall is the longer
-way, 1.22 pixels:* so "nearest to its Planck length at 0.71" comes from holding on to our plane where it is no longer the
-deep way.
+at right angles (exact, Lean). *[996: and if it isn't one, 2/κ holds at any angles, κ² the sixteen sides' mean (exact,
+Lean).]* *What is asked:* a flat sky, one pull, four straight sheets, 638's four ways. *Without the flat sky:* a growing
+one, if at least as wide as its own reach, can be 0.87 pixels deep (exact). *Without straight sheets:* 24 bent ones that
+end on each other give 0.71 pixels and 1.33 times the strength (computed); by no shape under half a pixel (exact). *Our
+ℓ and a wall's are one law there,* and nothing marks ours. *At N = 0.71 a wall is the longer way, 1.22 pixels:* so
+"nearest to its Planck length at 0.71" comes from holding on to our plane where it is no longer the deep way.
 
 **Three rulers (2): they agree, number by number.**
 | | ours, 0.667 nm; the roof | what its "1" is | needs *a*? |
