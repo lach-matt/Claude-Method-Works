@@ -58,7 +58,7 @@ takes no time of their own. That is also your 170.
 | Of the body at position n | Said by the README | Determined by position n |
 |---|---|---|
 | what is bonded to what, and how the water lies | yes | |
-| how warm it is | yes, some 45 bits (717) | |
+| how warm it is | yes; some 45 bits (717), and its list tells them by itself, by how many ties are open (1035) | |
 | the spacings | | by its own constants (437, 438) |
 | how every part moves | no (147) | by its own laws, at the body's warmth: some 1.7 × 10²⁸ bits (estimate) |
 | which kind of nucleus each atom has | no (438) | by its own stock |

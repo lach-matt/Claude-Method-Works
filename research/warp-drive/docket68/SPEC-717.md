@@ -154,7 +154,7 @@ README isn't a picture of the body. It is what turns position n's odds into this
   what makes it this one.
 - **How right the warmth has to be.** For a body at rest in its own warmth, one bit's worth of difference in the whole
   of it is 3 × 10⁻¹² of a degree, or one part in 10¹⁴ in every energy (computed). Its own warmth wavers by as much. So
-  the README should state the body's energy, some 45 bits.
+  the README should state the body's energy, some 45 bits. *[1035: its list does, by how many of its ties are open.]*
 - **A living body isn't at rest.** Heat runs through it, and that shifts the odds of its water by some 3 × 10¹⁰ bits,
   and those of its proteins by up to far more (estimate). So warmth alone doesn't give the right odds. They have to be
   those of a body with its flows running. By 146 that matters, and it isn't worked.
