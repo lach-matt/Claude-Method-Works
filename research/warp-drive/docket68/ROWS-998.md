@@ -1,9 +1,10 @@
 # The theorem's 99 rows, written anew (items 998, 1003, 1004; your yes: 1018)
 *[2027-01-01. In the register since item 1018, on your yes; the page is kept as it was sent to you.]* Written in three
-parts by three helpers, read by two others, put together, and read once more as a whole. `ROWS-998.tsv` has, for each row, the plain sentence, the formal statement with
-its premises as hypotheses, the ground, the register's words now, and what goes. `PREMISES-998.tsv`: each premise and
-what would settle it. `SIGNS-998.md`: the signs. `STATEMENT-998.md` and `lemmas/Statement998.lean`: the statement.
-`rows998/`: the work as first written, with its programs and both second readings.
+parts by three helpers, read by two others, put together, and read once more as a whole. `ROWS-998.tsv` has, for each
+row, the plain sentence, the formal statement with its premises as hypotheses, the ground, the register's words now, and
+what goes. `PREMISES-998.tsv`: each premise and what would settle it. `SIGNS-998.md`: the signs. `STATEMENT-998.md` and
+`lemmas/Statement998.lean`: the statement. `rows998/`: the work as first written, with its programs and both second
+readings.
 
 ## 1. In short
 - **Of the 99 rows 61 stand with no premise, 29 on premises with a name, 1 is computed and theorized, 8 are names.**
