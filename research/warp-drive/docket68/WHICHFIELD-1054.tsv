@@ -1,0 +1,50 @@
+name	value	unit	how	where
+gravity under the four hidden ways	11 s, 4 p, 1 d of 36	sets	exact	w01
+gravity under our three ways	16 s, 5 p, 1 d of 36	sets	exact	w03; Lean ours
+light of the whole bulk under the four hidden ways	4 s, 1 p of 8	sets	exact	w02
+light with three marks under the four hidden ways	4 s, 7 p, 24 parts on no shell, of 56	sets	exact	w02
+half-turn field of eight	16 parts, none on a shell	parts	exact	w02
+36 as 1+3+5+7+9+11 by any turning of three ways	0 of 22 ways	-	exact	w04; Lean no_six_shells
+highest hidden order of a field with r marks	r	-	exact for r = 0 to 4 by count	w05
+highest hidden order in the bulk's bend (336 numbers)	2	-	exact	w05
+two d's alike	1+9+25+10 = 45	parts	exact	w06
+two d's unlike	3+3+15+15 = 36	parts	exact	w06
+four p's alike	1+9+25 = 35	parts	exact	w06
+ways to swing, five directions, own spin 0 to 4	1, 3, 5, 7, 9	ways	exact	w07
+ways to swing, eight directions, own spin 0 to 4	1, 6, 20, 50, 105	ways	exact	w07
+fifth set with one hidden way singled out	1+3+5+7+9	parts	exact	w08
+two sets of hydrogen's places = all own spins	agrees with all weights to step 9, counts to step 15	-	READ and computed	hep-th/0105001 p.11 eq. 2.24, 2.25; w09, w10; Lean two_sets
+hydrogen's places go with	a bulk of five; eight wants an atom in six ways, shells 1, 7, 27, 77, 182	parts	exact	check_shells_1054 k16; Lean atom_in_six_ways (Q)
+lowest waves of own spin 0 to 4 in the even bulk	1, 4, 9, 16, 25	parts	exact	w11
+the value in that set: weight squared	-4	1/l^2	exact	w11
+its width l/2	3.3e-10; 5.3e-6	m	computed	w12
+how a weightless wave of own spin s is spread beside a plane	e^(-2(s-1)y/l)	-	deduced from READ	hep-th/0411269 p.8 eq. 3.16, 3.20
+first g by the sum rule; shell by shell	121; 93	element	exact	w13; Lean before_g
+first element of each new kind of orbit	1, 5, 21, 57, 121	element	exact	w13
+aluminium 5g measured	43875.749	1/cm	READ	tables/nist-levels/AlI_levels.csv
+rho line, own spin 3: foretold; measured	1.695; 1.6888	GeV	computed; record PDG 2026	w14
+rho line, own spin 4: foretold; measured	2.003; 1.967	GeV	computed; record PDG 2026	w14
+omega line, own spin 3, 4: foretold; measured	1.625, 1.912; 1.667, 2.018	GeV	computed; record PDG 2026	w14
+K* line, own spin 3, 4: foretold; measured	1.811, 2.126; 1.779, 2.048	GeV	computed; record PDG 2026	w14
+phi line, own spin 3: foretold; measured	1.888; 1.854	GeV	computed; record PDG 2026	w14
+rho line, own spin 5, 6: foretold; printed	2.269, 2.507; 2.330, 2.450	GeV	computed; READ	1402.5603 table 8
+rho line, own spin 7, 8: foretold; print's own	2.72, 2.93; 2.695 to 2.720, 2.890 to 2.920	GeV	computed; READ	1402.5603 table 9
+largest miss, even steps in weight squared; in weight	5.3; 22.2	per cent	computed	w14
+pull between two quarks from slope 0.882	0.180; 0.914	GeV^2; GeV/fm	computed from READ	1402.5603 p.34; w15
+waves that the cube's moves leave, order 0 to 8	1,0,0,0,1,0,1,0,2	-	exact	w16
+held waves: sine hill, fourth power, N = 5	1, 2, 5	-	computed	w17
+levels at N = 5 over the edge	0, 0.6, 0.8, 0.917, 0.980	-	exact; computed	w17
+pairs given back of 10: A by four shapes; afterwards; B below the top; B up to g; C	1,0,1,3; 4; 0; 1; 0	pairs	computed, by kind only	w18
+turnings of four hidden ways, most; forces known	10; 12	-	exact; recalled	w18; Lean too_few_turnings; record ALLFIELDS-1028
+source: no long-range pull over own spin two	'cannot mediate long-range interactions'	-	READ	1007.0435 p.9, 10; 0804.4672 p.4
+source: beside gravity in a flat sky	'at most spin two'	-	READ	0804.4672 abstract
+source: one brings all	'requires for consistency at quartic order an infinite tower'	-	READ	1007.0435 p.22
+source: equations for all own spins, any number of directions	title and abstract	-	READ abstract	hep-th/0304049
+source: do such fields meet at one spot	'non-local obstruction'	-	READ abstract	1704.07859
+source: heavy, without parts	'any finite number of massive elementary particles with spin more than two cannot interact with gravitons'	-	READ	1811.01952 abstract, p.2
+source: hydrogen atoms aren't barred	'they do not rule out macroscopic objects or hydrogen atoms'	-	READ	1904.09294 abstract, p.2
+source: order-4 tone of a struck hole	'to tens of percent'	-	READ abstract	2509.08099
+source: hydrogen's places and a weightless value	'should make us stop and think'	-	READ	1905.13009 p.11
+source: hill rebuilt from held waves	'reconstruct a field theory from the spectrum of bound states'	-	READ abstract	hep-th/0309086
+source: third well's hill creased at rest	'whose third derivative diverges in the vacuum'	-	READ abstract	2603.12590
+source: light as gravity's turn	'contains both Einstein's four-dimensional theory of gravity and Maxwell's theory'	-	READ	gr-qc/9805018 p.2

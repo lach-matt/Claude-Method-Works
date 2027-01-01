@@ -27,7 +27,9 @@ seat for us; without the tail it is **0.12 to 0.29 mm**. And regions aren't shel
    So L178's right angles needn't be chosen beside the one constant of L008 (dropped, too): they follow from it.
 3. **"Pass through each other" hides a touch.** Four plain fields that touch by gravity alone can't make W's crooked
    picture, nor thick square sheets, nor W's round middle (exact at a spot, k16). W's "law made for them" ties each
-   field's stiffness to all four. W itself says that no solid law has such a tie. Thin square sheets need none.
+   field's stiffness to all four. W itself says that no solid law has such a tie. Thin square sheets need none. *[1054:
+   all this if light sees the hidden ways exactly flat. Let them be bent a little where sheets cross, and plain fields
+   do it: `HILLSHELLS-1054.md`, 4; `CHECK-SHELLS-1054.md`, 2.]*
 4. **A growing sky can hold its own gravity** (exact, k03). One hidden way, F = cosh(Hz): no field turns, no sheet lies,
    one wave is held. Four ways, F = exp(H²r²/4): *one* field does it, with no crossing and no number. So W's (i) and V's
    "four, no fewer" want "under a flat sky". Both clouds are about as wide as our sky, some 1e26 m to the half, so what

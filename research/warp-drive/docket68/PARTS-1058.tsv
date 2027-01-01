@@ -1,0 +1,31 @@
+name	value	unit	how	where
+two value parts = one weightless field for each own spin	bulk of 4 to 11 directions, to step 12	-	computed; proved in print	p01; hep-th/0404124 abstract
+the same with every weight, bulk of eight	to step 4, own spin 0 to 4	-	exact	p02
+the value's weight squared, five; eight directions	-4; -10	1/l^2	exact	p03
+two half-turn parts, bulk of eight, lowest	64 = 1+7+21+35	places	exact	p04
+light's swings twice, four; eight directions	2+1+1 = 4; 20+15+1 = 36	swings	exact	p05
+bulks where that equals gravity's numbers	1, 8	directions	exact (D^2 - 9D + 8 = 0)	p05
+four waves: light twice times one push squared, spread over 24 orders	1e-15	-	computed	p06
+two-quark hold z^2 + 3/(4z^2)	4, 8, 12, 16	steps	exact; READ	p07; hep-ph/0602229 eq. 11 to 15
+hill from running	V = -A'^2 (6 - b^2/2), A' = exp(-int b/3)	1/(kappa l^2)	exact	p08; 0707.1324 eq. 1.6, 1.7 in its own marks
+hill read back from gravity's waves on our plane	-6 + 7.5 cos^2(Phi/sqrt 3), largest miss 2.6e-4	1/(kappa l^2)	computed	p09
+the same way back on another shape, 1 + ln cosh z	pace to 7e-7, hill to 0.002 of 2.5	-	computed	check_shells_1054 k09 (Q)
+strengths off by 1e-3 each	pace off 4e-4 to 8e-4; hill 0.003 to 0.27 of 2.5, as the pace's fall to the 1.8	-	computed	k10 (Q)
+a pull known to 1e-3 over 3; 4.5 powers of ten	9; 12	numbers	computed	k11 (Q)
+kinds in the crowd, counted as values	1.6e53; 4.1e61	-	computed from READ	p10; hep-th/0003237 eq. 1, 5
+light as a point, cut-offs	431; 339	GeV	READ	1302.3415 p.37
+the same as lengths	4.6e-19; 5.8e-19	m	computed	p11
+weight squared of own spin s lifted by g steps, bulk of five	g(g+2s)	1/l^2	exact	p12
+source: parts as quarks	'a viable alternative for quarks as fundamental constituents of matter'	-	READ	hep-th/9901043 p.5
+source: gravity sums from light's, before quanta	'in any dimension'	-	READ	gr-qc/0206071 abstract, p.13
+source: with quanta	'Here we conjecture'	-	READ abstract	1004.0476
+source: free splits	'not especially profound for free field theory'	-	READ	gr-qc/0206071 p.12
+source: bulk told on its edge	-	-	READ abstract	hep-th/9711200; 0907.0151
+source: pull makes higher turns heavy, gravity stays	'all fields of spin s > 2 in AdS4 become massive'	-	READ abstract	hep-th/0212181
+source: the bar	'forbids massless particles of spin j > 1 which carry momentum'	-	READ	0909.0518 p.4, 7; 0904.0453 p.3
+source: depth is how far apart the quarks are	'exact correspondence between the holographic variable z and an impact variable'	-	READ abstract	hep-ph/0602252
+source: bulk with a plane as a crowd beside gravity	'a CFT with cutoff 1/L coupled to gravity'	-	READ	hep-th/0012148 abstract, p.5, 8
+source: same extra pull both ways	'exact agreement'; 1 + 2L^2/3r^2	-	READ	hep-th/0003237 abstract, p.3
+source: a crowd only adds	'all spins contribute with the same sign'	-	READ	hep-th/0003237 p.5
+source: hill and running	'one-to-one correspondence'	-	READ	0707.1324 abstract, p.7
+source: gravity as a lump	hard pushes 'essentially forbidden'	-	READ	hep-th/0306106 p.9

@@ -113,7 +113,9 @@ edge are the 1 and the 8 (it says as much).
 
 **Forecast that could fail.** If a partner of a known kind is found, with both hands, at a weight m₂, then either no
 third comes, and from 1.16 m₂ at the latest hard knocks *lose* matter out of our sky; or a third comes under 1.41 m₂. A
-third at twice m₂ with nothing lost on the way kills this picture.
+third at twice m₂ with nothing lost on the way kills this picture. *[1064: 1.16 and 1.41 are the plain plane's. For
+every plane of one field that only grows, the third lies under twice m₂, and by then a third has come or matter is lost:
+proved, `THIRD-1064.md`, `CHECK-THIRD-1064.md`.]*
 
 *Least sure:* the neutron's 27 to 32; light's second; the lives to a factor of some ten.
 

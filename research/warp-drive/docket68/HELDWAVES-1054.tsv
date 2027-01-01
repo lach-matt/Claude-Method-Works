@@ -1,0 +1,40 @@
+what	value	label	where it comes from
+M's idea in print: a field's hill from the shells of its turn	"We show how to reconstruct a field theory from the spectrum of bound states on a topological defect"	READ	hep-th/0309086, abstract; steps (i) to (vii), p. 1, 2
+confining well, like halves: fixed by all its shells	thm. 4; "Borg proved this result over forty years ago"	READ	math/9310229, p. 5
+N shells, like halves, no bounce: fixed; else 2N parameters	"completely and explicitly solved"; only with the continuum left out	READ	2606.24052, p. 5
+bounce, shells and norming numbers are in one-to-one relation with the well	"one-to-one correspondence"	READ	hep-th/0206199, p. 2
+one set of a round well: phase, shells and a number a shell	"fixed-angular-momentum inversion"	READ	2508.19022, abstract, p. 2
+fixing a round well by the lowest weight of every set	not opened	recalled	no print found at arxiv.org
+two unlike hills with one well	(1 - x^2)^2/2 and x^2 (2 - |x|)^2/2, both 4 - 6 sech^2	READ	1802.09912, eq. 1 to 5
+ladder l(l+1) sech^2: hills smooth only for l = 1, 2	"the exceptional C-infinity continuations in the whole hierarchy"	READ	1205.3069, p. 8, 20; 2603.12590, abstract
+any smooth hill of one field without bounce: two shells at most	2k = edge or 2 edge	exact	w06, [L] smooth_two, no_three; not found in print after some ten searches
+unlike halves, smooth, same two shells	family of one number t; like halves at t = 1/3	exact; tried at 3 values	w07
+five chosen weights^2 under edge^2 6	0, 1, 2.5, 4.2, 5.1; bottom of the well -1.2	computed	w01, w02, w04
+T1: no wave with a weight held; n at most without	R^2 >= R0^2 exp(-int|U|/k)	exact	w10; in print for even bends: hep-th/0006046, p. 3 (READ)
+T2: gap under the loose waves of gravity => way inward ends	Hoelder, powers 1/3 and 2/3 (five), 1/6 and 5/6 (eight)	exact	w11
+the end in print	"a singularity at a finite distance in proper coordinates"	READ	1905.07364, p. 3
+two held waves of gravity with an end	W = sech^(4/3) z: weights^2 0 and 3, edge^2 4, way 2.59 long	computed	w11
+T3: none with a weight where sheets of some width cross	U and x.grad U die out as 1/way; "no positive eigenvalues"	deduced from print	w12; 2003.07294, thm. 1.6, p. 5 (READ)
+the turning field mixed with gravity	U = q''/q, q = W'/(W^(5/2) Phi')	exact (symbolic, all parts of Einstein's law in five)	w08, w09; the symbols by a trial program, not seated
+gravity takes the shift	"rendered non-normalisable by the introduction of gravity"	READ	1102.0564, p. 19
+the other shell of the fourth-power hill with gravity	weight^2 = 3 + 1.44, 1.56, 1.61 (width/l) at width/l = 0.02, 0.01, 0.005	computed	w08
+its leak, width over weight^2	1.5e-5, 8.2e-10, 2.3e-18 there; 0.18 e^-S	computed	w08
+S for our pairs	0.197 l/width: 1.3e9 to 3.9e12 (0.667 nm); 2.1e13 to 4.9e14 (10.607 um) (Q)	estimate	w20
+record's hill cos^2 with gravity	level well, no shell	exact	w09; HEAVY-659.md, 1
+gravity between two places, r-fold step, half our pace	weight (in hbar c/l): 2.62, 2.87, 3.09; width/weight 0.18, 0.041, 0.0021 at r = 5, 10, 30	computed	w13
+second rung over first	2.12, 2.00, 1.97 (half pace); 1.87, 1.83, 1.83 (far down)	computed	w13
+its weight at r = 10, half pace	850 eV; 0.053 eV	computed	w13, w20
+its pull beside Newton's at r = 10	1.1 at 3.7 um (half pace); 0.07 at 28 um (a tenth), for l = 10.607 um	computed, to some 5 in 100	w13
+five shells on a smooth hill	(x^2 + c)(1 - x^2)^2, c from 0.020 to 0.11; weights^2/edge^2 at 0.1: 0, 0.085, 0.502, 0.800, 0.996	computed	w18
+hill rebuilt from its lowest 1 to 5 shells and the edge, miss over top	8.5, 1.3, 0.34, 0.022, 0.018; for c = 1: 2.2, 0.18, 0.008	computed	w18
+four alike fields, sheets cross, 0 <= b/a < 1	one shell beside the shift: 0.750 to 0.869 of edge^2	computed	w16
+the same, b/a < 0	others' shells in twos: 1, 2, 3, 5, 8 at -0.05, -0.2, -0.25, -0.30, -0.32 (Q)	computed	w17
+the same, b/a > 1	l(l+1) = 2 b/a; five iff 10 < b/a <= 15; the turn bears from 3 on	exact	w17, [L] five_ladder
+thin skin in four ways	set L held iff gR > 2(L+1); sets 1 to 25 alone iff 10 < gR <= 12; at 11: 0, 0.107, 0.282, 0.523, 0.826	exact; computed	w14, [L] skin_five
+one plain field round a middle	set of 4 at nought, set of 1 below it	exact	w15
+hbar c/width	1.97 TeV at 1e-19 m; 5,800 TeV at 3.4e-23 m (Q: 6e-20 and 2e-23 m are where half the field's cloud lies)	computed	w20; CLOUD-972.md, 3
+hbar c/l	296 eV; 0.0186 eV	computed	w20
+narrow kinds into electron or muon pairs	over 5.9 TeV for a heavy weak light; searched 0.2 to 7 TeV	READ	2612.24851, abstract; 2607.28334, abstract (5.5 TeV)
+weighing close up	a pull as strong as Newton's out from 38.6 um on	record	CHECK-SHORTGRAV-1049.md, line 36
+pairs of known weights near sqrt(3/4), within 0.02 in the log	1 of 66 (W to Z, 0.8814); chance 0.41	computed	w19
+ladder of half-turn waves	steps under 1.415; electron to muon 207	exact	w19

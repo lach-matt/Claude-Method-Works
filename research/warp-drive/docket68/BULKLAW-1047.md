@@ -26,7 +26,11 @@ rest beside that place; nothing we know stops it (Q2).
    off it (b04). So until somebody gives the hill, they foretell no shape. *[1057: shape and hill are one given, not
    two, where only the four fields are (`CANNOTS-1057.md`).]*
 3. **Fields that touch by gravity alone aren't enough** for crooked or thick crossings (record, `CHECK-CLOUD-972.md`,
-   3). Their stiffness has to hang on one another's values. That is one more thing put in. So is what holds light here
+   3). Their stiffness has to hang on one
+   another's values. That is one more thing put in. *[1054: that holds if light sees the hidden ways exactly flat. If it
+   may find them bent a little at the crossing, plain fields with a hill of degree 4 do it, worked for two ways: bent by
+   some (9t/ℓ)² without touch, by a cone of some 36 × touch × t/ℓ with it: `HILLSHELLS-1054.md`, 4.]* So is what holds
+   light here
    (f).
 4. **Against "never at rest" as a law of Einstein's:** the still solutions of section 3. 908 rests on quanta (909).
 5. **What draws hole and place together is weak or owed;** what parts them is the push of every place.
@@ -95,7 +99,7 @@ Signs − + … +, one time among the eight; x⁰ = ct; A, B: the eight; a, b: a
 | (4) small waves on the shape | **stands for any shape** of the class, hill 12 (∂Ω/Ω)² − 3 ∂²Ω/Ω with Ω = 1/W. Waves that run one way are still exact at full strength, fields and all (b06; 5 and 8) | record 972; own check |
 | (5) what we see of them | m² as a sum of squares stands for waves across our ways. **"No small shaking of any kind grows" falls** to a premise (STEADY). G = 15G₈/(2ℓa³) falls to G = G₈ over the room | shown for thin walls only |
 | (6) the whole at once | form stands, if gravity is quantum; with the fields 31 ways count plus and one minus, 38 with light (deduced) | four fields more |
-| right angles of the walls | follow if the bulk's own energy is alike in every corner; else other angles | READ in the record |
+| right angles of the walls | follow if the bulk's own energy is alike in every corner *[1054: and the crossing itself weighs nothing]*; else other angles | READ in the record |
 
 - **638 is still an exact solution, as an example:** four sheets without width, at right angles (b08). It is also the
   limit of turning fields whose turns get thin. Each turn carries the push 12/(κ₈ℓ), *whatever its width* (exact, b08),

@@ -1,0 +1,48 @@
+id	what	value	label	where
+V01	waves of the hill that stay, alike and mirrored, sets k = 0 to 8	1 0 0 0 1 0 1 0 2; free numbers 4, 7, 12 to degree 4, 6, 8	exact	h01; Lean free_numbers
+V02	the same, seven symmetries, hill and stiffness	table of section 1	exact	h01, h02
+V03	the one g of four alike, mirrored fields	sum F^4 - r^4/2	exact	h03
+V04	second g, kept by pairs of mirrors only	F1 F2 F3 F4; odd in one mirror, even in two; 8 corners plus, 8 minus	exact	h06; Lean one_mirror_turns, two_mirrors_leave, eight_and_eight
+V05	s and d alone, mirrored: no rest with two values that aren't nought	line on a simplex at one r	exact	h07; Lean no_two_stand
+V06	s and d alone, unlike, degree 4: eight level rests on the axes	V = sum F_I^2 (-2W/p_I + W r^2/p_I^2)	exact	h08
+V07	the wave of degree 6 is the 24-cell's: axes and corners level	1/5 and 1/5	exact	h03, h04; Lean axes_go_to_corners, twenty_four_stay
+V08	degree 8 alone can have just the corners lowest	a narrow mixture of its two waves; shallower lows beside them; with the wave of degree 6 added none beside	computed	h05; check_shells_1054 k03 (Q)
+V09	one f with a twist in r gives eight rests (three fields, mirrors broken)	example	computed	h09
+V10	top, passes, rests of the hill of degree 4	1, 8, 24, 32, 16 = 81 in all	exact	h10, h11; Lean all_places
+V11	heights over the rests	1 : 3c/4(b+c) : c/2(2b+c) : c/4(3b+c) : 0	exact	h10
+V12	touch	b/(b+c); corners for -1/3 to 1, axes over 1	exact	h11
+V13	weights (squares) of the four fields in an open room	1 + 3, ratio 1 + 4b/c	exact	h12
+V14	new names take the g out of degree 4 into the stiffness	F = y(1 - c y^2/2a); stiffness (1 - 3c y^2/2a)^2	exact	h13
+V15	functions that no naming takes away	1 + 10 - 4 = 7	exact	h17
+V16	the hill's g wave in hydrogen's names	3/5 of it 5g, 2/5 of it 5s	exact	h15
+V17	mirrored, degree 4: 15 numbers	1 constant + 4 pushes + 4 widths + 6 touches	exact count; one-to-one by numbers	h16, h22
+V18	numbers left, degree 4, 6, 8	alike 2, 5, 10; three alike and one 5, 12, 23; unlike 13, 33, 68	exact count	h17, h22, h01
+V19	thin sheet	k8 v^2 = 9 t/l; for our plane 4.6e-13 to 1.4e-9 (0.667 nm), 3.6e-15 to 8.5e-14 (10.607 um)	exact; t from the record	h19
+V20	long waves in eight ways	a field weighs 3; only the square grows	exact	h18; Lean only_the_square; READ 1912.07973 p. 3 for more than four directions
+V21	four alike, 0.667 nm, t 1e-19 m: strength of the fields' grip at the sheet's size	2e17	estimate	h21
+V22	so the other reaches are under	1e-15 m (4.4e-14 with a loop's factor) at 0.667 nm; 1.7e-18 m (7e-17) at 10.607 um	estimate	h21, --numbers
+V23	least angle of a crossing without gravity	86.8, 60.1, 38.8 deg at touch -0.3, -0.2, -0.1; square ones open under -0.308	computed	c02, c07
+V24	own weight of a crossing of two	all turning, no hill (exact); -3.32, -1.27, -0.48, 0, 0.72, 1.15, 1.46, 1.60 v^2 at touch -0.3, -0.2, -0.1, 0, 0.25, 0.5, 0.75, 0.9	computed	c03
+V25	where k sheets meet: hill part over turning part	-(k-2)/k	exact; seen on a coarse grid	c09
+V26	square crossing without gravity: lowest wave	above nought for touch -0.3 to 0.9	computed	c04
+V27	one field's square crossing	falls, -0.82/t^2	computed; READ 0801.3379 abstract	c05
+V28	a sheet of a round hill	falls, -1/t^2	exact	c06
+V29	waves of its own field on one sheet	two; the second at 0.75 (touch 0) to 0.93 of the edge, squares	computed	c08
+V30	second wave of our plane, untouched	sqrt3 hbar c/t, over 3.4 TeV	computed; t from the record	h --numbers
+V31	one sheet, gravity in full	one constant for a flat sky; push 12/(k8 l)	computed	c10
+V32	two sheets crossing, gravity in full, box of 10 t	found for t/l 0.005 to 0.1, touch -0.2, 0, 0.5; kept-back rules broken 4 times less on a grid twice as fine	computed	c11, --numbers
+V33	light's hidden bend at the crossing	without touch -0.05 (k8 v^2)^2/t^2; with touch a cone of k8 x own weight	computed	c12
+V34	corner of each room	90 deg - k8 x own weight/4	exact; the rule READ hep-th/9909001 p. 4, 5	h20
+V35	a g on sets of waves	4 whole; 9 into 3 and 6, shifts 2 : -1; d cuts 4 into 1 + 3; p and f nothing at first order	exact	h14; Lean mean_kept
+V36	odd part of the hill at the rests	under 2e-21 of the hill's height, if the sides agree to 1 in 7e11	estimate	h --numbers; 1053
+Q01	the own second wave where two sheets cross, over its start, squares	0.939, 0.946 at touch -0.2, -0.1 (held); none at 0, 0.25, 0.5	computed	check_shells_1054 k14 (Q)
+Q02	the same wave with the other three fields 10; 30 times heavier	0.752; 0.750 of the edge, squares, at either sign of the touch	computed	k15 (Q)
+Q03	waves of the other fields on one sheet, in pairs	1, 1, 2, 3, 5, 8 at touch -0.05, -0.1, -0.2, -0.25, -0.3, -0.32; none over nought	computed	k13 (Q)
+Q04	two ways with gravity, all 36 parts by a second reader's general code	largest miss 5e-4 of 9e-2 on a grid of 48, 5 times less than on 24	computed	CHECK-SHELLS-1054.md, 7 (Q)
+R01	hep-th/0006251	global middle with four or more fields holds gravity if v^2 > (n-2) M^(n+2); eq. 22 to 28	READ	p. 5, 6
+R02	hep-th/0003300	tube with an exponential pace, k^2 v^2 > n-2, middle not solved; eq. 55 to 57	READ	p. 12, 13
+R03	hep-th/9909001	crossing at other angles if the crossing itself pushes	READ	p. 3 to 5
+R04	1912.07973	more than four directions: only Gaussian fields	READ	p. 3
+R05	1106.1991; 1109.5604	one field: crossings at every angle	READ	abstracts
+R06	0801.3379	the square one falls	READ	abstract
+R07	2404.13587	cone over a cube's (d-2)-skeleton, d of 4 or more, is of the least kind	READ	p. 3, ex. 5.5
