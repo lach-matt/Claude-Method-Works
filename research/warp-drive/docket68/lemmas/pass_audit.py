@@ -156,7 +156,7 @@ def strict(cls):
 
 def _item(n):
     txt = open(RULINGS, encoding="utf-8").read()
-    m = re.search(r"^%d\. .*?(?=^\d{3}\. |\Z)" % n, txt, re.M | re.S)
+    m = re.search(r"^%d\. .*?(?=^\d{3,4}\. |\Z)" % n, txt, re.M | re.S)
     return " ".join(m.group(0).split()) if m else ""
 
 

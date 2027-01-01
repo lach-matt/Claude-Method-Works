@@ -372,7 +372,7 @@ def audit(page, quiet=False):
     ok.append(r); say("A9 every station's dot, strip tags and pills from its rows' standing: %s%s" % (
         r, (" (wrong %s)" % bad) if bad else ""))
     live = unfolded(page)
-    stale = [m.group(0) for m in re.finditer(r"(?<![\d.,])(441|446|450)[–-](\d{3})(?!\d)", live)
+    stale = [m.group(0) for m in re.finditer(r"(?<![\d.,])(441|446|450)[–-](\d{3,4})(?!\d)", live)
              if int(m.group(2)) != n and (int(m.group(1)), int(m.group(2))) not in CLOSED]
     stale += [m.group(0) for m in re.finditer(r"sections 11[–-](\d+)", live) if int(m.group(1)) != ls]
     r = not stale
@@ -399,7 +399,7 @@ def audit(page, quiet=False):
     gap = ["no fold"]
     if fold:
         lo, cited = int(fold.group(1)), set()
-        for a, b in re.findall(r"(?<![\d.,])(\d{3})(?:[–-](\d{3}))?(?!\d)", fold.group(2)):
+        for a, b in re.findall(r"(?<![\d.,])(1\d{3}|\d{3})(?:[–-](1\d{3}|\d{3}))?(?!\d)", fold.group(2)):
             cited |= set(range(int(a), int(b or a) + 1))
         items = {int(m) for m in re.findall(r"^(\d{1,4})\. \*\*", open(RULINGS, encoding="utf-8").read(), re.M)}
         gap = sorted(k for k in items if lo <= k <= n and k not in cited)

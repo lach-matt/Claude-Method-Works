@@ -493,7 +493,7 @@ def flat(text):
 
 def numbers(cell):
     out = set()
-    for a, b in re.findall(r"\b(\d{1,3})\b(?: to (\d{1,3})\b)?", cell):
+    for a, b in re.findall(r"\b(1\d{3}|\d{1,3})\b(?: to (1\d{3}|\d{1,3})\b)?", cell):
         out |= set(range(int(a), int(b or a) + 1))
     return out
 
@@ -551,7 +551,7 @@ def s1(d):
 
 def s2(d):
     quoted = set().union(*(numbers(r[2]) for r in tsv_rows(d)[1] if r[2] != "before 1"))
-    prose = r"(?:\(|\bitems? |\bItem |\bAt |\bSince |\bsince |M, |\bat |\bby )(\d{2,3})\b(?![\d.,] ?\d)"
+    prose = r"(?:\(|\bitems? |\bItem |\bAt |\bSince |\bsince |M, |\bat |\bby )(10\d\d|\d{2,3})\b(?![\d.,] ?\d)"
     quoted |= {int(n) for n in re.findall(prose, d["md"])}
     return sorted(quoted - d["items"])
 

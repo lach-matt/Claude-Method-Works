@@ -121,7 +121,7 @@ def words():
     txt = open(RULINGS, encoding="utf-8").read()
     ok = True
     for n, w in WORDS:
-        m = re.search(r"^%d\. .*?(?=^\d{3}\. |\Z)" % n, txt, re.M | re.S)
+        m = re.search(r"^%d\. .*?(?=^\d{3,4}\. |\Z)" % n, txt, re.M | re.S)
         ok = ok and bool(m) and w in " ".join(m.group(0).split())
     return ok
 
