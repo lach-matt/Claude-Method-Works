@@ -20,8 +20,8 @@ strength or weight, more matter than antimatter. Eight is the least bulk in whic
 while empty, and there it is 4 + 4; but then no wave of gravity reaches far, unless the hidden ways close. A knot fits
 four hidden ways alone; once it weighs it holds still only if the bulk pushes outward. **For the rows:** at n the same
 fields are held, so no new kind of matter has to be added. What builds with it isn't derived. E2xs and E3 don't need
-"something at n builds, and uses just E", and "just" is wrong by the count. R5 still needs that something at n builds at
-all (984), and M's 155 for what sets it going.
+"something at n builds, and uses just E", and "just" is wrong by the count. R5 still needs that the README turns into
+its body there at all (984; TAKER, 1006); then its arrival is what sets it going, and M's 155 isn't needed.
 ## What goes against it, strongest first
 1. **Nothing here shows that there is a bulk.** It is 999's premise. Four directions with our matter simply put in pass
    every test as well (971).
@@ -118,7 +118,7 @@ all (984), and M's 155 for what sets it going.
 |---|---|---|---|
 | E2xs | «However position n's hole ends, in the end it has given out just what it weighed and what fell in since.» | 999's opening, LAW, TURN, WEIGHT, EDGE, END; not L186, not L188 | **stands** on named premises |
 | E3 | «The ledger closes at any position n, whatever is built there, or nothing: of what its hole gives out in the end a copy of a 70 kg body, made from nucleons that n has, would take up 6.2e16 J at the most, by n's own measure, where nuclei are bound as ours are, and the rest is left over beside it.» (Lean `books_close`, `books_close_bare`) | TURN, WEIGHT, EDGE, END, nucleons kept (measured here); M's 155 (1) puts the rest into n's expansion, in the same books | **stands** on named premises |
-| R5 | «What holds a copy together at position n is nothing added: n's own light and nuclear forces on n's own nucleons and electrons, the bulk's fields held at n's place in n's amounts (240). It takes 6.2e16 J at the most for 70 kg. That anything there puts one together isn't derived; that the README's coming sets it going is M's reading (155 (3)).» | FIELDS, 785 (3) | first two sentences **computed and theorized**; the last **still leans**. Counter-case: a full n where nothing builds (984) |
+| R5 | «What holds a copy together at position n is nothing added: n's own light and nuclear forces on n's own nucleons and electrons, the bulk's fields held at n's place in n's amounts (240). It takes 6.2e16 J at the most for 70 kg. That anything there puts one together isn't derived. *[1006: that the build can't begin before the README comes is exact where n holds nothing of it beforehand; its coming is enough where its light and what n has turn into its own body, a premise, TAKER.]*» | FIELDS, 785 (3) | first two sentences **computed and theorized**; the last **still leans**. Counter-case: a full n where nothing builds (984) |
 ## 5. Spacetime itself out of sharing
 For a bulk bent evenly inward with a theory on its rim, print gets Einstein's law for weak bends from how much is shared
 across each ball (READ, 1312.7856); two halves that share nothing come apart (READ, 1005.3035). It would add a reason

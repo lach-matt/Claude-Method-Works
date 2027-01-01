@@ -68,7 +68,8 @@ every n no row shows. Five of the ten bounds move, and two conditions are missin
 - **Needed:** all but the last. **Enough for the same geometry:** light's strength and every ratio of weights as ours,
   the same kinds of grains, and the sky cold, lasting, stocked and weak in gravity. Then the shape is ours exactly, in
   n's own atom lengths (deduced: quantum law has no other number in it). With other amounts it is ours as nearly as
-  electrons are slow and light (c13). *Enough to build it:* nothing known.
+  electrons are slow and light (c13). *To build it one thing more is asked:* that the README's light and what n has turn
+  into its own body (TAKER, 1006: needed is exact; that any n has it isn't known).
 - **An n unlike us only by its place on the wave differs in gravity alone** (premise: its stuff is our fields in our
   amounts, by its own rulers). There one line is left, gravity under the body's own hold (c15): M's condition, derived.
 - **The best form, a clause at the end of the sentence:** *"They can stand where charges balance one to one, cores last,

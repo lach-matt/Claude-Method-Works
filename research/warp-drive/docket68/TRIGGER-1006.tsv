@@ -1,0 +1,54 @@
+id	claim	value	how sure	stands on	check
+G1	one and the same light on one and the same matter: bodies that come with chance p each, at the most	1/p	exact	chances add up to one	c01, Lean chances_add_up
+G2	a light of D ways on matter that has none of the README: the chances over K bodies add up to, at the most	D, so D/K on the mean	exact (proof in the page, 3)	quantum law	c02; second road: programs are told apart, READ quant-ph/9703032, p. 2
+G3	if every README gives its own body, no two come as the same light, and n's matter answers no two alike	2^N answers	exact	logic	Lean light_must_tell, matter_must_answer
+G4	what is the same for every README can't tell which body: n before the arrival, and after all of it has gone by	chance 2^-N	exact	nothing of the README is at n beforehand	c15, Lean nothing_tells
+G5	for every body there is a light and a stock that become it, with no builder	one start at the least	exact	a law that can be run backward	c03, Lean a_start_for_every_body
+G6	the same light on any other stock	chance alone	computed on drawn laws	the same	c03
+G7	stocks that one light turns into one body are no more than the ways of what goes out	count	exact	nothing lost	c04, Lean old_disorder_goes_out, no_more_heaps_than_ways_out
+G8	a taker may be blank	one state only	exact	logic	Lean blank_will_do
+G9	the arrival is needed and not enough: nothing in the three sentences contradicts	one world	exact	logic	Lean needed_not_enough
+G10	chance of a state after a push of work W	no more than e^(W/kT) times its chance in heat	exact	a law that keeps the count of states	c05
+L1	the README's energy E, J	1.54e+19; 6.13e+17	computed	Einstein's law in five directions, a hole of its own size	c06
+L2	energy that comes with each bit, GeV	3.85; 0.153	exact ratio E/N	L1	c06
+L3	the same in bonds of 4.4 eV	8.74e+08; 3.48e+07	exact ratio	L2	c06
+L4	seconds of the sunlight that our Earth gets	88.5; 3.52	computed; sunlight recalled	L1	c06
+L5	times over since the Earth began	1.6e+15; 4.03e+16	estimate	L4	c06
+W gas between stars, a grain in each cm3	way a quick quantum goes before it turns to a pair, m	4.85e+23	computed; densities and print's lengths recalled	light's known law	c07
+W our sky's mean	way a quick quantum goes before it turns to a pair, m	1.93e+30	computed; densities and print's lengths recalled	light's known law	c07
+W air	way a quick quantum goes before it turns to a pair, m	392	computed; densities and print's lengths recalled	light's known law	c07
+W water	way a quick quantum goes before it turns to a pair, m	0.464	computed; densities and print's lengths recalled	light's known law	c07
+W rock	way a quick quantum goes before it turns to a pair, m	0.129	computed; densities and print's lengths recalled	light's known law	c07
+L6	thin gas with 70 kg in it: part of E it takes up; J for each kg	4.44e-17; 9.78; 0.389	computed	the same	c07
+L7	rock that takes all of it at once, K	1.77e+08; 9.16e+07	estimate	recalled depth	c07
+L8	water torn into atoms; boiled away; warmed ten degrees, radius m, at the most	416; 142 / 1.12e+03; 383 / 4.44e+03; 1.52e+03	computed bound	energy is kept; water's heats recalled	c08
+L9	what takes all of E up and warms no more than 100 degrees, kg of water	3.68e+13; 1.46e+12	computed bound	the same	c08
+L10	a ball of rock as hot as E can make it stays warm, years	4.05e+03; 471	estimate	heat's way through rock recalled	c08
+L11	a heap in empty space is torn into atoms within, m; part of the README that goes through 0.7 m2 there	290; 6.63e-07	estimate	an even glow; 2 MeV for each g/cm2	c09
+L12	a living body dies within, km; part of the README that goes through it there	1.04e+03; 5.2e-14	estimate	the same; 4 J a kg	c09
+L13	part of the bits out while the face is white, own size	1.94e-07	record, done again	WAYOUT-1000, T3	c16
+P1	light that tells one atom's place from the next: least quantum, eV; in bonds	2.84e+03; 645	computed; half a wave to a place	light's wave	c10
+P2	gentle light (under a bond a quantum): atoms in the least spot it tells; bits each spot would have to be told	2.68e+08; 9.99e+08	computed	the same	c10
+P3	best plate in print, 5 nm lines: atoms a spot; its bits over N	1.2e+04; 2.24e-05	computed on READ 2402.18234	one bit a spot	c10
+A1	least work to set N bits at 37 C, J; by code: settled, shorter, 939, shortest told, 877, loose parts open	7.42e+07; 7.42e+07, 4.15e+07, 1.48e+07, 1.19e+05	exact bound	heat's second law	c05
+A2	E over that	2.08e+11; 8.26e+09	computed	A1, L1	c05
+A3	bits that luck sets: 70 kg in a year; our whole sky in all its time	161; 399	computed bound; 1e120 READ quant-ph/0110141, p. 1	a try each step	c11
+A4	a wrong join has to cost, eV, for none wrong among all atoms at 37 C	1.71	computed	heat	c12
+A5	half built it may wait with water's bonds only under, K (26 s; 10 h)	48.2; 44.9	estimate	0.40 eV, 1e13 tries a second (record)	c13
+A6	or at 37 C with joins over, eV	2.57; 2.76	estimate	the same	c13
+T1	a taker that answers at once: atoms; over the body's	6.18e+27; 0.921	estimate	4.05 bits an atom, warm water (recalled)	c14
+T2	a taker in turns at a cell's pace: weight x time, kg s; kg for 26 s; for 10 h	1.2e+06; 4.62e+04; 33.4	estimate	86 bits a second and 2.5 million units of weight (recalled)	c14
+T3	floor: kg for one second, each atom a step in 1e-13 s	1.03e-11	estimate	the same	c14
+T4	smallest copier in print, bits; smallest cell known; a human's list	90; 1.06e+06; 6.2e+09	READ 2602.23268, p. 5; recalled; recalled	two bits a letter	c11
+T5	letters that luck joins rightly: one star's planets; a galaxy; our whole visible sky. Wanted: 40 to 100	21; 27; 32	READ 1911.08092, p. 4	its own rates	-
+T6	years from there to a cell's bits, at one bit for each 20 minutes	40.4	estimate, a least	choosing one of two	c18
+S1	a witness picks among what is there, with the chances the law has given, and adds nothing	0	exact	quantum law	c17
+L14	n's gravity over ours from which a bit comes with under one bond, by n's own measure	7.64e+17; 1.21e+15	computed	E reads 1/sqrt(h) as much there (786)	c06
+T7	a loose stock's own disorder, bits: its chance to fit is 2 to minus 2.5e28, by the count of bodies, and not by this (CHECK-TRIGGER-1006.md)	2.72e+28	estimate	4.05 bits an atom (recalled)	c14
+ROW R5	see TRIGGER-1006.md, What it does for the rows	155 (3) no longer used	general part stands by itself (mathematics); the README's case on two named premises, BLANK and TAKER (CHECK-TRIGGER-1006.md)	named there	-
+ROW E2xs	see TRIGGER-1006.md, What it does for the rows	155 (3) no longer used	no trigger, no builder in its newest words	named there	-
+ROW E3	see TRIGGER-1006.md, What it does for the rows	155 (3) no longer used	no trigger; 'would take up' says no builder	named there	-
+ROW RECON	see TRIGGER-1006.md, What it does for the rows	155 (3) no longer used	register's words lean on a builder ('is reconstructed'); the proposed ones don't	named there	-
+ROW R4	see TRIGGER-1006.md, What it does for the rows	155 (3) no longer used	no trigger: bits between two stories	named there	-
+ROW ARRIVALs	see TRIGGER-1006.md, What it does for the rows	155 (3) no longer used	speaks of our end and only points to R5 (CHECK-TRIGGER-1006.md)	named there	-
+ROW R1, R2	see TRIGGER-1006.md, What it does for the rows	155 (3) no longer used	R1 a name; R2 asks for TAKER (CHECK-TRIGGER-1006.md)	named there	-

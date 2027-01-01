@@ -1,0 +1,46 @@
+claim	value (0.667 nm; 10.607 um)	how sure	from	check	whose
+One line is h/e for any closed skin round a hole, a pole inside or not	4.136e-15 Wb	exact	quantum law and the least charge	c01	old (Dirac), for threads too
+Lines for b = 1 on a ball of c: sqrt(6 al) c^2/(l lP) = (8/3pi) sqrt(6 al) E/E_Planck, with no l in it	1.402e9; 5.383e7	exact	Einstein's law in the bulk for the push and the weight	c01	new form
+That is 4 sqrt 6/(3 pi) = 1.0396 times the most lines of a hole of that weight in four directions	1.04	exact	the same	c01	new
+Far off the lines pull this many times as hard as the weight, P 0.29 to 1.39	0.13 to 3.2	computed	the same	c06	new
+Lines a side with light's strength as it is there	19 million to 2.4 billion	computed	994's P; one loop	c07	the same as CHECK-MIDHOLD-994's estimate
+The lines through a closed skin never change, whatever goes on inside	0	exact, Lean	Faraday's law; no pole goes through	c02	old (463, FIELD-PROOF P4), now for any opening
+A lone hole that opens where there were no lines has net none	0	exact, Lean	the same	Lean lone_hole_has_none	new as said
+Two holes between the same two planes may have N and -N with no pole anywhere; each sky counts nought	N; -N	exact, Lean	one sheet through each hole	Lean two_holes	675 and print, for the one hole's planes
+Odds of such a pair being torn out by a field as strong as at the hole	e^-3e36; e^-2e39	estimate	the law for pairs of points	c06	675 had 1e38 for a body
+Such a pair must stand this far apart not to meet within a write	1.7e-7; 6e-6 m	estimate	Newton's pull with the lines'; inside l the bulk's is stronger	c06	new
+Lines of two planes are alike just when none ends between them	-	exact, Lean	lines have no loose ends	Lean alike_iff_none_between	new
+Lines that only run through, net none, hold the hole: (224 pi/45) b0^2 against (8 pi/5) P^2, so P = 1.764 b0	-	exact to first order	L237's rule; the shape r^2 + 1 of the field	c03	new
+The hole draws in twice the lines that head for it	2	exact	the same	c03	old (697), now in five directions
+As many lines as run through must do so to hold (b0 0.16 to 0.71)	1.4e8 to 6.1e8; 5.3e6 to 2.3e7	computed	c03's rule at P 0.29 and at b = 1.41 on the face	c13	new
+Let go, such lines fade by e in	3.2 beats	computed; READ 0.31749 a beat	light's waves on the face	c05	-
+A field without a source is nowhere stronger than on its rim; its coil has to sit within (b0 0.16)	2e-14; 4e-12 m	exact; computed	no current at the hole; the field weighs under E	c04	new
+Lines on our plane alone keep the one hole in both planes if these lie within (P 0.35, 0.5, 0.7, 1.0, 1.35)	0.15, 0.21, 0.28, 0.35, 0.41 c	computed	994's sheets, own code	c12	new
+The sheets' holds of 994, by own code	within 0.05 s c	computed	-	c09	second hand for 994's table
+Light's strength where b = 1	1/90.2; 1/95.4	computed, one loop	all known kinds; hypercharge	c07	new
+Scale of the field there	683; 5.34 TeV	computed	the same	c07	994's "5 to 600 TeV"
+Lines weigh this much of what far light's law says	0.658; 0.696	computed	the same	c07	CHECK-MIDHOLD-994 has 0.65; 0.69 by an estimate
+Lines' weight goes as b to the power	1.99397; 1.99430	computed	the same	c07	new
+The plane ripples from b	1.4185; 1.4183	computed	the same	c07	new
+The hold moves by at most; the least lines by	0.019 s c; 0.002 c^2	computed	the same	c09	new
+The W's grow between	1.09e20 and 2.65e20 T	computed; READ	known weights	c08	old
+That zone ends at, from the hole	5,450; 43 c	computed	b falls as the square	c08	784 had 4,900; 38
+Further kinds of whole charge, spin half, until lines grow at 0.8 of plain's pace	340; 360	computed	one loop	c10	new
+One unknown kind of spin half takes off at most	0.019; 0.008	computed	one loop; over the Z's weight	c10	new
+A charged carrier of a force with hypercharge has to weigh more than	683; 5.34 TeV	deduced	its lowest wave grows else	c17	new; searches 5.2 TeV, READ
+A field without charge counts if its weight times its scale is under	1.2e12; 7.8e7 GeV^2	computed	least energy at given lines	c10	new; the scale is CHECK-MIDHOLD-994's 1,100; 8.9 TeV
+Light with its electric side along the lines weighs	110; 0.8 TeV	estimate	lanes without weight	c17	recalled law
+Tearing of a pair, ends in our own sheet: pi^2 K (I^2/b - 1)	K 7.17; 7.59, I 1.24 to 1.59	estimate	the law for points and the pole's weight, both with K	c11	new form
+A write asks for	84; 81	estimate	tries at the edge	c11	record 69 to 88
+Lightest one-step pole that lets lines last a write at b 0.6, 1, 1.41	24,800, 32,100, 38,200; 200, 260, 309 TeV	estimate	the same	c11	new with light's strength there
+A line's end in our own sheet weighs (old law thin, old law thick, plain light that folds)	26,900, 31,700, 34,500; 223, 263, 285 TeV	estimate	half a plane's push; K	c11	778 had 51,700; 410 with a whole push and far light's strength
+Such lines last a write to b	0.80, 1.06, 1.11; 0.85, 1.12, 1.15	estimate	the same	c11	in place of 1.4
+Most lines then, planes 0.5; 1.2; 1.6; 2.0 c apart, b under 1.20 at the edge	P 1.18; 1.05; 0.92; 0.67	estimate	the same	c16	new
+A hole's own field only takes lines (deduced; the Lean has the count)	n to n - 1	exact, Lean	opposite poles fall in	c13	679, sharpened
+A bundle cut on one side alone leaves at most	P = b0/2	exact	c03's twofold draw	c13	the reason for 679's "comes out right by itself"
+The README's light as it closes in: b	1.4e4; 3.4e5	computed	E in a ball of c	c14	new
+One sort of pole left on the hole by chance	3e5 to 1e6	estimate	heat's own flicker; the sheet may not last	c14	new
+That would be enough, on our side, for a README under	7e20 to 1e22; 2e24 to 2e25 bits	estimate	the same	c14	new
+The last pole of the fewest lines has to climb	2.6e8; 4.2e5 TeV	computed	the lines' push at the edge	c15	new; 697 had 210 TeV for 25,000
+Without ends a hole's lines keep for good (P 0.5)	9e-9; 1.4e-11 E	estimate	plane that folds over b = 1.42	c16	new
+That there are poles	two worlds	not derivable	one world with none, one with a pole of 285 TeV; both agree on all that is measured	-	971's word kept

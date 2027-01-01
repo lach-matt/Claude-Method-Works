@@ -54,6 +54,7 @@ weighs some 1e-3 or 4e-5 E, far more than the tube. Where does it go?
 - **676's law for the mixture, if it counts all kinds as one** (assumed; then exact to first order). The first part is
   slowed as before. The second isn't: it lies across the lines in kind, so they don't feel it.
 - *Count:* the same lines make 0.88 of the field, so it takes **1.14 times as many:** 1.6 to 2.3e9, or 6.2 to 8.7e7.
+  *[1005: 1.23; 1.20 with light's strength as it is there.]*
 - *The hand-over:* 0.23 isn't held and runs off at the way in, and 0.23 of the rest can't get out. **So 0.59 at most
   gets over at one go.** A gentle start doesn't help. The two kinds are too nearly alike where the change comes: it
   would take a ramp of 4e13 or 9 m (estimate), and the street is 2e-8 or 3e-4 m long.

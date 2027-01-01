@@ -8,21 +8,23 @@ how dense they are at the edge, *hold* the force back for a unit of shift, in s 
 law*: 676's fading, dropped at 971. *Plain light*: lines weigh b²/2 of the push, with no fading.
 
 **The answer.** *With plain light the hold stands, and is stronger than we had it* (computed). Planes 0.5 to 2 c apart
-hold the hole midway from 0.29 to 0.50 c² of lines on, where the old law asked for 0.32 to 0.59, and up to 1.0 to 1.4 c².
-That is **16 million to 2.0 billion magnetic charges** on each side, by known law there 19 million to
-2.4 billion. Of all ways of fading tried, plain light holds
-best (computed); for near planes the least count is the same by every law, their distance over √2 (exact). *If nobody
-makes a magnetic charge, nothing known holds it:* both planes push it, through one after 2e5
-to 6e5; 5e6 to 2e7 beats, then off both. The write
-takes ten million million times as long. Only the last 44 to 49 beats need no hold.
+hold the hole midway from 0.29 to 0.50 c² of lines on, where the old law asked for 0.32 to 0.59, and up to 1.0 to 1.4
+c². That is **16 million to 2.0 billion magnetic charges** on each side, by known law there 19 million to 2.4 billion
+(computed, 1005). The hold itself asks for no charge, only for lines that thread. Of all ways of fading tried, plain
+light holds best (computed); for near planes the least count is the same by every law, their distance over √2 (exact).
+*If nobody makes a magnetic charge, nothing known holds it:* both planes push it, through one after 2e5 to 6e5; 5e6 to
+2e7 beats, then off both. The write takes ten million million times as long. Only the last 44 to 49 beats need no hold.
 ## What goes against it, strongest first
 1. **Nobody has made or seen a magnetic charge** (POLES), and here it takes millions. No other hold was found (2).
-2. **Nobody has measured light in such fields,** 6e27; 4e23 T at b = 1. Measured: no fading up
-   to 0.1 TeV (READ, 1703.08450), where 1,100; 8.9 are wanted. That its lines go by the square there is a premise,
-   PLAIN. The earlier it fades, the more lines it takes, without end (table in 1). A law of light there would lift it.
+2. **Nobody has measured light in such fields,** 6e27; 4e23 T at b = 1. Measured: no fading up to 0.1 TeV (READ,
+   1703.08450), where 1,100; 8.9 are wanted. That its lines go by the square there follows from the known kinds of
+   matter, if nothing without charge, our plane's own inside included, is tied to light's strength (`CHARGES-1005.md`,
+   4); it was a premise here, PLAIN. The earlier it fades, the more lines it takes, without end (table in 1). A law of
+   light there would lift it.
 3. **Something has to keep the planes 0.5 to 2 c apart** (APART). 769's field would; the record has no such field.
-4. **How long lines last before they tear is the old law's number,** and hasn't been worked for plain light. With poles
-   as points what stands in the way is 1.4, 1.2, 0.96 times as high at b = 0.6, 1, 1.4 (estimate).
+4. **How long lines last before they tear is the old law's number,** and hasn't been worked for plain light (1005: a
+   write to b = 0.8 to 1.15, for lines that end in our own sheet). With poles as points what stands in the way is 1.4,
+   1.2, 0.96 times as high at b = 0.6, 1, 1.4 (estimate).
 5. **At a true stroke the tube opens for good,** as before, against 390; with plain light it can't even shut (1).
 6. *Sideways nothing holds it,* by any law (exact).
 ## 1. Every kind of fading at once
