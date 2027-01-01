@@ -65,9 +65,10 @@ every n no row shows. Five of the ten bounds move, and two conditions are missin
 | light, and a plane | on a plane | atoms | deduced |
 | R3's window | – | the same *list of levels* only, not the same body | no condition for a body |
 
-- **Needed:** all but the last. **Enough for the same geometry:** light's strength and every ratio of weights as ours,
-  the same kinds of grains, and the sky cold, lasting, stocked and weak in gravity. Then the shape is ours exactly, in
-  n's own atom lengths (deduced: quantum law has no other number in it). With other amounts it is ours as nearly as
+- **Needed:** all but the last. **Enough for the same geometry to the last digit** *(the same string asks for no equal
+  value, only for walls, and for all of them together, 1010)*: light's strength and every ratio of weights as ours, the
+  same kinds of grains, and the sky cold, lasting, stocked and weak in gravity. Then the shape is ours exactly, in n's
+  own atom lengths (deduced: quantum law has no other number in it). With other amounts it is ours as nearly as
   electrons are slow and light (c13). *To build it one thing more is asked:* that the README's light and what n has turn
   into its own body (TAKER, 1006: needed is exact; that any n has it isn't known).
 - **An n unlike us only by its place on the wave differs in gravity alone** (premise: its stuff is our fields in our

@@ -1,0 +1,27 @@
+id	claim	value	how sure	premises or source	check
+1	"both build string s, and alike" is a relation that goes both ways and hands on; a universe where s can't stand is in no family	-	exact	none	g01; Lean same_symm, same_trans, same_self
+2	nearly alike doesn't hand on; told by rooms it does	-	exact	none	g02; Lean near_is_no_class, rooms_are
+3	strict walls leave play: no smooth amount has to be equal	-	exact on its premises	the table of joins (998); shapes move smoothly with the amounts; whole numbers (charge for charge, three ways to go, kinds of grains) have to be equal	Lean walls_leave_play
+4	moves that keep the pure numbers stay within one family	-	exact	none	g06, g07; Lean moves_stay_in_class
+5	what two of a family, else by chance, have in common	the disorder of the family's name; for one string at most 1 bit; 0 once both build it	exact	drawn by chance but for the family	g03
+6	which geometry is open, both sides the same one: strings tied one to one, whatever the make	as many full pairs as the string has bits (both looks)	exact	both can build it; TIED	g04; Lean one_to_one, make_is_free
+7	one definite relation with open singles is no entanglement by itself; two that shut each other out on one side are a full pair, and force open singles	copies: 2.32 in common, 0 pairs; both relations: 1 state, 2.32 pairs (five geometries)	exact	rules of quanta; print: quant-ph/9908056, p. 1 (READ)	g05; Lean two_relations, one_relation_is_not_enough
+8	pure numbers that a shape can hang on	0 for slow electrons on heavy cores; +1 a kind for cores' weight; +1 light's speed; +2 gravity and warmth	exact	the law of electrons, cores, light	g06; print: gr-qc/9704009, p. 14 (READ)
+9	two cores and one electron, four unlike sets of amounts	1.98 atom lengths each time; 1.64 to 3.35 in their metre	computed (round shells only; the true least is 2.00)	slow electrons, heavy cores	g07
+10	how far the join moves with the cores' weight	3.1 in 100 for hydrogen, as the root of the weights' ratio; 1 in 100 at 0.44 to 1.8 of the electron's weight	computed	the record's Morse well; root law seen in two kinds of hydrogen (recalled data): 1.399 against 1.414	g08
+11	light's strength by itself, warmth to match	depths at iron within 1 in 100 from 0.85 to 1.13; sizes from 0.67 to 1.25; never off by over 2 in 100 up to iron at weaker light	estimate	(light x number) squared, half of it for sizes	g09
+12	going on the same: a speed within twice	2.8 in 100 of barrier over warmth at 100 a second; 1.7 at one a day; warmth 1.6 in 100 either way; cores' weight to 1.15	estimate	fever and heavy water recalled; print: 2302.13618, p. 3 (READ)	g10
+13	of the 26, nineteen don't touch a body's form (each by itself, what is seen at a body's energies held), seven count, two have walls on both sides by themselves	19; 7; 2 (down less up; dark energy)	deduced, my sorting	paper/constants26, table 1; the muon's mark 1.5e-12 of a depth (recalled input)	g11
+14	string's walls	light under 1.3; electron under 2.5; strong pull over 0.90 (0.99); neutron less proton 0.51 to 7.6 MeV; gravity: bonds 1e13 to 2e14, flesh 2e8 to 2e9	READ, record	ANYN-1001.md, 4; CHECK-ANYN-1001.md	-
+15	a law common to both holds of a README	0 bits	exact	the same for every README	Lean law_names_none
+16	a tie between two universes' own constants	280 bits as finely as the 26 are known; 6,000 to 12,000 as finely as the bulk can tell; 5e-25 of N	estimate	errors recalled; CELLS-872.md (READ)	g12
+17	room for ties	README's hole N; round a body 1.6e45 bits by weight, 1.3e70 by area	on ROOM; the last two recalled bounds	a ball of 0.875 m, 70 kg	g17
+18	the bulk's free wave at its least motion, two halves with a gap	1.29e-3 nats in common a volume of gap cubed, a kind (record 1.31e-3); full pairs 5.6e-4 at the most; 1.31 times as many in the even bend	computed	waves that pull on nothing; five kinds of gravity's	g13, g21
+19	n at half our gravity: ties in a body's room; room that holds N	1.6e25, 3.9e12; 112 m3, 4.5e14 m3	computed	18; l = 0.667 nm, 10.607 um	g15
+20	N ties in a body's own room ask for n within	2.4e-11 m; gravity 7 in 100, 4e-6 under ours	computed	18	g15
+21	two balls of the README's hole's size	1e-46; 2e-63 bits	computed	1511.07462, eq. 1.1 (READ)	g15
+22	two thin places on the wave, long waves	0.47, 0.88, 1.39 nats in common at 20, 63, 210 l; pairs 0.014 nats at the most, 8e-5 half as thick	computed	even bend, an example; a plain closed room gives 0.97 of it; print: 0811.1288 (READ, abstract)	g14, g21
+23	the wave's tie is place to place, as sharp as the gap	half within 0.77 of the gap: 0.2 nm; 3.4 um	exact for free waves	no bend	g16
+24	ties needed = told + glow - room, as full pairs; copies of a list do nothing in a hole that stirs	room 40, glow 56: pairs 0, 40, 48, 56 tell 0, 24, 32, 39 of 40; copies 40, 56 tell 0	exact bound on ROOM; computed	a hole that stirs; the glow fully stirred	g18; Lean ties_needed, own_size, roomy
+25	the 1.4 N for the shorter string	2.0e28 (8.2e27 to 1.4e28 by its least); 0.9e28 in the long code's hole; 3.5e28 by the long code; 0 in a hole with room for both	exact on 24	1.41 glow for 1 (READ, CHECK-EDGE-850.md); 1.4e28, 5.8e27, 1.0e28 (READ, CODE-939.md)	g19; Lean shorter_string
+26	what has to come by the README's light	1.4e28 bits once; 7e27 two-way quanta at the least, however many ties	exact on the count	N of 939	g20
