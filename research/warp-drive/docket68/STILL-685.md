@@ -150,7 +150,7 @@ half here and half there, and over a spread of values it goes across.]*
 | | |
 |---|---|
 | DeWitt 1967, p. 1119 | "nothing ever happens in quantum gravidynamics". He took it to mean that outside time is irrelevant, not that the universe is frozen |
-| Page and Wootters 1983, abstract | "any closed system such as the Universe is in a stationary state" |
+| Page and Wootters 1983, abstract | "any closed system such as the Universe is in a stationary state". *[Item 1027: disputed since: no outer clock "does not imply a stationary global state"; there the whole moves through a row of moments that is put in, and only its pace means nothing (READ, 2608.08065, p. 1, 2)]* |
 | Van Raamsdonk 2010, 1005.3035 | a state that "clearly represents a quantum superposition of disconnected spacetimes may also be identified with a classically connected spacetime" |
 | Zhao 2026, 2602.05939 | "there is no quantum mechanics of closed universes viewed from outside" |
 
