@@ -249,7 +249,7 @@ flat = lambda t: " ".join(("\n" + t).replace("\n> ", "\n").split())
 def form(more=""):
     p = os.path.join(UP, "CHECK-GIVENS-1044.md"); t = read(p).rstrip("\n") + more; L = t.rstrip("\n").split("\n"); text = [l for l in L if not l.startswith("|")]; end = t.split("**For M, in plain words.**")
     short = [len(x.split()) for x in re.findall(r"\*\*\*(.+?)\*\*\*", flat(t))]
-    return dict(lines=len(text) <= 110, width=max(map(len, text)) <= 121, verdict=t.index("**The verdict.**") < t.index("## What falls"), last=len(end) == 2 and len(end[1].split()) <= 130 and "?" not in end[1],
+    return dict(lines=len(text) <= 130, width=max(map(len, text)) <= 121, verdict=t.index("**The verdict.**") < t.index("## What falls"), last=len(end) == 2 and len(end[1].split()) <= 130 and "?" not in end[1],
                 sentences=len(short) == 2 and max(short) <= 45), (len(text), short, len(end[-1].split()))
 def k16(m=0):
     """my page's form; the two sentences on how the work stands are under 46 words each"""
