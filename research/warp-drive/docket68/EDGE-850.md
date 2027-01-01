@@ -5,8 +5,9 @@ opened. 746, 441, 459 hold; no row is changed. Pairs: smallest; largest ℓ. *Cl
 apart, chosen or read. *Closed here:* coupled sides. *Closed here:* states of light that keep a face quiet. **Words.**
 *c*: the hole's radius; it weighs *E*, the README's energy. *Clock*: c over light's speed, 2.8e-26; 7e-25 s. *N*: the
 README's bits; *x*: the part still in. *Lines*: our magnetic lines, in here and out there, 1 to 1.9e9; 3.8 to 7.6e7.
-*Lane*: one kind of charge on one line, outward (ten; six kinds a line). *Edge*: the hole's surface at position n.
-*Pull*: how steep it is. *Strays*: whatever comes toward it from outside.
+*Lane*: one kind of charge on one line, outward (ten; six kinds a line); *[1023: half of what runs on it is of the
+opposite sign.]* *Edge*: the hole's surface at position n. *Pull*: how steep it is. *Strays*: whatever comes toward it
+from outside.
 
 **The answer.** *As a hold by known law: no.* What shuts a white edge happens outside it, and that law never asks what
 is in it (exact). *Half of M's sentence is exact all the same:* while the README leaves, the edge shrinks with it, a

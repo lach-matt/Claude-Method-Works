@@ -39,7 +39,7 @@ them stay. *1008's pair is the price. For the rows both mouths lie in our sky, a
 | | 0.667 nm, 1.4e28 bits | 2.5e28 bits | 10.607 µm, 1.4e28 bits | 2.5e28 bits |
 |---|---|---|---|---|
 | r; E | 7.0e-18 m; 1.05e19 J | 8.5e-18 m; 1.54e19 J | 1.76e-16 m; 4.2e17 J | 2.13e-16 m; 6.1e17 J |
-| the write, by free waves | 91 s | 198 s | 2,300 s | 4,990 s |
+| the write, by free waves *[1023, 1024: with lines on, this slow a write would glow away 4,600 to 6,800; 590 to 850 E; as charge along them it takes 10 to 14 ms; 2 to 2.8 s and a third of E]* | 91 s | 198 s | 2,300 s | 4,990 s |
 | **one plane, least lines** (the hole's own warmth alone; with our plane's thickness) | 43,000; 62,000 | 52,000; 76,000 | 8,600; 12,400 | 10,500; 15,100 |
 | the field they make at the edge | 2.9e23 to 4.2e23 T | 2.4e23 to 3.5e23 T | 9.1e19 to 1.3e20 T | 7.5e19 to 1.1e20 T |
 | what these lines weigh | 3e-17 E | 2e-17 E | 1e-18 E | 9e-19 E |

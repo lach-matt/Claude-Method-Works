@@ -101,7 +101,9 @@ hill, the other none, and 35 ways of that one are more light than charge.]*
 plain glow. So light can pour in at that power, at 13 to 25 times the hole's heat.
 
 - **It takes 2 to 14 minutes with all the light.** It is safer to use only the half whose electric field runs across the
-  lines, because in so strong a field the other half can break into electrons. That gives 3 to 17 minutes.
+  lines, because in so strong a field the other half can break into electrons. That gives 3 to 17 minutes. *[1023: it
+  goes in as one wave with the charge. At 25,000 lines 3 in 100 of it breaks so, with the millions of lines of a hole
+  midway 5 in 1e5 at the most. By 1024 the README doesn't go in as light.]*
 - **It costs more:** 6 to 15 times the README's own energy goes in, and as much comes out again.
 - 684's 4 to 40 seconds needed electrons coming in. That is matter, so the figure can't stand.
 

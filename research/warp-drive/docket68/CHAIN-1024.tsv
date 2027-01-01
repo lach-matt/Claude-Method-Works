@@ -1,0 +1,64 @@
+claim	value (0.667 nm; 10.607 um)	how sure	from	check	second direction
+README's hole, 1.4e28 bits: radius; weight	7.00e-18; 1.76e-16 m; 1.05e19; 4.16e17 J	computed	room and weight in five directions	a01	the record's 8.5e-18; 2.1e-16 m at 2.5e28
+the same, 2.5e28 bits	8.49e-18; 2.13e-16 m; 1.54e19; 6.13e17 J	computed	the same	a01	INSTANT-830, WRITE-877
+lines a side, the one hole midway, fewest to most, 1.4e28 bits	3.4e8 to 1.6e9; 1.3e7 to 6.3e7	computed	0.1776 P lines for each Planck energy, P 0.29 to 1.39, and 1.23; 1.20 more	a01	CHARGES-1005
+lines a side, the one hole, 2.5e28 bits	5.0e8 to 2.4e9; 1.9e7 to 9.3e7	computed	the same	a01	CHARGES-1005, CHECK-CHARGES-1005
+lines through the rows' own hole, on our plane alone	43,000 to 2.3e9 and 52,000 to 3.5e9; 8,600 to 9.1e7 and 10,500 to 1.3e8	computed	the least that hold it, and the most our plane bears	a01	READ EMLINES-1020, section 1; none at all may do under 5.7 nm
+what their number can tell	32; 27 bits at the most	exact count	the most lines	a01	WRITE-877, section 1
+one lane's limit: disorder squared over energy, a beat	pi/3, charge and wave alike	exact; computed	own sums over the states	a02	READ quant-ph/0001007, p. 2 and abstract: 'statistics independent'
+lanes, hole on our plane alone: energy with the stream; beats; bits out for each in	E/3; 8.32 N/K; 1	exact on the lanes' law	power in = power out	a03	a05's floor over 300 mixtures
+lanes, both planes	0.471 E; 5.88 N/K; 1.41	exact on the lanes' law	the same	a03	CHECK-EDGE-850, 0.47 E and root 72
+time to bring in 1.4e28 bits	1.5e-7 to 7.1e-7; 1.5e-4 to 7.3e-4 s	computed	a03, 8; 5 kinds a line	a04	goes as N^(2/3)
+time to bring in 2.5e28 bits	2.2e-7 to 1.0e-6; 2.3e-4 to 1.1e-3 s	computed	the same	a04	CHECK-EDGE-850: 0.22 us; 0.23 ms
+the same on the rows' own hole	1.5e-7 to 1.4e-2; 1.5e-4 to 2.8 s	computed	the most lines to the fewest	a04	check_chain.py k09
+charges that carry N bits	0.29 a bit, 4.1e27 to 7.3e27, half of each sign	exact on the lanes' law	a lane holds a charge and its opposite alike	check_chain.py k11	item 1023
+field at which the lightest charges lose their rest weight	2.65e20 T; at the largest l 25,000 to 37,000 lines	computed	the Higgs's weight squared over e	check_chain.py k10	READ 2004.06084; SECONDBODY-1013: 37,000
+the file of charges on one line	65 to 313 m; 68 to 324 km	computed	light's pace times the time	a04	-
+bits out >= bits in, whatever brings them	-	exact on GLOW	on each way bits in less the glow's are at most the energy left over / T	a05; Lean any_carrier	300 states each of a charge and of a wave
+least stream, by lanes or free waves	E/3	exact for lanes; computed for the known free kinds (a19)	bits out take at least E/(2T) each	a05	a03, a06
+free waves of every known kind, no lines on the hole	0.287 N beats; 0.50 E	computed	106.75 kinds and the bulk's 1.9; the hole takes light in as a ball of twice its radius	a06	row WRITEs; (2/3) d/(d+1), d = 3
+the same with the waves run through the hill	0.252 N beats; 0.40 E	computed	spins 0, 1/2, 1 on our plane, five directions	a19	READ hep-ph/0309054, p. 20, table 5 (0.87, 0.69) and 1301.4995, p. 6 (1.6391, 1.5003): both come out
+light alone in, every kind out, no lines	0.78 N beats; 1.36 E	computed	the same	a06	warmth goes as the fourth root
+light alone in and out	8.0 N beats	computed	the same	a06	-
+free waves of every kind with the lines on	the rows' hole 5 to 80; 3 to 31 E; the one hole 53 to 87; 21 to 34 E; in 6e-8 to 2e-3 N beats	computed	the lanes' glow, 8; 5 kinds, on one plane; on both	a06	by hand: the lanes carry 4e8 times the free glow, fourth root 145, half of it in E: 73
+light alone with the lines on	the rows' hole 13 to 216; 8 to 84 E; the one hole 143 to 234; 57 to 92 E	computed	the same	a06	-
+a still field in empty space has no closed line	-	exact	its potential falls all along a line	a07	12 lines of 5 poles followed
+all patterns of lines within r, weight E	5.1e-8 N = 1.3e21 bits (5.9e-8 of 1.4e28); within 45 nm; 1.1 um all of N	cross term nought: exact; number: computed	Maxwell's law is linear; light in a ball	a08	INSTANT-830, section 1: 5e-8
+which line is which	at most 7.1e10 bits, 3e-18 N	exact count	log of L!	a09	-
+a layer of a braid	one bit a line	exact	(2^(m+1) + (-1)^m)/3 ways for m lines	a09	counted for 4, 10, 30
+layers for N bits, 1.4e28; 2.5e28	9e18; 2e20 and 1e19; 3e20	computed	N over the most lines	a09	-
+a drawn crossing tells at most	4.58 bits	exact, on Tutte's count (recalled)	24^n drawings with n crossings	a09	first three counts 2, 9, 54
+a braid's bit against a lane's least	507 times the energy, 23 times as slow	estimate	bending the field of two next lines; light's strength 1/90	a09	-
+small magnets: for no slip in N links	65.4 warmths, 1.7 eV a link at 37 C	computed	ln N	a10	WRITE-877, 0.3
+loose small magnets all stand one way within	6.1e-6; 1.2e-6 m of the hole	computed	field falls as distance squared	a10	-
+atoms are needles, by print's range of fields 2.35e5 to 1e12 T, between	7.5e-10 and 1.6e-6; 1.5e-10 and 3.1e-7 m	computed	the same; READ astro-ph/0009333, p. 2 and abstract	a10	-
+two electrons' magnets 0.15 nm apart	3.2e-5 eV; a bond 3.6, warmth 0.027	computed	dipoles	a10	CHAINS-826, part 4
+grains that fold by their own pull at 37 C	28 nm and up; N of them 2e9 kg	estimate	magnetite's magnetism (recalled)	a10	-
+gravity and lines in balance solve both laws for every harmonic H	four and five directions	exact	fields put into Einstein's and Maxwell's laws at a spot, any value, slope, bend	a11	READ 2009.05358, pp. 1, 2: 'mutual electric repulsion exactly balances their gravitational attraction'
+a pole of one step at its least weight	5.853 Planck energies, 1.14e10 J; ruler 5.853 Planck lengths	exact form	1/(2 root alpha)	a11	CHARGES-1005 c01: the most lines in four directions
+such poles for E; bits by places within a metre	1.3e9; 5.4e7; 2e-17; 7e-19 N	computed	339 bits a place	a12	-
+N bits by counts of one or two	3e19; 7e20 E	computed	1.5 poles a bit	a12	-
+two README holes beyond l neither draw nor push at	P = 0.78; 0.80	computed	lines against weight in four directions	a12	CHECK-CHARGES-1005, What stands
+straight chains of three in five directions, signs +, -, +, numbers -3 to 3	48 of 49 have a still shape, 28 more than one	computed; a needed condition, loops in time not tested	READ hep-th/0701216, eq. 142, p. 53 of the pdf	a13	same shape from k and k + c q (Lean); three times the lines, nine times as large; on a straight line only: bent shapes of the same list stand too
+(-3, -3, 0) stands as	8.835, 1.748 (first in the middle) and 21.211, 1.606 (second in the middle)	computed	the same	a13	-
+every connected shape of cubes, each cut in eight, is one closed chain	five kinds of link, at most 2.32 bits each	exact (rings joined side by side along a tree)	own construction	a14	12 shapes of 9 cubes told and folded back; left for right gives the mirror image
+words with one best shape, 4 to 11 beads	4, 0, 7, 10, 7, 6, 6, 62; the last on 14 shapes	exact count	own enumeration	a15	READ cond-mat/0201009, table 2, p. 11: the same
+the same share at 19 to 25 beads	2.27 to 2.57 in 100	READ	cond-mat/0201009, p. 10	-	-
+joins are the list, the pole one bit	2^11 lists, two poles each, for 12 poles	exact	Lean joins_are_the_list, one_pole_sets_all	a16	WRITE-877
+bill x beats for charge on the lines	1.4e19; 6.0e20 E beats	exact on the law of 836	16 N ln 2/K	a17	INSTANT-830: 1.3e19; 5.7e20
+all N in one stroke on the lines: room	2e39; 2e40 bits, 2e7; 9e7 E	computed	lanes go as room^(2/3)	a18	against N^(4/3) = 7e37
+nine waves a line, in; with one plain field one combination of them meets it	-	READ	2004.06084, pp. 7, 8: 'we then have 9Q fields'; 'one overall boson mode that interacts with the gauge field'	-	-
+lines hold a shape open against gravity	-	READ	1305.0957, p. 47: 'a new possibility for supporting a stellar remnant: topology and magnetic fluxes'; p. 27: 2(N-1) free	-	-
+such lists hold fewer bits than the hole	-	READ	0906.0011, abstract	-	-
+a star's field: a wild start ends as a twisted ring	-	READ	astro-ph/0502043, pp. 2, 3, 5	-	-
+linked lines have a least energy	-	READ	2601.05720, abstract	-	-
+knotted lines of light in empty space	-	READ	1302.0342, abstract	-	-
+linking of lines counts right light less left	-	READ	1802.10485, p. 2, eq. 4	-	-
+atoms join into chains along the lines	-	READ	astro-ph/0009333, p. 2; astro-ph/0607277, abstract	-	-
+over 6e12 T an atom's pull itself weakens	-	READ	1011.1762, abstract	-	-
+some shapes are the best of many chains	-	READ	cond-mat/9603016, abstract	-	-
+one best shape: proved for closed chains of every even length and open ones of lengths that four divides, in the two-bead model	-	READ	cs/0201018, abstract	-	-
+proteins that fold two ways	-	READ	2507.10839, abstract	-	-
+one hinged chain folds to any of a finite set of flat shapes of one area	-	READ	0712.2094, abstract	-	-
+patterns of small magnets pick who joins whom	-	READ	2112.02614, abstract	-	-
+one atom keeps one bit	-	READ	1607.03977, abstract	-	-

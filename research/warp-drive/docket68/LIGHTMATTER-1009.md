@@ -4,7 +4,8 @@
 `LIGHTMATTER-1009.tsv`. READ: opened by me, page or else abstract; *record*: this tree; *recalled*: from memory. No
 ruling is a ground. **Words.** *Grain*: quantum. *Opposite*: antimatter. *Kin* of light: the neutrinos and electrons
 that come off with it when matter meets its opposite. *N, E*: a README's bits, a body's 2.5e28; its energy. TAKER: as in
-`TRIGGER-1006.md`. Pairs: ℓ = 0.667 nm; 10.607 µm.
+`TRIGGER-1006.md`. Pairs: ℓ = 0.667 nm; 10.607 µm. *1024: the
+README isn't light; "the README's light" means here the light that its energy comes out as.*
 
 **The answer.** *Half of M's thought stands. The other half isn't shown, and the README's light as we have it speaks
 against it.* **Of it: no known law forbids it, where the energy is there.** Light that comes in where n has only its own
@@ -122,8 +123,9 @@ where n has neither matter nor light to spare nothing else could pay for one (ex
 | **TAKER** | *By n's matter:* as 1006 has it. *By pieces that grow by a list (1022):* the list left in matter, one stock for all that grows by it, and light that harms neither. *By the light itself (JUST SO):* worth two bodies, so for a hole of the README's own size weight × ℓ under 86 kg nm (2.5e28 bits a body) over (n's gravity in ours)^1.5; closing in from all round; right to 3e33 bits; with its kin; a body of the opposite kind left over | building | that TAKER is needed, if every README is to come out: exact; that n has to hold 95 in 100 of a body's matter at the largest ℓ, and none by count where the light is worth both bodies: computed; that the README's light is just so: nothing shows it, and four things speak against it |
 
 ## Words to change
-They stand in `WORDS-1009.tsv`: those for other pages are carried, those for the theorem and the maps wait.
-*Closed here:* how the README is read or sorted at n. *Least sure:* section 3; how near to one the best chance comes.
-*Not worked:* with lines on the hole (994) a lone grain might become a pair on them, within 0.4 pm of it.
+They stand in `WORDS-1009.tsv`: those for other pages are carried, those for the theorem and the maps wait. *Closed
+here:* how the README is read or sorted at n. *Least sure:* section 3; how near to one the best chance comes. *Worked at
+1023 (`POSITRON-1023.md`, 3):* on the hole's lines 4 to 93 grains in 100,000; 0.5 to 4 come off as pairs if the lines
+are many, 1 to 2; 3 to 5 in 100 if they are few, and none within 0.4 pm.
 
 **For M, in plain words.** See the last paragraph of `CHECK-LIGHTMATTER-1009.md`, which takes this one's place.

@@ -29,7 +29,8 @@ foretelling. If law foretold all it can, 0.5 to 1.4e28 would be left.
 2. **This body's own list can't be foretold.** Eight tenths of it are how its water lies at one instant, and that is
    another throw every 1e-12 s, even in the same body (706).
 3. **What the fields share by law is thin just where it is asked for,** and alike for every README. What falls into the
-   hole is the README's light, and that has with n only what it had before (exact on CUT, `SHAREDCOUNT-998.md`, T1).
+   hole is the README and what brings it, and that has with n only what it had before
+   (exact on CUT, `SHAREDCOUNT-998.md`, T1).
 4. **A foretelling made for this one README has to be told of it first** (exact, [L]). Then it is a copy, and no pair.
 5. **(b) leans on WORLD, STATE, QUANT and NPLANE,** and on BEND for which gap belongs to which gravity: that the bulk is
    near its least motion (half the pairs are gone in one warmer than 2e6; 120 K), that gravity is a quantum thing, that

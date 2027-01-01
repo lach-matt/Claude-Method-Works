@@ -90,6 +90,8 @@ come in pairs, for the small and the large mouth. *E* is the README's energy. A 
 - **In a strong form it is exact:** any pattern in angle and time runs out along the lines at light's speed, and nothing
   comes back (H4; in print 2013, READ). It needs charge that itself runs at light's speed.
 - *With real electrons* it breaks up far out, 5 to 45 times in 100, into an electron and its opposite. Those are matter.
+  *[1023: for 15,800 lines. Midway between two planes it is 4 in 1e7 to 5 in 1e5, on one plane with the fewest lines 1
+  to 9 in 100.]*
 - *With 8 billion lines at the small mouth* it would be nearly pure light, in 180,000 lanes, for half of E (estimate).
 
 ## 4. On strings: the wiggle

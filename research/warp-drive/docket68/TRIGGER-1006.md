@@ -5,7 +5,8 @@ code; 19 broken copies caught), `lemmas/Trigger1006.lean` (core, 9 theorems; 9 f
 memory. No ruling is a ground here, 155 (3) neither. **Words.** *N, E*: the README's bits, 2.5e28 for a body; its
 energy. *Join*: who is bonded to whom. *TAKER*, a premise: whatever README comes, its light and what n has turn into its
 own body, by matter there, *a taker*, or by the light itself (1009). *BLANK*, a premise: n by itself is the same for
-every README till it comes. Pairs: ℓ = 0.667 nm; 10.607 µm.
+every README till it comes. Pairs: ℓ = 0.667 nm; 10.607 µm. *1024: the
+README isn't light; "the README's light" means here the light that its energy comes out as.*
 
 **The answer.** *The arrival is needed and isn't enough.* **Needed** (exact, if n holds nothing of the README
 beforehand: BLANK): till then n is the same for every README, so nothing that tells this body from others can have
