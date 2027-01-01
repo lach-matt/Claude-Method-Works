@@ -1,5 +1,10 @@
 # Gravity in the bulk as one primordial wave, and its field equations in eight dimensions (item 753)
 
+*[Item 1047: its walls and its single constant are an example since 971 (the bulk has several constants, 1053). (1)
+keeps its form, with turning fields and their energy in their place; (2) holds by any clocks; (3) for what runs in the
+bulk only; (4) for any shape of this class; in (5) G is G₈ over the room, and «no small shaking grows» is shown for thin
+walls only. For the bulk of 999: `BULKLAW-1047.md`.]*
+
 *[Item 1033, which light is meant here. Its sums use: gravity's waves in the bulk (made by pushed masses and by the
 hole's edge; not seen; no light). Elsewhere the word means small weight, light's pace or a ray or a cone at light's
 pace. Gravity's own waves; what runs without rest mass thins out as light does. (`LIGHTKINDS-1033.md`)]*

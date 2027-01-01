@@ -1,5 +1,8 @@
 # What an own light speed changes for the README's way over, for the ten places, for the rows (items 807 to 812)
 
+*[Item 1047: its readings go on to a third place among themselves, but not together with `BEAT-814.md`: for one place of
+own length 0.71 this page reads 2 E, that one 1.41 E. 814 and 818 took the place of the square law used here.]*
+
 *[Item 1033, which light is meant here. Its sums use: another universe's own light, or the pace it has there (made by
 its own charges, if it has any); the README, or what its energy comes out as, taken for light (our choice, no find;
 each quantum has known makers, what would send them all isn't known); anything that moves as light does, of whatever

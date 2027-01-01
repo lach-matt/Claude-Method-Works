@@ -24,7 +24,7 @@ over ours. *Core*: an atom's nucleus. *Home*: x(n), us.
 | the lines hold it | O3s, MB; LOADED, HEAVY | fewest and most lines, the field | computed; **LOADED put in** |
 | the README goes in as charge | WRITEs, CHAIN-1024 | energy, time, charges | computed; **GATHER put in** |
 | it glows, turns, and stands behind a white face at n | I1, I3s, RL; TURN | bits out here, bits out there, moment by moment | counted; **TURN, PAIRS put in** |
-| n gets its energy | E2xs, E3 | E by our measure and by n's | exact on the law |
+| n gets its energy | E2xs, E3 | E by our clocks, by n's clocks far off in its sky (E/x), and beside the hole (E) | exact on the law |
 | n's matter turns into the thing | R5, RECON; TAKER | the run of part 1, by n's own amounts | **computed in small; TAKER put in for a body** |
 | it stands and behaves | `LAW-1031.md` | the nine conditions, and the measured pure numbers | computed |
 | back to us | R1, R2 | the rules of question 3, and the name | computed |
@@ -50,7 +50,7 @@ too short for a hole of the theorem. They stand for parts of a large one: joins 
 | | forecast | how sure |
 |---|---|---|
 | F1 | **c(n):** every reading is home's, to the last digit | exact |
-| F2 | **2.3 and 1.2:** lengths 1/7,000 and 2,000 times ours, energies and paces the other way; each angle, each name, each pure number is home's | exact |
+| F2 | **2.3 and 1.2:** lengths, each by the metre on the spot, 1/7,000 and 2,000 times ours, energies and paces the other way; each angle, each name, each pure number is home's | exact |
 | F3 | **2.1, 5.1, 7.1:** lengths 1.54, 0.35, 0.95 of ours; strength of joins 0.42, 3.6, 0.32 | 1 in 100 for light atoms |
 | F4 | their shapes are home's to 1 in 1,000 with light atoms; with iodine joins change by some parts in 1,000 to 1 in 100, and the more so the stronger light is | estimate |
 | F5 | shaking beside the strength of joins is 1.52 times home's at 5.1 and 1.87 times at 7.1; home's at 2.1 | 1 in 100 |

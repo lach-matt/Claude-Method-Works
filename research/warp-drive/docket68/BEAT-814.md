@@ -59,7 +59,7 @@ be another clock's, and our own sky, or 2017, won't let a universe like ours pay
 |---|---|---|---|---|
 | Planck length; light | **a; a** | a; 1 | 1; 1 | 0.71; 0.71 |
 | Planck time | **1** | a | 1 | 1; by its own clock 0.71 |
-| gravity: still, turning, waves, their sky | a⁵ | **a²** | 1 | ½ by its own clock |
+| gravity: still, turning, waves, their sky *(where n's plane is held; else they are several numbers, 1047)* | a⁵ | **a²** | 1 | ½ by its own clock |
 | Planck energy; mass | 1; 1/a² | 1/a; 1/a | 1; 1 | 1; 2 |
 | greatest power c⁵/G; the README's E | 1; 1 | 1/a²; 1/a | 1; 1 | 1; it counts as 1.41 |
 | ħ, bits, light's strength | 1 | 1 | 1 | 1 |

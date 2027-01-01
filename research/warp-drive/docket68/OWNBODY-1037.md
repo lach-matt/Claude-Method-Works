@@ -4,7 +4,8 @@ Second reader: `CHECK-LAW-1031.md`; its corrections are worked in.
 *[A helper's page, 2027-01-01.]* `lemmas/ownbody_1037.py` (own code, o01 to o22; 22 broken copies caught, 2 s);
 `lemmas/OwnBody1037.lean` (core, 10 theorems; 8 false copies refused; **[L]**); `OWNBODY-1037.tsv` (the 24, every check,
 sources, words). 441, 746, 908, 971, 982 hold; one arrangement a sum, held fixed for it. READ: opened by me; *record*:
-docket68. Pairs: ℓ = 0.667 nm, an example; 10.607 µm. **Words.** *x*: how many times heavier n's grains are than ours,
+docket68. Pairs: ℓ = 0.667 nm, an example; 10.607 µm. **Words.** *x* *(μ since 1047; x(u) in `SIGNS-998.md` is the pace
+of clocks)*: how many times heavier n's grains are than ours,
 all in step, by n's own metre (the bulk's, not the atoms'). *Folds*, *held*, *loose*, *laid later*: as in
 `CHECK-POSITIONS-X1.md`; *softly* or *stiffly* held: the hold's own wave is longer or shorter than the body. *Soft; firm
 flesh*: gives at 1e3; 1e4 Pa. The law of the CAN and the same windows by its own program: `LAW-1031.md`.

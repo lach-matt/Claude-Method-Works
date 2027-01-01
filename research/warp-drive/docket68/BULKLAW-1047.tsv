@@ -1,0 +1,32 @@
+name	equation	letters, with units	kind	where it came from	against, or condition
+A1	R_AB = k5 (T_AB - T G_AB/3) + (2/3) L5 G_AB	R_AB bend 1/m^2; T_AB J/m^4; k5 = 8 pi G5/c^4 m^2/J, the whole bulk's over the content of the narrow hidden ways; L5 the bulk's constant 1/m^2, sign not given by WORLD	law (put in)	LAW, WORLD; own, then WAVE-753 (1)	other hidden ways narrow beside the hole; bulk itself a premise
+A2	[K_ab] = -k5 (S_ab - S h_ab/3), S_ab = -sig h_ab + t_ab	K_ab half the slope of h_ab across, 1/m; sig the push J/m^3; t_ab matter on the place J/m^3; h_ab own shape	exact from A1	own b08; READ gr-qc/9910076 eq. 15	place without width (THIN)
+A3	D^b S_ab = -[T_as]; S^ab <K_ab> = [T_ss]	s length off the place, m	exact from A1	own b09, b10; second half READ hep-th/0105091 eq. 16 (signs turned)	-
+A4	light and matter on the place run on h_ab	c one number by the place's own metre and clock	ruling read by the board	BEAT-814, first reading	light that lags by all clocks stays on the table: EQNS-807
+A5/B6	sum over the hidden ways of W^2 x content < no end	W pace, 1 at our place; content m^(D-4)	premise (WORLD: still reaches far)	CLOUD-972; CLOSED-956	-
+B1	R_AB = k8 [g_IJ dPhi^I dPhi^J + V G_AB/3 + f(F_AC F_B^C - F^2 G_AB/12) + M_AB - M G_AB/6]	k8 m^5/J; stiffness g_IJ J/m^5 for bare-number Phi; V hill J/m^7; f F^2 J/m^7; M_AB J/m^7	law (put in)	own b04 (36 parts, four crooked fields, flat and growing sky)	V, g_IJ, f are free functions; fields that touch by gravity alone don't do crooked or thick crossings
+B2	box Phi^I + Gam^I_JK dPhi^J.dPhi^K = g^IJ d/dPhi^J [V + f F^2/4 + matter]	Gam made of g_IJ	exact from B1 where the four fields turn independently; two along one way leave one law over (Q2)	own b05, b20	-
+B3	D_A(f F^AB) = -j^B; D_[A F_BC] = 0	f light's strength by Phi; j^B its charge flow	premise LIGHT8	own b20	what holds light here isn't derived
+B4	U.DU = 0, with charge (q/mc) F.U; crowd M_AB = sum p_A p_B n	U motion, no unit; p momentum; n how many, carried along unchanged	exact from B1	753 (3); own b14	no knocks
+B5	(R_AB - R G_AB/2) N^B = k8 T_AB N^B on any one cut	N square to the cut	rule for the start	own b03, b18; Lean counts	8 of 36 (5 of 15)
+W1	D^A R_ABCD = D_C S_BD - D_D S_BC; D_[E R_AB]CD = 0	S_AB the whole right side of A1 or B1, 1/m^2	exact, no clock	own b02	-
+W3	box R_ABCD = D_A J_BCD - D_B J_ACD + Q_ABCD - Q_BACD; J_BCD = D_C S_BD - D_D S_BC	Q_ABCD = S_A^F R_FBCD + R^E_AB^F R_EFCD + R^E_AC^F R_EBFD + R^E_AD^F R_EBCF, 1/m^4	exact, no clock	second reader, k01: three uneven bulks of eight ways	closes only with the shape carried along, B2 to B4 and the fields' slopes (Q2)
+B7	no edge; outward no way runs on; inward W -> 0, and what comes in there is given, or nought	W pace	rule for the ends	959, 991	not a law of motion (Q2)
+W2	G^CD dd G_AB = -2 S_AB - 2 D_(A H_B) + 2 (first slopes)^2	H_B any functions of place and shape, 1/m: the clocks and marks used	exact	own b01; READ gr-qc/0512093 eq. 7 (empty case)	marks may have to be started afresh near a strong bend
+N1	R_abcd[h_n] = R_ABCD along it + g^ij (K_i,ac K_j,bd - K_i,ad K_j,bc)	i, j the ways off the place	exact	own b24	-
+N2	G_ab[h_n] = -L_n h + K_n t + k5^2 pi + Q(<K>) - <E> + <bulk there>; K_n = k5^2 sig_n/6, L_n = k5^2 sig_n^2/12 + <L5>/2	K_n m/J; L_n 1/m^2; E_ab bulk's bend without trace as it meets the place, 1/m^2	exact	own b09, b10; READ gr-qc/9910076 eq. 8, 17 to 20; hep-th/0105091 eq. 24	thin; unlike sides: K_n isn't yet the whole strength, <K> takes the surplus back (Q2)
+N3	K_n = k W_n^2/room; own constant L/W_n^2; product one number for all n	k the bulk's, room = sum W^2 content; L by shared marks	exact	own b07, b22; PLANCK-996	our four alike at each hidden place; one connected bulk; n's place kept at its distance, else it has two strengths and this is the one that turns light (Q2)
+N4	pull x [1 + (4/3) sum (psi_k/psi_0)^2 e^(-m_k r/W_n)]	psi_k, m_k waves and weights of 753 (4), (5); r by n's metre	record	CLOUD-972 c11, CHECK-CLOUD-972 8	4/3 for five; in eight more, very close up
+N5	E_ab: no trace, D^a E_ab fixed; five of ten left with like sides, and to first order with unlike ones; else six, five a side in all (Q2)	-	exact	own b18, b19; Lean counts; READ gr-qc/9910076 p. 3, 4	-
+i	nobody sees energy stream at a spot just if T_AB = -rho G_AB	rho J/m^(D-1)	exact	own b11; Lean nobody_sees_a_stream	doesn't see bend by itself (holes, waves of gravity)
+ii	a still bulk with four turning fields under a flat bare sky solves B1, B2	-	computed on an exact case	own b04, b05 with H = 0	no matter, no growth
+iii	div(A^4 grad(N/A)) = k A^3 N (weight + push along the sky)	N, A clock and ruler at a hidden place	exact	own b12; CHECK-FIELD-804 (b); CHECK-HISLAW-916 1	still, flat even sky; far end fades or is an edge; nothing turns round
+iv	div grad N = k N [(D-3) weight + pushes]/(D-2); fields alone: -2 k V N/(D-2)	-	exact	own b13; RESTLAW-921 b1	still
+H1	s'' = K_ab U^a U^b; step across a thin place -k5 (2 rho + 3 p)/3 x c^2	s m; ' by the hole's own clock	exact for a hole small beside every bend	own b14, b16; Lean bare_push_draws_not	clear of the place
+H2	s'' = -(8/pi)(c/l) s' - (c/l)^2 s + (32/15 pi) c^2 s^3/(l r^3) - lines	r hole's radius m; l reach of the depth m	first and third term computed here; second and last: record	own b15, b23; BEND-887, CHECK-BEND-887; MB	like sides; small s; slow
+num	push off our place c^2/l: 1.35e26; 8.47e21 m/s^2	by the hole's own clock; l = 0.667 nm, example; 10.607 um	computed	--numbers	even slope (BEND)
+num	whole fall 3.49e-18; 5.56e-14 s	by the hole's own clock	exact	--numbers; CLOSED-956 5	even slope
+num	one crossing takes 5 to 7 r/l of c: up to 27; 0.04 m/s	relative to the place crossed	estimate	own b15 (slow); the swallowed ball of radius 2 r (fast)	push like ours
+num	matter on our place over its push, in H1: 8e-72; 2e-63	-	computed from record	RESTLAW-921 2	-
+num	first quantum term (l5/r)^3: 2.8e-28; 3.0e-28	l5 5.59e-27; 1.40e-25 m; r 8.5e-18; 2.1e-16 m	estimate	--numbers	before any number in front
+READ	gr-qc/9910076; gr-qc/0512093; hep-th/0105091; hep-th/0604139	-	READ	opened at arxiv.org: pages 2 to 4; 2, 3; 1 to 4; 1, 2	hep-th/0604139: no barrier at lowest order in the push, for one way off

@@ -1,5 +1,9 @@
 # Three positions for each region of the bulk: the frame (item 1031)
 Second reader: `CHECK-POSITIONS-X1.md`; its corrections are worked in and marked X1.
+*[Item 1047: in `POSITIONS-1031.tsv` the column «hole for a body's README, own rulers» tells of two holes. In regions 3,
+4 and 6 it is the one that lies over us, too, read by clocks over there; in 2, 5, 7 and 8 one of n's own, read beside
+it. Don't lay the two side by side. For 1.2 and 1.3 one shared Planck beat is chosen, not found: no clock joins them to
+us.]*
 
 *[A helper's page, 2027-01-01.]* `lemmas/frame_1031.py` (own code, f01 to f21; 21 broken copies caught);
 `lemmas/Frame1031.lean` (core, 11 theorems; 6 false copies refused; **[L]**); `REGIONS-1031.tsv`; `POSITIONS-1031.tsv`,
