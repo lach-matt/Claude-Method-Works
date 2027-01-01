@@ -1,0 +1,47 @@
+/- Statement998: the theorem's own statement (item 998), clause by clause, each premise a hypothesis.
+   Lean 4, core only.  A README is a whole number (its string); bits are whole numbers.
+   Not in Lean, and told so in STATEMENT-998.md: every number, "round", "white", and the turn inside. -/
+namespace Statement998
+
+/-- What is at position n in the end tells README `s` by itself: no other README leaves n alike. -/
+def Tells {State : Type} (atN : Nat → State) (s : Nat) : Prop := ∀ s', atN s = atN s' → s = s'
+
+/-- `gather` GATHER.  `arrival` WORLD, LAW, ROOM.  `hold` LOADED, with SIDES, THIN, HEAVY.  `write` LAW, GLOW, ROOM: as
+    many bits come in as the README has, and at least as many glow out.  `kept` NOLOSS, END: in the end what is here and
+    what is at n together tell it.  `pairs` PAIRS: n has all of it by itself.  `taker` TAKER.
+    Then: a hole with room, held; the glow; all of it out; and where the body can stand, the object stands at n. -/
+theorem the_statement {Obj Ours State : Type} (same : Obj → Obj → Prop) (name : Obj → Nat) (size : Nat → Nat)
+    (code : ∀ a b, name a = name b ↔ same a b) (stands : Nat → Prop)
+    (gathered : Nat → Prop) (room inn out : Nat → Nat) (held : Nat → Prop) (ours : Nat → Ours) (atN : Nat → State)
+    (gather : ∀ s, gathered s) (arrival : ∀ s, gathered s → size s ≤ room s) (hold : ∀ s, gathered s → held s)
+    (write : ∀ s, held s → inn s = size s ∧ inn s ≤ out s)
+    (kept : ∀ s s', (ours s, atN s) = (ours s', atN s') → s = s')
+    (pairs : ∀ s, Tells atN s) (turn : State → Obj)
+    (taker : ∀ s, stands s → Tells atN s → name (turn (atN s)) = s) (o : Obj) (walls : stands (name o)) :
+    (size (name o) ≤ room (name o) ∧ held (name o) ∧ size (name o) ≤ out (name o)) ∧
+    (∀ s s', (ours s, atN s) = (ours s', atN s') → s = s') ∧ ∃ body, name body = name o ∧ same body o := by
+  have w := write _ (hold _ (gather (name o)))
+  have t := taker _ walls (pairs _)
+  exact ⟨⟨arrival _ (gather _), hold _ (gather _), w.1 ▸ w.2⟩, kept, turn (atN (name o)), t, (code _ _).1 t⟩
+
+/-- PAIRS can't be left out: if n is alike for two READMEs whose bodies can stand there, nothing at n makes the one body
+    from the one and the other from the other, whatever it is that builds. -/
+theorem pairs_are_needed {Obj State : Type} (name : Obj → Nat) (atN : Nat → State) (stands : Nat → Prop) (s s' : Nat)
+    (h : stands s) (h' : stands s') (unlike : s ≠ s') (alike : atN s = atN s') :
+    ¬ ∃ turn : State → Obj, ∀ r, stands r → name (turn (atN r)) = r := fun ⟨turn, t⟩ =>
+  unlike (by rw [← t s h, ← t s' h', alike])
+
+/-- TAKER can't be left out: n can have all of the README, and no body. -/
+theorem taker_is_needed : ∃ (atN : Nat → Nat) (turn : Nat → Nat), (∀ s, Tells atN s) ∧ ∃ s, turn (atN s) ≠ s :=
+  ⟨fun s => s, fun _ => 0, fun _ _ h => h, 1, by decide⟩
+
+/-- How many pairs: a hole with just the README's room that shares out every bit that glows, with n holding the partners
+    of `pairs` of them, tells at most `pairs` bits; so for all `N` of them at least `N` pairs are needed. -/
+theorem how_many_pairs (told shared out inn M pairs N : Nat) (room : told + shared ≤ M) (own : M = N)
+    (shares : out ≤ shared + pairs) (glow : inn ≤ out) (full : inn = N) (all : N ≤ told) : N ≤ pairs := by omega
+
+/-- Without pairs the hole has to have room for the README and for all that glows out. -/
+theorem or_room_for_both (told shared out M N : Nat) (room : told + shared ≤ M) (shares : out ≤ shared)
+    (all : N ≤ told) : N + out ≤ M := by omega
+
+end Statement998
