@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""register_1018.py -- is the theorem's register what M said yes to (item 1018)?  Own code; it reads and adds nothing.
+"""register_1018.py -- is the theorem's register what M said yes to (items 1018 and 1032)?  Own code; it reads and adds nothing.
 
 It holds five places against one another: ROWS-998.md (the page M saw), ROWS-998.tsv and PREMISES-998.tsv (the tables),
 STATEMENT-998.md, WARPTHEOREM.md ("The theorem now", "The register now") and warptheorem.py (REGISTER_1018), and sees that
@@ -15,6 +15,9 @@ the register as it stood from 331 to 1017 is still there word for word.
   r09 yes       item 1018 is in the record with M's words, and the pages say "in the register"
   r10 approved  the six sentences beside the statement are in M's record
   r11 lean      Statement998.lean has the statement and its four neighbours, and runs clean where Lean is at hand
+  r12 mended    1032 is in the record with M's yes; each of its changes of words stands in its file, and no old word is left
+The page that M saw at 1018 is kept as it was sent. So r05 and r06 put the words of 1032 back (the lists say which) before
+they hold the tables and the statement against it.
 Run: --selftest | --mutants | nothing: the selftest.  Some 15 s, Lean and the loading of warptheorem.py included.
 """
 import hashlib
@@ -52,7 +55,30 @@ def load():
     return {"now": wt.REGISTER_1018, "old": wt.LEMMAS_NOW, "print": wt.register_table_1018(), "count": wt.counts_1018(),
             "rows": table(rd("ROWS-998.tsv")), "prem": table(rd("PREMISES-998.tsv")), "page": rd("ROWS-998.md"),
             "state": rd("STATEMENT-998.md"), "wt": rd("WARPTHEOREM.md"), "rec": rd("M-RULINGS-2026-10-03.md"),
-            "lean": rd("lemmas/Statement998.lean")}
+            "lean": rd("lemmas/Statement998.lean"), "signs": rd("SIGNS-998.md"), "premtext": rd("PREMISES-998.tsv"),
+            "rowstext": rd("ROWS-998.tsv"), "mend": mended()}
+
+
+LISTS = ("WORDS-1024.tsv", "WORDS-1015.tsv", "CHECK-KNOWNHOLE-1017.tsv", "CHECK-EMLINES-1020.tsv")
+
+
+def mended():
+    """the changes of words of item 1032: (file, old, new), from the four lists"""
+    out = []
+    for f in LISTS:
+        for x in rd(f).rstrip("\n").split("\n")[1:]:
+            c = x.split("\t")
+            if c[-1] == "carried (1032)":
+                out.append((c[1], c[2].replace("⏎", "\n").replace("⇥", "\t"), c[3].replace("⏎", "\n").replace("⇥", "\t")))
+    return out
+
+
+def back(text, s, name):
+    """the text as it stood at 1018: each new word of that file turned back into the old one"""
+    for f, old, new in s["mend"]:
+        if f == name and one(new) in text:
+            text = text.replace(one(new), one(old))
+    return text
 
 
 one = lambda s: " ".join(s.replace("\n> ", "\n").replace("\n>", "\n").split())
@@ -111,7 +137,8 @@ def r05(s):
     i = now.index(s["print"][0])
     same = now[i:].split("\n")[:len(s["print"])] == s["print"] and len(s["print"]) == 102
     page = one(s["page"])
-    return same and all("| %s | " % one(r["plain"]) in page or "| %s |" % one(r["plain"]) in page for r in s["rows"])
+    was = [back(one(r["plain"]), s, "ROWS-998.tsv") for r in s["rows"]]
+    return same and all("| %s | " % x in page or "| %s |" % x in page for x in was)
 
 
 def r06(s):
@@ -121,7 +148,7 @@ def r06(s):
         README's hole, and empty near it. Light and all we are made of keep to one place on it. Gravity runs along it as
         one wave, and still reaches far in our sky.**""")
     under = lambda t: one(cut(t, "**Under it, and not smaller:**", "two million times the energy"))
-    return a(top) == a(s["state"]) == a(s["page"]) and all(opening in one(t) for t in (top, s["state"], s["page"])) \
+    return a(top) == a(s["state"]) and back(a(top), s, "STATEMENT-998.md") == a(s["page"]) and all(opening in one(t) for t in (top, s["state"], s["page"])) \
         and opening.strip("*") in one(s["rec"]) and under(top) == under(s["state"])
 
 
@@ -166,7 +193,16 @@ def r11(s):
     return subprocess.run([LEAN, os.path.join(HERE, "Statement998.lean")], capture_output=True).returncode == 0
 
 
-CHECKS = [r01, r02, r03, r04, r05, r06, r07, r08, r09, r10, r11]
+def r12(s):
+    it = one(s["rec"][s["rec"].index("\n1032. "):])
+    text = {"ROWS-998.tsv": one(s["rowstext"]), "PREMISES-998.tsv": one(s["premtext"]), "STATEMENT-998.md": one(s["state"]),
+            "SIGNS-998.md": one(s["signs"]), "WARPTHEOREM.md": one(s["wt"][:s["wt"].index("## The theorem as it stands (item 331)")])}
+    left = [f for f, old, new in s["mend"] if text[f].count(one(new)) < 1 or (one(old) not in one(new) and one(old) in text[f])]
+    light = re.search(r"README[^.|]{0,40}(sent in|goes in|itself in there),? as light", text["STATEMENT-998.md"] + text["PREMISES-998.tsv"])
+    return "Yes, put the mended words into the register and both maps" in it and len(s["mend"]) == 67 and not left and not light
+
+
+CHECKS = [r01, r02, r03, r04, r05, r06, r07, r08, r09, r10, r11, r12]
 
 
 def selftest(s=None):
@@ -222,7 +258,13 @@ def mutants():
          ("the page still waits", r09, sub("page", "In the register since item 1018", "Nothing is in the register yet")),
          ("a sentence M didn't approve", r10, sub("wt", "nobody will ever see anything reach an end",
                                                   "everybody will see the end")),
-         ("the proof has a hole", r11, sub("lean", "by omega", "by sorry"))]
+         ("the proof has a hole", r11, sub("lean", "by omega", "by sorry")),
+         ("M's second yes isn't there", r12, sub("rec", "Yes, put the mended words into the register", "Put the mended words")),
+         ("WRITEs has its old number again", r12, sub("rowstext", "0.24 N beats or more, if no lines cross its edge.",
+                                                      "0.28 N beats or more.")),
+         ("the README is light once more", r12, sub("state", "the README itself is sent in", "the README is sent in as light")),
+         ("the W isn't named", r12, sub("premtext", "but one: the weak force's own W, 0.08 TeV.", "")),
+         ("a word mended that no list has", r05, row(at["RL"], "plain", "In a quiet sky nearly all of it gets out."))]
     bad = 0
     for name, f, hurt in M:
         s = copy.deepcopy(base)

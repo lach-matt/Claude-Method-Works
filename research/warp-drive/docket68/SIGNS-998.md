@@ -13,7 +13,7 @@ these another sense.*
 | E(N) | weight of the lightest hole with room for N bits; r_h(N) its radius; r₀ the wide hole's |
 | q | net count of magnetic lines through a hole's edge, in whole steps; b field at the edge over light's own limit |
 | t_face, T_w, T_out | life of a white face, time of the write, time of the way out, each in beats |
-| g, L | kinds of light that count; the face's life in e-folds |
+| g, L | kinds of free wave that count (light is two of them); the face's life in e-folds |
 | I(X:Y) | bits that X and Y share (half the mutual information for pure wholes, as the page says) |
 | T_μν, κ, Λ_D | energy and push; push of a plane; the bulk's own energy |
 | ψ₀ | gravity's one held wave across the hidden ways |

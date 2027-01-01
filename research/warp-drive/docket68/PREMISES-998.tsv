@@ -4,12 +4,12 @@ ROOM	A hole whose face counts 4 M ln 2 least areas can hold M bits and no more.	
 WORLD	Space has more axes than those we walk along. One of them, in and out, is far wider than the README's hole, and empty near it. Light and all we are made of keep to one place on it. Gravity runs along it as one wave, and still reaches far in our sky.	12: OURS G1 G3 H2txs O3s B1 B3s B7 E1us E1u ARRIVALs SOURCEs	yes	gravity's pull closer than 10 µm, if in and out is deep enough
 GLOW	Seen from outside, a hole glows as warm as its pull says, at every age.	8: B3s B3 E1us E1u WRITEs WRITE CLOSEs CLOSE	yes	the glow of a small hole
 NOLOSS	Nothing ever drops out of the whole (820); the plan's WHOLE.	7: I3s I3 E1xs E1x FACE2s FACE2 RL	yes	a piece of matter that settles by itself; the best top is 5.2e-13 a second
-THERE	A hole that rests on our plane is there as a whole, at each width used. (By numbers from 0.04 to 20 ℓ; a body's hole is narrower, and there it is shown step by step only.)	5: OURS G1 G3 B3s B3	no	a sum for holes under 0.04 ℓ
+THERE	A hole that rests on our plane is there as a whole, at each width used. (By numbers from 0.04 to 20 ℓ, in one older study from 0.002; a body's hole is narrower, and there it is shown step by step only.)	5: OURS G1 G3 B3s B3	no	a proof that the round hole bears a plane of little weight for good
 SIDES	The two sides of our plane are alike.	5: OURS O3s B3s E1us E1u	yes	gravity's pull near and far beside our plane
-TURN	What falls in turns round and then stands behind a white face: its watch never stops, nothing stays at the end, the inside is round and goes as one.	5: OURS H2 O1a B3s B3	yes	nothing from outside; two worlds
+TURN	What falls in turns round and then stands behind a white face: its watch never stops, nothing stays at the end, the inside is round and goes as one.	5: OURS H2 O1a B3s B3	yes	nothing from outside; two worlds. A law that does it is in print, for matter that is round in the bulk, without our plane, and not yet for light (2412.02740, 2604.27980)
 END	In the end nothing is left of a hole but magnetic lines that have no ends, and these keep nothing of what fell in.	5: E1us E1u E1xs E1x RL	yes	the end of a small old hole
 THIN	Our plane is thinner than the hole.	4: OURS O3s E1us E1u	yes	how thick our plane is: collisions at higher energy
-LOADED	Soon after the hole begins something puts enough magnetic lines on its edge along our plane, and no more than it bears; the light brings none (1005).	4: OURS O3s E1us E1u	yes	how a hole gets its lines at its beginning: a pole seen, or a pair of mouths born from one spot (1008)
+LOADED	Soon after the hole begins something puts enough magnetic lines on its edge along our plane, and no more than it bears; the light brings none (1005).	4: OURS O3s E1us E1u	yes	a magnetic field of some 1e20 T across 3e-15 m (at 10.607 um), and a run of one long hole that parts in it; or a pole seen (1020)
 NPLANE	The place where the hole opens again is on a plane with a gravity of its own.	3: OURS B1 B7	no	nothing in sight; two worlds
 WEIGHT	One weight goes to one weight.	3: H2 B3s B3	no	nothing more: energy kept gives it, by the middle too (971)
 EDGE	While a hole is young its edge looks empty to who falls in.	3: FACE2s FACE2 RL	yes	nothing from outside; nearly derived (971)
@@ -20,15 +20,15 @@ QUANT	Gravity is a quantum thing.	1: B7	no	two small weights that come to share
 CUT	The two sides can be counted apart and share nothing at first but what was shared beforehand.	1: I1	no	nothing: how the edge is counted, a choice print makes too
 BLANK	n by itself is the same for every README: it holds nothing of this one beforehand.	1: R5	no	nothing from here; it says that n by itself has no copy
 PAIRS	Position n shares enough with the README's hole beforehand, and gets what that hole holds when the write is done, so that in the end it has all of the README by itself. In a hole of the README's own size that takes a full pair at the least for each bit that glows out here: some 2e28 for a body.	1: R5	yes	nothing in sight; no sum gives it, two worlds (998)
-TAKER	Whatever README comes: if what is then at n tells it, n's own matter and that light turn into its body.	1: R5	yes	something at n that builds from a list; two worlds (1006)
-GATHER	Something gathers the README's energy within r_h of one point, and then sends the README itself in there, as light.	1: SOURCEs	yes	a source
+TAKER	Whatever README comes: if what is then at n tells it, n's own matter and what has come there turn into its body.	1: R5	yes	something at n that builds from a list; two worlds (1006)
+GATHER	Something gathers the README's energy within r_h of one point, and then sends the README itself in there.	1: SOURCEs	yes	a source
 BEND	In and out bends evenly.	0: on second roads only: G1 G3 H2tx O3g Z1q Z1t B3 B4d E4r FARs GMID SETTLE	no	gravity's pull at two distances under 10 µm
 BELL	The bounce's wave is alike both ways, with one bell shape.	0: on second roads only: Z3bs Z3b	no	nothing: a choice
 HIDDEN	No bare end shows outside a face.	0: on second roads only: B4ds ARRIVALs	no	a proof that no bare end shows
-CARRIERS	No charged carrier of a force weighs under 683 TeV at ell = 0.667 nm, 5.3 TeV at 10.607 um.	0: on second roads only: MB	no	colliders beyond 5.3 TeV
+CARRIERS	No charged carrier of a force, that is, no heavy partner of light with a charge of its own, weighs under 683 TeV at ell = 0.667 nm, 5.3 TeV at 10.607 um, but one: the weak force's own W, 0.08 TeV. At 10.607 um one kind is measured: none that turns right-handed things as strongly as the W turns left-handed ones weighs under 6.4 TeV, if its neutrino weighs 0.05 to 1 TeV.	0: on second roads only: MB	no	colliders beyond 5.3 TeV; at 10.607 um they have shut out one kind to 6.4 TeV (1015)
 TIE	Nothing without charge, our plane's own inside included, is tied to light's strength.	0: on second roads only: MB	no	how light's strength runs with energy
 NMATTER	Position n's matter is of our kinds and is kept.	0: on second roads only: E3	no	two worlds
-FLASH	The README comes as one flash of light.	0: on second roads only: FACE2s FACE2 RL	no	a source
+FLASH	The README comes as one flash of free waves.	0: on second roads only: FACE2s FACE2 RL	no	a source
 ASONE	The flash comes out about as quickly as it went in.	0: on second roads only: E1xs FACE2s FACE2 RL	no	a sum for a hole that is all light
 FLAT	Our sky is flat and goes on for ever.	0: on second roads only: Z3d B4a	no	our sky's curve, measured finer
 DARK	The dark energy by itself never falls below w = -1.	0: on second roads only: Z3a Z3c	no	how lumps grow

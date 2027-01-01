@@ -1,5 +1,5 @@
 # The theorem's 99 rows, written anew (items 998, 1003, 1004; your yes: 1018)
-*[2027-01-01. In the register since item 1018, on your yes; the page is kept as it was sent to you.]* Written in three
+*[2027-01-01. In the register since item 1018, on your yes; the page is kept as it was sent to you. Since 1032, on your yes, some words in the register have changed: the README is nowhere called light, WRITEs, WRITE, CLOSEs, CLOSE, FACE2s and FACE2 say that no magnetic lines cross the hole's edge, WRITEs has 0.24, CARRIERS names the W as the one apart, THERE, TURN and LOADED say more on what would settle them. Word for word: `WORDS-1024.tsv`, `WORDS-1015.tsv`, `CHECK-KNOWNHOLE-1017.tsv`, `CHECK-EMLINES-1020.tsv`.]* Written in three
 parts by three helpers, read by two others, put together, and read once more as a whole. `ROWS-998.tsv` has, for each
 row, the plain sentence, the formal statement with its premises as hypotheses, the ground, the register's words now, and
 what goes. `PREMISES-998.tsv`: each premise and what would settle it. `SIGNS-998.md`: the signs. `STATEMENT-998.md` and
